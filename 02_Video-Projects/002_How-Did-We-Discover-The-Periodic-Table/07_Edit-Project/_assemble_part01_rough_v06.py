@@ -126,13 +126,15 @@ def main() -> None:
     subprocess.run(cmd, check=True)
     digest = sha256(OUT)
     print(f"SAVED {OUT} bytes={OUT.stat().st_size} dur≈{probe_dur(OUT):.2f}s sha256={digest}", flush=True)
-    for cloud in (ICLOUD, ICLOUD_HOS):
-        if not cloud.parent.exists():
-            continue
-        cloud.mkdir(parents=True, exist_ok=True)
-        dest = cloud / OUT.name
-        subprocess.run(["cp", "-f", str(OUT), str(dest)], check=False)
-        print(f"ICLOUD {dest} sha256={sha256(dest)}", flush=True)
+    ICLOUD.mkdir(parents=True, exist_ok=True)
+    dest = ICLOUD / OUT.name
+    subprocess.run(["cp", "-f", str(OUT), str(dest)], check=True)
+    print(f"ICLOUD {dest} sha256={sha256(dest)}", flush=True)
+    owb = Path("/Users/benjaminoats/Library/Mobile Documents/com~apple~CloudDocs/OWB UAT")
+    if owb.exists():
+        for stale in owb.glob("hos_*.mp4"):
+            stale.unlink()
+            print(f"removed from OWB UAT: {stale.name}", flush=True)
 
 
 if __name__ == "__main__":
