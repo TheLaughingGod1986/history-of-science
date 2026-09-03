@@ -17,8 +17,9 @@ SF2 = GERMS_MUSIC / "TimGM6mb.sf2"
 BED_RAW = PROJ / "05_Music/hos_002_part01_curious_workshop_v01.wav"
 BED = PROJ / "05_Music/hos_002_part01_curious_workshop_v01_norm.wav"
 OUT = PROJ / "09_Final-Export/hos_002_part01_rough_v07.mp4"
-ICLOUD = Path("/Users/benjaminoats/Library/Mobile Documents/com~apple~CloudDocs/OWB UAT")
-ICLOUD_HOS = Path("/Users/benjaminoats/Library/Mobile Documents/com~apple~CloudDocs/HOS UAT")
+# HOS only — never Orbit With Ben (OWB UAT).
+ICLOUD = Path("/Users/benjaminoats/Library/Mobile Documents/com~apple~CloudDocs/HOS UAT")
+ICLOUD_HOS = ICLOUD
 CLIP_USE = 8.0
 XFADE = 0.4
 BED_VOL = 0.14
