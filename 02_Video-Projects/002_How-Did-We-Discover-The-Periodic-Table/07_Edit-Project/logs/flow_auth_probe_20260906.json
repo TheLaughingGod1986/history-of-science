@@ -1,0 +1,23 @@
+{
+  "want_email": "the account holder",
+  "forbidden_email": "the account holder",
+  "profile": "/Users/benjaminoats/.playwright-hos-flow-profile",
+  "url": "https://flow.google.com/",
+  "emails_seen": [
+    "the account holder"
+  ],
+  "active_email": "the account holder",
+  "credits_text": null,
+  "page_text_hits": null,
+  "account_button_labels": [
+    "Learn more about how Google uses cookies. Opens in a new tab.",
+    "Google Flow",
+    "Link to Google Labs Discord server",
+    "Account details",
+    "Google Account: Benjamin Oats  \n(the account holder)"
+  ],
+  "verdict": "BLOCKED_AUTH",
+  "reason": "Mini Flow is signed in as the account holder; need exactly the account holder",
+  "probed_at": "2026-09-06T22:45:00+01:00",
+  "minted": false
+}
