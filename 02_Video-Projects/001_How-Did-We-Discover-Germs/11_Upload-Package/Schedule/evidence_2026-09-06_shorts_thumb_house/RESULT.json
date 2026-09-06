@@ -1,5 +1,5 @@
 {
-  "finished": "2026-09-06T10:52:54.554762+00:00",
+  "finished": "2026-09-06T11:00:06.438638+00:00",
   "channel": "@HistoryOfScienceYT",
   "channelId": "UCXp7HkBIl1LgaznXuZHJyRg",
   "lock": "FORCE yellow/gold 3D house thumbs \u2014 Studio custom thumbnail only",
@@ -7,7 +7,8 @@
   "summary": {
     "updated": 5,
     "failed": 0,
-    "total": 5
+    "total": 5,
+    "reverified": 5
   },
   "items": [
     {
@@ -97,5 +98,21 @@
     "All five Public edit pages show cinematic 3D key-art + bold yellow/gold 3D hook after Save (Save grey).",
     "Drafts left untouched (still white-type on Content list).",
     "No remints. No HOS 002. No Orbit."
-  ]
+  ],
+  "lock_ops": {
+    "future_short_remints_uploads": "MUST Schedule 11:30 Europe/London \u2014 never Public on finish",
+    "this_job": "custom thumbs only on the five live Publics",
+    "no_change_to_thumb_assets": true
+  },
+  "reverify": {
+    "all_five_save_grey": true,
+    "s01_force_resave": "clicked_role",
+    "final_shots": [
+      "final_s01_H1y0DXFVmw8.png",
+      "final_s02_iqToagXnjX0.png",
+      "final_s03_8_Edn_HCi1s.png",
+      "final_s04_sILtQxgYQk8.png",
+      "final_s05_93fPUG-hW0A.png"
+    ]
+  }
 }
