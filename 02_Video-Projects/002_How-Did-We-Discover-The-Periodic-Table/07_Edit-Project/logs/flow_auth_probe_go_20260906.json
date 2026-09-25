@@ -1,0 +1,40 @@
+{
+  "want_email": "the account holder",
+  "forbidden_email": "the account holder",
+  "profile": "/Users/benjaminoats/.playwright-hos-flow-profile",
+  "url": "https://flow.google.com/",
+  "emails_seen": [
+    "the account holder"
+  ],
+  "active_email": "the account holder",
+  "credits_text": "0 Google Flow credits",
+  "page_text_hits": [
+    "0 Google Flow credits",
+    "Upgrade"
+  ],
+  "account_button_labels": [
+    "Account details",
+    "Google Account: Benjamin Oats  \n(the account holder)",
+    "Google AccountBenjamin the account holder",
+    "Google AccountBenjamin the account holder",
+    "Google Account",
+    "the account holder",
+    "Account settings",
+    "Close account panel",
+    "Benjamin Oats\the account holder\nSwitch account",
+    "Benjamin Oats\the account holder",
+    "the account holder",
+    "Switch account",
+    "movie_filter_auto\n0 Google Flow credits\nCredits refresh daily\nUpgrade",
+    "Credits display",
+    "movie_filter_auto\n0 Google Flow credits\nCredits refresh daily",
+    "0 Google Flow credits",
+    "0 Google Flow credits",
+    "Credits refresh daily",
+    "Upgrade",
+    "Upgrade"
+  ],
+  "verdict": "BLOCKED_AUTH",
+  "probed_at": "2026-09-06T23:03:26+0100",
+  "reason": "Still on the account holder; need the account holder"
+}
