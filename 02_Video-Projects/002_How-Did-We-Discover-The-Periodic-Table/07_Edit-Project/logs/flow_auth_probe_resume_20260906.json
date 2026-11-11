@@ -1,13 +1,13 @@
 {
-  "want_email": "the account holder",
-  "forbidden_email": "the account holder",
+  "want_email": "the studio Ultra account",
+  "forbidden_email": "the studio Ultra account",
   "profile": "/Users/benjaminoats/.playwright-hos-flow-profile",
   "url": "https://flow.google.com/",
   "emails_seen": [
-    "the account holder",
-    "the account holder"
+    "Oatsthe studio Ultra account",
+    "the studio Ultra account"
   ],
-  "active_email": "the account holder",
+  "active_email": "the studio Ultra account",
   "credits_text": "0 Google Flow credits",
   "page_text_hits": [
     "0 Google Flow credits",
@@ -15,16 +15,16 @@
   ],
   "account_button_labels": [
     "Account details",
-    "Google Account: Benjamin Oats  \n(the account holder)",
-    "Google AccountBenjamin the account holder",
-    "Google AccountBenjamin the account holder",
+    "Google Account: Benjamin Oats  \n(the studio Ultra account)",
+    "Google AccountBenjamin Oatsthe studio Ultra account",
+    "Google AccountBenjamin Oatsthe studio Ultra account",
     "Google Account",
-    "the account holder",
+    "the studio Ultra account",
     "Account settings",
     "Close account panel",
-    "Benjamin Oats\the account holder\nSwitch account",
-    "Benjamin Oats\the account holder",
-    "the account holder",
+    "Benjamin Oats\nthe studio Ultra account\nSwitch account",
+    "Benjamin Oats\nthe studio Ultra account",
+    "the studio Ultra account",
     "Switch account",
     "movie_filter_auto\n0 Google Flow credits\nCredits refresh daily\nUpgrade",
     "Credits display",
@@ -35,6 +35,6 @@
   ],
   "verdict": "BLOCKED_AUTH",
   "probed_at": "2026-09-06T22:52:40+0100",
-  "reason": "Mini Flow still signed in as the account holder with 0 Google Flow credits; need the account holder",
+  "reason": "Mini Flow still signed in as the studio Ultra account with 0 Google Flow credits; need the studio Ultra account",
   "minted": false
 }

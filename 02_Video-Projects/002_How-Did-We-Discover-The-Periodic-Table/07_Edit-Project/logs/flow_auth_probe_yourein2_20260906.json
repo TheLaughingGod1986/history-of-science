@@ -1,28 +1,28 @@
 {
-  "want": "the account holder",
-  "forbidden": "the account holder",
+  "want": "the studio Ultra account",
+  "forbidden": "the studio Ultra account",
   "profile": "/Users/benjaminoats/.playwright-hos-flow-profile",
   "probes": [
     {
       "requested_url": "https://flow.google.com/u/1/",
       "final_url": "https://flow.google.com/u/1/",
       "emails": [
-        "the account holder"
+        "the studio Ultra account"
       ],
-      "active_email": "the account holder",
+      "active_email": "the studio Ultra account",
       "credits_text": "10,050 Google Flow credits",
       "account_labels": [
         "Account details",
-        "Google Account: Benjamin Oats  \n(the account holder), Google membership",
-        "Google AccountBenjamin the account holderGoogle membership",
-        "Google AccountBenjamin the account holderGoogle membership",
+        "Google Account: Benjamin Oats  \n(the studio Ultra account), Google membership",
+        "Google AccountBenjamin Oatsthe studio Ultra accountGoogle membership",
+        "Google AccountBenjamin Oatsthe studio Ultra accountGoogle membership",
         "Google Account",
-        "the account holder",
+        "the studio Ultra account",
         "Account settings",
         "Close account panel",
-        "Benjamin Oats\the account holder\nSwitch account",
-        "Benjamin Oats\the account holder",
-        "the account holder",
+        "Benjamin Oats\nthe studio Ultra account\nSwitch account",
+        "Benjamin Oats\nthe studio Ultra account",
+        "the studio Ultra account",
         "Switch account",
         "movie_filter_auto\n10,050 Google Flow credits\nUpgrade",
         "Credits display",
@@ -38,8 +38,8 @@
   ],
   "verdict": "OK",
   "probed_at": "2026-09-06T23:10:32+0100",
-  "active_email": "the account holder",
+  "active_email": "the studio Ultra account",
   "credits_text": "10,050 Google Flow credits",
   "mint_url": "https://flow.google.com/u/1/",
-  "reason": "the account holder via https://flow.google.com/u/1/"
+  "reason": "the studio Ultra account via https://flow.google.com/u/1/"
 }
