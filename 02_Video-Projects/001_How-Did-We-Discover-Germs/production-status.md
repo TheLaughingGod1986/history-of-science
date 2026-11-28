@@ -366,3 +366,12 @@ ALL CHECKS PASS
 
 
 
+
+
+## 28 Nov 2026 — J4053 end-screen layout check: stopped for Chief review (`_C92tIJCk8A`, no Studio edit, Gemini covering)
+
+- **Authority:** Elected Acting Chief Codex ruling on `J4052` (PR #826, 28 Nov 2026) and queue job `J4053`. £0 spend, read-only on `_C92tIJCk8A` (no Studio save made).
+- **Fresh Studio read (`2026-11-28T22:16:27Z`, CDP `9460`, `UCXp7HkBIl1LgaznXuZHJyRg`):** `startMs 358542` (`5:58:13–6:04:13`, `5999 ms`), 3 elements: Subscribe (`12575220324627375708`, bottom-right), Video `AL_-qlWko_g` (`12575220324627375201`, bottom-left `left 0.0228, top 0.5249`), Playlist `PLEbpfUzWzcXU` (`16665338703274877365`, top-left).
+- **Exact visual conflict (stopped per `J4053` clearance rule):** Final-20s preview (`345s–362.5s`) shows active teaching montage from `5:44:13` to `6:00:00` (15.5 s) carrying top-right white Didot teach labels (`INVISIBLE` at `5:45` & `5:59`, `A MAP` at `5:50`), full-frame running tap/soap scene (`5:50`), and swan-neck flask hero object (`5:55` center, `5:59` lower-right behind Subscribe). The brown end card runs only `6:00:00–6:04:13` (~4.5 s), where existing bottom-left `AL_-qlWko_g` already clips `"DI"` of `"DISCOVERY."`. No 20 s 3-element layout exists without obscuring teaching picture/labels or end-card text. Parked for Chief ruling (keep 6 s / reposition `AL_-qlWko_g` on the 4.5 s card, or accept overlap over `5:44–6:00`).
+- **Additional read-only observation (`22:14:30Z`):** On `_C92tIJCk8A` `/edit`, both Paid promotion radio buttons (`VIDEO_PAID_PRODUCT_PLACEMENT_NO` / `NOTIFY`) read `aria-checked="false"` (unset in UI; Data API `hasPaidProductPlacement = false`). Left untouched.
+- **Evidence:** `00_Brand/Channel-Setup/audits/live_fixes/2026-11-28_J4053.md`, `2026-11-28_J4053_receipts.json`, and `j4053_screenshots/001__C92tIJCk8A_*.jpg`. Post-session `npm run channel:audit`: `80 videos, 0 errors`.
