@@ -1,0 +1,246 @@
+{
+  "jobId": "J4094",
+  "rulingJobId": "J4091",
+  "parentJobId": "J4079",
+  "authority": "Acting Chief Codex ruling 29 Nov 2026 on J4091 (HOS PR #830, audits/live_fixes/2026-11-29_J4091_CHIEF.md) and one-film STUDIO_PLAYBOOK section 9 legacy exception",
+  "agent": "gemini",
+  "role": "worker",
+  "channelId": "UCXp7HkBIl1LgaznXuZHJyRg",
+  "channelHandle": "@HistoryOfScienceYT",
+  "cdpPort": 9460,
+  "writerLock": "~/bin/desk-lock studio",
+  "videoId": "_C92tIJCk8A",
+  "film": "HOS:001 How Did We Discover Germs?",
+  "spendGbp": 0,
+  "generationCredits": 0,
+  "studioSaved": true,
+  "saveUtc": "2026-11-29T11:08:42Z",
+  "testResetPromptSeen": false,
+  "outcome": "saved_and_reload_verified_layout_1_existing_5999ms_interval_parked_for_chief",
+  "beforeBaseline": {
+    "meta": {
+      "readUtc": "2026-11-29T11:08:33Z",
+      "channelId": "UCXp7HkBIl1LgaznXuZHJyRg",
+      "title": "How Did We Discover Germs?",
+      "visibility": "Public",
+      "notMadeForKids": true,
+      "madeForKids": false,
+      "alteredContentYes": true,
+      "paidPromotionNo": false,
+      "paidPromotionYes": false,
+      "paidPromotionNote": "Studio UI radios both aria-checked=false (unset); read-only and untouched per brief (J4090 owns paid-promotion finding)",
+      "hasTestReport": false,
+      "testText": "A/B testing",
+      "editPageSaveButtonDisabled": true
+    },
+    "endscreenReadUtc": "2026-11-29T11:08:37Z",
+    "startMs": 358542,
+    "endMs": 364541,
+    "durationMs": 5999,
+    "elementCount": 3,
+    "elements": [
+      {
+        "id": "12575220324627375708",
+        "left": 0.822807,
+        "top": 0.5490654,
+        "width": 0.15438597,
+        "offsetMs": 0,
+        "durationMs": 5999,
+        "kind": "SUBSCRIBE",
+        "isSubscribe": true
+      },
+      {
+        "id": "12575220324627375201",
+        "left": 0.022807017,
+        "top": 0.52492213,
+        "width": 0.322807,
+        "offsetMs": 0,
+        "durationMs": 5999,
+        "kind": "VIDEO",
+        "videoType": "VIDEO_TYPE_FIXED",
+        "targetVideoId": "AL_-qlWko_g"
+      },
+      {
+        "id": "16665338703274877365",
+        "left": 0.022807017,
+        "top": 0.13084112,
+        "width": 0.322807,
+        "offsetMs": 0,
+        "durationMs": 5999,
+        "kind": "PLAYLIST",
+        "targetPlaylistId": "PLEbpfUzWzcXU"
+      }
+    ],
+    "matchesJ4091Receipts": true,
+    "evidenceImage": "j4094_screenshots/001__C92tIJCk8A_before_live_endscreen.jpg"
+  },
+  "preSaveStudioVisualInspection": {
+    "inspectionUtc": "2026-11-29T11:06:05Z",
+    "savedDuringInspection": false,
+    "discardedBeforeSaveRun": true,
+    "actualStudioElementsRendered": true,
+    "stagedStartMs": 358542,
+    "stagedEndMs": 364541,
+    "stagedDurationMs": 5999,
+    "stagedElements": [
+      {
+        "id": "12575220324627375708",
+        "left": 0.02280701754385965,
+        "top": 0.5490654,
+        "width": 0.15438597,
+        "offsetMs": 0,
+        "durationMs": 5999,
+        "kind": "SUBSCRIBE",
+        "isSubscribe": true
+      },
+      {
+        "id": "12575220324627375201",
+        "left": 0.02280701754385965,
+        "top": 0.1308411214953271,
+        "width": 0.322807,
+        "offsetMs": 0,
+        "durationMs": 5999,
+        "kind": "VIDEO",
+        "videoType": "VIDEO_TYPE_FIXED",
+        "targetVideoId": "AL_-qlWko_g"
+      }
+    ],
+    "pausedSeeksCount": 20,
+    "pausedSeeksSec": [
+      358.542,
+      358.75,
+      359.0,
+      359.25,
+      359.405,
+      359.5,
+      359.75,
+      360.0,
+      360.072,
+      360.5,
+      361.0,
+      361.5,
+      362.0,
+      362.5,
+      363.0,
+      363.5,
+      363.822,
+      364.0,
+      364.5,
+      364.541
+    ],
+    "verifiedClear": {
+      "exactStartAndEndEndpoints": [
+        358.542,
+        364.541
+      ],
+      "sceneAndLabelTransitions": [
+        359.0,
+        359.25,
+        359.405,
+        360.072,
+        363.822
+      ],
+      "halfSecondGrid": [
+        359.0,
+        359.5,
+        360.0,
+        360.5,
+        361.0,
+        361.5,
+        362.0,
+        362.5,
+        363.0,
+        363.5,
+        364.0,
+        364.5
+      ],
+      "flask2Overlap": false,
+      "invisibleLabelOverlap": false,
+      "endCardWordsOverlap": false,
+      "elementsOverlap": false,
+      "videoToHistoryOfScienceGapVerified4xZoom": true
+    },
+    "evidenceImages": [
+      "j4094_screenshots/001__C92tIJCk8A_presave_20_studio_seeks_358.542_364.541.jpg",
+      "j4094_screenshots/001__C92tIJCk8A_presave_video_H_gap_4x_zoom.jpg"
+    ]
+  },
+  "afterReloadVerification": {
+    "meta": {
+      "readUtc": "2026-11-29T11:09:00Z",
+      "channelId": "UCXp7HkBIl1LgaznXuZHJyRg",
+      "title": "How Did We Discover Germs?",
+      "visibility": "Public",
+      "notMadeForKids": true,
+      "madeForKids": false,
+      "alteredContentYes": true,
+      "paidPromotionNo": false,
+      "paidPromotionYes": false,
+      "paidPromotionNote": "Studio UI radios both aria-checked=false (unset); read-only and untouched per brief (J4090 owns paid-promotion finding)",
+      "hasTestReport": false,
+      "testText": "A/B testing",
+      "editPageSaveButtonDisabled": true
+    },
+    "endscreenReadUtc": "2026-11-29T11:09:04Z",
+    "startMs": 358542,
+    "endMs": 364541,
+    "durationMs": 5999,
+    "playlistRemoved": "PLEbpfUzWzcXU",
+    "elementCount": 2,
+    "elements": [
+      {
+        "id": "12575220324627375708",
+        "left": 0.022807017,
+        "top": 0.5490654,
+        "width": 0.15438597,
+        "offsetMs": 0,
+        "durationMs": 5999,
+        "kind": "SUBSCRIBE",
+        "isSubscribe": true
+      },
+      {
+        "id": "12575220324627375201",
+        "left": 0.022807017,
+        "top": 0.13084112,
+        "width": 0.322807,
+        "offsetMs": 0,
+        "durationMs": 5999,
+        "kind": "VIDEO",
+        "videoType": "VIDEO_TYPE_FIXED",
+        "targetVideoId": "AL_-qlWko_g"
+      }
+    ],
+    "postReloadPausedSeeks": {
+      "start_358.542s": {
+        "currentTime": 358.542,
+        "paused": true,
+        "duration": 364.553288
+      },
+      "INVISIBLE_359.000s": {
+        "currentTime": 359,
+        "paused": true,
+        "duration": 364.553288
+      },
+      "endcard_361.500s": {
+        "currentTime": 361.5,
+        "paused": true,
+        "duration": 364.553288
+      },
+      "end_364.541s": {
+        "currentTime": 364.541,
+        "paused": true,
+        "duration": 364.553288
+      }
+    },
+    "evidenceImages": [
+      "j4094_screenshots/001__C92tIJCk8A_after_reload_endscreen_modal_361.5s.jpg",
+      "j4094_screenshots/001__C92tIJCk8A_after_reload_4_key_seeks.jpg",
+      "j4094_screenshots/001__C92tIJCk8A_after_reload_edit_meta.jpg"
+    ]
+  },
+  "checks": {
+    "preChangeLintPackage": "PASS (0 errors; 2026-11-29T11:02Z)",
+    "postSessionChannelAudit": "PASS (80 videos, 0 errors; 2026-11-29T11:09Z)"
+  },
+  "evidenceLimits": "Still-image observations of actual Studio preview elements on paused seeks and Studio read-back receipts; not an audio or moving-video review."
+}
