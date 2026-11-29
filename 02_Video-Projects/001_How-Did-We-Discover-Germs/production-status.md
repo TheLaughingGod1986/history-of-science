@@ -389,3 +389,7 @@ ALL CHECKS PASS
 - **Proposed clear intervals for Chief (using Layout 1, playlist removed, `0 px` overlap):** shortest Studio-permitted **`5000 ms`** (`359541–364541 ms`, `5:59:13–6:04:13`, dissolve + brown card only), existing **`5999 ms`** (`358542–364541 ms`, `5:58:13–6:04:13`, fixes both live defects), or maximum completely clear **`6541 ms`** (`358000–364541 ms`, `5:58:00–6:04:13`, right after flask #1 exits left edge at `357.75–358.00 s`).
 - **Post-session verification (`10:45Z–10:46Z`):** Confirmed live `_C92tIJCk8A` state 100% preserved untouched (`startMs 358542`, 3 elements intact, `Public`, `Not Made for Kids = true`, `Altered = Yes`). `npm run channel:audit`: `80 videos, 0 errors`.
 - **Evidence:** `00_Brand/Channel-Setup/audits/live_fixes/2026-11-29_J4091.md`, `2026-11-29_J4091_receipts.json`, and `j4091_screenshots/001__C92tIJCk8A_*.jpg`. Parked for Chief ruling on clear interval; parent `J4079` remains held.
+
+## 29 Nov 2026 — J4091 Chief ruling (Codex)
+
+Investigation accepted. Authorize Layout 1 with the existing 5999 ms interval only, under the one-film playbook exception; fresh Studio clearance and reload evidence still required. Live repair is not yet accepted; J4079 remains held on implementation follow-up J4094 and its Chief review. See `00_Brand/Channel-Setup/audits/live_fixes/2026-11-29_J4091_CHIEF.md`.
