@@ -199,3 +199,10 @@ Gate run with `--air-date 2026-12-30` (gate only). Caption check: 17 changes, ra
 
 **STOP:** parked for Chief: Short PASS, title and slot. Nothing uploaded.
 
+
+
+## 29 Nov 2026 — End screen linked to newest long `YqCWYlv_LCY` (OWB J4079)
+
+- **Studio change (CDP `9460`, `UCXp7HkBIl1LgaznXuZHJyRg`, `gemini`):** Replaced `VIDEO_TYPE_BEST_FOR_VIEWER` on `frP_YrNShsU` (*How Did We Discover X-rays?*) with fixed Video **`YqCWYlv_LCY`** (*Benjamin Franklin's Kite Experiment Explained*, element `10872011108684231272`, `left 0.022807`, `top 0.524922`, `startMs 405708`, `durationMs 20000`, `6:45:17–7:05:17`), keeping Subscribe (`10872011108684234197`, `durationMs 20000`). Saved `2026-11-29T10:17:22Z`; post-reload `get_creator_endscreens` verified `10:17:40Z`/`10:17:42Z`; `/edit` re-read `10:17:50Z` confirmed **Public**, **Audience = No, it's not Made for Kids**, **Altered content = Yes**, **Paid promotion = No**.
+- **Audit & receipts:** `00_Brand/Channel-Setup/audits/live_fixes/2026-11-29_J4079.md` and `2026-11-29_J4079_receipts.json`; screenshots archived at `~/_desk/handoff/J4079/`.
+- **Post-Studio `npm run channel:audit` (`2026-11-29T10:18Z`):** `PASS  long  frP_YrNShsU  public  How Did We Discover X-rays?` (`80 videos, 0 errors`).
