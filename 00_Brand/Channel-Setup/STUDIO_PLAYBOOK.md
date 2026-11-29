@@ -394,6 +394,7 @@ HOS 004 went up marked **Made for Kids**, which switched off comments, notificat
 - Description: the first line answers the title question, then chapters. No `/go/` unless the film names the product.
 - Test & Compare: "Title and thumbnail" pairs if offered, otherwise thumbnails only with the main title.
 - End screen (last 20 s): one related long + Subscribe, clear of the cream card's words.
+  - **Legacy exception, 29 Nov 2026, Acting Chief Codex (J4091):** HOS 001 `_C92tIJCk8A` only may retain its existing `358542–364541 ms` (`5999 ms`) interval with fixed related `AL_-qlWko_g` upper-left and Subscribe lower-left, optional playlist removed (Layout 1 in `audits/live_fixes/2026-11-29_J4091_receipts.json`). Three bounded 20 s trials collide with teaching objects. Fresh Studio clearance and reload verification are required before acceptance; no overlap waiver, recut or reupload. All other films retain 20 s. Ruling: `audits/live_fixes/2026-11-29_J4091_CHIEF.md`.
 - **Cards: two**, none in the first minute, each at the moment the film touches another HOS film.
 - Playlist: the existing **"How Did We Discover…? | History of Science"**, in film order.
 - Pinned comment: the open question, posted as the channel (at publish if Studio won't allow it while scheduled).
