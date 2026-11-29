@@ -1,0 +1,287 @@
+{
+  "jobId": "J4079",
+  "agent": "gemini",
+  "channelId": "UCXp7HkBIl1LgaznXuZHJyRg",
+  "cdpPort": 9460,
+  "relatedPr": "https://github.com/TheLaughingGod1986/history-of-science/pull/827",
+  "spendGbp": 0,
+  "videos": {
+    "YqCWYlv_LCY": {
+      "film": "HOS:008 Franklin",
+      "item": "A",
+      "action": "noop_already_applied_in_J4053_PR827",
+      "verifiedEndscreen": {
+        "startMs": 519625,
+        "elements": [
+          {
+            "id": "17709380569483481576",
+            "offsetMs": 0,
+            "durationMs": 20000,
+            "left": 0.022807,
+            "top": 0.130841,
+            "width": 0.322807,
+            "kind": "PLAYLIST",
+            "targetPlaylistId": "PLEbpfUzWzcXU"
+          },
+          {
+            "id": "17709380569483481447",
+            "offsetMs": 0,
+            "durationMs": 20000,
+            "left": 0.822807,
+            "top": 0.130841,
+            "width": 0.154386,
+            "kind": "SUBSCRIBE"
+          },
+          {
+            "id": "10641360598926817722",
+            "offsetMs": 0,
+            "durationMs": 20000,
+            "left": 0.654386,
+            "top": 0.524545,
+            "width": 0.322807,
+            "kind": "VIDEO",
+            "videoType": "VIDEO_TYPE_FIXED",
+            "targetVideoId": "GHZDsiH7L7A"
+          }
+        ]
+      },
+      "verifiedStudioMeta": {
+        "readUtc": "2026-11-29T10:15:22Z",
+        "channelId": "UCXp7HkBIl1LgaznXuZHJyRg",
+        "visibility": "Public",
+        "notMadeForKids": true,
+        "alteredContentYes": true,
+        "paidPromotionNo": true,
+        "paidPromotionYes": false,
+        "hasTestReport": true
+      }
+    },
+    "wiyfRnsTfTY": {
+      "film": "HOS:009 Newton",
+      "item": "B",
+      "action": "noop_already_applied_in_J4053_PR827",
+      "verifiedEndscreen": {
+        "startMs": 498933,
+        "elements": [
+          {
+            "id": "13311491767533290494",
+            "offsetMs": 0,
+            "durationMs": 20000,
+            "left": 0.022807,
+            "top": 0.549065,
+            "width": 0.154386,
+            "kind": "SUBSCRIBE"
+          },
+          {
+            "id": "13311491767533291455",
+            "offsetMs": 0,
+            "durationMs": 20000,
+            "left": 0.654386,
+            "top": 0.524922,
+            "width": 0.322807,
+            "kind": "PLAYLIST",
+            "targetPlaylistId": "PLEbpfUzWzcXU"
+          },
+          {
+            "id": "7795823467320628027",
+            "offsetMs": 0,
+            "durationMs": 20000,
+            "left": 0.022807,
+            "top": 0.130841,
+            "width": 0.322807,
+            "kind": "VIDEO",
+            "videoType": "VIDEO_TYPE_FIXED",
+            "targetVideoId": "YqCWYlv_LCY"
+          }
+        ]
+      },
+      "verifiedStudioMeta": {
+        "readUtc": "2026-11-29T10:15:27Z",
+        "channelId": "UCXp7HkBIl1LgaznXuZHJyRg",
+        "visibility": "Scheduled",
+        "notMadeForKids": true,
+        "alteredContentYes": true,
+        "paidPromotionNo": true,
+        "paidPromotionYes": false,
+        "hasTestReport": false
+      }
+    },
+    "GHZDsiH7L7A": {
+      "film": "HOS:004 Atom",
+      "item": "C1",
+      "action": "noop_already_applied_in_J4053_PR827",
+      "verifiedEndscreen": {
+        "startMs": 504700,
+        "elements": [
+          {
+            "id": "12575220324627375708",
+            "offsetMs": 0,
+            "durationMs": 20000,
+            "left": 0.822807,
+            "top": 0.549065,
+            "width": 0.154386,
+            "kind": "SUBSCRIBE"
+          },
+          {
+            "id": "12575220324627375201",
+            "offsetMs": 0,
+            "durationMs": 20000,
+            "left": 0.654386,
+            "top": 0.130841,
+            "width": 0.322807,
+            "kind": "VIDEO",
+            "videoType": "VIDEO_TYPE_FIXED",
+            "targetVideoId": "AL_-qlWko_g"
+          },
+          {
+            "id": "16665338703274877365",
+            "offsetMs": 0,
+            "durationMs": 20000,
+            "left": 0.022807,
+            "top": 0.130841,
+            "width": 0.322807,
+            "kind": "PLAYLIST",
+            "targetPlaylistId": "PLEbpfUzWzcXU"
+          }
+        ]
+      },
+      "verifiedStudioMeta": {
+        "readUtc": "2026-11-29T10:15:33Z",
+        "channelId": "UCXp7HkBIl1LgaznXuZHJyRg",
+        "visibility": "Public",
+        "notMadeForKids": true,
+        "alteredContentYes": true,
+        "paidPromotionNo": true,
+        "paidPromotionYes": false,
+        "hasTestReport": false
+      }
+    },
+    "_C92tIJCk8A": {
+      "film": "HOS:001 Germs",
+      "item": "C2",
+      "action": "noop_stopped_for_chief_layout_conflict_matching_J4053_PR827",
+      "verifiedEndscreen": {
+        "startMs": 358542,
+        "elements": [
+          {
+            "id": "12575220324627375708",
+            "offsetMs": 0,
+            "durationMs": 5999,
+            "left": 0.822807,
+            "top": 0.549065,
+            "width": 0.154386,
+            "kind": "SUBSCRIBE"
+          },
+          {
+            "id": "12575220324627375201",
+            "offsetMs": 0,
+            "durationMs": 5999,
+            "left": 0.022807,
+            "top": 0.524922,
+            "width": 0.322807,
+            "kind": "VIDEO",
+            "videoType": "VIDEO_TYPE_FIXED",
+            "targetVideoId": "AL_-qlWko_g"
+          },
+          {
+            "id": "16665338703274877365",
+            "offsetMs": 0,
+            "durationMs": 5999,
+            "left": 0.022807,
+            "top": 0.130841,
+            "width": 0.322807,
+            "kind": "PLAYLIST",
+            "targetPlaylistId": "PLEbpfUzWzcXU"
+          }
+        ]
+      },
+      "verifiedStudioMeta": {
+        "readUtc": "2026-11-29T10:15:39Z",
+        "channelId": "UCXp7HkBIl1LgaznXuZHJyRg",
+        "visibility": "Public",
+        "notMadeForKids": true,
+        "alteredContentYes": true,
+        "paidPromotionNo": false,
+        "paidPromotionYes": false,
+        "hasTestReport": false
+      }
+    },
+    "frP_YrNShsU": {
+      "film": "HOS:003 X-rays",
+      "item": "D",
+      "action": "updated_and_post_reload_verified",
+      "beforeEndscreen": {
+        "startMs": 405708,
+        "elements": [
+          {
+            "id": "10872011108684234197",
+            "offsetMs": 0,
+            "durationMs": 20000,
+            "left": 0.822807,
+            "top": 0.549065,
+            "width": 0.154386,
+            "kind": "SUBSCRIBE"
+          },
+          {
+            "id": "10872011108684231272",
+            "offsetMs": 0,
+            "durationMs": 20000,
+            "left": 0.022807,
+            "top": 0.524922,
+            "width": 0.322807,
+            "kind": "VIDEO",
+            "videoType": "VIDEO_TYPE_BEST_FOR_VIEWER",
+            "targetVideoId": null
+          }
+        ]
+      },
+      "beforeStudioMeta": {
+        "readUtc": "2026-11-29T10:15:44Z",
+        "channelId": "UCXp7HkBIl1LgaznXuZHJyRg",
+        "visibility": "Public",
+        "notMadeForKids": true,
+        "alteredContentYes": true,
+        "paidPromotionNo": true,
+        "paidPromotionYes": false,
+        "hasTestReport": false
+      },
+      "savedUtc": "2026-11-29T10:17:22Z",
+      "afterReloadUtc": "2026-11-29T10:17:42Z",
+      "afterEndscreen": {
+        "startMs": 405708,
+        "elements": [
+          {
+            "id": "10872011108684234197",
+            "offsetMs": 0,
+            "durationMs": 20000,
+            "left": 0.822807,
+            "top": 0.549065,
+            "width": 0.154386,
+            "kind": "SUBSCRIBE"
+          },
+          {
+            "id": "10872011108684231272",
+            "offsetMs": 0,
+            "durationMs": 20000,
+            "left": 0.022807,
+            "top": 0.524922,
+            "width": 0.322807,
+            "kind": "VIDEO",
+            "videoType": "VIDEO_TYPE_FIXED",
+            "targetVideoId": "YqCWYlv_LCY"
+          }
+        ]
+      },
+      "afterStudioMeta": {
+        "readUtc": "2026-11-29T10:17:53Z",
+        "channelId": "UCXp7HkBIl1LgaznXuZHJyRg",
+        "visibility": "Public",
+        "notMadeForKids": true,
+        "alteredContentYes": true,
+        "paidPromotionNo": true,
+        "paidPromotionYes": false,
+        "hasTestReport": null
+      }
+    }
+  }
+}
