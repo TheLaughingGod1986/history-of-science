@@ -143,3 +143,4 @@ storage_state*.json
 
 # HOS Prisma 7 generated client
 07_Content-Ops/src/generated/prisma/
+!00_Brand/Channel-Setup/audits/live_fixes/j4053_screenshots/*.jpg
