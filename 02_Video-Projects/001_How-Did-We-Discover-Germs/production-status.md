@@ -393,3 +393,12 @@ ALL CHECKS PASS
 ## 29 Nov 2026 — J4091 Chief ruling (Codex)
 
 Investigation accepted. Authorize Layout 1 with the existing 5999 ms interval only, under the one-film playbook exception; fresh Studio clearance and reload evidence still required. Live repair is not yet accepted; J4079 remains held on implementation follow-up J4094 and its Chief review. See `00_Brand/Channel-Setup/audits/live_fixes/2026-11-29_J4091_CHIEF.md`.
+
+## 29 Nov 2026 — J4094 end-screen repair applied and reload-verified (`_C92tIJCk8A`, Gemini covering — parked for Chief)
+
+- **Authority & lineage:** Acting Chief Codex ruling on `J4091` (PR `#830`, `2026-11-29_J4091_CHIEF.md`), one-film `STUDIO_PLAYBOOK.md` §9 exception, queue job `J4094` (sole remaining Germs repair for parent `J4079`). £0 spend, 0 credits.
+- **Pre-change check (`11:02Z`):** `npm run lint:package` PASS (0 errors; `_C92tIJCk8A` skipped as already-public long).
+- **Fresh baseline & pre-save visual check (`11:03Z–11:08Z`, CDP `9460`, `UCXp7HkBIl1LgaznXuZHJyRg`, `~/bin/desk-lock studio`):** Fresh baseline matched `2026-11-29_J4091_receipts.json` exactly (zero drift). Before saving, staged Layout 1 unsaved and inspected actual rendered Studio Video thumbnail and Subscribe circle across 20 paused seeks (`358.542–364.541 s`: endpoints, `INVISIBLE`/dissolve/end-card transitions, and every 0.5 s) plus 4× zoom on the Video/`History of Science` margin: zero overlap with flask #2, `INVISIBLE`, end-card words, or between elements.
+- **Saved & reload-verified (`11:08:47Z` save, `11:09:00Z–11:09:04Z` full reload):** Saved end screen only (zero test-reset prompt). Reload confirmed: `startMs = 358542`, `endMs = 364541`, `durationMs = 5999` (`5:58:13–6:04:13`); optional playlist `PLEbpfUzWzcXU` removed; 2 elements persisted — fixed related Video `AL_-qlWko_g` (`12575220324627375201`, `left 0.022807017, top 0.13084112, width 0.322807`) and Subscribe (`12575220324627375708`, `left 0.022807017, top 0.5490654, width 0.15438597`); `Public`, `Not Made for Kids = true`, `Altered = Yes`, Paid promotion UI radios both unset (read-only, untouched; J4090), `hasTestReport = false`, all other metadata unchanged.
+- **Post-session `npm run channel:audit` (`11:09Z`):** `PASS  long  _C92tIJCk8A  public  How Did We Discover Germs?` · `80 videos, 0 errors.`
+- **Evidence:** `00_Brand/Channel-Setup/audits/live_fixes/2026-11-29_J4094.md`, `2026-11-29_J4094_receipts.json`, and `j4094_screenshots/001__C92tIJCk8A_*.jpg`. Parked for elected Chief acceptance and closure of parent `J4079`.
