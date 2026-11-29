@@ -1,0 +1,361 @@
+{
+  "job": "J4053",
+  "parentJob": "J4052",
+  "parentPr": 826,
+  "channelId": "UCXp7HkBIl1LgaznXuZHJyRg",
+  "studioCdpPort": 9460,
+  "verifiedChannelAtUtc": "2026-11-28T22:13:10Z",
+  "originalJ4052CaptureTimeStatus": "UNVERIFIED \u2014 PR #826 reported ~22:15Z while commit 802b408c completed 2026-11-28T21:44:45Z; no retained J4052 endpoint receipts existed on disk. Replaced with fresh authenticated Studio reads below.",
+  "channelAuditPostStudio": {
+    "readUtc": "2026-11-28T22:25:18Z",
+    "auditedVideos": 80,
+    "errors": 0,
+    "wiyfRnsTfTYScheduleIntact": "2026-12-03 18:00 UK (private)"
+  },
+  "videos": {
+    "YqCWYlv_LCY": {
+      "film": "008",
+      "action": "UPDATED \u2014 added fixed video GHZDsiH7L7A for final 20 s; preserved Subscribe and playlist PLEbpfUzWzcXU",
+      "beforeEdit": {
+        "readUtc": "2026-11-28T22:13:21Z",
+        "visibility": "Visibility Public",
+        "notMadeForKids": true,
+        "madeForKids": false,
+        "alteredContentYes": true,
+        "paidPromotionNo": true,
+        "paidPromotionYes": false,
+        "hasViewTestReport": true
+      },
+      "beforeEndscreen": {
+        "readUtc": "2026-11-28T22:15:44Z",
+        "startMs": 519625,
+        "elements": [
+          {
+            "id": "17709380569483481576",
+            "offsetMs": 0,
+            "durationMs": 20000,
+            "left": 0.022807017,
+            "top": 0.13084112,
+            "width": 0.322807,
+            "type": "playlist",
+            "targetPlaylistId": "PLEbpfUzWzcXU"
+          },
+          {
+            "id": "17709380569483481447",
+            "offsetMs": 0,
+            "durationMs": 20000,
+            "left": 0.822807,
+            "top": 0.13084112,
+            "width": 0.15438597,
+            "type": "subscribe"
+          }
+        ]
+      },
+      "savedUtc": "2026-11-28T22:23:09Z",
+      "afterEdit": {
+        "readUtc": "2026-11-28T22:23:16Z",
+        "visibility": "Visibility Public",
+        "notMadeForKids": true,
+        "madeForKids": false,
+        "alteredContentYes": true,
+        "paidPromotionNo": true,
+        "paidPromotionYes": false,
+        "hasViewTestReport": true
+      },
+      "afterEndscreen": {
+        "readUtc": "2026-11-28T22:23:20Z",
+        "endpointUtc": "2026-11-28T22:23:09Z",
+        "startMs": 519625,
+        "elements": [
+          {
+            "id": "17709380569483481576",
+            "offsetMs": 0,
+            "durationMs": 20000,
+            "left": 0.022807017,
+            "top": 0.13084112,
+            "width": 0.322807,
+            "type": "playlist",
+            "targetPlaylistId": "PLEbpfUzWzcXU"
+          },
+          {
+            "id": "17709380569483481447",
+            "offsetMs": 0,
+            "durationMs": 20000,
+            "left": 0.822807,
+            "top": 0.13084112,
+            "width": 0.15438597,
+            "type": "subscribe"
+          },
+          {
+            "id": "10641360598926817722",
+            "offsetMs": 0,
+            "durationMs": 20000,
+            "left": 0.654386,
+            "top": 0.524545,
+            "width": 0.322807,
+            "type": "video",
+            "targetVideoId": "GHZDsiH7L7A",
+            "videoType": "VIDEO_TYPE_FIXED"
+          }
+        ]
+      },
+      "testResetPromptSeen": false,
+      "screenshots": [
+        "00_Brand/Channel-Setup/audits/live_fixes/j4053_screenshots/008_YqCWYlv_LCY_final20s_strip.jpg",
+        "00_Brand/Channel-Setup/audits/live_fixes/j4053_screenshots/008_YqCWYlv_LCY_after_endscreen.jpg"
+      ]
+    },
+    "wiyfRnsTfTY": {
+      "film": "009",
+      "action": "UPDATED \u2014 added fixed video YqCWYlv_LCY for final 20 s; preserved Subscribe, playlist PLEbpfUzWzcXU, and private schedule 2026-12-03 18:00 UK",
+      "beforeEdit": {
+        "readUtc": "2026-11-28T22:13:44Z",
+        "visibility": "Visibility Scheduled",
+        "notMadeForKids": true,
+        "madeForKids": false,
+        "alteredContentYes": true,
+        "paidPromotionNo": true,
+        "paidPromotionYes": false,
+        "hasViewTestReport": false
+      },
+      "beforeEndscreen": {
+        "readUtc": "2026-11-28T22:15:58Z",
+        "startMs": 498933,
+        "elements": [
+          {
+            "id": "13311491767533290494",
+            "offsetMs": 0,
+            "durationMs": 20000,
+            "left": 0.022807017,
+            "top": 0.5490654,
+            "width": 0.15438597,
+            "type": "subscribe"
+          },
+          {
+            "id": "13311491767533291455",
+            "offsetMs": 0,
+            "durationMs": 20000,
+            "left": 0.654386,
+            "top": 0.52492213,
+            "width": 0.322807,
+            "type": "playlist",
+            "targetPlaylistId": "PLEbpfUzWzcXU"
+          }
+        ]
+      },
+      "savedUtc": "2026-11-28T22:23:45Z",
+      "afterEdit": {
+        "readUtc": "2026-11-28T22:23:51Z",
+        "visibility": "Visibility Scheduled",
+        "notMadeForKids": true,
+        "madeForKids": false,
+        "alteredContentYes": true,
+        "paidPromotionNo": true,
+        "paidPromotionYes": false,
+        "hasViewTestReport": false
+      },
+      "afterEndscreen": {
+        "readUtc": "2026-11-28T22:23:55Z",
+        "endpointUtc": "2026-11-28T22:23:45Z",
+        "startMs": 498933,
+        "elements": [
+          {
+            "id": "13311491767533290494",
+            "offsetMs": 0,
+            "durationMs": 20000,
+            "left": 0.022807017,
+            "top": 0.5490654,
+            "width": 0.15438597,
+            "type": "subscribe"
+          },
+          {
+            "id": "13311491767533291455",
+            "offsetMs": 0,
+            "durationMs": 20000,
+            "left": 0.654386,
+            "top": 0.52492213,
+            "width": 0.322807,
+            "type": "playlist",
+            "targetPlaylistId": "PLEbpfUzWzcXU"
+          },
+          {
+            "id": "7795823467320628027",
+            "offsetMs": 0,
+            "durationMs": 20000,
+            "left": 0.022807017,
+            "top": 0.13084112,
+            "width": 0.322807,
+            "type": "video",
+            "targetVideoId": "YqCWYlv_LCY",
+            "videoType": "VIDEO_TYPE_FIXED"
+          }
+        ]
+      },
+      "scheduleVerifiedViaChannelAudit": "2026-12-03 18:00 UK",
+      "testResetPromptSeen": false,
+      "screenshots": [
+        "00_Brand/Channel-Setup/audits/live_fixes/j4053_screenshots/009_wiyfRnsTfTY_final20s_strip.jpg",
+        "00_Brand/Channel-Setup/audits/live_fixes/j4053_screenshots/009_wiyfRnsTfTY_after_endscreen.jpg"
+      ]
+    },
+    "GHZDsiH7L7A": {
+      "film": "004",
+      "action": "UPDATED \u2014 extended all 3 existing elements from 5999 ms (startMs 518701) to 20000 ms (startMs 504700); preserved every element ID and target; repositioned video AL_-qlWko_g from bottom-left (left 0.0228, top 0.5249, where it clipped DI of DISCOVERY) to top-right (left 0.6544, top 0.1308) with demonstrable full clearance of History of Science / DISCOVERY. WONDER. PROOF.",
+      "beforeEdit": {
+        "readUtc": "2026-11-28T22:14:07Z",
+        "visibility": "Visibility Public",
+        "notMadeForKids": true,
+        "madeForKids": false,
+        "alteredContentYes": true,
+        "paidPromotionNo": true,
+        "paidPromotionYes": false,
+        "hasViewTestReport": false
+      },
+      "beforeEndscreen": {
+        "readUtc": "2026-11-28T22:16:13Z",
+        "startMs": 518701,
+        "elements": [
+          {
+            "id": "12575220324627375708",
+            "offsetMs": 0,
+            "durationMs": 5999,
+            "left": 0.822807,
+            "top": 0.5490654,
+            "width": 0.15438597,
+            "type": "subscribe"
+          },
+          {
+            "id": "12575220324627375201",
+            "offsetMs": 0,
+            "durationMs": 5999,
+            "left": 0.022807017,
+            "top": 0.52492213,
+            "width": 0.322807,
+            "type": "video",
+            "targetVideoId": "AL_-qlWko_g",
+            "videoType": "VIDEO_TYPE_FIXED"
+          },
+          {
+            "id": "16665338703274877365",
+            "offsetMs": 0,
+            "durationMs": 5999,
+            "left": 0.022807017,
+            "top": 0.13084112,
+            "width": 0.322807,
+            "type": "playlist",
+            "targetPlaylistId": "PLEbpfUzWzcXU"
+          }
+        ]
+      },
+      "savedUtc": "2026-11-28T22:24:22Z",
+      "afterEdit": {
+        "readUtc": "2026-11-28T22:24:28Z",
+        "visibility": "Visibility Public",
+        "notMadeForKids": true,
+        "madeForKids": false,
+        "alteredContentYes": true,
+        "paidPromotionNo": true,
+        "paidPromotionYes": false,
+        "hasViewTestReport": false
+      },
+      "afterEndscreen": {
+        "readUtc": "2026-11-28T22:24:32Z",
+        "endpointUtc": "2026-11-28T22:24:22Z",
+        "startMs": 504700,
+        "elements": [
+          {
+            "id": "12575220324627375708",
+            "offsetMs": 0,
+            "durationMs": 20000,
+            "left": 0.822807,
+            "top": 0.5490654,
+            "width": 0.15438597,
+            "type": "subscribe"
+          },
+          {
+            "id": "12575220324627375201",
+            "offsetMs": 0,
+            "durationMs": 20000,
+            "left": 0.654386,
+            "top": 0.13084112,
+            "width": 0.322807,
+            "type": "video",
+            "targetVideoId": "AL_-qlWko_g",
+            "videoType": "VIDEO_TYPE_FIXED"
+          },
+          {
+            "id": "16665338703274877365",
+            "offsetMs": 0,
+            "durationMs": 20000,
+            "left": 0.022807017,
+            "top": 0.13084112,
+            "width": 0.322807,
+            "type": "playlist",
+            "targetPlaylistId": "PLEbpfUzWzcXU"
+          }
+        ]
+      },
+      "testResetPromptSeen": false,
+      "screenshots": [
+        "00_Brand/Channel-Setup/audits/live_fixes/j4053_screenshots/004_GHZDsiH7L7A_final20s_strip.jpg",
+        "00_Brand/Channel-Setup/audits/live_fixes/j4053_screenshots/004_GHZDsiH7L7A_after_endscreen.jpg"
+      ]
+    },
+    "_C92tIJCk8A": {
+      "film": "001",
+      "action": "NO-OP / STOPPED FOR CHIEF REVIEW \u2014 demonstrable layout conflict prevents extending 3 elements to full final 20 s (5:44:13-6:04:13) without obscuring active teaching montage, top-right teach labels (INVISIBLE at 5:45 & 5:59, A MAP at 5:50), swan-neck flask hero object (5:55 & 5:59), and 6:00-6:04:13 brown end-card text (where existing bottom-left AL_-qlWko_g already clips DI of DISCOVERY). No Studio edit made.",
+      "beforeEdit": {
+        "readUtc": "2026-11-28T22:14:30Z",
+        "visibility": "Visibility Public",
+        "notMadeForKids": true,
+        "madeForKids": false,
+        "alteredContentYes": true,
+        "paidPromotionNo": false,
+        "paidPromotionYes": false,
+        "hasViewTestReport": false
+      },
+      "beforeEndscreen": {
+        "readUtc": "2026-11-28T22:16:27Z",
+        "startMs": 358542,
+        "elements": [
+          {
+            "id": "12575220324627375708",
+            "offsetMs": 0,
+            "durationMs": 5999,
+            "left": 0.822807,
+            "top": 0.5490654,
+            "width": 0.15438597,
+            "type": "subscribe"
+          },
+          {
+            "id": "12575220324627375201",
+            "offsetMs": 0,
+            "durationMs": 5999,
+            "left": 0.022807017,
+            "top": 0.52492213,
+            "width": 0.322807,
+            "type": "video",
+            "targetVideoId": "AL_-qlWko_g",
+            "videoType": "VIDEO_TYPE_FIXED"
+          },
+          {
+            "id": "16665338703274877365",
+            "offsetMs": 0,
+            "durationMs": 5999,
+            "left": 0.022807017,
+            "top": 0.13084112,
+            "width": 0.322807,
+            "type": "playlist",
+            "targetPlaylistId": "PLEbpfUzWzcXU"
+          }
+        ]
+      },
+      "afterEndscreen": null,
+      "studioPaidPromotionNote": "Read-only /edit check at 2026-11-28T22:14:30Z observed both VIDEO_PAID_PRODUCT_PLACEMENT_NO and VIDEO_PAID_PRODUCT_PLACEMENT_NOTIFY aria-checked=false (unset in Studio UI; Data API hasPaidProductPlacement=false). Left untouched per J4053 scope.",
+      "screenshots": [
+        "00_Brand/Channel-Setup/audits/live_fixes/j4053_screenshots/001__C92tIJCk8A_final20s_strip_conflict.jpg",
+        "00_Brand/Channel-Setup/audits/live_fixes/j4053_screenshots/001__C92tIJCk8A_before_endscreen_conflict.jpg"
+      ]
+    }
+  }
+}
