@@ -42,7 +42,7 @@ A stage is done only when its check prints PASS **and the agent pastes that outp
 
 | Stage | Must PASS | Then |
 |---|---|---|
-| Topic | `public_search.py` evidence saved; `neighbours.py` gate PASS (**≥ 3 education videos with 1M+ views** on the topic — TED-Ed, Kurzgesagt, Khan Academy, SciShow, Veritasium, Crash Course, etc.; TED-Ed/TED preferred); title/description/tags use their subject words, never channel names; not a subject that already has a long | Claude and Grok pick on the desk |
+| Topic | `public_search.py` evidence saved; `neighbours.py` gate PASS (**≥ 3 education videos with 1M+ views** on the topic — TED-Ed, Kurzgesagt, Khan Academy, SciShow, Veritasium, Crash Course, etc.; TED-Ed/TED preferred); title/description/tags use their subject words, never channel names; not a subject that already has a long; same-fortnight crowding counted (vidIQ search, last 14 days: near-identical new uploads, their channel sizes and views) and the less crowded topic or angle preferred, never dropped on crowding alone (Ben, 29 Nov 2026) | Claude and Grok pick on the desk |
 | Long script | `npm run review:script` ≥ 90 and `npm run gate:episode` | Claude signs off on the desk |
 | Every VO take | `vo_check.py` (word diff, loudness, pace, first minute) | Claude reviews; Ben hears it in the final film |
 | Each Short | `gate_shorts_open.py check` | Ben watches on his phone (final package) |
