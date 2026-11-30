@@ -187,3 +187,63 @@ structure check passed; tracked-file private-network scan clean; staged
 whitespace clean. All nineteen carried file bytes and modes match their
 original inputs; Python probes parse. No secrets, account addresses or
 private network details were added. No film or production-tool file changes.
+
+## J4215 batch 4 — 30 November 2026
+
+Gemini, elected acting Chief (relay rechecked before each merge). Preparation
+only; J3532 remains held, the 1 December window remains cancelled, and no
+history rewrite, writer freeze, force-push, Support submission, spend,
+generation or production stage advancement is authorized.
+
+Live reconciliation of batch 3: independently verified all 19 carried files on
+PR849 (`a97940e2db63fd3eb6c1a80e4c6f749f23e84482`) byte-and-mode identical to
+the live source PR heads, verified privacy cleanliness and green CI, and merged
+PR849 to `main` at `b964f92ff72bf5a4326e35cb2fe90102b7caaa0d` (30 Nov 22:43Z).
+Verified exact heads and closed PR673 (`d61972b2`), PR674 (`6f342cbc`), PR678
+(`e93bf01e`) and PR679 (`aa75d7aa`) unmerged on 30 Nov 22:44Z; verified all four
+source branches remain retained on `origin` at their exact pinned commits.
+PR844's separate merge (`e5658bcf`) still leaves J4212's required current-head
+(`44cbd78a`) amendment outstanding; original PR561 pin `3a47bd83` and all 58
+mapped inputs remain unchanged.
+
+Reviewed the next chronological group — **PR682, PR683, PR684, PR685, PR689,
+PR690 and PR692** — against `main` (`b964f92f`). All seven are owner-authored,
+same-repository, base `main`. Exact heads, tree OIDs, NUL-delimited tree
+inventory SHA-256 hashes, diff bases and per-file mode/blob/byte/SHA-256 pins
+for all 131 changed file entries are recorded in
+[BATCH4_REVIEW_PINS.json](J4215_2026-11-30/BATCH4_REVIEW_PINS.json).
+
+| PR and exact head | Decision and preservation | Next action |
+|---|---|---|
+| [682](https://github.com/TheLaughingGod1986/history-of-science/pull/682) `5dfb7504ebc9148bbaef7d7bb4d4ae627b01a871` | **RETAIN OPEN / FIX.** All 30 changed files (HOS 122/123 baseline drafts) are absent from `main` and overlap PR683/PR684. Old `contract` CI failed on a stale `008` schedule on its base, not its own files, but baseline drafts must not merge over refined reviews. Retain `macbook/J3182` and pins. | Carry reconciled with PR683/PR684 only after their specific fixes below; do not close until preservation is verified. |
+| [683](https://github.com/TheLaughingGod1986/history-of-science/pull/683) `6c2f802a8ad5fc0144e9de4287941e6318eb4a58` | **RETAIN OPEN / FIX.** Keep all 18 changed files (HOS 122 *Why Do We Sneeze?*). Claims 7 strictly on-topic education neighbours ≥1M, but 6 of the 7 are broad respiratory/immune/pandemic/lungs/germs overview videos; only 1 (`Veritasium` 2.38M *The Sun Sneeze Gene*) is strictly on sneezing (other sneeze education rows are under 1M). The 96.4/100 GO is not accepted. Retain `macbook/J3185` and pins. | Reclassify broad overview rows as adjacent references, verify sneezing-specific neighbour evidence and current 30 Nov vidIQ/busyness/English-market gates, then reconcile with PR682 on a green base. |
+| [684](https://github.com/TheLaughingGod1986/history-of-science/pull/684) `3d24d36ff23948d96f64e27ace41e2186698f35e` | **RETAIN OPEN / FIX.** Keep all 18 changed files (HOS 123 *Why Does Hair Turn Grey?*). Claims 3 strictly on-topic education neighbours ≥1M, but all 3 (`TED-Ed` 5.44M, `SciShow` 1.13M, `Be Smart` 1.07M) are general hair-growth/distribution videos rather than grey hair; grey-hair education rows in `neighbours.json` are all under 1M (`SciShow` 635k/413k, `SciShow Kids` 199k), and cited `public_search.json` 1M+ rows are kids/podcast/wellness channels. The 96.2/100 GO is not accepted. Retain `gemini/J3186` and pins. | Reclassify general hair rows as adjacent, gather valid grey-hair neighbour evidence plus current 30 Nov vidIQ/busyness/English-market gates, then reconcile with PR682 on a green base. |
+| [685](https://github.com/TheLaughingGod1986/history-of-science/pull/685) `202ae2084688eb208c7a1a6fabcb24813880b086` | **MERGED** at `38e92620fbb59619d08317e51b06c48d048a023b`, 30 Nov 22:47Z. Preserves the dated 20 Nov read-only live listing check (`00_Brand/Channel-Setup/audits/live_fixes/2026-11-20.md`). Independent cross-check against `orbit-with-ben/05_Analytics/hos/snapshots/2026-11-19.json` confirms 69 rows, 40 public (7 longs + 33 Shorts) and 6 scheduled (1 long + 5 Shorts). Accepts an historical audit record only, not a fresh Studio read or new film PASS. Source branch `macbook/J3184` retained at `202ae208`. | Complete. |
+| [689](https://github.com/TheLaughingGod1986/history-of-science/pull/689) `300c972e6bd450e3104c23b1dfe20f6e7f075ee6` | **RETAIN OPEN / FIX.** All 30 changed files (HOS 124/125 baseline drafts) are absent from `main` and overlap PR690/PR692. Baseline `TOPIC.md` files also omit the 19 Nov 16–19 s Shorts house lock added in PR690/PR692. Retain `claudecode/J3203` and pins. | Carry reconciled with PR690/PR692 only after their specific fixes below; do not merge baseline over refined reviews or close before verified preservation. |
+| [690](https://github.com/TheLaughingGod1986/history-of-science/pull/690) `efdeefec2e56e5c6b762851b3d9f70116f1cf9c3` | **RETAIN OPEN / FIX.** Keep all 17 changed files (HOS 124 *Why Is the Ocean Salty?*). Claims 9 education neighbours ≥1M passing the gate, but 8 are broad ocean/water-origin/water-cycle videos (`MinuteEarth` 8.35M, `TED-Ed` 3.71M/2.95M/2.33M/1.84M/1.71M, `TEDx` 3.38M, `Khan Academy` 1.07M) and 1 (`TED-Ed` 1.19M) is tangential desalination; actual salty-ocean education rows are all under 1M (`SciShow` 422k, `MinuteEarth` 355k, `NatGeo` 314k). The 95.2/100 GO is not accepted. Retain `macbook/J3213` and pins. | Correct neighbour classification to salty-ocean evidence, complete current 30 Nov vidIQ/busyness/English-market gates, then reconcile with PR689 on a green base. |
+| [692](https://github.com/TheLaughingGod1986/history-of-science/pull/692) `ce20e330d09681d85dd33ec716871ba3050df4bd` | **RETAIN OPEN / FIX.** Keep all 17 changed files (HOS 125 *What Causes the Tides?*). Unlike PR683/PR684/PR690, its 20 Nov neighbour distinction is supported: 4 strictly on-topic tides education rows ≥1M (`PBS Space Time` 2.13M, `CrashCourse` 2.01M, `minutephysics` 1.79M and 1.05M) plus `TED-Ed` 605k, separated from 2 broader oceanography rows, with S01 title disambiguation and 16–19 s Shorts rules applied. Cannot merge as a current locked GO because CI `contract` failed on its stale base, it overlaps PR689, and it lacks current 30 Nov vidIQ/busyness/English-market measurements. Retain `macbook/J3214` and pins. | Preserve the supported neighbour and physics refinements, add current 30 Nov three-number vidIQ and English-market measurements, rebase onto green `main`, and reconcile with PR689 before lock/carry. |
+
+All six retained topic PRs remain pre-30-Nov drafts/reviews without the measured
+vidIQ monthly search volume (≥10k), competition (≤50), 7-day English long-video
+busyness lane check (≤3/day and no 100k+ channel long in 7 days), or
+English-market qualification required by current `studio/RULES.md` before any
+new topic lock. All scientific and historical claims stay UNVERIFIED; no WIP or
+film stage advances.
+
+Fresh live inventory after PR849 merge, PR673/PR674/PR678/PR679 closures and
+PR685 merge: **51 ordinary open PRs plus protected PR180**, recorded in
+[BATCH4_INVENTORY.json](J4215_2026-11-30/BATCH4_INVENTORY.json). Of those 51
+ordinary open PRs, **9** have explicit `RETAIN OPEN / FIX` dispositions
+(PR659, PR660, PR661, PR682, PR683, PR684, PR689, PR690, PR692) and **42**
+await first disposition review. Next chronological unreviewed PR is **706**
+(HOS 126/127 backlog, noting HOS 127 already partially exists on `main`),
+followed by **707** (HOS 126 review) and **709** (`J3258` upload hook).
+J4215 is **not complete**; resume this same job with refreshed heads and do not
+create duplicate sweeps. PR180 is untouched.
+
+Batch 4 validation: PR685 current-main integration `check_all.sh` **ALL CHECKS
+PASS**, `tests/test_no_private_network.py` **5 tests OK**, `channel_check.py`
+passed, staged diff whitespace clean. This Batch 4 record PR verified with
+`check_all.sh`, `tests/test_no_private_network.py`, `channel_check.py`, and
+`git diff --cached --check`. No secrets, personal email addresses or private
+network details added; no film or production-tool files modified.
