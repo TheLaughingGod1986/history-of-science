@@ -1,0 +1,65 @@
+{
+  "video": {
+    "sha256": "3e21b51f9314df661b1556fc94ac313a6a73830a66c04ddfb59d33a8e2731dac",
+    "matches_prior": true,
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "width": 952,
+          "height": 1692,
+          "sample_aspect_ratio": "1:1",
+          "display_aspect_ratio": "238:423",
+          "avg_frame_rate": "30/1"
+        }
+      ],
+      "format": {
+        "duration": "17.100000"
+      }
+    }
+  },
+  "nas_video": {
+    "sha256": "3e21b51f9314df661b1556fc94ac313a6a73830a66c04ddfb59d33a8e2731dac",
+    "matches_prior": true,
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "width": 952,
+          "height": 1692,
+          "sample_aspect_ratio": "1:1",
+          "display_aspect_ratio": "238:423",
+          "avg_frame_rate": "30/1"
+        }
+      ],
+      "format": {
+        "duration": "17.100000"
+      }
+    }
+  },
+  "source": {
+    "sha256": "357e8de3e9c771ef212fb01ee0a6052ebfedbc0de0ad9794270f5ff2128a5b44",
+    "matches_prior": true,
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "width": 1280,
+          "height": 720,
+          "avg_frame_rate": "24/1"
+        }
+      ],
+      "format": {
+        "duration": "5.083008"
+      }
+    }
+  },
+  "current_validator_error": "square source pixels required",
+  "perception": {
+    "heard": false,
+    "watched": false
+  }
+}
