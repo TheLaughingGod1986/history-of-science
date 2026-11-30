@@ -247,3 +247,77 @@ passed, staged diff whitespace clean. This Batch 4 record PR verified with
 `check_all.sh`, `tests/test_no_private_network.py`, `channel_check.py`, and
 `git diff --cached --check`. No secrets, personal email addresses or private
 network details added; no film or production-tool files modified.
+
+## J4215 batch 5 — 30 November 2026
+
+Gemini, elected acting Chief (relay rechecked before merge and closures).
+Preparation only; J3532 remains held, the 1 December window remains cancelled,
+and no history rewrite, writer freeze, force-push, Support submission, spend,
+generation or production stage advancement is authorized.
+
+Live inventory before Batch 5 closures: **51 ordinary open PRs plus protected
+PR180** against `main` (`c6cf1fa9`, after PR850 merged Batch 4), recorded in
+[BATCH5_INVENTORY.json](J4215_2026-11-30/BATCH5_INVENTORY.json). Reviewed the
+next chronological group of **14 PRs** — **PR706, PR707, PR709, PR724, PR726,
+PR727, PR728, PR729, PR733, PR734, PR735, PR739, PR740 and PR741** — all
+owner-authored, same-repository, base `main`. Exact heads, tree OIDs,
+NUL-delimited tree inventory SHA-256 hashes, diff bases and per-file
+mode/blob/byte/SHA-256 pins for all **290 changed file entries** are recorded in
+[BATCH5_REVIEW_PINS.json](J4215_2026-11-30/BATCH5_REVIEW_PINS.json).
+
+### Superseded PRs authorized to close unmerged after this record lands (branches retained)
+
+| PR and exact head | Supported disposition after this record lands | Preservation and verification |
+|---|---|---|
+| [709](https://github.com/TheLaughingGod1986/history-of-science/pull/709) `dc74a87cd2070d4455d175a801e566253cf3a241` | **CLOSE UNMERGED (superseded by PR835 `25aa48f4` on `main`).** `youtube-package-upload.ts` and `youtube-package.ts` are byte-for-byte identical to `origin/main`; `channel-youtube.ts` already carries the identical functional `youtubeAccessToken(_packageDir?: string)` and `uploadFor(_packageDir: string)` hooks from PR835 (`33e97ef9`); `studio-core/CORE_FILES.json` on `main` already includes both updated hashes plus 7 newer core files (merging PR709 would conflict and regress `CORE_FILES.json`). | Retain `cursor/J3258-upload-hook` at `dc74a87c` and all 4 pinned files. |
+| [706](https://github.com/TheLaughingGod1986/history-of-science/pull/706) `4c502bb153672a73cd6746bf04c3531b09b4bd82` | **CLOSE UNMERGED (superseded).** Its 15 HOS 127 baseline files are superseded by `main` (27 files, script v02 locked in PR778 `9da56791`, facts audited `09567d14`, unified J3734 lineup `b3047e90`; merging PR706 would conflict/regress 127). Its 15 HOS 126 baseline files are covered and refined in open PR707 (`15a974f7`: 10 identical + 5 corrected for `studio/plan.json` status and Thumb A §2.5 title-word non-repetition + 2 review sheets). | Retain `gemini/J3245-hos-topics-126-127` at `4c502bb1` and all 30 pinned files. |
+| [724](https://github.com/TheLaughingGod1986/history-of-science/pull/724) `3637b77f869049d464bf846d3d00e26f2964b0a9` | **CLOSE UNMERGED (superseded).** Its 15 HOS 128 baseline files are superseded by `main` (42 files, script v03 locked in PR762 `22fac761`, facts audited `6f0ff4a3`, J3734 £0 pre-build `b3047e90`; merging PR724 would conflict/regress 128). Its 15 HOS 129 baseline files are covered and refined in open PR727 (`f8b443d1`: 9 identical + 6 refined with 16–19 s Shorts precedence, neighbour transparency and guardrails + 2 review sheets). | Retain `macbook/J3270` at `3637b77f` and all 30 pinned files. |
+| [726](https://github.com/TheLaughingGod1986/history-of-science/pull/726) `a75f78fa7f25da3de445e48865436b227934d4b6` | **CLOSE UNMERGED (superseded).** All 30 baseline files (15 HOS 130 + 15 HOS 131) are covered and refined in open PR728 (`eceb63df`, keeping all 10 original queries + adding an 11th + Thumb A §2.5 and 16–19 s fixes + 2 review sheets) and open PR729 (`89f3409d`, S02 title collision fix + Thumb C §2.5 and 16–19 s fixes + 2 review sheets). | Retain `macbook/J3348` at `a75f78fa` and all 30 pinned files. |
+| [733](https://github.com/TheLaughingGod1986/history-of-science/pull/733) `bf0557c8583e544bc9c349c00201f31083d0fd2c` | **CLOSE UNMERGED (superseded).** All 30 baseline files (15 HOS 132 + 15 HOS 133) are covered and refined in open PR735 (`22ad7298`) and open PR734 (`cb3b3dbd`). | Retain `gemini/J3408-hos-132-133` at `bf0557c8` and all 30 pinned files. |
+| [739](https://github.com/TheLaughingGod1986/history-of-science/pull/739) `3cb2234f24a25e4249c24279b9c717837e8f0284` | **CLOSE UNMERGED (superseded).** All 30 baseline files (15 HOS 134 + 15 HOS 135) are covered and refined in open PR740 (`5a48feeb`) and open PR741 (`1252e67f`). | Retain `gemini/J3458-hos-134-135` at `3cb2234f` and all 30 pinned files. |
+
+### Refined topic review PRs retained open for 30 Nov gate qualification
+
+Unlike Batch 1/4's misclassified topic reviews (PR660/661/683/684/690), all eight
+refined topic PRs below (`PR707`, `PR727`, `PR728`, `PR729`, `PR734`, `PR735`,
+`PR740`, `PR741`) preserve genuine 21–24 Nov `neighbours.py` PASSes (with
+off-topic rows transparently noted where present), apply the 19 Nov 16–19 s
+Shorts house rules, and keep all 12 `status.json` stages `todo`. However, each
+records a pre-30-Nov `Rule-E GO` verdict without the mandatory **30 Nov 2026
+`studio/RULES.md` three-number vidIQ score** (measured monthly search ≥10k,
+competition ≤50, 7-day English long-video busyness ≤3/day and no 100k+ channel
+long in 7 days) and **English-market qualification** (`US/UK/CA/AU/IE/NZ` among
+vidIQ top markets). Consistent with PR692 in Batch 4, none is merged as a current
+locked GO; all eight stay open with exact pins and retained branches.
+
+| PR and exact head | Decision and preservation | Specific fix required before lock or carry |
+|---|---|---|
+| [707](https://github.com/TheLaughingGod1986/history-of-science/pull/707) `15a974f774ab775aa20e1e8ea582e201ac4f33a8` | **RETAIN OPEN / FIX.** Keep all 17 files (HOS 126 *What Is the Higgs Boson?*). Supported 21 Nov neighbours: 11 strictly on-topic edu ≥1M (incl. 2 `TED-Ed`), 0 off-topic. Retain `gemini/J3263` and pins. | Rebase onto green `main` (old `contract` CI failed on stale base) and add current 30 Nov vidIQ volume/competition, 7-day busyness and English-market qualification. |
+| [727](https://github.com/TheLaughingGod1986/history-of-science/pull/727) `f8b443d1355476eb134a86458027102a9c5388a0` | **RETAIN OPEN / FIX.** Keep all 17 files (HOS 129 *How Was the Microwave Invented?*). Supported 22 Nov neighbours: 3 strictly on-topic edu ≥1M (`Tom Scott` 8.96M, `TED-Ed` 2.11M, `SciShow` 1.33M; 3 `<1M` CMB/metaphor rows excluded). Retain `gemini/J3347` and pins. | Add current 30 Nov vidIQ volume/competition, 7-day busyness and English-market qualification before topic lock/carry. |
+| [728](https://github.com/TheLaughingGod1986/history-of-science/pull/728) `eceb63df46da689286d1c659b2252180fdfbcd45` | **RETAIN OPEN / FIX.** Keep all 17 files (HOS 130 *How Does a Nuclear Reactor Work?*). Supported 22 Nov neighbours: 12 raw / 6–9 strictly on-topic edu ≥1M (incl. `Kurzgesagt` 8.22M, `SmarterEveryDay` 7.52M & 3.85M, `TED-Ed` 3.33M; 3 fusion/fallout/hydro rows excluded). Retain `macbook/J3350` and pins. | Cited `enrico fermi` keyword is 9,601/mo (<10k floor); supply primary-phrase 30 Nov vidIQ volume (≥10k) and competition (≤50), plus 7-day busyness and English-market qualification before lock/carry. |
+| [729](https://github.com/TheLaughingGod1986/history-of-science/pull/729) `89f3409d6d2da65219015f4d031707cc18999828` | **RETAIN OPEN / FIX.** Keep all 17 files (HOS 131 *What Is the Theory of Relativity?*). Supported 22 Nov neighbours: 7 raw / 5 strictly on-topic edu ≥1M (`Veritasium` 8.55M, `TED-Ed` 5.92M & 2.73M, `minutephysics` 1.86M, `CrashCourse` 1.45M; 2 riddle/entanglement rows excluded). Retain `macbook/J3351` and pins. | Cites 20 Nov `J3224` vidIQ (`29.5k/mo`, comp `49`); add current 30 Nov 7-day busyness lane check and English-market qualification before lock/carry. |
+| [734](https://github.com/TheLaughingGod1986/history-of-science/pull/734) `cb3b3dbda9f666c1a30306d6202e021b63d3f936` | **RETAIN OPEN / FIX.** Keep all 17 files (HOS 133 *How Was Quantum Physics Discovered?*). Supported 23 Nov neighbours: 13 raw / 9 core + 2 adjacent quantum edu ≥1M (incl. 3 `TED-Ed` ≥1M; 2 off-topic rows excluded). Retain `macbook/J3410` and pins. | Add current 30 Nov vidIQ volume/competition, 7-day busyness and English-market qualification before lock/carry. |
+| [735](https://github.com/TheLaughingGod1986/history-of-science/pull/735) `22ad72984da701c139463e229a3153383090425f` | **RETAIN OPEN / FIX.** Keep all 17 files (HOS 132 *Why Is Glass Transparent?*). 23 Nov neighbours list 4 raw edu ≥1M (`Veritasium` 9.81M, `TED-Ed` 5.03M & 2.03M metallic glass adjacent, `Be Smart` 1.85M; 3 `<1M` off-topic rows excluded). Retain `gemini/J3409` and pins. | Confirm strict topicality of `Veritasium` 9.81M (*The Most Important Material Ever Made*) vs adjacent glass/silicon scope, and add current 30 Nov vidIQ volume/competition, 7-day busyness and English-market qualification before lock/carry. |
+| [740](https://github.com/TheLaughingGod1986/history-of-science/pull/740) `5a48feeb50132568621c507f8d38d66fa1e1e5a1` | **RETAIN OPEN / FIX.** Keep all 17 files (HOS 134 *What Is Antimatter?*). Supported 24 Nov neighbours: 8 strictly on-topic edu ≥1M (incl. `Physics Girl` 13.68M, `Veritasium` 12.55M & 10.83M, `TED-Ed` 1.61M; 1 `<1M` Dirac delta math row excluded). Retain `gemini/J3459` and pins. | Add current 30 Nov vidIQ volume/competition, 7-day busyness and English-market qualification before lock/carry. |
+| [741](https://github.com/TheLaughingGod1986/history-of-science/pull/741) `1252e67f6e9b93215f0e251751e4309d3877fd43` | **RETAIN OPEN / FIX.** Keep all 17 files (HOS 135 *What Is Entropy?*). Supported 24 Nov neighbours: 7 raw / 6 strictly on-topic edu ≥1M (`Veritasium` 31.70M, `TED-Ed` 5.09M & 1.40M, `CrashCourse` 2.05M & 2.03M, `PBS Space Time` 1.27M; 1 adjacent enthalpy row excluded). Retain `macbook/J3460` and pins. | Add current 30 Nov vidIQ volume/competition, 7-day busyness and English-market qualification before lock/carry. |
+
+All scientific and historical claims in these topic drafts remain UNVERIFIED; no
+WIP slot or film stage advances. PR844's separate merge (`e5658bcf`) still leaves
+J4212's required current-head (`44cbd78a`) amendment outstanding; original PR561
+pin `3a47bd83` and all 58 mapped inputs remain unchanged.
+
+Expected live count after this Batch 5 record merges and the six verified
+superseded PRs (`PR709`, `PR706`, `PR724`, `PR726`, `PR733`, `PR739`) close
+unmerged (with all source branches retained): **45 ordinary open PRs plus
+protected PR180** — **17** with explicit `RETAIN OPEN / FIX` dispositions
+(`PR659–661`, `PR682–684`, `PR689–690`, `PR692`, `PR707`, `PR727–729`,
+`PR734–735`, `PR740–741`) and **28 awaiting first disposition review**. Next
+chronological unreviewed PR is **743** (`gemini/J3495-hos-search-2027`),
+followed by **750** (`macbook/J3522`), **752** (`macbook/J3547`), and **761**
+(`gemini/J3630-hos128-review`). J4215 is **not complete**; resume this same job
+with refreshed heads and do not create duplicate sweeps. PR180 is untouched.
+
+Batch 5 validation: `check_all.sh` **ALL CHECKS PASS**,
+`tests/test_no_private_network.py` **OK**, `channel_check.py` passed, and
+`git diff --cached --check` clean. No secrets, personal email addresses or
+private network details added; no film or production-tool files modified.
