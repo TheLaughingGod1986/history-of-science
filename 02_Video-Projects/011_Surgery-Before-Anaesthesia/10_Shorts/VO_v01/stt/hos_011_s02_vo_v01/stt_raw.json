@@ -1,0 +1,548 @@
+{
+  "language_code": "eng",
+  "language_probability": 1.0,
+  "text": "Boston's monument to ether names no discoverer. A Georgia doctor used ether in 1842 without publishing. Four years later, a Boston dentist proved it in public. Four men claimed the credit. The fight ran 20 years, which is why",
+  "words": [
+    {
+      "text": "Boston's",
+      "start": 0.08,
+      "end": 0.64,
+      "type": "word",
+      "logprob": -0.002245366311399266
+    },
+    {
+      "text": " ",
+      "start": 0.64,
+      "end": 0.74,
+      "type": "spacing",
+      "logprob": -0.002806179691106081
+    },
+    {
+      "text": "monument",
+      "start": 0.74,
+      "end": 1.14,
+      "type": "word",
+      "logprob": -0.002806179691106081
+    },
+    {
+      "text": " ",
+      "start": 1.14,
+      "end": 1.2,
+      "type": "spacing",
+      "logprob": -1.311301275563892e-06
+    },
+    {
+      "text": "to",
+      "start": 1.2,
+      "end": 1.3,
+      "type": "word",
+      "logprob": -1.311301275563892e-06
+    },
+    {
+      "text": " ",
+      "start": 1.3,
+      "end": 1.38,
+      "type": "spacing",
+      "logprob": -0.0052522532641887665
+    },
+    {
+      "text": "ether",
+      "start": 1.38,
+      "end": 1.76,
+      "type": "word",
+      "logprob": -0.0052522532641887665
+    },
+    {
+      "text": " ",
+      "start": 1.76,
+      "end": 2.08,
+      "type": "spacing",
+      "logprob": -6.437280717364047e-06
+    },
+    {
+      "text": "names",
+      "start": 2.08,
+      "end": 2.38,
+      "type": "word",
+      "logprob": -6.437280717364047e-06
+    },
+    {
+      "text": " ",
+      "start": 2.38,
+      "end": 2.48,
+      "type": "spacing",
+      "logprob": -8.344646857949556e-07
+    },
+    {
+      "text": "no",
+      "start": 2.48,
+      "end": 2.66,
+      "type": "word",
+      "logprob": -8.344646857949556e-07
+    },
+    {
+      "text": " ",
+      "start": 2.66,
+      "end": 2.72,
+      "type": "spacing",
+      "logprob": -0.0005184260080568492
+    },
+    {
+      "text": "discoverer.",
+      "start": 2.72,
+      "end": 3.34,
+      "type": "word",
+      "logprob": -0.00037994145184877033
+    },
+    {
+      "text": " ",
+      "start": 3.34,
+      "end": 4.24,
+      "type": "spacing",
+      "logprob": -5.722029527532868e-06
+    },
+    {
+      "text": "A",
+      "start": 4.24,
+      "end": 4.3,
+      "type": "word",
+      "logprob": -5.722029527532868e-06
+    },
+    {
+      "text": " ",
+      "start": 4.3,
+      "end": 4.38,
+      "type": "spacing",
+      "logprob": -3.6954811548639555e-06
+    },
+    {
+      "text": "Georgia",
+      "start": 4.38,
+      "end": 4.7,
+      "type": "word",
+      "logprob": -3.6954811548639555e-06
+    },
+    {
+      "text": " ",
+      "start": 4.7,
+      "end": 4.76,
+      "type": "spacing",
+      "logprob": -7.748573807475623e-06
+    },
+    {
+      "text": "doctor",
+      "start": 4.76,
+      "end": 5.26,
+      "type": "word",
+      "logprob": -7.748573807475623e-06
+    },
+    {
+      "text": " ",
+      "start": 5.26,
+      "end": 5.64,
+      "type": "spacing",
+      "logprob": -1.1920928244535389e-07
+    },
+    {
+      "text": "used",
+      "start": 5.64,
+      "end": 5.84,
+      "type": "word",
+      "logprob": -1.1920928244535389e-07
+    },
+    {
+      "text": " ",
+      "start": 5.84,
+      "end": 5.92,
+      "type": "spacing",
+      "logprob": -5.400034933700226e-05
+    },
+    {
+      "text": "ether",
+      "start": 5.92,
+      "end": 6.14,
+      "type": "word",
+      "logprob": -5.400034933700226e-05
+    },
+    {
+      "text": " ",
+      "start": 6.14,
+      "end": 6.18,
+      "type": "spacing",
+      "logprob": -8.344646857949556e-07
+    },
+    {
+      "text": "in",
+      "start": 6.18,
+      "end": 6.28,
+      "type": "word",
+      "logprob": -8.344646857949556e-07
+    },
+    {
+      "text": " ",
+      "start": 6.28,
+      "end": 6.34,
+      "type": "spacing",
+      "logprob": -0.0013708013575524092
+    },
+    {
+      "text": "1842",
+      "start": 6.34,
+      "end": 7.4,
+      "type": "word",
+      "logprob": -1.430510025102194e-06
+    },
+    {
+      "text": " ",
+      "start": 7.4,
+      "end": 7.46,
+      "type": "spacing",
+      "logprob": -3.4570634852570947e-06
+    },
+    {
+      "text": "without",
+      "start": 7.46,
+      "end": 7.72,
+      "type": "word",
+      "logprob": -3.4570634852570947e-06
+    },
+    {
+      "text": " ",
+      "start": 7.72,
+      "end": 7.8,
+      "type": "spacing",
+      "logprob": -2.50339189733495e-06
+    },
+    {
+      "text": "publishing.",
+      "start": 7.8,
+      "end": 8.38,
+      "type": "word",
+      "logprob": -2.351671241740405e-06
+    },
+    {
+      "text": " ",
+      "start": 8.38,
+      "end": 9.12,
+      "type": "spacing",
+      "logprob": -3.576272320060525e-06
+    },
+    {
+      "text": "Four",
+      "start": 9.12,
+      "end": 9.26,
+      "type": "word",
+      "logprob": -3.576272320060525e-06
+    },
+    {
+      "text": " ",
+      "start": 9.26,
+      "end": 9.3,
+      "type": "spacing",
+      "logprob": -3.576278118089249e-07
+    },
+    {
+      "text": "years",
+      "start": 9.32,
+      "end": 9.52,
+      "type": "word",
+      "logprob": -3.576278118089249e-07
+    },
+    {
+      "text": " ",
+      "start": 9.52,
+      "end": 9.6,
+      "type": "spacing",
+      "logprob": -1.1920928244535389e-07
+    },
+    {
+      "text": "later,",
+      "start": 9.6,
+      "end": 10.02,
+      "type": "word",
+      "logprob": -1.2635712961876303e-05
+    },
+    {
+      "text": " ",
+      "start": 10.02,
+      "end": 10.36,
+      "type": "spacing",
+      "logprob": -7.152555099310121e-07
+    },
+    {
+      "text": "a",
+      "start": 10.36,
+      "end": 10.42,
+      "type": "word",
+      "logprob": -7.152555099310121e-07
+    },
+    {
+      "text": " ",
+      "start": 10.42,
+      "end": 10.46,
+      "type": "spacing",
+      "logprob": -7.152555099310121e-07
+    },
+    {
+      "text": "Boston",
+      "start": 10.46,
+      "end": 10.82,
+      "type": "word",
+      "logprob": -7.152555099310121e-07
+    },
+    {
+      "text": " ",
+      "start": 10.82,
+      "end": 10.92,
+      "type": "spacing",
+      "logprob": -7.152555099310121e-07
+    },
+    {
+      "text": "dentist",
+      "start": 10.92,
+      "end": 11.44,
+      "type": "word",
+      "logprob": -7.152555099310121e-07
+    },
+    {
+      "text": " ",
+      "start": 11.44,
+      "end": 11.54,
+      "type": "spacing",
+      "logprob": -5.3881147323409095e-05
+    },
+    {
+      "text": "proved",
+      "start": 11.54,
+      "end": 11.82,
+      "type": "word",
+      "logprob": -5.3881147323409095e-05
+    },
+    {
+      "text": " ",
+      "start": 11.82,
+      "end": 11.86,
+      "type": "spacing",
+      "logprob": 0.0
+    },
+    {
+      "text": "it",
+      "start": 11.86,
+      "end": 11.92,
+      "type": "word",
+      "logprob": 0.0
+    },
+    {
+      "text": " ",
+      "start": 11.92,
+      "end": 11.96,
+      "type": "spacing",
+      "logprob": -1.1920928244535389e-07
+    },
+    {
+      "text": "in",
+      "start": 11.96,
+      "end": 12.06,
+      "type": "word",
+      "logprob": -1.1920928244535389e-07
+    },
+    {
+      "text": " ",
+      "start": 12.06,
+      "end": 12.1,
+      "type": "spacing",
+      "logprob": -3.576278118089249e-07
+    },
+    {
+      "text": "public.",
+      "start": 12.12,
+      "end": 12.64,
+      "type": "word",
+      "logprob": -4.938668780596345e-07
+    },
+    {
+      "text": " ",
+      "start": 12.64,
+      "end": 13.4,
+      "type": "spacing",
+      "logprob": -9.536697689327411e-06
+    },
+    {
+      "text": "Four",
+      "start": 13.4,
+      "end": 13.56,
+      "type": "word",
+      "logprob": -9.536697689327411e-06
+    },
+    {
+      "text": " ",
+      "start": 13.56,
+      "end": 13.64,
+      "type": "spacing",
+      "logprob": -1.1920928244535389e-07
+    },
+    {
+      "text": "men",
+      "start": 13.64,
+      "end": 13.92,
+      "type": "word",
+      "logprob": -1.1920928244535389e-07
+    },
+    {
+      "text": " ",
+      "start": 13.92,
+      "end": 14.02,
+      "type": "spacing",
+      "logprob": -8.535020606359467e-05
+    },
+    {
+      "text": "claimed",
+      "start": 14.02,
+      "end": 14.3,
+      "type": "word",
+      "logprob": -8.535020606359467e-05
+    },
+    {
+      "text": " ",
+      "start": 14.3,
+      "end": 14.34,
+      "type": "spacing",
+      "logprob": -1.1920928244535389e-07
+    },
+    {
+      "text": "the",
+      "start": 14.34,
+      "end": 14.42,
+      "type": "word",
+      "logprob": -1.1920928244535389e-07
+    },
+    {
+      "text": " ",
+      "start": 14.42,
+      "end": 14.46,
+      "type": "spacing",
+      "logprob": -8.344646857949556e-07
+    },
+    {
+      "text": "credit.",
+      "start": 14.46,
+      "end": 14.98,
+      "type": "word",
+      "logprob": -2.8610065458321643e-06
+    },
+    {
+      "text": " ",
+      "start": 14.98,
+      "end": 15.38,
+      "type": "spacing",
+      "logprob": -8.34461570775602e-06
+    },
+    {
+      "text": "The",
+      "start": 15.38,
+      "end": 15.48,
+      "type": "word",
+      "logprob": -8.34461570775602e-06
+    },
+    {
+      "text": " ",
+      "start": 15.48,
+      "end": 15.56,
+      "type": "spacing",
+      "logprob": -8.344646857949556e-07
+    },
+    {
+      "text": "fight",
+      "start": 15.56,
+      "end": 15.78,
+      "type": "word",
+      "logprob": -8.344646857949556e-07
+    },
+    {
+      "text": " ",
+      "start": 15.78,
+      "end": 15.88,
+      "type": "spacing",
+      "logprob": -9.536697689327411e-06
+    },
+    {
+      "text": "ran",
+      "start": 15.88,
+      "end": 16.1,
+      "type": "word",
+      "logprob": -9.536697689327411e-06
+    },
+    {
+      "text": " ",
+      "start": 16.1,
+      "end": 16.18,
+      "type": "spacing",
+      "logprob": -0.002476840978488326
+    },
+    {
+      "text": "20",
+      "start": 16.18,
+      "end": 16.58,
+      "type": "word",
+      "logprob": -5.9604641222676946e-08
+    },
+    {
+      "text": " ",
+      "start": 16.58,
+      "end": 16.68,
+      "type": "spacing",
+      "logprob": -8.344646857949556e-07
+    },
+    {
+      "text": "years,",
+      "start": 16.68,
+      "end": 17.16,
+      "type": "word",
+      "logprob": -3.158759714475915e-05
+    },
+    {
+      "text": " ",
+      "start": 17.16,
+      "end": 17.44,
+      "type": "spacing",
+      "logprob": -3.576278118089249e-07
+    },
+    {
+      "text": "which",
+      "start": 17.44,
+      "end": 17.56,
+      "type": "word",
+      "logprob": -3.576278118089249e-07
+    },
+    {
+      "text": " ",
+      "start": 17.56,
+      "end": 17.62,
+      "type": "spacing",
+      "logprob": 0.0
+    },
+    {
+      "text": "is",
+      "start": 17.62,
+      "end": 17.74,
+      "type": "word",
+      "logprob": 0.0
+    },
+    {
+      "text": " ",
+      "start": 17.74,
+      "end": 17.82,
+      "type": "spacing",
+      "logprob": -3.814689989667386e-06
+    },
+    {
+      "text": "why",
+      "start": 17.82,
+      "end": 18.18,
+      "type": "word",
+      "logprob": -3.814689989667386e-06
+    }
+  ],
+  "transcription_id": "ZPa6Zl2muVvBQzaPs7DE",
+  "audio_duration_secs": 18.24
+}

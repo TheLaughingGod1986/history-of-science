@@ -45,10 +45,18 @@
       "underway": false
     },
     "shorts_vo": {
-      "state": "todo",
+      "state": "doing",
+      "owner": "codex",
+      "since": "2026-11-30",
       "due": "2026-12-05",
-      "owner": "Cursor",
-      "waiting": "Locked v03 Shorts scripts ready; queued behind 128/136 long VO after 30 Nov 10:50Z ElevenLabs reset (long airs on time even if Shorts follow)"
+      "underway": false,
+      "steps": [
+        2,
+        3
+      ],
+      "steps_unit": "recording, automated checks, listening review",
+      "waiting": "Audio-capable listening review and Chief VO PASS; no picture spend before approval",
+      "note": "J3742: S01 16.48 s and S02 18.24 s recorded from locked v03; both pinned-Python vo_check PASS. S02 Scribe digit formatting needs reviewer confirmation; first word 0.08 s. 470 TTS characters, atempo 1.0."
     },
     "picture": {
       "state": "doing",
