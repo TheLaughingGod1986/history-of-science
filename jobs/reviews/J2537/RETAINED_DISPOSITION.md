@@ -138,3 +138,52 @@ An authorized publisher must independently inspect the entire diff and resolve
 the publication restriction before pushing. Then review/merge the carry and
 verify exact heads before any of the five closures. The source branches remain
 untouched. Resume this same job; do not create another sweep.
+
+## J4215 batch 3 — 30 November 2026
+
+Codex, elected acting Chief. Preparation only; J3532 stays held and the
+1 December window remains cancelled. Reviewed the next chronological group,
+PR673, PR674, PR678 and PR679, against main `2ddfaa29`.
+All four are owner-authored and same-repository. Exact heads, API bases,
+complete tree identities and changed-file byte/mode pins are recorded in
+`J4215_2026-11-30/BATCH3_REVIEW_PINS.json`.
+
+Live reconciliation: PR848 merged batch 2 at `2ddfaa29`; PR667–671 were
+closed unmerged on 30 November at 22:05Z. Their conditional preservation
+dispositions are now fulfilled. PR844 was merged separately at `e5658bcf`
+on 30 November 14:46Z, with the original `abc684c2` head. This batch does not
+endorse that merge as satisfying the requested amendment: its evidence still
+offers accepting drift or re-pinning. J4212 must instead keep original PR561
+`3a47bd8322cf890de98d8eaf765e102472498f98` and all 58 mapped inputs, and
+separately inventory current `44cbd78a`, preserving every byte and mode.
+No picture KEEP or live cleanup follows from the existing evidence merge.
+
+| PR and exact head | Supported disposition after this carry lands | Preservation and limits |
+|---|---|---|
+| 673 `d61972b256968051607783a36372524190db9ac2` | Close unmerged after carrying all three J3151 review/reproducer files byte-for-byte. | Preserve `codex/J3151-review` and the exact reviewed integration `f21ab5b9a4f0a2143fb4cb91b1c82822185b1783`. Historical FIX remains valid against that input. No new integration approval. |
+| 674 `6f342cbc391cea224d933b0bd5015e88e37f1a37` | Close unmerged after carrying J3152 DECISION.md and REPAIR_SCOPE.txt byte-for-byte. | Preserve its source branch and full pinned tree including the old HOS009 status file. Do not apply the historical status update over current main: its handoff to J3154 is past; the decision and repair scope preserve that history without reverting the board. |
+| 678 `e93bf01ed9d371528b297a892ce841826393d57e` | Close unmerged after carrying all six J3158 review/probe files byte-for-byte. | Its base is `macbook/J3154`, not `main`. Carry evidence only; retain `codex/J3158` and reviewed input `c2dc9859c1c0242362fa7d611a7dc9de6dca5b12`. No proposal code is carried. |
+| 679 `aa75d7aac172a3f5c69686a97f4d61109315c2df` | Close unmerged after carrying all eight J3163 review/probe files byte-for-byte. | Its base is `macbook/J3154`, not `main`. Retain its source branch and tested input `faa8f75731a91d50b9ce999a4b80c4fa4562fce9`. Historical advisory PASS concerns only that offline repair; it is not current deployment, tariff, activation or music approval. |
+
+Nineteen evidence files are carried unchanged; the twentieth changed file
+(the historical status record) remains pinned on its original branch. All
+source branches and commit-specific review inputs must remain in J4212's
+verified private backup and old-to-new mapping. This overrides only the
+historical requests to leave these evidence PRs unmerged: it does not merge
+any implementation, reopen an allowance, change film status or waive a gate.
+The source probes and findings were read; their reported test results are
+historical, not newly rerun acceptance tests.
+
+Fresh inventory before this carry: **56 ordinary open PRs plus PR180**,
+recorded in `J4215_2026-11-30/BATCH3_INVENTORY.json`. After the four supported
+closures the expected count is **52 ordinary PRs**: three prior topic FIX
+dispositions and 49 awaiting first review. The next chronological unreviewed
+PR is **682**, followed by 683–685. Count any new evidence PR separately
+while open. This job is not complete; resume J4215, not a duplicate sweep.
+PR180 is untouched.
+
+Batch 3 validation: required `check_all.sh` **ALL CHECKS PASS**; channel
+structure check passed; tracked-file private-network scan clean; staged
+whitespace clean. All nineteen carried file bytes and modes match their
+original inputs; Python probes parse. No secrets, account addresses or
+private network details were added. No film or production-tool file changes.
