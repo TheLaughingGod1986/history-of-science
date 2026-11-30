@@ -124,3 +124,17 @@ Batch 2 validation: `check_all.sh` **ALL CHECKS PASS**; private-network tests
 **5 tests, OK**; carried Python probes parse; exact carried bytes/modes and
 all source pins verified; staged whitespace clean. No secrets, account addresses
 or private-network details added.
+
+### Batch 2 publication status
+
+The validated branch is committed locally as `codex/j4215-batch2`. Automatic
+approval review rejected its push because it considered the review/provenance
+payload sensitive and did not establish destination/payload authorization.
+No retry or indirect publication was attempted. No carry PR was opened, and
+PR667–671 remain open: the preservation-before-closure condition is not met.
+Actual remaining count is **63 ordinary open, 62 excluding PR844**; five now
+have conditional dispositions, three remain FIX, and 54 await first review.
+An authorized publisher must independently inspect the entire diff and resolve
+the publication restriction before pushing. Then review/merge the carry and
+verify exact heads before any of the five closures. The source branches remain
+untouched. Resume this same job; do not create another sweep.
