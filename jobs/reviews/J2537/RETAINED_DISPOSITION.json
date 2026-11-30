@@ -78,7 +78,12 @@
       "expected_remaining_excluding_844": 57,
       "unreviewed": 54,
       "next_unreviewed": 673,
-      "complete": false
+      "complete": false,
+      "publication": "blocked_by_automatic_approval_review",
+      "actual_ordinary_open": 63,
+      "actual_remaining_excluding_844": 62,
+      "closures_executed": [],
+      "local_branch": "codex/j4215-batch2"
     }
   ]
 }
