@@ -52,6 +52,38 @@
       "unreviewed": 59,
       "next_unreviewed": 667,
       "complete": false
+    },
+    {
+      "date": "2026-11-30",
+      "agent": "codex",
+      "batch": 2,
+      "pins": "J4215_2026-11-30/BATCH2_REVIEW_PINS.json",
+      "close_after_record_merge": [
+        667,
+        668,
+        669,
+        670,
+        671
+      ],
+      "carried_exact_review_records": [
+        668,
+        670,
+        671
+      ],
+      "retained_proposals": [
+        667,
+        669
+      ],
+      "expected_ordinary_open_after_closure": 58,
+      "expected_remaining_excluding_844": 57,
+      "unreviewed": 54,
+      "next_unreviewed": 673,
+      "complete": false,
+      "publication": "blocked_by_automatic_approval_review",
+      "actual_ordinary_open": 63,
+      "actual_remaining_excluding_844": 62,
+      "closures_executed": [],
+      "local_branch": "codex/j4215-batch2"
     }
   ]
 }

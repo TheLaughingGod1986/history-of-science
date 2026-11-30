@@ -80,3 +80,61 @@ J4215 is **not complete**. Resume this job with the same inventory and refresh
 heads before action. Any new evidence PR, including this batch's own record,
 needs an explicit disposition and must be counted in the final fresh inventory.
 Do not substitute a blanket merge or close sweep.
+
+## J4215 batch 2 — 30 November 2026
+
+Codex, elected acting Chief. Reviewed the next chronological group, PR667–671,
+against main `99a571b2`. All five remain owner-authored, same repository, base
+`main`; their exact heads and complete tree/diff-file pins are in
+[J4215 batch 2 pins](J4215_2026-11-30/BATCH2_REVIEW_PINS.json).
+No proposal code is integrated, no production state changes, and J3149's
+existing decision remains in force. This is preservation, not a fresh billing
+or music-production approval.
+
+| PR | Exact head | Supported disposition |
+|---|---|---|
+| 667 | `c0c1848f89d99bcc656d1aa862428b605bd678c9` | Close unmerged **after this record lands**. Earlier offline proposal, superseded by PR669's repair but still required to reproduce J3145 findings. Retain `cursor/J3141-score-guard`, the full exact tree and original review inputs; do not merge its implementation. |
+| 668 | `8ee5ae73b2fce1300ea009422577f8e877b7d36c` | Carry all four J3142/J3145 review/probe files byte-for-byte in this record's PR, then close as preserved by that carry. Both FIX findings remain historical evidence against their stated exact inputs, not against a substituted newer proposal. Retain `gemini/j3142-review`. |
+| 669 | `11ed0c86d925dca5cbbbd1a2abef71326f1b6b7a` | Close unmerged **after this record lands**. J3149 explicitly prohibits merge/deployment of this offline proposal; preservation on `macbook/J3147` keeps the accepted offline repair and all seven files available for later separately scoped integration. Existing no-account-call/no-spend holds remain. |
+| 670 | `aada28a66e9b378d37bb24bdedfa321005e43410` | Carry both J3148 review/probe files byte-for-byte, then close as preserved by that carry. Its PASS covers only the pinned offline repair. Retain `macbook/J3148` and PR669's input pin. |
+| 671 | `c1455b66964bdf282bc27975d04bd3029c989256` | Carry J3149 DECISION.md byte-for-byte, then close as preserved by that carry. The decision accepts offline repair only; production, tariff/capacity evidence and independent integration review remain required. Retain `codex/j3149-decision`. |
+
+The carried files were absent from current main. Their original modes and SHA-256
+values are verified against the pins; no finding or spoken line is rewritten.
+Nineteen changed files across five complete source trees are pinned. Keep source
+branches and include all these refs and historical review inputs in J4212's
+verified private backup and eventual old-to-new map. Original PR561 pins and
+all 58 mapped inputs stay unchanged; PR844 remains returned to J4212 for its
+separate current-head inventory amendment.
+
+Fresh offline verification of PR669's exact extraction: **22 unit tests OK** and
+**12 independent J3148 adversarial suites OK**. Fixtures are temporary, network
+imports and account access are prohibited by the suite, and production tools
+were read as historical test inputs only. This confirms reproducibility, not
+current tariff/capacity or a production PASS.
+
+Before these closures there are **63 ordinary open PRs**, **62 excluding PR844**.
+After all five supported closures the expected counts are **58** and **57**
+respectively: three prior topic FIX dispositions and **54 not yet reviewed**.
+Next unreviewed PR is **673**, then 674 and the wrong-base review PRs 678/679.
+The carry/evidence PR itself must be reviewed and merged before closures and
+counted while open. J4215 stays incomplete; no live cleanup is authorized.
+
+Batch 2 validation: `check_all.sh` **ALL CHECKS PASS**; private-network tests
+**5 tests, OK**; carried Python probes parse; exact carried bytes/modes and
+all source pins verified; staged whitespace clean. No secrets, account addresses
+or private-network details added.
+
+### Batch 2 publication status
+
+The validated branch is committed locally as `codex/j4215-batch2`. Automatic
+approval review rejected its push because it considered the review/provenance
+payload sensitive and did not establish destination/payload authorization.
+No retry or indirect publication was attempted. No carry PR was opened, and
+PR667–671 remain open: the preservation-before-closure condition is not met.
+Actual remaining count is **63 ordinary open, 62 excluding PR844**; five now
+have conditional dispositions, three remain FIX, and 54 await first review.
+An authorized publisher must independently inspect the entire diff and resolve
+the publication restriction before pushing. Then review/merge the carry and
+verify exact heads before any of the five closures. The source branches remain
+untouched. Resume this same job; do not create another sweep.
