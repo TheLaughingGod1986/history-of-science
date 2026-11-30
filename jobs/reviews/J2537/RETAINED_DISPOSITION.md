@@ -23,3 +23,60 @@ No history is rewritten by this record. A successful rehearsal, day-before notic
 ## Validation
 
 All three complete tree inventories and all 200 changed-file SHA-256 values match their recorded source commits. Required `check_all.sh`: **ALL CHECKS PASS**. `git diff --check`: clean. No personal addresses were copied into these records.
+
+## J4215 batch 1 — 30 November 2026
+
+Codex, elected acting Chief (relay rechecked before the merge). Preparation only.
+J3532 remains held, the 1 December window is cancelled, and no rewrite, writer
+freeze, force-push, Support submission, generation or production advancement is authorized.
+The older closure authority above covers only its three named PRs, not this inventory.
+
+Fresh inventory: **64 ordinary open PRs plus protected PR180**, all owner-authored,
+none from a fork. Exact heads, branch names, API-reported bases, draft flags and
+creation order are in [INVENTORY.json](J4215_2026-11-30/INVENTORY.json).
+The review integration baseline was `83532f7b`; PR658 was tested against that
+current main, rather than relying only on its old CI. The oldest four ordinary
+PRs were reviewed in this batch.
+
+| PR and exact head | Decision and preservation | Next action |
+|---|---|---|
+| [658](https://github.com/TheLaughingGod1986/history-of-science/pull/658) `7780d72740804437cd4625100bc90b3efc152d54` | **MERGED** at `a43a14de6edc591f90a1764600332e4fc17e94e0`, 30 Nov 13:10:37Z. Preserve the dated 19 Nov read-only listing report. Saved snapshot independently confirms 69 rows, 40 public and 6 scheduled. This accepts an historical audit record, not a fresh Studio read or a new film PASS. Source branch retained. | Complete. |
+| [659](https://github.com/TheLaughingGod1986/history-of-science/pull/659) `903396221ab9bf4a2326ba9505c727b362df4184` | **RETAIN OPEN / FIX before merge or closure.** All 30 changed files are absent from current main; this is useful unique topic research, not disposable duplication. Contains both 120/121 baseline drafts, which overlap the two reviews below. Preserve branch and exact input pins. | Carry the two topic drafts together with their review refinements in a normal reviewed change after the specific fixes below. Do not merge the baseline over either refined topic, and do not close until preservation is verified. |
+| [660](https://github.com/TheLaughingGod1986/history-of-science/pull/660) `904015903bab8e61b92f2847bc6b4dd269cc6d02` | **RETAIN OPEN / FIX.** Keep all 17 changed files. The review counts Vision, third-eyelid and eye-evolution videos as strictly on-topic crying neighbours; its zero-off-topic assertion is unsupported by its own titles. The 96/100 GO is not accepted by this migration review. | Correct the neighbour classification and count using crying-specific evidence; retain broad eye videos as adjacent references only unless their relevance is demonstrated. Reconcile draft and review before carrying. |
+| [661](https://github.com/TheLaughingGod1986/history-of-science/pull/661) `f5296dc24e11780d11963b8c9027fed8cf9dfa4c` | **RETAIN OPEN / FIX.** Keep all 17 changed files. The review labels cat history, vertical pupils and cat-related disease videos strictly on-topic purring neighbours. Its own table lists more directly relevant purring candidates, which should be assessed instead. The 96.5/100 GO is not accepted by this migration review. | Correct the neighbour evidence, preserve the improved title/Short-hook drafts, and reconcile against PR659. No facts lock or production approval follows from retaining the drafts. |
+| [844](https://github.com/TheLaughingGod1986/history-of-science/pull/844) `abc684c2a714fa7cfc6114c3ea1f33bc85253f85` | **RETURN TO J4212 / AMEND BEFORE MERGE**, excluded from J4215's closure prerequisite. Snapshot findings only accepted. | Keep original PR561 pin `3a47bd8322cf890de98d8eaf765e102472498f98` and all 58 mapped inputs. Separately inventory current `44cbd78a` (two index updates and eleven new contact sheets), proving every current byte and mode survives filtering. No picture KEEP. Refresh backup/rehearsal/per-ref plan after dispositions; no live cleanup permission. |
+
+For both topic reviews, current `studio/RULES.md` also requires measured search
+volume, competition, the recent upload-volume lane check, and English-market
+qualification where available before a new topic lock. The supplied autocomplete,
+view counts and subjective scores are not those measurements. Preserve the dated
+19 Nov evidence, but do not treat it as satisfying the 30 Nov gate. Update the
+proposed 22–27-second Shorts recipes to the current 16–19-second rule before any
+production use. Scientific claims remain UNVERIFIED; this batch changes no spoken
+line or WIP/film stage. These are concrete PR fixes under this same job, not a new
+production task or a request for Ben.
+
+### Preservation and verification
+
+[REVIEW_PINS.json](J4215_2026-11-30/REVIEW_PINS.json) records complete tree OIDs,
+SHA-256 of NUL-delimited tree inventories, diff bases, and mode/blob/byte-count/
+SHA-256 for all 73 added or modified files across the five pinned PRs. This
+preserves exact review identities without copying unapproved code or film files
+to main. Existing PR551/561/651 inventories and original pins are unchanged.
+Retain source branches; a changed head requires a new inventory before any action.
+These git pins do not replace the required private verified NAS backup.
+
+PR658 current-main integration: `check_all.sh` **ALL CHECKS PASS**;
+private-network tests **5 tests, OK**; staged diff whitespace clean; all applicable
+GitHub checks successful (desk reopen intentionally skipped). No current Studio
+state was inferred from its historical report. No secrets or account/private
+network details were added to this evidence.
+
+After PR658 merged: **63 ordinary PRs remain open, 62 excluding PR844**;
+three have explicit retain/fix decisions above and **59 others still need their
+first disposition review**. Next chronological unreviewed PR is **667**, followed
+by 668–671 (offline billing proposals/reviews; preserve their production holds).
+J4215 is **not complete**. Resume this job with the same inventory and refresh
+heads before action. Any new evidence PR, including this batch's own record,
+needs an explicit disposition and must be counted in the final fresh inventory.
+Do not substitute a blanket merge or close sweep.
