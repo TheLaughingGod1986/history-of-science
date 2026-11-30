@@ -387,3 +387,7 @@ Batch 6 validation: PR752 + PR761 current-main integration `check_all.sh`
 `channel_check.py` passed, PR805 carried file SHA-256 and NAS artifact hashes
 matched, and `git diff --cached --check` clean. No secrets, personal email
 addresses or private network details added.
+
+### Batch 6 execution receipt (30 November 2026)
+
+PR853 merged Batch 6 pins (`BATCH6_REVIEW_PINS.json`) and carried PR805's J3814 cover archive to `main` at `ffbca442c15175c8c14518864224f795ea09a64f` (30 Nov 23:23:59Z, 6/6 applicable checks green). PR752 (`5551b6ee5d93d432a88926b3bc0fdc44797c024b`) merged at `4de146460b93ce0bdbff1dbc22624719803824ab` (30 Nov 23:19:27Z) and PR761 (`6dee6dbfd728d27d581fbca97aa74b9afda85e61`) merged at `bfa1cf2bf03aa2e3d62d66f584265ba2ca27ed9d` (30 Nov 23:19:30Z), with both source branches verified retained on `origin`. After PR853 merged, PR805 (`7de3a831987854c9540a765d12be28da5b850413`) was closed unmerged with its preservation receipt comment (`#issuecomment-7295073168`) and `codex/j3814-cover` verified retained on `origin` at `7de3a831987854c9540a765d12be28da5b850413`. Specific disposition comments were posted on PR743, PR750, PR788, PR797, PR798, PR803 and PR809. Verified post-closure live inventory ([BATCH6_POST_INVENTORY.json](J4215_2026-11-30/BATCH6_POST_INVENTORY.json)): **42 ordinary open PRs plus protected PR180** (24 retained with explicit fix or independent-review dispositions, 18 awaiting first review; next chronological PR811).
