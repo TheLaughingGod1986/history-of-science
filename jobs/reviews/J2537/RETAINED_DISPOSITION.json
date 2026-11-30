@@ -29,5 +29,29 @@
       "tree_oid": "fe82fe8d6a7094bcc48db063f6230ea7eb289bb2",
       "disposition": "Close unmerged for migration; retain source branch and pending review/production holds."
     }
+  ],
+  "j4215_batches": [
+    {
+      "date": "2026-11-30",
+      "agent": "codex",
+      "inventory": "J4215_2026-11-30/INVENTORY.json",
+      "pins": "J4215_2026-11-30/REVIEW_PINS.json",
+      "merged": [
+        658
+      ],
+      "retained_fix": [
+        659,
+        660,
+        661
+      ],
+      "returned_to_j4212": [
+        844
+      ],
+      "ordinary_open_after_batch": 63,
+      "remaining_excluding_844": 62,
+      "unreviewed": 59,
+      "next_unreviewed": 667,
+      "complete": false
+    }
   ]
 }
