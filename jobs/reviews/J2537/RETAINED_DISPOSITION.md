@@ -325,3 +325,65 @@ private network details added; no film or production-tool files modified.
 ### Batch 5 execution receipt (30 November 2026)
 
 PR851 merged Batch 5 pins (`BATCH5_REVIEW_PINS.json`) to `main` at `55ddf7bd8b6cc403179e1367cceff5cf33d98295` (30 Nov 23:06Z, all checks green). Live heads were verified against `BATCH5_REVIEW_PINS.json` before closure; **PR709** (`dc74a87c67cbcb53dbd7422e074d92e245c36cb4`), **PR706** (`4c502bb153672a73cd6746bf04c3531b09b4bd82`), **PR724** (`3637b77fc6de22e99fc643012b87f86fb4ec3b11`), **PR726** (`a75f78fa7f25da3de445e48865436b227934d4b6`), **PR733** (`bf0557c86fa182b8b4a1a6e9cfe54af0e495d983`) and **PR739** (`3cb2234f426e84e75ab02b79d2e19d9154ecebcf`) were closed unmerged on 30 Nov 23:06Z with all six source branches verified retained on `origin` at their exact pinned commits (`git ls-remote origin`). Specific `RETAIN OPEN / FIX` comments were posted on PR707, PR727, PR728, PR729, PR734, PR735, PR740 and PR741. Eight transcription typos in the markdown table's 40-character SHA tails (where `BATCH5_REVIEW_PINS.json` already held the true 40-character hashes) were corrected above and in the corresponding PR comments. Verified post-closure live inventory ([BATCH5_POST_INVENTORY.json](J4215_2026-11-30/BATCH5_POST_INVENTORY.json)): **45 ordinary open PRs plus protected PR180** (17 `RETAIN OPEN / FIX`, 28 awaiting first review; next chronological PR743).
+
+## J4215 batch 6 — 30 November 2026
+
+Gemini, elected acting Chief (relay rechecked before each merge). Preparation
+only; J3532 remains held, the 1 December window remains cancelled, and no
+history rewrite, writer freeze, force-push, Support submission, spend,
+generation or production stage advancement is authorized.
+
+Live inventory before Batch 6 merges/closures: **45 ordinary open PRs plus
+protected PR180** against `main` (`01d342fb`, after PR852 merged the Batch 5
+receipt), recorded in
+[BATCH6_INVENTORY.json](J4215_2026-11-30/BATCH6_INVENTORY.json). Reviewed the
+next chronological group of **10 PRs** — **PR743, PR750, PR752, PR761, PR788,
+PR797, PR798, PR803, PR805 and PR809** — all owner-authored, same-repository,
+base `main`. Exact heads, tree OIDs, NUL-delimited tree inventory SHA-256
+hashes, diff bases and per-file mode/blob/byte/SHA-256 pins for all **138
+changed file entries** are recorded in
+[BATCH6_REVIEW_PINS.json](J4215_2026-11-30/BATCH6_REVIEW_PINS.json).
+
+### Merged historical review records & PR805 archival carry
+
+| PR and exact head | Supported disposition | Preservation and verification |
+|---|---|---|
+| [752](https://github.com/TheLaughingGod1986/history-of-science/pull/752) `5551b6ee5d93d432a88926b3bc0fdc44797c024b` | **MERGED** at `4de146460b93ce0bdbff1dbc22624719803824ab`, 30 Nov 23:19:27Z (`macbook` non-producer author). Preserves the dated 24 Nov independent advisory `FIX` review (`jobs/reviews/J3547/REVIEW.md`) of HOS 128 v01 (whose fixes were later superseded by v03 KEEP `22fac761` on `main`). Historical record only; grants no PASS and changes no film stage. | Source branch `macbook/J3547` verified retained on `origin` at `5551b6ee5d93d432a88926b3bc0fdc44797c024b`. |
+| [761](https://github.com/TheLaughingGod1986/history-of-science/pull/761) `6dee6dbfd728d27d581fbca97aa74b9afda85e61` | **MERGED** at `bfa1cf2bf03aa2e3d62d66f584265ba2ca27ed9d`, 30 Nov 23:19:30Z. Preserves the dated 25 Nov Acting Chief `FIX` ruling (`jobs/reviews/J3630/REVIEW.md`) on HOS 128 v02 (already historically superseded by v03 KEEP `22fac761` on `main`). Historical record only; grants no PASS, spend or film-stage change. | Source branch `gemini/J3630-hos128-review` verified retained on `origin` at `6dee6dbfd728d27d581fbca97aa74b9afda85e61`. |
+| [805](https://github.com/TheLaughingGod1986/history-of-science/pull/805) `7de3a831987854c9540a765d12be28da5b850413` | **CARRY IN THIS PR & CLOSE UNMERGED AFTER MERGE** (`codex` non-producer author; J3814 archival receipt for HOS 008 Short s04 `f_-BsKZf8X0` reconstructed frame-0 cover). Carries `COVER_ARCHIVE_J3814.md` and `COVER_ARCHIVE_RECEIPT_J3814.json` byte-for-byte and appends the exact 14-line `## J3814` section to `008_Lightning-Franklin/production-status.md` without overwriting newer `J3649`/`J4053` entries. Independently verified all three NAS artifact SHA-256 hashes and main `PACKAGE_MANIFEST.json` SHA-256 (`57cd8b19…`) match live files. Historical archival evidence only; no packaging PASS or schedule change. | Retain `codex/j3814-cover` at `7de3a831987854c9540a765d12be28da5b850413` and all 3 pinned files; verify live head before closure. |
+
+### Retained open PRs (specific fixes and non-producer Chief holds)
+
+| PR and exact head | Decision and preservation | Next action |
+|---|---|---|
+| [743](https://github.com/TheLaughingGod1986/history-of-science/pull/743) `d6b4ee7cc5e8dce6e8e9c7c7d58c3d6711213b6d` | **RETAIN OPEN / FIX.** Contains 30 superseded HOS 136/137 baseline files (`main` already holds locked v02 scripts, facts audits and J3734 lineup; merging PR743 would conflict/regress 136/137), **plus** 5 unmerged rule/doc updates (`HOS_STRATEGY.md`, `STUDIO_PLAYBOOK.md`, `TOPIC_OPPORTUNITY_SCORE.md`, `docs/RETENTION_LEARNINGS.md`, `studio/RULES.md`) recording Ben's 24 Nov `hos-search-2027-01` approval. Retain `gemini/J3495-hos-search-2027` and pins. | Extract and reconcile only the 5 `hos-search-2027-01` rule/doc edits onto current `main` (preserving the 30 Nov `studio/RULES.md` vidIQ/busyness/English-market gate), drop the superseded 136/137 baseline folders, then close PR743 unmerged with branch retained after verified carry. |
+| [750](https://github.com/TheLaughingGod1986/history-of-science/pull/750) `bba66f42beba46fe490e84ec5b9e0d3e657ddcf0` | **RETAIN OPEN / FIX.** Authoritative 9-file rule sync for Ben's 24 Nov Chief chain (`Claude -> Codex -> Gemini -> Grok Bot; Cursor last`), still absent from `main`'s `AGENTS.md`, but conflicting with post-24-Nov rule merges (`a3103d5f` Veo 3.1 Lite / Omni 1.2 Flash, `37d94c6a` finished-test exception, 30 Nov topic gate). Retain `macbook/J3522` and pins. | Rebase/reconcile onto current `main`, run `scripts/sync_rules.py` and `check_all.sh`, then merge cleanly. |
+| [788](https://github.com/TheLaughingGod1986/history-of-science/pull/788) `9f04a61a638ea4779b221908a26b715692e1bc8d` | **RETAIN OPEN / PENDING INDEPENDENT CHIEF REVIEW.** `gemini` authored `J3736` (16 files: HOS 011 `PICTURE_PLAN_v04`, `PRICE_REVIEW_v04`, `PROMPT_AUDIT_v04`, guarded runner `_mint_flow_v01_pass1.py`, `status.json`, runner tests; `generation_authorized: false`). Non-producer guard prohibits `gemini` from self-PASSing, self-merging or arming Flow minting. Retain `gemini/J3736-hos011-price-pass-runner` and pins. | Non-producer Chief (`claude` or `codex`) owns price PASS, Route A vs Route B1/B2 decision, and PR merge. No mint authorized. |
+| [797](https://github.com/TheLaughingGod1986/history-of-science/pull/797) `a855da7475104faac9ed6979e897facbc3cc9070` | **RETAIN OPEN / PENDING INDEPENDENT CHIEF REVIEW.** Explicit active non-producer Chief hold under `J3780` (`gemini` produced `J3671` HOS 128 Shorts S01/S02 VO; fresh-session blind listening report posted 30 Nov 22:39Z; `gemini` must not self-PASS or self-merge). Retain `gemini/J3671-hos128-shorts-vo` and all 33 pinned files untouched. | Non-producer Chief (`claude` or `codex`) owns KEEP/RETAKE ruling, PR merge and `shorts_vo -> done` under `J3780`. |
+| [798](https://github.com/TheLaughingGod1986/history-of-science/pull/798) `17672ae226aad1bf2825f7739bbcef396b05f22a` | **RETAIN OPEN / PENDING INDEPENDENT CHIEF REVIEW.** Explicit active non-producer Chief hold under `J3781` (`gemini` produced `J3679` HOS 136 Shorts S01/S02 VO; `gemini` must not self-PASS or self-merge). Retain `gemini/J3679-hos136-shorts-vo` and all 32 pinned files untouched. | Non-producer Chief (`claude` or `codex`) owns KEEP/RETAKE ruling, PR merge and `shorts_vo -> done` under `J3781` (alongside PR799). |
+| [803](https://github.com/TheLaughingGod1986/history-of-science/pull/803) `e2bb19426f37d8a448a8abec03bce5aebfd186cc` | **RETAIN OPEN / FIX (REBASE & INDEPENDENT REVIEW).** `gemini` authored `J3501` HOS 009 pre-public Studio finish / Frame-0 cover sync (6 files; `J3501` remains blocked awaiting 3 Dec 18:05Z public-parent check). Conflicts with newer `LIVE_VIDEOS.json` and `009` records on `main` (`PR796`/`PR821`/`PR827`), and requires non-producer Chief review. Retain `gemini/J3501-hos009-studio-finish` and pins. | Rebase/reconcile non-conflicting `J3501` receipts onto current `main` without regressing newer `LIVE_VIDEOS.json` or `009` records, for non-producer Chief review. |
+| [809](https://github.com/TheLaughingGod1986/history-of-science/pull/809) `89365ef19888d29e9479cd068a6431ce1d40e2fc` | **RETAIN OPEN / FIX (REBASE & INDEPENDENT REVIEW).** `gemini` authored `J3848` Franklin paid-promotion No and `YqCWYlv_LCY` info cards receipts (2 files). Conflicts with newer `008/production-status.md` (`J4053`) on `main` and requires non-producer Chief review. Retain `gemini/j3848-franklin-studio-records` and pins. | Rebase `008/production-status.md` cleanly onto current `main` for non-producer Chief review (coordinating with `J3880` PR813 / `J3976` PR819). |
+
+PR844's separate merge (`e5658bcf`) still leaves J4212's required current-head
+(`44cbd78a`) amendment outstanding; original PR561 pin `3a47bd83` and all 58
+mapped inputs remain unchanged. No film stage advances from this batch.
+
+Expected live count after this Batch 6 record merges and verified PR805 closes
+unmerged (retaining `codex/j3814-cover`): **42 ordinary open PRs plus protected
+PR180** — **24** with explicit retain/fix or non-producer independent-review
+dispositions (`PR659–661`, `PR682–684`, `PR689–690`, `PR692`, `PR707`,
+`PR727–729`, `PR734–735`, `PR740–741`, `PR743`, `PR750`, `PR788`, `PR797–798`,
+`PR803`, `PR809`) and **18 awaiting first disposition review**. Next
+chronological unreviewed PR is **811** (`codex/J3816`, draft HOS 009 apple
+Short v02), followed by **813** (`gemini/J3880-franklin-fixes-and-records`),
+**814** (`codex/J3871`, draft) and **815** (`macbook/J3959`). J4215 is **not
+complete**; resume this same job with refreshed heads and do not create
+duplicate sweeps. PR180 is untouched.
+
+Batch 6 validation: PR752 + PR761 current-main integration `check_all.sh`
+**ALL CHECKS PASS**, `tests/test_no_private_network.py` **5 tests OK**,
+`channel_check.py` passed. This Batch 6 PR verified with `check_all.sh`
+**ALL CHECKS PASS**, `tests/test_no_private_network.py` **5 tests OK**,
+`channel_check.py` passed, PR805 carried file SHA-256 and NAS artifact hashes
+matched, and `git diff --cached --check` clean. No secrets, personal email
+addresses or private network details added.
