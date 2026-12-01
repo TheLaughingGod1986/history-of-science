@@ -1,0 +1,166 @@
+{
+  "rule": {
+    "low_detail": "FAIL: luma std < 13.44 and edge density < 0.0259 (absolute floor); WARN: luma std < 18.0 or edge density < film p5",
+    "split_panel": "full-height/width seam or gutter",
+    "split_panel_gutter": "gutter counts only with edge density >= 0.01 in the 10% band on both sides",
+    "near_black": "mean < 28.0 or p95 < 50.0",
+    "noise": "grain std > 6 over structure std < 12, and the 8x-downscaled frame under the low-detail floor (std < 13.44 and edge density < 0.0259)",
+    "jitter": "centre-patch phase correlation: reversal against trend or > 0.35 px off trend"
+  },
+  "low_detail_floor": {
+    "std": 13.44,
+    "edge": 0.0259,
+    "calibration": {
+      "video": "025_MarsRobot_full_rough_v02d.mp4",
+      "factor": 1.2,
+      "frames": [
+        {
+          "source": "PIA22223.jpg",
+          "t": 201.0,
+          "std": 12.1,
+          "edge": 0.0223
+        },
+        {
+          "source": "PIA22223.jpg",
+          "t": 216.3,
+          "std": 11.2,
+          "edge": 0.0216
+        },
+        {
+          "source": "PIA22929.jpg",
+          "t": 297.4,
+          "std": 26.54,
+          "edge": 0.5735
+        }
+      ]
+    }
+  },
+  "video": "/Volumes/MiniWork/scratch/J4258/v02/hos_008_s05_franklins_bells_v02.mp4",
+  "edge_floor": 0.0266,
+  "verdict": "PASS",
+  "failed": [],
+  "warn": [
+    {
+      "row": "bells_3",
+      "cut": 2,
+      "t": 8.2,
+      "source": "/Volumes/data/mac-mini-archive/YouTube/History Of Science/02_Video-Projects/008_Lightning-Franklin/04_Generated-Clips/part05/raw/v01/02_wire_bells_t1.mp4",
+      "why": [
+        "low detail: edge density 0.0243 < film p5 0.0266"
+      ]
+    }
+  ],
+  "reviewed_ok": [],
+  "rows": [
+    {
+      "cut": 0,
+      "row": "bells_1",
+      "source": "/Volumes/data/mac-mini-archive/YouTube/History Of Science/02_Video-Projects/008_Lightning-Franklin/04_Generated-Clips/part05/raw/v01/01_house_rod_t1.mp4",
+      "t": 1.15,
+      "std": 43.66,
+      "mean": 85.69,
+      "p95": 168.0,
+      "edge": 0.0643,
+      "hf": 12.61,
+      "lf": 36.0,
+      "std8": 38.37,
+      "edge8": 0.1877,
+      "seams": [],
+      "video": true,
+      "fail": [],
+      "warn": []
+    },
+    {
+      "cut": 1,
+      "row": "bells_2",
+      "source": "/Volumes/data/mac-mini-archive/YouTube/History Of Science/02_Video-Projects/008_Lightning-Franklin/04_Generated-Clips/part05/raw/v01/06_rod_fitting_t1.mp4",
+      "t": 4.05,
+      "std": 56.06,
+      "mean": 116.07,
+      "p95": 193.0,
+      "edge": 0.2514,
+      "hf": 18.05,
+      "lf": 47.14,
+      "std8": 49.65,
+      "edge8": 0.3846,
+      "seams": [],
+      "video": true,
+      "fail": [],
+      "warn": []
+    },
+    {
+      "cut": 2,
+      "row": "bells_3",
+      "source": "/Volumes/data/mac-mini-archive/YouTube/History Of Science/02_Video-Projects/008_Lightning-Franklin/04_Generated-Clips/part05/raw/v01/02_wire_bells_t1.mp4",
+      "t": 8.2,
+      "std": 51.01,
+      "mean": 106.26,
+      "p95": 189.0,
+      "edge": 0.0243,
+      "hf": 6.91,
+      "lf": 48.39,
+      "std8": 49.24,
+      "edge8": 0.1644,
+      "seams": [],
+      "video": true,
+      "fail": [],
+      "warn": [
+        "low detail: edge density 0.0243 < film p5 0.0266"
+      ]
+    },
+    {
+      "cut": 3,
+      "row": "bells_4",
+      "source": "/Volumes/data/mac-mini-archive/YouTube/History Of Science/02_Video-Projects/008_Lightning-Franklin/04_Generated-Clips/part04/raw/v01/17_roofs_storm_t1.mp4",
+      "t": 12.05,
+      "std": 28.73,
+      "mean": 61.11,
+      "p95": 107.0,
+      "edge": 0.0496,
+      "hf": 10.92,
+      "lf": 22.75,
+      "std8": 23.92,
+      "edge8": 0.1674,
+      "seams": [],
+      "video": true,
+      "fail": [],
+      "warn": []
+    },
+    {
+      "cut": 4,
+      "row": "bells_5",
+      "source": "/Volumes/data/mac-mini-archive/YouTube/History Of Science/02_Video-Projects/008_Lightning-Franklin/04_Generated-Clips/part05/raw/v01/03_bells_ring_t1.mp4",
+      "t": 14.5,
+      "std": 57.86,
+      "mean": 122.88,
+      "p95": 204.0,
+      "edge": 0.0408,
+      "hf": 7.98,
+      "lf": 53.61,
+      "std8": 55.68,
+      "edge8": 0.2678,
+      "seams": [],
+      "video": true,
+      "fail": [],
+      "warn": []
+    },
+    {
+      "cut": 5,
+      "row": "bells_6",
+      "source": "/Volumes/data/mac-mini-archive/YouTube/History Of Science/02_Video-Projects/008_Lightning-Franklin/04_Generated-Clips/part05/raw/v01/01_house_rod_t1.mp4",
+      "t": 15.95,
+      "std": 40.88,
+      "mean": 87.58,
+      "p95": 160.0,
+      "edge": 0.0336,
+      "hf": 6.33,
+      "lf": 39.18,
+      "std8": 39.88,
+      "edge8": 0.104,
+      "seams": [],
+      "video": true,
+      "fail": [],
+      "warn": []
+    }
+  ]
+}
