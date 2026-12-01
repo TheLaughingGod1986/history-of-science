@@ -1,0 +1,1226 @@
+[
+  {
+    "pr": 659,
+    "disposition": "CLOSE_UNMERGED_SUPERSEDED_BY_PR660_PR661",
+    "head": "903396221ab9bf4a2326ba9505c727b362df4184",
+    "branch": "macbook/J3097",
+    "is_draft": false,
+    "base_branch": "main",
+    "base_sha": "ae6ad0c1da7aef3e0ca0d38d091dc1c589d3db2e",
+    "diff_base": "ae6ad0c1da7aef3e0ca0d38d091dc1c589d3db2e",
+    "tree": "7204ae24156d18a0875a379aba916c0eb5b62a89",
+    "tree_inventory_sha256": "064843ab5f05609f896e6f33138b33d9b5b907e1e265fc0e56cf0876fe8baa18",
+    "files": [
+      {
+        "path": "02_Video-Projects/120_Stensen-Darwin-Frey-Sobel-Why-Do-We-Cry/01_Script/episode_script_draft_v01.md",
+        "mode": "100644",
+        "blob": "dbbcb9dee384df4c3067224d60077b29f4bb8263",
+        "size": 2033,
+        "sha256": "6260fe3b439addf2093d3f155814c7942bc93efaeb8a4d8e6843f42364dfb55f",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/120_Stensen-Darwin-Frey-Sobel-Why-Do-We-Cry/02_Voiceover/README.md",
+        "mode": "100644",
+        "blob": "6a20602ffa03f133083b43f92cdbeed67f6d5cf0",
+        "size": 391,
+        "sha256": "a6f68ce06a3a64cbd983f6d70d387063a0640c30f107dc8011e98d9ae18181ab",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/120_Stensen-Darwin-Frey-Sobel-Why-Do-We-Cry/04_Generated-Clips/01_Raw/.gitkeep",
+        "mode": "100644",
+        "blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+        "size": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/120_Stensen-Darwin-Frey-Sobel-Why-Do-We-Cry/07_Edit-Project/.env.example",
+        "mode": "100644",
+        "blob": "a2ea8b0014fefa80c8d357cf8cb934fa8ca449f2",
+        "size": 81,
+        "sha256": "19441f72e7bb760407114028895accd4dc50a346f7dcdfa5cccfad3cc8ef73a1",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/120_Stensen-Darwin-Frey-Sobel-Why-Do-We-Cry/07_Edit-Project/parts/part-01_plates_v01.json",
+        "mode": "100644",
+        "blob": "e9f6aa08829f8872d550082b049a96ea6ab84372",
+        "size": 2834,
+        "sha256": "0d48ca96c29ce7f39c74b5283a6f41ce17b264e16842b333fa0026012e41309f",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/120_Stensen-Darwin-Frey-Sobel-Why-Do-We-Cry/08_Thumbnail/README.md",
+        "mode": "100644",
+        "blob": "c7c3126ec1dff806dff62dc557b2b76a54899013",
+        "size": 573,
+        "sha256": "affa66daf70fc04360a72222c09241d8439babf66ab1e18f9d505e75b8902ec8",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/120_Stensen-Darwin-Frey-Sobel-Why-Do-We-Cry/10_Shorts/README.md",
+        "mode": "100644",
+        "blob": "b617a4bfd1ec93e581b3658bb37ad0a0bfd9a299",
+        "size": 1697,
+        "sha256": "79cad1b576ffbbe639c2fc664d7d458711d0aa5daad9a8df18ef827b941a1ecb",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/120_Stensen-Darwin-Frey-Sobel-Why-Do-We-Cry/11_Upload-Package/PRE_BUILD_VIDIQ_AUDIT.md",
+        "mode": "100644",
+        "blob": "304f0ae4cac0a90380002701c51df63df4b668d0",
+        "size": 9214,
+        "sha256": "d96f8bec03f2c6e1fd93e40cf3873196ad36ac14c222a33b5160a5dde155a85a",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/120_Stensen-Darwin-Frey-Sobel-Why-Do-We-Cry/11_Upload-Package/PRODUCTION_CHECKLIST_V2.md",
+        "mode": "100644",
+        "blob": "8087b4c6e2b2835453fc66fd63da9d861141e99f",
+        "size": 3073,
+        "sha256": "98cb2a10e64c3a5322493ef86f8f3aa25307b1e9462861f4c3568391377a9877",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/120_Stensen-Darwin-Frey-Sobel-Why-Do-We-Cry/11_Upload-Package/evidence_2026-11-19_neighbours.json",
+        "mode": "100644",
+        "blob": "4e7bd99b4589bff251683d0e70a33025782f647d",
+        "size": 5439,
+        "sha256": "fa52420740201a26edfb8904c5139a44c106b7f8dc897fc0e377645ba0b7709c",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/120_Stensen-Darwin-Frey-Sobel-Why-Do-We-Cry/11_Upload-Package/evidence_2026-11-19_public_search.json",
+        "mode": "100644",
+        "blob": "675374cd0bc75f9cc173041d6d979cecbd46a3e9",
+        "size": 17022,
+        "sha256": "3beecd77fb9033510befd250bd826a882fbf50862248604dd2161d660fa863f0",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/120_Stensen-Darwin-Frey-Sobel-Why-Do-We-Cry/README.md",
+        "mode": "100644",
+        "blob": "2e920c0642adf84efdef98495acd9d173cb8a4d4",
+        "size": 1946,
+        "sha256": "b26fb53372714805a5a660ddd126bdfae306033cd9eaccc2b6c4b90cfda0ad7a",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/120_Stensen-Darwin-Frey-Sobel-Why-Do-We-Cry/TOPIC.md",
+        "mode": "100644",
+        "blob": "dd542b37c8da90cdc54563a9befa27a2b735d946",
+        "size": 31895,
+        "sha256": "db9681b34f5d9f8a846d8dc1a1407290823890080092cb51bd0d688f93805ba7",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/120_Stensen-Darwin-Frey-Sobel-Why-Do-We-Cry/production-status.md",
+        "mode": "100644",
+        "blob": "a19cacc923dda8a65a167337c73eddb7bd273769",
+        "size": 6844,
+        "sha256": "141ce0056b7cc1806716f121a856310a6866b89ffb5c216d4bdaaf99cfa8608e",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/120_Stensen-Darwin-Frey-Sobel-Why-Do-We-Cry/status.json",
+        "mode": "100644",
+        "blob": "2c46d7c469c1aaa9a656cc79676cfe7170a4748d",
+        "size": 1356,
+        "sha256": "a39b0e80b9adcd513eebb2eabf4083b555336f9014033430888b524c7fd8d551",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/121_Owen-Remmers-Muggenthaler-Herbst-Why-Do-Cats-Purr/01_Script/episode_script_draft_v01.md",
+        "mode": "100644",
+        "blob": "dbbcb9dee384df4c3067224d60077b29f4bb8263",
+        "size": 2033,
+        "sha256": "6260fe3b439addf2093d3f155814c7942bc93efaeb8a4d8e6843f42364dfb55f",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/121_Owen-Remmers-Muggenthaler-Herbst-Why-Do-Cats-Purr/02_Voiceover/README.md",
+        "mode": "100644",
+        "blob": "6a20602ffa03f133083b43f92cdbeed67f6d5cf0",
+        "size": 391,
+        "sha256": "a6f68ce06a3a64cbd983f6d70d387063a0640c30f107dc8011e98d9ae18181ab",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/121_Owen-Remmers-Muggenthaler-Herbst-Why-Do-Cats-Purr/04_Generated-Clips/01_Raw/.gitkeep",
+        "mode": "100644",
+        "blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+        "size": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/121_Owen-Remmers-Muggenthaler-Herbst-Why-Do-Cats-Purr/07_Edit-Project/.env.example",
+        "mode": "100644",
+        "blob": "a2ea8b0014fefa80c8d357cf8cb934fa8ca449f2",
+        "size": 81,
+        "sha256": "19441f72e7bb760407114028895accd4dc50a346f7dcdfa5cccfad3cc8ef73a1",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/121_Owen-Remmers-Muggenthaler-Herbst-Why-Do-Cats-Purr/07_Edit-Project/parts/part-01_plates_v01.json",
+        "mode": "100644",
+        "blob": "e9f6aa08829f8872d550082b049a96ea6ab84372",
+        "size": 2834,
+        "sha256": "0d48ca96c29ce7f39c74b5283a6f41ce17b264e16842b333fa0026012e41309f",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/121_Owen-Remmers-Muggenthaler-Herbst-Why-Do-Cats-Purr/08_Thumbnail/README.md",
+        "mode": "100644",
+        "blob": "c7c3126ec1dff806dff62dc557b2b76a54899013",
+        "size": 573,
+        "sha256": "affa66daf70fc04360a72222c09241d8439babf66ab1e18f9d505e75b8902ec8",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/121_Owen-Remmers-Muggenthaler-Herbst-Why-Do-Cats-Purr/10_Shorts/README.md",
+        "mode": "100644",
+        "blob": "b617a4bfd1ec93e581b3658bb37ad0a0bfd9a299",
+        "size": 1697,
+        "sha256": "79cad1b576ffbbe639c2fc664d7d458711d0aa5daad9a8df18ef827b941a1ecb",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/121_Owen-Remmers-Muggenthaler-Herbst-Why-Do-Cats-Purr/11_Upload-Package/PRE_BUILD_VIDIQ_AUDIT.md",
+        "mode": "100644",
+        "blob": "f3ce1149aa534933537f6f65491a6f34c953a971",
+        "size": 8767,
+        "sha256": "21cc089aef804e7f79fbfcd1dd450fb90083eefbdb88919619aa2183acb858b9",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/121_Owen-Remmers-Muggenthaler-Herbst-Why-Do-Cats-Purr/11_Upload-Package/PRODUCTION_CHECKLIST_V2.md",
+        "mode": "100644",
+        "blob": "8087b4c6e2b2835453fc66fd63da9d861141e99f",
+        "size": 3073,
+        "sha256": "98cb2a10e64c3a5322493ef86f8f3aa25307b1e9462861f4c3568391377a9877",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/121_Owen-Remmers-Muggenthaler-Herbst-Why-Do-Cats-Purr/11_Upload-Package/evidence_2026-11-19_neighbours.json",
+        "mode": "100644",
+        "blob": "a3f9370fc0783b45d7013eafda1df6d0900b5b70",
+        "size": 3553,
+        "sha256": "d6664ad8cb670e6c1a63323c4206c50d5df5ec51ef009e7d861dc5cdafdf2a92",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/121_Owen-Remmers-Muggenthaler-Herbst-Why-Do-Cats-Purr/11_Upload-Package/evidence_2026-11-19_public_search.json",
+        "mode": "100644",
+        "blob": "145e6d73099dddd22cf82a1b869bd7bcce5288fa",
+        "size": 13059,
+        "sha256": "b01a587bf2404de014c0a92a785c7a2b9e34213677f4683f445d32f049484fc9",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/121_Owen-Remmers-Muggenthaler-Herbst-Why-Do-Cats-Purr/README.md",
+        "mode": "100644",
+        "blob": "d3a76db99c93b245c8f06052442d9e35bca8931a",
+        "size": 1628,
+        "sha256": "09dcc0dfbaf82faf700ac56f660de69744335c819f23204410f0ae1744e10f4e",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/121_Owen-Remmers-Muggenthaler-Herbst-Why-Do-Cats-Purr/TOPIC.md",
+        "mode": "100644",
+        "blob": "be61a5341965dd6a371c87af7e22a4dcba90b4cc",
+        "size": 31552,
+        "sha256": "9fefe5ce26532ee0f3d80b87617c1f04ce1a6c4d4e9a5b2f84d5c59676656453",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/121_Owen-Remmers-Muggenthaler-Herbst-Why-Do-Cats-Purr/production-status.md",
+        "mode": "100644",
+        "blob": "e4bb283fb7a1ffc6943b623a5dd57201fd5616fb",
+        "size": 6730,
+        "sha256": "41c5aa7944112ce31a8529d8cf97470f0bfe2611b45ac74079ce157f05c9df15",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/121_Owen-Remmers-Muggenthaler-Herbst-Why-Do-Cats-Purr/status.json",
+        "mode": "100644",
+        "blob": "b0317344b55d754d9ffefee5f94feab65cac842e",
+        "size": 1328,
+        "sha256": "0ab5d261d4072f663caf4d073c9ca2f206637f69a4721aadc4219dc224e60fbf",
+        "merged": false
+      }
+    ]
+  },
+  {
+    "pr": 682,
+    "disposition": "CLOSE_UNMERGED_SUPERSEDED_BY_PR683_PR684",
+    "head": "5dfb7504ebc9148bbaef7d7bb4d4ae627b01a871",
+    "branch": "macbook/J3182",
+    "is_draft": false,
+    "base_branch": "main",
+    "base_sha": "90bea410ad8336c55e1e8e6a139781dd16e3b416",
+    "diff_base": "90bea410ad8336c55e1e8e6a139781dd16e3b416",
+    "tree": "49d4539db64da5d0574dd35f2334efcd4a5b5b2e",
+    "tree_inventory_sha256": "080e6937b54d5abb5d92f5f9b137211def2b4908f1fe5fb3ed881a95e8fec6ac",
+    "files": [
+      {
+        "path": "02_Video-Projects/122_Sedan-Wells-Bourouiba-Li-Why-Do-We-Sneeze/01_Script/episode_script_draft_v01.md",
+        "mode": "100644",
+        "blob": "dbbcb9dee384df4c3067224d60077b29f4bb8263",
+        "size": 2033,
+        "sha256": "6260fe3b439addf2093d3f155814c7942bc93efaeb8a4d8e6843f42364dfb55f",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/122_Sedan-Wells-Bourouiba-Li-Why-Do-We-Sneeze/02_Voiceover/README.md",
+        "mode": "100644",
+        "blob": "6a20602ffa03f133083b43f92cdbeed67f6d5cf0",
+        "size": 391,
+        "sha256": "a6f68ce06a3a64cbd983f6d70d387063a0640c30f107dc8011e98d9ae18181ab",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/122_Sedan-Wells-Bourouiba-Li-Why-Do-We-Sneeze/04_Generated-Clips/01_Raw/.gitkeep",
+        "mode": "100644",
+        "blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+        "size": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/122_Sedan-Wells-Bourouiba-Li-Why-Do-We-Sneeze/07_Edit-Project/.env.example",
+        "mode": "100644",
+        "blob": "a2ea8b0014fefa80c8d357cf8cb934fa8ca449f2",
+        "size": 81,
+        "sha256": "19441f72e7bb760407114028895accd4dc50a346f7dcdfa5cccfad3cc8ef73a1",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/122_Sedan-Wells-Bourouiba-Li-Why-Do-We-Sneeze/07_Edit-Project/parts/part-01_plates_v01.json",
+        "mode": "100644",
+        "blob": "e9f6aa08829f8872d550082b049a96ea6ab84372",
+        "size": 2834,
+        "sha256": "0d48ca96c29ce7f39c74b5283a6f41ce17b264e16842b333fa0026012e41309f",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/122_Sedan-Wells-Bourouiba-Li-Why-Do-We-Sneeze/08_Thumbnail/README.md",
+        "mode": "100644",
+        "blob": "c7c3126ec1dff806dff62dc557b2b76a54899013",
+        "size": 573,
+        "sha256": "affa66daf70fc04360a72222c09241d8439babf66ab1e18f9d505e75b8902ec8",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/122_Sedan-Wells-Bourouiba-Li-Why-Do-We-Sneeze/10_Shorts/README.md",
+        "mode": "100644",
+        "blob": "b617a4bfd1ec93e581b3658bb37ad0a0bfd9a299",
+        "size": 1697,
+        "sha256": "79cad1b576ffbbe639c2fc664d7d458711d0aa5daad9a8df18ef827b941a1ecb",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/122_Sedan-Wells-Bourouiba-Li-Why-Do-We-Sneeze/11_Upload-Package/PRE_BUILD_VIDIQ_AUDIT.md",
+        "mode": "100644",
+        "blob": "780f76f804e4f6818b5408452fe56533d3a7ad74",
+        "size": 8851,
+        "sha256": "10bdad6927d4e44327e2c5fb6450f18a2aec7f57869918486767d126ac93b51e",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/122_Sedan-Wells-Bourouiba-Li-Why-Do-We-Sneeze/11_Upload-Package/PRODUCTION_CHECKLIST_V2.md",
+        "mode": "100644",
+        "blob": "8087b4c6e2b2835453fc66fd63da9d861141e99f",
+        "size": 3073,
+        "sha256": "98cb2a10e64c3a5322493ef86f8f3aa25307b1e9462861f4c3568391377a9877",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/122_Sedan-Wells-Bourouiba-Li-Why-Do-We-Sneeze/11_Upload-Package/evidence_2026-11-20_neighbours.json",
+        "mode": "100644",
+        "blob": "8e3c26ba725e50e581c3095e9daa44c01c0ed8e3",
+        "size": 5446,
+        "sha256": "1755bef6727a8eae32c3c2ec5f912dc77bdb64b18fff12281a5ecbb8a2917cd9",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/122_Sedan-Wells-Bourouiba-Li-Why-Do-We-Sneeze/11_Upload-Package/evidence_2026-11-20_public_search.json",
+        "mode": "100644",
+        "blob": "21b6f4de8d5cca3bf51ca8e6ba1589d62e52a405",
+        "size": 19205,
+        "sha256": "930321a3c4c483a92463982d5f3c65dbf9d1af58dbef866e6a78e116a7a103bd",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/122_Sedan-Wells-Bourouiba-Li-Why-Do-We-Sneeze/README.md",
+        "mode": "100644",
+        "blob": "de3dd060844a6d8d50ded5c11c68726d0206cf34",
+        "size": 2189,
+        "sha256": "1717620bb178347ab074b13f6a9ec8f9fd8e78e4d649c0516ab3b11c631dd73c",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/122_Sedan-Wells-Bourouiba-Li-Why-Do-We-Sneeze/TOPIC.md",
+        "mode": "100644",
+        "blob": "05ecc3cb54e23cf028f779ec3c71e5947e60d886",
+        "size": 35439,
+        "sha256": "e372820657b1e451f4d0efa062ca3de64049524dda56dfc5546cc61a8bd1f945",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/122_Sedan-Wells-Bourouiba-Li-Why-Do-We-Sneeze/production-status.md",
+        "mode": "100644",
+        "blob": "5c4dbbbe26e20de2531e40f233cebf24a64b5aa1",
+        "size": 7737,
+        "sha256": "3a23ff5113ed1d51b7a3d8351d031b7a0db71dde99be8bd56c23a48642d92f3d",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/122_Sedan-Wells-Bourouiba-Li-Why-Do-We-Sneeze/status.json",
+        "mode": "100644",
+        "blob": "3ff43ebeb5627578ca9f61fd7e1c23a4aa5082ba",
+        "size": 1404,
+        "sha256": "0a0e3d2375b0e34061eddffff290a56bab61c48a1d33a40f2a46b7ea2ebd3fcd",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/123_Vauquelin-Nishimura-Zhang-Sun-Why-Does-Hair-Turn-Grey/01_Script/episode_script_draft_v01.md",
+        "mode": "100644",
+        "blob": "dbbcb9dee384df4c3067224d60077b29f4bb8263",
+        "size": 2033,
+        "sha256": "6260fe3b439addf2093d3f155814c7942bc93efaeb8a4d8e6843f42364dfb55f",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/123_Vauquelin-Nishimura-Zhang-Sun-Why-Does-Hair-Turn-Grey/02_Voiceover/README.md",
+        "mode": "100644",
+        "blob": "6a20602ffa03f133083b43f92cdbeed67f6d5cf0",
+        "size": 391,
+        "sha256": "a6f68ce06a3a64cbd983f6d70d387063a0640c30f107dc8011e98d9ae18181ab",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/123_Vauquelin-Nishimura-Zhang-Sun-Why-Does-Hair-Turn-Grey/04_Generated-Clips/01_Raw/.gitkeep",
+        "mode": "100644",
+        "blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+        "size": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/123_Vauquelin-Nishimura-Zhang-Sun-Why-Does-Hair-Turn-Grey/07_Edit-Project/.env.example",
+        "mode": "100644",
+        "blob": "a2ea8b0014fefa80c8d357cf8cb934fa8ca449f2",
+        "size": 81,
+        "sha256": "19441f72e7bb760407114028895accd4dc50a346f7dcdfa5cccfad3cc8ef73a1",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/123_Vauquelin-Nishimura-Zhang-Sun-Why-Does-Hair-Turn-Grey/07_Edit-Project/parts/part-01_plates_v01.json",
+        "mode": "100644",
+        "blob": "e9f6aa08829f8872d550082b049a96ea6ab84372",
+        "size": 2834,
+        "sha256": "0d48ca96c29ce7f39c74b5283a6f41ce17b264e16842b333fa0026012e41309f",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/123_Vauquelin-Nishimura-Zhang-Sun-Why-Does-Hair-Turn-Grey/08_Thumbnail/README.md",
+        "mode": "100644",
+        "blob": "c7c3126ec1dff806dff62dc557b2b76a54899013",
+        "size": 573,
+        "sha256": "affa66daf70fc04360a72222c09241d8439babf66ab1e18f9d505e75b8902ec8",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/123_Vauquelin-Nishimura-Zhang-Sun-Why-Does-Hair-Turn-Grey/10_Shorts/README.md",
+        "mode": "100644",
+        "blob": "b617a4bfd1ec93e581b3658bb37ad0a0bfd9a299",
+        "size": 1697,
+        "sha256": "79cad1b576ffbbe639c2fc664d7d458711d0aa5daad9a8df18ef827b941a1ecb",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/123_Vauquelin-Nishimura-Zhang-Sun-Why-Does-Hair-Turn-Grey/11_Upload-Package/PRE_BUILD_VIDIQ_AUDIT.md",
+        "mode": "100644",
+        "blob": "1b6c90bc5ab0e69cc991e2b8b3dfa6c8356e5013",
+        "size": 9651,
+        "sha256": "08efd0a155e78038e50016fa842628ea79ef08d9d5a8035fa9ad24238e5e41b8",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/123_Vauquelin-Nishimura-Zhang-Sun-Why-Does-Hair-Turn-Grey/11_Upload-Package/PRODUCTION_CHECKLIST_V2.md",
+        "mode": "100644",
+        "blob": "8087b4c6e2b2835453fc66fd63da9d861141e99f",
+        "size": 3073,
+        "sha256": "98cb2a10e64c3a5322493ef86f8f3aa25307b1e9462861f4c3568391377a9877",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/123_Vauquelin-Nishimura-Zhang-Sun-Why-Does-Hair-Turn-Grey/11_Upload-Package/evidence_2026-11-20_neighbours.json",
+        "mode": "100644",
+        "blob": "64077333422ec75b43c4c510ba83fbceb1f8f20c",
+        "size": 5231,
+        "sha256": "2f028db65878279570f661eeffbaf747d177166d85f41c375943ad5aa775e861",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/123_Vauquelin-Nishimura-Zhang-Sun-Why-Does-Hair-Turn-Grey/11_Upload-Package/evidence_2026-11-20_public_search.json",
+        "mode": "100644",
+        "blob": "eaababd297ab7ab65c1f2f0faab7f58b8d1c274b",
+        "size": 19364,
+        "sha256": "9b2d0fb435934b86e40863bae9c57caae6a14f646d86e540b6b550399a9d0e17",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/123_Vauquelin-Nishimura-Zhang-Sun-Why-Does-Hair-Turn-Grey/README.md",
+        "mode": "100644",
+        "blob": "0f3b0708ab28a358eb9f2e66046c385e7dffc2d9",
+        "size": 2172,
+        "sha256": "61ae56c16b4071cf4bed3a403ccedf7ffeb4cca73d4185d515087045294a2c8e",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/123_Vauquelin-Nishimura-Zhang-Sun-Why-Does-Hair-Turn-Grey/TOPIC.md",
+        "mode": "100644",
+        "blob": "5eb3067d33679df23541e3b51a0300b8680eee66",
+        "size": 36405,
+        "sha256": "6c643ad9331d52bd069977e4291c479413231369604e00322c3f0072233eadb5",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/123_Vauquelin-Nishimura-Zhang-Sun-Why-Does-Hair-Turn-Grey/production-status.md",
+        "mode": "100644",
+        "blob": "e2c0d07f688a03aab16abe5f0c9b5cbd9acf9c97",
+        "size": 7590,
+        "sha256": "fad89505772d85135cbfdc7526b5661dc4a0d664d82f37975770b2ca7ed75a92",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/123_Vauquelin-Nishimura-Zhang-Sun-Why-Does-Hair-Turn-Grey/status.json",
+        "mode": "100644",
+        "blob": "132b3219b55f10c5719dd9db19c8cea74d2ed71d",
+        "size": 1379,
+        "sha256": "4541bb3eb39e60af9b537a3fd820e62ad42151dd7f4357db1fee0b04000efb0e",
+        "merged": false
+      }
+    ]
+  },
+  {
+    "pr": 689,
+    "disposition": "CLOSE_UNMERGED_SUPERSEDED_BY_PR690_PR692",
+    "head": "300c972e6bd450e3104c23b1dfe20f6e7f075ee6",
+    "branch": "claudecode/J3203",
+    "is_draft": false,
+    "base_branch": "main",
+    "base_sha": "f3188f03b9e5a727d5cdf57bc19da760b6746ac6",
+    "diff_base": "f3188f03b9e5a727d5cdf57bc19da760b6746ac6",
+    "tree": "cab85c5e4cf4ca45cc537dec73906343fdeac08b",
+    "tree_inventory_sha256": "17627dbf2cdd93500536754b002a99b4ba7f4b159b664140d365c51a31067b54",
+    "files": [
+      {
+        "path": "02_Video-Projects/124_Halley-Joly-Why-Is-The-Ocean-Salty/01_Script/episode_script_draft_v01.md",
+        "mode": "100644",
+        "blob": "dbbcb9dee384df4c3067224d60077b29f4bb8263",
+        "size": 2033,
+        "sha256": "6260fe3b439addf2093d3f155814c7942bc93efaeb8a4d8e6843f42364dfb55f",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/124_Halley-Joly-Why-Is-The-Ocean-Salty/02_Voiceover/README.md",
+        "mode": "100644",
+        "blob": "6a20602ffa03f133083b43f92cdbeed67f6d5cf0",
+        "size": 391,
+        "sha256": "a6f68ce06a3a64cbd983f6d70d387063a0640c30f107dc8011e98d9ae18181ab",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/124_Halley-Joly-Why-Is-The-Ocean-Salty/04_Generated-Clips/01_Raw/.gitkeep",
+        "mode": "100644",
+        "blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+        "size": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/124_Halley-Joly-Why-Is-The-Ocean-Salty/07_Edit-Project/.env.example",
+        "mode": "100644",
+        "blob": "a2ea8b0014fefa80c8d357cf8cb934fa8ca449f2",
+        "size": 81,
+        "sha256": "19441f72e7bb760407114028895accd4dc50a346f7dcdfa5cccfad3cc8ef73a1",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/124_Halley-Joly-Why-Is-The-Ocean-Salty/07_Edit-Project/parts/part-01_plates_v01.json",
+        "mode": "100644",
+        "blob": "e9f6aa08829f8872d550082b049a96ea6ab84372",
+        "size": 2834,
+        "sha256": "0d48ca96c29ce7f39c74b5283a6f41ce17b264e16842b333fa0026012e41309f",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/124_Halley-Joly-Why-Is-The-Ocean-Salty/08_Thumbnail/README.md",
+        "mode": "100644",
+        "blob": "c7c3126ec1dff806dff62dc557b2b76a54899013",
+        "size": 573,
+        "sha256": "affa66daf70fc04360a72222c09241d8439babf66ab1e18f9d505e75b8902ec8",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/124_Halley-Joly-Why-Is-The-Ocean-Salty/10_Shorts/README.md",
+        "mode": "100644",
+        "blob": "b617a4bfd1ec93e581b3658bb37ad0a0bfd9a299",
+        "size": 1697,
+        "sha256": "79cad1b576ffbbe639c2fc664d7d458711d0aa5daad9a8df18ef827b941a1ecb",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/124_Halley-Joly-Why-Is-The-Ocean-Salty/11_Upload-Package/PRE_BUILD_VIDIQ_AUDIT.md",
+        "mode": "100644",
+        "blob": "ecce2eb86cc3addb8905aaf0136812558ef93d56",
+        "size": 5817,
+        "sha256": "9f6d495a9bd23ae502a43c798347859f2fe4554f754cd787d4fd09c827d11a08",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/124_Halley-Joly-Why-Is-The-Ocean-Salty/11_Upload-Package/PRODUCTION_CHECKLIST_V2.md",
+        "mode": "100644",
+        "blob": "8087b4c6e2b2835453fc66fd63da9d861141e99f",
+        "size": 3073,
+        "sha256": "98cb2a10e64c3a5322493ef86f8f3aa25307b1e9462861f4c3568391377a9877",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/124_Halley-Joly-Why-Is-The-Ocean-Salty/11_Upload-Package/evidence_2026-11-20_neighbours.json",
+        "mode": "100644",
+        "blob": "3e4a932e6b6b2e66559fba53956d8e062a8fdb6f",
+        "size": 6082,
+        "sha256": "0b52d17c9c5869685747aadffdf02bf45034ab2cda7565263c2cca069b3b8be5",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/124_Halley-Joly-Why-Is-The-Ocean-Salty/11_Upload-Package/evidence_2026-11-20_public_search.json",
+        "mode": "100644",
+        "blob": "5453292bb830d9ba49c695d4d6384f2c1e6003ff",
+        "size": 4580,
+        "sha256": "622b76bf6c90d3b64fef93aa01a3c4a180eecd11cf85c6acc97ce88f8d6ca75b",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/124_Halley-Joly-Why-Is-The-Ocean-Salty/README.md",
+        "mode": "100644",
+        "blob": "e198c6933060c4d9e89e9f210f41d6618dc5077b",
+        "size": 1698,
+        "sha256": "de257f41d8d799df375bcc8eef4520606eb3bbbffdca61cacd91031cecc71723",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/124_Halley-Joly-Why-Is-The-Ocean-Salty/TOPIC.md",
+        "mode": "100644",
+        "blob": "7a71b4b1255aa95a4d0b0584a11082aac34ac05f",
+        "size": 8843,
+        "sha256": "8978d929ef03a70f8c4b2a05006dd4d691c2a643fcd174d9e69eaacc23446df3",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/124_Halley-Joly-Why-Is-The-Ocean-Salty/production-status.md",
+        "mode": "100644",
+        "blob": "fdb1c02b5e370cf633f0f3027376e38a3f3601e8",
+        "size": 800,
+        "sha256": "9e2aa74c55837aa49517b5a873bddcb7687d02c19365f517b083beb2ede7dcce",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/124_Halley-Joly-Why-Is-The-Ocean-Salty/status.json",
+        "mode": "100644",
+        "blob": "0cd1f201cf72eb839c8d03ac2726c4d71b7fd6ff",
+        "size": 1102,
+        "sha256": "2989ad24c5d5778b5e6eaca474b92bc9d340a839232ec6f3d9e5894b3a419dea",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/125_Galileo-Newton-Laplace-What-Causes-The-Tides/01_Script/episode_script_draft_v01.md",
+        "mode": "100644",
+        "blob": "dbbcb9dee384df4c3067224d60077b29f4bb8263",
+        "size": 2033,
+        "sha256": "6260fe3b439addf2093d3f155814c7942bc93efaeb8a4d8e6843f42364dfb55f",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/125_Galileo-Newton-Laplace-What-Causes-The-Tides/02_Voiceover/README.md",
+        "mode": "100644",
+        "blob": "6a20602ffa03f133083b43f92cdbeed67f6d5cf0",
+        "size": 391,
+        "sha256": "a6f68ce06a3a64cbd983f6d70d387063a0640c30f107dc8011e98d9ae18181ab",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/125_Galileo-Newton-Laplace-What-Causes-The-Tides/04_Generated-Clips/01_Raw/.gitkeep",
+        "mode": "100644",
+        "blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+        "size": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/125_Galileo-Newton-Laplace-What-Causes-The-Tides/07_Edit-Project/.env.example",
+        "mode": "100644",
+        "blob": "a2ea8b0014fefa80c8d357cf8cb934fa8ca449f2",
+        "size": 81,
+        "sha256": "19441f72e7bb760407114028895accd4dc50a346f7dcdfa5cccfad3cc8ef73a1",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/125_Galileo-Newton-Laplace-What-Causes-The-Tides/07_Edit-Project/parts/part-01_plates_v01.json",
+        "mode": "100644",
+        "blob": "e9f6aa08829f8872d550082b049a96ea6ab84372",
+        "size": 2834,
+        "sha256": "0d48ca96c29ce7f39c74b5283a6f41ce17b264e16842b333fa0026012e41309f",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/125_Galileo-Newton-Laplace-What-Causes-The-Tides/08_Thumbnail/README.md",
+        "mode": "100644",
+        "blob": "c7c3126ec1dff806dff62dc557b2b76a54899013",
+        "size": 573,
+        "sha256": "affa66daf70fc04360a72222c09241d8439babf66ab1e18f9d505e75b8902ec8",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/125_Galileo-Newton-Laplace-What-Causes-The-Tides/10_Shorts/README.md",
+        "mode": "100644",
+        "blob": "b617a4bfd1ec93e581b3658bb37ad0a0bfd9a299",
+        "size": 1697,
+        "sha256": "79cad1b576ffbbe639c2fc664d7d458711d0aa5daad9a8df18ef827b941a1ecb",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/125_Galileo-Newton-Laplace-What-Causes-The-Tides/11_Upload-Package/PRE_BUILD_VIDIQ_AUDIT.md",
+        "mode": "100644",
+        "blob": "ecce2eb86cc3addb8905aaf0136812558ef93d56",
+        "size": 5817,
+        "sha256": "9f6d495a9bd23ae502a43c798347859f2fe4554f754cd787d4fd09c827d11a08",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/125_Galileo-Newton-Laplace-What-Causes-The-Tides/11_Upload-Package/PRODUCTION_CHECKLIST_V2.md",
+        "mode": "100644",
+        "blob": "8087b4c6e2b2835453fc66fd63da9d861141e99f",
+        "size": 3073,
+        "sha256": "98cb2a10e64c3a5322493ef86f8f3aa25307b1e9462861f4c3568391377a9877",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/125_Galileo-Newton-Laplace-What-Causes-The-Tides/11_Upload-Package/evidence_2026-11-20_neighbours.json",
+        "mode": "100644",
+        "blob": "b533e3d23bb83cc28f73df19f6a9dfc9c656f780",
+        "size": 3899,
+        "sha256": "39c480fb0ac26720592c565e7a2cd7c0f9bfb4b08f2e068f1e283fb26b1bddf1",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/125_Galileo-Newton-Laplace-What-Causes-The-Tides/11_Upload-Package/evidence_2026-11-20_public_search.json",
+        "mode": "100644",
+        "blob": "123a3cde381b9dcfeb067b312d289aca4640ec9b",
+        "size": 5784,
+        "sha256": "077f25128325bd89163934deb49101bddafa48e2ad2a899d83ad571fd348ee31",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/125_Galileo-Newton-Laplace-What-Causes-The-Tides/README.md",
+        "mode": "100644",
+        "blob": "e198c6933060c4d9e89e9f210f41d6618dc5077b",
+        "size": 1698,
+        "sha256": "de257f41d8d799df375bcc8eef4520606eb3bbbffdca61cacd91031cecc71723",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/125_Galileo-Newton-Laplace-What-Causes-The-Tides/TOPIC.md",
+        "mode": "100644",
+        "blob": "d15d3df9570e68023dfd05ad18c4b97ac28861cc",
+        "size": 8344,
+        "sha256": "baf0519c7174191a85760c67283ed3961404d75cbe90701b2033aff30708d944",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/125_Galileo-Newton-Laplace-What-Causes-The-Tides/production-status.md",
+        "mode": "100644",
+        "blob": "fdb1c02b5e370cf633f0f3027376e38a3f3601e8",
+        "size": 800,
+        "sha256": "9e2aa74c55837aa49517b5a873bddcb7687d02c19365f517b083beb2ede7dcce",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/125_Galileo-Newton-Laplace-What-Causes-The-Tides/status.json",
+        "mode": "100644",
+        "blob": "71f02500ffb1f599dcdc8088b8bff17db6f0b512",
+        "size": 1095,
+        "sha256": "58a329416e3d7c076ac6cceac41c4a923c1aca12bb1cde922439ba40029e58f4",
+        "merged": false
+      }
+    ]
+  },
+  {
+    "pr": 803,
+    "disposition": "RETAIN_OPEN_RECONCILED_PENDING_INDEPENDENT_CHIEF",
+    "head": "756e4d77f82d63650e49982378e261f14fa57f5a",
+    "branch": "gemini/J3501-hos009-studio-finish",
+    "is_draft": false,
+    "base_branch": "main",
+    "base_sha": "b0869d8547c3cc20a03d5ab27ebc1c8a2fc44521",
+    "diff_base": "b0869d8547c3cc20a03d5ab27ebc1c8a2fc44521",
+    "tree": "c7d4c0366ce83eb2c592a107f25ff43de4180ebe",
+    "tree_inventory_sha256": "ed26b5a89fb6239b31e037f091b4cbfb4603cbbcb00782795377569651dc1e20",
+    "files": [
+      {
+        "path": "02_Video-Projects/009_The-Falling-Moon-Gravity/10_Shorts/SHORTS_RELEASE.json",
+        "mode": "100644",
+        "blob": "88c5d558f029664441d8d9582f80acde327ede15",
+        "size": 1875,
+        "sha256": "58af2c79d2087c951a37194c8edd2dcac730cb114a8f8fdde5da78332f725aa5",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/009_The-Falling-Moon-Gravity/11_Upload-Package/DELIVERY_J3501.md",
+        "mode": "100644",
+        "blob": "7f735ff2988ac9e4a6aaf495e84dedb185b5cdaf",
+        "size": 4206,
+        "sha256": "50ff3132104034bd21381661eed3cd95a03617fdf907a775edee3ede15d4e994",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/009_The-Falling-Moon-Gravity/11_Upload-Package/LAUNCH_PLAN.md",
+        "mode": "100644",
+        "blob": "384b01457087dd2e47e9f0d1300a8c6f380e0827",
+        "size": 3045,
+        "sha256": "68dbb2a9bf0fe8d51c328365fb85543da100f39a6e568fb8badcc77a03d8bd71",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/009_The-Falling-Moon-Gravity/production-status.md",
+        "mode": "100644",
+        "blob": "1808e0bdc43c18ca58ccf6010277b33a56b880f6",
+        "size": 49222,
+        "sha256": "bf6ff220167a7f5b411816263f68819a7e87864840751605ca696664c34c6d4c",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/009_The-Falling-Moon-Gravity/status.json",
+        "mode": "100644",
+        "blob": "9f172f7a1ede99efdcc17ddc8eb5fe46df72f2e9",
+        "size": 7278,
+        "sha256": "ecd9dfd54ff43aa3bb522c22cfcbd29be03916ddc7872b1f04149d189659973b",
+        "merged": false
+      }
+    ]
+  },
+  {
+    "pr": 809,
+    "disposition": "RETAIN_OPEN_RECONCILED_PENDING_INDEPENDENT_CHIEF",
+    "head": "35cfe497e6832d8f00f44d7d2565778d52c8b910",
+    "branch": "gemini/j3848-franklin-studio-records",
+    "is_draft": false,
+    "base_branch": "main",
+    "base_sha": "b0869d8547c3cc20a03d5ab27ebc1c8a2fc44521",
+    "diff_base": "b0869d8547c3cc20a03d5ab27ebc1c8a2fc44521",
+    "tree": "9ec885d37429755d19c86e135478c34d9993f4af",
+    "tree_inventory_sha256": "93478643c8602e53e4da66277bcc579ca97197b2f87cca485a3660be7a08c16b",
+    "files": [
+      {
+        "path": "00_Brand/Channel-Setup/audits/live_fixes/2026-11-27_J3845.md",
+        "mode": "100644",
+        "blob": "c3250e8dda56eacbe75d61b95a2a3d2fc25a7e84",
+        "size": 16670,
+        "sha256": "41e7c036c32bf1b3c460a733392f57c52be2250dcab89758023f55f54ca52c15",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/008_Lightning-Franklin/production-status.md",
+        "mode": "100644",
+        "blob": "6f7efecd353c7c8e3381aa8f4104234d5cb938d0",
+        "size": 60676,
+        "sha256": "db5baedff5154174a26b4cada438a585201338255735e9f36ec6158da7b0a1a5",
+        "merged": false
+      }
+    ]
+  },
+  {
+    "pr": 813,
+    "disposition": "RETAIN_OPEN_RECONCILED_PENDING_INDEPENDENT_CHIEF",
+    "head": "82bf62ef7827ee87776aaba0c76c9eec089e0935",
+    "branch": "gemini/J3880-franklin-fixes-and-records",
+    "is_draft": false,
+    "base_branch": "main",
+    "base_sha": "b0869d8547c3cc20a03d5ab27ebc1c8a2fc44521",
+    "diff_base": "b0869d8547c3cc20a03d5ab27ebc1c8a2fc44521",
+    "tree": "9abcc7c0b2146ce93a31914a9f033dc85c3c8640",
+    "tree_inventory_sha256": "c4f6017028b88c2c794b4710ae994ac4d15c3d6150c935945119c0910e4e4eb7",
+    "files": [
+      {
+        "path": "00_Brand/Channel-Setup/PINNED_COMMENTS.json",
+        "mode": "100644",
+        "blob": "f007155cd8583eb02d19bcebea11f9a04761c235",
+        "size": 1076,
+        "sha256": "776cefe269ed55ada23a896e9f28647038b8fb687f1bc1cc798548f40767918a",
+        "merged": false
+      },
+      {
+        "path": "00_Brand/Channel-Setup/audits/live_fixes/2026-11-27_J3880.md",
+        "mode": "100644",
+        "blob": "03f0ebd9689f8a263668d5b796da1d917fb3ee32",
+        "size": 11288,
+        "sha256": "0a84e808460db3728894205a768e049f884a35031292568942a3ff54f7299f4f",
+        "merged": false
+      },
+      {
+        "path": "00_Brand/Channel-Setup/audits/shorts_open_library/library.json",
+        "mode": "100644",
+        "blob": "3fb37519daffab273c36011713607bebb471793a",
+        "size": 82105,
+        "sha256": "3e085a8e27c865cc3aed991f9027aaf41903ed4a208cc54418161e59e7819dc7",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/008_Lightning-Franklin/production-status.md",
+        "mode": "100644",
+        "blob": "f44641a3a5bd4722f43c402b5297b5ad091e11a9",
+        "size": 61915,
+        "sha256": "d50973245ab4def07b309d6ed198f3ae4e55696564f14ec0c70807f355734bfa",
+        "merged": false
+      }
+    ]
+  },
+  {
+    "pr": 819,
+    "disposition": "RETAIN_OPEN_RECONCILED_PENDING_INDEPENDENT_CHIEF",
+    "head": "441abc27e75dc4a80660a3aed577b2b31e2bf429",
+    "branch": "j3976-hos-paid-promo-fixes",
+    "is_draft": false,
+    "base_branch": "main",
+    "base_sha": "b0869d8547c3cc20a03d5ab27ebc1c8a2fc44521",
+    "diff_base": "b0869d8547c3cc20a03d5ab27ebc1c8a2fc44521",
+    "tree": "bccf1b6cffa2f7bc5e2d8e095f43c2eb0f5faeda",
+    "tree_inventory_sha256": "62da09104a0a8be6b5971659f85dae24601bc30329cea30679f37e18ff9eb2ab",
+    "files": [
+      {
+        "path": "00_Brand/Channel-Setup/audits/LIVE_VIDEOS.json",
+        "mode": "100644",
+        "blob": "57dc843b2ab9877ce45c4a836db5dcacaa69d85c",
+        "size": 8808,
+        "sha256": "ce9abc72608b1cf99d12c7017a9921cfb7b362feb1edef4527329eea5936bbde",
+        "merged": false
+      },
+      {
+        "path": "00_Brand/Channel-Setup/audits/live_fixes/2026-11-28_J3976.md",
+        "mode": "100644",
+        "blob": "685d00b085a2f1c508182bbb56964a21fde49202",
+        "size": 13883,
+        "sha256": "12575a6fe090a6794c51c70ad6d4d7df98a34c222138501147766241b10654c0",
+        "merged": false
+      },
+      {
+        "path": "00_Brand/Channel-Setup/audits/shorts_open_library/library.json",
+        "mode": "100644",
+        "blob": "f198896a15dcbee4f10021779b3dfba0597d80b3",
+        "size": 79121,
+        "sha256": "9270a0df1c58bb4b1c324fa07560ade943892a8bc259c5b7e336a32b84b356da",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/002_How-Did-We-Discover-The-Periodic-Table/production-status.md",
+        "mode": "100644",
+        "blob": "490c67743e2e07d3ba8fa4ae222c7f558bc10b38",
+        "size": 49015,
+        "sha256": "b715e84d16761e972184f8efb7d827db335aedd634591295d3f74fc4fe831194",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/003_Invisible-Bones-X-Rays/production-status.md",
+        "mode": "100644",
+        "blob": "be417a4e80e7c23b84e5c083e7448d6bf3dd362c",
+        "size": 22288,
+        "sha256": "3bb6f19657247554005190e4e63c9c53014235b1a931ca0e3260e1f2ec3f364f",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/004_Whats-Really-Inside-An-Atom/production-status.md",
+        "mode": "100644",
+        "blob": "3109f3f2ac81b6abf73e02aad5ecda0753046e8a",
+        "size": 61792,
+        "sha256": "35246c7a802bfe924a2abbceb0964f25a6c9931cd6cb3d1a131099940aef429c",
+        "merged": false
+      }
+    ]
+  },
+  {
+    "pr": 837,
+    "disposition": "RETAIN_OPEN_UPDATED_HEAD_PENDING_CAPABLE_QA_AND_INDEPENDENT_CHIEF",
+    "head": "1420f15b2be5c502d86c22b915d34216eeff8c64",
+    "branch": "codex/J4141-opening",
+    "is_draft": false,
+    "base_branch": "main",
+    "base_sha": "f3403bbfffd4610a9c4eaf5c7120b239c6bf1478",
+    "diff_base": "f3403bbfffd4610a9c4eaf5c7120b239c6bf1478",
+    "tree": "e738fcaf8cc7dba809f10e38be187f4ba577310f",
+    "tree_inventory_sha256": "80274ba5f1e90cf9da24f5e39a6b42d355bd1328f1f42fc6f94763f1accaa9df",
+    "files": [
+      {
+        "path": "02_Video-Projects/009_The-Falling-Moon-Gravity/10_Shorts/J3871/v05/BUILD.json",
+        "mode": "100644",
+        "blob": "4746f373f8daac9078fd2b329a6279d964f0f4bc",
+        "size": 9298,
+        "sha256": "a2ba55b35df88ca2381a452013483b89fc0144ad73ffb8d7ded7fb994da3252d",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/009_The-Falling-Moon-Gravity/10_Shorts/J3871/v05/CODE_HASHES.json",
+        "mode": "100644",
+        "blob": "ae3b8da5ad9829ac5f3add0b706eefe82712fcda",
+        "size": 1013,
+        "sha256": "b387d66ab8bd749d61c8cd9c90e13c9e11a81d32d42a5606a7af32c0a2246282",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/009_The-Falling-Moon-Gravity/10_Shorts/J3871/v05/CORRESPONDENCE.json",
+        "mode": "100644",
+        "blob": "4c5689f286325485efb4ff4f931f5ba1545a0431",
+        "size": 11795,
+        "sha256": "9be09778dd7c6712bce0352e5d98202210cf0c72a97f77b0673503f237c17c20",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/009_The-Falling-Moon-Gravity/10_Shorts/J3871/v05/DIAGNOSIS.json",
+        "mode": "100644",
+        "blob": "979e5b3817c3f9498e327de8144cc6626a9c4058",
+        "size": 9132,
+        "sha256": "c020c9320ea284d27f5e3104120e497b00abe51f7a1fc69cf15ad70f2323bee7",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/009_The-Falling-Moon-Gravity/10_Shorts/J3871/v05/GATES.json",
+        "mode": "100644",
+        "blob": "e07c18319b22d8b032080ec4612c13ddb2501b47",
+        "size": 7396,
+        "sha256": "1bd84f821647f3967d248b058863ef8e53157f7e86445f9702266a34d891eef1",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/009_The-Falling-Moon-Gravity/10_Shorts/J3871/v05/HASHES.json",
+        "mode": "100644",
+        "blob": "c423fce851d44684378d655e4a2d698cf96592e1",
+        "size": 1316,
+        "sha256": "0ec6d724029b564ca19a10d0de67b286b18b7152a6dd544e890c1f3bdb7b1f22",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/009_The-Falling-Moon-Gravity/10_Shorts/J3871/v05/J4141-gates.py",
+        "mode": "100644",
+        "blob": "c81ed2a2ea02d98ec96055de27547947c953eb60",
+        "size": 2620,
+        "sha256": "02f0168b1b6b324454a2187c04e126b5fae91d2377964e546cc07c703bbc5e39",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/009_The-Falling-Moon-Gravity/10_Shorts/J3871/v05/J4141-verify.py",
+        "mode": "100644",
+        "blob": "9f65c710d69ba42c2f81a0178490fa66f91bde88",
+        "size": 5034,
+        "sha256": "11a5735798be973f701ecbd576da4b454b6210370fec9896626c06daa3848412",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/009_The-Falling-Moon-Gravity/10_Shorts/J3871/v05/OPENING_FRAMES.json",
+        "mode": "100644",
+        "blob": "73842eeccb12270556ac25d76e2505fdd3bf5414",
+        "size": 19549,
+        "sha256": "13241915c2e69051e1afa7204a9107f399fb8878bb71b73e81537234ab55eafd",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/009_The-Falling-Moon-Gravity/10_Shorts/J3871/v05/PRESCRIPTION.md",
+        "mode": "100644",
+        "blob": "55282964bed3339e017b385e05624129cd3909fe",
+        "size": 355,
+        "sha256": "cd26a43eb954e4c0a7a8327cc20ef59f90819e218c8bd992ab39820e2ca2b177",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/009_The-Falling-Moon-Gravity/10_Shorts/J3871/v05/REPORT.md",
+        "mode": "100644",
+        "blob": "c9a6ae8313c245beac2cae3bd391741e0dff3ce3",
+        "size": 3282,
+        "sha256": "319949d4e80cfa11fa3715c3719dec417c892cd4df57c63aad0dcbb123b1dbbb",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/009_The-Falling-Moon-Gravity/10_Shorts/J3871/v05/UNCHANGED_INPUTS.json",
+        "mode": "100644",
+        "blob": "ad0a804578b48e87cdd65bbf05f4678c250a68ed",
+        "size": 3918,
+        "sha256": "afffa50a12cdfc3b1d176c74aa8ccab508b5f5de8c0366150e2fbd596c6aa49e",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/009_The-Falling-Moon-Gravity/10_Shorts/J3871/v05/cuts.json",
+        "mode": "100644",
+        "blob": "c0a2a8485884f2bf43538afbef601ac4efc0549a",
+        "size": 3450,
+        "sha256": "dfa58c6517431de1c787753c33be116ebbb7cae638a30f1428ad2c34966339f3",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/009_The-Falling-Moon-Gravity/10_Shorts/J3871/v05/diagnose.py",
+        "mode": "100644",
+        "blob": "67d6ea8021836c9f8df14d8d9c32ca4c7a198843",
+        "size": 2353,
+        "sha256": "4a02962b843cfb6250ee68684ebbeed757383fa5ef75a0a31c3a4625f5ce0a20",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/009_The-Falling-Moon-Gravity/10_Shorts/J3871/v05/diagnose.txt",
+        "mode": "100644",
+        "blob": "7668b7142037b01bd6d6887f80d6032cdfdc2a85",
+        "size": 4610,
+        "sha256": "9ab894d2cf56460ac2d9661f1d3e1206130d86511b723c2e3b5c80e611c52436",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/009_The-Falling-Moon-Gravity/10_Shorts/J3871/v05/music.json",
+        "mode": "100644",
+        "blob": "762e6b2da30b89a9450a5078350658d893dd19f1",
+        "size": 607,
+        "sha256": "c2415ecbe477e23fa6f1e6d33ab7b93d23630bdfd031da36a20ffa3d4146b71f",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/009_The-Falling-Moon-Gravity/10_Shorts/J3871/v05/music.txt",
+        "mode": "100644",
+        "blob": "ebeefcd15a6f2639a40d8c2d7c7bc9c96b86936f",
+        "size": 305,
+        "sha256": "d455322ecc565c38313867164aca1c5654c7adac93996a2296a322f044d02052",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/009_The-Falling-Moon-Gravity/10_Shorts/J3871/v05/open.txt",
+        "mode": "100644",
+        "blob": "958c3a7081f0cc5505827b38be26e88b7ebea3b1",
+        "size": 970,
+        "sha256": "7d7fa18d25c5a9d6702dd1da9d6576324c841d7e6b4286023ee0af2f3e80cc75",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/009_The-Falling-Moon-Gravity/10_Shorts/J3871/v05/picture.txt",
+        "mode": "100644",
+        "blob": "edbb54b5c6a011305141db73e8b0fbf42b14d6aa",
+        "size": 1856,
+        "sha256": "921f5dcc03f9bb07ada4f10040d399f53699b80c6cf60e9458b6de5674729807",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/009_The-Falling-Moon-Gravity/10_Shorts/J3871/v05/picture/PICTURE_QA.md",
+        "mode": "100644",
+        "blob": "c964b6486db6b7ac7f7548222abc974e800efe21",
+        "size": 4306,
+        "sha256": "7f392095d0977110d2ad04a17a541db49ab23f079186f217bf1b47adc110b3ac",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/009_The-Falling-Moon-Gravity/10_Shorts/J3871/v05/picture/picture_qa.json",
+        "mode": "100644",
+        "blob": "f8b8ff5f8b10c84c7bf8c664e18853edabd8a6b9",
+        "size": 14315,
+        "sha256": "fff9ac46919d0d0faee0aac01bb21bc72d4cfd0dee4e53e42b6f25101dee4b28",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/009_The-Falling-Moon-Gravity/10_Shorts/J3871/v05/polish.json",
+        "mode": "100644",
+        "blob": "e6098d3214cfcb86383829d8eb10cdbd3f05655f",
+        "size": 4725,
+        "sha256": "ba0f302ec3c1f8b956444c940dc55e34ebc926ea0bc400d0806b63bf01028e28",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/009_The-Falling-Moon-Gravity/10_Shorts/J3871/v05/polish.txt",
+        "mode": "100644",
+        "blob": "52b8ce0605775630fcbf550d6903febc3ad7c878",
+        "size": 514,
+        "sha256": "513ef2077b7107e4d46dee682e56361375dd04552c64b08bb8c5860869b93ab3",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/009_The-Falling-Moon-Gravity/10_Shorts/J3871/v05/pool.json",
+        "mode": "100644",
+        "blob": "141185709b43955f9142221ad948761521fd7adb",
+        "size": 743,
+        "sha256": "e1ae3306b52f39428b4d1e43eade5262c671f9e00e2b86fa4145ded32f412244",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/009_The-Falling-Moon-Gravity/10_Shorts/J3871/v05/repository-checks.txt",
+        "mode": "100644",
+        "blob": "ce4f687dc1aa2a6ee26f8b1f76944037fe7bb1d6",
+        "size": 24012,
+        "sha256": "dfcabab1c724d8aafe3a046e3f0ff336493b2074865b6a7b0715d7a57fe1cb68",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/009_The-Falling-Moon-Gravity/10_Shorts/J3871/v05/sfx.json",
+        "mode": "100644",
+        "blob": "e3eb63e2668ef5b1741de43620a99d1dd25af394",
+        "size": 120,
+        "sha256": "8c48f5379625610d435a39ddf1c8b73283f154d12a9aacafdfe82b39f4f54a2a",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/009_The-Falling-Moon-Gravity/10_Shorts/J3871/v05/sfx.txt",
+        "mode": "100644",
+        "blob": "c0439e403f3b3414e74c38e11d795610bb99783c",
+        "size": 54,
+        "sha256": "d93655031794920b4df64bc871f3786736ac8bd980ca28acfe9468691fc1a8b6",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/009_The-Falling-Moon-Gravity/10_Shorts/J3871/v05/spoken.txt",
+        "mode": "100644",
+        "blob": "817c71de6b30f7c40b802337399b859c1227f3fb",
+        "size": 256,
+        "sha256": "6738d0d2655b1ea6701e40c0798fdaced3bc451bbde28c8ca0a9a3f319fe2fba",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/009_The-Falling-Moon-Gravity/10_Shorts/J3871/v05/terminal_loop.json",
+        "mode": "100644",
+        "blob": "01fba27a13308923ca762dc4d03d292e66c96e46",
+        "size": 1616,
+        "sha256": "7b4a37c87eebfe662e10e71b9fdee7d57d6e638cc66de1ba4d8a0dc9e8f954b3",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/009_The-Falling-Moon-Gravity/10_Shorts/J3871/v05/vo.txt",
+        "mode": "100644",
+        "blob": "af6d4e511b98fee4b879f9a91765a3eaac9c6c40",
+        "size": 60,
+        "sha256": "d10533279fe85f47c50f9f0f2f12a936a0af909c50c4b3764382ebc463e8b6fa",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/009_The-Falling-Moon-Gravity/10_Shorts/J3871/v05/words.json",
+        "mode": "100644",
+        "blob": "febac6637fc922b46f6459fbbb2495e292bc1cd7",
+        "size": 3894,
+        "sha256": "3c9dd0187aaca58f668c950121908eaf3a8ad5b6ee9687c8e8668114305e8e08",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/009_The-Falling-Moon-Gravity/10_Shorts/_build_s03_apple_head_v05.py",
+        "mode": "100644",
+        "blob": "4f6069ffb456c33830309df7eab7d995e3aabccd",
+        "size": 5608,
+        "sha256": "9c0a3ba3aa125d115eb0a3655d0781593135acc354ec4d6aa970135268086aa7",
+        "merged": false
+      }
+    ]
+  }
+]
