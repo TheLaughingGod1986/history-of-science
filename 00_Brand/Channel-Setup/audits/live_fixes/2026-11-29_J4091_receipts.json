@@ -1,0 +1,219 @@
+{
+  "jobId": "J4091",
+  "parentJobId": "J4079",
+  "agent": "gemini",
+  "role": "worker",
+  "channelId": "UCXp7HkBIl1LgaznXuZHJyRg",
+  "cdpPort": 9460,
+  "videoId": "_C92tIJCk8A",
+  "film": "HOS:001 How Did We Discover Germs?",
+  "spendGbp": 0,
+  "generationCredits": 0,
+  "studioSaved": false,
+  "outcome": "no_20s_two_element_layout_passes_live_state_preserved_for_chief_interval_ruling",
+  "masterVerification": {
+    "filename": "hos_001_germs_full_v02.mp4",
+    "sha256": "f49fae7872e9ae16d76e76d01e00444e6fa6159956ee0375fb1df8234d9df195",
+    "matchesShipLockJson": true,
+    "resolution": "1280x720",
+    "fps": 24,
+    "localDurationSec": 364.554688,
+    "studioPlayerDurationSec": 364.553288,
+    "samplesInspected": {
+      "halfSecondGrid": "344.50s to 364.50s (41 stills, 0.5s step)",
+      "fineFlaskExitGrid": "356.75s to 358.50s (8 stills, 0.25s step)",
+      "studioPausedSeeks": [356.5, 361.5]
+    }
+  },
+  "studioElementConstraintsVerified": {
+    "safeAreaNormalized": {
+      "leftMin": 0.022807,
+      "rightMax": 0.977193,
+      "topMin": 0.130841,
+      "bottomMax": 0.847729
+    },
+    "videoElement": {
+      "resizeable": true,
+      "minWidth": 0.322807,
+      "minHeight": 0.322807,
+      "shrinkAttemptResultWidth": 0.322807,
+      "pxAt1280x720": [413, 232]
+    },
+    "subscribeElement": {
+      "resizeable": false,
+      "fixedWidth": 0.154386,
+      "fixedHeight": 0.274464,
+      "pxAt1280x720": [198, 198]
+    }
+  },
+  "measuredTextAndLabelBoxes1280x720": {
+    "SOAP_345.0_to_347.5s": {"px": [1098, 87, 1223, 120], "norm": [0.8578, 0.1208, 0.9555, 0.1667]},
+    "A_MAP_348.5_to_352.0s": {"px": [1074, 87, 1223, 120], "norm": [0.8391, 0.1208, 0.9555, 0.1667]},
+    "INVISIBLE_358.0_to_359.0s": {"px": [903, 87, 1223, 179], "norm": [0.7055, 0.1208, 0.9555, 0.2486]},
+    "endCardLine1_HistoryOfScience": {"px": [441, 311, 831, 365], "norm": [0.3445, 0.4319, 0.6492, 0.5069]},
+    "endCardLine2_DISCOVERY_WONDER_PROOF": {"px": [418, 393, 856, 411], "norm": [0.3266, 0.5458, 0.6687, 0.5708]}
+  },
+  "beforeLiveRead": {
+    "readUtc": "2026-11-29T10:40:10Z",
+    "metaReadUtc": "2026-11-29T10:40:09Z",
+    "startMs": 358542,
+    "endMs": 364541,
+    "durationMs": 5999,
+    "expectedFull20sStartMs": 344541,
+    "elements": [
+      {
+        "id": "12575220324627375708",
+        "kind": "SUBSCRIBE",
+        "offsetMs": 0,
+        "durationMs": 5999,
+        "left": 0.822807,
+        "top": 0.5490654,
+        "width": 0.15438597
+      },
+      {
+        "id": "12575220324627375201",
+        "kind": "VIDEO",
+        "videoType": "VIDEO_TYPE_FIXED",
+        "targetVideoId": "AL_-qlWko_g",
+        "offsetMs": 0,
+        "durationMs": 5999,
+        "left": 0.022807017,
+        "top": 0.52492213,
+        "width": 0.322807
+      },
+      {
+        "id": "16665338703274877365",
+        "kind": "PLAYLIST",
+        "targetPlaylistId": "PLEbpfUzWzcXU",
+        "offsetMs": 0,
+        "durationMs": 5999,
+        "left": 0.022807017,
+        "top": 0.13084112,
+        "width": 0.322807
+      }
+    ],
+    "studioMeta": {
+      "channelId": "UCXp7HkBIl1LgaznXuZHJyRg",
+      "visibility": "Public",
+      "notMadeForKids": true,
+      "alteredContentYes": true,
+      "paidPromotionNo": false,
+      "paidPromotionYes": false,
+      "paidPromotionNote": "Studio UI radios both aria-checked=false (unset); Data API hasPaidProductPlacement=false; untouched per brief",
+      "hasTestReport": false
+    }
+  },
+  "rejected20sTwoElementLayouts": [
+    {
+      "id": "L1_left_stack",
+      "description": "Brief Trial 1: Video AL_-qlWko_g upper-left + Subscribe lower-left (playlist removed)",
+      "targetWindowMs": [344541, 364541],
+      "elements": {
+        "video": {"left": 0.022807, "top": 0.130841, "width": 0.322807, "height": 0.322807},
+        "subscribe": {"left": 0.022807, "top": 0.549065, "width": 0.154386, "height": 0.274464}
+      },
+      "elementOverlapPx": 0,
+      "teachLabelOverlapPx": {"SOAP": 0, "A_MAP": 0, "INVISIBLE": 0},
+      "endCardTextOverlapPx": {"video": 0, "subscribe": 0, "minGapVideoPx": 11.0, "minGapSubscribePx": 191.0},
+      "result": "REJECTED_FOR_20S",
+      "collisions": [
+        "344.5-350.0s: upper-left Video covers brass tap wall mount/flange (x~0.24-0.35); lower-left Subscribe covers left rim of stone basin.",
+        "352.5-354.5s: upper-left Video covers glowing brass oil lamp chimney/flame; lower-left Subscribe covers lamp base.",
+        "356.0-357.5s: HARD HERO COLLISION — Pasteur's swan-neck flask #1 pans through the left column, putting its bulb dead-center behind lower-left Subscribe (356.5-357.25s, still clipped at 357.50s) and its curved neck behind upper-left Video."
+      ],
+      "evidenceImage": "j4091_screenshots/001__C92tIJCk8A_L1_left_stack_collisions.jpg"
+    },
+    {
+      "id": "L2_left_video_midright_subscribe",
+      "description": "Trial 2: Video AL_-qlWko_g upper-left + Subscribe mid-right below INVISIBLE (playlist removed)",
+      "targetWindowMs": [344541, 364541],
+      "elements": {
+        "video": {"left": 0.022807, "top": 0.130841, "width": 0.322807, "height": 0.322807},
+        "subscribe": {"left": 0.822807, "top": 0.260000, "width": 0.154386, "height": 0.274464}
+      },
+      "elementOverlapPx": 0,
+      "teachLabelOverlapPx": {"SOAP": 0, "A_MAP": 0, "INVISIBLE": 0},
+      "endCardTextOverlapPx": {"video": 0, "subscribe": 0},
+      "result": "REJECTED_FOR_20S",
+      "collisions": [
+        "344.5-350.0s: upper-left Video covers brass tap wall mount/flange.",
+        "352.5-354.5s: upper-left Video covers brass oil lamp chimney; mid-right Subscribe covers curved neck of swan-neck flask #1 (352.5s).",
+        "356.0-357.0s: upper-left Video covers curved neck of swan-neck flask #1.",
+        "358.5-359.5s: mid-right Subscribe covers curved neck of swan-neck flask #2."
+      ],
+      "evidenceImage": "j4091_screenshots/001__C92tIJCk8A_L2_left_midright_collisions.jpg"
+    },
+    {
+      "id": "L3_upperleft_subscribe_lowerright_video",
+      "description": "Trial 3: Subscribe upper-left + Video AL_-qlWko_g lower-right (playlist removed)",
+      "targetWindowMs": [344541, 364541],
+      "elements": {
+        "subscribe": {"left": 0.022807, "top": 0.130841, "width": 0.154386, "height": 0.274464},
+        "video": {"left": 0.654386, "top": 0.524922, "width": 0.322807, "height": 0.322807}
+      },
+      "elementOverlapPx": 0,
+      "teachLabelOverlapPx": {"SOAP": 0, "A_MAP": 0, "INVISIBLE": 0},
+      "endCardTextOverlapPx": {"video": 140, "subscribe": 0},
+      "result": "REJECTED_FOR_20S",
+      "collisions": [
+        "344.5-350.0s: lower-right Video covers soap bar and folded towel.",
+        "352.5-354.0s: upper-left Subscribe covers oil lamp chimney; lower-right Video covers swan-neck flask #1 bulb.",
+        "356.5-357.0s: upper-left Subscribe overlaps top of swan-neck flask #1 curved neck.",
+        "358.5-359.5s: lower-right Video completely covers swan-neck flask #2.",
+        "360.0-363.8s: HARD END-CARD TEXT COLLISION — lower-right Video (left 0.6544) clips 'F.' of 'DISCOVERY. WONDER. PROOF.' (right 0.6687, 140 px text overlap)."
+      ],
+      "evidenceImage": "j4091_screenshots/001__C92tIJCk8A_L3_upperleft_sub_lowerright_vid_collisions.jpg"
+    }
+  ],
+  "proposedClearIntervalsForChief": {
+    "layout": "L1_left_stack (remove optional Playlist PLEbpfUzWzcXU; keep fixed Video AL_-qlWko_g at left 0.022807, top 0.130841, width 0.322807; move Subscribe to left 0.022807, top 0.549065, width 0.154386)",
+    "shortestStudioPermittedClearInterval": {
+      "startMs": 359541,
+      "endMs": 364541,
+      "durationMs": 5000,
+      "timecode": "5:59:13-6:04:13",
+      "notes": "YouTube Studio 5 s minimum; starts 0.136 s after end_card_dissolve_start (359.405 s); runs over dissolve + brown end card only; 0 px overlap with labels, flasks, and end-card text."
+    },
+    "existingDurationClearInterval": {
+      "startMs": 358542,
+      "endMs": 364541,
+      "durationMs": 5999,
+      "timecode": "5:58:13-6:04:13",
+      "notes": "Same 5999 ms window as live; resolves both live defects (removes DISCOVERY 'DI' clip and moves Subscribe off Flask #2 at 359 s); 0 px overlap."
+    },
+    "maximumCompletelyClearInterval": {
+      "startMs": 358000,
+      "endMs": 364541,
+      "durationMs": 6541,
+      "timecode": "5:58:00-6:04:13",
+      "notes": "Earliest instant after Flask #1 completely exits the left edge (357.75-358.00 s); 0 px overlap across all 0.5 s samples from 358.0 s to 364.5 s."
+    }
+  },
+  "afterPreservedLiveVerification": {
+    "verifiedUtc": "2026-11-29T10:46:06Z",
+    "metaReadUtc": "2026-11-29T10:45:58Z",
+    "endscreenReadUtc": "2026-11-29T10:45:58Z",
+    "startMs": 358542,
+    "durationMs": 5999,
+    "elementsPreservedCount": 3,
+    "elementIdsPreserved": [
+      "12575220324627375708",
+      "12575220324627375201",
+      "16665338703274877365"
+    ],
+    "studioMeta": {
+      "channelId": "UCXp7HkBIl1LgaznXuZHJyRg",
+      "visibility": "Public",
+      "notMadeForKids": true,
+      "alteredContentYes": true,
+      "paidPromotionNo": false,
+      "paidPromotionYes": false,
+      "hasTestReport": false
+    },
+    "evidenceImage": "j4091_screenshots/001__C92tIJCk8A_preserved_live_endscreen.jpg"
+  },
+  "checks": {
+    "preChangeLintPackage": "PASS (0 errors; 2026-11-29T10:38Z)",
+    "postSessionChannelAudit": "PASS (80 videos, 0 errors; 2026-11-29T10:46Z)"
+  }
+}

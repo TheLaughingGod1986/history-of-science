@@ -356,3 +356,12 @@ PASS  long  wiyfRnsTfTY  private 2026-12-03 18:00 UK  How Isaac Newton Proved Gr
 75 videos, 0 errors.
 ```
 - **Remaining post-public handoff (`J3501` wait check-at `2026-12-03T18:05:00Z`):** once `wiyfRnsTfTY` is Public, set `Related video → wiyfRnsTfTY` on `OhdDVA9kWBk` & `9ETHUOUH5-A` (before Fri 4 Dec 11:30 UK), confirm `T045` is `Running`, and post/pin the long's open question comment.
+
+## 28 Nov 2026 — J4053 end-screen update & verification (`wiyfRnsTfTY`, Gemini covering)
+
+- **Authority:** Elected Acting Chief Codex ruling on `J4052` (PR #826, 28 Nov 2026) and queue job `J4053`. £0 spend, no public `/watch` or `/shorts` pages opened. Supersedes playlist-only end-screen plan only; upload manifest, title, description, captions, Info cards, private schedule, media, Buffer, and `J3501` public-parent hold (`2026-12-03T18:05Z`) untouched.
+- **Studio change (CDP `9460`, `UCXp7HkBIl1LgaznXuZHJyRg`, `reuse_page`, `desk-lock studio`):**
+  - **Before (`2026-11-28T22:15:58Z`):** `startMs 498933` (`8:18:28–8:38:28`, `20000 ms`), Subscribe (`13311491767533290494`, lower-left) + Playlist `PLEbpfUzWzcXU` (`13311491767533291455`, lower-right). Final-20s preview (`499.5s–517.5s`) confirmed top-left is clear of the Explorer, moon, and `66 MILLION YEARS` caption.
+  - **After (`savedUtc 22:23:45Z`, reload verified `22:23:51Z`/`22:23:55Z`):** Added fixed Video **`YqCWYlv_LCY`** (*Benjamin Franklin's Kite Experiment Explained*, element `7795823467320628027`, `durationMs 20000`, `left 0.0228, top 0.1308`), preserving Subscribe and Playlist (`startMs 498933`, `20000 ms`).
+  - **Post-reload Studio & API metadata (`22:23:51Z` / `22:25:18Z`):** `Visibility = Scheduled` (`private 2026-12-03 18:00 UK` confirmed intact via `channel:audit`), `Not Made for Kids = true`, `Altered content = Yes`, `Paid promotion = No`.
+- **Checks & evidence:** Pre-change `npm run lint:package` PASS; post-Studio `npm run channel:audit` PASS (`80 videos, 0 errors`). Full sanitized receipts and screenshots: `00_Brand/Channel-Setup/audits/live_fixes/2026-11-28_J4053.md`, `2026-11-28_J4053_receipts.json`, and `j4053_screenshots/`.
