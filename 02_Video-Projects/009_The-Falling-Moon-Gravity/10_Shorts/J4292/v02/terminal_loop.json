@@ -1,0 +1,58 @@
+{
+  "version": 3,
+  "format": "short",
+  "cut": 4,
+  "duration": 18.9,
+  "last_vo_word": 17.97,
+  "source": {
+    "path": "/Volumes/data/mac-mini-archive/YouTube/History Of Science/02_Video-Projects/009_The-Falling-Moon-Gravity/04_Generated-Clips/part05/raw/v01/03_halley_comet_path_t1.mp4",
+    "sha256": "87e2aeee7ccc210ef0a057b995d943bb49dce9e684b936b86f0ad1b95ccc1060"
+  },
+  "words": {
+    "path": "/Volumes/MiniWork/scratch/J4292/hos-wt/02_Video-Projects/009_The-Falling-Moon-Gravity/10_Shorts/J4292/v02/words.json",
+    "sha256": "b488ed82fe3df2094a47f421a6038866f8356f0b03e5cf6cc4e3e80d32b13402"
+  },
+  "vo": {
+    "path": "/Volumes/MiniWork/scratch/J4292/v02/out/stems/vo.wav",
+    "sha256": "76ae4917c6cb5d7b790ef34a717b9518d6fe3df350e4b128269eac507587cff7"
+  },
+  "prescription": {
+    "path": "/Volumes/MiniWork/scratch/J4292/hos-wt/02_Video-Projects/009_The-Falling-Moon-Gravity/10_Shorts/J4292/v02/PRESCRIPTION.md",
+    "sha256": "303ba7a47be8dd026e72a8ce77c8f1381d38e0b91130140e13bfe63dd5604256"
+  },
+  "source_in": 1.6,
+  "source_out": 2.5,
+  "framing": {
+    "operations": [
+      {
+        "op": "scale",
+        "width": 3008,
+        "height": 1692,
+        "interpolation": "lanczos"
+      },
+      {
+        "op": "crop",
+        "x": 640,
+        "y": 0,
+        "width": 952,
+        "height": 1692
+      },
+      {
+        "op": "setsar",
+        "num": 1,
+        "den": 1
+      },
+      {
+        "op": "fps",
+        "num": 30,
+        "den": 1
+      }
+    ],
+    "output": [
+      952,
+      1692
+    ],
+    "portrait_width": "nearest_even",
+    "source_sar_policy": "absent_sar_and_dar_pixel_array"
+  }
+}
