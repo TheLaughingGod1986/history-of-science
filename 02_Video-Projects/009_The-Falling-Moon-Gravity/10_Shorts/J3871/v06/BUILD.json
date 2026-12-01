@@ -7,7 +7,7 @@
     "v05": "f5b49520d63ed62af80329ec629e95c94669e1aa20dd689587747287bf9fc51a"
   },
   "draft": "/Volumes/MiniWork/scratch/J4255-build-v06/hos_009_s03_apple_head_v06.mp4",
-  "sha256": "fde424eede1bd0d574e5249922ed20f012ceb0d703896e8ccec2084ccc3aa692",
+  "sha256": "360e8e7ffc3b0966a35ebe147f347c225c3ab6b9c4bf66a6e3c5a3af0c881c44",
   "duration_s": 17.1,
   "vo_breath_added_s": 0.17,
   "bed": {
@@ -62,6 +62,25 @@
     "seg1": "1fd7bc515812ff3d368e39fb2b3d5011f1aec85b26ec7972ac1e32e1ff5dde21",
     "seg2": "d782f76d0fe963f2ddc3b6f025edb531c025e2d836127fbd992b585c9f59f520",
     "seg3": "b1575937c3a36776dbe6cef2730326b1123bec776f31fafe2fe26ed2ed7a3892"
+  },
+  "hook": {
+    "lines": [
+      "The apple didn't",
+      "hit him on the head."
+    ],
+    "font_size": 88,
+    "box_pct_y": [
+      6.4,
+      20.5
+    ]
+  },
+  "who": {
+    "top_px": 659,
+    "right_px": 916,
+    "window_s": [
+      5.0,
+      8.0
+    ]
   },
   "words": [
     {
