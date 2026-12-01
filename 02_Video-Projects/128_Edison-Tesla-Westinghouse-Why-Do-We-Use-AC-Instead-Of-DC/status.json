@@ -39,17 +39,17 @@
       "state": "doing",
       "due": "2026-12-03",
       "owner": "Chief",
-      "since": "2026-11-26",
+      "since": "2026-12-01",
       "underway": false,
-      "waiting": "Non-producer Chief VO review and PASS on hos_128_short_S01_v03_tight (18.54 s) and hos_128_short_S02_v03b_tight (18.39 s)",
+      "waiting": "Non-producer Chief merge of HOS PR #797 and shorts_vo -> done (S01 hos_128_short_S01_v03_tight KEEP; S02 hos_128_short_S02_v03c_tight bounded sentence-1 pickup spliced & listened)",
       "steps": [
         2,
         2
       ],
-      "steps_unit": "Shorts recorded and vo_check PASS (awaiting Chief VO PASS)",
-      "left": "about 15 minutes (Chief VO review)",
-      "eta": "2026-11-27",
-      "note": "J3671 (26 Nov): recorded S01 (v03 raw 20.00 s -> pause-tightened 18.54 s, atempo 1.00, vo_check PASS) & S02 (v03 23.84 s rejected on pacing -> Acting Chief retake v03b 19.68 s -> pause-tightened 18.39 s, atempo 1.00, vo_check PASS, 0 word diffs); NAS SHA-256 verified; 373 ElevenLabs credits settled (7,630 left); parked for non-producer Chief VO PASS."
+      "steps_unit": "Shorts recorded, spliced, and vo_check PASS (awaiting Chief merge)",
+      "left": "about 10 minutes (Chief PR #797 merge)",
+      "eta": "2026-12-02",
+      "note": "J3671/J3780 (1 Dec): S01 hos_128_short_S01_v03_tight (18.54 s, atempo 1.00) KEEP by Claude Acting Chief (09:50Z); S02 bounded 59-char sentence-1 pickup (hos_128_short_S02_v03c_pickup_s1, 27 credits settled) spliced into S02_v03b sentences 2-3 -> hos_128_short_S02_v03c_tight (18.55 s, -20.6 LUFS, atempo 1.00, Scribe 0 real diffs, vo_check PASS 0 word diffs, direct WAV + 0.75x listen verified crisp 'brushless' and seamless join); NAS SHA-256 verified; parked for non-producer Chief PR #797 merge."
     },
     "picture": {
       "state": "todo",
