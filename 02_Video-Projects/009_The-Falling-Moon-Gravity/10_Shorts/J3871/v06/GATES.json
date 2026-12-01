@@ -1,0 +1,89 @@
+{
+  "open": {
+    "command": [
+      "python3",
+      "/Volumes/MiniWork/scratch/J4255-hos/00_Brand/Channel-Setup/tools/gate_shorts_open.py",
+      "check",
+      "/Volumes/MiniWork/scratch/J4255-build-v06/hos_009_s03_apple_head_v06.mp4",
+      "--sheet-dir",
+      "/Volumes/MiniWork/scratch/J4255-hos/02_Video-Projects/009_The-Falling-Moon-Gravity/10_Shorts/J3871/v06",
+      "--script",
+      "/Volumes/MiniWork/scratch/J4255-hos/02_Video-Projects/009_The-Falling-Moon-Gravity/10_Shorts/J3871/v06/spoken.txt",
+      "--vo",
+      "/Volumes/MiniWork/scratch/J4255-build-v06/vo.wav"
+    ],
+    "exit": 0,
+    "output": "PASS  hos_009_s03_apple_head_v06.mp4  dur=17.1s  audio=-17.5dB  motion=25.61  f0diff=2.46  cut1=0.8s  vo_onset=0.07s  tail_gap=1.16s  vo_src=/Volumes/MiniWork/scratch/J4255-build-v06/vo.wav  dhash=cbed5cf1ddde5615\n   full-bleed 0.00s  fills the frame  sharp above/middle/below=None/0.671/None  detail top/centre/bottom=28.05/7.98/19.24  spread top/bottom=49.35/33.28\n   full-bleed 0.25s  fills the frame  sharp above/middle/below=None/0.662/None  detail top/centre/bottom=27.89/7.95/19.27  spread top/bottom=49.27/33.25\n   full-bleed 0.50s  fills the frame  sharp above/middle/below=None/0.612/None  detail top/centre/bottom=27.91/7.98/19.32  spread top/bottom=49.3/33.28\n   full-bleed whole Short  0/18 frames padded at one a second, 0/35 at two a second  padded stretches: none  no end card named in meta\n   sheet /Volumes/MiniWork/scratch/J4255-hos/02_Video-Projects/009_The-Falling-Moon-Gravity/10_Shorts/J3871/v06/hos_009_s03_apple_head_v06_open_sheet.jpg\n"
+  },
+  "picture": {
+    "command": [
+      "python3",
+      "/Volumes/MiniWork/scratch/J4255-hos/scripts/picture_qa.py",
+      "/Volumes/MiniWork/scratch/J4255-build-v06/hos_009_s03_apple_head_v06.mp4",
+      "--cuts",
+      "/Volumes/MiniWork/scratch/J4255-hos/02_Video-Projects/009_The-Falling-Moon-Gravity/10_Shorts/J3871/v06/cuts.json",
+      "--pool",
+      "/Volumes/MiniWork/scratch/J4255-hos/02_Video-Projects/009_The-Falling-Moon-Gravity/10_Shorts/J3871/v06/pool.json",
+      "--out-dir",
+      "/Volumes/MiniWork/scratch/J4255-hos/02_Video-Projects/009_The-Falling-Moon-Gravity/10_Shorts/J3871/v06/picture",
+      "--terminal-loop",
+      "/Volumes/MiniWork/scratch/J4255-hos/02_Video-Projects/009_The-Falling-Moon-Gravity/10_Shorts/J3871/v06/terminal_loop.json"
+    ],
+    "exit": 0,
+    "output": "WARN   0:00 row apple_1 /Volumes/data/mac-mini-archive/YouTube/History Of Science/02_Video-Projects/009_The-Falling-Moon-Gravity/04_Generated-Clips/part02/raw/v01/08_the_apple_t1.mp4: sharpness: upscaled 2.35x, may look soft\nWARN   0:05 row apple_2 /Volumes/data/mac-mini-archive/YouTube/History Of Science/02_Video-Projects/009_The-Falling-Moon-Gravity/04_Generated-Clips/part02/raw/v01/06_old_newton_tells_t1.mp4: sharpness: upscaled 2.35x, may look soft; low detail: edge density 0.0341 < film p5 0.0416\nWARN   0:12 row apple_4 /Volumes/data/mac-mini-archive/YouTube/History Of Science/02_Video-Projects/009_The-Falling-Moon-Gravity/04_Generated-Clips/part02/raw/v01/07_orchard_bench_t1.mp4: sharpness: upscaled 2.35x, may look soft\nWARN   0:17 row apple_6 /Volumes/data/mac-mini-archive/YouTube/History Of Science/02_Video-Projects/009_The-Falling-Moon-Gravity/04_Generated-Clips/part02/raw/v01/08_the_apple_t1.mp4: sharpness: upscaled 2.35x, may look soft; terminal loop: prescribed return classified; human moving/phone and audio review; samples do not establish seamless motion\npicture QA PASS: 0 of 4 cuts fail, 4 to look at -> /Volumes/MiniWork/scratch/J4255-hos/02_Video-Projects/009_The-Falling-Moon-Gravity/10_Shorts/J3871/v06/picture/PICTURE_QA.md, /Volumes/MiniWork/scratch/J4255-hos/02_Video-Projects/009_The-Falling-Moon-Gravity/10_Shorts/J3871/v06/picture/picture_qa_review.jpg\n"
+  },
+  "polish": {
+    "command": [
+      "python3",
+      "/Users/benjaminoats/YouTube/orbit-with-ben/scripts/polish_gate.py",
+      "/Volumes/MiniWork/scratch/J4255-build-v06/hos_009_s03_apple_head_v06.mp4",
+      "--cuts",
+      "/Volumes/MiniWork/scratch/J4255-hos/02_Video-Projects/009_The-Falling-Moon-Gravity/10_Shorts/J3871/v06/cuts.json",
+      "--out",
+      "/Volumes/MiniWork/scratch/J4255-hos/02_Video-Projects/009_The-Falling-Moon-Gravity/10_Shorts/J3871/v06/polish.json"
+    ],
+    "exit": 0,
+    "output": "apple_1     0.4s /Volumes/data/mac-mini-archi ok\napple_2     4.5s /Volumes/data/mac-mini-archi WARN low detail: edge density 0.0341 < film p5 0.0416\napple_4    12.2s /Volumes/data/mac-mini-archi ok\napple_6    16.6s /Volumes/data/mac-mini-archi ok\npolish gate PASS: 0 of 4 rows failed, 1 to look at -> /Volumes/MiniWork/scratch/J4255-hos/02_Video-Projects/009_The-Falling-Moon-Gravity/10_Shorts/J3871/v06/polish.json\n"
+  },
+  "music": {
+    "command": [
+      "python3",
+      "/Users/benjaminoats/YouTube/orbit-with-ben/scripts/music_gate.py",
+      "/Users/benjaminoats/YouTube/History Of Science/02_Video-Projects/009_The-Falling-Moon-Gravity",
+      "--bed",
+      "/Users/benjaminoats/YouTube/History Of Science/02_Video-Projects/009_The-Falling-Moon-Gravity/05_Music/hos_009_score_v04_synth.wav",
+      "--video",
+      "/Volumes/MiniWork/scratch/J4255-build-v06/hos_009_s03_apple_head_v06.mp4",
+      "--out",
+      "/Volumes/MiniWork/scratch/J4255-hos/02_Video-Projects/009_The-Falling-Moon-Gravity/10_Shorts/J3871/v06/music.json"
+    ],
+    "exit": 0,
+    "output": "WARN reused: couldn't read part01_zoo_of_stuff_v02.mp3 to compare (OSError); download it or pass --others\nWARN reused: couldn't read part01_zoo_of_stuff_v02.wav to compare (OSError); download it or pass --others\nmusic gate PASS: hos_009_score_v04_synth.wav, 535.3 s, about 52.2 BPM, brief Pace: 60-68 BPM\n"
+  },
+  "sfx": {
+    "command": [
+      "python3",
+      "/Users/benjaminoats/YouTube/orbit-with-ben/scripts/sfx_kit.py",
+      "level",
+      "--vo",
+      "/Volumes/MiniWork/scratch/J4255-build-v06/vo.wav",
+      "--sfx",
+      "/Volumes/MiniWork/scratch/J4255-build-v06/sfx.wav",
+      "--out",
+      "/Volumes/MiniWork/scratch/J4255-hos/02_Video-Projects/009_The-Falling-Moon-Gravity/10_Shorts/J3871/v06/sfx.json"
+    ],
+    "exit": 0,
+    "output": "SFX level PASS: VO -19.8 LUFS, SFX -44.1 LUFS, 1 hits\n"
+  },
+  "vo": {
+    "command": [
+      "bash",
+      "/Volumes/MiniWork/scratch/J4255-hos/00_Brand/Channel-Setup/tools/vo_check_py312.sh",
+      "/Volumes/MiniWork/scratch/J4255-build-v06/vo.wav",
+      "--script",
+      "/Volumes/MiniWork/scratch/J4255-hos/02_Video-Projects/009_The-Falling-Moon-Gravity/10_Shorts/J3871/v06/spoken.txt"
+    ],
+    "exit": 0,
+    "output": "PASS  vo.wav  0:17.10  mean -23.1 dB  peak -4.1 dB  179 wpm\n"
+  }
+}

@@ -1,0 +1,252 @@
+{
+  "seek": [
+    {
+      "path": "/Volumes/data/mac-mini-archive/YouTube/History Of Science/02_Video-Projects/009_The-Falling-Moon-Gravity/04_Generated-Clips/part02/raw/v01/08_the_apple_t1.mp4",
+      "time": 1.6583333333333332,
+      "sha256": "7ec3bdb1469c47438d276405c62021346c6fd9e853491dc0cc1d689bcfea41e8",
+      "nearest": [
+        [
+          0.0,
+          40,
+          "1.666667"
+        ],
+        [
+          1.5259,
+          39,
+          "1.625000"
+        ],
+        [
+          1.9853,
+          41,
+          "1.708333"
+        ],
+        [
+          2.3768,
+          38,
+          "1.583333"
+        ],
+        [
+          3.0996,
+          37,
+          "1.541667"
+        ]
+      ]
+    },
+    {
+      "path": "/Volumes/MiniWork/scratch/J4255-build-v06/hos_009_s03_apple_head_v06.mp4",
+      "time": 0.7583333333333334,
+      "sha256": "428166decccddbc9114626ce067f66a3862623286377848c8677858c3d09cbc6",
+      "nearest": [
+        [
+          0.0,
+          23,
+          "0.766667"
+        ],
+        [
+          1.3623,
+          22,
+          "0.733333"
+        ],
+        [
+          2.094,
+          21,
+          "0.700000"
+        ],
+        [
+          2.7384,
+          20,
+          "0.666667"
+        ],
+        [
+          2.7559,
+          19,
+          "0.633333"
+        ]
+      ]
+    }
+  ],
+  "around_failure": [
+    {
+      "render_index": 20,
+      "pts": {
+        "pts": 10240,
+        "pts_time": "0.666667",
+        "best_effort_timestamp_time": "0.666667"
+      },
+      "nearest_source": [
+        [
+          3.5268,
+          37,
+          "1.541667"
+        ],
+        [
+          4.7159,
+          36,
+          "1.500000"
+        ],
+        [
+          4.8699,
+          38,
+          "1.583333"
+        ]
+      ],
+      "mae_to_expected_source40": 6.2368
+    },
+    {
+      "render_index": 21,
+      "pts": {
+        "pts": 10752,
+        "pts_time": "0.700000",
+        "best_effort_timestamp_time": "0.700000"
+      },
+      "nearest_source": [
+        [
+          3.5816,
+          38,
+          "1.583333"
+        ],
+        [
+          4.786,
+          37,
+          "1.541667"
+        ],
+        [
+          4.9044,
+          39,
+          "1.625000"
+        ]
+      ],
+      "mae_to_expected_source40": 5.5891
+    },
+    {
+      "render_index": 22,
+      "pts": {
+        "pts": 11264,
+        "pts_time": "0.733333",
+        "best_effort_timestamp_time": "0.733333"
+      },
+      "nearest_source": [
+        [
+          3.6047,
+          39,
+          "1.625000"
+        ],
+        [
+          4.8855,
+          38,
+          "1.583333"
+        ],
+        [
+          4.8931,
+          40,
+          "1.666667"
+        ]
+      ],
+      "mae_to_expected_source40": 4.8931
+    },
+    {
+      "render_index": 23,
+      "pts": {
+        "pts": 11776,
+        "pts_time": "0.766667",
+        "best_effort_timestamp_time": "0.766667"
+      },
+      "nearest_source": [
+        [
+          3.6425,
+          40,
+          "1.666667"
+        ],
+        [
+          4.8308,
+          39,
+          "1.625000"
+        ],
+        [
+          5.3771,
+          41,
+          "1.708333"
+        ]
+      ],
+      "mae_to_expected_source40": 3.6425
+    },
+    {
+      "render_index": 24,
+      "pts": {
+        "pts": 12288,
+        "pts_time": "0.800000",
+        "best_effort_timestamp_time": "0.800000"
+      },
+      "nearest_source": [
+        [
+          55.4029,
+          30,
+          "1.250000"
+        ],
+        [
+          55.4431,
+          29,
+          "1.208333"
+        ],
+        [
+          55.499,
+          28,
+          "1.166667"
+        ]
+      ],
+      "mae_to_expected_source40": 58.0078
+    },
+    {
+      "render_index": 25,
+      "pts": {
+        "pts": 12800,
+        "pts_time": "0.833333",
+        "best_effort_timestamp_time": "0.833333"
+      },
+      "nearest_source": [
+        [
+          55.2724,
+          30,
+          "1.250000"
+        ],
+        [
+          55.3116,
+          29,
+          "1.208333"
+        ],
+        [
+          55.3668,
+          28,
+          "1.166667"
+        ]
+      ],
+      "mae_to_expected_source40": 57.8776
+    },
+    {
+      "render_index": 26,
+      "pts": {
+        "pts": 13312,
+        "pts_time": "0.866667",
+        "best_effort_timestamp_time": "0.866667"
+      },
+      "nearest_source": [
+        [
+          55.2836,
+          30,
+          "1.250000"
+        ],
+        [
+          55.3231,
+          29,
+          "1.208333"
+        ],
+        [
+          55.3775,
+          28,
+          "1.166667"
+        ]
+      ],
+      "mae_to_expected_source40": 57.8893
+    }
+  ]
+}
