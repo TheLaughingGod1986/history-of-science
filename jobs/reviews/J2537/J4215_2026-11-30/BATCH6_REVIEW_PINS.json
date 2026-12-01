@@ -1,0 +1,1236 @@
+[
+  {
+    "pr": 743,
+    "disposition": "RETAIN_OPEN_FIX",
+    "head": "d6b4ee7cc5e8dce6e8e9c7c7d58c3d6711213b6d",
+    "branch": "gemini/J3495-hos-search-2027",
+    "base_branch": "main",
+    "base_sha": "8df589df1019838989fe48873ceb67e963dfeed8",
+    "diff_base": "8df589df1019838989fe48873ceb67e963dfeed8",
+    "tree": "d22d8b016e5d8e364497548dfea03937f811375e",
+    "tree_inventory_sha256": "31300f0a470c6875060547198539dd53ffe3bc631b7d5ec8cb5e4ccccdff75d0",
+    "files": [
+      {
+        "path": "00_Brand/Channel-Setup/HOS_STRATEGY.md",
+        "mode": "100644",
+        "blob": "7f447a17356eaf5b934f68c7ced82810bb25fc1a",
+        "size": 13410,
+        "sha256": "ebf5ddfe2ac6991626e06ef327733023762343fb08f8db393d6912e163ca6234",
+        "merged": false
+      },
+      {
+        "path": "00_Brand/Channel-Setup/STUDIO_PLAYBOOK.md",
+        "mode": "100644",
+        "blob": "d5f8fc66d394226b875aeceea009b163cebac02d",
+        "size": 66750,
+        "sha256": "90419cf404e5f715ed2b2c121d2662378888a8f8f2d9ec80643ccf2fdab80643",
+        "merged": false
+      },
+      {
+        "path": "00_Brand/Channel-Setup/templates/TOPIC_OPPORTUNITY_SCORE.md",
+        "mode": "100644",
+        "blob": "ae2e145f69a61e0d7480cd2360b5a1198d8ad4d1",
+        "size": 5040,
+        "sha256": "c0887165f013c5aa6e8bc885f117ad09f13142b69aae09f91c941c25e5eacf4c",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/01_Script/episode_script_draft_v01.md",
+        "mode": "100644",
+        "blob": "dbbcb9dee384df4c3067224d60077b29f4bb8263",
+        "size": 2033,
+        "sha256": "6260fe3b439addf2093d3f155814c7942bc93efaeb8a4d8e6843f42364dfb55f",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/02_Voiceover/README.md",
+        "mode": "100644",
+        "blob": "6a20602ffa03f133083b43f92cdbeed67f6d5cf0",
+        "size": 391,
+        "sha256": "a6f68ce06a3a64cbd983f6d70d387063a0640c30f107dc8011e98d9ae18181ab",
+        "merged": true
+      },
+      {
+        "path": "02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/04_Generated-Clips/01_Raw/.gitkeep",
+        "mode": "100644",
+        "blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+        "size": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "merged": true
+      },
+      {
+        "path": "02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/07_Edit-Project/.env.example",
+        "mode": "100644",
+        "blob": "a2ea8b0014fefa80c8d357cf8cb934fa8ca449f2",
+        "size": 81,
+        "sha256": "19441f72e7bb760407114028895accd4dc50a346f7dcdfa5cccfad3cc8ef73a1",
+        "merged": true
+      },
+      {
+        "path": "02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/07_Edit-Project/parts/part-01_plates_v01.json",
+        "mode": "100644",
+        "blob": "e9f6aa08829f8872d550082b049a96ea6ab84372",
+        "size": 2834,
+        "sha256": "0d48ca96c29ce7f39c74b5283a6f41ce17b264e16842b333fa0026012e41309f",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/08_Thumbnail/README.md",
+        "mode": "100644",
+        "blob": "c7c3126ec1dff806dff62dc557b2b76a54899013",
+        "size": 573,
+        "sha256": "affa66daf70fc04360a72222c09241d8439babf66ab1e18f9d505e75b8902ec8",
+        "merged": true
+      },
+      {
+        "path": "02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/10_Shorts/README.md",
+        "mode": "100644",
+        "blob": "21d951bd4702198584ef3fbf7842fb2f7477b9c9",
+        "size": 1509,
+        "sha256": "f555f6f6df5f335bbbdb5c966f8ffa0a1a1b52020322d8985346b9e37a60fe3d",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/11_Upload-Package/PRE_BUILD_VIDIQ_AUDIT.md",
+        "mode": "100644",
+        "blob": "1bf1e2d6c0028dea87dcacaec86585e09ee33725",
+        "size": 4642,
+        "sha256": "789135d7d18f3ec385fdf53d1fc9216de180265c35f834a58f53c9c059223c6d",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/11_Upload-Package/PRODUCTION_CHECKLIST_V2.md",
+        "mode": "100644",
+        "blob": "8087b4c6e2b2835453fc66fd63da9d861141e99f",
+        "size": 3073,
+        "sha256": "98cb2a10e64c3a5322493ef86f8f3aa25307b1e9462861f4c3568391377a9877",
+        "merged": true
+      },
+      {
+        "path": "02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/11_Upload-Package/evidence_2026-11-24_neighbours.json",
+        "mode": "100644",
+        "blob": "3f1b8491289fd42977aef5d7bbd439e6534d9389",
+        "size": 8752,
+        "sha256": "ae7c1d19136af091d02cc36309a3fc02a7c08aeeb2338e96814070b55aecdd06",
+        "merged": true
+      },
+      {
+        "path": "02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/11_Upload-Package/evidence_2026-11-24_public_search.json",
+        "mode": "100644",
+        "blob": "35e56104c7d742b3830f8ce41bbfde1ce9decc39",
+        "size": 11868,
+        "sha256": "73ae66dc9bd4ce3c8a7cb00abf6f51832aa41fc25bef4b04d030fbe9eda87226",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/README.md",
+        "mode": "100644",
+        "blob": "c8990552522069cb39ffb5464da4342da78a925e",
+        "size": 1637,
+        "sha256": "89087b19abaf6faf5d44feea2497889bb87ad4a7fca7a2491e12fefaf2485484",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/TOPIC.md",
+        "mode": "100644",
+        "blob": "cb682d263b2cb2c5ff197bd199fb0887a5de8595",
+        "size": 11207,
+        "sha256": "74c33e376bd119ca18cb3750b98c14e58029954638bb28c768711285b4e9e155",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/production-status.md",
+        "mode": "100644",
+        "blob": "7887e190c7f46a65e841f76abaf27d9a43866592",
+        "size": 3273,
+        "sha256": "612ed438dd02a4808a756ee031546aa55cf9250a08b4f8e8d3fbe2d371fe9d95",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/status.json",
+        "mode": "100644",
+        "blob": "fd812f622af39bd9914220338955960a7a527a67",
+        "size": 3187,
+        "sha256": "b355c1dae03ae4ec00a2c6162f0f5d345113248d1c51e1aae5e8accbc978d9eb",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/137_Accidental-Inventions-That-Changed-The-World/01_Script/episode_script_draft_v01.md",
+        "mode": "100644",
+        "blob": "dbbcb9dee384df4c3067224d60077b29f4bb8263",
+        "size": 2033,
+        "sha256": "6260fe3b439addf2093d3f155814c7942bc93efaeb8a4d8e6843f42364dfb55f",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/137_Accidental-Inventions-That-Changed-The-World/02_Voiceover/README.md",
+        "mode": "100644",
+        "blob": "6a20602ffa03f133083b43f92cdbeed67f6d5cf0",
+        "size": 391,
+        "sha256": "a6f68ce06a3a64cbd983f6d70d387063a0640c30f107dc8011e98d9ae18181ab",
+        "merged": true
+      },
+      {
+        "path": "02_Video-Projects/137_Accidental-Inventions-That-Changed-The-World/04_Generated-Clips/01_Raw/.gitkeep",
+        "mode": "100644",
+        "blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+        "size": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "merged": true
+      },
+      {
+        "path": "02_Video-Projects/137_Accidental-Inventions-That-Changed-The-World/07_Edit-Project/.env.example",
+        "mode": "100644",
+        "blob": "a2ea8b0014fefa80c8d357cf8cb934fa8ca449f2",
+        "size": 81,
+        "sha256": "19441f72e7bb760407114028895accd4dc50a346f7dcdfa5cccfad3cc8ef73a1",
+        "merged": true
+      },
+      {
+        "path": "02_Video-Projects/137_Accidental-Inventions-That-Changed-The-World/07_Edit-Project/parts/part-01_plates_v01.json",
+        "mode": "100644",
+        "blob": "e9f6aa08829f8872d550082b049a96ea6ab84372",
+        "size": 2834,
+        "sha256": "0d48ca96c29ce7f39c74b5283a6f41ce17b264e16842b333fa0026012e41309f",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/137_Accidental-Inventions-That-Changed-The-World/08_Thumbnail/README.md",
+        "mode": "100644",
+        "blob": "c7c3126ec1dff806dff62dc557b2b76a54899013",
+        "size": 573,
+        "sha256": "affa66daf70fc04360a72222c09241d8439babf66ab1e18f9d505e75b8902ec8",
+        "merged": true
+      },
+      {
+        "path": "02_Video-Projects/137_Accidental-Inventions-That-Changed-The-World/10_Shorts/README.md",
+        "mode": "100644",
+        "blob": "afc5535f85b5c74bb71a5735cd319f4e3277889f",
+        "size": 1500,
+        "sha256": "45e1215ead51fb7b97cd2edd0606ced19605ac0639542f25a1a97730defdbcd4",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/137_Accidental-Inventions-That-Changed-The-World/11_Upload-Package/PRE_BUILD_VIDIQ_AUDIT.md",
+        "mode": "100644",
+        "blob": "55d69e7c6bae4cce9017a7492e5bce9f9ca56bd6",
+        "size": 5026,
+        "sha256": "f5f8e42ac069ec1c237e6df37ab18e3ca64f81dbf14d3f98959adb5031a424ad",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/137_Accidental-Inventions-That-Changed-The-World/11_Upload-Package/PRODUCTION_CHECKLIST_V2.md",
+        "mode": "100644",
+        "blob": "8087b4c6e2b2835453fc66fd63da9d861141e99f",
+        "size": 3073,
+        "sha256": "98cb2a10e64c3a5322493ef86f8f3aa25307b1e9462861f4c3568391377a9877",
+        "merged": true
+      },
+      {
+        "path": "02_Video-Projects/137_Accidental-Inventions-That-Changed-The-World/11_Upload-Package/evidence_2026-11-24_neighbours.json",
+        "mode": "100644",
+        "blob": "d06393b766843cb0dd4ddf1ee9772a748eb7d1d2",
+        "size": 6469,
+        "sha256": "a2ecf0ce580ac1cf190eb235c3b96d04f3a9cb358c15c484dfff54c5f6a85ad7",
+        "merged": true
+      },
+      {
+        "path": "02_Video-Projects/137_Accidental-Inventions-That-Changed-The-World/11_Upload-Package/evidence_2026-11-24_public_search.json",
+        "mode": "100644",
+        "blob": "122033ed7ce4867c37a93e0e831ec2fb811619bd",
+        "size": 12643,
+        "sha256": "6498dbeea5c5df4a301cbfa1c48ea104a62261c35af40c3481a4e78dde700a57",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/137_Accidental-Inventions-That-Changed-The-World/README.md",
+        "mode": "100644",
+        "blob": "22cd05fdf539cdabf15c59d1e6bcfd3a637b49c9",
+        "size": 1725,
+        "sha256": "57edb718488515229c703daa6dca96b82c18b8aea809b557926f9cdf7fdf424e",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/137_Accidental-Inventions-That-Changed-The-World/TOPIC.md",
+        "mode": "100644",
+        "blob": "b966ea7eb45a3b8dbb24562f46ee879f34088f53",
+        "size": 11603,
+        "sha256": "a6e482338e6f006181d882e5d7cbad94627056db685835b3a70f2cfbb0f5b41d",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/137_Accidental-Inventions-That-Changed-The-World/production-status.md",
+        "mode": "100644",
+        "blob": "dde0303c4bc1430216de6f7633bc10e5f02e6062",
+        "size": 3558,
+        "sha256": "bbf83cf0dc2270497db018c7c977bf319cd5696264b7919f3024bab3d92ab0bd",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/137_Accidental-Inventions-That-Changed-The-World/status.json",
+        "mode": "100644",
+        "blob": "2f65f25c03ffc8a08d94b0dc72069556c5506a74",
+        "size": 3236,
+        "sha256": "e7e86222a04f2a76472ccb232f53d6aaf9bfe3b59fa0d420aa472221835de6ed",
+        "merged": false
+      },
+      {
+        "path": "docs/RETENTION_LEARNINGS.md",
+        "mode": "100644",
+        "blob": "94672a52554013ec62e61c0cee4b1ef4324f0ee2",
+        "size": 6644,
+        "sha256": "6fccb2bd5ad643604f32fef9e3e1e83ee7d8b25460d314b4912b598653fb7c89",
+        "merged": false
+      },
+      {
+        "path": "studio/RULES.md",
+        "mode": "100644",
+        "blob": "9282ff8a4fcfb4edec3b83204851250ac169787d",
+        "size": 38450,
+        "sha256": "7795fd3a4bcd2eadc99efa901ffe1652e9c77e2b7a734ee63abdb4ca2ddaac7d",
+        "merged": false
+      }
+    ]
+  },
+  {
+    "pr": 750,
+    "disposition": "RETAIN_OPEN_FIX",
+    "head": "bba66f42beba46fe490e84ec5b9e0d3e657ddcf0",
+    "branch": "macbook/J3522",
+    "base_branch": "main",
+    "base_sha": "12eceaff4b153e5517c614af78f9c02a8b356df3",
+    "diff_base": "12eceaff4b153e5517c614af78f9c02a8b356df3",
+    "tree": "d94193e0fc76afda04108e142b0629145110448c",
+    "tree_inventory_sha256": "8e54b24aac18052cecd218d31acaeb6a3bda8d153ddddf9c422d214f579a208e",
+    "files": [
+      {
+        "path": ".cursor/rules/hos-build-long.mdc",
+        "mode": "100644",
+        "blob": "4d84190ad836ebfc558cdb25c34f243fbf411c15",
+        "size": 7303,
+        "sha256": "0c2fc4a7ac4114063947e90ce4ef9e90fb3480ae8e25a35d8c7ab066564d50d6",
+        "merged": false
+      },
+      {
+        "path": ".cursor/rules/hos-studio.mdc",
+        "mode": "100644",
+        "blob": "fc65064e9fc49a5c448c4e263b1918f24ff66fc3",
+        "size": 44126,
+        "sha256": "84857797cfd43c0ba3030d9a60f7ff767a3ebc01fa45a72d33ec73583d489677",
+        "merged": false
+      },
+      {
+        "path": "00_Brand/Channel-Setup/HOS_STRATEGY.md",
+        "mode": "100644",
+        "blob": "0759fe059a99f59ac3b4bcc8367c9b1e08315667",
+        "size": 12066,
+        "sha256": "d306d2ed91cbebee9f3c37a662f5c6d9867c1c9f4ed83d501d337ddb56f45351",
+        "merged": false
+      },
+      {
+        "path": "00_Brand/Channel-Setup/STUDIO_PLAYBOOK.md",
+        "mode": "100644",
+        "blob": "576ec8965f15ef82aa752302ef11f1e20ae6bb94",
+        "size": 65935,
+        "sha256": "2e975ab7ebdfa9fb832b19ae0c001a19c77ad5a700fc48367e2def9d4eb4c09a",
+        "merged": false
+      },
+      {
+        "path": "00_Brand/Channel-Setup/tools/hos_desk.py",
+        "mode": "100755",
+        "blob": "8b0e91d53930829b7b15da95f03bf5d3a7640d77",
+        "size": 35603,
+        "sha256": "78355ee783e8441fb40e7167e56b1fd2def952c7aae8cd4cf818e04d39e2acf2",
+        "merged": false
+      },
+      {
+        "path": "AGENTS.md",
+        "mode": "100644",
+        "blob": "3e0b84c0f559b3ab807b9e2d7924e64b41636318",
+        "size": 35204,
+        "sha256": "714592c1f089994d548a5dad11eef5f528689967261069a362cc0c1104ff0b16",
+        "merged": false
+      },
+      {
+        "path": "HANDOVER.md",
+        "mode": "100644",
+        "blob": "0c531c092897f3c957aafe92179ac08e636f7b61",
+        "size": 8587,
+        "sha256": "535143072ec205bf5277b2cb1b3684029abb82b4c181a49814db2eb0de16eaa6",
+        "merged": false
+      },
+      {
+        "path": "scripts/sync_rules.py",
+        "mode": "100644",
+        "blob": "502b1a4586f408a2f5c666193f8984778a0de565",
+        "size": 6033,
+        "sha256": "60e854c99c6e4a0f0de57a9baf9784bef4f24f2e5d92f941da4488b4a4229887",
+        "merged": false
+      },
+      {
+        "path": "studio/RULES.md",
+        "mode": "100644",
+        "blob": "a2b0a1347ea96bc94bb8c4b2ff0d8068fcadfa8b",
+        "size": 34322,
+        "sha256": "efc091572eb0f2778d7258740b78d64c0fdc4d4565d0d63c8f726d6152e54284",
+        "merged": false
+      }
+    ]
+  },
+  {
+    "pr": 752,
+    "disposition": "MERGED",
+    "head": "5551b6ee5d93d432a88926b3bc0fdc44797c024b",
+    "branch": "macbook/J3547",
+    "base_branch": "main",
+    "base_sha": "12eceaff4b153e5517c614af78f9c02a8b356df3",
+    "diff_base": "12eceaff4b153e5517c614af78f9c02a8b356df3",
+    "tree": "63f99e82754be56fbc5f63da885c4bdd75cb77de",
+    "tree_inventory_sha256": "efd7c87f6a97f7adef6030aac3f4bbb14c6bde561e9a3d7aab7ef86e0501f4ab",
+    "files": [
+      {
+        "path": "jobs/reviews/J3547/REVIEW.md",
+        "mode": "100644",
+        "blob": "f1a0ce152b9c8b1e2095556bb31ac5df331c53de",
+        "size": 9469,
+        "sha256": "de6063cb11a33ed09fa28c58756dc6fa184e0644c463a005d8e443c0758fbd14",
+        "merged": false
+      }
+    ]
+  },
+  {
+    "pr": 761,
+    "disposition": "MERGED",
+    "head": "6dee6dbfd728d27d581fbca97aa74b9afda85e61",
+    "branch": "gemini/J3630-hos128-review",
+    "base_branch": "main",
+    "base_sha": "6b44c29129697684414d852fbf8840959e43d2ad",
+    "diff_base": "6b44c29129697684414d852fbf8840959e43d2ad",
+    "tree": "04207df712d3a35d12415e0ead04fae7e1b20250",
+    "tree_inventory_sha256": "8f969a835793a4a9e4e84485aadf32b6a01fd21ca19fa1482c9479e2c4f2596b",
+    "files": [
+      {
+        "path": "jobs/reviews/J3630/REVIEW.md",
+        "mode": "100644",
+        "blob": "96ac92f2c874f0a789ef4c68e8ef8d918768ca19",
+        "size": 20834,
+        "sha256": "5ba87d53c0ca1cdeb8178cc1fb6e3eeab0be9970887ecf267522538ea5230641",
+        "merged": false
+      }
+    ]
+  },
+  {
+    "pr": 788,
+    "disposition": "RETAIN_OPEN_PENDING_INDEPENDENT_CHIEF_REVIEW",
+    "head": "9f04a61a638ea4779b221908a26b715692e1bc8d",
+    "branch": "gemini/J3736-hos011-price-pass-runner",
+    "base_branch": "main",
+    "base_sha": "9f8382e3034d16806e02c41877fc7c9f4fa93ca6",
+    "diff_base": "9f8382e3034d16806e02c41877fc7c9f4fa93ca6",
+    "tree": "6b06b7e78c1ce06bceaf9232cbb52def079565b4",
+    "tree_inventory_sha256": "156de90e9e5f504508249a9c7f991c2499f35052b19931717aea73ebb3934594",
+    "files": [
+      {
+        "path": "02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/PASS1_MINT_PLAN_J3736.json",
+        "mode": "100644",
+        "blob": "417dae4fb247a1a85cf8aa525d709f55e6eafe79",
+        "size": 26591,
+        "sha256": "2417cc1a4ab1e5cf21dd277757398e460e1993cf2b5f3fdac3e116e6fab3601a",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/PASS1_SCOPE_J3736.json",
+        "mode": "100644",
+        "blob": "b77de5df103a19f6a171fe6ec207ab714d6d8879",
+        "size": 59992,
+        "sha256": "c03b7ab121390698ec5258730b5457558df10861f16cdabdd26c5509289c81ee",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/PICTURE_PLAN_v04.json",
+        "mode": "100644",
+        "blob": "aa5e2396371fbcbe1440bfd2328491adc15ae68d",
+        "size": 211096,
+        "sha256": "5b344b11e9a28bee4cdc227daf26ce5c96f6dd2ccce9b62fe81998876742cc9f",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/PICTURE_PLAN_v04.md",
+        "mode": "100644",
+        "blob": "c7a53b689b6e9f381120c7ce908786aa53dd710d",
+        "size": 11898,
+        "sha256": "0b0981b138d4ff8b9f666dbdefd00df78a3c206ece997e553a8e16d5da51a31e",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/PRICE_REVIEW_v04.md",
+        "mode": "100644",
+        "blob": "065615e9ed77baed0f674b5d32e3374eddfafb6a",
+        "size": 11260,
+        "sha256": "e7776ed77599ab2d414eca2ee8390f7a1b327db8e0bcd6136f933ef02b37be16",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/PROMPT_AUDIT_v04.json",
+        "mode": "100644",
+        "blob": "8eb070b271910152ef97750187a816229c71b5c0",
+        "size": 19458,
+        "sha256": "5c1cef52e856c7ade965ff1e9a2b01c0f630139465432734b6394ebea0041518",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/_build_picture_plan_v04.py",
+        "mode": "100644",
+        "blob": "17f8af08b1294e7ca89071a605e74f67e483b994",
+        "size": 25742,
+        "sha256": "e2ea6687b5df73372dd49f7070801395d032065bc42953ef8a48442bd5e01146",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/_mint_flow_v01_pass1.py",
+        "mode": "100644",
+        "blob": "f419131000fc35013b219bb99c514d070534531f",
+        "size": 110830,
+        "sha256": "0a30ce9a42d98ca5b750657d33054644479318209fa2c03de0dc6a0b6e154730",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/parts/part-01_plates_v04.json",
+        "mode": "100644",
+        "blob": "82c0ceff082de1b4c99e1a85eca4760593af8698",
+        "size": 19683,
+        "sha256": "a78cabcf4347c984a442d8e5398ff552e4960b2a5f98ab2a007533659996d4a9",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/parts/part-02_plates_v04.json",
+        "mode": "100644",
+        "blob": "92da7c81770878b8e0aaf989b544c40e59be768d",
+        "size": 15881,
+        "sha256": "168d38e995127ac3342c82f2703efef370955bf47287e98c03e4c156c458655b",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/parts/part-03_plates_v04.json",
+        "mode": "100644",
+        "blob": "2ac03813a63f9a8377427461e17524fd8ac0adc6",
+        "size": 16294,
+        "sha256": "64fe3c6f94be8b1ec3622823292e1d21d2c78714cc249327e3e48fa85da7ad5f",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/parts/part-04_plates_v04.json",
+        "mode": "100644",
+        "blob": "c844cec8d785c26c546d664205c6d6a228e78daa",
+        "size": 17630,
+        "sha256": "d54d23e4b877b1b11eea2a2d0c1bd18aa25a788ce961d1188f9bb4e36a6eefda",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/parts/part-05_plates_v04.json",
+        "mode": "100644",
+        "blob": "9adce08ec784d1b2a8ffdfedc4d21f8b23a6f16f",
+        "size": 28324,
+        "sha256": "3529a69759d0a96d92fcba3bde6b959396845fb76a2640b2afe0619ac3f8e231",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/011_Surgery-Before-Anaesthesia/production-status.md",
+        "mode": "100644",
+        "blob": "7c44b146a32b6869c761e402b5ebb749f4436992",
+        "size": 20832,
+        "sha256": "81643278930d52172170a3e607114e72f5d86198c5f790d78b979f3baee8f2c6",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/011_Surgery-Before-Anaesthesia/status.json",
+        "mode": "100644",
+        "blob": "40d81a6158b88a7629cd0d515474997bef41ab17",
+        "size": 4228,
+        "sha256": "3a51b1ef07544edefbe10098b44b4659446cfd33a2a7919e887def5934e381dc",
+        "merged": false
+      },
+      {
+        "path": "tests/test_hos011_pass1_runner.py",
+        "mode": "100644",
+        "blob": "68f399bd01e439cbbac15ef244db65c20de93031",
+        "size": 13947,
+        "sha256": "1980e7f011bcf5e7c166bb51a49906ebf027c1529e3bcf8cfb6d90aeedfed024",
+        "merged": false
+      }
+    ]
+  },
+  {
+    "pr": 797,
+    "disposition": "RETAIN_OPEN_PENDING_INDEPENDENT_CHIEF_REVIEW",
+    "head": "a855da7475104faac9ed6979e897facbc3cc9070",
+    "branch": "gemini/J3671-hos128-shorts-vo",
+    "base_branch": "main",
+    "base_sha": "98abe4d938b4d90c5da55c8cb2599a71a1b1b0f3",
+    "diff_base": "98abe4d938b4d90c5da55c8cb2599a71a1b1b0f3",
+    "tree": "4a7703c6d07a466c28d2e80d3891a29ed245773e",
+    "tree_inventory_sha256": "1129860b66c0e62b9798fc89fe5d40406bc3e3069127152639c19b75c2162676",
+    "files": [
+      {
+        "path": "02_Video-Projects/128_Edison-Tesla-Westinghouse-Why-Do-We-Use-AC-Instead-Of-DC/10_Shorts/vo_v03/VO_STATUS.md",
+        "mode": "100644",
+        "blob": "00a346dc7226a7068f24b5b45d96c27f42dec9b3",
+        "size": 9814,
+        "sha256": "8dc472fb98a773d028790c9dd6b17b94a8d3893d7f3fedb095e15120bc740445",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/128_Edison-Tesla-Westinghouse-Why-Do-We-Use-AC-Instead-Of-DC/10_Shorts/vo_v03/hos_128_short_S01_v03.txt",
+        "mode": "100644",
+        "blob": "6f03fb0ba0f989586d0858d0b82499dd9d4d9b57",
+        "size": 280,
+        "sha256": "e32922ce97705dea982f1301675e5c5f9ba001c3f096fed39688b0479b8540c3",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/128_Edison-Tesla-Westinghouse-Why-Do-We-Use-AC-Instead-Of-DC/10_Shorts/vo_v03/hos_128_short_S01_v03_TAKE.json",
+        "mode": "100644",
+        "blob": "82407cbedd97b0f5b7e918d0c7f587acd2f45a05",
+        "size": 1732,
+        "sha256": "0dba441dd7f3b23d84ac86a4ff28bc3a3799524126d69b6aa5e57c73ba45dd26",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/128_Edison-Tesla-Westinghouse-Why-Do-We-Use-AC-Instead-Of-DC/10_Shorts/vo_v03/hos_128_short_S01_v03_tight_TAKE.json",
+        "mode": "100644",
+        "blob": "bf30f88c769936d260f57bab569f96fe61322087",
+        "size": 1887,
+        "sha256": "ebf1cb6dd25bbd74fe4cddba72cab72b2af528a35fc0411304e94fc97cb512ed",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/128_Edison-Tesla-Westinghouse-Why-Do-We-Use-AC-Instead-Of-DC/10_Shorts/vo_v03/hos_128_short_S02_v03.txt",
+        "mode": "100644",
+        "blob": "9e42cb33a998d945155c5fe8c1e2cb186fef05ab",
+        "size": 266,
+        "sha256": "32f856ee849833b4ab0c0d24bedcc54e0fafbb07b2aa541af923b94a04667968",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/128_Edison-Tesla-Westinghouse-Why-Do-We-Use-AC-Instead-Of-DC/10_Shorts/vo_v03/hos_128_short_S02_v03_TAKE.json",
+        "mode": "100644",
+        "blob": "9e8c2ecfd72e8ab82429c96aca812d5a1179d31f",
+        "size": 2021,
+        "sha256": "7d5361150de61ac25fcfa5a4dc4006f131718bbd75dc1e4ed5183767fac32b96",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/128_Edison-Tesla-Westinghouse-Why-Do-We-Use-AC-Instead-Of-DC/10_Shorts/vo_v03/hos_128_short_S02_v03b_TAKE.json",
+        "mode": "100644",
+        "blob": "88a3de385dbdee8555c99138629fbe616d56660d",
+        "size": 2053,
+        "sha256": "41805bea74b6b0b4f2612c59cc10505f43278bd662c5929cd2036153e2f29c4b",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/128_Edison-Tesla-Westinghouse-Why-Do-We-Use-AC-Instead-Of-DC/10_Shorts/vo_v03/hos_128_short_S02_v03b_tight_TAKE.json",
+        "mode": "100644",
+        "blob": "68463f08164606279ed849e3639d2295c005260e",
+        "size": 1856,
+        "sha256": "2d9b1f2acc6f25201772e55f926a31995bbc6bdce4df5432143832726f8115b3",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/128_Edison-Tesla-Westinghouse-Why-Do-We-Use-AC-Instead-Of-DC/10_Shorts/vo_v03/parts/hos_128_short_S01_v03/concat.txt",
+        "mode": "100644",
+        "blob": "b47df35eb907ce47db525e52650d0cb8fe2908e5",
+        "size": 16,
+        "sha256": "b0f0e06348409fdb6bacad4c325117f8024d2b2b9047d152506d1241a3987025",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/128_Edison-Tesla-Westinghouse-Why-Do-We-Use-AC-Instead-Of-DC/10_Shorts/vo_v03/parts/hos_128_short_S01_v03_tight/concat.txt",
+        "mode": "100644",
+        "blob": "6ee8d0331241637b7eff53d025dc52f3804a0146",
+        "size": 125,
+        "sha256": "1b4168527418900a6c26ed3c90b0325058d63d5a7c39d41833a038362ef9d837",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/128_Edison-Tesla-Westinghouse-Why-Do-We-Use-AC-Instead-Of-DC/10_Shorts/vo_v03/parts/hos_128_short_S02_v03/concat.txt",
+        "mode": "100644",
+        "blob": "b47df35eb907ce47db525e52650d0cb8fe2908e5",
+        "size": 16,
+        "sha256": "b0f0e06348409fdb6bacad4c325117f8024d2b2b9047d152506d1241a3987025",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/128_Edison-Tesla-Westinghouse-Why-Do-We-Use-AC-Instead-Of-DC/10_Shorts/vo_v03/parts/hos_128_short_S02_v03b/concat.txt",
+        "mode": "100644",
+        "blob": "b47df35eb907ce47db525e52650d0cb8fe2908e5",
+        "size": 16,
+        "sha256": "b0f0e06348409fdb6bacad4c325117f8024d2b2b9047d152506d1241a3987025",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/128_Edison-Tesla-Westinghouse-Why-Do-We-Use-AC-Instead-Of-DC/10_Shorts/vo_v03/parts/hos_128_short_S02_v03b_tight/concat.txt",
+        "mode": "100644",
+        "blob": "9ddaf1e4a567531b51420a6ab60466aae9c57587",
+        "size": 89,
+        "sha256": "ac686cea56ae111e7faa56bb5e8c312fdbd54fee613db082cb0a7220a77b1873",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/128_Edison-Tesla-Westinghouse-Why-Do-We-Use-AC-Instead-Of-DC/10_Shorts/vo_v03/stt/hos_128_short_S01_v03/stt_raw.json",
+        "mode": "100644",
+        "blob": "58062a3ec6a6f3c7d4f9f90904804c4b1fba1e9c",
+        "size": 11112,
+        "sha256": "63fb563d5707115ade5040d505f45c3c9f356a18808e8e9127b8040f123dd83b",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/128_Edison-Tesla-Westinghouse-Why-Do-We-Use-AC-Instead-Of-DC/10_Shorts/vo_v03/stt/hos_128_short_S01_v03/words.json",
+        "mode": "100644",
+        "blob": "fa0d5028e871cb52865bb4ea6b6a152214771025",
+        "size": 2598,
+        "sha256": "bf70328f8c6315c56fe18827dfa6614ba899bff0823dee253728813a0ea3be47",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/128_Edison-Tesla-Westinghouse-Why-Do-We-Use-AC-Instead-Of-DC/10_Shorts/vo_v03/stt/hos_128_short_S01_v03/words.srt",
+        "mode": "100644",
+        "blob": "1a4ac19b24a9eec4628baf8987aa24012ee73697",
+        "size": 540,
+        "sha256": "4c60e0f1d6c4241f124ab95c55fa769c36e1d0fe04aa12ffa05ed810ff06df66",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/128_Edison-Tesla-Westinghouse-Why-Do-We-Use-AC-Instead-Of-DC/10_Shorts/vo_v03/stt/hos_128_short_S01_v03_tight/words.json",
+        "mode": "100644",
+        "blob": "2ea36a66ab26107e2fbb2e52beb21b6868f9303f",
+        "size": 2606,
+        "sha256": "7e9baed899669438ad6f54b10f03f3732e5279912e6a417be05500c8684d6ef4",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/128_Edison-Tesla-Westinghouse-Why-Do-We-Use-AC-Instead-Of-DC/10_Shorts/vo_v03/stt/hos_128_short_S01_v03_tight/words.srt",
+        "mode": "100644",
+        "blob": "67cfd84b83a30a4604f0624445c9069a6c7f9a70",
+        "size": 1593,
+        "sha256": "46a70e8b4e20d5443a725f4316793cd3383fd4fe0fce4aae0e01451b686bb4d0",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/128_Edison-Tesla-Westinghouse-Why-Do-We-Use-AC-Instead-Of-DC/10_Shorts/vo_v03/stt/hos_128_short_S02_v03/stt_raw.json",
+        "mode": "100644",
+        "blob": "ca14a2a54d16092b55962be69ac401dad594f04d",
+        "size": 10389,
+        "sha256": "c0e596eac975127e919d54eba6a784a6507f14edb713adab000c2df23165ef64",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/128_Edison-Tesla-Westinghouse-Why-Do-We-Use-AC-Instead-Of-DC/10_Shorts/vo_v03/stt/hos_128_short_S02_v03/words.json",
+        "mode": "100644",
+        "blob": "ac04c57532385b11a4693852061e49aa5ba1c296",
+        "size": 2456,
+        "sha256": "514ec53366c7f8b17fce7650f36edf9bbb9145de7dc3a9987a2a4244b47ead75",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/128_Edison-Tesla-Westinghouse-Why-Do-We-Use-AC-Instead-Of-DC/10_Shorts/vo_v03/stt/hos_128_short_S02_v03/words.srt",
+        "mode": "100644",
+        "blob": "f22385fa81944338e0b2f15a72f7ef93a2289515",
+        "size": 468,
+        "sha256": "e51115d1560203ed74c98a2fe670bce35f4e63ee78347b0f37a5dfaa67d8e4fc",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/128_Edison-Tesla-Westinghouse-Why-Do-We-Use-AC-Instead-Of-DC/10_Shorts/vo_v03/stt/hos_128_short_S02_v03b/stt_raw.json",
+        "mode": "100644",
+        "blob": "601d00413968df308a1a39da1d9e7c3951bc7ca3",
+        "size": 10459,
+        "sha256": "b365af980a5e99e658d238e9a91ef92f3482175623f11de800f5e9745f10c3fb",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/128_Edison-Tesla-Westinghouse-Why-Do-We-Use-AC-Instead-Of-DC/10_Shorts/vo_v03/stt/hos_128_short_S02_v03b/words.json",
+        "mode": "100644",
+        "blob": "e02fa3424f3d1870e01fca2a701a2ccc1c466386",
+        "size": 2447,
+        "sha256": "d993dd52d19112e645e4e52b43bbb061fcb29343863c1c807d866c83bfdede13",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/128_Edison-Tesla-Westinghouse-Why-Do-We-Use-AC-Instead-Of-DC/10_Shorts/vo_v03/stt/hos_128_short_S02_v03b/words.srt",
+        "mode": "100644",
+        "blob": "b6110c50eb6593d7891a18e0289e4defa057b280",
+        "size": 468,
+        "sha256": "103aa4dbfac2694398e8722c855094fea21ad7134eb1e2d54127a4e6e0c97c26",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/128_Edison-Tesla-Westinghouse-Why-Do-We-Use-AC-Instead-Of-DC/10_Shorts/vo_v03/stt/hos_128_short_S02_v03b_tight/words.json",
+        "mode": "100644",
+        "blob": "f1b85faffe8db04c8f39a89666a5cefb8ddf499b",
+        "size": 2457,
+        "sha256": "d8ed6d64fe1d5c2b5462a3b60e501db0e169bf3db5446a3eb0ecfa450db03247",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/128_Edison-Tesla-Westinghouse-Why-Do-We-Use-AC-Instead-Of-DC/10_Shorts/vo_v03/stt/hos_128_short_S02_v03b_tight/words.srt",
+        "mode": "100644",
+        "blob": "646f8fbd6bf4108aa6707f4bdcd25db9753ca2c0",
+        "size": 1486,
+        "sha256": "5e5244ca8d8618b5a5c9a737d1fd2868b684fa72aa3ed2669e30d3103ee3f198",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/128_Edison-Tesla-Westinghouse-Why-Do-We-Use-AC-Instead-Of-DC/10_Shorts/vo_v03/vo_check/hos_128_short_S01_v03.json",
+        "mode": "100644",
+        "blob": "fc38b25c221f379d84c67fc8459aafc657c4e4c7",
+        "size": 580,
+        "sha256": "519f7ed87be43a0c30f8039c10889585fd89690209855015799fc6a0401edb08",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/128_Edison-Tesla-Westinghouse-Why-Do-We-Use-AC-Instead-Of-DC/10_Shorts/vo_v03/vo_check/hos_128_short_S01_v03_tight.json",
+        "mode": "100644",
+        "blob": "6081b9426552a868c63428e724c86343e14f9fd9",
+        "size": 1023,
+        "sha256": "89928a317209d43f180cc635eb59fdf8ab12a7659c2a68b766ccde8b34283d36",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/128_Edison-Tesla-Westinghouse-Why-Do-We-Use-AC-Instead-Of-DC/10_Shorts/vo_v03/vo_check/hos_128_short_S02_v03.json",
+        "mode": "100644",
+        "blob": "d5562187a18ce3b618f99cbf1ff943fff060dc32",
+        "size": 620,
+        "sha256": "22662e1da428955836ba466e9fa14298d4b65744822e2a204f900378f7557e52",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/128_Edison-Tesla-Westinghouse-Why-Do-We-Use-AC-Instead-Of-DC/10_Shorts/vo_v03/vo_check/hos_128_short_S02_v03b.json",
+        "mode": "100644",
+        "blob": "f98e404010e0ab017585773be99428b481c0c0c0",
+        "size": 620,
+        "sha256": "065231b8980d334851acc0cbd4c16897b61976d3160cab2fb75e1ea753e3ed1c",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/128_Edison-Tesla-Westinghouse-Why-Do-We-Use-AC-Instead-Of-DC/10_Shorts/vo_v03/vo_check/hos_128_short_S02_v03b_tight.json",
+        "mode": "100644",
+        "blob": "f58056adb4f87e62c506f054eb0bc93d7e0e6529",
+        "size": 588,
+        "sha256": "43dffe3a1ff82b5cc495d5dd0da77d96295e73ad539086b51d3944d1a09324a1",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/128_Edison-Tesla-Westinghouse-Why-Do-We-Use-AC-Instead-Of-DC/production-status.md",
+        "mode": "100644",
+        "blob": "2dbcb726b066e09b0174ea6971755b537f69adc0",
+        "size": 13466,
+        "sha256": "8fc06766c9442932b6bdcf04a3f22774940e8c08fe97a580c14eb1e80fbcd6a6",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/128_Edison-Tesla-Westinghouse-Why-Do-We-Use-AC-Instead-Of-DC/status.json",
+        "mode": "100644",
+        "blob": "a13b5e81f818191d2c1998404bb64f012686c8c1",
+        "size": 4316,
+        "sha256": "65b2638f478d1274551f61e469600e430ed3a9c3c09f3dc1618b524c14afd22e",
+        "merged": false
+      }
+    ]
+  },
+  {
+    "pr": 798,
+    "disposition": "RETAIN_OPEN_PENDING_INDEPENDENT_CHIEF_REVIEW",
+    "head": "17672ae226aad1bf2825f7739bbcef396b05f22a",
+    "branch": "gemini/J3679-hos136-shorts-vo",
+    "base_branch": "main",
+    "base_sha": "98abe4d938b4d90c5da55c8cb2599a71a1b1b0f3",
+    "diff_base": "98abe4d938b4d90c5da55c8cb2599a71a1b1b0f3",
+    "tree": "f389be5a0efed77dc3d27f414e950b2cb31fb745",
+    "tree_inventory_sha256": "2b6098a21a80757d50aa3c806e380a3dab216441bfd5c771a123a4585418af06",
+    "files": [
+      {
+        "path": "02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/10_Shorts/vo_v02/VO_STATUS.md",
+        "mode": "100644",
+        "blob": "42c264ef8cb90eb80e0622b094fd70e5fcf787c7",
+        "size": 9675,
+        "sha256": "8a0c5facc63413673f2b4b77b8c47023ec5b59f1dbf5d4cdb4f3960963028c81",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/10_Shorts/vo_v02/hos_136_short_S01_v02.txt",
+        "mode": "100644",
+        "blob": "c365209422047f4c991bcf470faf9359c5987466",
+        "size": 265,
+        "sha256": "82a78dce9845197ae554b9585fe6527940c76b0be52e761c979b641d43ba8a49",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/10_Shorts/vo_v02/hos_136_short_S01_v02_TAKE.json",
+        "mode": "100644",
+        "blob": "8d7a23f461adc6ce117b483df6d3fe01a916fb9c",
+        "size": 1998,
+        "sha256": "388a5dec84d536dadd5e156abf5c04aed620b436504366f9979a4a39537f1917",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/10_Shorts/vo_v02/hos_136_short_S01_v02_tight_TAKE.json",
+        "mode": "100644",
+        "blob": "b54222128d9ca6f3707ce63d2a72e08697f53e4e",
+        "size": 1843,
+        "sha256": "debd64b340d17a8f9599e1bc8c24ef9b11704aee08ca2c331e26c3a59e0ae24e",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/10_Shorts/vo_v02/hos_136_short_S01_v02b_TAKE.json",
+        "mode": "100644",
+        "blob": "4b9760e3618b1f4a5a2e3d0d146052c32fce79e8",
+        "size": 1859,
+        "sha256": "da33e0b37ce67d08b5d61d564f3d7ac7cb64cc28600faf4f7fdb165c79e5f6f0",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/10_Shorts/vo_v02/hos_136_short_S02_v02.txt",
+        "mode": "100644",
+        "blob": "9bc85c67b92bf109f533fbbb6215867d5fe2e323",
+        "size": 242,
+        "sha256": "3d03866c666b46f98d411ab39593930d7b97e50fef425c241227d5270ebbcb2d",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/10_Shorts/vo_v02/hos_136_short_S02_v02_TAKE.json",
+        "mode": "100644",
+        "blob": "0256fec1d26121fa7c618e2a5b568f87d44caf0f",
+        "size": 2106,
+        "sha256": "20065bf8a83d30939e6dadc6cbf0b131f2f99cdf465ad08c9c20b56f6a558e62",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/10_Shorts/vo_v02/hos_136_short_S02_v02_tight_TAKE.json",
+        "mode": "100644",
+        "blob": "c0eff7f3637962035f61e868cac45a6d16201074",
+        "size": 1822,
+        "sha256": "bb3eab0373524338bbc51a9a184890296de2d06023b9d7687842cd52d5c6a42c",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/10_Shorts/vo_v02/parts/hos_136_short_S01_v02/concat.txt",
+        "mode": "100644",
+        "blob": "b47df35eb907ce47db525e52650d0cb8fe2908e5",
+        "size": 16,
+        "sha256": "b0f0e06348409fdb6bacad4c325117f8024d2b2b9047d152506d1241a3987025",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/10_Shorts/vo_v02/parts/hos_136_short_S01_v02_tight/concat.txt",
+        "mode": "100644",
+        "blob": "0aa0a8228a95ed211d33b404d320b7822bf1540d",
+        "size": 145,
+        "sha256": "75c4d84e020cb0c971a07dee68ce71e639321728ca12a81cd326da72926cbdb8",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/10_Shorts/vo_v02/parts/hos_136_short_S01_v02b/concat.txt",
+        "mode": "100644",
+        "blob": "b47df35eb907ce47db525e52650d0cb8fe2908e5",
+        "size": 16,
+        "sha256": "b0f0e06348409fdb6bacad4c325117f8024d2b2b9047d152506d1241a3987025",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/10_Shorts/vo_v02/parts/hos_136_short_S02_v02/concat.txt",
+        "mode": "100644",
+        "blob": "b47df35eb907ce47db525e52650d0cb8fe2908e5",
+        "size": 16,
+        "sha256": "b0f0e06348409fdb6bacad4c325117f8024d2b2b9047d152506d1241a3987025",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/10_Shorts/vo_v02/parts/hos_136_short_S02_v02_tight/concat.txt",
+        "mode": "100644",
+        "blob": "0aa0a8228a95ed211d33b404d320b7822bf1540d",
+        "size": 145,
+        "sha256": "75c4d84e020cb0c971a07dee68ce71e639321728ca12a81cd326da72926cbdb8",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/10_Shorts/vo_v02/stt/hos_136_short_S01_v02/stt_raw.json",
+        "mode": "100644",
+        "blob": "5145a5b447a2de2a4acf9e8adc8d207dbf82fde3",
+        "size": 11856,
+        "sha256": "e8d5710a6098e6f9836d09d54fcc4b89b4a42d2b61cd3191a61d47b8ccd95dc2",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/10_Shorts/vo_v02/stt/hos_136_short_S01_v02/words.json",
+        "mode": "100644",
+        "blob": "49b1dfe8a61f0dea73921e84d35ae8a90bc8c6c2",
+        "size": 2764,
+        "sha256": "0fa06b0c598c755433c96864598b8102b65ad9c4a64d57020f061ecee6516d67",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/10_Shorts/vo_v02/stt/hos_136_short_S01_v02/words.srt",
+        "mode": "100644",
+        "blob": "3cc8e32db7c4b74285b3855d8933edc282f98331",
+        "size": 518,
+        "sha256": "a1ff61a1b61fe676630a34a95834e28a05310bd16da9b9ff0797abb411a1fb26",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/10_Shorts/vo_v02/stt/hos_136_short_S01_v02_tight/words.json",
+        "mode": "100644",
+        "blob": "eb623e3f5b5b3ade500bf7f9b6f097cf8d624f1d",
+        "size": 2753,
+        "sha256": "98b8017fd98756325a5fbbb1709472fa7c86e636ed56eafe5b7e82885c8f986c",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/10_Shorts/vo_v02/stt/hos_136_short_S01_v02_tight/words.srt",
+        "mode": "100644",
+        "blob": "64e132bd4e395b3895d2cd7a7ae68b9d15c67db7",
+        "size": 1673,
+        "sha256": "d5ad23b0ef1707f90ab572839e5967a6724211269f9de6b6fc60a95d89ef1d3e",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/10_Shorts/vo_v02/stt/hos_136_short_S01_v02b/stt_raw.json",
+        "mode": "100644",
+        "blob": "a1a2fc23684ac51b7e609061cc8ec472186b3f6a",
+        "size": 11791,
+        "sha256": "2839b60f3fda0c946e7d4daa0b2dc18c8a8ab70f1968a47c72d1a15bd1c69139",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/10_Shorts/vo_v02/stt/hos_136_short_S01_v02b/words.json",
+        "mode": "100644",
+        "blob": "e2087a1512a830084984c98b02318ad0618ab514",
+        "size": 2763,
+        "sha256": "4b09b22141d727cdfec0d6d98211f89dee57a9c7328f223aeb6f2a7a2aaf559f",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/10_Shorts/vo_v02/stt/hos_136_short_S01_v02b/words.srt",
+        "mode": "100644",
+        "blob": "d5e025fbf62e52719dadca183fb380a772667268",
+        "size": 486,
+        "sha256": "fcf0a9ae251368a159618af9f6ce1758c2741d39646503190102d53563319902",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/10_Shorts/vo_v02/stt/hos_136_short_S02_v02/stt_raw.json",
+        "mode": "100644",
+        "blob": "6f63d49aa1143df46f3600d8d4a7e0e3f7a50fb1",
+        "size": 11403,
+        "sha256": "cb642d7976105591ae1f494e7e469c772bb35290cf001f9bed944ddf2ee2df0c",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/10_Shorts/vo_v02/stt/hos_136_short_S02_v02/words.json",
+        "mode": "100644",
+        "blob": "e6d031b46b8b10f462bbe4434f0b697f80603d14",
+        "size": 2679,
+        "sha256": "4960bd5d30df0d3d50c6683df9f565641890bb2e4a84d8521bcf251cb8c7b891",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/10_Shorts/vo_v02/stt/hos_136_short_S02_v02/words.srt",
+        "mode": "100644",
+        "blob": "3a8f967a3695c4b380316a6712fbc5714282a4c3",
+        "size": 493,
+        "sha256": "3a07900f8aa0027ef6ca16a0a095b6083888bb8311641594ce53a85efe68eb9f",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/10_Shorts/vo_v02/stt/hos_136_short_S02_v02_tight/words.json",
+        "mode": "100644",
+        "blob": "3e70fd708a30b1d65dc7911fa8d11af3e60038c4",
+        "size": 2668,
+        "sha256": "88f29db1a1488792e07a95c024375d23aa59401f1391cd1434cb5c24c0fb5bc5",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/10_Shorts/vo_v02/stt/hos_136_short_S02_v02_tight/words.srt",
+        "mode": "100644",
+        "blob": "32629689ddf96a15f21510a2ed2a9fee22f8fd2c",
+        "size": 1614,
+        "sha256": "602c9ccd9b9299c9dd8b14ea5a9d80cc012543bba4a5dade3c02617c0d5aa8d4",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/10_Shorts/vo_v02/vo_check/hos_136_short_S01_v02_tight.json",
+        "mode": "100644",
+        "blob": "f5a503633d30a6a2df03651a21ba8154292ee80f",
+        "size": 955,
+        "sha256": "d0c6f6f075371593b60493755bce2eb1f67c83430284c826d917e9e57d235d0b",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/10_Shorts/vo_v02/vo_check/hos_136_short_S01_v02b.json",
+        "mode": "100644",
+        "blob": "410d158a8b9d93888a3e90d48a8233760cf9aa17",
+        "size": 952,
+        "sha256": "57f62300da4ee0edba18eda6a4c09ec155770b9c8f49dbebdd73c6d38f997936",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/10_Shorts/vo_v02/vo_check/hos_136_short_S02_v02.json",
+        "mode": "100644",
+        "blob": "00b944e0acb846e1f5184611ff3c580082e9c87d",
+        "size": 567,
+        "sha256": "3e1bb83b37bc1b8090a64e45dcd616c50ec6f7a1fa45c1ae4c909fca2d10dc77",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/10_Shorts/vo_v02/vo_check/hos_136_short_S02_v02_tight.json",
+        "mode": "100644",
+        "blob": "6524f5bc7379831e79b58e289fd064fa50e11232",
+        "size": 535,
+        "sha256": "42e67783ac8db42632d4ca872dd1ed157c56c81418a10c95411482bf17d6d85d",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/production-status.md",
+        "mode": "100644",
+        "blob": "500c0a80c180e7d3ee080d3f86fcdbd9c5278e57",
+        "size": 17046,
+        "sha256": "6529de4eb78c27fb3ed08a98705b59738ad240909b7d54bb9a9a295bbb0ff7ae",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/status.json",
+        "mode": "100644",
+        "blob": "a17d65eca544d7546f195be27cf51ee475756205",
+        "size": 5301,
+        "sha256": "d295f690ecfacd00f10cf1583825b75e681baf9119873fd0af58b0f064a99f30",
+        "merged": false
+      }
+    ]
+  },
+  {
+    "pr": 803,
+    "disposition": "RETAIN_OPEN_FIX_AND_INDEPENDENT_REVIEW",
+    "head": "e2bb19426f37d8a448a8abec03bce5aebfd186cc",
+    "branch": "gemini/J3501-hos009-studio-finish",
+    "base_branch": "main",
+    "base_sha": "b6a9d05ebb98c5b1b39bb18dc8116b7b053768ff",
+    "diff_base": "b6a9d05ebb98c5b1b39bb18dc8116b7b053768ff",
+    "tree": "e674afde8274e733b021f3a491d54ca5c4c37f1f",
+    "tree_inventory_sha256": "eead61823eb8f02c99bd1357a5231df6ec20837a4a35e481f8c80abce83e408f",
+    "files": [
+      {
+        "path": "00_Brand/Channel-Setup/audits/LIVE_VIDEOS.json",
+        "mode": "100644",
+        "blob": "4648c7cac3dd955921685330266490bffde85aae",
+        "size": 8629,
+        "sha256": "4d81dff5bfc06777b3ad72d48910bd43b54152016c7b97a76a9a41f48e775897",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/009_The-Falling-Moon-Gravity/10_Shorts/SHORTS_RELEASE.json",
+        "mode": "100644",
+        "blob": "88c5d558f029664441d8d9582f80acde327ede15",
+        "size": 1875,
+        "sha256": "58af2c79d2087c951a37194c8edd2dcac730cb114a8f8fdde5da78332f725aa5",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/009_The-Falling-Moon-Gravity/11_Upload-Package/DELIVERY_J3501.md",
+        "mode": "100644",
+        "blob": "7f735ff2988ac9e4a6aaf495e84dedb185b5cdaf",
+        "size": 4206,
+        "sha256": "50ff3132104034bd21381661eed3cd95a03617fdf907a775edee3ede15d4e994",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/009_The-Falling-Moon-Gravity/11_Upload-Package/LAUNCH_PLAN.md",
+        "mode": "100644",
+        "blob": "384b01457087dd2e47e9f0d1300a8c6f380e0827",
+        "size": 3045,
+        "sha256": "68dbb2a9bf0fe8d51c328365fb85543da100f39a6e568fb8badcc77a03d8bd71",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/009_The-Falling-Moon-Gravity/production-status.md",
+        "mode": "100644",
+        "blob": "0bbd672a7e13e549e4fbe8e615343a4eb74e2aa0",
+        "size": 47490,
+        "sha256": "9a8ebfa6ccea20807dc30033bc83230a99566ec8b7060d358f1c7e25e581cf4a",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/009_The-Falling-Moon-Gravity/status.json",
+        "mode": "100644",
+        "blob": "9f172f7a1ede99efdcc17ddc8eb5fe46df72f2e9",
+        "size": 7278,
+        "sha256": "ecd9dfd54ff43aa3bb522c22cfcbd29be03916ddc7872b1f04149d189659973b",
+        "merged": false
+      }
+    ]
+  },
+  {
+    "pr": 805,
+    "disposition": "CARRY_AND_CLOSE_AFTER_RECORD",
+    "head": "7de3a831987854c9540a765d12be28da5b850413",
+    "branch": "codex/j3814-cover",
+    "base_branch": "main",
+    "base_sha": "4b88ba36c58f0bdd044d019ed2cdda6d78e755eb",
+    "diff_base": "4b88ba36c58f0bdd044d019ed2cdda6d78e755eb",
+    "tree": "1a2281ef95bbd2bc8f3a369cf011c4ce4a136e11",
+    "tree_inventory_sha256": "9c138f24b2a0a0b8719c9eae4fdc2bad9ba47cf1216b1cae7397cbdb29a068a9",
+    "files": [
+      {
+        "path": "02_Video-Projects/008_Lightning-Franklin/10_Shorts/11_Upload-Package/s04_no_patent_v01/COVER_ARCHIVE_J3814.md",
+        "mode": "100644",
+        "blob": "3943b67d99357fbd3b22af4624176e33592f5fde",
+        "size": 1529,
+        "sha256": "7195f1dd9da0a4659b61c913e8cf80191c11e4e379062fbeb1e8977e64ae4ede",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/008_Lightning-Franklin/10_Shorts/11_Upload-Package/s04_no_patent_v01/COVER_ARCHIVE_RECEIPT_J3814.json",
+        "mode": "100644",
+        "blob": "f861505c52e6504e2e00be3a08d416020f239c99",
+        "size": 2687,
+        "sha256": "ce33d275cfe3effe3c243353bad01d179f2169bf25c0377ea22d123feec5749f",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/008_Lightning-Franklin/production-status.md",
+        "mode": "100644",
+        "blob": "91ff4700eeaf5a2fa10a61b87225a44542efa33d",
+        "size": 50579,
+        "sha256": "1337ca7b58aacf3fec0cc60d2dde8e56207326a7ff4387964d37c2ecb3cfe7e5",
+        "merged": false
+      }
+    ]
+  },
+  {
+    "pr": 809,
+    "disposition": "RETAIN_OPEN_FIX_AND_INDEPENDENT_REVIEW",
+    "head": "89365ef19888d29e9479cd068a6431ce1d40e2fc",
+    "branch": "gemini/j3848-franklin-studio-records",
+    "base_branch": "main",
+    "base_sha": "5f3c0a837587be4ca7aaa2b09c36cdd47725de5b",
+    "diff_base": "5f3c0a837587be4ca7aaa2b09c36cdd47725de5b",
+    "tree": "0d95b9ea61eb96990f1dc9b9065893a3a83c1184",
+    "tree_inventory_sha256": "e52e4c1704c4d06d693684e960d154e51f405ec8b81dbe70cd8ad960ba0b7cc3",
+    "files": [
+      {
+        "path": "00_Brand/Channel-Setup/audits/live_fixes/2026-11-27_J3845.md",
+        "mode": "100644",
+        "blob": "c3250e8dda56eacbe75d61b95a2a3d2fc25a7e84",
+        "size": 16670,
+        "sha256": "41e7c036c32bf1b3c460a733392f57c52be2250dcab89758023f55f54ca52c15",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/008_Lightning-Franklin/production-status.md",
+        "mode": "100644",
+        "blob": "3d5ffdb82818f7c74718f2efd7296462181e5352",
+        "size": 55838,
+        "sha256": "3b704ac62832861dc0bd8fb8b246792aa2ef1aaa477f10e376561f70c9c84b2e",
+        "merged": false
+      }
+    ]
+  }
+]
