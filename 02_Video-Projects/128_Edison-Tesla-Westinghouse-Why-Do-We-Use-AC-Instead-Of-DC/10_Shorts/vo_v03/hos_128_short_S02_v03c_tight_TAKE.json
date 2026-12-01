@@ -1,0 +1,172 @@
+{
+  "stem": "hos_128_short_S02_v03c_tight",
+  "derived_from": [
+    {
+      "stem": "hos_128_short_S02_v03c_pickup_s1",
+      "role": "sentence_1_bounded_pickup",
+      "sha256_wav": "dcbe2694fde4afd7c06f0682aafbf5b5c6d2b95e797cf97cceec1398845dc3ee",
+      "sha256_mp3": "b38968caddb6a78d63f7e4b567b9d3b0311532e96c2373e88f9a8d80c5e6e151"
+    },
+    {
+      "stem": "hos_128_short_S02_v03b",
+      "role": "sentences_2_and_3",
+      "sha256_wav": "5a8f2b251db155ac5375923a144f83e0438d595f7783b2c32152921dec862b4f",
+      "sha256_mp3": "49fdd2ef613e8e00ed7730842b0a6db3bfe60f03d0dbbb63b30ca3dac4cd2ad1"
+    }
+  ],
+  "supersedes": "hos_128_short_S02_v03b_tight",
+  "supersedes_reason": "Sentence 1 'brushes' misread for 'brushless' at 0.53-0.95 s caught in Gemini fresh-session listen (HOS desk #694 #7294142498); Claude Acting Chief ruling 2026-12-01T09:50Z ordered bounded sentence-1 pickup only.",
+  "edit_recipe": {
+    "type": "bounded_sentence_1_pickup_splice_and_pause_trim",
+    "atempo": 1.0,
+    "segments": [
+      {
+        "source": "hos_128_short_S02_v03c_pickup_s1.wav",
+        "range_s": [
+          0.06,
+          4.3
+        ],
+        "fade_in_s": 0.015,
+        "fade_out_s": 0.015
+      },
+      {
+        "gap_s": 0.22
+      },
+      {
+        "source": "hos_128_short_S02_v03b.wav",
+        "range_s": [
+          4.32,
+          8.56
+        ],
+        "fade_in_s": 0.015,
+        "fade_out_s": 0.015
+      },
+      {
+        "gap_s": 0.22
+      },
+      {
+        "source": "hos_128_short_S02_v03b.wav",
+        "range_s": [
+          9.65,
+          13.86
+        ],
+        "fade_in_s": 0.015,
+        "fade_out_s": 0.015
+      },
+      {
+        "gap_s": 0.22
+      },
+      {
+        "source": "hos_128_short_S02_v03b.wav",
+        "range_s": [
+          14.3,
+          18.19
+        ],
+        "fade_in_s": 0.015,
+        "fade_out_s": 0.015
+      },
+      {
+        "gap_s": 0.24
+      },
+      {
+        "source": "hos_128_short_S02_v03b.wav",
+        "range_s": [
+          18.61,
+          19.68
+        ],
+        "fade_in_s": 0.015,
+        "fade_out_s": 0.005
+      }
+    ],
+    "pickup_spoken_chars": 59,
+    "settled_elevenlabs_delta": 27
+  },
+  "voice": "Ben Orbit Narrator",
+  "voice_id": "kDch6ACCIpqgQ0NsU9kk",
+  "model_id": "eleven_v3",
+  "settings": {
+    "stability": 0.34,
+    "similarity_boost": 0.78,
+    "style": 0.42,
+    "speed": 1.04,
+    "use_speaker_boost": true
+  },
+  "orders": [
+    "J3660",
+    "J3671-gemini-chief-retake-S02-pacing",
+    "J3780-claude-2026-12-01T09:50Z"
+  ],
+  "spoken_chars": 263,
+  "words": 37,
+  "duration_s": 18.55,
+  "loudness": {
+    "lufs_integrated": -20.6,
+    "mean_volume_db": -23.2,
+    "max_volume_db": -3.9
+  },
+  "sha256_wav": "6df6a247cccc68e103fa465ad53483628fc1ccf43e0af3bdd70e44fbdcb5aa07",
+  "sha256_mp3": "d68de76ac4f8e23061e3f774ff728275c7649da3c0e8f488a1ce7d8f8c73f2eb",
+  "scribe": {
+    "transcript": "Tesla's brushless motor broke Edison's grip on electricity. Early alternating current lit lamps, yet stalled in factories. In 1888, Tesla patented a spinning magnetic field, and Niagara Falls sent AC 22 miles to Buffalo, proving just how",
+    "script_words": 40,
+    "scribe_words": 37,
+    "match_rate_pct": 87.5,
+    "exact_match": false,
+    "mismatches": [
+      {
+        "op": "replace",
+        "script": [
+          "eighteen",
+          "eighty",
+          "eight"
+        ],
+        "scribe": [
+          "1888"
+        ]
+      },
+      {
+        "op": "replace",
+        "script": [
+          "twenty",
+          "two"
+        ],
+        "scribe": [
+          "22"
+        ]
+      }
+    ]
+  },
+  "text": "Tesla's brushless motor broke Edison's grip on electricity. Early alternating current lit lamps, yet stalled in factories. In eighteen eighty-eight, Tesla patented a spinning magnetic field, and Niagara Falls sent AC twenty-two miles to Buffalo, proving just how—",
+  "word_timing_summary": {
+    "first_word": {
+      "start": 0.06,
+      "end": 0.5,
+      "text": "Tesla's"
+    },
+    "second_word": {
+      "start": 0.6,
+      "end": 1.04,
+      "text": "brushless"
+    },
+    "fourth_word": {
+      "start": 1.68,
+      "end": 2.08,
+      "text": "broke"
+    },
+    "splice_join_s": [
+      4.24,
+      4.46
+    ],
+    "year_1888": {
+      "start": 9.1,
+      "end": 10.06,
+      "text": "1888,"
+    },
+    "last_word": {
+      "start": 18.28,
+      "end": 18.5,
+      "text": "how"
+    }
+  },
+  "made_at": "2026-12-01T10:15:33+0000"
+}

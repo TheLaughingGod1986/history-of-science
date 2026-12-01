@@ -1,0 +1,520 @@
+{
+  "language_code": "eng",
+  "language_probability": 1.0,
+  "text": "Tesla's brushless motor broke Edison's grip on electricity. Early alternating current lit lamps, yet stalled in factories. In 1888, Tesla patented a spinning magnetic field, and Niagara Falls sent AC 22 miles to Buffalo, proving just how",
+  "words": [
+    {
+      "text": "Tesla's",
+      "start": 0.06,
+      "end": 0.5,
+      "type": "word",
+      "logprob": -0.0001836304852206792
+    },
+    {
+      "text": " ",
+      "start": 0.5,
+      "end": 0.6,
+      "type": "spacing",
+      "logprob": -5.376194530981593e-05
+    },
+    {
+      "text": "brushless",
+      "start": 0.6,
+      "end": 1.04,
+      "type": "word",
+      "logprob": -5.376194530981593e-05
+    },
+    {
+      "text": " ",
+      "start": 1.04,
+      "end": 1.1,
+      "type": "spacing",
+      "logprob": -1.6689286894688848e-06
+    },
+    {
+      "text": "motor",
+      "start": 1.1,
+      "end": 1.5,
+      "type": "word",
+      "logprob": -1.6689286894688848e-06
+    },
+    {
+      "text": " ",
+      "start": 1.5,
+      "end": 1.68,
+      "type": "spacing",
+      "logprob": -9.536738616588991e-07
+    },
+    {
+      "text": "broke",
+      "start": 1.68,
+      "end": 2.08,
+      "type": "word",
+      "logprob": -9.536738616588991e-07
+    },
+    {
+      "text": " ",
+      "start": 2.08,
+      "end": 2.22,
+      "type": "spacing",
+      "logprob": -4.768370445162873e-07
+    },
+    {
+      "text": "Edison's",
+      "start": 2.22,
+      "end": 2.64,
+      "type": "word",
+      "logprob": -1.19209002491516e-06
+    },
+    {
+      "text": " ",
+      "start": 2.64,
+      "end": 2.72,
+      "type": "spacing",
+      "logprob": -3.2186455882765586e-06
+    },
+    {
+      "text": "grip",
+      "start": 2.72,
+      "end": 3.06,
+      "type": "word",
+      "logprob": -3.2186455882765586e-06
+    },
+    {
+      "text": " ",
+      "start": 3.06,
+      "end": 3.24,
+      "type": "spacing",
+      "logprob": 0.0
+    },
+    {
+      "text": "on",
+      "start": 3.24,
+      "end": 3.32,
+      "type": "word",
+      "logprob": 0.0
+    },
+    {
+      "text": " ",
+      "start": 3.32,
+      "end": 3.36,
+      "type": "spacing",
+      "logprob": -8.344646857949556e-07
+    },
+    {
+      "text": "electricity.",
+      "start": 3.36,
+      "end": 4.18,
+      "type": "word",
+      "logprob": -1.4106404459350113e-06
+    },
+    {
+      "text": " ",
+      "start": 4.18,
+      "end": 4.56,
+      "type": "spacing",
+      "logprob": -6.198863957251888e-06
+    },
+    {
+      "text": "Early",
+      "start": 4.56,
+      "end": 4.86,
+      "type": "word",
+      "logprob": -6.198863957251888e-06
+    },
+    {
+      "text": " ",
+      "start": 4.86,
+      "end": 5.1,
+      "type": "spacing",
+      "logprob": -3.325883881188929e-05
+    },
+    {
+      "text": "alternating",
+      "start": 5.1,
+      "end": 5.66,
+      "type": "word",
+      "logprob": -3.325883881188929e-05
+    },
+    {
+      "text": " ",
+      "start": 5.66,
+      "end": 5.74,
+      "type": "spacing",
+      "logprob": -2.861018856492592e-06
+    },
+    {
+      "text": "current",
+      "start": 5.74,
+      "end": 6.18,
+      "type": "word",
+      "logprob": -2.861018856492592e-06
+    },
+    {
+      "text": " ",
+      "start": 6.18,
+      "end": 6.26,
+      "type": "spacing",
+      "logprob": -3.480850500636734e-05
+    },
+    {
+      "text": "lit",
+      "start": 6.26,
+      "end": 6.42,
+      "type": "word",
+      "logprob": -3.480850500636734e-05
+    },
+    {
+      "text": " ",
+      "start": 6.42,
+      "end": 6.5,
+      "type": "spacing",
+      "logprob": -1.2516897186287679e-05
+    },
+    {
+      "text": "lamps,",
+      "start": 6.5,
+      "end": 6.94,
+      "type": "word",
+      "logprob": -0.0002314570911039482
+    },
+    {
+      "text": " ",
+      "start": 6.94,
+      "end": 7.06,
+      "type": "spacing",
+      "logprob": -5.960462772236497e-07
+    },
+    {
+      "text": "yet",
+      "start": 7.06,
+      "end": 7.3,
+      "type": "word",
+      "logprob": -5.960462772236497e-07
+    },
+    {
+      "text": " ",
+      "start": 7.3,
+      "end": 7.44,
+      "type": "spacing",
+      "logprob": -0.000497336674015969
+    },
+    {
+      "text": "stalled",
+      "start": 7.44,
+      "end": 7.76,
+      "type": "word",
+      "logprob": -0.000497336674015969
+    },
+    {
+      "text": " ",
+      "start": 7.76,
+      "end": 7.8,
+      "type": "spacing",
+      "logprob": 0.0
+    },
+    {
+      "text": "in",
+      "start": 7.8,
+      "end": 7.92,
+      "type": "word",
+      "logprob": 0.0
+    },
+    {
+      "text": " ",
+      "start": 7.92,
+      "end": 7.98,
+      "type": "spacing",
+      "logprob": -4.768370445162873e-07
+    },
+    {
+      "text": "factories.",
+      "start": 7.98,
+      "end": 8.64,
+      "type": "word",
+      "logprob": -4.887579677870235e-07
+    },
+    {
+      "text": " ",
+      "start": 8.64,
+      "end": 8.98,
+      "type": "spacing",
+      "logprob": -4.410734163684538e-06
+    },
+    {
+      "text": "In",
+      "start": 8.98,
+      "end": 9.06,
+      "type": "word",
+      "logprob": -4.410734163684538e-06
+    },
+    {
+      "text": " ",
+      "start": 9.06,
+      "end": 9.08,
+      "type": "spacing",
+      "logprob": -1.7881233361549675e-05
+    },
+    {
+      "text": "1888,",
+      "start": 9.1,
+      "end": 10.06,
+      "type": "word",
+      "logprob": -2.193445764930857e-06
+    },
+    {
+      "text": " ",
+      "start": 10.06,
+      "end": 10.48,
+      "type": "spacing",
+      "logprob": -6.318072337307967e-06
+    },
+    {
+      "text": "Tesla",
+      "start": 10.48,
+      "end": 10.78,
+      "type": "word",
+      "logprob": -6.318072337307967e-06
+    },
+    {
+      "text": " ",
+      "start": 10.78,
+      "end": 10.88,
+      "type": "spacing",
+      "logprob": -1.3947389561508317e-05
+    },
+    {
+      "text": "patented",
+      "start": 10.88,
+      "end": 11.34,
+      "type": "word",
+      "logprob": -1.3947389561508317e-05
+    },
+    {
+      "text": " ",
+      "start": 11.34,
+      "end": 11.38,
+      "type": "spacing",
+      "logprob": -1.1920928244535389e-07
+    },
+    {
+      "text": "a",
+      "start": 11.38,
+      "end": 11.46,
+      "type": "word",
+      "logprob": -1.1920928244535389e-07
+    },
+    {
+      "text": " ",
+      "start": 11.46,
+      "end": 11.52,
+      "type": "spacing",
+      "logprob": -1.7881377516459906e-06
+    },
+    {
+      "text": "spinning",
+      "start": 11.52,
+      "end": 11.92,
+      "type": "word",
+      "logprob": -1.7881377516459906e-06
+    },
+    {
+      "text": " ",
+      "start": 11.92,
+      "end": 12.02,
+      "type": "spacing",
+      "logprob": -1.0728830375228426e-06
+    },
+    {
+      "text": "magnetic",
+      "start": 12.02,
+      "end": 12.54,
+      "type": "word",
+      "logprob": -1.0728830375228426e-06
+    },
+    {
+      "text": " ",
+      "start": 12.54,
+      "end": 12.66,
+      "type": "spacing",
+      "logprob": 0.0
+    },
+    {
+      "text": "field,",
+      "start": 12.66,
+      "end": 13.08,
+      "type": "word",
+      "logprob": -9.234174891995887e-05
+    },
+    {
+      "text": " ",
+      "start": 13.08,
+      "end": 13.38,
+      "type": "spacing",
+      "logprob": -3.576278118089249e-07
+    },
+    {
+      "text": "and",
+      "start": 13.38,
+      "end": 13.48,
+      "type": "word",
+      "logprob": -3.576278118089249e-07
+    },
+    {
+      "text": " ",
+      "start": 13.48,
+      "end": 13.52,
+      "type": "spacing",
+      "logprob": -5.8412379075889476e-06
+    },
+    {
+      "text": "Niagara",
+      "start": 13.52,
+      "end": 13.92,
+      "type": "word",
+      "logprob": -5.8412379075889476e-06
+    },
+    {
+      "text": " ",
+      "start": 13.92,
+      "end": 14.02,
+      "type": "spacing",
+      "logprob": -1.6927575416048057e-05
+    },
+    {
+      "text": "Falls",
+      "start": 14.02,
+      "end": 14.42,
+      "type": "word",
+      "logprob": -1.6927575416048057e-05
+    },
+    {
+      "text": " ",
+      "start": 14.42,
+      "end": 14.48,
+      "type": "spacing",
+      "logprob": -0.00020847532141488045
+    },
+    {
+      "text": "sent",
+      "start": 14.48,
+      "end": 14.74,
+      "type": "word",
+      "logprob": -0.00020847532141488045
+    },
+    {
+      "text": " ",
+      "start": 14.74,
+      "end": 14.82,
+      "type": "spacing",
+      "logprob": -3.814689989667386e-06
+    },
+    {
+      "text": "AC",
+      "start": 14.84,
+      "end": 15.32,
+      "type": "word",
+      "logprob": -3.814689989667386e-06
+    },
+    {
+      "text": " ",
+      "start": 15.32,
+      "end": 15.44,
+      "type": "spacing",
+      "logprob": -0.0010405131615698338
+    },
+    {
+      "text": "22",
+      "start": 15.44,
+      "end": 16.0,
+      "type": "word",
+      "logprob": -5.364416608699685e-07
+    },
+    {
+      "text": " ",
+      "start": 16.0,
+      "end": 16.1,
+      "type": "spacing",
+      "logprob": -2.622600959512056e-06
+    },
+    {
+      "text": "miles",
+      "start": 16.12,
+      "end": 16.5,
+      "type": "word",
+      "logprob": -2.622600959512056e-06
+    },
+    {
+      "text": " ",
+      "start": 16.5,
+      "end": 16.56,
+      "type": "spacing",
+      "logprob": 0.0
+    },
+    {
+      "text": "to",
+      "start": 16.56,
+      "end": 16.64,
+      "type": "word",
+      "logprob": 0.0
+    },
+    {
+      "text": " ",
+      "start": 16.64,
+      "end": 16.68,
+      "type": "spacing",
+      "logprob": -0.00018261195509694517
+    },
+    {
+      "text": "Buffalo,",
+      "start": 16.7,
+      "end": 17.16,
+      "type": "word",
+      "logprob": -0.000669823511998402
+    },
+    {
+      "text": " ",
+      "start": 17.16,
+      "end": 17.54,
+      "type": "spacing",
+      "logprob": -4.172316494077677e-06
+    },
+    {
+      "text": "proving",
+      "start": 17.54,
+      "end": 17.92,
+      "type": "word",
+      "logprob": -4.172316494077677e-06
+    },
+    {
+      "text": " ",
+      "start": 17.92,
+      "end": 18.02,
+      "type": "spacing",
+      "logprob": -3.576278118089249e-07
+    },
+    {
+      "text": "just",
+      "start": 18.02,
+      "end": 18.24,
+      "type": "word",
+      "logprob": -3.576278118089249e-07
+    },
+    {
+      "text": " ",
+      "start": 18.24,
+      "end": 18.28,
+      "type": "spacing",
+      "logprob": -1.3112935448589269e-05
+    },
+    {
+      "text": "how",
+      "start": 18.28,
+      "end": 18.5,
+      "type": "word",
+      "logprob": -1.3112935448589269e-05
+    }
+  ],
+  "transcription_id": "FhspATk3fPU0Bwn2vR7X",
+  "audio_duration_secs": 18.55
+}
