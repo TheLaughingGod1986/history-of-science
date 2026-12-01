@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 3,
   "format": "short",
   "cut": 5,
   "duration": 17.1,
@@ -52,6 +52,7 @@
       952,
       1692
     ],
-    "portrait_width": "nearest_even"
+    "portrait_width": "nearest_even",
+    "source_sar_policy": "absent_sar_and_dar_pixel_array"
   }
 }
