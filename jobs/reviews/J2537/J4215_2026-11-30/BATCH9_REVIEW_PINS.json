@@ -1,0 +1,57 @@
+[
+  {
+    "pr": 743,
+    "disposition": "RETAIN_OPEN_READY_FOR_NON_PRODUCER_CHIEF_RECONCILED",
+    "prior_head": "d6b4ee7cc5e8dce6e8e9c7c7d58c3d6711213b6d",
+    "head": "e1970dcdfd3541f62b7b2e0386e2cb0c6e164fbe",
+    "branch": "gemini/J3495-hos-search-2027",
+    "is_draft": false,
+    "base_branch": "main",
+    "base_sha": "e51c2a62098e76949095c7a136b1cbae9a38f4f0",
+    "diff_base": "e51c2a62098e76949095c7a136b1cbae9a38f4f0",
+    "tree": "edba491b8736aee0233ee78ae1ebb8f2846019e0",
+    "tree_inventory_sha256": "c0d9768a350c120c0a71ecc4b446a86201c79d3c9076670ff35219baa1da61d8",
+    "files": [
+      {
+        "path": "00_Brand/Channel-Setup/HOS_STRATEGY.md",
+        "mode": "100644",
+        "blob": "b51aac07808e52cbb9769aa1bfe9376688526e8c",
+        "size": 13876,
+        "sha256": "bdf90d38d4aa49712c4ea25e8d1688f9ddbb3ff458437d23af69f9fa42b45d52",
+        "merged": false
+      },
+      {
+        "path": "00_Brand/Channel-Setup/STUDIO_PLAYBOOK.md",
+        "mode": "100644",
+        "blob": "a399fffc7824d4751c1892698950ab6562365eb7",
+        "size": 78795,
+        "sha256": "c12af325c24b11b404d7586674956d71735e8ac872c6f636d0fda26454f5dfc2",
+        "merged": false
+      },
+      {
+        "path": "00_Brand/Channel-Setup/templates/TOPIC_OPPORTUNITY_SCORE.md",
+        "mode": "100644",
+        "blob": "a2c7a53fb19d924b3863b0b2f28a82ee1ef81db6",
+        "size": 5392,
+        "sha256": "869cc48d25cc5230c1aa69a41353cecb6d66196347544bf3a376f9391f8cd067",
+        "merged": false
+      },
+      {
+        "path": "docs/RETENTION_LEARNINGS.md",
+        "mode": "100644",
+        "blob": "94672a52554013ec62e61c0cee4b1ef4324f0ee2",
+        "size": 6644,
+        "sha256": "6fccb2bd5ad643604f32fef9e3e1e83ee7d8b25460d314b4912b598653fb7c89",
+        "merged": false
+      },
+      {
+        "path": "studio/RULES.md",
+        "mode": "100644",
+        "blob": "05c647a44f47ddad4a6ab05ab7eb621301a99230",
+        "size": 40646,
+        "sha256": "2cb15419f2f2ad3cd8c9f45b090eea78aae983ae8edb51a451d1504ef7974516",
+        "merged": false
+      }
+    ]
+  }
+]
