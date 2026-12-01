@@ -13,6 +13,7 @@ import {
   checkChaptersAndSources,
   HOS_CHANNEL_ID,
   lintLongPackage,
+  checkEndScreenAndCards,
   lintShortsRelease,
   ukSlot,
   type ApiVideo,
@@ -505,5 +506,32 @@ describe("channel audit uploads coverage reconciliation (J3847)", () => {
     } finally {
       fs.rmSync(tmpRoot, { recursive: true, force: true });
     }
+  });
+});
+
+describe("E-HOS-12-2 end screen and Info Cards (optional)", () => {
+  it("adds no finding when the fields are missing or null", () => {
+    expect(checkEndScreenAndCards({})).toEqual([]);
+    expect(checkEndScreenAndCards({ endScreenTargetVideoId: null, infoCards: null })).toEqual([]);
+    expect(rules(lintLongPackage(longInput(goodManifest)))).not.toEqual(
+      expect.arrayContaining(["endscreen.target", "infocards.timing"]),
+    );
+  });
+  it("passes a live-long target and 1-2 cards after 1:00", () => {
+    expect(
+      checkEndScreenAndCards({
+        endScreenTargetVideoId: "wiyfRnsTfTY",
+        infoCards: [{ atSeconds: 250, videoId: "wiyfRnsTfTY" }],
+      }),
+    ).toEqual([]);
+  });
+  it("fails a bad id, a card in the first minute, or more than 2 cards", () => {
+    expect(rules(checkEndScreenAndCards({ endScreenTargetVideoId: "nope" }))).toEqual(["endscreen.target"]);
+    expect(rules(checkEndScreenAndCards({ infoCards: [{ atSeconds: 45, videoId: "wiyfRnsTfTY" }] }))).toEqual([
+      "infocards.timing",
+    ]);
+    const c = { atSeconds: 120, videoId: "wiyfRnsTfTY" };
+    expect(rules(checkEndScreenAndCards({ infoCards: [c, c, c] }))).toEqual(["infocards.count"]);
+    expect(rules(checkEndScreenAndCards({ infoCards: "x" }))).toEqual(["infocards.shape"]);
   });
 });

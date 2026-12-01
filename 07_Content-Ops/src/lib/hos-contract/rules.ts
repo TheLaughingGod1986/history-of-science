@@ -303,6 +303,37 @@ export function lintLongPackage(input: LongPackageInput): Finding[] {
       required: input.requireNeighbours ?? false,
     }),
   );
+  f.push(...checkEndScreenAndCards(m));
+  return f;
+}
+
+const YT_VIDEO_ID = /^[A-Za-z0-9_-]{11}$/;
+
+/**
+ * E-HOS-12-2 (J4272/J4279, Dec 2026): long-to-long suggestion chain for new longs from 011 on.
+ * Both fields are optional; a manifest that omits them (or sets null) gets no finding.
+ *   endScreenTargetVideoId: the topically closest live HOS long (+ Subscribe). Null = playlist fallback.
+ *   infoCards: 1-2 cards, each { atSeconds >= 60, videoId } (never in the first minute).
+ */
+export function checkEndScreenAndCards(m: Record<string, unknown>): Finding[] {
+  const f: Finding[] = [];
+  const target = m.endScreenTargetVideoId;
+  if (target != null && (typeof target !== "string" || !YT_VIDEO_ID.test(target)))
+    f.push(err("endscreen.target", `endScreenTargetVideoId must be an 11-character YouTube id or null`));
+  const cards = m.infoCards;
+  if (cards == null) return f;
+  if (!Array.isArray(cards)) {
+    f.push(err("infocards.shape", "infoCards must be a list of { atSeconds, videoId } or null"));
+    return f;
+  }
+  if (cards.length > 2) f.push(err("infocards.count", `infoCards has ${cards.length}; use 1-2 Info Cards`));
+  cards.forEach((c, i) => {
+    const card = (c ?? {}) as Record<string, unknown>;
+    if (typeof card.atSeconds !== "number" || card.atSeconds < 60)
+      f.push(err("infocards.timing", `infoCards[${i}].atSeconds must be 60 or more (never in the first minute)`));
+    if (typeof card.videoId !== "string" || !YT_VIDEO_ID.test(card.videoId))
+      f.push(err("infocards.target", `infoCards[${i}].videoId must be an 11-character YouTube id`));
+  });
   return f;
 }
 
