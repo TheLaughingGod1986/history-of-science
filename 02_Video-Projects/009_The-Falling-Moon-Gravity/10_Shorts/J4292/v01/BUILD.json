@@ -1,0 +1,169 @@
+{
+  "job": "J4292",
+  "film": "009",
+  "short_id": "s04_newtons_cannon",
+  "version": "v01",
+  "status": "DRAFT, NOT PASSED",
+  "file": "/Volumes/MiniWork/scratch/J4292/out/hos_009_s04_newtons_cannon_v01.mp4",
+  "sha256": "5e72a8b91c15e8508e6cb8fbb71760f90ecf9902d6a15ee57dd3c88f31f4cba7",
+  "duration_s": 18.067,
+  "youtube_title_draft": "What Was Newton's Cannonball?",
+  "youtube_title_alt": "What Is Newton's Cannonball Thought Experiment?",
+  "promotes": "009",
+  "promotes_video_id": "wiyfRnsTfTY",
+  "title_on_screen": "How Isaac Newton Proved Gravity Using the Moon",
+  "spoken": "To explain it, he imagined a cannon on top of a mountain so tall it poked above the air. Fire a cannonball sideways gently, and it curves down and hits the ground near the bottom of the mountain. Fire it faster, and it flies further before it lands.",
+  "vo_source": "02_Voiceover/hos_009_part03_the_cannon_on_the_mountain_v01.mp3 (10.60-27.85 s, atempo 1.00)",
+  "vo_src_sha256": "53235ab062eb782bf1beda7cb5baab2ff472aeb87b4ad2c90ae63ffe35602efb",
+  "words_count": 48,
+  "first_word_s": 0.04,
+  "last_word_end_s": 17.1,
+  "tail_gap_s": 0.95,
+  "loop_sentence": "Fire it faster, and it flies further before it lands. To explain it, he imagined a cannon on top of a mountain so tall it poked above the air.",
+  "hook": {
+    "lines": [
+      "Newton's cannon stood",
+      "above the air."
+    ],
+    "font_size": 78,
+    "box_px": [
+      56,
+      143,
+      895,
+      361
+    ],
+    "box_pct_y": [
+      8.5,
+      21.3
+    ]
+  },
+  "who_card": {
+    "kind": "WHO",
+    "line1": "Isaac Newton",
+    "line2": "1642 to 1727",
+    "window_s": [
+      2.45,
+      5.55
+    ],
+    "box_px": [
+      589,
+      640,
+      916,
+      781
+    ],
+    "band_y_px": [
+      578,
+      1113
+    ]
+  },
+  "title_overlay": {
+    "title": "How Isaac Newton Proved Gravity Using the Moon",
+    "video_id": "wiyfRnsTfTY",
+    "window_s": [
+      9.0,
+      13.8
+    ],
+    "box_px": [
+      114,
+      185,
+      837,
+      372
+    ]
+  },
+  "bed": {
+    "source": "05_Music/hos_009_score_v04_synth.wav",
+    "offset_s": 260.0,
+    "tail_crossfade_s": 1.5,
+    "bed_db": -21.0
+  },
+  "sfx": {
+    "tick_source": "008_Lightning-Franklin/06_Sound-Effects/kit_v01/sfx_hos_tick_ink_v01.wav",
+    "at_s": 2.45,
+    "sfx_db": -14.0
+  },
+  "picture_plan": [
+    {
+      "row": "cannon_1",
+      "timeline_in": 0.0,
+      "timeline_out": 2.4,
+      "plate": "02_cannon_world_t1.mp4",
+      "source_path": "/Volumes/data/mac-mini-archive/YouTube/History Of Science/02_Video-Projects/009_The-Falling-Moon-Gravity/04_Generated-Clips/part03/raw/v01/02_cannon_world_t1.mp4",
+      "source_sha256": "8beb12f036d956a070893b0430624a80b2c75119384595e50a90b65d2c4a2180",
+      "source_in": 0.9,
+      "source_out": 3.3,
+      "crop_x": 746,
+      "hold_s": 2.4,
+      "upscale": 2.35,
+      "note": "Brass cannon on a mountain poking above the air bubble round a toy Earth"
+    },
+    {
+      "row": "cannon_2",
+      "timeline_in": 2.4,
+      "timeline_out": 5.0,
+      "plate": "05_working_alone_t1.mp4",
+      "source_path": "/Volumes/data/mac-mini-archive/YouTube/History Of Science/02_Video-Projects/009_The-Falling-Moon-Gravity/04_Generated-Clips/part02/raw/v01/05_working_alone_t1.mp4",
+      "source_sha256": "a274e766e5dd8f2040d785aa7009ffaf8d5f7efd8b35e9c28cea69c15bdf2e37",
+      "source_in": 0.5,
+      "source_out": 3.1,
+      "crop_x": 1250,
+      "hold_s": 2.6,
+      "upscale": 2.35,
+      "note": "Newton alone at his desk, thinking: WHO card names him"
+    },
+    {
+      "row": "cannon_3",
+      "timeline_in": 5.0,
+      "timeline_out": 12.9,
+      "plate": "03_shot_slow_t1.mp4",
+      "source_path": "/Volumes/data/mac-mini-archive/YouTube/History Of Science/02_Video-Projects/009_The-Falling-Moon-Gravity/04_Generated-Clips/part03/raw/v01/03_shot_slow_t1.mp4",
+      "source_sha256": "9c0e48c6a4169af58de7e7103c2512e6f9d83738b07f1e2032fed94b66ca8611",
+      "source_in": 0.0,
+      "source_out": 7.9,
+      "crop_x": 699,
+      "hold_s": 7.9,
+      "upscale": 2.35,
+      "note": "Cannonball fired gently: curves down and lands in the forest near the mountain"
+    },
+    {
+      "row": "cannon_4",
+      "timeline_in": 12.9,
+      "timeline_out": 17.15,
+      "plate": "04_shot_faster_t1.mp4",
+      "source_path": "/Volumes/data/mac-mini-archive/YouTube/History Of Science/02_Video-Projects/009_The-Falling-Moon-Gravity/04_Generated-Clips/part03/raw/v01/04_shot_faster_t1.mp4",
+      "source_sha256": "79adf1e0db07f32ed7a46b06e13bdb009e5335ce4952ad6c3dcaa8c9edd1765b",
+      "source_in": 1.5,
+      "source_out": 5.75,
+      "crop_x": 1169,
+      "hold_s": 4.25,
+      "upscale": 2.35,
+      "note": "Cannonball fired faster: flies further over the trees before it lands"
+    },
+    {
+      "row": "cannon_5",
+      "timeline_in": 17.15,
+      "timeline_out": 18.05,
+      "plate": "02_cannon_world_t1.mp4",
+      "source_path": "/Volumes/data/mac-mini-archive/YouTube/History Of Science/02_Video-Projects/009_The-Falling-Moon-Gravity/04_Generated-Clips/part03/raw/v01/02_cannon_world_t1.mp4",
+      "source_sha256": "8beb12f036d956a070893b0430624a80b2c75119384595e50a90b65d2c4a2180",
+      "source_in": 0.0,
+      "source_out": 0.9,
+      "crop_x": 746,
+      "hold_s": 0.9,
+      "upscale": 2.35,
+      "note": "Terminal loop preroll [0.00, 0.90) flowing into frame 0 at 0.90 s"
+    }
+  ],
+  "upscale": 2.35,
+  "heard": false,
+  "watched": false,
+  "spend_gbp": 0,
+  "spend_credits": 0,
+  "gates_exit": {
+    "sfx": 0,
+    "open": 0,
+    "picture": 0,
+    "polish": 0,
+    "music": 0,
+    "vo": 0
+  }
+}

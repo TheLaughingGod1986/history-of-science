@@ -1,0 +1,124 @@
+[
+  {
+    "row": "halley_1",
+    "timeline_in": 0.0,
+    "timeline_out": 2.6,
+    "source": "/Volumes/data/mac-mini-archive/YouTube/History Of Science/02_Video-Projects/009_The-Falling-Moon-Gravity/04_Generated-Clips/part05/raw/v01/03_halley_comet_path_t1.mp4",
+    "upscale": 2.35,
+    "video": true,
+    "framing": {
+      "offset": 2.5,
+      "operations": [
+        {
+          "op": "scale",
+          "width": 3008,
+          "height": 1692,
+          "interpolation": "lanczos"
+        },
+        {
+          "op": "crop",
+          "x": 640,
+          "y": 0,
+          "width": 952,
+          "height": 1692
+        },
+        {
+          "op": "setsar",
+          "num": 1,
+          "den": 1
+        },
+        {
+          "op": "fps",
+          "num": 30,
+          "den": 1
+        }
+      ],
+      "output": [
+        952,
+        1692
+      ],
+      "portrait_width": "nearest_even",
+      "source_sar_policy": "absent_sar_and_dar_pixel_array"
+    }
+  },
+  {
+    "row": "halley_2",
+    "timeline_in": 2.6,
+    "timeline_out": 7.7,
+    "source": "/Volumes/data/mac-mini-archive/YouTube/History Of Science/02_Video-Projects/009_The-Falling-Moon-Gravity/04_Generated-Clips/part04/raw/v01/08_halley_visit_t1.mp4",
+    "upscale": 2.35,
+    "video": true,
+    "framing": {
+      "offset": 0.5,
+      "crop_x": 470
+    }
+  },
+  {
+    "row": "halley_3",
+    "timeline_in": 7.7,
+    "timeline_out": 12.8,
+    "source": "/Volumes/data/mac-mini-archive/YouTube/History Of Science/02_Video-Projects/009_The-Falling-Moon-Gravity/04_Generated-Clips/part05/raw/v01/03_halley_comet_path_c1_t1.mp4",
+    "upscale": 2.35,
+    "video": true,
+    "framing": {
+      "offset": 1.0,
+      "crop_x": 800
+    }
+  },
+  {
+    "row": "halley_4",
+    "timeline_in": 12.8,
+    "timeline_out": 18.0,
+    "source": "/Volumes/data/mac-mini-archive/YouTube/History Of Science/02_Video-Projects/009_The-Falling-Moon-Gravity/04_Generated-Clips/part05/raw/v01/04_comet_1758_t1.mp4",
+    "upscale": 2.35,
+    "video": true,
+    "framing": {
+      "offset": 1.0,
+      "crop_x": 300
+    }
+  },
+  {
+    "row": "halley_5",
+    "timeline_in": 18.0,
+    "timeline_out": 18.9,
+    "source": "/Volumes/data/mac-mini-archive/YouTube/History Of Science/02_Video-Projects/009_The-Falling-Moon-Gravity/04_Generated-Clips/part05/raw/v01/03_halley_comet_path_t1.mp4",
+    "upscale": 2.35,
+    "video": true,
+    "framing": {
+      "offset": 1.6,
+      "operations": [
+        {
+          "op": "scale",
+          "width": 3008,
+          "height": 1692,
+          "interpolation": "lanczos"
+        },
+        {
+          "op": "crop",
+          "x": 640,
+          "y": 0,
+          "width": 952,
+          "height": 1692
+        },
+        {
+          "op": "setsar",
+          "num": 1,
+          "den": 1
+        },
+        {
+          "op": "fps",
+          "num": 30,
+          "den": 1
+        }
+      ],
+      "output": [
+        952,
+        1692
+      ],
+      "portrait_width": "nearest_even",
+      "source_sar_policy": "absent_sar_and_dar_pixel_array"
+    },
+    "role": "prescribed_terminal_loop",
+    "spoken": ""
+  }
+]

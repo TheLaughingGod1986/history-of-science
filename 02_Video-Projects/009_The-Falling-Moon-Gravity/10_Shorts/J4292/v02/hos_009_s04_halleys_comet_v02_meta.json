@@ -1,0 +1,162 @@
+{
+  "job": "J4292",
+  "retake_of": "v01 (Gemini RETAKE desk #7313910265)",
+  "film": "009",
+  "short_id": "s04_halleys_comet",
+  "version": "v02",
+  "status": "DRAFT, NOT PASSED",
+  "file": "/Volumes/MiniWork/scratch/J4292/v02/out/hos_009_s04_halleys_comet_v02.mp4",
+  "sha256": "314ff8d884f7f828147279c36c96fc07a3bf4124956741cb77ccc81178f62bdc",
+  "duration_s": 18.9,
+  "youtube_title_draft": "When Did Halley's Comet Come Back?",
+  "youtube_title_alt": "How Did Halley Predict His Comet?",
+  "promotes": "009",
+  "promotes_video_id": "wiyfRnsTfTY",
+  "title_on_screen": "How Isaac Newton Proved Gravity Using the Moon",
+  "spoken": "Halley used Newton's law to work out the path of a bright comet, and he made a bold prediction. It would come back in seventeen fifty-eight. Halley died years before it was due, but on Christmas night seventeen fifty-eight, the comet appeared in the sky right on time.",
+  "vo_source": "02_Voiceover/hos_009_part05_falling_around_the_world_v01.mp3 (14.80-33.75 s minus 23.985-24.795 s silence, atempo 1.00)",
+  "vo_src_sha256": "10ebaf45388d4041090efe29c678f5689d061b42d1ab88ace84ef9fcf0035171",
+  "words_count": 48,
+  "first_word_s": 0.12,
+  "last_word_end_s": 17.97,
+  "tail_gap_s": 0.93,
+  "loop_sentence": "...the comet appeared in the sky right on time. Halley used Newton's law to work out the path of a bright comet...",
+  "hook": {
+    "lines": [
+      "Halley named the year",
+      "his comet would return"
+    ],
+    "font_size": 78,
+    "box_px": [
+      54,
+      143,
+      897,
+      361
+    ],
+    "box_pct_y": [
+      8.5,
+      21.3
+    ]
+  },
+  "who_card": {
+    "kind": "WHO",
+    "line1": "Edmond Halley",
+    "line2": "1656 to 1742",
+    "window_s": [
+      2.8,
+      5.7
+    ],
+    "box_px": [
+      536,
+      960,
+      916,
+      1101
+    ],
+    "band_y_px": [
+      578,
+      1113
+    ]
+  },
+  "title_overlay": {
+    "title": "How Isaac Newton Proved Gravity Using the Moon",
+    "video_id": "wiyfRnsTfTY",
+    "window_s": [
+      9.6,
+      13.8
+    ],
+    "box_px": [
+      114,
+      185,
+      837,
+      372
+    ]
+  },
+  "bed": {
+    "source": "05_Music/hos_009_score_v04_synth.wav",
+    "offset_s": 260.0,
+    "tail_crossfade_s": 1.5,
+    "bed_db": -21.0
+  },
+  "sfx": {
+    "tick_source": "008_Lightning-Franklin/06_Sound-Effects/kit_v01/sfx_hos_tick_ink_v01.wav",
+    "at_s": 2.8,
+    "sfx_db": -14.0
+  },
+  "picture_plan": [
+    {
+      "row": "halley_1",
+      "timeline_in": 0.0,
+      "timeline_out": 2.6,
+      "plate": "03_halley_comet_path_t1.mp4",
+      "source_path": "/Volumes/data/mac-mini-archive/YouTube/History Of Science/02_Video-Projects/009_The-Falling-Moon-Gravity/04_Generated-Clips/part05/raw/v01/03_halley_comet_path_t1.mp4",
+      "source_sha256": "87e2aeee7ccc210ef0a057b995d943bb49dce9e684b936b86f0ad1b95ccc1060",
+      "source_in": 2.5,
+      "source_out": 5.1,
+      "crop_x": 640,
+      "hold_s": 2.6,
+      "upscale": 2.35,
+      "note": "Pen drawing the comet's ellipse round the Sun: 'work out the path of a bright comet' (frame 0 + hook)"
+    },
+    {
+      "row": "halley_2",
+      "timeline_in": 2.6,
+      "timeline_out": 7.7,
+      "plate": "08_halley_visit_t1.mp4",
+      "source_path": "/Volumes/data/mac-mini-archive/YouTube/History Of Science/02_Video-Projects/009_The-Falling-Moon-Gravity/04_Generated-Clips/part04/raw/v01/08_halley_visit_t1.mp4",
+      "source_sha256": "40a432c538138e1423d25af1f444f0954024f8bf1296afc66083c4cc67024a86",
+      "source_in": 0.5,
+      "source_out": 5.6,
+      "crop_x": 470,
+      "hold_s": 5.1,
+      "upscale": 2.35,
+      "note": "Halley with Newton in his book-piled rooms; WHO card below faces 2.80-5.70 inside this shot"
+    },
+    {
+      "row": "halley_3",
+      "timeline_in": 7.7,
+      "timeline_out": 12.8,
+      "plate": "03_halley_comet_path_c1_t1.mp4",
+      "source_path": "/Volumes/data/mac-mini-archive/YouTube/History Of Science/02_Video-Projects/009_The-Falling-Moon-Gravity/04_Generated-Clips/part05/raw/v01/03_halley_comet_path_c1_t1.mp4",
+      "source_sha256": "d68681a8f1613116dd66f3ca4eb4b403bc74c8ffb3045e11a12e48f586ac924c",
+      "source_in": 1.0,
+      "source_out": 6.1,
+      "crop_x": 800,
+      "hold_s": 5.1,
+      "upscale": 2.35,
+      "note": "Marker travels the inked ellipse: 'come back in 1758 ... died years before it was due'"
+    },
+    {
+      "row": "halley_4",
+      "timeline_in": 12.8,
+      "timeline_out": 18.0,
+      "plate": "04_comet_1758_t1.mp4",
+      "source_path": "/Volumes/data/mac-mini-archive/YouTube/History Of Science/02_Video-Projects/009_The-Falling-Moon-Gravity/04_Generated-Clips/part05/raw/v01/04_comet_1758_t1.mp4",
+      "source_sha256": "36be881178709643acd16c4748a7ed6bd4220d13827abd6e84c313153a7568b9",
+      "source_in": 1.0,
+      "source_out": 6.2,
+      "crop_x": 300,
+      "hold_s": 5.2,
+      "upscale": 2.35,
+      "note": "Christmas night 1758: watcher at his telescope, comet in the sky right on time"
+    },
+    {
+      "row": "halley_5",
+      "timeline_in": 18.0,
+      "timeline_out": 18.9,
+      "plate": "03_halley_comet_path_t1.mp4",
+      "source_path": "/Volumes/data/mac-mini-archive/YouTube/History Of Science/02_Video-Projects/009_The-Falling-Moon-Gravity/04_Generated-Clips/part05/raw/v01/03_halley_comet_path_t1.mp4",
+      "source_sha256": "87e2aeee7ccc210ef0a057b995d943bb49dce9e684b936b86f0ad1b95ccc1060",
+      "source_in": 1.6,
+      "source_out": 2.5,
+      "crop_x": 640,
+      "hold_s": 0.9,
+      "upscale": 2.35,
+      "note": "Terminal loop preroll flowing into frame 0"
+    }
+  ],
+  "upscale": 2.35,
+  "heard": false,
+  "watched": false,
+  "spend_gbp": 0,
+  "spend_credits": 0
+}
