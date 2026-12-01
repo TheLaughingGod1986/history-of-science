@@ -2,31 +2,31 @@
 == durable desk handoffs
 ..............................
 ----------------------------------------------------------------------
-Ran 30 tests in 0.101s
+Ran 30 tests in 0.047s
 
 OK
 No new messages for Codex.
 
-=== /Volumes/MiniWork/scratch/tmpszfde2xx/inbox/6_031_edit.md
+=== /Volumes/MiniWork/scratch/tmp7f9lt36m/inbox/6_031_edit.md
 <!-- hos-desk v1 from=claude to=codex film=031 stage=edit status=task -->
 Decide the handoff
 decision=refresh code=j2324-safe-role-routing pid=100 sha256=bb41f824686122a379007536b5400430d5439b407376840fb3e58dae031928e4
-{"old_pid": 100, "pid": 101, "code": "j2324-safe-role-routing", "sha256": "bb41f824686122a379007536b5400430d5439b407376840fb3e58dae031928e4", "confirmed_at": "2026-11-29T19:55:00.461778+00:00"}
+{"old_pid": 100, "pid": 101, "code": "j2324-safe-role-routing", "sha256": "bb41f824686122a379007536b5400430d5439b407376840fb3e58dae031928e4", "confirmed_at": "2026-12-01T00:36:37.294239+00:00"}
 decision=refresh code=j2324-safe-role-routing pid=100 sha256=bb41f824686122a379007536b5400430d5439b407376840fb3e58dae031928e4
 decision=refresh code=j2324-safe-role-routing pid=100 sha256=bb41f824686122a379007536b5400430d5439b407376840fb3e58dae031928e4
 
-=== /Volumes/MiniWork/scratch/tmpuytdwf35/inbox/4_031_edit.md
+=== /Volumes/MiniWork/scratch/tmpndwhju19/inbox/4_031_edit.md
 <!-- hos-desk v1 from=claude to=chief,codex film=031 stage=edit status=task -->
 Decide the handoff
 
-=== /Volumes/MiniWork/scratch/tmpuytdwf35/inbox/4_031_edit.md
+=== /Volumes/MiniWork/scratch/tmpndwhju19/inbox/4_031_edit.md
 <!-- hos-desk v1 from=claude to=chief,codex film=031 stage=edit status=task -->
 Decide the handoff
 No new chief-role messages for grok.
 Handed 4 from codex back to grok
 No new messages for Grok.
 
-=== /Volumes/MiniWork/scratch/tmpuytdwf35/inbox/4_031_edit.md
+=== /Volumes/MiniWork/scratch/tmpndwhju19/inbox/4_031_edit.md
 <!-- hos-desk v1 from=claude to=chief,codex film=031 stage=edit status=task -->
 Decide the handoff
 Acknowledged 4 with outcome 9
@@ -34,29 +34,29 @@ No new chief-role messages for grok.
 No new messages for Grok.
 No new messages for Gemini.
 
-=== /Volumes/MiniWork/scratch/tmptrohpfpw/inbox/5_031_edit.md
+=== /Volumes/MiniWork/scratch/tmphsw7aj4w/inbox/5_031_edit.md
 <!-- hos-desk v1 from=claude to=gemini film=031 stage=edit status=task -->
 Decide the handoff
-agent exited <MagicMock name='run_agent()' id='4459255456'>; message left in /Volumes/MiniWork/scratch/tmptrohpfpw/inbox/5_031_edit.md
-HOS desk watcher j2324-safe-role-routing pid=91752 sha256=bb41f824686122a379007536b5400430d5439b407376840fb3e58dae031928e4
+agent exited <MagicMock name='run_agent()' id='4459393584'>; message left in /Volumes/MiniWork/scratch/tmphsw7aj4w/inbox/5_031_edit.md
+HOS desk watcher j2324-safe-role-routing pid=21306 sha256=bb41f824686122a379007536b5400430d5439b407376840fb3e58dae031928e4
 
-=== /Volumes/MiniWork/scratch/tmpf97v64mk/inbox/10_031_vo.md
+=== /Volumes/MiniWork/scratch/tmpv_vdmqrf/inbox/10_031_vo.md
 <!-- hos-desk v1 from=claude to=codex film=031 stage=vo status=task -->
 Check recording
-agent exited 2; message left in /Volumes/MiniWork/scratch/tmpf97v64mk/inbox/10_031_vo.md
+agent exited 2; message left in /Volumes/MiniWork/scratch/tmpv_vdmqrf/inbox/10_031_vo.md
 
-=== /Volumes/MiniWork/scratch/tmpf97v64mk/inbox/10_031_vo.md
+=== /Volumes/MiniWork/scratch/tmpv_vdmqrf/inbox/10_031_vo.md
 <!-- hos-desk v1 from=claude to=codex film=031 stage=vo status=task -->
 Check recording
-agent exited 2; message left in /Volumes/MiniWork/scratch/tmpf97v64mk/inbox/10_031_vo.md
+agent exited 2; message left in /Volumes/MiniWork/scratch/tmpv_vdmqrf/inbox/10_031_vo.md
 No new messages for Codex.
 https://github.com/owner/repo/issues/694#issuecomment-1
 
-=== /Volumes/MiniWork/scratch/tmp6e_3kb7e/inbox/6_031_edit.md
+=== /Volumes/MiniWork/scratch/tmpmcjb3c19/inbox/6_031_edit.md
 <!-- hos-desk v1 from=claude to=chief film=031 stage=edit status=task -->
 Decide the handoff
 
-=== /Volumes/MiniWork/scratch/tmp6e_3kb7e/inbox/6_031_edit.md
+=== /Volumes/MiniWork/scratch/tmpmcjb3c19/inbox/6_031_edit.md
 <!-- hos-desk v1 from=claude to=chief film=031 stage=edit status=task -->
 Decide the handoff
 No new messages for Grok.
@@ -66,7 +66,7 @@ No new messages for Grok.
 == email ratchet
 ........
 ----------------------------------------------------------------------
-Ran 8 tests in 1.606s
+Ran 8 tests in 1.797s
 
 OK
 -- email ratchet: PASS
@@ -81,7 +81,7 @@ OK
 == ElevenLabs guard tests
 ...........
 ----------------------------------------------------------------------
-Ran 11 tests in 0.041s
+Ran 11 tests in 0.043s
 
 OK
 -- ElevenLabs guard tests: PASS
@@ -136,11 +136,12 @@ Set `VITE_CONFIG_NATIVE_IGNORE_WARNING=true` to suppress this warning.
 
  RUN  v4.1.12 /Volumes/MiniWork/scratch/J4141-hos/07_Content-Ops
 
+ ✓ tests/hos-contract.test.ts (31 tests) 13ms
 
  Test Files  1 passed (1)
       Tests  31 passed (31)
-   Start at  19:55:03
-   Duration  570ms (transform 33ms, setup 0ms, import 490ms, tests 14ms, environment 0ms)
+   Start at  00:36:41
+   Duration  596ms (transform 35ms, setup 0ms, import 519ms, tests 13ms, environment 0ms)
 
 -- contract tests: PASS
 
@@ -177,3 +178,98 @@ PASS  02_Video-Projects/137_Accidental-Inventions-That-Changed-The-World/11_Uplo
 -- package-lint: PASS
 
 ALL CHECKS PASS
+
+== scripts/test_terminal_loop.py
+test_absence_policy_and_probe_values_fail_closed (test_terminal_loop.AbsentSourceSAR.test_absence_policy_and_probe_values_fail_closed) ... ok
+test_actual_absent_source_render_and_negatives (test_terminal_loop.AbsentSourceSAR.test_actual_absent_source_render_and_negatives) ... ok
+test_alignment_and_bounds (test_terminal_loop.AbsentSourceSAR.test_alignment_and_bounds) ... ok
+test_channel_duration_boundaries_and_single_authority (test_terminal_loop.AbsentSourceSAR.test_channel_duration_boundaries_and_single_authority) ... ok
+test_cli_preflight_is_not_pass_and_invalid_is_fail (test_terminal_loop.AbsentSourceSAR.test_cli_preflight_is_not_pass_and_invalid_is_fail) ... ok
+test_fractional_pre_roll_join_is_not_rounding_overlap (test_terminal_loop.AbsentSourceSAR.test_fractional_pre_roll_join_is_not_rounding_overlap) ... ok
+test_invalid_body_offsets_cannot_downgrade_adjacent_footage (test_terminal_loop.AbsentSourceSAR.test_invalid_body_offsets_cannot_downgrade_adjacent_footage) ... ok
+test_invalid_contracts_fail_closed (test_terminal_loop.AbsentSourceSAR.test_invalid_contracts_fail_closed) ... ok
+test_j2169_complete_cut_lists_preserve_body_failures (test_terminal_loop.AbsentSourceSAR.test_j2169_complete_cut_lists_preserve_body_failures) ... ok
+test_missing_or_unreadable_body_source_fails_without_review_override (test_terminal_loop.AbsentSourceSAR.test_missing_or_unreadable_body_source_fails_without_review_override) ... ok
+test_optin_body_alias_still_repeats (test_terminal_loop.AbsentSourceSAR.test_optin_body_alias_still_repeats) ... ok
+test_optin_legitimate_still_and_optout_missing_sources_unchanged (test_terminal_loop.AbsentSourceSAR.test_optin_legitimate_still_and_optout_missing_sources_unchanged) ... ok
+test_overlapping_undeclared_second_and_body_returns_fail (test_terminal_loop.AbsentSourceSAR.test_overlapping_undeclared_second_and_body_returns_fail) ... ok
+test_real_preflight_and_legacy_optout (test_terminal_loop.AbsentSourceSAR.test_real_preflight_and_legacy_optout) ... ok
+test_real_render_correspondence_and_wrong_picture (test_terminal_loop.AbsentSourceSAR.test_real_render_correspondence_and_wrong_picture) ... ok
+test_reviewed_ok_cannot_waive_reuse_or_contract (test_terminal_loop.AbsentSourceSAR.test_reviewed_ok_cannot_waive_reuse_or_contract) ... ok
+test_within_run_replay_and_body_quality_remain (test_terminal_loop.AbsentSourceSAR.test_within_run_replay_and_body_quality_remain) ... ok
+test_actual_recipe_rendered_correspondence_and_inverse_difference (test_terminal_loop.ScaleBeforeCrop.test_actual_recipe_rendered_correspondence_and_inverse_difference) ... ok
+test_alignment_and_bounds (test_terminal_loop.ScaleBeforeCrop.test_alignment_and_bounds) ... ok
+test_channel_duration_boundaries_and_single_authority (test_terminal_loop.ScaleBeforeCrop.test_channel_duration_boundaries_and_single_authority) ... ok
+test_cli_preflight_is_not_pass_and_invalid_is_fail (test_terminal_loop.ScaleBeforeCrop.test_cli_preflight_is_not_pass_and_invalid_is_fail) ... ok
+test_fractional_pre_roll_join_is_not_rounding_overlap (test_terminal_loop.ScaleBeforeCrop.test_fractional_pre_roll_join_is_not_rounding_overlap) ... ok
+test_invalid_body_offsets_cannot_downgrade_adjacent_footage (test_terminal_loop.ScaleBeforeCrop.test_invalid_body_offsets_cannot_downgrade_adjacent_footage) ... ok
+test_invalid_contracts_fail_closed (test_terminal_loop.ScaleBeforeCrop.test_invalid_contracts_fail_closed) ... ok
+test_j2169_complete_cut_lists_preserve_body_failures (test_terminal_loop.ScaleBeforeCrop.test_j2169_complete_cut_lists_preserve_body_failures) ... ok
+test_missing_or_unreadable_body_source_fails_without_review_override (test_terminal_loop.ScaleBeforeCrop.test_missing_or_unreadable_body_source_fails_without_review_override) ... ok
+test_optin_body_alias_still_repeats (test_terminal_loop.ScaleBeforeCrop.test_optin_body_alias_still_repeats) ... ok
+test_optin_legitimate_still_and_optout_missing_sources_unchanged (test_terminal_loop.ScaleBeforeCrop.test_optin_legitimate_still_and_optout_missing_sources_unchanged) ... ok
+test_overlapping_undeclared_second_and_body_returns_fail (test_terminal_loop.ScaleBeforeCrop.test_overlapping_undeclared_second_and_body_returns_fail) ... ok
+test_real_preflight_and_legacy_optout (test_terminal_loop.ScaleBeforeCrop.test_real_preflight_and_legacy_optout) ... ok
+test_real_render_correspondence_and_wrong_picture (test_terminal_loop.ScaleBeforeCrop.test_real_render_correspondence_and_wrong_picture) ... ok
+test_reviewed_ok_cannot_waive_reuse_or_contract (test_terminal_loop.ScaleBeforeCrop.test_reviewed_ok_cannot_waive_reuse_or_contract) ... ok
+test_v2_allowlist_and_bounds (test_terminal_loop.ScaleBeforeCrop.test_v2_allowlist_and_bounds) ... ok
+test_v2_evidence_timeline_and_reuse_protections (test_terminal_loop.ScaleBeforeCrop.test_v2_evidence_timeline_and_reuse_protections) ... ok
+test_v2_render_fractional_timing_and_fps (test_terminal_loop.ScaleBeforeCrop.test_v2_render_fractional_timing_and_fps) ... ok
+test_v2_ties_source_sar_and_fractional_boundaries (test_terminal_loop.ScaleBeforeCrop.test_v2_ties_source_sar_and_fractional_boundaries) ... ok
+test_within_run_replay_and_body_quality_remain (test_terminal_loop.ScaleBeforeCrop.test_within_run_replay_and_body_quality_remain) ... ok
+test_alignment_and_bounds (test_terminal_loop.TerminalLoop.test_alignment_and_bounds) ... ok
+test_channel_duration_boundaries_and_single_authority (test_terminal_loop.TerminalLoop.test_channel_duration_boundaries_and_single_authority) ... ok
+test_cli_preflight_is_not_pass_and_invalid_is_fail (test_terminal_loop.TerminalLoop.test_cli_preflight_is_not_pass_and_invalid_is_fail) ... ok
+test_fractional_pre_roll_join_is_not_rounding_overlap (test_terminal_loop.TerminalLoop.test_fractional_pre_roll_join_is_not_rounding_overlap) ... ok
+test_invalid_body_offsets_cannot_downgrade_adjacent_footage (test_terminal_loop.TerminalLoop.test_invalid_body_offsets_cannot_downgrade_adjacent_footage) ... ok
+test_invalid_contracts_fail_closed (test_terminal_loop.TerminalLoop.test_invalid_contracts_fail_closed) ... ok
+test_j2169_complete_cut_lists_preserve_body_failures (test_terminal_loop.TerminalLoop.test_j2169_complete_cut_lists_preserve_body_failures) ... ok
+test_missing_or_unreadable_body_source_fails_without_review_override (test_terminal_loop.TerminalLoop.test_missing_or_unreadable_body_source_fails_without_review_override) ... ok
+test_optin_body_alias_still_repeats (test_terminal_loop.TerminalLoop.test_optin_body_alias_still_repeats) ... ok
+test_optin_legitimate_still_and_optout_missing_sources_unchanged (test_terminal_loop.TerminalLoop.test_optin_legitimate_still_and_optout_missing_sources_unchanged) ... ok
+test_overlapping_undeclared_second_and_body_returns_fail (test_terminal_loop.TerminalLoop.test_overlapping_undeclared_second_and_body_returns_fail) ... ok
+test_real_preflight_and_legacy_optout (test_terminal_loop.TerminalLoop.test_real_preflight_and_legacy_optout) ... ok
+test_real_render_correspondence_and_wrong_picture (test_terminal_loop.TerminalLoop.test_real_render_correspondence_and_wrong_picture) ... ok
+test_reviewed_ok_cannot_waive_reuse_or_contract (test_terminal_loop.TerminalLoop.test_reviewed_ok_cannot_waive_reuse_or_contract) ... ok
+test_within_run_replay_and_body_quality_remain (test_terminal_loop.TerminalLoop.test_within_run_replay_and_body_quality_remain) ... ok
+
+----------------------------------------------------------------------
+Ran 52 tests in 25.400s
+
+OK
+WARN   0:01 row open /Volumes/MiniWork/scratch/tmpmp8r_hi4/source.mp4: kind of picture: no title in the pool, so nobody can tell what it is
+WARN   0:10 row body /Volumes/MiniWork/scratch/tmpmp8r_hi4/other.mp4: kind of picture: no title in the pool, so nobody can tell what it is
+WARN   0:18 row tail /Volumes/MiniWork/scratch/tmpmp8r_hi4/source.mp4: kind of picture: no title in the pool, so nobody can tell what it is; terminal loop: prescribed return classified; rendered pixel/loop checks; human moving/phone and audio review
+picture QA PREFLIGHT: 0 of 3 cuts fail, 3 to look at -> /Volumes/MiniWork/scratch/tmpmp8r_hi4/report/PICTURE_QA.md
+FAIL   0:18 row tail /Volumes/MiniWork/scratch/tmpmp8r_hi4/source.mp4: reuse: same stretch as 0:01 (give it a new stretch, or a new render); terminal loop: missing or unexpected terminal-loop declaration fields
+WARN   0:01 row open /Volumes/MiniWork/scratch/tmpmp8r_hi4/source.mp4: kind of picture: no title in the pool, so nobody can tell what it is
+WARN   0:10 row body /Volumes/MiniWork/scratch/tmpmp8r_hi4/other.mp4: kind of picture: no title in the pool, so nobody can tell what it is
+picture QA FAIL: 1 of 3 cuts fail, 2 to look at -> /Volumes/MiniWork/scratch/tmpmp8r_hi4/report/PICTURE_QA.md
+WARN   0:01 row open /Volumes/MiniWork/scratch/tmpiu9ljilo/source.mp4: kind of picture: no title in the pool, so nobody can tell what it is
+WARN   0:10 row body /Volumes/MiniWork/scratch/tmpiu9ljilo/other.mp4: kind of picture: no title in the pool, so nobody can tell what it is
+WARN   0:18 row tail /Volumes/MiniWork/scratch/tmpiu9ljilo/source.mp4: kind of picture: no title in the pool, so nobody can tell what it is; terminal loop: prescribed return classified; rendered pixel/loop checks; human moving/phone and audio review
+picture QA PREFLIGHT: 0 of 3 cuts fail, 3 to look at -> /Volumes/MiniWork/scratch/tmpiu9ljilo/report/PICTURE_QA.md
+FAIL   0:18 row tail /Volumes/MiniWork/scratch/tmpiu9ljilo/source.mp4: reuse: same stretch as 0:01 (give it a new stretch, or a new render); terminal loop: missing or unexpected terminal-loop declaration fields
+WARN   0:01 row open /Volumes/MiniWork/scratch/tmpiu9ljilo/source.mp4: kind of picture: no title in the pool, so nobody can tell what it is
+WARN   0:10 row body /Volumes/MiniWork/scratch/tmpiu9ljilo/other.mp4: kind of picture: no title in the pool, so nobody can tell what it is
+picture QA FAIL: 1 of 3 cuts fail, 2 to look at -> /Volumes/MiniWork/scratch/tmpiu9ljilo/report/PICTURE_QA.md
+WARN   0:01 row open /Volumes/MiniWork/scratch/tmpqflmzmhi/source.mp4: kind of picture: no title in the pool, so nobody can tell what it is
+WARN   0:10 row body /Volumes/MiniWork/scratch/tmpqflmzmhi/other.mp4: kind of picture: no title in the pool, so nobody can tell what it is
+WARN   0:18 row tail /Volumes/MiniWork/scratch/tmpqflmzmhi/source.mp4: kind of picture: no title in the pool, so nobody can tell what it is; terminal loop: prescribed return classified; rendered pixel/loop checks; human moving/phone and audio review
+picture QA PREFLIGHT: 0 of 3 cuts fail, 3 to look at -> /Volumes/MiniWork/scratch/tmpqflmzmhi/report/PICTURE_QA.md
+FAIL   0:18 row tail /Volumes/MiniWork/scratch/tmpqflmzmhi/source.mp4: reuse: same stretch as 0:01 (give it a new stretch, or a new render); terminal loop: missing or unexpected terminal-loop declaration fields
+WARN   0:01 row open /Volumes/MiniWork/scratch/tmpqflmzmhi/source.mp4: kind of picture: no title in the pool, so nobody can tell what it is
+WARN   0:10 row body /Volumes/MiniWork/scratch/tmpqflmzmhi/other.mp4: kind of picture: no title in the pool, so nobody can tell what it is
+picture QA FAIL: 1 of 3 cuts fail, 2 to look at -> /Volumes/MiniWork/scratch/tmpqflmzmhi/report/PICTURE_QA.md
+
+== test_no_private_network.py
+test_no_tracked_file_holds_a_private_network_address (test_no_private_network.TheRepo.test_no_tracked_file_holds_a_private_network_address) ... ok
+test_the_rule_is_in_the_never_list (test_no_private_network.TheRepo.test_the_rule_is_in_the_never_list) ... ok
+test_each_private_range_counts (test_no_private_network.WhatCounts.test_each_private_range_counts) ... ok
+test_loopback_public_addresses_and_version_numbers_do_not (test_no_private_network.WhatCounts.test_loopback_public_addresses_and_version_numbers_do_not) ... ok
+test_only_tracked_files_are_searched (test_no_private_network.WhatCounts.test_only_tracked_files_are_searched) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 3.476s
+
+OK

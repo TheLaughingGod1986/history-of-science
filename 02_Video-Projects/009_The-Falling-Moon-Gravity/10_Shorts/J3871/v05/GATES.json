@@ -2,7 +2,7 @@
   "open": {
     "command": [
       "python3",
-      "/Users/benjaminoats/YouTube/History Of Science/00_Brand/Channel-Setup/tools/gate_shorts_open.py",
+      "/Volumes/MiniWork/scratch/J4141-hos/00_Brand/Channel-Setup/tools/gate_shorts_open.py",
       "check",
       "/Volumes/MiniWork/scratch/J4141-build-v05/hos_009_s03_apple_head_v05.mp4",
       "--sheet-dir",
@@ -30,9 +30,9 @@
       "--terminal-loop",
       "/Volumes/MiniWork/scratch/J4141-hos/02_Video-Projects/009_The-Falling-Moon-Gravity/10_Shorts/J3871/v05/terminal_loop.json"
     ],
-    "exit": 1,
-    "output": "FAIL   0:17 row apple_6 /Volumes/data/mac-mini-archive/YouTube/History Of Science/02_Video-Projects/009_The-Falling-Moon-Gravity/04_Generated-Clips/part02/raw/v01/08_the_apple_t1.mp4: reuse: same stretch as 0:00 (give it a new stretch, or a new render); terminal loop: square source pixels required\nWARN   0:00 row apple_1 /Volumes/data/mac-mini-archive/YouTube/History Of Science/02_Video-Projects/009_The-Falling-Moon-Gravity/04_Generated-Clips/part02/raw/v01/08_the_apple_t1.mp4: sharpness: upscaled 2.35x, may look soft\nWARN   0:03 row apple_2 /Volumes/data/mac-mini-archive/YouTube/History Of Science/02_Video-Projects/009_The-Falling-Moon-Gravity/04_Generated-Clips/part02/raw/v01/06_old_newton_tells_t1.mp4: sharpness: upscaled 2.35x, may look soft; low detail: edge density 0.0265 < film p5 0.0269\nWARN   0:07 row apple_3 /Volumes/data/mac-mini-archive/YouTube/History Of Science/02_Video-Projects/009_The-Falling-Moon-Gravity/04_Generated-Clips/part02/raw/v01/06_old_newton_tells_t1.mp4: sharpness: upscaled 2.35x, may look soft\nWARN   0:10 row apple_4 /Volumes/data/mac-mini-archive/YouTube/History Of Science/02_Video-Projects/009_The-Falling-Moon-Gravity/04_Generated-Clips/part02/raw/v01/07_orchard_bench_t1.mp4: sharpness: upscaled 2.35x, may look soft\nWARN   0:14 row apple_5 /Volumes/data/mac-mini-archive/YouTube/History Of Science/02_Video-Projects/009_The-Falling-Moon-Gravity/04_Generated-Clips/part02/raw/v01/07_orchard_bench_t1.mp4: sharpness: upscaled 2.35x, may look soft\npicture QA FAIL: 1 of 6 cuts fail, 5 to look at -> /Volumes/MiniWork/scratch/J4141-hos/02_Video-Projects/009_The-Falling-Moon-Gravity/10_Shorts/J3871/v05/picture/PICTURE_QA.md, /Volumes/MiniWork/scratch/J4141-hos/02_Video-Projects/009_The-Falling-Moon-Gravity/10_Shorts/J3871/v05/picture/picture_qa_review.jpg\n",
-    "status": "WAITING J4122"
+    "exit": 0,
+    "output": "WARN   0:00 row apple_1 /Volumes/data/mac-mini-archive/YouTube/History Of Science/02_Video-Projects/009_The-Falling-Moon-Gravity/04_Generated-Clips/part02/raw/v01/08_the_apple_t1.mp4: sharpness: upscaled 2.35x, may look soft\nWARN   0:03 row apple_2 /Volumes/data/mac-mini-archive/YouTube/History Of Science/02_Video-Projects/009_The-Falling-Moon-Gravity/04_Generated-Clips/part02/raw/v01/06_old_newton_tells_t1.mp4: sharpness: upscaled 2.35x, may look soft; low detail: edge density 0.0265 < film p5 0.0269\nWARN   0:07 row apple_3 /Volumes/data/mac-mini-archive/YouTube/History Of Science/02_Video-Projects/009_The-Falling-Moon-Gravity/04_Generated-Clips/part02/raw/v01/06_old_newton_tells_t1.mp4: sharpness: upscaled 2.35x, may look soft\nWARN   0:10 row apple_4 /Volumes/data/mac-mini-archive/YouTube/History Of Science/02_Video-Projects/009_The-Falling-Moon-Gravity/04_Generated-Clips/part02/raw/v01/07_orchard_bench_t1.mp4: sharpness: upscaled 2.35x, may look soft\nWARN   0:14 row apple_5 /Volumes/data/mac-mini-archive/YouTube/History Of Science/02_Video-Projects/009_The-Falling-Moon-Gravity/04_Generated-Clips/part02/raw/v01/07_orchard_bench_t1.mp4: sharpness: upscaled 2.35x, may look soft\nWARN   0:17 row apple_6 /Volumes/data/mac-mini-archive/YouTube/History Of Science/02_Video-Projects/009_The-Falling-Moon-Gravity/04_Generated-Clips/part02/raw/v01/08_the_apple_t1.mp4: sharpness: upscaled 2.35x, may look soft; terminal loop: prescribed return classified; human moving/phone and audio review; samples do not establish seamless motion\npicture QA PASS: 0 of 6 cuts fail, 6 to look at -> /Volumes/MiniWork/scratch/J4141-hos/02_Video-Projects/009_The-Falling-Moon-Gravity/10_Shorts/J3871/v05/picture/PICTURE_QA.md, /Volumes/MiniWork/scratch/J4141-hos/02_Video-Projects/009_The-Falling-Moon-Gravity/10_Shorts/J3871/v05/picture/picture_qa_review.jpg\n",
+    "status": "executed"
   },
   "polish": {
     "command": [
@@ -83,7 +83,7 @@
   "vo": {
     "command": [
       "bash",
-      "/Users/benjaminoats/YouTube/History Of Science/00_Brand/Channel-Setup/tools/vo_check_py312.sh",
+      "/Volumes/MiniWork/scratch/J4141-hos/00_Brand/Channel-Setup/tools/vo_check_py312.sh",
       "/Volumes/MiniWork/scratch/J4141-build-v05/vo.wav",
       "--script",
       "/Volumes/MiniWork/scratch/J4141-hos/02_Video-Projects/009_The-Falling-Moon-Gravity/10_Shorts/J3871/v05/spoken.txt"
