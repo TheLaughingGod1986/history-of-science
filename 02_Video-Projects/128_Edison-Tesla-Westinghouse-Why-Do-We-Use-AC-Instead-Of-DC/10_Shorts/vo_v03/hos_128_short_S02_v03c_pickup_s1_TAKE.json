@@ -1,0 +1,58 @@
+{
+  "stem": "hos_128_short_S02_v03c_pickup_s1",
+  "voice": "Ben Orbit Narrator",
+  "voice_id": "kDch6ACCIpqgQ0NsU9kk",
+  "model_id": "eleven_v3",
+  "settings": {
+    "stability": 0.34,
+    "similarity_boost": 0.78,
+    "style": 0.42,
+    "speed": 1.04,
+    "use_speaker_boost": true
+  },
+  "orders": [
+    "J3780-claude-2026-12-01T09:50Z"
+  ],
+  "retake_of": null,
+  "chapters": [
+    {
+      "title": "take",
+      "chars": 59,
+      "duration_s": 4.32
+    }
+  ],
+  "gap_s": 0.7,
+  "spoken_chars": 59,
+  "words": 8,
+  "duration_s": 4.32,
+  "loudness": {
+    "lufs_integrated": -20.9,
+    "mean_volume_db": -23.4,
+    "max_volume_db": -4.3
+  },
+  "sha256_mp3": "b38968caddb6a78d63f7e4b567b9d3b0311532e96c2373e88f9a8d80c5e6e151",
+  "scribe": {
+    "transcript": "Tesla's brushless motor broke Edison's grip on electricity",
+    "script_words": 8,
+    "scribe_words": 8,
+    "match_rate_pct": 100.0,
+    "exact_match": true,
+    "mismatches": []
+  },
+  "vo_check": "PASS",
+  "credits": {
+    "before": {
+      "used": 13867,
+      "limit": 128179,
+      "remaining": 114312
+    },
+    "after": {
+      "used": 13867,
+      "limit": 128179,
+      "remaining": 114312
+    },
+    "counter_delta": 0
+  },
+  "text": "Tesla's brushless motor broke Edison's grip on electricity.",
+  "made_at": "2026-12-01T10:12:41+0000"
+}

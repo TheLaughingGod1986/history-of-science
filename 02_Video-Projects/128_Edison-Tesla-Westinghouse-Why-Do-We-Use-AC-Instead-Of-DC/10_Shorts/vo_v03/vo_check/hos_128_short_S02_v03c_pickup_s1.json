@@ -1,0 +1,20 @@
+{
+  "file": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/128_Edison-Tesla-Westinghouse-Why-Do-We-Use-AC-Instead-Of-DC/10_Shorts/vo_v03/hos_128_short_S02_v03c_pickup_s1.wav",
+  "part": null,
+  "fails": [],
+  "warns": [
+    "pace 111 wpm (< 145); expect a long film — see STUDIO_PLAYBOOK.md §4 speed"
+  ],
+  "duration_s": 4.32,
+  "duration": "0:04.32",
+  "mean_db": -23.4,
+  "peak_db": -4.3,
+  "pauses_over_1s": [],
+  "asr": "faster-whisper small.en",
+  "script_words": 8,
+  "heard_words": 8,
+  "wpm": 111,
+  "word_diffs": [],
+  "first_minute": {},
+  "verdict": "PASS"
+}
