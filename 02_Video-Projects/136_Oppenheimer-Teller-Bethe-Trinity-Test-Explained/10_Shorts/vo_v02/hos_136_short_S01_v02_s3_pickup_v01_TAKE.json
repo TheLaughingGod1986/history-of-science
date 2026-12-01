@@ -1,0 +1,77 @@
+{
+  "stem": "hos_136_short_S01_v02_s3_pickup_v01",
+  "voice": "Ben Orbit Narrator",
+  "voice_id": "kDch6ACCIpqgQ0NsU9kk",
+  "model_id": "eleven_v3",
+  "settings": {
+    "stability": 0.34,
+    "similarity_boost": 0.78,
+    "style": 0.42,
+    "speed": 1.04,
+    "use_speaker_boost": true
+  },
+  "orders": [
+    "J3781"
+  ],
+  "retake_of": null,
+  "chapters": [
+    {
+      "title": "take",
+      "chars": 80,
+      "duration_s": 5.6
+    }
+  ],
+  "gap_s": 0.7,
+  "spoken_chars": 80,
+  "words": 12,
+  "duration_s": 5.6,
+  "loudness": {
+    "lufs_integrated": -20.2,
+    "mean_volume_db": -22.8,
+    "max_volume_db": -4.8
+  },
+  "sha256_mp3": "4a9801bdc2d842d4edaffb2787b86a9eecdea4d1cb37c3598aba456533347d10",
+  "scribe": {
+    "transcript": "Betha and Konopinski prove radiation drains heat faster than nitrogen can fuse",
+    "script_words": 12,
+    "scribe_words": 12,
+    "match_rate_pct": 83.33,
+    "exact_match": false,
+    "mismatches": [
+      {
+        "op": "replace",
+        "script": [
+          "bethe"
+        ],
+        "scribe": [
+          "betha"
+        ]
+      },
+      {
+        "op": "replace",
+        "script": [
+          "proved"
+        ],
+        "scribe": [
+          "prove"
+        ]
+      }
+    ]
+  },
+  "vo_check": "REVIEW",
+  "credits": {
+    "before": {
+      "used": 13900,
+      "limit": 128179,
+      "remaining": 114279
+    },
+    "after": {
+      "used": 13900,
+      "limit": 128179,
+      "remaining": 114279
+    },
+    "counter_delta": 0
+  },
+  "text": "Bethe and Konopinski proved radiation drains heat faster than nitrogen can fuse.",
+  "made_at": "2026-12-01T10:27:23+0000"
+}

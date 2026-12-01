@@ -1,0 +1,148 @@
+{
+  "stem": "hos_136_short_S01_v02_s3splice_tight",
+  "derived_from": [
+    "hos_136_short_S01_v02",
+    "hos_136_short_S01_v02b"
+  ],
+  "derived_from_sha256_wav": {
+    "hos_136_short_S01_v02": "3f212b2927bb246777f5f2291a49c679d784c69630f26e14689a19c28cf5c9de",
+    "hos_136_short_S01_v02b": "6e1a77d4e7e2285db0dbfa5a02051582de74d00dc6d3392e60221b37bacb8a41"
+  },
+  "derived_from_sha256_mp3": {
+    "hos_136_short_S01_v02": "9cc0114f1cbeebac886cdb2519fdc15ce4927caea0c12360808bca802992c391",
+    "hos_136_short_S01_v02b": "237e60a4e332f7411a152b66eefa2746c3820de6e9e039bbc53bb3b813443362"
+  },
+  "edit_recipe": {
+    "type": "sentence_3_splice_and_inter_sentence_silence_trim",
+    "atempo": 1.0,
+    "segments": [
+      {
+        "name": "seg00",
+        "source": "hos_136_short_S01_v02.wav",
+        "range_s": [
+          0.04,
+          3.52
+        ],
+        "gain_db": 0.0
+      },
+      {
+        "name": "seg01",
+        "source": "hos_136_short_S01_v02.wav",
+        "range_s": [
+          4.48,
+          8.88
+        ],
+        "gain_db": 0.0
+      },
+      {
+        "name": "seg02",
+        "splice": [
+          {
+            "part": "seg02a",
+            "source": "hos_136_short_S01_v02.wav",
+            "range_s": [
+              9.78,
+              11.33
+            ],
+            "gain_db": 0.0,
+            "words": "Bethe and Konopinski"
+          },
+          {
+            "part": "seg02b",
+            "source": "hos_136_short_S01_v02b.wav",
+            "range_s": [
+              11.33,
+              15.75
+            ],
+            "gain_db": 1.2,
+            "words": "proved radiation drains heat faster than nitrogen can fuse."
+          }
+        ],
+        "crossfade_s": 0.015,
+        "crossfade_curve": "tri"
+      },
+      {
+        "name": "seg03",
+        "source": "hos_136_short_S01_v02.wav",
+        "range_s": [
+          16.32,
+          18.18
+        ],
+        "gain_db": 0.0
+      },
+      {
+        "name": "seg04",
+        "source": "hos_136_short_S01_v02.wav",
+        "range_s": [
+          18.84,
+          21.22
+        ],
+        "gain_db": 0.0
+      }
+    ],
+    "inter_sentence_gap_s": 0.18,
+    "edge_fade_s": 0.015,
+    "extra_elevenlabs_credits_for_splice": 0,
+    "bounded_pickup_attempt": "hos_136_short_S01_v02_s3_pickup_v01 (80 chars, 37 credits settled; rejected after direct audio_input listen: 'Betha...prove')"
+  },
+  "voice": "Ben Orbit Narrator",
+  "voice_id": "kDch6ACCIpqgQ0NsU9kk",
+  "model_id": "eleven_v3",
+  "settings": {
+    "stability": 0.34,
+    "similarity_boost": 0.78,
+    "style": 0.42,
+    "speed": 1.04,
+    "use_speaker_boost": true
+  },
+  "orders": [
+    "J3677",
+    "J3679",
+    "J3781"
+  ],
+  "spoken_chars": 262,
+  "words": 42,
+  "duration_s": 18.795,
+  "loudness": {
+    "lufs_integrated": -20.0,
+    "mean_volume_db": -22.9,
+    "max_volume_db": -4.0
+  },
+  "sha256_wav": "8440a3d897aad2b4accd2acb4afefec6942f8917dd736c696645ebe4953e07be",
+  "sha256_mp3": "369768f9ecb730b2dcc783a624bbead1d7064aee487a94d62ff584f0ca493b1a",
+  "scribe": {
+    "transcript": "The Trinity test could never set Earth's sky on fire. In '42, Teller asked if atomic heat could fuse nitrogen. Bethe and Konopinski proved radiation drains heat faster than nitrogen can fuse. No chain reaction could survive, which is why physicists proved",
+    "script_words": 43,
+    "scribe_words": 42,
+    "match_rate_pct": 95.35,
+    "exact_match": false,
+    "mismatches": [
+      {
+        "op": "replace",
+        "script": [
+          "forty",
+          "two"
+        ],
+        "scribe": [
+          "'42"
+        ]
+      }
+    ]
+  },
+  "vo_check": "PASS",
+  "text": "The Trinity test could never set Earth's sky on fire. In forty-two, Teller asked if atomic heat could fuse nitrogen. Bethe and Konopinski proved radiation drains heat faster than nitrogen can fuse. No chain reaction could survive, which is why physicists proved…",
+  "word_timing_summary": {
+    "first_word": {
+      "text": "The",
+      "start": 0.06,
+      "end": 0.1
+    },
+    "last_word": {
+      "text": "proved",
+      "start": 18.18,
+      "end": 18.72
+    },
+    "total_words": 42
+  },
+  "made_at": "2026-12-01T10:30:19+0000"
+}
