@@ -1,10 +1,20 @@
-# 137 — 5 Accidental Inventions That Changed the World
+# 137 — Accidental Inventions: 5 Mistakes That Worked
 
-> **SEARCH-LED PLAN FILM 3 (`J3495`, `2026-11-24`):** Cluster 3 (*Accidental & World-Changing Inventions*) lead film under Ben's approved `hos-search-2027-01` plan (accelerated into December by Ben/Claude on 24 Nov 2026; target air **Thu 24 Dec 2026 18:00 London**, Ben's watch by **Mon 21 Dec**). Queued for **Rule-E topic go/no-go review** due **Thu 26 Nov 2026**, followed by package-first + script draft due **Mon 30 Nov** (lock **Tue 8 Dec**). Five-mistake Cluster 3 anthology hub with zero overlap with public HOS longs (`001–007`), `HOS:130`, Field Order History, or Orbit. All claims in `TOPIC.md` are **UNVERIFIED** pending `SOURCES.md` and the `facts` lane.
+- **Channel:** History of Science (`@HistoryOfScienceYT`, `UCXp7HkBIl1LgaznXuZHJyRg`)
+- **Plan / Cluster:** `hos-search-2027-01` Film 3 · Cluster 3 (Accidental & World-Changing Inventions)
+- **Target Air Date:** Thu 24 Dec 2026, 18:00 London (7–9 min, normal publish, no Premiere; slides one week if not ready for Ben's watch by Mon 21 Dec)
+- **Status:** Rule-E Topic GO (`J3503`, `95.8/100`) · Package-first scoring, v01 long script, `SOURCES.md`, `FACT_NOTES_v01.md`, `SHORTS_SCRIPTS_v01.md`, and `LAUNCH_PLAN.md` drafted in `J3513` (24 Nov 2026). Awaits independent `facts` lane (`gemini-agy`) and Chief script lock before any VO or picture spend (`£0.00` spent).
 
 ## Key Files
-- [`TOPIC.md`](TOPIC.md): `J3224` search-led evidence (`inventions that changed the world` 35.9k/mo US 23% 10/10 gap, `accidental discoveries` 9.4k/mo comp 39 +93% 9/10 gap, `accidental inventions that changed the world` 8.1k/mo +73.9% 10/10 gap, sub-50k outliers 8×–22×), overlap audit, package-first titles & thumbnail concepts, 5-part outline, and 16–19 s Shorts plan.
-- [`production-status.md`](production-status.md): stage checklist with pasted `2026-11-24` `neighbours.py` PASS and `public_search.py` evidence.
-- [`11_Upload-Package/PRE_BUILD_VIDIQ_AUDIT.md`](11_Upload-Package/PRE_BUILD_VIDIQ_AUDIT.md): pre-build search-led audit and package-first scoring.
-- `11_Upload-Package/evidence_2026-11-24_neighbours.json`: `neighbours.py` tie-breaker pull (`PASS`, 4 education videos ≥1M views, `TED-Ed/TED: yes`).
-- `11_Upload-Package/evidence_2026-11-24_public_search.json`: `public_search.py` raw pull (`4/4` core phrases `autocomplete = yes`, 0 exact title collisions).
+
+| Path | Contents |
+|---|---|
+| `TOPIC.md` | Rule-E topic brief, Cluster 3 demand & gap evidence, Safety Glass vs Microwave (`HOS:129`) ruling, guardrails |
+| `11_Upload-Package/PACKAGE_FIRST_SCORING_v01.md` | Package-first title A/B/C & thumbnail A/B (`NEARLY TRASHED` / `WRONG RESISTOR`) scoring + S01/S02 Shorts titles |
+| `11_Upload-Package/PRE_BUILD_VIDIQ_AUDIT.md` | Pre-build vidIQ + live autocomplete & collision audit + draft sign-off |
+| `11_Upload-Package/LAUNCH_PLAN.md` | Release calendar (`24–29 Dec`), Test & Compare arms, description blueprint, 14-day test bar |
+| `01_Script/accidental_inventions_script_master_v01.md` | 5-part 7–9 min v01 narration script (`review:script` ≥ 90, `gate:episode` PASS) |
+| `01_Script/SOURCES.md` | Primary & institutional references + ready description `Sources:` line |
+| `01_Script/FACT_NOTES_v01.md` | 24 verified claims with verbatim quotes & open URLs (all 6 `J3503` guardrails resolved) |
+| `10_Shorts/SHORTS_SCRIPTS_v01.md` | Two standalone 16–19 s search-question Shorts (`S01` 48c / `S02` 54c, Ben 19 Nov 3D cartoon house rules) |
+| `status.json` & `production-status.md` | Live film status board & pasted gate outputs |

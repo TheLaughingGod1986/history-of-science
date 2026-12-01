@@ -89,13 +89,13 @@ The six new Test B Shorts on films 008, 009 and 010 only. Assemblers follow `.cu
 
 ## Picking the next film
 
-**Search-led topic method (effective for topics locked from 1 Jan 2027 · Ben OK 24 Nov 2026 · `hos-search-2027-01`, `STUDIO_PLAYBOOK.md` §2):**
+**Search-led topic method (effective for topics locked from 1 Jan 2027 · Ben OK 24 Nov 2026 · `hos-search-2027-01`, `STUDIO_PLAYBOOK.md` §2; reconciled with Ben's 30 Nov 2026 three-number/lane-check/English-market gate in `studio/RULES.md`):**
 1. Read the latest weekly `hos-search-research` report (`orbit-with-ben` `05_Analytics/hos/search_research/<date>.md`) and `audits/weekly/<date>/REPORT.md`. Daily `hos-ideas` is paused from 24 Nov 2026.
 2. Pick from the four Anglosphere adult clusters inside HOS's 3D cartoon discovery lane: **(1) Electricity & Inventor Rivalries**, **(2) Nuclear & Modern Physics**, **(3) Accidental & World-Changing Inventions**, **(4) Breakthrough & Lost Engineering** (no space/Orbit overlap, no combat/Field Order History overlap, no health/vaccines, no pseudo-science).
-3. Clear the 8-step search-led gate: demand (10k–150k/mo, comp ≤45), Anglosphere adult value (US/UK/CA/AU top markets + US Education RPM proxy), signed-out US top-10 gap, small-channel `<50k` ≥5× outlier proof, **package first** (3 query-first titles + hook, ≤50 chars where query allows, + 2 thumbnail ideas before any script), cluster chain, Shorts-as-test signal, and monthly own search-terms read.
+3. Clear the 8-step search-led gate plus the 30 Nov three-number/lane check: demand (10k–150k/mo, comp ≤45 under `hos-search-2027-01`, ≤50 general floor), busyness ≤3 English long videos/day in the last 7 days (amber 3–6 only with <5 same-angle videos in 14 days; red >6 or any 100k+ channel long in 7 days; re-check 7 d and 48 h before air), Anglosphere adult value (US/UK/CA/AU/IE/NZ among top markets + US Education RPM proxy), signed-out US top-10 gap, small-channel `<50k` ≥5× outlier proof, **package first** (3 query-first titles + hook, ≤50 chars where query allows, + 2 thumbnail ideas before any script), cluster chain, Shorts-as-test signal, and monthly own search-terms read.
 4. **Neighbour pool (tie-breaker only from 1 Jan 2027; was blocking 1 Oct 2026):** `neighbours.py` (≥3 education videos at 1M+ views) serves as a tie-breaker and subject-word source for descriptions and tags (never channel names).
 5. **14-day test bar per long (vs HOS best long of 162 views):** **500+ views** = keep the cluster · **162–499** = one more film · **under 162** = drop or change (always reported with impressions, CTR, and US+UK+CA+AU share).
-6. Fill `PRE_BUILD_VIDIQ_AUDIT.md` and `TOPIC_OPPORTUNITY_SCORE.md`. Rule-E review and Chief lock on the desk (Ben watches the finished film; `AGENTS.md`).
+6. Fill `PRE_BUILD_VIDIQ_AUDIT.md` and `TOPIC_OPPORTUNITY_SCORE.md`. Rule-E review and **the elected Chief (Claude first; Codex, Gemini, then Grok Bot on failover) locks on the desk** (Ben watches the finished film; `AGENTS.md`).
 
 Candidates are in `VIDEO_BACKLOG.json` and `jobs/WIP.json` `next_hos` (existing `next_hos` topics stay, but none is locked for 2027 without passing the search-led gate).
 

@@ -42,9 +42,9 @@ A stage is done only when its check prints PASS **and the agent pastes that outp
 
 | Stage | Must PASS | Then |
 |---|---|---|
-| Topic | `public_search.py` evidence saved; `neighbours.py` gate PASS (**≥ 3 education videos with 1M+ views** on the topic — TED-Ed, Kurzgesagt, Khan Academy, SciShow, Veritasium, Crash Course, etc.; TED-Ed/TED preferred); title/description/tags use their subject words, never channel names; not a subject that already has a long | Claude and Grok pick on the desk |
-| Long script | `npm run review:script` ≥ 90 and `npm run gate:episode` | Claude signs off on the desk |
-| Every VO take | `vo_check.py` (word diff, loudness, pace, first minute) | Claude reviews; Ben hears it in the final film |
+| Topic | `public_search.py` evidence saved; `neighbours.py` gate PASS (**≥ 3 education videos with 1M+ views** on the topic — TED-Ed, Kurzgesagt, Khan Academy, SciShow, Veritasium, Crash Course, etc.; TED-Ed/TED preferred); title/description/tags use their subject words, never channel names; not a subject that already has a long; the three-number score passed (Ben, 30 Nov 2026: *"high search, low competition and not too busy"*): **search** ≥10k estimated monthly searches and **competition** ≤50 (vidIQ keyword research), and **busy** ≤3 English long videos a day on the topic in the last 7 days (amber over 3 up to 6, allowed only with an angle fewer than five videos used in the last 14 days; red over 6, or any long film on it from a 100k+ subscriber channel in those 7 days); every unaired long gets a lane check 7 days and 48 h before air, and a red lane moves its Private date (see `ww2-channel` `00_Brand/PLAYBOOK.md` §7 for the evidence); a topic searched mostly outside English-speaking countries fails (US, UK, CA, AU, IE or NZ among vidIQ's top markets when it lists them; Ben, 30 Nov 2026) | Elected Chief (Claude first; Codex, Gemini, then Grok Bot on failover — Ben, 24 Nov 2026) picks on the desk |
+| Long script | `npm run review:script` ≥ 90 and `npm run gate:episode` | Claude (or elected Chief) signs off on the desk |
+| Every VO take | `vo_check.py` (word diff, loudness, pace, first minute) | Claude (or elected Chief) reviews; Ben hears it in the final film |
 | Each Short | `gate_shorts_open.py check` | Ben watches on his phone (final package) |
 | Thumbnails and covers | `style_sheet.py` (new next to live, same format) and `thumb_preview.py` (168×94) | Ben approves (final package) |
 | Before any upload, schedule or Studio metadata change | `npm run lint:package` | Upload private; schedule only after Ben's final OK |
@@ -285,6 +285,7 @@ Ben, 11 Oct 2026, asked what we can learn from Astrum's thumbnails and Shorts pa
 7. **SHORTS AS TESTS (plan step `cadence`):** **1 search-led long/week** (Thu 18:00 London, 7–9 min, normal publish) + **4 Shorts/week** (Fri, Sat, Sun, Tue 11:30 London, 16–19 s 3D cartoon house rules). **Fri and Sat** promote that week's long; **Sun and Tue** rotate a cluster winner or test next month's candidate topic before it is scripted (a fed Short with high stayed-to-watch is the cheapest proof for a long). Every Short title is a search phrase or question.
 8. **OUR OWN SEARCH TERMS (monthly):** read HOS YouTube Analytics search terms and US+UK+CA+AU share; double down on growing clusters, drop any cluster after ~3 films below the bar.
 
+- **30 Nov 2026 additions (in force alongside this method; see Definition of done above):** Ben's later 30 Nov 2026 three-number score, 7-day English long-video busyness gate (`≤3/day`; amber 3–6 only with `<5` same-angle videos in 14 days; red `>6` or any `100k+` channel long in 7 days), pre-air lane checks (7 d and 48 h before air), and English-market qualification (`US, UK, CA, AU, IE or NZ` among vidIQ top markets) apply in full alongside `hos-search-2027-01` (whose `≤45` competition bar is stricter than the general `≤50` floor).
 - **Neighbour list (tie-breaker only from 1 Jan 2027):** `neighbours.py` (≥3 education videos at 1M+ views) becomes a tie-breaker and subject-word source for descriptions/tags (never channel names).
 - **14-day test bar (vs HOS's best long of 162 views):** **500+ views** = keep the cluster · **162–499** = one more film · **under 162** = drop or change (always reported with impressions, CTR, and US+UK+CA+AU share).
 
@@ -302,10 +303,10 @@ These add to the Never list in `AGENTS.md`. They remove nothing from it.
 - **Titles:** hashtags, series suffixes, hedged claims, or a title that copies a live video.
 - **Picture:**
   - The Orbit robot in any HOS film.
-  - Omni, Seedance, Kling or ElevenLabs Image & Video. Picture is Flow Veo 3.1.
+  - Retired Omni 1.1 Flash, Vertex/ElevenLabs Omni, 360p Flow video, Seedance, Kling or ElevenLabs Image & Video. Picture is Google Flow: until 5 Dec 2026 `Veo 3.1 - Quality` / `Veo 3.1 - Fast`; **from 5 Dec 2026** (Google Flow retirement verified 25 Nov 2026, `J3691`), **`Veo 3.1 - Lite`** (5 cr; **`Veo 3.1 - Lite [Lower Priority]`** 0 cr on Ultra 20x) is the default Flow model and Flow **`Omni 1.2 Flash`** (720p only, 3 cr/s = 18–24 cr for 6–8 s, audio stripped, `--allow-omni`) is allowed as the higher-tier Flow option for fragile light, Explorer/character consistency or `Veo 3.1 - Lite` UAT fails (bounded first-use style UAT required).
   - Generate anything on the ElevenLabs **website** (Image & Video, Flows), including through browser automation. It bills the shared credit pool, which is kept for TTS (Ben, 5 Oct 2026, after 66.5k credits went on website video on 4 Oct).
   - Spend picture or video credit on a film before Claude has passed its script **and** its VO (Ben, 4 Oct 16:52).
-  - Veo Fast on fragile light (lamps, flasks, glows). Use Quality.
+  - `Veo 3.1 - Fast` (retiring 5 Dec 2026) on fragile light (lamps, flasks, glows): use `Veo 3.1 - Quality` until 5 Dec 2026, or Flow `Omni 1.2 Flash` (720p, `--allow-omni`) / UAT-verified `Veo 3.1 - Lite` after 5 Dec 2026 (25 Nov 2026, `J3691`).
   - Paint-patching a plate instead of reminting it.
   - "Same DNA" or "lab DNA" in a Veo prompt.
   - Ken Burns or a still push when Flow is capped. Wait for the reset.

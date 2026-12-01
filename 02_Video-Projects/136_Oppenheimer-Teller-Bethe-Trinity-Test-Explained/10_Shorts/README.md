@@ -6,8 +6,8 @@ Rules: `studio/RULES.md` → *Shorts house rules (Ben, 19 Nov 2026)*; `HOS_STRAT
 - **Frame 0 (3D cartoon house lock):** Moving premium 3D cartoon of a recognisable famous object/moment (no archival footage, no paintings, no stills, no Explorer at frame 0). Subject + surprise spoken within ~1.5 s. No "Stay, and I'll show you…".
 - **Caption:** First line carries the **concrete fact**, never a two-word ALL CAPS label.
 - **Weekly search-led rotation (plan step `cadence`):**
-  - **Sat 11:30 (Go-public-day Short, Related → `HOS:136`):** *Why Did Physicists Think the Trinity Test Could Ignite the Sky?* (64 chars)
-  - **Fri 11:30 (Support Short, Related → `HOS:136`):** *How Did Enrico Fermi Measure the Trinity Blast With Paper?* (58 chars)
+  - **Sat 11:30 (Go-public-day Short, Related → `HOS:136`):** *Why Did Physicists Think the Trinity Test Could Ignite the Sky?* (63 chars, `0` collisions verified in `J3502`)
+  - **Fri 11:30 (Support Short, Related → `HOS:136`):** *How Did Enrico Fermi Measure the Trinity Blast With Paper?* (58 chars, `0` collisions verified in `J3502`)
   - **Sun & Tue 11:30:** Rotate a cluster winner or test next month's Cluster 2 candidate topic before scripting (every Short title is a search phrase or question).
 - **Ship gate on every export:** `python3 00_Brand/Channel-Setup/tools/gate_shorts_open.py check <mp4> --air-date YYYY-MM-DD`.
 - Never before this film's long is public. One Short a day at most. Zero `/go/`, no pinned comment.

@@ -1,83 +1,89 @@
 {
   "film": "137",
-  "title": "5 Accidental Inventions That Changed the World",
-  "air": "2026-12-24",
+  "title": "Accidental Inventions: 5 Mistakes That Worked",
+  "air": "2027-01-21",
   "ready_by": "2026-12-21",
-  "summary": "Film 3 of the History of Science search-led plan (hos-search-2027-01, Ben OK 24 Nov 2026; moved into December by Ben/Claude 24 Nov: target air Thu 24 Dec 18:00 London, watch by Mon 21 Dec; slides a week if not ready). Cluster 3 (Accidental & World-Changing Inventions): inventions that changed the world 35.9k/mo US 23% (10/10 gap), accidental discoveries 9.4k/mo comp 39 +93% (9/10 gap), accidental inventions that changed the world 8.1k/mo +73.9% (10/10 gap), sub-50k outliers 8x-22x. Five-mistake Cluster 3 anthology hub (zero overlap with public HOS 001-007, HOS:130, Field Order History, or Orbit). Rule-E review due Thu 26 Nov, draft Mon 30 Nov, lock Tue 8 Dec. Awaits Rule-E PASS, open WIP slot (Rule G), SOURCES.md, and facts lane.",
+  "summary": "Search-led Film 3 (Cluster 3, hos-search-2027-01) slotted Thu 21 Jan 2027 18:00 London (Ben watch Mon 18 Jan; unified J3734 line-up, 25 Nov). Promoted into active HOS WIP (5/5: 011, 013, 128, 136, 137) after finished 009 rotated out and 010 parked. Script v02, facts, and Shorts scripts v02 LOCKED (J3687, PR #775). £0 pre-build complete (J3734): PICTURE_PLAN_v01.json + parts 01-05 Flow prompt boards (post-5-Dec Veo 3.1 - Lite / Omni 1.2 Flash, generation_authorized: false), lint-passing PACKAGE_MANIFEST.json + Descriptions + Tags, and 08_Thumbnail/THUMBNAIL_BRIEF_v01.md. Long + Shorts VO queued #3 in HOS post-30-Nov voice order (after HOS:136 J3678).",
   "stages": {
     "topic": {
-      "state": "todo",
+      "state": "done",
       "due": "2026-11-26",
       "owner": "Claude",
-      "note": "J3495 scaffolded TOPIC.md, package-first titles/thumbs, and 2026-11-24 neighbours.py PASS + public_search.py evidence; Rule-E review queued due Thu 26 Nov"
+      "note": "J3503 Rule-E topic go/no-go review GO (95.8/100, 10/10 gates PASS after fixes, 2026-11-24); retired colliding Title A (5 live collisions) for 'Accidental Inventions: 5 Mistakes That Worked' (45c, 0 collisions), fixed Thumb A/B §2.2/§2.5/§2.B copy (NEARLY TRASHED / WRONG RESISTOR), locked Safety Glass over Microwave (zero overlap with HOS:129), verified 0 Short collisions & strict neighbours (3 >=1M in neighbours.json + SciShow 1.48M), logged 6 script guardrails, and queued script job J3513"
     },
     "script": {
-      "state": "todo",
+      "state": "done",
       "due": "2026-12-08",
-      "owner": "Claude",
-      "waiting": "after Rule-E topic PASS (draft due Mon 30 Nov, lock Tue 8 Dec)"
+      "owner": "Chief",
+      "since": "2026-11-25",
+      "note": "LOCKED by Acting Chief (gemini, J3687 KEEP, 2026-11-25; HOS PR #775 merged b4622600 superseding #747/#754/#769/#772; J3565 closed done): 01_Script/accidental_inventions_script_master_v02.md (sha256 d2a359c4..., 1,256w, 8.4 min, review:script PASS 91.8/100, default gate:episode PASS 9/9, check_all.sh ALL CHECKS PASS, 7/7 CI green; all 9 J3564/J3565 FIX-1..FIX-9 verified resolved)"
     },
     "facts": {
-      "state": "todo",
+      "state": "done",
       "due": "2026-12-08",
-      "owner": "Gemini",
-      "waiting": "after script draft and SOURCES.md"
+      "owner": "gemini",
+      "since": "2026-11-25",
+      "note": "LOCKED by Acting Chief (gemini, J3687 KEEP, 2026-11-25) after J3686 independent Gemini v02 audit (01_Script/GEMINI_FACTS_CHECK_v02.md, sha256 1fd7a797..., 18 OK / 10 PARTIAL / 0 FLAG across 28 items, 36/36 live URLs HTTP 200) plus J3687 independent live HTTP exact-quote checks (35/36 direct HTTP 200 + 3M Post-it search-grounded) on SOURCES.md (bc755590...) and FACT_NOTES_v02.md (7f502091...)"
     },
     "package": {
-      "state": "todo",
+      "state": "done",
       "due": "2026-12-08",
-      "owner": "Claude",
-      "note": "Package-first candidates in TOPIC.md and PRE_BUILD_VIDIQ_AUDIT.md; finalised before script lock"
+      "owner": "gemini",
+      "since": "2026-11-25",
+      "underway": false,
+      "waiting": "",
+      "note": "J3734 £0 pre-build: PACKAGE_MANIFEST.json (Thu 21 Jan 2027), Descriptions/accidental_inventions_long_description_v01.txt, Tags/accidental_inventions_long_tags_v01.txt pass lint:package; re-time chapters on VO PASS."
     },
     "vo": {
       "state": "todo",
-      "due": "2026-12-11",
-      "owner": "Cursor",
-      "waiting": "after script & facts lock and open HOS WIP place (Rule G)"
+      "due": "2026-12-07",
+      "owner": "Codex",
+      "waiting": "Queued by J3734 (active WIP) — #3 HOS voice priority after 30 Nov reset (behind HOS:136 J3678)"
     },
     "shorts_scripts": {
-      "state": "todo",
+      "state": "done",
       "due": "2026-12-09",
-      "owner": "Claude",
-      "note": "Fri & Sat search-question 16-19 s Shorts promoting HOS:137; Sun & Tue cluster/candidate rotation"
+      "owner": "Chief",
+      "since": "2026-11-25",
+      "note": "LOCKED by Acting Chief (gemini, J3687 KEEP, 2026-11-25; HOS PR #775 merged b4622600): 10_Shorts/SHORTS_SCRIPTS_v02.md (sha256 62ff7c99..., S01 42w/48c Sat 26 Dec & S02 42w/54c Fri 25 Dec = 17.2s inside Ben 19 Nov 16-19s rules, ~150 wpm per row, <=4w synced overlays 1.8 MS PULSE / 1974 CHOIR BOOKMARK clear of 0-2s & 9-14s, R7 loop-safe, 0 collisions)"
     },
     "shorts_vo": {
       "state": "todo",
-      "due": "2026-12-12",
-      "owner": "Cursor",
-      "waiting": "after shorts_scripts PASS and open HOS WIP place"
+      "due": "2026-12-08",
+      "owner": "Codex",
+      "waiting": "Queued with long VO after J3678 (subject to live ElevenLabs balance)"
     },
     "picture": {
       "state": "todo",
-      "due": "2026-12-17",
+      "due": "2027-01-05",
       "owner": "Cursor",
-      "waiting": "after script & VO PASS (Flow credits within existing plan; renews 12 Dec)"
+      "waiting": "£0 PICTURE_PLAN_v01.json + parts 01-05 Flow prompt boards pre-built (J3734); re-time to VO & price-pass after Chief VO PASS"
     },
     "edit": {
       "state": "todo",
-      "due": "2026-12-19",
+      "due": "2027-01-13",
       "owner": "Cursor",
       "waiting": "after picture PASS"
     },
     "thumbnails": {
       "state": "todo",
-      "due": "2026-12-19",
+      "due": "2027-01-13",
       "owner": "Codex",
-      "waiting": "after picture plates ready"
+      "waiting": "08_Thumbnail/THUMBNAIL_BRIEF_v01.md pre-built (J3734); render after Chief VO PASS"
     },
     "ben_ok": {
       "state": "todo",
-      "due": "2026-12-21",
+      "due": "2027-01-18",
       "owner": "Ben",
       "waiting": "after finished long, Shorts, and thumbnails pass Chief QA"
     },
     "scheduled": {
       "state": "todo",
-      "due": "2026-12-22",
+      "due": "2027-01-19",
       "owner": "Chief",
       "waiting": "after Ben's watch OK (target air Thu 24 Dec 18:00 London)"
     }
   },
   "claims": [],
-  "next": "Rule-E topic go/no-go review due Thu 26 Nov; then package-first + script draft due Mon 30 Nov (lock Tue 8 Dec)"
+  "next": "Promoted to active HOS WIP & £0 pre-build complete (J3734). Voice queued #3 after HOS:136 post-30-Nov reset -> Thu 21 Jan 2027."
 }
