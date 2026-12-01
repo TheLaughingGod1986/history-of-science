@@ -1,0 +1,2504 @@
+[
+  {
+    "pr": 706,
+    "disposition": "CLOSE_AFTER_RECORD",
+    "head": "4c502bb153672a73cd6746bf04c3531b09b4bd82",
+    "branch": "gemini/J3245-hos-topics-126-127",
+    "base_branch": "main",
+    "base_sha": "c199174fe39ef85e678db9978c89b7e777e70c41",
+    "diff_base": "c199174fe39ef85e678db9978c89b7e777e70c41",
+    "tree": "10a2e0581553e01937279e0396475b4353d06f21",
+    "tree_inventory_sha256": "240ae48a7092ce0a1086f50c8fd2e77d71f6726393af8813f14eea767c582cb4",
+    "files": [
+      {
+        "path": "02_Video-Projects/126_Higgs-Englert-CERN-What-Is-The-Higgs-Boson/01_Script/episode_script_draft_v01.md",
+        "mode": "100644",
+        "blob": "dbbcb9dee384df4c3067224d60077b29f4bb8263",
+        "size": 2033,
+        "sha256": "6260fe3b439addf2093d3f155814c7942bc93efaeb8a4d8e6843f42364dfb55f",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/126_Higgs-Englert-CERN-What-Is-The-Higgs-Boson/02_Voiceover/README.md",
+        "mode": "100644",
+        "blob": "6a20602ffa03f133083b43f92cdbeed67f6d5cf0",
+        "size": 391,
+        "sha256": "a6f68ce06a3a64cbd983f6d70d387063a0640c30f107dc8011e98d9ae18181ab",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/126_Higgs-Englert-CERN-What-Is-The-Higgs-Boson/04_Generated-Clips/01_Raw/.gitkeep",
+        "mode": "100644",
+        "blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+        "size": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/126_Higgs-Englert-CERN-What-Is-The-Higgs-Boson/07_Edit-Project/.env.example",
+        "mode": "100644",
+        "blob": "a2ea8b0014fefa80c8d357cf8cb934fa8ca449f2",
+        "size": 81,
+        "sha256": "19441f72e7bb760407114028895accd4dc50a346f7dcdfa5cccfad3cc8ef73a1",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/126_Higgs-Englert-CERN-What-Is-The-Higgs-Boson/07_Edit-Project/parts/part-01_plates_v01.json",
+        "mode": "100644",
+        "blob": "e9f6aa08829f8872d550082b049a96ea6ab84372",
+        "size": 2834,
+        "sha256": "0d48ca96c29ce7f39c74b5283a6f41ce17b264e16842b333fa0026012e41309f",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/126_Higgs-Englert-CERN-What-Is-The-Higgs-Boson/08_Thumbnail/README.md",
+        "mode": "100644",
+        "blob": "c7c3126ec1dff806dff62dc557b2b76a54899013",
+        "size": 573,
+        "sha256": "affa66daf70fc04360a72222c09241d8439babf66ab1e18f9d505e75b8902ec8",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/126_Higgs-Englert-CERN-What-Is-The-Higgs-Boson/10_Shorts/README.md",
+        "mode": "100644",
+        "blob": "b617a4bfd1ec93e581b3658bb37ad0a0bfd9a299",
+        "size": 1697,
+        "sha256": "79cad1b576ffbbe639c2fc664d7d458711d0aa5daad9a8df18ef827b941a1ecb",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/126_Higgs-Englert-CERN-What-Is-The-Higgs-Boson/11_Upload-Package/PRE_BUILD_VIDIQ_AUDIT.md",
+        "mode": "100644",
+        "blob": "c1fc84b9fafcb54bcd4fd0e4625f915fe081bf1e",
+        "size": 7975,
+        "sha256": "6232237b120a75d6078f316f45b1ba005c26bcf6b2f363c6055bcbc435b5e853",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/126_Higgs-Englert-CERN-What-Is-The-Higgs-Boson/11_Upload-Package/PRODUCTION_CHECKLIST_V2.md",
+        "mode": "100644",
+        "blob": "8087b4c6e2b2835453fc66fd63da9d861141e99f",
+        "size": 3073,
+        "sha256": "98cb2a10e64c3a5322493ef86f8f3aa25307b1e9462861f4c3568391377a9877",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/126_Higgs-Englert-CERN-What-Is-The-Higgs-Boson/11_Upload-Package/evidence_2026-11-21_neighbours.json",
+        "mode": "100644",
+        "blob": "7b49803722bb4c0b16d0d8b743df22aeec9dc52b",
+        "size": 6871,
+        "sha256": "0f76f1ed149391c8fa511945ff0774c5c747f12da220fc6ce04695585e23000d",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/126_Higgs-Englert-CERN-What-Is-The-Higgs-Boson/11_Upload-Package/evidence_2026-11-21_public_search.json",
+        "mode": "100644",
+        "blob": "26a9143f7f5b370e8b6c09c92c7a73fbd558fda0",
+        "size": 15897,
+        "sha256": "82a3ea19c129f4750a887e9b3ca84999b27d35a04ce57573e238e737d092b45f",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/126_Higgs-Englert-CERN-What-Is-The-Higgs-Boson/README.md",
+        "mode": "100644",
+        "blob": "a916e8bf160bedc2519ec599d0b338e3c8552592",
+        "size": 1756,
+        "sha256": "635a49c3f43afd55b128751753af7a44195687b13a5630b97060f6cbd139b331",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/126_Higgs-Englert-CERN-What-Is-The-Higgs-Boson/TOPIC.md",
+        "mode": "100644",
+        "blob": "8357a826bff20aa5adcf6507b32bca0aae7889f2",
+        "size": 30874,
+        "sha256": "21adc3a77a2937594ccbdeb0e5c6b38b64f7474f9316bde71bab023597ad7bdb",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/126_Higgs-Englert-CERN-What-Is-The-Higgs-Boson/production-status.md",
+        "mode": "100644",
+        "blob": "b35bdbdacc530a03523de05864e36015617eb58c",
+        "size": 6630,
+        "sha256": "db645e0054f63b452f7e1fb0924b17881433e8c299deca50b540081c3f340fdc",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/126_Higgs-Englert-CERN-What-Is-The-Higgs-Boson/status.json",
+        "mode": "100644",
+        "blob": "974c792e680b09b7919b857a69f6b5645a963fcc",
+        "size": 1237,
+        "sha256": "ee3537870144039304d6845fa25f80f3120c0fe374e81df5263e0745e6c82726",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/127_Wright-Brothers-How-Do-Airplanes-Fly-Wind-Tunnel/01_Script/episode_script_draft_v01.md",
+        "mode": "100644",
+        "blob": "dbbcb9dee384df4c3067224d60077b29f4bb8263",
+        "size": 2033,
+        "sha256": "6260fe3b439addf2093d3f155814c7942bc93efaeb8a4d8e6843f42364dfb55f",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/127_Wright-Brothers-How-Do-Airplanes-Fly-Wind-Tunnel/02_Voiceover/README.md",
+        "mode": "100644",
+        "blob": "6a20602ffa03f133083b43f92cdbeed67f6d5cf0",
+        "size": 391,
+        "sha256": "a6f68ce06a3a64cbd983f6d70d387063a0640c30f107dc8011e98d9ae18181ab",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/127_Wright-Brothers-How-Do-Airplanes-Fly-Wind-Tunnel/04_Generated-Clips/01_Raw/.gitkeep",
+        "mode": "100644",
+        "blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+        "size": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/127_Wright-Brothers-How-Do-Airplanes-Fly-Wind-Tunnel/07_Edit-Project/.env.example",
+        "mode": "100644",
+        "blob": "a2ea8b0014fefa80c8d357cf8cb934fa8ca449f2",
+        "size": 81,
+        "sha256": "19441f72e7bb760407114028895accd4dc50a346f7dcdfa5cccfad3cc8ef73a1",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/127_Wright-Brothers-How-Do-Airplanes-Fly-Wind-Tunnel/07_Edit-Project/parts/part-01_plates_v01.json",
+        "mode": "100644",
+        "blob": "e9f6aa08829f8872d550082b049a96ea6ab84372",
+        "size": 2834,
+        "sha256": "0d48ca96c29ce7f39c74b5283a6f41ce17b264e16842b333fa0026012e41309f",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/127_Wright-Brothers-How-Do-Airplanes-Fly-Wind-Tunnel/08_Thumbnail/README.md",
+        "mode": "100644",
+        "blob": "c7c3126ec1dff806dff62dc557b2b76a54899013",
+        "size": 573,
+        "sha256": "affa66daf70fc04360a72222c09241d8439babf66ab1e18f9d505e75b8902ec8",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/127_Wright-Brothers-How-Do-Airplanes-Fly-Wind-Tunnel/10_Shorts/README.md",
+        "mode": "100644",
+        "blob": "b617a4bfd1ec93e581b3658bb37ad0a0bfd9a299",
+        "size": 1697,
+        "sha256": "79cad1b576ffbbe639c2fc664d7d458711d0aa5daad9a8df18ef827b941a1ecb",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/127_Wright-Brothers-How-Do-Airplanes-Fly-Wind-Tunnel/11_Upload-Package/PRE_BUILD_VIDIQ_AUDIT.md",
+        "mode": "100644",
+        "blob": "d5a30dfad82176b94d3d8fda27a0f0d3b05304c9",
+        "size": 7231,
+        "sha256": "abfa5e697e4e7c3e100f744cdf6575e48b02dabdc2b89f3cb985ad8f0818b926",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/127_Wright-Brothers-How-Do-Airplanes-Fly-Wind-Tunnel/11_Upload-Package/PRODUCTION_CHECKLIST_V2.md",
+        "mode": "100644",
+        "blob": "8087b4c6e2b2835453fc66fd63da9d861141e99f",
+        "size": 3073,
+        "sha256": "98cb2a10e64c3a5322493ef86f8f3aa25307b1e9462861f4c3568391377a9877",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/127_Wright-Brothers-How-Do-Airplanes-Fly-Wind-Tunnel/11_Upload-Package/evidence_2026-11-21_neighbours.json",
+        "mode": "100644",
+        "blob": "1b13114b79e15dd64e3863635d663d2f0b76c9ac",
+        "size": 4539,
+        "sha256": "d8c5683ca5b211bf1cae92d014f244c6f5369dbfebdbbe746709576d4cf842e7",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/127_Wright-Brothers-How-Do-Airplanes-Fly-Wind-Tunnel/11_Upload-Package/evidence_2026-11-21_public_search.json",
+        "mode": "100644",
+        "blob": "93941b446c625e1f9fd5c4c7e1233287cdb0fee2",
+        "size": 16507,
+        "sha256": "895991a911b2cbc703eacad2079586747efd58db74dd736c6444d3fa8b18748d",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/127_Wright-Brothers-How-Do-Airplanes-Fly-Wind-Tunnel/README.md",
+        "mode": "100644",
+        "blob": "6d171f1c7ee2d488b721a44d0935230803b695ff",
+        "size": 1924,
+        "sha256": "2bb3ae50d6cfa2ea08f9724a512a07490b3440048a87afe0e70c68d1c060b602",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/127_Wright-Brothers-How-Do-Airplanes-Fly-Wind-Tunnel/TOPIC.md",
+        "mode": "100644",
+        "blob": "780d648d88bf16190722e3373a4b7ca8d5960921",
+        "size": 22584,
+        "sha256": "384406a0d2232df024db6abc3b54dda6d3b211553ec872244352146fe66a37be",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/127_Wright-Brothers-How-Do-Airplanes-Fly-Wind-Tunnel/production-status.md",
+        "mode": "100644",
+        "blob": "a644f1ea884330616dcd50b1f276ae68576a7d76",
+        "size": 7117,
+        "sha256": "8981225f302b93ec8ecf36c060e62057fb6e23647a292a6e52362d289cf473d1",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/127_Wright-Brothers-How-Do-Airplanes-Fly-Wind-Tunnel/status.json",
+        "mode": "100644",
+        "blob": "0513c2ef1a7d79d8121f7f39b29c2e6bfbf1a9e0",
+        "size": 1306,
+        "sha256": "4a6ea1b2c9be527cd9add50cb2d3271f1bbf3d0e4320905c67edb535827ccad4",
+        "merged": false
+      }
+    ]
+  },
+  {
+    "pr": 707,
+    "disposition": "RETAIN_OPEN_FIX",
+    "head": "15a974f774ab775aa20e1e8ea582e201ac4f33a8",
+    "branch": "gemini/J3263",
+    "base_branch": "main",
+    "base_sha": "c199174fe39ef85e678db9978c89b7e777e70c41",
+    "diff_base": "c199174fe39ef85e678db9978c89b7e777e70c41",
+    "tree": "d255b952e3b804a1aef63f607f199944b6d63490",
+    "tree_inventory_sha256": "2bb76545da325fe023094e2ffd28b344e7c8f053a68023a5da6246792b6ae6be",
+    "files": [
+      {
+        "path": "02_Video-Projects/126_Higgs-Englert-CERN-What-Is-The-Higgs-Boson/01_Script/episode_script_draft_v01.md",
+        "mode": "100644",
+        "blob": "dbbcb9dee384df4c3067224d60077b29f4bb8263",
+        "size": 2033,
+        "sha256": "6260fe3b439addf2093d3f155814c7942bc93efaeb8a4d8e6843f42364dfb55f",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/126_Higgs-Englert-CERN-What-Is-The-Higgs-Boson/02_Voiceover/README.md",
+        "mode": "100644",
+        "blob": "6a20602ffa03f133083b43f92cdbeed67f6d5cf0",
+        "size": 391,
+        "sha256": "a6f68ce06a3a64cbd983f6d70d387063a0640c30f107dc8011e98d9ae18181ab",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/126_Higgs-Englert-CERN-What-Is-The-Higgs-Boson/04_Generated-Clips/01_Raw/.gitkeep",
+        "mode": "100644",
+        "blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+        "size": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/126_Higgs-Englert-CERN-What-Is-The-Higgs-Boson/07_Edit-Project/.env.example",
+        "mode": "100644",
+        "blob": "a2ea8b0014fefa80c8d357cf8cb934fa8ca449f2",
+        "size": 81,
+        "sha256": "19441f72e7bb760407114028895accd4dc50a346f7dcdfa5cccfad3cc8ef73a1",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/126_Higgs-Englert-CERN-What-Is-The-Higgs-Boson/07_Edit-Project/parts/part-01_plates_v01.json",
+        "mode": "100644",
+        "blob": "e9f6aa08829f8872d550082b049a96ea6ab84372",
+        "size": 2834,
+        "sha256": "0d48ca96c29ce7f39c74b5283a6f41ce17b264e16842b333fa0026012e41309f",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/126_Higgs-Englert-CERN-What-Is-The-Higgs-Boson/08_Thumbnail/README.md",
+        "mode": "100644",
+        "blob": "c7c3126ec1dff806dff62dc557b2b76a54899013",
+        "size": 573,
+        "sha256": "affa66daf70fc04360a72222c09241d8439babf66ab1e18f9d505e75b8902ec8",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/126_Higgs-Englert-CERN-What-Is-The-Higgs-Boson/10_Shorts/README.md",
+        "mode": "100644",
+        "blob": "b617a4bfd1ec93e581b3658bb37ad0a0bfd9a299",
+        "size": 1697,
+        "sha256": "79cad1b576ffbbe639c2fc664d7d458711d0aa5daad9a8df18ef827b941a1ecb",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/126_Higgs-Englert-CERN-What-Is-The-Higgs-Boson/11_Upload-Package/PRE_BUILD_VIDIQ_AUDIT.md",
+        "mode": "100644",
+        "blob": "2b57dbbfe881b42b73fc7f187028372fe8e7c9b2",
+        "size": 8319,
+        "sha256": "bea2f29670aaa5d772314958188a53ca8c1ac89a7c533586e7fdd8c647cf825a",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/126_Higgs-Englert-CERN-What-Is-The-Higgs-Boson/11_Upload-Package/PRODUCTION_CHECKLIST_V2.md",
+        "mode": "100644",
+        "blob": "8087b4c6e2b2835453fc66fd63da9d861141e99f",
+        "size": 3073,
+        "sha256": "98cb2a10e64c3a5322493ef86f8f3aa25307b1e9462861f4c3568391377a9877",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/126_Higgs-Englert-CERN-What-Is-The-Higgs-Boson/11_Upload-Package/TOPIC_GO_NO_GO_SHEET.md",
+        "mode": "100644",
+        "blob": "15138373d12b4706accb19a5a0fc04474ec32f8f",
+        "size": 11862,
+        "sha256": "e380a869ff66f0cbd0b8f6328eee100a33ea038e5ac135e25e67905390e215e6",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/126_Higgs-Englert-CERN-What-Is-The-Higgs-Boson/11_Upload-Package/TOPIC_OPPORTUNITY_SCORE.md",
+        "mode": "100644",
+        "blob": "73a943c181be6b37582710e0d3e6a417caa1afec",
+        "size": 7547,
+        "sha256": "e44fc3967a208896bba4ad4d3ee9b8a6bd21c9f08310240602631dfa0db6c0c5",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/126_Higgs-Englert-CERN-What-Is-The-Higgs-Boson/11_Upload-Package/evidence_2026-11-21_neighbours.json",
+        "mode": "100644",
+        "blob": "7b49803722bb4c0b16d0d8b743df22aeec9dc52b",
+        "size": 6871,
+        "sha256": "0f76f1ed149391c8fa511945ff0774c5c747f12da220fc6ce04695585e23000d",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/126_Higgs-Englert-CERN-What-Is-The-Higgs-Boson/11_Upload-Package/evidence_2026-11-21_public_search.json",
+        "mode": "100644",
+        "blob": "26a9143f7f5b370e8b6c09c92c7a73fbd558fda0",
+        "size": 15897,
+        "sha256": "82a3ea19c129f4750a887e9b3ca84999b27d35a04ce57573e238e737d092b45f",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/126_Higgs-Englert-CERN-What-Is-The-Higgs-Boson/README.md",
+        "mode": "100644",
+        "blob": "175dc2a0a5d438c3536df6f357cf19e04e2d80ca",
+        "size": 2415,
+        "sha256": "ec8d4c28fd4958855133e87d405be4335a32a7109c36f9a4d8b8befc8cb588b1",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/126_Higgs-Englert-CERN-What-Is-The-Higgs-Boson/TOPIC.md",
+        "mode": "100644",
+        "blob": "d5179ccd62da27009ef333706aaf9a3adbdce908",
+        "size": 31566,
+        "sha256": "78a471230e150a0debae992e7635c2817afca14daa1b770b81b27e75ed1f8cc3",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/126_Higgs-Englert-CERN-What-Is-The-Higgs-Boson/production-status.md",
+        "mode": "100644",
+        "blob": "7e3727f31c2dec0d46304b8d2594f9a8c7864338",
+        "size": 6950,
+        "sha256": "529f6c866d8002ab5498cf1e5acc517408b939d61549bc515d3425e5b355038a",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/126_Higgs-Englert-CERN-What-Is-The-Higgs-Boson/status.json",
+        "mode": "100644",
+        "blob": "d9c932b8ad60cef19fc829da625a7a6781bd453a",
+        "size": 1618,
+        "sha256": "bcf426a3998dc1a328bcd6052c24afcd6f8879e59a3dcf4f99d2ff8027075a4e",
+        "merged": false
+      }
+    ]
+  },
+  {
+    "pr": 709,
+    "disposition": "CLOSE_AFTER_RECORD",
+    "head": "dc74a87c67cbcb53dbd7422e074d92e245c36cb4",
+    "branch": "cursor/J3258-upload-hook",
+    "base_branch": "main",
+    "base_sha": "c199174fe39ef85e678db9978c89b7e777e70c41",
+    "diff_base": "c199174fe39ef85e678db9978c89b7e777e70c41",
+    "tree": "5ded817aab596d8f344a94270dae2b86c56f5780",
+    "tree_inventory_sha256": "91dc698b22c2fa8f0b2d23d9a6a622c5a9d338fe5a748435dad0dff41d841d0d",
+    "files": [
+      {
+        "path": "07_Content-Ops/scripts/channel-youtube.ts",
+        "mode": "100644",
+        "blob": "9b85540033bbdd959b9e2dbb543d1639491c4fde",
+        "size": 4756,
+        "sha256": "da9e57cb7d8013fbad7c8bbb80bec60090bf82cdb3edc7d1af8b137ce2df5c4b",
+        "merged": false
+      },
+      {
+        "path": "07_Content-Ops/scripts/youtube-package-upload.ts",
+        "mode": "100644",
+        "blob": "41f00e8b7c5217db4667106ed2e6caedd0578165",
+        "size": 8508,
+        "sha256": "d6dfe83f629abd45915621780ffcc0282e3eaee5a17bdbb4fa64bedcc48e60ed",
+        "merged": false
+      },
+      {
+        "path": "07_Content-Ops/src/lib/publishing/youtube-package.ts",
+        "mode": "100644",
+        "blob": "01756282597130ae464e7a1948656727673f17f1",
+        "size": 21491,
+        "sha256": "77be38369e9bee96aaf074d1a999f418583a88b91bdbf4e5dffb1acc4b1434b6",
+        "merged": false
+      },
+      {
+        "path": "studio-core/CORE_FILES.json",
+        "mode": "100644",
+        "blob": "903f5a9875994c51a83227eecac513def57ebb42",
+        "size": 6938,
+        "sha256": "934ab64b2553218f941edce1a79dc59cd5437414e259bc468425f1553813ad91",
+        "merged": false
+      }
+    ]
+  },
+  {
+    "pr": 724,
+    "disposition": "CLOSE_AFTER_RECORD",
+    "head": "3637b77fc6de22e99fc643012b87f86fb4ec3b11",
+    "branch": "macbook/J3270",
+    "base_branch": "main",
+    "base_sha": "19bd5503070f97af846af4360990d7b5254d4267",
+    "diff_base": "19bd5503070f97af846af4360990d7b5254d4267",
+    "tree": "1bad58690c8ffca777448f1695bd40e02e2f9aea",
+    "tree_inventory_sha256": "5be75cea63e7e6169d146e782e1076e4d7257907812323547b352416409c44c2",
+    "files": [
+      {
+        "path": "02_Video-Projects/128_Edison-Tesla-Westinghouse-Why-Do-We-Use-AC-Instead-Of-DC/01_Script/episode_script_draft_v01.md",
+        "mode": "100644",
+        "blob": "dbbcb9dee384df4c3067224d60077b29f4bb8263",
+        "size": 2033,
+        "sha256": "6260fe3b439addf2093d3f155814c7942bc93efaeb8a4d8e6843f42364dfb55f",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/128_Edison-Tesla-Westinghouse-Why-Do-We-Use-AC-Instead-Of-DC/02_Voiceover/README.md",
+        "mode": "100644",
+        "blob": "6a20602ffa03f133083b43f92cdbeed67f6d5cf0",
+        "size": 391,
+        "sha256": "a6f68ce06a3a64cbd983f6d70d387063a0640c30f107dc8011e98d9ae18181ab",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/128_Edison-Tesla-Westinghouse-Why-Do-We-Use-AC-Instead-Of-DC/04_Generated-Clips/01_Raw/.gitkeep",
+        "mode": "100644",
+        "blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+        "size": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/128_Edison-Tesla-Westinghouse-Why-Do-We-Use-AC-Instead-Of-DC/07_Edit-Project/.env.example",
+        "mode": "100644",
+        "blob": "a2ea8b0014fefa80c8d357cf8cb934fa8ca449f2",
+        "size": 81,
+        "sha256": "19441f72e7bb760407114028895accd4dc50a346f7dcdfa5cccfad3cc8ef73a1",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/128_Edison-Tesla-Westinghouse-Why-Do-We-Use-AC-Instead-Of-DC/07_Edit-Project/parts/part-01_plates_v01.json",
+        "mode": "100644",
+        "blob": "e9f6aa08829f8872d550082b049a96ea6ab84372",
+        "size": 2834,
+        "sha256": "0d48ca96c29ce7f39c74b5283a6f41ce17b264e16842b333fa0026012e41309f",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/128_Edison-Tesla-Westinghouse-Why-Do-We-Use-AC-Instead-Of-DC/08_Thumbnail/README.md",
+        "mode": "100644",
+        "blob": "c7c3126ec1dff806dff62dc557b2b76a54899013",
+        "size": 573,
+        "sha256": "affa66daf70fc04360a72222c09241d8439babf66ab1e18f9d505e75b8902ec8",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/128_Edison-Tesla-Westinghouse-Why-Do-We-Use-AC-Instead-Of-DC/10_Shorts/README.md",
+        "mode": "100644",
+        "blob": "b617a4bfd1ec93e581b3658bb37ad0a0bfd9a299",
+        "size": 1697,
+        "sha256": "79cad1b576ffbbe639c2fc664d7d458711d0aa5daad9a8df18ef827b941a1ecb",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/128_Edison-Tesla-Westinghouse-Why-Do-We-Use-AC-Instead-Of-DC/11_Upload-Package/PRE_BUILD_VIDIQ_AUDIT.md",
+        "mode": "100644",
+        "blob": "89f5b5f6e5e114e24df3c73b80c03d3e1d5d429a",
+        "size": 7224,
+        "sha256": "7924287dd5b88fab841b5cf479a0169d5f233e45c45bbe8815969cfc7f633fc6",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/128_Edison-Tesla-Westinghouse-Why-Do-We-Use-AC-Instead-Of-DC/11_Upload-Package/PRODUCTION_CHECKLIST_V2.md",
+        "mode": "100644",
+        "blob": "8087b4c6e2b2835453fc66fd63da9d861141e99f",
+        "size": 3073,
+        "sha256": "98cb2a10e64c3a5322493ef86f8f3aa25307b1e9462861f4c3568391377a9877",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/128_Edison-Tesla-Westinghouse-Why-Do-We-Use-AC-Instead-Of-DC/11_Upload-Package/evidence_2026-11-22_neighbours.json",
+        "mode": "100644",
+        "blob": "b941fcd0e590baf120147b66a3a75d0c559e022d",
+        "size": 7222,
+        "sha256": "bde9ea6cf565d30ad2714359b77dee716fd0ffb4bc5911acb0deb614cf95a1f5",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/128_Edison-Tesla-Westinghouse-Why-Do-We-Use-AC-Instead-Of-DC/11_Upload-Package/evidence_2026-11-22_public_search.json",
+        "mode": "100644",
+        "blob": "af892adcf31af8ec586b2e76b2c6a31eeb568770",
+        "size": 20355,
+        "sha256": "62a6ccd959038a18f8762f9b3080377aeb39917e7f895fcf1ccdd842a50166ec",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/128_Edison-Tesla-Westinghouse-Why-Do-We-Use-AC-Instead-Of-DC/README.md",
+        "mode": "100644",
+        "blob": "2d31509b0d135f9f67896d6ec52443c3738281f2",
+        "size": 1371,
+        "sha256": "83c3907c354b79a783d28fd691595ca6a0c856894dab0e943dd9daf7a3b5980a",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/128_Edison-Tesla-Westinghouse-Why-Do-We-Use-AC-Instead-Of-DC/TOPIC.md",
+        "mode": "100644",
+        "blob": "5d1fc284b4483ab8401f57bf30b758c54531ef9b",
+        "size": 28468,
+        "sha256": "8a0f2ba8b4962b5bd451b465af6e93fbff9a070b068365b911d06b37d3b6359e",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/128_Edison-Tesla-Westinghouse-Why-Do-We-Use-AC-Instead-Of-DC/production-status.md",
+        "mode": "100644",
+        "blob": "0a8a0ed385e0c44f748b33d70b43517439d3c6ac",
+        "size": 6807,
+        "sha256": "7a4dcd3e8ab3c31506c2587d98d172506f576845c9264677bf8d7fa3ce08a4cd",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/128_Edison-Tesla-Westinghouse-Why-Do-We-Use-AC-Instead-Of-DC/status.json",
+        "mode": "100644",
+        "blob": "1d8c7ab51de29a293b3de1dfc344e6d947adabbe",
+        "size": 1257,
+        "sha256": "2e023e75086f27eb36aa07d5d64fd51b8449b98ff2e0bec2d311cc573ca9df81",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/129_Spencer-Boot-Randall-How-Was-The-Microwave-Invented/01_Script/episode_script_draft_v01.md",
+        "mode": "100644",
+        "blob": "dbbcb9dee384df4c3067224d60077b29f4bb8263",
+        "size": 2033,
+        "sha256": "6260fe3b439addf2093d3f155814c7942bc93efaeb8a4d8e6843f42364dfb55f",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/129_Spencer-Boot-Randall-How-Was-The-Microwave-Invented/02_Voiceover/README.md",
+        "mode": "100644",
+        "blob": "6a20602ffa03f133083b43f92cdbeed67f6d5cf0",
+        "size": 391,
+        "sha256": "a6f68ce06a3a64cbd983f6d70d387063a0640c30f107dc8011e98d9ae18181ab",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/129_Spencer-Boot-Randall-How-Was-The-Microwave-Invented/04_Generated-Clips/01_Raw/.gitkeep",
+        "mode": "100644",
+        "blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+        "size": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/129_Spencer-Boot-Randall-How-Was-The-Microwave-Invented/07_Edit-Project/.env.example",
+        "mode": "100644",
+        "blob": "a2ea8b0014fefa80c8d357cf8cb934fa8ca449f2",
+        "size": 81,
+        "sha256": "19441f72e7bb760407114028895accd4dc50a346f7dcdfa5cccfad3cc8ef73a1",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/129_Spencer-Boot-Randall-How-Was-The-Microwave-Invented/07_Edit-Project/parts/part-01_plates_v01.json",
+        "mode": "100644",
+        "blob": "e9f6aa08829f8872d550082b049a96ea6ab84372",
+        "size": 2834,
+        "sha256": "0d48ca96c29ce7f39c74b5283a6f41ce17b264e16842b333fa0026012e41309f",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/129_Spencer-Boot-Randall-How-Was-The-Microwave-Invented/08_Thumbnail/README.md",
+        "mode": "100644",
+        "blob": "c7c3126ec1dff806dff62dc557b2b76a54899013",
+        "size": 573,
+        "sha256": "affa66daf70fc04360a72222c09241d8439babf66ab1e18f9d505e75b8902ec8",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/129_Spencer-Boot-Randall-How-Was-The-Microwave-Invented/10_Shorts/README.md",
+        "mode": "100644",
+        "blob": "b617a4bfd1ec93e581b3658bb37ad0a0bfd9a299",
+        "size": 1697,
+        "sha256": "79cad1b576ffbbe639c2fc664d7d458711d0aa5daad9a8df18ef827b941a1ecb",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/129_Spencer-Boot-Randall-How-Was-The-Microwave-Invented/11_Upload-Package/PRE_BUILD_VIDIQ_AUDIT.md",
+        "mode": "100644",
+        "blob": "79f2a73fe54232a6c6ee135f8e2c21fac4b3be75",
+        "size": 6052,
+        "sha256": "f4dd128c9eb86d88591a912fc180bcedb7977a62aa6f3c36eaf8875b28bcbbd7",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/129_Spencer-Boot-Randall-How-Was-The-Microwave-Invented/11_Upload-Package/PRODUCTION_CHECKLIST_V2.md",
+        "mode": "100644",
+        "blob": "8087b4c6e2b2835453fc66fd63da9d861141e99f",
+        "size": 3073,
+        "sha256": "98cb2a10e64c3a5322493ef86f8f3aa25307b1e9462861f4c3568391377a9877",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/129_Spencer-Boot-Randall-How-Was-The-Microwave-Invented/11_Upload-Package/evidence_2026-11-22_neighbours.json",
+        "mode": "100644",
+        "blob": "d8b9d137ab4c902bf605ea1e2835c11409f6fa35",
+        "size": 3664,
+        "sha256": "9483b836d96fc6a25a3831c2baeb4f3106c4e7cd8ee7d4bcbcd461af595fd073",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/129_Spencer-Boot-Randall-How-Was-The-Microwave-Invented/11_Upload-Package/evidence_2026-11-22_public_search.json",
+        "mode": "100644",
+        "blob": "1369a33ea93f6358aa163f3194f911814e2b8ebd",
+        "size": 17664,
+        "sha256": "b60790027256275d87aa72248460702cf9a035b170a40b4ce333da7a50e8b104",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/129_Spencer-Boot-Randall-How-Was-The-Microwave-Invented/README.md",
+        "mode": "100644",
+        "blob": "a20bd01953a1fde71b8a74017a38c406e807cc69",
+        "size": 1402,
+        "sha256": "59e43ebcf0df94cae0f9f65fcbb9134ea047210e1a2862f48eec6939fff07df7",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/129_Spencer-Boot-Randall-How-Was-The-Microwave-Invented/TOPIC.md",
+        "mode": "100644",
+        "blob": "f2a06012618ce6a173e5adb83750c4318dc56265",
+        "size": 26478,
+        "sha256": "2358831f323a3725ac99ba4d372ac2a28cef8d4cf432b10b5d79f31f50925956",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/129_Spencer-Boot-Randall-How-Was-The-Microwave-Invented/production-status.md",
+        "mode": "100644",
+        "blob": "aebef5f241040e0f604c506767baf14d4d82724d",
+        "size": 5443,
+        "sha256": "0a5715c720a50c1a3b59156425152c29ffa8a4a7893a81cd5da403211d781742",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/129_Spencer-Boot-Randall-How-Was-The-Microwave-Invented/status.json",
+        "mode": "100644",
+        "blob": "8c6be9b8a82ff0df0966878093df2407a6c99c1a",
+        "size": 1253,
+        "sha256": "d721b120b7e1f5c7c149eaa27d28f081d14087853fc41d8b23390a7f29ecba3a",
+        "merged": false
+      }
+    ]
+  },
+  {
+    "pr": 726,
+    "disposition": "CLOSE_AFTER_RECORD",
+    "head": "a75f78fa7f25da3de445e48865436b227934d4b6",
+    "branch": "macbook/J3348",
+    "base_branch": "main",
+    "base_sha": "19bd5503070f97af846af4360990d7b5254d4267",
+    "diff_base": "19bd5503070f97af846af4360990d7b5254d4267",
+    "tree": "f09c14a84825d8a2b866cede168d53b17408eb65",
+    "tree_inventory_sha256": "1c04cdffdd0bdc3464b9ba4089761bd4cd0a2aeea27e720d60d526ececeba8e3",
+    "files": [
+      {
+        "path": "02_Video-Projects/130_Fermi-Szilard-Woods-How-Does-A-Nuclear-Reactor-Work/01_Script/episode_script_draft_v01.md",
+        "mode": "100644",
+        "blob": "dbbcb9dee384df4c3067224d60077b29f4bb8263",
+        "size": 2033,
+        "sha256": "6260fe3b439addf2093d3f155814c7942bc93efaeb8a4d8e6843f42364dfb55f",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/130_Fermi-Szilard-Woods-How-Does-A-Nuclear-Reactor-Work/02_Voiceover/README.md",
+        "mode": "100644",
+        "blob": "6a20602ffa03f133083b43f92cdbeed67f6d5cf0",
+        "size": 391,
+        "sha256": "a6f68ce06a3a64cbd983f6d70d387063a0640c30f107dc8011e98d9ae18181ab",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/130_Fermi-Szilard-Woods-How-Does-A-Nuclear-Reactor-Work/04_Generated-Clips/01_Raw/.gitkeep",
+        "mode": "100644",
+        "blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+        "size": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/130_Fermi-Szilard-Woods-How-Does-A-Nuclear-Reactor-Work/07_Edit-Project/.env.example",
+        "mode": "100644",
+        "blob": "a2ea8b0014fefa80c8d357cf8cb934fa8ca449f2",
+        "size": 81,
+        "sha256": "19441f72e7bb760407114028895accd4dc50a346f7dcdfa5cccfad3cc8ef73a1",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/130_Fermi-Szilard-Woods-How-Does-A-Nuclear-Reactor-Work/07_Edit-Project/parts/part-01_plates_v01.json",
+        "mode": "100644",
+        "blob": "e9f6aa08829f8872d550082b049a96ea6ab84372",
+        "size": 2834,
+        "sha256": "0d48ca96c29ce7f39c74b5283a6f41ce17b264e16842b333fa0026012e41309f",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/130_Fermi-Szilard-Woods-How-Does-A-Nuclear-Reactor-Work/08_Thumbnail/README.md",
+        "mode": "100644",
+        "blob": "c7c3126ec1dff806dff62dc557b2b76a54899013",
+        "size": 573,
+        "sha256": "affa66daf70fc04360a72222c09241d8439babf66ab1e18f9d505e75b8902ec8",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/130_Fermi-Szilard-Woods-How-Does-A-Nuclear-Reactor-Work/10_Shorts/README.md",
+        "mode": "100644",
+        "blob": "b617a4bfd1ec93e581b3658bb37ad0a0bfd9a299",
+        "size": 1697,
+        "sha256": "79cad1b576ffbbe639c2fc664d7d458711d0aa5daad9a8df18ef827b941a1ecb",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/130_Fermi-Szilard-Woods-How-Does-A-Nuclear-Reactor-Work/11_Upload-Package/PRE_BUILD_VIDIQ_AUDIT.md",
+        "mode": "100644",
+        "blob": "f406112c19c27adf26c6c0fff30ceee046631d82",
+        "size": 4832,
+        "sha256": "63ccfc4acb99205369b20a0ffab1f9bc2a643ddcf9015f02368472f8c57b6464",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/130_Fermi-Szilard-Woods-How-Does-A-Nuclear-Reactor-Work/11_Upload-Package/PRODUCTION_CHECKLIST_V2.md",
+        "mode": "100644",
+        "blob": "8087b4c6e2b2835453fc66fd63da9d861141e99f",
+        "size": 3073,
+        "sha256": "98cb2a10e64c3a5322493ef86f8f3aa25307b1e9462861f4c3568391377a9877",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/130_Fermi-Szilard-Woods-How-Does-A-Nuclear-Reactor-Work/11_Upload-Package/evidence_2026-11-22_neighbours.json",
+        "mode": "100644",
+        "blob": "74c44474dd5f97463a79d68609cc3e7e95c30fc1",
+        "size": 9692,
+        "sha256": "87c934b4c4217b0f5e70c3fd31f69ae2fdd2e33fa3e03729999d131fb6521303",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/130_Fermi-Szilard-Woods-How-Does-A-Nuclear-Reactor-Work/11_Upload-Package/evidence_2026-11-22_public_search.json",
+        "mode": "100644",
+        "blob": "bc5f082033937f4fd32684e938f1779f73b04a28",
+        "size": 16427,
+        "sha256": "61d2e549bef6cb4f180f11e9883d82db5f142927ae81455b1dd068c8c641c97f",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/130_Fermi-Szilard-Woods-How-Does-A-Nuclear-Reactor-Work/README.md",
+        "mode": "100644",
+        "blob": "286264612bfdc17fc9868e195fd4e05c8ac39512",
+        "size": 1147,
+        "sha256": "90dd665f6d1b05676ebf1782815868754225891be2fb9cec384111ddd4e405ad",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/130_Fermi-Szilard-Woods-How-Does-A-Nuclear-Reactor-Work/TOPIC.md",
+        "mode": "100644",
+        "blob": "c61c18af3dc13702b319f3fce656dd05a65337b9",
+        "size": 32224,
+        "sha256": "5dc59db9250df2bb0ac7f9633975425ca0fb42f1ada4005687bef544800cc9b7",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/130_Fermi-Szilard-Woods-How-Does-A-Nuclear-Reactor-Work/production-status.md",
+        "mode": "100644",
+        "blob": "68594841f1bdf2d84d0fdc51fdbdcdb5157119ed",
+        "size": 1922,
+        "sha256": "38fa034286bf9449e078c5c76679052d3422881a4bc63b7210496d425fdcf49c",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/130_Fermi-Szilard-Woods-How-Does-A-Nuclear-Reactor-Work/status.json",
+        "mode": "100644",
+        "blob": "dcd68b97d1574018ce7744d09e59cd27bd5ba78a",
+        "size": 1192,
+        "sha256": "bbe4a1f3db4a0acda43b109347fc38c5587e9face31d7508c92145d29073e7f7",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/131_Einstein-Eddington-What-Is-The-Theory-Of-Relativity/01_Script/episode_script_draft_v01.md",
+        "mode": "100644",
+        "blob": "dbbcb9dee384df4c3067224d60077b29f4bb8263",
+        "size": 2033,
+        "sha256": "6260fe3b439addf2093d3f155814c7942bc93efaeb8a4d8e6843f42364dfb55f",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/131_Einstein-Eddington-What-Is-The-Theory-Of-Relativity/02_Voiceover/README.md",
+        "mode": "100644",
+        "blob": "6a20602ffa03f133083b43f92cdbeed67f6d5cf0",
+        "size": 391,
+        "sha256": "a6f68ce06a3a64cbd983f6d70d387063a0640c30f107dc8011e98d9ae18181ab",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/131_Einstein-Eddington-What-Is-The-Theory-Of-Relativity/04_Generated-Clips/01_Raw/.gitkeep",
+        "mode": "100644",
+        "blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+        "size": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/131_Einstein-Eddington-What-Is-The-Theory-Of-Relativity/07_Edit-Project/.env.example",
+        "mode": "100644",
+        "blob": "a2ea8b0014fefa80c8d357cf8cb934fa8ca449f2",
+        "size": 81,
+        "sha256": "19441f72e7bb760407114028895accd4dc50a346f7dcdfa5cccfad3cc8ef73a1",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/131_Einstein-Eddington-What-Is-The-Theory-Of-Relativity/07_Edit-Project/parts/part-01_plates_v01.json",
+        "mode": "100644",
+        "blob": "e9f6aa08829f8872d550082b049a96ea6ab84372",
+        "size": 2834,
+        "sha256": "0d48ca96c29ce7f39c74b5283a6f41ce17b264e16842b333fa0026012e41309f",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/131_Einstein-Eddington-What-Is-The-Theory-Of-Relativity/08_Thumbnail/README.md",
+        "mode": "100644",
+        "blob": "c7c3126ec1dff806dff62dc557b2b76a54899013",
+        "size": 573,
+        "sha256": "affa66daf70fc04360a72222c09241d8439babf66ab1e18f9d505e75b8902ec8",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/131_Einstein-Eddington-What-Is-The-Theory-Of-Relativity/10_Shorts/README.md",
+        "mode": "100644",
+        "blob": "b617a4bfd1ec93e581b3658bb37ad0a0bfd9a299",
+        "size": 1697,
+        "sha256": "79cad1b576ffbbe639c2fc664d7d458711d0aa5daad9a8df18ef827b941a1ecb",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/131_Einstein-Eddington-What-Is-The-Theory-Of-Relativity/11_Upload-Package/PRE_BUILD_VIDIQ_AUDIT.md",
+        "mode": "100644",
+        "blob": "e9761aaaf44a36f304a85b95c1c794db4c1a39ca",
+        "size": 5099,
+        "sha256": "9b4efc1805315ef3f36fb0ccaeec0994e31d130b649a4932ff675cde669afd33",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/131_Einstein-Eddington-What-Is-The-Theory-Of-Relativity/11_Upload-Package/PRODUCTION_CHECKLIST_V2.md",
+        "mode": "100644",
+        "blob": "8087b4c6e2b2835453fc66fd63da9d861141e99f",
+        "size": 3073,
+        "sha256": "98cb2a10e64c3a5322493ef86f8f3aa25307b1e9462861f4c3568391377a9877",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/131_Einstein-Eddington-What-Is-The-Theory-Of-Relativity/11_Upload-Package/evidence_2026-11-22_neighbours.json",
+        "mode": "100644",
+        "blob": "4031e5b962225bce9d2b017fdc4d2fe1452f0bc5",
+        "size": 9321,
+        "sha256": "a62e96d3750fba22199ab2109c18a2b32eb807be813dac5b43e7b1e6d88add4f",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/131_Einstein-Eddington-What-Is-The-Theory-Of-Relativity/11_Upload-Package/evidence_2026-11-22_public_search.json",
+        "mode": "100644",
+        "blob": "eedaf3daa869d9446f0bc506d287a4b5a2f1ea62",
+        "size": 17420,
+        "sha256": "7e7eb1ae0900636987a90c386c9747fbcc91cce6880fd2bb6417bec640f170ad",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/131_Einstein-Eddington-What-Is-The-Theory-Of-Relativity/README.md",
+        "mode": "100644",
+        "blob": "ce0dc150a899467415bc1325c7bb34e95954dbb8",
+        "size": 1224,
+        "sha256": "5c671517cc601226c00aaa9096f053408bf0360b8db907c09e86f662ac815c92",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/131_Einstein-Eddington-What-Is-The-Theory-Of-Relativity/TOPIC.md",
+        "mode": "100644",
+        "blob": "ca7c9811d68f711860e6765e0dc2b974553810ef",
+        "size": 31983,
+        "sha256": "67bbff56c0fb693c70c460a8643c96604d1efc004556d68af824b4476c5c09d4",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/131_Einstein-Eddington-What-Is-The-Theory-Of-Relativity/production-status.md",
+        "mode": "100644",
+        "blob": "83fdeec4e61648b7a1456919072011cbb6e8ca7b",
+        "size": 1871,
+        "sha256": "b9ea81e2bafac949b62423ba7c8f7044efa509d59053ec9dd1c390ae50a73a6f",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/131_Einstein-Eddington-What-Is-The-Theory-Of-Relativity/status.json",
+        "mode": "100644",
+        "blob": "31d54ffbc86053e89f2abd8e4df4664a32e88366",
+        "size": 1270,
+        "sha256": "b5bc0613607537d7eed33af03623f88bb618086b584ee63032ebf6790bc6c7b3",
+        "merged": false
+      }
+    ]
+  },
+  {
+    "pr": 727,
+    "disposition": "RETAIN_OPEN_FIX",
+    "head": "f8b443d1355476eb134a86458027102a9c5388a0",
+    "branch": "gemini/J3347",
+    "base_branch": "main",
+    "base_sha": "19bd5503070f97af846af4360990d7b5254d4267",
+    "diff_base": "19bd5503070f97af846af4360990d7b5254d4267",
+    "tree": "44ad178a81ac59e0a0f4304407471c36146e47f2",
+    "tree_inventory_sha256": "b02dc9c5cea6da937ad9f49ab0181b22cff7ca12cc1c3e9e1196ce77d20df4c4",
+    "files": [
+      {
+        "path": "02_Video-Projects/129_Spencer-Boot-Randall-How-Was-The-Microwave-Invented/01_Script/episode_script_draft_v01.md",
+        "mode": "100644",
+        "blob": "dbbcb9dee384df4c3067224d60077b29f4bb8263",
+        "size": 2033,
+        "sha256": "6260fe3b439addf2093d3f155814c7942bc93efaeb8a4d8e6843f42364dfb55f",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/129_Spencer-Boot-Randall-How-Was-The-Microwave-Invented/02_Voiceover/README.md",
+        "mode": "100644",
+        "blob": "6a20602ffa03f133083b43f92cdbeed67f6d5cf0",
+        "size": 391,
+        "sha256": "a6f68ce06a3a64cbd983f6d70d387063a0640c30f107dc8011e98d9ae18181ab",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/129_Spencer-Boot-Randall-How-Was-The-Microwave-Invented/04_Generated-Clips/01_Raw/.gitkeep",
+        "mode": "100644",
+        "blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+        "size": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/129_Spencer-Boot-Randall-How-Was-The-Microwave-Invented/07_Edit-Project/.env.example",
+        "mode": "100644",
+        "blob": "a2ea8b0014fefa80c8d357cf8cb934fa8ca449f2",
+        "size": 81,
+        "sha256": "19441f72e7bb760407114028895accd4dc50a346f7dcdfa5cccfad3cc8ef73a1",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/129_Spencer-Boot-Randall-How-Was-The-Microwave-Invented/07_Edit-Project/parts/part-01_plates_v01.json",
+        "mode": "100644",
+        "blob": "e9f6aa08829f8872d550082b049a96ea6ab84372",
+        "size": 2834,
+        "sha256": "0d48ca96c29ce7f39c74b5283a6f41ce17b264e16842b333fa0026012e41309f",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/129_Spencer-Boot-Randall-How-Was-The-Microwave-Invented/08_Thumbnail/README.md",
+        "mode": "100644",
+        "blob": "c7c3126ec1dff806dff62dc557b2b76a54899013",
+        "size": 573,
+        "sha256": "affa66daf70fc04360a72222c09241d8439babf66ab1e18f9d505e75b8902ec8",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/129_Spencer-Boot-Randall-How-Was-The-Microwave-Invented/10_Shorts/README.md",
+        "mode": "100644",
+        "blob": "28ad6313de291f5dac42de922c2c760ecaf5a6da",
+        "size": 2344,
+        "sha256": "3cd820ca7d4767c49aff810b996bbaad4b8aa94474bcef21b09ccc4c917cda85",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/129_Spencer-Boot-Randall-How-Was-The-Microwave-Invented/11_Upload-Package/PRE_BUILD_VIDIQ_AUDIT.md",
+        "mode": "100644",
+        "blob": "bbd506c50e929b4409d8ee1e29c4fcfc18645acb",
+        "size": 6577,
+        "sha256": "787688ff856c0b41215e723f8ced190f2a46d43326f6b1aa02d5820d0aa11620",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/129_Spencer-Boot-Randall-How-Was-The-Microwave-Invented/11_Upload-Package/PRODUCTION_CHECKLIST_V2.md",
+        "mode": "100644",
+        "blob": "8087b4c6e2b2835453fc66fd63da9d861141e99f",
+        "size": 3073,
+        "sha256": "98cb2a10e64c3a5322493ef86f8f3aa25307b1e9462861f4c3568391377a9877",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/129_Spencer-Boot-Randall-How-Was-The-Microwave-Invented/11_Upload-Package/TOPIC_GO_NO_GO_SHEET.md",
+        "mode": "100644",
+        "blob": "702d6932717be814eb9bdbc6c0a8e31b1d24ed78",
+        "size": 12450,
+        "sha256": "c5e5ae6b1cd4c2f16edefb502314ebd8c4f9c4ca57e283d5218878af67ed7174",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/129_Spencer-Boot-Randall-How-Was-The-Microwave-Invented/11_Upload-Package/TOPIC_OPPORTUNITY_SCORE.md",
+        "mode": "100644",
+        "blob": "1b4e1559c8bc76a14a5b2c0d8b1f073ed4043840",
+        "size": 6591,
+        "sha256": "13bab26d93a50b0012f36c7b82dafb4aed9f1f5c9d3f36b0866672fc4c0ab2e9",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/129_Spencer-Boot-Randall-How-Was-The-Microwave-Invented/11_Upload-Package/evidence_2026-11-22_neighbours.json",
+        "mode": "100644",
+        "blob": "d8b9d137ab4c902bf605ea1e2835c11409f6fa35",
+        "size": 3664,
+        "sha256": "9483b836d96fc6a25a3831c2baeb4f3106c4e7cd8ee7d4bcbcd461af595fd073",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/129_Spencer-Boot-Randall-How-Was-The-Microwave-Invented/11_Upload-Package/evidence_2026-11-22_public_search.json",
+        "mode": "100644",
+        "blob": "1369a33ea93f6358aa163f3194f911814e2b8ebd",
+        "size": 17664,
+        "sha256": "b60790027256275d87aa72248460702cf9a035b170a40b4ce333da7a50e8b104",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/129_Spencer-Boot-Randall-How-Was-The-Microwave-Invented/README.md",
+        "mode": "100644",
+        "blob": "7e630c2b85036e68f5601377e1133e60adcb7046",
+        "size": 1889,
+        "sha256": "21036467fa2cb0b0c6806e95b9b122de319dd2ebe94b82f39511a70636e79191",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/129_Spencer-Boot-Randall-How-Was-The-Microwave-Invented/TOPIC.md",
+        "mode": "100644",
+        "blob": "ab6ed7abeea0c0bf1cf26443388f9d3835320f3a",
+        "size": 27716,
+        "sha256": "ec957cbe145da26f62531a0adea1875805ab61d55acc2175a9a1f132c418a632",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/129_Spencer-Boot-Randall-How-Was-The-Microwave-Invented/production-status.md",
+        "mode": "100644",
+        "blob": "408dfe3407d213f88eba3c3b2bd4db5b5329864f",
+        "size": 5780,
+        "sha256": "329ca2a3b6685985dd11dd677b3f517898a0305d7d1fdab9ded5fea4235d8de1",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/129_Spencer-Boot-Randall-How-Was-The-Microwave-Invented/status.json",
+        "mode": "100644",
+        "blob": "0fb1dc8e49712f757af3e962aabb2d7ebb15c926",
+        "size": 1879,
+        "sha256": "a9ce2047ee6c77259e421d6d2b868c2a7d850c6a0e6eaa29ef5e445438f65f9b",
+        "merged": false
+      }
+    ]
+  },
+  {
+    "pr": 728,
+    "disposition": "RETAIN_OPEN_FIX",
+    "head": "eceb63df46da689286d1c659b2252180fdfbcd45",
+    "branch": "macbook/J3350",
+    "base_branch": "main",
+    "base_sha": "19bd5503070f97af846af4360990d7b5254d4267",
+    "diff_base": "19bd5503070f97af846af4360990d7b5254d4267",
+    "tree": "50429afdbcfea82f4fa1f6cb30a7ceac4bef2f93",
+    "tree_inventory_sha256": "f8506815695d2110a02318c4a26c66bebdcc9def3a69ebd4f052ce9fcca8bf85",
+    "files": [
+      {
+        "path": "02_Video-Projects/130_Fermi-Szilard-Woods-How-Does-A-Nuclear-Reactor-Work/01_Script/episode_script_draft_v01.md",
+        "mode": "100644",
+        "blob": "dbbcb9dee384df4c3067224d60077b29f4bb8263",
+        "size": 2033,
+        "sha256": "6260fe3b439addf2093d3f155814c7942bc93efaeb8a4d8e6843f42364dfb55f",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/130_Fermi-Szilard-Woods-How-Does-A-Nuclear-Reactor-Work/02_Voiceover/README.md",
+        "mode": "100644",
+        "blob": "6a20602ffa03f133083b43f92cdbeed67f6d5cf0",
+        "size": 391,
+        "sha256": "a6f68ce06a3a64cbd983f6d70d387063a0640c30f107dc8011e98d9ae18181ab",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/130_Fermi-Szilard-Woods-How-Does-A-Nuclear-Reactor-Work/04_Generated-Clips/01_Raw/.gitkeep",
+        "mode": "100644",
+        "blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+        "size": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/130_Fermi-Szilard-Woods-How-Does-A-Nuclear-Reactor-Work/07_Edit-Project/.env.example",
+        "mode": "100644",
+        "blob": "a2ea8b0014fefa80c8d357cf8cb934fa8ca449f2",
+        "size": 81,
+        "sha256": "19441f72e7bb760407114028895accd4dc50a346f7dcdfa5cccfad3cc8ef73a1",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/130_Fermi-Szilard-Woods-How-Does-A-Nuclear-Reactor-Work/07_Edit-Project/parts/part-01_plates_v01.json",
+        "mode": "100644",
+        "blob": "e9f6aa08829f8872d550082b049a96ea6ab84372",
+        "size": 2834,
+        "sha256": "0d48ca96c29ce7f39c74b5283a6f41ce17b264e16842b333fa0026012e41309f",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/130_Fermi-Szilard-Woods-How-Does-A-Nuclear-Reactor-Work/08_Thumbnail/README.md",
+        "mode": "100644",
+        "blob": "c7c3126ec1dff806dff62dc557b2b76a54899013",
+        "size": 573,
+        "sha256": "affa66daf70fc04360a72222c09241d8439babf66ab1e18f9d505e75b8902ec8",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/130_Fermi-Szilard-Woods-How-Does-A-Nuclear-Reactor-Work/10_Shorts/README.md",
+        "mode": "100644",
+        "blob": "1ec5fc286055612fa95ff660b4b2a29a93191a33",
+        "size": 2444,
+        "sha256": "b99d31230f40b31f3d00582a34ba89d90734f6c56094f26b31c3fdc910521178",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/130_Fermi-Szilard-Woods-How-Does-A-Nuclear-Reactor-Work/11_Upload-Package/PRE_BUILD_VIDIQ_AUDIT.md",
+        "mode": "100644",
+        "blob": "5171ed0e4f39766eb3168513850dab4ea8a91cfe",
+        "size": 5151,
+        "sha256": "f4368f2199b191bd1b9c7647e9a40318e1a9ee60d97596e73066f327a37b81c5",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/130_Fermi-Szilard-Woods-How-Does-A-Nuclear-Reactor-Work/11_Upload-Package/PRODUCTION_CHECKLIST_V2.md",
+        "mode": "100644",
+        "blob": "8087b4c6e2b2835453fc66fd63da9d861141e99f",
+        "size": 3073,
+        "sha256": "98cb2a10e64c3a5322493ef86f8f3aa25307b1e9462861f4c3568391377a9877",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/130_Fermi-Szilard-Woods-How-Does-A-Nuclear-Reactor-Work/11_Upload-Package/TOPIC_GO_NO_GO_SHEET.md",
+        "mode": "100644",
+        "blob": "e658b56246df864f30206d1782252255a5d917fc",
+        "size": 13971,
+        "sha256": "76c3fc76f4110a7b13239b187f82bfcfdc61fb417e581b0e0163a52afe2b0500",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/130_Fermi-Szilard-Woods-How-Does-A-Nuclear-Reactor-Work/11_Upload-Package/TOPIC_OPPORTUNITY_SCORE.md",
+        "mode": "100644",
+        "blob": "62523fc19fecaeea4802e0af483ac16f6f0267b9",
+        "size": 7666,
+        "sha256": "6f14498473a3c7307a44758c7360b16fb2d90332cd6ed70863bcb8d45d42ff04",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/130_Fermi-Szilard-Woods-How-Does-A-Nuclear-Reactor-Work/11_Upload-Package/evidence_2026-11-22_neighbours.json",
+        "mode": "100644",
+        "blob": "74c44474dd5f97463a79d68609cc3e7e95c30fc1",
+        "size": 9692,
+        "sha256": "87c934b4c4217b0f5e70c3fd31f69ae2fdd2e33fa3e03729999d131fb6521303",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/130_Fermi-Szilard-Woods-How-Does-A-Nuclear-Reactor-Work/11_Upload-Package/evidence_2026-11-22_public_search.json",
+        "mode": "100644",
+        "blob": "e96ceb2be479c7c23bc8c1fd4ae465b1a5f73980",
+        "size": 23500,
+        "sha256": "02ccfd4aecc2fdfc531477d795a9e0edb1691d86e678e742229bd2eb686be938",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/130_Fermi-Szilard-Woods-How-Does-A-Nuclear-Reactor-Work/README.md",
+        "mode": "100644",
+        "blob": "bf8a3c527a438491bd85e19f7a289c62371f41bd",
+        "size": 1430,
+        "sha256": "564d8378c0b9d84e2eddb069c11dde7c8c49c105cd94bbe0721084503d813635",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/130_Fermi-Szilard-Woods-How-Does-A-Nuclear-Reactor-Work/TOPIC.md",
+        "mode": "100644",
+        "blob": "90a53481c820977b5bcbb5ccaf39d0e66e9c8ad6",
+        "size": 33138,
+        "sha256": "d769347111a5a4fe6c28157e2fd12c0af4247fe76c2d7e08bb36da6613499dca",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/130_Fermi-Szilard-Woods-How-Does-A-Nuclear-Reactor-Work/production-status.md",
+        "mode": "100644",
+        "blob": "eee4f6d27d977b4b9160e03876854844dbc34ab2",
+        "size": 6253,
+        "sha256": "83ff4bd5abfed59e6b76c2691df564634250c4eea5e54755a9110e65bdbacca9",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/130_Fermi-Szilard-Woods-How-Does-A-Nuclear-Reactor-Work/status.json",
+        "mode": "100644",
+        "blob": "b1b65e3d04fbee1fa4b4729f5e603de2440de213",
+        "size": 2060,
+        "sha256": "85ebfe84d089ab89161f09c761e47d1bd4c38946f2e0e1dfcaa4464361493ca7",
+        "merged": false
+      }
+    ]
+  },
+  {
+    "pr": 729,
+    "disposition": "RETAIN_OPEN_FIX",
+    "head": "89f3409d6d2da65219015f4d031707cc18999828",
+    "branch": "macbook/J3351",
+    "base_branch": "main",
+    "base_sha": "19bd5503070f97af846af4360990d7b5254d4267",
+    "diff_base": "19bd5503070f97af846af4360990d7b5254d4267",
+    "tree": "de3849635602c796018e6a6262a2ed927acf75e0",
+    "tree_inventory_sha256": "d1556eb3b07cba33cb001a85324b6623c22a4a5090be8494cc5d0b79be07e2b3",
+    "files": [
+      {
+        "path": "02_Video-Projects/131_Einstein-Eddington-What-Is-The-Theory-Of-Relativity/01_Script/episode_script_draft_v01.md",
+        "mode": "100644",
+        "blob": "dbbcb9dee384df4c3067224d60077b29f4bb8263",
+        "size": 2033,
+        "sha256": "6260fe3b439addf2093d3f155814c7942bc93efaeb8a4d8e6843f42364dfb55f",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/131_Einstein-Eddington-What-Is-The-Theory-Of-Relativity/02_Voiceover/README.md",
+        "mode": "100644",
+        "blob": "6a20602ffa03f133083b43f92cdbeed67f6d5cf0",
+        "size": 391,
+        "sha256": "a6f68ce06a3a64cbd983f6d70d387063a0640c30f107dc8011e98d9ae18181ab",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/131_Einstein-Eddington-What-Is-The-Theory-Of-Relativity/04_Generated-Clips/01_Raw/.gitkeep",
+        "mode": "100644",
+        "blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+        "size": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/131_Einstein-Eddington-What-Is-The-Theory-Of-Relativity/07_Edit-Project/.env.example",
+        "mode": "100644",
+        "blob": "a2ea8b0014fefa80c8d357cf8cb934fa8ca449f2",
+        "size": 81,
+        "sha256": "19441f72e7bb760407114028895accd4dc50a346f7dcdfa5cccfad3cc8ef73a1",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/131_Einstein-Eddington-What-Is-The-Theory-Of-Relativity/07_Edit-Project/parts/part-01_plates_v01.json",
+        "mode": "100644",
+        "blob": "e9f6aa08829f8872d550082b049a96ea6ab84372",
+        "size": 2834,
+        "sha256": "0d48ca96c29ce7f39c74b5283a6f41ce17b264e16842b333fa0026012e41309f",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/131_Einstein-Eddington-What-Is-The-Theory-Of-Relativity/08_Thumbnail/README.md",
+        "mode": "100644",
+        "blob": "c7c3126ec1dff806dff62dc557b2b76a54899013",
+        "size": 573,
+        "sha256": "affa66daf70fc04360a72222c09241d8439babf66ab1e18f9d505e75b8902ec8",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/131_Einstein-Eddington-What-Is-The-Theory-Of-Relativity/10_Shorts/README.md",
+        "mode": "100644",
+        "blob": "14fde2382a815e1ccd2f1c5acdc4a34dc9201967",
+        "size": 2535,
+        "sha256": "dca603c9ac88cb872c6e27b3fbec601f8776bda3d767c19daf678d828e414508",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/131_Einstein-Eddington-What-Is-The-Theory-Of-Relativity/11_Upload-Package/PRE_BUILD_VIDIQ_AUDIT.md",
+        "mode": "100644",
+        "blob": "57759a0b55006f7fdc805815cf43c3a9713b8fdc",
+        "size": 7438,
+        "sha256": "b7c0d0074078b6e875850c254bde95645172cd1b057ff40b12620a4d981609fe",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/131_Einstein-Eddington-What-Is-The-Theory-Of-Relativity/11_Upload-Package/PRODUCTION_CHECKLIST_V2.md",
+        "mode": "100644",
+        "blob": "8087b4c6e2b2835453fc66fd63da9d861141e99f",
+        "size": 3073,
+        "sha256": "98cb2a10e64c3a5322493ef86f8f3aa25307b1e9462861f4c3568391377a9877",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/131_Einstein-Eddington-What-Is-The-Theory-Of-Relativity/11_Upload-Package/TOPIC_GO_NO_GO_SHEET.md",
+        "mode": "100644",
+        "blob": "31c047c8870f8540801bf6bc15ee65d74a14232d",
+        "size": 10769,
+        "sha256": "871cc7e009569f68b5bb4cd6ca2d9abbd00cc3e1bb6226baca5b5a96e3861aed",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/131_Einstein-Eddington-What-Is-The-Theory-Of-Relativity/11_Upload-Package/TOPIC_OPPORTUNITY_SCORE.md",
+        "mode": "100644",
+        "blob": "d13cab81c20b8d52cacca9b95e7858c89267cfbb",
+        "size": 6924,
+        "sha256": "86a63491b27529db0ef5af2b168f021d922ce5d3cab8113a8ff3f2f31605d1dd",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/131_Einstein-Eddington-What-Is-The-Theory-Of-Relativity/11_Upload-Package/evidence_2026-11-22_neighbours.json",
+        "mode": "100644",
+        "blob": "4031e5b962225bce9d2b017fdc4d2fe1452f0bc5",
+        "size": 9321,
+        "sha256": "a62e96d3750fba22199ab2109c18a2b32eb807be813dac5b43e7b1e6d88add4f",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/131_Einstein-Eddington-What-Is-The-Theory-Of-Relativity/11_Upload-Package/evidence_2026-11-22_public_search.json",
+        "mode": "100644",
+        "blob": "2dfd8a2d34f3b0a40e097f025ddfb9f3dfe88b40",
+        "size": 19061,
+        "sha256": "18e9d74971e62e2f98eb130af024afd364ebba4efbad270484e0b53b03c1e24b",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/131_Einstein-Eddington-What-Is-The-Theory-Of-Relativity/README.md",
+        "mode": "100644",
+        "blob": "ce0dc150a899467415bc1325c7bb34e95954dbb8",
+        "size": 1224,
+        "sha256": "5c671517cc601226c00aaa9096f053408bf0360b8db907c09e86f662ac815c92",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/131_Einstein-Eddington-What-Is-The-Theory-Of-Relativity/TOPIC.md",
+        "mode": "100644",
+        "blob": "4b8abec1198c0102d08592b96b6ed2a23d548e8b",
+        "size": 33494,
+        "sha256": "19890056d954166529e5da1c999ea02f1763834dc8f6506da1697042f64128c2",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/131_Einstein-Eddington-What-Is-The-Theory-Of-Relativity/production-status.md",
+        "mode": "100644",
+        "blob": "5a43589ca1250e50e2eb0d7b47aa822ddf050605",
+        "size": 5947,
+        "sha256": "587a238c635856c0765310d4c198feb204be9a8da492ea50c9030dcbd4e1fdb8",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/131_Einstein-Eddington-What-Is-The-Theory-Of-Relativity/status.json",
+        "mode": "100644",
+        "blob": "a24520f73b9eacf837e66f579195dbf1a9b5fc6b",
+        "size": 1589,
+        "sha256": "bc85dc4bd0beba43b711fd5e6825eb100ef1be885fc23d49bbb5b0be41e03845",
+        "merged": false
+      }
+    ]
+  },
+  {
+    "pr": 733,
+    "disposition": "CLOSE_AFTER_RECORD",
+    "head": "bf0557c86fa182b8b4a1a6e9cfe54af0e495d983",
+    "branch": "gemini/J3408-hos-132-133",
+    "base_branch": "main",
+    "base_sha": "3be57292979147531b96480696f182ea4a87f631",
+    "diff_base": "3be57292979147531b96480696f182ea4a87f631",
+    "tree": "15c9d7e8979343313685b6b81286a7827137ef8e",
+    "tree_inventory_sha256": "910f846271b0d8dcc97f024ed782326114367edb8d8c43e3221f5040bb01db89",
+    "files": [
+      {
+        "path": "02_Video-Projects/132_Zachariasen-Zanotto-Pilkington-Why-Is-Glass-Transparent/01_Script/episode_script_draft_v01.md",
+        "mode": "100644",
+        "blob": "dbbcb9dee384df4c3067224d60077b29f4bb8263",
+        "size": 2033,
+        "sha256": "6260fe3b439addf2093d3f155814c7942bc93efaeb8a4d8e6843f42364dfb55f",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/132_Zachariasen-Zanotto-Pilkington-Why-Is-Glass-Transparent/02_Voiceover/README.md",
+        "mode": "100644",
+        "blob": "6a20602ffa03f133083b43f92cdbeed67f6d5cf0",
+        "size": 391,
+        "sha256": "a6f68ce06a3a64cbd983f6d70d387063a0640c30f107dc8011e98d9ae18181ab",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/132_Zachariasen-Zanotto-Pilkington-Why-Is-Glass-Transparent/04_Generated-Clips/01_Raw/.gitkeep",
+        "mode": "100644",
+        "blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+        "size": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/132_Zachariasen-Zanotto-Pilkington-Why-Is-Glass-Transparent/07_Edit-Project/.env.example",
+        "mode": "100644",
+        "blob": "a2ea8b0014fefa80c8d357cf8cb934fa8ca449f2",
+        "size": 81,
+        "sha256": "19441f72e7bb760407114028895accd4dc50a346f7dcdfa5cccfad3cc8ef73a1",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/132_Zachariasen-Zanotto-Pilkington-Why-Is-Glass-Transparent/07_Edit-Project/parts/part-01_plates_v01.json",
+        "mode": "100644",
+        "blob": "e9f6aa08829f8872d550082b049a96ea6ab84372",
+        "size": 2834,
+        "sha256": "0d48ca96c29ce7f39c74b5283a6f41ce17b264e16842b333fa0026012e41309f",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/132_Zachariasen-Zanotto-Pilkington-Why-Is-Glass-Transparent/08_Thumbnail/README.md",
+        "mode": "100644",
+        "blob": "c7c3126ec1dff806dff62dc557b2b76a54899013",
+        "size": 573,
+        "sha256": "affa66daf70fc04360a72222c09241d8439babf66ab1e18f9d505e75b8902ec8",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/132_Zachariasen-Zanotto-Pilkington-Why-Is-Glass-Transparent/10_Shorts/README.md",
+        "mode": "100644",
+        "blob": "a1e67f13c4cdbc639cc5aa6922c6c0abf030592c",
+        "size": 1236,
+        "sha256": "b0c71b7ee95db62c9dffd72aaff30251f71f1fc755c79b61b4bd1be27bd97bf8",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/132_Zachariasen-Zanotto-Pilkington-Why-Is-Glass-Transparent/11_Upload-Package/PRE_BUILD_VIDIQ_AUDIT.md",
+        "mode": "100644",
+        "blob": "ecce2eb86cc3addb8905aaf0136812558ef93d56",
+        "size": 5817,
+        "sha256": "9f6d495a9bd23ae502a43c798347859f2fe4554f754cd787d4fd09c827d11a08",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/132_Zachariasen-Zanotto-Pilkington-Why-Is-Glass-Transparent/11_Upload-Package/PRODUCTION_CHECKLIST_V2.md",
+        "mode": "100644",
+        "blob": "8087b4c6e2b2835453fc66fd63da9d861141e99f",
+        "size": 3073,
+        "sha256": "98cb2a10e64c3a5322493ef86f8f3aa25307b1e9462861f4c3568391377a9877",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/132_Zachariasen-Zanotto-Pilkington-Why-Is-Glass-Transparent/11_Upload-Package/evidence_2026-11-23_neighbours.json",
+        "mode": "100644",
+        "blob": "1272b1a2949710da3e5f10d94603a623093a053e",
+        "size": 3160,
+        "sha256": "047eb41f4e6b42246477545edddcfa6461c8eee48a6289451109b26798ee12dd",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/132_Zachariasen-Zanotto-Pilkington-Why-Is-Glass-Transparent/11_Upload-Package/evidence_2026-11-23_public_search.json",
+        "mode": "100644",
+        "blob": "d9058a41ed35f379b25bea2a9c94a8cc0c278499",
+        "size": 17529,
+        "sha256": "27fe4118f73c63cbd50110623378398367b73b8dfca84c8aa6122051c907ba7f",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/132_Zachariasen-Zanotto-Pilkington-Why-Is-Glass-Transparent/README.md",
+        "mode": "100644",
+        "blob": "9e5bdc9f9ab1d1c721b6ec0e4cb4437e0b467ed2",
+        "size": 702,
+        "sha256": "720450f274617b81e054c5f5d9c40d38ef0184db0454c1faac1bc0f042395abd",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/132_Zachariasen-Zanotto-Pilkington-Why-Is-Glass-Transparent/TOPIC.md",
+        "mode": "100644",
+        "blob": "6afe67e2004ac41fea5fab26d95c32a0e2d545f2",
+        "size": 30049,
+        "sha256": "f8328d96075bda93fdf9db2dafedeb5675c80bb35b2332897946bb65cbad9971",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/132_Zachariasen-Zanotto-Pilkington-Why-Is-Glass-Transparent/production-status.md",
+        "mode": "100644",
+        "blob": "12c32b3dac3b8839bbfbdfb304deaaf7b2f22cef",
+        "size": 1389,
+        "sha256": "c2dcf01783a7a9b46d9c4ce3ccde05a724177af7973693e96dc5b9cd3a6a3d48",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/132_Zachariasen-Zanotto-Pilkington-Why-Is-Glass-Transparent/status.json",
+        "mode": "100644",
+        "blob": "bdbe62bad4befd06fbb281b5b9417cef19863258",
+        "size": 1311,
+        "sha256": "dd534ff13319cf1c798575c3cce695838e6150c3f0cfd4c67ca8f38bd1809d61",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/133_Planck-Rubens-Bohr-How-Was-Quantum-Physics-Discovered/01_Script/episode_script_draft_v01.md",
+        "mode": "100644",
+        "blob": "dbbcb9dee384df4c3067224d60077b29f4bb8263",
+        "size": 2033,
+        "sha256": "6260fe3b439addf2093d3f155814c7942bc93efaeb8a4d8e6843f42364dfb55f",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/133_Planck-Rubens-Bohr-How-Was-Quantum-Physics-Discovered/02_Voiceover/README.md",
+        "mode": "100644",
+        "blob": "6a20602ffa03f133083b43f92cdbeed67f6d5cf0",
+        "size": 391,
+        "sha256": "a6f68ce06a3a64cbd983f6d70d387063a0640c30f107dc8011e98d9ae18181ab",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/133_Planck-Rubens-Bohr-How-Was-Quantum-Physics-Discovered/04_Generated-Clips/01_Raw/.gitkeep",
+        "mode": "100644",
+        "blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+        "size": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/133_Planck-Rubens-Bohr-How-Was-Quantum-Physics-Discovered/07_Edit-Project/.env.example",
+        "mode": "100644",
+        "blob": "a2ea8b0014fefa80c8d357cf8cb934fa8ca449f2",
+        "size": 81,
+        "sha256": "19441f72e7bb760407114028895accd4dc50a346f7dcdfa5cccfad3cc8ef73a1",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/133_Planck-Rubens-Bohr-How-Was-Quantum-Physics-Discovered/07_Edit-Project/parts/part-01_plates_v01.json",
+        "mode": "100644",
+        "blob": "e9f6aa08829f8872d550082b049a96ea6ab84372",
+        "size": 2834,
+        "sha256": "0d48ca96c29ce7f39c74b5283a6f41ce17b264e16842b333fa0026012e41309f",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/133_Planck-Rubens-Bohr-How-Was-Quantum-Physics-Discovered/08_Thumbnail/README.md",
+        "mode": "100644",
+        "blob": "c7c3126ec1dff806dff62dc557b2b76a54899013",
+        "size": 573,
+        "sha256": "affa66daf70fc04360a72222c09241d8439babf66ab1e18f9d505e75b8902ec8",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/133_Planck-Rubens-Bohr-How-Was-Quantum-Physics-Discovered/10_Shorts/README.md",
+        "mode": "100644",
+        "blob": "ab9bb7106dba016b8003bcad0aeadfa1ca57ade5",
+        "size": 1260,
+        "sha256": "42801fe3684a70326afd843c09af51ace1da306c471088dde79b069f1c5a682f",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/133_Planck-Rubens-Bohr-How-Was-Quantum-Physics-Discovered/11_Upload-Package/PRE_BUILD_VIDIQ_AUDIT.md",
+        "mode": "100644",
+        "blob": "ecce2eb86cc3addb8905aaf0136812558ef93d56",
+        "size": 5817,
+        "sha256": "9f6d495a9bd23ae502a43c798347859f2fe4554f754cd787d4fd09c827d11a08",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/133_Planck-Rubens-Bohr-How-Was-Quantum-Physics-Discovered/11_Upload-Package/PRODUCTION_CHECKLIST_V2.md",
+        "mode": "100644",
+        "blob": "8087b4c6e2b2835453fc66fd63da9d861141e99f",
+        "size": 3073,
+        "sha256": "98cb2a10e64c3a5322493ef86f8f3aa25307b1e9462861f4c3568391377a9877",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/133_Planck-Rubens-Bohr-How-Was-Quantum-Physics-Discovered/11_Upload-Package/evidence_2026-11-23_neighbours.json",
+        "mode": "100644",
+        "blob": "0deeff729af0d9fe9c610d4c9776c042638a0822",
+        "size": 9713,
+        "sha256": "45067ea24eddfc49c422b75fdea2d6b655b9fb889e78c41d3877f30890247678",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/133_Planck-Rubens-Bohr-How-Was-Quantum-Physics-Discovered/11_Upload-Package/evidence_2026-11-23_public_search.json",
+        "mode": "100644",
+        "blob": "436478daf4e14deb55933f01f17d7730e297c2cd",
+        "size": 19625,
+        "sha256": "c88f437ad828fc08cdad5419c99698056438522775dc7b012cbf20056a233b1e",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/133_Planck-Rubens-Bohr-How-Was-Quantum-Physics-Discovered/README.md",
+        "mode": "100644",
+        "blob": "44bdd4b97db8a9a6112e2a1bc4b38ecbc61a7a8c",
+        "size": 716,
+        "sha256": "558bdd1e1ec77e32f6cf5b1b05a640ac8f4492c35a884a9b2424cc39d0d8e54a",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/133_Planck-Rubens-Bohr-How-Was-Quantum-Physics-Discovered/TOPIC.md",
+        "mode": "100644",
+        "blob": "929ed65e0b6cb7d4e15394a9f766915f7a0a90b6",
+        "size": 31001,
+        "sha256": "39da1fabe4e8e4cd38ad27cfb9a908d96ce0d93b79d82efed44131efa0fe945a",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/133_Planck-Rubens-Bohr-How-Was-Quantum-Physics-Discovered/production-status.md",
+        "mode": "100644",
+        "blob": "552d171581b97849c51b9e17f76266c02fb37bde",
+        "size": 1443,
+        "sha256": "8e937fe9614983b44a6c68dbcfc7ff6ad60756e4013cd1931a1097687ae0cfb0",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/133_Planck-Rubens-Bohr-How-Was-Quantum-Physics-Discovered/status.json",
+        "mode": "100644",
+        "blob": "619e0fc1009727e2e9aae7c116dccace2fe9c4bc",
+        "size": 1358,
+        "sha256": "c079b7e845cb21e20d9741d24fd585b30b32b68741e3da918bfbe307cf279506",
+        "merged": false
+      }
+    ]
+  },
+  {
+    "pr": 734,
+    "disposition": "RETAIN_OPEN_FIX",
+    "head": "cb3b3dbd03f43236f698d92f2f0f42948c95a0ab",
+    "branch": "macbook/J3410",
+    "base_branch": "main",
+    "base_sha": "3be57292979147531b96480696f182ea4a87f631",
+    "diff_base": "3be57292979147531b96480696f182ea4a87f631",
+    "tree": "77b38baa46840b054ce49782285156d07103ade3",
+    "tree_inventory_sha256": "3b52bca8dbcf2d424760561a279cf366c6d2ff559c021f6c9015644ed469bead",
+    "files": [
+      {
+        "path": "02_Video-Projects/133_Planck-Rubens-Bohr-How-Was-Quantum-Physics-Discovered/01_Script/episode_script_draft_v01.md",
+        "mode": "100644",
+        "blob": "dbbcb9dee384df4c3067224d60077b29f4bb8263",
+        "size": 2033,
+        "sha256": "6260fe3b439addf2093d3f155814c7942bc93efaeb8a4d8e6843f42364dfb55f",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/133_Planck-Rubens-Bohr-How-Was-Quantum-Physics-Discovered/02_Voiceover/README.md",
+        "mode": "100644",
+        "blob": "6a20602ffa03f133083b43f92cdbeed67f6d5cf0",
+        "size": 391,
+        "sha256": "a6f68ce06a3a64cbd983f6d70d387063a0640c30f107dc8011e98d9ae18181ab",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/133_Planck-Rubens-Bohr-How-Was-Quantum-Physics-Discovered/04_Generated-Clips/01_Raw/.gitkeep",
+        "mode": "100644",
+        "blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+        "size": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/133_Planck-Rubens-Bohr-How-Was-Quantum-Physics-Discovered/07_Edit-Project/.env.example",
+        "mode": "100644",
+        "blob": "a2ea8b0014fefa80c8d357cf8cb934fa8ca449f2",
+        "size": 81,
+        "sha256": "19441f72e7bb760407114028895accd4dc50a346f7dcdfa5cccfad3cc8ef73a1",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/133_Planck-Rubens-Bohr-How-Was-Quantum-Physics-Discovered/07_Edit-Project/parts/part-01_plates_v01.json",
+        "mode": "100644",
+        "blob": "e9f6aa08829f8872d550082b049a96ea6ab84372",
+        "size": 2834,
+        "sha256": "0d48ca96c29ce7f39c74b5283a6f41ce17b264e16842b333fa0026012e41309f",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/133_Planck-Rubens-Bohr-How-Was-Quantum-Physics-Discovered/08_Thumbnail/README.md",
+        "mode": "100644",
+        "blob": "c7c3126ec1dff806dff62dc557b2b76a54899013",
+        "size": 573,
+        "sha256": "affa66daf70fc04360a72222c09241d8439babf66ab1e18f9d505e75b8902ec8",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/133_Planck-Rubens-Bohr-How-Was-Quantum-Physics-Discovered/10_Shorts/README.md",
+        "mode": "100644",
+        "blob": "ab9bb7106dba016b8003bcad0aeadfa1ca57ade5",
+        "size": 1260,
+        "sha256": "42801fe3684a70326afd843c09af51ace1da306c471088dde79b069f1c5a682f",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/133_Planck-Rubens-Bohr-How-Was-Quantum-Physics-Discovered/11_Upload-Package/PRE_BUILD_VIDIQ_AUDIT.md",
+        "mode": "100644",
+        "blob": "cb2f1a366aa9b88c28e40bea56b80efb81662c77",
+        "size": 9002,
+        "sha256": "40b02e7acc22957ebab3b7b858c0cc945e6e8e81fc881513c1e61e3e0a1f5edb",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/133_Planck-Rubens-Bohr-How-Was-Quantum-Physics-Discovered/11_Upload-Package/PRODUCTION_CHECKLIST_V2.md",
+        "mode": "100644",
+        "blob": "8087b4c6e2b2835453fc66fd63da9d861141e99f",
+        "size": 3073,
+        "sha256": "98cb2a10e64c3a5322493ef86f8f3aa25307b1e9462861f4c3568391377a9877",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/133_Planck-Rubens-Bohr-How-Was-Quantum-Physics-Discovered/11_Upload-Package/TOPIC_GO_NO_GO_SHEET.md",
+        "mode": "100644",
+        "blob": "f58d75fd3b5748fa28fdcecaaa2dbea6fad2e087",
+        "size": 13579,
+        "sha256": "4c7548d3ff531318579e8198717c4cf0f3c27609f0cc1b0e5310e78653505bff",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/133_Planck-Rubens-Bohr-How-Was-Quantum-Physics-Discovered/11_Upload-Package/TOPIC_OPPORTUNITY_SCORE.md",
+        "mode": "100644",
+        "blob": "ff6c979dda21206d5589a8e575cd7edf7a09b3f8",
+        "size": 8806,
+        "sha256": "fa291bb23ac0a22aad5df8d4bac759d1c946d912bc081c352402333d553c69c2",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/133_Planck-Rubens-Bohr-How-Was-Quantum-Physics-Discovered/11_Upload-Package/evidence_2026-11-23_neighbours.json",
+        "mode": "100644",
+        "blob": "0deeff729af0d9fe9c610d4c9776c042638a0822",
+        "size": 9713,
+        "sha256": "45067ea24eddfc49c422b75fdea2d6b655b9fb889e78c41d3877f30890247678",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/133_Planck-Rubens-Bohr-How-Was-Quantum-Physics-Discovered/11_Upload-Package/evidence_2026-11-23_public_search.json",
+        "mode": "100644",
+        "blob": "436478daf4e14deb55933f01f17d7730e297c2cd",
+        "size": 19625,
+        "sha256": "c88f437ad828fc08cdad5419c99698056438522775dc7b012cbf20056a233b1e",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/133_Planck-Rubens-Bohr-How-Was-Quantum-Physics-Discovered/README.md",
+        "mode": "100644",
+        "blob": "d01af56f2dcab9931eb9f3952c674f2e9f788b51",
+        "size": 997,
+        "sha256": "c9c73949d02a89214cb9fcf299f8f50734cc6bad8686ea3fa575f501d4433e3f",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/133_Planck-Rubens-Bohr-How-Was-Quantum-Physics-Discovered/TOPIC.md",
+        "mode": "100644",
+        "blob": "c126f19da7cb773e5957da814a54da3d8a4b10e7",
+        "size": 31757,
+        "sha256": "ca7a694e28c1d2bb32efb31a67a5961e09f9a50249cd38681c12285f71069588",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/133_Planck-Rubens-Bohr-How-Was-Quantum-Physics-Discovered/production-status.md",
+        "mode": "100644",
+        "blob": "ac2715d0cf907f434e6dd453c4f6aab8e2b25970",
+        "size": 6547,
+        "sha256": "8f1384f0cbf1e5a04accf4f31b85d09401d9a2498cf91cf370b48cb898f4b1aa",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/133_Planck-Rubens-Bohr-How-Was-Quantum-Physics-Discovered/status.json",
+        "mode": "100644",
+        "blob": "635c266019184fabe608a512649a65fb7e7dbd40",
+        "size": 1687,
+        "sha256": "2014f3102ca163f5f1c43411c251484c5d76defa4f36cbc00f5cd87a765ccd26",
+        "merged": false
+      }
+    ]
+  },
+  {
+    "pr": 735,
+    "disposition": "RETAIN_OPEN_FIX",
+    "head": "22ad729864b858d01caec60bbf3030126aae7f8b",
+    "branch": "gemini/J3409",
+    "base_branch": "main",
+    "base_sha": "3be57292979147531b96480696f182ea4a87f631",
+    "diff_base": "3be57292979147531b96480696f182ea4a87f631",
+    "tree": "5cb694beac13a9710df0c14b88fa70d06b817ad3",
+    "tree_inventory_sha256": "e9c7c05975df674cdf15bcf9d410e46eb1fab8ce8907b058a2aab320ac59c593",
+    "files": [
+      {
+        "path": "02_Video-Projects/132_Zachariasen-Zanotto-Pilkington-Why-Is-Glass-Transparent/01_Script/episode_script_draft_v01.md",
+        "mode": "100644",
+        "blob": "dbbcb9dee384df4c3067224d60077b29f4bb8263",
+        "size": 2033,
+        "sha256": "6260fe3b439addf2093d3f155814c7942bc93efaeb8a4d8e6843f42364dfb55f",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/132_Zachariasen-Zanotto-Pilkington-Why-Is-Glass-Transparent/02_Voiceover/README.md",
+        "mode": "100644",
+        "blob": "6a20602ffa03f133083b43f92cdbeed67f6d5cf0",
+        "size": 391,
+        "sha256": "a6f68ce06a3a64cbd983f6d70d387063a0640c30f107dc8011e98d9ae18181ab",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/132_Zachariasen-Zanotto-Pilkington-Why-Is-Glass-Transparent/04_Generated-Clips/01_Raw/.gitkeep",
+        "mode": "100644",
+        "blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+        "size": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/132_Zachariasen-Zanotto-Pilkington-Why-Is-Glass-Transparent/07_Edit-Project/.env.example",
+        "mode": "100644",
+        "blob": "a2ea8b0014fefa80c8d357cf8cb934fa8ca449f2",
+        "size": 81,
+        "sha256": "19441f72e7bb760407114028895accd4dc50a346f7dcdfa5cccfad3cc8ef73a1",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/132_Zachariasen-Zanotto-Pilkington-Why-Is-Glass-Transparent/07_Edit-Project/parts/part-01_plates_v01.json",
+        "mode": "100644",
+        "blob": "e9f6aa08829f8872d550082b049a96ea6ab84372",
+        "size": 2834,
+        "sha256": "0d48ca96c29ce7f39c74b5283a6f41ce17b264e16842b333fa0026012e41309f",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/132_Zachariasen-Zanotto-Pilkington-Why-Is-Glass-Transparent/08_Thumbnail/README.md",
+        "mode": "100644",
+        "blob": "c7c3126ec1dff806dff62dc557b2b76a54899013",
+        "size": 573,
+        "sha256": "affa66daf70fc04360a72222c09241d8439babf66ab1e18f9d505e75b8902ec8",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/132_Zachariasen-Zanotto-Pilkington-Why-Is-Glass-Transparent/10_Shorts/README.md",
+        "mode": "100644",
+        "blob": "ba35b6e301e64acbf069aab6f7e36087a04d454a",
+        "size": 1587,
+        "sha256": "c600f522f90d41cce790b864f53f3f13a71f61c5f78b0945a47541e2fb59cdd6",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/132_Zachariasen-Zanotto-Pilkington-Why-Is-Glass-Transparent/11_Upload-Package/PRE_BUILD_VIDIQ_AUDIT.md",
+        "mode": "100644",
+        "blob": "2b7a7d7f9d986d466041ef4c5e0d59fd6f796883",
+        "size": 8827,
+        "sha256": "918105ab91531c05728a60716283b13bfde86e0753ed3edd2fba27de24ac4766",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/132_Zachariasen-Zanotto-Pilkington-Why-Is-Glass-Transparent/11_Upload-Package/PRODUCTION_CHECKLIST_V2.md",
+        "mode": "100644",
+        "blob": "8087b4c6e2b2835453fc66fd63da9d861141e99f",
+        "size": 3073,
+        "sha256": "98cb2a10e64c3a5322493ef86f8f3aa25307b1e9462861f4c3568391377a9877",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/132_Zachariasen-Zanotto-Pilkington-Why-Is-Glass-Transparent/11_Upload-Package/TOPIC_GO_NO_GO_SHEET.md",
+        "mode": "100644",
+        "blob": "01f9e5875b8fc3677c2b1f7e2e07bdea0be1f2d2",
+        "size": 12553,
+        "sha256": "fc2511a816d19d71156e4cc11b7151b76e4f408cedc01431b2efbdf6d0362da8",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/132_Zachariasen-Zanotto-Pilkington-Why-Is-Glass-Transparent/11_Upload-Package/TOPIC_OPPORTUNITY_SCORE.md",
+        "mode": "100644",
+        "blob": "9e57d40aab73943c7a1e6c6c3502a37f29ddcc5e",
+        "size": 5815,
+        "sha256": "ff274e02972278912b9a4e167fbdc15afdb6274fc9b63e9a3d8c5ff650300925",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/132_Zachariasen-Zanotto-Pilkington-Why-Is-Glass-Transparent/11_Upload-Package/evidence_2026-11-23_neighbours.json",
+        "mode": "100644",
+        "blob": "1272b1a2949710da3e5f10d94603a623093a053e",
+        "size": 3160,
+        "sha256": "047eb41f4e6b42246477545edddcfa6461c8eee48a6289451109b26798ee12dd",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/132_Zachariasen-Zanotto-Pilkington-Why-Is-Glass-Transparent/11_Upload-Package/evidence_2026-11-23_public_search.json",
+        "mode": "100644",
+        "blob": "d9058a41ed35f379b25bea2a9c94a8cc0c278499",
+        "size": 17529,
+        "sha256": "27fe4118f73c63cbd50110623378398367b73b8dfca84c8aa6122051c907ba7f",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/132_Zachariasen-Zanotto-Pilkington-Why-Is-Glass-Transparent/README.md",
+        "mode": "100644",
+        "blob": "54be77633aaa7437701573c3ff5ce54fd718c04e",
+        "size": 1009,
+        "sha256": "2c6e1eeca14a4cf56b8969793e5afaec8f633f3d8365881fa693322302fbcf6d",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/132_Zachariasen-Zanotto-Pilkington-Why-Is-Glass-Transparent/TOPIC.md",
+        "mode": "100644",
+        "blob": "eb365c6bb135fcfd0db2813728397c46ee3db563",
+        "size": 32558,
+        "sha256": "af3e99204995b431ea79664e7f9a242301c01b7dd947aa7466bf3810cf537c12",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/132_Zachariasen-Zanotto-Pilkington-Why-Is-Glass-Transparent/production-status.md",
+        "mode": "100644",
+        "blob": "06487a7b125382156c984fb88f6654f92dd1a5ca",
+        "size": 3463,
+        "sha256": "bf73ba94441a10734fd366038c9b739b60b9d422ce39465deb071cc0bef6bdf3",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/132_Zachariasen-Zanotto-Pilkington-Why-Is-Glass-Transparent/status.json",
+        "mode": "100644",
+        "blob": "dd924a2c225547fe20fe40b1b700e0ab5dda52d7",
+        "size": 2045,
+        "sha256": "123a7afbad4265d09b4ce25888c6b3522cf5bdf07a349c42500d3a58ce6242ff",
+        "merged": false
+      }
+    ]
+  },
+  {
+    "pr": 739,
+    "disposition": "CLOSE_AFTER_RECORD",
+    "head": "3cb2234f426e84e75ab02b79d2e19d9154ecebcf",
+    "branch": "gemini/J3458-hos-134-135",
+    "base_branch": "main",
+    "base_sha": "8df589df1019838989fe48873ceb67e963dfeed8",
+    "diff_base": "8df589df1019838989fe48873ceb67e963dfeed8",
+    "tree": "7273f2960759004db1a8a0adbdcfac8b0a401866",
+    "tree_inventory_sha256": "edefb2b6911e97f8b529091c136aa1358b1a45e1634b3a791e8374c7b5d614c4",
+    "files": [
+      {
+        "path": "02_Video-Projects/134_Dirac-Anderson-Segre-What-Is-Antimatter/01_Script/episode_script_draft_v01.md",
+        "mode": "100644",
+        "blob": "dbbcb9dee384df4c3067224d60077b29f4bb8263",
+        "size": 2033,
+        "sha256": "6260fe3b439addf2093d3f155814c7942bc93efaeb8a4d8e6843f42364dfb55f",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/134_Dirac-Anderson-Segre-What-Is-Antimatter/02_Voiceover/README.md",
+        "mode": "100644",
+        "blob": "6a20602ffa03f133083b43f92cdbeed67f6d5cf0",
+        "size": 391,
+        "sha256": "a6f68ce06a3a64cbd983f6d70d387063a0640c30f107dc8011e98d9ae18181ab",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/134_Dirac-Anderson-Segre-What-Is-Antimatter/04_Generated-Clips/01_Raw/.gitkeep",
+        "mode": "100644",
+        "blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+        "size": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/134_Dirac-Anderson-Segre-What-Is-Antimatter/07_Edit-Project/.env.example",
+        "mode": "100644",
+        "blob": "a2ea8b0014fefa80c8d357cf8cb934fa8ca449f2",
+        "size": 81,
+        "sha256": "19441f72e7bb760407114028895accd4dc50a346f7dcdfa5cccfad3cc8ef73a1",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/134_Dirac-Anderson-Segre-What-Is-Antimatter/07_Edit-Project/parts/part-01_plates_v01.json",
+        "mode": "100644",
+        "blob": "e9f6aa08829f8872d550082b049a96ea6ab84372",
+        "size": 2834,
+        "sha256": "0d48ca96c29ce7f39c74b5283a6f41ce17b264e16842b333fa0026012e41309f",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/134_Dirac-Anderson-Segre-What-Is-Antimatter/08_Thumbnail/README.md",
+        "mode": "100644",
+        "blob": "c7c3126ec1dff806dff62dc557b2b76a54899013",
+        "size": 573,
+        "sha256": "affa66daf70fc04360a72222c09241d8439babf66ab1e18f9d505e75b8902ec8",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/134_Dirac-Anderson-Segre-What-Is-Antimatter/10_Shorts/README.md",
+        "mode": "100644",
+        "blob": "ea9c45cf9af7676d0bff19ebfb682e0779f45006",
+        "size": 1222,
+        "sha256": "352cb480af2042a8c95766b6776cafb4ac41c12d5baefe018a3926ba94d8fd87",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/134_Dirac-Anderson-Segre-What-Is-Antimatter/11_Upload-Package/PRE_BUILD_VIDIQ_AUDIT.md",
+        "mode": "100644",
+        "blob": "ecce2eb86cc3addb8905aaf0136812558ef93d56",
+        "size": 5817,
+        "sha256": "9f6d495a9bd23ae502a43c798347859f2fe4554f754cd787d4fd09c827d11a08",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/134_Dirac-Anderson-Segre-What-Is-Antimatter/11_Upload-Package/PRODUCTION_CHECKLIST_V2.md",
+        "mode": "100644",
+        "blob": "8087b4c6e2b2835453fc66fd63da9d861141e99f",
+        "size": 3073,
+        "sha256": "98cb2a10e64c3a5322493ef86f8f3aa25307b1e9462861f4c3568391377a9877",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/134_Dirac-Anderson-Segre-What-Is-Antimatter/11_Upload-Package/evidence_2026-11-24_neighbours.json",
+        "mode": "100644",
+        "blob": "21d3907364d4aabf01063154a7e13b0e32dd2ebe",
+        "size": 5436,
+        "sha256": "a508cd090e4ba95ef71e88076623958a44fa781a60576143b449572c6959c324",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/134_Dirac-Anderson-Segre-What-Is-Antimatter/11_Upload-Package/evidence_2026-11-24_public_search.json",
+        "mode": "100644",
+        "blob": "e470fec70599a42f48e01b641df4b15f7b20ff7c",
+        "size": 17020,
+        "sha256": "431fb9e6b8420a36119ce85f2ab0163ab3bd32266feeba08f849d028a5bedefb",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/134_Dirac-Anderson-Segre-What-Is-Antimatter/README.md",
+        "mode": "100644",
+        "blob": "14ee1be901dcc735e0271a3a28bd27b036cc1236",
+        "size": 689,
+        "sha256": "0ea4f4d0712d0fc6c0564dd73607edb906e237bdc6a1381310858dd9d4f57a0d",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/134_Dirac-Anderson-Segre-What-Is-Antimatter/TOPIC.md",
+        "mode": "100644",
+        "blob": "19f6e3b3cd4f5a2475638ce4f1ca7280218fd61c",
+        "size": 30554,
+        "sha256": "fa4ea9b44528e17f9fb8b1d2efbe0f54eeb5da0ee99cbc1c511b3bde659416b1",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/134_Dirac-Anderson-Segre-What-Is-Antimatter/production-status.md",
+        "mode": "100644",
+        "blob": "37189d5643aa2d48cb53e75446c8fcf97ecc8368",
+        "size": 1473,
+        "sha256": "96591b86eb43b045f460b0fb69b8bb5472b4b49ba0cd3400599512c0c62890a3",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/134_Dirac-Anderson-Segre-What-Is-Antimatter/status.json",
+        "mode": "100644",
+        "blob": "a5c8da90372770143557779d6f1c0b327de2caad",
+        "size": 1406,
+        "sha256": "0ecbb7a17f97f404b98d37a4e307fc943769e880baeda7a44ba3749fdefdb7be",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/135_Carnot-Clausius-Boltzmann-What-Is-Entropy/01_Script/episode_script_draft_v01.md",
+        "mode": "100644",
+        "blob": "dbbcb9dee384df4c3067224d60077b29f4bb8263",
+        "size": 2033,
+        "sha256": "6260fe3b439addf2093d3f155814c7942bc93efaeb8a4d8e6843f42364dfb55f",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/135_Carnot-Clausius-Boltzmann-What-Is-Entropy/02_Voiceover/README.md",
+        "mode": "100644",
+        "blob": "6a20602ffa03f133083b43f92cdbeed67f6d5cf0",
+        "size": 391,
+        "sha256": "a6f68ce06a3a64cbd983f6d70d387063a0640c30f107dc8011e98d9ae18181ab",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/135_Carnot-Clausius-Boltzmann-What-Is-Entropy/04_Generated-Clips/01_Raw/.gitkeep",
+        "mode": "100644",
+        "blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+        "size": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/135_Carnot-Clausius-Boltzmann-What-Is-Entropy/07_Edit-Project/.env.example",
+        "mode": "100644",
+        "blob": "a2ea8b0014fefa80c8d357cf8cb934fa8ca449f2",
+        "size": 81,
+        "sha256": "19441f72e7bb760407114028895accd4dc50a346f7dcdfa5cccfad3cc8ef73a1",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/135_Carnot-Clausius-Boltzmann-What-Is-Entropy/07_Edit-Project/parts/part-01_plates_v01.json",
+        "mode": "100644",
+        "blob": "e9f6aa08829f8872d550082b049a96ea6ab84372",
+        "size": 2834,
+        "sha256": "0d48ca96c29ce7f39c74b5283a6f41ce17b264e16842b333fa0026012e41309f",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/135_Carnot-Clausius-Boltzmann-What-Is-Entropy/08_Thumbnail/README.md",
+        "mode": "100644",
+        "blob": "c7c3126ec1dff806dff62dc557b2b76a54899013",
+        "size": 573,
+        "sha256": "affa66daf70fc04360a72222c09241d8439babf66ab1e18f9d505e75b8902ec8",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/135_Carnot-Clausius-Boltzmann-What-Is-Entropy/10_Shorts/README.md",
+        "mode": "100644",
+        "blob": "2b24abc443f9df6be676065cc60c5b21534f6db5",
+        "size": 1238,
+        "sha256": "6300670ae7e9581684420a0881481ee9309d3762b1baf03f0491e7ce29430bcc",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/135_Carnot-Clausius-Boltzmann-What-Is-Entropy/11_Upload-Package/PRE_BUILD_VIDIQ_AUDIT.md",
+        "mode": "100644",
+        "blob": "ecce2eb86cc3addb8905aaf0136812558ef93d56",
+        "size": 5817,
+        "sha256": "9f6d495a9bd23ae502a43c798347859f2fe4554f754cd787d4fd09c827d11a08",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/135_Carnot-Clausius-Boltzmann-What-Is-Entropy/11_Upload-Package/PRODUCTION_CHECKLIST_V2.md",
+        "mode": "100644",
+        "blob": "8087b4c6e2b2835453fc66fd63da9d861141e99f",
+        "size": 3073,
+        "sha256": "98cb2a10e64c3a5322493ef86f8f3aa25307b1e9462861f4c3568391377a9877",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/135_Carnot-Clausius-Boltzmann-What-Is-Entropy/11_Upload-Package/evidence_2026-11-24_neighbours.json",
+        "mode": "100644",
+        "blob": "39762855865b7077b011874e04ad6c15fd30f395",
+        "size": 11723,
+        "sha256": "032ddd4d22adf4232c14b9bee4af624be3ecf24404b12ba6b0e57a66d9b809af",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/135_Carnot-Clausius-Boltzmann-What-Is-Entropy/11_Upload-Package/evidence_2026-11-24_public_search.json",
+        "mode": "100644",
+        "blob": "9b1d123274e5113d5c9f45f7717ac98102ed7875",
+        "size": 17792,
+        "sha256": "96e3fe9e04f327977d6f29798c70283b503cf3ba79826851872a8068b2be15b3",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/135_Carnot-Clausius-Boltzmann-What-Is-Entropy/README.md",
+        "mode": "100644",
+        "blob": "e4e31adc6301f6d6ec1ee4f52ea7fee73db15a6f",
+        "size": 695,
+        "sha256": "044f3557d550a14eae60397fe0cfecbda6bfef3191b47b6acab7e6c9f513ad48",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/135_Carnot-Clausius-Boltzmann-What-Is-Entropy/TOPIC.md",
+        "mode": "100644",
+        "blob": "20c5e581be21a89d2d03294d952270fb197b3724",
+        "size": 29823,
+        "sha256": "a90fd77104e466a58ae6863c4235ded5e7573650cb96bec392d8928668a7a919",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/135_Carnot-Clausius-Boltzmann-What-Is-Entropy/production-status.md",
+        "mode": "100644",
+        "blob": "17ae62f7830fc6b4ae419bfb1f5dfc1481c75b63",
+        "size": 1480,
+        "sha256": "1930ba6d27ff6b4799c441985818eaa5ff3c0d41f41a24bdb5d80ce4a5fa6008",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/135_Carnot-Clausius-Boltzmann-What-Is-Entropy/status.json",
+        "mode": "100644",
+        "blob": "7ce3fec0056826c28529b1f664e53c465a1b4a8c",
+        "size": 1435,
+        "sha256": "7212c6fda50d67bc96654f08ca3ed91016e90cc3f7bac1dfd32276d56ca31408",
+        "merged": false
+      }
+    ]
+  },
+  {
+    "pr": 740,
+    "disposition": "RETAIN_OPEN_FIX",
+    "head": "5a48feebbc4057b8c7b1cdf76f9fa0673c3ac2c4",
+    "branch": "gemini/J3459",
+    "base_branch": "main",
+    "base_sha": "8df589df1019838989fe48873ceb67e963dfeed8",
+    "diff_base": "8df589df1019838989fe48873ceb67e963dfeed8",
+    "tree": "d7c90acd7a56aafce00911e209edc180a37c69fb",
+    "tree_inventory_sha256": "3220a758351efdb926d1b14ddbde7226573c03b79430ce32b05ade7fc7feb3cf",
+    "files": [
+      {
+        "path": "02_Video-Projects/134_Dirac-Anderson-Segre-What-Is-Antimatter/01_Script/episode_script_draft_v01.md",
+        "mode": "100644",
+        "blob": "dbbcb9dee384df4c3067224d60077b29f4bb8263",
+        "size": 2033,
+        "sha256": "6260fe3b439addf2093d3f155814c7942bc93efaeb8a4d8e6843f42364dfb55f",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/134_Dirac-Anderson-Segre-What-Is-Antimatter/02_Voiceover/README.md",
+        "mode": "100644",
+        "blob": "6a20602ffa03f133083b43f92cdbeed67f6d5cf0",
+        "size": 391,
+        "sha256": "a6f68ce06a3a64cbd983f6d70d387063a0640c30f107dc8011e98d9ae18181ab",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/134_Dirac-Anderson-Segre-What-Is-Antimatter/04_Generated-Clips/01_Raw/.gitkeep",
+        "mode": "100644",
+        "blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+        "size": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/134_Dirac-Anderson-Segre-What-Is-Antimatter/07_Edit-Project/.env.example",
+        "mode": "100644",
+        "blob": "a2ea8b0014fefa80c8d357cf8cb934fa8ca449f2",
+        "size": 81,
+        "sha256": "19441f72e7bb760407114028895accd4dc50a346f7dcdfa5cccfad3cc8ef73a1",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/134_Dirac-Anderson-Segre-What-Is-Antimatter/07_Edit-Project/parts/part-01_plates_v01.json",
+        "mode": "100644",
+        "blob": "e9f6aa08829f8872d550082b049a96ea6ab84372",
+        "size": 2834,
+        "sha256": "0d48ca96c29ce7f39c74b5283a6f41ce17b264e16842b333fa0026012e41309f",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/134_Dirac-Anderson-Segre-What-Is-Antimatter/08_Thumbnail/README.md",
+        "mode": "100644",
+        "blob": "c7c3126ec1dff806dff62dc557b2b76a54899013",
+        "size": 573,
+        "sha256": "affa66daf70fc04360a72222c09241d8439babf66ab1e18f9d505e75b8902ec8",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/134_Dirac-Anderson-Segre-What-Is-Antimatter/10_Shorts/README.md",
+        "mode": "100644",
+        "blob": "ea9c45cf9af7676d0bff19ebfb682e0779f45006",
+        "size": 1222,
+        "sha256": "352cb480af2042a8c95766b6776cafb4ac41c12d5baefe018a3926ba94d8fd87",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/134_Dirac-Anderson-Segre-What-Is-Antimatter/11_Upload-Package/PRE_BUILD_VIDIQ_AUDIT.md",
+        "mode": "100644",
+        "blob": "a0b338967113256572c55ead76d4398fba054a48",
+        "size": 10302,
+        "sha256": "c9c26184e1cd330f2e0588b39e168effec572828ca64455488dc82048b343d58",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/134_Dirac-Anderson-Segre-What-Is-Antimatter/11_Upload-Package/PRODUCTION_CHECKLIST_V2.md",
+        "mode": "100644",
+        "blob": "8087b4c6e2b2835453fc66fd63da9d861141e99f",
+        "size": 3073,
+        "sha256": "98cb2a10e64c3a5322493ef86f8f3aa25307b1e9462861f4c3568391377a9877",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/134_Dirac-Anderson-Segre-What-Is-Antimatter/11_Upload-Package/TOPIC_GO_NO_GO_SHEET.md",
+        "mode": "100644",
+        "blob": "95a94ac9d6158e9af6efe07eecd682e044c07f6a",
+        "size": 9163,
+        "sha256": "5bb204b92762f196438eaba4a4cdb387b67b39dab9ed660c3d5ac9570c6bb83d",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/134_Dirac-Anderson-Segre-What-Is-Antimatter/11_Upload-Package/TOPIC_OPPORTUNITY_SCORE.md",
+        "mode": "100644",
+        "blob": "946bb9e5a6d08f80dab9185a96bdadaba55654df",
+        "size": 7031,
+        "sha256": "8caaf712166179ff39a4d85c9d3979b35f3295d5f48ab7bb60edbdfb01c08587",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/134_Dirac-Anderson-Segre-What-Is-Antimatter/11_Upload-Package/evidence_2026-11-24_neighbours.json",
+        "mode": "100644",
+        "blob": "21d3907364d4aabf01063154a7e13b0e32dd2ebe",
+        "size": 5436,
+        "sha256": "a508cd090e4ba95ef71e88076623958a44fa781a60576143b449572c6959c324",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/134_Dirac-Anderson-Segre-What-Is-Antimatter/11_Upload-Package/evidence_2026-11-24_public_search.json",
+        "mode": "100644",
+        "blob": "cbed01f77f9e0e50573bab6b4d7290e6508db1f1",
+        "size": 18681,
+        "sha256": "3a7b60c8926ca4548e855c1145e3beafa05015f45e360b3149cca5b88b7fd890",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/134_Dirac-Anderson-Segre-What-Is-Antimatter/README.md",
+        "mode": "100644",
+        "blob": "9139ad0c1cd8cc83f95e5b7bb92321d10a2dfbe9",
+        "size": 933,
+        "sha256": "40ffc19edd6d01e5e8a888261b6e9202f3bd686c028ff078f573897a56fd3627",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/134_Dirac-Anderson-Segre-What-Is-Antimatter/TOPIC.md",
+        "mode": "100644",
+        "blob": "d0523e75bf200182a1b4b5c4ab46e769e84371d7",
+        "size": 34294,
+        "sha256": "78098e075b362485f6bb69690ec3f4f72e705620fbc026294338ee7e090b5bd9",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/134_Dirac-Anderson-Segre-What-Is-Antimatter/production-status.md",
+        "mode": "100644",
+        "blob": "52868bc945739f03da2028b38f7f05184d1b32b9",
+        "size": 1907,
+        "sha256": "9e074d1a895801366c88fe14d3366741b24829121cfd454a6885a1ee249f88a8",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/134_Dirac-Anderson-Segre-What-Is-Antimatter/status.json",
+        "mode": "100644",
+        "blob": "c51176be8071cac4c884bba3c2584927c62661ba",
+        "size": 1518,
+        "sha256": "3888646b96949e80987e03bde7521d86a66c29237993ab56dab937dc3c09d168",
+        "merged": false
+      }
+    ]
+  },
+  {
+    "pr": 741,
+    "disposition": "RETAIN_OPEN_FIX",
+    "head": "1252e67f70ec40fb79642c561fb57254993925b5",
+    "branch": "macbook/J3460",
+    "base_branch": "main",
+    "base_sha": "8df589df1019838989fe48873ceb67e963dfeed8",
+    "diff_base": "8df589df1019838989fe48873ceb67e963dfeed8",
+    "tree": "db5716d38bda8654849e6ac72a508e6f6f860c80",
+    "tree_inventory_sha256": "10c116916378ee69c66bd2f16aec3ff264cce8d2a20ebf9a7054be7bb35a6eda",
+    "files": [
+      {
+        "path": "02_Video-Projects/135_Carnot-Clausius-Boltzmann-What-Is-Entropy/01_Script/episode_script_draft_v01.md",
+        "mode": "100644",
+        "blob": "dbbcb9dee384df4c3067224d60077b29f4bb8263",
+        "size": 2033,
+        "sha256": "6260fe3b439addf2093d3f155814c7942bc93efaeb8a4d8e6843f42364dfb55f",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/135_Carnot-Clausius-Boltzmann-What-Is-Entropy/02_Voiceover/README.md",
+        "mode": "100644",
+        "blob": "6a20602ffa03f133083b43f92cdbeed67f6d5cf0",
+        "size": 391,
+        "sha256": "a6f68ce06a3a64cbd983f6d70d387063a0640c30f107dc8011e98d9ae18181ab",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/135_Carnot-Clausius-Boltzmann-What-Is-Entropy/04_Generated-Clips/01_Raw/.gitkeep",
+        "mode": "100644",
+        "blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+        "size": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/135_Carnot-Clausius-Boltzmann-What-Is-Entropy/07_Edit-Project/.env.example",
+        "mode": "100644",
+        "blob": "a2ea8b0014fefa80c8d357cf8cb934fa8ca449f2",
+        "size": 81,
+        "sha256": "19441f72e7bb760407114028895accd4dc50a346f7dcdfa5cccfad3cc8ef73a1",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/135_Carnot-Clausius-Boltzmann-What-Is-Entropy/07_Edit-Project/parts/part-01_plates_v01.json",
+        "mode": "100644",
+        "blob": "e9f6aa08829f8872d550082b049a96ea6ab84372",
+        "size": 2834,
+        "sha256": "0d48ca96c29ce7f39c74b5283a6f41ce17b264e16842b333fa0026012e41309f",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/135_Carnot-Clausius-Boltzmann-What-Is-Entropy/08_Thumbnail/README.md",
+        "mode": "100644",
+        "blob": "c7c3126ec1dff806dff62dc557b2b76a54899013",
+        "size": 573,
+        "sha256": "affa66daf70fc04360a72222c09241d8439babf66ab1e18f9d505e75b8902ec8",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/135_Carnot-Clausius-Boltzmann-What-Is-Entropy/10_Shorts/README.md",
+        "mode": "100644",
+        "blob": "2b24abc443f9df6be676065cc60c5b21534f6db5",
+        "size": 1238,
+        "sha256": "6300670ae7e9581684420a0881481ee9309d3762b1baf03f0491e7ce29430bcc",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/135_Carnot-Clausius-Boltzmann-What-Is-Entropy/11_Upload-Package/PRE_BUILD_VIDIQ_AUDIT.md",
+        "mode": "100644",
+        "blob": "a9f5f49dc4db99fd3ccfea3268a597ef681cfca0",
+        "size": 10345,
+        "sha256": "8cc0973d8fdd1c5ef335927234d3d6c6aa2759f6a7f464c43b8650b951fe16d4",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/135_Carnot-Clausius-Boltzmann-What-Is-Entropy/11_Upload-Package/PRODUCTION_CHECKLIST_V2.md",
+        "mode": "100644",
+        "blob": "8087b4c6e2b2835453fc66fd63da9d861141e99f",
+        "size": 3073,
+        "sha256": "98cb2a10e64c3a5322493ef86f8f3aa25307b1e9462861f4c3568391377a9877",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/135_Carnot-Clausius-Boltzmann-What-Is-Entropy/11_Upload-Package/TOPIC_GO_NO_GO_SHEET.md",
+        "mode": "100644",
+        "blob": "cef0368297c30976e9b2120864d322a813298389",
+        "size": 14996,
+        "sha256": "80c61b0188e184596ea46d79a4b11f7889d517eb82fa35657f8a8fb083b26d19",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/135_Carnot-Clausius-Boltzmann-What-Is-Entropy/11_Upload-Package/TOPIC_OPPORTUNITY_SCORE.md",
+        "mode": "100644",
+        "blob": "8aabd2527fc94fa138c7625383756cc7fcd6664d",
+        "size": 9297,
+        "sha256": "bab075334c73aac9ef85a76931901f2950db1fc78333888a0d39cd6c7ac8578e",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/135_Carnot-Clausius-Boltzmann-What-Is-Entropy/11_Upload-Package/evidence_2026-11-24_neighbours.json",
+        "mode": "100644",
+        "blob": "39762855865b7077b011874e04ad6c15fd30f395",
+        "size": 11723,
+        "sha256": "032ddd4d22adf4232c14b9bee4af624be3ecf24404b12ba6b0e57a66d9b809af",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/135_Carnot-Clausius-Boltzmann-What-Is-Entropy/11_Upload-Package/evidence_2026-11-24_public_search.json",
+        "mode": "100644",
+        "blob": "9b1d123274e5113d5c9f45f7717ac98102ed7875",
+        "size": 17792,
+        "sha256": "96e3fe9e04f327977d6f29798c70283b503cf3ba79826851872a8068b2be15b3",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/135_Carnot-Clausius-Boltzmann-What-Is-Entropy/README.md",
+        "mode": "100644",
+        "blob": "50576fd0e5e95f0948c4d747c058bb41d8a59317",
+        "size": 891,
+        "sha256": "980e5ae984d9861129a8ee4291ca84b945fe4efb87988891850df9b8754e3b31",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/135_Carnot-Clausius-Boltzmann-What-Is-Entropy/TOPIC.md",
+        "mode": "100644",
+        "blob": "a8d6d0ab0b7c87236fc6b6d49c4698a881462b26",
+        "size": 33054,
+        "sha256": "a349ee1260173b60ab823731be5416f39b8274583a9570d5d0254c85b3468819",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/135_Carnot-Clausius-Boltzmann-What-Is-Entropy/production-status.md",
+        "mode": "100644",
+        "blob": "12119ea16a9d3da2262ca3c97a7b7f120d31f783",
+        "size": 1725,
+        "sha256": "366e6f79c24465ba21e1baea3d005c08309d59b31e6527d471a19d60cb03a745",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/135_Carnot-Clausius-Boltzmann-What-Is-Entropy/status.json",
+        "mode": "100644",
+        "blob": "6bacd6bc7090b24ac23c9fd3aa2365d7f06120e7",
+        "size": 1724,
+        "sha256": "1eda64d3379e80925b2f833de3889a15efde8476634f1d509a5bea7143ffc865",
+        "merged": false
+      }
+    ]
+  }
+]

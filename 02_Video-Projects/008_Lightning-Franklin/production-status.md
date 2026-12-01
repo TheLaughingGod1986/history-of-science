@@ -545,3 +545,46 @@ ALL CHECKS PASS
   Coverage totals: 80 audited HOS video(s) (44 public; channel statistics.videoCount=44).
   ```
 - **External evidence (outside git):** `/Users/benjaminoats/_desk/J3880/` (`studio_receipt.json`, `pin_receipt.json`, `pin_verify_receipt.json`, `pin_diag_receipt.json`, `get_comments_inspect.json`, `perform_pin_body.json`, `before/*.png`, `after/*.png`, `after/channel_audit_after.txt`, `after/api_readback_after.json`).
+
+## J3649 Post-publish Shorts Related video links & Title+Thumb T&C read-back (26 Nov 2026, Gemini worker)
+
+- **Authority & scope:** Queue job `J3649` (`ref: J3500`, `kind: studio`, £0, no spend, no upload/schedule/privacy/retitle changes). Completed at `2026-11-26T18:22Z` (after `YqCWYlv_LCY` went Public at Thu 26 Nov 18:00 UK, before Short A airs Fri 27 Nov 11:30 UK).
+- **Long `YqCWYlv_LCY` (*Benjamin Franklin's Kite Experiment Explained*) Studio read-back (CDP 9460, `@HistoryOfScienceYT`):**
+  - `Visibility: Public`; `No, it's not Made for Kids` (`aria-checked="true"`); `Altered content: Yes` (`aria-checked="true"`).
+  - **2-way Title + Thumbnail Test & Compare (`A/B test report`):** confirmed switched from `Ineligible` to **`Test running…`** (`Estimated time remaining: 13 days 23 hours…`), visually verified with both arms intact:
+    - Arm 1: *Benjamin Franklin's Kite Experiment Explained* + Thumb A (`THE KEY SPARKED`)
+    - Arm 2: *Why Did Franklin Fly a Kite in a Storm?* + Thumb B (`NO BOLT STRUCK`)
+- **Shorts Related video linking & post-save read-back (CDP 9460, reload-verified):**
+  - **Short A v04 `__UtUYdEUwg`** (*Why Was Franklin's Kite Experiment So Dangerous?*, `Scheduled` Fri 27 Nov 11:30 UK): `Related video` changed from `None` → **`Benjamin Franklin's Kite Experiment Explained`** (`YqCWYlv_LCY`), saved (`Save` disabled on reload). Re-verified after save: `No, it's not Made for Kids` (`aria-checked="true"`), `Altered content: Yes` (`aria-checked="true"`), `Visibility: Scheduled`.
+  - **Short C v07 `4sYTV_rQcqs`** (*How Does a Lightning Rod Work?*, `Scheduled` Sun 29 Nov 11:30 UK): `Related video` changed from `None` → **`Benjamin Franklin's Kite Experiment Explained`** (`YqCWYlv_LCY`), saved (`Save` disabled on reload). Re-verified after save: `No, it's not Made for Kids` (`aria-checked="true"`), `Altered content: Yes` (`aria-checked="true"`), `Visibility: Scheduled`.
+- **Post-Studio channel audit (`npm run channel:audit -- --write-live`, `00_Brand/Channel-Setup/audits/LIVE_VIDEOS.json` refreshed):**
+  ```text
+  PASS  long  YqCWYlv_LCY  public  Benjamin Franklin's Kite Experiment Explained
+  PASS  Short __UtUYdEUwg  private 2026-11-27 11:30 UK  Why Was Franklin's Kite Experiment So Dangerous?
+  PASS  Short 4sYTV_rQcqs  private 2026-11-29 11:30 UK  How Does a Lightning Rod Work?
+  75 videos, 0 errors.
+  ```
+
+
+## 28 Nov 2026 — J4053 end-screen update & verification (`YqCWYlv_LCY`, Gemini covering)
+
+- **Authority:** Elected Acting Chief Codex ruling on `J4052` (PR #826, 28 Nov 2026) and queue job `J4053`. £0 spend, no public `/watch` or `/shorts` pages opened. Supersedes playlist-only end-screen plan only; upload manifest, title, description, captions, Info cards, visibility, Test & Compare, media, and Buffer untouched.
+- **Studio change (CDP `9460`, `UCXp7HkBIl1LgaznXuZHJyRg`, `reuse_page`, `desk-lock studio`):**
+  - **Before (`2026-11-28T22:15:44Z`):** `startMs 519625` (`8:39:15–8:59:15`, `20000 ms`), Playlist `PLEbpfUzWzcXU` (`17709380569483481576`, top-left) + Subscribe (`17709380569483481447`, top-right). Final-20s preview (`520s–538.5s`) confirmed zero cream-card text or teach labels.
+  - **After (`savedUtc 22:23:09Z`, reload verified `22:23:16Z`/`22:23:20Z`):** Added fixed Video **`GHZDsiH7L7A`** (*What's Inside an Atom? Mostly Empty Space*, element `10641360598926817722`, `durationMs 20000`, `left 0.6544, top 0.5245`), preserving Playlist and Subscribe (`startMs 519625`, `20000 ms`).
+  - **Post-reload Studio metadata (`22:23:16Z`):** `Visibility = Public`, `Not Made for Kids = true`, `Altered content = Yes`, `Paid promotion = No`, `View test report` (Test & Compare) intact; zero test-reset prompts.
+- **Checks & evidence:** Pre-change `npm run lint:package` PASS; post-Studio `npm run channel:audit` PASS (`80 videos, 0 errors`). Full sanitized receipts and screenshots: `00_Brand/Channel-Setup/audits/live_fixes/2026-11-28_J4053.md`, `2026-11-28_J4053_receipts.json`, and `j4053_screenshots/`.
+
+## J3814 — Short s04 cover archive (26 Nov 2026)
+
+Reconstructed frame 0 archived on the NAS with separate `COVER_ARCHIVE_RECEIPT_J3814.json` and `COVER_ARCHIVE_J3814.md` in the s04 upload-package folder. The uploaded JPEG was unavailable; no byte-identity claim. Portrait and centre-crop previews reviewed; centre crop clips the caption. Uploaded manifest/master and the recorded 1 Dec 11:30Z schedule unchanged. No publishing hold or external state changes.
+
+Validation output:
+```text
+PASS — all three durable artifact hashes verified against receipt
+PASS — uploaded PACKAGE_MANIFEST.json hash unchanged
+-- package-lint: PASS
+ALL CHECKS PASS
+```
+
+Preview tools completed: `thumb_preview.py short`; `style_sheet.py short` (1 new vs 8 live short references). This is archival still evidence, not a new packaging or motion approval.
