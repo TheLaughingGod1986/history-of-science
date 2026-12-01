@@ -17,7 +17,7 @@ copies already downloaded or retained elsewhere.
 Evidence to attach through the private support channel:
 - Completed rewrite date and verification report: [fill after rewrite]
 - First changed commits / old-to-new commit map: [attach after rewrite]
-- Affected old commit and pull-request links: [attach private inventory]
+- Affected old commit and pull-request links: [attach private inventory; 30 Nov fresh backup holds 906 pull-request refs and 3,300 commits, all rewritten in rehearsal]
 - Branch/tag scan and current-main verification: [attach after rewrite]
 
 Please let me know what additional evidence is required and what cached or
