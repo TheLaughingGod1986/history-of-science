@@ -48,20 +48,15 @@
       "note": "LOCKED by Acting Chief (gemini, J3677 KEEP, 2026-11-25; HOS PR #767 merged ab25f2de): 10_Shorts/SHORTS_SCRIPTS_v02.md (sha256 e1df5d81..., S01 42w / 44c & S02 42w / 58c = 16.4-16.8s speech inside Ben 19 Nov 16-19s house rule; 0 collisions; S02 overlay '2.5m SHIFT ≈ 10KT' <=4 tokens + §2.6 edit ink)"
     },
     "shorts_vo": {
-      "state": "doing",
+      "state": "done",
       "due": "2026-12-05",
       "owner": "Chief",
       "since": "2026-12-01",
-      "underway": false,
-      "waiting": "Non-producer Chief (Claude/Codex) final VO PASS & PR #798 merge on hos_136_short_S01_v02_s3splice_tight (18.80 s, vo_check PASS, Scribe 95.35% PASS) and already-KEEP hos_136_short_S02_v02_tight (18.74 s, vo_check PASS)",
       "steps": [
         2,
         2
       ],
-      "steps_unit": "Shorts ready for Chief PASS & merge (S02 KEEP; S01 sentence-3 splice vo_check & Scribe PASS)",
-      "left": "about 10 minutes (Chief PR #798 merge & PASS)",
-      "eta": "2026-12-02",
-      "note": "J3679 (26 Nov) + J3781 (1 Dec, Claude 09:50Z ruling: S02 KEEP, S01 RETAKE sentence 3 only): bounded 80-char pickup s3_pickup_v01 rejected ('Betha...prove', 37 cr); spliced S01 sentence 3 from v02 ('Bethe and Konopinski') + v02b ('proved radiation...', +1.2 dB) into hos_136_short_S01_v02_s3splice_tight (18.80 s, -20.0 LUFS, atempo 1.00, vo_check PASS 0 diffs, Scribe v2 95.35% PASS, direct audio_input listen seamless); 14/14 NAS WAV/MP3 preserved & verified; parked for non-producer Chief merge of PR #798."
+      "note": "Claude acting Chief PASS 1 Dec 2026 (J3781): HOS PR #798 merged. S01 hos_136_short_S01_v02_s3splice_tight PASS; S02 hos_136_short_S02_v02_tight KEEP. Prior: J3679 (26 Nov) + J3781 (1 Dec, Claude 09:50Z ruling: S02 KEEP, S01 RETAKE sentence 3 only): bounded 80-char pickup s3_pickup_v01 rejected ('Betha...prove', 37 cr); spliced S01 sentence 3 from v02 ('Bethe and Konopinski') + v02b ('proved radiation...', +1.2 dB) into hos_136_short_S01_v02_s3splice_tight (18.80 s, -20.0 LUFS, atempo 1.00, vo_check PASS 0 diffs, Scribe v2 95.35% PASS, direct audio_inp"
     },
     "picture": {
       "state": "todo",
