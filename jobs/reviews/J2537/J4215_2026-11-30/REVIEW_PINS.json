@@ -1,0 +1,563 @@
+[
+  {
+    "pr": 658,
+    "head": "7780d72740804437cd4625100bc90b3efc152d54",
+    "branch": "macbook/J3099",
+    "diff_base": "19a664dd1ebadd0fbd26b792c426805ca3093d9d",
+    "tree_oid": "9bc36cc41fc6cdc05b706f8f20bd3a5747ff4157",
+    "tree_inventory_sha256": "838956c69888d9fde774885033bc39db339a44340e50cb49934350b69836d497",
+    "changed_files": [
+      {
+        "path": "00_Brand/Channel-Setup/audits/live_fixes/2026-11-19.md",
+        "mode": "100644",
+        "blob_oid": "5900b87090f5c395d8fbd4c69bcb783da21eeb4e",
+        "sha256": "7802f1e3234b32c1185d49020a7c0b7e36739b7eebdefff74cf2e3527c1a10b3",
+        "bytes": 28108
+      }
+    ]
+  },
+  {
+    "pr": 659,
+    "head": "903396221ab9bf4a2326ba9505c727b362df4184",
+    "branch": "macbook/J3097",
+    "diff_base": "ae6ad0c1da7aef3e0ca0d38d091dc1c589d3db2e",
+    "tree_oid": "7204ae24156d18a0875a379aba916c0eb5b62a89",
+    "tree_inventory_sha256": "064843ab5f05609f896e6f33138b33d9b5b907e1e265fc0e56cf0876fe8baa18",
+    "changed_files": [
+      {
+        "path": "02_Video-Projects/120_Stensen-Darwin-Frey-Sobel-Why-Do-We-Cry/01_Script/episode_script_draft_v01.md",
+        "mode": "100644",
+        "blob_oid": "dbbcb9dee384df4c3067224d60077b29f4bb8263",
+        "sha256": "6260fe3b439addf2093d3f155814c7942bc93efaeb8a4d8e6843f42364dfb55f",
+        "bytes": 2033
+      },
+      {
+        "path": "02_Video-Projects/120_Stensen-Darwin-Frey-Sobel-Why-Do-We-Cry/02_Voiceover/README.md",
+        "mode": "100644",
+        "blob_oid": "6a20602ffa03f133083b43f92cdbeed67f6d5cf0",
+        "sha256": "a6f68ce06a3a64cbd983f6d70d387063a0640c30f107dc8011e98d9ae18181ab",
+        "bytes": 391
+      },
+      {
+        "path": "02_Video-Projects/120_Stensen-Darwin-Frey-Sobel-Why-Do-We-Cry/04_Generated-Clips/01_Raw/.gitkeep",
+        "mode": "100644",
+        "blob_oid": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "bytes": 0
+      },
+      {
+        "path": "02_Video-Projects/120_Stensen-Darwin-Frey-Sobel-Why-Do-We-Cry/07_Edit-Project/.env.example",
+        "mode": "100644",
+        "blob_oid": "a2ea8b0014fefa80c8d357cf8cb934fa8ca449f2",
+        "sha256": "19441f72e7bb760407114028895accd4dc50a346f7dcdfa5cccfad3cc8ef73a1",
+        "bytes": 81
+      },
+      {
+        "path": "02_Video-Projects/120_Stensen-Darwin-Frey-Sobel-Why-Do-We-Cry/07_Edit-Project/parts/part-01_plates_v01.json",
+        "mode": "100644",
+        "blob_oid": "e9f6aa08829f8872d550082b049a96ea6ab84372",
+        "sha256": "0d48ca96c29ce7f39c74b5283a6f41ce17b264e16842b333fa0026012e41309f",
+        "bytes": 2834
+      },
+      {
+        "path": "02_Video-Projects/120_Stensen-Darwin-Frey-Sobel-Why-Do-We-Cry/08_Thumbnail/README.md",
+        "mode": "100644",
+        "blob_oid": "c7c3126ec1dff806dff62dc557b2b76a54899013",
+        "sha256": "affa66daf70fc04360a72222c09241d8439babf66ab1e18f9d505e75b8902ec8",
+        "bytes": 573
+      },
+      {
+        "path": "02_Video-Projects/120_Stensen-Darwin-Frey-Sobel-Why-Do-We-Cry/10_Shorts/README.md",
+        "mode": "100644",
+        "blob_oid": "b617a4bfd1ec93e581b3658bb37ad0a0bfd9a299",
+        "sha256": "79cad1b576ffbbe639c2fc664d7d458711d0aa5daad9a8df18ef827b941a1ecb",
+        "bytes": 1697
+      },
+      {
+        "path": "02_Video-Projects/120_Stensen-Darwin-Frey-Sobel-Why-Do-We-Cry/11_Upload-Package/PRE_BUILD_VIDIQ_AUDIT.md",
+        "mode": "100644",
+        "blob_oid": "304f0ae4cac0a90380002701c51df63df4b668d0",
+        "sha256": "d96f8bec03f2c6e1fd93e40cf3873196ad36ac14c222a33b5160a5dde155a85a",
+        "bytes": 9214
+      },
+      {
+        "path": "02_Video-Projects/120_Stensen-Darwin-Frey-Sobel-Why-Do-We-Cry/11_Upload-Package/PRODUCTION_CHECKLIST_V2.md",
+        "mode": "100644",
+        "blob_oid": "8087b4c6e2b2835453fc66fd63da9d861141e99f",
+        "sha256": "98cb2a10e64c3a5322493ef86f8f3aa25307b1e9462861f4c3568391377a9877",
+        "bytes": 3073
+      },
+      {
+        "path": "02_Video-Projects/120_Stensen-Darwin-Frey-Sobel-Why-Do-We-Cry/11_Upload-Package/evidence_2026-11-19_neighbours.json",
+        "mode": "100644",
+        "blob_oid": "4e7bd99b4589bff251683d0e70a33025782f647d",
+        "sha256": "fa52420740201a26edfb8904c5139a44c106b7f8dc897fc0e377645ba0b7709c",
+        "bytes": 5439
+      },
+      {
+        "path": "02_Video-Projects/120_Stensen-Darwin-Frey-Sobel-Why-Do-We-Cry/11_Upload-Package/evidence_2026-11-19_public_search.json",
+        "mode": "100644",
+        "blob_oid": "675374cd0bc75f9cc173041d6d979cecbd46a3e9",
+        "sha256": "3beecd77fb9033510befd250bd826a882fbf50862248604dd2161d660fa863f0",
+        "bytes": 17022
+      },
+      {
+        "path": "02_Video-Projects/120_Stensen-Darwin-Frey-Sobel-Why-Do-We-Cry/README.md",
+        "mode": "100644",
+        "blob_oid": "2e920c0642adf84efdef98495acd9d173cb8a4d4",
+        "sha256": "b26fb53372714805a5a660ddd126bdfae306033cd9eaccc2b6c4b90cfda0ad7a",
+        "bytes": 1946
+      },
+      {
+        "path": "02_Video-Projects/120_Stensen-Darwin-Frey-Sobel-Why-Do-We-Cry/TOPIC.md",
+        "mode": "100644",
+        "blob_oid": "dd542b37c8da90cdc54563a9befa27a2b735d946",
+        "sha256": "db9681b34f5d9f8a846d8dc1a1407290823890080092cb51bd0d688f93805ba7",
+        "bytes": 31895
+      },
+      {
+        "path": "02_Video-Projects/120_Stensen-Darwin-Frey-Sobel-Why-Do-We-Cry/production-status.md",
+        "mode": "100644",
+        "blob_oid": "a19cacc923dda8a65a167337c73eddb7bd273769",
+        "sha256": "141ce0056b7cc1806716f121a856310a6866b89ffb5c216d4bdaaf99cfa8608e",
+        "bytes": 6844
+      },
+      {
+        "path": "02_Video-Projects/120_Stensen-Darwin-Frey-Sobel-Why-Do-We-Cry/status.json",
+        "mode": "100644",
+        "blob_oid": "2c46d7c469c1aaa9a656cc79676cfe7170a4748d",
+        "sha256": "a39b0e80b9adcd513eebb2eabf4083b555336f9014033430888b524c7fd8d551",
+        "bytes": 1356
+      },
+      {
+        "path": "02_Video-Projects/121_Owen-Remmers-Muggenthaler-Herbst-Why-Do-Cats-Purr/01_Script/episode_script_draft_v01.md",
+        "mode": "100644",
+        "blob_oid": "dbbcb9dee384df4c3067224d60077b29f4bb8263",
+        "sha256": "6260fe3b439addf2093d3f155814c7942bc93efaeb8a4d8e6843f42364dfb55f",
+        "bytes": 2033
+      },
+      {
+        "path": "02_Video-Projects/121_Owen-Remmers-Muggenthaler-Herbst-Why-Do-Cats-Purr/02_Voiceover/README.md",
+        "mode": "100644",
+        "blob_oid": "6a20602ffa03f133083b43f92cdbeed67f6d5cf0",
+        "sha256": "a6f68ce06a3a64cbd983f6d70d387063a0640c30f107dc8011e98d9ae18181ab",
+        "bytes": 391
+      },
+      {
+        "path": "02_Video-Projects/121_Owen-Remmers-Muggenthaler-Herbst-Why-Do-Cats-Purr/04_Generated-Clips/01_Raw/.gitkeep",
+        "mode": "100644",
+        "blob_oid": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "bytes": 0
+      },
+      {
+        "path": "02_Video-Projects/121_Owen-Remmers-Muggenthaler-Herbst-Why-Do-Cats-Purr/07_Edit-Project/.env.example",
+        "mode": "100644",
+        "blob_oid": "a2ea8b0014fefa80c8d357cf8cb934fa8ca449f2",
+        "sha256": "19441f72e7bb760407114028895accd4dc50a346f7dcdfa5cccfad3cc8ef73a1",
+        "bytes": 81
+      },
+      {
+        "path": "02_Video-Projects/121_Owen-Remmers-Muggenthaler-Herbst-Why-Do-Cats-Purr/07_Edit-Project/parts/part-01_plates_v01.json",
+        "mode": "100644",
+        "blob_oid": "e9f6aa08829f8872d550082b049a96ea6ab84372",
+        "sha256": "0d48ca96c29ce7f39c74b5283a6f41ce17b264e16842b333fa0026012e41309f",
+        "bytes": 2834
+      },
+      {
+        "path": "02_Video-Projects/121_Owen-Remmers-Muggenthaler-Herbst-Why-Do-Cats-Purr/08_Thumbnail/README.md",
+        "mode": "100644",
+        "blob_oid": "c7c3126ec1dff806dff62dc557b2b76a54899013",
+        "sha256": "affa66daf70fc04360a72222c09241d8439babf66ab1e18f9d505e75b8902ec8",
+        "bytes": 573
+      },
+      {
+        "path": "02_Video-Projects/121_Owen-Remmers-Muggenthaler-Herbst-Why-Do-Cats-Purr/10_Shorts/README.md",
+        "mode": "100644",
+        "blob_oid": "b617a4bfd1ec93e581b3658bb37ad0a0bfd9a299",
+        "sha256": "79cad1b576ffbbe639c2fc664d7d458711d0aa5daad9a8df18ef827b941a1ecb",
+        "bytes": 1697
+      },
+      {
+        "path": "02_Video-Projects/121_Owen-Remmers-Muggenthaler-Herbst-Why-Do-Cats-Purr/11_Upload-Package/PRE_BUILD_VIDIQ_AUDIT.md",
+        "mode": "100644",
+        "blob_oid": "f3ce1149aa534933537f6f65491a6f34c953a971",
+        "sha256": "21cc089aef804e7f79fbfcd1dd450fb90083eefbdb88919619aa2183acb858b9",
+        "bytes": 8767
+      },
+      {
+        "path": "02_Video-Projects/121_Owen-Remmers-Muggenthaler-Herbst-Why-Do-Cats-Purr/11_Upload-Package/PRODUCTION_CHECKLIST_V2.md",
+        "mode": "100644",
+        "blob_oid": "8087b4c6e2b2835453fc66fd63da9d861141e99f",
+        "sha256": "98cb2a10e64c3a5322493ef86f8f3aa25307b1e9462861f4c3568391377a9877",
+        "bytes": 3073
+      },
+      {
+        "path": "02_Video-Projects/121_Owen-Remmers-Muggenthaler-Herbst-Why-Do-Cats-Purr/11_Upload-Package/evidence_2026-11-19_neighbours.json",
+        "mode": "100644",
+        "blob_oid": "a3f9370fc0783b45d7013eafda1df6d0900b5b70",
+        "sha256": "d6664ad8cb670e6c1a63323c4206c50d5df5ec51ef009e7d861dc5cdafdf2a92",
+        "bytes": 3553
+      },
+      {
+        "path": "02_Video-Projects/121_Owen-Remmers-Muggenthaler-Herbst-Why-Do-Cats-Purr/11_Upload-Package/evidence_2026-11-19_public_search.json",
+        "mode": "100644",
+        "blob_oid": "145e6d73099dddd22cf82a1b869bd7bcce5288fa",
+        "sha256": "b01a587bf2404de014c0a92a785c7a2b9e34213677f4683f445d32f049484fc9",
+        "bytes": 13059
+      },
+      {
+        "path": "02_Video-Projects/121_Owen-Remmers-Muggenthaler-Herbst-Why-Do-Cats-Purr/README.md",
+        "mode": "100644",
+        "blob_oid": "d3a76db99c93b245c8f06052442d9e35bca8931a",
+        "sha256": "09dcc0dfbaf82faf700ac56f660de69744335c819f23204410f0ae1744e10f4e",
+        "bytes": 1628
+      },
+      {
+        "path": "02_Video-Projects/121_Owen-Remmers-Muggenthaler-Herbst-Why-Do-Cats-Purr/TOPIC.md",
+        "mode": "100644",
+        "blob_oid": "be61a5341965dd6a371c87af7e22a4dcba90b4cc",
+        "sha256": "9fefe5ce26532ee0f3d80b87617c1f04ce1a6c4d4e9a5b2f84d5c59676656453",
+        "bytes": 31552
+      },
+      {
+        "path": "02_Video-Projects/121_Owen-Remmers-Muggenthaler-Herbst-Why-Do-Cats-Purr/production-status.md",
+        "mode": "100644",
+        "blob_oid": "e4bb283fb7a1ffc6943b623a5dd57201fd5616fb",
+        "sha256": "41c5aa7944112ce31a8529d8cf97470f0bfe2611b45ac74079ce157f05c9df15",
+        "bytes": 6730
+      },
+      {
+        "path": "02_Video-Projects/121_Owen-Remmers-Muggenthaler-Herbst-Why-Do-Cats-Purr/status.json",
+        "mode": "100644",
+        "blob_oid": "b0317344b55d754d9ffefee5f94feab65cac842e",
+        "sha256": "0ab5d261d4072f663caf4d073c9ca2f206637f69a4721aadc4219dc224e60fbf",
+        "bytes": 1328
+      }
+    ]
+  },
+  {
+    "pr": 660,
+    "head": "904015903bab8e61b92f2847bc6b4dd269cc6d02",
+    "branch": "gemini/J3101",
+    "diff_base": "ae6ad0c1da7aef3e0ca0d38d091dc1c589d3db2e",
+    "tree_oid": "3164f6563592a5918a09c328ba765accfeb097e1",
+    "tree_inventory_sha256": "d95cbc4b89a3e6169c739397c95270d2785b9d1530784d14effa2b2b2595bc92",
+    "changed_files": [
+      {
+        "path": "02_Video-Projects/120_Stensen-Darwin-Frey-Sobel-Why-Do-We-Cry/01_Script/episode_script_draft_v01.md",
+        "mode": "100644",
+        "blob_oid": "dbbcb9dee384df4c3067224d60077b29f4bb8263",
+        "sha256": "6260fe3b439addf2093d3f155814c7942bc93efaeb8a4d8e6843f42364dfb55f",
+        "bytes": 2033
+      },
+      {
+        "path": "02_Video-Projects/120_Stensen-Darwin-Frey-Sobel-Why-Do-We-Cry/02_Voiceover/README.md",
+        "mode": "100644",
+        "blob_oid": "6a20602ffa03f133083b43f92cdbeed67f6d5cf0",
+        "sha256": "a6f68ce06a3a64cbd983f6d70d387063a0640c30f107dc8011e98d9ae18181ab",
+        "bytes": 391
+      },
+      {
+        "path": "02_Video-Projects/120_Stensen-Darwin-Frey-Sobel-Why-Do-We-Cry/04_Generated-Clips/01_Raw/.gitkeep",
+        "mode": "100644",
+        "blob_oid": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "bytes": 0
+      },
+      {
+        "path": "02_Video-Projects/120_Stensen-Darwin-Frey-Sobel-Why-Do-We-Cry/07_Edit-Project/.env.example",
+        "mode": "100644",
+        "blob_oid": "a2ea8b0014fefa80c8d357cf8cb934fa8ca449f2",
+        "sha256": "19441f72e7bb760407114028895accd4dc50a346f7dcdfa5cccfad3cc8ef73a1",
+        "bytes": 81
+      },
+      {
+        "path": "02_Video-Projects/120_Stensen-Darwin-Frey-Sobel-Why-Do-We-Cry/07_Edit-Project/parts/part-01_plates_v01.json",
+        "mode": "100644",
+        "blob_oid": "e9f6aa08829f8872d550082b049a96ea6ab84372",
+        "sha256": "0d48ca96c29ce7f39c74b5283a6f41ce17b264e16842b333fa0026012e41309f",
+        "bytes": 2834
+      },
+      {
+        "path": "02_Video-Projects/120_Stensen-Darwin-Frey-Sobel-Why-Do-We-Cry/08_Thumbnail/README.md",
+        "mode": "100644",
+        "blob_oid": "c7c3126ec1dff806dff62dc557b2b76a54899013",
+        "sha256": "affa66daf70fc04360a72222c09241d8439babf66ab1e18f9d505e75b8902ec8",
+        "bytes": 573
+      },
+      {
+        "path": "02_Video-Projects/120_Stensen-Darwin-Frey-Sobel-Why-Do-We-Cry/10_Shorts/README.md",
+        "mode": "100644",
+        "blob_oid": "b617a4bfd1ec93e581b3658bb37ad0a0bfd9a299",
+        "sha256": "79cad1b576ffbbe639c2fc664d7d458711d0aa5daad9a8df18ef827b941a1ecb",
+        "bytes": 1697
+      },
+      {
+        "path": "02_Video-Projects/120_Stensen-Darwin-Frey-Sobel-Why-Do-We-Cry/11_Upload-Package/PRE_BUILD_VIDIQ_AUDIT.md",
+        "mode": "100644",
+        "blob_oid": "7708bbf53d599ebab9b180bc4775e1ea964fa992",
+        "sha256": "cd2a7bb284115381f762087219b340a329ca3c56abb86d51cdd7b8f628cc54f7",
+        "bytes": 10405
+      },
+      {
+        "path": "02_Video-Projects/120_Stensen-Darwin-Frey-Sobel-Why-Do-We-Cry/11_Upload-Package/PRODUCTION_CHECKLIST_V2.md",
+        "mode": "100644",
+        "blob_oid": "8087b4c6e2b2835453fc66fd63da9d861141e99f",
+        "sha256": "98cb2a10e64c3a5322493ef86f8f3aa25307b1e9462861f4c3568391377a9877",
+        "bytes": 3073
+      },
+      {
+        "path": "02_Video-Projects/120_Stensen-Darwin-Frey-Sobel-Why-Do-We-Cry/11_Upload-Package/TOPIC_GO_NO_GO_SHEET.md",
+        "mode": "100644",
+        "blob_oid": "f37d7a112307fdf1822b4145e4487085d05c506f",
+        "sha256": "25958afaa4b364230e91759cb6f2ef763335a8df035e3e350cf5f33d06ed3592",
+        "bytes": 8486
+      },
+      {
+        "path": "02_Video-Projects/120_Stensen-Darwin-Frey-Sobel-Why-Do-We-Cry/11_Upload-Package/TOPIC_OPPORTUNITY_SCORE.md",
+        "mode": "100644",
+        "blob_oid": "0c4e98153697300db25306035c333765ae058c3a",
+        "sha256": "266517b9c748aa996b2f6c51aed60985bacf1790e9a8ffc50b116c7d36370ab0",
+        "bytes": 9392
+      },
+      {
+        "path": "02_Video-Projects/120_Stensen-Darwin-Frey-Sobel-Why-Do-We-Cry/11_Upload-Package/evidence_2026-11-19_neighbours.json",
+        "mode": "100644",
+        "blob_oid": "ce984c858719489a6382850419dc6bc1b4a40205",
+        "sha256": "0d53fe6730997d993da321a460e59ffbad427e935c62d3d3127e8f1d6fe6719c",
+        "bytes": 5670
+      },
+      {
+        "path": "02_Video-Projects/120_Stensen-Darwin-Frey-Sobel-Why-Do-We-Cry/11_Upload-Package/evidence_2026-11-19_public_search.json",
+        "mode": "100644",
+        "blob_oid": "fc2c41fc294817e39777b0da5716158a54e9973f",
+        "sha256": "a52087998d0010908bf16989fbdaf67719b21935a5f5688cd31852f6244aebdb",
+        "bytes": 20754
+      },
+      {
+        "path": "02_Video-Projects/120_Stensen-Darwin-Frey-Sobel-Why-Do-We-Cry/README.md",
+        "mode": "100644",
+        "blob_oid": "f95f9df9fcf8671e69c0aa9cc58c4ec27368bc12",
+        "sha256": "8b403153a40a8484a045b7b7184bbfa4a35df78ef4b8d75b7e56ddd6fd2a9919",
+        "bytes": 2541
+      },
+      {
+        "path": "02_Video-Projects/120_Stensen-Darwin-Frey-Sobel-Why-Do-We-Cry/TOPIC.md",
+        "mode": "100644",
+        "blob_oid": "e688b16b30315f42aa551a8517029113b185c43d",
+        "sha256": "624476a37c7a6666ef0961ba8bb81c2d70763c7280cfb7312b410ffec6fe075d",
+        "bytes": 33367
+      },
+      {
+        "path": "02_Video-Projects/120_Stensen-Darwin-Frey-Sobel-Why-Do-We-Cry/production-status.md",
+        "mode": "100644",
+        "blob_oid": "62f88b0536de4a65275ccdf2fb6a6e8b44f3d81b",
+        "sha256": "3ba4df7448ae177ef17e5e79c928e1ba2b27904134202da706af46b9e64cb374",
+        "bytes": 8295
+      },
+      {
+        "path": "02_Video-Projects/120_Stensen-Darwin-Frey-Sobel-Why-Do-We-Cry/status.json",
+        "mode": "100644",
+        "blob_oid": "b7a1c58b22806c84bc36033cd9debee3cc1d0ed1",
+        "sha256": "533b436c92917968deb2041552380736019f3c4446e9ca30d09dfc5b3684a5fd",
+        "bytes": 1433
+      }
+    ]
+  },
+  {
+    "pr": 661,
+    "head": "f5296dc24e11780d11963b8c9027fed8cf9dfa4c",
+    "branch": "gemini/J3102",
+    "diff_base": "ae6ad0c1da7aef3e0ca0d38d091dc1c589d3db2e",
+    "tree_oid": "a2db7a0247b8558991bed15492635bc7e39a72b2",
+    "tree_inventory_sha256": "c8b0c3e29fcc315e849fd35f081f8fd7345bcfb1185569323520c201c61097f8",
+    "changed_files": [
+      {
+        "path": "02_Video-Projects/121_Owen-Remmers-Muggenthaler-Herbst-Why-Do-Cats-Purr/01_Script/episode_script_draft_v01.md",
+        "mode": "100644",
+        "blob_oid": "dbbcb9dee384df4c3067224d60077b29f4bb8263",
+        "sha256": "6260fe3b439addf2093d3f155814c7942bc93efaeb8a4d8e6843f42364dfb55f",
+        "bytes": 2033
+      },
+      {
+        "path": "02_Video-Projects/121_Owen-Remmers-Muggenthaler-Herbst-Why-Do-Cats-Purr/02_Voiceover/README.md",
+        "mode": "100644",
+        "blob_oid": "6a20602ffa03f133083b43f92cdbeed67f6d5cf0",
+        "sha256": "a6f68ce06a3a64cbd983f6d70d387063a0640c30f107dc8011e98d9ae18181ab",
+        "bytes": 391
+      },
+      {
+        "path": "02_Video-Projects/121_Owen-Remmers-Muggenthaler-Herbst-Why-Do-Cats-Purr/04_Generated-Clips/01_Raw/.gitkeep",
+        "mode": "100644",
+        "blob_oid": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "bytes": 0
+      },
+      {
+        "path": "02_Video-Projects/121_Owen-Remmers-Muggenthaler-Herbst-Why-Do-Cats-Purr/07_Edit-Project/.env.example",
+        "mode": "100644",
+        "blob_oid": "a2ea8b0014fefa80c8d357cf8cb934fa8ca449f2",
+        "sha256": "19441f72e7bb760407114028895accd4dc50a346f7dcdfa5cccfad3cc8ef73a1",
+        "bytes": 81
+      },
+      {
+        "path": "02_Video-Projects/121_Owen-Remmers-Muggenthaler-Herbst-Why-Do-Cats-Purr/07_Edit-Project/parts/part-01_plates_v01.json",
+        "mode": "100644",
+        "blob_oid": "e9f6aa08829f8872d550082b049a96ea6ab84372",
+        "sha256": "0d48ca96c29ce7f39c74b5283a6f41ce17b264e16842b333fa0026012e41309f",
+        "bytes": 2834
+      },
+      {
+        "path": "02_Video-Projects/121_Owen-Remmers-Muggenthaler-Herbst-Why-Do-Cats-Purr/08_Thumbnail/README.md",
+        "mode": "100644",
+        "blob_oid": "c7c3126ec1dff806dff62dc557b2b76a54899013",
+        "sha256": "affa66daf70fc04360a72222c09241d8439babf66ab1e18f9d505e75b8902ec8",
+        "bytes": 573
+      },
+      {
+        "path": "02_Video-Projects/121_Owen-Remmers-Muggenthaler-Herbst-Why-Do-Cats-Purr/10_Shorts/README.md",
+        "mode": "100644",
+        "blob_oid": "b617a4bfd1ec93e581b3658bb37ad0a0bfd9a299",
+        "sha256": "79cad1b576ffbbe639c2fc664d7d458711d0aa5daad9a8df18ef827b941a1ecb",
+        "bytes": 1697
+      },
+      {
+        "path": "02_Video-Projects/121_Owen-Remmers-Muggenthaler-Herbst-Why-Do-Cats-Purr/11_Upload-Package/PRE_BUILD_VIDIQ_AUDIT.md",
+        "mode": "100644",
+        "blob_oid": "2bc37474b83bc54a188529bc081df7e5af70cc4a",
+        "sha256": "b71db0226e86499899ecce32e2422adaa30ca34a242a305e72439128c7bd8e23",
+        "bytes": 9001
+      },
+      {
+        "path": "02_Video-Projects/121_Owen-Remmers-Muggenthaler-Herbst-Why-Do-Cats-Purr/11_Upload-Package/PRODUCTION_CHECKLIST_V2.md",
+        "mode": "100644",
+        "blob_oid": "8087b4c6e2b2835453fc66fd63da9d861141e99f",
+        "sha256": "98cb2a10e64c3a5322493ef86f8f3aa25307b1e9462861f4c3568391377a9877",
+        "bytes": 3073
+      },
+      {
+        "path": "02_Video-Projects/121_Owen-Remmers-Muggenthaler-Herbst-Why-Do-Cats-Purr/11_Upload-Package/TOPIC_GO_NO_GO_SHEET.md",
+        "mode": "100644",
+        "blob_oid": "175d5a71cbf8890c5689ec100247e07cd0d79764",
+        "sha256": "987c16bb54256681d4b8b497c8a3079635d7cb22a52573df868ae0ec00e83d33",
+        "bytes": 8478
+      },
+      {
+        "path": "02_Video-Projects/121_Owen-Remmers-Muggenthaler-Herbst-Why-Do-Cats-Purr/11_Upload-Package/TOPIC_OPPORTUNITY_SCORE.md",
+        "mode": "100644",
+        "blob_oid": "9a70703606e6c179f99efe7d6a25f4d2a364fcac",
+        "sha256": "c196bc239c9634fc56216772c4f2039bda4ff6937e20d1058f5cd417584e2432",
+        "bytes": 9571
+      },
+      {
+        "path": "02_Video-Projects/121_Owen-Remmers-Muggenthaler-Herbst-Why-Do-Cats-Purr/11_Upload-Package/evidence_2026-11-19_neighbours.json",
+        "mode": "100644",
+        "blob_oid": "a3f9370fc0783b45d7013eafda1df6d0900b5b70",
+        "sha256": "d6664ad8cb670e6c1a63323c4206c50d5df5ec51ef009e7d861dc5cdafdf2a92",
+        "bytes": 3553
+      },
+      {
+        "path": "02_Video-Projects/121_Owen-Remmers-Muggenthaler-Herbst-Why-Do-Cats-Purr/11_Upload-Package/evidence_2026-11-19_public_search.json",
+        "mode": "100644",
+        "blob_oid": "1865021cff47758fded2a9d07260e27a9356b3e2",
+        "sha256": "af3e5d250787d68972a40b02230708e428a3c50f58c186b2371203038b31a3ed",
+        "bytes": 17108
+      },
+      {
+        "path": "02_Video-Projects/121_Owen-Remmers-Muggenthaler-Herbst-Why-Do-Cats-Purr/README.md",
+        "mode": "100644",
+        "blob_oid": "007ea4b3b21c48a090e5988ff8b603503d461e14",
+        "sha256": "8e67d51f241210b69613ff9c3e3051be40ac5c8fd19fdafd8d3120f7e3d258b8",
+        "bytes": 1994
+      },
+      {
+        "path": "02_Video-Projects/121_Owen-Remmers-Muggenthaler-Herbst-Why-Do-Cats-Purr/TOPIC.md",
+        "mode": "100644",
+        "blob_oid": "685feddb681ff46c7ff79e4f20aef5e6c1d20f03",
+        "sha256": "bac7929d4c12c7ab95aa4b408cb40120ac6cbb450aa0836032d830fe12394145",
+        "bytes": 31876
+      },
+      {
+        "path": "02_Video-Projects/121_Owen-Remmers-Muggenthaler-Herbst-Why-Do-Cats-Purr/production-status.md",
+        "mode": "100644",
+        "blob_oid": "8d4c137a8ed7d1cbad2c29a4a021afea9de50af9",
+        "sha256": "3b3c855f7c4fbae8c6bff9386bf46deca640ac638f9877140564f2733891c707",
+        "bytes": 7121
+      },
+      {
+        "path": "02_Video-Projects/121_Owen-Remmers-Muggenthaler-Herbst-Why-Do-Cats-Purr/status.json",
+        "mode": "100644",
+        "blob_oid": "0683daec6eab794753d16da2b82b1572feb1cf11",
+        "sha256": "9041fa7b51b3e8dff3b81a2d60f6fb90bba58b4917f76b933cd989103e55f080",
+        "bytes": 1350
+      }
+    ]
+  },
+  {
+    "pr": 844,
+    "head": "abc684c2a714fa7cfc6114c3ea1f33bc85253f85",
+    "branch": "claudecode/J4212-evidence",
+    "diff_base": "83532f7b8c348620d43eec4c58b26beab1152c50",
+    "tree_oid": "1a432389aa485789b1eeab1c4101365b0f4d3b6b",
+    "tree_inventory_sha256": "a78f59bd0488650fec51daaab4af5109b256b0ae96c2c8ad184184062926eb8d",
+    "changed_files": [
+      {
+        "path": "jobs/reviews/J2537/J4212_2026-11-30/EVIDENCE.md",
+        "mode": "100644",
+        "blob_oid": "6b9f8611ac64de2f9820d7e041e173f79f2bced2",
+        "sha256": "79e9d57c016bbe554513d5e95f6963180db4fc981cc0a2f578ad27ed63455788",
+        "bytes": 3154
+      },
+      {
+        "path": "jobs/reviews/J2537/J4212_2026-11-30/OPEN_PR_FACTS.json",
+        "mode": "100644",
+        "blob_oid": "0a82f811389be7a8629920643bb00be3163657eb",
+        "sha256": "54a9f90245ae3a9a0aec4ad1e4fcc4a19c4338cc544690a1a7c6553b7d9c0407",
+        "bytes": 30168
+      },
+      {
+        "path": "jobs/reviews/J2537/J4212_2026-11-30/OPS_PLAN_DRAFT.md",
+        "mode": "100644",
+        "blob_oid": "0a6f007f73855e906bb3f0df04aa5546efeb7afd",
+        "sha256": "5cac50d17bd5913a895fcef400074f56263335acd0d8dcaa55bb18c265db104a",
+        "bytes": 3028
+      },
+      {
+        "path": "jobs/reviews/J2537/J4212_2026-11-30/REHEARSAL_COMMIT_MAP.txt",
+        "mode": "100644",
+        "blob_oid": "0748cfcfd89299aeefb63f06b15cd4932a3a0149",
+        "sha256": "f047835e833da3d5cffc72567acb69f724530c6b0f4b322f1276df17e492d483",
+        "bytes": 270645
+      },
+      {
+        "path": "jobs/reviews/J2537/J4212_2026-11-30/REHEARSAL_REF_MAP.txt",
+        "mode": "100644",
+        "blob_oid": "3c0f436b5d7b17c9f92da33ecefcbe318815f101",
+        "sha256": "2f822b328fdde10cdde7d267f6f4d71a8ff3cbc3c334fd65b35de1e696a032e3",
+        "bytes": 175448
+      },
+      {
+        "path": "jobs/reviews/J2537/J4212_2026-11-30/REHEARSAL_RESULT.json",
+        "mode": "100644",
+        "blob_oid": "1787f3a140695ab70bae254635c62bc799ec82f4",
+        "sha256": "0d610571e362793b22e92747587db2226cc37cd9c8ef5e7ee3172e405c56b72e",
+        "bytes": 84348
+      },
+      {
+        "path": "jobs/reviews/J2537/J4212_2026-11-30/rehearse.py",
+        "mode": "100644",
+        "blob_oid": "807adb345c946dc9a846b750c1c943515d2b872b",
+        "sha256": "768cf634a1dd7847caa161d93956d2206887345ed990e7016f1c86040a082a1b",
+        "bytes": 7381
+      },
+      {
+        "path": "jobs/reviews/J2537/SUPPORT_REQUEST_DRAFT.md",
+        "mode": "100644",
+        "blob_oid": "8429dd922d546c51e79600d251c4e5f6e80c5544",
+        "sha256": "30ffadd4e47200359904f6c518a4f5e7236ad9970bbbfcefe44a652dab268d83",
+        "bytes": 1419
+      }
+    ]
+  }
+]

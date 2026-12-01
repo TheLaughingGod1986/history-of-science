@@ -1,0 +1,1142 @@
+[
+  {
+    "pr": 682,
+    "state_after_batch4": "OPEN",
+    "head": "5dfb7504ebc9148bbaef7d7bb4d4ae627b01a871",
+    "branch": "macbook/J3182",
+    "base_branch": "main",
+    "base_sha": "90bea410ad8336c55e1e8e6a139781dd16e3b416",
+    "diff_base": "90bea410ad8336c55e1e8e6a139781dd16e3b416",
+    "tree": "49d4539db64da5d0574dd35f2334efcd4a5b5b2e",
+    "tree_inventory_sha256": "080e6937b54d5abb5d92f5f9b137211def2b4908f1fe5fb3ed881a95e8fec6ac",
+    "files": [
+      {
+        "path": "02_Video-Projects/122_Sedan-Wells-Bourouiba-Li-Why-Do-We-Sneeze/01_Script/episode_script_draft_v01.md",
+        "mode": "100644",
+        "blob": "dbbcb9dee384df4c3067224d60077b29f4bb8263",
+        "size": 2033,
+        "sha256": "6260fe3b439addf2093d3f155814c7942bc93efaeb8a4d8e6843f42364dfb55f",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/122_Sedan-Wells-Bourouiba-Li-Why-Do-We-Sneeze/02_Voiceover/README.md",
+        "mode": "100644",
+        "blob": "6a20602ffa03f133083b43f92cdbeed67f6d5cf0",
+        "size": 391,
+        "sha256": "a6f68ce06a3a64cbd983f6d70d387063a0640c30f107dc8011e98d9ae18181ab",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/122_Sedan-Wells-Bourouiba-Li-Why-Do-We-Sneeze/04_Generated-Clips/01_Raw/.gitkeep",
+        "mode": "100644",
+        "blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+        "size": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/122_Sedan-Wells-Bourouiba-Li-Why-Do-We-Sneeze/07_Edit-Project/.env.example",
+        "mode": "100644",
+        "blob": "a2ea8b0014fefa80c8d357cf8cb934fa8ca449f2",
+        "size": 81,
+        "sha256": "19441f72e7bb760407114028895accd4dc50a346f7dcdfa5cccfad3cc8ef73a1",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/122_Sedan-Wells-Bourouiba-Li-Why-Do-We-Sneeze/07_Edit-Project/parts/part-01_plates_v01.json",
+        "mode": "100644",
+        "blob": "e9f6aa08829f8872d550082b049a96ea6ab84372",
+        "size": 2834,
+        "sha256": "0d48ca96c29ce7f39c74b5283a6f41ce17b264e16842b333fa0026012e41309f",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/122_Sedan-Wells-Bourouiba-Li-Why-Do-We-Sneeze/08_Thumbnail/README.md",
+        "mode": "100644",
+        "blob": "c7c3126ec1dff806dff62dc557b2b76a54899013",
+        "size": 573,
+        "sha256": "affa66daf70fc04360a72222c09241d8439babf66ab1e18f9d505e75b8902ec8",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/122_Sedan-Wells-Bourouiba-Li-Why-Do-We-Sneeze/10_Shorts/README.md",
+        "mode": "100644",
+        "blob": "b617a4bfd1ec93e581b3658bb37ad0a0bfd9a299",
+        "size": 1697,
+        "sha256": "79cad1b576ffbbe639c2fc664d7d458711d0aa5daad9a8df18ef827b941a1ecb",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/122_Sedan-Wells-Bourouiba-Li-Why-Do-We-Sneeze/11_Upload-Package/PRE_BUILD_VIDIQ_AUDIT.md",
+        "mode": "100644",
+        "blob": "780f76f804e4f6818b5408452fe56533d3a7ad74",
+        "size": 8851,
+        "sha256": "10bdad6927d4e44327e2c5fb6450f18a2aec7f57869918486767d126ac93b51e",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/122_Sedan-Wells-Bourouiba-Li-Why-Do-We-Sneeze/11_Upload-Package/PRODUCTION_CHECKLIST_V2.md",
+        "mode": "100644",
+        "blob": "8087b4c6e2b2835453fc66fd63da9d861141e99f",
+        "size": 3073,
+        "sha256": "98cb2a10e64c3a5322493ef86f8f3aa25307b1e9462861f4c3568391377a9877",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/122_Sedan-Wells-Bourouiba-Li-Why-Do-We-Sneeze/11_Upload-Package/evidence_2026-11-20_neighbours.json",
+        "mode": "100644",
+        "blob": "8e3c26ba725e50e581c3095e9daa44c01c0ed8e3",
+        "size": 5446,
+        "sha256": "1755bef6727a8eae32c3c2ec5f912dc77bdb64b18fff12281a5ecbb8a2917cd9",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/122_Sedan-Wells-Bourouiba-Li-Why-Do-We-Sneeze/11_Upload-Package/evidence_2026-11-20_public_search.json",
+        "mode": "100644",
+        "blob": "21b6f4de8d5cca3bf51ca8e6ba1589d62e52a405",
+        "size": 19205,
+        "sha256": "930321a3c4c483a92463982d5f3c65dbf9d1af58dbef866e6a78e116a7a103bd",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/122_Sedan-Wells-Bourouiba-Li-Why-Do-We-Sneeze/README.md",
+        "mode": "100644",
+        "blob": "de3dd060844a6d8d50ded5c11c68726d0206cf34",
+        "size": 2189,
+        "sha256": "1717620bb178347ab074b13f6a9ec8f9fd8e78e4d649c0516ab3b11c631dd73c",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/122_Sedan-Wells-Bourouiba-Li-Why-Do-We-Sneeze/TOPIC.md",
+        "mode": "100644",
+        "blob": "05ecc3cb54e23cf028f779ec3c71e5947e60d886",
+        "size": 35439,
+        "sha256": "e372820657b1e451f4d0efa062ca3de64049524dda56dfc5546cc61a8bd1f945",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/122_Sedan-Wells-Bourouiba-Li-Why-Do-We-Sneeze/production-status.md",
+        "mode": "100644",
+        "blob": "5c4dbbbe26e20de2531e40f233cebf24a64b5aa1",
+        "size": 7737,
+        "sha256": "3a23ff5113ed1d51b7a3d8351d031b7a0db71dde99be8bd56c23a48642d92f3d",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/122_Sedan-Wells-Bourouiba-Li-Why-Do-We-Sneeze/status.json",
+        "mode": "100644",
+        "blob": "3ff43ebeb5627578ca9f61fd7e1c23a4aa5082ba",
+        "size": 1404,
+        "sha256": "0a0e3d2375b0e34061eddffff290a56bab61c48a1d33a40f2a46b7ea2ebd3fcd",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/123_Vauquelin-Nishimura-Zhang-Sun-Why-Does-Hair-Turn-Grey/01_Script/episode_script_draft_v01.md",
+        "mode": "100644",
+        "blob": "dbbcb9dee384df4c3067224d60077b29f4bb8263",
+        "size": 2033,
+        "sha256": "6260fe3b439addf2093d3f155814c7942bc93efaeb8a4d8e6843f42364dfb55f",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/123_Vauquelin-Nishimura-Zhang-Sun-Why-Does-Hair-Turn-Grey/02_Voiceover/README.md",
+        "mode": "100644",
+        "blob": "6a20602ffa03f133083b43f92cdbeed67f6d5cf0",
+        "size": 391,
+        "sha256": "a6f68ce06a3a64cbd983f6d70d387063a0640c30f107dc8011e98d9ae18181ab",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/123_Vauquelin-Nishimura-Zhang-Sun-Why-Does-Hair-Turn-Grey/04_Generated-Clips/01_Raw/.gitkeep",
+        "mode": "100644",
+        "blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+        "size": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/123_Vauquelin-Nishimura-Zhang-Sun-Why-Does-Hair-Turn-Grey/07_Edit-Project/.env.example",
+        "mode": "100644",
+        "blob": "a2ea8b0014fefa80c8d357cf8cb934fa8ca449f2",
+        "size": 81,
+        "sha256": "19441f72e7bb760407114028895accd4dc50a346f7dcdfa5cccfad3cc8ef73a1",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/123_Vauquelin-Nishimura-Zhang-Sun-Why-Does-Hair-Turn-Grey/07_Edit-Project/parts/part-01_plates_v01.json",
+        "mode": "100644",
+        "blob": "e9f6aa08829f8872d550082b049a96ea6ab84372",
+        "size": 2834,
+        "sha256": "0d48ca96c29ce7f39c74b5283a6f41ce17b264e16842b333fa0026012e41309f",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/123_Vauquelin-Nishimura-Zhang-Sun-Why-Does-Hair-Turn-Grey/08_Thumbnail/README.md",
+        "mode": "100644",
+        "blob": "c7c3126ec1dff806dff62dc557b2b76a54899013",
+        "size": 573,
+        "sha256": "affa66daf70fc04360a72222c09241d8439babf66ab1e18f9d505e75b8902ec8",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/123_Vauquelin-Nishimura-Zhang-Sun-Why-Does-Hair-Turn-Grey/10_Shorts/README.md",
+        "mode": "100644",
+        "blob": "b617a4bfd1ec93e581b3658bb37ad0a0bfd9a299",
+        "size": 1697,
+        "sha256": "79cad1b576ffbbe639c2fc664d7d458711d0aa5daad9a8df18ef827b941a1ecb",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/123_Vauquelin-Nishimura-Zhang-Sun-Why-Does-Hair-Turn-Grey/11_Upload-Package/PRE_BUILD_VIDIQ_AUDIT.md",
+        "mode": "100644",
+        "blob": "1b6c90bc5ab0e69cc991e2b8b3dfa6c8356e5013",
+        "size": 9651,
+        "sha256": "08efd0a155e78038e50016fa842628ea79ef08d9d5a8035fa9ad24238e5e41b8",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/123_Vauquelin-Nishimura-Zhang-Sun-Why-Does-Hair-Turn-Grey/11_Upload-Package/PRODUCTION_CHECKLIST_V2.md",
+        "mode": "100644",
+        "blob": "8087b4c6e2b2835453fc66fd63da9d861141e99f",
+        "size": 3073,
+        "sha256": "98cb2a10e64c3a5322493ef86f8f3aa25307b1e9462861f4c3568391377a9877",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/123_Vauquelin-Nishimura-Zhang-Sun-Why-Does-Hair-Turn-Grey/11_Upload-Package/evidence_2026-11-20_neighbours.json",
+        "mode": "100644",
+        "blob": "64077333422ec75b43c4c510ba83fbceb1f8f20c",
+        "size": 5231,
+        "sha256": "2f028db65878279570f661eeffbaf747d177166d85f41c375943ad5aa775e861",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/123_Vauquelin-Nishimura-Zhang-Sun-Why-Does-Hair-Turn-Grey/11_Upload-Package/evidence_2026-11-20_public_search.json",
+        "mode": "100644",
+        "blob": "eaababd297ab7ab65c1f2f0faab7f58b8d1c274b",
+        "size": 19364,
+        "sha256": "9b2d0fb435934b86e40863bae9c57caae6a14f646d86e540b6b550399a9d0e17",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/123_Vauquelin-Nishimura-Zhang-Sun-Why-Does-Hair-Turn-Grey/README.md",
+        "mode": "100644",
+        "blob": "0f3b0708ab28a358eb9f2e66046c385e7dffc2d9",
+        "size": 2172,
+        "sha256": "61ae56c16b4071cf4bed3a403ccedf7ffeb4cca73d4185d515087045294a2c8e",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/123_Vauquelin-Nishimura-Zhang-Sun-Why-Does-Hair-Turn-Grey/TOPIC.md",
+        "mode": "100644",
+        "blob": "5eb3067d33679df23541e3b51a0300b8680eee66",
+        "size": 36405,
+        "sha256": "6c643ad9331d52bd069977e4291c479413231369604e00322c3f0072233eadb5",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/123_Vauquelin-Nishimura-Zhang-Sun-Why-Does-Hair-Turn-Grey/production-status.md",
+        "mode": "100644",
+        "blob": "e2c0d07f688a03aab16abe5f0c9b5cbd9acf9c97",
+        "size": 7590,
+        "sha256": "fad89505772d85135cbfdc7526b5661dc4a0d664d82f37975770b2ca7ed75a92",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/123_Vauquelin-Nishimura-Zhang-Sun-Why-Does-Hair-Turn-Grey/status.json",
+        "mode": "100644",
+        "blob": "132b3219b55f10c5719dd9db19c8cea74d2ed71d",
+        "size": 1379,
+        "sha256": "4541bb3eb39e60af9b537a3fd820e62ad42151dd7f4357db1fee0b04000efb0e",
+        "merged": false
+      }
+    ]
+  },
+  {
+    "pr": 683,
+    "state_after_batch4": "OPEN",
+    "head": "6c2f802a8ad5fc0144e9de4287941e6318eb4a58",
+    "branch": "macbook/J3185",
+    "base_branch": "main",
+    "base_sha": "90bea410ad8336c55e1e8e6a139781dd16e3b416",
+    "diff_base": "90bea410ad8336c55e1e8e6a139781dd16e3b416",
+    "tree": "4a78a684c9b5948401163df9b1f5fe7af2bf8111",
+    "tree_inventory_sha256": "bbab6c070f39bca6f42313fc062d5d0fe1e91dac9e36908b791e8e305402aa76",
+    "files": [
+      {
+        "path": "02_Video-Projects/122_Sedan-Wells-Bourouiba-Li-Why-Do-We-Sneeze/01_Script/episode_script_draft_v01.md",
+        "mode": "100644",
+        "blob": "dbbcb9dee384df4c3067224d60077b29f4bb8263",
+        "size": 2033,
+        "sha256": "6260fe3b439addf2093d3f155814c7942bc93efaeb8a4d8e6843f42364dfb55f",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/122_Sedan-Wells-Bourouiba-Li-Why-Do-We-Sneeze/02_Voiceover/README.md",
+        "mode": "100644",
+        "blob": "6a20602ffa03f133083b43f92cdbeed67f6d5cf0",
+        "size": 391,
+        "sha256": "a6f68ce06a3a64cbd983f6d70d387063a0640c30f107dc8011e98d9ae18181ab",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/122_Sedan-Wells-Bourouiba-Li-Why-Do-We-Sneeze/04_Generated-Clips/01_Raw/.gitkeep",
+        "mode": "100644",
+        "blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+        "size": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/122_Sedan-Wells-Bourouiba-Li-Why-Do-We-Sneeze/07_Edit-Project/.env.example",
+        "mode": "100644",
+        "blob": "a2ea8b0014fefa80c8d357cf8cb934fa8ca449f2",
+        "size": 81,
+        "sha256": "19441f72e7bb760407114028895accd4dc50a346f7dcdfa5cccfad3cc8ef73a1",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/122_Sedan-Wells-Bourouiba-Li-Why-Do-We-Sneeze/07_Edit-Project/parts/part-01_plates_v01.json",
+        "mode": "100644",
+        "blob": "e9f6aa08829f8872d550082b049a96ea6ab84372",
+        "size": 2834,
+        "sha256": "0d48ca96c29ce7f39c74b5283a6f41ce17b264e16842b333fa0026012e41309f",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/122_Sedan-Wells-Bourouiba-Li-Why-Do-We-Sneeze/08_Thumbnail/README.md",
+        "mode": "100644",
+        "blob": "c7c3126ec1dff806dff62dc557b2b76a54899013",
+        "size": 573,
+        "sha256": "affa66daf70fc04360a72222c09241d8439babf66ab1e18f9d505e75b8902ec8",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/122_Sedan-Wells-Bourouiba-Li-Why-Do-We-Sneeze/10_Shorts/README.md",
+        "mode": "100644",
+        "blob": "b617a4bfd1ec93e581b3658bb37ad0a0bfd9a299",
+        "size": 1697,
+        "sha256": "79cad1b576ffbbe639c2fc664d7d458711d0aa5daad9a8df18ef827b941a1ecb",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/122_Sedan-Wells-Bourouiba-Li-Why-Do-We-Sneeze/11_Upload-Package/PRE_BUILD_VIDIQ_AUDIT.md",
+        "mode": "100644",
+        "blob": "782117b6c3695062dea6d88cac65cd27bf498a89",
+        "size": 9416,
+        "sha256": "3624969536f69d25cd05e32cca37acf7e93c7a35476a79842faaa7f2f4853cf8",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/122_Sedan-Wells-Bourouiba-Li-Why-Do-We-Sneeze/11_Upload-Package/PRODUCTION_CHECKLIST_V2.md",
+        "mode": "100644",
+        "blob": "8087b4c6e2b2835453fc66fd63da9d861141e99f",
+        "size": 3073,
+        "sha256": "98cb2a10e64c3a5322493ef86f8f3aa25307b1e9462861f4c3568391377a9877",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/122_Sedan-Wells-Bourouiba-Li-Why-Do-We-Sneeze/11_Upload-Package/TOPIC_GO_NO_GO_SHEET.md",
+        "mode": "100644",
+        "blob": "c5442d4054c81da434d4d23670ad14d903f703fd",
+        "size": 11146,
+        "sha256": "d8711628bf403f5f440f053dff11707d67ede2d171d45e86a35a55299460637b",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/122_Sedan-Wells-Bourouiba-Li-Why-Do-We-Sneeze/11_Upload-Package/TOPIC_OPPORTUNITY_SCORE.md",
+        "mode": "100644",
+        "blob": "a8487d2dd75b40aeef5a81e420398ba2804934f5",
+        "size": 11187,
+        "sha256": "63fd96ba1c8d0ff0ec72518db43d19095f2301e3372dd6c2292592cfab895894",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/122_Sedan-Wells-Bourouiba-Li-Why-Do-We-Sneeze/11_Upload-Package/evidence_2026-11-20_neighbours.json",
+        "mode": "100644",
+        "blob": "8e3c26ba725e50e581c3095e9daa44c01c0ed8e3",
+        "size": 5446,
+        "sha256": "1755bef6727a8eae32c3c2ec5f912dc77bdb64b18fff12281a5ecbb8a2917cd9",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/122_Sedan-Wells-Bourouiba-Li-Why-Do-We-Sneeze/11_Upload-Package/evidence_2026-11-20_public_search.json",
+        "mode": "100644",
+        "blob": "21b6f4de8d5cca3bf51ca8e6ba1589d62e52a405",
+        "size": 19205,
+        "sha256": "930321a3c4c483a92463982d5f3c65dbf9d1af58dbef866e6a78e116a7a103bd",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/122_Sedan-Wells-Bourouiba-Li-Why-Do-We-Sneeze/README.md",
+        "mode": "100644",
+        "blob": "93c81ca0bf9fc9de3937adf91e58242c92b03fb8",
+        "size": 2601,
+        "sha256": "99ce3492418271599c93c7dba586add5fcaba85d56c0c4ae88e97400b4de4357",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/122_Sedan-Wells-Bourouiba-Li-Why-Do-We-Sneeze/TOPIC.md",
+        "mode": "100644",
+        "blob": "79993db5a5d744f147b44926ba4c7188713d3085",
+        "size": 36208,
+        "sha256": "8e2d20a6b03781f2a8193de7bd87f941ca5daa7f8628aa9bccfedf6341756010",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/122_Sedan-Wells-Bourouiba-Li-Why-Do-We-Sneeze/production-status.md",
+        "mode": "100644",
+        "blob": "fbc43ee71104bfda3aab29ccaa069e992ac38716",
+        "size": 9250,
+        "sha256": "c697d86e322a95f3ae4b3b37b5f2f82dbdcdf61797a08a2d4bfe6d2dfa95fc91",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/122_Sedan-Wells-Bourouiba-Li-Why-Do-We-Sneeze/status.json",
+        "mode": "100644",
+        "blob": "eaf9d9a86d704c8f4c354b3dc60f13ac8cca1701",
+        "size": 1472,
+        "sha256": "c9676f92b8de3cef2002e3caef449b97b86006c0ee67a1ab3b990e8906ae2f9f",
+        "merged": false
+      },
+      {
+        "path": "jobs/reviews/J3185/REVIEW.md",
+        "mode": "100644",
+        "blob": "75e6c73e1e3403eb3474c414def200d59defc95f",
+        "size": 9880,
+        "sha256": "7a3d908c48f16eb291346b9f77357059844fee9419c5602c59a2ef7c883e7700",
+        "merged": false
+      }
+    ]
+  },
+  {
+    "pr": 684,
+    "state_after_batch4": "OPEN",
+    "head": "3d24d36ff23948d96f64e27ace41e2186698f35e",
+    "branch": "gemini/J3186",
+    "base_branch": "main",
+    "base_sha": "90bea410ad8336c55e1e8e6a139781dd16e3b416",
+    "diff_base": "90bea410ad8336c55e1e8e6a139781dd16e3b416",
+    "tree": "c8136522edc7e0174a4aafe541f539d6b3480d7e",
+    "tree_inventory_sha256": "3d0685c44d7185ebc3b74b124458295906de39dd2f89b89374f68063274dafef",
+    "files": [
+      {
+        "path": "02_Video-Projects/123_Vauquelin-Nishimura-Zhang-Sun-Why-Does-Hair-Turn-Grey/01_Script/episode_script_draft_v01.md",
+        "mode": "100644",
+        "blob": "dbbcb9dee384df4c3067224d60077b29f4bb8263",
+        "size": 2033,
+        "sha256": "6260fe3b439addf2093d3f155814c7942bc93efaeb8a4d8e6843f42364dfb55f",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/123_Vauquelin-Nishimura-Zhang-Sun-Why-Does-Hair-Turn-Grey/02_Voiceover/README.md",
+        "mode": "100644",
+        "blob": "6a20602ffa03f133083b43f92cdbeed67f6d5cf0",
+        "size": 391,
+        "sha256": "a6f68ce06a3a64cbd983f6d70d387063a0640c30f107dc8011e98d9ae18181ab",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/123_Vauquelin-Nishimura-Zhang-Sun-Why-Does-Hair-Turn-Grey/04_Generated-Clips/01_Raw/.gitkeep",
+        "mode": "100644",
+        "blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+        "size": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/123_Vauquelin-Nishimura-Zhang-Sun-Why-Does-Hair-Turn-Grey/07_Edit-Project/.env.example",
+        "mode": "100644",
+        "blob": "a2ea8b0014fefa80c8d357cf8cb934fa8ca449f2",
+        "size": 81,
+        "sha256": "19441f72e7bb760407114028895accd4dc50a346f7dcdfa5cccfad3cc8ef73a1",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/123_Vauquelin-Nishimura-Zhang-Sun-Why-Does-Hair-Turn-Grey/07_Edit-Project/parts/part-01_plates_v01.json",
+        "mode": "100644",
+        "blob": "e9f6aa08829f8872d550082b049a96ea6ab84372",
+        "size": 2834,
+        "sha256": "0d48ca96c29ce7f39c74b5283a6f41ce17b264e16842b333fa0026012e41309f",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/123_Vauquelin-Nishimura-Zhang-Sun-Why-Does-Hair-Turn-Grey/08_Thumbnail/README.md",
+        "mode": "100644",
+        "blob": "c7c3126ec1dff806dff62dc557b2b76a54899013",
+        "size": 573,
+        "sha256": "affa66daf70fc04360a72222c09241d8439babf66ab1e18f9d505e75b8902ec8",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/123_Vauquelin-Nishimura-Zhang-Sun-Why-Does-Hair-Turn-Grey/10_Shorts/README.md",
+        "mode": "100644",
+        "blob": "b617a4bfd1ec93e581b3658bb37ad0a0bfd9a299",
+        "size": 1697,
+        "sha256": "79cad1b576ffbbe639c2fc664d7d458711d0aa5daad9a8df18ef827b941a1ecb",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/123_Vauquelin-Nishimura-Zhang-Sun-Why-Does-Hair-Turn-Grey/11_Upload-Package/PRE_BUILD_VIDIQ_AUDIT.md",
+        "mode": "100644",
+        "blob": "f402e9638a488ba0fbc3775944db55cf18885b54",
+        "size": 10974,
+        "sha256": "ac0af5fef6e80a456b530f6a45e8c52dd7052dfdc7a14540fb020bf54967311a",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/123_Vauquelin-Nishimura-Zhang-Sun-Why-Does-Hair-Turn-Grey/11_Upload-Package/PRODUCTION_CHECKLIST_V2.md",
+        "mode": "100644",
+        "blob": "8087b4c6e2b2835453fc66fd63da9d861141e99f",
+        "size": 3073,
+        "sha256": "98cb2a10e64c3a5322493ef86f8f3aa25307b1e9462861f4c3568391377a9877",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/123_Vauquelin-Nishimura-Zhang-Sun-Why-Does-Hair-Turn-Grey/11_Upload-Package/TOPIC_GO_NO_GO_SHEET.md",
+        "mode": "100644",
+        "blob": "cf87ee03371a81fc236b2ff73c81034e9233035b",
+        "size": 13212,
+        "sha256": "ca673fc083f8cd3980ad455b62080b4b01eb5cb4faf8c4e5582e970b45730d48",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/123_Vauquelin-Nishimura-Zhang-Sun-Why-Does-Hair-Turn-Grey/11_Upload-Package/TOPIC_OPPORTUNITY_SCORE.md",
+        "mode": "100644",
+        "blob": "14021bd84ce3add8714131d48814bf2443b4fc57",
+        "size": 11849,
+        "sha256": "ba89430ab7803e29f4e10723eeb883c8eca717259896f1d6b2958fb4fed9cb61",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/123_Vauquelin-Nishimura-Zhang-Sun-Why-Does-Hair-Turn-Grey/11_Upload-Package/evidence_2026-11-20_neighbours.json",
+        "mode": "100644",
+        "blob": "040675ccd67c5e6d5512a1dbd5237b3d820a4a0b",
+        "size": 5258,
+        "sha256": "cba250503575a655729a111aae8b87951593327dddffba37623c94f44dbcb96b",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/123_Vauquelin-Nishimura-Zhang-Sun-Why-Does-Hair-Turn-Grey/11_Upload-Package/evidence_2026-11-20_public_search.json",
+        "mode": "100644",
+        "blob": "eaababd297ab7ab65c1f2f0faab7f58b8d1c274b",
+        "size": 19364,
+        "sha256": "9b2d0fb435934b86e40863bae9c57caae6a14f646d86e540b6b550399a9d0e17",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/123_Vauquelin-Nishimura-Zhang-Sun-Why-Does-Hair-Turn-Grey/README.md",
+        "mode": "100644",
+        "blob": "2d3a81cf013d2f6f1c74c5d1d4b69a316393c97d",
+        "size": 3057,
+        "sha256": "7bdc2300bfc39cdbc350cd49fbbeef8e42faf9e88a24a4fc07e026bd344c90af",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/123_Vauquelin-Nishimura-Zhang-Sun-Why-Does-Hair-Turn-Grey/TOPIC.md",
+        "mode": "100644",
+        "blob": "94b014e0741e8ed5fa6158f79ae12a66bd510bfd",
+        "size": 37274,
+        "sha256": "f32646926d9f93e91d0428d3233376f7b4bd883bafb93d51b00b1eeea3c67f3c",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/123_Vauquelin-Nishimura-Zhang-Sun-Why-Does-Hair-Turn-Grey/production-status.md",
+        "mode": "100644",
+        "blob": "35f4fb581d7f4f7ddda88a0fe9e653a95d196b29",
+        "size": 8780,
+        "sha256": "bf07af6fdb720f026c0aed2faaf0c1f4eb336064eb8a552520bf0fd587c570ce",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/123_Vauquelin-Nishimura-Zhang-Sun-Why-Does-Hair-Turn-Grey/status.json",
+        "mode": "100644",
+        "blob": "703337c14bd7120f9196a81ecb227dcacf37251c",
+        "size": 1643,
+        "sha256": "5973731ac41a967e3fa967951f1717b20b18ab7941d364b5a6eca3a24e9059f8",
+        "merged": false
+      },
+      {
+        "path": "jobs/reviews/J3186/REVIEW.md",
+        "mode": "100644",
+        "blob": "2af2b61b7114e26cc7c08967c79ac85916b7b9d3",
+        "size": 10974,
+        "sha256": "c1b65d5008c898f90c612f3b45bfc6fed3092d405d1317ba157c56e29b581565",
+        "merged": false
+      }
+    ]
+  },
+  {
+    "pr": 685,
+    "state_after_batch4": "MERGED",
+    "head": "202ae2084688eb208c7a1a6fabcb24813880b086",
+    "branch": "macbook/J3184",
+    "base_branch": "main",
+    "base_sha": "90bea410ad8336c55e1e8e6a139781dd16e3b416",
+    "diff_base": "90bea410ad8336c55e1e8e6a139781dd16e3b416",
+    "tree": "35ac089e0e2b1ddd484479dd4c43919ae8794b82",
+    "tree_inventory_sha256": "1e9c163e2b66c02a8629cc94d28c02faa245b2280429cd46f43c07f7f62e216d",
+    "files": [
+      {
+        "path": "00_Brand/Channel-Setup/audits/live_fixes/2026-11-20.md",
+        "mode": "100644",
+        "blob": "185be78a3865f4a7bad353438e1971deec678126",
+        "size": 25806,
+        "sha256": "4c2a90e960e0672f02b5f6a0897f7e6aff74e63d795a386770c3d2ca42b2bc7b",
+        "merged": true
+      }
+    ],
+    "merge_commit": "38e92620fbb59619d08317e51b06c48d048a023b"
+  },
+  {
+    "pr": 689,
+    "state_after_batch4": "OPEN",
+    "head": "300c972e6bd450e3104c23b1dfe20f6e7f075ee6",
+    "branch": "claudecode/J3203",
+    "base_branch": "main",
+    "base_sha": "f3188f03b9e5a727d5cdf57bc19da760b6746ac6",
+    "diff_base": "f3188f03b9e5a727d5cdf57bc19da760b6746ac6",
+    "tree": "cab85c5e4cf4ca45cc537dec73906343fdeac08b",
+    "tree_inventory_sha256": "17627dbf2cdd93500536754b002a99b4ba7f4b159b664140d365c51a31067b54",
+    "files": [
+      {
+        "path": "02_Video-Projects/124_Halley-Joly-Why-Is-The-Ocean-Salty/01_Script/episode_script_draft_v01.md",
+        "mode": "100644",
+        "blob": "dbbcb9dee384df4c3067224d60077b29f4bb8263",
+        "size": 2033,
+        "sha256": "6260fe3b439addf2093d3f155814c7942bc93efaeb8a4d8e6843f42364dfb55f",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/124_Halley-Joly-Why-Is-The-Ocean-Salty/02_Voiceover/README.md",
+        "mode": "100644",
+        "blob": "6a20602ffa03f133083b43f92cdbeed67f6d5cf0",
+        "size": 391,
+        "sha256": "a6f68ce06a3a64cbd983f6d70d387063a0640c30f107dc8011e98d9ae18181ab",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/124_Halley-Joly-Why-Is-The-Ocean-Salty/04_Generated-Clips/01_Raw/.gitkeep",
+        "mode": "100644",
+        "blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+        "size": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/124_Halley-Joly-Why-Is-The-Ocean-Salty/07_Edit-Project/.env.example",
+        "mode": "100644",
+        "blob": "a2ea8b0014fefa80c8d357cf8cb934fa8ca449f2",
+        "size": 81,
+        "sha256": "19441f72e7bb760407114028895accd4dc50a346f7dcdfa5cccfad3cc8ef73a1",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/124_Halley-Joly-Why-Is-The-Ocean-Salty/07_Edit-Project/parts/part-01_plates_v01.json",
+        "mode": "100644",
+        "blob": "e9f6aa08829f8872d550082b049a96ea6ab84372",
+        "size": 2834,
+        "sha256": "0d48ca96c29ce7f39c74b5283a6f41ce17b264e16842b333fa0026012e41309f",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/124_Halley-Joly-Why-Is-The-Ocean-Salty/08_Thumbnail/README.md",
+        "mode": "100644",
+        "blob": "c7c3126ec1dff806dff62dc557b2b76a54899013",
+        "size": 573,
+        "sha256": "affa66daf70fc04360a72222c09241d8439babf66ab1e18f9d505e75b8902ec8",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/124_Halley-Joly-Why-Is-The-Ocean-Salty/10_Shorts/README.md",
+        "mode": "100644",
+        "blob": "b617a4bfd1ec93e581b3658bb37ad0a0bfd9a299",
+        "size": 1697,
+        "sha256": "79cad1b576ffbbe639c2fc664d7d458711d0aa5daad9a8df18ef827b941a1ecb",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/124_Halley-Joly-Why-Is-The-Ocean-Salty/11_Upload-Package/PRE_BUILD_VIDIQ_AUDIT.md",
+        "mode": "100644",
+        "blob": "ecce2eb86cc3addb8905aaf0136812558ef93d56",
+        "size": 5817,
+        "sha256": "9f6d495a9bd23ae502a43c798347859f2fe4554f754cd787d4fd09c827d11a08",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/124_Halley-Joly-Why-Is-The-Ocean-Salty/11_Upload-Package/PRODUCTION_CHECKLIST_V2.md",
+        "mode": "100644",
+        "blob": "8087b4c6e2b2835453fc66fd63da9d861141e99f",
+        "size": 3073,
+        "sha256": "98cb2a10e64c3a5322493ef86f8f3aa25307b1e9462861f4c3568391377a9877",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/124_Halley-Joly-Why-Is-The-Ocean-Salty/11_Upload-Package/evidence_2026-11-20_neighbours.json",
+        "mode": "100644",
+        "blob": "3e4a932e6b6b2e66559fba53956d8e062a8fdb6f",
+        "size": 6082,
+        "sha256": "0b52d17c9c5869685747aadffdf02bf45034ab2cda7565263c2cca069b3b8be5",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/124_Halley-Joly-Why-Is-The-Ocean-Salty/11_Upload-Package/evidence_2026-11-20_public_search.json",
+        "mode": "100644",
+        "blob": "5453292bb830d9ba49c695d4d6384f2c1e6003ff",
+        "size": 4580,
+        "sha256": "622b76bf6c90d3b64fef93aa01a3c4a180eecd11cf85c6acc97ce88f8d6ca75b",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/124_Halley-Joly-Why-Is-The-Ocean-Salty/README.md",
+        "mode": "100644",
+        "blob": "e198c6933060c4d9e89e9f210f41d6618dc5077b",
+        "size": 1698,
+        "sha256": "de257f41d8d799df375bcc8eef4520606eb3bbbffdca61cacd91031cecc71723",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/124_Halley-Joly-Why-Is-The-Ocean-Salty/TOPIC.md",
+        "mode": "100644",
+        "blob": "7a71b4b1255aa95a4d0b0584a11082aac34ac05f",
+        "size": 8843,
+        "sha256": "8978d929ef03a70f8c4b2a05006dd4d691c2a643fcd174d9e69eaacc23446df3",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/124_Halley-Joly-Why-Is-The-Ocean-Salty/production-status.md",
+        "mode": "100644",
+        "blob": "fdb1c02b5e370cf633f0f3027376e38a3f3601e8",
+        "size": 800,
+        "sha256": "9e2aa74c55837aa49517b5a873bddcb7687d02c19365f517b083beb2ede7dcce",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/124_Halley-Joly-Why-Is-The-Ocean-Salty/status.json",
+        "mode": "100644",
+        "blob": "0cd1f201cf72eb839c8d03ac2726c4d71b7fd6ff",
+        "size": 1102,
+        "sha256": "2989ad24c5d5778b5e6eaca474b92bc9d340a839232ec6f3d9e5894b3a419dea",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/125_Galileo-Newton-Laplace-What-Causes-The-Tides/01_Script/episode_script_draft_v01.md",
+        "mode": "100644",
+        "blob": "dbbcb9dee384df4c3067224d60077b29f4bb8263",
+        "size": 2033,
+        "sha256": "6260fe3b439addf2093d3f155814c7942bc93efaeb8a4d8e6843f42364dfb55f",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/125_Galileo-Newton-Laplace-What-Causes-The-Tides/02_Voiceover/README.md",
+        "mode": "100644",
+        "blob": "6a20602ffa03f133083b43f92cdbeed67f6d5cf0",
+        "size": 391,
+        "sha256": "a6f68ce06a3a64cbd983f6d70d387063a0640c30f107dc8011e98d9ae18181ab",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/125_Galileo-Newton-Laplace-What-Causes-The-Tides/04_Generated-Clips/01_Raw/.gitkeep",
+        "mode": "100644",
+        "blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+        "size": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/125_Galileo-Newton-Laplace-What-Causes-The-Tides/07_Edit-Project/.env.example",
+        "mode": "100644",
+        "blob": "a2ea8b0014fefa80c8d357cf8cb934fa8ca449f2",
+        "size": 81,
+        "sha256": "19441f72e7bb760407114028895accd4dc50a346f7dcdfa5cccfad3cc8ef73a1",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/125_Galileo-Newton-Laplace-What-Causes-The-Tides/07_Edit-Project/parts/part-01_plates_v01.json",
+        "mode": "100644",
+        "blob": "e9f6aa08829f8872d550082b049a96ea6ab84372",
+        "size": 2834,
+        "sha256": "0d48ca96c29ce7f39c74b5283a6f41ce17b264e16842b333fa0026012e41309f",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/125_Galileo-Newton-Laplace-What-Causes-The-Tides/08_Thumbnail/README.md",
+        "mode": "100644",
+        "blob": "c7c3126ec1dff806dff62dc557b2b76a54899013",
+        "size": 573,
+        "sha256": "affa66daf70fc04360a72222c09241d8439babf66ab1e18f9d505e75b8902ec8",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/125_Galileo-Newton-Laplace-What-Causes-The-Tides/10_Shorts/README.md",
+        "mode": "100644",
+        "blob": "b617a4bfd1ec93e581b3658bb37ad0a0bfd9a299",
+        "size": 1697,
+        "sha256": "79cad1b576ffbbe639c2fc664d7d458711d0aa5daad9a8df18ef827b941a1ecb",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/125_Galileo-Newton-Laplace-What-Causes-The-Tides/11_Upload-Package/PRE_BUILD_VIDIQ_AUDIT.md",
+        "mode": "100644",
+        "blob": "ecce2eb86cc3addb8905aaf0136812558ef93d56",
+        "size": 5817,
+        "sha256": "9f6d495a9bd23ae502a43c798347859f2fe4554f754cd787d4fd09c827d11a08",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/125_Galileo-Newton-Laplace-What-Causes-The-Tides/11_Upload-Package/PRODUCTION_CHECKLIST_V2.md",
+        "mode": "100644",
+        "blob": "8087b4c6e2b2835453fc66fd63da9d861141e99f",
+        "size": 3073,
+        "sha256": "98cb2a10e64c3a5322493ef86f8f3aa25307b1e9462861f4c3568391377a9877",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/125_Galileo-Newton-Laplace-What-Causes-The-Tides/11_Upload-Package/evidence_2026-11-20_neighbours.json",
+        "mode": "100644",
+        "blob": "b533e3d23bb83cc28f73df19f6a9dfc9c656f780",
+        "size": 3899,
+        "sha256": "39c480fb0ac26720592c565e7a2cd7c0f9bfb4b08f2e068f1e283fb26b1bddf1",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/125_Galileo-Newton-Laplace-What-Causes-The-Tides/11_Upload-Package/evidence_2026-11-20_public_search.json",
+        "mode": "100644",
+        "blob": "123a3cde381b9dcfeb067b312d289aca4640ec9b",
+        "size": 5784,
+        "sha256": "077f25128325bd89163934deb49101bddafa48e2ad2a899d83ad571fd348ee31",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/125_Galileo-Newton-Laplace-What-Causes-The-Tides/README.md",
+        "mode": "100644",
+        "blob": "e198c6933060c4d9e89e9f210f41d6618dc5077b",
+        "size": 1698,
+        "sha256": "de257f41d8d799df375bcc8eef4520606eb3bbbffdca61cacd91031cecc71723",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/125_Galileo-Newton-Laplace-What-Causes-The-Tides/TOPIC.md",
+        "mode": "100644",
+        "blob": "d15d3df9570e68023dfd05ad18c4b97ac28861cc",
+        "size": 8344,
+        "sha256": "baf0519c7174191a85760c67283ed3961404d75cbe90701b2033aff30708d944",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/125_Galileo-Newton-Laplace-What-Causes-The-Tides/production-status.md",
+        "mode": "100644",
+        "blob": "fdb1c02b5e370cf633f0f3027376e38a3f3601e8",
+        "size": 800,
+        "sha256": "9e2aa74c55837aa49517b5a873bddcb7687d02c19365f517b083beb2ede7dcce",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/125_Galileo-Newton-Laplace-What-Causes-The-Tides/status.json",
+        "mode": "100644",
+        "blob": "71f02500ffb1f599dcdc8088b8bff17db6f0b512",
+        "size": 1095,
+        "sha256": "58a329416e3d7c076ac6cceac41c4a923c1aca12bb1cde922439ba40029e58f4",
+        "merged": false
+      }
+    ]
+  },
+  {
+    "pr": 690,
+    "state_after_batch4": "OPEN",
+    "head": "efdeefec2e56e5c6b762851b3d9f70116f1cf9c3",
+    "branch": "macbook/J3213",
+    "base_branch": "main",
+    "base_sha": "f3188f03b9e5a727d5cdf57bc19da760b6746ac6",
+    "diff_base": "f3188f03b9e5a727d5cdf57bc19da760b6746ac6",
+    "tree": "739d1e851579b99e99ddfadc264e398b7bc5341f",
+    "tree_inventory_sha256": "31959b7e2ef88ebcddb1e4b183eff3be1275c098a1f5837a79ece88f9d5b2d36",
+    "files": [
+      {
+        "path": "02_Video-Projects/124_Halley-Joly-Why-Is-The-Ocean-Salty/01_Script/episode_script_draft_v01.md",
+        "mode": "100644",
+        "blob": "dbbcb9dee384df4c3067224d60077b29f4bb8263",
+        "size": 2033,
+        "sha256": "6260fe3b439addf2093d3f155814c7942bc93efaeb8a4d8e6843f42364dfb55f",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/124_Halley-Joly-Why-Is-The-Ocean-Salty/02_Voiceover/README.md",
+        "mode": "100644",
+        "blob": "6a20602ffa03f133083b43f92cdbeed67f6d5cf0",
+        "size": 391,
+        "sha256": "a6f68ce06a3a64cbd983f6d70d387063a0640c30f107dc8011e98d9ae18181ab",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/124_Halley-Joly-Why-Is-The-Ocean-Salty/04_Generated-Clips/01_Raw/.gitkeep",
+        "mode": "100644",
+        "blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+        "size": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/124_Halley-Joly-Why-Is-The-Ocean-Salty/07_Edit-Project/.env.example",
+        "mode": "100644",
+        "blob": "a2ea8b0014fefa80c8d357cf8cb934fa8ca449f2",
+        "size": 81,
+        "sha256": "19441f72e7bb760407114028895accd4dc50a346f7dcdfa5cccfad3cc8ef73a1",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/124_Halley-Joly-Why-Is-The-Ocean-Salty/07_Edit-Project/parts/part-01_plates_v01.json",
+        "mode": "100644",
+        "blob": "e9f6aa08829f8872d550082b049a96ea6ab84372",
+        "size": 2834,
+        "sha256": "0d48ca96c29ce7f39c74b5283a6f41ce17b264e16842b333fa0026012e41309f",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/124_Halley-Joly-Why-Is-The-Ocean-Salty/08_Thumbnail/README.md",
+        "mode": "100644",
+        "blob": "c7c3126ec1dff806dff62dc557b2b76a54899013",
+        "size": 573,
+        "sha256": "affa66daf70fc04360a72222c09241d8439babf66ab1e18f9d505e75b8902ec8",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/124_Halley-Joly-Why-Is-The-Ocean-Salty/10_Shorts/README.md",
+        "mode": "100644",
+        "blob": "b617a4bfd1ec93e581b3658bb37ad0a0bfd9a299",
+        "size": 1697,
+        "sha256": "79cad1b576ffbbe639c2fc664d7d458711d0aa5daad9a8df18ef827b941a1ecb",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/124_Halley-Joly-Why-Is-The-Ocean-Salty/11_Upload-Package/PRE_BUILD_VIDIQ_AUDIT.md",
+        "mode": "100644",
+        "blob": "88d559633e244d1b0692536912610d01d6afe95f",
+        "size": 20476,
+        "sha256": "099f81e415850fcb81774ceb1731698b8d68c2dda4021921906af116b4aae272",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/124_Halley-Joly-Why-Is-The-Ocean-Salty/11_Upload-Package/PRODUCTION_CHECKLIST_V2.md",
+        "mode": "100644",
+        "blob": "8087b4c6e2b2835453fc66fd63da9d861141e99f",
+        "size": 3073,
+        "sha256": "98cb2a10e64c3a5322493ef86f8f3aa25307b1e9462861f4c3568391377a9877",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/124_Halley-Joly-Why-Is-The-Ocean-Salty/11_Upload-Package/TOPIC_GO_NO_GO_SHEET.md",
+        "mode": "100644",
+        "blob": "2668592d0bfb4515ea520f7032b09cb18f0a9073",
+        "size": 10195,
+        "sha256": "0680e68c93648a1ce6d52da88a25d3d535718b683b8039914cbf721e5df902fc",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/124_Halley-Joly-Why-Is-The-Ocean-Salty/11_Upload-Package/TOPIC_OPPORTUNITY_SCORE.md",
+        "mode": "100644",
+        "blob": "e737d6056ccb9e8528314bc382323390ed5f42bd",
+        "size": 10072,
+        "sha256": "6236371e1f48a9a0724f1990528432f913c5c49cb597525ca274bba3c3ffd52b",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/124_Halley-Joly-Why-Is-The-Ocean-Salty/11_Upload-Package/evidence_2026-11-20_neighbours.json",
+        "mode": "100644",
+        "blob": "b4bf3334dfa6239d7460b9970a40101bcc2cba94",
+        "size": 8828,
+        "sha256": "b059f2d74c929fe365c6a7985bca7418c06148c527b3a5b34289f79169166742",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/124_Halley-Joly-Why-Is-The-Ocean-Salty/11_Upload-Package/evidence_2026-11-20_public_search.json",
+        "mode": "100644",
+        "blob": "0ebb833b514b04c04e13f3d774c5569ff3eb51b1",
+        "size": 20324,
+        "sha256": "a498b303cc3fcb79abd5db210c6237d224ea4fd2cbd62e6111af9ef43de58910",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/124_Halley-Joly-Why-Is-The-Ocean-Salty/README.md",
+        "mode": "100644",
+        "blob": "72ab9c329bdbfe2d461a0f428317a528299dad2a",
+        "size": 1792,
+        "sha256": "bd8ce1e5aa6f09b4c45d611df68327fa0a3867bc062ee998f5c57d9baebeea7b",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/124_Halley-Joly-Why-Is-The-Ocean-Salty/TOPIC.md",
+        "mode": "100644",
+        "blob": "03eac4b5d30ca44c601ab90e032fb5ed7e62d296",
+        "size": 20594,
+        "sha256": "14bca53983c54c951a17afebc0200e4f54f7d934e43d280e16d6094c1d7852e9",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/124_Halley-Joly-Why-Is-The-Ocean-Salty/production-status.md",
+        "mode": "100644",
+        "blob": "f5ad68e7ca74e334239d601ae9d294c0eac36423",
+        "size": 8541,
+        "sha256": "ca9e04682fb080ec7e2c864e7f550aaf70a715de64c06c2499edc25a6aa6bb2e",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/124_Halley-Joly-Why-Is-The-Ocean-Salty/status.json",
+        "mode": "100644",
+        "blob": "badbc7536bcbceae711d5631e8936496a0f8e10f",
+        "size": 1307,
+        "sha256": "89149842f901dc266dc1dac02551fad6d355b965b306006bf451534d69443a0b",
+        "merged": false
+      }
+    ]
+  },
+  {
+    "pr": 692,
+    "state_after_batch4": "OPEN",
+    "head": "ce20e330d09681d85dd33ec716871ba3050df4bd",
+    "branch": "macbook/J3214",
+    "base_branch": "main",
+    "base_sha": "bc4e8b7f922ed1a765d5e3d80db0baca7016a036",
+    "diff_base": "bc4e8b7f922ed1a765d5e3d80db0baca7016a036",
+    "tree": "5802fae1bd8536081ebe553844c51f0504a58cd2",
+    "tree_inventory_sha256": "4be422405d5ae7c158367d87c289aea3b750cc68bf8a26fafedd1d73c03645ec",
+    "files": [
+      {
+        "path": "02_Video-Projects/125_Galileo-Newton-Laplace-What-Causes-The-Tides/01_Script/episode_script_draft_v01.md",
+        "mode": "100644",
+        "blob": "dbbcb9dee384df4c3067224d60077b29f4bb8263",
+        "size": 2033,
+        "sha256": "6260fe3b439addf2093d3f155814c7942bc93efaeb8a4d8e6843f42364dfb55f",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/125_Galileo-Newton-Laplace-What-Causes-The-Tides/02_Voiceover/README.md",
+        "mode": "100644",
+        "blob": "6a20602ffa03f133083b43f92cdbeed67f6d5cf0",
+        "size": 391,
+        "sha256": "a6f68ce06a3a64cbd983f6d70d387063a0640c30f107dc8011e98d9ae18181ab",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/125_Galileo-Newton-Laplace-What-Causes-The-Tides/04_Generated-Clips/01_Raw/.gitkeep",
+        "mode": "100644",
+        "blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+        "size": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/125_Galileo-Newton-Laplace-What-Causes-The-Tides/07_Edit-Project/.env.example",
+        "mode": "100644",
+        "blob": "a2ea8b0014fefa80c8d357cf8cb934fa8ca449f2",
+        "size": 81,
+        "sha256": "19441f72e7bb760407114028895accd4dc50a346f7dcdfa5cccfad3cc8ef73a1",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/125_Galileo-Newton-Laplace-What-Causes-The-Tides/07_Edit-Project/parts/part-01_plates_v01.json",
+        "mode": "100644",
+        "blob": "e9f6aa08829f8872d550082b049a96ea6ab84372",
+        "size": 2834,
+        "sha256": "0d48ca96c29ce7f39c74b5283a6f41ce17b264e16842b333fa0026012e41309f",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/125_Galileo-Newton-Laplace-What-Causes-The-Tides/08_Thumbnail/README.md",
+        "mode": "100644",
+        "blob": "c7c3126ec1dff806dff62dc557b2b76a54899013",
+        "size": 573,
+        "sha256": "affa66daf70fc04360a72222c09241d8439babf66ab1e18f9d505e75b8902ec8",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/125_Galileo-Newton-Laplace-What-Causes-The-Tides/10_Shorts/README.md",
+        "mode": "100644",
+        "blob": "b617a4bfd1ec93e581b3658bb37ad0a0bfd9a299",
+        "size": 1697,
+        "sha256": "79cad1b576ffbbe639c2fc664d7d458711d0aa5daad9a8df18ef827b941a1ecb",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/125_Galileo-Newton-Laplace-What-Causes-The-Tides/11_Upload-Package/PRE_BUILD_VIDIQ_AUDIT.md",
+        "mode": "100644",
+        "blob": "547684a88f345b9f5d5c4578dd356dd35855bea3",
+        "size": 7936,
+        "sha256": "2e82171097b74397e12333221e446f8144683a4f8a24b217cc9c394a53d59ecf",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/125_Galileo-Newton-Laplace-What-Causes-The-Tides/11_Upload-Package/PRODUCTION_CHECKLIST_V2.md",
+        "mode": "100644",
+        "blob": "8087b4c6e2b2835453fc66fd63da9d861141e99f",
+        "size": 3073,
+        "sha256": "98cb2a10e64c3a5322493ef86f8f3aa25307b1e9462861f4c3568391377a9877",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/125_Galileo-Newton-Laplace-What-Causes-The-Tides/11_Upload-Package/TOPIC_GO_NO_GO_SHEET.md",
+        "mode": "100644",
+        "blob": "00a20329265a97e5eba88cfc20095afd932236fb",
+        "size": 7021,
+        "sha256": "49ab410589d9d7270bac7a1b2e6f5a770c674fbe27a4ec3a0b63c1822d6bf749",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/125_Galileo-Newton-Laplace-What-Causes-The-Tides/11_Upload-Package/TOPIC_OPPORTUNITY_SCORE.md",
+        "mode": "100644",
+        "blob": "f3b39af335e53fffb310c0cc4f146b9a477f2b9a",
+        "size": 6493,
+        "sha256": "0446e60078ca17bcb19d1d25d3cc44d134c4102f93b0792f92ab25082eefaac5",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/125_Galileo-Newton-Laplace-What-Causes-The-Tides/11_Upload-Package/evidence_2026-11-20_neighbours.json",
+        "mode": "100644",
+        "blob": "0a840ecd60b848c9ac1444d0a1e3e05f4e627e12",
+        "size": 4089,
+        "sha256": "4dcf03f3e4804a02a37f5236670ccccf3d092695b8b433c6069df76044cb5e9d",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/125_Galileo-Newton-Laplace-What-Causes-The-Tides/11_Upload-Package/evidence_2026-11-20_public_search.json",
+        "mode": "100644",
+        "blob": "d432b3f3a71172846d5adb1cac384fbc35837240",
+        "size": 18485,
+        "sha256": "747f9859197deb5d8e0737e3616cdf70f5545dd6e4a7fbae5c762beebbd5e4fc",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/125_Galileo-Newton-Laplace-What-Causes-The-Tides/README.md",
+        "mode": "100644",
+        "blob": "23a376e1d0efe0c922cfced00c259cda97ea513d",
+        "size": 1523,
+        "sha256": "3fe0d6ca8535d3322846b6dfe706fa3e11e98b2e6b29cd8819aa8729233cd2b1",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/125_Galileo-Newton-Laplace-What-Causes-The-Tides/TOPIC.md",
+        "mode": "100644",
+        "blob": "fd1903abdd8b24e5387851a2508aaade16eb2d8f",
+        "size": 12773,
+        "sha256": "a21c8f20b1242d4f693efa3fc60d3a55aab64ae5b709a5bc0fc7bf183470fb4d",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/125_Galileo-Newton-Laplace-What-Causes-The-Tides/production-status.md",
+        "mode": "100644",
+        "blob": "8bdb466b14e344b8d98984aa0a8126cd0147f1ba",
+        "size": 3305,
+        "sha256": "800c98acb4544213f4ee6eec96fcb7ef19c474fcee819e2991178a284efdfbfb",
+        "merged": false
+      },
+      {
+        "path": "02_Video-Projects/125_Galileo-Newton-Laplace-What-Causes-The-Tides/status.json",
+        "mode": "100644",
+        "blob": "a264051cfab72f9714a29f1a96efd43a4bb5ecb7",
+        "size": 1412,
+        "sha256": "7f25f391ddd708487930058e0fb0a41c0fab7cfbd10a73c8f94c977e73589788",
+        "merged": false
+      }
+    ]
+  }
+]
