@@ -51,17 +51,17 @@
       "state": "doing",
       "due": "2026-12-05",
       "owner": "Chief",
-      "since": "2026-11-26",
+      "since": "2026-12-01",
       "underway": false,
-      "waiting": "Non-producer Chief review & merge of vo_check Bethe alias PR + Chief VO PASS on hos_136_short_S01_v02_tight (18.70 s) and hos_136_short_S02_v02_tight (18.74 s)",
+      "waiting": "Non-producer Chief (Claude/Codex) final VO PASS & PR #798 merge on hos_136_short_S01_v02_s3splice_tight (18.80 s, vo_check PASS, Scribe 95.35% PASS) and already-KEEP hos_136_short_S02_v02_tight (18.74 s, vo_check PASS)",
       "steps": [
         2,
         2
       ],
-      "steps_unit": "Shorts recorded (S02 vo_check PASS; S01 awaits vo_check Bethe alias PR + Chief VO PASS)",
-      "left": "about 15 minutes (Chief VO review)",
-      "eta": "2026-11-27",
-      "note": "J3679 (26 Nov): recorded S01 (v02 raw 21.28 s -> pause-tightened 18.70 s, atempo 1.00, accurate /beɪtə/ Bethe, vo_check flags only bethe/beta ASR homophone — separate alias PR opened; bounded retake v02b kept on NAS) & S02 (v02 raw 21.92 s -> pause-tightened 18.74 s, atempo 1.00, vo_check PASS 0 word diffs); 10/10 NAS files SHA-256 verified; 355 ElevenLabs credits settled (7,630 -> 7,275 left); parked for non-producer Chief VO PASS."
+      "steps_unit": "Shorts ready for Chief PASS & merge (S02 KEEP; S01 sentence-3 splice vo_check & Scribe PASS)",
+      "left": "about 10 minutes (Chief PR #798 merge & PASS)",
+      "eta": "2026-12-02",
+      "note": "J3679 (26 Nov) + J3781 (1 Dec, Claude 09:50Z ruling: S02 KEEP, S01 RETAKE sentence 3 only): bounded 80-char pickup s3_pickup_v01 rejected ('Betha...prove', 37 cr); spliced S01 sentence 3 from v02 ('Bethe and Konopinski') + v02b ('proved radiation...', +1.2 dB) into hos_136_short_S01_v02_s3splice_tight (18.80 s, -20.0 LUFS, atempo 1.00, vo_check PASS 0 diffs, Scribe v2 95.35% PASS, direct audio_input listen seamless); 14/14 NAS WAV/MP3 preserved & verified; parked for non-producer Chief merge of PR #798."
     },
     "picture": {
       "state": "todo",
