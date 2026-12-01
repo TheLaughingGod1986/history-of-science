@@ -1,0 +1,151 @@
+{
+  "nas": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/009_The-Falling-Moon-Gravity/10_Shorts/J3871/v06",
+  "files": 36,
+  "mismatches": [],
+  "sha256": {
+    "hos_009_s03_apple_head_v06.mp4": {
+      "local": "360e8e7ffc3b0966a35ebe147f347c225c3ab6b9c4bf66a6e3c5a3af0c881c44",
+      "nas": "360e8e7ffc3b0966a35ebe147f347c225c3ab6b9c4bf66a6e3c5a3af0c881c44"
+    },
+    "stems/vo.wav": {
+      "local": "895ea0d7ae5b92f9fe9db1ac04a25e073b273ec6b45b6ac1db82cb5ba321eebb",
+      "nas": "895ea0d7ae5b92f9fe9db1ac04a25e073b273ec6b45b6ac1db82cb5ba321eebb"
+    },
+    "stems/bed.wav": {
+      "local": "f6e9407a2139e4a7e547bf1811b5b93969fd682817d0a46eb0ea73c3ad055c05",
+      "nas": "f6e9407a2139e4a7e547bf1811b5b93969fd682817d0a46eb0ea73c3ad055c05"
+    },
+    "stems/sfx.wav": {
+      "local": "4f79565aa0f348e2613ca596c4832c44da2d8e7f2557139fcff2a03806f7cafe",
+      "nas": "4f79565aa0f348e2613ca596c4832c44da2d8e7f2557139fcff2a03806f7cafe"
+    },
+    "BUILD.json": {
+      "local": "75fb4f55029220f1f055fd1ff04851067fe4d736341d61049457a9a8bf48b3e0",
+      "nas": "75fb4f55029220f1f055fd1ff04851067fe4d736341d61049457a9a8bf48b3e0"
+    },
+    "CORRESPONDENCE.json": {
+      "local": "e0fb86d1a7839bdd500f34754bba4822487291c5c8f3dde99ea99a3774c148d2",
+      "nas": "e0fb86d1a7839bdd500f34754bba4822487291c5c8f3dde99ea99a3774c148d2"
+    },
+    "DIAGNOSIS.json": {
+      "local": "40a3d18fc36d539d53cff239484456ee0cee13c9075b2880b38a1f366fa24f2e",
+      "nas": "40a3d18fc36d539d53cff239484456ee0cee13c9075b2880b38a1f366fa24f2e"
+    },
+    "GATES.json": {
+      "local": "aa7f169cce85d5f42ab7f10ae2b65398533d5f611562539c09e90b75902e0635",
+      "nas": "aa7f169cce85d5f42ab7f10ae2b65398533d5f611562539c09e90b75902e0635"
+    },
+    "HASHES.json": {
+      "local": "37da190e512a7c251a3aa8c59644528bb5f71387b1d54a7be36e71dabc4f55fb",
+      "nas": "37da190e512a7c251a3aa8c59644528bb5f71387b1d54a7be36e71dabc4f55fb"
+    },
+    "J4255-gates.py": {
+      "local": "d5f5290f8ad255505ecb617b4dda0021a86c54f7d49a2644a966baddc42c1c26",
+      "nas": "d5f5290f8ad255505ecb617b4dda0021a86c54f7d49a2644a966baddc42c1c26"
+    },
+    "J4255-verify.py": {
+      "local": "20f46b07fa1dcd7c697fd963ee992fbea8eb4360c4b43ec8f19ee96bcb56a46d",
+      "nas": "20f46b07fa1dcd7c697fd963ee992fbea8eb4360c4b43ec8f19ee96bcb56a46d"
+    },
+    "OPENING_FRAMES.json": {
+      "local": "13241915c2e69051e1afa7204a9107f399fb8878bb71b73e81537234ab55eafd",
+      "nas": "13241915c2e69051e1afa7204a9107f399fb8878bb71b73e81537234ab55eafd"
+    },
+    "PRESCRIPTION.md": {
+      "local": "4d9bec56eefb39193bd065deeefc747bf724709d64ad3259e24555dda199da48",
+      "nas": "4d9bec56eefb39193bd065deeefc747bf724709d64ad3259e24555dda199da48"
+    },
+    "REPORT.md": {
+      "local": "b11d959b6c1d62b49f556e485963c9c8fa09bfaaa70480e9473d2cf6691ba6a6",
+      "nas": "b11d959b6c1d62b49f556e485963c9c8fa09bfaaa70480e9473d2cf6691ba6a6"
+    },
+    "UNCHANGED_INPUTS.json": {
+      "local": "511b24d8bf434a714f55889ad44bdc6c63ae9fab38467d768739c9b24e51d4f6",
+      "nas": "511b24d8bf434a714f55889ad44bdc6c63ae9fab38467d768739c9b24e51d4f6"
+    },
+    "cuts.json": {
+      "local": "9ac4042fadf917395e7814c0e45a588257b05089998425237a31034a1e92cdaa",
+      "nas": "9ac4042fadf917395e7814c0e45a588257b05089998425237a31034a1e92cdaa"
+    },
+    "diagnose.py": {
+      "local": "4a02962b843cfb6250ee68684ebbeed757383fa5ef75a0a31c3a4625f5ce0a20",
+      "nas": "4a02962b843cfb6250ee68684ebbeed757383fa5ef75a0a31c3a4625f5ce0a20"
+    },
+    "diagnose.txt": {
+      "local": "efae43b5dcf27435a7014700a9a2b53c7861192c76afee18026f83206c5e5ae1",
+      "nas": "efae43b5dcf27435a7014700a9a2b53c7861192c76afee18026f83206c5e5ae1"
+    },
+    "hos_009_s03_apple_head_v06_open_sheet.jpg": {
+      "local": "a7e026af17a246fdd30aca3e4efa4c0d3d3da8545a937e21328a0375199ca3d5",
+      "nas": "a7e026af17a246fdd30aca3e4efa4c0d3d3da8545a937e21328a0375199ca3d5"
+    },
+    "music.json": {
+      "local": "c2415ecbe477e23fa6f1e6d33ab7b93d23630bdfd031da36a20ffa3d4146b71f",
+      "nas": "c2415ecbe477e23fa6f1e6d33ab7b93d23630bdfd031da36a20ffa3d4146b71f"
+    },
+    "music.txt": {
+      "local": "d455322ecc565c38313867164aca1c5654c7adac93996a2296a322f044d02052",
+      "nas": "d455322ecc565c38313867164aca1c5654c7adac93996a2296a322f044d02052"
+    },
+    "open.txt": {
+      "local": "7dd841659d7d70758638c3686476f143a500ec50d3242b46ed969ffe3b16c3f8",
+      "nas": "7dd841659d7d70758638c3686476f143a500ec50d3242b46ed969ffe3b16c3f8"
+    },
+    "phone_framing_contact_9x16.jpg": {
+      "local": "0751345f75e81bc95739ba09a95a69468498355c487e8ad70667339106388708",
+      "nas": "0751345f75e81bc95739ba09a95a69468498355c487e8ad70667339106388708"
+    },
+    "picture/PICTURE_QA.md": {
+      "local": "8597a4f1c2a2ebaa290b285f27cc69446f5f1d390a966ff50e6f6093e3d49327",
+      "nas": "8597a4f1c2a2ebaa290b285f27cc69446f5f1d390a966ff50e6f6093e3d49327"
+    },
+    "picture/picture_qa.json": {
+      "local": "f0558e97badbb13ac49774a86a117634dc691bd1d461f175921bbb8186454130",
+      "nas": "f0558e97badbb13ac49774a86a117634dc691bd1d461f175921bbb8186454130"
+    },
+    "picture/picture_qa_review.jpg": {
+      "local": "db7c3ba629258674ca96b7d80b27fd3b0ca227f2aabc903103febc8b6f4a64f5",
+      "nas": "db7c3ba629258674ca96b7d80b27fd3b0ca227f2aabc903103febc8b6f4a64f5"
+    },
+    "picture.txt": {
+      "local": "7204038a3509deab200a8d71427cb410ce4aad8033ddccf08615acbe97490aa8",
+      "nas": "7204038a3509deab200a8d71427cb410ce4aad8033ddccf08615acbe97490aa8"
+    },
+    "polish.json": {
+      "local": "8bb5464de8eeecdf7ddf730acae20572b6b3f05477c562447fdf3273b3ff2525",
+      "nas": "8bb5464de8eeecdf7ddf730acae20572b6b3f05477c562447fdf3273b3ff2525"
+    },
+    "polish.txt": {
+      "local": "db0df8521d3b626b1ffb6acc99eb252514ef4325d3b09f763aada26720891ccc",
+      "nas": "db0df8521d3b626b1ffb6acc99eb252514ef4325d3b09f763aada26720891ccc"
+    },
+    "pool.json": {
+      "local": "e1ae3306b52f39428b4d1e43eade5262c671f9e00e2b86fa4145ded32f412244",
+      "nas": "e1ae3306b52f39428b4d1e43eade5262c671f9e00e2b86fa4145ded32f412244"
+    },
+    "sfx.json": {
+      "local": "8c48f5379625610d435a39ddf1c8b73283f154d12a9aacafdfe82b39f4f54a2a",
+      "nas": "8c48f5379625610d435a39ddf1c8b73283f154d12a9aacafdfe82b39f4f54a2a"
+    },
+    "sfx.txt": {
+      "local": "d93655031794920b4df64bc871f3786736ac8bd980ca28acfe9468691fc1a8b6",
+      "nas": "d93655031794920b4df64bc871f3786736ac8bd980ca28acfe9468691fc1a8b6"
+    },
+    "spoken.txt": {
+      "local": "6738d0d2655b1ea6701e40c0798fdaced3bc451bbde28c8ca0a9a3f319fe2fba",
+      "nas": "6738d0d2655b1ea6701e40c0798fdaced3bc451bbde28c8ca0a9a3f319fe2fba"
+    },
+    "terminal_loop.json": {
+      "local": "d8a11f94ed624dcdd8004568a03ae2df828d27e03a5f60192f11412929b65dde",
+      "nas": "d8a11f94ed624dcdd8004568a03ae2df828d27e03a5f60192f11412929b65dde"
+    },
+    "vo.txt": {
+      "local": "d10533279fe85f47c50f9f0f2f12a936a0af909c50c4b3764382ebc463e8b6fa",
+      "nas": "d10533279fe85f47c50f9f0f2f12a936a0af909c50c4b3764382ebc463e8b6fa"
+    },
+    "words.json": {
+      "local": "4fe2456a14bff39ca1a3ec406ba993e2fb8b12d59abbec1bfd0b36f8c3bb73b8",
+      "nas": "4fe2456a14bff39ca1a3ec406ba993e2fb8b12d59abbec1bfd0b36f8c3bb73b8"
+    }
+  }
+}

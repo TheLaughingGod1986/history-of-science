@@ -33,14 +33,23 @@ shutil.copy2(OLD/'sfx.wav',WORK/'sfx.wav')
 # House text: white Didot italic, dark outline + soft drop shadow, no panel.
 W,H=952,1692; WHITE=(255,255,255,255); INK=(18,14,12,255); YEL=b.YEL
 def fnt(s,idx=1): return ImageFont.truetype(b.FONT,s,index=idx)
-def text_layer(lines,y_top,stroke):
-    """lines: list of (font, [(token,hot)]); centred, returns RGBA with shadow."""
+DASH='\u2013'  # Didot has no en dash glyph (all three faces): draw it as a short rule in the text colour.
+def tlen(f,t): return f.size*0.5 if t==DASH else f.getlength(t)
+def text_layer(lines,y_top,stroke,right=None):
+    """lines: list of (font, [(token,hot)]); centred (or right-aligned to x=right), returns RGBA with shadow."""
     im=Image.new('RGBA',(W,H)); dr=ImageDraw.Draw(im); sh=Image.new('RGBA',(W,H)); ds=ImageDraw.Draw(sh); y=y_top
     for f,toks in lines:
-        sp=f.getlength(' '); lw=f.getlength(' '.join(t for t,_ in toks)); x=(W-lw)/2; asc,desc=f.getmetrics()
+        sp=f.getlength(' '); lw=sum(tlen(f,t) for t,_ in toks)+sp*(len(toks)-1); x=(W-lw)/2 if right is None else right-lw; asc,desc=f.getmetrics()
         for t,hot in toks:
-            ds.text((x+4,y+5),t,font=f,fill=(0,0,0,170),stroke_width=stroke,stroke_fill=(0,0,0,170))
-            dr.text((x,y),t,font=f,fill=YEL if hot else WHITE,stroke_width=stroke,stroke_fill=INK); x+=f.getlength(t)+sp
+            col=YEL if hot else WHITE
+            if t==DASH:
+                ym=y+asc*0.62; th=max(2,f.size//14); box=[x,ym-th/2,x+tlen(f,t),ym+th/2]
+                ds.rectangle([box[0]+4,box[1]+5,box[2]+4,box[3]+5],fill=(0,0,0,170),outline=(0,0,0,170),width=stroke)
+                dr.rectangle([box[0]-stroke,box[1]-stroke,box[2]+stroke,box[3]+stroke],fill=INK); dr.rectangle(box,fill=col)
+            else:
+                ds.text((x+4,y+5),t,font=f,fill=(0,0,0,170),stroke_width=stroke,stroke_fill=(0,0,0,170))
+                dr.text((x,y),t,font=f,fill=col,stroke_width=stroke,stroke_fill=INK)
+            x+=tlen(f,t)+sp
         y+=asc+desc+int(f.size*0.12)
     from PIL import ImageFilter
     out=sh.filter(ImageFilter.GaussianBlur(4)); out.alpha_composite(im); return out
@@ -51,15 +60,22 @@ def wrap(f,toks,maxw):
         else: cur.append(t)
     return lines+[cur]
 overlays=[]
-b.TOTAL=TOTAL; b.HOOK_OUT=1.65; b.HOOK_LINES=["The apple **didn't**",'hit him on','the head.']
-b.render_hook(WORK/'hook.png'); overlays.append((WORK/'hook.png',0,1.65))  # hook already box-free in v05
+# Hook: same words and house Didot Bold as v05, two lines in 0.065-0.18 H so it sits above Old Newton's hair
+# (hair top ~0.20 H after the 0.80 s cut, probed on picture.mp4 at 1.0 s); still inside the gate's 0.08-0.48 H frame-0 band.
+HOOK_LINES=["The apple **didn't**",'hit him on the head.']; HOOK_TOP=0.065; hs=88
+hf=ImageFont.truetype(b.FONT,hs,index=2); hl=[[(w.strip('*'),w.startswith('**')) for w in ln.split()] for ln in HOOK_LINES]
+while max(hf.getlength(' '.join(t for t,_ in ln)) for ln in hl)>W-96: hs-=2; hf=ImageFont.truetype(b.FONT,hs,index=2)
+him=Image.new('RGBA',(W,H)); hbox=b._draw_styled_lines(ImageDraw.Draw(him),hl,hf,int(H*HOOK_TOP),stroke=8,pad_x=0,pad_y=0,radius=0,bg=None)
+him.save(WORK/'hook.png'); overlays.append((WORK/'hook.png',0,1.65))
+HOOK_INFO={'lines':[l.replace('**','') for l in HOOK_LINES],'font_size':hs,'box_pct_y':[round(100*hbox[1]/H,1),round(100*hbox[3]/H,1)]}
 for i,c in enumerate(b.chunk_words(words)):
     f=fnt(62); toks=[(w.strip('*'),w.startswith('**')) for w in c['styled'].split()]
     ls=wrap(f,toks,W-120); asc,desc=f.getmetrics(); bh=len(ls)*(asc+desc+int(62*0.12))
     p=WORK/f'cap{i}.png'; text_layer([(f,l) for l in ls],H-330-bh,5).save(p); overlays.append((p,c['t0'],c['t1']))
-# WHO card: lower part of the 16:9 band, below Old Newton's face/hands (crop 745, hands sit ~y 700-1000).
-fw=fnt(66); fy=fnt(46)
-who=text_layer([(fw,[('Isaac',False),('Newton',False)]),(fy,[('1642–1727',True)])],b.BAND_TOP+b.BAND_H-150+120,5)
+# WHO card: right side of the 16:9 band (x ~0.62-0.96 W, y ~0.39-0.47 H) over the bookshelf; Old Newton's face, hair
+# and hands stay left of ~0.62 W through 5.0-8.0 s (probed at 5.0/5.6/6.2/6.8/7.4/7.95 s), well clear of the captions (~0.76 H).
+fw=fnt(58); fy=fnt(42); WHO_TOP=int(H*0.39)
+who=text_layer([(fw,[('Isaac',False),('Newton',False)]),(fy,[('1642',True),(DASH,True),('1727',True)])],WHO_TOP,5,right=W-36)
 who.save(WORK/'who.png'); overlays.append((WORK/'who.png',5.0,8.0))
 fk=fnt(34); ft=fnt(52); title='How Isaac Newton Proved Gravity Using the Moon'
 tl=wrap(ft,[(t,t in ('Newton','Moon')) for t in title.split()],W-140)
@@ -79,6 +95,6 @@ qa=HERE/'J3871/v06'; qa.mkdir(parents=True,exist_ok=True)
 meta={'job':'J4255','parent_fix':'J3872','film':'009','status':'DRAFT, NOT PASSED','previous':{'v05':'f5b49520d63ed62af80329ec629e95c94669e1aa20dd689587747287bf9fc51a'},
  'draft':str(out),'sha256':b.sha256(out),'duration_s':b.probe(out),'vo_breath_added_s':BREATH,'bed':{'score':str(SCORE),'in':140,'tail_crossfade_s':XF,'tail_into':[140-XF,140]},
  'picture_plan':[{'timeline_in':a,'timeline_out':z,'source':str(s),'source_in':ss,'source_out':round(ss+z-a,2),'crop_x':cx,'note':n} for a,z,s,ss,cx,n in PLAN],
- 'seg_sha256':{f'seg{i}':b.sha256(WORK/f'seg{i}.mp4') for i in range(4)},'words':words,'spoken':' '.join(w['word'] for w in words),'heard':False,'watched':False,'spend':0}
-(qa/'BUILD.json').write_text(json.dumps(meta,indent=2,ensure_ascii=False)+'\n'); (qa/'words.json').write_text(json.dumps({'words':words},indent=2)+'\n'); (qa/'spoken.txt').write_text(meta['spoken']+'\n')
+ 'seg_sha256':{f'seg{i}':b.sha256(WORK/f'seg{i}.mp4') for i in range(4)},'hook':HOOK_INFO,'who':{'top_px':WHO_TOP,'right_px':W-36,'window_s':[5.0,8.0]},'words':words,'spoken':' '.join(w['word'] for w in words),'heard':False,'watched':False,'spend':0}
+(qa/'BUILD.json').write_text(json.dumps(meta,indent=2,ensure_ascii=False)+'\n'); (qa/'words.json').write_text(json.dumps({'vo_sha256':b.sha256(WORK/'vo.wav'),'words':words},indent=2)+'\n'); (qa/'spoken.txt').write_text(meta['spoken']+'\n')
 print(json.dumps({k:meta[k] for k in ['draft','duration_s','sha256']}))

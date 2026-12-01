@@ -1,0 +1,130 @@
+{
+  "rule": {
+    "low_detail": "FAIL: luma std < 13.44 and edge density < 0.0259 (absolute floor); WARN: luma std < 18.0 or edge density < film p5",
+    "split_panel": "full-height/width seam or gutter",
+    "split_panel_gutter": "gutter counts only with edge density >= 0.01 in the 10% band on both sides",
+    "near_black": "mean < 28.0 or p95 < 50.0",
+    "noise": "grain std > 6 over structure std < 12, and the 8x-downscaled frame under the low-detail floor (std < 13.44 and edge density < 0.0259)",
+    "jitter": "centre-patch phase correlation: reversal against trend or > 0.35 px off trend"
+  },
+  "low_detail_floor": {
+    "std": 13.44,
+    "edge": 0.0259,
+    "calibration": {
+      "video": "025_MarsRobot_full_rough_v02d.mp4",
+      "factor": 1.2,
+      "frames": [
+        {
+          "source": "PIA22223.jpg",
+          "t": 201.0,
+          "std": 12.1,
+          "edge": 0.0223
+        },
+        {
+          "source": "PIA22223.jpg",
+          "t": 216.3,
+          "std": 11.2,
+          "edge": 0.0216
+        },
+        {
+          "source": "PIA22929.jpg",
+          "t": 297.4,
+          "std": 26.54,
+          "edge": 0.5735
+        }
+      ]
+    }
+  },
+  "video": "/Volumes/MiniWork/scratch/J4255-build-v06/hos_009_s03_apple_head_v06.mp4",
+  "edge_floor": 0.0416,
+  "verdict": "PASS",
+  "failed": [],
+  "warn": [
+    {
+      "row": "apple_2",
+      "cut": 1,
+      "t": 4.52,
+      "source": "/Volumes/data/mac-mini-archive/YouTube/History Of Science/02_Video-Projects/009_The-Falling-Moon-Gravity/04_Generated-Clips/part02/raw/v01/06_old_newton_tells_t1.mp4",
+      "why": [
+        "low detail: edge density 0.0341 < film p5 0.0416"
+      ]
+    }
+  ],
+  "reviewed_ok": [],
+  "rows": [
+    {
+      "cut": 0,
+      "row": "apple_1",
+      "source": "/Volumes/data/mac-mini-archive/YouTube/History Of Science/02_Video-Projects/009_The-Falling-Moon-Gravity/04_Generated-Clips/part02/raw/v01/08_the_apple_t1.mp4",
+      "t": 0.4,
+      "std": 50.68,
+      "mean": 88.69,
+      "p95": 189.0,
+      "edge": 0.0991,
+      "hf": 11.87,
+      "lf": 41.95,
+      "std8": 45.27,
+      "edge8": 0.4678,
+      "seams": [],
+      "video": true,
+      "fail": [],
+      "warn": []
+    },
+    {
+      "cut": 1,
+      "row": "apple_2",
+      "source": "/Volumes/data/mac-mini-archive/YouTube/History Of Science/02_Video-Projects/009_The-Falling-Moon-Gravity/04_Generated-Clips/part02/raw/v01/06_old_newton_tells_t1.mp4",
+      "t": 4.52,
+      "std": 33.16,
+      "mean": 39.97,
+      "p95": 115.0,
+      "edge": 0.0341,
+      "hf": 7.51,
+      "lf": 28.24,
+      "std8": 30.02,
+      "edge8": 0.2172,
+      "seams": [],
+      "video": true,
+      "fail": [],
+      "warn": [
+        "low detail: edge density 0.0341 < film p5 0.0416"
+      ]
+    },
+    {
+      "cut": 2,
+      "row": "apple_4",
+      "source": "/Volumes/data/mac-mini-archive/YouTube/History Of Science/02_Video-Projects/009_The-Falling-Moon-Gravity/04_Generated-Clips/part02/raw/v01/07_orchard_bench_t1.mp4",
+      "t": 12.22,
+      "std": 61.11,
+      "mean": 77.68,
+      "p95": 222.0,
+      "edge": 0.1233,
+      "hf": 14.81,
+      "lf": 51.66,
+      "std8": 55.13,
+      "edge8": 0.4163,
+      "seams": [],
+      "video": true,
+      "fail": [],
+      "warn": []
+    },
+    {
+      "cut": 3,
+      "row": "apple_6",
+      "source": "/Volumes/data/mac-mini-archive/YouTube/History Of Science/02_Video-Projects/009_The-Falling-Moon-Gravity/04_Generated-Clips/part02/raw/v01/08_the_apple_t1.mp4",
+      "t": 16.65,
+      "std": 48.25,
+      "mean": 89.73,
+      "p95": 174.0,
+      "edge": 0.084,
+      "hf": 8.15,
+      "lf": 43.04,
+      "std8": 45.07,
+      "edge8": 0.4279,
+      "seams": [],
+      "video": true,
+      "fail": [],
+      "warn": []
+    }
+  ]
+}
