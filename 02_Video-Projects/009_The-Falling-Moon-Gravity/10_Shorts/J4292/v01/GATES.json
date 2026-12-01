@@ -1,0 +1,97 @@
+{
+  "sfx": {
+    "command": [
+      "/opt/homebrew/opt/python@3.14/bin/python3.14",
+      "/Users/benjaminoats/YouTube/orbit-with-ben/scripts/sfx_kit.py",
+      "level",
+      "--vo",
+      "/Volumes/MiniWork/scratch/J4292/out/stems/vo.wav",
+      "--sfx",
+      "/Volumes/MiniWork/scratch/J4292/out/stems/sfx.wav",
+      "--bed",
+      "/Volumes/MiniWork/scratch/J4292/out/stems/bed.wav",
+      "--minutes",
+      "0.301",
+      "--out",
+      "/Volumes/MiniWork/scratch/J4292/hos-wt/02_Video-Projects/009_The-Falling-Moon-Gravity/10_Shorts/J4292/v01/sfx.json"
+    ],
+    "exit": 0,
+    "output": "SFX level PASS: VO -19.5 LUFS, SFX -48.9 LUFS, 1 hits"
+  },
+  "open": {
+    "command": [
+      "/opt/homebrew/opt/python@3.14/bin/python3.14",
+      "/Volumes/MiniWork/scratch/J4292/hos-wt/00_Brand/Channel-Setup/tools/gate_shorts_open.py",
+      "check",
+      "/Volumes/MiniWork/scratch/J4292/out/hos_009_s04_newtons_cannon_v01.mp4",
+      "--air-date",
+      "2026-12-06",
+      "--sheet-dir",
+      "/Volumes/MiniWork/scratch/J4292/hos-wt/02_Video-Projects/009_The-Falling-Moon-Gravity/10_Shorts/J4292/v01",
+      "--meta",
+      "/Volumes/MiniWork/scratch/J4292/out/hos_009_s04_newtons_cannon_v01_meta.json",
+      "--script",
+      "/Volumes/MiniWork/scratch/J4292/hos-wt/02_Video-Projects/009_The-Falling-Moon-Gravity/10_Shorts/J4292/v01/spoken.txt",
+      "--vo",
+      "/Volumes/MiniWork/scratch/J4292/out/stems/vo.wav"
+    ],
+    "exit": 0,
+    "output": "PASS  hos_009_s04_newtons_cannon_v01.mp4  dur=18.07s  audio=-17.5dB  motion=28.97  f0diff=5.92  cut1=2.4s  vo_onset=0.03s  tail_gap=0.97s  vo_src=/Volumes/MiniWork/scratch/J4292/out/stems/vo.wav  dhash=80801820994c398b\n   full-bleed 0.00s  fills the frame  sharp above/middle/below=0.071/0.688/0.439  detail top/centre/bottom=20.07/13.86/8.33  spread top/bottom=57.12/42.4\n   full-bleed 0.25s  fills the frame  sharp above/middle/below=None/0.692/None  detail top/centre/bottom=20.08/13.85/9.73  spread top/bottom=56.76/42.18\n   full-bleed 0.50s  fills the frame  sharp above/middle/below=None/0.687/None  detail top/centre/bottom=20.17/13.86/10.09  spread top/bottom=56.33/42.17\n   full-bleed whole Short  0/19 frames padded at one a second, 0/37 at two a second  padded stretches: none  no end card named in meta\n   sheet /Volumes/MiniWork/scratch/J4292/hos-wt/02_Video-Projects/009_The-Falling-Moon-Gravity/10_Shorts/J4292/v01/hos_009_s04_newtons_cannon_v01_open_sheet.jpg"
+  },
+  "picture": {
+    "command": [
+      "/opt/homebrew/opt/python@3.14/bin/python3.14",
+      "/Volumes/MiniWork/scratch/J4292/hos-wt/scripts/picture_qa.py",
+      "/Volumes/MiniWork/scratch/J4292/out/hos_009_s04_newtons_cannon_v01.mp4",
+      "--cuts",
+      "/Volumes/MiniWork/scratch/J4292/hos-wt/02_Video-Projects/009_The-Falling-Moon-Gravity/10_Shorts/J4292/v01/cuts.json",
+      "--pool",
+      "/Volumes/MiniWork/scratch/J4292/hos-wt/02_Video-Projects/009_The-Falling-Moon-Gravity/10_Shorts/J4292/v01/pool.json",
+      "--out-dir",
+      "/Volumes/MiniWork/scratch/J4292/hos-wt/02_Video-Projects/009_The-Falling-Moon-Gravity/10_Shorts/J4292/v01/picture",
+      "--terminal-loop",
+      "/Volumes/MiniWork/scratch/J4292/hos-wt/02_Video-Projects/009_The-Falling-Moon-Gravity/10_Shorts/J4292/v01/terminal_loop.json"
+    ],
+    "exit": 0,
+    "output": "WARN   0:01 row cannon_1 /Volumes/data/mac-mini-archive/YouTube/History Of Science/02_Video-Projects/009_The-Falling-Moon-Gravity/04_Generated-Clips/part03/raw/v01/02_cannon_world_t1.mp4: sharpness: upscaled 2.35x, may look soft\nWARN   0:04 row cannon_2 /Volumes/data/mac-mini-archive/YouTube/History Of Science/02_Video-Projects/009_The-Falling-Moon-Gravity/04_Generated-Clips/part02/raw/v01/05_working_alone_t1.mp4: sharpness: upscaled 2.35x, may look soft\nWARN   0:09 row cannon_3 /Volumes/data/mac-mini-archive/YouTube/History Of Science/02_Video-Projects/009_The-Falling-Moon-Gravity/04_Generated-Clips/part03/raw/v01/03_shot_slow_t1.mp4: sharpness: upscaled 2.35x, may look soft\nWARN   0:15 row cannon_4 /Volumes/data/mac-mini-archive/YouTube/History Of Science/02_Video-Projects/009_The-Falling-Moon-Gravity/04_Generated-Clips/part03/raw/v01/04_shot_faster_t1.mp4: sharpness: upscaled 2.35x, may look soft; low detail: edge density 0.0178 < film p5 0.0231\nWARN   0:18 row cannon_5 /Volumes/data/mac-mini-archive/YouTube/History Of Science/02_Video-Projects/009_The-Falling-Moon-Gravity/04_Generated-Clips/part03/raw/v01/02_cannon_world_t1.mp4: sharpness: upscaled 2.35x, may look soft; terminal loop: prescribed return classified; human moving/phone and audio review; samples do not establish seamless motion\npicture QA PASS: 0 of 5 cuts fail, 5 to look at -> /Volumes/MiniWork/scratch/J4292/hos-wt/02_Video-Projects/009_The-Falling-Moon-Gravity/10_Shorts/J4292/v01/picture/PICTURE_QA.md, /Volumes/MiniWork/scratch/J4292/hos-wt/02_Video-Projects/009_The-Falling-Moon-Gravity/10_Shorts/J4292/v01/picture/picture_qa_review.jpg"
+  },
+  "polish": {
+    "command": [
+      "/opt/homebrew/opt/python@3.14/bin/python3.14",
+      "/Users/benjaminoats/YouTube/orbit-with-ben/scripts/polish_gate.py",
+      "/Volumes/MiniWork/scratch/J4292/out/hos_009_s04_newtons_cannon_v01.mp4",
+      "--cuts",
+      "/Volumes/MiniWork/scratch/J4292/hos-wt/02_Video-Projects/009_The-Falling-Moon-Gravity/10_Shorts/J4292/v01/cuts.json",
+      "--out",
+      "/Volumes/MiniWork/scratch/J4292/hos-wt/02_Video-Projects/009_The-Falling-Moon-Gravity/10_Shorts/J4292/v01/polish.json"
+    ],
+    "exit": 0,
+    "output": "cannon_1     1.2s /Volumes/data/mac-mini-archi ok\ncannon_2     3.7s /Volumes/data/mac-mini-archi ok\ncannon_3     8.9s /Volumes/data/mac-mini-archi ok\ncannon_4    15.0s /Volumes/data/mac-mini-archi WARN low detail: edge density 0.0178 < film p5 0.0231\ncannon_5    17.6s /Volumes/data/mac-mini-archi ok\npolish gate PASS: 0 of 5 rows failed, 1 to look at -> /Volumes/MiniWork/scratch/J4292/hos-wt/02_Video-Projects/009_The-Falling-Moon-Gravity/10_Shorts/J4292/v01/polish.json"
+  },
+  "music": {
+    "command": [
+      "/opt/homebrew/opt/python@3.14/bin/python3.14",
+      "/Users/benjaminoats/YouTube/orbit-with-ben/scripts/music_gate.py",
+      "/Users/benjaminoats/YouTube/History Of Science/02_Video-Projects/009_The-Falling-Moon-Gravity",
+      "--bed",
+      "/Users/benjaminoats/YouTube/History Of Science/02_Video-Projects/009_The-Falling-Moon-Gravity/05_Music/hos_009_score_v04_synth.wav",
+      "--video",
+      "/Volumes/MiniWork/scratch/J4292/out/hos_009_s04_newtons_cannon_v01.mp4",
+      "--out",
+      "/Volumes/MiniWork/scratch/J4292/hos-wt/02_Video-Projects/009_The-Falling-Moon-Gravity/10_Shorts/J4292/v01/music.json"
+    ],
+    "exit": 0,
+    "output": "WARN reused: couldn't read part01_zoo_of_stuff_v02.mp3 to compare (OSError); download it or pass --others\nWARN reused: couldn't read part01_zoo_of_stuff_v02.wav to compare (OSError); download it or pass --others\nmusic gate PASS: hos_009_score_v04_synth.wav, 535.3 s, about 52.2 BPM, brief Pace: 60-68 BPM"
+  },
+  "vo": {
+    "command": [
+      "bash",
+      "/Volumes/MiniWork/scratch/J4292/hos-wt/00_Brand/Channel-Setup/tools/vo_check_py312.sh",
+      "/Volumes/MiniWork/scratch/J4292/out/stems/vo.wav",
+      "--script",
+      "/Volumes/MiniWork/scratch/J4292/hos-wt/02_Video-Projects/009_The-Falling-Moon-Gravity/10_Shorts/J4292/v01/spoken.txt"
+    ],
+    "exit": 0,
+    "output": "PASS  vo.wav  0:18.05  mean -22.8 dB  peak -4.4 dB  160 wpm"
+  }
+}

@@ -1,0 +1,388 @@
+{
+  "verdict": "PASS",
+  "terminal_loop": {
+    "status": "rendered_correspondence",
+    "eligible_cut": 4,
+    "errors": [],
+    "evidence": {
+      "source": "/Volumes/data/mac-mini-archive/YouTube/History Of Science/02_Video-Projects/009_The-Falling-Moon-Gravity/04_Generated-Clips/part03/raw/v01/02_cannon_world_t1.mp4",
+      "sha256": "8beb12f036d956a070893b0430624a80b2c75119384595e50a90b65d2c4a2180",
+      "source_in": 0.0,
+      "source_out": 0.9,
+      "opening_source_in": 0.9,
+      "opening_source_out": 3.3,
+      "source_duration": 8.0,
+      "framing": {
+        "operations": [
+          {
+            "op": "scale",
+            "width": 3008,
+            "height": 1692,
+            "interpolation": "lanczos"
+          },
+          {
+            "op": "crop",
+            "x": 746,
+            "y": 0,
+            "width": 952,
+            "height": 1692
+          },
+          {
+            "op": "setsar",
+            "num": 1,
+            "den": 1
+          },
+          {
+            "op": "fps",
+            "num": 30,
+            "den": 1
+          }
+        ],
+        "output": [
+          952,
+          1692
+        ],
+        "portrait_width": "nearest_even",
+        "source_sar_policy": "absent_sar_and_dar_pixel_array"
+      },
+      "last_vo_word": 17.1,
+      "words_sha256": "2fa566bcf390e430feabbfe5c46e4ecbbb5e5309bf1c57c6e3a8f569c30cbf00",
+      "prescription_sha256": "d4d42d9338c9354717b3c7bcb063caa536184739e0a32dcd4aa9cd7051f876bc",
+      "source_sample_sha256": [
+        "42a48c681c5d60db87286114602b312d1d5996c835b9102b69970295ca302e0e",
+        "be0fc5fdb595821b0a7605895694d435d18f58a1ea040108c775a14c194b6766",
+        "0bd42a9e54e761bfa7f1680e248caec5fe380b7fe7c739210ab6b2dc9fbed63c",
+        "39459638336003cf49845bff7e541e8fcbd23acad173ae82ab6e9251f3c25851"
+      ],
+      "source_pixel_metadata": {},
+      "source_sar_policy": "absent_sar_and_dar_pixel_array",
+      "rendered_frame_mae": [
+        5.9764,
+        5.8058,
+        0.3861,
+        0.5428
+      ],
+      "render_sha256": "5e72a8b91c15e8508e6cb8fbb71760f90ecf9902d6a15ee57dd3c88f31f4cba7"
+    },
+    "pending": [
+      "human moving/phone and audio review; samples do not establish seamless motion"
+    ]
+  },
+  "video": "/Volumes/MiniWork/scratch/J4292/out/hos_009_s04_newtons_cannon_v01.mp4",
+  "rules": {
+    "kind_fail": "computer[- ]?(reconstruction|model|generated|simulation|graphic)|\\bsimulation\\b|\\bdiagram|\\bchart\\b|\\bgraph\\b|\\bschematic|\\bannotated\\b|\\blabell?ed\\b|\\bscreen ?shot|\\bwireframe|\\bcad\\b|\\binfographic",
+    "kind_warn": "\\bartist|\\billustration|\\bconcept\\b|\\brender|\\banimation\\b|\\bmap\\b|\\bmosaic\\b|\\bcomposite\\b",
+    "upscale_fail": 2.35,
+    "upscale_warn": 2.0,
+    "max_reuse": 2,
+    "max_stretches": 5,
+    "same_stretch": 10.0,
+    "pixels": "scripts/polish_gate.py"
+  },
+  "failed": [],
+  "warn": [
+    {
+      "cut": 0,
+      "row": "cannon_1",
+      "source": "/Volumes/data/mac-mini-archive/YouTube/History Of Science/02_Video-Projects/009_The-Falling-Moon-Gravity/04_Generated-Clips/part03/raw/v01/02_cannon_world_t1.mp4",
+      "title": "Approved HOS 009 3D cartoon plate 02_cannon_world_t1.mp4",
+      "t": 1.2,
+      "at": "0:01",
+      "fail": [],
+      "warn": [
+        "sharpness: upscaled 2.35x, may look soft"
+      ],
+      "offset": 0.9
+    },
+    {
+      "cut": 1,
+      "row": "cannon_2",
+      "source": "/Volumes/data/mac-mini-archive/YouTube/History Of Science/02_Video-Projects/009_The-Falling-Moon-Gravity/04_Generated-Clips/part02/raw/v01/05_working_alone_t1.mp4",
+      "title": "Approved HOS 009 3D cartoon plate 05_working_alone_t1.mp4",
+      "t": 3.7,
+      "at": "0:04",
+      "fail": [],
+      "warn": [
+        "sharpness: upscaled 2.35x, may look soft"
+      ],
+      "offset": 0.5
+    },
+    {
+      "cut": 2,
+      "row": "cannon_3",
+      "source": "/Volumes/data/mac-mini-archive/YouTube/History Of Science/02_Video-Projects/009_The-Falling-Moon-Gravity/04_Generated-Clips/part03/raw/v01/03_shot_slow_t1.mp4",
+      "title": "Approved HOS 009 3D cartoon plate 03_shot_slow_t1.mp4",
+      "t": 8.95,
+      "at": "0:09",
+      "fail": [],
+      "warn": [
+        "sharpness: upscaled 2.35x, may look soft"
+      ],
+      "offset": 0.0
+    },
+    {
+      "cut": 3,
+      "row": "cannon_4",
+      "source": "/Volumes/data/mac-mini-archive/YouTube/History Of Science/02_Video-Projects/009_The-Falling-Moon-Gravity/04_Generated-Clips/part03/raw/v01/04_shot_faster_t1.mp4",
+      "title": "Approved HOS 009 3D cartoon plate 04_shot_faster_t1.mp4",
+      "t": 15.02,
+      "at": "0:15",
+      "fail": [],
+      "warn": [
+        "sharpness: upscaled 2.35x, may look soft",
+        "low detail: edge density 0.0178 < film p5 0.0231"
+      ],
+      "offset": 1.5
+    },
+    {
+      "cut": 4,
+      "row": "cannon_5",
+      "source": "/Volumes/data/mac-mini-archive/YouTube/History Of Science/02_Video-Projects/009_The-Falling-Moon-Gravity/04_Generated-Clips/part03/raw/v01/02_cannon_world_t1.mp4",
+      "title": "Approved HOS 009 3D cartoon plate 02_cannon_world_t1.mp4",
+      "t": 17.6,
+      "at": "0:18",
+      "fail": [],
+      "warn": [
+        "sharpness: upscaled 2.35x, may look soft",
+        "terminal loop: prescribed return classified; human moving/phone and audio review; samples do not establish seamless motion"
+      ],
+      "offset": 0.0,
+      "terminal_loop": {
+        "status": "rendered_correspondence",
+        "eligible_cut": 4,
+        "errors": [],
+        "evidence": {
+          "source": "/Volumes/data/mac-mini-archive/YouTube/History Of Science/02_Video-Projects/009_The-Falling-Moon-Gravity/04_Generated-Clips/part03/raw/v01/02_cannon_world_t1.mp4",
+          "sha256": "8beb12f036d956a070893b0430624a80b2c75119384595e50a90b65d2c4a2180",
+          "source_in": 0.0,
+          "source_out": 0.9,
+          "opening_source_in": 0.9,
+          "opening_source_out": 3.3,
+          "source_duration": 8.0,
+          "framing": {
+            "operations": [
+              {
+                "op": "scale",
+                "width": 3008,
+                "height": 1692,
+                "interpolation": "lanczos"
+              },
+              {
+                "op": "crop",
+                "x": 746,
+                "y": 0,
+                "width": 952,
+                "height": 1692
+              },
+              {
+                "op": "setsar",
+                "num": 1,
+                "den": 1
+              },
+              {
+                "op": "fps",
+                "num": 30,
+                "den": 1
+              }
+            ],
+            "output": [
+              952,
+              1692
+            ],
+            "portrait_width": "nearest_even",
+            "source_sar_policy": "absent_sar_and_dar_pixel_array"
+          },
+          "last_vo_word": 17.1,
+          "words_sha256": "2fa566bcf390e430feabbfe5c46e4ecbbb5e5309bf1c57c6e3a8f569c30cbf00",
+          "prescription_sha256": "d4d42d9338c9354717b3c7bcb063caa536184739e0a32dcd4aa9cd7051f876bc",
+          "source_sample_sha256": [
+            "42a48c681c5d60db87286114602b312d1d5996c835b9102b69970295ca302e0e",
+            "be0fc5fdb595821b0a7605895694d435d18f58a1ea040108c775a14c194b6766",
+            "0bd42a9e54e761bfa7f1680e248caec5fe380b7fe7c739210ab6b2dc9fbed63c",
+            "39459638336003cf49845bff7e541e8fcbd23acad173ae82ab6e9251f3c25851"
+          ],
+          "source_pixel_metadata": {},
+          "source_sar_policy": "absent_sar_and_dar_pixel_array",
+          "rendered_frame_mae": [
+            5.9764,
+            5.8058,
+            0.3861,
+            0.5428
+          ],
+          "render_sha256": "5e72a8b91c15e8508e6cb8fbb71760f90ecf9902d6a15ee57dd3c88f31f4cba7"
+        },
+        "pending": [
+          "human moving/phone and audio review; samples do not establish seamless motion"
+        ]
+      }
+    }
+  ],
+  "rows": [
+    {
+      "cut": 0,
+      "row": "cannon_1",
+      "source": "/Volumes/data/mac-mini-archive/YouTube/History Of Science/02_Video-Projects/009_The-Falling-Moon-Gravity/04_Generated-Clips/part03/raw/v01/02_cannon_world_t1.mp4",
+      "title": "Approved HOS 009 3D cartoon plate 02_cannon_world_t1.mp4",
+      "t": 1.2,
+      "at": "0:01",
+      "fail": [],
+      "warn": [
+        "sharpness: upscaled 2.35x, may look soft"
+      ],
+      "offset": 0.9
+    },
+    {
+      "cut": 1,
+      "row": "cannon_2",
+      "source": "/Volumes/data/mac-mini-archive/YouTube/History Of Science/02_Video-Projects/009_The-Falling-Moon-Gravity/04_Generated-Clips/part02/raw/v01/05_working_alone_t1.mp4",
+      "title": "Approved HOS 009 3D cartoon plate 05_working_alone_t1.mp4",
+      "t": 3.7,
+      "at": "0:04",
+      "fail": [],
+      "warn": [
+        "sharpness: upscaled 2.35x, may look soft"
+      ],
+      "offset": 0.5
+    },
+    {
+      "cut": 2,
+      "row": "cannon_3",
+      "source": "/Volumes/data/mac-mini-archive/YouTube/History Of Science/02_Video-Projects/009_The-Falling-Moon-Gravity/04_Generated-Clips/part03/raw/v01/03_shot_slow_t1.mp4",
+      "title": "Approved HOS 009 3D cartoon plate 03_shot_slow_t1.mp4",
+      "t": 8.95,
+      "at": "0:09",
+      "fail": [],
+      "warn": [
+        "sharpness: upscaled 2.35x, may look soft"
+      ],
+      "offset": 0.0
+    },
+    {
+      "cut": 3,
+      "row": "cannon_4",
+      "source": "/Volumes/data/mac-mini-archive/YouTube/History Of Science/02_Video-Projects/009_The-Falling-Moon-Gravity/04_Generated-Clips/part03/raw/v01/04_shot_faster_t1.mp4",
+      "title": "Approved HOS 009 3D cartoon plate 04_shot_faster_t1.mp4",
+      "t": 15.02,
+      "at": "0:15",
+      "fail": [],
+      "warn": [
+        "sharpness: upscaled 2.35x, may look soft",
+        "low detail: edge density 0.0178 < film p5 0.0231"
+      ],
+      "offset": 1.5
+    },
+    {
+      "cut": 4,
+      "row": "cannon_5",
+      "source": "/Volumes/data/mac-mini-archive/YouTube/History Of Science/02_Video-Projects/009_The-Falling-Moon-Gravity/04_Generated-Clips/part03/raw/v01/02_cannon_world_t1.mp4",
+      "title": "Approved HOS 009 3D cartoon plate 02_cannon_world_t1.mp4",
+      "t": 17.6,
+      "at": "0:18",
+      "fail": [],
+      "warn": [
+        "sharpness: upscaled 2.35x, may look soft",
+        "terminal loop: prescribed return classified; human moving/phone and audio review; samples do not establish seamless motion"
+      ],
+      "offset": 0.0,
+      "terminal_loop": {
+        "status": "rendered_correspondence",
+        "eligible_cut": 4,
+        "errors": [],
+        "evidence": {
+          "source": "/Volumes/data/mac-mini-archive/YouTube/History Of Science/02_Video-Projects/009_The-Falling-Moon-Gravity/04_Generated-Clips/part03/raw/v01/02_cannon_world_t1.mp4",
+          "sha256": "8beb12f036d956a070893b0430624a80b2c75119384595e50a90b65d2c4a2180",
+          "source_in": 0.0,
+          "source_out": 0.9,
+          "opening_source_in": 0.9,
+          "opening_source_out": 3.3,
+          "source_duration": 8.0,
+          "framing": {
+            "operations": [
+              {
+                "op": "scale",
+                "width": 3008,
+                "height": 1692,
+                "interpolation": "lanczos"
+              },
+              {
+                "op": "crop",
+                "x": 746,
+                "y": 0,
+                "width": 952,
+                "height": 1692
+              },
+              {
+                "op": "setsar",
+                "num": 1,
+                "den": 1
+              },
+              {
+                "op": "fps",
+                "num": 30,
+                "den": 1
+              }
+            ],
+            "output": [
+              952,
+              1692
+            ],
+            "portrait_width": "nearest_even",
+            "source_sar_policy": "absent_sar_and_dar_pixel_array"
+          },
+          "last_vo_word": 17.1,
+          "words_sha256": "2fa566bcf390e430feabbfe5c46e4ecbbb5e5309bf1c57c6e3a8f569c30cbf00",
+          "prescription_sha256": "d4d42d9338c9354717b3c7bcb063caa536184739e0a32dcd4aa9cd7051f876bc",
+          "source_sample_sha256": [
+            "42a48c681c5d60db87286114602b312d1d5996c835b9102b69970295ca302e0e",
+            "be0fc5fdb595821b0a7605895694d435d18f58a1ea040108c775a14c194b6766",
+            "0bd42a9e54e761bfa7f1680e248caec5fe380b7fe7c739210ab6b2dc9fbed63c",
+            "39459638336003cf49845bff7e541e8fcbd23acad173ae82ab6e9251f3c25851"
+          ],
+          "source_pixel_metadata": {},
+          "source_sar_policy": "absent_sar_and_dar_pixel_array",
+          "rendered_frame_mae": [
+            5.9764,
+            5.8058,
+            0.3861,
+            0.5428
+          ],
+          "render_sha256": "5e72a8b91c15e8508e6cb8fbb71760f90ecf9902d6a15ee57dd3c88f31f4cba7"
+        },
+        "pending": [
+          "human moving/phone and audio review; samples do not establish seamless motion"
+        ]
+      }
+    }
+  ],
+  "polish": {
+    "edge_floor": 0.0231,
+    "low_detail_floor": {
+      "std": 13.44,
+      "edge": 0.0259,
+      "calibration": {
+        "video": "025_MarsRobot_full_rough_v02d.mp4",
+        "factor": 1.2,
+        "frames": [
+          {
+            "source": "PIA22223.jpg",
+            "t": 201.0,
+            "std": 12.1,
+            "edge": 0.0223
+          },
+          {
+            "source": "PIA22223.jpg",
+            "t": 216.3,
+            "std": 11.2,
+            "edge": 0.0216
+          },
+          {
+            "source": "PIA22929.jpg",
+            "t": 297.4,
+            "std": 26.54,
+            "edge": 0.5735
+          }
+        ]
+      }
+    }
+  }
+}
