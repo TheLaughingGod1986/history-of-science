@@ -1,0 +1,553 @@
+{
+  "captured_at": "2026-12-01T01:19:14Z",
+  "main_head": "e51c2a62098e76949095c7a136b1cbae9a38f4f0",
+  "total_open": 34,
+  "ordinary_open_count": 33,
+  "protected_pr": 180,
+  "prs": [
+    {
+      "author": {
+        "id": "MDQ6VXNlcjE2NjQ2ODI0",
+        "is_bot": false,
+        "login": "TheLaughingGod1986",
+        "name": "Ben "
+      },
+      "baseRefName": "main",
+      "createdAt": "2026-10-01T18:14:56Z",
+      "headRefName": "hos-desk",
+      "headRefOid": "a2cf05484aa287ff9f1d3ebac2333f547f43b759",
+      "isCrossRepository": false,
+      "isDraft": true,
+      "number": 180,
+      "title": "HOS desk \u2014 Claude \u2194 Grok (never merge)"
+    },
+    {
+      "author": {
+        "id": "MDQ6VXNlcjE2NjQ2ODI0",
+        "is_bot": false,
+        "login": "TheLaughingGod1986",
+        "name": "Ben "
+      },
+      "baseRefName": "main",
+      "createdAt": "2026-11-19T05:23:59Z",
+      "headRefName": "gemini/J3101",
+      "headRefOid": "904015903bab8e61b92f2847bc6b4dd269cc6d02",
+      "isCrossRepository": false,
+      "isDraft": false,
+      "number": 660,
+      "title": "hos(120): J3101 Rule-E topic go/no-go review GO (96.0/100 in next_hos)"
+    },
+    {
+      "author": {
+        "id": "MDQ6VXNlcjE2NjQ2ODI0",
+        "is_bot": false,
+        "login": "TheLaughingGod1986",
+        "name": "Ben "
+      },
+      "baseRefName": "main",
+      "createdAt": "2026-11-19T06:45:01Z",
+      "headRefName": "gemini/J3102",
+      "headRefOid": "f5296dc24e11780d11963b8c9027fed8cf9dfa4c",
+      "isCrossRepository": false,
+      "isDraft": false,
+      "number": 661,
+      "title": "hos(121): J3102 Rule-E topic go/no-go review GO (96.5/100 in next_hos)"
+    },
+    {
+      "author": {
+        "id": "MDQ6VXNlcjE2NjQ2ODI0",
+        "is_bot": false,
+        "login": "TheLaughingGod1986",
+        "name": "Ben "
+      },
+      "baseRefName": "main",
+      "createdAt": "2026-11-20T01:22:54Z",
+      "headRefName": "macbook/J3185",
+      "headRefOid": "6c2f802a8ad5fc0144e9de4287941e6318eb4a58",
+      "isCrossRepository": false,
+      "isDraft": false,
+      "number": 683,
+      "title": "hos(122): J3185 Rule-E topic go/no-go review GO (96.4/100 in next_hos)"
+    },
+    {
+      "author": {
+        "id": "MDQ6VXNlcjE2NjQ2ODI0",
+        "is_bot": false,
+        "login": "TheLaughingGod1986",
+        "name": "Ben "
+      },
+      "baseRefName": "main",
+      "createdAt": "2026-11-20T01:33:18Z",
+      "headRefName": "gemini/J3186",
+      "headRefOid": "3d24d36ff23948d96f64e27ace41e2186698f35e",
+      "isCrossRepository": false,
+      "isDraft": false,
+      "number": 684,
+      "title": "hos(123): J3186 Rule-E topic go/no-go review GO (96.2/100 in next_hos)"
+    },
+    {
+      "author": {
+        "id": "MDQ6VXNlcjE2NjQ2ODI0",
+        "is_bot": false,
+        "login": "TheLaughingGod1986",
+        "name": "Ben "
+      },
+      "baseRefName": "main",
+      "createdAt": "2026-11-20T10:46:28Z",
+      "headRefName": "macbook/J3213",
+      "headRefOid": "efdeefec2e56e5c6b762851b3d9f70116f1cf9c3",
+      "isCrossRepository": false,
+      "isDraft": false,
+      "number": 690,
+      "title": "hos(124): J3213 Rule-E topic go/no-go review GO (95.2/100 in next_hos)"
+    },
+    {
+      "author": {
+        "id": "MDQ6VXNlcjE2NjQ2ODI0",
+        "is_bot": false,
+        "login": "TheLaughingGod1986",
+        "name": "Ben "
+      },
+      "baseRefName": "main",
+      "createdAt": "2026-11-20T11:25:15Z",
+      "headRefName": "macbook/J3214",
+      "headRefOid": "ce20e330d09681d85dd33ec716871ba3050df4bd",
+      "isCrossRepository": false,
+      "isDraft": false,
+      "number": 692,
+      "title": "hos(125): J3214 Rule-E topic go/no-go review GO (95.9/100 in next_hos)"
+    },
+    {
+      "author": {
+        "id": "MDQ6VXNlcjE2NjQ2ODI0",
+        "is_bot": false,
+        "login": "TheLaughingGod1986",
+        "name": "Ben "
+      },
+      "baseRefName": "main",
+      "createdAt": "2026-11-21T00:53:29Z",
+      "headRefName": "gemini/J3263",
+      "headRefOid": "15a974f774ab775aa20e1e8ea582e201ac4f33a8",
+      "isCrossRepository": false,
+      "isDraft": false,
+      "number": 707,
+      "title": "hos(126): J3263 Rule-E topic go/no-go review GO (96.1/100 in next_hos)"
+    },
+    {
+      "author": {
+        "id": "MDQ6VXNlcjE2NjQ2ODI0",
+        "is_bot": false,
+        "login": "TheLaughingGod1986",
+        "name": "Ben "
+      },
+      "baseRefName": "main",
+      "createdAt": "2026-11-22T08:50:29Z",
+      "headRefName": "gemini/J3347",
+      "headRefOid": "f8b443d1355476eb134a86458027102a9c5388a0",
+      "isCrossRepository": false,
+      "isDraft": false,
+      "number": 727,
+      "title": "hos(129): J3347 Rule-E topic go/no-go review GO (96.4/100 in next_hos)"
+    },
+    {
+      "author": {
+        "id": "MDQ6VXNlcjE2NjQ2ODI0",
+        "is_bot": false,
+        "login": "TheLaughingGod1986",
+        "name": "Ben "
+      },
+      "baseRefName": "main",
+      "createdAt": "2026-11-22T08:54:57Z",
+      "headRefName": "macbook/J3350",
+      "headRefOid": "eceb63df46da689286d1c659b2252180fdfbcd45",
+      "isCrossRepository": false,
+      "isDraft": false,
+      "number": 728,
+      "title": "hos(130): J3350 Rule-E topic go/no-go review GO (96.6/100 in next_hos)"
+    },
+    {
+      "author": {
+        "id": "MDQ6VXNlcjE2NjQ2ODI0",
+        "is_bot": false,
+        "login": "TheLaughingGod1986",
+        "name": "Ben "
+      },
+      "baseRefName": "main",
+      "createdAt": "2026-11-22T08:56:34Z",
+      "headRefName": "macbook/J3351",
+      "headRefOid": "89f3409d6d2da65219015f4d031707cc18999828",
+      "isCrossRepository": false,
+      "isDraft": false,
+      "number": 729,
+      "title": "hos(131): J3351 Rule-E topic go/no-go review GO (96.5/100 in next_hos)"
+    },
+    {
+      "author": {
+        "id": "MDQ6VXNlcjE2NjQ2ODI0",
+        "is_bot": false,
+        "login": "TheLaughingGod1986",
+        "name": "Ben "
+      },
+      "baseRefName": "main",
+      "createdAt": "2026-11-23T08:52:07Z",
+      "headRefName": "macbook/J3410",
+      "headRefOid": "cb3b3dbd03f43236f698d92f2f0f42948c95a0ab",
+      "isCrossRepository": false,
+      "isDraft": false,
+      "number": 734,
+      "title": "hos(133): J3410 Rule-E topic go/no-go review GO (96.8/100 in next_hos)"
+    },
+    {
+      "author": {
+        "id": "MDQ6VXNlcjE2NjQ2ODI0",
+        "is_bot": false,
+        "login": "TheLaughingGod1986",
+        "name": "Ben "
+      },
+      "baseRefName": "main",
+      "createdAt": "2026-11-23T08:52:29Z",
+      "headRefName": "gemini/J3409",
+      "headRefOid": "22ad729864b858d01caec60bbf3030126aae7f8b",
+      "isCrossRepository": false,
+      "isDraft": false,
+      "number": 735,
+      "title": "hos(132): J3409 Rule-E topic go/no-go review GO (95.1/100 in next_hos)"
+    },
+    {
+      "author": {
+        "id": "MDQ6VXNlcjE2NjQ2ODI0",
+        "is_bot": false,
+        "login": "TheLaughingGod1986",
+        "name": "Ben "
+      },
+      "baseRefName": "main",
+      "createdAt": "2026-11-24T04:57:22Z",
+      "headRefName": "gemini/J3459",
+      "headRefOid": "5a48feebbc4057b8c7b1cdf76f9fa0673c3ac2c4",
+      "isCrossRepository": false,
+      "isDraft": false,
+      "number": 740,
+      "title": "hos(134): J3459 Rule-E topic go/no-go review GO (96.9/100 in next_hos)"
+    },
+    {
+      "author": {
+        "id": "MDQ6VXNlcjE2NjQ2ODI0",
+        "is_bot": false,
+        "login": "TheLaughingGod1986",
+        "name": "Ben "
+      },
+      "baseRefName": "main",
+      "createdAt": "2026-11-24T04:58:37Z",
+      "headRefName": "macbook/J3460",
+      "headRefOid": "1252e67f70ec40fb79642c561fb57254993925b5",
+      "isCrossRepository": false,
+      "isDraft": false,
+      "number": 741,
+      "title": "hos(135): J3460 Rule-E topic go/no-go review GO (95.4/100 in next_hos)"
+    },
+    {
+      "author": {
+        "id": "MDQ6VXNlcjE2NjQ2ODI0",
+        "is_bot": false,
+        "login": "TheLaughingGod1986",
+        "name": "Ben "
+      },
+      "baseRefName": "main",
+      "createdAt": "2026-11-24T10:42:17Z",
+      "headRefName": "gemini/J3495-hos-search-2027",
+      "headRefOid": "e1970dcdfd3541f62b7b2e0386e2cb0c6e164fbe",
+      "isCrossRepository": false,
+      "isDraft": false,
+      "number": 743,
+      "title": "J3495: HOS search-led plan rules, Shorts rotation, and HOS 136 (Trinity) & 137 (Accidental Inventions)"
+    },
+    {
+      "author": {
+        "id": "MDQ6VXNlcjE2NjQ2ODI0",
+        "is_bot": false,
+        "login": "TheLaughingGod1986",
+        "name": "Ben "
+      },
+      "baseRefName": "main",
+      "createdAt": "2026-11-25T19:33:58Z",
+      "headRefName": "gemini/J3736-hos011-price-pass-runner",
+      "headRefOid": "9f04a61a638ea4779b221908a26b715692e1bc8d",
+      "isCrossRepository": false,
+      "isDraft": false,
+      "number": 788,
+      "title": "J3736: HOS 011 \u00a30 Flow pass-1 price pass v04, P5:16b fix & guarded runner"
+    },
+    {
+      "author": {
+        "id": "MDQ6VXNlcjE2NjQ2ODI0",
+        "is_bot": false,
+        "login": "TheLaughingGod1986",
+        "name": "Ben "
+      },
+      "baseRefName": "main",
+      "createdAt": "2026-11-26T07:07:47Z",
+      "headRefName": "gemini/J3671-hos128-shorts-vo",
+      "headRefOid": "a855da7475104faac9ed6979e897facbc3cc9070",
+      "isCrossRepository": false,
+      "isDraft": false,
+      "number": 797,
+      "title": "hos(128): J3671 Shorts S01 & S02 VO take records (pending Chief PASS)"
+    },
+    {
+      "author": {
+        "id": "MDQ6VXNlcjE2NjQ2ODI0",
+        "is_bot": false,
+        "login": "TheLaughingGod1986",
+        "name": "Ben "
+      },
+      "baseRefName": "main",
+      "createdAt": "2026-11-26T07:31:19Z",
+      "headRefName": "gemini/J3679-hos136-shorts-vo",
+      "headRefOid": "17672ae226aad1bf2825f7739bbcef396b05f22a",
+      "isCrossRepository": false,
+      "isDraft": false,
+      "number": 798,
+      "title": "hos(136): J3679 Shorts S01 & S02 VO take metadata and checks"
+    },
+    {
+      "author": {
+        "id": "MDQ6VXNlcjE2NjQ2ODI0",
+        "is_bot": false,
+        "login": "TheLaughingGod1986",
+        "name": "Ben "
+      },
+      "baseRefName": "main",
+      "createdAt": "2026-11-26T21:16:12Z",
+      "headRefName": "gemini/J3501-hos009-studio-finish",
+      "headRefOid": "756e4d77f82d63650e49982378e261f14fa57f5a",
+      "isCrossRepository": false,
+      "isDraft": false,
+      "number": 803,
+      "title": "J3501: HOS 009 Gravity pre-public Studio finish, Frame-0 Short covers & LAUNCH_PLAN sync"
+    },
+    {
+      "author": {
+        "id": "MDQ6VXNlcjE2NjQ2ODI0",
+        "is_bot": false,
+        "login": "TheLaughingGod1986",
+        "name": "Ben "
+      },
+      "baseRefName": "main",
+      "createdAt": "2026-11-27T03:26:08Z",
+      "headRefName": "gemini/j3848-franklin-studio-records",
+      "headRefOid": "35cfe497e6832d8f00f44d7d2565778d52c8b910",
+      "isCrossRepository": false,
+      "isDraft": false,
+      "number": 809,
+      "title": "J3848: Franklin paid-promotion No and YqCWYlv_LCY info cards records"
+    },
+    {
+      "author": {
+        "id": "MDQ6VXNlcjE2NjQ2ODI0",
+        "is_bot": false,
+        "login": "TheLaughingGod1986",
+        "name": "Ben "
+      },
+      "baseRefName": "main",
+      "createdAt": "2026-11-27T07:43:38Z",
+      "headRefName": "codex/J3816",
+      "headRefOid": "2922143e2bc116edd800c63e8bfb42c20abb3c82",
+      "isCrossRepository": false,
+      "isDraft": true,
+      "number": 811,
+      "title": "J3816: HOS 009 apple Short v02 draft + failed-gate record (do not merge as approved)"
+    },
+    {
+      "author": {
+        "id": "MDQ6VXNlcjE2NjQ2ODI0",
+        "is_bot": false,
+        "login": "TheLaughingGod1986",
+        "name": "Ben "
+      },
+      "baseRefName": "main",
+      "createdAt": "2026-11-27T09:56:07Z",
+      "headRefName": "gemini/J3880-franklin-fixes-and-records",
+      "headRefOid": "82bf62ef7827ee87776aaba0c76c9eec089e0935",
+      "isCrossRepository": false,
+      "isDraft": false,
+      "number": 813,
+      "title": "J3880: Franklin pinned comment, f_-BsKZf8X0 paid promo No & open-library records"
+    },
+    {
+      "author": {
+        "id": "MDQ6VXNlcjE2NjQ2ODI0",
+        "is_bot": false,
+        "login": "TheLaughingGod1986",
+        "name": "Ben "
+      },
+      "baseRefName": "main",
+      "createdAt": "2026-11-27T14:44:48Z",
+      "headRefName": "codex/J3871",
+      "headRefOid": "c8c3372ef2313ec04cd0baa2312c60a9e6038e2f",
+      "isCrossRepository": false,
+      "isDraft": true,
+      "number": 814,
+      "title": "J3871: HOS 009 apple Short repair evidence v03/v04 (draft; loop gate open, J3874)"
+    },
+    {
+      "author": {
+        "id": "MDQ6VXNlcjE2NjQ2ODI0",
+        "is_bot": false,
+        "login": "TheLaughingGod1986",
+        "name": "Ben "
+      },
+      "baseRefName": "main",
+      "createdAt": "2026-11-28T04:13:14Z",
+      "headRefName": "j3976-hos-paid-promo-fixes",
+      "headRefOid": "441abc27e75dc4a80660a3aed577b2b31e2bf429",
+      "isCrossRepository": false,
+      "isDraft": false,
+      "number": 819,
+      "title": "audit(hos): J3976 clear paid-promotion flag on 11 videos and reconcile __UtUYdEUwg"
+    },
+    {
+      "author": {
+        "id": "MDQ6VXNlcjE2NjQ2ODI0",
+        "is_bot": false,
+        "login": "TheLaughingGod1986",
+        "name": "Ben "
+      },
+      "baseRefName": "main",
+      "createdAt": "2026-11-28T06:45:00Z",
+      "headRefName": "codex/J3871-recheck",
+      "headRefOid": "0511c93831348f3c01baf91d33f561f6cc9fa6a9",
+      "isCrossRepository": false,
+      "isDraft": true,
+      "number": 820,
+      "title": "HOS 009 J3871: exact v04 recheck evidence \u2014 v04 remains picture FAIL; no Short PASS/UAT/upload"
+    },
+    {
+      "author": {
+        "id": "MDQ6VXNlcjE2NjQ2ODI0",
+        "is_bot": false,
+        "login": "TheLaughingGod1986",
+        "name": "Ben "
+      },
+      "baseRefName": "main",
+      "createdAt": "2026-11-29T14:49:40Z",
+      "headRefName": "gemini/J3760-hos013-retake2",
+      "headRefOid": "49ce5a61642783899cecf508b8e43e65f3474d0e",
+      "isCrossRepository": false,
+      "isDraft": false,
+      "number": 832,
+      "title": "HOS 013: take-3 Veo 3.1 Quality retakes for rows 49 and 63, runner and receipt (J3760)"
+    },
+    {
+      "author": {
+        "id": "MDQ6VXNlcjE2NjQ2ODI0",
+        "is_bot": false,
+        "login": "TheLaughingGod1986",
+        "name": "Ben "
+      },
+      "baseRefName": "main",
+      "createdAt": "2026-11-29T16:53:44Z",
+      "headRefName": "codex/J4110-sar-ruling",
+      "headRefOid": "b72af697779d40d1cd104d344cae1338c59c6247",
+      "isCrossRepository": false,
+      "isDraft": true,
+      "number": 833,
+      "title": "J4110: absent source SAR ruling and retained apple Short hold (draft evidence)"
+    },
+    {
+      "author": {
+        "id": "MDQ6VXNlcjE2NjQ2ODI0",
+        "is_bot": false,
+        "login": "TheLaughingGod1986",
+        "name": "Ben "
+      },
+      "baseRefName": "main",
+      "createdAt": "2026-11-29T19:51:26Z",
+      "headRefName": "codex/J3871-final-recheck",
+      "headRefOid": "27c457dff2caa62202f6da12ec24e3cb0317b8ac",
+      "isCrossRepository": false,
+      "isDraft": true,
+      "number": 836,
+      "title": "HOS 009 J3871: unchanged v04 recheck evidence, source-SAR gate fail (draft)"
+    },
+    {
+      "author": {
+        "id": "MDQ6VXNlcjE2NjQ2ODI0",
+        "is_bot": false,
+        "login": "TheLaughingGod1986",
+        "name": "Ben "
+      },
+      "baseRefName": "main",
+      "createdAt": "2026-11-29T19:55:59Z",
+      "headRefName": "codex/J4141-opening",
+      "headRefOid": "1420f15b2be5c502d86c22b915d34216eeff8c64",
+      "isCrossRepository": false,
+      "isDraft": false,
+      "number": 837,
+      "title": "Fix apple Short opening frame allocation (J4141)"
+    },
+    {
+      "author": {
+        "id": "MDQ6VXNlcjE2NjQ2ODI0",
+        "is_bot": false,
+        "login": "TheLaughingGod1986",
+        "name": "Ben "
+      },
+      "baseRefName": "main",
+      "createdAt": "2026-11-29T19:59:26Z",
+      "headRefName": "gemini/J4143-qOZgess30h0-altered-yes",
+      "headRefOid": "30049b251323d31200369ba36f0a7a35dfc6b68c",
+      "isCrossRepository": false,
+      "isDraft": false,
+      "number": 838,
+      "title": "J4143: HOS 001 Germs Short qOZgess30h0 Altered/synthetic content set to Yes (receipt)"
+    },
+    {
+      "author": {
+        "id": "MDQ6VXNlcjE2NjQ2ODI0",
+        "is_bot": false,
+        "login": "TheLaughingGod1986",
+        "name": "Ben "
+      },
+      "baseRefName": "main",
+      "createdAt": "2026-11-29T20:54:35Z",
+      "headRefName": "gemini/J4150-listing-check",
+      "headRefOid": "de588de0d90a81d3b62000f2041a43fe62c6e35f",
+      "isCrossRepository": false,
+      "isDraft": false,
+      "number": 839,
+      "title": "audit(hos): J4150 read-only live & scheduled listing check (0 new live fixes)"
+    },
+    {
+      "author": {
+        "id": "MDQ6VXNlcjE2NjQ2ODI0",
+        "is_bot": false,
+        "login": "TheLaughingGod1986",
+        "name": "Ben "
+      },
+      "baseRefName": "main",
+      "createdAt": "2026-11-30T09:54:46Z",
+      "headRefName": "codex/j3742-shorts-vo",
+      "headRefOid": "daf4f5968b6dd031e111a0891673d066080a5cd5",
+      "isCrossRepository": false,
+      "isDraft": false,
+      "number": 842,
+      "title": "J3742: HOS 011 Shorts S01 & S02 VO v01 evidence (published for Codex)"
+    },
+    {
+      "author": {
+        "id": "MDQ6VXNlcjE2NjQ2ODI0",
+        "is_bot": false,
+        "login": "TheLaughingGod1986",
+        "name": "Ben "
+      },
+      "baseRefName": "main",
+      "createdAt": "2026-11-30T15:11:01Z",
+      "headRefName": "gemini/J4221-live-listing-check",
+      "headRefOid": "b7946da82ff95a815d9243247011a4f15ae0be1c",
+      "isCrossRepository": false,
+      "isDraft": false,
+      "number": 846,
+      "title": "audit(hos): J4221 read-only live listing check (no fixes)"
+    }
+  ]
+}
