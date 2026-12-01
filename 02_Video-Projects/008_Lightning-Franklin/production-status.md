@@ -527,3 +527,17 @@ ALL CHECKS PASS
   - **After (`savedUtc 22:23:09Z`, reload verified `22:23:16Z`/`22:23:20Z`):** Added fixed Video **`GHZDsiH7L7A`** (*What's Inside an Atom? Mostly Empty Space*, element `10641360598926817722`, `durationMs 20000`, `left 0.6544, top 0.5245`), preserving Playlist and Subscribe (`startMs 519625`, `20000 ms`).
   - **Post-reload Studio metadata (`22:23:16Z`):** `Visibility = Public`, `Not Made for Kids = true`, `Altered content = Yes`, `Paid promotion = No`, `View test report` (Test & Compare) intact; zero test-reset prompts.
 - **Checks & evidence:** Pre-change `npm run lint:package` PASS; post-Studio `npm run channel:audit` PASS (`80 videos, 0 errors`). Full sanitized receipts and screenshots: `00_Brand/Channel-Setup/audits/live_fixes/2026-11-28_J4053.md`, `2026-11-28_J4053_receipts.json`, and `j4053_screenshots/`.
+
+## J3814 — Short s04 cover archive (26 Nov 2026)
+
+Reconstructed frame 0 archived on the NAS with separate `COVER_ARCHIVE_RECEIPT_J3814.json` and `COVER_ARCHIVE_J3814.md` in the s04 upload-package folder. The uploaded JPEG was unavailable; no byte-identity claim. Portrait and centre-crop previews reviewed; centre crop clips the caption. Uploaded manifest/master and the recorded 1 Dec 11:30Z schedule unchanged. No publishing hold or external state changes.
+
+Validation output:
+```text
+PASS — all three durable artifact hashes verified against receipt
+PASS — uploaded PACKAGE_MANIFEST.json hash unchanged
+-- package-lint: PASS
+ALL CHECKS PASS
+```
+
+Preview tools completed: `thumb_preview.py short`; `style_sheet.py short` (1 new vs 8 live short references). This is archival still evidence, not a new packaging or motion approval.
