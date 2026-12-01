@@ -12,7 +12,7 @@ export function beforeRun(): void {
   // No desk lock on HOS: its desk guard is 00_Brand/Channel-Setup/tools/hos_desk.py.
 }
 
-export async function youtubeAccessToken(): Promise<string> {
+export async function youtubeAccessToken(_packageDir?: string): Promise<string> {
   // Retries an "expired" row that still has a refresh token, and explains invalid_grant.
   const { youtubeAccessToken } = await import("../src/lib/publishing/youtube-token");
   return youtubeAccessToken();
@@ -25,6 +25,11 @@ export async function afterRun(): Promise<void> {
 
 /** HOS release contract (hos-contract/rules.ts): Education, British English title and audio. */
 export const UPLOAD: ChannelUpload = { categoryId: "27", defaultLanguage: "en-GB" };
+
+/** HOS always uses its own defaults, regardless of the package location. */
+export function uploadFor(_packageDir: string): ChannelUpload {
+  return UPLOAD;
+}
 
 /**
  * --no-buffer: skip Orbit social/hos registration (J1202).
