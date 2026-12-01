@@ -43,6 +43,10 @@ Inspiration: [Animistry](https://www.youtube.com/@ytAnimistry) for the look and 
 - Each Short points at the film it is about, through Studio Related. The week is spread across films, not a burst of Shorts on one film in consecutive days.
 - Films that already won stay in the rotation.
 - **Topic fatigue (5 Oct 2026, R2):** at most 6 Shorts in a row on one topic. Stop a topic after **2 not-fed Shorts in a row** (see *Measure*), then give it a 2-week break.
+- **Shorts angle spacing (U1, Acting Chief ruling J4272, 1 Dec 2026; J4279).** Two rules, checked when a Short is scheduled:
+  - **14-day near-duplicate angle cooldown:** never schedule two Shorts that cover the same mechanism, the same sub-question or the same core noun phrase within 14 days of each other.
+  - **Same-subject spacing (Learnings Rule 35, orbit-with-ben `J3121`):** never 3 Shorts in a row from the same parent film or subject. Put at least 1 different-subject Short between Shorts from the same film, and 2 or more when the earlier one stayed below the channel median.
+  - This is **not** a blanket 14-day freeze on distinct-angle Shorts from the same parent film, and it changes **no live or already-scheduled Short** (including `009`'s scheduled Shorts). It applies to Shorts scheduled from 1 Dec 2026 on.
 - No Premieres until subscribers are in the hundreds. All three HOS longs premiered; Germs has 4 views after three weeks. Orbit saw 0 views in a Premiere's first hour.
 - A finished film beats a rushed one. If a film isn't ready by Thursday, fill the week only with ready approved back-catalogue Shorts — never placeholders.
 
