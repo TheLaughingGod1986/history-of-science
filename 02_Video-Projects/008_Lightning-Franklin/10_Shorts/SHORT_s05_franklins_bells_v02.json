@@ -1,0 +1,89 @@
+{
+  "job": "J4258",
+  "film": "008_Lightning-Franklin",
+  "short_id": "s05_franklins_bells",
+  "version": "v02",
+  "status": "DRAFT_AWAITING_CHIEF_PASS",
+  "rule": "Test B (HOS PR #261) + Ben 19 Nov 2026 Shorts house rules (16-19 s, 3D cartoon moving frame 0, concrete-fact hook caption, seamless terminal loop v3)",
+  "selection_reason": "HOS 008 (Benjamin Franklin's Kite Experiment Explained, YqCWYlv_LCY) is tied for fewest built Shorts (3: Short A __UtUYdEUwg, Short C 4sYTV_rQcqs, s04_no_patent f_-BsKZf8X0) with HOS 009 (3: Short A OhdDVA9kWBk, Short B 9ETHUOUH5-A, s03_apple_head v06 passed in J4256) among locked HOS longs 004-009, and 008 is first in locked-long order.",
+  "master_nas_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/008_Lightning-Franklin/10_Shorts/J4258/v02/hos_008_s05_franklins_bells_v02.mp4",
+  "master_sha256": "99f840df76606a06ab27f20602d4696b1d82c1360502b4428a79d436584d6357",
+  "duration_s": 16.4,
+  "youtube_title_draft": "What Were Franklin's Bells?",
+  "youtube_title_alt": "Why Did Benjamin Franklin Wire Bells to His Lightning Rod?",
+  "public_search_evidence": "10_Shorts/evidence_2026-12-01_s05_franklins_bells_public_search.json",
+  "promotes_long_title": "Benjamin Franklin's Kite Experiment Explained",
+  "promotes_video_id": "YqCWYlv_LCY",
+  "vo_source": "02_Voiceover/hos_008_part05_the_rod_on_every_roof_v01b.mp3 (0.05-15.42 s, atempo 1.00)",
+  "vo_src_sha256": "e5e86140d0b7e5598eb8eeca39d0f260c2dcc9b698b36c119a8c51283c990c38",
+  "spoken": "In September seventeen fifty-two, Franklin put an iron rod on top of his own house. He ran a wire from it into the house and hung two little bells by the stairs. Whenever a storm cloud passed overhead, the bells rang on their own.",
+  "loop_sentence": "Whenever a storm cloud passed overhead, the bells rang on their own. In September seventeen fifty-two, Franklin put an iron rod on top of his own house.",
+  "when_card": {
+    "kind": "WHEN",
+    "line1": "Philadelphia",
+    "line2": "September 1752",
+    "window_s": [
+      2.45,
+      5.55
+    ],
+    "box_px": [
+      44,
+      630,
+      356,
+      771
+    ],
+    "band_y_px": [
+      578,
+      1113
+    ]
+  },
+  "hook": {
+    "lines": [
+      "Franklin wired lightning",
+      "to ring bells in his house."
+    ],
+    "font_size": 72,
+    "box_px": [
+      54,
+      143,
+      897,
+      347
+    ],
+    "box_pct_y": [
+      8.5,
+      20.5
+    ]
+  },
+  "title_overlay": {
+    "title": "Benjamin Franklin's Kite Experiment Explained",
+    "video_id": "YqCWYlv_LCY",
+    "window_s": [
+      9.0,
+      13.8
+    ],
+    "box_px": [
+      85,
+      185,
+      866,
+      372
+    ]
+  },
+  "gates_exit": {
+    "sfx": 0,
+    "open": 0,
+    "picture": 0,
+    "polish": 0,
+    "music": 0,
+    "vo": 0
+  },
+  "nas_parity": "27/27",
+  "spend_gbp": 0,
+  "spend_credits": 0,
+  "uploaded": false,
+  "supersedes": {
+    "version": "v01",
+    "sha256": "541fb99451c5aca158823f91ab18b7a7a166e2b5fd65effd79f9b74c898c148a",
+    "why": "Gemini fresh listen RETAKE: loud click 2.45-2.47 s (WHEN-card tick at 0 dB); Chief (Gemini) RETAKE ruling 10:48Z, HOS desk #7308757900"
+  },
+  "v02_change": "SFX only: WHEN-card tick at -14 dB (Chief asked -16 dB; at -16 the tick momentary is -50.9 LUFS, below sfx_kit HIT_FLOOR -50, and the unmodified sfx gate FAILs \"no SFX hit\"). Measured: stems/sfx.wav peak -26.0 dBFS (limit -22); master 2.40-2.52 s peak -19.1 dBFS (limit -18; v01 -5.2). VO, picture, overlays, bed and loop unchanged."
+}
