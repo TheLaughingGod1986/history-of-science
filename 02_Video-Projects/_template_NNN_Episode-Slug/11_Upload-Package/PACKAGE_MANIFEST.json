@@ -1,0 +1,33 @@
+{
+  "format": "longform",
+  "video": null,
+  "youtubeId": null,
+  "title": "",
+  "titleVariant": "A",
+  "descriptionFile": null,
+  "tagsFile": null,
+  "chaptersFile": null,
+  "pinnedCommentFile": null,
+  "thumbnail": null,
+  "thumbnailAbc": [],
+  "titleAbc": [],
+  "schedule": null,
+  "playlistId": null,
+  "relatedVideoId": null,
+  "privacy": "private",
+  "madeForKids": false,
+  "alteredContent": true,
+  "language": "en-GB",
+  "categoryId": "27",
+  "affiliate": null,
+  "channel": "@HistoryOfScienceYT",
+  "premiere": false,
+  "endScreenTargetVideoId": null,
+  "infoCards": [],
+  "note": "Template (J4279). E-HOS-12-2 for new longs from 011 / December 2026 builds on: endScreenTargetVideoId = the topically closest live HOS long (+ Subscribe), null only when no topical live long exists (then the end screen uses playlistId); infoCards = 1-2 entries like {\"atSeconds\": 250, \"videoId\": \"<11-char id>\"}, each at or after 60 s, at a topical bridge or ~50-65% of the runtime, pointing at the topically closest live HOS long. See STUDIO_PLAYBOOK.md section 9. Both fields are optional; lint:package checks them when set.",
+  "neighbours": {
+    "phrases": [],
+    "checked": null,
+    "videos": []
+  }
+}
