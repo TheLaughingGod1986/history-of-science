@@ -394,3 +394,150 @@ SFX level PASS: VO -20.7 LUFS, SFX -50.6 LUFS, 1 hits
 Published board verification: `board_check.py --no-post` PASS (site HTTP 200, 6 expected cards, no problems). J2699 card `HOS:ASK:J2699` is in ready, readyFor Ben, Play HTTP 302; streamed destination HTTP 200 and matching hash. See `10_Shorts/J2699/BOARD_CHECK.json`.
 
 Repository verification: `check_all.sh 02_Video-Projects/008_Lightning-Franklin` — ALL CHECKS PASS (existing node_modules reused, task-local npm cache). No product code or media changed.
+
+
+## 24 November 2026 — J3500 Search-led title, v05 upload package, captions & £0 A/B thumbnails (MacBook worker)
+
+- **Scope & guards:** Steps 1–2 of `J3500` completed at `£0` (no change to master `v05`, no Flow/Vertex/ElevenLabs spend, no YouTube/Studio upload or schedule changes from MacBook; Step 3 YouTube upload & Thu 26 Nov 18:00 London schedule handed off to Mini/Chief after PR merge).
+- **Ben watch OKs verified (`https://board.oppti.dev/api/checks`, 24 Nov 2026):**
+  - Long `v05` (`hos_008_master_v05.mp4`, SHA-256 `d1ffb78dfc3d77519b5f37dfbddeec2f7802fa2d79e58b4524be31551a67841b`): **OK** `2026-11-16T15:24:18.694Z` (`HOS-008`, `J2243`; recorded via `jobs.py approved J3500 --from J2243 --ok-at "2026-11-16 15:24"`).
+  - Short A `v04` (`hos_008_short_A_v04.mp4`, SHA-256 `76d801a34714ba90f286330dfab1c9e38b3025502340f20c8e414a8907a3192d`): **OK** `2026-11-12T14:45:41.693Z` (`HOS-J2699`).
+  - Short C `v07` (`hos_008_short_C_v07.mp4`): **OK** `2026-11-18T11:31:40.230Z` (`HOS-J2984`).
+- **Step 1 — Search-led title (`11_Upload-Package/evidence_2026-11-24_us_search.json`):**
+  - **Primary (Side A):** `Benjamin Franklin's Kite Experiment Explained` (`45` chars ≤ `50`; starts with `"Benjamin Franklin"` [vidIQ 74,407/mo, US top-3 market 17%, +52%] and US autocomplete #1 `"benjamin franklin kite experiment"`; US top-10 gap confirmed: mostly 4–13 yr old, kids channels, or 1–3 min summaries; 0 HOS collisions across 70 channel videos).
+  - **Test & Compare Side B:** `Why Did Franklin Fly a Kite in a Storm?` (`39` chars; film's existing title retained as T&C arm, replacing the old `"How Does a Lightning Rod Work?"` arm that collided with Short C).
+- **Step 2 — Package ready (`11_Upload-Package/` & `08_Thumbnail/`):**
+  - **Description (`Descriptions/lightning_long_description_v02.txt`):** Search-led opening, Watch next links (`GHZDsiH7L7A`, `AL_-qlWko_g`), **v05-verified Chapters** (`0:00`, `1:40`, `3:08`, `5:19`, `6:49` confirmed directly via `faster-whisper small.en` on `hos_008_master_v05.mp4` audio: `0.00 s`, `100.62 s`, `188.50 s`, `320.00 s`, `410.22 s`), J1265 `Sources` block (7 citations from `FACT_NOTES_v01.md`), honest AI production line, and channel sign-off.
+  - **Captions (`Captions/hos_008_master_v05.en.srt`, `sha256: e31eba98392da6e0994eb290406a452eabe1242adb6e94b6eb99f55cc22e2bf2`):** `143` `en-GB` cues (`00:00:00,000 → 00:08:59,576`, `98.2%` token alignment directly on `hos_008_master_v05.mp4`), built by `07_Edit-Project/_build_captions_v05.py`.
+  - **Tags (`Tags/lightning_long_tags_v02.txt`):** 8 subject-only tags (`benjamin franklin kite experiment`, `benjamin franklin`, `benjamin franklin kite`, `benjamin franklin lightning`, `lightning rod`, `how does a lightning rod work`, `electricity history`, `history of science`).
+  - **Thumbnails A & B (£0, `08_Thumbnail/_compose_hos_008_thumbs_v01.py`, `THUMBS_INDEX_v01.json`):** Built from clean unlabelled `hos_008_master_v05.mp4` painted 3D frames in the HOS house Georgia bold serif (cream + gold punch word + gold scroll flourishes), verified with `thumb_preview.py` (`168×94`) and `style_sheet.py`, and copied to NAS (`08_Thumbnail/Selected/`) with matching SHA-256:
+    - **A:** `Selected/hos_008_thumb_A_the_key_sparked_v01.jpg` (`THE / KEY / SPARKED`, gold `SPARKED`, `t=4.20 s`, SHA-256 `9127de8a2bf2248d8d8d4f5fdbf757f24a0b8d5bf8ad27863ca19dfc6cad5a19`) — `clearOfHero=True`, `clearOfBadge=True`.
+    - **B:** `Selected/hos_008_thumb_B_no_bolt_struck_v01.jpg` (`NO / BOLT / STRUCK`, gold `STRUCK`, `t=290.50 s`, SHA-256 `457e5ce16ac198d58c14493b6e46152d2b6dd1a2913279c2e063eeaa88de9126`) — `clearOfHero=True`, `clearOfBadge=True`.
+    - Combined family sheet: `Selected/hos_008_thumbs_AB_v01_style_sheet.jpg` (SHA-256 `734deaf84544c7e86452f985f9a946499faf065e43414527261027ea874d1964`).
+  - **Schedule & Shorts handoff (`LAUNCH_PLAN.md`, `PACKAGE_MANIFEST.json`):** Long `v05` targets **Thu 26 Nov 2026 18:00 London** (`2026-11-26T18:00:00.000Z`, Private until publish, no Premiere, end screen to HOS playlist + Subscribe, Title+Thumb T&C with search-led Title A as side A). Free Short slots after long: Short A `v04` **Fri 27 Nov 11:30 London**; Short C `v07` **Sun 29 Nov 11:30 London** (007 `sY0PSQFxjp8` holds Sat 28 Nov; `jkUZpyO71lU` was unscheduled on 19 Nov; take Tue 1 Dec if live Studio still holds Sun 29 Nov — never move anything scheduled).
+
+### Verification outputs (24 Nov 2026)
+
+```text
+> content-ops@0.1.0 lint:package
+> tsx scripts/package-lint.ts --film 008
+
+PASS  02_Video-Projects/008_Lightning-Franklin/11_Upload-Package/PACKAGE_MANIFEST.json
+```
+
+```text
+-- durable desk handoffs: PASS
+-- email ratchet: PASS
+-- no media: PASS
+-- status board in sync: PASS
+-- ElevenLabs guard tests: PASS
+-- vo_check word tests: PASS
+-- atempo check tests: PASS
+-- voice speed (atempo <= 1.06): PASS
+-- contract tests: PASS
+-- package-lint: PASS
+-- review:script lightning_script_master_v01.md: PASS
+-- gate:episode: PASS
+ALL CHECKS PASS
+```
+
+---
+
+## J3500 Mini upload & API read-back (24 Nov 2026, Gemini covering)
+
+- **Thumbnails style sheet + 168 px phone check:** Inspected `hos_008_thumbs_AB_v01_style_sheet.jpg`, `hos_008_thumb_A_the_key_sparked_v01_preview.jpg`, and `hos_008_thumb_B_no_bolt_struck_v01_preview.jpg`. Both **A (`THE KEY SPARKED`)** and **B (`NO BOLT STRUCK`)** pass **HOOK**, **BAND**, and **PHONE (168×94)**. Primary A set on `YqCWYlv_LCY` via API; both ready for Studio Title + Thumbnail Test & Compare.
+- **Pre-upload gates:**
+  - `npm run lint:package -- --film 008`: `PASS  02_Video-Projects/008_Lightning-Franklin/11_Upload-Package/PACKAGE_MANIFEST.json`
+  - `gate_shorts_open.py check hos_008_short_A_v04.mp4 --air-date 2026-11-27`: `PASS` (`dur=23.3s`, `audio=-17.5dB`, `motion=35.5`, `f0diff=10.63`, `0/24` padded at 1 fps)
+  - `gate_shorts_open.py check hos_008_short_C_v07.mp4 --air-date 2026-11-29`: `PASS` (`dur=22.08s`, `audio=-17.2dB`, `motion=43.08`, `f0diff=7.71`, `0/23` & `0/45` padded)
+- **Live YouTube uploads (`@HistoryOfScienceYT`, £0):**
+  - **Long `v05`** (`hos_008_master_v05.mp4`, SHA-256 `d1ffb78dfc3d77519b5f37dfbddeec2f7802fa2d79e58b4524be31551a67841b`): **`YqCWYlv_LCY`** (`https://youtu.be/YqCWYlv_LCY`) — `private`, `publishAt 2026-11-26T18:00:00Z` (Thu 26 Nov 18:00 UK), normal publish (no Premiere), title *Benjamin Franklin's Kite Experiment Explained*, `madeForKids=false`, `selfDeclaredMadeForKids=false`, `containsSyntheticMedia=true`, `categoryId=27`, `en-GB` language/audio, `hasCustomThumbnail=true` (Thumb A), added to HOS playlist `PLEbpfUzWzcXU`, 143-cue `en-GB` captions uploaded & `serving` (`AUieDaa_2-eGWltbTQyaPmVD796eHrCattzbAxv6l5obfWvlD1M10kbGycXTbv7bIrTt6fVmRX1kTJgToGw`).
+  - **Short A `v04`** (`hos_008_short_A_v04.mp4`, SHA-256 `76d801a34714ba90f286330dfab1c9e38b3025502340f20c8e414a8907a3192d`): **`__UtUYdEUwg`** (`https://youtu.be/__UtUYdEUwg`) — `private`, `publishAt 2026-11-27T11:30:00Z` (Fri 27 Nov 11:30 UK), title *Why Was Franklin's Kite Experiment So Dangerous?*, `madeForKids=false`, `en-GB`, `hasCustomThumbnail=true` (frame-0 cover), `en-GB` captions `serving`, registered in Orbit `00_Brand/Channel-Setup/social/hos/UPLOADS.json` for daily Buffer mirroring.
+  - **Short C `v07`** (`hos_008_short_C_v07.mp4`, SHA-256 `a3404a314a444a0fd987ca648c28425be8afb768f83748ee64e553951c8f06a8`): **`4sYTV_rQcqs`** (`https://youtu.be/4sYTV_rQcqs`) — `private`, `publishAt 2026-11-29T11:30:00Z` (Sun 29 Nov 11:30 UK — first free slot after Sat 28 Nov `sY0PSQFxjp8`), title *How Does a Lightning Rod Work?*, `madeForKids=false`, `en-GB`, `hasCustomThumbnail=true` (frame-0 cover), `en-GB` captions `serving`, registered in Orbit `00_Brand/Channel-Setup/social/hos/UPLOADS.json` for daily Buffer mirroring.
+- **Post-upload channel audit (`npm run channel:audit -- --write-live`):**
+  ```text
+  PASS  Short 4sYTV_rQcqs  private 2026-11-29 11:30 UK  How Does a Lightning Rod Work?
+  PASS  Short __UtUYdEUwg  private 2026-11-27 11:30 UK  Why Was Franklin's Kite Experiment So Dangerous?
+  PASS  long  YqCWYlv_LCY  private 2026-11-26 18:00 UK  Benjamin Franklin's Kite Experiment Explained
+  PASS  Short sY0PSQFxjp8  private 2026-11-28 11:30 UK  What Is Variolation?
+  72 videos, 0 errors.
+  ```
+- **Remaining Studio-only finish (blocked on Ben sign-in to HOS Studio Chrome CDP 9460):** `cdp_browsers.sh status` reports port `9460` landed on `accounts.google.com` (`SIGNED OUT, Ben to sign in`). Once Ben signs in once on port `9460`: (1) set End screen (HOS playlist `PLEbpfUzWzcXU` + Subscribe) and 2-way Title+Thumbnail Test & Compare (Title A + Thumb A `THE KEY SPARKED` vs Title B *Why Did Franklin Fly a Kite in a Storm?* + Thumb B `NO BOLT STRUCK`) on `YqCWYlv_LCY`; (2) set Related video → `YqCWYlv_LCY` on `__UtUYdEUwg` and `4sYTV_rQcqs`; (3) confirm Altered Content = YES and Not Made for Kids visually in Studio.
+
+---
+
+## J3500 Studio-only finish & read-back (25 Nov 2026, Gemini acting Chief)
+
+- **Thumbnails Acting Chief PASS (`gemini`):** Re-verified `hos_008_thumbs_AB_v01_style_sheet.jpg`, `hos_008_thumb_A_the_key_sparked_v01_preview.jpg`, and `hos_008_thumb_B_no_bolt_struck_v01_preview.jpg`. Both **A (`THE KEY SPARKED`)** and **B (`NO BOLT STRUCK`)** PASS **HOOK**, **BAND**, and **PHONE (168×94)**.
+- **Long `YqCWYlv_LCY` Studio finish (CDP 9460, `@HistoryOfScienceYT`, £0):**
+  - **End screen saved:** `Playlist: How Did We Discover…? Atoms, the Periodic Table, Germs and X-Rays | History of Science` (`PLEbpfUzWzcXU`) + `Subscribe: History of Science`, `8:39:15–8:59:15`, zero overlap, verified on reload.
+  - **2-way Title + Thumbnail Test & Compare armed & saved:** Arm 1 = *Benjamin Franklin's Kite Experiment Explained* + Thumb A (`THE KEY SPARKED`); Arm 2 = *Why Did Franklin Fly a Kite in a Storm?* + Thumb B (`NO BOLT STRUCK`). Reload read-back confirms `Save` disabled (saved) and both arms recorded (`Ineligible` badge shown while Private/Scheduled; activates when Public at Thu 26 Nov 18:00 UK).
+  - **Visual disclosure & audience read-back (after Studio save):** `No, it's not Made for Kids` (`aria-checked="true"`), `Altered content: Yes` (`aria-checked="true"`), `Visibility: Scheduled` (`2026-11-26T18:00:00Z`), playlist `PLEbpfUzWzcXU` confirmed.
+- **Shorts `__UtUYdEUwg` (Fri 27 Nov 11:30 UK) & `4sYTV_rQcqs` (Sun 29 Nov 11:30 UK) Studio read-back (CDP 9460):**
+  - Both visually verified: `Visibility: Scheduled`, `No, it's not Made for Kids` (`aria-checked="true"`), `Altered content: Yes` (`aria-checked="true"`).
+  - **Related video constraint:** Tested searching both `"Benjamin Franklin"` and `"YqCWYlv_LCY"` in Studio's Related video picker; YouTube Studio returns `No matching results` while `YqCWYlv_LCY` is Private/Scheduled. Queued post-publish follow-up job **`J3649`** (`check-at 2026-11-26T18:05:00Z`, due Fri 27 Nov 10:00 UK — before Short A airs at 11:30 UK) to set `Related video → YqCWYlv_LCY` on both Shorts and confirm the A/B test is running once Public.
+- **Post-Studio channel audit (`npm run channel:audit`):** `75 videos, 0 errors.`
+
+
+---
+
+## J3811 — Short s04 (`hos_008_s04_no_patent_v01`) packaging, upload, Studio verify & audit (26 Nov 2026)
+
+- **Job:** `J3811` (worker `gemini`, £0 spend). Approved board card `HOS:ASK:J3763`, cut `v01`.
+- **Master file:** `/Volumes/data/studio-live/History Of Science/02_Video-Projects/008_Lightning-Franklin/10_Shorts/J3763/hos_008_s04_no_patent_v01.mp4` (`sha256 e162a0fbe05e519ae822aededabf62172396594d4f564081d539db724f03809c`, `16.1 s`, `952x1692`, 30 fps).
+- **Package:** `10_Shorts/11_Upload-Package/s04_no_patent_v01/` (`PACKAGE_MANIFEST.json`, `Captions/hos_008_s04_no_patent_v01.en-GB.srt`, `PACKAGE_UPLOAD_RESULT_2026-11-26T21-50-32-757Z.json`, `API_READBACK_J3811.json`; frame-0 `cover.jpg` checked with `thumb_preview.py short` and `style_sheet.py short`).
+- **YouTube ID:** `f_-BsKZf8X0` (`https://youtu.be/f_-BsKZf8X0`) — brand new ID (no file swap; neither `TtgHNLXfDSs` nor `k9pXeeJvLpc` touched).
+- **Title:** `Why Did Franklin Never Patent the Lightning Rod?` (exact Ben-OK'd title; 48 chars).
+- **Description line 1:** `Full film: Benjamin Franklin's Kite Experiment Explained — https://www.youtube.com/watch?v=YqCWYlv_LCY`
+- **Schedule & API readback (`API_READBACK_J3811.json`):** `privacy: "private"`, `publishAt: "2026-12-01T11:30:00Z"` (Tue 1 Dec 2026 11:30 London), `uploadStatus: "processed"`, `duration: "PT17S"`, `categoryId: "27"`, `language: "en-GB"`, `audioLanguage: "en-GB"`, `madeForKids: false`, `selfDeclaredMadeForKids: false`, `hasCustomThumbnail: true`, `tagCount: 6`, `en-GB` captions `serving` (`isDraft: false`).
+- **Studio verify (CDP 9460, reloaded `studio.youtube.com/video/f_-BsKZf8X0/edit`):** Related video → `Benjamin Franklin's Kite Experiment Explained` (`YqCWYlv_LCY`), Visibility `Scheduled`, `No, it's not Made for Kids` (`aria-checked="true"`), `Altered content: Yes` (`aria-checked="true"`).
+- **UPLOADS register:** Registered `f_-BsKZf8X0` in `orbit-with-ben/00_Brand/Channel-Setup/social/hos/UPLOADS.json` (`sha256 e162a0fbe05e...`, `long: YqCWYlv_LCY`, `publishAt: 2026-12-01T11:30:00Z`, `privacyStatus: private`).
+- **Pasted gate PASSes:**
+  - `gate_shorts_open.py`: `PASS  hos_008_s04_no_patent_v01.mp4  dur=16.1s  audio=-16.7dB  motion=34.94  f0diff=4.75  cut1=2.37s  vo_onset=0.06s  tail_gap=1.44s  vo_src=mix  dhash=0f07660287870343` (full-bleed 0/17, 0/33)
+  - `npm run lint:package -- --film 008`: `PASS  02_Video-Projects/008_Lightning-Franklin/10_Shorts/SHORTS_RELEASE.json`
+  - `npm run channel:audit -- --write-live`: `PASS  Short f_-BsKZf8X0  private 2026-12-01 11:30 UK  Why Did Franklin Never Patent the Lightning Rod?` · `76 videos, 0 errors.`
+
+---
+
+## J3649 Post-publish Shorts Related video links & Title+Thumb T&C read-back (26 Nov 2026, Gemini worker)
+
+- **Authority & scope:** Queue job `J3649` (`ref: J3500`, `kind: studio`, £0, no spend, no upload/schedule/privacy/retitle changes). Completed at `2026-11-26T18:22Z` (after `YqCWYlv_LCY` went Public at Thu 26 Nov 18:00 UK, before Short A airs Fri 27 Nov 11:30 UK).
+- **Long `YqCWYlv_LCY` (*Benjamin Franklin's Kite Experiment Explained*) Studio read-back (CDP 9460, `@HistoryOfScienceYT`):**
+  - `Visibility: Public`; `No, it's not Made for Kids` (`aria-checked="true"`); `Altered content: Yes` (`aria-checked="true"`).
+  - **2-way Title + Thumbnail Test & Compare (`A/B test report`):** confirmed switched from `Ineligible` to **`Test running…`** (`Estimated time remaining: 13 days 23 hours…`), visually verified with both arms intact:
+    - Arm 1: *Benjamin Franklin's Kite Experiment Explained* + Thumb A (`THE KEY SPARKED`)
+    - Arm 2: *Why Did Franklin Fly a Kite in a Storm?* + Thumb B (`NO BOLT STRUCK`)
+- **Shorts Related video linking & post-save read-back (CDP 9460, reload-verified):**
+  - **Short A v04 `__UtUYdEUwg`** (*Why Was Franklin's Kite Experiment So Dangerous?*, `Scheduled` Fri 27 Nov 11:30 UK): `Related video` changed from `None` → **`Benjamin Franklin's Kite Experiment Explained`** (`YqCWYlv_LCY`), saved (`Save` disabled on reload). Re-verified after save: `No, it's not Made for Kids` (`aria-checked="true"`), `Altered content: Yes` (`aria-checked="true"`), `Visibility: Scheduled`.
+  - **Short C v07 `4sYTV_rQcqs`** (*How Does a Lightning Rod Work?*, `Scheduled` Sun 29 Nov 11:30 UK): `Related video` changed from `None` → **`Benjamin Franklin's Kite Experiment Explained`** (`YqCWYlv_LCY`), saved (`Save` disabled on reload). Re-verified after save: `No, it's not Made for Kids` (`aria-checked="true"`), `Altered content: Yes` (`aria-checked="true"`), `Visibility: Scheduled`.
+- **Post-Studio channel audit (`npm run channel:audit -- --write-live`, `00_Brand/Channel-Setup/audits/LIVE_VIDEOS.json` refreshed):**
+  ```text
+  PASS  long  YqCWYlv_LCY  public  Benjamin Franklin's Kite Experiment Explained
+  PASS  Short __UtUYdEUwg  private 2026-11-27 11:30 UK  Why Was Franklin's Kite Experiment So Dangerous?
+  PASS  Short 4sYTV_rQcqs  private 2026-11-29 11:30 UK  How Does a Lightning Rod Work?
+  75 videos, 0 errors.
+  ```
+
+
+## 28 Nov 2026 — J4053 end-screen update & verification (`YqCWYlv_LCY`, Gemini covering)
+
+- **Authority:** Elected Acting Chief Codex ruling on `J4052` (PR #826, 28 Nov 2026) and queue job `J4053`. £0 spend, no public `/watch` or `/shorts` pages opened. Supersedes playlist-only end-screen plan only; upload manifest, title, description, captions, Info cards, visibility, Test & Compare, media, and Buffer untouched.
+- **Studio change (CDP `9460`, `UCXp7HkBIl1LgaznXuZHJyRg`, `reuse_page`, `desk-lock studio`):**
+  - **Before (`2026-11-28T22:15:44Z`):** `startMs 519625` (`8:39:15–8:59:15`, `20000 ms`), Playlist `PLEbpfUzWzcXU` (`17709380569483481576`, top-left) + Subscribe (`17709380569483481447`, top-right). Final-20s preview (`520s–538.5s`) confirmed zero cream-card text or teach labels.
+  - **After (`savedUtc 22:23:09Z`, reload verified `22:23:16Z`/`22:23:20Z`):** Added fixed Video **`GHZDsiH7L7A`** (*What's Inside an Atom? Mostly Empty Space*, element `10641360598926817722`, `durationMs 20000`, `left 0.6544, top 0.5245`), preserving Playlist and Subscribe (`startMs 519625`, `20000 ms`).
+  - **Post-reload Studio metadata (`22:23:16Z`):** `Visibility = Public`, `Not Made for Kids = true`, `Altered content = Yes`, `Paid promotion = No`, `View test report` (Test & Compare) intact; zero test-reset prompts.
+- **Checks & evidence:** Pre-change `npm run lint:package` PASS; post-Studio `npm run channel:audit` PASS (`80 videos, 0 errors`). Full sanitized receipts and screenshots: `00_Brand/Channel-Setup/audits/live_fixes/2026-11-28_J4053.md`, `2026-11-28_J4053_receipts.json`, and `j4053_screenshots/`.
+
+## J3814 — Short s04 cover archive (26 Nov 2026)
+
+Reconstructed frame 0 archived on the NAS with separate `COVER_ARCHIVE_RECEIPT_J3814.json` and `COVER_ARCHIVE_J3814.md` in the s04 upload-package folder. The uploaded JPEG was unavailable; no byte-identity claim. Portrait and centre-crop previews reviewed; centre crop clips the caption. Uploaded manifest/master and the recorded 1 Dec 11:30Z schedule unchanged. No publishing hold or external state changes.
+
+Validation output:
+```text
+PASS — all three durable artifact hashes verified against receipt
+PASS — uploaded PACKAGE_MANIFEST.json hash unchanged
+-- package-lint: PASS
+ALL CHECKS PASS
+```
+
+Preview tools completed: `thumb_preview.py short`; `style_sheet.py short` (1 new vs 8 live short references). This is archival still evidence, not a new packaging or motion approval.

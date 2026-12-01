@@ -2,9 +2,9 @@
 
 **Effective for HOS topics locked from 1 Jan 2027** (Ben, 24 Nov 2026 · `hos-search-2027-01`, `J3495`, `STUDIO_PLAYBOOK.md` §2, `orbit-with-ben` `05_Analytics/LEARNINGS.md` rule 42). Replaces the 1 Oct 2026 neighbour pass as the blocking gate; the neighbour table below is a **tie-breaker only**.
 
-**Working title / idea:**  
-**Date:**  
-**Cluster:** *(1 Electricity & Inventor Rivalries / 2 Nuclear & Modern Physics / 3 Accidental & World-Changing Inventions / 4 Breakthrough & Lost Engineering)*  
+**Working title / idea:**
+**Date:**
+**Cluster:** *(1 Electricity & Inventor Rivalries / 2 Nuclear & Modern Physics / 3 Accidental & World-Changing Inventions / 4 Breakthrough & Lost Engineering)*
 **Weekly research source:** `orbit-with-ben` `05_Analytics/hos/search_research/<YYYY-MM-DD>.md`
 
 ---
@@ -15,9 +15,10 @@
 |---|---|---|---|
 | **Query** (signed-out US YouTube autocomplete exact phrasing) | | Exact phrase adults type | |
 | **Volume** (vidIQ monthly searches) | | **10k–150k / month** | |
-| **Competition** (vidIQ competition score) | | **≤ 45** | |
+| **Competition** (vidIQ competition score) | | **≤ 45** (`hos-search-2027-01`; ≤ 50 general 30 Nov floor) | |
+| **7-day busyness & lane check** (Ben, 30 Nov 2026, `studio/RULES.md`) | | **≤ 3/day** English longs (>4 min) in last 7 d; amber 3–6 only if <5 same-angle videos in 14 d; red >6 or any 100k+ channel long in 7 d (re-check 7 d & 48 h before air) | |
 | **Growth & seasonality** (vidIQ growth + Google Trends) | | Steady / rising evergreen | |
-| **Top countries** (Anglosphere check) | | US, UK, Canada, Australia among top markets; reject low-RPM/school-cram traps | |
+| **Top countries** (Anglosphere / English-market check) | | US, UK, Canada, Australia (plus IE/NZ per 30 Nov `studio/RULES.md`) among top markets; reject low-RPM/school-cram traps | |
 | **Adult** (adult intent, no kids / made-for-kids) | | **Yes** — adult discovery curiosity, 7–9 min + series fit | |
 | **RPM / earnings proxy** (vidIQ US Education long-form) | | Healthy Anglosphere Education RPM (`~$3.42` mid) | |
 | **Top-10 gap** (signed-out US top-10 count) | / 10 | Count of old (3+ yr), weak, off-target or small-channel results | |
@@ -84,9 +85,9 @@ Use big education videos (≥1M views, TED-Ed/TED preferred) as a **tie-breaker*
 ## 14-Day Test Bar & Shorts Sketch
 
 - **Test bar (14 days after publish, vs HOS best long of 162 views):** **500+ views** = keep cluster · **162–499** = one more film · **under 162** = drop or change (report impressions, CTR, and US+UK+CA+AU share alongside views).
-- **Cold-open line (0–5 s):**  
-- **Long angle (7–9 min, 5 parts):**  
-- **Explorer beats (1–3, never first minute):**  
+- **Cold-open line (0–5 s):**
+- **Long angle (7–9 min, 5 parts):**
+- **Explorer beats (1–3, never first minute):**
 - **Shorts (16–19 s, 3D cartoon frame-0, search phrase/question titles):**
   1. Sat go-public-day Short (Related → this long):
   2. Fri support Short (Related → this long):

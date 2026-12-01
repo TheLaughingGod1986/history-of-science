@@ -646,3 +646,13 @@ picture QA PASS: 0 of 8 cuts fail, 1 to look at -> 02_Video-Projects/004_Whats-R
 
 **STOP:** parked for Chief: Short PASS, title and slot. Nothing uploaded.
 
+
+
+## 28 Nov 2026 — J4053 end-screen extension & clearance reposition (`GHZDsiH7L7A`, Gemini covering)
+
+- **Authority:** Elected Acting Chief Codex ruling on `J4052` (PR #826, 28 Nov 2026) and queue job `J4053`. £0 spend, no public `/watch` or `/shorts` pages opened. Upload manifest, title, description, captions, Info cards, visibility, media, and Buffer untouched.
+- **Studio change (CDP `9460`, `UCXp7HkBIl1LgaznXuZHJyRg`, `reuse_page`, `desk-lock studio`):**
+  - **Before (`2026-11-28T22:16:13Z`):** `startMs 518701` (`8:38:21–8:44:21`, `5999 ms`), 3 elements: Subscribe (`12575220324627375708`, bottom-right), Video `AL_-qlWko_g` (`12575220324627375201`, bottom-left `left 0.0228, top 0.5249`), Playlist `PLEbpfUzWzcXU` (`16665338703274877365`, top-left). Final-20s preview (`505s–523.5s`) confirmed the entire final 20 s is the dark-brown end card (`History of Science / DISCOVERY. WONDER. PROOF.`), and the bottom-left Video card clipped `"DI"` of `"DISCOVERY."`.
+  - **After (`savedUtc 22:24:22Z`, reload verified `22:24:28Z`/`22:24:32Z`):** Extended all 3 existing elements to the full final 20 s (`startMs 504700`, `8:24:21–8:44:21`, `durationMs 20000`), keeping every element ID and target; repositioned Video `AL_-qlWko_g` to top-right (`left 0.6544, top 0.1308`), demonstrably clearing every letter of `History of Science` and `DISCOVERY. WONDER. PROOF.`.
+  - **Post-reload Studio metadata (`22:24:28Z`):** `Visibility = Public`, `Not Made for Kids = true`, `Altered content = Yes`, `Paid promotion = No`.
+- **Checks & evidence:** Pre-change `npm run lint:package` PASS; post-Studio `npm run channel:audit` PASS (`80 videos, 0 errors`). Full sanitized receipts and screenshots: `00_Brand/Channel-Setup/audits/live_fixes/2026-11-28_J4053.md`, `2026-11-28_J4053_receipts.json`, and `j4053_screenshots/`.

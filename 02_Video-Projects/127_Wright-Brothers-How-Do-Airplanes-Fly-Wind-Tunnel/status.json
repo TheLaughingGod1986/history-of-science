@@ -1,0 +1,89 @@
+{
+  "film": "127",
+  "title": "Wright Brothers First Flight: The 1901 Wind Tunnel",
+  "air": "2027-01-28",
+  "ready_by": "2026-12-28",
+  "summary": "Search-led Film 4 (Cluster 4, hos-search-2027-01) slotted Thu 28 Jan 2027 18:00 London (Ben watch Mon 25 Jan; unified J3734 line-up, 25 Nov). Script v02, facts, and Shorts scripts v02 LOCKED (J3622, PR #778). #1 in jobs/WIP.json next_hos: enters active HOS WIP as soon as HOS:011 reaches Ben's watch (Mon 14 Dec), then voices #4 in HOS order.",
+  "stages": {
+    "topic": {
+      "state": "done",
+      "due": "2026-11-26",
+      "owner": "Claude",
+      "note": "J3245 topic brief + J3264 Rule-E topic go/no-go review GO (97.2/100, 10/10 gates PASS, 2026-11-21); neighbours.py PASS (5 strictly on-topic >=1M incl. TED-Ed 2.57M); public_search.py 4/4 autocomplete yes & 0 exact collisions; Smeaton 50% too high, no equal-transit-time lift fallacy, and Kill Devil Hills guardrails logged"
+    },
+    "script": {
+      "state": "done",
+      "due": "2026-12-11",
+      "owner": "Chief",
+      "since": "2026-11-25",
+      "note": "LOCKED by Acting Chief (gemini, J3622 KEEP, 2026-11-25; HOS PR #778 merged d4186e33 superseding #708/#756/#771/#774): 01_Script/wright_brothers_wind_tunnel_script_master_v02.md (sha256 1488f596..., 1,282w, 8.5 min, review:script PASS 93.6/100, default gate:episode PASS 9/9, check_all.sh ALL CHECKS PASS, 7/7 CI green; all 8 J3621/J3622 FIX-1..FIX-8 verified resolved)"
+    },
+    "facts": {
+      "state": "done",
+      "due": "2026-12-11",
+      "owner": "gemini",
+      "since": "2026-11-25",
+      "note": "LOCKED by Acting Chief (gemini, J3622 KEEP, 2026-11-25) after J3690 independent Gemini v02 audit (01_Script/GEMINI_FACTS_CHECK_v02.md, sha256 e1059278..., 17 OK / 4 non-blocking secondary-lifespan PARTIAL / 0 FLAG across 21 items, 21/21 endpoints & 77/77 verbatim quotes) plus J3622 direct live HTTP exact-quote checks (15/15 primary endpoints HTTP 200, 55/55 substrings) on SOURCES.md (9f331ba2...) and FACT_NOTES_v02.md (7ad7cb46...)"
+    },
+    "package": {
+      "state": "doing",
+      "due": "2026-12-11",
+      "owner": "Chief",
+      "since": "2026-11-25",
+      "underway": false,
+      "waiting": "VO re-timing, rendered thumbnails after VO PASS, and PACKAGE_MANIFEST.json before upload",
+      "note": "Working packaging direction confirmed in J3622 (Primary Arm A 50c 'Wright Brothers First Flight: The 1901 Wind Tunnel' with manifest neighbour phrase 'wright brothers' per §1.3, T&C Arms B 67c & C 44c, unrendered draft Thumb Concepts A 50% TOO HIGH & B 200 TINY WINGS with 20-gauge steel models, §2.6 hand-verified ink & §2.9 3rd T&C variant post-VO, S01 48c & S02 50c 0 collisions); NOT rendered packaging PASS yet"
+    },
+    "vo": {
+      "state": "todo",
+      "due": "2026-12-16",
+      "owner": "Codex",
+      "waiting": "#1 in next_hos; enters active WIP when HOS:011 reaches Ben's watch (Mon 14 Dec), then voices #4 after HOS:137"
+    },
+    "shorts_scripts": {
+      "state": "done",
+      "due": "2026-12-11",
+      "owner": "Chief",
+      "since": "2026-11-25",
+      "note": "LOCKED by Acting Chief (gemini, J3622 KEEP, 2026-11-25; HOS PR #778 merged d4186e33): 10_Shorts/SHORTS_SCRIPTS_v02.md (sha256 59e3005d..., S01 43w/48c Sat 2 Jan ~17.8s & S02 44w/50c Fri 1 Jan ~18.0s inside Ben 19 Nov 16-19s rules, <=4w synced overlays 1/3 PREDICTED LIFT / KILL DEVIL HILLS, 1902 clear of 0-2s & 9-14s, R7 loop-safe, 0 collisions)"
+    },
+    "shorts_vo": {
+      "state": "todo",
+      "due": "2026-12-17",
+      "owner": "Codex",
+      "waiting": "Held on Rule G WIP slot release behind HOS:137 (HOS currently 5/5 active: 009, 010, 013, 128, 136); locked v02 Shorts 59e3005d... ready for Mac-mini ElevenLabs VO once a slot clears"
+    },
+    "picture": {
+      "state": "todo",
+      "due": "2027-01-12",
+      "owner": "Cursor",
+      "waiting": "after Chief VO PASS (Flow credits within existing plan; renews 12 Dec)"
+    },
+    "edit": {
+      "state": "todo",
+      "due": "2027-01-20",
+      "owner": "Cursor",
+      "waiting": "after picture PASS"
+    },
+    "thumbnails": {
+      "state": "todo",
+      "due": "2027-01-20",
+      "owner": "Codex",
+      "waiting": "after Chief VO PASS (Thumb A 50% TOO HIGH, Thumb B 200 TINY WINGS; 3rd T&C built post-VO per §2.9; §2.6 hand-verified text)"
+    },
+    "ben_ok": {
+      "state": "todo",
+      "due": "2027-01-25",
+      "owner": "Ben",
+      "waiting": "after finished long, Shorts, and thumbnails pass Chief QA"
+    },
+    "scheduled": {
+      "state": "todo",
+      "due": "2027-01-26",
+      "owner": "Chief",
+      "waiting": "after Ben's watch OK (target air Thu 31 Dec 2026 18:00 London)"
+    }
+  },
+  "claims": [],
+  "next": "Script, facts & Shorts v02 LOCKED (J3622). #1 in next_hos -> enters active WIP on 14 Dec when HOS:011 reaches Ben's watch -> Thu 28 Jan 2027."
+}

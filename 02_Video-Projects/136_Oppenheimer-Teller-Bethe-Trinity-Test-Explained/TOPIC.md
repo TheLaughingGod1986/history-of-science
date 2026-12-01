@@ -1,6 +1,7 @@
 # Topic Brief — `136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained` (`HOS:136` · Search-Led Plan Film 2)
 
-> **STATUS (`J3495`, `2026-11-24`):**
+> **STATUS (`J3495` / `J3502`, `2026-11-24`):**
+> - **Rule-E Verdict (`J3502`, `2026-11-24`, `macbook-2`):** **GO (`96.3 / 100` · `9.63 / 10` Opportunity Score)** — passes `10 / 10` Rule-E & `LEARNINGS.md` rule 42 gates; follow-on package-first + script draft job **`J3507`** queued immediately (draft due Sat 28 Nov 18:00 London, lock Fri 4 Dec; full audit & 7 script-stage guardrails in `11_Upload-Package/TOPIC_GO_NO_GO_SHEET.md` and `11_Upload-Package/TOPIC_OPPORTUNITY_SCORE.md`).
 > - **Plan & Approval:** **Film 2** of the Ben-approved History of Science search-led plan (`hos-search-2027-01`, Ben OK 24 Nov 2026; brought into December by Ben/Claude 24 Nov 2026). **Cluster 2 — Nuclear, Quantum & Modern Physics Breakthroughs.**
 > - **WIP & Rule G:** Placed first in `jobs/WIP.json` `next_hos` (`["HOS:136", "HOS:137", "HOS:127", "HOS:011", ...]`). Enters active production as soon as `008` or `009` leaves `active` after Ben's watch this week. `£0.00` spent.
 > - **Production Dates (24 Nov accelerated calendar):**
@@ -40,12 +41,15 @@
 | `Math Everywhere` *(Cluster 2)* | 10.3K | US | *MAX PLANCK: The Tragic Story of the Father of Quantum Physics!* | 36.5K | **10×** | 47:04 |
 
 ### 1d. Live 2026-11-24 Free Verification (`public_search.py` & `neighbours.py` tie-breaker)
-- **`public_search.py` (`11_Upload-Package/evidence_2026-11-24_public_search.json`):**
-  - `"trinity test"` → `autocomplete = yes`
-  - `"manhattan project"` → `autocomplete = yes`
-  - **0 exact title collisions** across Titles A, B, and C.
+- **`public_search.py` (`11_Upload-Package/evidence_2026-11-24_public_search.json`, `10` queries):**
+  - `"trinity test"` → `autocomplete = yes` (ranking: `CBS Sunday Morning` `3.96M`, `The Film Gate` `2.45M`, `atomcentral` `1.46M`, `AtomicHeritage` `945k`)
+  - `"trinity test explained"` → `autocomplete = yes` (ranking: `Iron Minds` `358,931`, `Michael Lennick` `309,085`, `Kyle Hill` `2,237,201`)
+  - `"manhattan project"` → `autocomplete = yes` (ranking: `UCTV` `7.03M`, `SLICE History` `473k`, `1440 Originals` `55k`)
+  - `"enrico fermi"` → `autocomplete = yes` (ranking: `Biographics` `317k`, `Newsthink` `209k`, `Galileo To Einstein` `114k`)
+  - Atmospheric-ignition comparables saved in JSON: `Kyle Hill` `2,237,201` (*Oppenheimer's "Terrible Possibility" - Atmospheric Ignition*), `Because Science` `2,243,785` (*The Day We Almost Set the World on Fire*), `Veritasium` `5,020,997` (*The Closest We've Come to Destroying Humantiy*).
+  - **0 exact title collisions** across Long Titles A, B, C and Short Titles S01, S02.
 - **`neighbours.py` tie-breaker (`11_Upload-Package/evidence_2026-11-24_neighbours.json`):**
-  - **PASS** (`8` education videos `≥1,000,000` views, `TED-Ed/TED: yes`): `Veritasium` `19,956,652` (*The Man Who Gave us the Power To Destroy Ourselves (Oppenheimer)*), `TEDx Talks` ★ `9,215,188`, `Kurzgesagt` `8,226,886`, `TED-Ed` ★ `3,332,906`, `TEDx Talks` ★ `2,322,133`, `TED-Ed` ★ `2,149,453`, `TED` ★ `1,243,770` (plus `SciShow` `1,671,802` *The Manhattan Project* & `CrashCourse` `944,463` *The Atomic Bomb: Crash Course History of Science #33* on initial pull).
+  - **PASS** (`8` raw / **`5` strictly relevant** nuclear-fission / Oppenheimer / atomic-blast education videos `≥1,000,000` views, **`2` `TED-Ed` ★ `≥1M`**, `TED-Ed/TED: yes`, `failedQueries: []`): `Veritasium` `19,956,652` (*The Man Who Gave us the Power To Destroy Ourselves (Oppenheimer)*, `Xzv84ZdtlE0`), `TEDx Talks` ★ `9,215,188` (*nuclear war*, `M7hOpT0lPGI`), `Kurzgesagt` `8,226,886` (*Nuclear Energy Explained: How does it work? 1/3*, `rcOFV4y5z8c`), `TED-Ed` ★ `3,332,906` (*How do nuclear power plants work?*, `R7WPEYGr1Vs`), `TED-Ed` ★ `2,149,453` (*Can you survive nuclear fallout?*, `GHBb25lzNVM`). Three broader/adjacent raw `≥1M` rows (`TEDx Talks` `2.32M` nuclear power policy, `TED` ★ `1.24M` small fission reactors, and `Real Engineering` `4.98M` nuclear fusion) are transparently excluded from the strict count and not required for PASS.
   - Subject words to reuse in description/tags (never channel names): `trinity test`, `manhattan project`, `nuclear fission`, `oppenheimer`, `atmosphere ignition`, `implosion`, `atomic physics`.
 
 ---
@@ -73,10 +77,10 @@ All three open with the exact search query `Trinity Test`, add one concrete phys
 
 *Note for package-first script job:* Final choice locks Title A (≤50 chars) as primary or tests Title A vs Title B in Test & Compare once impressions justify it.
 
-### 3b. Two Thumbnail Concepts (HOS 3D Cartoon House Style)
-Painted 3D cartoon key art, warm period light, Explorer small at lower left, 2–3 words in clear top-left band, one gold word, **never repeating the title**:
-- **Concept A (Chalkboard & Pre-Dawn Tower):** Warm 1945 Los Alamos physics chalkboard covered in glowing nitrogen-fusion equations on the left opening out to the steel Trinity tower against a pre-dawn desert sky on the right; Explorer small at lower left holding a notebook. Band text: `IGNITE THE SKY?` (gold on `SKY?`).
-- **Concept B (Fermi's Paper Slips):** Close-up 3D cartoon hand releasing torn paper scraps into a warm pre-dawn flash outside an observation shelter, measuring tape/scale subtly visible; Explorer small at lower left. Band text: `ZERO MARGIN` (gold on `ZERO`).
+### 3b. Two Thumbnail Concepts (HOS 3D Cartoon House Style — Corrected in `J3502`)
+Painted 3D cartoon key art, warm period light, Explorer small at lower left, 2–3 words in clear top-left band, one gold word, **never repeating the title** (`THUMBNAIL_AND_TITLE_RULES.md` §2.5 & §2.B):
+- **Concept A (Chalkboard & Pre-Dawn Tower):** Warm 1945 Los Alamos physics chalkboard covered in hand-verified nitrogen-fusion equations on the left opening out to the steel Trinity tower against a pre-dawn desert sky on the right; Explorer small at lower left holding a notebook. Band text: **`AIR ON FIRE?`** (gold on `FIRE?` — corrected from `IGNITE THE SKY?` in `J3502` to eliminate verbatim Title A repetition while naming the subject).
+- **Concept B (Fermi's Paper Slips):** Close-up 3D cartoon hand releasing torn paper scraps into a warm pre-dawn flash outside an observation shelter, measuring scale subtly visible; Explorer small at lower left. Band text: **`MEASURED BY PAPER`** (gold on `PAPER` — corrected from `ZERO MARGIN` in `J3502` to match the paper-scrap visual and avoid contradicting `LA-602`'s large radiative-cooling safety margin).
 
 ---
 
@@ -96,6 +100,6 @@ Painted 3D cartoon key art, warm period light, Explorer small at lower left, 2�
 ## 5. Shorts Plan (16–19 s, Ben 19 Nov House Rules + Search-Led Rotation)
 
 - **Fri & Sat (promote `HOS:136` long, Related → `HOS:136`):**
-  1. **Sat 11:30 (Go-public-day Short):** *Why Did Physicists Think the Trinity Test Could Ignite the Sky?* (64 chars; 3D cartoon glowing chalkboard + desert tower at frame 0; concrete-fact caption line 1; loops last line into line 1).
-  2. **Fri 11:30 (Support Short):** *How Did Enrico Fermi Measure the Trinity Blast With Paper?* (58 chars; 3D cartoon hand dropping torn paper scraps in desert wind at frame 0).
+  1. **Sat 11:30 (Go-public-day Short):** *Why Did Physicists Think the Trinity Test Could Ignite the Sky?* (63 chars, `0` collisions verified in `J3502`; 3D cartoon glowing chalkboard + desert tower at frame 0; concrete-fact caption line 1; loops last line into line 1; `J3507` may test a tighter `≤60c` variant if search clarity holds).
+  2. **Fri 11:30 (Support Short):** *How Did Enrico Fermi Measure the Trinity Blast With Paper?* (58 chars, `0` collisions verified in `J3502`; 3D cartoon hand dropping torn paper scraps in desert wind at frame 0).
 - **Sun & Tue 11:30:** Rotate Cluster 1/2 winner or test next month's Cluster 2 candidate topic before scripting (e.g. *What Is the God Particle?* / *Why Did Fermi Build a Reactor Under a Stadium?*). Every Short title is a search phrase or question.
