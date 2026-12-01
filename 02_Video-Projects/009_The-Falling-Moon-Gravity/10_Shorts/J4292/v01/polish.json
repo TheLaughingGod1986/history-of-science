@@ -1,0 +1,148 @@
+{
+  "rule": {
+    "low_detail": "FAIL: luma std < 13.44 and edge density < 0.0259 (absolute floor); WARN: luma std < 18.0 or edge density < film p5",
+    "split_panel": "full-height/width seam or gutter",
+    "split_panel_gutter": "gutter counts only with edge density >= 0.01 in the 10% band on both sides",
+    "near_black": "mean < 28.0 or p95 < 50.0",
+    "noise": "grain std > 6 over structure std < 12, and the 8x-downscaled frame under the low-detail floor (std < 13.44 and edge density < 0.0259)",
+    "jitter": "centre-patch phase correlation: reversal against trend or > 0.35 px off trend"
+  },
+  "low_detail_floor": {
+    "std": 13.44,
+    "edge": 0.0259,
+    "calibration": {
+      "video": "025_MarsRobot_full_rough_v02d.mp4",
+      "factor": 1.2,
+      "frames": [
+        {
+          "source": "PIA22223.jpg",
+          "t": 201.0,
+          "std": 12.1,
+          "edge": 0.0223
+        },
+        {
+          "source": "PIA22223.jpg",
+          "t": 216.3,
+          "std": 11.2,
+          "edge": 0.0216
+        },
+        {
+          "source": "PIA22929.jpg",
+          "t": 297.4,
+          "std": 26.54,
+          "edge": 0.5735
+        }
+      ]
+    }
+  },
+  "video": "/Volumes/MiniWork/scratch/J4292/out/hos_009_s04_newtons_cannon_v01.mp4",
+  "edge_floor": 0.0231,
+  "verdict": "PASS",
+  "failed": [],
+  "warn": [
+    {
+      "row": "cannon_4",
+      "cut": 3,
+      "t": 15.02,
+      "source": "/Volumes/data/mac-mini-archive/YouTube/History Of Science/02_Video-Projects/009_The-Falling-Moon-Gravity/04_Generated-Clips/part03/raw/v01/04_shot_faster_t1.mp4",
+      "why": [
+        "low detail: edge density 0.0178 < film p5 0.0231"
+      ]
+    }
+  ],
+  "reviewed_ok": [],
+  "rows": [
+    {
+      "cut": 0,
+      "row": "cannon_1",
+      "source": "/Volumes/data/mac-mini-archive/YouTube/History Of Science/02_Video-Projects/009_The-Falling-Moon-Gravity/04_Generated-Clips/part03/raw/v01/02_cannon_world_t1.mp4",
+      "t": 1.2,
+      "std": 57.63,
+      "mean": 141.52,
+      "p95": 211.0,
+      "edge": 0.0897,
+      "hf": 12.5,
+      "lf": 49.41,
+      "std8": 52.43,
+      "edge8": 0.4405,
+      "seams": [],
+      "video": true,
+      "fail": [],
+      "warn": []
+    },
+    {
+      "cut": 1,
+      "row": "cannon_2",
+      "source": "/Volumes/data/mac-mini-archive/YouTube/History Of Science/02_Video-Projects/009_The-Falling-Moon-Gravity/04_Generated-Clips/part02/raw/v01/05_working_alone_t1.mp4",
+      "t": 3.7,
+      "std": 58.71,
+      "mean": 94.77,
+      "p95": 242.0,
+      "edge": 0.0444,
+      "hf": 9.35,
+      "lf": 55.41,
+      "std8": 56.67,
+      "edge8": 0.2261,
+      "seams": [],
+      "video": true,
+      "fail": [],
+      "warn": []
+    },
+    {
+      "cut": 2,
+      "row": "cannon_3",
+      "source": "/Volumes/data/mac-mini-archive/YouTube/History Of Science/02_Video-Projects/009_The-Falling-Moon-Gravity/04_Generated-Clips/part03/raw/v01/03_shot_slow_t1.mp4",
+      "t": 8.95,
+      "std": 60.87,
+      "mean": 125.01,
+      "p95": 218.0,
+      "edge": 0.0518,
+      "hf": 6.95,
+      "lf": 57.14,
+      "std8": 58.8,
+      "edge8": 0.3517,
+      "seams": [],
+      "video": true,
+      "fail": [],
+      "warn": []
+    },
+    {
+      "cut": 3,
+      "row": "cannon_4",
+      "source": "/Volumes/data/mac-mini-archive/YouTube/History Of Science/02_Video-Projects/009_The-Falling-Moon-Gravity/04_Generated-Clips/part03/raw/v01/04_shot_faster_t1.mp4",
+      "t": 15.02,
+      "std": 30.57,
+      "mean": 198.99,
+      "p95": 216.0,
+      "edge": 0.0178,
+      "hf": 7.67,
+      "lf": 26.35,
+      "std8": 27.92,
+      "edge8": 0.0703,
+      "seams": [],
+      "video": true,
+      "fail": [],
+      "warn": [
+        "low detail: edge density 0.0178 < film p5 0.0231"
+      ]
+    },
+    {
+      "cut": 4,
+      "row": "cannon_5",
+      "source": "/Volumes/data/mac-mini-archive/YouTube/History Of Science/02_Video-Projects/009_The-Falling-Moon-Gravity/04_Generated-Clips/part03/raw/v01/02_cannon_world_t1.mp4",
+      "t": 17.6,
+      "std": 60.66,
+      "mean": 143.21,
+      "p95": 210.0,
+      "edge": 0.0506,
+      "hf": 6.13,
+      "lf": 57.86,
+      "std8": 58.91,
+      "edge8": 0.3153,
+      "seams": [],
+      "video": true,
+      "fail": [],
+      "warn": []
+    }
+  ]
+}
