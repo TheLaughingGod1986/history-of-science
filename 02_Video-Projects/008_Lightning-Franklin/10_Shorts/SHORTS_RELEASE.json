@@ -1,6 +1,6 @@
 {
   "film": "008",
-  "about": "J3500 upload of HOS 008 Shorts A v04 (__UtUYdEUwg, Fri 27 Nov 2026 11:30Z) and C v07 (4sYTV_rQcqs, Sun 29 Nov 2026 11:30Z), plus J3811 upload of Short s04 no-patent v01 (f_-BsKZf8X0, Tue 1 Dec 2026 11:30Z), after 008 long YqCWYlv_LCY (Thu 26 Nov 2026 18:00Z), plus J4289 upload of Short s05 Franklin's Bells v02 (G0IcPkqhDCg, Tue 8 Dec 2026 11:30Z).",
+  "about": "J3500 upload of HOS 008 Shorts A v04 (__UtUYdEUwg, Fri 27 Nov 2026 11:30Z) and C v07 (4sYTV_rQcqs, Sun 29 Nov 2026 11:30Z), plus J3811 upload of Short s04 no-patent v01 (f_-BsKZf8X0, Tue 1 Dec 2026 11:30Z), after 008 long YqCWYlv_LCY (Thu 26 Nov 2026 18:00Z), plus J4289 upload of Short s05 Franklin's Bells v02 (G0IcPkqhDCg, Tue 8 Dec 2026 11:30Z), plus J4470 upload of Short s06 Marly lightning v03 (Q06JznmpgyE, Sat 12 Dec 2026 11:30Z).",
   "shorts": [
     {
       "id": "__UtUYdEUwg",
@@ -85,6 +85,27 @@
       "durationSeconds": 16.4,
       "cover": "frame 0 of hos_008_s05_franklins_bells_v02 (Franklin wired lightning to ring bells in his house.)",
       "note": "J4289. Ben OK HOS:ASK:J4258 (cut v02). sha256 99f840df76606a06ab27f20602d4696b1d82c1360502b4428a79d436584d6357. Private + publishAt Tue 8 Dec 2026 11:30 London (API readback). en-GB captions serving. Custom frame-0 cover set. Registered in Orbit social/hos/UPLOADS.json for Buffer. Studio CDP 9460 reload-verified: Related -> YqCWYlv_LCY (Benjamin Franklin's Kite Experiment Explained), AI use (altered) = Yes, Not Made for Kids, Visibility = Scheduled."
+    },
+    {
+      "id": "Q06JznmpgyE",
+      "title": "Who Proved Lightning Is Electricity?",
+      "airDate": "2026-12-12T11:30:00Z",
+      "promotes": "008",
+      "promotesVideoId": "YqCWYlv_LCY",
+      "relatedVideoId": "YqCWYlv_LCY",
+      "tags": [
+        "who proved lightning is electricity",
+        "who discovered lightning",
+        "lightning is electricity",
+        "benjamin franklin lightning experiment",
+        "benjamin franklin",
+        "history of science"
+      ],
+      "madeForKids": false,
+      "alteredContent": true,
+      "durationSeconds": 16.6,
+      "cover": "frame 0 of hos_008_s06_marly_lightning_v03 (France caught lightning before Franklin's kite.)",
+      "note": "J4470. Ben OK HOS:ASK:J4421 (cut v03). sha256 ca4e890b2838e6df1b6a7ccb665e6e050808d971dc1ca52bfd55b9a08ee4a384. Private + publishAt Sat 12 Dec 2026 11:30 London (API readback). en-GB captions serving. Custom frame-0 cover set (sha256 1fe8f577, archived on NAS J4470_cover_archive). Registered in Orbit social/hos/UPLOADS.json for Buffer. Studio CDP 9460 reload-verified: Related -> YqCWYlv_LCY (Benjamin Franklin's Kite Experiment Explained), Altered=YES, Not Made for Kids, Visibility=Scheduled."
     }
   ]
 }
