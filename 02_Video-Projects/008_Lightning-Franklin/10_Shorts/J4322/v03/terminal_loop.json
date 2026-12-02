@@ -1,0 +1,58 @@
+{
+  "version": 3,
+  "format": "short",
+  "cut": 4,
+  "duration": 16.6,
+  "last_vo_word": 15.48,
+  "source": {
+    "path": "/Volumes/data/mac-mini-archive/YouTube/History Of Science/02_Video-Projects/008_Lightning-Franklin/04_Generated-Clips/part03/raw/v01/06_marly_spark_t1.mp4",
+    "sha256": "2e6548b86feb602b9a595993a04f38dd1b7aa3d64bc9eb8dbfcf20285e0d87d1"
+  },
+  "words": {
+    "path": "/Volumes/MiniWork/scratch/J4391-hos/02_Video-Projects/008_Lightning-Franklin/10_Shorts/J4322/v03/words.json",
+    "sha256": "b5149958b0faead5f688f1736fe32f0caff7f605d6baf4806e21a44921085122"
+  },
+  "vo": {
+    "path": "/Volumes/MiniWork/scratch/J4391-output/stems/vo.wav",
+    "sha256": "d752b0b99c13ff6464599f62408dce1f88a9780eb8ec5ff6ba6b13b786383503"
+  },
+  "prescription": {
+    "path": "/Volumes/MiniWork/scratch/J4391-hos/02_Video-Projects/008_Lightning-Franklin/10_Shorts/J4322/v03/PRESCRIPTION.md",
+    "sha256": "ab984d0e30b899f2da1aef7bbcb42feb89726a63a6f1cd428a8bc30b37ab0a76"
+  },
+  "source_in": 0.2,
+  "source_out": 1.1,
+  "framing": {
+    "operations": [
+      {
+        "op": "scale",
+        "width": 3008,
+        "height": 1692,
+        "interpolation": "lanczos"
+      },
+      {
+        "op": "crop",
+        "x": 1750,
+        "y": 0,
+        "width": 952,
+        "height": 1692
+      },
+      {
+        "op": "setsar",
+        "num": 1,
+        "den": 1
+      },
+      {
+        "op": "fps",
+        "num": 30,
+        "den": 1
+      }
+    ],
+    "output": [
+      952,
+      1692
+    ],
+    "portrait_width": "nearest_even",
+    "source_sar_policy": "absent_sar_and_dar_pixel_array"
+  }
+}

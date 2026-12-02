@@ -1,0 +1,139 @@
+{
+  "checked": 22,
+  "matched": 22,
+  "all_match": true,
+  "files": [
+    {
+      "file": "BUILD.json",
+      "git_sha256": "c7cb52f1c10f8d6ca42daf7296c728b9e18662c817e33dcb30dcfded88548283",
+      "nas_sha256": "c7cb52f1c10f8d6ca42daf7296c728b9e18662c817e33dcb30dcfded88548283",
+      "match": true
+    },
+    {
+      "file": "GATES.json",
+      "git_sha256": "64965bcbf82f85d9d2304515344a0a011fe0060953cf0bac85c9a821e7b29d70",
+      "nas_sha256": "64965bcbf82f85d9d2304515344a0a011fe0060953cf0bac85c9a821e7b29d70",
+      "match": true
+    },
+    {
+      "file": "HASHES.json",
+      "git_sha256": "319143ef9fc9941f242f049ba77b81c874e596a8e628300a436290fbd9ef59ec",
+      "nas_sha256": "319143ef9fc9941f242f049ba77b81c874e596a8e628300a436290fbd9ef59ec",
+      "match": true
+    },
+    {
+      "file": "PRESCRIPTION.md",
+      "git_sha256": "ad529b3c6a87de867beeaa07d0cb30a53dba9ba9b641f7cb24b85efa460390bc",
+      "nas_sha256": "ad529b3c6a87de867beeaa07d0cb30a53dba9ba9b641f7cb24b85efa460390bc",
+      "match": true
+    },
+    {
+      "file": "REPORT.md",
+      "git_sha256": "bed1495849856215f38e4480638ce72efa41fe8593c0e49f6f80863e6f1c5b56",
+      "nas_sha256": "bed1495849856215f38e4480638ce72efa41fe8593c0e49f6f80863e6f1c5b56",
+      "match": true
+    },
+    {
+      "file": "cuts.json",
+      "git_sha256": "d72669bf506f3d4623f532e0afaff9cb6aa8471012fb415b331d942adfe26dc7",
+      "nas_sha256": "d72669bf506f3d4623f532e0afaff9cb6aa8471012fb415b331d942adfe26dc7",
+      "match": true
+    },
+    {
+      "file": "music.json",
+      "git_sha256": "29bef73b217f3ef0c8d96115602ced1c81172c454ea556b08f9fd8290cdce84b",
+      "nas_sha256": "29bef73b217f3ef0c8d96115602ced1c81172c454ea556b08f9fd8290cdce84b",
+      "match": true
+    },
+    {
+      "file": "music.txt",
+      "git_sha256": "3233bfb3cab1631985781f1cd672bfaba7f3c892d4a58a7d45fac2c56dc8f683",
+      "nas_sha256": "3233bfb3cab1631985781f1cd672bfaba7f3c892d4a58a7d45fac2c56dc8f683",
+      "match": true
+    },
+    {
+      "file": "open.txt",
+      "git_sha256": "98df92d23f27ea3796c7fc355548b297f13e692f4e70450ac65d343671f57e12",
+      "nas_sha256": "98df92d23f27ea3796c7fc355548b297f13e692f4e70450ac65d343671f57e12",
+      "match": true
+    },
+    {
+      "file": "picture/PICTURE_QA.md",
+      "git_sha256": "e1837dbfe278daa3fd7cd4aeec543ed95d9491d14e8aa06e4c039a77bb410890",
+      "nas_sha256": "e1837dbfe278daa3fd7cd4aeec543ed95d9491d14e8aa06e4c039a77bb410890",
+      "match": true
+    },
+    {
+      "file": "picture/picture_qa.json",
+      "git_sha256": "2a7c270ddc7c435aac4d23478d0859c9728bdd7083ca1e8a7c41bab94526f4cb",
+      "nas_sha256": "2a7c270ddc7c435aac4d23478d0859c9728bdd7083ca1e8a7c41bab94526f4cb",
+      "match": true
+    },
+    {
+      "file": "picture.txt",
+      "git_sha256": "0d434ce6ddc8003b45a2990913981fbbc8688167c3f988c870e0c5b46bf23322",
+      "nas_sha256": "0d434ce6ddc8003b45a2990913981fbbc8688167c3f988c870e0c5b46bf23322",
+      "match": true
+    },
+    {
+      "file": "polish.json",
+      "git_sha256": "a15fea06a9cc907c70a12b2c8cdc0cdcbcf3a5455f932faa05bc1cd3e5beacaf",
+      "nas_sha256": "a15fea06a9cc907c70a12b2c8cdc0cdcbcf3a5455f932faa05bc1cd3e5beacaf",
+      "match": true
+    },
+    {
+      "file": "polish.txt",
+      "git_sha256": "5ea98438c8a74a530cf4dc7ce3f3864aa8b8fc31caf223a6eab5328c5f1d9c04",
+      "nas_sha256": "5ea98438c8a74a530cf4dc7ce3f3864aa8b8fc31caf223a6eab5328c5f1d9c04",
+      "match": true
+    },
+    {
+      "file": "pool.json",
+      "git_sha256": "a555a1f06364d7f5dd5e0dee66f0bc5487ffcdf3d16d0436ffb121c87c30591f",
+      "nas_sha256": "a555a1f06364d7f5dd5e0dee66f0bc5487ffcdf3d16d0436ffb121c87c30591f",
+      "match": true
+    },
+    {
+      "file": "public_search_2026-12-02.json",
+      "git_sha256": "b21a69f96d444dfa706f145640cef560ed65ade8a871da264ead5852af3394f6",
+      "nas_sha256": "b21a69f96d444dfa706f145640cef560ed65ade8a871da264ead5852af3394f6",
+      "match": true
+    },
+    {
+      "file": "sfx.json",
+      "git_sha256": "8fd8a3467a898d155b2b36cfa7fef4cc21c5ce08527abef0357a1d0c94097c05",
+      "nas_sha256": "8fd8a3467a898d155b2b36cfa7fef4cc21c5ce08527abef0357a1d0c94097c05",
+      "match": true
+    },
+    {
+      "file": "sfx.txt",
+      "git_sha256": "6efd7e890af251c5b5ff4ea0bb87740de34c467953556f778b300363d20d4309",
+      "nas_sha256": "6efd7e890af251c5b5ff4ea0bb87740de34c467953556f778b300363d20d4309",
+      "match": true
+    },
+    {
+      "file": "spoken.txt",
+      "git_sha256": "c3365cf728f7c60d4224685aa2582fceca66fd548ca504029ae77d76dc6b2046",
+      "nas_sha256": "c3365cf728f7c60d4224685aa2582fceca66fd548ca504029ae77d76dc6b2046",
+      "match": true
+    },
+    {
+      "file": "terminal_loop.json",
+      "git_sha256": "ca3af21529ef371cf6cbfdedef52da0cb55757c255706767f42fe53c7f77850a",
+      "nas_sha256": "ca3af21529ef371cf6cbfdedef52da0cb55757c255706767f42fe53c7f77850a",
+      "match": true
+    },
+    {
+      "file": "vo.txt",
+      "git_sha256": "7f73c8ebeaa8332bd9f6951d5efc6c41d07d2cf771c57d979326d847d198f4cb",
+      "nas_sha256": "7f73c8ebeaa8332bd9f6951d5efc6c41d07d2cf771c57d979326d847d198f4cb",
+      "match": true
+    },
+    {
+      "file": "words.json",
+      "git_sha256": "79b4c7270020b14e612c638c79d9f24bb361a89b8d853ddc375405645d539329",
+      "nas_sha256": "79b4c7270020b14e612c638c79d9f24bb361a89b8d853ddc375405645d539329",
+      "match": true
+    }
+  ]
+}
