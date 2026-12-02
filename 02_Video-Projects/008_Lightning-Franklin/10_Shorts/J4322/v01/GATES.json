@@ -1,0 +1,97 @@
+{
+  "sfx": {
+    "command": [
+      "/opt/homebrew/opt/python@3.14/bin/python3.14",
+      "/Users/benjaminoats/YouTube/orbit-with-ben/scripts/sfx_kit.py",
+      "level",
+      "--vo",
+      "/Volumes/data/studio-live/History Of Science/02_Video-Projects/008_Lightning-Franklin/10_Shorts/J4322/v01/stems/vo.wav",
+      "--sfx",
+      "/Volumes/data/studio-live/History Of Science/02_Video-Projects/008_Lightning-Franklin/10_Shorts/J4322/v01/stems/sfx.wav",
+      "--bed",
+      "/Volumes/data/studio-live/History Of Science/02_Video-Projects/008_Lightning-Franklin/10_Shorts/J4322/v01/stems/bed.wav",
+      "--minutes",
+      "0.310",
+      "--out",
+      "/Volumes/MiniWork/scratch/J4322-qa/sfx.json"
+    ],
+    "exit": 0,
+    "output": "SFX level PASS: VO -21.0 LUFS, SFX -48.9 LUFS, 1 hits"
+  },
+  "open": {
+    "command": [
+      "/opt/homebrew/opt/python@3.14/bin/python3.14",
+      "/Volumes/MiniWork/scratch/J4322-hos/00_Brand/Channel-Setup/tools/gate_shorts_open.py",
+      "check",
+      "/Volumes/data/studio-live/History Of Science/02_Video-Projects/008_Lightning-Franklin/10_Shorts/J4322/v01/hos_008_s06_marly_lightning_v01.mp4",
+      "--air-date",
+      "2026-12-13",
+      "--sheet-dir",
+      "/Volumes/MiniWork/scratch/J4322-qa",
+      "--meta",
+      "/Volumes/data/studio-live/History Of Science/02_Video-Projects/008_Lightning-Franklin/10_Shorts/J4322/v01/hos_008_s06_marly_lightning_v01_meta.json",
+      "--script",
+      "/Volumes/MiniWork/scratch/J4322-qa/spoken.txt",
+      "--vo",
+      "/Volumes/data/studio-live/History Of Science/02_Video-Projects/008_Lightning-Franklin/10_Shorts/J4322/v01/stems/vo.wav"
+    ],
+    "exit": 0,
+    "output": "PASS  hos_008_s06_marly_lightning_v01.mp4  dur=18.6s  audio=-17.6dB  motion=17.57  f0diff=2.34  cut1=2.6s  vo_onset=0.03s  tail_gap=0.98s  vo_src=/Volumes/data/studio-live/History Of Science/02_Video-Projects/008_Lightning-Franklin/10_Shorts/J4322/v01/stems/vo.wav  dhash=1ea8a8b9b92c2807\n   full-bleed 0.00s  fills the frame  sharp above/middle/below=0.25/0.469/0.674  detail top/centre/bottom=29.01/8.74/5.9  spread top/bottom=59.6/20.59\n   full-bleed 0.25s  fills the frame  sharp above/middle/below=0.155/0.468/0.659  detail top/centre/bottom=27.04/8.89/5.83  spread top/bottom=49.4/20.27\n   full-bleed 0.50s  fills the frame  sharp above/middle/below=0.181/0.454/0.659  detail top/centre/bottom=24.2/8.84/5.81  spread top/bottom=37.37/20.3\n   full-bleed whole Short  0/19 frames padded at one a second, 0/38 at two a second  padded stretches: none  no end card named in meta\n   sheet /Volumes/MiniWork/scratch/J4322-qa/hos_008_s06_marly_lightning_v01_open_sheet.jpg"
+  },
+  "picture": {
+    "command": [
+      "/opt/homebrew/opt/python@3.14/bin/python3.14",
+      "/Volumes/MiniWork/scratch/J4322-hos/scripts/picture_qa.py",
+      "/Volumes/data/studio-live/History Of Science/02_Video-Projects/008_Lightning-Franklin/10_Shorts/J4322/v01/hos_008_s06_marly_lightning_v01.mp4",
+      "--cuts",
+      "/Volumes/MiniWork/scratch/J4322-qa/cuts.json",
+      "--pool",
+      "/Volumes/MiniWork/scratch/J4322-qa/pool.json",
+      "--out-dir",
+      "/Volumes/MiniWork/scratch/J4322-qa/picture",
+      "--terminal-loop",
+      "/Volumes/MiniWork/scratch/J4322-qa/terminal_loop.json"
+    ],
+    "exit": 0,
+    "output": "WARN   0:01 row marly_1 /Volumes/data/mac-mini-archive/YouTube/History Of Science/02_Video-Projects/008_Lightning-Franklin/04_Generated-Clips/part03/raw/v01/05_marly_garden_c1_t1.mp4: sharpness: upscaled 2.35x, may look soft\nWARN   0:05 row marly_2 /Volumes/data/mac-mini-archive/YouTube/History Of Science/02_Video-Projects/008_Lightning-Franklin/04_Generated-Clips/part03/raw/v01/05_marly_garden_t1.mp4: sharpness: upscaled 2.35x, may look soft\nWARN   0:09 row marly_3 /Volumes/data/mac-mini-archive/YouTube/History Of Science/02_Video-Projects/008_Lightning-Franklin/04_Generated-Clips/part03/raw/v01/02_sentry_box_t1.mp4: sharpness: upscaled 2.35x, may look soft\nWARN   0:13 row marly_4 /Volumes/data/mac-mini-archive/YouTube/History Of Science/02_Video-Projects/008_Lightning-Franklin/04_Generated-Clips/part03/raw/v01/06_marly_spark_t1.mp4: sharpness: upscaled 2.35x, may look soft\nWARN   0:17 row marly_5 /Volumes/data/mac-mini-archive/YouTube/History Of Science/02_Video-Projects/008_Lightning-Franklin/04_Generated-Clips/part03/raw/v01/07_slow_news_t1.mp4: sharpness: upscaled 2.35x, may look soft\nWARN   0:18 row marly_6 /Volumes/data/mac-mini-archive/YouTube/History Of Science/02_Video-Projects/008_Lightning-Franklin/04_Generated-Clips/part03/raw/v01/05_marly_garden_c1_t1.mp4: sharpness: upscaled 2.35x, may look soft; terminal loop: prescribed return classified; human moving/phone and audio review; samples do not establish seamless motion; low detail: edge density 0.0237 < film p5 0.0304\npicture QA PASS: 0 of 6 cuts fail, 6 to look at -> /Volumes/MiniWork/scratch/J4322-qa/picture/PICTURE_QA.md, /Volumes/MiniWork/scratch/J4322-qa/picture/picture_qa_review.jpg"
+  },
+  "polish": {
+    "command": [
+      "/opt/homebrew/opt/python@3.14/bin/python3.14",
+      "/Users/benjaminoats/YouTube/orbit-with-ben/scripts/polish_gate.py",
+      "/Volumes/data/studio-live/History Of Science/02_Video-Projects/008_Lightning-Franklin/10_Shorts/J4322/v01/hos_008_s06_marly_lightning_v01.mp4",
+      "--cuts",
+      "/Volumes/MiniWork/scratch/J4322-qa/cuts.json",
+      "--out",
+      "/Volumes/MiniWork/scratch/J4322-qa/polish.json"
+    ],
+    "exit": 0,
+    "output": "marly_1     1.3s /Volumes/data/mac-mini-archi ok\nmarly_2     4.7s /Volumes/data/mac-mini-archi ok\nmarly_3     8.6s /Volumes/data/mac-mini-archi ok\nmarly_4    12.9s /Volumes/data/mac-mini-archi ok\nmarly_5    16.5s /Volumes/data/mac-mini-archi ok\nmarly_6    18.1s /Volumes/data/mac-mini-archi WARN low detail: edge density 0.0237 < film p5 0.0304\npolish gate PASS: 0 of 6 rows failed, 1 to look at -> /Volumes/MiniWork/scratch/J4322-qa/polish.json"
+  },
+  "music": {
+    "command": [
+      "/opt/homebrew/opt/python@3.14/bin/python3.14",
+      "/Users/benjaminoats/YouTube/orbit-with-ben/scripts/music_gate.py",
+      "/Users/benjaminoats/YouTube/History Of Science/02_Video-Projects/008_Lightning-Franklin",
+      "--bed",
+      "/Users/benjaminoats/YouTube/History Of Science/02_Video-Projects/008_Lightning-Franklin/05_Music/lightning008_score_bed_v02.mp3",
+      "--video",
+      "/Volumes/data/studio-live/History Of Science/02_Video-Projects/008_Lightning-Franklin/10_Shorts/J4322/v01/hos_008_s06_marly_lightning_v01.mp4",
+      "--out",
+      "/Volumes/MiniWork/scratch/J4322-qa/music.json"
+    ],
+    "exit": 0,
+    "output": "WARN reused: couldn't read part01_zoo_of_stuff_v02.mp3 to compare (OSError); download it or pass --others\nWARN reused: couldn't read part01_zoo_of_stuff_v02.wav to compare (OSError); download it or pass --others\nmusic gate PASS: lightning008_score_bed_v02.mp3, 539.6 s, about 66.7 BPM, brief Pace: 64-72 BPM"
+  },
+  "vo": {
+    "command": [
+      "bash",
+      "/Volumes/MiniWork/scratch/J4322-hos/00_Brand/Channel-Setup/tools/vo_check_py312.sh",
+      "/Volumes/data/studio-live/History Of Science/02_Video-Projects/008_Lightning-Franklin/10_Shorts/J4322/v01/stems/vo.wav",
+      "--script",
+      "/Volumes/MiniWork/scratch/J4322-qa/spoken.txt"
+    ],
+    "exit": 0,
+    "output": "PASS  vo.wav  0:18.58  mean -24.3 dB  peak -5.0 dB  129 wpm\n   warn  pace 129 wpm (< 145); expect a long film \u2014 see STUDIO_PLAYBOOK.md \u00a74 speed\n   warn  replace at ~0:02.98: script 'a garden at marly near paris french' / heard 'a garden at marley near paris french' \u2014 sounds alike (likely the transcriber); listen"
+  }
+}
