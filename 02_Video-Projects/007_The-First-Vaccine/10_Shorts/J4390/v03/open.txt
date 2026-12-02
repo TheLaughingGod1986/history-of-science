@@ -1,0 +1,8 @@
+PASS  hos_007_s06_james_phipps_v03.mp4  dur=18.53s  audio=-17.3dB  motion=17.84  f0diff=3.76  cut1=1.77s  vo_onset=0.18s  tail_gap=0.75s  vo_src=/Volumes/MiniWork/scratch/J4390/render_v03/phipps/vo.wav  dhash=014ce3e3073e7ebf
+   full-bleed 0.00s  fills the frame  sharp above/middle/below=0.094/0.225/0.206  detail top/centre/bottom=16.34/3.94/8.86  spread top/bottom=53.62/73.02
+   full-bleed 0.25s  fills the frame  sharp above/middle/below=0.11/0.256/0.206  detail top/centre/bottom=16.33/4.55/8.88  spread top/bottom=54.01/73.09
+   full-bleed 0.50s  fills the frame  sharp above/middle/below=None/0.251/None  detail top/centre/bottom=16.28/4.25/9.09  spread top/bottom=54.4/72.75
+   full-bleed whole Short  0/19 frames padded at one a second, 1/37 at two a second  padded stretches: 14-15s (blur-pad, no edge)  no end card named in meta
+   warn  first VO word starts at 0.18s > 0.15s — trim leading silence
+   warn  the picture may not fill 9:16 on 1/37 sampled frames: 14-15s (blur-pad, no edge). They are soft above and below a detailed middle, with no straight edge found, so this is not a FAIL: look at those seconds and say which it is
+   sheet /Volumes/MiniWork/scratch/J4390/render_v03/qa/hos_007_s06_james_phipps_v03_open_sheet.jpg

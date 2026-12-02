@@ -1,0 +1,78 @@
+{
+  "id": "phipps",
+  "file": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/007_The-First-Vaccine/10_Shorts/J4390/v03/hos_007_s06_james_phipps_v03.mp4",
+  "sha256": "5d4ade61e361be613797bd66a1a0a770c0bc3d90d8e50e97118e006c87c45960",
+  "duration_s": 18.533,
+  "words": 50,
+  "within_16_19": true,
+  "youtube_title": "Who Was James Phipps?",
+  "parent_title_on_screen": "How Was the First Vaccine Made? (And Why It's Named After a Cow)",
+  "hook": "James Phipps was about eight",
+  "card": [
+    "14 May 1796",
+    ""
+  ],
+  "card_in_s": 2.2,
+  "card_out_s": 5.6,
+  "air_draft": "TBD",
+  "vo": "/Volumes/data/mac-mini-archive/2026-11-05/YouTube/History Of Science/02_Video-Projects/007_The-First-Vaccine/02_Voiceover/part03_a_pail_a_lancet_and_a_boy_v02b.mp3",
+  "pieces": [
+    {
+      "kind": "speech",
+      "src": [
+        19.8,
+        31.2
+      ],
+      "out": [
+        0.0,
+        11.4
+      ]
+    },
+    {
+      "kind": "breath",
+      "s": 0.4,
+      "out": [
+        11.4,
+        11.8
+      ]
+    },
+    {
+      "kind": "speech",
+      "src": [
+        31.96,
+        38.08
+      ],
+      "out": [
+        11.8,
+        17.92
+      ]
+    },
+    {
+      "kind": "breath",
+      "s": 0.6,
+      "out": [
+        17.92,
+        18.52
+      ]
+    }
+  ],
+  "spoken": "On the 14th of May he took a little matter from one of the spots on Sarah's hand and placed it in two small scratches on the arm of a boy called James Phipps. In his own notes Jenner described him simply as a healthy boy about eight years old.",
+  "bed": "/Volumes/data/mac-mini-archive/hos-007-vaccine/master_v04_J0925/vaccine_score_bed_v01.mp3",
+  "bed_gain_db": -8.9,
+  "picture": "Locked master top crop; x=450 on boy source 255.9\u2013262.0, otherwise x=757; y=0; 405x720 -> 720x1280",
+  "spend": 0,
+  "approval": "NONE",
+  "heard": false,
+  "watched": false,
+  "status": "DRAFT \u2014 FIX; no Short PASS",
+  "upscale": 1.7777777777777777,
+  "job": "J4390",
+  "gates": {
+    "open": 0,
+    "picture": 0,
+    "polish": 0,
+    "sfx": 0,
+    "music": 0,
+    "vo": 0
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "open": {
+    "command": [
+      "/opt/homebrew/opt/python@3.14/bin/python3.14",
+      "/Users/benjaminoats/YouTube/History Of Science/00_Brand/Channel-Setup/tools/gate_shorts_open.py",
+      "check",
+      "/Volumes/MiniWork/scratch/J4390/render_v03/hos_007_s06_james_phipps_v03.mp4",
+      "--sheet-dir",
+      "/Volumes/MiniWork/scratch/J4390/render_v03/qa",
+      "--meta",
+      "/Volumes/MiniWork/scratch/J4390/render_v03/qa/meta.json",
+      "--script",
+      "/Volumes/MiniWork/scratch/J4390/render_v03/phipps/spoken.txt",
+      "--vo",
+      "/Volumes/MiniWork/scratch/J4390/render_v03/phipps/vo.wav"
+    ],
+    "exit": 0,
+    "output": "PASS  hos_007_s06_james_phipps_v03.mp4  dur=18.53s  audio=-17.3dB  motion=17.84  f0diff=3.76  cut1=1.77s  vo_onset=0.18s  tail_gap=0.75s  vo_src=/Volumes/MiniWork/scratch/J4390/render_v03/phipps/vo.wav  dhash=014ce3e3073e7ebf\n   full-bleed 0.00s  fills the frame  sharp above/middle/below=0.094/0.225/0.206  detail top/centre/bottom=16.34/3.94/8.86  spread top/bottom=53.62/73.02\n   full-bleed 0.25s  fills the frame  sharp above/middle/below=0.11/0.256/0.206  detail top/centre/bottom=16.33/4.55/8.88  spread top/bottom=54.01/73.09\n   full-bleed 0.50s  fills the frame  sharp above/middle/below=None/0.251/None  detail top/centre/bottom=16.28/4.25/9.09  spread top/bottom=54.4/72.75\n   full-bleed whole Short  0/19 frames padded at one a second, 1/37 at two a second  padded stretches: 14-15s (blur-pad, no edge)  no end card named in meta\n   warn  first VO word starts at 0.18s > 0.15s \u2014 trim leading silence\n   warn  the picture may not fill 9:16 on 1/37 sampled frames: 14-15s (blur-pad, no edge). They are soft above and below a detailed middle, with no straight edge found, so this is not a FAIL: look at those seconds and say which it is\n   sheet /Volumes/MiniWork/scratch/J4390/render_v03/qa/hos_007_s06_james_phipps_v03_open_sheet.jpg\n"
+  },
+  "picture": {
+    "command": [
+      "/opt/homebrew/opt/python@3.14/bin/python3.14",
+      "/Users/benjaminoats/YouTube/orbit-with-ben/scripts/picture_qa.py",
+      "/Volumes/MiniWork/scratch/J4390/render_v03/hos_007_s06_james_phipps_v03.mp4",
+      "--cuts",
+      "/Volumes/MiniWork/scratch/J4390/render_v03/qa/cuts.json",
+      "--pool",
+      "/Volumes/MiniWork/scratch/J4390/render_v03/qa/pool.json",
+      "--out-dir",
+      "/Volumes/MiniWork/scratch/J4390/render_v03/qa/picture"
+    ],
+    "exit": 0,
+    "output": "WARN   0:06 row 1 /Volumes/data/mac-mini-archive/hos-007-vaccine/master_v04_J0925/hos_007_master_v04.mp4: reuse: on screen 18.5s in a row (look at it: 15s is a lot for one picture); low detail: edge density 0.0111 < film p5 0.0130\npicture QA PASS: 0 of 4 cuts fail, 1 to look at -> /Volumes/MiniWork/scratch/J4390/render_v03/qa/picture/PICTURE_QA.md, /Volumes/MiniWork/scratch/J4390/render_v03/qa/picture/picture_qa_review.jpg\n"
+  },
+  "polish": {
+    "command": [
+      "/opt/homebrew/opt/python@3.14/bin/python3.14",
+      "/Users/benjaminoats/YouTube/orbit-with-ben/scripts/polish_gate.py",
+      "/Volumes/MiniWork/scratch/J4390/render_v03/hos_007_s06_james_phipps_v03.mp4",
+      "--cuts",
+      "/Volumes/MiniWork/scratch/J4390/render_v03/qa/cuts.json",
+      "--out",
+      "/Volumes/MiniWork/scratch/J4390/render_v03/qa/polish.json"
+    ],
+    "exit": 0,
+    "output": "   1     5.7s /Volumes/data/mac-mini-archi WARN low detail: edge density 0.0111 < film p5 0.0130\n   2    11.6s /Volumes/data/mac-mini-archi ok\n   3    14.9s /Volumes/data/mac-mini-archi ok\n   4    18.2s /Volumes/data/mac-mini-archi ok\npolish gate PASS: 0 of 4 rows failed, 1 to look at -> /Volumes/MiniWork/scratch/J4390/render_v03/qa/polish.json\n"
+  },
+  "sfx": {
+    "command": [
+      "/opt/homebrew/opt/python@3.14/bin/python3.14",
+      "/Users/benjaminoats/YouTube/orbit-with-ben/scripts/sfx_kit.py",
+      "level",
+      "--vo",
+      "/Volumes/MiniWork/scratch/J4390/render_v03/phipps/vo.wav",
+      "--sfx",
+      "/Volumes/MiniWork/scratch/J4390/render_v03/phipps/sfx.wav",
+      "--bed",
+      "/Volumes/MiniWork/scratch/J4390/render_v03/phipps/bed.wav",
+      "--minutes",
+      "0.30888333333333334",
+      "--out",
+      "/Volumes/MiniWork/scratch/J4390/render_v03/qa/sfx.json"
+    ],
+    "exit": 0,
+    "output": "SFX level PASS: VO -21.8 LUFS, SFX -43.7 LUFS, 1 hits\n"
+  },
+  "music": {
+    "command": [
+      "/opt/homebrew/opt/python@3.14/bin/python3.14",
+      "/Users/benjaminoats/YouTube/orbit-with-ben/scripts/music_gate.py",
+      "/Volumes/MiniWork/scratch/J4390/hos-wt/02_Video-Projects/007_The-First-Vaccine",
+      "--bed",
+      "/Volumes/MiniWork/scratch/J4390/hos-wt/02_Video-Projects/007_The-First-Vaccine/05_Music/vaccine_score_bed_v01.mp3",
+      "--video",
+      "/Volumes/MiniWork/scratch/J4390/render_v03/hos_007_s06_james_phipps_v03.mp4",
+      "--out",
+      "/Volumes/MiniWork/scratch/J4390/render_v03/qa/music.json"
+    ],
+    "exit": 0,
+    "output": "WARN reused: couldn't read saturn_long_vo_v02_LISTEN.wav to compare (OSError); download it or pass --others\nWARN reused: couldn't read jupiter-vo.mp3 to compare (OSError); download it or pass --others\nWARN reused: couldn't read jupiter-music.mp3 to compare (OSError); download it or pass --others\nWARN reused: couldn't read friday_black_dwarf_short_vo_v01_LISTEN.wav to compare (OSError); download it or pass --others\nWARN reused: couldn't read saturn_long_vo_v02_LISTEN.m4a to compare (OSError); download it or pass --others\nWARN reused: couldn't read monday_saturn_short_vo_v02_how_long.wav to compare (OSError); download it or pass --others\nWARN reused: couldn't read saturn_long_vo_v03_tightened.m4a to compare (OSError); download it or pass --others\nWARN reused: couldn't read monday_saturn_short_vo_v01_LISTEN.wav to compare (OSError); download it or pass --others\nWARN reused: couldn't read saturn_long_vo_v03b_tightened_LOCK.m4a to compare (OSError); download it or pass --others\nWARN reused: couldn't read saturn_long_vo_v03b_tightened_LOCK.wav to compare (OSError); download it or pass --others\nWARN reused: couldn't read saturn_long_vo_v01_LISTEN.wav to compare (OSError); download it or pass --others\nWARN reused: couldn't read monday_saturn_short_vo_v02_how_long.mp3 to compare (OSError); download it or pass --others\nWARN reused: couldn't read saturn_long_vo_v03_tightened.wav to compare (OSError); download it or pass --others\nmusic gate PASS: vaccine_score_bed_v01.mp3, 531.1 s, about 60.0 BPM, brief Pace: 58-64 BPM\n"
+  },
+  "vo": {
+    "command": [
+      "/bin/zsh",
+      "/Users/benjaminoats/YouTube/History Of Science/00_Brand/Channel-Setup/tools/vo_check_py312.sh",
+      "/Volumes/MiniWork/scratch/J4390/render_v03/phipps/vo.wav",
+      "--script",
+      "/Volumes/MiniWork/scratch/J4390/render_v03/phipps/spoken.txt"
+    ],
+    "exit": 0,
+    "output": "PASS  vo.wav  0:18.52  mean -24.9 dB  peak -5.1 dB  162 wpm\n   warn  replace at ~0:12.14: script 'his own notes jenner described him simply' / heard 'his own notes jenna described him simply' \u2014 sounds alike (likely the transcriber); listen\n"
+  }
+}
