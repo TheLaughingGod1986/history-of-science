@@ -29,3 +29,5 @@ Repository check_all.sh: ALL CHECKS PASS. No change to the long’s approval/sta
 Worktree: /Volumes/MiniWork/scratch/J4413-hos
 Branch: codex/J4413-v04
 Thread read to #7346757662.
+
+Review sheets: verified NAS paths/hashes in PHONE_SHEETS.json (date, full title, late jars, full-cut/opening and picture warnings). Publication branch: codex/J4413-v04.
