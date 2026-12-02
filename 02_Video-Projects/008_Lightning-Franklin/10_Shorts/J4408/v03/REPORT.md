@@ -29,3 +29,5 @@ Next: independent reviewer with demonstrated audio_input and moving_video_input 
 Operational: all three pulls succeeded after the initial git metadata sandbox restriction was cleared. Required scratch offload ran: no eligible folders, ~6 GB free. Worktree is /Volumes/MiniWork/scratch/J4408-wt, branch codex/j4408-leyden-short. Thread read to #7345735199.
 
 Repository validation: `check_all.sh` → `ALL CHECKS PASS`; `git diff --check` clean. Worktree reused the installed dependencies through an ignored symlink and a task-local npm cache after the default cache was unwritable.
+
+Publication handoff: automatic approval review rejected the direct GitHub push because this branch exports draft production records to a public/unverified remote. No retry or alternate push was attempted. Finished local branch `codex/j4408-leyden-short` in `/Volumes/MiniWork/scratch/J4408-wt` is ready for Claude Code to inspect for private content, push and open its review PR under Ben's 24 November standing instruction. Independent audio/motion review and Chief Short PASS remain required.
