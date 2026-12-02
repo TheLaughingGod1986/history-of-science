@@ -1,0 +1,183 @@
+{
+  "job": "J4322",
+  "film": "008",
+  "short_id": "s06_marly_lightning",
+  "version": "v01",
+  "status": "DRAFT, NOT PASSED",
+  "file": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/008_Lightning-Franklin/10_Shorts/J4322/v01/hos_008_s06_marly_lightning_v01.mp4",
+  "sha256": "2f7a011bf009cd7c861eb0249f34614066d7bcacebc953e52a7f278e1a51a555",
+  "duration_s": 18.6,
+  "youtube_title_draft": "Who Proved Lightning Is Electricity?",
+  "youtube_title_alt": "Did France Prove Lightning Is Electricity Before Franklin?",
+  "promotes": "008",
+  "promotes_video_id": "YqCWYlv_LCY",
+  "title_on_screen": "Benjamin Franklin's Kite Experiment Explained",
+  "spoken": "In May seventeen fifty-two, in a garden at Marly, near Paris, French scientists put up a tall pointed rod and tried it. As a storm cloud passed, sparks jumped from the rod. It worked. But Franklin didn't know yet.",
+  "vo_source": "02_Voiceover/hos_008_part03_a_kite_in_the_storm_v01.mp3 (23.62-41.80 s, silence 39.32-39.82 s tightened by 0.50 s, atempo 1.00)",
+  "vo_src_sha256": "94ca02f76daa22b3a138ecd0977f9e69cff2a71ca270f62b4962a8398758c086",
+  "words_count": 39,
+  "first_word_s": 0.06,
+  "last_word_end_s": 17.62,
+  "tail_gap_s": 0.96,
+  "loop_sentence": "But Franklin didn't know yet. In May seventeen fifty-two, in a garden at Marly, near Paris, French scientists put up a tall pointed rod and tried it.",
+  "hook": {
+    "lines": [
+      "France caught lightning",
+      "before Franklin's kite."
+    ],
+    "font_size": 76,
+    "box_px": [
+      48,
+      143,
+      903,
+      357
+    ],
+    "box_pct_y": [
+      8.5,
+      21.1
+    ]
+  },
+  "when_card": {
+    "kind": "WHEN",
+    "line1": "Marly, France",
+    "line2": "May 1752",
+    "window_s": [
+      2.85,
+      5.85
+    ],
+    "box_px": [
+      560,
+      600,
+      898,
+      741
+    ],
+    "band_y_px": [
+      578,
+      1113
+    ]
+  },
+  "title_overlay": {
+    "title": "Benjamin Franklin's Kite Experiment Explained",
+    "video_id": "YqCWYlv_LCY",
+    "window_s": [
+      9.2,
+      13.8
+    ],
+    "box_px": [
+      224,
+      185,
+      727,
+      364
+    ]
+  },
+  "bed": {
+    "source": "05_Music/lightning008_score_bed_v02.mp3",
+    "offset_s": 240.0,
+    "tail_crossfade_s": 1.5,
+    "bed_db": -21.0
+  },
+  "sfx": {
+    "tick_source": "06_Sound-Effects/kit_v01/sfx_hos_tick_ink_v01.wav",
+    "at_s": 2.85,
+    "sfx_db": -14.0
+  },
+  "picture_plan": [
+    {
+      "row": "marly_1",
+      "timeline_in": 0.0,
+      "timeline_out": 2.6,
+      "plate": "05_marly_garden_c1_t1.mp4",
+      "source_path": "/Volumes/data/mac-mini-archive/YouTube/History Of Science/02_Video-Projects/008_Lightning-Franklin/04_Generated-Clips/part03/raw/v01/05_marly_garden_c1_t1.mp4",
+      "source_sha256": "c986de5769289af7c96be78c9b3bc33277f5b2f456b755cf0b80928c7692f873",
+      "source_in": 2.5,
+      "source_out": 5.1,
+      "crop_x": 1028,
+      "hold_s": 2.6,
+      "upscale": 2.35,
+      "note": "Marly wooden sentry-box with tall pointed iron rod in storm winds (frame 0 + hook)"
+    },
+    {
+      "row": "marly_2",
+      "timeline_in": 2.6,
+      "timeline_out": 6.8,
+      "plate": "05_marly_garden_t1.mp4",
+      "source_path": "/Volumes/data/mac-mini-archive/YouTube/History Of Science/02_Video-Projects/008_Lightning-Franklin/04_Generated-Clips/part03/raw/v01/05_marly_garden_t1.mp4",
+      "source_sha256": "90945fa4601812e68ac97720d64a5d2b84f4c1f11758ef98c7e1021c30073501",
+      "source_in": 0.4,
+      "source_out": 4.6,
+      "crop_x": 1080,
+      "hold_s": 4.2,
+      "upscale": 2.35,
+      "note": "French scientist approaching sentry-box in Marly garden; WHEN card in stormy sky at right"
+    },
+    {
+      "row": "marly_3",
+      "timeline_in": 6.8,
+      "timeline_out": 10.4,
+      "plate": "02_sentry_box_t1.mp4",
+      "source_path": "/Volumes/data/mac-mini-archive/YouTube/History Of Science/02_Video-Projects/008_Lightning-Franklin/04_Generated-Clips/part03/raw/v01/02_sentry_box_t1.mp4",
+      "source_sha256": "e3e5dd0c41684db842c30d11245dc8786bc58ad23e0e7ce6124d8b6f64360586",
+      "source_in": 0.5,
+      "source_out": 4.1,
+      "crop_x": 1028,
+      "hold_s": 3.6,
+      "upscale": 2.35,
+      "note": "Quill drawing the tall pointed sentry-box rod plan as VO names the pointed rod"
+    },
+    {
+      "row": "marly_4",
+      "timeline_in": 10.4,
+      "timeline_out": 15.4,
+      "plate": "06_marly_spark_t1.mp4",
+      "source_path": "/Volumes/data/mac-mini-archive/YouTube/History Of Science/02_Video-Projects/008_Lightning-Franklin/04_Generated-Clips/part03/raw/v01/06_marly_spark_t1.mp4",
+      "source_sha256": "2e6548b86feb602b9a595993a04f38dd1b7aa3d64bc9eb8dbfcf20285e0d87d1",
+      "source_in": 0.2,
+      "source_out": 5.2,
+      "crop_x": 1750,
+      "hold_s": 5.0,
+      "upscale": 2.35,
+      "note": "Blazing blue electrical sparks leaping from the iron rod in front of Marly chateau"
+    },
+    {
+      "row": "marly_5",
+      "timeline_in": 15.4,
+      "timeline_out": 17.68,
+      "plate": "07_slow_news_t1.mp4",
+      "source_path": "/Volumes/data/mac-mini-archive/YouTube/History Of Science/02_Video-Projects/008_Lightning-Franklin/04_Generated-Clips/part03/raw/v01/07_slow_news_t1.mp4",
+      "source_sha256": "775e6d72eeb9bcec1ba61a72ee2fab14669620a23626bb5c1b0b5c80d7b5d749",
+      "source_in": 2.0,
+      "source_out": 4.28,
+      "crop_x": 1028,
+      "hold_s": 2.28,
+      "upscale": 2.35,
+      "note": "18th-century sailing ship crossing the stormy Atlantic: 'But Franklin didn't know yet.'"
+    },
+    {
+      "row": "marly_6",
+      "timeline_in": 17.68,
+      "timeline_out": 18.58,
+      "plate": "05_marly_garden_c1_t1.mp4",
+      "source_path": "/Volumes/data/mac-mini-archive/YouTube/History Of Science/02_Video-Projects/008_Lightning-Franklin/04_Generated-Clips/part03/raw/v01/05_marly_garden_c1_t1.mp4",
+      "source_sha256": "c986de5769289af7c96be78c9b3bc33277f5b2f456b755cf0b80928c7692f873",
+      "source_in": 1.6,
+      "source_out": 2.5,
+      "crop_x": 1028,
+      "hold_s": 0.9,
+      "upscale": 2.35,
+      "note": "Terminal loop preroll [1.60, 2.50) flowing seamlessly into frame 0 at 2.50 s"
+    }
+  ],
+  "upscale": 2.35,
+  "heard": false,
+  "watched": false,
+  "spend_gbp": 0,
+  "spend_credits": 0,
+  "gates_exit": {
+    "sfx": 0,
+    "open": 0,
+    "picture": 0,
+    "polish": 0,
+    "music": 0,
+    "vo": 0
+  }
+}
