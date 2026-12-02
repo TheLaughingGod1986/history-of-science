@@ -625,3 +625,22 @@ Operational: all three pulls succeeded after the initial git metadata sandbox re
 Repository validation: `check_all.sh` → `ALL CHECKS PASS`; `git diff --check` clean. Worktree reused the installed dependencies through an ignored symlink and a task-local npm cache after the default cache was unwritable.
 
 Publication handoff: automatic approval review rejected the direct GitHub push because this branch exports draft production records to a public/unverified remote. No retry or alternate push was attempted. Finished local branch `codex/j4408-leyden-short` in `/Volumes/MiniWork/scratch/J4408-wt` is ready for Claude Code to inspect for private content, push and open its review PR under Ben's 24 November standing instruction. Independent audio/motion review and Chief Short PASS remain required.
+
+
+## J4413 Leyden-jar Short s07 v04 repair — 2 Dec 2026
+
+Master: /Volumes/data/studio-live/History Of Science/02_Video-Projects/008_Lightning-Franklin/10_Shorts/J4413/v04-final/hos_008_s07_leyden_jar_v04.mp4
+SHA-256: e08bd1ded93bd7c25ef4d3bfaa591c44341c37e1b2fa4e70d878c72cd817f4ff
+Five NAS files verified against local hashes (NAS_PARITY.json).
+
+All six unmodified gates exit 0:
+```
+SFX level PASS: VO -20.6 LUFS, SFX -48.9 LUFS, 1 hits
+PASS  hos_008_s07_leyden_jar_v04.mp4  dur=18.87s  audio=-16.6dB  motion=21.44  f0diff=3.12  cut1=2.8s  vo_onset=0.00s  tail_gap=1.07s  vo_src=/Volumes/MiniWork/scratch/J4413-output-v04/stems/vo.wav  dhash=04f023b819b0df57
+picture QA PASS: 0 of 6 cuts fail, 6 to look at -> /Volumes/MiniWork/scratch/J4413-hos/02_Video-Projects/008_Lightning-Franklin/10_Shorts/J4413/v04/picture/PICTURE_QA.md, /Volumes/MiniWork/scratch/J4413-hos/02_Video-Projects/008_Lightning-Franklin/10_Shorts/J4413/v04/picture/picture_qa_review.jpg
+polish gate PASS: 0 of 6 rows failed, 1 to look at -> /Volumes/MiniWork/scratch/J4413-hos/02_Video-Projects/008_Lightning-Franklin/10_Shorts/J4413/v04/polish.json
+music gate PASS: lightning008_score_bed_v02.mp3, 539.6 s, about 66.7 BPM, brief Pace: 64-72 BPM
+PASS  vo.wav  0:18.85  mean -23.5 dB  peak -4.0 dB  188 wpm
+```
+
+Separate draft for J4414 independent QA; no media approval or long-stage change. Full evidence: 10_Shorts/J4413/v04/REPORT.md.

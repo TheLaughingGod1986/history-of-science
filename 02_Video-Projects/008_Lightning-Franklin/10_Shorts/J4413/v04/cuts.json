@@ -1,0 +1,136 @@
+[
+  {
+    "row": "jar_1",
+    "timeline_in": 0.0,
+    "timeline_out": 2.8,
+    "source": "/Volumes/data/mac-mini-archive/YouTube/History Of Science/02_Video-Projects/008_Lightning-Franklin/04_Generated-Clips/part02/raw/v01/06_leyden_jar_t1.mp4",
+    "upscale": 2.35,
+    "video": true,
+    "framing": {
+      "offset": 0.9,
+      "operations": [
+        {
+          "op": "scale",
+          "width": 3008,
+          "height": 1692,
+          "interpolation": "lanczos"
+        },
+        {
+          "op": "crop",
+          "x": 1028,
+          "y": 0,
+          "width": 952,
+          "height": 1692
+        },
+        {
+          "op": "setsar",
+          "num": 1,
+          "den": 1
+        },
+        {
+          "op": "fps",
+          "num": 30,
+          "den": 1
+        }
+      ],
+      "output": [
+        952,
+        1692
+      ],
+      "portrait_width": "nearest_even",
+      "source_sar_policy": "absent_sar_and_dar_pixel_array"
+    }
+  },
+  {
+    "row": "jar_2",
+    "timeline_in": 2.8,
+    "timeline_out": 6.6,
+    "source": "/Volumes/data/mac-mini-archive/YouTube/History Of Science/02_Video-Projects/008_Lightning-Franklin/04_Generated-Clips/part02/raw/v01/07_foil_jar_t1.mp4",
+    "upscale": 2.35,
+    "video": true,
+    "framing": {
+      "offset": 0.5,
+      "crop_x": 1028
+    }
+  },
+  {
+    "row": "jar_3",
+    "timeline_in": 6.6,
+    "timeline_out": 10.4,
+    "source": "/Volumes/data/mac-mini-archive/YouTube/History Of Science/02_Video-Projects/008_Lightning-Franklin/04_Generated-Clips/part02/raw/v01/08_jar_spark_t1.mp4",
+    "upscale": 2.35,
+    "video": true,
+    "framing": {
+      "offset": 0.5,
+      "crop_x": 1028
+    }
+  },
+  {
+    "row": "jar_4",
+    "timeline_in": 10.4,
+    "timeline_out": 14.2,
+    "source": "/Volumes/data/mac-mini-archive/YouTube/History Of Science/02_Video-Projects/008_Lightning-Franklin/04_Generated-Clips/part02/raw/v01/04_franklin_watches_t1.mp4",
+    "upscale": 2.35,
+    "video": true,
+    "framing": {
+      "offset": 0.5,
+      "crop_x": 1028
+    }
+  },
+  {
+    "row": "jar_5",
+    "timeline_in": 14.2,
+    "timeline_out": 17.95,
+    "source": "/Volumes/data/mac-mini-archive/YouTube/History Of Science/02_Video-Projects/008_Lightning-Franklin/04_Generated-Clips/part02/raw/v01/11_jar_crack_t1.mp4",
+    "upscale": 2.35,
+    "video": true,
+    "framing": {
+      "offset": 0.5,
+      "crop_x": 1028
+    }
+  },
+  {
+    "row": "jar_6",
+    "timeline_in": 17.95,
+    "timeline_out": 18.85,
+    "source": "/Volumes/data/mac-mini-archive/YouTube/History Of Science/02_Video-Projects/008_Lightning-Franklin/04_Generated-Clips/part02/raw/v01/06_leyden_jar_t1.mp4",
+    "upscale": 2.35,
+    "video": true,
+    "framing": {
+      "offset": 0.0,
+      "operations": [
+        {
+          "op": "scale",
+          "width": 3008,
+          "height": 1692,
+          "interpolation": "lanczos"
+        },
+        {
+          "op": "crop",
+          "x": 1028,
+          "y": 0,
+          "width": 952,
+          "height": 1692
+        },
+        {
+          "op": "setsar",
+          "num": 1,
+          "den": 1
+        },
+        {
+          "op": "fps",
+          "num": 30,
+          "den": 1
+        }
+      ],
+      "output": [
+        952,
+        1692
+      ],
+      "portrait_width": "nearest_even",
+      "source_sar_policy": "absent_sar_and_dar_pixel_array"
+    },
+    "role": "prescribed_terminal_loop",
+    "spoken": ""
+  }
+]
