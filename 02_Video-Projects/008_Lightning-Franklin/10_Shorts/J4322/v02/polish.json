@@ -1,0 +1,148 @@
+{
+  "rule": {
+    "low_detail": "FAIL: luma std < 13.44 and edge density < 0.0259 (absolute floor); WARN: luma std < 18.0 or edge density < film p5",
+    "split_panel": "full-height/width seam or gutter",
+    "split_panel_gutter": "gutter counts only with edge density >= 0.01 in the 10% band on both sides",
+    "near_black": "mean < 28.0 or p95 < 50.0",
+    "noise": "grain std > 6 over structure std < 12, and the 8x-downscaled frame under the low-detail floor (std < 13.44 and edge density < 0.0259)",
+    "jitter": "centre-patch phase correlation: reversal against trend or > 0.35 px off trend"
+  },
+  "low_detail_floor": {
+    "std": 13.44,
+    "edge": 0.0259,
+    "calibration": {
+      "video": "025_MarsRobot_full_rough_v02d.mp4",
+      "factor": 1.2,
+      "frames": [
+        {
+          "source": "PIA22223.jpg",
+          "t": 201.0,
+          "std": 12.1,
+          "edge": 0.0223
+        },
+        {
+          "source": "PIA22223.jpg",
+          "t": 216.3,
+          "std": 11.2,
+          "edge": 0.0216
+        },
+        {
+          "source": "PIA22929.jpg",
+          "t": 297.4,
+          "std": 26.54,
+          "edge": 0.5735
+        }
+      ]
+    }
+  },
+  "video": "/Volumes/MiniWork/scratch/J4322-output-v02/hos_008_s06_marly_lightning_v02.mp4",
+  "edge_floor": 0.0483,
+  "verdict": "PASS",
+  "failed": [],
+  "warn": [
+    {
+      "row": "marly_4",
+      "cut": 3,
+      "t": 13.5,
+      "source": "/Volumes/data/mac-mini-archive/YouTube/History Of Science/02_Video-Projects/008_Lightning-Franklin/04_Generated-Clips/part03/raw/v01/05_marly_garden_c1_t1.mp4",
+      "why": [
+        "low detail: edge density 0.0475 < film p5 0.0483"
+      ]
+    }
+  ],
+  "reviewed_ok": [],
+  "rows": [
+    {
+      "cut": 0,
+      "row": "marly_1",
+      "source": "/Volumes/data/mac-mini-archive/YouTube/History Of Science/02_Video-Projects/008_Lightning-Franklin/04_Generated-Clips/part03/raw/v01/06_marly_spark_t1.mp4",
+      "t": 1.4,
+      "std": 58.82,
+      "mean": 122.62,
+      "p95": 225.0,
+      "edge": 0.1041,
+      "hf": 13.79,
+      "lf": 50.92,
+      "std8": 53.23,
+      "edge8": 0.3862,
+      "seams": [],
+      "video": true,
+      "fail": [],
+      "warn": []
+    },
+    {
+      "cut": 1,
+      "row": "marly_2",
+      "source": "/Volumes/data/mac-mini-archive/YouTube/History Of Science/02_Video-Projects/008_Lightning-Franklin/04_Generated-Clips/part03/raw/v01/05_marly_garden_t1.mp4",
+      "t": 4.9,
+      "std": 36.58,
+      "mean": 93.35,
+      "p95": 154.0,
+      "edge": 0.0515,
+      "hf": 8.91,
+      "lf": 30.8,
+      "std8": 33.15,
+      "edge8": 0.2969,
+      "seams": [],
+      "video": true,
+      "fail": [],
+      "warn": []
+    },
+    {
+      "cut": 2,
+      "row": "marly_3",
+      "source": "/Volumes/data/mac-mini-archive/YouTube/History Of Science/02_Video-Projects/008_Lightning-Franklin/04_Generated-Clips/part03/raw/v01/02_sentry_box_t1.mp4",
+      "t": 9.15,
+      "std": 54.07,
+      "mean": 153.58,
+      "p95": 224.0,
+      "edge": 0.092,
+      "hf": 11.68,
+      "lf": 48.03,
+      "std8": 50.49,
+      "edge8": 0.3225,
+      "seams": [],
+      "video": true,
+      "fail": [],
+      "warn": []
+    },
+    {
+      "cut": 3,
+      "row": "marly_4",
+      "source": "/Volumes/data/mac-mini-archive/YouTube/History Of Science/02_Video-Projects/008_Lightning-Franklin/04_Generated-Clips/part03/raw/v01/05_marly_garden_c1_t1.mp4",
+      "t": 13.5,
+      "std": 33.61,
+      "mean": 74.42,
+      "p95": 134.0,
+      "edge": 0.0475,
+      "hf": 9.57,
+      "lf": 28.3,
+      "std8": 29.95,
+      "edge8": 0.215,
+      "seams": [],
+      "video": true,
+      "fail": [],
+      "warn": [
+        "low detail: edge density 0.0475 < film p5 0.0483"
+      ]
+    },
+    {
+      "cut": 4,
+      "row": "marly_5",
+      "source": "/Volumes/data/mac-mini-archive/YouTube/History Of Science/02_Video-Projects/008_Lightning-Franklin/04_Generated-Clips/part03/raw/v01/06_marly_spark_t1.mp4",
+      "t": 16.15,
+      "std": 55.35,
+      "mean": 135.93,
+      "p95": 228.0,
+      "edge": 0.0684,
+      "hf": 7.47,
+      "lf": 52.09,
+      "std8": 52.84,
+      "edge8": 0.3135,
+      "seams": [],
+      "video": true,
+      "fail": [],
+      "warn": []
+    }
+  ]
+}
