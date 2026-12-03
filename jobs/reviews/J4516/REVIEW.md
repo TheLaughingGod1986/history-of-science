@@ -12,6 +12,8 @@ Validation of the reviewed commit: 13 new guard tests PASS, 55 existing runner t
 
 The board and prompt hashes in J4514, full source window 0–5.16 s, 100-credit cap, reservation-adjusted 3,000 floor, £0 cash and strict Quality cutoff before 2026-12-05T00:00:00Z remain unchanged. No automatic model fallback. All old boards, receipts and media, row 49/J4513 and J3178/J3760/J3756/J2529 holds remain untouched.
 
-Next: a code-only repair job updates PR #888, followed by an independent Chief re-review of the exact new commit. J4517 receives a dependency hold before this review completes, so completing J4516 cannot unlock production. Re-review alone may release that hold after an explicit runner PASS and safe merge; separate non-maker still PASS is still required before video.
+Next: a code-only repair job updates PR #888, followed by an independent Chief re-review of the exact new commit. J4516 stays blocked after this FIX decision, preserving the existing J4517 dependency and preventing generation. The queue refuses adding a hold directly to an unclaimed open job, so J4517 is not claimed or altered. Re-review alone may complete J4516 after an explicit runner PASS and safe merge; separate non-maker still PASS is still required before video.
 
 Operational note: the required NAS scratch offload ran because the Mini was below 20 GB free; it found no eligible old scratch. This review used MiniWork and created no media.
+
+Publication: automatic approval review rejected the public push. The complete report is committed on local branch `codex/j4516-findings` in `/Volumes/MiniWork/scratch/j4516-review`; Claude Code publication handoff is required. No rejected push was retried.
