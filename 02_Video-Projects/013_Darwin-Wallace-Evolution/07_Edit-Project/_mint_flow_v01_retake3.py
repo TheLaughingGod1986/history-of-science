@@ -9,9 +9,11 @@ from contextlib import contextmanager
 import importlib.util
 import json
 import os
+import re
 from pathlib import Path
 import subprocess
 import sys
+import time
 from datetime import datetime, timezone
 
 HERE = Path(__file__).resolve().parent
@@ -24,6 +26,7 @@ BOARD = 'RETAKE_BOARD_v03_row63.json'
 BOARD_SHA = 'aa6bfc994f623b39b4ef412bc150c3d15b2fd31fead4830260cbd7003fe19ac7'
 PINS = {'still': '1ea5fa1d66710d6b8b40b2d7969a03b912d1f43f97ea532b50b961403255a700',
         'video': 'ebf263eb5fa952125dc196cfd22eec49e075abb4f65135f6e82b583ce8fc2a1e'}
+STYLE_SHA = '311fe7b886f391eaabe32aabc0be1b1989e483dd814237c7095e3a118d423720'
 ROW = 'P6:06a_origin_fifth_edition'
 RESERVATION = 'HOS013_ROW63_T4'
 CUTOFF = datetime(2026, 12, 5, tzinfo=timezone.utc)
@@ -143,9 +146,57 @@ FRAMES_JS = """() => {
  const slot=name=>[...document.querySelectorAll('button,[role="button"]')].filter(vis).filter(e=>(e.getAttribute('aria-label')||'').trim()===name);
  const start=slot('Start'),end=slot('End');
  return {frames:selected.some(t=>/^(crop_free\\s+)?Frames$/.test(t)),
- resolution:selected.filter(t=>/^\\d+p$/.test(t)),
+ resolution:[...document.querySelectorAll('button[aria-label="Settings trigger"]')].filter(vis).flatMap(e=>(e.innerText||'').match(/\\b\\d+p\\b/g)||[]),
  start:start.length===1 && start[0].querySelectorAll('img').length===1,
  end_empty:end.length===1 && end[0].querySelectorAll('img').length===0};} """
+
+
+
+SETTINGS_JS = r"""() => {
+ const vis=e=>{const r=e.getBoundingClientRect();return r.width>0&&r.height>0;};
+ const radios=[...document.querySelectorAll('[role="radio"][aria-checked="true"]')]
+   .filter(vis).map(e=>(e.innerText||'').trim().replace(/\s+/g,' '));
+ const models=[...document.querySelectorAll('button[aria-label="Select model family"]')]
+   .filter(vis).map(e=>(e.innerText||'').trim().replace(/\s+/g,' ').replace(/ arrow_drop_down$/,''));
+ const pills=[...document.querySelectorAll('button[aria-label="Settings trigger"]')].filter(vis);
+ return {radios:radios.sort(),models,
+   resolution:pills.flatMap(e=>(e.innerText||'').match(/\b\d+p\b/g)||[])};
+}"""
+
+
+def video_settings(value):
+    require(value == dict(radios=sorted(['videocam Video', 'crop_free Frames',
+            'crop_16_9 16:9', '8s', 'x1']), models=['Veo 3.1 - Quality'], resolution=['720p']),
+            'unknown/mismatched live Quality video controls')
+
+
+def configure_exact_video(flow, page, **kwargs):
+    """Use the observed prompt popover; never the Agent drawer fast path.
+
+    DOM evidence: jobs/reviews/J4518/MINI_DOM_EVIDENCE.md. Quality exposes
+    resolution in the settings pill, not a selectable 720p radio.
+    """
+    require(kwargs.get('model', 'Veo 3.1 - Quality') == 'Veo 3.1 - Quality' and
+            kwargs.get('aspect', '16:9') == '16:9' and kwargs.get('duration_s', 8) == 8 and
+            kwargs.get('resolution', '720p') == '720p' and
+            not kwargs.get('ingredients_mode', False) and not kwargs.get('lower_priority', False) and
+            not kwargs.get('allow_omni', False), 'unexpected video adapter settings')
+    flow.dismiss_banners(page)
+    flow._ensure_create_prompt_mode(page)
+    try:
+        flow._open_prompt_settings_pill(page)
+        flow._select_video_tab(page)
+        selected = flow._select_veo_from_dropdown(page, 'Veo 3.1 - Quality', allow_omni_1_2=False)
+        require(selected == 'Veo 3.1 - Quality', 'wrong selected model')
+        # Exact role/name selectors observed on the Mini; click only settings radios.
+        for name in ('Frames', '16:9', '8s', 'x1'):
+            radio = page.get_by_role('radio', name=re.compile(r'(?:^|\s)' + re.escape(name) + r'$'))
+            require(radio.count() == 1, f'missing/ambiguous {name} settings radio')
+            radio.click()
+            page.wait_for_timeout(350)
+        video_settings(page.evaluate(SETTINGS_JS))
+    finally:
+        page.keyboard.press('Escape')
 
 
 def frame_settings(value):
@@ -187,6 +238,7 @@ def create(page, accounting, board, mode, state, *, maker, frame=None, approval=
         raw, ui = p1._read_and_validate_live_evidence(
             page, quality='Quality', balance=balance, open_overlay=True)
         frame_settings(page.evaluate(FRAMES_JS))
+        video_settings(page.evaluate(SETTINGS_JS))
         script = p1.CREATE_EVIDENCE_JS
     else:
         raw, ui = p1._read_and_validate_live_still_evidence(
@@ -199,6 +251,7 @@ def create(page, accounting, board, mode, state, *, maker, frame=None, approval=
     if mode == 'video':
         require(still_pass(board, frame, approval, state=state) == digest, 'start frame changed')
         frame_settings(page.evaluate(FRAMES_JS))
+        video_settings(page.evaluate(SETTINGS_JS))
     cutoff()
     coords = p1._extract_trusted_click_target(outcome.get('target'))
     require(coords is not None, 'no trusted Create target')
@@ -219,6 +272,7 @@ def create(page, accounting, board, mode, state, *, maker, frame=None, approval=
         require(isinstance(final, dict) and final.get('ready') is True, 'UI drift after intent')
         if mode == 'video':
             frame_settings(page.evaluate(FRAMES_JS))
+            video_settings(page.evaluate(SETTINGS_JS))
         cutoff()
         final_coords = p1._extract_trusted_click_target(final.get('target'))
         require(final_coords is not None, 'no final Create target')
@@ -265,6 +319,7 @@ def exact_adapter_scope(flow, board, mode, raw_video):
     """
     original_prompt = flow.flow_prompt
     original_strip = flow.veo.strip_audio
+    original_configure = flow.configure_veo_settings if mode == 'video' else None
     previous_model = os.environ.get('ORBIT_FLOW_VEO_MODEL')
     def preserve_raw(path):
         require(Path(path).resolve() == raw_video.resolve() and raw_video.is_file(),
@@ -273,11 +328,15 @@ def exact_adapter_scope(flow, board, mode, raw_video):
     os.environ['ORBIT_FLOW_VEO_MODEL'] = 'Veo 3.1 - Quality'
     flow.flow_prompt = lambda prompt, **kw: exact_prompt(board, mode, prompt)
     flow.veo.strip_audio = preserve_raw
+    if mode == 'video':
+        flow.configure_veo_settings = lambda page, **kw: configure_exact_video(flow, page, **kw)
     try:
         yield
     finally:
         flow.flow_prompt = original_prompt
         flow.veo.strip_audio = original_strip
+        if mode == 'video':
+            flow.configure_veo_settings = original_configure
         if previous_model is None:
             os.environ.pop('ORBIT_FLOW_VEO_MODEL', None)
         else:
@@ -346,9 +405,13 @@ def run(mode, board, runner_approval, approval, *, maker=None):
                         records.append(record)
                     if mode == 'still':
                         ref = p1.DEFAULT_NAS_MEDIA / '04_Generated-Clips/_style_refs/10_mint_jar_v01.jpg'
-                        require(ref.is_file(), 'missing mint-jar style reference')
+                        require(ref.is_file() and p1.sha256_file(ref) == STYLE_SHA,
+                                'missing/changed mint-jar style reference')
+                        p1._probe_image_16x9_or_valid(ref)
                         tool.make_still(page, board['row']['still']['prompt'], still, create_guard=guard,
-                                        style_refs=[ref], media_root=p1.DEFAULT_NAS_MEDIA)
+                                        style_refs=[ref], media_root=p1.DEFAULT_NAS_MEDIA, replace_prompt=True,
+                                        exact_ref_count=True, diagnostic_path=STATE / 'diagnostics' /
+                                        f'still_t4.{time.time_ns()}.armed.png')
                     else:
                         archive.mkdir(parents=True, exist_ok=True)
                         flow.generate_clip(page, board['row']['video']['prompt'], raw_video,
@@ -414,7 +477,8 @@ def recover(board, *, state=None):
                 sha256=p1.sha256_bytes(raw), error=str(exc))
     outputs = {}
     for path in (still, video, archive / 'P06_06a_origin_fifth_edition_t4_download.mp4',
-                 still.with_suffix('.armed.png'), video.with_suffix('.armed.png')):
+                 still.with_suffix('.armed.png'), video.with_suffix('.armed.png'),
+                 *sorted((state / 'diagnostics').glob('*.armed.png'))):
         if path.is_file():
             try:
                 outputs[str(path)] = dict(sha256=p1.sha256_file(path), bytes=path.stat().st_size)
