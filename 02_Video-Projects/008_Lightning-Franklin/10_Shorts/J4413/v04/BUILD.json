@@ -1,0 +1,186 @@
+{
+  "job": "J4413",
+  "film": "008",
+  "short_id": "s07_leyden_jar",
+  "version": "v04",
+  "status": "DRAFT, NOT PASSED",
+  "file": "/Volumes/MiniWork/scratch/J4413-output-v04/hos_008_s07_leyden_jar_v04.mp4",
+  "sha256": "e08bd1ded93bd7c25ef4d3bfaa591c44341c37e1b2fa4e70d878c72cd817f4ff",
+  "duration_s": 18.867,
+  "youtube_title_draft": "What Is a Leyden Jar?",
+  "youtube_title_alt": "How Does a Leyden Jar Store Electricity?",
+  "promotes": "008",
+  "promotes_video_id": "YqCWYlv_LCY",
+  "title_on_screen": "Benjamin Franklin's Kite Experiment Explained",
+  "spoken": "It was a glass jar lined with metal foil, and it could store electricity, then let it all go at once in a bright spark with a loud crack. And that spark reminded Franklin of something, a flash of light, a crack of noise, a sharp smell in the air. It was like a tiny thunderstorm in a jar.",
+  "vo_source": "02_Voiceover/hos_008_part02_the_sparks_in_a_jar_v01.mp3 (33.02-54.40 s, atempo 1.00)",
+  "vo_src_sha256": "59daa3df240a20c098eb0a70f03133ef0e8fbf59a42abf790f8c91410720e7ed",
+  "words_count": 59,
+  "first_word_s": 0.04,
+  "last_word_end_s": 17.8,
+  "tail_gap_s": 1.05,
+  "loop_sentence": "It was like a tiny thunderstorm in a jar. It was a glass jar lined with metal foil.",
+  "hook": {
+    "lines": [
+      "A Leyden jar stored",
+      "electricity in glass."
+    ],
+    "font_size": 82,
+    "box_px": [
+      98,
+      143,
+      853,
+      375
+    ],
+    "box_pct_y": [
+      8.5,
+      22.2
+    ]
+  },
+  "when_card": {
+    "kind": "WHEN",
+    "line1": "Late 1740s",
+    "line2": "",
+    "historical_location": "Philadelphia",
+    "window_s": [
+      2.45,
+      4.9
+    ],
+    "box_px": [
+      32,
+      578,
+      243,
+      644
+    ],
+    "band_y_px": [
+      578,
+      1113
+    ]
+  },
+  "title_overlay": {
+    "title": "Benjamin Franklin's Kite Experiment Explained",
+    "video_id": "YqCWYlv_LCY",
+    "window_s": [
+      9.0,
+      13.8
+    ],
+    "box_px": [
+      85,
+      185,
+      866,
+      380
+    ],
+    "full_film_font_px": 40,
+    "stroke_px": 6
+  },
+  "bed": {
+    "source": "05_Music/lightning008_score_bed_v02.mp3",
+    "offset_s": 100.0,
+    "tail_crossfade_s": 1.5,
+    "bed_db": -21.0
+  },
+  "sfx": {
+    "tick_source": "06_Sound-Effects/kit_v01/sfx_hos_tick_ink_v01.wav",
+    "at_s": 2.45,
+    "sfx_db": -14.0
+  },
+  "picture_plan": [
+    {
+      "row": "jar_1",
+      "timeline_in": 0.0,
+      "timeline_out": 2.8,
+      "plate": "06_leyden_jar_t1.mp4",
+      "source_path": "/Volumes/data/mac-mini-archive/YouTube/History Of Science/02_Video-Projects/008_Lightning-Franklin/04_Generated-Clips/part02/raw/v01/06_leyden_jar_t1.mp4",
+      "source_sha256": "abda842f2fb64ffd296cd2d7c9d98f4b6593fc495ef48d4bc6875aad4e476c6a",
+      "source_in": 0.9,
+      "source_out": 3.7,
+      "crop_x": 1028,
+      "hold_s": 2.8,
+      "upscale": 2.35,
+      "note": "Leyden jar, native moving plate"
+    },
+    {
+      "row": "jar_2",
+      "timeline_in": 2.8,
+      "timeline_out": 6.6,
+      "plate": "07_foil_jar_t1.mp4",
+      "source_path": "/Volumes/data/mac-mini-archive/YouTube/History Of Science/02_Video-Projects/008_Lightning-Franklin/04_Generated-Clips/part02/raw/v01/07_foil_jar_t1.mp4",
+      "source_sha256": "8e28cc24ed747a60f6a305f3f1014a65ead7bde964a682bcb4939c527b59ec11",
+      "source_in": 0.5,
+      "source_out": 4.3,
+      "crop_x": 1028,
+      "hold_s": 3.8,
+      "upscale": 2.35,
+      "note": "Foil-lined glass jar"
+    },
+    {
+      "row": "jar_3",
+      "timeline_in": 6.6,
+      "timeline_out": 10.4,
+      "plate": "08_jar_spark_t1.mp4",
+      "source_path": "/Volumes/data/mac-mini-archive/YouTube/History Of Science/02_Video-Projects/008_Lightning-Franklin/04_Generated-Clips/part02/raw/v01/08_jar_spark_t1.mp4",
+      "source_sha256": "6a24bb5487447e000f2041833f9ef8ef575f678a82ffc10c8ddbb513fa585b4c",
+      "source_in": 0.5,
+      "source_out": 4.3,
+      "crop_x": 1028,
+      "hold_s": 3.8,
+      "upscale": 2.35,
+      "note": "Discharge spark"
+    },
+    {
+      "row": "jar_4",
+      "timeline_in": 10.4,
+      "timeline_out": 14.2,
+      "plate": "04_franklin_watches_t1.mp4",
+      "source_path": "/Volumes/data/mac-mini-archive/YouTube/History Of Science/02_Video-Projects/008_Lightning-Franklin/04_Generated-Clips/part02/raw/v01/04_franklin_watches_t1.mp4",
+      "source_sha256": "526cbec6dbc13d4daedf5c83561141f41c394a12d7988752b2f39bb4eb3f0552",
+      "source_in": 0.5,
+      "source_out": 4.3,
+      "crop_x": 1028,
+      "hold_s": 3.8,
+      "upscale": 2.35,
+      "note": "Franklin observing electricity"
+    },
+    {
+      "row": "jar_5",
+      "timeline_in": 14.2,
+      "timeline_out": 17.95,
+      "plate": "11_jar_crack_t1.mp4",
+      "source_path": "/Volumes/data/mac-mini-archive/YouTube/History Of Science/02_Video-Projects/008_Lightning-Franklin/04_Generated-Clips/part02/raw/v01/11_jar_crack_t1.mp4",
+      "source_sha256": "7629a5dfdc5b649535c9816ece5bf0acf250a13133bf294bf43cfb1f21588270",
+      "source_in": 0.5,
+      "source_out": 4.25,
+      "crop_x": 1028,
+      "hold_s": 3.75,
+      "upscale": 2.35,
+      "note": "Light and crack from jar"
+    },
+    {
+      "row": "jar_6",
+      "timeline_in": 17.95,
+      "timeline_out": 18.85,
+      "plate": "06_leyden_jar_t1.mp4",
+      "source_path": "/Volumes/data/mac-mini-archive/YouTube/History Of Science/02_Video-Projects/008_Lightning-Franklin/04_Generated-Clips/part02/raw/v01/06_leyden_jar_t1.mp4",
+      "source_sha256": "abda842f2fb64ffd296cd2d7c9d98f4b6593fc495ef48d4bc6875aad4e476c6a",
+      "source_in": 0.0,
+      "source_out": 0.9,
+      "crop_x": 1028,
+      "hold_s": 0.9,
+      "upscale": 2.35,
+      "note": "Native terminal preroll into opening source at 0.90 s"
+    }
+  ],
+  "upscale": 2.35,
+  "heard": false,
+  "watched": false,
+  "spend_gbp": 0,
+  "spend_credits": 0,
+  "gates_exit": {
+    "sfx": 0,
+    "open": 0,
+    "picture": 0,
+    "polish": 0,
+    "music": 0,
+    "vo": 0
+  }
+}
