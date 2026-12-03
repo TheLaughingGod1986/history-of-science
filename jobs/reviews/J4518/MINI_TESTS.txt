@@ -1,0 +1,17 @@
+..................  style refs attached=1 chips=1
+  set_prompt insert_text chars=1237 dirty=False
+  set_prompt ok head='Premium Animistry-class 3D cartoon. Close on a mahogany desk'
+  style refs attached=1 chips=1
+  set_prompt insert_text chars=1237 dirty=False
+  set_prompt ok head='Premium Animistry-class 3D cartoon. Close on a mahogany desk'
+  style refs attached=1 chips=2
+...fatal: Not a valid object name origin/main
+.  style refs attached=1 chips=1
+  set_prompt insert_text chars=1237 dirty=False
+  set_prompt ok head='Premium Animistry-class 3D cartoon. Close on a mahogany desk'
+  still poll new=1 elapsed=20s
+.........
+----------------------------------------------------------------------
+Ran 31 tests in 0.603s
+
+OK
