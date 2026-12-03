@@ -55,7 +55,7 @@
       "state": "blocked",
       "due": "2026-12-16",
       "owner": "codex",
-      "waiting": "J4508 ruled: row 63 RETAKE, replacement board J4512; row 49 editorial deviation accepted but independent continuous-motion review J4513 required. J2652 and J3178 unchanged.",
+      "waiting": "J4514 board PASS only. Row 63: J4515 exact-prompt runner, J4516 independent code approval, J4517 one still then non-maker still PASS then one Quality take before 5 Dec 00:00Z; acceptance covers 5.16 s. No KEEP. Row 49/J4513, J2652 and J3178 holds unchanged.",
       "since": "2026-12-03",
       "underway": false,
       "steps": [
@@ -63,7 +63,7 @@
         66
       ],
       "steps_unit": "pass-1 Flow plates KEEP (8 confirmed RETAKE; 10 capability-held in J3178)",
-      "note": "J4508 (3 Dec): row 63 take 3 RETAKE for malformed cover/spine; row 49 walking beside steps accepted editorially, KEEP withheld pending independent motion input. Both receipt keep flags false; no generation authorised. J3760 (29 Nov): take 3 minted for both authorised RETAKE rows 49 and 63 (P4:12_lyell_hooker_bundle and P6:06a_origin_fifth_edition) on Veo 3.1 - Quality from Stage-1 Chief-approved _t3.png start stills (J3759 PASS), 200 of 200 Flow credits (post-mint bal 22,500), \u00a30 cash, before 5 Dec cutoff; both on studio-live archive_v01_retake2 with sha256 verified, keep false / PENDING_REVIEW, receipt and 0.5 s + 0.25 s sheets in jobs/reviews/J3760. Parked for Chief UAT review. J3757 (25 Nov): take-3 board RETAKE_BOARD_v02 written for rows 49 and 63 (J3747 review found the other 6 take-2 plates visually clean). J3747 (25 Nov): take 2 minted for the 8 confirmed RETAKE rows 3,10,24,28,47,49,54,63 on Veo 3.1 - Quality, 800 of 800 Flow credits, \u00a30; archive_v01_retake1 verified, keep false / PENDING_REVIEW. Pass-1 stays 48 KEEP / 8 RETAKE / 10 unset (56-62,64-66, J3178 hold untouched). REVIEW_STATE.json untouched; keep marks are the Chief's."
+      "note": "J4514 (3 Dec): board-only PASS, exact hash preserved; J4515 runner -> J4516 independent code approval -> J4517 conditional still and Quality take. No KEEP or generation in this review. J4512 (3 Dec): row-63-only take-4 board written, book already open flat, 0 credits spent, one Nano Banana 2 still (0 cr) + one Quality take (100 cr hard cap) proposed, live balance 22,500, generation locked. J4508 (3 Dec): row 63 take 3 RETAKE for malformed cover/spine; row 49 walking beside steps accepted editorially, KEEP withheld pending independent motion input. Both receipt keep flags false; no generation authorised. J3760 (29 Nov): take 3 minted for both authorised RETAKE rows 49 and 63 (P4:12_lyell_hooker_bundle and P6:06a_origin_fifth_edition) on Veo 3.1 - Quality from Stage-1 Chief-approved _t3.png start stills (J3759 PASS), 200 of 200 Flow credits (post-mint bal 22,500), \u00a30 cash, before 5 Dec cutoff; both on studio-live archive_v01_retake2 with sha256 verified, keep false / PENDING_REVIEW, receipt and 0.5 s + 0.25 s sheets in jobs/reviews/J3760. Parked for Chief UAT review. J3757 (25 Nov): take-3 board RETAKE_BOARD_v02 written for rows 49 and 63 (J3747 review found the other 6 take-2 plates visually clean). J3747 (25 Nov): take 2 minted for the 8 confirmed RETAKE rows 3,10,24,28,47,49,54,63 on Veo 3.1 - Quality, 800 of 800 Flow credits, \u00a30; archive_v01_retake1 verified, keep false / PENDING_REVIEW. Pass-1 stays 48 KEEP / 8 RETAKE / 10 unset (56-62,64-66, J3178 hold untouched). REVIEW_STATE.json untouched; keep marks are the Chief's."
     },
     "edit": {
       "state": "todo",
