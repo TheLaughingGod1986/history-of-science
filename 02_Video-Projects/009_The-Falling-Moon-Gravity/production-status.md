@@ -386,3 +386,8 @@ PASS  02_Video-Projects/009_The-Falling-Moon-Gravity/10_Shorts/SHORTS_RELEASE.js
 Channel audit includes 48 public videos; API disclosure warnings are expected, and this Short's Yes disclosure is confirmed by Studio data. No other Shorts were changed; J3501 and J4275 retain their own follow-ups. Zero spend; no public watch pages opened. No remaining blocker for this link.
 
 Receipt: `10_Shorts/11_Upload-Package/s04_halleys_comet_v02/RELATED_READBACK_J4497.json`.
+
+
+### J4587 — astronaut Short v02 upload, 3 December 2026
+
+Ben approved HOS:ASK:J4550 at 15:37Z. Package PR #898 merged. New id `TRkMMfqGez4`: processed, Private, scheduled 13 December 2026 at 11:30 London (11:30 UTC); API readback confirms not made for kids, Education, en-GB video and audio language, custom thumbnail. Standard en-GB captions serving. Related long `wiyfRnsTfTY` saved and reload verified. HOS Buffer master registered with approved SHA-256; no social post sent. Studio altered content Yes verified.
