@@ -1,0 +1,34 @@
+{
+  "job": "J3742",
+  "script_sha256": "fdc9364761d275fbe7566e36a06bd2227bca737650cb21656dcbf44705f65205",
+  "tts_characters": 470,
+  "counter_lag": true,
+  "takes": [
+    {
+      "short": "S01",
+      "stem": "hos_011_s01_vo_v01",
+      "duration_s": 16.48,
+      "first_word_s": 0.08,
+      "last_word_end_s": 16.379,
+      "sha256_wav": "31ed3f126547ad9754aa603af6e0c80305bc26e6cc14f9a0d4607f41878f07c4",
+      "sha256_mp3": "42dab1943203bb7127a45b1efe95fe30386c0fece0b4b5c1837fd47c9e83cba8",
+      "atempo": 1.0,
+      "media_directory": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/10_Shorts/VO_v01",
+      "automated_check": "PASS  hos_011_s01_vo_v01.wav  0:16.48  mean -22.7 dB  peak -3.8 dB  153 wpm",
+      "listening_review": "pending audio-capable reviewer"
+    },
+    {
+      "short": "S02",
+      "stem": "hos_011_s02_vo_v01",
+      "duration_s": 18.24,
+      "first_word_s": 0.08,
+      "last_word_end_s": 18.18,
+      "sha256_wav": "1bb8a0e4015b087458337077070d2db900c7fab1b46f1c8f7a26a8a81b05641a",
+      "sha256_mp3": "7182ca08121698ecbb37adc1cf498b76d913a7e1d710985226a3826d01d50bd0",
+      "atempo": 1.0,
+      "media_directory": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/10_Shorts/VO_v01",
+      "automated_check": "PASS  hos_011_s02_vo_v01.wav  0:18.24  mean -22.9 dB  peak -3.9 dB  135 wpm\n   warn  pace 135 wpm (< 145); expect a long film \u2014 see STUDIO_PLAYBOOK.md \u00a74 speed",
+      "listening_review": "pending audio-capable reviewer"
+    }
+  ]
+}
