@@ -1,0 +1,174 @@
+{
+ "job": "J4512",
+ "film": "HOS:013",
+ "version": "v03_row63",
+ "take": 4,
+ "follows": "RETAKE_BOARD_v02.json (J3757); Chief RETAKE ruling J4508, HOS PR #884",
+ "status": "RETAKE_BOARD_V03_ROW63_AWAITING_CHIEF",
+ "mint": false,
+ "generation_authorized": false,
+ "spend": {
+  "gbp": 0,
+  "flow_credits": 0
+ },
+ "rows_in_board": [
+  63
+ ],
+ "not_touched": [
+  "row 49",
+  "J3178 rows 56-62 and 64-66",
+  "J3760 and J4513 holds",
+  "J3756 rows 3,10,24,28,47,54",
+  "REVIEW_STATE.json",
+  "RETAKE_BOARD_v01/v02",
+  "archive_v01_pass1/",
+  "archive_v01_retake1/",
+  "archive_v01_retake2/ and its receipt",
+  "locked VO",
+  "PICTURE_PLAN"
+ ],
+ "prior_boards_sha256": {
+  "RETAKE_BOARD_v01.json": "19f6f9c1faad96e247b694fc40d7c7a8f71ddec173e74d024e1f27adbf92be58",
+  "RETAKE_BOARD_v02.json": "ce0e8461dbfb70453463a9a94530d6ca39a0cc64301fae675cf4f6c2b44af77c"
+ },
+ "flow_read": {
+  "read_at": "2026-12-03T01:24Z to 01:28Z",
+  "how": "Flow browser (127.0.0.1:9222), settings panel only; Create not clicked",
+  "balance": 22500,
+  "balance_note": "Read before the panel was opened; resets 12 Dec 19:13 (Flow's display)",
+  "reread_after": "Read again after the panel was closed (01:27Z): 22,500, unchanged.",
+  "panel_prices_x1": {
+   "Nano Banana 2.1 still": 0,
+   "Veo 3.1 - Quality, 8 s": 100,
+   "Veo 3.1 - Lite, 8 s": 5,
+   "Veo 3.1 - Lite [Lower Priority], 8 s": 0,
+   "Omni 1.2 Flash, 720p, 8 s": 24
+  },
+  "leaving_5_dec_label": [
+   "Veo 3.1 - Quality",
+   "Veo 3.1 - Fast",
+   "Omni 1.1 Flash"
+  ],
+  "note": "Flow labels the Nano Banana 2 route 'Nano Banana 2.1', as it did for the take-3 stills (J3759). Flow's label gives the day only; 00:00Z is the job's hard cutoff. Panel left on Veo 3.1 - Quality, 9:16, x1; the Frames/Ingredients tab may have changed, so the mint job sets Frames itself."
+ },
+ "floor": 3000,
+ "hard_cap_credits": 100,
+ "routes": [
+  {
+   "option": "A (recommended)",
+   "model": "Veo 3.1 - Quality",
+   "clip_s": 8,
+   "credits_hard_cap": 100,
+   "when": "submit strictly before 2026-12-05T00:00:00Z",
+   "style_uat": "none new: same model as the KEEP plates",
+   "balance_after": 22400,
+   "clears_floor": true
+  },
+  {
+   "option": "B1",
+   "model": "Omni 1.2 Flash, 720p",
+   "clip_s": 8,
+   "credits_hard_cap": 24,
+   "when": "from 2026-12-05T00:00:00Z, only on a fresh Chief GO",
+   "style_uat": "first-use style UAT before any use",
+   "balance_after": 22476,
+   "clears_floor": true
+  },
+  {
+   "option": "B2",
+   "model": "Veo 3.1 - Lite",
+   "clip_s": 8,
+   "credits_hard_cap": 5,
+   "when": "from 2026-12-05T00:00:00Z, only on a fresh Chief GO",
+   "style_uat": "first-use style UAT before any use",
+   "balance_after": 22495,
+   "clears_floor": true
+  }
+ ],
+ "after_cutoff": "Route A refuses at the cutoff by the clock, not by the menu. Nothing falls through to B1 or B2: the Chief names one, with a new cap (24 or 5). B1 is suggested first because the rules allow Omni 1.2 Flash for fragile light; Lite is the default model but is untested here. First-use style UAT: the one clip is also compared, by a non-maker who can watch moving video, with KEEP plates in part 06 for look, light and motion; a fail ends the route and goes to the Chief. Audio is stripped from Omni.",
+ "row": {
+  "n": 63,
+  "row_id": "P6:06a_origin_fifth_edition",
+  "plate_board": "parts/part-06_plates_v02.json",
+  "film_window_s": [
+   485.64,
+   490.6
+  ],
+  "use_s": 4.96,
+  "aspect": "16:9",
+  "current_plan_window": {
+   "file": "PICTURE_PLAN_v03f.json",
+   "film_window_s": [
+    485.56,
+    490.72
+   ],
+   "source_s": [
+    0.0,
+    5.16
+   ],
+   "note": "Not changed here. 4.96 s stays the brief's use; Chief to note the extra 0.20 s."
+  },
+  "vo_locked": "And one more thing. Survival of the fittest wasn't Darwin's phrase.",
+  "prompt_locked_v02": "Premium Animistry-class 3D cartoon. Close in grey window light on a mahogany desk as a green cloth-bound book opens beside a folded handwritten letter. Daylight, window light or matte painted ink only. No candle, flame, glow, spark, fireball or lightning. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Explorer. No Orbit.",
+  "prompt_locked_v02_sha256": "0af2042db66717b084e230962bd5a603b56a9d3123b6328f08c9b8e2d492fd75",
+  "editorial_change": "The locked shot says the book opens. Here it is already open, as the Chief's ruling asks; the line does not need the opening.",
+  "take_3_fault": "The green cover detaches and re-hinges on the other side (about 2.0-3.4 s), pages swing by themselves, the cover drops over the letter (from about 4.2 s); after use, writing and letter vanish (jobs/reviews/J3760/UAT.md).",
+  "take_3_clip_sha256": "89a6e6fe5401a2f384ec7f69428f390b3738c13296b9c2d9e8fb3a3bc6588a62",
+  "take_3_still_sha256": "70d54069375bd809ca10125f016f1e3b292d3a83bcb524728f003235beeceba5",
+  "known_risk": "An open gutter at frame 0 is where takes 1 and 2 went gold. That is why the still has its own PASS.",
+  "still": {
+   "file": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/04_Generated-Clips/part06/refs/v01_flow_stills/P06_06a_origin_fifth_edition_t4.png",
+   "exists": false,
+   "reuse_earlier_stills": false,
+   "model": "Flow Nano Banana 2 (shown as Nano Banana 2.1)",
+   "credits": 0,
+   "max_stills": 1,
+   "style_ref": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/04_Generated-Clips/_style_refs/04_sunny_window_v01.jpg is NOT to be used (sunny); use 10_mint_jar_v01.jpg as J3759 did, for look only",
+   "prompt": "Premium Animistry-class 3D cartoon. Close on a mahogany desk beside a window, lit only by cool grey overcast window light from the left. One green cloth-bound book lies already open and flat on the left half of the desk, both halves resting on the wood, with its green cover edge showing evenly all round under the pages and one straight spine down the middle. It is one whole undamaged book. Its two open pages are matte cream paper with faint grey ink texture, too fine to make out. The gutter between the pages is a soft neutral grey shadow, the same grey as the shadow under the book. On the right half of the desk, with a clear strip of bare wood between, one folded letter lies flat with loose wavy ink squiggles on its outside. Beyond the letter, with bare wood between, one pair of round wire spectacles rests on the desk. The book, the letter and the spectacles never touch or overlap, and all three are fully inside the frame with room around them. No hands and no people. No warm, yellow, gold or orange light anywhere, and no light comes from inside the book. Daylight, window light or matte painted ink only. No candle, flame, glow, spark, fireball or lightning. No readable words or numbers anywhere. No Explorer. No Orbit.",
+   "prompt_sha256": "1ea5fa1d66710d6b8b40b2d7969a03b912d1f43f97ea532b50b961403255a700",
+   "accept": [
+    "16:9, opened at full size and again at 390 px wide.",
+    "Exactly one green book, already open and flat: one spine, two page halves, an even green edge, no second cover, loose board, crack, tear or lifted page.",
+    "Exactly one folded letter and one pair of round wire spectacles. Bare wood shows between book and letter, and between letter and spectacles; nothing touches, overlaps or is cut by the frame. (The take-3 still failed this: the book sat over the letter's corner.)",
+    "Enough room round all three that a gentle push-in keeps them whole to the end.",
+    "Cool grey window light only. The gutter is the same neutral grey as the shadow under the book: no warm patch, bright line, glow or light from the pages. Sample the gutter and the paper beside it; red minus blue in the gutter must be no higher than on the paper.",
+    "No word, letter or number can be read at 100% or 200% on either page, the cover or the letter. (The take-3 still failed this: 'Dear' could nearly be read.)",
+    "No hand, sleeve, person, candle or lamp. Reads as the same premium 3D cartoon as the KEEP plates in part 06, not a photograph.",
+    "The reviewer is not the maker. A separate recorded still PASS pins the still's sha256. No video submit before it."
+   ]
+  },
+  "video": {
+   "file": "P06_06a_origin_fifth_edition_t4.mp4",
+   "archive": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/04_Generated-Clips/archive_v01_retake3/",
+   "clip_s": 8,
+   "max_takes": 1,
+   "start_frame": "the PASSed t4 still, hash pinned",
+   "prompt": "Premium Animistry-class 3D cartoon. The camera alone moves: one slow, smooth, gentle push in over a mahogany desk in cool grey window light, with no cut, shake or change of direction. The green cloth-bound book is already open and lies flat and still for the whole clip. Its cover, spine and pages never lift, turn, close, bend or change shape, and no page moves. The gutter between the pages stays a soft neutral grey shadow. The folded letter and the round wire spectacles stay flat, still and separate from the book, whole and fully in view from the first frame to the last. The ink marks stay exactly as they are. No hands and no people come into view. No warm, yellow or gold light at any time, and no light comes from inside the book. The window light stays steady. Daylight, window light or matte painted ink only. No candle, flame, glow, spark, fireball or lightning. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Explorer. No Orbit.",
+   "prompt_sha256": "ebf263eb5fa952125dc196cfd22eec49e075abb4f65135f6e82b583ce8fc2a1e",
+   "accept": [
+    "Needs a reviewer, not the maker, with demonstrated moving-video input, at native 24 fps, normal speed, whole window, then again slowed. Frame sheets, players and ffmpeg readings only support it. Without that input: typed capability hold, keep stays false.",
+    "Window: 0.00-4.96 s is the authorised use (brief and plate board v02). The current plan v03f uses 0.00-5.16 s, so review 0.00-5.16 s; a fault in 4.96-5.16 s is reported to the Chief, not hidden.",
+    "Book: the same single open, flat object in every frame. Cover, spine, page count and outline never lift, hinge, slide, detach, close, split or morph. No page turns.",
+    "Letter and spectacles: same place on the desk, same shape, whole, separate and visible in every frame. Change on screen may come only from the camera.",
+    "Ink marks hold: they do not fade, crawl, rewrite, or turn into readable text.",
+    "Light: cool grey and steady. No glow or gold in the gutter or pages in any frame.",
+    "Camera: one gentle, continuous native push-in, visible in the clip and not a frozen frame, with no jump, reversal, stall or warp. No digital zoom added later (no Ken Burns).",
+    "No hand, person or new object. Opens on the PASSed still. 16:9, 1280x720, 24 fps, 8 s, no audio stream.",
+    "Any miss inside the window is RETAKE. Every pass leaves keep false until the Chief marks it."
+   ]
+  },
+  "keep": false,
+  "generation_authorized": false
+ },
+ "guards": [
+  "Nothing runs on this board alone: a Chief GO must name this file's sha256 and the two prompt hashes.",
+  "Stage 1: one Nano Banana 2 still, 0 credits, x1, 16:9. The live line must read 'Generating will use 0 credits' and the balance must be the same after. One still only; a failed still goes back to the Chief.",
+  "Stage 2: one video take from the PASSed still hash, only after the separate still PASS is recorded.",
+  "Hard cap for row 63 take 4: 100 Flow credits in total, £0 cash. No second take, no top-up, no overage, no upgrade, no Vertex.",
+  "Read the live balance and the price line straight before Create, under the existing writer lock, shared ledger and account check. Refuse if the price is not exactly the approved one, the balance or account cannot be read, or balance minus all open reservations minus the price is under 3,000.",
+  "The Flow settings panel opened on 9:16 in this read. Set Frames (one start frame), 16:9, x1 and the exact model, then read them back before Create.",
+  "Send both prompts exactly as pinned. The pass-1 runner's wrappers must not be used as they are: still_prompt_for_row adds 'warm cinematic period light', and video_prompt_for_row adds 'Continuous real camera and subject motion', which asks the still objects to move. A new row-63-only runner, reviewed before it is armed, pins the sent text.",
+  "Uncertain submit (timeout, lost page): never resubmit. Look for the clip in Flow and the ledger first.",
+  "New filenames only (_t4, archive_v01_retake3). Nothing overwritten or deleted; receipt carries hashes, keep false."
+ ]
+}
