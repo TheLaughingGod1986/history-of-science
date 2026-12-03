@@ -1,0 +1,213 @@
+{
+ "applied": [],
+ "unposted_before": 900,
+ "unposted_after": 900,
+ "liability_after": 900,
+ "pending": false,
+ "account_sha256": "70f03171308989129e0b1f6dbcccda2c44e0260356d952c3b83b4e8cdaacbc6e",
+ "spend_sha256": "2aed5599c9c0ed49a9314b0347a575a27941b8705dd44b3744581e432d19b8ab",
+ "runner_sha256": "5ed943a0341c2952baad79d9b4d7955cf7efe9e34a72e753b363ad3f9d3d5f43",
+ "charges": [
+  {
+   "charge": "HOS:009:P05:06_iss_apple_c1:t1",
+   "amount": 100,
+   "before": 12990,
+   "after": 12890,
+   "fall": 100,
+   "before_at": "2026-11-11T05:08:17+00:00",
+   "after_at": "2026-11-11T06:40:44+00:00",
+   "before_line": 671,
+   "after_line": 673,
+   "after_is": "HOS:008:P02:02_salon_spark:J2241:t1",
+   "events_between": [
+    {
+     "at": "2026-11-11T05:53:45+00:00",
+     "kind": "release",
+     "id": "J2033"
+    },
+    {
+     "at": "2026-11-11T06:39:44+00:00",
+     "kind": "reserve",
+     "id": "J2241",
+     "cap": 900
+    }
+   ],
+   "other_flow_spend_lines": [],
+   "verdict": "PROVEN_BAR_TEST2"
+  },
+  {
+   "charge": "HOS:008:P05:13_rods_spread:J2241:t1",
+   "amount": 100,
+   "before": 12690,
+   "after": 12690,
+   "fall": 0,
+   "before_at": "2026-11-11T06:45:09+00:00",
+   "after_at": "2026-11-11T08:12:34+00:00",
+   "before_line": 677,
+   "after_line": 679,
+   "after_is": "HOS:008:P05:13_rods_spread:J2241:t2",
+   "events_between": [],
+   "other_flow_spend_lines": [],
+   "verdict": "UNPROVEN"
+  },
+  {
+   "charge": "HOS:008:P05:13_rods_spread:J2241:t2",
+   "amount": 100,
+   "before": 12690,
+   "after": 12590.0,
+   "fall": 100.0,
+   "before_at": "2026-11-11T08:12:34+00:00",
+   "after_at": "2026-11-11T08:30:20Z",
+   "before_line": 679,
+   "after_line": 683,
+   "after_is": "mini-daily",
+   "events_between": [
+    {
+     "at": "2026-11-11T08:13:52+00:00",
+     "kind": "release",
+     "id": "J2241"
+    }
+   ],
+   "other_flow_spend_lines": [],
+   "verdict": "PROVEN_BAR_TEST2"
+  },
+  {
+   "charge": "HOS:008:P03:01_points_desk:J2241:t2",
+   "amount": 100,
+   "before": 11990,
+   "after": 11890,
+   "fall": 100,
+   "before_at": "2026-11-11T09:40:01+00:00",
+   "after_at": "2026-11-11T10:30:19+00:00",
+   "before_line": 699,
+   "after_line": 701,
+   "after_is": "HOS:008:P02:02_salon_spark:J2241:t3",
+   "events_between": [
+    {
+     "at": "2026-11-11T09:41:11+00:00",
+     "kind": "release",
+     "id": "J2575"
+    },
+    {
+     "at": "2026-11-11T10:29:33+00:00",
+     "kind": "reserve",
+     "id": "J2589",
+     "cap": 200
+    }
+   ],
+   "other_flow_spend_lines": [],
+   "verdict": "PROVEN_BAR_TEST2"
+  },
+  {
+   "charge": "HOS:008:P03:01_points_desk:J2241:t3",
+   "amount": 100,
+   "before": 11790,
+   "after": 11690,
+   "fall": 100,
+   "before_at": "2026-11-11T10:32:26+00:00",
+   "after_at": "2026-11-11T12:21:17+00:00",
+   "before_line": 703,
+   "after_line": 706,
+   "after_is": "HOS:008:P02:02_salon_spark:J2241:t4",
+   "events_between": [
+    {
+     "at": "2026-11-11T10:33:46+00:00",
+     "kind": "release",
+     "id": "J2589"
+    },
+    {
+     "at": "2026-11-11T12:20:16+00:00",
+     "kind": "reserve",
+     "id": "J2598",
+     "cap": 100
+    }
+   ],
+   "other_flow_spend_lines": [],
+   "verdict": "PROVEN_BAR_TEST2"
+  },
+  {
+   "charge": "HOS:008:P02:02_salon_spark:J2241:t4",
+   "amount": 100,
+   "before": 11690,
+   "after": 11590,
+   "fall": 100,
+   "before_at": "2026-11-11T12:21:17+00:00",
+   "after_at": "2026-11-11T14:13:07+00:00",
+   "before_line": 706,
+   "after_line": 708,
+   "after_is": "HOS:009:P03:01_really_falling_c1:t2",
+   "events_between": [
+    {
+     "at": "2026-11-11T12:22:42+00:00",
+     "kind": "release",
+     "id": "J2598"
+    },
+    {
+     "at": "2026-11-11T14:13:07+00:00",
+     "kind": "reserve",
+     "id": "J2583",
+     "cap": 300
+    }
+   ],
+   "other_flow_spend_lines": [],
+   "verdict": "PROVEN_BAR_TEST2"
+  },
+  {
+   "charge": "HOS:009:P04:05_minute_second_c1:t2",
+   "amount": 100,
+   "before": 11390,
+   "after": 11290,
+   "fall": 100,
+   "before_at": "2026-11-11T14:17:42+00:00",
+   "after_at": "2026-11-11T15:10:37+00:00",
+   "before_line": 712,
+   "after_line": 715,
+   "after_is": "HOS:010:P04:06_dust_veil:t1",
+   "events_between": [
+    {
+     "at": "2026-11-11T14:19:11+00:00",
+     "kind": "release",
+     "id": "J2583"
+    }
+   ],
+   "other_flow_spend_lines": [],
+   "verdict": "PROVEN_BAR_TEST2"
+  },
+  {
+   "charge": "HOS:009:P04:05_minute_second_c1:t3",
+   "amount": 100,
+   "before": 10740,
+   "after": 10640,
+   "fall": 100,
+   "before_at": "2026-11-11T15:33:26+00:00",
+   "after_at": "2026-11-11T19:08:53+00:00",
+   "before_line": 727,
+   "after_line": 730,
+   "after_is": "HOS:010:P05:09a_pigeon_pavement:t1",
+   "events_between": [
+    {
+     "at": "2026-11-11T15:37:05+00:00",
+     "kind": "release",
+     "id": "J2626"
+    }
+   ],
+   "other_flow_spend_lines": [],
+   "verdict": "PROVEN_BAR_TEST2"
+  },
+  {
+   "charge": "HOS:013:P04:12_lyell_hooker_bundle:t3",
+   "amount": 100,
+   "before": 22650,
+   "after": 22600.0,
+   "fall": 50.0,
+   "before_at": "2026-11-26T02:03:05+00:00",
+   "after_at": "2026-11-28T08:30:23Z",
+   "before_line": 1042,
+   "after_line": 1062,
+   "after_is": "mini-daily",
+   "events_between": [],
+   "other_flow_spend_lines": [],
+   "verdict": "UNPROVEN"
+  }
+ ]
+}
