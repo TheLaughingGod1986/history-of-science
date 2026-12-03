@@ -11,6 +11,7 @@ test_deterministic_refusal_preserves_intended_existing_reservation (test_mint_fl
 test_dry_run_never_create (test_mint_flow_v01_retake3.Guards.test_dry_run_never_create) ... ok
 test_failover_maker_and_same_family_review (test_mint_flow_v01_retake3.Guards.test_failover_maker_and_same_family_review) ... ok
 test_frames_settings (test_mint_flow_v01_retake3.Guards.test_frames_settings) ... ok
+test_intent_write_failure_releases_only_new_reservation (test_mint_flow_v01_retake3.Guards.test_intent_write_failure_releases_only_new_reservation) ... ok
 test_live_wrong_price_account_and_unknown_settings_refuse (test_mint_flow_v01_retake3.Guards.test_live_wrong_price_account_and_unknown_settings_refuse) ... ok
 test_naive_cutoff_refuses (test_mint_flow_v01_retake3.Guards.test_naive_cutoff_refuses) ... ok
 test_no_arm_without_independent_runner_review (test_mint_flow_v01_retake3.Guards.test_no_arm_without_independent_runner_review) ... ok
@@ -24,9 +25,10 @@ test_scoped_adapter_restores_absent_model (test_mint_flow_v01_retake3.Guards.tes
 test_still_approval (test_mint_flow_v01_retake3.Guards.test_still_approval) ... ok
 test_video_guard_cannot_click_without_still_pass (test_mint_flow_v01_retake3.Guards.test_video_guard_cannot_click_without_still_pass) ... ok
 test_video_preclick_refusal_resolves_but_click_timeout_stays_pending (test_mint_flow_v01_retake3.Guards.test_video_preclick_refusal_resolves_but_click_timeout_stays_pending) ... ok
+test_video_real_validator_overlay_order_and_charge (test_mint_flow_v01_retake3.Guards.test_video_real_validator_overlay_order_and_charge) ... ok
 test_wrong_price_cannot_click_or_log_submit (test_mint_flow_v01_retake3.Guards.test_wrong_price_cannot_click_or_log_submit) ... ok
 
 ----------------------------------------------------------------------
-Ran 26 tests in 0.220s
+Ran 28 tests in 0.238s
 
 OK

@@ -158,6 +158,66 @@ class Guards(unittest.TestCase):
                     t4.create(page, acct, self.board, 'video', state, maker='macbook')
                 self.assertEqual(page.mouse.click.call_count, int(uncertain))
 
+    def test_video_real_validator_overlay_order_and_charge(self):
+        # Real validation/accounting/approval/submit path; only the browser DOM
+        # transport and private account identity source are substituted.
+        page = Mock()
+        overlay = False
+        raw = self.valid_raw('video')
+        def evaluate(script, *args):
+            if script == t4.PROMPT_JS:
+                return self.board['row']['video']['prompt']
+            if script == t4.FRAMES_JS:
+                self.assertTrue(overlay, 'Frames read before settings opened')
+                return dict(frames=True, resolution=['720p'], start=True, end_empty=True)
+            if script == t4.p1.CREATE_EVIDENCE_JS:
+                if args and isinstance(args[0], dict):
+                    return dict(ready=True, target=dict(x=100,y=200))
+                return raw if overlay else raw | dict(models=[], prices=[])
+            self.fail('unexpected DOM probe')
+        def open_overlay(current):
+            nonlocal overlay
+            overlay = True
+            return True
+        page.evaluate.side_effect = evaluate
+        with t4.p1.SharedFlowAccounting(self.state/'shared') as acct, \
+             patch.object(t4, 'cutoff'), \
+             patch.object(t4.p1, 'read_live_balance', return_value=5000), \
+             patch.object(t4.p1, 'verify_account_list', return_value='private-account-digest'), \
+             patch.object(t4.p1, '_open_settings_trigger_if_needed', side_effect=open_overlay) as opened:
+            record = t4.create(page, acct, self.board, 'video', self.state,
+                maker='macbook', frame=self.frame, approval=self.approval)
+            self.assertEqual(record['start_sha256'], self.pass_data['sha256'])
+            self.assertEqual(record['maker'], 'macbook')
+            self.assertNotIn('redacted', json.dumps(record))
+            self.assertEqual(opened.call_count, 1)
+            page.mouse.click.assert_called_once_with(100,200)
+            charge = acct.snapshot()['charges'][t4.RESERVATION+'_VIDEO']
+            self.assertEqual(charge['status'], 'CHARGED')
+            self.assertFalse(charge['posted'])
+            acct.reconcile_posted(t4.RESERVATION+'_VIDEO', evidence={'before':5000,'after':4900})
+            self.assertTrue(acct.snapshot()['charges'][t4.RESERVATION+'_VIDEO']['posted'])
+
+    def test_intent_write_failure_releases_only_new_reservation(self):
+        for existing in (False, True):
+            state = self.state/str(existing); state.mkdir()
+            page = Mock(); raw = self.valid_raw('still')
+            page.evaluate.side_effect = lambda script,*args: (
+                self.board['row']['still']['prompt'] if script == t4.PROMPT_JS
+                else dict(ready=True,target=dict(x=100,y=200)))
+            with t4.p1.SharedFlowAccounting(state/'shared') as acct, \
+                 patch.object(t4,'cutoff'), \
+                 patch.object(t4.p1,'read_live_balance',return_value=5000), \
+                 patch.object(t4.p1,'_read_and_validate_live_still_evidence',return_value=(raw,raw)), \
+                 patch.object(t4,'intent_once',side_effect=OSError('intent disk write failed')):
+                if existing:
+                    acct.reserve(t4.RESERVATION,'HOS:013',100,live=5000,floor=3000)
+                with self.assertRaisesRegex(OSError,'intent disk write failed'):
+                    t4.create(page,acct,self.board,'still',state,maker='macbook')
+                self.assertFalse(acct.snapshot()['pending'])
+                self.assertEqual(acct.snapshot()['reservations'][t4.RESERVATION]['active'],existing)
+                page.mouse.click.assert_not_called()
+
     def test_deterministic_refusal_preserves_intended_existing_reservation(self):
         page = Mock(); raw = self.valid_raw('still'); count = 0
         def evaluate(script, *args):
@@ -290,7 +350,7 @@ class Guards(unittest.TestCase):
         with t4.p1.SharedFlowAccounting(self.state/'shared') as acct, \
              patch.object(t4,'cutoff'), \
              patch.object(t4.p1,'read_live_balance',return_value=5000), \
-             patch.object(t4.p1,'read_live_still_evidence',side_effect=t4.GuardError('price changed')):
+             patch.object(t4.p1,'_read_and_validate_live_still_evidence',side_effect=t4.GuardError('price changed')):
             with self.assertRaises(t4.GuardError): t4.create(page,acct,self.board,'still',self.state,maker='macbook-2')
         page.mouse.click.assert_not_called()
         self.assertFalse((self.state/'still_t4.intent.json').exists())
@@ -373,7 +433,8 @@ class Guards(unittest.TestCase):
             '02_Video-Projects/006_Trees-Are-Made-Of-Air/07_Edit-Project/_flow_still_v01.py']
         for rel in rels:
             path=repo/rel; path.parent.mkdir(parents=True,exist_ok=True); path.write_text(rel)
-        git('add','.'); git('-c','user.name=Fixture','-c','user.email=fixture@example.invalid','commit','-qm','fixture')
+        commit_command = ('-c','user.name=Fixture','-c','user.email=fixture@example.invalid','commit')
+        git('add','.'); git(*commit_command,'-qm','fixture')
         commit=git('rev-parse','HEAD'); git('update-ref','refs/remotes/origin/main',commit)
         approval=self.state/'runner.json'
         approval.write_text(json.dumps(dict(status='PASS',kind='runner',reviewer='gemini',
@@ -384,6 +445,14 @@ class Guards(unittest.TestCase):
                 path=repo/rel; original=path.read_bytes(); path.write_bytes(original+b'changed')
                 with self.assertRaises(t4.GuardError): t4.runner_pass(approval)
                 path.write_bytes(original)
+            # A valid existing commit outside origin/main must also refuse.
+            git(*commit_command,'--allow-empty','-qm','unmerged review')
+            other = git('rev-parse','HEAD')
+            data = json.loads(approval.read_text())
+            approval.write_text(json.dumps(data | {'commit': other}))
+            with self.assertRaisesRegex(t4.GuardError, 'not available on origin/main'):
+                t4.runner_pass(approval)
+            approval.write_text(json.dumps(data))
             git('update-ref','-d','refs/remotes/origin/main')
             with self.assertRaises(t4.GuardError): t4.runner_pass(approval)
 

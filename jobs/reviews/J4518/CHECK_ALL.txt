@@ -2,31 +2,31 @@
 == durable desk handoffs
 ..............................
 ----------------------------------------------------------------------
-Ran 30 tests in 0.031s
+Ran 30 tests in 0.032s
 
 OK
 No new messages for Codex.
 
-=== /var/folders/pc/rhxy40v51873y2nhdjswd8240000gn/T/tmpr8_vhez_/inbox/6_031_edit.md
+=== /var/folders/pc/rhxy40v51873y2nhdjswd8240000gn/T/tmpjlm6qnd0/inbox/6_031_edit.md
 <!-- hos-desk v1 from=claude to=codex film=031 stage=edit status=task -->
 Decide the handoff
 decision=refresh code=j2324-safe-role-routing pid=100 sha256=78355ee783e8441fb40e7167e56b1fd2def952c7aae8cd4cf818e04d39e2acf2
-{"old_pid": 100, "pid": 101, "code": "j2324-safe-role-routing", "sha256": "78355ee783e8441fb40e7167e56b1fd2def952c7aae8cd4cf818e04d39e2acf2", "confirmed_at": "2026-12-03T02:58:02.531860+00:00"}
+{"old_pid": 100, "pid": 101, "code": "j2324-safe-role-routing", "sha256": "78355ee783e8441fb40e7167e56b1fd2def952c7aae8cd4cf818e04d39e2acf2", "confirmed_at": "2026-12-03T03:48:18.262623+00:00"}
 decision=refresh code=j2324-safe-role-routing pid=100 sha256=78355ee783e8441fb40e7167e56b1fd2def952c7aae8cd4cf818e04d39e2acf2
 decision=refresh code=j2324-safe-role-routing pid=100 sha256=78355ee783e8441fb40e7167e56b1fd2def952c7aae8cd4cf818e04d39e2acf2
 
-=== /var/folders/pc/rhxy40v51873y2nhdjswd8240000gn/T/tmpi7m_fz70/inbox/4_031_edit.md
+=== /var/folders/pc/rhxy40v51873y2nhdjswd8240000gn/T/tmp6fv8q5vs/inbox/4_031_edit.md
 <!-- hos-desk v1 from=claude to=chief,codex film=031 stage=edit status=task -->
 Decide the handoff
 
-=== /var/folders/pc/rhxy40v51873y2nhdjswd8240000gn/T/tmpi7m_fz70/inbox/4_031_edit.md
+=== /var/folders/pc/rhxy40v51873y2nhdjswd8240000gn/T/tmp6fv8q5vs/inbox/4_031_edit.md
 <!-- hos-desk v1 from=claude to=chief,codex film=031 stage=edit status=task -->
 Decide the handoff
 No new chief-role messages for grok.
 Handed 4 from codex back to grok
 No new messages for Grok.
 
-=== /var/folders/pc/rhxy40v51873y2nhdjswd8240000gn/T/tmpi7m_fz70/inbox/4_031_edit.md
+=== /var/folders/pc/rhxy40v51873y2nhdjswd8240000gn/T/tmp6fv8q5vs/inbox/4_031_edit.md
 <!-- hos-desk v1 from=claude to=chief,codex film=031 stage=edit status=task -->
 Decide the handoff
 Acknowledged 4 with outcome 9
@@ -34,29 +34,29 @@ No new chief-role messages for grok.
 No new messages for Grok.
 No new messages for Gemini.
 
-=== /var/folders/pc/rhxy40v51873y2nhdjswd8240000gn/T/tmp4tiuid_q/inbox/5_031_edit.md
+=== /var/folders/pc/rhxy40v51873y2nhdjswd8240000gn/T/tmpe916an1c/inbox/5_031_edit.md
 <!-- hos-desk v1 from=claude to=gemini film=031 stage=edit status=task -->
 Decide the handoff
-agent exited <MagicMock name='run_agent()' id='4467000720'>; message left in /var/folders/pc/rhxy40v51873y2nhdjswd8240000gn/T/tmp4tiuid_q/inbox/5_031_edit.md
-HOS desk watcher j2324-safe-role-routing pid=10134 sha256=78355ee783e8441fb40e7167e56b1fd2def952c7aae8cd4cf818e04d39e2acf2
+agent exited <MagicMock name='run_agent()' id='4480222608'>; message left in /var/folders/pc/rhxy40v51873y2nhdjswd8240000gn/T/tmpe916an1c/inbox/5_031_edit.md
+HOS desk watcher j2324-safe-role-routing pid=18135 sha256=78355ee783e8441fb40e7167e56b1fd2def952c7aae8cd4cf818e04d39e2acf2
 
-=== /var/folders/pc/rhxy40v51873y2nhdjswd8240000gn/T/tmp5rqvrxad/inbox/10_031_vo.md
+=== /var/folders/pc/rhxy40v51873y2nhdjswd8240000gn/T/tmpztr5uzst/inbox/10_031_vo.md
 <!-- hos-desk v1 from=claude to=codex film=031 stage=vo status=task -->
 Check recording
-agent exited 2; message left in /var/folders/pc/rhxy40v51873y2nhdjswd8240000gn/T/tmp5rqvrxad/inbox/10_031_vo.md
+agent exited 2; message left in /var/folders/pc/rhxy40v51873y2nhdjswd8240000gn/T/tmpztr5uzst/inbox/10_031_vo.md
 
-=== /var/folders/pc/rhxy40v51873y2nhdjswd8240000gn/T/tmp5rqvrxad/inbox/10_031_vo.md
+=== /var/folders/pc/rhxy40v51873y2nhdjswd8240000gn/T/tmpztr5uzst/inbox/10_031_vo.md
 <!-- hos-desk v1 from=claude to=codex film=031 stage=vo status=task -->
 Check recording
-agent exited 2; message left in /var/folders/pc/rhxy40v51873y2nhdjswd8240000gn/T/tmp5rqvrxad/inbox/10_031_vo.md
+agent exited 2; message left in /var/folders/pc/rhxy40v51873y2nhdjswd8240000gn/T/tmpztr5uzst/inbox/10_031_vo.md
 No new messages for Codex.
 https://github.com/owner/repo/issues/694#issuecomment-1
 
-=== /var/folders/pc/rhxy40v51873y2nhdjswd8240000gn/T/tmp8e5rk0tn/inbox/6_031_edit.md
+=== /var/folders/pc/rhxy40v51873y2nhdjswd8240000gn/T/tmprzo7ef40/inbox/6_031_edit.md
 <!-- hos-desk v1 from=claude to=chief film=031 stage=edit status=task -->
 Decide the handoff
 
-=== /var/folders/pc/rhxy40v51873y2nhdjswd8240000gn/T/tmp8e5rk0tn/inbox/6_031_edit.md
+=== /var/folders/pc/rhxy40v51873y2nhdjswd8240000gn/T/tmprzo7ef40/inbox/6_031_edit.md
 <!-- hos-desk v1 from=claude to=chief film=031 stage=edit status=task -->
 Decide the handoff
 No new messages for Grok.
@@ -66,7 +66,7 @@ No new messages for Grok.
 == email ratchet
 ........
 ----------------------------------------------------------------------
-Ran 8 tests in 0.749s
+Ran 8 tests in 0.668s
 
 OK
 -- email ratchet: PASS
@@ -81,7 +81,7 @@ OK
 == ElevenLabs guard tests
 ...........
 ----------------------------------------------------------------------
-Ran 11 tests in 0.031s
+Ran 11 tests in 0.032s
 
 OK
 -- ElevenLabs guard tests: PASS
@@ -139,8 +139,8 @@ Set `VITE_CONFIG_NATIVE_IGNORE_WARNING=true` to suppress this warning.
 
  Test Files  1 passed (1)
       Tests  31 passed (31)
-   Start at  02:58:04
-   Duration  553ms (transform 28ms, setup 0ms, import 456ms, tests 10ms, environment 0ms)
+   Start at  03:48:20
+   Duration  598ms (transform 31ms, setup 0ms, import 499ms, tests 10ms, environment 0ms)
 
 -- contract tests: PASS
 
