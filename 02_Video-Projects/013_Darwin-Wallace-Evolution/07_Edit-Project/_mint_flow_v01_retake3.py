@@ -179,18 +179,18 @@ def create(page, accounting, board, mode, state, *, maker, frame=None, approval=
     cutoff()
     if mode == 'video':
         digest = still_pass(board, frame, approval, state=state)
-        frame_settings(page.evaluate(FRAMES_JS))
     else:
         digest = None
     exact_prompt(board, mode, page.evaluate(PROMPT_JS))
     balance = p1.read_live_balance(page)
     if mode == 'video':
-        p1.read_live_evidence(page, quality='Quality', balance=balance, open_overlay=True)
-        raw, ui = p1._read_and_validate_live_evidence(page, quality='Quality', balance=balance)
+        raw, ui = p1._read_and_validate_live_evidence(
+            page, quality='Quality', balance=balance, open_overlay=True)
+        frame_settings(page.evaluate(FRAMES_JS))
         script = p1.CREATE_EVIDENCE_JS
     else:
-        p1.read_live_still_evidence(page, balance=balance, open_overlay=True)
-        raw, ui = p1._read_and_validate_live_still_evidence(page, balance=balance)
+        raw, ui = p1._read_and_validate_live_still_evidence(
+            page, balance=balance, open_overlay=True)
         script = p1.STILL_EVIDENCE_JS
     # Re-read the UI after accounting disk I/O; old evidence is never a licence to click.
     outcome = page.evaluate(script, raw)
