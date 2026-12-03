@@ -1,0 +1,66 @@
+{
+  "job": "J3760",
+  "film": "HOS:013",
+  "ref": "J3757",
+  "stage1_pass_ref": "J3759 / HOS #694 comment 7180256469",
+  "option": "A",
+  "built_at": "2026-11-29T14:47:27Z",
+  "model": "Veo 3.1 - Quality",
+  "take": 3,
+  "rows_authorised": 2,
+  "rows_generated": 2,
+  "flow_credits_used": 200,
+  "flow_credit_cap": 200,
+  "gbp": 0,
+  "archive": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/04_Generated-Clips/archive_v01_retake2",
+  "keep": false,
+  "review": "PENDING_REVIEW (keep marks are the Chief's)",
+  "rows": [
+    {
+      "row_id": "P4:12_lyell_hooker_bundle",
+      "take": 3,
+      "use_s": 5.36,
+      "status": "PENDING_REVIEW",
+      "file_state": "GENERATED",
+      "review": "PENDING_REVIEW",
+      "keep": false,
+      "flow_model": "Veo 3.1 - Quality",
+      "prompt_sha256": "b80f34a68cad9496e2b6d9ade8baa64826a89a99ffa49c0666b3602ba5aad250",
+      "start_still": {
+        "file": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/04_Generated-Clips/part04/refs/v01_flow_stills/P04_12_lyell_hooker_bundle_t3.png",
+        "sha256": "edb4234efac204a067fc2213e83eff3e1f09bf977c098c956498759f1a4b4059"
+      },
+      "shared_charge": "HOS:013:P04:12_lyell_hooker_bundle:t3",
+      "credits_used": 100,
+      "file": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/04_Generated-Clips/part04/raw/v01_retake2/P04_12_lyell_hooker_bundle_t3.mp4",
+      "archive": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/04_Generated-Clips/archive_v01_retake2/P04_12_lyell_hooker_bundle_t3.mp4",
+      "sha256": "b0b6c361d4e93b956097e929d2f2a8111848eba00348cc60dd58b6a661cf1962",
+      "sha256_verified": true,
+      "technical_ok": true,
+      "duration_s": 8.0
+    },
+    {
+      "row_id": "P6:06a_origin_fifth_edition",
+      "take": 3,
+      "use_s": 4.96,
+      "status": "PENDING_REVIEW",
+      "file_state": "GENERATED",
+      "review": "PENDING_REVIEW",
+      "keep": false,
+      "flow_model": "Veo 3.1 - Quality",
+      "prompt_sha256": "2ff63983f8092a5f2804192316f538a25b0c51a8b91eebb865db697eceb86350",
+      "start_still": {
+        "file": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/04_Generated-Clips/part06/refs/v01_flow_stills/P06_06a_origin_fifth_edition_t3.png",
+        "sha256": "70d54069375bd809ca10125f016f1e3b292d3a83bcb524728f003235beeceba5"
+      },
+      "shared_charge": "HOS:013:P06:06a_origin_fifth_edition:t3",
+      "credits_used": 100,
+      "file": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/04_Generated-Clips/part06/raw/v01_retake2/P06_06a_origin_fifth_edition_t3.mp4",
+      "archive": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/04_Generated-Clips/archive_v01_retake2/P06_06a_origin_fifth_edition_t3.mp4",
+      "sha256": "89a6e6fe5401a2f384ec7f69428f390b3738c13296b9c2d9e8fb3a3bc6588a62",
+      "sha256_verified": true,
+      "technical_ok": true,
+      "duration_s": 7.916667
+    }
+  ]
+}
