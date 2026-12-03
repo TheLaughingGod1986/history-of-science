@@ -335,6 +335,56 @@ def intent_once(state, mode, record):
         os.close(fd)
 
 
+# J4546: account and settings popovers expose complementary live evidence.
+# Both are checked together, then dismissed before the synchronous click-target
+# check. No cached entitlement, injected DOM, gallery text or adapter success is proof.
+OPEN_ACCOUNT_JS = r"""() => {
+ const visible=e=>{const r=e.getBoundingClientRect();const s=getComputedStyle(e);
+   return r.width>0&&r.height>0&&s.visibility!=='hidden'&&s.display!=='none';};
+ const buttons=[...document.querySelectorAll('[role="button"][aria-label="Account details"]')].filter(visible);
+ if(buttons.length!==1) return false;
+ buttons[0].click(); return true;
+}"""
+
+STILL_CLOSED_JS = """(expected) => {
+ const evidence = (""" + p1.STILL_EVIDENCE_JS + """);
+ const vis=e=>{const r=e.getBoundingClientRect();const s=getComputedStyle(e);
+   return r.width>0&&r.height>0&&s.visibility!=='hidden'&&s.display!=='none';};
+ const pills=[...document.querySelectorAll('button[aria-label="Settings trigger"]')].filter(vis);
+ const text=e=>(e.innerText||'').trim().replace(/\\s+/g,' ');
+ const raw=evidence(null);
+ if(location.hostname!==expected.host || pills.length!==1 ||
+    pills[0].disabled || pills[0].getAttribute('aria-disabled')==='true' ||
+    text(pills[0])!=='🍌 Nano Banana 2.1 crop_16_9 x1' ||
+    [...document.querySelectorAll('.cdk-overlay-backdrop')].some(vis) ||
+    [...document.querySelectorAll('button[aria-label="Select model family"]')].some(vis) ||
+    JSON.stringify(raw.accounts)!==JSON.stringify(expected.accounts) || raw.create_count!==1)
+   return {ready:false,reason:'closed still composer changed or obstructed'};
+ return evidence(raw);
+}"""
+
+
+def still_ready(page, *, balance, expected=None):
+    """Fresh positive entitlement/settings read followed by a closed composer check.
+
+    Caller holds the shared writer lock. Repeated checks compare the complete
+    evidence including balance; any drift refuses before submission.
+    """
+    try:
+        p1._close_flow_overlays(page)
+        require(page.evaluate(OPEN_ACCOUNT_JS) is True, 'missing/ambiguous Account details control')
+        page.wait_for_timeout(600)
+        require(p1._open_settings_trigger_if_needed(page), 'missing still settings popover')
+        raw, ui = p1._read_and_validate_live_still_evidence(page, balance=balance)
+        require(expected is None or raw == expected, 'live still evidence drift')
+    finally:
+        p1._close_flow_overlays(page)
+    outcome = page.evaluate(STILL_CLOSED_JS, raw)
+    require(isinstance(outcome, dict) and outcome.get('ready') is True,
+            'closed still composer changed or Create obstructed')
+    return raw, ui, outcome
+
+
 def create(page, accounting, board, mode, state, *, maker, frame=None, approval=None):
     """One fresh guard, durable local intent and shared paid intent, one mouse click."""
     worker(maker)
@@ -355,13 +405,13 @@ def create(page, accounting, board, mode, state, *, maker, frame=None, approval=
         video_settings(page.evaluate(SETTINGS_JS))
         script = p1.CREATE_EVIDENCE_JS
     else:
-        raw, ui = p1._read_and_validate_live_still_evidence(
-            page, balance=balance, open_overlay=True)
+        raw, ui, _ = still_ready(page, balance=balance)
         script = p1.STILL_EVIDENCE_JS
     approved = frame if mode == 'video' else style_ref()
     identity = attached_identity(page, mode, approved)
     # Re-read the UI after accounting disk I/O; old evidence is never a licence to click.
-    outcome = page.evaluate(script, raw)
+    outcome = (still_ready(page, balance=balance, expected=raw)[2] if mode == 'still'
+               else page.evaluate(script, raw))
     require(isinstance(outcome, dict) and outcome.get('ready') is True, 'live UI drift before Create')
     exact_prompt(board, mode, page.evaluate(PROMPT_JS))
     if mode == 'video':
@@ -384,8 +434,10 @@ def create(page, accounting, board, mode, state, *, maker, frame=None, approval=
         # Deterministic checks remain strictly outside the mouse-click uncertainty window.
         cutoff()
         exact_prompt(board, mode, page.evaluate(PROMPT_JS))
-        final = page.evaluate(script, raw)
+        final = (still_ready(page, balance=balance, expected=raw)[2] if mode == 'still'
+                 else page.evaluate(script, raw))
         require(isinstance(final, dict) and final.get('ready') is True, 'UI drift after intent')
+        exact_prompt(board, mode, page.evaluate(PROMPT_JS))
         if mode == 'video':
             frame_settings(page.evaluate(FRAMES_JS))
             video_settings(page.evaluate(SETTINGS_JS))

@@ -238,7 +238,7 @@ class Guards(unittest.TestCase):
             with t4.p1.SharedFlowAccounting(state/'shared') as acct, \
                  patch.object(t4,'cutoff'), \
                  patch.object(t4.p1,'read_live_balance',return_value=5000), \
-                 patch.object(t4.p1,'_read_and_validate_live_still_evidence',return_value=(raw,raw)), \
+                 patch.object(t4,'still_ready',return_value=(raw,raw,dict(ready=True,target=dict(x=100,y=200)))), \
                  patch.object(t4,'intent_once',side_effect=OSError('intent disk write failed')):
                 if existing:
                     acct.reserve(t4.RESERVATION,'HOS:013',100,live=5000,floor=3000)
@@ -260,13 +260,101 @@ class Guards(unittest.TestCase):
              patch.object(t4, 'cutoff'), \
              patch.object(t4.p1, 'read_live_balance', return_value=5000), \
              patch.object(t4.p1, 'read_live_still_evidence', return_value=raw), \
-             patch.object(t4.p1, '_read_and_validate_live_still_evidence', return_value=(raw,raw)):
+             patch.object(t4, 'still_ready', side_effect=[(raw,raw,dict(ready=True,target=dict(x=100,y=200))), t4.GuardError('live UI drift')]):
             acct.reserve(t4.RESERVATION, 'HOS:013', 100, live=5000, floor=3000)
             with self.assertRaises(t4.GuardError):
                 t4.create(page, acct, self.board, 'still', self.state, maker='macbook')
             self.assertTrue(acct.snapshot()['reservations'][t4.RESERVATION]['active'])
             self.assertEqual(acct.snapshot()['liability'], 100)
         page.mouse.click.assert_not_called()
+
+    def test_still_overlay_protocol_validates_and_closes_on_every_refusal(self):
+        raw=self.valid_raw('still')
+        for changed in ({}, {'ultra':False}, {'prices':['Generating will use 5 credits']},
+                {'accounts':[]}, {'models':['Nano Banana 2']}, {'outputs':['x2']},
+                {'aspects':['9:16']}, {'balances':[4999]}, {'unknown':True}):
+            page=Mock(); events=[]
+            def evaluate(script,*args):
+                if script==t4.OPEN_ACCOUNT_JS: events.append('account');return True
+                if script==t4.p1.STILL_EVIDENCE_JS:
+                    events.append('settings-read');return raw | changed
+                if script==t4.STILL_CLOSED_JS: events.append('target');return dict(ready=True,target=dict(x=1,y=2))
+                raise AssertionError('unknown transport')
+            page.evaluate.side_effect=evaluate
+            with patch.object(t4.p1,'_close_flow_overlays',side_effect=lambda p:events.append('close')), \
+                 patch.object(t4.p1,'_open_settings_trigger_if_needed',side_effect=lambda p:events.append('settings') or True), \
+                 patch.object(t4.p1,'verify_account_list',side_effect=lambda a: 'digest' if a==['redacted'] else (_ for _ in ()).throw(t4.GuardError('account'))):
+                if changed:
+                    with self.assertRaises(t4.GuardError): t4.still_ready(page,balance=5000)
+                    self.assertEqual(events[-1],'close')
+                    self.assertNotIn('target',events)
+                else:
+                    t4.still_ready(page,balance=5000,expected=raw)
+                    self.assertEqual(events,['close','account','settings','settings-read','close','target'])
+            page.mouse.click.assert_not_called()
+
+    def test_still_overlay_ambiguity_drift_and_target_refuse(self):
+        raw=self.valid_raw('still');page=Mock()
+        for account,settings,expected,ready in [(False,True,None,True),(True,False,None,True),
+                (True,True,raw | {'balances':[5001]},True),(True,True,None,False)]:
+            def evaluate(script,*args):
+                if script==t4.OPEN_ACCOUNT_JS:return account
+                if script==t4.STILL_CLOSED_JS:return dict(ready=ready)
+                return raw
+            page.evaluate.side_effect=evaluate
+            with patch.object(t4.p1,'_close_flow_overlays') as close, \
+                 patch.object(t4.p1,'_open_settings_trigger_if_needed',return_value=settings), \
+                 patch.object(t4.p1,'verify_account_list',return_value='digest'):
+                with self.assertRaises(t4.GuardError):t4.still_ready(page,balance=5000,expected=expected)
+                self.assertEqual(close.call_count,2)
+            page.mouse.click.assert_not_called()
+
+    def test_prompt_drift_during_final_still_overlay_never_clicks(self):
+        page=Mock();raw=self.valid_raw('still');prompt=[self.board['row']['still']['prompt']];calls=[]
+        page.evaluate.side_effect=lambda script,*a:prompt[0] if script==t4.PROMPT_JS else None
+        def ready(*a,**kw):
+            calls.append(1)
+            if len(calls)==3:prompt[0]+=' changed'
+            return raw,raw,dict(ready=True,target=dict(x=1,y=2))
+        with t4.p1.SharedFlowAccounting(self.state/'shared') as acct, patch.object(t4,'cutoff'), \
+             patch.object(t4.p1,'read_live_balance',return_value=5000),patch.object(t4,'still_ready',side_effect=ready):
+            with self.assertRaisesRegex(t4.GuardError,'prompt differs'):
+                t4.create(page,acct,self.board,'still',self.state,maker='codex')
+            self.assertFalse(acct.snapshot()['reservations'][t4.RESERVATION]['active'])
+        self.assertTrue((self.state/'still_t4.not_submitted.json').exists())
+        page.mouse.click.assert_not_called()
+
+    def test_closed_composer_javascript_refuses_real_dom_drift(self):
+        # Execute production JS, including inherited target/hit testing, in Node.
+        harness=r"""
+const input=JSON.parse(require('fs').readFileSync(0,'utf8'));
+const node=(text,attrs={})=>({innerText:text,disabled:false,
+ getAttribute:k=>attrs[k]||null,getBoundingClientRect:()=>({left:10,top:10,width:100,height:40}),contains:()=>false});
+const pill=node(input.pill||'🍌 Nano Banana 2.1 crop_16_9 x1');
+const create=node('Create');
+const account=node('',{'aria-label':'Account details: ('+(input.account||'studio@example.invalid')+')'});
+global.location={hostname:input.host||'flow.google.com'};
+global.innerWidth=1200;global.innerHeight=900;
+global.getComputedStyle=()=>({visibility:'visible',display:'block'});
+global.document={body:{innerText:''},elementFromPoint:()=>input.obstructed?{}:create,
+ querySelectorAll:q=>{
+ if(q==='button[aria-label="Settings trigger"]')return input.duplicate?[pill,pill]:[pill];
+ if(q==='.cdk-overlay-backdrop')return input.overlay?[node('')]:[];
+ if(q==='button[aria-label="Select model family"]')return input.settings?[node('')]:[];
+ if(q==='button')return [pill,create];
+ if(q==='[aria-label]')return [account];
+ return [];
+ }};
+const fn=eval('('+input.js+')');
+process.stdout.write(JSON.stringify(fn({host:'flow.google.com',accounts:['studio@example.invalid']})));
+"""
+        for drift in ({},{'pill':'🍌 Nano Banana 2.1 crop_9_16 x1'},
+                {'pill':'🍌 Nano Banana 2.1 crop_16_9 x2'}, {'duplicate':True},
+                {'account':'other@example.invalid'},{'obstructed':True},
+                {'overlay':True},{'settings':True},{'host':'example.invalid'}):
+            result=subprocess.run(['node','-e',harness],input=json.dumps({'js':t4.STILL_CLOSED_JS}|drift),
+                text=True,capture_output=True,check=True)
+            self.assertEqual(json.loads(result.stdout)['ready'],not bool(drift),drift)
 
     def test_scope_and_exact_bytes(self):
         for mode in ('still','video'):
@@ -395,10 +483,13 @@ class Guards(unittest.TestCase):
         page.screenshot.side_effect=lambda *,path:Path(path).write_bytes(b'diagnostic')
         raw=self.valid_raw('still')
         def evaluate(script,*args):
+            if script==t4.OPEN_ACCOUNT_JS:return True
+            if script==t4.STILL_CLOSED_JS:return dict(ready=True,target=dict(x=100,y=200))
             if script==t4.PROMPT_JS:return text[0]
             if script==t4.ATTACHED_JS:return [data_uri(ref,(160,90))]
             if script==t4.p1.STILL_EVIDENCE_JS:
                 return raw if not args or args[0] is None else dict(ready=True,target=dict(x=100,y=200))
+            if script.startswith('() => { for (const b'):return None
             raise AssertionError('unexpected browser transport')
         page.evaluate.side_effect=evaluate
         def fetch(page,dest,before,**kwargs):
@@ -413,6 +504,7 @@ class Guards(unittest.TestCase):
                     (t4.p1,'DEFAULT_NAS_MEDIA',media),(t4,'STYLE_SHA',t4.p1.sha256_file(ref))]:
                 stack.enter_context(patch.object(owner,name,value if name in ('DEFAULT_NAS_MEDIA','STYLE_SHA') else Mock(return_value=value)))
             stack.enter_context(patch.object(t4.p1,'SharedFlowAccounting',side_effect=lambda:factory(self.state/'shared')))
+            stack.enter_context(patch.object(t4.p1,'_open_settings_trigger_if_needed',return_value=True))
             stack.enter_context(patch.object(t4.p1,'read_live_balance',return_value=5000))
             stack.enter_context(patch.object(t4.p1,'verify_account_list',return_value='offline-account-digest'))
             stack.enter_context(patch.object(t4.p1,'open_flow_page',return_value=page))
@@ -516,7 +608,7 @@ class Guards(unittest.TestCase):
              patch.object(t4,'cutoff'), \
              patch.object(t4.p1,'read_live_balance',return_value=5000), \
              patch.object(t4.p1,'read_live_still_evidence',return_value=raw), \
-             patch.object(t4.p1,'_read_and_validate_live_still_evidence',return_value=(raw,raw)):
+             patch.object(t4,'still_ready',return_value=(raw,raw,dict(ready=True,target=dict(x=100,y=200)))):
             with self.assertRaises(TimeoutError): t4.create(page,acct,self.board,'still',self.state,maker='macbook-2')
             self.assertTrue((self.state/'still_t4.intent.json').exists())
             with self.assertRaises(t4.GuardError): t4.create(page,acct,self.board,'still',self.state,maker='macbook-2')
@@ -535,7 +627,7 @@ class Guards(unittest.TestCase):
         with t4.p1.SharedFlowAccounting(self.state/'shared') as acct, \
              patch.object(t4,'cutoff'), \
              patch.object(t4.p1,'read_live_balance',return_value=5000), \
-             patch.object(t4.p1,'_read_and_validate_live_still_evidence',side_effect=t4.GuardError('price changed')):
+             patch.object(t4,'still_ready',side_effect=t4.GuardError('price changed')):
             with self.assertRaises(t4.GuardError): t4.create(page,acct,self.board,'still',self.state,maker='macbook-2')
         page.mouse.click.assert_not_called()
         self.assertFalse((self.state/'still_t4.intent.json').exists())
@@ -683,7 +775,7 @@ class Guards(unittest.TestCase):
         page.evaluate.side_effect = lambda script, *a: self.board['row']['still']['prompt']
         with t4.p1.SharedFlowAccounting(self.state/'shared') as acct, patch.object(t4, 'cutoff'), \
              patch.object(t4.p1, 'read_live_balance', return_value=5000), \
-             patch.object(t4.p1, '_read_and_validate_live_still_evidence', return_value=(raw, raw)), \
+             patch.object(t4, 'still_ready', return_value=(raw,raw,dict(ready=True,target=dict(x=100,y=200)))), \
              patch.object(t4, 'attached_identity', side_effect=t4.GuardError('sunny window')):
             with self.assertRaises(t4.GuardError):
                 t4.create(page, acct, self.board, 'still', self.state, maker='gemini')
