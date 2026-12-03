@@ -2,6 +2,7 @@
 import copy
 import importlib.util
 import json
+import subprocess
 from pathlib import Path
 import tempfile
 import unittest
@@ -21,12 +22,161 @@ class Guards(unittest.TestCase):
         self.state = Path(self.tmp.name)
         self.frame = self.state / Path(self.board['row']['still']['file']).name
         self.frame.write_bytes(b'fake reviewed still')
+        self.board['row']['still']['file'] = str(self.frame)
+        self.state_patch = patch.object(t4, 'STATE', self.state)
+        self.state_patch.start()
+        self.addCleanup(self.state_patch.stop)
         self.approval = self.state / 'pass.json'
         self.pass_data = dict(status='PASS', kind='still', row_id=t4.ROW, take=4,
             board_sha256=t4.BOARD_SHA, sha256=t4.p1.sha256_file(self.frame),
             maker='codex', reviewer='gemini', ref='independent desk review',
             acceptance={str(i): 'PASS' for i in range(1,9)})
         self.approval.write_text(json.dumps(self.pass_data))
+        (self.state/'still_t4.receipt.json').write_text(json.dumps(dict(
+            mode='still', take=4, row_id=t4.ROW, maker='codex', sha256=self.pass_data['sha256'])))
+
+    def test_receipt_identity_and_canonical_path(self):
+        receipt = self.state/'still_t4.receipt.json'
+        data = json.loads(receipt.read_text())
+        for key, value in [('maker', 'gemini'), ('sha256', 'bad'), ('mode', 'video')]:
+            receipt.write_text(json.dumps(data | {key: value}))
+            with self.assertRaises(t4.GuardError):
+                t4.still_pass(self.board, self.frame, self.approval)
+        receipt.write_text(json.dumps(data))
+        elsewhere = self.state/'other'/self.frame.name
+        elsewhere.parent.mkdir(); elsewhere.write_bytes(self.frame.read_bytes())
+        with self.assertRaises(t4.GuardError): t4.still_pass(self.board, elsewhere, self.approval)
+        receipt.write_text(json.dumps(data | {'maker': 'claudecode'}))
+        self.approval.write_text(json.dumps(self.pass_data | {'maker': 'claudecode', 'reviewer': 'claude'}))
+        with self.assertRaises(t4.GuardError): t4.still_pass(self.board, self.frame, self.approval)
+        # Honest fallback attribution is accepted; no hardcoded Codex producer.
+        receipt.write_text(json.dumps(data | {'maker': 'gemini'}))
+        self.approval.write_text(json.dumps(self.pass_data | {'maker': 'gemini', 'reviewer': 'claude'}))
+        t4.still_pass(self.board, self.frame, self.approval)
+
+    def test_archive_first_use_requires_mounted_parent(self):
+        archive = self.state/'clips'/'archive_v01_retake3'
+        archive.parent.mkdir()
+        visits = []
+        def verify(path):
+            self.assertTrue(path.is_dir())
+            visits.append(path)
+        with patch.object(t4.p1, 'verify_nas_archive_mounted', side_effect=verify):
+            t4.prepare_archive(archive)
+        self.assertEqual(visits, [archive.parent, archive])
+        absent = self.state/'unmounted'/'archive'
+        with patch.object(t4.p1, 'verify_nas_archive_mounted', side_effect=t4.GuardError('not mounted')):
+            with self.assertRaises(t4.GuardError): t4.prepare_archive(absent)
+        self.assertFalse(absent.parent.exists())
+
+    def test_recover_torn_intent_and_partial_outputs_readonly(self):
+        archive = self.state/'archive'; archive.mkdir()
+        video = archive/'video.mp4'
+        self.board['row']['video']['archive'] = str(archive)
+        self.board['row']['video']['file'] = video.name
+        intent = self.state/'video_t4.intent.json'; intent.write_bytes(b'{')
+        raw = archive/'P06_06a_origin_fifth_edition_t4_download.mp4'; raw.write_bytes(b'partial')
+        armed = self.frame.with_suffix('.armed.png'); armed.write_bytes(b'diagnostic')
+        receipt = archive/'video_t4.receipt.json'; receipt.write_bytes(b'\xff')
+        before = {str(p): p.read_bytes() for p in self.state.rglob('*') if p.is_file()}
+        result = t4.recover(self.board)
+        self.assertTrue(result['records'][str(intent)]['corrupt_or_torn'])
+        self.assertTrue(result['records'][str(receipt)]['corrupt_or_torn'])
+        self.assertEqual(result['outputs'][str(raw)], t4.p1.sha256_file(raw))
+        self.assertIn(str(armed), result['outputs'])
+        self.assertFalse(result['resubmit_allowed'])
+        self.assertEqual(before, {str(p): p.read_bytes() for p in self.state.rglob('*') if p.is_file()})
+
+    def test_maker_required_before_any_submission(self):
+        with patch.object(t4, 'runner_pass') as approval:
+            for maker in (None, 'chief', 'invented'):
+                with self.assertRaises(t4.GuardError):
+                    t4.run('still', self.board, None, None, maker=maker)
+            approval.assert_not_called()
+
+    def test_video_preclick_refusal_resolves_but_click_timeout_stays_pending(self):
+        for uncertain in (False, True):
+            state = self.state/str(uncertain); state.mkdir()
+            page = Mock(); count = 0
+            raw = self.valid_raw('video')
+            def evaluate(script, *args):
+                nonlocal count
+                if script == t4.PROMPT_JS: return self.board['row']['video']['prompt']
+                if script == t4.FRAMES_JS:
+                    return dict(frames=True, resolution=['720p'], start=True, end_empty=True)
+                count += 1
+                return dict(ready=uncertain or count == 1, target=dict(x=100,y=200))
+            page.evaluate.side_effect = evaluate
+            page.mouse.click.side_effect = TimeoutError('uncertain')
+            with t4.p1.SharedFlowAccounting(state/'shared') as acct, \
+                 patch.object(t4, 'cutoff'), \
+                 patch.object(t4, 'still_pass', return_value='digest'), \
+                 patch.object(t4.p1, 'read_live_balance', return_value=5000), \
+                 patch.object(t4.p1, 'read_live_evidence', return_value=raw), \
+                 patch.object(t4.p1, '_read_and_validate_live_evidence', return_value=(raw,raw)):
+                with self.assertRaises(TimeoutError if uncertain else t4.GuardError):
+                    t4.create(page, acct, self.board, 'video', state, maker='macbook', frame=self.frame)
+                snapshot = acct.snapshot()
+                self.assertEqual(snapshot['pending'], uncertain)
+                self.assertEqual(snapshot['reservations'][t4.RESERVATION]['active'], uncertain)
+                self.assertEqual(page.mouse.click.call_count, int(uncertain))
+                self.assertTrue((state/'video_t4.intent.json').exists())
+                self.assertEqual((state/'video_t4.not_submitted.json').exists(), not uncertain)
+                with self.assertRaises(t4.GuardError):
+                    t4.create(page, acct, self.board, 'video', state, maker='macbook')
+                self.assertEqual(page.mouse.click.call_count, int(uncertain))
+
+    def test_deterministic_refusal_preserves_intended_existing_reservation(self):
+        page = Mock(); raw = self.valid_raw('still'); count = 0
+        def evaluate(script, *args):
+            nonlocal count
+            if script == t4.PROMPT_JS: return self.board['row']['still']['prompt']
+            count += 1
+            return dict(ready=count == 1, target=dict(x=100,y=200))
+        page.evaluate.side_effect = evaluate
+        with t4.p1.SharedFlowAccounting(self.state/'shared') as acct, \
+             patch.object(t4, 'cutoff'), \
+             patch.object(t4.p1, 'read_live_balance', return_value=5000), \
+             patch.object(t4.p1, 'read_live_still_evidence', return_value=raw), \
+             patch.object(t4.p1, '_read_and_validate_live_still_evidence', return_value=(raw,raw)):
+            acct.reserve(t4.RESERVATION, 'HOS:013', 100, live=5000, floor=3000)
+            with self.assertRaises(t4.GuardError):
+                t4.create(page, acct, self.board, 'still', self.state, maker='macbook')
+            self.assertTrue(acct.snapshot()['reservations'][t4.RESERVATION]['active'])
+            self.assertEqual(acct.snapshot()['liability'], 100)
+        page.mouse.click.assert_not_called()
+
+    def test_runner_pins_real_git_ancestry_and_transitive_dependencies(self):
+        repo = self.state/'repo'; repo.mkdir()
+        here = repo/'film'; here.mkdir()
+        files = ['film/_mint_flow_v01_retake3.py', 'film/_mint_flow_v01_pass1.py',
+            '04_Audio/tools/orbit_flow_veo_ui.py', '04_Audio/tools/orbit_gemini_veo.py',
+            '02_Video-Projects/004_Whats-Really-Inside-An-Atom/10_Shorts/_mint_covers_live_v02_stills_cdp.py',
+            '02_Video-Projects/006_Trees-Are-Made-Of-Air/07_Edit-Project/_flow_still_v01.py']
+        def git(*args):
+            return subprocess.check_output(['git', '-c', 'user.name=Fixture', '-c',
+                'user.email=fixture', *args], cwd=repo, stderr=subprocess.PIPE).decode().strip()
+        git('init', '-q')
+        for rel in files:
+            path = repo/rel; path.parent.mkdir(parents=True, exist_ok=True); path.write_text(rel)
+        git('add', '.'); git('commit', '-qm', 'reviewed fixture')
+        commit = git('rev-parse', 'HEAD'); git('update-ref', 'refs/remotes/origin/main', commit)
+        approval = self.state/'runner-pass.json'
+        data = dict(status='PASS', kind='runner', reviewer='gemini',
+                    board_sha256=t4.BOARD_SHA, ref='independent fixture', commit=commit)
+        approval.write_text(json.dumps(data))
+        with patch.object(t4, 'HERE', here), patch.object(t4.p1, 'repo_root_from', return_value=repo):
+            t4.runner_pass(approval)
+            for rel in files:
+                path = repo/rel; original = path.read_bytes(); path.write_bytes(original+b'drift')
+                with self.assertRaisesRegex(t4.GuardError, 'unreviewed runner dependency'):
+                    t4.runner_pass(approval)
+                path.write_bytes(original)
+            approval.write_text(json.dumps(data | {'commit': '0'*40}))
+            with self.assertRaisesRegex(t4.GuardError, 'unavailable or not merged'):
+                t4.runner_pass(approval)
+            approval.write_text(json.dumps(data | {'reviewer': 'codex'}))
+            with self.assertRaises(t4.GuardError): t4.runner_pass(approval)
 
     def test_scope_and_exact_bytes(self):
         for mode in ('still','video'):
@@ -53,7 +203,7 @@ class Guards(unittest.TestCase):
 
     def test_cutoff(self):
         t4.cutoff(datetime(2026,12,4,23,59,59,tzinfo=timezone.utc))
-        for when in (t4.CUTOFF, datetime(2026,12,6,tzinfo=timezone.utc)):
+        for when in (datetime(2026,12,4), t4.CUTOFF, datetime(2026,12,6,tzinfo=timezone.utc)):
             with self.assertRaises(t4.GuardError): t4.cutoff(when)
 
     def test_frames_settings(self):
@@ -122,16 +272,16 @@ class Guards(unittest.TestCase):
              patch.object(t4.p1,'read_live_balance',return_value=5000), \
              patch.object(t4.p1,'read_live_still_evidence',return_value=raw), \
              patch.object(t4.p1,'_read_and_validate_live_still_evidence',return_value=(raw,raw)):
-            with self.assertRaises(TimeoutError): t4.create(page,acct,self.board,'still',self.state)
+            with self.assertRaises(TimeoutError): t4.create(page,acct,self.board,'still',self.state,maker='macbook')
             self.assertTrue((self.state/'still_t4.intent.json').exists())
-            with self.assertRaises(t4.GuardError): t4.create(page,acct,self.board,'still',self.state)
+            with self.assertRaises(t4.GuardError): t4.create(page,acct,self.board,'still',self.state,maker='macbook')
         self.assertEqual(page.mouse.click.call_count,1)
 
     def test_video_guard_cannot_click_without_still_pass(self):
         page=Mock()
         with t4.p1.SharedFlowAccounting(self.state/'shared') as acct, patch.object(t4,'cutoff'):
             with self.assertRaises(t4.GuardError):
-                t4.create(page,acct,self.board,'video',self.state,frame=self.frame,approval=None)
+                t4.create(page,acct,self.board,'video',self.state,maker='macbook',frame=self.frame,approval=None)
         page.mouse.click.assert_not_called()
         self.assertFalse((self.state/'video_t4.intent.json').exists())
 
@@ -141,13 +291,13 @@ class Guards(unittest.TestCase):
              patch.object(t4,'cutoff'), \
              patch.object(t4.p1,'read_live_balance',return_value=5000), \
              patch.object(t4.p1,'read_live_still_evidence',side_effect=t4.GuardError('price changed')):
-            with self.assertRaises(t4.GuardError): t4.create(page,acct,self.board,'still',self.state)
+            with self.assertRaises(t4.GuardError): t4.create(page,acct,self.board,'still',self.state,maker='macbook')
         page.mouse.click.assert_not_called()
         self.assertFalse((self.state/'still_t4.intent.json').exists())
 
     def test_no_arm_without_independent_runner_review(self):
         with self.assertRaises(t4.GuardError): t4.runner_pass(None)
         with patch.dict('os.environ',{},clear=True):
-            with self.assertRaises(t4.GuardError): t4.run('still',self.board,None,None)
+            with self.assertRaises(t4.GuardError): t4.run('still',self.board,None,None,maker='macbook')
 
 if __name__=='__main__': unittest.main()
