@@ -1,0 +1,239 @@
+{
+  "job": "J4657",
+  "parent_job": "J4653",
+  "authority_ref": "7393186293",
+  "target_charge": "HOS:013:P04:12_lyell_hooker_bundle:t3",
+  "inspected_by": "gemini",
+  "captured_utc": "2026-12-03T21:53:56.651Z",
+  "read_only_confirmed": true,
+  "actions_taken": {
+    "create_clicked": false,
+    "purchase_or_account_change": false,
+    "new_signin": false,
+    "ledger_mutated": false,
+    "browser_mode": "existing signed-in CDP :9222, single existing flow.google.com tab reused under shared writer.lock and restored to https://flow.google.com/?pli=1",
+    "tabs_after_restore": [
+      "https://flow.google.com/?pli=1",
+      "https://studio.youtube.com/video/FY9D-R2ORPo/edit"
+    ]
+  },
+  "account": {
+    "role": "the studio Ultra account",
+    "account_sha256": "81a01c9d841483f444008cd69e98b26019e032ed75b5e33e17409a76c6525ce9",
+    "account_verified": true,
+    "pii_redacted": true
+  },
+  "unchanged_local_hashes": {
+    "account_sha256": "7a3c5c82e7df714402229bf889426f4dda1cfb0468e6c21e80872e36d0ce5a60",
+    "spend_sha256": "2aed5599c9c0ed49a9314b0347a575a27941b8705dd44b3744581e432d19b8ab",
+    "runner_sha256": "5ed943a0341c2952baad79d9b4d7955cf7efe9e34a72e753b363ad3f9d3d5f43",
+    "matches_j4653_applied_json": true
+  },
+  "provider_summary": {
+    "source_url": "https://one.google.com/ai/activity?utm_source=flow&utm_medium=web&utm_campaign=flow_ai_credits_page&g1_landing_page=0",
+    "support_doc_url": "https://support.google.com/flow/answer/16526234?hl=en-GB",
+    "browser_timezone": "Europe/London",
+    "utc_offset_minutes": 0,
+    "flow_account_picker_text": "22,500 Google Flow credits; Resets on 12 Dec at 19:13",
+    "activity_page_header": {
+      "plan_note": "25,000 Google Flow credits are included as part of your Google AI plan and refresh monthly. You'll also receive an additional 50 Google Flow credits daily.",
+      "google_flow_credits_displayed": 22500,
+      "daily_credits_note": "50 daily Flow credits remaining. These are used first and reset daily.",
+      "ai_credits_displayed": 0,
+      "total_activity_rows": 2570
+    },
+    "support_doc_excerpt": "With or without a subscription, you receive 50 Google Flow credits per day."
+  },
+  "provider_activity_pages": [
+    {
+      "page": 1,
+      "range": "1-10 of 2570",
+      "captured_utc": "2026-12-03T21:53:56.651Z",
+      "rows": [
+        {"date_london_utc": "2 Dec 2026, 11:49:51", "iso_utc": "2026-12-02T11:49:51Z", "category": "Google Flow credits", "amount": -100},
+        {"date_london_utc": "29 Nov 2026, 14:46:35", "iso_utc": "2026-11-29T14:46:35Z", "category": "Google Flow credits", "amount": -100},
+        {"date_london_utc": "26 Nov 2026, 02:04:16", "iso_utc": "2026-11-26T02:04:16Z", "category": "Google Flow credits", "amount": -100},
+        {"date_london_utc": "25 Nov 2026, 22:29:03", "iso_utc": "2026-11-25T22:29:03Z", "category": "Google Flow credits", "amount": -100},
+        {"date_london_utc": "25 Nov 2026, 22:26:55", "iso_utc": "2026-11-25T22:26:55Z", "category": "Google Flow credits", "amount": -100},
+        {"date_london_utc": "25 Nov 2026, 22:24:32", "iso_utc": "2026-11-25T22:24:32Z", "category": "Google Flow credits", "amount": -100},
+        {"date_london_utc": "25 Nov 2026, 22:22:10", "iso_utc": "2026-11-25T22:22:10Z", "category": "Google Flow credits", "amount": -100},
+        {"date_london_utc": "25 Nov 2026, 22:19:45", "iso_utc": "2026-11-25T22:19:45Z", "category": "Google Flow credits", "amount": -100},
+        {"date_london_utc": "25 Nov 2026, 22:17:29", "iso_utc": "2026-11-25T22:17:29Z", "category": "Google Flow credits", "amount": -100},
+        {"date_london_utc": "25 Nov 2026, 22:15:04", "iso_utc": "2026-11-25T22:15:04Z", "category": "Google Flow credits", "amount": -100}
+      ]
+    },
+    {
+      "page": 2,
+      "range": "11-20 of 2570",
+      "captured_utc": "2026-12-03T21:54:15.842Z",
+      "rows": [
+        {"date_london_utc": "25 Nov 2026, 22:12:42", "iso_utc": "2026-11-25T22:12:42Z", "category": "Google Flow credits", "amount": -100},
+        {"date_london_utc": "19 Nov 2026, 19:57:05", "iso_utc": "2026-11-19T19:57:05Z", "category": "Google Flow credits", "amount": -100},
+        {"date_london_utc": "19 Nov 2026, 19:39:31", "iso_utc": "2026-11-19T19:39:31Z", "category": "Google Flow credits", "amount": -100},
+        {"date_london_utc": "19 Nov 2026, 19:37:20", "iso_utc": "2026-11-19T19:37:20Z", "category": "Google Flow credits", "amount": -100},
+        {"date_london_utc": "19 Nov 2026, 19:34:59", "iso_utc": "2026-11-19T19:34:59Z", "category": "Google Flow credits", "amount": -100},
+        {"date_london_utc": "19 Nov 2026, 19:32:33", "iso_utc": "2026-11-19T19:32:33Z", "category": "Google Flow credits", "amount": -100},
+        {"date_london_utc": "19 Nov 2026, 19:30:06", "iso_utc": "2026-11-19T19:30:06Z", "category": "Google Flow credits", "amount": -100},
+        {"date_london_utc": "19 Nov 2026, 18:46:46", "iso_utc": "2026-11-19T18:46:46Z", "category": "Google Flow credits", "amount": -100},
+        {"date_london_utc": "19 Nov 2026, 18:44:23", "iso_utc": "2026-11-19T18:44:23Z", "category": "Google Flow credits", "amount": -100},
+        {"date_london_utc": "19 Nov 2026, 18:42:01", "iso_utc": "2026-11-19T18:42:01Z", "category": "Google Flow credits", "amount": -100}
+      ]
+    }
+  ],
+  "take_to_provider_mapping_25nov_to_2dec": [
+    {
+      "charge": "HOS:013:P01:03a_unlabelled_birds:t2",
+      "ledger_read_line": 1026,
+      "ledger_before_at": "2026-11-25T22:11:33Z",
+      "ledger_before_ui": 23450,
+      "provider_at": "2026-11-25T22:12:42Z",
+      "latency_s": 69,
+      "provider_amount": -100,
+      "pool_breakdown_after": {"monthly": 23350, "daily": 0, "displayed": 23350}
+    },
+    {
+      "charge": "HOS:013:P01:07_darwin_1837_desk:t2",
+      "ledger_read_line": 1028,
+      "ledger_before_at": "2026-11-25T22:13:58Z",
+      "ledger_before_ui": 23350,
+      "provider_at": "2026-11-25T22:15:04Z",
+      "latency_s": 66,
+      "provider_amount": -100,
+      "pool_breakdown_after": {"monthly": 23250, "daily": 0, "displayed": 23250}
+    },
+    {
+      "charge": "HOS:013:P03:02a_malthus_lamplight:t2",
+      "ledger_read_line": 1030,
+      "ledger_before_at": "2026-11-25T22:16:19Z",
+      "ledger_before_ui": 23250,
+      "provider_at": "2026-11-25T22:17:29Z",
+      "latency_s": 70,
+      "provider_amount": -100,
+      "pool_breakdown_after": {"monthly": 23150, "daily": 0, "displayed": 23150}
+    },
+    {
+      "charge": "HOS:013:P03:05a_chicks_deep_beaks:t2",
+      "ledger_read_line": 1032,
+      "ledger_before_at": "2026-11-25T22:18:42Z",
+      "ledger_before_ui": 23150,
+      "provider_at": "2026-11-25T22:19:45Z",
+      "latency_s": 63,
+      "provider_amount": -100,
+      "pool_breakdown_after": {"monthly": 23050, "daily": 0, "displayed": 23050}
+    },
+    {
+      "charge": "HOS:013:P04:10_fairness_25_june:t2",
+      "ledger_read_line": 1034,
+      "ledger_before_at": "2026-11-25T22:21:06Z",
+      "ledger_before_ui": 23050,
+      "provider_at": "2026-11-25T22:22:10Z",
+      "latency_s": 64,
+      "provider_amount": -100,
+      "pool_breakdown_after": {"monthly": 22950, "daily": 0, "displayed": 22950}
+    },
+    {
+      "charge": "HOS:013:P04:12_lyell_hooker_bundle:t2",
+      "ledger_read_line": 1036,
+      "ledger_before_at": "2026-11-25T22:23:23Z",
+      "ledger_before_ui": 22950,
+      "provider_at": "2026-11-25T22:24:32Z",
+      "latency_s": 69,
+      "provider_amount": -100,
+      "pool_breakdown_after": {"monthly": 22850, "daily": 0, "displayed": 22850}
+    },
+    {
+      "charge": "HOS:013:P05:05a_darwin_writes_origin:t2",
+      "ledger_read_line": 1038,
+      "ledger_before_at": "2026-11-25T22:25:44Z",
+      "ledger_before_ui": 22850,
+      "provider_at": "2026-11-25T22:26:55Z",
+      "latency_s": 71,
+      "provider_amount": -100,
+      "pool_breakdown_after": {"monthly": 22750, "daily": 0, "displayed": 22750}
+    },
+    {
+      "charge": "HOS:013:P06:06a_origin_fifth_edition:t2",
+      "ledger_read_line": 1040,
+      "ledger_before_at": "2026-11-25T22:27:57Z",
+      "ledger_before_ui": 22750,
+      "provider_at": "2026-11-25T22:29:03Z",
+      "latency_s": 66,
+      "provider_amount": -100,
+      "pool_breakdown_after": {"monthly": 22650, "daily": 0, "displayed": 22650}
+    },
+    {
+      "charge": "HOS:013:P04:12_lyell_hooker_bundle:t3",
+      "target": true,
+      "account_lines": [398, 399],
+      "ledger_read_line": 1042,
+      "ledger_spend_line": 1043,
+      "ledger_before_at": "2026-11-26T02:03:05Z",
+      "ledger_before_ui": 22650,
+      "provider_at": "2026-11-26T02:04:16Z",
+      "latency_s": 71,
+      "provider_amount": -100,
+      "intervening_provider_rows_before_29nov": [],
+      "pool_breakdown_after_debit": {"monthly": 22550, "daily": 0, "displayed": 22550},
+      "next_observed_read": {
+        "ledger_line": 1062,
+        "at": "2026-11-28T08:30:23Z",
+        "by": "mini-daily",
+        "displayed_ui": 22600,
+        "pool_breakdown": {"monthly": 22550, "daily": 50, "displayed": 22600},
+        "explanation": "Daily 50 Flow credits refreshed between 26 Nov 02:04Z and 28 Nov 08:30Z; combined UI balance rose +50 from 22,550 to 22,600. No refund occurred."
+      }
+    },
+    {
+      "charge": "HOS:013:P06:06a_origin_fifth_edition:t3",
+      "related_variance_preserved": true,
+      "account_lines": [400, 401, 402],
+      "ledger_read_line": 1072,
+      "ledger_before_at": "2026-11-29T14:45:31Z",
+      "ledger_before_ui": 22600,
+      "provider_at": "2026-11-29T14:46:35Z",
+      "latency_s": 64,
+      "provider_amount": -100,
+      "immediate_post_read_ui": 22500,
+      "immediate_post_read_at": "2026-11-29T14:46:48Z",
+      "pool_breakdown_after_debit": {"monthly": 22500, "daily": 0, "displayed": 22500},
+      "next_daily_read": {
+        "ledger_line": 1077,
+        "at": "2026-11-30T08:30:23Z",
+        "displayed_ui": 22550,
+        "pool_breakdown": {"monthly": 22500, "daily": 50, "displayed": 22550}
+      }
+    },
+    {
+      "charge": "OWB:064:J4402",
+      "ledger_read_line": 1109,
+      "ledger_before_at": "2026-12-02T11:47:45Z",
+      "ledger_before_ui": 22550,
+      "provider_at": "2026-12-02T11:49:51Z",
+      "latency_s": 126,
+      "provider_amount": -100,
+      "immediate_post_read_ui": 22450,
+      "immediate_post_read_at": "2026-12-02T11:52:09Z",
+      "pool_breakdown_after_debit": {"monthly": 22450, "daily": 0, "displayed": 22450},
+      "live_read_2026_12_03": {
+        "captured_utc": "2026-12-03T21:53:56.651Z",
+        "displayed_ui": 22500,
+        "daily_remaining_reported_by_provider": 50,
+        "implied_monthly_remaining": 22450
+      }
+    }
+  ],
+  "related_variances": {
+    "HOS:013:P06:06a_origin_fifth_edition:t3": {
+      "status": "preserved_untouched",
+      "observed_in_provider_history": true,
+      "provider_row": "29 Nov 2026, 14:46:35 | Google Flow credits | -100",
+      "note": "Posted delta 22,600 -> 22,500 at 29 Nov 14:46:48Z; subsequent 30 Nov 08:30Z read of 22,550 reflects the +50 daily Flow credit refresh, not a refund."
+    },
+    "HOS:010:P05:12_clay_callback:t1": {
+      "status": "preserved_untouched",
+      "observed_in_provider_history": false,
+      "note": "11 Nov 2026 is outside the authorised 26-28 Nov inspection window and was not paginated. Local ledger shows 10,890 -> 10,790 at 15:21:00Z followed by 10,840 at 15:31:18Z (+50), matching the same +50 daily Flow credit refresh pattern (also seen 19 Nov 23,400 -> 21 Nov 23,450, 29->30 Nov 22,500 -> 22,550, and 2->3 Dec 22,450 -> 22,500)."
+    }
+  },
+  "verdict": "PROVEN_FULL_100_DEBIT_DAILY_50_REFRESH_EXPLAINS_NET_50_DELTA"
+}
