@@ -30,11 +30,14 @@ Completed on existing video ids only (no re-upload, no reschedule):
   - Both verified on reload: `No, it's not Made for Kids`, `Altered content: Yes`, `Paid promotion: No`, `Allow automatic places: Off`, `Education / Concept overview / England`, `Visibility: Scheduled`, `Related video: None`.
 - **Post-Studio channel audit (`npm run channel:audit -- --write-live`):** `75 videos, 0 errors.`
 
-## Remaining post-public work (wait check-at `2026-12-03T18:05:00Z`)
+## Post-public Studio finish (3 December 2026, J3501, CDP 9460, £0)
 
-Once `wiyfRnsTfTY` is Public (Thu 3 Dec 2026 18:00 UK/UTC):
-- Set `Related video → wiyfRnsTfTY` on `OhdDVA9kWBk` and `9ETHUOUH5-A` (before Fri 4 Dec 11:30 UK) and read back.
-- Verify `T045` Title+Thumbnail Test & Compare transitions from `Ineligible` to `Running` on `wiyfRnsTfTY`.
-- Post and pin the long's open question comment on `wiyfRnsTfTY`.
+Completed after `wiyfRnsTfTY` went Public at `2026-12-03T18:00:20Z` (Chief `J4607` release):
+- **Related video linked & reload-verified on both Shorts (before Fri 4 Dec 11:30 UK):**
+  - `OhdDVA9kWBk` (Private `2026-12-04T11:30:00Z`): `Related video → wiyfRnsTfTY` saved (`metadata_update` HTTP `200`, `20:04:57Z`) and `ignoreCache` reload verified (`20:05:03Z`); Not MFK, Altered Yes, Paid promo No, Frame-0 cover intact.
+  - `9ETHUOUH5-A` (Private `2026-12-05T11:30:00Z`): `Related video → wiyfRnsTfTY` saved (`metadata_update` HTTP `200`, `20:05:17Z`) and `ignoreCache` reload verified (`20:05:23Z`); Not MFK, Altered Yes, Paid promo No, Frame-0 cover intact.
+- **Title+Thumbnail Test & Compare verified Running (`T052`):** `experimentId=1`, `CREATOR_EXPERIMENT_STATE_STARTED` at `2026-12-03T18:00:25Z` (`13 days 21 hours` remaining at `20:07Z`; Arm 1 *How Isaac Newton Proved Gravity Using the Moon* + `IT MISSES` vs Arm 2 *Why Doesn't the Moon Fall to Earth?* + `ONE APPLE`). Logged as `T052` in OWB PR #1691 (replacing closed PR #1350's `T045`).
+- **Open question comment posted & Studio-pinned on `wiyfRnsTfTY`:** `UgxZT4kElTNcvAagXtF4AaABAg` created via `update-pinned-comment.ts --create` (added to `00_Brand/Channel-Setup/PINNED_COMMENTS.json`) and pinned in Studio (`perform_comment_action` HTTP `200`, `STATUS_SUCCEEDED`, `FEEDBACK_PIN`, badge `"Pinned by @HistoryOfScienceYT"`).
+- **Post-Studio checks:** `API_DIFF_VIDEOS={}`, `API_DIFF_CAPTIONS=False`; `npm run channel:audit -- --write-live` PASS (`83 videos, 0 errors`, 48 public). Receipt: `POST_PUBLIC_READBACK_J3501.json`.
 
 API receipts and readbacks sit beside this note and in each Short's package. Raw upload logs remain in the Mini job logs. £0; no generation or credit spend.
