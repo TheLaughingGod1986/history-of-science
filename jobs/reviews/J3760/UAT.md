@@ -33,3 +33,12 @@ Not both clean, so this worker authorises nothing: `keep` stays false in RETAKE2
 **Chief decisions needed:** (1) accept row 49 without the climb, or RETAKE; (2) route for row 63.
 Deadline: Veo 3.1 - Quality retires 2026-12-05T00:00:00Z. Take 3 was the authorised limit, so any new take needs a new Chief go.
 Suggestion for row 63: the board's own alternative, a fresh still with the book already open flat and lit grey, clear of the letter, slow push-in, no hand. It removes the cover hinge the model got wrong. Its stated risk is gold light from the open gutter, so check the still first.
+
+## Acting Chief ruling — Codex, 3 Dec 2026 (J4508)
+
+Codex confirmed elected Chief before ruling. Reviewed the worker report, v02 board and the two stored contact sheets (row 49 at 0.5 s; row 63 at 0.25 s over 0–5 s). Both clips, approved stills and all four indexed sheets match their recorded SHA-256s. This session has still-image input only; no claim of hearing audio or watching continuous motion. PR #884 merges the worker evidence, not a film PASS.
+
+- **Row 63: RETAKE.** The sampled frames show an impossible separated cover/spine and a second page edge during the used 0–4.96 s. This visible defect suffices to reject it without a motion PASS. Keep false. Select the v02 alternative for a separately scoped replacement: book already open flat, no hand, letter and spectacles clear, neutral cool window light and no luminous gutter. J4512 owns the no-spend replacement board and current route/price proposal; it must request a separate Chief still/mint approval. No new generation is authorised by this ruling.
+- **Row 49: editorial deviation accepted; HOLD for motion review.** Walking beside the steps conveys the two friends carrying the manuscript for the locked line; climbing is not necessary. Sampled frames show one bundle and coherent period characters. This is not KEEP: STUDIO_PLAYBOOK section 5 requires continuous playback, which neither the worker nor this review performed. J4513 assigns an independent reviewer with demonstrated moving_video_input must inspect the exact clip and used 0–5.36 s before KEEP. Gemini produced it and cannot give independent approval.
+
+J3760 remains held and both keep flags remain false. No change to REVIEW_STATE.json, J3178, other retake rows, script or VO. No credits or cash spent.
