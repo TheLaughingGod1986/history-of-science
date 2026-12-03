@@ -1,0 +1,80 @@
+{
+  "stem": "hos_011_s02_vo_v01",
+  "voice": "Ben Orbit Narrator",
+  "voice_id": "kDch6ACCIpqgQ0NsU9kk",
+  "model_id": "eleven_v3",
+  "settings": {
+    "stability": 0.34,
+    "similarity_boost": 0.78,
+    "style": 0.42,
+    "speed": 1.04,
+    "use_speaker_boost": true
+  },
+  "orders": [
+    "J3740 HOS PR790"
+  ],
+  "retake_of": null,
+  "chapters": [
+    {
+      "title": "take",
+      "chars": 244,
+      "duration_s": 18.24
+    }
+  ],
+  "gap_s": 0.7,
+  "spoken_chars": 244,
+  "words": 40,
+  "duration_s": 18.24,
+  "loudness": {
+    "lufs_integrated": -19.8,
+    "mean_volume_db": -22.9,
+    "max_volume_db": -3.9
+  },
+  "sha256_mp3": "7182ca08121698ecbb37adc1cf498b76d913a7e1d710985226a3826d01d50bd0",
+  "scribe": {
+    "transcript": "Boston's monument to ether names no discoverer. A Georgia doctor used ether in 1842 without publishing. Four years later, a Boston dentist proved it in public. Four men claimed the credit. The fight ran 20 years, which is why",
+    "script_words": 41,
+    "scribe_words": 39,
+    "match_rate_pct": 90.24,
+    "exact_match": false,
+    "mismatches": [
+      {
+        "op": "replace",
+        "script": [
+          "eighteen",
+          "forty",
+          "two"
+        ],
+        "scribe": [
+          "1842"
+        ]
+      },
+      {
+        "op": "replace",
+        "script": [
+          "twenty"
+        ],
+        "scribe": [
+          "20"
+        ]
+      }
+    ]
+  },
+  "vo_check": "REVIEW",
+  "credits": {
+    "before": {
+      "used": 0,
+      "limit": 128179,
+      "remaining": 128179
+    },
+    "after": {
+      "used": 0,
+      "limit": 128179,
+      "remaining": 128179
+    },
+    "counter_delta": 0
+  },
+  "text": "Boston's monument to ether names no discoverer. A Georgia doctor used ether in eighteen forty-two without publishing. Four years later, a Boston dentist proved it in public. Four men claimed the credit; the fight ran twenty years, which is why—",
+  "made_at": "2026-11-30T02:00:52+0000",
+  "sha256_wav": "1bb8a0e4015b087458337077070d2db900c7fab1b46f1c8f7a26a8a81b05641a"
+}
