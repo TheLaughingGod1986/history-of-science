@@ -1,0 +1,36 @@
+{
+  "nas_dir": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/009_The-Falling-Moon-Gravity/10_Shorts/J4526/v02",
+  "files": [
+    {
+      "file": "hos_009_s05_astronauts_float_v02.mp4",
+      "local": "1943218bd93ad365dc7b6b947de4a2231975d0ce9d7ed4782ad5280f294f7ca3",
+      "nas": "1943218bd93ad365dc7b6b947de4a2231975d0ce9d7ed4782ad5280f294f7ca3",
+      "match": true
+    },
+    {
+      "file": "stems/vo.wav",
+      "local": "6240e78c05575028f93d5df8197974d08a47c45e2e4e680414e50d8fa62ef9f7",
+      "nas": "6240e78c05575028f93d5df8197974d08a47c45e2e4e680414e50d8fa62ef9f7",
+      "match": true
+    },
+    {
+      "file": "stems/bed.wav",
+      "local": "d91eafaa226ea40d5d1261dde58e4967f898312b18bff4f39ac7d152a67d260c",
+      "nas": "d91eafaa226ea40d5d1261dde58e4967f898312b18bff4f39ac7d152a67d260c",
+      "match": true
+    },
+    {
+      "file": "stems/sfx.wav",
+      "local": "4de1b3921febaa370e09422c2e88f7e5a1ecef0e50b6140a46dd85c7a1b995da",
+      "nas": "4de1b3921febaa370e09422c2e88f7e5a1ecef0e50b6140a46dd85c7a1b995da",
+      "match": true
+    }
+  ],
+  "all_match": true,
+  "v01_retained_sha256": "592aa8e75438065b7ecbaab02ddcedea695c8073b133adfa83d0fa0ec028c2be",
+  "stems_equal_v01": {
+    "vo.wav": true,
+    "bed.wav": true,
+    "sfx.wav": false
+  }
+}
