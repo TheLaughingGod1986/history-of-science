@@ -1059,8 +1059,9 @@ def configure_veo_settings(
     _ensure_create_prompt_mode(page)
 
     # --- Sep 2026 Agent settings drawer (flow.google.com) ---
-    # Skip Agent drawer when non-default aspect/duration/Omni needs prompt popover.
-    if aspect == "16:9" and duration_s == 8 and not is_omni_model(model):
+    # Frames must use the prompt popover even for default aspect/duration: the
+    # Agent drawer locks the model only and never selects Frames.
+    if aspect == "16:9" and duration_s == 8 and not frames_mode and not is_omni_model(model):
         try:
             selected = _lock_veo_in_agent_settings(
                 page, model, allow_omni_1_2=allow_omni
@@ -3273,6 +3274,7 @@ def _generate_clip_once(
     resolution: str = "720p",
     lower_priority: bool = False,
     allow_omni: bool = False,
+    preserve_download: bool = False,
 ) -> dict:
     """One attempt: generate a silent Veo clip via Google Flow Ultra UI.
 
@@ -3493,7 +3495,8 @@ def _generate_clip_once(
         raise RuntimeError(
             f"download too small: {dest} ({dest.stat().st_size if dest.exists() else 0})"
         )
-    veo.strip_audio(dest)
+    if not preserve_download:
+        veo.strip_audio(dest)
     return {
         "seconds": round(time.time() - t0, 1),
         "bytes": dest.stat().st_size,
@@ -3527,6 +3530,7 @@ def generate_clip(
     resolution: str = "720p",
     lower_priority: bool = False,
     allow_omni: bool = False,
+    preserve_download: bool = False,
 ) -> dict:
     """Generate one silent Veo clip via Google Flow Ultra UI (with soft retries)."""
     if create_guard is None:
@@ -3555,6 +3559,7 @@ def generate_clip(
                 resolution=resolution,
                 lower_priority=lower_priority,
                 allow_omni=allow_omni,
+                preserve_download=preserve_download,
             )
         except Exception as e:
             last = e

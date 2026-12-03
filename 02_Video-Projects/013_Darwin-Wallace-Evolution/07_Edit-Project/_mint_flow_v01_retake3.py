@@ -124,10 +124,12 @@ def runner_pass(path):
         require(approved == (repo / rel).read_bytes(), f'unreviewed runner dependency: {rel}')
 
 
-# This deliberately reads untrimmed editor bytes. A missing or ambiguous Slate editor refuses.
-PROMPT_JS = """() => {const e=[...document.querySelectorAll('[data-slate-editor="true"]')]
+# Read untrimmed editor bytes from the observed ProseMirror textbox or legacy Slate.
+# A missing or ambiguous visible editor refuses.
+PROMPT_JS = """() => {const e=[...document.querySelectorAll('[data-slate-editor="true"],[contenteditable="true"][role="textbox"]')]
 .filter(e=>e.getBoundingClientRect().width>80); return e.length===1?e[0].innerText:null;}"""
-# Read only explicit selected controls and labelled composer slots, never gallery thumbnails.
+# Read selected controls, the observed Quality resolution pill, and labelled composer slots.
+# Never infer resolution from a gallery thumbnail or absent resolution radio.
 # Unknown DOM refuses: do not weaken this probe based on a successful attach return value.
 FRAMES_JS = """() => {
  const vis=e=>e.getBoundingClientRect().width>0;
@@ -135,7 +137,7 @@ FRAMES_JS = """() => {
  const slot=name=>[...document.querySelectorAll('button,[role="button"]')].filter(vis).filter(e=>(e.getAttribute('aria-label')||'').trim()===name);
  const start=slot('Start'),end=slot('End');
  return {frames:selected.some(t=>/^(crop_free\\s+)?Frames$/.test(t)),
- resolution:selected.filter(t=>/^\\d+p$/.test(t)),
+ resolution:[...document.querySelectorAll('button[aria-label="Settings trigger"]')].filter(vis).map(e=>(e.innerText||'').match(/Video\\s*·\\s*(\\d+p)\\s*·\\s*8s/)?.[1]).filter(Boolean),
  start:start.length===1 && start[0].querySelectorAll('img').length===1,
  end_empty:end.length===1 && end[0].querySelectorAll('img').length===0};} """
 
@@ -251,7 +253,7 @@ def recover(board):
     """Read-only inventory, including torn records; never repair or resubmit."""
     still, archive, video = paths(board)
     records = {}
-    candidates = list(STATE.glob('*_t4.*.json')) + list(archive.glob('*_t4.receipt.json'))
+    candidates = list(STATE.glob('*_t4.*.json')) + list(archive.glob('*_t4.*.json'))
     for path in candidates:
         try:
             raw = path.read_bytes()
@@ -280,6 +282,37 @@ def dry_run(board):
                 shared_liability=shared['liability'],
                 prerequisites=['independent merged-runner Chief PASS', 'fresh live account/settings/price',
                                'separate hash-pinned non-maker still PASS before video'])
+
+
+def submission_receipt(accounting, mode, maker, record, archive, raw_video):
+    """Persist confirmed submission before post-Create work can fail.
+
+    This is audit evidence only, never a delivered-media receipt or review PASS.
+    Uncertain clicks never reach here and retain the shared PENDING record.
+    """
+    worker(maker)
+    if mode == 'video':
+        charge = accounting.snapshot()['charges'].get(RESERVATION + '_VIDEO')
+        require(charge and charge['status'] in ('CHARGED', 'POSTED'),
+                'submission audit requires confirmed charge')
+        accounting.export_ai_spend(p1.canonical_spend_ledger(), by=maker)
+    downloaded = mode == 'video' and raw_video.is_file()
+    phase = 'downloaded' if downloaded else 'submitted'
+    evidence = dict(kind='submission_audit', mode=mode, maker=maker, take=4,
+        row_id=ROW, record=record, keep=False, delivery_validated=False,
+        phase=phase, raw_sha256=p1.sha256_file(raw_video) if downloaded else None)
+    name = f'{mode}_t4.{phase}.json'
+    local = STATE / name
+    if local.exists():
+        require(json.loads(local.read_text()) == evidence, 'submission audit changed')
+    else:
+        p1.immutable_bytes(local, json.dumps(evidence, indent=2).encode())
+    target = archive / name
+    if target.exists():
+        require(target.read_bytes() == local.read_bytes(), 'archived submission audit changed')
+    else:
+        p1.archive_verified(local, target)
+    return evidence
 
 
 def run(mode, board, runner_approval, approval, *, maker=None):
@@ -322,6 +355,7 @@ def run(mode, board, runner_approval, approval, *, maker=None):
                     require(not records, 'adapter attempted a second Create')
                     record = create(current, accounting, board, mode, STATE, frame=still, approval=approval, maker=maker)
                     records.append(record)
+                    submission_receipt(accounting, mode, maker, record, archive, raw_video)
                 if mode == 'still':
                     ref = p1.DEFAULT_NAS_MEDIA / '04_Generated-Clips/_style_refs/10_mint_jar_v01.jpg'
                     require(ref.is_file(), 'missing mint-jar style reference')
@@ -331,8 +365,10 @@ def run(mode, board, runner_approval, approval, *, maker=None):
                     archive.mkdir(parents=True, exist_ok=True)
                     flow.generate_clip(page, board['row']['video']['prompt'], raw_video,
                         model='Veo 3.1 - Quality', start_frame=still, attempts=1,
-                        duration_s=8, resolution='720p', aspect='16:9', reuse_project=False, create_guard=guard)
+                        duration_s=8, resolution='720p', aspect='16:9', reuse_project=False, create_guard=guard,
+                        preserve_download=True)
                 require(len(records) == 1, 'no verified Create record')
+                submission_receipt(accounting, mode, maker, records[0], archive, raw_video)
                 after = p1.read_live_balance(page)
                 before = records[0]['ui']['balances'][0]
                 require(after == before - (100 if mode == 'video' else 0), 'unexpected post-Create balance')

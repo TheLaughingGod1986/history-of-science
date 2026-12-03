@@ -336,4 +336,93 @@ class Guards(unittest.TestCase):
             approval.write_text(json.dumps(data | {'commit':'f'*40}))
             with self.assertRaises(t4.GuardError): t4.runner_pass(approval)
 
+
+    def test_submission_audit_precedes_delivery_and_preserves_raw(self):
+        archive = self.state / 'archive'
+        archive.mkdir()
+        raw = archive / 'raw.mp4'
+        ledger = self.state / 'spend.jsonl'
+        with t4.p1.SharedFlowAccounting(self.state/'shared') as acct, \
+             patch.object(t4.p1, 'canonical_spend_ledger', return_value=ledger):
+            acct.reserve(t4.RESERVATION,'HOS:013',100,live=5000,floor=3000)
+            acct.intent(t4.RESERVATION+'_VIDEO',t4.RESERVATION,100,live=5000,floor=3000)
+            with self.assertRaises(t4.GuardError):
+                t4.submission_receipt(acct,'video','gemini',{},archive,raw)
+            self.assertFalse((self.state/'video_t4.submitted.json').exists())
+            acct.resolve(t4.RESERVATION+'_VIDEO',submitted=True,evidence={'offline':True})
+            submitted=t4.submission_receipt(acct,'video','gemini',{},archive,raw)
+            self.assertFalse(submitted['delivery_validated'])
+            raw.write_bytes(b'original download including audio')
+            downloaded=t4.submission_receipt(acct,'video','gemini',{},archive,raw)
+            self.assertEqual(downloaded['raw_sha256'],t4.p1.sha256_file(raw))
+            # Repeated audit is idempotent and exports the charge exactly once.
+            t4.submission_receipt(acct,'video','gemini',{},archive,raw)
+            self.assertEqual(len(ledger.read_text().splitlines()),1)
+            self.assertEqual(raw.read_bytes(),b'original download including audio')
+            self.assertTrue((archive/'video_t4.submitted.json').is_file())
+            self.assertTrue((archive/'video_t4.downloaded.json').is_file())
+
+    def test_real_video_adapter_preserves_download_and_guard_once(self):
+        import sys
+        from contextlib import ExitStack
+        repo=t4.p1.repo_root_from(HERE)
+        sys.path.insert(0,str(repo/'04_Audio/tools'))
+        import orbit_flow_veo_ui as flow
+        # Execute generate_clip -> _generate_clip_once -> submit_create. Stub only
+        # browser-facing leaves and download transport: no network or live page.
+        page=Mock()
+        page.url='https://flow.google.com/project/offline-fixture'
+        dest=self.state/'download.mp4'
+        prompt=self.board['row']['video']['prompt']
+        guard=Mock()
+        def download(current, output, **kw):
+            output.write_bytes(b'original audio/video bytes')
+            return 'fixture-media'
+        leaves=dict(_ensure_create_prompt_mode=None,settle_after_nav=None,dismiss_banners=None,
+            ensure_project=page.url,looks_logged_in=True,ensure_agent_session=None,
+            collect_media_ids=set(),configure_veo_settings=None,
+            attach_image_to_prompt=True,_start_frame_present=True,set_prompt=None)
+        with ExitStack() as stack:
+            mocks={name:stack.enter_context(patch.object(flow,name,return_value=value))
+                   for name,value in leaves.items()}
+            stack.enter_context(patch.object(flow,'flow_prompt',side_effect=lambda text,**kw:t4.exact_prompt(self.board,'video',text)))
+            stack.enter_context(patch.object(flow,'wait_and_download_passive',side_effect=download))
+            stack.enter_context(patch.object(flow.veo,'already_done',return_value=True))
+            strip=stack.enter_context(patch.object(flow.veo,'strip_audio'))
+            result=flow.generate_clip(page,prompt,dest,model='Veo 3.1 - Quality',
+                start_frame=self.frame,attempts=1,create_guard=guard,preserve_download=True)
+            guard.assert_called_once_with(page)
+            mocks['set_prompt'].assert_called_once_with(page,prompt)
+            mocks['configure_veo_settings'].assert_called_once_with(page,
+                model='Veo 3.1 - Quality',frames_mode=True,ingredients_mode=False)
+            strip.assert_not_called()
+            self.assertEqual(dest.read_bytes(),b'original audio/video bytes')
+            self.assertEqual(result['media_id'],'fixture-media')
+            # Existing output must refuse before any second guard/download.
+            with self.assertRaises(FileExistsError):
+                flow.generate_clip(page,prompt,dest,model='Veo 3.1 - Quality',
+                    start_frame=self.frame,attempts=1,create_guard=guard,preserve_download=True)
+            guard.assert_called_once()
+
+
+    def test_real_frames_settings_cannot_return_from_agent_drawer(self):
+        import sys
+        from contextlib import ExitStack
+        sys.path.insert(0,str(t4.p1.repo_root_from(HERE)/'04_Audio/tools'))
+        import orbit_flow_veo_ui as flow
+        page=Mock()
+        with ExitStack() as stack:
+            names=('dismiss_banners','_ensure_create_prompt_mode',
+                   '_open_prompt_settings_pill','_select_video_tab',
+                   '_set_video_aspect_and_outputs','_lock_veo_in_agent_settings')
+            mocks={n:stack.enter_context(patch.object(flow,n)) for n in names}
+            stack.enter_context(patch.object(flow,'_select_veo_from_dropdown',return_value='Veo 3.1 - Quality'))
+            flow.configure_veo_settings(page,model='Veo 3.1 - Quality',frames_mode=True)
+            mocks['_lock_veo_in_agent_settings'].assert_not_called()
+            mocks['_open_prompt_settings_pill'].assert_called_once_with(page)
+            mocks['_select_video_tab'].assert_called_once_with(page)
+            mocks['_set_video_aspect_and_outputs'].assert_called_once_with(page,
+                frames_mode=True,ingredients_mode=False,aspect='16:9',duration_s=8,
+                resolution='720p',model='Veo 3.1 - Quality')
+
 if __name__=='__main__': unittest.main()

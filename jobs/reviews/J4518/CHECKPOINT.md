@@ -1,3 +1,30 @@
+# J4518 continuation checkpoint — unfinished, no runner approval
+
+Codex covering, 3 December 2026. Continue from this branch; do not restart from PR 888. This continuation adds code and evidence to checkpoint 94a9f233. J4518 remains unfinished. No request for independent PASS yet; J4516 remains incomplete and J4517 stays locked. No generation, Create, spend, board/prompt/media changes, merge or public publication.
+
+New in this continuation:
+
+- B1: read-only probe of an existing project in the same 9222 Flow tab established actual Quality controls (DOM_PROBE.json). Opened/closed settings only; selected controls were not changed. Quality has no resolution radio: the Settings trigger pill explicitly carries Video / 720p / 8s. FRAMES_JS now requires exactly that pill evidence while retaining selected Frames and Start/empty-End checks and the strict 1280x720 delivery check. Actual current project is Ingredients/9:16/no Start and correctly refuses. configure_veo_settings no longer returns from the model-only Agent drawer for Frames calls. Prompt bytes are read from the actual contenteditable role=textbox or legacy Slate; ambiguity still refuses.
+- N2: opt-in preserve_download is forwarded through real generate_clip to _generate_clip_once. This runner enables it, preserving original download bytes before separate audio stripping. Added immutable submitted and downloaded audit records with actual maker, raw hash when available, delivery_validated=false and keep=false. A confirmed charge is exported before download/balance/technical validation; uncertain clicks do not produce a confirmed audit. Recovery includes archived phase records. These audit records are never a delivered-media receipt or approval.
+- B8 partial: new offline test executes real generate_clip -> _generate_clip_once -> submit_create -> guard -> passive-download orchestration with browser-facing leaves stubbed. It verifies exact transported prompt, Frames configuration request, one guard, raw preservation and refusal on occupied output. Another test executes real configure_veo_settings orchestration to prove Frames cannot return via Agent drawer. Actual shared accounting test checks PENDING refusal, confirmed export once, immutable phase records and raw hashes.
+
+Validation: 26 take-4 guard tests PASS; 55 base-runner tests PASS; 52 shared Flow tests PASS; check_all.sh ALL CHECKS PASS; git diff --check PASS. GUARD_TESTS.txt, BASE_TESTS.txt, ADAPTER_TESTS.txt and CHECK_ALL.txt contain current logs. An initial base-test discovery pattern found zero tests; corrected to tests/test_hos013_pass1_runner.py and ran all 55. No real audio or moving-video perception demonstrated.
+
+Remaining before returning a FINISHED exact commit to independent J4516 review:
+
+1. B2: pin mint-jar reference bytes and validate image; unique full-name asset selection with no truncated/newest/first-item fallback; actual Start-slot and exactly one style-chip identity evidence against approved input. Existing unsafe shared attachment adapter remains a blocker; do not generate.
+2. N1: clean still editor and distinct nonblocking pre-Create diagnostics; existing screenshot handling remains to repair.
+3. B8: full run(still) and run(video) adapter integration fixtures, including attachment mismatch, environment restoration, post-balance/technical failure, accounting/audit export on those actual run paths. Current new test stubs attach/configure leaves, so does not prove image identity or actual settings selection. No substitute for media review.
+4. Review N2 complete failure paths (download interruption and post-processing anomalies), rerun checks, privacy-review full finished diff, update PR 888 head only after finished; return exact commit/evidence to independent review. Do not mark J4516 done or release J4517.
+
+A full attachment/adapter repair and meaningful integration fixtures exceed the remaining bounded-work unit. Released at a clean checkpoint under the unattended run-budget rule. No checkpoint push attempted. Local branch codex/j4518-repair at /Volumes/MiniWork/scratch/j4518-repair. Required under-20GB nas_offload.py --apply found nothing old enough to move (1,383 MB internal free); no bulk files created. MiniWork also has about 1.8 GiB free; continue code-only and avoid media builds here until space is reclaimed safely.
+
+Thread read to #7365273462.
+
+---
+
+Previous checkpoint details follow for provenance:
+
 # J4518 partial repair checkpoint — NOT runner approval
 
 Codex covering, 3 December 2026. Producer: Codex. This is unfinished work based on reviewed commit 81ea79845ff9b027f343b7d8aea0c8b779ddc22a, not a request for PASS. Continue J4518 before returning a finished exact commit to the independent J4516 reviewer. J4516 and J4517 are unchanged; PR 888 remains unmerged and unapproved. No Create, generation, spend, media changes, board changes or prompt changes occurred.

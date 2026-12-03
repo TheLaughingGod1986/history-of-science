@@ -1,0 +1,76 @@
+{
+  "kind": "read_only_DOM_probe",
+  "host": "flow.google.com",
+  "existing_project": true,
+  "new_tabs": 0,
+  "create_clicks": 0,
+  "settings_changed": false,
+  "controls": [
+    {
+      "text": "image\nImage",
+      "checked": "false"
+    },
+    {
+      "text": "videocam\nVideo",
+      "checked": "true"
+    },
+    {
+      "text": "crop_free\nFrames",
+      "checked": "false"
+    },
+    {
+      "text": "chrome_extension\nIngredients",
+      "checked": "true"
+    },
+    {
+      "text": "crop_16_9\n16:9",
+      "checked": "false"
+    },
+    {
+      "text": "crop_9_16\n9:16",
+      "checked": "true"
+    },
+    {
+      "text": "4s",
+      "checked": "false"
+    },
+    {
+      "text": "6s",
+      "checked": "false"
+    },
+    {
+      "text": "8s",
+      "checked": "true"
+    },
+    {
+      "text": "x1",
+      "checked": "true"
+    },
+    {
+      "text": "x2",
+      "checked": "false"
+    },
+    {
+      "text": "x3",
+      "checked": "false"
+    },
+    {
+      "text": "x4",
+      "checked": "false"
+    }
+  ],
+  "frames_probe": {
+    "frames": false,
+    "resolution": [
+      "720p"
+    ],
+    "start": false,
+    "end_empty": false
+  },
+  "prompt_probe_found": true,
+  "prompt_characters": 1,
+  "observed_model": "Veo 3.1 - Quality",
+  "resolution_evidence": "Settings trigger pill shows Video \u00b7 720p \u00b7 8s; no 720p radio for Quality",
+  "editor_evidence": "contenteditable=true role=textbox, no data-slate-editor",
+  "limitations": "No attachments changed; Start and style chip identity remain unverified. No generation or media review."
+}
