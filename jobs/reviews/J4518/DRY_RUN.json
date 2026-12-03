@@ -1,0 +1,27 @@
+{
+  "job": "J4515",
+  "board_sha256": "aa6bfc994f623b39b4ef412bc150c3d15b2fd31fead4830260cbd7003fe19ac7",
+  "prompt_sha256": {
+    "still": "1ea5fa1d66710d6b8b40b2d7969a03b912d1f43f97ea532b50b961403255a700",
+    "video": "ebf263eb5fa952125dc196cfd22eec49e075abb4f65135f6e82b583ce8fc2a1e"
+  },
+  "row_id": "P6:06a_origin_fifth_edition",
+  "take": 4,
+  "create_clicks": 0,
+  "submissions": 0,
+  "spend_credits": 0,
+  "keep": false,
+  "generation_armed": false,
+  "required_source_window_s": [
+    0,
+    5.16
+  ],
+  "cutoff": "2026-12-05T00:00:00+00:00",
+  "shared_pending": false,
+  "shared_liability": 0,
+  "prerequisites": [
+    "independent merged-runner Chief PASS",
+    "fresh live account/settings/price",
+    "separate hash-pinned non-maker still PASS before video"
+  ]
+}

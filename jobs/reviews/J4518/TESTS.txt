@@ -1,0 +1,25 @@
+test_accounting_floor_all_reservations_price_and_cap (test_mint_flow_v01_retake3.Guards.test_accounting_floor_all_reservations_price_and_cap) ... ok
+test_archive_first_use_requires_mounted_parent (test_mint_flow_v01_retake3.Guards.test_archive_first_use_requires_mounted_parent) ... ok
+test_atomic_duplicate_and_uncertain (test_mint_flow_v01_retake3.Guards.test_atomic_duplicate_and_uncertain) ... ok
+test_board_hash_drift (test_mint_flow_v01_retake3.Guards.test_board_hash_drift) ... ok
+test_create_timeout_durable_and_no_retry (test_mint_flow_v01_retake3.Guards.test_create_timeout_durable_and_no_retry) ... ok
+test_cutoff (test_mint_flow_v01_retake3.Guards.test_cutoff) ... ok
+test_deterministic_refusal_preserves_intended_existing_reservation (test_mint_flow_v01_retake3.Guards.test_deterministic_refusal_preserves_intended_existing_reservation) ... ok
+test_dry_run_never_create (test_mint_flow_v01_retake3.Guards.test_dry_run_never_create) ... ok
+test_frames_settings (test_mint_flow_v01_retake3.Guards.test_frames_settings) ... ok
+test_live_wrong_price_account_and_unknown_settings_refuse (test_mint_flow_v01_retake3.Guards.test_live_wrong_price_account_and_unknown_settings_refuse) ... ok
+test_maker_required_before_any_submission (test_mint_flow_v01_retake3.Guards.test_maker_required_before_any_submission) ... ok
+test_no_arm_without_independent_runner_review (test_mint_flow_v01_retake3.Guards.test_no_arm_without_independent_runner_review) ... ok
+test_receipt_identity_and_canonical_path (test_mint_flow_v01_retake3.Guards.test_receipt_identity_and_canonical_path) ... ok
+test_recover_torn_intent_and_partial_outputs_readonly (test_mint_flow_v01_retake3.Guards.test_recover_torn_intent_and_partial_outputs_readonly) ... ok
+test_runner_pins_real_git_ancestry_and_transitive_dependencies (test_mint_flow_v01_retake3.Guards.test_runner_pins_real_git_ancestry_and_transitive_dependencies) ... ok
+test_scope_and_exact_bytes (test_mint_flow_v01_retake3.Guards.test_scope_and_exact_bytes) ... ok
+test_still_approval (test_mint_flow_v01_retake3.Guards.test_still_approval) ... ok
+test_video_guard_cannot_click_without_still_pass (test_mint_flow_v01_retake3.Guards.test_video_guard_cannot_click_without_still_pass) ... ok
+test_video_preclick_refusal_resolves_but_click_timeout_stays_pending (test_mint_flow_v01_retake3.Guards.test_video_preclick_refusal_resolves_but_click_timeout_stays_pending) ... ok
+test_wrong_price_cannot_click_or_log_submit (test_mint_flow_v01_retake3.Guards.test_wrong_price_cannot_click_or_log_submit) ... ok
+
+----------------------------------------------------------------------
+Ran 20 tests in 0.204s
+
+OK
