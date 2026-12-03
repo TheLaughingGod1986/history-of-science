@@ -15,6 +15,29 @@ HERE = Path(__file__).resolve().parent
 spec = importlib.util.spec_from_file_location('t4', HERE / '_mint_flow_v01_retake3.py')
 t4 = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(t4)
+REAL_IDENTITY = t4.attached_identity
+
+
+def picture(path, seed, size=(1280, 720)):
+    """Deterministic blocky test picture; different seeds look different."""
+    import random
+    from PIL import Image
+    rnd = random.Random(seed)
+    small = Image.new('RGB', (16, 9))
+    small.putdata([tuple(rnd.randrange(256) for _ in range(3)) for _ in range(144)])
+    path.parent.mkdir(parents=True, exist_ok=True)
+    small.resize(size, Image.BICUBIC).save(path)
+    return path
+
+
+def data_uri(path, size=(320, 180), quality=70):
+    """What Flow shows: a smaller, recompressed copy."""
+    import base64, io
+    from PIL import Image
+    buf = io.BytesIO()
+    with Image.open(path) as im:
+        im.convert('RGB').resize(size).save(buf, 'JPEG', quality=quality)
+    return 'data:image/jpeg;base64,' + base64.b64encode(buf.getvalue()).decode()
 
 class Guards(unittest.TestCase):
     def setUp(self):
@@ -32,6 +55,11 @@ class Guards(unittest.TestCase):
         self.receipt.write_text(json.dumps(self.receipt_data))
         self.state_patch = patch.object(t4, 'STATE', self.state)
         self.state_patch.start()
+        # Guard-level tests stub identity; identity and run() tests use the real function.
+        identity = patch.object(t4, 'attached_identity', return_value=dict(src='offline', evidence={}))
+        identity.start(); self.addCleanup(identity.stop)
+        style = patch.object(t4, 'style_ref', return_value=self.frame)
+        style.start(); self.addCleanup(style.stop)
         self.addCleanup(self.state_patch.stop)
         self.approval = self.state / 'pass.json'
         self.pass_data = dict(status='PASS', kind='still', row_id=t4.ROW, take=4,
@@ -43,7 +71,7 @@ class Guards(unittest.TestCase):
     def test_scoped_adapter_keeps_raw_bytes_and_restores_on_failure(self):
         raw = self.state / 'raw.mp4'; raw.write_bytes(b'original model bytes with audio')
         original_prompt = Mock(); original_strip = Mock()
-        flow = SimpleNamespace(flow_prompt=original_prompt, configure_veo_settings=Mock(), veo=SimpleNamespace(strip_audio=original_strip))
+        flow = SimpleNamespace(attach_image_to_prompt=Mock(), flow_prompt=original_prompt, configure_veo_settings=Mock(), veo=SimpleNamespace(strip_audio=original_strip))
         with patch.dict(os.environ, {'ORBIT_FLOW_VEO_MODEL':'ambient unsupported model'}):
             with self.assertRaisesRegex(RuntimeError, 'download failure'):
                 with t4.exact_adapter_scope(flow, self.board, 'video', raw):
@@ -61,7 +89,7 @@ class Guards(unittest.TestCase):
         original_strip.assert_not_called()
 
     def test_scoped_adapter_restores_absent_model(self):
-        flow = SimpleNamespace(flow_prompt=Mock(), configure_veo_settings=Mock(), veo=SimpleNamespace(strip_audio=Mock()))
+        flow = SimpleNamespace(attach_image_to_prompt=Mock(), flow_prompt=Mock(), configure_veo_settings=Mock(), veo=SimpleNamespace(strip_audio=Mock()))
         with patch.dict(os.environ, {}, clear=True):
             with t4.exact_adapter_scope(flow, self.board, 'video', self.state/'raw.mp4'):
                 self.assertEqual(os.environ['ORBIT_FLOW_VEO_MODEL'], 'Veo 3.1 - Quality')
@@ -353,7 +381,8 @@ class Guards(unittest.TestCase):
         self.receipt.rename(self.state/'fixture_receipt.json')
         media=self.state/'media'
         ref=media/'04_Generated-Clips/_style_refs/10_mint_jar_v01.jpg'
-        ref.parent.mkdir(parents=True); ref.write_bytes(image_bytes())
+        picture(ref.with_suffix('.png'),1).rename(ref)
+        picture(ref.parent/'04_sunny_window_v01.jpg',2)
         dest=media/'04_Generated-Clips/still_t4.png'
         archive=media/'04_Generated-Clips/archive'; archive.mkdir()
         board=copy.deepcopy(self.board);board['row']['still']['file']=str(dest)
@@ -367,6 +396,7 @@ class Guards(unittest.TestCase):
         raw=self.valid_raw('still')
         def evaluate(script,*args):
             if script==t4.PROMPT_JS:return text[0]
+            if script==t4.ATTACHED_JS:return [data_uri(ref,(160,90))]
             if script==t4.p1.STILL_EVIDENCE_JS:
                 return raw if not args or args[0] is None else dict(ready=True,target=dict(x=100,y=200))
             raise AssertionError('unexpected browser transport')
@@ -375,6 +405,8 @@ class Guards(unittest.TestCase):
             dest.write_bytes(image_bytes());return True
         factory=t4.p1.SharedFlowAccounting
         with ExitStack() as stack:
+            stack.enter_context(patch.object(t4,'attached_identity',REAL_IDENTITY))
+            stack.enter_context(patch.object(t4,'style_ref',return_value=ref))
             for owner,name,value in [(t4,'runner_pass',None),(t4,'cutoff',None),
                     (t4.p1,'verify_nas_archive_mounted',None),(t4.p1,'require_active_spend_destination',None),
                     (t4.p1,'canonical_spend_ledger',self.state/'spend.jsonl'),
@@ -594,6 +626,11 @@ class Guards(unittest.TestCase):
             board_sha256=t4.BOARD_SHA,ref='independent',commit=commit)))
         with patch.object(t4,'HERE',repo/'film'), patch.object(t4.p1,'repo_root_from',return_value=repo):
             t4.runner_pass(approval)
+            good = json.loads(approval.read_text())
+            for producer in ('codex', 'macbook', 'claude', 'claudecode'):
+                approval.write_text(json.dumps(good | {'reviewer': producer}))
+                with self.assertRaises(t4.GuardError): t4.runner_pass(approval)
+            approval.write_text(json.dumps(good))
             for rel in rels:
                 path=repo/rel; original=path.read_bytes(); path.write_bytes(original+b'changed')
                 with self.assertRaises(t4.GuardError): t4.runner_pass(approval)
@@ -608,5 +645,285 @@ class Guards(unittest.TestCase):
             approval.write_text(json.dumps(data))
             git('update-ref','-d','refs/remotes/origin/main')
             with self.assertRaises(t4.GuardError): t4.runner_pass(approval)
+
+    def identity_page(self, *srcs):
+        page = Mock(); page.evaluate.side_effect = lambda script, *a: list(srcs)
+        return page
+
+    def test_start_and_style_identity_is_pixels_not_names(self):
+        d = self.state/'id'
+        t4_png = picture(d/'P06_x_t4.png', 1); t3 = picture(d/'P06_x_t3.png', 2); picture(d/'P06_x_t1.png', 3)
+        style = picture(d/'s'/'10_mint_jar_v01.png', 4); sunny = picture(d/'s'/'04_sunny.png', 5)
+        for mode, good, bad in (('video', t4_png, t3), ('still', style, sunny)):
+            ok = REAL_IDENTITY(self.identity_page(data_uri(good)), mode, good)
+            self.assertEqual(ok['evidence']['approved_sha256'], t4.p1.sha256_file(good))
+            for srcs in ([], [data_uri(bad)], [data_uri(good)]*2, [''], ['https://example.com/x.png'],
+                         ['data:image/png;base64,AAAA'], [data_uri(good, (20, 12))]):
+                with self.assertRaises(t4.GuardError, msg=srcs):
+                    REAL_IDENTITY(self.identity_page(*srcs), mode, good)
+            # A swap after verification refuses even for the same picture at another address.
+            REAL_IDENTITY(self.identity_page(ok['src']), mode, good, src=ok['src'])
+            with self.assertRaises(t4.GuardError):
+                REAL_IDENTITY(self.identity_page(data_uri(bad)), mode, good, src=ok['src'])
+        REAL_IDENTITY(self.identity_page(data_uri(style, (320, 180))), 'still', style)
+        # An indistinguishable earlier take, or nothing to rule out, refuses.
+        import shutil
+        shutil.copy(t4_png, d/'P06_x_t2.png')
+        with self.assertRaisesRegex(t4.GuardError, 'distinguishable'):
+            REAL_IDENTITY(self.identity_page(data_uri(t4_png)), 'video', t4_png)
+        lone = picture(self.state/'lone'/'P_t4.png', 6)
+        with self.assertRaisesRegex(t4.GuardError, 'look-alikes'):
+            REAL_IDENTITY(self.identity_page(data_uri(lone)), 'video', lone)
+        page = self.identity_page('https://lh3.googleusercontent.com/x')
+        page.context.request.get.return_value.ok = False
+        with self.assertRaises(t4.GuardError): REAL_IDENTITY(page, 'video', t4_png)
+
+    def test_attachment_mismatch_refuses_before_any_reserve(self):
+        page = Mock(); raw = self.valid_raw('still')
+        page.evaluate.side_effect = lambda script, *a: self.board['row']['still']['prompt']
+        with t4.p1.SharedFlowAccounting(self.state/'shared') as acct, patch.object(t4, 'cutoff'), \
+             patch.object(t4.p1, 'read_live_balance', return_value=5000), \
+             patch.object(t4.p1, '_read_and_validate_live_still_evidence', return_value=(raw, raw)), \
+             patch.object(t4, 'attached_identity', side_effect=t4.GuardError('sunny window')):
+            with self.assertRaises(t4.GuardError):
+                t4.create(page, acct, self.board, 'still', self.state, maker='gemini')
+            self.assertEqual(acct.snapshot()['reservations'], {})
+        self.assertFalse((self.state/'still_t4.intent.json').exists())
+        page.mouse.click.assert_not_called()
+
+    def test_reservation_abandonment_is_explicit_and_never_touches_paid_attempts(self):
+        factory = t4.p1.SharedFlowAccounting
+        decision = self.state/'decision.json'
+        good = dict(status='ABANDON', kind='reservation', row_id=t4.ROW, take=4,
+                    board_sha256=t4.BOARD_SHA, ref='desk', by='codex')
+        decision.write_text(json.dumps(good))
+        def status():
+            with factory(self.state/'shared') as acct:
+                return t4.reservation_status(acct.snapshot(), self.state)
+        with patch.object(t4.p1, 'SharedFlowAccounting', side_effect=lambda: factory(self.state/'shared')):
+            self.assertEqual(status(), 'none')
+            with self.assertRaises(t4.GuardError): t4.abandon(self.board, decision)
+            with factory(self.state/'shared') as acct:
+                acct.reserve(t4.RESERVATION, 'HOS:013', 100, live=5000, floor=3000)
+            self.assertEqual(status(), 'held_for_still_review')
+            for key, value in [('status','PASS'), ('by','macbook'), ('ref',''), ('take',3), ('board_sha256','x')]:
+                decision.write_text(json.dumps(good | {key: value}))
+                with self.assertRaises(t4.GuardError): t4.abandon(self.board, decision)
+            decision.write_text(json.dumps(good))
+            video = self.state/'video_t4.intent.json'; video.write_bytes(b'{')
+            self.assertEqual(status(), 'held_video_attempted')
+            with self.assertRaises(t4.GuardError): t4.abandon(self.board, decision)
+            video.unlink()
+            t4.abandon(self.board, decision)
+            self.assertEqual(status(), 'abandoned')
+            with factory(self.state/'shared') as acct:
+                self.assertEqual(acct.snapshot()['liability'], 0)
+                page = Mock()
+                with self.assertRaisesRegex(t4.GuardError, 'abandoned'):
+                    t4.create(page, acct, self.board, 'still', self.state, maker='gemini')
+                page.mouse.click.assert_not_called()
+
+    def video_run(self, *, wired='t4', download='good', after=4900, click=None, asset='exact'):
+        """run('video') through the real generate_clip, attach, settings, prompt, guard,
+        accounting, download checks and delivery. Only the browser transport is synthetic."""
+        import sys
+        from contextlib import ExitStack
+        sys.path.insert(0, str(HERE.parents[2] / '04_Audio/tools'))
+        sys.path.insert(0, str(HERE.parents[1] / '006_Trees-Are-Made-Of-Air/07_Edit-Project'))
+        import orbit_flow_veo_ui as flow
+        media = self.state/'stills'
+        good = picture(media/'P06_06a_origin_fifth_edition_t4.png', 1)
+        stale = picture(media/'P06_06a_origin_fifth_edition_t3.png', 2)
+        archive = self.state/'archive'; archive.mkdir()
+        board = copy.deepcopy(self.board)
+        board['row']['still']['file'] = str(good); board['row']['video']['archive'] = str(archive)
+        sha = t4.p1.sha256_file(good)
+        self.receipt.write_text(json.dumps(self.receipt_data | dict(sha256=sha)))
+        self.approval.write_text(json.dumps(self.pass_data | dict(sha256=sha)))
+        page = Mock(); page.url = 'https://flow.google.com/project/offline'
+        text = ['']; seen = dict(clicks=[], scripts=[], attached=False)
+        page.keyboard.press.side_effect = lambda k: text.__setitem__(0, '') if k == 'Backspace' else None
+        page.keyboard.insert_text.side_effect = lambda v: text.__setitem__(0, text[0] + v)
+        def mouse(*xy):
+            if xy == (100, 200):
+                seen['clicks'].append(xy)
+                if click: raise click
+        page.mouse.click.side_effect = mouse
+        def locator(*a, **kw):
+            loc = Mock(); loc.count.return_value = 1
+            loc.last.inner_text.return_value = ''
+            name = getattr(kw.get('name'), 'pattern', '')
+            if 'agree' in name.lower(): loc.count.return_value = 0
+            return loc
+        page.get_by_role.side_effect = locator
+        page.locator.side_effect = lambda *a, **kw: Mock(count=Mock(return_value=0))
+        chooser = Mock(); page.expect_file_chooser.return_value = Mock(
+            __enter__=Mock(return_value=chooser), __exit__=Mock(return_value=False))
+        raw = self.valid_raw('video')
+        def evaluate(script, *args):
+            seen['scripts'].append(script)
+            if script == flow.EXACT_ASSET_JS:
+                self.assertEqual(args[0], good.stem.lower())  # complete stem, never 24 characters
+                seen['attached'] = asset == 'exact'
+                return asset
+            if script == t4.PROMPT_JS: return text[0]
+            if script == t4.SETTINGS_JS: return self.valid_settings()
+            if script == t4.FRAMES_JS:
+                return dict(frames=True, resolution=['720p'], start=seen['attached'], end_empty=True)
+            if script == t4.ATTACHED_JS: return [data_uri(good if wired == 't4' else stale)]
+            if script == t4.p1.CREATE_EVIDENCE_JS:
+                return raw if not args or args[0] is None else dict(ready=True, target=dict(x=100, y=200))
+            if 'Add to Prompt' in script: return dict(found=True, disabled=True)
+            raise AssertionError('unexpected browser transport: ' + script[:80])
+        page.evaluate.side_effect = evaluate
+        def fetch(page, dest, **kw):
+            if download == 'interrupted': raise RuntimeError('download interrupted')
+            size = '1280x720' if download == 'good' else '640x360'
+            subprocess.run(['ffmpeg', '-v', 'error', '-f', 'lavfi', '-i', f'testsrc2=s={size}:r=24:d=8',
+                '-f', 'lavfi', '-i', 'sine=d=8', '-c:v', 'libx264', '-b:v', '3M', '-preset', 'ultrafast',
+                '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-t', '8', str(dest)], check=True)
+            return 'media'
+        factory = t4.p1.SharedFlowAccounting
+        balances = iter([5000, after])
+        seen.update(good=good, archive=archive, chooser=chooser, error=None, flow=flow, text=text,
+                    spend=self.state/'spend.jsonl', board=board)
+        originals = (flow.flow_prompt, flow.veo.strip_audio)
+        with ExitStack() as stack:
+            E = lambda *a, **k: stack.enter_context(patch.object(*a, **k))
+            E(t4, 'attached_identity', REAL_IDENTITY); E(t4, 'runner_pass'); E(t4, 'cutoff')
+            E(t4.p1, 'verify_nas_archive_mounted'); E(t4.p1, 'require_active_spend_destination')
+            E(t4.p1, 'canonical_spend_ledger', return_value=seen['spend'])
+            E(t4.p1, 'SharedFlowAccounting', side_effect=lambda: factory(self.state/'shared'))
+            E(t4.p1, 'read_live_balance', side_effect=lambda p: next(balances))
+            E(t4.p1, 'verify_account_list', return_value='offline-account-digest')
+            E(t4.p1, '_open_settings_trigger_if_needed', return_value=True)
+            E(t4.p1, 'open_flow_page', return_value=page)
+            stack.enter_context(patch('playwright.sync_api.sync_playwright', return_value=Mock(
+                __enter__=Mock(return_value=Mock()), __exit__=Mock(return_value=False))))
+            for name, value in dict(settle_after_nav=None, dismiss_banners=None, ensure_agent_session=None,
+                    ensure_project=page.url, looks_logged_in=True, collect_media_ids=set(),
+                    _open_create_picker=None, _prompt_attachment_count=0, _dismiss_asset_search_modal=None,
+                    _ensure_create_prompt_mode=None, _open_prompt_settings_pill=None, _select_video_tab=None,
+                    _select_veo_from_dropdown='Veo 3.1 - Quality', editor_usable=True,
+                    editor_box=dict(x=0, y=0, w=500, h=80)).items():
+                E(flow, name, return_value=value)
+            seen['drawer'] = E(flow, '_lock_veo_in_agent_settings')
+            seen['animate'] = E(flow, 'try_context_animate')
+            E(flow, '_start_frame_present', side_effect=lambda p: seen['attached'])
+            E(flow, '_editor_prompt_text', side_effect=lambda p: text[0])
+            E(flow, 'wait_and_download_passive', side_effect=fetch)
+            stack.enter_context(patch.dict(os.environ, {'HOS013_ROW63_T4_SUBMIT': '1',
+                                                        'ORBIT_FLOW_VEO_MODEL': 'Veo 3.1 - Lite'}))
+            configured, attach = flow.configure_veo_settings, flow.attach_image_to_prompt
+            try:
+                seen['receipt'] = t4.run('video', board, None, self.approval, maker='gemini')
+            except Exception as exc:
+                seen['error'] = exc
+            self.assertEqual(os.environ['ORBIT_FLOW_VEO_MODEL'], 'Veo 3.1 - Lite')
+            self.assertEqual((flow.flow_prompt, flow.veo.strip_audio), originals)
+            self.assertIs(flow.configure_veo_settings, configured)
+            self.assertIs(flow.attach_image_to_prompt, attach)
+            first = len(seen['clicks'])
+            if first:
+                with self.assertRaises(t4.GuardError):
+                    t4.run('video', board, None, self.approval, maker='gemini')
+                self.assertEqual(len(seen['clicks']), first)  # never a second Create
+        seen['drawer'].assert_not_called(); seen['animate'].assert_not_called()
+        with factory(self.state/'shared') as acct: seen['shared'] = acct.snapshot()
+        return seen
+
+    def spend_rows(self, seen):
+        if not seen['spend'].exists(): return []
+        return [r for r in map(json.loads, seen['spend'].read_text().splitlines()) if r['kind'] == 'spend']
+
+    def test_run_video_through_real_adapter_to_receipt(self):
+        seen = self.video_run()
+        if seen['error']: raise seen['error']
+        prompt = seen['board']['row']['video']['prompt']
+        self.assertEqual(seen['text'][0], prompt)
+        self.assertEqual(seen['clicks'], [(100, 200)])
+        seen['chooser'].value.set_files.assert_called_once_with(str(seen['good'].resolve()))
+        order = [s for s in seen['scripts'] if s in (seen['flow'].EXACT_ASSET_JS, t4.ATTACHED_JS)]
+        self.assertEqual(order, [seen['flow'].EXACT_ASSET_JS, t4.ATTACHED_JS, t4.ATTACHED_JS])
+        charge = seen['shared']['charges'][t4.RESERVATION + '_VIDEO']
+        self.assertEqual((charge['status'], charge['posted']), ('CHARGED', True))
+        rows = self.spend_rows(seen)
+        self.assertEqual([(r['amount'], r['by']) for r in rows], [(100, 'gemini')])
+        receipt = seen['receipt']
+        self.assertEqual(receipt['record']['attached']['approved_sha256'], t4.p1.sha256_file(seen['good']))
+        self.assertEqual(receipt['maker'], 'gemini'); self.assertFalse(receipt['keep'])
+        # The raw download keeps its own sound; the delivery is a separate silent file.
+        def audio(path): return subprocess.check_output(['ffprobe', '-v', 'error', '-select_streams', 'a',
+            '-show_entries', 'stream=codec_name', '-of', 'csv=p=0', str(path)]).strip()
+        self.assertTrue(audio(seen['archive']/'P06_06a_origin_fifth_edition_t4_download.mp4'))
+        self.assertFalse(audio(t4.paths(seen['board'])[2]))
+
+    def test_run_video_wrong_start_image_never_reserves_or_clicks(self):
+        seen = self.video_run(wired='t3')
+        self.assertRegex(str(seen['error']), 'not the approved file')
+        self.assertEqual((seen['clicks'], seen['shared']['reservations'], self.spend_rows(seen)), ([], {}, []))
+        self.assertFalse((self.state/'video_t4.intent.json').exists())
+
+    def test_run_video_ambiguous_asset_refuses_without_fallback(self):
+        seen = self.video_run(asset='matches:2')
+        self.assertRegex(str(seen['error']), 'not uniquely selectable')
+        self.assertEqual((seen['clicks'], seen['shared']['reservations']), ([], {}))
+
+    def test_run_video_uncertain_click_stays_pending_and_unexported(self):
+        seen = self.video_run(click=TimeoutError('uncertain'))
+        self.assertIsInstance(seen['error'], TimeoutError)
+        self.assertTrue(seen['shared']['pending']); self.assertEqual(self.spend_rows(seen), [])
+        self.assertTrue(seen['shared']['reservations'][t4.RESERVATION]['active'])
+        self.assertTrue((self.state/'video_t4.intent.json').exists())
+
+    def test_run_video_post_create_failures_keep_the_charge(self):
+        for number, (kw, posted) in enumerate([(dict(download='interrupted'), False),
+                (dict(after=4800), False), (dict(download='small'), True)]):
+            with self.subTest(kw):
+                with tempfile.TemporaryDirectory() as tmp:
+                    old, self.state = self.state, Path(tmp)
+                    old_receipt, self.receipt = self.receipt, self.state/'still_t4.receipt.json'
+                    old_pass, self.approval = self.approval, self.state/'pass.json'
+                    with patch.object(t4, 'STATE', self.state):
+                        seen = self.video_run(**kw)
+                        self.assertIsNotNone(seen['error'])
+                        charge = seen['shared']['charges'][t4.RESERVATION + '_VIDEO']
+                        self.assertEqual((charge['status'], charge['posted']), ('CHARGED', posted))
+                        self.assertEqual([r['amount'] for r in self.spend_rows(seen)], [100])
+                        self.assertTrue((self.state/'video_t4.charge_audit.json').is_file())
+                        self.assertFalse((self.state/'video_t4.receipt.json').exists())
+                    self.state, self.receipt, self.approval = old, old_receipt, old_pass
+
+    @unittest.skipUnless(os.environ.get('T4_LOCAL_CHROME') == '1', 'opt-in: throwaway offline headless Chrome')
+    def test_probe_javascript_in_a_real_browser_engine(self):
+        """Runs the probes on a local fixture page. Not evidence of Flow's live filled-slot DOM."""
+        import sys
+        sys.path.insert(0, str(HERE.parents[2] / '04_Audio/tools'))
+        import orbit_flow_veo_ui as flow
+        from playwright.sync_api import sync_playwright
+        uri = data_uri(picture(self.state/'a.png', 1), (64, 36))
+        img = f'<img width=64 height=36 src="{uri}">'
+        with sync_playwright() as pw:
+            browser = pw.chromium.launch(channel='chrome', headless=True)
+            page = browser.new_page(); page.context.set_offline(True)
+            page.set_content(f'<flow-image-tile>{img}</flow-image-tile>'
+                f'<button aria-label="Start">{img}</button><button aria-label="End">e</button>'
+                '<div contenteditable="true" role="textbox" style="width:300px"> exact  bytes</div>'
+                '<div role="listbox"><button role="option">p06_x_t3.png</button>'
+                '<button role="option" onclick="window.hit=1">P06_x_t4.png Image</button>'
+                '<button role="option">P06_x_t4_old.png</button></div>')
+            self.assertEqual(page.evaluate(t4.ATTACHED_JS, 'video'), [uri])
+            self.assertEqual(page.evaluate(flow.EXACT_ASSET_JS, 'p06_x_t4'), 'exact')
+            self.assertEqual(page.evaluate('window.hit'), 1)
+            self.assertEqual(page.evaluate(flow.EXACT_ASSET_JS, 'p06_x'), 'matches:0')
+            self.assertIsNotNone(page.evaluate(t4.PROMPT_JS))
+            self.assertTrue(page.evaluate(t4.FRAMES_JS)['start'])
+            blob = page.evaluate("async u => URL.createObjectURL(await (await fetch(u)).blob())", uri)
+            self.assertTrue(t4.attached_bytes(page, blob).startswith(b'\xff\xd8'))
+            page.set_content(f'{img}<img alt="Ingredient image" width=64 height=36 src="{uri}">'
+                             f'<div role="dialog"><img alt="Ingredient image" width=64 height=36 src="{uri}"></div>')
+            self.assertEqual(page.evaluate(t4.ATTACHED_JS, 'still'), [uri])
+            self.assertIsNone(page.evaluate(t4.ATTACHED_JS, 'video'))
+            browser.close()
 
 if __name__=='__main__': unittest.main()

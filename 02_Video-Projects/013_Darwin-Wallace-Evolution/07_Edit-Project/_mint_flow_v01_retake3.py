@@ -5,6 +5,8 @@ See jobs/reviews/J4515/README.md for independent approval and recovery protocol.
 """
 from __future__ import annotations
 import argparse
+import base64
+import io
 from contextlib import contextmanager
 import importlib.util
 import json
@@ -29,6 +31,7 @@ PINS = {'still': '1ea5fa1d66710d6b8b40b2d7969a03b912d1f43f97ea532b50b961403255a7
 STYLE_SHA = '311fe7b886f391eaabe32aabc0be1b1989e483dd814237c7095e3a118d423720'
 ROW = 'P6:06a_origin_fifth_edition'
 RESERVATION = 'HOS013_ROW63_T4'
+ABANDONED = 'reservation_t4.abandoned.json'
 CUTOFF = datetime(2026, 12, 5, tzinfo=timezone.utc)
 STATE = Path.home() / '_desk/state/flow/hos013-row63-t4'
 WORKERS = ('codex', 'gemini', 'claudecode', 'cursor', 'macbook', 'macbook-2')
@@ -111,7 +114,8 @@ def still_pass(board, frame, approval, *, state=None):
 def runner_pass(path):
     data = json_file(path)
     require(data.get('status') == 'PASS' and data.get('kind') == 'runner' and
-            data.get('reviewer') in ('claude', 'claudecode', 'gemini', 'grok') and
+            # Codex and Claude families both wrote this runner (J4515, J4518).
+            data.get('reviewer') in ('gemini', 'grok') and
             data.get('board_sha256') == BOARD_SHA and bool(data.get('ref')),
             'independent Chief runner PASS required')
     repo = p1.repo_root_from(HERE)
@@ -136,7 +140,7 @@ def runner_pass(path):
 
 
 # This deliberately reads untrimmed editor bytes. A missing or ambiguous Slate editor refuses.
-PROMPT_JS = """() => {const e=[...document.querySelectorAll('[data-slate-editor="true"]')]
+PROMPT_JS = """() => {const e=[...document.querySelectorAll('[data-slate-editor="true"],[contenteditable="true"][role="textbox"]')]
 .filter(e=>e.getBoundingClientRect().width>80); return e.length===1?e[0].innerText:null;}"""
 # Read only explicit selected controls and labelled composer slots, never gallery thumbnails.
 # Unknown DOM refuses: do not weaken this probe based on a successful attach return value.
@@ -150,6 +154,30 @@ FRAMES_JS = """() => {
  start:start.length===1 && start[0].querySelectorAll('img').length===1,
  end_empty:end.length===1 && end[0].querySelectorAll('img').length===0};} """
 
+
+# Image(s) actually wired into the composer. Not the gallery and not an open picker.
+ATTACHED_JS = r"""(mode) => {
+ const vis=e=>{const r=e.getBoundingClientRect();return r.width>0&&r.height>0;};
+ const gone=e=>!!e.closest('flow-image-tile,flow-tile-container,flow-grid-tile-container,.cdk-overlay-pane,[role="dialog"]');
+ let imgs=[];
+ if(mode==='video'){
+  const slots=[...document.querySelectorAll('button,[role="button"]')].filter(vis)
+    .filter(e=>(e.getAttribute('aria-label')||'').trim()==='Start');
+  if(slots.length!==1) return null;
+  imgs=[...slots[0].querySelectorAll('img')];
+ } else {
+  imgs=[...document.querySelectorAll('img')].filter(i=>{const r=i.getBoundingClientRect();
+   if(gone(i)||r.width<24||r.height<24||r.width>160||r.height>160) return false;
+   return /ingredient image/i.test(i.alt||'')||r.y>(window.innerHeight||900)*0.65;});
+ }
+ return imgs.map(i=>i.currentSrc||i.src||'');
+}"""
+BLOB_JS = r"""async (src) => {const b=await (await fetch(src)).blob();
+ return await new Promise((ok,no)=>{const f=new FileReader();f.onload=()=>ok(f.result);
+ f.onerror=()=>no(f.error);f.readAsDataURL(b);});}"""
+# 96x54 RGB mean absolute difference. Flow recompresses, so bytes differ; pixels do not.
+IDENTITY_MAX = 6.0
+IDENTITY_MARGIN = 2.0  # every look-alike must be at least this many times further away
 
 
 SETTINGS_JS = r"""() => {
@@ -204,6 +232,91 @@ def frame_settings(value):
             'unknown/mismatched Frames, one start image, empty End or 720p settings')
 
 
+def style_ref():
+    ref = p1.DEFAULT_NAS_MEDIA / '04_Generated-Clips/_style_refs/10_mint_jar_v01.jpg'
+    require(ref.is_file() and p1.sha256_file(ref) == STYLE_SHA,
+            'missing/changed mint-jar style reference')
+    return ref
+
+
+def lookalikes(mode, approved):
+    """Every other image Flow could plausibly have attached instead."""
+    if mode == 'still':
+        return sorted(p for p in approved.parent.glob('*')
+                      if p.suffix.lower() in ('.jpg', '.png') and not p.name.startswith('._') and p != approved)
+    stem = re.sub(r'_t4$', '', approved.stem)
+    return sorted(p for p in approved.parent.glob(stem + '*.png') if p != approved and not p.name.startswith('._')
+                  and not p.name.endswith('.armed.png'))
+
+
+def attached_bytes(page, src):
+    try:
+        if src.startswith('blob:'):
+            src = page.evaluate(BLOB_JS, src)
+        if src.startswith('data:image/'):
+            return base64.b64decode(src.split(',', 1)[1], validate=True)
+        if re.match(r'https://([a-z0-9-]+\.)*(google\.com|googleusercontent\.com|flow-content\.google)/', src):
+            response = page.context.request.get(src)
+            require(response.ok, 'attached image unreadable')
+            return response.body()
+    except GuardError:
+        raise
+    except Exception as exc:
+        raise GuardError(f'attached image unreadable: {type(exc).__name__}') from exc
+    raise GuardError('attached image has an unknown source')
+
+
+def image_distance(attached, reference):
+    """Compare whole frames; a thumbnail cropped by Flow is compared to the same centre crop."""
+    from PIL import Image, ImageChops, ImageStat
+    with Image.open(reference) as im:
+        ref = im.convert('RGB')
+    aw, ah = attached.size
+    rw, rh = ref.size
+    if abs(aw / ah - rw / rh) > .02:
+        w = min(rw, round(rh * aw / ah))
+        h = min(rh, round(rw * ah / aw))
+        ref = ref.crop(((rw - w) // 2, (rh - h) // 2, (rw - w) // 2 + w, (rh - h) // 2 + h))
+    size = (96, 54)
+    diff = ImageChops.difference(attached.resize(size, Image.LANCZOS), ref.resize(size, Image.LANCZOS))
+    return sum(ImageStat.Stat(diff).mean) / 3
+
+
+def attached_identity(page, mode, approved, *, src=None):
+    """Prove the one image in the composer is the approved file, by its pixels.
+
+    Filename, attach return value and chip count are never evidence. With `src`,
+    only confirm that the already verified image is still the one attached.
+    """
+    from PIL import Image
+    found = page.evaluate(ATTACHED_JS, mode)
+    require(isinstance(found, list) and len(found) == 1 and isinstance(found[0], str) and found[0],
+            'composer must hold exactly one attached image')
+    if src is not None:
+        require(found[0] == src, 'attached image changed after verification')
+        return None
+    raw = attached_bytes(page, found[0])
+    try:
+        with Image.open(io.BytesIO(raw)) as im:
+            attached = im.convert('RGB')
+    except Exception as exc:
+        raise GuardError('attached image is not decodable') from exc
+    require(min(attached.size) >= 48 and .9 <= attached.width / attached.height <= 1.9,
+            'attached image too small/wrong shape to identify')
+    if mode == 'video':
+        require(abs(attached.width / attached.height - 16 / 9) < .03, 'start image is not 16:9')
+    distance = image_distance(attached, approved)
+    require(distance <= IDENTITY_MAX, 'attached image is not the approved file')
+    others = lookalikes(mode, approved)
+    require(others, 'no look-alikes on disk to rule out')
+    for other in others:
+        require(image_distance(attached, other) >= max(IDENTITY_MARGIN * distance, 1.0),
+                f'attached image not distinguishable from {other.name}')
+    return dict(src=found[0], evidence=dict(approved_sha256=p1.sha256_file(approved),
+                attached_sha256=p1.sha256_bytes(raw), distance=round(distance, 3),
+                size=list(attached.size)))
+
+
 def intent_once(state, mode, record):
     """O_EXCL + fsync before Create, under shared writer lock; never cleared on failure."""
     state.mkdir(parents=True, exist_ok=True)
@@ -226,6 +339,7 @@ def create(page, accounting, board, mode, state, *, maker, frame=None, approval=
     """One fresh guard, durable local intent and shared paid intent, one mouse click."""
     worker(maker)
     accounting._assert_held()
+    require(not (state / ABANDONED).exists(), 'take 4 abandoned by Chief')
     require(not (state / f'{mode}_t4.intent.json').exists(), 'duplicate/uncertain submit')
     cutoff()
     if mode == 'video':
@@ -244,6 +358,8 @@ def create(page, accounting, board, mode, state, *, maker, frame=None, approval=
         raw, ui = p1._read_and_validate_live_still_evidence(
             page, balance=balance, open_overlay=True)
         script = p1.STILL_EVIDENCE_JS
+    approved = frame if mode == 'video' else style_ref()
+    identity = attached_identity(page, mode, approved)
     # Re-read the UI after accounting disk I/O; old evidence is never a licence to click.
     outcome = page.evaluate(script, raw)
     require(isinstance(outcome, dict) and outcome.get('ready') is True, 'live UI drift before Create')
@@ -256,8 +372,8 @@ def create(page, accounting, board, mode, state, *, maker, frame=None, approval=
     coords = p1._extract_trusted_click_target(outcome.get('target'))
     require(coords is not None, 'no trusted Create target')
     record = dict(mode=mode, take=4, row_id=ROW, maker=maker, board_sha256=BOARD_SHA,
-                  prompt_sha256=PINS[mode], start_sha256=digest, ui=ui, at=p1.now_iso(), keep=False)
-    had_reservation = RESERVATION in accounting.snapshot()['reservations']
+                  prompt_sha256=PINS[mode], start_sha256=digest, attached=identity['evidence'], ui=ui, at=p1.now_iso(), keep=False)
+    had_reservation = accounting.snapshot()['reservations'].get(RESERVATION, {}).get('active', False)
     accounting.reserve(RESERVATION, 'HOS:013', 100, live=ui['balances'][0], floor=3000)
     paid_intent = False
     try:
@@ -273,6 +389,7 @@ def create(page, accounting, board, mode, state, *, maker, frame=None, approval=
         if mode == 'video':
             frame_settings(page.evaluate(FRAMES_JS))
             video_settings(page.evaluate(SETTINGS_JS))
+        attached_identity(page, mode, approved, src=identity['src'])
         cutoff()
         final_coords = p1._extract_trusted_click_target(final.get('target'))
         require(final_coords is not None, 'no final Create target')
@@ -319,6 +436,7 @@ def exact_adapter_scope(flow, board, mode, raw_video):
     """
     original_prompt = flow.flow_prompt
     original_strip = flow.veo.strip_audio
+    original_attach = flow.attach_image_to_prompt if mode == 'video' else None
     original_configure = flow.configure_veo_settings if mode == 'video' else None
     previous_model = os.environ.get('ORBIT_FLOW_VEO_MODEL')
     def preserve_raw(path):
@@ -330,6 +448,7 @@ def exact_adapter_scope(flow, board, mode, raw_video):
     flow.veo.strip_audio = preserve_raw
     if mode == 'video':
         flow.configure_veo_settings = lambda page, **kw: configure_exact_video(flow, page, **kw)
+        flow.attach_image_to_prompt = lambda page, ref: original_attach(page, ref, exact_identity=True)
     try:
         yield
     finally:
@@ -337,6 +456,7 @@ def exact_adapter_scope(flow, board, mode, raw_video):
         flow.veo.strip_audio = original_strip
         if mode == 'video':
             flow.configure_veo_settings = original_configure
+            flow.attach_image_to_prompt = original_attach
         if previous_model is None:
             os.environ.pop('ORBIT_FLOW_VEO_MODEL', None)
         else:
@@ -404,9 +524,7 @@ def run(mode, board, runner_approval, approval, *, maker=None):
                         record = create(current, accounting, board, mode, STATE, frame=still, approval=approval, maker=maker)
                         records.append(record)
                     if mode == 'still':
-                        ref = p1.DEFAULT_NAS_MEDIA / '04_Generated-Clips/_style_refs/10_mint_jar_v01.jpg'
-                        require(ref.is_file() and p1.sha256_file(ref) == STYLE_SHA,
-                                'missing/changed mint-jar style reference')
+                        ref = style_ref()
                         p1._probe_image_16x9_or_valid(ref)
                         tool.make_still(page, board['row']['still']['prompt'], still, create_guard=guard,
                                         style_refs=[ref], media_root=p1.DEFAULT_NAS_MEDIA, replace_prompt=True,
@@ -459,6 +577,43 @@ def prepare_archive(archive):
     p1.verify_nas_archive_mounted(archive)
 
 
+def reservation_status(shared, state):
+    """Say whether the reserve is meant to be held, so an abandoned attempt is not mistaken for one."""
+    held = shared['reservations'].get(RESERVATION)
+    if not held:
+        return 'none'
+    if not held['active']:
+        return 'abandoned' if (state / ABANDONED).exists() else 'released'
+    if (state / 'video_t4.intent.json').exists():
+        return 'held_video_attempted'
+    if (state / 'still_t4.receipt.json').exists():
+        return 'held_for_still_review'
+    return 'held_uncertain_still_attempt'
+
+
+def abandon(board, decision, *, state=None):
+    """Release the unspent reserve after a written Chief decision. Never touches a paid attempt."""
+    state = state if state is not None else STATE
+    data = json_file(decision)
+    require(data.get('status') == 'ABANDON' and data.get('kind') == 'reservation' and
+            data.get('row_id') == ROW and data.get('take') == 4 and
+            data.get('board_sha256') == BOARD_SHA and bool(data.get('ref')) and
+            data.get('by') in ('claude', 'claudecode', 'codex', 'gemini', 'grok', 'ben'),
+            'written Chief ABANDON decision required')
+    with p1.SharedFlowAccounting() as accounting:
+        shared = accounting.snapshot()
+        require(shared['reservations'].get(RESERVATION, {}).get('active'), 'no active reservation')
+        require(RESERVATION + '_VIDEO' not in shared['charges'] and
+                not (state / 'video_t4.intent.json').exists(), 'video attempted: recover only')
+        record = dict(decision=data, decision_sha256=p1.sha256_file(decision), at=p1.now_iso(),
+                      resubmit_allowed=False)
+        # Durable bar first: a crash before release leaves the reserve held, never re-usable.
+        if not (state / ABANDONED).exists():
+            p1.immutable_bytes(state / ABANDONED, json.dumps(record, sort_keys=True).encode())
+        accounting.release(RESERVATION)
+    return record
+
+
 def recover(board, *, state=None):
     state = state if state is not None else STATE
     still, archive, video = paths(board)
@@ -484,16 +639,18 @@ def recover(board, *, state=None):
                 outputs[str(path)] = dict(sha256=p1.sha256_file(path), bytes=path.stat().st_size)
             except OSError as exc:
                 outputs[str(path)] = {'unreadable': True, 'error': str(exc)}
-    return dict(keep=False, resubmit_allowed=False,
+    shared = p1.SharedFlowAccounting.peek_readonly()
+    return dict(keep=False, resubmit_allowed=False, reservation=reservation_status(shared, state),
         instruction='Inspect Flow project and shared charge under writer lock; Chief reconciliation only. Never clear an intent or retry Create.',
-        records=records, outputs=outputs, shared=p1.SharedFlowAccounting.peek_readonly())
+        records=records, outputs=outputs, shared=shared)
 
 
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('mode', choices=['dry-run', 'still', 'video', 'recover'])
+    parser.add_argument('mode', choices=['dry-run', 'still', 'video', 'recover', 'abandon'])
     parser.add_argument('--runner-pass', type=Path)
     parser.add_argument('--still-pass', type=Path)
+    parser.add_argument('--abandon-decision', type=Path)
     parser.add_argument('--maker', choices=WORKERS)
     args = parser.parse_args(argv)
     board = load_board()
@@ -501,6 +658,8 @@ def main(argv=None):
         result = dry_run(board)
     elif args.mode == 'recover':
         result = recover(board)
+    elif args.mode == 'abandon':
+        result = abandon(board, args.abandon_decision)
     else:
         result = run(args.mode, board, args.runner_pass, args.still_pass, maker=args.maker)
     print(json.dumps(result, indent=2))
