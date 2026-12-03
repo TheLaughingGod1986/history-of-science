@@ -1361,10 +1361,28 @@ def _wait_add_to_prompt_enabled(page, *, timeout_s: float = 90) -> bool:
     return False
 
 
-def attach_image_to_prompt(page, ref: Path) -> bool:
+# One visible overlay option whose own filename token is exactly the stem. Zero or several refuse.
+EXACT_ASSET_JS = r"""(stem) => {
+  const hits = [...document.querySelectorAll('button[role="option"],[role="option"]')].filter(o => {
+    const r = o.getBoundingClientRect();
+    if (!(r.width > 0 && r.height > 0)) return false;
+    if (!o.closest('.cdk-overlay-pane,[role="dialog"],[role="listbox"],[role="menu"]')) return false;
+    const t = ((o.innerText || '') + ' ' + (o.getAttribute('aria-label') || '')).toLowerCase();
+    return t.split(/[\s,;]+/).some(w => w.replace(/\.(png|jpe?g|webp)$/, '') === stem);
+  });
+  if (hits.length !== 1) return 'matches:' + hits.length;
+  hits[0].click();
+  return 'exact';
+}"""
+
+
+def attach_image_to_prompt(page, ref: Path, *, exact_identity: bool = False) -> bool:
     """Attach an arbitrary still to the Flow agent prompt (HOS start-frame I2V).
 
     Same upload path as Orbit identity attach, without Orbit filename asserts.
+
+    exact_identity (guarded callers): select only the complete, unique filename
+    stem; never a truncated match, an already-active/newest/first asset, or Animate.
     """
     ref = Path(ref).resolve()
     if not ref.exists():
@@ -1547,8 +1565,9 @@ def attach_image_to_prompt(page, ref: Path) -> bool:
     project_url = getattr(page, "_orbit_flow_project_url", None) or (
         page.url if "/edit/" not in (getattr(page, "url", "") or "") else None
     )
-    stem = ref.stem.lower()[:24]
-    page.evaluate(
+    stem = ref.stem.lower() if exact_identity else ref.stem.lower()[:24]
+    if not exact_identity:
+      page.evaluate(
         """(stem) => {
           const inOverlay = el => typeof el.closest === 'function' &&
             !!el.closest('.cdk-overlay-pane,[role="dialog"],[role="listbox"],[role="menu"]') &&
@@ -1603,7 +1622,7 @@ def attach_image_to_prompt(page, ref: Path) -> bool:
             page.wait_for_timeout(700)
         except Exception:
             pass
-    clicked = page.evaluate(
+    clicked = page.evaluate(EXACT_ASSET_JS, stem) if exact_identity else page.evaluate(
         """(stem) => {
           const inOverlay = el => typeof el.closest === 'function' &&
             !!el.closest('.cdk-overlay-pane,[role="dialog"],[role="listbox"],[role="menu"]') &&
@@ -1632,6 +1651,8 @@ def attach_image_to_prompt(page, ref: Path) -> bool:
         stem,
     )
     print(f"  frames tile click={clicked}", flush=True)
+    if exact_identity and clicked != "exact":
+        raise RuntimeError(f"Exact start-frame asset not uniquely selectable: {clicked!r}")
     page.wait_for_timeout(800)
     if project_url and "/edit/" in (getattr(page, "url", "") or ""):
         page.goto(project_url, wait_until="domcontentloaded", timeout=60_000)
@@ -1698,6 +1719,8 @@ def attach_image_to_prompt(page, ref: Path) -> bool:
         except Exception:
             pass
 
+    if exact_identity:
+        raise RuntimeError("Exact start frame not wired; no Animate fallback")
     print("  trying gallery right-click Animate…", flush=True)
     if try_context_animate(page):
         page.wait_for_timeout(1500)

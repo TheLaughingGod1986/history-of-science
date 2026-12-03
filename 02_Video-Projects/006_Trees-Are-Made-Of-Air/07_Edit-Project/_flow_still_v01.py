@@ -336,6 +336,9 @@ def make_still(
     style_refs=None,
     plan_path: Path | None = None,
     media_root: Path | None = None,
+    replace_prompt: bool = False,
+    diagnostic_path: Path | None = None,
+    exact_ref_count: bool = False,
 ) -> Path:
     """Arm Flow Image 16:9 with the style refs and prompt, Create once, save the new still."""
     if create_guard is None:
@@ -360,21 +363,26 @@ def make_still(
     attached = sum(1 for ref in refs if ref.exists() and attach_completed_style_ref(page, ref))
     chips = v02.ingredient_chip_count(page)
     print(f"  style refs attached={attached} chips={chips}", flush=True)
-    if attached != len(refs) or chips < len(refs):
+    if attached != len(refs) or chips < len(refs) or (exact_ref_count and chips != len(refs)):
         raise RuntimeError("style refs not attached; refusing Create before upload/selection completes")
     make_still.refs_attached = chips
     box = flow.editor_box(page)
     if not box:
         raise RuntimeError("prompt editor missing")
     page.mouse.click(box["x"] + min(box["w"] - 40, 200), box["y"] + max(8, box["h"] / 2))
-    page.keyboard.press("End")
-    page.keyboard.insert_text(prompt)
+    if replace_prompt:
+        flow.set_prompt(page, prompt)
+    else:
+        page.keyboard.press("End")
+        page.keyboard.insert_text(prompt)
     page.wait_for_timeout(400)
     if len(flow._editor_prompt_text(page) or "") < 80:
         raise RuntimeError("still prompt not armed")
     before = all_img_srcs(page)
     dest.parent.mkdir(parents=True, exist_ok=True)
-    page.screenshot(path=str(dest.with_suffix(".armed.png")))
+    screenshot = diagnostic_path if diagnostic_path is not None else dest.with_suffix(".armed.png")
+    screenshot.parent.mkdir(parents=True, exist_ok=True)
+    page.screenshot(path=str(screenshot))
     v02.submit_create(page, create_guard=create_guard)
     t0 = time.time()
     while time.time() - t0 < timeout_s:
