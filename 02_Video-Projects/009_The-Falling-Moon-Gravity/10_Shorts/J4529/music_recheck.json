@@ -1,0 +1,16 @@
+{
+  "verdict": "PASS",
+  "bed": "05_Music/hos_009_score_v04_synth.wav",
+  "seconds": 535.3,
+  "bpm": 52.2,
+  "brief_pace": "Pace: 60-68 BPM",
+  "fail": [],
+  "warn": [],
+  "waived": [],
+  "matches": [],
+  "waiver": null,
+  "rules": {
+    "similarity_fail": 0.8,
+    "compared_seconds": 300
+  }
+}
