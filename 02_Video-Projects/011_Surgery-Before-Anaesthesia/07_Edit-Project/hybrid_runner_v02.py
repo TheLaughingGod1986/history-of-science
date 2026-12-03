@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""J4638 v02 correction checkpoint; NOT RELEASED. Unarmed without merged independent approval.
+"""J4638 v02 hybrid runner; NOT RELEASED. Unarmed without merged independent approval.
 
 No automatic stills, retries, Lower Priority or upscales. Missing hashed start
 frames stop before opening Flow. Free still preparation may be separately run
@@ -185,14 +185,51 @@ def attached_reference(page, reference, alternatives):
     return dict(src=slots['src'], approved_sha256=digest(reference), pixel_distance=round(score, 4))
 
 
-def prior_intents(state):
+def prior_intents(state, accounting):
+    """Budget actual/ambiguous submissions; retain all immutable no-click files."""
     intents = []
     for p in sorted(state.glob('*.intent.json')):
         value = read(p)
-        require(value.get('row_id') and type(value.get('max_credits')) is int and value['max_credits'] > 0, 'corrupt local intent')
+        require(value.get('row_id') and type(value.get('max_credits')) is int and
+                value['max_credits'] > 0 and value.get('charge'), 'corrupt local intent')
+        entry = accounting.snapshot()['charges'].get(value['charge'])
+        proof = p.with_suffix('.no_click.json')
+        if entry and entry['status'] == 'NOT_SUBMITTED':
+            require(entry['amount'] == 0 and proof.is_file() and
+                    read(proof).get('charge') == value['charge'] and
+                    read(proof).get('mouse_invoked') is False, 'unproved no-click attempt')
+            continue
         intents.append(value)
-    require(len({r['row_id'] for r in intents}) == len(intents), 'duplicate local attempt')
+    require(len({r['row_id'] for r in intents}) == len(intents), 'duplicate submitted local attempt')
     return intents
+
+
+def attempt_identity(row_id, retry_pass, accounting):
+    tag = row_id.replace(':', '_')
+    charge = 'HOS:011:hybrid-v01:' + row_id
+    old = STATE / f'{tag}.intent.json'
+    if retry_pass is None:
+        require(not old.exists(), 'existing attempt needs independent no-click retry approval')
+        return tag, charge
+    review = approval(retry_pass, 'no_click_retry')
+    require(review.get('row_id') == row_id, 'retry approval belongs to another row')
+    prior_tag = review.get('prior_tag')
+    require(isinstance(prior_tag, str) and re.fullmatch(re.escape(tag) + r'(?:\.retry_[0-9a-f]{12})?', prior_tag), 'invalid prior attempt identity')
+    old = STATE / f'{prior_tag}.intent.json'
+    proof = old.with_suffix('.no_click.json')
+    require(old.is_file() and proof.is_file() and review.get('intent_sha256') == digest(old) and
+            review.get('proof_sha256') == digest(proof), 'retry needs exact reviewed no-click evidence')
+    require(not (MEDIA / '04_Generated-Clips/hybrid_v01' / f'{prior_tag}_t01.mp4').exists(), 'prior attempt has an output; recover instead of retry')
+    intent, evidence = read(old), read(proof)
+    prior_charge = intent['charge']
+    entry = accounting.snapshot()['charges'].get(prior_charge)
+    require(intent['row_id'] == row_id and entry and entry['status'] == 'NOT_SUBMITTED' and
+            entry['amount'] == 0 and evidence.get('charge') == prior_charge and
+            evidence.get('mouse_invoked') is False and
+            not accounting.snapshot()['reservations'][entry['reservation']]['active'],
+            'only proven unsubmitted released attempts may retry')
+    suffix = digest(retry_pass)[:12]
+    return tag + '.retry_' + suffix, charge + ':retry:' + suffix
 
 
 def read_configured_ui(page, row):
@@ -204,11 +241,120 @@ def read_configured_ui(page, row):
     return raw, live, clean
 
 
-def run_batch(ids, runner_pass, refs, pilot_pass=None, references_pass=None):
-    require(False, 'v02 correction checkpoint incomplete: J4639 items 5-6 and integration tests remain; no Create')
+def write_record(path, value):
+    base.immutable_bytes(path, (json.dumps(value, sort_keys=True) + '\n').encode())
+
+
+def reserve_and_click(accounting, *, current, row, charge, live, intent_path,
+                      create_path, raw, clean, attached, frame_sha):
+    """Caller holds shared WriterLock. A mouse call is the ambiguity boundary.
+
+    No local attempt is written on a reservation refusal. After an intent is
+    durable, all failures before invoking mouse.click are proven no-clicks.
+    Never infer no-click from a click exception or a missing output.
+    """
+    require(not intent_path.exists() and not create_path.exists(), 'local attempt already exists')
+    require(charge not in accounting.snapshot()['charges'], 'shared charge already exists')
+    cost = row['max_credits']
+    accounting.reserve(charge, 'HOS:011', cost, live=live, floor=0)
+    pending = False
+    clicking = False
+    intent = dict(row, frame_sha256=frame_sha, status='SUBMITTING', charge=charge)
+    try:
+        write_record(intent_path, intent)
+        accounting.intent(charge, charge, cost, live=live, floor=0)
+        pending = True
+        write_record(create_path, dict(ui=clean, attachment=attached, at=base.now_iso(), charge=charge))
+        require(current.evaluate(ATTACHMENT_JS).get('src') == attached['src'], 'attachment changed before click')
+        final = current.evaluate(EVIDENCE_JS, raw)
+        require(isinstance(final, dict) and final.get('ready') is True, 'UI drift before Create')
+        target = base._extract_trusted_click_target(final.get('target'))
+        mouse = getattr(current, 'mouse', None)
+        require(target is not None and callable(getattr(mouse, 'click', None)), 'ambiguous trusted Create target')
+        clicking = True
+        mouse.click(*target)
+        accounting.resolve(charge, submitted=True, evidence=dict(ui=clean, at=base.now_iso()))
+        return intent
+    except BaseException:
+        if not clicking:
+            proof = dict(charge=charge, status='NOT_SUBMITTED', mouse_invoked=False, at=base.now_iso())
+            if pending:
+                accounting.resolve(charge, submitted=False, evidence=proof)
+            accounting.release(charge)
+            if intent_path.exists():
+                write_record(intent_path.with_suffix('.no_click.json'), proof)
+        # A mouse exception leaves PENDING and its reservation intact. A crash
+        # between events is also conservative and requires independent recovery.
+        raise
+
+
+def output_receipt(row, dest, frame_sha, charge):
+    """Capture an output before any balance settlement. No Create or posting."""
+    require(dest.is_file(), 'output is not available for receipt')
+    adapter_hash = digest(dest)
+    base.strip_audio(dest)
+    technical = base.technical_report(dest, required_s=8)
+    return dict(row_id=row['row_id'], status='PENDING_REVIEW', path=str(dest),
+                sha256=digest(dest), technical=technical,
+                adapter_output_sha256=adapter_hash, raw_download_sha256=None,
+                raw_hash_note='Flow adapter strips audio before returning; raw bytes unavailable',
+                frame_sha256=frame_sha, charge=charge)
+
+
+def recover_output(row_id, recovery_pass):
+    """Create-free receipt/settlement, using an independently merged exact receipt.
+
+    Harvest must already have downloaded the existing generation. This command
+    never imports Playwright or the Flow generation adapter. A PENDING ambiguous
+    click cannot be promoted here. Shared posting needs exact provider evidence,
+    reviewed as a separate recovery approval; balance deltas alone are unsafe.
+    """
+    review = approval(recovery_pass, 'recovery')
+    tag = review.get('attempt_tag', row_id.replace(':', '_'))
+    require(isinstance(tag, str) and re.fullmatch(re.escape(row_id.replace(':', '_')) + r'(?:\.retry_[0-9a-f]{12})?', tag), 'invalid recovery attempt identity')
+    intent = read(STATE / f'{tag}.intent.json')
+    require(intent['row_id'] == row_id, 'intent identity mismatch')
+    charge = intent['charge']
+    require(review.get('row_id') == row_id and review.get('charge') == charge,
+            'recovery approval belongs to another row or charge')
+    dest = MEDIA / '04_Generated-Clips/hybrid_v01' / f'{tag}_t01.mp4'
+    require(dest.is_file() and digest(dest) == review.get('output_sha256'), 'reviewed harvested output missing or changed')
+    receipt_path = STATE / f'{tag}.receipt.json'
+    with base.SharedFlowAccounting() as accounting:
+        try:
+            snapshot = accounting.snapshot()
+            entry = snapshot['charges'].get(charge)
+            require(entry is not None and entry['status'] == 'CHARGED', 'only confirmed submitted output can recover')
+            require(entry['amount'] == intent['max_credits'], 'recovery charge amount mismatch')
+            if receipt_path.exists():
+                receipt = read(receipt_path)
+                require(receipt['charge'] == charge and receipt['row_id'] == row_id and
+                        receipt['path'] == str(dest) and receipt['sha256'] == digest(dest), 'existing receipt mismatch')
+            else:
+                receipt = output_receipt(intent, dest, intent['frame_sha256'], charge)
+                write_record(receipt_path, receipt)
+                write_record(dest.with_suffix('.receipt.json'), receipt)
+            write_record(dest.with_suffix('.receipt.json'), receipt)
+            write_record(STATE / (row_id.replace(':', '_') + '.receipt.json'), receipt)
+            require(receipt['technical']['ok'], 'technical output failure; no retake authorized')
+            if not entry['posted']:
+                provider = review.get('provider_debit')
+                require(isinstance(provider, dict) and provider.get('charge') == charge and
+                        provider.get('credits') == entry['amount'] and provider.get('ref'),
+                        'independently reviewed exact provider debit required')
+                accounting.reconcile_posted(charge, evidence=dict(approval_sha256=digest(recovery_pass), provider=provider))
+            if accounting.snapshot()['reservations'][entry['reservation']]['active']:
+                accounting.release(entry['reservation'])
+        finally:
+            accounting.export_ai_spend(base.canonical_spend_ledger(), by='codex')
+    return receipt
+
+
+def run_batch(ids, runner_pass, refs, pilot_pass=None, references_pass=None, retry_pass=None):
     require(os.environ.get('HOS011_HYBRID_SUBMIT') == '1', 'not armed')
     require(datetime.now(timezone.utc) >= CUTOVER, 'before 5 December cutover')
     require(1 <= len(ids) <= 5 and len(ids) == len(set(ids)), 'one to five distinct rows required')
+    require(retry_pass is None or len(ids) == 1, 'reviewed no-click retry runs one row only')
     release = approval(runner_pass, 'runner')
     scope = read(SCOPE)
     # Rebuild without NAS delivery reads to detect any plan/ruling drift.
@@ -245,18 +391,17 @@ def run_batch(ids, runner_pass, refs, pilot_pass=None, references_pass=None):
     prompts = {r['row_id']: r['prompt'] for r in read(HERE / 'PICTURE_PLAN_v04.json')['rows']}
     with base.SharedFlowAccounting() as accounting:
         require(not accounting.snapshot()['pending'], 'shared pending Create unresolved')
-        intents = prior_intents(STATE)
+        intents = prior_intents(STATE, accounting)
         attempted = {r['row_id'] for r in intents}
         with sync_playwright() as playwright:
             browser = playwright.chromium.connect_over_cdp(os.environ.get('ORBIT_FLOW_CDP', 'http://127.0.0.1:9222'))
             page = base.open_flow_page(browser, flow.FLOW_HOME, lambda p, u: p.goto(u, wait_until='domcontentloaded'))
             for row in rows:
-                tag = row['row_id'].replace(':', '_')
+                tag, charge = attempt_identity(row['row_id'], retry_pass, accounting)
                 dest = archive / f'{tag}_t01.mp4'
                 require(not dest.exists(), 'output already exists; no overwrite')
                 frame = frames[row['row_id']]
                 frame_sha = digest(frame)
-                charge = 'HOS:011:hybrid-v01:' + row['row_id']
                 evidence = {}
                 def guard(current):
                     # Refresh balance immediately before reading the configured UI.
@@ -270,19 +415,10 @@ def run_batch(ids, runner_pass, refs, pilot_pass=None, references_pass=None):
                     cost = check_submission(row, now=datetime.now(timezone.utc), model=raw['models'][0], credits=row['max_credits'], balance=live,
                         shared_liability=snapshot['liability'], pending=snapshot['pending'], attempted=attempted,
                         total_reserved=sum(r['max_credits'] for r in intents), phase_reserved=sum(r['max_credits'] for r in intents if r['phase'] == row['phase']), pilot_kept=kept)
-                    # Durable local attempt before a shared reservation or click.
-                    intent = dict(row, frame_sha256=frame_sha, status='SUBMITTING', charge=charge)
-                    base.immutable_bytes(STATE / f'{tag}.intent.json', (json.dumps(intent, sort_keys=True) + '\n').encode())
-                    accounting.reserve(charge, 'HOS:011', cost, live=live, floor=0)
-                    accounting.intent(charge, charge, cost, live=live, floor=0)
-                    base.immutable_bytes(STATE / f'{tag}.create.json', (json.dumps(dict(ui=clean, attachment=attached, at=base.now_iso(), charge=charge), sort_keys=True) + '\n').encode())
-                    require(current.evaluate(ATTACHMENT_JS).get('src') == attached['src'], 'attachment changed before click')
-                    final = current.evaluate(EVIDENCE_JS, raw)
-                    require(isinstance(final, dict) and final.get('ready') is True, 'UI drift before Create; reconcile pending intent')
-                    target = base._extract_trusted_click_target(final.get('target'))
-                    require(target is not None, 'ambiguous trusted Create target')
-                    current.mouse.click(*target)
-                    accounting.resolve(charge, submitted=True, evidence=dict(ui=clean, at=base.now_iso()))
+                    intent = reserve_and_click(accounting, current=current, row=row, charge=charge,
+                        live=live, intent_path=STATE / f'{tag}.intent.json',
+                        create_path=STATE / f'{tag}.create.json', raw=raw, clean=clean,
+                        attached=attached, frame_sha=frame_sha)
                     evidence.update(balance=live, charge=charge)
                     intents.append(intent)
                     attempted.add(row['row_id'])
@@ -291,39 +427,49 @@ def run_batch(ids, runner_pass, refs, pilot_pass=None, references_pass=None):
                         attempts=1, resolution='720p', duration_s=8, aspect='16:9',
                         allow_omni=row['model'] == 'Omni 1.2 Flash', reuse_project=False, create_guard=guard)
                     require(evidence.get('charge') == charge, 'output returned without guarded Create')
+                    receipt = output_receipt(row, dest, frame_sha, charge)
+                    write_record(STATE / f'{tag}.receipt.json', receipt)
+                    write_record(STATE / (row['row_id'].replace(':', '_') + '.receipt.json'), receipt)
+                    write_record(archive / f'{tag}.receipt.json', receipt)
+                    require(receipt['technical']['ok'], 'technical output failure; no retake authorized')
                     after = base.read_live_balance(page)
-                    require(evidence['balance'] - after == row['max_credits'], 'charge not reconciled; stop before another row')
+                    require(evidence['balance'] - after == row['max_credits'], 'charge not reconciled; use Create-free recovery before another row')
                     accounting.reconcile_posted(charge, evidence=dict(before=evidence['balance'], after=after, at=base.now_iso()))
                     accounting.release(charge)
-                    adapter_output_sha256 = digest(dest)
-                    base.strip_audio(dest)
-                    technical = base.technical_report(dest, required_s=8)
-                    receipt = dict(row_id=row['row_id'], status='PENDING_REVIEW', path=str(dest), sha256=digest(dest),
-                                   technical=technical, adapter_output_sha256=adapter_output_sha256, raw_download_sha256=None,
-                                   raw_hash_note='Flow adapter strips audio before returning; raw bytes unavailable', frame_sha256=frame_sha, charge=charge)
-                    payload = (json.dumps(receipt, sort_keys=True) + '\n').encode()
-                    base.immutable_bytes(STATE / f'{tag}.receipt.json', payload)
-                    base.immutable_bytes(archive / f'{tag}.receipt.json', payload)
-                    require(technical['ok'], 'technical output failure; no retake authorized')
+                except BaseException:
+                    entry = accounting.snapshot()['charges'].get(charge)
+                    if entry and entry['status'] in ('CHARGED', 'PENDING'):
+                        recovery_path = STATE / f'{tag}.recovery.json'
+                        if not recovery_path.exists():
+                            write_record(recovery_path, dict(row_id=row['row_id'], charge=charge,
+                                status='HARVEST_REQUIRED' if not dest.exists() else 'RECEIPT_OR_SETTLEMENT_REQUIRED',
+                                expected_path=str(dest), output_sha256=digest(dest) if dest.is_file() else None,
+                                frame_sha256=frame_sha, charge_status=entry['status'], at=base.now_iso()))
+                    raise
                 finally:
                     accounting.export_ai_spend(base.canonical_spend_ledger(), by='codex')
 
 
 def main():
     p = argparse.ArgumentParser(description=__doc__)
-    p.add_argument('command', choices=['plan', 'submit'])
+    p.add_argument('command', choices=['plan', 'submit', 'recover'])
     p.add_argument('--rows', nargs='+')
     p.add_argument('--runner-pass', type=Path)
     p.add_argument('--references', type=Path)
     p.add_argument('--pilot-pass', type=Path)
     p.add_argument('--references-pass', type=Path)
+    p.add_argument('--recovery-pass', type=Path)
+    p.add_argument('--retry-pass', type=Path)
     args = p.parse_args()
     if args.command == 'plan':
         value = build()
         print(json.dumps(dict(rows=len(value['rows']), caps=value['caps'], armed=False, create_clicks=0, credits_spent=0), indent=2))
+    elif args.command == 'recover':
+        require(args.rows and len(args.rows) == 1 and args.recovery_pass, 'one row and merged recovery approval required')
+        recover_output(args.rows[0], args.recovery_pass)
     else:
         require(args.rows and args.runner_pass and args.references, 'rows, independent runner approval and references required')
-        run_batch(args.rows, args.runner_pass, args.references, args.pilot_pass, args.references_pass)
+        run_batch(args.rows, args.runner_pass, args.references, args.pilot_pass, args.references_pass, args.retry_pass)
 
 if __name__ == '__main__':
     main()

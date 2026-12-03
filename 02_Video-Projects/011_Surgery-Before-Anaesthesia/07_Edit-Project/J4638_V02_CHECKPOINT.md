@@ -1,3 +1,5 @@
+> Historical incomplete checkpoint. Superseded by J4638_HANDOFF.md and the finished v02 review proposal. No release was issued by this checkpoint.
+
 # J4638 v02 correction checkpoint — incomplete, no release
 
 Codex covering, 3 December 2026. Continues the independent FIX in J4639; this is a resumable implementation checkpoint, not a review, PASS, completed preparation job or generation authority. Original PR 904 remains unapproved. No Create, accounting mutation, credit spend, media generation, upload or scheduling occurred.

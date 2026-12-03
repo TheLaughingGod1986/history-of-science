@@ -83,8 +83,8 @@ class Corrections(unittest.TestCase):
             with self.subTest(changes=changes), self.assertRaises(runner.GuardError):
                 runner.validate_ui(dict(raw, **changes),row,balance=24)
 
-    def test_checkpoint_cannot_submit_even_when_armed(self):
-        with patch.dict('os.environ', {'HOS011_HYBRID_SUBMIT': '1'}), \
+    def test_unarmed_cannot_submit(self):
+        with patch.dict('os.environ', {}, clear=True), \
              patch.object(runner, 'approval') as approval, self.assertRaises(runner.GuardError):
             runner.run_batch(['P1:01a'], None, None)
         approval.assert_not_called()
