@@ -1,0 +1,97 @@
+{
+  "sfx": {
+    "command": [
+      "/opt/homebrew/opt/python@3.14/bin/python3.14",
+      "/Users/benjaminoats/YouTube/orbit-with-ben/scripts/sfx_kit.py",
+      "level",
+      "--vo",
+      "/Volumes/MiniWork/scratch/J4511/out/stems/vo.wav",
+      "--sfx",
+      "/Volumes/MiniWork/scratch/J4511/out/stems/sfx.wav",
+      "--bed",
+      "/Volumes/MiniWork/scratch/J4511/out/stems/bed.wav",
+      "--minutes",
+      "0.310",
+      "--out",
+      "/Volumes/MiniWork/scratch/J4511/qa/sfx.json"
+    ],
+    "exit": 0,
+    "output": "SFX level PASS: VO -21.0 LUFS, SFX -48.9 LUFS, 1 hits"
+  },
+  "open": {
+    "command": [
+      "/opt/homebrew/opt/python@3.14/bin/python3.14",
+      "/Users/benjaminoats/YouTube/History Of Science/00_Brand/Channel-Setup/tools/gate_shorts_open.py",
+      "check",
+      "/Volumes/MiniWork/scratch/J4511/out/hos_009_s05_astronauts_float_v01.mp4",
+      "--air-date",
+      "2026-12-20",
+      "--sheet-dir",
+      "/Volumes/MiniWork/scratch/J4511/qa",
+      "--meta",
+      "/Volumes/MiniWork/scratch/J4511/out/hos_009_s05_astronauts_float_v01_meta.json",
+      "--script",
+      "/Volumes/MiniWork/scratch/J4511/qa/spoken.txt",
+      "--vo",
+      "/Volumes/MiniWork/scratch/J4511/out/stems/vo.wav"
+    ],
+    "exit": 0,
+    "output": "PASS  hos_009_s05_astronauts_float_v01.mp4  dur=18.6s  audio=-17.1dB  motion=18.99  f0diff=4.26  cut1=2.8s  vo_onset=0.14s  tail_gap=1.05s  vo_src=/Volumes/MiniWork/scratch/J4511/out/stems/vo.wav  dhash=1c4c664e4a5a2c4a\n   full-bleed 0.00s  fills the frame  sharp above/middle/below=None/0.572/None  detail top/centre/bottom=7.89/20.64/7.31  spread top/bottom=50.32/37.93\n   full-bleed 0.25s  fills the frame  sharp above/middle/below=None/0.595/None  detail top/centre/bottom=8.32/21.33/7.11  spread top/bottom=50.17/36.22\n   full-bleed 0.50s  fills the frame  sharp above/middle/below=None/0.607/None  detail top/centre/bottom=8.54/21.41/6.85  spread top/bottom=49.39/34.96\n   full-bleed whole Short  0/19 frames padded at one a second, 0/38 at two a second  padded stretches: none  no end card named in meta\n   sheet /Volumes/MiniWork/scratch/J4511/qa/hos_009_s05_astronauts_float_v01_open_sheet.jpg"
+  },
+  "picture": {
+    "command": [
+      "/opt/homebrew/opt/python@3.14/bin/python3.14",
+      "/Users/benjaminoats/YouTube/History Of Science/scripts/picture_qa.py",
+      "/Volumes/MiniWork/scratch/J4511/out/hos_009_s05_astronauts_float_v01.mp4",
+      "--cuts",
+      "/Volumes/MiniWork/scratch/J4511/qa/cuts.json",
+      "--pool",
+      "/Volumes/MiniWork/scratch/J4511/qa/pool.json",
+      "--out-dir",
+      "/Volumes/MiniWork/scratch/J4511/qa/picture",
+      "--terminal-loop",
+      "/Volumes/MiniWork/scratch/J4511/qa/terminal_loop.json"
+    ],
+    "exit": 0,
+    "output": "WARN   0:01 row float_1 /Volumes/data/mac-mini-archive/YouTube/History Of Science/02_Video-Projects/009_The-Falling-Moon-Gravity/04_Generated-Clips/part05/raw/v01/06_iss_apple_t1.mp4: sharpness: upscaled 2.35x, may look soft\nWARN   0:04 row float_2 /Volumes/data/mac-mini-archive/YouTube/History Of Science/02_Video-Projects/009_The-Falling-Moon-Gravity/04_Generated-Clips/part01/raw/v01/02_apple_and_moon_t1.mp4: sharpness: upscaled 2.35x, may look soft; low detail: edge density 0.0159 < film p5 0.0199\nWARN   0:08 row float_3 /Volumes/data/mac-mini-archive/YouTube/History Of Science/02_Video-Projects/009_The-Falling-Moon-Gravity/04_Generated-Clips/part05/raw/v01/05_iss_orbit_t1.mp4: sharpness: upscaled 2.35x, may look soft\nWARN   0:12 row float_4 /Volumes/data/mac-mini-archive/YouTube/History Of Science/02_Video-Projects/009_The-Falling-Moon-Gravity/04_Generated-Clips/part03/raw/v01/05_shot_orbit_t1.mp4: sharpness: upscaled 2.35x, may look soft\nWARN   0:16 row float_5 /Volumes/data/mac-mini-archive/YouTube/History Of Science/02_Video-Projects/009_The-Falling-Moon-Gravity/04_Generated-Clips/part03/raw/v01/01_really_falling_t1.mp4: sharpness: upscaled 2.35x, may look soft\nWARN   0:18 row float_6 /Volumes/data/mac-mini-archive/YouTube/History Of Science/02_Video-Projects/009_The-Falling-Moon-Gravity/04_Generated-Clips/part05/raw/v01/06_iss_apple_t1.mp4: sharpness: upscaled 2.35x, may look soft; terminal loop: prescribed return classified; human moving/phone and audio review; samples do not establish seamless motion\npicture QA PASS: 0 of 6 cuts fail, 6 to look at -> /Volumes/MiniWork/scratch/J4511/qa/picture/PICTURE_QA.md, /Volumes/MiniWork/scratch/J4511/qa/picture/picture_qa_review.jpg"
+  },
+  "polish": {
+    "command": [
+      "/opt/homebrew/opt/python@3.14/bin/python3.14",
+      "/Users/benjaminoats/YouTube/orbit-with-ben/scripts/polish_gate.py",
+      "/Volumes/MiniWork/scratch/J4511/out/hos_009_s05_astronauts_float_v01.mp4",
+      "--cuts",
+      "/Volumes/MiniWork/scratch/J4511/qa/cuts.json",
+      "--out",
+      "/Volumes/MiniWork/scratch/J4511/qa/polish.json"
+    ],
+    "exit": 0,
+    "output": "float_1     1.4s /Volumes/data/mac-mini-archi ok\nfloat_2     3.7s /Volumes/data/mac-mini-archi WARN low detail: edge density 0.0159 < film p5 0.0199\nfloat_3     7.5s /Volumes/data/mac-mini-archi ok\nfloat_4    11.8s /Volumes/data/mac-mini-archi ok\nfloat_5    15.5s /Volumes/data/mac-mini-archi ok\nfloat_6    18.1s /Volumes/data/mac-mini-archi ok\npolish gate PASS: 0 of 6 rows failed, 1 to look at -> /Volumes/MiniWork/scratch/J4511/qa/polish.json"
+  },
+  "music": {
+    "command": [
+      "/opt/homebrew/opt/python@3.14/bin/python3.14",
+      "/Users/benjaminoats/YouTube/orbit-with-ben/scripts/music_gate.py",
+      "/Users/benjaminoats/YouTube/History Of Science/02_Video-Projects/009_The-Falling-Moon-Gravity",
+      "--bed",
+      "/Users/benjaminoats/YouTube/History Of Science/02_Video-Projects/009_The-Falling-Moon-Gravity/05_Music/hos_009_score_v04_synth.wav",
+      "--video",
+      "/Volumes/MiniWork/scratch/J4511/out/hos_009_s05_astronauts_float_v01.mp4",
+      "--out",
+      "/Volumes/MiniWork/scratch/J4511/qa/music.json"
+    ],
+    "exit": 0,
+    "output": "WARN reused: couldn't read part01_zoo_of_stuff_v02.mp3 to compare (OSError); download it or pass --others\nWARN reused: couldn't read part01_zoo_of_stuff_v02.wav to compare (OSError); download it or pass --others\nmusic gate PASS: hos_009_score_v04_synth.wav, 535.3 s, about 52.2 BPM, brief Pace: 60-68 BPM"
+  },
+  "vo": {
+    "command": [
+      "bash",
+      "/Users/benjaminoats/YouTube/History Of Science/00_Brand/Channel-Setup/tools/vo_check_py312.sh",
+      "/Volumes/MiniWork/scratch/J4511/out/stems/vo.wav",
+      "--script",
+      "/Volumes/MiniWork/scratch/J4511/qa/spoken.txt"
+    ],
+    "exit": 0,
+    "output": "PASS  vo.wav  0:18.60  mean -24.2 dB  peak -5.0 dB  135 wpm\n   warn  pace 135 wpm (< 145); expect a long film \u2014 see STUDIO_PLAYBOOK.md \u00a74 speed\n   warn  replace at ~0:08.86: script 'earth at about kilometres an hour it's' / heard 'earth at about kilometers an hour it's' \u2014 sounds alike (likely the transcriber); listen"
+  }
+}

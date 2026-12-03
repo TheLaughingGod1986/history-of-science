@@ -1,0 +1,182 @@
+{
+  "job": "J4511",
+  "film": "009",
+  "short_id": "s05_astronauts_float",
+  "version": "v01",
+  "status": "DRAFT, NOT PASSED",
+  "file": "/Volumes/MiniWork/scratch/J4511/out/hos_009_s05_astronauts_float_v01.mp4",
+  "sha256": "592aa8e75438065b7ecbaab02ddcedea695c8073b133adfa83d0fa0ec028c2be",
+  "duration_s": 18.6,
+  "youtube_title_draft": "Why Do Astronauts Float in Space?",
+  "youtube_title_alt": "Why Do Astronauts Float?",
+  "promotes": "009",
+  "promotes_video_id": "wiyfRnsTfTY",
+  "title_on_screen": "How Isaac Newton Proved Gravity Using the Moon",
+  "spoken": "The astronauts inside float because they're falling too, right along with it. The International Space Station flies around the Earth at about twenty-eight thousand kilometres an hour. It's not floating above gravity. It's falling all the time, just like the Moon.",
+  "vo_source": "02_Voiceover/hos_009_part05_falling_around_the_world_v01.mp3 (52.95-58.50 then 40.12-52.32 s, atempo 1.00)",
+  "vo_src_sha256": "10ebaf45388d4041090efe29c678f5689d061b42d1ab88ace84ef9fcf0035171",
+  "words_count": 41,
+  "first_word_s": 0.11,
+  "last_word_end_s": 17.55,
+  "tail_gap_s": 1.05,
+  "loop_sentence": "It's falling all the time, just like the moon. The astronauts inside float because they're falling too, right along with it.",
+  "hook": {
+    "lines": [
+      "Astronauts float because",
+      "they're always falling"
+    ],
+    "font_size": 74,
+    "box_px": [
+      55,
+      583,
+      896,
+      791
+    ],
+    "box_pct_y": [
+      34.5,
+      46.7
+    ]
+  },
+  "scale_card": {
+    "kind": "SCALE",
+    "line1": "28,000 km/h",
+    "window_s": [
+      6.1,
+      8.95
+    ],
+    "box_px": [
+      264,
+      985,
+      687,
+      1101
+    ],
+    "band_y_px": [
+      578,
+      1113
+    ]
+  },
+  "title_overlay": {
+    "title": "How Isaac Newton Proved Gravity Using the Moon",
+    "video_id": "wiyfRnsTfTY",
+    "window_s": [
+      9.6,
+      13.8
+    ],
+    "box_px": [
+      114,
+      185,
+      837,
+      372
+    ]
+  },
+  "bed": {
+    "source": "05_Music/hos_009_score_v04_synth.wav",
+    "offset_s": 300.0,
+    "tail_crossfade_s": 1.5,
+    "bed_db": -21.0
+  },
+  "sfx": {
+    "tick_source": "008_Lightning-Franklin/06_Sound-Effects/kit_v01/sfx_hos_tick_ink_v01.wav",
+    "at_s": 6.1,
+    "sfx_db": -14.0
+  },
+  "picture_plan": [
+    {
+      "row": "float_1",
+      "timeline_in": 0.0,
+      "timeline_out": 2.8,
+      "plate": "06_iss_apple_t1.mp4",
+      "source_path": "/Volumes/data/mac-mini-archive/YouTube/History Of Science/02_Video-Projects/009_The-Falling-Moon-Gravity/04_Generated-Clips/part05/raw/v01/06_iss_apple_t1.mp4",
+      "source_sha256": "fdb9d44a9758029c16b0a31ce6266b932832faad8a5c009f0b4afd48f9183187",
+      "source_in": 4.6,
+      "source_out": 7.4,
+      "crop_x": 1716,
+      "hold_s": 2.8,
+      "upscale": 2.35,
+      "note": "Astronaut floating inside the station (frame 0 + hook)"
+    },
+    {
+      "row": "float_2",
+      "timeline_in": 2.8,
+      "timeline_out": 4.6,
+      "plate": "02_apple_and_moon_t1.mp4",
+      "source_path": "/Volumes/data/mac-mini-archive/YouTube/History Of Science/02_Video-Projects/009_The-Falling-Moon-Gravity/04_Generated-Clips/part01/raw/v01/02_apple_and_moon_t1.mp4",
+      "source_sha256": "bc3ad225b09a2fc090c4cbe694eb3aeeb0cf5999cd6c6d6262be81a1adcc90e6",
+      "source_in": 1.2,
+      "source_out": 3.0,
+      "crop_x": 1576,
+      "hold_s": 1.8,
+      "upscale": 2.35,
+      "note": "Apple falls from the tree: 'they're falling too'"
+    },
+    {
+      "row": "float_3",
+      "timeline_in": 4.6,
+      "timeline_out": 10.4,
+      "plate": "05_iss_orbit_t1.mp4",
+      "source_path": "/Volumes/data/mac-mini-archive/YouTube/History Of Science/02_Video-Projects/009_The-Falling-Moon-Gravity/04_Generated-Clips/part05/raw/v01/05_iss_orbit_t1.mp4",
+      "source_sha256": "388678624ab6255f1a8b4ad9b87a32932981b6257a249d32f82d8e84730f06a0",
+      "source_in": 1.6,
+      "source_out": 7.4,
+      "crop_x": 625,
+      "hold_s": 5.8,
+      "upscale": 2.35,
+      "note": "Space station over the Earth: 28,000 kilometres an hour"
+    },
+    {
+      "row": "float_4",
+      "timeline_in": 10.4,
+      "timeline_out": 13.3,
+      "plate": "05_shot_orbit_t1.mp4",
+      "source_path": "/Volumes/data/mac-mini-archive/YouTube/History Of Science/02_Video-Projects/009_The-Falling-Moon-Gravity/04_Generated-Clips/part03/raw/v01/05_shot_orbit_t1.mp4",
+      "source_sha256": "0878c30646fa8b7158044a5e3d52a584a1cf4fda8accc76f6aa747fca8405f1b",
+      "source_in": 5.0,
+      "source_out": 7.9,
+      "crop_x": 1420,
+      "hold_s": 2.9,
+      "upscale": 2.35,
+      "note": "Newton's cannonball on its orbit: 'not floating above gravity'"
+    },
+    {
+      "row": "float_5",
+      "timeline_in": 13.3,
+      "timeline_out": 17.7,
+      "plate": "01_really_falling_t1.mp4",
+      "source_path": "/Volumes/data/mac-mini-archive/YouTube/History Of Science/02_Video-Projects/009_The-Falling-Moon-Gravity/04_Generated-Clips/part03/raw/v01/01_really_falling_t1.mp4",
+      "source_sha256": "ab4b40bc2e65af13f8303ef41776f67b39c2106bfcf4881a51afc76d84289cec",
+      "source_in": 0.5,
+      "source_out": 4.9,
+      "crop_x": 1330,
+      "hold_s": 4.4,
+      "upscale": 2.35,
+      "note": "The Moon sinking along its curve: 'falling all the time, just like the moon'"
+    },
+    {
+      "row": "float_6",
+      "timeline_in": 17.7,
+      "timeline_out": 18.6,
+      "plate": "06_iss_apple_t1.mp4",
+      "source_path": "/Volumes/data/mac-mini-archive/YouTube/History Of Science/02_Video-Projects/009_The-Falling-Moon-Gravity/04_Generated-Clips/part05/raw/v01/06_iss_apple_t1.mp4",
+      "source_sha256": "fdb9d44a9758029c16b0a31ce6266b932832faad8a5c009f0b4afd48f9183187",
+      "source_in": 3.7,
+      "source_out": 4.6,
+      "crop_x": 1716,
+      "hold_s": 0.9,
+      "upscale": 2.35,
+      "note": "Terminal loop preroll flowing into frame 0"
+    }
+  ],
+  "upscale": 2.35,
+  "heard": false,
+  "watched": false,
+  "spend_gbp": 0,
+  "spend_credits": 0,
+  "gates_exit": {
+    "sfx": 0,
+    "open": 0,
+    "picture": 0,
+    "polish": 0,
+    "music": 0,
+    "vo": 0
+  }
+}
