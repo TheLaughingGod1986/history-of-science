@@ -1,0 +1,58 @@
+{
+  "version": 3,
+  "format": "short",
+  "cut": 5,
+  "duration": 18.6,
+  "last_vo_word": 17.55,
+  "source": {
+    "path": "/Volumes/data/mac-mini-archive/YouTube/History Of Science/02_Video-Projects/009_The-Falling-Moon-Gravity/04_Generated-Clips/part05/raw/v01/06_iss_apple_t1.mp4",
+    "sha256": "fdb9d44a9758029c16b0a31ce6266b932832faad8a5c009f0b4afd48f9183187"
+  },
+  "words": {
+    "path": "/Volumes/MiniWork/scratch/J4526/qa/words.json",
+    "sha256": "a00af827df1e2cc6dc149aed136039912ae5366423f6bceb65466ee108f415a3"
+  },
+  "vo": {
+    "path": "/Volumes/MiniWork/scratch/J4526/out/stems/vo.wav",
+    "sha256": "6240e78c05575028f93d5df8197974d08a47c45e2e4e680414e50d8fa62ef9f7"
+  },
+  "prescription": {
+    "path": "/Volumes/MiniWork/scratch/J4526/qa/PRESCRIPTION.md",
+    "sha256": "20bdb2ace895ca7cbd41c0caa3479eb1ea65fc55e3822f64bd8c3bd5149a0e82"
+  },
+  "source_in": 3.7,
+  "source_out": 4.6,
+  "framing": {
+    "operations": [
+      {
+        "op": "scale",
+        "width": 3008,
+        "height": 1692,
+        "interpolation": "lanczos"
+      },
+      {
+        "op": "crop",
+        "x": 1716,
+        "y": 0,
+        "width": 952,
+        "height": 1692
+      },
+      {
+        "op": "setsar",
+        "num": 1,
+        "den": 1
+      },
+      {
+        "op": "fps",
+        "num": 30,
+        "den": 1
+      }
+    ],
+    "output": [
+      952,
+      1692
+    ],
+    "portrait_width": "nearest_even",
+    "source_sar_policy": "absent_sar_and_dar_pixel_array"
+  }
+}
