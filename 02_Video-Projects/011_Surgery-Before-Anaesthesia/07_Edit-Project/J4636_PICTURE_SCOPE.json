@@ -1,0 +1,378 @@
+{
+  "job": "J4636",
+  "film": "HOS:011",
+  "decision": "CONDITIONAL_GO_ROUTE_B1",
+  "date": "2026-12-03",
+  "by": "codex",
+  "source_commit": "9f04a61a638ea4779b221908a26b715692e1bc8d",
+  "source_pr": 788,
+  "generation_authorized": false,
+  "not_before": "2026-12-05T00:00:00Z",
+  "caps": {
+    "total_first_take_credits": 886,
+    "pilot_credits": 58,
+    "remaining_credits": 828,
+    "max_takes_per_row": 1,
+    "max_batch_rows": 5,
+    "cash": 0,
+    "headroom_floor": 0
+  },
+  "pilot_rows": [
+    "P1:01a",
+    "P1:01b",
+    "P1:02b",
+    "P2:03a"
+  ],
+  "rows": [
+    {
+      "row_id": "P1:01a",
+      "model": "Veo 3.1 - Lite",
+      "max_credits": 5
+    },
+    {
+      "row_id": "P1:01b",
+      "model": "Veo 3.1 - Lite",
+      "max_credits": 5
+    },
+    {
+      "row_id": "P1:02a",
+      "model": "Veo 3.1 - Lite",
+      "max_credits": 5
+    },
+    {
+      "row_id": "P1:02b",
+      "model": "Omni 1.2 Flash",
+      "max_credits": 24
+    },
+    {
+      "row_id": "P1:03a",
+      "model": "Veo 3.1 - Lite",
+      "max_credits": 5
+    },
+    {
+      "row_id": "P1:03b",
+      "model": "Veo 3.1 - Lite",
+      "max_credits": 5
+    },
+    {
+      "row_id": "P1:04a",
+      "model": "Omni 1.2 Flash",
+      "max_credits": 24
+    },
+    {
+      "row_id": "P1:05a",
+      "model": "Omni 1.2 Flash",
+      "max_credits": 24
+    },
+    {
+      "row_id": "P1:05b",
+      "model": "Omni 1.2 Flash",
+      "max_credits": 24
+    },
+    {
+      "row_id": "P1:06a",
+      "model": "Omni 1.2 Flash",
+      "max_credits": 24
+    },
+    {
+      "row_id": "P1:07b",
+      "model": "Omni 1.2 Flash",
+      "max_credits": 24
+    },
+    {
+      "row_id": "P1:08a",
+      "model": "Veo 3.1 - Lite",
+      "max_credits": 5
+    },
+    {
+      "row_id": "P1:08b",
+      "model": "Omni 1.2 Flash",
+      "max_credits": 24
+    },
+    {
+      "row_id": "P1:09a",
+      "model": "Veo 3.1 - Lite",
+      "max_credits": 5
+    },
+    {
+      "row_id": "P1:09c",
+      "model": "Omni 1.2 Flash",
+      "max_credits": 24
+    },
+    {
+      "row_id": "P2:02a",
+      "model": "Veo 3.1 - Lite",
+      "max_credits": 5
+    },
+    {
+      "row_id": "P2:02b",
+      "model": "Omni 1.2 Flash",
+      "max_credits": 24
+    },
+    {
+      "row_id": "P2:03a",
+      "model": "Omni 1.2 Flash",
+      "max_credits": 24
+    },
+    {
+      "row_id": "P2:04b",
+      "model": "Omni 1.2 Flash",
+      "max_credits": 24
+    },
+    {
+      "row_id": "P2:05b",
+      "model": "Veo 3.1 - Lite",
+      "max_credits": 5
+    },
+    {
+      "row_id": "P2:06a",
+      "model": "Veo 3.1 - Lite",
+      "max_credits": 5
+    },
+    {
+      "row_id": "P2:07a",
+      "model": "Omni 1.2 Flash",
+      "max_credits": 24
+    },
+    {
+      "row_id": "P2:08a",
+      "model": "Veo 3.1 - Lite",
+      "max_credits": 5
+    },
+    {
+      "row_id": "P2:09a",
+      "model": "Veo 3.1 - Lite",
+      "max_credits": 5
+    },
+    {
+      "row_id": "P2:10a",
+      "model": "Veo 3.1 - Lite",
+      "max_credits": 5
+    },
+    {
+      "row_id": "P3:02a",
+      "model": "Veo 3.1 - Lite",
+      "max_credits": 5
+    },
+    {
+      "row_id": "P3:03a",
+      "model": "Veo 3.1 - Lite",
+      "max_credits": 5
+    },
+    {
+      "row_id": "P3:03b",
+      "model": "Veo 3.1 - Lite",
+      "max_credits": 5
+    },
+    {
+      "row_id": "P3:04a",
+      "model": "Veo 3.1 - Lite",
+      "max_credits": 5
+    },
+    {
+      "row_id": "P3:04b",
+      "model": "Veo 3.1 - Lite",
+      "max_credits": 5
+    },
+    {
+      "row_id": "P3:05a",
+      "model": "Veo 3.1 - Lite",
+      "max_credits": 5
+    },
+    {
+      "row_id": "P3:06a",
+      "model": "Omni 1.2 Flash",
+      "max_credits": 24
+    },
+    {
+      "row_id": "P3:06b",
+      "model": "Omni 1.2 Flash",
+      "max_credits": 24
+    },
+    {
+      "row_id": "P3:07a",
+      "model": "Omni 1.2 Flash",
+      "max_credits": 24
+    },
+    {
+      "row_id": "P3:08a",
+      "model": "Veo 3.1 - Lite",
+      "max_credits": 5
+    },
+    {
+      "row_id": "P3:08b",
+      "model": "Veo 3.1 - Lite",
+      "max_credits": 5
+    },
+    {
+      "row_id": "P3:10a",
+      "model": "Veo 3.1 - Lite",
+      "max_credits": 5
+    },
+    {
+      "row_id": "P4:02a",
+      "model": "Veo 3.1 - Lite",
+      "max_credits": 5
+    },
+    {
+      "row_id": "P4:02b",
+      "model": "Omni 1.2 Flash",
+      "max_credits": 24
+    },
+    {
+      "row_id": "P4:03b",
+      "model": "Omni 1.2 Flash",
+      "max_credits": 24
+    },
+    {
+      "row_id": "P4:04a",
+      "model": "Veo 3.1 - Lite",
+      "max_credits": 5
+    },
+    {
+      "row_id": "P4:04b",
+      "model": "Veo 3.1 - Lite",
+      "max_credits": 5
+    },
+    {
+      "row_id": "P4:05a",
+      "model": "Omni 1.2 Flash",
+      "max_credits": 24
+    },
+    {
+      "row_id": "P4:05b",
+      "model": "Omni 1.2 Flash",
+      "max_credits": 24
+    },
+    {
+      "row_id": "P4:07a",
+      "model": "Veo 3.1 - Lite",
+      "max_credits": 5
+    },
+    {
+      "row_id": "P4:07b",
+      "model": "Veo 3.1 - Lite",
+      "max_credits": 5
+    },
+    {
+      "row_id": "P4:08a",
+      "model": "Veo 3.1 - Lite",
+      "max_credits": 5
+    },
+    {
+      "row_id": "P4:09a",
+      "model": "Veo 3.1 - Lite",
+      "max_credits": 5
+    },
+    {
+      "row_id": "P4:09b",
+      "model": "Omni 1.2 Flash",
+      "max_credits": 24
+    },
+    {
+      "row_id": "P5:02a",
+      "model": "Omni 1.2 Flash",
+      "max_credits": 24
+    },
+    {
+      "row_id": "P5:02b",
+      "model": "Veo 3.1 - Lite",
+      "max_credits": 5
+    },
+    {
+      "row_id": "P5:03b",
+      "model": "Veo 3.1 - Lite",
+      "max_credits": 5
+    },
+    {
+      "row_id": "P5:04b",
+      "model": "Omni 1.2 Flash",
+      "max_credits": 24
+    },
+    {
+      "row_id": "P5:05a",
+      "model": "Omni 1.2 Flash",
+      "max_credits": 24
+    },
+    {
+      "row_id": "P5:05b",
+      "model": "Omni 1.2 Flash",
+      "max_credits": 24
+    },
+    {
+      "row_id": "P5:06b",
+      "model": "Omni 1.2 Flash",
+      "max_credits": 24
+    },
+    {
+      "row_id": "P5:07b",
+      "model": "Omni 1.2 Flash",
+      "max_credits": 24
+    },
+    {
+      "row_id": "P5:08a",
+      "model": "Omni 1.2 Flash",
+      "max_credits": 24
+    },
+    {
+      "row_id": "P5:09a",
+      "model": "Veo 3.1 - Lite",
+      "max_credits": 5
+    },
+    {
+      "row_id": "P5:10a",
+      "model": "Veo 3.1 - Lite",
+      "max_credits": 5
+    },
+    {
+      "row_id": "P5:11a",
+      "model": "Veo 3.1 - Lite",
+      "max_credits": 5
+    },
+    {
+      "row_id": "P5:11b",
+      "model": "Veo 3.1 - Lite",
+      "max_credits": 5
+    },
+    {
+      "row_id": "P5:13a",
+      "model": "Veo 3.1 - Lite",
+      "max_credits": 5
+    },
+    {
+      "row_id": "P5:13b",
+      "model": "Veo 3.1 - Lite",
+      "max_credits": 5
+    },
+    {
+      "row_id": "P5:14b",
+      "model": "Veo 3.1 - Lite",
+      "max_credits": 5
+    },
+    {
+      "row_id": "P5:15a",
+      "model": "Omni 1.2 Flash",
+      "max_credits": 24
+    },
+    {
+      "row_id": "P5:16b_closing_watch_and_globe",
+      "model": "Omni 1.2 Flash",
+      "max_credits": 24
+    }
+  ],
+  "release_conditions": [
+    "Versioned post-cutover scope and guarded runner independently reviewed at exact commit",
+    "Fresh live model, price, Ultra account, balance and shared liabilities verified before Create",
+    "Four pilot plates reviewed KEEP for house style and intended used windows before remaining 63 rows",
+    "No retakes or paid stills under this allowance; separate Chief scope if needed"
+  ],
+  "jobs": {
+    "prepare hybrid scope/runner": "J4638",
+    "independent runner review": "J4639",
+    "four-shot pilot": "J4640",
+    "pilot style review": "J4641",
+    "remaining 63 plates": "J4642",
+    "complete picture review": "J4643",
+    "final assembly and gates": "J4644"
+  }
+}
