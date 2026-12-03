@@ -3,7 +3,7 @@
   "title": "Anesthesia: The Day Surgery Stopped Hurting",
   "air": "2026-12-17",
   "ready_by": "2026-12-06",
-  "summary": "Slotted Thu 17 Dec 2026 18:00 London (Ben watch Mon 14 Dec; unified J3734 line-up, 25 Nov; promoted into active HOS WIP). Script v02, facts, quote check, and long VO locked (532.720 s, 0 new long VO credits needed). Mechanical picture plan v03 accepted (J2659) and all 26 free rows + timing rough v11 built (J2563, PR #650). No capability hold. Next: £0 Flow pass-1 price pass (66 plates), P5:16b reuse fix, and guarded runner build, plus 16-19s Shorts scripts v03 & thumb brief.",
+  "summary": "Slotted Thu 17 Dec 2026 18:00 London (Ben watch Mon 14 Dec; unified J3734 line-up, 25 Nov; promoted into active HOS WIP). Script v02, facts, quote check, and long VO locked (532.720 s, 0 new long VO credits needed). Mechanical picture plan v03 accepted (J2659) and all 26 free rows + timing rough v11 built (J2563, PR #650). No capability hold. Next: \u00a30 Flow pass-1 price pass (66 plates), P5:16b reuse fix, and guarded runner build, plus 16-19s Shorts scripts v03 & thumb brief.",
   "stages": {
     "topic": {
       "state": "done",
@@ -28,7 +28,7 @@
       "state": "done",
       "due": "2026-11-15",
       "owner": "Cursor",
-      "note": "Locked hos_011_vo_v01 (532.72 s, five chapters, Ben Orbit Narrator eleven_v3; WAV sha256 d873f1d0…, MP3 sha256 9fdd84d5…). J2286 listening review of all five chapters: KEEP, no pickups, no re-recording; the two 1.5 s pauses in Across the Ocean sit inside a held beat and stay. Full-file vo_check PASS, 0 word fails. Acting Chief closed J2245 on 10 Nov; lock recorded in VO_STATUS.md (J2475).",
+      "note": "Locked hos_011_vo_v01 (532.72 s, five chapters, Ben Orbit Narrator eleven_v3; WAV sha256 d873f1d0\u2026, MP3 sha256 9fdd84d5\u2026). J2286 listening review of all five chapters: KEEP, no pickups, no re-recording; the two 1.5 s pauses in Across the Ocean sit inside a held beat and stay. Full-file vo_check PASS, 0 word fails. Acting Chief closed J2245 on 10 Nov; lock recorded in VO_STATUS.md (J2475).",
       "steps": [
         5,
         5
@@ -55,29 +55,29 @@
     "picture": {
       "state": "doing",
       "due": "2026-12-08",
-      "owner": "Codex",
-      "note": "v03 mechanical timing accepted (J2659) and 26/26 free rows built (J2563/PR #650). 66 Flow plates await price pass & Chief GO (generation_authorized: false).",
-      "waiting": "£0 Flow pass-1 price pass, P5:16b fix, and guarded runner build (queued by J3734), then Chief GO before mint",
-      "since": "2026-11-25",
+      "owner": "codex",
+      "note": "J4636: conditional GO on 67 hybrid Flow plates (886 credits incl. four-shot 58-credit pilot). Preserve 26 free rows; dedicated closing plate replaces overlap. No film PASS.",
+      "waiting": "J4638 prepares post-cutover runner; independent runner and pilot reviews before bulk generation",
+      "since": "2026-12-03",
       "underway": false,
       "steps": [
         26,
         93
       ],
-      "steps_unit": "rows built (26 free rows done; 66 Flow plates + P5:16b pending price pass & mint)"
+      "steps_unit": "rows built (26 free; 67 generated pending gated production)"
     },
     "edit": {
       "state": "todo",
       "due": "2026-12-12",
-      "note": "J2659 accepts v03 timing. J2563 resumes 26 free rows and internal rough with 67 slates; use J2659_CHIEF_DECISION.md source overrides, reuse check and overlay cue schedule.",
+      "note": "J4636 retains J2659 timing, locked VO and source overrides; dedicated closing plate; final render must contain no slates.",
       "owner": "codex",
       "underway": false,
-      "waiting": "After 66 Flow plates mint & pass review (timing rough v11 already built in J2563)"
+      "waiting": "After J4636 picture chain delivers accepted 93-row set; assembly target 12 Dec, Ben watch 14 Dec"
     },
     "thumbnails": {
       "state": "todo",
       "due": "2026-12-12",
-      "waiting": "Brief v01 locked (J3740 / HOS PR #790); £0 Flow Nano Banana 2 key art & serif covers after picture lock"
+      "waiting": "Brief v01 locked (J3740 / HOS PR #790); \u00a30 Flow Nano Banana 2 key art & serif covers after picture lock"
     },
     "ben_ok": {
       "state": "todo",
