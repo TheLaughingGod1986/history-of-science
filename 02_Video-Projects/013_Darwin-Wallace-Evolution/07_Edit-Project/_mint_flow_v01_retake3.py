@@ -27,7 +27,7 @@ ROW = 'P6:06a_origin_fifth_edition'
 RESERVATION = 'HOS013_ROW63_T4'
 CUTOFF = datetime(2026, 12, 5, tzinfo=timezone.utc)
 STATE = Path.home() / '_desk/state/flow/hos013-row63-t4'
-MAKER = 'codex'
+WORKERS = ('codex', 'gemini', 'claudecode', 'cursor', 'macbook', 'macbook-2')
 p1.REQUIRED_STILL_MODEL = 'Nano Banana 2.1'
 
 
@@ -37,7 +37,9 @@ def require(ok, reason):
 
 
 def cutoff(now=None):
-    require((now or datetime.now(timezone.utc)) < CUTOFF, 'Quality cutoff reached; no fallback')
+    now = now or datetime.now(timezone.utc)
+    require(now.tzinfo is not None and now.utcoffset() is not None, 'cutoff requires timezone-aware datetime')
+    require(now < CUTOFF, 'Quality cutoff reached; no fallback')
 
 
 def load_board(path=HERE / BOARD):
@@ -66,16 +68,36 @@ def json_file(path):
     return json.loads(Path(path).read_text())
 
 
-def still_pass(board, frame, approval):
+def worker(maker):
+    require(maker in WORKERS, 'explicit valid worker identity required')
+    return maker
+
+
+def family(agent):
+    if agent in ('claude', 'claudecode'):
+        return 'claude'
+    if agent in ('codex', 'macbook', 'macbook-2'):
+        return 'codex'
+    return agent
+
+
+def still_pass(board, frame, approval, *, state=None):
     data = json_file(approval)
-    require(frame.is_file() and frame.name == Path(board['row']['still']['file']).name,
+    require(frame.is_file() and frame.resolve() == Path(board['row']['still']['file']).resolve(),
             'missing take-4 start frame')
     digest = p1.sha256_file(frame)
+    receipt = json_file((state if state is not None else STATE) / 'still_t4.receipt.json')
+    worker(receipt.get('maker'))
+    require(receipt.get('sha256') == digest and receipt.get('row_id') == ROW and
+            receipt.get('take') == 4 and receipt.get('mode') == 'still' and
+            receipt.get('record', {}).get('board_sha256') == BOARD_SHA and
+            receipt.get('record', {}).get('maker') == receipt.get('maker'),
+            'still receipt identity/hash mismatch')
     require(data.get('status') == 'PASS' and data.get('kind') == 'still' and
             data.get('row_id') == ROW and data.get('take') == 4 and
             data.get('board_sha256') == BOARD_SHA and data.get('sha256') == digest and
             data.get('reviewer') in ('claude', 'claudecode', 'gemini', 'grok', 'ben') and
-            data.get('maker') == MAKER and data['reviewer'] != data['maker'] and
+            data.get('maker') == receipt['maker'] and family(data['reviewer']) != family(data['maker']) and
             bool(data.get('ref')) and
             data.get('acceptance') == {str(i): 'PASS' for i in range(1, 9)},
             'still PASS absent, mismatched, incomplete or maker-issued')
@@ -91,13 +113,21 @@ def runner_pass(path):
     repo = p1.repo_root_from(HERE)
     commit = data.get('commit', '')
     require(len(commit) == 40 and all(c in '0123456789abcdef' for c in commit), 'invalid reviewed commit')
-    subprocess.run(['git', 'merge-base', '--is-ancestor', commit, 'origin/main'], cwd=repo, check=True)
+    try:
+        subprocess.run(['git', 'merge-base', '--is-ancestor', commit, 'origin/main'], cwd=repo, check=True)
+    except subprocess.CalledProcessError as exc:
+        raise GuardError('reviewed commit is not available on origin/main') from exc
     # Pin all dependencies as well as this runner: no unreviewed helper drift.
     for rel in [HERE.relative_to(repo) / n for n in
                 ('_mint_flow_v01_retake3.py', '_mint_flow_v01_pass1.py')] + [
                 Path('04_Audio/tools/orbit_flow_veo_ui.py'),
+                Path('04_Audio/tools/orbit_gemini_veo.py'),
+                Path('02_Video-Projects/004_Whats-Really-Inside-An-Atom/10_Shorts/_mint_covers_live_v02_stills_cdp.py'),
                 Path('02_Video-Projects/006_Trees-Are-Made-Of-Air/07_Edit-Project/_flow_still_v01.py')]:
-        approved = subprocess.check_output(['git', 'show', f'{commit}:{rel}'], cwd=repo)
+        try:
+            approved = subprocess.check_output(['git', 'show', f'{commit}:{rel}'], cwd=repo)
+        except subprocess.CalledProcessError as exc:
+            raise GuardError(f'reviewed dependency unavailable: {rel}') from exc
         require(approved == (repo / rel).read_bytes(), f'unreviewed runner dependency: {rel}')
 
 
@@ -140,13 +170,14 @@ def intent_once(state, mode, record):
         os.close(fd)
 
 
-def create(page, accounting, board, mode, state, *, frame=None, approval=None):
+def create(page, accounting, board, mode, state, *, frame=None, approval=None, maker=None):
     """One fresh guard, durable local intent and shared paid intent, one mouse click."""
+    worker(maker)
     accounting._assert_held()
     require(not (state / f'{mode}_t4.intent.json').exists(), 'duplicate/uncertain submit')
     cutoff()
     if mode == 'video':
-        digest = still_pass(board, frame, approval)
+        digest = still_pass(board, frame, approval, state=state)
         frame_settings(page.evaluate(FRAMES_JS))
     else:
         digest = None
@@ -166,12 +197,12 @@ def create(page, accounting, board, mode, state, *, frame=None, approval=None):
     require(isinstance(outcome, dict) and outcome.get('ready') is True, 'live UI drift before Create')
     exact_prompt(board, mode, page.evaluate(PROMPT_JS))
     if mode == 'video':
-        require(still_pass(board, frame, approval) == digest, 'start frame changed')
+        require(still_pass(board, frame, approval, state=state) == digest, 'start frame changed')
         frame_settings(page.evaluate(FRAMES_JS))
     cutoff()
     coords = p1._extract_trusted_click_target(outcome.get('target'))
     require(coords is not None, 'no trusted Create target')
-    record = dict(mode=mode, take=4, row_id=ROW, maker=MAKER, board_sha256=BOARD_SHA,
+    record = dict(mode=mode, take=4, row_id=ROW, maker=maker, board_sha256=BOARD_SHA,
                   prompt_sha256=PINS[mode], start_sha256=digest, ui=ui, at=p1.now_iso(), keep=False)
     intent_once(state, mode, record)
     if mode == 'video':
@@ -210,13 +241,14 @@ def dry_run(board):
                                'separate hash-pinned non-maker still PASS before video'])
 
 
-def run(mode, board, runner_approval, approval):
+def run(mode, board, runner_approval, approval, *, maker=None):
     require(os.environ.get('HOS013_ROW63_T4_SUBMIT') == '1', 'submit not armed')
+    worker(maker)
     runner_pass(runner_approval)
     cutoff()
     repo = p1.repo_root_from(HERE)
     still, archive, video = paths(board)
-    p1.verify_nas_archive_mounted(archive)
+    prepare_archive(archive)
     p1.require_active_spend_destination(p1.canonical_spend_ledger())
     with p1.SharedFlowAccounting() as accounting:
         require(not (STATE / f'{mode}_t4.intent.json').exists(), 'duplicate/uncertain submit')
@@ -236,6 +268,8 @@ def run(mode, board, runner_approval, approval):
         # The shared Flow adapter also wraps I2V prompts. Replace only this process's
         # wrapper with an exact-byte validator, and restore it in finally.
         original = flow.flow_prompt
+        previous_model = os.environ.get('ORBIT_FLOW_VEO_MODEL')
+        os.environ['ORBIT_FLOW_VEO_MODEL'] = 'Veo 3.1 - Quality'
         flow.flow_prompt = lambda prompt, **kw: exact_prompt(board, mode, prompt)
         try:
             with sync_playwright() as pw:
@@ -245,7 +279,7 @@ def run(mode, board, runner_approval, approval):
                 records = []
                 def guard(current):
                     require(not records, 'adapter attempted a second Create')
-                    record = create(current, accounting, board, mode, STATE, frame=still, approval=approval)
+                    record = create(current, accounting, board, mode, STATE, frame=still, approval=approval, maker=maker)
                     records.append(record)
                 if mode == 'still':
                     ref = p1.DEFAULT_NAS_MEDIA / '04_Generated-Clips/_style_refs/10_mint_jar_v01.jpg'
@@ -263,9 +297,13 @@ def run(mode, board, runner_approval, approval):
                 require(after == before - (100 if mode == 'video' else 0), 'unexpected post-Create balance')
                 if mode == 'video':
                     accounting.reconcile_posted(RESERVATION + '_VIDEO', evidence={'before': before, 'after': after})
-                    accounting.export_ai_spend(p1.canonical_spend_ledger(), by=MAKER)
+                    accounting.export_ai_spend(p1.canonical_spend_ledger(), by=maker)
         finally:
             flow.flow_prompt = original
+            if previous_model is None:
+                os.environ.pop('ORBIT_FLOW_VEO_MODEL', None)
+            else:
+                os.environ['ORBIT_FLOW_VEO_MODEL'] = previous_model
         if mode == 'video':
             subprocess.run(['ffmpeg', '-v', 'error', '-n', '-i', str(raw_video), '-map', '0:v:0',
                             '-c:v', 'copy', '-an', str(video)], check=True)
@@ -279,7 +317,7 @@ def run(mode, board, runner_approval, approval):
         else:
             p1._probe_image_16x9_or_valid(still, require_16x9=True)
             technical = {'review': 'PENDING_NON_MAKER_STILL_PASS'}
-        receipt = dict(job='J4515', row_id=ROW, take=4, mode=mode, maker=MAKER,
+        receipt = dict(job='J4515', row_id=ROW, take=4, mode=mode, maker=maker,
                        sha256=p1.sha256_file(dest), technical=technical, keep=False,
                        review_window_s=[0, 5.16], full_clip_review_s=8, record=records[0])
         p1.immutable_bytes(STATE / f'{mode}_t4.receipt.json', json.dumps(receipt, indent=2).encode())
@@ -289,24 +327,56 @@ def run(mode, board, runner_approval, approval):
         return receipt
 
 
+def prepare_archive(archive):
+    # Verify the existing parent first; never manufacture an unmounted /Volumes stub.
+    p1.verify_nas_archive_mounted(archive.parent)
+    archive.mkdir(exist_ok=True)
+    p1.verify_nas_archive_mounted(archive)
+
+
+def recover(board, *, state=None):
+    state = state if state is not None else STATE
+    still, archive, video = paths(board)
+    records = {}
+    candidates = list(state.glob('*_t4.*.json')) + list(archive.glob('*_t4.receipt.json'))
+    for path in candidates:
+        try:
+            raw = path.read_bytes()
+        except OSError as exc:
+            records[str(path)] = {'unreadable': True, 'error': str(exc)}
+            continue
+        try:
+            records[str(path)] = json.loads(raw)
+        except (ValueError, UnicodeError) as exc:
+            records[str(path)] = dict(corrupt_or_torn=True, bytes=len(raw),
+                sha256=p1.sha256_bytes(raw), error=str(exc))
+    outputs = {}
+    for path in (still, video, archive / 'P06_06a_origin_fifth_edition_t4_download.mp4',
+                 still.with_suffix('.armed.png'), video.with_suffix('.armed.png')):
+        if path.is_file():
+            try:
+                outputs[str(path)] = dict(sha256=p1.sha256_file(path), bytes=path.stat().st_size)
+            except OSError as exc:
+                outputs[str(path)] = {'unreadable': True, 'error': str(exc)}
+    return dict(keep=False, resubmit_allowed=False,
+        instruction='Inspect Flow project and shared charge under writer lock; Chief reconciliation only. Never clear an intent or retry Create.',
+        records=records, outputs=outputs, shared=p1.SharedFlowAccounting.peek_readonly())
+
+
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('mode', choices=['dry-run', 'still', 'video', 'recover'])
     parser.add_argument('--runner-pass', type=Path)
     parser.add_argument('--still-pass', type=Path)
+    parser.add_argument('--maker', choices=WORKERS)
     args = parser.parse_args(argv)
     board = load_board()
     if args.mode == 'dry-run':
         result = dry_run(board)
     elif args.mode == 'recover':
-        still, archive, video = paths(board)
-        result = dict(keep=False, resubmit_allowed=False,
-            instruction='Inspect Flow project and shared charge under writer lock; Chief reconciliation only. Never clear an intent or retry Create.',
-            records={p.name: json.loads(p.read_text()) for p in STATE.glob('*_t4.*.json')},
-            outputs={str(p): p1.sha256_file(p) for p in (still, video) if p.is_file()},
-            shared=p1.SharedFlowAccounting.peek_readonly())
+        result = recover(board)
     else:
-        result = run(args.mode, board, args.runner_pass, args.still_pass)
+        result = run(args.mode, board, args.runner_pass, args.still_pass, maker=args.maker)
     print(json.dumps(result, indent=2))
 
 if __name__ == '__main__':

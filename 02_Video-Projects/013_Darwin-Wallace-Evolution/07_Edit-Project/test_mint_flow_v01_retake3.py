@@ -4,6 +4,7 @@ import importlib.util
 import json
 from pathlib import Path
 import tempfile
+import subprocess
 import unittest
 from unittest.mock import Mock, patch
 from datetime import datetime, timezone
@@ -21,6 +22,15 @@ class Guards(unittest.TestCase):
         self.state = Path(self.tmp.name)
         self.frame = self.state / Path(self.board['row']['still']['file']).name
         self.frame.write_bytes(b'fake reviewed still')
+        self.board = copy.deepcopy(self.board)
+        self.board['row']['still']['file'] = str(self.frame)
+        self.receipt = self.state / 'still_t4.receipt.json'
+        self.receipt_data = dict(maker='codex', mode='still', row_id=t4.ROW, take=4,
+            sha256=t4.p1.sha256_file(self.frame), record=dict(board_sha256=t4.BOARD_SHA, maker='codex'))
+        self.receipt.write_text(json.dumps(self.receipt_data))
+        self.state_patch = patch.object(t4, 'STATE', self.state)
+        self.state_patch.start()
+        self.addCleanup(self.state_patch.stop)
         self.approval = self.state / 'pass.json'
         self.pass_data = dict(status='PASS', kind='still', row_id=t4.ROW, take=4,
             board_sha256=t4.BOARD_SHA, sha256=t4.p1.sha256_file(self.frame),
@@ -122,16 +132,16 @@ class Guards(unittest.TestCase):
              patch.object(t4.p1,'read_live_balance',return_value=5000), \
              patch.object(t4.p1,'read_live_still_evidence',return_value=raw), \
              patch.object(t4.p1,'_read_and_validate_live_still_evidence',return_value=(raw,raw)):
-            with self.assertRaises(TimeoutError): t4.create(page,acct,self.board,'still',self.state)
+            with self.assertRaises(TimeoutError): t4.create(page,acct,self.board,'still',self.state,maker='macbook-2')
             self.assertTrue((self.state/'still_t4.intent.json').exists())
-            with self.assertRaises(t4.GuardError): t4.create(page,acct,self.board,'still',self.state)
+            with self.assertRaises(t4.GuardError): t4.create(page,acct,self.board,'still',self.state,maker='macbook-2')
         self.assertEqual(page.mouse.click.call_count,1)
 
     def test_video_guard_cannot_click_without_still_pass(self):
         page=Mock()
         with t4.p1.SharedFlowAccounting(self.state/'shared') as acct, patch.object(t4,'cutoff'):
             with self.assertRaises(t4.GuardError):
-                t4.create(page,acct,self.board,'video',self.state,frame=self.frame,approval=None)
+                t4.create(page,acct,self.board,'video',self.state,frame=self.frame,approval=None,maker='macbook-2')
         page.mouse.click.assert_not_called()
         self.assertFalse((self.state/'video_t4.intent.json').exists())
 
@@ -141,7 +151,7 @@ class Guards(unittest.TestCase):
              patch.object(t4,'cutoff'), \
              patch.object(t4.p1,'read_live_balance',return_value=5000), \
              patch.object(t4.p1,'read_live_still_evidence',side_effect=t4.GuardError('price changed')):
-            with self.assertRaises(t4.GuardError): t4.create(page,acct,self.board,'still',self.state)
+            with self.assertRaises(t4.GuardError): t4.create(page,acct,self.board,'still',self.state,maker='macbook-2')
         page.mouse.click.assert_not_called()
         self.assertFalse((self.state/'still_t4.intent.json').exists())
 
@@ -149,5 +159,92 @@ class Guards(unittest.TestCase):
         with self.assertRaises(t4.GuardError): t4.runner_pass(None)
         with patch.dict('os.environ',{},clear=True):
             with self.assertRaises(t4.GuardError): t4.run('still',self.board,None,None)
+
+    def test_receipt_and_canonical_frame_required(self):
+        for key, value in [('sha256', '0'*64), ('maker', 'gemini'), ('mode', 'video'), ('take', 3)]:
+            self.receipt.write_text(json.dumps(self.receipt_data | {key:value}))
+            with self.assertRaises(t4.GuardError):
+                t4.still_pass(self.board, self.frame, self.approval)
+        self.receipt.write_text(json.dumps(self.receipt_data))
+        other = self.state / 'other' / self.frame.name
+        other.parent.mkdir(); other.write_bytes(self.frame.read_bytes())
+        with self.assertRaises(t4.GuardError):
+            t4.still_pass(self.board, other, self.approval)
+
+    def test_failover_maker_and_same_family_review(self):
+        for maker, reviewer, allowed in [('gemini','claude',True), ('gemini','gemini',False),
+                ('claudecode','claude',False), ('claudecode','gemini',True),
+                ('macbook-2','claudecode',True)]:
+            self.receipt.write_text(json.dumps(self.receipt_data | dict(maker=maker,
+                record=dict(board_sha256=t4.BOARD_SHA, maker=maker))))
+            self.approval.write_text(json.dumps(self.pass_data | dict(maker=maker,reviewer=reviewer)))
+            if allowed:
+                t4.still_pass(self.board, self.frame, self.approval)
+            else:
+                with self.assertRaises(t4.GuardError):
+                    t4.still_pass(self.board, self.frame, self.approval)
+        with self.assertRaises(t4.GuardError): t4.worker(None)
+        with self.assertRaises(t4.GuardError): t4.worker('chief')
+
+    def test_naive_cutoff_refuses(self):
+        with self.assertRaises(t4.GuardError): t4.cutoff(datetime(2026,12,4))
+
+    def test_archive_first_use_and_unmounted_parent(self):
+        parent = self.state / 'mounted'; parent.mkdir()
+        archive = parent / 'archive_v01_retake3'
+        seen = []
+        def verify(path):
+            self.assertTrue(path.is_dir())
+            seen.append(path)
+        with patch.object(t4.p1, 'verify_nas_archive_mounted', side_effect=verify):
+            t4.prepare_archive(archive)
+            t4.prepare_archive(archive)
+        self.assertEqual(seen, [parent,archive,parent,archive])
+        absent = self.state / 'unmounted' / 'archive'
+        with patch.object(t4.p1, 'verify_nas_archive_mounted', side_effect=t4.GuardError('unmounted')):
+            with self.assertRaises(t4.GuardError): t4.prepare_archive(absent)
+        self.assertFalse(absent.parent.exists())
+
+    def test_recovery_torn_record_and_partial_outputs_is_readonly(self):
+        archive = self.state / 'archive'; archive.mkdir()
+        video = archive / 'clip.mp4'
+        paths = [self.state/'video_t4.intent.json', archive/'video_t4.receipt.json',
+            archive/'P06_06a_origin_fifth_edition_t4_download.mp4',
+            self.frame.with_suffix('.armed.png'), video.with_suffix('.armed.png')]
+        for path in paths: path.write_bytes(b'{')
+        before = {str(p):p.read_bytes() for p in self.state.rglob('*') if p.is_file()}
+        with patch.object(t4, 'paths', return_value=(self.frame,archive,video)):
+            result = t4.recover(self.board, state=self.state)
+        self.assertFalse(result['resubmit_allowed'])
+        for path in paths[:2]:
+            self.assertTrue(result['records'][str(path)]['corrupt_or_torn'])
+            self.assertEqual(result['records'][str(path)]['sha256'],t4.p1.sha256_file(path))
+        for path in paths[2:]: self.assertIn(str(path), result['outputs'])
+        self.assertEqual(before, {str(p):p.read_bytes() for p in self.state.rglob('*') if p.is_file()})
+
+    def test_review_git_ancestry_and_transitive_dependency_pins(self):
+        repo = self.state / 'git'; repo.mkdir()
+        subprocess.run(['git','init','-q',str(repo)], check=True)
+        def git(*args):
+            return subprocess.check_output(['git','-C',str(repo),*args],stderr=subprocess.DEVNULL).decode().strip()
+        rels = ['film/_mint_flow_v01_retake3.py','film/_mint_flow_v01_pass1.py',
+            '04_Audio/tools/orbit_flow_veo_ui.py','04_Audio/tools/orbit_gemini_veo.py',
+            '02_Video-Projects/004_Whats-Really-Inside-An-Atom/10_Shorts/_mint_covers_live_v02_stills_cdp.py',
+            '02_Video-Projects/006_Trees-Are-Made-Of-Air/07_Edit-Project/_flow_still_v01.py']
+        for rel in rels:
+            path=repo/rel; path.parent.mkdir(parents=True,exist_ok=True); path.write_text(rel)
+        git('add','.'); git('-c','user.name=Fixture','-c','user.email=fixture@example.invalid','commit','-qm','fixture')
+        commit=git('rev-parse','HEAD'); git('update-ref','refs/remotes/origin/main',commit)
+        approval=self.state/'runner.json'
+        approval.write_text(json.dumps(dict(status='PASS',kind='runner',reviewer='gemini',
+            board_sha256=t4.BOARD_SHA,ref='independent',commit=commit)))
+        with patch.object(t4,'HERE',repo/'film'), patch.object(t4.p1,'repo_root_from',return_value=repo):
+            t4.runner_pass(approval)
+            for rel in rels:
+                path=repo/rel; original=path.read_bytes(); path.write_bytes(original+b'changed')
+                with self.assertRaises(t4.GuardError): t4.runner_pass(approval)
+                path.write_bytes(original)
+            git('update-ref','-d','refs/remotes/origin/main')
+            with self.assertRaises(t4.GuardError): t4.runner_pass(approval)
 
 if __name__=='__main__': unittest.main()
