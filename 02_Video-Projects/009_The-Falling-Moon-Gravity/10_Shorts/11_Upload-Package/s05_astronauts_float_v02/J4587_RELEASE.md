@@ -1,0 +1,1 @@
+J4587: Ben approved exact v02 (SHA-256 1943218bd93ad365dc7b6b947de4a2231975d0ce9d7ed4782ad5280f294f7ca3) on HOS:ASK:J4550. New private scheduled upload authorized for 13 December 2026, 11:30 UTC. The original staging receipt and package parity record describe J4550 before approval; this manifest supersedes that staging-only metadata. No media changed.
