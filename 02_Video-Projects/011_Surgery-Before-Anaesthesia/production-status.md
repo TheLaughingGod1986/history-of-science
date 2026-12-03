@@ -235,3 +235,32 @@ Repository validation: check_all.sh for HOS 011 completed after using the existi
 ```text
 ALL CHECKS PASS
 ```
+
+
+## J4636 — 3 December 2026: picture production restarted
+
+Codex elected acting Chief selected conditional Route B1: 67 dedicated Flow plates (38 Lite + 29 Omni 1.2 Flash 720p), 886 subscription-credit cap, one take per row, no cash. Four-shot 58-credit pilot first; independent runner review and first-use style KEEP required before the 828-credit remainder. Starts no earlier than 5 December; preparation starts immediately. Dedicated P5:16b replaces the overlapping callback; all 26 free rows, J2659 timing/source restrictions and locked narration remain.
+
+Full ruling and row-level allowance: `07_Edit-Project/J4636_CHIEF_DECISION.md` and `J4636_PICTURE_SCOPE.json`. HOS PR 788 remains unmerged; its old Quality runner stays unarmed. Fresh balance/account/liability/model/price checks are required at execution. No generation or picture/edit PASS in this job; no hearing or motion review claimed. Target finished master 12 December, Ben watch 14 December 18:00 London; planned 17 December air remains subject to gates and Ben.
+
+## Linked production jobs
+
+- J4638: prepare hybrid scope/runner
+- J4639: independent runner review
+- J4640: four-shot pilot
+- J4641: pilot style review
+- J4642: remaining 63 plates
+- J4643: complete picture review
+- J4644: final assembly and gates
+
+Each depends on its predecessor. J4638 follows completion of this ruling (J4636). A failed review keeps downstream work held.
+
+Repository validation for this decision-only change:
+
+```text
+Script score: 91.1/100 · PASS
+-- gate:episode: PASS
+ALL CHECKS PASS
+```
+
+These are repository checks, not rendered-picture approval.
