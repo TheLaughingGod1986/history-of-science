@@ -365,3 +365,24 @@ PASS  long  wiyfRnsTfTY  private 2026-12-03 18:00 UK  How Isaac Newton Proved Gr
   - **After (`savedUtc 22:23:45Z`, reload verified `22:23:51Z`/`22:23:55Z`):** Added fixed Video **`YqCWYlv_LCY`** (*Benjamin Franklin's Kite Experiment Explained*, element `7795823467320628027`, `durationMs 20000`, `left 0.0228, top 0.1308`), preserving Subscribe and Playlist (`startMs 498933`, `20000 ms`).
   - **Post-reload Studio & API metadata (`22:23:51Z` / `22:25:18Z`):** `Visibility = Scheduled` (`private 2026-12-03 18:00 UK` confirmed intact via `channel:audit`), `Not Made for Kids = true`, `Altered content = Yes`, `Paid promotion = No`.
 - **Checks & evidence:** Pre-change `npm run lint:package` PASS; post-Studio `npm run channel:audit` PASS (`80 videos, 0 errors`). Full sanitized receipts and screenshots: `00_Brand/Channel-Setup/audits/live_fixes/2026-11-28_J4053.md`, `2026-11-28_J4053_receipts.json`, and `j4053_screenshots/`.
+
+
+## J4497 — Halley Related link, 3 Dec 2026
+
+Codex covering J4497 — HOS 009 Halley Related follow-up, 3 December 2026.
+
+Set Related on FZTj5Pt8ae4 (When Did Halley's Comet Come Back?) from None to wiyfRnsTfTY (How Isaac Newton Proved Gravity Using the Moon). Authenticated API confirmed the parent Public at 18:29:13Z; its exact card was selectable in the HOS Studio picker. Used the existing HOS Studio tab under the studio writer lock; channel UCXp7HkBIl1LgaznXuZHJyRg verified.
+
+Studio confirmed All changes saved. Reload at 18:31:50.553233Z returned videoLinkageShortsAttribution.links[0].targetExternalVideoId=wiyfRnsTfTY. The first save attempt did not persist at reload; the second bounded attempt awaited the metadata_update HTTP 200 and Save disabled, then verified the persisted target.
+
+Made for Kids remains No, Altered content Yes, visibility Private and publishAt 2026-12-11T11:30:00Z (11:30 London) unchanged. Authenticated API comparison at 18:32:05Z found title, description, tags, languages, status, captions and content details unchanged for both videos. No thumbnail, test, caption, media or schedule controls were used. Paid promotion API false / Studio UNSET retained under the job ruling.
+
+Required checks:
+```
+SKIP  02_Video-Projects/009_The-Falling-Moon-Gravity/11_Upload-Package/PACKAGE_MANIFEST.json  (long already public; use channel:audit)
+PASS  02_Video-Projects/009_The-Falling-Moon-Gravity/10_Shorts/SHORTS_RELEASE.json
+83 videos, 0 errors.
+```
+Channel audit includes 48 public videos; API disclosure warnings are expected, and this Short's Yes disclosure is confirmed by Studio data. No other Shorts were changed; J3501 and J4275 retain their own follow-ups. Zero spend; no public watch pages opened. No remaining blocker for this link.
+
+Receipt: `10_Shorts/11_Upload-Package/s04_halleys_comet_v02/RELATED_READBACK_J4497.json`.
