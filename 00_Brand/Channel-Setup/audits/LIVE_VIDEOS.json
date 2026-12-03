@@ -1,20 +1,69 @@
 {
   "source": "scripts/channel-audit.ts --write-live (YouTube Data API, owner view)",
-  "pulledAt": "2026-11-28T04:11:19.586Z",
+  "pulledAt": "2026-12-03T20:08:02.579Z",
   "videos": [
+    {
+      "id": "TRkMMfqGez4",
+      "kind": "Short",
+      "title": "Why Do Astronauts Float in Space?",
+      "privacy": "private",
+      "scheduled": "2026-12-13 11:30 UK"
+    },
+    {
+      "id": "wiyfRnsTfTY",
+      "kind": "long",
+      "title": "How Isaac Newton Proved Gravity Using the Moon",
+      "privacy": "public",
+      "scheduled": ""
+    },
+    {
+      "id": "Q06JznmpgyE",
+      "kind": "Short",
+      "title": "Who Proved Lightning Is Electricity?",
+      "privacy": "private",
+      "scheduled": "2026-12-12 11:30 UK"
+    },
+    {
+      "id": "FZTj5Pt8ae4",
+      "kind": "Short",
+      "title": "When Did Halley's Comet Come Back?",
+      "privacy": "private",
+      "scheduled": "2026-12-11 11:30 UK"
+    },
+    {
+      "id": "G0IcPkqhDCg",
+      "kind": "Short",
+      "title": "What Were Franklin's Bells?",
+      "privacy": "private",
+      "scheduled": "2026-12-08 11:30 UK"
+    },
+    {
+      "id": "f_-BsKZf8X0",
+      "kind": "Short",
+      "title": "Why Did Franklin Never Patent the Lightning Rod?",
+      "privacy": "public",
+      "scheduled": ""
+    },
+    {
+      "id": "3QEIJ2I8q9s",
+      "kind": "Short",
+      "title": "Did an Apple Fall on Newton's Head?",
+      "privacy": "private",
+      "scheduled": "2026-12-06 11:30 UK"
+    },
+    {
+      "id": "4sYTV_rQcqs",
+      "kind": "Short",
+      "title": "How Does a Lightning Rod Work?",
+      "privacy": "public",
+      "scheduled": ""
+    },
     {
       "id": "__UtUYdEUwg",
       "kind": "Short",
       "title": "Why Was Franklin's Kite Experiment So Dangerous?",
       "privacy": "public",
       "scheduled": ""
-    },
-    {
-      "id": "f_-BsKZf8X0",
-      "kind": "Short",
-      "title": "Why Did Franklin Never Patent the Lightning Rod?",
-      "privacy": "private",
-      "scheduled": "2026-12-01 11:30 UK"
     },
     {
       "id": "YqCWYlv_LCY",
@@ -36,20 +85,6 @@
       "title": "What Would Happen If the Moon Stopped Moving?",
       "privacy": "private",
       "scheduled": "2026-12-04 11:30 UK"
-    },
-    {
-      "id": "wiyfRnsTfTY",
-      "kind": "long",
-      "title": "How Isaac Newton Proved Gravity Using the Moon",
-      "privacy": "private",
-      "scheduled": "2026-12-03 18:00 UK"
-    },
-    {
-      "id": "4sYTV_rQcqs",
-      "kind": "Short",
-      "title": "How Does a Lightning Rod Work?",
-      "privacy": "private",
-      "scheduled": "2026-11-29 11:30 UK"
     },
     {
       "id": "el30-mHiH-0",
@@ -248,6 +283,13 @@
       "scheduled": ""
     },
     {
+      "id": "qOZgess30h0",
+      "kind": "Short",
+      "title": "Invisible life is still everywhere",
+      "privacy": "public",
+      "scheduled": ""
+    },
+    {
       "id": "zI_eD3vFWmE",
       "kind": "Short",
       "title": "The first X-ray showed a wedding ring",
@@ -349,13 +391,6 @@
       "id": "_C92tIJCk8A",
       "kind": "long",
       "title": "How Did We Discover Germs?",
-      "privacy": "public",
-      "scheduled": ""
-    },
-    {
-      "id": "qOZgess30h0",
-      "kind": "Short",
-      "title": "Invisible life is still everywhere",
       "privacy": "public",
       "scheduled": ""
     }

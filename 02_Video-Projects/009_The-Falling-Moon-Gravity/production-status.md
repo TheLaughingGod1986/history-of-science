@@ -412,3 +412,32 @@ PASS  02_Video-Projects/009_The-Falling-Moon-Gravity/10_Shorts/SHORTS_RELEASE.js
 Channel audit includes 48 public videos; API disclosure warnings are expected, and this Short's Yes disclosure is confirmed by Studio data. Zero spend; no public watch pages opened.
 
 Receipt: `10_Shorts/11_Upload-Package/s03_apple_head_v06/RELATED_READBACK_J4275.json`.
+
+
+## 3 Dec 2026 — J3501 Post-public Studio finish, T052 verification & pinned comment (Gemini specialist worker, CDP 9460, £0)
+
+- **Authority & guardrails:** Chief reopen ruling on `J4607` (`claude`, `2026-12-03T19:55Z`; Ben OKs stand). £0 cash, 0 credits spent, zero public `/watch` or `/shorts` pages opened, zero re-uploads, zero schedule or privacy changes, zero Buffer modifications. All Studio writes serialized under `desk-lock.sh youtube-buffer` + `~/_desk/locks/studio-9460.lock` on the existing HOS Studio tab (`CDP 9460`, `reuse_page`, channel verified `UCXp7HkBIl1LgaznXuZHJyRg`).
+- **Pre-write checks (`2026-12-03T20:01Z–20:03Z`):**
+  - `npm run lint:package -- --film 009`: `SKIP` long (already public; use `channel:audit`), `PASS` `SHORTS_RELEASE.json`.
+  - Authenticated Data API v3 (`2026-12-03T20:01:56Z`) and fresh Studio reload (`studio_before.json`) confirmed zero hand edits by Ben (Lesson 8): `wiyfRnsTfTY` Public (`publishedAt: 2026-12-03T18:00:20Z`, `0` comments), `OhdDVA9kWBk` Private (`publishAt: 2026-12-04T11:30:00Z`, `Related: None`), `9ETHUOUH5-A` Private (`publishAt: 2026-12-05T11:30:00Z`, `Related: None`), all three `Not Made for Kids`, `Altered content: Yes`, `Paid promotion: No`, `en-GB` standard captions `serving`.
+- **Related video links set & reload-verified (before Fri 4 Dec 11:30 UK deadline):**
+  - **Short A `OhdDVA9kWBk`** (*What Would Happen If the Moon Stopped Moving?*, Private `2026-12-04T11:30:00Z`): `Related video` set from `None` to **`wiyfRnsTfTY`** (`metadata_update` HTTP `200`, Save disabled at `2026-12-03T20:04:57.825Z`). Full `ignoreCache: true` reload at `2026-12-03T20:05:03.943Z` verified `videoLinkageShortsAttribution.links[0].targetExternalVideoId="wiyfRnsTfTY"`, `VIDEO_PRIVACY_PRIVATE` (`1796383800`), `VIDEO_MADE_FOR_KIDS_NOT_MFK=true`, `VIDEO_HAS_ALTERED_CONTENT_YES`, `VIDEO_PAID_PRODUCT_PLACEMENT_NO`, and Frame-0 cover intact (screenshot inspected).
+  - **Short B `9ETHUOUH5-A`** (*How Did Newton Discover Gravity?*, Private `2026-12-05T11:30:00Z`): `Related video` set from `None` to **`wiyfRnsTfTY`** (`metadata_update` HTTP `200`, Save disabled at `2026-12-03T20:05:17.415Z`). Full `ignoreCache: true` reload at `2026-12-03T20:05:23.541Z` verified `videoLinkageShortsAttribution.links[0].targetExternalVideoId="wiyfRnsTfTY"`, `VIDEO_PRIVACY_PRIVATE` (`1796470200`), `VIDEO_MADE_FOR_KIDS_NOT_MFK=true`, `VIDEO_HAS_ALTERED_CONTENT_YES`, `VIDEO_PAID_PRODUCT_PLACEMENT_NO`, and Frame-0 cover intact (screenshot inspected).
+- **Title + Thumbnail Test & Compare verified Running & logged as `T052` (OWB PR #1691):**
+  - Read-only Studio `get_creator_videos` + `View test report` modal on `wiyfRnsTfTY` (screenshot inspected; untouched) confirmed `experimentId=1`, `CREATOR_EXPERIMENT_STATE_STARTED` at `2026-12-03T18:00:25Z`, `13 days 21 hours` remaining at `20:07Z`: Arm 1 *How Isaac Newton Proved Gravity Using the Moon* + `IT MISSES` (`cd44f056…`) vs Arm 2 *Why Doesn't the Moon Fall to Earth?* + `ONE APPLE` (`3d116433…`).
+  - Added missing ledger row under new unique ID **`T052`** in OWB PR #1691 (`05_Analytics/tests/THUMB_LEDGER.json`; prior closed PR #1350's `T045` now belongs to OWB 064). Expected read-back ~Thu 17 Dec 2026.
+- **Open question comment posted & Studio-pinned on `wiyfRnsTfTY`:**
+  - Created via `update-pinned-comment.ts --create` (`commentId: UgxZT4kElTNcvAagXtF4AaABAg`, recorded in `00_Brand/Channel-Setup/PINNED_COMMENTS.json`):
+    > *"Why doesn't the Moon fall to Earth — and how did Isaac Newton prove it was the same pull that drops an apple? / Thank you for being here this early. It genuinely helps. A new film every Thursday."*
+  - Pinned in Studio on `https://studio.youtube.com/video/wiyfRnsTfTY/comments` (`CDP 9460`): captured `POST perform_comment_action` HTTP `200` at `2026-12-03T20:07:11.533Z` (`status: STATUS_SUCCEEDED`, `feedback: FEEDBACK_PIN`, `feedbackText: "Comment pinned"`), UI toast `"Comment pinned"`, and badge `"Pinned by @HistoryOfScienceYT"` (screenshot inspected).
+- **Post-write Data API comparison (`2026-12-03T20:07:42Z`):** `API_DIFF_VIDEOS={}`, `API_DIFF_CAPTIONS=False` across all three videos; `UgxZT4kElTNcvAagXtF4AaABAg` live on `wiyfRnsTfTY`.
+- **Required checks (pasted output):**
+```text
+SKIP  02_Video-Projects/009_The-Falling-Moon-Gravity/11_Upload-Package/PACKAGE_MANIFEST.json  (long already public; use channel:audit)
+PASS  02_Video-Projects/009_The-Falling-Moon-Gravity/10_Shorts/SHORTS_RELEASE.json
+PASS  long  wiyfRnsTfTY  public  How Isaac Newton Proved Gravity Using the Moon
+PASS  Short 9ETHUOUH5-A  private 2026-12-05 11:30 UK  How Did Newton Discover Gravity?
+PASS  Short OhdDVA9kWBk  private 2026-12-04 11:30 UK  What Would Happen If the Moon Stopped Moving?
+83 videos, 0 errors.
+```
+- **Receipts:** `11_Upload-Package/POST_PUBLIC_READBACK_J3501.json` (in git); Studio screenshots & raw JSON at `/Users/benjaminoats/_desk/J3501_post_public/` (outside git).
