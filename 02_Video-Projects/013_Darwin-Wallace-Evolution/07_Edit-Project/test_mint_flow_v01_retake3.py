@@ -43,7 +43,7 @@ class Guards(unittest.TestCase):
     def test_scoped_adapter_keeps_raw_bytes_and_restores_on_failure(self):
         raw = self.state / 'raw.mp4'; raw.write_bytes(b'original model bytes with audio')
         original_prompt = Mock(); original_strip = Mock()
-        flow = SimpleNamespace(flow_prompt=original_prompt, veo=SimpleNamespace(strip_audio=original_strip))
+        flow = SimpleNamespace(flow_prompt=original_prompt, configure_veo_settings=Mock(), veo=SimpleNamespace(strip_audio=original_strip))
         with patch.dict(os.environ, {'ORBIT_FLOW_VEO_MODEL':'ambient unsupported model'}):
             with self.assertRaisesRegex(RuntimeError, 'download failure'):
                 with t4.exact_adapter_scope(flow, self.board, 'video', raw):
@@ -61,7 +61,7 @@ class Guards(unittest.TestCase):
         original_strip.assert_not_called()
 
     def test_scoped_adapter_restores_absent_model(self):
-        flow = SimpleNamespace(flow_prompt=Mock(), veo=SimpleNamespace(strip_audio=Mock()))
+        flow = SimpleNamespace(flow_prompt=Mock(), configure_veo_settings=Mock(), veo=SimpleNamespace(strip_audio=Mock()))
         with patch.dict(os.environ, {}, clear=True):
             with t4.exact_adapter_scope(flow, self.board, 'video', self.state/'raw.mp4'):
                 self.assertEqual(os.environ['ORBIT_FLOW_VEO_MODEL'], 'Veo 3.1 - Quality')
@@ -134,6 +134,7 @@ class Guards(unittest.TestCase):
             def evaluate(script, *args):
                 nonlocal count
                 if script == t4.PROMPT_JS: return self.board['row']['video']['prompt']
+                if script == t4.SETTINGS_JS: return self.valid_settings()
                 if script == t4.FRAMES_JS:
                     return dict(frames=True, resolution=['720p'], start=True, end_empty=True)
                 count += 1
@@ -167,6 +168,7 @@ class Guards(unittest.TestCase):
         def evaluate(script, *args):
             if script == t4.PROMPT_JS:
                 return self.board['row']['video']['prompt']
+            if script == t4.SETTINGS_JS: return self.valid_settings()
             if script == t4.FRAMES_JS:
                 self.assertTrue(overlay, 'Frames read before settings opened')
                 return dict(frames=True, resolution=['720p'], start=True, end_empty=True)
@@ -289,6 +291,157 @@ class Guards(unittest.TestCase):
             with self.assertRaises(t4.GuardError): acct.reserve('NEW','HOS:008',100,live=5000,floor=3000)
             acct.resolve('ONE',submitted=True,evidence={'test':'confirmed'})
             with self.assertRaises(t4.GuardError): acct.intent('TWO',t4.RESERVATION,100,live=5000,floor=3000)
+
+    def test_real_still_adapter_replaces_prompt_and_keeps_refusal_diagnostic_nonblocking(self):
+        import sys
+        from contextlib import ExitStack
+        sys.path.insert(0, str(HERE.parents[2] / '04_Audio/tools'))
+        sys.path.insert(0, str(HERE.parents[1] / '006_Trees-Are-Made-Of-Air/07_Edit-Project'))
+        import orbit_flow_veo_ui as flow
+        import _flow_still_v01 as tool
+        page = Mock(); page.url='https://flow.google.com/project/offline'
+        prompt = self.board['row']['still']['prompt']
+        text = ['leftover prompt from an unrelated project']
+        def key(key):
+            if key in ('Backspace',): text[0]=''
+        page.keyboard.press.side_effect=key
+        page.keyboard.insert_text.side_effect=lambda value:text.__setitem__(0,text[0]+value)
+        page.screenshot.side_effect=lambda *,path:Path(path).write_bytes(b'offline diagnostic')
+        guard=Mock(side_effect=t4.GuardError('proven pre-submit refusal'))
+        with ExitStack() as stack:
+            for owner, name, value in [(tool,'resolve_style_refs',[self.frame]),
+                    (tool,'infer_clips_root',self.state),(tool.v02,'close_overlays',None),
+                    (tool.v02,'pill_text','Image'),(tool,'select_image_16x9',None),
+                    (tool.v02,'clear_prompt_attachments',None),(tool,'attach_completed_style_ref',True),
+                    (tool.v02,'ingredient_chip_count',1),(tool,'all_img_srcs',set()),
+                    (flow,'ensure_agent_session',None),(flow,'editor_usable',True),
+                    (flow,'editor_box',dict(x=0,y=0,w=500,h=80))]:
+                stack.enter_context(patch.object(owner,name,return_value=value))
+            stack.enter_context(patch.object(flow,'_editor_prompt_text',side_effect=lambda page:text[0]))
+            for attempt in (1,2):
+                diag=self.state/'diagnostics'/f'{attempt}.armed.png'
+                with self.assertRaisesRegex(t4.GuardError,'pre-submit refusal'):
+                    tool.make_still(page,prompt,self.state/'output.png',create_guard=guard,
+                        style_refs=[self.frame],media_root=self.state,replace_prompt=True,
+                        diagnostic_path=diag,exact_ref_count=True)
+                self.assertEqual(text[0],prompt)
+                self.assertTrue(diag.is_file())
+                self.assertFalse((self.state/'output.armed.png').exists())
+                self.assertFalse((self.state/'output.png').exists())
+            self.assertEqual(guard.call_count,2)  # real v02.submit_create called the guard once per adapter call
+            self.assertEqual(page.keyboard.insert_text.call_args_list,[unittest.mock.call(prompt)]*2)
+            with patch.object(tool.v02,'ingredient_chip_count',return_value=2):
+                with self.assertRaisesRegex(RuntimeError,'style refs not attached'):
+                    tool.make_still(page,prompt,self.state/'output.png',create_guard=guard,
+                        style_refs=[self.frame],media_root=self.state,replace_prompt=True,
+                        diagnostic_path=self.state/'extra.png',exact_ref_count=True)
+            self.assertEqual(guard.call_count,2)
+
+    def test_run_still_through_real_adapter_guard_receipt_and_reservation(self):
+        import sys
+        from contextlib import ExitStack
+        import struct,zlib
+        def image_bytes():
+            def chunk(kind,data):
+                return struct.pack('>I',len(data))+kind+data+struct.pack('>I',zlib.crc32(kind+data))
+            return (b'\x89PNG\r\n\x1a\n'+chunk(b'IHDR',struct.pack('>IIBBBBB',1280,720,8,2,0,0,0))+
+                    chunk(b'IDAT',zlib.compress((b'\x00'+b'\x20\x60\xa0'*1280)*720))+chunk(b'IEND',b''))
+        sys.path.insert(0, str(HERE.parents[2] / '04_Audio/tools'))
+        sys.path.insert(0, str(HERE.parents[1] / '006_Trees-Are-Made-Of-Air/07_Edit-Project'))
+        import orbit_flow_veo_ui as flow
+        import _flow_still_v01 as tool
+        self.receipt.rename(self.state/'fixture_receipt.json')
+        media=self.state/'media'
+        ref=media/'04_Generated-Clips/_style_refs/10_mint_jar_v01.jpg'
+        ref.parent.mkdir(parents=True); ref.write_bytes(image_bytes())
+        dest=media/'04_Generated-Clips/still_t4.png'
+        archive=media/'04_Generated-Clips/archive'; archive.mkdir()
+        board=copy.deepcopy(self.board);board['row']['still']['file']=str(dest)
+        board['row']['video']['archive']=str(archive)
+        page=Mock();page.url='https://flow.google.com/project/offline'
+        text=['unrelated old text'];clicks=[]
+        page.keyboard.press.side_effect=lambda key:text.__setitem__(0,'') if key=='Backspace' else None
+        page.keyboard.insert_text.side_effect=lambda value:text.__setitem__(0,text[0]+value)
+        page.mouse.click.side_effect=lambda *coords:clicks.append(coords)
+        page.screenshot.side_effect=lambda *,path:Path(path).write_bytes(b'diagnostic')
+        raw=self.valid_raw('still')
+        def evaluate(script,*args):
+            if script==t4.PROMPT_JS:return text[0]
+            if script==t4.p1.STILL_EVIDENCE_JS:
+                return raw if not args or args[0] is None else dict(ready=True,target=dict(x=100,y=200))
+            raise AssertionError('unexpected browser transport')
+        page.evaluate.side_effect=evaluate
+        def fetch(page,dest,before,**kwargs):
+            dest.write_bytes(image_bytes());return True
+        factory=t4.p1.SharedFlowAccounting
+        with ExitStack() as stack:
+            for owner,name,value in [(t4,'runner_pass',None),(t4,'cutoff',None),
+                    (t4.p1,'verify_nas_archive_mounted',None),(t4.p1,'require_active_spend_destination',None),
+                    (t4.p1,'canonical_spend_ledger',self.state/'spend.jsonl'),
+                    (t4.p1,'DEFAULT_NAS_MEDIA',media),(t4,'STYLE_SHA',t4.p1.sha256_file(ref))]:
+                stack.enter_context(patch.object(owner,name,value if name in ('DEFAULT_NAS_MEDIA','STYLE_SHA') else Mock(return_value=value)))
+            stack.enter_context(patch.object(t4.p1,'SharedFlowAccounting',side_effect=lambda:factory(self.state/'shared')))
+            stack.enter_context(patch.object(t4.p1,'read_live_balance',return_value=5000))
+            stack.enter_context(patch.object(t4.p1,'verify_account_list',return_value='offline-account-digest'))
+            stack.enter_context(patch.object(t4.p1,'open_flow_page',return_value=page))
+            stack.enter_context(patch('playwright.sync_api.sync_playwright',return_value=Mock(__enter__=Mock(return_value=Mock()),__exit__=Mock(return_value=False))))
+            for owner,name,value in [(tool.v02,'close_overlays',None),(tool.v02,'pill_text','Image'),
+                    (tool,'select_image_16x9',None),(tool.v02,'clear_prompt_attachments',None),
+                    (tool,'attach_completed_style_ref',True),(tool.v02,'ingredient_chip_count',1),
+                    (flow,'ensure_agent_session',None),(flow,'editor_usable',True),
+                    (flow,'editor_box',dict(x=0,y=0,w=500,h=80))]:
+                stack.enter_context(patch.object(owner,name,return_value=value))
+            stack.enter_context(patch.object(flow,'_editor_prompt_text',side_effect=lambda page:text[0]))
+            stack.enter_context(patch.object(tool,'all_img_srcs',side_effect=[set(),{'new-image'}]))
+            stack.enter_context(patch.object(tool,'_fetch_new_landscape',side_effect=fetch))
+            stack.enter_context(patch.object(tool.time,'time',side_effect=[0,1,20,20]))
+            stack.enter_context(patch.dict(os.environ,{'HOS013_ROW63_T4_SUBMIT':'1'}))
+            receipt=t4.run('still',board,None,None,maker='codex')
+        self.assertEqual(text[0],board['row']['still']['prompt'])
+        self.assertEqual(sum(coords==(100,200) for coords in clicks),1)
+        self.assertEqual(receipt['maker'],'codex');self.assertFalse(receipt['keep'])
+        self.assertEqual(receipt['sha256'],t4.p1.sha256_file(dest))
+        self.assertEqual((archive/'still_t4.receipt.json').read_bytes(),self.receipt.read_bytes())
+        self.assertTrue((self.state/'still_t4.intent.json').exists())
+        self.assertFalse(dest.with_suffix('.armed.png').exists())
+        self.assertEqual(len(list((self.state/'diagnostics').glob('*.armed.png'))),1)
+        with factory(self.state/'shared') as acct:
+            self.assertTrue(acct.snapshot()['reservations'][t4.RESERVATION]['active'])
+            self.assertFalse(acct.snapshot()['pending'])
+            self.assertEqual(acct.snapshot()['liability'],100)  # intended reserve survives still review
+
+    def valid_settings(self):
+        return dict(radios=sorted(['videocam Video', 'crop_free Frames', 'crop_16_9 16:9', '8s', 'x1']),
+                    models=['Veo 3.1 - Quality'], resolution=['720p'])
+
+    def test_exact_settings_configures_popover_without_agent_fast_path(self):
+        import sys
+        sys.path.insert(0, str(HERE.parents[2] / '04_Audio/tools'))
+        import orbit_flow_veo_ui as flow
+        page = Mock()
+        page.get_by_role.return_value.count.return_value = 1
+        page.evaluate.return_value = self.valid_settings()
+        names = ('dismiss_banners', '_ensure_create_prompt_mode', '_open_prompt_settings_pill',
+                 '_select_video_tab', '_select_veo_from_dropdown', '_lock_veo_in_agent_settings')
+        from contextlib import ExitStack
+        with ExitStack() as stack:
+            mocks = {name:stack.enter_context(patch.object(flow,name)) for name in names}
+            mocks['_select_veo_from_dropdown'].return_value = 'Veo 3.1 - Quality'
+            t4.configure_exact_video(flow,page,model='Veo 3.1 - Quality',frames_mode=True)
+            self.assertEqual(page.get_by_role.call_count,4)
+            self.assertTrue(all(c.args[0]=='radio' for c in page.get_by_role.call_args_list))
+            self.assertEqual(page.get_by_role.return_value.click.call_count,4)
+            mocks['_lock_veo_in_agent_settings'].assert_not_called()
+            page.keyboard.press.assert_called_with('Escape')
+            # Ambiguous controls and every observed setting drift refuse.
+            for key, value in [('radios', ['videocam Video','chrome_extension Ingredients']),
+                               ('models',['Veo 3.1 - Fast']),('resolution',[]),('resolution',['1080p'])]:
+                page.evaluate.return_value=self.valid_settings() | {key:value}
+                with self.assertRaises(t4.GuardError): t4.configure_exact_video(flow,page)
+            page.get_by_role.return_value.count.return_value=2
+            with self.assertRaises(t4.GuardError): t4.configure_exact_video(flow,page)
+            page.keyboard.press.assert_called_with('Escape')
+            with self.assertRaises(t4.GuardError): t4.configure_exact_video(flow,page,model='Veo 3.1 - Lite')
 
     def valid_raw(self, mode):
         raw = dict(host=t4.p1.FLOW_HOST, models=['Nano Banana 2.1' if mode=='still' else 'Veo 3.1 - Quality'],
