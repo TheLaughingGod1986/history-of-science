@@ -1,5 +1,7 @@
 """Safety boundary tests: mocks cannot perform browser or paid operations."""
 import copy
+import os
+from types import SimpleNamespace
 import importlib.util
 import json
 from pathlib import Path
@@ -37,6 +39,92 @@ class Guards(unittest.TestCase):
             maker='codex', reviewer='gemini', ref='independent desk review',
             acceptance={str(i): 'PASS' for i in range(1,9)})
         self.approval.write_text(json.dumps(self.pass_data))
+
+    def test_scoped_adapter_keeps_raw_bytes_and_restores_on_failure(self):
+        raw = self.state / 'raw.mp4'; raw.write_bytes(b'original model bytes with audio')
+        original_prompt = Mock(); original_strip = Mock()
+        flow = SimpleNamespace(flow_prompt=original_prompt, veo=SimpleNamespace(strip_audio=original_strip))
+        with patch.dict(os.environ, {'ORBIT_FLOW_VEO_MODEL':'ambient unsupported model'}):
+            with self.assertRaisesRegex(RuntimeError, 'download failure'):
+                with t4.exact_adapter_scope(flow, self.board, 'video', raw):
+                    self.assertEqual(os.environ['ORBIT_FLOW_VEO_MODEL'], 'Veo 3.1 - Quality')
+                    prompt = self.board['row']['video']['prompt']
+                    self.assertEqual(flow.flow_prompt(prompt, start_frame=self.frame), prompt)
+                    with self.assertRaises(t4.GuardError): flow.flow_prompt('wrapped '+prompt)
+                    flow.veo.strip_audio(raw)
+                    self.assertEqual(raw.read_bytes(), b'original model bytes with audio')
+                    with self.assertRaises(t4.GuardError): flow.veo.strip_audio(self.frame)
+                    raise RuntimeError('download failure')
+            self.assertEqual(os.environ['ORBIT_FLOW_VEO_MODEL'], 'ambient unsupported model')
+        self.assertIs(flow.flow_prompt, original_prompt)
+        self.assertIs(flow.veo.strip_audio, original_strip)
+        original_strip.assert_not_called()
+
+    def test_scoped_adapter_restores_absent_model(self):
+        flow = SimpleNamespace(flow_prompt=Mock(), veo=SimpleNamespace(strip_audio=Mock()))
+        with patch.dict(os.environ, {}, clear=True):
+            with t4.exact_adapter_scope(flow, self.board, 'video', self.state/'raw.mp4'):
+                self.assertEqual(os.environ['ORBIT_FLOW_VEO_MODEL'], 'Veo 3.1 - Quality')
+            self.assertNotIn('ORBIT_FLOW_VEO_MODEL', os.environ)
+
+    def test_confirmed_charge_exports_without_posting_on_balance_failure(self):
+        archive = self.state/'archive'; archive.mkdir()
+        spend = self.state/'spend.jsonl'
+        with t4.p1.SharedFlowAccounting(self.state/'shared') as acct, \
+             patch.object(t4.p1, 'canonical_spend_ledger', return_value=spend), \
+             patch.object(t4.p1, 'require_active_spend_destination'):
+            acct.reserve(t4.RESERVATION,'HOS:013',100,live=5000,floor=3000)
+            acct.intent(t4.RESERVATION+'_VIDEO',t4.RESERVATION,100,live=5000,floor=3000)
+            # An uncertain click is never exported, posted, or cleared by audit.
+            t4.confirmed_charge_audit(acct,self.state,archive,maker='macbook')
+            self.assertFalse(spend.exists())
+            self.assertTrue(acct.snapshot()['pending'])
+            acct.resolve(t4.RESERVATION+'_VIDEO',submitted=True,evidence={'ui':{'balances':[5000]}})
+            t4.confirmed_charge_audit(acct,self.state,archive,maker='macbook',
+                error={'type':'GuardError','message':'unexpected post-Create balance'})
+            charge = acct.snapshot()['charges'][t4.RESERVATION+'_VIDEO']
+            self.assertFalse(charge['posted'])
+            self.assertEqual(acct.snapshot()['liability'],100)
+            rows = [json.loads(line) for line in spend.read_text().splitlines()]
+            self.assertEqual([r['amount'] for r in rows if r['kind']=='spend'],[100])
+            self.assertTrue(all(r['by']=='macbook' for r in rows))
+            audit = self.state/'video_t4.charge_audit.json'
+            self.assertEqual(audit.read_bytes(),(archive/audit.name).read_bytes())
+            data = json.loads(audit.read_text())
+            self.assertEqual(data['charge']['status'],'CHARGED')
+            self.assertFalse(data['keep'])
+            with patch.object(t4,'paths',return_value=(self.frame,archive,archive/'clip.mp4')):
+                self.assertIn(str(audit),t4.recover(self.board)['records'])
+
+    def test_archive_failure_does_not_suppress_confirmed_spend_export(self):
+        spend = self.state/'spend.jsonl'
+        with t4.p1.SharedFlowAccounting(self.state/'shared') as acct, \
+             patch.object(t4.p1,'canonical_spend_ledger',return_value=spend), \
+             patch.object(t4.p1,'require_active_spend_destination'), \
+             patch.object(t4.p1,'archive_verified',side_effect=OSError('NAS unavailable')):
+            acct.reserve(t4.RESERVATION,'HOS:013',100,live=5000,floor=3000)
+            acct.intent(t4.RESERVATION+'_VIDEO',t4.RESERVATION,100,live=5000,floor=3000)
+            acct.resolve(t4.RESERVATION+'_VIDEO',submitted=True,evidence={'ui':{'balances':[5000]}})
+            with self.assertRaisesRegex(OSError,'NAS unavailable'):
+                t4.confirmed_charge_audit(acct,self.state,self.state/'archive',maker='macbook')
+            rows = [json.loads(line) for line in spend.read_text().splitlines()]
+            self.assertEqual([r['amount'] for r in rows if r['kind']=='spend'],[100])
+            self.assertTrue((self.state/'video_t4.charge_audit.json').is_file())
+            self.assertFalse(acct.snapshot()['charges'][t4.RESERVATION+'_VIDEO']['posted'])
+
+    def test_charge_audit_persisted_when_spend_export_fails(self):
+        archive = self.state/'archive'; archive.mkdir()
+        with t4.p1.SharedFlowAccounting(self.state/'shared') as acct, \
+             patch.object(t4.p1, 'canonical_spend_ledger',return_value=self.state/'spend'), \
+             patch.object(acct,'export_ai_spend',side_effect=OSError('disk failure')):
+            acct.reserve(t4.RESERVATION,'HOS:013',100,live=5000,floor=3000)
+            acct.intent(t4.RESERVATION+'_VIDEO',t4.RESERVATION,100,live=5000,floor=3000)
+            acct.resolve(t4.RESERVATION+'_VIDEO',submitted=True,evidence={'ui':{'balances':[5000]}})
+            with self.assertRaises(OSError):
+                t4.confirmed_charge_audit(acct,self.state,archive,maker='gemini')
+            self.assertTrue((self.state/'video_t4.charge_audit.json').is_file())
+            self.assertTrue((archive/'video_t4.charge_audit.json').is_file())
+            self.assertEqual(acct.snapshot()['charges'][t4.RESERVATION+'_VIDEO']['status'],'CHARGED')
 
     def test_video_preclick_refusal_resolves_but_click_timeout_stays_pending(self):
         for uncertain in (False, True):

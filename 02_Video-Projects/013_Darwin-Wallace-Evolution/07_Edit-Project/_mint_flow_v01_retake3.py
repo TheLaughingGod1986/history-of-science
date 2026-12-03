@@ -5,6 +5,7 @@ See jobs/reviews/J4515/README.md for independent approval and recovery protocol.
 """
 from __future__ import annotations
 import argparse
+from contextlib import contextmanager
 import importlib.util
 import json
 import os
@@ -255,6 +256,56 @@ def dry_run(board):
                                'separate hash-pinned non-maker still PASS before video'])
 
 
+@contextmanager
+def exact_adapter_scope(flow, board, mode, raw_video):
+    """Scope adapter overrides to this one run; keep downloaded bytes untouched.
+
+    The runner makes the separate silent delivery with ffmpeg -n below. The
+    shared adapter's in-place audio stripping must not mutate the raw download.
+    """
+    original_prompt = flow.flow_prompt
+    original_strip = flow.veo.strip_audio
+    previous_model = os.environ.get('ORBIT_FLOW_VEO_MODEL')
+    def preserve_raw(path):
+        require(Path(path).resolve() == raw_video.resolve() and raw_video.is_file(),
+                'unexpected raw download audio-strip target')
+        return None
+    os.environ['ORBIT_FLOW_VEO_MODEL'] = 'Veo 3.1 - Quality'
+    flow.flow_prompt = lambda prompt, **kw: exact_prompt(board, mode, prompt)
+    flow.veo.strip_audio = preserve_raw
+    try:
+        yield
+    finally:
+        flow.flow_prompt = original_prompt
+        flow.veo.strip_audio = original_strip
+        if previous_model is None:
+            os.environ.pop('ORBIT_FLOW_VEO_MODEL', None)
+        else:
+            os.environ['ORBIT_FLOW_VEO_MODEL'] = previous_model
+
+
+def confirmed_charge_audit(accounting, state, archive, *, maker, error=None):
+    """Export confirmed spend even if download/balance validation raised.
+
+    PENDING is never exported or resolved here. A balance mismatch leaves the
+    charge unposted and its liability intact for Chief recovery.
+    """
+    charge = accounting.snapshot()['charges'].get(RESERVATION + '_VIDEO')
+    if not charge or charge['status'] != 'CHARGED':
+        return
+    audit = dict(kind='confirmed_charge', row_id=ROW, take=4, maker=worker(maker),
+                 board_sha256=BOARD_SHA, charge=charge, keep=False,
+                 error=error, at=p1.now_iso())
+    # Persist audit before the export, so an export failure cannot erase evidence.
+    local = state / 'video_t4.charge_audit.json'
+    try:
+        p1.immutable_bytes(local, json.dumps(audit, indent=2).encode())
+        p1.archive_verified(local, archive / local.name)
+    finally:
+        # A NAS outage must not suppress the local confirmed-spend export.
+        accounting.export_ai_spend(p1.canonical_spend_ledger(), by=maker)
+
+
 def run(mode, board, runner_approval, approval, *, maker=None):
     require(os.environ.get('HOS013_ROW63_T4_SUBMIT') == '1', 'submit not armed')
     worker(maker)
@@ -281,43 +332,40 @@ def run(mode, board, runner_approval, approval, *, maker=None):
         from playwright.sync_api import sync_playwright
         # The shared Flow adapter also wraps I2V prompts. Replace only this process's
         # wrapper with an exact-byte validator, and restore it in finally.
-        original = flow.flow_prompt
-        previous_model = os.environ.get('ORBIT_FLOW_VEO_MODEL')
-        os.environ['ORBIT_FLOW_VEO_MODEL'] = 'Veo 3.1 - Quality'
-        flow.flow_prompt = lambda prompt, **kw: exact_prompt(board, mode, prompt)
+        adapter_error = None
         try:
-            with sync_playwright() as pw:
-                browser = pw.chromium.connect_over_cdp(os.environ.get('ORBIT_FLOW_CDP', 'http://127.0.0.1:9222'))
-                page = p1.open_flow_page(browser, flow.FLOW_HOME,
-                    lambda current, url: current.goto(url, wait_until='domcontentloaded', timeout=120000))
-                records = []
-                def guard(current):
-                    require(not records, 'adapter attempted a second Create')
-                    record = create(current, accounting, board, mode, STATE, frame=still, approval=approval, maker=maker)
-                    records.append(record)
-                if mode == 'still':
-                    ref = p1.DEFAULT_NAS_MEDIA / '04_Generated-Clips/_style_refs/10_mint_jar_v01.jpg'
-                    require(ref.is_file(), 'missing mint-jar style reference')
-                    tool.make_still(page, board['row']['still']['prompt'], still, create_guard=guard,
-                                    style_refs=[ref], media_root=p1.DEFAULT_NAS_MEDIA)
-                else:
-                    archive.mkdir(parents=True, exist_ok=True)
-                    flow.generate_clip(page, board['row']['video']['prompt'], raw_video,
-                        model='Veo 3.1 - Quality', start_frame=still, attempts=1,
-                        duration_s=8, resolution='720p', aspect='16:9', reuse_project=False, create_guard=guard)
-                require(len(records) == 1, 'no verified Create record')
-                after = p1.read_live_balance(page)
-                before = records[0]['ui']['balances'][0]
-                require(after == before - (100 if mode == 'video' else 0), 'unexpected post-Create balance')
-                if mode == 'video':
-                    accounting.reconcile_posted(RESERVATION + '_VIDEO', evidence={'before': before, 'after': after})
-                    accounting.export_ai_spend(p1.canonical_spend_ledger(), by=maker)
+            with exact_adapter_scope(flow, board, mode, raw_video):
+                with sync_playwright() as pw:
+                    browser = pw.chromium.connect_over_cdp(os.environ.get('ORBIT_FLOW_CDP', 'http://127.0.0.1:9222'))
+                    page = p1.open_flow_page(browser, flow.FLOW_HOME,
+                        lambda current, url: current.goto(url, wait_until='domcontentloaded', timeout=120000))
+                    records = []
+                    def guard(current):
+                        require(not records, 'adapter attempted a second Create')
+                        record = create(current, accounting, board, mode, STATE, frame=still, approval=approval, maker=maker)
+                        records.append(record)
+                    if mode == 'still':
+                        ref = p1.DEFAULT_NAS_MEDIA / '04_Generated-Clips/_style_refs/10_mint_jar_v01.jpg'
+                        require(ref.is_file(), 'missing mint-jar style reference')
+                        tool.make_still(page, board['row']['still']['prompt'], still, create_guard=guard,
+                                        style_refs=[ref], media_root=p1.DEFAULT_NAS_MEDIA)
+                    else:
+                        archive.mkdir(parents=True, exist_ok=True)
+                        flow.generate_clip(page, board['row']['video']['prompt'], raw_video,
+                            model='Veo 3.1 - Quality', start_frame=still, attempts=1,
+                            duration_s=8, resolution='720p', aspect='16:9', reuse_project=False, create_guard=guard)
+                    require(len(records) == 1, 'no verified Create record')
+                    after = p1.read_live_balance(page)
+                    before = records[0]['ui']['balances'][0]
+                    require(after == before - (100 if mode == 'video' else 0), 'unexpected post-Create balance')
+                    if mode == 'video':
+                        accounting.reconcile_posted(RESERVATION + '_VIDEO', evidence={'before': before, 'after': after})
+        except Exception as exc:
+            adapter_error = dict(type=type(exc).__name__, message=str(exc))
+            raise
         finally:
-            flow.flow_prompt = original
-            if previous_model is None:
-                os.environ.pop('ORBIT_FLOW_VEO_MODEL', None)
-            else:
-                os.environ['ORBIT_FLOW_VEO_MODEL'] = previous_model
+            if mode == 'video':
+                confirmed_charge_audit(accounting, STATE, archive, maker=maker, error=adapter_error)
         if mode == 'video':
             subprocess.run(['ffmpeg', '-v', 'error', '-n', '-i', str(raw_video), '-map', '0:v:0',
                             '-c:v', 'copy', '-an', str(video)], check=True)
@@ -352,7 +400,7 @@ def recover(board, *, state=None):
     state = state if state is not None else STATE
     still, archive, video = paths(board)
     records = {}
-    candidates = list(state.glob('*_t4.*.json')) + list(archive.glob('*_t4.receipt.json'))
+    candidates = list(state.glob('*_t4.*.json')) + list(archive.glob('*_t4.*.json'))
     for path in candidates:
         try:
             raw = path.read_bytes()

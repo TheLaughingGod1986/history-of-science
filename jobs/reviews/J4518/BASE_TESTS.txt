@@ -57,7 +57,7 @@ test_shared_accounting_reservations_pending_and_reconciliation (test_hos013_pass
 test_writer_lock_and_two_process_accounting_competition (test_hos013_pass1_runner.SharedAccountingLockAndDuplicateProcessTests.test_writer_lock_and_two_process_accounting_competition) ... ok
 
 ----------------------------------------------------------------------
-Ran 55 tests in 5.265s
+Ran 55 tests in 4.119s
 
 OK
 {"pass_appended": true, "refused_rows": ["P1:01_study_beaks"], "shared_appended": true}

@@ -13,7 +13,7 @@ Baseline is HOS PR #888 at `81ea79845ff9b027f343b7d8aea0c8b779ddc22a`. Independe
 - B7: read-only recovery reports unreadable records and torn JSON (including invalid encoding) with byte count/hash, inventories raw downloads, armed screenshots and archive receipt files. Test verifies that inventory does not mutate files and never permits resubmission.
 - N4: reject naive cutoff datetimes with GuardError.
 
-21 runner tests and 55 baseline tests pass. These are targeted guard/Git/accounting tests, not the missing B8 adapter integration suite. Repository check_all.sh also reports ALL CHECKS PASS (CHECK_ALL.txt). See TESTS.txt, BASE_TESTS.txt and DRY_RUN.json. No test establishes live settings correctness or media approval.
+26 runner tests and 55 baseline tests pass. These are targeted guard/Git/accounting tests, not the missing B8 adapter integration suite. Repository check_all.sh also reports ALL CHECKS PASS (CHECK_ALL.txt). See TESTS.txt, BASE_TESTS.txt and DRY_RUN.json. No test establishes live settings correctness or media approval.
 
 ## Required continuation before independent review
 
@@ -21,7 +21,19 @@ Baseline is HOS PR #888 at `81ea79845ff9b027f343b7d8aea0c8b779ddc22a`. Independe
 2. B2: hash-pin/validate the mint-jar style ref and prove exact composer attachment identity; replace truncated-stem and first-option fallback on start-image selection with full unique identity evidence. No live or image attachment claim is made by this checkpoint.
 3. B4: test cleanup through the real adapter paths (including early setup failures, review abandonment and disk-write failures); preserve intended reservation while still review is pending. There is no automatic cancellation/retry interface.
 4. B6/B8: add full offline integration through real still/video adapters, prompt insertion and wrapper/environment restoration; add non-ancestor Git case. The current tests still mock DOM evidence.
-5. N1/N2/N3: clean prompt/project state and distinguish diagnostic screenshots from submissions; preserve raw download bytes and export confirmed spend/audit receipts on post-click failures; deduplicate live-evidence reads. None is claimed fixed here.
+5. N1/N3: clean prompt/project state and distinguish diagnostic screenshots from submissions; deduplicate live-evidence reads. N2 raw preservation/charge audit is implemented below but still needs full real-adapter integration coverage.
 6. Re-run full checks, pin the exact final commit, return it to J4516 for independent non-producer review. Only elected Chief may approve/merge after independent PASS; still and clip reviews remain separate.
 
 Board/prompt files and old media are untouched. Cap 100, floor 3000 and strict before-5-December UTC cutoff with no fallback remain. No changes to unrelated holds.
+
+## Continuation in this run — raw bytes and confirmed-spend evidence
+
+Worker macbook resumed the existing branch and PR #891 without rewriting history. The read-only local HOS CDP inventory again returned an empty tab list. B1 cannot be completed against real controls on this machine; no browser was started, no sign-in attempted and no selector/check was weakened.
+
+The runner now scopes prompt, Quality environment and audio-strip overrides in one context manager. It refuses any audio-strip target other than the named raw download and leaves that file byte-identical; the existing ffmpeg -n path creates the separate silent delivery. All overrides restore on success or exception. This is process-local; no shared adapter or core file changes.
+
+Confirmed CHARGED accounting now receives an immutable charge-audit record and SHA-256-verified archive copy before final media validation. The finally path exports confirmed spend even after adapter/download/balance failure. Archive-copy failure still attempts local spend export. PENDING uncertainty stays pending and unexported, and a balance mismatch never marks a charge posted. Recovery inventories archived charge audits too. These audit records establish accounting evidence, never media approval.
+
+Five further offline tests cover exact prompt rejection, raw byte preservation and unexpected-target refusal, environment/function restoration on error and absent environment, real-ledger pending versus charged exports with unposted liability, audit persistence when export fails, and export despite archive failure. Total: 26 runner tests; 55 baseline tests; check_all.sh ALL CHECKS PASS. These are scoped helper and accounting tests, not the missing end-to-end real-adapter suite (B8).
+
+Outstanding B1/B2/B8 and the other continuation items above remain. PR #891 stays a draft checkpoint based on #888; #888 is not approved or merged. J4518 is released rather than marked done, J4516 stays incomplete, and J4517 stays held. Next worker needs read-only Flow DOM evidence from the authorized Mini environment to finish the remaining repairs, then the exact final commit must return to J4516 for independent non-producer review. No generation, spending, media/board/prompt changes or production unlock.
