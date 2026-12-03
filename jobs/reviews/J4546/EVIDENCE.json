@@ -1,0 +1,42 @@
+{
+  "code_commit": "24efd2c0145275db9e7982ba9509ec69f28cde19",
+  "runner_sha256": "53961d66d4978d74ed14e09798a7846568e99f772abe95508acda9e011448f15",
+  "base_sha256": "5ed943a0341c2952baad79d9b4d7955cf7efe9e34a72e753b363ad3f9d3d5f43",
+  "board_sha256": "aa6bfc994f623b39b4ef412bc150c3d15b2fd31fead4830260cbd7003fe19ac7",
+  "live_read_only": {
+    "writer_lock": "shared Flow accounting writer lock",
+    "initial_refusal": {
+      "models": [
+        "Nano Banana 2.1"
+      ],
+      "outputs": [
+        "x1"
+      ],
+      "aspects": [
+        "16:9"
+      ],
+      "prices": [
+        "Generating will use 0 credits"
+      ],
+      "ultra": false,
+      "create_count": 1
+    },
+    "repaired_probes": 2,
+    "account_verified": true,
+    "ultra": true,
+    "settings_exact": true,
+    "zero_price": true,
+    "unobstructed_target_ready": true,
+    "create_clicks": 0,
+    "generation": 0,
+    "credits_spent": 0,
+    "attachment_identity_reviewed": false
+  },
+  "tests": {
+    "runner": 44,
+    "base_runner": 55,
+    "shared_flow": 52,
+    "email_ratchet": 8,
+    "baseline_check_all": "ALL CHECKS PASS in shared checkout; relevant changed-code tests run in isolated sparse worktree"
+  }
+}
