@@ -1,0 +1,99 @@
+{
+  "job": "J3501",
+  "by": "gemini",
+  "role": "specialist worker",
+  "channel_id": "UCXp7HkBIl1LgaznXuZHJyRg",
+  "channel_handle": "@HistoryOfScienceYT",
+  "at_utc": "2026-12-03T20:08:02Z",
+  "long": {
+    "video_id": "wiyfRnsTfTY",
+    "title": "How Isaac Newton Proved Gravity Using the Moon",
+    "privacy": "public",
+    "published_at": "2026-12-03T18:00:20Z",
+    "made_for_kids": false,
+    "altered_content": "VIDEO_HAS_ALTERED_CONTENT_YES",
+    "paid_product_placement_api": false,
+    "paid_product_placement_studio": "VIDEO_PAID_PRODUCT_PLACEMENT_NO",
+    "captions_en_gb_status": "serving",
+    "test_and_compare": {
+      "ledger_id": "T052",
+      "experiment_id": 1,
+      "state": "CREATOR_EXPERIMENT_STATE_STARTED",
+      "type": "title_and_thumbnail",
+      "arm_count": 2,
+      "started_at_utc": "2026-12-03T18:00:25Z",
+      "remaining_at_2007z": "13 days 21 hours",
+      "expected_readback": "2026-12-17",
+      "arm_1": {
+        "title": "How Isaac Newton Proved Gravity Using the Moon",
+        "thumb": "hos_009_thumb_A_it_misses_v01.jpg",
+        "sha256": "cd44f05657ddfea2d9af1ad19f31c008479c43cbfa533a4e4800d90ed1186689",
+        "text": "IT MISSES"
+      },
+      "arm_2": {
+        "title": "Why Doesn't the Moon Fall to Earth?",
+        "thumb": "hos_009_thumb_B_one_apple_v01.jpg",
+        "sha256": "3d1164330249e7793c96317b051d008271aaf4b90175bdddc86c392c979f1709",
+        "text": "ONE APPLE"
+      },
+      "modified": false
+    },
+    "pinned_comment": {
+      "comment_id": "UgxZT4kElTNcvAagXtF4AaABAg",
+      "question": "Why doesn't the Moon fall to Earth — and how did Isaac Newton prove it was the same pull that drops an apple?",
+      "text": "Why doesn't the Moon fall to Earth — and how did Isaac Newton prove it was the same pull that drops an apple?\n\nThank you for being here this early. It genuinely helps. A new film every Thursday.",
+      "created_via": "update-pinned-comment.ts --create",
+      "studio_pin_at": "2026-12-03T20:07:11.533525Z",
+      "studio_pin_http": 200,
+      "studio_pin_status": "STATUS_SUCCEEDED",
+      "studio_pin_feedback": "FEEDBACK_PIN",
+      "studio_pin_badge_visible": true
+    }
+  },
+  "shorts": [
+    {
+      "label": "Short A v01",
+      "video_id": "OhdDVA9kWBk",
+      "title": "What Would Happen If the Moon Stopped Moving?",
+      "privacy": "private",
+      "publish_at": "2026-12-04T11:30:00Z",
+      "old_related": null,
+      "new_related": "wiyfRnsTfTY",
+      "studio_saved_at": "2026-12-03T20:04:57.825352Z",
+      "studio_metadata_update_http": 200,
+      "studio_reload_at": "2026-12-03T20:05:03.943050Z",
+      "targetExternalVideoId": "wiyfRnsTfTY",
+      "made_for_kids": false,
+      "altered_content": "VIDEO_HAS_ALTERED_CONTENT_YES",
+      "paid_product_placement_api": false,
+      "paid_product_placement_studio": "VIDEO_PAID_PRODUCT_PLACEMENT_NO",
+      "captions_en_gb_status": "serving"
+    },
+    {
+      "label": "Short B v01",
+      "video_id": "9ETHUOUH5-A",
+      "title": "How Did Newton Discover Gravity?",
+      "privacy": "private",
+      "publish_at": "2026-12-05T11:30:00Z",
+      "old_related": null,
+      "new_related": "wiyfRnsTfTY",
+      "studio_saved_at": "2026-12-03T20:05:17.415373Z",
+      "studio_metadata_update_http": 200,
+      "studio_reload_at": "2026-12-03T20:05:23.541236Z",
+      "targetExternalVideoId": "wiyfRnsTfTY",
+      "made_for_kids": false,
+      "altered_content": "VIDEO_HAS_ALTERED_CONTENT_YES",
+      "paid_product_placement_api": false,
+      "paid_product_placement_studio": "VIDEO_PAID_PRODUCT_PLACEMENT_NO",
+      "captions_en_gb_status": "serving"
+    }
+  ],
+  "api_before_at": "2026-12-03T20:01:56.318Z",
+  "api_after_at": "2026-12-03T20:07:42Z",
+  "api_comparison": "API_DIFF_VIDEOS={}, API_DIFF_CAPTIONS=False across wiyfRnsTfTY, OhdDVA9kWBk, 9ETHUOUH5-A (excluding thumbnail URL query params). Zero unintended metadata, caption, schedule, or privacy changes.",
+  "lint_package": "SKIP long (already public; use channel:audit); PASS SHORTS_RELEASE.json",
+  "channel_audit": "83 videos, 0 errors (48 public)",
+  "spend": 0,
+  "public_watch_pages_opened": 0,
+  "external_evidence_dir": "/Users/benjaminoats/_desk/J3501_post_public"
+}
