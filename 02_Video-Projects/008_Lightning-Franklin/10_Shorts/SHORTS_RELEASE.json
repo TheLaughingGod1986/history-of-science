@@ -1,6 +1,6 @@
 {
   "film": "008",
-  "about": "J3500 upload of HOS 008 Shorts A v04 (__UtUYdEUwg, Fri 27 Nov 2026 11:30Z) and C v07 (4sYTV_rQcqs, Sun 29 Nov 2026 11:30Z), plus J3811 upload of Short s04 no-patent v01 (f_-BsKZf8X0, Tue 1 Dec 2026 11:30Z), after 008 long YqCWYlv_LCY (Thu 26 Nov 2026 18:00Z), plus J4289 upload of Short s05 Franklin's Bells v02 (G0IcPkqhDCg, Tue 8 Dec 2026 11:30Z), plus J4470 upload of Short s06 Marly lightning v03 (Q06JznmpgyE, Sat 12 Dec 2026 11:30Z).",
+  "about": "J3500 upload of HOS 008 Shorts A v04 (__UtUYdEUwg, Fri 27 Nov 2026 11:30Z) and C v07 (4sYTV_rQcqs, Sun 29 Nov 2026 11:30Z), plus J3811 upload of Short s04 no-patent v01 (f_-BsKZf8X0, Tue 1 Dec 2026 11:30Z), after 008 long YqCWYlv_LCY (Thu 26 Nov 2026 18:00Z), plus J4289 upload of Short s05 Franklin's Bells v02 (G0IcPkqhDCg, Tue 8 Dec 2026 11:30Z), plus J4470 upload of Short s06 Marly lightning v03 (Q06JznmpgyE, Sat 12 Dec 2026 11:30Z), plus J4589 upload of Short s07 Leyden jar v04 (WRbU25M0joY, Tue 15 Dec 2026 11:30Z).",
   "shorts": [
     {
       "id": "__UtUYdEUwg",
@@ -106,6 +106,27 @@
       "durationSeconds": 16.6,
       "cover": "frame 0 of hos_008_s06_marly_lightning_v03 (France caught lightning before Franklin's kite.)",
       "note": "J4470. Ben OK HOS:ASK:J4421 (cut v03). sha256 ca4e890b2838e6df1b6a7ccb665e6e050808d971dc1ca52bfd55b9a08ee4a384. Private + publishAt Sat 12 Dec 2026 11:30 London (API readback). en-GB captions serving. Custom frame-0 cover set (sha256 1fe8f577, archived on NAS J4470_cover_archive). Registered in Orbit social/hos/UPLOADS.json for Buffer. Studio CDP 9460 reload-verified: Related -> YqCWYlv_LCY (Benjamin Franklin's Kite Experiment Explained), Altered=YES, Not Made for Kids, Visibility=Scheduled."
+    },
+    {
+      "id": "WRbU25M0joY",
+      "title": "What Is a Leyden Jar?",
+      "airDate": "2026-12-15T11:30:00Z",
+      "promotes": "008",
+      "promotesVideoId": "YqCWYlv_LCY",
+      "relatedVideoId": "YqCWYlv_LCY",
+      "tags": [
+        "what is a leyden jar",
+        "leyden jar",
+        "how does a leyden jar work",
+        "benjamin franklin electricity",
+        "benjamin franklin",
+        "history of science"
+      ],
+      "madeForKids": false,
+      "alteredContent": true,
+      "durationSeconds": 18.87,
+      "cover": "frame 0 of hos_008_s07_leyden_jar_v04 (A Leyden jar stored electricity in glass.)",
+      "note": "J4589. Ben OK HOS:ASK:J4507 (cut v04). sha256 e08bd1ded93bd7c25ef4d3bfaa591c44341c37e1b2fa4e70d878c72cd817f4ff. Private + publishAt Tue 15 Dec 2026 11:30 London (API readback). en-GB captions serving. Custom frame-0 cover set (sha256 6ed13fca, archived on NAS J4589_cover_archive). Registered in Orbit social/hos/UPLOADS.json for Buffer. Studio CDP 9460 reload-verified: Related -> YqCWYlv_LCY (Benjamin Franklin's Kite Experiment Explained), Altered=YES, Not Made for Kids, Visibility=Scheduled."
     }
   ]
 }

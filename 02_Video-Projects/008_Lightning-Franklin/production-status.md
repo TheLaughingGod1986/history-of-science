@@ -644,3 +644,25 @@ PASS  vo.wav  0:18.85  mean -23.5 dB  peak -4.0 dB  188 wpm
 ```
 
 Separate draft for J4414 independent QA; no media approval or long-stage change. Full evidence: 10_Shorts/J4413/v04/REPORT.md.
+
+
+## J4675 — 3 December 2026 — upload cover finish
+
+Exact approved frame-zero cover saved through desktop Studio and reload-verified. API now returns portrait shortsAspectRatio showing the same approved jar/caption. Related video = Benjamin Franklin’s Kite Experiment Explained (YqCWYlv_LCY); Altered content Yes; Not Made for Kids; Private scheduled 15 Dec 2026 11:30 UTC. Listing and status unchanged. Immutable upload receipt/manifest preserved. No audiovisual PASS or final upload sign-off claimed. See s07_leyden_jar_v04/FINISH_J4675_2026-12-03.md and adjacent full check outputs.
+
+Fresh check output:
+```text
+
+> content-ops@0.1.0 lint:package
+> tsx scripts/package-lint.ts --film 008
+
+SKIP  02_Video-Projects/008_Lightning-Franklin/11_Upload-Package/PACKAGE_MANIFEST.json  (long already public; use channel:audit)
+PASS  02_Video-Projects/008_Lightning-Franklin/10_Shorts/SHORTS_RELEASE.json
+
+PASS  Short WRbU25M0joY  private 2026-12-15 11:30 UK  What Is a Leyden Jar?
+85 videos, 0 errors.
+-- gate:episode: PASS
+ALL CHECKS PASS
+```
+
+Studio-only checklist scope: this Short’s Related, Altered Yes, audience and schedule verified. Other films’ end screens, cards, tests and comments were not audited in this targeted session. Final review remains on J4589; #885 closes only after #911 merges.
