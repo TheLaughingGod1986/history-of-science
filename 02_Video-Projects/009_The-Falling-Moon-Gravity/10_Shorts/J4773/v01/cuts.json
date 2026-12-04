@@ -1,0 +1,136 @@
+[
+  {
+    "row": "grav_1",
+    "timeline_in": 0.0,
+    "timeline_out": 2.4,
+    "source": "/Volumes/data/mac-mini-archive/YouTube/History Of Science/02_Video-Projects/009_The-Falling-Moon-Gravity/04_Generated-Clips/part05/raw/v01/08_cup_and_planets_t1.mp4",
+    "upscale": 2.35,
+    "video": true,
+    "framing": {
+      "offset": 0.6,
+      "operations": [
+        {
+          "op": "scale",
+          "width": 3008,
+          "height": 1692,
+          "interpolation": "lanczos"
+        },
+        {
+          "op": "crop",
+          "x": 480,
+          "y": 0,
+          "width": 952,
+          "height": 1692
+        },
+        {
+          "op": "setsar",
+          "num": 1,
+          "den": 1
+        },
+        {
+          "op": "fps",
+          "num": 30,
+          "den": 1
+        }
+      ],
+      "output": [
+        952,
+        1692
+      ],
+      "portrait_width": "nearest_even",
+      "source_sar_policy": "absent_sar_and_dar_pixel_array"
+    }
+  },
+  {
+    "row": "grav_2",
+    "timeline_in": 2.4,
+    "timeline_out": 5.3,
+    "source": "/Volumes/data/mac-mini-archive/YouTube/History Of Science/02_Video-Projects/009_The-Falling-Moon-Gravity/04_Generated-Clips/part05/raw/v01/01_one_law_t1.mp4",
+    "upscale": 2.35,
+    "video": true,
+    "framing": {
+      "offset": 3.8,
+      "crop_x": 1000
+    }
+  },
+  {
+    "row": "grav_3",
+    "timeline_in": 5.3,
+    "timeline_out": 8.6,
+    "source": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/009_The-Falling-Moon-Gravity/04_Generated-Clips/v05_tranche2_archive/05_working_alone_c1_t1.mp4",
+    "upscale": 2.35,
+    "video": true,
+    "framing": {
+      "offset": 0.4,
+      "crop_x": 1360
+    }
+  },
+  {
+    "row": "grav_4",
+    "timeline_in": 8.6,
+    "timeline_out": 13.5,
+    "source": "/Volumes/data/mac-mini-archive/YouTube/History Of Science/02_Video-Projects/009_The-Falling-Moon-Gravity/04_Generated-Clips/part05/raw/v01/01_one_law_c1_t1.mp4",
+    "upscale": 2.35,
+    "video": true,
+    "framing": {
+      "offset": 2.6,
+      "crop_x": 1580
+    }
+  },
+  {
+    "row": "grav_5",
+    "timeline_in": 13.5,
+    "timeline_out": 18.3,
+    "source": "/Volumes/data/mac-mini-archive/YouTube/History Of Science/02_Video-Projects/009_The-Falling-Moon-Gravity/04_Generated-Clips/part05/raw/v01/02_tides_harbour_t1.mp4",
+    "upscale": 2.35,
+    "video": true,
+    "framing": {
+      "offset": 1.5,
+      "crop_x": 920
+    }
+  },
+  {
+    "row": "grav_6",
+    "timeline_in": 18.3,
+    "timeline_out": 18.9,
+    "source": "/Volumes/data/mac-mini-archive/YouTube/History Of Science/02_Video-Projects/009_The-Falling-Moon-Gravity/04_Generated-Clips/part05/raw/v01/08_cup_and_planets_t1.mp4",
+    "upscale": 2.35,
+    "video": true,
+    "framing": {
+      "offset": 0.0,
+      "operations": [
+        {
+          "op": "scale",
+          "width": 3008,
+          "height": 1692,
+          "interpolation": "lanczos"
+        },
+        {
+          "op": "crop",
+          "x": 480,
+          "y": 0,
+          "width": 952,
+          "height": 1692
+        },
+        {
+          "op": "setsar",
+          "num": 1,
+          "den": 1
+        },
+        {
+          "op": "fps",
+          "num": 30,
+          "den": 1
+        }
+      ],
+      "output": [
+        952,
+        1692
+      ],
+      "portrait_width": "nearest_even",
+      "source_sar_policy": "absent_sar_and_dar_pixel_array"
+    },
+    "role": "prescribed_terminal_loop",
+    "spoken": ""
+  }
+]

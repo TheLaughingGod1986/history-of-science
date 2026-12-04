@@ -1,0 +1,204 @@
+{
+  "job": "J4773",
+  "nas_dir": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/009_The-Falling-Moon-Gravity/10_Shorts/J4773/v01",
+  "files_verified": 28,
+  "all_match": true,
+  "files": [
+    {
+      "rel": "hos_009_s06_universal_gravity_v01.mp4",
+      "bytes": 12020293,
+      "local_sha256": "9af646dd403a6c81688acbc6bb8091ff041012499df88bafd1c7e90c37ba262a",
+      "nas_sha256": "9af646dd403a6c81688acbc6bb8091ff041012499df88bafd1c7e90c37ba262a",
+      "match": true
+    },
+    {
+      "rel": "hos_009_s06_universal_gravity_v01_meta.json",
+      "bytes": 6371,
+      "local_sha256": "c05e5d3c5409bfd084005f43dae6a0f29a583da735297b99aea3ed865c23cde1",
+      "nas_sha256": "c05e5d3c5409bfd084005f43dae6a0f29a583da735297b99aea3ed865c23cde1",
+      "match": true
+    },
+    {
+      "rel": "stems/vo.wav",
+      "bytes": 3628878,
+      "local_sha256": "d0ec0c90ffc56ccbfed40409635e47f2e10e82b89e2ae545027df38cf66be209",
+      "nas_sha256": "d0ec0c90ffc56ccbfed40409635e47f2e10e82b89e2ae545027df38cf66be209",
+      "match": true
+    },
+    {
+      "rel": "stems/bed.wav",
+      "bytes": 3628878,
+      "local_sha256": "cd328aacd36c4957ac5055513958633a5bfae5bfc6808e7f6d660233df2d30e5",
+      "nas_sha256": "cd328aacd36c4957ac5055513958633a5bfae5bfc6808e7f6d660233df2d30e5",
+      "match": true
+    },
+    {
+      "rel": "stems/sfx.wav",
+      "bytes": 3628878,
+      "local_sha256": "cb1af1888144aaa09f4a3462b64191d8145849e4d2653135848f6aec520e6d69",
+      "nas_sha256": "cb1af1888144aaa09f4a3462b64191d8145849e4d2653135848f6aec520e6d69",
+      "match": true
+    },
+    {
+      "rel": "BUILD.json",
+      "bytes": 6486,
+      "local_sha256": "a9f2d98a0eb4ebeb0a3ceba1bc7fbac6179c554732699c18e1aecb51efba370f",
+      "nas_sha256": "a9f2d98a0eb4ebeb0a3ceba1bc7fbac6179c554732699c18e1aecb51efba370f",
+      "match": true
+    },
+    {
+      "rel": "GATES.json",
+      "bytes": 7758,
+      "local_sha256": "5f75421c74813ad6bd9df4af2f5209ec0c44ba3613772ee0817aec1e19037f32",
+      "nas_sha256": "5f75421c74813ad6bd9df4af2f5209ec0c44ba3613772ee0817aec1e19037f32",
+      "match": true
+    },
+    {
+      "rel": "PRESCRIPTION.md",
+      "bytes": 431,
+      "local_sha256": "8d6f6284037da2fd75aeca737a441587d24619bb11cd6d33abe06bc2be3cc549",
+      "nas_sha256": "8d6f6284037da2fd75aeca737a441587d24619bb11cd6d33abe06bc2be3cc549",
+      "match": true
+    },
+    {
+      "rel": "cuts.json",
+      "bytes": 3436,
+      "local_sha256": "51124d01662c2cebf1d89f26bea1f10f8130194f2523d89f4afe8a8e8ce2fb0b",
+      "nas_sha256": "51124d01662c2cebf1d89f26bea1f10f8130194f2523d89f4afe8a8e8ce2fb0b",
+      "match": true
+    },
+    {
+      "rel": "hos_009_s06_universal_gravity_v01_full_sheet.jpg",
+      "bytes": 328141,
+      "local_sha256": "1057c613f647e8e67d04b37d688ca9f08765aa2c4c7a8c47d0a004850b796d1f",
+      "nas_sha256": "1057c613f647e8e67d04b37d688ca9f08765aa2c4c7a8c47d0a004850b796d1f",
+      "match": true
+    },
+    {
+      "rel": "hos_009_s06_universal_gravity_v01_open_sheet.jpg",
+      "bytes": 63725,
+      "local_sha256": "827a3e46694169274e334c7b3b62fee8d2e8607082e3beb53a65d2ecc3da96c1",
+      "nas_sha256": "827a3e46694169274e334c7b3b62fee8d2e8607082e3beb53a65d2ecc3da96c1",
+      "match": true
+    },
+    {
+      "rel": "music.json",
+      "bytes": 607,
+      "local_sha256": "c2415ecbe477e23fa6f1e6d33ab7b93d23630bdfd031da36a20ffa3d4146b71f",
+      "nas_sha256": "c2415ecbe477e23fa6f1e6d33ab7b93d23630bdfd031da36a20ffa3d4146b71f",
+      "match": true
+    },
+    {
+      "rel": "music.txt",
+      "bytes": 305,
+      "local_sha256": "d455322ecc565c38313867164aca1c5654c7adac93996a2296a322f044d02052",
+      "nas_sha256": "d455322ecc565c38313867164aca1c5654c7adac93996a2296a322f044d02052",
+      "match": true
+    },
+    {
+      "rel": "open.txt",
+      "bytes": 986,
+      "local_sha256": "50169faf47e22883ac136df2a65db6f6a9c4d884aeae785714c3df94c38527e6",
+      "nas_sha256": "50169faf47e22883ac136df2a65db6f6a9c4d884aeae785714c3df94c38527e6",
+      "match": true
+    },
+    {
+      "rel": "picture/PICTURE_QA.md",
+      "bytes": 4379,
+      "local_sha256": "b2cfea668a16fd9fcd3c2ca234ab9072df75636cd962835bdf5d1b7ce761038b",
+      "nas_sha256": "b2cfea668a16fd9fcd3c2ca234ab9072df75636cd962835bdf5d1b7ce761038b",
+      "match": true
+    },
+    {
+      "rel": "picture/picture_qa.json",
+      "bytes": 14451,
+      "local_sha256": "3ed99ec8f0a70de3012357fd66cf356409a8a3c6293cf42255b9f2db1d01684f",
+      "nas_sha256": "3ed99ec8f0a70de3012357fd66cf356409a8a3c6293cf42255b9f2db1d01684f",
+      "match": true
+    },
+    {
+      "rel": "picture/picture_qa_review.jpg",
+      "bytes": 422751,
+      "local_sha256": "6b0ff4eb8c22dd8b426527dfd1800c4d676aa7c694761c575eba59ff59f84647",
+      "nas_sha256": "6b0ff4eb8c22dd8b426527dfd1800c4d676aa7c694761c575eba59ff59f84647",
+      "match": true
+    },
+    {
+      "rel": "picture.txt",
+      "bytes": 1849,
+      "local_sha256": "a23ae22be6c1608a7a390ba43cc3284fc177a3481f234a3fa991b6b1a10868a7",
+      "nas_sha256": "a23ae22be6c1608a7a390ba43cc3284fc177a3481f234a3fa991b6b1a10868a7",
+      "match": true
+    },
+    {
+      "rel": "polish.json",
+      "bytes": 4716,
+      "local_sha256": "31f7e7f35620ade734cb74baf2779b5d5b450c6be1175ba6dce8d1f2fa5fe7be",
+      "nas_sha256": "31f7e7f35620ade734cb74baf2779b5d5b450c6be1175ba6dce8d1f2fa5fe7be",
+      "match": true
+    },
+    {
+      "rel": "polish.txt",
+      "bytes": 511,
+      "local_sha256": "f311c81f3e8d49cfe53f674748d75abaae76f49e2c63ad4020ea57e9c03bac8a",
+      "nas_sha256": "f311c81f3e8d49cfe53f674748d75abaae76f49e2c63ad4020ea57e9c03bac8a",
+      "match": true
+    },
+    {
+      "rel": "pool.json",
+      "bytes": 1303,
+      "local_sha256": "602199adc8b45b517c8f0ec51ee891b597ff083e8eaf170c557a94ee9bef579c",
+      "nas_sha256": "602199adc8b45b517c8f0ec51ee891b597ff083e8eaf170c557a94ee9bef579c",
+      "match": true
+    },
+    {
+      "rel": "public_search_2026-12-04.json",
+      "bytes": 4596,
+      "local_sha256": "2fb8feee77ea9d62225745ff2e433da50529eabda198c20746106b4cf98cc1d7",
+      "nas_sha256": "2fb8feee77ea9d62225745ff2e433da50529eabda198c20746106b4cf98cc1d7",
+      "match": true
+    },
+    {
+      "rel": "sfx.json",
+      "bytes": 120,
+      "local_sha256": "4d5c05343fb2dcf0181a70874c38aa1d35c59da2c4bd12922049a005baab6d6e",
+      "nas_sha256": "4d5c05343fb2dcf0181a70874c38aa1d35c59da2c4bd12922049a005baab6d6e",
+      "match": true
+    },
+    {
+      "rel": "sfx.txt",
+      "bytes": 54,
+      "local_sha256": "e599c3153cf821796deb5793a89e76a4a2f8b6cf4487d58031631470785be586",
+      "nas_sha256": "e599c3153cf821796deb5793a89e76a4a2f8b6cf4487d58031631470785be586",
+      "match": true
+    },
+    {
+      "rel": "spoken.txt",
+      "bytes": 291,
+      "local_sha256": "a28f3625b9dd69e24289afecb1d60b48834fc0b5cd8dafab0cc0fa4b8911e9b1",
+      "nas_sha256": "a28f3625b9dd69e24289afecb1d60b48834fc0b5cd8dafab0cc0fa4b8911e9b1",
+      "match": true
+    },
+    {
+      "rel": "terminal_loop.json",
+      "bytes": 1633,
+      "local_sha256": "1e47dd8bdcba232532d635320cda683577fb296667e367b9954adf5f59bc8714",
+      "nas_sha256": "1e47dd8bdcba232532d635320cda683577fb296667e367b9954adf5f59bc8714",
+      "match": true
+    },
+    {
+      "rel": "vo.txt",
+      "bytes": 60,
+      "local_sha256": "41858dee7948c34302d7d7caed5923f8f52c8e177374186b055d69c9fb303255",
+      "nas_sha256": "41858dee7948c34302d7d7caed5923f8f52c8e177374186b055d69c9fb303255",
+      "match": true
+    },
+    {
+      "rel": "words.json",
+      "bytes": 4284,
+      "local_sha256": "650f93d0d1aab77959d2b8ce8577279e008f817bd029f37ed273fb9bfea07772",
+      "nas_sha256": "650f93d0d1aab77959d2b8ce8577279e008f817bd029f37ed273fb9bfea07772",
+      "match": true
+    }
+  ]
+}

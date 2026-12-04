@@ -1,0 +1,183 @@
+{
+  "job": "J4773",
+  "film": "009",
+  "short_id": "s06_universal_gravity",
+  "version": "v01",
+  "status": "DRAFT, NOT PASSED",
+  "file": "/Volumes/MiniWork/scratch/J4773/out-v01/hos_009_s06_universal_gravity_v01.mp4",
+  "sha256": "9af646dd403a6c81688acbc6bb8091ff041012499df88bafd1c7e90c37ba262a",
+  "duration_s": 18.9,
+  "youtube_title_draft": "What Is Newton's Law of Universal Gravitation?",
+  "youtube_title_alt": "How Does Gravity Keep Planets in Orbit?",
+  "promotes": "009",
+  "promotes_video_id": "wiyfRnsTfTY",
+  "title_on_screen": "How Isaac Newton Proved Gravity Using the Moon",
+  "spoken": "The force that drops a cup off your table is the same force that steers the planets. Newton's law didn't stop at the Moon. The same pull keeps the Earth falling around the Sun, and the planets, and the moons of Jupiter. The Moon even pulls back on the Earth and lifts the oceans into tides.",
+  "vo_source": "02_Voiceover/hos_009_part05_falling_around_the_world_v01.mp3 (82.700-87.920 then 0.060-8.350 then 8.910-13.700 s; 4 whole sentences, one inter-sentence pause tightened, atempo 1.00)",
+  "vo_src_sha256": "10ebaf45388d4041090efe29c678f5689d061b42d1ab88ace84ef9fcf0035171",
+  "words_count": 56,
+  "first_word_s": 0.04,
+  "last_word_end_s": 18.26,
+  "tail_gap_s": 0.64,
+  "loop_sentence": "The Moon even pulls back on the Earth and lifts the oceans into tides. The force that drops a cup off your table is the same force that steers the planets.",
+  "hook": {
+    "lines": [
+      "One force drops a cup",
+      "and steers the planets"
+    ],
+    "font_size": 82,
+    "box_px": [
+      56,
+      236,
+      895,
+      468
+    ],
+    "box_pct_y": [
+      13.9,
+      27.7
+    ]
+  },
+  "who_card": {
+    "kind": "WHO",
+    "line1": "Isaac Newton",
+    "line2": "1642 to 1727",
+    "window_s": [
+      5.35,
+      8.5
+    ],
+    "box_px": [
+      611,
+      1000,
+      916,
+      1132
+    ],
+    "band_y_px": [
+      578,
+      1113
+    ]
+  },
+  "title_overlay": {
+    "title": "How Isaac Newton Proved Gravity Using the Moon",
+    "video_id": "wiyfRnsTfTY",
+    "window_s": [
+      9.1,
+      13.3
+    ],
+    "box_px": [
+      114,
+      104,
+      837,
+      291
+    ]
+  },
+  "bed": {
+    "source": "05_Music/hos_009_score_v04_synth.wav",
+    "offset_s": 340.0,
+    "tail_crossfade_s": 1.5,
+    "bed_db": -21.0
+  },
+  "sfx": {
+    "tick_source": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/009_The-Falling-Moon-Gravity/06_Sound-Effects/kit_v01/sfx_hos_tick_ink_v01.wav",
+    "at_s": 5.35,
+    "sfx_db": -14.0
+  },
+  "picture_plan": [
+    {
+      "row": "grav_1",
+      "timeline_in": 0.0,
+      "timeline_out": 2.4,
+      "plate": "08_cup_and_planets_t1.mp4",
+      "source_path": "/Volumes/data/mac-mini-archive/YouTube/History Of Science/02_Video-Projects/009_The-Falling-Moon-Gravity/04_Generated-Clips/part05/raw/v01/08_cup_and_planets_t1.mp4",
+      "source_sha256": "f415c2ce9da4c57b3c4f18ec568911d8b124c1081053f38e9a5871d8c2ddbd6d",
+      "source_in": 0.6,
+      "source_out": 3.0,
+      "crop_x": 480,
+      "hold_s": 2.4,
+      "upscale": 2.35,
+      "note": "Cup tumbling off table edge beside orbital chart (frame 0 + hook)"
+    },
+    {
+      "row": "grav_2",
+      "timeline_in": 2.4,
+      "timeline_out": 5.3,
+      "plate": "01_one_law_t1.mp4",
+      "source_path": "/Volumes/data/mac-mini-archive/YouTube/History Of Science/02_Video-Projects/009_The-Falling-Moon-Gravity/04_Generated-Clips/part05/raw/v01/01_one_law_t1.mp4",
+      "source_sha256": "ed89eb1e5c519f18984284d144ae924616f6d08560179fc6b2e4c3942e6053a0",
+      "source_in": 3.8,
+      "source_out": 6.7,
+      "crop_x": 1000,
+      "hold_s": 2.9,
+      "upscale": 2.35,
+      "note": "Glowing 3D Sun and orbiting planets: 'is the same force that steers the planets'"
+    },
+    {
+      "row": "grav_3",
+      "timeline_in": 5.3,
+      "timeline_out": 8.6,
+      "plate": "05_working_alone_c1_t1.mp4",
+      "source_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/009_The-Falling-Moon-Gravity/04_Generated-Clips/v05_tranche2_archive/05_working_alone_c1_t1.mp4",
+      "source_sha256": "02f3ccbe6346518230f6ad5d7c78da8781e9518bceec0120071f0177c04362f2",
+      "source_in": 0.4,
+      "source_out": 3.7,
+      "crop_x": 1360,
+      "hold_s": 3.3,
+      "upscale": 2.35,
+      "note": "Young Isaac Newton at desk (J2582 KEEP 0.00-5.16 s): 'Newton's law didn't stop at the Moon' + WHO card"
+    },
+    {
+      "row": "grav_4",
+      "timeline_in": 8.6,
+      "timeline_out": 13.5,
+      "plate": "01_one_law_c1_t1.mp4",
+      "source_path": "/Volumes/data/mac-mini-archive/YouTube/History Of Science/02_Video-Projects/009_The-Falling-Moon-Gravity/04_Generated-Clips/part05/raw/v01/01_one_law_c1_t1.mp4",
+      "source_sha256": "dc024c9d0426d21ef150338c554d0e7cd92f81f142f9f34926d547d6db9db193",
+      "source_in": 2.6,
+      "source_out": 7.5,
+      "crop_x": 1580,
+      "hold_s": 4.9,
+      "upscale": 2.35,
+      "note": "Inked solar system gliding to Jupiter and its moons + exact live long title"
+    },
+    {
+      "row": "grav_5",
+      "timeline_in": 13.5,
+      "timeline_out": 18.3,
+      "plate": "02_tides_harbour_t1.mp4",
+      "source_path": "/Volumes/data/mac-mini-archive/YouTube/History Of Science/02_Video-Projects/009_The-Falling-Moon-Gravity/04_Generated-Clips/part05/raw/v01/02_tides_harbour_t1.mp4",
+      "source_sha256": "19a5bb82755f452e1208a3489421771d42943bcc681702e385f652bff64ec313",
+      "source_in": 1.5,
+      "source_out": 6.3,
+      "crop_x": 920,
+      "hold_s": 4.8,
+      "upscale": 2.35,
+      "note": "Full Moon over rising harbour tide: 'pulls back on the Earth and lifts the oceans into tides'"
+    },
+    {
+      "row": "grav_6",
+      "timeline_in": 18.3,
+      "timeline_out": 18.9,
+      "plate": "08_cup_and_planets_t1.mp4",
+      "source_path": "/Volumes/data/mac-mini-archive/YouTube/History Of Science/02_Video-Projects/009_The-Falling-Moon-Gravity/04_Generated-Clips/part05/raw/v01/08_cup_and_planets_t1.mp4",
+      "source_sha256": "f415c2ce9da4c57b3c4f18ec568911d8b124c1081053f38e9a5871d8c2ddbd6d",
+      "source_in": 0.0,
+      "source_out": 0.6,
+      "crop_x": 480,
+      "hold_s": 0.6,
+      "upscale": 2.35,
+      "note": "Terminal loop preroll flowing natively into frame 0"
+    }
+  ],
+  "upscale": 2.35,
+  "heard": false,
+  "watched": false,
+  "spend_gbp": 0,
+  "spend_credits": 0,
+  "gates_exit": {
+    "sfx": 0,
+    "open": 0,
+    "picture": 0,
+    "polish": 0,
+    "music": 0,
+    "vo": 0
+  }
+}
