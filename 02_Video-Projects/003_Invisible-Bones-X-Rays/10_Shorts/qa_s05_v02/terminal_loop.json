@@ -1,0 +1,58 @@
+{
+  "version": 3,
+  "format": "short",
+  "cut": 4,
+  "duration": 16.6,
+  "last_vo_word": 15.68,
+  "source": {
+    "path": "/Volumes/data/mac-mini-archive/YouTube/History Of Science/02_Video-Projects/003_Invisible-Bones-X-Rays/04_Generated-Clips/part04/03_bones_and_ring_v02.mp4",
+    "sha256": "3114e1d20eb87fe25eeffba7f303d533a800fa8b94d81d398293800e22fd1137"
+  },
+  "words": {
+    "path": "/Volumes/MiniWork/scratch/J4773/qa/words.json",
+    "sha256": "21994bd47c49c04d69fb5b9aabd03f48eacc67932b4a0ac80d0f3be177443307"
+  },
+  "vo": {
+    "path": "/Volumes/MiniWork/scratch/J4773/out/stems/vo.wav",
+    "sha256": "26b084aa920b4d0a789785b7623ea155b646b7c7e2b9866f5e9504ad4a5f3100"
+  },
+  "prescription": {
+    "path": "/Volumes/MiniWork/scratch/J4773/qa/PRESCRIPTION.md",
+    "sha256": "0335924e9ca4de3a68a4b5c1fb00080806b6570da1fee1ad8eb099eeaac86055"
+  },
+  "source_in": 4.4,
+  "source_out": 5.0,
+  "framing": {
+    "operations": [
+      {
+        "op": "scale",
+        "width": 3008,
+        "height": 1692,
+        "interpolation": "lanczos"
+      },
+      {
+        "op": "crop",
+        "x": 870,
+        "y": 0,
+        "width": 952,
+        "height": 1692
+      },
+      {
+        "op": "setsar",
+        "num": 1,
+        "den": 1
+      },
+      {
+        "op": "fps",
+        "num": 30,
+        "den": 1
+      }
+    ],
+    "output": [
+      952,
+      1692
+    ],
+    "portrait_width": "nearest_even",
+    "source_sar_policy": "absent_sar_and_dar_pixel_array"
+  }
+}
