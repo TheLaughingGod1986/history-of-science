@@ -1404,6 +1404,45 @@ GENERATION_FAILED_EVIDENCE = {
 }
 
 
+# J4688: session_blocked replay/export parity with pinned HOS 013 (b1ad0a55).
+SESSION_BLOCK_AMOUNT = 100
+SESSION_BLOCK_WHAT = "Flow session block, 0 credits deducted, take not a policy refusal"
+# 013's fallback when an exported row has no film, kept identical for parity.
+SESSION_BLOCK_FALLBACK_FILM = "HOS:013"
+
+
+def _negative_spend_names_charge(rows: list[dict], key: str) -> bool:
+    """True when a negative spend line already names this charge, or the reversal id is taken."""
+    reversal_id = "flow:reversal:" + key
+    for row in rows:
+        if row.get("id") == reversal_id:
+            return True
+        if (
+            row.get("kind") == "spend"
+            and type(row.get("amount")) in (int, float)
+            and row["amount"] < 0
+            and key in f"{row.get('charge', '')} {row.get('what', '')}"
+        ):
+            return True
+    return False
+
+
+def session_block_reversal_row(*, key: str, at: str, film: str, by: str) -> dict:
+    """The one ai_spend line that takes the phantom 100 back. Amount is always −100."""
+    return {
+        "amount": -SESSION_BLOCK_AMOUNT,
+        "at": at,
+        "by": by,
+        "charge": key,
+        "film": film,
+        "id": "flow:reversal:" + key,
+        "kind": "spend",
+        "pool": "flow",
+        "source": "shared-flow",
+        "what": SESSION_BLOCK_WHAT,
+    }
+
+
 class SharedFlowAccounting:
     """Durable cross-channel Flow reservation & charge accounting (J2200 protocol)."""
 
@@ -1504,7 +1543,7 @@ class SharedFlowAccounting:
                     charge = charges[key]
                     if charge["status"] != "CHARGED" or charge["posted"] or not event.get("evidence"):
                         raise GuardError("invalid session-block reversal")
-                    if charge["amount"] != 100:
+                    if charge["amount"] != SESSION_BLOCK_AMOUNT:
                         raise GuardError("session-block reversal needs an unposted charge of 100")
                     charge["status"] = "SESSION_BLOCKED"
                     charge["amount"] = 0
@@ -1662,7 +1701,7 @@ class SharedFlowAccounting:
                 continue
             key = event["id"]
             charge = state["charges"][key]
-            if charge["status"] in ("POLICY_REFUSED", "GENERATION_FAILED"):
+            if charge["status"] in ("POLICY_REFUSED", "SESSION_BLOCKED", "GENERATION_FAILED"):
                 continue
             film = state["reservations"][charge["reservation"]]["film"]
             evidence = event["evidence"]
@@ -1713,6 +1752,19 @@ class SharedFlowAccounting:
                                      charge=key, id="flow:reversal:" + key, kind="spend",
                                      amount=-spent["amount"], film=spent["film"],
                                      what=key + " refused by Flow policy, not charged"))
+            # A session block that already reached the report is taken back by one
+            # −100 line. A second export writes nothing once a negative line names it.
+            for event in events:
+                if event["kind"] != "session_blocked":
+                    continue
+                key = event["id"]
+                if _negative_spend_names_charge(existing, key):
+                    continue
+                spent = indexed.get("flow:spend:" + key)
+                if spent is None or spent.get("amount") != SESSION_BLOCK_AMOUNT:
+                    continue
+                rows.append(session_block_reversal_row(
+                    key=key, at=event["at"], film=spent.get("film") or SESSION_BLOCK_FALLBACK_FILM, by=by))
             missing = []
             for row in rows:
                 previous = indexed.get(row["id"])
