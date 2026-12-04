@@ -1,0 +1,197 @@
+{
+  "job_id": "J4696",
+  "parent_review_job": "J4689",
+  "reviewed_pr": 916,
+  "reviewed_head": "faf8f708caf377abc9986b407f7ca1541672b0de",
+  "pr916_delta_since_pr918": 0,
+  "macbook_audit_pr": 918,
+  "macbook_audit_head": "b1910bba4762d5628da54b4cb487b0bec3e10f3d",
+  "prior_fix_review_pr": 917,
+  "prior_fix_review_head": "c62358f9b9ce424ead847c9b9feb81f0303fd0ee",
+  "producers": [
+    "codex",
+    "claudecode"
+  ],
+  "reviewer": "gemini",
+  "host": "mac-mini",
+  "date": "2026-12-04",
+  "advisory_verdict": "KEEP",
+  "protected_decision_required_from": "non-producer elected Chief (must not be codex or claudecode)",
+  "review_check": {
+    "command": "python3 jobs/reviews/J4682/review_check.py --account ~/_desk/state/flow/shared/account.jsonl --spend ~/YouTube/orbit-with-ben/05_Analytics/ai_spend/ledger.jsonl",
+    "exact_head": "faf8f708caf377abc9986b407f7ca1541672b0de",
+    "tests_ran": 27,
+    "tests_passed": 27,
+    "tests_skipped": 0,
+    "tests_failed": 0,
+    "duration_s": 14.158,
+    "ok": true,
+    "live_sources_unchanged": true,
+    "account_sha256": "e29594f787f41d090cdc56348c7cf40981fdca760a7dfddc123d039b3bb595d1",
+    "spend_sha256": "2aed5599c9c0ed49a9314b0347a575a27941b8705dd44b3744581e432d19b8ab",
+    "captured_at": "2026-12-04T02:12:32.408335+00:00"
+  },
+  "mini_regression_suites": {
+    "test_j4682_flow_compatibility": {
+      "ran": 27,
+      "passed": 27,
+      "skipped": 0,
+      "failed": 0
+    },
+    "test_hos009": {
+      "ran": 176,
+      "passed": 176,
+      "skipped": 0,
+      "failed": 0
+    },
+    "test_hos010": {
+      "ran": 32,
+      "passed": 32,
+      "skipped": 0,
+      "failed": 0
+    },
+    "test_hos011": {
+      "ran": 51,
+      "passed": 51,
+      "skipped": 0,
+      "failed": 0
+    },
+    "test_hos013": {
+      "ran": 55,
+      "passed": 55,
+      "skipped": 0,
+      "failed": 0
+    },
+    "test_flow": {
+      "ran": 57,
+      "passed": 57,
+      "skipped": 0,
+      "failed": 0
+    },
+    "total_passed": 398,
+    "total_skipped": 0,
+    "total_failed": 0
+  },
+  "registry_audit": {
+    "registry_sha256": "bdf61d9e735d5eb849fa654f5f932ce9edc76d3ab9964554702b5ab0dbb924b1",
+    "total_entries": 33,
+    "verified_on_disk": 33,
+    "missing": 0,
+    "mismatches": 0,
+    "j4518_repair_branch": "codex/j4518-repair",
+    "j4518_repair_commit": "d905cf28ae230657fa1c9252157c510a3406e598",
+    "j4518_repair_files": [
+      {
+        "path": "/Volumes/MiniWork/scratch/j4518-repair/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/test_mint_flow_v01_retake3.py",
+        "sha256": "9eead9cb415df856c1911c1daa9f74f7aede9d9274b12e68d3ca4c4bbf2ca53b",
+        "registry_class": "read_only_test",
+        "reviewed_findings": [],
+        "semantic_audit": "ACCEPTED — all SharedFlowAccounting writes target tempfile.TemporaryDirectory(); canonical_spend_ledger patched to temp file; run() test clears env and refuses before disk access; dry_run()/recover() invoke strictly read-only peek_readonly() without lock or writes"
+      },
+      {
+        "path": "/Volumes/MiniWork/scratch/j4518-repair/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/_mint_flow_v01_retake3.py",
+        "sha256": "18a949a0e232ef188c1a9ae87d9946068a64cfe27c53093f7c0a4e62f5bb7157",
+        "registry_class": "dynamic_consumer",
+        "dependencies": [
+          "02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/_mint_flow_v01_pass1.py"
+        ],
+        "sibling_pass1_sha256": "5ed943a0341c2952baad79d9b4d7955cf7efe9e34a72e753b363ad3f9d3d5f43",
+        "effective_inventory_class": "incompatible_consumer",
+        "semantic_audit": "ACCEPTED — loads SharedFlowAccounting solely from sibling _mint_flow_v01_pass1.py; other repo imports carry zero Flow markers; properly blocked as incompatible_consumer in j4518-repair"
+      }
+    ]
+  },
+  "process_guard_adjudication": {
+    "verdict": "ACCEPTED_DOCUMENTED_BOUNDARY",
+    "real_consumers_scanned": 358,
+    "real_consumers_on_disk": 344,
+    "real_consumers_from_removed_j4688_wt": 14,
+    "real_consumers_containing_SharedFlowAccounting": 358,
+    "reproductions_temp_paths_only": {
+      "A1_extless_no_shebang_account_jsonl": {
+        "scan_hits": 0,
+        "cli_rc": 0
+      },
+      "A2_extless_no_shebang_shared_flow_state_dir": {
+        "scan_hits": 0,
+        "cli_rc": 0
+      },
+      "A3_extless_no_shebang_sh_account_jsonl": {
+        "scan_hits": 0,
+        "cli_rc": 0
+      },
+      "A4_control_extless_SharedFlowAccounting": {
+        "scan_hits": 1,
+        "cli_rc": 1
+      },
+      "B1_attached_c_with_readers_decoy": {
+        "scan_hits": 0,
+        "cli_rc": 0
+      },
+      "B2_control_spaced_c_with_readers_decoy": {
+        "scan_hits": 1,
+        "cli_rc": 1
+      },
+      "B3_attached_uc_with_readers_decoy": {
+        "scan_hits": 0,
+        "cli_rc": 0
+      },
+      "B4_attached_c_with_guarded_apply_decoy": {
+        "scan_hits": 0,
+        "cli_rc": 0
+      },
+      "B6_control_attached_c_account_jsonl_no_decoy": {
+        "scan_hits": 1
+      },
+      "B7_control_attached_c_flow_shared_no_decoy": {
+        "scan_hits": 1
+      }
+    },
+    "rationale": [
+      "358/358 (100%) of real studio Flow consumers contain SharedFlowAccounting, so renamed/extensionless/no-shebang copies of real writers are refused (A4) and serialized by canonical WriterLock held across proof, scan, append, and readback.",
+      "Normal attached -c one-liners naming account.jsonl or flow/shared are refused (B6, B7); B1/B3/B4 require a crafted same-UID decoy appending PR 916's own hash-matched readers.py or guarded_apply.py as a positional arg, which lies outside the single-user accident-guard boundary documented in REPORT.md.",
+      "Non-blocking optional future cleanup if readers.py is later edited: drop trailing \\s from readers.py:311 inline regex and clarify REPORT.md wording for extensionless no-shebang shell scripts."
+    ]
+  },
+  "pins_and_deployment_refusal": {
+    "hos013_pass1_sha256": "b1ad0a558f6bffeb366e9f6a6efe75548426e27e68f78b915c0fb5a4fe1466f0",
+    "hos013_unchanged": true,
+    "j4656_proposal_sha256": "f8b8d51599c6c883bab9af50b39052ee402ddd2b367515c8047488d24534e185",
+    "proposal_unchanged": true,
+    "deployment_refused_as_recorded": true,
+    "deployment_refused_with_coverage_forced_complete": true,
+    "deployment_refused_with_readers_forced_compatible": true,
+    "inventory_total_rows": 1037,
+    "inventory_blocking_rows": 329,
+    "inventory_coverage_complete": false,
+    "inventory_missing_roots": [
+      "/Volumes/data/mac-mini-archive/mini-tmp-scratch/J3763_hos_wt"
+    ],
+    "live_scan_processes_count": 0,
+    "deployment_approved": false
+  },
+  "github_ci_pr916_faf8f708": {
+    "atempo": "SUCCESS",
+    "check": "SUCCESS",
+    "no-desk-close": "SUCCESS",
+    "no-media": "SUCCESS",
+    "tests": "SUCCESS",
+    "reopen-desk": "SKIPPED"
+  },
+  "privacy_scan_pr916": {
+    "added_lines": 2641,
+    "emails": 0,
+    "secrets_or_tokens": 0,
+    "ipv4": 0,
+    "currency": 0
+  },
+  "holds_preserved": [
+    "J4682",
+    "J4659",
+    "J4653",
+    "J4639",
+    "J4640",
+    "J4679",
+    "J4689"
+  ]
+}
