@@ -1,0 +1,107 @@
+{
+  "job_id": "J4689",
+  "reviewed_pr": 916,
+  "reviewed_head": "faf8f708caf377abc9986b407f7ca1541672b0de",
+  "prior_review_pr": 917,
+  "prior_review_head": "c62358f9b9ce424ead847c9b9feb81f0303fd0ee",
+  "producers": [
+    "codex",
+    "claudecode"
+  ],
+  "reviewer": "macbook-2",
+  "host": "macbook-pro",
+  "date": "2026-12-04",
+  "advisory_status": "PARKED_FOR_MINI_REAL_COPY_VERIFICATION",
+  "blocking_code_defects_found": 0,
+  "real_copy_tests_executed": false,
+  "real_copy_tests_skip_reason": "live shared Flow account.jsonl (e29594f7...) and Mini scratch roots (/Volumes/MiniWork/scratch/j4518-repair) do not exist on MacBook Pro",
+  "pinned_hashes_verified": {
+    "02_Video-Projects/009_The-Falling-Moon-Gravity/07_Edit-Project/_mint_flow_v05_tranche2.py": "828f96e7e2815ac59253a4db996b63234ff75a22c5f29964dbb2a2d20c754c84",
+    "02_Video-Projects/010_Alvarez-Clay-Line-Dinosaurs/07_Edit-Project/_mint_flow_twelve_plates_j2268.py": "83d5f174006bc3ccb5e6722a689d515f725d7d2e7f6994d2abd8df8c13b4d854",
+    "02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/_mint_flow_v01_pass1.py": "b1ad0a558f6bffeb366e9f6a6efe75548426e27e68f78b915c0fb5a4fe1466f0",
+    "jobs/reviews/J4656/proposal.py": "f8b8d51599c6c883bab9af50b39052ee402ddd2b367515c8047488d24534e185",
+    "jobs/reviews/J4682/guarded_apply.py": "b170302f88e233c982267d328fc43ef80993397019dba7fb38d5f3dd1b50c3c1",
+    "jobs/reviews/J4682/readers.py": "7cfb7d1219ac959c8678038a16da35a517fa0d623f6630fdfa40d0edb2abce46",
+    "jobs/reviews/J4682/review_check.py": "53b6c2408642eb72f6fc232abba8623988bdd8152ffc3ff83ba8682a7daecba3",
+    "jobs/reviews/J4682/REGISTRY.json": "bdf61d9e735d5eb849fa654f5f932ce9edc76d3ab9964554702b5ab0dbb924b1",
+    "jobs/reviews/J4682/INVENTORY.json": "ea51d8037e8498f2e801ddd80c863c0fcab00fecd2989085f45936d7adfd54b5",
+    "jobs/reviews/J4682/INCOMPATIBLE.md": "ee46abcd42a1465033d3057f73856da91c8198b583519fe808dc81287147b359",
+    "jobs/reviews/J4682/REPORT.md": "449bb9bac5d79825e5ab55bf66bd8f3b105e389f042f02187432b418c8c99651",
+    "jobs/reviews/J4682/TRANSITION_EXAMPLE.json": "31cda3cf891ea61511fac1c1d2dabe8593a6e9583712df9a8c0124bf532f3312",
+    "tests/test_j4682_flow_compatibility.py": "57786bf17384d56eac4049af37e019306c0d5f382f23c20c43e189531271add1"
+  },
+  "inventory_crosscheck": {
+    "total_rows": 1037,
+    "blocking_rows": 329,
+    "incompatible_md_exact_match": true,
+    "registry_sha256_match": true,
+    "coverage_complete": false,
+    "missing_roots": [
+      "/Volumes/data/mac-mini-archive/mini-tmp-scratch/J3763_hos_wt"
+    ],
+    "processes": 0
+  },
+  "registry_audit": {
+    "total_entries": 33,
+    "verified_in_worktree": 25,
+    "verified_in_git_history": 6,
+    "unverified_mini_only_scratch": [
+      {
+        "sha256": "9eead9cb415df856c1911c1daa9f74f7aede9d9274b12e68d3ca4c4bbf2ca53b",
+        "class": "read_only_test",
+        "path": "/Volumes/MiniWork/scratch/j4518-repair/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/test_mint_flow_v01_retake3.py"
+      },
+      {
+        "sha256": "18a949a0e232ef188c1a9ae87d9946068a64cfe27c53093f7c0a4e62f5bb7157",
+        "class": "dynamic_consumer",
+        "path": "/Volumes/MiniWork/scratch/j4518-repair/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/_mint_flow_v01_retake3.py"
+      }
+    ]
+  },
+  "tests": {
+    "test_j4682_flow_compatibility": {
+      "ran": 27,
+      "passed": 25,
+      "skipped": 2,
+      "failed": 0
+    },
+    "full_discovery": {
+      "ran": 453,
+      "passed": 447,
+      "skipped": 3,
+      "failed": 3,
+      "failure_note": "pre-existing macOS /var/folders vs /private/var/folders symlink assertion in tests/test_studio_spend_destination.py:69"
+    },
+    "github_ci_pr916_faf8f708": {
+      "atempo": "SUCCESS",
+      "check": "SUCCESS",
+      "no-desk-close": "SUCCESS",
+      "no-media": "SUCCESS",
+      "tests": "SUCCESS",
+      "reopen-desk": "SKIPPED"
+    }
+  },
+  "privacy_scan": {
+    "added_lines": 2641,
+    "emails": 0,
+    "secrets_or_tokens": 0,
+    "ipv4": 0,
+    "currency": 0,
+    "raw_ledger_lines": 0,
+    "unexpected_inventory_paths": 0
+  },
+  "non_blocking_notes": [
+    "2 of 33 REGISTRY.json hashes come from uncommitted Mini scratch (/Volumes/MiniWork/scratch/j4518-repair) and need Mini-side inspection or removal",
+    "readers.py:322 checks MARKERS[:1] only for extensionless scripts without shebang, missing pre-open account.jsonl-only scripts (reproduced)",
+    "readers.py:306 inline regex requires whitespace after -c; crafted python3 -c<no-space> with decoy readers.py arg evades line 333 (reproduced)",
+    "guarded_apply.py:22-23 lists claude and cursor in REVIEWERS while PRODUCERS excludes codex and claudecode"
+  ],
+  "holds_preserved": [
+    "J4682",
+    "J4659",
+    "J4653",
+    "J4639",
+    "J4640",
+    "J4679"
+  ]
+}
