@@ -1,0 +1,113 @@
+{
+  "job": "J4683",
+  "target_job": "J4682",
+  "pr_number": 916,
+  "pr_url": "https://github.com/TheLaughingGod1986/history-of-science/pull/916",
+  "reviewed_head": "26835432f5a456fb2890479ce67ac445b1b5058e",
+  "base_main": "5d5d893438fdae20ada90c692c83be778509afeb",
+  "producer": "codex",
+  "reviewer": "gemini",
+  "reviewer_role": "specialist_worker_advisory",
+  "advisory_recommendation": "REQUEST_CHANGES_DO_NOT_MERGE",
+  "blocking_findings": [
+    {
+      "id": "F1",
+      "title": "Repaired 009 and 010 export_ai_spend crash on SESSION_BLOCKED against real ledgers and write bogus 0-credit rows against empty spend",
+      "locations": [
+        "02_Video-Projects/009_The-Falling-Moon-Gravity/07_Edit-Project/_mint_flow_v05_tranche2.py:897",
+        "02_Video-Projects/010_Alvarez-Clay-Line-Dinosaurs/07_Edit-Project/_mint_flow_twelve_plates_j2268.py:1654"
+      ],
+      "reproduced": {
+        "real_copy_export_013": "OK (added=0)",
+        "real_copy_export_009": "GuardError: ai_spend receipt identity collision",
+        "real_copy_export_010": "GuardError: ai_spend receipt identity collision",
+        "empty_spend_export_013_rows": 256,
+        "empty_spend_export_009_rows": 258,
+        "empty_spend_export_010_rows": 258,
+        "trigger_charge_id": "HOS:013:P05:08a_wallace_opens_origin:t1"
+      }
+    },
+    {
+      "id": "F2",
+      "title": "readers.py ps scan self-matches guarded_apply.py CLI invocations containing flow/shared",
+      "locations": [
+        "jobs/reviews/J4682/readers.py:401-411"
+      ],
+      "reproduced": {
+        "cli_arg_tested": "--state /tmp/fake/flow/shared",
+        "self_flagged_processes": 2
+      }
+    },
+    {
+      "id": "F3",
+      "title": "guarded_apply.py symlink spend-lock aliasing, missing destination/alias checks, unpinned PROPOSAL_SHA, and non-binding --approval",
+      "locations": [
+        "jobs/reviews/J4682/guarded_apply.py:186-187",
+        "jobs/reviews/J4682/guarded_apply.py:254-255",
+        "jobs/reviews/J4682/guarded_apply.py:296-300"
+      ],
+      "reproduced": {
+        "direct_writer_lock_contention": "REFUSED (GuardError)",
+        "direct_spend_lock_contention": "REFUSED (GuardError)",
+        "symlink_spend_bypassed_real_target_lock": true
+      }
+    }
+  ],
+  "hashes": {
+    "pr916_009_sha256": "34015743fe16de251ac02d64fd548a78f841fa820e9b6d81fadf9f6eea359e2d",
+    "pr916_010_sha256": "32c0ef6b477f283b329186ab8f2d8638c5bfdc8ceecb714d461fa5e710a0486c",
+    "pinned_013_sha256": "b1ad0a558f6bffeb366e9f6a6efe75548426e27e68f78b915c0fb5a4fe1466f0",
+    "proposal_sha256": "f8b8d51599c6c883bab9af50b39052ee402ddd2b367515c8047488d24534e185",
+    "live_account_before_and_after_sha256": "e29594f787f41d090cdc56348c7cf40981fdca760a7dfddc123d039b3bb595d1",
+    "live_spend_before_and_after_sha256": "2aed5599c9c0ed49a9314b0347a575a27941b8705dd44b3744581e432d19b8ab",
+    "old011runner_sha256": "0a30ce9a42d98ca5b750657d33054644479318209fa2c03de0dc6a0b6e154730"
+  },
+  "replay_parity": {
+    "actual_copy_010_eq_013": true,
+    "actual_copy_009_eq_013_core_keys": true,
+    "candidate_copy_010_eq_013": true,
+    "candidate_copy_009_eq_013_core_keys": true,
+    "edge_cases_tested": 15,
+    "all_edge_cases_identical": true,
+    "transition_example_exact_match": true
+  },
+  "inventory_verification": {
+    "total_rows": 991,
+    "ok_both": 5,
+    "reject_session_blocked": 68,
+    "reject_generation_failed": 28,
+    "unresolved": 890,
+    "incompatible_md_exact_match": true,
+    "coverage_complete": false,
+    "missing_registered_worktree": "/Volumes/data/mac-mini-archive/mini-tmp-scratch/J3763_hos_wt",
+    "j4682_self_unresolved_files": 3,
+    "lsof_live_account_handles": 0,
+    "ps_non_self_matches": 0,
+    "launchagents_matching_flow_runner": 0
+  },
+  "tests_verified_on_26835432": {
+    "test_j4682_flow_compatibility": 9,
+    "test_hos009_suite": 176,
+    "test_hos010_suite": 32,
+    "test_hos013_pass1_runner": 55,
+    "test_flow_suite": 57,
+    "full_tests_discovery": 435
+  },
+  "privacy_scan": {
+    "added_lines_scanned": 1613,
+    "emails": 0,
+    "tokens_or_keys": 0,
+    "currency_figures": 0,
+    "raw_ledger_lines": 0,
+    "google_account_or_ip": 0,
+    "sensitive_inventory_paths": 0
+  },
+  "holds_preserved": [
+    "J4659",
+    "J4653",
+    "J4639",
+    "J4640",
+    "J4679"
+  ],
+  "live_writes_performed": false
+}
