@@ -396,5 +396,54 @@ Both owner-authored evidence PRs were reviewed at their exact heads, with passin
 
 Next: a linked Mini handoff stages the exact master for UAT, prepares title/cover/package, records a playable awaits card and verifies it on the board. Keep original J4511 held on that concrete handoff until the card is in place; the handoff then records Ben's watch hold. No upload, schedule, YouTube or Buffer mutation before Ben's explicit watch OK. No air date booked; the gate's 20 December date was only a test.
 
+*Superseded (J4551 merge, 4 Dec 2026): the Next line above is historical. J4550 staged the exact master and Ben approved HOS:ASK:J4550 at 15:37Z; J4587 then uploaded it as `TRkMMfqGez4` (Private, scheduled 13 December 2026, 11:30 London). See J4587 below.*
+
 
 Thread read to #7372863850.
+
+
+## J4497 — Halley Related link, 3 Dec 2026
+
+Codex covering J4497 — HOS 009 Halley Related follow-up, 3 December 2026.
+
+Set Related on FZTj5Pt8ae4 (When Did Halley's Comet Come Back?) from None to wiyfRnsTfTY (How Isaac Newton Proved Gravity Using the Moon). Authenticated API confirmed the parent Public at 18:29:13Z; its exact card was selectable in the HOS Studio picker. Used the existing HOS Studio tab under the studio writer lock; channel UCXp7HkBIl1LgaznXuZHJyRg verified.
+
+Studio confirmed All changes saved. Reload at 18:31:50.553233Z returned videoLinkageShortsAttribution.links[0].targetExternalVideoId=wiyfRnsTfTY. The first save attempt did not persist at reload; the second bounded attempt awaited the metadata_update HTTP 200 and Save disabled, then verified the persisted target.
+
+Made for Kids remains No, Altered content Yes, visibility Private and publishAt 2026-12-11T11:30:00Z (11:30 London) unchanged. Authenticated API comparison at 18:32:05Z found title, description, tags, languages, status, captions and content details unchanged for both videos. No thumbnail, test, caption, media or schedule controls were used. Paid promotion API false / Studio UNSET retained under the job ruling.
+
+Required checks:
+```
+SKIP  02_Video-Projects/009_The-Falling-Moon-Gravity/11_Upload-Package/PACKAGE_MANIFEST.json  (long already public; use channel:audit)
+PASS  02_Video-Projects/009_The-Falling-Moon-Gravity/10_Shorts/SHORTS_RELEASE.json
+83 videos, 0 errors.
+```
+Channel audit includes 48 public videos; API disclosure warnings are expected, and this Short's Yes disclosure is confirmed by Studio data. No other Shorts were changed; J3501 and J4275 retain their own follow-ups. Zero spend; no public watch pages opened. No remaining blocker for this link.
+
+Receipt: `10_Shorts/11_Upload-Package/s04_halleys_comet_v02/RELATED_READBACK_J4497.json`.
+
+
+### J4587 — astronaut Short v02 upload, 3 December 2026
+
+Ben approved HOS:ASK:J4550 at 15:37Z. Package PR #898 merged. New id `TRkMMfqGez4`: processed, Private, scheduled 13 December 2026 at 11:30 London (11:30 UTC); API readback confirms not made for kids, Education, en-GB video and audio language, custom thumbnail. Standard en-GB captions serving. Related long `wiyfRnsTfTY` saved and reload verified. HOS Buffer master registered with approved SHA-256; no social post sent. Studio altered content Yes verified.
+
+
+## J4275 — Apple Head Related link, 3 Dec 2026
+
+Gemini covering J4275 — HOS 009 Short C (*Did an Apple Fall on Newton's Head?*, `3QEIJ2I8q9s`) Related follow-up after Acting Chief Codex's J4612 reopen ruling, 3 December 2026.
+
+Set Related on `3QEIJ2I8q9s` from `None` to `wiyfRnsTfTY` (*How Isaac Newton Proved Gravity Using the Moon*). Authenticated Data API confirmed the parent Public at `2026-12-03T19:12:19.935Z` and `3QEIJ2I8q9s` Private (`publishAt 2026-12-06T11:30:00Z`, not Made for Kids, `en-GB` standard captions `serving`). Used the existing HOS Studio tab on CDP `9460` under `~/_desk/locks/studio-9460.lock`; channel `UCXp7HkBIl1LgaznXuZHJyRg` verified.
+
+Selected `wiyfRnsTfTY` in `ytcp-video-pick-dialog` and saved on attempt 1 (`metadata_update` HTTP 200, toast `Changes saved`, Save disabled at `19:14:14.505Z`). Full page reload (`ignoreCache: true`) at `2026-12-03T19:14:29.122Z` returned `videoLinkageShortsAttribution.links[0].targetExternalVideoId="wiyfRnsTfTY"` and visible picker text `Related video / How Isaac Newton Proved Gravity Using the Moon` (screenshot inspected).
+
+Made for Kids remains No (`VIDEO_MADE_FOR_KIDS_NOT_MFK`), Altered content Yes (`VIDEO_HAS_ALTERED_CONTENT_YES`), Paid promotion API `false` / Studio `VIDEO_PAID_PRODUCT_PLACEMENT_UNSET`, visibility Private and `publishAt 2026-12-06T11:30:00Z` (11:30 London) unchanged. Authenticated Data API comparison at `2026-12-03T19:14:55.576Z` found zero changes to title, description, tags, languages, status, captions or content details on both videos (`API_DIFF_VIDEOS={}`, `API_DIFF_CAPTIONS=False`). No thumbnail, test, caption, media or schedule controls were used; nothing re-uploaded.
+
+Required checks:
+```text
+SKIP  02_Video-Projects/009_The-Falling-Moon-Gravity/11_Upload-Package/PACKAGE_MANIFEST.json  (long already public; use channel:audit)
+PASS  02_Video-Projects/009_The-Falling-Moon-Gravity/10_Shorts/SHORTS_RELEASE.json
+83 videos, 0 errors.
+```
+Channel audit includes 48 public videos; API disclosure warnings are expected, and this Short's Yes disclosure is confirmed by Studio data. Zero spend; no public watch pages opened.
+
+Receipt: `10_Shorts/11_Upload-Package/s03_apple_head_v06/RELATED_READBACK_J4275.json`.

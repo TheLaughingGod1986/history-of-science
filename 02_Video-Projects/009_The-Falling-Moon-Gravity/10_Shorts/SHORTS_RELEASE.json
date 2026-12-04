@@ -61,7 +61,7 @@
       "alteredContent": true,
       "durationSeconds": 17.1,
       "cover": "frame 0 of hos_009_s03_apple_head_v06",
-      "note": "J4275: Ben passed v06 (J4257). API thumbnail set; Private + publishAt read back. Captions and Studio Related pending."
+      "note": "J4275: Ben passed v06 (J4257). API thumbnail set; Private + publishAt 2026-12-06T11:30:00Z read back; en-GB captions serving; Studio Related -> wiyfRnsTfTY saved and reload-verified 2026-12-03T19:14:29Z."
     },
     {
       "id": "FZTj5Pt8ae4",
@@ -84,6 +84,28 @@
       "durationSeconds": 18.9,
       "cover": "frame 0 of hos_009_s04_halleys_comet_v02",
       "note": "J4352: Ben passed v02 (J4312, HOS:ASK:J4312). API custom thumbnail set, en-GB captions serving, Private + publishAt 2026-12-11T11:30Z read back. Studio Related -> wiyfRnsTfTY waits until long is Public (2026-12-03T18:00Z)."
+    },
+    {
+      "title": "Why Do Astronauts Float in Space?",
+      "airDate": "2026-12-13T11:30:00Z",
+      "promotes": "009",
+      "promotesVideoId": "wiyfRnsTfTY",
+      "relatedVideoId": "wiyfRnsTfTY",
+      "tags": [
+        "why do astronauts float in space",
+        "astronauts",
+        "international space station",
+        "gravity",
+        "free fall",
+        "orbit",
+        "history of science"
+      ],
+      "madeForKids": false,
+      "alteredContent": true,
+      "durationSeconds": 18.6,
+      "cover": "frame 0 of hos_009_s05_astronauts_float_v02",
+      "note": "J4587: Ben approved exact v02. New id read back processed, Private, publishAt 2026-12-13T11:30Z, not made for kids. Custom thumbnail set and en-GB captions serving. Related video saved and reload verified. HOS Buffer register updated; no social post sent.",
+      "id": "TRkMMfqGez4"
     }
   ]
 }

@@ -25,6 +25,8 @@ Both owner-authored evidence PRs were reviewed at their exact heads, with passin
 
 Next: Mini handoff J4550 stages the exact master for UAT, prepares title/cover/package, records a playable awaits card and verifies it on the board. Keep original J4511 held on that concrete handoff until the card is in place; the handoff then records Ben's watch hold. No upload, schedule, YouTube or Buffer mutation before Ben's explicit watch OK. No air date booked; the gate's 20 December date was only a test.
 
+*Superseded (J4551, 4 Dec 2026): this Next line is historical. J4550 staged the watch and Ben approved HOS:ASK:J4550 at 15:37Z; J4587 uploaded the master as `TRkMMfqGez4` (Private, scheduled 13 December 2026, 11:30 London). Ruling text above unchanged.*
+
 
 Thread read to #7372863850.
 
