@@ -1497,6 +1497,17 @@ class SharedFlowAccounting:
                         raise GuardError("invalid policy-refusal reversal")
                     charge["status"] = "POLICY_REFUSED"
                     charge["amount"] = 0
+                elif kind == "session_blocked":
+                    # Flow stopped the session before any credit left the balance.
+                    # Append-only, and not a content-policy refusal. Amount 0 returns
+                    # the credit to the reservation. The charge id stays occupied.
+                    charge = charges[key]
+                    if charge["status"] != "CHARGED" or charge["posted"] or not event.get("evidence"):
+                        raise GuardError("invalid session-block reversal")
+                    if charge["amount"] != 100:
+                        raise GuardError("session-block reversal needs an unposted charge of 100")
+                    charge["status"] = "SESSION_BLOCKED"
+                    charge["amount"] = 0
                 else:
                     raise GuardError(f"unknown shared Flow event {kind!r}")
         except GuardError:
