@@ -1,0 +1,81 @@
+{
+  "readers": {
+    "009": {
+      "sha256": "07a813b7f14a372ffcc8c68080d648fe09c45a016475d4848f61caeb8d10abfd",
+      "actual": "unknown shared Flow event 'session_blocked'",
+      "candidate": "unknown shared Flow event 'session_blocked'"
+    },
+    "010": {
+      "sha256": "776d34c63eb063488e9e8011874d423f2ba72efaf32dc08c71a917c92ccbd159",
+      "actual": "unknown shared Flow event 'session_blocked'",
+      "candidate": "unknown shared Flow event 'session_blocked'"
+    },
+    "013": {
+      "sha256": "b1ad0a558f6bffeb366e9f6a6efe75548426e27e68f78b915c0fb5a4fe1466f0",
+      "actual": "OK",
+      "candidate": "OK"
+    }
+  },
+  "account_sha256": "e29594f787f41d090cdc56348c7cf40981fdca760a7dfddc123d039b3bb595d1",
+  "spend_sha256": "2aed5599c9c0ed49a9314b0347a575a27941b8705dd44b3744581e432d19b8ab",
+  "liability": 100,
+  "pending": false,
+  "target": {
+    "reservation": "J2241",
+    "amount": 100,
+    "status": "CHARGED",
+    "posted": false
+  },
+  "reservation": {
+    "cap": 900,
+    "film": "HOS:008",
+    "active": false
+  },
+  "copy_only": {
+    "changed": true,
+    "liability_before": 100,
+    "liability_after": 0,
+    "idempotent": true
+  },
+  "account_unchanged": true,
+  "spend_unchanged": true,
+  "proof_events": [
+    {
+      "at": "2026-11-11T06:45:09+00:00",
+      "kind": "charged",
+      "id": "HOS:008:P05:13_rods_spread:J2241:t1"
+    },
+    {
+      "at": "2026-11-11T08:12:34+00:00",
+      "kind": "intent",
+      "id": "HOS:008:P05:13_rods_spread:J2241:t2"
+    },
+    {
+      "at": "2026-11-11T08:12:34+00:00",
+      "kind": "charged",
+      "id": "HOS:008:P05:13_rods_spread:J2241:t2"
+    }
+  ],
+  "observed_balances": [
+    [
+      12690
+    ],
+    [
+      12690
+    ]
+  ],
+  "target_spend_rows": [
+    {
+      "id": "flow:read:HOS:008:P05:13_rods_spread:J2241:t1",
+      "kind": "record",
+      "charge": "HOS:008:P05:13_rods_spread:J2241:t1"
+    },
+    {
+      "id": "flow:spend:HOS:008:P05:13_rods_spread:J2241:t1",
+      "kind": "spend",
+      "amount": 100,
+      "charge": "HOS:008:P05:13_rods_spread:J2241:t1",
+      "film": "HOS:008"
+    }
+  ]
+}

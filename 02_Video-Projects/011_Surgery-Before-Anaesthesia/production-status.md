@@ -235,3 +235,54 @@ Repository validation: check_all.sh for HOS 011 completed after using the existi
 ```text
 ALL CHECKS PASS
 ```
+
+
+## J4636 — 3 December 2026: picture production restarted
+
+Codex elected acting Chief selected conditional Route B1: 67 dedicated Flow plates (38 Lite + 29 Omni 1.2 Flash 720p), 886 subscription-credit cap, one take per row, no cash. Four-shot 58-credit pilot first; independent runner review and first-use style KEEP required before the 828-credit remainder. Starts no earlier than 5 December; preparation starts immediately. Dedicated P5:16b replaces the overlapping callback; all 26 free rows, J2659 timing/source restrictions and locked narration remain.
+
+Full ruling and row-level allowance: `07_Edit-Project/J4636_CHIEF_DECISION.md` and `J4636_PICTURE_SCOPE.json`. HOS PR 788 remains unmerged; its old Quality runner stays unarmed. Fresh balance/account/liability/model/price checks are required at execution. No generation or picture/edit PASS in this job; no hearing or motion review claimed. Target finished master 12 December, Ben watch 14 December 18:00 London; planned 17 December air remains subject to gates and Ben.
+
+## Linked production jobs
+
+- J4638: prepare hybrid scope/runner
+- J4639: independent runner review
+- J4640: four-shot pilot
+- J4641: pilot style review
+- J4642: remaining 63 plates
+- J4643: complete picture review
+- J4644: final assembly and gates
+
+Each depends on its predecessor. J4638 follows completion of this ruling (J4636). A failed review keeps downstream work held.
+
+Repository validation for this decision-only change:
+
+```text
+Script score: 91.1/100 · PASS
+-- gate:episode: PASS
+ALL CHECKS PASS
+```
+
+These are repository checks, not rendered-picture approval.
+
+
+## J4639 — 3 December 2026: hybrid runner v02 PASS (pilot-only code release; held for J4653 & J4654)
+
+Gemini covering as delegated acting Chief from Codex (for J4639 only, J4146). Independently reviewed PR #912 (`hybrid_runner_v02.py`) at exact commit `2cb6b72065fbfd5fd65eafa0a8440173e2339ee4` (all runner/scope/test code authored by Codex; zero lines by Gemini).
+
+- **PASS & merged:** PR #912 merged via merge commit `d36ce12826e1d45eea97bd7737d45ab3cff54f1e` (`2cb6b720` preserved as ancestor of `origin/main`). Superseded v01 PR #904 closed without deleting its branch.
+- **Pilot-only code/scope release:** `07_Edit-Project/J4639_RUNNER_APPROVAL_v02_PILOT.json` (`phases: ["pilot"]`, `generation_authorized: true`, exact dependency/pin SHA-256s). No bulk release for the remaining 63 plates (828 credits). Full review: `07_Edit-Project/J4639_V02_REVIEW.md`.
+- **Remaining operational holds (J4639 stays parked; J4640 stays blocked):**
+  1. `J4653`: settle final unposted shared Flow charge `HOS:008:P05:13_rods_spread:J2241:t1` (100 credits).
+  2. `J4654`: after `2026-12-05T00:00:00Z`, create the four free pilot start frames (`P1:01a`, `P1:01b`, `P1:02b`, `P2:03a`) and obtain a separate merged `kind: "references"` approval in J4639.
+- **Zero Create, zero credits, £0, no upload/scheduling, no audio/motion review claimed.**
+
+Verification on reviewed head `2cb6b72065fbfd5fd65eafa0a8440173e2339ee4`:
+
+```text
+Ran 51 tests in 0.254s — OK
+plan: 67 rows, caps 886/58/828, armed: false, create_clicks: 0, credits_spent: 0
+Script score: 91.1/100 · PASS
+-- gate:episode: PASS
+ALL CHECKS PASS
+```

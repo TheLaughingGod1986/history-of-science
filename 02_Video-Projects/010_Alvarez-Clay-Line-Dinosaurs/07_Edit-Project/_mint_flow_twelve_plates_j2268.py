@@ -1387,6 +1387,23 @@ def shared_flow_state_dir() -> Path:
     return Path.home() / "_desk/state/flow/shared"
 
 
+# J4656: one Chief-scoped failed generation, never a generic refund authority.
+GENERATION_FAILED_KEY = "HOS:008:P05:13_rods_spread:J2241:t1"
+GENERATION_FAILED_EVIDENCE = {
+    "report": "jobs/reviews/J2241/REPORT.md",
+    "report_sha256": "7f453ae5b39e48a99e4fb54cf06a0fa9a9fa40f8ab57ce6340d3e467f8ae4a1f",
+    "audit": "jobs/reviews/J4653/RESULT.json",
+    "audit_sha256": "2f70d8c42083bd69d48e35413a9daba91715a46c68e84893f24fe061e9d9be51",
+    "authority": "jobs/reviews/J4653/CHIEF_RULING.md#2",
+    "failure_at": "2026-11-11T08:11Z",
+    "failure": "Sorry, this video failed to generate",
+    "refund_promised": True,
+    "before": 12690, "after": 12690,
+    "before_at": "2026-11-11T06:45:09+00:00",
+    "after_at": "2026-11-11T08:12:34+00:00",
+}
+
+
 class SharedFlowAccounting:
     """Durable cross-channel Flow reservation & charge accounting (J2200 protocol)."""
 
@@ -1465,6 +1482,13 @@ class SharedFlowAccounting:
                     if charge["status"] != "CHARGED" or charge["posted"] or not event.get("evidence"):
                         raise GuardError("invalid posted charge reconciliation")
                     charge["posted"] = True
+                elif kind == "generation_failed":
+                    cls._generation_failed_proof(key, event.get("evidence"))
+                    charge = charges[key]
+                    if charge["status"] != "CHARGED" or charge["posted"] or charge["amount"] != 100:
+                        raise GuardError("invalid generation-failed reversal")
+                    charge["status"] = "GENERATION_FAILED"
+                    charge["amount"] = 0
                 elif kind == "policy_refused":
                     # Flow refused the prompt under its content policy and charged
                     # nothing: a reversal event, appended, never a history rewrite.
@@ -1572,6 +1596,29 @@ class SharedFlowAccounting:
             raise GuardError("cannot release inactive reservation or pending charge")
         self._event(dict(kind="release", id=key))
 
+    @staticmethod
+    def _generation_failed_proof(key, evidence):
+        # Strict equality also refuses extra or omitted proof fields. JSON comparison
+        # distinguishes booleans from numbers; balances must be literal integers.
+        if (key != GENERATION_FAILED_KEY or not isinstance(evidence, dict)
+                or json.dumps(evidence, sort_keys=True) != json.dumps(GENERATION_FAILED_EVIDENCE, sort_keys=True)):
+            raise GuardError("generation-failed reversal needs the exact J2241 evidence")
+
+    def reverse_generation_failed(self, key: str, *, evidence: dict) -> bool:
+        """Append the one reviewed failed-generation reversal under WriterLock.
+
+        No provider calls, spend corrections, reservation release or new take permission.
+        """
+        charge = self.snapshot()["charges"].get(key)
+        self._generation_failed_proof(key, evidence)
+        if charge and charge["status"] == "GENERATION_FAILED":
+            return False
+        if (not charge or charge["status"] != "CHARGED" or charge["posted"]
+                or charge["amount"] != 100):
+            raise GuardError("generation-failed reversal needs an unposted CHARGED 100")
+        self._event(dict(kind="generation_failed", id=key, evidence=evidence))
+        return True
+
     def reverse_policy_refusal(self, key: str, *, evidence: dict) -> bool:
         """Reverse an unposted CHARGED take that Flow refused under its content policy.
 
@@ -1604,7 +1651,7 @@ class SharedFlowAccounting:
                 continue
             key = event["id"]
             charge = state["charges"][key]
-            if charge["status"] == "POLICY_REFUSED":
+            if charge["status"] in ("POLICY_REFUSED", "GENERATION_FAILED"):
                 continue
             film = state["reservations"][charge["reservation"]]["film"]
             evidence = event["evidence"]

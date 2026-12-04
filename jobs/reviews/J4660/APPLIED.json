@@ -1,0 +1,39 @@
+{
+  "job": "J4660",
+  "authority": "7393757466",
+  "applied": "HOS:013:P04:12_lyell_hooker_bundle:t3",
+  "event": {
+    "at": "2026-12-03T22:07:14+00:00",
+    "evidence": {
+      "authority": "HOS desk 7393757466 / J4660",
+      "before_ui": 22650,
+      "daily_refresh": 50,
+      "evidence_sha256": "98ab1bb66af5ebfd3c60515da432d94b1370a88f9add5344ebc32dac2c946783",
+      "later_ui": 22600,
+      "provider_at": "2026-11-26T02:04:16Z",
+      "provider_debit": 100,
+      "reviewed_head": "d8ec94d59272989b5ad159f2bacd44e421c9f0e7",
+      "source_pr": 909,
+      "spend_already_exported": true,
+      "spend_export_id": "flow:spend:HOS:013:P04:12_lyell_hooker_bundle:t3"
+    },
+    "id": "HOS:013:P04:12_lyell_hooker_bundle:t3",
+    "kind": "posted"
+  },
+  "unposted_before": 200,
+  "unposted_after": 100,
+  "liability_before": 200,
+  "liability_after": 100,
+  "pending": false,
+  "only_one_posted_event_appended": true,
+  "all_other_charges_and_reservations_unchanged": true,
+  "account_before_sha256": "7a3c5c82e7df714402229bf889426f4dda1cfb0468e6c21e80872e36d0ce5a60",
+  "account_after_sha256": "e29594f787f41d090cdc56348c7cf40981fdca760a7dfddc123d039b3bb595d1",
+  "spend_sha256": "2aed5599c9c0ed49a9314b0347a575a27941b8705dd44b3744581e432d19b8ab",
+  "runner_sha256": "5ed943a0341c2952baad79d9b4d7955cf7efe9e34a72e753b363ad3f9d3d5f43",
+  "evidence_sha256": "98ab1bb66af5ebfd3c60515da432d94b1370a88f9add5344ebc32dac2c946783",
+  "spend_exports_added": 0,
+  "remaining_unposted": [
+    "HOS:008:P05:13_rods_spread:J2241:t1"
+  ]
+}
