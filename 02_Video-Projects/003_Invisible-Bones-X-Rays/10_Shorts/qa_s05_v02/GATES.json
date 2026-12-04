@@ -1,0 +1,97 @@
+{
+  "sfx": {
+    "command": [
+      "/opt/homebrew/opt/python@3.14/bin/python3.14",
+      "/Users/benjaminoats/YouTube/orbit-with-ben/scripts/sfx_kit.py",
+      "level",
+      "--vo",
+      "/Volumes/MiniWork/scratch/J4773/out/stems/vo.wav",
+      "--sfx",
+      "/Volumes/MiniWork/scratch/J4773/out/stems/sfx.wav",
+      "--bed",
+      "/Volumes/MiniWork/scratch/J4773/out/stems/bed.wav",
+      "--minutes",
+      "0.277",
+      "--out",
+      "/Volumes/MiniWork/scratch/J4773/qa/sfx.json"
+    ],
+    "exit": 0,
+    "output": "SFX level PASS: VO -20.0 LUFS, SFX -48.9 LUFS, 1 hits"
+  },
+  "open": {
+    "command": [
+      "/opt/homebrew/opt/python@3.14/bin/python3.14",
+      "/Users/benjaminoats/_desk/J4773/wt/00_Brand/Channel-Setup/tools/gate_shorts_open.py",
+      "check",
+      "/Volumes/MiniWork/scratch/J4773/out/hos_003_s05_first_xray_v02.mp4",
+      "--air-date",
+      "2026-12-15",
+      "--sheet-dir",
+      "/Volumes/MiniWork/scratch/J4773/qa",
+      "--meta",
+      "/Volumes/MiniWork/scratch/J4773/out/hos_003_s05_first_xray_v02_meta.json",
+      "--script",
+      "/Volumes/MiniWork/scratch/J4773/qa/spoken.txt",
+      "--vo",
+      "/Volumes/MiniWork/scratch/J4773/out/stems/vo.wav"
+    ],
+    "exit": 0,
+    "output": "PASS  hos_003_s05_first_xray_v02.mp4  dur=16.6s  audio=-16.5dB  motion=19.76  f0diff=2.68  cut1=2.9s  vo_onset=0.27s  tail_gap=0.92s  vo_src=/Volumes/MiniWork/scratch/J4773/out/stems/vo.wav  dhash=a9aa5b0bd9030703\n   full-bleed 0.00s  fills the frame  sharp above/middle/below=None/0.424/None  detail top/centre/bottom=27.63/12.46/5.18  spread top/bottom=87.64/64.42\n   full-bleed 0.25s  fills the frame  sharp above/middle/below=None/0.425/None  detail top/centre/bottom=26.69/12.39/5.1  spread top/bottom=83.17/63.23\n   full-bleed 0.50s  fills the frame  sharp above/middle/below=None/0.429/None  detail top/centre/bottom=25.58/12.47/4.95  spread top/bottom=77.04/61.51\n   full-bleed whole Short  0/17 frames padded at one a second, 0/34 at two a second  padded stretches: none  no end card named in meta\n   warn  first VO word starts at 0.27s > 0.15s \u2014 trim leading silence\n   sheet /Volumes/MiniWork/scratch/J4773/qa/hos_003_s05_first_xray_v02_open_sheet.jpg"
+  },
+  "picture": {
+    "command": [
+      "/opt/homebrew/opt/python@3.14/bin/python3.14",
+      "/Users/benjaminoats/_desk/J4773/wt/scripts/picture_qa.py",
+      "/Volumes/MiniWork/scratch/J4773/out/hos_003_s05_first_xray_v02.mp4",
+      "--cuts",
+      "/Volumes/MiniWork/scratch/J4773/qa/cuts.json",
+      "--pool",
+      "/Volumes/MiniWork/scratch/J4773/qa/pool.json",
+      "--out-dir",
+      "/Volumes/MiniWork/scratch/J4773/qa/picture",
+      "--terminal-loop",
+      "/Volumes/MiniWork/scratch/J4773/qa/terminal_loop.json"
+    ],
+    "exit": 0,
+    "output": "WARN   0:01 row jar_1 /Volumes/data/mac-mini-archive/YouTube/History Of Science/02_Video-Projects/003_Invisible-Bones-X-Rays/04_Generated-Clips/part04/03_bones_and_ring_v02.mp4: sharpness: upscaled 2.35x, may look soft\nWARN   0:04 row jar_2 /Volumes/data/mac-mini-archive/YouTube/History Of Science/02_Video-Projects/003_Invisible-Bones-X-Rays/04_Generated-Clips/part04/01_chapter_bertha_v01.mp4: sharpness: upscaled 2.35x, may look soft\nWARN   0:08 row jar_3 /Volumes/data/mac-mini-archive/YouTube/History Of Science/02_Video-Projects/003_Invisible-Bones-X-Rays/04_Generated-Clips/part04/02_hand_on_plate_v02.mp4: sharpness: upscaled 2.35x, may look soft\nWARN   0:13 row jar_4 /Volumes/data/mac-mini-archive/YouTube/History Of Science/02_Video-Projects/003_Invisible-Bones-X-Rays/04_Generated-Clips/part04/04_haunted_becomes_fact_v02.mp4: sharpness: upscaled 2.35x, may look soft\nWARN   0:16 row jar_5 /Volumes/data/mac-mini-archive/YouTube/History Of Science/02_Video-Projects/003_Invisible-Bones-X-Rays/04_Generated-Clips/part04/03_bones_and_ring_v02.mp4: sharpness: upscaled 2.35x, may look soft; terminal loop: prescribed return classified; human moving/phone and audio review; samples do not establish seamless motion; low detail: edge density 0.043 < film p5 0.0471\npicture QA PASS: 0 of 5 cuts fail, 5 to look at -> /Volumes/MiniWork/scratch/J4773/qa/picture/PICTURE_QA.md, /Volumes/MiniWork/scratch/J4773/qa/picture/picture_qa_review.jpg"
+  },
+  "polish": {
+    "command": [
+      "/opt/homebrew/opt/python@3.14/bin/python3.14",
+      "/Users/benjaminoats/YouTube/orbit-with-ben/scripts/polish_gate.py",
+      "/Volumes/MiniWork/scratch/J4773/out/hos_003_s05_first_xray_v02.mp4",
+      "--cuts",
+      "/Volumes/MiniWork/scratch/J4773/qa/cuts.json",
+      "--out",
+      "/Volumes/MiniWork/scratch/J4773/qa/polish.json"
+    ],
+    "exit": 0,
+    "output": "jar_1     1.4s /Volumes/data/mac-mini-archi ok\njar_2     4.5s /Volumes/data/mac-mini-archi ok\njar_3     8.2s /Volumes/data/mac-mini-archi ok\njar_4    13.2s /Volumes/data/mac-mini-archi ok\njar_5    16.3s /Volumes/data/mac-mini-archi WARN low detail: edge density 0.043 < film p5 0.0471\npolish gate PASS: 0 of 5 rows failed, 1 to look at -> /Volumes/MiniWork/scratch/J4773/qa/polish.json"
+  },
+  "music": {
+    "command": [
+      "/opt/homebrew/opt/python@3.14/bin/python3.14",
+      "/Users/benjaminoats/YouTube/orbit-with-ben/scripts/music_gate.py",
+      "/Users/benjaminoats/YouTube/History Of Science/02_Video-Projects/003_Invisible-Bones-X-Rays",
+      "--bed",
+      "/Users/benjaminoats/YouTube/History Of Science/02_Video-Projects/003_Invisible-Bones-X-Rays/05_Music/hos003_s05_synth_pad_v01.wav",
+      "--video",
+      "/Volumes/MiniWork/scratch/J4773/out/hos_003_s05_first_xray_v02.mp4",
+      "--out",
+      "/Volumes/MiniWork/scratch/J4773/qa/music.json"
+    ],
+    "exit": 0,
+    "output": "WARN reused: couldn't read part01_zoo_of_stuff_v02.mp3 to compare (OSError); download it or pass --others\nWARN reused: couldn't read part01_zoo_of_stuff_v02.wav to compare (OSError); download it or pass --others\nmusic gate PASS: hos003_s05_synth_pad_v01.wav, 25.9 s, about 150.0 BPM, brief Pace: 60-80 BPM"
+  },
+  "vo": {
+    "command": [
+      "bash",
+      "/Users/benjaminoats/_desk/J4773/wt/00_Brand/Channel-Setup/tools/vo_check_py312.sh",
+      "/Volumes/MiniWork/scratch/J4773/out/stems/vo.wav",
+      "--script",
+      "/Volumes/MiniWork/scratch/J4773/qa/spoken.txt"
+    ],
+    "exit": 1,
+    "output": "FAIL  vo.wav  0:16.60  mean -22.9 dB  peak -4.8 dB  163 wpm\n   FAIL  delete at ~0:00.00: script 'the proof needs a' / heard 'proof needs a' \u2014 listen, then regenerate that sentence alone if real\n   warn  replace at ~0:03.92: script 'argue with bertha rontgen places her hand' / heard 'argue with bertha runtgen places her hand' \u2014 sounds alike (likely the transcriber); listen"
+  }
+}

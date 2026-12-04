@@ -1,0 +1,7 @@
+PASS  hos_003_s05_first_xray_v02.mp4  dur=16.6s  audio=-16.5dB  motion=19.76  f0diff=2.68  cut1=2.9s  vo_onset=0.27s  tail_gap=0.92s  vo_src=/Volumes/MiniWork/scratch/J4773/out/stems/vo.wav  dhash=a9aa5b0bd9030703
+   full-bleed 0.00s  fills the frame  sharp above/middle/below=None/0.424/None  detail top/centre/bottom=27.63/12.46/5.18  spread top/bottom=87.64/64.42
+   full-bleed 0.25s  fills the frame  sharp above/middle/below=None/0.425/None  detail top/centre/bottom=26.69/12.39/5.1  spread top/bottom=83.17/63.23
+   full-bleed 0.50s  fills the frame  sharp above/middle/below=None/0.429/None  detail top/centre/bottom=25.58/12.47/4.95  spread top/bottom=77.04/61.51
+   full-bleed whole Short  0/17 frames padded at one a second, 0/34 at two a second  padded stretches: none  no end card named in meta
+   warn  first VO word starts at 0.27s > 0.15s — trim leading silence
+   sheet /Volumes/MiniWork/scratch/J4773/qa/hos_003_s05_first_xray_v02_open_sheet.jpg
