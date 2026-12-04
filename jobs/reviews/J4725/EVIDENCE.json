@@ -1,0 +1,58 @@
+{
+ "job": "J4725",
+ "read_at": "2026-12-04 about 08:37Z",
+ "read_by": "claudecode",
+ "source": "Google One Credit history, one.google.com/ai/activity, reached from the Flow account panel credits link (CDP :9222, studio Ultra account). Browser timezone Europe/London = UTC in Nov/Dec.",
+ "page_statement": "25,000 Google Flow credits monthly; an additional 50 Google Flow credits daily. 50 daily Flow credits remaining. These are used first and reset daily.",
+ "shown_balance_at_read": 22500,
+ "total_rows": 2570,
+ "rows_read": "1-130 (newest first, back to 7 Nov)",
+ "amounts_in_rows_read": {
+  "-100": 128,
+  "-10": 2,
+  "positive (refund/credit)": 0
+ },
+ "rows_cited": [
+  "2 Dec 2026, 11:49:51 | Google Flow credits | -100",
+  "29 Nov 2026, 14:46:35 | Google Flow credits | -100",
+  "26 Nov 2026, 02:04:16 | Google Flow credits | -100",
+  "25 Nov 2026, 22:29:03 | Google Flow credits | -100",
+  "11 Nov 2026, 15:34:28 | Google Flow credits | -100",
+  "11 Nov 2026, 15:32:26 | Google Flow credits | -100",
+  "11 Nov 2026, 15:20:46 | Google Flow credits | -100",
+  "11 Nov 2026, 15:18:26 | Google Flow credits | -100",
+  "11 Nov 2026, 15:15:59 | Google Flow credits | -100",
+  "11 Nov 2026, 15:13:45 | Google Flow credits | -100",
+  "11 Nov 2026, 15:11:43 | Google Flow credits | -100"
+ ],
+ "matches": {
+  "HOS:013:P04:12_lyell_hooker_bundle:t3": {
+   "create_at": "2026-11-26T02:03:05Z",
+   "row": "26 Nov 2026, 02:04:16 | -100",
+   "shown_fall": "22,650 -> 22,600 (50)",
+   "only_row_26_28_Nov": true
+  },
+  "HOS:010:P05:12_clay_callback:t1": {
+   "create_at": "2026-11-11T15:19:39Z",
+   "row": "11 Nov 2026, 15:20:46 | -100",
+   "shown_fall": "10,890 -> 10,840 (50)"
+  },
+  "HOS:013:P06:06a_origin_fifth_edition:t3": {
+   "create_at": "2026-11-29T14:45:31Z",
+   "row": "29 Nov 2026, 14:46:35 | -100",
+   "shown_fall": "22,600 -> 22,550 (50)"
+  }
+ },
+ "ledger_readback": {
+  "account": "~/_desk/state/flow/shared/account.jsonl",
+  "sha256": "e29594f787f41d090cdc56348c7cf40981fdca760a7dfddc123d039b3bb595d1",
+  "unposted": 100,
+  "pending": false,
+  "liability": 100,
+  "still_unposted": [
+   "HOS:008:P05:13_rods_spread:J2241:t1"
+  ],
+  "entry9_posted_by": "J4660 posted event at 2026-12-03T22:07:14Z (HOS PR 909, provider_at 2026-11-26T02:04:16Z, provider_debit 100)"
+ },
+ "written_by_this_job": "nothing: post_entry9.py dry run refused because entry 9 was already posted"
+}
