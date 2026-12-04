@@ -1,0 +1,166 @@
+{
+  "rule": {
+    "low_detail": "FAIL: luma std < 13.44 and edge density < 0.0259 (absolute floor); WARN: luma std < 18.0 or edge density < film p5",
+    "split_panel": "full-height/width seam or gutter",
+    "split_panel_gutter": "gutter counts only with edge density >= 0.01 in the 10% band on both sides",
+    "near_black": "mean < 28.0 or p95 < 50.0",
+    "noise": "grain std > 6 over structure std < 12, and the 8x-downscaled frame under the low-detail floor (std < 13.44 and edge density < 0.0259)",
+    "jitter": "centre-patch phase correlation: reversal against trend or > 0.35 px off trend"
+  },
+  "low_detail_floor": {
+    "std": 13.44,
+    "edge": 0.0259,
+    "calibration": {
+      "video": "025_MarsRobot_full_rough_v02d.mp4",
+      "factor": 1.2,
+      "frames": [
+        {
+          "source": "PIA22223.jpg",
+          "t": 201.0,
+          "std": 12.1,
+          "edge": 0.0223
+        },
+        {
+          "source": "PIA22223.jpg",
+          "t": 216.3,
+          "std": 11.2,
+          "edge": 0.0216
+        },
+        {
+          "source": "PIA22929.jpg",
+          "t": 297.4,
+          "std": 26.54,
+          "edge": 0.5735
+        }
+      ]
+    }
+  },
+  "video": "/Volumes/MiniWork/scratch/J4773/out-v01/hos_009_s06_universal_gravity_v01.mp4",
+  "edge_floor": 0.0348,
+  "verdict": "PASS",
+  "failed": [],
+  "warn": [
+    {
+      "row": "grav_3",
+      "cut": 2,
+      "t": 6.95,
+      "source": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/009_The-Falling-Moon-Gravity/04_Generated-Clips/v05_tranche2_archive/05_working_alone_c1_t1.mp4",
+      "why": [
+        "low detail: edge density 0.0307 < film p5 0.0348"
+      ]
+    }
+  ],
+  "reviewed_ok": [],
+  "rows": [
+    {
+      "cut": 0,
+      "row": "grav_1",
+      "source": "/Volumes/data/mac-mini-archive/YouTube/History Of Science/02_Video-Projects/009_The-Falling-Moon-Gravity/04_Generated-Clips/part05/raw/v01/08_cup_and_planets_t1.mp4",
+      "t": 1.2,
+      "std": 69.52,
+      "mean": 104.94,
+      "p95": 208.0,
+      "edge": 0.0855,
+      "hf": 12.67,
+      "lf": 63.85,
+      "std8": 65.67,
+      "edge8": 0.2774,
+      "seams": [],
+      "video": true,
+      "fail": [],
+      "warn": []
+    },
+    {
+      "cut": 1,
+      "row": "grav_2",
+      "source": "/Volumes/data/mac-mini-archive/YouTube/History Of Science/02_Video-Projects/009_The-Falling-Moon-Gravity/04_Generated-Clips/part05/raw/v01/01_one_law_t1.mp4",
+      "t": 3.85,
+      "std": 45.16,
+      "mean": 88.28,
+      "p95": 195.0,
+      "edge": 0.0471,
+      "hf": 8.26,
+      "lf": 41.73,
+      "std8": 42.96,
+      "edge8": 0.2019,
+      "seams": [],
+      "video": true,
+      "fail": [],
+      "warn": []
+    },
+    {
+      "cut": 2,
+      "row": "grav_3",
+      "source": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/009_The-Falling-Moon-Gravity/04_Generated-Clips/v05_tranche2_archive/05_working_alone_c1_t1.mp4",
+      "t": 6.95,
+      "std": 43.89,
+      "mean": 73.83,
+      "p95": 136.0,
+      "edge": 0.0307,
+      "hf": 7.22,
+      "lf": 40.66,
+      "std8": 41.93,
+      "edge8": 0.1791,
+      "seams": [],
+      "video": true,
+      "fail": [],
+      "warn": [
+        "low detail: edge density 0.0307 < film p5 0.0348"
+      ]
+    },
+    {
+      "cut": 3,
+      "row": "grav_4",
+      "source": "/Volumes/data/mac-mini-archive/YouTube/History Of Science/02_Video-Projects/009_The-Falling-Moon-Gravity/04_Generated-Clips/part05/raw/v01/01_one_law_c1_t1.mp4",
+      "t": 11.05,
+      "std": 47.71,
+      "mean": 169.49,
+      "p95": 205.0,
+      "edge": 0.1022,
+      "hf": 13.04,
+      "lf": 40.21,
+      "std8": 43.06,
+      "edge8": 0.3004,
+      "seams": [],
+      "video": true,
+      "fail": [],
+      "warn": []
+    },
+    {
+      "cut": 4,
+      "row": "grav_5",
+      "source": "/Volumes/data/mac-mini-archive/YouTube/History Of Science/02_Video-Projects/009_The-Falling-Moon-Gravity/04_Generated-Clips/part05/raw/v01/02_tides_harbour_t1.mp4",
+      "t": 15.9,
+      "std": 40.35,
+      "mean": 62.27,
+      "p95": 143.0,
+      "edge": 0.0706,
+      "hf": 11.43,
+      "lf": 34.74,
+      "std8": 36.27,
+      "edge8": 0.1879,
+      "seams": [],
+      "video": true,
+      "fail": [],
+      "warn": []
+    },
+    {
+      "cut": 5,
+      "row": "grav_6",
+      "source": "/Volumes/data/mac-mini-archive/YouTube/History Of Science/02_Video-Projects/009_The-Falling-Moon-Gravity/04_Generated-Clips/part05/raw/v01/08_cup_and_planets_t1.mp4",
+      "t": 18.6,
+      "std": 66.65,
+      "mean": 95.24,
+      "p95": 206.0,
+      "edge": 0.0514,
+      "hf": 6.77,
+      "lf": 64.26,
+      "std8": 65.26,
+      "edge8": 0.2107,
+      "seams": [],
+      "video": true,
+      "fail": [],
+      "warn": []
+    }
+  ]
+}
