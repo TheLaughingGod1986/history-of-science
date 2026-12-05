@@ -1,0 +1,186 @@
+{
+  "job": "J4907",
+  "derived_from": "J4258 v02",
+  "gap_cuts_precut_s": [
+    [
+      2.2,
+      2.4
+    ],
+    [
+      5.666666666666667,
+      5.833333333333333
+    ]
+  ],
+  "film": "008",
+  "short_id": "s05_franklins_bells",
+  "version": "v03",
+  "status": "DRAFT, NOT PASSED",
+  "file": "/Users/benjaminoats/_desk/J4907/bells_v03/hos_008_s05_franklins_bells_v03.mp4",
+  "sha256": "57997d2f4a48b12fbf3abf075f09b6ca60220920877fe45caac7d511f40d9747",
+  "duration_s": 16.033,
+  "youtube_title_draft": "What Were Franklin's Bells?",
+  "youtube_title_alt": "Why Did Benjamin Franklin Wire Bells to His Lightning Rod?",
+  "promotes": "008",
+  "promotes_video_id": "YqCWYlv_LCY",
+  "title_on_screen": "Benjamin Franklin's Kite Experiment Explained",
+  "spoken": "In September seventeen fifty-two, Franklin put an iron rod on top of his own house. He ran a wire from it into the house and hung two little bells by the stairs. Whenever a storm cloud passed overhead, the bells rang on their own.",
+  "vo_source": "02_Voiceover/hos_008_part05_the_rod_on_every_roof_v01b.mp3 (0.05-15.42 s, atempo 1.00)",
+  "vo_src_sha256": "e5e86140d0b7e5598eb8eeca39d0f260c2dcc9b698b36c119a8c51283c990c38",
+  "words_count": 44,
+  "first_word_s": 0.05,
+  "last_word_end_s": 14.963,
+  "tail_gap_s": 1.07,
+  "loop_sentence": "Whenever a storm cloud passed overhead, the bells rang on their own. In September seventeen fifty-two, Franklin put an iron rod on top of his own house.",
+  "hook": {
+    "lines": [
+      "Franklin wired lightning",
+      "to ring bells in his house."
+    ],
+    "font_size": 72,
+    "box_px": [
+      54,
+      143,
+      897,
+      347
+    ],
+    "box_pct_y": [
+      8.5,
+      20.5
+    ]
+  },
+  "when_card": {
+    "kind": "WHEN",
+    "line1": "Philadelphia",
+    "line2": "September 1752",
+    "window_s": [
+      2.25,
+      5.35
+    ],
+    "box_px": [
+      44,
+      630,
+      356,
+      771
+    ],
+    "band_y_px": [
+      578,
+      1113
+    ]
+  },
+  "title_overlay": {
+    "title": "Benjamin Franklin's Kite Experiment Explained",
+    "video_id": "YqCWYlv_LCY",
+    "window_s": [
+      9.0,
+      13.8
+    ],
+    "box_px": [
+      85,
+      185,
+      866,
+      372
+    ]
+  },
+  "bed": {
+    "source": "05_Music/lightning008_score_bed_v02.mp3",
+    "offset_s": 180.0,
+    "tail_crossfade_s": 1.5,
+    "bed_db": -21.0
+  },
+  "sfx": {
+    "tick_source": "06_Sound-Effects/kit_v01/sfx_hos_tick_ink_v01.wav",
+    "at_s": 2.25,
+    "sfx_db": -14.0
+  },
+  "picture_plan": [
+    {
+      "row": "bells_1",
+      "timeline_in": 0.0,
+      "timeline_out": 2.2,
+      "plate": "01_house_rod_t1.mp4",
+      "source_path": "/Volumes/data/mac-mini-archive/YouTube/History Of Science/02_Video-Projects/008_Lightning-Franklin/04_Generated-Clips/part05/raw/v01/01_house_rod_t1.mp4",
+      "source_sha256": "3822f6f706eb9263e2ec0fd6f3f8cb4b46bdb848778622505d25af1ad52001a3",
+      "source_in": 0.9,
+      "source_out": 3.1,
+      "crop_x": 640,
+      "hold_s": 2.2,
+      "upscale": 2.35,
+      "note": "Franklin's Philadelphia house + chimney rod; lightning flashes at ~1.3 s"
+    },
+    {
+      "row": "bells_2",
+      "timeline_in": 2.2,
+      "timeline_out": 5.467,
+      "plate": "06_rod_fitting_t1.mp4",
+      "source_path": "/Volumes/data/mac-mini-archive/YouTube/History Of Science/02_Video-Projects/008_Lightning-Franklin/04_Generated-Clips/part05/raw/v01/06_rod_fitting_t1.mp4",
+      "source_sha256": "73c43fc2502c38dbbc8e65691402c6ee84e4937c429647f6270e2cc372fd38ad",
+      "source_in": 0.5,
+      "source_out": 3.767,
+      "crop_x": 960,
+      "hold_s": 3.267,
+      "upscale": 2.35,
+      "note": "Fixing the iron lightning rod up the brick house wall"
+    },
+    {
+      "row": "bells_3",
+      "timeline_in": 5.467,
+      "timeline_out": 10.233,
+      "plate": "02_wire_bells_t1.mp4",
+      "source_path": "/Volumes/data/mac-mini-archive/YouTube/History Of Science/02_Video-Projects/008_Lightning-Franklin/04_Generated-Clips/part05/raw/v01/02_wire_bells_t1.mp4",
+      "source_sha256": "ff331cf33a95a4c975ce88a0730f6b9fa6959a222a70a2b3e0076e0a9cbf0ea8",
+      "source_in": 0.8,
+      "source_out": 5.567,
+      "crop_x": 920,
+      "hold_s": 4.767,
+      "upscale": 2.35,
+      "note": "Franklin wiring the two brass bells by the stairs and stepping back"
+    },
+    {
+      "row": "bells_4",
+      "timeline_in": 10.233,
+      "timeline_out": 13.133,
+      "plate": "17_roofs_storm_t1.mp4",
+      "source_path": "/Volumes/data/mac-mini-archive/YouTube/History Of Science/02_Video-Projects/008_Lightning-Franklin/04_Generated-Clips/part04/raw/v01/17_roofs_storm_t1.mp4",
+      "source_sha256": "ca48726a4059904f287578270110d72832d0832a3421584b7ab5ce781b0e772f",
+      "source_in": 1.0,
+      "source_out": 3.9,
+      "crop_x": 1450,
+      "hold_s": 2.9,
+      "upscale": 2.35,
+      "note": "1752 Philadelphia roofs under dark storm clouds and lightning"
+    },
+    {
+      "row": "bells_5",
+      "timeline_in": 13.133,
+      "timeline_out": 15.133,
+      "plate": "03_bells_ring_t1.mp4",
+      "source_path": "/Volumes/data/mac-mini-archive/YouTube/History Of Science/02_Video-Projects/008_Lightning-Franklin/04_Generated-Clips/part05/raw/v01/03_bells_ring_t1.mp4",
+      "source_sha256": "8b24fff7eddbf4bb8de085a2153dff16355c6f3f0a922c83d4dc63ad507dff07",
+      "source_in": 4.8,
+      "source_out": 6.8,
+      "crop_x": 1360,
+      "hold_s": 2.0,
+      "upscale": 2.35,
+      "note": "Two brass bells swinging and ringing by the stormy window"
+    },
+    {
+      "row": "bells_6",
+      "timeline_in": 15.133,
+      "timeline_out": 16.033,
+      "plate": "01_house_rod_t1.mp4",
+      "source_path": "/Volumes/data/mac-mini-archive/YouTube/History Of Science/02_Video-Projects/008_Lightning-Franklin/04_Generated-Clips/part05/raw/v01/01_house_rod_t1.mp4",
+      "source_sha256": "3822f6f706eb9263e2ec0fd6f3f8cb4b46bdb848778622505d25af1ad52001a3",
+      "source_in": 0.0,
+      "source_out": 0.9,
+      "crop_x": 640,
+      "hold_s": 0.9,
+      "upscale": 2.35,
+      "note": "Terminal loop preroll [0.00, 0.90) flowing into frame 0 at 0.90 s"
+    }
+  ],
+  "upscale": 2.35,
+  "heard": false,
+  "watched": false,
+  "spend_gbp": 0,
+  "spend_credits": 0
+}

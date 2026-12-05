@@ -1,0 +1,127 @@
+{
+  "bells": {
+    "acoustic_silences_opening_6s": [
+      {
+        "start": 0.0,
+        "end": 0.042,
+        "dur": 0.042
+      },
+      {
+        "start": 1.547,
+        "end": 1.589,
+        "dur": 0.042
+      },
+      {
+        "start": 2.078,
+        "end": 2.306,
+        "dur": 0.228
+      },
+      {
+        "start": 5.287,
+        "end": 5.643,
+        "dur": 0.357
+      }
+    ],
+    "acoustic_over_0_4_opening": [],
+    "aligned_gaps_over_0_4_opening": [],
+    "max_aligned_gap_opening": 0.353,
+    "first_word": {
+      "word": "In",
+      "start": 0.05,
+      "end": 0.11
+    },
+    "integrated_lufs": -14.4,
+    "true_peak_dbtp": -2.7,
+    "full_decode": "PASS",
+    "duration_s": 16.033333,
+    "title_window_s": [
+      9.0,
+      13.8
+    ],
+    "when_window_s": [
+      2.25,
+      5.35
+    ],
+    "sha256": {
+      "mp4": "57997d2f4a48b12fbf3abf075f09b6ca60220920877fe45caac7d511f40d9747",
+      "vo": "05fd8a8954556eb440166754bf68e11185da5418b186dd50d5b3b0a0f0c4271b",
+      "words": "5859f97fe9d2d6214512c88719f225f80de6e88408a5acc37d22c1253b08ae97",
+      "meta": "403a8d1f24abce6a3f3f339105116428d04654636656c5ff27f5901f5332e7d4"
+    }
+  },
+  "marly": {
+    "acoustic_silences_opening_6s": [
+      {
+        "start": 0.0,
+        "end": 0.088,
+        "dur": 0.088
+      },
+      {
+        "start": 0.235,
+        "end": 0.303,
+        "dur": 0.068
+      },
+      {
+        "start": 0.588,
+        "end": 0.672,
+        "dur": 0.084
+      },
+      {
+        "start": 0.787,
+        "end": 0.86,
+        "dur": 0.072
+      },
+      {
+        "start": 1.909,
+        "end": 2.19,
+        "dur": 0.281
+      },
+      {
+        "start": 2.703,
+        "end": 2.804,
+        "dur": 0.101
+      },
+      {
+        "start": 2.806,
+        "end": 2.889,
+        "dur": 0.083
+      },
+      {
+        "start": 2.973,
+        "end": 3.172,
+        "dur": 0.199
+      },
+      {
+        "start": 5.154,
+        "end": 5.392,
+        "dur": 0.238
+      }
+    ],
+    "acoustic_over_0_4_opening": [],
+    "aligned_gaps_over_0_4_opening": [],
+    "max_aligned_gap_opening": 0.327,
+    "first_word": {
+      "word": "sparks",
+      "start": 0.28,
+      "end": 0.76
+    },
+    "integrated_lufs": -14.4,
+    "true_peak_dbtp": -2.3,
+    "full_decode": "PASS",
+    "duration_s": 16.133333,
+    "title_window_s": [
+      9.2,
+      13.8
+    ],
+    "when_window_s": [
+      3.916667,
+      7.383333
+    ],
+    "sha256": {
+      "mp4": "81ee408df5287e5311145360752aa3c4099020f4693688d513dbb34d72e187a5",
+      "vo": "669454bdb2d8fcd8ec0519c4e8448c5c8453fbb592a16ef8534789a540f4bc03",
+      "words": "0e3184148c4f2d7261ae18d70eab1dd9799ffbfdcee35d45749786cc4de3f330",
+      "meta": "01d252302725086a0379a6e4828a8cd461de36e8cfc863e4d4b92c9ea0e22487"
+    }
+  }
+}

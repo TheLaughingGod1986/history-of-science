@@ -100,10 +100,9 @@ def main():
     (HERE/'MEASUREMENTS.json').write_text(json.dumps({'job':'J4904','agent':'macbook','noise_threshold_db':-40,'results':results},indent=2)+'\n')
     print(json.dumps([{'id':r['youtube_id'],'before':r['before'],'draft':r.get('draft',{}).get('file')} for r in results],indent=2))
 
-# The Bells first draft needed an additional audio-only finish after the opening
-# gate measured -0.4 dBTP. Preserve it and write *_levelled.mp4 with:
-# ffmpeg -i <draft> -map 0:v -map 0:a -c:v copy
-#   -af loudnorm=I=-14:TP=-2.5:LRA=11 -ar 48000 -c:a aac -b:a 192k
-#   -movflags +faststart <new-levelled-file>
-# MEASUREMENTS.json names both versions; never overwrite either.
+# J4907 correction (Acting Chief Codex ruling, 5 Dec 2026): the single-pass loudnorm finish
+# that used to be suggested here FAILED the unmodified opening gate (+2.4 dBTP), and the later
+# limiter/clipping experiments also FAILED (-15.4 LUFS/-0.5 dBTP; -13.7 LUFS/+1.7 dBTP). None
+# is a known fix; do not reuse them. Re-mixing a cut final AAC is the wrong layer: J4907 rebuilds
+# from the source stems with the original builders' two-pass loudnorm (see 10_Shorts/J4907).
 if __name__=='__main__':main()
