@@ -272,7 +272,8 @@ class Guards(unittest.TestCase):
         raw=self.valid_raw('still')
         for changed in ({}, {'ultra':False}, {'prices':['Generating will use 5 credits']},
                 {'accounts':[]}, {'models':['Nano Banana 2']}, {'outputs':['x2']},
-                {'aspects':['9:16']}, {'balances':[4999]}, {'unknown':True}):
+                {'aspects':['9:16']}, {'balances':[4999]}, {'unknown':True},
+                {'qualities':['Low']}, {'unknown_controls':['Turbo']}):
             page=Mock(); events=[]
             def evaluate(script,*args):
                 if script==t4.OPEN_ACCOUNT_JS: events.append('account');return True
@@ -571,6 +572,7 @@ process.stdout.write(JSON.stringify(fn({host:'flow.google.com',accounts:['studio
         raw = dict(host=t4.p1.FLOW_HOST, models=['Nano Banana 2.1' if mode=='still' else 'Veo 3.1 - Quality'],
             outputs=['x1'],aspects=['16:9'],prices=[f'Generating will use {0 if mode=="still" else 100} credits'],
             accounts=['redacted'],balances=[5000],ultra=True,create_count=1)
+        if mode=='still': raw.update(qualities=['High'],unknown_controls=[])
         if mode=='video': raw['durations']=[t4.p1.REQUIRED_DURATION]
         return raw
 
