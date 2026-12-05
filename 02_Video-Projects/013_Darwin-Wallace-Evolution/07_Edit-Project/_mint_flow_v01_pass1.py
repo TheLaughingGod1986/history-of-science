@@ -76,6 +76,7 @@ PRICE_BY_QUALITY = {
 REQUIRED_STILL_MODEL = "Nano Banana 2.1"
 REQUIRED_OUTPUTS = "x1"
 REQUIRED_ASPECT = "16:9"
+REQUIRED_STILL_QUALITY = "High"  # J4806: live default with 0-credit price, 5 Dec 2026
 REQUIRED_DURATION = "8s"
 REQUIRED_CLIP_S = 8
 SUBMIT_ENV = "HOS013_PASS1_SUBMIT"
@@ -2535,9 +2536,14 @@ STILL_EVIDENCE_JS = r"""(expected) => {
     return r.width > 0 && r.height > 0 && s.visibility !== 'hidden' && s.display !== 'none'; };
   const text = e => (e.innerText || e.getAttribute('aria-label') || '').trim().replace(/\s+/g, ' ');
   const unique = a => [...new Set(a)];
+  const enabled = e => !e.disabled && e.getAttribute('aria-disabled') !== 'true';
   const selected = [...document.querySelectorAll(
     '[aria-selected="true"],[aria-checked="true"],[aria-pressed="true"],select option:checked')]
-    .filter(visible).map(text);
+    .filter(visible).filter(enabled).map(text);
+  // J4806: every visible checked radio must belong to a known still-settings group.
+  const knownRadios = new Set(['Image', 'Video', 'x1', 'x2', 'x3', 'x4', 'Low', 'Medium', 'High']);
+  const checkedRadios = [...document.querySelectorAll('[role="radio"][aria-checked="true"]')]
+    .filter(visible).map(e => (enabled(e) ? '' : 'DISABLED:') + text(e));
   const allButtons = [...document.querySelectorAll('button')].filter(visible);
   const modelButtons = allButtons
     .filter(e => e.getAttribute('aria-label') === 'Select model family' &&
@@ -2571,6 +2577,8 @@ STILL_EVIDENCE_JS = r"""(expected) => {
     host: location.hostname,
     models,
     outputs: unique(selected.filter(t => /^x[1234]$/.test(t))),
+    qualities: selected.filter(t => /^(Low|Medium|High)$/.test(t)),
+    unknown_controls: checkedRadios.filter(t => !knownRadios.has(t)),
     aspects: unique([...selected.map(t => aspectMap[t]).filter(Boolean),
       ...allButtons.filter(e => (e.getAttribute('aria-label') || '').startsWith('Aspect ratio: '))
         .map(e => {
@@ -2635,6 +2643,8 @@ def _read_and_validate_live_still_evidence(page, *, balance: int | None = None,
         "balances",
         "ultra",
         "create_count",
+        "qualities",
+        "unknown_controls",
     }
     if set(raw) != expected_keys:
         raise GuardError("unknown live Flow still evidence schema")
@@ -2644,6 +2654,8 @@ def _read_and_validate_live_still_evidence(page, *, balance: int | None = None,
         models=[REQUIRED_STILL_MODEL],
         outputs=[REQUIRED_OUTPUTS],
         aspects=[REQUIRED_ASPECT],
+        qualities=[REQUIRED_STILL_QUALITY],
+        unknown_controls=[],
         prices=["Generating will use 0 credits"],
         ultra=True,
         create_count=1,
