@@ -113,7 +113,8 @@ def still_prompt(look: str, core: str) -> str:
 def _pill_is_image_wide(pill: str) -> bool:
     if not pill or not re.search(r"Nano Banana|Banana|\bImage\b", pill, re.I):
         return False
-    return bool(re.search(r"16:9|crop_16_9|16\s*[:×x]\s*9|crop_landscape", pill, re.I))
+    # J4806: exact 16:9 and x1 only; crop_landscape is 4:3.
+    return bool(re.search(r"16:9|crop_16_9", pill, re.I)) and bool(re.search(r"\bx1\b", pill))
 
 
 def select_image_16x9(page) -> str:
@@ -131,10 +132,14 @@ def select_image_16x9(page) -> str:
     if option.count() != 1:
         raise RuntimeError("unknown or ambiguous Flow 16:9 option")
     option.click()
-    page.get_by_role("radio", name="x1", exact=True).click()
+    for name in ("x1", "High"):
+        radio = page.get_by_role("radio", name=name, exact=True)
+        if radio.count() != 1:
+            raise RuntimeError(f"unknown or ambiguous Flow {name} control")
+        radio.click()
     controls = page.evaluate(STILL_SETTINGS_JS)
-    if controls != {"aspects": ["16:9"], "outputs": ["x1"]}:
-        raise RuntimeError("Flow exact 16:9 and x1 readback failed")
+    if controls != {"aspects": ["16:9"], "outputs": ["x1"], "qualities": ["High"]}:
+        raise RuntimeError("Flow exact 16:9, x1 and High readback failed")
     page.keyboard.press("Escape")
     pill = v02.pill_text(page)
     if not _pill_is_image_wide(pill):
@@ -154,7 +159,9 @@ STILL_SETTINGS_JS = r"""() => {
     });
   const outputs = [...document.querySelectorAll('[role="radio"][aria-checked="true"]')]
     .filter(visible).filter(enabled).map(e=>(e.innerText||'').trim()).filter(t=>/^x[1234]$/.test(t));
-  return {aspects, outputs};
+  const qualities = [...document.querySelectorAll('[role="radio"][aria-checked="true"]')]
+    .filter(visible).filter(enabled).map(e=>(e.innerText||'').trim()).filter(t=>/^(Low|Medium|High)$/.test(t));
+  return {aspects, outputs, qualities};
 }"""
 
 
