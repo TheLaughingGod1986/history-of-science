@@ -2571,7 +2571,14 @@ STILL_EVIDENCE_JS = r"""(expected) => {
     host: location.hostname,
     models,
     outputs: unique(selected.filter(t => /^x[1234]$/.test(t))),
-    aspects: unique(selected.map(t => aspectMap[t]).filter(Boolean)),
+    aspects: unique([...selected.map(t => aspectMap[t]).filter(Boolean),
+      ...allButtons.filter(e => (e.getAttribute('aria-label') || '').startsWith('Aspect ratio: '))
+        .map(e => {
+          const label = e.getAttribute('aria-label').replace('Aspect ratio: ', '');
+          const value = text(e).replace(/\s+arrow_drop_down$/, '');
+          return !e.disabled && e.getAttribute('aria-disabled') !== 'true' && label === value
+            ? (aspectMap[value] || 'UNKNOWN') : 'UNKNOWN';
+        })]),
     accounts, prices, balances,
     ultra: body.split('\n').some(t => t.trim() === 'ULTRA'),
     create_count: buttons.length
@@ -2600,13 +2607,21 @@ STILL_EVIDENCE_JS = r"""(expected) => {
 def _read_and_validate_live_still_evidence(page, *, balance: int | None = None,
                                            open_overlay: bool = False) -> tuple[dict, dict]:
     raw = page.evaluate(STILL_EVIDENCE_JS, None)
-    if (
-        open_overlay
-        and isinstance(raw, dict)
-        and not raw.get("models")
-        and not raw.get("prices")
-        and _open_settings_trigger_if_needed(page)
-    ):
+    if open_overlay and isinstance(raw, dict):
+        # Account and Settings can coexist when opened through their own triggers.
+        # Never copy earlier entitlement/balance into the settings snapshot.
+        if not raw.get("ultra") or not raw.get("balances"):
+            opened = page.evaluate(
+                """() => {
+                  const nodes = [...document.querySelectorAll('[aria-label="Account details"]')]
+                    .filter(e => { const r=e.getBoundingClientRect(); return r.width>0 && r.height>0; });
+                  if (nodes.length !== 1) return false;
+                  nodes[0].click(); return true;
+                }""", None)
+            if not opened:
+                raise GuardError("live still account panel unavailable")
+            page.wait_for_timeout(600)
+        _open_settings_trigger_if_needed(page)
         raw = page.evaluate(STILL_EVIDENCE_JS, None)
     if not isinstance(raw, dict):
         raise GuardError("live Flow still evidence is not an object")

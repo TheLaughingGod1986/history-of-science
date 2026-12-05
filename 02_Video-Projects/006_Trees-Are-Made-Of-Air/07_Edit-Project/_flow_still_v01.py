@@ -117,44 +117,45 @@ def _pill_is_image_wide(pill: str) -> bool:
 
 
 def select_image_16x9(page) -> str:
-    pill0 = v02.pill_text(page)
-    print(f"  pill before={pill0!r}", flush=True)
-    if _pill_is_image_wide(pill0):
-        return pill0
+    # A landscape pill says nothing about output count; always set both controls.
     import orbit_flow_veo_ui as flow
     flow._open_prompt_settings_pill(page)
-    page.wait_for_timeout(900)
-    page.evaluate(
-        """() => {
-          for (const b of document.querySelectorAll('button[role=radio],button[role=tab],[role=radio]')) {
-            const t = ((b.innerText||'')+' '+(b.getAttribute('aria-label')||'')).trim();
-            if ((/\\bimage\\b/i.test(t) || /banana/i.test(t)) && !/video|veo|omni/i.test(t)) {
-              const r = b.getBoundingClientRect();
-              if (r.width > 20 && r.height > 16) { b.click(); return t; }
-            }
-          }
-          return null;
-        }""")
     page.wait_for_timeout(600)
-    clicked = page.evaluate(
-        """() => {
-          for (const b of document.querySelectorAll('button,[role=radio],[role=option]')) {
-            const t = ((b.innerText||'')+' '+(b.getAttribute('aria-label')||'')).trim();
-            if (/crop_16_9|\\b16:9\\b|crop_landscape/.test(t)) { b.click(); return t.slice(0,60); }
-          }
-          return null;
-        }""")
-    print(f"  ratio click={clicked!r}", flush=True)
-    page.evaluate(
-        """() => { for (const b of document.querySelectorAll('button'))
-                     if ((b.innerText||'').trim() === 'x1') { b.click(); return true; } return false; }""")
+    page.get_by_role("radio", name="Image", exact=True).click()
+    page.wait_for_timeout(300)
+    trigger = page.locator('button[aria-label^="Aspect ratio:"]')
+    if trigger.count() != 1:
+        raise RuntimeError("unknown or ambiguous Flow aspect dropdown")
+    trigger.click()
+    option = page.get_by_role("menuitemradio", name="16:9 Widescreen", exact=True)
+    if option.count() != 1:
+        raise RuntimeError("unknown or ambiguous Flow 16:9 option")
+    option.click()
+    page.get_by_role("radio", name="x1", exact=True).click()
+    controls = page.evaluate(STILL_SETTINGS_JS)
+    if controls != {"aspects": ["16:9"], "outputs": ["x1"]}:
+        raise RuntimeError("Flow exact 16:9 and x1 readback failed")
     page.keyboard.press("Escape")
-    page.wait_for_timeout(400)
     pill = v02.pill_text(page)
-    print(f"  image-mode pill={pill!r}", flush=True)
     if not _pill_is_image_wide(pill):
-        raise RuntimeError(f"Flow Image 16:9 not selected: {pill!r}")
+        raise RuntimeError("Flow Image 16:9 pill readback failed")
     return pill
+
+
+STILL_SETTINGS_JS = r"""() => {
+  const visible = e => { const r=e.getBoundingClientRect(); const s=getComputedStyle(e);
+    return r.width>0 && r.height>0 && s.visibility!=='hidden' && s.display!=='none'; };
+  const enabled = e => !e.disabled && e.getAttribute('aria-disabled')!=='true';
+  const aspects = [...document.querySelectorAll('button[aria-label^="Aspect ratio:"]')]
+    .filter(visible).filter(enabled).map(e => {
+      const label=e.getAttribute('aria-label').replace('Aspect ratio: ', '');
+      const value=(e.innerText||'').trim().replace(/\s+arrow_drop_down$/, '');
+      return label===value ? value : null;
+    });
+  const outputs = [...document.querySelectorAll('[role="radio"][aria-checked="true"]')]
+    .filter(visible).filter(enabled).map(e=>(e.innerText||'').trim()).filter(t=>/^x[1234]$/.test(t));
+  return {aspects, outputs};
+}"""
 
 
 def canonical_src(src: str) -> str:
