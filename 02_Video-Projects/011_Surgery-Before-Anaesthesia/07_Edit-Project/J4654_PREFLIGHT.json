@@ -1,0 +1,27 @@
+{
+  "job": "J4654",
+  "film": "HOS:011",
+  "result": "BLOCKED_BEFORE_CREATE",
+  "generated_stills": 0,
+  "create_clicks": 0,
+  "credits_spent": 0,
+  "live_price": "Generating will use 0 credits",
+  "selected_model": "Nano Banana 2.1",
+  "outputs": [
+    "x2"
+  ],
+  "aspects": [],
+  "ultra": false,
+  "pending": false,
+  "shared_liability": 100,
+  "reference_pins_verified": 3,
+  "rows": [
+    "P1:01a",
+    "P1:01b",
+    "P1:02b",
+    "P2:03a"
+  ],
+  "exception": "GuardError: live Flow still selected controls/entitlement/zero-price are missing or changed",
+  "diagnostics": "Local screenshots /tmp/J4654-flow.png and /tmp/J4654-settings.png; not published because account avatar is visible.",
+  "next": "Repair current Flow still controls evidence in a separately reviewed change; then resume this job with x1, exact 16:9, account/Ultra and zero-price proof. No gate waiver."
+}
