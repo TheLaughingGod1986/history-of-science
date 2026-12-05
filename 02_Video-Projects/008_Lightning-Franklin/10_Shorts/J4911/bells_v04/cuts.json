@@ -1,0 +1,136 @@
+[
+  {
+    "row": "bells_1",
+    "timeline_in": 0.0,
+    "timeline_out": 2.2,
+    "source": "/Volumes/data/mac-mini-archive/YouTube/History Of Science/02_Video-Projects/008_Lightning-Franklin/04_Generated-Clips/part05/raw/v01/01_house_rod_t1.mp4",
+    "upscale": 2.35,
+    "video": true,
+    "framing": {
+      "offset": 0.9,
+      "operations": [
+        {
+          "op": "scale",
+          "width": 3008,
+          "height": 1692,
+          "interpolation": "lanczos"
+        },
+        {
+          "op": "crop",
+          "x": 640,
+          "y": 0,
+          "width": 952,
+          "height": 1692
+        },
+        {
+          "op": "setsar",
+          "num": 1,
+          "den": 1
+        },
+        {
+          "op": "fps",
+          "num": 30,
+          "den": 1
+        }
+      ],
+      "output": [
+        952,
+        1692
+      ],
+      "portrait_width": "nearest_even",
+      "source_sar_policy": "absent_sar_and_dar_pixel_array"
+    }
+  },
+  {
+    "row": "bells_2",
+    "timeline_in": 2.2,
+    "timeline_out": 5.467,
+    "source": "/Volumes/data/mac-mini-archive/YouTube/History Of Science/02_Video-Projects/008_Lightning-Franklin/04_Generated-Clips/part05/raw/v01/06_rod_fitting_t1.mp4",
+    "upscale": 2.35,
+    "video": true,
+    "framing": {
+      "offset": 0.5,
+      "crop_x": 960
+    }
+  },
+  {
+    "row": "bells_3",
+    "timeline_in": 5.467,
+    "timeline_out": 10.233,
+    "source": "/Volumes/data/mac-mini-archive/YouTube/History Of Science/02_Video-Projects/008_Lightning-Franklin/04_Generated-Clips/part05/raw/v01/02_wire_bells_t1.mp4",
+    "upscale": 2.35,
+    "video": true,
+    "framing": {
+      "offset": 0.8,
+      "crop_x": 920
+    }
+  },
+  {
+    "row": "bells_4",
+    "timeline_in": 10.233,
+    "timeline_out": 13.133,
+    "source": "/Volumes/data/mac-mini-archive/YouTube/History Of Science/02_Video-Projects/008_Lightning-Franklin/04_Generated-Clips/part04/raw/v01/17_roofs_storm_t1.mp4",
+    "upscale": 2.35,
+    "video": true,
+    "framing": {
+      "offset": 1.0,
+      "crop_x": 1450
+    }
+  },
+  {
+    "row": "bells_5",
+    "timeline_in": 13.133,
+    "timeline_out": 15.133,
+    "source": "/Volumes/data/mac-mini-archive/YouTube/History Of Science/02_Video-Projects/008_Lightning-Franklin/04_Generated-Clips/part05/raw/v01/03_bells_ring_t1.mp4",
+    "upscale": 2.35,
+    "video": true,
+    "framing": {
+      "offset": 4.8,
+      "crop_x": 1360
+    }
+  },
+  {
+    "row": "bells_6",
+    "timeline_in": 15.133,
+    "timeline_out": 16.033,
+    "source": "/Volumes/data/mac-mini-archive/YouTube/History Of Science/02_Video-Projects/008_Lightning-Franklin/04_Generated-Clips/part05/raw/v01/01_house_rod_t1.mp4",
+    "upscale": 2.35,
+    "video": true,
+    "framing": {
+      "offset": 0.0,
+      "operations": [
+        {
+          "op": "scale",
+          "width": 3008,
+          "height": 1692,
+          "interpolation": "lanczos"
+        },
+        {
+          "op": "crop",
+          "x": 640,
+          "y": 0,
+          "width": 952,
+          "height": 1692
+        },
+        {
+          "op": "setsar",
+          "num": 1,
+          "den": 1
+        },
+        {
+          "op": "fps",
+          "num": 30,
+          "den": 1
+        }
+      ],
+      "output": [
+        952,
+        1692
+      ],
+      "portrait_width": "nearest_even",
+      "source_sar_policy": "absent_sar_and_dar_pixel_array"
+    },
+    "role": "prescribed_terminal_loop",
+    "spoken": ""
+  }
+]
