@@ -1,0 +1,39 @@
+{
+  "account_before": "e29594f787f41d090cdc56348c7cf40981fdca760a7dfddc123d039b3bb595d1",
+  "account_after": "3b00653209cce40c27523f0ca9ef9b313b30156dcaa5c78b3f35b01795447e99",
+  "spend_before": "2aed5599c9c0ed49a9314b0347a575a27941b8705dd44b3744581e432d19b8ab",
+  "spend_after": "ea43c09291a6272bd81f3e9fcb1661472352e80ba8aab31ea2a7c8b97002d446",
+  "event": {
+    "kind": "generation_failed",
+    "id": "HOS:008:P05:13_rods_spread:J2241:t1",
+    "evidence": {
+      "report": "jobs/reviews/J2241/REPORT.md",
+      "report_sha256": "7f453ae5b39e48a99e4fb54cf06a0fa9a9fa40f8ab57ce6340d3e467f8ae4a1f",
+      "audit": "jobs/reviews/J4653/RESULT.json",
+      "audit_sha256": "2f70d8c42083bd69d48e35413a9daba91715a46c68e84893f24fe061e9d9be51",
+      "authority": "jobs/reviews/J4653/CHIEF_RULING.md#2",
+      "failure_at": "2026-11-11T08:11Z",
+      "failure": "Sorry, this video failed to generate",
+      "refund_promised": true,
+      "before": 12690,
+      "after": 12690,
+      "before_at": "2026-11-11T06:45:09+00:00",
+      "after_at": "2026-11-11T08:12:34+00:00"
+    },
+    "at": "2026-12-04T00:00:00+00:00"
+  },
+  "correction": {
+    "amount": -100,
+    "at": "2026-12-04T00:00:00+00:00",
+    "by": "codex",
+    "charge": "HOS:008:P05:13_rods_spread:J2241:t1",
+    "film": "HOS:008",
+    "id": "flow:reversal:HOS:008:P05:13_rods_spread:J2241:t1",
+    "kind": "spend",
+    "pool": "flow",
+    "source": "shared-flow",
+    "what": "J2241 generation failed; no observed debit; J4653 ruling section 2"
+  },
+  "runner_sha256": "b1ad0a558f6bffeb366e9f6a6efe75548426e27e68f78b915c0fb5a4fe1466f0",
+  "proposal_sha256": "f8b8d51599c6c883bab9af50b39052ee402ddd2b367515c8047488d24534e185"
+}
