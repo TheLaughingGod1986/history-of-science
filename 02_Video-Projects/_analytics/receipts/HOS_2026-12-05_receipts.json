@@ -1,0 +1,2554 @@
+{
+ "job": "J4875",
+ "yta": {
+  "source": "YouTube Analytics API v2 reports, ids=channel==MINE, YT_ANALYTICS_REFRESH_TOKEN_HOS (read-only)",
+  "lastSettledDay": "2026-12-02",
+  "day": {
+   "day": {
+    "kind": "youtubeAnalytics#resultTable",
+    "columnHeaders": [
+     {
+      "name": "day",
+      "columnType": "DIMENSION",
+      "dataType": "STRING"
+     },
+     {
+      "name": "views",
+      "columnType": "METRIC",
+      "dataType": "INTEGER"
+     },
+     {
+      "name": "estimatedMinutesWatched",
+      "columnType": "METRIC",
+      "dataType": "INTEGER"
+     },
+     {
+      "name": "subscribersGained",
+      "columnType": "METRIC",
+      "dataType": "INTEGER"
+     },
+     {
+      "name": "subscribersLost",
+      "columnType": "METRIC",
+      "dataType": "INTEGER"
+     }
+    ],
+    "rows": [
+     [
+      "2026-11-01",
+      125,
+      15,
+      2,
+      0
+     ],
+     [
+      "2026-11-02",
+      39,
+      12,
+      0,
+      0
+     ],
+     [
+      "2026-11-03",
+      29,
+      4,
+      0,
+      0
+     ],
+     [
+      "2026-11-04",
+      41,
+      12,
+      0,
+      0
+     ],
+     [
+      "2026-11-05",
+      41,
+      20,
+      0,
+      0
+     ],
+     [
+      "2026-11-06",
+      12,
+      9,
+      0,
+      0
+     ],
+     [
+      "2026-11-07",
+      12,
+      1,
+      0,
+      0
+     ],
+     [
+      "2026-11-08",
+      216,
+      24,
+      0,
+      0
+     ],
+     [
+      "2026-11-09",
+      18,
+      1,
+      0,
+      0
+     ],
+     [
+      "2026-11-10",
+      12,
+      1,
+      0,
+      0
+     ],
+     [
+      "2026-11-11",
+      12,
+      13,
+      0,
+      0
+     ],
+     [
+      "2026-11-12",
+      8,
+      26,
+      0,
+      0
+     ],
+     [
+      "2026-11-13",
+      22,
+      2,
+      0,
+      0
+     ],
+     [
+      "2026-11-14",
+      10,
+      1,
+      0,
+      0
+     ],
+     [
+      "2026-11-15",
+      223,
+      27,
+      0,
+      0
+     ],
+     [
+      "2026-11-16",
+      106,
+      10,
+      0,
+      0
+     ],
+     [
+      "2026-11-17",
+      70,
+      6,
+      0,
+      0
+     ],
+     [
+      "2026-11-18",
+      68,
+      8,
+      0,
+      0
+     ],
+     [
+      "2026-11-19",
+      30,
+      2,
+      0,
+      0
+     ],
+     [
+      "2026-11-20",
+      45,
+      5,
+      0,
+      0
+     ],
+     [
+      "2026-11-21",
+      42,
+      4,
+      0,
+      0
+     ],
+     [
+      "2026-11-22",
+      572,
+      56,
+      0,
+      0
+     ],
+     [
+      "2026-11-23",
+      42,
+      4,
+      0,
+      0
+     ],
+     [
+      "2026-11-24",
+      29,
+      3,
+      0,
+      0
+     ],
+     [
+      "2026-11-25",
+      41,
+      16,
+      0,
+      0
+     ],
+     [
+      "2026-11-26",
+      11,
+      10,
+      0,
+      0
+     ],
+     [
+      "2026-11-27",
+      22,
+      9,
+      1,
+      0
+     ],
+     [
+      "2026-11-28",
+      12,
+      1,
+      0,
+      0
+     ],
+     [
+      "2026-11-29",
+      86,
+      8,
+      0,
+      0
+     ],
+     [
+      "2026-11-30",
+      42,
+      23,
+      0,
+      0
+     ],
+     [
+      "2026-12-01",
+      93,
+      14,
+      0,
+      0
+     ],
+     [
+      "2026-12-02",
+      20,
+      2,
+      1,
+      1
+     ]
+    ]
+   }
+  },
+  "reads": {
+   "7d": {
+    "kind": "youtubeAnalytics#resultTable",
+    "columnHeaders": [
+     {
+      "name": "views",
+      "columnType": "METRIC",
+      "dataType": "INTEGER"
+     },
+     {
+      "name": "estimatedMinutesWatched",
+      "columnType": "METRIC",
+      "dataType": "INTEGER"
+     },
+     {
+      "name": "subscribersGained",
+      "columnType": "METRIC",
+      "dataType": "INTEGER"
+     },
+     {
+      "name": "subscribersLost",
+      "columnType": "METRIC",
+      "dataType": "INTEGER"
+     },
+     {
+      "name": "averageViewPercentage",
+      "columnType": "METRIC",
+      "dataType": "FLOAT"
+     }
+    ],
+    "rows": [
+     [
+      286,
+      70,
+      2,
+      1,
+      38.04
+     ]
+    ]
+   },
+   "7d_type": {
+    "kind": "youtubeAnalytics#resultTable",
+    "columnHeaders": [
+     {
+      "name": "creatorContentType",
+      "columnType": "DIMENSION",
+      "dataType": "STRING"
+     },
+     {
+      "name": "views",
+      "columnType": "METRIC",
+      "dataType": "INTEGER"
+     },
+     {
+      "name": "estimatedMinutesWatched",
+      "columnType": "METRIC",
+      "dataType": "INTEGER"
+     },
+     {
+      "name": "subscribersGained",
+      "columnType": "METRIC",
+      "dataType": "INTEGER"
+     }
+    ],
+    "rows": [
+     [
+      "creatorContentTypeUnspecified",
+      0,
+      0,
+      2
+     ],
+     [
+      "shorts",
+      266,
+      24,
+      0
+     ],
+     [
+      "videoOnDemand",
+      21,
+      46,
+      0
+     ]
+    ]
+   },
+   "7d_prev": {
+    "kind": "youtubeAnalytics#resultTable",
+    "columnHeaders": [
+     {
+      "name": "views",
+      "columnType": "METRIC",
+      "dataType": "INTEGER"
+     },
+     {
+      "name": "estimatedMinutesWatched",
+      "columnType": "METRIC",
+      "dataType": "INTEGER"
+     },
+     {
+      "name": "subscribersGained",
+      "columnType": "METRIC",
+      "dataType": "INTEGER"
+     },
+     {
+      "name": "subscribersLost",
+      "columnType": "METRIC",
+      "dataType": "INTEGER"
+     },
+     {
+      "name": "averageViewPercentage",
+      "columnType": "METRIC",
+      "dataType": "FLOAT"
+     }
+    ],
+    "rows": [
+     [
+      801,
+      93,
+      0,
+      0,
+      49.13
+     ]
+    ]
+   },
+   "7d_prev_type": {
+    "kind": "youtubeAnalytics#resultTable",
+    "columnHeaders": [
+     {
+      "name": "creatorContentType",
+      "columnType": "DIMENSION",
+      "dataType": "STRING"
+     },
+     {
+      "name": "views",
+      "columnType": "METRIC",
+      "dataType": "INTEGER"
+     },
+     {
+      "name": "estimatedMinutesWatched",
+      "columnType": "METRIC",
+      "dataType": "INTEGER"
+     },
+     {
+      "name": "subscribersGained",
+      "columnType": "METRIC",
+      "dataType": "INTEGER"
+     }
+    ],
+    "rows": [
+     [
+      "shorts",
+      791,
+      81,
+      0
+     ],
+     [
+      "videoOnDemand",
+      10,
+      11,
+      0
+     ]
+    ]
+   },
+   "28d": {
+    "kind": "youtubeAnalytics#resultTable",
+    "columnHeaders": [
+     {
+      "name": "views",
+      "columnType": "METRIC",
+      "dataType": "INTEGER"
+     },
+     {
+      "name": "estimatedMinutesWatched",
+      "columnType": "METRIC",
+      "dataType": "INTEGER"
+     },
+     {
+      "name": "subscribersGained",
+      "columnType": "METRIC",
+      "dataType": "INTEGER"
+     },
+     {
+      "name": "subscribersLost",
+      "columnType": "METRIC",
+      "dataType": "INTEGER"
+     },
+     {
+      "name": "averageViewPercentage",
+      "columnType": "METRIC",
+      "dataType": "FLOAT"
+     }
+    ],
+    "rows": [
+     [
+      1917,
+      319,
+      2,
+      1,
+      49.89
+     ]
+    ]
+   },
+   "28d_type": {
+    "kind": "youtubeAnalytics#resultTable",
+    "columnHeaders": [
+     {
+      "name": "creatorContentType",
+      "columnType": "DIMENSION",
+      "dataType": "STRING"
+     },
+     {
+      "name": "views",
+      "columnType": "METRIC",
+      "dataType": "INTEGER"
+     },
+     {
+      "name": "estimatedMinutesWatched",
+      "columnType": "METRIC",
+      "dataType": "INTEGER"
+     },
+     {
+      "name": "subscribersGained",
+      "columnType": "METRIC",
+      "dataType": "INTEGER"
+     }
+    ],
+    "rows": [
+     [
+      "creatorContentTypeUnspecified",
+      0,
+      0,
+      2
+     ],
+     [
+      "shorts",
+      1860,
+      183,
+      0
+     ],
+     [
+      "videoOnDemand",
+      58,
+      136,
+      0
+     ]
+    ]
+   },
+   "28d_prev": {
+    "kind": "youtubeAnalytics#resultTable",
+    "columnHeaders": [
+     {
+      "name": "views",
+      "columnType": "METRIC",
+      "dataType": "INTEGER"
+     },
+     {
+      "name": "estimatedMinutesWatched",
+      "columnType": "METRIC",
+      "dataType": "INTEGER"
+     },
+     {
+      "name": "subscribersGained",
+      "columnType": "METRIC",
+      "dataType": "INTEGER"
+     },
+     {
+      "name": "subscribersLost",
+      "columnType": "METRIC",
+      "dataType": "INTEGER"
+     },
+     {
+      "name": "averageViewPercentage",
+      "columnType": "METRIC",
+      "dataType": "FLOAT"
+     }
+    ],
+    "rows": [
+     [
+      2972,
+      359,
+      5,
+      0,
+      39.56
+     ]
+    ]
+   },
+   "28d_prev_type": {
+    "kind": "youtubeAnalytics#resultTable",
+    "columnHeaders": [
+     {
+      "name": "creatorContentType",
+      "columnType": "DIMENSION",
+      "dataType": "STRING"
+     },
+     {
+      "name": "views",
+      "columnType": "METRIC",
+      "dataType": "INTEGER"
+     },
+     {
+      "name": "estimatedMinutesWatched",
+      "columnType": "METRIC",
+      "dataType": "INTEGER"
+     },
+     {
+      "name": "subscribersGained",
+      "columnType": "METRIC",
+      "dataType": "INTEGER"
+     }
+    ],
+    "rows": [
+     [
+      "shorts",
+      2913,
+      282,
+      4
+     ],
+     [
+      "videoOnDemand",
+      59,
+      77,
+      1
+     ]
+    ]
+   },
+   "7d_video": {
+    "kind": "youtubeAnalytics#resultTable",
+    "columnHeaders": [
+     {
+      "name": "video",
+      "columnType": "DIMENSION",
+      "dataType": "STRING"
+     },
+     {
+      "name": "views",
+      "columnType": "METRIC",
+      "dataType": "INTEGER"
+     },
+     {
+      "name": "estimatedMinutesWatched",
+      "columnType": "METRIC",
+      "dataType": "INTEGER"
+     },
+     {
+      "name": "averageViewPercentage",
+      "columnType": "METRIC",
+      "dataType": "FLOAT"
+     },
+     {
+      "name": "subscribersGained",
+      "columnType": "METRIC",
+      "dataType": "INTEGER"
+     }
+    ],
+    "rows": [
+     [
+      "4sYTV_rQcqs",
+      96,
+      8,
+      92.66,
+      0
+     ],
+     [
+      "f_-BsKZf8X0",
+      78,
+      2,
+      59.089999999999996,
+      0
+     ],
+     [
+      "xzKoHg0E0_U",
+      27,
+      4,
+      82.97,
+      0
+     ],
+     [
+      "-3L6HzJ_d_4",
+      14,
+      1,
+      78.53,
+      0
+     ],
+     [
+      "Bks_JLId1ew",
+      14,
+      2,
+      95.66,
+      0
+     ],
+     [
+      "VbPubYd6Fbs",
+      10,
+      27,
+      29.68,
+      0
+     ],
+     [
+      "__UtUYdEUwg",
+      10,
+      0,
+      107.28999999999999,
+      0
+     ],
+     [
+      "YqCWYlv_LCY",
+      7,
+      16,
+      44.98,
+      0
+     ],
+     [
+      "el30-mHiH-0",
+      4,
+      0,
+      97.26,
+      0
+     ],
+     [
+      "ETynHpIYLeY",
+      3,
+      1,
+      10.3,
+      0
+     ],
+     [
+      "oKqmnJNGiHg",
+      3,
+      0,
+      97.7,
+      0
+     ],
+     [
+      "xgx2lYHhYZM",
+      3,
+      0,
+      10.8,
+      0
+     ],
+     [
+      "29bpGAI0wb8",
+      2,
+      0,
+      0,
+      0
+     ],
+     [
+      "BW_CFAX-mxc",
+      2,
+      0,
+      48.73,
+      0
+     ],
+     [
+      "Wvjd8g0CpzE",
+      2,
+      0,
+      108.85000000000001,
+      0
+     ],
+     [
+      "uU12JA5rMWg",
+      2,
+      0,
+      0,
+      0
+     ],
+     [
+      "AMSriTQ-lcQ",
+      1,
+      0,
+      0,
+      0
+     ],
+     [
+      "GHZDsiH7L7A",
+      1,
+      0,
+      3.2099999999999995,
+      0
+     ],
+     [
+      "H1y0DXFVmw8",
+      1,
+      0,
+      0,
+      0
+     ],
+     [
+      "PFj6172YU4Q",
+      1,
+      0,
+      60.589999999999996,
+      0
+     ],
+     [
+      "TbMMJSRKC3U",
+      1,
+      0,
+      0,
+      0
+     ],
+     [
+      "c2q7w0pgcn8",
+      1,
+      0,
+      84.03,
+      0
+     ],
+     [
+      "cLKDiYP55J8",
+      1,
+      0,
+      0,
+      0
+     ],
+     [
+      "l8bxm9L3zl8",
+      1,
+      0,
+      0,
+      0
+     ],
+     [
+      "nFQRWmpulTQ",
+      1,
+      0,
+      0,
+      0
+     ]
+    ]
+   },
+   "28d_video": {
+    "kind": "youtubeAnalytics#resultTable",
+    "columnHeaders": [
+     {
+      "name": "video",
+      "columnType": "DIMENSION",
+      "dataType": "STRING"
+     },
+     {
+      "name": "views",
+      "columnType": "METRIC",
+      "dataType": "INTEGER"
+     },
+     {
+      "name": "estimatedMinutesWatched",
+      "columnType": "METRIC",
+      "dataType": "INTEGER"
+     },
+     {
+      "name": "averageViewPercentage",
+      "columnType": "METRIC",
+      "dataType": "FLOAT"
+     },
+     {
+      "name": "subscribersGained",
+      "columnType": "METRIC",
+      "dataType": "INTEGER"
+     }
+    ],
+    "rows": [
+     [
+      "el30-mHiH-0",
+      553,
+      51,
+      65.07,
+      0
+     ],
+     [
+      "xzKoHg0E0_U",
+      291,
+      34,
+      64.58,
+      0
+     ],
+     [
+      "PFj6172YU4Q",
+      224,
+      14,
+      62.5,
+      0
+     ],
+     [
+      "Wvjd8g0CpzE",
+      220,
+      15,
+      75.88,
+      0
+     ],
+     [
+      "Bks_JLId1ew",
+      104,
+      15,
+      89.44,
+      0
+     ],
+     [
+      "4sYTV_rQcqs",
+      96,
+      8,
+      92.66,
+      0
+     ],
+     [
+      "f_-BsKZf8X0",
+      78,
+      2,
+      59.089999999999996,
+      0
+     ],
+     [
+      "-3L6HzJ_d_4",
+      56,
+      7,
+      81.36,
+      0
+     ],
+     [
+      "cLKDiYP55J8",
+      48,
+      3,
+      67.71,
+      0
+     ],
+     [
+      "xHnIi9GqOsM",
+      42,
+      2,
+      61.55,
+      0
+     ],
+     [
+      "l8bxm9L3zl8",
+      33,
+      2,
+      60.99,
+      0
+     ],
+     [
+      "VbPubYd6Fbs",
+      27,
+      66,
+      40.07,
+      0
+     ],
+     [
+      "oKqmnJNGiHg",
+      22,
+      3,
+      100.25,
+      0
+     ],
+     [
+      "8_Edn_HCi1s",
+      12,
+      0,
+      20.66,
+      0
+     ],
+     [
+      "29bpGAI0wb8",
+      11,
+      0,
+      92.44,
+      0
+     ],
+     [
+      "ETynHpIYLeY",
+      11,
+      20,
+      26.119999999999997,
+      0
+     ],
+     [
+      "__UtUYdEUwg",
+      10,
+      0,
+      107.28999999999999,
+      0
+     ],
+     [
+      "GHZDsiH7L7A",
+      7,
+      21,
+      48.01,
+      0
+     ],
+     [
+      "YqCWYlv_LCY",
+      7,
+      16,
+      44.98,
+      0
+     ],
+     [
+      "pWySvZsneZg",
+      7,
+      1,
+      78.67,
+      0
+     ],
+     [
+      "xgx2lYHhYZM",
+      7,
+      0,
+      36.61,
+      0
+     ],
+     [
+      "AMSriTQ-lcQ",
+      5,
+      0,
+      45.76,
+      0
+     ],
+     [
+      "BW_CFAX-mxc",
+      5,
+      0,
+      35.27,
+      0
+     ],
+     [
+      "ChbsigHD5_o",
+      5,
+      0,
+      36.12,
+      0
+     ],
+     [
+      "oowAOWTBoq0",
+      5,
+      11,
+      2705.91,
+      0
+     ]
+    ]
+   },
+   "28d_search": {
+    "kind": "youtubeAnalytics#resultTable",
+    "columnHeaders": [
+     {
+      "name": "insightTrafficSourceDetail",
+      "columnType": "DIMENSION",
+      "dataType": "STRING"
+     },
+     {
+      "name": "views",
+      "columnType": "METRIC",
+      "dataType": "INTEGER"
+     }
+    ],
+    "rows": [
+     [
+      "dalton atomic theory",
+      19
+     ],
+     [
+      "dalton's atomic theory",
+      14
+     ],
+     [
+      "edward jenner",
+      10
+     ],
+     [
+      "swan neck flask experiment",
+      10
+     ],
+     [
+      "john dalton atomic theory",
+      7
+     ],
+     [
+      "louis pasteur swan neck flask experiment",
+      5
+     ],
+     [
+      "atomic theory",
+      4
+     ],
+     [
+      "history of atom",
+      4
+     ],
+     [
+      "life processes in plants class 7",
+      4
+     ],
+     [
+      "marie curie and pierre curie",
+      4
+     ],
+     [
+      "origin of phosphorus",
+      4
+     ],
+     [
+      "john dalton",
+      3
+     ],
+     [
+      "postulates of dalton's atomic theory",
+      3
+     ],
+     [
+      "alton towers",
+      2
+     ],
+     [
+      "blood sweep",
+      2
+     ]
+    ]
+   },
+   "7d_src": {
+    "kind": "youtubeAnalytics#resultTable",
+    "columnHeaders": [
+     {
+      "name": "insightTrafficSourceType",
+      "columnType": "DIMENSION",
+      "dataType": "STRING"
+     },
+     {
+      "name": "views",
+      "columnType": "METRIC",
+      "dataType": "INTEGER"
+     }
+    ],
+    "rows": [
+     [
+      "SHORTS",
+      143
+     ],
+     [
+      "YT_SEARCH",
+      130
+     ],
+     [
+      "EXT_URL",
+      4
+     ],
+     [
+      "YT_CHANNEL",
+      3
+     ],
+     [
+      "YT_OTHER_PAGE",
+      2
+     ],
+     [
+      "RELATED_VIDEO",
+      1
+     ],
+     [
+      "HASHTAGS",
+      1
+     ],
+     [
+      "SHORTS_CONTENT_LINKS",
+      1
+     ],
+     [
+      "NO_LINK_OTHER",
+      0
+     ]
+    ]
+   },
+   "src_4sYTV_rQcqs": {
+    "kind": "youtubeAnalytics#resultTable",
+    "columnHeaders": [
+     {
+      "name": "insightTrafficSourceType",
+      "columnType": "DIMENSION",
+      "dataType": "STRING"
+     },
+     {
+      "name": "views",
+      "columnType": "METRIC",
+      "dataType": "INTEGER"
+     }
+    ],
+    "rows": [
+     [
+      "NO_LINK_OTHER",
+      0
+     ],
+     [
+      "YT_SEARCH",
+      23
+     ],
+     [
+      "SHORTS",
+      73
+     ]
+    ]
+   },
+   "curve_4sYTV_rQcqs": {
+    "kind": "youtubeAnalytics#resultTable",
+    "columnHeaders": [
+     {
+      "name": "elapsedVideoTimeRatio",
+      "columnType": "DIMENSION",
+      "dataType": "FLOAT"
+     },
+     {
+      "name": "audienceWatchRatio",
+      "columnType": "METRIC",
+      "dataType": "FLOAT"
+     },
+     {
+      "name": "relativeRetentionPerformance",
+      "columnType": "METRIC",
+      "dataType": "FLOAT"
+     }
+    ],
+    "rows": [
+     [
+      0.01,
+      1.619,
+      0.62925
+     ],
+     [
+      0.02,
+      1.619,
+      0.61265
+     ],
+     [
+      0.03,
+      1.619,
+      0.5963499999999999
+     ],
+     [
+      0.04,
+      1.619,
+      0.581
+     ],
+     [
+      0.05,
+      1.6666999999999998,
+      0.5670999999999999
+     ],
+     [
+      0.06,
+      1.619,
+      0.555
+     ],
+     [
+      0.07,
+      1.619,
+      0.5449
+     ],
+     [
+      0.08,
+      1.5714,
+      0.53675
+     ],
+     [
+      0.09,
+      1.5714,
+      0.53045
+     ],
+     [
+      0.1,
+      1.5714,
+      0.5257
+     ],
+     [
+      0.11,
+      1.5238,
+      0.5223
+     ],
+     [
+      0.12,
+      1.4762,
+      0.51985
+     ],
+     [
+      0.13,
+      1.4762,
+      0.51815
+     ],
+     [
+      0.14,
+      1.4286,
+      0.51695
+     ],
+     [
+      0.15,
+      1.4286,
+      0.516
+     ],
+     [
+      0.16,
+      1.4286,
+      0.51525
+     ],
+     [
+      0.17,
+      1.4286,
+      0.5146
+     ],
+     [
+      0.18,
+      1.4286,
+      0.514
+     ],
+     [
+      0.19,
+      1.381,
+      0.51335
+     ],
+     [
+      0.2,
+      1.3333000000000002,
+      0.5128
+     ],
+     [
+      0.21,
+      1.2856999999999998,
+      0.51225
+     ],
+     [
+      0.22,
+      1.2856999999999998,
+      0.51175
+     ],
+     [
+      0.23,
+      1.1905,
+      0.51135
+     ],
+     [
+      0.24,
+      1.1905,
+      0.5111
+     ],
+     [
+      0.25,
+      1.1905,
+      0.511
+     ],
+     [
+      0.26,
+      1.1905,
+      0.5111
+     ],
+     [
+      0.27,
+      1.1429,
+      0.5114
+     ],
+     [
+      0.28,
+      1.1429,
+      0.5119
+     ],
+     [
+      0.29,
+      1,
+      0.51265
+     ],
+     [
+      0.3,
+      1,
+      0.5137
+     ],
+     [
+      0.31,
+      1,
+      0.51495
+     ],
+     [
+      0.32,
+      1,
+      0.5165
+     ],
+     [
+      0.33,
+      0.9523999999999999,
+      0.51835
+     ],
+     [
+      0.34,
+      0.9523999999999999,
+      0.5205
+     ],
+     [
+      0.35,
+      0.9523999999999999,
+      0.5229
+     ],
+     [
+      0.36,
+      0.9523999999999999,
+      0.5256
+     ],
+     [
+      0.37,
+      0.9523999999999999,
+      0.5286
+     ],
+     [
+      0.38,
+      0.9523999999999999,
+      0.53195
+     ],
+     [
+      0.39,
+      0.9523999999999999,
+      0.53555
+     ],
+     [
+      0.4,
+      0.9523999999999999,
+      0.5395
+     ],
+     [
+      0.41,
+      0.9523999999999999,
+      0.5438
+     ],
+     [
+      0.42,
+      0.9523999999999999,
+      0.5485
+     ],
+     [
+      0.43,
+      0.9523999999999999,
+      0.5536
+     ],
+     [
+      0.44,
+      0.9048,
+      0.5591
+     ],
+     [
+      0.45,
+      0.9048,
+      0.56515
+     ],
+     [
+      0.46,
+      0.8571,
+      0.5717
+     ],
+     [
+      0.47,
+      0.8571,
+      0.5788
+     ],
+     [
+      0.48,
+      0.8571,
+      0.5865
+     ],
+     [
+      0.49,
+      0.8571,
+      0.59475
+     ],
+     [
+      0.5,
+      0.8095,
+      0.60365
+     ],
+     [
+      0.51,
+      0.8095,
+      0.6131
+     ],
+     [
+      0.52,
+      0.8095,
+      0.62305
+     ],
+     [
+      0.53,
+      0.8095,
+      0.6335
+     ],
+     [
+      0.54,
+      0.7619,
+      0.6443
+     ],
+     [
+      0.55,
+      0.7619,
+      0.65535
+     ],
+     [
+      0.56,
+      0.7619,
+      0.66665
+     ],
+     [
+      0.57,
+      0.7619,
+      0.67795
+     ],
+     [
+      0.58,
+      0.7143,
+      0.68925
+     ],
+     [
+      0.59,
+      0.7143,
+      0.7004
+     ],
+     [
+      0.6,
+      0.7143,
+      0.7113
+     ],
+     [
+      0.61,
+      0.7143,
+      0.72195
+     ],
+     [
+      0.62,
+      0.7143,
+      0.7322500000000001
+     ],
+     [
+      0.63,
+      0.7143,
+      0.74215
+     ],
+     [
+      0.64,
+      0.7143,
+      0.7517
+     ],
+     [
+      0.65,
+      0.7143,
+      0.7607999999999999
+     ],
+     [
+      0.66,
+      0.7143,
+      0.7695000000000001
+     ],
+     [
+      0.67,
+      0.7143,
+      0.7778499999999999
+     ],
+     [
+      0.68,
+      0.7143,
+      0.7858499999999999
+     ],
+     [
+      0.69,
+      0.7143,
+      0.7935000000000001
+     ],
+     [
+      0.7,
+      0.7143,
+      0.8008
+     ],
+     [
+      0.71,
+      0.7143,
+      0.80785
+     ],
+     [
+      0.72,
+      0.7143,
+      0.8146
+     ],
+     [
+      0.73,
+      0.7143,
+      0.8210999999999999
+     ],
+     [
+      0.74,
+      0.7143,
+      0.8274
+     ],
+     [
+      0.75,
+      0.7143,
+      0.83345
+     ],
+     [
+      0.76,
+      0.7143,
+      0.8392999999999999
+     ],
+     [
+      0.77,
+      0.7143,
+      0.84495
+     ],
+     [
+      0.78,
+      0.7143,
+      0.8504
+     ],
+     [
+      0.79,
+      0.7143,
+      0.8556
+     ],
+     [
+      0.8,
+      0.7143,
+      0.8606499999999999
+     ],
+     [
+      0.81,
+      0.7143,
+      0.8654999999999999
+     ],
+     [
+      0.82,
+      0.7143,
+      0.8701
+     ],
+     [
+      0.83,
+      0.7143,
+      0.8745
+     ],
+     [
+      0.84,
+      0.7143,
+      0.8787
+     ],
+     [
+      0.85,
+      0.7143,
+      0.8827
+     ],
+     [
+      0.86,
+      0.7143,
+      0.88645
+     ],
+     [
+      0.87,
+      0.7143,
+      0.89
+     ],
+     [
+      0.88,
+      0.7143,
+      0.8934
+     ],
+     [
+      0.89,
+      0.7143,
+      0.89655
+     ],
+     [
+      0.9,
+      0.7143,
+      0.89955
+     ],
+     [
+      0.91,
+      0.6667000000000001,
+      0.90235
+     ],
+     [
+      0.92,
+      0.6667000000000001,
+      0.905
+     ],
+     [
+      0.93,
+      0.6667000000000001,
+      0.9074
+     ],
+     [
+      0.94,
+      0.6667000000000001,
+      0.9096500000000001
+     ],
+     [
+      0.95,
+      0.6667000000000001,
+      0.9117
+     ],
+     [
+      0.96,
+      0.6667000000000001,
+      0.9136
+     ],
+     [
+      0.97,
+      0.6667000000000001,
+      0.91525
+     ],
+     [
+      0.98,
+      0.6667000000000001,
+      0.91675
+     ],
+     [
+      0.99,
+      0.6667000000000001,
+      0.9179999999999999
+     ],
+     [
+      1,
+      0.6667000000000001,
+      0.9191
+     ]
+    ]
+   },
+   "src_f_-BsKZf8X0": {
+    "kind": "youtubeAnalytics#resultTable",
+    "columnHeaders": [
+     {
+      "name": "insightTrafficSourceType",
+      "columnType": "DIMENSION",
+      "dataType": "STRING"
+     },
+     {
+      "name": "views",
+      "columnType": "METRIC",
+      "dataType": "INTEGER"
+     }
+    ],
+    "rows": [
+     [
+      "NO_LINK_OTHER",
+      0
+     ],
+     [
+      "YT_SEARCH",
+      9
+     ],
+     [
+      "SHORTS",
+      68
+     ]
+    ]
+   },
+   "curve_f_-BsKZf8X0": {
+    "kind": "youtubeAnalytics#resultTable",
+    "columnHeaders": [
+     {
+      "name": "elapsedVideoTimeRatio",
+      "columnType": "DIMENSION",
+      "dataType": "FLOAT"
+     },
+     {
+      "name": "audienceWatchRatio",
+      "columnType": "METRIC",
+      "dataType": "FLOAT"
+     },
+     {
+      "name": "relativeRetentionPerformance",
+      "columnType": "METRIC",
+      "dataType": "FLOAT"
+     }
+    ],
+    "rows": []
+   },
+   "src___UtUYdEUwg": {
+    "kind": "youtubeAnalytics#resultTable",
+    "columnHeaders": [
+     {
+      "name": "insightTrafficSourceType",
+      "columnType": "DIMENSION",
+      "dataType": "STRING"
+     },
+     {
+      "name": "views",
+      "columnType": "METRIC",
+      "dataType": "INTEGER"
+     }
+    ],
+    "rows": [
+     [
+      "YT_SEARCH",
+      8
+     ],
+     [
+      "SHORTS",
+      2
+     ]
+    ]
+   },
+   "curve___UtUYdEUwg": {
+    "kind": "youtubeAnalytics#resultTable",
+    "columnHeaders": [
+     {
+      "name": "elapsedVideoTimeRatio",
+      "columnType": "DIMENSION",
+      "dataType": "FLOAT"
+     },
+     {
+      "name": "audienceWatchRatio",
+      "columnType": "METRIC",
+      "dataType": "FLOAT"
+     },
+     {
+      "name": "relativeRetentionPerformance",
+      "columnType": "METRIC",
+      "dataType": "FLOAT"
+     }
+    ],
+    "rows": []
+   },
+   "src_YqCWYlv_LCY": {
+    "kind": "youtubeAnalytics#resultTable",
+    "columnHeaders": [
+     {
+      "name": "insightTrafficSourceType",
+      "columnType": "DIMENSION",
+      "dataType": "STRING"
+     },
+     {
+      "name": "views",
+      "columnType": "METRIC",
+      "dataType": "INTEGER"
+     }
+    ],
+    "rows": [
+     [
+      "NO_LINK_OTHER",
+      0
+     ],
+     [
+      "YT_CHANNEL",
+      1
+     ],
+     [
+      "YT_SEARCH",
+      3
+     ],
+     [
+      "RELATED_VIDEO",
+      1
+     ],
+     [
+      "EXT_URL",
+      2
+     ]
+    ]
+   },
+   "curve_YqCWYlv_LCY": {
+    "kind": "youtubeAnalytics#resultTable",
+    "columnHeaders": [
+     {
+      "name": "elapsedVideoTimeRatio",
+      "columnType": "DIMENSION",
+      "dataType": "FLOAT"
+     },
+     {
+      "name": "audienceWatchRatio",
+      "columnType": "METRIC",
+      "dataType": "FLOAT"
+     },
+     {
+      "name": "relativeRetentionPerformance",
+      "columnType": "METRIC",
+      "dataType": "FLOAT"
+     }
+    ],
+    "rows": []
+   },
+   "src_OhdDVA9kWBk": {
+    "kind": "youtubeAnalytics#resultTable",
+    "columnHeaders": [
+     {
+      "name": "insightTrafficSourceType",
+      "columnType": "DIMENSION",
+      "dataType": "STRING"
+     },
+     {
+      "name": "views",
+      "columnType": "METRIC",
+      "dataType": "INTEGER"
+     }
+    ],
+    "rows": []
+   },
+   "curve_OhdDVA9kWBk": {
+    "kind": "youtubeAnalytics#resultTable",
+    "columnHeaders": [
+     {
+      "name": "elapsedVideoTimeRatio",
+      "columnType": "DIMENSION",
+      "dataType": "FLOAT"
+     },
+     {
+      "name": "audienceWatchRatio",
+      "columnType": "METRIC",
+      "dataType": "FLOAT"
+     },
+     {
+      "name": "relativeRetentionPerformance",
+      "columnType": "METRIC",
+      "dataType": "FLOAT"
+     }
+    ],
+    "rows": []
+   },
+   "src_wiyfRnsTfTY": {
+    "kind": "youtubeAnalytics#resultTable",
+    "columnHeaders": [
+     {
+      "name": "insightTrafficSourceType",
+      "columnType": "DIMENSION",
+      "dataType": "STRING"
+     },
+     {
+      "name": "views",
+      "columnType": "METRIC",
+      "dataType": "INTEGER"
+     }
+    ],
+    "rows": []
+   },
+   "curve_wiyfRnsTfTY": {
+    "kind": "youtubeAnalytics#resultTable",
+    "columnHeaders": [
+     {
+      "name": "elapsedVideoTimeRatio",
+      "columnType": "DIMENSION",
+      "dataType": "FLOAT"
+     },
+     {
+      "name": "audienceWatchRatio",
+      "columnType": "METRIC",
+      "dataType": "FLOAT"
+     },
+     {
+      "name": "relativeRetentionPerformance",
+      "columnType": "METRIC",
+      "dataType": "FLOAT"
+     }
+    ],
+    "rows": []
+   }
+  }
+ },
+ "competitors30d": {
+  "retrievedAt": "2026-12-05T16:27:45Z",
+  "windowStart": "2026-11-05T16:27:45Z",
+  "method": "Data API v3 playlistItems on uploads playlist + videos.list; format by duration proxy <=180 s (agreed with /shorts HEAD probe on all 68 rows on 28 Nov); read-only, \u00a30",
+  "channels": [
+   {
+    "name": "Veritasium",
+    "channelId": "UCHnyfMqiRRG1u-2MsSQLbXA",
+    "rows": [
+     {
+      "id": "Cg6ROOBmBOk",
+      "title": "This Rock is Made of Asbestos\u2026",
+      "publishedAt": "2026-12-04T16:12:15Z",
+      "ageDays": 1.01,
+      "durationSeconds": 76,
+      "format": "short",
+      "views": 247800
+     },
+     {
+      "id": "EAuscabJPAk",
+      "title": "Why do astronauts on the International Space Station float?",
+      "publishedAt": "2026-12-01T14:00:19Z",
+      "ageDays": 4.1,
+      "durationSeconds": 69,
+      "format": "short",
+      "views": 844633
+     },
+     {
+      "id": "t81DrYDi3As",
+      "title": "Can a roll of tape really make X-rays?",
+      "publishedAt": "2026-11-26T15:20:14Z",
+      "ageDays": 9.05,
+      "durationSeconds": 95,
+      "format": "short",
+      "views": 446842
+     },
+     {
+      "id": "WbM7GP7QoEM",
+      "title": "Scientists Said This Wave Was Impossible",
+      "publishedAt": "2026-11-25T14:00:52Z",
+      "ageDays": 10.1,
+      "durationSeconds": 1684,
+      "format": "long",
+      "views": 12760421
+     },
+     {
+      "id": "HZjRoKgDnow",
+      "title": "Does adding helium reduce a balloon\u2019s mass?",
+      "publishedAt": "2026-11-20T14:34:58Z",
+      "ageDays": 15.08,
+      "durationSeconds": 93,
+      "format": "short",
+      "views": 552595
+     },
+     {
+      "id": "uXuQF_PPg5U",
+      "title": "Randomness is a lie. Let me explain",
+      "publishedAt": "2026-11-18T20:29:44Z",
+      "ageDays": 16.83,
+      "durationSeconds": 2328,
+      "format": "long",
+      "views": 5806404
+     },
+     {
+      "id": "LDloLvb3yno",
+      "title": "This is not a thread...",
+      "publishedAt": "2026-11-17T14:14:54Z",
+      "ageDays": 18.09,
+      "durationSeconds": 100,
+      "format": "short",
+      "views": 1377770
+     },
+     {
+      "id": "V8rT6UI3Crg",
+      "title": "Making Gunpowder From Scratch",
+      "publishedAt": "2026-11-13T14:00:08Z",
+      "ageDays": 22.1,
+      "durationSeconds": 64,
+      "format": "short",
+      "views": 1040846
+     },
+     {
+      "id": "2QSkkhbl3v4",
+      "title": "Why you can't trust a test that's 99% accurate",
+      "publishedAt": "2026-11-11T14:00:12Z",
+      "ageDays": 24.1,
+      "durationSeconds": 90,
+      "format": "short",
+      "views": 1763282
+     },
+     {
+      "id": "rL0qEmTRI-I",
+      "title": "Why do deserts get cold at night?",
+      "publishedAt": "2026-11-06T14:00:17Z",
+      "ageDays": 29.1,
+      "durationSeconds": 86,
+      "format": "short",
+      "views": 2087646
+     }
+    ]
+   },
+   {
+    "name": "SciShow",
+    "channelId": "UCZYTClx2T1of7BRZ86-8fow",
+    "rows": [
+     {
+      "id": "ij1OCs04vQQ",
+      "title": "Everything You Know About Volcanoes Is Wrong",
+      "publishedAt": "2026-12-04T18:00:28Z",
+      "ageDays": 0.94,
+      "durationSeconds": 714,
+      "format": "long",
+      "views": 176055
+     },
+     {
+      "id": "ZkF2NRlp-9Q",
+      "title": "How Gambling Led to Quantum Mechanics",
+      "publishedAt": "2026-12-03T18:00:38Z",
+      "ageDays": 1.94,
+      "durationSeconds": 800,
+      "format": "long",
+      "views": 105121
+     },
+     {
+      "id": "u8N9_CmRQLY",
+      "title": "Were the Enhanced Games Safe?",
+      "publishedAt": "2026-12-02T18:00:13Z",
+      "ageDays": 2.94,
+      "durationSeconds": 1571,
+      "format": "long",
+      "views": 170548
+     },
+     {
+      "id": "bx0glWbuP20",
+      "title": "The Himalayas Are Upside Down",
+      "publishedAt": "2026-12-01T18:00:25Z",
+      "ageDays": 3.94,
+      "durationSeconds": 377,
+      "format": "long",
+      "views": 210920
+     },
+     {
+      "id": "J8P45fKIeOA",
+      "title": "That Time Albert Einstein Invented a Refrigerator",
+      "publishedAt": "2026-11-30T18:00:33Z",
+      "ageDays": 4.94,
+      "durationSeconds": 723,
+      "format": "long",
+      "views": 113132
+     },
+     {
+      "id": "IAVZ8p_igiU",
+      "title": "Geologists Blame Everything on Theia",
+      "publishedAt": "2026-11-27T18:00:08Z",
+      "ageDays": 7.94,
+      "durationSeconds": 906,
+      "format": "long",
+      "views": 673151
+     },
+     {
+      "id": "VGU3rbyWFTQ",
+      "title": "Scientists Found Something Impossible at the Trinity Test Site.",
+      "publishedAt": "2026-11-26T18:00:20Z",
+      "ageDays": 8.94,
+      "durationSeconds": 679,
+      "format": "long",
+      "views": 553783
+     },
+     {
+      "id": "yuvAjI2B8zo",
+      "title": "Does The Uberman Sleep Schedule Really Work?",
+      "publishedAt": "2026-11-25T18:00:00Z",
+      "ageDays": 9.94,
+      "durationSeconds": 884,
+      "format": "long",
+      "views": 366736
+     },
+     {
+      "id": "AzF_vkhkBrU",
+      "title": "The Sperm Whale Lubricant Science Still Can\u2019t Beat",
+      "publishedAt": "2026-11-24T18:00:25Z",
+      "ageDays": 10.94,
+      "durationSeconds": 725,
+      "format": "long",
+      "views": 184216
+     },
+     {
+      "id": "1qrGwX9kQoQ",
+      "title": "The Thing That Made Absinthe Famous Is Not True",
+      "publishedAt": "2026-11-23T18:00:28Z",
+      "ageDays": 11.94,
+      "durationSeconds": 784,
+      "format": "long",
+      "views": 336769
+     },
+     {
+      "id": "9WCbrriN8sU",
+      "title": "Airplanes That Run on... Algae? #science",
+      "publishedAt": "2026-11-23T00:00:16Z",
+      "ageDays": 12.69,
+      "durationSeconds": 32,
+      "format": "short",
+      "views": 43994
+     },
+     {
+      "id": "ZDRsHBGi8_8",
+      "title": "Blue Bears (And 4 Other Animals That Shouldn\u2019t Be That Color)",
+      "publishedAt": "2026-11-20T18:00:04Z",
+      "ageDays": 14.94,
+      "durationSeconds": 879,
+      "format": "long",
+      "views": 258748
+     },
+     {
+      "id": "ZDlcqG7Kuho",
+      "title": "Those Ape Sign Language Studies May Have Been Bogus",
+      "publishedAt": "2026-11-19T18:00:23Z",
+      "ageDays": 15.94,
+      "durationSeconds": 901,
+      "format": "long",
+      "views": 360587
+     },
+     {
+      "id": "7pGCRPvKBXA",
+      "title": "Your Allergies Might Prevent Cancer",
+      "publishedAt": "2026-11-18T18:00:04Z",
+      "ageDays": 16.94,
+      "durationSeconds": 475,
+      "format": "long",
+      "views": 161583
+     },
+     {
+      "id": "yNsRbQln4Vg",
+      "title": "Is Eating Oysters Safe?",
+      "publishedAt": "2026-11-17T18:00:36Z",
+      "ageDays": 17.94,
+      "durationSeconds": 685,
+      "format": "long",
+      "views": 275367
+     },
+     {
+      "id": "1ejtdt78rCo",
+      "title": "The Chess Rating System That Predicts Everything",
+      "publishedAt": "2026-11-16T18:00:35Z",
+      "ageDays": 18.94,
+      "durationSeconds": 676,
+      "format": "long",
+      "views": 161058
+     },
+     {
+      "id": "S7ELHbvqaeA",
+      "title": "The Deep Sea Sub Built By a Cereal Company",
+      "publishedAt": "2026-11-13T18:00:07Z",
+      "ageDays": 21.94,
+      "durationSeconds": 731,
+      "format": "long",
+      "views": 144139
+     },
+     {
+      "id": "FKiSYHf1HyI",
+      "title": "Using Radioactive Waste to Treat Cancer",
+      "publishedAt": "2026-11-12T18:00:21Z",
+      "ageDays": 22.94,
+      "durationSeconds": 803,
+      "format": "long",
+      "views": 193535
+     },
+     {
+      "id": "4JZoa12T9RY",
+      "title": "How 4 Perfect Space Balls Proved Einstein Right",
+      "publishedAt": "2026-11-11T18:00:31Z",
+      "ageDays": 23.94,
+      "durationSeconds": 784,
+      "format": "long",
+      "views": 192172
+     },
+     {
+      "id": "uALjsKI-ceE",
+      "title": "Why Isn\u2019t Heart Cancer a Thing?",
+      "publishedAt": "2026-11-10T18:00:12Z",
+      "ageDays": 24.94,
+      "durationSeconds": 463,
+      "format": "long",
+      "views": 3011771
+     },
+     {
+      "id": "154Xnt8Zxfg",
+      "title": "5 Species That Love Fire",
+      "publishedAt": "2026-11-09T18:00:36Z",
+      "ageDays": 25.94,
+      "durationSeconds": 699,
+      "format": "long",
+      "views": 232052
+     },
+     {
+      "id": "N9zYE5Ui97g",
+      "title": "4 Supervolcanoes You\u2019ve Never Heard Of",
+      "publishedAt": "2026-11-06T18:00:29Z",
+      "ageDays": 28.94,
+      "durationSeconds": 829,
+      "format": "long",
+      "views": 344948
+     },
+     {
+      "id": "1EX702Au9oQ",
+      "title": "The Man O' War Is Scarier Than You Think",
+      "publishedAt": "2026-11-05T18:00:36Z",
+      "ageDays": 29.94,
+      "durationSeconds": 351,
+      "format": "long",
+      "views": 428539
+     }
+    ]
+   },
+   {
+    "name": "TED-Ed",
+    "channelId": "UCsooa4yRKGN_zEE8iknghZA",
+    "rows": [
+     {
+      "id": "y5uNG-0_HpA",
+      "title": "The mystery behind one of the world\u2019s deadliest diseases - Cella Wright",
+      "publishedAt": "2026-12-03T16:01:10Z",
+      "ageDays": 2.02,
+      "durationSeconds": 426,
+      "format": "long",
+      "views": 687412
+     },
+     {
+      "id": "o5S5YWSfoK4",
+      "title": "What is borderline personality disorder? - Anees Bahji",
+      "publishedAt": "2026-12-01T16:00:54Z",
+      "ageDays": 4.02,
+      "durationSeconds": 346,
+      "format": "long",
+      "views": 435209
+     },
+     {
+      "id": "1IVlILdETAw",
+      "title": "What happens if you accidentally eat moldy food? - Josephine Wee",
+      "publishedAt": "2026-11-24T16:01:11Z",
+      "ageDays": 11.02,
+      "durationSeconds": 337,
+      "format": "long",
+      "views": 4754766
+     },
+     {
+      "id": "fqL9dt6QHWg",
+      "title": "5 of the most dangerous scientific discoveries - Shannon Odell",
+      "publishedAt": "2026-11-19T15:59:54Z",
+      "ageDays": 16.02,
+      "durationSeconds": 376,
+      "format": "long",
+      "views": 629824
+     },
+     {
+      "id": "dkocGur84i8",
+      "title": "The three words that power every device you own - Lane Gunderman",
+      "publishedAt": "2026-11-17T16:00:59Z",
+      "ageDays": 18.02,
+      "durationSeconds": 351,
+      "format": "long",
+      "views": 303706
+     },
+     {
+      "id": "aDblEBU41nA",
+      "title": "Why is pepper such a popular spice? - Carolyn Beans",
+      "publishedAt": "2026-11-12T16:01:11Z",
+      "ageDays": 23.02,
+      "durationSeconds": 296,
+      "format": "long",
+      "views": 556527
+     },
+     {
+      "id": "nBVuemyrMgE",
+      "title": "Is salt the most important ingredient in history? - Carolyn Beans",
+      "publishedAt": "2026-11-10T16:01:00Z",
+      "ageDays": 25.02,
+      "durationSeconds": 309,
+      "format": "long",
+      "views": 636691
+     }
+    ]
+   },
+   {
+    "name": "Real Engineering",
+    "channelId": "UCR1IuLEqb6UEA_zQ81kwXfg",
+    "rows": [
+     {
+      "id": "_wpj-7r_Exs",
+      "title": "A New Way to Achieve Nuclear Fusion",
+      "publishedAt": "2026-12-05T16:00:06Z",
+      "ageDays": 0.02,
+      "durationSeconds": 1437,
+      "format": "long",
+      "views": 2052
+     },
+     {
+      "id": "xod_mCN-K38",
+      "title": "What Is Worth Saving Before the ISS Deorbits?",
+      "publishedAt": "2026-11-07T16:32:11Z",
+      "ageDays": 28.0,
+      "durationSeconds": 1259,
+      "format": "long",
+      "views": 829504
+     }
+    ]
+   },
+   {
+    "name": "Kings and Generals",
+    "channelId": "UCMmaBzfCCwZ2KqaBJjkj0fw",
+    "rows": [
+     {
+      "id": "TewSrilN0PU",
+      "title": "Why Vikings Put Heads on Their Ships #history #scaryfacts",
+      "publishedAt": "2026-12-04T14:00:10Z",
+      "ageDays": 1.1,
+      "durationSeconds": 123,
+      "format": "short",
+      "views": 11808
+     },
+     {
+      "id": "nGJ_ceyHuBw",
+      "title": "The Brutal Reality of Charlemagne\u2019s Rule",
+      "publishedAt": "2026-12-03T13:59:46Z",
+      "ageDays": 2.1,
+      "durationSeconds": 1027,
+      "format": "long",
+      "views": 127043
+     },
+     {
+      "id": "pcjXmHsd_GY",
+      "title": "The People Who Call the Frozen Tundra Home #survival #history",
+      "publishedAt": "2026-12-02T14:00:27Z",
+      "ageDays": 3.1,
+      "durationSeconds": 85,
+      "format": "short",
+      "views": 16249
+     },
+     {
+      "id": "SZeCCTEIw90",
+      "title": "The Sabians: A Lost Religion of the Ancient World",
+      "publishedAt": "2026-12-01T13:55:03Z",
+      "ageDays": 4.11,
+      "durationSeconds": 1089,
+      "format": "long",
+      "views": 116559
+     },
+     {
+      "id": "0wa-JY3VD0o",
+      "title": "Why Pompey Didn't Loot Jerusalem's Temple #ancienthistory #rome",
+      "publishedAt": "2026-11-30T14:00:19Z",
+      "ageDays": 5.1,
+      "durationSeconds": 75,
+      "format": "short",
+      "views": 26991
+     },
+     {
+      "id": "yq-un2QqHl8",
+      "title": "Stephen vs Matilda: England\u2019s Most Brutal and Chaotic Civil War",
+      "publishedAt": "2026-11-29T13:59:58Z",
+      "ageDays": 6.1,
+      "durationSeconds": 7144,
+      "format": "long",
+      "views": 158628
+     },
+     {
+      "id": "TlIaIyJb0uk",
+      "title": "Why Rome could never keep Britain under control #romanempire #history",
+      "publishedAt": "2026-11-27T14:00:26Z",
+      "ageDays": 8.1,
+      "durationSeconds": 55,
+      "format": "short",
+      "views": 41617
+     },
+     {
+      "id": "p5xloHaYmvU",
+      "title": "Was Japan Really Like Medieval Europe?",
+      "publishedAt": "2026-11-26T13:59:50Z",
+      "ageDays": 9.1,
+      "durationSeconds": 1038,
+      "format": "long",
+      "views": 230689
+     },
+     {
+      "id": "gKzDXCmHlTY",
+      "title": "the plan to take Detroit was perfect until she told them #history #shorts",
+      "publishedAt": "2026-11-25T14:00:02Z",
+      "ageDays": 10.1,
+      "durationSeconds": 179,
+      "format": "short",
+      "views": 205403
+     },
+     {
+      "id": "Ye8WocCrnH0",
+      "title": "The Most Civilized Battle in History - Fontenoy 1745",
+      "publishedAt": "2026-11-24T13:59:54Z",
+      "ageDays": 11.1,
+      "durationSeconds": 1251,
+      "format": "long",
+      "views": 230502
+     },
+     {
+      "id": "b5K1EFJcIgI",
+      "title": "What Happened When Janissary Battalions Lost Control #history #ottoman",
+      "publishedAt": "2026-11-23T14:00:29Z",
+      "ageDays": 12.1,
+      "durationSeconds": 69,
+      "format": "short",
+      "views": 50363
+     },
+     {
+      "id": "2vMW4yFup1A",
+      "title": "American Civil War: The Complete Story - EVERY BATTLE EXPLAINED",
+      "publishedAt": "2026-11-22T14:14:10Z",
+      "ageDays": 13.09,
+      "durationSeconds": 31796,
+      "format": "long",
+      "views": 323973
+     },
+     {
+      "id": "Q3Snj-q_3no",
+      "title": "How a Simple Stirrup Made Riders Unstoppable #history #shorts",
+      "publishedAt": "2026-11-20T14:00:23Z",
+      "ageDays": 15.1,
+      "durationSeconds": 81,
+      "format": "short",
+      "views": 55879
+     },
+     {
+      "id": "zcB5KlHrczo",
+      "title": "Who Really Wrote the Iliad and Odyssey?",
+      "publishedAt": "2026-11-19T13:59:53Z",
+      "ageDays": 16.1,
+      "durationSeconds": 1281,
+      "format": "long",
+      "views": 131521
+     },
+     {
+      "id": "IE38wpJFLjc",
+      "title": "The Soldier Whose Platoon Was Gone and He Kept Going #gurkha #military #shorts",
+      "publishedAt": "2026-11-18T14:00:12Z",
+      "ageDays": 17.1,
+      "durationSeconds": 44,
+      "format": "short",
+      "views": 16072
+     },
+     {
+      "id": "BTs75T-Ree8",
+      "title": "Spanish Civil War: How Franco Seized Power",
+      "publishedAt": "2026-11-17T14:16:54Z",
+      "ageDays": 18.09,
+      "durationSeconds": 1229,
+      "format": "long",
+      "views": 279249
+     },
+     {
+      "id": "CWAgBYlvOs8",
+      "title": "How a slave could become the most powerful man in the empire #history #ottomanempire",
+      "publishedAt": "2026-11-16T14:00:13Z",
+      "ageDays": 19.1,
+      "durationSeconds": 91,
+      "format": "short",
+      "views": 34575
+     },
+     {
+      "id": "scZAjqFA7kk",
+      "title": "Hunyadi vs the Ottomans: The Full Story Behind the Legend",
+      "publishedAt": "2026-11-15T13:59:52Z",
+      "ageDays": 20.1,
+      "durationSeconds": 4816,
+      "format": "long",
+      "views": 294127
+     },
+     {
+      "id": "gGZQxHO0y8U",
+      "title": "10,000 Nubian Archers Destroyed an Entire Arab Army #history #africanhistory #shorts",
+      "publishedAt": "2026-11-13T14:00:23Z",
+      "ageDays": 22.1,
+      "durationSeconds": 170,
+      "format": "short",
+      "views": 578853
+     },
+     {
+      "id": "vhmHhCEwoSk",
+      "title": "Why Iran Couldn't Defeat Saddam Hussein - Iran-Iraq War DOCUMENTARY",
+      "publishedAt": "2026-11-12T13:59:54Z",
+      "ageDays": 23.1,
+      "durationSeconds": 979,
+      "format": "long",
+      "views": 305213
+     },
+     {
+      "id": "ll7Q0rwMk6E",
+      "title": "He Lost Most of His Fingers and Still Didn't Stop Fighting #history #ww2 #shorts",
+      "publishedAt": "2026-11-11T14:00:23Z",
+      "ageDays": 24.1,
+      "durationSeconds": 55,
+      "format": "short",
+      "views": 24933
+     },
+     {
+      "id": "BK42hlcV-Gs",
+      "title": "Russian Invasion of Ukraine Before the Midterm Blue Tsunami",
+      "publishedAt": "2026-11-10T13:59:59Z",
+      "ageDays": 25.1,
+      "durationSeconds": 1192,
+      "format": "long",
+      "views": 281299
+     },
+     {
+      "id": "zjnHzjb7yu4",
+      "title": "the invaders who became more english than the english #history #shorts #medieval",
+      "publishedAt": "2026-11-09T14:00:26Z",
+      "ageDays": 26.1,
+      "durationSeconds": 114,
+      "format": "short",
+      "views": 53374
+     },
+     {
+      "id": "9rv9wy5KrTA",
+      "title": "Carthage vs the Greeks: The Sicilian Wars - Before the Punic Wars",
+      "publishedAt": "2026-11-08T13:59:56Z",
+      "ageDays": 27.1,
+      "durationSeconds": 9178,
+      "format": "long",
+      "views": 202996
+     },
+     {
+      "id": "329gl3qCirk",
+      "title": "The king was a child and the richest man in England was running everything #history #medieval",
+      "publishedAt": "2026-11-06T14:00:33Z",
+      "ageDays": 29.1,
+      "durationSeconds": 59,
+      "format": "short",
+      "views": 37609
+     }
+    ]
+   }
+  ]
+ }
+}
