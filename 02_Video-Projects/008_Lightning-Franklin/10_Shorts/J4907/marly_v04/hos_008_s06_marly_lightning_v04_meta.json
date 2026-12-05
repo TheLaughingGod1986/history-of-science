@@ -1,0 +1,172 @@
+{
+  "job": "J4907",
+  "derived_from": "J4322 v03",
+  "gap_cuts_precut_s": [
+    [
+      2.033333333333333,
+      2.3666666666666667
+    ],
+    [
+      5.6,
+      5.733333333333333
+    ]
+  ],
+  "film": "008",
+  "short_id": "s06_marly_lightning",
+  "version": "v04",
+  "status": "DRAFT, NOT PASSED",
+  "file": "/Users/benjaminoats/_desk/J4907/marly_v04/hos_008_s06_marly_lightning_v04.mp4",
+  "sha256": "81ee408df5287e5311145360752aa3c4099020f4693688d513dbb34d72e187a5",
+  "duration_s": 16.133,
+  "youtube_title_draft": "Who Proved Lightning Is Electricity?",
+  "youtube_title_alt": "Did France Prove Lightning Is Electricity Before Franklin?",
+  "promotes": "008",
+  "promotes_video_id": "YqCWYlv_LCY",
+  "title_on_screen": "Benjamin Franklin's Kite Experiment Explained",
+  "spoken": "sparks jumped from the rod. It worked. In May seventeen fifty-two, in a garden at Marly, near Paris, French scientists put up a tall pointed rod and tried it. As a storm cloud passed,",
+  "vo_source": "02_Voiceover/hos_008_part03_a_kite_in_the_storm_v01.mp3: reordered [(35.84, 39.32), (23.62, 35.84)], atempo 1.00",
+  "vo_src_sha256": "94ca02f76daa22b3a138ecd0977f9e69cff2a71ca270f62b4962a8398758c086",
+  "words_count": 34,
+  "first_word_s": 0.28,
+  "last_word_end_s": 15.013,
+  "tail_gap_s": 1.12,
+  "loop_sentence": "As a storm cloud passed, sparks jumped from the rod.",
+  "hook": {
+    "lines": [
+      "France caught lightning",
+      "before Franklin's kite."
+    ],
+    "font_size": 76,
+    "box_px": [
+      48,
+      143,
+      903,
+      357
+    ],
+    "box_pct_y": [
+      8.5,
+      21.1
+    ]
+  },
+  "when_card": {
+    "kind": "WHEN",
+    "line1": "Marly, France",
+    "line2": "May 1752",
+    "window_s": [
+      3.916667,
+      7.383333
+    ],
+    "box_px": [
+      560,
+      600,
+      898,
+      741
+    ],
+    "band_y_px": [
+      578,
+      1113
+    ]
+  },
+  "title_overlay": {
+    "title": "Benjamin Franklin's Kite Experiment Explained",
+    "video_id": "YqCWYlv_LCY",
+    "window_s": [
+      9.2,
+      13.8
+    ],
+    "box_px": [
+      224,
+      185,
+      727,
+      364
+    ]
+  },
+  "bed": {
+    "source": "05_Music/lightning008_score_bed_v02.mp3",
+    "offset_s": 240.0,
+    "tail_crossfade_s": 1.5,
+    "bed_db": -21.0
+  },
+  "sfx": {
+    "tick_source": "06_Sound-Effects/kit_v01/sfx_hos_tick_ink_v01.wav",
+    "at_s": 3.916667,
+    "sfx_db": -14.0
+  },
+  "picture_plan": [
+    {
+      "row": "marly_1",
+      "timeline_in": 0.0,
+      "timeline_out": 2.467,
+      "plate": "06_marly_spark_t1.mp4",
+      "source_path": "/Volumes/data/mac-mini-archive/YouTube/History Of Science/02_Video-Projects/008_Lightning-Franklin/04_Generated-Clips/part03/raw/v01/06_marly_spark_t1.mp4",
+      "source_sha256": "2e6548b86feb602b9a595993a04f38dd1b7aa3d64bc9eb8dbfcf20285e0d87d1",
+      "source_in": 1.1,
+      "source_out": 3.567,
+      "crop_x": 1750,
+      "hold_s": 2.467,
+      "upscale": 2.35,
+      "note": "Sparks jump from iron rod: immediate spoken subject and surprise"
+    },
+    {
+      "row": "marly_2",
+      "timeline_in": 2.467,
+      "timeline_out": 6.533,
+      "plate": "05_marly_garden_t1.mp4",
+      "source_path": "/Volumes/data/mac-mini-archive/YouTube/History Of Science/02_Video-Projects/008_Lightning-Franklin/04_Generated-Clips/part03/raw/v01/05_marly_garden_t1.mp4",
+      "source_sha256": "90945fa4601812e68ac97720d64a5d2b84f4c1f11758ef98c7e1021c30073501",
+      "source_in": 0.4,
+      "source_out": 4.467,
+      "crop_x": 1080,
+      "hold_s": 4.067,
+      "upscale": 2.35,
+      "note": "Marly garden and date context"
+    },
+    {
+      "row": "marly_3",
+      "timeline_in": 6.533,
+      "timeline_out": 10.833,
+      "plate": "02_sentry_box_t1.mp4",
+      "source_path": "/Volumes/data/mac-mini-archive/YouTube/History Of Science/02_Video-Projects/008_Lightning-Franklin/04_Generated-Clips/part03/raw/v01/02_sentry_box_t1.mp4",
+      "source_sha256": "e3e5dd0c41684db842c30d11245dc8786bc58ad23e0e7ce6124d8b6f64360586",
+      "source_in": 0.5,
+      "source_out": 4.8,
+      "crop_x": 1028,
+      "hold_s": 4.3,
+      "upscale": 2.35,
+      "note": "Pointed rod plan and French experiment"
+    },
+    {
+      "row": "marly_4",
+      "timeline_in": 10.833,
+      "timeline_out": 15.233,
+      "plate": "05_marly_garden_c1_t1.mp4",
+      "source_path": "/Volumes/data/mac-mini-archive/YouTube/History Of Science/02_Video-Projects/008_Lightning-Franklin/04_Generated-Clips/part03/raw/v01/05_marly_garden_c1_t1.mp4",
+      "source_sha256": "c986de5769289af7c96be78c9b3bc33277f5b2f456b755cf0b80928c7692f873",
+      "source_in": 2.5,
+      "source_out": 6.9,
+      "crop_x": 1028,
+      "hold_s": 4.4,
+      "upscale": 2.35,
+      "note": "Pointed rod beneath passing storm cloud"
+    },
+    {
+      "row": "marly_5",
+      "timeline_in": 15.233,
+      "timeline_out": 16.133,
+      "plate": "06_marly_spark_t1.mp4",
+      "source_path": "/Volumes/data/mac-mini-archive/YouTube/History Of Science/02_Video-Projects/008_Lightning-Franklin/04_Generated-Clips/part03/raw/v01/06_marly_spark_t1.mp4",
+      "source_sha256": "2e6548b86feb602b9a595993a04f38dd1b7aa3d64bc9eb8dbfcf20285e0d87d1",
+      "source_in": 0.2,
+      "source_out": 1.1,
+      "crop_x": 1750,
+      "hold_s": 0.9,
+      "upscale": 2.35,
+      "note": "Native spark preroll 0.20-1.10 flows into opening at 1.10"
+    }
+  ],
+  "upscale": 2.35,
+  "heard": false,
+  "watched": false,
+  "spend_gbp": 0,
+  "spend_credits": 0
+}
