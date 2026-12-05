@@ -36,3 +36,14 @@ Regressions (local, 5 December 2026):
 - `check_all.sh`: ALL CHECKS PASS, with an untracked `07_Content-Ops/node_modules` symlink to the main checkout that was removed again before commit.
 
 No studio-core locked file changed, so no Orbit sync is needed. No account details are in the fixtures or this report.
+
+## J4845 integration repair (claudecode, 5 Dec 2026)
+
+CI run 47511747611 failed because main's J4682 correction tool pins the live 013 runner at b1ad0a55 and this PR changes it (new hash 5cae9118). Nothing in the accounting code changed: only STILL_EVIDENCE_JS, the still-evidence read and guarded_still_create, plus new still helpers.
+
+- The reviewed runner is frozen unchanged at `jobs/reviews/J4682/pinned/runner_013_b1ad0a55.py`; `RUNNER_SHA` is still b1ad0a55 and still refuses on any byte change.
+- New fail-closed check: the live runner's accounting code (by AST, with every module-level name it reaches) must equal the frozen copy's, or `modules()` refuses.
+- Plans and approval pins now also carry `live_runner_sha256`; a later live-runner edit invalidates the plan and approval.
+- Tests: frozen-copy change refuses; three live accounting edits refuse; a non-accounting edit is allowed but breaks the plan/approval binding. The inventory test now expects the hash of the live dependency it actually resolved.
+- REGISTRY.json: added the new content hashes of test_j4682_flow_compatibility.py and test_mint_flow_v01_retake3.py as read_only_test (same findings as their earlier versions). Old entries kept. The reviewer should confirm.
+- No approval record existed; none was changed. No live accounting write, no Create, no credits.
