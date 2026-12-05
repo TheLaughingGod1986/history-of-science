@@ -2298,8 +2298,12 @@ def _open_settings_trigger_if_needed(page) -> bool:
     try:
         clicked = page.evaluate(
             """() => {
-              if (document.querySelector('button[aria-label="Select model family"]')) return false;
-              const e = document.querySelector('button[aria-label="Settings trigger"]');
+              // J4863 note 2: a hidden, still-mounted settings panel is not an open one.
+              const visible = e => { const r = e.getBoundingClientRect(); const s = getComputedStyle(e);
+                return r.width > 0 && r.height > 0 && s.visibility !== 'hidden' && s.display !== 'none'; };
+              const shown = q => [...document.querySelectorAll(q)].filter(visible);
+              if (shown('button[aria-label="Select model family"]').length) return false;
+              const e = shown('button[aria-label="Settings trigger"]')[0];
               if (e) { e.click(); return true; }
               return false;
             }""",
@@ -2542,9 +2546,13 @@ STILL_EVIDENCE_JS = r"""(expected) => {
     '[aria-selected="true"],[aria-checked="true"],[aria-pressed="true"],select option:checked')]
     .filter(visible).filter(enabled).map(text);
   // J4806: every visible checked radio must belong to a known still-settings group.
-  const knownRadios = new Set(['Image', 'Video', 'x1', 'x2', 'x3', 'x4', 'Low', 'Medium', 'High']);
+  // Live Flow's Image mode radio carries a Material icon ligature: innerText "image\nImage".
+  // Only that exact icon+label pair is aliased; a checked Video mode is not a still control.
+  const radioAliases = {'image Image': 'Image'};
+  const knownRadios = new Set(['Image', 'x1', 'x2', 'x3', 'x4', 'Low', 'Medium', 'High']);
   const checkedRadios = [...document.querySelectorAll('[role="radio"][aria-checked="true"]')]
-    .filter(visible).map(e => (enabled(e) ? '' : 'DISABLED:') + text(e));
+    .filter(visible).map(e => (enabled(e) ? '' : 'DISABLED:') +
+      (Object.prototype.hasOwnProperty.call(radioAliases, text(e)) ? radioAliases[text(e)] : text(e)));
   const allButtons = [...document.querySelectorAll('button')].filter(visible);
   const modelButtons = allButtons
     .filter(e => e.getAttribute('aria-label') === 'Select model family' &&
@@ -2579,7 +2587,8 @@ STILL_EVIDENCE_JS = r"""(expected) => {
   const evidence = {
     host: location.hostname,
     models,
-    outputs: unique(selected.filter(t => /^x[1234]$/.test(t))),
+    // J4863 note 1: no unique() here, so two checked x1 radios read ['x1','x1'] and refuse.
+    outputs: selected.filter(t => /^x[1234]$/.test(t)),
     qualities: selected.filter(t => /^(Low|Medium|High)$/.test(t)),
     unknown_controls: checkedRadios.filter(t => !knownRadios.has(t)),
     aspects: unique([...selected.map(t => aspectMap[t]).filter(Boolean),
