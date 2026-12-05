@@ -122,7 +122,11 @@ def select_image_16x9(page) -> str:
     import orbit_flow_veo_ui as flow
     flow._open_prompt_settings_pill(page)
     page.wait_for_timeout(600)
-    page.get_by_role("radio", name="Image", exact=True).click()
+    # Live Flow names the mode radio "image Image" (icon ligature + label); accept only that or "Image".
+    image = page.get_by_role("radio", name=re.compile(r"^(image )?Image$"))
+    if image.count() != 1:
+        raise RuntimeError("unknown or ambiguous Flow Image mode control")
+    image.click()
     page.wait_for_timeout(300)
     trigger = page.locator('button[aria-label^="Aspect ratio:"]')
     if trigger.count() != 1:

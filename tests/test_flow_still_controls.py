@@ -23,11 +23,22 @@ tree = ast.parse((ROOT / "tests/test_hos013_pass1_runner.py").read_text())
 HARNESS = next(n.value.value for n in ast.walk(tree) if isinstance(n, ast.Assign)
                and any(isinstance(t, ast.Name) and t.id == "dom_harness" for t in n.targets))
 ACCOUNT = "studio" + chr(64) + "example.invalid"
+# J4863: the shared harness answers [] for the checked-radio query, so unknown_controls was never
+# exercised. Teach this file's copy that query only; the production JS still runs unchanged.
+RADIO_QUERY = "if (q === '[role=\"radio\"][aria-checked=\"true\"]') return controls.filter(n =>\n" \
+    "      n.getAttribute('role') === 'radio' && n.getAttribute('aria-checked') === 'true');\n"
+assert HARNESS.count("    return [];\n  },") == 1
+HARNESS = HARNESS.replace("    return [];\n  },", "    " + RADIO_QUERY + "    return [];\n  },")
+# Live Flow shape (J4863 probe): <button role=radio aria-checked=true> with innerText "image\nImage".
+LIVE_IMAGE = {"role": "radio", "text": "image\nImage", "ariaChecked": "true"}
+LIVE_VIDEO_OFF = {"role": "radio", "text": "videocam\nVideo", "ariaChecked": "false"}
 
 
 def evidence(*, aspect="16:9", output="x1", ultra=True, price=0, account=ACCOUNT, label=None,
-             quality="High", output_disabled=False, extra=(), obstructed=False, verify=False):
+             quality="High", output_disabled=False, extra=(), obstructed=False, verify=False,
+             mode=(LIVE_IMAGE, LIVE_VIDEO_OFF)):
     controls = [
+        *mode,
         {"ariaLabel": "Google Account: " + account},
         {"ariaLabel": "Select model family", "text": "🍌 Nano Banana 2.1\narrow_drop_down"},
         {"ariaLabel": "Aspect ratio: " + (label or aspect), "text": aspect + "\narrow_drop_down"},
@@ -186,8 +197,16 @@ class StillControls(unittest.TestCase):
         flow = SimpleNamespace(_open_prompt_settings_pill=Mock())
         with patch.dict(sys.modules, orbit_flow_veo_ui=flow):
             env["select_image_16x9"](page)
-        for role, name in (("radio", "Image"), ("menuitemradio", "16:9 Widescreen"), ("radio", "x1")):
+        for role, name in (("menuitemradio", "16:9 Widescreen"), ("radio", "x1"), ("radio", "High")):
             self.assertIn(((role,), {"name": name, "exact": True}), page.get_by_role.call_args_list)
+        image = [c for c in page.get_by_role.call_args_list
+                 if c.args == ("radio",) and isinstance(c.kwargs.get("name"), re.Pattern)]
+        self.assertEqual(len(image), 1)
+        pattern = image[0].kwargs["name"]
+        for name in ("Image", "image Image"):
+            self.assertTrue(pattern.search(name), name)
+        for name in ("videocam Video", "Video", "image Images", "photo Image", "Image 2"):
+            self.assertIsNone(pattern.search(name), name)
         page.mouse.click.assert_not_called()
 
     def test_unknown_dropdown_or_bad_output_readback_refuses(self):
@@ -198,6 +217,58 @@ class StillControls(unittest.TestCase):
             page.evaluate.return_value = {"aspects": ["16:9"], "outputs": outputs, "qualities": ["High"]}
             with patch.dict(sys.modules, orbit_flow_veo_ui=flow), self.assertRaises(RuntimeError):
                 env["select_image_16x9"](page)
+
+    def test_image_mode_radio_count_must_be_one(self):
+        env = self.settings_env(); flow = SimpleNamespace(_open_prompt_settings_pill=Mock())
+        for count in (0, 2):
+            page = Mock(); page.locator.return_value.count.return_value = 1
+            page.get_by_role.return_value.count.return_value = count
+            page.evaluate.return_value = {"aspects": ["16:9"], "outputs": ["x1"], "qualities": ["High"]}
+            with patch.dict(sys.modules, orbit_flow_veo_ui=flow), self.assertRaises(RuntimeError):
+                env["select_image_16x9"](page)
+            page.get_by_role.return_value.click.assert_not_called()
+
+
+class LiveImageRadio(unittest.TestCase):
+    """J4863: live Flow's checked Image radio reads "image Image"; it must not deadlock."""
+
+    validate = StillControls.validate
+
+    def test_live_image_radio_is_recognised(self):
+        raw, out = evidence(verify=True)
+        self.assertEqual(raw["unknown_controls"], [])
+        self.assertEqual(self.validate(raw)["outputs"], ["x1"])
+        self.assertTrue(out["ready"])
+        plain = evidence(mode=({"role": "radio", "text": "Image", "ariaChecked": "true"},))
+        self.assertEqual(plain["unknown_controls"], [])
+        self.validate(plain)
+
+    def test_video_or_unknown_mode_radio_refuses(self):
+        for text in ("videocam\nVideo", "Video", "image\nImages", "photo\nImage", "image\nImage\nNew"):
+            ctrl = {"role": "radio", "text": text, "ariaChecked": "true"}
+            raw = evidence(mode=(ctrl,))
+            with self.subTest(text=text):
+                self.assertEqual(raw["unknown_controls"], [" ".join(text.split())])
+                with self.assertRaises(runner.GuardError):
+                    self.validate(raw)
+
+    def test_disabled_image_radio_refuses(self):
+        raw = evidence(mode=(dict(LIVE_IMAGE, disabled=True),))
+        self.assertEqual(raw["unknown_controls"], ["DISABLED:Image"])
+        with self.assertRaises(runner.GuardError):
+            self.validate(raw)
+
+    def test_live_image_with_x2_default_still_refuses(self):
+        raw = evidence(output="x2")
+        self.assertEqual(raw["unknown_controls"], [])
+        with self.assertRaises(runner.GuardError):
+            self.validate(raw)
+
+    def test_duplicate_x1_radio_refuses(self):
+        raw = evidence(extra=({"role": "radio", "text": "x1", "ariaChecked": "true"},))
+        self.assertEqual(raw["outputs"], ["x1", "x1"])
+        with self.assertRaises(runner.GuardError):
+            self.validate(raw)
 
 
 if __name__ == "__main__":
