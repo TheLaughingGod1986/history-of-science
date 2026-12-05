@@ -1,0 +1,496 @@
+"""J4682: temporary-copy replay and crash/retry tests; no live writes."""
+import importlib.util
+import inspect
+import json
+import os
+import shutil
+import signal
+import subprocess
+import sys
+import tempfile
+import unittest
+from datetime import datetime, timedelta, timezone
+from pathlib import Path
+from unittest.mock import patch
+
+REPO = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(REPO / 'jobs/reviews/J4682'))
+import guarded_apply as guard
+import readers as rd
+from readers import replay, digest, require_compatible
+
+READERS = [next((REPO / '02_Video-Projects').glob(pattern)) for pattern in (
+    '009*/07_Edit-Project/_mint_flow_v05_tranche2.py',
+    '010*/07_Edit-Project/_mint_flow_twelve_plates_j2268.py',
+    '013*/07_Edit-Project/_mint_flow_v01_pass1.py')]
+
+
+def deployment(a, b, state=None):
+    rows = [dict(path=str(p), actual=replay(p, a), candidate=replay(p, b)) for p in READERS]
+    for r in rows:
+        ok = r['actual']['result'] == r['candidate']['result'] == 'OK'
+        r['class'] = 'implementation' if ok else 'incompatible_implementation'
+    return dict(coverage_complete=True, errors=[], processes=[], readers=rows)
+
+
+def load_runner(path):
+    spec = importlib.util.spec_from_file_location('j4688_' + path.stem, path)
+    mod = importlib.util.module_from_spec(spec)
+    sys.modules[spec.name] = mod
+    spec.loader.exec_module(mod)
+    mod.require_active_spend_destination = lambda target: None
+    return mod
+
+
+def approve(plan, **changes):
+    return dict(dict(decision='APPROVE', reviewer='gemini',
+                     reference='https://github.com/TheLaughingGod1986/history-of-science/pull/916#issuecomment-1',
+                     approved_at=datetime.now(timezone.utc).isoformat(), pins=guard.pins(plan)), **changes)
+
+
+class Correction(unittest.TestCase):
+    def setUp(self):
+        self.tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(self.tmp.cleanup)
+        self.state = Path(self.tmp.name) / 'shared'
+        self.state.mkdir()
+        self.account = self.state / 'account.jsonl'
+        self.spend = Path(self.tmp.name) / '05_Analytics/ai_spend/ledger.jsonl'
+        self.spend.parent.mkdir(parents=True)
+        home = patch.object(Path, 'home', return_value=Path(self.tmp.name))
+        home.start()
+        self.addCleanup(home.stop)
+        self.runner, proposal = guard.modules()
+        self.key = proposal.KEY
+        events = [dict(kind='reserve', id='J2241', cap=900, film='HOS:008'),
+                  dict(kind='intent', id=self.key, reservation='J2241', amount=100),
+                  dict(kind='charged', id=self.key, evidence={'balance':12690}),
+                  dict(kind='release', id='J2241')]
+        self.a = b''.join(guard.encode(e) for e in events)
+        self.s = guard.encode(dict(kind='spend',pool='flow',id='flow:spend:'+self.key,
+                                  charge=self.key,amount=100,film='HOS:008'))
+        self.account.write_bytes(self.a)
+        self.spend.write_bytes(self.s)
+        self.plan, self.aa, self.sa = guard.prepare(self.a,self.s,at='2026-12-04T00:00:00+00:00',by='codex')
+
+    def execute(self, apply=False, dep=deployment):
+        with patch.object(guard, 'inventory', dep):
+            return guard.execute(self.state,self.spend,self.plan,apply=apply,
+                                 approval=approve(self.plan) if apply else None)
+
+    def test_dry_run_preserves_bytes(self):
+        self.assertEqual(self.execute()['mode'],'dry-run')
+        self.assertEqual(self.account.read_bytes(),self.a)
+        self.assertEqual(self.spend.read_bytes(),self.s)
+
+    def test_apply_and_retry(self):
+        self.execute(True)
+        self.assertEqual(self.account.read_bytes(),self.aa)
+        self.assertEqual(self.spend.read_bytes(),self.sa)
+        self.execute(True)
+        self.assertEqual(self.account.read_bytes(),self.aa)
+        self.assertEqual(self.spend.read_bytes(),self.sa)
+
+    def test_crash_after_account_append_resumes_once(self):
+        with patch.object(guard,'append_exact',side_effect=OSError('simulated crash')):
+            with self.assertRaises(OSError): self.execute(True)
+        self.assertEqual(self.account.read_bytes(),self.aa)
+        self.assertEqual(self.spend.read_bytes(),self.s)
+        self.execute(True)
+        self.assertEqual(self.spend.read_bytes(),self.sa)
+
+    def test_deployment_refuses_before_write(self):
+        for report in [dict(coverage_complete=False,errors=['denied'],processes=[],readers=[]),
+                       dict(coverage_complete=True,errors=[],processes=[{'pid':'1'}],readers=[]),
+                       dict(coverage_complete=True,errors=[],processes=[],readers=[dict({'class':'unresolved'})])]:
+            with self.assertRaises(ValueError): self.execute(True,lambda a,b,state=None:report)
+            self.assertEqual(self.account.read_bytes(),self.a)
+            self.assertEqual(self.spend.read_bytes(),self.s)
+
+    def test_hash_and_proof_drift_refuse(self):
+        self.plan['event']['evidence']={}
+        with self.assertRaises((ValueError, RuntimeError)): self.execute(True)
+        self.assertEqual(self.account.read_bytes(),self.a)
+        self.assertEqual(self.spend.read_bytes(),self.s)
+
+    def test_unknown_event_and_invalid_session_block_refuse(self):
+        key=self.key
+        for event in [dict(kind='future_unknown',id=key),dict(kind='session_blocked',id=key,evidence={})]:
+            for p in READERS:
+                self.assertEqual(replay(p,self.a+guard.encode(event))['result'],'REFUSE')
+        for p in READERS:
+            state=replay(p,self.a+guard.encode(dict(kind='session_blocked',id=key,evidence={'checked':True})))
+            self.assertEqual(state['result'],'OK')
+            self.assertEqual(state['liability'],0)
+
+    def test_bad_session_amount_posted_and_repeat_refuse(self):
+        for p in READERS:
+            for amount in (99, 101):
+                events = [dict(kind='reserve',id='R',cap=900,film='HOS:008'),
+                          dict(kind='intent',id='C',reservation='R',amount=amount),
+                          dict(kind='charged',id='C',evidence={'checked':True}),
+                          dict(kind='session_blocked',id='C',evidence={'checked':True})]
+                self.assertEqual(replay(p,b''.join(guard.encode(e) for e in events))['result'],'REFUSE')
+            posted=self.a+guard.encode(dict(kind='posted',id=self.key,evidence={'checked':True}))
+            event=guard.encode(dict(kind='session_blocked',id=self.key,evidence={'checked':True}))
+            self.assertEqual(replay(p,posted+event)['result'],'REFUSE')
+            self.assertEqual(replay(p,self.a+event+event)['result'],'REFUSE')
+
+    def test_spend_only_and_unpinned_changes_refuse(self):
+        for account,spend in ((self.a,self.sa),(self.a+b' ',self.s),(self.aa,self.s+b' ')):
+            self.account.write_bytes(account)
+            self.spend.write_bytes(spend)
+            with self.assertRaises((ValueError, RuntimeError)): self.execute(True)
+            self.assertEqual(self.account.read_bytes(),account)
+            self.assertEqual(self.spend.read_bytes(),spend)
+
+    def test_real_account_copies(self):
+        # Session-created immutable snapshots, never the live account in tests.
+        a, s = real_copies(self)
+        actual, spend = a.read_bytes(), s.read_bytes()
+        plan, candidate, after_spend=guard.prepare(actual,spend,at='2026-12-04T00:00:00+00:00',by='codex')
+        for p in READERS:
+            self.assertEqual(replay(p,actual)['result'],'OK',str(p))
+            self.assertEqual(replay(p,candidate)['result'],'OK',str(p))
+            self.assertEqual(replay(p,actual+guard.encode(dict(kind='unknown',id='bad')))['result'],'REFUSE')
+        self.account.write_bytes(actual)
+        self.spend.write_bytes(spend)
+        self.plan=plan
+        self.execute(True)
+        self.assertEqual(self.account.read_bytes(),candidate)
+        self.assertEqual(self.spend.read_bytes(),after_spend)
+        self.execute(True)
+        self.assertEqual(a.read_bytes(),actual)
+        self.assertEqual(s.read_bytes(),spend)
+
+    def refuses(self, text, **kw):
+        with patch.object(guard, 'inventory', deployment), self.assertRaisesRegex(Exception, text):
+            guard.execute(kw.get('state', self.state), kw.get('spend', self.spend), kw.get('plan', self.plan),
+                          apply=kw.get('apply', True), approval=kw.get('approval', approve(self.plan)))
+        self.assertEqual(self.account.read_bytes(), self.a)
+        self.assertEqual(self.spend.read_bytes(), self.s)
+
+    def test_approval_is_bound_and_required_programmatically(self):
+        old = (datetime.now(timezone.utc) - timedelta(hours=25)).isoformat()
+        for bad in (None, '', '   ', 'PR 916', {}, approve(self.plan, decision='  '), approve(self.plan, reviewer='claudecode'),
+                    approve(self.plan, reviewer='codex'), approve(self.plan, reviewer=''), approve(self.plan, reference='ok'),
+                    approve(self.plan, approved_at=old), approve(self.plan, approved_at='2099-01-01T00:00:00+00:00'),
+                    approve(self.plan, approved_at='2026-12-04T00:00:00'), approve(self.plan, pins={}),
+                    approve(self.plan, pins=dict(guard.pins(self.plan), tool_sha256='0' * 64)),
+                    approve(self.plan, pins=dict(guard.pins(self.plan), plan_sha256='0' * 64)),
+                    dict(approve(self.plan), extra=1)):
+            with self.subTest(bad=bad):
+                self.refuses('appro|pin|fields', approval=bad)
+        self.assertNotIn('deployment', inspect.signature(guard.execute).parameters)
+
+    def test_receipt_records_approval_plan_and_pins(self):
+        receipt = self.execute(True)
+        self.assertEqual(receipt['approval']['pins'], guard.pins(self.plan))
+        self.assertEqual(receipt['plan'], self.plan)
+        self.assertEqual(len(receipt['approval']['approval_sha256']), 64)
+
+    def test_approval_expiring_during_scan_refuses_before_write(self):
+        record = approve(self.plan)
+
+        def slow(a, b, state=None):
+            record['approved_at'] = '2020-01-01T00:00:00+00:00'
+            return deployment(a, b)
+        with patch.object(guard, 'inventory', slow), self.assertRaisesRegex(ValueError, 'stale'):
+            guard.execute(self.state, self.spend, self.plan, apply=True, approval=record)
+        self.assertEqual(self.account.read_bytes(), self.a)
+
+    def test_proposal_pin(self):
+        self.refuses('dependency pin', plan=dict(self.plan, proposal_sha256='0' * 64))
+        with patch.object(guard, 'PROPOSAL_SHA', '0' * 64):
+            self.refuses('proposal')
+
+    def test_symlink_lock_contention(self):
+        link = Path(self.tmp.name) / 'alias/05_Analytics/ai_spend'
+        link.mkdir(parents=True)
+        (link / 'ledger.jsonl').symlink_to(self.spend)
+        with self.runner.WriterLock(self.spend.with_name('ledger.jsonl.lock')):
+            self.refuses('writer lock held', spend=link / 'ledger.jsonl')
+            self.refuses('writer lock held')
+        self.assertEqual(list(link.iterdir()), [link / 'ledger.jsonl'])
+        with self.runner.WriterLock(self.state / 'writer.lock'):
+            self.refuses('writer lock held')
+
+    def test_invalid_destinations(self):
+        other = Path(self.tmp.name) / 'other.jsonl'
+        other.write_bytes(self.s)
+        self.refuses('not an ai_spend ledger', spend=other)
+        self.refuses('not an ai_spend ledger|aliases', spend=self.account)
+        self.refuses('No such file', spend=other.with_name('missing'))
+        base = Path(self.tmp.name) / 'hard/05_Analytics/ai_spend'
+        base.mkdir(parents=True)
+        os.link(self.account, base / 'ledger.jsonl')
+        self.refuses('aliases', spend=base / 'ledger.jsonl')
+        (base / 'ledger.jsonl').unlink()
+        os.link(self.spend, base / 'ledger.jsonl')
+        self.refuses('hard-linked')
+        (base / 'ledger.jsonl').unlink()
+        marker = Path(self.tmp.name) / '_desk/state/active-studio.json'
+        marker.parent.mkdir(parents=True)
+        marker.write_text('{"version":1,"github":"owner/studio"}')
+        self.refuses('not the active studio ledger')
+
+
+def real_copies(case):
+    """Explicit snapshots with a hash and freshness manifest; never the live ledgers."""
+    names = [os.environ.get(k) for k in ('J4682_ACCOUNT_SNAPSHOT', 'J4682_SPEND_SNAPSHOT', 'J4682_SNAPSHOT_MANIFEST')]
+    if not all(names):
+        if os.environ.get('J4682_REQUIRE_REAL') == '1':
+            case.fail('production review requires explicit ledger snapshots')
+        case.skipTest('no ledger snapshot supplied; production review must use review_check.py')
+    a, s, m = map(Path, names)
+    manifest = json.loads(m.read_text())
+    case.assertEqual((digest(a.read_bytes()), digest(s.read_bytes())), (manifest['account_sha256'], manifest['spend_sha256']))
+    age = datetime.now(timezone.utc) - datetime.fromisoformat(manifest['captured_at'])
+    case.assertTrue(timedelta(0) <= age < timedelta(hours=6), 'ledger snapshot is stale')
+    return a, s
+
+
+class Export(unittest.TestCase):
+    """009 and 010 must export byte-identically to pinned 013."""
+    KEY = 'HOS:013:P05:08a_wallace_opens_origin:t1'
+
+    def run_all(self, account, spend, repeat=True):
+        results = []
+        for path in READERS:
+            mod = load_runner(path)
+            with tempfile.TemporaryDirectory() as tmp:
+                state, target = Path(tmp) / 'shared', Path(tmp) / 'ledger.jsonl'
+                state.mkdir()
+                (state / 'account.jsonl').write_bytes(account)
+                if spend is not None:
+                    target.write_bytes(spend)
+                try:
+                    with mod.SharedFlowAccounting(state) as acc:
+                        added = acc.export_ai_spend(target, by='test')
+                        again = acc.export_ai_spend(target, by='other') if repeat else 0
+                    self.assertEqual(again, 0, path.name)
+                    results.append((added, target.read_bytes() if target.exists() else b''))
+                except RuntimeError as exc:
+                    results.append(str(exc))
+                    self.assertEqual(target.read_bytes() if target.exists() else None, spend)
+                self.assertEqual((state / 'account.jsonl').read_bytes(), account)
+        self.assertEqual(results[0], results[2], '009 differs from pinned 013')
+        self.assertEqual(results[1], results[2], '010 differs from pinned 013')
+        return results[2]
+
+    def events(self):
+        return [dict(kind='reserve', id='R', cap=900, film='HOS:013'),
+                dict(kind='intent', id=self.KEY, reservation='R', amount=100),
+                dict(kind='charged', id=self.KEY, at='t1', evidence={'ui': {'balances': [4990]}}),
+                dict(kind='session_blocked', id=self.KEY, at='t2', evidence={'checked': True}),
+                dict(kind='intent', id='OK', reservation='R', amount=100),
+                dict(kind='charged', id='OK', at='t3', evidence={'balance': 1})]
+
+    def test_synthetic(self):
+        ev = self.events()
+        account = b''.join(guard.encode(e) for e in ev)
+        added, data = self.run_all(account, None)
+        self.assertEqual(added, 1)
+        self.assertNotIn(self.KEY.encode(), data)
+        self.assertEqual(self.run_all(account, b'')[0], 1)
+        spent = guard.encode(dict(kind='spend', id='flow:spend:' + self.KEY, charge=self.KEY, amount=100, film='HOS:013'))
+        added, data = self.run_all(account, spent)
+        self.assertEqual(added, 2)
+        self.assertIn(b'"amount": -100', data)
+        for fix in (dict(kind='spend', id='x', amount=-100, what='by hand ' + self.KEY),
+                    dict(kind='spend', id='flow:reversal:' + self.KEY, amount=-100, charge=self.KEY)):
+            self.assertEqual(self.run_all(account, spent + guard.encode(fix))[0], 1)
+        no_film = guard.encode(dict(kind='spend', id='flow:spend:' + self.KEY, charge=self.KEY, amount=100))
+        self.assertIn(b'"film": "HOS:013"', self.run_all(account, no_film)[1])
+        half = guard.encode(dict(kind='spend', id='flow:spend:' + self.KEY, charge=self.KEY, amount=50, film='HOS:013'))
+        self.assertEqual(self.run_all(account, half)[0], 1)
+        # A session_blocked charge whose spend row arrived as amount 100 exports once.
+        self.assertEqual(self.run_all(b''.join(guard.encode(e) for e in ev[:3]), None)[0], 2)
+
+    def test_refusals(self):
+        account = b''.join(guard.encode(e) for e in self.events())
+        self.assertIn('unknown', self.run_all(account + guard.encode(dict(kind='future', id='x')), b'')
+                      .replace('unreadable shared Flow ledger; no Create permitted', 'unknown'))
+        self.assertIn('torn', self.run_all(account, b'{"id":"x"}'))
+        self.assertIn('collision', self.run_all(account, guard.encode(dict(id='flow:spend:OK', amount=1))))
+
+    def test_real_copies(self):
+        a, s = real_copies(self)
+        actual, spend = a.read_bytes(), s.read_bytes()
+        self.assertEqual(self.run_all(actual, spend)[0], 0)
+        added, data = self.run_all(actual, None)
+        self.assertGreater(added, 0)
+        self.assertNotIn(self.KEY.encode(), data)
+        self.assertNotIsInstance(self.run_all(actual, b''), str)
+        _, candidate, after = guard.prepare(actual, spend, at='2026-12-04T00:00:00+00:00', by='codex')
+        self.assertEqual(self.run_all(candidate, after)[0], 0)
+        self.assertIsInstance(self.run_all(actual + guard.encode(dict(kind='future', id='x')), spend), str)
+        self.assertEqual((a.read_bytes(), s.read_bytes()), (actual, spend))
+
+    def test_pinned_013(self):
+        self.assertEqual(digest(READERS[2].read_bytes()), guard.RUNNER_SHA)
+
+
+class Tree:
+    def setUp(self):
+        self.tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(self.tmp.cleanup)
+        self.root = Path(self.tmp.name).resolve()
+        self.ledger = guard.encode(dict(kind='reserve', id='R', cap=900, film='HOS:008'))
+
+    def put(self, rel, text):
+        p = self.root / rel
+        p.parent.mkdir(parents=True, exist_ok=True)
+        p.write_text(text) if isinstance(text, str) else p.write_bytes(text)
+        return p
+
+    def scan(self):
+        with patch.object(rd, 'scan_processes', return_value=[]):
+            return rd.inventory(self.ledger, self.ledger, roots=[self.root])
+
+    def classes(self):
+        return {Path(r['path']).name: r['class'] for r in self.scan()['readers']}
+
+
+class Inventory(Tree, unittest.TestCase):
+    def test_hostile_code_never_runs(self):
+        flag = self.root / 'ran'
+        boom = f"open({str(flag)!r},'w').write('x')"
+        good = 'def snapshot(self):\n  return {"liability":0,"pending":False}\n'
+        for i, text in enumerate((
+                f'class SharedFlowAccounting:\n x={boom}\n {good}',
+                f'class SharedFlowAccounting({boom}):\n {good}',
+                f'class SharedFlowAccounting:\n def snapshot(self, a={boom}):\n  return {{}}',
+                f'class SharedFlowAccounting:\n @({boom})\n def snapshot(self):\n  return {{}}',
+                f'class SharedFlowAccounting:\n def snapshot(self):\n  {boom}\n  return {{"liability":0,"pending":False}}',
+                'class SharedFlowAccounting:\n def snapshot(self):\n  return self.path.write_text("x")',
+                'class SharedFlowAccounting:\n def snapshot(self):\n  return ().__class__.__bases__',
+                f'class SharedFlowAccounting:\n def snapshot(self):\n  import os\n  return {{}}',
+                f'if True:\n class SharedFlowAccounting:\n  x={boom}')):
+            self.put(f'h{i}.py', text)
+        self.assertTrue(all(c == 'incompatible_implementation' for c in self.classes().values()))
+        self.assertEqual(len(self.classes()), 9)
+        self.assertFalse(flag.exists())
+
+    def test_exporter_mismatch_is_incompatible(self):
+        old = READERS[0].read_text().replace("('POLICY_REFUSED', 'SESSION_BLOCKED', 'GENERATION_FAILED')", "('POLICY_REFUSED', 'GENERATION_FAILED')")
+        self.put('old.py', old)
+        self.put('new.py', READERS[0].read_bytes())
+        self.assertEqual(self.classes(), {'old.py': 'incompatible_implementation', 'new.py': 'implementation'})
+
+    def test_dynamic_dependency_resolved_hashed_and_refused(self):
+        rel = '02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/hybrid_runner_v02.py'
+        self.put(rel, (REPO / rel).read_bytes())
+        self.assertEqual(self.classes(), {'hybrid_runner_v02.py': 'unresolved'})
+        dep = self.put(str(READERS[2].relative_to(REPO)), READERS[2].read_bytes())
+        report = self.scan()
+        row = next(r for r in report['readers'] if 'hybrid' in r['path'])
+        self.assertEqual((row['class'], row['dependencies'][0]['sha256']), ('dynamic_consumer', guard.RUNNER_SHA))
+        require_compatible(report)
+        dep.write_text(dep.read_text().replace('kind == "session_blocked"', 'kind == "gone"').replace('kind == "reserve"', 'kind == "x"'))
+        self.assertEqual(self.classes()['hybrid_runner_v02.py'], 'incompatible_consumer')
+        with self.assertRaises(ValueError):
+            require_compatible(self.scan())
+
+    def test_tests_are_pinned_by_content_not_name(self):
+        src = (REPO / 'tests/test_flow_policy_refusal.py').read_bytes()
+        self.put('anything.py', src)
+        self.put('test_flow_policy_refusal.py', src + b'\nX = 1\n')
+        self.put('test_new.py', 'def test_a():\n SharedFlowAccounting()\n')
+        self.put('note.py', '# account.jsonl is mentioned\nX = 1\n')
+        self.put('tool.sh', 'cat account.jsonl\n')
+        self.assertEqual(self.classes(), {'anything.py': 'read_only_test', 'test_flow_policy_refusal.py': 'unresolved',
+                                          'test_new.py': 'unresolved', 'note.py': 'reference_only', 'tool.sh': 'unresolved'})
+
+    def test_missing_root_blocks(self):
+        with patch.object(rd, 'scan_processes', return_value=[]):
+            report = rd.inventory(b'', b'', roots=[self.root / 'gone'])
+        self.assertFalse(report['coverage_complete'])
+        with self.assertRaises(ValueError):
+            require_compatible(report)
+
+
+@unittest.skipUnless(shutil.which('lsof'), 'process guard needs lsof (the Mini has it)')
+class ProcessGuard(Tree, unittest.TestCase):
+    """Real subprocesses on a temporary .../flow/shared path."""
+
+    def setUp(self):
+        super().setUp()
+        self.state = self.root / 'state/flow/shared'
+        self.state.mkdir(parents=True)
+        self.runner, proposal = guard.modules()
+        events = [dict(kind='reserve', id='J2241', cap=900, film='HOS:008'),
+                  dict(kind='intent', id=proposal.KEY, reservation='J2241', amount=100),
+                  dict(kind='charged', id=proposal.KEY, evidence={'balance': 12690}), dict(kind='release', id='J2241')]
+        self.a = b''.join(guard.encode(e) for e in events)
+        (self.state / 'account.jsonl').write_bytes(self.a)
+        self.spend = self.put('05_Analytics/ai_spend/ledger.jsonl', guard.encode(dict(
+            kind='spend', pool='flow', id='flow:spend:' + proposal.KEY, charge=proposal.KEY, amount=100, film='HOS:008')))
+        self.s = self.spend.read_bytes()
+        plan, _, _ = guard.prepare(self.a, self.s, at='2026-12-04T00:00:00+00:00', by='codex')
+        self.plan = plan
+        self.planfile = self.put('plan.json', json.dumps(plan))
+        # Only the scan roots are narrowed, to keep the test off the real tree; every gate runs.
+        tree = self.root / 'tree'
+        tree.mkdir()
+        shutil.copy(READERS[2], tree / 'reader.py')
+        self.harness = self.put('harness.py', f"""import sys
+from pathlib import Path
+sys.dont_write_bytecode = True
+sys.path.insert(0, {str(REPO / 'jobs/reviews/J4682')!r})
+import readers
+readers.ROOTS[:] = [Path({str(tree)!r})]
+import guarded_apply
+guarded_apply.main()
+""")
+
+    def cli(self, *extra, shell=False):
+        cmd = [sys.executable, str(self.harness), '--state', str(self.state), '--spend', str(self.spend), '--plan', str(self.planfile), *extra]
+        if shell:
+            import shlex
+            cmd = ['/bin/sh', '-c', shlex.join(cmd) + '; exit $?']
+        return subprocess.run(cmd, capture_output=True, text=True, env=dict(os.environ, HOME=str(self.root)), timeout=90)
+
+    def test_cli_dry_run_and_shell_do_not_self_match(self):
+        for shell in (False, True):
+            out = self.cli(shell=shell)
+            self.assertEqual(out.returncode, 0, out.stderr[-600:])
+            self.assertEqual(json.loads(out.stdout)['mode'], 'dry-run')
+        self.assertEqual((self.state / 'account.jsonl').read_bytes(), self.a)
+        for extra in (['--apply'], ['--apply', '--approval', str(self.put('blank.json', '"  "'))]):
+            self.assertNotEqual(self.cli(*extra).returncode, 0)
+        self.assertEqual((self.state / 'account.jsonl').read_bytes(), self.a)
+
+    def test_cli_apply_records_receipt(self):
+        out = self.cli('--apply', '--approval', str(self.put('ok.json', json.dumps(approve(self.plan)))))
+        self.assertEqual(out.returncode, 0, out.stderr[-600:])
+        self.assertEqual(json.loads(out.stdout)['approval']['reviewer'], 'gemini')
+        self.assertEqual(digest(self.spend.read_bytes()), self.plan['spend_after'])
+
+    def test_real_concurrent_writers_refuse(self):
+        wait = 'import time\nprint("up", flush=True)\ntime.sleep(60)\n'
+        text = 'X = "SharedFlowAccounting"\n' + wait
+        copy = self.put('innocent name.py', text)
+        bare = self.put('innocent', text)
+        named = self.put('_mint_other.py', wait)
+        script = self.put('tool.sh', '# account.jsonl\necho up\nsleep 60\n:\n')
+        holder = self.put('plain.py', f'f = open({str(self.state / "account.jsonl")!r}, "a")\n' + wait)
+        for argv in ([str(copy)], [copy.name], [str(bare)], [str(named)], [str(holder)],
+                     ['-c', '"flow/shared"\n' + wait],
+                     ['-c', '"account.jsonl"\n' + wait, str(REPO / 'jobs/reviews/J4682/readers.py')],
+                     ['/bin/sh', str(script)]):
+            with self.subTest(argv=argv):
+                proc = subprocess.Popen(argv if argv[0] == '/bin/sh' else [sys.executable, *argv], cwd=self.root, stdout=subprocess.PIPE, text=True, start_new_session=True)
+                try:
+                    proc.stdout.readline()
+                    out = self.cli()
+                    self.assertNotEqual(out.returncode, 0)
+                    self.assertIn('possible active writer', out.stderr)
+                finally:
+                    os.killpg(proc.pid, signal.SIGKILL)
+                    proc.wait()
+                    proc.stdout.close()
+        self.assertEqual((self.state / 'account.jsonl').read_bytes(), self.a)
+
+
+if __name__=='__main__': unittest.main()
