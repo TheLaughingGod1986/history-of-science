@@ -328,7 +328,49 @@ class Export(unittest.TestCase):
         self.assertEqual((a.read_bytes(), s.read_bytes()), (actual, spend))
 
     def test_pinned_013(self):
-        self.assertEqual(digest(READERS[2].read_bytes()), guard.RUNNER_SHA)
+        # J4845: the reviewed runner is frozen beside the tool; the live 013 runner may take
+        # still-control fixes only while its accounting code stays identical.
+        self.assertEqual(digest(guard.RUNNER.read_bytes()), guard.RUNNER_SHA)
+        self.assertEqual(guard.LIVE_RUNNER.resolve(), READERS[2].resolve())
+        self.assertEqual(guard.accounting_surface(READERS[2].read_bytes()),
+                         guard.accounting_surface(guard.RUNNER.read_bytes()))
+
+class RunnerPin(unittest.TestCase):
+    """J4845: frozen reviewed runner vs live 013 runner."""
+    setUp = Correction.setUp
+
+    def _swap(self, attr, data):
+        tmp = Path(self.tmp.name) / f'swap_{attr}.py'
+        tmp.write_bytes(data)
+        return patch.object(guard, attr, tmp)
+
+    def test_frozen_runner_change_refuses(self):
+        with self._swap('RUNNER', guard.RUNNER.read_bytes() + b'\n'):
+            with self.assertRaisesRegex(ValueError, 'pinned 013 runner changed'):
+                guard.modules()
+
+    def test_live_runner_accounting_drift_refuses(self):
+        live = READERS[2].read_bytes()
+        for old, new in ((b'kind == "session_blocked"', b'kind == "gone"'),
+                         (b'def now_iso()', b'def now_iso(_=0)'),
+                         (b'class WriterLock', b'class WriterLock(object)')):
+            self.assertIn(old, live)
+            with self.subTest(old=old), self._swap('LIVE_RUNNER', live.replace(old, new, 1)):
+                with self.assertRaisesRegex(ValueError, 'accounting differs'):
+                    guard.modules()
+        with self._swap('LIVE_RUNNER', live + b'\nSTILL_UI_ONLY = 1\n'):
+            guard.modules()  # a change outside the accounting code is allowed
+
+    def test_plan_and_approval_bind_live_runner(self):
+        plan, _, _ = guard.prepare(self.a, self.s, at='2026-12-04T00:00:00+00:00', by='codex')
+        self.assertEqual(plan['live_runner_sha256'], digest(READERS[2].read_bytes()))
+        self.assertEqual(guard.pins(plan)['live_runner_sha256'], plan['live_runner_sha256'])
+        approval = approve(plan)
+        with self._swap('LIVE_RUNNER', READERS[2].read_bytes() + b'\nSTILL_UI_ONLY = 1\n'):
+            with self.assertRaisesRegex(ValueError, 'does not pin'):
+                guard.check_approval(approval, plan)
+            with self.assertRaisesRegex(ValueError, 'dependency pin changed'):
+                guard.execute(self.state, self.spend, plan)
 
 
 class Tree:
@@ -385,7 +427,9 @@ class Inventory(Tree, unittest.TestCase):
         dep = self.put(str(READERS[2].relative_to(REPO)), READERS[2].read_bytes())
         report = self.scan()
         row = next(r for r in report['readers'] if 'hybrid' in r['path'])
-        self.assertEqual((row['class'], row['dependencies'][0]['sha256']), ('dynamic_consumer', guard.RUNNER_SHA))
+        # J4845: the dependency hash recorded is that of the live runner actually resolved.
+        self.assertEqual((row['class'], row['dependencies'][0]['sha256']),
+                         ('dynamic_consumer', digest(READERS[2].read_bytes())))
         require_compatible(report)
         dep.write_text(dep.read_text().replace('kind == "session_blocked"', 'kind == "gone"').replace('kind == "reserve"', 'kind == "x"'))
         self.assertEqual(self.classes()['hybrid_runner_v02.py'], 'incompatible_consumer')

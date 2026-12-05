@@ -4,6 +4,7 @@ Never deploy/apply from this producer job. A later independent approval must pin
 this tool, its runner, proposal, deployment inventory, and exact transition plan.
 """
 import argparse
+import ast
 import copy
 import importlib.util
 import json
@@ -15,8 +16,15 @@ from pathlib import Path
 from readers import REGISTRY, digest, inventory, require_compatible
 
 REPO = Path(__file__).resolve().parents[3]
-RUNNER = REPO / '02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/_mint_flow_v01_pass1.py'
+# J4845: the reviewed 013 runner is frozen byte-for-byte beside this tool, so later
+# still-control fixes to the live runner (HOS PR 928) cannot silently change it.
+RUNNER = Path(__file__).resolve().parent / 'pinned/runner_013_b1ad0a55.py'
 RUNNER_SHA = 'b1ad0a558f6bffeb366e9f6a6efe75548426e27e68f78b915c0fb5a4fe1466f0'
+# The live runner still writes the shared ledger, so its accounting code must equal the
+# frozen copy's exactly; any difference refuses. Its whole-file hash is also pinned per plan.
+LIVE_RUNNER = REPO / '02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/_mint_flow_v01_pass1.py'
+ACCOUNTING_NAMES = ('SharedFlowAccounting', 'WriterLock', 'now_iso', 'require_active_spend_destination',
+                    'GENERATION_FAILED_EVIDENCE')
 PROPOSAL = REPO / 'jobs/reviews/J4656/proposal.py'
 PROPOSAL_SHA = 'f8b8d51599c6c883bab9af50b39052ee402ddd2b367515c8047488d24534e185'
 PRODUCERS = {'codex', 'claudecode'}
@@ -34,9 +42,46 @@ def load(path, name):
     return mod
 
 
+def accounting_surface(source):
+    """AST of the named accounting code and every module-level name it reaches, nothing executed."""
+    tree = ast.parse(source)
+    defs = {}
+    for node in tree.body:
+        if isinstance(node, (ast.FunctionDef, ast.AsyncFunctionDef, ast.ClassDef)):
+            names = [node.name]
+        elif isinstance(node, (ast.Assign, ast.AnnAssign)):
+            targets = node.targets if isinstance(node, ast.Assign) else [node.target]
+            names = [n.id for t in targets for n in ast.walk(t) if isinstance(n, ast.Name)]
+        elif isinstance(node, (ast.Import, ast.ImportFrom)):
+            names = [(a.asname or a.name).split('.')[0] for a in node.names]
+        else:
+            continue
+        for name in names:
+            if name in defs:
+                raise ValueError(f'013 runner redefines {name} at module level')
+            defs[name] = node
+    todo, seen = list(ACCOUNTING_NAMES), {}
+    while todo:
+        name = todo.pop()
+        if name in seen or name not in defs:
+            if name in ACCOUNTING_NAMES and name not in defs:
+                raise ValueError(f'013 runner lacks {name}')
+            continue
+        seen[name] = ast.dump(defs[name])
+        todo.extend(n.id for n in ast.walk(defs[name]) if isinstance(n, ast.Name))
+    return seen
+
+
+def live_runner_sha():
+    return digest(LIVE_RUNNER.read_bytes())
+
+
 def modules():
-    if digest(RUNNER.read_bytes()) != RUNNER_SHA:
+    frozen = RUNNER.read_bytes()
+    if digest(frozen) != RUNNER_SHA:
         raise ValueError('pinned 013 runner changed')
+    if accounting_surface(LIVE_RUNNER.read_bytes()) != accounting_surface(frozen):
+        raise ValueError('live 013 runner accounting differs from the pinned runner')
     if digest(PROPOSAL.read_bytes()) != PROPOSAL_SHA:
         raise ValueError('pinned spend proposal changed')
     return load(RUNNER, 'j4682_runner'), load(PROPOSAL, 'j4682_proposal')
@@ -76,7 +121,7 @@ def prepare(account_bytes, spend_bytes, *, at, by):
     plan = dict(account_before=digest(account_bytes), account_after=digest(account_after),
                 spend_before=digest(spend_bytes), spend_after=digest(spend_after),
                 event=event, correction=correction, runner_sha256=RUNNER_SHA,
-                proposal_sha256=PROPOSAL_SHA)
+                live_runner_sha256=live_runner_sha(), proposal_sha256=PROPOSAL_SHA)
     return plan, account_after, spend_after
 
 
@@ -86,6 +131,7 @@ def pins(plan):
     return dict(tool_sha256=digest(Path(__file__).resolve().read_bytes()),
                 readers_sha256=digest((here / 'readers.py').read_bytes()),
                 registry_sha256=digest(REGISTRY.read_bytes()), runner_sha256=RUNNER_SHA,
+                live_runner_sha256=live_runner_sha(),
                 proposal_sha256=PROPOSAL_SHA,
                 plan_sha256=digest(json.dumps(plan, sort_keys=True).encode()))
 
@@ -146,7 +192,8 @@ def append_exact(path, data):
 
 def execute(state, spend, plan, *, apply=False, approval=None):
     runner, proposal = modules()
-    if plan['runner_sha256'] != RUNNER_SHA or plan['proposal_sha256'] != PROPOSAL_SHA:
+    if (plan['runner_sha256'] != RUNNER_SHA or plan['proposal_sha256'] != PROPOSAL_SHA
+            or plan.get('live_runner_sha256') != live_runner_sha()):
         raise ValueError('dependency pin changed')
     approved = check_approval(approval, plan) if apply else None
     state, spend, spend_lock = resolve_targets(runner, state, spend)
