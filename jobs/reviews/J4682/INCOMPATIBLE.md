@@ -1,0 +1,51 @@
+# J4688 blocking account consumers
+
+Nothing was deleted, patched or disabled. Every row blocks the guarded apply until a Chief ruling. Grouped by class, file and SHA-256; each path is in INVENTORY.json.
+
+- incompatible_consumer: _mint_flow_r1_r6_plates_j2271.py (32 copies) f836d8d3c2f6f793: unknown shared Flow event 'session_blocked'
+- incompatible_consumer: _mint_flow_v01_retake1.py (22 copies) f6aa88161f7aae89: export_ai_spend lacks the 013 session_blocked skip and reversal; unknown shared Flow event 'generation_failed'
+- incompatible_consumer: _mint_flow_v01_retake2.py (12 copies) 4069abbb6d737c19: export_ai_spend lacks the 013 session_blocked skip and reversal; unknown shared Flow event 'generation_failed'
+- incompatible_consumer: _mint_flow_v01_retake3.py (1 copies) 18a949a0e232ef18: export_ai_spend lacks the 013 session_blocked skip and reversal; unknown shared Flow event 'generation_failed'
+- incompatible_consumer: _mint_flow_v01_retake3.py (9 copies) 53961d66d4978d74: export_ai_spend lacks the 013 session_blocked skip and reversal; unknown shared Flow event 'generation_failed'
+- incompatible_consumer: _mint_flow_v01_retake3.py (1 copies) ff7a7b680b379683: export_ai_spend lacks the 013 session_blocked skip and reversal; unknown shared Flow event 'generation_failed'
+- incompatible_consumer: _mint_j2241_retakes.py (32 copies) 983585335ae538df: unknown shared Flow event 'session_blocked'
+- incompatible_consumer: hybrid_runner_v01.py (1 copies) 14f0a7e8538b72f9: export_ai_spend lacks the 013 session_blocked skip and reversal; unknown shared Flow event 'generation_failed'
+- incompatible_consumer: hybrid_runner_v02.py (1 copies) be8f70d837da0fc5: export_ai_spend lacks the 013 session_blocked skip and reversal; unknown shared Flow event 'generation_failed'
+- incompatible_consumer: runner.py (31 copies) 9f9ed98a394647ba: unknown shared Flow event 'session_blocked'
+- incompatible_implementation: _mint_flow_twelve_plates_j2268.py (26 copies) 2ef04b6f201715ce: unknown shared Flow event 'session_blocked'
+- incompatible_implementation: _mint_flow_twelve_plates_j2268.py (1 copies) 32c0ef6b477f283b: export_ai_spend lacks the 013 session_blocked skip and reversal
+- incompatible_implementation: _mint_flow_twelve_plates_j2268.py (3 copies) 3cf175d44601f693: unknown shared Flow event 'session_blocked'
+- incompatible_implementation: _mint_flow_twelve_plates_j2268.py (2 copies) 776d34c63eb06348: unknown shared Flow event 'session_blocked'
+- incompatible_implementation: _mint_flow_twelve_plates_j2268.py (1 copies) a36a52d147aa9943: unknown shared Flow event 'session_blocked'
+- incompatible_implementation: _mint_flow_v01_pass1.py (1 copies) 479f44b84e88ddc9: unknown shared Flow event 'session_blocked'
+- incompatible_implementation: _mint_flow_v01_pass1.py (27 copies) 5ed943a0341c2952: export_ai_spend lacks the 013 session_blocked skip and reversal
+- incompatible_implementation: _mint_flow_v01_pass1.py (3 copies) a6c06e9209103a26: unknown shared Flow event 'session_blocked'
+- incompatible_implementation: _mint_flow_v05_tranche2.py (2 copies) 07a813b7f14a372f: unknown shared Flow event 'session_blocked'
+- incompatible_implementation: _mint_flow_v05_tranche2.py (1 copies) 34015743fe16de25: export_ai_spend lacks the 013 session_blocked skip and reversal
+- incompatible_implementation: _mint_flow_v05_tranche2.py (26 copies) 41eea288cb035099: unknown shared Flow event 'session_blocked'
+- incompatible_implementation: _mint_flow_v05_tranche2.py (1 copies) 4915c97debb8828a: unknown shared Flow event 'session_blocked'
+- incompatible_implementation: _mint_flow_v05_tranche2.py (3 copies) 649a0a2a0495a46e: unknown shared Flow event 'session_blocked'
+- incompatible_implementation: old011runner.py (1 copies) 0a30ce9a42d98ca5: export_ai_spend lacks the 013 session_blocked skip and reversal
+- unresolved: J2033-codex-probe.py (1 copies) e31d2e53f637cb40: consumer not in the hash-pinned registry
+- unresolved: J2033-verify-completion.py (1 copies) 80128311901df50f: consumer not in the hash-pinned registry
+- unresolved: J2269_live_read.py (1 copies) 5c3c9e452982552e: consumer not in the hash-pinned registry
+- unresolved: J2270_live_read.py (1 copies) 53af2039fd1ecd35: consumer not in the hash-pinned registry
+- unresolved: J4546_live_fixed.py (1 copies) d58c56be2a40597e: consumer not in the hash-pinned registry
+- unresolved: J4546_newtests.py (1 copies) 74778018834e6536: consumer not in the hash-pinned registry
+- unresolved: J4546_overlay.py (1 copies) 55a6ae97139bc9cf: consumer not in the hash-pinned registry
+- unresolved: J4546_probe.py (1 copies) b74a8211d9a308df: consumer not in the hash-pinned registry
+- unresolved: J4660_apply.py (1 copies) 13ae41cacf3e42a0: consumer not in the hash-pinned registry
+- unresolved: _mint_hos_009_thumbs_flow_v01.py (30 copies) fbb0ed2a691e2091: consumer not in the hash-pinned registry
+- unresolved: audit.py (7 copies) cc113b713f5352db: consumer not in the hash-pinned registry
+- unresolved: guarded_apply.py (1 copies) bd5b720d814e49c1: consumer not in the hash-pinned registry
+- unresolved: j2575_t2.py (1 copies) 06fa96a030938205: consumer not in the hash-pinned registry
+- unresolved: j2589_t3.py (1 copies) 41c32337e3944bfd: consumer not in the hash-pinned registry
+- unresolved: j2598_t4.py (1 copies) 9f9ed98a394647ba: dependency missing: 02_Video-Projects/009_The-Falling-Moon-Gravity/07_Edit-Project/_mint_flow_v05_tranche2.py
+- unresolved: j4518_run_test.py (1 copies) b3eb1cf6708be690: consumer not in the hash-pinned registry
+- unresolved: j4518_tests.py (1 copies) 101d1a8e5ecfbf5a: consumer not in the hash-pinned registry
+- unresolved: j4638_edit.py (1 copies) eefbbb4efb5c267f: consumer not in the hash-pinned registry
+- unresolved: j4659_probe.py (1 copies) fa156316f020064f: consumer not in the hash-pinned registry
+- unresolved: preflight_j2915.py (1 copies) 29ab85483426cec5: consumer not in the hash-pinned registry
+- unresolved: readers.py (1 copies) 640409e87a5efb8f: consumer not in the hash-pinned registry
+- unresolved: reconcile_chained.py (32 copies) 4b36a66c51e150ff: consumer not in the hash-pinned registry
+- unresolved: resume_t2.py (1 copies) ebee4fb7aa4d8570: consumer not in the hash-pinned registry
