@@ -42,6 +42,7 @@ import re
 import shlex
 import subprocess
 import sys
+import time
 import uuid
 from dataclasses import dataclass
 from datetime import datetime, timezone
@@ -2550,6 +2551,8 @@ STILL_EVIDENCE_JS = r"""(expected) => {
       !e.disabled && e.getAttribute('aria-disabled') !== 'true')
     .map(e => (e.innerText || '').trim().replace(/\s+/g, ' ')
       .replace(/\s+arrow_drop_down$/, '').replace(/^🍌\s+/, ''));
+  // J4806 H1: exactly one aspect trigger; duplicates or malformed labels refuse.
+  const aspectTriggers = allButtons.filter(e => /^Aspect ratio:/.test(e.getAttribute('aria-label') || ''));
   const knownStillModels = new Set(['Nano Banana 2', 'Nano Banana 2.1']);
   const models = modelButtons.some(t => !knownStillModels.has(t))
     ? []
@@ -2580,9 +2583,10 @@ STILL_EVIDENCE_JS = r"""(expected) => {
     qualities: selected.filter(t => /^(Low|Medium|High)$/.test(t)),
     unknown_controls: checkedRadios.filter(t => !knownRadios.has(t)),
     aspects: unique([...selected.map(t => aspectMap[t]).filter(Boolean),
-      ...allButtons.filter(e => (e.getAttribute('aria-label') || '').startsWith('Aspect ratio: '))
-        .map(e => {
-          const label = e.getAttribute('aria-label').replace('Aspect ratio: ', '');
+      ...(aspectTriggers.length > 1 ? ['DUPLICATE'] : []),
+      ...aspectTriggers.map(e => {
+          const raw = e.getAttribute('aria-label');
+          const label = raw.startsWith('Aspect ratio: ') ? raw.slice('Aspect ratio: '.length) : null;
           const value = text(e).replace(/\s+arrow_drop_down$/, '');
           return !e.disabled && e.getAttribute('aria-disabled') !== 'true' && label === value
             ? (aspectMap[value] || 'UNKNOWN') : 'UNKNOWN';
@@ -2612,41 +2616,82 @@ STILL_EVIDENCE_JS = r"""(expected) => {
 }"""
 
 
-def _read_and_validate_live_still_evidence(page, *, balance: int | None = None,
-                                           open_overlay: bool = False) -> tuple[dict, dict]:
-    raw = page.evaluate(STILL_EVIDENCE_JS, None)
-    if open_overlay and isinstance(raw, dict):
-        # Account and Settings can coexist when opened through their own triggers.
-        # Never copy earlier entitlement/balance into the settings snapshot.
-        if not raw.get("ultra") or not raw.get("balances"):
-            opened = page.evaluate(
-                """() => {
-                  const nodes = [...document.querySelectorAll('[aria-label="Account details"]')]
-                    .filter(e => { const r=e.getBoundingClientRect(); return r.width>0 && r.height>0; });
-                  if (nodes.length !== 1) return false;
-                  nodes[0].click(); return true;
-                }""", None)
-            if not opened:
-                raise GuardError("live still account panel unavailable")
-            page.wait_for_timeout(600)
-        _open_settings_trigger_if_needed(page)
+# J4806 defect 1: the Account details overlay mounts a full-viewport CDK backdrop over
+# Start generation, so entitlement and still settings are read in two fresh steps:
+# Account only (ULTRA, account, balance) -> close and prove no backdrop -> Settings only.
+STILL_ENTITLEMENT_MAX_AGE_S = 30.0
+
+OPEN_ACCOUNT_ONLY_JS = r"""() => {
+  const visible = e => { const r = e.getBoundingClientRect(); const s = getComputedStyle(e);
+    return r.width > 0 && r.height > 0 && s.visibility !== 'hidden' && s.display !== 'none'; };
+  const nodes = [...document.querySelectorAll('[aria-label="Account details"]')].filter(visible);
+  if (nodes.length !== 1 || nodes[0].disabled || nodes[0].getAttribute('aria-disabled') === 'true') return false;
+  nodes[0].click(); return true;
+}"""
+
+OVERLAY_STATE_JS = r"""() => {
+  const visible = e => { const r = e.getBoundingClientRect(); const s = getComputedStyle(e);
+    return r.width > 0 && r.height > 0 && s.visibility !== 'hidden' && s.display !== 'none'; };
+  return {
+    backdrops: [...document.querySelectorAll('.cdk-overlay-backdrop')].filter(visible).length,
+    settings: [...document.querySelectorAll('button[aria-label="Select model family"]')].filter(visible).length
+  };
+}"""
+
+_STILL_EVIDENCE_KEYS = {
+    "host",
+    "models",
+    "outputs",
+    "aspects",
+    "accounts",
+    "prices",
+    "balances",
+    "ultra",
+    "create_count",
+    "qualities",
+    "unknown_controls",
+}
+
+
+def _overlay_state(page) -> dict:
+    state = page.evaluate(OVERLAY_STATE_JS, None)
+    if (not isinstance(state, dict) or set(state) != {"backdrops", "settings"}
+            or any(type(state[k]) is not int or state[k] < 0 for k in state)):
+        raise GuardError("live Flow overlay state is ambiguous")
+    return state
+
+
+def _read_still_entitlement(page) -> dict:
+    """Fresh Account-only read: verified account, ULTRA and one balance; then close it."""
+    _close_flow_overlays(page)
+    if _overlay_state(page) != {"backdrops": 0, "settings": 0}:
+        raise GuardError("Flow overlays did not close before the account read")
+    if page.evaluate(OPEN_ACCOUNT_ONLY_JS, None) is not True:
+        raise GuardError("live still account panel unavailable")
+    try:
+        page.wait_for_timeout(600)
         raw = page.evaluate(STILL_EVIDENCE_JS, None)
+        if not isinstance(raw, dict) or set(raw) != _STILL_EVIDENCE_KEYS:
+            raise GuardError("unknown live Flow account evidence schema")
+        if raw.get("host") != FLOW_HOST or raw.get("ultra") is not True:
+            raise GuardError("live Flow host or ULTRA entitlement is missing or changed")
+        digest = verify_account_list(raw.get("accounts"))
+        balances = raw.get("balances")
+        if not isinstance(balances, list) or len(balances) != 1 or type(balances[0]) is not int or balances[0] < 0:
+            raise GuardError("live Flow balance is missing or ambiguous")
+        read_at = now_iso()
+        mono = time.monotonic()
+    finally:
+        _close_flow_overlays(page)
+    if _overlay_state(page)["backdrops"] != 0:
+        raise GuardError("Account overlay backdrop still covers Flow after closing")
+    return dict(account_sha256=digest, ultra=True, balance=balances[0], read_at=read_at, monotonic=mono)
+
+
+def _validate_still_raw(raw, *, balance: int | None, entitlement: dict | None) -> tuple[dict, dict]:
     if not isinstance(raw, dict):
         raise GuardError("live Flow still evidence is not an object")
-    expected_keys = {
-        "host",
-        "models",
-        "outputs",
-        "aspects",
-        "accounts",
-        "prices",
-        "balances",
-        "ultra",
-        "create_count",
-        "qualities",
-        "unknown_controls",
-    }
-    if set(raw) != expected_keys:
+    if set(raw) != _STILL_EVIDENCE_KEYS:
         raise GuardError("unknown live Flow still evidence schema")
     account_digest = verify_account_list(raw.get("accounts"))
     required = dict(
@@ -2657,13 +2702,46 @@ def _read_and_validate_live_still_evidence(page, *, balance: int | None = None,
         qualities=[REQUIRED_STILL_QUALITY],
         unknown_controls=[],
         prices=["Generating will use 0 credits"],
-        ultra=True,
         create_count=1,
     )
+    if entitlement is None:
+        # Legacy single snapshot (Account + Settings together): ULTRA must be in it.
+        required["ultra"] = True
+    elif type(raw.get("ultra")) is not bool:
+        raise GuardError("live Flow still entitlement field is ambiguous")
     if any(raw.get(k) != v for k, v in required.items()):
         raise GuardError("live Flow still selected controls/entitlement/zero-price are missing or changed")
+    if entitlement is not None:
+        if (not isinstance(entitlement, dict) or entitlement.get("ultra") is not True
+                or entitlement.get("account_sha256") != account_digest
+                or type(entitlement.get("balance")) is not int):
+            raise GuardError("fresh account/ULTRA read does not match the still settings read")
+        age = time.monotonic() - entitlement.get("monotonic", float("-inf"))
+        if not (0 <= age <= STILL_ENTITLEMENT_MAX_AGE_S):
+            raise GuardError("account/ULTRA read is stale for this still settings read")
+        if balance is not None and balance != entitlement["balance"]:
+            raise GuardError("live Flow balance is missing or ambiguous")
+        balance = entitlement["balance"]
     balances = _resolve_evidence_balances(raw, balance)
-    return raw, _scrub_evidence_accounts(raw, balances, account_digest)
+    clean = _scrub_evidence_accounts(raw, balances, account_digest)
+    if entitlement is not None:
+        clean["ultra"] = True
+        clean["entitlement_read_at"] = entitlement["read_at"]
+        clean["settings_read_at"] = now_iso()
+        clean["settings_snapshot_ultra"] = raw["ultra"]
+    return raw, clean
+
+
+def _read_and_validate_live_still_evidence(page, *, balance: int | None = None,
+                                           open_overlay: bool = False) -> tuple[dict, dict]:
+    if not open_overlay:
+        return _validate_still_raw(page.evaluate(STILL_EVIDENCE_JS, None), balance=balance, entitlement=None)
+    entitlement = _read_still_entitlement(page)
+    if not _open_settings_trigger_if_needed(page):
+        raise GuardError("missing still settings popover")
+    if _overlay_state(page) != {"backdrops": 0, "settings": 1}:
+        raise GuardError("still settings popover missing, duplicated or obstructed by a backdrop")
+    return _validate_still_raw(page.evaluate(STILL_EVIDENCE_JS, None), balance=balance, entitlement=entitlement)
 
 
 def read_live_still_evidence(page, *, balance: int | None = None, open_overlay: bool = False) -> dict:
@@ -2676,9 +2754,14 @@ def guarded_still_create(page, accounting: SharedFlowAccounting, *, reservation:
                          balance: int | None = None) -> dict:
     accounting._assert_held()
     state = accounting.snapshot()
-    raw, evidence = _read_and_validate_live_still_evidence(page, balance=balance)
+    # Always the two-step fresh read: Account closed (no backdrop) before Settings-only.
+    raw, evidence = _read_and_validate_live_still_evidence(page, balance=balance, open_overlay=True)
     if state["pending"] or evidence["balances"][0] - state["liability"] < floor:
         raise GuardError("pending charge or insufficient shared Flow headroom for still")
+    # Synchronous drift/obstruction check before any durable write, so a refusal leaves no record.
+    precheck = page.evaluate(STILL_EVIDENCE_JS, raw)
+    if not isinstance(precheck, dict) or precheck.get("ready") is not True:
+        raise GuardError("live UI drift or Create obstruction before still Create; no submission")
     record = dict(
         read_at=now_iso(),
         row_id=row.row_id,
