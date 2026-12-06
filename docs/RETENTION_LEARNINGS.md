@@ -85,8 +85,9 @@ Analytics CTR / APV / retention curves **not pulled** this night (vidIQ credits 
 
 | Date | Source | Note |
 |------|--------|------|
-| 2026-11-05 | Chief h47, J2204 | HOS-2026-11-E2: proof-first first 30 seconds on longs 008–010. Build rule in AGENTS.md → *Teach on screen*. Readouts 3 Dec 2026 and 3 Jan 2027. Locked VO and first-minute milestones unchanged. |
-| 2026-11-05 | Chief h47, J2203 | HOS-2026-11-E1: anomaly-first opens on the six Test B Shorts for films 008–010. Build rules in `.cursor/rules/hos-build-shorts.mdc`. Readout 3 Dec 2026. J1004 word lock unchanged. |
+| 2026-12-01 | Acting Chief gemini, J4272 → J4278 | E-HOS-12-3 / R2: HOS-2026-11-E1 and HOS-2026-11-E2 readouts move from 3 Dec 2026 to 3 Jan 2027 (`2027-01-03`). Build rules, pass/stop criteria and 008–010 scope unchanged; 010 airs 4 Feb 2027 (J3734); the E2 readout first checks on-screen treatment fidelity (008 `YqCWYlv_LCY` missed E2's on-screen gates, J4038). |
+| 2026-11-05 | Chief h47, J2204 | HOS-2026-11-E2: proof-first first 30 seconds on longs 008–010. Build rule in AGENTS.md → *Teach on screen*. Readout 3 Jan 2027 (moved from 3 Dec 2026 by E-HOS-12-3 / R2, J4278). Locked VO and first-minute milestones unchanged. |
+| 2026-11-05 | Chief h47, J2203 | HOS-2026-11-E1: anomaly-first opens on the six Test B Shorts for films 008–010. Build rules in `.cursor/rules/hos-build-shorts.mdc`. Readout 3 Jan 2027 (moved from 3 Dec 2026 by E-HOS-12-3 / R2, J4278). J1004 word lock unchanged. |
 | 2026-08-25 | vidIQ stats + RSS + scrape | 4 subs / 949 views; Shorts>>longs; title formula confirmed; indexes stale |
 | 2026-08-04 | Studio + vidIQ early | Seeded opening-cliff + **22–30s** package rule |
 | 2026-08-04 | diagnose helper | Sample: “First Alien Clue” 44s / stayed 20.4% → WEAK OPEN + length pad |
