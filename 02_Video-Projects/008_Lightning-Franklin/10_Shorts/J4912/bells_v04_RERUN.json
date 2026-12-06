@@ -1,0 +1,97 @@
+{
+ "sfx": {
+  "command": [
+   "/opt/homebrew/opt/python@3.14/bin/python3.14",
+   "/Users/benjaminoats/YouTube/orbit-with-ben/scripts/sfx_kit.py",
+   "level",
+   "--vo",
+   "/Volumes/MiniWork/scratch/J4912/bells_v04/stems/vo.wav",
+   "--sfx",
+   "/Volumes/MiniWork/scratch/J4912/bells_v04/stems/sfx.wav",
+   "--bed",
+   "/Volumes/MiniWork/scratch/J4912/bells_v04/stems/bed.wav",
+   "--minutes",
+   "0.267",
+   "--out",
+   "/Volumes/MiniWork/scratch/J4912/bells_v04/rq/sfx.json"
+  ],
+  "exit": 0,
+  "output": "SFX level PASS: VO -19.3 LUFS, SFX -48.9 LUFS, 1 hits\n"
+ },
+ "open": {
+  "command": [
+   "/opt/homebrew/opt/python@3.14/bin/python3.14",
+   "/Users/benjaminoats/YouTube/History Of Science/00_Brand/Channel-Setup/tools/gate_shorts_open.py",
+   "check",
+   "/Volumes/MiniWork/scratch/J4912/bells_v04/hos_008_s05_franklins_bells_v04.mp4",
+   "--air-date",
+   "2026-12-06",
+   "--sheet-dir",
+   "/Volumes/MiniWork/scratch/J4912/bells_v04/rq",
+   "--meta",
+   "/Volumes/MiniWork/scratch/J4912/bells_v04/hos_008_s05_franklins_bells_v04_meta.json",
+   "--script",
+   "/Volumes/MiniWork/scratch/J4912/bells_v04/qa/spoken.txt",
+   "--vo",
+   "/Volumes/MiniWork/scratch/J4912/bells_v04/stems/vo.wav"
+  ],
+  "exit": 0,
+  "output": "PASS  hos_008_s05_franklins_bells_v04.mp4  dur=16.03s  audio=-17.4dB  motion=12.74  f0diff=2.19  cut1=2.2s  vo_onset=0.04s  tail_gap=1.07s  vo_src=/Volumes/MiniWork/scratch/J4912/bells_v04/stems/vo.wav  dhash=8ecaccc848487210\n   full-bleed 0.00s  fills the frame  sharp above/middle/below=0.065/0.6/0.613  detail top/centre/bottom=24.59/6.77/4.39  spread top/bottom=45.88/19.39\n   full-bleed 0.25s  fills the frame  sharp above/middle/below=0.063/0.611/0.601  detail top/centre/bottom=24.55/6.73/4.35  spread top/bottom=45.32/19.93\n   full-bleed 0.50s  fills the frame  sharp above/middle/below=0.063/0.622/0.614  detail top/centre/bottom=24.19/7.02/4.22  spread top/bottom=42.1/18.61\n   full-bleed whole Short  0/16 frames padded at one a second, 0/32 at two a second  padded stretches: none  no end card named in meta\n   sheet /Volumes/MiniWork/scratch/J4912/bells_v04/rq/hos_008_s05_franklins_bells_v04_open_sheet.jpg\n"
+ },
+ "picture": {
+  "command": [
+   "/opt/homebrew/opt/python@3.14/bin/python3.14",
+   "/Users/benjaminoats/YouTube/History Of Science/scripts/picture_qa.py",
+   "/Volumes/MiniWork/scratch/J4912/bells_v04/hos_008_s05_franklins_bells_v04.mp4",
+   "--cuts",
+   "/Volumes/MiniWork/scratch/J4912/bells_v04/qa/cuts.json",
+   "--pool",
+   "/Volumes/MiniWork/scratch/J4912/bells_v04/qa/pool.json",
+   "--out-dir",
+   "/Volumes/MiniWork/scratch/J4912/bells_v04/rq/picture",
+   "--terminal-loop",
+   "/Volumes/MiniWork/scratch/J4912/bells_v04/qa/terminal_loop.json"
+  ],
+  "exit": 0,
+  "output": "WARN   0:01 row bells_1 /Volumes/data/mac-mini-archive/YouTube/History Of Science/02_Video-Projects/008_Lightning-Franklin/04_Generated-Clips/part05/raw/v01/01_house_rod_t1.mp4: sharpness: upscaled 2.35x, may look soft\nWARN   0:04 row bells_2 /Volumes/data/mac-mini-archive/YouTube/History Of Science/02_Video-Projects/008_Lightning-Franklin/04_Generated-Clips/part05/raw/v01/06_rod_fitting_t1.mp4: sharpness: upscaled 2.35x, may look soft\nWARN   0:08 row bells_3 /Volumes/data/mac-mini-archive/YouTube/History Of Science/02_Video-Projects/008_Lightning-Franklin/04_Generated-Clips/part05/raw/v01/02_wire_bells_t1.mp4: sharpness: upscaled 2.35x, may look soft; low detail: edge density 0.0242 < film p5 0.0265\nWARN   0:12 row bells_4 /Volumes/data/mac-mini-archive/YouTube/History Of Science/02_Video-Projects/008_Lightning-Franklin/04_Generated-Clips/part04/raw/v01/17_roofs_storm_t1.mp4: sharpness: upscaled 2.35x, may look soft\nWARN   0:14 row bells_5 /Volumes/data/mac-mini-archive/YouTube/History Of Science/02_Video-Projects/008_Lightning-Franklin/04_Generated-Clips/part05/raw/v01/03_bells_ring_t1.mp4: sharpness: upscaled 2.35x, may look soft\nWARN   0:16 row bells_6 /Volumes/data/mac-mini-archive/YouTube/History Of Science/02_Video-Projects/008_Lightning-Franklin/04_Generated-Clips/part05/raw/v01/01_house_rod_t1.mp4: sharpness: upscaled 2.35x, may look soft; terminal loop: prescribed return classified; human moving/phone and audio review; samples do not establish seamless motion\npicture QA PASS: 0 of 6 cuts fail, 6 to look at -> /Volumes/MiniWork/scratch/J4912/bells_v04/rq/picture/PICTURE_QA.md, /Volumes/MiniWork/scratch/J4912/bells_v04/rq/picture/picture_qa_review.jpg\n"
+ },
+ "polish": {
+  "command": [
+   "/opt/homebrew/opt/python@3.14/bin/python3.14",
+   "/Users/benjaminoats/YouTube/orbit-with-ben/scripts/polish_gate.py",
+   "/Volumes/MiniWork/scratch/J4912/bells_v04/hos_008_s05_franklins_bells_v04.mp4",
+   "--cuts",
+   "/Volumes/MiniWork/scratch/J4912/bells_v04/qa/cuts.json",
+   "--out",
+   "/Volumes/MiniWork/scratch/J4912/bells_v04/rq/polish.json"
+  ],
+  "exit": 0,
+  "output": "bells_1     1.1s /Volumes/data/mac-mini-archi ok\nbells_2     3.8s /Volumes/data/mac-mini-archi ok\nbells_3     7.8s /Volumes/data/mac-mini-archi WARN low detail: edge density 0.0242 < film p5 0.0265\nbells_4    11.7s /Volumes/data/mac-mini-archi ok\nbells_5    14.1s /Volumes/data/mac-mini-archi ok\nbells_6    15.6s /Volumes/data/mac-mini-archi ok\npolish gate PASS: 0 of 6 rows failed, 1 to look at -> /Volumes/MiniWork/scratch/J4912/bells_v04/rq/polish.json\n"
+ },
+ "music": {
+  "command": [
+   "/opt/homebrew/opt/python@3.14/bin/python3.14",
+   "/Users/benjaminoats/YouTube/orbit-with-ben/scripts/music_gate.py",
+   "/Users/benjaminoats/YouTube/History Of Science/02_Video-Projects/008_Lightning-Franklin",
+   "--bed",
+   "/Users/benjaminoats/YouTube/History Of Science/02_Video-Projects/008_Lightning-Franklin/05_Music/lightning008_score_bed_v02.mp3",
+   "--video",
+   "/Volumes/MiniWork/scratch/J4912/bells_v04/hos_008_s05_franklins_bells_v04.mp4",
+   "--out",
+   "/Volumes/MiniWork/scratch/J4912/bells_v04/rq/music.json"
+  ],
+  "exit": 0,
+  "output": "WARN reused: couldn't read part01_zoo_of_stuff_v02.mp3 to compare (OSError); download it or pass --others\nWARN reused: couldn't read part01_zoo_of_stuff_v02.wav to compare (OSError); download it or pass --others\nmusic gate PASS: lightning008_score_bed_v02.mp3, 539.6 s, about 66.7 BPM, brief Pace: 64-72 BPM\n"
+ },
+ "vo": {
+  "command": [
+   "bash",
+   "/Users/benjaminoats/YouTube/History Of Science/00_Brand/Channel-Setup/tools/vo_check_py312.sh",
+   "/Volumes/MiniWork/scratch/J4912/bells_v04/stems/vo.wav",
+   "--script",
+   "/Volumes/MiniWork/scratch/J4912/bells_v04/qa/spoken.txt"
+  ],
+  "exit": 0,
+  "output": "PASS  vo.wav  0:16.03  mean -22.4 dB  peak -4.1 dB  168 wpm\n"
+ }
+}
