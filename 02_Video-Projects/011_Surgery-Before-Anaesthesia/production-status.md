@@ -298,3 +298,15 @@ Script score: 91.1/100 · PASS
 -- gate:episode: PASS
 ALL CHECKS PASS
 ```
+
+
+## J4951 — 6 December 2026
+
+One zero-credit watch still replacement archived, PENDING_REVIEW. Evidence: `07_Edit-Project/J4951_DELIVERY.md`. No stage PASS or pilot release.
+
+```text
+37 status files and BOARD.json are in order
+Script score: 91.1/100 · PASS
+-- gate:episode: PASS
+ALL CHECKS PASS
+```
