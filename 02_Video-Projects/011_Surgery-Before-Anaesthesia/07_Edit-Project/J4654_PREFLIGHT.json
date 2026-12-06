@@ -1,27 +1,20 @@
 {
   "job": "J4654",
   "film": "HOS:011",
+  "at": "2026-12-06T04:49:00Z",
   "result": "BLOCKED_BEFORE_CREATE",
-  "generated_stills": 0,
-  "create_clicks": 0,
-  "credits_spent": 0,
-  "live_price": "Generating will use 0 credits",
-  "selected_model": "Nano Banana 2.1",
-  "outputs": [
-    "x2"
-  ],
-  "aspects": [],
-  "ultra": false,
-  "pending": false,
-  "shared_liability": 100,
   "reference_pins_verified": 3,
-  "rows": [
-    "P1:01a",
-    "P1:01b",
-    "P1:02b",
-    "P2:03a"
+  "picture_plan_pin_verified": true,
+  "guarded_route_version": "origin/main f0528de4 (includes reviewed still repair e800e122)",
+  "playwright_cdp_attempts_seconds": [
+    20,
+    60
   ],
-  "exception": "GuardError: live Flow still selected controls/entitlement/zero-price are missing or changed",
-  "diagnostics": "Local screenshots /tmp/J4654-flow.png and /tmp/J4654-settings.png; not published because account avatar is visible.",
-  "next": "Repair current Flow still controls evidence in a separately reviewed change; then resume this job with x1, exact 16:9, account/Ultra and zero-price proof. No gate waiver."
+  "playwright_result": "BrowserType.connect_over_cdp timeout after browser websocket connected",
+  "direct_existing_flow_tab_probe": "Runtime.evaluate responds; Flow home page visible, no sign-in text in sampled body",
+  "live_zero_price_verified": false,
+  "creates": 0,
+  "stills": 0,
+  "credits_spent": 0,
+  "next": "Restore guarded Playwright connection to the existing Flow browser, then verify zero price and exact settings before each of four authorized stills. No guard waiver, browser restart, sign-in or alternative route authorized by this result."
 }
