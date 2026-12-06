@@ -1,0 +1,41 @@
+{
+  "job": "J4951",
+  "film": "HOS:011",
+  "status": "PENDING_REVIEW",
+  "rows": [
+    {
+      "row_id": "P1:01a",
+      "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/_start_frames_J4950_v02/P1_01a_t1.png",
+      "sha256": "c37034fd912d8991e8bd7f3c74082fd24aaa87d7d3657fb1151c26ebdf174439",
+      "status": "PENDING_REVIEW",
+      "credits_before": 22500,
+      "credits_after": 22500,
+      "create_evidence_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/_start_frames_J4950_v02/P1_01a_t1.create.json",
+      "create_evidence_sha256": "1f8eb4d2abe7ae6474655de53f58c2f29c8964946d12a58f11003a5982ac467c",
+      "prompt": "STYLE LOCK from the attached stills: the same premium Animistry-class 3D cartoon look, rounded stylised shapes, soft finished materials, warm sunlit cinematic light. Use them for look only; do not copy their objects or layout.\nLANDSCAPE 16:9 wide single still frame, the opening frame of a shot.\nPeriod-accurate London 1840s operating theatre, tall-window daylight.\nInside a steep-tiered wooden operating theatre, a surgeon's anatomically correct hand in a dark wool cuff holds an open polished brass pocket watch in close foreground. The open hinged lid, winding crown and short chain make it unmistakably a pocket watch. Its clean unbranded cream dial has slender blued-steel hands, a distinct seconds hand and simple straight unnumbered tick marks ONLY. The entire dial is completely free of Roman numerals, Arabic numerals, letters, maker script, logos or pseudo lettering. Behind it are tiered wooden gallery benches occupied by clearly adult male medical students in 1840s dark wool frock coats, waistcoats, white shirts and neck cravats, short period hairstyles and masculine sideburns. No hats, bonnets, head coverings or ambiguous dress silhouettes. A clean linen-covered operating table is visible below the gallery. Soft premium rounded house 3D cartoon forms, warm wood and brass, gentle background softness. Single scene, not a reference sheet.\nHARD REJECT: photoreal photo, live-action, flat 2D, letterbox bars, watermark, text, captions, signs, UI, logos, Orbit orange robot, DNA helix.\nNo text or numbers ANYWHERE, no handwriting, no branding, no labels, no Roman or Arabic numerals, no pseudo lettering. No blood, injury, wounds or modern equipment. Watch dial: only hands and plain unnumbered ticks.",
+      "dimensions": [
+        1376,
+        768
+      ]
+    }
+  ],
+  "create_clicks": 1,
+  "credits_spent": 0,
+  "cash_spent": 0,
+  "video_create_clicks": 0,
+  "scope": "J4950 / J4951, one separately authorized replacement of rejected P1:01a",
+  "references_status": {
+    "P1:01a": "PENDING_REVIEW",
+    "P1:01b": "PENDING_REVIEW",
+    "P1:02b": "PENDING_REVIEW",
+    "P2:03a": "PENDING_REVIEW"
+  },
+  "original_manifest_sha256": "39fefc3bcd061fa96a3289b7e864809cdf705fec41fca71196c7e3e991287970",
+  "scope_sha256": "86c52f544a375bba67ba9c015220dcd83904108b1e615e61950d4c5719f28c7b",
+  "independent_review": "Required by claudecode; no acceptance or runner references approval granted",
+  "producer_observations": [
+    "No maker lettering visible. Plain ticks include a paired top tick that the independent reviewer should distinguish from numeral II; no self-approval.",
+    "Adult male audience in period coats and cravats, linen table, hand-held open brass pocket watch and soft house 3D composition visible.",
+    "Locked video prompt remains unchanged; no obvious semantic conflict with replacement, but it asks a closed watch to snap open while this start still is open (same inherited issue as original). Follow-up reviewer must assess this transition before any reference approval."
+  ]
+}
