@@ -1,0 +1,455 @@
+{
+  "job": "J4911",
+  "source_stems": {
+    "bells_locked_vo_part05_mp3": {
+      "path": "/Users/benjaminoats/YouTube/History Of Science/02_Video-Projects/008_Lightning-Franklin/02_Voiceover/hos_008_part05_the_rod_on_every_roof_v01b.mp3",
+      "sha256": "e5e86140d0b7e5598eb8eeca39d0f260c2dcc9b698b36c119a8c51283c990c38"
+    },
+    "marly_locked_vo_part03_mp3": {
+      "path": "/Users/benjaminoats/YouTube/History Of Science/02_Video-Projects/008_Lightning-Franklin/02_Voiceover/hos_008_part03_a_kite_in_the_storm_v01.mp3",
+      "sha256": "94ca02f76daa22b3a138ecd0977f9e69cff2a71ca270f62b4962a8398758c086"
+    },
+    "score_bed_008_v02_mp3": {
+      "path": "/Users/benjaminoats/YouTube/History Of Science/02_Video-Projects/008_Lightning-Franklin/05_Music/lightning008_score_bed_v02.mp3",
+      "sha256": "40937135976eeb99fe33acedc5924b0bd41f89b20244b81a2759da7792f4404c"
+    },
+    "sfx_tick_ink_v01_wav": {
+      "path": "/Users/benjaminoats/YouTube/History Of Science/02_Video-Projects/008_Lightning-Franklin/06_Sound-Effects/kit_v01/sfx_hos_tick_ink_v01.wav",
+      "sha256": "98db8f2fa3b13009ea96249ab973c52cde133461c90945b34f0f0936d2127e9d"
+    }
+  },
+  "bells_v04": {
+    "acoustic_silences_opening_6s": [
+      {
+        "start": 0.0,
+        "end": 0.042,
+        "dur": 0.042
+      },
+      {
+        "start": 1.547,
+        "end": 1.589,
+        "dur": 0.042
+      },
+      {
+        "start": 2.078,
+        "end": 2.306,
+        "dur": 0.228
+      },
+      {
+        "start": 5.287,
+        "end": 5.643,
+        "dur": 0.357
+      }
+    ],
+    "acoustic_over_0_4_opening": [],
+    "aligned_gaps_over_0_4_opening": [],
+    "max_aligned_gap_opening": 0.353,
+    "first_word": {
+      "word": "In",
+      "start": 0.05,
+      "end": 0.11
+    },
+    "last_word": {
+      "word": "own.",
+      "start": 14.663,
+      "end": 14.963
+    },
+    "integrated_lufs": -14.4,
+    "true_peak_dbtp": -2.7,
+    "full_decode": "PASS",
+    "duration_s": 16.033333,
+    "streams": [
+      {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 952,
+        "height": 1692,
+        "r_frame_rate": "30/1",
+        "nb_frames": "481"
+      },
+      {
+        "codec_name": "aac",
+        "codec_type": "audio",
+        "sample_rate": "48000",
+        "channels": 2,
+        "r_frame_rate": "0/0",
+        "nb_frames": "750"
+      }
+    ],
+    "title_window_s": [
+      9.0,
+      14.0
+    ],
+    "when_window_s": [
+      2.25,
+      5.35
+    ],
+    "hook_out_s": 2.1,
+    "title_window_exact_9_14": true,
+    "when_clear_of_hook_and_title": true,
+    "caption_alignment": {
+      "srt_cues": 5,
+      "srt_issues": [],
+      "burned_chunks": 10,
+      "burned_issues": [],
+      "status": "PASS"
+    },
+    "title_roi_probe": {
+      "roi_px": [
+        100,
+        175,
+        852,
+        365
+      ],
+      "samples": {
+        "8.90s": {
+          "bright_or_gold_px": 0,
+          "mean_luma": 127.75
+        },
+        "9.00s": {
+          "bright_or_gold_px": 0,
+          "mean_luma": 127.71
+        },
+        "9.50s": {
+          "bright_or_gold_px": 4215,
+          "mean_luma": 105.17
+        },
+        "11.50s": {
+          "bright_or_gold_px": 4250,
+          "mean_luma": 56.19
+        },
+        "13.50s": {
+          "bright_or_gold_px": 4262,
+          "mean_luma": 68.25
+        },
+        "14.00s": {
+          "bright_or_gold_px": 0,
+          "mean_luma": 75.38
+        },
+        "14.10s": {
+          "bright_or_gold_px": 0,
+          "mean_luma": 76.15
+        }
+      },
+      "diff_8.90_vs_9.50": 34.68,
+      "diff_13.50_vs_14.00": 28.51
+    },
+    "hashes": {
+      "final_mp4": {
+        "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/008_Lightning-Franklin/10_Shorts/J4911/bells_v04/hos_008_s05_franklins_bells_v04.mp4",
+        "bytes": 8025750,
+        "sha256": "81d36f510aae740b0265ffb24e6d3f854667a25f35ba1efb2ec79b52bc00ebd9"
+      },
+      "final_vo_stem": {
+        "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/008_Lightning-Franklin/10_Shorts/J4911/bells_v04/stems/vo.wav",
+        "bytes": 3078414,
+        "sha256": "05fd8a8954556eb440166754bf68e11185da5418b186dd50d5b3b0a0f0c4271b"
+      },
+      "final_bed_stem": {
+        "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/008_Lightning-Franklin/10_Shorts/J4911/bells_v04/stems/bed.wav",
+        "bytes": 3078414,
+        "sha256": "15859972817942a83f986fbb50d3e192e24720c16fc61572e4664549616fb54d"
+      },
+      "final_sfx_stem": {
+        "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/008_Lightning-Franklin/10_Shorts/J4911/bells_v04/stems/sfx.wav",
+        "bytes": 3078414,
+        "sha256": "9e3315a889b5b096adab7df1908ace473c35f37207568caad3692ce59f63cc89"
+      },
+      "words_json": {
+        "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/008_Lightning-Franklin/10_Shorts/J4911/bells_v04/qa/words.json",
+        "sha256": "5859f97fe9d2d6214512c88719f225f80de6e88408a5acc37d22c1253b08ae97"
+      },
+      "meta_json": {
+        "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/008_Lightning-Franklin/10_Shorts/J4911/bells_v04/hos_008_s05_franklins_bells_v04_meta.json",
+        "sha256": "24c2723bd5cdd4f8ad9e75c8982898d40f5d839dc0192e755da43a508ec6fbd6"
+      },
+      "sidecar_srt": {
+        "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/008_Lightning-Franklin/10_Shorts/J4911/bells_v04/hos_008_s05_franklins_bells_v04.en-GB.srt",
+        "sha256": "9e2e337793a4f9c1cb4326782c4e28b99b567823f7862ba06bf736d2321e25fd"
+      },
+      "scheduled_original_mp4": {
+        "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/008_Lightning-Franklin/10_Shorts/J4258/v02/hos_008_s05_franklins_bells_v02.mp4",
+        "bytes": 8231713,
+        "sha256": "99f840df76606a06ab27f20602d4696b1d82c1360502b4428a79d436584d6357"
+      },
+      "scheduled_original_vo_stem": {
+        "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/008_Lightning-Franklin/10_Shorts/J4258/v02/stems/vo.wav",
+        "bytes": 3148878,
+        "sha256": "74895235cdb2266e68ae5cdca2b68404b7e6f4afda3165ac68e36ce2a11c8c00"
+      },
+      "scheduled_original_srt": {
+        "path": "/Users/benjaminoats/YouTube/History Of Science/02_Video-Projects/008_Lightning-Franklin/10_Shorts/11_Upload-Package/s05_franklins_bells_v02/Captions/hos_008_s05_franklins_bells_v02.en-GB.srt",
+        "sha256": "921bfb25bbfd7fdeebc599b271e0deb949bb543faaabd4c8c08c0b13dbf22d77"
+      },
+      "prior_j4907_mp4": {
+        "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/008_Lightning-Franklin/10_Shorts/J4907/bells_v03/hos_008_s05_franklins_bells_v03.mp4",
+        "bytes": 8013038,
+        "sha256": "57997d2f4a48b12fbf3abf075f09b6ca60220920877fe45caac7d511f40d9747"
+      },
+      "prior_j4907_vo_stem": {
+        "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/008_Lightning-Franklin/10_Shorts/J4907/bells_v03/stems/vo.wav",
+        "bytes": 3078414,
+        "sha256": "05fd8a8954556eb440166754bf68e11185da5418b186dd50d5b3b0a0f0c4271b"
+      }
+    },
+    "source_plates": [
+      {
+        "plate": "01_house_rod_t1.mp4",
+        "path": "/Volumes/data/mac-mini-archive/YouTube/History Of Science/02_Video-Projects/008_Lightning-Franklin/04_Generated-Clips/part05/raw/v01/01_house_rod_t1.mp4",
+        "sha256": "3822f6f706eb9263e2ec0fd6f3f8cb4b46bdb848778622505d25af1ad52001a3"
+      },
+      {
+        "plate": "06_rod_fitting_t1.mp4",
+        "path": "/Volumes/data/mac-mini-archive/YouTube/History Of Science/02_Video-Projects/008_Lightning-Franklin/04_Generated-Clips/part05/raw/v01/06_rod_fitting_t1.mp4",
+        "sha256": "73c43fc2502c38dbbc8e65691402c6ee84e4937c429647f6270e2cc372fd38ad"
+      },
+      {
+        "plate": "02_wire_bells_t1.mp4",
+        "path": "/Volumes/data/mac-mini-archive/YouTube/History Of Science/02_Video-Projects/008_Lightning-Franklin/04_Generated-Clips/part05/raw/v01/02_wire_bells_t1.mp4",
+        "sha256": "ff331cf33a95a4c975ce88a0730f6b9fa6959a222a70a2b3e0076e0a9cbf0ea8"
+      },
+      {
+        "plate": "17_roofs_storm_t1.mp4",
+        "path": "/Volumes/data/mac-mini-archive/YouTube/History Of Science/02_Video-Projects/008_Lightning-Franklin/04_Generated-Clips/part04/raw/v01/17_roofs_storm_t1.mp4",
+        "sha256": "ca48726a4059904f287578270110d72832d0832a3421584b7ab5ce781b0e772f"
+      },
+      {
+        "plate": "03_bells_ring_t1.mp4",
+        "path": "/Volumes/data/mac-mini-archive/YouTube/History Of Science/02_Video-Projects/008_Lightning-Franklin/04_Generated-Clips/part05/raw/v01/03_bells_ring_t1.mp4",
+        "sha256": "8b24fff7eddbf4bb8de085a2153dff16355c6f3f0a922c83d4dc63ad507dff07"
+      },
+      {
+        "plate": "01_house_rod_t1.mp4",
+        "path": "/Volumes/data/mac-mini-archive/YouTube/History Of Science/02_Video-Projects/008_Lightning-Franklin/04_Generated-Clips/part05/raw/v01/01_house_rod_t1.mp4",
+        "sha256": "3822f6f706eb9263e2ec0fd6f3f8cb4b46bdb848778622505d25af1ad52001a3"
+      }
+    ]
+  },
+  "marly_v05": {
+    "acoustic_silences_opening_6s": [
+      {
+        "start": 0.0,
+        "end": 0.088,
+        "dur": 0.088
+      },
+      {
+        "start": 0.235,
+        "end": 0.303,
+        "dur": 0.068
+      },
+      {
+        "start": 0.588,
+        "end": 0.672,
+        "dur": 0.084
+      },
+      {
+        "start": 0.787,
+        "end": 0.86,
+        "dur": 0.072
+      },
+      {
+        "start": 1.909,
+        "end": 2.19,
+        "dur": 0.281
+      },
+      {
+        "start": 2.703,
+        "end": 2.804,
+        "dur": 0.101
+      },
+      {
+        "start": 2.806,
+        "end": 2.889,
+        "dur": 0.083
+      },
+      {
+        "start": 2.973,
+        "end": 3.172,
+        "dur": 0.199
+      },
+      {
+        "start": 5.154,
+        "end": 5.392,
+        "dur": 0.238
+      }
+    ],
+    "acoustic_over_0_4_opening": [],
+    "aligned_gaps_over_0_4_opening": [],
+    "max_aligned_gap_opening": 0.327,
+    "first_word": {
+      "word": "sparks",
+      "start": 0.28,
+      "end": 0.76
+    },
+    "last_word": {
+      "word": "passed,",
+      "start": 14.533,
+      "end": 15.013
+    },
+    "integrated_lufs": -14.4,
+    "true_peak_dbtp": -2.3,
+    "full_decode": "PASS",
+    "duration_s": 16.133333,
+    "streams": [
+      {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 952,
+        "height": 1692,
+        "r_frame_rate": "30/1",
+        "nb_frames": "484"
+      },
+      {
+        "codec_name": "aac",
+        "codec_type": "audio",
+        "sample_rate": "48000",
+        "channels": 2,
+        "r_frame_rate": "0/0",
+        "nb_frames": "755"
+      }
+    ],
+    "title_window_s": [
+      9.0,
+      14.0
+    ],
+    "when_window_s": [
+      3.916667,
+      7.383333
+    ],
+    "hook_out_s": 2.05,
+    "title_window_exact_9_14": true,
+    "when_clear_of_hook_and_title": true,
+    "caption_alignment": {
+      "srt_cues": 7,
+      "srt_issues": [],
+      "burned_chunks": 10,
+      "burned_issues": [],
+      "status": "PASS"
+    },
+    "title_roi_probe": {
+      "roi_px": [
+        100,
+        175,
+        852,
+        365
+      ],
+      "samples": {
+        "8.90s": {
+          "bright_or_gold_px": 798,
+          "mean_luma": 113.1
+        },
+        "9.00s": {
+          "bright_or_gold_px": 2416,
+          "mean_luma": 116.5
+        },
+        "9.50s": {
+          "bright_or_gold_px": 4527,
+          "mean_luma": 113.13
+        },
+        "11.50s": {
+          "bright_or_gold_px": 4064,
+          "mean_luma": 64.23
+        },
+        "13.50s": {
+          "bright_or_gold_px": 4061,
+          "mean_luma": 67.88
+        },
+        "14.00s": {
+          "bright_or_gold_px": 0,
+          "mean_luma": 96.61
+        },
+        "14.10s": {
+          "bright_or_gold_px": 244,
+          "mean_luma": 109.29
+        }
+      },
+      "diff_8.90_vs_9.50": 51.85,
+      "diff_13.50_vs_14.00": 42.57
+    },
+    "hashes": {
+      "final_mp4": {
+        "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/008_Lightning-Franklin/10_Shorts/J4911/marly_v05/hos_008_s06_marly_lightning_v05.mp4",
+        "bytes": 11022564,
+        "sha256": "0e198306524402d67d717933b6b3f1d8a32230167af829e694334ec8a30c8cd5"
+      },
+      "final_vo_stem": {
+        "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/008_Lightning-Franklin/10_Shorts/J4911/marly_v05/stems/vo.wav",
+        "bytes": 3097614,
+        "sha256": "669454bdb2d8fcd8ec0519c4e8448c5c8453fbb592a16ef8534789a540f4bc03"
+      },
+      "final_bed_stem": {
+        "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/008_Lightning-Franklin/10_Shorts/J4911/marly_v05/stems/bed.wav",
+        "bytes": 3097614,
+        "sha256": "0b681ad41f68f949d5a5a24ba209cfab6b63db673fcd4d70c9ff4c97ec3361f7"
+      },
+      "final_sfx_stem": {
+        "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/008_Lightning-Franklin/10_Shorts/J4911/marly_v05/stems/sfx.wav",
+        "bytes": 3097614,
+        "sha256": "dff109912d4f266bcf7488ca5729ec9ef6dd71c704bc2f31f2ac9e461a17adf1"
+      },
+      "words_json": {
+        "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/008_Lightning-Franklin/10_Shorts/J4911/marly_v05/qa/words.json",
+        "sha256": "0e3184148c4f2d7261ae18d70eab1dd9799ffbfdcee35d45749786cc4de3f330"
+      },
+      "meta_json": {
+        "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/008_Lightning-Franklin/10_Shorts/J4911/marly_v05/hos_008_s06_marly_lightning_v05_meta.json",
+        "sha256": "7edd72f3682fc830ab19a0d6cb07876f3e2b4568b0681c2d8504f2ce288f2ed0"
+      },
+      "sidecar_srt": {
+        "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/008_Lightning-Franklin/10_Shorts/J4911/marly_v05/hos_008_s06_marly_lightning_v05.en-GB.srt",
+        "sha256": "a9f19217847e5db8b6b4bdeab77f7f759197835d04c40acaaf064cfa5196f608"
+      },
+      "scheduled_original_mp4": {
+        "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/008_Lightning-Franklin/10_Shorts/J4322/v03/hos_008_s06_marly_lightning_v03.mp4",
+        "bytes": 11352197,
+        "sha256": "ca4e890b2838e6df1b6a7ccb665e6e050808d971dc1ca52bfd55b9a08ee4a384"
+      },
+      "scheduled_original_vo_stem": {
+        "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/008_Lightning-Franklin/10_Shorts/J4322/v03/stems/vo.wav",
+        "bytes": 3187278,
+        "sha256": "d752b0b99c13ff6464599f62408dce1f88a9780eb8ec5ff6ba6b13b786383503"
+      },
+      "scheduled_original_srt": {
+        "path": "/Users/benjaminoats/YouTube/History Of Science/02_Video-Projects/008_Lightning-Franklin/10_Shorts/11_Upload-Package/s06_marly_lightning_v03/Captions/hos_008_s06_marly_lightning_v03.en-GB.srt",
+        "sha256": "c5db65463bc153d28ef88b2c9866cd11034c14a758b0a6920de6cdc776bfa8a4"
+      },
+      "prior_j4907_mp4": {
+        "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/008_Lightning-Franklin/10_Shorts/J4907/marly_v04/hos_008_s06_marly_lightning_v04.mp4",
+        "bytes": 11025992,
+        "sha256": "81ee408df5287e5311145360752aa3c4099020f4693688d513dbb34d72e187a5"
+      },
+      "prior_j4907_vo_stem": {
+        "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/008_Lightning-Franklin/10_Shorts/J4907/marly_v04/stems/vo.wav",
+        "bytes": 3097614,
+        "sha256": "669454bdb2d8fcd8ec0519c4e8448c5c8453fbb592a16ef8534789a540f4bc03"
+      }
+    },
+    "source_plates": [
+      {
+        "plate": "06_marly_spark_t1.mp4",
+        "path": "/Volumes/data/mac-mini-archive/YouTube/History Of Science/02_Video-Projects/008_Lightning-Franklin/04_Generated-Clips/part03/raw/v01/06_marly_spark_t1.mp4",
+        "sha256": "2e6548b86feb602b9a595993a04f38dd1b7aa3d64bc9eb8dbfcf20285e0d87d1"
+      },
+      {
+        "plate": "05_marly_garden_t1.mp4",
+        "path": "/Volumes/data/mac-mini-archive/YouTube/History Of Science/02_Video-Projects/008_Lightning-Franklin/04_Generated-Clips/part03/raw/v01/05_marly_garden_t1.mp4",
+        "sha256": "90945fa4601812e68ac97720d64a5d2b84f4c1f11758ef98c7e1021c30073501"
+      },
+      {
+        "plate": "02_sentry_box_t1.mp4",
+        "path": "/Volumes/data/mac-mini-archive/YouTube/History Of Science/02_Video-Projects/008_Lightning-Franklin/04_Generated-Clips/part03/raw/v01/02_sentry_box_t1.mp4",
+        "sha256": "e3e5dd0c41684db842c30d11245dc8786bc58ad23e0e7ce6124d8b6f64360586"
+      },
+      {
+        "plate": "05_marly_garden_c1_t1.mp4",
+        "path": "/Volumes/data/mac-mini-archive/YouTube/History Of Science/02_Video-Projects/008_Lightning-Franklin/04_Generated-Clips/part03/raw/v01/05_marly_garden_c1_t1.mp4",
+        "sha256": "c986de5769289af7c96be78c9b3bc33277f5b2f456b755cf0b80928c7692f873"
+      },
+      {
+        "plate": "06_marly_spark_t1.mp4",
+        "path": "/Volumes/data/mac-mini-archive/YouTube/History Of Science/02_Video-Projects/008_Lightning-Franklin/04_Generated-Clips/part03/raw/v01/06_marly_spark_t1.mp4",
+        "sha256": "2e6548b86feb602b9a595993a04f38dd1b7aa3d64bc9eb8dbfcf20285e0d87d1"
+      }
+    ]
+  }
+}
