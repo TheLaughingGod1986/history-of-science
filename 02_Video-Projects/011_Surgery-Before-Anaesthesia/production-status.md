@@ -286,3 +286,15 @@ Script score: 91.1/100 · PASS
 -- gate:episode: PASS
 ALL CHECKS PASS
 ```
+
+
+## J4654 — 6 December 2026
+
+Four start frames archived at zero credits, all PENDING_REVIEW for J4639; no video or stage PASS. Evidence: `07_Edit-Project/J4654_DELIVERY.md`.
+
+```text
+37 status files and BOARD.json are in order
+Script score: 91.1/100 · PASS
+-- gate:episode: PASS
+ALL CHECKS PASS
+```
