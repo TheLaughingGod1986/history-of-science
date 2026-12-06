@@ -1,0 +1,13 @@
+# J4978 exact candidate & internal UAT watch-copy SHA-256 verification (2026-12-06)
+# All NAS masters read-only; no re-encode, no original overwrite, no NAS deletion.
+# Faststart atom layout verified on both MP4s: ftyp -> moov -> free -> mdat.
+
+# NAS masters (J4911)
+81d36f510aae740b0265ffb24e6d3f854667a25f35ba1efb2ec79b52bc00ebd9  /Volumes/data/studio-live/History Of Science/02_Video-Projects/008_Lightning-Franklin/10_Shorts/J4911/bells_v04/hos_008_s05_franklins_bells_v04.mp4  (8025750 bytes)
+0e198306524402d67d717933b6b3f1d8a32230167af829e694334ec8a30c8cd5  /Volumes/data/studio-live/History Of Science/02_Video-Projects/008_Lightning-Franklin/10_Shorts/J4911/marly_v05/hos_008_s06_marly_lightning_v05.mp4  (11022564 bytes)
+9e2e337793a4f9c1cb4326782c4e28b99b567823f7862ba06bf736d2321e25fd  /Volumes/data/studio-live/History Of Science/02_Video-Projects/008_Lightning-Franklin/10_Shorts/J4911/bells_v04/hos_008_s05_franklins_bells_v04.en-GB.srt
+a9f19217847e5db8b6b4bdeab77f7f759197835d04c40acaaf064cfa5196f608  /Volumes/data/studio-live/History Of Science/02_Video-Projects/008_Lightning-Franklin/10_Shorts/J4911/marly_v05/hos_008_s06_marly_lightning_v05.en-GB.srt
+
+# Internal iCloud Drive UAT copies (relative to CloudDocs)
+81d36f510aae740b0265ffb24e6d3f854667a25f35ba1efb2ec79b52bc00ebd9  HOS UAT/008_Lightning-Franklin/10_Shorts/hos_008_s05_franklins_bells_v04.mp4  (8025750 bytes)
+0e198306524402d67d717933b6b3f1d8a32230167af829e694334ec8a30c8cd5  HOS UAT/008_Lightning-Franklin/10_Shorts/hos_008_s06_marly_lightning_v05.mp4  (11022564 bytes)
