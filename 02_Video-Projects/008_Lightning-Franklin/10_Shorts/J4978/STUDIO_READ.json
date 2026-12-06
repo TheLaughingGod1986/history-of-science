@@ -1,0 +1,86 @@
+{
+  "job": "J4978",
+  "film": "008",
+  "channelId": "UCXp7HkBIl1LgaznXuZHJyRg",
+  "readOnly": true,
+  "changesMade": "none",
+  "dataApiRead": {
+    "checkedAtUtc": "2026-12-06T10:44:01.148Z",
+    "items": [
+      {
+        "id": "G0IcPkqhDCg",
+        "channelId": "UCXp7HkBIl1LgaznXuZHJyRg",
+        "title": "What Were Franklin's Bells?",
+        "publishedAt": "2026-12-01T11:58:32Z",
+        "privacyStatus": "private",
+        "publishAt": "2026-12-08T11:30:00Z",
+        "uploadStatus": "processed",
+        "selfDeclaredMadeForKids": false,
+        "duration": "PT17S",
+        "caption": "true",
+        "viewCount": "0"
+      },
+      {
+        "id": "Q06JznmpgyE",
+        "channelId": "UCXp7HkBIl1LgaznXuZHJyRg",
+        "title": "Who Proved Lightning Is Electricity?",
+        "publishedAt": "2026-12-02T19:11:52Z",
+        "privacyStatus": "private",
+        "publishAt": "2026-12-12T11:30:00Z",
+        "uploadStatus": "processed",
+        "selfDeclaredMadeForKids": false,
+        "duration": "PT17S",
+        "caption": "true",
+        "viewCount": "0"
+      },
+      {
+        "id": "WRbU25M0joY",
+        "channelId": "UCXp7HkBIl1LgaznXuZHJyRg",
+        "title": "What Is a Leyden Jar?",
+        "publishedAt": "2026-12-03T22:39:50Z",
+        "privacyStatus": "private",
+        "publishAt": "2026-12-15T11:30:00Z",
+        "uploadStatus": "processed",
+        "selfDeclaredMadeForKids": false,
+        "duration": "PT19S",
+        "caption": "true",
+        "viewCount": "0"
+      }
+    ]
+  },
+  "studioCdpRead": {
+    "checkedAtUtc": "2026-12-06T10:44:45Z",
+    "port": 9460,
+    "tabsBefore": 1,
+    "tabsAfter": 1,
+    "editsOrSaves": 0,
+    "videos": {
+      "G0IcPkqhDCg": {
+        "channelId": "UCXp7HkBIl1LgaznXuZHJyRg",
+        "title": "What Were Franklin's Bells?",
+        "visibilityDom": "Scheduled",
+        "privacy": "VIDEO_PRIVACY_PRIVATE",
+        "scheduledTimeSeconds": 1796729400,
+        "scheduledPublishAtUtc": "2026-12-08T11:30:00Z",
+        "scheduledStatus": "SCHEDULED_PUBLISHING_STATUS_SCHEDULED",
+        "relatedVideoDom": "Benjamin Franklin's Kite Experiment Explained",
+        "alteredContent": "VIDEO_HAS_ALTERED_CONTENT_YES",
+        "audienceEffectiveRating": "VIDEO_TARGETED_AUDIENCE_ALL",
+        "eligibleForPrivateOriginalReplacement": true
+      },
+      "Q06JznmpgyE": {
+        "channelId": "UCXp7HkBIl1LgaznXuZHJyRg",
+        "title": "Who Proved Lightning Is Electricity?",
+        "visibilityDom": "Scheduled",
+        "privacy": "VIDEO_PRIVACY_PRIVATE",
+        "scheduledTimeSeconds": 1797075000,
+        "scheduledPublishAtUtc": "2026-12-12T11:30:00Z",
+        "scheduledStatus": "SCHEDULED_PUBLISHING_STATUS_SCHEDULED",
+        "relatedVideoDom": "Benjamin Franklin's Kite Experiment Explained",
+        "alteredContent": "VIDEO_HAS_ALTERED_CONTENT_YES",
+        "audienceEffectiveRating": "VIDEO_TARGETED_AUDIENCE_ALL",
+        "eligibleForPrivateOriginalReplacement": true
+      }
+    }
+  }
+}
