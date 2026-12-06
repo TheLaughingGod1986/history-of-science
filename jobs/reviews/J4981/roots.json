@@ -292,7 +292,15 @@
    "/Volumes/MiniWork/desk/worker/slot2/history-of-science/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/_mint_flow_v01_pass1.py",
    "/Volumes/MiniWork/desk/worker/slot2/history-of-science/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/_mint_flow_v01_retake1.py",
    "/Volumes/MiniWork/desk/worker/slot2/history-of-science/jobs/reviews/J2642/reconcile_chained.py"
-  ]
+  ],
+  "move_scope": "/Volumes/MiniWork/desk/worker/slot2/history-of-science",
+  "keep": [
+   "/Volumes/MiniWork/desk/worker/slot2/orbit-with-ben",
+   "/Volumes/MiniWork/desk/worker/slot2/studio",
+   "/Volumes/MiniWork/desk/worker/slot2/ww2-channel"
+  ],
+  "precheck": "no process, tmux session or launchd job has its cwd, HOS_REPO or OWB_REPO under /Volumes/MiniWork/desk/worker/slot2 (or ~/_desk/worker/slot2); slot2/history-of-science HEAD still c8787ce6 and clean. Any live use: skip the root and park for the Chief",
+  "ruling": "J4994 (J4981 follow-up): file-only: move only slot2/history-of-science, never slot2 itself or its other engines"
  },
  {
   "root": "/Volumes/MiniWork/scratch/J3781-hos",
@@ -760,7 +768,8 @@
    "/Volumes/data/mac-mini-archive/mini-tmp-scratch/J4532-hos-sparse/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/_mint_flow_v01_retake1.py",
    "/Volumes/data/mac-mini-archive/mini-tmp-scratch/J4532-hos-sparse/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/_mint_flow_v01_retake2.py",
    "/Volumes/data/mac-mini-archive/mini-tmp-scratch/J4532-hos-sparse/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/_mint_flow_v01_retake3.py"
-  ]
+  ],
+  "unregister": "move .git/worktrees/J4532-hos-sparse (HOS checkout) to ~/_desk/rescue/J4981/"
  },
  {
   "root": "~/YouTube/History Of Science",
@@ -792,7 +801,7 @@
  },
  {
   "root": "~/_desk/J4806/wt",
-  "action": "registry",
+  "action": "move",
   "rows": 4,
   "classes": {
    "unresolved": 4
@@ -802,7 +811,9 @@
    "~/_desk/J4806/wt/jobs/reviews/J2642/reconcile_chained.py",
    "~/_desk/J4806/wt/jobs/reviews/J4653/audit.py",
    "~/_desk/J4806/wt/jobs/reviews/J4725/post_entry9.py"
-  ]
+  ],
+  "previous_action": "registry",
+  "ruling": "J4994 re-check (6 Dec 13:44Z): J4806 done, branch claudecode/j4806-image-radio pushed (no open PR); worktree clean; still holds J2598/runner.py and J2642/reconcile_chained.py"
  },
  {
   "root": "~/_desk/J4951-wt",
@@ -820,7 +831,7 @@
  },
  {
   "root": "~/_desk/J4959/wt",
-  "action": "registry",
+  "action": "refresh",
   "rows": 4,
   "classes": {
    "unresolved": 4
@@ -830,7 +841,9 @@
    "~/_desk/J4959/wt/jobs/reviews/J2642/reconcile_chained.py",
    "~/_desk/J4959/wt/jobs/reviews/J4653/audit.py",
    "~/_desk/J4959/wt/jobs/reviews/J4725/post_entry9.py"
-  ]
+  ],
+  "previous_action": "registry",
+  "ruling": "J4994 re-check (6 Dec 13:44Z): HOS PR 947 (claudecode/J4959-watch-prompt) still open, so not moved; clean, nothing unpushed: refresh with git checkout --detach origin/main after J4994 is on main (the branch stays on origin for PR 947)"
  },
  {
   "root": "~/_desk/state/flow/hos008-j2241",
@@ -862,7 +875,7 @@
  },
  {
   "root": "/Volumes/MiniWork/desk/worktrees/J4952-chief-hos",
-  "action": "registry",
+  "action": "move",
   "rows": 4,
   "classes": {
    "unresolved": 4
@@ -872,7 +885,9 @@
    "/Volumes/MiniWork/desk/worktrees/J4952-chief-hos/jobs/reviews/J2642/reconcile_chained.py",
    "/Volumes/MiniWork/desk/worktrees/J4952-chief-hos/jobs/reviews/J4653/audit.py",
    "/Volumes/MiniWork/desk/worktrees/J4952-chief-hos/jobs/reviews/J4725/post_entry9.py"
-  ]
+  ],
+  "previous_action": "registry",
+  "ruling": "J4994 re-check (6 Dec 13:44Z): J4952 cancelled, PR 946 merged; worktree clean; still holds J2598/runner.py and J2642/reconcile_chained.py"
  },
  {
   "root": "/Volumes/MiniWork/desk/worktrees/hos-013-pass1-sheets",
@@ -943,7 +958,17 @@
    "~/_desk/logs/J2033-codex-probe.py",
    "~/_desk/logs/J2033-verify-completion.py",
    "~/_desk/logs/J2915/preflight_j2915.py"
-  ]
+  ],
+  "file_only": true,
+  "move_only": [
+   "~/_desk/logs/J2033-codex-probe.py",
+   "~/_desk/logs/J2033-verify-completion.py",
+   "~/_desk/logs/J2915/preflight_j2915.py"
+  ],
+  "keep": [
+   "every other file and folder in ~/_desk/logs, including all *.log and *.done files"
+  ],
+  "ruling": "J4994 (J4981 follow-up): file-only: move only the three listed .py files; never move ~/_desk/logs as a directory"
  },
  {
   "root": "~/_desk/J2269_live_read.py",
@@ -1031,7 +1056,20 @@
   },
   "files": [
    "~/_desk/J4898/inv.py"
-  ]
+  ],
+  "file_only": true,
+  "move_only": [
+   "~/_desk/J4898/inv.py"
+  ],
+  "sha256": {
+   "inv.py": "15e6f436bb55a81998262254672e7a40cf972473ad73451bd3ab222119806b8a"
+  },
+  "keep": [
+   "blocking.json",
+   "inventory_result.json",
+   "report.md"
+  ],
+  "ruling": "J4994 (J4981 follow-up): file-only: move only inv.py; keep the inventory results and reports in place"
  },
  {
   "root": "~/_desk/J4979",
@@ -1042,7 +1080,19 @@
   },
   "files": [
    "~/_desk/J4979/inv.py"
-  ]
+  ],
+  "file_only": true,
+  "move_only": [
+   "~/_desk/J4979/inv.py"
+  ],
+  "sha256": {
+   "inv.py": "04aaed3e8e69c42698a28ab9e13cb56aa7a61156748399afce964f126bebebb7"
+  },
+  "keep": [
+   "blocking.json",
+   "inventory_result.json"
+  ],
+  "ruling": "J4994 (J4981 follow-up): file-only: move only inv.py; keep the inventory results and reports in place"
  },
  {
   "root": "~/_desk/rescue",
@@ -1053,7 +1103,15 @@
   },
   "files": [
    "~/_desk/rescue/j3262_pr705_untracked/_mint_hos_009_thumbs_flow_v01.py"
-  ]
+  ],
+  "file_only": true,
+  "move_only": [
+   "~/_desk/rescue/j3262_pr705_untracked/_mint_hos_009_thumbs_flow_v01.py"
+  ],
+  "keep": [
+   "every other file and folder in ~/_desk/rescue, including ~/_desk/rescue/J4981/ (J4983 own rescue folder) and the rest of j3262_pr705_untracked/"
+  ],
+  "ruling": "J4994 (J4981 follow-up): file-only: move only this one .py file; never move ~/_desk/rescue or any rescue folder"
  },
  {
   "root": "/private/tmp/J4654-recover.py",
@@ -1153,5 +1211,81 @@
   "files": [
    "/private/tmp/old011runner.py"
   ]
+ },
+ {
+  "root": "/Volumes/MiniWork/scratch/J4985-hos",
+  "action": "move",
+  "rows": 2,
+  "classes": {
+   "unresolved": 2
+  },
+  "files": [
+   "/Volumes/MiniWork/scratch/J4985-hos/02_Video-Projects/008_Lightning-Franklin/07_Edit-Project/J2598/runner.py",
+   "/Volumes/MiniWork/scratch/J4985-hos/jobs/reviews/J2642/reconcile_chained.py"
+  ],
+  "ruling": "J4994: post-J4979 stale root; J4985 done, PR 953 merged, worktree (codex/J4985-ruling) clean with nothing unpushed"
+ },
+ {
+  "root": "/Volumes/MiniWork/scratch/J4988-hos",
+  "action": "move",
+  "rows": 1,
+  "classes": {
+   "unresolved": 1
+  },
+  "files": [
+   "/Volumes/MiniWork/scratch/J4988-hos/02_Video-Projects/008_Lightning-Franklin/07_Edit-Project/J2598/runner.py"
+  ],
+  "ruling": "J4994: post-J4979 stale root; J4988 done, worktree (codex/J4988-review) clean with nothing unpushed"
+ },
+ {
+  "root": "~/_desk/J4981",
+  "action": "move",
+  "rows": 1,
+  "classes": {
+   "unresolved": 1
+  },
+  "files": [
+   "~/_desk/J4981/inv.py"
+  ],
+  "file_only": true,
+  "move_only": [
+   "~/_desk/J4981/inv.py"
+  ],
+  "sha256": {
+   "inv.py": "acab0cb8cdac4d3ddd303db414cf7a258d3a8eaa0372efda813c5303d3c70280"
+  },
+  "keep": [
+   "blocking.json",
+   "followup_j2598_and_guards.txt",
+   "gemini_desk_ruling.md",
+   "gemini_thread_report.md",
+   "inventory_result.json",
+   "post_j4988_blocking.json",
+   "post_j4988_inventory_result.json",
+   "pr.md",
+   "registry.txt",
+   "report.md",
+   "review.txt",
+   "sweep.txt"
+  ],
+  "ruling": "J4994 (J4981 follow-up): file-only: move only inv.py; keep the inventory results and reports in place"
+ },
+ {
+  "root": "/Volumes/data/mac-mini-archive/mini-tmp-scratch/J4532-hos-review",
+  "action": "nas_root",
+  "rows": 0,
+  "classes": {},
+  "files": [],
+  "unregister": "move .git/worktrees/J4532-hos-review (HOS checkout) to ~/_desk/rescue/J4981/",
+  "ruling": "J4994: J4532 done; NAS-hosted registered worktree at 90146c98 (detached, locked). At 13:22Z J4532-hos-review/00_Brand/Channel-Setup/audits/._start_studio_chrome_cdp.sh (SMB ENOENT) made coverage_complete False. Unregister on the Mini only; never touch any file on the NAS"
+ },
+ {
+  "root": "/Volumes/data/mac-mini-archive/mini-tmp-scratch/J4532-hos-records",
+  "action": "nas_root",
+  "rows": 0,
+  "classes": {},
+  "files": [],
+  "unregister": "move .git/worktrees/J4532-hos-records (HOS checkout) to ~/_desk/rescue/J4981/",
+  "ruling": "J4994: J4532 done; NAS-hosted registered worktree at c9c3bf18 on gemini/J4532-row63-runner-rereview, pushed. At 13:22Z J4532-hos-review/00_Brand/Channel-Setup/audits/._start_studio_chrome_cdp.sh (SMB ENOENT) made coverage_complete False. Unregister on the Mini only; never touch any file on the NAS"
  }
 ]
