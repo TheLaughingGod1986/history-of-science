@@ -505,8 +505,8 @@ class RegisteredConsumers(Tree, unittest.TestCase):
         # the tree (original bytes in git history, see jobs/reviews/J2642/RETIRED.md) and was never registered.
         self.assertFalse((REPO / 'jobs/reviews/J2642/reconcile_chained.py').exists())
         self.assertNotIn(J2642_RETIRED_SHA, rd.load_registry())
-        # A registered J2598 runner copy away from its dependency (as in _desk/state/flow/hos008-j2241) is unresolved.
-        self.put('state/flow/hos008-j2241/j2598_t4.py', (REPO / J2598).read_bytes())
+        # A J2598-shaped runner copy away from its dependency (as in _desk/state/flow/hos008-j2241) is unresolved.
+        self.put('state/flow/hos008-j2241/j2598_t4.py', J2598_FIXTURE)
         report = self.scan()
         row = next(r for r in report['readers'] if r['path'].endswith('j2598_t4.py'))
         self.assertEqual(row['class'], 'unresolved')
@@ -517,6 +517,20 @@ class RegisteredConsumers(Tree, unittest.TestCase):
 J2598 = '02_Video-Projects/008_Lightning-Franklin/07_Edit-Project/J2598/runner.py'
 J2598_DECLARED = '02_Video-Projects/009_The-Falling-Moon-Gravity/07_Edit-Project/_mint_flow_v05_tranche2.py'
 J2598_OLD_SHA = '9f9ed98a394647ba149b7d2fe091b98ccfd55020d83914bfc1ef0fb18f161fa3'
+# J4994: the real J2598 runner is retired from the tree (bytes in git history, see J2598/RETIRED.md). This inline
+# fixture keeps its loader shape verbatim: an absolute deleted-worktree REPO, the declared tranche-2 guard loaded under
+# it, no path.parents, and a SharedFlowAccounting use. It is never executed.
+J2598_FIXTURE = (
+    b"import importlib.util,sys\n"
+    b"from pathlib import Path\n"
+    b"REPO=Path('/Users/benjaminoats/_desk/wt/hos-J2241')\n"
+    b"def load(name,path):\n"
+    b" s=importlib.util.spec_from_file_location(name,path);m=importlib.util.module_from_spec(s);"
+    b"sys.modules[name]=m;s.loader.exec_module(m);return m\n"
+    b"g=load('j2241_guard',REPO/'" + J2598_DECLARED.encode() + b"')\n"
+    b"def main():\n"
+    b" with g.SharedFlowAccounting() as accounting:\n"
+    b"  assert not accounting.snapshot()['pending'],'Shared pending submission blocks work'\n")
 J2642_RETIRED_SHA = '4b36a66c51e150ffbe15e154231058555bc42ff2a13c5d0398bf5043bbb518fc'
 # A loader root (repo, runner or base) pinned to an absolute machine path instead of the script's own location.
 ABSOLUTE_LOADER = re.compile(rb"""^(?:REPO|ROOT|RUNNER|BASE|HOS)\s*=\s*Path\(\s*['"]/(?:Users|Volumes|private|tmp)/""", re.M)
@@ -526,8 +540,20 @@ class AbsoluteLoaderMismatch(Tree, unittest.TestCase):
     """J4987 (J4985 ruling): a consumer whose real loader is an absolute (deleted-worktree) path is not accepted
     through a registry entry that declares a repo-relative dependency."""
 
+    def test_j2598_runner_is_retired_and_unregistered(self):
+        # J4994: removed from the tree, not repointed or registered; its evidence files stay.
+        self.assertFalse((REPO / J2598).exists())
+        self.assertTrue((REPO / J2598).with_name('RETIRED.md').is_file())
+        for name in ('CREATE.json', 'REPORT.md', 'TAKE.json'):
+            self.assertTrue((REPO / J2598).with_name(name).is_file(), name)
+        registry = rd.load_registry()
+        self.assertNotIn(J2598_OLD_SHA, registry)
+        self.assertNotIn(digest(J2598_FIXTURE), registry)
+        self.assertNotIn(J2598, [e['source'] for e in registry.values()])
+        self.assertIn(J2598_OLD_SHA, (REPO / J2598).with_name('RETIRED.md').read_text())
+
     def test_j2598_runner_loads_an_absolute_worktree_not_its_old_declaration(self):
-        data = (REPO / J2598).read_bytes()
+        data = J2598_FIXTURE
         # The declared file name appears, but it is resolved under a fixed absolute (now deleted) worktree,
         # not relative to the runner's own repository, so the repo-relative declaration did not describe it.
         self.assertIn(b"REPO=Path('/Users/benjaminoats/_desk/wt/hos-J2241')", data)
@@ -538,8 +564,7 @@ class AbsoluteLoaderMismatch(Tree, unittest.TestCase):
         registry = rd.load_registry()
         self.assertNotIn(J2598_OLD_SHA, registry)
         self.assertNotIn(J2598, [e['source'] for e in registry.values()])
-        data = (REPO / J2598).read_bytes()
-        self.assertEqual(digest(data), J2598_OLD_SHA)
+        data = J2598_FIXTURE
         # Even with the formerly declared repo-relative dependency present and replaying OK, the runner is refused.
         self.put(J2598, data)
         self.put(J2598_DECLARED, (REPO / J2598_DECLARED).read_bytes())
@@ -551,10 +576,10 @@ class AbsoluteLoaderMismatch(Tree, unittest.TestCase):
 
     def test_the_old_entry_would_have_accepted_it(self):
         # Why the entry had to go: classify trusts the declared dependency, so the mismatch passed as compatible.
-        data = (REPO / J2598).read_bytes()
+        data = J2598_FIXTURE
         self.put(J2598, data)
         self.put(J2598_DECLARED, (REPO / J2598_DECLARED).read_bytes())
-        old = dict(rd.load_registry(), **{J2598_OLD_SHA: {
+        old = dict(rd.load_registry(), **{digest(data): {
             'class': 'dynamic_consumer', 'dependencies': [J2598_DECLARED], 'source': J2598}})
         ok = lambda *_: ({'result': 'OK'},) * 2
         kind, _ = rd.classify(self.root / J2598, data, ok, old, set())
@@ -585,7 +610,7 @@ class AbsoluteLoaderMismatch(Tree, unittest.TestCase):
                   b"07_Edit-Project/_mint_flow_v01_pass1.py')\n"
                   b"spec=importlib.util.spec_from_file_location('runner',RUNNER)\n")
         self.assertIsNotNone(ABSOLUTE_LOADER.search(loader))
-        self.assertIsNotNone(ABSOLUTE_LOADER.search((REPO / J2598).read_bytes()))
+        self.assertIsNotNone(ABSOLUTE_LOADER.search(J2598_FIXTURE))
         retired = loader.replace(b'/Volumes/MiniWork/scratch/gone/', b'')
         self.assertIsNone(ABSOLUTE_LOADER.search(retired))
 
