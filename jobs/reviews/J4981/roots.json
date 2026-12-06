@@ -834,7 +834,7 @@
  },
  {
   "root": "~/_desk/state/flow/hos008-j2241",
-  "action": "registry",
+  "action": "refresh",
   "rows": 4,
   "classes": {
    "unresolved": 4
@@ -844,7 +844,21 @@
    "~/_desk/state/flow/hos008-j2241/j2589_t3.py",
    "~/_desk/state/flow/hos008-j2241/j2598_t4.py",
    "~/_desk/state/flow/hos008-j2241/resume_t2.py"
-  ]
+  ],
+  "keep": [
+   "manifest.json",
+   "recipe_dry_run.json",
+   "SPEND_PR.md",
+   "*_create.json",
+   "__pycache__/"
+  ],
+  "sha256": {
+   "j2575_t2.py": "06fa96a030938205d1a012b642242525e46fb6482abcdb9af979dbf81bed71ee",
+   "j2589_t3.py": "41c32337e3944bfd9c3e2eed30cb06b9a65e0524e8a809eb9bf0d74430e8e4cf",
+   "j2598_t4.py": "9f9ed98a394647ba149b7d2fe091b98ccfd55020d83914bfc1ef0fb18f161fa3",
+   "resume_t2.py": "ebee4fb7aa4d8570196816cef5c255cbd993cfc0fbaa195f69bdacf8f8a12b9e"
+  },
+  "ruling": "J4988 via J4989: move only these four files; keep everything else"
  },
  {
   "root": "/Volumes/MiniWork/desk/worktrees/J4952-chief-hos",
