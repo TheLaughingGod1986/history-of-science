@@ -42,6 +42,11 @@
   "reviewed_findings": [],
   "source": "test_flow_policy_refusal.py"
  },
+ "48edcd303bce39eff2c12c8e1ea9704cb735e92f3b2f114249987ac7bd18ba58": {
+  "class": "read_only_test",
+  "reviewed_findings": [],
+  "source": "test_j4682_flow_compatibility.py"
+ },
  "4de2344ffe242a1464dac0543f92021e4a6528317f83ef85a8c6a909b70ef323": {
   "class": "read_only_test",
   "reviewed_findings": [],
@@ -173,11 +178,6 @@
   "class": "read_only_test",
   "reviewed_findings": [],
   "source": "test_hos009_tranche2_runner.py"
- },
- "f41bc99dae8023850b136397bd0d6d648135190eaf5014850f9124077c6e0937": {
-  "class": "read_only_test",
-  "reviewed_findings": [],
-  "source": "test_j4682_flow_compatibility.py"
  },
  "f6aa88161f7aae891869a52a19112101c1bbfb2f5949f93cd747d49546f70cd4": {
   "class": "dynamic_consumer",

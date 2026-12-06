@@ -60,3 +60,31 @@ J4983 for this root: immediately before the move, re-hash each file and re-check
 Unchanged: readers.py roots, SKIP and replay checks; every other root and row; the J4983 hold and window. J4983 now also waits for J4989 (this amendment on main). J4659 stays held until a full inventory shows compatibility and its own guarded-apply approvals still hold.
 
 State at 13:35Z 6 Dec (J4989): all four hashes match the table; no running process or tmux session runs them; the only live queue jobs naming the folder are J4983 and J4989.
+
+## Follow-up (J4994, from the J4981 delegated Chief ruling, gemini, 6 Dec 2026)
+
+Producer: claudecode (worker). Needs independent non-producer review and an elected-Chief merge before J4983 runs. Evidence: post-J4988 stdin inventory on HOS main `761c1d78` at 13:22Z (`~/_desk/J4981/post_j4988_blocking.json`, 354 blocking rows, `coverage_complete` False).
+
+**HOS main.** `02_Video-Projects/008_Lightning-Franklin/07_Edit-Project/J2598/runner.py` (SHA-256 `9f9ed98a...`), the only blocking file left on HOS main, is retired from the tree in this PR (`J2598/RETIRED.md`; `CREATE.json`, `REPORT.md`, `TAKE.json` kept). It is not repointed or registered. The `AbsoluteLoaderMismatch` tests now use an inline, never-executed fixture of its loader shape and assert the file is absent and unregistered.
+
+**File-only guards (mandatory for J4983).** These roots are live or shared folders. J4983 moves only the files named in each row's `move_only` (re-hash where `sha256` is given; a mismatch stops that file), never the folder, and leaves everything else in place:
+
+| root | move only | stays |
+|---|---|---|
+| `~/_desk/logs` | `J2033-codex-probe.py`, `J2033-verify-completion.py`, `J2915/preflight_j2915.py` | every other log and `.done` file |
+| `~/_desk/rescue` | `j3262_pr705_untracked/_mint_hos_009_thumbs_flow_v01.py` | every other rescue folder, including `~/_desk/rescue/J4981/` |
+| `~/_desk/J4898`, `~/_desk/J4979`, `~/_desk/J4981` | `inv.py` | `inventory_result.json`, `blocking.json`, reports and notes |
+| `/Volumes/MiniWork/desk/worker/slot2` | the `history-of-science` folder only (`move_scope`) | `slot2/orbit-with-ben`, `slot2/studio`, `slot2/ww2-channel` |
+
+For `slot2`, first check that no process, tmux session or launchd job has its cwd, `HOS_REPO` or `OWB_REPO` under `slot2` (it is also reached as `~/_desk/worker/slot2`) and that `slot2/history-of-science` is still clean at `c8787ce6`. Any live use: skip the root and park it for the Chief.
+
+**Roots added or changed (re-checked 13:44Z: queue, open HOS PRs, processes):**
+
+- `/Volumes/MiniWork/scratch/J4985-hos` (2 rows; J4985 done, PR 953 merged) and `/Volumes/MiniWork/scratch/J4988-hos` (1 row; J4988 done): new, `move`. Both worktrees clean with nothing unpushed.
+- `~/_desk/J4981`: new, `move`, `inv.py` only (file-only guard above).
+- `~/_desk/J4806/wt`: `registry` -> `move` (J4806 done, branch pushed, no open PR).
+- `/Volumes/MiniWork/desk/worktrees/J4952-chief-hos`: `registry` -> `move` (J4952 cancelled, PR 946 merged).
+- `~/_desk/J4959/wt`: `registry` -> `refresh` (HOS PR 947 still open): `git checkout --detach origin/main` once this PR is on main, so it no longer holds `J2598/runner.py`; the branch stays on origin for PR 947.
+- `J4532-hos-review` (detached `90146c98`, locked) and `J4532-hos-records` (`c9c3bf18`, branch pushed): new `nas_root` rows beside `J4532-hos-sparse` (J4532 done). At 13:22Z the SMB AppleDouble file `J4532-hos-review/00_Brand/Channel-Setup/audits/._start_studio_chrome_cdp.sh` (ENOENT) made `coverage_complete` False. J4983 unregisters all three on the Mini only, by moving `.git/worktrees/J4532-hos-{review,records,sparse}` to `~/_desk/rescue/J4981/`. No file on the NAS is touched.
+
+Unchanged: `readers.py`, `guarded_apply.py`, `review_check.py`, roots, SKIP and replay checks; every other row; the J4983 date hold (2026-12-07T01:00:00Z) and 01:00-06:00 window. J4659 stays held.
