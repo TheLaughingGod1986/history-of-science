@@ -454,6 +454,68 @@ class Inventory(Tree, unittest.TestCase):
             require_compatible(report)
 
 
+
+class RegisteredConsumers(Tree, unittest.TestCase):
+    """J4984 (J4981 ruling step 6): current HOS-main consumers that load the 013 runner by repo path."""
+    DEP = '02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/_mint_flow_v01_pass1.py'
+    NEW = ('02_Video-Projects/009_The-Falling-Moon-Gravity/08_Thumbnail/_mint_hos_009_thumbs_flow_v01.py',
+           'jobs/reviews/J4653/audit.py', 'jobs/reviews/J4725/post_entry9.py')
+
+    def test_entries_pin_current_content_and_name_the_loaded_runner(self):
+        registry = rd.load_registry()
+        for rel in self.NEW:
+            data = (REPO / rel).read_bytes()
+            entry = registry[digest(data)]
+            self.assertEqual(entry, {'class': 'dynamic_consumer', 'dependencies': [self.DEP], 'source': rel})
+            # The entry must describe what the script really loads: the 013 runner, relative to this repo.
+            self.assertIn(b'013_Darwin-Wallace-Evolution/07_Edit-Project', data, rel)
+            self.assertIn(b'_mint_flow_v01_pass1', data, rel)
+            self.assertNotIn(b'/Users/', data, rel)
+            self.assertNotIn(b'/Volumes/', data, rel)
+
+    def test_dependency_resolved_replayed_and_refused(self):
+        for rel in self.NEW:
+            self.put(rel, (REPO / rel).read_bytes())
+        names = {Path(rel).name for rel in self.NEW}
+        self.assertEqual(set(self.classes().values()), {'unresolved'})
+        dep = self.put(self.DEP, (REPO / self.DEP).read_bytes())
+        report = self.scan()
+        rows = {Path(r['path']).name: r for r in report['readers']}
+        for name in names:
+            self.assertEqual(rows[name]['class'], 'dynamic_consumer', name)
+            self.assertEqual(rows[name]['dependencies'][0]['sha256'], digest((REPO / self.DEP).read_bytes()))
+        require_compatible(report)
+        # A dependency that no longer replays session_blocked makes every consumer incompatible.
+        dep.write_text(dep.read_text().replace('kind == "session_blocked"', 'kind == "gone"').replace('kind == "reserve"', 'kind == "x"'))
+        classes = self.classes()
+        self.assertEqual({classes[n] for n in names}, {'incompatible_consumer'})
+        with self.assertRaises(ValueError):
+            require_compatible(self.scan())
+
+    def test_edited_copy_is_not_registered(self):
+        for rel in self.NEW:
+            self.put(rel, (REPO / rel).read_bytes() + b'\n# edited\n')
+        self.put(self.DEP, (REPO / self.DEP).read_bytes())
+        classes = self.classes()
+        self.assertEqual({classes[Path(rel).name] for rel in self.NEW}, {'unresolved'})
+
+    def test_consumers_with_a_missing_guard_stay_blocking(self):
+        # J2642 loads a deleted /Volumes/MiniWork runner copy: not registered, so it stays unresolved.
+        rel = 'jobs/reviews/J2642/reconcile_chained.py'
+        data = (REPO / rel).read_bytes()
+        self.assertNotIn(digest(data), rd.load_registry())
+        self.put(rel, data)
+        self.put(self.DEP, (REPO / self.DEP).read_bytes())
+        self.assertEqual(self.classes()['reconcile_chained.py'], 'unresolved')
+        # A registered J2598 runner copy away from its dependency (as in _desk/state/flow/hos008-j2241) is unresolved.
+        runner = '02_Video-Projects/008_Lightning-Franklin/07_Edit-Project/J2598/runner.py'
+        self.put('state/flow/hos008-j2241/j2598_t4.py', (REPO / runner).read_bytes())
+        report = self.scan()
+        row = next(r for r in report['readers'] if r['path'].endswith('j2598_t4.py'))
+        self.assertEqual((row['class'], row['reason'][:18]), ('unresolved', 'dependency missing'))
+        with self.assertRaises(ValueError):
+            require_compatible(report)
+
 @unittest.skipUnless(shutil.which('lsof'), 'process guard needs lsof (the Mini has it)')
 class ProcessGuard(Tree, unittest.TestCase):
     """Real subprocesses on a temporary .../flow/shared path."""
