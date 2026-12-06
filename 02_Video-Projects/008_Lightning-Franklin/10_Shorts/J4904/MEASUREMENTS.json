@@ -1,0 +1,326 @@
+{
+  "job": "J4904",
+  "agent": "macbook",
+  "noise_threshold_db": -40,
+  "results": [
+    {
+      "youtube_id": "G0IcPkqhDCg",
+      "master": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/008_Lightning-Franklin/10_Shorts/J4258/v02/hos_008_s05_franklins_bells_v02.mp4",
+      "master_sha256": "99f840df76606a06ab27f20602d4696b1d82c1360502b4428a79d436584d6357",
+      "vo_sha256": "74895235cdb2266e68ae5cdca2b68404b7e6f4afda3165ac68e36ce2a11c8c00",
+      "words_source": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/008_Lightning-Franklin/10_Shorts/J4258/v02/qa/words.json",
+      "words_sha256": "911acaeea7840302d0b93e87041fdf845f71073eaed75ea1191a3357ab94a0a1",
+      "before": {
+        "first_word": "In",
+        "first_word_s": 0.05,
+        "gaps_over_0_4_s": [
+          {
+            "after": "fifty-two,",
+            "before": "Franklin",
+            "start": 2.03,
+            "end": 2.57,
+            "duration": 0.54
+          },
+          {
+            "after": "house.",
+            "before": "He",
+            "start": 5.47,
+            "end": 5.99,
+            "duration": 0.52
+          }
+        ]
+      },
+      "acoustic_silences_opening_s": [
+        {
+          "start": 0.0,
+          "end": 0.041625,
+          "duration": 0.041625
+        },
+        {
+          "start": 1.546937,
+          "end": 1.588792,
+          "duration": 0.041855
+        },
+        {
+          "start": 2.078229,
+          "end": 2.506417,
+          "duration": 0.428188
+        },
+        {
+          "start": 5.486667,
+          "end": 6.01,
+          "duration": 0.523333
+        }
+      ],
+      "cuts_removed_s": [
+        [
+          2.2,
+          2.4
+        ],
+        [
+          5.666666666666667,
+          5.833333333333333
+        ]
+      ],
+      "draft": {
+        "file": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/008_Lightning-Franklin/10_Shorts/J4904/hos_008_s05_franklins_bells_v02_gapclosed_J4904.mp4",
+        "sha256": "27388c9f95db6fe81754661a3926db7a7d3a936c814e332409bc546c5f020dde",
+        "vo_file": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/008_Lightning-Franklin/10_Shorts/J4904/hos_008_s05_franklins_bells_v02_gapclosed_J4904_vo.wav",
+        "vo_sha256": "fe799345a51e4d68002803e859fab5d345b37a79a2034663d7ef543d1bb4562a",
+        "duration_s": 16.033008,
+        "after": {
+          "first_word": "In",
+          "first_word_s": 0.05,
+          "gaps_over_0_4_s": []
+        },
+        "acoustic_silences_opening_s": [
+          {
+            "start": 0.0,
+            "end": 0.041625,
+            "duration": 0.041625
+          },
+          {
+            "start": 1.546937,
+            "end": 1.588792,
+            "duration": 0.041855
+          },
+          {
+            "start": 2.078229,
+            "end": 2.306417,
+            "duration": 0.228188
+          },
+          {
+            "start": 5.286667,
+            "end": 5.643333,
+            "duration": 0.356666
+          }
+        ],
+        "decode": "PASS",
+        "speech_samples_removed": false,
+        "removed_s": 0.3666666666666658,
+        "note": "AV ripple edit: burned captions, date card and title all advance after each cut. Full title now begins before 9 s; draft only, Chief review required. Existing sidecar captions must be retimed before any upload.",
+        "superseded_first_draft": {
+          "file": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/008_Lightning-Franklin/10_Shorts/J4904/hos_008_s05_franklins_bells_v02_gapclosed_J4904.mp4",
+          "sha256": "27388c9f95db6fe81754661a3926db7a7d3a936c814e332409bc546c5f020dde",
+          "reason": "Opening gate failed true peak -0.4 dBTP; retained untouched."
+        },
+        "audio_finish": "No passing audio finish. This original ripple draft is NOT release-ready: opening gate true peak -0.4 dBTP.",
+        "failed_loudnorm_draft": {
+          "file": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/008_Lightning-Franklin/10_Shorts/J4904/hos_008_s05_franklins_bells_v02_gapclosed_J4904_levelled.mp4",
+          "sha256": "e30723bfb38c6b5dc2725f128bf21e62050d3643d210dfecabe8d0ea3f56b5c4",
+          "reason": "Single-pass loudnorm failed AAC true peak at +2.4 dBTP; not approved."
+        },
+        "failed_limiter_draft": {
+          "file": "/Users/ben/_desk/J4904-bells-limited.mp4",
+          "sha256": "732e841aadc6bfb4ddd88407f183d68794db8093d0541e356373aa3ee2441c43",
+          "reason": "Opening gate failed -15.4 LUFS / -0.5 dBTP; not approved."
+        },
+        "failed_clipped_draft": {
+          "file": "/Users/ben/_desk/J4904-bells-finished.mp4",
+          "sha256": "0ecda24d52584885248e262700689b999c10716ab58be4453edf0c57167b41ff",
+          "reason": "Opening gate failed true peak +1.7 dBTP; not approved."
+        },
+        "release_ready": false
+      }
+    },
+    {
+      "youtube_id": "Q06JznmpgyE",
+      "master": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/008_Lightning-Franklin/10_Shorts/J4322/v03/hos_008_s06_marly_lightning_v03.mp4",
+      "master_sha256": "ca4e890b2838e6df1b6a7ccb665e6e050808d971dc1ca52bfd55b9a08ee4a384",
+      "vo_sha256": "d752b0b99c13ff6464599f62408dce1f88a9780eb8ec5ff6ba6b13b786383503",
+      "words_source": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/008_Lightning-Franklin/10_Shorts/J4322/v03/words.json",
+      "words_sha256": "b5149958b0faead5f688f1736fe32f0caff7f605d6baf4806e21a44921085122",
+      "before": {
+        "first_word": "sparks",
+        "first_word_s": 0.28,
+        "gaps_over_0_4_s": [
+          {
+            "after": "rod.",
+            "before": "It",
+            "start": 1.9,
+            "end": 2.56,
+            "duration": 0.66
+          },
+          {
+            "after": "fifty-two,",
+            "before": "in",
+            "start": 5.42,
+            "end": 5.88,
+            "duration": 0.46
+          }
+        ]
+      },
+      "acoustic_silences_opening_s": [
+        {
+          "start": 0.0,
+          "end": 0.087625,
+          "duration": 0.087625
+        },
+        {
+          "start": 0.235375,
+          "end": 0.302896,
+          "duration": 0.067521
+        },
+        {
+          "start": 0.587542,
+          "end": 0.671604,
+          "duration": 0.084062
+        },
+        {
+          "start": 0.787271,
+          "end": 0.85975,
+          "duration": 0.072479
+        },
+        {
+          "start": 1.909188,
+          "end": 2.523771,
+          "duration": 0.614583
+        },
+        {
+          "start": 3.036771,
+          "end": 3.137417,
+          "duration": 0.100646
+        },
+        {
+          "start": 3.139708,
+          "end": 3.222812,
+          "duration": 0.083104
+        },
+        {
+          "start": 3.305958,
+          "end": 3.505167,
+          "duration": 0.199209
+        },
+        {
+          "start": 5.487833,
+          "end": 5.859104,
+          "duration": 0.371271
+        }
+      ],
+      "cuts_removed_s": [
+        [
+          2.033333333333333,
+          2.3666666666666667
+        ],
+        [
+          5.6,
+          5.733333333333333
+        ]
+      ],
+      "draft": {
+        "file": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/008_Lightning-Franklin/10_Shorts/J4904/hos_008_s06_marly_lightning_v03_gapclosed_J4904.mp4",
+        "sha256": "f34b63891eb6150a719058454397809c0bfcfcd3c7e03db518d03528fc3321d8",
+        "vo_file": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/008_Lightning-Franklin/10_Shorts/J4904/hos_008_s06_marly_lightning_v03_gapclosed_J4904_vo.wav",
+        "vo_sha256": "432f7107e8ce2eebe88522bf4184324dbce95697040f0e2959501505c010a7f1",
+        "duration_s": 16.133333,
+        "after": {
+          "first_word": "sparks",
+          "first_word_s": 0.28,
+          "gaps_over_0_4_s": []
+        },
+        "acoustic_silences_opening_s": [
+          {
+            "start": 0.0,
+            "end": 0.087625,
+            "duration": 0.087625
+          },
+          {
+            "start": 0.235375,
+            "end": 0.302896,
+            "duration": 0.067521
+          },
+          {
+            "start": 0.587542,
+            "end": 0.671604,
+            "duration": 0.084062
+          },
+          {
+            "start": 0.787271,
+            "end": 0.85975,
+            "duration": 0.072479
+          },
+          {
+            "start": 1.909188,
+            "end": 2.190437,
+            "duration": 0.281249
+          },
+          {
+            "start": 2.703437,
+            "end": 2.804083,
+            "duration": 0.100646
+          },
+          {
+            "start": 2.806375,
+            "end": 2.889479,
+            "duration": 0.083104
+          },
+          {
+            "start": 2.972625,
+            "end": 3.171833,
+            "duration": 0.199208
+          },
+          {
+            "start": 5.1545,
+            "end": 5.392437,
+            "duration": 0.237937
+          }
+        ],
+        "decode": "PASS",
+        "speech_samples_removed": false,
+        "removed_s": 0.46666666666666723,
+        "note": "AV ripple edit: burned captions, date card and title all advance after each cut. Full title now begins before 9 s; draft only, Chief review required. Existing sidecar captions must be retimed before any upload."
+      }
+    },
+    {
+      "youtube_id": "WRbU25M0joY",
+      "master": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/008_Lightning-Franklin/10_Shorts/J4413/v04-final/hos_008_s07_leyden_jar_v04.mp4",
+      "master_sha256": "e08bd1ded93bd7c25ef4d3bfaa591c44341c37e1b2fa4e70d878c72cd817f4ff",
+      "vo_sha256": "271ea8e93e929159dc6b147d404d787d058839ce5b5a4219296e9586f4b59162",
+      "words_source": "/Users/ben/_desk/worker/history-of-science/02_Video-Projects/008_Lightning-Franklin/10_Shorts/J4413/v04/words.json",
+      "words_sha256": "fffe24d33c63030d5582d1f617bab997a2ac168cfac3d70baeb57c3b2e34968c",
+      "before": {
+        "first_word": "It",
+        "first_word_s": 0.04,
+        "gaps_over_0_4_s": []
+      },
+      "acoustic_silences_opening_s": [
+        {
+          "start": 0.296812,
+          "end": 0.337625,
+          "duration": 0.040813
+        },
+        {
+          "start": 1.602896,
+          "end": 1.652167,
+          "duration": 0.049271
+        },
+        {
+          "start": 2.476417,
+          "end": 2.599333,
+          "duration": 0.122916
+        },
+        {
+          "start": 3.071917,
+          "end": 3.125667,
+          "duration": 0.05375
+        },
+        {
+          "start": 4.207292,
+          "end": 4.322792,
+          "duration": 0.1155
+        },
+        {
+          "start": 4.709625,
+          "end": 4.807187,
+          "duration": 0.097562
+        },
+        {
+          "start": 5.769771,
+          "end": 5.835125,
+          "duration": 0.065354
+        }
+      ],
+      "cuts_removed_s": []
+    }
+  ]
+}
