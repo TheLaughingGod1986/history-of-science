@@ -26,6 +26,10 @@ Those are in `_archive/` for history only. Every rule they held that still appli
 
 - **Table note (Ben, 7 Nov 2026):** Thursday 11:30 was the preferred go-public-day Short (same idea as Orbit's Short on the long's day), but it would publish before the Thu 18:00 long and break "never a Short before its long is public". Saturday 11:30 takes that slot — the next free day that is not already a Short day (Fri · Sun · Tue).
 - Never more than one Short a day. Never a Short before its long is public.
+- **Shorts angle spacing (U1, Acting Chief ruling J4272, 1 Dec 2026; J4279).** Two rules, checked when a Short is scheduled:
+  - **14-day near-duplicate angle cooldown:** never schedule two Shorts that cover the same mechanism, the same sub-question or the same core noun phrase within 14 days of each other.
+  - **Same-subject spacing (Learnings Rule 35, orbit-with-ben `J3121`):** never 3 Shorts in a row from the same parent film or subject. Put at least 1 different-subject Short between Shorts from the same film, and 2 or more when the earlier one stayed below the channel median.
+  - This is **not** a blanket 14-day freeze on distinct-angle Shorts from the same parent film, and it changes **no live or already-scheduled Short** (including `009`'s scheduled Shorts). It applies to Shorts scheduled from 1 Dec 2026 on.
 - Fill calendar gaps only with ready approved cuts, not placeholders to hit the number.
 - Never a second long on a subject that already has a public long.
 
@@ -365,6 +369,10 @@ Follow `THUMBNAIL_AND_TITLE_RULES.md`. Check every thumb with `python3 00_Brand/
    - description: the real subject first, then chapters named as story beats, then sources, archive credits and one honest line on how the film is made (AI-generated 3D scenes with credited archive images, claims checked against the sources; never "no AI", never naming the AI checkers; AGENTS.md → *Reference lessons*);
    - Test & Compare with 3 thumbs;
    - end screen: the best related long + Subscribe;
+   - **long-to-long chain (E-HOS-12-2, Acting Chief ruling J4272, 1 Dec 2026; J4279):** for new longs packaged from `011` / December 2026 builds on, record it in `PACKAGE_MANIFEST.json` (both fields optional; `lint:package` checks them when set):
+     - `endScreenTargetVideoId`: the topically closest **live** HOS long, plus Subscribe, matching the spoken handoff where that long is live. Use the playlist (`playlistId`) as the end-screen target only when no topical live long exists, and then leave this field `null`.
+     - `infoCards`: 1–2 Info Cards as `{ "atSeconds": …, "videoId": "…" }`, each at or after `1:00` (never in the first minute), placed at a topical bridge or about 50–65% of the runtime, pointing at the topically closest live HOS long.
+     - Existing live longs are untouched without a separate Chief review. `009` `wiyfRnsTfTY` already has its fixed-video end screen, verified in J4053/J4079.
    - captions from the VO script;
    - one pinned comment with the film's open question: `npx tsx --env-file=.env scripts/update-pinned-comment.ts --create --video <id> --question "…?"`, then pin it in Studio (the API can't pin).
 3. **Short:**
