@@ -3,6 +3,7 @@ import importlib.util
 import inspect
 import json
 import os
+import re
 import shutil
 import signal
 import subprocess
@@ -500,21 +501,94 @@ class RegisteredConsumers(Tree, unittest.TestCase):
         self.assertEqual({classes[Path(rel).name] for rel in self.NEW}, {'unresolved'})
 
     def test_consumers_with_a_missing_guard_stay_blocking(self):
-        # J2642 loads a deleted /Volumes/MiniWork runner copy: not registered, so it stays unresolved.
-        rel = 'jobs/reviews/J2642/reconcile_chained.py'
-        data = (REPO / rel).read_bytes()
-        self.assertNotIn(digest(data), rd.load_registry())
-        self.put(rel, data)
-        self.put(self.DEP, (REPO / self.DEP).read_bytes())
-        self.assertEqual(self.classes()['reconcile_chained.py'], 'unresolved')
+        # J4987: J2642's reconcile_chained.py loaded a deleted /Volumes/MiniWork runner copy. It is retired from
+        # the tree (original bytes in git history, see jobs/reviews/J2642/RETIRED.md) and was never registered.
+        self.assertFalse((REPO / 'jobs/reviews/J2642/reconcile_chained.py').exists())
+        self.assertNotIn(J2642_RETIRED_SHA, rd.load_registry())
         # A registered J2598 runner copy away from its dependency (as in _desk/state/flow/hos008-j2241) is unresolved.
-        runner = '02_Video-Projects/008_Lightning-Franklin/07_Edit-Project/J2598/runner.py'
-        self.put('state/flow/hos008-j2241/j2598_t4.py', (REPO / runner).read_bytes())
+        self.put('state/flow/hos008-j2241/j2598_t4.py', (REPO / J2598).read_bytes())
         report = self.scan()
         row = next(r for r in report['readers'] if r['path'].endswith('j2598_t4.py'))
-        self.assertEqual((row['class'], row['reason'][:18]), ('unresolved', 'dependency missing'))
+        self.assertEqual(row['class'], 'unresolved')
         with self.assertRaises(ValueError):
             require_compatible(report)
+
+
+J2598 = '02_Video-Projects/008_Lightning-Franklin/07_Edit-Project/J2598/runner.py'
+J2598_DECLARED = '02_Video-Projects/009_The-Falling-Moon-Gravity/07_Edit-Project/_mint_flow_v05_tranche2.py'
+J2598_OLD_SHA = '9f9ed98a394647ba149b7d2fe091b98ccfd55020d83914bfc1ef0fb18f161fa3'
+J2642_RETIRED_SHA = '4b36a66c51e150ffbe15e154231058555bc42ff2a13c5d0398bf5043bbb518fc'
+# A loader root (repo, runner or base) pinned to an absolute machine path instead of the script's own location.
+ABSOLUTE_LOADER = re.compile(rb"""^(?:REPO|ROOT|RUNNER|BASE|HOS)\s*=\s*Path\(\s*['"]/(?:Users|Volumes|private|tmp)/""", re.M)
+
+
+class AbsoluteLoaderMismatch(Tree, unittest.TestCase):
+    """J4987 (J4985 ruling): a consumer whose real loader is an absolute (deleted-worktree) path is not accepted
+    through a registry entry that declares a repo-relative dependency."""
+
+    def test_j2598_runner_loads_an_absolute_worktree_not_its_old_declaration(self):
+        data = (REPO / J2598).read_bytes()
+        # The declared file name appears, but it is resolved under a fixed absolute (now deleted) worktree,
+        # not relative to the runner's own repository, so the repo-relative declaration did not describe it.
+        self.assertIn(b"REPO=Path('/Users/benjaminoats/_desk/wt/hos-J2241')", data)
+        self.assertIn(b"load('j2241_guard',REPO/'" + J2598_DECLARED.encode() + b"')", data)
+        self.assertNotIn(b'Path(__file__).resolve().parents', data)
+
+    def test_false_j2598_entry_is_gone_and_runner_stays_unresolved_next_to_its_old_dependency(self):
+        registry = rd.load_registry()
+        self.assertNotIn(J2598_OLD_SHA, registry)
+        self.assertNotIn(J2598, [e['source'] for e in registry.values()])
+        data = (REPO / J2598).read_bytes()
+        self.assertEqual(digest(data), J2598_OLD_SHA)
+        # Even with the formerly declared repo-relative dependency present and replaying OK, the runner is refused.
+        self.put(J2598, data)
+        self.put(J2598_DECLARED, (REPO / J2598_DECLARED).read_bytes())
+        report = self.scan()
+        row = next(r for r in report['readers'] if r['path'].endswith('J2598/runner.py'))
+        self.assertEqual((row['class'], row['reason']), ('unresolved', 'consumer not in the hash-pinned registry'))
+        with self.assertRaises(ValueError):
+            require_compatible(report)
+
+    def test_the_old_entry_would_have_accepted_it(self):
+        # Why the entry had to go: classify trusts the declared dependency, so the mismatch passed as compatible.
+        data = (REPO / J2598).read_bytes()
+        self.put(J2598, data)
+        self.put(J2598_DECLARED, (REPO / J2598_DECLARED).read_bytes())
+        old = dict(rd.load_registry(), **{J2598_OLD_SHA: {
+            'class': 'dynamic_consumer', 'dependencies': [J2598_DECLARED], 'source': J2598}})
+        ok = lambda *_: ({'result': 'OK'},) * 2
+        kind, _ = rd.classify(self.root / J2598, data, ok, old, set())
+        self.assertEqual(kind, 'dynamic_consumer')
+        kind, details = rd.classify(self.root / J2598, data, ok, rd.load_registry(), set())
+        self.assertEqual((kind, details['reason']), ('unresolved', 'consumer not in the hash-pinned registry'))
+
+    def test_every_registered_consumer_loads_what_it_declares(self):
+        # Registry-wide: a dynamic_consumer present in this repo at its pinned hash must not load an absolute
+        # /Users or /Volumes path and must name each declared dependency in its own bytes.
+        checked = 0
+        for sha, entry in rd.load_registry().items():
+            if entry['class'] != 'dynamic_consumer' or not (REPO / entry['source']).is_file():
+                continue
+            data = (REPO / entry['source']).read_bytes()
+            if digest(data) != sha:
+                continue
+            checked += 1
+            self.assertIsNone(ABSOLUTE_LOADER.search(data), entry['source'])
+            for dep in entry['dependencies']:
+                self.assertIn(Path(dep).stem.encode(), data, (entry['source'], dep))
+        self.assertGreaterEqual(checked, 3)
+
+    def test_registered_absolute_loader_with_relative_declaration_is_caught(self):
+        # The invariant above fails on a synthetic copy of the J2642/J2598 pattern.
+        loader = (b"from pathlib import Path\nimport importlib.util\n"
+                  b"RUNNER=Path('/Volumes/MiniWork/scratch/gone/02_Video-Projects/013_Darwin-Wallace-Evolution/"
+                  b"07_Edit-Project/_mint_flow_v01_pass1.py')\n"
+                  b"spec=importlib.util.spec_from_file_location('runner',RUNNER)\n")
+        self.assertIsNotNone(ABSOLUTE_LOADER.search(loader))
+        self.assertIsNotNone(ABSOLUTE_LOADER.search((REPO / J2598).read_bytes()))
+        retired = loader.replace(b'/Volumes/MiniWork/scratch/gone/', b'')
+        self.assertIsNone(ABSOLUTE_LOADER.search(retired))
+
 
 @unittest.skipUnless(shutil.which('lsof'), 'process guard needs lsof (the Mini has it)')
 class ProcessGuard(Tree, unittest.TestCase):
