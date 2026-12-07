@@ -1,0 +1,107 @@
+{
+  "ok": true,
+  "dryRun": false,
+  "method": "youtube_data_api_package",
+  "upload": {
+    "published": true,
+    "scheduledOnPlatform": true,
+    "scheduledFor": "2026-12-03T18:00:00.000Z",
+    "platformPostId": "wiyfRnsTfTY",
+    "platformUrl": "https://youtu.be/wiyfRnsTfTY",
+    "message": "Uploaded to YouTube; scheduled to go live at 2026-12-03T18:00:00.000Z; thumbnail set",
+    "responseSummary": "{\"id\":\"wiyfRnsTfTY\",\"privacyStatus\":\"private\",\"publishAt\":\"2026-12-03T18:00:00.000Z\"}"
+  },
+  "package": {
+    "title": "How Isaac Newton Proved Gravity Using the Moon",
+    "format": "longform",
+    "privacy": "private",
+    "tagCount": 8,
+    "hasPinnedComment": false,
+    "thumbnailPath": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/009_The-Falling-Moon-Gravity/08_Thumbnail/Selected/hos_009_thumb_A_it_misses_v01.jpg",
+    "scheduledAt": "2026-12-03T18:00:00.000Z",
+    "sources": {
+      "manifest": "/Volumes/MiniWork/scratch/J3501-hos/02_Video-Projects/009_The-Falling-Moon-Gravity/11_Upload-Package/PACKAGE_MANIFEST.json",
+      "descriptionFile": "/Volumes/MiniWork/scratch/J3501-hos/02_Video-Projects/009_The-Falling-Moon-Gravity/11_Upload-Package/Descriptions/moon_long_description_v01.txt",
+      "chaptersFile": "/Volumes/MiniWork/scratch/J3501-hos/02_Video-Projects/009_The-Falling-Moon-Gravity/11_Upload-Package/Chapters/moon_long_chapters_v03.txt",
+      "tagsFile": "/Volumes/MiniWork/scratch/J3501-hos/02_Video-Projects/009_The-Falling-Moon-Gravity/11_Upload-Package/Tags/moon_long_tags_v01.txt",
+      "video": "/Volumes/MiniWork/scratch/J3314-assembly/hos009_long_master_v03.mp4",
+      "thumbnail": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/009_The-Falling-Moon-Gravity/08_Thumbnail/Selected/hos_009_thumb_A_it_misses_v01.jpg"
+    }
+  },
+  "postUpload": {
+    "firstCommentPosted": false,
+    "commentMessage": null,
+    "playlistAdded": true,
+    "playlistMessage": "added to playlist"
+  },
+  "buffer": null,
+  "studioFinish": {
+    "videoId": "wiyfRnsTfTY",
+    "studioEditUrl": "https://studio.youtube.com/video/wiyfRnsTfTY/edit",
+    "items": [
+      {
+        "id": "api_metadata",
+        "required": true,
+        "status": "api_done",
+        "title": "Title · description · tags · schedule · video",
+        "detail": "Uploaded via YouTube Data API"
+      },
+      {
+        "id": "primary_thumbnail",
+        "required": true,
+        "status": "api_done",
+        "title": "Primary thumbnail",
+        "detail": "Set via thumbnails.set",
+        "studioUrlHint": "https://studio.youtube.com/video/wiyfRnsTfTY/edit"
+      },
+      {
+        "id": "title_thumb_abc",
+        "required": true,
+        "status": "pending_studio",
+        "title": "Title + thumbnail ABC (Test & Compare)",
+        "detail": "Studio A/B Testing — titles (2) · thumbs (2). Not available via Data API.",
+        "studioUrlHint": "https://studio.youtube.com/video/wiyfRnsTfTY/edit"
+      },
+      {
+        "id": "first_comment",
+        "required": false,
+        "status": "n/a",
+        "title": "First / pinned comment text",
+        "detail": "No pinned comment file in package",
+        "studioUrlHint": "https://studio.youtube.com/video/wiyfRnsTfTY/comments"
+      },
+      {
+        "id": "pin_comment",
+        "required": false,
+        "status": "n/a",
+        "title": "Pin the comment",
+        "detail": "Studio only — no official Data API pin endpoint",
+        "studioUrlHint": "https://studio.youtube.com/video/wiyfRnsTfTY/comments"
+      },
+      {
+        "id": "related_watch_next",
+        "required": false,
+        "status": "n/a",
+        "title": "Related video (full film)",
+        "detail": "Desktop Studio: Content → Short → Related video → its own full film (once that long is public) → Save. Required. No new Short pins.",
+        "studioUrlHint": "https://studio.youtube.com/video/wiyfRnsTfTY/edit"
+      },
+      {
+        "id": "end_screens_cards",
+        "required": true,
+        "status": "pending_studio",
+        "title": "End screen + cards",
+        "detail": "Studio only — subscribe + best next video",
+        "studioUrlHint": "https://studio.youtube.com/video/wiyfRnsTfTY/edit"
+      },
+      {
+        "id": "playlist",
+        "required": false,
+        "status": "api_done",
+        "title": "Add to playlist",
+        "detail": "Added to PLEbpfUzWzcXU"
+      }
+    ],
+    "summary": "API upload done (wiyfRnsTfTY). 2 required Studio finish step(s) remain."
+  }
+}
