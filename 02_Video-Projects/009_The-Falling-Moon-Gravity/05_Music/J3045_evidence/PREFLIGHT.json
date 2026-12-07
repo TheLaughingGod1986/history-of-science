@@ -1,0 +1,43 @@
+{
+  "job": "J3045",
+  "checked_at": "2026-11-18T11:57:43.078008+00:00",
+  "subscription_http": 200,
+  "subscription": {
+    "tier": "creator",
+    "status": "active",
+    "character_count": 62352,
+    "character_limit": 121114,
+    "max_character_limit_extension": 0,
+    "max_credit_limit_extension": 0,
+    "can_extend_character_limit": false,
+    "allowed_to_extend_character_limit": false
+  },
+  "missing_required_fields": [
+    "current_overage_amount"
+  ],
+  "current_overage_amount_paths": [],
+  "recorder_lock_held": true,
+  "pause_file_present": false,
+  "remaining_before_pending": 58762,
+  "pending_spend_reconciliation": "not completed: mandatory overage field absent; stopped before spend authorization",
+  "tariff": {
+    "url": "https://elevenlabs.io/pricing",
+    "read_date": "2026-11-18",
+    "published_credits_per_minute": 900,
+    "requested_seconds": 180,
+    "estimate": 2700,
+    "with_10_percent_margin": 2970,
+    "cap": 3000,
+    "historical_charge_not_used_as_quote": true
+  },
+  "outcome": "NOT_GENERATED",
+  "reason": "Mandatory fresh current_overage_amount evidence is absent at every level. Unknown billing evidence means no POST under J3043 and SCORE_SCOPE_J3042.",
+  "post_count": 0,
+  "retries": 0,
+  "credits_spent": 0,
+  "cash_gbp": 0,
+  "media_created": false,
+  "music_gate": "NOT RUN: no candidate",
+  "audio_review": "NOT RUN: no candidate; no demonstrated audio_input in this session",
+  "scope_sha256": "6a4e12935ab58292f667afefdea5fd1d9fefc8f43cea90f2fd666bfa3e39b4f8"
+}
