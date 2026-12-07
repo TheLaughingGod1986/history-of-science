@@ -1,6 +1,6 @@
 {
   "film": "008",
-  "about": "J3500 upload of HOS 008 Shorts A v04 (__UtUYdEUwg, Fri 27 Nov 2026 11:30Z) and C v07 (4sYTV_rQcqs, Sun 29 Nov 2026 11:30Z), plus J3811 upload of Short s04 no-patent v01 (f_-BsKZf8X0, Tue 1 Dec 2026 11:30Z), after 008 long YqCWYlv_LCY (Thu 26 Nov 2026 18:00Z), plus J5062 swap of Short s05 Franklin's Bells v02 (G0IcPkqhDCg, Private unscheduled) -> Ben-OK'd v04 (zNcWUK-9SzU, Tue 8 Dec 2026 11:30Z), plus J4470 upload of Short s06 Marly lightning v03 (Q06JznmpgyE, Sat 12 Dec 2026 11:30Z), plus J4589 upload of Short s07 Leyden jar v04 (WRbU25M0joY, Tue 15 Dec 2026 11:30Z).",
+  "about": "J3500 upload of HOS 008 Shorts A v04 (__UtUYdEUwg, Fri 27 Nov 2026 11:30Z) and C v07 (4sYTV_rQcqs, Sun 29 Nov 2026 11:30Z), plus J3811 upload of Short s04 no-patent v01 (f_-BsKZf8X0, Tue 1 Dec 2026 11:30Z), after 008 long YqCWYlv_LCY (Thu 26 Nov 2026 18:00Z), plus J5062 swap of Short s05 Franklin's Bells v02 (G0IcPkqhDCg, Private unscheduled) -> Ben-OK'd v04 (zNcWUK-9SzU, Tue 8 Dec 2026 11:30Z), plus J5063 swap of Short s06 Marly lightning v03 (Q06JznmpgyE, Private unscheduled) -> Ben-OK'd v05 (WFg4FpyoEkE, Sat 12 Dec 2026 11:30Z), plus J4589 upload of Short s07 Leyden jar v04 (WRbU25M0joY, Tue 15 Dec 2026 11:30Z).",
   "shorts": [
     {
       "id": "__UtUYdEUwg",
@@ -87,7 +87,7 @@
       "note": "J5062 swap of G0IcPkqhDCg (v02, now Private + unscheduled, never deleted) -> Ben-OK'd v04 (Mon 7 Dec ~12:20 London, 'These both pass'; HOS PR #950 exact sha256 81d36f510aae740b0265ffb24e6d3f854667a25f35ba1efb2ec79b52bc00ebd9). Private + publishAt Tue 8 Dec 2026 11:30 London (API + verify-swap readback). en-GB captions serving. Custom frame-0 cover set (sha256 3f443c04, archived on NAS J5062_cover_archive). Registered in Orbit social/hos/UPLOADS.json and Buffer mirrored (--channel hos). Studio CDP 9460 reload-verified: Related -> YqCWYlv_LCY (Benjamin Franklin's Kite Experiment Explained), Altered=YES, Not Made for Kids, Visibility=Scheduled."
     },
     {
-      "id": "Q06JznmpgyE",
+      "id": "WFg4FpyoEkE",
       "title": "Who Proved Lightning Is Electricity?",
       "airDate": "2026-12-12T11:30:00Z",
       "promotes": "008",
@@ -103,9 +103,9 @@
       ],
       "madeForKids": false,
       "alteredContent": true,
-      "durationSeconds": 16.6,
-      "cover": "frame 0 of hos_008_s06_marly_lightning_v03 (France caught lightning before Franklin's kite.)",
-      "note": "J4470. Ben OK HOS:ASK:J4421 (cut v03). sha256 ca4e890b2838e6df1b6a7ccb665e6e050808d971dc1ca52bfd55b9a08ee4a384. Private + publishAt Sat 12 Dec 2026 11:30 London (API readback). en-GB captions serving. Custom frame-0 cover set (sha256 1fe8f577, archived on NAS J4470_cover_archive). Registered in Orbit social/hos/UPLOADS.json for Buffer. Studio CDP 9460 reload-verified: Related -> YqCWYlv_LCY (Benjamin Franklin's Kite Experiment Explained), Altered=YES, Not Made for Kids, Visibility=Scheduled."
+      "durationSeconds": 16.13,
+      "cover": "frame 0 of hos_008_s06_marly_lightning_v05 (France caught lightning before Franklin's kite.)",
+      "note": "J5063 swap of Q06JznmpgyE (v03, now Private + unscheduled, never deleted) -> Ben-OK'd v05 (Mon 7 Dec ~12:20 London, 'These both pass'; HOS PR #950 exact sha256 0e198306524402d67d717933b6b3f1d8a32230167af829e694334ec8a30c8cd5). Private + publishAt Sat 12 Dec 2026 11:30 London (API + verify-swap readback). en-GB captions serving. Custom frame-0 cover set (sha256 1fe8f577, archived on NAS J5063_cover_archive). Registered in Orbit social/hos/UPLOADS.json and Buffer mirrored (--channel hos). Studio CDP 9460 reload-verified: Related -> YqCWYlv_LCY (Benjamin Franklin's Kite Experiment Explained), Altered=YES, Not Made for Kids, Visibility=Scheduled."
     },
     {
       "id": "WRbU25M0joY",

@@ -712,18 +712,20 @@
       "thumb": "02_Video-Projects/008_Lightning-Franklin/10_Shorts/11_Upload-Package/s06_marly_lightning_v03/cover.jpg",
       "long": "YqCWYlv_LCY",
       "promotes": "008",
-      "publishAt": "2026-12-12T11:30:00Z",
+      "publishAt": null,
       "privacyStatus": "private",
       "registeredAt": "2026-12-02T19:12:02Z",
       "buffer": "registered in OWB social/hos/UPLOADS.json (long YqCWYlv_LCY) by the upload hook; daily check --channel hos mirrors when scheduled/public",
       "related": "YqCWYlv_LCY (set in Studio, CDP 9460, reload-verified 2026-12-02T20:06Z)",
       "captions": "en-GB standard track serving (API readback 2026-12-02T20:07Z)",
-      "note": "J4470: Ben OK'd s06 v03 (HOS:ASK:J4421, cut v03). New Private id; API readback Private + publishAt 2026-12-12T11:30Z, processed, custom frame-0 thumbnail, en-GB captions serving, long YqCWYlv_LCY linked on line 1; Studio CDP 9460 reload-verified Related -> YqCWYlv_LCY, Altered=YES, Not Made for Kids, Scheduled.",
+      "note": "J5063: Superseded by WFg4FpyoEkE (v05). Private and unscheduled; never deleted. Do not Buffer.",
       "social": {
         "hook": "France caught lightning before Franklin's kite.",
         "question": "Who proved lightning is electricity?",
         "alt": "Blue-white sparks leap from an iron rod in a French garden in front of a ch\u00e2teau, in the 3D cartoon house style, with the caption France caught lightning before Franklin's kite."
-      }
+      },
+      "supersededBy": "WFg4FpyoEkE",
+      "unscheduledAt": "2026-12-07T14:07:25Z"
     },
     "WRbU25M0joY": {
       "kind": "short",
@@ -819,6 +821,30 @@
         "alt": "An 18th-century brick house in Philadelphia under storm clouds, an iron lightning rod on its chimney; hook caption Franklin wired lightning to ring bells in his house."
       },
       "note": "J5062 swap of G0IcPkqhDCg (v02) -> Ben-OK'd v04; Private + scheduled 2026-12-08T11:30:00Z."
+    },
+    "WFg4FpyoEkE": {
+      "kind": "short",
+      "standalone": false,
+      "standaloneTest": false,
+      "file": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/008_Lightning-Franklin/10_Shorts/J4911/marly_v05/hos_008_s06_marly_lightning_v05.mp4",
+      "sha256": "0e198306524402d67d717933b6b3f1d8a32230167af829e694334ec8a30c8cd5",
+      "packageDir": "02_Video-Projects/008_Lightning-Franklin/10_Shorts/11_Upload-Package/s06_marly_lightning_v05",
+      "thumb": "02_Video-Projects/008_Lightning-Franklin/10_Shorts/11_Upload-Package/s06_marly_lightning_v05/cover.jpg",
+      "long": "YqCWYlv_LCY",
+      "promotes": "008",
+      "publishAt": "2026-12-12T11:30:00Z",
+      "privacyStatus": "private",
+      "registeredAt": "2026-12-07T14:04:39Z",
+      "supersedes": "Q06JznmpgyE",
+      "buffer": "registered in OWB social/hos/UPLOADS.json (long YqCWYlv_LCY) and Buffer mirrored via check --channel hos (IG 6b16bdfdd0861ec56402849d, FB meta:1680354177069730, TikTok 6b16be083eda5ce761149852)",
+      "related": "YqCWYlv_LCY (set in Studio, CDP 9460, reload-verified 2026-12-07T14:05:57Z)",
+      "captions": "en-GB standard track serving (API readback 2026-12-07T14:05:10Z)",
+      "social": {
+        "hook": "France caught lightning before Franklin's kite.",
+        "question": "Who proved lightning is electricity?",
+        "alt": "Blue-white sparks leap from an iron rod in a French garden in front of a ch\u00e2teau, in the 3D cartoon house style, with the caption France caught lightning before Franklin's kite."
+      },
+      "note": "J5063 swap of Q06JznmpgyE (v03) -> Ben-OK'd v05; Private + scheduled 2026-12-12T11:30:00Z."
     }
   }
 }
