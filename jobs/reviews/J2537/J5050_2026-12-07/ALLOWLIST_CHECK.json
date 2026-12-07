@@ -1,0 +1,236 @@
+{
+ "job": "J5050",
+ "checked_at": "2026-12-07T09:44Z",
+ "allowlist_source": "J5050 brief (J4212 ruling 3: PRs open on Mon 7 Dec)",
+ "allowlist_count": 37,
+ "open_now": 37,
+ "allowlisted_not_open": [],
+ "opened_after_7_dec_not_allowlisted": [],
+ "protected": {
+  "180": "stays open; never merged or closed"
+ },
+ "prs": [
+  {
+   "createdAt": "2026-10-01T18:14:56Z",
+   "headRefName": "hos-desk",
+   "headRefOid": "a725d38e82e1bc1cf4fae9c686180a7a989f3404",
+   "number": 180
+  },
+  {
+   "createdAt": "2026-11-19T05:23:59Z",
+   "headRefName": "gemini/J3101",
+   "headRefOid": "904015903bab8e61b92f2847bc6b4dd269cc6d02",
+   "number": 660
+  },
+  {
+   "createdAt": "2026-11-19T06:45:01Z",
+   "headRefName": "gemini/J3102",
+   "headRefOid": "f5296dc24e11780d11963b8c9027fed8cf9dfa4c",
+   "number": 661
+  },
+  {
+   "createdAt": "2026-11-20T01:22:54Z",
+   "headRefName": "macbook/J3185",
+   "headRefOid": "6c2f802a8ad5fc0144e9de4287941e6318eb4a58",
+   "number": 683
+  },
+  {
+   "createdAt": "2026-11-20T01:33:18Z",
+   "headRefName": "gemini/J3186",
+   "headRefOid": "3d24d36ff23948d96f64e27ace41e2186698f35e",
+   "number": 684
+  },
+  {
+   "createdAt": "2026-11-20T10:46:28Z",
+   "headRefName": "macbook/J3213",
+   "headRefOid": "efdeefec2e56e5c6b762851b3d9f70116f1cf9c3",
+   "number": 690
+  },
+  {
+   "createdAt": "2026-11-20T11:25:15Z",
+   "headRefName": "macbook/J3214",
+   "headRefOid": "ce20e330d09681d85dd33ec716871ba3050df4bd",
+   "number": 692
+  },
+  {
+   "createdAt": "2026-11-21T00:53:29Z",
+   "headRefName": "gemini/J3263",
+   "headRefOid": "15a974f774ab775aa20e1e8ea582e201ac4f33a8",
+   "number": 707
+  },
+  {
+   "createdAt": "2026-11-22T08:50:29Z",
+   "headRefName": "gemini/J3347",
+   "headRefOid": "f8b443d1355476eb134a86458027102a9c5388a0",
+   "number": 727
+  },
+  {
+   "createdAt": "2026-11-22T08:54:57Z",
+   "headRefName": "macbook/J3350",
+   "headRefOid": "eceb63df46da689286d1c659b2252180fdfbcd45",
+   "number": 728
+  },
+  {
+   "createdAt": "2026-11-22T08:56:34Z",
+   "headRefName": "macbook/J3351",
+   "headRefOid": "89f3409d6d2da65219015f4d031707cc18999828",
+   "number": 729
+  },
+  {
+   "createdAt": "2026-11-23T08:52:07Z",
+   "headRefName": "macbook/J3410",
+   "headRefOid": "cb3b3dbd03f43236f698d92f2f0f42948c95a0ab",
+   "number": 734
+  },
+  {
+   "createdAt": "2026-11-23T08:52:29Z",
+   "headRefName": "gemini/J3409",
+   "headRefOid": "22ad729864b858d01caec60bbf3030126aae7f8b",
+   "number": 735
+  },
+  {
+   "createdAt": "2026-11-24T04:57:22Z",
+   "headRefName": "gemini/J3459",
+   "headRefOid": "5a48feebbc4057b8c7b1cdf76f9fa0673c3ac2c4",
+   "number": 740
+  },
+  {
+   "createdAt": "2026-11-24T04:58:37Z",
+   "headRefName": "macbook/J3460",
+   "headRefOid": "1252e67f70ec40fb79642c561fb57254993925b5",
+   "number": 741
+  },
+  {
+   "createdAt": "2026-11-24T10:42:17Z",
+   "headRefName": "gemini/J3495-hos-search-2027",
+   "headRefOid": "e1970dcdfd3541f62b7b2e0386e2cb0c6e164fbe",
+   "number": 743
+  },
+  {
+   "createdAt": "2026-11-25T19:33:58Z",
+   "headRefName": "gemini/J3736-hos011-price-pass-runner",
+   "headRefOid": "9f04a61a638ea4779b221908a26b715692e1bc8d",
+   "number": 788
+  },
+  {
+   "createdAt": "2026-11-27T07:43:38Z",
+   "headRefName": "codex/J3816",
+   "headRefOid": "2922143e2bc116edd800c63e8bfb42c20abb3c82",
+   "number": 811
+  },
+  {
+   "createdAt": "2026-11-27T14:44:48Z",
+   "headRefName": "codex/J3871",
+   "headRefOid": "c8c3372ef2313ec04cd0baa2312c60a9e6038e2f",
+   "number": 814
+  },
+  {
+   "createdAt": "2026-11-28T06:45:00Z",
+   "headRefName": "codex/J3871-recheck",
+   "headRefOid": "0511c93831348f3c01baf91d33f561f6cc9fa6a9",
+   "number": 820
+  },
+  {
+   "createdAt": "2026-11-29T16:53:44Z",
+   "headRefName": "codex/J4110-sar-ruling",
+   "headRefOid": "b72af697779d40d1cd104d344cae1338c59c6247",
+   "number": 833
+  },
+  {
+   "createdAt": "2026-11-29T19:51:26Z",
+   "headRefName": "codex/J3871-final-recheck",
+   "headRefOid": "27c457dff2caa62202f6da12ec24e3cb0317b8ac",
+   "number": 836
+  },
+  {
+   "createdAt": "2026-12-01T04:28:29Z",
+   "headRefName": "codex/J3871-20261130",
+   "headRefOid": "d221803329651e34e98d4022ffe4f11676f49a4e",
+   "number": 860
+  },
+  {
+   "createdAt": "2026-12-02T13:51:21Z",
+   "headRefName": "codex/J4413-v04",
+   "headRefOid": "af973604c69e9a8cf933b9c4dbb2d05e12f15f19",
+   "number": 879
+  },
+  {
+   "createdAt": "2026-12-03T20:10:51Z",
+   "headRefName": "gemini/j3501-post-public",
+   "headRefOid": "bd1f76e51e88f19994d41618d9fe341d5873c866",
+   "number": 903
+  },
+  {
+   "createdAt": "2026-12-04T00:53:55Z",
+   "headRefName": "gemini/j4683-pr916-review",
+   "headRefOid": "c62358f9b9ce424ead847c9b9feb81f0303fd0ee",
+   "number": 917
+  },
+  {
+   "createdAt": "2026-12-04T02:01:38Z",
+   "headRefName": "macbook/J4689",
+   "headRefOid": "b1910bba4762d5628da54b4cb487b0bec3e10f3d",
+   "number": 918
+  },
+  {
+   "createdAt": "2026-12-04T02:20:02Z",
+   "headRefName": "gemini/j4696-pr916-mini-verification",
+   "headRefOid": "2cd42cb452e43aeb9628b306a0aacd9cf630ecbf",
+   "number": 919
+  },
+  {
+   "createdAt": "2026-12-04T08:33:35Z",
+   "headRefName": "gemini/j4689-pr916-rereview",
+   "headRefOid": "5cef8fee022d199da3803e9be12e34a7ec072481",
+   "number": 921
+  },
+  {
+   "createdAt": "2026-12-04T20:30:00Z",
+   "headRefName": "j4773-hos003-s05-v02",
+   "headRefOid": "8a8af0530d4c456233ec76d46c70b5076c5537b9",
+   "number": 924
+  },
+  {
+   "createdAt": "2026-12-04T20:56:57Z",
+   "headRefName": "j4773-hos003-s05-v03",
+   "headRefOid": "2eeb0cca64fb2fe0ae6d49e012d8842793c64b8c",
+   "number": 925
+  },
+  {
+   "createdAt": "2026-12-04T21:33:06Z",
+   "headRefName": "gemini/j4773-hos009-s06-universal-gravity",
+   "headRefOid": "7be0f206648002b15a06c8b9ff02663e314d812b",
+   "number": 926
+  },
+  {
+   "createdAt": "2026-12-05T10:06:05Z",
+   "headRefName": "macbook/J4533",
+   "headRefOid": "aa1501f569c677809699f14655dbe458fcf7a2cc",
+   "number": 930
+  },
+  {
+   "createdAt": "2026-12-06T04:50:35Z",
+   "headRefName": "codex/J4654-free-frames",
+   "headRefOid": "bae99029ad3e348e542e2b5992b7bf393707c94e",
+   "number": 940
+  },
+  {
+   "createdAt": "2026-12-06T06:59:39Z",
+   "headRefName": "claudecode/J4957-review",
+   "headRefOid": "b62b6ceb36f7b5824cc087bfc68aa14bc3f350e9",
+   "number": 945
+  },
+  {
+   "createdAt": "2026-12-06T07:15:20Z",
+   "headRefName": "claudecode/J4959-watch-prompt",
+   "headRefOid": "3a4d846c12727f6adbd911736351ee99d602fe48",
+   "number": 947
+  },
+  {
+   "createdAt": "2026-12-06T10:53:27Z",
+   "headRefName": "j4978-watch-prep",
+   "headRefOid": "a32ea4bdfb6a2645d6771f8d99a545927378b79c",
+   "number": 950
+  }
+ ]
+}
