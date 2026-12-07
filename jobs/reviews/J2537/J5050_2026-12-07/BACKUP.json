@@ -1,0 +1,9 @@
+{"job":"J5050","at":"2026-12-07T09:54Z","stage":"pre-rewrite backup only; never pushed",
+ "mirror_ref_count":1800,"mirror_refs_sha256":"d659ad00085ad690bca6f72f7d11ade374d0fdad281a9b942c664adb3db7ad97",
+ "main":"798f3341dbf0ac3e4d58a57a377206cc1202e681","hos_desk":"a725d38e82e1bc1cf4fae9c686180a7a989f3404",
+ "old_bundles":{"/Volumes/data/mac-mini-archive/repo-backups/J2537-20261118/hos-before-rewrite.bundle":{"sha256":"d88b84f26218eb4b2c7a667380c14d495ee169de5401543eb5b64f2d882a1914","unchanged":true},
+                "/Volumes/data/mac-mini-archive/repo-backups/J4212-20261130/hos-before-rewrite.bundle":{"sha256":"ac66d8c707dbec3dd88d4917aa93e34c29ebbcc69f23b441c1d9d613209da6bd","unchanged":true}},
+ "refs_not_identical_in_30_nov_bundle":284,
+ "fresh_bundle":{"nas":"/Volumes/data/mac-mini-archive/repo-backups/J5050-20261207/hos-before-rewrite.bundle","sha256_local":"0c0a434269d5ee1cf7e4f206de746e32cab9074b83c10243e4823afca3eced3d","sha256_nas":"0c0a434269d5ee1cf7e4f206de746e32cab9074b83c10243e4823afca3eced3d","bytes":1145120966,"git_bundle_verify":"ok"},
+ "scratch":{"mirror":"/Volumes/MiniWork/scratch/j5050-backup-20261207/hos-original.git","rehearsal":"/Volumes/MiniWork/scratch/j5050-rehearsal-20261207/hos-rehearsal.git"},
+ "driver":"~/_desk/J5050/run.sh + rehearse.py (this folder)"}
