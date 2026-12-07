@@ -1,6 +1,6 @@
 {
   "film": "008",
-  "about": "J3500 upload of HOS 008 Shorts A v04 (__UtUYdEUwg, Fri 27 Nov 2026 11:30Z) and C v07 (4sYTV_rQcqs, Sun 29 Nov 2026 11:30Z), plus J3811 upload of Short s04 no-patent v01 (f_-BsKZf8X0, Tue 1 Dec 2026 11:30Z), after 008 long YqCWYlv_LCY (Thu 26 Nov 2026 18:00Z), plus J4289 upload of Short s05 Franklin's Bells v02 (G0IcPkqhDCg, Tue 8 Dec 2026 11:30Z), plus J4470 upload of Short s06 Marly lightning v03 (Q06JznmpgyE, Sat 12 Dec 2026 11:30Z), plus J4589 upload of Short s07 Leyden jar v04 (WRbU25M0joY, Tue 15 Dec 2026 11:30Z).",
+  "about": "J3500 upload of HOS 008 Shorts A v04 (__UtUYdEUwg, Fri 27 Nov 2026 11:30Z) and C v07 (4sYTV_rQcqs, Sun 29 Nov 2026 11:30Z), plus J3811 upload of Short s04 no-patent v01 (f_-BsKZf8X0, Tue 1 Dec 2026 11:30Z), after 008 long YqCWYlv_LCY (Thu 26 Nov 2026 18:00Z), plus J5062 swap of Short s05 Franklin's Bells v02 (G0IcPkqhDCg, Private unscheduled) -> Ben-OK'd v04 (zNcWUK-9SzU, Tue 8 Dec 2026 11:30Z), plus J4470 upload of Short s06 Marly lightning v03 (Q06JznmpgyE, Sat 12 Dec 2026 11:30Z), plus J4589 upload of Short s07 Leyden jar v04 (WRbU25M0joY, Tue 15 Dec 2026 11:30Z).",
   "shorts": [
     {
       "id": "__UtUYdEUwg",
@@ -66,7 +66,7 @@
       "note": "J3811. Ben OK HOS:ASK:J3763 (cut v01). sha256 e162a0fbe05e519ae822aededabf62172396594d4f564081d539db724f03809c. Private + publishAt Tue 1 Dec 2026 11:30 London. en-GB captions serving. Custom frame-0 cover set. Registered in Orbit social/hos/UPLOADS.json for Buffer. Studio CDP 9460 reload-verified: Related -> YqCWYlv_LCY (Benjamin Franklin's Kite Experiment Explained), Altered=YES, Not Made for Kids, Visibility=Scheduled."
     },
     {
-      "id": "G0IcPkqhDCg",
+      "id": "zNcWUK-9SzU",
       "title": "What Were Franklin's Bells?",
       "airDate": "2026-12-08T11:30:00Z",
       "promotes": "008",
@@ -82,9 +82,9 @@
       ],
       "madeForKids": false,
       "alteredContent": true,
-      "durationSeconds": 16.4,
-      "cover": "frame 0 of hos_008_s05_franklins_bells_v02 (Franklin wired lightning to ring bells in his house.)",
-      "note": "J4289. Ben OK HOS:ASK:J4258 (cut v02). sha256 99f840df76606a06ab27f20602d4696b1d82c1360502b4428a79d436584d6357. Private + publishAt Tue 8 Dec 2026 11:30 London (API readback). en-GB captions serving. Custom frame-0 cover set. Registered in Orbit social/hos/UPLOADS.json for Buffer. Studio CDP 9460 reload-verified: Related -> YqCWYlv_LCY (Benjamin Franklin's Kite Experiment Explained), AI use (altered) = Yes, Not Made for Kids, Visibility = Scheduled."
+      "durationSeconds": 16.03,
+      "cover": "frame 0 of hos_008_s05_franklins_bells_v04 (Franklin wired lightning to ring bells in his house.)",
+      "note": "J5062 swap of G0IcPkqhDCg (v02, now Private + unscheduled, never deleted) -> Ben-OK'd v04 (Mon 7 Dec ~12:20 London, 'These both pass'; HOS PR #950 exact sha256 81d36f510aae740b0265ffb24e6d3f854667a25f35ba1efb2ec79b52bc00ebd9). Private + publishAt Tue 8 Dec 2026 11:30 London (API + verify-swap readback). en-GB captions serving. Custom frame-0 cover set (sha256 3f443c04, archived on NAS J5062_cover_archive). Registered in Orbit social/hos/UPLOADS.json and Buffer mirrored (--channel hos). Studio CDP 9460 reload-verified: Related -> YqCWYlv_LCY (Benjamin Franklin's Kite Experiment Explained), Altered=YES, Not Made for Kids, Visibility=Scheduled."
     },
     {
       "id": "Q06JznmpgyE",
