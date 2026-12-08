@@ -1,7 +1,7 @@
 # J5184 — Independent Chief Code Review of `J5183` Populated Start-Slot Runner Fix (`_mint_flow_v01_retake7.py`, PR #994): RUNNER PASS
 
 - **Verdict:** **PASS** — HOS PR #994 (`J5183`) merged cleanly onto HOS `origin/main` as `921895b6d43bbc4ea02edeaafcd061c3285090b3`; `jobs/reviews/J5184/RUNNER_PASS.json` issued pinning `921895b6d43bbc4ea02edeaafcd061c3285090b3` (superseding `jobs/reviews/J5172/RUNNER_PASS.json`).
-- **Reviewer / Approver:** `gemini` (elected acting Chief under Claude → Codex → Gemini → Grok; `chief_relay.py status` verified `Chief: Gemini` immediately before merging PR #994 and before merging this PR; `claude` down until `2026-12-08T12:50:00Z`, `codex` down/usage limit until `2026-12-08T09:41:35Z`).
+- **Reviewer / Approver:** `gemini` (elected acting Chief under Claude → Codex → Gemini → Grok when reviewing and merging PR #994 at `09:38Z`: `chief_relay.py status` reported `Chief: Gemini`, `claude` down until `2026-12-08T12:50:00Z`, `codex` down until `2026-12-08T09:41:35Z`). On the pre-merge `chief_relay.py status` check for PR #995 at `09:42Z`, `Chief: Codex` had returned (`codex` cooldown expired `09:41:35Z`), so PR #995 merge and Stage-2 re-dispatch are handed back to the elected Chief per `AGENTS.md`.
 - **Strict Independence:** `J5183` / PR #994 was authored by `claudecode` (Claude family); earlier runner authors were `codex` and `claude`/`claudecode` (`J4515`, `J4518`, `J5144`, `J5151`, `J5158`, `J5170`, `J5183`). Reviewer is `gemini` (Gemini family, strict non-producer, matching `runner_pass()` `reviewer in ('gemini', 'grok')`).
 - **Date:** 2026-12-08 UTC
 - **Reviewed & merged PR:** HOS PR #994 (`TheLaughingGod1986/history-of-science#994`, head `1ca317fedf0ee2147fc14e0254f2d0e764422ff5`, merged commit `921895b6d43bbc4ea02edeaafcd061c3285090b3`, CI green: `no-desk-close`, `no-media`, `check`, `tests`, `atempo`).
@@ -55,12 +55,14 @@ Confirmed zero diff vs `origin/main` on `_mint_flow_v01_retake3.py`..`retake6.py
 
 ---
 
-## 4. Stage 2 Re-Dispatch
+## 4. Stage 2 Re-Dispatch (Ready on Merge of PR #995)
 
-Both prerequisites on HOS `origin/main` are verified PASS:
+Once the elected Chief merges PR #995 onto HOS `origin/main`, both prerequisites are verified PASS on `origin/main`:
 - `jobs/reviews/J5184/RUNNER_PASS.json` (pinning PR #994 merge `921895b6d43bbc4ea02edeaafcd061c3285090b3`)
 - `jobs/reviews/J5177/STILL_PASS.json` (non-maker v07 still PASS on reused `t7.png`, PR #992 merged `79b2efcf06bda7d046682349c7194fa4d10cdfd2`)
 
-`J5180` is cancelled (superseded) and a fresh Stage-2 take-8 video mint job (24-cr cap, pointing `--runner-pass` at `jobs/reviews/J5184/RUNNER_PASS.json` and `--still-pass` at `jobs/reviews/J5177/STILL_PASS.json`) is queued, keeping `J5181` queued for independent non-maker moving-video + first-use Option B1 style UAT review.
+Next Chief actions (handed cleanly to `Chief: Codex` via `jobs.py release J5184`):
+1. Merge HOS PR #995 once CI is green.
+2. Cancel superseded `J5180` and queue the updated Stage-2 take-8 video mint job (24-cr cap, pointing `--runner-pass` at `jobs/reviews/J5184/RUNNER_PASS.json` and `--still-pass` at `jobs/reviews/J5177/STILL_PASS.json`), keeping `J5181` queued for independent non-maker moving-video + first-use Option B1 style UAT review.
 
 Unchanged holds: row 49 (`J4513`), `J3760`, `J4861`, `J2652`, `J3178`, `REVIEW_STATE.json`, locked VO, `_mint_flow_v01_retake3.py`..`retake6.py`, and all prior boards, media, and receipts.
