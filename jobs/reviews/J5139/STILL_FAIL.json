@@ -1,0 +1,28 @@
+{
+  "status": "FAIL",
+  "kind": "still",
+  "row_id": "P6:06a_origin_fifth_edition",
+  "take": 4,
+  "board_sha256": "aa6bfc994f623b39b4ef412bc150c3d15b2fd31fead4830260cbd7003fe19ac7",
+  "sha256": "7fc5f54e453523f17c6e7fde01312c001bb1f05781f30cfdb88478c852bce1c8",
+  "maker": "gemini",
+  "reviewer": "claudecode",
+  "job": "J5139",
+  "ref": "jobs/reviews/J5139/REVIEW.md",
+  "acceptance": {
+    "1": "PASS", "2": "FAIL", "3": "PASS", "4": "PASS",
+    "5": "PASS", "6": "PASS", "7": "FAIL", "8": "PASS"
+  },
+  "measurements": {
+    "gutter_rgb": [166.5, 167.5, 164.6], "gutter_r_minus_b": 2.0,
+    "paper_right_rgb": [210.9, 210.7, 199.6], "paper_right_r_minus_b": 11.3,
+    "paper_left_rgb": [202.6, 201.9, 192.4], "paper_left_r_minus_b": 10.1,
+    "under_book_shadow_rgb_range": "(4-25, 7-17, 2-9)"
+  },
+  "fail_reasons": {
+    "2": "gutter drawn as a separate flat pale slab ending in a squared tab; cover buckles into a raised kink at the spine foot with the right text block on a lifted ledge",
+    "7": "near-photoreal CG interior (realistic wood grain, damask wallpaper, true-to-life props), does not match the stylised premium 3D cartoon of the part 06 KEEP plates"
+  },
+  "spend": {"gbp": 0, "flow_credits": 0, "create_clicks": 0},
+  "keep": false
+}
