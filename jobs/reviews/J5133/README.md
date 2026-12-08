@@ -48,3 +48,21 @@ Live read-only probe (`MINI_FRAMES_PROBE.json`, CDP 9222, 0 Create, 0 credits), 
 - Clicks made: Settings pill, Video, Frames, Escape, Settings pill, Image, Escape. The tab was restored to its starting state (`🍌 Nano Banana 2.1 crop_16_9 x1`).
 
 New tests (`J5134Fixes`, 10): Settings-only without ULTRA passes with a fresh Account read; the single snapshot still needs ULTRA; stale, wrong-account, wrong-balance, non-ULTRA or empty entitlement refuses; an Account-read failure refuses before Settings opens; a leftover backdrop or missing/duplicate Settings refuses; an obstructed Create gives no reservation, intent or click; the bridge upgrades only the attach shape; the real-adapter run has no `frames settings warn`; disabled slider/radio/model and CSS-hidden duplicates are tested in real JS under node; the disabled filter is in `VIDEO_EVIDENCE_JS`. The two video integration helpers now use a realistic Settings-only snapshot (`ultra: false`) plus a fresh entitlement.
+
+## J5135 FIX round (Claude Code, 8 Dec 2026)
+
+Gemini's Chief re-review (`jobs/reviews/J5135/REVIEW.md`) found 1 blocking defect: live Flow's frame slots are `<button class="empty-chip"> Start </button>` / `<button class="empty-chip"> End </button>` with no `aria-label`, so `FRAMES_JS` read `end_empty: false` and every live video run would refuse. Fixes:
+
+1. **`FRAMES_JS` and `ATTACHED_JS('video')`** match a slot by its accessible label: `(aria-label || innerText).trim()` with whitespace collapsed, exactly `Start` / `End`, still exactly one match. Slots must be visible (width and height > 0, not `visibility: hidden`, not `display: none`), enabled (not `disabled`, not `aria-disabled="true"`) and in the composer: anything inside `flow-image-tile`, `flow-tile-container`, `flow-grid-tile-container`, `.cdk-overlay-pane` or `[role="dialog"]` is ignored. The selected `Frames` radio and the Settings pill also need visible + enabled. The selected radios are not composer-scoped, because the Frames radio lives in the open Settings overlay (`create()` reads `FRAMES_JS` after `video_evidence(open_overlay=True)`).
+2. The duplicate `import time` is removed.
+
+Live read-only probe (`MINI_FRAMES_PROBE_R3.json`, CDP 9222, 0 Create, 0 credits). The new `FRAMES_JS` / `ATTACHED_JS` were taken from this commit's file and evaluated on the live tab:
+- Settings open with **Omni 1.2 Flash + Frames** (`videocam Video *`, `crop_free Frames *`, `720p *`, `x1 *`, `16:9 *`, `Generating will use 24 credits`, 0 backdrops, settings 1): `FRAMES_JS` = `{"frames": true, "resolution": ["720p"], "start": false, "end_empty": true}`, as the review required.
+- Live chips: two `BUTTON.empty-chip`, `aria-label: null`, text `Start` / `End`, 0 images, enabled. `ATTACHED_JS('video')` = `[]` (one Start slot found, no image yet).
+- With Settings closed, `frames` reads `false` (the radio is gone), as before.
+- Clicks made: Settings pill, Video, Frames, Escape, Settings pill, Image, Escape. Restored to `🍌 Nano Banana 2.1 crop_16_9 x1`, 0 backdrops, 0 settings. Create stayed disabled (empty prompt).
+- A filled Start slot has not been seen live. If filling it removes the `Start` text and adds no `aria-label`, `create()` still refuses before any reservation or click.
+
+New tests (real Node.js, 4): the live unlabelled chips give `end_empty: true`; filled Start with text-only or aria-label-only passes `frame_settings`; End with an image, missing or duplicated End, missing or duplicated Start, two images, disabled, aria-disabled, CSS-hidden, display-none and zero-size slots all refuse; gallery/overlay/dialog `Start`/`End` impostors are ignored; a disabled, aria-disabled, hidden or wrong `Frames` radio refuses; `ATTACHED_JS('video')` reads unlabelled and aria-labelled Start and refuses disabled, hidden, duplicated and dialog-only Start; `import time` appears once. All of these fail on `071f1920` and pass here.
+
+Tests (`TESTS.txt`): retake3 68 passed, 1 skipped; flow still/guard 31 passed; J4682 compatibility 38 passed, 2 skipped. `check_all.sh`: all PASS (`CHECK_ALL.txt`). If you run J4682 in the same pytest process as the retake3 tests, `ProcessGuard` fails 2 tests because it sees that pytest process as a Flow writer. `071f1920` does the same, so this commit did not cause it. Dry run: exit 0, `create_clicks: 0`, `spend_credits: 0`.
