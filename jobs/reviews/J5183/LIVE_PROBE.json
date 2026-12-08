@@ -1,0 +1,45 @@
+{
+ "frames_js": {
+  "frames": false,
+  "resolution": [
+   "720p"
+  ],
+  "start": true,
+  "end_empty": true
+ },
+ "attached_video": [
+  "https://flow.google.com/asb/ANqvLOafvmZ3\u2026"
+ ],
+ "bar": [
+  {
+   "disabled": false,
+   "aria_dis": null,
+   "parent": "ingredient-bar-container",
+   "kids": [
+    {
+     "tag": "DIV",
+     "cls": "frame-trigger",
+     "text": "cancel",
+     "imgs": 1
+    },
+    {
+     "tag": "BUTTON",
+     "cls": "mdc-icon-button mat-mdc-icon-button mat-mdc-button-base mat-mdc-tooltip-trigger mat-unthemed flow-icon-button-transparent flow-button-small flow-icon-button-no-touch-target",
+     "text": "swap_horiz",
+     "imgs": 0
+    },
+    {
+     "tag": "DIV",
+     "cls": "frame-trigger",
+     "text": "End",
+     "imgs": 0
+    }
+   ]
+  }
+ ],
+ "job": "J5183",
+ "captured_at_utc": "2026-12-08T09:29Z",
+ "tab": "CDP :9222 flow.google.com/project/3cf522ff-\u2026",
+ "method": "Runtime.evaluate only: 0 clicks, 0 Create, 0 credits",
+ "note": "frames=false because the Settings overlay (where the selected Frames radio lives) was closed; the probe did not open it"
+}

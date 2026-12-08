@@ -270,42 +270,75 @@ PROMPT_JS = """() => {const e=[...document.querySelectorAll('[data-slate-editor=
 # with no aria-label, so a slot is matched by its accessible label (aria-label, else its text).
 # Slots must be visible, enabled and in the composer (not a gallery tile, overlay or dialog).
 # The selected Frames radio sits in the open Settings overlay, so `selected` is not scoped.
-FRAMES_JS = r"""() => {
+# J5183 (live J5180 DOM, jobs/reviews/J5183/J5180-dom-evidence.json): once Start is filled,
+# Flow drops the "Start" label. div.ingredient-bar-container then holds exactly three visible
+# children [startSlot, swapButton, endSlot]; startSlot wraps one
+# <button class="chip-container" aria-label="Image ingredient"> holding the one <img>, and
+# endSlot wraps the empty <button class="empty-chip"> End </button>. The slots are found ONLY
+# through the single composer "Swap first and last frames" button and its parent, so a gallery,
+# overlay or dialog chip can never match. With no swap button only the explicit labelled
+# Start/End form is read. Anything else (duplicated swap, extra children, a slot-like button
+# outside the bar, an image in End, 0 or 2 images in Start) reads as no slots.
+FRAME_SLOTS_JS = r"""
  const vis=e=>{const r=e.getBoundingClientRect();const cs=getComputedStyle(e);
    return r.width>0&&r.height>0&&cs.visibility!=='hidden'&&cs.display!=='none';};
  const on=e=>!e.disabled&&e.getAttribute('aria-disabled')!=='true';
  const gone=e=>!!e.closest('flow-image-tile,flow-tile-container,flow-grid-tile-container,.cdk-overlay-pane,[role="dialog"]');
  const label=e=>(e.getAttribute('aria-label')||e.innerText||'').trim().replace(/\s+/g,' ');
+ const BTN='button,[role="button"]';
+ const cls=(e,c)=>!!(e.classList&&e.classList.contains(c));
+ const isStart=e=>label(e)==='Start',isEnd=e=>label(e)==='End';
+ const isChip=e=>e.getAttribute('aria-label')==='Image ingredient'&&cls(e,'chip-container');
+ const isSwap=e=>e.getAttribute('aria-label')==='Swap first and last frames';
+ const btns=k=>[...(k.matches(BTN)?[k]:[]),...k.querySelectorAll(BTN)].filter(vis);
+ const imgs=k=>[...k.querySelectorAll('img')];
+ const frameSlots=()=>{
+  const all=[...document.querySelectorAll(BTN)].filter(vis).filter(e=>!gone(e));
+  const swaps=all.filter(isSwap);
+  if(swaps.length>1) return null;
+  if(!swaps.length){
+   if(all.some(isChip)) return null;
+   const s=all.filter(isStart),e=all.filter(isEnd);
+   if(s.length!==1||e.length!==1||!on(s[0])||!on(e[0])) return null;
+   return {start:imgs(s[0]),end:imgs(e[0]).length===0};
+  }
+  const sw=swaps[0],bar=sw.parentElement;
+  if(!on(sw)||!bar||gone(bar)||!cls(bar,'ingredient-bar-container')) return null;
+  const kids=[...bar.children].filter(vis);
+  if(kids.length!==3||kids[1]!==sw) return null;
+  if(all.some(b=>(isStart(b)||isEnd(b)||isChip(b)||isSwap(b))&&b!==sw&&!kids[0].contains(b)&&!kids[2].contains(b))) return null;
+  const s=btns(kids[0]),e=btns(kids[2]);
+  if(s.length!==1||e.length!==1||!on(s[0])||!on(e[0])) return null;
+  const si=imgs(kids[0]),bi=imgs(s[0]);
+  const startOk=(isChip(s[0])||(isStart(s[0])&&!cls(s[0],'empty-chip')))&&si.length===bi.length;
+  const endOk=isEnd(e[0])&&!isChip(e[0])&&!cls(e[0],'chip-container')&&imgs(kids[2]).length===0&&
+    !kids[2].querySelector('.chip-container');
+  return {start:startOk?bi:[],end:endOk};
+ };"""
+FRAMES_JS = r"""() => {""" + FRAME_SLOTS_JS + r"""
  const selected=[...document.querySelectorAll('[aria-selected="true"],[aria-pressed="true"],[aria-checked="true"]')]
    .filter(vis).filter(on).map(e=>(e.innerText||'').trim().replace(/\s+/g,' '));
- const slot=name=>[...document.querySelectorAll('button,[role="button"]')].filter(vis).filter(on)
-   .filter(e=>!gone(e)).filter(e=>label(e)===name);
- const start=slot('Start'),end=slot('End');
+ const fs=frameSlots();
  return {frames:selected.some(t=>/^(crop_free\s+)?Frames$/.test(t)),
  resolution:[...document.querySelectorAll('button[aria-label="Settings trigger"]')].filter(vis).filter(on).flatMap(e=>(e.innerText||'').match(/\b\d+p\b/g)||[]),
- start:start.length===1 && start[0].querySelectorAll('img').length===1,
- end_empty:end.length===1 && end[0].querySelectorAll('img').length===0};}"""
+ start:!!fs&&fs.start.length===1,
+ end_empty:!!fs&&fs.end};}"""
 
 
 # Image(s) actually wired into the composer. Not the gallery and not an open picker.
-ATTACHED_JS = r"""(mode) => {
- const vis=e=>{const r=e.getBoundingClientRect();const cs=getComputedStyle(e);
-   return r.width>0&&r.height>0&&cs.visibility!=='hidden'&&cs.display!=='none';};
- const on=e=>!e.disabled&&e.getAttribute('aria-disabled')!=='true';
- const gone=e=>!!e.closest('flow-image-tile,flow-tile-container,flow-grid-tile-container,.cdk-overlay-pane,[role="dialog"]');
- const label=e=>(e.getAttribute('aria-label')||e.innerText||'').trim().replace(/\s+/g,' ');
- let imgs=[];
+# Video: exactly one image in the Start slot and an empty End slot (FRAME_SLOTS_JS), else null.
+ATTACHED_JS = r"""(mode) => {""" + FRAME_SLOTS_JS + r"""
+ let found=[];
  if(mode==='video'){
-  const slots=[...document.querySelectorAll('button,[role="button"]')].filter(vis).filter(on)
-    .filter(e=>!gone(e)).filter(e=>label(e)==='Start');
-  if(slots.length!==1) return null;
-  imgs=[...slots[0].querySelectorAll('img')];
+  const fs=frameSlots();
+  if(!fs||!fs.end||fs.start.length!==1) return null;
+  found=fs.start;
  } else {
-  imgs=[...document.querySelectorAll('img')].filter(i=>{const r=i.getBoundingClientRect();
+  found=[...document.querySelectorAll('img')].filter(i=>{const r=i.getBoundingClientRect();
    if(gone(i)||r.width<24||r.height<24||r.width>160||r.height>160) return false;
    return /ingredient image/i.test(i.alt||'')||r.y>(window.innerHeight||900)*0.65;});
  }
- return imgs.map(i=>i.currentSrc||i.src||'');
+ return found.map(i=>i.currentSrc||i.src||'');
 }"""
 BLOB_JS = r"""async (src) => {const b=await (await fetch(src)).blob();
  return await new Promise((ok,no)=>{const f=new FileReader();f.onload=()=>ok(f.result);
