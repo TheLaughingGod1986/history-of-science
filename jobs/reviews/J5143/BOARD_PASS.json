@@ -1,0 +1,69 @@
+{
+  "job": "J5143",
+  "ref_job": "J5142",
+  "film": "HOS:013",
+  "row": 63,
+  "row_id": "P6:06a_origin_fifth_edition",
+  "take": 5,
+  "verdict": "BOARD_PASS",
+  "reviewer": "gemini",
+  "reviewer_role": "elected_acting_chief",
+  "board_author": "claudecode",
+  "independent_non_author": true,
+  "reviewed_at_utc": "2026-12-08T04:40:00Z",
+  "pr_merged": 968,
+  "pr_merge_commit": "00002c4fb693a57e4e00d2076a4874658c277c62",
+  "board_json": "02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/RETAKE_BOARD_v04_row63.json",
+  "board_json_sha256": "715fc3b33e2719a9f1e11f0aeabc7810a0381416a76c2f4b1688979087ebefc0",
+  "board_md": "02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/RETAKE_BOARD_v04_row63.md",
+  "board_md_sha256": "509b2a6112cf295cd1778c735cbc6f779b5dc3d63f8bd98d1f687577bd4bfae8",
+  "builder_script": "02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/_build_retake_board_v04.py",
+  "builder_script_sha256": "1c14ea6a790711e4036d6cb333c483c4ca8eae56bb44ac5c8a06c842be655237",
+  "prompt_pins": {
+    "still_sha256": "a0b1ed052bc798119d4efe9ecfee2fbbf55562d1e9b89d957db3a8c53af57209",
+    "video_sha256": "52e6c049b2b69c74279a74d83f13b2b31dfdae0b256e1bb792ad866589f38e01"
+  },
+  "style_ref_ruling": {
+    "decision": "ACCEPTED",
+    "style_ref": "none",
+    "must_attach_zero_refs": true,
+    "dropped_ref": "10_mint_jar_v01.jpg",
+    "dropped_ref_sha256": "311fe7b886f391eaabe32aabc0be1b1989e483dd814237c7095e3a118d423720",
+    "reason": "10_mint_jar_v01.jpg is warm (mean R-B 46.3) with damask wallpaper/panelling; every cartoon Part 06 KEEP plate is warm (R-B 44.6-69.5); P06_02b (R-B 0.3) is semi-lifelike."
+  },
+  "route": {
+    "option": "B1",
+    "video_model": "Omni 1.2 Flash",
+    "resolution": "720p",
+    "clip_s": 8,
+    "hard_cap_credits": 24,
+    "floor_credits": 3000,
+    "audio_stripped": true,
+    "review_window_s": [0.0, 5.16],
+    "review_tail_s": [5.16, 8.0]
+  },
+  "generation_authorized": false,
+  "still_mint_authorized": false,
+  "video_mint_authorized": false,
+  "spend": {
+    "gbp": 0,
+    "flow_credits": 0,
+    "create_clicks": 0
+  },
+  "queued_followups": {
+    "runner_update": "J5144",
+    "independent_runner_review": "J5145"
+  },
+  "unchanged_holds": [
+    "row 49 (J4513)",
+    "J3760",
+    "J4861",
+    "J2652",
+    "J3178",
+    "REVIEW_STATE.json",
+    "locked VO",
+    "_mint_flow_v01_retake3.py",
+    "RETAKE_BOARD_v01/v02/v03_row63",
+    "prior media and receipts"
+  ]
+}
