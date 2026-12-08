@@ -1,0 +1,18 @@
+{
+  "status": "PASS",
+  "kind": "still",
+  "row_id": "P6:06a_origin_fifth_edition",
+  "take": 8,
+  "still_take": 7,
+  "board_sha256": "4d699bfc84c500312f2a009bebb837db4809b9be22c1c78e53932e0a09579d9c",
+  "still_sha256": "0d59003c56776bce1d8fcc1894eedff6a23cba914205e21d3c21f18923e954fb",
+  "still_receipt_sha256": "5692eb5d41460d8834540c3a70547b2793a53ad0cd6b44d1d90837ff73e625e9",
+  "maker": "gemini",
+  "reviewer": "claudecode",
+  "ref": "https://github.com/TheLaughingGod1986/history-of-science/pull/992",
+  "chief_ruling": "jobs/reviews/J5175/CHIEF_DECISION.md",
+  "acceptance": {
+    "1": "PASS", "2": "PASS", "3": "PASS", "4": "PASS",
+    "5": "PASS", "6": "PASS", "7": "PASS", "8": "PASS"
+  }
+}
