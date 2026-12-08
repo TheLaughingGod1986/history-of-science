@@ -1,0 +1,16 @@
+{
+  "status": "ABANDON",
+  "kind": "reservation",
+  "row_id": "P6:06a_origin_fifth_edition",
+  "take": 7,
+  "board_sha256": "59f81132b96251b1f46914e280306cae7cdb475d5a881232f162d36234237fc7",
+  "by": "gemini",
+  "job": "J5167",
+  "ref": "jobs/reviews/J5167/CHIEF_DECISION.md",
+  "still_sha256": "0d59003c56776bce1d8fcc1894eedff6a23cba914205e21d3c21f18923e954fb",
+  "still_receipt_sha256": "5692eb5d41460d8834540c3a70547b2793a53ad0cd6b44d1d90837ff73e625e9",
+  "fail_review_job": "J5166",
+  "fail_review_pr": "https://github.com/TheLaughingGod1986/history-of-science/pull/984",
+  "fail_review_merge_sha": "eac4a7cd",
+  "reason": "Take-7 still 0d59003c56776bce1d8fcc1894eedff6a23cba914205e21d3c21f18923e954fb FAILED independent non-maker review J5166 (claudecode, HOS PR #984 merged eac4a7cd) under RETAKE_BOARD_v06_row63.json on board items 3 (open spectacle arms vs 'with folded arms') and 5 (literal mahogany-shadow R-B 52.5-53.9 <= lit-paper R-B 11.3). Zero video Create attempted; releasing unspent 24-credit v06 reservation HOS013_ROW63_T7 and permanently closing _mint_flow_v01_retake6.py while preserving immutable still t7.png and receipt for revised board v07 (J5168)."
+}
