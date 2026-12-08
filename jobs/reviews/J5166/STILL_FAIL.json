@@ -1,0 +1,46 @@
+{
+  "status": "FAIL",
+  "kind": "still",
+  "row_id": "P6:06a_origin_fifth_edition",
+  "take": 7,
+  "board_sha256": "59f81132b96251b1f46914e280306cae7cdb475d5a881232f162d36234237fc7",
+  "still_sha256": "0d59003c56776bce1d8fcc1894eedff6a23cba914205e21d3c21f18923e954fb",
+  "sha256": "0d59003c56776bce1d8fcc1894eedff6a23cba914205e21d3c21f18923e954fb",
+  "receipt_sha256": "5692eb5d41460d8834540c3a70547b2793a53ad0cd6b44d1d90837ff73e625e9",
+  "maker": "gemini",
+  "reviewer": "claudecode",
+  "job": "J5166",
+  "ref": "jobs/reviews/J5166/REVIEW.md",
+  "acceptance": {
+    "1": "PASS", "2": "PASS", "3": "FAIL", "4": "PASS",
+    "5": "FAIL", "6": "PASS", "7": "PASS", "8": "PASS"
+  },
+  "measurements": {
+    "size_px": [1376, 768],
+    "nearest_gap_px": {"left": 266, "right": 273, "top": 336, "bottom": 191},
+    "required_gap_px": {"left_right": 115, "top_bottom": 64},
+    "bounds_px": {
+      "book_green_cover": {"x": [266, 665], "y": [336, 576]},
+      "book_page_block": {"x": [401, 660], "y": [450, 564]},
+      "letter": {"x": [660, 861], "y": [372, 483]},
+      "spectacles": {"x": [872, 1102], "y": [355, 462]}
+    },
+    "group_width_share": 0.608,
+    "lit_paper_letter_rgb_mean_x700_845_y440_475": [197.9, 196.1, 186.6], "lit_paper_r_minus_b": 11.3,
+    "book_page_block_rgb_mean_x440_640_y470_550": [147.7, 140.5, 114.5], "book_page_block_r_minus_b": 33.2,
+    "shadow_rgb_mean_x620_680_y545_580": [100.0, 56.3, 46.1], "shadow_r_minus_b": 53.9,
+    "shadow_rgb_mean_x480_600_y590_610": [103.0, 60.1, 50.5], "shadow2_r_minus_b": 52.5,
+    "open_wood_rgb_mean_x850_950_y560_600": [142.8, 88.7, 78.6], "open_wood_r_minus_b": 64.2
+  },
+  "fail_reasons": {
+    "3": "spectacle arms are open, not folded: in the 200% crop (x860-1120, y345-485) both temples run back from the hinges and end in curled earpieces at ~x940,y355 and ~x1100,y390; the board's still item 3 and still prompt both require 'arms folded'",
+    "5": "literal cast-shadow test fails: shadow beside the book on the wood is dark red-brown, R-B 52.5-53.9, against lit letter paper R-B 11.3 (board requires shadow R-B <= lit-paper R-B); it is darker than the paper (pass on that half) but it is not grey. Light direction and the absence of any warm patch both pass"
+  },
+  "refused_artefacts": {
+    "take4": {"still": "7fc5f54e453523f17c6e7fde01312c001bb1f05781f30cfdb88478c852bce1c8", "receipt": "f2e9d3385be11890e5f32282e77a038ca2869d10a271d6fa2f8b8158ad841bc3", "board": "aa6bfc994f623b39b4ef412bc150c3d15b2fd31fead4830260cbd7003fe19ac7", "reservation": "HOS013_ROW63_T4"},
+    "take5": {"still": "919598203ac9e44e031b915b26ed51d3fb4b2431075efe0faf88864d2c0837d0", "receipt": "e2fedc0cd0fb8538c9d729c6afbe1d37b1e33b1703bbb7509a18a6cd281cd317", "board": "715fc3b33e2719a9f1e11f0aeabc7810a0381416a76c2f4b1688979087ebefc0", "reservation": "HOS013_ROW63_T5"},
+    "take6": {"still": "06a3fe80246fee3a8f86f9920bc1169f1d8a5d12f0ceb0d39b1185e30513b334", "receipt": "32f7717846259c309e041ee72f7cab242e5278c98b34739c37846d2ce240bc45", "board": "d1bd2a423d44aa71a6df351653b91fb00047f55b342dbbc0158c4f804e56fd72", "reservation": "HOS013_ROW63_T6"}
+  },
+  "spend": {"gbp": 0, "flow_credits": 0, "create_clicks": 0},
+  "keep": false
+}
