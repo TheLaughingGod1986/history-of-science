@@ -1,0 +1,169 @@
+{
+  "status": "PASS",
+  "kind": "video",
+  "job": "J5201",
+  "ref": "J5200",
+  "film": "HOS:013",
+  "row_number": 63,
+  "row_id": "P6:06a_origin_fifth_edition",
+  "take": 8,
+  "still_take": 7,
+  "route": "Option B1 (Flow Omni 1.2 Flash, 720p, 8s, silent, 24 cr)",
+  "keep": false,
+  "video_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/04_Generated-Clips/archive_v01_retake7/P06_06a_origin_fifth_edition_t8.mp4",
+  "video_bytes": 1067142,
+  "video_sha256": "15dfde2ce61ad647dcfff644e30fddf54050c5a56dfc07550b57ae8616ae49f8",
+  "raw_download_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/04_Generated-Clips/archive_v01_retake7/P06_06a_origin_fifth_edition_t8_download.mp4",
+  "raw_download_bytes": 2199614,
+  "raw_download_sha256": "27900b3a73e29e120c1a9fa57c36e067cac7b5676da99d7a026b5b9ee9b2db66",
+  "receipt_path": "~/_desk/state/flow/hos013-row63-t8/video_t8.receipt.json",
+  "receipt_sha256": "be11d99da8bc03cfcdfff66e592fa154d606922a3fbfa56c17414122089a11f9",
+  "charge_audit_path": "~/_desk/state/flow/hos013-row63-t8/video_t8.charge_audit.json",
+  "charge_audit_sha256": "44d719d724979bc3fe81e0b07b866f30c6afef7a0c17ba7eb7a2a34804fd9d64",
+  "board_path": "02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/RETAKE_BOARD_v07_row63.json",
+  "board_sha256": "4d699bfc84c500312f2a009bebb837db4809b9be22c1c78e53932e0a09579d9c",
+  "still_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/04_Generated-Clips/part06/refs/v01_flow_stills/P06_06a_origin_fifth_edition_t7.png",
+  "still_sha256": "0d59003c56776bce1d8fcc1894eedff6a23cba914205e21d3c21f18923e954fb",
+  "prior_approvals": {
+    "board_pass": "jobs/reviews/J5169/BOARD_PASS.json",
+    "still_pass": "jobs/reviews/J5177/STILL_PASS.json",
+    "runner_pass": "jobs/reviews/J5184/RUNNER_PASS.json",
+    "video_mint_job": "J5193"
+  },
+  "maker": "claudecode",
+  "maker_family": "claude",
+  "reviewer": "gemini",
+  "reviewer_family": "gemini",
+  "non_maker_verified": true,
+  "capability_ruling": "J5200",
+  "capability_ruling_precedent": [
+    "J3178",
+    "J3756",
+    "J4513",
+    "J4598"
+  ],
+  "demonstrated_capabilities": [
+    "image_input"
+  ],
+  "native_24fps_live_watch_claimed": false,
+  "ben_watch_covers_live_playback": true,
+  "technical": {
+    "width": 1280,
+    "height": 720,
+    "aspect": "16:9",
+    "codec": "h264",
+    "pix_fmt": "yuv420p",
+    "fps": 24.0,
+    "nb_frames": 192,
+    "duration_s": 8.0,
+    "delivered_audio_streams": 0,
+    "raw_download_streams": 2,
+    "f0_vs_t7_resized_mae": 2.82,
+    "f0_vs_t7_resized_rmse": 6.14
+  },
+  "windows": {
+    "use_window_s": [
+      0.0,
+      5.16
+    ],
+    "film_window_s": [
+      485.56,
+      490.72
+    ],
+    "tail_window_s": [
+      5.16,
+      8.0
+    ],
+    "use_window_faults": [],
+    "tail_notes": [
+      "Zero prop, book, letter, ink, spectacle, lighting, or clutter faults across 5.16-8.00s.",
+      "Gentle push-in ease-out settles near rest around 7.25-7.96s in the unused tail (book_w holds 498px, spec_x1 holds 1141px, adj_mae tapers 0.38->0.11, never 0.00). This lies >2.0s past the 5.16s plan cut (where adj_mae=0.78 mid-push-in) and is reported transparently to the Chief."
+    ]
+  },
+  "frame_timestamps_judged": {
+    "full_frame_6fps_0_to_8s": {
+      "frames": "f000..f188 step 4 + f191 (49 frames)",
+      "timestamps_s": [
+        0.0, 0.167, 0.333, 0.5, 0.667, 0.833, 1.0, 1.167,
+        1.333, 1.5, 1.667, 1.833, 2.0, 2.167, 2.333, 2.5,
+        2.667, 2.833, 3.0, 3.167, 3.333, 3.5, 3.667, 3.833,
+        4.0, 4.167, 4.333, 4.5, 4.667, 4.833, 5.0, 5.167,
+        5.333, 5.5, 5.667, 5.833, 6.0, 6.167, 6.333, 6.5,
+        6.667, 6.833, 7.0, 7.167, 7.333, 7.5, 7.667, 7.833,
+        7.958
+      ]
+    },
+    "zoomed_prop_crops_12fps_use_0_to_5_16s": {
+      "props": [
+        "book",
+        "letter",
+        "spectacles"
+      ],
+      "frames": "f000..f124 step 2 (63 frames per prop)",
+      "range_s": [
+        0.0,
+        5.167
+      ]
+    },
+    "zoomed_prop_crops_6fps_tail_5_33_to_7_96s": {
+      "props": [
+        "book",
+        "letter",
+        "spectacles"
+      ],
+      "frames": "f128..f188 step 4 + f191 (17 frames per prop)",
+      "range_s": [
+        5.333,
+        7.958
+      ]
+    },
+    "frame_by_frame_24fps_sheets": [
+      "f000-f015 (0.000-0.625s start)",
+      "f120-f135 (5.000-5.625s USE/TAIL cut boundary and peak adj_mae f127->f128)",
+      "f124-f131 (5.167-5.458s tight prop-trio crop across peak diff)",
+      "f176-f191 (7.333-7.958s tail deceleration)"
+    ],
+    "telemetry_all_frames": "f000..f191 (all 192 frames, 191 adjacent transitions)"
+  },
+  "nas_sheet_archive_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/04_Generated-Clips/archive_v01_retake7/sheets/J5201_6fps",
+  "style_uat": {
+    "verdict": "PASS",
+    "option_b1_route_status": "VIABLE",
+    "t8_keyframes_compared_s": [
+      0.0,
+      2.5,
+      5.167,
+      7.958
+    ],
+    "compared_against": [
+      "P06_06a_origin_fifth_edition_t7.png",
+      "P06_02a_jenkin_study_t1.mp4",
+      "P06_05_beads_not_paint_t1.mp4",
+      "P06_06b_spencer_coined_t1.mp4",
+      "P06_07_key_in_lock_t1.mp4"
+    ],
+    "parallax_fg_over_bg_ratio": {
+      "at_2_50s": 1.0418,
+      "at_5_17s": 1.1187,
+      "at_7_96s": 1.1444
+    }
+  },
+  "acceptance": {
+    "1": "PASS",
+    "2": "PASS",
+    "3": "PASS",
+    "4": "PASS",
+    "5": "PASS",
+    "6": "PASS",
+    "7": "PASS",
+    "8": "PASS",
+    "9": "PASS",
+    "10": "PASS"
+  },
+  "spend": {
+    "gbp": 0,
+    "flow_credits": 0,
+    "create_clicks": 0
+  },
+  "reviewed_at_utc": "2026-12-08T13:24:00Z"
+}
