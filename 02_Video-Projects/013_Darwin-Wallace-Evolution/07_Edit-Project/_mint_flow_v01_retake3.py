@@ -2,6 +2,13 @@
 """J4515: row 63 take 4 only. No implicit arming, prompt wrappers or retries.
 
 See jobs/reviews/J4515/README.md for independent approval and recovery protocol.
+
+J5133 (Chief Option B1, J4517_POST_CUTOFF_CHIEF_RULING.md, 8 Dec 2026): after the
+2026-12-05T00:00:00Z Flow cutoff the video take is one Flow `Omni 1.2 Flash`
+720p 8 s x1 16:9 Frames take (start frame only, empty End), allow_omni_1_2=True,
+audio stripped, hard cap 24 Flow credits. Retired Quality/Fast/Omni 1.1 Flash
+and any automatic fallback to `Veo 3.1 - Lite` are refused. The still stays one
+0-credit Nano Banana 2.1 still with a separate non-maker still PASS first.
 """
 from __future__ import annotations
 import argparse
@@ -32,7 +39,13 @@ STYLE_SHA = '311fe7b886f391eaabe32aabc0be1b1989e483dd814237c7095e3a118d423720'
 ROW = 'P6:06a_origin_fifth_edition'
 RESERVATION = 'HOS013_ROW63_T4'
 ABANDONED = 'reservation_t4.abandoned.json'
+# Option B1 is only valid from the Flow lineup change; before it, refuse (no Quality route remains).
 CUTOFF = datetime(2026, 12, 5, tzinfo=timezone.utc)
+VIDEO_MODEL = 'Omni 1.2 Flash'
+VIDEO_CREDITS = 24  # Chief hard cap: 24 Flow credits TOTAL for take 4 (3 cr/s x 8 s at 720p)
+FLOOR = 3000
+RETIRED_MODELS = ('Veo 3.1 - Quality', 'Veo 3.1 - Fast', 'Omni 1.1 Flash')
+NO_FALLBACK_MODELS = ('Veo 3.1 - Lite', 'Veo 3.1 - Lite [Lower Priority]')
 STATE = Path.home() / '_desk/state/flow/hos013-row63-t4'
 WORKERS = ('codex', 'gemini', 'claudecode', 'cursor', 'macbook', 'macbook-2')
 p1.REQUIRED_STILL_MODEL = 'Nano Banana 2.1'
@@ -44,9 +57,20 @@ def require(ok, reason):
 
 
 def cutoff(now=None):
+    """Post-cutoff guard: Option B1 exists only at or after 2026-12-05T00:00:00Z."""
     now = now or datetime.now(timezone.utc)
     require(now.tzinfo is not None and now.utcoffset() is not None, 'cutoff requires timezone-aware datetime')
-    require(now < CUTOFF, 'Quality cutoff reached; no fallback')
+    require(now >= CUTOFF, 'Option B1 is post-cutoff only (before 2026-12-05T00:00:00Z)')
+
+
+def video_model(label):
+    """Only the Chief's Option B1 model. Retired models and Lite fallback refuse."""
+    require(isinstance(label, str), 'unknown video model')
+    clean = label.strip()
+    require(clean not in RETIRED_MODELS, f'retired Flow model refused: {clean}')
+    require(clean not in NO_FALLBACK_MODELS, f'no automatic fallback to {clean}')
+    require(clean == VIDEO_MODEL, f'video model must be exactly {VIDEO_MODEL}')
+    return clean
 
 
 def load_board(path=HERE / BOARD):
@@ -144,25 +168,38 @@ PROMPT_JS = """() => {const e=[...document.querySelectorAll('[data-slate-editor=
 .filter(e=>e.getBoundingClientRect().width>80); return e.length===1?e[0].innerText:null;}"""
 # Read only explicit selected controls and labelled composer slots, never gallery thumbnails.
 # Unknown DOM refuses: do not weaken this probe based on a successful attach return value.
-FRAMES_JS = """() => {
- const vis=e=>e.getBoundingClientRect().width>0;
- const selected=[...document.querySelectorAll('[aria-selected="true"],[aria-pressed="true"],[aria-checked="true"]')].filter(vis).map(e=>(e.innerText||'').trim());
- const slot=name=>[...document.querySelectorAll('button,[role="button"]')].filter(vis).filter(e=>(e.getAttribute('aria-label')||'').trim()===name);
+# J5135: live Flow renders the empty frame slots as <button class="empty-chip"> Start </button>
+# with no aria-label, so a slot is matched by its accessible label (aria-label, else its text).
+# Slots must be visible, enabled and in the composer (not a gallery tile, overlay or dialog).
+# The selected Frames radio sits in the open Settings overlay, so `selected` is not scoped.
+FRAMES_JS = r"""() => {
+ const vis=e=>{const r=e.getBoundingClientRect();const cs=getComputedStyle(e);
+   return r.width>0&&r.height>0&&cs.visibility!=='hidden'&&cs.display!=='none';};
+ const on=e=>!e.disabled&&e.getAttribute('aria-disabled')!=='true';
+ const gone=e=>!!e.closest('flow-image-tile,flow-tile-container,flow-grid-tile-container,.cdk-overlay-pane,[role="dialog"]');
+ const label=e=>(e.getAttribute('aria-label')||e.innerText||'').trim().replace(/\s+/g,' ');
+ const selected=[...document.querySelectorAll('[aria-selected="true"],[aria-pressed="true"],[aria-checked="true"]')]
+   .filter(vis).filter(on).map(e=>(e.innerText||'').trim().replace(/\s+/g,' '));
+ const slot=name=>[...document.querySelectorAll('button,[role="button"]')].filter(vis).filter(on)
+   .filter(e=>!gone(e)).filter(e=>label(e)===name);
  const start=slot('Start'),end=slot('End');
- return {frames:selected.some(t=>/^(crop_free\\s+)?Frames$/.test(t)),
- resolution:[...document.querySelectorAll('button[aria-label="Settings trigger"]')].filter(vis).flatMap(e=>(e.innerText||'').match(/\\b\\d+p\\b/g)||[]),
+ return {frames:selected.some(t=>/^(crop_free\s+)?Frames$/.test(t)),
+ resolution:[...document.querySelectorAll('button[aria-label="Settings trigger"]')].filter(vis).filter(on).flatMap(e=>(e.innerText||'').match(/\b\d+p\b/g)||[]),
  start:start.length===1 && start[0].querySelectorAll('img').length===1,
- end_empty:end.length===1 && end[0].querySelectorAll('img').length===0};} """
+ end_empty:end.length===1 && end[0].querySelectorAll('img').length===0};}"""
 
 
 # Image(s) actually wired into the composer. Not the gallery and not an open picker.
 ATTACHED_JS = r"""(mode) => {
- const vis=e=>{const r=e.getBoundingClientRect();return r.width>0&&r.height>0;};
+ const vis=e=>{const r=e.getBoundingClientRect();const cs=getComputedStyle(e);
+   return r.width>0&&r.height>0&&cs.visibility!=='hidden'&&cs.display!=='none';};
+ const on=e=>!e.disabled&&e.getAttribute('aria-disabled')!=='true';
  const gone=e=>!!e.closest('flow-image-tile,flow-tile-container,flow-grid-tile-container,.cdk-overlay-pane,[role="dialog"]');
+ const label=e=>(e.getAttribute('aria-label')||e.innerText||'').trim().replace(/\s+/g,' ');
  let imgs=[];
  if(mode==='video'){
-  const slots=[...document.querySelectorAll('button,[role="button"]')].filter(vis)
-    .filter(e=>(e.getAttribute('aria-label')||'').trim()==='Start');
+  const slots=[...document.querySelectorAll('button,[role="button"]')].filter(vis).filter(on)
+    .filter(e=>!gone(e)).filter(e=>label(e)==='Start');
   if(slots.length!==1) return null;
   imgs=[...slots[0].querySelectorAll('img')];
  } else {
@@ -180,44 +217,141 @@ IDENTITY_MAX = 6.0
 IDENTITY_MARGIN = 2.0  # every look-alike must be at least this many times further away
 
 
+# J5133: Omni 1.2 Flash shows length as a 0-12 slider (3-15 s) labelled 'Length N sec'
+# and 720p as a radio (jobs/reviews/J5133/MINI_DOM_CONTROLS.json). Slider value and
+# label must agree; anything else reads as ambiguous and refuses.
+# J5134 defect 3: CSS-hidden controls are not visible and a disabled slider is not a setting.
+OMNI_LENGTH_JS = r"""const omniLength=()=>{const vis2=e=>{const r=e.getBoundingClientRect();
+    const cs=(typeof getComputedStyle==='function')?getComputedStyle(e):{};
+    return r.width>0&&r.height>0&&cs.visibility!=='hidden'&&cs.display!=='none';};
+  const on2=e=>!e.disabled&&(typeof e.getAttribute!=='function'||e.getAttribute('aria-disabled')!=='true');
+  const sliders=[...document.querySelectorAll('input[type="range"][aria-label="Length"]')].filter(vis2);
+  if(!sliders.length) return [];
+  if(sliders.some(e=>!on2(e))) return ['disabled-length'];
+  const labels=[...new Set([...document.querySelectorAll('div,span')].filter(vis2)
+    .map(e=>(e.innerText||'').trim().replace(/\s+/g,' ')).map(t=>(t.match(/^Length (\d+) sec$/)||[])[1]).filter(Boolean))];
+  const s=sliders[0];
+  if(sliders.length!==1||s.min!=='0'||s.max!=='12'||labels.length!==1||Number(s.value)+3!==Number(labels[0])) return ['ambiguous-length'];
+  return [labels[0]+'s'];};"""
 SETTINGS_JS = r"""() => {
- const vis=e=>{const r=e.getBoundingClientRect();return r.width>0&&r.height>0;};
+ const vis=e=>{const r=e.getBoundingClientRect();const cs=getComputedStyle(e);
+   return r.width>0&&r.height>0&&cs.visibility!=='hidden'&&cs.display!=='none';};
+ const on=e=>!e.disabled&&e.getAttribute('aria-disabled')!=='true';
+ """ + OMNI_LENGTH_JS + r"""
  const radios=[...document.querySelectorAll('[role="radio"][aria-checked="true"]')]
-   .filter(vis).map(e=>(e.innerText||'').trim().replace(/\s+/g,' '));
+   .filter(vis).map(e=>(on(e)?'':'DISABLED:')+(e.innerText||'').trim().replace(/\s+/g,' '));
  const models=[...document.querySelectorAll('button[aria-label="Select model family"]')]
-   .filter(vis).map(e=>(e.innerText||'').trim().replace(/\s+/g,' ').replace(/ arrow_drop_down$/,''));
+   .filter(vis).map(e=>(on(e)?'':'DISABLED:')+(e.innerText||'').trim().replace(/\s+/g,' ').replace(/ arrow_drop_down$/,''));
  const pills=[...document.querySelectorAll('button[aria-label="Settings trigger"]')].filter(vis);
- return {radios:radios.sort(),models,
+ return {radios:radios.sort(),models,durations:omniLength(),
    resolution:pills.flatMap(e=>(e.innerText||'').match(/\b\d+p\b/g)||[])};
 }"""
 
 
 def video_settings(value):
+    if isinstance(value, dict):
+        for label in value.get('models') or []:
+            video_model(label)
     require(value == dict(radios=sorted(['videocam Video', 'crop_free Frames',
-            'crop_16_9 16:9', '8s', 'x1']), models=['Veo 3.1 - Quality'], resolution=['720p']),
-            'unknown/mismatched live Quality video controls')
+            'crop_16_9 16:9', '720p', 'x1']), models=[VIDEO_MODEL], durations=['8s'],
+            resolution=['720p']),
+            'unknown/mismatched live Omni 1.2 Flash video controls')
+
+
+# The shared pass-1 probe only knows Veo labels; an unknown model there reads as
+# no model at all. Extend only this runner's copy with Omni 1.2 Flash and an
+# explicit resolution read (same pattern as HOS 011 hybrid_runner_v01.py).
+_KNOWN = "new Set(['Veo 3.1 - Quality', 'Veo 3.1 - Fast', 'Veo 3.1 - Lite']);"
+_ACCOUNTS = 'accounts, prices, balances,'
+_DURATIONS = "durations: unique(selected.filter(t => /^\\d+s$/.test(t))),"
+_SELECTED = "'[aria-selected=\"true\"],[aria-checked=\"true\"],[aria-pressed=\"true\"],select option:checked')]\n    .filter(visible).map(text);"
+require(p1.CREATE_EVIDENCE_JS.count(_KNOWN) == 1 and p1.CREATE_EVIDENCE_JS.count(_ACCOUNTS) == 1 and
+        p1.CREATE_EVIDENCE_JS.count(_DURATIONS) == 1 and p1.CREATE_EVIDENCE_JS.count(_SELECTED) == 1,
+        'pass-1 evidence probe changed; re-review the Option B1 probe')
+VIDEO_EVIDENCE_JS = p1.CREATE_EVIDENCE_JS.replace(
+    # J5134 defect 3 (as J4806 STILL_EVIDENCE_JS): a disabled checked control is not selected.
+    _SELECTED, _SELECTED.replace('.filter(visible).map(text);',
+    ".filter(visible).filter(e => !e.disabled && e.getAttribute('aria-disabled') !== 'true').map(text);")).replace(
+    _DURATIONS, "durations: unique([...selected.filter(t => /^\\d+s$/.test(t)), ...(() => {" +
+    OMNI_LENGTH_JS + " return omniLength();})()]),").replace(
+    _KNOWN, "new Set(['Veo 3.1 - Quality', 'Veo 3.1 - Fast', 'Veo 3.1 - Lite', 'Omni 1.2 Flash']);").replace(
+    _ACCOUNTS, """resolution: unique([...document.querySelectorAll('button[aria-label="Settings trigger"]')].filter(visible)
+      .flatMap(e => (e.innerText || '').match(/\\b\\d+p\\b/g) || [])),
+    accounts, prices, balances,""")
+VIDEO_EVIDENCE_KEYS = {'host', 'models', 'outputs', 'aspects', 'durations', 'resolution',
+                       'accounts', 'prices', 'balances', 'ultra', 'create_count'}
+
+
+def video_evidence(page, *, balance=None, open_overlay=False):
+    """Live Omni 1.2 Flash model, 720p, 8s, x1, 16:9 and exactly 24-credit price.
+
+    J5134 defect 1: live Flow shows ULTRA only inside Account details, and that
+    overlay mounts a full-viewport backdrop over Create. So the live path is two
+    fresh steps, as J4806 does for stills: Account only (ULTRA, account, balance)
+    -> close and prove no backdrop -> Settings only (no backdrop), same account,
+    entitlement at most 30 s old. open_overlay=False is the legacy single
+    snapshot and then requires ULTRA in it.
+    """
+    entitlement = None
+    if open_overlay:
+        entitlement = p1._read_still_entitlement(page)
+        require(p1._open_settings_trigger_if_needed(page), 'missing video settings popover')
+        require(p1._overlay_state(page) == {'backdrops': 0, 'settings': 1},
+                'video settings popover missing, duplicated or obstructed by a backdrop')
+    raw = page.evaluate(VIDEO_EVIDENCE_JS, None)
+    require(isinstance(raw, dict) and set(raw) == VIDEO_EVIDENCE_KEYS, 'unknown live Flow evidence schema')
+    for label in raw.get('models') or []:
+        video_model(label)
+    digest = p1.verify_account_list(raw.get('accounts'))
+    required = dict(host=p1.FLOW_HOST, models=[VIDEO_MODEL], outputs=['x1'], aspects=['16:9'],
+                    durations=['8s'], resolution=['720p'],
+                    prices=[f'Generating will use {VIDEO_CREDITS} credits'])
+    if entitlement is None:
+        required['ultra'] = True
+    else:
+        require(type(raw.get('ultra')) is bool, 'live Flow video entitlement field is ambiguous')
+    require(all(raw.get(k) == v for k, v in required.items()),
+            f'live Flow controls/entitlement/price do not match {VIDEO_MODEL} 720p ({VIDEO_CREDITS} credits)')
+    require(raw.get('create_count') == 1, 'live Flow Create button is missing, disabled or ambiguous')
+    if entitlement is not None:
+        require(isinstance(entitlement, dict) and entitlement.get('ultra') is True and
+                entitlement.get('account_sha256') == digest and type(entitlement.get('balance')) is int,
+                'fresh account/ULTRA read does not match the video settings read')
+        age = time.monotonic() - entitlement.get('monotonic', float('-inf'))
+        require(0 <= age <= p1.STILL_ENTITLEMENT_MAX_AGE_S, 'account/ULTRA read is stale for this video settings read')
+        require(balance is None or balance == entitlement['balance'], 'live Flow balance is missing or ambiguous')
+        balance = entitlement['balance']
+    balances = p1._resolve_evidence_balances(raw, balance)
+    ui = p1._scrub_evidence_accounts(raw, balances, digest)
+    if entitlement is not None:
+        ui.update(ultra=True, entitlement_read_at=entitlement['read_at'],
+                  settings_read_at=p1.now_iso(), settings_snapshot_ultra=raw['ultra'])
+    return raw, ui
 
 
 def configure_exact_video(flow, page, **kwargs):
     """Use the observed prompt popover; never the Agent drawer fast path.
 
-    DOM evidence: jobs/reviews/J4518/MINI_DOM_EVIDENCE.md. Quality exposes
-    resolution in the settings pill, not a selectable 720p radio.
+    DOM evidence: jobs/reviews/J4518/MINI_DOM_EVIDENCE.md (Quality) and
+    jobs/reviews/J5133/ (Omni 1.2 Flash). Resolution is read from the settings
+    pill, not a selectable radio.
     """
-    require(kwargs.get('model', 'Veo 3.1 - Quality') == 'Veo 3.1 - Quality' and
-            kwargs.get('aspect', '16:9') == '16:9' and kwargs.get('duration_s', 8) == 8 and
-            kwargs.get('resolution', '720p') == '720p' and
+    video_model(kwargs.get('model'))
+    require(kwargs.get('aspect', '16:9') == '16:9' and kwargs.get('duration_s', 8) == 8 and
+            kwargs.get('resolution', '720p') == '720p' and kwargs.get('frames_mode') is True and
             not kwargs.get('ingredients_mode', False) and not kwargs.get('lower_priority', False) and
-            not kwargs.get('allow_omni', False), 'unexpected video adapter settings')
+            kwargs.get('allow_omni') is True, 'unexpected video adapter settings')
     flow.dismiss_banners(page)
     flow._ensure_create_prompt_mode(page)
     try:
         flow._open_prompt_settings_pill(page)
         flow._select_video_tab(page)
-        selected = flow._select_veo_from_dropdown(page, 'Veo 3.1 - Quality', allow_omni_1_2=False)
-        require(selected == 'Veo 3.1 - Quality', 'wrong selected model')
+        selected = flow._select_veo_from_dropdown(page, VIDEO_MODEL, allow_omni_1_2=True)
+        require(video_model(selected) == VIDEO_MODEL, 'wrong selected model')
         # Exact role/name selectors observed on the Mini; click only settings radios.
-        for name in ('Frames', '16:9', '8s', 'x1'):
+        # Omni has no 8s radio: length is a slider that must already read 8 sec
+        # (checked by video_settings); this runner never drags it.
+        for name in ('Frames', '16:9', '720p', 'x1'):
             radio = page.get_by_role('radio', name=re.compile(r'(?:^|\s)' + re.escape(name) + r'$'))
             require(radio.count() == 1, f'missing/ambiguous {name} settings radio')
             radio.click()
@@ -399,11 +533,10 @@ def create(page, accounting, board, mode, state, *, maker, frame=None, approval=
     exact_prompt(board, mode, page.evaluate(PROMPT_JS))
     balance = p1.read_live_balance(page)
     if mode == 'video':
-        raw, ui = p1._read_and_validate_live_evidence(
-            page, quality='Quality', balance=balance, open_overlay=True)
+        raw, ui = video_evidence(page, balance=balance, open_overlay=True)
         frame_settings(page.evaluate(FRAMES_JS))
         video_settings(page.evaluate(SETTINGS_JS))
-        script = p1.CREATE_EVIDENCE_JS
+        script = VIDEO_EVIDENCE_JS
     else:
         raw, ui, _ = still_ready(page, balance=balance)
         script = p1.STILL_EVIDENCE_JS
@@ -424,12 +557,12 @@ def create(page, accounting, board, mode, state, *, maker, frame=None, approval=
     record = dict(mode=mode, take=4, row_id=ROW, maker=maker, board_sha256=BOARD_SHA,
                   prompt_sha256=PINS[mode], start_sha256=digest, attached=identity['evidence'], ui=ui, at=p1.now_iso(), keep=False)
     had_reservation = accounting.snapshot()['reservations'].get(RESERVATION, {}).get('active', False)
-    accounting.reserve(RESERVATION, 'HOS:013', 100, live=ui['balances'][0], floor=3000)
+    accounting.reserve(RESERVATION, 'HOS:013', VIDEO_CREDITS, live=ui['balances'][0], floor=FLOOR)
     paid_intent = False
     try:
         intent_once(state, mode, record)
         if mode == 'video':
-            accounting.intent(RESERVATION + '_VIDEO', RESERVATION, 100, live=ui['balances'][0], floor=3000)
+            accounting.intent(RESERVATION + '_VIDEO', RESERVATION, VIDEO_CREDITS, live=ui['balances'][0], floor=FLOOR)
             paid_intent = True
         # Deterministic checks remain strictly outside the mouse-click uncertainty window.
         cutoff()
@@ -473,7 +606,10 @@ def dry_run(board):
     return dict(job='J4515', board_sha256=BOARD_SHA, prompt_sha256=PINS, row_id=ROW, take=4,
                 create_clicks=0, submissions=0, spend_credits=0, keep=False,
                 generation_armed=False, required_source_window_s=[0, 5.16],
-                cutoff=CUTOFF.isoformat(), shared_pending=shared['pending'],
+                cutoff=CUTOFF.isoformat(), route='Option B1', video_model=VIDEO_MODEL,
+                video_resolution='720p', video_cap_credits=VIDEO_CREDITS, floor=FLOOR,
+                still_model=p1.REQUIRED_STILL_MODEL, still_credits=0, audio='stripped',
+                shared_pending=shared['pending'],
                 shared_liability=shared['liability'],
                 prerequisites=['independent merged-runner Chief PASS', 'fresh live account/settings/price',
                                'separate hash-pinned non-maker still PASS before video'])
@@ -495,11 +631,18 @@ def exact_adapter_scope(flow, board, mode, raw_video):
         require(Path(path).resolve() == raw_video.resolve() and raw_video.is_file(),
                 'unexpected raw download audio-strip target')
         return None
-    os.environ['ORBIT_FLOW_VEO_MODEL'] = 'Veo 3.1 - Quality'
+    os.environ['ORBIT_FLOW_VEO_MODEL'] = VIDEO_MODEL
     flow.flow_prompt = lambda prompt, **kw: exact_prompt(board, mode, prompt)
     flow.veo.strip_audio = preserve_raw
     if mode == 'video':
-        flow.configure_veo_settings = lambda page, **kw: configure_exact_video(flow, page, **kw)
+        def bridged(page, **kw):
+            # J5134 defect 2: attach_image_to_prompt re-selects Frames after upload with
+            # model=ORBIT_FLOW_VEO_MODEL and no allow_omni. Only that exact shape is bridged;
+            # an explicit allow_omni=False or any other drift still refuses.
+            if kw.get('model') == VIDEO_MODEL and 'allow_omni' not in kw:
+                kw = dict(kw, allow_omni=True)
+            return configure_exact_video(flow, page, **kw)
+        flow.configure_veo_settings = bridged
         flow.attach_image_to_prompt = lambda page, ref: original_attach(page, ref, exact_identity=True)
     try:
         yield
@@ -585,12 +728,12 @@ def run(mode, board, runner_approval, approval, *, maker=None):
                     else:
                         archive.mkdir(parents=True, exist_ok=True)
                         flow.generate_clip(page, board['row']['video']['prompt'], raw_video,
-                            model='Veo 3.1 - Quality', start_frame=still, attempts=1,
+                            model=VIDEO_MODEL, start_frame=still, attempts=1, allow_omni=True,
                             duration_s=8, resolution='720p', aspect='16:9', reuse_project=False, create_guard=guard)
                     require(len(records) == 1, 'no verified Create record')
                     after = p1.read_live_balance(page)
                     before = records[0]['ui']['balances'][0]
-                    require(after == before - (100 if mode == 'video' else 0), 'unexpected post-Create balance')
+                    require(after == before - (VIDEO_CREDITS if mode == 'video' else 0), 'unexpected post-Create balance')
                     if mode == 'video':
                         accounting.reconcile_posted(RESERVATION + '_VIDEO', evidence={'before': before, 'after': after})
         except Exception as exc:
@@ -609,6 +752,7 @@ def run(mode, board, runner_approval, approval, *, maker=None):
             require(technical['ok'] and stream['width'] == 1280 and stream['height'] == 720 and
                     stream['avg_frame_rate'] == '24/1' and stream['r_frame_rate'] == '24/1' and
                     abs(float(probe['format']['duration']) - 8) < .05, 'technical delivery mismatch')
+            require(audio_streams(video) == 0, 'delivered take still carries audio')
         else:
             p1._probe_image_16x9_or_valid(still, require_16x9=True)
             technical = {'review': 'PENDING_NON_MAKER_STILL_PASS'}
@@ -620,6 +764,12 @@ def run(mode, board, runner_approval, approval, *, maker=None):
         if mode == 'still':
             p1.archive_verified(still, archive / still.name)
         return receipt
+
+
+def audio_streams(path):
+    out = subprocess.check_output(['ffprobe', '-v', 'error', '-select_streams', 'a',
+                                   '-show_entries', 'stream=index', '-of', 'json', str(path)])
+    return len(json.loads(out).get('streams') or [])
 
 
 def prepare_archive(archive):
