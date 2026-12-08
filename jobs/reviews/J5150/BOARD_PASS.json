@@ -1,0 +1,84 @@
+{
+  "job": "J5150",
+  "ref_job": "J5149",
+  "film": "HOS:013",
+  "row": 63,
+  "row_id": "P6:06a_origin_fifth_edition",
+  "take": 6,
+  "verdict": "BOARD_PASS",
+  "reviewer": "gemini",
+  "reviewer_role": "elected_acting_chief",
+  "board_author": "claudecode",
+  "independent_non_author": true,
+  "reviewed_at_utc": "2026-12-08T05:31:00Z",
+  "pr_merged": 974,
+  "pr_merge_commit": "df2a4b72ccf03a25dc268fd560fc73309434f148",
+  "board_json": "02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/RETAKE_BOARD_v05_row63.json",
+  "board_json_sha256": "d1bd2a423d44aa71a6df351653b91fb00047f55b342dbbc0158c4f804e56fd72",
+  "board_md": "02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/RETAKE_BOARD_v05_row63.md",
+  "board_md_sha256": "75222e35b322325750948c116ef18ce6e1f702aa0f103513df6711ffc4eed7dd",
+  "builder_script": "02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/_build_retake_board_v05.py",
+  "builder_script_sha256": "6207ed9307a29e265ffef37c91e2e35acab9eadedd6d4da0c22c5ae8d4d0c7e4",
+  "prompt_pins": {
+    "still_sha256": "7aa78cba3f3badf23067b160d41d978aada65b52fe1cbaf103a5c2f58dfe6a55",
+    "video_sha256": "2d02fb0d8913dfe9e539d358ebcb39a2677bc104437523561c8b87b0ae154381"
+  },
+  "style_ref_ruling": {
+    "decision": "KEPT",
+    "style_ref": "none",
+    "must_attach_zero_refs": true,
+    "reason": "Kept from J5143 and validated by J5147 item 7 PASS on take 5; no warm/damask image ref attached."
+  },
+  "refused_artefacts": {
+    "take_4": {
+      "still_sha256": "7fc5f54e453523f17c6e7fde01312c001bb1f05781f30cfdb88478c852bce1c8",
+      "still_receipt_sha256": "f2e9d3385be11890e5f32282e77a038ca2869d10a271d6fa2f8b8158ad841bc3",
+      "board_sha256": "aa6bfc994f623b39b4ef412bc150c3d15b2fd31fead4830260cbd7003fe19ac7",
+      "reservation": "HOS013_ROW63_T4"
+    },
+    "take_5": {
+      "still_sha256": "919598203ac9e44e031b915b26ed51d3fb4b2431075efe0faf88864d2c0837d0",
+      "still_receipt_sha256": "e2fedc0cd0fb8538c9d729c6afbe1d37b1e33b1703bbb7509a18a6cd281cd317",
+      "board_sha256": "715fc3b33e2719a9f1e11f0aeabc7810a0381416a76c2f4b1688979087ebefc0",
+      "reservation": "HOS013_ROW63_T5"
+    }
+  },
+  "route": {
+    "option": "B1",
+    "video_model": "Omni 1.2 Flash",
+    "resolution": "720p",
+    "clip_s": 8,
+    "hard_cap_credits": 24,
+    "floor_credits": 3000,
+    "audio_stripped": true,
+    "review_window_s": [0.0, 5.16],
+    "review_tail_s": [5.16, 8.0]
+  },
+  "generation_authorized": false,
+  "still_mint_authorized": false,
+  "video_mint_authorized": false,
+  "spend": {
+    "gbp": 0,
+    "flow_credits": 0,
+    "create_clicks": 0
+  },
+  "queued_followups": {
+    "runner_build": "J5151",
+    "independent_runner_review": "J5152"
+  },
+  "unchanged_holds": [
+    "row 49 (J4513)",
+    "J3760",
+    "J4861",
+    "J2652",
+    "J3178",
+    "REVIEW_STATE.json",
+    "locked VO",
+    "_mint_flow_v01_retake3.py",
+    "_mint_flow_v01_retake4.py",
+    "test_mint_flow_v01_retake3.py",
+    "test_mint_flow_v01_retake4.py",
+    "RETAKE_BOARD_v01/v02/v03_row63/v04_row63",
+    "prior media and receipts"
+  ]
+}
