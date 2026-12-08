@@ -1,0 +1,41 @@
+{
+  "status": "FAIL",
+  "kind": "still",
+  "row_id": "P6:06a_origin_fifth_edition",
+  "take": 8,
+  "still_take": 7,
+  "board_sha256": "4d699bfc84c500312f2a009bebb837db4809b9be22c1c78e53932e0a09579d9c",
+  "still_sha256": "0d59003c56776bce1d8fcc1894eedff6a23cba914205e21d3c21f18923e954fb",
+  "still_receipt_sha256": "5692eb5d41460d8834540c3a70547b2793a53ad0cd6b44d1d90837ff73e625e9",
+  "maker": "gemini",
+  "reviewer": "claudecode",
+  "job": "J5171",
+  "ref": "jobs/reviews/J5171/REVIEW.md",
+  "acceptance": {
+    "1": "PASS", "2": "PASS", "3": "PASS", "4": "PASS",
+    "5": "FAIL", "6": "PASS", "7": "PASS", "8": "PASS"
+  },
+  "measurements": {
+    "size_px": [1376, 768],
+    "nearest_gap_px": {"left": 266, "right": 273, "top": 336, "bottom": 191},
+    "required_gap_px": {"left_right": 115, "top_bottom": 64},
+    "group_width_share": 0.608,
+    "item5": {
+      "glass_x160_370_y15_90": {"rgb": [210.5, 218.7, 225.2], "r_minus_b": -14.7, "bound": "|R-B|<=10", "result": "FAIL"},
+      "glass_x10_90_y10_100": {"rgb": [210.5, 219.5, 226.0], "r_minus_b": -15.5, "bound": "|R-B|<=10", "result": "FAIL"},
+      "glass_bright_mask": {"rgb": [211.9, 218.6, 223.8], "r_minus_b": -11.8, "bound": "|R-B|<=10", "result": "FAIL"},
+      "wall_x620_1280_y30_170": {"rgb": [106.0, 116.2, 126.6], "r_minus_b": -20.6, "bound": "R-B<=10", "result": "PASS"},
+      "letter_paper_x700_845_y440_475_ink_excluded": {"rgb": [197.7, 195.8, 186.3], "r_minus_b": 11.3, "bound": "R-B<=15", "result": "PASS"},
+      "shadow_x620_680_y545_580": {"rgb": [100.0, 56.3, 46.1], "r_minus_b": 53.9},
+      "shadow_x480_600_y590_610": {"rgb": [103.0, 60.1, 50.5], "r_minus_b": 52.5},
+      "open_wood_x850_950_y560_600": {"rgb": [142.8, 88.7, 78.6], "r_minus_b": 64.2},
+      "shadow_vs_open_wood": "PASS (darker, R-B 52.5-53.9 <= 64.2)"
+    }
+  },
+  "fail_reasons": {
+    "5": "check (1) window glass |R-B| <= 10 fails on the cool side: glass R-B -11.8 to -15.5 in every sample (pale blue-white overcast glass, no sun or gold). Checks (2), (3), (4) and the no-warm-patch test pass. Possibly a wording issue for the Chief (two-sided bound on glass vs one-sided on wall/paper)."
+  },
+  "refused_review_jobs": ["J5139", "J5141", "J5147", "J5148", "J5154", "J5155", "J5166", "J5167", "jobs/reviews/J5166/STILL_FAIL.json"],
+  "spend": {"gbp": 0, "flow_credits": 0, "create_clicks": 0},
+  "keep": false
+}
