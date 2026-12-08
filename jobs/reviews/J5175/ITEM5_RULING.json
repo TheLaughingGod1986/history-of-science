@@ -1,0 +1,64 @@
+{
+  "job": "J5175",
+  "ref_job": "J5171",
+  "film": "HOS:013",
+  "row": 63,
+  "row_id": "P6:06a_origin_fifth_edition",
+  "take": 8,
+  "still_take": 7,
+  "decision": "option_a_interpretive_ruling",
+  "chief": "gemini",
+  "chief_role": "elected_acting_chief",
+  "decided_at_utc": "2026-12-08T08:55:00Z",
+  "merged_fail_pr": {
+    "pr": 989,
+    "job": "J5171",
+    "merge_commit": "83c9f7cc643bb36dc28a0f7eda92903b553d8dcf",
+    "status": "merged_as_historical_literal_v07_record"
+  },
+  "board_unchanged": {
+    "file": "02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/RETAKE_BOARD_v07_row63.json",
+    "sha256": "4d699bfc84c500312f2a009bebb837db4809b9be22c1c78e53932e0a09579d9c",
+    "board_pass": "jobs/reviews/J5169/BOARD_PASS.json"
+  },
+  "runner_unchanged": {
+    "file": "02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/_mint_flow_v01_retake7.py",
+    "pr": 988,
+    "commit": "d70dfaa64103aeec7d4959c37d60d92423330cde",
+    "runner_pass": "jobs/reviews/J5172/RUNNER_PASS.json",
+    "runner_pass_pr": 990
+  },
+  "reused_still_unchanged": {
+    "file": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/04_Generated-Clips/part06/refs/v01_flow_stills/P06_06a_origin_fifth_edition_t7.png",
+    "still_sha256": "0d59003c56776bce1d8fcc1894eedff6a23cba914205e21d3c21f18923e954fb",
+    "still_receipt_sha256": "5692eb5d41460d8834540c3a70547b2793a53ad0cd6b44d1d90837ff73e625e9",
+    "maker": "gemini"
+  },
+  "item5_check1_ruling": {
+    "surface": "window_glass",
+    "prior_literal_bound": "|R-B| <= 10",
+    "clarified_bound": "-25 <= R-B <= 10",
+    "warm_upper_bound_r_minus_b": 10,
+    "cool_sanity_floor_r_minus_b": -25,
+    "visual_requirement": "pale cool overcast grey/blue-white daylight; zero sun, warm/yellow/gold patch, bright line, glow, or saturated/neon blue tint",
+    "rationale": "Item 5 blocks warm/gold light (wall check 2 is R-B <= 10 and passes at -20.6; letter paper check 3 is R-B <= 15). Two-sided |R-B| <= 10 on glass rejected pale cool overcast daylight (-11.8 to -15.5) on the cool side by mistake."
+  },
+  "still_pass_issued": false,
+  "stage2_video_authorized": false,
+  "queued_non_maker_review_job": "J5177",
+  "allowed_reviewer_families": [
+    "claude",
+    "claudecode",
+    "codex",
+    "grok",
+    "ben"
+  ],
+  "forbidden_reviewer_families": [
+    "gemini"
+  ],
+  "spend": {
+    "gbp": 0,
+    "flow_credits": 0,
+    "create_clicks": 0
+  }
+}
