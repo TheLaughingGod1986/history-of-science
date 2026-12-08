@@ -1,0 +1,34 @@
+{
+  "job": "J5133",
+  "observed_at_utc": "2026-12-08T02:50Z",
+  "cdp": "127.0.0.1:9222 existing Flow tab (signed in, Ultra)",
+  "create_clicks": 0,
+  "generations": 0,
+  "spend_credits": 0,
+  "actions": [
+    "activated the frozen existing Flow tab",
+    "navigated to an existing project (no new project)",
+    "opened Settings trigger popover",
+    "clicked Video tab radio, opened Select model family menu (read only)",
+    "re-picked the already-selected Omni 1.2 Flash to close the menu, clicked Image tab radio, pressed Escape"
+  ],
+  "still": {
+    "closed_pill": "🍌 Nano Banana 2.1 crop_16_9 x1",
+    "model_family_button": "🍌 Nano Banana 2.1 arrow_drop_down",
+    "radios_checked": ["image Image", "High", "x1"],
+    "radios_all": ["image Image", "videocam Video", "Low", "Medium", "High", "x1", "x2", "x3", "x4"],
+    "aspect_dropdown": "16:9",
+    "price_line": "Generating will use 0 credits"
+  },
+  "video_omni_1_2_flash": {
+    "closed_pill": "Video · 720p · 8s crop_16_9 x1",
+    "model_family_button": "Omni 1.2 Flash arrow_drop_down",
+    "radios_checked": ["videocam Video", "chrome_extension Ingredients", "crop_16_9 16:9", "720p", "x1"],
+    "radios_all": ["image Image", "videocam Video", "crop_free Frames", "chrome_extension Ingredients", "crop_16_9 16:9", "crop_9_16 9:16", "360p info", "720p", "x1", "x2", "x3", "x4"],
+    "length_control": {"label_text": "Length 8 sec", "input": "input[type=range][aria-label=Length]", "min": "0", "max": "12", "value": "5"},
+    "eight_second_radio": "absent (Omni exposes length as a slider, not 4s/6s/8s radios)",
+    "price_line": "Generating will use 24 credits",
+    "model_menu": ["Omni 1.2 Flash", "Omni 1.1 Flash Leaving 8 Dec", "Veo 3.1 - Lite", "Veo 3.1 - Fast Leaving 8 Dec", "Veo 3.1 - Quality Leaving 8 Dec", "Veo 3.1 - Lite [Lower Priority]"],
+    "note": "Frames was not selected in this project (Ingredients was); the runner selects Frames itself and FRAMES_JS/SETTINGS_JS must then read it."
+  }
+}
