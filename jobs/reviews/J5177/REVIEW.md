@@ -111,8 +111,8 @@ None of these appear in `STILL_PASS.json`.
 
 ## Checks run
 
-- Read-only `_mint_flow_v01_retake7.still_pass(board, still_path, 'jobs/reviews/J5177/STILL_PASS.json')`: see the PR body for the result. It makes zero Create clicks.
-- `check_all.sh 02_Video-Projects/013_Darwin-Wallace-Evolution`: see the PR body.
+- Read-only `_mint_flow_v01_retake7.still_pass(board, still_path, 'jobs/reviews/J5177/STILL_PASS.json')`: **OK** (returns `0d59003c…54fb`). It makes zero Create clicks.
+- `check_all.sh 02_Video-Projects/013_Darwin-Wallace-Evolution`: **ALL CHECKS PASS**.
 
 ## Next (for Chief)
 
