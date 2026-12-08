@@ -1,0 +1,64 @@
+{
+  "job": "J5179",
+  "ref_job": "J5177",
+  "film": "HOS:013",
+  "row": 63,
+  "row_id": "P6:06a_origin_fifth_edition",
+  "take": 8,
+  "still_take": 7,
+  "decision": "AUTHORIZE_STAGE_2_VIDEO_MINT",
+  "chief": "gemini",
+  "chief_role": "elected_acting_chief",
+  "decided_at_utc": "2026-12-08T09:12:00Z",
+  "merged_still_pass_pr": {
+    "pr": 992,
+    "job": "J5177",
+    "merge_commit": "79b2efcf06bda7d046682349c7194fa4d10cdfd2",
+    "reviewer": "claudecode",
+    "maker": "gemini",
+    "file": "jobs/reviews/J5177/STILL_PASS.json"
+  },
+  "verified_on_origin_main": {
+    "board_file": "02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/RETAKE_BOARD_v07_row63.json",
+    "board_sha256": "4d699bfc84c500312f2a009bebb837db4809b9be22c1c78e53932e0a09579d9c",
+    "board_pass": "jobs/reviews/J5169/BOARD_PASS.json",
+    "runner_file": "02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/_mint_flow_v01_retake7.py",
+    "runner_commit": "d70dfaa64103aeec7d4959c37d60d92423330cde",
+    "runner_pass": "jobs/reviews/J5172/RUNNER_PASS.json",
+    "item5_ruling": "jobs/reviews/J5175/ITEM5_RULING.json",
+    "still_pass": "jobs/reviews/J5177/STILL_PASS.json",
+    "still_sha256": "0d59003c56776bce1d8fcc1894eedff6a23cba914205e21d3c21f18923e954fb",
+    "still_receipt_sha256": "5692eb5d41460d8834540c3a70547b2793a53ad0cd6b44d1d90837ff73e625e9",
+    "video_prompt_sha256": "46d099cfd876275757da0cca770fd7909bfcdeccdbe50ecce8930490581a7006",
+    "prior_reservations_closed": true,
+    "t8_reservation_status": "none",
+    "shared_pending": false
+  },
+  "stage2_authorization": {
+    "authorized": true,
+    "route": "Option B1",
+    "model": "Omni 1.2 Flash",
+    "resolution": "720p",
+    "clip_s": 8,
+    "count": 1,
+    "aspect": "16:9",
+    "mode": "Frames (Start = pinned t7.png, End = empty)",
+    "allow_omni_1_2": true,
+    "audio": "stripped (-an) on delivered copy; raw download preserved",
+    "credits_hard_cap": 24,
+    "floor": 3000,
+    "gbp_cap": 0,
+    "queued_mint_job": "J5180",
+    "queued_review_job": "J5181",
+    "review_requires": [
+      "moving_video_input"
+    ],
+    "non_maker_review_required": true,
+    "keep_granted": false
+  },
+  "spend_this_job": {
+    "gbp": 0,
+    "flow_credits": 0,
+    "create_clicks": 0
+  }
+}
