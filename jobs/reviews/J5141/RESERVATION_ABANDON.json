@@ -1,0 +1,15 @@
+{
+  "status": "ABANDON",
+  "kind": "reservation",
+  "row_id": "P6:06a_origin_fifth_edition",
+  "take": 4,
+  "board_sha256": "aa6bfc994f623b39b4ef412bc150c3d15b2fd31fead4830260cbd7003fe19ac7",
+  "by": "gemini",
+  "job": "J5141",
+  "ref": "jobs/reviews/J5141/CHIEF_DECISION.md",
+  "still_sha256": "7fc5f54e453523f17c6e7fde01312c001bb1f05781f30cfdb88478c852bce1c8",
+  "fail_review_job": "J5139",
+  "fail_review_pr": "https://github.com/TheLaughingGod1986/history-of-science/pull/966",
+  "fail_review_merge_sha": "ac528161",
+  "reason": "Take-4 still 7fc5f54e453523f17c6e7fde01312c001bb1f05781f30cfdb88478c852bce1c8 FAILED independent non-maker review J5139 (claudecode, HOS PR #966) on board items 2 (gutter drawn as a separate flat pale slab ending in a squared tab; cover buckles into a raised kink at the spine foot with right text block on a lifted ledge) and 7 (near-photoreal CG interior rather than the stylised premium 3D cartoon of the part 06 KEEP plates). Zero video Create attempted; releasing unspent 24-credit reservation HOS013_ROW63_T4 and barring take-4 video submit."
+}
