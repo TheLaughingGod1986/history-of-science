@@ -1,0 +1,16 @@
+{
+  "status": "ABANDON",
+  "kind": "reservation",
+  "row_id": "P6:06a_origin_fifth_edition",
+  "take": 5,
+  "board_sha256": "715fc3b33e2719a9f1e11f0aeabc7810a0381416a76c2f4b1688979087ebefc0",
+  "by": "gemini",
+  "job": "J5148",
+  "ref": "jobs/reviews/J5148/CHIEF_DECISION.md",
+  "still_sha256": "919598203ac9e44e031b915b26ed51d3fb4b2431075efe0faf88864d2c0837d0",
+  "still_receipt_sha256": "e2fedc0cd0fb8538c9d729c6afbe1d37b1e33b1703bbb7509a18a6cd281cd317",
+  "fail_review_job": "J5147",
+  "fail_review_pr": "https://github.com/TheLaughingGod1986/history-of-science/pull/972",
+  "fail_review_merge_sha": "0a8d6169",
+  "reason": "Take-5 still 919598203ac9e44e031b915b26ed51d3fb4b2431075efe0faf88864d2c0837d0 FAILED independent non-maker review J5147 (claudecode, HOS PR #972 merged 0a8d6169) on board items 2 (green cover swells into a raised rounded hump/lip at the spine foot under the gutter) and 4 (push-in headroom: book 43 px from left edge, spectacles ~21 px from right edge vs 115 px required for 1.20x push-in). Zero video Create attempted; releasing unspent 24-credit reservation HOS013_ROW63_T5 and barring take-5 video submit."
+}
