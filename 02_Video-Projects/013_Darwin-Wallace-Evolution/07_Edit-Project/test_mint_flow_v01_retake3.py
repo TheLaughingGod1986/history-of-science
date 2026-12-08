@@ -1349,4 +1349,120 @@ console.log(JSON.stringify(out));''' % (json.dumps(cases), script_js)
         self.assertIn("s.visibility !== 'hidden' && s.display !== 'none'", t4.VIDEO_EVIDENCE_JS)
         self.assertIn("cs.visibility!=='hidden'&&cs.display!=='none'", t4.OMNI_LENGTH_JS)
 
+    def slot_dom(self, script_js, cases, arg=None):
+        """J5135: FRAMES_JS/ATTACHED_JS in real JavaScript over a minimal DOM.
+
+        Each case lists buttons {text, label, imgs, hidden, none, disabled, ariaDisabled, inside}
+        and selected radios {text, disabled}. `inside` is an ancestor selector the
+        button sits in (gallery tile, overlay pane or dialog)."""
+        import shutil
+        node = shutil.which('node')
+        if not node:
+            self.skipTest('node not installed')
+        harness = r"""
+const SCOPE=['flow-image-tile','flow-tile-container','flow-grid-tile-container','.cdk-overlay-pane','[role="dialog"]'];
+const mk=(b)=>{const imgs=[...Array(b.imgs||0)].map((_,i)=>({src:'blob:img'+i,currentSrc:'blob:img'+i}));
+ return {innerText:b.text||'',disabled:!!b.disabled,
+  attrs:{'aria-label':b.label===undefined?null:b.label,'aria-disabled':b.ariaDisabled?'true':null},
+  style:{visibility:b.hidden?'hidden':'visible',display:b.none?'none':'block'},
+  getBoundingClientRect:()=>({width:b.zero?0:40,height:b.zero?0:20}),
+  getAttribute(n){return this.attrs[n]===undefined?null:this.attrs[n];},
+  closest(sel){return b.inside&&sel.split(',').includes(b.inside)?{}:null;},
+  querySelectorAll(q){return q==='img'?imgs:[];}};};
+global.getComputedStyle=e=>e.style;
+global.window={innerHeight:900};
+const CASES=%s;const ARG=%s;const out=[];
+for(const c of CASES){
+ const buttons=(c.buttons||[]).map(mk);
+ const radios=(c.selected||[{text:'crop_free Frames'}]).map(mk);
+ const pill=mk({text:'Video crop_16_9 x1 720p',label:'Settings trigger'});
+ global.document={querySelectorAll:q=>{
+  if(q.startsWith('[aria-selected')) return radios;
+  if(q.startsWith('button[aria-label="Settings trigger"]')) return [pill];
+  if(q==='button,[role="button"]') return buttons;
+  return [];}};
+ out.push((%s)(ARG));
+}
+console.log(JSON.stringify(out));""" % (json.dumps(cases), json.dumps(arg), script_js)
+        res = subprocess.run([node, '-e', harness], capture_output=True, text=True, check=True).stdout
+        return json.loads(res)
+
+    LIVE_END = {'text': 'End'}  # live Flow: <button class="empty-chip"> End </button>, aria-label null
+
+    def test_frames_probe_matches_live_unlabelled_start_end_chips_in_real_javascript(self):
+        end = self.LIVE_END
+        swap = {'text': 'swap_horiz', 'label': 'Swap first and last frames'}
+        cases = [
+            # live empty composer (J5135 CDP 9222 probe): start not yet filled, End empty
+            {'buttons': [{'text': ' Start '}, {'text': ' End '}, swap]},
+            {'buttons': [{'text': 'Start', 'imgs': 1}, end, swap]},                 # filled, text only
+            {'buttons': [{'text': '', 'label': 'Start', 'imgs': 1}, end]},          # filled, aria-label
+            {'buttons': [{'text': 'Start', 'imgs': 1}, {'text': 'End', 'label': 'End'}]},
+        ]
+        out = self.slot_dom(t4.FRAMES_JS, cases)
+        self.assertEqual(out[0], {'frames': True, 'resolution': ['720p'], 'start': False, 'end_empty': True})
+        for value in out[1:]:
+            t4.frame_settings(value)
+        with self.assertRaises(t4.GuardError):
+            t4.frame_settings(out[0])
+
+    def test_frames_probe_refuses_bad_end_start_and_impostors_in_real_javascript(self):
+        start, end = {'text': 'Start', 'imgs': 1}, self.LIVE_END
+        cases = {
+            'end_has_image': [start, {'text': 'End', 'imgs': 1}],
+            'end_missing': [start],
+            'end_duplicated': [start, end, {'text': 'End'}],
+            'start_missing': [end],
+            'start_duplicated': [start, {'text': 'Start', 'imgs': 1}, end],
+            'start_two_images': [{'text': 'Start', 'imgs': 2}, end],
+            'start_disabled': [dict(start, disabled=True), end],
+            'end_aria_disabled': [start, dict(end, ariaDisabled=True)],
+            'start_css_hidden': [dict(start, hidden=True), end],
+            'end_display_none': [start, dict(end, none=True)],
+            'start_zero_size': [dict(start, zero=True), end],
+        }
+        out = self.slot_dom(t4.FRAMES_JS, [{'buttons': b} for b in cases.values()])
+        for name, value in zip(cases, out):
+            with self.subTest(case=name), self.assertRaises(t4.GuardError):
+                t4.frame_settings(value)
+        # Gallery, overlay and dialog look-alikes are ignored; the composer slots still count once.
+        for inside in ('flow-image-tile', 'flow-tile-container', 'flow-grid-tile-container',
+                       '.cdk-overlay-pane', '[role="dialog"]'):
+            with self.subTest(inside=inside):
+                only = self.slot_dom(t4.FRAMES_JS, [{'buttons': [dict(start, inside=inside), end]},
+                                                    {'buttons': [start, end, dict(start, inside=inside),
+                                                                 dict(end, inside=inside, imgs=1)]}])
+                self.assertFalse(only[0]['start'])
+                t4.frame_settings(only[1])
+        frames = [{'buttons': [start, end], 'selected': [{'text': 'crop_free Frames', 'disabled': True}]},
+                  {'buttons': [start, end], 'selected': [{'text': 'crop_free Frames', 'ariaDisabled': True}]},
+                  {'buttons': [start, end], 'selected': [{'text': 'crop_free Frames', 'hidden': True}]},
+                  {'buttons': [start, end], 'selected': [{'text': 'Ingredients'}]}]
+        for value in self.slot_dom(t4.FRAMES_JS, frames):
+            with self.assertRaises(t4.GuardError):
+                t4.frame_settings(value)
+
+    def test_attached_probe_reads_live_start_chip_in_real_javascript(self):
+        end = self.LIVE_END
+        cases = [
+            {'buttons': [{'text': 'Start', 'imgs': 1}, end]},                       # no aria-label
+            {'buttons': [{'text': '', 'label': 'Start', 'imgs': 1}, end]},          # aria-label only
+            {'buttons': [{'text': 'Start', 'imgs': 1, 'disabled': True}, end]},
+            {'buttons': [{'text': 'Start', 'imgs': 1, 'hidden': True}, end]},
+            {'buttons': [{'text': 'Start', 'imgs': 1}, {'text': 'Start', 'imgs': 1}, end]},
+            {'buttons': [{'text': 'Start', 'imgs': 1, 'inside': '[role="dialog"]'}, end]},
+            {'buttons': [{'text': 'Start', 'imgs': 1}, {'text': 'Start', 'imgs': 1, 'inside': 'flow-image-tile'},
+                         {'text': 'Start', 'imgs': 1, 'inside': '.cdk-overlay-pane'}, end]},
+            {'buttons': [end]},
+        ]
+        out = self.slot_dom(t4.ATTACHED_JS, cases, arg='video')
+        self.assertEqual(out[0], ['blob:img0'])
+        self.assertEqual(out[1], ['blob:img0'])
+        self.assertEqual(out[2:6], [None, None, None, None])
+        self.assertEqual(out[6], ['blob:img0'])
+        self.assertIsNone(out[7])
+
+    def test_retake3_imports_time_once(self):
+        self.assertEqual((HERE / '_mint_flow_v01_retake3.py').read_text().count('\nimport time\n'), 1)
+
 if __name__=='__main__': unittest.main()

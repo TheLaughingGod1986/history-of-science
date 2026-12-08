@@ -19,7 +19,6 @@ import importlib.util
 import json
 import os
 import re
-import time
 from pathlib import Path
 import subprocess
 import sys
@@ -169,25 +168,38 @@ PROMPT_JS = """() => {const e=[...document.querySelectorAll('[data-slate-editor=
 .filter(e=>e.getBoundingClientRect().width>80); return e.length===1?e[0].innerText:null;}"""
 # Read only explicit selected controls and labelled composer slots, never gallery thumbnails.
 # Unknown DOM refuses: do not weaken this probe based on a successful attach return value.
-FRAMES_JS = """() => {
- const vis=e=>e.getBoundingClientRect().width>0;
- const selected=[...document.querySelectorAll('[aria-selected="true"],[aria-pressed="true"],[aria-checked="true"]')].filter(vis).map(e=>(e.innerText||'').trim());
- const slot=name=>[...document.querySelectorAll('button,[role="button"]')].filter(vis).filter(e=>(e.getAttribute('aria-label')||'').trim()===name);
+# J5135: live Flow renders the empty frame slots as <button class="empty-chip"> Start </button>
+# with no aria-label, so a slot is matched by its accessible label (aria-label, else its text).
+# Slots must be visible, enabled and in the composer (not a gallery tile, overlay or dialog).
+# The selected Frames radio sits in the open Settings overlay, so `selected` is not scoped.
+FRAMES_JS = r"""() => {
+ const vis=e=>{const r=e.getBoundingClientRect();const cs=getComputedStyle(e);
+   return r.width>0&&r.height>0&&cs.visibility!=='hidden'&&cs.display!=='none';};
+ const on=e=>!e.disabled&&e.getAttribute('aria-disabled')!=='true';
+ const gone=e=>!!e.closest('flow-image-tile,flow-tile-container,flow-grid-tile-container,.cdk-overlay-pane,[role="dialog"]');
+ const label=e=>(e.getAttribute('aria-label')||e.innerText||'').trim().replace(/\s+/g,' ');
+ const selected=[...document.querySelectorAll('[aria-selected="true"],[aria-pressed="true"],[aria-checked="true"]')]
+   .filter(vis).filter(on).map(e=>(e.innerText||'').trim().replace(/\s+/g,' '));
+ const slot=name=>[...document.querySelectorAll('button,[role="button"]')].filter(vis).filter(on)
+   .filter(e=>!gone(e)).filter(e=>label(e)===name);
  const start=slot('Start'),end=slot('End');
- return {frames:selected.some(t=>/^(crop_free\\s+)?Frames$/.test(t)),
- resolution:[...document.querySelectorAll('button[aria-label="Settings trigger"]')].filter(vis).flatMap(e=>(e.innerText||'').match(/\\b\\d+p\\b/g)||[]),
+ return {frames:selected.some(t=>/^(crop_free\s+)?Frames$/.test(t)),
+ resolution:[...document.querySelectorAll('button[aria-label="Settings trigger"]')].filter(vis).filter(on).flatMap(e=>(e.innerText||'').match(/\b\d+p\b/g)||[]),
  start:start.length===1 && start[0].querySelectorAll('img').length===1,
- end_empty:end.length===1 && end[0].querySelectorAll('img').length===0};} """
+ end_empty:end.length===1 && end[0].querySelectorAll('img').length===0};}"""
 
 
 # Image(s) actually wired into the composer. Not the gallery and not an open picker.
 ATTACHED_JS = r"""(mode) => {
- const vis=e=>{const r=e.getBoundingClientRect();return r.width>0&&r.height>0;};
+ const vis=e=>{const r=e.getBoundingClientRect();const cs=getComputedStyle(e);
+   return r.width>0&&r.height>0&&cs.visibility!=='hidden'&&cs.display!=='none';};
+ const on=e=>!e.disabled&&e.getAttribute('aria-disabled')!=='true';
  const gone=e=>!!e.closest('flow-image-tile,flow-tile-container,flow-grid-tile-container,.cdk-overlay-pane,[role="dialog"]');
+ const label=e=>(e.getAttribute('aria-label')||e.innerText||'').trim().replace(/\s+/g,' ');
  let imgs=[];
  if(mode==='video'){
-  const slots=[...document.querySelectorAll('button,[role="button"]')].filter(vis)
-    .filter(e=>(e.getAttribute('aria-label')||'').trim()==='Start');
+  const slots=[...document.querySelectorAll('button,[role="button"]')].filter(vis).filter(on)
+    .filter(e=>!gone(e)).filter(e=>label(e)==='Start');
   if(slots.length!==1) return null;
   imgs=[...slots[0].querySelectorAll('img')];
  } else {
