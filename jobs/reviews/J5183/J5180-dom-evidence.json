@@ -1,0 +1,98 @@
+{
+  "job": "J5180",
+  "captured_at_utc": "2026-12-08T09:22:00Z",
+  "project_url": "https://flow.google.com/project/3cf522ff-f2c6-4cbf-94eb-717e470d7f4a",
+  "stop_error": "STOP unknown/mismatched Frames, one start image, empty End or 720p settings",
+  "create_clicks": 0,
+  "spend_credits": 0,
+  "gbp": 0,
+  "live_balance": 22500,
+  "reservation_status": "none",
+  "shared_pending": false,
+  "shared_liability": 100,
+  "video_evidence_verified": {
+    "host": "flow.google.com",
+    "models": ["Omni 1.2 Flash"],
+    "outputs": ["x1"],
+    "aspects": ["16:9"],
+    "durations": ["8s"],
+    "resolution": ["720p"],
+    "prices": ["Generating will use 24 credits"],
+    "ultra": true,
+    "video_settings_ok": true,
+    "outcome_ready": true,
+    "trusted_click_coords": [1342.0, 880.0]
+  },
+  "failing_probes": {
+    "FRAMES_JS": {
+      "frames": true,
+      "resolution": ["720p"],
+      "start": false,
+      "end_empty": true
+    },
+    "ATTACHED_JS_video": null
+  },
+  "live_frames_container": {
+    "parentTag": "DIV",
+    "parentClass": "ingredient-bar-container",
+    "children": [
+      {
+        "idx": 0,
+        "tag": "DIV",
+        "cls": "frame-trigger",
+        "aria": null,
+        "text": "cancel",
+        "button": {
+          "tag": "BUTTON",
+          "cls": "chip-container",
+          "aria": "Image ingredient",
+          "text": "cancel",
+          "imgs": 1
+        },
+        "imgs": [
+          {
+            "alt": "Ingredient image",
+            "w": 1376,
+            "h": 768,
+            "rw": 100,
+            "rh": 56,
+            "src_prefix": "https://flow.google.com/asb/"
+          }
+        ]
+      },
+      {
+        "idx": 1,
+        "tag": "BUTTON",
+        "aria": "Swap first and last frames",
+        "text": "swap_horiz",
+        "imgs": []
+      },
+      {
+        "idx": 2,
+        "tag": "DIV",
+        "cls": "frame-trigger",
+        "aria": null,
+        "text": "End",
+        "button": {
+          "tag": "BUTTON",
+          "cls": "empty-chip",
+          "aria": null,
+          "text": "End",
+          "imgs": 0
+        },
+        "imgs": []
+      }
+    ]
+  },
+  "wired_start_image_identity": {
+    "attached_size": [1376, 768],
+    "dist_to_t7": 0.375,
+    "lookalikes": {
+      "P06_06a_origin_fifth_edition_t1.png": 63.782,
+      "P06_06a_origin_fifth_edition_t3.png": 69.399,
+      "P06_06a_origin_fifth_edition_t4.png": 53.573,
+      "P06_06a_origin_fifth_edition_t5.png": 52.709,
+      "P06_06a_origin_fifth_edition_t6.png": 44.658
+    }
+  }
+}
