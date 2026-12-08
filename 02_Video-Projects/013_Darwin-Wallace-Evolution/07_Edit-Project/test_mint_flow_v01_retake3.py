@@ -39,6 +39,9 @@ def data_uri(path, size=(320, 180), quality=70):
         im.convert('RGB').resize(size).save(buf, 'JPEG', quality=quality)
     return 'data:image/jpeg;base64,' + base64.b64encode(buf.getvalue()).decode()
 
+B1 = dict(model='Omni 1.2 Flash', frames_mode=True, allow_omni=True)
+
+
 class Guards(unittest.TestCase):
     def setUp(self):
         self.board = t4.load_board()
@@ -75,7 +78,7 @@ class Guards(unittest.TestCase):
         with patch.dict(os.environ, {'ORBIT_FLOW_VEO_MODEL':'ambient unsupported model'}):
             with self.assertRaisesRegex(RuntimeError, 'download failure'):
                 with t4.exact_adapter_scope(flow, self.board, 'video', raw):
-                    self.assertEqual(os.environ['ORBIT_FLOW_VEO_MODEL'], 'Veo 3.1 - Quality')
+                    self.assertEqual(os.environ['ORBIT_FLOW_VEO_MODEL'], 'Omni 1.2 Flash')
                     prompt = self.board['row']['video']['prompt']
                     self.assertEqual(flow.flow_prompt(prompt, start_frame=self.frame), prompt)
                     with self.assertRaises(t4.GuardError): flow.flow_prompt('wrapped '+prompt)
@@ -92,7 +95,7 @@ class Guards(unittest.TestCase):
         flow = SimpleNamespace(attach_image_to_prompt=Mock(), flow_prompt=Mock(), configure_veo_settings=Mock(), veo=SimpleNamespace(strip_audio=Mock()))
         with patch.dict(os.environ, {}, clear=True):
             with t4.exact_adapter_scope(flow, self.board, 'video', self.state/'raw.mp4'):
-                self.assertEqual(os.environ['ORBIT_FLOW_VEO_MODEL'], 'Veo 3.1 - Quality')
+                self.assertEqual(os.environ['ORBIT_FLOW_VEO_MODEL'], 'Omni 1.2 Flash')
             self.assertNotIn('ORBIT_FLOW_VEO_MODEL', os.environ)
 
     def test_confirmed_charge_exports_without_posting_on_balance_failure(self):
@@ -101,8 +104,8 @@ class Guards(unittest.TestCase):
         with t4.p1.SharedFlowAccounting(self.state/'shared') as acct, \
              patch.object(t4.p1, 'canonical_spend_ledger', return_value=spend), \
              patch.object(t4.p1, 'require_active_spend_destination'):
-            acct.reserve(t4.RESERVATION,'HOS:013',100,live=5000,floor=3000)
-            acct.intent(t4.RESERVATION+'_VIDEO',t4.RESERVATION,100,live=5000,floor=3000)
+            acct.reserve(t4.RESERVATION,'HOS:013',24,live=5000,floor=3000)
+            acct.intent(t4.RESERVATION+'_VIDEO',t4.RESERVATION,24,live=5000,floor=3000)
             # An uncertain click is never exported, posted, or cleared by audit.
             t4.confirmed_charge_audit(acct,self.state,archive,maker='macbook')
             self.assertFalse(spend.exists())
@@ -112,9 +115,9 @@ class Guards(unittest.TestCase):
                 error={'type':'GuardError','message':'unexpected post-Create balance'})
             charge = acct.snapshot()['charges'][t4.RESERVATION+'_VIDEO']
             self.assertFalse(charge['posted'])
-            self.assertEqual(acct.snapshot()['liability'],100)
+            self.assertEqual(acct.snapshot()['liability'],24)
             rows = [json.loads(line) for line in spend.read_text().splitlines()]
-            self.assertEqual([r['amount'] for r in rows if r['kind']=='spend'],[100])
+            self.assertEqual([r['amount'] for r in rows if r['kind']=='spend'],[24])
             self.assertTrue(all(r['by']=='macbook' for r in rows))
             audit = self.state/'video_t4.charge_audit.json'
             self.assertEqual(audit.read_bytes(),(archive/audit.name).read_bytes())
@@ -130,13 +133,13 @@ class Guards(unittest.TestCase):
              patch.object(t4.p1,'canonical_spend_ledger',return_value=spend), \
              patch.object(t4.p1,'require_active_spend_destination'), \
              patch.object(t4.p1,'archive_verified',side_effect=OSError('NAS unavailable')):
-            acct.reserve(t4.RESERVATION,'HOS:013',100,live=5000,floor=3000)
-            acct.intent(t4.RESERVATION+'_VIDEO',t4.RESERVATION,100,live=5000,floor=3000)
+            acct.reserve(t4.RESERVATION,'HOS:013',24,live=5000,floor=3000)
+            acct.intent(t4.RESERVATION+'_VIDEO',t4.RESERVATION,24,live=5000,floor=3000)
             acct.resolve(t4.RESERVATION+'_VIDEO',submitted=True,evidence={'ui':{'balances':[5000]}})
             with self.assertRaisesRegex(OSError,'NAS unavailable'):
                 t4.confirmed_charge_audit(acct,self.state,self.state/'archive',maker='macbook')
             rows = [json.loads(line) for line in spend.read_text().splitlines()]
-            self.assertEqual([r['amount'] for r in rows if r['kind']=='spend'],[100])
+            self.assertEqual([r['amount'] for r in rows if r['kind']=='spend'],[24])
             self.assertTrue((self.state/'video_t4.charge_audit.json').is_file())
             self.assertFalse(acct.snapshot()['charges'][t4.RESERVATION+'_VIDEO']['posted'])
 
@@ -145,8 +148,8 @@ class Guards(unittest.TestCase):
         with t4.p1.SharedFlowAccounting(self.state/'shared') as acct, \
              patch.object(t4.p1, 'canonical_spend_ledger',return_value=self.state/'spend'), \
              patch.object(acct,'export_ai_spend',side_effect=OSError('disk failure')):
-            acct.reserve(t4.RESERVATION,'HOS:013',100,live=5000,floor=3000)
-            acct.intent(t4.RESERVATION+'_VIDEO',t4.RESERVATION,100,live=5000,floor=3000)
+            acct.reserve(t4.RESERVATION,'HOS:013',24,live=5000,floor=3000)
+            acct.intent(t4.RESERVATION+'_VIDEO',t4.RESERVATION,24,live=5000,floor=3000)
             acct.resolve(t4.RESERVATION+'_VIDEO',submitted=True,evidence={'ui':{'balances':[5000]}})
             with self.assertRaises(OSError):
                 t4.confirmed_charge_audit(acct,self.state,archive,maker='gemini')
@@ -174,7 +177,7 @@ class Guards(unittest.TestCase):
                  patch.object(t4, 'still_pass', return_value='digest'), \
                  patch.object(t4.p1, 'read_live_balance', return_value=5000), \
                  patch.object(t4.p1, 'read_live_evidence', return_value=raw), \
-                 patch.object(t4.p1, '_read_and_validate_live_evidence', return_value=(raw,raw)):
+                 patch.object(t4, 'video_evidence', return_value=(raw,raw)):
                 with self.assertRaises(TimeoutError if uncertain else t4.GuardError):
                     t4.create(page, acct, self.board, 'video', state, maker='macbook', frame=self.frame)
                 snapshot = acct.snapshot()
@@ -200,7 +203,7 @@ class Guards(unittest.TestCase):
             if script == t4.FRAMES_JS:
                 self.assertTrue(overlay, 'Frames read before settings opened')
                 return dict(frames=True, resolution=['720p'], start=True, end_empty=True)
-            if script == t4.p1.CREATE_EVIDENCE_JS:
+            if script == t4.VIDEO_EVIDENCE_JS:
                 if args and isinstance(args[0], dict):
                     return dict(ready=True, target=dict(x=100,y=200))
                 return raw if overlay else raw | dict(models=[], prices=[])
@@ -225,7 +228,7 @@ class Guards(unittest.TestCase):
             charge = acct.snapshot()['charges'][t4.RESERVATION+'_VIDEO']
             self.assertEqual(charge['status'], 'CHARGED')
             self.assertFalse(charge['posted'])
-            acct.reconcile_posted(t4.RESERVATION+'_VIDEO', evidence={'before':5000,'after':4900})
+            acct.reconcile_posted(t4.RESERVATION+'_VIDEO', evidence={'before':5000,'after':4976})
             self.assertTrue(acct.snapshot()['charges'][t4.RESERVATION+'_VIDEO']['posted'])
 
     def test_intent_write_failure_releases_only_new_reservation(self):
@@ -241,7 +244,7 @@ class Guards(unittest.TestCase):
                  patch.object(t4,'still_ready',return_value=(raw,raw,dict(ready=True,target=dict(x=100,y=200)))), \
                  patch.object(t4,'intent_once',side_effect=OSError('intent disk write failed')):
                 if existing:
-                    acct.reserve(t4.RESERVATION,'HOS:013',100,live=5000,floor=3000)
+                    acct.reserve(t4.RESERVATION,'HOS:013',24,live=5000,floor=3000)
                 with self.assertRaisesRegex(OSError,'intent disk write failed'):
                     t4.create(page,acct,self.board,'still',state,maker='macbook')
                 self.assertFalse(acct.snapshot()['pending'])
@@ -261,11 +264,11 @@ class Guards(unittest.TestCase):
              patch.object(t4.p1, 'read_live_balance', return_value=5000), \
              patch.object(t4.p1, 'read_live_still_evidence', return_value=raw), \
              patch.object(t4, 'still_ready', side_effect=[(raw,raw,dict(ready=True,target=dict(x=100,y=200))), t4.GuardError('live UI drift')]):
-            acct.reserve(t4.RESERVATION, 'HOS:013', 100, live=5000, floor=3000)
+            acct.reserve(t4.RESERVATION, 'HOS:013', 24, live=5000, floor=3000)
             with self.assertRaises(t4.GuardError):
                 t4.create(page, acct, self.board, 'still', self.state, maker='macbook')
             self.assertTrue(acct.snapshot()['reservations'][t4.RESERVATION]['active'])
-            self.assertEqual(acct.snapshot()['liability'], 100)
+            self.assertEqual(acct.snapshot()['liability'], 24)
         page.mouse.click.assert_not_called()
 
     def test_still_overlay_protocol_validates_and_closes_on_every_refusal(self):
@@ -381,9 +384,12 @@ process.stdout.write(JSON.stringify(fn({host:'flow.google.com',accounts:['studio
         with self.assertRaises(t4.GuardError): t4.still_pass(self.board,self.frame,None)
 
     def test_cutoff(self):
-        t4.cutoff(datetime(2026,12,4,23,59,59,tzinfo=timezone.utc))
+        # J5133 Option B1 is post-cutoff only.
         for when in (t4.CUTOFF, datetime(2026,12,6,tzinfo=timezone.utc)):
+            t4.cutoff(when)
+        for when in (datetime(2026,12,4,23,59,59,tzinfo=timezone.utc), datetime(2026,11,1,tzinfo=timezone.utc)):
             with self.assertRaises(t4.GuardError): t4.cutoff(when)
+        with self.assertRaises(t4.GuardError): t4.cutoff(datetime(2026,12,6))
 
     def test_frames_settings(self):
         good=dict(frames=True,resolution=['720p'],start=True,end_empty=True)
@@ -401,13 +407,13 @@ process.stdout.write(JSON.stringify(fn({host:'flow.google.com',accounts:['studio
     def test_accounting_floor_all_reservations_price_and_cap(self):
         with t4.p1.SharedFlowAccounting(self.state/'shared') as acct:
             acct.reserve('OTHER','OWB:030',500,live=5000,floor=3000)
-            with self.assertRaises(t4.GuardError): acct.reserve(t4.RESERVATION,'HOS:013',100,live=3599,floor=3000)
-            acct.reserve(t4.RESERVATION,'HOS:013',100,live=3600,floor=3000)
-            acct.intent('ONE',t4.RESERVATION,100,live=3600,floor=3000)
-            with self.assertRaises(t4.GuardError): acct.intent('TWO',t4.RESERVATION,100,live=5000,floor=3000)
+            with self.assertRaises(t4.GuardError): acct.reserve(t4.RESERVATION,'HOS:013',24,live=3523,floor=3000)
+            acct.reserve(t4.RESERVATION,'HOS:013',24,live=3524,floor=3000)
+            acct.intent('ONE',t4.RESERVATION,24,live=3524,floor=3000)
+            with self.assertRaises(t4.GuardError): acct.intent('TWO',t4.RESERVATION,24,live=5000,floor=3000)
             with self.assertRaises(t4.GuardError): acct.reserve('NEW','HOS:008',100,live=5000,floor=3000)
             acct.resolve('ONE',submitted=True,evidence={'test':'confirmed'})
-            with self.assertRaises(t4.GuardError): acct.intent('TWO',t4.RESERVATION,100,live=5000,floor=3000)
+            with self.assertRaises(t4.GuardError): acct.intent('TWO',t4.RESERVATION,24,live=5000,floor=3000)
 
     def test_real_still_adapter_replaces_prompt_and_keeps_refusal_diagnostic_nonblocking(self):
         import sys
@@ -533,11 +539,11 @@ process.stdout.write(JSON.stringify(fn({host:'flow.google.com',accounts:['studio
         with factory(self.state/'shared') as acct:
             self.assertTrue(acct.snapshot()['reservations'][t4.RESERVATION]['active'])
             self.assertFalse(acct.snapshot()['pending'])
-            self.assertEqual(acct.snapshot()['liability'],100)  # intended reserve survives still review
+            self.assertEqual(acct.snapshot()['liability'],24)  # intended reserve survives still review
 
     def valid_settings(self):
-        return dict(radios=sorted(['videocam Video', 'crop_free Frames', 'crop_16_9 16:9', '8s', 'x1']),
-                    models=['Veo 3.1 - Quality'], resolution=['720p'])
+        return dict(radios=sorted(['videocam Video', 'crop_free Frames', 'crop_16_9 16:9', '720p', 'x1']),
+                    models=['Omni 1.2 Flash'], durations=['8s'], resolution=['720p'])
 
     def test_exact_settings_configures_popover_without_agent_fast_path(self):
         import sys
@@ -551,8 +557,8 @@ process.stdout.write(JSON.stringify(fn({host:'flow.google.com',accounts:['studio
         from contextlib import ExitStack
         with ExitStack() as stack:
             mocks = {name:stack.enter_context(patch.object(flow,name)) for name in names}
-            mocks['_select_veo_from_dropdown'].return_value = 'Veo 3.1 - Quality'
-            t4.configure_exact_video(flow,page,model='Veo 3.1 - Quality',frames_mode=True)
+            mocks['_select_veo_from_dropdown'].return_value = 'Omni 1.2 Flash'
+            t4.configure_exact_video(flow,page,**B1)
             self.assertEqual(page.get_by_role.call_count,4)
             self.assertTrue(all(c.args[0]=='radio' for c in page.get_by_role.call_args_list))
             self.assertEqual(page.get_by_role.return_value.click.call_count,4)
@@ -562,25 +568,25 @@ process.stdout.write(JSON.stringify(fn({host:'flow.google.com',accounts:['studio
             for key, value in [('radios', ['videocam Video','chrome_extension Ingredients']),
                                ('models',['Veo 3.1 - Fast']),('resolution',[]),('resolution',['1080p'])]:
                 page.evaluate.return_value=self.valid_settings() | {key:value}
-                with self.assertRaises(t4.GuardError): t4.configure_exact_video(flow,page)
+                with self.assertRaises(t4.GuardError): t4.configure_exact_video(flow,page,**B1)
             page.get_by_role.return_value.count.return_value=2
-            with self.assertRaises(t4.GuardError): t4.configure_exact_video(flow,page)
+            with self.assertRaises(t4.GuardError): t4.configure_exact_video(flow,page,**B1)
             page.keyboard.press.assert_called_with('Escape')
-            with self.assertRaises(t4.GuardError): t4.configure_exact_video(flow,page,model='Veo 3.1 - Lite')
+            with self.assertRaises(t4.GuardError): t4.configure_exact_video(flow,page,**(B1|dict(model='Veo 3.1 - Lite')))
 
     def valid_raw(self, mode):
-        raw = dict(host=t4.p1.FLOW_HOST, models=['Nano Banana 2.1' if mode=='still' else 'Veo 3.1 - Quality'],
-            outputs=['x1'],aspects=['16:9'],prices=[f'Generating will use {0 if mode=="still" else 100} credits'],
+        raw = dict(host=t4.p1.FLOW_HOST, models=['Nano Banana 2.1' if mode=='still' else 'Omni 1.2 Flash'],
+            outputs=['x1'],aspects=['16:9'],prices=[f'Generating will use {0 if mode=="still" else 24} credits'],
             accounts=['redacted'],balances=[5000],ultra=True,create_count=1)
         if mode=='still': raw.update(qualities=['High'],unknown_controls=[])
-        if mode=='video': raw['durations']=[t4.p1.REQUIRED_DURATION]
+        if mode=='video': raw.update(durations=[t4.p1.REQUIRED_DURATION], resolution=['720p'])
         return raw
 
     def test_live_wrong_price_account_and_unknown_settings_refuse(self):
         with patch.object(t4.p1,'verify_account_list',return_value='digest'):
             for mode in ('still','video'):
                 validate = (t4.p1._read_and_validate_live_still_evidence if mode=='still'
-                            else t4.p1._read_and_validate_live_evidence)
+                            else t4.video_evidence)
                 for key,value in [('prices',['Generating will use 5 credits']),('models',['Veo 3.1 - Lite']),
                                   ('outputs',['x2']),('aspects',['9:16']),('ultra',False),('balances',[])]:
                     page=Mock(); page.evaluate.return_value=self.valid_raw(mode) | {key:value}
@@ -798,7 +804,7 @@ process.stdout.write(JSON.stringify(fn({host:'flow.google.com',accounts:['studio
             self.assertEqual(status(), 'none')
             with self.assertRaises(t4.GuardError): t4.abandon(self.board, decision)
             with factory(self.state/'shared') as acct:
-                acct.reserve(t4.RESERVATION, 'HOS:013', 100, live=5000, floor=3000)
+                acct.reserve(t4.RESERVATION, 'HOS:013', 24, live=5000, floor=3000)
             self.assertEqual(status(), 'held_for_still_review')
             for key, value in [('status','PASS'), ('by','macbook'), ('ref',''), ('take',3), ('board_sha256','x')]:
                 decision.write_text(json.dumps(good | {key: value}))
@@ -817,7 +823,7 @@ process.stdout.write(JSON.stringify(fn({host:'flow.google.com',accounts:['studio
                     t4.create(page, acct, self.board, 'still', self.state, maker='gemini')
                 page.mouse.click.assert_not_called()
 
-    def video_run(self, *, wired='t4', download='good', after=4900, click=None, asset='exact'):
+    def video_run(self, *, wired='t4', download='good', after=4976, click=None, asset='exact'):
         """run('video') through the real generate_clip, attach, settings, prompt, guard,
         accounting, download checks and delivery. Only the browser transport is synthetic."""
         import sys
@@ -865,7 +871,7 @@ process.stdout.write(JSON.stringify(fn({host:'flow.google.com',accounts:['studio
             if script == t4.FRAMES_JS:
                 return dict(frames=True, resolution=['720p'], start=seen['attached'], end_empty=True)
             if script == t4.ATTACHED_JS: return [data_uri(good if wired == 't4' else stale)]
-            if script == t4.p1.CREATE_EVIDENCE_JS:
+            if script == t4.VIDEO_EVIDENCE_JS:
                 return raw if not args or args[0] is None else dict(ready=True, target=dict(x=100, y=200))
             if 'Add to Prompt' in script: return dict(found=True, disabled=True)
             raise AssertionError('unexpected browser transport: ' + script[:80])
@@ -898,7 +904,7 @@ process.stdout.write(JSON.stringify(fn({host:'flow.google.com',accounts:['studio
                     ensure_project=page.url, looks_logged_in=True, collect_media_ids=set(),
                     _open_create_picker=None, _prompt_attachment_count=0, _dismiss_asset_search_modal=None,
                     _ensure_create_prompt_mode=None, _open_prompt_settings_pill=None, _select_video_tab=None,
-                    _select_veo_from_dropdown='Veo 3.1 - Quality', editor_usable=True,
+                    _select_veo_from_dropdown='Omni 1.2 Flash', editor_usable=True,
                     editor_box=dict(x=0, y=0, w=500, h=80)).items():
                 E(flow, name, return_value=value)
             seen['drawer'] = E(flow, '_lock_veo_in_agent_settings')
@@ -942,7 +948,7 @@ process.stdout.write(JSON.stringify(fn({host:'flow.google.com',accounts:['studio
         charge = seen['shared']['charges'][t4.RESERVATION + '_VIDEO']
         self.assertEqual((charge['status'], charge['posted']), ('CHARGED', True))
         rows = self.spend_rows(seen)
-        self.assertEqual([(r['amount'], r['by']) for r in rows], [(100, 'gemini')])
+        self.assertEqual([(r['amount'], r['by']) for r in rows], [(24, 'gemini')])
         receipt = seen['receipt']
         self.assertEqual(receipt['record']['attached']['approved_sha256'], t4.p1.sha256_file(seen['good']))
         self.assertEqual(receipt['maker'], 'gemini'); self.assertFalse(receipt['keep'])
@@ -983,7 +989,7 @@ process.stdout.write(JSON.stringify(fn({host:'flow.google.com',accounts:['studio
                         self.assertIsNotNone(seen['error'])
                         charge = seen['shared']['charges'][t4.RESERVATION + '_VIDEO']
                         self.assertEqual((charge['status'], charge['posted']), ('CHARGED', posted))
-                        self.assertEqual([r['amount'] for r in self.spend_rows(seen)], [100])
+                        self.assertEqual([r['amount'] for r in self.spend_rows(seen)], [24])
                         self.assertTrue((self.state/'video_t4.charge_audit.json').is_file())
                         self.assertFalse((self.state/'video_t4.receipt.json').exists())
                     self.state, self.receipt, self.approval = old, old_receipt, old_pass
@@ -1019,5 +1025,142 @@ process.stdout.write(JSON.stringify(fn({host:'flow.google.com',accounts:['studio
             self.assertEqual(page.evaluate(t4.ATTACHED_JS, 'still'), [uri])
             self.assertIsNone(page.evaluate(t4.ATTACHED_JS, 'video'))
             browser.close()
+
+
+class OptionB1(unittest.TestCase):
+    """J5133: Chief Option B1 (Omni 1.2 Flash 720p, 24 credits) after the 5 Dec cutoff."""
+
+    def raw(self, **changes):
+        raw = dict(host=t4.p1.FLOW_HOST, models=['Omni 1.2 Flash'], outputs=['x1'], aspects=['16:9'],
+                   durations=['8s'], resolution=['720p'], prices=['Generating will use 24 credits'],
+                   accounts=['redacted'], balances=[5000], ultra=True, create_count=1)
+        return raw | changes
+
+    def test_pins_and_route_constants_unchanged(self):
+        self.assertEqual(t4.BOARD_SHA, 'aa6bfc994f623b39b4ef412bc150c3d15b2fd31fead4830260cbd7003fe19ac7')
+        self.assertEqual(t4.PINS, {'still': '1ea5fa1d66710d6b8b40b2d7969a03b912d1f43f97ea532b50b961403255a700',
+                                   'video': 'ebf263eb5fa952125dc196cfd22eec49e075abb4f65135f6e82b583ce8fc2a1e'})
+        self.assertEqual(t4.STYLE_SHA, '311fe7b886f391eaabe32aabc0be1b1989e483dd814237c7095e3a118d423720')
+        self.assertEqual((t4.VIDEO_MODEL, t4.VIDEO_CREDITS, t4.FLOOR), ('Omni 1.2 Flash', 24, 3000))
+        self.assertEqual(t4.CUTOFF, datetime(2026, 12, 5, tzinfo=timezone.utc))
+
+    def test_retired_models_and_lite_fallback_refuse(self):
+        self.assertEqual(t4.video_model('Omni 1.2 Flash'), 'Omni 1.2 Flash')
+        for label in ('Veo 3.1 - Quality', 'Veo 3.1 - Fast', 'Omni 1.1 Flash', 'Veo 3.1 - Lite',
+                      'Veo 3.1 - Lite [Lower Priority]', 'Nano Banana 2.1', 'Omni Flash', '', None):
+            with self.subTest(label=label), self.assertRaises(t4.GuardError):
+                t4.video_model(label)
+
+    def test_live_omni_evidence_exact_price_and_settings(self):
+        with patch.object(t4.p1, 'verify_account_list', return_value='digest'):
+            page = Mock(); page.evaluate.return_value = self.raw()
+            raw, ui = t4.video_evidence(page)
+            self.assertEqual(ui['balances'], [5000])
+            page.evaluate.assert_called_with(t4.VIDEO_EVIDENCE_JS, None)
+            for key, value in [('prices', ['Generating will use 100 credits']),
+                               ('prices', ['Generating will use 23 credits']), ('prices', []),
+                               ('models', ['Veo 3.1 - Quality']), ('models', ['Veo 3.1 - Lite']),
+                               ('models', ['Omni 1.1 Flash']), ('models', []),
+                               ('resolution', ['1080p']), ('resolution', []), ('durations', ['10s']),
+                               ('outputs', ['x2']), ('aspects', ['9:16']), ('ultra', False),
+                               ('create_count', 0), ('balances', [])]:
+                with self.subTest(key=key, value=value):
+                    page = Mock(); page.evaluate.return_value = self.raw(**{key: value})
+                    with self.assertRaises(t4.GuardError): t4.video_evidence(page)
+            page = Mock(); page.evaluate.return_value = self.raw(unexpected=True)
+            with self.assertRaises(t4.GuardError): t4.video_evidence(page)
+
+    def test_video_probe_extends_shared_probe_only_with_omni_and_resolution(self):
+        js = t4.VIDEO_EVIDENCE_JS
+        self.assertIn("'Veo 3.1 - Lite', 'Omni 1.2 Flash']", js)
+        self.assertIn('resolution: unique(', js)
+        self.assertIn('\\b\\d+p\\b', js)
+        self.assertNotIn("'Omni 1.2 Flash'", t4.p1.CREATE_EVIDENCE_JS)
+        self.assertIn('return omniLength();', js)
+        self.assertIn('durations:omniLength()', t4.SETTINGS_JS)
+
+    def test_omni_length_probe_in_real_javascript(self):
+        import shutil
+        node = shutil.which('node')
+        if not node:
+            self.skipTest('node not installed')
+        # Minimal DOM: one Length slider plus its label, as observed on the Mini (J5133).
+        harness = '''
+const mk=(tag,props)=>Object.assign({tagName:tag,getBoundingClientRect:()=>({width:10,height:10})},props);
+const run=(value,label,extra)=>{const slider=mk('INPUT',{min:'0',max:'12',value});
+ const nodes=[mk('DIV',{innerText:'Length '+label+' sec'}),mk('SPAN',{innerText:'Length'})];
+ global.document={querySelectorAll:q=>q.startsWith('input')?[slider,...(extra?[mk('INPUT',{min:'0',max:'12',value})]:[])]:nodes};
+ return (()=>{%s return omniLength();})();};
+console.log(JSON.stringify([run('5','8'),run('6','8'),run('7','10'),run('5','8',true)]));''' % t4.OMNI_LENGTH_JS
+        out = subprocess.run([node, '-e', harness], capture_output=True, text=True, check=True).stdout
+        self.assertEqual(json.loads(out), [['8s'], ['ambiguous-length'], ['10s'], ['ambiguous-length']])
+
+    def test_video_settings_refuse_quality_and_need_720p(self):
+        good = dict(radios=sorted(['videocam Video', 'crop_free Frames', 'crop_16_9 16:9', '720p', 'x1']),
+                    models=['Omni 1.2 Flash'], durations=['8s'], resolution=['720p'])
+        t4.video_settings(good)
+        for key, value in [('models', ['Veo 3.1 - Quality']), ('models', ['Veo 3.1 - Lite']),
+                           ('resolution', ['1080p']), ('radios', sorted(good['radios'] + ['x2'])),
+                           ('durations', ['10s']), ('durations', ['ambiguous-length']), ('durations', [])]:
+            with self.subTest(key=key), self.assertRaises(t4.GuardError):
+                t4.video_settings(good | {key: value})
+
+    def test_adapter_settings_require_explicit_omni_opt_in(self):
+        flow, page = Mock(), Mock()
+        for kwargs in (dict(B1, allow_omni=False), dict(B1, model='Veo 3.1 - Quality'),
+                       dict(B1, frames_mode=False), dict(B1, resolution='1080p'),
+                       dict(B1, lower_priority=True), dict(B1, duration_s=10)):
+            with self.subTest(kwargs=kwargs), self.assertRaises(t4.GuardError):
+                t4.configure_exact_video(flow, page, **kwargs)
+        flow._select_veo_from_dropdown.assert_not_called()
+
+    def test_adapter_scope_sets_omni_model(self):
+        flow = SimpleNamespace(flow_prompt=None, veo=SimpleNamespace(strip_audio=None),
+                               attach_image_to_prompt=None, configure_veo_settings=None)
+        with tempfile.TemporaryDirectory() as tmp:
+            raw = Path(tmp) / 'raw.mp4'; raw.write_bytes(b'x')
+            with patch.dict(os.environ, {}, clear=False):
+                os.environ.pop('ORBIT_FLOW_VEO_MODEL', None)
+                with t4.exact_adapter_scope(flow, None, 'video', raw):
+                    self.assertEqual(os.environ['ORBIT_FLOW_VEO_MODEL'], 'Omni 1.2 Flash')
+                self.assertNotIn('ORBIT_FLOW_VEO_MODEL', os.environ)
+
+    def test_delivered_take_must_be_silent(self):
+        import shutil
+        if not shutil.which('ffmpeg'):
+            self.skipTest('ffmpeg not installed')
+        with tempfile.TemporaryDirectory() as tmp:
+            noisy, quiet = Path(tmp) / 'noisy.mp4', Path(tmp) / 'quiet.mp4'
+            subprocess.run(['ffmpeg', '-v', 'error', '-f', 'lavfi', '-i', 'color=c=gray:s=64x36:d=0.5',
+                            '-f', 'lavfi', '-i', 'sine=d=0.5', '-shortest', str(noisy)], check=True)
+            subprocess.run(['ffmpeg', '-v', 'error', '-n', '-i', str(noisy), '-map', '0:v:0',
+                            '-c:v', 'copy', '-an', str(quiet)], check=True)
+            self.assertEqual(t4.audio_streams(noisy), 1)
+            self.assertEqual(t4.audio_streams(quiet), 0)
+
+    def test_dry_run_reports_option_b1_and_never_creates(self):
+        board = t4.load_board()
+        with patch.object(t4, 'create', side_effect=AssertionError('Create forbidden')), \
+             patch.object(t4.p1.SharedFlowAccounting, 'peek_readonly',
+                          return_value=dict(pending=False, liability=0)):
+            result = t4.dry_run(board)
+        self.assertEqual((result['route'], result['video_model'], result['video_resolution'],
+                          result['video_cap_credits'], result['still_model'], result['still_credits'],
+                          result['create_clicks'], result['spend_credits']),
+                         ('Option B1', 'Omni 1.2 Flash', '720p', 24, 'Nano Banana 2.1', 0, 0, 0))
+
+    def test_j4806_pass1_compatibility(self):
+        # J4806 (PR #928) still evidence: Nano Banana 2.1, High quality, 0 credits, x1, 16:9.
+        self.assertEqual(t4.p1.REQUIRED_STILL_MODEL, 'Nano Banana 2.1')
+        self.assertEqual(t4.p1.REQUIRED_STILL_QUALITY, 'High')
+        self.assertEqual((t4.p1.REQUIRED_OUTPUTS, t4.p1.REQUIRED_ASPECT, t4.p1.REQUIRED_DURATION),
+                         ('x1', '16:9', '8s'))
+        for name in ('_read_and_validate_live_still_evidence', '_open_settings_trigger_if_needed',
+                     '_close_flow_overlays', '_resolve_evidence_balances', '_scrub_evidence_accounts',
+                     'verify_account_list', '_extract_trusted_click_target', 'read_live_balance',
+                     'SharedFlowAccounting', 'STILL_EVIDENCE_JS', 'CREATE_EVIDENCE_JS'):
+            self.assertTrue(hasattr(t4.p1, name), name)
+        # The pass-1 Quality table is untouched: Omni is scoped to this runner only.
+        self.assertEqual(t4.p1.PRICE_BY_QUALITY, {'Quality': 100})
 
 if __name__=='__main__': unittest.main()
