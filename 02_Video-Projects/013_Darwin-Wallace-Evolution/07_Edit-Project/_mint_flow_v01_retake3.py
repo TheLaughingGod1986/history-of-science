@@ -19,6 +19,7 @@ import importlib.util
 import json
 import os
 import re
+import time
 from pathlib import Path
 import subprocess
 import sys
@@ -207,21 +208,28 @@ IDENTITY_MARGIN = 2.0  # every look-alike must be at least this many times furth
 # J5133: Omni 1.2 Flash shows length as a 0-12 slider (3-15 s) labelled 'Length N sec'
 # and 720p as a radio (jobs/reviews/J5133/MINI_DOM_CONTROLS.json). Slider value and
 # label must agree; anything else reads as ambiguous and refuses.
-OMNI_LENGTH_JS = r"""const omniLength=()=>{const vis2=e=>{const r=e.getBoundingClientRect();return r.width>0&&r.height>0;};
+# J5134 defect 3: CSS-hidden controls are not visible and a disabled slider is not a setting.
+OMNI_LENGTH_JS = r"""const omniLength=()=>{const vis2=e=>{const r=e.getBoundingClientRect();
+    const cs=(typeof getComputedStyle==='function')?getComputedStyle(e):{};
+    return r.width>0&&r.height>0&&cs.visibility!=='hidden'&&cs.display!=='none';};
+  const on2=e=>!e.disabled&&(typeof e.getAttribute!=='function'||e.getAttribute('aria-disabled')!=='true');
   const sliders=[...document.querySelectorAll('input[type="range"][aria-label="Length"]')].filter(vis2);
   if(!sliders.length) return [];
+  if(sliders.some(e=>!on2(e))) return ['disabled-length'];
   const labels=[...new Set([...document.querySelectorAll('div,span')].filter(vis2)
     .map(e=>(e.innerText||'').trim().replace(/\s+/g,' ')).map(t=>(t.match(/^Length (\d+) sec$/)||[])[1]).filter(Boolean))];
   const s=sliders[0];
   if(sliders.length!==1||s.min!=='0'||s.max!=='12'||labels.length!==1||Number(s.value)+3!==Number(labels[0])) return ['ambiguous-length'];
   return [labels[0]+'s'];};"""
 SETTINGS_JS = r"""() => {
- const vis=e=>{const r=e.getBoundingClientRect();return r.width>0&&r.height>0;};
+ const vis=e=>{const r=e.getBoundingClientRect();const cs=getComputedStyle(e);
+   return r.width>0&&r.height>0&&cs.visibility!=='hidden'&&cs.display!=='none';};
+ const on=e=>!e.disabled&&e.getAttribute('aria-disabled')!=='true';
  """ + OMNI_LENGTH_JS + r"""
  const radios=[...document.querySelectorAll('[role="radio"][aria-checked="true"]')]
-   .filter(vis).map(e=>(e.innerText||'').trim().replace(/\s+/g,' '));
+   .filter(vis).map(e=>(on(e)?'':'DISABLED:')+(e.innerText||'').trim().replace(/\s+/g,' '));
  const models=[...document.querySelectorAll('button[aria-label="Select model family"]')]
-   .filter(vis).map(e=>(e.innerText||'').trim().replace(/\s+/g,' ').replace(/ arrow_drop_down$/,''));
+   .filter(vis).map(e=>(on(e)?'':'DISABLED:')+(e.innerText||'').trim().replace(/\s+/g,' ').replace(/ arrow_drop_down$/,''));
  const pills=[...document.querySelectorAll('button[aria-label="Settings trigger"]')].filter(vis);
  return {radios:radios.sort(),models,durations:omniLength(),
    resolution:pills.flatMap(e=>(e.innerText||'').match(/\b\d+p\b/g)||[])};
@@ -244,10 +252,14 @@ def video_settings(value):
 _KNOWN = "new Set(['Veo 3.1 - Quality', 'Veo 3.1 - Fast', 'Veo 3.1 - Lite']);"
 _ACCOUNTS = 'accounts, prices, balances,'
 _DURATIONS = "durations: unique(selected.filter(t => /^\\d+s$/.test(t))),"
+_SELECTED = "'[aria-selected=\"true\"],[aria-checked=\"true\"],[aria-pressed=\"true\"],select option:checked')]\n    .filter(visible).map(text);"
 require(p1.CREATE_EVIDENCE_JS.count(_KNOWN) == 1 and p1.CREATE_EVIDENCE_JS.count(_ACCOUNTS) == 1 and
-        p1.CREATE_EVIDENCE_JS.count(_DURATIONS) == 1,
+        p1.CREATE_EVIDENCE_JS.count(_DURATIONS) == 1 and p1.CREATE_EVIDENCE_JS.count(_SELECTED) == 1,
         'pass-1 evidence probe changed; re-review the Option B1 probe')
 VIDEO_EVIDENCE_JS = p1.CREATE_EVIDENCE_JS.replace(
+    # J5134 defect 3 (as J4806 STILL_EVIDENCE_JS): a disabled checked control is not selected.
+    _SELECTED, _SELECTED.replace('.filter(visible).map(text);',
+    ".filter(visible).filter(e => !e.disabled && e.getAttribute('aria-disabled') !== 'true').map(text);")).replace(
     _DURATIONS, "durations: unique([...selected.filter(t => /^\\d+s$/.test(t)), ...(() => {" +
     OMNI_LENGTH_JS + " return omniLength();})()]),").replace(
     _KNOWN, "new Set(['Veo 3.1 - Quality', 'Veo 3.1 - Fast', 'Veo 3.1 - Lite', 'Omni 1.2 Flash']);").replace(
@@ -258,24 +270,51 @@ VIDEO_EVIDENCE_KEYS = {'host', 'models', 'outputs', 'aspects', 'durations', 'res
                        'accounts', 'prices', 'balances', 'ultra', 'create_count'}
 
 
-def video_evidence(page, *, balance=None, open_overlay=True):
-    """Live Omni 1.2 Flash model, 720p, 8s, x1, 16:9 and exactly 24-credit price."""
+def video_evidence(page, *, balance=None, open_overlay=False):
+    """Live Omni 1.2 Flash model, 720p, 8s, x1, 16:9 and exactly 24-credit price.
+
+    J5134 defect 1: live Flow shows ULTRA only inside Account details, and that
+    overlay mounts a full-viewport backdrop over Create. So the live path is two
+    fresh steps, as J4806 does for stills: Account only (ULTRA, account, balance)
+    -> close and prove no backdrop -> Settings only (no backdrop), same account,
+    entitlement at most 30 s old. open_overlay=False is the legacy single
+    snapshot and then requires ULTRA in it.
+    """
+    entitlement = None
+    if open_overlay:
+        entitlement = p1._read_still_entitlement(page)
+        require(p1._open_settings_trigger_if_needed(page), 'missing video settings popover')
+        require(p1._overlay_state(page) == {'backdrops': 0, 'settings': 1},
+                'video settings popover missing, duplicated or obstructed by a backdrop')
     raw = page.evaluate(VIDEO_EVIDENCE_JS, None)
-    if (open_overlay and isinstance(raw, dict) and not raw.get('models') and not raw.get('prices')
-            and p1._open_settings_trigger_if_needed(page)):
-        raw = page.evaluate(VIDEO_EVIDENCE_JS, None)
     require(isinstance(raw, dict) and set(raw) == VIDEO_EVIDENCE_KEYS, 'unknown live Flow evidence schema')
     for label in raw.get('models') or []:
         video_model(label)
     digest = p1.verify_account_list(raw.get('accounts'))
     required = dict(host=p1.FLOW_HOST, models=[VIDEO_MODEL], outputs=['x1'], aspects=['16:9'],
-                    durations=['8s'], resolution=['720p'], ultra=True,
+                    durations=['8s'], resolution=['720p'],
                     prices=[f'Generating will use {VIDEO_CREDITS} credits'])
+    if entitlement is None:
+        required['ultra'] = True
+    else:
+        require(type(raw.get('ultra')) is bool, 'live Flow video entitlement field is ambiguous')
     require(all(raw.get(k) == v for k, v in required.items()),
             f'live Flow controls/entitlement/price do not match {VIDEO_MODEL} 720p ({VIDEO_CREDITS} credits)')
     require(raw.get('create_count') == 1, 'live Flow Create button is missing, disabled or ambiguous')
+    if entitlement is not None:
+        require(isinstance(entitlement, dict) and entitlement.get('ultra') is True and
+                entitlement.get('account_sha256') == digest and type(entitlement.get('balance')) is int,
+                'fresh account/ULTRA read does not match the video settings read')
+        age = time.monotonic() - entitlement.get('monotonic', float('-inf'))
+        require(0 <= age <= p1.STILL_ENTITLEMENT_MAX_AGE_S, 'account/ULTRA read is stale for this video settings read')
+        require(balance is None or balance == entitlement['balance'], 'live Flow balance is missing or ambiguous')
+        balance = entitlement['balance']
     balances = p1._resolve_evidence_balances(raw, balance)
-    return raw, p1._scrub_evidence_accounts(raw, balances, digest)
+    ui = p1._scrub_evidence_accounts(raw, balances, digest)
+    if entitlement is not None:
+        ui.update(ultra=True, entitlement_read_at=entitlement['read_at'],
+                  settings_read_at=p1.now_iso(), settings_snapshot_ultra=raw['ultra'])
+    return raw, ui
 
 
 def configure_exact_video(flow, page, **kwargs):
@@ -584,7 +623,14 @@ def exact_adapter_scope(flow, board, mode, raw_video):
     flow.flow_prompt = lambda prompt, **kw: exact_prompt(board, mode, prompt)
     flow.veo.strip_audio = preserve_raw
     if mode == 'video':
-        flow.configure_veo_settings = lambda page, **kw: configure_exact_video(flow, page, **kw)
+        def bridged(page, **kw):
+            # J5134 defect 2: attach_image_to_prompt re-selects Frames after upload with
+            # model=ORBIT_FLOW_VEO_MODEL and no allow_omni. Only that exact shape is bridged;
+            # an explicit allow_omni=False or any other drift still refuses.
+            if kw.get('model') == VIDEO_MODEL and 'allow_omni' not in kw:
+                kw = dict(kw, allow_omni=True)
+            return configure_exact_video(flow, page, **kw)
+        flow.configure_veo_settings = bridged
         flow.attach_image_to_prompt = lambda page, ref: original_attach(page, ref, exact_identity=True)
     try:
         yield

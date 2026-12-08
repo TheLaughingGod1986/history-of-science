@@ -1,5 +1,6 @@
 """Safety boundary tests: mocks cannot perform browser or paid operations."""
 import copy
+from contextlib import ExitStack
 import os
 from types import SimpleNamespace
 import importlib.util
@@ -40,6 +41,13 @@ def data_uri(path, size=(320, 180), quality=70):
     return 'data:image/jpeg;base64,' + base64.b64encode(buf.getvalue()).decode()
 
 B1 = dict(model='Omni 1.2 Flash', frames_mode=True, allow_omni=True)
+
+
+def fresh_entitlement(digest, balance=5000, age=0.0):
+    """What p1._read_still_entitlement returns from the Account-only step."""
+    import time
+    return dict(account_sha256=digest, ultra=True, balance=balance,
+                read_at='2026-12-08T03:00:00Z', monotonic=time.monotonic() - age)
 
 
 class Guards(unittest.TestCase):
@@ -195,7 +203,8 @@ class Guards(unittest.TestCase):
         # transport and private account identity source are substituted.
         page = Mock()
         overlay = False
-        raw = self.valid_raw('video')
+        # Live Flow: ULTRA is not in the Settings-only snapshot (J5133 MINI_PROBE_LIVE.json).
+        raw = self.valid_raw('video') | dict(ultra=False)
         def evaluate(script, *args):
             if script == t4.PROMPT_JS:
                 return self.board['row']['video']['prompt']
@@ -217,6 +226,9 @@ class Guards(unittest.TestCase):
              patch.object(t4, 'cutoff'), \
              patch.object(t4.p1, 'read_live_balance', return_value=5000), \
              patch.object(t4.p1, 'verify_account_list', return_value='private-account-digest'), \
+             patch.object(t4.p1, '_read_still_entitlement',
+                          side_effect=lambda p: fresh_entitlement('private-account-digest')) as account, \
+             patch.object(t4.p1, '_overlay_state', return_value={'backdrops': 0, 'settings': 1}), \
              patch.object(t4.p1, '_open_settings_trigger_if_needed', side_effect=open_overlay) as opened:
             record = t4.create(page, acct, self.board, 'video', self.state,
                 maker='macbook', frame=self.frame, approval=self.approval)
@@ -224,6 +236,9 @@ class Guards(unittest.TestCase):
             self.assertEqual(record['maker'], 'macbook')
             self.assertNotIn('redacted', json.dumps(record))
             self.assertEqual(opened.call_count, 1)
+            self.assertEqual(account.call_count, 1)
+            self.assertTrue(record['ui']['ultra'])
+            self.assertFalse(record['ui']['settings_snapshot_ultra'])
             page.mouse.click.assert_called_once_with(100,200)
             charge = acct.snapshot()['charges'][t4.RESERVATION+'_VIDEO']
             self.assertEqual(charge['status'], 'CHARGED')
@@ -859,7 +874,7 @@ process.stdout.write(JSON.stringify(fn({host:'flow.google.com',accounts:['studio
         page.locator.side_effect = lambda *a, **kw: Mock(count=Mock(return_value=0))
         chooser = Mock(); page.expect_file_chooser.return_value = Mock(
             __enter__=Mock(return_value=chooser), __exit__=Mock(return_value=False))
-        raw = self.valid_raw('video')
+        raw = self.valid_raw('video') | dict(ultra=False)
         def evaluate(script, *args):
             seen['scripts'].append(script)
             if script == flow.EXACT_ASSET_JS:
@@ -896,6 +911,8 @@ process.stdout.write(JSON.stringify(fn({host:'flow.google.com',accounts:['studio
             E(t4.p1, 'SharedFlowAccounting', side_effect=lambda: factory(self.state/'shared'))
             E(t4.p1, 'read_live_balance', side_effect=lambda p: next(balances))
             E(t4.p1, 'verify_account_list', return_value='offline-account-digest')
+            E(t4.p1, '_read_still_entitlement', side_effect=lambda p: fresh_entitlement('offline-account-digest'))
+            E(t4.p1, '_overlay_state', return_value={'backdrops': 0, 'settings': 1})
             E(t4.p1, '_open_settings_trigger_if_needed', return_value=True)
             E(t4.p1, 'open_flow_page', return_value=page)
             stack.enter_context(patch('playwright.sync_api.sync_playwright', return_value=Mock(
@@ -1162,5 +1179,174 @@ console.log(JSON.stringify([run('5','8'),run('6','8'),run('7','10'),run('5','8',
             self.assertTrue(hasattr(t4.p1, name), name)
         # The pass-1 Quality table is untouched: Omni is scoped to this runner only.
         self.assertEqual(t4.p1.PRICE_BY_QUALITY, {'Quality': 100})
+
+
+class J5134Fixes(unittest.TestCase):
+    """J5134 Chief FIX: two-step entitlement, attach-time Frames bridge, disabled/hidden controls."""
+
+    def raw(self, **changes):
+        # Live Settings-only snapshot: ULTRA absent, balance not shown.
+        raw = dict(host=t4.p1.FLOW_HOST, models=['Omni 1.2 Flash'], outputs=['x1'], aspects=['16:9'],
+                   durations=['8s'], resolution=['720p'], prices=['Generating will use 24 credits'],
+                   accounts=['redacted'], balances=[], ultra=False, create_count=1)
+        return raw | changes
+
+    def live(self, *, raw=None, entitlement=None, overlay=None, opened=True, balance=5000):
+        page = Mock(); page.evaluate.return_value = self.raw() if raw is None else raw
+        ent = fresh_entitlement('digest') if entitlement is None else entitlement
+        with patch.object(t4.p1, 'verify_account_list', return_value='digest'), \
+             patch.object(t4.p1, '_read_still_entitlement', side_effect=lambda pg: ent) as account, \
+             patch.object(t4.p1, '_open_settings_trigger_if_needed', return_value=opened), \
+             patch.object(t4.p1, '_overlay_state',
+                          return_value=overlay or {'backdrops': 0, 'settings': 1}):
+            result = t4.video_evidence(page, balance=balance, open_overlay=True)
+        self.assertEqual(account.call_count, 1)
+        return result
+
+    def test_settings_only_snapshot_without_ultra_passes_with_fresh_account_read(self):
+        raw, ui = self.live()
+        self.assertFalse(raw['ultra'])
+        self.assertTrue(ui['ultra']); self.assertFalse(ui['settings_snapshot_ultra'])
+        self.assertEqual(ui['balances'], [5000]); self.assertEqual(ui['account_sha256'], 'digest')
+        self.assertNotIn('accounts', ui)
+
+    def test_legacy_single_snapshot_still_needs_ultra(self):
+        with patch.object(t4.p1, 'verify_account_list', return_value='digest'):
+            page = Mock(); page.evaluate.return_value = self.raw(balances=[5000])
+            with self.assertRaises(t4.GuardError): t4.video_evidence(page)
+
+    def test_stale_mismatched_or_missing_entitlement_refuses(self):
+        for ent in (fresh_entitlement('digest', age=31), fresh_entitlement('other-account'),
+                    fresh_entitlement('digest', balance=4999), fresh_entitlement('digest') | dict(ultra=False),
+                    fresh_entitlement('digest') | dict(balance='5000'), {}):
+            with self.subTest(ent=ent), self.assertRaises(t4.GuardError):
+                self.live(entitlement=ent)
+        with self.assertRaises(t4.GuardError):
+            self.live(raw=self.raw(ultra='false'))
+
+    def test_account_read_failure_refuses_before_settings(self):
+        page = Mock()
+        with patch.object(t4.p1, '_read_still_entitlement', side_effect=t4.GuardError('backdrop')), \
+             patch.object(t4.p1, '_open_settings_trigger_if_needed') as opened:
+            with self.assertRaises(t4.GuardError):
+                t4.video_evidence(page, balance=5000, open_overlay=True)
+        opened.assert_not_called(); page.evaluate.assert_not_called()
+
+    def test_leftover_backdrop_or_missing_settings_refuses(self):
+        for overlay in ({'backdrops': 1, 'settings': 1}, {'backdrops': 0, 'settings': 2},
+                        {'backdrops': 0, 'settings': 0}):
+            with self.subTest(overlay=overlay), self.assertRaises(t4.GuardError):
+                self.live(overlay=overlay)
+        with self.assertRaises(t4.GuardError):
+            self.live(opened=False)
+
+    def test_obstructed_create_refuses_in_create(self):
+        # If the open Omni Settings popover (or anything) covers Create, VIDEO_EVIDENCE_JS(raw)
+        # reports not ready: no reservation, no intent, no click.
+        self.assertIn("reason: 'Create obstructed'", t4.VIDEO_EVIDENCE_JS)
+        raw = self.raw(balances=[5000])
+        page = Mock(); page.evaluate.return_value = dict(ready=False, reason='Create obstructed')
+        with tempfile.TemporaryDirectory() as tmp, ExitStack() as stack:
+            state = Path(tmp)
+            E = lambda *x, **k: stack.enter_context(patch.object(*x, **k))
+            E(t4, 'cutoff'); E(t4, 'still_pass', return_value='sha'); E(t4, 'exact_prompt')
+            E(t4, 'frame_settings'); E(t4, 'video_settings')
+            E(t4, 'attached_identity', return_value=dict(evidence={}, src='s'))
+            E(t4.p1, 'read_live_balance', return_value=5000)
+            E(t4, 'video_evidence', return_value=(raw, raw))
+            acct = stack.enter_context(t4.p1.SharedFlowAccounting(state / 'shared'))
+            with self.assertRaisesRegex(t4.GuardError, 'live UI drift before Create'):
+                t4.create(page, acct, None, 'video', state, maker='gemini', frame=Path('f.png'), approval={})
+            self.assertFalse((state / 'video_t4.intent.json').exists())
+            self.assertEqual(acct.snapshot()['reservations'], {})
+        page.mouse.click.assert_not_called()
+
+    def test_adapter_scope_bridges_only_the_attach_time_call_shape(self):
+        calls = []
+        flow = SimpleNamespace(flow_prompt=None, veo=SimpleNamespace(strip_audio=None),
+                               attach_image_to_prompt=Mock(), configure_veo_settings=None)
+        with tempfile.TemporaryDirectory() as tmp:
+            raw = Path(tmp) / 'raw.mp4'; raw.write_bytes(b'x')
+            with patch.object(t4, 'configure_exact_video',
+                              side_effect=lambda f, pg, **kw: calls.append(kw)):
+                with t4.exact_adapter_scope(flow, None, 'video', raw):
+                    # orbit_flow_veo_ui.attach_image_to_prompt's exact reconfiguration call.
+                    flow.configure_veo_settings(Mock(), model=os.environ['ORBIT_FLOW_VEO_MODEL'],
+                                                frames_mode=True, ingredients_mode=False)
+                    flow.configure_veo_settings(Mock(), **dict(B1, allow_omni=False))
+                    flow.configure_veo_settings(Mock(), model='Veo 3.1 - Lite', frames_mode=True)
+        self.assertEqual(calls[0], dict(model='Omni 1.2 Flash', frames_mode=True,
+                                        ingredients_mode=False, allow_omni=True))
+        self.assertIs(calls[1]['allow_omni'], False)          # explicit False is never upgraded
+        self.assertNotIn('allow_omni', calls[2])              # wrong model is never upgraded
+        # And the real guard refuses both of those.
+        for kw in (calls[1], calls[2]):
+            with self.assertRaises(t4.GuardError): t4.configure_exact_video(Mock(), Mock(), **kw)
+
+    def test_real_adapter_attach_reconfigures_without_frames_warning(self):
+        import io, contextlib
+        out = io.StringIO()
+        case = Guards('test_run_video_through_real_adapter_to_receipt')
+        case.setUp()
+        try:
+            with contextlib.redirect_stdout(out):
+                seen = case.video_run()
+        finally:
+            case.tearDown(); case.doCleanups()
+        if seen['error']: raise seen['error']
+        self.assertNotIn('frames settings warn', out.getvalue())
+
+    def node_dom(self, script_js, cases):
+        import shutil
+        node = shutil.which('node')
+        if not node:
+            self.skipTest('node not installed')
+        harness = r'''
+const mk=(tag,p)=>Object.assign({tagName:tag,disabled:false,attrs:{},style:{visibility:'visible',display:'block'},
+  getBoundingClientRect:()=>({width:10,height:10}),getAttribute(n){return this.attrs[n]===undefined?null:this.attrs[n];}},p);
+global.getComputedStyle=e=>e.style;
+const CASES=%s;
+const out=[];
+for(const c of CASES){
+ const slider=mk('INPUT',{min:'0',max:'12',value:'5',disabled:!!c.sliderDisabled,
+   style:{visibility:'visible',display:'block'}});
+ const hiddenSlider=mk('INPUT',{min:'0',max:'12',value:'9',style:{visibility:'hidden',display:'block'}});
+ const radios=['videocam Video','crop_free Frames','crop_16_9 16:9','720p','x1'].map(t=>mk('DIV',{innerText:t,
+   attrs:{'aria-disabled':(c.disabledRadio===t)?'true':null}}));
+ if(c.hiddenDup) radios.push(mk('DIV',{innerText:'x2',style:{visibility:'hidden',display:'block'}}));
+ if(c.noneDup) radios.push(mk('DIV',{innerText:'1080p',style:{visibility:'visible',display:'none'}}));
+ const model=mk('BUTTON',{innerText:'Omni 1.2 Flash arrow_drop_down',disabled:!!c.modelDisabled});
+ const pill=mk('BUTTON',{innerText:'Video crop_16_9 x1 720p'});
+ const labels=[mk('DIV',{innerText:'Length 8 sec'}),mk('SPAN',{innerText:'Length 12 sec',style:{visibility:'hidden',display:'block'}})];
+ global.document={querySelectorAll:q=>{
+   if(q.startsWith('input')) return [slider,...(c.hiddenSlider?[hiddenSlider]:[])];
+   if(q.startsWith('[role="radio"]')) return radios;
+   if(q.includes('Select model family')) return [model];
+   if(q.includes('Settings trigger')) return [pill];
+   return labels;}};
+ out.push((%s)());
+}
+console.log(JSON.stringify(out));''' % (json.dumps(cases), script_js)
+        res = subprocess.run([node, '-e', harness], capture_output=True, text=True, check=True).stdout
+        return json.loads(res)
+
+    def test_settings_probe_rejects_disabled_and_hidden_controls_in_real_javascript(self):
+        cases = [{}, {'sliderDisabled': True}, {'disabledRadio': '720p'}, {'disabledRadio': 'x1'},
+                 {'disabledRadio': 'crop_16_9 16:9'}, {'disabledRadio': 'crop_free Frames'},
+                 {'modelDisabled': True}, {'hiddenDup': True, 'noneDup': True, 'hiddenSlider': True}]
+        out = self.node_dom(t4.SETTINGS_JS, cases)
+        t4.video_settings(out[0])
+        for case, value in zip(cases[1:-1], out[1:-1]):
+            with self.subTest(case=case), self.assertRaises(t4.GuardError):
+                t4.video_settings(value)
+        t4.video_settings(out[-1])  # CSS-hidden duplicates are not on screen, so they are ignored
+        self.assertEqual(out[1]['durations'], ['disabled-length'])
+
+    def test_video_evidence_probe_drops_disabled_checked_controls(self):
+        self.assertIn(".filter(visible).filter(e => !e.disabled && e.getAttribute('aria-disabled') !== 'true').map(text);",
+                      t4.VIDEO_EVIDENCE_JS)
+        self.assertNotIn("'aria-disabled') !== 'true').map(text);", t4.p1.CREATE_EVIDENCE_JS)
+        self.assertIn("s.visibility !== 'hidden' && s.display !== 'none'", t4.VIDEO_EVIDENCE_JS)
+        self.assertIn("cs.visibility!=='hidden'&&cs.display!=='none'", t4.OMNI_LENGTH_JS)
 
 if __name__=='__main__': unittest.main()
