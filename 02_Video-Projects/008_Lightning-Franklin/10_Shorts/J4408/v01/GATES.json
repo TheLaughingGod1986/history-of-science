@@ -1,0 +1,97 @@
+{
+  "sfx": {
+    "command": [
+      "/opt/homebrew/opt/python@3.14/bin/python3.14",
+      "/Users/benjaminoats/YouTube/orbit-with-ben/scripts/sfx_kit.py",
+      "level",
+      "--vo",
+      "/Volumes/MiniWork/scratch/J4408-output/stems/vo.wav",
+      "--sfx",
+      "/Volumes/MiniWork/scratch/J4408-output/stems/sfx.wav",
+      "--bed",
+      "/Volumes/MiniWork/scratch/J4408-output/stems/bed.wav",
+      "--minutes",
+      "0.314",
+      "--out",
+      "/Volumes/MiniWork/scratch/J4408-wt/02_Video-Projects/008_Lightning-Franklin/10_Shorts/J4408/v01/sfx.json"
+    ],
+    "exit": 0,
+    "output": "SFX level PASS: VO -20.3 LUFS, SFX -48.9 LUFS, 1 hits"
+  },
+  "open": {
+    "command": [
+      "/opt/homebrew/opt/python@3.14/bin/python3.14",
+      "/Volumes/MiniWork/scratch/J4408-wt/00_Brand/Channel-Setup/tools/gate_shorts_open.py",
+      "check",
+      "/Volumes/MiniWork/scratch/J4408-output/hos_008_s06_leyden_jar_v01.mp4",
+      "--air-date",
+      "2026-12-15",
+      "--sheet-dir",
+      "/Volumes/MiniWork/scratch/J4408-wt/02_Video-Projects/008_Lightning-Franklin/10_Shorts/J4408/v01",
+      "--meta",
+      "/Volumes/MiniWork/scratch/J4408-output/hos_008_s06_leyden_jar_v01_meta.json",
+      "--script",
+      "/Volumes/MiniWork/scratch/J4408-wt/02_Video-Projects/008_Lightning-Franklin/10_Shorts/J4408/v01/spoken.txt",
+      "--vo",
+      "/Volumes/MiniWork/scratch/J4408-output/stems/vo.wav"
+    ],
+    "exit": 1,
+    "output": "FAIL  hos_008_s06_leyden_jar_v01.mp4  dur=18.87s  audio=-18.5dB  motion=21.48  f0diff=3.12  cut1=3.8s  vo_onset=0.05s  tail_gap=1.01s  vo_src=/Volumes/MiniWork/scratch/J4408-output/stems/vo.wav  dhash=04f023b819b09f57\n   full-bleed 0.00s  fills the frame  sharp above/middle/below=None/0.505/None  detail top/centre/bottom=20.5/7.56/6.78  spread top/bottom=41.24/62.11\n   full-bleed 0.25s  fills the frame  sharp above/middle/below=None/0.485/None  detail top/centre/bottom=21.02/7.58/7.22  spread top/bottom=44.77/61.23\n   full-bleed 0.50s  fills the frame  sharp above/middle/below=None/0.448/None  detail top/centre/bottom=21.61/7.12/7.21  spread top/bottom=46.61/59.2\n   full-bleed whole Short  0/19 frames padded at one a second, 0/38 at two a second  padded stretches: none  no end card named in meta\n   FAIL  integrated loudness -15.2 LUFS outside -14.5..-13.5 (target -14.0)\n   FAIL  first cut at 3.80s > 3.0s (scene-change detect)\n   sheet /Volumes/MiniWork/scratch/J4408-wt/02_Video-Projects/008_Lightning-Franklin/10_Shorts/J4408/v01/hos_008_s06_leyden_jar_v01_open_sheet.jpg"
+  },
+  "picture": {
+    "command": [
+      "/opt/homebrew/opt/python@3.14/bin/python3.14",
+      "/Volumes/MiniWork/scratch/J4408-wt/scripts/picture_qa.py",
+      "/Volumes/MiniWork/scratch/J4408-output/hos_008_s06_leyden_jar_v01.mp4",
+      "--cuts",
+      "/Volumes/MiniWork/scratch/J4408-wt/02_Video-Projects/008_Lightning-Franklin/10_Shorts/J4408/v01/cuts.json",
+      "--pool",
+      "/Volumes/MiniWork/scratch/J4408-wt/02_Video-Projects/008_Lightning-Franklin/10_Shorts/J4408/v01/pool.json",
+      "--out-dir",
+      "/Volumes/MiniWork/scratch/J4408-wt/02_Video-Projects/008_Lightning-Franklin/10_Shorts/J4408/v01/picture",
+      "--terminal-loop",
+      "/Volumes/MiniWork/scratch/J4408-wt/02_Video-Projects/008_Lightning-Franklin/10_Shorts/J4408/v01/terminal_loop.json"
+    ],
+    "exit": 0,
+    "output": "WARN   0:02 row jar_1 /Volumes/data/mac-mini-archive/YouTube/History Of Science/02_Video-Projects/008_Lightning-Franklin/04_Generated-Clips/part02/raw/v01/06_leyden_jar_t1.mp4: sharpness: upscaled 2.35x, may look soft\nWARN   0:06 row jar_2 /Volumes/data/mac-mini-archive/YouTube/History Of Science/02_Video-Projects/008_Lightning-Franklin/04_Generated-Clips/part02/raw/v01/07_foil_jar_t1.mp4: sharpness: upscaled 2.35x, may look soft; low detail: edge density 0.0361 < film p5 0.0376\nWARN   0:10 row jar_3 /Volumes/data/mac-mini-archive/YouTube/History Of Science/02_Video-Projects/008_Lightning-Franklin/04_Generated-Clips/part02/raw/v01/08_jar_spark_t1.mp4: sharpness: upscaled 2.35x, may look soft\nWARN   0:13 row jar_4 /Volumes/data/mac-mini-archive/YouTube/History Of Science/02_Video-Projects/008_Lightning-Franklin/04_Generated-Clips/part02/raw/v01/04_franklin_watches_t1.mp4: sharpness: upscaled 2.35x, may look soft\nWARN   0:17 row jar_5 /Volumes/data/mac-mini-archive/YouTube/History Of Science/02_Video-Projects/008_Lightning-Franklin/04_Generated-Clips/part02/raw/v01/11_jar_crack_t1.mp4: sharpness: upscaled 2.35x, may look soft\nWARN   0:18 row jar_6 /Volumes/data/mac-mini-archive/YouTube/History Of Science/02_Video-Projects/008_Lightning-Franklin/04_Generated-Clips/part02/raw/v01/06_leyden_jar_t1.mp4: sharpness: upscaled 2.35x, may look soft; terminal loop: prescribed return classified; human moving/phone and audio review; samples do not establish seamless motion\npicture QA PASS: 0 of 6 cuts fail, 6 to look at -> /Volumes/MiniWork/scratch/J4408-wt/02_Video-Projects/008_Lightning-Franklin/10_Shorts/J4408/v01/picture/PICTURE_QA.md, /Volumes/MiniWork/scratch/J4408-wt/02_Video-Projects/008_Lightning-Franklin/10_Shorts/J4408/v01/picture/picture_qa_review.jpg"
+  },
+  "polish": {
+    "command": [
+      "/opt/homebrew/opt/python@3.14/bin/python3.14",
+      "/Users/benjaminoats/YouTube/orbit-with-ben/scripts/polish_gate.py",
+      "/Volumes/MiniWork/scratch/J4408-output/hos_008_s06_leyden_jar_v01.mp4",
+      "--cuts",
+      "/Volumes/MiniWork/scratch/J4408-wt/02_Video-Projects/008_Lightning-Franklin/10_Shorts/J4408/v01/cuts.json",
+      "--out",
+      "/Volumes/MiniWork/scratch/J4408-wt/02_Video-Projects/008_Lightning-Franklin/10_Shorts/J4408/v01/polish.json"
+    ],
+    "exit": 0,
+    "output": "jar_1     1.9s /Volumes/data/mac-mini-archi ok\njar_2     5.7s /Volumes/data/mac-mini-archi WARN low detail: edge density 0.0361 < film p5 0.0376\njar_3     9.5s /Volumes/data/mac-mini-archi ok\njar_4    13.3s /Volumes/data/mac-mini-archi ok\njar_5    16.6s /Volumes/data/mac-mini-archi ok\njar_6    18.4s /Volumes/data/mac-mini-archi ok\npolish gate PASS: 0 of 6 rows failed, 1 to look at -> /Volumes/MiniWork/scratch/J4408-wt/02_Video-Projects/008_Lightning-Franklin/10_Shorts/J4408/v01/polish.json"
+  },
+  "music": {
+    "command": [
+      "/opt/homebrew/opt/python@3.14/bin/python3.14",
+      "/Users/benjaminoats/YouTube/orbit-with-ben/scripts/music_gate.py",
+      "/Users/benjaminoats/YouTube/History Of Science/02_Video-Projects/008_Lightning-Franklin",
+      "--bed",
+      "/Users/benjaminoats/YouTube/History Of Science/02_Video-Projects/008_Lightning-Franklin/05_Music/lightning008_score_bed_v02.mp3",
+      "--video",
+      "/Volumes/MiniWork/scratch/J4408-output/hos_008_s06_leyden_jar_v01.mp4",
+      "--out",
+      "/Volumes/MiniWork/scratch/J4408-wt/02_Video-Projects/008_Lightning-Franklin/10_Shorts/J4408/v01/music.json"
+    ],
+    "exit": 0,
+    "output": "WARN reused: couldn't read part01_zoo_of_stuff_v02.mp3 to compare (OSError); download it or pass --others\nWARN reused: couldn't read part01_zoo_of_stuff_v02.wav to compare (OSError); download it or pass --others\nmusic gate PASS: lightning008_score_bed_v02.mp3, 539.6 s, about 66.7 BPM, brief Pace: 64-72 BPM"
+  },
+  "vo": {
+    "command": [
+      "bash",
+      "/Volumes/MiniWork/scratch/J4408-wt/00_Brand/Channel-Setup/tools/vo_check_py312.sh",
+      "/Volumes/MiniWork/scratch/J4408-output/stems/vo.wav",
+      "--script",
+      "/Volumes/MiniWork/scratch/J4408-wt/02_Video-Projects/008_Lightning-Franklin/10_Shorts/J4408/v01/spoken.txt"
+    ],
+    "exit": 1,
+    "output": "FAIL  vo.wav  0:18.85  mean -23.9 dB  peak -4.0 dB  146 wpm\n   FAIL  delete at ~0:00.00: script 'leyden jar it was a' / heard 'it was a' \u2014 listen, then regenerate that sentence alone if real"
+  }
+}

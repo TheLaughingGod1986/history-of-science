@@ -1,0 +1,166 @@
+{
+  "rule": {
+    "low_detail": "FAIL: luma std < 13.44 and edge density < 0.0259 (absolute floor); WARN: luma std < 18.0 or edge density < film p5",
+    "split_panel": "full-height/width seam or gutter",
+    "split_panel_gutter": "gutter counts only with edge density >= 0.01 in the 10% band on both sides",
+    "near_black": "mean < 28.0 or p95 < 50.0",
+    "noise": "grain std > 6 over structure std < 12, and the 8x-downscaled frame under the low-detail floor (std < 13.44 and edge density < 0.0259)",
+    "jitter": "centre-patch phase correlation: reversal against trend or > 0.35 px off trend"
+  },
+  "low_detail_floor": {
+    "std": 13.44,
+    "edge": 0.0259,
+    "calibration": {
+      "video": "025_MarsRobot_full_rough_v02d.mp4",
+      "factor": 1.2,
+      "frames": [
+        {
+          "source": "PIA22223.jpg",
+          "t": 201.0,
+          "std": 12.1,
+          "edge": 0.0223
+        },
+        {
+          "source": "PIA22223.jpg",
+          "t": 216.3,
+          "std": 11.2,
+          "edge": 0.0216
+        },
+        {
+          "source": "PIA22929.jpg",
+          "t": 297.4,
+          "std": 26.54,
+          "edge": 0.5735
+        }
+      ]
+    }
+  },
+  "video": "/Volumes/MiniWork/scratch/J4408-output-v02/hos_008_s06_leyden_jar_v02.mp4",
+  "edge_floor": 0.0385,
+  "verdict": "PASS",
+  "failed": [],
+  "warn": [
+    {
+      "row": "jar_2",
+      "cut": 1,
+      "t": 4.7,
+      "source": "/Volumes/data/mac-mini-archive/YouTube/History Of Science/02_Video-Projects/008_Lightning-Franklin/04_Generated-Clips/part02/raw/v01/07_foil_jar_t1.mp4",
+      "why": [
+        "low detail: edge density 0.038 < film p5 0.0385"
+      ]
+    }
+  ],
+  "reviewed_ok": [],
+  "rows": [
+    {
+      "cut": 0,
+      "row": "jar_1",
+      "source": "/Volumes/data/mac-mini-archive/YouTube/History Of Science/02_Video-Projects/008_Lightning-Franklin/04_Generated-Clips/part02/raw/v01/06_leyden_jar_t1.mp4",
+      "t": 1.4,
+      "std": 48.72,
+      "mean": 102.15,
+      "p95": 196.0,
+      "edge": 0.0783,
+      "hf": 12.33,
+      "lf": 39.99,
+      "std8": 43.23,
+      "edge8": 0.3602,
+      "seams": [],
+      "video": true,
+      "fail": [],
+      "warn": []
+    },
+    {
+      "cut": 1,
+      "row": "jar_2",
+      "source": "/Volumes/data/mac-mini-archive/YouTube/History Of Science/02_Video-Projects/008_Lightning-Franklin/04_Generated-Clips/part02/raw/v01/07_foil_jar_t1.mp4",
+      "t": 4.7,
+      "std": 60.28,
+      "mean": 123.27,
+      "p95": 241.0,
+      "edge": 0.038,
+      "hf": 7.48,
+      "lf": 57.88,
+      "std8": 58.65,
+      "edge8": 0.1822,
+      "seams": [],
+      "video": true,
+      "fail": [],
+      "warn": [
+        "low detail: edge density 0.038 < film p5 0.0385"
+      ]
+    },
+    {
+      "cut": 2,
+      "row": "jar_3",
+      "source": "/Volumes/data/mac-mini-archive/YouTube/History Of Science/02_Video-Projects/008_Lightning-Franklin/04_Generated-Clips/part02/raw/v01/08_jar_spark_t1.mp4",
+      "t": 8.5,
+      "std": 59.12,
+      "mean": 104.82,
+      "p95": 230.0,
+      "edge": 0.0399,
+      "hf": 7.76,
+      "lf": 56.16,
+      "std8": 57.47,
+      "edge8": 0.3109,
+      "seams": [],
+      "video": true,
+      "fail": [],
+      "warn": []
+    },
+    {
+      "cut": 3,
+      "row": "jar_4",
+      "source": "/Volumes/data/mac-mini-archive/YouTube/History Of Science/02_Video-Projects/008_Lightning-Franklin/04_Generated-Clips/part02/raw/v01/04_franklin_watches_t1.mp4",
+      "t": 12.3,
+      "std": 45.51,
+      "mean": 63.35,
+      "p95": 166.0,
+      "edge": 0.0439,
+      "hf": 10.9,
+      "lf": 40.09,
+      "std8": 41.73,
+      "edge8": 0.244,
+      "seams": [],
+      "video": true,
+      "fail": [],
+      "warn": []
+    },
+    {
+      "cut": 4,
+      "row": "jar_5",
+      "source": "/Volumes/data/mac-mini-archive/YouTube/History Of Science/02_Video-Projects/008_Lightning-Franklin/04_Generated-Clips/part02/raw/v01/11_jar_crack_t1.mp4",
+      "t": 16.07,
+      "std": 55.41,
+      "mean": 94.95,
+      "p95": 219.0,
+      "edge": 0.0404,
+      "hf": 10.09,
+      "lf": 51.89,
+      "std8": 53.16,
+      "edge8": 0.2168,
+      "seams": [],
+      "video": true,
+      "fail": [],
+      "warn": []
+    },
+    {
+      "cut": 5,
+      "row": "jar_6",
+      "source": "/Volumes/data/mac-mini-archive/YouTube/History Of Science/02_Video-Projects/008_Lightning-Franklin/04_Generated-Clips/part02/raw/v01/06_leyden_jar_t1.mp4",
+      "t": 18.4,
+      "std": 43.22,
+      "mean": 93.46,
+      "p95": 183.0,
+      "edge": 0.0452,
+      "hf": 6.18,
+      "lf": 39.31,
+      "std8": 40.98,
+      "edge8": 0.267,
+      "seams": [],
+      "video": true,
+      "fail": [],
+      "warn": []
+    }
+  ]
+}
