@@ -1,0 +1,131 @@
+{
+  "job": "J5169",
+  "ref_job": "J5168",
+  "film": "HOS:013",
+  "row": 63,
+  "row_id": "P6:06a_origin_fifth_edition",
+  "take": 8,
+  "still_take": 7,
+  "verdict": "BOARD_PASS",
+  "reviewer": "gemini",
+  "reviewer_role": "elected_acting_chief",
+  "board_author": "claudecode",
+  "independent_non_author": true,
+  "reviewed_at_utc": "2026-12-08T07:47:00Z",
+  "pr_merged": 986,
+  "pr_merge_commit": "eeaa16c17c048c5c1a803c1b23f9beb856c12df0",
+  "board_json": "02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/RETAKE_BOARD_v07_row63.json",
+  "board_json_sha256": "4d699bfc84c500312f2a009bebb837db4809b9be22c1c78e53932e0a09579d9c",
+  "board_md": "02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/RETAKE_BOARD_v07_row63.md",
+  "board_md_sha256": "dd0524be92c6228a8040dfbf36561bf07fbcd8ec27da5ce2a65fb139252ef054",
+  "builder_script": "02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/_build_retake_board_v07.py",
+  "builder_script_sha256": "b2effbbffb3d7af1313257d73f5ec612e44a0670a992cc6f7ec7bb29c2253f6f",
+  "prompt_pins": {
+    "still_origin_sha256": "956f96e1237b50940b1ef82373f82ff7e3d4a7dae43f3481eb30eff0cd855386",
+    "video_sha256": "46d099cfd876275757da0cca770fd7909bfcdeccdbe50ecce8930490581a7006"
+  },
+  "reused_still_pin": {
+    "file": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/04_Generated-Clips/part06/refs/v01_flow_stills/P06_06a_origin_fifth_edition_t7.png",
+    "still_sha256": "0d59003c56776bce1d8fcc1894eedff6a23cba914205e21d3c21f18923e954fb",
+    "still_receipt_path": "~/_desk/state/flow/hos013-row63-t7/still_t7.receipt.json",
+    "still_receipt_sha256": "5692eb5d41460d8834540c3a70547b2793a53ad0cd6b44d1d90837ff73e625e9",
+    "still_origin_board_sha256": "59f81132b96251b1f46914e280306cae7cdb475d5a881232f162d36234237fc7",
+    "still_origin_prompt_sha256": "956f96e1237b50940b1ef82373f82ff7e3d4a7dae43f3481eb30eff0cd855386",
+    "still_maker": "gemini",
+    "max_stills": 0,
+    "credits": 0
+  },
+  "motion_item_4_ruling": {
+    "verdict": "IN_SCOPE_APPROVED",
+    "added_sentence": "The spectacles keep their exact resting pose from the t7 still: their arms do not fold, unfold, tip or collapse.",
+    "reason": "Directly enforces J5167 section 3(4) video prompt safeguard so Omni 1.2 Flash does not animate, fold, or tip the resting upright spectacles; strictly tightens motion acceptance without loosening any prior criterion."
+  },
+  "still_pass_requirement": {
+    "required_before_stage_2": true,
+    "maker": "gemini",
+    "allowed_reviewer_families": [
+      "claude",
+      "claudecode",
+      "codex",
+      "grok",
+      "ben"
+    ],
+    "forbidden_reviewer_families": [
+      "gemini"
+    ]
+  },
+  "refused_artefacts": {
+    "take_4": {
+      "still_sha256": "7fc5f54e453523f17c6e7fde01312c001bb1f05781f30cfdb88478c852bce1c8",
+      "still_receipt_sha256": "f2e9d3385be11890e5f32282e77a038ca2869d10a271d6fa2f8b8158ad841bc3",
+      "board_sha256": "aa6bfc994f623b39b4ef412bc150c3d15b2fd31fead4830260cbd7003fe19ac7",
+      "reservation": "HOS013_ROW63_T4"
+    },
+    "take_5": {
+      "still_sha256": "919598203ac9e44e031b915b26ed51d3fb4b2431075efe0faf88864d2c0837d0",
+      "still_receipt_sha256": "e2fedc0cd0fb8538c9d729c6afbe1d37b1e33b1703bbb7509a18a6cd281cd317",
+      "board_sha256": "715fc3b33e2719a9f1e11f0aeabc7810a0381416a76c2f4b1688979087ebefc0",
+      "reservation": "HOS013_ROW63_T5"
+    },
+    "take_6": {
+      "still_sha256": "06a3fe80246fee3a8f86f9920bc1169f1d8a5d12f0ceb0d39b1185e30513b334",
+      "still_receipt_sha256": "32f7717846259c309e041ee72f7cab242e5278c98b34739c37846d2ce240bc45",
+      "board_sha256": "d1bd2a423d44aa71a6df351653b91fb00047f55b342dbbc0158c4f804e56fd72",
+      "reservation": "HOS013_ROW63_T6"
+    }
+  },
+  "abandoned_reservations": [
+    "HOS013_ROW63_T4",
+    "HOS013_ROW63_T4_VIDEO",
+    "HOS013_ROW63_T5",
+    "HOS013_ROW63_T5_VIDEO",
+    "HOS013_ROW63_T6",
+    "HOS013_ROW63_T6_VIDEO",
+    "HOS013_ROW63_T7",
+    "HOS013_ROW63_T7_VIDEO"
+  ],
+  "route": {
+    "option": "B1",
+    "video_model": "Omni 1.2 Flash",
+    "resolution": "720p",
+    "clip_s": 8,
+    "hard_cap_credits": 24,
+    "floor_credits": 3000,
+    "audio_stripped": true,
+    "review_window_s": [0.0, 5.16],
+    "review_tail_s": [5.16, 8.0]
+  },
+  "generation_authorized": false,
+  "still_mint_authorized": false,
+  "video_mint_authorized": false,
+  "spend": {
+    "gbp": 0,
+    "flow_credits": 0,
+    "create_clicks": 0
+  },
+  "queued_followups": {
+    "video_only_runner_build": "J5170",
+    "v07_non_maker_still_review": "J5171",
+    "independent_runner_review": "J5172"
+  },
+  "unchanged_holds": [
+    "row 49 (J4513)",
+    "J3760",
+    "J4861",
+    "J2652",
+    "J3178",
+    "REVIEW_STATE.json",
+    "locked VO",
+    "PICTURE_PLAN_v03f.json",
+    "_mint_flow_v01_retake3.py",
+    "_mint_flow_v01_retake4.py",
+    "_mint_flow_v01_retake5.py",
+    "_mint_flow_v01_retake6.py",
+    "test_mint_flow_v01_retake3.py",
+    "test_mint_flow_v01_retake4.py",
+    "test_mint_flow_v01_retake5.py",
+    "test_mint_flow_v01_retake6.py",
+    "RETAKE_BOARD_v01/v02/v03_row63/v04_row63/v05_row63/v06_row63",
+    "prior media and receipts"
+  ]
+}
