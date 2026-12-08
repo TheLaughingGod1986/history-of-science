@@ -1,0 +1,266 @@
+{
+ "job": "J5149",
+ "film": "HOS:013",
+ "version": "v05_row63",
+ "take": 6,
+ "follows": "RETAKE_BOARD_v04_row63.json (J5142); take-5 still FAIL J5147 (HOS PR #972); Chief decision J5148 (reservation HOS013_ROW63_T5 abandoned); post-cutoff Option B1 ruling J4517_POST_CUTOFF_CHIEF_RULING.md",
+ "status": "RETAKE_BOARD_V05_ROW63_AWAITING_CHIEF",
+ "mint": false,
+ "generation_authorized": false,
+ "spend": {
+  "gbp": 0,
+  "flow_credits": 0
+ },
+ "rows_in_board": [
+  63
+ ],
+ "not_touched": [
+  "row 49 (J4513)",
+  "J3760, J4861, J2652, J3178 holds",
+  "REVIEW_STATE.json",
+  "RETAKE_BOARD_v01/v02/v03_row63/v04_row63",
+  "_build_retake_board_v04.py",
+  "_mint_flow_v01_retake3.py, _mint_flow_v01_retake4.py and their tests",
+  "archive_v01_pass1/ to archive_v01_retake4/ and every receipt",
+  "locked VO",
+  "PICTURE_PLAN_v03f.json"
+ ],
+ "prior_files_sha256": {
+  "RETAKE_BOARD_v01.json": "19f6f9c1faad96e247b694fc40d7c7a8f71ddec173e74d024e1f27adbf92be58",
+  "RETAKE_BOARD_v02.json": "ce0e8461dbfb70453463a9a94530d6ca39a0cc64301fae675cf4f6c2b44af77c",
+  "RETAKE_BOARD_v03_row63.json": "aa6bfc994f623b39b4ef412bc150c3d15b2fd31fead4830260cbd7003fe19ac7",
+  "RETAKE_BOARD_v03_row63.md": "17b28063b69ea18b75dea16dc4c128ccd8e99c89f4e41346d61ff6802f6453a4",
+  "RETAKE_BOARD_v04_row63.json": "715fc3b33e2719a9f1e11f0aeabc7810a0381416a76c2f4b1688979087ebefc0",
+  "RETAKE_BOARD_v04_row63.md": "509b2a6112cf295cd1778c735cbc6f779b5dc3d63f8bd98d1f687577bd4bfae8",
+  "_build_retake_board_v04.py": "1c14ea6a790711e4036d6cb333c483c4ca8eae56bb44ac5c8a06c842be655237",
+  "_mint_flow_v01_retake3.py": "f5dddaebb11c3cb9e136b404d7481f89c76f94d522b3aa8c9fcf1657b250ff79",
+  "_mint_flow_v01_retake4.py": "6ef7bfa2780f05d7618deb901f9c37f7baef83a5d34b7a33c96b385ae1fb4e9c",
+  "test_mint_flow_v01_retake3.py": "86eec46c0d28c58620bfa628752fe46648367c144aa0dfce25ffef32bb93847e",
+  "test_mint_flow_v01_retake4.py": "33778490093bf171ca7325b8e20b7bff7258d9af5746c0d8c4c153946646ff55"
+ },
+ "refused_artefacts": {
+  "take_4": {
+   "still_sha256": "7fc5f54e453523f17c6e7fde01312c001bb1f05781f30cfdb88478c852bce1c8",
+   "still_receipt_sha256": "f2e9d3385be11890e5f32282e77a038ca2869d10a271d6fa2f8b8158ad841bc3",
+   "board_sha256": "aa6bfc994f623b39b4ef412bc150c3d15b2fd31fead4830260cbd7003fe19ac7",
+   "reservation": "HOS013_ROW63_T4"
+  },
+  "take_5": {
+   "still_sha256": "919598203ac9e44e031b915b26ed51d3fb4b2431075efe0faf88864d2c0837d0",
+   "still_receipt_sha256": "e2fedc0cd0fb8538c9d729c6afbe1d37b1e33b1703bbb7509a18a6cd281cd317",
+   "board_sha256": "715fc3b33e2719a9f1e11f0aeabc7810a0381416a76c2f4b1688979087ebefc0",
+   "reservation": "HOS013_ROW63_T5"
+  }
+ },
+ "floor": 3000,
+ "hard_cap_credits": 24,
+ "route": {
+  "option": "B1",
+  "model": "Omni 1.2 Flash",
+  "resolution": "720p",
+  "clip_s": 8,
+  "count": 1,
+  "aspect": "16:9",
+  "mode": "Frames: start frame = PASSed t6 still, End empty",
+  "allow_omni_1_2": true,
+  "audio": "stripped from delivered copy",
+  "credits_hard_cap": 24,
+  "style_uat": "First-use style UAT against part 06 KEEP plates",
+  "ruling": "J4517_POST_CUTOFF_CHIEF_RULING.md (Chief gemini, 8 Dec 2026)"
+ },
+ "take_5_fail": {
+  "still_sha256": "919598203ac9e44e031b915b26ed51d3fb4b2431075efe0faf88864d2c0837d0",
+  "review": "jobs/reviews/J5147/REVIEW.md",
+  "chief": "jobs/reviews/J5148/CHIEF_DECISION.md",
+  "items_failed": [
+   2,
+   4
+  ],
+  "items_passed": [
+   1,
+   3,
+   5,
+   6,
+   7,
+   8
+  ],
+  "item_2": "green cover swells into a rounded raised hump or lip under the gutter at the spine foot (about x 290-410, y 525-560)",
+  "item_4": "nearest gaps left 43 px (green cover) and right ~21 px (spectacle temple), need 115; top 320 px and bottom 131 px pass"
+ },
+ "changes_from_v04": [
+  "Item 4: 'Close on a mahogany desk' replaced by a medium-wide view stepped well back; the three props are smaller and grouped compactly inside the middle two thirds of the width (aim 60-75%) with broad bare wood on all four sides; spectacle arms folded, well clear of the right edge. Video prompt keeps the group centred. Numeric gate unchanged; acceptance now names the arms and records group width.",
+  "Item 2: slightly higher three-quarter angle looking down onto the desk, plus flat-binding wording: one continuous straight-edged flat board flush on the wood across its whole width including beneath the crease; no raised arch, hollow spine tunnel, rounded hump or lip, kink, buckle, fold or lifted ledge at the spine foot; page blocks rest directly on it. Video prompt and motion item 3 add 'hump'.",
+  "Light now named as from the upper left (was 'from the left').",
+  "Items 1, 3, 5, 6, 7 kept word for word in substance; style_ref stays none; item 7 adds that the wider view must not bring in lifelike detail.",
+  "Item 8 and the runner list refuse take-4 and take-5 artefacts (refused_artefacts).",
+  "Take, filenames, archive, state dir and reservation moved to take 6. Option B1 route unchanged."
+ ],
+ "row": {
+  "n": 63,
+  "row_id": "P6:06a_origin_fifth_edition",
+  "plate_board": "parts/part-06_plates_v02.json",
+  "film_window_s": [
+   485.64,
+   490.6
+  ],
+  "use_s": 4.96,
+  "aspect": "16:9",
+  "current_plan_window": {
+   "file": "PICTURE_PLAN_v03f.json",
+   "film_window_s": [
+    485.56,
+    490.72
+   ],
+   "source_s": [
+    0.0,
+    5.16
+   ],
+   "review_tail_s": [
+    5.16,
+    8.0
+   ]
+  },
+  "vo_locked": "And one more thing. Survival of the fittest wasn't Darwin's phrase.",
+  "prompt_locked_v02_sha256": "0af2042db66717b084e230962bd5a603b56a9d3123b6328f08c9b8e2d492fd75",
+  "v04_prompt_sha256": {
+   "still": "a0b1ed052bc798119d4efe9ecfee2fbbf55562d1e9b89d957db3a8c53af57209",
+   "video": "52e6c049b2b69c74279a74d83f13b2b31dfdae0b256e1bb792ad866589f38e01"
+  },
+  "editorial_change": "The locked shot says the book opens. Here it is already open, as the Chief's ruling asks; the line does not need the opening.",
+  "known_risk": "Stepping back shows more wall, window and desk: more room for clutter, wood grain or a lifelike look to creep in, and the props carry less detail, so the style item still gates. A higher angle may flatten the V-crease; the crease must still read darker than the paper. An open gutter at frame 0 is where takes 1 and 2 went gold.",
+  "still": {
+   "file": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/04_Generated-Clips/part06/refs/v01_flow_stills/P06_06a_origin_fifth_edition_t6.png",
+   "exists": false,
+   "reuse_earlier_stills": false,
+   "model": "Flow Nano Banana 2 (shown as Nano Banana 2.1)",
+   "credits": 0,
+   "max_stills": 1,
+   "style_ref": "none: send the still prompt with no image style reference",
+   "prompt": "Premium Animistry-class 3D cartoon, in the chunky, rounded, painterly style of a hand-sculpted animated film set: soft simplified shapes, smooth painted surfaces, gently exaggerated proportions, not lifelike. A medium-wide view, stepped well back from a mahogany desk beside a window, seen from a slightly higher three-quarter angle looking down onto the desk top, lit only by cool grey overcast window light from the upper left. The desk top is smooth soft-painted reddish wood with only a faint hint of grain. The wall behind is plain smooth painted plaster in a cool muted tone, with no pattern, panelling, shelves or pictures, and the window has a simple chunky frame. Three small props sit close together as one compact group in the centre of the frame, all inside the middle two thirds of the frame width, with broad empty margins of bare wood to the left, to the right, above and below them. On the left of the group, one thick green cloth-bound book lies open. Its green cloth cover is one continuous, straight-edged flat board lying completely flush on the wood across its whole width, including directly beneath the middle crease: no raised arch, no hollow spine tunnel, no rounded green hump or lip, and no kink, buckle, fold or lifted ledge at the spine foot. Both cream page blocks rest directly on the flat cover and curve smoothly down towards the middle, meeting in a soft, dark grey V-shaped crease in shadow, with nothing lying in the crease. The pages carry faint grey ink texture, too fine to make out. In the middle of the group, with a strip of bare wood between, one folded letter lies flat with loose wavy ink squiggles on its outside. On the right of the group, with bare wood between, one pair of chunky round spectacles with thick stylised wire rims rests on the desk, arms folded, well clear of the right side of the frame. The book, the letter and the spectacles never touch or overlap. Nothing else is on the desk or against the wall: no bottles, inkwells, pens or other books. No hands and no people. No warm, yellow, gold or orange light anywhere, and no light comes from inside the book. Daylight, window light or matte painted ink only. No candle, flame, glow, spark, fireball or lightning. No readable words or numbers anywhere. No Explorer. No Orbit.",
+   "prompt_sha256": "7aa78cba3f3badf23067b160d41d978aada65b52fe1cbaf103a5c2f58dfe6a55",
+   "accept": [
+    "16:9, 1376x768 or larger. Open at full size, at 200% crops and again at 390 px wide.",
+    "Book and gutter (take 5 failed this: a rounded green hump at the spine foot; take 4: a pale slab in the crease): exactly one green book, open. The pages curve smoothly down into one dark, shadowed V-crease with NO strip, slab, ribbon, bar, bookmark, squared tab or insert in or above it. In a 300% crop of the spine foot the green cover is one continuous straight-edged flat board flush on the desk across its whole width, including directly beneath the crease: NO raised arch, hollow spine tunnel, rounded hump or lip, kink, buckle, fold or lifted ledge there or anywhere else, and both page blocks rest on it with no step. No second cover, loose board, crack, tear or lifted page.",
+    "Clean cast: exactly one folded letter and one pair of round spectacles. Bare wood shows between book and letter, and between letter and spectacles; nothing touches, overlaps or is cut by the frame. Nothing else in shot: no ink bottle, inkwell, pen, quill, second book, shelf, frame or ornament.",
+    "Push-in headroom (take 5 failed this: left 43 px, right ~21 px): every edge of the book, letter and spectacles, spectacle arms included, lies at least 115 px from the left and right edges and at least 64 px from the top and bottom (at 1376x768; scale for other sizes), so a centred push-in to 1.20x keeps all three whole. Record the nearest gap on each side and the group's width as a share of the frame (the prompt aims at 60-75%; the margins are the gate).",
+    "Cool grey window light only. No warm patch, bright line, glow or light from the pages. Sample the crease and the paper beside it (record RGB): red minus blue in the crease must be no higher than on the paper, and the crease must be visibly darker than the paper.",
+    "No word, letter or number can be read at 100% or 200% on either page, the cover or the letter.",
+    "House style: cut beside the part 06 KEEP plates (P06_02a_jenkin_study_t1, P06_05_beads_not_paint_t1, P06_06b_spencer_coined_t1, P06_07_key_in_lock_t1) it reads as the same premium 3D cartoon: chunky rounded props, soft simplified surfaces, painterly finish, thick stylised spectacle wire. The wider view must not bring in lifelike detail: FAIL on fine true-to-life wood grain, patterned damask wallpaper or panelling, a thin realistic window frame, or true-to-life book or spectacle proportions. (The KEEP plates' warm light is not copied; only their shapes and finish.) No hand, sleeve, person, candle or lamp.",
+    "The reviewer is not the maker. A separate recorded still PASS pins the take-6 still's sha256. It refuses every take-4 and take-5 artefact (still, receipt, board, reservation; see refused_artefacts). No video submit before it."
+   ]
+  },
+  "video": {
+   "file": "P06_06a_origin_fifth_edition_t6.mp4",
+   "archive": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/04_Generated-Clips/archive_v01_retake5/",
+   "clip_s": 8,
+   "max_takes": 1,
+   "start_frame": "the PASSed t6 still, hash pinned",
+   "prompt": "Premium Animistry-class 3D cartoon with chunky, rounded, painterly shapes and soft simplified surfaces. The camera alone moves: one slow, smooth, gentle push in from a medium-wide, slightly high three-quarter view down onto a mahogany desk in cool grey window light, with no cut, shake or change of direction. The small group of props stays centred, with bare wood around it, from the first frame to the last. The thick green cloth-bound book is already open and lies flat and still for the whole clip. Its cover stays one straight-edged flat board flush on the wood, with no hump, arch or lifted lip at the spine foot; cover, spine and pages never lift, turn, close, bend, fold or change shape, and no page moves. The soft dark grey crease between the pages stays a plain shadow with nothing in it. The folded letter and the round spectacles stay flat, still and separate from the book, whole and fully in view from the first frame to the last. The ink marks stay exactly as they are. No new objects appear. No hands and no people come into view. No warm, yellow or gold light at any time, and no light comes from inside the book. The window light stays steady. Daylight, window light or matte painted ink only. No candle, flame, glow, spark, fireball or lightning. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Explorer. No Orbit.",
+   "prompt_sha256": "2d02fb0d8913dfe9e539d358ebcb39a2677bc104437523561c8b87b0ae154381",
+   "accept": [
+    "Needs a reviewer, not the maker, with demonstrated moving-video input, at native 24 fps, normal speed, whole clip, then again slowed. Frame sheets, players and ffmpeg readings only support it. Without that input: typed capability hold, keep stays false.",
+    "Window: the current plan PICTURE_PLAN_v03f.json uses source 0.00-5.16 s (film 485.56-490.72 s); review 0.00-5.16 s as the use and the rest of the 8 s as the tail. A fault in 5.16-8.00 s is reported to the Chief, not hidden; a fault in 0.00-5.16 s is RETAKE.",
+    "Book: the same single open, flat object in every frame. Cover, spine, crease, page count and outline never lift, hinge, slide, detach, close, split, kink, hump or morph. No page turns. No strip or tab appears in the crease.",
+    "Letter and spectacles: same place on the desk, same shape, whole, separate and visible in every frame, the spectacle arms included, through the end of the push-in. Change on screen may come only from the camera. No new object appears.",
+    "Ink marks hold: they do not fade, crawl, rewrite, or turn into readable text.",
+    "Light: cool grey and steady. No glow or gold in the crease or pages in any frame.",
+    "Camera: one gentle, continuous native push-in, visible in the clip and not a frozen frame, with no jump, reversal, stall or warp. No digital zoom added later (no Ken Burns).",
+    "First-use style UAT (Option B1 is new on this film): the same reviewer compares the clip with the part 06 KEEP plates for look, light and motion; a style, light or motion fail ends the route and goes to the Chief.",
+    "No hand, person or new object. Opens on the PASSed t6 still. 16:9, 1280x720, 24 fps, 8 s, no audio stream in the delivered file (raw download kept untouched).",
+    "Any miss inside the use window is RETAKE. Every pass leaves keep false until the Chief marks it."
+   ]
+  },
+  "keep": false,
+  "generation_authorized": false
+ },
+ "runner": {
+  "file": "_mint_flow_v01_retake5.py",
+  "exists": false,
+  "state_dir": "~/_desk/state/flow/hos013-row63-t6/",
+  "reservation": "HOS013_ROW63_T6",
+  "video_reservation": "HOS013_ROW63_T6_VIDEO"
+ },
+ "style_ref": {
+  "recommendation": "none: send the still prompt with no image style reference",
+  "why": "Every part 06 KEEP plate in the house cartoon style is warm-lit (mean R-B of the whole frame 44.6-69.5), and so is 10_mint_jar_v01.jpg (R-B 46.3, warm gold window light). 10_mint_jar_v01.jpg also carries a patterned damask wall, the likely source of the damask wallpaper that failed take 4 item 7; and the takes made with it (t4) still came out lifelike, so it did not carry the shape language either. It fails the brief's zero warm/gold test and is dropped. The style is now carried by the prompt's own shape-language lines and by the still review against the KEEP plates. Take 5 ran with no image ref and passed the style item (J5147 item 7), so v05 keeps it that way.",
+  "candidates_checked": {
+   "10_mint_jar_v01.jpg": {
+    "sha256": "311fe7b886f391eaabe32aabc0be1b1989e483dd814237c7095e3a118d423720",
+    "mean_rgb": [
+     103.1,
+     81.6,
+     56.8
+    ],
+    "r_minus_b": 46.3,
+    "verdict": "reject: warm gold light, damask wall"
+   },
+   "04_sunny_window_v01.jpg": {
+    "verdict": "reject: sunny (barred by the brief)"
+   },
+   "P06_02a_jenkin_study_t1.png": {
+    "sha256": "a507c30430af964de394864e0b0bbcdae09e466178ec453440e7d9f7871bbc83",
+    "r_minus_b": 46.3,
+    "verdict": "reject as ref: warm; style compare only"
+   },
+   "P06_06b_spencer_coined_t1.png": {
+    "sha256": "e3cb96754dd2f1d55bdb233b34e99c8f6a4accfdf59c08f4d10e0ac69924833c",
+    "r_minus_b": 44.6,
+    "verdict": "reject as ref: warm, candle on desk; style compare only"
+   },
+   "P06_07_key_in_lock_t1.png": {
+    "sha256": "f43eeaf1d56cf5e39a403d95f3e8f5bec70ba34aa6ca04210f2b1c11d5f6a339",
+    "r_minus_b": 58.2,
+    "verdict": "reject as ref: warm, hand; style compare only"
+   },
+   "P06_05_beads_not_paint_t1.png": {
+    "sha256": "29747530169129d1ab4b068c7022bd2a1398b19ae93f0dfc434349bd81eecfa7",
+    "r_minus_b": 69.5,
+    "verdict": "reject as ref: warm sun; style compare only"
+   },
+   "P06_08b_darwin_mendel_synthesis_t1.png": {
+    "sha256": "9cd894331a580684c06fbb9827ce4b387d8b70804dc6fd7261f3736a3b7dc04e",
+    "r_minus_b": 59.7,
+    "verdict": "reject as ref: warm"
+   },
+   "P06_02b_paint_pots_mix_t1.png": {
+    "sha256": "eaabf948be98fe879a42808138cebf74b629286eccba8c3913fec92e07bd8971",
+    "r_minus_b": 0.3,
+    "verdict": "reject as ref: the only cool-lit part 06 still, but it reads semi-lifelike (realistic hands and sleeves, red paint) and its KEEP status was not confirmed here"
+   },
+   "P06_06a_origin_fifth_edition_t1.png": {
+    "sha256": "53c7c7a697aa850218f50232e70d0e5def938bc09b87b2d13e8a7e8badd12589",
+    "r_minus_b": 27.2,
+    "verdict": "reject as ref: failed row-63 take; cracked cover, quill and inkwell clutter, near-legible letter. Right chunky shape language, though: style drift t1 to t4 is cartoon to lifelike"
+   },
+   "P06_06a_origin_fifth_edition_t4.png": {
+    "sha256": "7fc5f54e453523f17c6e7fde01312c001bb1f05781f30cfdb88478c852bce1c8",
+    "r_minus_b": 18.4,
+    "verdict": "reject: the failed take"
+   },
+   "P06_06a_origin_fifth_edition_t5.png": {
+    "sha256": "919598203ac9e44e031b915b26ed51d3fb4b2431075efe0faf88864d2c0837d0",
+    "verdict": "reject: the failed take 5 (spine-foot hump, frame-edge spread); style passed but it is never a ref"
+   }
+  },
+  "chief_choice": "If the Chief wants an image ref anyway, none of the files above meets the zero-warm rule; a new cool-lit ref would need its own approval. The board's prompt hashes do not change either way."
+ },
+ "guards": [
+  "Nothing runs on this board alone: an independent non-author Chief board PASS must name this file's sha256 and the two prompt hashes, and a reviewed take-6 runner (_mint_flow_v01_retake5.py) with its RUNNER_PASS.json must exist before any still mint. The board author (claudecode) cannot give that PASS.",
+  "Stage 1: one Flow Nano Banana 2 still (shown as Nano Banana 2.1), 0 credits, x1, 16:9, no image style ref (see style_ref). The live line must read 'Generating will use 0 credits' and the balance must be the same after. One still only; a failed still goes back to the Chief.",
+  "Stage 2 (Option B1, post-cutoff Chief ruling J4517): one Flow Omni 1.2 Flash take, 720p, 8 s, x1, 16:9, Frames with the PASSed t6 still as start frame only and an empty End, allow_omni_1_2=True, exact pinned video prompt, audio stripped from the delivered copy. Only after the separate still PASS is recorded.",
+  "Hard cap for row 63 take 6: 24 Flow credits in total, £0 cash. No second take, no fallback to Veo 3.1 Lite, no top-up, no overage, no upgrade, no Vertex.",
+  "Read the live balance and the price line straight before Create, under the writer lock, shared ledger (SharedFlowAccounting) and account check. Refuse if the price is not exactly the approved one (0 for the still, 24 for the video), the balance or account cannot be read, or balance minus all open reservations minus the price is under 3,000.",
+  "Set Frames (one start frame, empty End), 16:9, x1, 720p and the exact model, then read them back before Create.",
+  "Send both prompts exactly as pinned. No pass-1 wrapper text ('warm cinematic period light', 'Continuous real camera and subject motion') may be added.",
+  "Uncertain submit (timeout, lost page): never resubmit. Look for the clip in Flow and the ledger first.",
+  "New filenames only (_t6, archive_v01_retake5). Nothing overwritten or deleted; receipt carries hashes, keep false. Reservations HOS013_ROW63_T4 (J5141) and HOS013_ROW63_T5 (J5148) are abandoned and stay so; take 6 needs its own reservation HOS013_ROW63_T6 (video HOS013_ROW63_T6_VIDEO)."
+ ],
+ "runner_update_after_board_pass": [
+  "Add a new _mint_flow_v01_retake5.py (copy of _mint_flow_v01_retake4.py; the old runners stay byte-identical) with: BOARD = RETAKE_BOARD_v05_row63.json and BOARD_SHA = this board's sha256; take = 6; every _t5 filename and state path to _t6 (state dir ~/_desk/state/flow/hos013-row63-t6/); archive archive_v01_retake5/; reservation id HOS013_ROW63_T6 (and HOS013_ROW63_T6_VIDEO), 24 credits; prompt pins = this board's two hashes.",
+  "Style ref: Stage 1 must attach no image ref and refuse if any ref is attached (as retake4).",
+  "Still PASS / FAIL paths read jobs/reviews/<take-6 review job>/STILL_PASS.json pinning take 6, this board and the t6 still sha256; every take-4 and take-5 artefact in refused_artefacts is refused.",
+  "Keep every Option B1 guard of retake4 as is (post-cutoff clock, Omni 1.2 Flash, 720p, allow_omni_1_2, 24-credit price read, floor 3,000, audio strip and ffprobe check, uncertain-submit recovery, abandon path).",
+  "Tests: copy test_mint_flow_v01_retake4.py to a take-6 test, plus refusals for the take-4 and take-5 stills, receipts and boards, both abandoned reservations, and any attached style ref.",
+  "Then a fresh independent non-producer runner review and RUNNER_PASS.json pinning the merged commit, as J4517 section 3 asks, before Stage 1 runs."
+ ]
+}
