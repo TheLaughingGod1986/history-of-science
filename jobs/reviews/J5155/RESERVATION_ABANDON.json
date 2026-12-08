@@ -1,0 +1,16 @@
+{
+  "status": "ABANDON",
+  "kind": "reservation",
+  "row_id": "P6:06a_origin_fifth_edition",
+  "take": 6,
+  "board_sha256": "d1bd2a423d44aa71a6df351653b91fb00047f55b342dbbc0158c4f804e56fd72",
+  "by": "gemini",
+  "job": "J5155",
+  "ref": "jobs/reviews/J5155/CHIEF_DECISION.md",
+  "still_sha256": "06a3fe80246fee3a8f86f9920bc1169f1d8a5d12f0ceb0d39b1185e30513b334",
+  "still_receipt_sha256": "32f7717846259c309e041ee72f7cab242e5278c98b34739c37846d2ce240bc45",
+  "fail_review_job": "J5154",
+  "fail_review_pr": "https://github.com/TheLaughingGod1986/history-of-science/pull/978",
+  "fail_review_merge_sha": "3274c23b",
+  "reason": "Take-6 still 06a3fe80246fee3a8f86f9920bc1169f1d8a5d12f0ceb0d39b1185e30513b334 FAILED independent non-maker review J5154 (claudecode, HOS PR #978 merged 3274c23b) on board item 2 (spine foot not flat: green cover bulges into a rounded green lobe/lip beneath the crease with a dark hollow spine tunnel under the page blocks; items 1 and 3-8 PASS). Zero video Create attempted; releasing unspent 24-credit reservation HOS013_ROW63_T6 and permanently barring take-6 video submit."
+}
