@@ -1,0 +1,146 @@
+{
+  "job": "J5206",
+  "ref_job": "J5205",
+  "parent_job": "J4861",
+  "film": "HOS:013",
+  "rows": [10, 58, 61, 64, 65],
+  "verdict": "BOARD_PASS",
+  "reviewer": "gemini",
+  "reviewer_role": "elected_acting_chief",
+  "board_author": "claudecode",
+  "independent_non_author": true,
+  "reviewed_at_utc": "2026-12-08T16:36:00Z",
+  "pr_merged": 998,
+  "pr_merge_commit": "bd1e280bdc29fefca52b82f6f674ed748b8d09db",
+  "board_json": "02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/RETAKE_BOARD_v08_j4861.json",
+  "board_json_sha256": "9089e17f4ea794d30711e52ec1f9cebef509a8be43be320825927fc22d59b1dd",
+  "board_md": "02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/RETAKE_BOARD_v08_j4861.md",
+  "board_md_sha256": "1b38bc72ca60270527d433863f6cbaf1b40eae60d9e1b78826c183595eb2c0dd",
+  "builder_script": "02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/_build_retake_board_v08.py",
+  "builder_script_sha256": "0fdb29940e78dcf5cdbab5b23aec77221a9778a8b33dce38a042fa8f601960ab",
+  "row_65_prompt_edit_approved": true,
+  "row_65_prompt_edit_ruling": {
+    "verdict": "APPROVED",
+    "old": "a finely cut brass key slides smoothly into an iron lock and turns the bolt cleanly.",
+    "new": "a finely cut brass key, already seated in the keyhole of an iron lock plate on a wooden box, turns slowly and cleanly once.",
+    "reason": "Direct visual inspection of P06_07_key_in_lock_t1.png via read_file confirms the brass key is already seated in the keyhole on the closed wooden box. Aligning the wording to frame 0 eliminates the contradictory 'slides into' instruction that caused take 1's 4.167 s pullout while preserving Short B frame 0 at 0 extra stills/credits."
+  },
+  "row_pins": {
+    "10": {
+      "row_id": "P1:07_darwin_1837_desk",
+      "take": 3,
+      "prompt_locked_sha256": "638eb1b72aaf61432e958ec13f9269a99b04e912574d93c1ef764a3f0e14cb9c",
+      "prompt_v01_retake_sha256": "4ab7cece6feec2a2715f60ead3742172fcf87887c1e50dc566522e531a9a0c66",
+      "prompt_retake_sha256": "cd3a3396ad5a46c18ace559aabff5a3885c235df96d7ed2171b305a9f9832fd5",
+      "start_still": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/04_Generated-Clips/part01/refs/v01_flow_stills/P01_07_darwin_1837_desk_t1.png",
+      "start_still_sha256": "87e61f0eea8705a30bb520f9fe98e44f95e706555de617859151e18b309dde63",
+      "reservation": "HOS013_R10_T3",
+      "reservation_intent": "HOS013_R10_T3_VIDEO",
+      "model": "Omni 1.2 Flash",
+      "credits": 24
+    },
+    "58": {
+      "row_id": "P5:10_darwin_worried_shelf",
+      "take": 2,
+      "prompt_locked_sha256": "34cdafbf1fbc10f375805a8ce08b39c1414e1bc1f9ff6e5f71f5e096ea4add66",
+      "prompt_retake_sha256": "a3c236e1e5c13a21a643372d4d455ab0a2ce1b84d452652b28c9ed636eb498ef",
+      "start_still": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/04_Generated-Clips/part05/refs/v01_flow_stills/P05_10_darwin_worried_shelf_t1.png",
+      "start_still_sha256": "5b07893a3c6475089120d1e6abc4ec238ab7a26a5ce3cbbaaf9bd46ec333ed0a",
+      "reservation": "HOS013_R58_T2",
+      "reservation_intent": "HOS013_R58_T2_VIDEO",
+      "model": "Omni 1.2 Flash",
+      "credits": 24
+    },
+    "61": {
+      "row_id": "P6:04a_mendel_pea_garden",
+      "take": 2,
+      "prompt_locked_sha256": "e8edf935635e18344c9ce9c33bd989b1af15f6512692d6bc3bf8ce0a40d3b737",
+      "prompt_retake_sha256": "3fd30d54bbb5b009ce755febdeade5cbd1de98653ea6f18e6d04ad49a4dabdb5",
+      "start_still": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/04_Generated-Clips/part06/refs/v01_flow_stills/P06_04a_mendel_pea_garden_t1.png",
+      "start_still_sha256": "7e7cd47c1afbdb8a811971d53f0949dd7d578c7658d189d8bd7542f839204920",
+      "reservation": "HOS013_R61_T2",
+      "reservation_intent": "HOS013_R61_T2_VIDEO",
+      "model": "Omni 1.2 Flash",
+      "credits": 24
+    },
+    "64": {
+      "row_id": "P6:06b_spencer_coined",
+      "take": 2,
+      "prompt_locked_sha256": "64ce1c701dbab6d2fdd823baaccc01f49c01c43c0af2d1bb8086356d84ffa0b4",
+      "prompt_retake_sha256": "c7f22b26e88ed0f869a99c99a7dd8f07a4cd75be0f2187200f84bbf337bfb8b9",
+      "start_still": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/04_Generated-Clips/part06/refs/v01_flow_stills/P06_06b_spencer_coined_t1.png",
+      "start_still_sha256": "e3cb96754dd2f1d55bdb233b34e99c8f6a4accfdf59c08f4d10e0ac69924833c",
+      "reservation": "HOS013_R64_T2",
+      "reservation_intent": "HOS013_R64_T2_VIDEO",
+      "model": "Omni 1.2 Flash",
+      "credits": 24
+    },
+    "65": {
+      "row_id": "P6:07_key_in_lock",
+      "take": 2,
+      "short_b_frame_0": true,
+      "prompt_locked_sha256": "9445b2992e7bf066518ab61e65532c8d7b1f9c1d2eb7f771fc21fac1f1190b96",
+      "prompt_retake_sha256": "ca1b1177be862ca108d44413993040cf537673a645c6c0cad80daa8a677f691e",
+      "start_still": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/04_Generated-Clips/part06/refs/v01_flow_stills/P06_07_key_in_lock_t1.png",
+      "start_still_sha256": "f43eeaf1d56cf5e39a403d95f3e8f5bec70ba34aa6ca04210f2b1c11d5f6a339",
+      "reservation": "HOS013_R65_T2",
+      "reservation_intent": "HOS013_R65_T2_VIDEO",
+      "model": "Omni 1.2 Flash",
+      "credits": 24
+    }
+  },
+  "route": {
+    "video_model": "Omni 1.2 Flash",
+    "resolution": "720p",
+    "clip_s": 8,
+    "outputs": "x1",
+    "aspect": "16:9",
+    "mode": "Frames (start frame only, empty End)",
+    "allow_omni_1_2": true,
+    "audio_stripped": true,
+    "stage1_new_stills": 0,
+    "per_row_credits": 24,
+    "total_credits": 120,
+    "hard_cap_credits": 120,
+    "floor_credits": 3000,
+    "style_uat_gate": "J5202"
+  },
+  "confirmed_review_marks": {
+    "J3178": {
+      "KEEP": [56, 57, 59, 60, 62, 66],
+      "RETAKE": [58, 61, 64, 65],
+      "source": "OWB jobs/reviews/J3178/REVIEW.md + Chief claude 5 Dec J4861 ruling"
+    },
+    "J3756": {
+      "KEEP": [3, 24, 28, 47, 54],
+      "RETAKE": [10],
+      "source": "HOS jobs/reviews/J3756/REVIEW.md (PR #936) + Chief claude 6 Dec J4861 ruling"
+    },
+    "recorded_in": "OWB jobs/reviews/J2529/REVIEW_STATE.json",
+    "raw_receipts_keep_false_preserved": true
+  },
+  "generation_authorized": false,
+  "still_mint_authorized": false,
+  "video_mint_authorized": false,
+  "spend": {
+    "gbp": 0,
+    "flow_credits": 0,
+    "create_clicks": 0
+  },
+  "queued_followups": {
+    "runner_build": "J5207",
+    "independent_runner_review": "J5208"
+  },
+  "unchanged_holds": [
+    "J4861 (gated until J5208 RUNNER_PASS and J5202 style-UAT acceptance land on origin/main)",
+    "row 49 (J4513)",
+    "row 63 (J5201 / J5202)",
+    "J2652",
+    "J3760",
+    "locked VO",
+    "PICTURE_PLAN_v03f.json",
+    "RETAKE_BOARD_v01..v07 and their builders",
+    "_mint_flow_v01_pass1.py and _mint_flow_v01_retake1..7.py and their tests",
+    "raw runner receipts (keep: false) and all prior media"
+  ]
+}
