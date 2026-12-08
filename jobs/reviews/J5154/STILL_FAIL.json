@@ -1,0 +1,42 @@
+{
+  "status": "FAIL",
+  "kind": "still",
+  "row_id": "P6:06a_origin_fifth_edition",
+  "take": 6,
+  "board_sha256": "d1bd2a423d44aa71a6df351653b91fb00047f55b342dbbc0158c4f804e56fd72",
+  "still_sha256": "06a3fe80246fee3a8f86f9920bc1169f1d8a5d12f0ceb0d39b1185e30513b334",
+  "sha256": "06a3fe80246fee3a8f86f9920bc1169f1d8a5d12f0ceb0d39b1185e30513b334",
+  "receipt_sha256": "32f7717846259c309e041ee72f7cab242e5278c98b34739c37846d2ce240bc45",
+  "maker": "gemini",
+  "reviewer": "claudecode",
+  "job": "J5154",
+  "ref": "jobs/reviews/J5154/REVIEW.md",
+  "acceptance": {
+    "1": "PASS", "2": "FAIL", "3": "PASS", "4": "PASS",
+    "5": "PASS", "6": "PASS", "7": "PASS", "8": "PASS"
+  },
+  "measurements": {
+    "size_px": [1376, 768],
+    "nearest_gap_px": {"left": 310, "right": 247, "top": 303, "bottom": 242},
+    "required_gap_px": {"left_right": 115, "top_bottom": 64},
+    "bounds_px": {
+      "book_green_cover": {"x": [310, 757], "y_bottom": 491},
+      "book_pages_top_y": 303,
+      "letter": {"x": [699, 934], "y": [398, 525]},
+      "spectacles": {"x": [928, 1128], "y": [428, 525]}
+    },
+    "group_width_share": 0.596,
+    "crease_rgb_mean_x478_490_y395_425": [76.1, 80.3, 81.8], "crease_r_minus_b": -5.8,
+    "paper_left_rgb_mean_x400_440_y345_375": [219.5, 219.5, 207.0], "paper_left_r_minus_b": 12.5,
+    "paper_right_rgb_mean_x600_640_y360_390": [194.3, 195.8, 182.2], "paper_right_r_minus_b": 12.1
+  },
+  "fail_reasons": {
+    "2": "spine foot is not flat: in the 300% crop (x420-560, y400-480) the green cover directly beneath the crease bulges down and out into a rounded green lobe/lip, with a dark hollow (spine tunnel) under the page blocks and a grey ledge where the page blocks step off the cover; the cover line is broken either side of the crease instead of one straight flush board"
+  },
+  "refused_artefacts": {
+    "take4": {"still": "7fc5f54e453523f17c6e7fde01312c001bb1f05781f30cfdb88478c852bce1c8", "receipt": "f2e9d3385be11890e5f32282e77a038ca2869d10a271d6fa2f8b8158ad841bc3", "board": "aa6bfc994f623b39b4ef412bc150c3d15b2fd31fead4830260cbd7003fe19ac7", "reservation": "HOS013_ROW63_T4"},
+    "take5": {"still": "919598203ac9e44e031b915b26ed51d3fb4b2431075efe0faf88864d2c0837d0", "receipt": "e2fedc0cd0fb8538c9d729c6afbe1d37b1e33b1703bbb7509a18a6cd281cd317", "board": "715fc3b33e2719a9f1e11f0aeabc7810a0381416a76c2f4b1688979087ebefc0", "reservation": "HOS013_ROW63_T5"}
+  },
+  "spend": {"gbp": 0, "flow_credits": 0, "create_clicks": 0},
+  "keep": false
+}
