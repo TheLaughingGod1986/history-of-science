@@ -1146,32 +1146,48 @@ console.log(JSON.stringify(out));''' % (json.dumps(cases), script_js)
 
         Each case lists buttons {text, label, imgs, hidden, none, disabled, ariaDisabled, inside}
         and selected radios {text, disabled}. `inside` is an ancestor selector the
-        button sits in (gallery tile, overlay pane or dialog)."""
+        button sits in (gallery tile, overlay pane or dialog). J5183: any node may carry
+        {tag, cls, children}; `bar` is the children of a div.ingredient-bar-container
+        (`bar_cls` overrides its class, `bar_inside` puts it in a gallery/overlay)."""
         import shutil
         node = shutil.which('node')
         if not node:
             self.skipTest('node not installed')
         harness = r"""
-const SCOPE=['flow-image-tile','flow-tile-container','flow-grid-tile-container','.cdk-overlay-pane','[role="dialog"]'];
-const mk=(b)=>{const imgs=[...Array(b.imgs||0)].map((_,i)=>({src:'blob:img'+i,currentSrc:'blob:img'+i}));
- return {innerText:b.text||'',disabled:!!b.disabled,
-  attrs:{'aria-label':b.label===undefined?null:b.label,'aria-disabled':b.ariaDisabled?'true':null},
+const BTN='button,[role="button"]';
+const mk=(b,parent)=>{const own=[...Array(b.imgs||0)].map((_,i)=>({src:'blob:img'+i,currentSrc:'blob:img'+i}));
+ const n={tagName:(b.tag||'button').toUpperCase(),innerText:b.text||'',disabled:!!b.disabled,parentElement:parent||null,
+  attrs:{'aria-label':b.label===undefined?null:b.label,'aria-disabled':b.ariaDisabled?'true':null,role:b.role||null},
+  classList:{contains:c=>(b.cls||'').split(/\s+/).includes(c)},
   style:{visibility:b.hidden?'hidden':'visible',display:b.none?'none':'block'},
   getBoundingClientRect:()=>({width:b.zero?0:40,height:b.zero?0:20}),
-  getAttribute(n){return this.attrs[n]===undefined?null:this.attrs[n];},
-  closest(sel){return b.inside&&sel.split(',').includes(b.inside)?{}:null;},
-  querySelectorAll(q){return q==='img'?imgs:[];}};};
+  getAttribute(k){return this.attrs[k]===undefined?null:this.attrs[k];},
+  matches(q){if(q!==BTN) throw new Error('unmocked matches '+q);return this.tagName==='BUTTON'||this.attrs.role==='button';},
+  closest(sel){for(let e=this;e;e=e.parentElement) if(e.inside&&sel.split(',').includes(e.inside)) return {};return null;},
+  contains(o){for(let e=o;e;e=e.parentElement) if(e===this) return true;return false;},
+  desc(){return this.children.flatMap(c=>[c,...c.desc()]);},
+  querySelectorAll(q){if(q==='img') return [...own,...this.children.flatMap(c=>c.querySelectorAll('img'))];
+   if(q===BTN) return this.desc().filter(e=>e.matches(BTN));
+   throw new Error('unmocked querySelectorAll '+q);},
+  querySelector(q){if(q!=='.chip-container') throw new Error('unmocked querySelector '+q);
+   return this.desc().find(e=>e.classList.contains('chip-container'))||null;}};
+ n.inside=b.inside||null;
+ n.children=(b.children||[]).map(c=>mk(c,n));
+ return n;};
 global.getComputedStyle=e=>e.style;
 global.window={innerHeight:900};
 const CASES=%s;const ARG=%s;const out=[];
 for(const c of CASES){
- const buttons=(c.buttons||[]).map(mk);
- const radios=(c.selected||[{text:'crop_free Frames'}]).map(mk);
- const pill=mk({text:'Video crop_16_9 x1 720p',label:'Settings trigger'});
+ const roots=(c.buttons||[]).map(b=>mk(b,null));
+ if(c.bar) roots.push(mk({tag:'div',cls:c.bar_cls===undefined?'ingredient-bar-container':c.bar_cls,
+   inside:c.bar_inside,children:c.bar},null));
+ const buttons=roots.flatMap(r=>[r,...r.desc()]).filter(e=>e.matches(BTN));
+ const radios=(c.selected||[{text:'crop_free Frames'}]).map(b=>mk(b,null));
+ const pill=mk({text:'Video crop_16_9 x1 720p',label:'Settings trigger'},null);
  global.document={querySelectorAll:q=>{
   if(q.startsWith('[aria-selected')) return radios;
   if(q.startsWith('button[aria-label="Settings trigger"]')) return [pill];
-  if(q==='button,[role="button"]') return buttons;
+  if(q===BTN) return buttons;
   return [];}};
  out.push((%s)(ARG));
 }
@@ -1180,14 +1196,25 @@ console.log(JSON.stringify(out));""" % (json.dumps(cases), json.dumps(arg), scri
         return json.loads(res)
 
     LIVE_END = {'text': 'End'}  # live Flow: <button class="empty-chip"> End </button>, aria-label null
+    # J5183: live populated composer (J5180 CDP 9222, jobs/reviews/J5183/J5180-dom-evidence.json).
+    SWAP = {'text': 'swap_horiz', 'label': 'Swap first and last frames'}
+    LIVE_CHIP = {'text': 'cancel', 'label': 'Image ingredient', 'cls': 'chip-container', 'imgs': 1}
+    LIVE_EMPTY_END = {'text': ' End ', 'cls': 'empty-chip'}
+
+    @staticmethod
+    def slot(button, **div):
+        return dict({'tag': 'div', 'cls': 'frame-trigger', 'children': [button]}, **div)
+
+    def live_bar(self, start=None, swap=None, end=None):
+        return [self.slot(start or self.LIVE_CHIP), swap or self.SWAP, self.slot(end or self.LIVE_EMPTY_END)]
 
     def test_frames_probe_matches_live_unlabelled_start_end_chips_in_real_javascript(self):
         end = self.LIVE_END
-        swap = {'text': 'swap_horiz', 'label': 'Swap first and last frames'}
         cases = [
             # live empty composer (J5135 CDP 9222 probe): start not yet filled, End empty
-            {'buttons': [{'text': ' Start '}, {'text': ' End '}, swap]},
-            {'buttons': [{'text': 'Start', 'imgs': 1}, end, swap]},                 # filled, text only
+            {'bar': [self.slot({'text': ' Start ', 'cls': 'empty-chip'}), self.SWAP,
+                     self.slot({'text': ' End ', 'cls': 'empty-chip'})]},
+            {'bar': [self.slot({'text': 'Start', 'imgs': 1}), self.SWAP, self.slot(end)]},  # filled, text only
             {'buttons': [{'text': '', 'label': 'Start', 'imgs': 1}, end]},          # filled, aria-label
             {'buttons': [{'text': 'Start', 'imgs': 1}, {'text': 'End', 'label': 'End'}]},
         ]
@@ -1253,6 +1280,78 @@ console.log(JSON.stringify(out));""" % (json.dumps(cases), json.dumps(arg), scri
         self.assertEqual(out[2:6], [None, None, None, None])
         self.assertEqual(out[6], ['blob:img0'])
         self.assertIsNone(out[7])
+
+    def test_j5183_live_populated_start_chip_passes_frames_and_attached(self):
+        """The exact J5180 live DOM: chip-container Start + swap + empty-chip End."""
+        live = {'bar': self.live_bar()}
+        self.assertEqual(self.slot_dom(t4.FRAMES_JS, [live])[0],
+                         {'frames': True, 'resolution': ['720p'], 'start': True, 'end_empty': True})
+        self.assertEqual(self.slot_dom(t4.ATTACHED_JS, [live], arg='video'), [['blob:img0']])
+        # gallery/overlay/dialog look-alike chips elsewhere are ignored, the composer still counts once
+        for inside in ('flow-image-tile', 'flow-tile-container', 'flow-grid-tile-container',
+                       '.cdk-overlay-pane', '[role="dialog"]'):
+            with self.subTest(inside=inside):
+                case = {'bar': self.live_bar(),
+                        'buttons': [dict(self.LIVE_CHIP, inside=inside), dict(self.SWAP, inside=inside),
+                                    dict(self.LIVE_EMPTY_END, inside=inside, imgs=1)]}
+                t4.frame_settings(self.slot_dom(t4.FRAMES_JS, [case])[0])
+                self.assertEqual(self.slot_dom(t4.ATTACHED_JS, [case], arg='video'), [['blob:img0']])
+
+    def test_j5183_populated_bar_refuses_every_ambiguity(self):
+        chip, end, swap = self.LIVE_CHIP, self.LIVE_EMPTY_END, self.SWAP
+        bar = self.live_bar
+        cases = {
+            'end_populated': {'bar': bar(end=chip)},
+            'end_empty_chip_with_img': {'bar': bar(end=dict(end, imgs=1))},
+            'end_img_outside_button': {'bar': [self.slot(chip), swap, self.slot(end, imgs=1)]},
+            'end_slot_extra_chip': {'bar': [self.slot(chip), swap,
+                                            dict(self.slot(end), children=[end, dict(chip, imgs=0)])]},
+            'both_populated': {'bar': bar(start=chip, end=dict(chip))},
+            'swapped_into_end': {'bar': bar(start={'text': ' Start ', 'cls': 'empty-chip'}, end=chip)},
+            'start_empty': {'bar': bar(start={'text': ' Start ', 'cls': 'empty-chip'})},
+            'start_empty_chip_with_img': {'bar': bar(start={'text': 'Start', 'cls': 'empty-chip', 'imgs': 1})},
+            'start_chip_no_img': {'bar': bar(start=dict(chip, imgs=0))},
+            'start_two_imgs': {'bar': bar(start=dict(chip, imgs=2))},
+            'start_img_outside_button': {'bar': [self.slot(chip, imgs=1), swap, self.slot(end)]},
+            'start_two_buttons': {'bar': [dict(self.slot(chip), children=[chip, dict(chip)]), swap, self.slot(end)]},
+            'start_unknown_label': {'bar': bar(start=dict(chip, label='Image'))},
+            'start_chip_wrong_class': {'bar': bar(start=dict(chip, cls='other'))},
+            'start_disabled': {'bar': bar(start=dict(chip, disabled=True))},
+            'start_aria_disabled': {'bar': bar(start=dict(chip, ariaDisabled=True))},
+            'end_disabled': {'bar': bar(end=dict(end, disabled=True))},
+            'swap_disabled': {'bar': bar(swap=dict(swap, disabled=True))},
+            'swap_missing': {'bar': [self.slot(chip), self.slot(end)]},
+            'swap_missing_chip_only': {'buttons': [chip, end]},
+            'swap_duplicated': {'bar': bar(), 'buttons': [dict(swap)]},
+            'swap_duplicated_in_bar': {'bar': [self.slot(chip), swap, dict(swap), self.slot(end)]},
+            'swap_wrong_position': {'bar': [swap, self.slot(chip), self.slot(end)]},
+            'bar_extra_child': {'bar': bar() + [self.slot({'text': 'More'})]},
+            'bar_wrong_class': {'bar': bar(), 'bar_cls': 'something-else'},
+            'bar_in_gallery': {'bar': bar(), 'bar_inside': 'flow-image-tile'},
+            'bar_in_dialog': {'bar': bar(), 'bar_inside': '[role="dialog"]'},
+            'stray_composer_chip': {'bar': bar(), 'buttons': [dict(chip)]},
+            'stray_composer_start': {'bar': bar(), 'buttons': [{'text': 'Start', 'imgs': 1}]},
+            'stray_composer_end': {'bar': bar(), 'buttons': [{'text': 'End'}]},
+        }
+        frames = self.slot_dom(t4.FRAMES_JS, list(cases.values()))
+        attached = self.slot_dom(t4.ATTACHED_JS, list(cases.values()), arg='video')
+        for name, f, a in zip(cases, frames, attached):
+            with self.subTest(case=name):
+                with self.assertRaises(t4.GuardError):
+                    t4.frame_settings(f)
+                self.assertIsNone(a)
+        # A CSS-hidden extra child does not count: the visible bar is still exactly three.
+        hidden = {'bar': bar() + [self.slot({'text': 'More'}, hidden=True)]}
+        t4.frame_settings(self.slot_dom(t4.FRAMES_JS, [hidden])[0])
+
+    def test_j5183_attached_video_requires_empty_end_in_labelled_form(self):
+        out = self.slot_dom(t4.ATTACHED_JS, [
+            {'buttons': [{'text': 'Start', 'imgs': 1}, {'text': 'End', 'imgs': 1}]},
+            {'buttons': [{'text': 'Start', 'imgs': 1}]},
+            {'buttons': [{'text': 'Start', 'imgs': 2}, self.LIVE_END]},
+            {'buttons': [{'text': 'Start', 'imgs': 1}, self.LIVE_END]},
+        ], arg='video')
+        self.assertEqual(out, [None, None, None, ['blob:img0']])
 
     def test_retake3_imports_time_once(self):
         self.assertEqual((HERE / '_mint_flow_v01_retake6.py').read_text().count('\nimport time\n'), 1)
