@@ -1,0 +1,33 @@
+{
+ "job": "J5249",
+ "applied": "HOS:008:P05:13_rods_spread:J2241:t1",
+ "event_kind": "posted",
+ "evidence": {
+  "authority": "Chief ruling (claude) 2026-12-09T15:35Z on OWB job J5249; same as J4653 ruling C",
+  "quoted_charge": 100,
+  "quoted_ui": "Generating will use 100 credits",
+  "spend_already_exported": true,
+  "spend_export_id": "flow:spend:HOS:008:P05:13_rods_spread:J2241:t1",
+  "variance": "Posted as an ordinary charge at the quoted 100 credits. Flow showed 'Sorry, this video failed to generate' (J2241) and the balance stayed 12690 -> 12690, so this may have been a failed generation with no charge. Counting it as spent only understates credit left. J4659 stays open: if it proves no charge, it reverses this entry then.",
+  "follow_up": "J4659",
+  "job": "J5249"
+ },
+ "unposted_before": 100,
+ "unposted_after": 0,
+ "liability_before": 100,
+ "liability_after": 0,
+ "pending": false,
+ "target_after": {
+  "reservation": "J2241",
+  "amount": 100,
+  "status": "CHARGED",
+  "posted": true
+ },
+ "all_other_charges_and_reservations_unchanged": true,
+ "account_before_sha256": "b8edeb51bd64f84aba73b33425742c1c19c0f0065b1a91d3fadbeaa026d99d66",
+ "account_after_sha256": "b50ed1eaf14361e51d3effcd888c263b5f234025a4c3103ea7d96fe41fb00843",
+ "spend_sha256": "90264edda6399893ee6bd29e7c095788b607ae4fcf38ac5848f2c3d6c4ef7c7c",
+ "runner_sha256": "aa1a51166be7b09e5a9a5034741a1e98438e755ba5375d28f1394fc07202d1ec",
+ "spend_exports_added": 0,
+ "remaining_unposted": []
+}
