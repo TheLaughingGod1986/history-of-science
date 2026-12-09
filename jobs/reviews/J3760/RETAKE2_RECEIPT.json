@@ -14,16 +14,16 @@
   "gbp": 0,
   "archive": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/04_Generated-Clips/archive_v01_retake2",
   "keep": false,
-  "review": "J4508 Chief ruling: row 63 RETAKE; row 49 editorial deviation accepted, HOLD for independent continuous-motion review. Both keep false.",
+  "review": "J4508 Chief ruling: row 63 RETAKE (keep false). Row 49: J4513 Chief KEEP 0.00-5.36 s (jobs/reviews/J4513/CHIEF_DECISION.md), recorded by J5230. Top-level keep stays false because row 63 is not kept.",
   "rows": [
     {
       "row_id": "P4:12_lyell_hooker_bundle",
       "take": 3,
       "use_s": 5.36,
-      "status": "HOLD",
+      "status": "KEEP",
       "file_state": "GENERATED",
-      "review": "J4508: walking beside steps accepted; independent moving_video_input review required before KEEP.",
-      "keep": false,
+      "review": "J4513 Chief ruling (claude, 9 Dec 2026): KEEP for used window 0.00-5.36 s; decision jobs/reviews/J4513/CHIEF_DECISION.md (HOS PR #1004), evidence jobs/reviews/J4513/REVIEW.md (HOS PR #1003). Earlier: J4508 walking beside steps accepted. Recorded by J5230; media unchanged.",
+      "keep": true,
       "flow_model": "Veo 3.1 - Quality",
       "prompt_sha256": "b80f34a68cad9496e2b6d9ade8baa64826a89a99ffa49c0666b3602ba5aad250",
       "start_still": {
@@ -37,7 +37,12 @@
       "sha256": "b0b6c361d4e93b956097e929d2f2a8111848eba00348cc60dd58b6a661cf1962",
       "sha256_verified": true,
       "technical_ok": true,
-      "duration_s": 8.0
+      "duration_s": 8.0,
+      "keep_window_s": [
+        0.0,
+        5.36
+      ],
+      "keep_ref": "jobs/reviews/J4513/CHIEF_DECISION.md"
     },
     {
       "row_id": "P6:06a_origin_fifth_edition",
