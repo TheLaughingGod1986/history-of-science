@@ -38,9 +38,12 @@ FLOW_HELPER = ROOT / '04_Audio/tools/orbit_flow_veo_ui.py'
 DEPS = [Path(__file__).resolve(), HERE / 'prepare_hybrid_v01.py', BASE, FLOW_HELPER,
         ROOT / '04_Audio/tools/orbit_gemini_veo.py', ROOT / '04_Audio/tools/orbit_voice.py', SCOPE]
 
-# Selected overlay controls are authoritative for both models. Lite never gets
-# an inferred 720p default: if its UI exposes no selected 720p control, refuse.
-# Omni's adapter uses a zero-based Length slider offset from its pinned 3s min.
+# Selected overlay controls are authoritative for both models. Omni 1.2 Flash
+# always requires a selected 720p overlay radio. On post-5-Dec Flow, Veo 3.1 - Lite
+# renders no 360p/720p radio in its Settings overlay; it accepts an unambiguous
+# 720p token on the single visible Settings trigger button only when no non-720p
+# resolution control is visible. Omni's adapter uses a zero-based Length slider
+# offset from its pinned 3s min.
 _SELECTED = '\'[aria-selected="true"],[aria-checked="true"],[aria-pressed="true"],select option:checked\')]\n    .filter(visible).map(text);'
 require(base.CREATE_EVIDENCE_JS.count(_SELECTED) == 1, 'pass-1 evidence probe changed; re-review')
 EVIDENCE_JS = base.CREATE_EVIDENCE_JS.replace(
@@ -57,8 +60,24 @@ EVIDENCE_JS = base.CREATE_EVIDENCE_JS.replace(
     return {value: Number(s.value), min: Number(s.min), max: Number(s.max), raw: [s.min, s.max, s.value], disabled, displayed_s, labels};
   });
   const resolution = unique(selected.filter(t => /^\d+p$/.test(t)));
+  const inGallery = e => typeof e.closest === 'function' && !!e.closest('flow-image-tile,flow-tile-container,flow-grid-tile-container');
+  const resRadios = [...document.querySelectorAll('[role="radio"],[role="tab"],[role="menuitemradio"]')]
+    .filter(visible).filter(e => !inGallery(e) && (e.getAttribute('aria-label') || '').trim() !== 'Settings trigger');
+  const resButtons = allButtons
+    .filter(e => !inGallery(e) && (e.getAttribute('aria-label') || '').trim() !== 'Settings trigger');
+  const resolution_controls = unique([
+    ...resButtons.map(text).filter(t => /^\d+p$/.test(t)),
+    ...resRadios.flatMap(e => [...text(e).matchAll(/\b(\d+p)\b/g)].map(m => m[1]))
+  ]);
+  const triggers = allButtons.filter(e =>
+    (e.getAttribute('aria-label') || '').trim() === 'Settings trigger' &&
+    !e.disabled && e.getAttribute('aria-disabled') !== 'true'
+  );
+  const trigger_resolution = triggers.length === 1
+    ? unique([...(triggers[0].innerText || '').matchAll(/\b(\d+p)\b/g)].map(m => m[1]))
+    : (triggers.length > 1 ? ['AMBIGUOUS'] : []);
   const body = document.body.innerText;"""
-).replace('    accounts, prices, balances,', '    resolution, omni_lengths, accounts, prices, balances,'
+).replace('    accounts, prices, balances,', '    resolution, resolution_controls, trigger_resolution, omni_lengths, accounts, prices, balances,'
 ).replace(
     # J5134 defect 3 (as retake7 VIDEO_EVIDENCE_JS): a disabled checked control is not selected.
     _SELECTED, _SELECTED.replace('.filter(visible).map(text);',
@@ -155,12 +174,13 @@ def validate_ui(raw, row, *, balance=None, entitlement=None):
         require(balance is None or balance == entitlement['balance'], 'live Flow balance is missing or ambiguous')
         balance = entitlement['balance']
     expected = dict(host='flow.google.com', models=[row['model']], outputs=['x1'],
-                    aspects=['16:9'], resolution=['720p'],
+                    aspects=['16:9'],
                     prices=[f"Generating will use {row['max_credits']} credits"], create_count=1)
     if entitlement is None:
         expected['ultra'] = True
     require(all(raw.get(k) == v for k, v in expected.items()), 'live model/price/settings differ or are ambiguous')
     if row['model'] == 'Omni 1.2 Flash':
+        require(raw.get('resolution') == ['720p'], 'Omni 1.2 Flash requires selected 720p resolution control')
         lengths = raw.get('omni_lengths')
         require(isinstance(lengths, list) and len(lengths) == 1, 'one Omni Length slider required')
         length = lengths[0]
@@ -172,6 +192,17 @@ def validate_ui(raw, row, *, balance=None, entitlement=None):
                 'Omni slider and displayed duration must both prove 8 seconds')
         require(raw.get('durations') in ([], ['8s']), 'conflicting duration chip')
     else:
+        require(row['model'] == 'Veo 3.1 - Lite', 'unsupported video model')
+        res = raw.get('resolution')
+        if res != ['720p']:
+            res_controls = raw['resolution_controls'] if 'resolution_controls' in raw else []
+            require(
+                res == []
+                and raw.get('trigger_resolution') == ['720p']
+                and isinstance(res_controls, list)
+                and all(isinstance(c, str) and c == '720p' for c in res_controls),
+                'Veo 3.1 - Lite requires selected 720p or unambiguous 720p Settings trigger with no non-720p resolution control',
+            )
         require(raw.get('durations') == ['8s'] and raw.get('omni_lengths') == [],
                 'one Veo 8s chip and no Omni slider required')
     balances = base._resolve_evidence_balances(raw, balance)
