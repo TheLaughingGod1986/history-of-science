@@ -1,0 +1,399 @@
+{
+  "kind": "references",
+  "status": "PASS",
+  "reviewer": "claudecode",
+  "authority": "independent_non_producer_worker_review",
+  "ref": "J5269",
+  "film": "HOS:011",
+  "reviewed_at": "2026-12-09T21:45:00Z",
+  "references_sha256": "3066d59c97e14281027e6b936495014bbf3cf4e691e0591cb6419c6d7dadaf4d",
+  "manifest_path": "02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/START_REFERENCES_REMAINING_v01.json",
+  "producer": {
+    "job": "J5268",
+    "agent": "gemini",
+    "pr": 1018,
+    "head_commit": "e889fc6e52049b67225ab9e36341caea7103e340"
+  },
+  "rows": [
+    "P1:02a",
+    "P1:03a",
+    "P1:03b",
+    "P1:04a",
+    "P1:05a",
+    "P1:05b",
+    "P1:06a",
+    "P1:07b",
+    "P1:08a",
+    "P1:08b",
+    "P1:09a",
+    "P1:09c",
+    "P2:02a",
+    "P2:02b",
+    "P2:04b",
+    "P2:05b",
+    "P2:06a",
+    "P2:07a",
+    "P2:08a",
+    "P2:09a",
+    "P2:10a",
+    "P3:02a",
+    "P3:03b",
+    "P3:04a",
+    "P3:04b",
+    "P3:05a",
+    "P3:06a",
+    "P3:06b",
+    "P3:08a",
+    "P3:08b",
+    "P3:10a",
+    "P4:02b",
+    "P4:03b",
+    "P4:04a",
+    "P4:04b",
+    "P4:05a",
+    "P4:05b",
+    "P4:07a",
+    "P4:07b",
+    "P4:08a",
+    "P4:09a",
+    "P4:09b",
+    "P5:02a",
+    "P5:02b",
+    "P5:03b",
+    "P5:05a",
+    "P5:05b",
+    "P5:06b",
+    "P5:07b",
+    "P5:08a",
+    "P5:09a",
+    "P5:10a",
+    "P5:11a",
+    "P5:11b",
+    "P5:13b",
+    "P5:14b",
+    "P5:15a",
+    "P5:16b_closing_watch_and_globe"
+  ],
+  "row_references": {
+    "P1:02a": {
+      "path": "04_Generated-Clips/_start_frames_remaining_v01/P1_02a_t1.png",
+      "sha256": "e8194eb86fe239ab57ae8589b47658c96e9ba2b703e95355f30eb5a21b5649e4",
+      "dimensions": "1376x768"
+    },
+    "P1:03a": {
+      "path": "04_Generated-Clips/_start_frames_remaining_v01/P1_03a_t1.png",
+      "sha256": "00d6f8b6e23b26b491690aafd188c765c0e11f5ad30fcf98ade6f08bd13343c8",
+      "dimensions": "1376x768"
+    },
+    "P1:03b": {
+      "path": "04_Generated-Clips/_start_frames_remaining_v01/P1_03b_t1.png",
+      "sha256": "921d00ce820ee6424719f8b237765575fc12b3458a925988ea1c207143efb798",
+      "dimensions": "1376x768"
+    },
+    "P1:04a": {
+      "path": "04_Generated-Clips/_start_frames_remaining_v01/P1_04a_t1.png",
+      "sha256": "dadac2f5b89db4893aaa23e23d0f8e1ab463cf6a615cb304b310097969897e58",
+      "dimensions": "1376x768"
+    },
+    "P1:05a": {
+      "path": "04_Generated-Clips/_start_frames_remaining_v01/P1_05a_t1.png",
+      "sha256": "38193e6f06048ff76b0895d2955af653ad970352c539df6d1285d4fae128394d",
+      "dimensions": "1376x768"
+    },
+    "P1:05b": {
+      "path": "04_Generated-Clips/_start_frames_remaining_v01/P1_05b_t1.png",
+      "sha256": "2c0963b6ce2c4e12919a4eb1ac8c1a8b606ea0c4f1800837ddaa9fbda2a89fdc",
+      "dimensions": "1376x768"
+    },
+    "P1:06a": {
+      "path": "04_Generated-Clips/_start_frames_remaining_v01/P1_06a_t1.png",
+      "sha256": "2e6e8c119ae4f24c7d6a94709bbc87c2f3514d34392ab0e4c0898791fe0808a2",
+      "dimensions": "1376x768"
+    },
+    "P1:07b": {
+      "path": "04_Generated-Clips/_start_frames_remaining_v01/P1_07b_t1.png",
+      "sha256": "10d3b68bb619041fbf9f09ced63c3ebb8429fec495f530e92df583a5601c30d8",
+      "dimensions": "1376x768"
+    },
+    "P1:08a": {
+      "path": "04_Generated-Clips/_start_frames_remaining_v01/P1_08a_t1.png",
+      "sha256": "2ce8ce6c1a5b214a320dc9b61618a6cd8f6590a7294d6091bf9e5f8b7b25101c",
+      "dimensions": "1376x768"
+    },
+    "P1:08b": {
+      "path": "04_Generated-Clips/_start_frames_remaining_v01/P1_08b_t1.png",
+      "sha256": "8e5bcd25e5b35768f92f2e0b25c1c73ec7a565b77ae9484d189637659146cfcf",
+      "dimensions": "1376x768"
+    },
+    "P1:09a": {
+      "path": "04_Generated-Clips/_start_frames_remaining_v01/P1_09a_t1.png",
+      "sha256": "7c406490badaf19778bea3c30b7a412e2061ab300bf2a4ce7e2c223ec59c186f",
+      "dimensions": "1376x768"
+    },
+    "P1:09c": {
+      "path": "04_Generated-Clips/_start_frames_remaining_v01/P1_09c_t1.png",
+      "sha256": "1ea84bf5f657461552e522beebea47f3a69206e5674ae05d64cbf4558ea9fa77",
+      "dimensions": "1376x768"
+    },
+    "P2:02a": {
+      "path": "04_Generated-Clips/_start_frames_remaining_v01/P2_02a_t1.png",
+      "sha256": "ba0ff869ba97879d5f30c39b095d1fdc2d1a569ffc7610f9bc2a5573b5d00af8",
+      "dimensions": "1376x768"
+    },
+    "P2:02b": {
+      "path": "04_Generated-Clips/_start_frames_remaining_v01/P2_02b_t1.png",
+      "sha256": "bd4e5eb67277a01eb649c94b00d0415237ce21b7f1dbc04f9580958b95035849",
+      "dimensions": "1376x768"
+    },
+    "P2:04b": {
+      "path": "04_Generated-Clips/_start_frames_remaining_v01/P2_04b_t1.png",
+      "sha256": "d3442aff5aa1659f2ba1832a2bb7f2524062b36fa82e67cae95581c2c167516e",
+      "dimensions": "1376x768"
+    },
+    "P2:05b": {
+      "path": "04_Generated-Clips/_start_frames_remaining_v01/P2_05b_t1.png",
+      "sha256": "619aa77c100a66776674dd8cdf8751f7b075d82539cc10e0452d3782b11b0c37",
+      "dimensions": "1376x768"
+    },
+    "P2:06a": {
+      "path": "04_Generated-Clips/_start_frames_remaining_v01/P2_06a_t1.png",
+      "sha256": "7243b2de878ad36d5a84a4d3373efe133bf416b1f901a24fa3d16b951961fb74",
+      "dimensions": "1376x768"
+    },
+    "P2:07a": {
+      "path": "04_Generated-Clips/_start_frames_remaining_v01/P2_07a_t1.png",
+      "sha256": "7a664aca7c62c00b2e0f195d758d8254306660e426f0e1b413ae55e7d4038266",
+      "dimensions": "1376x768"
+    },
+    "P2:08a": {
+      "path": "04_Generated-Clips/_start_frames_remaining_v01/P2_08a_t1.png",
+      "sha256": "7037ea923925ef6d6a161e81dc85a57dfc73a3a107abec8c97f0229f3e2b0c9c",
+      "dimensions": "1376x768"
+    },
+    "P2:09a": {
+      "path": "04_Generated-Clips/_start_frames_remaining_v01/P2_09a_t1.png",
+      "sha256": "61b3cef5d9616c70d7f3b408a001efbf431f307eeac11bb7ef4db53f271bf412",
+      "dimensions": "1376x768"
+    },
+    "P2:10a": {
+      "path": "04_Generated-Clips/_start_frames_remaining_v01/P2_10a_t1.png",
+      "sha256": "66c24236cb5c97828ec754f2dd89ba92575756c1ec2ca720e031d45282f7c46f",
+      "dimensions": "1376x768"
+    },
+    "P3:02a": {
+      "path": "04_Generated-Clips/_start_frames_remaining_v01/P3_02a_t1.png",
+      "sha256": "ce64339572ffce4007b04d4e09165a679ed5bf4ce6e7bb363d6412acedf3cb2f",
+      "dimensions": "1376x768"
+    },
+    "P3:03b": {
+      "path": "04_Generated-Clips/_start_frames_remaining_v01/P3_03b_t1.png",
+      "sha256": "52a34dc67ce3c7396f26401f111a7de5081008569d6eaac9136e30af7bd4206a",
+      "dimensions": "1376x768"
+    },
+    "P3:04a": {
+      "path": "04_Generated-Clips/_start_frames_remaining_v01/P3_04a_t1.png",
+      "sha256": "e20c9181f0f83a5a7cc52f33b2485ffdfe2b59079e73a49f6f2a6f26f0d06726",
+      "dimensions": "1376x768"
+    },
+    "P3:04b": {
+      "path": "04_Generated-Clips/_start_frames_remaining_v01/P3_04b_t1.png",
+      "sha256": "96aacc960f87466fb37279eaed3e280105fafd04d5aa4cf21a7b1d0007565388",
+      "dimensions": "1376x768"
+    },
+    "P3:05a": {
+      "path": "04_Generated-Clips/_start_frames_remaining_v01/P3_05a_t1.png",
+      "sha256": "5a845612267d5d26dc92d5035b93d6259b1febce07441b3a620793ef367037ef",
+      "dimensions": "1376x768"
+    },
+    "P3:06a": {
+      "path": "04_Generated-Clips/_start_frames_remaining_v01/P3_06a_t1.png",
+      "sha256": "152d43ea9852be140527bf1059699e95dee3d2dbc8060046f8372043a5a0402f",
+      "dimensions": "1376x768"
+    },
+    "P3:06b": {
+      "path": "04_Generated-Clips/_start_frames_remaining_v01/P3_06b_t1.png",
+      "sha256": "ed3451e1376309344a2c3a2a44d567b0fe2eda652b98d362cc53017e5e945bac",
+      "dimensions": "1376x768"
+    },
+    "P3:08a": {
+      "path": "04_Generated-Clips/_start_frames_remaining_v01/P3_08a_t1.png",
+      "sha256": "bb50df928a9dc8d24cf3002e69059f6bfe993c28a6d1166629857323a4457415",
+      "dimensions": "1376x768"
+    },
+    "P3:08b": {
+      "path": "04_Generated-Clips/_start_frames_remaining_v01/P3_08b_t1.png",
+      "sha256": "4c05f1847d3d375db82bfc5baf157b1d8f1c3678d5af9b7fb6230cfabcbd3bc3",
+      "dimensions": "1376x768"
+    },
+    "P3:10a": {
+      "path": "04_Generated-Clips/_start_frames_remaining_v01/P3_10a_t1.png",
+      "sha256": "894ddc0227c7c4709022b9401a9dd183bf58d3fe5f184b816282be911db011a9",
+      "dimensions": "1376x768"
+    },
+    "P4:02b": {
+      "path": "04_Generated-Clips/_start_frames_remaining_v01/P4_02b_t1.png",
+      "sha256": "8f031dab7ddf4fd40b6b7b2692b3812e3e1561ef14a4ecdf3154564a172f6392",
+      "dimensions": "1376x768"
+    },
+    "P4:03b": {
+      "path": "04_Generated-Clips/_start_frames_remaining_v01/P4_03b_t1.png",
+      "sha256": "8d3e4a52a8c39f2065c5f54e9cf835979ec758711352a8c56077475bcc2765e4",
+      "dimensions": "1376x768"
+    },
+    "P4:04a": {
+      "path": "04_Generated-Clips/_start_frames_remaining_v01/P4_04a_t1.png",
+      "sha256": "161c3514977fd8d66e1caf548b7aba4c54a2b995abe00fad46509de648e3d0cf",
+      "dimensions": "1376x768"
+    },
+    "P4:04b": {
+      "path": "04_Generated-Clips/_start_frames_remaining_v01/P4_04b_t1.png",
+      "sha256": "1c1f8e2181ea56d67bc19ed9e69f10ae95dd6771817f502efaf22d97d89f4e9e",
+      "dimensions": "1376x768"
+    },
+    "P4:05a": {
+      "path": "04_Generated-Clips/_start_frames_remaining_v01/P4_05a_t1.png",
+      "sha256": "a90e0ad22aff78e3854b0cb493ed92f3b45378a7c86aa7fa4a9a9d5a7f9a231c",
+      "dimensions": "1376x768"
+    },
+    "P4:05b": {
+      "path": "04_Generated-Clips/_start_frames_remaining_v01/P4_05b_t1.png",
+      "sha256": "21ab65e6c36001eccdf59fb6bb9177a6821d4f3df9ea161b82850d594e88aebb",
+      "dimensions": "1376x768"
+    },
+    "P4:07a": {
+      "path": "04_Generated-Clips/_start_frames_remaining_v01/P4_07a_t1.png",
+      "sha256": "715c8f5842fa3df5e55de6b935e45c495dcc201adf605420e18721423bd80c44",
+      "dimensions": "1376x768"
+    },
+    "P4:07b": {
+      "path": "04_Generated-Clips/_start_frames_remaining_v01/P4_07b_t1.png",
+      "sha256": "290b2f3d65a53106343b24dc5d59e93dc73b37d4571830b128e35029c35be949",
+      "dimensions": "1376x768"
+    },
+    "P4:08a": {
+      "path": "04_Generated-Clips/_start_frames_remaining_v01/P4_08a_t1.png",
+      "sha256": "44a0b84961d6cbeb2fef4e5f0ef8d5e31bd8a6c3ddd2ece042b43a7a2bb23382",
+      "dimensions": "1376x768"
+    },
+    "P4:09a": {
+      "path": "04_Generated-Clips/_start_frames_remaining_v01/P4_09a_t1.png",
+      "sha256": "ad6a98891ecc0223c17527150c6257907d252533f952bb5a73c91f8b502eb472",
+      "dimensions": "1376x768"
+    },
+    "P4:09b": {
+      "path": "04_Generated-Clips/_start_frames_remaining_v01/P4_09b_t1.png",
+      "sha256": "684b73af48e3c9fdf0e5ef2619bf9a2ccd0f09d31be94d8b99fd1b30ca0c5aa4",
+      "dimensions": "1376x768"
+    },
+    "P5:02a": {
+      "path": "04_Generated-Clips/_start_frames_remaining_v01/P5_02a_t1.png",
+      "sha256": "e079805ab1a50bf5fc5aab3c6739774deb7668912d8f941b7d617ebd5aa200f8",
+      "dimensions": "1376x768"
+    },
+    "P5:02b": {
+      "path": "04_Generated-Clips/_start_frames_remaining_v01/P5_02b_t1.png",
+      "sha256": "7831e395d1bd20605efd5f75497ec0cd7c19c54ba52773bc9d93fe22aabaff76",
+      "dimensions": "1376x768"
+    },
+    "P5:03b": {
+      "path": "04_Generated-Clips/_start_frames_remaining_v01/P5_03b_t1.png",
+      "sha256": "188465e7bf77919b33bea19d26b74fe8e244003755faaca9aafd9b398a0c4a2b",
+      "dimensions": "1376x768"
+    },
+    "P5:05a": {
+      "path": "04_Generated-Clips/_start_frames_remaining_v01/P5_05a_t1.png",
+      "sha256": "761237863ea8d78a76fc9f4b01c5b04c44d02a3df6465f9281c5e9af29e64764",
+      "dimensions": "1376x768"
+    },
+    "P5:05b": {
+      "path": "04_Generated-Clips/_start_frames_remaining_v01/P5_05b_t1.png",
+      "sha256": "412d1faed11ed4e3dd1e055d0a0f9c2517c287468f28bacc4530704160fede11",
+      "dimensions": "1376x768"
+    },
+    "P5:06b": {
+      "path": "04_Generated-Clips/_start_frames_remaining_v01/P5_06b_t1.png",
+      "sha256": "6a095d73076ffcf9a506b67551c40df8abf164d85d7c6f8b404e8892f4519cfe",
+      "dimensions": "1376x768"
+    },
+    "P5:07b": {
+      "path": "04_Generated-Clips/_start_frames_remaining_v01/P5_07b_t1.png",
+      "sha256": "deb1d8a5e3e46167c7711b163ced8e55a6138962f218da891afa098a675983a3",
+      "dimensions": "1376x768"
+    },
+    "P5:08a": {
+      "path": "04_Generated-Clips/_start_frames_remaining_v01/P5_08a_t1.png",
+      "sha256": "6b3b54b80666a68f1785bb8c0439ec467d67b4ba6b829aa9bddb218df998c264",
+      "dimensions": "1376x768"
+    },
+    "P5:09a": {
+      "path": "04_Generated-Clips/_start_frames_remaining_v01/P5_09a_t1.png",
+      "sha256": "7c64b6a388dc0738b45363c9d36bdfab9912205626c5b9c4e4979ce411bb5ec6",
+      "dimensions": "1376x768"
+    },
+    "P5:10a": {
+      "path": "04_Generated-Clips/_start_frames_remaining_v01/P5_10a_t1.png",
+      "sha256": "38126eb1fd40a61daed43135d497f8914c11c5aadd65fef0b781fe499f68ea60",
+      "dimensions": "1376x768"
+    },
+    "P5:11a": {
+      "path": "04_Generated-Clips/_start_frames_remaining_v01/P5_11a_t1.png",
+      "sha256": "2da61d1becfdeb56b523ba4aec291ad227d3dd9719fcd6fd016188ee5e5be7ab",
+      "dimensions": "1376x768"
+    },
+    "P5:11b": {
+      "path": "04_Generated-Clips/_start_frames_remaining_v01/P5_11b_t1.png",
+      "sha256": "a7cbf2849944c1c1d67d44e41e4077eae926f51ca85194d3ec552a988b70637f",
+      "dimensions": "1376x768"
+    },
+    "P5:13b": {
+      "path": "04_Generated-Clips/_start_frames_remaining_v01/P5_13b_t1.png",
+      "sha256": "d53b528a60e2249e31dbb873c007d71c01e0f6127e33c8e72b6a5dc42105cc72",
+      "dimensions": "1376x768"
+    },
+    "P5:14b": {
+      "path": "04_Generated-Clips/_start_frames_remaining_v01/P5_14b_t1.png",
+      "sha256": "1521ac99bbcb086b4d7107a5258b34a8f090ac5d26eaf6fa3748459ed390bece",
+      "dimensions": "1376x768"
+    },
+    "P5:15a": {
+      "path": "04_Generated-Clips/_start_frames_remaining_v01/P5_15a_t1.png",
+      "sha256": "db6ceea6a31755e88fff47f359d1cdd91f220856b67bc8900393abd4e9377411",
+      "dimensions": "1376x768"
+    },
+    "P5:16b_closing_watch_and_globe": {
+      "path": "04_Generated-Clips/_start_frames_remaining_v01/P5_16b_closing_watch_and_globe_t1.png",
+      "sha256": "1e712f4efe0579611f37261d28af4b87b3c4e09d1f0a23d35f90241286575a1f",
+      "dimensions": "1376x768"
+    }
+  },
+  "excluded_rows": {
+    "P3:03a": "Framed wall certificate (upper right) carries readable blackletter text 'Certificate of Diplo[ma]' plus body lines; the fellow dentist holds a spanner/wrench-shaped tool, not steel dental forceps as the prompt states.",
+    "P3:07a": "Explorer is on-model (teal coat, tan waistcoat, brown cravat, round gold glasses, curly brown hair, leather satchel) but the open pocket-watch dial he holds shows Roman numerals (XII, III and others visible at full res), against the row's explicit 'plain unnumbered tick marks ONLY' line and the no-readable-numbers rule.",
+    "P4:02a": "Two amber bottles front right carry ornate paper labels with distinct capital letterforms in two lines (pseudo-words), i.e. readable letters.",
+    "P5:04b": "Both foreground notebooks on the 1847 dining table are spiral/wire-bound (20th-century binding): period-accuracy failure on a prominent foreground prop. Their pages also carry script.",
+    "P5:13a": "Far-left amber bottle paper label carries readable capital letters ('MET...' over a second line), confirming the producer's flag. Watch dial itself is clean."
+  },
+  "audit": {
+    "rehash_match": "63/63",
+    "references_for": "63/63 PASS (require_16x9)",
+    "credits_before_after": "22442->22442 on 63/63",
+    "credits_spent": 0,
+    "cash_spent": 0,
+    "still_create_clicks": 63,
+    "video_create_clicks": 0,
+    "retakes": 0,
+    "explorer_ref_rows": [
+      "P3:07a"
+    ],
+    "pilot_rows_untouched": [
+      "P1:01a",
+      "P1:01b",
+      "P1:02b",
+      "P2:03a"
+    ]
+  },
+  "review_note": "jobs/reviews/J5269/REVIEW.md",
+  "generation_authorized": false,
+  "motion_or_audio_reviewed": false,
+  "notes": "Still-image review only via image input (contact sheets plus full-resolution frames/crops). No motion or audio review claimed. Approves start references for the 58 listed rows only; does not release any runner phase, spend, or film stage. Excluded rows need a bounded 0-credit still replacement and a fresh references approval."
+}
