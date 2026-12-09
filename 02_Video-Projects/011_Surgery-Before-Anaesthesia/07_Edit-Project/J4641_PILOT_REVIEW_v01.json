@@ -1,0 +1,28 @@
+{
+  "kind": "pilot_style_review",
+  "job": "J4641",
+  "film": "HOS:011",
+  "reviewer": "claudecode",
+  "reviewer_model": "mini-claude-opus-5-5",
+  "producer": "gemini",
+  "independent_non_producer": true,
+  "reviewed_at": "2026-12-09",
+  "review_note": "jobs/reviews/J4641/REVIEW.md",
+  "source_manifest": "J4640_PILOT_COMPLETE_v02.json (HOS PR #1014 head b6ae30ca30ee28b34d944da74f1a1658b290fba4)",
+  "inputs_perceived": ["still_images: 0.5s sheets, 1fps grids, full-res frame crops", "canonical Explorer sheet"],
+  "inputs_not_perceived": ["moving_video", "audio"],
+  "measurements": "ffmpeg signalstats YAVG/YDIF over each used window",
+  "verdicts": {
+    "P1:01a": {"verdict": "KEEP", "sha256": "776aa258d7efff63ebe84d51b61d72a99e1d18271b740f5238710f373f38a51a", "used_window_s": [0.0, 3.16], "timeline_s": [0.0, 3.16]},
+    "P1:01b": {"verdict": "KEEP", "sha256": "a702ed751f711095200ffae98a2a3410d063da2c0c67a029a477924ae5be2dc3", "used_window_s": [0.0, 3.18], "timeline_s": [3.16, 6.34]},
+    "P1:02b": {"verdict": "KEEP", "sha256": "f1fea78e6c57ddb31f4d86c1ec41599283cddb98282d109bb03e051c174f5433", "used_window_s": [0.0, 3.3], "timeline_s": [10.98, 14.28]},
+    "P2:03a": {"verdict": "KEEP", "sha256": "c9730b3eaf3cf09ae560845b17979c82dff9bc8d05c48508e1216500c0a834cd", "used_window_s": [0.0, 6.7], "timeline_s": [101.8, 108.5]}
+  },
+  "overall": "KEEP_ALL_FOUR_REVIEWER_VERDICT",
+  "fix_rows": [],
+  "motion_or_audio_reviewed": false,
+  "carry_forward": ["native motion of P1:01a second-hand sweep and all four pushes to J4643 motion-capable review and Ben's finished-cut watch"],
+  "bulk_release_decision": "elected Chief (not made here)",
+  "generation_authorized": false,
+  "money_spent": 0
+}
