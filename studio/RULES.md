@@ -240,7 +240,7 @@ Chief studied two more reference channels on 11 Oct 2026. *History of the Univer
 
 ## Shorts house rules (Ben, 19 Nov 2026)
 
-**Effective now on every new HOS Short.** VO-locked or scheduled Shorts built to the former 22–27 s band are not reworked unless rule 5 applies. Where this section disagrees with *Short hook* in `HOS_STRATEGY.md`, `STUDIO_PLAYBOOK.md` §3, `.cursor/rules/hos-build-shorts.mdc`, or the 24 Oct stayed-to-watch length notes, **this section wins** for Shorts started from 19 Nov 2026. Test B, feed rules R1–R8, Teach on screen (one overlay), the 3D cartoon house lock, and the Never list still apply unless this section says otherwise.
+**Effective now on every new HOS Short.** VO-locked or scheduled Shorts built to the former 22–27 s band are not reworked unless rule 5 applies. Where this section disagrees with *Short hook* in `HOS_STRATEGY.md`, `STUDIO_PLAYBOOK.md` §3, `.cursor/rules/hos-build-shorts.mdc`, or the 24 Oct stayed-to-watch length notes, **this section wins** for Shorts started from 19 Nov 2026. Feed rules R1–R8, Teach on screen (one overlay), the 3D cartoon house lock, and the Never list still apply unless this section says otherwise (Test B was closed as not passed on 9 Dec 2026; search-question titles remain allowed, not a substitute for a fed Short).
 
 **Why (19 Nov 2026):** Orbit's two Facebook Reel hits were Apophis (18.8 s cut, ~219K impressions) and Pluto's Heart (17.6 s cut, ~52K impressions). The same Apophis caption on an older 22.1 s cut got ~1.3K impressions. No HOS Facebook post had passed 556 impressions as of 19 Nov 2026.
 

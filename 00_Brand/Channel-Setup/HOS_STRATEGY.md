@@ -27,7 +27,7 @@ Inspiration: [Animistry](https://www.youtube.com/@ytAnimistry) for the look and 
 
 ## The week
 
-**Ben, 7 Nov 2026:** one long and **four** Shorts a week (was three; two from 007 on stay test B, search-titled; see AGENTS.md). Never more than one Short a day.
+**Ben, 7 Nov 2026:** one long and **four** Shorts a week (was three; Test B closed as not passed on 9 Dec 2026 — search-question titles stay allowed, no 2-Short cap; see AGENTS.md). Never more than one Short a day.
 
 | Day (UK) | Type | Job |
 |---|---|---|
