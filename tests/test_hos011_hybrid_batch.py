@@ -152,3 +152,141 @@ class Batch(unittest.TestCase):
         with self.cls(self.shared) as a:
             with self.assertRaises(runner.GuardError):runner.attempt_identity('P1:01a',retry,a)
         self.assertTrue(self.snapshot()['pending'])
+
+    def _seed_pilot_receipts(self):
+        self.state.mkdir(parents=True, exist_ok=True)
+        clip_dir = self.media / '04_Generated-Clips/hybrid_v01'
+        clip_dir.mkdir(parents=True, exist_ok=True)
+        seeded = {}
+        for row_id in runner.PILOT:
+            tag = row_id.replace(':', '_')
+            clip = clip_dir / f'{tag}_t01.mp4'
+            clip.write_bytes(f'pilot-bytes-{row_id}'.encode())
+            sha = runner.digest(clip)
+            runner.write_record(
+                self.state / f'{tag}.receipt.json',
+                dict(row_id=row_id, path=str(clip), sha256=sha, status='PENDING_REVIEW'),
+            )
+            seeded[row_id] = (clip, sha)
+        return seeded
+
+    def _run_remaining_with_pilot(self, review):
+        rem_row = next(r for r in self.scope['rows'] if r['row_id'] == 'P1:02a')
+        self.raw = dict(models=[rem_row['model']])
+        self.live = rem_row['max_credits']
+        self.after = 0
+        self.flow._editor_prompt_text = lambda _: next(
+            r['prompt'] for r in runner.read(runner.HERE / 'PICTURE_PLAN_v05.json')['rows'] if r['row_id'] == 'P1:02a'
+        )
+        runner.references_for.return_value = {'P1:02a': self.frame}
+        runner.approval.side_effect = lambda p, kind: (
+            {'phases': ['pilot', 'remaining']} if kind == 'runner' else review
+        )
+        runner.run_batch(
+            ['P1:02a'],
+            Path('runner-pass'),
+            Path('refs'),
+            pilot_pass=Path('pilot-pass'),
+            references_pass=Path('refs-pass'),
+        )
+
+    def _waiver_review(self, seeded, *, row_overrides=None, **top_overrides):
+        rows = {}
+        for row_id, (_, sha) in seeded.items():
+            entry = dict(
+                status='KEEP',
+                sha256=sha,
+                used_window_reviewed=True,
+                motion_input=False,
+                motion_carried_to_j4643_and_ben_watch=True,
+            )
+            if row_overrides and row_id in row_overrides:
+                entry.update(row_overrides[row_id])
+            rows[row_id] = entry
+        review = dict(
+            kind='pilot',
+            status='PASS',
+            ref='J5262',
+            chief_ruling_ref='J5262',
+            reviewer='claudecode',
+            producer='gemini',
+            rows=rows,
+        )
+        review.update(top_overrides)
+        return review
+
+    def test_pilot_gate_motion_input_true_still_passes(self):
+        seeded = self._seed_pilot_receipts()
+        review = dict(
+            kind='pilot',
+            status='PASS',
+            ref='J4641',
+            reviewer='claudecode',
+            rows={
+                row_id: dict(status='KEEP', sha256=sha, motion_input=True, used_window_reviewed=True)
+                for row_id, (_, sha) in seeded.items()
+            },
+        )
+        self._run_remaining_with_pilot(review)
+        self.flow.generate_clip.assert_called_once()
+        self.page.mouse.click.assert_called_once()
+
+    def test_pilot_gate_motion_input_false_without_waiver_fails(self):
+        seeded = self._seed_pilot_receipts()
+        review = dict(
+            kind='pilot',
+            status='PASS',
+            ref='J4641',
+            reviewer='claudecode',
+            rows={
+                row_id: dict(status='KEEP', sha256=sha, motion_input=False, used_window_reviewed=True)
+                for row_id, (_, sha) in seeded.items()
+            },
+        )
+        with self.assertRaises(runner.GuardError):
+            self._run_remaining_with_pilot(review)
+        self.flow.generate_clip.assert_not_called()
+
+    def test_pilot_gate_motion_input_false_with_self_review_fails(self):
+        seeded = self._seed_pilot_receipts()
+        for reviewer, producer in (('gemini', 'gemini'), ('GEMINI', ' gemini ')):
+            with self.subTest(reviewer=reviewer, producer=producer):
+                review = self._waiver_review(seeded, reviewer=reviewer, producer=producer)
+                with self.assertRaises(runner.GuardError):
+                    self._run_remaining_with_pilot(review)
+                self.flow.generate_clip.assert_not_called()
+
+    def test_pilot_gate_motion_input_false_missing_waiver_fields_fails(self):
+        seeded = self._seed_pilot_receipts()
+        cases = [
+            ('missing_chief_ruling_ref', dict(chief_ruling_ref=None), None),
+            ('blank_chief_ruling_ref', dict(chief_ruling_ref='   '), None),
+            ('missing_producer', dict(producer=''), None),
+            ('used_window_reviewed_false', {}, {'P1:01a': {'used_window_reviewed': False}}),
+            ('motion_carried_false', {}, {'P1:01b': {'motion_carried_to_j4643_and_ben_watch': False}}),
+            ('motion_carried_missing', {}, {'P1:02b': {'motion_carried_to_j4643_and_ben_watch': None}}),
+            ('non_keep_status', {}, {'P2:03a': {'status': 'FIX'}}),
+            ('wrong_sha256', {}, {'P1:01a': {'sha256': '0' * 64}}),
+            ('motion_input_none', {}, {'P1:01a': {'motion_input': None}}),
+        ]
+        for label, top_ov, row_ov in cases:
+            with self.subTest(case=label):
+                review = self._waiver_review(seeded, row_overrides=row_ov, **top_ov)
+                with self.assertRaises(runner.GuardError):
+                    self._run_remaining_with_pilot(review)
+                self.flow.generate_clip.assert_not_called()
+
+    def test_pilot_gate_motion_input_false_modified_pilot_file_fails(self):
+        seeded = self._seed_pilot_receipts()
+        review = self._waiver_review(seeded)
+        seeded['P1:01a'][0].write_bytes(b'tampered-pilot-bytes')
+        with self.assertRaises(runner.GuardError):
+            self._run_remaining_with_pilot(review)
+        self.flow.generate_clip.assert_not_called()
+
+    def test_pilot_gate_motion_input_false_with_complete_non_maker_waiver_passes(self):
+        seeded = self._seed_pilot_receipts()
+        review = self._waiver_review(seeded)
+        self._run_remaining_with_pilot(review)
+        self.flow.generate_clip.assert_called_once()
+        self.page.mouse.click.assert_called_once()

@@ -155,3 +155,51 @@ process.stdout.write(JSON.stringify({ev,target,missing,disabled,ariaDisabled}));
         self.assertEqual(value['ev']['resolution'],['720p'])
         self.assertTrue(value['target']['ready'])
         self.assertEqual(value['missing']['resolution'],[])
+
+
+class PilotApprovalContract(unittest.TestCase):
+    def test_j5262_pilot_approval_json_matches_j4641_and_waiver_contract(self):
+        here = ROOT / '02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project'
+        pilot_approval = runner.read(here / 'J5262_PILOT_APPROVAL_v01.json')
+        source_review = runner.read(here / 'J4641_PILOT_REVIEW_v01.json')
+        source_manifest = runner.read(here / 'J4640_PILOT_COMPLETE_v02.json')
+
+        self.assertEqual(pilot_approval['kind'], 'pilot')
+        self.assertEqual(pilot_approval['status'], 'PASS')
+        self.assertEqual(pilot_approval['ref'], 'J5262')
+        self.assertEqual(pilot_approval['chief_ruling_ref'], 'J5262')
+        self.assertEqual(pilot_approval['reviewer'], source_review['reviewer'])
+        self.assertEqual(pilot_approval['producer'], source_review['producer'])
+        self.assertNotEqual(pilot_approval['reviewer'], pilot_approval['producer'])
+        self.assertEqual(pilot_approval['film'], 'HOS:011')
+        self.assertEqual(
+            pilot_approval['source_review'],
+            '02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J4641_PILOT_REVIEW_v01.json',
+        )
+        self.assertEqual(
+            pilot_approval['source_manifest'],
+            '02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J4640_PILOT_COMPLETE_v02.json',
+        )
+        self.assertEqual(set(pilot_approval['rows']), set(runner.PILOT))
+
+        manifest_by_row = {r['row_id']: r for r in source_manifest['completed_rows']}
+        for row_id in runner.PILOT:
+            row = pilot_approval['rows'][row_id]
+            verdict = source_review['verdicts'][row_id]
+            manifest_row = manifest_by_row[row_id]
+            self.assertEqual(row['status'], 'KEEP')
+            self.assertEqual(verdict['verdict'], 'KEEP')
+            self.assertEqual(row['sha256'], verdict['sha256'])
+            self.assertEqual(row['sha256'], manifest_row['mp4_sha256'])
+            self.assertEqual(row['used_window_s'], verdict['used_window_s'])
+            self.assertIs(row['used_window_reviewed'], True)
+            self.assertIs(row['motion_input'], False)
+            self.assertIs(row['motion_carried_to_j4643_and_ben_watch'], True)
+
+        self.assertIn('J4643', pilot_approval['notes'])
+        self.assertIn('J5262', pilot_approval['notes'])
+
+    def test_unmerged_pilot_approval_still_rejected_by_merged_bytes(self):
+        unmerged = ROOT / '02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/NOT_MERGED_PILOT_v99.json'
+        with self.assertRaises(runner.GuardError):
+            runner.approval(unmerged, 'pilot')
