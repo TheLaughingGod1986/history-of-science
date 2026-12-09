@@ -1,0 +1,77 @@
+{
+  "kind": "runner",
+  "status": "PASS",
+  "reviewer": "gemini",
+  "authority": "elected_acting_chief_gemini",
+  "ref": "J5250",
+  "parent_ref": "J4639",
+  "supersedes": "02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J4639_RUNNER_APPROVAL_v02_PILOT.json",
+  "film": "HOS:011",
+  "pr": 1008,
+  "pr_head_commit": "1238513598875d39632cc3cee293e7e7b6ac3690",
+  "commit": "2a03158a13b7cc055a6cb84a05f4cece8bec3e94",
+  "reviewed_at": "2026-12-09T16:14:00Z",
+  "generation_authorized": true,
+  "phases": [
+    "pilot"
+  ],
+  "pilot_rows": [
+    "P1:01a",
+    "P1:01b",
+    "P1:02b",
+    "P2:03a"
+  ],
+  "caps": {
+    "pilot_credits": 58,
+    "remaining_credits": 828,
+    "total_first_take_credits": 886,
+    "max_takes_per_row": 1,
+    "max_batch_rows": 5,
+    "headroom_floor": 0,
+    "cash": 0
+  },
+  "cdp_tabs_sha256": "5baf88ea434e4026c22bad97e9c8be8941b42c5a65d43f3a3b4e99b99871d98b",
+  "dependencies_sha256": {
+    "02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/hybrid_runner_v02.py": "65dad2a2b5ebfbe918a416a3e51c6bcd16fd19248c7ceff6fd071dcd3092fc8a",
+    "02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/prepare_hybrid_v01.py": "6d8a7a3c1fd9db6cf6223e7b0e2ced1ddfa8c1b1675ce3276757da7df821d12c",
+    "02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/HYBRID_SCOPE_v02_J4959.json": "f381b9a4c901816815749a3630e324aac6288d647f93b8f625ccb40141612d38",
+    "02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/_mint_flow_v01_pass1.py": "aa1a51166be7b09e5a9a5034741a1e98438e755ba5375d28f1394fc07202d1ec",
+    "04_Audio/tools/orbit_flow_veo_ui.py": "6fa13f2701e3506988ab86cdec04a6368b6b4208b8cf5e5c17b7f9dece2e6037",
+    "04_Audio/tools/orbit_gemini_veo.py": "9b98af63f26462810353f00b9d7a4c845518ca12fc1c4d23a1b872401f13f7f8",
+    "04_Audio/tools/orbit_voice.py": "ebe9fed0b36a5f530f1406baba92d99f4a9aea30b17967ead39bc6451dacaa63"
+  },
+  "plan_pins_sha256": {
+    "PICTURE_PLAN_v03.json": "df11c9e00116c7a44390535e0fb569f682735d3f8ed7206ed45926f768ee7238",
+    "PICTURE_PLAN_v04.json": "5b344b11e9a28bee4cdc227daf26ce5c96f6dd2ccce9b62fe81998876742cc9f",
+    "PICTURE_PLAN_v05.json": "5f17b3676b264acf7ba13d591c376652864a97736cd2daf102552eeaf6d01726",
+    "PROMPT_AUDIT_v04.json": "5c1cef52e856c7ade965ff1e9a2b01c0f630139465432734b6394ebea0041518",
+    "J4636_PICTURE_SCOPE.json": "f447d3dd1abedeb1f0b325c0df9666567149afe647e7d0ff65514a231a2b07b8",
+    "J4636_CHIEF_DECISION.md": "9c29df4c9c00f25736f8fca089b8a5917454e66acf85c2a5799fbd334e62f535",
+    "J2659_CHIEF_DECISION.md": "e364f97c26f114354064fbd3882a4a68929a4f61d0d62db36579f49303b0d6c2",
+    "parts/part-01_plates_v05.json": "9df5620ffa7bb0509575aa9ab10b87e392411ba96b2ebd01ad2c358d3a81f96c",
+    "parts/part-02_plates_v04.json": "168d38e995127ac3342c82f2703efef370955bf47287e98c03e4c156c458655b",
+    "parts/part-03_plates_v04.json": "64fe3c6f94be8b1ec3622823292e1d21d2c78714cc249327e3e48fa85da7ad5f",
+    "parts/part-04_plates_v04.json": "d54d23e4b877b1b11eea2a2d0c1bd18aa25a788ce961d1188f9bb4e36a6eefda",
+    "parts/part-05_plates_v04.json": "3529a69759d0a96d92fcba3bde6b959396845fb76a2640b2afe0619ac3f8e231",
+    "PROMPT_CORRECTION_v05_J4959.json": "cd01f3a8905d08f008f4535cacae995620489662cec89681ff7feadee935ef55"
+  },
+  "references_approval": {
+    "path": "02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J4960_REFERENCES_APPROVAL_v02_PILOT.json",
+    "manifest_path": "02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/START_REFERENCES_J4950_v02.json",
+    "references_sha256": "4bdf2882d4bf4db4a9183384b9ab3d140e65cf94b18daac0cfbdec2f406460da"
+  },
+  "shared_ledger_verified": {
+    "ref": "J5249",
+    "pr": 1007,
+    "merge_commit": "41f7100fcd2549e87f17d14d4bb1fa7d8b23de78",
+    "account_jsonl_sha256": "b50ed1eaf14361e51d3effcd888c263b5f234025a4c3103ea7d96fe41fb00843",
+    "unposted_charged": 0,
+    "liability": 0,
+    "pending": false
+  },
+  "remaining_operational_holds": [
+    "J4639, J4654 and J4640 holds remain intact until reviewed under J4639",
+    "Remaining 63 rows are NOT released and remain blocked until four independent pilot KEEPs (motion_input=true, used_window_reviewed=true) and a separate merged runner approval including \"remaining\""
+  ],
+  "notes": "Independent non-producer pilot-only runner approval (phases=[\"pilot\"]) re-pinning HOS 011 hybrid_runner_v02.py after HOS PR #908, PR #928 and PR #1008 (J5251 by claudecode, merged at 2a03158a13b7cc055a6cb84a05f4cece8bec3e94). Repointed to J4959 HYBRID_SCOPE_v02_J4959.json / PICTURE_PLAN_v05.json with live post-5-Dec Flow DOM fixes. Unchanged caps (58/828/886, 1 take/row, max 5 rows/batch, floor 0, £0). Zero spend, zero Create clicks, zero YouTube/Studio changes; J4639, J4654 and J4640 holds untouched."
+}
