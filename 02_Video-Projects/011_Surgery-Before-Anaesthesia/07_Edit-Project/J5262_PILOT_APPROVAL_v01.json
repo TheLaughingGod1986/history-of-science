@@ -1,0 +1,46 @@
+{
+  "kind": "pilot",
+  "status": "PASS",
+  "ref": "J5262",
+  "chief_ruling_ref": "J5262",
+  "reviewer": "claudecode",
+  "producer": "gemini",
+  "film": "HOS:011",
+  "source_review": "02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J4641_PILOT_REVIEW_v01.json",
+  "source_manifest": "02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J4640_PILOT_COMPLETE_v02.json",
+  "rows": {
+    "P1:01a": {
+      "status": "KEEP",
+      "sha256": "776aa258d7efff63ebe84d51b61d72a99e1d18271b740f5238710f373f38a51a",
+      "used_window_s": [0.0, 3.16],
+      "used_window_reviewed": true,
+      "motion_input": false,
+      "motion_carried_to_j4643_and_ben_watch": true
+    },
+    "P1:01b": {
+      "status": "KEEP",
+      "sha256": "a702ed751f711095200ffae98a2a3410d063da2c0c67a029a477924ae5be2dc3",
+      "used_window_s": [0.0, 3.18],
+      "used_window_reviewed": true,
+      "motion_input": false,
+      "motion_carried_to_j4643_and_ben_watch": true
+    },
+    "P1:02b": {
+      "status": "KEEP",
+      "sha256": "f1fea78e6c57ddb31f4d86c1ec41599283cddb98282d109bb03e051c174f5433",
+      "used_window_s": [0.0, 3.3],
+      "used_window_reviewed": true,
+      "motion_input": false,
+      "motion_carried_to_j4643_and_ben_watch": true
+    },
+    "P2:03a": {
+      "status": "KEEP",
+      "sha256": "c9730b3eaf3cf09ae560845b17979c82dff9bc8d05c48508e1216500c0a834cd",
+      "used_window_s": [0.0, 6.7],
+      "used_window_reviewed": true,
+      "motion_input": false,
+      "motion_carried_to_j4643_and_ben_watch": true
+    }
+  },
+  "notes": "Encodes Claude's merged J5262 KEEP x4 ruling and J4641_PILOT_REVIEW_v01.json (independent non-producer review by claudecode of gemini's J4640 pilot clips) under the explicit Chief capability-waiver path. Moving video and audio were not perceived by any reviewer (motion_input: false) and remain carried forward to J4643 and Ben's finished-cut watch per J5262."
+}

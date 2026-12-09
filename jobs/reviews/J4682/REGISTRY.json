@@ -1,4 +1,11 @@
 {
+ "0cb810c96ef7111013858cc0508f02d386bb0dcac48a10e12866375730ad2e4e": {
+  "class": "dynamic_consumer",
+  "dependencies": [
+   "02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/_mint_flow_v01_pass1.py"
+  ],
+  "source": "02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/hybrid_runner_v02.py"
+ },
  "0e688e9f05b9594b9f82243700939340912557896f6e37fba2b52d23892ae303": {
   "class": "read_only_test",
   "reviewed_findings": [],
@@ -46,6 +53,11 @@
   "class": "read_only_test",
   "reviewed_findings": [],
   "source": "test_j4682_flow_compatibility.py"
+ },
+ "4d288043d0a17b17cab35786a113d38beab036ef5f459d9dfad3eef1b3c5fb43": {
+  "class": "read_only_test",
+  "reviewed_findings": [],
+  "source": "test_hos011_hybrid_batch.py"
  },
  "4de2344ffe242a1464dac0543f92021e4a6528317f83ef85a8c6a909b70ef323": {
   "class": "read_only_test",
