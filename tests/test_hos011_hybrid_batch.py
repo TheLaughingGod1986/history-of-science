@@ -20,7 +20,8 @@ class Batch(unittest.TestCase):
         self.failure=None
         self.flow=types.ModuleType('orbit_flow_veo_ui');self.flow.FLOW_HOME='https://flow.google.com'
         self.flow.flow_prompt=lambda prompt,**_:prompt
-        self.flow._editor_prompt_text=lambda _: next(r['prompt'] for r in runner.read(runner.HERE/'PICTURE_PLAN_v04.json')['rows'] if r['row_id']=='P1:01a')
+        self.flow.configure_veo_settings=Mock()
+        self.flow._editor_prompt_text=lambda _: next(r['prompt'] for r in runner.read(runner.HERE/'PICTURE_PLAN_v05.json')['rows'] if r['row_id']=='P1:01a')
         def generate(page,prompt,dest,**kw):
             kw['create_guard'](page)
             if self.failure: raise self.failure
