@@ -509,11 +509,27 @@ def run_batch(ids, runner_pass, refs, pilot_pass=None, references_pass=None, ret
     if rows[0]['phase'] == 'remaining':
         require(pilot_pass is not None, 'pilot review required')
         review = approval(pilot_pass, 'pilot')
-        require(set(review.get('rows', {})) == set(PILOT), 'all four pilot reviews required')
+        require(isinstance(review.get('rows'), dict) and set(review['rows']) == set(PILOT), 'all four pilot reviews required')
+        waiver_meta_ok = (
+            isinstance(review.get('chief_ruling_ref'), str) and bool(review['chief_ruling_ref'].strip())
+            and isinstance(review.get('producer'), str) and bool(review['producer'].strip())
+            and isinstance(review.get('reviewer'), str) and bool(review['reviewer'].strip())
+            and review['reviewer'].strip().lower() != review['producer'].strip().lower()
+        )
         for k, r in review['rows'].items():
+            require(isinstance(r, dict), 'pilot row review must be a dict')
             receipt = read(STATE / (k.replace(':', '_') + '.receipt.json'))
+            motion = r.get('motion_input')
+            motion_ok = (
+                motion is True
+                or (
+                    motion is False
+                    and r.get('motion_carried_to_j4643_and_ben_watch') is True
+                    and waiver_meta_ok
+                )
+            )
             require(r.get('status') == 'KEEP' and r.get('sha256') == receipt['sha256'] and
-                    r.get('motion_input') is True and r.get('used_window_reviewed') is True,
+                    motion_ok and r.get('used_window_reviewed') is True,
                     'pilot not independently KEEP for its actual used window')
             require(digest(Path(receipt['path'])) == r['sha256'], 'pilot file changed')
         kept = PILOT
