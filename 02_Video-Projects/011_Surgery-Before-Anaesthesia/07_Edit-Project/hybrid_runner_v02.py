@@ -16,6 +16,8 @@ import json
 import os
 from pathlib import Path
 import subprocess
+import time
+from contextlib import contextmanager
 import sys
 from datetime import datetime, timezone
 
@@ -39,6 +41,8 @@ DEPS = [Path(__file__).resolve(), HERE / 'prepare_hybrid_v01.py', BASE, FLOW_HEL
 # Selected overlay controls are authoritative for both models. Lite never gets
 # an inferred 720p default: if its UI exposes no selected 720p control, refuse.
 # Omni's adapter uses a zero-based Length slider offset from its pinned 3s min.
+_SELECTED = '\'[aria-selected="true"],[aria-checked="true"],[aria-pressed="true"],select option:checked\')]\n    .filter(visible).map(text);'
+require(base.CREATE_EVIDENCE_JS.count(_SELECTED) == 1, 'pass-1 evidence probe changed; re-review')
 EVIDENCE_JS = base.CREATE_EVIDENCE_JS.replace(
     "'Veo 3.1 - Lite']);", "'Veo 3.1 - Lite', 'Omni 1.2 Flash']);"
 ).replace('  const body = document.body.innerText;', r"""
@@ -47,11 +51,19 @@ EVIDENCE_JS = base.CREATE_EVIDENCE_JS.replace(
     const region = s.parentElement && s.parentElement.parentElement;
     const label = region ? (region.innerText || '') : '';
     const displayed_s = unique([...label.matchAll(/(?:^|[^0-9])(\d+)\s*s(?:ec(?:onds?)?)?\b/gi)].map(m=>Number(m[1])));
-    return {value: Number(s.value), min: Number(s.min), max: Number(s.max), displayed_s};
+    const disabled = !!s.disabled || s.getAttribute('aria-disabled') === 'true';
+    const labels = unique([...document.querySelectorAll('div,span')].filter(visible)
+      .map(e => (e.innerText || '').trim().replace(/\s+/g, ' ')).map(t => (t.match(/^Length (\d+) sec$/) || [])[1]).filter(Boolean).map(Number));
+    return {value: Number(s.value), min: Number(s.min), max: Number(s.max), raw: [s.min, s.max, s.value], disabled, displayed_s, labels};
   });
   const resolution = unique(selected.filter(t => /^\d+p$/.test(t)));
   const body = document.body.innerText;"""
-).replace('    accounts, prices, balances,', '    resolution, omni_lengths, accounts, prices, balances,')
+).replace('    accounts, prices, balances,', '    resolution, omni_lengths, accounts, prices, balances,'
+).replace(
+    # J5134 defect 3 (as retake7 VIDEO_EVIDENCE_JS): a disabled checked control is not selected.
+    _SELECTED, _SELECTED.replace('.filter(visible).map(text);',
+    ".filter(visible).filter(e => !e.disabled && e.getAttribute('aria-disabled') !== 'true').map(text);"))
+require(EVIDENCE_JS.count("'aria-disabled') !== 'true').map(text);") == 1, 'pass-1 selected-control probe changed; re-review')
 
 
 def merged_bytes(path, commit='origin/main'):
@@ -121,20 +133,42 @@ def references_for(rows, manifest):
     return result
 
 
-def validate_ui(raw, row, *, balance=None):
+ENTITLEMENT_MAX_AGE_S = 30.0
+
+
+def validate_ui(raw, row, *, balance=None, entitlement=None):
+    """entitlement=None is the legacy single snapshot (ULTRA must be in it).
+
+    J4806/J5134 defect 1: live Flow shows ULTRA only in Account details, whose backdrop
+    covers Create, so the live path passes a fresh Account-only read (<= 30 s, same
+    account, same balance) taken before the Settings-only snapshot.
+    """
     require(isinstance(raw, dict), 'missing live evidence')
     account = base.verify_account_list(raw.get('accounts'))
+    if entitlement is not None:
+        require(type(raw.get('ultra')) is bool, 'live Flow entitlement field is ambiguous')
+        require(isinstance(entitlement, dict) and entitlement.get('ultra') is True and
+                entitlement.get('account_sha256') == account and type(entitlement.get('balance')) is int,
+                'fresh account/ULTRA read does not match the settings read')
+        age = time.monotonic() - entitlement.get('monotonic', float('-inf'))
+        require(0 <= age <= ENTITLEMENT_MAX_AGE_S, 'account/ULTRA read is stale for this settings read')
+        require(balance is None or balance == entitlement['balance'], 'live Flow balance is missing or ambiguous')
+        balance = entitlement['balance']
     expected = dict(host='flow.google.com', models=[row['model']], outputs=['x1'],
-                    aspects=['16:9'], resolution=['720p'], ultra=True,
+                    aspects=['16:9'], resolution=['720p'],
                     prices=[f"Generating will use {row['max_credits']} credits"], create_count=1)
+    if entitlement is None:
+        expected['ultra'] = True
     require(all(raw.get(k) == v for k, v in expected.items()), 'live model/price/settings differ or are ambiguous')
     if row['model'] == 'Omni 1.2 Flash':
         lengths = raw.get('omni_lengths')
         require(isinstance(lengths, list) and len(lengths) == 1, 'one Omni Length slider required')
         length = lengths[0]
-        require(isinstance(length, dict) and length.get('value') == 5 and
-                length.get('min') == 0 and type(length.get('max')) in (int, float) and
-                length['max'] >= 5 and length.get('displayed_s') == [8],
+        # J5133 MINI_DOM_CONTROLS: 0-12 slider (3-15 s), value 5, visible 'Length 8 sec'.
+        require(isinstance(length, dict) and length.get('disabled') is False, 'disabled Omni Length slider')
+        require(length.get('raw') == ['0', '12', '5'] and length.get('value') == 5 and
+                length.get('min') == 0 and length.get('max') == 12 and
+                length.get('labels') == [8] and length['value'] + 3 == 8 and length.get('displayed_s') == [8],
                 'Omni slider and displayed duration must both prove 8 seconds')
         require(raw.get('durations') in ([], ['8s']), 'conflicting duration chip')
     else:
@@ -142,19 +176,60 @@ def validate_ui(raw, row, *, balance=None):
                 'one Veo 8s chip and no Omni slider required')
     balances = base._resolve_evidence_balances(raw, balance)
     sanitized = dict(raw, accounts=[account], balances=balances)
+    if entitlement is not None:
+        sanitized.update(ultra=True, entitlement_read_at=entitlement['read_at'], settings_snapshot_ultra=raw['ultra'])
     return balances[0], sanitized
 
 
 
-ATTACHMENT_JS = r"""() => {
- const visible=e=>{const r=e.getBoundingClientRect();return r.width>0&&r.height>0;};
- const slot=n=>[...document.querySelectorAll('button,[role="button"]')].filter(visible).filter(e=>e.getAttribute('aria-label')===n);
- const start=slot('Start'),end=slot('End');
- const selected=[...document.querySelectorAll('[aria-selected="true"],[aria-checked="true"]')].filter(visible).map(e=>(e.innerText||'').trim());
- const images=start.length===1?[...start[0].querySelectorAll('img')]:[];
+# J5135/J5183 (PR #994): live-verified composer slot reader, copied byte-for-byte from
+# 013 _mint_flow_v01_retake7.FRAME_SLOTS_JS (tests pin the equality). Populated Start
+# chip + "Swap first and last frames" + empty End, or explicit labelled Start/End;
+# gallery/overlay/dialog look-alikes never match.
+FRAME_SLOTS_JS = r"""
+ const vis=e=>{const r=e.getBoundingClientRect();const cs=getComputedStyle(e);
+   return r.width>0&&r.height>0&&cs.visibility!=='hidden'&&cs.display!=='none';};
+ const on=e=>!e.disabled&&e.getAttribute('aria-disabled')!=='true';
+ const gone=e=>!!e.closest('flow-image-tile,flow-tile-container,flow-grid-tile-container,.cdk-overlay-pane,[role="dialog"]');
+ const label=e=>(e.getAttribute('aria-label')||e.innerText||'').trim().replace(/\s+/g,' ');
+ const BTN='button,[role="button"]';
+ const cls=(e,c)=>!!(e.classList&&e.classList.contains(c));
+ const isStart=e=>label(e)==='Start',isEnd=e=>label(e)==='End';
+ const isChip=e=>e.getAttribute('aria-label')==='Image ingredient'&&cls(e,'chip-container');
+ const isSwap=e=>e.getAttribute('aria-label')==='Swap first and last frames';
+ const btns=k=>[...(k.matches(BTN)?[k]:[]),...k.querySelectorAll(BTN)].filter(vis);
+ const imgs=k=>[...k.querySelectorAll('img')];
+ const frameSlots=()=>{
+  const all=[...document.querySelectorAll(BTN)].filter(vis).filter(e=>!gone(e));
+  const swaps=all.filter(isSwap);
+  if(swaps.length>1) return null;
+  if(!swaps.length){
+   if(all.some(isChip)) return null;
+   const s=all.filter(isStart),e=all.filter(isEnd);
+   if(s.length!==1||e.length!==1||!on(s[0])||!on(e[0])) return null;
+   return {start:imgs(s[0]),end:imgs(e[0]).length===0};
+  }
+  const sw=swaps[0],bar=sw.parentElement;
+  if(!on(sw)||!bar||gone(bar)||!cls(bar,'ingredient-bar-container')) return null;
+  const kids=[...bar.children].filter(vis);
+  if(kids.length!==3||kids[1]!==sw) return null;
+  if(all.some(b=>(isStart(b)||isEnd(b)||isChip(b)||isSwap(b))&&b!==sw&&!kids[0].contains(b)&&!kids[2].contains(b))) return null;
+  const s=btns(kids[0]),e=btns(kids[2]);
+  if(s.length!==1||e.length!==1||!on(s[0])||!on(e[0])) return null;
+  const si=imgs(kids[0]),bi=imgs(s[0]);
+  const startOk=(isChip(s[0])||(isStart(s[0])&&!cls(s[0],'empty-chip')))&&si.length===bi.length;
+  const endOk=isEnd(e[0])&&!isChip(e[0])&&!cls(e[0],'chip-container')&&imgs(kids[2]).length===0&&
+    !kids[2].querySelector('.chip-container');
+  return {start:startOk?bi:[],end:endOk};
+ };"""
+ATTACHMENT_JS = r"""() => {""" + FRAME_SLOTS_JS + r"""
+ const selected=[...document.querySelectorAll('[aria-selected="true"],[aria-pressed="true"],[aria-checked="true"]')]
+   .filter(vis).filter(on).map(e=>(e.innerText||'').trim().replace(/\s+/g,' '));
+ const fs=frameSlots();
+ const images=fs&&fs.end&&fs.start.length===1?fs.start:[];
  return {frames:selected.some(t=>/^(crop_free\s+)?Frames$/.test(t)),
- end_empty:end.length===1&&end[0].querySelectorAll('img').length===0,
- src:images.length===1?(images[0].currentSrc||images[0].src):null}; }"""
+ end_empty:!!fs&&fs.end===true,
+ src:images.length===1?(images[0].currentSrc||images[0].src||null):null};}"""
 
 def attached_reference(page, reference, alternatives):
     from PIL import Image, ImageChops, ImageStat
@@ -233,12 +308,42 @@ def attempt_identity(row_id, retry_pass, accounting):
 
 
 def read_configured_ui(page, row):
-    # Account-menu reads close their overlay; settings are reopened afterwards.
-    balance = base.read_live_balance(page)
+    # J4806/J5134 defect 1: Account only (ULTRA, account, balance) -> close and prove no
+    # backdrop -> Settings only, unobstructed, then one snapshot checked against it.
+    entitlement = base._read_still_entitlement(page)
     base._open_settings_trigger_if_needed(page)
+    require(base._overlay_state(page) == {'backdrops': 0, 'settings': 1},
+            'settings popover missing, duplicated or obstructed by a backdrop')
     raw = page.evaluate(EVIDENCE_JS, None)
-    live, clean = validate_ui(raw, row, balance=balance)
+    live, clean = validate_ui(raw, row, entitlement=entitlement)
     return raw, live, clean
+
+
+@contextmanager
+def model_scope(flow, row):
+    """J5134 defect 2: attach_image_to_prompt re-selects Frames with
+    model=ORBIT_FLOW_VEO_MODEL and no allow_omni. Pin that env var to this row's model
+    for one generate_clip call, bridge only that exact shape, refuse any other model."""
+    model, omni = row['model'], row['model'] == 'Omni 1.2 Flash'
+    require(model in ('Veo 3.1 - Lite', 'Omni 1.2 Flash'), 'unapproved model')
+    original = flow.configure_veo_settings
+    previous = os.environ.get('ORBIT_FLOW_VEO_MODEL')
+    def scoped(page, **kw):
+        require(kw.get('model') == model, 'adapter tried to switch the video model')
+        if 'allow_omni' not in kw:
+            kw = dict(kw, allow_omni=omni)
+        require(kw['allow_omni'] is omni, 'adapter dropped or forced allow_omni')
+        return original(page, **kw)
+    os.environ['ORBIT_FLOW_VEO_MODEL'] = model
+    flow.configure_veo_settings = scoped
+    try:
+        yield
+    finally:
+        flow.configure_veo_settings = original
+        if previous is None:
+            os.environ.pop('ORBIT_FLOW_VEO_MODEL', None)
+        else:
+            os.environ['ORBIT_FLOW_VEO_MODEL'] = previous
 
 
 def write_record(path, value):
@@ -423,9 +528,10 @@ def run_batch(ids, runner_pass, refs, pilot_pass=None, references_pass=None, ret
                     intents.append(intent)
                     attempted.add(row['row_id'])
                 try:
-                    flow.generate_clip(page, prompts[row['row_id']], dest, model=row['model'], start_frame=frame,
-                        attempts=1, resolution='720p', duration_s=8, aspect='16:9',
-                        allow_omni=row['model'] == 'Omni 1.2 Flash', reuse_project=False, create_guard=guard)
+                    with model_scope(flow, row):
+                        flow.generate_clip(page, prompts[row['row_id']], dest, model=row['model'], start_frame=frame,
+                            attempts=1, resolution='720p', duration_s=8, aspect='16:9',
+                            allow_omni=row['model'] == 'Omni 1.2 Flash', reuse_project=False, create_guard=guard)
                     require(evidence.get('charge') == charge, 'output returned without guarded Create')
                     receipt = output_receipt(row, dest, frame_sha, charge)
                     write_record(STATE / f'{tag}.receipt.json', receipt)
