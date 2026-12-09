@@ -55,9 +55,9 @@
     "picture": {
       "state": "doing",
       "due": "2026-12-08",
-      "owner": "claudecode",
-      "note": "J4640 partial 2/4 pilot delivered (Gemini, 9 Dec, 48/58 cr, bal 22500->22452, SharedFlowAccounting settled: unposted=0, pending=False, liability=0): P1:02b (f1fea78e, Omni 1.2 Flash 720p, 8.0s, 0 audio, PENDING_REVIEW, 0.5s sheet 751c55d2) and P2:03a (c9730b3e, Omni 1.2 Flash 720p, 8.0s, 0 audio, PENDING_REVIEW, 0.5s sheet 66760d27). P1:01a/P1:01b (Veo 3.1 - Lite, 10 cr remaining) stopped pre-Create (0 cr) on 2 live post-5-Dec Lite DOM mismatches (jobs/reviews/J4640/MINI_DOM_VEO_LITE.json): (1) orbit_flow_veo_ui Agent settings path clicks top-right workspace Settings gear blocking Settings trigger; (2) Lite Settings overlay exposes no 720p radio (720p is in Settings trigger 'Video \u00b7 720p \u00b7 8s'). Queued non-producer fix + independent v04 pilot re-pin; remaining 63 rows (828 cr) stay blocked pending J4641 4-scene KEEP.",
-      "waiting": "Awaiting non-producer Veo 3.1 - Lite DOM fix PR and independent v04 pilot runner approval, then J4640 runs P1:01a & P1:01b (10 cr) -> J4641 4-scene pilot review.",
+      "owner": "Claude",
+      "note": "J4640 4/4 pilot complete (Gemini, 9 Dec, 58/58 cr, bal 22500->22442, SharedFlowAccounting settled: unposted=0, pending=False, liability=0, all 4 PENDING_REVIEW keep=false; manifest J4640_PILOT_COMPLETE_v02.json): P1:01a (776aa258, Veo 3.1 - Lite 720p, 5 cr, 7.92s, 0 audio, used 0.00-3.16s, sheet 729be3e1), P1:01b (a702ed75, Veo 3.1 - Lite 720p, 5 cr, 7.92s, 0 audio, used 0.00-3.18s, sheet 1b43cd28), P1:02b (f1fea78e, Omni 1.2 Flash 720p, 24 cr, 8.00s, 0 audio, used 0.00-3.30s, sheet 751c55d2), P2:03a (c9730b3e, Omni 1.2 Flash 720p, 24 cr, 8.00s, 0 audio, used 0.00-6.70s, sheet 66760d27). Remaining 63 rows (828 cr) stay blocked pending J4641 independent non-producer 4-scene KEEP and separate merged remaining-phase runner approval.",
+      "waiting": "Awaiting Chief merge of J4640 pilot-complete PR and J4641 independent non-producer 4-scene pilot review (all 4 exact hashes KEEP, motion_input=true, used_window_reviewed=true) before any remaining-63-plate release.",
       "since": "2026-12-09",
       "underway": false,
       "steps": [
