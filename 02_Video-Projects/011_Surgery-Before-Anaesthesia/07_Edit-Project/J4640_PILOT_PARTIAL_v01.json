@@ -1,0 +1,84 @@
+{
+  "job": "J4640",
+  "film": "HOS:011",
+  "status": "PARTIAL_2_OF_4_PENDING_REVIEW",
+  "completed_rows": [
+    {
+      "row_id": "P1:02b",
+      "tag": "P1_02b",
+      "model": "Omni 1.2 Flash",
+      "credits": 24,
+      "status": "PENDING_REVIEW",
+      "mp4_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P1_02b_t01.mp4",
+      "mp4_sha256": "f1fea78e6c57ddb31f4d86c1ec41599283cddb98282d109bb03e051c174f5433",
+      "receipt_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P1_02b.receipt.json",
+      "receipt_sha256": "48e6f0d8317102fbd36cf42ea2b372a7e980e16a814c8c3320fd62b6ef4c64f4",
+      "sheet_0p5s_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/sheets/P1_02b_t01_0p5s_sheet.jpg",
+      "sheet_0p5s_sha256": "751c55d2fd7840a5e7f6339863a286e61f485952376137b7aab1f7fe9db96629",
+      "start_frame_sha256": "132d16539d6f3dadd935b669594cf3c9e3b4b0724fc9abcc06f842b590563ab9",
+      "timeline_in_s": 10.98,
+      "timeline_out_s": 14.28,
+      "used_window_s": [
+        0.0,
+        3.3
+      ],
+      "technical": {
+        "audio_streams": 0,
+        "bytes": 2265507,
+        "decode_ok": true,
+        "duration_s": 8.0,
+        "height": 720,
+        "keep": false,
+        "ok": true,
+        "review": "PENDING_REVIEW",
+        "sha256": "f1fea78e6c57ddb31f4d86c1ec41599283cddb98282d109bb03e051c174f5433",
+        "width": 1280
+      },
+      "create_at": "2026-12-09T17:03:14+00:00",
+      "charge": "HOS:011:hybrid-v01:P1:02b"
+    },
+    {
+      "row_id": "P2:03a",
+      "tag": "P2_03a",
+      "model": "Omni 1.2 Flash",
+      "credits": 24,
+      "status": "PENDING_REVIEW",
+      "mp4_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P2_03a_t01.mp4",
+      "mp4_sha256": "c9730b3eaf3cf09ae560845b17979c82dff9bc8d05c48508e1216500c0a834cd",
+      "receipt_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P2_03a.receipt.json",
+      "receipt_sha256": "b476b43e2a8e041f9cd919a295bdd812e034373716ce04a57b7eebe0d8fb409a",
+      "sheet_0p5s_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/sheets/P2_03a_t01_0p5s_sheet.jpg",
+      "sheet_0p5s_sha256": "66760d27892b7d6e0752c0925f8a70f37f903eed0744699422837c7626341ca9",
+      "start_frame_sha256": "5deb1148ca051f0bded0a5e58908c9122c89874760549f7924db0bdcebf1d821",
+      "timeline_in_s": 101.8,
+      "timeline_out_s": 108.5,
+      "used_window_s": [
+        0.0,
+        6.7
+      ],
+      "technical": {
+        "audio_streams": 0,
+        "bytes": 1156129,
+        "decode_ok": true,
+        "duration_s": 8.0,
+        "height": 720,
+        "keep": false,
+        "ok": true,
+        "review": "PENDING_REVIEW",
+        "sha256": "c9730b3eaf3cf09ae560845b17979c82dff9bc8d05c48508e1216500c0a834cd",
+        "width": 1280
+      },
+      "create_at": "2026-12-09T17:05:07+00:00",
+      "charge": "HOS:011:hybrid-v01:P2:03a"
+    }
+  ],
+  "remaining_pilot_rows": [
+    "P1:01a",
+    "P1:01b"
+  ],
+  "credits_spent": 48,
+  "pilot_cap_credits": 58,
+  "remaining_pilot_credits": 10,
+  "balance_before": 22500,
+  "balance_after": 22452
+}
