@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""J4638 data preparation only. No browser, submission or generation entry point.
+"""J4638 data preparation only (repointed to J4959 v05 by J5251). No browser, submission or generation entry point.
 
 Builds a hash-pinned post-cutover scope without changing historical v04 data.
 The browser runner requires independent exact-commit review before Create.
@@ -118,25 +118,65 @@ def check_submission(row, *, now, model, credits, balance, shared_liability,
     require(phase_reserved + credits <= (58 if pilot else 828), 'phase cap exhausted')
     return credits
 
+CORRECTED_ROW = 'P1:01a'
+CORRECTION = 'PROMPT_CORRECTION_v05_J4959.json'
+
+def validate_correction(v04, v05, correction):
+    """J4959: v05 differs from v04 only by the prescribed P1:01a action phrase."""
+    require(correction['row_id'] == CORRECTED_ROW, 'correction row drift')
+    require(v04['plan_version'] == 'v04' and v05['plan_version'] == 'v05', 'plan version drift')
+    require({k: v for k, v in v04.items() if k not in ('rows', 'plan_version')} ==
+            {k: v for k, v in v05.items() if k not in ('rows', 'plan_version')}, 'plan header drift')
+    require(len(v04['rows']) == len(v05['rows']) == 93, 'exactly 93 timeline rows required')
+    for before, after in zip(v04['rows'], v05['rows']):
+        if before['row_id'] != CORRECTED_ROW:
+            require(before == after, f"{before['row_id']}: v05 row differs from v04")
+            continue
+        require(after['row_id'] == CORRECTED_ROW, 'corrected row identity drift')
+        require({k: v for k, v in before.items() if k not in ('prompt', 'visual')} ==
+                {k: v for k, v in after.items() if k not in ('prompt', 'visual')}, 'P1:01a non-prompt drift')
+        require(before['prompt'] == correction['prompt_before'], 'P1:01a v04 prompt differs from correction record')
+        require(prompt_hash(before['prompt']) == correction['prompt_sha256_before'], 'P1:01a before hash drift')
+        require(correction['action_before'] in before['prompt'] and before['prompt'].count(correction['action_before']) == 1, 'v04 action phrase missing')
+        require(before['prompt'].replace(correction['action_before'], correction['action_after']) == after['prompt'], 'P1:01a changed beyond the J4959 action phrase')
+        require(after['prompt'] == correction['prompt_after'], 'P1:01a v05 prompt differs from correction record')
+        require(prompt_hash(after['prompt']) == correction['prompt_sha256_after'], 'P1:01a after hash drift')
+        require('snaps open' not in after['prompt'], 'stale v04 "snaps open" action')
+
+def board_name(part):
+    return f'parts/part-0{part}_plates_v05.json' if part == 1 else f'parts/part-0{part}_plates_v04.json'
+
 def build(*, delivery=None):
     old = read(HERE / 'PICTURE_PLAN_v03.json')
-    plan = read(HERE / 'PICTURE_PLAN_v04.json')
+    v04 = read(HERE / 'PICTURE_PLAN_v04.json')
+    plan = read(HERE / 'PICTURE_PLAN_v05.json')
+    correction = read(HERE / CORRECTION)
     ruling = read(HERE / 'J4636_PICTURE_SCOPE.json')
+    validate_correction(v04, plan, correction)
+    validate_plans(old, v04, ruling)
     moving, free = validate_plans(old, plan, ruling)
     pins = {}
-    for name in ['PICTURE_PLAN_v03.json', 'PICTURE_PLAN_v04.json', 'PROMPT_AUDIT_v04.json', 'J4636_PICTURE_SCOPE.json', 'J4636_CHIEF_DECISION.md', 'J2659_CHIEF_DECISION.md']:
+    for name in ['PICTURE_PLAN_v03.json', 'PICTURE_PLAN_v04.json', 'PICTURE_PLAN_v05.json', 'PROMPT_AUDIT_v04.json', 'J4636_PICTURE_SCOPE.json', 'J4636_CHIEF_DECISION.md', 'J2659_CHIEF_DECISION.md']:
         pins[name] = digest(HERE / name)
     for part in range(1, 6):
-        name = f'parts/part-0{part}_plates_v04.json'
+        name = board_name(part)
         pins[name] = digest(HERE / name)
+    pins[CORRECTION] = digest(HERE / CORRECTION)
+    require(correction['source_files']['PICTURE_PLAN_v04.json'] == pins['PICTURE_PLAN_v04.json'], 'correction source plan hash differs')
+    require(correction['source_files']['parts/part-01_plates_v04.json'] == digest(HERE / 'parts/part-01_plates_v04.json'), 'correction source board hash differs')
+    require(correction['new_files'] == {k: pins[k] for k in correction['new_files']}, 'correction output hash differs')
     historical = read(HERE / 'PASS1_SCOPE_J3736.json')
     require(digest(HERE / 'PICTURE_PLAN_v04.json') == historical['plan_sha256'], 'source plan hash differs')
     scoped = {r['row_id']: r for r in historical['rows']}
     rows = []
     for r in moving:
         s = scoped[r['row_id']]
-        require(prompt_hash(r['prompt']) == s['prompt_sha256'], 'source prompt hash drift')
-        board = read(HERE / 'parts' / f"part-0{r['part']}_plates_v04.json")
+        if r['row_id'] == CORRECTED_ROW:
+            require(s['prompt_sha256'] == correction['prompt_sha256_before'], 'historical P1:01a hash drift')
+            require(prompt_hash(r['prompt']) == correction['prompt_sha256_after'], 'corrected prompt hash drift')
+        else:
+            require(prompt_hash(r['prompt']) == s['prompt_sha256'], 'source prompt hash drift')
+        board = read(HERE / board_name(r['part']))
         plate = next(p for p in board['plates'] if f"P{r['part']}:{p['id']}" == r['row_id'])
         require(plate['prompt'] == r['prompt'], 'board prompt mismatch')
         require((plate['t_s'], plate['t_end_s'], plate['use_s']) == (r['in_s'], r['out_s'], r['duration_s']), 'board timing mismatch')
