@@ -817,25 +817,98 @@ def _lock_veo_in_agent_settings(
     return selected
 
 
+def _prompt_settings_popover_open(page) -> bool:
+    """Return True iff Flow's prompt-bar settings popover is visibly open."""
+    return bool(
+        page.evaluate(
+            r"""() => {
+              const visible = e => {
+                const r = e.getBoundingClientRect();
+                const s = getComputedStyle(e);
+                return r.width > 0 && r.height > 0 && s.visibility !== 'hidden' && s.display !== 'none';
+              };
+              const shown = q => [...document.querySelectorAll(q)].filter(visible);
+              if (shown('button[aria-label="Select model family"]').length > 0) return true;
+              const modeCtrls = shown('button[role=tab], button[role=radio], [role=tab], [role=radio]')
+                .filter(b => {
+                  const aria = (b.getAttribute('aria-label') || '').trim();
+                  if (/Settings trigger/i.test(aria)) return false;
+                  const r = b.getBoundingClientRect();
+                  const t = (b.innerText || '').trim().replace(/\n/g, ' ');
+                  return r.width > 20 && r.height > 10 && /\bImage\b|\bVideo\b/i.test(t);
+                });
+              if (modeCtrls.length > 0) return true;
+              return shown('button').some(b => {
+                const aria = (b.getAttribute('aria-label') || '').trim();
+                if (/Settings trigger/i.test(aria)) return false;
+                const t = (b.innerText || '').trim().replace(/\n/g, ' ');
+                return /arrow_drop_down/i.test(t) && /Veo 3|Omni|Nano Banana/i.test(t);
+              });
+            }"""
+        )
+    )
+
+
+def _has_prompt_settings_pill(page) -> bool:
+    """Return True if a visible prompt-bar Settings trigger / settings pill exists."""
+    return bool(
+        page.evaluate(
+            r"""() => {
+              const visible = e => {
+                const r = e.getBoundingClientRect();
+                const s = getComputedStyle(e);
+                return r.width > 0 && r.height > 0 && s.visibility !== 'hidden' && s.display !== 'none';
+              };
+              const buttons = [...document.querySelectorAll('button')].filter(visible);
+              if (buttons.some(b =>
+                (b.getAttribute('aria-label') || '').trim() === 'Settings trigger' &&
+                !b.disabled && b.getAttribute('aria-disabled') !== 'true'
+              )) {
+                return true;
+              }
+              return buttons.some(b => {
+                const r = b.getBoundingClientRect();
+                return r.width > 40 && r.height > 16
+                  && !b.disabled && b.getAttribute('aria-disabled') !== 'true'
+                  && /Nano Banana|Video ·|Omni Flash|Omni 1|Veo 3|crop_16_9/.test(b.innerText || '');
+              });
+            }"""
+        )
+    )
+
+
 def _open_prompt_settings_pill(page) -> None:
-    """Click the prompt-bar settings pill (Nano Banana / Video · / Omni / Veo)."""
+    """Click the prompt-bar settings pill (preferring aria-label='Settings trigger') and verify it opened."""
+    if _prompt_settings_popover_open(page):
+        return
     box = page.evaluate(
-        """() => {
-          for (const b of document.querySelectorAll('button')) {
-            const t = (b.innerText || '');
-            if (/Nano Banana|Video ·|Omni Flash|Omni 1|Veo 3|crop_16_9/.test(t)) {
-              const r = b.getBoundingClientRect();
-              if (r.width > 40 && r.height > 16)
-                return { x: r.x + r.width / 2, y: r.y + r.height / 2, t: t.trim().slice(0, 80) };
-            }
-          }
-          return null;
+        r"""() => {
+          const visible = e => {
+            const r = e.getBoundingClientRect();
+            const s = getComputedStyle(e);
+            return r.width > 0 && r.height > 0 && s.visibility !== 'hidden' && s.display !== 'none';
+          };
+          const enabled = e => !e.disabled && e.getAttribute('aria-disabled') !== 'true';
+          const buttons = [...document.querySelectorAll('button')].filter(visible).filter(enabled);
+          const trigger = buttons.find(b => (b.getAttribute('aria-label') || '').trim() === 'Settings trigger');
+          const target = trigger || buttons.find(b => {
+            const r = b.getBoundingClientRect();
+            return r.width > 40 && r.height > 16
+              && /Nano Banana|Video ·|Omni Flash|Omni 1|Veo 3|crop_16_9/.test(b.innerText || '');
+          });
+          if (!target) return null;
+          const r = target.getBoundingClientRect();
+          const x = (r.x ?? r.left) + r.width / 2;
+          const y = (r.y ?? r.top) + r.height / 2;
+          return { x, y, t: (target.innerText || '').trim().slice(0, 80) };
         }"""
     )
     if not box:
         raise RuntimeError("Flow prompt settings pill not found")
     page.mouse.click(box["x"], box["y"])
     page.wait_for_timeout(900)
+    if not _prompt_settings_popover_open(page):
+        raise RuntimeError("Flow prompt settings popover did not open")
 
 
 def _select_video_tab(page) -> None:
@@ -1058,7 +1131,42 @@ def configure_veo_settings(
     dismiss_banners(page)
     _ensure_create_prompt_mode(page)
 
-    # --- Sep 2026 Agent settings drawer (flow.google.com) ---
+    # --- Primary prompt-bar Settings trigger popover path (post-5 Dec Flow) ---
+    # Try prompt-bar Settings trigger BEFORE any Agent settings / tune fallback:
+    # top-right button[aria-label="Settings"] now opens workspace view settings whose
+    # backdrop intercepts Settings trigger clicks (J4640 / J5252).
+    if _prompt_settings_popover_open(page) or _has_prompt_settings_pill(page):
+        try:
+            _open_prompt_settings_pill(page)
+            _select_video_tab(page)
+            selected = _select_veo_from_dropdown(
+                page, model, allow_omni_1_2=allow_omni
+            )
+            _set_video_aspect_and_outputs(
+                page,
+                frames_mode=frames_mode,
+                ingredients_mode=ingredients_mode,
+                aspect=aspect,
+                duration_s=duration_s,
+                resolution=resolution,
+                model=selected,
+            )
+            print(f"  video model locked: {selected}", flush=True)
+            page.keyboard.press("Escape")
+            page.wait_for_timeout(500)
+            print("  settings closed via escape (prompt pill)", flush=True)
+            return
+        except ValueError:
+            raise
+        except Exception as e:
+            print(f"  prompt-pill settings path failed ({e}); trying legacy fallbacks…", flush=True)
+            try:
+                page.keyboard.press("Escape")
+            except Exception:
+                pass
+            page.wait_for_timeout(400)
+
+    # --- Legacy Sep 2026 Agent settings drawer fallback (only if prompt pill absent/failed) ---
     # Skip Agent drawer when non-default aspect/duration/Omni needs prompt popover.
     if aspect == "16:9" and duration_s == 8 and not is_omni_model(model):
         try:
@@ -1067,42 +1175,15 @@ def configure_veo_settings(
             )
             print(f"  video model locked via Agent settings: {selected}", flush=True)
             return
+        except ValueError:
+            raise
         except Exception as e:
-            print(f"  Agent settings path failed ({e}); trying prompt pill…", flush=True)
+            print(f"  Agent settings path failed ({e}); trying legacy tune…", flush=True)
             try:
                 page.keyboard.press("Escape")
             except Exception:
                 pass
             page.wait_for_timeout(400)
-
-    # --- New prompt-bar popover path ---
-    try:
-        _open_prompt_settings_pill(page)
-        _select_video_tab(page)
-        selected = _select_veo_from_dropdown(
-            page, model, allow_omni_1_2=allow_omni
-        )
-        _set_video_aspect_and_outputs(
-            page,
-            frames_mode=frames_mode,
-            ingredients_mode=ingredients_mode,
-            aspect=aspect,
-            duration_s=duration_s,
-            resolution=resolution,
-            model=selected,
-        )
-        print(f"  video model locked: {selected}", flush=True)
-        page.keyboard.press("Escape")
-        page.wait_for_timeout(500)
-        print("  settings closed via escape (prompt pill)", flush=True)
-        return
-    except Exception as e:
-        print(f"  prompt-pill settings path failed ({e}); trying legacy tune…", flush=True)
-        try:
-            page.keyboard.press("Escape")
-        except Exception:
-            pass
-        page.wait_for_timeout(400)
 
     # --- Legacy Agent tune/Settings path ---
     # Enter Agent mode if tune is only available there

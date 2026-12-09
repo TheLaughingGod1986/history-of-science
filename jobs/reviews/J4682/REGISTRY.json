@@ -88,6 +88,13 @@
   "reviewed_findings": [],
   "source": "test_studio_spend_destination.py"
  },
+ "705e9a591fc44161f35c8edff6baac86af31d036bcda98ad895876ccce1fc1af": {
+  "class": "dynamic_consumer",
+  "dependencies": [
+   "02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/_mint_flow_v01_pass1.py"
+  ],
+  "source": "02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/hybrid_runner_v02.py"
+ },
  "85a928e3c316bacaed9b5a0ad5c9d3c54bc99f90fef9095ae75a5b3afccfe60a": {
   "class": "read_only_test",
   "reviewed_findings": [],

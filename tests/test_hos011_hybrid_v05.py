@@ -184,6 +184,347 @@ def types_ns(**kw):
     return types.SimpleNamespace(**kw)
 
 
+class VeoLitePromptPillOrder(unittest.TestCase):
+    """J5252 Defect 1: configure_veo_settings must try prompt Settings trigger first."""
+
+    @classmethod
+    def setUpClass(cls):
+        sys.path.insert(0, str(ROOT / '04_Audio/tools'))
+        import orbit_flow_veo_ui as flow
+        cls.flow = flow
+
+    def test_configure_veo_settings_uses_prompt_pill_first_for_veo_lite(self):
+        from unittest.mock import patch
+        events = []
+        page = Mock()
+        page.keyboard = Mock()
+        with patch.object(self.flow, 'dismiss_banners', side_effect=lambda _: events.append('dismiss')), \
+             patch.object(self.flow, '_ensure_create_prompt_mode', side_effect=lambda _: events.append('create_mode')), \
+             patch.object(self.flow, '_prompt_settings_popover_open', return_value=False), \
+             patch.object(self.flow, '_has_prompt_settings_pill', return_value=True), \
+             patch.object(self.flow, '_open_prompt_settings_pill', side_effect=lambda _: events.append('open_pill')), \
+             patch.object(self.flow, '_select_video_tab', side_effect=lambda _: events.append('video_tab')), \
+             patch.object(self.flow, '_select_veo_from_dropdown', side_effect=lambda p, m, **kw: events.append(('dropdown', m, kw)) or m), \
+             patch.object(self.flow, '_set_video_aspect_and_outputs', side_effect=lambda p, **kw: events.append(('aspect', kw))), \
+             patch.object(self.flow, '_lock_veo_in_agent_settings', side_effect=AssertionError('top-right Settings / Agent drawer must not run first')) as agent_lock, \
+             patch.object(self.flow, '_open_agent_settings_drawer', side_effect=AssertionError('top-right Settings must not be clicked')) as agent_drawer:
+            self.flow.configure_veo_settings(
+                page,
+                model='Veo 3.1 - Lite',
+                frames_mode=True,
+                aspect='16:9',
+                duration_s=8,
+                resolution='720p',
+                allow_omni=False,
+            )
+        agent_lock.assert_not_called()
+        agent_drawer.assert_not_called()
+        self.assertEqual(
+            [e[0] if isinstance(e, tuple) else e for e in events],
+            ['dismiss', 'create_mode', 'open_pill', 'video_tab', 'dropdown', 'aspect'],
+        )
+        page.keyboard.press.assert_called_once_with('Escape')
+
+    def test_configure_veo_settings_falls_back_to_agent_drawer_only_when_pill_absent(self):
+        from unittest.mock import patch
+        page = Mock()
+        with patch.object(self.flow, 'dismiss_banners'), \
+             patch.object(self.flow, '_ensure_create_prompt_mode'), \
+             patch.object(self.flow, '_prompt_settings_popover_open', return_value=False), \
+             patch.object(self.flow, '_has_prompt_settings_pill', return_value=False), \
+             patch.object(self.flow, '_open_prompt_settings_pill') as open_pill, \
+             patch.object(self.flow, '_lock_veo_in_agent_settings', return_value='Veo 3.1 - Lite') as agent_lock:
+            self.flow.configure_veo_settings(
+                page, model='Veo 3.1 - Lite', aspect='16:9', duration_s=8, allow_omni=False
+            )
+        open_pill.assert_not_called()
+        agent_lock.assert_called_once()
+
+    def test_open_prompt_settings_pill_prefers_settings_trigger_and_verifies_open(self):
+        import json
+        import subprocess
+
+        def run_node(js, state):
+            script = r'''
+const inp = JSON.parse(require('fs').readFileSync(0, 'utf8'));
+const fn = eval('(' + inp.js + ')');
+const mk = (o) => ({
+  innerText: o.text || '',
+  disabled: !!o.disabled,
+  getAttribute: (k) => k === 'aria-label' ? (o.aria || null) : k === 'role' ? (o.role || null) : k === 'aria-disabled' ? (o.ariaDisabled || null) : null,
+  getBoundingClientRect: () => o.rect || { left: 0, top: 0, x: 0, y: 0, width: 80, height: 24 },
+});
+const nodes = (inp.state.nodes || []).map(mk);
+global.getComputedStyle = () => ({ visibility: 'visible', display: 'block' });
+global.document = {
+  querySelectorAll: (q) => {
+    if (q === 'button') return nodes.filter((n, i) => (inp.state.nodes[i].tag || 'button') === 'button');
+    if (q === 'button[aria-label="Select model family"]') {
+      return nodes.filter((n, i) => (inp.state.nodes[i].tag || 'button') === 'button' && n.getAttribute('aria-label') === 'Select model family');
+    }
+    if (q.includes('role=tab') || q.includes('role=radio')) {
+      return nodes.filter((n) => ['tab', 'radio'].includes(n.getAttribute('role')));
+    }
+    return [];
+  }
+};
+process.stdout.write(JSON.stringify({ result: fn() }));
+'''
+            out = subprocess.check_output(
+                ['node', '-e', script],
+                input=json.dumps({'js': js, 'state': state}).encode(),
+            )
+            return json.loads(out)['result']
+
+        # Case 1: distracting crop_16_9 button comes BEFORE Settings trigger; must click Settings trigger and verify open.
+        state = {
+            'nodes': [
+                {'text': 'settings_2', 'aria': 'Settings', 'rect': {'x': 900, 'y': 10, 'width': 40, 'height': 40}},
+                {'text': 'crop_16_9 distractor', 'rect': {'x': 50, 'y': 50, 'width': 120, 'height': 30}},
+                {'text': 'Video · 720p · 8s\ncrop_16_9\nx1', 'aria': 'Settings trigger', 'rect': {'x': 400, 'y': 700, 'width': 160, 'height': 40}},
+            ]
+        }
+        clicks = []
+        page = Mock()
+        page.evaluate.side_effect = lambda js, *_: run_node(js, state)
+
+        def on_click(x, y):
+            clicks.append((x, y))
+            state['nodes'].append({'text': 'Veo 3.1 - Lite arrow_drop_down', 'aria': 'Select model family', 'rect': {'x': 400, 'y': 500, 'width': 180, 'height': 36}})
+
+        page.mouse.click.side_effect = on_click
+        self.flow._open_prompt_settings_pill(page)
+        self.assertEqual(clicks, [(480.0, 720.0)])
+
+        # Case 2: already open -> does not click again (won't toggle closed).
+        self.flow._open_prompt_settings_pill(page)
+        self.assertEqual(len(clicks), 1)
+
+        # Case 3: click intercepted by backdrop -> popover never opens -> RuntimeError.
+        blocked_state = {
+            'nodes': [
+                {'text': 'Video · 720p · 8s\ncrop_16_9\nx1', 'aria': 'Settings trigger', 'rect': {'x': 400, 'y': 700, 'width': 160, 'height': 40}},
+            ]
+        }
+        blocked_page = Mock()
+        blocked_page.evaluate.side_effect = lambda js, *_: run_node(js, blocked_state)
+        with self.assertRaisesRegex(RuntimeError, 'popover did not open'):
+            self.flow._open_prompt_settings_pill(blocked_page)
+        blocked_page.mouse.click.assert_called_once_with(480.0, 720.0)
+
+
+class VeoLiteLiveResolution(unittest.TestCase):
+    """J5252 Defect 2: Veo 3.1 - Lite Settings trigger 720p fallback vs strict Omni overlay 720p."""
+
+    def setUp(self):
+        self.lite_row = dict(model='Veo 3.1 - Lite', max_credits=5)
+        self.omni_row = dict(model='Omni 1.2 Flash', max_credits=24)
+        self.entitlement = dict(
+            account_sha256=runner.base.REQUIRED_ACCOUNT_SHA256,
+            ultra=True,
+            balance=22452,
+            read_at='2026-12-09T17:01:42Z',
+            monotonic=runner.time.monotonic(),
+        )
+        self.lite_raw = dict(
+            host='flow.google.com',
+            models=['Veo 3.1 - Lite'],
+            outputs=['x1'],
+            aspects=['16:9'],
+            durations=['8s'],
+            resolution=[],
+            resolution_controls=[],
+            trigger_resolution=['720p'],
+            omni_lengths=[],
+            prices=['Generating will use 5 credits'],
+            ultra=False,
+            create_count=1,
+            accounts=[runner.base.REQUIRED_ACCOUNT_SHA256],
+            balances=[],
+        )
+        self.omni_raw = dict(
+            host='flow.google.com',
+            models=['Omni 1.2 Flash'],
+            outputs=['x1'],
+            aspects=['16:9'],
+            durations=[],
+            resolution=['720p'],
+            resolution_controls=['360p', '720p'],
+            trigger_resolution=['720p'],
+            omni_lengths=[dict(value=5, min=0, max=12, raw=['0', '12', '5'], disabled=False, displayed_s=[8], labels=[8])],
+            prices=['Generating will use 24 credits'],
+            ultra=False,
+            create_count=1,
+            accounts=[runner.base.REQUIRED_ACCOUNT_SHA256],
+            balances=[],
+        )
+
+    def test_validate_ui_accepts_live_veo_lite_trigger_720p(self):
+        bal, clean = runner.validate_ui(self.lite_raw, self.lite_row, entitlement=self.entitlement)
+        self.assertEqual(bal, 22452)
+        self.assertEqual(clean['trigger_resolution'], ['720p'])
+        self.assertEqual(clean['resolution'], [])
+        # Also still accepts checked overlay 720p radio if Flow adds one later.
+        bal2, _ = runner.validate_ui(
+            dict(self.lite_raw, resolution=['720p'], resolution_controls=['360p', '720p'], trigger_resolution=[]),
+            self.lite_row,
+            entitlement=self.entitlement,
+        )
+        self.assertEqual(bal2, 22452)
+
+    def test_validate_ui_refuses_bad_lite_trigger_or_non_720p_controls(self):
+        bad_cases = [
+            {'trigger_resolution': []},
+            {'trigger_resolution': ['360p']},
+            {'trigger_resolution': ['1080p']},
+            {'trigger_resolution': ['720p', '360p']},
+            {'trigger_resolution': ['AMBIGUOUS']},
+            {'resolution_controls': ['360p']},
+            {'resolution_controls': ['360p', '720p']},
+            {'resolution_controls': ['1080p']},
+            {'resolution_controls': None},
+            {'resolution': ['360p']},
+            {'resolution': ['1080p']},
+        ]
+        for changes in bad_cases:
+            with self.subTest(changes=changes), self.assertRaises(runner.GuardError):
+                runner.validate_ui(dict(self.lite_raw, **changes), self.lite_row, entitlement=self.entitlement)
+
+    def test_omni_still_requires_overlay_720p_even_when_trigger_shows_720p(self):
+        bal, _ = runner.validate_ui(self.omni_raw, self.omni_row, entitlement=self.entitlement)
+        self.assertEqual(bal, 22452)
+        for changes in (
+            {'resolution': [], 'resolution_controls': [], 'trigger_resolution': ['720p']},
+            {'resolution': ['360p'], 'trigger_resolution': ['720p']},
+        ):
+            with self.subTest(changes=changes), self.assertRaises(runner.GuardError):
+                runner.validate_ui(dict(self.omni_raw, **changes), self.omni_row, entitlement=self.entitlement)
+
+    def test_live_js_probe_veo_lite_and_omni_resolution_and_trigger(self):
+        import json
+        import subprocess
+
+        def probe(nodes, body, sliders=(), labels=()):
+            script = r'''
+const inp = JSON.parse(require('fs').readFileSync(0, 'utf8'));
+const fn = eval('(' + inp.js + ')');
+const hit = {};
+const mk = (o) => ({
+  innerText: o.text || '',
+  disabled: !!o.disabled,
+  value: o.value, min: o.min, max: o.max,
+  parentElement: o.parentText ? { parentElement: { innerText: o.parentText } } : null,
+  getAttribute: (k) => {
+    if (k === 'aria-label') return o.aria || null;
+    if (k === 'role') return o.role || null;
+    if (k === 'aria-checked') return o.checked ? 'true' : (o.role === 'radio' ? 'false' : null);
+    if (k === 'aria-selected') return o.selected ? 'true' : null;
+    if (k === 'aria-disabled') return o.ariaDisabled ? 'true' : null;
+    return null;
+  },
+  closest: (sel) => o.inside && sel.includes(o.inside) ? {} : null,
+  getBoundingClientRect: () => ({ left: 100, top: 100, width: 40, height: 40 }),
+  contains: (x) => x === hit,
+});
+const nodes = inp.nodes.map(mk);
+const sliders = inp.sliders.map(mk);
+const labels = inp.labels.map(mk);
+global.location = { hostname: 'flow.google.com' };
+global.innerWidth = 1000; global.innerHeight = 1000;
+global.getComputedStyle = () => ({ visibility: 'visible', display: 'block' });
+global.document = {
+  body: { innerText: inp.body },
+  elementFromPoint: () => hit,
+  querySelectorAll: (q) => {
+    if (q === 'button') return nodes.filter((n, i) => (inp.nodes[i].tag || 'button') === 'button');
+    if (q.startsWith('input[')) return sliders;
+    if (q === 'div,span') return labels;
+    if (q === '[aria-label]') return nodes.filter((n) => n.getAttribute('aria-label'));
+    if (q.includes('[aria-selected="true"]')) return nodes.filter((n) => n.getAttribute('aria-selected') === 'true' || n.getAttribute('aria-checked') === 'true');
+    if (q.includes('[role="radio"]')) return nodes.filter((n) => ['radio', 'tab', 'menuitemradio'].includes(n.getAttribute('role')));
+    return [];
+  }
+};
+const ev = fn(null);
+const check = fn(ev);
+process.stdout.write(JSON.stringify({ ev, check }));
+'''
+            return json.loads(subprocess.check_output(
+                ['node', '-e', script],
+                input=json.dumps({'js': runner.EVIDENCE_JS, 'nodes': nodes, 'body': body, 'sliders': sliders, 'labels': labels}).encode(),
+            ))
+
+        # Exact post-5-Dec Veo 3.1 - Lite DOM from MINI_DOM_VEO_LITE.json
+        base_lite_nodes = [
+            {'role': 'radio', 'text': 'videocam Video', 'checked': True},
+            {'role': 'radio', 'text': 'crop_free Frames', 'checked': True},
+            {'role': 'radio', 'text': 'crop_16_9 16:9', 'checked': True},
+            {'aria': 'Select model family', 'text': 'Veo 3.1 - Lite arrow_drop_down'},
+            {'role': 'radio', 'text': '4s', 'checked': False},
+            {'role': 'radio', 'text': '6s', 'checked': False},
+            {'role': 'radio', 'text': '8s', 'checked': True},
+            {'role': 'radio', 'text': 'x1', 'checked': True},
+            {'aria': 'Settings trigger', 'text': 'Video · 720p · 8s\ncrop_16_9\nx1'},
+            {'text': 'Create'},
+        ]
+        lite_body = 'Generating will use 5 credits\n'
+        out = probe(base_lite_nodes, lite_body)
+        ev = dict(out['ev'], accounts=[runner.base.REQUIRED_ACCOUNT_SHA256])
+        self.assertEqual(ev['resolution'], [])
+        self.assertEqual(ev['resolution_controls'], [])
+        self.assertEqual(ev['trigger_resolution'], ['720p'])
+        self.assertEqual(ev['durations'], ['8s'])
+        self.assertEqual(ev['prices'], ['Generating will use 5 credits'])
+        self.assertTrue(out['check']['ready'])
+        self.assertEqual(runner.validate_ui(ev, self.lite_row, entitlement=self.entitlement)[0], 22452)
+
+        # Gallery tile button showing 1080p must not pollute overlay resolution_controls.
+        with_gallery = probe(base_lite_nodes + [{'text': '1080p', 'inside': 'flow-image-tile'}], lite_body)
+        self.assertEqual(with_gallery['ev']['resolution_controls'], [])
+        runner.validate_ui(dict(with_gallery['ev'], accounts=[runner.base.REQUIRED_ACCOUNT_SHA256]), self.lite_row, entitlement=self.entitlement)
+
+        # Trigger showing 360p -> refused.
+        bad_360 = [dict(n, text='Video · 360p · 8s\ncrop_16_9\nx1') if n.get('aria') == 'Settings trigger' else n for n in base_lite_nodes]
+        ev_360 = dict(probe(bad_360, lite_body)['ev'], accounts=[runner.base.REQUIRED_ACCOUNT_SHA256])
+        self.assertEqual(ev_360['trigger_resolution'], ['360p'])
+        with self.assertRaises(runner.GuardError):
+            runner.validate_ui(ev_360, self.lite_row, entitlement=self.entitlement)
+
+        # Duplicate Settings trigger -> AMBIGUOUS -> refused.
+        dup_trigger = base_lite_nodes + [{'aria': 'Settings trigger', 'text': 'Video · 720p · 8s'}]
+        ev_dup = dict(probe(dup_trigger, lite_body)['ev'], accounts=[runner.base.REQUIRED_ACCOUNT_SHA256])
+        self.assertEqual(ev_dup['trigger_resolution'], ['AMBIGUOUS'])
+        with self.assertRaises(runner.GuardError):
+            runner.validate_ui(ev_dup, self.lite_row, entitlement=self.entitlement)
+
+        # Visible unchecked 360p radio in overlay -> resolution_controls=['360p'] -> refused.
+        with_360_radio = base_lite_nodes + [{'role': 'radio', 'text': '360p', 'checked': False}]
+        ev_360_radio = dict(probe(with_360_radio, lite_body)['ev'], accounts=[runner.base.REQUIRED_ACCOUNT_SHA256])
+        self.assertEqual(ev_360_radio['resolution_controls'], ['360p'])
+        with self.assertRaises(runner.GuardError):
+            runner.validate_ui(ev_360_radio, self.lite_row, entitlement=self.entitlement)
+
+        # Omni with trigger showing 720p but unchecked overlay radio -> still refused.
+        omni_nodes = [
+            {'role': 'radio', 'text': 'crop_16_9 16:9', 'checked': True},
+            {'aria': 'Select model family', 'text': 'Omni 1.2 Flash arrow_drop_down'},
+            {'role': 'radio', 'text': 'x1', 'checked': True},
+            {'aria': 'Settings trigger', 'text': 'Video · 720p · 8s\ncrop_16_9\nx1'},
+            {'text': 'Create'},
+        ]
+        omni_out = probe(
+            omni_nodes,
+            'Generating will use 24 credits\n',
+            sliders=[{'aria': 'Length', 'value': '5', 'min': '0', 'max': '12', 'parentText': 'Length\n8s'}],
+            labels=[{'text': 'Length 8 sec'}],
+        )
+        ev_omni = dict(omni_out['ev'], accounts=[runner.base.REQUIRED_ACCOUNT_SHA256])
+        self.assertEqual(ev_omni['resolution'], [])
+        self.assertEqual(ev_omni['trigger_resolution'], ['720p'])
+        with self.assertRaises(runner.GuardError):
+            runner.validate_ui(ev_omni, self.omni_row, entitlement=self.entitlement)
+
+
 for name in [n for n in dir(batch_mod.Batch) if n.startswith('test_')]:
     if not hasattr(P101aSubmission, name) or name not in P101aSubmission.__dict__:
         setattr(P101aSubmission, name, None)
