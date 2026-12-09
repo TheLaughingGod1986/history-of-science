@@ -29,7 +29,7 @@ spec = importlib.util.spec_from_file_location('hos011_hybrid_accounting', BASE)
 base = importlib.util.module_from_spec(spec)
 sys.modules[spec.name] = base
 spec.loader.exec_module(base)
-SCOPE = HERE / 'HYBRID_SCOPE_v01_J4638.json'
+SCOPE = HERE / 'HYBRID_SCOPE_v02_J4959.json'
 STATE = Path.home() / '_desk/state/flow/hos011-hybrid-v01'
 MEDIA = Path('/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia')
 FLOW_HELPER = ROOT / '04_Audio/tools/orbit_flow_veo_ui.py'
@@ -388,7 +388,7 @@ def run_batch(ids, runner_pass, refs, pilot_pass=None, references_pass=None, ret
     STATE.mkdir(parents=True, exist_ok=True)
     archive = MEDIA / '04_Generated-Clips/hybrid_v01'
     archive.mkdir(parents=True, exist_ok=True)
-    prompts = {r['row_id']: r['prompt'] for r in read(HERE / 'PICTURE_PLAN_v04.json')['rows']}
+    prompts = {r['row_id']: r['prompt'] for r in read(HERE / 'PICTURE_PLAN_v05.json')['rows']}
     with base.SharedFlowAccounting() as accounting:
         require(not accounting.snapshot()['pending'], 'shared pending Create unresolved')
         intents = prior_intents(STATE, accounting)
