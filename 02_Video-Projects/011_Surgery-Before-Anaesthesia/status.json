@@ -56,15 +56,15 @@
       "state": "doing",
       "due": "2026-12-08",
       "owner": "Claude",
-      "note": "J4640 4/4 pilot complete (Gemini, 9 Dec, 58/58 cr, bal 22500->22442, SharedFlowAccounting settled: unposted=0, pending=False, liability=0, all 4 PENDING_REVIEW keep=false; manifest J4640_PILOT_COMPLETE_v02.json): P1:01a (776aa258, Veo 3.1 - Lite 720p, 5 cr, 7.92s, 0 audio, used 0.00-3.16s, sheet 729be3e1), P1:01b (a702ed75, Veo 3.1 - Lite 720p, 5 cr, 7.92s, 0 audio, used 0.00-3.18s, sheet 1b43cd28), P1:02b (f1fea78e, Omni 1.2 Flash 720p, 24 cr, 8.00s, 0 audio, used 0.00-3.30s, sheet 751c55d2), P2:03a (c9730b3e, Omni 1.2 Flash 720p, 24 cr, 8.00s, 0 audio, used 0.00-6.70s, sheet 66760d27). Remaining 63 rows (828 cr) stay blocked pending J4641 independent non-producer 4-scene KEEP and separate merged remaining-phase runner approval.",
-      "waiting": "Awaiting Chief merge of J4640 pilot-complete PR and J4641 independent non-producer 4-scene pilot review (all 4 exact hashes KEEP, motion_input=true, used_window_reviewed=true) before any remaining-63-plate release.",
-      "since": "2026-12-09",
+      "note": "J4642 63/63 remaining plates complete (10 Dec 00:49-02:50Z, detached tmux J4642-flow started by claudecode, monitored/archived by gemini, 13/13 batches exit=0, 828/828 remaining cr, bal 22442->21614, 886/886 whole-film total, SharedFlowAccounting settled: unposted=0, remaining_reservations=0, liability=0, pending=False, OWB ledger HOS:011=886.0; manifest J4642_REMAINING_COMPLETE_v01.json sha256 32b5fc5c): 36 Veo 3.1 - Lite (180 cr) + 27 Omni 1.2 Flash 720p (648 cr), all 63 MP4s (1280x720, 0 audio, decode_ok=true), receipts, and 0.5s sheets archived on studio-live under hybrid_v01/ strictly PENDING_REVIEW (keep=false). 4 pilot plates KEEP (J5262) and 26 free rows preserved.",
+      "waiting": "Awaiting independent Chief merge of J4642 delivery records PR and J4643 independent non-producer complete picture review of all 63 remaining plates (plus 4 pilot KEEP + 26 free rows) before J4644 final assembly.",
+      "since": "2026-12-10",
       "underway": false,
       "steps": [
-        26,
+        30,
         93
       ],
-      "steps_unit": "rows built (26 free; 67 generated pending gated production)"
+      "steps_unit": "rows accepted (26 free + 4 pilot KEEP; 63 remaining built PENDING_REVIEW)"
     },
     "edit": {
       "state": "todo",
