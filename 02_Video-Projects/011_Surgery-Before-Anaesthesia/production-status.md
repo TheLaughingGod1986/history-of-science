@@ -310,3 +310,20 @@ Script score: 91.1/100 · PASS
 -- gate:episode: PASS
 ALL CHECKS PASS
 ```
+
+
+## J4642 — 10 December 2026: remaining 63 plates complete (PENDING_REVIEW)
+
+All 63 remaining Flow moving plates for HOS 011 completed cleanly across 13 guarded batches (`<=5` rows/batch, `exit=0` on every batch, `2026-12-10T00:49:31Z` to `02:50:02Z`) under merged `J5267_RUNNER_APPROVAL_v05_REMAINING.json`, `J5262_PILOT_APPROVAL_v01.json`, `J5269_REFERENCES_APPROVAL_REMAINING_v01.json` (58 rows), and `J5275_REFERENCES_APPROVAL_FIX01_v01.json` (5 rows). Detached runner launched by `claudecode`; monitored, verified, 0.5s contact sheets built, and archived by `gemini`.
+
+- **Scope & counts:** 63/63 remaining plates (`36` `Veo 3.1 - Lite` + `27` `Omni 1.2 Flash` 720p, including dedicated `P5:16b_closing_watch_and_globe` and Explorer row `P3:07a`), 0 missing, 0 retries, 0 technical anomalies (`1280x720`, `0` audio streams, `decode_ok=true`, all `status=PENDING_REVIEW` and `keep=false`). All 4 accepted pilot plates (`J5262` KEEP) and all 26 free rows preserved untouched.
+- **Spend & accounting:** `828 / 828` remaining credits (`180` Lite + `648` Omni), `886 / 886` whole-film total (`58` pilot + `828` remaining), Flow balance `22442 -> 21614`, £0 cash, no top-ups, no Vertex. `SharedFlowAccounting` settled (`unposted=0`, `remaining_reservations=0`, `liability=0`, `pending=False`); OWB `05_Analytics/ai_spend/ledger.jsonl` synced (`HOS:011 flow 886.0`).
+- **Archive & manifest:** All 63 MP4s, 63 receipts, 63 0.5s contact sheets (`sheets/*_t01_0p5s_sheet.jpg`), and `J4642_REMAINING_MANIFEST_v01.json` (`sha256: 32b5fc5c3f13e4a53a0e6e7b09fb267b1ebd0ffd4ede9fb95000ff035235393c`, byte-identical to `07_Edit-Project/J4642_REMAINING_COMPLETE_v01.json`) archived on `studio-live` under `04_Generated-Clips/hybrid_v01/`. Zero media in git.
+- **Next gate:** Independent Chief merge of this delivery records PR, then `J4643` independent non-producer complete picture review of all 63 remaining plates before `J4644` final assembly. No picture PASS, Ben UAT, or upload/schedule permission claimed here.
+
+```text
+37 status files and BOARD.json are in order
+Script score: 91.1/100 · PASS
+-- gate:episode: PASS
+ALL CHECKS PASS
+```
