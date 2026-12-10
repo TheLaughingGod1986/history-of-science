@@ -1,0 +1,74 @@
+{
+ "kind": "references",
+ "status": "PASS",
+ "reviewer": "claudecode",
+ "authority": "independent_non_producer_worker_review",
+ "ref": "J5275",
+ "film": "HOS:011",
+ "reviewed_at": "2026-12-09T22:20:00Z",
+ "references_sha256": "6a842459ae91e70d10c7e7e952e39fc783919c7a3e2296e46f4b3ad175b28fbc",
+ "manifest_path": "02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/START_REFERENCES_REMAINING_FIX01_v01.json",
+ "producer": {
+  "job": "J5273",
+  "agent": "gemini",
+  "pr": 1020,
+  "head_commit": "42967317bb344d9092c0e2ba8020edea95d0cf77"
+ },
+ "replaces_failed_rows_from": "J5269 (HOS PR #1019)",
+ "rows": [
+  "P3:03a",
+  "P3:07a",
+  "P4:02a",
+  "P5:04b",
+  "P5:13a"
+ ],
+ "row_references": {
+  "P3:03a": {
+   "path": "04_Generated-Clips/_start_frames_remaining_v01_fix01/P3_03a_t1.png",
+   "sha256": "ffa0be7bf23d758d254235a897e0ecefa171418e539b670fd94181f8383c065b",
+   "dimensions": "1376x768"
+  },
+  "P3:07a": {
+   "path": "04_Generated-Clips/_start_frames_remaining_v01_fix01/P3_07a_t1.png",
+   "sha256": "bb52e4544198c322d9d863b865b5f14fd425e5857760842754841aabb3ac9aaf",
+   "dimensions": "1376x768"
+  },
+  "P4:02a": {
+   "path": "04_Generated-Clips/_start_frames_remaining_v01_fix01/P4_02a_t2.png",
+   "sha256": "213ea57db5260ea6ce6d554c6b9e7724881b85df3c2a06d79d64077b6398f474",
+   "dimensions": "1376x768"
+  },
+  "P5:04b": {
+   "path": "04_Generated-Clips/_start_frames_remaining_v01_fix01/P5_04b_t1.png",
+   "sha256": "80372ccadea5a992657fcd94f2f44aa3df02ff192768fb8b419acdab67c73bd0",
+   "dimensions": "1376x768"
+  },
+  "P5:13a": {
+   "path": "04_Generated-Clips/_start_frames_remaining_v01_fix01/P5_13a_t2.png",
+   "sha256": "950ad00037f80160d3e1c7ece2789a8b3f8cb9716adecc5ccb270c38a06da4da",
+   "dimensions": "1376x768"
+  }
+ },
+ "excluded_rows": {},
+ "contact_sheet_sha256": "60e41066ccca3101f3923ef6238e98f19eb3eec1810bbb63016cefc4444103a0",
+ "audit": {
+  "references_for_pass": 5,
+  "create_receipts_checked": 7,
+  "credits_before_after": "22442->22442",
+  "credits_spent": 0,
+  "cash_spent": 0,
+  "video_creates": 0,
+  "explorer_ref_rows": [
+   "P3:07a"
+  ],
+  "j5268_rows_rehashed_unchanged": 63,
+  "pilot_rows_untouched": [
+   "P1:01a",
+   "P1:01b",
+   "P1:02b",
+   "P2:03a"
+  ]
+ },
+ "capability": "still image input only (contact sheet, 5 full-resolution PNGs, upscaled crops); no motion or audio review claimed",
+ "review_note": "jobs/reviews/J5275/REVIEW.md"
+}
