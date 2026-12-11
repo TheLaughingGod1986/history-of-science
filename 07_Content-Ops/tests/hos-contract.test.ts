@@ -65,6 +65,18 @@ describe("long description: chapters and sources", () => {
   it("passes a description with both blocks", () => {
     expect(rules(checkChaptersAndSources(ok))).toEqual([]);
     expect(rules(checkChaptersAndSources(ok.replace("Sources\nA.", "Sources: A.")))).toEqual([]);
+    const newShape = [
+      "In June 1752, Benjamin Franklin flew a silk kite into a Philadelphia storm to test whether lightning was electricity. One wrong touch on the wet string could have killed him.",
+      "Watch next:\n- How Isaac Newton Proved Gravity Using the Moon → https://youtu.be/wiyfRnsTfTY",
+      "Chapters\n0:00 The Storm Over Philadelphia\n1:40 Why Glass Sparks Looked Like Lightning\n4:05 The Key on the Silk String",
+      "If you were standing in Franklin's doorway in 1752, would you have trusted the dry silk ribbon?",
+      "Sources:\nFranklin (1752), Pennsylvania Gazette — kite experiment account\nPriestley (1767), History and Present State of Electricity — narrative of the trial",
+      "Image credits: Wellcome Collection (public domain).",
+      "Pictures: AI-generated 3D scenes, with archive images credited above. Facts: every claim is checked against the sources listed above.",
+      "#HistoryOfScience #BenjaminFranklin #Electricity",
+    ].join("\n\n");
+    expect(rules(checkChaptersAndSources(newShape))).toEqual([]);
+    expect(rules(lintLongPackage(longInput(goodManifest, { description: newShape })))).toEqual([]);
   });
   it("fails no chapters, a first stamp after 0:00, fewer than 3 stamps, or stamps under 10 s apart", () => {
     expect(rules(checkChaptersAndSources("Hook.\n\nSources\nA. Author"))).toEqual(["description.chapters"]);

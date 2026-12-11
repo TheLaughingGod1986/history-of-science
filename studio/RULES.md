@@ -219,14 +219,17 @@ Chief studied two more reference channels on 11 Oct 2026. *History of the Univer
   - a journey to the edge.
 
   Catalogue labels fail (§1 rule 11).
-- **Descriptions** carry, in order:
-  1. the first line answering the title;
-  2. chapters named as story beats (*Bohr vs Einstein*, not *Quantum Theory*);
-  3. sources;
-  4. archive image credits;
-  5. **one honest line on how the film is made**, for example *"Pictures: AI-generated 3D scenes, with archive images credited below. Facts: every claim is checked against the sources listed."*
+- **Descriptions (longs, updated 11 Dec 2026; `templates/LONG_DESCRIPTION_TEMPLATE.txt`)** carry, in order:
+  1. a 2–4 sentence scene-first opening (a real scene, person or question from the film's own narration, with the stakes; the title's plain search/neighbour phrase appears naturally in the first two sentences; no keyword-stuffed opener, no "fact-checked tour", no hype or fear framing);
+  2. **Watch next:** 1–2 links to our own matching public films (same series or playlist; never `/go/` links);
+  3. chapters named as story beats (*Bohr vs Einstein*, not *Quantum Theory*);
+  4. one question for the comments, matching the pinned comment's question where there is one;
+  5. **Sources:** 4–6 sources, one per line, plain (`Author (year), title — what it backs`), backed by `FACT_NOTES` / `SOURCES.md`;
+  6. **Image credits:** every licence-required attribution (CC BY/BY-SA, archive terms, etc.) grouped by agency on as few lines as the licences allow (everything else goes to the production provenance file);
+  7. **one honest line on how the film is made**, for example *"Pictures: AI-generated 3D scenes, with archive images credited above. Facts: every claim is checked against the sources listed above."*
+  8. 1–3 hashtags.
 
-  Never claim "no AI", and never name the AI checkers. Say a person checked the facts only when one actually did. The altered-content setting stays on.
+  Never claim "no AI", and never name the AI checkers. Say a person checked the facts only when one actually did. The altered-content setting stays on. Shorts keep their current description rule (question line plus a link to the matching long).
 
 **3. Shorts rules.** From 19 Nov 2026, every new Short follows *Shorts house rules (Ben, 19 Nov 2026)* below; this bullet list stands for older references only where it does not conflict.
 - **The myth-bust opener is an allowed format.** Line 1 is the belief ("You were taught Newton's apple hit his head"), and **"No"** or the reversal lands by about 0:05, inside the 16–19 s runtime and the opener rules in *Shorts house rules*.
