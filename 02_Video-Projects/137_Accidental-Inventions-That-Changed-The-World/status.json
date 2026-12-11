@@ -35,10 +35,13 @@
       "note": "J3734 £0 pre-build: PACKAGE_MANIFEST.json (Thu 21 Jan 2027), Descriptions/accidental_inventions_long_description_v01.txt, Tags/accidental_inventions_long_tags_v01.txt pass lint:package; re-time chapters on VO PASS."
     },
     "vo": {
-      "state": "todo",
+      "state": "doing",
       "due": "2026-12-07",
       "owner": "Codex",
-      "waiting": "Queued by J3734 (active WIP) — #3 HOS voice priority after 30 Nov reset (behind HOS:136 J3678)"
+      "waiting": "",
+      "since": "2026-12-11T23:50",
+      "underway": true,
+      "note": "J3739: locked v02 hashes verified; guarded one-take generation plus vo_check batch running in detached tmux J3739-vo. HOS natural long preset; Shorts legacy pace. Not VO PASS. Resume from /Users/benjaminoats/_desk/logs/J3739/run.done; never start a duplicate while missing."
     },
     "shorts_scripts": {
       "state": "done",
@@ -48,10 +51,13 @@
       "note": "LOCKED by Acting Chief (gemini, J3687 KEEP, 2026-11-25; HOS PR #775 merged b4622600): 10_Shorts/SHORTS_SCRIPTS_v02.md (sha256 62ff7c99..., S01 42w/48c Sat 26 Dec & S02 42w/54c Fri 25 Dec = 17.2s inside Ben 19 Nov 16-19s rules, ~150 wpm per row, <=4w synced overlays 1.8 MS PULSE / 1974 CHOIR BOOKMARK clear of 0-2s & 9-14s, R7 loop-safe, 0 collisions)"
     },
     "shorts_vo": {
-      "state": "todo",
+      "state": "doing",
       "due": "2026-12-08",
       "owner": "Codex",
-      "waiting": "Queued with long VO after J3678 (subject to live ElevenLabs balance)"
+      "waiting": "",
+      "since": "2026-12-11T23:50",
+      "underway": true,
+      "note": "J3739: locked v02 hashes verified; guarded one-take generation plus vo_check batch running in detached tmux J3739-vo. HOS natural long preset; Shorts legacy pace. Not VO PASS. Resume from /Users/benjaminoats/_desk/logs/J3739/run.done; never start a duplicate while missing."
     },
     "picture": {
       "state": "todo",
@@ -85,5 +91,5 @@
     }
   },
   "claims": [],
-  "next": "Promoted to active HOS WIP & £0 pre-build complete (J3734). Voice queued #3 after HOS:136 post-30-Nov reset -> Thu 21 Jan 2027."
+  "next": "J3739 detached narration batch running; next worker reads run.done and run.log, checks seven takes, then submits evidence for Chief VO review. No picture spend before VO PASS."
 }
