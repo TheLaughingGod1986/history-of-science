@@ -1,0 +1,349 @@
+{
+  "job": "J3532",
+  "published_by": "J5305 (claudecode, worker)",
+  "scope": "counts, hashes and role labels only; no address, address fingerprint, local path, environment, old-history commit id or bundle",
+  "approval": "Ben one-time rewrite exception (24 Nov 2026), window Thu 10 Dec 2026 08:00-10:00 London",
+  "1_backup": {
+    "fresh_bundle": {
+      "sha256": "563744a14835612749cef1b68a07c578fa9aa383db73643137c34750729a71c8",
+      "nas_sha256_equal": true,
+      "bytes": 1145311541,
+      "git_bundle_verify": "complete history",
+      "published": false
+    },
+    "earlier_bundles_rehashed_unchanged": {
+      "J2537-20261118": "d88b84f26218eb4b2c7a667380c14d495ee169de5401543eb5b64f2d882a1914",
+      "J4212-20261130": "ac66d8c707dbec3dd88d4917aa93e34c29ebbcc69f23b441c1d9d613209da6bd",
+      "J5050-20261207": "0c0a434269d5ee1cf7e4f206de746e32cab9074b83c10243e4823afca3eced3d"
+    },
+    "refs_moved_since_7_dec_bundle": 152,
+    "nas_bundles_touched": 0
+  },
+  "2_rehearsal": {
+    "at": "2026-12-10T08:23:35.775231+00:00",
+    "pushed": false,
+    "source_ref_count": 1927,
+    "branches": 866,
+    "tags": 3,
+    "other_refs": 1058,
+    "commits_mapped": 3722,
+    "commits_changed": 3722,
+    "commits_dropped": 0,
+    "commit-map_sha256": "3a543248816b45d103ca3f78529e90d1172379b53635e6d67395dee60c187c00",
+    "ref-map_sha256": "2eb87088b691327c3fc25d3be5bf1d4fc68e38dff1554be342e301e758e60a78",
+    "rewritten_main": "170afffd41d6f6ee5f6c5afb76fb822051d11850",
+    "main_tree_unchanged": true,
+    "fsck": true,
+    "before": {
+      "objects": {
+        "commit": 3722,
+        "tree": 19021,
+        "blob": 20700
+      },
+      "affected_objects": {
+        "commit": 3368,
+        "blob": 1157
+      },
+      "occurrences": 9841,
+      "distinct_addresses": 10,
+      "ref_name_hits": 0
+    },
+    "after": {
+      "objects": {
+        "tree": 19021,
+        "blob": 20700,
+        "commit": 3722
+      },
+      "affected_objects": {},
+      "occurrences": 0,
+      "distinct_addresses": 0,
+      "ref_name_hits": 0
+    },
+    "pinned_inputs_kept": "211/211"
+  },
+  "3_push": {
+    "started": "2026-12-10T08:25:46.626642+00:00",
+    "finished": "2026-12-10T08:27:30.308870+00:00",
+    "drift_refs": 0,
+    "refs_total": 869,
+    "pushed": 869,
+    "verify_mismatch": 0,
+    "new_main": "170afffd41d6f6ee5f6c5afb76fb822051d11850",
+    "main_tree_unchanged": true,
+    "main_tree": "4272c151a19c806f4a90d6e7a9d5bbbcbda23e06",
+    "pr180": {
+      "headRefOid": "7c4e1860272e2d08eddc262c0ecadfaac4ff662e",
+      "state": "OPEN"
+    },
+    "exit": 0,
+    "method": "12 atomic batches, --force-with-lease at recorded old sha; never --mirror, never refs/pull, nothing deleted"
+  },
+  "4_first_scan_failed": {
+    "job": "J3532",
+    "at": "2026-12-10T08:29:00.716412+00:00",
+    "fresh_bare_clone_heads_tags": 870,
+    "scan": {
+      "objects": {
+        "commit": 5391,
+        "tree": 22415,
+        "blob": 21272
+      },
+      "affected_objects": {
+        "commit": 1770,
+        "blob": 644
+      },
+      "occurrences": 4982,
+      "distinct_addresses": 9,
+      "ref_name_hits": 0
+    },
+    "main": "170afffd41d6f6ee5f6c5afb76fb822051d11850",
+    "main_tree": "4272c151a19c806f4a90d6e7a9d5bbbcbda23e06",
+    "passed": false,
+    "cause": "08:26Z MacBook worker rescue_diverged pushed a rescue branch at the old main mid-push; branch lease-pushed to its mapped rewrite (nothing deleted)"
+  },
+  "5_second_scan_passed": {
+    "job": "J3532",
+    "at": "2026-12-10T08:31:37.611362+00:00",
+    "fresh_bare_clone_heads_tags": 870,
+    "scan": {
+      "objects": {
+        "tree": 18631,
+        "blob": 20628,
+        "commit": 3493
+      },
+      "affected_objects": {},
+      "occurrences": 0,
+      "distinct_addresses": 0,
+      "ref_name_hits": 0
+    },
+    "main": "170afffd41d6f6ee5f6c5afb76fb822051d11850",
+    "main_tree": "4272c151a19c806f4a90d6e7a9d5bbbcbda23e06",
+    "passed": true
+  },
+  "6_chief_verification": {
+    "chief_08_48_fail": {
+      "at": "2026-12-10T08:48:29.492902+00:00",
+      "refs": 871,
+      "scan": {
+        "objects": {
+          "tree": 18634,
+          "blob": 20628,
+          "commit": 3494
+        },
+        "affected_objects": {
+          "commit": 1
+        },
+        "occurrences": 2,
+        "distinct_addresses": 1,
+        "ref_name_hits": 0
+      },
+      "main": "170afffd41d6f6ee5f6c5afb76fb822051d11850",
+      "main_tree": "4272c151a19c806f4a90d6e7a9d5bbbcbda23e06",
+      "carry_based_on_new_main": true,
+      "finding": {
+        "commits": 1,
+        "matches": 2,
+        "where": "author/committer metadata of the new carry commit on claudecode/J3532-carry-pr997 (built on new main)"
+      }
+    },
+    "j5307_repair": {
+      "old_commit_matches": 2,
+      "new_commit_matches": 0,
+      "message_identical": true,
+      "dates_identical": true,
+      "new_commit": "73547f64a04779d3199c90ac9976c0d36df508d5",
+      "new_tree": "0007010e50572b29b298f9f2443c82e2b67a5629",
+      "new_parent": "170afffd41d6f6ee5f6c5afb76fb822051d11850",
+      "identity_matches_main_role": true,
+      "build_checks_ok": true,
+      "push_checks_ok": true,
+      "pushed_at": "2026-12-10T09:00:06.372976+00:00",
+      "live_head_after": "73547f64a04779d3199c90ac9976c0d36df508d5",
+      "carried_files": {
+        "jobs/reviews/J5201/REVIEW.md": {
+          "blob": "efd55f812f650a39cfe7723486a74e16ddb665de",
+          "sha256": "b5782ad8d7822bc4d716a8b29a89b3461bdbb7402afbdf6e744739dbae18aac4"
+        },
+        "jobs/reviews/J5201/VIDEO_PASS.json": {
+          "blob": "a9c682b6e260d5e24fd15c40795186e5786904c2",
+          "sha256": "80b593fe170f6b3f5d48dcbbca8538460bb8d38529ac085f7556d837b81b731a"
+        }
+      },
+      "old_commit_preserved_privately_no_remote": true
+    },
+    "j5307_verify": {
+      "at": "2026-12-10T09:00:53.593783+00:00",
+      "refs": 871,
+      "scan": {
+        "objects": {
+          "tree": 18634,
+          "blob": 20628,
+          "commit": 3494
+        },
+        "affected_objects": {},
+        "occurrences": 0,
+        "distinct_addresses": 0,
+        "ref_name_hits": 0
+      },
+      "main": "170afffd41d6f6ee5f6c5afb76fb822051d11850",
+      "main_tree": "4272c151a19c806f4a90d6e7a9d5bbbcbda23e06",
+      "carry_based_on_new_main": true
+    },
+    "chief_09_02_pass": {
+      "at": "2026-12-10T09:02:17.050787+00:00",
+      "refs": 871,
+      "scan": {
+        "objects": {
+          "tree": 18634,
+          "blob": 20628,
+          "commit": 3494
+        },
+        "affected_objects": {},
+        "occurrences": 0,
+        "distinct_addresses": 0,
+        "ref_name_hits": 0
+      },
+      "main": "170afffd41d6f6ee5f6c5afb76fb822051d11850",
+      "main_tree": "4272c151a19c806f4a90d6e7a9d5bbbcbda23e06",
+      "carry": "73547f64a04779d3199c90ac9976c0d36df508d5",
+      "old_mapped_commits_reachable": 0
+    }
+  },
+  "7_guard": {
+    "session": "J3532-guard",
+    "up": "08:29:43Z 10 Dec",
+    "end": "20:30:04Z 10 Dec",
+    "mapped_commits": 3722,
+    "repoints": 0,
+    "unmapped_flags": 2,
+    "unmapped_detail": "both on claudecode/J3532-carry-pr997 (pre- and post-J5307 carry, both built on new main); no head on old history",
+    "force_push_scope_extended": false
+  },
+  "8_writer_receipts": {
+    "mini_shared_checkout_J5311": {
+      "swap_at": "2026-12-10T09:10:11Z",
+      "head": "170afffd41d6f6ee5f6c5afb76fb822051d11850",
+      "tree": "4272c151a19c806f4a90d6e7a9d5bbbcbda23e06",
+      "roots": [
+        "b7ea5cfde8b62354aa1faeacf8cc54913178f84f"
+      ],
+      "old_root_present": false,
+      "old_mapped_commits_present": 0,
+      "old_mapped_commits_checked": 3722,
+      "check_all": "ALL CHECKS PASS, 10/10, run 09:11:38Z-09:11:43Z after activation",
+      "guard": {
+        "pre_push": "now requires descent from new root AND refuses old-root descent or unprovable ancestry",
+        "new_main_dry_run": "allowed (exit 0)",
+        "old_root_sha": "refused (exit 1)",
+        "quarantined_old_git_old_branch_to_github": "refused by guard; its default push URL also disabled"
+      },
+      "preserved": {
+        "old_refs": 2579,
+        "old_refs_match": true,
+        "stashes": 28,
+        "stashes_match": true,
+        "old_pack_files": 15,
+        "pack_sha256_match": true,
+        "untracked_files_sha256": 447,
+        "untracked_match": true,
+        "working_tree_files_size_mtime": 76415,
+        "working_tree_match": true,
+        "tracked_local_edits": 0
+      },
+      "worktrees": {
+        "old_history_worktrees_quarantined": 30,
+        "their_files_kept_in_place": true,
+        "git_in_them": "unusable (exit 128), cannot publish",
+        "chief_board_sparse_worktree": "re-created on new git at 170afffd, same files; old copy quarantined"
+      }
+    },
+    "macbook_slots_J5312": [
+      {
+        "role": "slot1",
+        "head": "170afffd41d6f6ee5f6c5afb76fb822051d11850",
+        "roots": [
+          "b7ea5cfde8b62354aa1faeacf8cc54913178f84f"
+        ],
+        "old_root_object_absent": true,
+        "no_alternates": true,
+        "old_graph_commits_checked": 421,
+        "old_graph_reachable_intersection_count": 0,
+        "check_all_exit": 0,
+        "old_publication_block_test_exit": 1,
+        "nonpersonal_identity": true,
+        "unrelated_history_regression_exit": 0,
+        "checked_at": "2026-12-10T09:15:17.706587+00:00"
+      },
+      {
+        "role": "slot2",
+        "head": "170afffd41d6f6ee5f6c5afb76fb822051d11850",
+        "roots": [
+          "b7ea5cfde8b62354aa1faeacf8cc54913178f84f"
+        ],
+        "old_root_object_absent": true,
+        "no_alternates": true,
+        "old_graph_commits_checked": 1827,
+        "old_graph_reachable_intersection_count": 0,
+        "check_all_exit": 0,
+        "old_publication_block_test_exit": 1,
+        "nonpersonal_identity": true,
+        "unrelated_history_regression_exit": 0,
+        "checked_at": "2026-12-10T09:15:17.893689+00:00"
+      }
+    ],
+    "macbook_receipt_source": "OWB jobs/reviews/J5312/RECEIPTS.json (OWB PR1846, merged 10 Dec 09:51Z)",
+    "cloud_J5313": {
+      "source": "HOS desk #694 comment 7582000659",
+      "sessions": 1,
+      "head": "170afffd41d6f6ee5f6c5afb76fb822051d11850",
+      "roots": [
+        "b7ea5cfde8b62354aa1faeacf8cc54913178f84f"
+      ],
+      "refs_containing_old_root": "0 of 873",
+      "old_copy": "set aside privately, push URL disabled, 0 unpushed commits",
+      "check_all": "PASS except contract tests/package-lint not run (no node modules in session)"
+    },
+    "recurrence_fix": "OWB PR1845 merged 10 Dec 09:01Z (e341484a57): macbook_worker rescue_diverged and mini_repair push nothing when there is no merge-base; deployed to Mini (J5311) and both MacBook runners (J5312)"
+  },
+  "9_worker_rescan_11_dec": {
+    "at": "2026-12-11T07:47:26.707874+00:00",
+    "refs": 872,
+    "scan": {
+      "objects": {
+        "tree": 18639,
+        "blob": 20634,
+        "commit": 3495
+      },
+      "affected_objects": {},
+      "occurrences": 0,
+      "distinct_addresses": 0,
+      "ref_name_hits": 0
+    },
+    "main": "170afffd41d6f6ee5f6c5afb76fb822051d11850",
+    "main_tree": "4272c151a19c806f4a90d6e7a9d5bbbcbda23e06",
+    "carry": "73547f64a04779d3199c90ac9976c0d36df508d5",
+    "old_mapped_commits_reachable": 0
+  },
+  "private_receipt_sha256": {
+    "PUSH_RESULT.json": "48eb6c2ce02f034304a86f5c03866c8c7a5757d4fe17e4ed7a7012da0613ed1f",
+    "VERIFY_RESULT.json": "7b6f4a317cdd3444a986a257ec623be456f9813f1bca009ece64fe4702d7dbcb",
+    "VERIFY2_RESULT.json": "2624fc89e5e601d8a24166ca89785211c52fd7bf73c60c981244fd1d5e3fa406",
+    "CHIEF_VERIFY.json": "5eaa6a0cecb5d8675d5a7e2d683ae6238d60aea503e02f787f677d7c5f3ebe1f",
+    "CHIEF_FINDING.json": "e131b1a53dc43b93d5b77ff18cdd3f7dc8c58d70c9253867a06543648e791938",
+    "SANITIZE_RESULT.json": "8332ef32294f5bbeb24fc505f14034dfc12e6bfc6eae8a80a4aaf67d40f368e5",
+    "J5307_VERIFY.json": "e1d794283f1bc02775e0ba96081d4126a7a82bc678ccc14ae3275c4bb7cc0737",
+    "J5305_CHIEF_SCAN.json": "36d1c1f01d1386c9c82b25a145619e19967258c4ad51b4889cae625d6431ebc2",
+    "J5305_WORKER_SCAN.json": "25682af79e26e7dc3b7f62f0b3a7991f9cb3bd642a5da412c5bce4028e828aa4",
+    "J5305_WRITERS.json": "acd7cd281d19811fe8c25af8996588c9f52f81cb5569e9b5a93224d9f8c0a98f",
+    "J5311/J5311_RECEIPT_PRIVATE.json": "d824b4f5970f0feb76ac760eddbde4326afdf3b9dd06490f56b8821c63604ad0",
+    "commit-map": "3a543248816b45d103ca3f78529e90d1172379b53635e6d67395dee60c187c00",
+    "push.py": "07b665df03ca7b9c4818fa8dfe4116d34d3545f0e7bab748c16d8354db0ec022",
+    "guard.py": "dfcbb5bc6085f253d5b21818eb9d6119387fb97d8690cc1950d0afb773273f18",
+    "verify.py": "0c29393ed7aa5cadbb2d19ebf327de26366caba93e74780a7474f23ca37e87c1",
+    "verify2.py": "0dbb648ef86be865df4cca630998e117c2f2c95c01e37e2a1f30d04b9e5a0500",
+    "rehearse.py": "6d29730f3a5a8d18d85a4c0af405369d4b80dbc032b7ebbdd9cf7c5d02b921dd",
+    "sanitize_carry.py": "b514d31c4af9e9a9c4d0a1190e393855ccbd2b0213c8c74b24ee688ecc625c0d",
+    "REHEARSAL_RESULT.json": "0d77de9030f9465ab868ebf134bee6150f6ccc783b9b2d67d2caa619e64fbca7"
+  },
+  "not_claimed": "GitHub still serves old commits by id and through 1,058 retained refs/pull/* refs and cached views until GitHub support acts. PR180 stays open. PR1024 is the exact carry of PR997; no merge/KEEP decision here."
+}
