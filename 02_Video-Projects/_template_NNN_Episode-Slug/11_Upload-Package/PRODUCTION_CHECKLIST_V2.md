@@ -24,7 +24,7 @@ Canonical: `STUDIO_PLAYBOOK.md`
 
 - [ ] Title: one promise · preferably ≤ ~60 chars · **no series suffix**
 - [ ] Thumbnail: one object · one emotion · minimal text · matches title promise
-- [ ] Description complete (hook · chapters · soft CTA · sources · next-watch links)
+- [ ] Description (`templates/LONG_DESCRIPTION_TEMPLATE.txt`): 2–4 sentence scene-first opening (search/neighbour phrase in lines 1–2) · `Watch next:` (1–2 public films, no `/go/`) · story-beat chapters · comment question · `Sources:` block (4–6 plain lines) · licence-required image credits grouped by agency · honest how-it-was-made line · 1–3 hashtags
 - [ ] SEO / tags / playlist checked (vidIQ path)
 
 ## Funnel (no dead ends)
