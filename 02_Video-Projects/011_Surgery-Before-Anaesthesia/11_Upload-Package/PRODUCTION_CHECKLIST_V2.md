@@ -26,9 +26,9 @@ Canonical: `STUDIO_PLAYBOOK.md`
 
 ## Packaging
 
-- [x] Title: one promise · ≤ 60 chars (*Anesthesia: The Day Surgery Stopped Hurting*, 43 chars; T&C B *What Surgery Was Like Before Anesthesia*, 39 chars) · **no series suffix**
+- [x] Title: human-story Test 4 hook (`J5435`, 11 Dec 2026) · ≤ 70 chars (*The Dentist Who Proved Anesthesia After Students Called It a Fake*, 65 chars; previous J0180 title *Anesthesia: The Day Surgery Stopped Hurting*, 43 chars; vidIQ score comparison pending Claude cloud, 0/10 cr spent) · **no series suffix**
 - [ ] Thumbnail: one object · one emotion · minimal text (2–3 words that add to the title, never repeating it) · matches title promise
-- [x] Description scaffold complete (`Descriptions/surgery_long_description_v01.txt`: hook · provisional chapters · verified sources from `FACT_NOTES_v01.md` · archive credits + AI disclosure line)
+- [x] Description updated (`Descriptions/surgery_long_description_v02.txt`: answers Test 4 title with *first anesthesia* & *surgery before anesthesia* in line 1 · chapters · verified sources from `FACT_NOTES_v01.md` · archive credits + AI disclosure line; `v01` preserved beside it)
 - [x] SEO / tags / neighbour phrases checked (`Tags/surgery_long_tags_v01.txt`, `PACKAGE_MANIFEST.json`, `lint:package -- --film 011` PASS)
 
 ## Funnel (no dead ends)
