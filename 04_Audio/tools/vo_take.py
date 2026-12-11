@@ -12,7 +12,7 @@
   add --dry-run to print the plan and character count and spend nothing.
 
 It always:
-- uses the locked voice from `hos_voice.py` (Ben Orbit Narrator, eleven_v3, speed 1.04). There is no voice option.
+- uses the locked voice from `hos_voice.py` (Ben Orbit Narrator, eleven_v3; channel long preset or legacy speed 1.04). There is no voice option.
 - calls the API only (never the ElevenLabs website) and makes one take. It refuses if the stem already exists, unless
   you pass --retake with Claude's comment id.
 - stops before spending if the pool is under --floor characters (default 0: no floor, Ben 9 Oct 2026).
@@ -29,12 +29,59 @@ from difflib import SequenceMatcher
 from pathlib import Path
 
 TOOLS = Path(__file__).resolve().parent
+LEDGER = TOOLS.parent / "elevenlabs_ledger.jsonl"
 sys.path.insert(0, str(TOOLS))
 
 from hos_voice import MODEL_ID, VOICE_ID, VOICE_NAME, VOICE_SETTINGS  # noqa: E402
 
 
+from orbit_voice import CHANNEL_LONG_SETTINGS, LEGACY_VOICE_SETTINGS
+
+DEFAULT_CHANNEL = 'hos'
+
 # ---------- pure helpers (tested in test_vo_take.py) ----------
+
+def infer_channel(out: Path, explicit: str | None = None) -> str:
+    if explicit:
+        return explicit
+    parts = {p.lower() for p in out.resolve().parts}
+    if parts & {"ww2", "ww2-channel", "field-order-history", "field order history", "foh"}:
+        return "ww2"
+    if parts & {"history of science", "history-of-science", "hos"}:
+        return "hos"
+    return DEFAULT_CHANNEL
+
+
+def select_voice_preset(out: Path, *, script: bool, channel: str,
+                        override: str | None = None) -> tuple[str, dict]:
+    """Keep an already voiced film on its original pace; explicit overrides win.
+
+    Scan only this film's voice directory, including nested chapter receipts,
+    never neighbouring films or the entire media store.
+    """
+    name = override or ("long" if script else "legacy")
+    film_out = out
+    for parent in (out, *out.parents):
+        if parent.parent.name == "02_Video-Projects":
+            film_out = parent
+            break
+    if script and not override and film_out.exists():
+        for path in sorted(film_out.rglob("*_TAKE.json")):
+            try:
+                take = json.loads(path.read_text())
+            except (OSError, ValueError) as err:
+                raise ValueError(f"Cannot read existing take {path}; resolve it before recording") from err
+            if take.get("sample_preset"):
+                continue
+            settings = take.get("settings_sent") or take.get("settings") or {}
+            # v3 snaps legacy stability 0.34 to 0.5; speed identifies its pace.
+            if settings.get("speed") == LEGACY_VOICE_SETTINGS["speed"]:
+                name = "legacy"
+                break
+    settings = LEGACY_VOICE_SETTINGS if name == "legacy" else CHANNEL_LONG_SETTINGS[channel]
+    return name, dict(settings)
+
+
 
 def spoken_chapters(markdown: str) -> list[dict]:
     """Split a script master into spoken chapters. Keeps prose only: drops headings, [MARKER] lines, table rows and
@@ -131,14 +178,64 @@ def credits(token, mode):
     return {"used": used, "limit": limit, "remaining": None if used is None or limit is None else limit - used}
 
 
-def speak(token, mode, text: str, dest: Path):
+def fetch_applied_settings(token, mode, history_item_id: str, *, retries: int = 4, delay_s: float = 2.0) -> dict:
+    """Query ElevenLabs /v1/history/{id} to capture the exact settings the API actually applied."""
+    if not history_item_id:
+        return {}
     from el_client import request
-    code, body, _ = request("POST", f"/v1/text-to-speech/{VOICE_ID}", token, mode,
-                            data={"text": text, "model_id": MODEL_ID, "voice_settings": VOICE_SETTINGS},
-                            query="output_format=mp3_44100_128", accept="audio/mpeg", timeout=600)
+    last_code = None
+    for attempt in range(retries):
+        code, body, _ = request(
+            "GET",
+            f"/v1/history/{history_item_id}",
+            token,
+            mode,
+            accept="application/json",
+            timeout=60,
+        )
+        last_code = code
+        if code == 200:
+            item = json.loads(body)
+            chg_from = item.get("character_count_change_from")
+            chg_to = item.get("character_count_change_to")
+            return {
+                "history_item_id": history_item_id,
+                "request_id": item.get("request_id"),
+                "model_id": item.get("model_id"),
+                "output_format": item.get("output_format"),
+                "settings": item.get("settings"),
+                "character_count_change": None
+                if None in (chg_from, chg_to)
+                else chg_to - chg_from,
+            }
+        if code in (400, 404) and attempt + 1 < retries:
+            time.sleep(delay_s)
+            continue
+        break
+    return {"history_item_id": history_item_id, "history_fetch_status": last_code}
+
+
+def speak(token, mode, text: str, dest: Path, voice_settings: dict | None = None) -> dict:
+    from el_client import request
+    sent = dict(voice_settings if voice_settings is not None else VOICE_SETTINGS)
+    code, body, hdrs = request("POST", f"/v1/text-to-speech/{VOICE_ID}", token, mode,
+                               data={"text": text, "model_id": MODEL_ID, "voice_settings": sent},
+                               query="output_format=mp3_44100_128", accept="audio/mpeg", timeout=600)
     if code != 200:
         raise SystemExit(f"TTS failed {code}: {body[:300]!r}")
     dest.write_bytes(body)
+    history_id = hdrs.get("history-item-id") or ""
+    applied = fetch_applied_settings(token, mode, history_id) if history_id else {}
+    return {
+        "settings_sent": sent,
+        "history_item_id": history_id or None,
+        "request_id": hdrs.get("request-id") or applied.get("request_id"),
+        "character_cost_header": hdrs.get("character-cost"),
+        "applied_settings": applied.get("settings"),
+        "history_char_delta": applied.get("character_count_change"),
+        "history_model_id": applied.get("model_id"),
+        "history_record": applied or None,
+    }
 
 
 def scribe(token, mode, audio: Path, stt_dir: Path) -> str:
@@ -169,16 +266,27 @@ def main(argv=None) -> int:
     ap.add_argument("--gap", type=float, default=0.7, help="seconds of silence between chapters")
     ap.add_argument("--floor", type=int, default=0)
     ap.add_argument("--retake", metavar="CLAUDE_COMMENT_ID", help="allow replacing an existing stem")
+    ap.add_argument("--channel", choices=("owb", "ww2", "hos"), help="channel; otherwise inferred from output path")
+    ap.add_argument("--voice-preset", choices=("long", "legacy"), help="explicit pace override")
     ap.add_argument("--dry-run", action="store_true")
     a = ap.parse_args(argv)
 
+    channel = infer_channel(a.out, a.channel)
+    if channel != "hos":
+        ap.error("Use Orbit's vo_take.py for owb or ww2; this copy is HOS only")
+    try:
+        preset_name, active_settings = select_voice_preset(a.out, script=bool(a.script), channel=channel, override=a.voice_preset)
+    except ValueError as err:
+        ap.error(str(err))
     if a.script:
         chapters = spoken_chapters(a.script.read_text())
     else:
         chapters = [{"title": "take", "text": (a.text if a.text is not None else a.text_file.read_text()).strip()}]
     full = "\n\n".join(c["text"] for c in chapters)
+    if not chapters or not full.strip():
+        ap.error("No spoken text found; nothing will be recorded")
     chars = sum(len(c["text"]) for c in chapters)
-    print(f"{VOICE_NAME} / {MODEL_ID} / speed {VOICE_SETTINGS['speed']}: {len(chapters)} chapter(s), "
+    print(f"{VOICE_NAME} / {MODEL_ID} / speed {active_settings['speed']} [channel:{channel} preset:{preset_name}]: {len(chapters)} chapter(s), "
           f"{chars} chars, {len(full.split())} words -> {a.out / a.stem}.wav")
     for c in chapters:
         print(f"  {c['title'][:40]:<40} {len(c['text']):>5} chars  {c['text'][:60]!r}")
@@ -206,10 +314,24 @@ def main(argv=None) -> int:
     gap = parts / "gap.wav"
     ff("-f", "lavfi", "-i", "anullsrc=r=48000:cl=stereo", "-t", str(a.gap), "-c:a", "pcm_s16le", str(gap))
     pieces, meta = [], []
+    api_calls = []
     for i, c in enumerate(chapters):
         cm, cw = parts / f"ch{i:02d}.mp3", parts / f"ch{i:02d}.wav"
-        if not (cm.exists() and cm.stat().st_size > 10_000):  # an interrupted run reuses finished chapters
-            speak(token, mode, c["text"], cm)
+        receipt = parts / f"ch{i:02d}_CALL.json"
+        text_sha = hashlib.sha256(c["text"].encode()).hexdigest()
+        call_meta = json.loads(receipt.read_text()) if receipt.exists() else None
+        cached = cm.exists() and cm.stat().st_size > 10_000
+        if cached:
+            if call_meta and (call_meta.get("settings_sent") != active_settings or call_meta.get("text_sha256") != text_sha):
+                raise SystemExit("Cached chapter has different text or voice settings; use a new stem")
+            if not call_meta and active_settings != LEGACY_VOICE_SETTINGS:
+                raise SystemExit("Cached chapter has no settings receipt; use legacy or a new stem")
+        else:
+            call_meta = speak(token, mode, c["text"], cm, voice_settings=active_settings)
+            call_meta["text_sha256"] = text_sha
+            receipt.write_text(json.dumps(call_meta, indent=2) + "\n")
+        if call_meta:
+            api_calls.append(call_meta)
         ff("-i", str(cm), "-c:a", "pcm_s16le", "-ar", "48000", "-ac", "2", str(cw))
         meta.append({"title": c["title"], "chars": len(c["text"]), "duration_s": round(duration(cw), 3)})
         pieces += [cw] + ([gap] if i < len(chapters) - 1 else [])
@@ -222,8 +344,11 @@ def main(argv=None) -> int:
     loud = loudness(wav)
     time.sleep(4)
     after = credits(token, mode)
+    applied_list = [c["applied_settings"] for c in api_calls if c.get("applied_settings") is not None]
+    applied_summary = applied_list[0] if len(applied_list) == 1 else (applied_list or None)
     take = {
-        "stem": a.stem, "voice": VOICE_NAME, "voice_id": VOICE_ID, "model_id": MODEL_ID, "settings": VOICE_SETTINGS,
+        "stem": a.stem, "channel": channel, "voice_preset": preset_name, "voice": VOICE_NAME, "voice_id": VOICE_ID, "model_id": MODEL_ID, "settings": active_settings, "settings_sent": active_settings,
+        "settings_applied": applied_summary, "api_calls": api_calls,
         "orders": a.order, "retake_of": a.retake, "chapters": meta, "gap_s": a.gap,
         "spoken_chars": chars, "words": len(full.split()), "duration_s": round(duration(wav), 3), "loudness": loud,
         "sha256_mp3": hashlib.sha256(mp3.read_bytes()).hexdigest(),
@@ -233,6 +358,11 @@ def main(argv=None) -> int:
         "text": full, "made_at": time.strftime("%Y-%m-%dT%H:%M:%S%z"),
     }
     (a.out / f"{a.stem}_TAKE.json").write_text(json.dumps(take, indent=2, ensure_ascii=False) + "\n")
+    ledger_row = {"at": take["made_at"], "stem": a.stem, "chars": chars,
+                  "orders": a.order, "voice_preset": preset_name, "channel": channel,
+                  "settings_sent": active_settings, "settings_applied": applied_summary, "api_calls": api_calls}
+    with LEDGER.open("a") as f:
+        f.write(json.dumps(ledger_row) + "\n")
     print(f"{take['vo_check']}: {a.stem} {take['duration_s']} s, LUFS {loud['lufs_integrated']}, "
           f"Scribe {diff['match_rate_pct']}% ({len(diff['mismatches'])} mismatch runs), {chars} chars spent")
     return 0 if take["vo_check"] != "FAIL (silent or near-silent)" else 1
