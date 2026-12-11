@@ -25,6 +25,7 @@ Full rules: `STUDIO_PLAYBOOK.md` §9–§12.
   - never swap a file on a live id (no Studio Replace); never re-upload a public idea;
   - a recut gets a new id, and the old one goes private (not deleted).
 - **Long:** normal publish, Thursday 18:00 UK, never a Premiere. Test & Compare with 3 thumbs, end screen, captions from the script. Pinned comment: `07_Content-Ops/scripts/update-pinned-comment.ts --create --video <id> --question "…?"`, then pin it in Studio.
+  - **Long description (`templates/LONG_DESCRIPTION_TEMPLATE.txt`, 11 Dec 2026):** 2–4 sentence scene-first opening from the film's narration (search/neighbour phrase naturally in sentences 1–2; no keyword-stuffed first line, no "fact-checked tour", no hype/fear framing) → `Watch next:` (1–2 matching public films; never `/go/`) → story-beat `Chapters` → one comment question (matching the pinned comment) → `Sources:` block (4–6 plain one-per-line entries, never naming AI checkers) → licence-required `Image credits:` grouped by agency → honest how-it-was-made line → 1–3 hashtags. Shorts keep their question line + matching long link.
 - **Short:** Studio Related → the long it promotes. No pinned comment, zero `/go/`.
 - **Contract checks (paste the PASS):** `cd 07_Content-Ops && npm run lint:package` before any upload/schedule/metadata change; `npm run channel:audit` (0 errors) after every Studio session and every Monday. Shorts are declared first in `10_Shorts/SHORTS_RELEASE.json`.
 - **Studio settings on every video** (`STUDIO_PLAYBOOK.md` §9, 30 Sep 2026; HOS 004 went up as Made for Kids):

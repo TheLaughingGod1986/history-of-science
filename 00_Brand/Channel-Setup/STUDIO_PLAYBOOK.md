@@ -366,7 +366,16 @@ Follow `THUMBNAIL_AND_TITLE_RULES.md`. Check every thumb with `python3 00_Brand/
    - Channel: **`@HistoryOfScienceYT` only.** `CHANNEL_META.json` lists the channels never to touch (Orbit With Ben, OpptiAI, the empty `@HistoryOfScience`).
 2. **Long:**
    - normal publish, Thursday 18:00, **no Premiere**;
-   - description: the real subject first, then chapters named as story beats, then sources, archive credits and one honest line on how the film is made (AI-generated 3D scenes with credited archive images, claims checked against the sources; never "no AI", never naming the AI checkers; AGENTS.md → *Reference lessons*);
+   - description (`templates/LONG_DESCRIPTION_TEMPLATE.txt`; Ben, 11 Dec 2026):
+     1. **Opening (2–4 sentences):** a real scene, person or question taken from the film's own narration, with the stakes. The film's search phrase (the title's plain words / neighbour subject phrase) appears naturally within the first two sentences. No keyword-stuffed first line, no "fact-checked tour", no hype words, no fear framing.
+     2. **Watch next:** 1–2 links to our own matching films (same series or playlist; public videos only; never `/go/` links).
+     3. **Chapters** named as story beats (`0:00` first).
+     4. **One question for the comments**, matching the pinned comment's question where there is one.
+     5. **Sources:** block of 4–6 sources, one per line, plain (`Author (year), title — what it backs`), backed by `FACT_NOTES` / `SOURCES.md`; never name the AI checkers.
+     6. **Image credits:** keep every credit a licence requires (CC BY/BY-SA attribution, archive terms, etc.), grouped by agency on as few lines as the licences allow; never drop a required attribution to save space. Everything else goes to the production provenance file.
+     7. **Honest how-it-was-made line** (AI-generated 3D scenes with credited archive images, claims checked against the sources; never "no AI").
+     8. **1–3 hashtags.**
+     *(Shorts keep their current description rule: question line plus a link to the matching long.)*
    - Test & Compare with 3 thumbs;
    - end screen: the best related long + Subscribe;
    - **long-to-long chain (E-HOS-12-2, Acting Chief ruling J4272, 1 Dec 2026; J4279):** for new longs packaged from `011` / December 2026 builds on, record it in `PACKAGE_MANIFEST.json` (both fields optional; `lint:package` checks them when set):
@@ -399,7 +408,7 @@ HOS 004 went up marked **Made for Kids**, which switched off comments, notificat
 - Visibility: **Scheduled**, Thursday 18:00 UK, **Premiere off**, notify subscribers on.
 - **Altered or synthetic content: Yes** (AI visuals and an AI clone of Ben's voice), the same on every film and Short. Paid promotion: no.
 - Category Education, language English (UK), captions uploaded from the script `.srt`.
-- Description: the first line answers the title question, then chapters. No `/go/` unless the film names the product.
+- Description: follows `templates/LONG_DESCRIPTION_TEMPLATE.txt` (2–4 sentence scene-first opening with the search/neighbour phrase naturally in lines 1–2 → `Watch next:` 1–2 public links → story-beat chapters → one comment question → 4–6 plain `Sources:` lines → grouped licence-required image credits → honest how-it-was-made line → 1–3 hashtags). No `/go/` links.
 - Test & Compare: "Title and thumbnail" pairs if offered, otherwise thumbnails only with the main title.
 - End screen (last 20 s): one related long + Subscribe, clear of the cream card's words.
   - **Legacy exception, 29 Nov 2026, Acting Chief Codex (J4091):** HOS 001 `_C92tIJCk8A` only may retain its existing `358542–364541 ms` (`5999 ms`) interval with fixed related `AL_-qlWko_g` upper-left and Subscribe lower-left, optional playlist removed (Layout 1 in `audits/live_fixes/2026-11-29_J4091_receipts.json`). Three bounded 20 s trials collide with teaching objects. Fresh Studio clearance and reload verification are required before acceptance; no overlap waiver, recut or reupload. All other films retain 20 s. Ruling: `audits/live_fixes/2026-11-29_J4091_CHIEF.md`.
