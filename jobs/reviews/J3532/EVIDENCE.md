@@ -15,7 +15,7 @@ Approval: Ben's one-time rewrite exception (24 Nov 2026), used inside the Thu 10
 | J5307 repair | 09:00 | Carry rebuilt as `73547f64` with the role identity: same tree, parent, message and dates; 0 matches; lease push. The two carried files are byte-identical to PR997. |
 | Chief re-scan | 09:02 | **PASSED**: 871 refs, 0 matches, 0 old mapped commits reachable. |
 | Guard | 08:29-20:30 | 0 repoints. 2 "unmapped" flags, both on the carry branch built on new main. No head on old history. Scope never extended. |
-| Writer migration | 09:10-10:1x | Mini shared checkout (J5311), MacBook slots 1 and 2 (J5312), cloud session (J5313): all on main `170afffd`, sole root `b7ea5cfd`, 0 old commits present, old copies kept privately with publication blocked, check_all PASS (the cloud session lacked node modules for 2 of the checks). |
+| Writer migration | 09:10-10:1x | Mini shared checkout (J5311), MacBook slots 1 and 2 (J5312), cloud session (J5313): all on main `170afffd`, sole reachable root `b7ea5cfd`, no refs reaching old history, old copies kept privately with publication blocked. Mini and both MacBook slots passed check_all; the cloud session passed the checks it ran, with contract tests and package-lint not run because node modules were missing. Its old-root probe fetched an unreachable old commit from GitHub; this is not a claim that its object store contains no old objects. |
 | Recurrence fix | 09:01 | OWB PR1845 merged: the MacBook rescue path and mini_repair push nothing on unrelated history. Deployed on the Mini and both MacBook runners. |
 | Worker re-scan | 11 Dec 07:47 | **PASSED**: 872 heads/tags, 3,495 commits, 0 matches, 0 in ref names, 0 old mapped commits reachable, main `170afffd`, tree `4272c151`. |
 
