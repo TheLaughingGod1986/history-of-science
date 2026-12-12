@@ -1,0 +1,282 @@
+{
+  "stem": "hos137_part02_v01",
+  "channel": "hos",
+  "voice_preset": "long",
+  "voice": "Ben Orbit Narrator",
+  "voice_id": "kDch6ACCIpqgQ0NsU9kk",
+  "model_id": "eleven_v3",
+  "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.78,
+    "style": 0.3,
+    "speed": 0.98,
+    "use_speaker_boost": true
+  },
+  "settings_sent": {
+    "stability": 0.5,
+    "similarity_boost": 0.78,
+    "style": 0.3,
+    "speed": 0.98,
+    "use_speaker_boost": true
+  },
+  "settings_applied": {
+    "stability": 0.5
+  },
+  "api_calls": [
+    {
+      "settings_sent": {
+        "stability": 0.5,
+        "similarity_boost": 0.78,
+        "style": 0.3,
+        "speed": 0.98,
+        "use_speaker_boost": true
+      },
+      "history_item_id": "dZzDqo40HrmDvKl128HB",
+      "request_id": "adsY5LSuD60C504utrmG",
+      "character_cost_header": "757",
+      "applied_settings": {
+        "stability": 0.5
+      },
+      "history_char_delta": 757,
+      "history_model_id": "eleven_v3",
+      "history_record": {
+        "history_item_id": "dZzDqo40HrmDvKl128HB",
+        "request_id": "adsY5LSuD60C504utrmG",
+        "model_id": "eleven_v3",
+        "output_format": "mp3_44100_128",
+        "settings": {
+          "stability": 0.5
+        },
+        "character_count_change": 757
+      },
+      "text_sha256": "b1b889944b7243263f61c44a056f457f1e2165bd3c75e1f7230cdb99aaf823e7"
+    }
+  ],
+  "orders": [
+    "J3739 / J3687 desk 7157581751"
+  ],
+  "retake_of": null,
+  "chapters": [
+    {
+      "title": "open",
+      "chars": 1721,
+      "duration_s": 129.68
+    }
+  ],
+  "gap_s": 0.7,
+  "spoken_chars": 1721,
+  "words": 275,
+  "duration_s": 129.68,
+  "loudness": {
+    "lufs_integrated": -19.7,
+    "mean_volume_db": -22.9,
+    "max_volume_db": -3.9
+  },
+  "sha256_mp3": "e86d7978c458218018bea69b34c1e29747d179b3757aa56f2070b85ca993c074",
+  "scribe": {
+    "transcript": "In the 1830s, natural India rubber seemed miraculous until the weather changed. In summer heat, coats melted into sticky syrup. In winter frost, they froze brittle and cracked. Self-taught inventor Charles Goodyear became obsessed with curing that flaw. For five exhausting years, he tested nitric acid, sulfur, and white lead, pawning his belongings and landing repeatedly in debtor's prison. So when the famous spill struck in early 1839 at a workshop in Woburn, Massachusetts, it was no idle fluke. Rubber blended with sulfur and white lead accidentally touched a hot stove. Instead of melting, its edges charred like leather, staying dry and springy, even nailed outside in winter frost. Why did nobody else discover vulcanization first? Because anyone else would have scraped a scorched scrap off a stove and binned it. Years of failed experiments had trained Goodyear to recognize the proof immediately. Then came five more years of testing to dial in the cure, baking the sulfur and white lead blend at 270 degrees Fahrenheit, about 132 Celsius, hotter than boiling water, where raw rubber turns to runny syrup, yet vulcanized rubber stays tough as leather, to win US Patent 3633 in June 1844. Yet endless patent lawsuits drained him dry. Goodyear died in 1860, nearly $200,000 in debt, 38 years before the Goodyear Tire and Rubber Company was founded in 1898 and named in his honor. Goodyear found his answer on a stove. 64 years later in Paris, another discovery fell off a ladder and refused to break apart",
+    "script_words": 279,
+    "scribe_words": 253,
+    "match_rate_pct": 84.23,
+    "exact_match": false,
+    "mismatches": [
+      {
+        "op": "replace",
+        "script": [
+          "eighteen",
+          "thirties"
+        ],
+        "scribe": [
+          "1830s"
+        ]
+      },
+      {
+        "op": "replace",
+        "script": [
+          "debtors'"
+        ],
+        "scribe": [
+          "debtor's"
+        ]
+      },
+      {
+        "op": "replace",
+        "script": [
+          "eighteen",
+          "thirty",
+          "nine"
+        ],
+        "scribe": [
+          "1839"
+        ]
+      },
+      {
+        "op": "replace",
+        "script": [
+          "vulcanisation"
+        ],
+        "scribe": [
+          "vulcanization"
+        ]
+      },
+      {
+        "op": "replace",
+        "script": [
+          "recognise"
+        ],
+        "scribe": [
+          "recognize"
+        ]
+      },
+      {
+        "op": "replace",
+        "script": [
+          "two",
+          "hundred",
+          "and",
+          "seventy"
+        ],
+        "scribe": [
+          "270"
+        ]
+      },
+      {
+        "op": "replace",
+        "script": [
+          "one",
+          "hundred",
+          "and",
+          "thirty",
+          "two"
+        ],
+        "scribe": [
+          "132"
+        ]
+      },
+      {
+        "op": "replace",
+        "script": [
+          "vulcanised"
+        ],
+        "scribe": [
+          "vulcanized"
+        ]
+      },
+      {
+        "op": "replace",
+        "script": [
+          "u",
+          "s"
+        ],
+        "scribe": [
+          "us"
+        ]
+      },
+      {
+        "op": "replace",
+        "script": [
+          "three",
+          "thousand",
+          "six",
+          "hundred",
+          "and",
+          "thirty",
+          "three"
+        ],
+        "scribe": [
+          "3633"
+        ]
+      },
+      {
+        "op": "replace",
+        "script": [
+          "eighteen",
+          "forty",
+          "four"
+        ],
+        "scribe": [
+          "1844"
+        ]
+      },
+      {
+        "op": "replace",
+        "script": [
+          "eighteen",
+          "sixty"
+        ],
+        "scribe": [
+          "1860"
+        ]
+      },
+      {
+        "op": "replace",
+        "script": [
+          "two",
+          "hundred",
+          "thousand",
+          "dollars"
+        ],
+        "scribe": [
+          "200",
+          "000"
+        ]
+      },
+      {
+        "op": "replace",
+        "script": [
+          "thirty",
+          "eight"
+        ],
+        "scribe": [
+          "38"
+        ]
+      },
+      {
+        "op": "replace",
+        "script": [
+          "eighteen",
+          "ninety",
+          "eight"
+        ],
+        "scribe": [
+          "1898"
+        ]
+      },
+      {
+        "op": "replace",
+        "script": [
+          "honour"
+        ],
+        "scribe": [
+          "honor"
+        ]
+      },
+      {
+        "op": "replace",
+        "script": [
+          "sixty",
+          "four"
+        ],
+        "scribe": [
+          "64"
+        ]
+      }
+    ]
+  },
+  "vo_check": "REVIEW",
+  "credits": {
+    "before": {
+      "used": 69330,
+      "limit": 128179,
+      "remaining": 58849
+    },
+    "after": {
+      "used": 70124,
+      "limit": 128179,
+      "remaining": 58055
+    },
+    "counter_delta": 794
+  },
+  "text": "In the eighteen thirties, natural India rubber seemed miraculous — until the weather changed. In summer heat, coats melted into sticky syrup. In winter frost, they froze brittle and cracked.\n\nSelf-taught inventor Charles Goodyear became obsessed with curing that flaw. For five exhausting years, he tested nitric acid, sulfur, and white lead, pawning his belongings and landing repeatedly in debtors' prison.\n\nSo when the famous spill struck in early eighteen thirty-nine at a workshop in Woburn, Massachusetts, it was no idle fluke.\n\nRubber blended with sulfur and white lead accidentally touched a hot stove. Instead of melting, its edges charred like leather — staying dry and springy even nailed outside in winter frost.\n\nWhy did nobody else discover vulcanisation first? Because anyone else would have scraped a scorched scrap off a stove and binned it. Years of failed experiments had trained Goodyear to recognise the proof immediately.\n\nThen came five more years of testing to dial in the cure — baking the sulfur and white-lead blend at two hundred and seventy degrees Fahrenheit, about one hundred and thirty-two Celsius, hotter than boiling water, where raw rubber turns to runny syrup yet vulcanised rubber stays tough as leather — to win U.S. Patent three thousand six hundred and thirty-three in June eighteen forty-four. Yet endless patent lawsuits drained him dry. Goodyear died in eighteen sixty nearly two hundred thousand dollars in debt — thirty-eight years before the Goodyear Tire and Rubber Company was founded in eighteen ninety-eight and named in his honour.\n\nGoodyear found his answer on a stove. Sixty-four years later in Paris, another discovery fell off a ladder — and refused to break apart.",
+  "made_at": "2026-12-11T23:50:50+0000"
+}
