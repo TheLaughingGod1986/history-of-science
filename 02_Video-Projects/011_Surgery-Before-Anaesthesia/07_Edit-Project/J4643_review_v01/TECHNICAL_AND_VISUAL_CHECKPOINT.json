@@ -1,0 +1,4556 @@
+{
+  "job": "J4643",
+  "reviewer": "codex",
+  "perception": "image_input only; no audio or native moving-video perception",
+  "stage_approval": false,
+  "rows": [
+    {
+      "row_id": "P1:01a",
+      "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P1_01a_t01.mp4",
+      "expected_sha256": "776aa258d7efff63ebe84d51b61d72a99e1d18271b740f5238710f373f38a51a",
+      "window": [
+        0.0,
+        3.16
+      ],
+      "timeline": [
+        0.0,
+        3.16
+      ],
+      "sheet": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/sheets/P1_01a_t01_0p5s_sheet.jpg",
+      "sheet_expected_sha256": "729be3e1d2673ddab9c786f3b967deb0cdf3dfd674781566e49dd159ff3a128a",
+      "kind": "generated",
+      "actual_sha256": "776aa258d7efff63ebe84d51b61d72a99e1d18271b740f5238710f373f38a51a",
+      "hash_matches": true,
+      "sheet_hash_matches": true,
+      "technical": {
+        "duration": 7.916667,
+        "width": 1280,
+        "height": 720,
+        "fps": "24/1",
+        "audio_streams": 0
+      },
+      "measurements": {
+        "decode_exit": 0,
+        "frames": 77,
+        "max_adjacent_mean_luma_jump": 0.21270000000001232,
+        "mean_frame_luma_difference": 0.484727947368421,
+        "near_static_fraction_YDIF_lt_0p1": 0.0,
+        "last_12_YDIF": [
+          0.686337,
+          0.617431,
+          0.585365,
+          0.618698,
+          0.671858,
+          0.625,
+          0.595955,
+          0.735365,
+          0.669097,
+          0.583212,
+          0.628021,
+          0.691354
+        ],
+        "note": "320px measurement only; not motion perception or acceptance"
+      },
+      "full_resolution_mid_frame": "/Volumes/MiniWork/scratch/j4643-audit/P1_01a_mid.png",
+      "visual_review": "KEEP_RECOMMENDED_STILLS_ONLY",
+      "review_note": "Open brass watch and tiered gallery fit the timing/speed opening; no readable generated wording in inspected frames.",
+      "perceived_evidence": "0.5-second contact sheet across used window plus full-resolution midpoint",
+      "midpoint_s": 1.58
+    },
+    {
+      "row_id": "P1:01b",
+      "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P1_01b_t01.mp4",
+      "expected_sha256": "a702ed751f711095200ffae98a2a3410d063da2c0c67a029a477924ae5be2dc3",
+      "window": [
+        0.0,
+        3.18
+      ],
+      "timeline": [
+        3.16,
+        6.34
+      ],
+      "sheet": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/sheets/P1_01b_t01_0p5s_sheet.jpg",
+      "sheet_expected_sha256": "1b43cd2872a489fa0bfb8e5a5f0adfca3ae77d4f5621ef31fd3850bd9294a381",
+      "kind": "generated",
+      "actual_sha256": "a702ed751f711095200ffae98a2a3410d063da2c0c67a029a477924ae5be2dc3",
+      "hash_matches": true,
+      "sheet_hash_matches": true,
+      "technical": {
+        "duration": 7.916667,
+        "width": 1280,
+        "height": 720,
+        "fps": "24/1",
+        "audio_streams": 0
+      },
+      "measurements": {
+        "decode_exit": 0,
+        "frames": 78,
+        "max_adjacent_mean_luma_jump": 0.29579999999999984,
+        "mean_frame_luma_difference": 1.9920874025974025,
+        "near_static_fraction_YDIF_lt_0p1": 0.0,
+        "last_12_YDIF": [
+          2.54163,
+          2.56781,
+          2.55378,
+          2.64269,
+          2.61432,
+          2.62361,
+          2.79372,
+          2.62899,
+          2.67158,
+          2.7533,
+          2.7213,
+          2.79941
+        ],
+        "note": "320px measurement only; not motion perception or acceptance"
+      },
+      "full_resolution_mid_frame": "/Volumes/MiniWork/scratch/j4643-audit/P1_01b_mid.png",
+      "visual_review": "KEEP_RECOMMENDED_STILLS_ONLY",
+      "review_note": "Empty strapped chair and surgical case are clear; no injury or generated text seen.",
+      "perceived_evidence": "0.5-second contact sheet across used window plus full-resolution midpoint",
+      "midpoint_s": 1.59
+    },
+    {
+      "row_id": "P1:02b",
+      "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P1_02b_t01.mp4",
+      "expected_sha256": "f1fea78e6c57ddb31f4d86c1ec41599283cddb98282d109bb03e051c174f5433",
+      "window": [
+        0.0,
+        3.3
+      ],
+      "timeline": [
+        10.98,
+        14.28
+      ],
+      "sheet": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/sheets/P1_02b_t01_0p5s_sheet.jpg",
+      "sheet_expected_sha256": "751c55d2fd7840a5e7f6339863a286e61f485952376137b7aab1f7fe9db96629",
+      "kind": "generated",
+      "actual_sha256": "f1fea78e6c57ddb31f4d86c1ec41599283cddb98282d109bb03e051c174f5433",
+      "hash_matches": true,
+      "sheet_hash_matches": true,
+      "technical": {
+        "duration": 8.0,
+        "width": 1280,
+        "height": 720,
+        "fps": "24/1",
+        "audio_streams": 0
+      },
+      "measurements": {
+        "decode_exit": 0,
+        "frames": 81,
+        "max_adjacent_mean_luma_jump": 0.454899999999995,
+        "mean_frame_luma_difference": 2.097879375,
+        "near_static_fraction_YDIF_lt_0p1": 0.0,
+        "last_12_YDIF": [
+          2.22842,
+          2.38424,
+          2.38884,
+          2.47441,
+          2.39552,
+          2.43727,
+          2.3579,
+          2.3051,
+          2.09854,
+          2.05816,
+          2.02575,
+          2.12392
+        ],
+        "note": "320px measurement only; not motion perception or acceptance"
+      },
+      "full_resolution_mid_frame": "/Volumes/MiniWork/scratch/j4643-audit/P1_02b_mid.png",
+      "visual_review": "KEEP_RECOMMENDED_STILLS_ONLY",
+      "review_note": "Bottle, pewter cup and folded bite strap remain coherent; seated patient and assistant fit the pain-management line.",
+      "perceived_evidence": "0.5-second contact sheet across used window plus full-resolution midpoint",
+      "midpoint_s": 1.65
+    },
+    {
+      "row_id": "P2:03a",
+      "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P2_03a_t01.mp4",
+      "expected_sha256": "c9730b3eaf3cf09ae560845b17979c82dff9bc8d05c48508e1216500c0a834cd",
+      "window": [
+        0.0,
+        6.7
+      ],
+      "timeline": [
+        101.8,
+        108.5
+      ],
+      "sheet": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/sheets/P2_03a_t01_0p5s_sheet.jpg",
+      "sheet_expected_sha256": "66760d27892b7d6e0752c0925f8a70f37f903eed0744699422837c7626341ca9",
+      "kind": "generated",
+      "actual_sha256": "c9730b3eaf3cf09ae560845b17979c82dff9bc8d05c48508e1216500c0a834cd",
+      "hash_matches": true,
+      "sheet_hash_matches": true,
+      "technical": {
+        "duration": 8.0,
+        "width": 1280,
+        "height": 720,
+        "fps": "24/1",
+        "audio_streams": 0
+      },
+      "measurements": {
+        "decode_exit": 0,
+        "frames": 162,
+        "max_adjacent_mean_luma_jump": 0.5274000000000001,
+        "mean_frame_luma_difference": 1.4707215590062113,
+        "near_static_fraction_YDIF_lt_0p1": 0.0,
+        "last_12_YDIF": [
+          0.577691,
+          0.576389,
+          0.67559,
+          0.54349,
+          0.527465,
+          0.501128,
+          0.544566,
+          0.480625,
+          0.475156,
+          0.40474,
+          0.42441,
+          0.315295
+        ],
+        "note": "320px measurement only; not motion perception or acceptance"
+      },
+      "visual_review": "NOT_REVIEWED"
+    },
+    {
+      "row_id": "P1:02a",
+      "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P1_02a_t01.mp4",
+      "expected_sha256": "67320a8b149510d9e68e45fea3b45318689e98b4ac483a5b84d9be897f1df31b",
+      "window": [
+        0.0,
+        4.64
+      ],
+      "timeline": [
+        6.34,
+        10.98
+      ],
+      "sheet": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/sheets/P1_02a_t01_0p5s_sheet.jpg",
+      "sheet_expected_sha256": "0004ccc748aa9c477a6851601e74a8b7d52f2cc919f9b30c4116598bd03bba8e",
+      "kind": "generated",
+      "actual_sha256": "67320a8b149510d9e68e45fea3b45318689e98b4ac483a5b84d9be897f1df31b",
+      "hash_matches": true,
+      "sheet_hash_matches": true,
+      "technical": {
+        "duration": 7.916667,
+        "width": 1280,
+        "height": 720,
+        "fps": "24/1",
+        "audio_streams": 0
+      },
+      "measurements": {
+        "decode_exit": 0,
+        "frames": 113,
+        "max_adjacent_mean_luma_jump": 0.4052999999999969,
+        "mean_frame_luma_difference": 3.83551875,
+        "near_static_fraction_YDIF_lt_0p1": 0.0,
+        "last_12_YDIF": [
+          4.47788,
+          4.43351,
+          4.51694,
+          4.44396,
+          4.39795,
+          4.40859,
+          4.44738,
+          4.3649,
+          4.363,
+          4.27148,
+          4.272,
+          4.3434
+        ],
+        "note": "320px measurement only; not motion perception or acceptance"
+      },
+      "full_resolution_mid_frame": "/Volumes/MiniWork/scratch/j4643-audit/P1_02a_mid.png",
+      "visual_review": "KEEP_RECOMMENDED_STILLS_ONLY",
+      "review_note": "Students hold watches and notebooks along curved gallery rail; no legible wording seen at sampled resolution.",
+      "perceived_evidence": "0.5-second contact sheet across used window plus full-resolution midpoint",
+      "midpoint_s": 2.32
+    },
+    {
+      "row_id": "P1:03a",
+      "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P1_03a_t01.mp4",
+      "expected_sha256": "bf5fbf8a7a1538fd4f49286356fe25b98d48a79e19285364b6cf03f9ac86c1b7",
+      "window": [
+        0.0,
+        4.34
+      ],
+      "timeline": [
+        14.28,
+        18.62
+      ],
+      "sheet": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/sheets/P1_03a_t01_0p5s_sheet.jpg",
+      "sheet_expected_sha256": "eea5ffba60038df3e23eb3c6b3c7df32d9128ec76e250c1b1385bdf4e70b2768",
+      "kind": "generated",
+      "actual_sha256": "bf5fbf8a7a1538fd4f49286356fe25b98d48a79e19285364b6cf03f9ac86c1b7",
+      "hash_matches": true,
+      "sheet_hash_matches": true,
+      "technical": {
+        "duration": 7.916667,
+        "width": 1280,
+        "height": 720,
+        "fps": "24/1",
+        "audio_streams": 0
+      },
+      "measurements": {
+        "decode_exit": 0,
+        "frames": 106,
+        "max_adjacent_mean_luma_jump": 0.32160000000000366,
+        "mean_frame_luma_difference": 0.6710292285714285,
+        "near_static_fraction_YDIF_lt_0p1": 0.0,
+        "last_12_YDIF": [
+          0.628941,
+          0.644132,
+          0.803142,
+          0.680399,
+          0.67,
+          0.720052,
+          0.781806,
+          0.767778,
+          0.775469,
+          0.811615,
+          0.98967,
+          0.903542
+        ],
+        "note": "320px measurement only; not motion perception or acceptance"
+      },
+      "full_resolution_mid_frame": "/Volumes/MiniWork/scratch/j4643-audit/P1_03a_mid.png",
+      "visual_review": "KEEP_RECOMMENDED_STILLS_ONLY",
+      "review_note": "Grey side-whiskered surgeon, watches and gallery fit Liston scene; raised finger differs from simple nod but does not contradict narration.",
+      "perceived_evidence": "0.5-second contact sheet across used window plus full-resolution midpoint",
+      "midpoint_s": 2.17
+    },
+    {
+      "row_id": "P1:03b",
+      "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P1_03b_t01.mp4",
+      "expected_sha256": "933cb9a576c4de2b5692b10658d01a05c160bdd42dd98ca086a83af9d29f875c",
+      "window": [
+        0.0,
+        4.18
+      ],
+      "timeline": [
+        18.62,
+        22.8
+      ],
+      "sheet": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/sheets/P1_03b_t01_0p5s_sheet.jpg",
+      "sheet_expected_sha256": "cb8f4aa585b4ae167e0359682d018c2b598aeb99c715fca7b8aa03f64dd4f414",
+      "kind": "generated",
+      "actual_sha256": "933cb9a576c4de2b5692b10658d01a05c160bdd42dd98ca086a83af9d29f875c",
+      "hash_matches": true,
+      "sheet_hash_matches": true,
+      "technical": {
+        "duration": 7.916667,
+        "width": 1280,
+        "height": 720,
+        "fps": "24/1",
+        "audio_streams": 0
+      },
+      "measurements": {
+        "decode_exit": 0,
+        "frames": 102,
+        "max_adjacent_mean_luma_jump": 0.24909999999999854,
+        "mean_frame_luma_difference": 0.6920026732673267,
+        "near_static_fraction_YDIF_lt_0p1": 0.0,
+        "last_12_YDIF": [
+          0.715243,
+          0.690903,
+          0.76066,
+          0.745851,
+          0.61717,
+          0.663524,
+          0.833073,
+          0.795642,
+          0.683958,
+          0.743524,
+          0.784479,
+          0.740608
+        ],
+        "note": "320px measurement only; not motion perception or acceptance"
+      },
+      "full_resolution_mid_frame": "/Volumes/MiniWork/scratch/j4643-audit/P1_03b_mid.png",
+      "visual_review": "KEEP_RECOMMENDED_STILLS_ONLY",
+      "review_note": "Watch dial remains readable as an object with ticks rather than generated words; hands change positions in samples, not a native-motion assessment.",
+      "perceived_evidence": "0.5-second contact sheet across used window plus full-resolution midpoint",
+      "midpoint_s": 2.09
+    },
+    {
+      "row_id": "P1:04a",
+      "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P1_04a_t01.mp4",
+      "expected_sha256": "7df2eb61ab842fcb9f118d1f78d8bb39cbb150d8ae8e8f311690bbc8295b66fd",
+      "window": [
+        0.0,
+        3.98
+      ],
+      "timeline": [
+        22.8,
+        26.78
+      ],
+      "sheet": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/sheets/P1_04a_t01_0p5s_sheet.jpg",
+      "sheet_expected_sha256": "db2fb567ddb3db2376c7515ecdd96944a26dc47e7b9ab770a43650b403430a59",
+      "kind": "generated",
+      "actual_sha256": "7df2eb61ab842fcb9f118d1f78d8bb39cbb150d8ae8e8f311690bbc8295b66fd",
+      "hash_matches": true,
+      "sheet_hash_matches": true,
+      "technical": {
+        "duration": 8.0,
+        "width": 1280,
+        "height": 720,
+        "fps": "24/1",
+        "audio_streams": 0
+      },
+      "measurements": {
+        "decode_exit": 0,
+        "frames": 97,
+        "max_adjacent_mean_luma_jump": 21.607699999999994,
+        "mean_frame_luma_difference": 6.992662916666667,
+        "near_static_fraction_YDIF_lt_0p1": 0.0,
+        "last_12_YDIF": [
+          6.37233,
+          6.61995,
+          6.5151,
+          6.76809,
+          6.53908,
+          6.80292,
+          6.72212,
+          6.96479,
+          6.69642,
+          6.95434,
+          6.86266,
+          7.29932
+        ],
+        "note": "320px measurement only; not motion perception or acceptance"
+      },
+      "full_resolution_mid_frame": "/Volumes/MiniWork/scratch/j4643-audit/P1_04a_mid.png",
+      "visual_review": "FIX_RECOMMENDED",
+      "review_note": "FIX: adjacent native frames at 2.000 and 2.041667 s show abrupt reframing from dome/skylight to benches; used-window discontinuity, mean-luma jump 21.6077.",
+      "perceived_evidence": "0.5-second contact sheet across used window plus full-resolution midpoint",
+      "midpoint_s": 1.99
+    },
+    {
+      "row_id": "P1:05a",
+      "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P1_05a_t01.mp4",
+      "expected_sha256": "f26d00bd066741bf766575fd67410e914c31b7d59cbba477c7dd9b794f3d9313",
+      "window": [
+        0.0,
+        6.7
+      ],
+      "timeline": [
+        29.1,
+        35.8
+      ],
+      "sheet": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/sheets/P1_05a_t01_0p5s_sheet.jpg",
+      "sheet_expected_sha256": "dfef475b56eba59061a6d24a7c3c2c398dae0a7723f3538720d430abf99fe88f",
+      "kind": "generated",
+      "actual_sha256": "f26d00bd066741bf766575fd67410e914c31b7d59cbba477c7dd9b794f3d9313",
+      "hash_matches": true,
+      "sheet_hash_matches": true,
+      "technical": {
+        "duration": 8.0,
+        "width": 1280,
+        "height": 720,
+        "fps": "24/1",
+        "audio_streams": 0
+      },
+      "measurements": {
+        "decode_exit": 0,
+        "frames": 162,
+        "max_adjacent_mean_luma_jump": 0.23860000000000525,
+        "mean_frame_luma_difference": 1.4860881614906833,
+        "near_static_fraction_YDIF_lt_0p1": 0.0,
+        "last_12_YDIF": [
+          2.8888,
+          2.77135,
+          2.77493,
+          2.53512,
+          2.48314,
+          2.37819,
+          2.33552,
+          2.17253,
+          2.12852,
+          1.99399,
+          1.98628,
+          1.81064
+        ],
+        "note": "320px measurement only; not motion perception or acceptance"
+      },
+      "full_resolution_mid_frame": "/Volumes/MiniWork/scratch/j4643-audit/P1_05a_mid.png",
+      "visual_review": "KEEP_RECOMMENDED_STILLS_ONLY",
+      "review_note": "Clear two-neck globe and sponge at patient mouth; consistent stylised faces, no injury or lettering seen.",
+      "perceived_evidence": "0.5-second contact sheet across used window plus full-resolution midpoint",
+      "midpoint_s": 3.35
+    },
+    {
+      "row_id": "P1:05b",
+      "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P1_05b_t01.mp4",
+      "expected_sha256": "ec0a1118846ab55126ca56aae3602ad07f9af410b65e69ca68fa33635c8c5582",
+      "window": [
+        0.0,
+        4.7
+      ],
+      "timeline": [
+        35.8,
+        40.5
+      ],
+      "sheet": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/sheets/P1_05b_t01_0p5s_sheet.jpg",
+      "sheet_expected_sha256": "1dd0f3caa46002c3d39a4ffc0db97df6d0ed77ec0d1c00363a480ca56df54737",
+      "kind": "generated",
+      "actual_sha256": "ec0a1118846ab55126ca56aae3602ad07f9af410b65e69ca68fa33635c8c5582",
+      "hash_matches": true,
+      "sheet_hash_matches": true,
+      "technical": {
+        "duration": 8.0,
+        "width": 1280,
+        "height": 720,
+        "fps": "24/1",
+        "audio_streams": 0
+      },
+      "measurements": {
+        "decode_exit": 0,
+        "frames": 114,
+        "max_adjacent_mean_luma_jump": 0.2740000000000009,
+        "mean_frame_luma_difference": 1.531013796460177,
+        "near_static_fraction_YDIF_lt_0p1": 0.0,
+        "last_12_YDIF": [
+          1.73524,
+          1.74226,
+          1.79872,
+          1.7001,
+          1.71745,
+          1.72384,
+          1.76108,
+          1.70701,
+          1.75299,
+          1.69293,
+          1.75137,
+          1.65648
+        ],
+        "note": "320px measurement only; not motion perception or acceptance"
+      },
+      "full_resolution_mid_frame": "/Volumes/MiniWork/scratch/j4643-audit/P1_05b_mid.png",
+      "visual_review": "FIX_RECOMMENDED",
+      "review_note": "FIX: foreground bottle at right carries generated pseudo-writing in full-resolution midpoint (2.35 s); conspicuous white vapour merits Chief science/style check too.",
+      "perceived_evidence": "0.5-second contact sheet across used window plus full-resolution midpoint",
+      "midpoint_s": 2.35
+    },
+    {
+      "row_id": "P1:06a",
+      "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P1_06a_t01.mp4",
+      "expected_sha256": "f6a05104ae65ed7529b27ea9a0ebde03dfb30d46fe6609105815f849fe4b299a",
+      "window": [
+        0.0,
+        6.9
+      ],
+      "timeline": [
+        40.5,
+        47.4
+      ],
+      "sheet": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/sheets/P1_06a_t01_0p5s_sheet.jpg",
+      "sheet_expected_sha256": "40ecec5f3791d2dc459430b27723b945e7e8e8d14ec3f37586aa82ce9280dba8",
+      "kind": "generated",
+      "actual_sha256": "f6a05104ae65ed7529b27ea9a0ebde03dfb30d46fe6609105815f849fe4b299a",
+      "hash_matches": true,
+      "sheet_hash_matches": true,
+      "technical": {
+        "duration": 8.0,
+        "width": 1280,
+        "height": 720,
+        "fps": "24/1",
+        "audio_streams": 0
+      },
+      "measurements": {
+        "decode_exit": 0,
+        "frames": 167,
+        "max_adjacent_mean_luma_jump": 0.7013999999999925,
+        "mean_frame_luma_difference": 5.327471915662651,
+        "near_static_fraction_YDIF_lt_0p1": 0.0,
+        "last_12_YDIF": [
+          5.88226,
+          6.00819,
+          5.85509,
+          5.97043,
+          5.92488,
+          5.97295,
+          5.68255,
+          5.81733,
+          5.74227,
+          5.85648,
+          5.65802,
+          5.77873
+        ],
+        "note": "320px measurement only; not motion perception or acceptance"
+      },
+      "full_resolution_mid_frame": "/Volumes/MiniWork/scratch/j4643-audit/P1_06a_mid.png",
+      "visual_review": "FIX_RECOMMENDED",
+      "review_note": "FIX: wax-sealed petitions and scroll carry prominent generated pseudo-writing throughout sampled used window; midpoint 3.45 s confirms dense text-like lines.",
+      "perceived_evidence": "0.5-second contact sheet across used window plus full-resolution midpoint",
+      "midpoint_s": 3.45
+    },
+    {
+      "row_id": "P1:07b",
+      "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P1_07b_t01.mp4",
+      "expected_sha256": "cc93e42ac7599c1d9fdd5c68077deec4ed7cd115cd95ab120e90b7577e4d3fb5",
+      "window": [
+        0.0,
+        6.61
+      ],
+      "timeline": [
+        52.89,
+        59.5
+      ],
+      "sheet": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/sheets/P1_07b_t01_0p5s_sheet.jpg",
+      "sheet_expected_sha256": "b409075ac8daff17b851216b4d62312d1469d4f961d00281238cfef4de19ced1",
+      "kind": "generated",
+      "actual_sha256": "cc93e42ac7599c1d9fdd5c68077deec4ed7cd115cd95ab120e90b7577e4d3fb5",
+      "hash_matches": true,
+      "sheet_hash_matches": true,
+      "technical": {
+        "duration": 8.0,
+        "width": 1280,
+        "height": 720,
+        "fps": "24/1",
+        "audio_streams": 0
+      },
+      "measurements": {
+        "decode_exit": 0,
+        "frames": 160,
+        "max_adjacent_mean_luma_jump": 0.30299999999999727,
+        "mean_frame_luma_difference": 1.7689846729559746,
+        "near_static_fraction_YDIF_lt_0p1": 0.0,
+        "last_12_YDIF": [
+          1.58108,
+          1.55042,
+          1.53394,
+          1.51941,
+          1.54384,
+          1.48359,
+          1.48436,
+          1.46674,
+          1.50205,
+          1.44993,
+          1.44365,
+          1.45304
+        ],
+        "note": "320px measurement only; not motion perception or acceptance"
+      },
+      "full_resolution_mid_frame": "/Volumes/MiniWork/scratch/j4643-audit/P1_07b_mid.png",
+      "visual_review": "CHIEF_CHECK_REQUIRED",
+      "review_note": "Globe, watch and theatre are coherent; distinct source from closing plate. Glass has extra neck compared with two-neck prompt: Chief should check apparatus fidelity before accepting.",
+      "perceived_evidence": "0.5-second contact sheet across used window plus full-resolution midpoint",
+      "midpoint_s": 3.305
+    },
+    {
+      "row_id": "P1:08a",
+      "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P1_08a_t01.mp4",
+      "expected_sha256": "49553d1cde113a14ad3e01d0f968d00e15eab9c7db97d5ef3ab02080945ad33a",
+      "window": [
+        0.0,
+        6.9
+      ],
+      "timeline": [
+        59.5,
+        66.4
+      ],
+      "sheet": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/sheets/P1_08a_t01_0p5s_sheet.jpg",
+      "sheet_expected_sha256": "8a0870d70299f748c85cd72d63d0109d84990a32293c42fda1524fc40d880a85",
+      "kind": "generated",
+      "actual_sha256": "49553d1cde113a14ad3e01d0f968d00e15eab9c7db97d5ef3ab02080945ad33a",
+      "hash_matches": true,
+      "sheet_hash_matches": true,
+      "technical": {
+        "duration": 7.916667,
+        "width": 1280,
+        "height": 720,
+        "fps": "24/1",
+        "audio_streams": 0
+      },
+      "measurements": {
+        "decode_exit": 0,
+        "frames": 167,
+        "max_adjacent_mean_luma_jump": 0.6333000000000055,
+        "mean_frame_luma_difference": 2.994853409638554,
+        "near_static_fraction_YDIF_lt_0p1": 0.0,
+        "last_12_YDIF": [
+          4.34092,
+          4.38681,
+          4.29075,
+          4.48205,
+          4.36172,
+          4.48354,
+          4.44267,
+          4.4142,
+          4.4803,
+          4.53679,
+          4.51813,
+          4.59063
+        ],
+        "note": "320px measurement only; not motion perception or acceptance"
+      },
+      "full_resolution_mid_frame": "/Volumes/MiniWork/scratch/j4643-audit/P1_08a_mid.png",
+      "visual_review": "KEEP_RECOMMENDED_STILLS_ONLY",
+      "review_note": "Wood chair, basin, linen and instruments fit pre-anaesthesia setting; no mask or syringe seen.",
+      "perceived_evidence": "0.5-second contact sheet across used window plus full-resolution midpoint",
+      "midpoint_s": 3.45
+    },
+    {
+      "row_id": "P1:08b",
+      "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P1_08b_t01.mp4",
+      "expected_sha256": "1c3c6e3345094347d3e50b1fb0a5977efc6d42babe88054535238592963181f3",
+      "window": [
+        0.0,
+        5.6
+      ],
+      "timeline": [
+        66.4,
+        72.0
+      ],
+      "sheet": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/sheets/P1_08b_t01_0p5s_sheet.jpg",
+      "sheet_expected_sha256": "19acddaccac0232e223becc1bf3d7ba4d49ff4f00c634faa3165e8343f491997",
+      "kind": "generated",
+      "actual_sha256": "1c3c6e3345094347d3e50b1fb0a5977efc6d42babe88054535238592963181f3",
+      "hash_matches": true,
+      "sheet_hash_matches": true,
+      "technical": {
+        "duration": 8.0,
+        "width": 1280,
+        "height": 720,
+        "fps": "24/1",
+        "audio_streams": 0
+      },
+      "measurements": {
+        "decode_exit": 0,
+        "frames": 136,
+        "max_adjacent_mean_luma_jump": 0.5648999999999944,
+        "mean_frame_luma_difference": 4.732240614814815,
+        "near_static_fraction_YDIF_lt_0p1": 0.0,
+        "last_12_YDIF": [
+          4.35988,
+          4.32224,
+          4.40109,
+          4.29339,
+          4.45878,
+          4.30858,
+          4.41873,
+          4.30766,
+          4.32491,
+          4.29717,
+          4.36392,
+          4.22925
+        ],
+        "note": "320px measurement only; not motion perception or acceptance"
+      },
+      "full_resolution_mid_frame": "/Volumes/MiniWork/scratch/j4643-audit/P1_08b_mid.png",
+      "visual_review": "KEEP_RECOMMENDED_STILLS_ONLY",
+      "review_note": "Pewter cup and braced chair match the line; no visible injury, label or apparatus substitution.",
+      "perceived_evidence": "0.5-second contact sheet across used window plus full-resolution midpoint",
+      "midpoint_s": 2.8
+    },
+    {
+      "row_id": "P1:09a",
+      "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P1_09a_t01.mp4",
+      "expected_sha256": "437dcae826b2d7746dc8634f8ce15d00f06db9ee7fe9165370722bc86fe40b3c",
+      "window": [
+        0.0,
+        6.2
+      ],
+      "timeline": [
+        72.0,
+        78.2
+      ],
+      "sheet": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/sheets/P1_09a_t01_0p5s_sheet.jpg",
+      "sheet_expected_sha256": "1e725bb10dfbc672f1cd8f979cadaf79174d838bf7855255c3f680221f44037e",
+      "kind": "generated",
+      "actual_sha256": "437dcae826b2d7746dc8634f8ce15d00f06db9ee7fe9165370722bc86fe40b3c",
+      "hash_matches": true,
+      "sheet_hash_matches": true,
+      "technical": {
+        "duration": 7.916667,
+        "width": 1280,
+        "height": 720,
+        "fps": "24/1",
+        "audio_streams": 0
+      },
+      "measurements": {
+        "decode_exit": 0,
+        "frames": 150,
+        "max_adjacent_mean_luma_jump": 0.38930000000000575,
+        "mean_frame_luma_difference": 1.1672187516778523,
+        "near_static_fraction_YDIF_lt_0p1": 0.0,
+        "last_12_YDIF": [
+          1.03085,
+          0.97592,
+          1.00925,
+          0.907292,
+          0.871441,
+          0.847205,
+          0.962049,
+          0.715087,
+          0.732726,
+          0.716788,
+          0.709045,
+          0.627639
+        ],
+        "note": "320px measurement only; not motion perception or acceptance"
+      },
+      "full_resolution_mid_frame": "/Volumes/MiniWork/scratch/j4643-audit/P1_09a_mid.png",
+      "visual_review": "FIX_RECOMMENDED",
+      "review_note": "FIX: generated handwriting on open notebook at right, visible in full-resolution midpoint 3.10 s; preserve watch-close action in a text-free revision.",
+      "perceived_evidence": "0.5-second contact sheet across used window plus full-resolution midpoint",
+      "midpoint_s": 3.1
+    },
+    {
+      "row_id": "P1:09c",
+      "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P1_09c_t01.mp4",
+      "expected_sha256": "97064b912a53b9a36e0f33c12cfba7219c75d1aa59ece701ae38ac5e16dffebd",
+      "window": [
+        0.0,
+        5.12
+      ],
+      "timeline": [
+        81.68,
+        86.8
+      ],
+      "sheet": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/sheets/P1_09c_t01_0p5s_sheet.jpg",
+      "sheet_expected_sha256": "aabc44df61b26e9f18215b8c06bc42c0b117ccc9b2a2c1c7e09c3f83e03b7597",
+      "kind": "generated",
+      "actual_sha256": "97064b912a53b9a36e0f33c12cfba7219c75d1aa59ece701ae38ac5e16dffebd",
+      "hash_matches": true,
+      "sheet_hash_matches": true,
+      "technical": {
+        "duration": 8.0,
+        "width": 1280,
+        "height": 720,
+        "fps": "24/1",
+        "audio_streams": 0
+      },
+      "measurements": {
+        "decode_exit": 0,
+        "frames": 124,
+        "max_adjacent_mean_luma_jump": 1.0699999999999932,
+        "mean_frame_luma_difference": 3.1663520975609756,
+        "near_static_fraction_YDIF_lt_0p1": 0.0,
+        "last_12_YDIF": [
+          3.60406,
+          3.67446,
+          3.8221,
+          3.8658,
+          3.90031,
+          3.77561,
+          3.58156,
+          3.33519,
+          3.73255,
+          3.96345,
+          4.49693,
+          4.62672
+        ],
+        "note": "320px measurement only; not motion perception or acceptance"
+      },
+      "full_resolution_mid_frame": "/Volumes/MiniWork/scratch/j4643-audit/P1_09c_mid.png",
+      "visual_review": "FIX_RECOMMENDED",
+      "review_note": "FIX: open chemistry book has generated diagram annotations/pseudo-writing; midpoint 2.56 s and sampled page turns show it clearly. Use blank/diagram-only pages, with any factual wording added in edit.",
+      "perceived_evidence": "0.5-second contact sheet across used window plus full-resolution midpoint",
+      "midpoint_s": 2.56
+    },
+    {
+      "row_id": "P2:02a",
+      "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P2_02a_t01.mp4",
+      "expected_sha256": "7d7811d0337644211d329b3645b68a3c3764b079fbca6590bd127613de0eab23",
+      "window": [
+        0.0,
+        5.43
+      ],
+      "timeline": [
+        89.77,
+        95.2
+      ],
+      "sheet": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/sheets/P2_02a_t01_0p5s_sheet.jpg",
+      "sheet_expected_sha256": "284ebc70f36eb114ad22d9b1c1bb5dbeb6be2304c105a21d5e84202a3c0afad5",
+      "kind": "generated",
+      "actual_sha256": "7d7811d0337644211d329b3645b68a3c3764b079fbca6590bd127613de0eab23",
+      "hash_matches": true,
+      "sheet_hash_matches": true,
+      "technical": {
+        "duration": 7.916667,
+        "width": 1280,
+        "height": 720,
+        "fps": "24/1",
+        "audio_streams": 0
+      },
+      "measurements": {
+        "decode_exit": 0,
+        "frames": 132,
+        "max_adjacent_mean_luma_jump": 0.6670000000000016,
+        "mean_frame_luma_difference": 3.792182213740458,
+        "near_static_fraction_YDIF_lt_0p1": 0.0,
+        "last_12_YDIF": [
+          4.69523,
+          4.10866,
+          3.85165,
+          3.54123,
+          3.22344,
+          3.0074,
+          2.89083,
+          2.80983,
+          3.01215,
+          2.72236,
+          2.71188,
+          2.68005
+        ],
+        "note": "320px measurement only; not motion perception or acceptance"
+      },
+      "visual_review": "NOT_REVIEWED"
+    },
+    {
+      "row_id": "P2:02b",
+      "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P2_02b_t01.mp4",
+      "expected_sha256": "08065217bf9aa67fdb034a41f731bc84eb5579b917202dc1d61c49585ceb841c",
+      "window": [
+        0.0,
+        6.6
+      ],
+      "timeline": [
+        95.2,
+        101.8
+      ],
+      "sheet": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/sheets/P2_02b_t01_0p5s_sheet.jpg",
+      "sheet_expected_sha256": "d4104c7b7db917423b5fed4eeb616930aae9bd4295c21f041b65bfc4b96ec520",
+      "kind": "generated",
+      "actual_sha256": "08065217bf9aa67fdb034a41f731bc84eb5579b917202dc1d61c49585ceb841c",
+      "hash_matches": true,
+      "sheet_hash_matches": true,
+      "technical": {
+        "duration": 8.0,
+        "width": 1280,
+        "height": 720,
+        "fps": "24/1",
+        "audio_streams": 0
+      },
+      "measurements": {
+        "decode_exit": 0,
+        "frames": 160,
+        "max_adjacent_mean_luma_jump": 0.4509999999999934,
+        "mean_frame_luma_difference": 1.4367654025157233,
+        "near_static_fraction_YDIF_lt_0p1": 0.0,
+        "last_12_YDIF": [
+          1.29003,
+          1.14868,
+          1.24182,
+          1.19045,
+          1.2429,
+          1.10109,
+          1.20878,
+          1.14217,
+          1.14137,
+          1.02498,
+          1.09819,
+          1.03583
+        ],
+        "note": "320px measurement only; not motion perception or acceptance"
+      },
+      "visual_review": "NOT_REVIEWED"
+    },
+    {
+      "row_id": "P2:04b",
+      "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P2_04b_t01.mp4",
+      "expected_sha256": "8ba8b2b20e47f6abd3d0da25dd0bdbe77521ad699d40d55283baf7aa5d50208c",
+      "window": [
+        0.0,
+        7.7
+      ],
+      "timeline": [
+        113.5,
+        121.2
+      ],
+      "sheet": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/sheets/P2_04b_t01_0p5s_sheet.jpg",
+      "sheet_expected_sha256": "e7e58ab6e8dbca14a042a00131917f474f1fb786975f8cd6f1e8140c4752745a",
+      "kind": "generated",
+      "actual_sha256": "8ba8b2b20e47f6abd3d0da25dd0bdbe77521ad699d40d55283baf7aa5d50208c",
+      "hash_matches": true,
+      "sheet_hash_matches": true,
+      "technical": {
+        "duration": 8.0,
+        "width": 1280,
+        "height": 720,
+        "fps": "24/1",
+        "audio_streams": 0
+      },
+      "measurements": {
+        "decode_exit": 0,
+        "frames": 186,
+        "max_adjacent_mean_luma_jump": 0.4689999999999941,
+        "mean_frame_luma_difference": 2.221464448648649,
+        "near_static_fraction_YDIF_lt_0p1": 0.0,
+        "last_12_YDIF": [
+          0.858038,
+          0.774653,
+          0.922656,
+          0.749965,
+          0.800937,
+          0.71717,
+          1.30387,
+          0.62809,
+          0.695955,
+          0.692656,
+          0.748316,
+          0.615139
+        ],
+        "note": "320px measurement only; not motion perception or acceptance"
+      },
+      "visual_review": "NOT_REVIEWED"
+    },
+    {
+      "row_id": "P2:05b",
+      "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P2_05b_t01.mp4",
+      "expected_sha256": "656c06af7e586d5f85675325daf0768b9d50731c7a71d4e7fd4e5bd2b6b1fd67",
+      "window": [
+        0.0,
+        7.54
+      ],
+      "timeline": [
+        125.76,
+        133.3
+      ],
+      "sheet": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/sheets/P2_05b_t01_0p5s_sheet.jpg",
+      "sheet_expected_sha256": "7facedef5d30704ddcb5a5024b49713888f79894df2318ce798a843e6b7749d9",
+      "kind": "generated",
+      "actual_sha256": "656c06af7e586d5f85675325daf0768b9d50731c7a71d4e7fd4e5bd2b6b1fd67",
+      "hash_matches": true,
+      "sheet_hash_matches": true,
+      "technical": {
+        "duration": 7.916667,
+        "width": 1280,
+        "height": 720,
+        "fps": "24/1",
+        "audio_streams": 0
+      },
+      "measurements": {
+        "decode_exit": 0,
+        "frames": 182,
+        "max_adjacent_mean_luma_jump": 0.5623000000000076,
+        "mean_frame_luma_difference": 2.6046335745856353,
+        "near_static_fraction_YDIF_lt_0p1": 0.0,
+        "last_12_YDIF": [
+          3.01543,
+          3.08146,
+          3.28307,
+          3.38806,
+          3.28906,
+          3.10135,
+          3.08042,
+          2.83668,
+          2.7892,
+          2.67505,
+          2.90193,
+          2.44632
+        ],
+        "note": "320px measurement only; not motion perception or acceptance"
+      },
+      "visual_review": "NOT_REVIEWED"
+    },
+    {
+      "row_id": "P2:06a",
+      "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P2_06a_t01.mp4",
+      "expected_sha256": "42ff7542dd739b95b3d3b3ca087b94269406c271077501b7d4ca1a00e3c07456",
+      "window": [
+        0.0,
+        6.22
+      ],
+      "timeline": [
+        133.3,
+        139.52
+      ],
+      "sheet": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/sheets/P2_06a_t01_0p5s_sheet.jpg",
+      "sheet_expected_sha256": "d58d6c90f5362eb858b20733588580564c888ef77a5afb2c9fe22e203376d056",
+      "kind": "generated",
+      "actual_sha256": "42ff7542dd739b95b3d3b3ca087b94269406c271077501b7d4ca1a00e3c07456",
+      "hash_matches": true,
+      "sheet_hash_matches": true,
+      "technical": {
+        "duration": 7.916667,
+        "width": 1280,
+        "height": 720,
+        "fps": "24/1",
+        "audio_streams": 0
+      },
+      "measurements": {
+        "decode_exit": 0,
+        "frames": 151,
+        "max_adjacent_mean_luma_jump": 0.32739999999999725,
+        "mean_frame_luma_difference": 1.5967332533333334,
+        "near_static_fraction_YDIF_lt_0p1": 0.0,
+        "last_12_YDIF": [
+          1.49587,
+          1.51807,
+          1.55738,
+          1.51076,
+          1.55264,
+          1.63813,
+          1.48917,
+          1.46495,
+          1.47946,
+          1.47245,
+          1.45818,
+          1.32955
+        ],
+        "note": "320px measurement only; not motion perception or acceptance"
+      },
+      "visual_review": "NOT_REVIEWED"
+    },
+    {
+      "row_id": "P2:07a",
+      "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P2_07a_t01.mp4",
+      "expected_sha256": "cfbab2a24df9e4f5de48d348172047ebb08650002f29b5787ab748e98589fa02",
+      "window": [
+        0.0,
+        7.98
+      ],
+      "timeline": [
+        139.52,
+        147.5
+      ],
+      "sheet": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/sheets/P2_07a_t01_0p5s_sheet.jpg",
+      "sheet_expected_sha256": "2e32ce556297ae8d6cf58a22e24d57509082ce46b166fae44a56616623c7861f",
+      "kind": "generated",
+      "actual_sha256": "cfbab2a24df9e4f5de48d348172047ebb08650002f29b5787ab748e98589fa02",
+      "hash_matches": true,
+      "sheet_hash_matches": true,
+      "technical": {
+        "duration": 8.0,
+        "width": 1280,
+        "height": 720,
+        "fps": "24/1",
+        "audio_streams": 0
+      },
+      "measurements": {
+        "decode_exit": 0,
+        "frames": 192,
+        "max_adjacent_mean_luma_jump": 1.3117000000000019,
+        "mean_frame_luma_difference": 3.374533780104712,
+        "near_static_fraction_YDIF_lt_0p1": 0.0,
+        "last_12_YDIF": [
+          1.63031,
+          1.42201,
+          1.38663,
+          1.23394,
+          1.29705,
+          1.09392,
+          1.04148,
+          0.94099,
+          0.920191,
+          0.655816,
+          0.666875,
+          0.53684
+        ],
+        "note": "320px measurement only; not motion perception or acceptance"
+      },
+      "visual_review": "NOT_REVIEWED"
+    },
+    {
+      "row_id": "P2:08a",
+      "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P2_08a_t01.mp4",
+      "expected_sha256": "5bf8c6da943bed5b8ab6ac6ee6d71f0be01f69784ad14ceab42004b543b4233b",
+      "window": [
+        0.0,
+        7.6
+      ],
+      "timeline": [
+        154.9,
+        162.5
+      ],
+      "sheet": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/sheets/P2_08a_t01_0p5s_sheet.jpg",
+      "sheet_expected_sha256": "4161bc18df4e904f3b2f8cde3b56a135c307c1b7777ec4858c421b1dfe7902a3",
+      "kind": "generated",
+      "actual_sha256": "5bf8c6da943bed5b8ab6ac6ee6d71f0be01f69784ad14ceab42004b543b4233b",
+      "hash_matches": true,
+      "sheet_hash_matches": true,
+      "technical": {
+        "duration": 7.916667,
+        "width": 1280,
+        "height": 720,
+        "fps": "24/1",
+        "audio_streams": 0
+      },
+      "measurements": {
+        "decode_exit": 0,
+        "frames": 184,
+        "max_adjacent_mean_luma_jump": 0.41210000000000946,
+        "mean_frame_luma_difference": 1.292016961748634,
+        "near_static_fraction_YDIF_lt_0p1": 0.0,
+        "last_12_YDIF": [
+          0.907483,
+          0.924878,
+          0.864983,
+          0.829306,
+          0.951667,
+          0.771285,
+          0.761667,
+          0.702934,
+          1.14108,
+          0.600451,
+          0.673385,
+          0.677795
+        ],
+        "note": "320px measurement only; not motion perception or acceptance"
+      },
+      "visual_review": "NOT_REVIEWED"
+    },
+    {
+      "row_id": "P2:09a",
+      "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P2_09a_t01.mp4",
+      "expected_sha256": "4a4e420500ce6b41b2e67dc9a39a987aca8f9808c28c08ccac021bf370b9e22e",
+      "window": [
+        0.0,
+        3.64
+      ],
+      "timeline": [
+        162.5,
+        166.14
+      ],
+      "sheet": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/sheets/P2_09a_t01_0p5s_sheet.jpg",
+      "sheet_expected_sha256": "a449bda629d87f061aa5ec78cb198126ce0189da0594f73f703cc3aaa31e3344",
+      "kind": "generated",
+      "actual_sha256": "4a4e420500ce6b41b2e67dc9a39a987aca8f9808c28c08ccac021bf370b9e22e",
+      "hash_matches": true,
+      "sheet_hash_matches": true,
+      "technical": {
+        "duration": 7.916667,
+        "width": 1280,
+        "height": 720,
+        "fps": "24/1",
+        "audio_streams": 0
+      },
+      "measurements": {
+        "decode_exit": 0,
+        "frames": 89,
+        "max_adjacent_mean_luma_jump": 0.37820000000000675,
+        "mean_frame_luma_difference": 0.9576135681818182,
+        "near_static_fraction_YDIF_lt_0p1": 0.0,
+        "last_12_YDIF": [
+          1.00231,
+          0.944896,
+          0.97276,
+          1.19286,
+          1.13922,
+          1.12543,
+          1.16503,
+          1.26979,
+          1.42951,
+          1.46295,
+          1.62175,
+          1.8753
+        ],
+        "note": "320px measurement only; not motion perception or acceptance"
+      },
+      "visual_review": "NOT_REVIEWED"
+    },
+    {
+      "row_id": "P2:10a",
+      "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P2_10a_t01.mp4",
+      "expected_sha256": "1655e4979256b833dc8bddb534ec091c468383a081f69e084500bee6b592c8c5",
+      "window": [
+        0.0,
+        2.53
+      ],
+      "timeline": [
+        173.13,
+        175.66
+      ],
+      "sheet": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/sheets/P2_10a_t01_0p5s_sheet.jpg",
+      "sheet_expected_sha256": "531070f7cd890dbf939bba52ced0a9e012fac9ac413eb25fb6690d1db521cbdd",
+      "kind": "generated",
+      "actual_sha256": "1655e4979256b833dc8bddb534ec091c468383a081f69e084500bee6b592c8c5",
+      "hash_matches": true,
+      "sheet_hash_matches": true,
+      "technical": {
+        "duration": 7.916667,
+        "width": 1280,
+        "height": 720,
+        "fps": "24/1",
+        "audio_streams": 0
+      },
+      "measurements": {
+        "decode_exit": 0,
+        "frames": 62,
+        "max_adjacent_mean_luma_jump": 0.36299999999999955,
+        "mean_frame_luma_difference": 1.993513213114754,
+        "near_static_fraction_YDIF_lt_0p1": 0.0,
+        "last_12_YDIF": [
+          3.27115,
+          3.30182,
+          3.34814,
+          3.37101,
+          3.4141,
+          3.55359,
+          3.56941,
+          3.54997,
+          3.64628,
+          3.65939,
+          3.6687,
+          3.72168
+        ],
+        "note": "320px measurement only; not motion perception or acceptance"
+      },
+      "visual_review": "NOT_REVIEWED"
+    },
+    {
+      "row_id": "P3:02a",
+      "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P3_02a_t01.mp4",
+      "expected_sha256": "44c004b05612e644cd36e2fab86bb9acb62b56bd422dafa585ec9efb5e3f0038",
+      "window": [
+        0.0,
+        6.52
+      ],
+      "timeline": [
+        178.08,
+        184.6
+      ],
+      "sheet": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/sheets/P3_02a_t01_0p5s_sheet.jpg",
+      "sheet_expected_sha256": "aa628fb9602c00b0570a24c1ec6df2d69b08af60aeb40d4f711e3da5874e0536",
+      "kind": "generated",
+      "actual_sha256": "44c004b05612e644cd36e2fab86bb9acb62b56bd422dafa585ec9efb5e3f0038",
+      "hash_matches": true,
+      "sheet_hash_matches": true,
+      "technical": {
+        "duration": 7.916667,
+        "width": 1280,
+        "height": 720,
+        "fps": "24/1",
+        "audio_streams": 0
+      },
+      "measurements": {
+        "decode_exit": 0,
+        "frames": 158,
+        "max_adjacent_mean_luma_jump": 0.32519999999999527,
+        "mean_frame_luma_difference": 1.4771969044585989,
+        "near_static_fraction_YDIF_lt_0p1": 0.0,
+        "last_12_YDIF": [
+          0.848958,
+          0.751458,
+          0.568073,
+          0.513524,
+          0.556007,
+          0.663507,
+          0.844253,
+          0.809844,
+          0.910903,
+          1.01571,
+          1.09101,
+          1.01495
+        ],
+        "note": "320px measurement only; not motion perception or acceptance"
+      },
+      "visual_review": "NOT_REVIEWED"
+    },
+    {
+      "row_id": "P3:03a",
+      "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P3_03a_t01.mp4",
+      "expected_sha256": "8d4f00bf1d67785b70f4035fc8b4eaa9bd21aa07afa3ebf91ec40d007dad8f80",
+      "window": [
+        0.0,
+        5.9
+      ],
+      "timeline": [
+        184.6,
+        190.5
+      ],
+      "sheet": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/sheets/P3_03a_t01_0p5s_sheet.jpg",
+      "sheet_expected_sha256": "e289c09587d3d5d7472d652a40509299663efa392a9d7028b5d972a8848abf78",
+      "kind": "generated",
+      "actual_sha256": "8d4f00bf1d67785b70f4035fc8b4eaa9bd21aa07afa3ebf91ec40d007dad8f80",
+      "hash_matches": true,
+      "sheet_hash_matches": true,
+      "technical": {
+        "duration": 7.916667,
+        "width": 1280,
+        "height": 720,
+        "fps": "24/1",
+        "audio_streams": 0
+      },
+      "measurements": {
+        "decode_exit": 0,
+        "frames": 143,
+        "max_adjacent_mean_luma_jump": 0.6738,
+        "mean_frame_luma_difference": 1.102071176056338,
+        "near_static_fraction_YDIF_lt_0p1": 0.0,
+        "last_12_YDIF": [
+          1.23398,
+          1.12969,
+          0.982656,
+          0.958056,
+          0.853559,
+          0.993073,
+          0.833142,
+          0.915295,
+          0.995972,
+          1.11451,
+          1.06958,
+          1.1126
+        ],
+        "note": "320px measurement only; not motion perception or acceptance"
+      },
+      "visual_review": "NOT_REVIEWED"
+    },
+    {
+      "row_id": "P3:03b",
+      "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P3_03b_t01.mp4",
+      "expected_sha256": "1fd0713c91efa5cf8a5fac0b8dbf02e82e935d7bfdfb47588b4034781768a321",
+      "window": [
+        0.0,
+        4.58
+      ],
+      "timeline": [
+        190.5,
+        195.08
+      ],
+      "sheet": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/sheets/P3_03b_t01_0p5s_sheet.jpg",
+      "sheet_expected_sha256": "25297f9a1902713c78d32245da79730e6b9711c898ddb7071536a5ac28efc4cd",
+      "kind": "generated",
+      "actual_sha256": "1fd0713c91efa5cf8a5fac0b8dbf02e82e935d7bfdfb47588b4034781768a321",
+      "hash_matches": true,
+      "sheet_hash_matches": true,
+      "technical": {
+        "duration": 7.916667,
+        "width": 1280,
+        "height": 720,
+        "fps": "24/1",
+        "audio_streams": 0
+      },
+      "measurements": {
+        "decode_exit": 0,
+        "frames": 111,
+        "max_adjacent_mean_luma_jump": 0.2400999999999982,
+        "mean_frame_luma_difference": 1.035429300909091,
+        "near_static_fraction_YDIF_lt_0p1": 0.02727272727272727,
+        "last_12_YDIF": [
+          1.20352,
+          1.20762,
+          1.21057,
+          1.19068,
+          1.18792,
+          1.31196,
+          1.15165,
+          1.10884,
+          1.12255,
+          1.14693,
+          1.16783,
+          1.23517
+        ],
+        "note": "320px measurement only; not motion perception or acceptance"
+      },
+      "visual_review": "NOT_REVIEWED"
+    },
+    {
+      "row_id": "P3:04a",
+      "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P3_04a_t01.mp4",
+      "expected_sha256": "cdfcee4d896dc6f8a0fa549a825c3dcaebf17f821e22d7424f3a693e145288d0",
+      "window": [
+        0.0,
+        7.66
+      ],
+      "timeline": [
+        195.08,
+        202.74
+      ],
+      "sheet": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/sheets/P3_04a_t01_0p5s_sheet.jpg",
+      "sheet_expected_sha256": "207fd9f63d821924ec686dd52c471fcba367c06b7d31dc6e4dd072e1b7181b6b",
+      "kind": "generated",
+      "actual_sha256": "cdfcee4d896dc6f8a0fa549a825c3dcaebf17f821e22d7424f3a693e145288d0",
+      "hash_matches": true,
+      "sheet_hash_matches": true,
+      "technical": {
+        "duration": 7.916667,
+        "width": 1280,
+        "height": 720,
+        "fps": "24/1",
+        "audio_streams": 0
+      },
+      "measurements": {
+        "decode_exit": 0,
+        "frames": 185,
+        "max_adjacent_mean_luma_jump": 0.37059999999999604,
+        "mean_frame_luma_difference": 2.658747402173913,
+        "near_static_fraction_YDIF_lt_0p1": 0.0,
+        "last_12_YDIF": [
+          1.73155,
+          1.07984,
+          0.687986,
+          0.821597,
+          1.07458,
+          1.39415,
+          1.72615,
+          1.95693,
+          1.87458,
+          2.05839,
+          2.08663,
+          2.01406
+        ],
+        "note": "320px measurement only; not motion perception or acceptance"
+      },
+      "visual_review": "NOT_REVIEWED"
+    },
+    {
+      "row_id": "P3:04b",
+      "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P3_04b_t01.mp4",
+      "expected_sha256": "65d624096819c5bdd5420d501bf5489439682b6fc5a52a7161579209691820e2",
+      "window": [
+        0.0,
+        7.96
+      ],
+      "timeline": [
+        202.74,
+        210.7
+      ],
+      "sheet": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/sheets/P3_04b_t01_0p5s_sheet.jpg",
+      "sheet_expected_sha256": "b4f970ae657e5c2a684abe61237028e8c7c38b300dea5658493d3d68bf2a9e7b",
+      "kind": "generated",
+      "actual_sha256": "65d624096819c5bdd5420d501bf5489439682b6fc5a52a7161579209691820e2",
+      "hash_matches": true,
+      "sheet_hash_matches": true,
+      "technical": {
+        "duration": 7.916667,
+        "width": 1280,
+        "height": 720,
+        "fps": "24/1",
+        "audio_streams": 0
+      },
+      "measurements": {
+        "decode_exit": 0,
+        "frames": 190,
+        "max_adjacent_mean_luma_jump": 0.3691000000000031,
+        "mean_frame_luma_difference": 2.0166991746031746,
+        "near_static_fraction_YDIF_lt_0p1": 0.0,
+        "last_12_YDIF": [
+          2.60201,
+          2.43394,
+          2.37215,
+          2.35181,
+          2.30679,
+          2.64109,
+          2.90293,
+          2.66845,
+          2.16111,
+          2.25295,
+          2.43391,
+          2.3925
+        ],
+        "note": "320px measurement only; not motion perception or acceptance"
+      },
+      "visual_review": "NOT_REVIEWED"
+    },
+    {
+      "row_id": "P3:05a",
+      "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P3_05a_t01.mp4",
+      "expected_sha256": "3df70eaeaf5ba534359d749f5b00bf4a38fdf699c1a467bf5ddc3291bec18701",
+      "window": [
+        0.0,
+        8.0
+      ],
+      "timeline": [
+        210.7,
+        218.7
+      ],
+      "sheet": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/sheets/P3_05a_t01_0p5s_sheet.jpg",
+      "sheet_expected_sha256": "8c4abfc471ac2a4af4bf0ab919738ffd0705dc47555cc275bb851bdeed9e1a40",
+      "kind": "generated",
+      "actual_sha256": "3df70eaeaf5ba534359d749f5b00bf4a38fdf699c1a467bf5ddc3291bec18701",
+      "hash_matches": true,
+      "sheet_hash_matches": true,
+      "technical": {
+        "duration": 7.916667,
+        "width": 1280,
+        "height": 720,
+        "fps": "24/1",
+        "audio_streams": 0
+      },
+      "measurements": {
+        "decode_exit": 0,
+        "frames": 190,
+        "max_adjacent_mean_luma_jump": 0.4573000000000036,
+        "mean_frame_luma_difference": 1.1230346984126984,
+        "near_static_fraction_YDIF_lt_0p1": 0.0,
+        "last_12_YDIF": [
+          0.273264,
+          0.225087,
+          0.850729,
+          0.207847,
+          0.247135,
+          0.247465,
+          0.381024,
+          0.25099,
+          0.268576,
+          0.264983,
+          0.285313,
+          0.207674
+        ],
+        "note": "320px measurement only; not motion perception or acceptance"
+      },
+      "visual_review": "NOT_REVIEWED"
+    },
+    {
+      "row_id": "P3:06a",
+      "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P3_06a_t01.mp4",
+      "expected_sha256": "69786215cc7f18ad4af4f5387584711c13fbbbace769098e7e20b0c0797fa47d",
+      "window": [
+        0.0,
+        5.21
+      ],
+      "timeline": [
+        226.68,
+        231.89
+      ],
+      "sheet": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/sheets/P3_06a_t01_0p5s_sheet.jpg",
+      "sheet_expected_sha256": "a9b5bc78b7d61078896df70648e3c15194420cdc9018da0a73522ceb95985193",
+      "kind": "generated",
+      "actual_sha256": "69786215cc7f18ad4af4f5387584711c13fbbbace769098e7e20b0c0797fa47d",
+      "hash_matches": true,
+      "sheet_hash_matches": true,
+      "technical": {
+        "duration": 8.0,
+        "width": 1280,
+        "height": 720,
+        "fps": "24/1",
+        "audio_streams": 0
+      },
+      "measurements": {
+        "decode_exit": 0,
+        "frames": 127,
+        "max_adjacent_mean_luma_jump": 0.6903999999999968,
+        "mean_frame_luma_difference": 4.419223968253968,
+        "near_static_fraction_YDIF_lt_0p1": 0.0,
+        "last_12_YDIF": [
+          3.30769,
+          3.25222,
+          2.97498,
+          2.91464,
+          2.81241,
+          3.14274,
+          2.51127,
+          2.50964,
+          2.38774,
+          2.41674,
+          2.42781,
+          2.40382
+        ],
+        "note": "320px measurement only; not motion perception or acceptance"
+      },
+      "visual_review": "NOT_REVIEWED"
+    },
+    {
+      "row_id": "P3:06b",
+      "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P3_06b_t01.mp4",
+      "expected_sha256": "4d26e56028633c78b124cd82755e3b83c1a9e33a0e6c795be792d7618db68a46",
+      "window": [
+        0.0,
+        7.08
+      ],
+      "timeline": [
+        231.89,
+        238.97
+      ],
+      "sheet": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/sheets/P3_06b_t01_0p5s_sheet.jpg",
+      "sheet_expected_sha256": "4250b7231a7ad00d5715e993132fee4a3dcdb8333a2518666278b840a0c2b0cc",
+      "kind": "generated",
+      "actual_sha256": "4d26e56028633c78b124cd82755e3b83c1a9e33a0e6c795be792d7618db68a46",
+      "hash_matches": true,
+      "sheet_hash_matches": true,
+      "technical": {
+        "duration": 8.0,
+        "width": 1280,
+        "height": 720,
+        "fps": "24/1",
+        "audio_streams": 0
+      },
+      "measurements": {
+        "decode_exit": 0,
+        "frames": 171,
+        "max_adjacent_mean_luma_jump": 0.3902999999999963,
+        "mean_frame_luma_difference": 2.0084014647058823,
+        "near_static_fraction_YDIF_lt_0p1": 0.0,
+        "last_12_YDIF": [
+          1.48434,
+          1.5167,
+          1.44325,
+          1.45788,
+          1.34981,
+          1.29937,
+          1.14068,
+          1.06472,
+          0.96434,
+          1.03734,
+          0.880417,
+          0.905312
+        ],
+        "note": "320px measurement only; not motion perception or acceptance"
+      },
+      "visual_review": "NOT_REVIEWED"
+    },
+    {
+      "row_id": "P3:07a",
+      "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P3_07a_t01.mp4",
+      "expected_sha256": "444af052e90289f050d899b157779bd52a0332181bfb7a41f9fd0a90787e0400",
+      "window": [
+        0.0,
+        5.11
+      ],
+      "timeline": [
+        238.97,
+        244.08
+      ],
+      "sheet": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/sheets/P3_07a_t01_0p5s_sheet.jpg",
+      "sheet_expected_sha256": "8bf59cfec901b51a14b1e8d8af37967beb6ff8e15346ed6581515fe6a6769b19",
+      "kind": "generated",
+      "actual_sha256": "444af052e90289f050d899b157779bd52a0332181bfb7a41f9fd0a90787e0400",
+      "hash_matches": true,
+      "sheet_hash_matches": true,
+      "technical": {
+        "duration": 8.0,
+        "width": 1280,
+        "height": 720,
+        "fps": "24/1",
+        "audio_streams": 0
+      },
+      "measurements": {
+        "decode_exit": 0,
+        "frames": 124,
+        "max_adjacent_mean_luma_jump": 0.3067999999999955,
+        "mean_frame_luma_difference": 1.438764869918699,
+        "near_static_fraction_YDIF_lt_0p1": 0.0,
+        "last_12_YDIF": [
+          2.43413,
+          2.35347,
+          2.37354,
+          2.36236,
+          2.54595,
+          2.48625,
+          2.52606,
+          2.45554,
+          2.64323,
+          2.40392,
+          2.29575,
+          2.16323
+        ],
+        "note": "320px measurement only; not motion perception or acceptance"
+      },
+      "visual_review": "NOT_REVIEWED"
+    },
+    {
+      "row_id": "P3:08a",
+      "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P3_08a_t01.mp4",
+      "expected_sha256": "91d9e0062436b151c5624b5bba79d8dc1af5e013a3dcc15cc23cf7baa3d40549",
+      "window": [
+        0.0,
+        6.78
+      ],
+      "timeline": [
+        244.08,
+        250.86
+      ],
+      "sheet": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/sheets/P3_08a_t01_0p5s_sheet.jpg",
+      "sheet_expected_sha256": "2bf6380f89c66793a800261e559f804bfd120201f3732aa58ffacf5e0afd61b4",
+      "kind": "generated",
+      "actual_sha256": "91d9e0062436b151c5624b5bba79d8dc1af5e013a3dcc15cc23cf7baa3d40549",
+      "hash_matches": true,
+      "sheet_hash_matches": true,
+      "technical": {
+        "duration": 7.916667,
+        "width": 1280,
+        "height": 720,
+        "fps": "24/1",
+        "audio_streams": 0
+      },
+      "measurements": {
+        "decode_exit": 0,
+        "frames": 164,
+        "max_adjacent_mean_luma_jump": 0.5914000000000073,
+        "mean_frame_luma_difference": 1.4383244785276073,
+        "near_static_fraction_YDIF_lt_0p1": 0.0,
+        "last_12_YDIF": [
+          1.66856,
+          1.52498,
+          1.5999,
+          1.58877,
+          1.59656,
+          1.54089,
+          1.64554,
+          1.52075,
+          1.62391,
+          1.43778,
+          1.48741,
+          1.47938
+        ],
+        "note": "320px measurement only; not motion perception or acceptance"
+      },
+      "visual_review": "NOT_REVIEWED"
+    },
+    {
+      "row_id": "P3:08b",
+      "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P3_08b_t01.mp4",
+      "expected_sha256": "266c67e073d69c3bfb35e4d108d3dccb99c5c438304cf62d5bb5449cbc6f0c19",
+      "window": [
+        0.0,
+        7.64
+      ],
+      "timeline": [
+        250.86,
+        258.5
+      ],
+      "sheet": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/sheets/P3_08b_t01_0p5s_sheet.jpg",
+      "sheet_expected_sha256": "e54e40e9ca91cd95b3376eebc88257b73ace3e952dbd35ff49626dc2a73a9f29",
+      "kind": "generated",
+      "actual_sha256": "266c67e073d69c3bfb35e4d108d3dccb99c5c438304cf62d5bb5449cbc6f0c19",
+      "hash_matches": true,
+      "sheet_hash_matches": true,
+      "technical": {
+        "duration": 7.916667,
+        "width": 1280,
+        "height": 720,
+        "fps": "24/1",
+        "audio_streams": 0
+      },
+      "measurements": {
+        "decode_exit": 0,
+        "frames": 185,
+        "max_adjacent_mean_luma_jump": 0.5656999999999925,
+        "mean_frame_luma_difference": 1.1001655,
+        "near_static_fraction_YDIF_lt_0p1": 0.0,
+        "last_12_YDIF": [
+          0.815903,
+          0.860417,
+          0.814826,
+          1.00193,
+          0.812604,
+          0.872986,
+          0.81974,
+          1.43203,
+          0.676146,
+          0.845781,
+          0.774687,
+          0.906337
+        ],
+        "note": "320px measurement only; not motion perception or acceptance"
+      },
+      "visual_review": "NOT_REVIEWED"
+    },
+    {
+      "row_id": "P3:10a",
+      "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P3_10a_t01.mp4",
+      "expected_sha256": "658d98245249322012954fffee210be0f62d8c65e15c70cbbee5011ab5f1ab64",
+      "window": [
+        0.0,
+        7.91
+      ],
+      "timeline": [
+        263.97,
+        271.88
+      ],
+      "sheet": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/sheets/P3_10a_t01_0p5s_sheet.jpg",
+      "sheet_expected_sha256": "932375e76b5584cd8ca39d0ee9715edd00174d0dbde2f17167ce0b217eb66b2e",
+      "kind": "generated",
+      "actual_sha256": "658d98245249322012954fffee210be0f62d8c65e15c70cbbee5011ab5f1ab64",
+      "hash_matches": true,
+      "sheet_hash_matches": true,
+      "technical": {
+        "duration": 7.916667,
+        "width": 1280,
+        "height": 720,
+        "fps": "24/1",
+        "audio_streams": 0
+      },
+      "measurements": {
+        "decode_exit": 0,
+        "frames": 190,
+        "max_adjacent_mean_luma_jump": 0.5561999999999969,
+        "mean_frame_luma_difference": 2.8355051375661375,
+        "near_static_fraction_YDIF_lt_0p1": 0.0,
+        "last_12_YDIF": [
+          2.49076,
+          2.40167,
+          2.66135,
+          2.36182,
+          2.38693,
+          2.34976,
+          2.42418,
+          2.33826,
+          2.35714,
+          2.23582,
+          2.32995,
+          2.19823
+        ],
+        "note": "320px measurement only; not motion perception or acceptance"
+      },
+      "visual_review": "NOT_REVIEWED"
+    },
+    {
+      "row_id": "P4:02a",
+      "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P4_02a_t01.mp4",
+      "expected_sha256": "614b25c18cd7c279b6c9cef54d7c433098a2778ebfa9de0914fb0153539da1e2",
+      "window": [
+        0.0,
+        5.9
+      ],
+      "timeline": [
+        275.46,
+        281.36
+      ],
+      "sheet": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/sheets/P4_02a_t01_0p5s_sheet.jpg",
+      "sheet_expected_sha256": "7767d1279fa53e6fa8b58664635cd4dcc7f17c3a5a08ea1f5decd21d75f5e370",
+      "kind": "generated",
+      "actual_sha256": "614b25c18cd7c279b6c9cef54d7c433098a2778ebfa9de0914fb0153539da1e2",
+      "hash_matches": true,
+      "sheet_hash_matches": true,
+      "technical": {
+        "duration": 7.916667,
+        "width": 1280,
+        "height": 720,
+        "fps": "24/1",
+        "audio_streams": 0
+      },
+      "measurements": {
+        "decode_exit": 0,
+        "frames": 143,
+        "max_adjacent_mean_luma_jump": 0.4029000000000025,
+        "mean_frame_luma_difference": 1.6778754507042255,
+        "near_static_fraction_YDIF_lt_0p1": 0.0,
+        "last_12_YDIF": [
+          1.64439,
+          1.81806,
+          1.93168,
+          2.28885,
+          2.41882,
+          2.68865,
+          2.77851,
+          3.03929,
+          3.05557,
+          3.0254,
+          2.94031,
+          2.82429
+        ],
+        "note": "320px measurement only; not motion perception or acceptance"
+      },
+      "visual_review": "NOT_REVIEWED"
+    },
+    {
+      "row_id": "P4:02b",
+      "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P4_02b_t01.mp4",
+      "expected_sha256": "57a8d93200ff81fd1005dfa06abe03a1e351272c0474b1b2328824e2c7adb69e",
+      "window": [
+        0.0,
+        4.5
+      ],
+      "timeline": [
+        281.36,
+        285.86
+      ],
+      "sheet": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/sheets/P4_02b_t01_0p5s_sheet.jpg",
+      "sheet_expected_sha256": "d32bf34735f4b121f7f9d4dae4df3f080b797cf3fa5c2fede1583236c2589878",
+      "kind": "generated",
+      "actual_sha256": "57a8d93200ff81fd1005dfa06abe03a1e351272c0474b1b2328824e2c7adb69e",
+      "hash_matches": true,
+      "sheet_hash_matches": true,
+      "technical": {
+        "duration": 8.0,
+        "width": 1280,
+        "height": 720,
+        "fps": "24/1",
+        "audio_streams": 0
+      },
+      "measurements": {
+        "decode_exit": 0,
+        "frames": 109,
+        "max_adjacent_mean_luma_jump": 0.37700000000000955,
+        "mean_frame_luma_difference": 1.6281729555555555,
+        "near_static_fraction_YDIF_lt_0p1": 0.009259259259259259,
+        "last_12_YDIF": [
+          2.3309,
+          2.45719,
+          2.43564,
+          2.52082,
+          2.55957,
+          2.6517,
+          2.67207,
+          2.78464,
+          2.77299,
+          2.89967,
+          2.89177,
+          3.0749
+        ],
+        "note": "320px measurement only; not motion perception or acceptance"
+      },
+      "visual_review": "NOT_REVIEWED"
+    },
+    {
+      "row_id": "P4:03b",
+      "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P4_03b_t01.mp4",
+      "expected_sha256": "3e741aa887394b53a08f2d28d41e290cd6d3602a164e97118fc7a2cf53c561ca",
+      "window": [
+        0.0,
+        6.92
+      ],
+      "timeline": [
+        290.58,
+        297.5
+      ],
+      "sheet": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/sheets/P4_03b_t01_0p5s_sheet.jpg",
+      "sheet_expected_sha256": "b3ba2eaf9ec24920f511cbf9b192a1f4c24205974afad9056f7550413184f5a5",
+      "kind": "generated",
+      "actual_sha256": "3e741aa887394b53a08f2d28d41e290cd6d3602a164e97118fc7a2cf53c561ca",
+      "hash_matches": true,
+      "sheet_hash_matches": true,
+      "technical": {
+        "duration": 8.0,
+        "width": 1280,
+        "height": 720,
+        "fps": "24/1",
+        "audio_streams": 0
+      },
+      "measurements": {
+        "decode_exit": 0,
+        "frames": 168,
+        "max_adjacent_mean_luma_jump": 0.5949999999999989,
+        "mean_frame_luma_difference": 1.5753814550898204,
+        "near_static_fraction_YDIF_lt_0p1": 0.0,
+        "last_12_YDIF": [
+          1.29179,
+          1.2162,
+          1.17222,
+          1.05858,
+          1.05807,
+          0.912049,
+          0.860069,
+          0.828038,
+          0.886528,
+          0.800903,
+          0.766441,
+          0.749514
+        ],
+        "note": "320px measurement only; not motion perception or acceptance"
+      },
+      "visual_review": "NOT_REVIEWED"
+    },
+    {
+      "row_id": "P4:04a",
+      "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P4_04a_t01.mp4",
+      "expected_sha256": "e2ea0a623349e37e5cf546c7ec85ea67c732f2e5eb1affd163dc6cfaab6ee76b",
+      "window": [
+        0.0,
+        7.3
+      ],
+      "timeline": [
+        297.5,
+        304.8
+      ],
+      "sheet": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/sheets/P4_04a_t01_0p5s_sheet.jpg",
+      "sheet_expected_sha256": "1454ff1f5578ed0fec9826cf3f0accee028880b2edf237dc7113d533b5fc0a0d",
+      "kind": "generated",
+      "actual_sha256": "e2ea0a623349e37e5cf546c7ec85ea67c732f2e5eb1affd163dc6cfaab6ee76b",
+      "hash_matches": true,
+      "sheet_hash_matches": true,
+      "technical": {
+        "duration": 7.916667,
+        "width": 1280,
+        "height": 720,
+        "fps": "24/1",
+        "audio_streams": 0
+      },
+      "measurements": {
+        "decode_exit": 0,
+        "frames": 177,
+        "max_adjacent_mean_luma_jump": 0.49320000000000164,
+        "mean_frame_luma_difference": 1.3543975000000001,
+        "near_static_fraction_YDIF_lt_0p1": 0.0,
+        "last_12_YDIF": [
+          1.13024,
+          1.08297,
+          1.06151,
+          1.24583,
+          1.07681,
+          1.21146,
+          1.26747,
+          1.2978,
+          1.16861,
+          1.08991,
+          0.963316,
+          1.12712
+        ],
+        "note": "320px measurement only; not motion perception or acceptance"
+      },
+      "visual_review": "NOT_REVIEWED"
+    },
+    {
+      "row_id": "P4:04b",
+      "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P4_04b_t01.mp4",
+      "expected_sha256": "8249e92394513fe22894325d63abbd24a996c64b3b2bb753b63effa6ad91358d",
+      "window": [
+        0.0,
+        4.4
+      ],
+      "timeline": [
+        304.8,
+        309.2
+      ],
+      "sheet": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/sheets/P4_04b_t01_0p5s_sheet.jpg",
+      "sheet_expected_sha256": "24a341f96903a0a3ea795be0edb7b8b44ee431bca5b7bf3821e2d312660ce5ea",
+      "kind": "generated",
+      "actual_sha256": "8249e92394513fe22894325d63abbd24a996c64b3b2bb753b63effa6ad91358d",
+      "hash_matches": true,
+      "sheet_hash_matches": true,
+      "technical": {
+        "duration": 7.916667,
+        "width": 1280,
+        "height": 720,
+        "fps": "24/1",
+        "audio_streams": 0
+      },
+      "measurements": {
+        "decode_exit": 0,
+        "frames": 107,
+        "max_adjacent_mean_luma_jump": 0.5902999999999992,
+        "mean_frame_luma_difference": 1.7752774528301887,
+        "near_static_fraction_YDIF_lt_0p1": 0.0,
+        "last_12_YDIF": [
+          1.50405,
+          1.54446,
+          1.37474,
+          1.40168,
+          1.41247,
+          1.51981,
+          1.36736,
+          1.42113,
+          1.39656,
+          1.52795,
+          1.3655,
+          1.36878
+        ],
+        "note": "320px measurement only; not motion perception or acceptance"
+      },
+      "visual_review": "NOT_REVIEWED"
+    },
+    {
+      "row_id": "P4:05a",
+      "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P4_05a_t01.mp4",
+      "expected_sha256": "300604462961774bb585c5f93318a268992d1bea7fcd75e19ac1c4aaedc8b1cd",
+      "window": [
+        0.0,
+        5.0
+      ],
+      "timeline": [
+        314.5,
+        319.5
+      ],
+      "sheet": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/sheets/P4_05a_t01_0p5s_sheet.jpg",
+      "sheet_expected_sha256": "c2086318b276583e677d8d04e400b9e312b281e8b4c532d53fe71979ae351928",
+      "kind": "generated",
+      "actual_sha256": "300604462961774bb585c5f93318a268992d1bea7fcd75e19ac1c4aaedc8b1cd",
+      "hash_matches": true,
+      "sheet_hash_matches": true,
+      "technical": {
+        "duration": 8.0,
+        "width": 1280,
+        "height": 720,
+        "fps": "24/1",
+        "audio_streams": 0
+      },
+      "measurements": {
+        "decode_exit": 0,
+        "frames": 121,
+        "max_adjacent_mean_luma_jump": 11.193999999999988,
+        "mean_frame_luma_difference": 8.164576,
+        "near_static_fraction_YDIF_lt_0p1": 0.0,
+        "last_12_YDIF": [
+          8.81983,
+          8.88491,
+          8.75516,
+          8.9704,
+          8.47762,
+          8.51047,
+          8.23536,
+          8.37266,
+          7.98915,
+          8.2225,
+          8.19099,
+          8.33592
+        ],
+        "note": "320px measurement only; not motion perception or acceptance"
+      },
+      "visual_review": "FIX_RECOMMENDED",
+      "review_note": "FIX (targeted frames only, full row review still outstanding): at 3.208333 to 3.250 s subject scale and desk composition jump abruptly; mean-luma jump 11.194. Generated document writing also visible.",
+      "perceived_evidence": "Only two adjacent full-resolution frames around measured discontinuity"
+    },
+    {
+      "row_id": "P4:05b",
+      "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P4_05b_t01.mp4",
+      "expected_sha256": "3cf3bf2801e431d3145238564507b6cbe8373025f75fabd5b5e0692c7d5417de",
+      "window": [
+        0.0,
+        7.44
+      ],
+      "timeline": [
+        319.5,
+        326.94
+      ],
+      "sheet": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/sheets/P4_05b_t01_0p5s_sheet.jpg",
+      "sheet_expected_sha256": "b2bc181c6a9eb544427e2e907a85aec7c83ff71f68648309dcd69e8ff6a52973",
+      "kind": "generated",
+      "actual_sha256": "3cf3bf2801e431d3145238564507b6cbe8373025f75fabd5b5e0692c7d5417de",
+      "hash_matches": true,
+      "sheet_hash_matches": true,
+      "technical": {
+        "duration": 8.0,
+        "width": 1280,
+        "height": 720,
+        "fps": "24/1",
+        "audio_streams": 0
+      },
+      "measurements": {
+        "decode_exit": 0,
+        "frames": 180,
+        "max_adjacent_mean_luma_jump": 0.4159999999999968,
+        "mean_frame_luma_difference": 1.7958470502793296,
+        "near_static_fraction_YDIF_lt_0p1": 0.0,
+        "last_12_YDIF": [
+          1.07757,
+          1.1737,
+          1.30806,
+          1.29705,
+          1.34601,
+          1.13356,
+          1.01759,
+          0.913611,
+          1.22615,
+          1.36585,
+          1.59849,
+          1.77854
+        ],
+        "note": "320px measurement only; not motion perception or acceptance"
+      },
+      "visual_review": "NOT_REVIEWED"
+    },
+    {
+      "row_id": "P4:07a",
+      "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P4_07a_t01.mp4",
+      "expected_sha256": "7a2fbcd49eb5877665b3178cfa386edc5cd27a984cfe89753f33bf5872b51b51",
+      "window": [
+        0.0,
+        5.35
+      ],
+      "timeline": [
+        333.9,
+        339.25
+      ],
+      "sheet": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/sheets/P4_07a_t01_0p5s_sheet.jpg",
+      "sheet_expected_sha256": "a31ed8018aaf4cf95448348729edfd0667f3ff340c6691dd5f68ec2d824d8401",
+      "kind": "generated",
+      "actual_sha256": "7a2fbcd49eb5877665b3178cfa386edc5cd27a984cfe89753f33bf5872b51b51",
+      "hash_matches": true,
+      "sheet_hash_matches": true,
+      "technical": {
+        "duration": 7.916667,
+        "width": 1280,
+        "height": 720,
+        "fps": "24/1",
+        "audio_streams": 0
+      },
+      "measurements": {
+        "decode_exit": 0,
+        "frames": 130,
+        "max_adjacent_mean_luma_jump": 0.5005999999999915,
+        "mean_frame_luma_difference": 3.5619786821705426,
+        "near_static_fraction_YDIF_lt_0p1": 0.0,
+        "last_12_YDIF": [
+          3.87161,
+          4.222,
+          4.21299,
+          4.06502,
+          3.957,
+          4.14611,
+          3.93606,
+          4.03391,
+          3.87253,
+          4.19854,
+          3.83175,
+          4.15707
+        ],
+        "note": "320px measurement only; not motion perception or acceptance"
+      },
+      "visual_review": "NOT_REVIEWED"
+    },
+    {
+      "row_id": "P4:07b",
+      "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P4_07b_t01.mp4",
+      "expected_sha256": "313ce59b40d43100e4875f80670e00d2a6886f752eaebc8cb14872eeb2a2811c",
+      "window": [
+        0.0,
+        3.19
+      ],
+      "timeline": [
+        339.25,
+        342.44
+      ],
+      "sheet": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/sheets/P4_07b_t01_0p5s_sheet.jpg",
+      "sheet_expected_sha256": "4e925007e107a45d8b6219b21b4519922af8d73e459dd5bfe5c8d05dc4fd24dd",
+      "kind": "generated",
+      "actual_sha256": "313ce59b40d43100e4875f80670e00d2a6886f752eaebc8cb14872eeb2a2811c",
+      "hash_matches": true,
+      "sheet_hash_matches": true,
+      "technical": {
+        "duration": 7.916667,
+        "width": 1280,
+        "height": 720,
+        "fps": "24/1",
+        "audio_streams": 0
+      },
+      "measurements": {
+        "decode_exit": 0,
+        "frames": 78,
+        "max_adjacent_mean_luma_jump": 0.39400000000000546,
+        "mean_frame_luma_difference": 4.48809948051948,
+        "near_static_fraction_YDIF_lt_0p1": 0.0,
+        "last_12_YDIF": [
+          5.92839,
+          5.91569,
+          5.9196,
+          5.88406,
+          5.85177,
+          5.9058,
+          5.91165,
+          5.74672,
+          5.75526,
+          5.73984,
+          5.76094,
+          5.73837
+        ],
+        "note": "320px measurement only; not motion perception or acceptance"
+      },
+      "visual_review": "NOT_REVIEWED"
+    },
+    {
+      "row_id": "P4:08a",
+      "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P4_08a_t01.mp4",
+      "expected_sha256": "50d6f820a5d5360871ff38a3d9ae40f8cb916216bc9aefb15184dc5d3f0b2df9",
+      "window": [
+        0.0,
+        7.06
+      ],
+      "timeline": [
+        342.44,
+        349.5
+      ],
+      "sheet": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/sheets/P4_08a_t01_0p5s_sheet.jpg",
+      "sheet_expected_sha256": "5589c0ee47c23906ca98705277feae3e8c3a1624d8e15e36edb9388ba79bf99c",
+      "kind": "generated",
+      "actual_sha256": "50d6f820a5d5360871ff38a3d9ae40f8cb916216bc9aefb15184dc5d3f0b2df9",
+      "hash_matches": true,
+      "sheet_hash_matches": true,
+      "technical": {
+        "duration": 7.916667,
+        "width": 1280,
+        "height": 720,
+        "fps": "24/1",
+        "audio_streams": 0
+      },
+      "measurements": {
+        "decode_exit": 0,
+        "frames": 171,
+        "max_adjacent_mean_luma_jump": 0.4750000000000085,
+        "mean_frame_luma_difference": 3.0275150588235293,
+        "near_static_fraction_YDIF_lt_0p1": 0.0,
+        "last_12_YDIF": [
+          3.67106,
+          3.66503,
+          3.52175,
+          3.30637,
+          3.178,
+          3.15833,
+          3.02719,
+          2.75351,
+          2.7258,
+          2.97337,
+          3.31205,
+          3.35738
+        ],
+        "note": "320px measurement only; not motion perception or acceptance"
+      },
+      "visual_review": "NOT_REVIEWED"
+    },
+    {
+      "row_id": "P4:09a",
+      "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P4_09a_t01.mp4",
+      "expected_sha256": "af080af183d45252fa54b1fad05e3269c0b4bb0087bcab2b299c83d3f5661e40",
+      "window": [
+        0.0,
+        5.4
+      ],
+      "timeline": [
+        354.8,
+        360.2
+      ],
+      "sheet": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/sheets/P4_09a_t01_0p5s_sheet.jpg",
+      "sheet_expected_sha256": "0e6dc1d19d860bf9f206203246fce14199f886e6365257e8d5dcf1fc42f8913d",
+      "kind": "generated",
+      "actual_sha256": "af080af183d45252fa54b1fad05e3269c0b4bb0087bcab2b299c83d3f5661e40",
+      "hash_matches": true,
+      "sheet_hash_matches": true,
+      "technical": {
+        "duration": 7.916667,
+        "width": 1280,
+        "height": 720,
+        "fps": "24/1",
+        "audio_streams": 0
+      },
+      "measurements": {
+        "decode_exit": 0,
+        "frames": 131,
+        "max_adjacent_mean_luma_jump": 0.612000000000009,
+        "mean_frame_luma_difference": 5.997780846153846,
+        "near_static_fraction_YDIF_lt_0p1": 0.0,
+        "last_12_YDIF": [
+          6.71337,
+          7.01965,
+          6.71028,
+          6.91127,
+          6.85474,
+          6.92472,
+          6.94,
+          6.81592,
+          6.92868,
+          7.01335,
+          6.74405,
+          6.79304
+        ],
+        "note": "320px measurement only; not motion perception or acceptance"
+      },
+      "visual_review": "NOT_REVIEWED"
+    },
+    {
+      "row_id": "P4:09b",
+      "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P4_09b_t01.mp4",
+      "expected_sha256": "b93fc94e4635526f87d49945e1c715c047153b50b20d6325fd5431356c21171b",
+      "window": [
+        0.0,
+        6.06
+      ],
+      "timeline": [
+        360.2,
+        366.26
+      ],
+      "sheet": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/sheets/P4_09b_t01_0p5s_sheet.jpg",
+      "sheet_expected_sha256": "5b9b10adb098a9b97017dc2e41eb06bec3490962f48abd95c3e81383eadb7589",
+      "kind": "generated",
+      "actual_sha256": "b93fc94e4635526f87d49945e1c715c047153b50b20d6325fd5431356c21171b",
+      "hash_matches": true,
+      "sheet_hash_matches": true,
+      "technical": {
+        "duration": 8.0,
+        "width": 1280,
+        "height": 720,
+        "fps": "24/1",
+        "audio_streams": 0
+      },
+      "measurements": {
+        "decode_exit": 0,
+        "frames": 147,
+        "max_adjacent_mean_luma_jump": 0.28000000000000114,
+        "mean_frame_luma_difference": 2.0606359589041094,
+        "near_static_fraction_YDIF_lt_0p1": 0.0,
+        "last_12_YDIF": [
+          2.35389,
+          2.43337,
+          2.41569,
+          2.49186,
+          2.45837,
+          2.54595,
+          2.5291,
+          2.57391,
+          2.55194,
+          2.65411,
+          2.50887,
+          2.51089
+        ],
+        "note": "320px measurement only; not motion perception or acceptance"
+      },
+      "visual_review": "NOT_REVIEWED"
+    },
+    {
+      "row_id": "P5:02a",
+      "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P5_02a_t01.mp4",
+      "expected_sha256": "991bb28bceef6aaadfea743b7bc184ad9828dfabfdc80a8cdaa2c052b3c047c9",
+      "window": [
+        0.0,
+        3.77
+      ],
+      "timeline": [
+        371.03,
+        374.8
+      ],
+      "sheet": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/sheets/P5_02a_t01_0p5s_sheet.jpg",
+      "sheet_expected_sha256": "a513bd55cf2ad760bd2d2abc8e14ca520f7c221437dff77ecf0b05686ac98d0a",
+      "kind": "generated",
+      "actual_sha256": "991bb28bceef6aaadfea743b7bc184ad9828dfabfdc80a8cdaa2c052b3c047c9",
+      "hash_matches": true,
+      "sheet_hash_matches": true,
+      "technical": {
+        "duration": 8.0,
+        "width": 1280,
+        "height": 720,
+        "fps": "24/1",
+        "audio_streams": 0
+      },
+      "measurements": {
+        "decode_exit": 0,
+        "frames": 92,
+        "max_adjacent_mean_luma_jump": 0.33790000000000475,
+        "mean_frame_luma_difference": 3.4547568131868136,
+        "near_static_fraction_YDIF_lt_0p1": 0.0,
+        "last_12_YDIF": [
+          3.94997,
+          3.89311,
+          3.9634,
+          3.92965,
+          3.98738,
+          3.98457,
+          4.03087,
+          3.9995,
+          4.07401,
+          4.04205,
+          4.10016,
+          4.04431
+        ],
+        "note": "320px measurement only; not motion perception or acceptance"
+      },
+      "visual_review": "NOT_REVIEWED"
+    },
+    {
+      "row_id": "P5:02b",
+      "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P5_02b_t01.mp4",
+      "expected_sha256": "380459aa0c55c801363627d38e45703e178c66bc9f1a05f39d980f477e58f32a",
+      "window": [
+        0.0,
+        5.04
+      ],
+      "timeline": [
+        374.8,
+        379.84
+      ],
+      "sheet": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/sheets/P5_02b_t01_0p5s_sheet.jpg",
+      "sheet_expected_sha256": "7fc5479bc56acd7dc97f32f76a441515987047111cbe7c0203929b2d237b337b",
+      "kind": "generated",
+      "actual_sha256": "380459aa0c55c801363627d38e45703e178c66bc9f1a05f39d980f477e58f32a",
+      "hash_matches": true,
+      "sheet_hash_matches": true,
+      "technical": {
+        "duration": 7.916667,
+        "width": 1280,
+        "height": 720,
+        "fps": "24/1",
+        "audio_streams": 0
+      },
+      "measurements": {
+        "decode_exit": 0,
+        "frames": 122,
+        "max_adjacent_mean_luma_jump": 0.30279999999999063,
+        "mean_frame_luma_difference": 2.2720180495867766,
+        "near_static_fraction_YDIF_lt_0p1": 0.0,
+        "last_12_YDIF": [
+          2.39038,
+          2.4659,
+          2.67363,
+          2.52663,
+          2.57078,
+          2.61729,
+          2.57405,
+          2.62991,
+          2.60984,
+          2.6525,
+          2.85337,
+          2.71488
+        ],
+        "note": "320px measurement only; not motion perception or acceptance"
+      },
+      "visual_review": "NOT_REVIEWED"
+    },
+    {
+      "row_id": "P5:03b",
+      "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P5_03b_t01.mp4",
+      "expected_sha256": "1c0bdf87c249e6fcf2d162ba213904dbac5674825276a847fb86ef498ef39f6a",
+      "window": [
+        0.0,
+        7.4
+      ],
+      "timeline": [
+        387.8,
+        395.2
+      ],
+      "sheet": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/sheets/P5_03b_t01_0p5s_sheet.jpg",
+      "sheet_expected_sha256": "1b11e1fffcdaad9f44b18571f0e84a18f6ddc320b92adb628befaf3c8d48a610",
+      "kind": "generated",
+      "actual_sha256": "1c0bdf87c249e6fcf2d162ba213904dbac5674825276a847fb86ef498ef39f6a",
+      "hash_matches": true,
+      "sheet_hash_matches": true,
+      "technical": {
+        "duration": 8.0,
+        "width": 1280,
+        "height": 720,
+        "fps": "24/1",
+        "audio_streams": 0
+      },
+      "measurements": {
+        "decode_exit": 0,
+        "frames": 179,
+        "max_adjacent_mean_luma_jump": 0.4923999999999893,
+        "mean_frame_luma_difference": 1.0500394213483146,
+        "near_static_fraction_YDIF_lt_0p1": 0.0,
+        "last_12_YDIF": [
+          0.644358,
+          0.781233,
+          0.536215,
+          0.518507,
+          0.523993,
+          0.614549,
+          0.550382,
+          0.58901,
+          0.575903,
+          0.939306,
+          0.924271,
+          1.09858
+        ],
+        "note": "320px measurement only; not motion perception or acceptance"
+      },
+      "visual_review": "NOT_REVIEWED"
+    },
+    {
+      "row_id": "P5:04b",
+      "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P5_04b_t01.mp4",
+      "expected_sha256": "9fadb98ab5a19d742fa87ba479178c366fc235e7a3b10cfc8e33346c4f43c906",
+      "window": [
+        0.0,
+        7.54
+      ],
+      "timeline": [
+        401.96,
+        409.5
+      ],
+      "sheet": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/sheets/P5_04b_t01_0p5s_sheet.jpg",
+      "sheet_expected_sha256": "f606baf610941c9126c92d85f634c9be90a5d04fa94bf890f7c3eef85fd48f06",
+      "kind": "generated",
+      "actual_sha256": "9fadb98ab5a19d742fa87ba479178c366fc235e7a3b10cfc8e33346c4f43c906",
+      "hash_matches": true,
+      "sheet_hash_matches": true,
+      "technical": {
+        "duration": 8.0,
+        "width": 1280,
+        "height": 720,
+        "fps": "24/1",
+        "audio_streams": 0
+      },
+      "measurements": {
+        "decode_exit": 0,
+        "frames": 182,
+        "max_adjacent_mean_luma_jump": 0.8310000000000031,
+        "mean_frame_luma_difference": 3.0048316353591162,
+        "near_static_fraction_YDIF_lt_0p1": 0.0,
+        "last_12_YDIF": [
+          1.29698,
+          1.19707,
+          1.11729,
+          0.838229,
+          0.735625,
+          0.719271,
+          0.871111,
+          0.884913,
+          0.834201,
+          0.725608,
+          0.972934,
+          0.377014
+        ],
+        "note": "320px measurement only; not motion perception or acceptance"
+      },
+      "visual_review": "NOT_REVIEWED"
+    },
+    {
+      "row_id": "P5:05a",
+      "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P5_05a_t01.mp4",
+      "expected_sha256": "a850131ae7ced1ac2b2be39cd0d01853e300d1c0e4abf090160463f7772517c9",
+      "window": [
+        0.0,
+        5.98
+      ],
+      "timeline": [
+        409.5,
+        415.48
+      ],
+      "sheet": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/sheets/P5_05a_t01_0p5s_sheet.jpg",
+      "sheet_expected_sha256": "319e78c565460d414689857b762d0648bc0cd81e95ed5ba7e16f1c5a5499ce17",
+      "kind": "generated",
+      "actual_sha256": "a850131ae7ced1ac2b2be39cd0d01853e300d1c0e4abf090160463f7772517c9",
+      "hash_matches": true,
+      "sheet_hash_matches": true,
+      "technical": {
+        "duration": 8.0,
+        "width": 1280,
+        "height": 720,
+        "fps": "24/1",
+        "audio_streams": 0
+      },
+      "measurements": {
+        "decode_exit": 0,
+        "frames": 145,
+        "max_adjacent_mean_luma_jump": 0.5345000000000084,
+        "mean_frame_luma_difference": 1.8298960277777776,
+        "near_static_fraction_YDIF_lt_0p1": 0.0,
+        "last_12_YDIF": [
+          1.27783,
+          1.29832,
+          1.22833,
+          1.26854,
+          1.1745,
+          1.19312,
+          1.14767,
+          1.20519,
+          1.13845,
+          1.1867,
+          1.09943,
+          1.33648
+        ],
+        "note": "320px measurement only; not motion perception or acceptance"
+      },
+      "visual_review": "NOT_REVIEWED"
+    },
+    {
+      "row_id": "P5:05b",
+      "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P5_05b_t01.mp4",
+      "expected_sha256": "ff6339b359a39c25497acc0b5004584808f570c44d7625733d99c2254de0b0da",
+      "window": [
+        0.0,
+        5.02
+      ],
+      "timeline": [
+        415.48,
+        420.5
+      ],
+      "sheet": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/sheets/P5_05b_t01_0p5s_sheet.jpg",
+      "sheet_expected_sha256": "9df022b2a00b4eba2015c5dbab642b214ca62537708965ed92f0dd69814ae064",
+      "kind": "generated",
+      "actual_sha256": "ff6339b359a39c25497acc0b5004584808f570c44d7625733d99c2254de0b0da",
+      "hash_matches": true,
+      "sheet_hash_matches": true,
+      "technical": {
+        "duration": 8.0,
+        "width": 1280,
+        "height": 720,
+        "fps": "24/1",
+        "audio_streams": 0
+      },
+      "measurements": {
+        "decode_exit": 0,
+        "frames": 122,
+        "max_adjacent_mean_luma_jump": 0.33209999999999695,
+        "mean_frame_luma_difference": 2.3176038347107437,
+        "near_static_fraction_YDIF_lt_0p1": 0.0,
+        "last_12_YDIF": [
+          2.66325,
+          2.54691,
+          2.57939,
+          2.49238,
+          2.54934,
+          2.49873,
+          2.50569,
+          2.47747,
+          2.55819,
+          2.47736,
+          2.86561,
+          2.48906
+        ],
+        "note": "320px measurement only; not motion perception or acceptance"
+      },
+      "visual_review": "NOT_REVIEWED"
+    },
+    {
+      "row_id": "P5:06b",
+      "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P5_06b_t01.mp4",
+      "expected_sha256": "846d1420db729bed5ea6b5b251120c73930dbb5284a26bde7c27abf8eb9b3539",
+      "window": [
+        0.0,
+        2.83
+      ],
+      "timeline": [
+        426.8,
+        429.63
+      ],
+      "sheet": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/sheets/P5_06b_t01_0p5s_sheet.jpg",
+      "sheet_expected_sha256": "c37b2f75c45d2c373b3f85a5311c936219972f0bfbf43e4d0a991d679cd87ac0",
+      "kind": "generated",
+      "actual_sha256": "846d1420db729bed5ea6b5b251120c73930dbb5284a26bde7c27abf8eb9b3539",
+      "hash_matches": true,
+      "sheet_hash_matches": true,
+      "technical": {
+        "duration": 8.0,
+        "width": 1280,
+        "height": 720,
+        "fps": "24/1",
+        "audio_streams": 0
+      },
+      "measurements": {
+        "decode_exit": 0,
+        "frames": 69,
+        "max_adjacent_mean_luma_jump": 0.7305999999999955,
+        "mean_frame_luma_difference": 2.1275613235294117,
+        "near_static_fraction_YDIF_lt_0p1": 0.0,
+        "last_12_YDIF": [
+          2.29259,
+          2.36299,
+          2.27247,
+          2.65036,
+          2.19816,
+          2.24503,
+          2.20823,
+          2.19911,
+          2.10602,
+          2.18535,
+          2.09965,
+          2.09635
+        ],
+        "note": "320px measurement only; not motion perception or acceptance"
+      },
+      "visual_review": "NOT_REVIEWED"
+    },
+    {
+      "row_id": "P5:07b",
+      "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P5_07b_t01.mp4",
+      "expected_sha256": "21e98ad52bf541d6f83e6c44bfaaf555ac23596b7833fb83d889036a7a7b716d",
+      "window": [
+        0.0,
+        6.54
+      ],
+      "timeline": [
+        437.6,
+        444.14
+      ],
+      "sheet": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/sheets/P5_07b_t01_0p5s_sheet.jpg",
+      "sheet_expected_sha256": "6eda088ce5dd99b30e6aec4c0a5d8e8a57123040e1132abeea112a85cb39ce09",
+      "kind": "generated",
+      "actual_sha256": "21e98ad52bf541d6f83e6c44bfaaf555ac23596b7833fb83d889036a7a7b716d",
+      "hash_matches": true,
+      "sheet_hash_matches": true,
+      "technical": {
+        "duration": 8.0,
+        "width": 1280,
+        "height": 720,
+        "fps": "24/1",
+        "audio_streams": 0
+      },
+      "measurements": {
+        "decode_exit": 0,
+        "frames": 158,
+        "max_adjacent_mean_luma_jump": 0.33209999999999695,
+        "mean_frame_luma_difference": 2.503298946496815,
+        "near_static_fraction_YDIF_lt_0p1": 0.012738853503184714,
+        "last_12_YDIF": [
+          2.61543,
+          2.49674,
+          2.58167,
+          2.43705,
+          2.44153,
+          2.36686,
+          2.38733,
+          2.31769,
+          2.26835,
+          2.2013,
+          2.23818,
+          2.16148
+        ],
+        "note": "320px measurement only; not motion perception or acceptance"
+      },
+      "visual_review": "NOT_REVIEWED"
+    },
+    {
+      "row_id": "P5:08a",
+      "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P5_08a_t01.mp4",
+      "expected_sha256": "bf8ce8a3918cc6fad07081c39bc4ef2733ab856e6a5f07c256ba416bdbcb6976",
+      "window": [
+        0.0,
+        7.66
+      ],
+      "timeline": [
+        444.14,
+        451.8
+      ],
+      "sheet": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/sheets/P5_08a_t01_0p5s_sheet.jpg",
+      "sheet_expected_sha256": "aeae0ec58fafa7afde3536d3429be1ea53c491816c165c7e8b3d7457fe99e6e3",
+      "kind": "generated",
+      "actual_sha256": "bf8ce8a3918cc6fad07081c39bc4ef2733ab856e6a5f07c256ba416bdbcb6976",
+      "hash_matches": true,
+      "sheet_hash_matches": true,
+      "technical": {
+        "duration": 8.0,
+        "width": 1280,
+        "height": 720,
+        "fps": "24/1",
+        "audio_streams": 0
+      },
+      "measurements": {
+        "decode_exit": 0,
+        "frames": 185,
+        "max_adjacent_mean_luma_jump": 0.3020000000000209,
+        "mean_frame_luma_difference": 1.085218433695652,
+        "near_static_fraction_YDIF_lt_0p1": 0.016304347826086956,
+        "last_12_YDIF": [
+          0.789948,
+          0.807292,
+          0.754392,
+          0.967396,
+          0.745642,
+          0.812309,
+          0.73559,
+          1.11354,
+          0.713056,
+          0.753316,
+          0.674826,
+          0.831042
+        ],
+        "note": "320px measurement only; not motion perception or acceptance"
+      },
+      "visual_review": "NOT_REVIEWED"
+    },
+    {
+      "row_id": "P5:09a",
+      "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P5_09a_t01.mp4",
+      "expected_sha256": "cc13bdd2f3c82ca6573b3829b24202192afca7e70c846324c11a26c0c8c249a3",
+      "window": [
+        0.0,
+        6.7
+      ],
+      "timeline": [
+        451.8,
+        458.5
+      ],
+      "sheet": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/sheets/P5_09a_t01_0p5s_sheet.jpg",
+      "sheet_expected_sha256": "e40ae92a28c4ecca59ad60f08f33aa8111adf10ea4452a52ef0ed965479d192c",
+      "kind": "generated",
+      "actual_sha256": "cc13bdd2f3c82ca6573b3829b24202192afca7e70c846324c11a26c0c8c249a3",
+      "hash_matches": true,
+      "sheet_hash_matches": true,
+      "technical": {
+        "duration": 7.916667,
+        "width": 1280,
+        "height": 720,
+        "fps": "24/1",
+        "audio_streams": 0
+      },
+      "measurements": {
+        "decode_exit": 0,
+        "frames": 162,
+        "max_adjacent_mean_luma_jump": 0.2750000000000057,
+        "mean_frame_luma_difference": 1.0494446521739131,
+        "near_static_fraction_YDIF_lt_0p1": 0.0,
+        "last_12_YDIF": [
+          1.29976,
+          1.32726,
+          1.55125,
+          1.26556,
+          1.26793,
+          1.30566,
+          1.32252,
+          1.3334,
+          1.31078,
+          1.29144,
+          1.52542,
+          1.29578
+        ],
+        "note": "320px measurement only; not motion perception or acceptance"
+      },
+      "visual_review": "NOT_REVIEWED"
+    },
+    {
+      "row_id": "P5:10a",
+      "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P5_10a_t01.mp4",
+      "expected_sha256": "6e15dbfde6abc2780655fc26ab63c6667eb4074ac2525b093abae02c905822e4",
+      "window": [
+        0.0,
+        7.86
+      ],
+      "timeline": [
+        465.74,
+        473.6
+      ],
+      "sheet": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/sheets/P5_10a_t01_0p5s_sheet.jpg",
+      "sheet_expected_sha256": "ec4834edc837aa7508fca708bfe2b66bb267e9200f2408233ef286d4f8dc8188",
+      "kind": "generated",
+      "actual_sha256": "6e15dbfde6abc2780655fc26ab63c6667eb4074ac2525b093abae02c905822e4",
+      "hash_matches": true,
+      "sheet_hash_matches": true,
+      "technical": {
+        "duration": 7.916667,
+        "width": 1280,
+        "height": 720,
+        "fps": "24/1",
+        "audio_streams": 0
+      },
+      "measurements": {
+        "decode_exit": 0,
+        "frames": 190,
+        "max_adjacent_mean_luma_jump": 0.3306999999999931,
+        "mean_frame_luma_difference": 2.7568783068783067,
+        "near_static_fraction_YDIF_lt_0p1": 0.0,
+        "last_12_YDIF": [
+          3.16293,
+          3.20776,
+          3.18297,
+          3.19556,
+          3.15465,
+          3.14783,
+          3.23865,
+          3.1492,
+          3.12507,
+          3.14024,
+          3.22785,
+          3.10632
+        ],
+        "note": "320px measurement only; not motion perception or acceptance"
+      },
+      "visual_review": "NOT_REVIEWED"
+    },
+    {
+      "row_id": "P5:11a",
+      "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P5_11a_t01.mp4",
+      "expected_sha256": "ec3159748476682aceae589a03331befb2ff238af981d5778488eed7367c5156",
+      "window": [
+        0.0,
+        7.6
+      ],
+      "timeline": [
+        473.6,
+        481.2
+      ],
+      "sheet": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/sheets/P5_11a_t01_0p5s_sheet.jpg",
+      "sheet_expected_sha256": "0ae3306b224c93369ea6c42618e074d34b7a413f8d2c1fc8da5e3720a8d5f090",
+      "kind": "generated",
+      "actual_sha256": "ec3159748476682aceae589a03331befb2ff238af981d5778488eed7367c5156",
+      "hash_matches": true,
+      "sheet_hash_matches": true,
+      "technical": {
+        "duration": 7.916667,
+        "width": 1280,
+        "height": 720,
+        "fps": "24/1",
+        "audio_streams": 0
+      },
+      "measurements": {
+        "decode_exit": 0,
+        "frames": 184,
+        "max_adjacent_mean_luma_jump": 0.27600000000001046,
+        "mean_frame_luma_difference": 1.5985779180327868,
+        "near_static_fraction_YDIF_lt_0p1": 0.0,
+        "last_12_YDIF": [
+          1.49063,
+          1.49995,
+          1.39054,
+          1.35741,
+          1.49422,
+          1.31281,
+          1.26491,
+          1.24486,
+          1.24399,
+          1.26672,
+          1.20837,
+          1.18007
+        ],
+        "note": "320px measurement only; not motion perception or acceptance"
+      },
+      "visual_review": "NOT_REVIEWED"
+    },
+    {
+      "row_id": "P5:11b",
+      "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P5_11b_t01.mp4",
+      "expected_sha256": "bc1ba70821b1ef96c1f56556abcd4a40902eed3b9a907e8b5cd2d71944b0e612",
+      "window": [
+        0.0,
+        5.61
+      ],
+      "timeline": [
+        481.2,
+        486.81
+      ],
+      "sheet": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/sheets/P5_11b_t01_0p5s_sheet.jpg",
+      "sheet_expected_sha256": "78791e8ba536da0b17fb50e3afc0da095a1883c4eccb0adb510f28c5cd69101c",
+      "kind": "generated",
+      "actual_sha256": "bc1ba70821b1ef96c1f56556abcd4a40902eed3b9a907e8b5cd2d71944b0e612",
+      "hash_matches": true,
+      "sheet_hash_matches": true,
+      "technical": {
+        "duration": 7.916667,
+        "width": 1280,
+        "height": 720,
+        "fps": "24/1",
+        "audio_streams": 0
+      },
+      "measurements": {
+        "decode_exit": 0,
+        "frames": 136,
+        "max_adjacent_mean_luma_jump": 0.2809999999999775,
+        "mean_frame_luma_difference": 0.8027196814814815,
+        "near_static_fraction_YDIF_lt_0p1": 0.0,
+        "last_12_YDIF": [
+          0.823785,
+          0.8375,
+          0.840677,
+          0.843194,
+          1.19363,
+          0.948819,
+          0.972639,
+          1.04403,
+          1.10172,
+          1.1571,
+          1.09198,
+          1.02707
+        ],
+        "note": "320px measurement only; not motion perception or acceptance"
+      },
+      "visual_review": "NOT_REVIEWED"
+    },
+    {
+      "row_id": "P5:13a",
+      "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P5_13a_t01.mp4",
+      "expected_sha256": "8cc29ef7492088d9d0c7606d5b467717f966a35a600ad763043a0275e6cbf8e6",
+      "window": [
+        0.0,
+        5.85
+      ],
+      "timeline": [
+        491.2,
+        497.05
+      ],
+      "sheet": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/sheets/P5_13a_t01_0p5s_sheet.jpg",
+      "sheet_expected_sha256": "29f31a6fdfe1ecc1e931fd9bcab223b99cc99a7201173e716663c1aa2e83bf86",
+      "kind": "generated",
+      "actual_sha256": "8cc29ef7492088d9d0c7606d5b467717f966a35a600ad763043a0275e6cbf8e6",
+      "hash_matches": true,
+      "sheet_hash_matches": true,
+      "technical": {
+        "duration": 7.916667,
+        "width": 1280,
+        "height": 720,
+        "fps": "24/1",
+        "audio_streams": 0
+      },
+      "measurements": {
+        "decode_exit": 0,
+        "frames": 142,
+        "max_adjacent_mean_luma_jump": 0.5077999999999889,
+        "mean_frame_luma_difference": 2.1871981914893617,
+        "near_static_fraction_YDIF_lt_0p1": 0.0,
+        "last_12_YDIF": [
+          2.00674,
+          2.02415,
+          2.09898,
+          2.14677,
+          2.23297,
+          2.26927,
+          2.52432,
+          2.39451,
+          2.46521,
+          2.50413,
+          2.57469,
+          2.49832
+        ],
+        "note": "320px measurement only; not motion perception or acceptance"
+      },
+      "visual_review": "NOT_REVIEWED"
+    },
+    {
+      "row_id": "P5:13b",
+      "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P5_13b_t01.mp4",
+      "expected_sha256": "73c5ec166b3182a074cef64a30bb60ca19e2bcbca7144ce680cf1ea5ddb7ce87",
+      "window": [
+        0.0,
+        5.5
+      ],
+      "timeline": [
+        497.05,
+        502.55
+      ],
+      "sheet": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/sheets/P5_13b_t01_0p5s_sheet.jpg",
+      "sheet_expected_sha256": "54a3572ef1f0b0cee0e47049c018fa1c72b902601bb523f0f43fbe35755cafa6",
+      "kind": "generated",
+      "actual_sha256": "73c5ec166b3182a074cef64a30bb60ca19e2bcbca7144ce680cf1ea5ddb7ce87",
+      "hash_matches": true,
+      "sheet_hash_matches": true,
+      "technical": {
+        "duration": 7.916667,
+        "width": 1280,
+        "height": 720,
+        "fps": "24/1",
+        "audio_streams": 0
+      },
+      "measurements": {
+        "decode_exit": 0,
+        "frames": 133,
+        "max_adjacent_mean_luma_jump": 0.39800000000001035,
+        "mean_frame_luma_difference": 3.0701939393939393,
+        "near_static_fraction_YDIF_lt_0p1": 0.0,
+        "last_12_YDIF": [
+          2.74141,
+          2.75847,
+          2.84486,
+          2.7805,
+          2.73592,
+          2.70807,
+          2.72682,
+          2.94866,
+          2.69762,
+          2.64274,
+          2.72057,
+          2.75444
+        ],
+        "note": "320px measurement only; not motion perception or acceptance"
+      },
+      "visual_review": "NOT_REVIEWED"
+    },
+    {
+      "row_id": "P5:14b",
+      "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P5_14b_t01.mp4",
+      "expected_sha256": "44bf194d81a18bb2bab5db7a0690f80ddce24086d115568b97f38818037cc108",
+      "window": [
+        0.0,
+        6.16
+      ],
+      "timeline": [
+        510.34,
+        516.5
+      ],
+      "sheet": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/sheets/P5_14b_t01_0p5s_sheet.jpg",
+      "sheet_expected_sha256": "4ec6aaf5dddd686b9d2f9a2ee50b50bafef76826f75de11d8d9344188fc43e59",
+      "kind": "generated",
+      "actual_sha256": "44bf194d81a18bb2bab5db7a0690f80ddce24086d115568b97f38818037cc108",
+      "hash_matches": true,
+      "sheet_hash_matches": true,
+      "technical": {
+        "duration": 7.916667,
+        "width": 1280,
+        "height": 720,
+        "fps": "24/1",
+        "audio_streams": 0
+      },
+      "measurements": {
+        "decode_exit": 0,
+        "frames": 149,
+        "max_adjacent_mean_luma_jump": 0.34310000000000684,
+        "mean_frame_luma_difference": 1.8270455405405406,
+        "near_static_fraction_YDIF_lt_0p1": 0.0,
+        "last_12_YDIF": [
+          1.66875,
+          1.63927,
+          1.57076,
+          1.54663,
+          1.53851,
+          1.50615,
+          1.607,
+          1.6905,
+          1.50753,
+          1.52033,
+          1.56248,
+          1.62363
+        ],
+        "note": "320px measurement only; not motion perception or acceptance"
+      },
+      "visual_review": "NOT_REVIEWED"
+    },
+    {
+      "row_id": "P5:15a",
+      "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P5_15a_t01.mp4",
+      "expected_sha256": "10f5f2038da9d3500540b57b1aa00b3ea955b333ebcf2ce567c4e3132d829efe",
+      "window": [
+        0.0,
+        7.7
+      ],
+      "timeline": [
+        516.5,
+        524.2
+      ],
+      "sheet": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/sheets/P5_15a_t01_0p5s_sheet.jpg",
+      "sheet_expected_sha256": "626d73a8c18a24ecab0c0da229f4d5e6b7d68cb43f31ca486034cbe28b470e3c",
+      "kind": "generated",
+      "actual_sha256": "10f5f2038da9d3500540b57b1aa00b3ea955b333ebcf2ce567c4e3132d829efe",
+      "hash_matches": true,
+      "sheet_hash_matches": true,
+      "technical": {
+        "duration": 8.0,
+        "width": 1280,
+        "height": 720,
+        "fps": "24/1",
+        "audio_streams": 0
+      },
+      "measurements": {
+        "decode_exit": 0,
+        "frames": 186,
+        "max_adjacent_mean_luma_jump": 0.5300000000000011,
+        "mean_frame_luma_difference": 2.67964667027027,
+        "near_static_fraction_YDIF_lt_0p1": 0.0,
+        "last_12_YDIF": [
+          4.12625,
+          3.98637,
+          4.14962,
+          3.89712,
+          3.96427,
+          3.88153,
+          4.2254,
+          3.82776,
+          3.91196,
+          3.76351,
+          3.90161,
+          3.77583
+        ],
+        "note": "320px measurement only; not motion perception or acceptance"
+      },
+      "visual_review": "NOT_REVIEWED"
+    },
+    {
+      "row_id": "P5:16b_closing_watch_and_globe",
+      "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P5_16b_closing_watch_and_globe_t01.mp4",
+      "expected_sha256": "ac7289d60c26c880201853c99b20c9acf069ac2b5d3e88554751d6fe5e2775d9",
+      "window": [
+        0.0,
+        4.52
+      ],
+      "timeline": [
+        528.2,
+        532.72
+      ],
+      "sheet": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/sheets/P5_16b_closing_watch_and_globe_t01_0p5s_sheet.jpg",
+      "sheet_expected_sha256": "80bc081f163c9b06896b3f65166820d14f46c7e714a6ad2eefe268319dfc6a2a",
+      "kind": "generated",
+      "actual_sha256": "ac7289d60c26c880201853c99b20c9acf069ac2b5d3e88554751d6fe5e2775d9",
+      "hash_matches": true,
+      "sheet_hash_matches": true,
+      "technical": {
+        "duration": 8.0,
+        "width": 1280,
+        "height": 720,
+        "fps": "24/1",
+        "audio_streams": 0
+      },
+      "measurements": {
+        "decode_exit": 0,
+        "frames": 110,
+        "max_adjacent_mean_luma_jump": 0.3780000000000001,
+        "mean_frame_luma_difference": 1.119035956880734,
+        "near_static_fraction_YDIF_lt_0p1": 0.027522935779816515,
+        "last_12_YDIF": [
+          1.55826,
+          1.52372,
+          1.57274,
+          1.54184,
+          1.49943,
+          1.52719,
+          1.50104,
+          1.48875,
+          1.4638,
+          1.47811,
+          1.47045,
+          1.4638
+        ],
+        "note": "320px measurement only; not motion perception or acceptance"
+      },
+      "full_resolution_mid_frame": "/Volumes/MiniWork/scratch/j4643-audit/P5_16b_closing_watch_and_globe_mid.png",
+      "visual_review": "KEEP_RECOMMENDED_STILLS_ONLY",
+      "review_note": "Dedicated globe/watch scene differs from P1:07b; no callback source reuse. Two-neck vessel and watch visible, no readable generated text seen.",
+      "perceived_evidence": "0.5-second contact sheet across used window plus full-resolution midpoint",
+      "midpoint_s": 2.26
+    },
+    {
+      "row_id": "P1:04b_cg_stopwatch_scale",
+      "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J2563_free_graphics_v04/P1_04b_cg_stopwatch_scale.mp4",
+      "expected_sha256": "2323e00e4a0f1547d4cb030f0f20d3200209479ad416fe62138703098836fb2d",
+      "window": [
+        0,
+        2.32
+      ],
+      "timeline": [
+        26.78,
+        29.1
+      ],
+      "kind": "free",
+      "actual_sha256": "2323e00e4a0f1547d4cb030f0f20d3200209479ad416fe62138703098836fb2d",
+      "hash_matches": true,
+      "technical": {
+        "duration": 2.333333,
+        "width": 1920,
+        "height": 1080,
+        "fps": "30/1",
+        "audio_streams": 0
+      },
+      "measurements": {
+        "decode_exit": 0,
+        "frames": 70,
+        "max_adjacent_mean_luma_jump": 0.0362000000000009,
+        "mean_frame_luma_difference": 0.28319730624637685,
+        "near_static_fraction_YDIF_lt_0p1": 0.30434782608695654,
+        "last_12_YDIF": [
+          0.00737847,
+          0.00925347,
+          1.73611,
+          0.0,
+          0.00331597,
+          0.00862847,
+          0.0,
+          0.0,
+          0.00501736,
+          0.0,
+          0.005625,
+          0.0
+        ],
+        "note": "320px measurement only; not motion perception or acceptance"
+      },
+      "full_resolution_mid_frame": "/Volumes/MiniWork/scratch/j4643-audit/P1_04b_cg_stopwatch_scale_mid.png",
+      "visual_review": "NOT_REVIEWED"
+    },
+    {
+      "row_id": "P1:07a_cg_three_chapters_map",
+      "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J2563_free_graphics_v04/P1_07a_cg_three_chapters_map.mp4",
+      "expected_sha256": "f06001ded49c696c12cfc7cde4f50af4697a693dfeeb49d69f9f2fe1748bbea4",
+      "window": [
+        0,
+        5.49
+      ],
+      "timeline": [
+        47.4,
+        52.89
+      ],
+      "kind": "free",
+      "actual_sha256": "f06001ded49c696c12cfc7cde4f50af4697a693dfeeb49d69f9f2fe1748bbea4",
+      "hash_matches": true,
+      "technical": {
+        "duration": 5.5,
+        "width": 1920,
+        "height": 1080,
+        "fps": "30/1",
+        "audio_streams": 0
+      },
+      "measurements": {
+        "decode_exit": 0,
+        "frames": 165,
+        "max_adjacent_mean_luma_jump": 0.4146999999999963,
+        "mean_frame_luma_difference": 0.10907143381707318,
+        "near_static_fraction_YDIF_lt_0p1": 0.9573170731707317,
+        "last_12_YDIF": [
+          0.0485764,
+          0.00284722,
+          0.0003125,
+          0.000399306,
+          0.000364583,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "note": "320px measurement only; not motion perception or acceptance"
+      },
+      "full_resolution_mid_frame": "/Volumes/MiniWork/scratch/j4643-audit/P1_07a_cg_three_chapters_map_mid.png",
+      "visual_review": "NOT_REVIEWED"
+    },
+    {
+      "row_id": "P1:09b",
+      "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J2563_archive_composites_v06/P1_09b.mp4",
+      "expected_sha256": "9ac0c354e9af646c317a1981fa18ab4816e602271ac24a965a89fd56fc2e90f0",
+      "window": [
+        0,
+        3.48
+      ],
+      "timeline": [
+        78.2,
+        81.68
+      ],
+      "kind": "free",
+      "actual_sha256": "9ac0c354e9af646c317a1981fa18ab4816e602271ac24a965a89fd56fc2e90f0",
+      "hash_matches": true,
+      "technical": {
+        "duration": 3.466667,
+        "width": 1920,
+        "height": 1080,
+        "fps": "30/1",
+        "audio_streams": 0
+      },
+      "measurements": {
+        "decode_exit": 0,
+        "frames": 104,
+        "max_adjacent_mean_luma_jump": 0.015100000000003888,
+        "mean_frame_luma_difference": 0.6468782831165049,
+        "near_static_fraction_YDIF_lt_0p1": 0.8446601941747572,
+        "last_12_YDIF": [
+          0.0003125,
+          0.000572917,
+          0.000208333,
+          0.000173611,
+          0.000555556,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.00875,
+          0.489271,
+          0.0154861
+        ],
+        "note": "320px measurement only; not motion perception or acceptance"
+      },
+      "full_resolution_mid_frame": "/Volumes/MiniWork/scratch/j4643-audit/P1_09b_mid.png",
+      "visual_review": "NOT_REVIEWED"
+    },
+    {
+      "row_id": "P2:01_card_p02",
+      "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J2563_free_graphics_v04/P2_01_card_p02.mp4",
+      "expected_sha256": "089a7941da2372e83abcb19522be248ec770f0b239ffb019adfe9c9243fd8f9a",
+      "window": [
+        0,
+        2.97
+      ],
+      "timeline": [
+        86.8,
+        89.77
+      ],
+      "kind": "free",
+      "actual_sha256": "089a7941da2372e83abcb19522be248ec770f0b239ffb019adfe9c9243fd8f9a",
+      "hash_matches": true,
+      "technical": {
+        "duration": 2.966667,
+        "width": 1920,
+        "height": 1080,
+        "fps": "30/1",
+        "audio_streams": 0
+      },
+      "measurements": {
+        "decode_exit": 0,
+        "frames": 89,
+        "max_adjacent_mean_luma_jump": 0.07809999999999917,
+        "mean_frame_luma_difference": 0.3296447954886364,
+        "near_static_fraction_YDIF_lt_0p1": 0.9318181818181818,
+        "last_12_YDIF": [
+          0.0,
+          0.0,
+          0.0,
+          0.00114583,
+          0.0122743,
+          0.0,
+          0.0,
+          0.00666667,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "note": "320px measurement only; not motion perception or acceptance"
+      },
+      "visual_review": "NOT_REVIEWED"
+    },
+    {
+      "row_id": "P2:04a_arch_davy_1800",
+      "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J2563_archive_composites_v06/P2_04a_arch_davy_1800.mp4",
+      "expected_sha256": "1d169282fd537ea80fde5fe1eab1974ac84688731aef864fe6eff29b8796fabe",
+      "window": [
+        0,
+        5.0
+      ],
+      "timeline": [
+        108.5,
+        113.5
+      ],
+      "kind": "free",
+      "actual_sha256": "1d169282fd537ea80fde5fe1eab1974ac84688731aef864fe6eff29b8796fabe",
+      "hash_matches": true,
+      "technical": {
+        "duration": 5.0,
+        "width": 1920,
+        "height": 1080,
+        "fps": "30/1",
+        "audio_streams": 0
+      },
+      "measurements": {
+        "decode_exit": 0,
+        "frames": 150,
+        "max_adjacent_mean_luma_jump": 0.005899999999996908,
+        "mean_frame_luma_difference": 0.9255493216174497,
+        "near_static_fraction_YDIF_lt_0p1": 0.7449664429530202,
+        "last_12_YDIF": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "note": "320px measurement only; not motion perception or acceptance"
+      },
+      "visual_review": "NOT_REVIEWED"
+    },
+    {
+      "row_id": "P2:05a_arch_laughing_gas_broadside",
+      "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J2563_archive_composites_v07/P2_05a_arch_laughing_gas_broadside.mp4",
+      "expected_sha256": "e7b075d32c24794a81c2230cfbc00a69674ac543db64af6db54b6f1dbe7d6daf",
+      "window": [
+        0,
+        4.56
+      ],
+      "timeline": [
+        121.2,
+        125.76
+      ],
+      "kind": "free",
+      "actual_sha256": "e7b075d32c24794a81c2230cfbc00a69674ac543db64af6db54b6f1dbe7d6daf",
+      "hash_matches": true,
+      "technical": {
+        "duration": 4.566667,
+        "width": 1920,
+        "height": 1080,
+        "fps": "30/1",
+        "audio_streams": 0
+      },
+      "measurements": {
+        "decode_exit": 0,
+        "frames": 137,
+        "max_adjacent_mean_luma_jump": 0.0030000000000001137,
+        "mean_frame_luma_difference": 0.48108991978676474,
+        "near_static_fraction_YDIF_lt_0p1": 0.875,
+        "last_12_YDIF": [
+          0.000277778,
+          0.00015625,
+          0.000104167,
+          0.0003125,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "note": "320px measurement only; not motion perception or acceptance"
+      },
+      "visual_review": "NOT_REVIEWED"
+    },
+    {
+      "row_id": "P2:07b_cg_timeline_42yr",
+      "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J2563_free_graphics_v04/P2_07b_cg_timeline_42yr.mp4",
+      "expected_sha256": "e82d6b0491971a81d2e5c457e2515f9955d2b485020216a3adae5c61f656290a",
+      "window": [
+        0,
+        7.4
+      ],
+      "timeline": [
+        147.5,
+        154.9
+      ],
+      "kind": "free",
+      "actual_sha256": "e82d6b0491971a81d2e5c457e2515f9955d2b485020216a3adae5c61f656290a",
+      "hash_matches": true,
+      "technical": {
+        "duration": 7.4,
+        "width": 1920,
+        "height": 1080,
+        "fps": "30/1",
+        "audio_streams": 0
+      },
+      "measurements": {
+        "decode_exit": 0,
+        "frames": 222,
+        "max_adjacent_mean_luma_jump": 0.31329999999999814,
+        "mean_frame_luma_difference": 0.4722230063846154,
+        "near_static_fraction_YDIF_lt_0p1": 0.8733031674208145,
+        "last_12_YDIF": [
+          0.0,
+          0.0,
+          0.0111111,
+          0.00559028,
+          3.47222,
+          0.0,
+          0.0135937,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "note": "320px measurement only; not motion perception or acceptance"
+      },
+      "visual_review": "NOT_REVIEWED"
+    },
+    {
+      "row_id": "P2:09b_arch_long_1849",
+      "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J2563_archive_composites_v06/P2_09b_arch_long_1849.mp4",
+      "expected_sha256": "ca1dd1d6bc9a2b30ba7e2844965b30bbcaf7ae35f3f152cc9ede04abe1b413a6",
+      "window": [
+        0,
+        6.99
+      ],
+      "timeline": [
+        166.14,
+        173.13
+      ],
+      "kind": "free",
+      "actual_sha256": "ca1dd1d6bc9a2b30ba7e2844965b30bbcaf7ae35f3f152cc9ede04abe1b413a6",
+      "hash_matches": true,
+      "technical": {
+        "duration": 7.0,
+        "width": 1920,
+        "height": 1080,
+        "fps": "30/1",
+        "audio_streams": 0
+      },
+      "measurements": {
+        "decode_exit": 0,
+        "frames": 210,
+        "max_adjacent_mean_luma_jump": 0.04579999999999984,
+        "mean_frame_luma_difference": 0.9858483120813397,
+        "near_static_fraction_YDIF_lt_0p1": 0.6698564593301436,
+        "last_12_YDIF": [
+          0.000347222,
+          0.000347222,
+          3.47222,
+          0.00201389,
+          0.000347222,
+          6.94444,
+          0.000555556,
+          0.0,
+          5.20833,
+          0.00196181,
+          0.00196181,
+          0.00196181
+        ],
+        "note": "320px measurement only; not motion perception or acceptance"
+      },
+      "visual_review": "NOT_REVIEWED"
+    },
+    {
+      "row_id": "P3:01_card_p03",
+      "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J2563_free_graphics_v04/P3_01_card_p03.mp4",
+      "expected_sha256": "cd2ded1f3467b060c080a3b1a8729d68d7f7688f1fe8b3eb4e987fa73f13935a",
+      "window": [
+        0,
+        2.42
+      ],
+      "timeline": [
+        175.66,
+        178.08
+      ],
+      "kind": "free",
+      "actual_sha256": "cd2ded1f3467b060c080a3b1a8729d68d7f7688f1fe8b3eb4e987fa73f13935a",
+      "hash_matches": true,
+      "technical": {
+        "duration": 2.433333,
+        "width": 1920,
+        "height": 1080,
+        "fps": "30/1",
+        "audio_streams": 0
+      },
+      "measurements": {
+        "decode_exit": 0,
+        "frames": 73,
+        "max_adjacent_mean_luma_jump": 0.07469999999999999,
+        "mean_frame_luma_difference": 0.3541860202638889,
+        "near_static_fraction_YDIF_lt_0p1": 0.9305555555555556,
+        "last_12_YDIF": [
+          0.0,
+          0.0166667,
+          0.00237847,
+          0.0,
+          1.73611,
+          0.0126042,
+          0.00555556,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "note": "320px measurement only; not motion perception or acceptance"
+      },
+      "visual_review": "NOT_REVIEWED"
+    },
+    {
+      "row_id": "P3:05b",
+      "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J2563_archive_composites_v07/P3_05b.mp4",
+      "expected_sha256": "8e7d00fd31de74424e0d60ae77664cba68e6d8cc3e72437fe681c2ecda4cfb37",
+      "window": [
+        0,
+        7.98
+      ],
+      "timeline": [
+        218.7,
+        226.68
+      ],
+      "kind": "free",
+      "actual_sha256": "8e7d00fd31de74424e0d60ae77664cba68e6d8cc3e72437fe681c2ecda4cfb37",
+      "hash_matches": true,
+      "technical": {
+        "duration": 7.966016,
+        "width": 1920,
+        "height": 1080,
+        "fps": "30/1",
+        "audio_streams": 0
+      },
+      "measurements": {
+        "decode_exit": 0,
+        "frames": 239,
+        "max_adjacent_mean_luma_jump": 0.09080000000000155,
+        "mean_frame_luma_difference": 0.03944926638655462,
+        "near_static_fraction_YDIF_lt_0p1": 0.9453781512605042,
+        "last_12_YDIF": [
+          0.0180903,
+          0.0167188,
+          0.0166493,
+          0.0157118,
+          0.0121701,
+          0.0135937,
+          0.0130382,
+          0.0140625,
+          0.0140972,
+          0.0140799,
+          0.0139757,
+          0.0119618
+        ],
+        "note": "320px measurement only; not motion perception or acceptance"
+      },
+      "visual_review": "NOT_REVIEWED"
+    },
+    {
+      "row_id": "P3:09a_arch_ether_dome_1847",
+      "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J2563_archive_composites_v06/P3_09a_arch_ether_dome_1847.mp4",
+      "expected_sha256": "f475f51ee05afa8f84f95c06b24d0811773ef328a8cdf30a7a1cc19c1d75d683",
+      "window": [
+        0,
+        5.47
+      ],
+      "timeline": [
+        258.5,
+        263.97
+      ],
+      "kind": "free",
+      "actual_sha256": "f475f51ee05afa8f84f95c06b24d0811773ef328a8cdf30a7a1cc19c1d75d683",
+      "hash_matches": true,
+      "technical": {
+        "duration": 5.466667,
+        "width": 1920,
+        "height": 1080,
+        "fps": "30/1",
+        "audio_streams": 0
+      },
+      "measurements": {
+        "decode_exit": 0,
+        "frames": 164,
+        "max_adjacent_mean_luma_jump": 0.015799999999998704,
+        "mean_frame_luma_difference": 0.5443287595214724,
+        "near_static_fraction_YDIF_lt_0p1": 0.8466257668711656,
+        "last_12_YDIF": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "note": "320px measurement only; not motion perception or acceptance"
+      },
+      "visual_review": "NOT_REVIEWED"
+    },
+    {
+      "row_id": "P4:01_card_p04",
+      "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J2563_free_graphics_v04/P4_01_card_p04.mp4",
+      "expected_sha256": "6b70c343968b8ed7a4b49e0e7d21ebb180714db1f0251369b1a50e5e2bfdfc80",
+      "window": [
+        0,
+        3.58
+      ],
+      "timeline": [
+        271.88,
+        275.46
+      ],
+      "kind": "free",
+      "actual_sha256": "6b70c343968b8ed7a4b49e0e7d21ebb180714db1f0251369b1a50e5e2bfdfc80",
+      "hash_matches": true,
+      "technical": {
+        "duration": 3.566667,
+        "width": 1920,
+        "height": 1080,
+        "fps": "30/1",
+        "audio_streams": 0
+      },
+      "measurements": {
+        "decode_exit": 0,
+        "frames": 107,
+        "max_adjacent_mean_luma_jump": 0.0747999999999962,
+        "mean_frame_luma_difference": 0.45367880074528305,
+        "near_static_fraction_YDIF_lt_0p1": 0.8773584905660378,
+        "last_12_YDIF": [
+          3.47222,
+          3.47222,
+          0.00223958,
+          0.00814236,
+          0.0,
+          0.0,
+          0.00571181,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "note": "320px measurement only; not motion perception or acceptance"
+      },
+      "visual_review": "NOT_REVIEWED"
+    },
+    {
+      "row_id": "P4:03a_arch_letheon_patent",
+      "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J2563_archive_composites_v08/P4_03a_arch_letheon_patent.mp4",
+      "expected_sha256": "30e9e09adc10dfb014b525916a768c416082a72f0638fbaf2622990575f7855d",
+      "window": [
+        0,
+        4.72
+      ],
+      "timeline": [
+        285.86,
+        290.58
+      ],
+      "kind": "free",
+      "actual_sha256": "30e9e09adc10dfb014b525916a768c416082a72f0638fbaf2622990575f7855d",
+      "hash_matches": true,
+      "technical": {
+        "duration": 4.733333,
+        "width": 1920,
+        "height": 1080,
+        "fps": "30/1",
+        "audio_streams": 0
+      },
+      "measurements": {
+        "decode_exit": 0,
+        "frames": 142,
+        "max_adjacent_mean_luma_jump": 0.12460000000000093,
+        "mean_frame_luma_difference": 0.35553824725531913,
+        "near_static_fraction_YDIF_lt_0p1": 0.6879432624113475,
+        "last_12_YDIF": [
+          0.00125,
+          0.000815972,
+          0.94276,
+          0.000520833,
+          0.331701,
+          0.000138889,
+          0.000364583,
+          0.00190972,
+          0.000225694,
+          0.955747,
+          0.00168403,
+          5.20833
+        ],
+        "note": "320px measurement only; not motion perception or acceptance"
+      },
+      "visual_review": "NOT_REVIEWED"
+    },
+    {
+      "row_id": "P4:04c_cg_anesthesia_etymology",
+      "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J2563_free_graphics_v03/P4_04c_cg_anesthesia_etymology.mp4",
+      "expected_sha256": "9a5131e408fbbe56884dc9f860395bb893f1e2eeaa84b0cdb01d4cffd1d07d66",
+      "window": [
+        0,
+        5.3
+      ],
+      "timeline": [
+        309.2,
+        314.5
+      ],
+      "kind": "free",
+      "actual_sha256": "9a5131e408fbbe56884dc9f860395bb893f1e2eeaa84b0cdb01d4cffd1d07d66",
+      "hash_matches": true,
+      "technical": {
+        "duration": 5.3,
+        "width": 1920,
+        "height": 1080,
+        "fps": "30/1",
+        "audio_streams": 0
+      },
+      "measurements": {
+        "decode_exit": 0,
+        "frames": 159,
+        "max_adjacent_mean_luma_jump": 0.5925999999999974,
+        "mean_frame_luma_difference": 0.5771639703417721,
+        "near_static_fraction_YDIF_lt_0p1": 0.8544303797468354,
+        "last_12_YDIF": [
+          0.0116667,
+          0.00578125,
+          0.000104167,
+          5.20833,
+          0.000225694,
+          0.0,
+          0.0,
+          0.0,
+          1.73611,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "note": "320px measurement only; not motion perception or acceptance"
+      },
+      "visual_review": "NOT_REVIEWED"
+    },
+    {
+      "row_id": "P4:06a_cg_master_timeline",
+      "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J2563_free_graphics_v04/P4_06a_cg_master_timeline.mp4",
+      "expected_sha256": "ac7030cddbf82dcd98f141a7ebdf06d2ac7df49af6a8ed595d39f783a1343181",
+      "window": [
+        0,
+        6.96
+      ],
+      "timeline": [
+        326.94,
+        333.9
+      ],
+      "kind": "free",
+      "actual_sha256": "ac7030cddbf82dcd98f141a7ebdf06d2ac7df49af6a8ed595d39f783a1343181",
+      "hash_matches": true,
+      "technical": {
+        "duration": 6.966667,
+        "width": 1920,
+        "height": 1080,
+        "fps": "30/1",
+        "audio_streams": 0
+      },
+      "measurements": {
+        "decode_exit": 0,
+        "frames": 209,
+        "max_adjacent_mean_luma_jump": 0.34720000000000084,
+        "mean_frame_luma_difference": 0.21408271498076925,
+        "near_static_fraction_YDIF_lt_0p1": 0.9615384615384616,
+        "last_12_YDIF": [
+          0.000486111,
+          0.000486111,
+          0.00765625,
+          0.00635417,
+          0.000503472,
+          0.000503472,
+          0.0115451,
+          0.000451389,
+          0.000503472,
+          0.000503472,
+          0.00142361,
+          0.00600694
+        ],
+        "note": "320px measurement only; not motion perception or acceptance"
+      },
+      "visual_review": "NOT_REVIEWED"
+    },
+    {
+      "row_id": "P4:08b_arch_ether_monument",
+      "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J2563_archive_composites_v08/P4_08b_arch_ether_monument.mp4",
+      "expected_sha256": "5961c8170228c21a1149ce16714209f44718cd05a9bbfa5ed5feb617c6c5c5ad",
+      "window": [
+        0,
+        5.3
+      ],
+      "timeline": [
+        349.5,
+        354.8
+      ],
+      "kind": "free",
+      "actual_sha256": "5961c8170228c21a1149ce16714209f44718cd05a9bbfa5ed5feb617c6c5c5ad",
+      "hash_matches": true,
+      "technical": {
+        "duration": 5.3,
+        "width": 1920,
+        "height": 1080,
+        "fps": "30/1",
+        "audio_streams": 0
+      },
+      "measurements": {
+        "decode_exit": 0,
+        "frames": 159,
+        "max_adjacent_mean_luma_jump": 0.5660000000000025,
+        "mean_frame_luma_difference": 10.805982215189873,
+        "near_static_fraction_YDIF_lt_0p1": 0.0,
+        "last_12_YDIF": [
+          10.1712,
+          9.42109,
+          9.49943,
+          9.99715,
+          9.45047,
+          9.39569,
+          9.92023,
+          9.37955,
+          9.34849,
+          9.8801,
+          9.35049,
+          9.2449
+        ],
+        "note": "320px measurement only; not motion perception or acceptance"
+      },
+      "visual_review": "NOT_REVIEWED"
+    },
+    {
+      "row_id": "P5:01_card_p05",
+      "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J2563_free_graphics_v04/P5_01_card_p05.mp4",
+      "expected_sha256": "0268a2e2996c566d702afb34b00a08e5c347eb9325a5d68827f5e8c8c7124382",
+      "window": [
+        0,
+        4.77
+      ],
+      "timeline": [
+        366.26,
+        371.03
+      ],
+      "kind": "free",
+      "actual_sha256": "0268a2e2996c566d702afb34b00a08e5c347eb9325a5d68827f5e8c8c7124382",
+      "hash_matches": true,
+      "technical": {
+        "duration": 4.766667,
+        "width": 1920,
+        "height": 1080,
+        "fps": "30/1",
+        "audio_streams": 0
+      },
+      "measurements": {
+        "decode_exit": 0,
+        "frames": 143,
+        "max_adjacent_mean_luma_jump": 0.050600000000002865,
+        "mean_frame_luma_difference": 0.4965787606056339,
+        "near_static_fraction_YDIF_lt_0p1": 0.8802816901408451,
+        "last_12_YDIF": [
+          0.0,
+          0.0,
+          0.000277778,
+          0.0,
+          0.0,
+          0.00734375,
+          0.000954861,
+          0.0,
+          0.0,
+          0.000121528,
+          0.0,
+          0.0
+        ],
+        "note": "320px measurement only; not motion perception or acceptance"
+      },
+      "visual_review": "NOT_REVIEWED"
+    },
+    {
+      "row_id": "P5:03a_arch_squire_inhaler_1846",
+      "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J2563_archive_composites_v09/P5_03a_arch_squire_inhaler_1846.mp4",
+      "expected_sha256": "a619d21615b9998f36a9149c99acb1f5369e84c5db9569092554fdc8f16e53e0",
+      "window": [
+        0,
+        7.96
+      ],
+      "timeline": [
+        379.84,
+        387.8
+      ],
+      "kind": "free",
+      "actual_sha256": "a619d21615b9998f36a9149c99acb1f5369e84c5db9569092554fdc8f16e53e0",
+      "hash_matches": true,
+      "technical": {
+        "duration": 7.966016,
+        "width": 1920,
+        "height": 1080,
+        "fps": "30/1",
+        "audio_streams": 0
+      },
+      "measurements": {
+        "decode_exit": 0,
+        "frames": 239,
+        "max_adjacent_mean_luma_jump": 0.10609999999999786,
+        "mean_frame_luma_difference": 0.1348175668067227,
+        "near_static_fraction_YDIF_lt_0p1": 0.7016806722689075,
+        "last_12_YDIF": [
+          0.629913,
+          0.0757465,
+          0.0497222,
+          0.0678472,
+          0.084184,
+          0.26809,
+          0.26533,
+          0.270399,
+          0.0707986,
+          0.07,
+          0.0338194,
+          0.0599479
+        ],
+        "note": "320px measurement only; not motion perception or acceptance"
+      },
+      "visual_review": "NOT_REVIEWED"
+    },
+    {
+      "row_id": "P5:04a",
+      "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J2563_archive_composites_v09/P5_04a.mp4",
+      "expected_sha256": "c7d6916b0906d026c7844bc9b6ec880c338572864aa873eb16fe7ee698f37c57",
+      "window": [
+        0,
+        6.76
+      ],
+      "timeline": [
+        395.2,
+        401.96
+      ],
+      "kind": "free",
+      "actual_sha256": "c7d6916b0906d026c7844bc9b6ec880c338572864aa873eb16fe7ee698f37c57",
+      "hash_matches": true,
+      "technical": {
+        "duration": 6.766667,
+        "width": 1920,
+        "height": 1080,
+        "fps": "30/1",
+        "audio_streams": 0
+      },
+      "measurements": {
+        "decode_exit": 0,
+        "frames": 203,
+        "max_adjacent_mean_luma_jump": 0.2530000000000001,
+        "mean_frame_luma_difference": 0.45080841089108914,
+        "near_static_fraction_YDIF_lt_0p1": 0.0,
+        "last_12_YDIF": [
+          0.644097,
+          1.20547,
+          0.274931,
+          0.170434,
+          0.176354,
+          0.27099,
+          0.284184,
+          0.74875,
+          0.70026,
+          0.812986,
+          0.174549,
+          0.142153
+        ],
+        "note": "320px measurement only; not motion perception or acceptance"
+      },
+      "visual_review": "NOT_REVIEWED"
+    },
+    {
+      "row_id": "P5:06a_arch_simpson_1847",
+      "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J2563_archive_composites_v09/P5_06a_arch_simpson_1847.mp4",
+      "expected_sha256": "8b558db9e4279ecba5b734f487d77e7c8d3b27a676ca2371f692ac3b29766fac",
+      "window": [
+        0,
+        6.3
+      ],
+      "timeline": [
+        420.5,
+        426.8
+      ],
+      "kind": "free",
+      "actual_sha256": "8b558db9e4279ecba5b734f487d77e7c8d3b27a676ca2371f692ac3b29766fac",
+      "hash_matches": true,
+      "technical": {
+        "duration": 6.3,
+        "width": 1920,
+        "height": 1080,
+        "fps": "30/1",
+        "audio_streams": 0
+      },
+      "measurements": {
+        "decode_exit": 0,
+        "frames": 189,
+        "max_adjacent_mean_luma_jump": 0.1741000000000099,
+        "mean_frame_luma_difference": 0.12140503787234042,
+        "near_static_fraction_YDIF_lt_0p1": 0.5425531914893617,
+        "last_12_YDIF": [
+          0.0654167,
+          0.185208,
+          0.228038,
+          0.00567708,
+          0.223837,
+          0.196337,
+          0.0681424,
+          0.010816,
+          0.226111,
+          0.194722,
+          0.222865,
+          0.00788194
+        ],
+        "note": "320px measurement only; not motion perception or acceptance"
+      },
+      "visual_review": "NOT_REVIEWED"
+    },
+    {
+      "row_id": "P5:07a_arch_snow_chloroform_1858",
+      "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J2563_archive_composites_v09/P5_07a_arch_snow_chloroform_1858.mp4",
+      "expected_sha256": "d5d2c5bf264704a3e7bb3fa69c74fb248bf2fda803bb5154091eacb53b369830",
+      "window": [
+        0,
+        7.97
+      ],
+      "timeline": [
+        429.63,
+        437.6
+      ],
+      "kind": "free",
+      "actual_sha256": "d5d2c5bf264704a3e7bb3fa69c74fb248bf2fda803bb5154091eacb53b369830",
+      "hash_matches": true,
+      "technical": {
+        "duration": 7.966667,
+        "width": 1920,
+        "height": 1080,
+        "fps": "30/1",
+        "audio_streams": 0
+      },
+      "measurements": {
+        "decode_exit": 0,
+        "frames": 239,
+        "max_adjacent_mean_luma_jump": 0.061399999999991905,
+        "mean_frame_luma_difference": 0.06318481722689076,
+        "near_static_fraction_YDIF_lt_0p1": 0.957983193277311,
+        "last_12_YDIF": [
+          0.500764,
+          0.0311632,
+          0.0606424,
+          0.041059,
+          0.0670139,
+          0.0750694,
+          0.0359201,
+          0.0193403,
+          0.0207465,
+          0.029375,
+          0.0412326,
+          0.0338021
+        ],
+        "note": "320px measurement only; not motion perception or acceptance"
+      },
+      "visual_review": "NOT_REVIEWED"
+    },
+    {
+      "row_id": "P5:09b_cg_safety_stadium",
+      "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J2563_free_graphics_v03/P5_09b_cg_safety_stadium.mp4",
+      "expected_sha256": "cbc5c24f54a042005d9257eb4bd803cc7c6952c905c54887e624e16c7572f82f",
+      "window": [
+        0,
+        7.24
+      ],
+      "timeline": [
+        458.5,
+        465.74
+      ],
+      "kind": "free",
+      "actual_sha256": "cbc5c24f54a042005d9257eb4bd803cc7c6952c905c54887e624e16c7572f82f",
+      "hash_matches": true,
+      "technical": {
+        "duration": 7.233333,
+        "width": 1920,
+        "height": 1080,
+        "fps": "30/1",
+        "audio_streams": 0
+      },
+      "measurements": {
+        "decode_exit": 0,
+        "frames": 217,
+        "max_adjacent_mean_luma_jump": 0.34309999999999974,
+        "mean_frame_luma_difference": 0.5037336160648148,
+        "near_static_fraction_YDIF_lt_0p1": 0.7777777777777778,
+        "last_12_YDIF": [
+          0.001875,
+          0.00302083,
+          0.00666667,
+          0.0247222,
+          0.00171875,
+          0.00180556,
+          0.0155556,
+          0.00319444,
+          0.00163194,
+          0.00118056,
+          0.0015625,
+          0.0028125
+        ],
+        "note": "320px measurement only; not motion perception or acceptance"
+      },
+      "visual_review": "NOT_REVIEWED"
+    },
+    {
+      "row_id": "P5:12a_cg_anesthetist_monitor",
+      "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J2563_free_graphics_v03/P5_12a_cg_anesthetist_monitor.mp4",
+      "expected_sha256": "c3eef98df3c53233c5199b50691ee945e8e50c293ed166b8ac2b9309e8842cb7",
+      "window": [
+        0,
+        4.39
+      ],
+      "timeline": [
+        486.81,
+        491.2
+      ],
+      "kind": "free",
+      "actual_sha256": "c3eef98df3c53233c5199b50691ee945e8e50c293ed166b8ac2b9309e8842cb7",
+      "hash_matches": true,
+      "technical": {
+        "duration": 4.4,
+        "width": 1920,
+        "height": 1080,
+        "fps": "30/1",
+        "audio_streams": 0
+      },
+      "measurements": {
+        "decode_exit": 0,
+        "frames": 132,
+        "max_adjacent_mean_luma_jump": 0.06329999999999814,
+        "mean_frame_luma_difference": 0.2220491676183206,
+        "near_static_fraction_YDIF_lt_0p1": 0.7251908396946565,
+        "last_12_YDIF": [
+          0.00609375,
+          0.00572917,
+          0.0,
+          0.0,
+          0.00368056,
+          0.000920139,
+          0.0,
+          0.0,
+          0.000347222,
+          0.000329861,
+          0.0,
+          0.0
+        ],
+        "note": "320px measurement only; not motion perception or acceptance"
+      },
+      "visual_review": "NOT_REVIEWED"
+    },
+    {
+      "row_id": "P5:14a",
+      "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J2563_archive_composites_v09/P5_14a.mp4",
+      "expected_sha256": "31807644f490c6e932b085a2f6e8f3a2f8cf2f95b655018b2ff5f6ea23a660cd",
+      "window": [
+        0,
+        7.79
+      ],
+      "timeline": [
+        502.55,
+        510.34
+      ],
+      "kind": "free",
+      "actual_sha256": "31807644f490c6e932b085a2f6e8f3a2f8cf2f95b655018b2ff5f6ea23a660cd",
+      "hash_matches": true,
+      "technical": {
+        "duration": 7.8,
+        "width": 1920,
+        "height": 1080,
+        "fps": "30/1",
+        "audio_streams": 0
+      },
+      "measurements": {
+        "decode_exit": 0,
+        "frames": 234,
+        "max_adjacent_mean_luma_jump": 0.18999999999999773,
+        "mean_frame_luma_difference": 0.6892663028755365,
+        "near_static_fraction_YDIF_lt_0p1": 0.3090128755364807,
+        "last_12_YDIF": [
+          2.89573,
+          0.0262847,
+          0.400694,
+          0.4625,
+          1.1779,
+          0.0150347,
+          0.679132,
+          0.0286979,
+          1.15512,
+          0.0167535,
+          0.690625,
+          1.13366
+        ],
+        "note": "320px measurement only; not motion perception or acceptance"
+      },
+      "visual_review": "NOT_REVIEWED"
+    },
+    {
+      "row_id": "P5:16a",
+      "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J2563_free_graphics_v03/P5_16a.mp4",
+      "expected_sha256": "9da2e51cada90dac04d11d46f2f26aab34f1d756d28a65ed104cb7200779d385",
+      "window": [
+        0,
+        4.0
+      ],
+      "timeline": [
+        524.2,
+        528.2
+      ],
+      "kind": "free",
+      "actual_sha256": "9da2e51cada90dac04d11d46f2f26aab34f1d756d28a65ed104cb7200779d385",
+      "hash_matches": true,
+      "technical": {
+        "duration": 4.0,
+        "width": 1920,
+        "height": 1080,
+        "fps": "30/1",
+        "audio_streams": 0
+      },
+      "measurements": {
+        "decode_exit": 0,
+        "frames": 120,
+        "max_adjacent_mean_luma_jump": 0.6567000000000007,
+        "mean_frame_luma_difference": 0.29132789563865547,
+        "near_static_fraction_YDIF_lt_0p1": 0.865546218487395,
+        "last_12_YDIF": [
+          0.00822917,
+          0.0,
+          0.0,
+          0.00289931,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "note": "320px measurement only; not motion perception or acceptance"
+      },
+      "visual_review": "NOT_REVIEWED"
+    },
+    {
+      "row_id": "P5:17_cream_end_card",
+      "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J2563_free_graphics_v03/P5_17_cream_end_card.mp4",
+      "expected_sha256": "f1af1c944b8b21b14932856bef4869d1c59efea2bb652901fda036f879ac839d",
+      "window": [
+        0,
+        2.58
+      ],
+      "timeline": [
+        532.72,
+        535.3
+      ],
+      "kind": "free",
+      "actual_sha256": "f1af1c944b8b21b14932856bef4869d1c59efea2bb652901fda036f879ac839d",
+      "hash_matches": true,
+      "technical": {
+        "duration": 2.566016,
+        "width": 1920,
+        "height": 1080,
+        "fps": "30/1",
+        "audio_streams": 0
+      },
+      "measurements": {
+        "decode_exit": 0,
+        "frames": 77,
+        "max_adjacent_mean_luma_jump": 0.11149999999999949,
+        "mean_frame_luma_difference": 0.38504041942105266,
+        "near_static_fraction_YDIF_lt_0p1": 0.7631578947368421,
+        "last_12_YDIF": [
+          0.000104167,
+          5.20833,
+          0.0131597,
+          5.20833,
+          0.0,
+          0.00164931,
+          1.73611,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "note": "320px measurement only; not motion perception or acceptance"
+      },
+      "visual_review": "NOT_REVIEWED"
+    }
+  ]
+}
