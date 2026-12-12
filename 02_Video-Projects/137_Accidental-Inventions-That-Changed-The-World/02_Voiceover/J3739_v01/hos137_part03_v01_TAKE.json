@@ -1,0 +1,190 @@
+{
+  "stem": "hos137_part03_v01",
+  "channel": "hos",
+  "voice_preset": "long",
+  "voice": "Ben Orbit Narrator",
+  "voice_id": "kDch6ACCIpqgQ0NsU9kk",
+  "model_id": "eleven_v3",
+  "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.78,
+    "style": 0.3,
+    "speed": 0.98,
+    "use_speaker_boost": true
+  },
+  "settings_sent": {
+    "stability": 0.5,
+    "similarity_boost": 0.78,
+    "style": 0.3,
+    "speed": 0.98,
+    "use_speaker_boost": true
+  },
+  "settings_applied": {
+    "stability": 0.5
+  },
+  "api_calls": [
+    {
+      "settings_sent": {
+        "stability": 0.5,
+        "similarity_boost": 0.78,
+        "style": 0.3,
+        "speed": 0.98,
+        "use_speaker_boost": true
+      },
+      "history_item_id": "V21IIN8P9t5otP8K6lEL",
+      "request_id": "sG3HlSJk2oEgDYRLEAN0",
+      "character_cost_header": "609",
+      "applied_settings": {
+        "stability": 0.5
+      },
+      "history_char_delta": 609,
+      "history_model_id": "eleven_v3",
+      "history_record": {
+        "history_item_id": "V21IIN8P9t5otP8K6lEL",
+        "request_id": "sG3HlSJk2oEgDYRLEAN0",
+        "model_id": "eleven_v3",
+        "output_format": "mp3_44100_128",
+        "settings": {
+          "stability": 0.5
+        },
+        "character_count_change": 609
+      },
+      "text_sha256": "48cb6baa1c2aa5156c22f50c7e804bf54d6d40e19a8179a345f6d317775938b0"
+    }
+  ],
+  "orders": [
+    "J3739 / J3687 desk 7157581751"
+  ],
+  "retake_of": null,
+  "chapters": [
+    {
+      "title": "open",
+      "chars": 1384,
+      "duration_s": 100.72
+    }
+  ],
+  "gap_s": 0.7,
+  "spoken_chars": 1384,
+  "words": 220,
+  "duration_s": 100.72,
+  "loudness": {
+    "lufs_integrated": -20.5,
+    "mean_volume_db": -23.6,
+    "max_volume_db": -4.5
+  },
+  "sha256_mp3": "f4eed8db6551bb8331b96be859e6c07fc72bdfc708826989ec37485840449b1d",
+  "scribe": {
+    "transcript": "In 1903, French chemist and painter Édouard Benedictus was climbing a ladder in his Paris laboratory when he accidentally knocked a glass flask to the stone floor. Imagine hearing glass crash beside your boots and bracing for razor shards. What would you see when you look down? The flask had fractured into a dense spiderweb, yet every piece stayed glued neatly in place. Checking his notes, Benedictus solved the mystery. The flask had once held collodion, a liquid solution of cellulose nitrate. Its solvent had evaporated, leaving an invisible plastic skin clinging inside the glass. He labeled the cracked flask and set it on a shelf, where it sat untouched for six years. Then, in 1909, after reading about motorists grievously cut by shattering windscreens in Paris car crashes, Benedictus remembered that flask. He pressed a celluloid sheet between two glass panes, naming the sandwich triplex. He filed his French patent in August 1909 and founded his company in 1911. Because early glass was costly, car makers hesitated, so triplex saw its first mass use protecting eyes in World War I gas masks before becoming standard in modern windscreens. Three accidents, three breakthroughs. Case closed? Not yet, because our fourth mistake sat forgotten for 12 years before anyone proved it could save a single life",
+    "script_words": 221,
+    "scribe_words": 215,
+    "match_rate_pct": 92.76,
+    "exact_match": false,
+    "mismatches": [
+      {
+        "op": "replace",
+        "script": [
+          "nineteen",
+          "oh",
+          "three"
+        ],
+        "scribe": [
+          "1903"
+        ]
+      },
+      {
+        "op": "replace",
+        "script": [
+          "looked"
+        ],
+        "scribe": [
+          "look"
+        ]
+      },
+      {
+        "op": "replace",
+        "script": [
+          "labelled"
+        ],
+        "scribe": [
+          "labeled"
+        ]
+      },
+      {
+        "op": "replace",
+        "script": [
+          "nineteen",
+          "oh",
+          "nine"
+        ],
+        "scribe": [
+          "1909"
+        ]
+      },
+      {
+        "op": "replace",
+        "script": [
+          "nineteen",
+          "oh",
+          "nine"
+        ],
+        "scribe": [
+          "1909"
+        ]
+      },
+      {
+        "op": "replace",
+        "script": [
+          "nineteen",
+          "eleven"
+        ],
+        "scribe": [
+          "1911"
+        ]
+      },
+      {
+        "op": "replace",
+        "script": [
+          "carmakers"
+        ],
+        "scribe": [
+          "car",
+          "makers"
+        ]
+      },
+      {
+        "op": "replace",
+        "script": [
+          "one"
+        ],
+        "scribe": [
+          "i"
+        ]
+      },
+      {
+        "op": "replace",
+        "script": [
+          "twelve"
+        ],
+        "scribe": [
+          "12"
+        ]
+      }
+    ]
+  },
+  "vo_check": "REVIEW",
+  "credits": {
+    "before": {
+      "used": 70124,
+      "limit": 128179,
+      "remaining": 58055
+    },
+    "after": {
+      "used": 70773,
+      "limit": 128179,
+      "remaining": 57406
+    },
+    "counter_delta": 649
+  },
+  "text": "In nineteen oh-three, French chemist and painter Édouard Bénédictus was climbing a ladder in his Paris laboratory when he accidentally knocked a glass flask to the stone floor.\n\nImagine hearing glass crash beside your boots and bracing for razor shards. What would you see when you looked down?\n\nThe flask had fractured into a dense spiderweb — yet every piece stayed glued neatly in place.\n\nChecking his notes, Bénédictus solved the mystery. The flask had once held collodion, a liquid solution of cellulose nitrate. Its solvent had evaporated, leaving an invisible plastic skin clinging inside the glass.\n\nHe labelled the cracked flask and set it on a shelf, where it sat untouched for six years.\n\nThen, in nineteen oh-nine, after reading about motorists grievously cut by shattering windscreens in Paris car crashes, Bénédictus remembered that flask.\n\nHe pressed a celluloid sheet between two glass panes, naming the sandwich Triplex. He filed his French patent in August nineteen oh-nine and founded his company in nineteen eleven. Because early glass was costly, carmakers hesitated — so Triplex saw its first mass use protecting eyes in World War One gas masks, before becoming standard in modern windscreens.\n\nThree accidents, three breakthroughs. Case closed? Not yet. Because our fourth mistake sat forgotten for twelve years before anyone proved it could save a single life.",
+  "made_at": "2026-12-11T23:51:56+0000"
+}
