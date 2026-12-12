@@ -37,6 +37,12 @@ STT timing, not listening: opening fastest-surgeon statement is 0.06–about 5 s
 1. Chief scopes generated-row repairs from the exact hashes/windows in REPAIR_PROPOSALS.json, including historical-reference decisions; no automatic retries or credit authorization.
 2. Correct graphics, on-screen credits and the combined overlay schedule; maintain J2659 timing, source overrides and immutable prior media.
 3. Chief resolves opening milestones against the locked script before any changed narration or retime is queued.
-4. Independent reviewer accepts repaired exact used windows and final combined cues. J4644 remains blocked until a usable set is explicitly accepted. This audit's completion must not itself unlock assembly.
+4. Independent reviewer accepts repaired exact used windows and final combined cues. J4644 remains dependency-held until a usable set is explicitly accepted. This audit's completion must not itself unlock assembly.
 
 No money or generation credit used. Low system-disk headroom was observed; an existing nas_offload.py --apply process (PID 15521) was already running. No duplicate offload started. Review scratch is on MiniWork.
+
+## Recorded handoff
+
+Repair follow-ups are J5661 (Chief scene-repair scope), J5662 (graphics/credits) and J5663 (Chief opening decision), each after J4643. J4644 is open but dependency-held on J4643, with its remaining action explicitly requiring those corrections and independent acceptance. The CLI refused a block operation because J4644 was not claimed; no second job was claimed. Before closing J4643 after publication, the Chief must preserve or strengthen J4644's repair dependencies so publication cannot unlock final assembly.
+
+Direct push of the completed branch was rejected by automatic approval review: internal review files to an unverified remote. No retry or workaround. Use the authorized Claude Code privacy-reviewed publication handoff; original J4643 stays held for Chief deliverable review.
