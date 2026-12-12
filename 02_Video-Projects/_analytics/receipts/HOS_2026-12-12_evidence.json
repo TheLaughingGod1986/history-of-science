@@ -36,6 +36,16 @@
     }
    ],
    "max_measured_gap_0_6p5s": 0.86,
+   "cited_interval_outside_window": {
+    "label": "cited gap, separately extracted; NOT part of the 0-6 s treatment-window statistic or max_measured_gap_0_6p5s",
+    "source": "files.meta captions (sha256 8b6b855bc6214efd59552ccc1c5c8b63b081fb06054a0ed79c820ce28f2f813a)",
+    "gap_s": 0.4,
+    "from_s": 6.42,
+    "to_s": 6.82,
+    "after": "second",
+    "before": "Isaac",
+    "extracted_by": "J5665"
+   },
    "cuts_source": "meta.cuts",
    "holds": [
     {
@@ -415,7 +425,8 @@
     "02_Video-Projects/008_Lightning-Franklin/10_Shorts/SHORTS_RELEASE.json",
     "02_Video-Projects/008_Lightning-Franklin/production-status.md"
    ],
-   "upload_link_ref_commit": "a85d460e50e23295cba9e153188b68dadca56773"
+   "upload_link_ref_commit": "a85d460e50e23295cba9e153188b68dadca56773",
+   "hold_and_cut_status": "unverified: no hashed cut/assembly source tied to the uploaded master; prose cut times and max hold are historical-plan values, not measured (J5665)"
   },
   "f_-BsKZf8X0": {
    "files": {
@@ -470,7 +481,8 @@
     "02_Video-Projects/008_Lightning-Franklin/10_Shorts/11_Upload-Package/s04_no_patent_v01/PACKAGE_MANIFEST.json",
     "02_Video-Projects/008_Lightning-Franklin/10_Shorts/11_Upload-Package/s04_no_patent_v01/PACKAGE_UPLOAD_RESULT_2026-11-26T21-50-32-757Z.json"
    ],
-   "upload_link_ref_commit": "a85d460e50e23295cba9e153188b68dadca56773"
+   "upload_link_ref_commit": "a85d460e50e23295cba9e153188b68dadca56773",
+   "hold_and_cut_status": "unverified: no hashed cut/assembly source tied to the uploaded master; prose cut times and max hold are historical-plan values, not measured (J5665)"
   }
  },
  "eligibility_011": {
