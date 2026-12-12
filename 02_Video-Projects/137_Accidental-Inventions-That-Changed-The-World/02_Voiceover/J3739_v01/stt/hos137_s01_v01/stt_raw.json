@@ -1,0 +1,562 @@
+{
+  "language_code": "eng",
+  "language_probability": 1.0,
+  "text": "One wrong resistor sparked modern battery pacemakers. Greatbatch accidentally grabbed 100 times the resistance. His circuit pulsed one point eight milliseconds. Then it paused one second, matching a human heartbeat and launching implantable pacing in 1960, proving once again how",
+  "words": [
+    {
+      "text": "One",
+      "start": 0.08,
+      "end": 0.26,
+      "type": "word",
+      "logprob": 0.0
+    },
+    {
+      "text": " ",
+      "start": 0.26,
+      "end": 0.32,
+      "type": "spacing",
+      "logprob": 0.0
+    },
+    {
+      "text": "wrong",
+      "start": 0.32,
+      "end": 0.54,
+      "type": "word",
+      "logprob": 0.0
+    },
+    {
+      "text": " ",
+      "start": 0.54,
+      "end": 0.6,
+      "type": "spacing",
+      "logprob": 0.0
+    },
+    {
+      "text": "resistor",
+      "start": 0.6,
+      "end": 1.16,
+      "type": "word",
+      "logprob": 0.0
+    },
+    {
+      "text": " ",
+      "start": 1.16,
+      "end": 1.28,
+      "type": "spacing",
+      "logprob": 0.0
+    },
+    {
+      "text": "sparked",
+      "start": 1.28,
+      "end": 1.74,
+      "type": "word",
+      "logprob": 0.0
+    },
+    {
+      "text": " ",
+      "start": 1.74,
+      "end": 1.86,
+      "type": "spacing",
+      "logprob": 0.0
+    },
+    {
+      "text": "modern",
+      "start": 1.86,
+      "end": 2.18,
+      "type": "word",
+      "logprob": 0.0
+    },
+    {
+      "text": " ",
+      "start": 2.18,
+      "end": 2.28,
+      "type": "spacing",
+      "logprob": 0.0
+    },
+    {
+      "text": "battery",
+      "start": 2.28,
+      "end": 2.64,
+      "type": "word",
+      "logprob": 0.0
+    },
+    {
+      "text": " ",
+      "start": 2.64,
+      "end": 2.78,
+      "type": "spacing",
+      "logprob": 0.0
+    },
+    {
+      "text": "pacemakers.",
+      "start": 2.78,
+      "end": 3.6,
+      "type": "word",
+      "logprob": 0.0
+    },
+    {
+      "text": " ",
+      "start": 3.6,
+      "end": 4.4,
+      "type": "spacing",
+      "logprob": -0.02
+    },
+    {
+      "text": "Greatbatch",
+      "start": 4.4,
+      "end": 5.0,
+      "type": "word",
+      "logprob": -0.02
+    },
+    {
+      "text": " ",
+      "start": 5.0,
+      "end": 5.2,
+      "type": "spacing",
+      "logprob": 0.0
+    },
+    {
+      "text": "accidentally",
+      "start": 5.2,
+      "end": 5.78,
+      "type": "word",
+      "logprob": 0.0
+    },
+    {
+      "text": " ",
+      "start": 5.78,
+      "end": 5.82,
+      "type": "spacing",
+      "logprob": 0.0
+    },
+    {
+      "text": "grabbed",
+      "start": 5.82,
+      "end": 6.26,
+      "type": "word",
+      "logprob": 0.0
+    },
+    {
+      "text": " ",
+      "start": 6.26,
+      "end": 6.32,
+      "type": "spacing",
+      "logprob": 0.0
+    },
+    {
+      "text": "100",
+      "start": 6.32,
+      "end": 7.04,
+      "type": "word",
+      "logprob": 0.0
+    },
+    {
+      "text": " ",
+      "start": 7.04,
+      "end": 7.12,
+      "type": "spacing",
+      "logprob": 0.0
+    },
+    {
+      "text": "times",
+      "start": 7.12,
+      "end": 7.6,
+      "type": "word",
+      "logprob": 0.0
+    },
+    {
+      "text": " ",
+      "start": 7.6,
+      "end": 7.66,
+      "type": "spacing",
+      "logprob": 0.0
+    },
+    {
+      "text": "the",
+      "start": 7.66,
+      "end": 7.72,
+      "type": "word",
+      "logprob": 0.0
+    },
+    {
+      "text": " ",
+      "start": 7.72,
+      "end": 7.76,
+      "type": "spacing",
+      "logprob": 0.0
+    },
+    {
+      "text": "resistance.",
+      "start": 7.76,
+      "end": 8.5,
+      "type": "word",
+      "logprob": 0.0
+    },
+    {
+      "text": " ",
+      "start": 8.5,
+      "end": 9.06,
+      "type": "spacing",
+      "logprob": 0.0
+    },
+    {
+      "text": "His",
+      "start": 9.06,
+      "end": 9.18,
+      "type": "word",
+      "logprob": 0.0
+    },
+    {
+      "text": " ",
+      "start": 9.18,
+      "end": 9.24,
+      "type": "spacing",
+      "logprob": 0.0
+    },
+    {
+      "text": "circuit",
+      "start": 9.24,
+      "end": 9.64,
+      "type": "word",
+      "logprob": 0.0
+    },
+    {
+      "text": " ",
+      "start": 9.64,
+      "end": 9.76,
+      "type": "spacing",
+      "logprob": 0.0
+    },
+    {
+      "text": "pulsed",
+      "start": 9.76,
+      "end": 10.16,
+      "type": "word",
+      "logprob": 0.0
+    },
+    {
+      "text": " ",
+      "start": 10.16,
+      "end": 10.28,
+      "type": "spacing",
+      "logprob": -0.63
+    },
+    {
+      "text": "one",
+      "start": 10.28,
+      "end": 10.42,
+      "type": "word",
+      "logprob": -0.63
+    },
+    {
+      "text": " ",
+      "start": 10.42,
+      "end": 10.5,
+      "type": "spacing",
+      "logprob": 0.0
+    },
+    {
+      "text": "point",
+      "start": 10.5,
+      "end": 10.76,
+      "type": "word",
+      "logprob": 0.0
+    },
+    {
+      "text": " ",
+      "start": 10.76,
+      "end": 10.82,
+      "type": "spacing",
+      "logprob": 0.0
+    },
+    {
+      "text": "eight",
+      "start": 10.82,
+      "end": 11.0,
+      "type": "word",
+      "logprob": 0.0
+    },
+    {
+      "text": " ",
+      "start": 11.0,
+      "end": 11.08,
+      "type": "spacing",
+      "logprob": 0.0
+    },
+    {
+      "text": "milliseconds.",
+      "start": 11.08,
+      "end": 11.96,
+      "type": "word",
+      "logprob": 0.0
+    },
+    {
+      "text": " ",
+      "start": 11.96,
+      "end": 12.54,
+      "type": "spacing",
+      "logprob": 0.0
+    },
+    {
+      "text": "Then",
+      "start": 12.54,
+      "end": 12.62,
+      "type": "word",
+      "logprob": 0.0
+    },
+    {
+      "text": " ",
+      "start": 12.62,
+      "end": 12.66,
+      "type": "spacing",
+      "logprob": 0.0
+    },
+    {
+      "text": "it",
+      "start": 12.66,
+      "end": 12.78,
+      "type": "word",
+      "logprob": 0.0
+    },
+    {
+      "text": " ",
+      "start": 12.78,
+      "end": 12.86,
+      "type": "spacing",
+      "logprob": 0.0
+    },
+    {
+      "text": "paused",
+      "start": 12.86,
+      "end": 13.32,
+      "type": "word",
+      "logprob": 0.0
+    },
+    {
+      "text": " ",
+      "start": 13.32,
+      "end": 13.4,
+      "type": "spacing",
+      "logprob": 0.0
+    },
+    {
+      "text": "one",
+      "start": 13.4,
+      "end": 13.56,
+      "type": "word",
+      "logprob": 0.0
+    },
+    {
+      "text": " ",
+      "start": 13.56,
+      "end": 13.7,
+      "type": "spacing",
+      "logprob": 0.0
+    },
+    {
+      "text": "second,",
+      "start": 13.7,
+      "end": 14.18,
+      "type": "word",
+      "logprob": 0.0
+    },
+    {
+      "text": " ",
+      "start": 14.18,
+      "end": 14.7,
+      "type": "spacing",
+      "logprob": 0.0
+    },
+    {
+      "text": "matching",
+      "start": 14.7,
+      "end": 15.02,
+      "type": "word",
+      "logprob": 0.0
+    },
+    {
+      "text": " ",
+      "start": 15.02,
+      "end": 15.08,
+      "type": "spacing",
+      "logprob": 0.0
+    },
+    {
+      "text": "a",
+      "start": 15.08,
+      "end": 15.16,
+      "type": "word",
+      "logprob": 0.0
+    },
+    {
+      "text": " ",
+      "start": 15.16,
+      "end": 15.24,
+      "type": "spacing",
+      "logprob": 0.0
+    },
+    {
+      "text": "human",
+      "start": 15.24,
+      "end": 15.58,
+      "type": "word",
+      "logprob": 0.0
+    },
+    {
+      "text": " ",
+      "start": 15.58,
+      "end": 15.68,
+      "type": "spacing",
+      "logprob": 0.0
+    },
+    {
+      "text": "heartbeat",
+      "start": 15.7,
+      "end": 16.32,
+      "type": "word",
+      "logprob": 0.0
+    },
+    {
+      "text": " ",
+      "start": 16.32,
+      "end": 16.7,
+      "type": "spacing",
+      "logprob": 0.0
+    },
+    {
+      "text": "and",
+      "start": 16.7,
+      "end": 16.8,
+      "type": "word",
+      "logprob": 0.0
+    },
+    {
+      "text": " ",
+      "start": 16.8,
+      "end": 16.86,
+      "type": "spacing",
+      "logprob": 0.0
+    },
+    {
+      "text": "launching",
+      "start": 16.86,
+      "end": 17.3,
+      "type": "word",
+      "logprob": 0.0
+    },
+    {
+      "text": " ",
+      "start": 17.3,
+      "end": 17.4,
+      "type": "spacing",
+      "logprob": 0.0
+    },
+    {
+      "text": "implantable",
+      "start": 17.4,
+      "end": 18.1,
+      "type": "word",
+      "logprob": 0.0
+    },
+    {
+      "text": " ",
+      "start": 18.1,
+      "end": 18.22,
+      "type": "spacing",
+      "logprob": 0.0
+    },
+    {
+      "text": "pacing",
+      "start": 18.22,
+      "end": 18.76,
+      "type": "word",
+      "logprob": 0.0
+    },
+    {
+      "text": " ",
+      "start": 18.76,
+      "end": 19.12,
+      "type": "spacing",
+      "logprob": 0.0
+    },
+    {
+      "text": "in",
+      "start": 19.12,
+      "end": 19.2,
+      "type": "word",
+      "logprob": 0.0
+    },
+    {
+      "text": " ",
+      "start": 19.2,
+      "end": 19.26,
+      "type": "spacing",
+      "logprob": 0.0
+    },
+    {
+      "text": "1960,",
+      "start": 19.26,
+      "end": 20.3,
+      "type": "word",
+      "logprob": -0.01
+    },
+    {
+      "text": " ",
+      "start": 20.3,
+      "end": 20.98,
+      "type": "spacing",
+      "logprob": 0.0
+    },
+    {
+      "text": "proving",
+      "start": 20.98,
+      "end": 21.28,
+      "type": "word",
+      "logprob": 0.0
+    },
+    {
+      "text": " ",
+      "start": 21.28,
+      "end": 21.34,
+      "type": "spacing",
+      "logprob": 0.0
+    },
+    {
+      "text": "once",
+      "start": 21.34,
+      "end": 21.54,
+      "type": "word",
+      "logprob": 0.0
+    },
+    {
+      "text": " ",
+      "start": 21.54,
+      "end": 21.6,
+      "type": "spacing",
+      "logprob": 0.0
+    },
+    {
+      "text": "again",
+      "start": 21.6,
+      "end": 22.0,
+      "type": "word",
+      "logprob": 0.0
+    },
+    {
+      "text": " ",
+      "start": 22.0,
+      "end": 22.1,
+      "type": "spacing",
+      "logprob": 0.0
+    },
+    {
+      "text": "how",
+      "start": 22.1,
+      "end": 22.42,
+      "type": "word",
+      "logprob": 0.0
+    }
+  ],
+  "transcription_id": "RWvT7dpKap3aWbehnEuM",
+  "audio_duration_secs": 22.56
+}

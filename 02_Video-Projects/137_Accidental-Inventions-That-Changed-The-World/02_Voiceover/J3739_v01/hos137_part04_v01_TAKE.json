@@ -1,0 +1,211 @@
+{
+  "stem": "hos137_part04_v01",
+  "channel": "hos",
+  "voice_preset": "long",
+  "voice": "Ben Orbit Narrator",
+  "voice_id": "kDch6ACCIpqgQ0NsU9kk",
+  "model_id": "eleven_v3",
+  "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.78,
+    "style": 0.3,
+    "speed": 0.98,
+    "use_speaker_boost": true
+  },
+  "settings_sent": {
+    "stability": 0.5,
+    "similarity_boost": 0.78,
+    "style": 0.3,
+    "speed": 0.98,
+    "use_speaker_boost": true
+  },
+  "settings_applied": {
+    "stability": 0.5
+  },
+  "api_calls": [
+    {
+      "settings_sent": {
+        "stability": 0.5,
+        "similarity_boost": 0.78,
+        "style": 0.3,
+        "speed": 0.98,
+        "use_speaker_boost": true
+      },
+      "history_item_id": "AuJDv8dTwSZD1XoNwpE6",
+      "request_id": "o4WBdyR8oxyqqac6gJsg",
+      "character_cost_header": "693",
+      "applied_settings": {
+        "stability": 0.5
+      },
+      "history_char_delta": 693,
+      "history_model_id": "eleven_v3",
+      "history_record": {
+        "history_item_id": "AuJDv8dTwSZD1XoNwpE6",
+        "request_id": "o4WBdyR8oxyqqac6gJsg",
+        "model_id": "eleven_v3",
+        "output_format": "mp3_44100_128",
+        "settings": {
+          "stability": 0.5
+        },
+        "character_count_change": 693
+      },
+      "text_sha256": "e334115928793731e8bd61c22cf4e307efb2646deb52dc1f8d02d19691ed2917"
+    }
+  ],
+  "orders": [
+    "J3739 / J3687 desk 7157581751"
+  ],
+  "retake_of": null,
+  "chapters": [
+    {
+      "title": "open",
+      "chars": 1576,
+      "duration_s": 124.0
+    }
+  ],
+  "gap_s": 0.7,
+  "spoken_chars": 1576,
+  "words": 234,
+  "duration_s": 124.0,
+  "loudness": {
+    "lufs_integrated": -20.5,
+    "mean_volume_db": -23.6,
+    "max_volume_db": -4.0
+  },
+  "sha256_mp3": "76459f9e292a54c4f0271763a00e95d9c12ac009fc90d37965f1d3f446fed109",
+  "scribe": {
+    "transcript": "On the 3rd of September 1928, Scottish bacteriologist Alexander Fleming returned from holiday to his untidy laboratory at St. Mary's Hospital in London. Sorting culture plates of Staphylococcus bacteria, he spotted one open dish contaminated by a speck of blue-green Penicillium mold. Around the mold stretched a clear halo where every nearby bacterium had dissolved. Instead of binning it, Fleming tested its antibacterial juice, named it penicillin, and published his paper in the British Journal of Experimental Pathology in June 1929. However, popular legends skip what happened next. Fleming could not purify or stabilize penicillin in bulk. For over a decade, his paper gathered dust. Then, at Oxford's Sir William Dunn School of Pathology, pathologist Howard Florey, biochemist Ernst Chain, and biologist Norman Heatley tackled the chemistry. Heatley invented a back-extraction method to harvest pure penicillin. On Saturday, the 25th of May 1940, Florey injected eight mice with lethal streptococci and treated just four. By morning, all four untreated mice died, while all four treated mice survived. Published in The Lancet in August 1940, followed by Oxford human trials beginning with an injured Oxford policeman in 1941, their laboratory proof launched the antibiotic era and earned Fleming, Florey, and Chain the 1945 Nobel Prize. So far, every breakthrough saved human lives. How did our final laboratory mistake end up stuck quietly to the edge of your desk?",
+    "script_words": 240,
+    "scribe_words": 229,
+    "match_rate_pct": 90.83,
+    "exact_match": false,
+    "mismatches": [
+      {
+        "op": "replace",
+        "script": [
+          "third"
+        ],
+        "scribe": [
+          "3rd"
+        ]
+      },
+      {
+        "op": "replace",
+        "script": [
+          "nineteen",
+          "twenty",
+          "eight"
+        ],
+        "scribe": [
+          "1928"
+        ]
+      },
+      {
+        "op": "replace",
+        "script": [
+          "mould"
+        ],
+        "scribe": [
+          "mold"
+        ]
+      },
+      {
+        "op": "replace",
+        "script": [
+          "mould"
+        ],
+        "scribe": [
+          "mold"
+        ]
+      },
+      {
+        "op": "replace",
+        "script": [
+          "nineteen",
+          "twenty",
+          "nine"
+        ],
+        "scribe": [
+          "1929"
+        ]
+      },
+      {
+        "op": "replace",
+        "script": [
+          "stabilise"
+        ],
+        "scribe": [
+          "stabilize"
+        ]
+      },
+      {
+        "op": "replace",
+        "script": [
+          "twenty",
+          "fifth"
+        ],
+        "scribe": [
+          "25th"
+        ]
+      },
+      {
+        "op": "replace",
+        "script": [
+          "nineteen",
+          "forty"
+        ],
+        "scribe": [
+          "1940"
+        ]
+      },
+      {
+        "op": "replace",
+        "script": [
+          "nineteen",
+          "forty"
+        ],
+        "scribe": [
+          "1940"
+        ]
+      },
+      {
+        "op": "replace",
+        "script": [
+          "nineteen",
+          "forty",
+          "one"
+        ],
+        "scribe": [
+          "1941"
+        ]
+      },
+      {
+        "op": "replace",
+        "script": [
+          "nineteen",
+          "forty",
+          "five"
+        ],
+        "scribe": [
+          "1945"
+        ]
+      }
+    ]
+  },
+  "vo_check": "REVIEW",
+  "credits": {
+    "before": {
+      "used": 70773,
+      "limit": 128179,
+      "remaining": 57406
+    },
+    "after": {
+      "used": 71497,
+      "limit": 128179,
+      "remaining": 56682
+    },
+    "counter_delta": 724
+  },
+  "text": "On the third of September, nineteen twenty-eight, Scottish bacteriologist Alexander Fleming returned from holiday to his untidy laboratory at St Mary's Hospital in London.\n\nSorting culture plates of Staphylococcus bacteria, he spotted one open dish contaminated by a speck of blue-green Penicillium mould. Around the mould stretched a clear halo where every nearby bacterium had dissolved.\n\nInstead of binning it, Fleming tested its antibacterial juice, named it penicillin, and published his paper in the British Journal of Experimental Pathology in June nineteen twenty-nine.\n\nHowever, popular legends skip what happened next: Fleming could not purify or stabilise penicillin in bulk. For over a decade, his paper gathered dust.\n\nThen, at Oxford's Sir William Dunn School of Pathology, pathologist Howard Florey, biochemist Ernst Chain, and biologist Norman Heatley tackled the chemistry.\n\nHeatley invented a back-extraction method to harvest pure penicillin. On Saturday the twenty-fifth of May, nineteen forty, Florey injected eight mice with lethal streptococci and treated just four. By morning, all four untreated mice died — while all four treated mice survived.\n\nPublished in The Lancet in August nineteen forty, followed by Oxford human trials beginning with an injured Oxford policeman in nineteen forty-one, their laboratory proof launched the antibiotic era and earned Fleming, Florey, and Chain the nineteen forty-five Nobel Prize.\n\nSo far, every breakthrough saved human lives. How did our final laboratory mistake end up stuck quietly to the edge of your desk?",
+  "made_at": "2026-12-11T23:52:58+0000"
+}
