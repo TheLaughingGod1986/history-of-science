@@ -1,0 +1,511 @@
+{
+ "job": "J5640",
+ "purpose": "J5624 FIX item 2: immutable evidence linking each Short's master SHA-256, cut list and word list to the pauses/holds asserted. Gaps are measured word-list timings, not listened silence.",
+ "studio_snapshot": {
+  "repo": "orbit-with-ben",
+  "commit": "b1602491e85aac8350d12a1dd37bbe7f2099a92f",
+  "path": "05_Analytics/hos/studio_ctr.json",
+  "readAt": "2026-12-12T17:12:08Z",
+  "period": "lifetime"
+ },
+ "nas_root": "studio-live/History Of Science/02_Video-Projects/",
+ "shorts": {
+  "9ETHUOUH5-A": {
+   "files": {
+    "m": {
+     "path": "009_The-Falling-Moon-Gravity/10_Shorts/J2171/short_B/hos_009_short_B_v01.mp4",
+     "sha256": "e6e5ae3ff3be4856cc0a45af78f17f6b410974784a67fd3e6bba8222bc48037a",
+     "bytes": 10725616
+    },
+    "meta": {
+     "path": "009_The-Falling-Moon-Gravity/10_Shorts/J2171/short_B/hos_009_short_B_v01_meta.json",
+     "sha256": "8b6b855bc6214efd59552ccc1c5c8b63b081fb06054a0ed79c820ce28f2f813a",
+     "bytes": 11686
+    }
+   },
+   "word_source": "meta.captions",
+   "meta_master_sha256_matches": true,
+   "first_word_onset_s": 0.06,
+   "measured_word_gaps_0_6p5s_ge_0p30": [
+    {
+     "gap_s": 0.86,
+     "from_s": 2.82,
+     "to_s": 3.68,
+     "after": "metres.",
+     "before": "An"
+    }
+   ],
+   "max_measured_gap_0_6p5s": 0.86,
+   "cuts_source": "meta.cuts",
+   "holds": [
+    {
+     "row": "S01",
+     "t0": 0.0,
+     "t1": 2.82,
+     "hold_s": 2.82
+    },
+    {
+     "row": "S02",
+     "t0": 2.82,
+     "t1": 5.56,
+     "hold_s": 2.74
+    },
+    {
+     "row": "S03",
+     "t0": 5.56,
+     "t1": 8.42,
+     "hold_s": 2.86
+    },
+    {
+     "row": "S04",
+     "t0": 8.42,
+     "t1": 11.44,
+     "hold_s": 3.02
+    },
+    {
+     "row": "S05",
+     "t0": 11.44,
+     "t1": 14.5,
+     "hold_s": 3.06
+    },
+    {
+     "row": "S06",
+     "t0": 14.5,
+     "t1": 17.65,
+     "hold_s": 3.15
+    },
+    {
+     "row": "S07",
+     "t0": 17.65,
+     "t1": 20.82,
+     "hold_s": 3.17
+    },
+    {
+     "row": "S08",
+     "t0": 20.82,
+     "t1": 24.48,
+     "hold_s": 3.66
+    },
+    {
+     "row": "loop_tail",
+     "t0": 24.48,
+     "t1": 25.48,
+     "hold_s": 1.0
+    }
+   ],
+   "max_hold_s": 3.66,
+   "hook_caption": {
+    "text": "1 MINUTE = 1 SECOND",
+    "start_s": 0.0,
+    "end_s": 2.0
+   },
+   "upload_link_refs": [
+    "00_Brand/Channel-Setup/social/UPLOADS.json",
+    "02_Video-Projects/009_The-Falling-Moon-Gravity/10_Shorts/11_Upload-Package/short_B/PACKAGE_MANIFEST.json",
+    "02_Video-Projects/009_The-Falling-Moon-Gravity/11_Upload-Package/DELIVERY_RECEIPTS_J3501.json",
+    "02_Video-Projects/009_The-Falling-Moon-Gravity/production-status.md"
+   ],
+   "upload_link_ref_commit": "a85d460e50e23295cba9e153188b68dadca56773"
+  },
+  "OhdDVA9kWBk": {
+   "files": {
+    "m": {
+     "path": "009_The-Falling-Moon-Gravity/10_Shorts/J2171/short_A/hos_009_short_A_v01.mp4",
+     "sha256": "43dbeb3ae42ed682814af56cec2bde0a3626a758c949174145af2db243278332",
+     "bytes": 11851675
+    },
+    "meta": {
+     "path": "009_The-Falling-Moon-Gravity/10_Shorts/J2171/short_A/hos_009_short_A_v01_meta.json",
+     "sha256": "93c2d42f9e1bfb259043c2dab6aee82de1365422ab4888e00be37b4e90cb2c93",
+     "bytes": 11880
+    }
+   },
+   "word_source": "meta.captions",
+   "meta_master_sha256_matches": true,
+   "first_word_onset_s": 0.12,
+   "measured_word_gaps_0_6p5s_ge_0p30": [
+    {
+     "gap_s": 0.82,
+     "from_s": 2.8,
+     "to_s": 3.62,
+     "after": "now.",
+     "before": "Every"
+    }
+   ],
+   "max_measured_gap_0_6p5s": 0.82,
+   "cuts_source": "meta.cuts",
+   "holds": [
+    {
+     "row": "S01",
+     "t0": 0.0,
+     "t1": 2.8,
+     "hold_s": 2.8
+    },
+    {
+     "row": "S02",
+     "t0": 2.8,
+     "t1": 5.74,
+     "hold_s": 2.94
+    },
+    {
+     "row": "S03",
+     "t0": 5.74,
+     "t1": 8.98,
+     "hold_s": 3.24
+    },
+    {
+     "row": "S04",
+     "t0": 8.98,
+     "t1": 12.14,
+     "hold_s": 3.16
+    },
+    {
+     "row": "S05",
+     "t0": 12.14,
+     "t1": 15.42,
+     "hold_s": 3.28
+    },
+    {
+     "row": "S06",
+     "t0": 15.42,
+     "t1": 18.62,
+     "hold_s": 3.2
+    },
+    {
+     "row": "S07",
+     "t0": 18.62,
+     "t1": 21.28,
+     "hold_s": 2.66
+    },
+    {
+     "row": "S08",
+     "t0": 21.28,
+     "t1": 24.32,
+     "hold_s": 3.04
+    },
+    {
+     "row": "loop_tail",
+     "t0": 24.32,
+     "t1": 25.32,
+     "hold_s": 1.0
+    }
+   ],
+   "max_hold_s": 3.28,
+   "hook_caption": {
+    "text": "IT'S FALLING",
+    "start_s": 0.0,
+    "end_s": 2.0
+   },
+   "upload_link_refs": [
+    "02_Video-Projects/009_The-Falling-Moon-Gravity/10_Shorts/11_Upload-Package/short_A/PACKAGE_MANIFEST.json",
+    "02_Video-Projects/009_The-Falling-Moon-Gravity/11_Upload-Package/DELIVERY_RECEIPTS_J3501.json",
+    "02_Video-Projects/009_The-Falling-Moon-Gravity/production-status.md"
+   ],
+   "upload_link_ref_commit": "a85d460e50e23295cba9e153188b68dadca56773"
+  },
+  "3QEIJ2I8q9s": {
+   "files": {
+    "m": {
+     "path": "009_The-Falling-Moon-Gravity/10_Shorts/J3871/v06/hos_009_s03_apple_head_v06.mp4",
+     "sha256": "360e8e7ffc3b0966a35ebe147f347c225c3ab6b9c4bf66a6e3c5a3af0c881c44",
+     "bytes": 8277069
+    },
+    "words": {
+     "path": "009_The-Falling-Moon-Gravity/10_Shorts/J3871/v06/words.json",
+     "sha256": "4fe2456a14bff39ca1a3ec406ba993e2fb8b12d59abbec1bfd0b36f8c3bb73b8",
+     "bytes": 3904
+    },
+    "cuts": {
+     "path": "009_The-Falling-Moon-Gravity/10_Shorts/J3871/v06/cuts.json",
+     "sha256": "9ac4042fadf917395e7814c0e45a588257b05089998425237a31034a1e92cdaa",
+     "bytes": 2710
+    }
+   },
+   "word_source": "words",
+   "first_word_onset_s": 0.06,
+   "measured_word_gaps_0_6p5s_ge_0p30": [
+    {
+     "gap_s": 0.38,
+     "from_s": 1.62,
+     "to_s": 2.0,
+     "after": "head.",
+     "before": "That"
+    },
+    {
+     "gap_s": 0.6,
+     "from_s": 3.24,
+     "to_s": 3.84,
+     "after": "later,",
+     "before": "but"
+    },
+    {
+     "gap_s": 0.33,
+     "from_s": 4.84,
+     "to_s": 5.17,
+     "after": "wonder.",
+     "before": "Many"
+    }
+   ],
+   "max_measured_gap_0_6p5s": 0.6,
+   "cuts_source": "cuts",
+   "holds": [
+    {
+     "row": "apple_1",
+     "t0": 0,
+     "t1": 0.8,
+     "hold_s": 0.8
+    },
+    {
+     "row": "apple_2",
+     "t0": 0.8,
+     "t1": 8.24,
+     "hold_s": 7.44
+    },
+    {
+     "row": "apple_4",
+     "t0": 8.24,
+     "t1": 16.2,
+     "hold_s": 7.96
+    },
+    {
+     "row": "apple_6",
+     "t0": 16.2,
+     "t1": 17.1,
+     "hold_s": 0.9
+    }
+   ],
+   "max_hold_s": 7.96,
+   "upload_link_refs": [
+    "00_Brand/Channel-Setup/social/UPLOADS.json",
+    "02_Video-Projects/009_The-Falling-Moon-Gravity/10_Shorts/11_Upload-Package/s03_apple_head_v06/PACKAGE_MANIFEST.json",
+    "02_Video-Projects/009_The-Falling-Moon-Gravity/10_Shorts/11_Upload-Package/s03_apple_head_v06/PACKAGE_UPLOAD_RESULT_2026-12-01T09-34-04-120Z.json"
+   ],
+   "upload_link_ref_commit": "a85d460e50e23295cba9e153188b68dadca56773"
+  },
+  "zNcWUK-9SzU": {
+   "files": {
+    "m": {
+     "path": "008_Lightning-Franklin/10_Shorts/J4911/bells_v04/hos_008_s05_franklins_bells_v04.mp4",
+     "sha256": "81d36f510aae740b0265ffb24e6d3f854667a25f35ba1efb2ec79b52bc00ebd9",
+     "bytes": 8025750
+    },
+    "meta": {
+     "path": "008_Lightning-Franklin/10_Shorts/J4911/bells_v04/hos_008_s05_franklins_bells_v04_meta.json",
+     "sha256": "24c2723bd5cdd4f8ad9e75c8982898d40f5d839dc0192e755da43a508ec6fbd6",
+     "bytes": 7054
+    },
+    "words": {
+     "path": "008_Lightning-Franklin/10_Shorts/J4911/bells_v04/qa/words.json",
+     "sha256": "5859f97fe9d2d6214512c88719f225f80de6e88408a5acc37d22c1253b08ae97",
+     "bytes": 3453
+    },
+    "cuts": {
+     "path": "008_Lightning-Franklin/10_Shorts/J4911/bells_v04/qa/cuts.json",
+     "sha256": "4977d3388078de20dd49f962a81898cff1450fc5b3364e87bf492b884dcb5bed",
+     "bytes": 3416
+    }
+   },
+   "word_source": "words",
+   "first_word_onset_s": 0.05,
+   "measured_word_gaps_0_6p5s_ge_0p30": [
+    {
+     "gap_s": 0.34,
+     "from_s": 2.03,
+     "to_s": 2.37,
+     "after": "fifty-two,",
+     "before": "Franklin"
+    },
+    {
+     "gap_s": 0.353,
+     "from_s": 5.27,
+     "to_s": 5.623,
+     "after": "house.",
+     "before": "He"
+    }
+   ],
+   "max_measured_gap_0_6p5s": 0.353,
+   "cuts_source": "cuts",
+   "holds": [
+    {
+     "row": "bells_1",
+     "t0": 0.0,
+     "t1": 2.2,
+     "hold_s": 2.2
+    },
+    {
+     "row": "bells_2",
+     "t0": 2.2,
+     "t1": 5.467,
+     "hold_s": 3.267
+    },
+    {
+     "row": "bells_3",
+     "t0": 5.467,
+     "t1": 10.233,
+     "hold_s": 4.766
+    },
+    {
+     "row": "bells_4",
+     "t0": 10.233,
+     "t1": 13.133,
+     "hold_s": 2.9
+    },
+    {
+     "row": "bells_5",
+     "t0": 13.133,
+     "t1": 15.133,
+     "hold_s": 2.0
+    },
+    {
+     "row": "bells_6",
+     "t0": 15.133,
+     "t1": 16.033,
+     "hold_s": 0.9
+    }
+   ],
+   "max_hold_s": 4.766,
+   "upload_link_refs": [
+    "00_Brand/Channel-Setup/social/UPLOADS.json",
+    "02_Video-Projects/008_Lightning-Franklin/10_Shorts/11_Upload-Package/s05_franklins_bells_v04/PACKAGE_MANIFEST.json",
+    "02_Video-Projects/008_Lightning-Franklin/10_Shorts/SHORTS_RELEASE.json"
+   ],
+   "upload_link_ref_commit": "a85d460e50e23295cba9e153188b68dadca56773"
+  },
+  "4sYTV_rQcqs": {
+   "files": {
+    "m": {
+     "path": "008_Lightning-Franklin/10_Shorts/hos_008_short_C_v07.mp4",
+     "sha256": "a3404a314a444a0fd987ca648c28425be8afb768f83748ee64e553951c8f06a8",
+     "bytes": 15851660
+    },
+    "meta": {
+     "path": "008_Lightning-Franklin/10_Shorts/hos_008_short_C_v07_meta.json",
+     "sha256": "0d8af857b290536bac1de2db362828f8901153d0517c25db3794f2b0579848b0",
+     "bytes": 4695
+    },
+    "words": {
+     "path": "008_Lightning-Franklin/10_Shorts/hos_008_short_C_v07_words.json",
+     "sha256": "f9245934a92928799e966a8d20c3f97dc398e84cdb4715b3a04eefabd6bea5a0",
+     "bytes": 4226
+    }
+   },
+   "word_source": "words",
+   "first_word_onset_s": 0.033,
+   "measured_word_gaps_0_6p5s_ge_0p30": [
+    {
+     "gap_s": 0.6,
+     "from_s": 4.76,
+     "to_s": 5.36,
+     "after": "ground.",
+     "before": "A"
+    }
+   ],
+   "max_measured_gap_0_6p5s": 0.6,
+   "cuts_source": null,
+   "holds": [],
+   "max_hold_s": null,
+   "hook_caption": {
+    "text": "FRANKLIN'S ROD",
+    "start_s": 0.0,
+    "end_s": 2.022
+   },
+   "upload_link_refs": [
+    "02_Video-Projects/008_Lightning-Franklin/10_Shorts/11_Upload-Package/short_c_v07/PACKAGE_MANIFEST.json",
+    "02_Video-Projects/008_Lightning-Franklin/10_Shorts/11_Upload-Package/short_c_v07/PACKAGE_UPLOAD_RESULT_2026-11-24T19-51-04-646Z.json",
+    "02_Video-Projects/008_Lightning-Franklin/10_Shorts/SHORTS_RELEASE.json",
+    "02_Video-Projects/008_Lightning-Franklin/production-status.md"
+   ],
+   "upload_link_ref_commit": "a85d460e50e23295cba9e153188b68dadca56773"
+  },
+  "f_-BsKZf8X0": {
+   "files": {
+    "m": {
+     "path": "008_Lightning-Franklin/10_Shorts/J3763/hos_008_s04_no_patent_v01.mp4",
+     "sha256": "e162a0fbe05e519ae822aededabf62172396594d4f564081d539db724f03809c",
+     "bytes": 8843376
+    },
+    "meta": {
+     "path": "008_Lightning-Franklin/10_Shorts/J3763/hos_008_s04_no_patent_v01_meta.json",
+     "sha256": "bca98696c92272329d38b15c994d30c22d8072972e633d2f3d88cb3787e3d01d",
+     "bytes": 7166
+    },
+    "words": {
+     "path": "008_Lightning-Franklin/10_Shorts/J3763/hos_008_s04_no_patent_v01_words.json",
+     "sha256": "59ead4dc97fb0414ef00aaf4c75c2c456c15b92d2fed08d30463235267cf149a",
+     "bytes": 2799
+    }
+   },
+   "word_source": "words",
+   "first_word_onset_s": 0.06,
+   "measured_word_gaps_0_6p5s_ge_0p30": [
+    {
+     "gap_s": 0.44,
+     "from_s": 2.32,
+     "to_s": 2.76,
+     "after": "rod.",
+     "before": "He"
+    },
+    {
+     "gap_s": 0.58,
+     "from_s": 4.24,
+     "to_s": 4.82,
+     "after": "it.",
+     "before": "Within"
+    },
+    {
+     "gap_s": 0.38,
+     "from_s": 5.84,
+     "to_s": 6.22,
+     "after": "years,",
+     "before": "rods"
+    }
+   ],
+   "max_measured_gap_0_6p5s": 0.58,
+   "cuts_source": null,
+   "holds": [],
+   "max_hold_s": null,
+   "upload_link_refs": [
+    "00_Brand/Channel-Setup/audits/live_fixes/2026-11-27_J3880.md",
+    "02_Video-Projects/008_Lightning-Franklin/10_Shorts/11_Upload-Package/s04_no_patent_v01/COVER_ARCHIVE_RECEIPT_J3814.json",
+    "02_Video-Projects/008_Lightning-Franklin/10_Shorts/11_Upload-Package/s04_no_patent_v01/PACKAGE_MANIFEST.json",
+    "02_Video-Projects/008_Lightning-Franklin/10_Shorts/11_Upload-Package/s04_no_patent_v01/PACKAGE_UPLOAD_RESULT_2026-11-26T21-50-32-757Z.json"
+   ],
+   "upload_link_ref_commit": "a85d460e50e23295cba9e153188b68dadca56773"
+  }
+ },
+ "eligibility_011": {
+  "read_at": "2026-12-12",
+  "nas_10_Shorts_top_level": [
+   "SHORTS_SCRIPTS_v02.md",
+   "VO_v01"
+  ],
+  "finding": "Only scripts and VO_v01 exist under 011 10_Shorts: no cut list, render or upload for S01/S02, so both are unbuilt and eligible for a prospective design. The locked script SHORTS_SCRIPTS_v03.md is in the HOS repo (origin/main); the NAS copy of 10_Shorts holds v02 only.",
+  "files": {
+   "VO_v01/S01_locked.txt": {
+    "path": "011_Surgery-Before-Anaesthesia/10_Shorts/VO_v01/S01_locked.txt",
+    "sha256": "bf1731aeaac42dbbaa029dbfe8717fe48b9d601f6d66359d1a539918ab6396ec",
+    "bytes": 229
+   },
+   "VO_v01/S02_locked.txt": {
+    "path": "011_Surgery-Before-Anaesthesia/10_Shorts/VO_v01/S02_locked.txt",
+    "sha256": "25dd380d5d0df984f7d455007e85644899e343e2255a1ae89d5e44fbcd7b1786",
+    "bytes": 247
+   },
+   "VO_v01/hos_011_s01_vo_v01.wav": {
+    "path": "011_Surgery-Before-Anaesthesia/10_Shorts/VO_v01/hos_011_s01_vo_v01.wav",
+    "sha256": "31ed3f126547ad9754aa603af6e0c80305bc26e6cc14f9a0d4607f41878f07c4",
+    "bytes": 3164238
+   },
+   "VO_v01/hos_011_s02_vo_v01.wav": {
+    "path": "011_Surgery-Before-Anaesthesia/10_Shorts/VO_v01/hos_011_s02_vo_v01.wav",
+    "sha256": "1bb8a0e4015b087458337077070d2db900c7fab1b46f1c8f7a26a8a81b05641a",
+    "bytes": 3502158
+   },
+   "VO_v01/MANIFEST.json": {
+    "path": "011_Surgery-Before-Anaesthesia/10_Shorts/VO_v01/MANIFEST.json",
+    "sha256": "0a5048131e579a36a17c7c288e70faa35ecd91afb56841793b73827b42d16cef",
+    "bytes": 1583
+   }
+  }
+ }
+}
