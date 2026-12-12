@@ -327,3 +327,24 @@ Script score: 91.1/100 · PASS
 -- gate:episode: PASS
 ALL CHECKS PASS
 ```
+
+
+## J5663 — opening repair commissioned, 12 December 2026
+
+Codex acting Chief: the existing opening is not accepted against the question-by-8s and promise-by-15s milestones. Commission a versioned replacement Part 01 through script, Gemini facts, Chief lock, guarded fresh VO, independent VO review and picture/cue retime; see `07_Edit-Project/J5663_opening_decision_v01/DECISION.md`. Preserve the original WAV and all downstream audio samples, J2659 sources and original media. No film-stage PASS, spending, generation or schedule change. J4643 stays held until independent acceptance of the complete repaired set; J4644 remains after J4643.
+
+Documentation validation (not production gate):
+
+```text
+-- durable desk handoffs: PASS
+-- email ratchet: PASS
+-- no media: PASS
+-- status board in sync: PASS
+-- ElevenLabs guard tests: PASS
+-- vo_check word tests: PASS
+-- atempo check tests: PASS
+-- voice speed (atempo <= 1.06): PASS
+-- contract tests: PASS
+-- package-lint: PASS
+ALL CHECKS PASS
+```
