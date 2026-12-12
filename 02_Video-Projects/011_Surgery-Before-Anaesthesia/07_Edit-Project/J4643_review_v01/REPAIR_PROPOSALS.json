@@ -1,0 +1,67 @@
+{
+  "status": "PROPOSALS_FOR_CHIEF_NOT_AUTHORIZED",
+  "job": "J4643",
+  "no_generation_authorized": true,
+  "rows": [
+    {
+      "row_id": "P1:04a",
+      "source_sha256": "7df2eb61ab842fcb9f118d1f78d8bb39cbb150d8ae8e8f311690bbc8295b66fd",
+      "used_window": [
+        0.0,
+        3.98
+      ],
+      "finding": "FIX: adjacent native frames at 2.000 and 2.041667 s show abrupt reframing from dome/skylight to benches; used-window discontinuity, mean-luma jump 21.6077.",
+      "requested_action": "Chief to scope one bounded repair; preserve locked narration and row boundaries; no paint patch, freeze, speed change or automatic retake."
+    },
+    {
+      "row_id": "P1:05b",
+      "source_sha256": "ec0a1118846ab55126ca56aae3602ad07f9af410b65e69ca68fa33635c8c5582",
+      "used_window": [
+        0.0,
+        4.7
+      ],
+      "finding": "FIX: foreground bottle at right carries generated pseudo-writing in full-resolution midpoint (2.35 s); conspicuous white vapour merits Chief science/style check too.",
+      "requested_action": "Chief to scope one bounded repair; preserve locked narration and row boundaries; no paint patch, freeze, speed change or automatic retake."
+    },
+    {
+      "row_id": "P1:06a",
+      "source_sha256": "f6a05104ae65ed7529b27ea9a0ebde03dfb30d46fe6609105815f849fe4b299a",
+      "used_window": [
+        0.0,
+        6.9
+      ],
+      "finding": "FIX: wax-sealed petitions and scroll carry prominent generated pseudo-writing throughout sampled used window; midpoint 3.45 s confirms dense text-like lines.",
+      "requested_action": "Chief to scope one bounded repair; preserve locked narration and row boundaries; no paint patch, freeze, speed change or automatic retake."
+    },
+    {
+      "row_id": "P1:09a",
+      "source_sha256": "437dcae826b2d7746dc8634f8ce15d00f06db9ee7fe9165370722bc86fe40b3c",
+      "used_window": [
+        0.0,
+        6.2
+      ],
+      "finding": "FIX: generated handwriting on open notebook at right, visible in full-resolution midpoint 3.10 s; preserve watch-close action in a text-free revision.",
+      "requested_action": "Chief to scope one bounded repair; preserve locked narration and row boundaries; no paint patch, freeze, speed change or automatic retake."
+    },
+    {
+      "row_id": "P1:09c",
+      "source_sha256": "97064b912a53b9a36e0f33c12cfba7219c75d1aa59ece701ae38ac5e16dffebd",
+      "used_window": [
+        0.0,
+        5.12
+      ],
+      "finding": "FIX: open chemistry book has generated diagram annotations/pseudo-writing; midpoint 2.56 s and sampled page turns show it clearly. Use blank/diagram-only pages, with any factual wording added in edit.",
+      "requested_action": "Chief to scope one bounded repair; preserve locked narration and row boundaries; no paint patch, freeze, speed change or automatic retake."
+    },
+    {
+      "row_id": "P4:05a",
+      "source_sha256": "300604462961774bb585c5f93318a268992d1bea7fcd75e19ac1c4aaedc8b1cd",
+      "used_window": [
+        0.0,
+        5.0
+      ],
+      "finding": "FIX (targeted frames only, full row review still outstanding): at 3.208333 to 3.250 s subject scale and desk composition jump abruptly; mean-luma jump 11.194. Generated document writing also visible.",
+      "requested_action": "Chief to scope one bounded repair; preserve locked narration and row boundaries; no paint patch, freeze, speed change or automatic retake."
+    }
+  ]
+}
