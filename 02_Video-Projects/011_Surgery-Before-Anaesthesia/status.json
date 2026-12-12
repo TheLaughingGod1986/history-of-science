@@ -1,6 +1,6 @@
 {
   "film": "011",
-  "title": "Anesthesia: The Day Surgery Stopped Hurting",
+  "title": "The Dentist Who Proved Anesthesia After Students Called It a Fake",
   "air": "2026-12-17",
   "ready_by": "2026-12-06",
   "summary": "Slotted Thu 17 Dec 2026 18:00 London (Ben watch Mon 14 Dec; unified J3734 line-up, 25 Nov; promoted into active HOS WIP). Script v02, facts, quote check, and long VO locked (532.720 s, 0 new long VO credits needed). Mechanical picture plan v03 accepted (J2659) and all 26 free rows + timing rough v11 built (J2563, PR #650). No capability hold. Next: \u00a30 Flow pass-1 price pass (66 plates), P5:16b reuse fix, and guarded runner build, plus 16-19s Shorts scripts v03 & thumb brief.",
@@ -21,8 +21,8 @@
       "state": "done",
       "due": "2026-11-12",
       "owner": "Claude",
-      "note": "PACKAGE_MANIFEST.json, Descriptions, Tags, and neighbour/search evidence pass lint:package (schedule updated to Thu 17 Dec 2026 in J3734).",
-      "since": "2026-11-05"
+      "note": "PACKAGE_MANIFEST.json updated 11 Dec 2026 (J5435, Breakout Test 4) to human-story title 'The Dentist Who Proved Anesthesia After Students Called It a Fake' and Descriptions/surgery_long_description_v02.txt (line 1 keeps 'first anesthesia' and 'surgery before anesthesia'); Tags and neighbour/search evidence pass lint:package (schedule Thu 17 Dec 2026, fallback Thu 24 Dec). vidIQ title score (old vs new, <=10 cr) pending Claude cloud (0/10 cr spent on macbook-2).",
+      "since": "2026-12-11"
     },
     "vo": {
       "state": "done",

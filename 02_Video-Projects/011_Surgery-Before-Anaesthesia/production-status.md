@@ -327,3 +327,26 @@ Script score: 91.1/100 · PASS
 -- gate:episode: PASS
 ALL CHECKS PASS
 ```
+
+
+## J5435 — 11 December 2026: Breakout Test 4 human-story title and description line 1
+
+Updated the 011 upload package under Ben's 10 Dec 2026 breakout test plan (`orbit-with-ben` `05_Analytics/tests/BREAKOUT_TESTS_2026-12.md`, Test 4; airs Thu 17 Dec 2026 18:00 London, fallback Thu 24 Dec; no change to any live video):
+
+- **New Test 4 title (65 chars):** *The Dentist Who Proved Anesthesia After Students Called It a Fake* (replaces J0180 title *Anesthesia: The Day Surgery Stopped Hurting* as the single Test 4 launch title so the 48 h read is not split; grounded in locked `01_Script/surgery_script_master_v02.md` lines 13, 74, 76–80, 101 and `01_Script/SOURCES_v01.md` rows 6, 7, 13; holds neighbour phrase `anesthesia`; zero overlap with `THUMBNAIL_BRIEF_v01.md` cover text `WIDE AWAKE` / `ETHER 1846` / `TIMED BY WATCH`).
+- **Description v02 (`11_Upload-Package/Descriptions/surgery_long_description_v02.txt`):** answers the Test 4 title in line 1 while keeping the search phrases `first anesthesia` and `surgery before anesthesia` in line 1 (`v01` preserved beside it).
+- **vidIQ title score (≤10 cr cap, new vs current):** pending Claude cloud (`0/10` credits spent on `macbook-2`; vidIQ MCP connector is attached to Claude cloud only). The new title goes up anyway under Test 4.
+- **Files updated:** `11_Upload-Package/PACKAGE_MANIFEST.json`, `11_Upload-Package/Descriptions/surgery_long_description_v02.txt`, `11_Upload-Package/PRE_BUILD_VIDIQ_AUDIT.md`, `11_Upload-Package/PRODUCTION_CHECKLIST_V2.md`, `status.json`, `production-status.md`.
+
+```text
+-- durable desk handoffs: PASS
+-- email ratchet: PASS
+-- no media: PASS
+37 status files and BOARD.json are in order
+-- status board in sync: PASS
+PASS  02_Video-Projects/011_Surgery-Before-Anaesthesia/11_Upload-Package/PACKAGE_MANIFEST.json
+-- package-lint: PASS
+Script score: 91.1/100 · PASS
+-- gate:episode: PASS
+ALL CHECKS PASS
+```

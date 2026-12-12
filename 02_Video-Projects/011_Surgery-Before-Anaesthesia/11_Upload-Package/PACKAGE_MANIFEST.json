@@ -2,17 +2,16 @@
   "format": "longform",
   "video": null,
   "youtubeId": null,
-  "title": "Anesthesia: The Day Surgery Stopped Hurting",
+  "title": "The Dentist Who Proved Anesthesia After Students Called It a Fake",
   "titleVariant": "A",
-  "descriptionFile": "Descriptions/surgery_long_description_v01.txt",
+  "descriptionFile": "Descriptions/surgery_long_description_v02.txt",
   "tagsFile": "Tags/surgery_long_tags_v01.txt",
   "chaptersFile": null,
   "pinnedCommentFile": null,
   "thumbnail": null,
   "thumbnailAbc": [],
   "titleAbc": [
-    "Anesthesia: The Day Surgery Stopped Hurting",
-    "What Surgery Was Like Before Anesthesia"
+    "The Dentist Who Proved Anesthesia After Students Called It a Fake"
   ],
   "schedule": "2026-12-17T18:00:00.000Z",
   "playlistId": null,
@@ -25,7 +24,7 @@
   "affiliate": null,
   "channel": "@HistoryOfScienceYT",
   "premiere": false,
-  "note": "Scaffold (5 Nov 2026, J2239). Topic locked for Thu 10 Dec 2026 18:00 UK = 18:00 UTC (GMT) in J2231 (ready for Ben's OK Sun 6 Dec). Arm 2-way Title Test & Compare on launch ('Anesthesia: The Day Surgery Stopped Hurting' vs 'What Surgery Was Like Before Anesthesia', per J0180 spelling/title lock). Script v02 (91.1/100 PASS), J0198 Gemini facts pass (35 OK, 1 PARTIAL hedged, 0 FLAG) and J0224 Claude primary-source quote check PASS. Apply HOS-2026-11-E2 (J2204) in 0:00-0:30 at picture/edit (>=7 moving plates, sub-4.5s cuts, immediate pocket-watch/ether-globe apparatus at 0:05-0:15, first animated stopwatch DATA+SCALE at 0:25-0:32). Two Test B search-titled Shorts in 10_Shorts/SHORTS_SCRIPTS_v02.md ('How Was Surgery Done Before Anesthesia?', 'Who Invented Anesthesia?'). Nothing changed on YouTube now.",
+  "note": "Updated 11 Dec 2026 (J5435, Breakout Test 4; Ben 10 Dec 'Ok let's do some test', orbit-with-ben 05_Analytics/tests/BREAKOUT_TESTS_2026-12.md): launch title switched from J0180 lock ('Anesthesia: The Day Surgery Stopped Hurting', old T&C B 'What Surgery Was Like Before Anesthesia') to the human-story test title 'The Dentist Who Proved Anesthesia After Students Called It a Fake' (65 chars; grounded in locked script v02 lines 13, 74, 76-80, 101 and SOURCES_v01.md rows 6, 7, 13; holds neighbour phrase 'anesthesia'; zero overlap with thumbnail cover text WIDE AWAKE / ETHER 1846 / TIMED BY WATCH). Single title on launch so Test 4 is measured cleanly over 48 h (controls: HOS 008-010); 3-way thumbnail Test & Compare stands. Description updated to Descriptions/surgery_long_description_v02.txt keeping 'first anesthesia' and 'surgery before anesthesia' in line 1 (v01 preserved beside it). vidIQ title score comparison (new vs current, <=10 cr) pending Claude cloud (vidIQ MCP not attached on macbook-2; 0/10 cr spent). Target air Thu 17 Dec 2026 18:00 London (fallback Thu 24 Dec). Nothing changed on YouTube.",
   "neighbours": {
     "phrases": [
       "anesthesia",

@@ -41,11 +41,12 @@ Filled 5 Nov 2026 from public signals collected in `00_Brand/Channel-Setup/ideas
 
 | | Title | vidIQ score | Rules check | Keep? |
 |---|-------|------:|-------|-------|
-| A | Anesthesia: The Day Surgery Stopped Hurting | waived | Pass: big subject (*Anesthesia*) + concrete hook (*The Day Surgery Stopped Hurting*), 43 chars | **Main (J0180 lock)** |
-| B | What Surgery Was Like Before Anesthesia | waived | Pass: search question + neighbour phrase *surgery before anesthesia*, 39 chars | **Test & Compare (J0180 lock)** |
+| Test 4 (active) | The Dentist Who Proved Anesthesia After Students Called It a Fake | pending Claude cloud (0/10 cr used on `macbook-2`) | Pass: leads with human story from locked script v02 (lines 13, 74, 76–80, 101) & `SOURCES_v01.md` (rows 6, 7, 13); holds neighbour phrase *anesthesia*; no fear framing, no hedges; 65 chars (≤70 hard max); 0 overlap with thumb cover words | **Main (Test 4, `J5435`, 11 Dec 2026)** |
+| A (previous) | Anesthesia: The Day Surgery Stopped Hurting | pending Claude cloud (0/10 cr used on `macbook-2`) | Pass: big subject (*Anesthesia*) + concrete hook (*The Day Surgery Stopped Hurting*), 43 chars | **Superseded for Test 4 (`J0180` baseline)** |
+| B (previous) | What Surgery Was Like Before Anesthesia | waived | Pass: search question + neighbour phrase *surgery before anesthesia*, 39 chars | **Superseded for Test 4** |
 | C | How a Dentist Ended the Terror of Surgery | waived | Pass: concrete story hook, 41 chars | **Alt** |
 
-**Locked title:** J0180 Chief topic & spelling lock (6128594677); final package subject to Ben's watch.
+**Active Test 4 title (`J5435`, 11 Dec 2026):** *The Dentist Who Proved Anesthesia After Students Called It a Fake* (Ben 10 Dec breakout test plan, `orbit-with-ben` `05_Analytics/tests/BREAKOUT_TESTS_2026-12.md`, Test 4; airs Thu 17 Dec 2026 18:00 London, fallback Thu 24 Dec; final package subject to Ben's watch). Search phrases *first anesthesia* and *surgery before anesthesia* sit in description line 1 (`Descriptions/surgery_long_description_v02.txt`). vidIQ title scores for both the new Test 4 title and the previous title (*Anesthesia: The Day Surgery Stopped Hurting*, ≤10 cr cap) require Claude cloud's vidIQ MCP connector and are recorded as pending here (`0/10` cr spent on `macbook-2`). The new title goes up anyway under Test 4.
 
 ## 3b. Script reviewer
 
