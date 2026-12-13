@@ -1,0 +1,26 @@
+[
+  {
+    "time": "2026-12-13T02:41:17+00:00",
+    "script": "record_opening.py",
+    "endpoint": "/v1/text-to-speech/kDch6ACCIpqgQ0NsU9kk",
+    "chars": 1024,
+    "status": 200,
+    "left_before": 55643
+  },
+  {
+    "time": "2026-12-13T02:41:25+00:00",
+    "script": "record_opening.py",
+    "endpoint": "/v1/speech-to-text",
+    "chars": 0,
+    "status": 200,
+    "left_before": 55643
+  },
+  {
+    "time": "2026-12-13T02:42:30+00:00",
+    "script": "combine_and_check.py",
+    "endpoint": "/v1/speech-to-text",
+    "chars": 0,
+    "status": 200,
+    "left_before": 55192
+  }
+]
