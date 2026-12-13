@@ -14,7 +14,7 @@
  */
 import { spawn } from "node:child_process";
 import { createHmac } from "node:crypto";
-import { readdirSync } from "node:fs";
+import { readdirSync, readFileSync } from "node:fs";
 import http from "node:http";
 import net from "node:net";
 import path from "node:path";
@@ -131,7 +131,8 @@ async function expectRefused(port, method, p, headers = {}, body) {
   const cc = String(r.headers["cache-control"] ?? "");
   check(
     `${method} ${p}${headers["next-action"] ? " [server action]" : ""} refused 503`,
-    r.status === 503 && r.headers["retry-after"] === "3600" && cc.includes("no-store") && r.body.includes(NOTICE),
+    r.status === 503 && r.headers["retry-after"] === "3600" && cc.includes("no-store") &&
+      (method === "HEAD" || r.body.includes(NOTICE)), // HEAD responses carry no body
     `status=${r.status} retry-after=${r.headers["retry-after"]} cache-control=${cc}`,
   );
 }
@@ -174,6 +175,19 @@ async function holdingRun(label, dbValue) {
       await expectStatus(port, "HEAD", p, 200, { noRetryAfter: true });
     }
 
+    // /_next/data: Next normalises <buildId>/<page>.json to the page path before
+    // the proxy, so index.json is the allowed root (holding page) and any other
+    // page is refused. With an unknown build id Next may answer 404 itself
+    // before the proxy; either way it must never serve a page.
+    const buildId = readFileSync(path.join(APP, ".next/BUILD_ID"), "utf8").trim();
+    await expectStatus(port, "GET", `/_next/data/${buildId}/index.json`, 200, { noStore: true, noRetryAfter: true, bodyHas: NOTICE, bodyLacks: 'href="/videos"' });
+    for (const p of ["/_next/data/x/index.json", "/_next/data/not-a-build/videos.json"]) {
+      for (const m of ["GET", "HEAD"]) {
+        const r = await request(port, m, p);
+        check(`${m} ${p} not served (404 or 503)`, (r.status === 404 || r.status === 503) && !r.body.includes('href="/videos"'), `status=${r.status}`);
+      }
+    }
+
     const methodTargets = ["/", "/login", "/legal/privacy", "/legal/terms", "/favicon.ico", "/_next/static/chunks/a.js", ...assets];
     for (const p of methodTargets) for (const m of RESTRICTED) await expectRefused(port, m, p);
 
@@ -183,7 +197,7 @@ async function holdingRun(label, dbValue) {
     const nearMiss = [
       "/faviconXico", "/favicon.ico/anything", "/favicon.ico/", "/favicon.icox",
       "/_next/static", "/_next/static-other", "/_next/staticX/a.js", "/_next/static/..%2F..%2Fvideos",
-      "/_next/image?url=%2Fnext.svg&w=64&q=75", "/_next/data/x/index.json", "/next.svg",
+      "/_next/image?url=%2Fnext.svg&w=64&q=75", `/_next/data/${buildId}/videos.json`, "/next.svg",
       "/videos", "/pipeline", "/calendar", "/analytics", "/affiliate", "/settings", "/settings/connections",
       "/legal", "/legal/", "/legal/other", "/legalx", "/login/", "/loginx",
       "/go", "/go/", "/go/brilliant", "/go/brilliant/",
