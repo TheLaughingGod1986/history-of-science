@@ -1,0 +1,388 @@
+{
+ "source": "J4642_REMAINING_MANIFEST_v01 completed_rows, ffprobe stream nb_frames, 13 Dec 2026",
+ "summary": {
+  "Veo 3.1 - Lite -> 190 frames": 35,
+  "Omni 1.2 Flash -> 192 frames": 27,
+  "Veo 3.1 - Lite -> 192 frames": 1
+ },
+ "rows": [
+  {
+   "row_id": "P1:02a",
+   "model": "Veo 3.1 - Lite",
+   "nb_frames": "190",
+   "sha256": "67320a8b149510d9e68e45fea3b45318689e98b4ac483a5b84d9be897f1df31b"
+  },
+  {
+   "row_id": "P1:03a",
+   "model": "Veo 3.1 - Lite",
+   "nb_frames": "190",
+   "sha256": "bf5fbf8a7a1538fd4f49286356fe25b98d48a79e19285364b6cf03f9ac86c1b7"
+  },
+  {
+   "row_id": "P1:03b",
+   "model": "Veo 3.1 - Lite",
+   "nb_frames": "190",
+   "sha256": "933cb9a576c4de2b5692b10658d01a05c160bdd42dd98ca086a83af9d29f875c"
+  },
+  {
+   "row_id": "P1:04a",
+   "model": "Omni 1.2 Flash",
+   "nb_frames": "192",
+   "sha256": "7df2eb61ab842fcb9f118d1f78d8bb39cbb150d8ae8e8f311690bbc8295b66fd"
+  },
+  {
+   "row_id": "P1:05a",
+   "model": "Omni 1.2 Flash",
+   "nb_frames": "192",
+   "sha256": "f26d00bd066741bf766575fd67410e914c31b7d59cbba477c7dd9b794f3d9313"
+  },
+  {
+   "row_id": "P1:05b",
+   "model": "Omni 1.2 Flash",
+   "nb_frames": "192",
+   "sha256": "ec0a1118846ab55126ca56aae3602ad07f9af410b65e69ca68fa33635c8c5582"
+  },
+  {
+   "row_id": "P1:06a",
+   "model": "Omni 1.2 Flash",
+   "nb_frames": "192",
+   "sha256": "f6a05104ae65ed7529b27ea9a0ebde03dfb30d46fe6609105815f849fe4b299a"
+  },
+  {
+   "row_id": "P1:07b",
+   "model": "Omni 1.2 Flash",
+   "nb_frames": "192",
+   "sha256": "cc93e42ac7599c1d9fdd5c68077deec4ed7cd115cd95ab120e90b7577e4d3fb5"
+  },
+  {
+   "row_id": "P1:08a",
+   "model": "Veo 3.1 - Lite",
+   "nb_frames": "190",
+   "sha256": "49553d1cde113a14ad3e01d0f968d00e15eab9c7db97d5ef3ab02080945ad33a"
+  },
+  {
+   "row_id": "P1:08b",
+   "model": "Omni 1.2 Flash",
+   "nb_frames": "192",
+   "sha256": "1c3c6e3345094347d3e50b1fb0a5977efc6d42babe88054535238592963181f3"
+  },
+  {
+   "row_id": "P1:09a",
+   "model": "Veo 3.1 - Lite",
+   "nb_frames": "190",
+   "sha256": "437dcae826b2d7746dc8634f8ce15d00f06db9ee7fe9165370722bc86fe40b3c"
+  },
+  {
+   "row_id": "P1:09c",
+   "model": "Omni 1.2 Flash",
+   "nb_frames": "192",
+   "sha256": "97064b912a53b9a36e0f33c12cfba7219c75d1aa59ece701ae38ac5e16dffebd"
+  },
+  {
+   "row_id": "P2:02a",
+   "model": "Veo 3.1 - Lite",
+   "nb_frames": "190",
+   "sha256": "7d7811d0337644211d329b3645b68a3c3764b079fbca6590bd127613de0eab23"
+  },
+  {
+   "row_id": "P2:02b",
+   "model": "Omni 1.2 Flash",
+   "nb_frames": "192",
+   "sha256": "08065217bf9aa67fdb034a41f731bc84eb5579b917202dc1d61c49585ceb841c"
+  },
+  {
+   "row_id": "P2:04b",
+   "model": "Omni 1.2 Flash",
+   "nb_frames": "192",
+   "sha256": "8ba8b2b20e47f6abd3d0da25dd0bdbe77521ad699d40d55283baf7aa5d50208c"
+  },
+  {
+   "row_id": "P2:05b",
+   "model": "Veo 3.1 - Lite",
+   "nb_frames": "190",
+   "sha256": "656c06af7e586d5f85675325daf0768b9d50731c7a71d4e7fd4e5bd2b6b1fd67"
+  },
+  {
+   "row_id": "P2:06a",
+   "model": "Veo 3.1 - Lite",
+   "nb_frames": "190",
+   "sha256": "42ff7542dd739b95b3d3b3ca087b94269406c271077501b7d4ca1a00e3c07456"
+  },
+  {
+   "row_id": "P2:07a",
+   "model": "Omni 1.2 Flash",
+   "nb_frames": "192",
+   "sha256": "cfbab2a24df9e4f5de48d348172047ebb08650002f29b5787ab748e98589fa02"
+  },
+  {
+   "row_id": "P2:08a",
+   "model": "Veo 3.1 - Lite",
+   "nb_frames": "190",
+   "sha256": "5bf8c6da943bed5b8ab6ac6ee6d71f0be01f69784ad14ceab42004b543b4233b"
+  },
+  {
+   "row_id": "P2:09a",
+   "model": "Veo 3.1 - Lite",
+   "nb_frames": "190",
+   "sha256": "4a4e420500ce6b41b2e67dc9a39a987aca8f9808c28c08ccac021bf370b9e22e"
+  },
+  {
+   "row_id": "P2:10a",
+   "model": "Veo 3.1 - Lite",
+   "nb_frames": "190",
+   "sha256": "1655e4979256b833dc8bddb534ec091c468383a081f69e084500bee6b592c8c5"
+  },
+  {
+   "row_id": "P3:02a",
+   "model": "Veo 3.1 - Lite",
+   "nb_frames": "190",
+   "sha256": "44c004b05612e644cd36e2fab86bb9acb62b56bd422dafa585ec9efb5e3f0038"
+  },
+  {
+   "row_id": "P3:03a",
+   "model": "Veo 3.1 - Lite",
+   "nb_frames": "190",
+   "sha256": "8d4f00bf1d67785b70f4035fc8b4eaa9bd21aa07afa3ebf91ec40d007dad8f80"
+  },
+  {
+   "row_id": "P3:03b",
+   "model": "Veo 3.1 - Lite",
+   "nb_frames": "190",
+   "sha256": "1fd0713c91efa5cf8a5fac0b8dbf02e82e935d7bfdfb47588b4034781768a321"
+  },
+  {
+   "row_id": "P3:04a",
+   "model": "Veo 3.1 - Lite",
+   "nb_frames": "190",
+   "sha256": "cdfcee4d896dc6f8a0fa549a825c3dcaebf17f821e22d7424f3a693e145288d0"
+  },
+  {
+   "row_id": "P3:04b",
+   "model": "Veo 3.1 - Lite",
+   "nb_frames": "190",
+   "sha256": "65d624096819c5bdd5420d501bf5489439682b6fc5a52a7161579209691820e2"
+  },
+  {
+   "row_id": "P3:05a",
+   "model": "Veo 3.1 - Lite",
+   "nb_frames": "190",
+   "sha256": "3df70eaeaf5ba534359d749f5b00bf4a38fdf699c1a467bf5ddc3291bec18701"
+  },
+  {
+   "row_id": "P3:06a",
+   "model": "Omni 1.2 Flash",
+   "nb_frames": "192",
+   "sha256": "69786215cc7f18ad4af4f5387584711c13fbbbace769098e7e20b0c0797fa47d"
+  },
+  {
+   "row_id": "P3:06b",
+   "model": "Omni 1.2 Flash",
+   "nb_frames": "192",
+   "sha256": "4d26e56028633c78b124cd82755e3b83c1a9e33a0e6c795be792d7618db68a46"
+  },
+  {
+   "row_id": "P3:07a",
+   "model": "Omni 1.2 Flash",
+   "nb_frames": "192",
+   "sha256": "444af052e90289f050d899b157779bd52a0332181bfb7a41f9fd0a90787e0400"
+  },
+  {
+   "row_id": "P3:08a",
+   "model": "Veo 3.1 - Lite",
+   "nb_frames": "190",
+   "sha256": "91d9e0062436b151c5624b5bba79d8dc1af5e013a3dcc15cc23cf7baa3d40549"
+  },
+  {
+   "row_id": "P3:08b",
+   "model": "Veo 3.1 - Lite",
+   "nb_frames": "190",
+   "sha256": "266c67e073d69c3bfb35e4d108d3dccb99c5c438304cf62d5bb5449cbc6f0c19"
+  },
+  {
+   "row_id": "P3:10a",
+   "model": "Veo 3.1 - Lite",
+   "nb_frames": "190",
+   "sha256": "658d98245249322012954fffee210be0f62d8c65e15c70cbbee5011ab5f1ab64"
+  },
+  {
+   "row_id": "P4:02a",
+   "model": "Veo 3.1 - Lite",
+   "nb_frames": "190",
+   "sha256": "614b25c18cd7c279b6c9cef54d7c433098a2778ebfa9de0914fb0153539da1e2"
+  },
+  {
+   "row_id": "P4:02b",
+   "model": "Omni 1.2 Flash",
+   "nb_frames": "192",
+   "sha256": "57a8d93200ff81fd1005dfa06abe03a1e351272c0474b1b2328824e2c7adb69e"
+  },
+  {
+   "row_id": "P4:03b",
+   "model": "Omni 1.2 Flash",
+   "nb_frames": "192",
+   "sha256": "3e741aa887394b53a08f2d28d41e290cd6d3602a164e97118fc7a2cf53c561ca"
+  },
+  {
+   "row_id": "P4:04a",
+   "model": "Veo 3.1 - Lite",
+   "nb_frames": "190",
+   "sha256": "e2ea0a623349e37e5cf546c7ec85ea67c732f2e5eb1affd163dc6cfaab6ee76b"
+  },
+  {
+   "row_id": "P4:04b",
+   "model": "Veo 3.1 - Lite",
+   "nb_frames": "190",
+   "sha256": "8249e92394513fe22894325d63abbd24a996c64b3b2bb753b63effa6ad91358d"
+  },
+  {
+   "row_id": "P4:05a",
+   "model": "Omni 1.2 Flash",
+   "nb_frames": "192",
+   "sha256": "300604462961774bb585c5f93318a268992d1bea7fcd75e19ac1c4aaedc8b1cd"
+  },
+  {
+   "row_id": "P4:05b",
+   "model": "Omni 1.2 Flash",
+   "nb_frames": "192",
+   "sha256": "3cf3bf2801e431d3145238564507b6cbe8373025f75fabd5b5e0692c7d5417de"
+  },
+  {
+   "row_id": "P4:07a",
+   "model": "Veo 3.1 - Lite",
+   "nb_frames": "190",
+   "sha256": "7a2fbcd49eb5877665b3178cfa386edc5cd27a984cfe89753f33bf5872b51b51"
+  },
+  {
+   "row_id": "P4:07b",
+   "model": "Veo 3.1 - Lite",
+   "nb_frames": "190",
+   "sha256": "313ce59b40d43100e4875f80670e00d2a6886f752eaebc8cb14872eeb2a2811c"
+  },
+  {
+   "row_id": "P4:08a",
+   "model": "Veo 3.1 - Lite",
+   "nb_frames": "190",
+   "sha256": "50d6f820a5d5360871ff38a3d9ae40f8cb916216bc9aefb15184dc5d3f0b2df9"
+  },
+  {
+   "row_id": "P4:09a",
+   "model": "Veo 3.1 - Lite",
+   "nb_frames": "190",
+   "sha256": "af080af183d45252fa54b1fad05e3269c0b4bb0087bcab2b299c83d3f5661e40"
+  },
+  {
+   "row_id": "P4:09b",
+   "model": "Omni 1.2 Flash",
+   "nb_frames": "192",
+   "sha256": "b93fc94e4635526f87d49945e1c715c047153b50b20d6325fd5431356c21171b"
+  },
+  {
+   "row_id": "P5:02a",
+   "model": "Omni 1.2 Flash",
+   "nb_frames": "192",
+   "sha256": "991bb28bceef6aaadfea743b7bc184ad9828dfabfdc80a8cdaa2c052b3c047c9"
+  },
+  {
+   "row_id": "P5:02b",
+   "model": "Veo 3.1 - Lite",
+   "nb_frames": "190",
+   "sha256": "380459aa0c55c801363627d38e45703e178c66bc9f1a05f39d980f477e58f32a"
+  },
+  {
+   "row_id": "P5:03b",
+   "model": "Veo 3.1 - Lite",
+   "nb_frames": "192",
+   "sha256": "1c0bdf87c249e6fcf2d162ba213904dbac5674825276a847fb86ef498ef39f6a"
+  },
+  {
+   "row_id": "P5:04b",
+   "model": "Omni 1.2 Flash",
+   "nb_frames": "192",
+   "sha256": "9fadb98ab5a19d742fa87ba479178c366fc235e7a3b10cfc8e33346c4f43c906"
+  },
+  {
+   "row_id": "P5:05a",
+   "model": "Omni 1.2 Flash",
+   "nb_frames": "192",
+   "sha256": "a850131ae7ced1ac2b2be39cd0d01853e300d1c0e4abf090160463f7772517c9"
+  },
+  {
+   "row_id": "P5:05b",
+   "model": "Omni 1.2 Flash",
+   "nb_frames": "192",
+   "sha256": "ff6339b359a39c25497acc0b5004584808f570c44d7625733d99c2254de0b0da"
+  },
+  {
+   "row_id": "P5:06b",
+   "model": "Omni 1.2 Flash",
+   "nb_frames": "192",
+   "sha256": "846d1420db729bed5ea6b5b251120c73930dbb5284a26bde7c27abf8eb9b3539"
+  },
+  {
+   "row_id": "P5:07b",
+   "model": "Omni 1.2 Flash",
+   "nb_frames": "192",
+   "sha256": "21e98ad52bf541d6f83e6c44bfaaf555ac23596b7833fb83d889036a7a7b716d"
+  },
+  {
+   "row_id": "P5:08a",
+   "model": "Omni 1.2 Flash",
+   "nb_frames": "192",
+   "sha256": "bf8ce8a3918cc6fad07081c39bc4ef2733ab856e6a5f07c256ba416bdbcb6976"
+  },
+  {
+   "row_id": "P5:09a",
+   "model": "Veo 3.1 - Lite",
+   "nb_frames": "190",
+   "sha256": "cc13bdd2f3c82ca6573b3829b24202192afca7e70c846324c11a26c0c8c249a3"
+  },
+  {
+   "row_id": "P5:10a",
+   "model": "Veo 3.1 - Lite",
+   "nb_frames": "190",
+   "sha256": "6e15dbfde6abc2780655fc26ab63c6667eb4074ac2525b093abae02c905822e4"
+  },
+  {
+   "row_id": "P5:11a",
+   "model": "Veo 3.1 - Lite",
+   "nb_frames": "190",
+   "sha256": "ec3159748476682aceae589a03331befb2ff238af981d5778488eed7367c5156"
+  },
+  {
+   "row_id": "P5:11b",
+   "model": "Veo 3.1 - Lite",
+   "nb_frames": "190",
+   "sha256": "bc1ba70821b1ef96c1f56556abcd4a40902eed3b9a907e8b5cd2d71944b0e612"
+  },
+  {
+   "row_id": "P5:13a",
+   "model": "Veo 3.1 - Lite",
+   "nb_frames": "190",
+   "sha256": "8cc29ef7492088d9d0c7606d5b467717f966a35a600ad763043a0275e6cbf8e6"
+  },
+  {
+   "row_id": "P5:13b",
+   "model": "Veo 3.1 - Lite",
+   "nb_frames": "190",
+   "sha256": "73c5ec166b3182a074cef64a30bb60ca19e2bcbca7144ce680cf1ea5ddb7ce87"
+  },
+  {
+   "row_id": "P5:14b",
+   "model": "Veo 3.1 - Lite",
+   "nb_frames": "190",
+   "sha256": "44bf194d81a18bb2bab5db7a0690f80ddce24086d115568b97f38818037cc108"
+  },
+  {
+   "row_id": "P5:15a",
+   "model": "Omni 1.2 Flash",
+   "nb_frames": "192",
+   "sha256": "10f5f2038da9d3500540b57b1aa00b3ea955b333ebcf2ce567c4e3132d829efe"
+  },
+  {
+   "row_id": "P5:16b_closing_watch_and_globe",
+   "model": "Omni 1.2 Flash",
+   "nb_frames": "192",
+   "sha256": "ac7289d60c26c880201853c99b20c9acf069ac2b5d3e88554751d6fe5e2775d9"
+  }
+ ]
+}

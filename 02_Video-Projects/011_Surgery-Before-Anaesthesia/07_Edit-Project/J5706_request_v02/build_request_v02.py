@@ -1,0 +1,79 @@
+"""J5706: build HOS 011 generation request v02 (no generation, GBP 0). Inputs: v01 disposition (PR1047 9fe99035),
+PICTURE_PLAN_v02 visuals, J5684 rulings, J5667 v02 CHARACTER_CONTINUITY. Output: ROW_MANIFEST_v02.json."""
+import json, sys
+W = sys.argv[1] if len(sys.argv) > 1 else '.'
+NAS = '/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/'
+REF = {
+ 'DSC04197': dict(path=NAS+'J2563_archive_sources_v08/P4_08b_ether_monument.jpg', sha256='a97f61e85f4104044202a05b355d0754d07a3abc64e27a34e470e3b918c490fd', licence='CC0', use='reference-only for generated stills; on-screen reuse only as the existing credited J2563 archive composite'),
+ 'L0057829': dict(path=NAS+'J2563_archive_sources_v09/P5_03a_squire_L0057829.jpg', sha256='749ef816af10cd35a5e43b84fa179f3ab150dcbbb075dfb167e635a61dbc52a5', licence='CC BY 4.0 Wellcome', use='reference-only geometry (no pixel reuse in generated still); on-screen reuse only via credited P5:03a composite'),
+ 'L0058154': dict(path=NAS+'J2563_archive_sources_v09/P5_07a_snow_L0058154.jpg', sha256='4d21dcede9257f4f3240dc69acfe90a54145b4e14dafaa056df4a355371d11eb', licence='CC BY 4.0 Wellcome', use='reference-only geometry; on-screen reuse only via credited P5:07a composite'),
+ 'M0003436': dict(path=NAS+'J2563_archive_sources_v09/P5_14a_lister_M0003436.jpg', sha256='cd842561e025c5d45a8972991ec1a2783272ede4b9dc07a0d9bb3c39e4b4da94', licence='CC BY 4.0 Wellcome', use='reference-only geometry; on-screen reuse only via credited P5:14a composite'),
+}
+CHAR = {
+ 'wells': 'Horace Wells reconstruction (J5684 ruling 1): age 29-30, medium build, wavy dark-brown hair fuller over the ears, high forehead, trim dark side-whiskers on the cheeks, bare upper lip and chin, dark frock coat kept on, dark waistcoat, high white collar, dark cravat. Posthumous-portrait basis: reconstruction, not verified likeness.',
+ 'morton25': 'W.T.G. Morton reconstruction anchored on Wellcome M0010199 (J5684 ruling 2): age 25, full dark wavy hair parted on his left, BARE upper lip, trim jawline/chin-strap beard, dark frock coat, dark waistcoat, high white collar, broad dark stock. 1846 facial hair remains FLAG.',
+ 'morton27': 'W.T.G. Morton as M0010199 anchor, age 27 (J5684 ruling 2): bare upper lip, trim chin-strap beard, costume identical across P3:06a and P3:06b.',
+ 'abbott': 'Edward Gilbert Abbott, consistent adult fictional reconstruction (J5684 ruling 3): lean 21-year-old printer, clearly adult, messy medium brown hair, clean-shaven, open-collared pale linen shirt exposing the LEFT neck under the jaw, dark trousers, seated UPRIGHT in the same wooden operating chair (upholstery colour a reconstruction choice). Never a child, recliner or bed.',
+ 'warren': 'John Collins Warren per PICTURE_PLAN_v02: 68, white-haired, clean-shaven, dark frock coat; operates at Abbott\'s LEFT NECK beneath the jaw.',
+ 'liston': 'Robert Liston (J5667 v02, accepted with 6-year age adjustment): age 52, tall and broad, high receding domed forehead, dark-to-greying wavy hair at the temples, trim greying side-whiskers, bare upper lip and chin, double-breasted dark frock coat, high white collar, dark stock. Same across P4:09b, P5:02a, P5:02b, P5:03b.',
+ 'simpson': 'James Young Simpson (J5684 ruling 6): age 36, dark side whiskers, bare lip and chin centre, evening interior light, same costume across P5:04b-P5:05b; hair colour/fullness are reconstruction choices.',
+}
+NOTEXT = 'All paper, labels, books, bottles and documents blank and unlettered; any sourced wording is added in edit by J5662.'
+CLEAR = 'Clear air: no smoke, steam, mist, vapour curls or visible gas anywhere (ether/chloroform depiction rule, J5684).'
+# row-specific corrections: (verdict, chars, refs, clear_air_applies, corrections, still brief subject)
+R = {
+ 'P2:08a': ('REPLACE',[],[],True,'Remove generated pseudo-writing on right-hand bottle label; keep towel treatment and calm waking patient.','1842 rural Georgia office, country physician (26) holds a damp white towel over a seated young patient\'s nose and mouth; plain unlabelled amber bottle on the table.'),
+ 'P2:10a': ('REPLACE',[],[],False,'Remove pseudo-writing on foreground amber bottle; keep porch + coach-road composition for the 2.53 s window.','Quiet wooden porch of a rural Georgia doctor\'s office, dusty coach road winding away under clear daylight; plain unlabelled amber bottle on the porch rail.'),
+ 'P3:03a': ('REPLACE',['wells'],[],True,'Wells to spec (no large sideburn sweep); colleague Riggs visibly distinct; gas bag held, nothing visible escaping.','Hartford dental office morning, Wells seated in a red plush dental chair with an oiled-silk gas bag on his lap; colleague John Riggs steps back holding forceps.'),
+ 'P3:03b': ('REPLACE',['wells'],[],False,'Same Wells face/hair/costume as P3:03a; remove right-edge generated dental-chart text.','Same Hartford office and chair as P3:03a, Wells opens his eyes and touches his jaw in amazement, smiling at Riggs.'),
+ 'P3:04b': ('REPLACE',['wells'],[],True,'Wells to spec, frock coat on; needs >=192 native frames for the unchanged 7.96 s window (see coverage).','Steep wooden Boston gallery tiers, students lean over the brass rail jeering and waving blank notebooks; below, Wells lowers his head over his gas bag.'),
+ 'P3:05a': ('REPLACE',['morton25'],[],False,'Morton with bare upper lip + chin-strap beard (not the plan\'s "neat moustache"); needs >=192 native frames for 8.00 s window.','Lower gallery row of the same Boston room, young Morton (25) stands watching with narrowed determined eyes, not laughing.'),
+ 'P3:06a': ('REPLACE',['morton27'],[],True,'Fix internal morph (frames 61-65 table-edge superposition); Morton bare lip + chin-strap beard; flask unlabelled; two-necked globe kept.','16 Oct 1846 morning, Morton (27) hurries through double doors into the hospital operating dome cradling a two-necked glass ether globe.'),
+ 'P3:06b': ('REPLACE',['morton27','abbott'],[],True,'Morton same as P3:06a; Abbott adult upright in chair; globe neck arrangement identical to P3:06a; no smoke curls.','Abbott seated upright in the operating chair, collar open at the left neck; Morton places the glass mouthpiece of the two-necked globe to his lips.'),
+ 'P3:07a': ('REPLACE',['abbott'],[],True,'Abbott adult (never a child); canonical Explorer kept as is.','[EXPLORER] front-row gallery, Explorer watches adult Abbott\'s hand relax on the chair armrest as he sleeps; Explorer lowers his open brass pocket watch.'),
+ 'P3:08a': ('REPLACE',['abbott','warren'],[],False,'Procedure at the LEFT NECK, not wrist/abdomen; upright wooden chair, not a mechanical recliner.','Warren leans over adult Abbott seated upright, working at the left side of the neck beneath the jaw in complete silence; gallery watches.'),
+ 'P3:08b': ('REPLACE',['abbott','warren'],[],False,'No modern tubing stethoscopes or white coats; Abbott stays upright in the same chair with a small white linen dressing at left neck.','Warren straightens beside calm waking Abbott (upright chair, small neck dressing) and speaks to the tiers under the dome; period frock coats only.'),
+ 'P3:10a': ('REPLACE',[],[],False,'Journals blank.','Daylight ship\'s cabin table, leather mail pouch beside folded blank journals; grey Atlantic waves past the porthole.'),
+ 'P4:02b': ('REPLACE',[],[],False,'Deed blank sealed parchment.','Window daylight, glass apothecary bottle of orange-tinted liquid beside a blank red-wax-sealed parchment on a mahogany desk.'),
+ 'P4:03b': ('REPLACE',[],[],True,'Remove smoke-like curls: wafting shown by gesture and expression only.','Two Boston surgeons in a bright ward corridor unstopper an orange-tinted bottle, waft a hand above it and exchange a knowing smile; no visible vapour.'),
+ 'P4:04a': ('REPLACE',[],[],False,'Desk papers blank.','Book-lined Boston study, 37-year-old Holmes (clean-shaven, dark sideburns) dips a steel nib and writes on blank cream paper by window light (nib touches, no legible marks).'),
+ 'P4:04b': ('REPLACE',[],[],False,'Letter and bottle labels blank; remove modern binaural stethoscope.','Close daylight push on a steel nib pen resting beside a blank cream letter and brass inkstand.'),
+ 'P4:05a': ('REPLACE',[],[],False,'Single continuous composition (no change at 3.0-3.5 s); pamphlets and petitions blank.','Daylight marble table, blank pamphlets and sealed petitions pile beside the two-necked glass globe as a gloved hand slams down a blank sheet.'),
+ 'P4:05b': ('REPLACE',[],[],False,'Notebook unlettered; keep spectacles, bottle, mineral room.','Boston mineral-lined laboratory, Charles Jackson (41, wire spectacles) points insistently at a blank open notebook beside a plain bottle.'),
+ 'P4:07a': ('REPLACE',[],[],False,'Newspapers blank (columns as grey texture only); remove modern stethoscope.','Slow daylight pan over stacks of blank broadsheets and bound testimony on a dark mahogany table.'),
+ 'P4:07b': ('REPLACE',[],[],False,'Legal bills blank.','Pull-back over a wooden gavel beside an empty worn leather purse and blank bills on a law-office table.'),
+ 'P4:08a': ('REPLACE',[],['DSC04197'],False,'Distant monument shows ONE standing figure on a tall slim column; DSC04197 = turbaned bearded robed man supporting a limp youth, on a foliate capital over a clustered polished red-granite column. Either match that silhouette at distance or keep no identifiable monument in frame (Chief choice).','Tree-lined gravel path in Boston Public Garden, morning, leading toward the Ether Monument: two-figure group on a foliate capital over a clustered red-granite column (DSC04197 silhouette).'),
+ 'P4:09a': ('REFERENCE_UNRESOLVED',[],['DSC04197'],False,'Plate relief (frock-coated man tending a reclining woman) is not the crowning group; DSC04197 shows no base panels, so the panel cannot be proved wrong or right from cleared references. Option A (proposed): NO CHANGE for J5669, used only as an unnamed text-free relief, with no claim it reproduces the real panel. Option B: replace with a close shot of the crowning group per DSC04197.','Option B only: close daylight shot of the Ether Monument crowning group (turbaned, bearded, robed man supporting a limp youth) above the foliate capital, autumn leaves; no inscriptions.'),
+ 'P4:09b': ('REPLACE',['liston'],['L0057829'],True,'Plate vessel = spherical globe, central tube, side tap, brass circulating loop, vapour puff ~3.0 s. Squire L0057829 = pear-shaped glass upper chamber filled with sponge, brass cap and side tap, over a wide conical glass flask, black flexible tube to a dark mouthpiece.','Pale winter daylight in a wooden London operating theatre, Dec 1846; a Squire-type inhaler (per L0057829 geometry) stands ready on a small table by the operating table.'),
+ 'P5:02a': ('REPLACE',['liston'],['L0057829'],True,'Plate vessel = brass-capped cylindrical jar holding a white cloud, clear tube, glass cup. Use L0057829 geometry; nothing white or cloudy inside the glass.','Packed London theatre 21 Dec 1846; Liston (52) beside the patient (36) while a student holds the black-tube mouthpiece of a Squire-type inhaler (L0057829) to his face.'),
+ 'P5:02b': ('REPLACE',['liston'],['L0057829'],True,'Liston and apparatus identical to P5:02a; bottles unlabelled.','Patient relaxed on the London table; mouthpiece lifted away, he opens his eyes calmly toward Liston.'),
+ 'P5:03b': ('REPLACE',['liston'],['L0057829'],False,'Liston grey/receding per spec, not a younger brown-haired man.','Liston gestures toward the Squire-type apparatus and addresses the packed London tiers.'),
+ 'P5:04b': ('REPLACE',['simpson'],[],True,'Evening, not daylight; dark side whiskers; remove smoke wisp at 5.0-7.0 s.','Evening Edinburgh townhouse dining room, Nov 1847, Simpson (36) holds up a small cut-glass bottle of clear liquid toward the lamp-lit room (lamp glow allowed; no flame smoke).'),
+ 'P5:05a': ('REPLACE',['simpson'],[],True,'Simpson same as P5:04b; two assistants distinct and consistent.','Same dining room, Simpson and two young assistants in dark frock coats lean over small glass tumblers, sniffing; nothing visible rising.'),
+ 'P5:05b': ('REPLACE',['simpson'],[],False,'Same three men as P5:05a (faces, hair, coats).','Same room, the same three men slumped peacefully on the carpet beside carved chairs.'),
+ 'P5:07b': ('REPLACE',[],['L0058154'],True,'Plate: brass cylinders with dial gauges and spouts, loose tan nose-cups, rising smoke curl ~3.3 s. L0058154 Snow-type = plain nickel-silver cylinder with engraved crest plate and lidded top, green thread-wrapped flexible tube, brass face-piece lined with green velvet; no dials or gauges.','Bright morning Victorian dispensary shelf with a neat row of Snow-type inhalers (L0058154 geometry) and blank graduated glass bottles.'),
+ 'P5:09a': ('REPLACE',[],[],False,'Exactly one float per Thorpe tube (J5684 ruling 4); no screen text. Final alignment to the Today passage stays with J5678; plan now, no circular wait.','Close daylight shot of modern colour-coded anaesthetic vaporiser dials and a flowmeter bank, one float per glass tube, no emissive text.'),
+ 'P5:15a': ('REPLACE',[],['M0003436'],False,'Plate: single brass boiler on burner emitting a dense billowing cloud; no paired vessel. M0003436: brass boiler spray with its separate small glass solution vessel beside it (paired/aspirating assembly) on a stool, fine straight diverging spray. Keep sourced FINE AQUEOUS SPRAY; no dense cloud. Tray material not a reason on its own.','Sunlit 1860s Glasgow bench: brass compound microscope and a Lister carbolic steam spray with its paired glass solution vessel (M0003436 arrangement) giving a fine straight spray across a surgical tray.'),
+}
+STYLE = 'Stylised 3D animated historical scene, Pixar-meets-Arcane painterly lighting, rich period wood, brass and glass textures, no text, no letters, no numbers, no watermark, 16:9.'
+v01 = json.load(open(W+'/ROW_DISPOSITION_v01.json'))
+rows = []
+for r in v01['rows']:
+    if r['disposition'] != 'MISSING_PIXELS':
+        continue
+    rid = r['row_id']; verdict, chars, refs, clear, corr, subj = R[rid]
+    win = r['used_window_s']; need = round((win[1]-win[0])*24 + 1e-9, 2)
+    lite = r['original_model'].startswith('Veo 3.1 - Lite')
+    coverage = 'OK: 190 native frames >= needed' if r['native_frames'] >= need else 'UNRESOLVED: needs >=192 native frames; Lite outputs observed at 190'
+    brief = None
+    if verdict == 'REPLACE' or rid == 'P4:09a':
+        brief = ' '.join([STYLE, subj] + [CHAR[c] for c in chars] + [NOTEXT] + ([CLEAR] if clear else []) + (['Spray: fine aqueous carbolic spray in straight diverging lines is allowed (sourced); no billowing cloud.'] if rid == 'P5:15a' else []))
+    rows.append(dict(row_id=rid, timeline_s=r['timeline_s'], used_window_s=win, used_duration_s=round(win[1]-win[0], 3),
+        frames_needed_24fps=need, current_plate=dict(path=r['source_path'], sha256=r['source_sha256'], native_frames=r['native_frames'], model=r['original_model']),
+        v02_verdict=verdict, corrections=corr, characters=chars, references={k: REF[k] for k in refs},
+        clear_air_applies=clear, cleared_start_frame='none (current start frames share the defects; rejected plates are not start frames)',
+        start_still=None if brief is None else dict(tool='Nano Banana 2 (Flow image)', takes=1, displayed_price='0 (to be confirmed on the day)', brief=brief, generate_in_this_job=False),
+        coverage=coverage, j2659_window_unchanged=True))
+json.dump(dict(job='J5706', version='v02', supersedes_none='v01 kept unchanged in HOS PR1047 9fe99035', generation_done=False, credits_spent=0, cash_gbp=0, rows=rows), open(W+'/ROW_MANIFEST_v02.json','w'), indent=1)
+from collections import Counter
+print(len(rows), Counter(x['v02_verdict'] for x in rows), sum(1 for x in rows if x['coverage'].startswith('UNRES')), 'coverage unresolved')

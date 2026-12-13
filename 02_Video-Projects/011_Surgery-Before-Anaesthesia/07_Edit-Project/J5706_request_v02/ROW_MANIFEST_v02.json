@@ -1,0 +1,1223 @@
+{
+ "job": "J5706",
+ "version": "v02",
+ "supersedes_none": "v01 kept unchanged in HOS PR1047 9fe99035",
+ "generation_done": false,
+ "credits_spent": 0,
+ "cash_gbp": 0,
+ "rows": [
+  {
+   "row_id": "P2:08a",
+   "timeline_s": [
+    154.9,
+    162.5
+   ],
+   "used_window_s": [
+    0.0,
+    7.6
+   ],
+   "used_duration_s": 7.6,
+   "frames_needed_24fps": 182.4,
+   "current_plate": {
+    "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P2_08a_t01.mp4",
+    "sha256": "5bf8c6da943bed5b8ab6ac6ee6d71f0be01f69784ad14ceab42004b543b4233b",
+    "native_frames": 190,
+    "model": "Veo 3.1 - Lite"
+   },
+   "v02_verdict": "REPLACE",
+   "corrections": "Remove generated pseudo-writing on right-hand bottle label; keep towel treatment and calm waking patient.",
+   "characters": [],
+   "references": {},
+   "clear_air_applies": true,
+   "cleared_start_frame": "none (current start frames share the defects; rejected plates are not start frames)",
+   "start_still": {
+    "tool": "Nano Banana 2 (Flow image)",
+    "takes": 1,
+    "displayed_price": "0 (to be confirmed on the day)",
+    "brief": "Stylised 3D animated historical scene, Pixar-meets-Arcane painterly lighting, rich period wood, brass and glass textures, no text, no letters, no numbers, no watermark, 16:9. 1842 rural Georgia office, country physician (26) holds a damp white towel over a seated young patient's nose and mouth; plain unlabelled amber bottle on the table. All paper, labels, books, bottles and documents blank and unlettered; any sourced wording is added in edit by J5662. Clear air: no smoke, steam, mist, vapour curls or visible gas anywhere (ether/chloroform depiction rule, J5684).",
+    "generate_in_this_job": false
+   },
+   "coverage": "OK: 190 native frames >= needed",
+   "j2659_window_unchanged": true,
+   "route": "Flow, original model: Veo 3.1 - Lite"
+  },
+  {
+   "row_id": "P2:10a",
+   "timeline_s": [
+    173.13,
+    175.66
+   ],
+   "used_window_s": [
+    0.0,
+    2.53
+   ],
+   "used_duration_s": 2.53,
+   "frames_needed_24fps": 60.72,
+   "current_plate": {
+    "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P2_10a_t01.mp4",
+    "sha256": "1655e4979256b833dc8bddb534ec091c468383a081f69e084500bee6b592c8c5",
+    "native_frames": 190,
+    "model": "Veo 3.1 - Lite"
+   },
+   "v02_verdict": "REPLACE",
+   "corrections": "Remove pseudo-writing on foreground amber bottle; keep porch + coach-road composition for the 2.53 s window.",
+   "characters": [],
+   "references": {},
+   "clear_air_applies": false,
+   "cleared_start_frame": "none (current start frames share the defects; rejected plates are not start frames)",
+   "start_still": {
+    "tool": "Nano Banana 2 (Flow image)",
+    "takes": 1,
+    "displayed_price": "0 (to be confirmed on the day)",
+    "brief": "Stylised 3D animated historical scene, Pixar-meets-Arcane painterly lighting, rich period wood, brass and glass textures, no text, no letters, no numbers, no watermark, 16:9. Quiet wooden porch of a rural Georgia doctor's office, dusty coach road winding away under clear daylight; plain unlabelled amber bottle on the porch rail. All paper, labels, books, bottles and documents blank and unlettered; any sourced wording is added in edit by J5662.",
+    "generate_in_this_job": false
+   },
+   "coverage": "OK: 190 native frames >= needed",
+   "j2659_window_unchanged": true,
+   "route": "Flow, original model: Veo 3.1 - Lite"
+  },
+  {
+   "row_id": "P3:03a",
+   "timeline_s": [
+    184.6,
+    190.5
+   ],
+   "used_window_s": [
+    0.0,
+    5.9
+   ],
+   "used_duration_s": 5.9,
+   "frames_needed_24fps": 141.6,
+   "current_plate": {
+    "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P3_03a_t01.mp4",
+    "sha256": "8d4f00bf1d67785b70f4035fc8b4eaa9bd21aa07afa3ebf91ec40d007dad8f80",
+    "native_frames": 190,
+    "model": "Veo 3.1 - Lite"
+   },
+   "v02_verdict": "REPLACE",
+   "corrections": "Wells to spec (no large sideburn sweep); colleague Riggs visibly distinct; gas bag held, nothing visible escaping.",
+   "characters": [
+    "wells"
+   ],
+   "references": {},
+   "clear_air_applies": true,
+   "cleared_start_frame": "none (current start frames share the defects; rejected plates are not start frames)",
+   "start_still": {
+    "tool": "Nano Banana 2 (Flow image)",
+    "takes": 1,
+    "displayed_price": "0 (to be confirmed on the day)",
+    "brief": "Stylised 3D animated historical scene, Pixar-meets-Arcane painterly lighting, rich period wood, brass and glass textures, no text, no letters, no numbers, no watermark, 16:9. Hartford dental office morning, Wells seated in a red plush dental chair with an oiled-silk gas bag on his lap; colleague John Riggs steps back holding forceps. Horace Wells reconstruction (J5684 ruling 1): age 29-30, medium build, wavy dark-brown hair fuller over the ears, high forehead, trim dark side-whiskers on the cheeks, bare upper lip and chin, dark frock coat kept on, dark waistcoat, high white collar, dark cravat. Posthumous-portrait basis: reconstruction, not verified likeness. All paper, labels, books, bottles and documents blank and unlettered; any sourced wording is added in edit by J5662. Clear air: no smoke, steam, mist, vapour curls or visible gas anywhere (ether/chloroform depiction rule, J5684).",
+    "generate_in_this_job": false
+   },
+   "coverage": "OK: 190 native frames >= needed",
+   "j2659_window_unchanged": true,
+   "route": "Flow, original model: Veo 3.1 - Lite"
+  },
+  {
+   "row_id": "P3:03b",
+   "timeline_s": [
+    190.5,
+    195.08
+   ],
+   "used_window_s": [
+    0.0,
+    4.58
+   ],
+   "used_duration_s": 4.58,
+   "frames_needed_24fps": 109.92,
+   "current_plate": {
+    "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P3_03b_t01.mp4",
+    "sha256": "1fd0713c91efa5cf8a5fac0b8dbf02e82e935d7bfdfb47588b4034781768a321",
+    "native_frames": 190,
+    "model": "Veo 3.1 - Lite"
+   },
+   "v02_verdict": "REPLACE",
+   "corrections": "Same Wells face/hair/costume as P3:03a; remove right-edge generated dental-chart text.",
+   "characters": [
+    "wells"
+   ],
+   "references": {},
+   "clear_air_applies": false,
+   "cleared_start_frame": "none (current start frames share the defects; rejected plates are not start frames)",
+   "start_still": {
+    "tool": "Nano Banana 2 (Flow image)",
+    "takes": 1,
+    "displayed_price": "0 (to be confirmed on the day)",
+    "brief": "Stylised 3D animated historical scene, Pixar-meets-Arcane painterly lighting, rich period wood, brass and glass textures, no text, no letters, no numbers, no watermark, 16:9. Same Hartford office and chair as P3:03a, Wells opens his eyes and touches his jaw in amazement, smiling at Riggs. Horace Wells reconstruction (J5684 ruling 1): age 29-30, medium build, wavy dark-brown hair fuller over the ears, high forehead, trim dark side-whiskers on the cheeks, bare upper lip and chin, dark frock coat kept on, dark waistcoat, high white collar, dark cravat. Posthumous-portrait basis: reconstruction, not verified likeness. All paper, labels, books, bottles and documents blank and unlettered; any sourced wording is added in edit by J5662.",
+    "generate_in_this_job": false
+   },
+   "coverage": "OK: 190 native frames >= needed",
+   "j2659_window_unchanged": true,
+   "route": "Flow, original model: Veo 3.1 - Lite"
+  },
+  {
+   "row_id": "P3:04b",
+   "timeline_s": [
+    202.74,
+    210.7
+   ],
+   "used_window_s": [
+    0.0,
+    7.96
+   ],
+   "used_duration_s": 7.96,
+   "frames_needed_24fps": 191.04,
+   "current_plate": {
+    "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P3_04b_t01.mp4",
+    "sha256": "65d624096819c5bdd5420d501bf5489439682b6fc5a52a7161579209691820e2",
+    "native_frames": 190,
+    "model": "Veo 3.1 - Lite"
+   },
+   "v02_verdict": "REPLACE",
+   "corrections": "Wells to spec, frock coat on; needs >=192 native frames for the unchanged 7.96 s window (see coverage).",
+   "characters": [
+    "wells"
+   ],
+   "references": {},
+   "clear_air_applies": true,
+   "cleared_start_frame": "none (current start frames share the defects; rejected plates are not start frames)",
+   "start_still": {
+    "tool": "Nano Banana 2 (Flow image)",
+    "takes": 1,
+    "displayed_price": "0 (to be confirmed on the day)",
+    "brief": "Stylised 3D animated historical scene, Pixar-meets-Arcane painterly lighting, rich period wood, brass and glass textures, no text, no letters, no numbers, no watermark, 16:9. Steep wooden Boston gallery tiers, students lean over the brass rail jeering and waving blank notebooks; below, Wells lowers his head over his gas bag. Horace Wells reconstruction (J5684 ruling 1): age 29-30, medium build, wavy dark-brown hair fuller over the ears, high forehead, trim dark side-whiskers on the cheeks, bare upper lip and chin, dark frock coat kept on, dark waistcoat, high white collar, dark cravat. Posthumous-portrait basis: reconstruction, not verified likeness. All paper, labels, books, bottles and documents blank and unlettered; any sourced wording is added in edit by J5662. Clear air: no smoke, steam, mist, vapour curls or visible gas anywhere (ether/chloroform depiction rule, J5684).",
+    "generate_in_this_job": false
+   },
+   "coverage": "ROUTE PROPOSED: Omni observed 192; unresolved until the new take is probed",
+   "j2659_window_unchanged": true,
+   "route": "Flow Omni 1.2 Flash (not original Lite): Lite returned 190 frames in 35/36 J4642 outputs, Omni 192 in 27/27 (FRAME_COUNT_EVIDENCE.json). Accept only if ffprobe nb_frames >= 192; otherwise coverage stays UNRESOLVED. Never stretch, freeze, loop or shift cuts."
+  },
+  {
+   "row_id": "P3:05a",
+   "timeline_s": [
+    210.7,
+    218.7
+   ],
+   "used_window_s": [
+    0.0,
+    8.0
+   ],
+   "used_duration_s": 8.0,
+   "frames_needed_24fps": 192.0,
+   "current_plate": {
+    "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P3_05a_t01.mp4",
+    "sha256": "3df70eaeaf5ba534359d749f5b00bf4a38fdf699c1a467bf5ddc3291bec18701",
+    "native_frames": 190,
+    "model": "Veo 3.1 - Lite"
+   },
+   "v02_verdict": "REPLACE",
+   "corrections": "Morton with bare upper lip + chin-strap beard (not the plan's \"neat moustache\"); needs >=192 native frames for 8.00 s window.",
+   "characters": [
+    "morton25"
+   ],
+   "references": {},
+   "clear_air_applies": false,
+   "cleared_start_frame": "none (current start frames share the defects; rejected plates are not start frames)",
+   "start_still": {
+    "tool": "Nano Banana 2 (Flow image)",
+    "takes": 1,
+    "displayed_price": "0 (to be confirmed on the day)",
+    "brief": "Stylised 3D animated historical scene, Pixar-meets-Arcane painterly lighting, rich period wood, brass and glass textures, no text, no letters, no numbers, no watermark, 16:9. Lower gallery row of the same Boston room, young Morton (25) stands watching with narrowed determined eyes, not laughing. W.T.G. Morton reconstruction anchored on Wellcome M0010199 (J5684 ruling 2): age 25, full dark wavy hair parted on his left, BARE upper lip, trim jawline/chin-strap beard, dark frock coat, dark waistcoat, high white collar, broad dark stock. 1846 facial hair remains FLAG. All paper, labels, books, bottles and documents blank and unlettered; any sourced wording is added in edit by J5662.",
+    "generate_in_this_job": false
+   },
+   "coverage": "ROUTE PROPOSED: Omni observed 192; unresolved until the new take is probed",
+   "j2659_window_unchanged": true,
+   "route": "Flow Omni 1.2 Flash (not original Lite): Lite returned 190 frames in 35/36 J4642 outputs, Omni 192 in 27/27 (FRAME_COUNT_EVIDENCE.json). Accept only if ffprobe nb_frames >= 192; otherwise coverage stays UNRESOLVED. Never stretch, freeze, loop or shift cuts."
+  },
+  {
+   "row_id": "P3:06a",
+   "timeline_s": [
+    226.68,
+    231.89
+   ],
+   "used_window_s": [
+    0.0,
+    5.21
+   ],
+   "used_duration_s": 5.21,
+   "frames_needed_24fps": 125.04,
+   "current_plate": {
+    "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P3_06a_t01.mp4",
+    "sha256": "69786215cc7f18ad4af4f5387584711c13fbbbace769098e7e20b0c0797fa47d",
+    "native_frames": 192,
+    "model": "Omni 1.2 Flash"
+   },
+   "v02_verdict": "REPLACE",
+   "corrections": "Fix internal morph (frames 61-65 table-edge superposition); Morton bare lip + chin-strap beard; flask unlabelled; two-necked globe kept.",
+   "characters": [
+    "morton27"
+   ],
+   "references": {},
+   "clear_air_applies": true,
+   "cleared_start_frame": "none (current start frames share the defects; rejected plates are not start frames)",
+   "start_still": {
+    "tool": "Nano Banana 2 (Flow image)",
+    "takes": 1,
+    "displayed_price": "0 (to be confirmed on the day)",
+    "brief": "Stylised 3D animated historical scene, Pixar-meets-Arcane painterly lighting, rich period wood, brass and glass textures, no text, no letters, no numbers, no watermark, 16:9. 16 Oct 1846 morning, Morton (27) hurries through double doors into the hospital operating dome cradling a two-necked glass ether globe. W.T.G. Morton as M0010199 anchor, age 27 (J5684 ruling 2): bare upper lip, trim chin-strap beard, costume identical across P3:06a and P3:06b. All paper, labels, books, bottles and documents blank and unlettered; any sourced wording is added in edit by J5662. Clear air: no smoke, steam, mist, vapour curls or visible gas anywhere (ether/chloroform depiction rule, J5684).",
+    "generate_in_this_job": false
+   },
+   "coverage": "OK: 190 native frames >= needed",
+   "j2659_window_unchanged": true,
+   "route": "Flow, original model: Omni 1.2 Flash"
+  },
+  {
+   "row_id": "P3:06b",
+   "timeline_s": [
+    231.89,
+    238.97
+   ],
+   "used_window_s": [
+    0.0,
+    7.08
+   ],
+   "used_duration_s": 7.08,
+   "frames_needed_24fps": 169.92,
+   "current_plate": {
+    "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P3_06b_t01.mp4",
+    "sha256": "4d26e56028633c78b124cd82755e3b83c1a9e33a0e6c795be792d7618db68a46",
+    "native_frames": 192,
+    "model": "Omni 1.2 Flash"
+   },
+   "v02_verdict": "REPLACE",
+   "corrections": "Morton same as P3:06a; Abbott adult upright in chair; globe neck arrangement identical to P3:06a; no smoke curls.",
+   "characters": [
+    "morton27",
+    "abbott"
+   ],
+   "references": {},
+   "clear_air_applies": true,
+   "cleared_start_frame": "none (current start frames share the defects; rejected plates are not start frames)",
+   "start_still": {
+    "tool": "Nano Banana 2 (Flow image)",
+    "takes": 1,
+    "displayed_price": "0 (to be confirmed on the day)",
+    "brief": "Stylised 3D animated historical scene, Pixar-meets-Arcane painterly lighting, rich period wood, brass and glass textures, no text, no letters, no numbers, no watermark, 16:9. Abbott seated upright in the operating chair, collar open at the left neck; Morton places the glass mouthpiece of the two-necked globe to his lips. W.T.G. Morton as M0010199 anchor, age 27 (J5684 ruling 2): bare upper lip, trim chin-strap beard, costume identical across P3:06a and P3:06b. Edward Gilbert Abbott, consistent adult fictional reconstruction (J5684 ruling 3): lean 21-year-old printer, clearly adult, messy medium brown hair, clean-shaven, open-collared pale linen shirt exposing the LEFT neck under the jaw, dark trousers, seated UPRIGHT in the same wooden operating chair (upholstery colour a reconstruction choice). Never a child, recliner or bed. All paper, labels, books, bottles and documents blank and unlettered; any sourced wording is added in edit by J5662. Clear air: no smoke, steam, mist, vapour curls or visible gas anywhere (ether/chloroform depiction rule, J5684).",
+    "generate_in_this_job": false
+   },
+   "coverage": "OK: 190 native frames >= needed",
+   "j2659_window_unchanged": true,
+   "route": "Flow, original model: Omni 1.2 Flash"
+  },
+  {
+   "row_id": "P3:07a",
+   "timeline_s": [
+    238.97,
+    244.08
+   ],
+   "used_window_s": [
+    0.0,
+    5.11
+   ],
+   "used_duration_s": 5.11,
+   "frames_needed_24fps": 122.64,
+   "current_plate": {
+    "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P3_07a_t01.mp4",
+    "sha256": "444af052e90289f050d899b157779bd52a0332181bfb7a41f9fd0a90787e0400",
+    "native_frames": 192,
+    "model": "Omni 1.2 Flash"
+   },
+   "v02_verdict": "REPLACE",
+   "corrections": "Abbott adult (never a child); canonical Explorer kept as is.",
+   "characters": [
+    "abbott"
+   ],
+   "references": {},
+   "clear_air_applies": true,
+   "cleared_start_frame": "none (current start frames share the defects; rejected plates are not start frames)",
+   "start_still": {
+    "tool": "Nano Banana 2 (Flow image)",
+    "takes": 1,
+    "displayed_price": "0 (to be confirmed on the day)",
+    "brief": "Stylised 3D animated historical scene, Pixar-meets-Arcane painterly lighting, rich period wood, brass and glass textures, no text, no letters, no numbers, no watermark, 16:9. [EXPLORER] front-row gallery, Explorer watches adult Abbott's hand relax on the chair armrest as he sleeps; Explorer lowers his open brass pocket watch. Edward Gilbert Abbott, consistent adult fictional reconstruction (J5684 ruling 3): lean 21-year-old printer, clearly adult, messy medium brown hair, clean-shaven, open-collared pale linen shirt exposing the LEFT neck under the jaw, dark trousers, seated UPRIGHT in the same wooden operating chair (upholstery colour a reconstruction choice). Never a child, recliner or bed. All paper, labels, books, bottles and documents blank and unlettered; any sourced wording is added in edit by J5662. Clear air: no smoke, steam, mist, vapour curls or visible gas anywhere (ether/chloroform depiction rule, J5684).",
+    "generate_in_this_job": false
+   },
+   "coverage": "OK: 190 native frames >= needed",
+   "j2659_window_unchanged": true,
+   "route": "Flow, original model: Omni 1.2 Flash"
+  },
+  {
+   "row_id": "P3:08a",
+   "timeline_s": [
+    244.08,
+    250.86
+   ],
+   "used_window_s": [
+    0.0,
+    6.78
+   ],
+   "used_duration_s": 6.78,
+   "frames_needed_24fps": 162.72,
+   "current_plate": {
+    "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P3_08a_t01.mp4",
+    "sha256": "91d9e0062436b151c5624b5bba79d8dc1af5e013a3dcc15cc23cf7baa3d40549",
+    "native_frames": 190,
+    "model": "Veo 3.1 - Lite"
+   },
+   "v02_verdict": "REPLACE",
+   "corrections": "Procedure at the LEFT NECK, not wrist/abdomen; upright wooden chair, not a mechanical recliner.",
+   "characters": [
+    "abbott",
+    "warren"
+   ],
+   "references": {},
+   "clear_air_applies": false,
+   "cleared_start_frame": "none (current start frames share the defects; rejected plates are not start frames)",
+   "start_still": {
+    "tool": "Nano Banana 2 (Flow image)",
+    "takes": 1,
+    "displayed_price": "0 (to be confirmed on the day)",
+    "brief": "Stylised 3D animated historical scene, Pixar-meets-Arcane painterly lighting, rich period wood, brass and glass textures, no text, no letters, no numbers, no watermark, 16:9. Warren leans over adult Abbott seated upright, working at the left side of the neck beneath the jaw in complete silence; gallery watches. Edward Gilbert Abbott, consistent adult fictional reconstruction (J5684 ruling 3): lean 21-year-old printer, clearly adult, messy medium brown hair, clean-shaven, open-collared pale linen shirt exposing the LEFT neck under the jaw, dark trousers, seated UPRIGHT in the same wooden operating chair (upholstery colour a reconstruction choice). Never a child, recliner or bed. John Collins Warren per PICTURE_PLAN_v02: 68, white-haired, clean-shaven, dark frock coat; operates at Abbott's LEFT NECK beneath the jaw. All paper, labels, books, bottles and documents blank and unlettered; any sourced wording is added in edit by J5662.",
+    "generate_in_this_job": false
+   },
+   "coverage": "OK: 190 native frames >= needed",
+   "j2659_window_unchanged": true,
+   "route": "Flow, original model: Veo 3.1 - Lite"
+  },
+  {
+   "row_id": "P3:08b",
+   "timeline_s": [
+    250.86,
+    258.5
+   ],
+   "used_window_s": [
+    0.0,
+    7.64
+   ],
+   "used_duration_s": 7.64,
+   "frames_needed_24fps": 183.36,
+   "current_plate": {
+    "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P3_08b_t01.mp4",
+    "sha256": "266c67e073d69c3bfb35e4d108d3dccb99c5c438304cf62d5bb5449cbc6f0c19",
+    "native_frames": 190,
+    "model": "Veo 3.1 - Lite"
+   },
+   "v02_verdict": "REPLACE",
+   "corrections": "No modern tubing stethoscopes or white coats; Abbott stays upright in the same chair with a small white linen dressing at left neck.",
+   "characters": [
+    "abbott",
+    "warren"
+   ],
+   "references": {},
+   "clear_air_applies": false,
+   "cleared_start_frame": "none (current start frames share the defects; rejected plates are not start frames)",
+   "start_still": {
+    "tool": "Nano Banana 2 (Flow image)",
+    "takes": 1,
+    "displayed_price": "0 (to be confirmed on the day)",
+    "brief": "Stylised 3D animated historical scene, Pixar-meets-Arcane painterly lighting, rich period wood, brass and glass textures, no text, no letters, no numbers, no watermark, 16:9. Warren straightens beside calm waking Abbott (upright chair, small neck dressing) and speaks to the tiers under the dome; period frock coats only. Edward Gilbert Abbott, consistent adult fictional reconstruction (J5684 ruling 3): lean 21-year-old printer, clearly adult, messy medium brown hair, clean-shaven, open-collared pale linen shirt exposing the LEFT neck under the jaw, dark trousers, seated UPRIGHT in the same wooden operating chair (upholstery colour a reconstruction choice). Never a child, recliner or bed. John Collins Warren per PICTURE_PLAN_v02: 68, white-haired, clean-shaven, dark frock coat; operates at Abbott's LEFT NECK beneath the jaw. All paper, labels, books, bottles and documents blank and unlettered; any sourced wording is added in edit by J5662.",
+    "generate_in_this_job": false
+   },
+   "coverage": "OK: 190 native frames >= needed",
+   "j2659_window_unchanged": true,
+   "route": "Flow, original model: Veo 3.1 - Lite"
+  },
+  {
+   "row_id": "P3:10a",
+   "timeline_s": [
+    263.97,
+    271.88
+   ],
+   "used_window_s": [
+    0.0,
+    7.91
+   ],
+   "used_duration_s": 7.91,
+   "frames_needed_24fps": 189.84,
+   "current_plate": {
+    "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P3_10a_t01.mp4",
+    "sha256": "658d98245249322012954fffee210be0f62d8c65e15c70cbbee5011ab5f1ab64",
+    "native_frames": 190,
+    "model": "Veo 3.1 - Lite"
+   },
+   "v02_verdict": "REPLACE",
+   "corrections": "Journals blank.",
+   "characters": [],
+   "references": {},
+   "clear_air_applies": false,
+   "cleared_start_frame": "none (current start frames share the defects; rejected plates are not start frames)",
+   "start_still": {
+    "tool": "Nano Banana 2 (Flow image)",
+    "takes": 1,
+    "displayed_price": "0 (to be confirmed on the day)",
+    "brief": "Stylised 3D animated historical scene, Pixar-meets-Arcane painterly lighting, rich period wood, brass and glass textures, no text, no letters, no numbers, no watermark, 16:9. Daylight ship's cabin table, leather mail pouch beside folded blank journals; grey Atlantic waves past the porthole. All paper, labels, books, bottles and documents blank and unlettered; any sourced wording is added in edit by J5662.",
+    "generate_in_this_job": false
+   },
+   "coverage": "OK: 190 native frames >= needed",
+   "j2659_window_unchanged": true,
+   "route": "Flow, original model: Veo 3.1 - Lite"
+  },
+  {
+   "row_id": "P4:02b",
+   "timeline_s": [
+    281.36,
+    285.86
+   ],
+   "used_window_s": [
+    0.0,
+    4.5
+   ],
+   "used_duration_s": 4.5,
+   "frames_needed_24fps": 108.0,
+   "current_plate": {
+    "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P4_02b_t01.mp4",
+    "sha256": "57a8d93200ff81fd1005dfa06abe03a1e351272c0474b1b2328824e2c7adb69e",
+    "native_frames": 192,
+    "model": "Omni 1.2 Flash"
+   },
+   "v02_verdict": "REPLACE",
+   "corrections": "Deed blank sealed parchment.",
+   "characters": [],
+   "references": {},
+   "clear_air_applies": false,
+   "cleared_start_frame": "none (current start frames share the defects; rejected plates are not start frames)",
+   "start_still": {
+    "tool": "Nano Banana 2 (Flow image)",
+    "takes": 1,
+    "displayed_price": "0 (to be confirmed on the day)",
+    "brief": "Stylised 3D animated historical scene, Pixar-meets-Arcane painterly lighting, rich period wood, brass and glass textures, no text, no letters, no numbers, no watermark, 16:9. Window daylight, glass apothecary bottle of orange-tinted liquid beside a blank red-wax-sealed parchment on a mahogany desk. All paper, labels, books, bottles and documents blank and unlettered; any sourced wording is added in edit by J5662.",
+    "generate_in_this_job": false
+   },
+   "coverage": "OK: 190 native frames >= needed",
+   "j2659_window_unchanged": true,
+   "route": "Flow, original model: Omni 1.2 Flash"
+  },
+  {
+   "row_id": "P4:03b",
+   "timeline_s": [
+    290.58,
+    297.5
+   ],
+   "used_window_s": [
+    0.0,
+    6.92
+   ],
+   "used_duration_s": 6.92,
+   "frames_needed_24fps": 166.08,
+   "current_plate": {
+    "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P4_03b_t01.mp4",
+    "sha256": "3e741aa887394b53a08f2d28d41e290cd6d3602a164e97118fc7a2cf53c561ca",
+    "native_frames": 192,
+    "model": "Omni 1.2 Flash"
+   },
+   "v02_verdict": "REPLACE",
+   "corrections": "Remove smoke-like curls: wafting shown by gesture and expression only.",
+   "characters": [],
+   "references": {},
+   "clear_air_applies": true,
+   "cleared_start_frame": "none (current start frames share the defects; rejected plates are not start frames)",
+   "start_still": {
+    "tool": "Nano Banana 2 (Flow image)",
+    "takes": 1,
+    "displayed_price": "0 (to be confirmed on the day)",
+    "brief": "Stylised 3D animated historical scene, Pixar-meets-Arcane painterly lighting, rich period wood, brass and glass textures, no text, no letters, no numbers, no watermark, 16:9. Two Boston surgeons in a bright ward corridor unstopper an orange-tinted bottle, waft a hand above it and exchange a knowing smile; no visible vapour. All paper, labels, books, bottles and documents blank and unlettered; any sourced wording is added in edit by J5662. Clear air: no smoke, steam, mist, vapour curls or visible gas anywhere (ether/chloroform depiction rule, J5684).",
+    "generate_in_this_job": false
+   },
+   "coverage": "OK: 190 native frames >= needed",
+   "j2659_window_unchanged": true,
+   "route": "Flow, original model: Omni 1.2 Flash"
+  },
+  {
+   "row_id": "P4:04a",
+   "timeline_s": [
+    297.5,
+    304.8
+   ],
+   "used_window_s": [
+    0.0,
+    7.3
+   ],
+   "used_duration_s": 7.3,
+   "frames_needed_24fps": 175.2,
+   "current_plate": {
+    "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P4_04a_t01.mp4",
+    "sha256": "e2ea0a623349e37e5cf546c7ec85ea67c732f2e5eb1affd163dc6cfaab6ee76b",
+    "native_frames": 190,
+    "model": "Veo 3.1 - Lite"
+   },
+   "v02_verdict": "REPLACE",
+   "corrections": "Desk papers blank.",
+   "characters": [],
+   "references": {},
+   "clear_air_applies": false,
+   "cleared_start_frame": "none (current start frames share the defects; rejected plates are not start frames)",
+   "start_still": {
+    "tool": "Nano Banana 2 (Flow image)",
+    "takes": 1,
+    "displayed_price": "0 (to be confirmed on the day)",
+    "brief": "Stylised 3D animated historical scene, Pixar-meets-Arcane painterly lighting, rich period wood, brass and glass textures, no text, no letters, no numbers, no watermark, 16:9. Book-lined Boston study, 37-year-old Holmes (clean-shaven, dark sideburns) dips a steel nib and writes on blank cream paper by window light (nib touches, no legible marks). All paper, labels, books, bottles and documents blank and unlettered; any sourced wording is added in edit by J5662.",
+    "generate_in_this_job": false
+   },
+   "coverage": "OK: 190 native frames >= needed",
+   "j2659_window_unchanged": true,
+   "route": "Flow, original model: Veo 3.1 - Lite"
+  },
+  {
+   "row_id": "P4:04b",
+   "timeline_s": [
+    304.8,
+    309.2
+   ],
+   "used_window_s": [
+    0.0,
+    4.4
+   ],
+   "used_duration_s": 4.4,
+   "frames_needed_24fps": 105.6,
+   "current_plate": {
+    "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P4_04b_t01.mp4",
+    "sha256": "8249e92394513fe22894325d63abbd24a996c64b3b2bb753b63effa6ad91358d",
+    "native_frames": 190,
+    "model": "Veo 3.1 - Lite"
+   },
+   "v02_verdict": "REPLACE",
+   "corrections": "Letter and bottle labels blank; remove modern binaural stethoscope.",
+   "characters": [],
+   "references": {},
+   "clear_air_applies": false,
+   "cleared_start_frame": "none (current start frames share the defects; rejected plates are not start frames)",
+   "start_still": {
+    "tool": "Nano Banana 2 (Flow image)",
+    "takes": 1,
+    "displayed_price": "0 (to be confirmed on the day)",
+    "brief": "Stylised 3D animated historical scene, Pixar-meets-Arcane painterly lighting, rich period wood, brass and glass textures, no text, no letters, no numbers, no watermark, 16:9. Close daylight push on a steel nib pen resting beside a blank cream letter and brass inkstand. All paper, labels, books, bottles and documents blank and unlettered; any sourced wording is added in edit by J5662.",
+    "generate_in_this_job": false
+   },
+   "coverage": "OK: 190 native frames >= needed",
+   "j2659_window_unchanged": true,
+   "route": "Flow, original model: Veo 3.1 - Lite"
+  },
+  {
+   "row_id": "P4:05a",
+   "timeline_s": [
+    314.5,
+    319.5
+   ],
+   "used_window_s": [
+    0.0,
+    5.0
+   ],
+   "used_duration_s": 5.0,
+   "frames_needed_24fps": 120.0,
+   "current_plate": {
+    "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P4_05a_t01.mp4",
+    "sha256": "300604462961774bb585c5f93318a268992d1bea7fcd75e19ac1c4aaedc8b1cd",
+    "native_frames": 192,
+    "model": "Omni 1.2 Flash"
+   },
+   "v02_verdict": "REPLACE",
+   "corrections": "Single continuous composition (no change at 3.0-3.5 s); pamphlets and petitions blank.",
+   "characters": [],
+   "references": {},
+   "clear_air_applies": false,
+   "cleared_start_frame": "none (current start frames share the defects; rejected plates are not start frames)",
+   "start_still": {
+    "tool": "Nano Banana 2 (Flow image)",
+    "takes": 1,
+    "displayed_price": "0 (to be confirmed on the day)",
+    "brief": "Stylised 3D animated historical scene, Pixar-meets-Arcane painterly lighting, rich period wood, brass and glass textures, no text, no letters, no numbers, no watermark, 16:9. Daylight marble table, blank pamphlets and sealed petitions pile beside the two-necked glass globe as a gloved hand slams down a blank sheet. All paper, labels, books, bottles and documents blank and unlettered; any sourced wording is added in edit by J5662.",
+    "generate_in_this_job": false
+   },
+   "coverage": "OK: 190 native frames >= needed",
+   "j2659_window_unchanged": true,
+   "route": "Flow, original model: Omni 1.2 Flash"
+  },
+  {
+   "row_id": "P4:05b",
+   "timeline_s": [
+    319.5,
+    326.94
+   ],
+   "used_window_s": [
+    0.0,
+    7.44
+   ],
+   "used_duration_s": 7.44,
+   "frames_needed_24fps": 178.56,
+   "current_plate": {
+    "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P4_05b_t01.mp4",
+    "sha256": "3cf3bf2801e431d3145238564507b6cbe8373025f75fabd5b5e0692c7d5417de",
+    "native_frames": 192,
+    "model": "Omni 1.2 Flash"
+   },
+   "v02_verdict": "REPLACE",
+   "corrections": "Notebook unlettered; keep spectacles, bottle, mineral room.",
+   "characters": [],
+   "references": {},
+   "clear_air_applies": false,
+   "cleared_start_frame": "none (current start frames share the defects; rejected plates are not start frames)",
+   "start_still": {
+    "tool": "Nano Banana 2 (Flow image)",
+    "takes": 1,
+    "displayed_price": "0 (to be confirmed on the day)",
+    "brief": "Stylised 3D animated historical scene, Pixar-meets-Arcane painterly lighting, rich period wood, brass and glass textures, no text, no letters, no numbers, no watermark, 16:9. Boston mineral-lined laboratory, Charles Jackson (41, wire spectacles) points insistently at a blank open notebook beside a plain bottle. All paper, labels, books, bottles and documents blank and unlettered; any sourced wording is added in edit by J5662.",
+    "generate_in_this_job": false
+   },
+   "coverage": "OK: 190 native frames >= needed",
+   "j2659_window_unchanged": true,
+   "route": "Flow, original model: Omni 1.2 Flash"
+  },
+  {
+   "row_id": "P4:07a",
+   "timeline_s": [
+    333.9,
+    339.25
+   ],
+   "used_window_s": [
+    0.0,
+    5.35
+   ],
+   "used_duration_s": 5.35,
+   "frames_needed_24fps": 128.4,
+   "current_plate": {
+    "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P4_07a_t01.mp4",
+    "sha256": "7a2fbcd49eb5877665b3178cfa386edc5cd27a984cfe89753f33bf5872b51b51",
+    "native_frames": 190,
+    "model": "Veo 3.1 - Lite"
+   },
+   "v02_verdict": "REPLACE",
+   "corrections": "Newspapers blank (columns as grey texture only); remove modern stethoscope.",
+   "characters": [],
+   "references": {},
+   "clear_air_applies": false,
+   "cleared_start_frame": "none (current start frames share the defects; rejected plates are not start frames)",
+   "start_still": {
+    "tool": "Nano Banana 2 (Flow image)",
+    "takes": 1,
+    "displayed_price": "0 (to be confirmed on the day)",
+    "brief": "Stylised 3D animated historical scene, Pixar-meets-Arcane painterly lighting, rich period wood, brass and glass textures, no text, no letters, no numbers, no watermark, 16:9. Slow daylight pan over stacks of blank broadsheets and bound testimony on a dark mahogany table. All paper, labels, books, bottles and documents blank and unlettered; any sourced wording is added in edit by J5662.",
+    "generate_in_this_job": false
+   },
+   "coverage": "OK: 190 native frames >= needed",
+   "j2659_window_unchanged": true,
+   "route": "Flow, original model: Veo 3.1 - Lite"
+  },
+  {
+   "row_id": "P4:07b",
+   "timeline_s": [
+    339.25,
+    342.44
+   ],
+   "used_window_s": [
+    0.0,
+    3.19
+   ],
+   "used_duration_s": 3.19,
+   "frames_needed_24fps": 76.56,
+   "current_plate": {
+    "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P4_07b_t01.mp4",
+    "sha256": "313ce59b40d43100e4875f80670e00d2a6886f752eaebc8cb14872eeb2a2811c",
+    "native_frames": 190,
+    "model": "Veo 3.1 - Lite"
+   },
+   "v02_verdict": "REPLACE",
+   "corrections": "Legal bills blank.",
+   "characters": [],
+   "references": {},
+   "clear_air_applies": false,
+   "cleared_start_frame": "none (current start frames share the defects; rejected plates are not start frames)",
+   "start_still": {
+    "tool": "Nano Banana 2 (Flow image)",
+    "takes": 1,
+    "displayed_price": "0 (to be confirmed on the day)",
+    "brief": "Stylised 3D animated historical scene, Pixar-meets-Arcane painterly lighting, rich period wood, brass and glass textures, no text, no letters, no numbers, no watermark, 16:9. Pull-back over a wooden gavel beside an empty worn leather purse and blank bills on a law-office table. All paper, labels, books, bottles and documents blank and unlettered; any sourced wording is added in edit by J5662.",
+    "generate_in_this_job": false
+   },
+   "coverage": "OK: 190 native frames >= needed",
+   "j2659_window_unchanged": true,
+   "route": "Flow, original model: Veo 3.1 - Lite"
+  },
+  {
+   "row_id": "P4:08a",
+   "timeline_s": [
+    342.44,
+    349.5
+   ],
+   "used_window_s": [
+    0.0,
+    7.06
+   ],
+   "used_duration_s": 7.06,
+   "frames_needed_24fps": 169.44,
+   "current_plate": {
+    "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P4_08a_t01.mp4",
+    "sha256": "50d6f820a5d5360871ff38a3d9ae40f8cb916216bc9aefb15184dc5d3f0b2df9",
+    "native_frames": 190,
+    "model": "Veo 3.1 - Lite"
+   },
+   "v02_verdict": "REPLACE",
+   "corrections": "Distant monument shows ONE standing figure on a tall slim column; DSC04197 = turbaned bearded robed man supporting a limp youth, on a foliate capital over a clustered polished red-granite column. Either match that silhouette at distance or keep no identifiable monument in frame (Chief choice).",
+   "characters": [],
+   "references": {
+    "DSC04197": {
+     "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J2563_archive_sources_v08/P4_08b_ether_monument.jpg",
+     "sha256": "a97f61e85f4104044202a05b355d0754d07a3abc64e27a34e470e3b918c490fd",
+     "licence": "CC0",
+     "use": "reference-only for generated stills; on-screen reuse only as the existing credited J2563 archive composite"
+    }
+   },
+   "clear_air_applies": false,
+   "cleared_start_frame": "none (current start frames share the defects; rejected plates are not start frames)",
+   "start_still": {
+    "tool": "Nano Banana 2 (Flow image)",
+    "takes": 1,
+    "displayed_price": "0 (to be confirmed on the day)",
+    "brief": "Stylised 3D animated historical scene, Pixar-meets-Arcane painterly lighting, rich period wood, brass and glass textures, no text, no letters, no numbers, no watermark, 16:9. Tree-lined gravel path in Boston Public Garden, morning, leading toward the Ether Monument: two-figure group on a foliate capital over a clustered red-granite column (DSC04197 silhouette). All paper, labels, books, bottles and documents blank and unlettered; any sourced wording is added in edit by J5662.",
+    "generate_in_this_job": false
+   },
+   "coverage": "OK: 190 native frames >= needed",
+   "j2659_window_unchanged": true,
+   "route": "Flow, original model: Veo 3.1 - Lite"
+  },
+  {
+   "row_id": "P4:09a",
+   "timeline_s": [
+    354.8,
+    360.2
+   ],
+   "used_window_s": [
+    0.0,
+    5.4
+   ],
+   "used_duration_s": 5.4,
+   "frames_needed_24fps": 129.6,
+   "current_plate": {
+    "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P4_09a_t01.mp4",
+    "sha256": "af080af183d45252fa54b1fad05e3269c0b4bb0087bcab2b299c83d3f5661e40",
+    "native_frames": 190,
+    "model": "Veo 3.1 - Lite"
+   },
+   "v02_verdict": "REFERENCE_UNRESOLVED",
+   "corrections": "Plate relief (frock-coated man tending a reclining woman) is not the crowning group; DSC04197 shows no base panels, so the panel cannot be proved wrong or right from cleared references. Option A (proposed): NO CHANGE for J5669, used only as an unnamed text-free relief, with no claim it reproduces the real panel. Option B: replace with a close shot of the crowning group per DSC04197.",
+   "characters": [],
+   "references": {
+    "DSC04197": {
+     "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J2563_archive_sources_v08/P4_08b_ether_monument.jpg",
+     "sha256": "a97f61e85f4104044202a05b355d0754d07a3abc64e27a34e470e3b918c490fd",
+     "licence": "CC0",
+     "use": "reference-only for generated stills; on-screen reuse only as the existing credited J2563 archive composite"
+    }
+   },
+   "clear_air_applies": false,
+   "cleared_start_frame": "none (current start frames share the defects; rejected plates are not start frames)",
+   "start_still": {
+    "tool": "Nano Banana 2 (Flow image)",
+    "takes": 1,
+    "displayed_price": "0 (to be confirmed on the day)",
+    "brief": "Stylised 3D animated historical scene, Pixar-meets-Arcane painterly lighting, rich period wood, brass and glass textures, no text, no letters, no numbers, no watermark, 16:9. Option B only: close daylight shot of the Ether Monument crowning group (turbaned, bearded, robed man supporting a limp youth) above the foliate capital, autumn leaves; no inscriptions. All paper, labels, books, bottles and documents blank and unlettered; any sourced wording is added in edit by J5662.",
+    "generate_in_this_job": false
+   },
+   "coverage": "OK: 190 native frames >= needed",
+   "j2659_window_unchanged": true,
+   "route": "Flow, original model: Veo 3.1 - Lite"
+  },
+  {
+   "row_id": "P4:09b",
+   "timeline_s": [
+    360.2,
+    366.26
+   ],
+   "used_window_s": [
+    0.0,
+    6.06
+   ],
+   "used_duration_s": 6.06,
+   "frames_needed_24fps": 145.44,
+   "current_plate": {
+    "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P4_09b_t01.mp4",
+    "sha256": "b93fc94e4635526f87d49945e1c715c047153b50b20d6325fd5431356c21171b",
+    "native_frames": 192,
+    "model": "Omni 1.2 Flash"
+   },
+   "v02_verdict": "REPLACE",
+   "corrections": "Plate vessel = spherical globe, central tube, side tap, brass circulating loop, vapour puff ~3.0 s. Squire L0057829 = pear-shaped glass upper chamber filled with sponge, brass cap and side tap, over a wide conical glass flask, black flexible tube to a dark mouthpiece.",
+   "characters": [
+    "liston"
+   ],
+   "references": {
+    "L0057829": {
+     "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J2563_archive_sources_v09/P5_03a_squire_L0057829.jpg",
+     "sha256": "749ef816af10cd35a5e43b84fa179f3ab150dcbbb075dfb167e635a61dbc52a5",
+     "licence": "CC BY 4.0 Wellcome",
+     "use": "reference-only geometry (no pixel reuse in generated still); on-screen reuse only via credited P5:03a composite"
+    }
+   },
+   "clear_air_applies": true,
+   "cleared_start_frame": "none (current start frames share the defects; rejected plates are not start frames)",
+   "start_still": {
+    "tool": "Nano Banana 2 (Flow image)",
+    "takes": 1,
+    "displayed_price": "0 (to be confirmed on the day)",
+    "brief": "Stylised 3D animated historical scene, Pixar-meets-Arcane painterly lighting, rich period wood, brass and glass textures, no text, no letters, no numbers, no watermark, 16:9. Pale winter daylight in a wooden London operating theatre, Dec 1846; a Squire-type inhaler (per L0057829 geometry) stands ready on a small table by the operating table. Robert Liston (J5667 v02, accepted with 6-year age adjustment): age 52, tall and broad, high receding domed forehead, dark-to-greying wavy hair at the temples, trim greying side-whiskers, bare upper lip and chin, double-breasted dark frock coat, high white collar, dark stock. Same across P4:09b, P5:02a, P5:02b, P5:03b. All paper, labels, books, bottles and documents blank and unlettered; any sourced wording is added in edit by J5662. Clear air: no smoke, steam, mist, vapour curls or visible gas anywhere (ether/chloroform depiction rule, J5684).",
+    "generate_in_this_job": false
+   },
+   "coverage": "OK: 190 native frames >= needed",
+   "j2659_window_unchanged": true,
+   "route": "Flow, original model: Omni 1.2 Flash"
+  },
+  {
+   "row_id": "P5:02a",
+   "timeline_s": [
+    371.03,
+    374.8
+   ],
+   "used_window_s": [
+    0.0,
+    3.77
+   ],
+   "used_duration_s": 3.77,
+   "frames_needed_24fps": 90.48,
+   "current_plate": {
+    "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P5_02a_t01.mp4",
+    "sha256": "991bb28bceef6aaadfea743b7bc184ad9828dfabfdc80a8cdaa2c052b3c047c9",
+    "native_frames": 192,
+    "model": "Omni 1.2 Flash"
+   },
+   "v02_verdict": "REPLACE",
+   "corrections": "Plate vessel = brass-capped cylindrical jar holding a white cloud, clear tube, glass cup. Use L0057829 geometry; nothing white or cloudy inside the glass.",
+   "characters": [
+    "liston"
+   ],
+   "references": {
+    "L0057829": {
+     "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J2563_archive_sources_v09/P5_03a_squire_L0057829.jpg",
+     "sha256": "749ef816af10cd35a5e43b84fa179f3ab150dcbbb075dfb167e635a61dbc52a5",
+     "licence": "CC BY 4.0 Wellcome",
+     "use": "reference-only geometry (no pixel reuse in generated still); on-screen reuse only via credited P5:03a composite"
+    }
+   },
+   "clear_air_applies": true,
+   "cleared_start_frame": "none (current start frames share the defects; rejected plates are not start frames)",
+   "start_still": {
+    "tool": "Nano Banana 2 (Flow image)",
+    "takes": 1,
+    "displayed_price": "0 (to be confirmed on the day)",
+    "brief": "Stylised 3D animated historical scene, Pixar-meets-Arcane painterly lighting, rich period wood, brass and glass textures, no text, no letters, no numbers, no watermark, 16:9. Packed London theatre 21 Dec 1846; Liston (52) beside the patient (36) while a student holds the black-tube mouthpiece of a Squire-type inhaler (L0057829) to his face. Robert Liston (J5667 v02, accepted with 6-year age adjustment): age 52, tall and broad, high receding domed forehead, dark-to-greying wavy hair at the temples, trim greying side-whiskers, bare upper lip and chin, double-breasted dark frock coat, high white collar, dark stock. Same across P4:09b, P5:02a, P5:02b, P5:03b. All paper, labels, books, bottles and documents blank and unlettered; any sourced wording is added in edit by J5662. Clear air: no smoke, steam, mist, vapour curls or visible gas anywhere (ether/chloroform depiction rule, J5684).",
+    "generate_in_this_job": false
+   },
+   "coverage": "OK: 190 native frames >= needed",
+   "j2659_window_unchanged": true,
+   "route": "Flow, original model: Omni 1.2 Flash"
+  },
+  {
+   "row_id": "P5:02b",
+   "timeline_s": [
+    374.8,
+    379.84
+   ],
+   "used_window_s": [
+    0.0,
+    5.04
+   ],
+   "used_duration_s": 5.04,
+   "frames_needed_24fps": 120.96,
+   "current_plate": {
+    "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P5_02b_t01.mp4",
+    "sha256": "380459aa0c55c801363627d38e45703e178c66bc9f1a05f39d980f477e58f32a",
+    "native_frames": 190,
+    "model": "Veo 3.1 - Lite"
+   },
+   "v02_verdict": "REPLACE",
+   "corrections": "Liston and apparatus identical to P5:02a; bottles unlabelled.",
+   "characters": [
+    "liston"
+   ],
+   "references": {
+    "L0057829": {
+     "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J2563_archive_sources_v09/P5_03a_squire_L0057829.jpg",
+     "sha256": "749ef816af10cd35a5e43b84fa179f3ab150dcbbb075dfb167e635a61dbc52a5",
+     "licence": "CC BY 4.0 Wellcome",
+     "use": "reference-only geometry (no pixel reuse in generated still); on-screen reuse only via credited P5:03a composite"
+    }
+   },
+   "clear_air_applies": true,
+   "cleared_start_frame": "none (current start frames share the defects; rejected plates are not start frames)",
+   "start_still": {
+    "tool": "Nano Banana 2 (Flow image)",
+    "takes": 1,
+    "displayed_price": "0 (to be confirmed on the day)",
+    "brief": "Stylised 3D animated historical scene, Pixar-meets-Arcane painterly lighting, rich period wood, brass and glass textures, no text, no letters, no numbers, no watermark, 16:9. Patient relaxed on the London table; mouthpiece lifted away, he opens his eyes calmly toward Liston. Robert Liston (J5667 v02, accepted with 6-year age adjustment): age 52, tall and broad, high receding domed forehead, dark-to-greying wavy hair at the temples, trim greying side-whiskers, bare upper lip and chin, double-breasted dark frock coat, high white collar, dark stock. Same across P4:09b, P5:02a, P5:02b, P5:03b. All paper, labels, books, bottles and documents blank and unlettered; any sourced wording is added in edit by J5662. Clear air: no smoke, steam, mist, vapour curls or visible gas anywhere (ether/chloroform depiction rule, J5684).",
+    "generate_in_this_job": false
+   },
+   "coverage": "OK: 190 native frames >= needed",
+   "j2659_window_unchanged": true,
+   "route": "Flow, original model: Veo 3.1 - Lite"
+  },
+  {
+   "row_id": "P5:03b",
+   "timeline_s": [
+    387.8,
+    395.2
+   ],
+   "used_window_s": [
+    0.0,
+    7.4
+   ],
+   "used_duration_s": 7.4,
+   "frames_needed_24fps": 177.6,
+   "current_plate": {
+    "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P5_03b_t01.mp4",
+    "sha256": "1c0bdf87c249e6fcf2d162ba213904dbac5674825276a847fb86ef498ef39f6a",
+    "native_frames": 192,
+    "model": "Veo 3.1 - Lite"
+   },
+   "v02_verdict": "REPLACE",
+   "corrections": "Liston grey/receding per spec, not a younger brown-haired man.",
+   "characters": [
+    "liston"
+   ],
+   "references": {
+    "L0057829": {
+     "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J2563_archive_sources_v09/P5_03a_squire_L0057829.jpg",
+     "sha256": "749ef816af10cd35a5e43b84fa179f3ab150dcbbb075dfb167e635a61dbc52a5",
+     "licence": "CC BY 4.0 Wellcome",
+     "use": "reference-only geometry (no pixel reuse in generated still); on-screen reuse only via credited P5:03a composite"
+    }
+   },
+   "clear_air_applies": false,
+   "cleared_start_frame": "none (current start frames share the defects; rejected plates are not start frames)",
+   "start_still": {
+    "tool": "Nano Banana 2 (Flow image)",
+    "takes": 1,
+    "displayed_price": "0 (to be confirmed on the day)",
+    "brief": "Stylised 3D animated historical scene, Pixar-meets-Arcane painterly lighting, rich period wood, brass and glass textures, no text, no letters, no numbers, no watermark, 16:9. Liston gestures toward the Squire-type apparatus and addresses the packed London tiers. Robert Liston (J5667 v02, accepted with 6-year age adjustment): age 52, tall and broad, high receding domed forehead, dark-to-greying wavy hair at the temples, trim greying side-whiskers, bare upper lip and chin, double-breasted dark frock coat, high white collar, dark stock. Same across P4:09b, P5:02a, P5:02b, P5:03b. All paper, labels, books, bottles and documents blank and unlettered; any sourced wording is added in edit by J5662.",
+    "generate_in_this_job": false
+   },
+   "coverage": "OK: 190 native frames >= needed",
+   "j2659_window_unchanged": true,
+   "route": "Flow, original model: Veo 3.1 - Lite"
+  },
+  {
+   "row_id": "P5:04b",
+   "timeline_s": [
+    401.96,
+    409.5
+   ],
+   "used_window_s": [
+    0.0,
+    7.54
+   ],
+   "used_duration_s": 7.54,
+   "frames_needed_24fps": 180.96,
+   "current_plate": {
+    "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P5_04b_t01.mp4",
+    "sha256": "9fadb98ab5a19d742fa87ba479178c366fc235e7a3b10cfc8e33346c4f43c906",
+    "native_frames": 192,
+    "model": "Omni 1.2 Flash"
+   },
+   "v02_verdict": "REPLACE",
+   "corrections": "Evening, not daylight; dark side whiskers; remove smoke wisp at 5.0-7.0 s.",
+   "characters": [
+    "simpson"
+   ],
+   "references": {},
+   "clear_air_applies": true,
+   "cleared_start_frame": "none (current start frames share the defects; rejected plates are not start frames)",
+   "start_still": {
+    "tool": "Nano Banana 2 (Flow image)",
+    "takes": 1,
+    "displayed_price": "0 (to be confirmed on the day)",
+    "brief": "Stylised 3D animated historical scene, Pixar-meets-Arcane painterly lighting, rich period wood, brass and glass textures, no text, no letters, no numbers, no watermark, 16:9. Evening Edinburgh townhouse dining room, Nov 1847, Simpson (36) holds up a small cut-glass bottle of clear liquid toward the lamp-lit room (lamp glow allowed; no flame smoke). James Young Simpson (J5684 ruling 6): age 36, dark side whiskers, bare lip and chin centre, evening interior light, same costume across P5:04b-P5:05b; hair colour/fullness are reconstruction choices. All paper, labels, books, bottles and documents blank and unlettered; any sourced wording is added in edit by J5662. Clear air: no smoke, steam, mist, vapour curls or visible gas anywhere (ether/chloroform depiction rule, J5684).",
+    "generate_in_this_job": false
+   },
+   "coverage": "OK: 190 native frames >= needed",
+   "j2659_window_unchanged": true,
+   "route": "Flow, original model: Omni 1.2 Flash"
+  },
+  {
+   "row_id": "P5:05a",
+   "timeline_s": [
+    409.5,
+    415.48
+   ],
+   "used_window_s": [
+    0.0,
+    5.98
+   ],
+   "used_duration_s": 5.98,
+   "frames_needed_24fps": 143.52,
+   "current_plate": {
+    "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P5_05a_t01.mp4",
+    "sha256": "a850131ae7ced1ac2b2be39cd0d01853e300d1c0e4abf090160463f7772517c9",
+    "native_frames": 192,
+    "model": "Omni 1.2 Flash"
+   },
+   "v02_verdict": "REPLACE",
+   "corrections": "Simpson same as P5:04b; two assistants distinct and consistent.",
+   "characters": [
+    "simpson"
+   ],
+   "references": {},
+   "clear_air_applies": true,
+   "cleared_start_frame": "none (current start frames share the defects; rejected plates are not start frames)",
+   "start_still": {
+    "tool": "Nano Banana 2 (Flow image)",
+    "takes": 1,
+    "displayed_price": "0 (to be confirmed on the day)",
+    "brief": "Stylised 3D animated historical scene, Pixar-meets-Arcane painterly lighting, rich period wood, brass and glass textures, no text, no letters, no numbers, no watermark, 16:9. Same dining room, Simpson and two young assistants in dark frock coats lean over small glass tumblers, sniffing; nothing visible rising. James Young Simpson (J5684 ruling 6): age 36, dark side whiskers, bare lip and chin centre, evening interior light, same costume across P5:04b-P5:05b; hair colour/fullness are reconstruction choices. All paper, labels, books, bottles and documents blank and unlettered; any sourced wording is added in edit by J5662. Clear air: no smoke, steam, mist, vapour curls or visible gas anywhere (ether/chloroform depiction rule, J5684).",
+    "generate_in_this_job": false
+   },
+   "coverage": "OK: 190 native frames >= needed",
+   "j2659_window_unchanged": true,
+   "route": "Flow, original model: Omni 1.2 Flash"
+  },
+  {
+   "row_id": "P5:05b",
+   "timeline_s": [
+    415.48,
+    420.5
+   ],
+   "used_window_s": [
+    0.0,
+    5.02
+   ],
+   "used_duration_s": 5.02,
+   "frames_needed_24fps": 120.48,
+   "current_plate": {
+    "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P5_05b_t01.mp4",
+    "sha256": "ff6339b359a39c25497acc0b5004584808f570c44d7625733d99c2254de0b0da",
+    "native_frames": 192,
+    "model": "Omni 1.2 Flash"
+   },
+   "v02_verdict": "REPLACE",
+   "corrections": "Same three men as P5:05a (faces, hair, coats).",
+   "characters": [
+    "simpson"
+   ],
+   "references": {},
+   "clear_air_applies": false,
+   "cleared_start_frame": "none (current start frames share the defects; rejected plates are not start frames)",
+   "start_still": {
+    "tool": "Nano Banana 2 (Flow image)",
+    "takes": 1,
+    "displayed_price": "0 (to be confirmed on the day)",
+    "brief": "Stylised 3D animated historical scene, Pixar-meets-Arcane painterly lighting, rich period wood, brass and glass textures, no text, no letters, no numbers, no watermark, 16:9. Same room, the same three men slumped peacefully on the carpet beside carved chairs. James Young Simpson (J5684 ruling 6): age 36, dark side whiskers, bare lip and chin centre, evening interior light, same costume across P5:04b-P5:05b; hair colour/fullness are reconstruction choices. All paper, labels, books, bottles and documents blank and unlettered; any sourced wording is added in edit by J5662.",
+    "generate_in_this_job": false
+   },
+   "coverage": "OK: 190 native frames >= needed",
+   "j2659_window_unchanged": true,
+   "route": "Flow, original model: Omni 1.2 Flash"
+  },
+  {
+   "row_id": "P5:07b",
+   "timeline_s": [
+    437.6,
+    444.14
+   ],
+   "used_window_s": [
+    0.0,
+    6.54
+   ],
+   "used_duration_s": 6.54,
+   "frames_needed_24fps": 156.96,
+   "current_plate": {
+    "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P5_07b_t01.mp4",
+    "sha256": "21e98ad52bf541d6f83e6c44bfaaf555ac23596b7833fb83d889036a7a7b716d",
+    "native_frames": 192,
+    "model": "Omni 1.2 Flash"
+   },
+   "v02_verdict": "REPLACE",
+   "corrections": "Plate: brass cylinders with dial gauges and spouts, loose tan nose-cups, rising smoke curl ~3.3 s. L0058154 Snow-type = plain nickel-silver cylinder with engraved crest plate and lidded top, green thread-wrapped flexible tube, brass face-piece lined with green velvet; no dials or gauges.",
+   "characters": [],
+   "references": {
+    "L0058154": {
+     "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J2563_archive_sources_v09/P5_07a_snow_L0058154.jpg",
+     "sha256": "4d21dcede9257f4f3240dc69acfe90a54145b4e14dafaa056df4a355371d11eb",
+     "licence": "CC BY 4.0 Wellcome",
+     "use": "reference-only geometry; on-screen reuse only via credited P5:07a composite"
+    }
+   },
+   "clear_air_applies": true,
+   "cleared_start_frame": "none (current start frames share the defects; rejected plates are not start frames)",
+   "start_still": {
+    "tool": "Nano Banana 2 (Flow image)",
+    "takes": 1,
+    "displayed_price": "0 (to be confirmed on the day)",
+    "brief": "Stylised 3D animated historical scene, Pixar-meets-Arcane painterly lighting, rich period wood, brass and glass textures, no text, no letters, no numbers, no watermark, 16:9. Bright morning Victorian dispensary shelf with a neat row of Snow-type inhalers (L0058154 geometry) and blank graduated glass bottles. All paper, labels, books, bottles and documents blank and unlettered; any sourced wording is added in edit by J5662. Clear air: no smoke, steam, mist, vapour curls or visible gas anywhere (ether/chloroform depiction rule, J5684).",
+    "generate_in_this_job": false
+   },
+   "coverage": "OK: 190 native frames >= needed",
+   "j2659_window_unchanged": true,
+   "route": "Flow, original model: Omni 1.2 Flash"
+  },
+  {
+   "row_id": "P5:09a",
+   "timeline_s": [
+    451.8,
+    458.5
+   ],
+   "used_window_s": [
+    0.0,
+    6.7
+   ],
+   "used_duration_s": 6.7,
+   "frames_needed_24fps": 160.8,
+   "current_plate": {
+    "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P5_09a_t01.mp4",
+    "sha256": "cc13bdd2f3c82ca6573b3829b24202192afca7e70c846324c11a26c0c8c249a3",
+    "native_frames": 190,
+    "model": "Veo 3.1 - Lite"
+   },
+   "v02_verdict": "REPLACE",
+   "corrections": "Exactly one float per Thorpe tube (J5684 ruling 4); no screen text. Final alignment to the Today passage stays with J5678; plan now, no circular wait.",
+   "characters": [],
+   "references": {},
+   "clear_air_applies": false,
+   "cleared_start_frame": "none (current start frames share the defects; rejected plates are not start frames)",
+   "start_still": {
+    "tool": "Nano Banana 2 (Flow image)",
+    "takes": 1,
+    "displayed_price": "0 (to be confirmed on the day)",
+    "brief": "Stylised 3D animated historical scene, Pixar-meets-Arcane painterly lighting, rich period wood, brass and glass textures, no text, no letters, no numbers, no watermark, 16:9. Close daylight shot of modern colour-coded anaesthetic vaporiser dials and a flowmeter bank, one float per glass tube, no emissive text. All paper, labels, books, bottles and documents blank and unlettered; any sourced wording is added in edit by J5662.",
+    "generate_in_this_job": false
+   },
+   "coverage": "OK: 190 native frames >= needed",
+   "j2659_window_unchanged": true,
+   "route": "Flow, original model: Veo 3.1 - Lite"
+  },
+  {
+   "row_id": "P5:15a",
+   "timeline_s": [
+    516.5,
+    524.2
+   ],
+   "used_window_s": [
+    0.0,
+    7.7
+   ],
+   "used_duration_s": 7.7,
+   "frames_needed_24fps": 184.8,
+   "current_plate": {
+    "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P5_15a_t01.mp4",
+    "sha256": "10f5f2038da9d3500540b57b1aa00b3ea955b333ebcf2ce567c4e3132d829efe",
+    "native_frames": 192,
+    "model": "Omni 1.2 Flash"
+   },
+   "v02_verdict": "REPLACE",
+   "corrections": "Plate: single brass boiler on burner emitting a dense billowing cloud; no paired vessel. M0003436: brass boiler spray with its separate small glass solution vessel beside it (paired/aspirating assembly) on a stool, fine straight diverging spray. Keep sourced FINE AQUEOUS SPRAY; no dense cloud. Tray material not a reason on its own.",
+   "characters": [],
+   "references": {
+    "M0003436": {
+     "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J2563_archive_sources_v09/P5_14a_lister_M0003436.jpg",
+     "sha256": "cd842561e025c5d45a8972991ec1a2783272ede4b9dc07a0d9bb3c39e4b4da94",
+     "licence": "CC BY 4.0 Wellcome",
+     "use": "reference-only geometry; on-screen reuse only via credited P5:14a composite"
+    }
+   },
+   "clear_air_applies": false,
+   "cleared_start_frame": "none (current start frames share the defects; rejected plates are not start frames)",
+   "start_still": {
+    "tool": "Nano Banana 2 (Flow image)",
+    "takes": 1,
+    "displayed_price": "0 (to be confirmed on the day)",
+    "brief": "Stylised 3D animated historical scene, Pixar-meets-Arcane painterly lighting, rich period wood, brass and glass textures, no text, no letters, no numbers, no watermark, 16:9. Sunlit 1860s Glasgow bench: brass compound microscope and a Lister carbolic steam spray with its paired glass solution vessel (M0003436 arrangement) giving a fine straight spray across a surgical tray. All paper, labels, books, bottles and documents blank and unlettered; any sourced wording is added in edit by J5662. Spray: fine aqueous carbolic spray in straight diverging lines is allowed (sourced); no billowing cloud.",
+    "generate_in_this_job": false
+   },
+   "coverage": "OK: 190 native frames >= needed",
+   "j2659_window_unchanged": true,
+   "route": "Flow, original model: Omni 1.2 Flash"
+  }
+ ],
+ "clear_air_rows": 13,
+ "pricing": "PENDING step 5: live Flow model list, displayed per-output prices, Ultra balance and pending charges not yet read. 426 credits (18 Lite x5 + 14 Omni x24) is historical arithmetic only, not a cap."
+}
