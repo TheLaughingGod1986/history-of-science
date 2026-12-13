@@ -24,7 +24,26 @@
    "live_owner": "/Volumes/MiniWork/scratch/J5718/wt"
   },
   "precheck": "re-verify J5133 is done, no open PR or active process uses ~/_desk/J5133/wt, and git -C HOS worktree list --porcelain does NOT list ~/_desk/J5133/wt; NEVER run git -C or git worktree remove here because its stale .git pointer collides with live worktree /Volumes/MiniWork/scratch/J5718/wt",
-  "ruling": "J5296 (Round-2 follow-up to J4983, verified 2026-12-13): J5133 done, 0 open HOS PRs, 0 active processes; orphaned pre-J3532 worktree directory; rsync to NAS in 01:00-06:00 window, verify SHA256SUMS.txt on both sides, then remove local copy and leave MOVED_TO_NAS.txt"
+  "ruling": "J5296 (Round-2 follow-up to J4983, verified 2026-12-13): J5133 done, 0 open HOS PRs, 0 active processes; orphaned pre-J3532 worktree directory; rsync to NAS in 01:00-06:00 window, verify SHA256SUMS.txt on both sides, then remove local copy and leave MOVED_TO_NAS.txt",
+  "archive_destination_id": "J5133__home-desk-J5133-wt__69f0e3f8f4",
+  "archive_destination": "/Volumes/data/mac-mini-archive/mini-tmp-scratch/<YYYY-MM-DD>/J5296-stale-readers-r2/J5133__home-desk-J5133-wt__69f0e3f8f4/",
+  "destination_guard": "fail closed: immediately before rsync, if the destination already exists it must contain a SHA256SUMS.txt byte-identical to the one freshly computed from this exact source root (a resumed copy of the same source); any other existing destination (unrelated contents, missing or different SHA256SUMS.txt, a file, a symlink) stops this root, moves nothing and parks it for the Chief. Never overwrite, merge into or delete on the NAS.",
+  "preservation": {
+   "status": "preserved",
+   "method": "pre-rewrite worktree metadata matched by its gitdir file in the quarantined J5311 pre-rewrite git dir; HEAD resolved there; old->new via ~/_desk/J3532/commit-map; new commit contained in pushed origin refs; working files hashed (git blob ids) against the HEAD tree read from the quarantined git dir only",
+   "old_worktree_metadata": "wt1",
+   "old_head_ref": "ref: refs/heads/claudecode/j5133-row63-option-b1",
+   "old_commit": "071f192005a93873c269131b5f63691314ef9329",
+   "new_commit": "9e75879fbb416f3ae3b551a702064a4eb7f5b430",
+   "new_commit_on_remote_refs": true,
+   "tracked_files": 11091,
+   "modified": 0,
+   "missing_tracked": 0,
+   "untracked_non_cache": 0,
+   "untracked_cache_only": 10,
+   "checked_at": "2026-12-13 (J5768)",
+   "execution": "eligible"
+  }
  },
  {
   "root": "~/_desk/J5154/wt",
@@ -53,7 +72,26 @@
    "live_owner": "/Volumes/MiniWork/scratch/J5729/wt"
   },
   "precheck": "re-verify J5154 is done, no open PR or active process uses ~/_desk/J5154/wt, and git -C HOS worktree list --porcelain does NOT list ~/_desk/J5154/wt; NEVER run git -C or git worktree remove here because its stale .git pointer collides with live worktree /Volumes/MiniWork/scratch/J5729/wt",
-  "ruling": "J5296 (Round-2 follow-up to J4983, verified 2026-12-13): J5154 done, 0 open HOS PRs, 0 active processes; orphaned pre-J3532 worktree directory; rsync to NAS in 01:00-06:00 window, verify SHA256SUMS.txt on both sides, then remove local copy and leave MOVED_TO_NAS.txt"
+  "ruling": "J5296 (Round-2 follow-up to J4983, verified 2026-12-13): J5154 done, 0 open HOS PRs, 0 active processes; orphaned pre-J3532 worktree directory; rsync to NAS in 01:00-06:00 window, verify SHA256SUMS.txt on both sides, then remove local copy and leave MOVED_TO_NAS.txt",
+  "archive_destination_id": "J5154__home-desk-J5154-wt__652ca5dfc7",
+  "archive_destination": "/Volumes/data/mac-mini-archive/mini-tmp-scratch/<YYYY-MM-DD>/J5296-stale-readers-r2/J5154__home-desk-J5154-wt__652ca5dfc7/",
+  "destination_guard": "fail closed: immediately before rsync, if the destination already exists it must contain a SHA256SUMS.txt byte-identical to the one freshly computed from this exact source root (a resumed copy of the same source); any other existing destination (unrelated contents, missing or different SHA256SUMS.txt, a file, a symlink) stops this root, moves nothing and parks it for the Chief. Never overwrite, merge into or delete on the NAS.",
+  "preservation": {
+   "status": "preserved",
+   "method": "pre-rewrite worktree metadata matched by its gitdir file in the quarantined J5311 pre-rewrite git dir; HEAD resolved there; old->new via ~/_desk/J3532/commit-map; new commit contained in pushed origin refs; working files hashed (git blob ids) against the HEAD tree read from the quarantined git dir only",
+   "old_worktree_metadata": "wt2",
+   "old_head_ref": "ref: refs/heads/j5154-row63-t6-still-review",
+   "old_commit": "295e0630dff81cbf72890ea65c726a6c30e6aca2",
+   "new_commit": "bd33ec1d24c0893afab7d7fb408cc931f10909ce",
+   "new_commit_on_remote_refs": true,
+   "tracked_files": 11125,
+   "modified": 0,
+   "missing_tracked": 0,
+   "untracked_non_cache": 0,
+   "untracked_cache_only": 0,
+   "checked_at": "2026-12-13 (J5768)",
+   "execution": "eligible"
+  }
  },
  {
   "root": "~/_desk/J5158/hos",
@@ -85,7 +123,26 @@
    "live_owner": "~/_desk/J5640/hos"
   },
   "precheck": "re-verify J5158 is done, no open PR or active process uses ~/_desk/J5158/hos, and git -C HOS worktree list --porcelain does NOT list ~/_desk/J5158/hos; NEVER run git -C or git worktree remove here because its stale .git pointer collides with live worktree ~/_desk/J5640/hos",
-  "ruling": "J5296 (Round-2 follow-up to J4983, verified 2026-12-13): J5158 done, 0 open HOS PRs, 0 active processes; orphaned pre-J3532 worktree directory; rsync to NAS in 01:00-06:00 window, verify SHA256SUMS.txt on both sides, then remove local copy and leave MOVED_TO_NAS.txt"
+  "ruling": "J5296 (Round-2 follow-up to J4983, verified 2026-12-13): J5158 done, 0 open HOS PRs, 0 active processes; orphaned pre-J3532 worktree directory; rsync to NAS in 01:00-06:00 window, verify SHA256SUMS.txt on both sides, then remove local copy and leave MOVED_TO_NAS.txt",
+  "archive_destination_id": "J5158__home-desk-J5158-hos__0595106d01",
+  "archive_destination": "/Volumes/data/mac-mini-archive/mini-tmp-scratch/<YYYY-MM-DD>/J5296-stale-readers-r2/J5158__home-desk-J5158-hos__0595106d01/",
+  "destination_guard": "fail closed: immediately before rsync, if the destination already exists it must contain a SHA256SUMS.txt byte-identical to the one freshly computed from this exact source root (a resumed copy of the same source); any other existing destination (unrelated contents, missing or different SHA256SUMS.txt, a file, a symlink) stops this root, moves nothing and parks it for the Chief. Never overwrite, merge into or delete on the NAS.",
+  "preservation": {
+   "status": "preserved",
+   "method": "pre-rewrite worktree metadata matched by its gitdir file in the quarantined J5311 pre-rewrite git dir; HEAD resolved there; old->new via ~/_desk/J3532/commit-map; new commit contained in pushed origin refs; working files hashed (git blob ids) against the HEAD tree read from the quarantined git dir only",
+   "old_worktree_metadata": "hos1",
+   "old_head_ref": "ref: refs/heads/claudecode/J5158-retake6-runner",
+   "old_commit": "4e96cdf87ec319b8ed2915a7300e4fe41f8c9403",
+   "new_commit": "f256f2f1ed7e84a7897e1751a44a7eff9dc776ca",
+   "new_commit_on_remote_refs": true,
+   "tracked_files": 11134,
+   "modified": 0,
+   "missing_tracked": 0,
+   "untracked_non_cache": 0,
+   "untracked_cache_only": 0,
+   "checked_at": "2026-12-13 (J5768)",
+   "execution": "eligible"
+  }
  },
  {
   "root": "~/_desk/J5171/wt",
@@ -114,7 +171,26 @@
   "orphaned_pre_j3532_worktree": true,
   "do_not_run_git_worktree_remove": true,
   "precheck": "re-verify J5171 is done, no open PR or active process uses ~/_desk/J5171/wt, and git -C HOS worktree list --porcelain does NOT list ~/_desk/J5171/wt; archive as a plain directory tree (dangling pre-J3532 .git pointer)",
-  "ruling": "J5296 (Round-2 follow-up to J4983, verified 2026-12-13): J5171 done, 0 open HOS PRs, 0 active processes; orphaned pre-J3532 worktree directory; rsync to NAS in 01:00-06:00 window, verify SHA256SUMS.txt on both sides, then remove local copy and leave MOVED_TO_NAS.txt"
+  "ruling": "J5296 (Round-2 follow-up to J4983, verified 2026-12-13): J5171 done, 0 open HOS PRs, 0 active processes; orphaned pre-J3532 worktree directory; rsync to NAS in 01:00-06:00 window, verify SHA256SUMS.txt on both sides, then remove local copy and leave MOVED_TO_NAS.txt",
+  "archive_destination_id": "J5171__home-desk-J5171-wt__3cff5dbb5c",
+  "archive_destination": "/Volumes/data/mac-mini-archive/mini-tmp-scratch/<YYYY-MM-DD>/J5296-stale-readers-r2/J5171__home-desk-J5171-wt__3cff5dbb5c/",
+  "destination_guard": "fail closed: immediately before rsync, if the destination already exists it must contain a SHA256SUMS.txt byte-identical to the one freshly computed from this exact source root (a resumed copy of the same source); any other existing destination (unrelated contents, missing or different SHA256SUMS.txt, a file, a symlink) stops this root, moves nothing and parks it for the Chief. Never overwrite, merge into or delete on the NAS.",
+  "preservation": {
+   "status": "preserved",
+   "method": "pre-rewrite worktree metadata matched by its gitdir file in the quarantined J5311 pre-rewrite git dir; HEAD resolved there; old->new via ~/_desk/J3532/commit-map; new commit contained in pushed origin refs; working files hashed (git blob ids) against the HEAD tree read from the quarantined git dir only",
+   "old_worktree_metadata": "wt3",
+   "old_head_ref": "ref: refs/heads/claudecode/j5171-row63-t7-v07-review",
+   "old_commit": "404d298b74d6a225cd676ed227bc0fc82cc7afc8",
+   "new_commit": "042e07c345b7f344987009d9ce8e201c30ba0e68",
+   "new_commit_on_remote_refs": true,
+   "tracked_files": 11147,
+   "modified": 0,
+   "missing_tracked": 0,
+   "untracked_non_cache": 0,
+   "untracked_cache_only": 0,
+   "checked_at": "2026-12-13 (J5768)",
+   "execution": "eligible"
+  }
  },
  {
   "root": "~/_desk/J5183_wt",
@@ -145,7 +221,26 @@
   "orphaned_pre_j3532_worktree": true,
   "do_not_run_git_worktree_remove": true,
   "precheck": "re-verify J5183 is done, no open PR or active process uses ~/_desk/J5183_wt, and git -C HOS worktree list --porcelain does NOT list ~/_desk/J5183_wt; archive as a plain directory tree (dangling pre-J3532 .git pointer)",
-  "ruling": "J5296 (Round-2 follow-up to J4983, verified 2026-12-13): J5183 done, 0 open HOS PRs, 0 active processes; orphaned pre-J3532 worktree directory; rsync to NAS in 01:00-06:00 window, verify SHA256SUMS.txt on both sides, then remove local copy and leave MOVED_TO_NAS.txt"
+  "ruling": "J5296 (Round-2 follow-up to J4983, verified 2026-12-13): J5183 done, 0 open HOS PRs, 0 active processes; orphaned pre-J3532 worktree directory; rsync to NAS in 01:00-06:00 window, verify SHA256SUMS.txt on both sides, then remove local copy and leave MOVED_TO_NAS.txt",
+  "archive_destination_id": "J5183__home-desk-J5183-wt__41920d9dda",
+  "archive_destination": "/Volumes/data/mac-mini-archive/mini-tmp-scratch/<YYYY-MM-DD>/J5296-stale-readers-r2/J5183__home-desk-J5183-wt__41920d9dda/",
+  "destination_guard": "fail closed: immediately before rsync, if the destination already exists it must contain a SHA256SUMS.txt byte-identical to the one freshly computed from this exact source root (a resumed copy of the same source); any other existing destination (unrelated contents, missing or different SHA256SUMS.txt, a file, a symlink) stops this root, moves nothing and parks it for the Chief. Never overwrite, merge into or delete on the NAS.",
+  "preservation": {
+   "status": "preserved",
+   "method": "pre-rewrite worktree metadata matched by its gitdir file in the quarantined J5311 pre-rewrite git dir; HEAD resolved there; old->new via ~/_desk/J3532/commit-map; new commit contained in pushed origin refs; working files hashed (git blob ids) against the HEAD tree read from the quarantined git dir only",
+   "old_worktree_metadata": "J5183_wt",
+   "old_head_ref": "ref: refs/heads/j5183-row63-populated-start-slot",
+   "old_commit": "1ca317fedf0ee2147fc14e0254f2d0e764422ff5",
+   "new_commit": "9e725e9358d0704222ac5ccb30ca01b7b9721d80",
+   "new_commit_on_remote_refs": true,
+   "tracked_files": 11160,
+   "modified": 0,
+   "missing_tracked": 0,
+   "untracked_non_cache": 0,
+   "untracked_cache_only": 0,
+   "checked_at": "2026-12-13 (J5768)",
+   "execution": "eligible"
+  }
  },
  {
   "root": "~/_desk/J5207/hos",
@@ -183,7 +278,26 @@
    "live_owner": "~/_desk/J5665/hos"
   },
   "precheck": "re-verify J5207 is done, no open PR or active process uses ~/_desk/J5207/hos, and git -C HOS worktree list --porcelain does NOT list ~/_desk/J5207/hos; NEVER run git -C or git worktree remove here because its stale .git pointer collides with live worktree ~/_desk/J5665/hos",
-  "ruling": "J5296 (Round-2 follow-up to J4983, verified 2026-12-13): J5207 done, 0 open HOS PRs, 0 active processes; orphaned pre-J3532 worktree directory; rsync to NAS in 01:00-06:00 window, verify SHA256SUMS.txt on both sides, then remove local copy and leave MOVED_TO_NAS.txt"
+  "ruling": "J5296 (Round-2 follow-up to J4983, verified 2026-12-13): J5207 done, 0 open HOS PRs, 0 active processes; orphaned pre-J3532 worktree directory; rsync to NAS in 01:00-06:00 window, verify SHA256SUMS.txt on both sides, then remove local copy and leave MOVED_TO_NAS.txt",
+  "archive_destination_id": "J5207__home-desk-J5207-hos__18354edcf0",
+  "archive_destination": "/Volumes/data/mac-mini-archive/mini-tmp-scratch/<YYYY-MM-DD>/J5296-stale-readers-r2/J5207__home-desk-J5207-hos__18354edcf0/",
+  "destination_guard": "fail closed: immediately before rsync, if the destination already exists it must contain a SHA256SUMS.txt byte-identical to the one freshly computed from this exact source root (a resumed copy of the same source); any other existing destination (unrelated contents, missing or different SHA256SUMS.txt, a file, a symlink) stops this root, moves nothing and parks it for the Chief. Never overwrite, merge into or delete on the NAS.",
+  "preservation": {
+   "status": "preserved",
+   "method": "pre-rewrite worktree metadata matched by its gitdir file in the quarantined J5311 pre-rewrite git dir; HEAD resolved there; old->new via ~/_desk/J3532/commit-map; new commit contained in pushed origin refs; working files hashed (git blob ids) against the HEAD tree read from the quarantined git dir only",
+   "old_worktree_metadata": "hos2",
+   "old_head_ref": "ref: refs/heads/claudecode/j5207-retake8-runner",
+   "old_commit": "67d0dce3c519ca55a156dd1e9a7ef3318a51833e",
+   "new_commit": "f1099fdeeb5b1e8bcfa9fe528ec2dcc8e4a87a13",
+   "new_commit_on_remote_refs": true,
+   "tracked_files": 11178,
+   "modified": 0,
+   "missing_tracked": 0,
+   "untracked_non_cache": 0,
+   "untracked_cache_only": 0,
+   "checked_at": "2026-12-13 (J5768)",
+   "execution": "eligible"
+  }
  },
  {
   "root": "~/_desk/J5249/hos",
@@ -218,7 +332,26 @@
   "orphaned_pre_j3532_worktree": true,
   "do_not_run_git_worktree_remove": true,
   "precheck": "re-verify J5249 is done, no open PR or active process uses ~/_desk/J5249/hos, and git -C HOS worktree list --porcelain does NOT list ~/_desk/J5249/hos; archive as a plain directory tree (dangling pre-J3532 .git pointer)",
-  "ruling": "J5296 (Round-2 follow-up to J4983, verified 2026-12-13): J5249 done, 0 open HOS PRs, 0 active processes; orphaned pre-J3532 worktree directory; rsync to NAS in 01:00-06:00 window, verify SHA256SUMS.txt on both sides, then remove local copy and leave MOVED_TO_NAS.txt"
+  "ruling": "J5296 (Round-2 follow-up to J4983, verified 2026-12-13): J5249 done, 0 open HOS PRs, 0 active processes; orphaned pre-J3532 worktree directory; rsync to NAS in 01:00-06:00 window, verify SHA256SUMS.txt on both sides, then remove local copy and leave MOVED_TO_NAS.txt",
+  "archive_destination_id": "J5249__home-desk-J5249-hos__b564550784",
+  "archive_destination": "/Volumes/data/mac-mini-archive/mini-tmp-scratch/<YYYY-MM-DD>/J5296-stale-readers-r2/J5249__home-desk-J5249-hos__b564550784/",
+  "destination_guard": "fail closed: immediately before rsync, if the destination already exists it must contain a SHA256SUMS.txt byte-identical to the one freshly computed from this exact source root (a resumed copy of the same source); any other existing destination (unrelated contents, missing or different SHA256SUMS.txt, a file, a symlink) stops this root, moves nothing and parks it for the Chief. Never overwrite, merge into or delete on the NAS.",
+  "preservation": {
+   "status": "preserved",
+   "method": "pre-rewrite worktree metadata matched by its gitdir file in the quarantined J5311 pre-rewrite git dir; HEAD resolved there; old->new via ~/_desk/J3532/commit-map; new commit contained in pushed origin refs; working files hashed (git blob ids) against the HEAD tree read from the quarantined git dir only",
+   "old_worktree_metadata": "hos3",
+   "old_head_ref": "ref: refs/heads/claudecode/J5249-entry8-post",
+   "old_commit": "deb580610a54effdced87f62918b990b01d24b48",
+   "new_commit": "4a08dc398ed35d91b68355e9f7a12e1e9ec7c672",
+   "new_commit_on_remote_refs": true,
+   "tracked_files": 11188,
+   "modified": 0,
+   "missing_tracked": 0,
+   "untracked_non_cache": 0,
+   "untracked_cache_only": 0,
+   "checked_at": "2026-12-13 (J5768)",
+   "execution": "eligible"
+  }
  },
  {
   "root": "~/_desk/J5267-hos",
@@ -253,7 +386,26 @@
   "orphaned_pre_j3532_worktree": true,
   "do_not_run_git_worktree_remove": true,
   "precheck": "re-verify J5267 is done, no open PR or active process uses ~/_desk/J5267-hos, and git -C HOS worktree list --porcelain does NOT list ~/_desk/J5267-hos; archive as a plain directory tree (dangling pre-J3532 .git pointer)",
-  "ruling": "J5296 (Round-2 follow-up to J4983, verified 2026-12-13): J5267 done, 0 open HOS PRs, 0 active processes; orphaned pre-J3532 worktree directory; rsync to NAS in 01:00-06:00 window, verify SHA256SUMS.txt on both sides, then remove local copy and leave MOVED_TO_NAS.txt"
+  "ruling": "J5296 (Round-2 follow-up to J4983, verified 2026-12-13): J5267 done, 0 open HOS PRs, 0 active processes; orphaned pre-J3532 worktree directory; rsync to NAS in 01:00-06:00 window, verify SHA256SUMS.txt on both sides, then remove local copy and leave MOVED_TO_NAS.txt",
+  "archive_destination_id": "J5267__home-desk-J5267-hos__456384b476",
+  "archive_destination": "/Volumes/data/mac-mini-archive/mini-tmp-scratch/<YYYY-MM-DD>/J5296-stale-readers-r2/J5267__home-desk-J5267-hos__456384b476/",
+  "destination_guard": "fail closed: immediately before rsync, if the destination already exists it must contain a SHA256SUMS.txt byte-identical to the one freshly computed from this exact source root (a resumed copy of the same source); any other existing destination (unrelated contents, missing or different SHA256SUMS.txt, a file, a symlink) stops this root, moves nothing and parks it for the Chief. Never overwrite, merge into or delete on the NAS.",
+  "preservation": {
+   "status": "preserved",
+   "method": "pre-rewrite worktree metadata matched by its gitdir file in the quarantined J5311 pre-rewrite git dir; HEAD resolved there; old->new via ~/_desk/J3532/commit-map; new commit contained in pushed origin refs; working files hashed (git blob ids) against the HEAD tree read from the quarantined git dir only",
+   "old_worktree_metadata": "J5267-hos",
+   "old_head_ref": "ref: refs/heads/claudecode/J5267-runner-v05-remaining",
+   "old_commit": "6f6a21ea562079b0bc89794f2d83b42ba399afd4",
+   "new_commit": "a4010ea787620df6b8015b58e4059b011510026c",
+   "new_commit_on_remote_refs": true,
+   "tracked_files": 11209,
+   "modified": 0,
+   "missing_tracked": 0,
+   "untracked_non_cache": 0,
+   "untracked_cache_only": 0,
+   "checked_at": "2026-12-13 (J5768)",
+   "execution": "eligible"
+  }
  },
  {
   "root": "~/_desk/J5269/wt",
@@ -292,7 +444,26 @@
    "tests/test_hos011_hybrid_batch.py": "aadf6f6a9ceff6a0512f9da8829f64ab93ca9bb6af5a00e01f5e436b12a71691"
   },
   "precheck": "re-verify J5269 is done, no open PR or active process uses ~/_desk/J5269/wt, and git -C HOS worktree list --porcelain does NOT list ~/_desk/J5269/wt; archive as a plain directory tree (dangling pre-J3532 .git pointer)",
-  "ruling": "J5296 (Round-2 follow-up to J4983, verified 2026-12-13): J5269 done, 0 open HOS PRs, 0 active processes; orphaned pre-J3532 worktree directory; rsync to NAS in 01:00-06:00 window, verify SHA256SUMS.txt on both sides, then remove local copy and leave MOVED_TO_NAS.txt"
+  "ruling": "J5296 (Round-2 follow-up to J4983, verified 2026-12-13): J5269 done, 0 open HOS PRs, 0 active processes; orphaned pre-J3532 worktree directory; rsync to NAS in 01:00-06:00 window, verify SHA256SUMS.txt on both sides, then remove local copy and leave MOVED_TO_NAS.txt",
+  "archive_destination_id": "J5269__home-desk-J5269-wt__2d4c8d39c0",
+  "archive_destination": "/Volumes/data/mac-mini-archive/mini-tmp-scratch/<YYYY-MM-DD>/J5296-stale-readers-r2/J5269__home-desk-J5269-wt__2d4c8d39c0/",
+  "destination_guard": "fail closed: immediately before rsync, if the destination already exists it must contain a SHA256SUMS.txt byte-identical to the one freshly computed from this exact source root (a resumed copy of the same source); any other existing destination (unrelated contents, missing or different SHA256SUMS.txt, a file, a symlink) stops this root, moves nothing and parks it for the Chief. Never overwrite, merge into or delete on the NAS.",
+  "preservation": {
+   "status": "preserved",
+   "method": "pre-rewrite worktree metadata matched by its gitdir file in the quarantined J5311 pre-rewrite git dir; HEAD resolved there; old->new via ~/_desk/J3532/commit-map; new commit contained in pushed origin refs; working files hashed (git blob ids) against the HEAD tree read from the quarantined git dir only",
+   "old_worktree_metadata": "wt6",
+   "old_head_ref": "ref: refs/heads/claudecode/J5269-references-approval",
+   "old_commit": "96f4a706ab572074d9c2244ab5ca85b18ecba0e9",
+   "new_commit": "8b1b1d1964fc2700313fdc5df3e38ef038ed7aed",
+   "new_commit_on_remote_refs": true,
+   "tracked_files": 11205,
+   "modified": 0,
+   "missing_tracked": 0,
+   "untracked_non_cache": 0,
+   "untracked_cache_only": 0,
+   "checked_at": "2026-12-13 (J5768)",
+   "execution": "eligible"
+  }
  },
  {
   "root": "~/_desk/J5275/wt",
@@ -331,7 +502,26 @@
    "tests/test_hos011_hybrid_batch.py": "aadf6f6a9ceff6a0512f9da8829f64ab93ca9bb6af5a00e01f5e436b12a71691"
   },
   "precheck": "re-verify J5275 is done, no open PR or active process uses ~/_desk/J5275/wt, and git -C HOS worktree list --porcelain does NOT list ~/_desk/J5275/wt; archive as a plain directory tree (dangling pre-J3532 .git pointer)",
-  "ruling": "J5296 (Round-2 follow-up to J4983, verified 2026-12-13): J5275 done, 0 open HOS PRs, 0 active processes; orphaned pre-J3532 worktree directory; rsync to NAS in 01:00-06:00 window, verify SHA256SUMS.txt on both sides, then remove local copy and leave MOVED_TO_NAS.txt"
+  "ruling": "J5296 (Round-2 follow-up to J4983, verified 2026-12-13): J5275 done, 0 open HOS PRs, 0 active processes; orphaned pre-J3532 worktree directory; rsync to NAS in 01:00-06:00 window, verify SHA256SUMS.txt on both sides, then remove local copy and leave MOVED_TO_NAS.txt",
+  "archive_destination_id": "J5275__home-desk-J5275-wt__5d3a98746e",
+  "archive_destination": "/Volumes/data/mac-mini-archive/mini-tmp-scratch/<YYYY-MM-DD>/J5296-stale-readers-r2/J5275__home-desk-J5275-wt__5d3a98746e/",
+  "destination_guard": "fail closed: immediately before rsync, if the destination already exists it must contain a SHA256SUMS.txt byte-identical to the one freshly computed from this exact source root (a resumed copy of the same source); any other existing destination (unrelated contents, missing or different SHA256SUMS.txt, a file, a symlink) stops this root, moves nothing and parks it for the Chief. Never overwrite, merge into or delete on the NAS.",
+  "preservation": {
+   "status": "preserved",
+   "method": "pre-rewrite worktree metadata matched by its gitdir file in the quarantined J5311 pre-rewrite git dir; HEAD resolved there; old->new via ~/_desk/J3532/commit-map; new commit contained in pushed origin refs; working files hashed (git blob ids) against the HEAD tree read from the quarantined git dir only",
+   "old_worktree_metadata": "wt7",
+   "old_head_ref": "ref: refs/heads/claudecode/J5275-fix01-references-review",
+   "old_commit": "b788be56af01552f45725830e8c3509a492c5763",
+   "new_commit": "edf1961fbaef21e6a886e74d3ce126e9b4e85ea9",
+   "new_commit_on_remote_refs": true,
+   "tracked_files": 11205,
+   "modified": 0,
+   "missing_tracked": 0,
+   "untracked_non_cache": 0,
+   "untracked_cache_only": 0,
+   "checked_at": "2026-12-13 (J5768)",
+   "execution": "eligible"
+  }
  },
  {
   "root": "/Volumes/MiniWork/desk/wt/J5151",
@@ -356,7 +546,26 @@
   "orphaned_pre_j3532_worktree": true,
   "do_not_run_git_worktree_remove": true,
   "precheck": "re-verify J5151 is done, no open PR or active process uses /Volumes/MiniWork/desk/wt/J5151, and git -C HOS worktree list --porcelain does NOT list /Volumes/MiniWork/desk/wt/J5151; archive as a plain directory tree (dangling pre-J3532 .git pointer)",
-  "ruling": "J5296 (Round-2 follow-up to J4983, verified 2026-12-13): J5151 done, 0 open HOS PRs, 0 active processes; orphaned pre-J3532 worktree directory; rsync to NAS in 01:00-06:00 window, verify SHA256SUMS.txt on both sides, then remove local copy and leave MOVED_TO_NAS.txt"
+  "ruling": "J5296 (Round-2 follow-up to J4983, verified 2026-12-13): J5151 done, 0 open HOS PRs, 0 active processes; orphaned pre-J3532 worktree directory; rsync to NAS in 01:00-06:00 window, verify SHA256SUMS.txt on both sides, then remove local copy and leave MOVED_TO_NAS.txt",
+  "archive_destination_id": "J5151__vol-MiniWork-desk-wt-J5151__673fe1e59b",
+  "archive_destination": "/Volumes/data/mac-mini-archive/mini-tmp-scratch/<YYYY-MM-DD>/J5296-stale-readers-r2/J5151__vol-MiniWork-desk-wt-J5151__673fe1e59b/",
+  "destination_guard": "fail closed: immediately before rsync, if the destination already exists it must contain a SHA256SUMS.txt byte-identical to the one freshly computed from this exact source root (a resumed copy of the same source); any other existing destination (unrelated contents, missing or different SHA256SUMS.txt, a file, a symlink) stops this root, moves nothing and parks it for the Chief. Never overwrite, merge into or delete on the NAS.",
+  "preservation": {
+   "status": "preserved",
+   "method": "pre-rewrite worktree metadata matched by its gitdir file in the quarantined J5311 pre-rewrite git dir; HEAD resolved there; old->new via ~/_desk/J3532/commit-map; new commit contained in pushed origin refs; working files hashed (git blob ids) against the HEAD tree read from the quarantined git dir only",
+   "old_worktree_metadata": "J5151",
+   "old_head_ref": "ref: refs/heads/claudecode/J5151-row63-runner-retake5",
+   "old_commit": "caf39622a2bb714a645dd19817931dfe7663b12d",
+   "new_commit": "c2ec6b1e28a69ce769a9c66388fda851a0b6bc95",
+   "new_commit_on_remote_refs": true,
+   "tracked_files": 11121,
+   "modified": 0,
+   "missing_tracked": 0,
+   "untracked_non_cache": 0,
+   "untracked_cache_only": 4,
+   "checked_at": "2026-12-13 (J5768)",
+   "execution": "eligible"
+  }
  },
  {
   "root": "/Volumes/MiniWork/desk/wt/J5168",
@@ -385,7 +594,26 @@
   "orphaned_pre_j3532_worktree": true,
   "do_not_run_git_worktree_remove": true,
   "precheck": "re-verify J5168 is done, no open PR or active process uses /Volumes/MiniWork/desk/wt/J5168, and git -C HOS worktree list --porcelain does NOT list /Volumes/MiniWork/desk/wt/J5168; archive as a plain directory tree (dangling pre-J3532 .git pointer)",
-  "ruling": "J5296 (Round-2 follow-up to J4983, verified 2026-12-13): J5168 done, 0 open HOS PRs, 0 active processes; orphaned pre-J3532 worktree directory; rsync to NAS in 01:00-06:00 window, verify SHA256SUMS.txt on both sides, then remove local copy and leave MOVED_TO_NAS.txt"
+  "ruling": "J5296 (Round-2 follow-up to J4983, verified 2026-12-13): J5168 done, 0 open HOS PRs, 0 active processes; orphaned pre-J3532 worktree directory; rsync to NAS in 01:00-06:00 window, verify SHA256SUMS.txt on both sides, then remove local copy and leave MOVED_TO_NAS.txt",
+  "archive_destination_id": "J5168__vol-MiniWork-desk-wt-J5168__13f0ef02c8",
+  "archive_destination": "/Volumes/data/mac-mini-archive/mini-tmp-scratch/<YYYY-MM-DD>/J5296-stale-readers-r2/J5168__vol-MiniWork-desk-wt-J5168__13f0ef02c8/",
+  "destination_guard": "fail closed: immediately before rsync, if the destination already exists it must contain a SHA256SUMS.txt byte-identical to the one freshly computed from this exact source root (a resumed copy of the same source); any other existing destination (unrelated contents, missing or different SHA256SUMS.txt, a file, a symlink) stops this root, moves nothing and parks it for the Chief. Never overwrite, merge into or delete on the NAS.",
+  "preservation": {
+   "status": "preserved",
+   "method": "pre-rewrite worktree metadata matched by its gitdir file in the quarantined J5311 pre-rewrite git dir; HEAD resolved there; old->new via ~/_desk/J3532/commit-map; new commit contained in pushed origin refs; working files hashed (git blob ids) against the HEAD tree read from the quarantined git dir only",
+   "old_worktree_metadata": "J5168",
+   "old_head_ref": "ref: refs/heads/j5168-row63-board-v07",
+   "old_commit": "b4c6f4d07c012ab8481c55884d5e28f810a3e38e",
+   "new_commit": "0c0ad679899d6480d78ab71679edf6f7bc71bd60",
+   "new_commit_on_remote_refs": true,
+   "tracked_files": 11143,
+   "modified": 0,
+   "missing_tracked": 0,
+   "untracked_non_cache": 0,
+   "untracked_cache_only": 0,
+   "checked_at": "2026-12-13 (J5768)",
+   "execution": "eligible"
+  }
  },
  {
   "root": "/Volumes/MiniWork/scratch/J4642-hos-wt",
@@ -420,7 +648,26 @@
   "orphaned_pre_j3532_worktree": true,
   "do_not_run_git_worktree_remove": true,
   "precheck": "re-verify J4642 is done, no open PR or active process uses /Volumes/MiniWork/scratch/J4642-hos-wt, and git -C HOS worktree list --porcelain does NOT list /Volumes/MiniWork/scratch/J4642-hos-wt; archive as a plain directory tree (dangling pre-J3532 .git pointer)",
-  "ruling": "J5296 (Round-2 follow-up to J4983, verified 2026-12-13): J4642 done, 0 open HOS PRs, 0 active processes; orphaned pre-J3532 worktree directory; rsync to NAS in 01:00-06:00 window, verify SHA256SUMS.txt on both sides, then remove local copy and leave MOVED_TO_NAS.txt"
+  "ruling": "J5296 (Round-2 follow-up to J4983, verified 2026-12-13): J4642 done, 0 open HOS PRs, 0 active processes; orphaned pre-J3532 worktree directory; rsync to NAS in 01:00-06:00 window, verify SHA256SUMS.txt on both sides, then remove local copy and leave MOVED_TO_NAS.txt",
+  "archive_destination_id": "J4642__vol-MiniWork-scratch-J4642-hos-wt__c066437d9c",
+  "archive_destination": "/Volumes/data/mac-mini-archive/mini-tmp-scratch/<YYYY-MM-DD>/J5296-stale-readers-r2/J4642__vol-MiniWork-scratch-J4642-hos-wt__c066437d9c/",
+  "destination_guard": "fail closed: immediately before rsync, if the destination already exists it must contain a SHA256SUMS.txt byte-identical to the one freshly computed from this exact source root (a resumed copy of the same source); any other existing destination (unrelated contents, missing or different SHA256SUMS.txt, a file, a symlink) stops this root, moves nothing and parks it for the Chief. Never overwrite, merge into or delete on the NAS.",
+  "preservation": {
+   "status": "preserved",
+   "method": "pre-rewrite worktree metadata matched by its gitdir file in the quarantined J5311 pre-rewrite git dir; HEAD resolved there; old->new via ~/_desk/J3532/commit-map; new commit contained in pushed origin refs; working files hashed (git blob ids) against the HEAD tree read from the quarantined git dir only",
+   "old_worktree_metadata": "J4642-hos-wt",
+   "old_head_ref": "9b48355b5569cbe06a08c221843f2374b7de3ca8",
+   "old_commit": "9b48355b5569cbe06a08c221843f2374b7de3ca8",
+   "new_commit": "ef094d428079b2d9d5e728b3969475f730e6ddd4",
+   "new_commit_on_remote_refs": true,
+   "tracked_files": 11215,
+   "modified": 0,
+   "missing_tracked": 0,
+   "untracked_non_cache": 0,
+   "untracked_cache_only": 0,
+   "checked_at": "2026-12-13 (J5768)",
+   "execution": "eligible"
+  }
  },
  {
   "root": "/Volumes/MiniWork/scratch/J4989-hos",
@@ -443,7 +690,26 @@
    "tests/test_j4682_flow_compatibility.py": "f41bc99dae8023850b136397bd0d6d648135190eaf5014850f9124077c6e0937"
   },
   "precheck": "re-verify J4989 is done, no open PR or active process uses /Volumes/MiniWork/scratch/J4989-hos, and git -C HOS worktree list --porcelain does NOT list /Volumes/MiniWork/scratch/J4989-hos; archive as a plain directory tree (dangling pre-J3532 .git pointer)",
-  "ruling": "J5296 (Round-2 follow-up to J4983, verified 2026-12-13): J4989 done, 0 open HOS PRs, 0 active processes; orphaned pre-J3532 worktree directory; rsync to NAS in 01:00-06:00 window, verify SHA256SUMS.txt on both sides, then remove local copy and leave MOVED_TO_NAS.txt"
+  "ruling": "J5296 (Round-2 follow-up to J4983, verified 2026-12-13): J4989 done, 0 open HOS PRs, 0 active processes; orphaned pre-J3532 worktree directory; rsync to NAS in 01:00-06:00 window, verify SHA256SUMS.txt on both sides, then remove local copy and leave MOVED_TO_NAS.txt",
+  "archive_destination_id": "J4989__vol-MiniWork-scratch-J4989-hos__54dbb27d82",
+  "archive_destination": "/Volumes/data/mac-mini-archive/mini-tmp-scratch/<YYYY-MM-DD>/J5296-stale-readers-r2/J4989__vol-MiniWork-scratch-J4989-hos__54dbb27d82/",
+  "destination_guard": "fail closed: immediately before rsync, if the destination already exists it must contain a SHA256SUMS.txt byte-identical to the one freshly computed from this exact source root (a resumed copy of the same source); any other existing destination (unrelated contents, missing or different SHA256SUMS.txt, a file, a symlink) stops this root, moves nothing and parks it for the Chief. Never overwrite, merge into or delete on the NAS.",
+  "preservation": {
+   "status": "preserved",
+   "method": "pre-rewrite worktree metadata matched by its gitdir file in the quarantined J5311 pre-rewrite git dir; HEAD resolved there; old->new via ~/_desk/J3532/commit-map; new commit contained in pushed origin refs; working files hashed (git blob ids) against the HEAD tree read from the quarantined git dir only",
+   "old_worktree_metadata": "J4989-hos",
+   "old_head_ref": "ref: refs/heads/claudecode/J4989-four-script-amendment",
+   "old_commit": "84407ce2a5914882028eab9d021bfd1107970f57",
+   "new_commit": "d0d2fa105b14686eee6cbe738e05b786bcfc258f",
+   "new_commit_on_remote_refs": true,
+   "tracked_files": 11062,
+   "modified": 0,
+   "missing_tracked": 0,
+   "untracked_non_cache": 0,
+   "untracked_cache_only": 0,
+   "checked_at": "2026-12-13 (J5768)",
+   "execution": "eligible"
+  }
  },
  {
   "root": "/Volumes/MiniWork/scratch/J4997-review",
@@ -466,7 +732,26 @@
    "tests/test_j4682_flow_compatibility.py": "f41bc99dae8023850b136397bd0d6d648135190eaf5014850f9124077c6e0937"
   },
   "precheck": "re-verify J4997 is done, no open PR or active process uses /Volumes/MiniWork/scratch/J4997-review, and git -C HOS worktree list --porcelain does NOT list /Volumes/MiniWork/scratch/J4997-review; archive as a plain directory tree (dangling pre-J3532 .git pointer)",
-  "ruling": "J5296 (Round-2 follow-up to J4983, verified 2026-12-13): J4997 done, 0 open HOS PRs, 0 active processes; orphaned pre-J3532 worktree directory; rsync to NAS in 01:00-06:00 window, verify SHA256SUMS.txt on both sides, then remove local copy and leave MOVED_TO_NAS.txt"
+  "ruling": "J5296 (Round-2 follow-up to J4983, verified 2026-12-13): J4997 done, 0 open HOS PRs, 0 active processes; orphaned pre-J3532 worktree directory; rsync to NAS in 01:00-06:00 window, verify SHA256SUMS.txt on both sides, then remove local copy and leave MOVED_TO_NAS.txt",
+  "archive_destination_id": "J4997__vol-MiniWork-scratch-J4997-review__b54f6bc017",
+  "archive_destination": "/Volumes/data/mac-mini-archive/mini-tmp-scratch/<YYYY-MM-DD>/J5296-stale-readers-r2/J4997__vol-MiniWork-scratch-J4997-review__b54f6bc017/",
+  "destination_guard": "fail closed: immediately before rsync, if the destination already exists it must contain a SHA256SUMS.txt byte-identical to the one freshly computed from this exact source root (a resumed copy of the same source); any other existing destination (unrelated contents, missing or different SHA256SUMS.txt, a file, a symlink) stops this root, moves nothing and parks it for the Chief. Never overwrite, merge into or delete on the NAS.",
+  "preservation": {
+   "status": "preserved",
+   "method": "pre-rewrite worktree metadata matched by its gitdir file in the quarantined J5311 pre-rewrite git dir; HEAD resolved there; old->new via ~/_desk/J3532/commit-map; new commit contained in pushed origin refs; working files hashed (git blob ids) against the HEAD tree read from the quarantined git dir only",
+   "old_worktree_metadata": "J4997-review",
+   "old_head_ref": "84407ce2a5914882028eab9d021bfd1107970f57",
+   "old_commit": "84407ce2a5914882028eab9d021bfd1107970f57",
+   "new_commit": "d0d2fa105b14686eee6cbe738e05b786bcfc258f",
+   "new_commit_on_remote_refs": true,
+   "tracked_files": 11062,
+   "modified": 0,
+   "missing_tracked": 0,
+   "untracked_non_cache": 0,
+   "untracked_cache_only": 0,
+   "checked_at": "2026-12-13 (J5768)",
+   "execution": "eligible"
+  }
  },
  {
   "root": "~/_desk/J5151",
@@ -497,7 +782,15 @@
    "every other file in ~/_desk/J5151"
   ],
   "precheck": "re-hash take6_class.py before moving (mismatch stops move and parks for Chief); re-verify J5151 is done and no process runs it; never move ~/_desk/J5151 wholesale",
-  "ruling": "J5296 (Round-2 follow-up to J4983, verified 2026-12-13): file-only move guard; move only take6_class.py in 01:00-06:00 NAS window after SHA256SUMS.txt match and leave MOVED_TO_NAS.txt"
+  "ruling": "J5296 (Round-2 follow-up to J4983, verified 2026-12-13): file-only move guard; move only take6_class.py in 01:00-06:00 NAS window after SHA256SUMS.txt match and leave MOVED_TO_NAS.txt",
+  "archive_destination_id": "J5151__home-desk-J5151__b73fe8f41a",
+  "archive_destination": "/Volumes/data/mac-mini-archive/mini-tmp-scratch/<YYYY-MM-DD>/J5296-stale-readers-r2/J5151__home-desk-J5151__b73fe8f41a/",
+  "destination_guard": "fail closed: immediately before rsync, if the destination already exists it must contain a SHA256SUMS.txt byte-identical to the one freshly computed from this exact source root (a resumed copy of the same source); any other existing destination (unrelated contents, missing or different SHA256SUMS.txt, a file, a symlink) stops this root, moves nothing and parks it for the Chief. Never overwrite, merge into or delete on the NAS.",
+  "preservation": {
+   "status": "not a git worktree (loose scratch files)",
+   "method": "content preserved only by the verified NAS archive copy; each file re-hashed against sha256 above before moving",
+   "execution": "eligible"
+  }
  },
  {
   "root": "/Volumes/MiniWork/desk/scratch",
@@ -532,6 +825,14 @@
    "every other file and folder in /Volumes/MiniWork/desk/scratch (83+ sibling entries including chief/board-wt/hos)"
   ],
   "precheck": "re-hash each named .py file before moving (any mismatch stops that file and parks for Chief); re-verify J5268 and J5273 are done and no process runs them; never move /Volumes/MiniWork/desk/scratch wholesale",
-  "ruling": "J5296 (Round-2 follow-up to J4983, verified 2026-12-13): file-only move guard; move only the three listed .py files in 01:00-06:00 NAS window after SHA256SUMS.txt match and leave MOVED_TO_NAS.txt"
+  "ruling": "J5296 (Round-2 follow-up to J4983, verified 2026-12-13): file-only move guard; move only the three listed .py files in 01:00-06:00 NAS window after SHA256SUMS.txt match and leave MOVED_TO_NAS.txt",
+  "archive_destination_id": "J5268+J5273__vol-MiniWork-desk-scratch__113f4b3ec4",
+  "archive_destination": "/Volumes/data/mac-mini-archive/mini-tmp-scratch/<YYYY-MM-DD>/J5296-stale-readers-r2/J5268+J5273__vol-MiniWork-desk-scratch__113f4b3ec4/",
+  "destination_guard": "fail closed: immediately before rsync, if the destination already exists it must contain a SHA256SUMS.txt byte-identical to the one freshly computed from this exact source root (a resumed copy of the same source); any other existing destination (unrelated contents, missing or different SHA256SUMS.txt, a file, a symlink) stops this root, moves nothing and parks it for the Chief. Never overwrite, merge into or delete on the NAS.",
+  "preservation": {
+   "status": "not a git worktree (loose scratch files)",
+   "method": "content preserved only by the verified NAS archive copy; each file re-hashed against sha256 above before moving",
+   "execution": "eligible"
+  }
  }
 ]

@@ -146,7 +146,7 @@ The other 11 stale directories (`~/_desk/J5171/wt`, `~/_desk/J5183_wt`, `~/_desk
 Therefore, for all 15 orphaned pre-J3532 worktree directories in `roots_r2.json`:
 1. The Round-2 sweep MUST **NEVER** run `git -C <path>` or `git worktree remove <path>` on them (doing so on the 4 colliding directories would touch live post-J3532 worktree metadata).
 2. Immediately before moving each directory, re-verify its job is `done`, no open PR or active process uses it, and `git -C HOS worktree list --porcelain` does NOT list `<path>`.
-3. Archive as a plain directory tree in the **01:00–06:00 NAS window** only (destination `/Volumes/data/mac-mini-archive/mini-tmp-scratch/<YYYY-MM-DD>/J5296-stale-readers-r2/<root name>/`): `rsync`, verify `SHA256SUMS.txt` on both sides, and only on a full match remove the local copy and leave `MOVED_TO_NAS.txt`. Never delete or overwrite on the NAS; not mounted = move nothing.
+3. Archive as a plain directory tree in the **01:00–06:00 NAS window** only (destination `/Volumes/data/mac-mini-archive/mini-tmp-scratch/<YYYY-MM-DD>/J5296-stale-readers-r2/<archive_destination_id>/`, the per-root unique id in `roots_r2.json`; see the J5768 correction below): `rsync`, verify `SHA256SUMS.txt` on both sides, and only on a full match remove the local copy and leave `MOVED_TO_NAS.txt`. Never delete or overwrite on the NAS; not mounted = move nothing.
 
 **File-only move guards (mandatory for Round-2 sweep; never move parent directory wholesale):**
 
@@ -158,3 +158,71 @@ Therefore, for all 15 orphaned pre-J3532 worktree directories in `roots_r2.json`
 For every file-only entry, re-hash immediately before the move; any hash mismatch or live use stops that file and parks it for the Chief.
 
 Unchanged: `readers.py`, `guarded_apply.py`, `review_check.py`, `SKIP`, replay checks, `roots.json`, `J4659` hold, and the live Flow account/spend ledgers.
+
+### J5768 correction (Chief ruling by codex on PR #1063 at `d3f6849c`, CHANGES REQUIRED; worker `claudecode`, 13 Dec 2026)
+
+PR-only. No file moved, no git command run in any orphaned root, no live worktree metadata touched, nothing written to the NAS, no ledger changed. `readers.py`, `guarded_apply.py`, `review_check.py`, `SKIP`, replay checks and tests are unchanged. J5296, J4659 and every other hold stay as they are.
+
+**1. Unique archive destinations.** The old `<root name>` destination was ambiguous (`wt` x5, `hos` x3, `J5151` x2). Each root in `roots_r2.json` now carries `archive_destination_id` = `<job(s)>__<slug of the full source path>__<first 10 hex of sha256(source path as written in roots_r2.json)>`, `archive_destination` and `destination_guard`. The 17 ids are unique exactly, case-insensitively (SMB) and with no id a prefix of another; the generator asserts all three and refuses to write otherwise.
+
+| root | archive_destination_id | execution |
+|---|---|---|
+| `~/_desk/J5133/wt` | `J5133__home-desk-J5133-wt__69f0e3f8f4` | eligible |
+| `~/_desk/J5154/wt` | `J5154__home-desk-J5154-wt__652ca5dfc7` | eligible |
+| `~/_desk/J5158/hos` | `J5158__home-desk-J5158-hos__0595106d01` | eligible |
+| `~/_desk/J5171/wt` | `J5171__home-desk-J5171-wt__3cff5dbb5c` | eligible |
+| `~/_desk/J5183_wt` | `J5183__home-desk-J5183-wt__41920d9dda` | eligible |
+| `~/_desk/J5207/hos` | `J5207__home-desk-J5207-hos__18354edcf0` | eligible |
+| `~/_desk/J5249/hos` | `J5249__home-desk-J5249-hos__b564550784` | eligible |
+| `~/_desk/J5267-hos` | `J5267__home-desk-J5267-hos__456384b476` | eligible |
+| `~/_desk/J5269/wt` | `J5269__home-desk-J5269-wt__2d4c8d39c0` | eligible |
+| `~/_desk/J5275/wt` | `J5275__home-desk-J5275-wt__5d3a98746e` | eligible |
+| `/Volumes/MiniWork/desk/wt/J5151` | `J5151__vol-MiniWork-desk-wt-J5151__673fe1e59b` | eligible |
+| `/Volumes/MiniWork/desk/wt/J5168` | `J5168__vol-MiniWork-desk-wt-J5168__13f0ef02c8` | eligible |
+| `/Volumes/MiniWork/scratch/J4642-hos-wt` | `J4642__vol-MiniWork-scratch-J4642-hos-wt__c066437d9c` | eligible |
+| `/Volumes/MiniWork/scratch/J4989-hos` | `J4989__vol-MiniWork-scratch-J4989-hos__54dbb27d82` | eligible |
+| `/Volumes/MiniWork/scratch/J4997-review` | `J4997__vol-MiniWork-scratch-J4997-review__b54f6bc017` | eligible |
+| `~/_desk/J5151` | `J5151__home-desk-J5151__b73fe8f41a` | eligible |
+| `/Volumes/MiniWork/desk/scratch` | `J5268+J5273__vol-MiniWork-desk-scratch__113f4b3ec4` | eligible |
+
+Destination guard (fail closed, every root): immediately before `rsync`, an existing destination must hold a `SHA256SUMS.txt` byte-identical to the one freshly computed from that exact source (a resumed copy of the same source). Any other existing destination (unrelated contents, missing or different sums, a file or a symlink) stops that root, moves nothing and parks it for the Chief. Never overwrite, merge into or delete on the NAS. The four file-only guards and the four orphaned-worktree metadata-collision guards above are unchanged and still hold (re-checked below).
+
+**Preservation of unpushed work (the original prerequisite).** Established without running git in any orphaned root and without following any stale `.git` pointer into live HOS `.git`:
+1. The quarantined pre-rewrite git dir from J5311 (`~/_desk/J3532/J5311/mini-old-git`) still holds each old worktree's metadata. Each orphaned root was matched to its metadata by that metadata's own `gitdir` file (which names `<root>/.git`), not by the root's pointer.
+2. The old `HEAD` was resolved inside the quarantined git dir only, mapped old -> new with the J3532 rewrite map (`~/_desk/J3532/commit-map`), and the new commit was confirmed contained in pushed `origin` refs in the live HOS checkout.
+3. Every tracked file in the root was hashed (git blob id, LFS pointers by sha256) in Python against the old `HEAD` tree read from the quarantined git dir, and the root was walked for untracked files.
+
+| root | old metadata | old HEAD | new commit | on pushed refs | tracked | modified | untracked |
+|---|---|---|---|---|---|---|---|
+| `~/_desk/J5133/wt` | `wt1` | `071f192005` | `9e75879fbb` | yes | 11091 | 0 | 10 cache only |
+| `~/_desk/J5154/wt` | `wt2` | `295e0630df` | `bd33ec1d24` | yes | 11125 | 0 | 0 cache only |
+| `~/_desk/J5158/hos` | `hos1` | `4e96cdf87e` | `f256f2f1ed` | yes | 11134 | 0 | 0 cache only |
+| `~/_desk/J5171/wt` | `wt3` | `404d298b74` | `042e07c345` | yes | 11147 | 0 | 0 cache only |
+| `~/_desk/J5183_wt` | `J5183_wt` | `1ca317fedf` | `9e725e9358` | yes | 11160 | 0 | 0 cache only |
+| `~/_desk/J5207/hos` | `hos2` | `67d0dce3c5` | `f1099fdeeb` | yes | 11178 | 0 | 0 cache only |
+| `~/_desk/J5249/hos` | `hos3` | `deb580610a` | `4a08dc398e` | yes | 11188 | 0 | 0 cache only |
+| `~/_desk/J5267-hos` | `J5267-hos` | `6f6a21ea56` | `a4010ea787` | yes | 11209 | 0 | 0 cache only |
+| `~/_desk/J5269/wt` | `wt6` | `96f4a706ab` | `8b1b1d1964` | yes | 11205 | 0 | 0 cache only |
+| `~/_desk/J5275/wt` | `wt7` | `b788be56af` | `edf1961fba` | yes | 11205 | 0 | 0 cache only |
+| `/Volumes/MiniWork/desk/wt/J5151` | `J5151` | `caf39622a2` | `c2ec6b1e28` | yes | 11121 | 0 | 4 cache only |
+| `/Volumes/MiniWork/desk/wt/J5168` | `J5168` | `b4c6f4d07c` | `0c0ad67989` | yes | 11143 | 0 | 0 cache only |
+| `/Volumes/MiniWork/scratch/J4642-hos-wt` | `J4642-hos-wt` | `9b48355b55` | `ef094d4280` | yes | 11215 | 0 | 0 cache only |
+| `/Volumes/MiniWork/scratch/J4989-hos` | `J4989-hos` | `84407ce2a5` | `d0d2fa105b` | yes | 11062 | 0 | 0 cache only |
+| `/Volumes/MiniWork/scratch/J4997-review` | `J4997-review` | `84407ce2a5` | `d0d2fa105b` | yes | 11062 | 0 | 0 cache only |
+
+All 15 HEADs are mapped and pushed, 0 tracked files are modified or missing, and the only untracked entries are `.pytest_cache` files (J5133, J5151) and a `node_modules` symlink (J5133). So all 15 are `eligible`. Rule kept for execution: any root whose preservation is not re-established at sweep time (re-run the same read-only check) is `EXCLUDED pending evidence`, never silently approved. The two file-only roots are loose scratch files, not git worktrees; their content is preserved only by the verified NAS copy, with each file re-hashed first.
+
+**2. `review_check.py` evidence gap (unresolved; proposal for independent Chief review, no gate change here).**
+
+- Reproduced on read-only (`0444`) copies of the current live ledgers taken 13 Dec 2026 ~11:07Z (live hashes unchanged before and after): `review_check.py` exits `1`, `ok=false`, `live_sources_unchanged=true`. 40 tests ran; 38 pass, 2 error: `Correction.test_real_account_copies` and `Export.test_real_copies`, both `ValueError: needs exact unposted target CHARGED 100 and no pending charge` from `guard.prepare`.
+- Same result, same two errors, on HOS `main` `b2446fec` without this PR. The failure is not caused by PR #1063.
+- Exact cause: both real-copy tests call `guard.prepare(...)`, which builds the J4682 `generation_failed` reversal and requires the J2241 target to be an *unposted* `CHARGED 100`. J5249 (9 Dec) appended a `posted` event for that key (`jobs/reviews/J5249/APPLIED.json`, account `b8edeb51...` -> `b50ed1ea...`; the ledger has since moved on again). The precondition is now permanently false, so the tests can never pass on any current snapshot.
+- Two different questions are tangled in these tests. *Current-state replay safety* (each registered reader replays the current ledger as OK and refuses an unknown event kind; the export run adds no duplicate) is only partly exercised: in `Export.test_real_copies` the current-ledger export assertions run and pass before `prepare` raises, but in `Correction.test_real_account_copies` `prepare` is called first, so its per-reader replay of the current ledger never runs. Current-state reader replay is therefore not proven by the production gate today; the other 38 (synthetic) tests pass. A separate read-only probe (`~/_desk/J5768/tools/replay_now.py`, using the test module's own `replay()` and `READERS` on the same `0444` copy, no gate change) gave `OK` on the current ledger and `REFUSE` on current + an unknown event for all 3 readers (009, 010, 013). That is supporting evidence for the Chief, not a substitute for the gate. The *historical apply test* (can the reviewed tool apply the reversal to today's ledger) is now answered "no, by design": `prepare` refuses a posted charge, which is the J5249 note to J4659.
+- Pre-apply snapshots: none retained. A sha256 search of all 57 `account*`-named JSONL files under `~/_desk` and the MiniWork desk/scratch areas found no copy of the J5249 pre-apply account (`b8edeb51...`). Cutting the `posted` event off a current copy to rebuild one would be a manufactured snapshot, so it was not done. An old snapshot would in any case prove only the historical apply, not current state.
+
+Proposed validation resolution (for the elected Chief; separate scoped change, not in this PR):
+- **(a) For J5296 now:** accept as validation evidence the identical 38/40 result on `main` and on this PR head, with the 2 errors shown to be pre-existing and caused only by the J5249 posted state. This PR adds 18 registry hashes and a manifest and changes no code. The production gate stays red and is not waived; nothing in J5296 applies a ledger transition, so no Round-2 step depends on `prepare`.
+- **(b) Gate repair, its own job:** a scoped change to `tests/test_j4682_flow_compatibility.py` only (protected: independent non-producer review plus elected-Chief approval, on the J4659 lineage). In both real-copy tests, keep every current-state replay assertion unconditional. Run the `prepare`/apply part only while the target is unposted. Once it is posted, assert instead that `prepare` raises exactly this refusal and that the ledger holds exactly one `posted` event for that key, matching J5249's receipt. That is an asserted outcome, not a `skipTest`, so `review_check.py`'s no-skip rule and its code stay unchanged. The historical apply proof stays covered by the synthetic-ledger tests that already pass.
+
+**3. Rechecks on current HOS `main` `b2446fec` (13 Dec 2026):** all 18 new `REGISTRY.json` keys equal the SHA-256 of their files on `main` (the 6 test files' basenames also appear in older `main` entries under other hashes; those entries are untouched). 12/12 non-main rows still match: 8 `non_main_sha256` in worktrees and 4 file-only hashes. 4/4 metadata-collision guards still hold: each stale pointer names the recorded gitdir, and that gitdir's `gitdir` file names the recorded live owner. 0 of the 15 orphaned roots are listed in the live `git worktree list --porcelain`. Both file-only guards are present. Compatibility tests and `check_all.sh` logs: see the PR comment.
+
