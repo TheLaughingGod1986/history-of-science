@@ -3,7 +3,7 @@
   "title": "Anesthesia: The Day Surgery Stopped Hurting",
   "air": "2026-12-17",
   "ready_by": "2026-12-06",
-  "summary": "17 December planned air remains gated by Ben and all checks. J4643 published FIX review covers all 93 rows; no complete picture acceptance. J5661 scopes 38 generated-scene corrections including P5:04b; J5662 repairs graphics/credits; J5663 resolves opening milestones. Locked narration and J2659 timing/source overrides preserved. No new generation authorized by J5661.",
+  "summary": "17 December planned air remains gated by Ben and all checks. J4643 published FIX review covers all 93 rows; no complete picture acceptance. J5661 scopes 38 generated-scene corrections including P5:04b; J5662 repairs graphics/credits; J5663 resolves opening milestones. Locked narration and J2659 timing/source overrides preserved. No new generation authorized by J5661. J5675 replacement opening script v06 locked; J5676 bounded recording and J5677 acceptance still pending.",
   "stages": {
     "topic": {
       "state": "done",
@@ -11,7 +11,7 @@
     },
     "script": {
       "state": "done",
-      "note": "v02, 91.1 (J0183 / J0224)"
+      "note": "J5675 replacement Part01 locked in v06, script 90.8 and episode PASS; unchanged Parts02–05 retain v02 lock. See SCRIPT_LOCK_J5675_v06.md; J5676 bounded opening-only VO after publication and dependency completion."
     },
     "facts": {
       "state": "done",
@@ -28,7 +28,7 @@
       "state": "done",
       "due": "2026-11-15",
       "owner": "Cursor",
-      "note": "Locked hos_011_vo_v01 (532.72 s, five chapters, Ben Orbit Narrator eleven_v3; WAV sha256 d873f1d0…, MP3 sha256 9fdd84d5…). J2286 listening review of all five chapters: KEEP, no pickups, no re-recording; the two 1.5 s pauses in Across the Ocean sit inside a held beat and stay. Full-file vo_check PASS, 0 word fails. Acting Chief closed J2245 on 10 Nov; lock recorded in VO_STATUS.md (J2475).",
+      "note": "Locked hos_011_vo_v01 (532.72 s, five chapters, Ben Orbit Narrator eleven_v3; WAV sha256 d873f1d0…, MP3 sha256 9fdd84d5…). J2286 listening review of all five chapters: KEEP, no pickups, no re-recording; the two 1.5 s pauses in Across the Ocean sit inside a held beat and stay. Full-file vo_check PASS, 0 word fails. Acting Chief closed J2245 on 10 Nov; lock recorded in VO_STATUS.md (J2475). J5675 now locks a replacement Part01 only in v06; original take remains immutable. J5676 recording and J5677 independent acceptance are still pending; this historical VO PASS does not accept the replacement.",
       "steps": [
         5,
         5
