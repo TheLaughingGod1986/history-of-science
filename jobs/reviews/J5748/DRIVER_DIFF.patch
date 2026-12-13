@@ -1,0 +1,44 @@
+--- J5729/still_driver.py
++++ J5743/still_driver.py
+@@ -2 +2 @@
+-"""J5729 (copied from the J5718 driver): two zero-credit corrected start stills for HOS 011 (J5717 FIX rows P4:09b, P5:04b), v02 each.
++"""J5743 fix of the J5729 driver (pre-Create accounting persisted per row; crash recovery stops). J5729 (copied from the J5718 driver): two zero-credit corrected start stills for HOS 011 (J5717 FIX rows P4:09b, P5:04b), v02 each.
+@@ -112,0 +113,25 @@
++def persist_pre_create(t, snap):
++    """J5743: write the shared-accounting snapshot immutably (fsync) before EACH Create. Raises GuardError on any failure."""
++    path = EVID / f'{t}.pre_create_accounting.json'
++    try:
++        base.immutable_bytes(path, (json.dumps(dict(snap, row_tag=t, written_at=now())) + '\n').encode())
++        if not path.exists() or json.loads(path.read_text()).get('read_at') != snap['read_at']:
++            raise base.GuardError(f'pre-Create accounting snapshot not durable: {path}')
++    except base.GuardError: raise
++    except BaseException as e:
++        raise base.GuardError(f'pre-Create accounting snapshot write failed: {e!r}')
++    return path
++
++def gated_create(t, snap, create):
++    """J5743: Create runs only after the pre-Create accounting snapshot is durable on disk."""
++    persist_pre_create(t, snap)
++    return create()
++
++def recovery_check(t):
++    """J5743 crash recovery: any trace of an earlier attempt for this row without a receipt stops the batch (no retry)."""
++    if (EVID / f'{t}.receipt.json').exists(): return 'done'
++    traces = [n for n in (f'{t}.attempt.json', f'{t}.pre_ids.json', f'{t}.pre_create_accounting.json', f'{t}.create_evidence.json')
++              if (EVID / n).exists()]
++    if traces: raise SystemExit(f'STOP: {t} has {traces} without receipt; crash recovery is Chief review, no retry')
++    return 'fresh'
++
+@@ -121,2 +146 @@
+-        if receipt.exists(): print('skip', t, 'receipt present', flush=True); continue
+-        if attempt.exists(): raise SystemExit(f'STOP: attempt without receipt for {t}; no retry allowed')
++        if recovery_check(t) == 'done': print('skip', t, 'receipt present', flush=True); continue
+@@ -150,2 +174,2 @@
+-                ev.update(base.guarded_still_create(p, acc, reservation='none:J5729-zero-credit-still', row=R(d),
+-                          evidence_path=EVID / f'{t}.create_evidence.json', floor=0, balance=live))
++                ev.update(gated_create(t, snap, lambda: base.guarded_still_create(p, acc, reservation='none:J5729-zero-credit-still', row=R(d),
++                          evidence_path=EVID / f'{t}.create_evidence.json', floor=0, balance=live)))
+@@ -185 +209,2 @@
+-                   balance_before=before, balance_after=after, credits=0, accounting_before_create=snap,
++                   balance_before=before, balance_after=after, credits=0,
++                   accounting_before_create=json.loads((EVID / f'{t}.pre_create_accounting.json').read_text()),
