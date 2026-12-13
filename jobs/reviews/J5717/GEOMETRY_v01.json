@@ -1,0 +1,44 @@
+{
+ "job": "J5717",
+ "author": "claudecode (producer)",
+ "basis": "Read from the cached reference images (hashes verified against BINDINGS_v03 before reading). References are comparison only; none is attached as an image input. Rows with textual-reconstruction scope only (P2:08a, P4:04a, P4:05b) get no likeness geometry: no portrait is bound and no research was opened.",
+ "rows": {
+  "P2:08a": {
+   "refs": [],
+   "clause": ""
+  },
+  "P4:04a": {
+   "refs": [],
+   "clause": ""
+  },
+  "P4:05b": {
+   "refs": [],
+   "clause": ""
+  },
+  "P3:03a": {
+   "refs": [
+    "wells 34e7183c68009102da4f6091c4bf667a48c024937eb6fb268e4e2a13dfc502be"
+   ],
+   "clause": "Wells face geometry (from the bound portrait, compared not copied): oval face with a long straight jaw tapering to a small rounded clean chin; very high domed forehead with the hairline set far back; wavy dark-brown hair swept back over the crown and gathered into full soft curls bunched over and behind the ears; side-whiskers start at the ear curls and run down the cheek to about the jaw corner, stopping well short of the chin; thin straight mouth, calm level gaze, eyes slightly hooded. Wells and Riggs both clearly visible, Wells seated left-of-centre in three-quarter view, Riggs standing a step back to the right."
+  },
+  "P3:05a": {
+   "refs": [
+    "morton_M0010199 8ca6783f6884c0dd23c943242379d566e1142ffbabd1a6755a3ff49aef2d1ff1"
+   ],
+   "clause": "Morton face geometry (from the bound lithograph, compared not copied): young long oval face, straight nose, dark straight brows over steady deep-set eyes; thick dark hair parted on his left, swept across the brow and falling in soft waves that cover the tops of the ears down to the jaw line; the beard is a short dense fringe that runs along the jaw and under the chin from ear to ear, upper lip fully bare, cheeks above the jaw line clear; very high pointed white shirt-collar points rising to the jaw beside a broad black silk stock knotted in a full bow over a dark waistcoat. He stands alone, waist-up, in a curved wooden gallery rail."
+  },
+  "P4:09b": {
+   "refs": [
+    "liston_L0012831 21abd4773153fa7703eff3a82ebbd76b8ce4480b650621be7b9bdaf0f0e7c575",
+    "squire_L0057829 3adae8ba8aed9bd5175019a5058a6b943fc4b35ff661e85e1dbd7968b0cf0665"
+   ],
+   "clause": "Liston geometry (from the bound 1840 engraving, compared not copied, aged to 52): very tall, broad, upright stance, one hand resting on the table edge; large bald dome over the crown and front, with thick dark curly hair at the temples and sides above the ears; bushy curled side-whiskers running down the cheeks to the jaw corners, chin and upper lip clean; long dark double-breasted frock coat with two rows of buttons and a broad turned-down collar with wide lapels, high white collar and dark cravat. Squire inhaler geometry (from the bound museum photograph): standing about knee-to-waist height on the small table; at the bottom a wide clear glass flask shaped like a bell, broad flat base narrowing to a short neck; on that neck sits the egg-shaped clear glass chamber stuffed with brown-gold natural sponge; capping the chamber a dark turned-wood top with a brass collar, a small acorn finial, and a short brass side tap sticking out horizontally; a black rubber tube leaves the flask's neck, loops down outside the flask, and ends in a chunky dark wooden saddle-shaped mouthpiece resting at the base on the table. Inhaler in the foreground at one side, Liston behind it at the other."
+  },
+  "P5:04b": {
+   "refs": [
+    "simpson 55eb5c9bccbc86965e09cf67e0dc1cc3a192be51f417c4ee61238fc936d80b35"
+   ],
+   "clause": "Simpson geometry (from the bound c.1860 photograph, compared not copied, made younger and leaner at 36): broad round face and heavy shoulders, wide forehead; thick wavy dark hair worn long, swept back and falling in loose waves to the collar at the back and sides; side-whiskers grow down the cheeks and meet in a short fringe under the jaw and chin, while the upper lip and the front of the chin stay bare; dark frock coat open over a dark waistcoat, small white cravat. Simpson standing at the dining table, waist-up, arm raised with the small bottle at eye level."
+  }
+ }
+}
