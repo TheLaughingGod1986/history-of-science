@@ -1,0 +1,1837 @@
+[
+ {
+  "root": "~/_desk/J5133/wt",
+  "job": "J5133",
+  "archive_destination_id": "J5133__home-desk-J5133-wt__69f0e3f8f4",
+  "old_metadata": "wt1",
+  "git_pointer": "file",
+  "old_commit": "071f192005a93873c269131b5f63691314ef9329",
+  "new_commit": "9e75879fbb416f3ae3b551a702064a4eb7f5b430",
+  "new_commit_on_origin_refs": 96,
+  "tracked": 11091,
+  "missing_tracked": 0,
+  "wrong_type_tracked": 0,
+  "modified": 0,
+  "lfs_smudged": 0,
+  "unverifiable_tracked": 0,
+  "untracked_cache_accounted": [
+   {
+    "path": ".pytest_cache",
+    "type": "dir",
+    "sha256": null,
+    "rule": "pytest cache"
+   },
+   {
+    "path": ".pytest_cache/.gitignore",
+    "type": "file",
+    "sha256": "3ed731b65d06150c138e2dadb0be0697550888a6b47eb8c45ecc9adba8b8e9bd",
+    "rule": "pytest cache"
+   },
+   {
+    "path": ".pytest_cache/CACHEDIR.TAG",
+    "type": "file",
+    "sha256": "37dc88ef9a0abeddbe81053a6dd8fdfb13afb613045ea1eb4a5c815a74a3bde4",
+    "rule": "pytest cache"
+   },
+   {
+    "path": ".pytest_cache/README.md",
+    "type": "file",
+    "sha256": "73fd6fccdd802c419a6b2d983d6c3173b7da97558ac4b589edec2dfe443db9ad",
+    "rule": "pytest cache"
+   },
+   {
+    "path": ".pytest_cache/v",
+    "type": "dir",
+    "sha256": null,
+    "rule": "pytest cache"
+   },
+   {
+    "path": ".pytest_cache/v/cache",
+    "type": "dir",
+    "sha256": null,
+    "rule": "pytest cache"
+   },
+   {
+    "path": ".pytest_cache/v/cache/nodeids",
+    "type": "file",
+    "sha256": "a81d5a5d86559f2cf83f798b70a717b5fdd0eae314af0bdc1d54b09655a0c03c",
+    "rule": "pytest cache"
+   },
+   {
+    "path": "00_Brand/Channel-Setup/tools/__pycache__",
+    "type": "dir",
+    "sha256": null,
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "00_Brand/Channel-Setup/tools/__pycache__/atempo_check.cpython-314.pyc",
+    "type": "file",
+    "sha256": "61c542cd0827a2afdb1bfc6b69e7c7e2e895bae536f55b22f8f57c4c0100166c",
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "00_Brand/Channel-Setup/tools/__pycache__/film_status.cpython-314.pyc",
+    "type": "file",
+    "sha256": "fc30dd444b2b932725724708fa4a112d70ffe96b46244682e91b8b013b56f1e7",
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "00_Brand/Channel-Setup/tools/__pycache__/hos_desk.cpython-314.pyc",
+    "type": "file",
+    "sha256": "2968e3e13295c2012d6d01140a891792e2b186fe153cd1671c058f6388bb4e1c",
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "00_Brand/Channel-Setup/tools/__pycache__/vo_check.cpython-314.pyc",
+    "type": "file",
+    "sha256": "c9e7fc973c28deba413684c76a3d2c88c5b8fcffc55c6af64c0f0b944eaca38a",
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "02_Video-Projects/004_Whats-Really-Inside-An-Atom/10_Shorts/__pycache__",
+    "type": "dir",
+    "sha256": null,
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "02_Video-Projects/004_Whats-Really-Inside-An-Atom/10_Shorts/__pycache__/_mint_covers_live_v02_stills_cdp.cpython-314.pyc",
+    "type": "file",
+    "sha256": "5c2d3264d7dcdb39964e3d9a26ab664edd081e9cb837b455fecbc481813b4225",
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "02_Video-Projects/006_Trees-Are-Made-Of-Air/07_Edit-Project/__pycache__",
+    "type": "dir",
+    "sha256": null,
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "02_Video-Projects/006_Trees-Are-Made-Of-Air/07_Edit-Project/__pycache__/_flow_still_v01.cpython-314.pyc",
+    "type": "file",
+    "sha256": "4e3404b6d1032f425448729a30ab1efea696d69a8dab89217c964b2de8e6d8a6",
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "02_Video-Projects/009_The-Falling-Moon-Gravity/07_Edit-Project/__pycache__",
+    "type": "dir",
+    "sha256": null,
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "02_Video-Projects/009_The-Falling-Moon-Gravity/07_Edit-Project/__pycache__/_mint_flow_v05_tranche2.cpython-314.pyc",
+    "type": "file",
+    "sha256": "137dec7c7e56be9aa5640cfc75edd4228df255f352f951884289e0a3ee15feb5",
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "02_Video-Projects/010_Alvarez-Clay-Line-Dinosaurs/07_Edit-Project/__pycache__",
+    "type": "dir",
+    "sha256": null,
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "02_Video-Projects/010_Alvarez-Clay-Line-Dinosaurs/07_Edit-Project/__pycache__/_mint_flow_twelve_plates_j2268.cpython-314.pyc",
+    "type": "file",
+    "sha256": "b49eaaf7a6361dcfec801fcaf965877e2f0f8e7c9a552a6105fca15087f23799",
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/.pytest_cache",
+    "type": "dir",
+    "sha256": null,
+    "rule": "pytest cache"
+   },
+   {
+    "path": "02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/.pytest_cache/.gitignore",
+    "type": "file",
+    "sha256": "3ed731b65d06150c138e2dadb0be0697550888a6b47eb8c45ecc9adba8b8e9bd",
+    "rule": "pytest cache"
+   },
+   {
+    "path": "02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/.pytest_cache/CACHEDIR.TAG",
+    "type": "file",
+    "sha256": "37dc88ef9a0abeddbe81053a6dd8fdfb13afb613045ea1eb4a5c815a74a3bde4",
+    "rule": "pytest cache"
+   },
+   {
+    "path": "02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/.pytest_cache/README.md",
+    "type": "file",
+    "sha256": "73fd6fccdd802c419a6b2d983d6c3173b7da97558ac4b589edec2dfe443db9ad",
+    "rule": "pytest cache"
+   },
+   {
+    "path": "02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/.pytest_cache/v",
+    "type": "dir",
+    "sha256": null,
+    "rule": "pytest cache"
+   },
+   {
+    "path": "02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/.pytest_cache/v/cache",
+    "type": "dir",
+    "sha256": null,
+    "rule": "pytest cache"
+   },
+   {
+    "path": "02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/.pytest_cache/v/cache/lastfailed",
+    "type": "file",
+    "sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+    "rule": "pytest cache"
+   },
+   {
+    "path": "02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/.pytest_cache/v/cache/nodeids",
+    "type": "file",
+    "sha256": "ec3b4a3863f6f9abb09700ae81790239b34950e94476aa9bd0fcd6a330b85f06",
+    "rule": "pytest cache"
+   },
+   {
+    "path": "02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/__pycache__",
+    "type": "dir",
+    "sha256": null,
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/__pycache__/_mint_flow_v01_pass1.cpython-314.pyc",
+    "type": "file",
+    "sha256": "b99369aff9b82f09012138320889e0124a73ba059013a2dbf3759b44f28b0fe5",
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/__pycache__/_mint_flow_v01_retake3.cpython-314.pyc",
+    "type": "file",
+    "sha256": "d81198c523649ab7588a689591558fbf7a15f4650b5b0971df149df3014a8019",
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/__pycache__/test_mint_flow_v01_retake3.cpython-314-pytest-9.2.0.pyc",
+    "type": "file",
+    "sha256": "0a3e06d8224433824a27779de5454bb52ae42b4a44b67832e465561cfcac1e4b",
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "04_Audio/tools/__pycache__",
+    "type": "dir",
+    "sha256": null,
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "04_Audio/tools/__pycache__/el_auth.cpython-314.pyc",
+    "type": "file",
+    "sha256": "be0dc59097b8e78fedf513c76f95b425d087f2d7173a2dedaf0d49ef0cb1e413",
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "04_Audio/tools/__pycache__/el_client.cpython-314.pyc",
+    "type": "file",
+    "sha256": "27785939ec160768a60bd57292232921c9f3fe9201d0af677ccfcffb45c68a78",
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "04_Audio/tools/__pycache__/el_guard.cpython-314.pyc",
+    "type": "file",
+    "sha256": "1ac97ca4a318e7d0545f2a895cf826ef5ac30eb567ea4b63007b77ce758e5e69",
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "04_Audio/tools/__pycache__/orbit_flow_veo_ui.cpython-314.pyc",
+    "type": "file",
+    "sha256": "0ec2436537583ad6168c2e50487059f8f7fe166de49a66a0bf9dcca2c8c71398",
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "04_Audio/tools/__pycache__/orbit_gemini_veo.cpython-314.pyc",
+    "type": "file",
+    "sha256": "db84a49dfaf074e073bfc8c6f27eae2104b431d8feef76fc43be62b806902802",
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "04_Audio/tools/__pycache__/orbit_voice.cpython-314.pyc",
+    "type": "file",
+    "sha256": "4e25926da677abb4093be3fc54a81738256df624a09c40e81989faebe0536e31",
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "07_Content-Ops/node_modules",
+    "type": "symlink",
+    "sha256": "669f569df30fb9de940d7a026bc8ee21d04dce1c72d7cab1fa5141f616570baf",
+    "rule": "node_modules dependency symlink (not followed)"
+   },
+   {
+    "path": "jobs/reviews/J4656/__pycache__",
+    "type": "dir",
+    "sha256": null,
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "jobs/reviews/J4656/__pycache__/proposal.cpython-314.pyc",
+    "type": "file",
+    "sha256": "c5755547093a92c77fc82a114b8777d3e650d50d58712225fbf929b66461ac69",
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "jobs/reviews/J4682/__pycache__",
+    "type": "dir",
+    "sha256": null,
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "jobs/reviews/J4682/__pycache__/guarded_apply.cpython-314.pyc",
+    "type": "file",
+    "sha256": "6bc54d7c0bb1c17267660dd06fd2d0bc4f64a8244e7ad752e116bae42e699622",
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "jobs/reviews/J4682/__pycache__/readers.cpython-314.pyc",
+    "type": "file",
+    "sha256": "27fab5abd7ff7214716b09b9291a0cd63aa8b88586b58301a00d19c5256591e1",
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "jobs/reviews/J4682/pinned/__pycache__",
+    "type": "dir",
+    "sha256": null,
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "jobs/reviews/J4682/pinned/__pycache__/runner_013_b1ad0a55.cpython-314.pyc",
+    "type": "file",
+    "sha256": "e382802a598f89c08efb631ca0a1cb7c2f0e17b1bc69401e72fe1680b0c4987f",
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "node_modules",
+    "type": "symlink",
+    "sha256": "6a32548e0e8f947943086a6902672bd91297d196fea7ca50ef94ec2a89855fbf",
+    "rule": "node_modules dependency symlink (not followed)"
+   },
+   {
+    "path": "scripts/__pycache__",
+    "type": "dir",
+    "sha256": null,
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "scripts/__pycache__/test_hos_desk_handoffs.cpython-314.pyc",
+    "type": "file",
+    "sha256": "f1fda21b31d9513460ecaf6b6e418b036037099d91d13ed1b03c63eff65de941",
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "tests/__pycache__",
+    "type": "dir",
+    "sha256": null,
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "tests/__pycache__/hos009_then.cpython-314.pyc",
+    "type": "file",
+    "sha256": "f0e84b1ce0ac87b82ed9f110224be6b56ec5589d10f96e40de470d621ab5d708",
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "tests/__pycache__/test_flow_guard_boundary.cpython-314-pytest-9.2.0.pyc",
+    "type": "file",
+    "sha256": "94ca97a148e236e9dcf7c4382bd352599bcbe8e193351ee8cf36493b4067c572",
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "tests/__pycache__/test_flow_still_controls.cpython-314-pytest-9.2.0.pyc",
+    "type": "file",
+    "sha256": "81f1d9cba2b9e4988a70cf9e3c3427638dd2c2ea04b457bad55daf50ea976ade",
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "tests/__pycache__/test_hos009_tranche2_runner.cpython-314-pytest-9.2.0.pyc",
+    "type": "file",
+    "sha256": "6df7508805ac5ae77a8db4f5b9ac844625b7c6562b9221ef94a185b43f5c2a06",
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "tests/__pycache__/test_j4682_flow_compatibility.cpython-314-pytest-9.2.0.pyc",
+    "type": "file",
+    "sha256": "130f7925a07aefccbd5a4532d7782fd0399ad12cc3e4d849f50fda97a664d50b",
+    "rule": "python bytecode cache"
+   }
+  ],
+  "untracked_local": [],
+  "reasons": [],
+  "verdict": "eligible"
+ },
+ {
+  "root": "~/_desk/J5154/wt",
+  "job": "J5154",
+  "archive_destination_id": "J5154__home-desk-J5154-wt__652ca5dfc7",
+  "old_metadata": "wt2",
+  "git_pointer": "file",
+  "old_commit": "295e0630dff81cbf72890ea65c726a6c30e6aca2",
+  "new_commit": "bd33ec1d24c0893afab7d7fb408cc931f10909ce",
+  "new_commit_on_origin_refs": 85,
+  "tracked": 11125,
+  "missing_tracked": 0,
+  "wrong_type_tracked": 0,
+  "modified": 0,
+  "lfs_smudged": 0,
+  "unverifiable_tracked": 0,
+  "untracked_cache_accounted": [],
+  "untracked_local": [],
+  "reasons": [],
+  "verdict": "eligible"
+ },
+ {
+  "root": "~/_desk/J5158/hos",
+  "job": "J5158",
+  "archive_destination_id": "J5158__home-desk-J5158-hos__0595106d01",
+  "old_metadata": "hos1",
+  "git_pointer": "file",
+  "old_commit": "4e96cdf87ec319b8ed2915a7300e4fe41f8c9403",
+  "new_commit": "f256f2f1ed7e84a7897e1751a44a7eff9dc776ca",
+  "new_commit_on_origin_refs": 1,
+  "tracked": 11134,
+  "missing_tracked": 0,
+  "wrong_type_tracked": 0,
+  "modified": 0,
+  "lfs_smudged": 0,
+  "unverifiable_tracked": 0,
+  "untracked_cache_accounted": [
+   {
+    "path": "00_Brand/Channel-Setup/tools/__pycache__",
+    "type": "dir",
+    "sha256": null,
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "00_Brand/Channel-Setup/tools/__pycache__/atempo_check.cpython-314.pyc",
+    "type": "file",
+    "sha256": "573fe371c0f86fd4f8dc8dbbb67c447e66346e216d59c02f7b23936aef396d35",
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "00_Brand/Channel-Setup/tools/__pycache__/film_status.cpython-314.pyc",
+    "type": "file",
+    "sha256": "3d0ce5c4029f6b5facedc99c8bb188ccadb739f3da2e24ddfaee9115fd28dcfc",
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "00_Brand/Channel-Setup/tools/__pycache__/hos_desk.cpython-314.pyc",
+    "type": "file",
+    "sha256": "47af73af5978ee443c69890eb14ec9a1c183d25fdf2b691938f0693ff3ece439",
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "00_Brand/Channel-Setup/tools/__pycache__/vo_check.cpython-314.pyc",
+    "type": "file",
+    "sha256": "5d80bcfee896c4ee500eca2ef47704e056ade6285d3aa1556c49349f3870f54d",
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "02_Video-Projects/004_Whats-Really-Inside-An-Atom/10_Shorts/__pycache__",
+    "type": "dir",
+    "sha256": null,
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "02_Video-Projects/004_Whats-Really-Inside-An-Atom/10_Shorts/__pycache__/_mint_covers_live_v02_stills_cdp.cpython-314.pyc",
+    "type": "file",
+    "sha256": "f8b0c87e5a7d902aa0d71fb8c5013ee28cf786adbfd81e623e9f7297dea27135",
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "02_Video-Projects/006_Trees-Are-Made-Of-Air/07_Edit-Project/__pycache__",
+    "type": "dir",
+    "sha256": null,
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "02_Video-Projects/006_Trees-Are-Made-Of-Air/07_Edit-Project/__pycache__/_flow_still_v01.cpython-314.pyc",
+    "type": "file",
+    "sha256": "1f26511c0a20a8b2d586ca508d6c7d06acc1533ccdda246b5616e491eb60a2c8",
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/__pycache__",
+    "type": "dir",
+    "sha256": null,
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/__pycache__/_build_retake_board_v02.cpython-314.pyc",
+    "type": "file",
+    "sha256": "3eb53e708401510ddcb4543416cd2559720d6625a8c3077e5d49a625339f55ce",
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/__pycache__/_build_retake_board_v04.cpython-314.pyc",
+    "type": "file",
+    "sha256": "7ddd2cd9c4570c693b837cb79afd5e43a5e84e646f87e3471191e8bbc77b2870",
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/__pycache__/_build_retake_board_v05.cpython-314.pyc",
+    "type": "file",
+    "sha256": "49ac9f5dc53c669926befed1b9ce73ab41aaec997d3c8a87049db4c49a421795",
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/__pycache__/_mint_flow_v01_pass1.cpython-314.pyc",
+    "type": "file",
+    "sha256": "c9388c4bf8dc1c6752f0d66b0a5dd9e37942efd095c1467e351a4af94b067ce9",
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/__pycache__/_mint_flow_v01_retake3.cpython-314.pyc",
+    "type": "file",
+    "sha256": "99ede1f232ae6d858f4ba65b95ab7a889aa64806ad65c9267ba819bc47c5ead5",
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/__pycache__/_mint_flow_v01_retake4.cpython-314.pyc",
+    "type": "file",
+    "sha256": "20ddf9a7aca83565b8826f6ca2bd1b824968c0adde8210c2bda703c963762ca5",
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/__pycache__/_mint_flow_v01_retake5.cpython-314.pyc",
+    "type": "file",
+    "sha256": "69a8e15c81ec9c06449cc3b2d08767bcf24071621dace6cb9207aa3caace6976",
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/__pycache__/_mint_flow_v01_retake6.cpython-314.pyc",
+    "type": "file",
+    "sha256": "64c4273c1202d7b7dcf6844bb6466da62ffbf4f4a46e4ec0c246e0205bf28427",
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "04_Audio/tools/__pycache__",
+    "type": "dir",
+    "sha256": null,
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "04_Audio/tools/__pycache__/el_auth.cpython-314.pyc",
+    "type": "file",
+    "sha256": "68373f130bb2e0be71704d97c0c1081a00d9cfa9c1f5c2f63ed1ed5cf5bcf664",
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "04_Audio/tools/__pycache__/el_client.cpython-314.pyc",
+    "type": "file",
+    "sha256": "e539d0a32975535ce57ad7e2a9f34c3ac17f0916f2aba00c971333fcaa0d5108",
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "04_Audio/tools/__pycache__/el_guard.cpython-314.pyc",
+    "type": "file",
+    "sha256": "8bcac9987bebfd884dc56dc8d8b306719ecbbb6069ed568df749ff1bab2f3585",
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "04_Audio/tools/__pycache__/orbit_flow_veo_ui.cpython-314.pyc",
+    "type": "file",
+    "sha256": "c96f75f49b2363a1c1f2eee8f20ad940e5882b93386e50e12b6974f506906819",
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "04_Audio/tools/__pycache__/orbit_gemini_veo.cpython-314.pyc",
+    "type": "file",
+    "sha256": "f4efc1918bd68d957451bed57515aed505825e4cbf33df7ac81448d6b6e02e4f",
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "04_Audio/tools/__pycache__/orbit_voice.cpython-314.pyc",
+    "type": "file",
+    "sha256": "1384673bc1cb815c29a641bcf87f23636e4a07111ff58891c702cddbc71a3bba",
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "scripts/__pycache__",
+    "type": "dir",
+    "sha256": null,
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "scripts/__pycache__/test_hos_desk_handoffs.cpython-314.pyc",
+    "type": "file",
+    "sha256": "8ecbbb0bf7edb7141dc3882d015130048d82f9f8090accafe78cfa5528ec42fb",
+    "rule": "python bytecode cache"
+   }
+  ],
+  "untracked_local": [],
+  "reasons": [],
+  "verdict": "eligible"
+ },
+ {
+  "root": "~/_desk/J5171/wt",
+  "job": "J5171",
+  "archive_destination_id": "J5171__home-desk-J5171-wt__3cff5dbb5c",
+  "old_metadata": "wt3",
+  "git_pointer": "file",
+  "old_commit": "404d298b74d6a225cd676ed227bc0fc82cc7afc8",
+  "new_commit": "042e07c345b7f344987009d9ce8e201c30ba0e68",
+  "new_commit_on_origin_refs": 76,
+  "tracked": 11147,
+  "missing_tracked": 0,
+  "wrong_type_tracked": 0,
+  "modified": 0,
+  "lfs_smudged": 0,
+  "unverifiable_tracked": 0,
+  "untracked_cache_accounted": [],
+  "untracked_local": [],
+  "reasons": [],
+  "verdict": "eligible"
+ },
+ {
+  "root": "~/_desk/J5183_wt",
+  "job": "J5183",
+  "archive_destination_id": "J5183__home-desk-J5183-wt__41920d9dda",
+  "old_metadata": "J5183_wt",
+  "git_pointer": "file",
+  "old_commit": "1ca317fedf0ee2147fc14e0254f2d0e764422ff5",
+  "new_commit": "9e725e9358d0704222ac5ccb30ca01b7b9721d80",
+  "new_commit_on_origin_refs": 72,
+  "tracked": 11160,
+  "missing_tracked": 0,
+  "wrong_type_tracked": 0,
+  "modified": 0,
+  "lfs_smudged": 0,
+  "unverifiable_tracked": 0,
+  "untracked_cache_accounted": [
+   {
+    "path": "00_Brand/Channel-Setup/tools/__pycache__",
+    "type": "dir",
+    "sha256": null,
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "00_Brand/Channel-Setup/tools/__pycache__/atempo_check.cpython-314.pyc",
+    "type": "file",
+    "sha256": "6756645fdc276fd2561469d35feb9048cfebb07104cc9fc988ec5de6d3507050",
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "00_Brand/Channel-Setup/tools/__pycache__/film_status.cpython-314.pyc",
+    "type": "file",
+    "sha256": "c2afa7cfae61b0db7d8538b429317b7d1b0a0d840cc74bfbdc888f124868a010",
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "00_Brand/Channel-Setup/tools/__pycache__/hos_desk.cpython-314.pyc",
+    "type": "file",
+    "sha256": "cb542cbced3cd26fc69f6cc5d5f1cdb23f1d9638d41b752e455b3e654174cf11",
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "00_Brand/Channel-Setup/tools/__pycache__/vo_check.cpython-314.pyc",
+    "type": "file",
+    "sha256": "bba1ca5aa950f9e038aa3c7f12233bd1485d7fc81590f936c4406a22afe6cdd8",
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "02_Video-Projects/004_Whats-Really-Inside-An-Atom/10_Shorts/__pycache__",
+    "type": "dir",
+    "sha256": null,
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "02_Video-Projects/004_Whats-Really-Inside-An-Atom/10_Shorts/__pycache__/_mint_covers_live_v02_stills_cdp.cpython-314.pyc",
+    "type": "file",
+    "sha256": "cc2312d487117ea60f89152eed5f1affb8d413c90e961bd9a8ce2db38d038d3b",
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "02_Video-Projects/006_Trees-Are-Made-Of-Air/07_Edit-Project/__pycache__",
+    "type": "dir",
+    "sha256": null,
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "02_Video-Projects/006_Trees-Are-Made-Of-Air/07_Edit-Project/__pycache__/_flow_still_v01.cpython-314.pyc",
+    "type": "file",
+    "sha256": "c6a8bf2e63132ef1acb5e3700cbe5f1bc1da52b18284321b50576150b4abaae0",
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/__pycache__",
+    "type": "dir",
+    "sha256": null,
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/__pycache__/_mint_flow_v01_pass1.cpython-314.pyc",
+    "type": "file",
+    "sha256": "d1d1565b97e07b4247075e291669c0728305fc127a534a24daedad199b85a855",
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/__pycache__/_mint_flow_v01_retake7.cpython-314.pyc",
+    "type": "file",
+    "sha256": "3b79d2a1f64f50c4a367aa21023cf8b6ed7052c1ae1272bc4fdf112149b30456",
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/__pycache__/test_mint_flow_v01_retake7.cpython-314.pyc",
+    "type": "file",
+    "sha256": "4ecfbfe4e36887b4135ca3732285fb3f536d2b38a5a160da7bb6852ff488d40d",
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "04_Audio/tools/__pycache__",
+    "type": "dir",
+    "sha256": null,
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "04_Audio/tools/__pycache__/el_auth.cpython-314.pyc",
+    "type": "file",
+    "sha256": "38822ed5ebfa76add430246d4d6515e0f262335ec5065b902b248ac89286afa2",
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "04_Audio/tools/__pycache__/el_client.cpython-314.pyc",
+    "type": "file",
+    "sha256": "951c71e81ba2110d27a4ade38f355bacff6c7937440ec2840d2890ebb424c776",
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "04_Audio/tools/__pycache__/el_guard.cpython-314.pyc",
+    "type": "file",
+    "sha256": "4adea914ccc36e230d9bd8fdef0a91c4d6d976d10fa8feb7dc8e1e69f0fcc620",
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "04_Audio/tools/__pycache__/orbit_flow_veo_ui.cpython-314.pyc",
+    "type": "file",
+    "sha256": "b3416fe16c15b519d169bdca0cc546121eb9593ce48255d54db46fcc4561ca48",
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "04_Audio/tools/__pycache__/orbit_gemini_veo.cpython-314.pyc",
+    "type": "file",
+    "sha256": "3913de46d29800458847c565dc2e555f3ecb6256c4c021d57d942afd9dc53855",
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "04_Audio/tools/__pycache__/orbit_voice.cpython-314.pyc",
+    "type": "file",
+    "sha256": "ee5b6e91cd768aac4e62ca829d907a17bc2cbe839c529ef522e21d18ec351f48",
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "07_Content-Ops/node_modules",
+    "type": "symlink",
+    "sha256": "669f569df30fb9de940d7a026bc8ee21d04dce1c72d7cab1fa5141f616570baf",
+    "rule": "node_modules dependency symlink (not followed)"
+   },
+   {
+    "path": "scripts/__pycache__",
+    "type": "dir",
+    "sha256": null,
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "scripts/__pycache__/test_hos_desk_handoffs.cpython-314.pyc",
+    "type": "file",
+    "sha256": "1d6a6d0683a413cab6325d1df7412277a386bef9fae755b0ca9cb7eec4e5a028",
+    "rule": "python bytecode cache"
+   }
+  ],
+  "untracked_local": [],
+  "reasons": [],
+  "verdict": "eligible"
+ },
+ {
+  "root": "~/_desk/J5207/hos",
+  "job": "J5207",
+  "archive_destination_id": "J5207__home-desk-J5207-hos__18354edcf0",
+  "old_metadata": "hos2",
+  "git_pointer": "file",
+  "old_commit": "67d0dce3c519ca55a156dd1e9a7ef3318a51833e",
+  "new_commit": "f1099fdeeb5b1e8bcfa9fe528ec2dcc8e4a87a13",
+  "new_commit_on_origin_refs": 66,
+  "tracked": 11178,
+  "missing_tracked": 0,
+  "wrong_type_tracked": 0,
+  "modified": 0,
+  "lfs_smudged": 0,
+  "unverifiable_tracked": 0,
+  "untracked_cache_accounted": [
+   {
+    "path": "00_Brand/Channel-Setup/tools/__pycache__",
+    "type": "dir",
+    "sha256": null,
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "00_Brand/Channel-Setup/tools/__pycache__/atempo_check.cpython-314.pyc",
+    "type": "file",
+    "sha256": "09ccdab61acd87e8e51a900f349dc725e0f214ab092f9ff513e4cadc1a85da0c",
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "00_Brand/Channel-Setup/tools/__pycache__/film_status.cpython-314.pyc",
+    "type": "file",
+    "sha256": "cbf8ba058e4b6382c1b0253ac75f3ff41d123ab1a31923bc2a651129be52f424",
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "00_Brand/Channel-Setup/tools/__pycache__/hos_desk.cpython-314.pyc",
+    "type": "file",
+    "sha256": "698b7e2a3661f00643b6b932cf655901f88c391f596cf7296ea6ba25f182e3a1",
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "00_Brand/Channel-Setup/tools/__pycache__/vo_check.cpython-314.pyc",
+    "type": "file",
+    "sha256": "b5d8c2c61aba821863eda75e1c52319b4090f4e7f7e15b922ceb34eb739c5a2f",
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "02_Video-Projects/004_Whats-Really-Inside-An-Atom/10_Shorts/__pycache__",
+    "type": "dir",
+    "sha256": null,
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "02_Video-Projects/004_Whats-Really-Inside-An-Atom/10_Shorts/__pycache__/_mint_covers_live_v02_stills_cdp.cpython-314.pyc",
+    "type": "file",
+    "sha256": "38fcb055e69fd309ec6a5929934ee6060f2fcc52c980a3a737c3775b18505c8f",
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "02_Video-Projects/006_Trees-Are-Made-Of-Air/07_Edit-Project/__pycache__",
+    "type": "dir",
+    "sha256": null,
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "02_Video-Projects/006_Trees-Are-Made-Of-Air/07_Edit-Project/__pycache__/_flow_still_v01.cpython-314.pyc",
+    "type": "file",
+    "sha256": "fa8cba19225b4546f7a4afc173f5eaadbe6a1c3d899e71bd3127b86d13909103",
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/__pycache__",
+    "type": "dir",
+    "sha256": null,
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/__pycache__/_mint_flow_v01_pass1.cpython-314.pyc",
+    "type": "file",
+    "sha256": "f7e18b5935ebc652d1e93e56349c8d4f2ce8803a448fc749ac9cc27e10c7934d",
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/__pycache__/_mint_flow_v01_retake7.cpython-314.pyc",
+    "type": "file",
+    "sha256": "7cdea43fba18e2d07e0766e9c4dfa6d7876da03ebb0b9f2f53240ae7eb4f3dec",
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/__pycache__/_mint_flow_v01_retake8.cpython-314.pyc",
+    "type": "file",
+    "sha256": "2c81e83b6f66ab6553b2a4b48d78e7457bf7c22d2eef15cf4aa403640b02a155",
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/__pycache__/test_mint_flow_v01_retake7.cpython-314.pyc",
+    "type": "file",
+    "sha256": "c7a4e4bdd94e2779bc421b35cb9118e80182df61d25691bd44d6f62808a656ac",
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/__pycache__/test_mint_flow_v01_retake8.cpython-314.pyc",
+    "type": "file",
+    "sha256": "f138fb84d698765cd12a1c70f61a7f4bec8779fb4c22509a42198cb3f9259851",
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "04_Audio/tools/__pycache__",
+    "type": "dir",
+    "sha256": null,
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "04_Audio/tools/__pycache__/el_auth.cpython-314.pyc",
+    "type": "file",
+    "sha256": "e057d0941cf3e2a08f8fc26a8c70f7498ff6e5060cebc69361b67ec3601bf64b",
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "04_Audio/tools/__pycache__/el_client.cpython-314.pyc",
+    "type": "file",
+    "sha256": "117bd5e6e1b568ae8bc9f369238ca0c1f5a936208665947e9820645eb379614d",
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "04_Audio/tools/__pycache__/el_guard.cpython-314.pyc",
+    "type": "file",
+    "sha256": "4b58c426f83f48b49a732cc9b04703b75579b57564794f617e0a324f4bc04bb6",
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "04_Audio/tools/__pycache__/orbit_flow_veo_ui.cpython-314.pyc",
+    "type": "file",
+    "sha256": "9373ceb4606b173eb7481f342b2bc686f3c525c144d3b41e25a151fd17a3a0ce",
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "04_Audio/tools/__pycache__/orbit_gemini_veo.cpython-314.pyc",
+    "type": "file",
+    "sha256": "e3b805d7eca35e27af5257ec12e5665149c5b9564631127a135703a3c51dd31e",
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "04_Audio/tools/__pycache__/orbit_voice.cpython-314.pyc",
+    "type": "file",
+    "sha256": "63c9ef5314a871c567a123b9b2c15bf4dfd14dd1265512f317e968b03ca532a9",
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "07_Content-Ops/node_modules",
+    "type": "symlink",
+    "sha256": "669f569df30fb9de940d7a026bc8ee21d04dce1c72d7cab1fa5141f616570baf",
+    "rule": "node_modules dependency symlink (not followed)"
+   },
+   {
+    "path": "scripts/__pycache__",
+    "type": "dir",
+    "sha256": null,
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "scripts/__pycache__/test_hos_desk_handoffs.cpython-314.pyc",
+    "type": "file",
+    "sha256": "114ada9212cc51f05f04649e864d4c2aad268a1627ba790bf321dfbe8d367119",
+    "rule": "python bytecode cache"
+   }
+  ],
+  "untracked_local": [],
+  "reasons": [],
+  "verdict": "eligible"
+ },
+ {
+  "root": "~/_desk/J5249/hos",
+  "job": "J5249",
+  "archive_destination_id": "J5249__home-desk-J5249-hos__b564550784",
+  "old_metadata": "hos3",
+  "git_pointer": "file",
+  "old_commit": "deb580610a54effdced87f62918b990b01d24b48",
+  "new_commit": "4a08dc398ed35d91b68355e9f7a12e1e9ec7c672",
+  "new_commit_on_origin_refs": 60,
+  "tracked": 11188,
+  "missing_tracked": 0,
+  "wrong_type_tracked": 0,
+  "modified": 0,
+  "lfs_smudged": 0,
+  "unverifiable_tracked": 0,
+  "untracked_cache_accounted": [
+   {
+    "path": "02_Video-Projects/009_The-Falling-Moon-Gravity/07_Edit-Project/__pycache__",
+    "type": "dir",
+    "sha256": null,
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "02_Video-Projects/009_The-Falling-Moon-Gravity/07_Edit-Project/__pycache__/_mint_flow_v05_tranche2.cpython-314.pyc",
+    "type": "file",
+    "sha256": "d8d8ebe872934605f398fadad2da400ab98c270f5ddf9b8b33d3b6019410e9c1",
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "02_Video-Projects/010_Alvarez-Clay-Line-Dinosaurs/07_Edit-Project/__pycache__",
+    "type": "dir",
+    "sha256": null,
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "02_Video-Projects/010_Alvarez-Clay-Line-Dinosaurs/07_Edit-Project/__pycache__/_mint_flow_twelve_plates_j2268.cpython-314.pyc",
+    "type": "file",
+    "sha256": "9d40b82b929a36947776d897a97c8959a79a81a7e9770251afbcb79c00def8e6",
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/__pycache__",
+    "type": "dir",
+    "sha256": null,
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/__pycache__/_mint_flow_v01_pass1.cpython-314.pyc",
+    "type": "file",
+    "sha256": "d6608210484088d91f641d65fd903a7bbf6723b5686e3f3b40edb868780117ad",
+    "rule": "python bytecode cache"
+   }
+  ],
+  "untracked_local": [],
+  "reasons": [],
+  "verdict": "eligible"
+ },
+ {
+  "root": "~/_desk/J5267-hos",
+  "job": "J5267",
+  "archive_destination_id": "J5267__home-desk-J5267-hos__456384b476",
+  "old_metadata": "J5267-hos",
+  "git_pointer": "file",
+  "old_commit": "6f6a21ea562079b0bc89794f2d83b42ba399afd4",
+  "new_commit": "a4010ea787620df6b8015b58e4059b011510026c",
+  "new_commit_on_origin_refs": 46,
+  "tracked": 11209,
+  "missing_tracked": 0,
+  "wrong_type_tracked": 0,
+  "modified": 0,
+  "lfs_smudged": 0,
+  "unverifiable_tracked": 0,
+  "untracked_cache_accounted": [
+   {
+    "path": "00_Brand/Channel-Setup/tools/__pycache__",
+    "type": "dir",
+    "sha256": null,
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "00_Brand/Channel-Setup/tools/__pycache__/atempo_check.cpython-314.pyc",
+    "type": "file",
+    "sha256": "f8ddace28a9a06e59a384a87e0b58929ed5d95168665f678e68a10f97b067481",
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "00_Brand/Channel-Setup/tools/__pycache__/film_status.cpython-314.pyc",
+    "type": "file",
+    "sha256": "e4926564dccbae15d75dff023b0489d37591a3166f7239b4ac1593f085c4466c",
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "00_Brand/Channel-Setup/tools/__pycache__/hos_desk.cpython-314.pyc",
+    "type": "file",
+    "sha256": "eeb65fbe277967b9aba32e217530286fd01f0de5f4ffacaeca7d2d511485309d",
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "00_Brand/Channel-Setup/tools/__pycache__/vo_check.cpython-314.pyc",
+    "type": "file",
+    "sha256": "18f7551360379543fb36cbe3a72a57f83e086540f154517e240d120508159ac0",
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/__pycache__",
+    "type": "dir",
+    "sha256": null,
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/__pycache__/hybrid_runner_v01.cpython-314.pyc",
+    "type": "file",
+    "sha256": "fb7fd9cfce105a2a1a94515358f4686a45d5933d6d5ccebe8c66546a027701ee",
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/__pycache__/hybrid_runner_v02.cpython-314.pyc",
+    "type": "file",
+    "sha256": "9cd15b5f5eea4407415ca79e08075d411618289482d40bd6fcf6ca3aa61a1fd4",
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/__pycache__/prepare_hybrid_v01.cpython-314.pyc",
+    "type": "file",
+    "sha256": "c3ba6d8349acd901156b8c52e2be287a83ffd6d80a21163fbecf30494c7f465a",
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/__pycache__",
+    "type": "dir",
+    "sha256": null,
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/__pycache__/_mint_flow_v01_pass1.cpython-314.pyc",
+    "type": "file",
+    "sha256": "af3ba4cf396e202913a264158d69a388b0e04f467269827a24ecc551ef29f514",
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/__pycache__/_mint_flow_v01_retake7.cpython-314.pyc",
+    "type": "file",
+    "sha256": "c74b379dd8e529cbfe60fcdeb4c8fe3e148ed43fe11831a6798b48efee4157e4",
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/__pycache__/test_mint_flow_v01_retake7.cpython-314.pyc",
+    "type": "file",
+    "sha256": "7da7bf9c69766ff92686cb1a0d3b245c4c9d119074255da62f2909f3f94b8a5b",
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "04_Audio/tools/__pycache__",
+    "type": "dir",
+    "sha256": null,
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "04_Audio/tools/__pycache__/el_auth.cpython-314.pyc",
+    "type": "file",
+    "sha256": "061c25df54e89719f41639286c6f4e7fb5735baf7f7b0485d0601841280f4484",
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "04_Audio/tools/__pycache__/el_client.cpython-314.pyc",
+    "type": "file",
+    "sha256": "55f8e27524d7acbccf6e71effc9359ea4c68681e093deeb4fa7de3e03bb29a99",
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "04_Audio/tools/__pycache__/el_guard.cpython-314.pyc",
+    "type": "file",
+    "sha256": "48ba8d511985a7f5db2ba62a4578dde4b8aae718eaccca38549eb9b8a73500e9",
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "04_Audio/tools/__pycache__/orbit_flow_veo_ui.cpython-314.pyc",
+    "type": "file",
+    "sha256": "8a9da4bdfa61aa2153598cf5398a13de92da95cf26803cafe9aedf2f068b1be8",
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "04_Audio/tools/__pycache__/orbit_gemini_veo.cpython-314.pyc",
+    "type": "file",
+    "sha256": "cbc36fa7341ec04584845f3b59b0e77de3d138b49d69225383d19e4f2b5eee01",
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "04_Audio/tools/__pycache__/orbit_voice.cpython-314.pyc",
+    "type": "file",
+    "sha256": "7cbe292307980843d1c8e5daafa9ace852b903c8ae30a8cc0309ad39516ba6eb",
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "scripts/__pycache__",
+    "type": "dir",
+    "sha256": null,
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "scripts/__pycache__/test_hos_desk_handoffs.cpython-314.pyc",
+    "type": "file",
+    "sha256": "2af727e53041bdf6765c7ba57acf8e17017a212a29ddeec9ac31c0548aba6615",
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "tests/__pycache__",
+    "type": "dir",
+    "sha256": null,
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "tests/__pycache__/test_hos011_hybrid.cpython-314.pyc",
+    "type": "file",
+    "sha256": "f82914852ca686ef91daa7ff5b8a713b4c56a2a578b1d40b93766e3c16943068",
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "tests/__pycache__/test_hos011_hybrid_batch.cpython-314.pyc",
+    "type": "file",
+    "sha256": "b363087f0289a6da57e34c460ab970f0562ba82c544a0a03df2f81fb7cc40834",
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "tests/__pycache__/test_hos011_hybrid_recovery.cpython-314.pyc",
+    "type": "file",
+    "sha256": "dbc39fb0cd5cb8fe50bc7d7f15a5970f9c967463017b3ef93eb0e2b11a16d14f",
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "tests/__pycache__/test_hos011_hybrid_v02.cpython-314.pyc",
+    "type": "file",
+    "sha256": "fea89065c6b87f5684cd3c8660a3abdee06dcea368a6997119c571ec79f55f19",
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "tests/__pycache__/test_hos011_hybrid_v05.cpython-314.pyc",
+    "type": "file",
+    "sha256": "5fe1088816bd9e45ad4984c164b137fd84790e92ce3dfac9a65712e5b78a8677",
+    "rule": "python bytecode cache"
+   }
+  ],
+  "untracked_local": [],
+  "reasons": [],
+  "verdict": "eligible"
+ },
+ {
+  "root": "~/_desk/J5269/wt",
+  "job": "J5269",
+  "archive_destination_id": "J5269__home-desk-J5269-wt__2d4c8d39c0",
+  "old_metadata": "wt6",
+  "git_pointer": "file",
+  "old_commit": "96f4a706ab572074d9c2244ab5ca85b18ecba0e9",
+  "new_commit": "8b1b1d1964fc2700313fdc5df3e38ef038ed7aed",
+  "new_commit_on_origin_refs": 47,
+  "tracked": 11205,
+  "missing_tracked": 0,
+  "wrong_type_tracked": 0,
+  "modified": 0,
+  "lfs_smudged": 0,
+  "unverifiable_tracked": 0,
+  "untracked_cache_accounted": [
+   {
+    "path": "00_Brand/Channel-Setup/tools/__pycache__",
+    "type": "dir",
+    "sha256": null,
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "00_Brand/Channel-Setup/tools/__pycache__/atempo_check.cpython-314.pyc",
+    "type": "file",
+    "sha256": "535b16805ad54b2f00d79df34ea917ad027273e6a97f0d42fdc2cfd3548794e0",
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "00_Brand/Channel-Setup/tools/__pycache__/film_status.cpython-314.pyc",
+    "type": "file",
+    "sha256": "f468668c1ab4ddfcc826a04415bbcd6f4b4d747ecde47031eb52f4222ed25d47",
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "00_Brand/Channel-Setup/tools/__pycache__/hos_desk.cpython-314.pyc",
+    "type": "file",
+    "sha256": "01edf796ec7dd4ce19772dc1b4c85a63012e47d45a955cbd2edb50748cc5bf32",
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "00_Brand/Channel-Setup/tools/__pycache__/vo_check.cpython-314.pyc",
+    "type": "file",
+    "sha256": "6fd9bf6a157803bf372fae3af409d7480de4a5af765c8fa91b7c6f81bc92585e",
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/__pycache__",
+    "type": "dir",
+    "sha256": null,
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/__pycache__/hybrid_runner_v02.cpython-314.pyc",
+    "type": "file",
+    "sha256": "19b0f333413422496e5fa32bcdf5d82c0410cccb3fc62c3a7a5998f72e43b45f",
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/__pycache__/prepare_hybrid_v01.cpython-314.pyc",
+    "type": "file",
+    "sha256": "04b628dc82de58a7bded05fab0a6f3149e8b0f08c6e2da4605c4de70cd7fb058",
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/__pycache__",
+    "type": "dir",
+    "sha256": null,
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/__pycache__/_mint_flow_v01_pass1.cpython-314.pyc",
+    "type": "file",
+    "sha256": "25884f8390dfbcad381e8b670fb114b7c870dc7b7663524a5348137e4b6a8d32",
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "04_Audio/tools/__pycache__",
+    "type": "dir",
+    "sha256": null,
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "04_Audio/tools/__pycache__/el_auth.cpython-314.pyc",
+    "type": "file",
+    "sha256": "3a925b367b232a31635996ff4a8afe42dbaf666e359871ea9a572eade8ded3d5",
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "04_Audio/tools/__pycache__/el_client.cpython-314.pyc",
+    "type": "file",
+    "sha256": "c851884bcdb4d050ad2786f4076866af99b95d85dc69bc59c80b09c70d2a7f95",
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "04_Audio/tools/__pycache__/el_guard.cpython-314.pyc",
+    "type": "file",
+    "sha256": "51e14ddf39cfde65cdd978486b9acbcb0c32b034120611ee634bf5c6e29fe7fb",
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "07_Content-Ops/node_modules",
+    "type": "symlink",
+    "sha256": "669f569df30fb9de940d7a026bc8ee21d04dce1c72d7cab1fa5141f616570baf",
+    "rule": "node_modules dependency symlink (not followed)"
+   },
+   {
+    "path": "node_modules",
+    "type": "symlink",
+    "sha256": "669f569df30fb9de940d7a026bc8ee21d04dce1c72d7cab1fa5141f616570baf",
+    "rule": "node_modules dependency symlink (not followed)"
+   },
+   {
+    "path": "scripts/__pycache__",
+    "type": "dir",
+    "sha256": null,
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "scripts/__pycache__/test_hos_desk_handoffs.cpython-314.pyc",
+    "type": "file",
+    "sha256": "3a5c2fa76b93c788d4c2daba93c387f3f33f647c29604cc3d4287d8a615de345",
+    "rule": "python bytecode cache"
+   }
+  ],
+  "untracked_local": [],
+  "reasons": [],
+  "verdict": "eligible"
+ },
+ {
+  "root": "~/_desk/J5275/wt",
+  "job": "J5275",
+  "archive_destination_id": "J5275__home-desk-J5275-wt__5d3a98746e",
+  "old_metadata": "wt7",
+  "git_pointer": "file",
+  "old_commit": "b788be56af01552f45725830e8c3509a492c5763",
+  "new_commit": "edf1961fbaef21e6a886e74d3ce126e9b4e85ea9",
+  "new_commit_on_origin_refs": 46,
+  "tracked": 11205,
+  "missing_tracked": 0,
+  "wrong_type_tracked": 0,
+  "modified": 0,
+  "lfs_smudged": 0,
+  "unverifiable_tracked": 0,
+  "untracked_cache_accounted": [
+   {
+    "path": "00_Brand/Channel-Setup/tools/__pycache__",
+    "type": "dir",
+    "sha256": null,
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "00_Brand/Channel-Setup/tools/__pycache__/atempo_check.cpython-314.pyc",
+    "type": "file",
+    "sha256": "844854b1b5f57c930d9bb81524d8f1b5eb15874f315937279a7492d6570568b3",
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "00_Brand/Channel-Setup/tools/__pycache__/film_status.cpython-314.pyc",
+    "type": "file",
+    "sha256": "0261cbf2a7ab4c262d50657777eed638c179c144ca84db7ce1d9b5fbffc4c7b5",
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "00_Brand/Channel-Setup/tools/__pycache__/hos_desk.cpython-314.pyc",
+    "type": "file",
+    "sha256": "c774971e2efda5a8194a12c5b04a84f91f63deb4354de9a4475ee811489487e7",
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "00_Brand/Channel-Setup/tools/__pycache__/vo_check.cpython-314.pyc",
+    "type": "file",
+    "sha256": "0273404dbc472648e312eab1e7417f0282843c27520e1478d682a8ef9dd23382",
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/__pycache__",
+    "type": "dir",
+    "sha256": null,
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/__pycache__/hybrid_runner_v02.cpython-314.pyc",
+    "type": "file",
+    "sha256": "adde4a04144966dee4f1e7d7c607b71c6db2435010077aa109b7ce89706d1524",
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/__pycache__/prepare_hybrid_v01.cpython-314.pyc",
+    "type": "file",
+    "sha256": "b03207d78fc7b18cc189c5e2025e421bc7c8b9289cde92c37d434719448013fb",
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/__pycache__",
+    "type": "dir",
+    "sha256": null,
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/__pycache__/_mint_flow_v01_pass1.cpython-314.pyc",
+    "type": "file",
+    "sha256": "921b64097173befc42382757a124ea978f332e33db69412010be4876f094497e",
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "04_Audio/tools/__pycache__",
+    "type": "dir",
+    "sha256": null,
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "04_Audio/tools/__pycache__/el_auth.cpython-314.pyc",
+    "type": "file",
+    "sha256": "2cac23e690f262138d057af8cc2f967a12508b6dd0db297b022c1c78a2c65259",
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "04_Audio/tools/__pycache__/el_client.cpython-314.pyc",
+    "type": "file",
+    "sha256": "059ce56d539724102c9a92c643fd42db7a7a017f9aa21f43dcd1188782b2fc5f",
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "04_Audio/tools/__pycache__/el_guard.cpython-314.pyc",
+    "type": "file",
+    "sha256": "201f8b946a998bea5897c6e71eccd6a717e541d1456632fbf4823fbdf96acba7",
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "scripts/__pycache__",
+    "type": "dir",
+    "sha256": null,
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "scripts/__pycache__/test_hos_desk_handoffs.cpython-314.pyc",
+    "type": "file",
+    "sha256": "cc1d80890b129a0e6d854d649fcb2e86c88220fcdfb72f716acc6a0d92f827e3",
+    "rule": "python bytecode cache"
+   }
+  ],
+  "untracked_local": [],
+  "reasons": [],
+  "verdict": "eligible"
+ },
+ {
+  "root": "/Volumes/MiniWork/desk/wt/J5151",
+  "job": "J5151",
+  "archive_destination_id": "J5151__vol-MiniWork-desk-wt-J5151__673fe1e59b",
+  "old_metadata": "J5151",
+  "git_pointer": "file",
+  "old_commit": "caf39622a2bb714a645dd19817931dfe7663b12d",
+  "new_commit": "c2ec6b1e28a69ce769a9c66388fda851a0b6bc95",
+  "new_commit_on_origin_refs": 87,
+  "tracked": 11121,
+  "missing_tracked": 0,
+  "wrong_type_tracked": 0,
+  "modified": 0,
+  "lfs_smudged": 0,
+  "unverifiable_tracked": 0,
+  "untracked_cache_accounted": [
+   {
+    "path": "00_Brand/Channel-Setup/tools/__pycache__",
+    "type": "dir",
+    "sha256": null,
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "00_Brand/Channel-Setup/tools/__pycache__/atempo_check.cpython-314.pyc",
+    "type": "file",
+    "sha256": "74c0ed49dd0dc9e2e865a83cbc0a2113b50b5057cc0ff51a373823a4c58b2f2c",
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "00_Brand/Channel-Setup/tools/__pycache__/film_status.cpython-314.pyc",
+    "type": "file",
+    "sha256": "4dc2503381c138199a4f5eda839a747107380e9549e96299c8218948cadda05d",
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "00_Brand/Channel-Setup/tools/__pycache__/hos_desk.cpython-314.pyc",
+    "type": "file",
+    "sha256": "8737157d854a745ec85fcdc4d47ba42ffdf961f7920027b5a03b4dbdcbd979b2",
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "00_Brand/Channel-Setup/tools/__pycache__/vo_check.cpython-314.pyc",
+    "type": "file",
+    "sha256": "a82350ff19cdb2233fdb10776f301f960e50582219358ce2ed044adf0a7c1f73",
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "02_Video-Projects/004_Whats-Really-Inside-An-Atom/10_Shorts/__pycache__",
+    "type": "dir",
+    "sha256": null,
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "02_Video-Projects/004_Whats-Really-Inside-An-Atom/10_Shorts/__pycache__/_mint_covers_live_v02_stills_cdp.cpython-314.pyc",
+    "type": "file",
+    "sha256": "98af3ee95ed60f2cb8a09f2ba8a20c32f5dbf77bc7045a2765cd0ab8aac3bfef",
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "02_Video-Projects/006_Trees-Are-Made-Of-Air/07_Edit-Project/__pycache__",
+    "type": "dir",
+    "sha256": null,
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "02_Video-Projects/006_Trees-Are-Made-Of-Air/07_Edit-Project/__pycache__/_flow_still_v01.cpython-314.pyc",
+    "type": "file",
+    "sha256": "c389b362546a97a9a184a7997023e07f77ca14c8be4962d8fd3dc0a57748cfde",
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/.pytest_cache",
+    "type": "dir",
+    "sha256": null,
+    "rule": "pytest cache"
+   },
+   {
+    "path": "02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/.pytest_cache/.gitignore",
+    "type": "file",
+    "sha256": "3ed731b65d06150c138e2dadb0be0697550888a6b47eb8c45ecc9adba8b8e9bd",
+    "rule": "pytest cache"
+   },
+   {
+    "path": "02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/.pytest_cache/CACHEDIR.TAG",
+    "type": "file",
+    "sha256": "37dc88ef9a0abeddbe81053a6dd8fdfb13afb613045ea1eb4a5c815a74a3bde4",
+    "rule": "pytest cache"
+   },
+   {
+    "path": "02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/.pytest_cache/README.md",
+    "type": "file",
+    "sha256": "73fd6fccdd802c419a6b2d983d6c3173b7da97558ac4b589edec2dfe443db9ad",
+    "rule": "pytest cache"
+   },
+   {
+    "path": "02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/.pytest_cache/v",
+    "type": "dir",
+    "sha256": null,
+    "rule": "pytest cache"
+   },
+   {
+    "path": "02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/.pytest_cache/v/cache",
+    "type": "dir",
+    "sha256": null,
+    "rule": "pytest cache"
+   },
+   {
+    "path": "02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/.pytest_cache/v/cache/nodeids",
+    "type": "file",
+    "sha256": "dccaa111f231305b3974576184f1de0289b3355abb67aff4b7899c708e6c45d4",
+    "rule": "pytest cache"
+   },
+   {
+    "path": "02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/__pycache__",
+    "type": "dir",
+    "sha256": null,
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/__pycache__/_build_retake_board_v02.cpython-314.pyc",
+    "type": "file",
+    "sha256": "ceb510a2c1fb46e88e9e04c34b58062ca271fb310e544d569ccc7cd0abdc1160",
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/__pycache__/_build_retake_board_v04.cpython-314.pyc",
+    "type": "file",
+    "sha256": "d9d53b6740480ecb3cea4617780a23cf3ed2ed08662103e08a37829483715874",
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/__pycache__/_mint_flow_v01_pass1.cpython-314.pyc",
+    "type": "file",
+    "sha256": "fbed33176e0fa880f739e371278a7f7f6e7ed7b48166b5cdb2304ef09350b0be",
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/__pycache__/_mint_flow_v01_retake3.cpython-314.pyc",
+    "type": "file",
+    "sha256": "e6f0924c963b5c1155657d314c9f34fd549a85cdb570510f5abb746c0a6d0a12",
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/__pycache__/_mint_flow_v01_retake4.cpython-314.pyc",
+    "type": "file",
+    "sha256": "be82443b05e404d5665f7851c28e1d58207e5bf52f1ba859624e79b7657edbed",
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/__pycache__/_mint_flow_v01_retake5.cpython-314.pyc",
+    "type": "file",
+    "sha256": "1de7433cd302696263967666d2197d31994fe011c2d6649fc7c708d8cb95ad9d",
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/__pycache__/test_mint_flow_v01_retake3.cpython-314-pytest-9.2.0.pyc",
+    "type": "file",
+    "sha256": "601a073bb460ca765847fe46516eddf610ef46c01b4601b7c22dedf74381f18d",
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/__pycache__/test_mint_flow_v01_retake4.cpython-314-pytest-9.2.0.pyc",
+    "type": "file",
+    "sha256": "b8940b5a384dd16da1cc6ce43496c00fb1c4ab474e2fee4cf755743ca3d0a019",
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/__pycache__/test_mint_flow_v01_retake5.cpython-314-pytest-9.2.0.pyc",
+    "type": "file",
+    "sha256": "382c1b9fafd9e3d5f317da2274640b28de46ca5721de2df03b6c426ad77ef767",
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "04_Audio/tools/__pycache__",
+    "type": "dir",
+    "sha256": null,
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "04_Audio/tools/__pycache__/el_auth.cpython-314.pyc",
+    "type": "file",
+    "sha256": "25a0adf50e125cf1997cce51c26099aad1f44868886ca0e9bcf4ab38d1608080",
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "04_Audio/tools/__pycache__/el_client.cpython-314.pyc",
+    "type": "file",
+    "sha256": "72328eeea136c445cd227d24fa0f65c010cda2661cd67c3ec081f8ab28c4075d",
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "04_Audio/tools/__pycache__/el_guard.cpython-314.pyc",
+    "type": "file",
+    "sha256": "8b1ce8ed3c42877ee6848fa66b56c7cd7253de879373cfd2e52be7b846a908cd",
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "04_Audio/tools/__pycache__/orbit_flow_veo_ui.cpython-314.pyc",
+    "type": "file",
+    "sha256": "fc36237b574c5c2a18b6ecf98f948e8379bed6303aa497219da8c27eeadacd10",
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "04_Audio/tools/__pycache__/orbit_gemini_veo.cpython-314.pyc",
+    "type": "file",
+    "sha256": "f7fcb7a354cc0e724a08242f261f699592b5f30a82812161251e3cb09e314169",
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "04_Audio/tools/__pycache__/orbit_voice.cpython-314.pyc",
+    "type": "file",
+    "sha256": "6743361da0ceff1bc1ec8b06b2f082fcc2996b06dfe2217a9635886a64a5007f",
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "scripts/__pycache__",
+    "type": "dir",
+    "sha256": null,
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "scripts/__pycache__/test_hos_desk_handoffs.cpython-314.pyc",
+    "type": "file",
+    "sha256": "977b567aed30ca742ad824c2fc25e3fee8646593eeebfda7a58fc985feea132a",
+    "rule": "python bytecode cache"
+   }
+  ],
+  "untracked_local": [],
+  "reasons": [],
+  "verdict": "eligible"
+ },
+ {
+  "root": "/Volumes/MiniWork/desk/wt/J5168",
+  "job": "J5168",
+  "archive_destination_id": "J5168__vol-MiniWork-desk-wt-J5168__13f0ef02c8",
+  "old_metadata": "J5168",
+  "git_pointer": "file",
+  "old_commit": "b4c6f4d07c012ab8481c55884d5e28f810a3e38e",
+  "new_commit": "0c0ad679899d6480d78ab71679edf6f7bc71bd60",
+  "new_commit_on_origin_refs": 79,
+  "tracked": 11143,
+  "missing_tracked": 0,
+  "wrong_type_tracked": 0,
+  "modified": 0,
+  "lfs_smudged": 0,
+  "unverifiable_tracked": 0,
+  "untracked_cache_accounted": [
+   {
+    "path": "00_Brand/Channel-Setup/tools/__pycache__",
+    "type": "dir",
+    "sha256": null,
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "00_Brand/Channel-Setup/tools/__pycache__/atempo_check.cpython-314.pyc",
+    "type": "file",
+    "sha256": "c09c3d5e54839788dfc5fc1db2223209fada2d59643c4b296f57e5a2f83874dd",
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "00_Brand/Channel-Setup/tools/__pycache__/film_status.cpython-314.pyc",
+    "type": "file",
+    "sha256": "de9a8237fe8207cd2f327e505a01e26ba07e4c419932cdd6e97b0201a6e89cf6",
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "00_Brand/Channel-Setup/tools/__pycache__/hos_desk.cpython-314.pyc",
+    "type": "file",
+    "sha256": "7f86e4c6775792a4cf7578171da8f5a47e61041b29ed0ef3423f09e3b3afa6cc",
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "00_Brand/Channel-Setup/tools/__pycache__/vo_check.cpython-314.pyc",
+    "type": "file",
+    "sha256": "8204cd285a3385ebe5368f2649ca9eec875b4a66bb4a88e3e3a1871cc47decdc",
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "04_Audio/tools/__pycache__",
+    "type": "dir",
+    "sha256": null,
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "04_Audio/tools/__pycache__/el_auth.cpython-314.pyc",
+    "type": "file",
+    "sha256": "e0b9f0e6fb042a6dcef951b87d13dc01fec10dccbc672483ae10af568fa2d4ff",
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "04_Audio/tools/__pycache__/el_client.cpython-314.pyc",
+    "type": "file",
+    "sha256": "04a237bb3759a57205e62327c4a9d066006d9bb245f85b1802c383c1c906e416",
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "04_Audio/tools/__pycache__/el_guard.cpython-314.pyc",
+    "type": "file",
+    "sha256": "513833f476b900b516526656d2d2926a5ce0278a1e41aece7ba03351467bba8b",
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "scripts/__pycache__",
+    "type": "dir",
+    "sha256": null,
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "scripts/__pycache__/test_hos_desk_handoffs.cpython-314.pyc",
+    "type": "file",
+    "sha256": "54bbdd0c353555e125fd097da694f0d2c54607e639c345798a9719a39ac6ca80",
+    "rule": "python bytecode cache"
+   }
+  ],
+  "untracked_local": [],
+  "reasons": [],
+  "verdict": "eligible"
+ },
+ {
+  "root": "/Volumes/MiniWork/scratch/J4642-hos-wt",
+  "job": "J4642",
+  "archive_destination_id": "J4642__vol-MiniWork-scratch-J4642-hos-wt__c066437d9c",
+  "old_metadata": "J4642-hos-wt",
+  "git_pointer": "file",
+  "old_commit": "9b48355b5569cbe06a08c221843f2374b7de3ca8",
+  "new_commit": "ef094d428079b2d9d5e728b3969475f730e6ddd4",
+  "new_commit_on_origin_refs": 45,
+  "tracked": 11215,
+  "missing_tracked": 0,
+  "wrong_type_tracked": 0,
+  "modified": 0,
+  "lfs_smudged": 0,
+  "unverifiable_tracked": 0,
+  "untracked_cache_accounted": [
+   {
+    "path": "02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/__pycache__",
+    "type": "dir",
+    "sha256": null,
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/__pycache__/hybrid_runner_v02.cpython-314.pyc",
+    "type": "file",
+    "sha256": "48957186546281324289a1c00260c59715ad940fa1d087fddf0e4a26a7ed125a",
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/__pycache__/prepare_hybrid_v01.cpython-314.pyc",
+    "type": "file",
+    "sha256": "c8049d607da5a30beced1e1aa28ef22aa600c13ee723b5e3ea6227ae8d4019da",
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/__pycache__",
+    "type": "dir",
+    "sha256": null,
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/__pycache__/_mint_flow_v01_pass1.cpython-314.pyc",
+    "type": "file",
+    "sha256": "d90bfbe4a6e9f79ab10bb4230300738db55c5f16ca1acab23cb872c56b3ed669",
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "04_Audio/tools/__pycache__",
+    "type": "dir",
+    "sha256": null,
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "04_Audio/tools/__pycache__/orbit_flow_veo_ui.cpython-314.pyc",
+    "type": "file",
+    "sha256": "91b5745431485bbf28f9ff445be6d113e9f47166059cdcdd67a56ad0229a8847",
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "04_Audio/tools/__pycache__/orbit_gemini_veo.cpython-314.pyc",
+    "type": "file",
+    "sha256": "2ce11de355a84fb8be7547d8926f74b72e3faa659a048039e0460a7df9a3752e",
+    "rule": "python bytecode cache"
+   },
+   {
+    "path": "04_Audio/tools/__pycache__/orbit_voice.cpython-314.pyc",
+    "type": "file",
+    "sha256": "c0303ced462adc6e7418fe3c84536097e5a1be930cdb9089de8a3af7b4669cf9",
+    "rule": "python bytecode cache"
+   }
+  ],
+  "untracked_local": [],
+  "reasons": [],
+  "verdict": "eligible"
+ },
+ {
+  "root": "/Volumes/MiniWork/scratch/J4989-hos",
+  "job": "J4989",
+  "archive_destination_id": "J4989__vol-MiniWork-scratch-J4989-hos__54dbb27d82",
+  "old_metadata": "J4989-hos",
+  "git_pointer": "file",
+  "old_commit": "84407ce2a5914882028eab9d021bfd1107970f57",
+  "new_commit": "d0d2fa105b14686eee6cbe738e05b786bcfc258f",
+  "new_commit_on_origin_refs": 103,
+  "tracked": 11062,
+  "missing_tracked": 0,
+  "wrong_type_tracked": 0,
+  "modified": 0,
+  "lfs_smudged": 0,
+  "unverifiable_tracked": 0,
+  "untracked_cache_accounted": [],
+  "untracked_local": [],
+  "reasons": [],
+  "verdict": "eligible"
+ },
+ {
+  "root": "/Volumes/MiniWork/scratch/J4997-review",
+  "job": "J4997",
+  "archive_destination_id": "J4997__vol-MiniWork-scratch-J4997-review__b54f6bc017",
+  "old_metadata": "J4997-review",
+  "git_pointer": "file",
+  "old_commit": "84407ce2a5914882028eab9d021bfd1107970f57",
+  "new_commit": "d0d2fa105b14686eee6cbe738e05b786bcfc258f",
+  "new_commit_on_origin_refs": 103,
+  "tracked": 11062,
+  "missing_tracked": 0,
+  "wrong_type_tracked": 0,
+  "modified": 0,
+  "lfs_smudged": 0,
+  "unverifiable_tracked": 0,
+  "untracked_cache_accounted": [],
+  "untracked_local": [],
+  "reasons": [],
+  "verdict": "eligible"
+ }
+]

@@ -1,0 +1,30 @@
+{
+ "non_main_rows_checked": 8,
+ "non_main_bad": [],
+ "file_only_checked": 4,
+ "file_only_bad": [],
+ "collision_guards": [
+  {
+   "root": "~/_desk/J5133/wt",
+   "pointer_matches": true,
+   "live_owner_matches": true
+  },
+  {
+   "root": "~/_desk/J5154/wt",
+   "pointer_matches": true,
+   "live_owner_matches": true
+  },
+  {
+   "root": "~/_desk/J5158/hos",
+   "pointer_matches": true,
+   "live_owner_matches": true
+  },
+  {
+   "root": "~/_desk/J5207/hos",
+   "pointer_matches": true,
+   "live_owner_matches": true
+  }
+ ],
+ "orphaned_roots_listed_in_live_worktree_list": [],
+ "file_only_guards": 2
+}

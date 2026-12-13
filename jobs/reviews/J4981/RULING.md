@@ -185,7 +185,7 @@ PR-only. No file moved, no git command run in any orphaned root, no live worktre
 | `~/_desk/J5151` | `J5151__home-desk-J5151__b73fe8f41a` | eligible |
 | `/Volumes/MiniWork/desk/scratch` | `J5268+J5273__vol-MiniWork-desk-scratch__113f4b3ec4` | eligible |
 
-Destination guard (fail closed, every root): immediately before `rsync`, an existing destination must hold a `SHA256SUMS.txt` byte-identical to the one freshly computed from that exact source (a resumed copy of the same source). Any other existing destination (unrelated contents, missing or different sums, a file or a symlink) stops that root, moves nothing and parks it for the Chief. Never overwrite, merge into or delete on the NAS. The four file-only guards and the four orphaned-worktree metadata-collision guards above are unchanged and still hold (re-checked below).
+Destination guard (fail closed, every root; tightened by J5771, see below): an existing destination is accepted only as a same-source partial resume proven by an exhaustive inventory and per-file hashes, not by a matching `SHA256SUMS.txt` alone. Any other existing destination stops that root, moves nothing and parks it for the Chief. Never overwrite, merge into or delete on the NAS. The four file-only guards and the four orphaned-worktree metadata-collision guards above are unchanged and still hold (re-checked below).
 
 **Preservation of unpushed work (the original prerequisite).** Established without running git in any orphaned root and without following any stale `.git` pointer into live HOS `.git`:
 1. The quarantined pre-rewrite git dir from J5311 (`~/_desk/J3532/J5311/mini-old-git`) still holds each old worktree's metadata. Each orphaned root was matched to its metadata by that metadata's own `gitdir` file (which names `<root>/.git`), not by the root's pointer.
@@ -226,3 +226,45 @@ Proposed validation resolution (for the elected Chief; separate scoped change, n
 
 **3. Rechecks on current HOS `main` `b2446fec` (13 Dec 2026):** all 18 new `REGISTRY.json` keys equal the SHA-256 of their files on `main` (the 6 test files' basenames also appear in older `main` entries under other hashes; those entries are untouched). 12/12 non-main rows still match: 8 `non_main_sha256` in worktrees and 4 file-only hashes. 4/4 metadata-collision guards still hold: each stale pointer names the recorded gitdir, and that gitdir's `gitdir` file names the recorded live owner. 0 of the 15 orphaned roots are listed in the live `git worktree list --porcelain`. Both file-only guards are present. Compatibility tests and `check_all.sh` logs: see the PR comment.
 
+### J5771 tightening (Chief ruling by codex on J5768 / PR #1063 at `7482ba76`, 13 Dec 2026; worker `claudecode`)
+
+Specification and evidence only. No cleanup ran, nothing was written to the NAS, no git command ran in any orphaned root, no ledger changed. J5768, J5296 and J4659 stay held; this authorises no Round-2 sweep. The test repair the same ruling approved is a separate PR (#1065).
+
+**Reproducible checker:** `r2_preflight.py` in this folder (stdlib only, read-only). `selftest` runs 14 synthetic checks of the destination preflight and cache rules (all pass). `preserve roots_r2.json OUT.json` writes the preservation evidence; `dest <source> <destination>` is the destination preflight to run immediately before each `rsync`. Evidence from 13 Dec 2026: `r2_preservation_evidence.json` (paths, types, hashes and counts only; no git identities, no ledger contents).
+
+**Destination preflight (replaces the J5768 `SHA256SUMS.txt`-only rule; text in every `destination_guard`):**
+1. Every existing ancestor of the destination up to `/Volumes/data/mac-mini-archive` must be a real directory: a symlink or file ancestor stops the root; archive root missing means not mounted, move nothing.
+2. Destination absent: fresh copy.
+3. Destination present: it must be a real directory. Its exhaustive relative-path/type inventory (walked with no symlink followed) must be a subset of the source's; every regular file's sha256 must equal the source file's; every symlink's target bytes must equal the source symlink's; an existing `SHA256SUMS.txt` must be byte-identical to the one computed fresh from the exact source. Only then is it a same-source partial resume.
+4. Anything else (unexpected file, directory or symlink, type mismatch, mismatching payload, different sums, a destination that is a file or symlink, a path outside the archive root) stops that root and parks it for the Chief. Never overwrite a mismatching payload, merge unrelated data or delete on the NAS. The 17 unique destinations, four file-only guards and all orphaned-pointer protections are kept.
+
+**Preservation check, corrected.** The J5768 helper (a) checked tracked symlinks only with `islink`, (b) pruned whole directory names (`.git`, `__pycache__`, `node_modules`, `.venv`, `.next`) from the untracked walk, so a pruned entry could hide local work, and (c) left `missing_tracked` out of its verdict. `r2_preflight.py preserve` instead:
+- requires the root's `.git` to be a regular pointer file naming the matched pre-rewrite metadata (read as bytes, never resolved); metadata is still matched by its own `gitdir` file in the quarantined J5311 git dir, and exactly one match is required;
+- resolves HEAD and reads the tree only in the quarantined git dir; maps old -> new through the J3532 commit-map; requires the new commit in live HOS and contained in a pushed `refs/remotes/origin/*` ref (read-only plumbing, `GIT_OPTIONAL_LOCKS=0`); any failed plumbing call is a reason to exclude;
+- checks every tracked path by `lstat`: a tracked symlink must be a symlink whose target bytes hash to its blob (never followed); a tracked file must be a regular file whose bytes hash to its blob or match its LFS pointer; missing, wrong-typed or unverifiable (e.g. gitlink) tracked paths exclude the root;
+- walks every untracked path with nothing pruned and lists each with its type and sha256 (symlink target bytes, not followed). Only explicit cache rules are accounted: Python bytecode (`__pycache__/`, `*.pyc`), `.pytest_cache/`, macOS metadata (`.DS_Store`, `._*`), and a `node_modules` **symlink** (a dependency link with no content of its own; a real `node_modules` directory is not accounted). Any other untracked entry excludes the root;
+- gives `eligible` only when every check is positively established; otherwise `EXCLUDED pending evidence` with the reasons.
+
+Result (13 Dec 2026, about 1 min): **15/15 eligible**. 0 missing, 0 wrong-typed, 0 modified, 0 unverifiable tracked paths; 0 untracked non-cache entries. The corrected walk accounts for 254 cache entries that the J5768 table summarised as "0 cache only" for most roots (mostly `__pycache__`, which the old walk pruned), and for **six** `node_modules` symlinks (J5133 x2, J5183, J5207, J5269 x2), not the one J5768 reported. The `preservation` block of each root in `roots_r2.json` now carries these counts.
+
+| root | tracked | cache accounted | non-cache untracked | verdict |
+|---|---|---|---|---|
+| `~/_desk/J5133/wt` | 11091 | 56 | 0 | eligible |
+| `~/_desk/J5154/wt` | 11125 | 0 | 0 | eligible |
+| `~/_desk/J5158/hos` | 11134 | 27 | 0 | eligible |
+| `~/_desk/J5171/wt` | 11147 | 0 | 0 | eligible |
+| `~/_desk/J5183_wt` | 11160 | 23 | 0 | eligible |
+| `~/_desk/J5207/hos` | 11178 | 25 | 0 | eligible |
+| `~/_desk/J5249/hos` | 11188 | 6 | 0 | eligible |
+| `~/_desk/J5267-hos` | 11209 | 28 | 0 | eligible |
+| `~/_desk/J5269/wt` | 11205 | 18 | 0 | eligible |
+| `~/_desk/J5275/wt` | 11205 | 16 | 0 | eligible |
+| `/Volumes/MiniWork/desk/wt/J5151` | 11121 | 35 | 0 | eligible |
+| `/Volumes/MiniWork/desk/wt/J5168` | 11143 | 11 | 0 | eligible |
+| `/Volumes/MiniWork/scratch/J4642-hos-wt` | 11215 | 9 | 0 | eligible |
+| `/Volumes/MiniWork/scratch/J4989-hos` | 11062 | 0 | 0 | eligible |
+| `/Volumes/MiniWork/scratch/J4997-review` | 11062 | 0 | 0 | eligible |
+
+**Rechecks against HOS `main` `b2446fec` (13 Dec 2026):** 18/18 new `REGISTRY.json` keys equal the sha256 of their file at `main`. Note on the six test sources: their `source` is a bare basename, and each basename is unique in the repository, but they live in `02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/`, not under `tests/` (0 matches there); each was hashed at that unique path. 12/12 non-main hashes match (8 `non_main_sha256` rows, 4 file-only). 4/4 metadata-collision guards hold; 2 file-only guards present; 0 orphaned roots in the live `git worktree list --porcelain`. 17 destination ids: unique exactly, case-insensitively and with no prefix overlap.
+
+Rule kept for execution: re-run `r2_preflight.py preserve` and `dest` at sweep time; any root not `eligible`, or any `dest` verdict `STOP`, is excluded and parked. Execution still needs the elected Chief's acceptance of this manifest and of the separate test repair.
