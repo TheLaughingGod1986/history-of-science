@@ -348,3 +348,27 @@ Documentation validation (not production gate):
 -- package-lint: PASS
 ALL CHECKS PASS
 ```
+
+
+## J5675 opening review — 13 December 2026
+
+FIX; no script lock or VO spend authority. J5681 repairs the failed score and misapplied timing source; J5675 reviews again before J5676. Original v02/VO and downstream Parts02-05 preserved.
+
+```text
+-- durable desk handoffs: PASS
+-- email ratchet: PASS
+-- no media: PASS
+-- status board in sync: PASS
+-- ElevenLabs guard tests: PASS
+-- vo_check word tests: PASS
+-- atempo check tests: PASS
+-- voice speed (atempo <= 1.06): PASS
+-- contract tests: PASS
+-- package-lint: PASS
+**Decision:** REJECT · **Score:** 87.6 / 100
+-- review:script surgery_script_master_v04_DRAFT.md: FAIL
+**Decision:** BLOCK — VO / Gemini Veo blocked
+Script score: **87.6/100** · REJECT
+-- gate:episode: FAIL
+SOME CHECKS FAILED
+```
