@@ -1,0 +1,1604 @@
+{
+  "job": "J5705",
+  "review_for": "J5677",
+  "reviewer_agent": "macbook",
+  "evidence_type": "tools only; no audio listening, no moving-video perception, no local faster-whisper run",
+  "verdict": "FIX",
+  "hashes": {
+    "scripts": {
+      "surgery_script_master_v02.md": {
+        "bytes": 16974,
+        "sha256": "f304d0e838145604dd693d47dfbc59cc6509ceefca5eaba91afa09109fc7c2f7"
+      },
+      "surgery_script_master_v06.md": {
+        "bytes": 17733,
+        "sha256": "22132052397dc2d31388b9bdf7f9b1b02086a2c1708cf3203c76732498191727"
+      },
+      "opening_v06_spoken.txt": {
+        "bytes": 1025,
+        "sha256": "ca387209f20452d542207f8538b3968c715f0468c4bc6584ca3d0154f50b2665"
+      }
+    },
+    "media_nas": {
+      "hos_011_vo_v01.wav": {
+        "bytes": 102282318,
+        "sha256": "d873f1d0c9158087fd61ce0b9f53de985055d778cd58b8df70c67c0701300ae2"
+      },
+      "hos_011_vo_v01.mp3": {
+        "bytes": 8524460,
+        "sha256": "9fdd84d50ac2f85bcdf8aea0d5ceefd261cae5458dafa1e6865adf2a3053f496"
+      },
+      "parts/hos_011_vo_v01/ch00.mp3": {
+        "bytes": 1389757,
+        "sha256": "a99599e80f2c6f6f11b2998e230854cf7d489c5abc26786b1b38b9d63b0e1716"
+      },
+      "parts/hos_011_vo_v01/ch00.wav": {
+        "bytes": 16665678,
+        "sha256": "7b5ce6a256d55b06626e9e3f79f131c73c950e54561bdff13aa73e1cf3ac8423"
+      },
+      "parts/hos_011_vo_v01/ch01.mp3": {
+        "bytes": 1411491,
+        "sha256": "013f18c0a1880b54a1d76fbfdb4aa213176c83359e2e9db30f0f6689b318b58d"
+      },
+      "parts/hos_011_vo_v01/ch02.mp3": {
+        "bytes": 1529355,
+        "sha256": "6c85ca452bbafd1e9235eafc342a47b40375e9e57651e401e55a229c206fe361"
+      },
+      "parts/hos_011_vo_v01/ch03.mp3": {
+        "bytes": 1500098,
+        "sha256": "1362e8d8100b81b5c308c20e63ecf5f613b9479846bfbd2142ecd3df3a154143"
+      },
+      "parts/hos_011_vo_v01/ch04.mp3": {
+        "bytes": 2653247,
+        "sha256": "8f0883c4fb5de822410bae774c17afdbb7084483f01b012542947e926d45252e"
+      },
+      "J5676/hos_011_opening_j5676_take01.mp3": {
+        "bytes": 1238874,
+        "sha256": "bdb7c4f79ee590633ee11a8ad07d04ecd2fe8898ab3f08d95d936fd697596b63"
+      },
+      "J5676/hos_011_opening_j5676_take01.wav": {
+        "bytes": 14853198,
+        "sha256": "4333b81686437cea14bb2c62248020c6bc1f0084dca7a73ba81c3e88b74bb2f8"
+      },
+      "J5676/hos_011_combined_j5676_candidate01.wav": {
+        "bytes": 100469804,
+        "sha256": "28251681851ae9a63eef9c5de9ac2f756b85af96ab6133c843a79e8bde3b4024"
+      },
+      "J5702/hos_011_opening_j5702_take02.mp3": {
+        "bytes": 1166985,
+        "sha256": "eaafb6d5440762c76176834cfb8ca04592538964aeb457d92cc247282f4c0044"
+      },
+      "J5702/hos_011_opening_j5702_take02.wav": {
+        "bytes": 13993038,
+        "sha256": "c75ed10af4fd3e480ed797142fb034be160414623c2ad6fcf4587c2f53728204"
+      },
+      "J5702/hos_011_combined_j5702_candidate02.wav": {
+        "bytes": 99609644,
+        "sha256": "529f7c4d5ef79421c94a998417f0ce7491bdaf5c222e0b2ff4a90935fa3653c7"
+      }
+    }
+  },
+  "mp3_and_decoder_comparison": {
+    "orig_ch00": {
+      "mp3_structure": {
+        "file_bytes": 1389757,
+        "id3_bytes": 44,
+        "id3_tsse": "Lavf63.1.102",
+        "total_mpeg_frames": 3325,
+        "audio_mpeg_frames": 3324,
+        "frame_count_matches_info": true,
+        "trailing_unparsed_bytes": 0,
+        "info_header": {
+          "tag": "Info",
+          "flags_hex": "0xf",
+          "nframes": 3324,
+          "nbytes": 1389713,
+          "encoder": "Lavf",
+          "delay_samples": 576,
+          "padding_samples": 792,
+          "byte_count_exact": true,
+          "decoded_samples_expected": 3827880
+        }
+      },
+      "ffmpeg_native_44k1_mono": {
+        "sample_rate": 44100,
+        "channels": 1,
+        "frames": 3827880,
+        "duration_s": 86.8,
+        "mod_80ms_ms": 0.0,
+        "trailing_below_minus45_s": 0.0,
+        "trailing_below_minus40_s": 0.0,
+        "trailing_below_minus35_s": 0.0,
+        "last_10ms_rms_db": -24.47,
+        "last_frame_samples": [
+          -0.080536
+        ],
+        "last_frame_dbfs": -21.88,
+        "last_200ms_10ms_db": [
+          -21.27,
+          -26.78,
+          -23.25,
+          -22.42,
+          -23.6,
+          -23.03,
+          -26.43,
+          -21.49,
+          -27.84,
+          -38.13,
+          -35.26,
+          -25.11,
+          -34.69,
+          -39.93,
+          -45.48,
+          -36.17,
+          -34.67,
+          -28.92,
+          -26.85,
+          -24.47
+        ]
+      },
+      "ffmpeg_48k_stereo": {
+        "sample_rate": 48000,
+        "channels": 2,
+        "frames": 4166400,
+        "duration_s": 86.8,
+        "mod_80ms_ms": 0.0,
+        "trailing_below_minus45_s": 0.0,
+        "trailing_below_minus40_s": 0.0,
+        "trailing_below_minus35_s": 0.0,
+        "last_10ms_rms_db": -27.48,
+        "last_frame_samples": [
+          -0.054077,
+          -0.054077
+        ],
+        "last_frame_dbfs": -25.34,
+        "last_200ms_10ms_db": [
+          -24.28,
+          -29.79,
+          -26.26,
+          -25.43,
+          -26.61,
+          -26.05,
+          -29.44,
+          -24.5,
+          -30.85,
+          -41.14,
+          -38.27,
+          -28.12,
+          -37.7,
+          -42.94,
+          -48.48,
+          -39.18,
+          -37.68,
+          -31.93,
+          -29.86,
+          -27.48
+        ]
+      },
+      "ffmpeg_no_info_frame_44k1_mono": {
+        "sample_rate": 44100,
+        "channels": 1,
+        "frames": 3829248,
+        "duration_s": 86.83102,
+        "mod_80ms_ms": 31.0204,
+        "trailing_below_minus45_s": 0.0,
+        "trailing_below_minus40_s": 0.0,
+        "trailing_below_minus35_s": 0.0,
+        "last_10ms_rms_db": -30.3,
+        "last_frame_samples": [
+          0.0
+        ],
+        "last_frame_dbfs": -240.0,
+        "last_200ms_10ms_db": [
+          -25.31,
+          -26.63,
+          -21.46,
+          -24.23,
+          -21.82,
+          -27.75,
+          -21.03,
+          -27.44,
+          -31.28,
+          -36.36,
+          -26.4,
+          -29.29,
+          -38.01,
+          -43.8,
+          -42.21,
+          -35.84,
+          -30.69,
+          -29.07,
+          -23.79,
+          -30.3
+        ]
+      },
+      "coreaudio_afconvert_44k1_mono": {
+        "sample_rate": 44100,
+        "channels": 1,
+        "frames": 3829248,
+        "duration_s": 86.83102,
+        "mod_80ms_ms": 31.0204,
+        "trailing_below_minus45_s": 0.01,
+        "trailing_below_minus40_s": 0.01,
+        "trailing_below_minus35_s": 0.01,
+        "last_10ms_rms_db": -240.0,
+        "last_frame_samples": [
+          0.0
+        ],
+        "last_frame_dbfs": -240.0,
+        "last_200ms_10ms_db": [
+          -26.57,
+          -21.25,
+          -24.72,
+          -21.67,
+          -29.34,
+          -20.94,
+          -27.38,
+          -32.85,
+          -36.05,
+          -25.65,
+          -31.41,
+          -38.4,
+          -44.44,
+          -39.18,
+          -35.45,
+          -30.47,
+          -28.11,
+          -24.14,
+          -30.84,
+          -240.0
+        ]
+      }
+    },
+    "take01": {
+      "mp3_structure": {
+        "file_bytes": 1238874,
+        "id3_bytes": 44,
+        "id3_tsse": "Lavf63.1.102",
+        "total_mpeg_frames": 2964,
+        "audio_mpeg_frames": 2963,
+        "frame_count_matches_info": true,
+        "trailing_unparsed_bytes": 0,
+        "info_header": {
+          "tag": "Info",
+          "flags_hex": "0xf",
+          "nframes": 2963,
+          "nbytes": 1238830,
+          "encoder": "Lavf",
+          "delay_samples": 576,
+          "padding_samples": 1224,
+          "byte_count_exact": true,
+          "decoded_samples_expected": 3411576
+        }
+      },
+      "ffmpeg_native_44k1_mono": {
+        "sample_rate": 44100,
+        "channels": 1,
+        "frames": 3411576,
+        "duration_s": 77.36,
+        "mod_80ms_ms": 0.0,
+        "trailing_below_minus45_s": 0.0,
+        "trailing_below_minus40_s": 0.0,
+        "trailing_below_minus35_s": 0.0,
+        "last_10ms_rms_db": -26.03,
+        "last_frame_samples": [
+          0.055145
+        ],
+        "last_frame_dbfs": -25.17,
+        "last_200ms_10ms_db": [
+          -22.35,
+          -28.25,
+          -27.06,
+          -28.56,
+          -28.82,
+          -27.56,
+          -32.8,
+          -26.03,
+          -27.46,
+          -24.1,
+          -28.77,
+          -23.97,
+          -25.4,
+          -33.98,
+          -28.65,
+          -25.86,
+          -29.05,
+          -22.89,
+          -23.62,
+          -26.03
+        ]
+      },
+      "ffmpeg_48k_stereo": {
+        "sample_rate": 48000,
+        "channels": 2,
+        "frames": 3713280,
+        "duration_s": 77.36,
+        "mod_80ms_ms": 0.0,
+        "trailing_below_minus45_s": 0.0,
+        "trailing_below_minus40_s": 0.0,
+        "trailing_below_minus35_s": 0.0,
+        "last_10ms_rms_db": -29.04,
+        "last_frame_samples": [
+          0.036865,
+          0.036865
+        ],
+        "last_frame_dbfs": -28.67,
+        "last_200ms_10ms_db": [
+          -25.36,
+          -31.26,
+          -30.07,
+          -31.57,
+          -31.83,
+          -30.58,
+          -35.81,
+          -29.04,
+          -30.47,
+          -27.11,
+          -31.78,
+          -26.98,
+          -28.41,
+          -36.99,
+          -31.66,
+          -28.87,
+          -32.06,
+          -25.9,
+          -26.63,
+          -29.04
+        ]
+      },
+      "ffmpeg_no_info_frame_44k1_mono": {
+        "sample_rate": 44100,
+        "channels": 1,
+        "frames": 3413376,
+        "duration_s": 77.400816,
+        "mod_80ms_ms": 40.8163,
+        "trailing_below_minus45_s": 0.01,
+        "trailing_below_minus40_s": 0.01,
+        "trailing_below_minus35_s": 0.01,
+        "last_10ms_rms_db": -75.31,
+        "last_frame_samples": [
+          0.000153
+        ],
+        "last_frame_dbfs": -76.31,
+        "last_200ms_10ms_db": [
+          -30.51,
+          -25.65,
+          -32.59,
+          -25.86,
+          -33.02,
+          -26.5,
+          -27.22,
+          -28.13,
+          -23.89,
+          -30.97,
+          -23.06,
+          -28.09,
+          -34.31,
+          -25.52,
+          -29.34,
+          -24.26,
+          -22.47,
+          -26.38,
+          -29.13,
+          -75.31
+        ]
+      },
+      "coreaudio_afconvert_44k1_mono": {
+        "sample_rate": 44100,
+        "channels": 1,
+        "frames": 3413376,
+        "duration_s": 77.400816,
+        "mod_80ms_ms": 40.8163,
+        "trailing_below_minus45_s": 0.02,
+        "trailing_below_minus40_s": 0.02,
+        "trailing_below_minus35_s": 0.02,
+        "last_10ms_rms_db": -240.0,
+        "last_frame_samples": [
+          0.0
+        ],
+        "last_frame_dbfs": -240.0,
+        "last_200ms_10ms_db": [
+          -26.29,
+          -34.08,
+          -25.69,
+          -34.28,
+          -26.41,
+          -27.19,
+          -26.72,
+          -24.72,
+          -25.76,
+          -24.38,
+          -29.95,
+          -33.17,
+          -25.04,
+          -29.88,
+          -24.28,
+          -22.37,
+          -26.98,
+          -29.71,
+          -76.3,
+          -240.0
+        ]
+      }
+    },
+    "take02": {
+      "mp3_structure": {
+        "file_bytes": 1166985,
+        "id3_bytes": 44,
+        "id3_tsse": "Lavf63.1.102",
+        "total_mpeg_frames": 2792,
+        "audio_mpeg_frames": 2791,
+        "frame_count_matches_info": true,
+        "trailing_unparsed_bytes": 0,
+        "info_header": {
+          "tag": "Info",
+          "flags_hex": "0xf",
+          "nframes": 2791,
+          "nbytes": 1166941,
+          "encoder": "Lavf",
+          "delay_samples": 576,
+          "padding_samples": 648,
+          "byte_count_exact": true,
+          "decoded_samples_expected": 3214008
+        }
+      },
+      "ffmpeg_native_44k1_mono": {
+        "sample_rate": 44100,
+        "channels": 1,
+        "frames": 3214008,
+        "duration_s": 72.88,
+        "mod_80ms_ms": 0.0,
+        "trailing_below_minus45_s": 0.0,
+        "trailing_below_minus40_s": 0.0,
+        "trailing_below_minus35_s": 0.0,
+        "last_10ms_rms_db": -34.07,
+        "last_frame_samples": [
+          -0.007324
+        ],
+        "last_frame_dbfs": -42.71,
+        "last_200ms_10ms_db": [
+          -26.15,
+          -31.19,
+          -34.06,
+          -21.86,
+          -26.4,
+          -40.55,
+          -23.84,
+          -27.26,
+          -29.9,
+          -32.29,
+          -29.72,
+          -30.08,
+          -34.29,
+          -31.83,
+          -33.66,
+          -33.6,
+          -31.86,
+          -31.27,
+          -32.81,
+          -34.07
+        ]
+      },
+      "ffmpeg_48k_stereo": {
+        "sample_rate": 48000,
+        "channels": 2,
+        "frames": 3498240,
+        "duration_s": 72.88,
+        "mod_80ms_ms": 0.0,
+        "trailing_below_minus45_s": 0.0,
+        "trailing_below_minus40_s": 0.0,
+        "trailing_below_minus35_s": 0.02,
+        "last_10ms_rms_db": -37.08,
+        "last_frame_samples": [
+          -0.004913,
+          -0.004913
+        ],
+        "last_frame_dbfs": -46.17,
+        "last_200ms_10ms_db": [
+          -29.16,
+          -34.2,
+          -37.07,
+          -24.86,
+          -29.42,
+          -43.56,
+          -26.85,
+          -30.27,
+          -32.91,
+          -35.3,
+          -32.73,
+          -33.09,
+          -37.29,
+          -34.85,
+          -36.67,
+          -36.61,
+          -34.87,
+          -34.28,
+          -35.82,
+          -37.08
+        ]
+      },
+      "ffmpeg_no_info_frame_44k1_mono": {
+        "sample_rate": 44100,
+        "channels": 1,
+        "frames": 3215232,
+        "duration_s": 72.907755,
+        "mod_80ms_ms": 27.7551,
+        "trailing_below_minus45_s": 0.0,
+        "trailing_below_minus40_s": 0.0,
+        "trailing_below_minus35_s": 0.0,
+        "last_10ms_rms_db": -33.17,
+        "last_frame_samples": [
+          3.1e-05
+        ],
+        "last_frame_dbfs": -90.17,
+        "last_200ms_10ms_db": [
+          -24.67,
+          -27.1,
+          -33.84,
+          -31.91,
+          -20.95,
+          -33.57,
+          -32.04,
+          -23.19,
+          -30.06,
+          -30.16,
+          -30.56,
+          -30.18,
+          -32.37,
+          -31.78,
+          -34.52,
+          -31.73,
+          -34.85,
+          -30.97,
+          -31.66,
+          -33.17
+        ]
+      },
+      "coreaudio_afconvert_44k1_mono": {
+        "sample_rate": 44100,
+        "channels": 1,
+        "frames": 3215232,
+        "duration_s": 72.907755,
+        "mod_80ms_ms": 27.7551,
+        "trailing_below_minus45_s": 0.0,
+        "trailing_below_minus40_s": 0.01,
+        "trailing_below_minus35_s": 0.01,
+        "last_10ms_rms_db": -40.81,
+        "last_frame_samples": [
+          0.0
+        ],
+        "last_frame_dbfs": -240.0,
+        "last_200ms_10ms_db": [
+          -27.5,
+          -34.99,
+          -24.26,
+          -22.91,
+          -37.84,
+          -26.71,
+          -24.39,
+          -31.58,
+          -30.23,
+          -29.57,
+          -29.92,
+          -32.8,
+          -31.98,
+          -37.14,
+          -32.28,
+          -33.41,
+          -30.36,
+          -32.22,
+          -34.12,
+          -40.81
+        ]
+      }
+    }
+  },
+  "pcm_tail_audit": {
+    "orig_total_frames": 25570560,
+    "orig_boundary_frame": 4166400,
+    "orig_boundary_s": 86.8,
+    "orig_head_equals_ch00_wav_pcm": true,
+    "take02_frames": 3498240,
+    "take02_duration_s": 72.88,
+    "comb02_total_frames": 24902400,
+    "comb02_duration_s": 518.8,
+    "comb02_head_equals_take02_pcm": true,
+    "tail_frames": 21404160,
+    "tail_duration_s": 445.92,
+    "orig_tail_pcm_sha256": "12a4bb119b4f7e4bfea837ea662ebfb01ef81e587a1c1973a7f85bcec78dd5e4",
+    "comb02_tail_pcm_sha256": "12a4bb119b4f7e4bfea837ea662ebfb01ef81e587a1c1973a7f85bcec78dd5e4",
+    "tail_byte_identical": true,
+    "tail_leading_digital_zero_frames": 33600,
+    "tail_leading_digital_zero_s": 0.7,
+    "splice_last_opening_frame": [
+      -0.004913,
+      -0.004913
+    ],
+    "splice_first_tail_frame": [
+      0.0,
+      0.0
+    ],
+    "splice_step_amplitude": 0.004913,
+    "splice_step_dbfs": -46.17
+  },
+  "orig_chapter_boundaries_48k2ch": [
+    {
+      "chapter": "ch00",
+      "end_s": 86.8,
+      "end_frame": 4166400,
+      "last_10ms_rms_db_48k2ch": -27.48,
+      "trailing_below_minus45_s_48k2ch": 0.0,
+      "last_sample_48k2ch": -0.054077,
+      "next_sample_48k2ch": 0.0,
+      "step_dbfs_48k2ch": -25.34
+    },
+    {
+      "chapter": "ch01",
+      "end_s": 175.66,
+      "end_frame": 8431680,
+      "last_10ms_rms_db_48k2ch": -26.77,
+      "trailing_below_minus45_s_48k2ch": 0.0,
+      "last_sample_48k2ch": 0.145081,
+      "next_sample_48k2ch": 0.0,
+      "step_dbfs_48k2ch": -16.77
+    },
+    {
+      "chapter": "ch02",
+      "end_s": 271.88,
+      "end_frame": 13050240,
+      "last_10ms_rms_db_48k2ch": -53.36,
+      "trailing_below_minus45_s_48k2ch": 0.06,
+      "last_sample_48k2ch": 0.002686,
+      "next_sample_48k2ch": 0.0,
+      "step_dbfs_48k2ch": -51.42
+    },
+    {
+      "chapter": "ch03",
+      "end_s": 366.26,
+      "end_frame": 17580480,
+      "last_10ms_rms_db_48k2ch": -29.92,
+      "trailing_below_minus45_s_48k2ch": 0.0,
+      "last_sample_48k2ch": 0.007324,
+      "next_sample_48k2ch": 0.0,
+      "step_dbfs_48k2ch": -42.7
+    },
+    {
+      "chapter": "ch04",
+      "end_s": 532.72,
+      "end_frame": 25570560,
+      "last_10ms_rms_db_48k2ch": -41.1,
+      "trailing_below_minus45_s_48k2ch": 0.0,
+      "last_sample_48k2ch": 0.00528,
+      "next_sample_48k2ch": 0.0,
+      "step_dbfs_48k2ch": -45.55
+    }
+  ],
+  "j5677_meas_stride10_bug_repro_16k": {
+    "86.70s": -38.27,
+    "86.71s": -28.12,
+    "86.72s": -37.7,
+    "86.73s": -42.94,
+    "86.74s": -48.56,
+    "86.75s": -39.17,
+    "86.76s": -37.75,
+    "86.77s": -31.94,
+    "86.78s": -29.9,
+    "86.79s": -27.46,
+    "86.80s": -54.91,
+    "86.81s": -240.0,
+    "86.82s": -240.0
+  },
+  "nas_eleven_v3_chapter_census": {
+    "total_chapters": 29,
+    "exact_80ms_multiple_count": 29,
+    "zero_ms_trailing_below_minus45_count": 22,
+    "fail_150ms_gate_count": 26,
+    "pass_150ms_gate_count": 3,
+    "rows": [
+      {
+        "path": "008_Lightning-Franklin/02_Voiceover/parts/hos_008_part01_fire_from_the_sky_v01/ch00.mp3",
+        "duration_s": 105.52,
+        "mod_80ms_ms": 0.0,
+        "trailing_below_minus45_s": 0.0,
+        "last_10ms_rms_db_native": -40.82,
+        "last_frame_dbfs_native": -52.03,
+        "passes_150ms_gate": false
+      },
+      {
+        "path": "008_Lightning-Franklin/02_Voiceover/parts/hos_008_part02_the_sparks_in_a_jar_v01/ch00.mp3",
+        "duration_s": 90.64,
+        "mod_80ms_ms": 0.0,
+        "trailing_below_minus45_s": 0.0,
+        "last_10ms_rms_db_native": -40.6,
+        "last_frame_dbfs_native": -33.15,
+        "passes_150ms_gate": false
+      },
+      {
+        "path": "008_Lightning-Franklin/02_Voiceover/parts/hos_008_part03_a_kite_in_the_storm_v01/ch00.mp3",
+        "duration_s": 134.56,
+        "mod_80ms_ms": 0.0,
+        "trailing_below_minus45_s": 0.0,
+        "last_10ms_rms_db_native": -33.98,
+        "last_frame_dbfs_native": -39.6,
+        "passes_150ms_gate": false
+      },
+      {
+        "path": "008_Lightning-Franklin/02_Voiceover/parts/hos_008_part04_the_spark_from_the_key_v01/ch00.mp3",
+        "duration_s": 94.0,
+        "mod_80ms_ms": 0.0,
+        "trailing_below_minus45_s": 0.0,
+        "last_10ms_rms_db_native": -20.22,
+        "last_frame_dbfs_native": -39.71,
+        "passes_150ms_gate": false
+      },
+      {
+        "path": "008_Lightning-Franklin/02_Voiceover/parts/hos_008_part05_pickup_up_v01/ch00.mp3",
+        "duration_s": 8.16,
+        "mod_80ms_ms": 0.0,
+        "trailing_below_minus45_s": 0.0,
+        "last_10ms_rms_db_native": -31.8,
+        "last_frame_dbfs_native": -23.59,
+        "passes_150ms_gate": false
+      },
+      {
+        "path": "008_Lightning-Franklin/02_Voiceover/parts/hos_008_part05_the_rod_on_every_roof_v01/ch00.mp3",
+        "duration_s": 130.72,
+        "mod_80ms_ms": 0.0,
+        "trailing_below_minus45_s": 0.44,
+        "last_10ms_rms_db_native": -49.37,
+        "last_frame_dbfs_native": -39.23,
+        "passes_150ms_gate": true
+      },
+      {
+        "path": "009_The-Falling-Moon-Gravity/02_Voiceover/parts/hos_009_part01_the_falling_moon_v01/ch00.mp3",
+        "duration_s": 83.84,
+        "mod_80ms_ms": 0.0,
+        "trailing_below_minus45_s": 0.16,
+        "last_10ms_rms_db_native": -83.94,
+        "last_frame_dbfs_native": -84.29,
+        "passes_150ms_gate": true
+      },
+      {
+        "path": "009_The-Falling-Moon-Gravity/02_Voiceover/parts/hos_009_part02_an_apple_in_a_plague_year_v01/ch00.mp3",
+        "duration_s": 89.84,
+        "mod_80ms_ms": 0.0,
+        "trailing_below_minus45_s": 1.48,
+        "last_10ms_rms_db_native": -65.08,
+        "last_frame_dbfs_native": -73.39,
+        "passes_150ms_gate": true
+      },
+      {
+        "path": "009_The-Falling-Moon-Gravity/02_Voiceover/parts/hos_009_part03_the_cannon_on_the_mountain_v01/ch00.mp3",
+        "duration_s": 80.88,
+        "mod_80ms_ms": 0.0,
+        "trailing_below_minus45_s": 0.0,
+        "last_10ms_rms_db_native": -23.43,
+        "last_frame_dbfs_native": -21.36,
+        "passes_150ms_gate": false
+      },
+      {
+        "path": "009_The-Falling-Moon-Gravity/02_Voiceover/parts/hos_009_part04_the_moon_test_v01/ch00.mp3",
+        "duration_s": 131.2,
+        "mod_80ms_ms": 0.0,
+        "trailing_below_minus45_s": 0.0,
+        "last_10ms_rms_db_native": -42.88,
+        "last_frame_dbfs_native": -31.36,
+        "passes_150ms_gate": false
+      },
+      {
+        "path": "009_The-Falling-Moon-Gravity/02_Voiceover/parts/hos_009_part05_falling_around_the_world_v01/ch00.mp3",
+        "duration_s": 122.64,
+        "mod_80ms_ms": 0.0,
+        "trailing_below_minus45_s": 0.0,
+        "last_10ms_rms_db_native": -44.01,
+        "last_frame_dbfs_native": -84.29,
+        "passes_150ms_gate": false
+      },
+      {
+        "path": "010_Alvarez-Clay-Line-Dinosaurs/02_Voiceover/parts/hos_010_part01_the_line_in_the_rock_v01/ch00.mp3",
+        "duration_s": 89.04,
+        "mod_80ms_ms": 0.0,
+        "trailing_below_minus45_s": 0.0,
+        "last_10ms_rms_db_native": -26.28,
+        "last_frame_dbfs_native": -29.05,
+        "passes_150ms_gate": false
+      },
+      {
+        "path": "010_Alvarez-Clay-Line-Dinosaurs/02_Voiceover/parts/hos_010_part02_the_gorge_at_gubbio_v01/ch00.mp3",
+        "duration_s": 79.76,
+        "mod_80ms_ms": 0.0,
+        "trailing_below_minus45_s": 0.02,
+        "last_10ms_rms_db_native": -54.83,
+        "last_frame_dbfs_native": -60.48,
+        "passes_150ms_gate": false
+      },
+      {
+        "path": "010_Alvarez-Clay-Line-Dinosaurs/02_Voiceover/parts/hos_010_part03_a_clock_made_of_stardust_v01/ch00.mp3",
+        "duration_s": 81.04,
+        "mod_80ms_ms": 0.0,
+        "trailing_below_minus45_s": 0.0,
+        "last_10ms_rms_db_native": -40.62,
+        "last_frame_dbfs_native": -37.86,
+        "passes_150ms_gate": false
+      },
+      {
+        "path": "010_Alvarez-Clay-Line-Dinosaurs/02_Voiceover/parts/hos_010_part04_too_much_iridium_v01/ch00.mp3",
+        "duration_s": 103.84,
+        "mod_80ms_ms": 0.0,
+        "trailing_below_minus45_s": 0.0,
+        "last_10ms_rms_db_native": -26.61,
+        "last_frame_dbfs_native": -30.64,
+        "passes_150ms_gate": false
+      },
+      {
+        "path": "010_Alvarez-Clay-Line-Dinosaurs/02_Voiceover/parts/hos_010_part05_the_crater_and_the_birds_v01/ch00.mp3",
+        "duration_s": 146.16,
+        "mod_80ms_ms": 0.0,
+        "trailing_below_minus45_s": 0.0,
+        "last_10ms_rms_db_native": -30.04,
+        "last_frame_dbfs_native": -19.61,
+        "passes_150ms_gate": false
+      },
+      {
+        "path": "011_Surgery-Before-Anaesthesia/02_Voiceover/parts/hos_011_vo_v01/ch00.mp3",
+        "duration_s": 86.8,
+        "mod_80ms_ms": 0.0,
+        "trailing_below_minus45_s": 0.0,
+        "last_10ms_rms_db_native": -24.47,
+        "last_frame_dbfs_native": -21.88,
+        "passes_150ms_gate": false
+      },
+      {
+        "path": "011_Surgery-Before-Anaesthesia/02_Voiceover/parts/hos_011_vo_v01/ch01.mp3",
+        "duration_s": 88.16,
+        "mod_80ms_ms": 0.0,
+        "trailing_below_minus45_s": 0.0,
+        "last_10ms_rms_db_native": -23.77,
+        "last_frame_dbfs_native": -13.29,
+        "passes_150ms_gate": false
+      },
+      {
+        "path": "011_Surgery-Before-Anaesthesia/02_Voiceover/parts/hos_011_vo_v01/ch02.mp3",
+        "duration_s": 95.52,
+        "mod_80ms_ms": 0.0,
+        "trailing_below_minus45_s": 0.06,
+        "last_10ms_rms_db_native": -50.34,
+        "last_frame_dbfs_native": -47.96,
+        "passes_150ms_gate": false
+      },
+      {
+        "path": "011_Surgery-Before-Anaesthesia/02_Voiceover/parts/hos_011_vo_v01/ch03.mp3",
+        "duration_s": 93.68,
+        "mod_80ms_ms": 0.0,
+        "trailing_below_minus45_s": 0.0,
+        "last_10ms_rms_db_native": -26.91,
+        "last_frame_dbfs_native": -39.04,
+        "passes_150ms_gate": false
+      },
+      {
+        "path": "011_Surgery-Before-Anaesthesia/02_Voiceover/parts/hos_011_vo_v01/ch04.mp3",
+        "duration_s": 165.76,
+        "mod_80ms_ms": 0.0,
+        "trailing_below_minus45_s": 0.0,
+        "last_10ms_rms_db_native": -38.09,
+        "last_frame_dbfs_native": -42.08,
+        "passes_150ms_gate": false
+      },
+      {
+        "path": "013_Darwin-Wallace-Evolution/02_Voiceover/parts/hos_013_pickup_credit_v01/ch00.mp3",
+        "duration_s": 3.44,
+        "mod_80ms_ms": 0.0,
+        "trailing_below_minus45_s": 0.0,
+        "last_10ms_rms_db_native": -36.27,
+        "last_frame_dbfs_native": -25.71,
+        "passes_150ms_gate": false
+      },
+      {
+        "path": "013_Darwin-Wallace-Evolution/02_Voiceover/parts/hos_013_pickup_shaping_v01/ch00.mp3",
+        "duration_s": 1.6,
+        "mod_80ms_ms": 0.0,
+        "trailing_below_minus45_s": 0.0,
+        "last_10ms_rms_db_native": -25.07,
+        "last_frame_dbfs_native": -34.46,
+        "passes_150ms_gate": false
+      },
+      {
+        "path": "013_Darwin-Wallace-Evolution/02_Voiceover/parts/hos_013_vo_v01/ch00.mp3",
+        "duration_s": 74.8,
+        "mod_80ms_ms": 0.0,
+        "trailing_below_minus45_s": 0.0,
+        "last_10ms_rms_db_native": -33.27,
+        "last_frame_dbfs_native": -30.08,
+        "passes_150ms_gate": false
+      },
+      {
+        "path": "013_Darwin-Wallace-Evolution/02_Voiceover/parts/hos_013_vo_v01/ch01.mp3",
+        "duration_s": 94.88,
+        "mod_80ms_ms": 0.0,
+        "trailing_below_minus45_s": 0.0,
+        "last_10ms_rms_db_native": -28.51,
+        "last_frame_dbfs_native": -37.7,
+        "passes_150ms_gate": false
+      },
+      {
+        "path": "013_Darwin-Wallace-Evolution/02_Voiceover/parts/hos_013_vo_v01/ch02.mp3",
+        "duration_s": 104.48,
+        "mod_80ms_ms": 0.0,
+        "trailing_below_minus45_s": 0.0,
+        "last_10ms_rms_db_native": -39.27,
+        "last_frame_dbfs_native": -27.22,
+        "passes_150ms_gate": false
+      },
+      {
+        "path": "013_Darwin-Wallace-Evolution/02_Voiceover/parts/hos_013_vo_v01/ch03.mp3",
+        "duration_s": 89.6,
+        "mod_80ms_ms": 0.0,
+        "trailing_below_minus45_s": 0.0,
+        "last_10ms_rms_db_native": -37.81,
+        "last_frame_dbfs_native": -49.02,
+        "passes_150ms_gate": false
+      },
+      {
+        "path": "013_Darwin-Wallace-Evolution/02_Voiceover/parts/hos_013_vo_v01/ch04.mp3",
+        "duration_s": 81.12,
+        "mod_80ms_ms": 0.0,
+        "trailing_below_minus45_s": 0.05,
+        "last_10ms_rms_db_native": -55.28,
+        "last_frame_dbfs_native": -55.35,
+        "passes_150ms_gate": false
+      },
+      {
+        "path": "013_Darwin-Wallace-Evolution/02_Voiceover/parts/hos_013_vo_v01/ch05.mp3",
+        "duration_s": 64.32,
+        "mod_80ms_ms": 0.0,
+        "trailing_below_minus45_s": 0.02,
+        "last_10ms_rms_db_native": -45.71,
+        "last_frame_dbfs_native": -41.59,
+        "passes_150ms_gate": false
+      }
+    ]
+  },
+  "earlier_acoustic_envelope_comparison": {
+    "internal_part04_328.42_to_329.07s_48k2ch": [
+      -15.9,
+      -14.5,
+      -16.0,
+      -13.7,
+      -12.7,
+      -12.9,
+      -11.6,
+      -11.9,
+      -13.1,
+      -12.3,
+      -13.6,
+      -13.5,
+      -19.2,
+      -17.9,
+      -19.0,
+      -20.3,
+      -21.3,
+      -21.5,
+      -20.4,
+      -21.4,
+      -23.3,
+      -23.4,
+      -23.7,
+      -24.3,
+      -23.0,
+      -29.0,
+      -22.1,
+      -25.5,
+      -23.0,
+      -22.0,
+      -25.5,
+      -23.3,
+      -28.7,
+      -23.7,
+      -36.1,
+      -22.1,
+      -31.6,
+      -25.9,
+      -32.2,
+      -35.5,
+      -31.2,
+      -34.3,
+      -34.0,
+      -33.4,
+      -35.1,
+      -39.9,
+      -46.5,
+      -52.3,
+      -58.0,
+      -66.0,
+      -73.7,
+      -69.7,
+      -74.1,
+      -79.8,
+      -77.2,
+      -85.2,
+      -85.6,
+      -85.4,
+      -92.8,
+      -90.7,
+      -91.9,
+      -91.8,
+      -92.5,
+      -93.5,
+      -93.1
+    ],
+    "orig_ch00_eof_86.38_to_86.80s_48k2ch": [
+      -15.8,
+      -16.0,
+      -18.2,
+      -17.8,
+      -19.1,
+      -19.4,
+      -19.7,
+      -21.3,
+      -21.1,
+      -23.1,
+      -23.6,
+      -25.4,
+      -24.2,
+      -25.0,
+      -26.4,
+      -25.1,
+      -22.2,
+      -23.1,
+      -23.3,
+      -22.7,
+      -24.4,
+      -24.4,
+      -24.3,
+      -29.8,
+      -26.3,
+      -25.4,
+      -26.6,
+      -26.0,
+      -29.4,
+      -24.5,
+      -30.9,
+      -41.1,
+      -38.3,
+      -28.1,
+      -37.7,
+      -42.9,
+      -48.5,
+      -39.2,
+      -37.7,
+      -31.9,
+      -29.9,
+      -27.5
+    ],
+    "take01_eof_76.96_to_77.36s_48k2ch": [
+      -20.1,
+      -21.2,
+      -19.7,
+      -21.3,
+      -20.4,
+      -21.6,
+      -21.4,
+      -22.7,
+      -22.5,
+      -21.1,
+      -21.6,
+      -23.7,
+      -27.4,
+      -24.0,
+      -24.4,
+      -25.2,
+      -25.9,
+      -24.4,
+      -24.0,
+      -28.4,
+      -25.4,
+      -31.3,
+      -30.1,
+      -31.6,
+      -31.8,
+      -30.6,
+      -35.8,
+      -29.0,
+      -30.5,
+      -27.1,
+      -31.8,
+      -27.0,
+      -28.4,
+      -37.0,
+      -31.7,
+      -28.9,
+      -32.1,
+      -25.9,
+      -26.6,
+      -29.0
+    ],
+    "take02_eof_72.46_to_72.88s_48k2ch": [
+      -16.8,
+      -18.5,
+      -19.2,
+      -18.4,
+      -19.6,
+      -20.4,
+      -19.1,
+      -20.4,
+      -20.5,
+      -18.7,
+      -21.5,
+      -24.5,
+      -23.5,
+      -23.3,
+      -24.3,
+      -26.5,
+      -29.3,
+      -21.9,
+      -30.6,
+      -24.9,
+      -31.5,
+      -24.4,
+      -29.2,
+      -34.2,
+      -37.1,
+      -24.9,
+      -29.4,
+      -43.6,
+      -26.8,
+      -30.3,
+      -32.9,
+      -35.3,
+      -32.7,
+      -33.1,
+      -37.3,
+      -34.8,
+      -36.7,
+      -36.6,
+      -34.9,
+      -34.3,
+      -35.8,
+      -37.1
+    ]
+  },
+  "take02_word_and_milestones": {
+    "that_scribe": {
+      "start_s": 7.94,
+      "end_s": 8.039,
+      "duration_s": 0.1,
+      "logprob": 0.0
+    },
+    "milestones": {
+      "question": {
+        "word": "pain?",
+        "scribe_start_s": 3.52,
+        "scribe_end_s": 3.88,
+        "scribe_logprob": 0.0,
+        "rms_offset_150ms_below_minus45_s": 3.91,
+        "limit_s": 8.0,
+        "pass": true,
+        "margin_s": 4.12
+      },
+      "promise": {
+        "word": "notice.",
+        "scribe_start_s": 9.4,
+        "scribe_end_s": 9.92,
+        "scribe_logprob": 0.0,
+        "rms_offset_150ms_below_minus45_s": 9.87,
+        "limit_s": 15.0,
+        "pass": true,
+        "margin_s": 5.08
+      },
+      "stakes": {
+        "word": "Speed.",
+        "scribe_start_s": 21.66,
+        "scribe_end_s": 22.14,
+        "scribe_logprob": 0.0,
+        "rms_offset_150ms_below_minus45_s": 22.12,
+        "limit_s": 25.0,
+        "pass": true,
+        "margin_s": 2.86
+      },
+      "first_liston_fact": {
+        "word": "possible.",
+        "scribe_start_s": 29.44,
+        "scribe_end_s": 29.88,
+        "scribe_logprob": 0.0,
+        "rms_offset_150ms_below_minus45_s": 29.88,
+        "limit_s": 45.0,
+        "pass": true,
+        "margin_s": 15.12
+      }
+    },
+    "sentence_end_decays": [
+      {
+        "word": "pain?",
+        "start_s": 3.52,
+        "end_s": 3.88,
+        "next_word_or_eof_s": 4.54,
+        "gap_s": 0.66,
+        "decay_150ms_below_minus45_start_s": 3.91,
+        "min_pause_db_48k2ch": -86.7,
+        "is_eof": false
+      },
+      {
+        "word": "notice.",
+        "start_s": 9.4,
+        "end_s": 9.92,
+        "next_word_or_eof_s": 10.9,
+        "gap_s": 0.98,
+        "decay_150ms_below_minus45_start_s": 9.87,
+        "min_pause_db_48k2ch": -96.1,
+        "is_eof": false
+      },
+      {
+        "word": "cut.",
+        "start_s": 17.88,
+        "end_s": 18.24,
+        "next_word_or_eof_s": 19.36,
+        "gap_s": 1.12,
+        "decay_150ms_below_minus45_start_s": 18.2,
+        "min_pause_db_48k2ch": -97.7,
+        "is_eof": false
+      },
+      {
+        "word": "surgeon?",
+        "start_s": 20.5,
+        "end_s": 20.92,
+        "next_word_or_eof_s": 21.66,
+        "gap_s": 0.74,
+        "decay_150ms_below_minus45_start_s": 20.94,
+        "min_pause_db_48k2ch": -103.0,
+        "is_eof": false
+      },
+      {
+        "word": "Speed.",
+        "start_s": 21.66,
+        "end_s": 22.14,
+        "next_word_or_eof_s": 22.7,
+        "gap_s": 0.56,
+        "decay_150ms_below_minus45_start_s": 22.12,
+        "min_pause_db_48k2ch": -86.3,
+        "is_eof": false
+      },
+      {
+        "word": "why.",
+        "start_s": 25.18,
+        "end_s": 25.5,
+        "next_word_or_eof_s": 26.02,
+        "gap_s": 0.52,
+        "decay_150ms_below_minus45_start_s": 25.52,
+        "min_pause_db_48k2ch": -83.3,
+        "is_eof": false
+      },
+      {
+        "word": "possible.",
+        "start_s": 29.44,
+        "end_s": 29.88,
+        "next_word_or_eof_s": 31.08,
+        "gap_s": 1.2,
+        "decay_150ms_below_minus45_start_s": 29.88,
+        "min_pause_db_48k2ch": -98.4,
+        "is_eof": false
+      },
+      {
+        "word": "mouth.",
+        "start_s": 37.98,
+        "end_s": 38.36,
+        "next_word_or_eof_s": 38.98,
+        "gap_s": 0.62,
+        "decay_150ms_below_minus45_start_s": 38.3,
+        "min_pause_db_48k2ch": -86.4,
+        "is_eof": false
+      },
+      {
+        "word": "pain.",
+        "start_s": 42.76,
+        "end_s": 43.18,
+        "next_word_or_eof_s": 44.18,
+        "gap_s": 1.0,
+        "decay_150ms_below_minus45_start_s": 43.18,
+        "min_pause_db_48k2ch": -95.0,
+        "is_eof": false
+      },
+      {
+        "word": "public.",
+        "start_s": 49.48,
+        "end_s": 49.94,
+        "next_word_or_eof_s": 50.78,
+        "gap_s": 0.84,
+        "decay_150ms_below_minus45_start_s": 49.9,
+        "min_pause_db_48k2ch": -88.3,
+        "is_eof": false
+      },
+      {
+        "word": "credit?",
+        "start_s": 51.42,
+        "end_s": 51.82,
+        "next_word_or_eof_s": 52.58,
+        "gap_s": 0.76,
+        "decay_150ms_below_minus45_start_s": 51.82,
+        "min_pause_db_48k2ch": -88.6,
+        "is_eof": false
+      },
+      {
+        "word": "anesthesia.",
+        "start_s": 55.62,
+        "end_s": 56.36,
+        "next_word_or_eof_s": 57.26,
+        "gap_s": 0.9,
+        "decay_150ms_below_minus45_start_s": 56.37,
+        "min_pause_db_48k2ch": -95.1,
+        "is_eof": false
+      },
+      {
+        "word": "new.",
+        "start_s": 62.58,
+        "end_s": 62.9,
+        "next_word_or_eof_s": 63.74,
+        "gap_s": 0.84,
+        "decay_150ms_below_minus45_start_s": 62.92,
+        "min_pause_db_48k2ch": -89.2,
+        "is_eof": false
+      },
+      {
+        "word": "centuries.",
+        "start_s": 65.96,
+        "end_s": 66.6,
+        "next_word_or_eof_s": 67.16,
+        "gap_s": 0.56,
+        "decay_150ms_below_minus45_start_s": 66.62,
+        "min_pause_db_48k2ch": -87.3,
+        "is_eof": false
+      },
+      {
+        "word": "earlier.",
+        "start_s": 72.46,
+        "end_s": 72.84,
+        "next_word_or_eof_s": 72.88,
+        "gap_s": 0.04,
+        "decay_150ms_below_minus45_start_s": null,
+        "min_pause_db_48k2ch": -37.1,
+        "is_eof": true
+      }
+    ],
+    "internal_sentences_passing_150ms_decay": 14,
+    "internal_sentences_total": 14
+  },
+  "loudness_reproduced": {
+    "take02_wav": {
+      "mean_volume_db": -22.8,
+      "max_volume_db": -3.9,
+      "lufs_integrated": -19.6,
+      "lra_lu": 4.4,
+      "pauses_ge_1s": [
+        [
+          18.26,
+          1.09
+        ],
+        [
+          29.89,
+          1.18
+        ]
+      ],
+      "pauses_gt_1_5s": []
+    },
+    "combined_candidate02_wav": {
+      "mean_volume_db": -23.0,
+      "max_volume_db": -3.6,
+      "lufs_integrated": -19.5,
+      "lra_lu": 4.8,
+      "pauses_ge_1s": [
+        [
+          18.26,
+          1.09
+        ],
+        [
+          29.89,
+          1.18
+        ],
+        [
+          107.11,
+          1.03
+        ],
+        [
+          244.3,
+          1.08
+        ],
+        [
+          345.33,
+          1.07
+        ],
+        [
+          360.1,
+          1.08
+        ],
+        [
+          363.63,
+          1.0
+        ],
+        [
+          370.9,
+          1.22
+        ],
+        [
+          380.91,
+          1.52
+        ],
+        [
+          386.51,
+          1.55
+        ],
+        [
+          394.75,
+          1.23
+        ],
+        [
+          405.67,
+          1.3
+        ],
+        [
+          409.93,
+          1.2
+        ],
+        [
+          423.59,
+          1.17
+        ],
+        [
+          429.07,
+          1.16
+        ],
+        [
+          437.49,
+          1.29
+        ],
+        [
+          459.35,
+          1.34
+        ],
+        [
+          476.31,
+          1.27
+        ],
+        [
+          482.62,
+          1.03
+        ],
+        [
+          492.46,
+          1.35
+        ],
+        [
+          502.32,
+          1.11
+        ]
+      ],
+      "pauses_gt_1_5s": [
+        [
+          380.91,
+          1.52
+        ],
+        [
+          386.51,
+          1.55
+        ]
+      ]
+    },
+    "orig_vo_v01_wav": {
+      "mean_volume_db": -23.1,
+      "max_volume_db": -3.6,
+      "lufs_integrated": -19.6,
+      "lra_lu": 4.7,
+      "pauses_ge_1s": [
+        [
+          28.2,
+          1.08
+        ],
+        [
+          47.14,
+          1.15
+        ],
+        [
+          58.83,
+          1.29
+        ],
+        [
+          71.39,
+          1.1
+        ],
+        [
+          121.03,
+          1.03
+        ],
+        [
+          258.22,
+          1.08
+        ],
+        [
+          359.25,
+          1.07
+        ],
+        [
+          374.02,
+          1.08
+        ],
+        [
+          377.55,
+          1.0
+        ],
+        [
+          384.82,
+          1.22
+        ],
+        [
+          394.83,
+          1.52
+        ],
+        [
+          400.43,
+          1.55
+        ],
+        [
+          408.67,
+          1.23
+        ],
+        [
+          419.59,
+          1.3
+        ],
+        [
+          423.85,
+          1.2
+        ],
+        [
+          437.51,
+          1.17
+        ],
+        [
+          442.99,
+          1.16
+        ],
+        [
+          451.41,
+          1.29
+        ],
+        [
+          473.27,
+          1.34
+        ],
+        [
+          490.23,
+          1.27
+        ],
+        [
+          496.54,
+          1.03
+        ],
+        [
+          506.38,
+          1.35
+        ],
+        [
+          516.24,
+          1.11
+        ]
+      ],
+      "pauses_gt_1_5s": [
+        [
+          394.83,
+          1.52
+        ],
+        [
+          400.43,
+          1.55
+        ]
+      ]
+    }
+  },
+  "remedy_path_b_sizing": {
+    "opening_v06_chars": 1024,
+    "trailing_context_sentence": "In eighteen hundred, in Bristol, a young chemist called Humphry Davy was breathing a gas called nitrous oxide.",
+    "trailing_context_chars_with_blank_line": 112,
+    "total_tts_chars": 1136,
+    "conservative_tts_credits": 1136,
+    "conservative_scribe_credits_90s_at_330_per_min": 495,
+    "conservative_total_credits_cap": 1631
+  }
+}
