@@ -1,0 +1,31 @@
+{
+  "initial_balance": 55643,
+  "reserved_debit": 4329,
+  "calls": [
+    {
+      "at": "2026-12-13T02:40:58.653278+00:00",
+      "label": "initial opening TTS",
+      "live_remaining": 55643,
+      "conservative_remaining": 55643,
+      "reserve": 1024,
+      "status": "returned_200"
+    },
+    {
+      "at": "2026-12-13T02:41:22.215348+00:00",
+      "label": "initial opening Scribe v2",
+      "live_remaining": 55643,
+      "conservative_remaining": 54619,
+      "reserve": 426,
+      "status": "returned_200"
+    },
+    {
+      "at": "2026-12-13T02:42:20.556353+00:00",
+      "label": "combined candidate Scribe v2",
+      "live_remaining": 55192,
+      "reserve": 2879,
+      "status": "returned_200"
+    }
+  ],
+  "protection": 46846,
+  "envelope": 6008
+}
