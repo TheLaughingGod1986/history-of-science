@@ -32,6 +32,7 @@ run "no media" test -z "$media"
 run "status board in sync" python3 00_Brand/Channel-Setup/tools/status_board.py --check
 run "ElevenLabs guard tests" python3 04_Audio/tools/test_el_guard.py
 run "vo_check word tests" python3 00_Brand/Channel-Setup/tools/test_vo_check.py
+run "vo_endpoint tests" python3 tests/test_vo_endpoint.py
 run "atempo check tests" python3 00_Brand/Channel-Setup/tools/test_atempo_check.py
 run "voice speed (atempo <= 1.06)" python3 00_Brand/Channel-Setup/tools/atempo_check.py
 

@@ -128,7 +128,12 @@ python3 00_Brand/Channel-Setup/tools/vo_check.py <take.mp3> --script <film>/01_S
 ```
 
 - It transcribes the take and diffs it against the script (spelling and number differences are ignored), measures loudness, pauses and pace, and reports when the title question, promise and stakes land.
-- **FAIL** = a word missing or added, loudness outside −19 to −28 dB mean, peak above −1 dB, or a silence over 1.5 s inside a part. Listen to each flagged line; if the word really is wrong, regenerate that sentence.
+- **FAIL** = a word missing or added, loudness outside −19 to −28 dB mean, peak above −1 dB, a silence over 1.5 s inside a part, or an endpoint failure (incomplete MP3/WAV frames, missing/chopped final word, or high-level mid-word chop above −18 dB in the final 10 ms). Listen to each flagged line; if the word really is wrong, regenerate that sentence.
+- **Raw `eleven_v3` endpoint check (J5705 / J5709, `vo_endpoint.py`):**
+  - Measure every contiguous 10 ms frame around a chapter end (stride 1, never `::10`).
+  - Measure native decoded MP3 separately from converted 48 kHz stereo WAV (never `-ar 48000 -ac 2` on the MP3 path; mono-to-stereo pan law shifts RMS by −3.01 dB).
+  - The old `>= 150 ms below −45 dB` natural trailing-decay requirement on raw `eleven_v3` files is retired (26/29 accepted HOS chapters and 5/5 original HOS 011 chapters fail it). Replace with: (1) file/frame completeness, (2) last word present with plausible duration, and (3) no high-level chop (last 10 ms RMS above −25 dB flags for review; above −18 dB fails).
+  - **Delivery micro-fade rule (J2286):** apply a 30–50 ms `qsin` micro-fade over the last 50 ms of a verified-complete chapter tail at assembly/retime so the delivered tail drops below −50 dBFS. Never use a fade to conceal a clipped word.
 - "Sounds alike" warnings (names, digits) are usually the transcriber; listen anyway.
 - It can't judge warmth or delivery: **Claude reviews every VO report before any picture spend; Ben hears the voice in the final film.**
 - **Repeated or stumbled phrases (1 Oct 2026, from Orbit, apply to HOS):** before delivery, listen for doubles, restarts and stumbles the word-diff can miss. Regenerate that sentence; never leave them in the take Ben will hear.
