@@ -75,6 +75,11 @@ export async function proxy(request: NextRequest) {
   return NextResponse.next();
 }
 
+// No matcher exclusions (J5829): every request, including /_next/static/* and
+// /favicon.ico, must pass the holding guard above so restricted methods and
+// near-miss paths are refused before Next handles them. Configured mode is
+// unchanged in effect: isPublicPath already lets /_next/* and /favicon.ico
+// through without operator auth.
 export const config = {
-  matcher: ["/((?!_next/static|favicon.ico).*)"],
+  matcher: ["/:path*"],
 };
