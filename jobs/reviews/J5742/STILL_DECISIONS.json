@@ -1,0 +1,28 @@
+{
+  "review_job": "J5742",
+  "producer_job": "J5729",
+  "producer_head": "4abfcae602a0bcb81ba0082b7a8c2325721ecd09",
+  "reviewer": "codex",
+  "input": "still images only",
+  "picture_stage_pass": false,
+  "rows": [
+    {
+      "row_id": "P2:08a",
+      "sha256": "506c71b9f42d159af5eccc6a3d35427851573d20de739ebdc0504914ded62ed7",
+      "decision": "KEEP_START_ONLY",
+      "reason": "Correct recovered generation; cloth over seated patient nose/mouth, amber unlettered bottle, clean air and blank documents. Textual reconstruction, not verified likeness."
+    },
+    {
+      "row_id": "P4:09b",
+      "sha256": "031b750154e5f7e3acfdf1c1b7203823b19bfa3eda6f9f2df0c7d740626e2435",
+      "decision": "FIX",
+      "reason": "Top-cap side fitting is a horizontal pin/knob, whereas cached source shows a short upright cylindrical side chamber on a lateral connector. Hose neck is high on flask shoulder rather than source lower-flask arrangement. Preserve suitable Liston, sponge, clear glass and air; whole image is not an accepted anchor."
+    },
+    {
+      "row_id": "P5:04b",
+      "sha256": "7a2d6cd8a62d193b3bc9cd88b69e51e913606ea419da8b71072abb4d6444c270",
+      "decision": "FIX",
+      "reason": "Paper/text defect resolved, suitable face and evening staging; black bow tie conflicts with locked white cravat. No whole-image continuity anchor until costume corrected."
+    }
+  ]
+}
