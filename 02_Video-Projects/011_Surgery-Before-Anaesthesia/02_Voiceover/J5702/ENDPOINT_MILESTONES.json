@@ -1,0 +1,67 @@
+{
+  "evidence_type": "tools only; no listening or motion claim",
+  "milestones": {
+    "pain?": {
+      "word_end": 3.88,
+      "limit": 8,
+      "pass": true
+    },
+    "notice.": {
+      "word_end": 9.92,
+      "limit": 15,
+      "pass": true
+    },
+    "Speed.": {
+      "word_end": 22.14,
+      "limit": 25,
+      "pass": true
+    },
+    "possible.": {
+      "word_end": 29.88,
+      "limit": 45,
+      "pass": true
+    }
+  },
+  "final_word": {
+    "text": "earlier.",
+    "start": 72.46,
+    "end": 72.84,
+    "type": "word",
+    "logprob": -0.02
+  },
+  "endpoints": {
+    "mp3": {
+      "duration": 72.88,
+      "last_samples": [
+        -0.004913330078125,
+        -0.004913330078125
+      ],
+      "last_10ms_db": [
+        -37.081358687310264,
+        -37.081358687310264
+      ],
+      "natural_trailing_below_minus45_s": 0.0,
+      "decay_pass": false,
+      "final_word_end_before_decay": null
+    },
+    "wav": {
+      "duration": 72.88,
+      "last_samples": [
+        -0.004913330078125,
+        -0.004913330078125
+      ],
+      "last_10ms_db": [
+        -37.081358687310264,
+        -37.081358687310264
+      ],
+      "natural_trailing_below_minus45_s": 0.0,
+      "decay_pass": false,
+      "final_word_end_before_decay": null
+    }
+  },
+  "splice_jump": {
+    "max_amplitude": 0.004913330078125,
+    "dbfs": -46.17248117855737,
+    "at_or_below_minus39db": true
+  }
+}

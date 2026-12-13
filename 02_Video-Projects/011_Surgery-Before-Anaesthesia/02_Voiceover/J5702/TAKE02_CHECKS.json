@@ -1,0 +1,81 @@
+{
+  "duration_s": 72.88,
+  "text_characters": 1024,
+  "voice": "Ben Orbit Narrator",
+  "model": "eleven_v3",
+  "settings_sent": {
+    "stability": 0.34,
+    "similarity_boost": 0.78,
+    "style": 0.42,
+    "speed": 1.04,
+    "use_speaker_boost": true
+  },
+  "loudness": {
+    "lufs_integrated": -19.6,
+    "mean_volume_db": -22.8,
+    "max_volume_db": -3.9
+  },
+  "scribe_diff": {
+    "script_words": 170,
+    "scribe_words": 164,
+    "match_rate_pct": 93.53,
+    "exact_match": false,
+    "mismatches": [
+      {
+        "op": "replace",
+        "script": [
+          "anaesthesia"
+        ],
+        "scribe": [
+          "anesthesia"
+        ]
+      },
+      {
+        "op": "replace",
+        "script": [
+          "eighteen",
+          "forty",
+          "six"
+        ],
+        "scribe": [
+          "1846"
+        ]
+      },
+      {
+        "op": "replace",
+        "script": [
+          "eighteen",
+          "forty",
+          "six"
+        ],
+        "scribe": [
+          "1846"
+        ]
+      },
+      {
+        "op": "replace",
+        "script": [
+          "anaesthesia"
+        ],
+        "scribe": [
+          "anesthesia"
+        ]
+      },
+      {
+        "op": "replace",
+        "script": [
+          "eighteen",
+          "forty",
+          "six"
+        ],
+        "scribe": [
+          "1846"
+        ]
+      }
+    ]
+  },
+  "wav_sha256": "c75ed10af4fd3e480ed797142fb034be160414623c2ad6fcf4587c2f53728204",
+  "mp3_sha256": "eaafb6d5440762c76176834cfb8ca04592538964aeb457d92cc247282f4c0044",
+  "media": "/Volumes/MiniWork/scratch/j5702-media/hos_011_opening_j5702_take02.wav",
+  "approval": "J5675 v06; independent J5677 acceptance still required"
+}

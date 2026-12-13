@@ -1,0 +1,20 @@
+{
+  "source_sha256": "d873f1d0c9158087fd61ce0b9f53de985055d778cd58b8df70c67c0701300ae2",
+  "source_frames": 25570560,
+  "source_boundary_frame": 4166400,
+  "source_boundary_s": 86.8,
+  "source_end_s": 532.72,
+  "opening_frames": 3498240,
+  "opening_duration_s": 72.88,
+  "tail_frames": 21404160,
+  "tail_pcm_sha256": "12a4bb119b4f7e4bfea837ea662ebfb01ef81e587a1c1973a7f85bcec78dd5e4",
+  "downstream_sample_equality": true,
+  "combined_sha256": "529f7c4d5ef79421c94a998417f0ce7491bdaf5c222e0b2ff4a90935fa3653c7",
+  "combined_duration_s": 518.8,
+  "loudness": {
+    "lufs_integrated": -19.5,
+    "mean_volume_db": -23.0,
+    "max_volume_db": -3.6
+  },
+  "note": "Unapproved verification derivative only; original gap after 86.80 retained. No pacing or gain change."
+}

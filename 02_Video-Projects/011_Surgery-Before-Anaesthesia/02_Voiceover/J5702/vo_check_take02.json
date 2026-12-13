@@ -1,0 +1,48 @@
+{
+  "file": "/Volumes/MiniWork/scratch/j5702-media/hos_011_opening_j5702_take02.wav",
+  "part": 1,
+  "fails": [],
+  "warns": [
+    "pace 140 wpm (< 145); expect a long film — see STUDIO_PLAYBOOK.md §4 speed",
+    "replace at ~0:00.46: script 'how did anaesthesia change surgery from' / heard 'how did anesthesia change surgery from' — sounds alike (likely the transcriber); listen",
+    "replace at ~0:54.70: script 'over who discovered anaesthesia yet in the' / heard 'over who discovered anesthesia yet in the' — sounds alike (likely the transcriber); listen"
+  ],
+  "duration_s": 72.88,
+  "duration": "1:12.88",
+  "mean_db": -22.8,
+  "peak_db": -3.9,
+  "pauses_over_1s": [
+    [
+      18.27,
+      1.09
+    ],
+    [
+      29.89,
+      1.18
+    ]
+  ],
+  "asr": "faster-whisper small.en",
+  "script_words": 160,
+  "heard_words": 160,
+  "wpm": 140,
+  "word_diffs": [
+    {
+      "at": "0:00.46",
+      "op": "replace",
+      "sounds_alike": true,
+      "script": "how did anaesthesia change surgery from",
+      "heard": "how did anesthesia change surgery from"
+    },
+    {
+      "at": "0:54.70",
+      "op": "replace",
+      "sounds_alike": true,
+      "script": "over who discovered anaesthesia yet in the",
+      "heard": "over who discovered anesthesia yet in the"
+    }
+  ],
+  "first_minute": {
+    "title_question": 19.32
+  },
+  "verdict": "PASS"
+}
