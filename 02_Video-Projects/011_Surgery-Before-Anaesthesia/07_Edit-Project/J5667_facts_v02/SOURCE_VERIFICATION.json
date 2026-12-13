@@ -1,0 +1,1118 @@
+{
+  "job": "J5684",
+  "version": "J5667_facts_v02",
+  "checker": "gemini (agy)",
+  "generated_utc": "2026-12-13T03:18:54Z",
+  "scope_note": "Deduplicated live source verification audit for J5684 bounded correction of J5667 (PR1038_FACTS_v01.json). Challenge pages (e.g. NCBI reCAPTCHA 21.5 KB responses) are explicitly marked and NEVER treated as verification; verified via unchallenged Europe PMC fullTextXML, official APIs, Internet Archive full text, or direct local/cached raster pixel inspection. Factual citation scope is strictly separated from image reuse rights.",
+  "summary": {
+    "total_deduplicated_sources": 27,
+    "verified_live_or_local": 26,
+    "ncbi_challenge_pages_logged": 6,
+    "v01_citations_retracted_and_replaced": 1,
+    "local_cache_dir_unpublished": "/Users/benjaminoats/_desk/J5684/source_cache"
+  },
+  "sources": [
+    {
+      "source_audit_id": "SRC-01",
+      "title": "Diethyl Ether chemical/physical properties (PubChem CID 3283 + CDC/NIOSH Pocket Guide)",
+      "primary_url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug_view/data/compound/3283/JSON/",
+      "alternate_urls": [
+        "https://pubchem.ncbi.nlm.nih.gov/compound/Diethyl-Ether",
+        "https://www.cdc.gov/niosh/npg/npgd0277.html"
+      ],
+      "retrieval_status": "VERIFIED_LIVE",
+      "retrieved_utc": "2026-12-13T03:02:34Z",
+      "http_status": 200,
+      "challenge_page": false,
+      "evidence_method": "Live HTTP GET of PubChem PUG-View JSON (CID 3283) and CDC/NIOSH Pocket Guide HTML (npgd0277.html).",
+      "exact_quotation_or_observation": "PubChem/CAMEO: \"Diethyl ether appears as a clear colorless liquid with an anesthetic odor... Vapors are heavier than air.\" PubChem/NTP: \"2.6 (NTP, 1992) - Heavier than air; will sink (Relative to Air)\"; b.p. \"34.6 °C at 760 mm Hg\". NIOSH: \"Colorless liquid with a pungent, sweetish odor. [Note: A gas above 94°F.]\"",
+      "assertions_supported": [
+        "Diethyl ether is a clear, colourless volatile liquid (b.p. 34.6 C / 94 F).",
+        "Relative vapour density is 2.6 vs air (heavier than air; tends to sink in still air)."
+      ],
+      "assertions_unsupported": [
+        "These colourless-liquid and vapour-density quotes alone do NOT prove universal optical invisibility under every humidity/evaporative-cooling condition or strictly downward plume motion under active wafting/air currents; clear-air depiction is retained as an editorial accuracy constraint against misleading combustion-smoke curls."
+      ],
+      "factual_reference_scope": "Chemical/physical properties of diethyl ether (P1:05b, P3:06b, P4:03b, P4:09b, P5:07b).",
+      "image_reuse_rights": "N/A (text/data only; US Government Public Domain).",
+      "cache_evidence": [
+        {
+          "cache_file": "pubchem_diethyl_ether_3283.json",
+          "http_status": 200,
+          "retrieved_utc": "2026-12-13T03:02:34Z",
+          "bytes": 1485213,
+          "sha256": "92b63d157569198179291a962beee8b5eb3e573db49e2d79047ab5498986697e",
+          "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug_view/data/compound/3283/JSON/"
+        },
+        {
+          "cache_file": "niosh_diethyl_ether.html",
+          "http_status": 200,
+          "retrieved_utc": "2026-12-13T03:02:36Z",
+          "bytes": 274224,
+          "sha256": "b55eccc9c6aa9a6cbc14c0d20a231b4d3cc82bc0aa54ce661cb2846994387e02",
+          "url": "https://www.cdc.gov/niosh/npg/npgd0277.html"
+        }
+      ]
+    },
+    {
+      "source_audit_id": "SRC-02",
+      "title": "Chloroform chemical/physical properties (PubChem CID 6212 + CDC/NIOSH Pocket Guide)",
+      "primary_url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug_view/data/compound/6212/JSON/",
+      "alternate_urls": [
+        "https://pubchem.ncbi.nlm.nih.gov/compound/Chloroform",
+        "https://www.cdc.gov/niosh/npg/npgd0127.html"
+      ],
+      "retrieval_status": "VERIFIED_LIVE",
+      "retrieved_utc": "2026-12-13T03:02:34Z",
+      "http_status": 200,
+      "challenge_page": false,
+      "evidence_method": "Live HTTP GET of PubChem PUG-View JSON (CID 6212) and CDC/NIOSH Pocket Guide HTML (npgd0127.html).",
+      "exact_quotation_or_observation": "PubChem/EPA: \"4.12 (EPA, 1998) - Heavier than air; will sink (Relative to Air)\"; b.p. \"61.12 °C\". NIOSH: \"Colorless liquid with a pleasant odor.\"",
+      "assertions_supported": [
+        "Chloroform is a clear, colourless volatile liquid (b.p. 61.12 C / 143 F).",
+        "Relative vapour density is 4.12 vs air (heavier than air; tends to sink in still air)."
+      ],
+      "assertions_unsupported": [
+        "Colourless-liquid and vapour-density quotes alone do NOT exhaustively prove every visibility/direction claim under all room airflow or cooling conditions; clear-air rendering is retained as an editorial accuracy constraint against smoke-like curls."
+      ],
+      "factual_reference_scope": "Chemical/physical properties of chloroform (P5:04b, P5:07b).",
+      "image_reuse_rights": "N/A (text/data only; US Government Public Domain).",
+      "cache_evidence": [
+        {
+          "cache_file": "pubchem_chloroform_6212.json",
+          "http_status": 200,
+          "retrieved_utc": "2026-12-13T03:02:34Z",
+          "bytes": 1898620,
+          "sha256": "7667daa3aa63ff8726e8fb1a4d5700705f714ad15322bf8c7e94f2cb799012ab",
+          "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug_view/data/compound/6212/JSON/"
+        },
+        {
+          "cache_file": "niosh_chloroform.html",
+          "http_status": 200,
+          "retrieved_utc": "2026-12-13T03:02:37Z",
+          "bytes": 273850,
+          "sha256": "c2398c981c9dd2affaf944abcedbf01dabb2a0fa155016672004ad6e1addcab6",
+          "url": "https://www.cdc.gov/niosh/npg/npgd0127.html"
+        }
+      ]
+    },
+    {
+      "source_audit_id": "SRC-03",
+      "title": "Firth (2022), Ether Day Revisited: The Surgical Records of Edward Gilbert Abbott (PMC10431558)",
+      "primary_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10431558/fullTextXML",
+      "alternate_urls": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10431558/"
+      ],
+      "retrieval_status": "VERIFIED_LIVE",
+      "retrieved_utc": "2026-12-13T03:02:39Z",
+      "http_status": 200,
+      "challenge_page": false,
+      "evidence_method": "Live HTTP GET of Europe PMC JATS fullTextXML (76.9 KB) and NCBI PMC HTML (170 KB, unchallenged in this session; note prior Chief fetch hit browser challenge, so Europe PMC XML is primary archival verification).",
+      "exact_quotation_or_observation": "Bigelow (Nov 1846) quoted in text: \"A small two-necked glass globe contains the prepared vapor, together with sponges to enlarge the evaporating surface.\" MGH Surgical Records Vol. 30 (16 Oct 1846): \"The patient having been placed in the operating chair in the amphitheatre an incision two inches & a half (inserted above: three or four inches) in length was made over centre of external tumor just beneath the edge of the jaw\". Patient age: \"Born on September 2, 1825, Abbott was recently 21 years of age, or 'aet,' on the day of admission, not 20 years old as reported.\"",
+      "assertions_supported": [
+        "Morton's 16 Oct 1846 inhaler was a two-necked glass globe containing sponges (air inlet + mouthpiece).",
+        "Edward Gilbert Abbott was born 2 Sept 1825 (age 21 on 16 Oct 1846, an adult, never a child).",
+        "Abbott was seated in the amphitheatre operating chair; Warren incised the tumour just beneath the lower jaw/neck (not wrist or abdomen)."
+      ],
+      "assertions_unsupported": [
+        "Does not provide a physical description or portrait likeness of Abbott, nor confirm Morton's exact 16 Oct 1846 facial hair."
+      ],
+      "factual_reference_scope": "Morton inhaler geometry, Abbott age/procedure/chair (P1:07b, P3:06a, P3:06b, P3:07a, P3:08a, P3:08b).",
+      "image_reuse_rights": "RESTRICTED — Article licensed CC BY-NC-ND 4.0 (NonCommercial-NoDerivatives). Factual text citation/brief quotation only; NO reuse of article figures or plates permitted.",
+      "cache_evidence": [
+        {
+          "cache_file": "epmc_PMC10431558.xml",
+          "http_status": 200,
+          "retrieved_utc": "2026-12-13T03:02:39Z",
+          "bytes": 76930,
+          "sha256": "19daba77df80d8bab3884d7575e6271a0be1d889520b56c334456349fd127803",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10431558/fullTextXML"
+        },
+        {
+          "cache_file": "ncbi_PMC10431558.html",
+          "http_status": 200,
+          "retrieved_utc": "2026-12-13T03:02:38Z",
+          "bytes": 170052,
+          "sha256": "6db2c70f075761478b7614bbc075b1bdb90f61c73285909058745e3750b33366",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10431558/"
+        }
+      ]
+    },
+    {
+      "source_audit_id": "SRC-04",
+      "title": "Wells biographical account (Yale J Biol Med, PMC2606479)",
+      "primary_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC2606479/fullTextXML",
+      "alternate_urls": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC2606479/"
+      ],
+      "retrieval_status": "VERIFIED_VIA_ALTERNATE_NCBI_CHALLENGED",
+      "retrieved_utc": "2026-12-13T03:03:06Z",
+      "http_status": 200,
+      "challenge_page": true,
+      "challenge_note": "Direct fetch of https://pmc.ncbi.nlm.nih.gov/articles/PMC2606479/ returned a 21,520 B 'Checking your browser - reCAPTCHA' challenge page (FLAG / not verification). Verified via unchallenged Europe PMC fullTextXML (36.7 KB).",
+      "evidence_method": "Live HTTP GET of Europe PMC fullTextXML (verified); NCBI HTML endpoint logged as challenge-blocked.",
+      "exact_quotation_or_observation": "\"Horace Wells was born in Vermont, in 1815, and was in Hartford practicing dentistry as early as 1838... In 1844... No. 8 Asylum Street.\" And: \"During the next year, 1845, he went to Boston in order to interest the medical men of that city. He met Dr. Warren of the Massachusetts General Hospital, and arranged to use the gas to assist in a surgical operation\"",
+      "assertions_supported": [
+        "Horace Wells was born in 1815 (age 29 in Dec 1844; age 29-30 in Jan 1845) and practised dentistry in Hartford in 1844.",
+        "Wells travelled to Boston in 1845 to demonstrate nitrous oxide at MGH via Dr. Warren."
+      ],
+      "assertions_unsupported": [
+        "Does not establish Wells's exact facial hair or costume in Dec 1844 / Jan 1845."
+      ],
+      "factual_reference_scope": "Horace Wells biography, dates, Hartford/Boston context (P3:03a, P3:03b, P3:04b).",
+      "image_reuse_rights": "NO IMAGE REUSE — Historic journal scan without explicit open figure-reuse licence; factual text citation only.",
+      "cache_evidence": [
+        {
+          "cache_file": "epmc_PMC2606479.xml",
+          "http_status": 200,
+          "retrieved_utc": "2026-12-13T03:03:06Z",
+          "bytes": 36703,
+          "sha256": "2dc480bccc43ed275bd75a61fb8c7797b6bf3f79641d16bf284aab5c373a0fb3",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC2606479/fullTextXML"
+        },
+        {
+          "cache_file": "ncbi_PMC2606479.html",
+          "http_status": 200,
+          "retrieved_utc": "2026-12-13T03:03:06Z",
+          "bytes": 21520,
+          "sha256": "7df242beda3abc384ba9ff11a5434104abcc4f6fbfa620a8f83bac272c66c43b",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2606479/"
+        }
+      ]
+    },
+    {
+      "source_audit_id": "SRC-05",
+      "title": "History of dental drill development (PMC12357732)",
+      "primary_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12357732/fullTextXML",
+      "alternate_urls": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC12357732/"
+      ],
+      "retrieval_status": "VERIFIED_VIA_ALTERNATE_NCBI_CHALLENGED",
+      "retrieved_utc": "2026-12-13T03:02:53Z",
+      "http_status": 200,
+      "challenge_page": true,
+      "challenge_note": "Direct NCBI HTML returned 21,525 B reCAPTCHA challenge page (not verification). Verified via Europe PMC fullTextXML (66.2 KB).",
+      "evidence_method": "Live HTTP GET of Europe PMC fullTextXML.",
+      "exact_quotation_or_observation": "\"beginning with the use of a hand drill, surpassed by the treadle instrument of James Morison in 1871\"",
+      "assertions_supported": [
+        "Mechanical foot-treadle dental engines (Morrison 1871) post-dated December 1844 by 27 years, supporting anachronism of a multi-hose mechanized/plumbed dental unit in P3:03b."
+      ],
+      "assertions_unsupported": [
+        "Does not specify exact year of first plumbed ceramic dental cuspidor."
+      ],
+      "factual_reference_scope": "1844 dental surgery apparatus anachronism (P3:03b).",
+      "image_reuse_rights": "Text facts only (article CC BY 3.0; no images used).",
+      "cache_evidence": [
+        {
+          "cache_file": "epmc_PMC12357732.xml",
+          "http_status": 200,
+          "retrieved_utc": "2026-12-13T03:02:53Z",
+          "bytes": 66222,
+          "sha256": "31e34af7823f565cd4c2fc655aea3678da2c920e6519951d62d4087a8cf2bdda",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12357732/fullTextXML"
+        },
+        {
+          "cache_file": "ncbi_PMC12357732.html",
+          "http_status": 200,
+          "retrieved_utc": "2026-12-13T03:02:53Z",
+          "bytes": 21525,
+          "sha256": "0983bedc23108751962eb71f5b34902bdfbcdb17cb494a658fc00f6ddd799174",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12357732/"
+        }
+      ]
+    },
+    {
+      "source_audit_id": "SRC-06",
+      "title": "Evolution of physician attire / white coat vs 19th-century dark coat (PMC7428451)",
+      "primary_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7428451/fullTextXML",
+      "alternate_urls": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7428451/"
+      ],
+      "retrieval_status": "VERIFIED_VIA_ALTERNATE_NCBI_CHALLENGED",
+      "retrieved_utc": "2026-12-13T03:03:40Z",
+      "http_status": 200,
+      "challenge_page": true,
+      "challenge_note": "Direct NCBI HTML returned 21,521 B reCAPTCHA challenge page (not verification). Verified via Europe PMC fullTextXML (10.5 KB).",
+      "evidence_method": "Live HTTP GET of Europe PMC fullTextXML.",
+      "exact_quotation_or_observation": "\"in the nineteenth century it might have been more common to see the likeness of a doctor in a top hat and black coat, carrying a cane. With the advent of antisepsis... the symbolic representation has evolved.\"",
+      "assertions_supported": [
+        "19th-century pre-antisepsis physicians wore dark/black street coats rather than modern white coats (rejecting white lab coats in 1846 Ether Dome P3:08b)."
+      ],
+      "assertions_unsupported": [
+        "Does not give an exact single year for first US adoption of white hospital coats."
+      ],
+      "factual_reference_scope": "1846 physician attire in Ether Dome (P3:08b).",
+      "image_reuse_rights": "RESTRICTED — Elsevier COVID-19 resource centre licence; text citation only, no image reuse.",
+      "cache_evidence": [
+        {
+          "cache_file": "epmc_PMC7428451.xml",
+          "http_status": 200,
+          "retrieved_utc": "2026-12-13T03:03:40Z",
+          "bytes": 10543,
+          "sha256": "eb5748c35f1bcc68464e1214fa59f98cee518e064e28bb0480366294e8d960be",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7428451/fullTextXML"
+        },
+        {
+          "cache_file": "ncbi_PMC7428451.html",
+          "http_status": 200,
+          "retrieved_utc": "2026-12-13T03:03:40Z",
+          "bytes": 21521,
+          "sha256": "c7243df57fb393a5e41e7a53c5c446672e7ecbac0fa7164b8871368c2e63cb2a",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7428451/"
+        }
+      ]
+    },
+    {
+      "source_audit_id": "SRC-07",
+      "title": "History of the binaural stethoscope (PMC6408918)",
+      "primary_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6408918/fullTextXML",
+      "alternate_urls": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6408918/"
+      ],
+      "retrieval_status": "VERIFIED_VIA_ALTERNATE_NCBI_CHALLENGED",
+      "retrieved_utc": "2026-12-13T03:03:33Z",
+      "http_status": 200,
+      "challenge_page": true,
+      "challenge_note": "Direct NCBI HTML returned 21,520 B reCAPTCHA challenge page (not verification). Verified via Europe PMC fullTextXML (68.5 KB).",
+      "evidence_method": "Live HTTP GET of Europe PMC fullTextXML.",
+      "exact_quotation_or_observation": "\"in 1852, George Philip Cammann (1804–1863) perfected the design of the stethoscope for commercial production, that then became the standard. Several stethoscopes were subsequently realized with weight and design improvements (using flexible rubber tubes)\"",
+      "assertions_supported": [
+        "Commercial flexible-tube binaural stethoscopes (Cammann 1852, later rubber-tube developments) post-date October–November 1846, establishing anachronism in P3:08b, P4:04b, and P4:07a."
+      ],
+      "assertions_unsupported": [
+        "Does not independently date late-20th-century single-stem Y-moulded stethoscopes beyond noting later flexible-rubber improvements."
+      ],
+      "factual_reference_scope": "Binaural stethoscope anachronism (P3:08b, P4:04b, P4:07a).",
+      "image_reuse_rights": "RESTRICTED — CC BY-NC 3.0 (NonCommercial). Text facts only; no figure reuse.",
+      "cache_evidence": [
+        {
+          "cache_file": "epmc_PMC6408918.xml",
+          "http_status": 200,
+          "retrieved_utc": "2026-12-13T03:03:33Z",
+          "bytes": 68549,
+          "sha256": "8c358c2e28f5b85c11f380b36c019c3d6c3688643b8fceb6964e3eed45b4ac57",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6408918/fullTextXML"
+        },
+        {
+          "cache_file": "ncbi_PMC6408918.html",
+          "http_status": 200,
+          "retrieved_utc": "2026-12-13T03:03:33Z",
+          "bytes": 21520,
+          "sha256": "c1e0318338498d7a0f6a46c16af57cef30214b06468255f234a54ceffb68a064",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6408918/"
+        }
+      ]
+    },
+    {
+      "source_audit_id": "SRC-08",
+      "title": "RETRACTED v01 citation PMC5370959 (History of the College Library, 1879-99)",
+      "primary_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5370959/",
+      "alternate_urls": [
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5370959/fullTextXML"
+      ],
+      "retrieval_status": "FLAG_UNVERIFIED_REPLACED",
+      "retrieved_utc": "2026-12-13T03:03:25Z",
+      "http_status": 200,
+      "challenge_page": false,
+      "evidence_method": "Live HTTP GET of NCBI HTML (91.0 KB) and Europe PMC XML (5.6 KB metadata-only).",
+      "exact_quotation_or_observation": "Retrieved HTML/XML is 'The History of the College Library, 1879-99' (scanned-PDF-only entry); 0 occurrences of 'William Squire', 'Liston', or 'ether' in machine-readable HTML/XML. v01 quote could NOT be verified from this URL and is replaced by SRC-09 (PMC5271876).",
+      "assertions_supported": [],
+      "assertions_unsupported": [
+        "v01 quote attributing Liston's 21 Dec 1846 ether administration to William Squire is unverified in PMC5370959 HTML/XML."
+      ],
+      "factual_reference_scope": "Audit retraction for P4:09b and P5:02a; replaced by SRC-09.",
+      "image_reuse_rights": "CC BY-NC 4.0; not used.",
+      "cache_evidence": [
+        {
+          "cache_file": "ncbi_PMC5370959.html",
+          "http_status": 200,
+          "retrieved_utc": "2026-12-13T03:03:25Z",
+          "bytes": 90958,
+          "sha256": "f63110a8029cf369d35a3e3e9ee7fb786c4a5390dd44063e9949bd6f6449011c",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5370959/"
+        },
+        {
+          "cache_file": "epmc_PMC5370959.xml",
+          "http_status": 200,
+          "retrieved_utc": "2026-12-13T03:03:26Z",
+          "bytes": 5573,
+          "sha256": "1c097786d91c407c8e134003b8f6004774c7d8c83e4646905fb7c73830fb9c60",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5370959/fullTextXML"
+        }
+      ]
+    },
+    {
+      "source_audit_id": "SRC-09",
+      "title": "BMJ Annotations (1911) on Liston's 21 Dec 1846 ether amputation & William Squire (PMC5271876)",
+      "primary_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5271876/fullTextXML",
+      "alternate_urls": [
+        "https://europepmc.org/article/PMC/PMC5271876"
+      ],
+      "retrieval_status": "VERIFIED_LIVE",
+      "retrieved_utc": "2026-12-13T03:08:46Z",
+      "http_status": 200,
+      "challenge_page": false,
+      "evidence_method": "Live HTTP GET of Europe PMC fullTextXML (11.6 KB) and core metadata JSON.",
+      "exact_quotation_or_observation": "\"The patient, one Frederick Churchill, was a butler aged thirty-six, whose leg was amputated by Liston during a very short period of anaesthesia induced by William Squire with ether vapour from a peculiar inhaler.\"",
+      "assertions_supported": [
+        "Robert Liston's 21 Dec 1846 ether amputation patient was Frederick Churchill, aged 36.",
+        "William Squire induced the ether anaesthesia for Liston using the Squire inhaler (operator/action distinction vs P5:02a where Liston holds a detached bottle)."
+      ],
+      "assertions_unsupported": [
+        "1911 retrospective summary (citing Dr. Cock); does not provide a physical portrait of Frederick Churchill or William Squire."
+      ],
+      "factual_reference_scope": "Liston 21 Dec 1846 operator/patient details (P4:09b, P5:02a, P5:02b).",
+      "image_reuse_rights": "CC BY 4.0 (text facts only; no figures used).",
+      "cache_evidence": [
+        {
+          "cache_file": "supp_squire_PMC5271876.xml",
+          "http_status": 200,
+          "retrieved_utc": "2026-12-13T03:08:46Z",
+          "bytes": 11643,
+          "sha256": "6cfaca41a511a6086695d830923dfd5524b5882cddb9163231fc31eea78ad207",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5271876/fullTextXML"
+        },
+        {
+          "cache_file": "epmc_PMC5271876_meta.json",
+          "http_status": 200,
+          "retrieved_utc": "2026-12-13T03:10:41Z",
+          "bytes": 1680,
+          "sha256": "d967b8d1bf318772cbaa2f1d031e38069bf5f58b16f505e0ef846e5c6ed3539c",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=PMCID:PMC5271876&format=json&resultType=core"
+        }
+      ]
+    },
+    {
+      "source_audit_id": "SRC-10",
+      "title": "History of rotameter/anaesthesia flowmeters — Kuppers 1908 & Neu 1910 (PMC9373687)",
+      "primary_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9373687/fullTextXML",
+      "alternate_urls": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9373687/"
+      ],
+      "retrieval_status": "VERIFIED_VIA_ALTERNATE_NCBI_CHALLENGED",
+      "retrieved_utc": "2026-12-13T03:04:00Z",
+      "http_status": 200,
+      "challenge_page": true,
+      "challenge_note": "Direct NCBI HTML returned 21,523 B reCAPTCHA challenge page (not verification). Verified via Europe PMC fullTextXML (128.5 KB).",
+      "evidence_method": "Live HTTP GET of Europe PMC fullTextXML.",
+      "exact_quotation_or_observation": "\"In 1908, Karl Küppers invented and patented the gas flow rotameter... In 1910, Maximiliam Neu designed an apparatus to supply nitrous oxide and oxygen, fitted with a rotameter to measure the flow of each gas\"",
+      "assertions_supported": [
+        "Variable-area gas flow rotameters date to 1908 (Kuppers) / 1910 (Neu), confirming they belong solely to modern (20th/21st-century) anaesthesia contexts, not 19th-century beats."
+      ],
+      "assertions_unsupported": [
+        "Does not by itself specify modern single-float Thorpe-tube geometry (covered by SRC-11 and SRC-12)."
+      ],
+      "factual_reference_scope": "Rotameter historical dating (P5:09a).",
+      "image_reuse_rights": "RESTRICTED — CC BY-NC-ND 4.0 (NonCommercial-NoDerivatives). Text citation only; NO reuse of figures.",
+      "cache_evidence": [
+        {
+          "cache_file": "epmc_PMC9373687.xml",
+          "http_status": 200,
+          "retrieved_utc": "2026-12-13T03:04:00Z",
+          "bytes": 128455,
+          "sha256": "6f096ced528fc81fa21dd4720c77087739867da5193470758371a77fd0c4d8b1",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9373687/fullTextXML"
+        },
+        {
+          "cache_file": "ncbi_PMC9373687.html",
+          "http_status": 200,
+          "retrieved_utc": "2026-12-13T03:04:00Z",
+          "bytes": 21523,
+          "sha256": "7a5a20f291f18e39fb8d32ec6501a128dc585a4b4ca66c85bf77b80e95d711bb",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9373687/"
+        }
+      ]
+    },
+    {
+      "source_audit_id": "SRC-11",
+      "title": "Safety Features in Anaesthesia Machine — flowmeter safety & bobbin visibility (PMC3821264)",
+      "primary_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3821264/fullTextXML",
+      "alternate_urls": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3821264/"
+      ],
+      "retrieval_status": "VERIFIED_LIVE",
+      "retrieved_utc": "2026-12-13T03:04:38Z",
+      "http_status": 200,
+      "challenge_page": false,
+      "evidence_method": "Live HTTP GET of Europe PMC fullTextXML (81.7 KB) and NCBI HTML (176.8 KB).",
+      "exact_quotation_or_observation": "\"Anaesthesia workstation standards require that only one flow control be provided for each gas... The tubes have an antistatic coating on both surfaces, preventing the bobbin from sticking. The bobbin is visible throughout the length of the tube.\"",
+      "assertions_supported": [
+        "Modern anaesthesia workstation flowmeter tubes contain a single visible bobbin/float and one flow control per gas."
+      ],
+      "assertions_unsupported": [
+        "Describes bobbin visibility and flow control; paired with SRC-12 for explicit tapered Thorpe-tube single-float and dual-tube range geometry."
+      ],
+      "factual_reference_scope": "Modern anaesthesia flowmeter safety/geometry (P5:09a).",
+      "image_reuse_rights": "RESTRICTED — CC BY-NC-SA 3.0 (NonCommercial-ShareAlike). Text citation only; NO commercial figure reuse.",
+      "cache_evidence": [
+        {
+          "cache_file": "epmc_PMC3821264.xml",
+          "http_status": 200,
+          "retrieved_utc": "2026-12-13T03:04:38Z",
+          "bytes": 81735,
+          "sha256": "165736fb4902f010db1320d036c3911de8e0dc9209bb0ce5716f67ee761da56a",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3821264/fullTextXML"
+        },
+        {
+          "cache_file": "ncbi_PMC3821264.html",
+          "http_status": 200,
+          "retrieved_utc": "2026-12-13T03:04:38Z",
+          "bytes": 176819,
+          "sha256": "a3e8a0258de202b673fb1ed63490cecfbe9d6c1ad1080a621e721691353cdd58",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3821264/"
+        }
+      ]
+    },
+    {
+      "source_audit_id": "SRC-12",
+      "title": "Analysis of oxygen, anaesthesia agent and flows in anaesthesia machine — Thorpe tube single-float geometry (PMC3821265)",
+      "primary_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3821265/fullTextXML",
+      "alternate_urls": [
+        "https://europepmc.org/article/PMC/PMC3821265"
+      ],
+      "retrieval_status": "VERIFIED_LIVE",
+      "retrieved_utc": "2026-12-13T03:11:50Z",
+      "http_status": 200,
+      "challenge_page": false,
+      "note": "Attempted StatPearls NCBI Bookshelf NBK572060 returned a 21,503 B reCAPTCHA challenge page and was NOT used as verification; verified instead via unchallenged Europe PMC XML of PMC3821265.",
+      "evidence_method": "Live HTTP GET of Europe PMC fullTextXML (69.3 KB).",
+      "exact_quotation_or_observation": "\"Thorpe tube is a vertical tapered tube containing a bobbin or a ball. This moves up and down by the flow of the gas... The readings are measured by a marker which is usually on the top of bobbin or centre of the ball. For accurate measurements over a large range, two tubes are added, one for low and one for high flow rates.\"",
+      "assertions_supported": [
+        "Each vertical tapered Thorpe flowmeter tube contains ONE single float (a bobbin or a ball), not multiple stacked balls inside a single tube.",
+        "Wide-range gas measurement uses two separate tubes (low-flow and high-flow), never multiple balls stacked inside one tube."
+      ],
+      "assertions_unsupported": [
+        "Does not validate timing alignment of P5:09a after J5678 retime (governed by SRC-19 and post-J5678 recheck)."
+      ],
+      "factual_reference_scope": "Direct mechanical refutation of stacked multi-ball flowmeter tubes in P5:09a.",
+      "image_reuse_rights": "RESTRICTED — CC BY-NC-SA 3.0 (NonCommercial-ShareAlike). Text citation only; NO commercial figure reuse.",
+      "cache_evidence": [
+        {
+          "cache_file": "epmc_PMC3821265.xml",
+          "http_status": 200,
+          "retrieved_utc": "2026-12-13T03:11:50Z",
+          "bytes": 69284,
+          "sha256": "c311a92b4a62679911d6321a1490004706b594f93af6d56b7fe837da52b16dcc"
+        }
+      ]
+    },
+    {
+      "source_audit_id": "SRC-13",
+      "title": "Lister carbolic acid spray dating 1871-1887 (PMC9854334)",
+      "primary_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9854334/fullTextXML",
+      "alternate_urls": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9854334/"
+      ],
+      "retrieval_status": "VERIFIED_VIA_ALTERNATE_NCBI_CHALLENGED",
+      "retrieved_utc": "2026-12-13T03:04:11Z",
+      "http_status": 200,
+      "challenge_page": true,
+      "challenge_note": "Direct NCBI HTML returned 21,521 B reCAPTCHA challenge page (not verification). Verified via Europe PMC fullTextXML (35.1 KB).",
+      "evidence_method": "Live HTTP GET of Europe PMC fullTextXML.",
+      "exact_quotation_or_observation": "\"From 1871 to 1887, Lister used a 1:100 dilution of carbolic acid lotion to spray the operating room, believing that the vapor and droplets would be powerful enough to extinguish all germs\"",
+      "assertions_supported": [
+        "Joseph Lister used carbolic acid spray from 1871 to 1887, producing vapor and aqueous droplets (a visible mist)."
+      ],
+      "assertions_unsupported": [
+        "Does not establish the composition or manufacturing date of rectangular metal instrument trays in the 1870s-1880s."
+      ],
+      "factual_reference_scope": "Lister carbolic spray dates and mist behaviour (P5:15a).",
+      "image_reuse_rights": "CC BY 3.0 (text facts only; approved visual reference is Wellcome M0003436 under SRC-25).",
+      "cache_evidence": [
+        {
+          "cache_file": "epmc_PMC9854334.xml",
+          "http_status": 200,
+          "retrieved_utc": "2026-12-13T03:04:11Z",
+          "bytes": 35126,
+          "sha256": "701ed8de2df824a470b886e292687be1a278bca2ad771cba72e874a3d1c39ae1",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9854334/fullTextXML"
+        },
+        {
+          "cache_file": "ncbi_PMC9854334.html",
+          "http_status": 200,
+          "retrieved_utc": "2026-12-13T03:04:11Z",
+          "bytes": 21521,
+          "sha256": "a572e66977ddc7ef87372b44001c84e6049a36bbdaeddb0c7066321fe3d56376",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9854334/"
+        }
+      ]
+    },
+    {
+      "source_audit_id": "SRC-14",
+      "title": "Johnstone (1947), Sir James Young Simpson and Chloroform — 4 Nov 1847, 52 Queen Street (PMC5277679)",
+      "primary_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5277679/fullTextXML",
+      "alternate_urls": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5277679/"
+      ],
+      "retrieval_status": "VERIFIED_LIVE",
+      "retrieved_utc": "2026-12-13T03:04:45Z",
+      "http_status": 200,
+      "challenge_page": false,
+      "evidence_method": "Live HTTP GET of Europe PMC fullTextXML (26.0 KB) and NCBI HTML (89.6 KB).",
+      "exact_quotation_or_observation": "\"the discovery on 4th November 1847... Simpson with his two assistants, James Matthews Duncan and George Keith... culminated in the dramatic scene at 52 Queen Street\"",
+      "assertions_supported": [
+        "Simpson discovered chloroform's anaesthetic effect on 4 November 1847 at 52 Queen Street, Edinburgh, with assistants James Matthews Duncan and George Keith."
+      ],
+      "assertions_unsupported": [
+        "Does not describe Simpson's exact 1847 facial hair or clothing."
+      ],
+      "factual_reference_scope": "Simpson 4 Nov 1847 discovery date, address, and participants (P5:04b, P5:05a, P5:05b).",
+      "image_reuse_rights": "RESTRICTED — CC BY-NC 4.0 (NonCommercial). Text citation only; no image reuse.",
+      "cache_evidence": [
+        {
+          "cache_file": "epmc_PMC5277679.xml",
+          "http_status": 200,
+          "retrieved_utc": "2026-12-13T03:04:45Z",
+          "bytes": 25955,
+          "sha256": "e6f2f17ddaec4c9c171b339ca05020bdb33761c1259635a8935d49df2d764972",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5277679/fullTextXML"
+        },
+        {
+          "cache_file": "ncbi_PMC5277679.html",
+          "http_status": 200,
+          "retrieved_utc": "2026-12-13T03:04:45Z",
+          "bytes": 89577,
+          "sha256": "c9f07e9a1da798d02ae5a02f50cb729e26128820c05cd89697c8070e6ec1a021",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5277679/"
+        }
+      ]
+    },
+    {
+      "source_audit_id": "SRC-15",
+      "title": "Paul S. Russell, MD Museum of Medical History and Innovation — Ether Dome page",
+      "primary_url": "https://www.russellmuseum.org/ether-dome/",
+      "alternate_urls": [],
+      "retrieval_status": "VERIFIED_LIVE",
+      "retrieved_utc": "2026-12-13T03:05:05Z",
+      "http_status": 200,
+      "challenge_page": false,
+      "evidence_method": "Live HTTP GET of institutional webpage (129.7 KB).",
+      "exact_quotation_or_observation": "\"The demonstration took place in the Ether Dome on October 16, 1846. The patient – a young printer named Gilbert Abbott, who had a vascular neck tumor – announced that he had felt a scratching sensation, but no pain.\" And: \"discharged on December 7, 1846... died of consumption (tuberculosis) in 1855 at age 30.\"",
+      "assertions_supported": [
+        "Edward Gilbert Abbott was a young printer with a vascular neck tumour operated on 16 October 1846 in the MGH Ether Dome."
+      ],
+      "assertions_unsupported": [
+        "Does not verify a portrait of Abbott or prove that no portrait exists anywhere."
+      ],
+      "factual_reference_scope": "Abbott role, neck tumour, MGH Ether Dome context (P3:06b, P3:07a, P3:08a, P3:08b).",
+      "image_reuse_rights": "NO IMAGE REUSE — Institutional website; factual text reference only.",
+      "cache_evidence": [
+        {
+          "cache_file": "russell_ether_dome.html",
+          "http_status": 200,
+          "retrieved_utc": "2026-12-13T03:05:05Z",
+          "bytes": 129741,
+          "sha256": "9862bb8ee19053226570ed72fc20fa75c640b5f1f1116fcff8b8df9100e47ec8",
+          "url": "https://www.russellmuseum.org/ether-dome/"
+        }
+      ]
+    },
+    {
+      "source_audit_id": "SRC-16",
+      "title": "Friends of the Public Garden — Ether Monument page",
+      "primary_url": "https://friendsofthepublicgarden.org/our-parks/the-garden/ether-monument/",
+      "alternate_urls": [],
+      "retrieval_status": "VERIFIED_LIVE",
+      "retrieved_utc": "2026-12-13T03:05:06Z",
+      "http_status": 200,
+      "challenge_page": false,
+      "evidence_method": "Live HTTP GET of webpage (92.8 KB).",
+      "exact_quotation_or_observation": "\"Atop the Ether monument, two figures sculpted by John Quincy Adams Ward enact a famous Biblical story about the relief of suffering: the Good Samaritan caring for an injured stranger he met on the road.\"",
+      "assertions_supported": [
+        "Crowning Ether Monument sculpture consists of two figures (Good Samaritan and injured stranger) by John Quincy Adams Ward, not a lone standing statue."
+      ],
+      "assertions_unsupported": [
+        "Does not detail all four marble bas-reliefs (covered by primary 1868 City Document in SRC-17)."
+      ],
+      "factual_reference_scope": "Ether Monument two-figure crowning sculpture (P4:08a).",
+      "image_reuse_rights": "NO IMAGE REUSE — Institutional webpage; approved monument visual reference is DSC04197 CC0 (SRC-27).",
+      "cache_evidence": [
+        {
+          "cache_file": "friends_ether_monument.html",
+          "http_status": 200,
+          "retrieved_utc": "2026-12-13T03:05:06Z",
+          "bytes": 92849,
+          "sha256": "55e74457a5169d59dff5db21d28786670b8023068de2f7259c47c26db5778f0a",
+          "url": "https://friendsofthepublicgarden.org/our-parks/the-garden/ether-monument/"
+        }
+      ]
+    },
+    {
+      "source_audit_id": "SRC-17",
+      "title": "City of Boston Document No. 101 (1868), Proceedings at the Dedication of the Ether Monument (Internet Archive b21479574)",
+      "primary_url": "https://archive.org/details/b21479574",
+      "alternate_urls": [
+        "https://archive.org/download/b21479574/b21479574_djvu.txt"
+      ],
+      "retrieval_status": "VERIFIED_LIVE",
+      "retrieved_utc": "2026-12-13T03:05:09Z",
+      "http_status": 200,
+      "challenge_page": false,
+      "evidence_method": "Live HTTP GET of Internet Archive metadata JSON and full DjVu text (20.2 KB).",
+      "exact_quotation_or_observation": "Dedicated \"Saturday, June 27, 1868\" (inscription III reads \"A.D. MDCCCLXVII\"). Architectural die: \"four pointed and cuspidated arches, supported each by two stunted shafts of red Gloucester granite, the capitals of which are enriched by poppies and oak leaves\", topped by \"a grouped quadripartite shaft of polished red granite\" and \"the good Samaritan\". Four marble bas-reliefs by J. Q. A. Ward: (1) civic hospital ether operation, (2) angel of mercy, (3) military field hospital, (4) allegory of triumph of science. None of the four inscriptions names Morton, Jackson, Wells, or Long.",
+      "assertions_supported": [
+        "Ether Monument erected 1867, dedicated 27 June 1868 (never mid-1840s).",
+        "Polychrome Gothic-Revival fountain monument with quadripartite polished red-granite shaft, two-figure Good Samaritan crown, four pointed/cuspidated arches with four specific Ward marble bas-reliefs, and four inscriptions naming none of the four claimants."
+      ],
+      "assertions_unsupported": [],
+      "factual_reference_scope": "Ether Monument date, architecture, bas-reliefs, and inscriptions (P4:08a, P4:09a).",
+      "image_reuse_rights": "Public domain (1868 official municipal publication; text reference).",
+      "cache_evidence": [
+        {
+          "cache_file": "ia_b21479574_meta.json",
+          "http_status": 200,
+          "retrieved_utc": "2026-12-13T03:05:08Z",
+          "bytes": 13003,
+          "sha256": "160744105f3ba9e40f013ad9141d9820f89eb8c68e25e7e134a8cae1310a0026",
+          "url": "https://archive.org/metadata/b21479574"
+        },
+        {
+          "cache_file": "ia_b21479574.txt",
+          "http_status": 200,
+          "retrieved_utc": "2026-12-13T03:05:09Z",
+          "bytes": 20166,
+          "sha256": "0c812b840994e2f67abec630cc5a19390653d12d4bd90be026af971d806c8bf9",
+          "url": "https://archive.org/download/b21479574/b21479574_djvu.txt"
+        }
+      ]
+    },
+    {
+      "source_audit_id": "SRC-18",
+      "title": "H. Laing Gordon (1897), Sir James Young Simpson and Chloroform (Internet Archive sirjamesyoungsim00gord)",
+      "primary_url": "https://archive.org/details/sirjamesyoungsim00gord/page/106",
+      "alternate_urls": [
+        "https://archive.org/download/sirjamesyoungsim00gord/sirjamesyoungsim00gord_djvu.txt"
+      ],
+      "retrieval_status": "VERIFIED_LIVE",
+      "retrieved_utc": "2026-12-13T03:05:19Z",
+      "http_status": 200,
+      "challenge_page": false,
+      "evidence_method": "Live HTTP GET of Internet Archive metadata JSON and full DjVu text (392.4 KB).",
+      "exact_quotation_or_observation": "\"The experiments usually took place in the dining-room in the quiet of the evening or the dead of night. The enthusiasts sat at the table and inhaled the particular substance under trial from tumblers or saucers\" and \"Dr. Simpson with his two friends and assistants, Drs. Keith and Duncan, sat down to their somewhat hazardous work in Dr. Simpson's dining-room.\"",
+      "assertions_supported": [
+        "Simpson tested chloroform with Drs. George Keith and James Matthews Duncan in his dining-room in the evening/night, inhaling from tumblers/saucers."
+      ],
+      "assertions_unsupported": [
+        "Does not specify Simpson's exact 1847 facial-hair trim."
+      ],
+      "factual_reference_scope": "Simpson dining-room setting, evening/night lighting, tumblers, and colleagues (P5:04b, P5:05a, P5:05b).",
+      "image_reuse_rights": "Public domain (1897 publication; text reference).",
+      "cache_evidence": [
+        {
+          "cache_file": "ia_simpson_gord_meta.json",
+          "http_status": 200,
+          "retrieved_utc": "2026-12-13T03:05:11Z",
+          "bytes": 52615,
+          "sha256": "f5f80a8b552d5760d4868ff884498c3b14da35e1ec297b6be7be28f09da1ecb6",
+          "url": "https://archive.org/metadata/sirjamesyoungsim00gord"
+        },
+        {
+          "cache_file": "ia_simpson_gord.txt",
+          "http_status": 200,
+          "retrieved_utc": "2026-12-13T03:05:19Z",
+          "bytes": 392435,
+          "sha256": "a3b0b3feb6ae14194fed1dc043b4793d7316052bde52f4fe2059f02760dabfa9",
+          "url": "https://archive.org/download/sirjamesyoungsim00gord/sirjamesyoungsim00gord_djvu.txt"
+        }
+      ]
+    },
+    {
+      "source_audit_id": "SRC-19",
+      "title": "Locked narration STT transcript (packet/references/locked_stt.json)",
+      "primary_url": "file:///Users/benjaminoats/_desk/J5684/packet/references/locked_stt.json",
+      "alternate_urls": [],
+      "retrieval_status": "VERIFIED_LOCAL_HASH_MATCH",
+      "retrieved_utc": "2026-12-13T03:01:00Z",
+      "http_status": null,
+      "challenge_page": false,
+      "evidence_method": "Direct local JSON inspection; SHA-256 f7abac2d4bf6c58558eee80e6d201395640d0514988dcbeca795dd21dcf0d577 matches INPUT_HASHES.json and J5667_CHIEF_REVIEW.md.",
+      "exact_quotation_or_observation": "Row P5:09a (451.80-458.50 s): 452.72-453.22 s 'Today,', 453.38-457.96 s 'for a healthy adult, deaths caused by an anesthetic are very rare,' (preceded by 449.78-451.36 s 'Doesn't it sometimes go wrong?'). Row P5:15a (516.50-524.20 s): 517.36-523.60 s 'The answer to that would need a microscope, a spray, and a surgeon called Joseph Lister.'",
+      "assertions_supported": [
+        "P5:09a (451.80-458.50 s) falls squarely on the modern healthy-adult anaesthesia safety beat ('Today' at 452.72-453.22 s), settling that modern OR equipment is period-appropriate under current locked timing.",
+        "P5:15a (516.50-524.20 s) directly accompanies the microscope, spray, and Joseph Lister handoff line."
+      ],
+      "assertions_unsupported": [
+        "Does not pre-clear timing alignment if J5678 alters boundaries; post-J5678 retime recheck remains mandatory."
+      ],
+      "factual_reference_scope": "Locked word-level timing for P5:09a and P5:15a.",
+      "image_reuse_rights": "N/A (internal locked narration transcript; no audio listening claimed).",
+      "cache_evidence": [
+        {
+          "local_path": "packet/references/locked_stt.json",
+          "sha256": "f7abac2d4bf6c58558eee80e6d201395640d0514988dcbeca795dd21dcf0d577"
+        }
+      ]
+    },
+    {
+      "source_audit_id": "SRC-20",
+      "title": "Horace Wells posthumous portrait (File:Horace_Wells_Portrait.jpg + packet/references/wells.jpg)",
+      "primary_url": "https://commons.wikimedia.org/wiki/File:Horace_Wells_Portrait.jpg",
+      "alternate_urls": [
+        "https://api.wellcomecollection.org/catalogue/v2/works/wgsn79nk"
+      ],
+      "retrieval_status": "VERIFIED_LIVE_AND_PIXELS_INSPECTED",
+      "retrieved_utc": "2026-12-13T03:05:23Z",
+      "http_status": 200,
+      "challenge_page": false,
+      "evidence_method": "Live Wikimedia Commons API imageinfo/extmetadata + direct visual pixel inspection of packet/references/wells.jpg (SHA-256 34e7183c68009102da4f6091c4bf667a48c024937eb6fb268e4e2a13dfc502be) via read_file image tool.",
+      "exact_quotation_or_observation": "Commons metadata: 'Portrait of Horace Wells, by Charles Thomas Wells in the 1870s.' Direct visual inspection of wells.jpg: posthumous three-quarter oil portrait showing a high receding forehead, wavy dark-brown/reddish-brown hair fuller over the ears, distinct trim dark side-whiskers extending down the cheeks/jaw sides, completely bare upper lip and chin, dark high-collared coat, crisp white shirt collar, dark cravat. Wellcome M0009233 (wgsn79nk) is a Sept 1945 glass-plate photo of a stipple engraving reproduction.",
+      "assertions_supported": [
+        "Posthumous 1870s family portrait shows side-whiskers with a bare upper lip and bare chin, reconciling script v02 ('side whiskers') with the bare-chin/lip portion of a clean-shaven prompt."
+      ],
+      "assertions_unsupported": [
+        "Being a posthumous 1870s painting by his son (~25+ years after Wells's 1848 death), it does NOT prove Wells's exact December 1844 / January 1845 physical appearance or facial-hair length (marked FLAG)."
+      ],
+      "factual_reference_scope": "Horace Wells visual reference & continuity specification (P3:03a, P3:03b, P3:04b).",
+      "image_reuse_rights": "Public domain (File:Horace_Wells_Portrait.jpg, Charles Thomas Wells 1839-1909). Secondary reference Wellcome M0009233: Wellcome Collection / CC BY 4.0.",
+      "cache_evidence": [
+        {
+          "cache_file": "commons_imageinfo.json",
+          "http_status": 200,
+          "retrieved_utc": "2026-12-13T03:05:23Z",
+          "bytes": 56830,
+          "sha256": "35bb957c7368cc77bbc210e4a6050b7794fbb08d44d43ec131490e7c24264080",
+          "url": "https://commons.wikimedia.org/w/api.php?action=query&format=json&prop=imageinfo&iiprop=url|extmetadata|size|mime|sha1&iiurlwidth=900&titles=File:Horace_Wells_Portrait.jpg|File:James_Young_Simpson.jpg|File:Use_of_the_Lister_carbolic_spray%2C_Antiseptic_surgery%2C_1882._Wellcome_M0003436.jpg|File:WilliamMorton.jpg|File:Portrait_of_William_T._G._Morton._Wellcome_M0010199.jpg|File:Portrait_of_Robert_Liston%2C_by_C._Turner%2C_1840._Wellcome_L0012831.jpg|File:Robert_Liston_operating._Wellcome_M0005603.jpg|File:Copy_of_the_Squire-type_ether_inhaler_first_used_in_1846_Wellcome_L0057829.jpg|File:Snow-type_chloroform_inhaler%2C_London%2C_England%2C_1848-1870_Wellcome_L0058154.jpg|File:Anaesthetics%3B_Morton%27s_Ether_Inhaler_Wellcome_L0018234.jpg|File:John_Collins_Warren_daguerreotype_circa_1855.jpeg|File:Ether_Monument_-_Boston_Public_Garden_-_Boston%2C_MA_-_DSC04197.jpg|File:Southworth_%26_Hawes_%28American%2C_active_1844_-_1862%29_-_Use_of_Ether_for_Anesthesia_-_Google_Art_Project.jpg|File:The_Lister_carbolic_spray._Wellcome_M0015166.jpg"
+        },
+        {
+          "cache_file": "wellcome_wgsn79nk.json",
+          "http_status": 200,
+          "retrieved_utc": "2026-12-13T03:05:22Z",
+          "bytes": 4701,
+          "sha256": "d3745ac4360a309405e832d58b2e1ab14aaf3faeac2dce16dd1a5f800845b0f8",
+          "url": "https://api.wellcomecollection.org/catalogue/v2/works/wgsn79nk?include=identifiers,items,subjects,production,contributors"
+        },
+        {
+          "local_path": "packet/references/wells.jpg",
+          "sha256": "34e7183c68009102da4f6091c4bf667a48c024937eb6fb268e4e2a13dfc502be"
+        }
+      ]
+    },
+    {
+      "source_audit_id": "SRC-21",
+      "title": "William T. G. Morton lithograph after W. Hudson Jr. (Wellcome M0010199 / bt6ygbx8)",
+      "primary_url": "https://commons.wikimedia.org/wiki/File:Portrait_of_William_T._G._Morton._Wellcome_M0010199.jpg",
+      "alternate_urls": [
+        "https://api.wellcomecollection.org/catalogue/v2/works/bt6ygbx8"
+      ],
+      "retrieval_status": "VERIFIED_LIVE_AND_PIXELS_INSPECTED",
+      "retrieved_utc": "2026-12-13T03:05:28Z",
+      "http_status": 200,
+      "challenge_page": false,
+      "evidence_method": "Live Wikimedia Commons API + Wellcome Catalogue API v2 (bt6ygbx8) + direct visual pixel inspection of cached raster morton_M0010199.jpg via read_file image tool.",
+      "exact_quotation_or_observation": "Wellcome bt6ygbx8: 'Lithograph on stone by J. H. Pierce after W. Hudson of William Thomas Green Morton (1819-1868) American dentist and physician.' Wellcome records glass-plate negative date 02 Sept 1947; neither Wellcome nor Commons provides a verified sitting year for the original W. Hudson Jr. painting or Sharp, Peirce & Co. Boston lithograph. Direct visual inspection of morton_M0010199.jpg: younger Morton with dark wavy side-parted hair full over ears, COMPLETELY BARE UPPER LIP (no moustache), and a FULL CHIN-STRAP / JAWLINE BEARD (chin curtain) framing lower cheeks and chin; high white collar, broad dark cravat/stock, dark waistcoat and coat. Refutes v01's erroneous 'clean-shaven/minimal sideburns' description.",
+      "assertions_supported": [
+        "M0010199 depicts a younger Morton with side-parted wavy dark hair, bare upper lip, and a full jawline/chin-strap beard (no moustache)."
+      ],
+      "assertions_unsupported": [
+        "Original sitting/print date is not verified in Wellcome/Commons metadata, so M0010199 does NOT prove Morton's exact facial hair on 16 October 1846 (marked FLAG)."
+      ],
+      "factual_reference_scope": "Morton dated-portrait comparison and recommended age-appropriate reconstruction anchor (P3:05a, P3:06a, P3:06b).",
+      "image_reuse_rights": "Wellcome Collection / CC BY 4.0 (requires attribution if image reused).",
+      "cache_evidence": [
+        {
+          "cache_file": "wellcome_bt6ygbx8.json",
+          "http_status": 200,
+          "retrieved_utc": "2026-12-13T03:05:22Z",
+          "bytes": 5432,
+          "sha256": "94e06cdf8d3818eb0e39e566d4e508ad2f46e29a2cf5441abe8d6e3d4e5aa174",
+          "url": "https://api.wellcomecollection.org/catalogue/v2/works/bt6ygbx8?include=identifiers,items,subjects,production,contributors"
+        },
+        {
+          "cache_file": "commons_imageinfo.json",
+          "http_status": 200,
+          "retrieved_utc": "2026-12-13T03:05:23Z",
+          "bytes": 56830,
+          "sha256": "35bb957c7368cc77bbc210e4a6050b7794fbb08d44d43ec131490e7c24264080",
+          "url": "https://commons.wikimedia.org/w/api.php?action=query&format=json&prop=imageinfo&iiprop=url|extmetadata|size|mime|sha1&iiurlwidth=900&titles=File:Horace_Wells_Portrait.jpg|File:James_Young_Simpson.jpg|File:Use_of_the_Lister_carbolic_spray%2C_Antiseptic_surgery%2C_1882._Wellcome_M0003436.jpg|File:WilliamMorton.jpg|File:Portrait_of_William_T._G._Morton._Wellcome_M0010199.jpg|File:Portrait_of_Robert_Liston%2C_by_C._Turner%2C_1840._Wellcome_L0012831.jpg|File:Robert_Liston_operating._Wellcome_M0005603.jpg|File:Copy_of_the_Squire-type_ether_inhaler_first_used_in_1846_Wellcome_L0057829.jpg|File:Snow-type_chloroform_inhaler%2C_London%2C_England%2C_1848-1870_Wellcome_L0058154.jpg|File:Anaesthetics%3B_Morton%27s_Ether_Inhaler_Wellcome_L0018234.jpg|File:John_Collins_Warren_daguerreotype_circa_1855.jpeg|File:Ether_Monument_-_Boston_Public_Garden_-_Boston%2C_MA_-_DSC04197.jpg|File:Southworth_%26_Hawes_%28American%2C_active_1844_-_1862%29_-_Use_of_Ether_for_Anesthesia_-_Google_Art_Project.jpg|File:The_Lister_carbolic_spray._Wellcome_M0015166.jpg"
+        },
+        {
+          "cache_file": "morton_M0010199.jpg",
+          "http_status": 200,
+          "retrieved_utc": "2026-12-13T03:05:28Z",
+          "bytes": 318647,
+          "sha256": "8ca6783f6884c0dd23c943242379d566e1142ffbabd1a6755a3ff49aef2d1ff1",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Portrait_of_William_T._G._Morton._Wellcome_M0010199.jpg/960px-Portrait_of_William_T._G._Morton._Wellcome_M0010199.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        }
+      ]
+    },
+    {
+      "source_audit_id": "SRC-22",
+      "title": "William T. G. Morton portrait photograph (File:WilliamMorton.jpg)",
+      "primary_url": "https://commons.wikimedia.org/wiki/File:WilliamMorton.jpg",
+      "alternate_urls": [],
+      "retrieval_status": "VERIFIED_LIVE_AND_PIXELS_INSPECTED",
+      "retrieved_utc": "2026-12-13T03:05:30Z",
+      "http_status": 200,
+      "challenge_page": false,
+      "evidence_method": "Live Wikimedia Commons API imageinfo/extmetadata + direct visual pixel inspection of cached raster morton_photo.jpg via read_file image tool.",
+      "exact_quotation_or_observation": "Commons metadata: 'William Thomas Green Morton (1819–1868)', Date 'by 1868', Unknown author. Direct visual inspection of morton_photo.jpg: oval studio photograph with facsimile signature 'Wm T G Morton' showing an older Morton in three-quarter right profile, receding/thinning dark hair over high forehead, THICK PROMINENT WALRUS MOUSTACHE and LONG FLARED SIDE-WHISKERS/MUTTON-CHOPS with a BARE/CLEAN-SHAVEN CHIN, dark coat, white collar, dark bow tie.",
+      "assertions_supported": [
+        "Later (by 1868) photograph depicts an older Morton with a heavy walrus moustache, flared side-whiskers, receding hair, and clean-shaven chin — diverging sharply from the younger jawline-beard M0010199 lithograph."
+      ],
+      "assertions_unsupported": [
+        "Undated beyond 'by 1868' and visibly older than age 25-27; does NOT prove Morton wore a moustache on 16 October 1846 (marked FLAG)."
+      ],
+      "factual_reference_scope": "Morton portrait comparison (P3:05a, P3:06a, P3:06b).",
+      "image_reuse_rights": "Public domain (PD-old / PD-US, by 1868).",
+      "cache_evidence": [
+        {
+          "cache_file": "commons_imageinfo.json",
+          "http_status": 200,
+          "retrieved_utc": "2026-12-13T03:05:23Z",
+          "bytes": 56830,
+          "sha256": "35bb957c7368cc77bbc210e4a6050b7794fbb08d44d43ec131490e7c24264080",
+          "url": "https://commons.wikimedia.org/w/api.php?action=query&format=json&prop=imageinfo&iiprop=url|extmetadata|size|mime|sha1&iiurlwidth=900&titles=File:Horace_Wells_Portrait.jpg|File:James_Young_Simpson.jpg|File:Use_of_the_Lister_carbolic_spray%2C_Antiseptic_surgery%2C_1882._Wellcome_M0003436.jpg|File:WilliamMorton.jpg|File:Portrait_of_William_T._G._Morton._Wellcome_M0010199.jpg|File:Portrait_of_Robert_Liston%2C_by_C._Turner%2C_1840._Wellcome_L0012831.jpg|File:Robert_Liston_operating._Wellcome_M0005603.jpg|File:Copy_of_the_Squire-type_ether_inhaler_first_used_in_1846_Wellcome_L0057829.jpg|File:Snow-type_chloroform_inhaler%2C_London%2C_England%2C_1848-1870_Wellcome_L0058154.jpg|File:Anaesthetics%3B_Morton%27s_Ether_Inhaler_Wellcome_L0018234.jpg|File:John_Collins_Warren_daguerreotype_circa_1855.jpeg|File:Ether_Monument_-_Boston_Public_Garden_-_Boston%2C_MA_-_DSC04197.jpg|File:Southworth_%26_Hawes_%28American%2C_active_1844_-_1862%29_-_Use_of_Ether_for_Anesthesia_-_Google_Art_Project.jpg|File:The_Lister_carbolic_spray._Wellcome_M0015166.jpg"
+        },
+        {
+          "cache_file": "morton_photo.jpg",
+          "http_status": 200,
+          "retrieved_utc": "2026-12-13T03:05:30Z",
+          "bytes": 29610,
+          "sha256": "41db836e893af5db5c3fedd401490c5c132fb4e5f3e1655429ae090c26b41bfc",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/6/6f/WilliamMorton.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+        }
+      ]
+    },
+    {
+      "source_audit_id": "SRC-23",
+      "title": "Robert Liston 1840 mezzotint portrait (Wellcome L0012831) & c.1912 painting (Wellcome M0005603)",
+      "primary_url": "https://commons.wikimedia.org/wiki/File:Portrait_of_Robert_Liston,_by_C._Turner,_1840._Wellcome_L0012831.jpg",
+      "alternate_urls": [
+        "https://commons.wikimedia.org/wiki/File:Robert_Liston_operating._Wellcome_M0005603.jpg"
+      ],
+      "retrieval_status": "VERIFIED_LIVE_AND_PIXELS_INSPECTED",
+      "retrieved_utc": "2026-12-13T03:05:27Z",
+      "http_status": 200,
+      "challenge_page": false,
+      "evidence_method": "Live Wikimedia Commons API imageinfo/extmetadata + direct visual pixel inspection of cached raster liston_L0012831.jpg via read_file image tool.",
+      "exact_quotation_or_observation": "Commons metadata L0012831: 'Portrait of Robert Liston, 3/4 length with left hand on books' by Charles Turner, 1840 (when Liston, b. 28 Oct 1794, was ~45-46). Direct visual inspection of liston_L0012831.jpg: tall, broad-shouldered figure with HIGH BALDING/RECEDING DOMED FOREHEAD, dark wavy hair curling around temples/sides above ears, trim dark side-whiskers along cheeks, completely bare upper lip and chin, double-breasted dark frock coat with wide lapels, high white collar, dark cravat. M0005603 is a c.1912 retrospective oil painting by Ernest Board (not a contemporary 1846 eyewitness).",
+      "assertions_supported": [
+        "Contemporary 1840 life portrait establishes Liston's receding/balding forehead, wavy side hair, trim side-whiskers, clean-shaven chin/lip, and formal dark double-breasted coat/cravat."
+      ],
+      "assertions_unsupported": [
+        "1840 mezzotint predates 21 Dec 1846 by 6 years (age ~46 vs age 52); degree of greying in Dec 1846 is an age-adjusted reconstruction detail, not directly proven by the 1840 print."
+      ],
+      "factual_reference_scope": "Robert Liston visual reference and continuity specification (P4:09b, P5:02a, P5:02b, P5:03b).",
+      "image_reuse_rights": "J2659 MANDATORY CREDITS: L0012831: 'Portrait: C. Turner (1840), Wellcome / CC BY 4.0'; M0005603: 'E. Board, Liston Operating (c.1912), Wellcome / CC BY 4.0'. Both CC BY 4.0.",
+      "cache_evidence": [
+        {
+          "cache_file": "commons_imageinfo.json",
+          "http_status": 200,
+          "retrieved_utc": "2026-12-13T03:05:23Z",
+          "bytes": 56830,
+          "sha256": "35bb957c7368cc77bbc210e4a6050b7794fbb08d44d43ec131490e7c24264080",
+          "url": "https://commons.wikimedia.org/w/api.php?action=query&format=json&prop=imageinfo&iiprop=url|extmetadata|size|mime|sha1&iiurlwidth=900&titles=File:Horace_Wells_Portrait.jpg|File:James_Young_Simpson.jpg|File:Use_of_the_Lister_carbolic_spray%2C_Antiseptic_surgery%2C_1882._Wellcome_M0003436.jpg|File:WilliamMorton.jpg|File:Portrait_of_William_T._G._Morton._Wellcome_M0010199.jpg|File:Portrait_of_Robert_Liston%2C_by_C._Turner%2C_1840._Wellcome_L0012831.jpg|File:Robert_Liston_operating._Wellcome_M0005603.jpg|File:Copy_of_the_Squire-type_ether_inhaler_first_used_in_1846_Wellcome_L0057829.jpg|File:Snow-type_chloroform_inhaler%2C_London%2C_England%2C_1848-1870_Wellcome_L0058154.jpg|File:Anaesthetics%3B_Morton%27s_Ether_Inhaler_Wellcome_L0018234.jpg|File:John_Collins_Warren_daguerreotype_circa_1855.jpeg|File:Ether_Monument_-_Boston_Public_Garden_-_Boston%2C_MA_-_DSC04197.jpg|File:Southworth_%26_Hawes_%28American%2C_active_1844_-_1862%29_-_Use_of_Ether_for_Anesthesia_-_Google_Art_Project.jpg|File:The_Lister_carbolic_spray._Wellcome_M0015166.jpg"
+        },
+        {
+          "cache_file": "liston_L0012831.jpg",
+          "http_status": 200,
+          "retrieved_utc": "2026-12-13T03:05:27Z",
+          "bytes": 377740,
+          "sha256": "21abd4773153fa7703eff3a82ebbd76b8ce4480b650621be7b9bdaf0f0e7c575",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Portrait_of_Robert_Liston%2C_by_C._Turner%2C_1840._Wellcome_L0012831.jpg/960px-Portrait_of_Robert_Liston%2C_by_C._Turner%2C_1840._Wellcome_L0012831.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        }
+      ]
+    },
+    {
+      "source_audit_id": "SRC-24",
+      "title": "James Young Simpson c.1860 photograph by John Moffat (File:James_Young_Simpson.jpg + packet/references/simpson.jpg + Wellcome M0001301)",
+      "primary_url": "https://commons.wikimedia.org/wiki/File:James_Young_Simpson.jpg",
+      "alternate_urls": [
+        "https://api.wellcomecollection.org/catalogue/v2/works/ybpyzpeu"
+      ],
+      "retrieval_status": "VERIFIED_LIVE_AND_PIXELS_INSPECTED",
+      "retrieved_utc": "2026-12-13T03:05:23Z",
+      "http_status": 200,
+      "challenge_page": false,
+      "evidence_method": "Live Wikimedia Commons API + Wellcome Catalogue API v2 (ybpyzpeu) + direct visual pixel inspection of packet/references/simpson.jpg (SHA-256 55eb5c9bccbc86965e09cf67e0dc1cc3a192be51f417c4ee61238fc936d80b35) via read_file image tool.",
+      "exact_quotation_or_observation": "Commons metadata: 'James Young Simpson', Artist 'John Moffat', Date 'circa 1860' (when Simpson, b. 7 June 1811, was ~48-49). Direct visual inspection of simpson.jpg: stout/broad-shouldered older man leaning on a tufted chair back, thick shaggy wavy collar-length greying hair, PROMINENT BUSHY SIDE WHISKERS extending down both cheeks and lower jaw, bare upper lip and bare chin centre; dark open frock coat, dark waistcoat, crisp white collar and white cravat/tie. Wellcome M0001301 (ybpyzpeu) is a 23 Sept 1930 reproduction of a Moffat photograph.",
+      "assertions_supported": [
+        "Directly refutes v01's erroneous 'clean-shaven face (no heavy sideburns)' instruction: the cited c.1860 Moffat portrait visibly displays prominent bushy side whiskers with bare upper lip and chin centre."
+      ],
+      "assertions_unsupported": [
+        "Dated circa 1860 (~13 years after 4 Nov 1847, age ~49 vs age 36); cannot prove Simpson's exact 1847 facial-hair fullness, hair greying, or build (marked FLAG)."
+      ],
+      "factual_reference_scope": "Simpson correction & textual continuity specification (P5:04b, P5:05a, P5:05b).",
+      "image_reuse_rights": "Public domain (File:James_Young_Simpson.jpg, John Moffat c.1860). Secondary reference Wellcome M0001301: Wellcome Collection / CC BY 4.0.",
+      "cache_evidence": [
+        {
+          "cache_file": "commons_imageinfo.json",
+          "http_status": 200,
+          "retrieved_utc": "2026-12-13T03:05:23Z",
+          "bytes": 56830,
+          "sha256": "35bb957c7368cc77bbc210e4a6050b7794fbb08d44d43ec131490e7c24264080",
+          "url": "https://commons.wikimedia.org/w/api.php?action=query&format=json&prop=imageinfo&iiprop=url|extmetadata|size|mime|sha1&iiurlwidth=900&titles=File:Horace_Wells_Portrait.jpg|File:James_Young_Simpson.jpg|File:Use_of_the_Lister_carbolic_spray%2C_Antiseptic_surgery%2C_1882._Wellcome_M0003436.jpg|File:WilliamMorton.jpg|File:Portrait_of_William_T._G._Morton._Wellcome_M0010199.jpg|File:Portrait_of_Robert_Liston%2C_by_C._Turner%2C_1840._Wellcome_L0012831.jpg|File:Robert_Liston_operating._Wellcome_M0005603.jpg|File:Copy_of_the_Squire-type_ether_inhaler_first_used_in_1846_Wellcome_L0057829.jpg|File:Snow-type_chloroform_inhaler%2C_London%2C_England%2C_1848-1870_Wellcome_L0058154.jpg|File:Anaesthetics%3B_Morton%27s_Ether_Inhaler_Wellcome_L0018234.jpg|File:John_Collins_Warren_daguerreotype_circa_1855.jpeg|File:Ether_Monument_-_Boston_Public_Garden_-_Boston%2C_MA_-_DSC04197.jpg|File:Southworth_%26_Hawes_%28American%2C_active_1844_-_1862%29_-_Use_of_Ether_for_Anesthesia_-_Google_Art_Project.jpg|File:The_Lister_carbolic_spray._Wellcome_M0015166.jpg"
+        },
+        {
+          "cache_file": "wellcome_ybpyzpeu.json",
+          "http_status": 200,
+          "retrieved_utc": "2026-12-13T03:05:22Z",
+          "bytes": 4867,
+          "sha256": "a35427a2d9fd7e0e04130dd7b618c15c6d8d69e116cba42fdef63213b636d78e",
+          "url": "https://api.wellcomecollection.org/catalogue/v2/works/ybpyzpeu?include=identifiers,items,subjects,production,contributors"
+        },
+        {
+          "local_path": "packet/references/simpson.jpg",
+          "sha256": "55eb5c9bccbc86965e09cf67e0dc1cc3a192be51f417c4ee61238fc936d80b35"
+        }
+      ]
+    },
+    {
+      "source_audit_id": "SRC-25",
+      "title": "Lister carbolic spray 1882 engraving (Wellcome M0003436 + packet/references/lister_M0003436.jpg) & Wellcome M0015167 (t3hu42yc)",
+      "primary_url": "https://commons.wikimedia.org/wiki/File:Use_of_the_Lister_carbolic_spray,_Antiseptic_surgery,_1882._Wellcome_M0003436.jpg",
+      "alternate_urls": [
+        "https://api.wellcomecollection.org/catalogue/v2/works/t3hu42yc"
+      ],
+      "retrieval_status": "VERIFIED_LIVE_AND_PIXELS_INSPECTED",
+      "retrieved_utc": "2026-12-13T03:05:22Z",
+      "http_status": 200,
+      "challenge_page": false,
+      "evidence_method": "Live Wikimedia Commons API + Wellcome Catalogue API v2 (t3hu42yc) + direct side-by-side pixel inspection of packet/references/lister_M0003436.jpg (SHA-256 cd842561...) against packet/stills/P5_15a_mid.jpg (SHA-256 b10144ac...) via read_file image tool.",
+      "exact_quotation_or_observation": "Engraving caption (Fig. 23, Cheyne, Antiseptic Surgery, 1882, signed T. Collings): notes 'the distance of the spray from the wound... the position of the trough containing the instruments, the position of the small dish with the lotion'. Direct pixel inspection of lister_M0003436.jpg: on the left wooden stool sits a PAIRED spray assembly comprising a cylindrical metal boiler/lamp housing (with horizontal handle left and top spray nozzle right) paired immediately beside a separate vertical glass carbolic-acid solution bottle/jar with an aspirating tube rising to the nozzle, projecting a mist cone across the operating table; a shallow oval instrument trough rests on the table. Direct comparison with P5_15a_mid.jpg: generated midpoint shows only a single standalone brass heated canister blowing steam with NO paired carbolic solution bottle/aspirating tube. Wellcome M0015167 (t3hu42yc, Sept 1956 photo) corroborates 'various components inculding glass jar, lamp and water container'.",
+      "assertions_supported": [
+        "P5:15a omits the essential paired carbolic-acid solution vessel and aspirating assembly clearly visible in approved Wellcome M0003436 (and described in M0015167), confirming P5:15a remains FIX."
+      ],
+      "assertions_unsupported": [
+        "Neither M0003436 nor visual shine on the rectangular tray in P5_15a_mid.jpg establishes stainless-steel alloy composition or a 20th-century manufacturing date; tray-material anachronism is softened and marked FLAG."
+      ],
+      "factual_reference_scope": "Lister spray geometry & tray-material uncertainty (P5:15a).",
+      "image_reuse_rights": "J2659 MANDATORY CREDIT: 'Cheyne, Antiseptic Surgery (1882), Wellcome / CC BY 4.0' (M0003436). M0015167: Wellcome Collection / CC BY 4.0.",
+      "cache_evidence": [
+        {
+          "cache_file": "commons_imageinfo.json",
+          "http_status": 200,
+          "retrieved_utc": "2026-12-13T03:05:23Z",
+          "bytes": 56830,
+          "sha256": "35bb957c7368cc77bbc210e4a6050b7794fbb08d44d43ec131490e7c24264080",
+          "url": "https://commons.wikimedia.org/w/api.php?action=query&format=json&prop=imageinfo&iiprop=url|extmetadata|size|mime|sha1&iiurlwidth=900&titles=File:Horace_Wells_Portrait.jpg|File:James_Young_Simpson.jpg|File:Use_of_the_Lister_carbolic_spray%2C_Antiseptic_surgery%2C_1882._Wellcome_M0003436.jpg|File:WilliamMorton.jpg|File:Portrait_of_William_T._G._Morton._Wellcome_M0010199.jpg|File:Portrait_of_Robert_Liston%2C_by_C._Turner%2C_1840._Wellcome_L0012831.jpg|File:Robert_Liston_operating._Wellcome_M0005603.jpg|File:Copy_of_the_Squire-type_ether_inhaler_first_used_in_1846_Wellcome_L0057829.jpg|File:Snow-type_chloroform_inhaler%2C_London%2C_England%2C_1848-1870_Wellcome_L0058154.jpg|File:Anaesthetics%3B_Morton%27s_Ether_Inhaler_Wellcome_L0018234.jpg|File:John_Collins_Warren_daguerreotype_circa_1855.jpeg|File:Ether_Monument_-_Boston_Public_Garden_-_Boston%2C_MA_-_DSC04197.jpg|File:Southworth_%26_Hawes_%28American%2C_active_1844_-_1862%29_-_Use_of_Ether_for_Anesthesia_-_Google_Art_Project.jpg|File:The_Lister_carbolic_spray._Wellcome_M0015166.jpg"
+        },
+        {
+          "cache_file": "wellcome_t3hu42yc.json",
+          "http_status": 200,
+          "retrieved_utc": "2026-12-13T03:05:22Z",
+          "bytes": 4959,
+          "sha256": "d6bb8de66f58594227f6f544ff1da94a4168ac1ef881bbe2f38b1445b2afdd38",
+          "url": "https://api.wellcomecollection.org/catalogue/v2/works/t3hu42yc?include=identifiers,items,subjects,production,contributors"
+        },
+        {
+          "local_path": "packet/references/lister_M0003436.jpg",
+          "sha256": "cd842561e025c5d45a8972991ec1a2783272ede4b9dc07a0d9bb3c39e4b4da94"
+        },
+        {
+          "local_path": "packet/stills/P5_15a_mid.jpg",
+          "sha256": "b10144ac8002b23ac00c874b7942b384f88a0707f5c9d2fc0080f1caefe541bc"
+        }
+      ]
+    },
+    {
+      "source_audit_id": "SRC-26",
+      "title": "Approved J2659 inhaler visual references (Wellcome L0018234 replica c.1945; L0057829 Squire copy; L0058154 Snow inhaler)",
+      "primary_url": "https://commons.wikimedia.org/wiki/File:Anaesthetics;_Morton%27s_Ether_Inhaler_Wellcome_L0018234.jpg",
+      "alternate_urls": [
+        "https://commons.wikimedia.org/wiki/File:Copy_of_the_Squire-type_ether_inhaler_first_used_in_1846_Wellcome_L0057829.jpg",
+        "https://commons.wikimedia.org/wiki/File:Snow-type_chloroform_inhaler,_London,_England,_1848-1870_Wellcome_L0058154.jpg"
+      ],
+      "retrieval_status": "VERIFIED_LIVE_AND_PIXELS_INSPECTED",
+      "retrieved_utc": "2026-12-13T03:05:29Z",
+      "http_status": 200,
+      "challenge_page": false,
+      "evidence_method": "Live Wikimedia Commons API imageinfo/extmetadata + direct visual pixel inspection of all three cached rasters via read_file image tool.",
+      "exact_quotation_or_observation": "L0018234 (Morton replica c.1945 — NOT an original 1846 object): clear two-necked glass globe (open vertical inlet neck + lateral neck with dark valve collar and flanged glass mouthpiece) holding natural sea sponges. L0057829 (copy of Squire-type 1846 inhaler, museum label R 1958/1936 — NOT an original 1846 object): wide bell-shaped lower glass chamber + narrow upper glass bulb packed with sea sponges + top brass finial/valve, single flexible black breathing tube exiting side of lower chamber to contoured valved mask; Commons text confirms 'Vapours from ether-soaked sponges in the top of the inhaler collect in the chamber at the bottom... device is named after Peter Squire, a pharmacist commissioned by Liston'. L0058154 (Snow-type chloroform inhaler, Savigny & Co., London 1848-1870, with face mask A625286): cylindrical metal canister with concentric water/chloroform chambers, detachable cap, green-braided flexible tube, velvet-lined brass mask, zero pressure-gauge dials.",
+      "assertions_supported": [
+        "Exact geometry of Morton two-neck sponge globe (refuting 3-neck P1:07b, spongeless ring-stand flask P3:06a, single-neck straw P3:06b).",
+        "Exact geometry of Squire two-tier sponge urn + single hose (refuting ornate self-looping vessel P4:09b, bubbling tank P5:02a, wire open-drop mask P5:02b, 3-neck twin-hose flask P5:03b).",
+        "Exact geometry of Snow dual-chamber metal canister + flexible tube + velvet-lined mask without pressure dials (refuting twin-dial rigid-pipe steampunk cylinders P5:07b)."
+      ],
+      "assertions_unsupported": [
+        "L0018234 (replica c.1945) and L0057829 (copy) are museum reconstructions/copies and must never be misdated as surviving 1846 original artefacts."
+      ],
+      "factual_reference_scope": "Approved J2659 inhaler geometry constraints (P1:05b, P1:07b, P3:06a, P3:06b, P4:09b, P5:02a, P5:02b, P5:03b, P5:07b).",
+      "image_reuse_rights": "J2659 MANDATORY WELLCOME CC BY 4.0 CREDITS: L0018234 ('Wellcome Collection / CC BY 4.0', never credit Wood Library-Museum or call 19th-c. engraving); L0057829 ('Squire Ether Inhaler (copy of 1846 type), Wellcome / CC BY 4.0'); L0058154 ('Wellcome Collection / CC BY 4.0' required on screen and in description).",
+      "cache_evidence": [
+        {
+          "cache_file": "commons_imageinfo.json",
+          "http_status": 200,
+          "retrieved_utc": "2026-12-13T03:05:23Z",
+          "bytes": 56830,
+          "sha256": "35bb957c7368cc77bbc210e4a6050b7794fbb08d44d43ec131490e7c24264080",
+          "url": "https://commons.wikimedia.org/w/api.php?action=query&format=json&prop=imageinfo&iiprop=url|extmetadata|size|mime|sha1&iiurlwidth=900&titles=File:Horace_Wells_Portrait.jpg|File:James_Young_Simpson.jpg|File:Use_of_the_Lister_carbolic_spray%2C_Antiseptic_surgery%2C_1882._Wellcome_M0003436.jpg|File:WilliamMorton.jpg|File:Portrait_of_William_T._G._Morton._Wellcome_M0010199.jpg|File:Portrait_of_Robert_Liston%2C_by_C._Turner%2C_1840._Wellcome_L0012831.jpg|File:Robert_Liston_operating._Wellcome_M0005603.jpg|File:Copy_of_the_Squire-type_ether_inhaler_first_used_in_1846_Wellcome_L0057829.jpg|File:Snow-type_chloroform_inhaler%2C_London%2C_England%2C_1848-1870_Wellcome_L0058154.jpg|File:Anaesthetics%3B_Morton%27s_Ether_Inhaler_Wellcome_L0018234.jpg|File:John_Collins_Warren_daguerreotype_circa_1855.jpeg|File:Ether_Monument_-_Boston_Public_Garden_-_Boston%2C_MA_-_DSC04197.jpg|File:Southworth_%26_Hawes_%28American%2C_active_1844_-_1862%29_-_Use_of_Ether_for_Anesthesia_-_Google_Art_Project.jpg|File:The_Lister_carbolic_spray._Wellcome_M0015166.jpg"
+        },
+        {
+          "cache_file": "morton_inhaler_L0018234.jpg",
+          "http_status": 200,
+          "retrieved_utc": "2026-12-13T03:05:23Z",
+          "bytes": 161959,
+          "sha256": "0331f382afdcf30a3c03a7f0d0d24a31594e5b810f63eb627e6343920a5bb882",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Anaesthetics%3B_Morton%27s_Ether_Inhaler_Wellcome_L0018234.jpg/960px-Anaesthetics%3B_Morton%27s_Ether_Inhaler_Wellcome_L0018234.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        },
+        {
+          "cache_file": "squire_L0057829.jpg",
+          "http_status": 200,
+          "retrieved_utc": "2026-12-13T03:05:24Z",
+          "bytes": 115571,
+          "sha256": "3adae8ba8aed9bd5175019a5058a6b943fc4b35ff661e85e1dbd7968b0cf0665",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Copy_of_the_Squire-type_ether_inhaler_first_used_in_1846_Wellcome_L0057829.jpg/960px-Copy_of_the_Squire-type_ether_inhaler_first_used_in_1846_Wellcome_L0057829.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        },
+        {
+          "cache_file": "snow_L0058154.jpg",
+          "http_status": 200,
+          "retrieved_utc": "2026-12-13T03:05:29Z",
+          "bytes": 235793,
+          "sha256": "0c95ac3d3299c9e14136d8ff2c24d20c36c5ea38578c98afa3f8d6bbd780f97e",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Snow-type_chloroform_inhaler%2C_London%2C_England%2C_1848-1870_Wellcome_L0058154.jpg/960px-Snow-type_chloroform_inhaler%2C_London%2C_England%2C_1848-1870_Wellcome_L0058154.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        }
+      ]
+    },
+    {
+      "source_audit_id": "SRC-27",
+      "title": "Approved J2659 Ether Monument (DSC04197 CC0), John Collins Warren (c.1855), and Southworth & Hawes Ether Dome (1847)",
+      "primary_url": "https://commons.wikimedia.org/wiki/File:Ether_Monument_-_Boston_Public_Garden_-_Boston,_MA_-_DSC04197.jpg",
+      "alternate_urls": [
+        "https://commons.wikimedia.org/wiki/File:John_Collins_Warren_daguerreotype_circa_1855.jpeg",
+        "https://commons.wikimedia.org/wiki/File:Southworth_%26_Hawes_(American,_active_1844_-_1862)_-_Use_of_Ether_for_Anesthesia_-_Google_Art_Project.jpg"
+      ],
+      "retrieval_status": "VERIFIED_LIVE_AND_PIXELS_INSPECTED",
+      "retrieved_utc": "2026-12-13T03:05:25Z",
+      "http_status": 200,
+      "challenge_page": false,
+      "evidence_method": "Live Wikimedia Commons API imageinfo/extmetadata + direct visual pixel inspection of cached rasters ether_monument_DSC04197.jpg and warren_1855.jpg via read_file image tool.",
+      "exact_quotation_or_observation": "DSC04197 (2015 photo by Daderot, CC0 1.0): directly inspected pixels show the TWO-FIGURE granite Good Samaritan group (bearded turbaned Samaritan supporting slumped injured figure on knee) atop a carved oak-leaf/acorn capital and clustered polished red-granite shafts (note: DSC04197 frames the upper sculpture/shaft, not the lower bas-reliefs documented in SRC-17). Warren c.1855 daguerreotype (Harvard Univ. Library, Public domain): directly inspected pixels show an elderly (~77-yr-old), gaunt, clean-shaven surgeon with thin straight grey/white hair across a high forehead, high white standing collar, dark cravat, dark coat. Southworth & Hawes late spring 1847 daguerreotype (Google Art Project, 4147x3280, Public domain): approved J2659 Ether Dome visual context showing male surgeons/assistants in dark coats around a patient.",
+      "assertions_supported": [
+        "Ether Monument top is a two-figure Good Samaritan sculpture on polished red-granite shafts, refuting the lone white classical statue in P4:08a.",
+        "Warren's clean-shaven elderly likeness and dark formal 1840s coat/cravat (age 68 in Oct 1846; ~77 in c.1855 daguerreotype)."
+      ],
+      "assertions_unsupported": [
+        "DSC04197 does not frame the lower die bas-reliefs (verified separately via 1868 City Document SRC-17); Warren's c.1855 daguerreotype is ~9 years post-1846."
+      ],
+      "factual_reference_scope": "Ether Monument top sculpture (P4:08a/P4:09a) and Warren/Ether Dome context (P3:06b, P3:07a, P3:08a, P3:08b).",
+      "image_reuse_rights": "DSC04197: 'Ether Monument (1868), Boston Public Garden / CC0 1.0 (Daderot)'; Warren c.1855: Public domain (Harvard Univ. Library); Southworth & Hawes 1847: Public domain (Google Art Project / J. Paul Getty Museum, 4147x3280 per J2659).",
+      "cache_evidence": [
+        {
+          "cache_file": "commons_imageinfo.json",
+          "http_status": 200,
+          "retrieved_utc": "2026-12-13T03:05:23Z",
+          "bytes": 56830,
+          "sha256": "35bb957c7368cc77bbc210e4a6050b7794fbb08d44d43ec131490e7c24264080",
+          "url": "https://commons.wikimedia.org/w/api.php?action=query&format=json&prop=imageinfo&iiprop=url|extmetadata|size|mime|sha1&iiurlwidth=900&titles=File:Horace_Wells_Portrait.jpg|File:James_Young_Simpson.jpg|File:Use_of_the_Lister_carbolic_spray%2C_Antiseptic_surgery%2C_1882._Wellcome_M0003436.jpg|File:WilliamMorton.jpg|File:Portrait_of_William_T._G._Morton._Wellcome_M0010199.jpg|File:Portrait_of_Robert_Liston%2C_by_C._Turner%2C_1840._Wellcome_L0012831.jpg|File:Robert_Liston_operating._Wellcome_M0005603.jpg|File:Copy_of_the_Squire-type_ether_inhaler_first_used_in_1846_Wellcome_L0057829.jpg|File:Snow-type_chloroform_inhaler%2C_London%2C_England%2C_1848-1870_Wellcome_L0058154.jpg|File:Anaesthetics%3B_Morton%27s_Ether_Inhaler_Wellcome_L0018234.jpg|File:John_Collins_Warren_daguerreotype_circa_1855.jpeg|File:Ether_Monument_-_Boston_Public_Garden_-_Boston%2C_MA_-_DSC04197.jpg|File:Southworth_%26_Hawes_%28American%2C_active_1844_-_1862%29_-_Use_of_Ether_for_Anesthesia_-_Google_Art_Project.jpg|File:The_Lister_carbolic_spray._Wellcome_M0015166.jpg"
+        },
+        {
+          "cache_file": "ether_monument_DSC04197.jpg",
+          "http_status": 200,
+          "retrieved_utc": "2026-12-13T03:05:25Z",
+          "bytes": 399114,
+          "sha256": "b8e2d8d9f4811cbc89ba3b1a330a17f45e60a314d37815b28080cfd08573c902",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Ether_Monument_-_Boston_Public_Garden_-_Boston%2C_MA_-_DSC04197.jpg/960px-Ether_Monument_-_Boston_Public_Garden_-_Boston%2C_MA_-_DSC04197.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        },
+        {
+          "cache_file": "warren_1855.jpg",
+          "http_status": 200,
+          "retrieved_utc": "2026-12-13T03:05:26Z",
+          "bytes": 96015,
+          "sha256": "0dc12a3f1c024bade4b38516eb385030c2bfefc50837a235a75e43e5355099cc",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/John_Collins_Warren_daguerreotype_circa_1855.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+        }
+      ]
+    }
+  ]
+}
