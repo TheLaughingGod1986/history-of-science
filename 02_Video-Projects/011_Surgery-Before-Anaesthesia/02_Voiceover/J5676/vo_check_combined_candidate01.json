@@ -1,0 +1,187 @@
+{
+  "file": "/Volumes/MiniWork/scratch/j5676-media/hos_011_combined_j5676_candidate01.wav",
+  "part": null,
+  "fails": [
+    "delete at ~0:09.22: script 'and the demonstration that made other surgeons' / heard 'and the demonstration made other surgeons' — listen, then regenerate that sentence alone if real",
+    "replace at ~4:28.36: script 'he called it letheon after a river' / heard 'he called it lithium after a river' — listen, then regenerate that sentence alone if real"
+  ],
+  "warns": [
+    "silence 1.52s at 6:25.39 (part join?)",
+    "silence 1.55s at 6:30.99 (part join?)",
+    "pace 134 wpm (< 145); expect a long film — see STUDIO_PLAYBOOK.md §4 speed",
+    "replace at ~0:00.46: script 'how did anaesthesia change surgery from' / heard 'how did anesthesia change surgery from' — sounds alike (likely the transcriber); listen",
+    "replace at ~0:58.94: script 'over who discovered anaesthesia yet in the' / heard 'over who discovered anesthesia yet in the' — sounds alike (likely the transcriber); listen",
+    "replace at ~4:54.78: script 'sleep without pain anaesthesia from the greek' / heard 'sleep without pain anesthesia from the greek' — sounds alike (likely the transcriber); listen",
+    "replace at ~5:57.56: script 'for himself his patient slept through the' / heard 'for himself his patience slept through the' — sounds alike (likely the transcriber); listen",
+    "replace at ~6:14.78: script 'this yankee dodge gentlemen beats mesmerism hollow' / heard 'this yankee dodge gentleman beats mesmerism hollow' — sounds alike (likely the transcriber); listen",
+    "replace at ~7:36.70: script 'specially trained doctor an anaesthetist stays beside you' / heard 'specially trained doctor and anesthetist stays beside you' — sounds alike (likely the transcriber); listen",
+    "replace at ~7:47.38: script 'you stay just asleep enough and no' / heard 'you stay just to sleep enough and no' — sounds alike (likely the transcriber); listen",
+    "replace at ~8:26.16: script 'globe together they turned surgery from a' / heard 'globe together they turn surgery from a' — sounds alike (likely the transcriber); listen"
+  ],
+  "duration_s": 523.28,
+  "duration": "8:43.28",
+  "mean_db": -23.1,
+  "peak_db": -3.6,
+  "pauses_over_1s": [
+    [
+      4.53,
+      1.26
+    ],
+    [
+      111.59,
+      1.03
+    ],
+    [
+      248.78,
+      1.08
+    ],
+    [
+      349.81,
+      1.07
+    ],
+    [
+      364.58,
+      1.08
+    ],
+    [
+      368.11,
+      1.0
+    ],
+    [
+      375.38,
+      1.22
+    ],
+    [
+      385.39,
+      1.52
+    ],
+    [
+      390.99,
+      1.55
+    ],
+    [
+      399.23,
+      1.23
+    ],
+    [
+      410.15,
+      1.3
+    ],
+    [
+      414.41,
+      1.2
+    ],
+    [
+      428.07,
+      1.17
+    ],
+    [
+      433.55,
+      1.16
+    ],
+    [
+      441.97,
+      1.29
+    ],
+    [
+      463.83,
+      1.34
+    ],
+    [
+      480.79,
+      1.27
+    ],
+    [
+      487.1,
+      1.03
+    ],
+    [
+      496.94,
+      1.35
+    ],
+    [
+      506.8,
+      1.11
+    ]
+  ],
+  "asr": "faster-whisper small.en",
+  "script_words": 1125,
+  "heard_words": 1125,
+  "wpm": 134,
+  "word_diffs": [
+    {
+      "at": "0:00.46",
+      "op": "replace",
+      "sounds_alike": true,
+      "script": "how did anaesthesia change surgery from",
+      "heard": "how did anesthesia change surgery from"
+    },
+    {
+      "at": "0:09.22",
+      "op": "delete",
+      "sounds_alike": false,
+      "script": "and the demonstration that made other surgeons",
+      "heard": "and the demonstration made other surgeons"
+    },
+    {
+      "at": "0:58.94",
+      "op": "replace",
+      "sounds_alike": true,
+      "script": "over who discovered anaesthesia yet in the",
+      "heard": "over who discovered anesthesia yet in the"
+    },
+    {
+      "at": "4:28.36",
+      "op": "replace",
+      "sounds_alike": false,
+      "script": "he called it letheon after a river",
+      "heard": "he called it lithium after a river"
+    },
+    {
+      "at": "4:54.78",
+      "op": "replace",
+      "sounds_alike": true,
+      "script": "sleep without pain anaesthesia from the greek",
+      "heard": "sleep without pain anesthesia from the greek"
+    },
+    {
+      "at": "5:57.56",
+      "op": "replace",
+      "sounds_alike": true,
+      "script": "for himself his patient slept through the",
+      "heard": "for himself his patience slept through the"
+    },
+    {
+      "at": "6:14.78",
+      "op": "replace",
+      "sounds_alike": true,
+      "script": "this yankee dodge gentlemen beats mesmerism hollow",
+      "heard": "this yankee dodge gentleman beats mesmerism hollow"
+    },
+    {
+      "at": "7:36.70",
+      "op": "replace",
+      "sounds_alike": true,
+      "script": "specially trained doctor an anaesthetist stays beside you",
+      "heard": "specially trained doctor and anesthetist stays beside you"
+    },
+    {
+      "at": "7:47.38",
+      "op": "replace",
+      "sounds_alike": true,
+      "script": "you stay just asleep enough and no",
+      "heard": "you stay just to sleep enough and no"
+    },
+    {
+      "at": "8:26.16",
+      "op": "replace",
+      "sounds_alike": true,
+      "script": "globe together they turned surgery from a",
+      "heard": "globe together they turn surgery from a"
+    }
+  ],
+  "first_minute": {
+    "title_question": 21.4
+  },
+  "verdict": "FAIL"
+}

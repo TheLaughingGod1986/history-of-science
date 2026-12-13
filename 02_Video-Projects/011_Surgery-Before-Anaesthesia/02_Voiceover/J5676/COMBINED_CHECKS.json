@@ -1,0 +1,275 @@
+{
+  "source_sha256": "d873f1d0c9158087fd61ce0b9f53de985055d778cd58b8df70c67c0701300ae2",
+  "source_frames": 25570560,
+  "source_boundary_frame": 4166400,
+  "source_boundary_s": 86.8,
+  "source_end_s": 532.72,
+  "opening_frames": 3713280,
+  "opening_duration_s": 77.36,
+  "tail_frames": 21404160,
+  "tail_pcm_sha256": "12a4bb119b4f7e4bfea837ea662ebfb01ef81e587a1c1973a7f85bcec78dd5e4",
+  "downstream_sample_equality": true,
+  "combined_sha256": "28251681851ae9a63eef9c5de9ac2f756b85af96ab6133c843a79e8bde3b4024",
+  "combined_duration_s": 523.28,
+  "loudness": {
+    "lufs_integrated": -19.6,
+    "mean_volume_db": -23.1,
+    "max_volume_db": -3.6
+  },
+  "note": "Unapproved verification derivative only; original gap after 86.80 retained. No pacing or gain change.",
+  "scribe_diff": {
+    "script_words": 1169,
+    "scribe_words": 1151,
+    "match_rate_pct": 96.15,
+    "exact_match": false,
+    "mismatches": [
+      {
+        "op": "replace",
+        "script": [
+          "anaesthesia"
+        ],
+        "scribe": [
+          "anesthesia"
+        ]
+      },
+      {
+        "op": "replace",
+        "script": [
+          "eighteen",
+          "forty",
+          "six"
+        ],
+        "scribe": [
+          "1846"
+        ]
+      },
+      {
+        "op": "replace",
+        "script": [
+          "eighteen",
+          "forty",
+          "six"
+        ],
+        "scribe": [
+          "1846"
+        ]
+      },
+      {
+        "op": "replace",
+        "script": [
+          "anaesthesia"
+        ],
+        "scribe": [
+          "anesthesia"
+        ]
+      },
+      {
+        "op": "replace",
+        "script": [
+          "eighteen",
+          "forty",
+          "six"
+        ],
+        "scribe": [
+          "1846"
+        ]
+      },
+      {
+        "op": "replace",
+        "script": [
+          "fifty"
+        ],
+        "scribe": [
+          "50"
+        ]
+      },
+      {
+        "op": "replace",
+        "script": [
+          "eighteen",
+          "hundred"
+        ],
+        "scribe": [
+          "1800"
+        ]
+      },
+      {
+        "op": "replace",
+        "script": [
+          "vapour"
+        ],
+        "scribe": [
+          "vapor"
+        ]
+      },
+      {
+        "op": "replace",
+        "script": [
+          "travelling"
+        ],
+        "scribe": [
+          "traveling"
+        ]
+      },
+      {
+        "op": "replace",
+        "script": [
+          "eighteen",
+          "forty",
+          "two"
+        ],
+        "scribe": [
+          "1842"
+        ]
+      },
+      {
+        "op": "replace",
+        "script": [
+          "eighteen",
+          "forty",
+          "four"
+        ],
+        "scribe": [
+          "1844"
+        ]
+      },
+      {
+        "op": "replace",
+        "script": [
+          "wells's"
+        ],
+        "scribe": [
+          "wells'"
+        ]
+      },
+      {
+        "op": "replace",
+        "script": [
+          "vapour"
+        ],
+        "scribe": [
+          "vapor"
+        ]
+      },
+      {
+        "op": "replace",
+        "script": [
+          "sixteenth"
+        ],
+        "scribe": [
+          "16th"
+        ]
+      },
+      {
+        "op": "replace",
+        "script": [
+          "eighteen",
+          "forty",
+          "six"
+        ],
+        "scribe": [
+          "1846"
+        ]
+      },
+      {
+        "op": "replace",
+        "script": [
+          "coloured"
+        ],
+        "scribe": [
+          "colored"
+        ]
+      },
+      {
+        "op": "replace",
+        "script": [
+          "anaesthesia"
+        ],
+        "scribe": [
+          "anesthesia"
+        ]
+      },
+      {
+        "op": "replace",
+        "script": [
+          "twenty",
+          "first"
+        ],
+        "scribe": [
+          "21st"
+        ]
+      },
+      {
+        "op": "replace",
+        "script": [
+          "eighteen",
+          "forty",
+          "six"
+        ],
+        "scribe": [
+          "1846"
+        ]
+      },
+      {
+        "op": "replace",
+        "script": [
+          "eighteen",
+          "fifty",
+          "three"
+        ],
+        "scribe": [
+          "1853"
+        ]
+      },
+      {
+        "op": "replace",
+        "script": [
+          "anaesthetic"
+        ],
+        "scribe": [
+          "anesthetic"
+        ]
+      },
+      {
+        "op": "replace",
+        "script": [
+          "hundred",
+          "thousand"
+        ],
+        "scribe": [
+          "100",
+          "000"
+        ]
+      },
+      {
+        "op": "replace",
+        "script": [
+          "ninety",
+          "thousand"
+        ],
+        "scribe": [
+          "90",
+          "000"
+        ]
+      },
+      {
+        "op": "replace",
+        "script": [
+          "anaesthetic"
+        ],
+        "scribe": [
+          "anesthetic"
+        ]
+      },
+      {
+        "op": "replace",
+        "script": [
+          "anaesthetist"
+        ],
+        "scribe": [
+          "anesthetist"
+        ]
+      }
+    ]
+  }
+}

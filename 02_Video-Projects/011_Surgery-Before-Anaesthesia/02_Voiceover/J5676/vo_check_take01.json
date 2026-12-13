@@ -1,0 +1,53 @@
+{
+  "file": "/Volumes/MiniWork/scratch/j5676-media/hos_011_opening_j5676_take01.wav",
+  "part": 1,
+  "fails": [
+    "delete at ~0:09.22: script 'and the demonstration that made other surgeons' / heard 'and the demonstration made other surgeons' — listen, then regenerate that sentence alone if real"
+  ],
+  "warns": [
+    "pace 132 wpm (< 145); expect a long film — see STUDIO_PLAYBOOK.md §4 speed",
+    "replace at ~0:00.46: script 'how did anaesthesia change surgery from' / heard 'how did anesthesia change surgery from' — sounds alike (likely the transcriber); listen",
+    "replace at ~0:58.94: script 'over who discovered anaesthesia yet in the' / heard 'over who discovered anesthesia yet in the' — sounds alike (likely the transcriber); listen"
+  ],
+  "duration_s": 77.36,
+  "duration": "1:17.36",
+  "mean_db": -23.6,
+  "peak_db": -3.9,
+  "pauses_over_1s": [
+    [
+      4.53,
+      1.26
+    ]
+  ],
+  "asr": "faster-whisper small.en",
+  "script_words": 160,
+  "heard_words": 159,
+  "wpm": 132,
+  "word_diffs": [
+    {
+      "at": "0:00.46",
+      "op": "replace",
+      "sounds_alike": true,
+      "script": "how did anaesthesia change surgery from",
+      "heard": "how did anesthesia change surgery from"
+    },
+    {
+      "at": "0:09.22",
+      "op": "delete",
+      "sounds_alike": false,
+      "script": "and the demonstration that made other surgeons",
+      "heard": "and the demonstration made other surgeons"
+    },
+    {
+      "at": "0:58.94",
+      "op": "replace",
+      "sounds_alike": true,
+      "script": "over who discovered anaesthesia yet in the",
+      "heard": "over who discovered anesthesia yet in the"
+    }
+  ],
+  "first_minute": {
+    "title_question": 21.42
+  },
+  "verdict": "FAIL"
+}
