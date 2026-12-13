@@ -1,0 +1,823 @@
+{
+ "job": "J5712",
+ "version": "v03-bindings",
+ "supplements": {
+  "manifest": "02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J5706_request_v02/ROW_MANIFEST_v02.json",
+  "head": "7e21ac2341e4c7b820cbd8dfbd154406a58a1269",
+  "sha256": "fa1d4a7fb9d599071f546526628d8baf2ccbb319f71b578d57e094709e9bc680"
+ },
+ "v02_unchanged": true,
+ "generation_done": false,
+ "credits_spent": 0,
+ "cash_gbp": 0,
+ "scope_rows": 20,
+ "references": {
+  "wells": {
+   "sha256": "34e7183c68009102da4f6091c4bf667a48c024937eb6fb268e4e2a13dfc502be",
+   "source": "Commons File:Horace_Wells_Portrait.jpg (posthumous 1870s oil by Charles Thomas Wells), SRC-20",
+   "rights": "Public domain",
+   "cache_path": "~/_desk/J5684/packet/references/wells.jpg",
+   "nas_copy": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J5712_bindings_v03/references/wells.jpg",
+   "use": "Likeness reference for the still author and the independent still reviewer only. Per J5707 ('Do not feed archive pixels into the generated result; references constrain geometry') it is NOT attached as an image input to Nano Banana 2; the literal prompt carries the accepted textual spec. No on-screen reuse is created by this row; any on-screen use stays with the existing J2659 credited composites."
+  },
+  "morton_M0010199": {
+   "sha256": "8ca6783f6884c0dd23c943242379d566e1142ffbabd1a6755a3ff49aef2d1ff1",
+   "source": "Wellcome M0010199 (bt6ygbx8), lithograph by J. H. Peirce after William Hudson Jr, undated; SRC-21",
+   "rights": "Wellcome Collection / CC BY 4.0",
+   "cache_path": "~/_desk/J5684/source_cache/images/morton_M0010199.jpg",
+   "nas_copy": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J5712_bindings_v03/references/morton_M0010199.jpg",
+   "use": "Likeness reference for the still author and the independent still reviewer only. Per J5707 ('Do not feed archive pixels into the generated result; references constrain geometry') it is NOT attached as an image input to Nano Banana 2; the literal prompt carries the accepted textual spec. No on-screen reuse is created by this row; any on-screen use stays with the existing J2659 credited composites."
+  },
+  "liston_L0012831": {
+   "sha256": "21abd4773153fa7703eff3a82ebbd76b8ce4480b650621be7b9bdaf0f0e7c575",
+   "source": "Wellcome L0012831, 1840 mezzotint by C. Turner; SRC-23",
+   "rights": "Wellcome Collection / CC BY 4.0 (J2659 credit text: 'Portrait: C. Turner (1840), Wellcome / CC BY 4.0')",
+   "cache_path": "~/_desk/J5684/source_cache/images/liston_L0012831.jpg",
+   "nas_copy": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J5712_bindings_v03/references/liston_L0012831.jpg",
+   "use": "Likeness reference for the still author and the independent still reviewer only. Per J5707 ('Do not feed archive pixels into the generated result; references constrain geometry') it is NOT attached as an image input to Nano Banana 2; the literal prompt carries the accepted textual spec. No on-screen reuse is created by this row; any on-screen use stays with the existing J2659 credited composites."
+  },
+  "simpson": {
+   "sha256": "55eb5c9bccbc86965e09cf67e0dc1cc3a192be51f417c4ee61238fc936d80b35",
+   "source": "Commons File:James_Young_Simpson.jpg, John Moffat photograph c.1860; SRC-24",
+   "rights": "Public domain",
+   "cache_path": "~/_desk/J5684/packet/references/simpson.jpg",
+   "nas_copy": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J5712_bindings_v03/references/simpson.jpg",
+   "use": "Likeness reference for the still author and the independent still reviewer only. Per J5707 ('Do not feed archive pixels into the generated result; references constrain geometry') it is NOT attached as an image input to Nano Banana 2; the literal prompt carries the accepted textual spec. No on-screen reuse is created by this row; any on-screen use stays with the existing J2659 credited composites."
+  },
+  "warren_1855": {
+   "sha256": "0dc12a3f1c024bade4b38516eb385030c2bfefc50837a235a75e43e5355099cc",
+   "source": "Commons File:John_Collins_Warren_daguerreotype_circa_1855.jpeg; SRC-27",
+   "rights": "Public domain",
+   "cache_path": "~/_desk/J5684/source_cache/images/warren_1855.jpg",
+   "nas_copy": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J5712_bindings_v03/references/warren_1855.jpg",
+   "use": "Likeness reference for the still author and the independent still reviewer only. Per J5707 ('Do not feed archive pixels into the generated result; references constrain geometry') it is NOT attached as an image input to Nano Banana 2; the literal prompt carries the accepted textual spec. No on-screen reuse is created by this row; any on-screen use stays with the existing J2659 credited composites."
+  },
+  "morton_globe_L0018234": {
+   "sha256": "0331f382afdcf30a3c03a7f0d0d24a31594e5b810f63eb627e6343920a5bb882",
+   "source": "Wellcome L0018234, photograph of a c.1945 replica of Morton's 1846 two-necked ether inhaler (not an 1846 original); SRC-26",
+   "rights": "Wellcome Collection / CC BY 4.0 (never credit Wood Library-Museum)",
+   "cache_path": "~/_desk/J5684/source_cache/images/morton_inhaler_L0018234.jpg",
+   "nas_copy": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J5712_bindings_v03/references/morton_inhaler_L0018234.jpg",
+   "use": "Geometry reference for the still author and reviewer only; NOT attached as an image input (J5707). Reference is a museum copy/replica, never to be described as an 1846 original."
+  },
+  "squire_L0057829": {
+   "sha256": "3adae8ba8aed9bd5175019a5058a6b943fc4b35ff661e85e1dbd7968b0cf0665",
+   "source": "Wellcome L0057829, copy of the Squire-type 1846 ether inhaler (not an 1846 original); SRC-26",
+   "rights": "Wellcome Collection / CC BY 4.0",
+   "canonical_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J2563_archive_sources_v09/P5_03a_squire_L0057829.jpg",
+   "canonical_sha256": "749ef816af10cd35a5e43b84fa179f3ab150dcbbb075dfb167e635a61dbc52a5",
+   "cache_path": "~/_desk/J5684/source_cache/images/squire_L0057829.jpg",
+   "nas_copy": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J5712_bindings_v03/references/squire_L0057829.jpg",
+   "use": "Geometry reference for the still author and reviewer only; NOT attached as an image input (J5707). Reference is a museum copy/replica, never to be described as an 1846 original."
+  },
+  "explorer": {
+   "repo_path": "01_Character/05_Generation-References/hos-explorer-reference-v01.jpg",
+   "sheet_path": "01_Character/01_Master-References/hos-explorer-character-sheet-v01.jpg",
+   "sha256": "24659dc1d761e9371de9411ca8b56cd5ad3e2587674a8cbdf66a3b84e451476d",
+   "rights": "Studio-owned channel character (locked sheet; CHANNEL_AUTHORITY.md rule 3)",
+   "use": "Identity reference ATTACHED as an image input to the P3:07a still call (CHARACTER_BIBLE.md 'Prompt attach'): studio-owned character, not archive pixels."
+  }
+ },
+ "continuity_order": [
+  {
+   "group": "wells",
+   "anchor_row": "P3:03a",
+   "siblings": [
+    "P3:03b",
+    "P3:04b"
+   ],
+   "extra": [
+    "riggs: P3:03a anchor for P3:03b"
+   ]
+  },
+  {
+   "group": "morton",
+   "anchor_row": "P3:05a",
+   "siblings": [
+    "P3:06a"
+   ],
+   "extra": [
+    "P3:06a accepted still then anchors Morton27 costume + globe for P3:06b"
+   ]
+  },
+  {
+   "group": "abbott",
+   "anchor_row": "P3:06b",
+   "siblings": [
+    "P3:07a",
+    "P3:08a",
+    "P3:08b"
+   ],
+   "extra": [
+    "P3:06b also takes the P3:06a accepted still (Morton27 + globe)",
+    "warren: P3:08a anchor for P3:08b",
+    "chair: P3:06b anchor for all Abbott rows"
+   ]
+  },
+  {
+   "group": "liston",
+   "anchor_row": "P4:09b",
+   "siblings": [
+    "P5:02a",
+    "P5:02b",
+    "P5:03b"
+   ],
+   "extra": [
+    "P4:09b anchors Liston + Squire apparatus + theatre",
+    "churchill/squire_student: P5:02a anchor for P5:02b"
+   ]
+  },
+  {
+   "group": "simpson",
+   "anchor_row": "P5:04b",
+   "siblings": [
+    "P5:05a",
+    "P5:05b"
+   ],
+   "extra": [
+    "keith_duncan: P5:05a anchor for P5:05b"
+   ]
+  },
+  {
+   "group": "globe",
+   "anchor_row": "P3:06a",
+   "siblings": [
+    "P4:05a"
+   ],
+   "extra": [
+    "P4:05a globe matches the accepted P3:06a globe"
+   ]
+  },
+  {
+   "group": "single",
+   "anchor_row": null,
+   "siblings": [
+    "P2:08a",
+    "P4:04a",
+    "P4:05b"
+   ],
+   "extra": [
+    "single-row characters: textual reconstruction only, no sibling chain"
+   ]
+  }
+ ],
+ "rows": [
+  {
+   "row_id": "P2:08a",
+   "v02_source_sha256": "5bf8c6da943bed5b8ab6ac6ee6d71f0be01f69784ad14ceab42004b543b4233b",
+   "v02_used_window_s": [
+    0.0,
+    7.6
+   ],
+   "v02_timeline_s": [
+    154.9,
+    162.5
+   ],
+   "j2659_window_unchanged": true,
+   "clear_air_applies": true,
+   "characters": [
+    "long",
+    "long_patient"
+   ],
+   "bound_reference_keys": [],
+   "image_inputs_at_still_call": [],
+   "textual_reconstruction_only": [
+    "long",
+    "long_patient"
+   ],
+   "continuity_group": "long",
+   "sibling_of_anchor_rows": [],
+   "gate_before_call": "none: this row is a group anchor; its still is reviewed before any sibling call",
+   "v02_prompt_sha256": "006490b660f0d5720e3fa84dd0fd284a0ec4941a67d8447ba6c6a1e81b7772f5",
+   "prompt_v03": "Stylised 3D animated historical scene, Pixar-meets-Arcane painterly lighting, rich period wood, brass and glass textures, no text, no letters, no numbers, no watermark, 16:9. 1842 rural Georgia office, country physician Crawford Long (26) holds a damp white towel over a seated young patient's nose and mouth; plain unlabelled amber bottle on the table. Crawford W. Long, textual reconstruction scope only: country physician aged 26 in 1842 rural Georgia (fact already accepted in v02 brief), dark hair, clean-shaven, plain dark frock coat, white collar, dark stock. No portrait is bound in the accepted cache and no archive hunt is opened: reconstruction, not a claimed likeness. Young male patient, fictional period reconstruction: early twenties, short brown hair, clean-shaven, white shirt, brown waistcoat, seated on a plain wooden chair. All paper, labels, books, bottles and documents blank and unlettered; any sourced wording is added in edit by J5662. Clear air: no smoke, steam, mist, vapour curls or visible gas anywhere (ether/chloroform depiction rule, J5684).",
+   "generate_in_this_job": false
+  },
+  {
+   "row_id": "P3:03a",
+   "v02_source_sha256": "8d4f00bf1d67785b70f4035fc8b4eaa9bd21aa07afa3ebf91ec40d007dad8f80",
+   "v02_used_window_s": [
+    0.0,
+    5.9
+   ],
+   "v02_timeline_s": [
+    184.6,
+    190.5
+   ],
+   "j2659_window_unchanged": true,
+   "clear_air_applies": true,
+   "characters": [
+    "wells",
+    "riggs"
+   ],
+   "bound_reference_keys": [
+    "wells"
+   ],
+   "image_inputs_at_still_call": [],
+   "textual_reconstruction_only": [
+    "riggs"
+   ],
+   "continuity_group": "wells",
+   "sibling_of_anchor_rows": [],
+   "gate_before_call": "none: this row is a group anchor; its still is reviewed before any sibling call",
+   "v02_prompt_sha256": "412876e5d129f2d12e5349eeef5472f87819cd9e140913f08bc630fcdb9e0a85",
+   "prompt_v03": "Stylised 3D animated historical scene, Pixar-meets-Arcane painterly lighting, rich period wood, brass and glass textures, no text, no letters, no numbers, no watermark, 16:9. Hartford dental office morning, Wells seated in a red plush dental chair with an oiled-silk gas bag on his lap; colleague John Riggs steps back holding forceps; nothing visible escaping from the bag. Horace Wells reconstruction (J5684 ruling 1; J5667 v02 §1): age 29-30, medium build, medium-length wavy dark-brown hair fuller over the ears, naturally high forehead, trim dark side-whiskers along the upper and mid cheeks, bare clean-shaven upper lip and chin (no moustache, no chin beard), narrow dark-set eyes, straight medium nose; formal 1840s dark frock coat kept ON (never shirtsleeves), dark waistcoat, high white shirt collar, dark cravat. Identical face, hair and costume in P3:03a, P3:03b and P3:04b. Posthumous-portrait basis: reconstruction, not verified likeness. Dr John M. Riggs, consistent fictional period reconstruction (no portrait in the accepted cache; not a claimed likeness): Hartford dentist in his early thirties, visibly distinct from Wells - darker short straight hair combed flat, clean-shaven, slightly heavier build, plain grey-brown frock coat, buff waistcoat, white collar, black stock; holds period dental forceps. Identical in P3:03a and P3:03b; never morphs into Wells. All paper, labels, books, bottles and documents blank and unlettered; any sourced wording is added in edit by J5662. Clear air: no smoke, steam, mist, vapour curls or visible gas anywhere (ether/chloroform depiction rule, J5684).",
+   "generate_in_this_job": false
+  },
+  {
+   "row_id": "P3:03b",
+   "v02_source_sha256": "1fd0713c91efa5cf8a5fac0b8dbf02e82e935d7bfdfb47588b4034781768a321",
+   "v02_used_window_s": [
+    0.0,
+    4.58
+   ],
+   "v02_timeline_s": [
+    190.5,
+    195.08
+   ],
+   "j2659_window_unchanged": true,
+   "clear_air_applies": false,
+   "characters": [
+    "wells",
+    "riggs"
+   ],
+   "bound_reference_keys": [
+    "wells"
+   ],
+   "image_inputs_at_still_call": [
+    "ACCEPTED_STILL:P3:03a"
+   ],
+   "textual_reconstruction_only": [
+    "riggs"
+   ],
+   "continuity_group": "wells",
+   "sibling_of_anchor_rows": [
+    "P3:03a"
+   ],
+   "gate_before_call": "STOP unless the NEW still for P3:03a is independently accepted and its sha256 is recorded here; attach that accepted still as the continuity image input. A rejected original plate or a rejected new still is never an anchor.",
+   "v02_prompt_sha256": "50f7d3441e35e967c6447db347ad2504f2aede589962a7294caedbefb6c69956",
+   "prompt_v03": "Stylised 3D animated historical scene, Pixar-meets-Arcane painterly lighting, rich period wood, brass and glass textures, no text, no letters, no numbers, no watermark, 16:9. Same Hartford office and red plush chair as P3:03a, Wells opens his eyes and touches his jaw in amazement, smiling at Riggs. Horace Wells reconstruction (J5684 ruling 1; J5667 v02 §1): age 29-30, medium build, medium-length wavy dark-brown hair fuller over the ears, naturally high forehead, trim dark side-whiskers along the upper and mid cheeks, bare clean-shaven upper lip and chin (no moustache, no chin beard), narrow dark-set eyes, straight medium nose; formal 1840s dark frock coat kept ON (never shirtsleeves), dark waistcoat, high white shirt collar, dark cravat. Identical face, hair and costume in P3:03a, P3:03b and P3:04b. Posthumous-portrait basis: reconstruction, not verified likeness. Dr John M. Riggs, consistent fictional period reconstruction (no portrait in the accepted cache; not a claimed likeness): Hartford dentist in his early thirties, visibly distinct from Wells - darker short straight hair combed flat, clean-shaven, slightly heavier build, plain grey-brown frock coat, buff waistcoat, white collar, black stock; holds period dental forceps. Identical in P3:03a and P3:03b; never morphs into Wells. All paper, labels, books, bottles and documents blank and unlettered; any sourced wording is added in edit by J5662.",
+   "generate_in_this_job": false
+  },
+  {
+   "row_id": "P3:04b",
+   "v02_source_sha256": "65d624096819c5bdd5420d501bf5489439682b6fc5a52a7161579209691820e2",
+   "v02_used_window_s": [
+    0.0,
+    7.96
+   ],
+   "v02_timeline_s": [
+    202.74,
+    210.7
+   ],
+   "j2659_window_unchanged": true,
+   "clear_air_applies": true,
+   "characters": [
+    "wells"
+   ],
+   "bound_reference_keys": [
+    "wells"
+   ],
+   "image_inputs_at_still_call": [
+    "ACCEPTED_STILL:P3:03a"
+   ],
+   "textual_reconstruction_only": [],
+   "continuity_group": "wells",
+   "sibling_of_anchor_rows": [
+    "P3:03a"
+   ],
+   "gate_before_call": "STOP unless the NEW still for P3:03a is independently accepted and its sha256 is recorded here; attach that accepted still as the continuity image input. A rejected original plate or a rejected new still is never an anchor.",
+   "v02_prompt_sha256": "e0a7496970b6898a04a975c362dd4e54ceabf349bd4b28caada5f31ce2b95935",
+   "prompt_v03": "Stylised 3D animated historical scene, Pixar-meets-Arcane painterly lighting, rich period wood, brass and glass textures, no text, no letters, no numbers, no watermark, 16:9. Steep wooden Boston gallery tiers, students lean over the brass rail jeering and waving blank notebooks; below, Wells lowers his head over his gas bag. Horace Wells reconstruction (J5684 ruling 1; J5667 v02 §1): age 29-30, medium build, medium-length wavy dark-brown hair fuller over the ears, naturally high forehead, trim dark side-whiskers along the upper and mid cheeks, bare clean-shaven upper lip and chin (no moustache, no chin beard), narrow dark-set eyes, straight medium nose; formal 1840s dark frock coat kept ON (never shirtsleeves), dark waistcoat, high white shirt collar, dark cravat. Identical face, hair and costume in P3:03a, P3:03b and P3:04b. Posthumous-portrait basis: reconstruction, not verified likeness. All paper, labels, books, bottles and documents blank and unlettered; any sourced wording is added in edit by J5662. Clear air: no smoke, steam, mist, vapour curls or visible gas anywhere (ether/chloroform depiction rule, J5684).",
+   "generate_in_this_job": false
+  },
+  {
+   "row_id": "P3:05a",
+   "v02_source_sha256": "3df70eaeaf5ba534359d749f5b00bf4a38fdf699c1a467bf5ddc3291bec18701",
+   "v02_used_window_s": [
+    0.0,
+    8.0
+   ],
+   "v02_timeline_s": [
+    210.7,
+    218.7
+   ],
+   "j2659_window_unchanged": true,
+   "clear_air_applies": false,
+   "characters": [
+    "morton25"
+   ],
+   "bound_reference_keys": [
+    "morton_M0010199"
+   ],
+   "image_inputs_at_still_call": [],
+   "textual_reconstruction_only": [],
+   "continuity_group": "morton",
+   "sibling_of_anchor_rows": [],
+   "gate_before_call": "none: this row is a group anchor; its still is reviewed before any sibling call",
+   "v02_prompt_sha256": "9c076c9dfd7173c12976209a7e034f2047f840fa60c02cc8496c25cef58a19a0",
+   "prompt_v03": "Stylised 3D animated historical scene, Pixar-meets-Arcane painterly lighting, rich period wood, brass and glass textures, no text, no letters, no numbers, no watermark, 16:9. Lower gallery row of the same Boston room, young Morton (25) stands watching with narrowed determined eyes, not laughing. W.T.G. Morton reconstruction anchored on Wellcome M0010199 (J5684 ruling 2; J5667 v02 §2): age 25, clean energetic posture, full dark wavy hair parted cleanly on his left and curling near the ears, BARE upper lip (no moustache), trim jawline/chin-strap beard framing lower cheeks and chin; formal 1840s dark frock coat, dark waistcoat, high white shirt collar, broad dark cravat/stock tied in a full bow. Exact 1845 facial hair remains FLAG: reconstruction, not verified likeness. All paper, labels, books, bottles and documents blank and unlettered; any sourced wording is added in edit by J5662.",
+   "generate_in_this_job": false
+  },
+  {
+   "row_id": "P3:06a",
+   "v02_source_sha256": "69786215cc7f18ad4af4f5387584711c13fbbbace769098e7e20b0c0797fa47d",
+   "v02_used_window_s": [
+    0.0,
+    5.21
+   ],
+   "v02_timeline_s": [
+    226.68,
+    231.89
+   ],
+   "j2659_window_unchanged": true,
+   "clear_air_applies": true,
+   "characters": [
+    "morton27"
+   ],
+   "bound_reference_keys": [
+    "morton_M0010199",
+    "morton_globe_L0018234"
+   ],
+   "image_inputs_at_still_call": [
+    "ACCEPTED_STILL:P3:05a"
+   ],
+   "textual_reconstruction_only": [],
+   "continuity_group": "morton",
+   "sibling_of_anchor_rows": [
+    "P3:05a"
+   ],
+   "gate_before_call": "STOP unless the NEW still for P3:05a is independently accepted and its sha256 is recorded here; attach that accepted still as the continuity image input. A rejected original plate or a rejected new still is never an anchor.",
+   "v02_prompt_sha256": "baf85a3cc1e1fcb50e3033cc043def2105a9c10b4cc40dd16dd39b1015df5876",
+   "prompt_v03": "Stylised 3D animated historical scene, Pixar-meets-Arcane painterly lighting, rich period wood, brass and glass textures, no text, no letters, no numbers, no watermark, 16:9. 16 Oct 1846 morning, Morton (27) hurries through double doors into the hospital operating dome cradling the two-necked glass ether globe in both hands; one continuous room, no table or stand overlapping his body. W.T.G. Morton reconstruction anchored on Wellcome M0010199 (J5684 ruling 2; J5667 v02 §2): age 27 on 16 Oct 1846, same face as the age-25 anchor two years older, full dark wavy hair parted cleanly on his left and curling near the ears, BARE upper lip (no moustache), trim jawline/chin-strap beard framing lower cheeks and chin; formal 1840s dark frock coat, dark waistcoat, high white shirt collar, broad dark cravat/stock tied in a full bow. Costume 100% identical across P3:06a and P3:06b (same day). Exact 1846 facial hair remains FLAG: reconstruction, not verified likeness. Morton's ether inhaler per Wellcome L0018234 geometry (c.1945 replica of the 1846 device; J5667 v02 SRC-26): a small hand-held clear glass globe with exactly TWO necks - an open/stoppered top air-inlet neck and a lateral neck with a dark valve collar and flanged glass mouthpiece - holding natural sea sponges damp with clear colourless liquid; no third neck, no long hose, no ring stand, nothing white or cloudy inside. All paper, labels, books, bottles and documents blank and unlettered; any sourced wording is added in edit by J5662. Clear air: no smoke, steam, mist, vapour curls or visible gas anywhere (ether/chloroform depiction rule, J5684).",
+   "generate_in_this_job": false
+  },
+  {
+   "row_id": "P3:06b",
+   "v02_source_sha256": "4d26e56028633c78b124cd82755e3b83c1a9e33a0e6c795be792d7618db68a46",
+   "v02_used_window_s": [
+    0.0,
+    7.08
+   ],
+   "v02_timeline_s": [
+    231.89,
+    238.97
+   ],
+   "j2659_window_unchanged": true,
+   "clear_air_applies": true,
+   "characters": [
+    "morton27",
+    "abbott"
+   ],
+   "bound_reference_keys": [
+    "morton_M0010199",
+    "morton_globe_L0018234"
+   ],
+   "image_inputs_at_still_call": [
+    "ACCEPTED_STILL:P3:06a"
+   ],
+   "textual_reconstruction_only": [
+    "abbott"
+   ],
+   "continuity_group": "morton+abbott",
+   "sibling_of_anchor_rows": [
+    "P3:06a"
+   ],
+   "gate_before_call": "STOP unless the NEW still for P3:06a is independently accepted and its sha256 is recorded here; attach that accepted still as the continuity image input. A rejected original plate or a rejected new still is never an anchor.",
+   "v02_prompt_sha256": "38d12da12e16d14d73b33d9e3ab6d6e774b6e8dc5e5eb1b75e8ca5f3403b2d7d",
+   "prompt_v03": "Stylised 3D animated historical scene, Pixar-meets-Arcane painterly lighting, rich period wood, brass and glass textures, no text, no letters, no numbers, no watermark, 16:9. Abbott seated upright in the operating chair, collar open at the left neck; Morton holds the same two-necked globe and places its lateral valved glass mouthpiece to Abbott's lips. W.T.G. Morton reconstruction anchored on Wellcome M0010199 (J5684 ruling 2; J5667 v02 §2): age 27 on 16 Oct 1846, same face as the age-25 anchor two years older, full dark wavy hair parted cleanly on his left and curling near the ears, BARE upper lip (no moustache), trim jawline/chin-strap beard framing lower cheeks and chin; formal 1840s dark frock coat, dark waistcoat, high white shirt collar, broad dark cravat/stock tied in a full bow. Costume 100% identical across P3:06a and P3:06b (same day). Exact 1846 facial hair remains FLAG: reconstruction, not verified likeness. Edward Gilbert Abbott, consistent adult fictional reconstruction (J5684 ruling 3; J5667 v02 §3): lean 21-year-old working-class Boston printer with clearly adult proportions, never juvenile or childlike; medium-length natural messy brown hair, clean-shaven; plain open-collared pale off-white linen shirt unbuttoned to expose the LEFT side of the neck beneath the lower jaw, no coat or jacket, dark period trousers; seated UPRIGHT in the same 1840s red-upholstered wooden operating chair across P3:06b, P3:07a, P3:08a and P3:08b. Never a child, recliner or bed. Face, hair and upholstery colour are reconstruction choices, not a verified portrait. Morton's ether inhaler per Wellcome L0018234 geometry (c.1945 replica of the 1846 device; J5667 v02 SRC-26): a small hand-held clear glass globe with exactly TWO necks - an open/stoppered top air-inlet neck and a lateral neck with a dark valve collar and flanged glass mouthpiece - holding natural sea sponges damp with clear colourless liquid; no third neck, no long hose, no ring stand, nothing white or cloudy inside. All paper, labels, books, bottles and documents blank and unlettered; any sourced wording is added in edit by J5662. Clear air: no smoke, steam, mist, vapour curls or visible gas anywhere (ether/chloroform depiction rule, J5684).",
+   "generate_in_this_job": false
+  },
+  {
+   "row_id": "P3:07a",
+   "v02_source_sha256": "444af052e90289f050d899b157779bd52a0332181bfb7a41f9fd0a90787e0400",
+   "v02_used_window_s": [
+    0.0,
+    5.11
+   ],
+   "v02_timeline_s": [
+    238.97,
+    244.08
+   ],
+   "j2659_window_unchanged": true,
+   "clear_air_applies": true,
+   "characters": [
+    "explorer",
+    "abbott"
+   ],
+   "bound_reference_keys": [
+    "explorer"
+   ],
+   "image_inputs_at_still_call": [
+    "explorer",
+    "ACCEPTED_STILL:P3:06b"
+   ],
+   "textual_reconstruction_only": [
+    "abbott"
+   ],
+   "continuity_group": "abbott",
+   "sibling_of_anchor_rows": [
+    "P3:06b"
+   ],
+   "gate_before_call": "STOP unless the NEW still for P3:06b is independently accepted and its sha256 is recorded here; attach that accepted still as the continuity image input. A rejected original plate or a rejected new still is never an anchor.",
+   "v02_prompt_sha256": "1e4fb658ccf305a79e9a34d972167635d40a54f7332e02edb26307fda7fd71e0",
+   "prompt_v03": "Stylised 3D animated historical scene, Pixar-meets-Arcane painterly lighting, rich period wood, brass and glass textures, no text, no letters, no numbers, no watermark, 16:9. Front-row gallery rail of the Ether Dome: the Explorer leans on the rail watching adult Abbott's hand relax on the chair armrest below as he sleeps; the Explorer lowers his open brass pocket watch (blank dial, no numerals). The Explorer, HOS channel side character on model (CHARACTER_BIBLE.md 'Look (lock)'; attach hos-explorer-reference-v01.jpg as identity): young boy, messy wavy brown hair, large expressive eyes, round thin gold wire-rim glasses, teal-blue long overcoat with gold atom pin on the lapel, tan waistcoat, white shirt, dark brown floppy bow tie, brown trousers rolled at the cuffs, cream socks, sturdy brown lace-up boots, brown leather satchel with brass compass on the strap. Single Explorer, side character, silent picture; reject off-model (wrong coat colour, no glasses, adult redesign, Orbit robot). Edward Gilbert Abbott, consistent adult fictional reconstruction (J5684 ruling 3; J5667 v02 §3): lean 21-year-old working-class Boston printer with clearly adult proportions, never juvenile or childlike; medium-length natural messy brown hair, clean-shaven; plain open-collared pale off-white linen shirt unbuttoned to expose the LEFT side of the neck beneath the lower jaw, no coat or jacket, dark period trousers; seated UPRIGHT in the same 1840s red-upholstered wooden operating chair across P3:06b, P3:07a, P3:08a and P3:08b. Never a child, recliner or bed. Face, hair and upholstery colour are reconstruction choices, not a verified portrait. All paper, labels, books, bottles and documents blank and unlettered; any sourced wording is added in edit by J5662. Clear air: no smoke, steam, mist, vapour curls or visible gas anywhere (ether/chloroform depiction rule, J5684).",
+   "generate_in_this_job": false
+  },
+  {
+   "row_id": "P3:08a",
+   "v02_source_sha256": "91d9e0062436b151c5624b5bba79d8dc1af5e013a3dcc15cc23cf7baa3d40549",
+   "v02_used_window_s": [
+    0.0,
+    6.78
+   ],
+   "v02_timeline_s": [
+    244.08,
+    250.86
+   ],
+   "j2659_window_unchanged": true,
+   "clear_air_applies": false,
+   "characters": [
+    "abbott",
+    "warren"
+   ],
+   "bound_reference_keys": [
+    "warren_1855"
+   ],
+   "image_inputs_at_still_call": [
+    "ACCEPTED_STILL:P3:06b"
+   ],
+   "textual_reconstruction_only": [
+    "abbott"
+   ],
+   "continuity_group": "abbott",
+   "sibling_of_anchor_rows": [
+    "P3:06b"
+   ],
+   "gate_before_call": "STOP unless the NEW still for P3:06b is independently accepted and its sha256 is recorded here; attach that accepted still as the continuity image input. A rejected original plate or a rejected new still is never an anchor.",
+   "v02_prompt_sha256": "b9ac9569c5096d9ed114a2ca7e029b48527a5a2b01014eac5ca86e1e5bb401db",
+   "prompt_v03": "Stylised 3D animated historical scene, Pixar-meets-Arcane painterly lighting, rich period wood, brass and glass textures, no text, no letters, no numbers, no watermark, 16:9. Warren leans over adult Abbott seated upright, working at the left side of the neck beneath the jaw in complete silence; gallery watches. Edward Gilbert Abbott, consistent adult fictional reconstruction (J5684 ruling 3; J5667 v02 §3): lean 21-year-old working-class Boston printer with clearly adult proportions, never juvenile or childlike; medium-length natural messy brown hair, clean-shaven; plain open-collared pale off-white linen shirt unbuttoned to expose the LEFT side of the neck beneath the lower jaw, no coat or jacket, dark period trousers; seated UPRIGHT in the same 1840s red-upholstered wooden operating chair across P3:06b, P3:07a, P3:08a and P3:08b. Never a child, recliner or bed. Face, hair and upholstery colour are reconstruction choices, not a verified portrait. John Collins Warren (J5667 v02 P3:08a finding; reference warren_1855.jpg, c.1855 daguerreotype, inspected): age 68 on 16 Oct 1846, elderly gaunt clean-shaven senior surgeon, thin straight grey-white hair across a high forehead, high white collar, dark cravat, dark frock coat (no white coat, no apron over modern dress). The c.1855 image is ~9 years later; exact 1846 appearance is an age-adjusted reconstruction. All paper, labels, books, bottles and documents blank and unlettered; any sourced wording is added in edit by J5662.",
+   "generate_in_this_job": false
+  },
+  {
+   "row_id": "P3:08b",
+   "v02_source_sha256": "266c67e073d69c3bfb35e4d108d3dccb99c5c438304cf62d5bb5449cbc6f0c19",
+   "v02_used_window_s": [
+    0.0,
+    7.64
+   ],
+   "v02_timeline_s": [
+    250.86,
+    258.5
+   ],
+   "j2659_window_unchanged": true,
+   "clear_air_applies": false,
+   "characters": [
+    "abbott",
+    "warren"
+   ],
+   "bound_reference_keys": [
+    "warren_1855"
+   ],
+   "image_inputs_at_still_call": [
+    "ACCEPTED_STILL:P3:06b",
+    "ACCEPTED_STILL:P3:08a"
+   ],
+   "textual_reconstruction_only": [
+    "abbott"
+   ],
+   "continuity_group": "abbott",
+   "sibling_of_anchor_rows": [
+    "P3:06b",
+    "P3:08a"
+   ],
+   "gate_before_call": "STOP unless the NEW still for P3:06b, P3:08a is independently accepted and its sha256 is recorded here; attach that accepted still as the continuity image input. A rejected original plate or a rejected new still is never an anchor.",
+   "v02_prompt_sha256": "977bc23e10105e1067240f4b0a428dd87750577bc82c347d76202fae6f6018f6",
+   "prompt_v03": "Stylised 3D animated historical scene, Pixar-meets-Arcane painterly lighting, rich period wood, brass and glass textures, no text, no letters, no numbers, no watermark, 16:9. Warren straightens beside calm waking Abbott (same upright chair, small neat white linen dressing at the left neck under the jaw) and speaks to the tiers under the dome; period frock coats only, no white coats, no stethoscopes, no modern tubing. Edward Gilbert Abbott, consistent adult fictional reconstruction (J5684 ruling 3; J5667 v02 §3): lean 21-year-old working-class Boston printer with clearly adult proportions, never juvenile or childlike; medium-length natural messy brown hair, clean-shaven; plain open-collared pale off-white linen shirt unbuttoned to expose the LEFT side of the neck beneath the lower jaw, no coat or jacket, dark period trousers; seated UPRIGHT in the same 1840s red-upholstered wooden operating chair across P3:06b, P3:07a, P3:08a and P3:08b. Never a child, recliner or bed. Face, hair and upholstery colour are reconstruction choices, not a verified portrait. John Collins Warren (J5667 v02 P3:08a finding; reference warren_1855.jpg, c.1855 daguerreotype, inspected): age 68 on 16 Oct 1846, elderly gaunt clean-shaven senior surgeon, thin straight grey-white hair across a high forehead, high white collar, dark cravat, dark frock coat (no white coat, no apron over modern dress). The c.1855 image is ~9 years later; exact 1846 appearance is an age-adjusted reconstruction. All paper, labels, books, bottles and documents blank and unlettered; any sourced wording is added in edit by J5662.",
+   "generate_in_this_job": false
+  },
+  {
+   "row_id": "P4:04a",
+   "v02_source_sha256": "e2ea0a623349e37e5cf546c7ec85ea67c732f2e5eb1affd163dc6cfaab6ee76b",
+   "v02_used_window_s": [
+    0.0,
+    7.3
+   ],
+   "v02_timeline_s": [
+    297.5,
+    304.8
+   ],
+   "j2659_window_unchanged": true,
+   "clear_air_applies": false,
+   "characters": [
+    "holmes"
+   ],
+   "bound_reference_keys": [],
+   "image_inputs_at_still_call": [],
+   "textual_reconstruction_only": [
+    "holmes"
+   ],
+   "continuity_group": "holmes",
+   "sibling_of_anchor_rows": [],
+   "gate_before_call": "none: this row is a group anchor; its still is reviewed before any sibling call",
+   "v02_prompt_sha256": "0230cb53252b24bcfa248cb1f99268b7a0cca9222501221459fd7ed01919023d",
+   "prompt_v03": "Stylised 3D animated historical scene, Pixar-meets-Arcane painterly lighting, rich period wood, brass and glass textures, no text, no letters, no numbers, no watermark, 16:9. Book-lined Boston study, 37-year-old Holmes dips a steel nib and writes on blank cream paper by window light (nib touches, no legible marks). Oliver Wendell Holmes Sr., textual reconstruction scope only (facts as in v02 brief: age 37 in Nov 1846, Boston study): slight build, clean-shaven face with dark sideburns, dark hair, dark frock coat, white collar, dark cravat. No portrait is bound in the accepted cache and no archive hunt is opened: reconstruction, not a claimed likeness. All paper, labels, books, bottles and documents blank and unlettered; any sourced wording is added in edit by J5662.",
+   "generate_in_this_job": false
+  },
+  {
+   "row_id": "P4:05a",
+   "v02_source_sha256": "300604462961774bb585c5f93318a268992d1bea7fcd75e19ac1c4aaedc8b1cd",
+   "v02_used_window_s": [
+    0.0,
+    5.0
+   ],
+   "v02_timeline_s": [
+    314.5,
+    319.5
+   ],
+   "j2659_window_unchanged": true,
+   "clear_air_applies": false,
+   "characters": [],
+   "bound_reference_keys": [
+    "morton_globe_L0018234"
+   ],
+   "image_inputs_at_still_call": [
+    "ACCEPTED_STILL:P3:06a"
+   ],
+   "textual_reconstruction_only": [],
+   "continuity_group": "globe",
+   "sibling_of_anchor_rows": [
+    "P3:06a"
+   ],
+   "gate_before_call": "STOP unless the NEW still for P3:06a is independently accepted and its sha256 is recorded here; attach that accepted still as the continuity image input. A rejected original plate or a rejected new still is never an anchor.",
+   "v02_prompt_sha256": "8fa7153347c40247affdb011b20f82f1b671a69446d95a0543a9812b86ac7a0d",
+   "prompt_v03": "Stylised 3D animated historical scene, Pixar-meets-Arcane painterly lighting, rich period wood, brass and glass textures, no text, no letters, no numbers, no watermark, 16:9. Daylight marble table, blank pamphlets and sealed blank petitions pile beside the two-necked glass globe as a gloved hand slams down a blank sheet; one single continuous composition with no change of shot. Morton's ether inhaler per Wellcome L0018234 geometry (c.1945 replica of the 1846 device; J5667 v02 SRC-26): a small hand-held clear glass globe with exactly TWO necks - an open/stoppered top air-inlet neck and a lateral neck with a dark valve collar and flanged glass mouthpiece - holding natural sea sponges damp with clear colourless liquid; no third neck, no long hose, no ring stand, nothing white or cloudy inside. All paper, labels, books, bottles and documents blank and unlettered; any sourced wording is added in edit by J5662.",
+   "generate_in_this_job": false
+  },
+  {
+   "row_id": "P4:05b",
+   "v02_source_sha256": "3cf3bf2801e431d3145238564507b6cbe8373025f75fabd5b5e0692c7d5417de",
+   "v02_used_window_s": [
+    0.0,
+    7.44
+   ],
+   "v02_timeline_s": [
+    319.5,
+    326.94
+   ],
+   "j2659_window_unchanged": true,
+   "clear_air_applies": false,
+   "characters": [
+    "jackson"
+   ],
+   "bound_reference_keys": [],
+   "image_inputs_at_still_call": [],
+   "textual_reconstruction_only": [
+    "jackson"
+   ],
+   "continuity_group": "jackson",
+   "sibling_of_anchor_rows": [],
+   "gate_before_call": "none: this row is a group anchor; its still is reviewed before any sibling call",
+   "v02_prompt_sha256": "cd732bdb99847b414661223bb14b09c11306cf780072651f281d175f968e8669",
+   "prompt_v03": "Stylised 3D animated historical scene, Pixar-meets-Arcane painterly lighting, rich period wood, brass and glass textures, no text, no letters, no numbers, no watermark, 16:9. Boston mineral-lined laboratory, Charles Jackson (41) points insistently at a blank open notebook beside a plain unlabelled bottle. Charles T. Jackson, textual reconstruction scope only (facts as in v02 brief: age 41, Boston mineral-lined laboratory): wire-rimmed spectacles, dark receding hair, clean-shaven, dark frock coat, dark waistcoat, white collar. No portrait is bound in the accepted cache and no archive hunt is opened: reconstruction, not a claimed likeness. All paper, labels, books, bottles and documents blank and unlettered; any sourced wording is added in edit by J5662.",
+   "generate_in_this_job": false
+  },
+  {
+   "row_id": "P4:09b",
+   "v02_source_sha256": "b93fc94e4635526f87d49945e1c715c047153b50b20d6325fd5431356c21171b",
+   "v02_used_window_s": [
+    0.0,
+    6.06
+   ],
+   "v02_timeline_s": [
+    360.2,
+    366.26
+   ],
+   "j2659_window_unchanged": true,
+   "clear_air_applies": true,
+   "characters": [
+    "liston"
+   ],
+   "bound_reference_keys": [
+    "liston_L0012831",
+    "squire_L0057829"
+   ],
+   "image_inputs_at_still_call": [],
+   "textual_reconstruction_only": [],
+   "continuity_group": "liston",
+   "sibling_of_anchor_rows": [],
+   "gate_before_call": "none: this row is a group anchor; its still is reviewed before any sibling call",
+   "v02_prompt_sha256": "48e0e0cd2bb6f7dab4e1a92858127435a3360e7cb30535ce339c765ac40ac9f5",
+   "prompt_v03": "Stylised 3D animated historical scene, Pixar-meets-Arcane painterly lighting, rich period wood, brass and glass textures, no text, no letters, no numbers, no watermark, 16:9. Pale winter daylight in a wooden London operating theatre, Dec 1846; the Squire-type inhaler stands ready on a small table by the operating table while Liston looks on. Robert Liston (J5667 v02 §4, accepted with 6-year age adjustment; anchor Wellcome L0012831): age 52, tall and broad-shouldered commanding surgeon, high receding/balding domed forehead with dark-to-lightly-greying wavy hair curling around the temples and sides above the ears, trim dark-greying side-whiskers along the cheeks, bare clean-shaven upper lip and chin; formal 1840s dark double-breasted frock coat with wide lapels kept ON (never shirtsleeves), dark waistcoat, high white shirt collar, dark cravat/stock. Identical across P4:09b, P5:02a, P5:02b and P5:03b. Degree of greying is a reconstruction choice. Squire-type ether inhaler per Wellcome L0057829 geometry (museum copy of the 1846 type): a pear-shaped glass upper chamber visibly packed with pale natural sponge, a brass cap with a small brass side tap, seated on a wide conical glass flask, a black flexible rubber tube running from the chamber to a dark wooden mouthpiece. The sponge is physically present; the glass and air are clear - no white cloud, vapour or mist inside or around the vessel. No spherical globe, no brass circulating loop, no cylindrical jar, no glass face cup. All paper, labels, books, bottles and documents blank and unlettered; any sourced wording is added in edit by J5662. Clear air: no smoke, steam, mist, vapour curls or visible gas anywhere (ether/chloroform depiction rule, J5684).",
+   "generate_in_this_job": false
+  },
+  {
+   "row_id": "P5:02a",
+   "v02_source_sha256": "991bb28bceef6aaadfea743b7bc184ad9828dfabfdc80a8cdaa2c052b3c047c9",
+   "v02_used_window_s": [
+    0.0,
+    3.77
+   ],
+   "v02_timeline_s": [
+    371.03,
+    374.8
+   ],
+   "j2659_window_unchanged": true,
+   "clear_air_applies": true,
+   "characters": [
+    "liston",
+    "squire_student",
+    "churchill"
+   ],
+   "bound_reference_keys": [
+    "liston_L0012831",
+    "squire_L0057829"
+   ],
+   "image_inputs_at_still_call": [
+    "ACCEPTED_STILL:P4:09b"
+   ],
+   "textual_reconstruction_only": [
+    "squire_student",
+    "churchill"
+   ],
+   "continuity_group": "liston",
+   "sibling_of_anchor_rows": [
+    "P4:09b"
+   ],
+   "gate_before_call": "STOP unless the NEW still for P4:09b is independently accepted and its sha256 is recorded here; attach that accepted still as the continuity image input. A rejected original plate or a rejected new still is never an anchor.",
+   "v02_prompt_sha256": "19b0d27195c4e08355d54cf47c6010179ba06ac4c283a75af02730437db4b6b8",
+   "prompt_v03": "Stylised 3D animated historical scene, Pixar-meets-Arcane painterly lighting, rich period wood, brass and glass textures, no text, no letters, no numbers, no watermark, 16:9. Packed London theatre 21 Dec 1846; Liston (52) stands beside the patient Frederick Churchill (36) lying on the wooden operating table while medical student William Squire holds the dark wooden mouthpiece on its black tube to the patient's face; the Squire-type inhaler stands on the side table. Robert Liston (J5667 v02 §4, accepted with 6-year age adjustment; anchor Wellcome L0012831): age 52, tall and broad-shouldered commanding surgeon, high receding/balding domed forehead with dark-to-lightly-greying wavy hair curling around the temples and sides above the ears, trim dark-greying side-whiskers along the cheeks, bare clean-shaven upper lip and chin; formal 1840s dark double-breasted frock coat with wide lapels kept ON (never shirtsleeves), dark waistcoat, high white shirt collar, dark cravat/stock. Identical across P4:09b, P5:02a, P5:02b and P5:03b. Degree of greying is a reconstruction choice. William Squire, medical student, consistent fictional period reconstruction (no portrait in the accepted cache; not a claimed likeness): slim young man about 21, short light-brown hair, clean-shaven, plain dark frock coat, white collar, dark stock; visibly distinct from Liston. Frederick Churchill, patient, consistent fictional adult reconstruction (J5667 v02 §4 supporting continuity; no verified portrait): 36-year-old butler, medium build, short dark hair, clean-shaven, plain white linen shirt, lying on the same wooden operating table; identical in P5:02a and P5:02b. Squire-type ether inhaler per Wellcome L0057829 geometry (museum copy of the 1846 type): a pear-shaped glass upper chamber visibly packed with pale natural sponge, a brass cap with a small brass side tap, seated on a wide conical glass flask, a black flexible rubber tube running from the chamber to a dark wooden mouthpiece. The sponge is physically present; the glass and air are clear - no white cloud, vapour or mist inside or around the vessel. No spherical globe, no brass circulating loop, no cylindrical jar, no glass face cup. All paper, labels, books, bottles and documents blank and unlettered; any sourced wording is added in edit by J5662. Clear air: no smoke, steam, mist, vapour curls or visible gas anywhere (ether/chloroform depiction rule, J5684).",
+   "generate_in_this_job": false
+  },
+  {
+   "row_id": "P5:02b",
+   "v02_source_sha256": "380459aa0c55c801363627d38e45703e178c66bc9f1a05f39d980f477e58f32a",
+   "v02_used_window_s": [
+    0.0,
+    5.04
+   ],
+   "v02_timeline_s": [
+    374.8,
+    379.84
+   ],
+   "j2659_window_unchanged": true,
+   "clear_air_applies": true,
+   "characters": [
+    "liston",
+    "churchill"
+   ],
+   "bound_reference_keys": [
+    "liston_L0012831",
+    "squire_L0057829"
+   ],
+   "image_inputs_at_still_call": [
+    "ACCEPTED_STILL:P4:09b",
+    "ACCEPTED_STILL:P5:02a"
+   ],
+   "textual_reconstruction_only": [
+    "churchill"
+   ],
+   "continuity_group": "liston",
+   "sibling_of_anchor_rows": [
+    "P4:09b",
+    "P5:02a"
+   ],
+   "gate_before_call": "STOP unless the NEW still for P4:09b, P5:02a is independently accepted and its sha256 is recorded here; attach that accepted still as the continuity image input. A rejected original plate or a rejected new still is never an anchor.",
+   "v02_prompt_sha256": "7315f88ca1defe16ddc52cd1b0f591e5dddd28ba9abef81564f78d3554eb3d42",
+   "prompt_v03": "Stylised 3D animated historical scene, Pixar-meets-Arcane painterly lighting, rich period wood, brass and glass textures, no text, no letters, no numbers, no watermark, 16:9. Same London table: the patient lies relaxed, the wooden mouthpiece lifted away, and he opens his eyes calmly toward Liston; the same Squire-type inhaler on the side table. Robert Liston (J5667 v02 §4, accepted with 6-year age adjustment; anchor Wellcome L0012831): age 52, tall and broad-shouldered commanding surgeon, high receding/balding domed forehead with dark-to-lightly-greying wavy hair curling around the temples and sides above the ears, trim dark-greying side-whiskers along the cheeks, bare clean-shaven upper lip and chin; formal 1840s dark double-breasted frock coat with wide lapels kept ON (never shirtsleeves), dark waistcoat, high white shirt collar, dark cravat/stock. Identical across P4:09b, P5:02a, P5:02b and P5:03b. Degree of greying is a reconstruction choice. Frederick Churchill, patient, consistent fictional adult reconstruction (J5667 v02 §4 supporting continuity; no verified portrait): 36-year-old butler, medium build, short dark hair, clean-shaven, plain white linen shirt, lying on the same wooden operating table; identical in P5:02a and P5:02b. Squire-type ether inhaler per Wellcome L0057829 geometry (museum copy of the 1846 type): a pear-shaped glass upper chamber visibly packed with pale natural sponge, a brass cap with a small brass side tap, seated on a wide conical glass flask, a black flexible rubber tube running from the chamber to a dark wooden mouthpiece. The sponge is physically present; the glass and air are clear - no white cloud, vapour or mist inside or around the vessel. No spherical globe, no brass circulating loop, no cylindrical jar, no glass face cup. All paper, labels, books, bottles and documents blank and unlettered; any sourced wording is added in edit by J5662. Clear air: no smoke, steam, mist, vapour curls or visible gas anywhere (ether/chloroform depiction rule, J5684).",
+   "generate_in_this_job": false
+  },
+  {
+   "row_id": "P5:03b",
+   "v02_source_sha256": "1c0bdf87c249e6fcf2d162ba213904dbac5674825276a847fb86ef498ef39f6a",
+   "v02_used_window_s": [
+    0.0,
+    7.4
+   ],
+   "v02_timeline_s": [
+    387.8,
+    395.2
+   ],
+   "j2659_window_unchanged": true,
+   "clear_air_applies": false,
+   "characters": [
+    "liston"
+   ],
+   "bound_reference_keys": [
+    "liston_L0012831",
+    "squire_L0057829"
+   ],
+   "image_inputs_at_still_call": [
+    "ACCEPTED_STILL:P4:09b"
+   ],
+   "textual_reconstruction_only": [],
+   "continuity_group": "liston",
+   "sibling_of_anchor_rows": [
+    "P4:09b"
+   ],
+   "gate_before_call": "STOP unless the NEW still for P4:09b is independently accepted and its sha256 is recorded here; attach that accepted still as the continuity image input. A rejected original plate or a rejected new still is never an anchor.",
+   "v02_prompt_sha256": "32f105db4bf890d06fd15a6da5e99af9a850d2f6e30ec1575aa17e59805bcb5b",
+   "prompt_v03": "Stylised 3D animated historical scene, Pixar-meets-Arcane painterly lighting, rich period wood, brass and glass textures, no text, no letters, no numbers, no watermark, 16:9. Liston gestures toward the Squire-type inhaler on its side table and addresses the packed London tiers. Robert Liston (J5667 v02 §4, accepted with 6-year age adjustment; anchor Wellcome L0012831): age 52, tall and broad-shouldered commanding surgeon, high receding/balding domed forehead with dark-to-lightly-greying wavy hair curling around the temples and sides above the ears, trim dark-greying side-whiskers along the cheeks, bare clean-shaven upper lip and chin; formal 1840s dark double-breasted frock coat with wide lapels kept ON (never shirtsleeves), dark waistcoat, high white shirt collar, dark cravat/stock. Identical across P4:09b, P5:02a, P5:02b and P5:03b. Degree of greying is a reconstruction choice. Squire-type ether inhaler per Wellcome L0057829 geometry (museum copy of the 1846 type): a pear-shaped glass upper chamber visibly packed with pale natural sponge, a brass cap with a small brass side tap, seated on a wide conical glass flask, a black flexible rubber tube running from the chamber to a dark wooden mouthpiece. The sponge is physically present; the glass and air are clear - no white cloud, vapour or mist inside or around the vessel. No spherical globe, no brass circulating loop, no cylindrical jar, no glass face cup. All paper, labels, books, bottles and documents blank and unlettered; any sourced wording is added in edit by J5662.",
+   "generate_in_this_job": false
+  },
+  {
+   "row_id": "P5:04b",
+   "v02_source_sha256": "9fadb98ab5a19d742fa87ba479178c366fc235e7a3b10cfc8e33346c4f43c906",
+   "v02_used_window_s": [
+    0.0,
+    7.54
+   ],
+   "v02_timeline_s": [
+    401.96,
+    409.5
+   ],
+   "j2659_window_unchanged": true,
+   "clear_air_applies": true,
+   "characters": [
+    "simpson"
+   ],
+   "bound_reference_keys": [
+    "simpson"
+   ],
+   "image_inputs_at_still_call": [],
+   "textual_reconstruction_only": [],
+   "continuity_group": "simpson",
+   "sibling_of_anchor_rows": [],
+   "gate_before_call": "none: this row is a group anchor; its still is reviewed before any sibling call",
+   "v02_prompt_sha256": "8f34ce0be9b17df4a3f03f97d74d3e2ac86f8cf66f8f7454b3b984c0f4516985",
+   "prompt_v03": "Stylised 3D animated historical scene, Pixar-meets-Arcane painterly lighting, rich period wood, brass and glass textures, no text, no letters, no numbers, no watermark, 16:9. Evening Edinburgh townhouse dining room, 52 Queen Street, Nov 1847, Simpson (36) holds up a small cut-glass bottle of clear liquid toward the lamp-lit room (lamp glow allowed; no flame smoke). James Young Simpson (J5684 ruling 6; J5667 v02 §5, age-adjusted from the c.1860 Moffat photograph): age 36, broad-shouldered Scottish physician, slightly leaner and less grey than at 49, broad forehead, thick full wavy DARK hair to collar/nape length, moderate dark side-whiskers along the cheeks and jaw sides (never clean-shaven cheeks), bare upper lip and bare chin centre; formal 1847 dark frock coat, dark waistcoat, crisp white collar and white cravat; warm evening lamp-lit interior. Identical across P5:04b, P5:05a and P5:05b. Whisker fullness, hair colour and build remain FLAG reconstruction choices. All paper, labels, books, bottles and documents blank and unlettered; any sourced wording is added in edit by J5662. Clear air: no smoke, steam, mist, vapour curls or visible gas anywhere (ether/chloroform depiction rule, J5684).",
+   "generate_in_this_job": false
+  },
+  {
+   "row_id": "P5:05a",
+   "v02_source_sha256": "a850131ae7ced1ac2b2be39cd0d01853e300d1c0e4abf090160463f7772517c9",
+   "v02_used_window_s": [
+    0.0,
+    5.98
+   ],
+   "v02_timeline_s": [
+    409.5,
+    415.48
+   ],
+   "j2659_window_unchanged": true,
+   "clear_air_applies": true,
+   "characters": [
+    "simpson",
+    "keith_duncan"
+   ],
+   "bound_reference_keys": [
+    "simpson"
+   ],
+   "image_inputs_at_still_call": [
+    "ACCEPTED_STILL:P5:04b"
+   ],
+   "textual_reconstruction_only": [
+    "keith_duncan"
+   ],
+   "continuity_group": "simpson",
+   "sibling_of_anchor_rows": [
+    "P5:04b"
+   ],
+   "gate_before_call": "STOP unless the NEW still for P5:04b is independently accepted and its sha256 is recorded here; attach that accepted still as the continuity image input. A rejected original plate or a rejected new still is never an anchor.",
+   "v02_prompt_sha256": "362001ddd155760595cc546f8c578c81e2dfbd52e348cb57d6b661996f5a1ca4",
+   "prompt_v03": "Stylised 3D animated historical scene, Pixar-meets-Arcane painterly lighting, rich period wood, brass and glass textures, no text, no letters, no numbers, no watermark, 16:9. Same dining room, Simpson and his two young assistants Keith and Duncan lean over small glass tumblers at the dining table, sniffing; nothing visible rising. James Young Simpson (J5684 ruling 6; J5667 v02 §5, age-adjusted from the c.1860 Moffat photograph): age 36, broad-shouldered Scottish physician, slightly leaner and less grey than at 49, broad forehead, thick full wavy DARK hair to collar/nape length, moderate dark side-whiskers along the cheeks and jaw sides (never clean-shaven cheeks), bare upper lip and bare chin centre; formal 1847 dark frock coat, dark waistcoat, crisp white collar and white cravat; warm evening lamp-lit interior. Identical across P5:04b, P5:05a and P5:05b. Whisker fullness, hair colour and build remain FLAG reconstruction choices. Drs George Keith and James Matthews Duncan, Simpson's two younger assistants (J5667 v02 §5 supporting continuity), consistent fictional reconstructions, not claimed likenesses: KEITH - late twenties, short straight mid-brown hair, clean-shaven, dark-green-black frock coat, grey waistcoat, white collar, black cravat; DUNCAN - early twenties, slight build, curly dark-auburn hair, clean-shaven, dark navy frock coat, black waistcoat, white collar, black cravat. Both clearly distinct from Simpson and from each other; faces, hair and coats 100% identical between P5:05a and P5:05b. All paper, labels, books, bottles and documents blank and unlettered; any sourced wording is added in edit by J5662. Clear air: no smoke, steam, mist, vapour curls or visible gas anywhere (ether/chloroform depiction rule, J5684).",
+   "generate_in_this_job": false
+  },
+  {
+   "row_id": "P5:05b",
+   "v02_source_sha256": "ff6339b359a39c25497acc0b5004584808f570c44d7625733d99c2254de0b0da",
+   "v02_used_window_s": [
+    0.0,
+    5.02
+   ],
+   "v02_timeline_s": [
+    415.48,
+    420.5
+   ],
+   "j2659_window_unchanged": true,
+   "clear_air_applies": false,
+   "characters": [
+    "simpson",
+    "keith_duncan"
+   ],
+   "bound_reference_keys": [
+    "simpson"
+   ],
+   "image_inputs_at_still_call": [
+    "ACCEPTED_STILL:P5:04b",
+    "ACCEPTED_STILL:P5:05a"
+   ],
+   "textual_reconstruction_only": [
+    "keith_duncan"
+   ],
+   "continuity_group": "simpson",
+   "sibling_of_anchor_rows": [
+    "P5:04b",
+    "P5:05a"
+   ],
+   "gate_before_call": "STOP unless the NEW still for P5:04b, P5:05a is independently accepted and its sha256 is recorded here; attach that accepted still as the continuity image input. A rejected original plate or a rejected new still is never an anchor.",
+   "v02_prompt_sha256": "bc8e6ed1b6187a5c224c164f011e4d06e220e0ae29bbf30ab20ddce68711a7c5",
+   "prompt_v03": "Stylised 3D animated historical scene, Pixar-meets-Arcane painterly lighting, rich period wood, brass and glass textures, no text, no letters, no numbers, no watermark, 16:9. Same room, the same three men (Simpson, Keith, Duncan) slumped peacefully on the carpet beside carved chairs. James Young Simpson (J5684 ruling 6; J5667 v02 §5, age-adjusted from the c.1860 Moffat photograph): age 36, broad-shouldered Scottish physician, slightly leaner and less grey than at 49, broad forehead, thick full wavy DARK hair to collar/nape length, moderate dark side-whiskers along the cheeks and jaw sides (never clean-shaven cheeks), bare upper lip and bare chin centre; formal 1847 dark frock coat, dark waistcoat, crisp white collar and white cravat; warm evening lamp-lit interior. Identical across P5:04b, P5:05a and P5:05b. Whisker fullness, hair colour and build remain FLAG reconstruction choices. Drs George Keith and James Matthews Duncan, Simpson's two younger assistants (J5667 v02 §5 supporting continuity), consistent fictional reconstructions, not claimed likenesses: KEITH - late twenties, short straight mid-brown hair, clean-shaven, dark-green-black frock coat, grey waistcoat, white collar, black cravat; DUNCAN - early twenties, slight build, curly dark-auburn hair, clean-shaven, dark navy frock coat, black waistcoat, white collar, black cravat. Both clearly distinct from Simpson and from each other; faces, hair and coats 100% identical between P5:05a and P5:05b. All paper, labels, books, bottles and documents blank and unlettered; any sourced wording is added in edit by J5662.",
+   "generate_in_this_job": false
+  }
+ ]
+}
