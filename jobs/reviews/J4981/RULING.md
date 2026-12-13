@@ -88,3 +88,73 @@ For `slot2`, first check that no process, tmux session or launchd job has its cw
 - `J4532-hos-review` (detached `90146c98`, locked) and `J4532-hos-records` (`c9c3bf18`, branch pushed): new `nas_root` rows beside `J4532-hos-sparse` (J4532 done). At 13:22Z the SMB AppleDouble file `J4532-hos-review/00_Brand/Channel-Setup/audits/._start_studio_chrome_cdp.sh` (ENOENT) made `coverage_complete` False. J4983 unregisters all three on the Mini only, by moving `.git/worktrees/J4532-hos-{review,records,sparse}` to `~/_desk/rescue/J4981/`. No file on the NAS is touched.
 
 Unchanged: `readers.py`, `guarded_apply.py`, `review_check.py`, roots, SKIP and replay checks; every other row; the J4983 date hold (2026-12-07T01:00:00Z) and 01:00-06:00 window. J4659 stays held.
+
+## Round-2 Follow-up (J5296, from the J4983 escalation ruling, 10 Dec 2026; prepared 13 Dec 2026)
+
+Producer: `gemini` (worker). PR-only preparation on post-J3532 HOS `main` (`b2446fec`); requires independent non-producer review and elected-Chief merge before any Round-2 sweep runs. Zero file moves, zero NAS/account/spend/YouTube writes, and zero credit spend in this PR.
+
+Evidence: post-J4983 read-only stdin inventory on HOS `main` `9b48355b` at `2026-12-10T03:06:02Z` (`~/_desk/J4983/inventory_result_1210.json` and `~/_desk/J4983/blocking_1210.json`, `coverage_complete: true`, `errors: []`, `processes: []`, `account_sha: bc043a87...` unchanged), re-verified live on post-J3532 HOS `main` `b2446fec` at `2026-12-13`:
+
+- All 37 J4981/J4983 stale folders are gone: `0` `incompatible_consumer` and `0` `incompatible_implementation` rows remain.
+- `202` blocking rows remained, all `class=unresolved` (`consumer not in the hash-pinned registry`):
+  - `190` rows are copies of **18 live files already merged to HOS `main`** (all 18 SHA-256 hashes verified unchanged on post-J3532 `main` `b2446fec`; `18` rows in HOS `main` + `172` rows inside the 15 stale worktrees).
+  - `12` rows (`9` unique SHAs) are NOT on HOS `main` and live solely in 5 of the 15 stale worktrees (`8` rows) or 4 loose scratch scripts (`4` rows) belonging to 17 completed (`status=done`) jobs (`J4642`, `J4989`, `J4997`, `J5133`, `J5151`, `J5154`, `J5158`, `J5168`, `J5171`, `J5183`, `J5207`, `J5249`, `J5267`, `J5268`, `J5269`, `J5273`, `J5275`).
+
+### 1. Registry update (`jobs/reviews/J4682/REGISTRY.json`, +18 live HOS-main hashes)
+
+Clears `190` of `202` `blocking_1210.json` rows (and leaves `0` blocking rows in HOS `main`):
+
+- **7 `dynamic_consumer` scripts** (`dependencies: ["02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/_mint_flow_v01_pass1.py"]`, no `ABSOLUTE_LOADER` match, dependency named in file bytes):
+  - `02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/_mint_flow_v01_retake3.py` (`f5dddaebb11c...`)
+  - `02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/_mint_flow_v01_retake4.py` (`6ef7bfa2780f...`)
+  - `02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/_mint_flow_v01_retake5.py` (`d84de9ef73ea...`)
+  - `02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/_mint_flow_v01_retake6.py` (`41dd61a8e34c...`)
+  - `02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/_mint_flow_v01_retake7.py` (`4defc29a0b59...`)
+  - `02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/_mint_flow_v01_retake8.py` (`3a6206c97dbe...`, loads `_mint_flow_v01_retake7.py` -> `_mint_flow_v01_pass1.py` and pins `_mint_flow_v01_pass1.py` in `DEPENDENCIES`)
+  - `jobs/reviews/J5249/post_entry8.py` (`f30cc7f24c18...`)
+- **5 non-mutating retake-board generator helpers** (registered under unmodified `readers.py` as `dynamic_consumer` with `dependencies: []`; each mentions `SharedFlowAccounting` and `_mint_flow_*` only in prose/hash tables, never imports `importlib` or any Flow runner, and never opens `account.jsonl`; any byte edit immediately reverts them to `unresolved`):
+  - `02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/_build_retake_board_v04.py` (`1c14ea6a7907...`)
+  - `02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/_build_retake_board_v05.py` (`6207ed9307a2...`)
+  - `02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/_build_retake_board_v06.py` (`472245a65175...`)
+  - `02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/_build_retake_board_v07.py` (`b2effbbffb3d...`)
+  - `02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/_build_retake_board_v08.py` (`0fdb29940e78...`)
+- **6 `read_only_test` files** (verified `bare_account=False` on all 6; `home=True` only in `retake7`/`retake8` path-constant equality assertions, never reading/writing live `~/.desk`):
+  - `test_mint_flow_v01_retake3.py` (`86eec46c0d28...`, `reviewed_findings: []`)
+  - `test_mint_flow_v01_retake4.py` (`33778490093b...`, `reviewed_findings: []`)
+  - `test_mint_flow_v01_retake5.py` (`f4516b9a99fc...`, `reviewed_findings: []`)
+  - `test_mint_flow_v01_retake6.py` (`117b21692d50...`, `reviewed_findings: []`)
+  - `test_mint_flow_v01_retake7.py` (`92ccf9e053a0...`, `reviewed_findings: ["home"]`)
+  - `test_mint_flow_v01_retake8.py` (`bfec4587ef30...`, `reviewed_findings: ["home"]`)
+
+None of the 9 stale/non-main SHAs (including pre-retirement `J2598/runner.py` SHA `9f9ed98a...`) are registered in `REGISTRY.json`.
+
+### 2. Round-2 stale-copy cleanup manifest (`jobs/reviews/J4981/roots_r2.json`)
+
+Covers all `17` roots (`184` `blocking_1210.json` rows, including all `12` non-main rows / `9` unique SHAs). Live re-verification on `2026-12-13`: all 17 jobs are `done`, `0` open HOS PRs belong to them, `0` processes or tmux sessions reference them, and all 12 non-main files still match their exact `blocking_1210.json` SHA-256 hashes.
+
+**Critical post-J3532 worktree metadata guard (verified 13 Dec 2026):** The J3532 HOS history rewrite (10 Dec 2026) replaced HOS `.git/`. As a result, **0 of the 15 stale worktree directories are registered in `git -C HOS worktree list --porcelain`**, and **4 of the 15 have stale `.git` pointer files that collide with live post-J3532 worktree metadata names**:
+
+| stale directory | stale `.git` pointer | live post-J3532 owner of that metadata dir |
+|---|---|---|
+| `~/_desk/J5133/wt` | `.git/worktrees/wt1` | `/Volumes/MiniWork/scratch/J5718/wt` |
+| `~/_desk/J5154/wt` | `.git/worktrees/wt2` | `/Volumes/MiniWork/scratch/J5729/wt` |
+| `~/_desk/J5158/hos` | `.git/worktrees/hos1` | `~/_desk/J5640/hos` |
+| `~/_desk/J5207/hos` | `.git/worktrees/hos2` | `~/_desk/J5665/hos` |
+
+The other 11 stale directories (`~/_desk/J5171/wt`, `~/_desk/J5183_wt`, `~/_desk/J5249/hos`, `~/_desk/J5267-hos`, `~/_desk/J5269/wt`, `~/_desk/J5275/wt`, `/Volumes/MiniWork/desk/wt/J5151`, `/Volumes/MiniWork/desk/wt/J5168`, `/Volumes/MiniWork/scratch/J4642-hos-wt`, `/Volumes/MiniWork/scratch/J4989-hos`, `/Volumes/MiniWork/scratch/J4997-review`) have dangling `.git` pointers to non-existent `.git/worktrees/*` paths.
+
+Therefore, for all 15 orphaned pre-J3532 worktree directories in `roots_r2.json`:
+1. The Round-2 sweep MUST **NEVER** run `git -C <path>` or `git worktree remove <path>` on them (doing so on the 4 colliding directories would touch live post-J3532 worktree metadata).
+2. Immediately before moving each directory, re-verify its job is `done`, no open PR or active process uses it, and `git -C HOS worktree list --porcelain` does NOT list `<path>`.
+3. Archive as a plain directory tree in the **01:00–06:00 NAS window** only (destination `/Volumes/data/mac-mini-archive/mini-tmp-scratch/<YYYY-MM-DD>/J5296-stale-readers-r2/<root name>/`): `rsync`, verify `SHA256SUMS.txt` on both sides, and only on a full match remove the local copy and leave `MOVED_TO_NAS.txt`. Never delete or overwrite on the NAS; not mounted = move nothing.
+
+**File-only move guards (mandatory for Round-2 sweep; never move parent directory wholesale):**
+
+| root | move only | sha256 | stays |
+|---|---|---|---|
+| `~/_desk/J5151` | `take6_class.py` | `67b439c83df8f0c283feb99161512bdb551c4d0b06fdbf115f697e5a473efe42` | `check_all.log`, `desk.md`, `make_runner.py`, `make_test.py`, `pr.md`, and every other file in `~/_desk/J5151` |
+| `/Volumes/MiniWork/desk/scratch` | `j5268_mint_remaining_stills.py`, `j5273_mint_fix01_stills.py`, `j5273_package_fix01.py` | `84c4202e1a32...`, `d42a9d8e4da0...`, `5cdb650620f4...` (full hashes in `roots_r2.json`) | every other file and folder in `/Volumes/MiniWork/desk/scratch` (83+ sibling entries including `chief/board-wt/hos`) |
+
+For every file-only entry, re-hash immediately before the move; any hash mismatch or live use stops that file and parks it for the Chief.
+
+Unchanged: `readers.py`, `guarded_apply.py`, `review_check.py`, `SKIP`, replay checks, `roots.json`, `J4659` hold, and the live Flow account/spend ledgers.

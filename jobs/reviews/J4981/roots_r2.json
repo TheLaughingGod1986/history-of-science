@@ -1,0 +1,537 @@
+[
+ {
+  "root": "~/_desk/J5133/wt",
+  "action": "move",
+  "job": "J5133",
+  "job_status": "done",
+  "rows": 2,
+  "non_main_rows": 2,
+  "classes": {
+   "unresolved": 2
+  },
+  "files": [
+   "~/_desk/J5133/wt/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/_mint_flow_v01_retake3.py",
+   "~/_desk/J5133/wt/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/test_mint_flow_v01_retake3.py"
+  ],
+  "orphaned_pre_j3532_worktree": true,
+  "do_not_run_git_worktree_remove": true,
+  "non_main_sha256": {
+   "02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/_mint_flow_v01_retake3.py": "c1a364730af4eb3c164b4521ec1f72caa806e8db31f59af0b66a16b5bf24dba2",
+   "02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/test_mint_flow_v01_retake3.py": "742b05b27d6d696d13cf0246b57df5ed4516a6b0f8ab6c6e72bc80ef02735549"
+  },
+  "metadata_collision": {
+   "stale_gitdir": "/Users/benjaminoats/YouTube/History Of Science/.git/worktrees/wt1",
+   "live_owner": "/Volumes/MiniWork/scratch/J5718/wt"
+  },
+  "precheck": "re-verify J5133 is done, no open PR or active process uses ~/_desk/J5133/wt, and git -C HOS worktree list --porcelain does NOT list ~/_desk/J5133/wt; NEVER run git -C or git worktree remove here because its stale .git pointer collides with live worktree /Volumes/MiniWork/scratch/J5718/wt",
+  "ruling": "J5296 (Round-2 follow-up to J4983, verified 2026-12-13): J5133 done, 0 open HOS PRs, 0 active processes; orphaned pre-J3532 worktree directory; rsync to NAS in 01:00-06:00 window, verify SHA256SUMS.txt on both sides, then remove local copy and leave MOVED_TO_NAS.txt"
+ },
+ {
+  "root": "~/_desk/J5154/wt",
+  "action": "move",
+  "job": "J5154",
+  "job_status": "done",
+  "rows": 8,
+  "non_main_rows": 0,
+  "classes": {
+   "unresolved": 8
+  },
+  "files": [
+   "~/_desk/J5154/wt/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/_build_retake_board_v04.py",
+   "~/_desk/J5154/wt/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/_build_retake_board_v05.py",
+   "~/_desk/J5154/wt/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/_mint_flow_v01_retake3.py",
+   "~/_desk/J5154/wt/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/_mint_flow_v01_retake4.py",
+   "~/_desk/J5154/wt/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/_mint_flow_v01_retake5.py",
+   "~/_desk/J5154/wt/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/test_mint_flow_v01_retake3.py",
+   "~/_desk/J5154/wt/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/test_mint_flow_v01_retake4.py",
+   "~/_desk/J5154/wt/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/test_mint_flow_v01_retake5.py"
+  ],
+  "orphaned_pre_j3532_worktree": true,
+  "do_not_run_git_worktree_remove": true,
+  "metadata_collision": {
+   "stale_gitdir": "/Users/benjaminoats/YouTube/History Of Science/.git/worktrees/wt2",
+   "live_owner": "/Volumes/MiniWork/scratch/J5729/wt"
+  },
+  "precheck": "re-verify J5154 is done, no open PR or active process uses ~/_desk/J5154/wt, and git -C HOS worktree list --porcelain does NOT list ~/_desk/J5154/wt; NEVER run git -C or git worktree remove here because its stale .git pointer collides with live worktree /Volumes/MiniWork/scratch/J5729/wt",
+  "ruling": "J5296 (Round-2 follow-up to J4983, verified 2026-12-13): J5154 done, 0 open HOS PRs, 0 active processes; orphaned pre-J3532 worktree directory; rsync to NAS in 01:00-06:00 window, verify SHA256SUMS.txt on both sides, then remove local copy and leave MOVED_TO_NAS.txt"
+ },
+ {
+  "root": "~/_desk/J5158/hos",
+  "action": "move",
+  "job": "J5158",
+  "job_status": "done",
+  "rows": 11,
+  "non_main_rows": 0,
+  "classes": {
+   "unresolved": 11
+  },
+  "files": [
+   "~/_desk/J5158/hos/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/_build_retake_board_v04.py",
+   "~/_desk/J5158/hos/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/_build_retake_board_v05.py",
+   "~/_desk/J5158/hos/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/_build_retake_board_v06.py",
+   "~/_desk/J5158/hos/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/_mint_flow_v01_retake3.py",
+   "~/_desk/J5158/hos/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/_mint_flow_v01_retake4.py",
+   "~/_desk/J5158/hos/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/_mint_flow_v01_retake5.py",
+   "~/_desk/J5158/hos/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/_mint_flow_v01_retake6.py",
+   "~/_desk/J5158/hos/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/test_mint_flow_v01_retake3.py",
+   "~/_desk/J5158/hos/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/test_mint_flow_v01_retake4.py",
+   "~/_desk/J5158/hos/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/test_mint_flow_v01_retake5.py",
+   "~/_desk/J5158/hos/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/test_mint_flow_v01_retake6.py"
+  ],
+  "orphaned_pre_j3532_worktree": true,
+  "do_not_run_git_worktree_remove": true,
+  "metadata_collision": {
+   "stale_gitdir": "/Users/benjaminoats/YouTube/History Of Science/.git/worktrees/hos1",
+   "live_owner": "~/_desk/J5640/hos"
+  },
+  "precheck": "re-verify J5158 is done, no open PR or active process uses ~/_desk/J5158/hos, and git -C HOS worktree list --porcelain does NOT list ~/_desk/J5158/hos; NEVER run git -C or git worktree remove here because its stale .git pointer collides with live worktree ~/_desk/J5640/hos",
+  "ruling": "J5296 (Round-2 follow-up to J4983, verified 2026-12-13): J5158 done, 0 open HOS PRs, 0 active processes; orphaned pre-J3532 worktree directory; rsync to NAS in 01:00-06:00 window, verify SHA256SUMS.txt on both sides, then remove local copy and leave MOVED_TO_NAS.txt"
+ },
+ {
+  "root": "~/_desk/J5171/wt",
+  "action": "move",
+  "job": "J5171",
+  "job_status": "done",
+  "rows": 12,
+  "non_main_rows": 0,
+  "classes": {
+   "unresolved": 12
+  },
+  "files": [
+   "~/_desk/J5171/wt/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/_build_retake_board_v04.py",
+   "~/_desk/J5171/wt/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/_build_retake_board_v05.py",
+   "~/_desk/J5171/wt/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/_build_retake_board_v06.py",
+   "~/_desk/J5171/wt/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/_build_retake_board_v07.py",
+   "~/_desk/J5171/wt/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/_mint_flow_v01_retake3.py",
+   "~/_desk/J5171/wt/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/_mint_flow_v01_retake4.py",
+   "~/_desk/J5171/wt/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/_mint_flow_v01_retake5.py",
+   "~/_desk/J5171/wt/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/_mint_flow_v01_retake6.py",
+   "~/_desk/J5171/wt/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/test_mint_flow_v01_retake3.py",
+   "~/_desk/J5171/wt/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/test_mint_flow_v01_retake4.py",
+   "~/_desk/J5171/wt/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/test_mint_flow_v01_retake5.py",
+   "~/_desk/J5171/wt/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/test_mint_flow_v01_retake6.py"
+  ],
+  "orphaned_pre_j3532_worktree": true,
+  "do_not_run_git_worktree_remove": true,
+  "precheck": "re-verify J5171 is done, no open PR or active process uses ~/_desk/J5171/wt, and git -C HOS worktree list --porcelain does NOT list ~/_desk/J5171/wt; archive as a plain directory tree (dangling pre-J3532 .git pointer)",
+  "ruling": "J5296 (Round-2 follow-up to J4983, verified 2026-12-13): J5171 done, 0 open HOS PRs, 0 active processes; orphaned pre-J3532 worktree directory; rsync to NAS in 01:00-06:00 window, verify SHA256SUMS.txt on both sides, then remove local copy and leave MOVED_TO_NAS.txt"
+ },
+ {
+  "root": "~/_desk/J5183_wt",
+  "action": "move",
+  "job": "J5183",
+  "job_status": "done",
+  "rows": 14,
+  "non_main_rows": 0,
+  "classes": {
+   "unresolved": 14
+  },
+  "files": [
+   "~/_desk/J5183_wt/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/_build_retake_board_v04.py",
+   "~/_desk/J5183_wt/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/_build_retake_board_v05.py",
+   "~/_desk/J5183_wt/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/_build_retake_board_v06.py",
+   "~/_desk/J5183_wt/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/_build_retake_board_v07.py",
+   "~/_desk/J5183_wt/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/_mint_flow_v01_retake3.py",
+   "~/_desk/J5183_wt/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/_mint_flow_v01_retake4.py",
+   "~/_desk/J5183_wt/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/_mint_flow_v01_retake5.py",
+   "~/_desk/J5183_wt/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/_mint_flow_v01_retake6.py",
+   "~/_desk/J5183_wt/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/_mint_flow_v01_retake7.py",
+   "~/_desk/J5183_wt/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/test_mint_flow_v01_retake3.py",
+   "~/_desk/J5183_wt/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/test_mint_flow_v01_retake4.py",
+   "~/_desk/J5183_wt/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/test_mint_flow_v01_retake5.py",
+   "~/_desk/J5183_wt/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/test_mint_flow_v01_retake6.py",
+   "~/_desk/J5183_wt/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/test_mint_flow_v01_retake7.py"
+  ],
+  "orphaned_pre_j3532_worktree": true,
+  "do_not_run_git_worktree_remove": true,
+  "precheck": "re-verify J5183 is done, no open PR or active process uses ~/_desk/J5183_wt, and git -C HOS worktree list --porcelain does NOT list ~/_desk/J5183_wt; archive as a plain directory tree (dangling pre-J3532 .git pointer)",
+  "ruling": "J5296 (Round-2 follow-up to J4983, verified 2026-12-13): J5183 done, 0 open HOS PRs, 0 active processes; orphaned pre-J3532 worktree directory; rsync to NAS in 01:00-06:00 window, verify SHA256SUMS.txt on both sides, then remove local copy and leave MOVED_TO_NAS.txt"
+ },
+ {
+  "root": "~/_desk/J5207/hos",
+  "action": "move",
+  "job": "J5207",
+  "job_status": "done",
+  "rows": 17,
+  "non_main_rows": 0,
+  "classes": {
+   "unresolved": 17
+  },
+  "files": [
+   "~/_desk/J5207/hos/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/_build_retake_board_v04.py",
+   "~/_desk/J5207/hos/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/_build_retake_board_v05.py",
+   "~/_desk/J5207/hos/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/_build_retake_board_v06.py",
+   "~/_desk/J5207/hos/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/_build_retake_board_v07.py",
+   "~/_desk/J5207/hos/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/_build_retake_board_v08.py",
+   "~/_desk/J5207/hos/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/_mint_flow_v01_retake3.py",
+   "~/_desk/J5207/hos/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/_mint_flow_v01_retake4.py",
+   "~/_desk/J5207/hos/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/_mint_flow_v01_retake5.py",
+   "~/_desk/J5207/hos/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/_mint_flow_v01_retake6.py",
+   "~/_desk/J5207/hos/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/_mint_flow_v01_retake7.py",
+   "~/_desk/J5207/hos/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/_mint_flow_v01_retake8.py",
+   "~/_desk/J5207/hos/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/test_mint_flow_v01_retake3.py",
+   "~/_desk/J5207/hos/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/test_mint_flow_v01_retake4.py",
+   "~/_desk/J5207/hos/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/test_mint_flow_v01_retake5.py",
+   "~/_desk/J5207/hos/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/test_mint_flow_v01_retake6.py",
+   "~/_desk/J5207/hos/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/test_mint_flow_v01_retake7.py",
+   "~/_desk/J5207/hos/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/test_mint_flow_v01_retake8.py"
+  ],
+  "orphaned_pre_j3532_worktree": true,
+  "do_not_run_git_worktree_remove": true,
+  "metadata_collision": {
+   "stale_gitdir": "/Users/benjaminoats/YouTube/History Of Science/.git/worktrees/hos2",
+   "live_owner": "~/_desk/J5665/hos"
+  },
+  "precheck": "re-verify J5207 is done, no open PR or active process uses ~/_desk/J5207/hos, and git -C HOS worktree list --porcelain does NOT list ~/_desk/J5207/hos; NEVER run git -C or git worktree remove here because its stale .git pointer collides with live worktree ~/_desk/J5665/hos",
+  "ruling": "J5296 (Round-2 follow-up to J4983, verified 2026-12-13): J5207 done, 0 open HOS PRs, 0 active processes; orphaned pre-J3532 worktree directory; rsync to NAS in 01:00-06:00 window, verify SHA256SUMS.txt on both sides, then remove local copy and leave MOVED_TO_NAS.txt"
+ },
+ {
+  "root": "~/_desk/J5249/hos",
+  "action": "move",
+  "job": "J5249",
+  "job_status": "done",
+  "rows": 18,
+  "non_main_rows": 0,
+  "classes": {
+   "unresolved": 18
+  },
+  "files": [
+   "~/_desk/J5249/hos/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/_build_retake_board_v04.py",
+   "~/_desk/J5249/hos/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/_build_retake_board_v05.py",
+   "~/_desk/J5249/hos/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/_build_retake_board_v06.py",
+   "~/_desk/J5249/hos/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/_build_retake_board_v07.py",
+   "~/_desk/J5249/hos/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/_build_retake_board_v08.py",
+   "~/_desk/J5249/hos/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/_mint_flow_v01_retake3.py",
+   "~/_desk/J5249/hos/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/_mint_flow_v01_retake4.py",
+   "~/_desk/J5249/hos/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/_mint_flow_v01_retake5.py",
+   "~/_desk/J5249/hos/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/_mint_flow_v01_retake6.py",
+   "~/_desk/J5249/hos/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/_mint_flow_v01_retake7.py",
+   "~/_desk/J5249/hos/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/_mint_flow_v01_retake8.py",
+   "~/_desk/J5249/hos/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/test_mint_flow_v01_retake3.py",
+   "~/_desk/J5249/hos/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/test_mint_flow_v01_retake4.py",
+   "~/_desk/J5249/hos/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/test_mint_flow_v01_retake5.py",
+   "~/_desk/J5249/hos/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/test_mint_flow_v01_retake6.py",
+   "~/_desk/J5249/hos/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/test_mint_flow_v01_retake7.py",
+   "~/_desk/J5249/hos/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/test_mint_flow_v01_retake8.py",
+   "~/_desk/J5249/hos/jobs/reviews/J5249/post_entry8.py"
+  ],
+  "orphaned_pre_j3532_worktree": true,
+  "do_not_run_git_worktree_remove": true,
+  "precheck": "re-verify J5249 is done, no open PR or active process uses ~/_desk/J5249/hos, and git -C HOS worktree list --porcelain does NOT list ~/_desk/J5249/hos; archive as a plain directory tree (dangling pre-J3532 .git pointer)",
+  "ruling": "J5296 (Round-2 follow-up to J4983, verified 2026-12-13): J5249 done, 0 open HOS PRs, 0 active processes; orphaned pre-J3532 worktree directory; rsync to NAS in 01:00-06:00 window, verify SHA256SUMS.txt on both sides, then remove local copy and leave MOVED_TO_NAS.txt"
+ },
+ {
+  "root": "~/_desk/J5267-hos",
+  "action": "move",
+  "job": "J5267",
+  "job_status": "done",
+  "rows": 18,
+  "non_main_rows": 0,
+  "classes": {
+   "unresolved": 18
+  },
+  "files": [
+   "~/_desk/J5267-hos/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/_build_retake_board_v04.py",
+   "~/_desk/J5267-hos/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/_build_retake_board_v05.py",
+   "~/_desk/J5267-hos/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/_build_retake_board_v06.py",
+   "~/_desk/J5267-hos/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/_build_retake_board_v07.py",
+   "~/_desk/J5267-hos/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/_build_retake_board_v08.py",
+   "~/_desk/J5267-hos/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/_mint_flow_v01_retake3.py",
+   "~/_desk/J5267-hos/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/_mint_flow_v01_retake4.py",
+   "~/_desk/J5267-hos/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/_mint_flow_v01_retake5.py",
+   "~/_desk/J5267-hos/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/_mint_flow_v01_retake6.py",
+   "~/_desk/J5267-hos/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/_mint_flow_v01_retake7.py",
+   "~/_desk/J5267-hos/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/_mint_flow_v01_retake8.py",
+   "~/_desk/J5267-hos/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/test_mint_flow_v01_retake3.py",
+   "~/_desk/J5267-hos/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/test_mint_flow_v01_retake4.py",
+   "~/_desk/J5267-hos/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/test_mint_flow_v01_retake5.py",
+   "~/_desk/J5267-hos/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/test_mint_flow_v01_retake6.py",
+   "~/_desk/J5267-hos/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/test_mint_flow_v01_retake7.py",
+   "~/_desk/J5267-hos/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/test_mint_flow_v01_retake8.py",
+   "~/_desk/J5267-hos/jobs/reviews/J5249/post_entry8.py"
+  ],
+  "orphaned_pre_j3532_worktree": true,
+  "do_not_run_git_worktree_remove": true,
+  "precheck": "re-verify J5267 is done, no open PR or active process uses ~/_desk/J5267-hos, and git -C HOS worktree list --porcelain does NOT list ~/_desk/J5267-hos; archive as a plain directory tree (dangling pre-J3532 .git pointer)",
+  "ruling": "J5296 (Round-2 follow-up to J4983, verified 2026-12-13): J5267 done, 0 open HOS PRs, 0 active processes; orphaned pre-J3532 worktree directory; rsync to NAS in 01:00-06:00 window, verify SHA256SUMS.txt on both sides, then remove local copy and leave MOVED_TO_NAS.txt"
+ },
+ {
+  "root": "~/_desk/J5269/wt",
+  "action": "move",
+  "job": "J5269",
+  "job_status": "done",
+  "rows": 19,
+  "non_main_rows": 1,
+  "classes": {
+   "unresolved": 19
+  },
+  "files": [
+   "~/_desk/J5269/wt/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/_build_retake_board_v04.py",
+   "~/_desk/J5269/wt/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/_build_retake_board_v05.py",
+   "~/_desk/J5269/wt/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/_build_retake_board_v06.py",
+   "~/_desk/J5269/wt/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/_build_retake_board_v07.py",
+   "~/_desk/J5269/wt/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/_build_retake_board_v08.py",
+   "~/_desk/J5269/wt/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/_mint_flow_v01_retake3.py",
+   "~/_desk/J5269/wt/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/_mint_flow_v01_retake4.py",
+   "~/_desk/J5269/wt/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/_mint_flow_v01_retake5.py",
+   "~/_desk/J5269/wt/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/_mint_flow_v01_retake6.py",
+   "~/_desk/J5269/wt/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/_mint_flow_v01_retake7.py",
+   "~/_desk/J5269/wt/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/_mint_flow_v01_retake8.py",
+   "~/_desk/J5269/wt/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/test_mint_flow_v01_retake3.py",
+   "~/_desk/J5269/wt/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/test_mint_flow_v01_retake4.py",
+   "~/_desk/J5269/wt/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/test_mint_flow_v01_retake5.py",
+   "~/_desk/J5269/wt/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/test_mint_flow_v01_retake6.py",
+   "~/_desk/J5269/wt/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/test_mint_flow_v01_retake7.py",
+   "~/_desk/J5269/wt/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/test_mint_flow_v01_retake8.py",
+   "~/_desk/J5269/wt/jobs/reviews/J5249/post_entry8.py",
+   "~/_desk/J5269/wt/tests/test_hos011_hybrid_batch.py"
+  ],
+  "orphaned_pre_j3532_worktree": true,
+  "do_not_run_git_worktree_remove": true,
+  "non_main_sha256": {
+   "tests/test_hos011_hybrid_batch.py": "aadf6f6a9ceff6a0512f9da8829f64ab93ca9bb6af5a00e01f5e436b12a71691"
+  },
+  "precheck": "re-verify J5269 is done, no open PR or active process uses ~/_desk/J5269/wt, and git -C HOS worktree list --porcelain does NOT list ~/_desk/J5269/wt; archive as a plain directory tree (dangling pre-J3532 .git pointer)",
+  "ruling": "J5296 (Round-2 follow-up to J4983, verified 2026-12-13): J5269 done, 0 open HOS PRs, 0 active processes; orphaned pre-J3532 worktree directory; rsync to NAS in 01:00-06:00 window, verify SHA256SUMS.txt on both sides, then remove local copy and leave MOVED_TO_NAS.txt"
+ },
+ {
+  "root": "~/_desk/J5275/wt",
+  "action": "move",
+  "job": "J5275",
+  "job_status": "done",
+  "rows": 19,
+  "non_main_rows": 1,
+  "classes": {
+   "unresolved": 19
+  },
+  "files": [
+   "~/_desk/J5275/wt/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/_build_retake_board_v04.py",
+   "~/_desk/J5275/wt/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/_build_retake_board_v05.py",
+   "~/_desk/J5275/wt/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/_build_retake_board_v06.py",
+   "~/_desk/J5275/wt/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/_build_retake_board_v07.py",
+   "~/_desk/J5275/wt/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/_build_retake_board_v08.py",
+   "~/_desk/J5275/wt/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/_mint_flow_v01_retake3.py",
+   "~/_desk/J5275/wt/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/_mint_flow_v01_retake4.py",
+   "~/_desk/J5275/wt/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/_mint_flow_v01_retake5.py",
+   "~/_desk/J5275/wt/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/_mint_flow_v01_retake6.py",
+   "~/_desk/J5275/wt/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/_mint_flow_v01_retake7.py",
+   "~/_desk/J5275/wt/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/_mint_flow_v01_retake8.py",
+   "~/_desk/J5275/wt/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/test_mint_flow_v01_retake3.py",
+   "~/_desk/J5275/wt/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/test_mint_flow_v01_retake4.py",
+   "~/_desk/J5275/wt/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/test_mint_flow_v01_retake5.py",
+   "~/_desk/J5275/wt/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/test_mint_flow_v01_retake6.py",
+   "~/_desk/J5275/wt/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/test_mint_flow_v01_retake7.py",
+   "~/_desk/J5275/wt/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/test_mint_flow_v01_retake8.py",
+   "~/_desk/J5275/wt/jobs/reviews/J5249/post_entry8.py",
+   "~/_desk/J5275/wt/tests/test_hos011_hybrid_batch.py"
+  ],
+  "orphaned_pre_j3532_worktree": true,
+  "do_not_run_git_worktree_remove": true,
+  "non_main_sha256": {
+   "tests/test_hos011_hybrid_batch.py": "aadf6f6a9ceff6a0512f9da8829f64ab93ca9bb6af5a00e01f5e436b12a71691"
+  },
+  "precheck": "re-verify J5275 is done, no open PR or active process uses ~/_desk/J5275/wt, and git -C HOS worktree list --porcelain does NOT list ~/_desk/J5275/wt; archive as a plain directory tree (dangling pre-J3532 .git pointer)",
+  "ruling": "J5296 (Round-2 follow-up to J4983, verified 2026-12-13): J5275 done, 0 open HOS PRs, 0 active processes; orphaned pre-J3532 worktree directory; rsync to NAS in 01:00-06:00 window, verify SHA256SUMS.txt on both sides, then remove local copy and leave MOVED_TO_NAS.txt"
+ },
+ {
+  "root": "/Volumes/MiniWork/desk/wt/J5151",
+  "action": "move",
+  "job": "J5151",
+  "job_status": "done",
+  "rows": 8,
+  "non_main_rows": 0,
+  "classes": {
+   "unresolved": 8
+  },
+  "files": [
+   "/Volumes/MiniWork/desk/wt/J5151/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/_build_retake_board_v04.py",
+   "/Volumes/MiniWork/desk/wt/J5151/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/_build_retake_board_v05.py",
+   "/Volumes/MiniWork/desk/wt/J5151/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/_mint_flow_v01_retake3.py",
+   "/Volumes/MiniWork/desk/wt/J5151/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/_mint_flow_v01_retake4.py",
+   "/Volumes/MiniWork/desk/wt/J5151/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/_mint_flow_v01_retake5.py",
+   "/Volumes/MiniWork/desk/wt/J5151/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/test_mint_flow_v01_retake3.py",
+   "/Volumes/MiniWork/desk/wt/J5151/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/test_mint_flow_v01_retake4.py",
+   "/Volumes/MiniWork/desk/wt/J5151/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/test_mint_flow_v01_retake5.py"
+  ],
+  "orphaned_pre_j3532_worktree": true,
+  "do_not_run_git_worktree_remove": true,
+  "precheck": "re-verify J5151 is done, no open PR or active process uses /Volumes/MiniWork/desk/wt/J5151, and git -C HOS worktree list --porcelain does NOT list /Volumes/MiniWork/desk/wt/J5151; archive as a plain directory tree (dangling pre-J3532 .git pointer)",
+  "ruling": "J5296 (Round-2 follow-up to J4983, verified 2026-12-13): J5151 done, 0 open HOS PRs, 0 active processes; orphaned pre-J3532 worktree directory; rsync to NAS in 01:00-06:00 window, verify SHA256SUMS.txt on both sides, then remove local copy and leave MOVED_TO_NAS.txt"
+ },
+ {
+  "root": "/Volumes/MiniWork/desk/wt/J5168",
+  "action": "move",
+  "job": "J5168",
+  "job_status": "done",
+  "rows": 12,
+  "non_main_rows": 0,
+  "classes": {
+   "unresolved": 12
+  },
+  "files": [
+   "/Volumes/MiniWork/desk/wt/J5168/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/_build_retake_board_v04.py",
+   "/Volumes/MiniWork/desk/wt/J5168/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/_build_retake_board_v05.py",
+   "/Volumes/MiniWork/desk/wt/J5168/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/_build_retake_board_v06.py",
+   "/Volumes/MiniWork/desk/wt/J5168/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/_build_retake_board_v07.py",
+   "/Volumes/MiniWork/desk/wt/J5168/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/_mint_flow_v01_retake3.py",
+   "/Volumes/MiniWork/desk/wt/J5168/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/_mint_flow_v01_retake4.py",
+   "/Volumes/MiniWork/desk/wt/J5168/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/_mint_flow_v01_retake5.py",
+   "/Volumes/MiniWork/desk/wt/J5168/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/_mint_flow_v01_retake6.py",
+   "/Volumes/MiniWork/desk/wt/J5168/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/test_mint_flow_v01_retake3.py",
+   "/Volumes/MiniWork/desk/wt/J5168/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/test_mint_flow_v01_retake4.py",
+   "/Volumes/MiniWork/desk/wt/J5168/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/test_mint_flow_v01_retake5.py",
+   "/Volumes/MiniWork/desk/wt/J5168/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/test_mint_flow_v01_retake6.py"
+  ],
+  "orphaned_pre_j3532_worktree": true,
+  "do_not_run_git_worktree_remove": true,
+  "precheck": "re-verify J5168 is done, no open PR or active process uses /Volumes/MiniWork/desk/wt/J5168, and git -C HOS worktree list --porcelain does NOT list /Volumes/MiniWork/desk/wt/J5168; archive as a plain directory tree (dangling pre-J3532 .git pointer)",
+  "ruling": "J5296 (Round-2 follow-up to J4983, verified 2026-12-13): J5168 done, 0 open HOS PRs, 0 active processes; orphaned pre-J3532 worktree directory; rsync to NAS in 01:00-06:00 window, verify SHA256SUMS.txt on both sides, then remove local copy and leave MOVED_TO_NAS.txt"
+ },
+ {
+  "root": "/Volumes/MiniWork/scratch/J4642-hos-wt",
+  "action": "move",
+  "job": "J4642",
+  "job_status": "done",
+  "rows": 18,
+  "non_main_rows": 0,
+  "classes": {
+   "unresolved": 18
+  },
+  "files": [
+   "/Volumes/MiniWork/scratch/J4642-hos-wt/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/_build_retake_board_v04.py",
+   "/Volumes/MiniWork/scratch/J4642-hos-wt/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/_build_retake_board_v05.py",
+   "/Volumes/MiniWork/scratch/J4642-hos-wt/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/_build_retake_board_v06.py",
+   "/Volumes/MiniWork/scratch/J4642-hos-wt/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/_build_retake_board_v07.py",
+   "/Volumes/MiniWork/scratch/J4642-hos-wt/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/_build_retake_board_v08.py",
+   "/Volumes/MiniWork/scratch/J4642-hos-wt/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/_mint_flow_v01_retake3.py",
+   "/Volumes/MiniWork/scratch/J4642-hos-wt/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/_mint_flow_v01_retake4.py",
+   "/Volumes/MiniWork/scratch/J4642-hos-wt/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/_mint_flow_v01_retake5.py",
+   "/Volumes/MiniWork/scratch/J4642-hos-wt/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/_mint_flow_v01_retake6.py",
+   "/Volumes/MiniWork/scratch/J4642-hos-wt/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/_mint_flow_v01_retake7.py",
+   "/Volumes/MiniWork/scratch/J4642-hos-wt/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/_mint_flow_v01_retake8.py",
+   "/Volumes/MiniWork/scratch/J4642-hos-wt/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/test_mint_flow_v01_retake3.py",
+   "/Volumes/MiniWork/scratch/J4642-hos-wt/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/test_mint_flow_v01_retake4.py",
+   "/Volumes/MiniWork/scratch/J4642-hos-wt/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/test_mint_flow_v01_retake5.py",
+   "/Volumes/MiniWork/scratch/J4642-hos-wt/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/test_mint_flow_v01_retake6.py",
+   "/Volumes/MiniWork/scratch/J4642-hos-wt/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/test_mint_flow_v01_retake7.py",
+   "/Volumes/MiniWork/scratch/J4642-hos-wt/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/test_mint_flow_v01_retake8.py",
+   "/Volumes/MiniWork/scratch/J4642-hos-wt/jobs/reviews/J5249/post_entry8.py"
+  ],
+  "orphaned_pre_j3532_worktree": true,
+  "do_not_run_git_worktree_remove": true,
+  "precheck": "re-verify J4642 is done, no open PR or active process uses /Volumes/MiniWork/scratch/J4642-hos-wt, and git -C HOS worktree list --porcelain does NOT list /Volumes/MiniWork/scratch/J4642-hos-wt; archive as a plain directory tree (dangling pre-J3532 .git pointer)",
+  "ruling": "J5296 (Round-2 follow-up to J4983, verified 2026-12-13): J4642 done, 0 open HOS PRs, 0 active processes; orphaned pre-J3532 worktree directory; rsync to NAS in 01:00-06:00 window, verify SHA256SUMS.txt on both sides, then remove local copy and leave MOVED_TO_NAS.txt"
+ },
+ {
+  "root": "/Volumes/MiniWork/scratch/J4989-hos",
+  "action": "move",
+  "job": "J4989",
+  "job_status": "done",
+  "rows": 2,
+  "non_main_rows": 2,
+  "classes": {
+   "unresolved": 2
+  },
+  "files": [
+   "/Volumes/MiniWork/scratch/J4989-hos/02_Video-Projects/008_Lightning-Franklin/07_Edit-Project/J2598/runner.py",
+   "/Volumes/MiniWork/scratch/J4989-hos/tests/test_j4682_flow_compatibility.py"
+  ],
+  "orphaned_pre_j3532_worktree": true,
+  "do_not_run_git_worktree_remove": true,
+  "non_main_sha256": {
+   "02_Video-Projects/008_Lightning-Franklin/07_Edit-Project/J2598/runner.py": "9f9ed98a394647ba149b7d2fe091b98ccfd55020d83914bfc1ef0fb18f161fa3",
+   "tests/test_j4682_flow_compatibility.py": "f41bc99dae8023850b136397bd0d6d648135190eaf5014850f9124077c6e0937"
+  },
+  "precheck": "re-verify J4989 is done, no open PR or active process uses /Volumes/MiniWork/scratch/J4989-hos, and git -C HOS worktree list --porcelain does NOT list /Volumes/MiniWork/scratch/J4989-hos; archive as a plain directory tree (dangling pre-J3532 .git pointer)",
+  "ruling": "J5296 (Round-2 follow-up to J4983, verified 2026-12-13): J4989 done, 0 open HOS PRs, 0 active processes; orphaned pre-J3532 worktree directory; rsync to NAS in 01:00-06:00 window, verify SHA256SUMS.txt on both sides, then remove local copy and leave MOVED_TO_NAS.txt"
+ },
+ {
+  "root": "/Volumes/MiniWork/scratch/J4997-review",
+  "action": "move",
+  "job": "J4997",
+  "job_status": "done",
+  "rows": 2,
+  "non_main_rows": 2,
+  "classes": {
+   "unresolved": 2
+  },
+  "files": [
+   "/Volumes/MiniWork/scratch/J4997-review/02_Video-Projects/008_Lightning-Franklin/07_Edit-Project/J2598/runner.py",
+   "/Volumes/MiniWork/scratch/J4997-review/tests/test_j4682_flow_compatibility.py"
+  ],
+  "orphaned_pre_j3532_worktree": true,
+  "do_not_run_git_worktree_remove": true,
+  "non_main_sha256": {
+   "02_Video-Projects/008_Lightning-Franklin/07_Edit-Project/J2598/runner.py": "9f9ed98a394647ba149b7d2fe091b98ccfd55020d83914bfc1ef0fb18f161fa3",
+   "tests/test_j4682_flow_compatibility.py": "f41bc99dae8023850b136397bd0d6d648135190eaf5014850f9124077c6e0937"
+  },
+  "precheck": "re-verify J4997 is done, no open PR or active process uses /Volumes/MiniWork/scratch/J4997-review, and git -C HOS worktree list --porcelain does NOT list /Volumes/MiniWork/scratch/J4997-review; archive as a plain directory tree (dangling pre-J3532 .git pointer)",
+  "ruling": "J5296 (Round-2 follow-up to J4983, verified 2026-12-13): J4997 done, 0 open HOS PRs, 0 active processes; orphaned pre-J3532 worktree directory; rsync to NAS in 01:00-06:00 window, verify SHA256SUMS.txt on both sides, then remove local copy and leave MOVED_TO_NAS.txt"
+ },
+ {
+  "root": "~/_desk/J5151",
+  "action": "move",
+  "job": "J5151",
+  "job_status": "done",
+  "rows": 1,
+  "non_main_rows": 1,
+  "classes": {
+   "unresolved": 1
+  },
+  "files": [
+   "~/_desk/J5151/take6_class.py"
+  ],
+  "file_only": true,
+  "move_only": [
+   "~/_desk/J5151/take6_class.py"
+  ],
+  "sha256": {
+   "take6_class.py": "67b439c83df8f0c283feb99161512bdb551c4d0b06fdbf115f697e5a473efe42"
+  },
+  "keep": [
+   "check_all.log",
+   "desk.md",
+   "make_runner.py",
+   "make_test.py",
+   "pr.md",
+   "every other file in ~/_desk/J5151"
+  ],
+  "precheck": "re-hash take6_class.py before moving (mismatch stops move and parks for Chief); re-verify J5151 is done and no process runs it; never move ~/_desk/J5151 wholesale",
+  "ruling": "J5296 (Round-2 follow-up to J4983, verified 2026-12-13): file-only move guard; move only take6_class.py in 01:00-06:00 NAS window after SHA256SUMS.txt match and leave MOVED_TO_NAS.txt"
+ },
+ {
+  "root": "/Volumes/MiniWork/desk/scratch",
+  "action": "move",
+  "jobs": [
+   "J5268",
+   "J5273"
+  ],
+  "job_status": "done",
+  "rows": 3,
+  "non_main_rows": 3,
+  "classes": {
+   "unresolved": 3
+  },
+  "files": [
+   "/Volumes/MiniWork/desk/scratch/j5268_mint_remaining_stills.py",
+   "/Volumes/MiniWork/desk/scratch/j5273_mint_fix01_stills.py",
+   "/Volumes/MiniWork/desk/scratch/j5273_package_fix01.py"
+  ],
+  "file_only": true,
+  "move_only": [
+   "/Volumes/MiniWork/desk/scratch/j5268_mint_remaining_stills.py",
+   "/Volumes/MiniWork/desk/scratch/j5273_mint_fix01_stills.py",
+   "/Volumes/MiniWork/desk/scratch/j5273_package_fix01.py"
+  ],
+  "sha256": {
+   "j5268_mint_remaining_stills.py": "84c4202e1a32467507407d0b5dc7841e1a12681b5ffca219a1a4d87daebb2abf",
+   "j5273_mint_fix01_stills.py": "d42a9d8e4da01aef2fe33c05595e6b1a96dc8b259959d90f48d09b6911a2e8ad",
+   "j5273_package_fix01.py": "5cdb650620f48ba39a0fe3321c597651cfad2b56990c5ed6573125fb3e2e3b5e"
+  },
+  "keep": [
+   "every other file and folder in /Volumes/MiniWork/desk/scratch (83+ sibling entries including chief/board-wt/hos)"
+  ],
+  "precheck": "re-hash each named .py file before moving (any mismatch stops that file and parks for Chief); re-verify J5268 and J5273 are done and no process runs them; never move /Volumes/MiniWork/desk/scratch wholesale",
+  "ruling": "J5296 (Round-2 follow-up to J4983, verified 2026-12-13): file-only move guard; move only the three listed .py files in 01:00-06:00 NAS window after SHA256SUMS.txt match and leave MOVED_TO_NAS.txt"
+ }
+]
