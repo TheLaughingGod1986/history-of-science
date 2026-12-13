@@ -372,3 +372,27 @@ Script score: **87.6/100** · REJECT
 -- gate:episode: FAIL
 SOME CHECKS FAILED
 ```
+
+
+## J5675 resumed — 13 December 2026: replacement opening locked
+
+Codex acting Chief locks v06 under SCRIPT_LOCK_J5675_v06.md. Gemini J5681 repair and fresh direct Chief checks resolve the opening flags. Parts02–05 remain byte-identical to original v02; original VO and J2659 preserved. Published lock plus completed J5675 enables J5676 only within VO_SCOPE_J5675_v06.md: 1,024 characters, one initial and at most one corrective opening take, maximum 6,008 credits including three bounded Scribe calls. No spend in this review. J5677 independent VO acceptance and J5669/J4643/J4644 remain required; no finished-film or picture PASS.
+
+```text
+-- durable desk handoffs: PASS
+-- email ratchet: PASS
+-- no media: PASS
+-- status board in sync: PASS
+-- ElevenLabs guard tests: PASS
+-- vo_check word tests: PASS
+-- atempo check tests: PASS
+-- voice speed (atempo <= 1.06): PASS
+-- contract tests: PASS
+-- package-lint: PASS
+**Decision:** PASS · **Score:** 90.8 / 100
+-- review:script surgery_script_master_v06.md: PASS
+**Decision:** PASS — VO / Gemini Veo allowed
+Script score: **90.8/100** · PASS
+-- gate:episode: PASS
+ALL CHECKS PASS
+```
