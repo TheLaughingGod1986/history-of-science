@@ -1,0 +1,121 @@
+{
+  "job": "J5202",
+  "hashes": {
+    "video_path": {
+      "sha256": "15dfde2ce61ad647dcfff644e30fddf54050c5a56dfc07550b57ae8616ae49f8",
+      "bytes": 1067142,
+      "match": true
+    },
+    "raw_download_path": {
+      "sha256": "27900b3a73e29e120c1a9fa57c36e067cac7b5676da99d7a026b5b9ee9b2db66",
+      "bytes": 2199614,
+      "match": true
+    },
+    "receipt_path": {
+      "sha256": "be11d99da8bc03cfcdfff66e592fa154d606922a3fbfa56c17414122089a11f9",
+      "bytes": 2033,
+      "match": true
+    },
+    "charge_audit_path": {
+      "sha256": "44d719d724979bc3fe81e0b07b866f30c6afef7a0c17ba7eb7a2a34804fd9d64",
+      "bytes": 389,
+      "match": true
+    },
+    "board_path": {
+      "sha256": "4d699bfc84c500312f2a009bebb837db4809b9be22c1c78e53932e0a09579d9c",
+      "bytes": 31887,
+      "match": true
+    },
+    "still_path": {
+      "sha256": "0d59003c56776bce1d8fcc1894eedff6a23cba914205e21d3c21f18923e954fb",
+      "bytes": 424292,
+      "match": true
+    }
+  },
+  "probe": {
+    "streams": [
+      {
+        "index": 0,
+        "codec_name": "h264",
+        "codec_long_name": "H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10",
+        "profile": "High",
+        "codec_type": "video",
+        "codec_tag_string": "avc1",
+        "codec_tag": "0x31637661",
+        "mime_codec_string": "avc1.64001f",
+        "width": 1280,
+        "height": 720,
+        "coded_width": 1280,
+        "coded_height": 720,
+        "has_b_frames": 2,
+        "pix_fmt": "yuv420p",
+        "level": 31,
+        "color_range": "tv",
+        "color_space": "smpte170m",
+        "color_transfer": "iec61966-2-1",
+        "color_primaries": "bt709",
+        "chroma_location": "left",
+        "field_order": "progressive",
+        "is_avc": "true",
+        "nal_length_size": "4",
+        "id": "0x1",
+        "r_frame_rate": "24/1",
+        "avg_frame_rate": "24/1",
+        "time_base": "1/90000",
+        "start_pts": 0,
+        "start_time": "0.000000",
+        "duration_ts": 720000,
+        "duration": "8.000000",
+        "bit_rate": "1063929",
+        "bits_per_raw_sample": "8",
+        "nb_frames": "192",
+        "extradata_size": 44,
+        "disposition": {
+          "default": 1,
+          "dub": 0,
+          "original": 0,
+          "comment": 0,
+          "lyrics": 0,
+          "karaoke": 0,
+          "forced": 0,
+          "hearing_impaired": 0,
+          "visual_impaired": 0,
+          "clean_effects": 0,
+          "attached_pic": 0,
+          "timed_thumbnails": 0,
+          "non_diegetic": 0,
+          "captions": 0,
+          "descriptions": 0,
+          "metadata": 0,
+          "dependent": 0,
+          "still_image": 0,
+          "multilayer": 0
+        },
+        "tags": {
+          "language": "und",
+          "handler_name": "ISO Media file produced by Google Inc."
+        }
+      }
+    ],
+    "format": {
+      "filename": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/04_Generated-Clips/archive_v01_retake7/P06_06a_origin_fifth_edition_t8.mp4",
+      "nb_streams": 1,
+      "nb_programs": 0,
+      "nb_stream_groups": 0,
+      "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+      "format_long_name": "QuickTime / MOV",
+      "start_time": "0.000000",
+      "duration": "8.000000",
+      "size": "1067142",
+      "bit_rate": "1067142",
+      "probe_score": 100,
+      "tags": {
+        "major_brand": "isom",
+        "minor_version": "512",
+        "compatible_brands": "isomiso2avc1mp41",
+        "encoder": "Lavf63.1.101"
+      }
+    }
+  },
+  "decode": "PASS"
+}
