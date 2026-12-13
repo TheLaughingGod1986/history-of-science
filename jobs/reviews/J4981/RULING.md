@@ -268,3 +268,62 @@ Result (13 Dec 2026, about 1 min): **15/15 eligible**. 0 missing, 0 wrong-typed,
 **Rechecks against HOS `main` `b2446fec` (13 Dec 2026):** 18/18 new `REGISTRY.json` keys equal the sha256 of their file at `main`. Note on the six test sources: their `source` is a bare basename, and each basename is unique in the repository, but they live in `02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/`, not under `tests/` (0 matches there); each was hashed at that unique path. 12/12 non-main hashes match (8 `non_main_sha256` rows, 4 file-only). 4/4 metadata-collision guards hold; 2 file-only guards present; 0 orphaned roots in the live `git worktree list --porcelain`. 17 destination ids: unique exactly, case-insensitively and with no prefix overlap.
 
 Rule kept for execution: re-run `r2_preflight.py preserve` and `dest` at sweep time; any root not `eligible`, or any `dest` verdict `STOP`, is excluded and parked. Execution still needs the elected Chief's acceptance of this manifest and of the separate test repair.
+
+### J5782 corrections (Chief ruling by codex on J5771, CHANGES REQUIRED, 13 Dec 2026; worker `claudecode`)
+
+Specification and evidence only. No cleanup ran, nothing was written to the NAS (the destination checks only lstat
+paths that do not exist yet), no git command ran in any orphaned root, no ledger changed. J5771, J5768, J5296 and J4659
+stay held; this authorises no Round-2 sweep. The test-parity part of the ruling is on PR #1065.
+
+**1. Fail closed on every scan error.** `os.walk` silently dropped `scandir` errors, so an unreadable directory looked
+like an empty one. `r2_preflight.py` no longer uses it: `inventory()` lists each directory explicitly, never descends
+into or through a symlink, and returns its errors (unlistable directory, unreadable entry, entry vanishing mid-scan,
+scan root not a real directory). Any error makes the destination check `STOP` and the preservation verdict
+`EXCLUDED pending evidence`. In `preserve`, tracked paths are now looked up in that one inventory, so a tracked file
+behind a symlinked directory counts as missing and is never read through the link. An unreadable pre-rewrite metadata
+entry, an unreadable metadata listing, an unreadable commit-map, `.git` pointer or HEAD, and an unparseable `ls-tree`
+row all exclude. Every scanned root must have only real directories as ancestors.
+
+**2. Validate the source against the exact manifest payload.** The CLI is now `dest roots_r2.json <root> <destination>`:
+it reads that one row, so the check is tied to its payload.
+- Directory roots: the root must be a real directory with no symlink ancestor and a complete inventory with no scan
+  error and no unsupported entry (only file, directory, symlink). Every listed `files` path must be a regular file in
+  it, and every `non_main_sha256` pin must match.
+- File-only roots (`~/_desk/J5151`, `/Volumes/MiniWork/desk/scratch`): the payload is exactly the four named `move_only`
+  files. Each must be a regular file directly in the row's root matching its `sha256` pin. The parent folder is never
+  inventoried, and a sibling is never payload: a destination holding any sibling, even with the same bytes, stops.
+- A missing, wrong-type or unreadable source is `STOP`. It used to give `fresh`, or `resume_same_source` against an
+  empty destination.
+- Destination comparison is against that payload (directory root: same relative paths; file-only: the flat basenames),
+  and an existing `SHA256SUMS.txt` must equal the one computed from the payload.
+
+The `destination_guard` text in all 17 rows of `roots_r2.json` now names the new CLI and the source rule. The 17
+unique destinations, the four file-only pins and the four orphaned-pointer collision guards are unchanged.
+
+**Tests.** `selftest` now runs 67 named synthetic checks, all passing (`J5782_evidence/selftest.txt`). They cover
+unreadable top-level and nested directories, each hiding an unrelated hidden payload, on the source side, the
+destination side and in preservation. The failures are injected by `PermissionError`, plus real `chmod 000` cases.
+They also cover unreadable files, missing, wrong-type, symlinked and symlink-ancestor sources, pin and manifest-file
+mismatches, an unsupported FIFO, both payload shapes (fresh, partial and complete resumes, sibling and nested-sibling
+intruders, pin mismatches, named file missing, a symlink, or outside the root), the existing destination mismatch
+cases, and preservation against a throwaway git repo (clean, hidden payload, unreadable directories, unreadable
+tracked file, tracked file behind a symlinked directory, unreadable or duplicate metadata, symlinked `.git` pointer,
+commit-map miss, root reached through a symlink ancestor).
+
+**Evidence on the real roots (13 Dec 2026; read-only):**
+- `preserve`: 15 of 15 orphaned roots `eligible`, 0 scan errors, 0 untracked non-cache entries. Tracked and cache
+  counts are identical to the J5771 run (`r2_preservation_evidence.json` regenerated, `J5782_evidence/preserve.txt`).
+- `dest`: all 17 rows validate their source and return `fresh` for a not-yet-existing dated destination
+  (`J5782_evidence/dest_rows.txt`). The two file-only payloads hold 1 and 3 files.
+- `r2_recheck.py` (new, read-only, reproducible) against HOS `main` `6ddc855d` (`J5782_evidence/recheck.json`):
+  - 18 of 18 new `REGISTRY.json` keys equal the sha256 of their source at `main`. The six bare test basenames each
+    resolve to exactly one path, in `02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/`.
+  - 12 of 12 non-main hashes match (8 `non_main_sha256`, 4 file-only).
+  - 4 of 4 collision guards hold.
+  - 17 of 17 destinations are unique (exactly, case-insensitively, no prefix overlap).
+  - 0 orphaned roots are in the live worktree list.
+- Ordinary compatibility tests on this branch: exit 0 (`compat_ordinary.txt`). `check_all.sh`: exit 0, ALL CHECKS PASS
+  (`check_all.txt`). Tool hashes are in `tool.sha`.
+
+Independent review needed from a non-producer: not codex, not claudecode, and not Gemini for the registry part. Then
+the elected Chief decides and merges.
