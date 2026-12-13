@@ -4,10 +4,34 @@ import {
   isOperatorRequestAuthenticated,
   isPublicPath,
 } from "@/lib/security/operator-auth";
+import {
+  isHoldingAllowed,
+  isHoldingMode,
+  holdingUnavailableResponse,
+} from "@/lib/holding-mode";
 
 export async function proxy(request: NextRequest) {
   const { pathname } = request.nextUrl;
   const method = request.method.toUpperCase();
+
+  // Holding mode (no DATABASE_URL) runs BEFORE isPublicPath: /go/*, APIs,
+  // OAuth callbacks, server actions and DB pages must never reach a handler.
+  if (isHoldingMode()) {
+    if (!isHoldingAllowed(method, pathname)) {
+      return holdingUnavailableResponse();
+    }
+    const res = NextResponse.next();
+    res.headers.set("Cache-Control", "no-store");
+    return res;
+  }
+
+  // Same 308 Next.js would send by default (skipTrailingSlashRedirect is set
+  // so the holding guard above sees the raw path first).
+  if (pathname.length > 1 && pathname.endsWith("/")) {
+    const url = new URL(request.url);
+    url.pathname = pathname.replace(/\/+$/, "") || "/";
+    return NextResponse.redirect(url, 308);
+  }
 
   if (isPublicPath(pathname)) {
     return NextResponse.next();
@@ -52,5 +76,5 @@ export async function proxy(request: NextRequest) {
 }
 
 export const config = {
-  matcher: ["/((?!_next/static|_next/image|favicon.ico).*)"],
+  matcher: ["/((?!_next/static|favicon.ico).*)"],
 };
