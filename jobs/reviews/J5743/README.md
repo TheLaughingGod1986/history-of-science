@@ -21,3 +21,18 @@ The old Create was not rerun.
 - Flag for reviewer: the cap shows a dark metallic sheen in the photo. The prompt keeps "dark turned cap" and names no material.
 
 Status: internal guides only. Flow attachment needs an independent non-producer review and a separate bounded still commission. The J5729/J5717/J5668/J5669/J5678/J4643/J4644 holds and Ben's watch holds are preserved.
+
+## J5754 repair (J5748 FIX: receipt directory durability)
+
+`persist_pre_create` now: refuses any existing receipt (no clobber, original kept) -> writes it with the unchanged shared
+`base.immutable_bytes` (O_EXCL, write, flush, fsync) -> F_FULLFSYNC of the file -> sync of the parent directory -> sync of
+the evidence-directory chain up to the filesystem root (covers directories made earlier by a plain mkdir) -> exact byte
+readback. Every failure raises GuardError, so no Create runs; a partial receipt stays on disk and `recovery_check` stops the
+next run for review (no automatic retry). Only this pre-Create path changed; no shared helper changed.
+
+Tests: `test_durability.py` 19/19 (file + parent-dir sync observed before the callback; new ancestor dirs synced;
+directory-open, directory-sync, parent-sync-after-write, file-sync, partial-write, invalid-readback, conflict and
+same-row failures all stop with no callback; real process exit keeps the receipt and blocks retry). Against the
+unrepaired driver 6/19 fail. Producer `test_driver.py` 12/12. J5748 `replay.py` (copied as `J5748_replay.py`) 9/9,
+observing file, file, directory syncs. Hashes in `J5754_BINDING.json`. Not accepted: needs an independent non-producer
+Chief review. The P4 receipt remains NOT RECOVERABLE.

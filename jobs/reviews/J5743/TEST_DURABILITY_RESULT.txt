@@ -1,0 +1,20 @@
+PASS file_sync_before_callback
+PASS parent_dir_sync_after_file_sync_before_callback
+PASS nothing_synced_after_callback_needed
+PASS receipt_content
+PASS new_ancestor_entries_synced_before_callback
+PASS dir_open_failure_no_callback
+PASS dir_sync_failure_no_callback
+PASS parent_dir_sync_failure_after_write_no_callback
+PASS file_sync_failure_no_callback
+PASS partial_write_no_callback_evidence_kept
+PASS invalid_readback_no_callback
+PASS conflict_no_callback_original_kept
+PASS existing_same_row_no_callback
+PASS restart_stops_filesync
+PASS restart_stops_partial
+PASS restart_stops_readback
+PASS restart_stops_parentsync
+PASS process_exit_receipt_kept_retry_blocked
+PASS base_helper_sha_bound
+{"all_pass": true, "n": 19, "results": {"file_sync_before_callback": true, "parent_dir_sync_after_file_sync_before_callback": true, "nothing_synced_after_callback_needed": true, "receipt_content": true, "new_ancestor_entries_synced_before_callback": true, "dir_open_failure_no_callback": true, "dir_sync_failure_no_callback": true, "parent_dir_sync_failure_after_write_no_callback": true, "file_sync_failure_no_callback": true, "partial_write_no_callback_evidence_kept": true, "invalid_readback_no_callback": true, "conflict_no_callback_original_kept": true, "existing_same_row_no_callback": true, "restart_stops_filesync": true, "restart_stops_partial": true, "restart_stops_readback": true, "restart_stops_parentsync": true, "process_exit_receipt_kept_retry_blocked": true, "base_helper_sha_bound": true}}

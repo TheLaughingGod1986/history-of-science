@@ -110,13 +110,65 @@ def dry_run():
     print(json.dumps({k: plan[k] for k in ('manifest_sha256', 'base_sha256', 'accounting_snapshot')}, indent=1))
     print(len(plan['rows']), 'rows;', [r['path'] for r in refs])
 
+def _sync_fd(fd):
+    """J5754: fsync, plus F_FULLFSYNC on macOS (plain fsync there does not flush the drive cache). Errors propagate."""
+    os.fsync(fd)
+    import fcntl
+    if hasattr(fcntl, 'F_FULLFSYNC'): fcntl.fcntl(fd, fcntl.F_FULLFSYNC)
+
+def _sync_dir(d):
+    """J5754: open the directory itself and sync it, so entries created in it survive a machine crash. Errors propagate."""
+    fd = os.open(str(d), os.O_RDONLY | getattr(os, 'O_DIRECTORY', 0))
+    try: _sync_fd(fd)
+    finally: os.close(fd)
+
+def ensure_durable_dir(d):
+    """J5754: establish the evidence directory durably. Any still-missing components are created one at a time and each
+    new entry's parent is synced; then the whole existing chain on the same filesystem is synced, from d upwards. This
+    covers directories made earlier by a plain mkdir (submit()'s EVID.mkdir, or base.immutable_bytes' mkdir(parents=True)),
+    because each directory's entry lives in its parent, which is in the chain."""
+    d = Path(os.path.abspath(d))
+    missing = []
+    p = d
+    while not p.exists():
+        missing.append(p); p = p.parent
+    for m in reversed(missing):
+        os.mkdir(m)            # FileExistsError (race) propagates: treated as a stop, never a retry
+        _sync_dir(m.parent)
+    dev = os.stat(d).st_dev
+    p = d
+    while True:
+        _sync_dir(p)
+        if p.parent == p or os.stat(p.parent).st_dev != dev: break
+        p = p.parent
+
+def durable_new_file(path, data):
+    """J5754: no-clobber create via the shared base.immutable_bytes (unchanged; opens 'xb' = O_EXCL, writes, flushes,
+    fsyncs), then F_FULLFSYNC of the file contents and a sync of the parent directory so the new name is durable.
+    Any existing file (identical or not) is a conflict: it is left untouched and GuardError is raised (the helper alone
+    would silently accept identical bytes without syncing). A partial file left by a failure is NOT removed:
+    recovery_check() then stops the next run for review."""
+    if os.path.lexists(path):
+        raise base.GuardError(f'pre-Create accounting snapshot already exists (no clobber, review required): {path}')
+    base.immutable_bytes(path, data)
+    fd = os.open(str(path), os.O_RDONLY)
+    try: _sync_fd(fd)
+    finally: os.close(fd)
+    _sync_dir(path.parent)
+
 def persist_pre_create(t, snap):
-    """J5743: write the shared-accounting snapshot immutably (fsync) before EACH Create. Raises GuardError on any failure."""
+    """J5743/J5754: write the shared-accounting snapshot durably before EACH Create. Raises GuardError on any failure, so
+    no Create runs. Order: no-clobber check -> O_EXCL create + write + fsync (shared helper) -> F_FULLFSYNC file ->
+    sync parent dir -> sync evidence-dir chain -> byte readback. The file is written before the directory syncs so that
+    any later sync failure leaves the receipt on disk as a trace: recovery_check() then stops the next run for review."""
     path = EVID / f'{t}.pre_create_accounting.json'
+    data = (json.dumps(dict(snap, row_tag=t, written_at=now())) + '\n').encode()
     try:
-        base.immutable_bytes(path, (json.dumps(dict(snap, row_tag=t, written_at=now())) + '\n').encode())
-        if not path.exists() or json.loads(path.read_text()).get('read_at') != snap['read_at']:
-            raise base.GuardError(f'pre-Create accounting snapshot not durable: {path}')
+        durable_new_file(path, data)
+        ensure_durable_dir(EVID)
+        back = path.read_bytes()
+        if back != data or json.loads(back).get('read_at') != snap['read_at']:
+            raise base.GuardError(f'pre-Create accounting snapshot readback mismatch: {path}')
     except base.GuardError: raise
     except BaseException as e:
         raise base.GuardError(f'pre-Create accounting snapshot write failed: {e!r}')

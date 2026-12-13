@@ -1,0 +1,28 @@
+{
+  "driver_sha256": "9822355d569126256d01c4eaeb92f7f2c22f6c893e18830322aa49e3d8cc44ad",
+  "imported_base_sha256": "aa1a51166be7b09e5a9a5034741a1e98438e755ba5375d28f1394fc07202d1ec",
+  "results": {
+    "partial_write_blocks_callback": true,
+    "file_fsync_failure_blocks_callback": true,
+    "invalid_readback_blocks_callback": true,
+    "conflict_blocks_and_preserves_original": true,
+    "partial_restart_blocks": true,
+    "fsync_restart_blocks": true,
+    "readback_restart_blocks": true,
+    "abrupt_process_exit_retains_snapshot_and_blocks_retry": true,
+    "directory_durability_failure_blocks_callback": true
+  },
+  "directory_sync_observation": {
+    "fsync_descriptors": [
+      "file",
+      "file",
+      "directory"
+    ],
+    "callback_count": 0,
+    "guard_error": true
+  },
+  "passed": 9,
+  "total": 9,
+  "all_pass": true,
+  "limitation": "Offline fault injection and process-exit replay; no power-loss experiment or live Create."
+}
