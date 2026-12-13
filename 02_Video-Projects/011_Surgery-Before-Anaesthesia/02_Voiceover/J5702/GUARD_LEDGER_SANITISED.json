@@ -1,0 +1,18 @@
+[
+  {
+    "time": "2026-12-13T03:56:31+00:00",
+    "script": "record_corrective.py",
+    "endpoint": "/v1/text-to-speech/kDch6ACCIpqgQ0NsU9kk",
+    "chars": 1024,
+    "status": 200,
+    "left_before": 55008
+  },
+  {
+    "time": "2026-12-13T03:56:40+00:00",
+    "script": "record_corrective.py",
+    "endpoint": "/v1/speech-to-text",
+    "chars": 0,
+    "status": 200,
+    "left_before": 54557
+  }
+]
