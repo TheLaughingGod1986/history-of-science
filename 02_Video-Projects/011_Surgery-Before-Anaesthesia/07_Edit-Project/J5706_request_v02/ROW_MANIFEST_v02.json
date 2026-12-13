@@ -39,7 +39,24 @@
    },
    "coverage": "OK: 190 native frames >= needed",
    "j2659_window_unchanged": true,
-   "route": "Flow, original model: Veo 3.1 - Lite"
+   "route": "Flow, original model: Veo 3.1 - Lite",
+   "route_v02": {
+    "tool": "Flow",
+    "model": "Veo 3.1 - Lite",
+    "why": "HOS default model",
+    "outputs": "x1",
+    "duration_ui": "8s",
+    "resolution": "720p",
+    "aspect": "16:9"
+   },
+   "cap_v02": {
+    "video_takes_max": 1,
+    "video_credits_max": 5,
+    "still_takes_max": 1,
+    "still_credits_max": 0,
+    "optional_if_P4_09a_option_B": null,
+    "second_take": "not included; any retake needs a new Chief cap"
+   }
   },
   {
    "row_id": "P2:10a",
@@ -74,7 +91,24 @@
    },
    "coverage": "OK: 190 native frames >= needed",
    "j2659_window_unchanged": true,
-   "route": "Flow, original model: Veo 3.1 - Lite"
+   "route": "Flow, original model: Veo 3.1 - Lite",
+   "route_v02": {
+    "tool": "Flow",
+    "model": "Veo 3.1 - Lite",
+    "why": "HOS default model",
+    "outputs": "x1",
+    "duration_ui": "8s",
+    "resolution": "720p",
+    "aspect": "16:9"
+   },
+   "cap_v02": {
+    "video_takes_max": 1,
+    "video_credits_max": 5,
+    "still_takes_max": 1,
+    "still_credits_max": 0,
+    "optional_if_P4_09a_option_B": null,
+    "second_take": "not included; any retake needs a new Chief cap"
+   }
   },
   {
    "row_id": "P3:03a",
@@ -111,7 +145,24 @@
    },
    "coverage": "OK: 190 native frames >= needed",
    "j2659_window_unchanged": true,
-   "route": "Flow, original model: Veo 3.1 - Lite"
+   "route": "Flow, original model: Veo 3.1 - Lite",
+   "route_v02": {
+    "tool": "Flow",
+    "model": "Veo 3.1 - Lite",
+    "why": "HOS default model",
+    "outputs": "x1",
+    "duration_ui": "8s",
+    "resolution": "720p",
+    "aspect": "16:9"
+   },
+   "cap_v02": {
+    "video_takes_max": 1,
+    "video_credits_max": 5,
+    "still_takes_max": 1,
+    "still_credits_max": 0,
+    "optional_if_P4_09a_option_B": null,
+    "second_take": "not included; any retake needs a new Chief cap"
+   }
   },
   {
    "row_id": "P3:03b",
@@ -148,7 +199,24 @@
    },
    "coverage": "OK: 190 native frames >= needed",
    "j2659_window_unchanged": true,
-   "route": "Flow, original model: Veo 3.1 - Lite"
+   "route": "Flow, original model: Veo 3.1 - Lite",
+   "route_v02": {
+    "tool": "Flow",
+    "model": "Veo 3.1 - Lite",
+    "why": "HOS default model",
+    "outputs": "x1",
+    "duration_ui": "8s",
+    "resolution": "720p",
+    "aspect": "16:9"
+   },
+   "cap_v02": {
+    "video_takes_max": 1,
+    "video_credits_max": 5,
+    "still_takes_max": 1,
+    "still_credits_max": 0,
+    "optional_if_P4_09a_option_B": null,
+    "second_take": "not included; any retake needs a new Chief cap"
+   }
   },
   {
    "row_id": "P3:04b",
@@ -185,7 +253,24 @@
    },
    "coverage": "ROUTE PROPOSED: Omni observed 192; unresolved until the new take is probed",
    "j2659_window_unchanged": true,
-   "route": "Flow Omni 1.2 Flash (not original Lite): Lite returned 190 frames in 35/36 J4642 outputs, Omni 192 in 27/27 (FRAME_COUNT_EVIDENCE.json). Accept only if ffprobe nb_frames >= 192; otherwise coverage stays UNRESOLVED. Never stretch, freeze, loop or shift cuts."
+   "route": "Flow Omni 1.2 Flash (not original Lite): Lite returned 190 frames in 35/36 J4642 outputs, Omni 192 in 27/27 (FRAME_COUNT_EVIDENCE.json). Accept only if ffprobe nb_frames >= 192; otherwise coverage stays UNRESOLVED. Never stretch, freeze, loop or shift cuts.",
+   "route_v02": {
+    "tool": "Flow",
+    "model": "Omni 1.2 Flash",
+    "why": "documented Lite failure: Lite gave 190 native frames in 35/36 J4642 outputs, window needs >=192; Omni gave 192 in 27/27",
+    "outputs": "x1",
+    "duration_ui": "8s",
+    "resolution": "720p",
+    "aspect": "16:9"
+   },
+   "cap_v02": {
+    "video_takes_max": 1,
+    "video_credits_max": 24,
+    "still_takes_max": 1,
+    "still_credits_max": 0,
+    "optional_if_P4_09a_option_B": null,
+    "second_take": "not included; any retake needs a new Chief cap"
+   }
   },
   {
    "row_id": "P3:05a",
@@ -222,7 +307,24 @@
    },
    "coverage": "ROUTE PROPOSED: Omni observed 192; unresolved until the new take is probed",
    "j2659_window_unchanged": true,
-   "route": "Flow Omni 1.2 Flash (not original Lite): Lite returned 190 frames in 35/36 J4642 outputs, Omni 192 in 27/27 (FRAME_COUNT_EVIDENCE.json). Accept only if ffprobe nb_frames >= 192; otherwise coverage stays UNRESOLVED. Never stretch, freeze, loop or shift cuts."
+   "route": "Flow Omni 1.2 Flash (not original Lite): Lite returned 190 frames in 35/36 J4642 outputs, Omni 192 in 27/27 (FRAME_COUNT_EVIDENCE.json). Accept only if ffprobe nb_frames >= 192; otherwise coverage stays UNRESOLVED. Never stretch, freeze, loop or shift cuts.",
+   "route_v02": {
+    "tool": "Flow",
+    "model": "Omni 1.2 Flash",
+    "why": "documented Lite failure: Lite gave 190 native frames in 35/36 J4642 outputs, window needs >=192; Omni gave 192 in 27/27",
+    "outputs": "x1",
+    "duration_ui": "8s",
+    "resolution": "720p",
+    "aspect": "16:9"
+   },
+   "cap_v02": {
+    "video_takes_max": 1,
+    "video_credits_max": 24,
+    "still_takes_max": 1,
+    "still_credits_max": 0,
+    "optional_if_P4_09a_option_B": null,
+    "second_take": "not included; any retake needs a new Chief cap"
+   }
   },
   {
    "row_id": "P3:06a",
@@ -259,7 +361,24 @@
    },
    "coverage": "OK: 190 native frames >= needed",
    "j2659_window_unchanged": true,
-   "route": "Flow, original model: Omni 1.2 Flash"
+   "route": "Flow, original model: Omni 1.2 Flash",
+   "route_v02": {
+    "tool": "Flow",
+    "model": "Omni 1.2 Flash",
+    "why": "character consistency (morton27) across a multi-row sequence",
+    "outputs": "x1",
+    "duration_ui": "8s",
+    "resolution": "720p",
+    "aspect": "16:9"
+   },
+   "cap_v02": {
+    "video_takes_max": 1,
+    "video_credits_max": 24,
+    "still_takes_max": 1,
+    "still_credits_max": 0,
+    "optional_if_P4_09a_option_B": null,
+    "second_take": "not included; any retake needs a new Chief cap"
+   }
   },
   {
    "row_id": "P3:06b",
@@ -297,7 +416,24 @@
    },
    "coverage": "OK: 190 native frames >= needed",
    "j2659_window_unchanged": true,
-   "route": "Flow, original model: Omni 1.2 Flash"
+   "route": "Flow, original model: Omni 1.2 Flash",
+   "route_v02": {
+    "tool": "Flow",
+    "model": "Omni 1.2 Flash",
+    "why": "character consistency (morton27, abbott) across a multi-row sequence",
+    "outputs": "x1",
+    "duration_ui": "8s",
+    "resolution": "720p",
+    "aspect": "16:9"
+   },
+   "cap_v02": {
+    "video_takes_max": 1,
+    "video_credits_max": 24,
+    "still_takes_max": 1,
+    "still_credits_max": 0,
+    "optional_if_P4_09a_option_B": null,
+    "second_take": "not included; any retake needs a new Chief cap"
+   }
   },
   {
    "row_id": "P3:07a",
@@ -334,7 +470,24 @@
    },
    "coverage": "OK: 190 native frames >= needed",
    "j2659_window_unchanged": true,
-   "route": "Flow, original model: Omni 1.2 Flash"
+   "route": "Flow, original model: Omni 1.2 Flash",
+   "route_v02": {
+    "tool": "Flow",
+    "model": "Omni 1.2 Flash",
+    "why": "character consistency (abbott) across a multi-row sequence",
+    "outputs": "x1",
+    "duration_ui": "8s",
+    "resolution": "720p",
+    "aspect": "16:9"
+   },
+   "cap_v02": {
+    "video_takes_max": 1,
+    "video_credits_max": 24,
+    "still_takes_max": 1,
+    "still_credits_max": 0,
+    "optional_if_P4_09a_option_B": null,
+    "second_take": "not included; any retake needs a new Chief cap"
+   }
   },
   {
    "row_id": "P3:08a",
@@ -372,7 +525,24 @@
    },
    "coverage": "OK: 190 native frames >= needed",
    "j2659_window_unchanged": true,
-   "route": "Flow, original model: Veo 3.1 - Lite"
+   "route": "Flow, original model: Veo 3.1 - Lite",
+   "route_v02": {
+    "tool": "Flow",
+    "model": "Veo 3.1 - Lite",
+    "why": "HOS default model",
+    "outputs": "x1",
+    "duration_ui": "8s",
+    "resolution": "720p",
+    "aspect": "16:9"
+   },
+   "cap_v02": {
+    "video_takes_max": 1,
+    "video_credits_max": 5,
+    "still_takes_max": 1,
+    "still_credits_max": 0,
+    "optional_if_P4_09a_option_B": null,
+    "second_take": "not included; any retake needs a new Chief cap"
+   }
   },
   {
    "row_id": "P3:08b",
@@ -410,7 +580,24 @@
    },
    "coverage": "OK: 190 native frames >= needed",
    "j2659_window_unchanged": true,
-   "route": "Flow, original model: Veo 3.1 - Lite"
+   "route": "Flow, original model: Veo 3.1 - Lite",
+   "route_v02": {
+    "tool": "Flow",
+    "model": "Veo 3.1 - Lite",
+    "why": "HOS default model",
+    "outputs": "x1",
+    "duration_ui": "8s",
+    "resolution": "720p",
+    "aspect": "16:9"
+   },
+   "cap_v02": {
+    "video_takes_max": 1,
+    "video_credits_max": 5,
+    "still_takes_max": 1,
+    "still_credits_max": 0,
+    "optional_if_P4_09a_option_B": null,
+    "second_take": "not included; any retake needs a new Chief cap"
+   }
   },
   {
    "row_id": "P3:10a",
@@ -445,7 +632,24 @@
    },
    "coverage": "OK: 190 native frames >= needed",
    "j2659_window_unchanged": true,
-   "route": "Flow, original model: Veo 3.1 - Lite"
+   "route": "Flow, original model: Veo 3.1 - Lite",
+   "route_v02": {
+    "tool": "Flow",
+    "model": "Veo 3.1 - Lite",
+    "why": "HOS default model",
+    "outputs": "x1",
+    "duration_ui": "8s",
+    "resolution": "720p",
+    "aspect": "16:9"
+   },
+   "cap_v02": {
+    "video_takes_max": 1,
+    "video_credits_max": 5,
+    "still_takes_max": 1,
+    "still_credits_max": 0,
+    "optional_if_P4_09a_option_B": null,
+    "second_take": "not included; any retake needs a new Chief cap"
+   }
   },
   {
    "row_id": "P4:02b",
@@ -480,7 +684,24 @@
    },
    "coverage": "OK: 190 native frames >= needed",
    "j2659_window_unchanged": true,
-   "route": "Flow, original model: Omni 1.2 Flash"
+   "route": "Flow, original model: Omni 1.2 Flash",
+   "route_v02": {
+    "tool": "Flow",
+    "model": "Veo 3.1 - Lite",
+    "why": "v01 assigned Omni with no recorded reason; no named character, no fragile-light source in the brief; Lite default. Omni only after a documented Lite UAT failure, as a separately approved second take",
+    "outputs": "x1",
+    "duration_ui": "8s",
+    "resolution": "720p",
+    "aspect": "16:9"
+   },
+   "cap_v02": {
+    "video_takes_max": 1,
+    "video_credits_max": 5,
+    "still_takes_max": 1,
+    "still_credits_max": 0,
+    "optional_if_P4_09a_option_B": null,
+    "second_take": "not included; any retake needs a new Chief cap"
+   }
   },
   {
    "row_id": "P4:03b",
@@ -515,7 +736,24 @@
    },
    "coverage": "OK: 190 native frames >= needed",
    "j2659_window_unchanged": true,
-   "route": "Flow, original model: Omni 1.2 Flash"
+   "route": "Flow, original model: Omni 1.2 Flash",
+   "route_v02": {
+    "tool": "Flow",
+    "model": "Veo 3.1 - Lite",
+    "why": "v01 assigned Omni with no recorded reason; no named character, no fragile-light source in the brief; Lite default. Omni only after a documented Lite UAT failure, as a separately approved second take",
+    "outputs": "x1",
+    "duration_ui": "8s",
+    "resolution": "720p",
+    "aspect": "16:9"
+   },
+   "cap_v02": {
+    "video_takes_max": 1,
+    "video_credits_max": 5,
+    "still_takes_max": 1,
+    "still_credits_max": 0,
+    "optional_if_P4_09a_option_B": null,
+    "second_take": "not included; any retake needs a new Chief cap"
+   }
   },
   {
    "row_id": "P4:04a",
@@ -550,7 +788,24 @@
    },
    "coverage": "OK: 190 native frames >= needed",
    "j2659_window_unchanged": true,
-   "route": "Flow, original model: Veo 3.1 - Lite"
+   "route": "Flow, original model: Veo 3.1 - Lite",
+   "route_v02": {
+    "tool": "Flow",
+    "model": "Veo 3.1 - Lite",
+    "why": "HOS default model",
+    "outputs": "x1",
+    "duration_ui": "8s",
+    "resolution": "720p",
+    "aspect": "16:9"
+   },
+   "cap_v02": {
+    "video_takes_max": 1,
+    "video_credits_max": 5,
+    "still_takes_max": 1,
+    "still_credits_max": 0,
+    "optional_if_P4_09a_option_B": null,
+    "second_take": "not included; any retake needs a new Chief cap"
+   }
   },
   {
    "row_id": "P4:04b",
@@ -585,7 +840,24 @@
    },
    "coverage": "OK: 190 native frames >= needed",
    "j2659_window_unchanged": true,
-   "route": "Flow, original model: Veo 3.1 - Lite"
+   "route": "Flow, original model: Veo 3.1 - Lite",
+   "route_v02": {
+    "tool": "Flow",
+    "model": "Veo 3.1 - Lite",
+    "why": "HOS default model",
+    "outputs": "x1",
+    "duration_ui": "8s",
+    "resolution": "720p",
+    "aspect": "16:9"
+   },
+   "cap_v02": {
+    "video_takes_max": 1,
+    "video_credits_max": 5,
+    "still_takes_max": 1,
+    "still_credits_max": 0,
+    "optional_if_P4_09a_option_B": null,
+    "second_take": "not included; any retake needs a new Chief cap"
+   }
   },
   {
    "row_id": "P4:05a",
@@ -620,7 +892,24 @@
    },
    "coverage": "OK: 190 native frames >= needed",
    "j2659_window_unchanged": true,
-   "route": "Flow, original model: Omni 1.2 Flash"
+   "route": "Flow, original model: Omni 1.2 Flash",
+   "route_v02": {
+    "tool": "Flow",
+    "model": "Veo 3.1 - Lite",
+    "why": "v01 assigned Omni with no recorded reason; no named character, no fragile-light source in the brief; Lite default. Omni only after a documented Lite UAT failure, as a separately approved second take",
+    "outputs": "x1",
+    "duration_ui": "8s",
+    "resolution": "720p",
+    "aspect": "16:9"
+   },
+   "cap_v02": {
+    "video_takes_max": 1,
+    "video_credits_max": 5,
+    "still_takes_max": 1,
+    "still_credits_max": 0,
+    "optional_if_P4_09a_option_B": null,
+    "second_take": "not included; any retake needs a new Chief cap"
+   }
   },
   {
    "row_id": "P4:05b",
@@ -655,7 +944,24 @@
    },
    "coverage": "OK: 190 native frames >= needed",
    "j2659_window_unchanged": true,
-   "route": "Flow, original model: Omni 1.2 Flash"
+   "route": "Flow, original model: Omni 1.2 Flash",
+   "route_v02": {
+    "tool": "Flow",
+    "model": "Veo 3.1 - Lite",
+    "why": "v01 assigned Omni with no recorded reason; no named character, no fragile-light source in the brief; Lite default. Omni only after a documented Lite UAT failure, as a separately approved second take",
+    "outputs": "x1",
+    "duration_ui": "8s",
+    "resolution": "720p",
+    "aspect": "16:9"
+   },
+   "cap_v02": {
+    "video_takes_max": 1,
+    "video_credits_max": 5,
+    "still_takes_max": 1,
+    "still_credits_max": 0,
+    "optional_if_P4_09a_option_B": null,
+    "second_take": "not included; any retake needs a new Chief cap"
+   }
   },
   {
    "row_id": "P4:07a",
@@ -690,7 +996,24 @@
    },
    "coverage": "OK: 190 native frames >= needed",
    "j2659_window_unchanged": true,
-   "route": "Flow, original model: Veo 3.1 - Lite"
+   "route": "Flow, original model: Veo 3.1 - Lite",
+   "route_v02": {
+    "tool": "Flow",
+    "model": "Veo 3.1 - Lite",
+    "why": "HOS default model",
+    "outputs": "x1",
+    "duration_ui": "8s",
+    "resolution": "720p",
+    "aspect": "16:9"
+   },
+   "cap_v02": {
+    "video_takes_max": 1,
+    "video_credits_max": 5,
+    "still_takes_max": 1,
+    "still_credits_max": 0,
+    "optional_if_P4_09a_option_B": null,
+    "second_take": "not included; any retake needs a new Chief cap"
+   }
   },
   {
    "row_id": "P4:07b",
@@ -725,7 +1048,24 @@
    },
    "coverage": "OK: 190 native frames >= needed",
    "j2659_window_unchanged": true,
-   "route": "Flow, original model: Veo 3.1 - Lite"
+   "route": "Flow, original model: Veo 3.1 - Lite",
+   "route_v02": {
+    "tool": "Flow",
+    "model": "Veo 3.1 - Lite",
+    "why": "HOS default model",
+    "outputs": "x1",
+    "duration_ui": "8s",
+    "resolution": "720p",
+    "aspect": "16:9"
+   },
+   "cap_v02": {
+    "video_takes_max": 1,
+    "video_credits_max": 5,
+    "still_takes_max": 1,
+    "still_credits_max": 0,
+    "optional_if_P4_09a_option_B": null,
+    "second_take": "not included; any retake needs a new Chief cap"
+   }
   },
   {
    "row_id": "P4:08a",
@@ -767,7 +1107,24 @@
    },
    "coverage": "OK: 190 native frames >= needed",
    "j2659_window_unchanged": true,
-   "route": "Flow, original model: Veo 3.1 - Lite"
+   "route": "Flow, original model: Veo 3.1 - Lite",
+   "route_v02": {
+    "tool": "Flow",
+    "model": "Veo 3.1 - Lite",
+    "why": "HOS default model",
+    "outputs": "x1",
+    "duration_ui": "8s",
+    "resolution": "720p",
+    "aspect": "16:9"
+   },
+   "cap_v02": {
+    "video_takes_max": 1,
+    "video_credits_max": 5,
+    "still_takes_max": 1,
+    "still_credits_max": 0,
+    "optional_if_P4_09a_option_B": null,
+    "second_take": "not included; any retake needs a new Chief cap"
+   }
   },
   {
    "row_id": "P4:09a",
@@ -809,7 +1166,29 @@
    },
    "coverage": "OK: 190 native frames >= needed",
    "j2659_window_unchanged": true,
-   "route": "Flow, original model: Veo 3.1 - Lite"
+   "route": "Flow, original model: Veo 3.1 - Lite",
+   "route_v02": {
+    "tool": "Flow",
+    "model": "Veo 3.1 - Lite",
+    "why": "HOS default model",
+    "outputs": "x1",
+    "duration_ui": "8s",
+    "resolution": "720p",
+    "aspect": "16:9"
+   },
+   "cap_v02": {
+    "video_takes_max": 0,
+    "video_credits_max": 0,
+    "still_takes_max": 0,
+    "still_credits_max": 0,
+    "optional_if_P4_09a_option_B": {
+     "video_takes_max": 1,
+     "video_credits_max": 5,
+     "still_takes_max": 1,
+     "still_credits_max": 0
+    },
+    "second_take": "not included; any retake needs a new Chief cap"
+   }
   },
   {
    "row_id": "P4:09b",
@@ -853,7 +1232,24 @@
    },
    "coverage": "OK: 190 native frames >= needed",
    "j2659_window_unchanged": true,
-   "route": "Flow, original model: Omni 1.2 Flash"
+   "route": "Flow, original model: Omni 1.2 Flash",
+   "route_v02": {
+    "tool": "Flow",
+    "model": "Omni 1.2 Flash",
+    "why": "character consistency (liston) across a multi-row sequence",
+    "outputs": "x1",
+    "duration_ui": "8s",
+    "resolution": "720p",
+    "aspect": "16:9"
+   },
+   "cap_v02": {
+    "video_takes_max": 1,
+    "video_credits_max": 24,
+    "still_takes_max": 1,
+    "still_credits_max": 0,
+    "optional_if_P4_09a_option_B": null,
+    "second_take": "not included; any retake needs a new Chief cap"
+   }
   },
   {
    "row_id": "P5:02a",
@@ -897,7 +1293,24 @@
    },
    "coverage": "OK: 190 native frames >= needed",
    "j2659_window_unchanged": true,
-   "route": "Flow, original model: Omni 1.2 Flash"
+   "route": "Flow, original model: Omni 1.2 Flash",
+   "route_v02": {
+    "tool": "Flow",
+    "model": "Omni 1.2 Flash",
+    "why": "character consistency (liston) across a multi-row sequence",
+    "outputs": "x1",
+    "duration_ui": "8s",
+    "resolution": "720p",
+    "aspect": "16:9"
+   },
+   "cap_v02": {
+    "video_takes_max": 1,
+    "video_credits_max": 24,
+    "still_takes_max": 1,
+    "still_credits_max": 0,
+    "optional_if_P4_09a_option_B": null,
+    "second_take": "not included; any retake needs a new Chief cap"
+   }
   },
   {
    "row_id": "P5:02b",
@@ -941,7 +1354,24 @@
    },
    "coverage": "OK: 190 native frames >= needed",
    "j2659_window_unchanged": true,
-   "route": "Flow, original model: Veo 3.1 - Lite"
+   "route": "Flow, original model: Veo 3.1 - Lite",
+   "route_v02": {
+    "tool": "Flow",
+    "model": "Veo 3.1 - Lite",
+    "why": "HOS default model",
+    "outputs": "x1",
+    "duration_ui": "8s",
+    "resolution": "720p",
+    "aspect": "16:9"
+   },
+   "cap_v02": {
+    "video_takes_max": 1,
+    "video_credits_max": 5,
+    "still_takes_max": 1,
+    "still_credits_max": 0,
+    "optional_if_P4_09a_option_B": null,
+    "second_take": "not included; any retake needs a new Chief cap"
+   }
   },
   {
    "row_id": "P5:03b",
@@ -985,7 +1415,24 @@
    },
    "coverage": "OK: 190 native frames >= needed",
    "j2659_window_unchanged": true,
-   "route": "Flow, original model: Veo 3.1 - Lite"
+   "route": "Flow, original model: Veo 3.1 - Lite",
+   "route_v02": {
+    "tool": "Flow",
+    "model": "Veo 3.1 - Lite",
+    "why": "HOS default model",
+    "outputs": "x1",
+    "duration_ui": "8s",
+    "resolution": "720p",
+    "aspect": "16:9"
+   },
+   "cap_v02": {
+    "video_takes_max": 1,
+    "video_credits_max": 5,
+    "still_takes_max": 1,
+    "still_credits_max": 0,
+    "optional_if_P4_09a_option_B": null,
+    "second_take": "not included; any retake needs a new Chief cap"
+   }
   },
   {
    "row_id": "P5:04b",
@@ -1022,7 +1469,24 @@
    },
    "coverage": "OK: 190 native frames >= needed",
    "j2659_window_unchanged": true,
-   "route": "Flow, original model: Omni 1.2 Flash"
+   "route": "Flow, original model: Omni 1.2 Flash",
+   "route_v02": {
+    "tool": "Flow",
+    "model": "Omni 1.2 Flash",
+    "why": "character consistency (simpson) across a multi-row sequence",
+    "outputs": "x1",
+    "duration_ui": "8s",
+    "resolution": "720p",
+    "aspect": "16:9"
+   },
+   "cap_v02": {
+    "video_takes_max": 1,
+    "video_credits_max": 24,
+    "still_takes_max": 1,
+    "still_credits_max": 0,
+    "optional_if_P4_09a_option_B": null,
+    "second_take": "not included; any retake needs a new Chief cap"
+   }
   },
   {
    "row_id": "P5:05a",
@@ -1059,7 +1523,24 @@
    },
    "coverage": "OK: 190 native frames >= needed",
    "j2659_window_unchanged": true,
-   "route": "Flow, original model: Omni 1.2 Flash"
+   "route": "Flow, original model: Omni 1.2 Flash",
+   "route_v02": {
+    "tool": "Flow",
+    "model": "Omni 1.2 Flash",
+    "why": "character consistency (simpson) across a multi-row sequence",
+    "outputs": "x1",
+    "duration_ui": "8s",
+    "resolution": "720p",
+    "aspect": "16:9"
+   },
+   "cap_v02": {
+    "video_takes_max": 1,
+    "video_credits_max": 24,
+    "still_takes_max": 1,
+    "still_credits_max": 0,
+    "optional_if_P4_09a_option_B": null,
+    "second_take": "not included; any retake needs a new Chief cap"
+   }
   },
   {
    "row_id": "P5:05b",
@@ -1096,7 +1577,24 @@
    },
    "coverage": "OK: 190 native frames >= needed",
    "j2659_window_unchanged": true,
-   "route": "Flow, original model: Omni 1.2 Flash"
+   "route": "Flow, original model: Omni 1.2 Flash",
+   "route_v02": {
+    "tool": "Flow",
+    "model": "Omni 1.2 Flash",
+    "why": "character consistency (simpson) across a multi-row sequence",
+    "outputs": "x1",
+    "duration_ui": "8s",
+    "resolution": "720p",
+    "aspect": "16:9"
+   },
+   "cap_v02": {
+    "video_takes_max": 1,
+    "video_credits_max": 24,
+    "still_takes_max": 1,
+    "still_credits_max": 0,
+    "optional_if_P4_09a_option_B": null,
+    "second_take": "not included; any retake needs a new Chief cap"
+   }
   },
   {
    "row_id": "P5:07b",
@@ -1138,7 +1636,24 @@
    },
    "coverage": "OK: 190 native frames >= needed",
    "j2659_window_unchanged": true,
-   "route": "Flow, original model: Omni 1.2 Flash"
+   "route": "Flow, original model: Omni 1.2 Flash",
+   "route_v02": {
+    "tool": "Flow",
+    "model": "Veo 3.1 - Lite",
+    "why": "v01 assigned Omni with no recorded reason; no named character, no fragile-light source in the brief; Lite default. Omni only after a documented Lite UAT failure, as a separately approved second take",
+    "outputs": "x1",
+    "duration_ui": "8s",
+    "resolution": "720p",
+    "aspect": "16:9"
+   },
+   "cap_v02": {
+    "video_takes_max": 1,
+    "video_credits_max": 5,
+    "still_takes_max": 1,
+    "still_credits_max": 0,
+    "optional_if_P4_09a_option_B": null,
+    "second_take": "not included; any retake needs a new Chief cap"
+   }
   },
   {
    "row_id": "P5:09a",
@@ -1173,7 +1688,24 @@
    },
    "coverage": "OK: 190 native frames >= needed",
    "j2659_window_unchanged": true,
-   "route": "Flow, original model: Veo 3.1 - Lite"
+   "route": "Flow, original model: Veo 3.1 - Lite",
+   "route_v02": {
+    "tool": "Flow",
+    "model": "Veo 3.1 - Lite",
+    "why": "HOS default model",
+    "outputs": "x1",
+    "duration_ui": "8s",
+    "resolution": "720p",
+    "aspect": "16:9"
+   },
+   "cap_v02": {
+    "video_takes_max": 1,
+    "video_credits_max": 5,
+    "still_takes_max": 1,
+    "still_credits_max": 0,
+    "optional_if_P4_09a_option_B": null,
+    "second_take": "not included; any retake needs a new Chief cap"
+   }
   },
   {
    "row_id": "P5:15a",
@@ -1210,14 +1742,57 @@
     "tool": "Nano Banana 2 (Flow image)",
     "takes": 1,
     "displayed_price": "0 (to be confirmed on the day)",
-    "brief": "Stylised 3D animated historical scene, Pixar-meets-Arcane painterly lighting, rich period wood, brass and glass textures, no text, no letters, no numbers, no watermark, 16:9. Sunlit 1860s Glasgow bench: brass compound microscope and a Lister carbolic steam spray with its paired glass solution vessel (M0003436 arrangement) giving a fine straight spray across a surgical tray. All paper, labels, books, bottles and documents blank and unlettered; any sourced wording is added in edit by J5662. Spray: fine aqueous carbolic spray in straight diverging lines is allowed (sourced); no billowing cloud.",
+    "brief": "Stylised 3D animated historical scene, Pixar-meets-Arcane painterly lighting, rich period wood, brass and glass textures, no text, no letters, no numbers, no watermark, 16:9. Sunlit Victorian hospital bench (no decade or city cue): brass compound microscope and a Lister carbolic steam spray with its paired glass solution vessel (M0003436 arrangement) giving a fine straight spray across a surgical tray. All paper, labels, books, bottles and documents blank and unlettered; any sourced wording is added in edit by J5662. Spray: fine aqueous carbolic spray in straight diverging lines is allowed (sourced); no billowing cloud.",
     "generate_in_this_job": false
    },
    "coverage": "OK: 190 native frames >= needed",
    "j2659_window_unchanged": true,
-   "route": "Flow, original model: Omni 1.2 Flash"
+   "route": "Flow, original model: Omni 1.2 Flash",
+   "route_v02": {
+    "tool": "Flow",
+    "model": "Veo 3.1 - Lite",
+    "why": "v01 assigned Omni with no recorded reason; no named character, no fragile-light source in the brief; Lite default. Omni only after a documented Lite UAT failure, as a separately approved second take",
+    "outputs": "x1",
+    "duration_ui": "8s",
+    "resolution": "720p",
+    "aspect": "16:9"
+   },
+   "cap_v02": {
+    "video_takes_max": 1,
+    "video_credits_max": 5,
+    "still_takes_max": 1,
+    "still_credits_max": 0,
+    "optional_if_P4_09a_option_B": null,
+    "second_take": "not included; any retake needs a new Chief cap"
+   },
+   "flag_for_chief": "v01 brief set the scene on a '1860s Glasgow bench'. M0003436 is dated 1882 and Lister's spray is usually dated from c.1870-71 (Edinburgh), after his 1865-67 Glasgow carbolic dressings. The v02 brief drops the decade/city cue rather than asserting either date; Chief to confirm against the locked line (J5684 ruling 5 did not address the date)."
   }
  ],
  "clear_air_rows": 13,
- "pricing": "PENDING step 5: live Flow model list, displayed per-output prices, Ultra balance and pending charges not yet read. 426 credits (18 Lite x5 + 14 Omni x24) is historical arithmetic only, not a cap."
+ "pricing": {
+  "evidence": "FLOW_PRICE_EVIDENCE_2026-12-13.json",
+  "read_at_utc": [
+   "2026-12-13T05:02:14+00:00",
+   "2026-12-13T05:02:32+00:00"
+  ],
+  "ultra": true,
+  "balance_credits": 10050,
+  "pending_charge": false,
+  "shared_liability": 0,
+  "displayed_per_output": {
+   "Veo 3.1 - Lite": 5,
+   "Omni 1.2 Flash": 24
+  },
+  "rows_by_model": {
+   "Veo 3.1 - Lite": 21,
+   "Omni 1.2 Flash": 10
+  },
+  "proposed_total_ceiling_credits": 345,
+  "proposed_total_ceiling_with_P4_09a_option_B": 350,
+  "still_ceiling_credits": 0,
+  "one_take_limit": "one still and one video take per row; no automatic retake; a failed take returns to Chief",
+  "cash_gbp": 0,
+  "historical_426": "426 (18 Lite x5 + 14 Omni x24) is v01 arithmetic only, not a cap and not carried forward",
+  "status": "PROPOSED for the elected Chief (J5707); not an authorisation"
+ }
 }
