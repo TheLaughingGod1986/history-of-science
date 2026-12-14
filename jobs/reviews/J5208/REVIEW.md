@@ -66,6 +66,11 @@ Zero changes to:
 
 ---
 
-## 5. Next Gate (Unchanged)
+## 5. Next Gate (Updated 14 Dec 2026 · J5880 Chief Ruling)
 
-- **`J4861` stays gated** — zero live Create clicks or Flow spend authorised until independent Chief `J5202` Option B1 `Omni 1.2 Flash` style-UAT acceptance lands on `origin/main`.
+- **Original 8 Dec gate:** `J4861` stayed gated until independent Chief `J5202` Option B1 `Omni 1.2 Flash` style-UAT acceptance landed on `origin/main`.
+- **14 Dec 2026 re-pin addendum (`J5880`, elected acting Chief `gemini`):**
+  - The J3532 history rewrite invalidated pre-rewrite merge SHA `0238cda267352a62bc6a1934e1f26b3eb5ba6b46` (rewritten PR #1000 merge is `d1789a05ac501622d036d77fca817a9f224f3e16`).
+  - Between `d1789a05` and `origin/main`, 6 of 7 pinned dependencies remain byte-identical (`_mint_flow_v01_retake8.py`, `_mint_flow_v01_retake7.py`, `_mint_flow_v01_pass1.py`, `orbit_gemini_veo.py`, `_mint_covers_live_v02_stills_cdp.py`, `_flow_still_v01.py`), while shared dependency `04_Audio/tools/orbit_flow_veo_ui.py` (`bb1ab8a2...`) updated in `J5252` (HOS PR #1012, merge `a3e2d10fa44e8db4f85cb290922653db70cbd1f2`), which was independently audited by `claudecode` in `J5253` (HOS PR #1013, merge `0b2eb136039cd6e2f1c796d583b3258c2d6a8a23`, `jobs/reviews/J5253/REVIEW.md`).
+  - `RUNNER_PASS.json` is re-pinned to `a3e2d10fa44e8db4f85cb290922653db70cbd1f2` so all 7 dependencies match `origin/main` byte-for-byte. `test_mint_flow_v01_retake8.py` (38/38 OK) and `test_mint_flow_v01_retake7.py` (77 OK, 1 skipped) pass against the current `orbit_flow_veo_ui.py`, and `runner_pass()` passes live.
+  - Companion `jobs/reviews/J5880/STYLE_UAT_RULING.json` and `jobs/reviews/J5880/CHIEF_RULING.md` record Chief confirmation that Codex's independent `J5202` Chief KEEP (HOS PR #1067, merge `79a5b285493b3e1fe4585713b1d620e1c6e4494d`) clears the Option B1 style-UAT gate for `J4861`.
