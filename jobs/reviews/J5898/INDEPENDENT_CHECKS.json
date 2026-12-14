@@ -1,0 +1,148 @@
+{
+  "review_job": "J5898",
+  "reviewer": "gemini",
+  "checked_at_utc": "2026-12-14T16:33:00Z",
+  "prerequisites_before_create": {
+    "J5748_HOS_PR_1078_merged_at": "2026-12-14T13:42:33Z",
+    "J5748_HOS_PR_1078_merge_sha": "9ce4076ea1579900ebbed472a9f3257257745f6f",
+    "J5747_HOS_PR_1083_merged_at": "2026-12-14T14:35:21Z",
+    "J5747_HOS_PR_1083_merge_sha": "609cb54b954ffbb605d426808dec999d1a74493f",
+    "J5898_preupload_at": "2026-12-14T15:02:12Z",
+    "P3_06b_attempt_at": "2026-12-14T15:02:24Z",
+    "P3_06b_pre_ids_at": "2026-12-14T15:02:39Z",
+    "P3_06b_pre_create_accounting_at": "2026-12-14T15:03:06Z",
+    "P3_06b_create_entitlement_at": "2026-12-14T15:03:07+00:00",
+    "P3_06b_create_settings_at": "2026-12-14T15:03:08+00:00",
+    "P3_06b_attribution_at": "2026-12-14T15:04:07Z",
+    "P3_06b_receipt_at": "2026-12-14T15:04:18Z",
+    "P4_05a_attempt_at": "2026-12-14T15:04:18Z",
+    "P4_05a_pre_ids_at": "2026-12-14T15:04:32Z",
+    "P4_05a_pre_create_accounting_at": "2026-12-14T15:05:00Z",
+    "P4_05a_create_entitlement_at": "2026-12-14T15:05:01+00:00",
+    "P4_05a_create_settings_at": "2026-12-14T15:05:01+00:00",
+    "P4_05a_attribution_at": "2026-12-14T15:05:44Z",
+    "P4_05a_receipt_at": "2026-12-14T15:05:55Z",
+    "order_valid": true
+  },
+  "driver_audit": {
+    "accepted_driver_sha256": "9822355d569126256d01c4eaeb92f7f2c22f6c893e18830322aa49e3d8cc44ad",
+    "accepted_driver_matches_J5748": true,
+    "executed_driver_sha256": "5284930974e425a27a41f6574cdbf2df87bc22f945656f570f5fe3275ee347c3",
+    "ast_identical_persistence_and_guard_functions": [
+      "_sync_dir",
+      "_sync_fd",
+      "durable_new_file",
+      "ensure_durable_dir",
+      "gated_create",
+      "now",
+      "patch_settle",
+      "persist_pre_create",
+      "recovery_check",
+      "setup_paths",
+      "sha",
+      "stage_prior",
+      "tag"
+    ],
+    "changed_functions_reviewed_and_approved": [
+      "dry_run",
+      "load_rows",
+      "prompt_for",
+      "style_refs",
+      "submit"
+    ],
+    "imported_base_sha256": "aa1a51166be7b09e5a9a5034741a1e98438e755ba5375d28f1394fc07202d1ec",
+    "imported_base_matches_J5748": true
+  },
+  "brief_and_refs": {
+    "bindings_sha256": "cd9cff68b779bba955c539abdf245281911e318161cfdd34233b7782a6b602b1",
+    "P3_06b_prompt_v03_sha256": "5614c4f3f077fff96ed3ebf6a7431f4b9662458b6fe0fa4a138fb6c44b2a4664",
+    "P3_06b_full_prompt_sha256": "d03cc0104808993af48ab19095b6617ef4392aac3d63d5d6c1d22ca9a0f7cba6",
+    "P4_05a_prompt_v03_sha256": "631c2c2ccf6a37ff322c2a7779e2aac39c48c963d5cbe7ce930c5bfc484573a9",
+    "P4_05a_full_prompt_sha256": "73eff3802de2a4e1dfb090518bb1a3bdfd5cefb7ef719338346330feedcaeb11",
+    "inhaler_clause_only_replaced_both_rows": true,
+    "per_row_three_image_wrapper_rewritten": true,
+    "style_refs_verified": [
+      {
+        "rel": "04_Generated-Clips/_style_refs/04_sunny_window_v01.jpg",
+        "sha256": "cdb8b421fa121454bb62d9b6dfc1c782c7c95b1634d80c856bb95555cfdc4b45",
+        "disk_match": true
+      },
+      {
+        "rel": "04_Generated-Clips/_style_refs/10_mint_jar_v01.jpg",
+        "sha256": "311fe7b886f391eaabe32aabc0be1b1989e483dd814237c7095e3a118d423720",
+        "disk_match": true
+      }
+    ],
+    "anchor_verified": {
+      "row_id": "P3:06a",
+      "file": "J5747_morton_entry_v02/P3_06a_start_v02.png",
+      "sha256": "50162dd6b97d67a3d0187291a2d09b061d82304fd1986b94eb738e282812048a",
+      "nas_match_and_untouched": true,
+      "preupload_creates": 0,
+      "preupload_gallery_id": "d5fdd805-2454-49d6-8c42-650b9e60c711",
+      "preupload_id_in_both_pre_ids": true,
+      "armed_chips_visually_confirmed_both_rows": 3
+    },
+    "rejected_v01_or_archive_pixels_attached": false,
+    "paint_patch": false
+  },
+  "nas_and_attribution": {
+    "P3_06b": {
+      "nas_sha256": "ee1bcbd839bf4790b3e9b380570af735a545af8abbdb826f18feda31c16c1212",
+      "mini_scratch_sha256": "ee1bcbd839bf4790b3e9b380570af735a545af8abbdb826f18feda31c16c1212",
+      "bytes": 723161,
+      "size": [
+        1376,
+        768
+      ],
+      "matches_receipt_and_tile_reencode": true,
+      "pre_create_gallery_ids": 58,
+      "post_create_gallery_ids": 59,
+      "new_media_ids": [
+        "c3b0ba2e-d74d-45d4-a50e-6feaef26aa86"
+      ],
+      "new_id_absent_from_pre_ids": true,
+      "detail_prompt_exact": true
+    },
+    "P4_05a": {
+      "nas_sha256": "260b811b932fa8c361efa6aa80222b1a63fdccc89d7ec5b1b0ee6ec9d4c684fe",
+      "mini_scratch_sha256": "260b811b932fa8c361efa6aa80222b1a63fdccc89d7ec5b1b0ee6ec9d4c684fe",
+      "bytes": 918663,
+      "size": [
+        1376,
+        768
+      ],
+      "matches_receipt_and_tile_reencode": true,
+      "pre_create_gallery_ids": 59,
+      "post_create_gallery_ids": 60,
+      "new_media_ids": [
+        "5ea89dcc-d495-4fa7-a65b-60bd27b63d04"
+      ],
+      "new_id_absent_from_pre_ids": true,
+      "detail_prompt_exact": true
+    },
+    "nas_other_real_pngs_checked_for_duplicates": 219,
+    "duplicates_found": 0
+  },
+  "visual_checks": {
+    "P4_05a_globe_two_necks_clear_mouthpiece": "PASS (exact two necks, short dark valve collar, separate transparent flanged glass mouthpiece, damp sea sponges in clear liquid meniscus, matches P3:06a v02 and L0018234)",
+    "P4_05a_extra_desk_props_unlettered": "PASS (inkwell/quill, cork, spectacles, closed leather folios all 100% blank and unlettered)",
+    "P4_05a_dust_motes": "PASS (clear_air_applies=false in J5712 v03; motes localized around gloved hand slamming paper in sunbeam; air around glass globe and necks completely clear)",
+    "P3_06b_globe_neck_count": "FAIL (4x crop confirms THREE necks: left mouthpiece neck, top vertical neck, plus unmistakable extra open glass neck at upper right)",
+    "P3_06b_abbott_neck_side": "FAIL (3x crop confirms Abbott sits on left facing screen-right, exposing RIGHT neck only; LEFT neck required for P3:06b/P3:08a/P3:08b is hidden)",
+    "P3_06b_background_plant_jars": "MINOR_CLEANUP_FOR_V02 (drop glass plant jars on background side table)"
+  },
+  "accounting_and_privacy": {
+    "creates": 2,
+    "retries": 0,
+    "credits": 0,
+    "gbp": 0,
+    "balance_before": 9930,
+    "balance_after": 9930,
+    "pre_create_pending": false,
+    "pre_create_liability": 0,
+    "pre_create_active_reservations_count": 8,
+    "pr_1085_emails_found": 0,
+    "pr_1085_hosted_checks": "ALL_SUCCESS (no-desk-close, no-media, tests)"
+  }
+}
