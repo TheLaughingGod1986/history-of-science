@@ -1,0 +1,120 @@
+{
+  "job": "J5748",
+  "repair_job": "J5754",
+  "audit_date_utc": "2026-12-14",
+  "auditor": "gemini",
+  "producer": "claudecode",
+  "initial_fix_reviewer": "codex",
+  "authority_status": "ADVISORY_ONLY_HANDED_BACK_TO_ELECTED_CHIEF_CODEX",
+  "authority_note": "Gemini started the session as elected acting Chief, but chief_relay.py status re-checked prior to protected calls showed Chief: Codex (UP/ready after 12:43:19Z retry expiry). Per AGENTS.md Chief failover handback rule, no merge, no Chief PASS, and no queue mutation were executed by Gemini.",
+  "recommended_chief_verdict": "ACCEPT_SCOPED_PRE_CREATE_DURABILITY_CODE_ONLY",
+  "pr1060": {
+    "repo": "TheLaughingGod1986/history-of-science",
+    "number": 1060,
+    "branch": "claudecode/j5743-squire-guide",
+    "head_sha": "e5afdfeeb1365e9e30063f491d7610e890fa3ea0",
+    "state": "OPEN_DRAFT_KEEP_UNMERGED",
+    "ci_checks": {
+      "no-desk-close": "SUCCESS",
+      "no-media": "SUCCESS",
+      "tests": "SUCCESS"
+    },
+    "keep_unmerged_reason": "PR #1060 also carries Squire geometry guide v03 and prompt v04, which are outside J5748 scope and have not been reviewed or accepted."
+  },
+  "pr1062": {
+    "repo": "TheLaughingGod1986/history-of-science",
+    "number": 1062,
+    "branch": "codex/j5748-receipt-review",
+    "head_sha": "957fb597e59b4948164ffabfebf233b1fb805b4f",
+    "state": "OPEN_READY_FOR_CHIEF_MERGE",
+    "ci_checks": {
+      "no-desk-close": "SUCCESS",
+      "no-media": "SUCCESS",
+      "tests": "SUCCESS"
+    }
+  },
+  "verified_code_bindings": {
+    "driver_path": "jobs/reviews/J5743/still_driver.py",
+    "driver_before_sha256": "582fb92820d9ddc95927fca2f8e5e655aa4c584859cf6c20715c3e67b68ed96b",
+    "driver_verified_committed_sha256": "9822355d569126256d01c4eaeb92f7f2c22f6c893e18830322aa49e3d8cc44ad",
+    "matches_j5754_binding_json": true,
+    "stale_prose_hash_rejected": {
+      "hash": "df213a8eb38eb027c5f00f7235e6ba034a03afd29c915ebbd4c44eb019a3557b",
+      "where_cited": [
+        "HOS PR #1060 comment IC_kwDOUEPCF88AAAAByST8vQ",
+        "OWB QUEUE.json J5754 result",
+        "OWB thread #1775 J5888 report"
+      ],
+      "finding": "Does NOT match the actual committed still_driver.py bytes at PR #1060 head e5afdfeeb1365e9e30063f491d7610e890fa3ea0. Chief acceptance must bind 9822355d569126256d01c4eaeb92f7f2c22f6c893e18830322aa49e3d8cc44ad, never df213a8e..."
+    },
+    "producer_tests_sha256": "ffa456b1806338566eae4b1b7d2a3f19ab99aad26c11a20d91f6b58091d3ea4a",
+    "durability_tests_sha256": "12661436ef0f1b0ff287135d2311156a4440c72d63c4df9d7ae98df0271bbfbe",
+    "j5748_replay_sha256": "d93c5f1a539fd417afdf606178f16e4a49ffc9521ffc037fea3ffbd47dbbf7ab",
+    "j5748_replay_byte_identical_to_pr1062": true,
+    "j5754_binding_json_sha256": "a3244c59aabda722adecd64c6bbf1a58c351028fc331a723030aed272bd7ecc6",
+    "imported_base_path": "02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/_mint_flow_v01_pass1.py",
+    "imported_base_sha256": "aa1a51166be7b09e5a9a5034741a1e98438e755ba5375d28f1394fc07202d1ec",
+    "imported_base_matches_origin_main": true,
+    "helper_dependency": {
+      "name": "immutable_bytes",
+      "lines": "1847-1856",
+      "source_sha256": "37be0055bc73abdd98d8e7e0f32fe5da01490a5b28c1f139f550cbdecd3dbd16",
+      "verified_on_origin_main": true
+    }
+  },
+  "replayed_verification": {
+    "producer_test_driver": "12/12 PASS",
+    "durability_test_durability": "19/19 PASS",
+    "codex_pr1062_replay": {
+      "result": "9/9 PASS",
+      "fsync_descriptors": [
+        "file",
+        "file",
+        "directory"
+      ],
+      "callback_count_on_dir_sync_fail": 0,
+      "guard_error_on_dir_sync_fail": true
+    },
+    "gemini_stress_replay": {
+      "script": "jobs/reviews/J5748/gemini_stress_replay.py",
+      "script_sha256": "ad9921f51f8aa179dc3a41c1a9efd54f4f9149bd6b295c9c6973ae6a372128a1",
+      "output": "jobs/reviews/J5748/GEMINI_STRESS_REPLAY.json",
+      "output_sha256": "fd46a8849994c93a442fe1cb5a1046d67fb2d9f79a53689b0e62c0d84449f601",
+      "result": "6/6 PASS"
+    },
+    "call_site_wiring_verified": [
+      "still_driver.py:216-227 guard(p) calls gated_create(t, snap, lambda: base.guarded_still_create(...))",
+      "_flow_still_v01.py:398 make_still calls v02.submit_create(page, create_guard=create_guard)",
+      "orbit_flow_veo_ui.py:2259-2271 submit_create requires create_guard and delegates the Create click exclusively to create_guard(page)"
+    ]
+  },
+  "downstream_publications_verified": {
+    "J5742_HOS_PR1061": {
+      "state": "MERGED",
+      "merged_at": "2026-12-13T08:54:55Z",
+      "path": "jobs/reviews/J5742/CHIEF_REVIEW.md",
+      "present_on_hos_origin_main": true
+    },
+    "J5746_OWB_J5730": {
+      "commit": "672ad3868a",
+      "path": "jobs/reviews/J5730/REVIEW.md",
+      "present_on_owb_origin_main": true
+    }
+  },
+  "preserved_holds": {
+    "p4_09b_historical_receipt": "NOT RECOVERABLE (no historical PASS)",
+    "squire_guide_v03_and_prompt_v04": "OUT_OF_SCOPE_UNREVIEWED_PR1060_STAYS_UNMERGED",
+    "unchanged_holds": [
+      "J5717",
+      "J5729",
+      "J5730",
+      "J5668",
+      "J5669",
+      "J5678",
+      "J4643",
+      "J4644",
+      "Ben final watch",
+      "HOS 011 status.json"
+    ]
+  }
+}
