@@ -1,0 +1,102 @@
+{
+  "review_job": "J5898",
+  "prior_ruling_job": "J5747",
+  "film": "HOS:011",
+  "stage": "picture",
+  "reviewer": "gemini",
+  "reviewer_role": "delegated_acting_chief_for_J5898",
+  "delegated_from": "gemini",
+  "producer": "claudecode",
+  "independent_non_producer": true,
+  "producer_pr": "TheLaughingGod1986/history-of-science#1085",
+  "producer_pr_head": "234c362f2f94fd32362943bd6c805b5bd9ad3fc6",
+  "producer_pr_disposition": "OPEN_UNMERGED_PRODUCER_BUNDLE",
+  "reviewed_at_utc": "2026-12-14T16:33:00Z",
+  "input_capabilities_used": [
+    "image_input"
+  ],
+  "audio_or_moving_video_claimed": false,
+  "picture_stage_pass": false,
+  "video_authorised": false,
+  "job_disposition": "HOLD_DEPENDENCY_UNTIL_P3_06b_V02_ACCEPTED",
+  "rows": [
+    {
+      "row_id": "P4:05a",
+      "version": "v01",
+      "file": "P4_05a_start_v01.png",
+      "nas_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5898_morton_globe_descendants_v01/P4_05a_start_v01.png",
+      "sha256": "260b811b932fa8c361efa6aa80222b1a63fdccc89d7ec5b1b0ee6ec9d4c684fe",
+      "bytes": 918663,
+      "size": [
+        1376,
+        768
+      ],
+      "v02_used_window_s": [
+        0.0,
+        5.0
+      ],
+      "v02_source_sha256": "300604462961774bb585c5f93318a268992d1bea7fcd75e19ac1c4aaedc8b1cd",
+      "flow_media_id": "5ea89dcc-d495-4fa7-a65b-60bd27b63d04",
+      "decision": "KEEP_START_ONLY",
+      "object_anchor_used": {
+        "row_id": "P3:06a",
+        "sha256": "50162dd6b97d67a3d0187291a2d09b061d82304fd1986b94eb738e282812048a"
+      },
+      "anchor_unlocked_for": [],
+      "still_blocked_descendants": [],
+      "reason": "Direct 2x/3x zoomed inspection confirms seamless two-necked clear glass globe continuity with accepted P3:06a v02 (50162dd6) and Wellcome L0018234: exactly two necks (top vertical air inlet + right-angled lateral neck with short dark valve collar and separate visibly transparent flanged glass mouthpiece), natural sea sponges damp in clear colourless liquid with visible meniscus, zero third neck/hose/ring stand/cloudiness. Daylight veined marble table, blank pamphlets, rolled blank petition with red wax seals, and natural 5-finger dark leather gloved hand slamming a blank sheet in one continuous composition with zero Morton, zero faces, and zero doorway/room carryover. Both minor producer flags resolved as PASS: extra period desk objects (inkwell/quill, cork, spectacles, closed leather folios) are 100% blank and unlettered; sunlit dust motes are localized strictly around the gloved hand slamming paper (clear_air_applies=false in J5712 v03; air around the globe and both glass necks is completely clear)."
+    },
+    {
+      "row_id": "P3:06b",
+      "version": "v01",
+      "file": "P3_06b_start_v01.png",
+      "nas_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5898_morton_globe_descendants_v01/P3_06b_start_v01.png",
+      "sha256": "ee1bcbd839bf4790b3e9b380570af735a545af8abbdb826f18feda31c16c1212",
+      "bytes": 723161,
+      "size": [
+        1376,
+        768
+      ],
+      "v02_used_window_s": [
+        0.0,
+        7.08
+      ],
+      "v02_source_sha256": "4d26e56028633c78b124cd82755e3b83c1a9e33a0e6c795be792d7618db68a46",
+      "flow_media_id": "c3b0ba2e-d74d-45d4-a50e-6feaef26aa86",
+      "decision": "REJECT_FIX",
+      "character_and_object_anchor_used": {
+        "row_id": "P3:06a",
+        "sha256": "50162dd6b97d67a3d0187291a2d09b061d82304fd1986b94eb738e282812048a"
+      },
+      "anchor_unlocked_for": [],
+      "still_blocked_descendants": [
+        "P3:07a",
+        "P3:08a",
+        "P3:08b"
+      ],
+      "reusable_as_input": false,
+      "reason": "Direct 4x/3x zoomed inspection confirms two fatal defects: (1) the glass globe has THREE distinct necks (left-pointing mouthpiece neck, top vertical air-inlet neck, and an unmistakable extra open clear glass neck at upper right), violating Wellcome L0018234 ('exactly TWO necks', 'no third neck') and breaking continuity with accepted P3:06a v02 (50162dd6) and P4:05a v01 (260b811b); (2) Abbott sits on the left facing screen-right, exposing only his RIGHT neck while his LEFT neck (required by P3:06b and downstream surgical/dressing rows P3:08a and P3:08b) is turned completely away from camera. Unified v02 fix: stage Morton on the LEFT facing screen-right and Abbott on the RIGHT seated upright facing screen-left so Abbott's LEFT cheek/ear/neck face camera AND the two-necked globe points screen-right in the exact same orientation as accepted P3:06a v02 with smooth unbroken back-left glass and zero third neck (also drop background plant jars). Preserve ee1bcbd8 untouched on NAS; never use as input."
+    }
+  ],
+  "preserved_holds": [
+    "J5898 (held on dependency until follow-up P3:06b v02 is independently accepted)",
+    "P3:07a, P3:08a, P3:08b (strictly NOT authorised until corrected P3:06b v02 is independently accepted)",
+    "J5717",
+    "J5729",
+    "J5895",
+    "J5903",
+    "J5668",
+    "J5669",
+    "J5678",
+    "J4643",
+    "J4644",
+    "HOS PR #1057 (J5730 producer bundle)",
+    "HOS PR #1060 (Squire guide v03 / prompt v04)",
+    "HOS PR #1080 (J5744 producer bundle)",
+    "HOS PR #1081 (J5747 producer bundle)",
+    "HOS PR #1084 (J5897 producer bundle)",
+    "HOS PR #1085 (J5898 producer bundle)",
+    "HOS 011 status.json",
+    "Ben final watch"
+  ]
+}
