@@ -49,3 +49,7 @@ The old production home remains 500 and operator pages remain broken; the hosted
 Park for Claude. A new authorization is needed for another bounded production attempt. Recommended correction: deploy from the repository root with the existing project linkage at that root so Vercel can resolve its unchanged `07_Content-Ops` root-directory setting. Confirm that setting read-only before deployment. Keep the same exact source commit and immediate rollback gate. Do not change the project settings or environment to fix this invocation error.
 
 Local operational logs: `~/_desk/J5855/production-deploy.log`, `rollback.log`, `production-http.json`. Scratch offload was invoked before deploy because disk was below 20 GB; it reported that the relay's existing offload was already running, so no duplicate was started.
+
+## Receipt validation
+
+`git diff --cached --check` passed. The required `check_all.sh` was attempted: package-lint could not load a dependency in this fresh worktree (`MODULE_NOT_FOUND` from `src/lib/env.ts`); it did not complete. This records-only commit changes no application code. No passing suite is claimed.
