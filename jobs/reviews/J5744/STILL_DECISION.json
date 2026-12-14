@@ -1,0 +1,60 @@
+{
+  "review_job": "J5744",
+  "film": "HOS:011",
+  "stage": "picture",
+  "reviewer": "gemini",
+  "reviewer_role": "elected_acting_chief",
+  "producer": "claudecode",
+  "independent_non_producer": true,
+  "producer_pr": "TheLaughingGod1986/history-of-science#1080",
+  "producer_pr_head": "b88e785ae05226b374761af34c54c3343a89e103",
+  "producer_pr_disposition": "OPEN_UNMERGED_PRODUCER_BUNDLE",
+  "reviewed_at_utc": "2026-12-14T14:12:00Z",
+  "input_capabilities_used": [
+    "image_input"
+  ],
+  "audio_or_moving_video_claimed": false,
+  "picture_stage_pass": false,
+  "video_authorised": false,
+  "rows": [
+    {
+      "row_id": "P5:04b",
+      "version": "v03",
+      "file": "P5_04b_start_v03.png",
+      "nas_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5744_simpson_cravat_v03/P5_04b_start_v03.png",
+      "sha256": "12b2bf4c1e4d8a1a1943ed162a80facbdd0756a2f238991ae79ed941f06e3d0d",
+      "bytes": 618870,
+      "size": [
+        1376,
+        768
+      ],
+      "flow_media_id": "4d19a2f6-5ba5-4881-87a2-0cd176335ed5",
+      "decision": "KEEP_START_ONLY",
+      "anchor_unlocked_for": [
+        "P5:05a"
+      ],
+      "still_blocked_descendants": [
+        "P5:05b"
+      ],
+      "replaces_rejected_v02_sha256": "7a2d6cd8a62d193b3bc9cd88b69e51e913606ea419da8b71072abb4d6444c270",
+      "reason": "White folded cravat/neckcloth with no black bow tie resolves J5742 FIX; dining table unlettered and paper-free; clear air with no smoke/vapour; small clear cut-glass stopper bottle at eye level; 2x zoomed visual inspection resolves producer chin CHECK as PASS (bare upper lip and bare vertical front/centre chin with short under-chin whisker fringe matching literal spec and c.1860 Moffat reference 55eb5c9b). Retain J5684 FLAG qualification: age-36 Simpson is an age-adjusted textual reconstruction, not a verified age-36 photographic likeness."
+    }
+  ],
+  "preserved_holds": [
+    "J5729",
+    "J5717",
+    "J5730",
+    "J5747",
+    "J5895",
+    "J5668",
+    "J5669",
+    "J5678",
+    "J4643",
+    "J4644",
+    "P5:05b (awaits independent P5:05a acceptance)",
+    "HOS PR #1060 (Squire guide v03 / prompt v04)",
+    "HOS PR #1080 (producer bundle)",
+    "HOS 011 status.json",
+    "Ben final watch"
+  ]
+}
