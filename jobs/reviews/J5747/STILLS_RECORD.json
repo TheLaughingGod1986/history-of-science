@@ -1,0 +1,211 @@
+{
+ "job": "J5747",
+ "ruling": "OWB jobs/reviews/J5730 REVIEW.md + STILL_DECISIONS.json + CORRECTION_BRIEF.md (J5746, OWB PR1963)",
+ "code_acceptance": "HOS jobs/reviews/J5748/CHIEF_ACCEPTANCE_BINDING.json (PR #1078): still_driver.py 9822355d...",
+ "producer": "claudecode",
+ "reviewer": "independent Codex/non-producer (pending)",
+ "accepted": false,
+ "driver": {
+  "accepted_file": "still_driver.accepted_9822355d.py",
+  "accepted_sha256": "9822355d569126256d01c4eaeb92f7f2c22f6c893e18830322aa49e3d8cc44ad",
+  "run_file": "still_driver.py",
+  "run_sha256": "076599653650338cc490e7786d3dba93a54227e335531bf32873125fedbc6f4b",
+  "diff": "DRIVER_CONFIG_DIFF.patch: paths, ROWS=P3:06a, submit env, reservation label, extra prior dirs; NON-CONFIG for reviewer: anchor slot (load_rows carries anchor, make_still gets house refs + anchor with exact_ref_count=True, attempt/receipt record anchor sha), prompt_for returns the BRIEFS_v02 full_prompt verbatim (hash-pinned), style_refs order asserted, detail-prompt slice starts at THREE ATTACHED IMAGES",
+  "ast_check": {
+   "_sync_fd": true,
+   "_sync_dir": true,
+   "ensure_durable_dir": true,
+   "durable_new_file": true,
+   "persist_pre_create": true,
+   "gated_create": true,
+   "recovery_check": true,
+   "patch_settle": true,
+   "stage_prior": true,
+   "changed_functions": [
+    "style_refs",
+    "submit",
+    "prompt_for",
+    "load_rows"
+   ]
+  }
+ },
+ "manifest_sha256": "19c7fba837a21a8880bd2e45ff4f5f0b8082883e02d6f482f532074f23a6ac70",
+ "base_route": "/Users/benjaminoats/YouTube/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/_mint_flow_v01_pass1.py",
+ "base_route_sha256": "aa1a51166be7b09e5a9a5034741a1e98438e755ba5375d28f1394fc07202d1ec",
+ "style_refs": [
+  {
+   "rel": "04_Generated-Clips/_style_refs/04_sunny_window_v01.jpg",
+   "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/_style_refs/04_sunny_window_v01.jpg",
+   "sha256": "cdb8b421fa121454bb62d9b6dfc1c782c7c95b1634d80c856bb95555cfdc4b45",
+   "width": 1920,
+   "height": 1080
+  },
+  {
+   "rel": "04_Generated-Clips/_style_refs/10_mint_jar_v01.jpg",
+   "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/_style_refs/10_mint_jar_v01.jpg",
+   "sha256": "311fe7b886f391eaabe32aabc0be1b1989e483dd814237c7095e3a118d423720",
+   "width": 1920,
+   "height": 1080
+  }
+ ],
+ "prior_stills_staged_for_duplicate_check": 42,
+ "l0018234": "cached, visual comparison only, not attached",
+ "archive_reference_pixels_attached": false,
+ "paint_patch": false,
+ "video_generated": false,
+ "creates_total": 1,
+ "credits_total": 0,
+ "gbp": 0,
+ "rows": [
+  {
+   "row_id": "P3:06a",
+   "status": "PENDING_INDEPENDENT_REVIEW",
+   "file": "P3_06a_start_v02.png",
+   "sha256": "50162dd6b97d67a3d0187291a2d09b061d82304fd1986b94eb738e282812048a",
+   "bytes": 692483,
+   "size": [
+    1376,
+    768
+   ],
+   "nas_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5747_morton_entry_v02/P3_06a_start_v02.png",
+   "nas_sha256_verified": true,
+   "mini_scratch_path": "/Volumes/MiniWork/scratch/J5747/media/04_Generated-Clips/J5747_morton_entry_v02/P3_06a_start_v02.png",
+   "replaces": {
+    "file": "P3_06a_start_v01.png",
+    "dir": "J5730_sibling_starts_v01",
+    "sha256": "cc2161ec95b3687e407c5d179fc3179fba029d789ffda80ab04313a9ec4ac270",
+    "kept": true,
+    "j5746_verdict": "FIX (opaque flared terminal; reads as exiting)",
+    "used_as_input": false
+   },
+   "anchor": {
+    "row": "P3:05a",
+    "sha256": "2e79dd519747e9f6679d82b2648226a455a66b3bc68c9af03d481b827670946f",
+    "attached_as": "Image 3 (character continuity)",
+    "preupload_gallery_id": [
+     "a80233d4-cd4a-469f-9021-5a62829e7382"
+    ],
+    "preupload_creates": 0
+   },
+   "replaced_clauses": [
+    {
+     "old": "16 Oct 1846 morning, Morton (27) hurries through double doors into the hospital operating dome cradling the two-necked glass ether globe in both hands; one continuous room, no table or stand overlapping his body.",
+     "new": "16 Oct 1846 morning. CAMERA POSITION: the camera is INSIDE the hospital operating room (the operating dome), looking toward its open double entry doors. Morton (27) crosses the threshold of those doors TOWARD the camera, arriving into the room, stepping in from a plain dim corridor that is visible behind him through the doorway; he cradles the two-necked glass ether globe in both hands in front of his chest. The tiered auditorium seating is on the camera's side of the room, visible only at the left and right edges of the frame and in the foreground, NEVER behind him and never through the doors; behind him there is only the corridor. He is entering, not leaving. One continuous room, no table or stand overlapping his body."
+    },
+    {
+     "old": "Morton's ether inhaler per Wellcome L0018234 geometry (c.1945 replica of the 1846 device; J5667 v02 SRC-26): a small hand-held clear glass globe with exactly TWO necks - an open/stoppered top air-inlet neck and a lateral neck with a dark valve collar and flanged glass mouthpiece - holding natural sea sponges damp with clear colourless liquid; no third neck, no long hose, no ring stand, nothing white or cloudy inside.",
+     "new": "Morton's ether inhaler per Wellcome L0018234 geometry (c.1945 replica of the 1846 device; J5667 v02 SRC-26): a small hand-held CLEAR GLASS globe with exactly TWO necks. Neck 1: a short open/stoppered air-inlet neck on TOP of the globe. Neck 2: a lateral glass neck on the side, ending in a SHORT DARK VALVE COLLAR (a narrow dark band), and then, as a SEPARATE piece extending beyond that collar, a visibly TRANSPARENT FLANGED GLASS MOUTHPIECE: clear see-through glass with a flared lip, catching highlights like the globe. The mouthpiece is clear glass, NOT dark, NOT opaque, NOT a trumpet or horn; the only dark part is the short collar between the neck and the glass mouthpiece. Inside the globe: natural sea sponges damp with clear colourless liquid. No third neck, no long hose, no tube, no ring stand, no mist, nothing white or cloudy inside."
+    }
+   ],
+   "continuity_clause": "CHARACTER-CONTINUITY REFERENCE: the third attached image is the accepted P3:05a start frame; it is the ONLY reference for Morton himself. Keep Morton's exact face, hair, chin-strap beard and costume as in that image, two years older. Do not copy its gallery setting, its pose, its layout or its objects; the operating room setting and the entry geometry above are new.",
+   "wrapper_line1": "THREE ATTACHED IMAGES. Images 1 and 2 are HOUSE-STYLE references: use them for look only (the same premium Animistry-class 3D cartoon look, rounded stylised shapes, soft finished materials, warm sunlit cinematic light); do not copy their objects, people or layout. Image 3 is a CHARACTER-CONTINUITY reference for Morton only (face, hair, beard, costume); do not copy its setting, pose or layout.",
+   "wrapper_line1_replaced": "STYLE LOCK from the attached stills: the same premium Animistry-class 3D cartoon look, rounded stylised shapes, soft finished materials, warm sunlit cinematic light. Use them for look only; do not copy their objects or layout.",
+   "brief": "Stylised 3D animated historical scene, Pixar-meets-Arcane painterly lighting, rich period wood, brass and glass textures, no text, no letters, no numbers, no watermark, 16:9. 16 Oct 1846 morning. CAMERA POSITION: the camera is INSIDE the hospital operating room (the operating dome), looking toward its open double entry doors. Morton (27) crosses the threshold of those doors TOWARD the camera, arriving into the room, stepping in from a plain dim corridor that is visible behind him through the doorway; he cradles the two-necked glass ether globe in both hands in front of his chest. The tiered auditorium seating is on the camera's side of the room, visible only at the left and right edges of the frame and in the foreground, NEVER behind him and never through the doors; behind him there is only the corridor. He is entering, not leaving. One continuous room, no table or stand overlapping his body. W.T.G. Morton reconstruction anchored on Wellcome M0010199 (J5684 ruling 2; J5667 v02 \u00a72): age 27 on 16 Oct 1846, same face as the age-25 anchor two years older, full dark wavy hair parted cleanly on his left and curling near the ears, BARE upper lip (no moustache), trim jawline/chin-strap beard framing lower cheeks and chin; formal 1840s dark frock coat, dark waistcoat, high white shirt collar, broad dark cravat/stock tied in a full bow. Costume 100% identical across P3:06a and P3:06b (same day). Exact 1846 facial hair remains FLAG: reconstruction, not verified likeness. Morton's ether inhaler per Wellcome L0018234 geometry (c.1945 replica of the 1846 device; J5667 v02 SRC-26): a small hand-held CLEAR GLASS globe with exactly TWO necks. Neck 1: a short open/stoppered air-inlet neck on TOP of the globe. Neck 2: a lateral glass neck on the side, ending in a SHORT DARK VALVE COLLAR (a narrow dark band), and then, as a SEPARATE piece extending beyond that collar, a visibly TRANSPARENT FLANGED GLASS MOUTHPIECE: clear see-through glass with a flared lip, catching highlights like the globe. The mouthpiece is clear glass, NOT dark, NOT opaque, NOT a trumpet or horn; the only dark part is the short collar between the neck and the glass mouthpiece. Inside the globe: natural sea sponges damp with clear colourless liquid. No third neck, no long hose, no tube, no ring stand, no mist, nothing white or cloudy inside. All paper, labels, books, bottles and documents blank and unlettered; any sourced wording is added in edit by J5662. Clear air: no smoke, steam, mist, vapour curls or visible gas anywhere (ether/chloroform depiction rule, J5684). CHARACTER-CONTINUITY REFERENCE: the third attached image is the accepted P3:05a start frame; it is the ONLY reference for Morton himself. Keep Morton's exact face, hair, chin-strap beard and costume as in that image, two years older. Do not copy its gallery setting, its pose, its layout or its objects; the operating room setting and the entry geometry above are new.",
+   "brief_sha256": "740087ea113d1006ffc681524fad8b3d85f7051f22efba514fcb77ff857a0e4b",
+   "prompt": "THREE ATTACHED IMAGES. Images 1 and 2 are HOUSE-STYLE references: use them for look only (the same premium Animistry-class 3D cartoon look, rounded stylised shapes, soft finished materials, warm sunlit cinematic light); do not copy their objects, people or layout. Image 3 is a CHARACTER-CONTINUITY reference for Morton only (face, hair, beard, costume); do not copy its setting, pose or layout.\nLANDSCAPE 16:9 wide single still frame, the opening frame of a shot.\nHistory of Science locked look: premium Animistry-class 3D cartoon, finished materials, warm cinematic period light.\nStylised 3D animated historical scene, Pixar-meets-Arcane painterly lighting, rich period wood, brass and glass textures, no text, no letters, no numbers, no watermark, 16:9. 16 Oct 1846 morning. CAMERA POSITION: the camera is INSIDE the hospital operating room (the operating dome), looking toward its open double entry doors. Morton (27) crosses the threshold of those doors TOWARD the camera, arriving into the room, stepping in from a plain dim corridor that is visible behind him through the doorway; he cradles the two-necked glass ether globe in both hands in front of his chest. The tiered auditorium seating is on the camera's side of the room, visible only at the left and right edges of the frame and in the foreground, NEVER behind him and never through the doors; behind him there is only the corridor. He is entering, not leaving. One continuous room, no table or stand overlapping his body. W.T.G. Morton reconstruction anchored on Wellcome M0010199 (J5684 ruling 2; J5667 v02 \u00a72): age 27 on 16 Oct 1846, same face as the age-25 anchor two years older, full dark wavy hair parted cleanly on his left and curling near the ears, BARE upper lip (no moustache), trim jawline/chin-strap beard framing lower cheeks and chin; formal 1840s dark frock coat, dark waistcoat, high white shirt collar, broad dark cravat/stock tied in a full bow. Costume 100% identical across P3:06a and P3:06b (same day). Exact 1846 facial hair remains FLAG: reconstruction, not verified likeness. Morton's ether inhaler per Wellcome L0018234 geometry (c.1945 replica of the 1846 device; J5667 v02 SRC-26): a small hand-held CLEAR GLASS globe with exactly TWO necks. Neck 1: a short open/stoppered air-inlet neck on TOP of the globe. Neck 2: a lateral glass neck on the side, ending in a SHORT DARK VALVE COLLAR (a narrow dark band), and then, as a SEPARATE piece extending beyond that collar, a visibly TRANSPARENT FLANGED GLASS MOUTHPIECE: clear see-through glass with a flared lip, catching highlights like the globe. The mouthpiece is clear glass, NOT dark, NOT opaque, NOT a trumpet or horn; the only dark part is the short collar between the neck and the glass mouthpiece. Inside the globe: natural sea sponges damp with clear colourless liquid. No third neck, no long hose, no tube, no ring stand, no mist, nothing white or cloudy inside. All paper, labels, books, bottles and documents blank and unlettered; any sourced wording is added in edit by J5662. Clear air: no smoke, steam, mist, vapour curls or visible gas anywhere (ether/chloroform depiction rule, J5684). CHARACTER-CONTINUITY REFERENCE: the third attached image is the accepted P3:05a start frame; it is the ONLY reference for Morton himself. Keep Morton's exact face, hair, chin-strap beard and costume as in that image, two years older. Do not copy its gallery setting, its pose, its layout or its objects; the operating room setting and the entry geometry above are new. Opening frame only. No readable words, numbers, letters or text anywhere.\nHARD REJECT: photoreal photo, live-action, flat 2D, letterbox bars, watermark, text, captions, signs, UI, logos, Orbit orange robot, DNA helix.",
+   "prompt_sha256": "dce03546097e0cd4f5d8c56187ad27711d7362285551eb31ccdd4c9d290300bd",
+   "v02_used_window_s": [
+    0.0,
+    5.21
+   ],
+   "v02_source_sha256": "69786215cc7f18ad4af4f5387584711c13fbbbace769098e7e20b0c0797fa47d",
+   "generation": {
+    "media_id": "07ffb9b5-3f1f-4fb2-9b48-0f664016568a",
+    "edit_url": "https://flow.google.com/project/50cd9bba-f890-4aaa-b37d-b7129beda0d3/edit/dc7ec759-0c47-4586-b820-e205395e2619",
+    "flow_label": "Morton entering operating room",
+    "pre_create_gallery_ids": 54,
+    "post_create_gallery_ids": 55,
+    "new_media_ids": [
+     "07ffb9b5-3f1f-4fb2-9b48-0f664016568a"
+    ],
+    "tile_reencode_equals_saved": true,
+    "detail_prompt_exact": true
+   },
+   "create_read": {
+    "read_at": "2026-12-14T13:56:11+00:00",
+    "models": [
+     "Nano Banana 2.1"
+    ],
+    "outputs": [
+     "x1"
+    ],
+    "aspects": [
+     "16:9"
+    ],
+    "qualities": [
+     "High"
+    ],
+    "prices": [
+     "Generating will use 0 credits"
+    ],
+    "balances": [
+     9930
+    ],
+    "ultra": true,
+    "account_verified": true,
+    "account_sha256": "81a01c9d841483f444008cd69e98b26019e032ed75b5e33e17409a76c6525ce9",
+    "unknown_controls": [],
+    "create_count": 1,
+    "entitlement_read_at": "2026-12-14T13:56:10+00:00",
+    "settings_read_at": "2026-12-14T13:56:11+00:00"
+   },
+   "shared_accounting_before_create": {
+    "pending": false,
+    "liability": 0,
+    "live_balance": 9930,
+    "active_reservations": {
+     "HOS013_PASS1": {
+      "cap": 6600,
+      "film": "HOS:013",
+      "active": true
+     },
+     "HOS013_RETAKE1": {
+      "cap": 800,
+      "film": "HOS:013",
+      "active": true
+     },
+     "HOS013_RETAKE2": {
+      "cap": 200,
+      "film": "HOS:013",
+      "active": true
+     },
+     "HOS013_R10_T3": {
+      "cap": 24,
+      "film": "HOS:013",
+      "active": true
+     },
+     "HOS013_R58_T2": {
+      "cap": 24,
+      "film": "HOS:013",
+      "active": true
+     },
+     "HOS013_R61_T2": {
+      "cap": 24,
+      "film": "HOS:013",
+      "active": true
+     },
+     "HOS013_R64_T2": {
+      "cap": 24,
+      "film": "HOS:013",
+      "active": true
+     },
+     "HOS013_R65_T2": {
+      "cap": 24,
+      "film": "HOS:013",
+      "active": true
+     }
+    },
+    "read_at": "2026-12-14T13:56:09Z",
+    "row_tag": "P3_06a",
+    "written_at": "2026-12-14T13:56:09Z"
+   },
+   "balance_before": 9930,
+   "balance_after": 9930,
+   "credits": 0,
+   "takes": 1,
+   "retries": 0,
+   "generated_at": "2026-12-14T13:57:05Z"
+  }
+ ],
+ "written_at": "2026-12-14T13:57:57Z"
+}
