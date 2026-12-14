@@ -1,0 +1,68 @@
+{
+  "job": "J5748",
+  "verdict": "ACCEPT",
+  "scope": "pre_create_receipt_persistence_and_crash_recovery_code_only",
+  "elected_acting_chief": "gemini",
+  "producer": "claudecode",
+  "independent_non_producer": true,
+  "accepted_at_utc": "2026-12-14T13:40:00Z",
+  "prior_merged_review_prs": {
+    "hos_pr_1062": {
+      "head_sha": "957fb597e59b4948164ffabfebf233b1fb805b4f",
+      "merge_sha": "00534d75f86c9e9e405255b42f8cc97388b0eebc",
+      "role": "initial_chief_FIX_by_codex"
+    },
+    "hos_pr_1077": {
+      "head_sha": "7dfa5594fa16367b3f9d0c8cc6f1383d3f6f86ff",
+      "merge_sha": "c3f31eb916815f04daaa1c9ae0f04689669bee8a",
+      "role": "independent_non_producer_technical_audit_by_gemini"
+    }
+  },
+  "accepted_code": {
+    "source_pr": "TheLaughingGod1986/history-of-science#1060",
+    "source_pr_disposition": "REMAINS_OPEN_UNMERGED",
+    "source_pr_head_sha": "e5afdfeeb1365e9e30063f491d7610e890fa3ea0",
+    "driver_path": "jobs/reviews/J5743/still_driver.py",
+    "driver_sha256": "9822355d569126256d01c4eaeb92f7f2c22f6c893e18830322aa49e3d8cc44ad",
+    "rejected_producer_prose_typo_sha256": "df213a8eb38eb027c5f00f7235e6ba034a03afd29c915ebbd4c44eb019a3557b",
+    "imported_base_path": "02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/_mint_flow_v01_pass1.py",
+    "imported_base_sha256": "aa1a51166be7b09e5a9a5034741a1e98438e755ba5375d28f1394fc07202d1ec",
+    "helper_immutable_bytes_lines": "1847-1856",
+    "helper_immutable_bytes_sha256": "37be0055bc73abdd98d8e7e0f32fe5da01490a5b28c1f139f550cbdecd3dbd16",
+    "producer_tests_sha256": "ffa456b1806338566eae4b1b7d2a3f19ab99aad26c11a20d91f6b58091d3ea4a",
+    "durability_tests_sha256": "12661436ef0f1b0ff287135d2311156a4440c72d63c4df9d7ae98df0271bbfbe",
+    "codex_replay_sha256": "d93c5f1a539fd417afdf606178f16e4a49ffc9521ffc037fea3ffbd47dbbf7ab",
+    "gemini_stress_replay_sha256": "ad9921f51f8aa179dc3a41c1a9efd54f4f9149bd6b295c9c6973ae6a372128a1"
+  },
+  "replayed_results": {
+    "test_driver": "12/12 PASS",
+    "test_durability": "19/19 PASS",
+    "codex_replay": "9/9 PASS",
+    "gemini_stress_replay": "6/6 PASS"
+  },
+  "verified_published_prerequisites": {
+    "J5742": "HOS origin/main jobs/reviews/J5742/CHIEF_REVIEW.md (PR #1061 merged 2026-12-13T08:54:55Z)",
+    "J5746": "OWB origin/main jobs/reviews/J5730/REVIEW.md (commit 672ad3868a)"
+  },
+  "queue_actions": {
+    "J5748": "done",
+    "J5747": "unblocked (open, for claudecode, after J5748)",
+    "J5744": "reopen (open, for claudecode)"
+  },
+  "preserved_holds": {
+    "hos_pr_1060": "OPEN_UNMERGED (Squire guide v03 & prompt v04 out of scope)",
+    "p4_09b_historical_receipt": "NOT_RECOVERABLE (no historical PASS)",
+    "unchanged_holds": [
+      "J5717",
+      "J5729",
+      "J5730",
+      "J5668",
+      "J5669",
+      "J5678",
+      "J4643",
+      "J4644",
+      "Ben final watch",
+      "HOS 011 status.json"
+    ]
+  }
+}
