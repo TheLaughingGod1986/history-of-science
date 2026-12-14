@@ -1,0 +1,87 @@
+{
+  "job": "J5842",
+  "ref_job": "J5662",
+  "supersedes_rows_from": [
+    "ARCHIVE_COMPOSITES_v10.json (P3:09a rebuilt; P5:07a preserved unchanged from J5662_archive_composites_v10b)"
+  ],
+  "plan_sha256": "df11c9e00116c7a44390535e0fb569f682735d3f8ed7206ed45926f768ee7238",
+  "film_stage_approved": false,
+  "motion_review": false,
+  "audio_review": false,
+  "spend_gbp": 0,
+  "credits_used": 0,
+  "delivery_directory": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J5842_archive_composites_v10c",
+  "preserved_v10b_directory": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J5662_archive_composites_v10b",
+  "rows": [
+    {
+      "row_id": "P3:09a_arch_ether_dome_1847",
+      "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J5842_archive_composites_v10c/P3_09a_arch_ether_dome_1847.mp4",
+      "sha256": "036d9eab0169f1422349f3ee2b94b4f53a51461f4afc4930d2d2a1220ba0f98b",
+      "source_file": "archive_P3_09a_arch_ether_dome_1847.jpg",
+      "source_sha256": "84b291512c99697ac58f45965a9c25e32b15fc31d7c8f3af2f9eb743511a6401",
+      "source_bytes": 5782636,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Southworth_%26_Hawes_(American,_active_1844_-_1862)_-_Use_of_Ether_for_Anesthesia_-_Google_Art_Project.jpg",
+      "licence": "Public domain (PD-Art / PD-US-expired). J. Paul Getty Museum collection scan via Google Art Project (4147x3280).",
+      "credit": "Southworth & Hawes (1847), Google Art Project / Public domain",
+      "credit_on_screen": true,
+      "credit_seconds": 3.5,
+      "credit_cues": [
+        {
+          "kind": "archive_credit",
+          "text": "Southworth & Hawes (1847), Google Art Project / Public domain",
+          "in_s": 258.5,
+          "out_s": 262.0,
+          "word_indices": [],
+          "reason": "Non-conflicting on-screen attribution interval"
+        }
+      ],
+      "frames": 164,
+      "plan_in_s": 258.5,
+      "plan_out_s": 263.97,
+      "plan_duration_s": 5.47,
+      "actual_duration_s": 5.466667,
+      "quantization_error_s": -0.003333,
+      "brightness_lift": 1.0,
+      "luma_mean_min": 64.01,
+      "luma_p95_min": 157.0,
+      "j5842_action": "rebuilt_v10c_for_picture_qa_polish_gate_pass",
+      "review_status": "repaired_requires_independent_review",
+      "reconciliation": "Rebuilt composite backdrop/shadow for P3:09a to eliminate flat-ground split-panel gutter false positive while keeping exact approved Google Art Project 4147x3280 scan, J2659 locked timing, and reconciled J5662 credit."
+    },
+    {
+      "row_id": "P5:07a_arch_snow_chloroform_1858",
+      "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J5662_archive_composites_v10b/P5_07a_arch_snow_chloroform_1858.mp4",
+      "sha256": "9420f41f9a2f0682c8d67542b1d4b3f8212a349603936a7627f349c7fbf568e2",
+      "source_file": "P5_07a_snow_L0058154.jpg",
+      "source_sha256": "4d21dcede9257f4f3240dc69acfe90a54145b4e14dafaa056df4a355371d11eb",
+      "source_bytes": 1503513,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Snow-type_chloroform_inhaler,_London,_England,_1848-1870_Wellcome_L0058154.jpg",
+      "licence": "CC BY 4.0. Wellcome Collection photograph L0058154.",
+      "credit": "Snow-type chloroform inhaler (1848-1870), Wellcome L0058154 / CC BY 4.0",
+      "credit_on_screen": true,
+      "credit_seconds": 2.8,
+      "credit_cues": [
+        {
+          "kind": "archive_credit",
+          "text": "Snow-type chloroform inhaler (1848-1870), Wellcome L0058154 / CC BY 4.0",
+          "in_s": 434.8,
+          "out_s": 437.6,
+          "word_indices": [],
+          "reason": "Non-conflicting on-screen attribution interval"
+        }
+      ],
+      "frames": 239,
+      "plan_in_s": 429.63,
+      "plan_out_s": 437.6,
+      "plan_duration_s": 7.97,
+      "actual_duration_s": 7.966667,
+      "quantization_error_s": -0.003333,
+      "brightness_lift": 1.0,
+      "luma_mean_min": 58.39,
+      "luma_p95_min": 172,
+      "review_status": "repaired_requires_independent_review",
+      "reconciliation": "Restored mandatory Wellcome CC BY 4.0 on-screen credit for approved JSON alternate L0058154 in 434.80-437.60 s (after John Snow WHO ends at 434.74 s and after 1853 WHEN ends at 429.63 s). Replaces stale Snow 1858 book reference in schedule/description.",
+      "j5842_action": "preserved_unchanged_from_v10b_passed_j5841"
+    }
+  ]
+}
