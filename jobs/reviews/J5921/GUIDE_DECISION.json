@@ -1,0 +1,141 @@
+{
+  "review_job": "J5921",
+  "prior_ruling_job": "J5895",
+  "film": "HOS:011",
+  "stage": "picture",
+  "reviewer": "gemini",
+  "reviewer_role": "elected_acting_chief",
+  "producer": "claudecode",
+  "independent_non_producer": true,
+  "producer_pr": "TheLaughingGod1986/history-of-science#1096",
+  "producer_pr_head": "1b6b6f9ecc970baef785fd338cf209e803a8702f",
+  "producer_pr_disposition": "OPEN_UNMERGED_PRODUCER_BUNDLE",
+  "reviewed_at_utc": "2026-12-14T19:35:00Z",
+  "input_capabilities_used": [
+    "image_input"
+  ],
+  "audio_or_moving_video_claimed": false,
+  "picture_stage_pass": false,
+  "still_accepted": false,
+  "video_authorised": false,
+  "decision": "ACCEPT_ALL_THREE_V04_GUIDES_AND_PROMPTS",
+  "excluded_rows": {
+    "P5:07b": {
+      "status": "ACCEPTED_KEEP_START_ONLY",
+      "sha256": "5f9d1ba7ad0c799dfe7765aaa58d64d0a938cd1e782b754e737b9891ab270446",
+      "ruling": "HOS PR #1095 (ea6d389b)"
+    }
+  },
+  "draw_script": {
+    "file": "draw_guides_v04.py",
+    "sha256": "73947fb911a55d550ade018b7209ae577555ab1d748e69560b4bbb79f75cb54e",
+    "pure_pil_zero_inputs_verified": true,
+    "deterministic_6_of_6_bit_identical": true
+  },
+  "prompts_manifest": {
+    "file": "PROMPTS_v04.json",
+    "sha256": "083569177854d4f45b6b05d4a20ee8189920f6df2ce7b84b8b45654cb8b0265f",
+    "guided_style_lock_sha256": "f64f02477a120542c7bf01921ad8f593dea793aca5989baf3903fc76697ab929",
+    "chief_suffix_sha256": "15a9bea35fdcd02d7881ca65fb38ba2c068b40139cb7fe9c04743675facf23f6"
+  },
+  "style_ref_ruling": {
+    "question": "Whether to swap house-style Image 2 (10_mint_jar_v01.jpg) for P5:15a instead of relying on the prompt ban",
+    "decision": "KEEP_CANONICAL_3_CHIP_ORDER",
+    "attachment_order": [
+      {
+        "slot": 1,
+        "file": "04_sunny_window_v01.jpg",
+        "sha256_prefix": "cdb8b421",
+        "role": "house_style"
+      },
+      {
+        "slot": 2,
+        "file": "10_mint_jar_v01.jpg",
+        "sha256_prefix": "311fe7b8",
+        "role": "house_style"
+      },
+      {
+        "slot": 3,
+        "file": "<row>_guide_clean_v04.png",
+        "role": "placement_shape_contact_schematic"
+      }
+    ],
+    "rationale": "Direct visual inspection proves Image 1 (04_sunny_window_v01.jpg) actually depicts eight glass jars of green leaves on a two-tier wooden bench beneath a centered 3x3 window — matching the exact leaf-jar and two-tier bench leak in rejected P5_15a_still_v04.png. Swapping only Image 2 (10_mint_jar_v01.jpg) would not remove the primary leaf-jar source, while accepted P5_07b_still_v04.png (5f9d1ba7) proved the canonical 3-chip order renders a clean zero-plant Victorian bench when not compositionally aligned with 04_sunny_window_v01.jpg. v04 moves the window far left (x<=320), unifies the bench line (y=640), and bans green leaves/mint/plants/herbs/leaf jars in the prompt. If P5:15a v05 still shows plant/leaf carryover, a follow-up ruling may substitute accepted P5_07b_still_v04.png (5f9d1ba7) as an indoor style reference."
+  },
+  "rows": [
+    {
+      "row_id": "P4:08a",
+      "decision": "ACCEPT_GUIDE_AND_PROMPT_FOR_V05_STILL",
+      "clean_guide": "P4_08a_guide_clean_v04.png",
+      "clean_guide_sha256": "7a48cae909052e617942f2ea3ef11344ea7a2e1520870d4d7f62f0f1b5cb5473",
+      "labelled_guide": "P4_08a_guide_v04.png",
+      "labelled_guide_sha256": "cecff08131a436f9a61e58711b55103e55aa6e99f1241e78bba8767cd6549153",
+      "prompt_sha256": "f7c8cb130461590747324483316b7f3784408983cbd16d9da4cae2cb2a52c885",
+      "resolved_full_prompt_sha256": "0e595722bfd614600badebaec2987522d0f42c46d2798c6d22d6c0536a79225e",
+      "shaft_luma_y430": {
+        "left": 113.6,
+        "mid": 120.1,
+        "right": 93.5,
+        "min_interior": 93.5,
+        "max_interior": 129.7
+      }
+    },
+    {
+      "row_id": "P4:09a",
+      "decision": "ACCEPT_GUIDE_AND_PROMPT_FOR_V05_STILL",
+      "clean_guide": "P4_09a_guide_clean_v04.png",
+      "clean_guide_sha256": "0bf37c1ea42652e2c22c32c0d3f82ea1c7835bb8c223fb73a226c0b67a9312a5",
+      "labelled_guide": "P4_09a_guide_v04.png",
+      "labelled_guide_sha256": "251c3ac27e82858377feabbf1f9017fda7767e3c7ab6bdc07af080bfe89b9064",
+      "prompt_sha256": "de0bfbd1753d008a445bf99bb4fbaf80e2327d48fad517b299bd9f9dde31385d",
+      "resolved_full_prompt_sha256": "637f0b09f0bbee2e4a798c8ed91d7bdfec732b905a253e4aa8b5e6d2055012c0",
+      "shaft_luma_y670": {
+        "left": 110.4,
+        "mid": 120.1,
+        "right": 90.6,
+        "min_interior": 90.6,
+        "max_interior": 129.7
+      }
+    },
+    {
+      "row_id": "P5:15a",
+      "decision": "ACCEPT_GUIDE_AND_PROMPT_FOR_V05_STILL",
+      "clean_guide": "P5_15a_guide_clean_v04.png",
+      "clean_guide_sha256": "6010b711b7b3884c9af02b6b29ee861ed9ab91623584a9354e100a3f963720b9",
+      "labelled_guide": "P5_15a_guide_v04.png",
+      "labelled_guide_sha256": "9a9b7cf1144c0b3de0e9bb7235fee6909ccf4bd7c2e5499dcc55bbdde2d0dbb0",
+      "prompt_sha256": "458b1d15a8eeedc945b62efb7a809f558cf8a323996bf6dbb1f5c0cda940efce",
+      "resolved_full_prompt_sha256": "1a1d71e9647f12eb2c6d3846654b5154e92651d651fa54bd99881ba0a47a1143",
+      "geometry_verified": {
+        "origin": [592, 272],
+        "tray_x": [640, 940],
+        "shared_bench_y": 640,
+        "cone_landing_x": [694, 886],
+        "cone_inset_pct": 18,
+        "window_sill_right_x": 320
+      }
+    }
+  ],
+  "never_attach": [
+    "P4_08a_still_v04.png (a82c0ef45a69ceb0c6a97fbb878b17edb125b11198a28082cb7e9f7dcaf57170)",
+    "P4_09a_still_v04.png (fd8b27fdfc954da146399463c8b942b247325f3c0a1d4373288c5748459fa06f)",
+    "P5_15a_still_v04.png (e2646ccd88113ec2f87daf3195619f9d161ff4383dffab9ebe15e481e069afa8)",
+    "any labelled v04 guide",
+    "any archive photo"
+  ],
+  "preserved_holds": [
+    "HOS PR #1096 (immutable producer bundle — stays OPEN/UNMERGED)",
+    "HOS PR #1079",
+    "J5895",
+    "J5717",
+    "J5729",
+    "J5924 (P3:08b)",
+    "J5668",
+    "J5669",
+    "J5678",
+    "J4643",
+    "J4644",
+    "HOS 011 status.json",
+    "Ben final watch"
+  ]
+}
