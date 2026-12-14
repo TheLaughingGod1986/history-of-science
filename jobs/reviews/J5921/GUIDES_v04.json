@@ -1,0 +1,109 @@
+{
+ "job": "J5921",
+ "producer": "claudecode",
+ "revises": "J5893 v03 guides (OWB PR #1999 fc77f5e2; NAS J5893_geometry_guides_v03)",
+ "ruling": "HOS jobs/reviews/J5895/CHIEF_REVIEW.md + STILL_DECISION.json (gemini acting Chief, HOS PR #1095 ea6d389b)",
+ "rows": [
+  "P4:08a",
+  "P4:09a",
+  "P5:15a"
+ ],
+ "excluded": {
+  "P5:07b": "v04 still 5f9d1ba7 ACCEPTED KEEP_START_ONLY; no guide redrawn"
+ },
+ "nas_folder": "04_Generated-Clips/J5921_geometry_guides_v04/",
+ "draw_script": "draw_guides_v04.py",
+ "draw_script_sha256": "73947fb911a55d550ade018b7209ae577555ab1d748e69560b4bbb79f75cb54e",
+ "inputs": "none: pure PIL vector drawing; zero image reads, zero archive or generated pixels",
+ "clean_guides_lettering": "none",
+ "status": "PROPOSED v04 - for independent non-producer Chief review; NOT to be attached to Flow until a Chief rules; no Create authorised",
+ "measurements": {
+  "column_crease": "one-cylinder shading, crease dip ~1 luma level at centre (P4:08a centre 120 vs left edge 115 / right edge 94; P4:09a 120 vs 112 / 91): crease never darker than the outer shadow edge",
+  "base": "P4:08a: one collar ring 1.12x shaft width + two stone steps; P4:09a shaft runs out of frame (no base)",
+  "knees": "man r_knee peak (0.88,0.43) of group box = above youth chest line (0.51); l_knee (0.03,0.92) by slab corner",
+  "p5_15a": {
+   "origin": [
+    592,
+    272
+   ],
+   "tray_x": [
+    640,
+    940
+   ],
+   "tray_front_base_y": 640,
+   "boiler_bottle_base_y": 640,
+   "cone_landing_x": [
+    694,
+    886
+   ],
+   "cone_inset": "18% each rim",
+   "edge_deg": [
+    72.8,
+    48.2
+   ],
+   "window_sill_right_x": 320
+  }
+ },
+ "files": {
+  "P4_08a_guide_clean_v04.png": {
+   "sha256": "7a48cae909052e617942f2ea3ef11344ea7a2e1520870d4d7f62f0f1b5cb5473",
+   "bytes": 11511,
+   "size": [
+    1376,
+    768
+   ],
+   "mode": "RGB",
+   "labelled": false
+  },
+  "P4_08a_guide_v04.png": {
+   "sha256": "cecff08131a436f9a61e58711b55103e55aa6e99f1241e78bba8767cd6549153",
+   "bytes": 69096,
+   "size": [
+    1376,
+    768
+   ],
+   "mode": "RGB",
+   "labelled": true
+  },
+  "P4_09a_guide_clean_v04.png": {
+   "sha256": "0bf37c1ea42652e2c22c32c0d3f82ea1c7835bb8c223fb73a226c0b67a9312a5",
+   "bytes": 14246,
+   "size": [
+    1376,
+    768
+   ],
+   "mode": "RGB",
+   "labelled": false
+  },
+  "P4_09a_guide_v04.png": {
+   "sha256": "251c3ac27e82858377feabbf1f9017fda7767e3c7ab6bdc07af080bfe89b9064",
+   "bytes": 62813,
+   "size": [
+    1376,
+    768
+   ],
+   "mode": "RGB",
+   "labelled": true
+  },
+  "P5_15a_guide_clean_v04.png": {
+   "sha256": "6010b711b7b3884c9af02b6b29ee861ed9ab91623584a9354e100a3f963720b9",
+   "bytes": 11544,
+   "size": [
+    1376,
+    768
+   ],
+   "mode": "RGB",
+   "labelled": false
+  },
+  "P5_15a_guide_v04.png": {
+   "sha256": "9a9b7cf1144c0b3de0e9bb7235fee6909ccf4bd7c2e5499dcc55bbdde2d0dbb0",
+   "bytes": 61513,
+   "size": [
+    1376,
+    768
+   ],
+   "mode": "RGB",
+   "labelled": true
+  }
+ }
+}
