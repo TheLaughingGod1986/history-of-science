@@ -1,0 +1,366 @@
+{
+ "job": "J5920",
+ "ruling": "HOS jobs/reviews/J5912/CHIEF_REVIEW.md + STILL_DECISION.json (PR #1093): J5912 v01 P3:07a b0b89ce5 + P3:08a 727acc35 REJECTED; ONLY v02 remints of P3:07a + P3:08a commissioned from accepted P3:06b v02 (8133e3fb); P3:08b NOT authorised until P3:08a v02 independently accepted",
+ "code_acceptance": "HOS jobs/reviews/J5748/CHIEF_ACCEPTANCE_BINDING.json (PR #1078): still_driver.py 9822355d...",
+ "producer": "claudecode",
+ "reviewer": "independent Codex/non-producer (pending)",
+ "accepted": false,
+ "driver": {
+  "accepted_file": "still_driver.accepted_9822355d.py",
+  "accepted_sha256": "9822355d569126256d01c4eaeb92f7f2c22f6c893e18830322aa49e3d8cc44ad",
+  "run_file": "still_driver.py",
+  "run_sha256": "c908903449ce75813aea201a801ff60c58a348d0168690cc861f1de765592825",
+  "diff": "DRIVER_CONFIG_DIFF.patch: paths, ROWS=P3:07a,P3:08a, output filename _start_v02 (accepted default, unchanged), submit env, reservation label, extra prior dirs (+J5903, J5905, J5912_abbott_descendants_v01); NON-CONFIG for reviewer: per-row extra-ref slot (load_rows hash-checks extra_refs; make_still gets house refs + extra_refs with exact_ref_count=True: 4 images P3:07a, 3 images P3:08a; attempt/receipt record them), no-Explorer assert kept for every row except P3:07a (and also checks full_prompt), prompt_for returns the BRIEFS_v02 full_prompt verbatim (hash-pinned), style_refs order asserted, detail-prompt slice starts at the row prefix (FOUR/THREE ATTACHED IMAGES); 14 shared functions AST-identical",
+  "ast_check": {
+   "_sync_dir": true,
+   "_sync_fd": true,
+   "dry_run": true,
+   "durable_new_file": true,
+   "ensure_durable_dir": true,
+   "gated_create": true,
+   "load_rows": false,
+   "now": true,
+   "patch_settle": true,
+   "persist_pre_create": true,
+   "prompt_for": false,
+   "recovery_check": true,
+   "setup_paths": true,
+   "sha": true,
+   "stage_prior": true,
+   "style_refs": false,
+   "submit": false,
+   "tag": true,
+   "changed_functions": [
+    "submit",
+    "prompt_for",
+    "style_refs",
+    "load_rows"
+   ]
+  }
+ },
+ "manifest_sha256": "f390ae787c896ce85ca23b01d71e155b69130a05a3c6c756b337518436bb6e97",
+ "base_route": "/Users/benjaminoats/YouTube/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/_mint_flow_v01_pass1.py",
+ "base_route_sha256": "aa1a51166be7b09e5a9a5034741a1e98438e755ba5375d28f1394fc07202d1ec",
+ "style_refs": [
+  {
+   "rel": "04_Generated-Clips/_style_refs/04_sunny_window_v01.jpg",
+   "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/_style_refs/04_sunny_window_v01.jpg",
+   "sha256": "cdb8b421fa121454bb62d9b6dfc1c782c7c95b1634d80c856bb95555cfdc4b45",
+   "width": 1920,
+   "height": 1080
+  },
+  {
+   "rel": "04_Generated-Clips/_style_refs/10_mint_jar_v01.jpg",
+   "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/_style_refs/10_mint_jar_v01.jpg",
+   "sha256": "311fe7b886f391eaabe32aabc0be1b1989e483dd814237c7095e3a118d423720",
+   "width": 1920,
+   "height": 1080
+  }
+ ],
+ "prior_stills_staged_for_duplicate_check": 50,
+ "archive_reference_pixels_attached": false,
+ "paint_patch": false,
+ "video_generated": false,
+ "creates_total": 2,
+ "credits_total": 0,
+ "gbp": 0,
+ "rows": [
+  {
+   "row_id": "P3:07a",
+   "status": "PENDING_INDEPENDENT_REVIEW",
+   "file": "P3_07a_start_v02.png",
+   "sha256": "185aa2a7b6fa6e48e03456cc8be8a8bc1c852ba3ea4eed1b021d0286046c0c91",
+   "bytes": 931369,
+   "size": [
+    1376,
+    768
+   ],
+   "nas_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5920_abbott_descendants_v02/P3_07a_start_v02.png",
+   "nas_sha256_verified": true,
+   "mini_scratch_path": "/Volumes/MiniWork/scratch/J5920/media/04_Generated-Clips/J5920_abbott_descendants_v02/P3_07a_start_v02.png",
+   "replaces": "J5912 v01 b0b89ce5 (REJECTED, NAS original untouched)",
+   "first_version": false,
+   "version": "v02",
+   "anchor": {
+    "row": "P3:06b",
+    "file": "J5905_p3_06b_v02/P3_06b_start_v02.png",
+    "nas_sha256_now": "8133e3fb5440b6c8634a801ecca34603c1ea126f2940cf4ddb8edd8d2c71ed97",
+    "nas_untouched": true,
+    "sha256": "8133e3fb5440b6c8634a801ecca34603c1ea126f2940cf4ddb8edd8d2c71ed97",
+    "preupload_gallery_ids": [],
+    "preupload_creates": 0
+   },
+   "attached_images": [
+    "Image 1: 04_sunny_window_v01.jpg (house look only)",
+    "Image 2: 10_mint_jar_v01.jpg (house look only)",
+    "Image 3: Explorer identity lock (24659dc1d761e9371de9411ca8b56cd5ad3e2587674a8cbdf66a3b84e451476d)",
+    "Image 4: accepted P3:06b v02 Abbott/chair/Ether Dome continuity (8133e3fb5440b6c8634a801ecca34603c1ea126f2940cf4ddb8edd8d2c71ed97)"
+   ],
+   "extra_refs_attached": [
+    "24659dc1d761e9371de9411ca8b56cd5ad3e2587674a8cbdf66a3b84e451476d",
+    "8133e3fb5440b6c8634a801ecca34603c1ea126f2940cf4ddb8edd8d2c71ed97"
+   ],
+   "exact_ref_count": true,
+   "n_images": 4,
+   "replaced_clauses": [],
+   "appended_clauses": [
+    "CLEAN BACKGROUND: plain warm Ether Dome wooden amphitheatre benches and dark-coated onlookers only; NO glass plant or botanical jars and NO side tables with jars. Zero readable text, letters or numbers anywhere (blank watch dial: the pocket watch dial is completely blank). Clear air everywhere: no smoke, steam, mist or vapour."
+   ],
+   "wrapper_line1": "FOUR ATTACHED IMAGES. Images 1 and 2 are HOUSE-STYLE references: use them for look only (the same premium Animistry-class 3D cartoon look, rounded stylised shapes, soft finished materials, warm sunlit cinematic light); do NOT copy their green plant jars, objects, people or layout. Image 3 is the EXPLORER CHARACTER REFERENCE: it locks the exact Explorer boy (messy wavy brown hair, round thin gold wire-rim glasses, teal-blue long overcoat with gold atom pin, tan waistcoat, white shirt, dark brown floppy bow tie, brown leather satchel with visible brass compass on strap); do not copy its background or pose. Image 4 is the accepted P3:06b v02 CONTINUITY reference: it locks adult Abbott's face, messy brown hair, open off-white linen shirt exposing his LEFT neck, the upright 1840s red-upholstered wooden operating chair, and the warm wooden Ether Dome architecture; do NOT copy Morton, the ether inhaler globe, or the floor-level camera angle of Image 4. NEW ELEVATED HIGH-ANGLE CAMERA FROM THE FRONT-ROW GALLERY BALCONY LOOKING DOWN into the operating pit below: in the upper-left foreground behind a solid warm wooden gallery railing, the single Explorer boy leans forward over the rail looking down in quiet wonder as a side character (natural smaller child proportion behind the rail; satchel and visible brass compass resting cleanly behind the rail with zero baluster clipping). He HOLDS his open brass pocket watch CASE cupped in his right hand as he gently lowers it near the rail (completely blank white unlettered dial, zero numerals or hands; NEVER dangle or swing the watch vertically by its chain and NEVER create a hypnosis or pendulum pose). DOWN BELOW on the operating floor in the lower-right midground, adult 21-year-old Abbott sits peacefully ASLEEP upright in the red-upholstered chair with his EYES GENTLY CLOSED and his hand relaxing onto the red chair armrest.",
+   "prompt_v03_sha256": "d77b569904097bc1d8e4ba6e4c9d39015be7a72ca03dacf023312538e4c3ab6d",
+   "brief": "Stylised 3D animated historical scene, Pixar-meets-Arcane painterly lighting, rich period wood, brass and glass textures, no text, no letters, no numbers, no watermark, 16:9. Front-row gallery rail of the Ether Dome: the Explorer leans on the rail watching adult Abbott's hand relax on the chair armrest below as he sleeps; the Explorer lowers his open brass pocket watch (blank dial, no numerals). The Explorer, HOS channel side character on model (CHARACTER_BIBLE.md 'Look (lock)'; attach hos-explorer-reference-v01.jpg as identity): young boy, messy wavy brown hair, large expressive eyes, round thin gold wire-rim glasses, teal-blue long overcoat with gold atom pin on the lapel, tan waistcoat, white shirt, dark brown floppy bow tie, brown trousers rolled at the cuffs, cream socks, sturdy brown lace-up boots, brown leather satchel with brass compass on the strap. Single Explorer, side character, silent picture; reject off-model (wrong coat colour, no glasses, adult redesign, Orbit robot). Edward Gilbert Abbott, consistent adult fictional reconstruction (J5684 ruling 3; J5667 v02 \u00a73): lean 21-year-old working-class Boston printer with clearly adult proportions, never juvenile or childlike; medium-length natural messy brown hair, clean-shaven; plain open-collared pale off-white linen shirt unbuttoned to expose the LEFT side of the neck beneath the lower jaw, no coat or jacket, dark period trousers; seated UPRIGHT in the same 1840s red-upholstered wooden operating chair across P3:06b, P3:07a, P3:08a and P3:08b. Never a child, recliner or bed. Face, hair and upholstery colour are reconstruction choices, not a verified portrait. All paper, labels, books, bottles and documents blank and unlettered; any sourced wording is added in edit by J5662. Clear air: no smoke, steam, mist, vapour curls or visible gas anywhere (ether/chloroform depiction rule, J5684). CLEAN BACKGROUND: plain warm Ether Dome wooden amphitheatre benches and dark-coated onlookers only; NO glass plant or botanical jars and NO side tables with jars. Zero readable text, letters or numbers anywhere (blank watch dial: the pocket watch dial is completely blank). Clear air everywhere: no smoke, steam, mist or vapour.",
+   "brief_sha256": "c2eef634ce13536d1dcb23e207072dd096f86c809507bda2db8e058f6fd34818",
+   "prompt": "FOUR ATTACHED IMAGES. Images 1 and 2 are HOUSE-STYLE references: use them for look only (the same premium Animistry-class 3D cartoon look, rounded stylised shapes, soft finished materials, warm sunlit cinematic light); do NOT copy their green plant jars, objects, people or layout. Image 3 is the EXPLORER CHARACTER REFERENCE: it locks the exact Explorer boy (messy wavy brown hair, round thin gold wire-rim glasses, teal-blue long overcoat with gold atom pin, tan waistcoat, white shirt, dark brown floppy bow tie, brown leather satchel with visible brass compass on strap); do not copy its background or pose. Image 4 is the accepted P3:06b v02 CONTINUITY reference: it locks adult Abbott's face, messy brown hair, open off-white linen shirt exposing his LEFT neck, the upright 1840s red-upholstered wooden operating chair, and the warm wooden Ether Dome architecture; do NOT copy Morton, the ether inhaler globe, or the floor-level camera angle of Image 4. NEW ELEVATED HIGH-ANGLE CAMERA FROM THE FRONT-ROW GALLERY BALCONY LOOKING DOWN into the operating pit below: in the upper-left foreground behind a solid warm wooden gallery railing, the single Explorer boy leans forward over the rail looking down in quiet wonder as a side character (natural smaller child proportion behind the rail; satchel and visible brass compass resting cleanly behind the rail with zero baluster clipping). He HOLDS his open brass pocket watch CASE cupped in his right hand as he gently lowers it near the rail (completely blank white unlettered dial, zero numerals or hands; NEVER dangle or swing the watch vertically by its chain and NEVER create a hypnosis or pendulum pose). DOWN BELOW on the operating floor in the lower-right midground, adult 21-year-old Abbott sits peacefully ASLEEP upright in the red-upholstered chair with his EYES GENTLY CLOSED and his hand relaxing onto the red chair armrest.\nLANDSCAPE 16:9 wide single still frame, the opening frame of a shot.\nHistory of Science locked look: premium Animistry-class 3D cartoon, finished materials, warm cinematic period light.\nStylised 3D animated historical scene, Pixar-meets-Arcane painterly lighting, rich period wood, brass and glass textures, no text, no letters, no numbers, no watermark, 16:9. Front-row gallery rail of the Ether Dome: the Explorer leans on the rail watching adult Abbott's hand relax on the chair armrest below as he sleeps; the Explorer lowers his open brass pocket watch (blank dial, no numerals). The Explorer, HOS channel side character on model (CHARACTER_BIBLE.md 'Look (lock)'; attach hos-explorer-reference-v01.jpg as identity): young boy, messy wavy brown hair, large expressive eyes, round thin gold wire-rim glasses, teal-blue long overcoat with gold atom pin on the lapel, tan waistcoat, white shirt, dark brown floppy bow tie, brown trousers rolled at the cuffs, cream socks, sturdy brown lace-up boots, brown leather satchel with brass compass on the strap. Single Explorer, side character, silent picture; reject off-model (wrong coat colour, no glasses, adult redesign, Orbit robot). Edward Gilbert Abbott, consistent adult fictional reconstruction (J5684 ruling 3; J5667 v02 \u00a73): lean 21-year-old working-class Boston printer with clearly adult proportions, never juvenile or childlike; medium-length natural messy brown hair, clean-shaven; plain open-collared pale off-white linen shirt unbuttoned to expose the LEFT side of the neck beneath the lower jaw, no coat or jacket, dark period trousers; seated UPRIGHT in the same 1840s red-upholstered wooden operating chair across P3:06b, P3:07a, P3:08a and P3:08b. Never a child, recliner or bed. Face, hair and upholstery colour are reconstruction choices, not a verified portrait. All paper, labels, books, bottles and documents blank and unlettered; any sourced wording is added in edit by J5662. Clear air: no smoke, steam, mist, vapour curls or visible gas anywhere (ether/chloroform depiction rule, J5684). CLEAN BACKGROUND: plain warm Ether Dome wooden amphitheatre benches and dark-coated onlookers only; NO glass plant or botanical jars and NO side tables with jars. Zero readable text, letters or numbers anywhere (blank watch dial: the pocket watch dial is completely blank). Clear air everywhere: no smoke, steam, mist or vapour. Opening frame only. No readable words, numbers, letters or text anywhere.\nHARD REJECT: photoreal photo, live-action, flat 2D, letterbox bars, watermark, text, captions, signs, UI, logos, Orbit orange robot, DNA helix.",
+   "prompt_sha256": "4cbe2e79bd2b13bff8dbaabecbbea7149240a61fcef610328cbe50b1fdc34cb4",
+   "v02_used_window_s": [
+    0.0,
+    5.11
+   ],
+   "v02_source_sha256": "444af052e90289f050d899b157779bd52a0332181bfb7a41f9fd0a90787e0400",
+   "generation": {
+    "media_id": "d2b876e5-84ea-453e-a277-41e6557218bf",
+    "edit_url": "https://flow.google.com/project/50cd9bba-f890-4aaa-b37d-b7129beda0d3/edit/ac4fd99c-6074-4886-83bc-f1bc312ef87f",
+    "flow_label": "Explorer watching sleeping man i\u2026",
+    "pre_create_gallery_ids": 67,
+    "post_create_gallery_ids": 68,
+    "new_media_ids": [
+     "d2b876e5-84ea-453e-a277-41e6557218bf"
+    ],
+    "tile_reencode_equals_saved": true,
+    "detail_prompt_exact": true
+   },
+   "create_read": {
+    "read_at": "2026-12-14T18:47:15+00:00",
+    "models": [
+     "Nano Banana 2.1"
+    ],
+    "outputs": [
+     "x1"
+    ],
+    "aspects": [
+     "16:9"
+    ],
+    "qualities": [
+     "High"
+    ],
+    "prices": [
+     "Generating will use 0 credits"
+    ],
+    "balances": [
+     9980
+    ],
+    "ultra": true,
+    "account_verified": true,
+    "account_sha256": "81a01c9d841483f444008cd69e98b26019e032ed75b5e33e17409a76c6525ce9",
+    "unknown_controls": [],
+    "create_count": 1,
+    "entitlement_read_at": "2026-12-14T18:47:14+00:00",
+    "settings_read_at": "2026-12-14T18:47:15+00:00"
+   },
+   "shared_accounting_before_create": {
+    "pending": false,
+    "liability": 0,
+    "live_balance": 9980,
+    "active_reservations": {
+     "HOS013_PASS1": {
+      "cap": 6600,
+      "film": "HOS:013",
+      "active": true
+     },
+     "HOS013_RETAKE1": {
+      "cap": 800,
+      "film": "HOS:013",
+      "active": true
+     },
+     "HOS013_RETAKE2": {
+      "cap": 200,
+      "film": "HOS:013",
+      "active": true
+     },
+     "HOS013_R10_T3": {
+      "cap": 24,
+      "film": "HOS:013",
+      "active": true
+     },
+     "HOS013_R58_T2": {
+      "cap": 24,
+      "film": "HOS:013",
+      "active": true
+     },
+     "HOS013_R61_T2": {
+      "cap": 24,
+      "film": "HOS:013",
+      "active": true
+     },
+     "HOS013_R64_T2": {
+      "cap": 24,
+      "film": "HOS:013",
+      "active": true
+     },
+     "HOS013_R65_T2": {
+      "cap": 24,
+      "film": "HOS:013",
+      "active": true
+     }
+    },
+    "read_at": "2026-12-14T18:47:13Z",
+    "row_tag": "P3_07a",
+    "written_at": "2026-12-14T18:47:13Z"
+   },
+   "balance_before": 9980,
+   "balance_after": 9980,
+   "credits": 0,
+   "takes": 1,
+   "retries": 0,
+   "generated_at": "2026-12-14T18:48:11Z"
+  },
+  {
+   "row_id": "P3:08a",
+   "status": "PENDING_INDEPENDENT_REVIEW",
+   "file": "P3_08a_start_v02.png",
+   "sha256": "a2172c31d4973096f92a8b521a6280b9600fb53a1a49df60b7210a30453bf27f",
+   "bytes": 729533,
+   "size": [
+    1376,
+    768
+   ],
+   "nas_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5920_abbott_descendants_v02/P3_08a_start_v02.png",
+   "nas_sha256_verified": true,
+   "mini_scratch_path": "/Volumes/MiniWork/scratch/J5920/media/04_Generated-Clips/J5920_abbott_descendants_v02/P3_08a_start_v02.png",
+   "replaces": "J5912 v01 727acc35 (REJECTED, NAS original untouched)",
+   "first_version": false,
+   "version": "v02",
+   "anchor": {
+    "row": "P3:06b",
+    "file": "J5905_p3_06b_v02/P3_06b_start_v02.png",
+    "nas_sha256_now": "8133e3fb5440b6c8634a801ecca34603c1ea126f2940cf4ddb8edd8d2c71ed97",
+    "nas_untouched": true,
+    "sha256": "8133e3fb5440b6c8634a801ecca34603c1ea126f2940cf4ddb8edd8d2c71ed97",
+    "preupload_gallery_ids": [],
+    "preupload_creates": 0
+   },
+   "attached_images": [
+    "Image 1: 04_sunny_window_v01.jpg (house look only)",
+    "Image 2: 10_mint_jar_v01.jpg (house look only)",
+    "Image 3: accepted P3:06b v02 Abbott/chair/Ether Dome continuity (8133e3fb5440b6c8634a801ecca34603c1ea126f2940cf4ddb8edd8d2c71ed97)"
+   ],
+   "extra_refs_attached": [
+    "8133e3fb5440b6c8634a801ecca34603c1ea126f2940cf4ddb8edd8d2c71ed97"
+   ],
+   "exact_ref_count": true,
+   "n_images": 3,
+   "replaced_clauses": [],
+   "appended_clauses": [
+    "CLEAN BACKGROUND: plain warm Ether Dome wooden amphitheatre benches and dark-coated onlookers only; NO glass plant or botanical jars and NO side tables with jars. Zero readable text, letters or numbers anywhere. Clear air everywhere: no smoke, steam, mist or vapour."
+   ],
+   "wrapper_line1": "THREE ATTACHED IMAGES. Images 1 and 2 are HOUSE-STYLE references: use them for look only (the same premium Animistry-class 3D cartoon look, rounded stylised shapes, soft finished materials, warm sunlit cinematic light); do NOT copy their green plant jars, objects, people or layout. Image 3 is the accepted P3:06b v02 CONTINUITY reference: it locks adult Abbott's face, messy brown hair, open off-white linen shirt unbuttoned to expose the LEFT side of his neck beneath the left jaw, the upright 1840s red-upholstered wooden operating chair (Abbott seated on the RIGHT half of the frame facing screen-left so his LEFT neck faces the camera cleanly), and the warm wooden Ether Dome amphitheatre; do NOT copy Morton or the ether inhaler globe. CRITICAL SLEEP LOCK: adult Abbott is DEEPLY ASLEEP and completely unconscious under ether: his EYES ARE COMPLETELY CLOSED with gently shut eyelids, relaxed brows, calm peaceful sleeping face, head upright and gently relaxed against the chair back (NEVER open eyes, NEVER awake, NEVER looking at Warren; do NOT copy Abbott's awake open-eyed gaze from Image 3). Draw age-68 gaunt clean-shaven senior surgeon John Collins Warren NEW on the LEFT leaning over sleeping Abbott: thin straight grey-white hair brushed back across a high forehead, high white collar, dark cravat, dark 1840s frock coat (NO white coat, NO modern surgical apron, gloves, masks or tubing), working calmly and tastefully at the LEFT side of Abbott's neck beneath the left jaw with clean five-finger hands and no graphic gore.",
+   "prompt_v03_sha256": "b9d20862f09dfa6abff68257d13d3a0f003a41d4a78ba63a75a63e4e6a0ce19a",
+   "brief": "Stylised 3D animated historical scene, Pixar-meets-Arcane painterly lighting, rich period wood, brass and glass textures, no text, no letters, no numbers, no watermark, 16:9. Warren leans over adult Abbott seated upright, working at the left side of the neck beneath the jaw in complete silence; gallery watches. Edward Gilbert Abbott, consistent adult fictional reconstruction (J5684 ruling 3; J5667 v02 \u00a73): lean 21-year-old working-class Boston printer with clearly adult proportions, never juvenile or childlike; medium-length natural messy brown hair, clean-shaven; plain open-collared pale off-white linen shirt unbuttoned to expose the LEFT side of the neck beneath the lower jaw, no coat or jacket, dark period trousers; seated UPRIGHT in the same 1840s red-upholstered wooden operating chair across P3:06b, P3:07a, P3:08a and P3:08b. Never a child, recliner or bed. Face, hair and upholstery colour are reconstruction choices, not a verified portrait. John Collins Warren (J5667 v02 P3:08a finding; reference warren_1855.jpg, c.1855 daguerreotype, inspected): age 68 on 16 Oct 1846, elderly gaunt clean-shaven senior surgeon, thin straight grey-white hair across a high forehead, high white collar, dark cravat, dark frock coat (no white coat, no apron over modern dress). The c.1855 image is ~9 years later; exact 1846 appearance is an age-adjusted reconstruction. All paper, labels, books, bottles and documents blank and unlettered; any sourced wording is added in edit by J5662. CLEAN BACKGROUND: plain warm Ether Dome wooden amphitheatre benches and dark-coated onlookers only; NO glass plant or botanical jars and NO side tables with jars. Zero readable text, letters or numbers anywhere. Clear air everywhere: no smoke, steam, mist or vapour.",
+   "brief_sha256": "77bd7cfe85c649a375b38a26031a85c170be4a2521b847ec11e45a009bb3323c",
+   "prompt": "THREE ATTACHED IMAGES. Images 1 and 2 are HOUSE-STYLE references: use them for look only (the same premium Animistry-class 3D cartoon look, rounded stylised shapes, soft finished materials, warm sunlit cinematic light); do NOT copy their green plant jars, objects, people or layout. Image 3 is the accepted P3:06b v02 CONTINUITY reference: it locks adult Abbott's face, messy brown hair, open off-white linen shirt unbuttoned to expose the LEFT side of his neck beneath the left jaw, the upright 1840s red-upholstered wooden operating chair (Abbott seated on the RIGHT half of the frame facing screen-left so his LEFT neck faces the camera cleanly), and the warm wooden Ether Dome amphitheatre; do NOT copy Morton or the ether inhaler globe. CRITICAL SLEEP LOCK: adult Abbott is DEEPLY ASLEEP and completely unconscious under ether: his EYES ARE COMPLETELY CLOSED with gently shut eyelids, relaxed brows, calm peaceful sleeping face, head upright and gently relaxed against the chair back (NEVER open eyes, NEVER awake, NEVER looking at Warren; do NOT copy Abbott's awake open-eyed gaze from Image 3). Draw age-68 gaunt clean-shaven senior surgeon John Collins Warren NEW on the LEFT leaning over sleeping Abbott: thin straight grey-white hair brushed back across a high forehead, high white collar, dark cravat, dark 1840s frock coat (NO white coat, NO modern surgical apron, gloves, masks or tubing), working calmly and tastefully at the LEFT side of Abbott's neck beneath the left jaw with clean five-finger hands and no graphic gore.\nLANDSCAPE 16:9 wide single still frame, the opening frame of a shot.\nHistory of Science locked look: premium Animistry-class 3D cartoon, finished materials, warm cinematic period light.\nStylised 3D animated historical scene, Pixar-meets-Arcane painterly lighting, rich period wood, brass and glass textures, no text, no letters, no numbers, no watermark, 16:9. Warren leans over adult Abbott seated upright, working at the left side of the neck beneath the jaw in complete silence; gallery watches. Edward Gilbert Abbott, consistent adult fictional reconstruction (J5684 ruling 3; J5667 v02 \u00a73): lean 21-year-old working-class Boston printer with clearly adult proportions, never juvenile or childlike; medium-length natural messy brown hair, clean-shaven; plain open-collared pale off-white linen shirt unbuttoned to expose the LEFT side of the neck beneath the lower jaw, no coat or jacket, dark period trousers; seated UPRIGHT in the same 1840s red-upholstered wooden operating chair across P3:06b, P3:07a, P3:08a and P3:08b. Never a child, recliner or bed. Face, hair and upholstery colour are reconstruction choices, not a verified portrait. John Collins Warren (J5667 v02 P3:08a finding; reference warren_1855.jpg, c.1855 daguerreotype, inspected): age 68 on 16 Oct 1846, elderly gaunt clean-shaven senior surgeon, thin straight grey-white hair across a high forehead, high white collar, dark cravat, dark frock coat (no white coat, no apron over modern dress). The c.1855 image is ~9 years later; exact 1846 appearance is an age-adjusted reconstruction. All paper, labels, books, bottles and documents blank and unlettered; any sourced wording is added in edit by J5662. CLEAN BACKGROUND: plain warm Ether Dome wooden amphitheatre benches and dark-coated onlookers only; NO glass plant or botanical jars and NO side tables with jars. Zero readable text, letters or numbers anywhere. Clear air everywhere: no smoke, steam, mist or vapour. Opening frame only. No readable words, numbers, letters or text anywhere.\nHARD REJECT: photoreal photo, live-action, flat 2D, letterbox bars, watermark, text, captions, signs, UI, logos, Orbit orange robot, DNA helix.",
+   "prompt_sha256": "b311b38fc81b7ad768dec8511eef735da276a84d92462e8586c8c164afafc6f7",
+   "v02_used_window_s": [
+    0.0,
+    6.78
+   ],
+   "v02_source_sha256": "91d9e0062436b151c5624b5bba79d8dc1af5e013a3dcc15cc23cf7baa3d40549",
+   "generation": {
+    "media_id": "bb960c0e-5fb2-48ff-9c12-26ff55efb3fd",
+    "edit_url": "https://flow.google.com/project/50cd9bba-f890-4aaa-b37d-b7129beda0d3/edit/9cb54390-e435-4438-a83a-5c50d4c8644b",
+    "flow_label": "Surgeon operating on sleeping man",
+    "pre_create_gallery_ids": 68,
+    "post_create_gallery_ids": 69,
+    "new_media_ids": [
+     "bb960c0e-5fb2-48ff-9c12-26ff55efb3fd"
+    ],
+    "tile_reencode_equals_saved": true,
+    "detail_prompt_exact": true
+   },
+   "create_read": {
+    "read_at": "2026-12-14T18:48:56+00:00",
+    "models": [
+     "Nano Banana 2.1"
+    ],
+    "outputs": [
+     "x1"
+    ],
+    "aspects": [
+     "16:9"
+    ],
+    "qualities": [
+     "High"
+    ],
+    "prices": [
+     "Generating will use 0 credits"
+    ],
+    "balances": [
+     9980
+    ],
+    "ultra": true,
+    "account_verified": true,
+    "account_sha256": "81a01c9d841483f444008cd69e98b26019e032ed75b5e33e17409a76c6525ce9",
+    "unknown_controls": [],
+    "create_count": 1,
+    "entitlement_read_at": "2026-12-14T18:48:55+00:00",
+    "settings_read_at": "2026-12-14T18:48:56+00:00"
+   },
+   "shared_accounting_before_create": {
+    "pending": false,
+    "liability": 0,
+    "live_balance": 9980,
+    "active_reservations": {
+     "HOS013_PASS1": {
+      "cap": 6600,
+      "film": "HOS:013",
+      "active": true
+     },
+     "HOS013_RETAKE1": {
+      "cap": 800,
+      "film": "HOS:013",
+      "active": true
+     },
+     "HOS013_RETAKE2": {
+      "cap": 200,
+      "film": "HOS:013",
+      "active": true
+     },
+     "HOS013_R10_T3": {
+      "cap": 24,
+      "film": "HOS:013",
+      "active": true
+     },
+     "HOS013_R58_T2": {
+      "cap": 24,
+      "film": "HOS:013",
+      "active": true
+     },
+     "HOS013_R61_T2": {
+      "cap": 24,
+      "film": "HOS:013",
+      "active": true
+     },
+     "HOS013_R64_T2": {
+      "cap": 24,
+      "film": "HOS:013",
+      "active": true
+     },
+     "HOS013_R65_T2": {
+      "cap": 24,
+      "film": "HOS:013",
+      "active": true
+     }
+    },
+    "read_at": "2026-12-14T18:48:54Z",
+    "row_tag": "P3_08a",
+    "written_at": "2026-12-14T18:48:54Z"
+   },
+   "balance_before": 9980,
+   "balance_after": 9980,
+   "credits": 0,
+   "takes": 1,
+   "retries": 0,
+   "generated_at": "2026-12-14T18:49:51Z"
+  }
+ ],
+ "written_at": "2026-12-14T18:50:29Z"
+}
