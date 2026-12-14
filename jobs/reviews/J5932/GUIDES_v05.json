@@ -1,0 +1,120 @@
+{
+ "job": "J5932",
+ "producer": "claudecode",
+ "revises": "J5921 v04 guides (HOS PR #1096 head 1b6b6f9e; NAS J5921_geometry_guides_v04) for row P4:09a only",
+ "ruling": "HOS jobs/reviews/J5931/CHIEF_REVIEW.md + STILL_DECISION.json (gemini acting Chief, HOS PR #1103 f29123b8)",
+ "rows": [
+  "P4:09a"
+ ],
+ "excluded": {
+  "P5:07b": "v04 still 5f9d1ba7 ACCEPTED KEEP_START_ONLY",
+  "P4:08a": "v05 still f622d648 ACCEPTED KEEP_START_ONLY",
+  "P5:15a": "v05 still a7c33f14 ACCEPTED KEEP_START_ONLY"
+ },
+ "nas_folder": "04_Generated-Clips/J5932_geometry_guides_v05/",
+ "draw_script": "draw_guides_v05.py",
+ "draw_script_sha256": "d80cc8f4a16cb75421aae219ae316cc96b60697c69e9407ce5ffcc479022dff7",
+ "inputs": "none: pure PIL vector drawing; zero image reads, zero archive or generated pixels",
+ "status": "PROPOSED v05 - for independent non-producer Chief review; NOT to be attached to Flow until a Chief rules; no Create authorised",
+ "group_box_px": [
+  509,
+  74,
+  771,
+  470
+ ],
+ "geometry": {
+  "r_knee_peak": [
+   0.88,
+   0.43
+  ],
+  "r_knee_px": [
+   740,
+   244
+  ],
+  "l_knee": [
+   0.03,
+   0.88
+  ],
+  "l_knee_px": [
+   517,
+   423
+  ],
+  "hip": [
+   0.32,
+   0.76
+  ],
+  "l_shoulder": [
+   0.22,
+   0.31
+  ],
+  "l_elbow": [
+   0.3,
+   0.5
+  ],
+  "v04_for_comparison": {
+   "l_shoulder": [
+    0.15,
+    0.31
+   ],
+   "l_elbow": [
+    0.22,
+    0.5
+   ],
+   "l_knee": [
+    0.03,
+    0.92
+   ],
+   "torso_lower_left": [
+    0.18,
+    0.64
+   ],
+   "lap_upper_left": [
+    0.16,
+    0.6
+   ]
+  }
+ },
+ "measurements_clean_guide": {
+  "script": "measure_v05.py",
+  "script_sha256": "36bec6ec64b1a794b12e06a348d35db8fea5086ae2c31e04dc38fb2df1b56b05",
+  "method": "exact-background pixel count and first non-background row per column, group-box fractions (0 top, 1 slab top)",
+  "results": {
+   "v04": {
+    "open_bg_left_x0.00-0.22_y0.40-0.78": 0.648,
+    "silhouette_top_left_x0.05": 0.826,
+    "silhouette_top_left_x0.15": 0.359,
+    "silhouette_top_left_x0.18": 0.359,
+    "lap_top_right_x0.97_below_youth_head": 0.424
+   },
+   "v05": {
+    "open_bg_left_x0.00-0.22_y0.40-0.78": 1.0,
+    "silhouette_top_left_x0.05": 0.841,
+    "silhouette_top_left_x0.15": 0.833,
+    "silhouette_top_left_x0.18": 0.821,
+    "lap_top_right_x0.97_below_youth_head": 0.424
+   }
+  }
+ },
+ "files": {
+  "P4_09a_guide_v05.png": {
+   "sha256": "a26cf759ef70773e12f5c7eefa6b1b3ea7758af8fcee7bf43191b2de4c3c6ad6",
+   "bytes": 79401,
+   "size": [
+    1376,
+    768
+   ],
+   "mode": "RGB",
+   "lettering": "labelled, Chief only"
+  },
+  "P4_09a_guide_clean_v05.png": {
+   "sha256": "e20b07f645fa07e139554e3b63e9469921f99a83aea8e0206538831343bd4578",
+   "bytes": 14111,
+   "size": [
+    1376,
+    768
+   ],
+   "mode": "RGB",
+   "lettering": "none"
+  }
+ }
+}
