@@ -1,0 +1,76 @@
+{
+  "review_job": "J5747",
+  "parent_job_closed": "J5730",
+  "prior_ruling_job": "J5746",
+  "film": "HOS:011",
+  "stage": "picture",
+  "reviewer": "gemini",
+  "reviewer_role": "elected_acting_chief",
+  "producer": "claudecode",
+  "independent_non_producer": true,
+  "producer_pr": "TheLaughingGod1986/history-of-science#1081",
+  "producer_pr_head": "68e644fe7a37c3d8a546b45b9f46939e08df8ed3",
+  "producer_pr_disposition": "OPEN_UNMERGED_PRODUCER_BUNDLE",
+  "reviewed_at_utc": "2026-12-14T14:32:00Z",
+  "input_capabilities_used": [
+    "image_input"
+  ],
+  "audio_or_moving_video_claimed": false,
+  "picture_stage_pass": false,
+  "video_authorised": false,
+  "rows": [
+    {
+      "row_id": "P3:06a",
+      "version": "v02",
+      "file": "P3_06a_start_v02.png",
+      "nas_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5747_morton_entry_v02/P3_06a_start_v02.png",
+      "sha256": "50162dd6b97d67a3d0187291a2d09b061d82304fd1986b94eb738e282812048a",
+      "bytes": 692483,
+      "size": [
+        1376,
+        768
+      ],
+      "v02_used_window_s": [
+        0.0,
+        5.21
+      ],
+      "v02_source_sha256": "69786215cc7f18ad4af4f5387584711c13fbbbace769098e7e20b0c0797fa47d",
+      "flow_media_id": "07ffb9b5-3f1f-4fb2-9b48-0f664016568a",
+      "decision": "KEEP_START_ONLY",
+      "character_anchor_used": {
+        "row_id": "P3:05a",
+        "sha256": "2e79dd519747e9f6679d82b2648226a455a66b3bc68c9af03d481b827670946f"
+      },
+      "anchor_unlocked_for": [
+        "P3:06b",
+        "P4:05a"
+      ],
+      "still_blocked_descendants": [
+        "P3:07a",
+        "P3:08a",
+        "P3:08b"
+      ],
+      "replaces_rejected_v01_sha256": "cc2161ec95b3687e407c5d179fc3179fba029d789ffda80ab04313a9ec4ac270",
+      "reason": "Resolves both J5746 FIX failures: 4x zoomed inspection confirms clear glass globe with exactly two necks (top air inlet; lateral neck with short dark valve collar and separate visibly transparent flanged glass mouthpiece matching Wellcome L0018234 0331f382, natural sea sponges inside, clear air, no third neck/hose/stand/cloudiness); camera sits inside the operating room facing open double doors with dim corridor behind Morton and wooden tiered risers at left/right edges only, reading cleanly as entry. Morton face, hair, bare upper lip, chin-strap beard and 1840s dark frock coat/bow cravat match accepted P3:05a 2e79dd51. Producer CHECK items (poised stride for video start, eye-level dome skylight above frame, tiered side risers, colourless damp liquid invisible) resolved as PASS. Retain J5684 FLAG qualification: exact 1846 facial hair is a reconstruction, not a verified likeness."
+    }
+  ],
+  "preserved_holds": [
+    "J5717",
+    "J5729",
+    "J5895",
+    "J5897",
+    "J5668",
+    "J5669",
+    "J5678",
+    "J4643",
+    "J4644",
+    "P3:07a, P3:08a, P3:08b (await independent P3:06b acceptance)",
+    "P3:04b future video >=192 native frames at 24 fps",
+    "HOS PR #1057 (J5730 producer bundle)",
+    "HOS PR #1060 (Squire guide v03 / prompt v04)",
+    "HOS PR #1080 (J5744 producer bundle)",
+    "HOS PR #1081 (J5747 producer bundle)",
+    "HOS 011 status.json",
+    "Ben final watch"
+  ]
+}
