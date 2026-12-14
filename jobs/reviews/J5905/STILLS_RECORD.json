@@ -1,0 +1,222 @@
+{
+ "job": "J5905",
+ "ruling": "HOS jobs/reviews/J5898/CHIEF_REVIEW.md + STILL_DECISION.json (PR #1087): P3:06b v02 ONLY (P4:05a v01 accepted KEEP_START_ONLY); P3:07a, P3:08a, P3:08b NOT authorised until P3:06b v02 independently accepted",
+ "code_acceptance": "HOS jobs/reviews/J5748/CHIEF_ACCEPTANCE_BINDING.json (PR #1078): still_driver.py 9822355d...",
+ "producer": "claudecode",
+ "reviewer": "independent Codex/non-producer (pending)",
+ "accepted": false,
+ "driver": {
+  "accepted_file": "still_driver.accepted_9822355d.py",
+  "accepted_sha256": "9822355d569126256d01c4eaeb92f7f2c22f6c893e18830322aa49e3d8cc44ad",
+  "run_file": "still_driver.py",
+  "run_sha256": "e56cd9f75ccf95742fca0ede282b133d3355395490e5a0f28fc555b565de2279",
+  "diff": "DRIVER_CONFIG_DIFF.patch: paths, ROWS=P3:06b only, output filename _start_v02 (accepted driver default, unchanged), submit env, reservation label, extra prior dirs; NON-CONFIG for reviewer: anchor slot (load_rows carries anchor, make_still gets house refs + anchor with exact_ref_count=True, attempt/receipt record anchor sha), prompt_for returns the BRIEFS_v01 full_prompt verbatim (hash-pinned), style_refs order asserted, detail-prompt slice starts at THREE ATTACHED IMAGES",
+  "ast_check": {
+   "_sync_dir": true,
+   "_sync_fd": true,
+   "dry_run": true,
+   "durable_new_file": true,
+   "ensure_durable_dir": true,
+   "gated_create": true,
+   "load_rows": false,
+   "now": true,
+   "patch_settle": true,
+   "persist_pre_create": true,
+   "prompt_for": false,
+   "recovery_check": true,
+   "setup_paths": true,
+   "sha": true,
+   "stage_prior": true,
+   "style_refs": false,
+   "submit": false,
+   "tag": true,
+   "changed_functions": [
+    "prompt_for",
+    "style_refs",
+    "load_rows",
+    "submit"
+   ]
+  }
+ },
+ "manifest_sha256": "8cef0e5e91f5bf3bc153920b43d19d4a2ac91046bbe357ef711241e1ed9245a1",
+ "base_route": "/Users/benjaminoats/YouTube/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/_mint_flow_v01_pass1.py",
+ "base_route_sha256": "aa1a51166be7b09e5a9a5034741a1e98438e755ba5375d28f1394fc07202d1ec",
+ "style_refs": [
+  {
+   "rel": "04_Generated-Clips/_style_refs/04_sunny_window_v01.jpg",
+   "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/_style_refs/04_sunny_window_v01.jpg",
+   "sha256": "cdb8b421fa121454bb62d9b6dfc1c782c7c95b1634d80c856bb95555cfdc4b45",
+   "width": 1920,
+   "height": 1080
+  },
+  {
+   "rel": "04_Generated-Clips/_style_refs/10_mint_jar_v01.jpg",
+   "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/_style_refs/10_mint_jar_v01.jpg",
+   "sha256": "311fe7b886f391eaabe32aabc0be1b1989e483dd814237c7095e3a118d423720",
+   "width": 1920,
+   "height": 1080
+  }
+ ],
+ "prior_stills_staged_for_duplicate_check": 46,
+ "archive_reference_pixels_attached": false,
+ "paint_patch": false,
+ "video_generated": false,
+ "creates_total": 1,
+ "credits_total": 0,
+ "gbp": 0,
+ "rows": [
+  {
+   "row_id": "P3:06b",
+   "status": "PENDING_INDEPENDENT_REVIEW",
+   "file": "P3_06b_start_v02.png",
+   "sha256": "8133e3fb5440b6c8634a801ecca34603c1ea126f2940cf4ddb8edd8d2c71ed97",
+   "bytes": 789966,
+   "size": [
+    1376,
+    768
+   ],
+   "nas_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5905_p3_06b_v02/P3_06b_start_v02.png",
+   "nas_sha256_verified": true,
+   "mini_scratch_path": "/Volumes/MiniWork/scratch/J5905/media/04_Generated-Clips/J5905_p3_06b_v02/P3_06b_start_v02.png",
+   "replaces": {
+    "file": "J5898_morton_globe_descendants_v01/P3_06b_start_v01.png",
+    "sha256_prefix": "ee1bcbd8",
+    "status": "REJECTED (FIX) by J5898 split ruling; preserved untouched"
+   },
+   "first_version": false,
+   "anchor": {
+    "row": "P3:06a",
+    "file": "J5747_morton_entry_v02/P3_06a_start_v02.png",
+    "nas_sha256_now": "50162dd6b97d67a3d0187291a2d09b061d82304fd1986b94eb738e282812048a",
+    "nas_untouched": true,
+    "sha256": "50162dd6b97d67a3d0187291a2d09b061d82304fd1986b94eb738e282812048a",
+    "attached_as": "Image 3 (Morton + globe continuity)",
+    "preupload_gallery_id": [],
+    "preupload_creates": 0
+   },
+   "replaced_clauses": [
+    {
+     "old": "Abbott seated upright in the operating chair, collar open at the left neck; Morton holds the same two-necked globe and places its lateral valved glass mouthpiece to Abbott's lips.",
+     "new": "STAGING LOCK, LEFT TO RIGHT: Morton stands on the LEFT half of the frame, leaning gently to the right, holding the two-necked clear glass globe in both hands with its lateral mouthpiece neck pointing SCREEN-RIGHT (the same left-to-right orientation as in the third attached image). Adult Edward Gilbert Abbott sits UPRIGHT on the RIGHT half of the frame in the 1840s red-upholstered wooden operating chair, turned in three-quarter view facing SCREEN-LEFT toward Morton, so that Abbott's LEFT cheek, LEFT ear and the LEFT side of his neck beneath his left jaw are clearly exposed to the camera through his open off-white linen shirt collar, as Morton places the transparent flanged glass mouthpiece to Abbott's lips.",
+     "source": "J5898 Chief split ruling: unified left-to-right staging lock"
+    },
+    {
+     "old": "Morton's ether inhaler per Wellcome L0018234 geometry (c.1945 replica of the 1846 device; J5667 v02 SRC-26): a small hand-held clear glass globe with exactly TWO necks - an open/stoppered top air-inlet neck and a lateral neck with a dark valve collar and flanged glass mouthpiece - holding natural sea sponges damp with clear colourless liquid; no third neck, no long hose, no ring stand, nothing white or cloudy inside.",
+     "new": "Morton's ether inhaler per Wellcome L0018234 geometry (c.1945 replica of the 1846 device; J5667 v02 SRC-26): a small hand-held CLEAR GLASS globe with EXACTLY TWO NECKS ONLY. Neck 1: one short vertical open air-inlet glass neck on TOP of the globe. Neck 2: one lateral glass neck pointing SCREEN-RIGHT toward Abbott's lips, ending in a SHORT DARK VALVE COLLAR (a narrow dark band), and then, as a SEPARATE piece extending beyond that collar, a visibly TRANSPARENT FLANGED GLASS MOUTHPIECE: clear see-through glass with a flared lip, catching highlights like the globe; NOT dark, NOT opaque, NOT a trumpet or horn. The back-left curved glass wall of the globe is completely smooth, round, unbroken clear glass: STRICTLY NO third neck, NO extra spout or opening on the left, back or side. Inside the globe: natural porous sea sponges resting in a shallow pool of clear colourless liquid at the base; nothing white or cloudy inside, no hose, no tube, no ring stand.",
+     "source": "J5898 Chief split ruling: strict two-neck globe lock (J5747 wording + smooth-back-wall guard)"
+    }
+   ],
+   "appended_clauses": [
+    "CONTINUITY REFERENCE: the third attached image is the accepted P3:06a start frame; it is the ONLY reference for Morton himself and for the globe. Keep Morton's exact face, hair, bare upper lip, chin-strap beard and same-day dark frock coat and bow cravat, and the exact same two-necked clear glass globe with its transparent flanged glass mouthpiece, held with the mouthpiece pointing screen-right as in that image. Abbott is NOT in that image: draw him new, exactly as described above. Do not copy its doorway, corridor, pose or layout; the operating chair scene above is new. BACKGROUND: plain warm Ether Dome wooden amphitheatre benches and dark-coated onlookers only; NO glass plant or botanical jars, and no side tables with jars."
+   ],
+   "wrapper_line1": "THREE ATTACHED IMAGES. Images 1 and 2 are HOUSE-STYLE references: use them for look only (the same premium Animistry-class 3D cartoon look, rounded stylised shapes, soft finished materials, warm sunlit cinematic light); do not copy their green plant jars, objects, people or layout. Image 3 is a CONTINUITY reference (P3_06a_start_v02.png): it locks Morton's face, hair, bare upper lip and chin-strap beard, his same-day dark frock coat and bow cravat, AND the two-necked clear glass globe with its transparent flanged glass mouthpiece; do not copy its doorway/corridor, its pose or its setting.",
+   "prompt_v03_sha256": "5614c4f3f077fff96ed3ebf6a7431f4b9662458b6fe0fa4a138fb6c44b2a4664",
+   "brief": "Stylised 3D animated historical scene, Pixar-meets-Arcane painterly lighting, rich period wood, brass and glass textures, no text, no letters, no numbers, no watermark, 16:9. STAGING LOCK, LEFT TO RIGHT: Morton stands on the LEFT half of the frame, leaning gently to the right, holding the two-necked clear glass globe in both hands with its lateral mouthpiece neck pointing SCREEN-RIGHT (the same left-to-right orientation as in the third attached image). Adult Edward Gilbert Abbott sits UPRIGHT on the RIGHT half of the frame in the 1840s red-upholstered wooden operating chair, turned in three-quarter view facing SCREEN-LEFT toward Morton, so that Abbott's LEFT cheek, LEFT ear and the LEFT side of his neck beneath his left jaw are clearly exposed to the camera through his open off-white linen shirt collar, as Morton places the transparent flanged glass mouthpiece to Abbott's lips. W.T.G. Morton reconstruction anchored on Wellcome M0010199 (J5684 ruling 2; J5667 v02 \u00a72): age 27 on 16 Oct 1846, same face as the age-25 anchor two years older, full dark wavy hair parted cleanly on his left and curling near the ears, BARE upper lip (no moustache), trim jawline/chin-strap beard framing lower cheeks and chin; formal 1840s dark frock coat, dark waistcoat, high white shirt collar, broad dark cravat/stock tied in a full bow. Costume 100% identical across P3:06a and P3:06b (same day). Exact 1846 facial hair remains FLAG: reconstruction, not verified likeness. Edward Gilbert Abbott, consistent adult fictional reconstruction (J5684 ruling 3; J5667 v02 \u00a73): lean 21-year-old working-class Boston printer with clearly adult proportions, never juvenile or childlike; medium-length natural messy brown hair, clean-shaven; plain open-collared pale off-white linen shirt unbuttoned to expose the LEFT side of the neck beneath the lower jaw, no coat or jacket, dark period trousers; seated UPRIGHT in the same 1840s red-upholstered wooden operating chair across P3:06b, P3:07a, P3:08a and P3:08b. Never a child, recliner or bed. Face, hair and upholstery colour are reconstruction choices, not a verified portrait. Morton's ether inhaler per Wellcome L0018234 geometry (c.1945 replica of the 1846 device; J5667 v02 SRC-26): a small hand-held CLEAR GLASS globe with EXACTLY TWO NECKS ONLY. Neck 1: one short vertical open air-inlet glass neck on TOP of the globe. Neck 2: one lateral glass neck pointing SCREEN-RIGHT toward Abbott's lips, ending in a SHORT DARK VALVE COLLAR (a narrow dark band), and then, as a SEPARATE piece extending beyond that collar, a visibly TRANSPARENT FLANGED GLASS MOUTHPIECE: clear see-through glass with a flared lip, catching highlights like the globe; NOT dark, NOT opaque, NOT a trumpet or horn. The back-left curved glass wall of the globe is completely smooth, round, unbroken clear glass: STRICTLY NO third neck, NO extra spout or opening on the left, back or side. Inside the globe: natural porous sea sponges resting in a shallow pool of clear colourless liquid at the base; nothing white or cloudy inside, no hose, no tube, no ring stand. All paper, labels, books, bottles and documents blank and unlettered; any sourced wording is added in edit by J5662. Clear air: no smoke, steam, mist, vapour curls or visible gas anywhere (ether/chloroform depiction rule, J5684). CONTINUITY REFERENCE: the third attached image is the accepted P3:06a start frame; it is the ONLY reference for Morton himself and for the globe. Keep Morton's exact face, hair, bare upper lip, chin-strap beard and same-day dark frock coat and bow cravat, and the exact same two-necked clear glass globe with its transparent flanged glass mouthpiece, held with the mouthpiece pointing screen-right as in that image. Abbott is NOT in that image: draw him new, exactly as described above. Do not copy its doorway, corridor, pose or layout; the operating chair scene above is new. BACKGROUND: plain warm Ether Dome wooden amphitheatre benches and dark-coated onlookers only; NO glass plant or botanical jars, and no side tables with jars.",
+   "brief_sha256": "0befd5adaf8c121edba0a7274b1fa98e5c5ff2c209f7100d56cd2761c2f8bf27",
+   "prompt": "THREE ATTACHED IMAGES. Images 1 and 2 are HOUSE-STYLE references: use them for look only (the same premium Animistry-class 3D cartoon look, rounded stylised shapes, soft finished materials, warm sunlit cinematic light); do not copy their green plant jars, objects, people or layout. Image 3 is a CONTINUITY reference (P3_06a_start_v02.png): it locks Morton's face, hair, bare upper lip and chin-strap beard, his same-day dark frock coat and bow cravat, AND the two-necked clear glass globe with its transparent flanged glass mouthpiece; do not copy its doorway/corridor, its pose or its setting.\nLANDSCAPE 16:9 wide single still frame, the opening frame of a shot.\nHistory of Science locked look: premium Animistry-class 3D cartoon, finished materials, warm cinematic period light.\nStylised 3D animated historical scene, Pixar-meets-Arcane painterly lighting, rich period wood, brass and glass textures, no text, no letters, no numbers, no watermark, 16:9. STAGING LOCK, LEFT TO RIGHT: Morton stands on the LEFT half of the frame, leaning gently to the right, holding the two-necked clear glass globe in both hands with its lateral mouthpiece neck pointing SCREEN-RIGHT (the same left-to-right orientation as in the third attached image). Adult Edward Gilbert Abbott sits UPRIGHT on the RIGHT half of the frame in the 1840s red-upholstered wooden operating chair, turned in three-quarter view facing SCREEN-LEFT toward Morton, so that Abbott's LEFT cheek, LEFT ear and the LEFT side of his neck beneath his left jaw are clearly exposed to the camera through his open off-white linen shirt collar, as Morton places the transparent flanged glass mouthpiece to Abbott's lips. W.T.G. Morton reconstruction anchored on Wellcome M0010199 (J5684 ruling 2; J5667 v02 \u00a72): age 27 on 16 Oct 1846, same face as the age-25 anchor two years older, full dark wavy hair parted cleanly on his left and curling near the ears, BARE upper lip (no moustache), trim jawline/chin-strap beard framing lower cheeks and chin; formal 1840s dark frock coat, dark waistcoat, high white shirt collar, broad dark cravat/stock tied in a full bow. Costume 100% identical across P3:06a and P3:06b (same day). Exact 1846 facial hair remains FLAG: reconstruction, not verified likeness. Edward Gilbert Abbott, consistent adult fictional reconstruction (J5684 ruling 3; J5667 v02 \u00a73): lean 21-year-old working-class Boston printer with clearly adult proportions, never juvenile or childlike; medium-length natural messy brown hair, clean-shaven; plain open-collared pale off-white linen shirt unbuttoned to expose the LEFT side of the neck beneath the lower jaw, no coat or jacket, dark period trousers; seated UPRIGHT in the same 1840s red-upholstered wooden operating chair across P3:06b, P3:07a, P3:08a and P3:08b. Never a child, recliner or bed. Face, hair and upholstery colour are reconstruction choices, not a verified portrait. Morton's ether inhaler per Wellcome L0018234 geometry (c.1945 replica of the 1846 device; J5667 v02 SRC-26): a small hand-held CLEAR GLASS globe with EXACTLY TWO NECKS ONLY. Neck 1: one short vertical open air-inlet glass neck on TOP of the globe. Neck 2: one lateral glass neck pointing SCREEN-RIGHT toward Abbott's lips, ending in a SHORT DARK VALVE COLLAR (a narrow dark band), and then, as a SEPARATE piece extending beyond that collar, a visibly TRANSPARENT FLANGED GLASS MOUTHPIECE: clear see-through glass with a flared lip, catching highlights like the globe; NOT dark, NOT opaque, NOT a trumpet or horn. The back-left curved glass wall of the globe is completely smooth, round, unbroken clear glass: STRICTLY NO third neck, NO extra spout or opening on the left, back or side. Inside the globe: natural porous sea sponges resting in a shallow pool of clear colourless liquid at the base; nothing white or cloudy inside, no hose, no tube, no ring stand. All paper, labels, books, bottles and documents blank and unlettered; any sourced wording is added in edit by J5662. Clear air: no smoke, steam, mist, vapour curls or visible gas anywhere (ether/chloroform depiction rule, J5684). CONTINUITY REFERENCE: the third attached image is the accepted P3:06a start frame; it is the ONLY reference for Morton himself and for the globe. Keep Morton's exact face, hair, bare upper lip, chin-strap beard and same-day dark frock coat and bow cravat, and the exact same two-necked clear glass globe with its transparent flanged glass mouthpiece, held with the mouthpiece pointing screen-right as in that image. Abbott is NOT in that image: draw him new, exactly as described above. Do not copy its doorway, corridor, pose or layout; the operating chair scene above is new. BACKGROUND: plain warm Ether Dome wooden amphitheatre benches and dark-coated onlookers only; NO glass plant or botanical jars, and no side tables with jars. Opening frame only. No readable words, numbers, letters or text anywhere.\nHARD REJECT: photoreal photo, live-action, flat 2D, letterbox bars, watermark, text, captions, signs, UI, logos, Orbit orange robot, DNA helix.",
+   "prompt_sha256": "c060991002a3210f2e4e928d3c1599f11d5595ce02a6cefe560aeb8e4c9e1e06",
+   "v02_used_window_s": [
+    0.0,
+    7.08
+   ],
+   "v02_source_sha256": "4d26e56028633c78b124cd82755e3b83c1a9e33a0e6c795be792d7618db68a46",
+   "generation": {
+    "media_id": "ec58ae1e-283f-44e6-93c0-6a2683ec14b4",
+    "edit_url": "https://flow.google.com/project/50cd9bba-f890-4aaa-b37d-b7129beda0d3/edit/184500aa-7996-453c-9a66-eaa67d993379",
+    "flow_label": "Morton holding inhaler for Abbott",
+    "pre_create_gallery_ids": 62,
+    "post_create_gallery_ids": 63,
+    "new_media_ids": [
+     "ec58ae1e-283f-44e6-93c0-6a2683ec14b4"
+    ],
+    "tile_reencode_equals_saved": true,
+    "detail_prompt_exact": true
+   },
+   "create_read": {
+    "read_at": "2026-12-14T16:48:04+00:00",
+    "models": [
+     "Nano Banana 2.1"
+    ],
+    "outputs": [
+     "x1"
+    ],
+    "aspects": [
+     "16:9"
+    ],
+    "qualities": [
+     "High"
+    ],
+    "prices": [
+     "Generating will use 0 credits"
+    ],
+    "balances": [
+     9980
+    ],
+    "ultra": true,
+    "account_verified": true,
+    "account_sha256": "81a01c9d841483f444008cd69e98b26019e032ed75b5e33e17409a76c6525ce9",
+    "unknown_controls": [],
+    "create_count": 1,
+    "entitlement_read_at": "2026-12-14T16:48:03+00:00",
+    "settings_read_at": "2026-12-14T16:48:04+00:00"
+   },
+   "shared_accounting_before_create": {
+    "pending": false,
+    "liability": 0,
+    "live_balance": 9980,
+    "active_reservations": {
+     "HOS013_PASS1": {
+      "cap": 6600,
+      "film": "HOS:013",
+      "active": true
+     },
+     "HOS013_RETAKE1": {
+      "cap": 800,
+      "film": "HOS:013",
+      "active": true
+     },
+     "HOS013_RETAKE2": {
+      "cap": 200,
+      "film": "HOS:013",
+      "active": true
+     },
+     "HOS013_R10_T3": {
+      "cap": 24,
+      "film": "HOS:013",
+      "active": true
+     },
+     "HOS013_R58_T2": {
+      "cap": 24,
+      "film": "HOS:013",
+      "active": true
+     },
+     "HOS013_R61_T2": {
+      "cap": 24,
+      "film": "HOS:013",
+      "active": true
+     },
+     "HOS013_R64_T2": {
+      "cap": 24,
+      "film": "HOS:013",
+      "active": true
+     },
+     "HOS013_R65_T2": {
+      "cap": 24,
+      "film": "HOS:013",
+      "active": true
+     }
+    },
+    "read_at": "2026-12-14T16:48:02Z",
+    "row_tag": "P3_06b",
+    "written_at": "2026-12-14T16:48:02Z"
+   },
+   "balance_before": 9980,
+   "balance_after": 9980,
+   "credits": 0,
+   "takes": 1,
+   "retries": 0,
+   "generated_at": "2026-12-14T16:49:03Z"
+  }
+ ],
+ "written_at": "2026-12-14T16:50:00Z"
+}
