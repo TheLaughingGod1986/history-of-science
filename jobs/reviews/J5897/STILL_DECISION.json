@@ -1,0 +1,70 @@
+{
+  "review_job": "J5897",
+  "prior_ruling_job": "J5744",
+  "film": "HOS:011",
+  "stage": "picture",
+  "reviewer": "gemini",
+  "reviewer_role": "delegated_acting_chief_for_J5897",
+  "delegated_from": "claude",
+  "producer": "claudecode",
+  "independent_non_producer": true,
+  "producer_pr": "TheLaughingGod1986/history-of-science#1084",
+  "producer_pr_head": "3df139be363a2d45bcb8ce6e8bc064195563915e",
+  "producer_pr_disposition": "OPEN_UNMERGED_PRODUCER_BUNDLE",
+  "reviewed_at_utc": "2026-12-14T16:15:00Z",
+  "input_capabilities_used": [
+    "image_input"
+  ],
+  "audio_or_moving_video_claimed": false,
+  "picture_stage_pass": false,
+  "video_authorised": false,
+  "rows": [
+    {
+      "row_id": "P5:05a",
+      "version": "v01",
+      "file": "P5_05a_start_v01.png",
+      "nas_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5897_simpson_sibling_p5_05a_v01/P5_05a_start_v01.png",
+      "sha256": "9b6774c3b24446cce8828256b0c795e49c443ae27af97ae1666114d56badad6b",
+      "bytes": 717102,
+      "size": [
+        1376,
+        768
+      ],
+      "v02_used_window_s": [
+        0.0,
+        5.98
+      ],
+      "v02_source_sha256": "a850131ae7ced1ac2b2be39cd0d01853e300d1c0e4abf090160463f7772517c9",
+      "flow_media_id": "5e5ac484-ad58-496d-b131-2decf27dd278",
+      "decision": "KEEP_START_ONLY",
+      "character_anchor_used": {
+        "row_id": "P5:04b",
+        "sha256": "12b2bf4c1e4d8a1a1943ed162a80facbdd0756a2f238991ae79ed941f06e3d0d"
+      },
+      "anchor_unlocked_for": [
+        "P5:05b"
+      ],
+      "still_blocked_descendants": [],
+      "reason": "Direct 3x/5x/6x visual inspection confirms seamless Simpson and dining-room continuity with accepted P5:04b v03 (12b2bf4c), white folded cravat/neckcloth with zero black bow tie, exact J5712 v03 Keith (left) and Duncan (right) distinct supporting-figure specs with black cravats, clear air with zero smoke/steam/mist/vapour, and unlettered paper-free dining table. Both producer flags resolved as PASS: 3x/5x side-by-side zoom confirms bare upper lip and bare vertical front/centre chin with under-jaw whisker fringe matching accepted P5:04b v03; 6x zoom plus RGB audit of Duncan's tumbler (0/544 meniscus px and 0/6000 full tumbler px with G>R; max G-R=-15) confirms warm amber oil-lamp reflection only, zero green tint. Retain J5684 reconstruction qualifications: age-36 Simpson FLAG; Keith and Duncan consistent fictional reconstructions."
+    }
+  ],
+  "preserved_holds": [
+    "J5717",
+    "J5729",
+    "J5895",
+    "J5898",
+    "J5668",
+    "J5669",
+    "J5678",
+    "J4643",
+    "J4644",
+    "HOS PR #1057 (J5730 producer bundle)",
+    "HOS PR #1060 (Squire guide v03 / prompt v04)",
+    "HOS PR #1080 (J5744 producer bundle)",
+    "HOS PR #1081 (J5747 producer bundle)",
+    "HOS PR #1084 (J5897 producer bundle)",
+    "HOS PR #1085 (J5898 producer bundle)",
+    "HOS 011 status.json",
+    "Ben final watch"
+  ]
+}
