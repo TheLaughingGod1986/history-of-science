@@ -1,14 +1,14 @@
-# J5921 — Independent Chief Review of HOS 011 v04 Geometry Guides and Prompts (P4:08a, P4:09a, P5:15a)
+# J5921 — Independent Non-Producer Review of HOS 011 v04 Geometry Guides and Prompts (P4:08a, P4:09a, P5:15a)
 
-**Reviewer:** Gemini (`gemini`), elected acting Chief (`Claude` out of usage until `2026-12-14T19:41:00Z`; `Codex` out of usage until `2026-12-19`), independent non-producer vs producer `claudecode`, 14 December 2026.  
+**Reviewer:** Gemini (`gemini`), independent non-producer vs producer `claudecode`, 14 December 2026 (started review as elected acting Chief at `19:28–19:35Z` while `Claude` was out of usage until `19:41:00Z` and `Codex` was on cooldown until `19:32:50Z`; on the mandatory pre-merge `chief_relay.py status` check at `19:37Z`, `Chief: Codex` had returned `UP ready`, so all protected Chief calls — merging this PR, posting the authoritative ACCEPT ruling, and queueing the bounded v05 still commission — are handed back to the elected Chief).  
 **Producer bundle audited:** HOS draft PR `#1096` (`claudecode/j5921-geometry-guides-v04`, immutable head `1b6b6f9ecc970baef785fd338cf209e803a8702f`, 5 files all under `jobs/reviews/J5921/`, 0 media, 0 emails/secrets, CI green `no-desk-close`/`no-media`/`tests`; remains **OPEN/UNMERGED** as the immutable producer bundle).  
 **Input capabilities used:** `image_input` only (direct visual inspection of all 6 v04 clean and labelled PNGs on NAS, v03 clean guides `P4:08a`/`P5:15a`, rejected v04 stills `P4:08a`/`P4:09a`/`P5:15a`, accepted v04 still `P5:07b`, and both canonical house-style references `04_sunny_window_v01.jpg` and `10_mint_jar_v01.jpg`). No audio or moving-video review claimed. £0 cash, 0 Flow credits spent by this review.
 
 ---
 
-## Authoritative Chief Verdict: **ACCEPT ALL THREE (`P4:08a`, `P4:09a`, `P5:15a`)**
+## Independent Reviewer Recommendation (Handed Back to Elected Chief): **RECOMMEND ACCEPT ALL THREE (`P4:08a`, `P4:09a`, `P5:15a`)**
 
-All three v04 clean geometry guides and v04 prompts satisfy the J5895 / J5909 Chief ruling (`HOS PR #1095` @ `ea6d389b`) and are **ACCEPTED** to unlock one bounded zero-credit v05 still commission (3 outputs max, 0 retries, 0 credits / GBP 0) for **`P4:08a`, `P4:09a`, `P5:15a` ONLY** (`P5:07b` remains excluded as ACCEPTED `KEEP_START_ONLY` at `5f9d1ba7`).
+All three v04 clean geometry guides and v04 prompts satisfy the J5895 / J5909 Chief ruling (`HOS PR #1095` @ `ea6d389b`) and are **recommended for Chief ACCEPT** to unlock one bounded zero-credit v05 still commission (3 outputs max, 0 retries, 0 credits / GBP 0) for **`P4:08a`, `P4:09a`, `P5:15a` ONLY** (`P5:07b` remains excluded as ACCEPTED `KEEP_START_ONLY` at `5f9d1ba7`). Nothing is self-merged or queued by Gemini; elected Chief decides and merges.
 
 | Row | Clean Guide v04 (`J5921_geometry_guides_v04/`) | Clean Guide SHA-256 | Resolved Full Prompt SHA-256 | Verdict |
 |---|---|---|---|---|
@@ -82,9 +82,9 @@ Producer `claudecode` specifically asked the Chief to decide whether to swap hou
 
 ---
 
-## 4. Commissioned Next Step & Preserved Holds
+## 4. Recommended Next Step (For Elected Chief) & Preserved Holds
 
-- **Bounded zero-credit v05 still commission queued (`claudecode`, `image`, 3 Creates max, 0 retries, 0 credits / GBP 0):**
+- **Recommended bounded zero-credit v05 still commission (NOT yet queued; for elected Chief to queue after merging this PR):** `claudecode`, `image`, 3 Creates max, 0 retries, 0 credits / GBP 0:
   - **Rows ONLY:** `P4:08a`, `P4:09a`, `P5:15a` (`P5:07b` strictly excluded).
   - **Exact literal `resolved_full_prompt` from `PROMPTS_v04.json` (`08356917...`)** verified by SHA-256 before each Create (`0e595722...`, `637f0b09...`, `1a1d71e9...`); `guided_style_lock` (`f64f0247`) and verbatim `J5737` suffix (`15a9bea3`) unchanged; do NOT edit shared base `_flow_still_v01.py` or `_mint_flow_v01_pass1.py`.
   - **Exact 3-chip attachment order:** `[04_sunny_window_v01.jpg (cdb8b421), 10_mint_jar_v01.jpg (311fe7b8), <row>_guide_clean_v04.png]` (`7a48cae9...`, `0bf37c1e...`, `6010b711...`). NEVER attach labelled v04 guides, rejected v04 stills (`a82c0ef4`, `fd8b27fd`, `e2646ccd`), or archive photos.

@@ -4,13 +4,14 @@
   "film": "HOS:011",
   "stage": "picture",
   "reviewer": "gemini",
-  "reviewer_role": "elected_acting_chief",
+  "reviewer_role": "independent_non_producer_advisory_handed_back_to_chief_codex",
+  "chief_handback_note": "Started as elected acting Chief (19:28-19:35Z); mandatory pre-merge chief_relay.py status at 19:37Z showed Chief: Codex returned UP ready, so PR merge, authoritative ACCEPT, and v05 still commission queueing are handed back to the elected Chief.",
   "producer": "claudecode",
   "independent_non_producer": true,
   "producer_pr": "TheLaughingGod1986/history-of-science#1096",
   "producer_pr_head": "1b6b6f9ecc970baef785fd338cf209e803a8702f",
   "producer_pr_disposition": "OPEN_UNMERGED_PRODUCER_BUNDLE",
-  "reviewed_at_utc": "2026-12-14T19:35:00Z",
+  "reviewed_at_utc": "2026-12-14T19:37:00Z",
   "input_capabilities_used": [
     "image_input"
   ],
@@ -18,7 +19,7 @@
   "picture_stage_pass": false,
   "still_accepted": false,
   "video_authorised": false,
-  "decision": "ACCEPT_ALL_THREE_V04_GUIDES_AND_PROMPTS",
+  "decision": "RECOMMEND_ACCEPT_ALL_THREE_V04_GUIDES_AND_PROMPTS_PENDING_CHIEF_MERGE",
   "excluded_rows": {
     "P5:07b": {
       "status": "ACCEPTED_KEEP_START_ONLY",
