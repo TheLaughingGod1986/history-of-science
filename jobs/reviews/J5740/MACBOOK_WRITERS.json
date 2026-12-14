@@ -1,0 +1,50 @@
+{
+  "job": "J5740",
+  "map_sha256": "6f234d5037c1427faa831a2feef3a547b610bc4a2b8bddd2b8a50fe2442768cb",
+  "slots": [
+    {
+      "slot": 1,
+      "worktrees": 1,
+      "refs_moved": 2,
+      "local_commits_reparented": 0,
+      "refs_old_ancestry": 0,
+      "detached_heads": 0,
+      "tree_and_dirty_index_match": 1,
+      "role_identity_configured": 1,
+      "identity_hook_preserved": 1,
+      "guard_active": 1,
+      "old_and_descendant_rejected": 1,
+      "clean_head_allowed": 1,
+      "head": "bd12702bb8bf0ce55d8cbe3bd07bed765177c637",
+      "guard_sha256": "d526935c4d98d822d3b66f802d60e156151c41b1fbe292e09479308e5d5820a1",
+      "before_after": {
+        "status": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "workdiff": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "indexdiff": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "headtree": "73e0190b70c86abf839be44f99315db07e8e703d"
+      }
+    },
+    {
+      "slot": 2,
+      "worktrees": 1,
+      "refs_moved": 2,
+      "local_commits_reparented": 0,
+      "refs_old_ancestry": 0,
+      "detached_heads": 0,
+      "tree_and_dirty_index_match": 1,
+      "role_identity_configured": 1,
+      "identity_hook_preserved": 1,
+      "guard_active": 1,
+      "old_and_descendant_rejected": 1,
+      "clean_head_allowed": 1,
+      "head": "bd12702bb8bf0ce55d8cbe3bd07bed765177c637",
+      "guard_sha256": "d526935c4d98d822d3b66f802d60e156151c41b1fbe292e09479308e5d5820a1",
+      "before_after": {
+        "status": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "workdiff": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "indexdiff": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "headtree": "73e0190b70c86abf839be44f99315db07e8e703d"
+      }
+    }
+  ]
+}
