@@ -1,0 +1,96 @@
+{
+  "job": "J5895",
+  "review_lane_job": "J5909",
+  "checked_at_utc": "2026-12-14T18:52:00Z",
+  "checked_by": "gemini",
+  "producer_pr": "TheLaughingGod1986/history-of-science#1079",
+  "producer_pr_head": "d4f6f3e706039ddcf95f7f13348c2cf87991d11e",
+  "pr_files_count": 34,
+  "pr_non_j5895_files": [],
+  "email_regex_hits_in_pr_diff": [],
+  "prompts_v03_sha256": "4d58e44bdd47db30d538c3fb19edbaf278a16d0af27b6d56353a881599e208d4",
+  "prompts_v03_match": true,
+  "guided_style_lock_sha256": "f64f02477a120542c7bf01921ad8f593dea793aca5989baf3903fc76697ab929",
+  "chief_suffix_sha256": "15a9bea35fdcd02d7881ca65fb38ba2c068b40139cb7fe9c04743675facf23f6",
+  "labelled_guides_attached": false,
+  "archive_reference_pixels_attached": false,
+  "preupload_creates": 0,
+  "preupload_gallery_transition": [44, 48],
+  "preupload_balance": [9930, 9930],
+  "creates_total": 4,
+  "credits_total": 0,
+  "gbp_total": 0,
+  "other_nas_pngs_scanned": 221,
+  "nas_duplicate_hits": 0,
+  "base_scripts_unchanged": {
+    "_flow_still_v01.py": {
+      "sha256_prefix": "84a6e1610062",
+      "match": true
+    },
+    "_mint_flow_v01_pass1.py": {
+      "sha256_prefix": "aa1a51166be7",
+      "match": true
+    }
+  },
+  "canonical_sources_verified": {
+    "DSC04197": "a97f61e85f41",
+    "L0058154": "4d21dcede925",
+    "M0003436": "cd842561e025"
+  },
+  "hos_011_status_authority": {
+    "script": "done",
+    "vo": "done",
+    "picture": "doing"
+  },
+  "rows": {
+    "P4:08a": {
+      "nas_sha256": "a82c0ef45a69ceb0c6a97fbb878b17edb125b11198a28082cb7e9f7dcaf57170",
+      "bytes": 1520612,
+      "size": [1376, 768],
+      "media_id": "97e43b45-881d-4864-bcae-2bf9b17aceef",
+      "gallery_transition": [48, 49],
+      "prompt_sha256": "213aff1afa38eba3188d193edb632df64a6cb88cdd237dbff60725461c56ce97",
+      "clean_guide_sha256": "62c1f360b19340929c358b107ce64a602955c3b44c15e589cc35c43565c3d9cf",
+      "all_crypto_and_ui_checks_ok": true,
+      "schematic_leakage": false
+    },
+    "P4:09a": {
+      "nas_sha256": "fd8b27fdfc954da146399463c8b942b247325f3c0a1d4373288c5748459fa06f",
+      "bytes": 1226227,
+      "size": [1376, 768],
+      "media_id": "f6b851b4-b951-4181-9973-cc7e091e3be7",
+      "gallery_transition": [49, 50],
+      "prompt_sha256": "227126c43be1b5409c486c15a65dcd5e5b8c717b2560716b5662016c9a2dbc83",
+      "clean_guide_sha256": "9d8da20df1478725368bd81f8d5aed94d2c30532337b99adc8f3c4c9cadc4b62",
+      "all_crypto_and_ui_checks_ok": true,
+      "schematic_leakage": false
+    },
+    "P5:07b": {
+      "nas_sha256": "5f9d1ba7ad0c799dfe7765aaa58d64d0a938cd1e782b754e737b9891ab270446",
+      "bytes": 584709,
+      "size": [1376, 768],
+      "media_id": "d46601b7-6d6c-4db4-9ee4-7b7f0efcaf99",
+      "gallery_transition": [50, 51],
+      "prompt_sha256": "06e0f13c3de5398cebda976ddc1f059645260feb9c8b8ffc51cd5505053dd676",
+      "clean_guide_sha256": "c5ba8e5fb0d0b09178cf9a2edf7f8e243c81903a2c336d1ef429cde2b8d78497",
+      "all_crypto_and_ui_checks_ok": true,
+      "schematic_leakage": false,
+      "pixel_ruler_neck_to_body": {
+        "left": {"body_px": 100, "outer_neck_px": 54, "outer_pct": 54.0, "inner_mouth_px": 47, "inner_pct": 47.0},
+        "center": {"body_px": 94, "outer_neck_px": 51, "outer_pct": 54.3, "inner_mouth_px": 44, "inner_pct": 46.8},
+        "right": {"body_px": 96, "outer_neck_px": 55, "outer_pct": 57.3, "inner_mouth_px": 45, "inner_pct": 46.9}
+      }
+    },
+    "P5:15a": {
+      "nas_sha256": "e2646ccd88113ec2f87daf3195619f9d161ff4383dffab9ebe15e481e069afa8",
+      "bytes": 621028,
+      "size": [1376, 768],
+      "media_id": "2c9a651e-9556-4f0f-9c43-ada435bfe9a1",
+      "gallery_transition": [51, 52],
+      "prompt_sha256": "8cad51250ab9f3d0ad5e5985233eca6a99c5349aa01196d063b7d229c10f35d7",
+      "clean_guide_sha256": "32dbd862d7ccfef3da32c578b3241b36bbdb587d7746e76d648eed80b044ad71",
+      "all_crypto_and_ui_checks_ok": true,
+      "schematic_leakage": false
+    }
+  }
+}

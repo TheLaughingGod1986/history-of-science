@@ -1,0 +1,123 @@
+{
+  "review_job": "J5895",
+  "review_lane_job": "J5909",
+  "prior_ruling_job": "J5893",
+  "film": "HOS:011",
+  "stage": "picture",
+  "reviewer": "gemini",
+  "reviewer_role": "elected_acting_chief",
+  "producer": "claudecode",
+  "independent_non_producer": true,
+  "producer_pr": "TheLaughingGod1986/history-of-science#1079",
+  "producer_pr_head": "d4f6f3e706039ddcf95f7f13348c2cf87991d11e",
+  "producer_pr_disposition": "OPEN_UNMERGED_PRODUCER_BUNDLE",
+  "reviewed_at_utc": "2026-12-14T18:52:00Z",
+  "input_capabilities_used": [
+    "image_input"
+  ],
+  "audio_or_moving_video_claimed": false,
+  "picture_stage_pass": false,
+  "video_authorised": false,
+  "job_disposition": "SPLIT_RULING_1_ACCEPT_3_REJECT_HOLD_J5895_FOR_3_ROW_FOLLOWUP",
+  "rows": [
+    {
+      "row_id": "P5:07b",
+      "version": "v04",
+      "file": "P5_07b_still_v04.png",
+      "nas_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5895_guided_stills_v04/P5_07b_still_v04.png",
+      "sha256": "5f9d1ba7ad0c799dfe7765aaa58d64d0a938cd1e782b754e737b9891ab270446",
+      "bytes": 584709,
+      "size": [
+        1376,
+        768
+      ],
+      "flow_media_id": "d46601b7-6d6c-4db4-9ee4-7b7f0efcaf99",
+      "prompt_sha256": "06e0f13c3de5398cebda976ddc1f059645260feb9c8b8ffc51cd5505053dd676",
+      "clean_guide_sha256": "c5ba8e5fb0d0b09178cf9a2edf7f8e243c81903a2c336d1ef429cde2b8d78497",
+      "decision": "ACCEPT_KEEP_START_ONLY",
+      "reusable_as_input": true,
+      "reason": "Direct full-frame and zoomed inspection plus pixel-width measurement vs canonical museum photograph L0058154 (4d21dced) confirms 6/6 CHECKS_v03 pass with 0 schematic leakage: closed-top-up solid cylindrical covers (~0.55x diameter, lower brass rim), boxy 4-sided brass pyramid facepieces with thick dark-green velvet pads, smooth curved disassembled sage-green woven hoses with brass ferrules, 3 widely separated sets, plain nickel bodies with zero gauges/taps/badges/text and clear air, and exact 3-stepped tiered shoulders with outer neck widths 54.0%-57.3% of body width (54/100, 51/94, 55/96 px; inner opening 46.8%-47.0% from rendered wall thickness), faithfully matching L0058154."
+    },
+    {
+      "row_id": "P4:08a",
+      "version": "v04",
+      "file": "P4_08a_still_v04.png",
+      "nas_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5895_guided_stills_v04/P4_08a_still_v04.png",
+      "sha256": "a82c0ef45a69ceb0c6a97fbb878b17edb125b11198a28082cb7e9f7dcaf57170",
+      "bytes": 1520612,
+      "size": [
+        1376,
+        768
+      ],
+      "flow_media_id": "97e43b45-881d-4864-bcae-2bf9b17aceef",
+      "prompt_sha256": "213aff1afa38eba3188d193edb632df64a6cb88cdd237dbff60725461c56ce97",
+      "clean_guide_sha256": "62c1f360b19340929c358b107ce64a602955c3b44c15e589cc35c43565c3d9cf",
+      "decision": "REJECT_FIX",
+      "reusable_as_input": false,
+      "reason": "0 schematic leakage and capital/slab/youth/hands/wide-park framing pass, but fails CHECKS_v03 #2 (deep dark vertical shadow trough runs full height between two separate round red-granite shafts with twin circular base collars, caused by the dark vertical center bar in clean v03 guide 62c1f360) and #4 (man's knee asymmetry is reversed vs DSC04197 a97f61e8: viewer-LEFT knee rises high while viewer-RIGHT knee is low/hidden behind the youth). Preserve untouched on NAS; never use as input."
+    },
+    {
+      "row_id": "P4:09a",
+      "version": "v04",
+      "file": "P4_09a_still_v04.png",
+      "nas_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5895_guided_stills_v04/P4_09a_still_v04.png",
+      "sha256": "fd8b27fdfc954da146399463c8b942b247325f3c0a1d4373288c5748459fa06f",
+      "bytes": 1226227,
+      "size": [
+        1376,
+        768
+      ],
+      "flow_media_id": "f6b851b4-b951-4181-9973-cc7e091e3be7",
+      "prompt_sha256": "227126c43be1b5409c486c15a65dcd5e5b8c717b2560716b5662016c9a2dbc83",
+      "clean_guide_sha256": "9d8da20df1478725368bd81f8d5aed94d2c30532337b99adc8f3c4c9cadc4b62",
+      "decision": "REJECT_FIX",
+      "reusable_as_input": false,
+      "reason": "0 schematic leakage and capital/slab/youth/hands/Option-B framing pass, but fails CHECKS_v03 #2 (deep dark vertical shadow seam/crevice runs straight up between two separate red-granite cylinders into capital underside, same dark center bar root cause in clean v03 guide 9d8da20d) and #4 (viewer-LEFT knee rises high and boxy while viewer-RIGHT knee sits level/lower behind the youth's elbow instead of viewer-RIGHT clearly high and viewer-LEFT low per DSC04197 a97f61e8). Preserve untouched on NAS; never use as input."
+    },
+    {
+      "row_id": "P5:15a",
+      "version": "v04",
+      "file": "P5_15a_still_v04.png",
+      "nas_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5895_guided_stills_v04/P5_15a_still_v04.png",
+      "sha256": "e2646ccd88113ec2f87daf3195619f9d161ff4383dffab9ebe15e481e069afa8",
+      "bytes": 621028,
+      "size": [
+        1376,
+        768
+      ],
+      "flow_media_id": "2c9a651e-9556-4f0f-9c43-ada435bfe9a1",
+      "prompt_sha256": "8cad51250ab9f3d0ad5e5985233eca6a99c5349aa01196d063b7d229c10f35d7",
+      "clean_guide_sha256": "32dbd862d7ccfef3da32c578b3241b36bbdb587d7746e76d648eed80b044ad71",
+      "decision": "REJECT_FIX",
+      "reusable_as_input": false,
+      "reason": "0 schematic leakage and boiler/bottle contact, single brass nozzle body, nozzle-tip origin, microscope and blank labels pass, but fails CHECKS_v03 #4 (spray rays fan across sunlit window sill and background bench behind tray and spill right toward background jars instead of landing strictly inside both tray rims on steel instruments) AND exhibits style-reference carryover (glass jars containing green mint leaves from 10_mint_jar_v01.jpg appear behind the boiler and behind the tray). Preserve untouched on NAS; never use as input."
+    }
+  ],
+  "preserved_holds": [
+    "J5895 (held on dependency until follow-up v04 guides/prompts and v05 stills for P4:08a, P4:09a, P5:15a are independently accepted)",
+    "HOS PR #1079 (J5895 producer bundle — stays OPEN/UNMERGED)",
+    "J5717",
+    "J5729",
+    "J5912",
+    "J5920",
+    "P3:08b",
+    "J5668",
+    "J5669",
+    "J5678",
+    "J4643",
+    "J4644",
+    "HOS PR #1057",
+    "HOS PR #1060",
+    "HOS PR #1076",
+    "HOS PR #1080",
+    "HOS PR #1081",
+    "HOS PR #1084",
+    "HOS PR #1085",
+    "HOS PR #1088",
+    "HOS PR #1089",
+    "HOS PR #1092",
+    "OWB PR #1999",
+    "HOS 011 status.json",
+    "Ben final watch"
+  ]
+}
