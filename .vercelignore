@@ -1,0 +1,62 @@
+# Vercel CLI upload filter for repository-root deploys (J5881).
+#
+# The Vercel project builds from Root Directory 07_Content-Ops. A CLI deploy run
+# from the repository root uploads the whole tree unless filtered (J5876 found
+# 11,334 files incl. 890 media files). This is a CLOSED ALLOWLIST: everything is
+# excluded, then only the app's build inputs are re-included. Anything new must
+# be added here deliberately. Proof: jobs/reviews/J5881/RECEIPT.md.
+
+# 1. Exclude every top-level entry; keep only the app directory.
+/*
+!/07_Content-Ops
+
+# 2. Inside the app, exclude everything, then re-include build inputs only.
+/07_Content-Ops/*
+!/07_Content-Ops/package.json
+!/07_Content-Ops/package-lock.json
+!/07_Content-Ops/next.config.ts
+!/07_Content-Ops/tsconfig.json
+!/07_Content-Ops/postcss.config.mjs
+!/07_Content-Ops/prisma.config.ts
+!/07_Content-Ops/vercel.json
+!/07_Content-Ops/src
+!/07_Content-Ops/public
+!/07_Content-Ops/prisma
+!/07_Content-Ops/scripts
+
+# prisma: schema and migrations only (generate + migrate deploy); not the local seed.
+/07_Content-Ops/prisma/*
+!/07_Content-Ops/prisma/schema.prisma
+!/07_Content-Ops/prisma/migrations
+
+# scripts: only the two files vercel.json calls (buildCommand, ignoreCommand).
+/07_Content-Ops/scripts/*
+!/07_Content-Ops/scripts/with-direct-url.mjs
+!/07_Content-Ops/scripts/vercel-ignore-build.sh
+
+# 3. Never upload these, even inside re-included directories.
+.env*
+.vercel
+.next
+node_modules
+**/src/generated
+*.pem
+*.key
+*.p12
+*.log
+*.tsbuildinfo
+next-env.d.ts
+.DS_Store
+._*
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.gif
+*.mp4
+*.mov
+*.m4a
+*.mp3
+*.wav
+*.aac
+*.sf2
