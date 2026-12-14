@@ -59,8 +59,26 @@ export function getEnv(): OrbitEnv {
   return cached;
 }
 
-export function isDryRun(): boolean {
-  const v = (process.env.PUBLISHING_DRY_RUN || "").toLowerCase();
+/** Hosted Vercel environments where publishing must fail safe to dry-run. */
+function isHostedVercelEnv(env: Record<string, string | undefined>): boolean {
+  const v = (env.VERCEL_ENV || "").trim().toLowerCase();
+  return v === "preview" || v === "production";
+}
+
+/**
+ * Dry-run decision (J5788 Chief ruling).
+ * - VERCEL_ENV preview/production: dry-run unless PUBLISHING_DRY_RUN is exactly
+ *   "false" after trim + lower-case. Unset, blank, true/1/yes and any
+ *   unrecognised value all stay dry-run.
+ * - Everywhere else (local CLI, worker, vercel dev): unchanged documented
+ *   behaviour — dry-run only for 1/true/yes.
+ */
+export function isDryRun(env: Record<string, string | undefined> = process.env): boolean {
+  if (isHostedVercelEnv(env)) {
+    const v = (env.PUBLISHING_DRY_RUN ?? "").trim().toLowerCase();
+    return v !== "false";
+  }
+  const v = (env.PUBLISHING_DRY_RUN || "").toLowerCase();
   return v === "1" || v === "true" || v === "yes";
 }
 
