@@ -1,0 +1,23 @@
+{
+  "reviewer": "gemini",
+  "role": "independent_non_producer_advisory_audit",
+  "pr1060_commit": "e5afdfeeb1365e9e30063f491d7610e890fa3ea0",
+  "driver_sha256": "9822355d569126256d01c4eaeb92f7f2c22f6c893e18830322aa49e3d8cc44ad",
+  "imported_base": "02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/_mint_flow_v01_pass1.py",
+  "imported_base_sha256": "aa1a51166be7b09e5a9a5034741a1e98438e755ba5375d28f1394fc07202d1ec",
+  "helper_immutable_bytes_lines": "1847-1856",
+  "helper_immutable_bytes_sha256": "37be0055bc73abdd98d8e7e0f32fe5da01490a5b28c1f139f550cbdecd3dbd16",
+  "results": {
+    "file_fullfsync_fail_blocks_and_stops_restart": true,
+    "dir_fullfsync_fail_blocks_and_stops_restart": true,
+    "broken_symlink_no_clobber_blocks": true,
+    "ancestor_dir_sync_fail_blocks_and_stops_restart": true,
+    "strict_mac_fullfsync_order_before_callback": true,
+    "real_desk_ancestor_chain_sync_ok": true
+  },
+  "passed": 6,
+  "total": 6,
+  "all_pass": true,
+  "real_desk_chain_depth": 4,
+  "limitation": "Offline fault injection and read-only local directory sync only; no power-loss experiment, no Flow/CDP, no Create, no spend."
+}
