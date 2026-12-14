@@ -1,0 +1,130 @@
+{
+  "review_job": "J5905",
+  "reviewer": "gemini",
+  "checked_at_utc": "2026-12-14T17:48:00Z",
+  "prerequisites_before_create": {
+    "J5748_HOS_PR_1078_merged_at": "2026-12-14T13:42:33Z",
+    "J5748_HOS_PR_1078_merge_sha": "9ce4076ea1579900ebbed472a9f3257257745f6f",
+    "J5747_HOS_PR_1083_merged_at": "2026-12-14T14:35:21Z",
+    "J5747_HOS_PR_1083_merge_sha": "609cb54b954ffbb605d426808dec999d1a74493f",
+    "J5898_HOS_PR_1087_merged_at": "2026-12-14T16:34:54Z",
+    "J5898_HOS_PR_1087_merge_sha": "33c68c94f930b9dc912e729dfae554c5b12d1f5f",
+    "J5905_preupload_at": "2026-12-14T16:47:08Z",
+    "J5905_attempt_at": "2026-12-14T16:47:19Z",
+    "J5905_pre_ids_at": "2026-12-14T16:47:35Z",
+    "J5905_pre_create_accounting_at": "2026-12-14T16:48:02Z",
+    "J5905_create_entitlement_at": "2026-12-14T16:48:03+00:00",
+    "J5905_create_settings_at": "2026-12-14T16:48:04+00:00",
+    "J5905_attribution_at": "2026-12-14T16:48:52Z",
+    "J5905_receipt_at": "2026-12-14T16:49:03Z",
+    "order_valid": true
+  },
+  "driver_audit": {
+    "accepted_driver_sha256": "9822355d569126256d01c4eaeb92f7f2c22f6c893e18830322aa49e3d8cc44ad",
+    "accepted_driver_matches_J5748": true,
+    "executed_driver_sha256": "e56cd9f75ccf95742fca0ede282b133d3355395490e5a0f28fc555b565de2279",
+    "ast_identical_functions": [
+      "_sync_dir",
+      "_sync_fd",
+      "dry_run",
+      "durable_new_file",
+      "ensure_durable_dir",
+      "gated_create",
+      "now",
+      "patch_settle",
+      "persist_pre_create",
+      "recovery_check",
+      "setup_paths",
+      "sha",
+      "stage_prior",
+      "tag"
+    ],
+    "changed_functions_reviewed_and_approved": [
+      "load_rows",
+      "prompt_for",
+      "style_refs",
+      "submit"
+    ],
+    "prior_duplicate_rejection_includes_J5744_J5747_J5897_J5898": true,
+    "prior_stills_staged_count": 46,
+    "imported_base_sha256": "aa1a51166be7b09e5a9a5034741a1e98438e755ba5375d28f1394fc07202d1ec",
+    "imported_base_matches_J5748": true
+  },
+  "brief_and_refs": {
+    "j5712_v03_bindings_sha256": "cd9cff68b779bba955c539abdf245281911e318161cfdd34233b7782a6b602b1",
+    "j5712_v03_prompt_sha256": "5614c4f3f077fff96ed3ebf6a7431f4b9662458b6fe0fa4a138fb6c44b2a4664",
+    "staging_and_inhaler_clauses_only_replaced": true,
+    "continuity_and_clean_background_appended": true,
+    "rebuilt_brief_matches_verbatim": true,
+    "brief_sha256": "0befd5adaf8c121edba0a7274b1fa98e5c5ff2c209f7100d56cd2761c2f8bf27",
+    "rendered_prompt_sha256": "c060991002a3210f2e4e928d3c1599f11d5595ce02a6cefe560aeb8e4c9e1e06",
+    "style_refs_verified": [
+      {
+        "rel": "04_Generated-Clips/_style_refs/04_sunny_window_v01.jpg",
+        "sha256": "cdb8b421fa121454bb62d9b6dfc1c782c7c95b1634d80c856bb95555cfdc4b45",
+        "disk_match": true
+      },
+      {
+        "rel": "04_Generated-Clips/_style_refs/10_mint_jar_v01.jpg",
+        "sha256": "311fe7b886f391eaabe32aabc0be1b1989e483dd814237c7095e3a118d423720",
+        "disk_match": true
+      }
+    ],
+    "continuity_anchor_verified": {
+      "row_id": "P3:06a",
+      "version": "v02",
+      "sha256": "50162dd6b97d67a3d0187291a2d09b061d82304fd1986b94eb738e282812048a",
+      "nas_match": true,
+      "preupload_creates": 0,
+      "preupload_new_gallery_ids": [],
+      "armed_chips_visually_confirmed": 3
+    },
+    "rejected_v01_attached": false,
+    "archive_pixels_attached": false,
+    "paint_patch": false
+  },
+  "nas_and_attribution": {
+    "v02_nas_sha256": "8133e3fb5440b6c8634a801ecca34603c1ea126f2940cf4ddb8edd8d2c71ed97",
+    "v02_local_scratch_sha256": "8133e3fb5440b6c8634a801ecca34603c1ea126f2940cf4ddb8edd8d2c71ed97",
+    "v02_bytes": 789966,
+    "v02_size": [
+      1376,
+      768
+    ],
+    "v02_matches_receipt_and_tile_reencode": true,
+    "pre_create_gallery_ids": 62,
+    "post_create_gallery_ids": 63,
+    "new_media_ids": [
+      "ec58ae1e-283f-44e6-93c0-6a2683ec14b4"
+    ],
+    "new_id_absent_from_pre_ids": true,
+    "detail_prompt_exact": true,
+    "nas_other_real_pngs_checked_for_duplicates": 222,
+    "duplicates_found": 0,
+    "untouched_prior_stills": {
+      "P3_06a_v02": "50162dd6b97d67a3d0187291a2d09b061d82304fd1986b94eb738e282812048a",
+      "P3_06b_v01_rejected": "ee1bcbd839bf4790b3e9b380570af735a545af8abbdb826f18feda31c16c1212",
+      "P4_05a_v01_accepted": "260b811b932fa8c361efa6aa80222b1a63fdccc89d7ec5b1b0ee6ec9d4c684fe"
+    }
+  },
+  "visual_checks": {
+    "two_necked_clear_glass_globe": "PASS (exact 2 necks: top vertical air inlet + screen-right lateral neck with dark valve collar and separate transparent flanged glass mouthpiece; smooth unbroken back-left glass wall, zero third neck; sponges in visible clear liquid meniscus)",
+    "abbott_left_neck_and_staging": "PASS (Morton left facing screen-right; adult 21yo Abbott upright right in red-upholstered wooden chair facing screen-left, exposing LEFT cheek, LEFT ear, and LEFT neck under jaw through open off-white collar)",
+    "mouthpiece_lip_contact": "PASS (flared circular glass flange rests naturally across Abbott's mouth/lips from beneath nose to lower lip/chin line, zero distortion)",
+    "morton_hands_and_glass_refraction": "PASS (natural two-handed grip, clean fingers, coat sleeve/cuff refracting realistically behind bowl with zero fusion)",
+    "morton_face_and_hair_vs_P3_06a_v02": "PASS (exact character continuity on face, brows, nose, bare upper lip, chin-strap beard, dark wavy hair with warm backlit rim highlight, frock coat and bow cravat)",
+    "background_and_clear_air": "PASS (plain warm Ether Dome wooden benches and dark-coated onlookers only; zero plant jars, zero side tables, zero readable text, clear air)"
+  },
+  "accounting_and_privacy": {
+    "creates": 1,
+    "retries": 0,
+    "credits": 0,
+    "gbp": 0,
+    "balance_before": 9980,
+    "balance_after": 9980,
+    "unknown_controls": [],
+    "producer_pr_emails_found": 0,
+    "producer_pr_media_files_found": 0,
+    "producer_pr_checks_green": true
+  }
+}
