@@ -66,4 +66,3 @@ def parse(data):
     need(voff + vlen <= off2, 'value overruns FinderInfo entry')
     need(data[voff + vlen:off2] == bytes(off2 - voff - vlen), 'extra data after value')
     return dict(value=data[voff:voff + vlen], layout=f'{n}B/rsrc{len2}')
-
