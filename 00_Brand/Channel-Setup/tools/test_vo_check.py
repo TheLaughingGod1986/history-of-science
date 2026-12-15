@@ -35,6 +35,62 @@ class Norm(unittest.TestCase):
         self.assertNotEqual(vo_check.norm("the first of July"), vo_check.norm("the of July"))
         self.assertNotEqual(vo_check.norm("the third of July"), vo_check.norm("the fourth of July"))
 
+    def test_decimal_percent_currency_heard_as_digits(self):
+        # J6032 / J6027: HOS 137 v01 takes FAILED on 'point', 'percent' and 'dollars'
+        self.same("pulsed for one point eight milliseconds", "pulsed for 1.8 milliseconds")
+        self.same("Ninety percent of testers", "90% of testers")
+        self.same("Ninety percent of testers", "90 per cent of testers")
+        self.same("nearly two hundred thousand dollars in debt", "nearly $200,000 in debt")
+        self.same("nearly two hundred thousand dollars in debt", "nearly 200,000 dollars in debt")
+        self.same("one point five million dollars", "$1.5 million")
+        # faster-whisper word tokens joined with spaces (HOS 137 Part 01/02 transcripts)
+        self.same("pulsed for one point eight milliseconds,", "pulsed for 1 .8 milliseconds,")
+        self.same("nearly two hundred thousand dollars in debt", "nearly $200 ,000 in debt")
+        self.same("two hundred and seventy degrees Fahrenheit", "270°F")
+        # both sides: a written script line matches a spelled-out transcript too
+        self.same("pulsed for 1.8 milliseconds", "pulsed for one point eight milliseconds")
+        self.same("90% of testers", "ninety percent of testers")
+        self.same("$200,000 in debt", "two hundred thousand dollars in debt")
+
+    def test_spoken_dates_match_written_dates(self):
+        spoken = "On the third of September, nineteen twenty-eight, Fleming returned"
+        for heard in ("On 3 September 1928, Fleming returned", "On September 3, 1928, Fleming returned",
+                      "On September 3rd, 1928, Fleming returned", "On the 3rd of September, 1928, Fleming returned",
+                      "On Sept. 3, 1928, Fleming returned"):
+            with self.subTest(heard=heard):
+                self.same(spoken, heard)
+                self.same(heard, spoken)
+        spoken = "On Saturday the twenty-fifth of May, nineteen forty, Florey injected"
+        for heard in ("On Saturday 25 May 1940, Florey injected", "On Saturday, May 25th, 1940, Florey injected",
+                      "On Saturday, May 25, 1940, Florey injected", "On Saturday the 25th of May, 1940, Florey injected",
+                      "On Saturday, May the 25th, 1940, Florey injected"):
+            with self.subTest(heard=heard):
+                self.same(spoken, heard)
+                self.same(heard, spoken)
+        self.same("In May seventeen fifty-two, in a garden", "In May 1752, in a garden")
+
+    def test_number_and_date_words_still_fail_when_missing_or_wrong(self):
+        differ = (
+            ("pulsed for one point eight milliseconds", "pulsed for one eight milliseconds"),  # 'point' missing
+            ("pulsed for one point eight milliseconds", "pulsed for 1.8 seconds"),
+            ("Ninety percent of testers", "Ninety of testers"),  # 'percent' missing
+            ("Ninety percent of testers", "90% testers"),
+            ("two hundred thousand dollars in debt", "$200,000 debt"),
+            ("two hundred thousand dollars in debt", "two hundred thousand pounds in debt"),
+            ("two hundred thousand dollars in debt", "two hundred thousand in debt"),  # 'dollars' missing
+            ("the third of September, nineteen twenty-eight", "September 4, 1928"),  # wrong day
+            ("the third of September, nineteen twenty-eight", "the fourth of September, 1928"),
+            ("the third of September, nineteen twenty-eight", "the of September, nineteen twenty-eight"),
+            ("the third of September, nineteen twenty-eight", "3 October 1928"),  # wrong month
+            ("the third of September, nineteen twenty-eight", "the third, nineteen twenty-eight"),  # month missing
+            ("Saturday the twenty-fifth of May, nineteen forty", "the twenty-fifth of May, nineteen forty"),
+            ("Saturday the twenty-fifth of May, nineteen forty", "Saturday May 24th 1940"),
+            ("one second later", "one sec later"),
+        )
+        for script, heard in differ:
+            with self.subTest(script=script, heard=heard):
+                self.assertNotEqual(vo_check.norm(script), vo_check.norm(heard))
+
     def test_lyell_and_better_aliases(self):
         self.same("his friend Charles Lyell", "his friend Charles Lyle")
         self.same("Lyell's book", "Lyle's book")

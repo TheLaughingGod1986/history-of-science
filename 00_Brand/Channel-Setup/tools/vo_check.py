@@ -4,7 +4,8 @@
 Written 27 Sep 2026 from the HOS 004 VO rounds. Checks one audio file (a part or the whole
 film) against the locked master script:
 
-  FAIL  a spoken word is missing or added (after number/spelling normalisation)
+  FAIL  a spoken word is missing or added (after number/spelling normalisation; decimals, percent,
+        currency, degrees and day-month dates match their written forms on both sides, J6032)
   FAIL  speech mean outside −19 to −28 dB, or peak above −1 dB
   FAIL  a silence longer than 1.5 s (part joins in a full listen file are reported, not failed)
   FAIL  endpoint incomplete (truncated MP3/WAV frames), last word missing/chopped, or high-level chop (> −18 dB last 10 ms)
@@ -145,11 +146,95 @@ def script_lines(script: Path, part: int | None) -> list[str]:
     return lines
 
 
+MONTHS = set("january february march april may june july august september october november december".split())
+MONTH_ABBR = {"jan": "january", "feb": "february", "mar": "march", "apr": "april", "jun": "june", "jul": "july",
+              "aug": "august", "sep": "september", "sept": "september", "oct": "october", "nov": "november",
+              "dec": "december"}
+CURRENCY = (("$", "dollars"), ("£", "pounds"), ("€", "euros"))
+SCALE_WORDS = r"(?:\s*(?:thousand|million|billion|trillion)\b)?"
+
+
+def written_numbers(text: str) -> str:
+    """Spell out the written forms a transcriber uses so both sides keep the same words (J6032).
+
+    $200,000 -> 200000 dollars, 90% -> 90 percent, 1.8 -> 1 point 8, 270°F -> 270 degrees fahrenheit.
+    Cardinal digits themselves are still dropped later by norm(), exactly as before.
+    """
+    # The transcriber's word tokens arrive space-joined: "$200 ,000", "1 .8".
+    text = re.sub(r"(?<=\d)\s?,(?=\d{3}\b)", "", text)  # 200,000 -> 200000
+    for sign, word in CURRENCY:
+        text = re.sub(re.escape(sign) + r"\s?(\d+(?:\.\d+)?" + SCALE_WORDS + ")", rf"\1 {word}", text, flags=re.I)
+    text = re.sub(r"(\d)\s?%", r"\1 percent", text)
+    text = re.sub(r"\bper\s+cent\b", "percent", text, flags=re.I)
+    text = re.sub(r"(\d)\s?°\s?F\b", r"\1 degrees Fahrenheit", text)
+    text = re.sub(r"(\d)\s?°\s?C\b", r"\1 degrees Celsius", text)
+    text = re.sub(r"(\d)\s?°", r"\1 degrees", text)
+    text = re.sub(r"(\d)\s?\.(?=\d)", r"\1 point ", text)  # 1.8 -> 1 point 8 ("one point eight")
+    return text
+
+
+def _day_ordinal(piece: str) -> str | None:
+    """A day of the month written as digits (3, 25) becomes its ordinal tail; None if not a day."""
+    if re.fullmatch(r"\d{1,2}", piece) and 1 <= int(piece) <= 31:
+        return ordinal_tail(f"{int(piece)}th")
+    return None
+
+
+def canonical_dates(pieces: list[str]) -> list[str]:
+    """Write every day-month date as 'the <ordinal> of <month>' (J6032).
+
+    'the third of September', 'September 3rd', 'September 3' and '3 September' all become
+    'the third of september'; 'the twenty-fifth of May' keeps its 'twenty' (dropped later as a
+    cardinal). Only the 'the' and 'of' that belong to the date are supplied; the ordinal and
+    the month are always kept, so a missing or wrong one still differs.
+    """
+    p = [MONTH_ABBR.get(x, x) for x in pieces]
+    out: list[str] = []
+    i = 0
+    while i < len(p):
+        # [the] [cardinal words] ORDINAL of MONTH
+        j = i + 1 if p[i] == "the" else i
+        k = j
+        while k < len(p) and p[k] in NUMBER_WORDS:
+            k += 1
+        if k + 2 < len(p) and p[k] in ORDINAL_WORDS and p[k + 1] == "of" and p[k + 2] in MONTHS:
+            out += ["the"] + p[j:k + 1] + ["of", p[k + 2]]
+            i = k + 3
+            continue
+        # digit day then month: 3 September
+        day = _day_ordinal(p[i])
+        if day and i + 1 < len(p) and p[i + 1] in MONTHS:
+            out += ["the", day, "of", p[i + 1]]
+            i += 2
+            continue
+        # month [the] day: September 3 / September 3rd / May the 25th
+        if p[i] in MONTHS:
+            j = i + 2 if i + 1 < len(p) and p[i + 1] == "the" else i + 1
+            if j < len(p):
+                day = _day_ordinal(p[j])
+                k = j
+                while day is None and k < len(p) and p[k] in NUMBER_WORDS:
+                    k += 1
+                if day:
+                    out += ["the", day, "of", p[i]]
+                    i = j + 1
+                    continue
+                # 'May the twenty-fifth' (a bare 'May second' may be the time unit: leave it alone)
+                if k < len(p) and p[k] in ORDINAL_WORDS and (k > j or j > i + 1 or p[k] != "second"):
+                    out += ["the"] + p[j:k + 1] + ["of", p[i]]
+                    i = k + 1
+                    continue
+        out.append(p[i])
+        i += 1
+    return out
+
+
 def norm(text: str) -> list[str]:
+    text = written_numbers(text)
     text = unicodedata.normalize("NFKD", text).encode("ascii", "ignore").decode()  # Röntgen -> Rontgen
     text = text.lower().replace("’", "'").replace("**", "")
     words = re.sub(r"[^a-z0-9' -]+", " ", text).replace("-", " ").split()
-    pieces = [ordinal_tail(p.strip("'")) for w in words for p in ALIASES.get(w, w).split()]
+    pieces = canonical_dates([ordinal_tail(p.strip("'")) for w in words for p in ALIASES.get(w, w).split()])
     is_num = [bool(NUMERAL.match(p)) or p in NUMBER_WORDS for p in pieces]
     number_context = [is_num[i] or p in ORDINAL_WORDS for i, p in enumerate(pieces)]
     out: list[str] = []
