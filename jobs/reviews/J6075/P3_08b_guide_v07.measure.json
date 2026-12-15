@@ -1,0 +1,80 @@
+{
+ "size": [
+  1376,
+  768
+ ],
+ "gap_x": [
+  0.45,
+  0.58
+ ],
+ "gap_character_pixels": 0,
+ "warren_x_frac": [
+  0.176,
+  0.405
+ ],
+ "abbott_x_frac": [
+  0.624,
+  0.821
+ ],
+ "warren_torso_cx_px": 475,
+ "warren_chest_x_px": 457,
+ "warren_chest_shifted_left_of_torso": true,
+ "warren_head_centre_px": [
+  455,
+  166
+ ],
+ "warren_right_open_hand_px": [
+  268,
+  365
+ ],
+ "warren_left_hip_hand_px": [
+  533,
+  465
+ ],
+ "warren_left_hand_below_waist": true,
+ "abbott_head_centre_px": [
+  990,
+  256
+ ],
+ "abbott_neck_box_px": [
+  978,
+  290,
+  1020,
+  342
+ ],
+ "abbott_collar_top_y_px": 342,
+ "abbott_compress_px": [
+  1004,
+  296,
+  1024,
+  316
+ ],
+ "abbott_front_throat_px": [
+  980,
+  292,
+  1002,
+  342
+ ],
+ "compress_right_of_throat": true,
+ "compress_collar_skin_gap_px": 26,
+ "compress_clear_of_collar_junction": true,
+ "front_throat_bare": true,
+ "abbott_gaze_drop_px": 2,
+ "abbott_sclera_above_iris_px": 2,
+ "gallery_men": 85,
+ "min_gallery_shoulder_head_ratio": 2.986,
+ "keepout_px": [
+  [
+   330,
+   38,
+   592,
+   307
+  ],
+  [
+   881,
+   131,
+   1115,
+   384
+  ]
+ ]
+}
