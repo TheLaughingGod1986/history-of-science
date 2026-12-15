@@ -1,0 +1,35 @@
+test_attribution_ambiguous_and_mismatch (__main__.Offline.test_attribution_ambiguous_and_mismatch) ... ok
+test_base_zero_credit_controls (__main__.Offline.test_base_zero_credit_controls) ... ok
+test_chip_order_count_and_identity (__main__.Offline.test_chip_order_count_and_identity) ... ok
+test_duplicate_output_rejected (__main__.Offline.test_duplicate_output_rejected) ... ok
+test_durability_failure_never_creates (__main__.Offline.test_durability_failure_never_creates) ... ok
+test_durable_receipt_before_create_no_clobber (__main__.Offline.test_durable_receipt_before_create_no_clobber) ... ok
+test_lineage_ast (__main__.Offline.test_lineage_ast) ... ok
+test_manifest_single_reversible_change (__main__.Offline.test_manifest_single_reversible_change) ... ok
+test_no_browser_in_dry_run (__main__.Offline.test_no_browser_in_dry_run) ... ok
+test_prompt_drift_stops (__main__.Offline.test_prompt_drift_stops) ... ok
+test_submit_env_cannot_arm (__main__.Offline.test_submit_env_cannot_arm) ... ok
+test_attribution_mismatch_and_ambiguity_quarantine (__main__.Quarantine.test_attribution_mismatch_and_ambiguity_quarantine) ... ok
+test_fault_attribution_evidence_write (__main__.Quarantine.test_fault_attribution_evidence_write) ... ok
+test_fault_balance_fell_before_snapshot (__main__.Quarantine.test_fault_balance_fell_before_snapshot) ... ok
+test_fault_balance_read_error (__main__.Quarantine.test_fault_balance_read_error) ... ok
+test_fault_decode (__main__.Quarantine.test_fault_decode) ... ok
+test_fault_navigation_after_detail (__main__.Quarantine.test_fault_navigation_after_detail) ... ok
+test_fault_navigation_before_snapshot (__main__.Quarantine.test_fault_navigation_before_snapshot) ... ok
+test_fault_request_timeout (__main__.Quarantine.test_fault_request_timeout) ... ok
+test_fault_snapshot (__main__.Quarantine.test_fault_snapshot) ... ok
+test_fault_tile_not_found (__main__.Quarantine.test_fault_tile_not_found) ... ok
+test_happy_path_keeps_verified_still (__main__.Quarantine.test_happy_path_keeps_verified_still) ... ok
+test_interrupt_during_create_after_save (__main__.Quarantine.test_interrupt_during_create_after_save) ... ok
+test_live_still_disabled (__main__.Quarantine.test_live_still_disabled) ... ok
+test_next_run_refuses_after_quarantine (__main__.Quarantine.test_next_run_refuses_after_quarantine) ... ok
+test_pre_create_guard_failure_no_output (__main__.Quarantine.test_pre_create_guard_failure_no_output) ... ok
+test_quarantine_evidence_write_failure_still_stops (__main__.Quarantine.test_quarantine_evidence_write_failure_still_stops) ... ok
+test_quarantine_link_failure_records_stop (__main__.Quarantine.test_quarantine_link_failure_records_stop) ... ok
+test_quarantine_never_overwrites_existing (__main__.Quarantine.test_quarantine_never_overwrites_existing) ... ok
+test_shared_inputs_unchanged (__main__.Quarantine.test_shared_inputs_unchanged) ... ok
+
+----------------------------------------------------------------------
+Ran 30 tests in 0.155s
+
+OK
