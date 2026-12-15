@@ -116,3 +116,7 @@ Strictly relevant `≥1M` education neighbours in `evidence_2026-11-24_neighbour
 | 05 | — | — | script `v02` **LOCKED** |
 
 Keep this file current on `main`. A STOP (quota, auth, missing VO) is a line here, not an open branch.
+
+## J3739 narration batch review — 12 December 2026
+
+Seven guarded takes generated in the prior detached run, all NAS WAV hashes verified in this continuation. Six required vo_check failures; both Shorts exceed 19 seconds even at maximum permitted atempo. No audio listening or VO PASS. Detailed receipts, timings, hashes and pasted outputs: `02_Voiceover/J3739_v01/REVIEW.md`. Audio-capable review and new Short deliveries required. No picture spend.

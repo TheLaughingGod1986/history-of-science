@@ -1,0 +1,162 @@
+{
+  "stem": "hos137_part01_v01",
+  "channel": "hos",
+  "voice_preset": "long",
+  "voice": "Ben Orbit Narrator",
+  "voice_id": "kDch6ACCIpqgQ0NsU9kk",
+  "model_id": "eleven_v3",
+  "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.78,
+    "style": 0.3,
+    "speed": 0.98,
+    "use_speaker_boost": true
+  },
+  "settings_sent": {
+    "stability": 0.5,
+    "similarity_boost": 0.78,
+    "style": 0.3,
+    "speed": 0.98,
+    "use_speaker_boost": true
+  },
+  "settings_applied": {
+    "stability": 0.5
+  },
+  "api_calls": [
+    {
+      "settings_sent": {
+        "stability": 0.5,
+        "similarity_boost": 0.78,
+        "style": 0.3,
+        "speed": 0.98,
+        "use_speaker_boost": true
+      },
+      "history_item_id": "qaPNZ6PqdwU7MkF9qude",
+      "request_id": "DdH6DOeYIx1ESGeYqmDp",
+      "character_cost_header": "729",
+      "applied_settings": {
+        "stability": 0.5
+      },
+      "history_char_delta": 729,
+      "history_model_id": "eleven_v3",
+      "history_record": {
+        "history_item_id": "qaPNZ6PqdwU7MkF9qude",
+        "request_id": "DdH6DOeYIx1ESGeYqmDp",
+        "model_id": "eleven_v3",
+        "output_format": "mp3_44100_128",
+        "settings": {
+          "stability": 0.5
+        },
+        "character_count_change": 729
+      },
+      "text_sha256": "c3b5ec346f1531ec0a617d731c98fd0d9fef6260f04b407cbc9f943bccf12dfa"
+    }
+  ],
+  "orders": [
+    "J3739 / J3687 desk 7157581751"
+  ],
+  "retake_of": null,
+  "chapters": [
+    {
+      "title": "open",
+      "chars": 1657,
+      "duration_s": 121.44
+    }
+  ],
+  "gap_s": 0.7,
+  "spoken_chars": 1657,
+  "words": 260,
+  "duration_s": 121.44,
+  "loudness": {
+    "lufs_integrated": -19.8,
+    "mean_volume_db": -23.1,
+    "max_volume_db": -3.7
+  },
+  "sha256_mp3": "8f5e83932d6db14eec596b3b3512b0ecaa0e03b73c470271cd94eba19c20f4bf",
+  "scribe": {
+    "transcript": "How did five laboratory mistakes survive the rubbish bin and remake the modern world? Not by blind luck. Each time an experiment went wrong, a prepared mind paused to ask why the mistake actually worked. From a beating heart to shatterproof glass and life-saving mold, five lab mistakes saved millions, starting in Buffalo. In 1956, electrical engineer Wilson Greatbatch was building an oscillator to record heart sounds. Reaching into his parts box, he accidentally grabbed a one megaohm resistor instead of a ten thousand ohm resistor, one hundred times too large. What would you expect to hear when you wire a circuit a hundred times off? Silence or a dead transistor. Instead, Greatbatch's circuit suddenly pulsed for one point eight milliseconds, less than two-thousandths of a second, a tiny fraction of a blink, paused one full second and repeated. It matched the exact rhythm of a human heart. Before then, external pacemakers were the size of a television set and painful to use. Greatbatch teamed up with Buffalo surgeons William Chardack and Andrew Gage. In May 1958, their tiny prototype controlled a dog's heartbeat. Then, in October 1958, Swedish pioneers Rune Elmqvist and Åke Senning implanted the very first human pacemaker, a rechargeable unit that failed after three hours. However, in June 1960, Chardack and Gage completed the implant of Greatbatch's self-contained two cubic inch mercury battery pacemaker in a human patient who lived another two years, launching modern cardiac pacing. But what if an accident arrives only after five years of failure and ruin?",
+    "script_words": 265,
+    "scribe_words": 258,
+    "match_rate_pct": 95.09,
+    "exact_match": false,
+    "mismatches": [
+      {
+        "op": "replace",
+        "script": [
+          "mould"
+        ],
+        "scribe": [
+          "mold"
+        ]
+      },
+      {
+        "op": "replace",
+        "script": [
+          "nineteen",
+          "fifty",
+          "six"
+        ],
+        "scribe": [
+          "1956"
+        ]
+      },
+      {
+        "op": "replace",
+        "script": [
+          "megohm"
+        ],
+        "scribe": [
+          "megaohm"
+        ]
+      },
+      {
+        "op": "replace",
+        "script": [
+          "nineteen",
+          "fifty",
+          "eight"
+        ],
+        "scribe": [
+          "1958"
+        ]
+      },
+      {
+        "op": "replace",
+        "script": [
+          "nineteen",
+          "fifty",
+          "eight"
+        ],
+        "scribe": [
+          "1958"
+        ]
+      },
+      {
+        "op": "replace",
+        "script": [
+          "nineteen",
+          "sixty"
+        ],
+        "scribe": [
+          "1960"
+        ]
+      }
+    ]
+  },
+  "vo_check": "PASS",
+  "credits": {
+    "before": {
+      "used": 68601,
+      "limit": 128179,
+      "remaining": 59578
+    },
+    "after": {
+      "used": 69330,
+      "limit": 128179,
+      "remaining": 58849
+    },
+    "counter_delta": 729
+  },
+  "text": "How did five laboratory mistakes survive the rubbish bin and remake the modern world?\n\nNot by blind luck. Each time an experiment went wrong, a prepared mind paused to ask why the mistake actually worked.\n\nFrom a beating heart to shatterproof glass and life-saving mould, five lab mistakes saved millions — starting in Buffalo.\n\nIn nineteen fifty-six, electrical engineer Wilson Greatbatch was building an oscillator to record heart sounds. Reaching into his parts box, he accidentally grabbed a one-megohm resistor instead of a ten-thousand-ohm resistor — one hundred times too large.\n\nWhat would you expect to hear when you wire a circuit a hundred times off? Silence, or a dead transistor. Instead, Greatbatch's circuit suddenly pulsed for one point eight milliseconds — less than two thousandths of a second, a tiny fraction of a blink — paused one full second, and repeated.\n\nIt matched the exact rhythm of a human heart.\n\nBefore then, external pacemakers were the size of a television set and painful to use. Greatbatch teamed up with Buffalo surgeons William Chardack and Andrew Gage. In May nineteen fifty-eight, their tiny prototype controlled a dog's heartbeat.\n\nThen, in October nineteen fifty-eight, Swedish pioneers Rune Elmqvist and Åke Senning implanted the very first human pacemaker — a rechargeable unit that failed after three hours.\n\nHowever, in June nineteen sixty, Chardack and Gage completed the implant of Greatbatch's self-contained, two-cubic-inch mercury-battery pacemaker in a human patient who lived another two years — launching modern cardiac pacing.\n\nBut what if an accident arrives only after five years of failure and ruin?",
+  "made_at": "2026-12-11T23:49:43+0000"
+}
