@@ -1,0 +1,50 @@
+{
+ "date": "2026-12-15",
+ "roots": {
+  "~/_desk/J5171/wt": {
+   "finished": "2026-12-15T01:41:01Z",
+   "reasons": [
+    "RuntimeError: rsync failed: rsync(56415): error: mkstempat: '02_Video-Projects/007_The-First-Vaccine/07_Edit-Project/._mint_flow_v02.py.3mnKXP2Xl6': No such file or directory\nrsync(56415): error: 02_Video-Projects/007_The-First-Vaccine/07_Edit-Project/_mint_flow_v02.py: utimensat (2): No such file or directory\nrsync(56414): error: unexpected end of file\n"
+   ],
+   "root": "~/_desk/J5171/wt",
+   "status": "error"
+  },
+  "~/_desk/J5267-hos": {
+   "bytes": 423139059,
+   "dest_verdict": "fresh",
+   "destination": "/Volumes/data/mac-mini-archive/mini-tmp-scratch/2026-12-15/J5296-stale-readers-r2/J5267__home-desk-J5267-hos__456384b476",
+   "file_only": false,
+   "finished": "2026-12-15T02:47:55Z",
+   "marker": "/Users/benjaminoats/_desk/J5267-hos/MOVED_TO_NAS.txt",
+   "nas_appledouble_ignored": 13056,
+   "payload_entries": 13055,
+   "payload_files": 11230,
+   "preserve": {
+    "git_pointer": "file",
+    "lfs_smudged": 0,
+    "missing_tracked": 0,
+    "modified": 0,
+    "new_commit": "a4010ea787620df6b8015b58e4059b011510026c",
+    "new_commit_on_origin_refs": 108,
+    "old_commit": "6f6a21ea562079b0bc89794f2d83b42ba399afd4",
+    "old_metadata": "J5267-hos",
+    "reasons": [],
+    "scan_errors": 0,
+    "tracked": 11209,
+    "untracked_cache_accounted": 28,
+    "untracked_local": 0,
+    "unverifiable_tracked": 0,
+    "verdict": "eligible",
+    "wrong_type_tracked": 0
+   },
+   "root": "~/_desk/J5267-hos",
+   "seconds": 4013.9,
+   "started": "2026-12-15T01:41:01Z",
+   "status": "moved",
+   "sums_sha256": "2319c82ddae4ad2778862830d2e4108f0303348a68e088e2b4b0f736d4e185d7",
+   "usage_reasons": []
+  }
+ },
+ "started": "2026-12-15T01:17:52Z",
+ "updated": "2026-12-15T02:47:55Z"
+}
