@@ -1,0 +1,127 @@
+{
+  "review_job": "J5932",
+  "prior_ruling_job": "J5931",
+  "prior_ruling_pr": "TheLaughingGod1986/history-of-science#1103",
+  "film": "HOS:011",
+  "stage": "picture",
+  "reviewer": "gemini",
+  "reviewer_role": "independent_non_producer_advisory_handback",
+  "chief_ruling_made": false,
+  "handed_back_to_chief": "codex",
+  "chief_authority_note": "Session launched as elected acting Chief (gemini) and audited J5932 / HOS draft PR #1104 as the oldest unqueued Chief review (thread #1775 comment 7713927550). Mandatory pre-decision chief_relay.py status check at 2026-12-14T23:51Z showed Chief: Codex UP ready (cooldown expired 23:50:50Z). Per AGENTS.md, no PR was merged and no queue job was commissioned; handed back to elected Chief.",
+  "producer": "claudecode",
+  "independent_non_producer": true,
+  "producer_pr": "TheLaughingGod1986/history-of-science#1104",
+  "producer_pr_head": "edb96b467aca1b275d6be234c0da832aaf02c49b",
+  "producer_pr_disposition": "OPEN_UNMERGED_PRODUCER_BUNDLE",
+  "reviewed_at_utc": "2026-12-14T23:52:00Z",
+  "input_capabilities_used": [
+    "image_input"
+  ],
+  "audio_or_moving_video_claimed": false,
+  "picture_stage_pass": false,
+  "still_accepted": false,
+  "video_authorised": false,
+  "recommendation": "ACCEPT_P4_09A_V05_GUIDE_AND_PROMPT_FOR_SINGLE_ROW_V06_STILL",
+  "status": "RECOMMENDED_ACCEPT_PENDING_CHIEF_DECISION",
+  "excluded_rows": {
+    "P5:07b": {
+      "status": "ACCEPTED_KEEP_START_ONLY",
+      "sha256": "5f9d1ba7ad0c799dfe7765aaa58d64d0a938cd1e782b754e737b9891ab270446",
+      "ruling": "HOS PR #1095 (ea6d389b)"
+    },
+    "P4:08a": {
+      "status": "ACCEPTED_KEEP_START_ONLY",
+      "sha256": "f622d64899afce7b2501bc3a002ecec1cdfce372f8f079a9dff3ae9f6bd13294",
+      "ruling": "HOS PR #1103 (f29123b8)"
+    },
+    "P5:15a": {
+      "status": "ACCEPTED_KEEP_START_ONLY",
+      "sha256": "a7c33f143065b455ca123d3f195bd52b86ac6bf1cb9c5b4d6b37c5566f1199d2",
+      "ruling": "HOS PR #1103 (f29123b8)"
+    }
+  },
+  "draw_script": {
+    "file": "draw_guides_v05.py",
+    "sha256": "d80cc8f4a16cb75421aae219ae316cc96b60697c69e9407ce5ffcc479022dff7",
+    "pure_pil_zero_inputs_verified": true,
+    "deterministic_2_of_2_bit_identical": true
+  },
+  "prompts_manifest": {
+    "file": "PROMPTS_v05.json",
+    "sha256": "1048a7f4651836ca8e75a5afeff3c87351bbf893af4320da87aba248d880ba55",
+    "guided_style_lock_sha256": "f64f02477a120542c7bf01921ad8f593dea793aca5989baf3903fc76697ab929",
+    "chief_suffix_sha256": "15a9bea35fdcd02d7881ca65fb38ba2c068b40139cb7fe9c04743675facf23f6",
+    "stepped_base_collar_removed": true
+  },
+  "elbow_pose_recommendation": {
+    "question": "Whether to keep v05's tucked viewer-left elbow or revert to DSC04197's slightly projecting left elbow/forearm",
+    "recommendation": "KEEP_TUCKED_LEFT_ELBOW_IN_V05",
+    "rationale": "Visual comparison against v04 (0bf37c1e), rejected v05 still (5d43fec6), DSC04197 (a97f61e8), and accepted P4:08a v05 (f622d648) confirms tucking the left elbow eliminates the tall upper-left grey block that caused Flow to paint dead-level knees in 5d43fec6 (open background above left thigh 0.648 -> 1.000) while matching the exact arm-tucked silhouette of accepted P4:08a v05 immediately preceding P4:09a."
+  },
+  "attachment_order": [
+    {
+      "slot": 1,
+      "file": "04_sunny_window_v01.jpg",
+      "sha256": "cdb8b421fa121454bb62d9b6dfc1c782c7c95b1634d80c856bb95555cfdc4b45",
+      "role": "house_style"
+    },
+    {
+      "slot": 2,
+      "file": "10_mint_jar_v01.jpg",
+      "sha256": "311fe7b886f391eaabe32aabc0be1b1989e483dd814237c7095e3a118d423720",
+      "role": "house_style"
+    },
+    {
+      "slot": 3,
+      "file": "P4_09a_guide_clean_v05.png",
+      "sha256": "e20b07f645fa07e139554e3b63e9469921f99a83aea8e0206538831343bd4578",
+      "role": "placement_shape_contact_schematic"
+    }
+  ],
+  "rows": [
+    {
+      "row_id": "P4:09a",
+      "recommendation": "ACCEPT_GUIDE_AND_PROMPT_FOR_V06_STILL",
+      "clean_guide": "P4_09a_guide_clean_v05.png",
+      "clean_guide_sha256": "e20b07f645fa07e139554e3b63e9469921f99a83aea8e0206538831343bd4578",
+      "labelled_guide": "P4_09a_guide_v05.png",
+      "labelled_guide_sha256": "a26cf759ef70773e12f5c7eefa6b1b3ea7758af8fcee7bf43191b2de4c3c6ad6",
+      "prompt_sha256": "f2bf628237d3bc96b9037bb308f4969eda8a487e4e69389fc903afa63ca7ab77",
+      "resolved_full_prompt_sha256": "ae18a64cbac566e23dcfe4dbf602d11929caf18f9036f9f48bbfa0e65fb2328f",
+      "measurements_verified": {
+        "open_bg_left_x0.00-0.22_y0.40-0.78_v04": 0.648,
+        "open_bg_left_x0.00-0.22_y0.40-0.78_v05": 1.0,
+        "silhouette_top_left_x0.15_v04": 0.359,
+        "silhouette_top_left_x0.15_v05": 0.833,
+        "silhouette_top_left_x0.18_v04": 0.359,
+        "silhouette_top_left_x0.18_v05": 0.821,
+        "lap_top_right_x0.97_v05": 0.424,
+        "shaft_y670_mid_luma": 120.7
+      }
+    }
+  ],
+  "never_attach": [
+    "P4_09a_still_v04.png (fd8b27fdfc954da146399463c8b942b247325f3c0a1d4373288c5748459fa06f)",
+    "P4_09a_still_v05.png (5d43fec6d5713a700b48afd7d212a41ff0d9c7f2dc104946e6ac77a1f0022259)",
+    "P4_09a_guide_v05.png (a26cf759ef70773e12f5c7eefa6b1b3ea7758af8fcee7bf43191b2de4c3c6ad6)",
+    "P4_08b_ether_monument.jpg / DSC04197 (a97f61e85f410404)"
+  ],
+  "preserved_holds": [
+    "HOS PR #1104 (J5932 immutable producer bundle — stays OPEN/UNMERGED)",
+    "HOS PR #1102",
+    "HOS PR #1096",
+    "HOS PR #1079",
+    "J5717",
+    "J5729",
+    "J5924 (P3:08b)",
+    "J5946 (active in claudecode)",
+    "J5668",
+    "J5669",
+    "J5678",
+    "J4643",
+    "J4644",
+    "HOS 011 status.json",
+    "Ben final watch"
+  ]
+}
