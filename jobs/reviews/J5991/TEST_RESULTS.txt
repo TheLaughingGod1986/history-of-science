@@ -1,0 +1,57 @@
+Tue Dec 15 04:03:42 UTC 2026
+test_sweep_v03.py::PartialAndUnknown::test_probes_must_be_strict SUBPASSED(k='preservation')
+test_sweep_v03.py::PartialAndUnknown::test_probes_must_be_strict PASSED
+test_sweep_v03.py::PartialAndUnknown::test_sidecar_during_copy_stops_before_sums PASSED
+test_sweep_v03.py::PartialAndUnknown::test_unknown_entry_stops_without_delete PASSED
+test_sweep_v03.py::XattrClaims::test_observed_destination_xattrs_are_recorded 
+OBSERVED_XATTRS {'file': ['com.apple.provenance'], 'nested/other': ['com.apple.provenance'], 'link': ['com.apple.provenance'], 'SHA256SUMS.txt': ['com.apple.provenance']}
+PASSED
+test_appledouble_v01.py::Parse::test_accepts_both_layouts PASSED
+test_appledouble_v01.py::Parse::test_builder_matches_observed_nas_twin PASSED
+test_appledouble_v01.py::Parse::test_rejects SUBPASSED(name='fake magic')
+test_appledouble_v01.py::Parse::test_rejects SUBPASSED(name='version')
+test_appledouble_v01.py::Parse::test_rejects SUBPASSED(name='filler')
+test_appledouble_v01.py::Parse::test_rejects SUBPASSED(name='extra xattr')
+test_appledouble_v01.py::Parse::test_rejects SUBPASSED(name='other xattr')
+test_appledouble_v01.py::Parse::test_rejects SUBPASSED(name='finder info')
+test_appledouble_v01.py::Parse::test_rejects SUBPASSED(name='resource data')
+test_appledouble_v01.py::Parse::test_rejects SUBPASSED(name='resource len')
+test_appledouble_v01.py::Parse::test_rejects SUBPASSED(name='truncated')
+test_appledouble_v01.py::Parse::test_rejects SUBPASSED(name='truncated hard')
+test_appledouble_v01.py::Parse::test_rejects SUBPASSED(name='trailing')
+test_appledouble_v01.py::Parse::test_rejects SUBPASSED(name='prefix only')
+test_appledouble_v01.py::Parse::test_rejects SUBPASSED(name='magic only')
+test_appledouble_v01.py::Parse::test_rejects SUBPASSED(name='empty')
+test_appledouble_v01.py::Parse::test_rejects SUBPASSED(name='oversize')
+test_appledouble_v01.py::Parse::test_rejects SUBPASSED(name='overlap')
+test_appledouble_v01.py::Parse::test_rejects SUBPASSED(name='swapped ids')
+test_appledouble_v01.py::Parse::test_rejects SUBPASSED(name='data after value')
+test_appledouble_v01.py::Parse::test_rejects SUBPASSED(name='empty value')
+test_appledouble_v01.py::Parse::test_rejects SUBPASSED(name='huge value')
+test_appledouble_v01.py::Parse::test_rejects SUBPASSED(name='count')
+test_appledouble_v01.py::Parse::test_rejects SUBPASSED(name='attr count')
+test_appledouble_v01.py::Parse::test_rejects SUBPASSED(name='debug tag')
+test_appledouble_v01.py::Parse::test_rejects SUBPASSED(name='attr total')
+test_appledouble_v01.py::Parse::test_rejects SUBPASSED(name='entry pad')
+test_appledouble_v01.py::Parse::test_rejects SUBPASSED(name='pad bytes')
+test_appledouble_v01.py::Parse::test_rejects PASSED
+test_appledouble_v01.py::Parse::test_sixteen_style_truncated_historical_rejected SUBPASSED(n=214)
+test_appledouble_v01.py::Parse::test_sixteen_style_truncated_historical_rejected SUBPASSED(n=509)
+test_appledouble_v01.py::Parse::test_sixteen_style_truncated_historical_rejected SUBPASSED(n=707)
+test_appledouble_v01.py::Parse::test_sixteen_style_truncated_historical_rejected SUBPASSED(n=2559)
+test_appledouble_v01.py::Parse::test_sixteen_style_truncated_historical_rejected SUBPASSED(n=2885)
+test_appledouble_v01.py::Parse::test_sixteen_style_truncated_historical_rejected SUBPASSED(n=4085)
+test_appledouble_v01.py::Parse::test_sixteen_style_truncated_historical_rejected PASSED
+test_appledouble_v01.py::Pairing::test_changed_after_inventory_rejected PASSED
+test_appledouble_v01.py::Pairing::test_orphan_nontwin_link_dir_invalid PASSED
+test_appledouble_v01.py::Pairing::test_parent_directory_twins PASSED
+test_appledouble_v01.py::Pairing::test_twin_of_twin_is_orphan PASSED
+test_appledouble_v01.py::Pairing::test_valid_twins_for_files_dirs_and_sums PASSED
+
+==================== 37 passed, 54 subtests passed in 0.20s ====================
+
+== J4981 preflight selftest
+ok   preserve: root reached through a symlink ancestor
+ok   cache rules account only the listed patterns
+{"checks": 67, "failed": []}
+exit 0
