@@ -1,0 +1,191 @@
+{
+  "review_job": "J5956",
+  "producer_job": "J5953",
+  "prior_guide_review_job": "J5932",
+  "prior_guide_review_pr": "TheLaughingGod1986/history-of-science#1112",
+  "film": "HOS:011",
+  "stage": "picture",
+  "reviewer": "gemini",
+  "reviewer_role": "independent_non_producer_advisory_handback",
+  "chief_ruling_made": false,
+  "handed_back_to_chief": "codex",
+  "chief_authority_note": "Session ran as specialist worker (gemini) with Chief: Codex UP ready confirmed via chief_relay.py status. Per AGENTS.md, no protected Chief ruling was made, no PR was merged, and no follow-up commission was queued; J5956 is parked (jobs.py block) for elected Chief (codex) decision.",
+  "producer": "claudecode",
+  "independent_non_producer": true,
+  "producer_pr": "TheLaughingGod1986/history-of-science#1113",
+  "producer_pr_head": "257e360e70434fb1cf0b7b808142d94ad7e94a6e",
+  "producer_pr_disposition": "OPEN_UNMERGED_PRODUCER_BUNDLE",
+  "reviewed_at_utc": "2026-12-15T01:02:00Z",
+  "input_capabilities_used": [
+    "image_input"
+  ],
+  "audio_or_moving_video_claimed": false,
+  "picture_stage_pass": false,
+  "still_accepted": false,
+  "keep": false,
+  "video_authorised": false,
+  "recommendation": "REJECT_FIX_ON_4_AND_SWITCH_APPROACH_TO_P4_08A_CONTINUITY_REFRAME",
+  "status": "RECOMMENDED_FIX_PENDING_CHIEF_DECISION",
+  "run_receipts_audit": {
+    "creates_audited": 1,
+    "retries": 0,
+    "credits_spent": 0,
+    "gbp_spent": 0,
+    "balance_before": 9980,
+    "balance_after": 9980,
+    "preupload_at": "2026-12-15T00:39:11Z",
+    "pre_create_accounting_at": "2026-12-15T00:40:08Z",
+    "create_evidence_at": "2026-12-15T00:40:10+00:00",
+    "durable_pre_create_before_create": true,
+    "ui_verified": {
+      "model": "Nano Banana 2.1",
+      "outputs": "x1",
+      "aspect": "16:9",
+      "quality": "High",
+      "ultra": true,
+      "price": "Generating will use 0 credits"
+    },
+    "attribution_ok": true,
+    "pre_n": 81,
+    "post_n": 82,
+    "new_media_ids": [
+      "a5804268-7882-49d0-8fe8-c4f760923fb2"
+    ],
+    "tile_reencoded_equals_saved": true,
+    "prompt_exact": true,
+    "resolved_full_prompt_sha256": "ae18a64cbac566e23dcfe4dbf602d11929caf18f9036f9f48bbfa0e65fb2328f",
+    "guided_style_lock_sha256": "f64f02477a120542c7bf01921ad8f593dea793aca5989baf3903fc76697ab929",
+    "chief_suffix_sha256": "15a9bea35fdcd02d7881ca65fb38ba2c068b40139cb7fe9c04743675facf23f6",
+    "driver_ast_identical_top_level": "16/19",
+    "driver_ast_identical_all_funcs": "17/21",
+    "driver_diff_config_only": true,
+    "prior_nas_pngs_scanned": 244,
+    "duplicate_bytes_found": 0,
+    "pr_files_outside_scope": 0,
+    "pr_media_files": 0,
+    "pr_emails_in_diff": 0,
+    "ci_checks_green": true
+  },
+  "previously_accepted_excluded": {
+    "P5:07b": {
+      "version": "v04",
+      "sha256": "5f9d1ba7ad0c799dfe7765aaa58d64d0a938cd1e782b754e737b9891ab270446",
+      "decision": "ACCEPT_KEEP_START_ONLY",
+      "touched_by_J5953": false
+    },
+    "P4:08a": {
+      "version": "v05",
+      "sha256": "f622d64899afce7b2501bc3a002ecec1cdfce372f8f079a9dff3ae9f6bd13294",
+      "decision": "ACCEPT_KEEP_START_ONLY",
+      "reusable_as_input": true,
+      "touched_by_J5953": false
+    },
+    "P5:15a": {
+      "version": "v05",
+      "sha256": "a7c33f143065b455ca123d3f195bd52b86ac6bf1cb9c5b4d6b37c5566f1199d2",
+      "decision": "ACCEPT_KEEP_START_ONLY",
+      "touched_by_J5953": false
+    }
+  },
+  "rows": [
+    {
+      "row_id": "P4:09a",
+      "version": "v06",
+      "file": "P4_09a_still_v06.png",
+      "nas_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5953_guided_stills_v06/P4_09a_still_v06.png",
+      "sha256": "c1b1d3041e9592418941ab78fe2bc0f93a7d7a30a832ce1bf264e77c436f6cae",
+      "bytes": 1106783,
+      "size": [
+        1376,
+        768
+      ],
+      "flow_media_id": "a5804268-7882-49d0-8fe8-c4f760923fb2",
+      "prompt_sha256": "ae18a64cbac566e23dcfe4dbf602d11929caf18f9036f9f48bbfa0e65fb2328f",
+      "clean_guide_sha256": "e20b07f645fa07e139554e3b63e9469921f99a83aea8e0206538831343bd4578",
+      "recommended_decision": "REJECT_FIX",
+      "reusable_as_input": false,
+      "checks_v05_section2": {
+        "1_capital": "PASS",
+        "2_column": "PASS",
+        "3_slab": "PASS",
+        "4_mans_knees": "FAIL",
+        "5_youth": "PASS",
+        "6_hands": "PASS",
+        "7_framing": "PASS",
+        "8_no_leakage": "PASS"
+      },
+      "measurements": {
+        "viewer_left_knee_crest_y": 265,
+        "viewer_left_knee_crest_x": 550,
+        "viewer_right_lap_y_approx": 290,
+        "knee_asymmetry_right_minus_left_px": -25,
+        "column_y700_left_max": 215.5,
+        "column_y700_mid_min": 31.2,
+        "column_y700_mid_rgb": [
+          60,
+          20,
+          13
+        ],
+        "column_y700_right_max": 216.9,
+        "column_y700_mid_to_left_ratio": 0.14,
+        "column_y740_mid_min": 32.5,
+        "column_y740_mid_to_left_ratio": 0.16,
+        "column_sky_pixels_inside_shaft": 0
+      },
+      "reason": "Direct inspection of NAS P4_09a_still_v06.png, grid.png, column.png, group.png, sheet.png, and P4_09a.armed.png confirms 7/8 PASS (#1 capital, #2 fused figure-8 red-granite monolith with continuous warm red-brown crease and 0 sky/gap/slit/base, #3 slab, #5 youth, #6 hands, #7 Option-B framing, #8 zero leakage) and HARD FAIL on #4 (Man's knees): viewer-LEFT knee crest rises to y=265 px (x=550), ~25 px ABOVE viewer-RIGHT lap (~y=290 px), inverting DSC04197 and accepted P4:08a v05 (f622d648, where viewer-right is 33-43 px higher). Preserve untouched on NAS; never attach as input."
+    }
+  ],
+  "recommended_next_step": {
+    "approach": "DIFFERENT_APPROACH_P4_08A_CONTINUITY_REFRAME",
+    "do_not_repeat": "Do not do another pure-PIL polygon tweak on draw_guides_v05.py; v05 already cleared 100% of x 0.00-0.22, y 0.40-0.78 to open background and Flow still lifted the viewer-left knee to y=265 px due to its close-up frontal seated-figure prior and negative-prompt left/right reversal.",
+    "proposed_v07_chips": [
+      {
+        "slot": 1,
+        "file": "P4_08a_still_v05.png",
+        "sha256": "f622d64899afce7b2501bc3a002ecec1cdfce372f8f079a9dff3ae9f6bd13294",
+        "role": "accepted_subject_pose_continuity_anchor"
+      },
+      {
+        "slot": 2,
+        "file": "04_sunny_window_v01.jpg",
+        "sha256": "cdb8b421fa121454bb62d9b6dfc1c782c7c95b1634d80c856bb95555cfdc4b45",
+        "role": "house_style"
+      },
+      {
+        "slot": 3,
+        "file": "P4_09a_guide_clean_v05.png",
+        "sha256": "e20b07f645fa07e139554e3b63e9469921f99a83aea8e0206538831343bd4578",
+        "role": "option_b_close_up_framing_layout"
+      }
+    ],
+    "prompt_changes": [
+      "Frame explicitly as a closer low-angle upward shot of the exact same sculpture from Image 1, preserving its exact asymmetric pose (viewer-left leg kneeling/sloping low onto the slab corner with open blue sky above it; viewer-right knee raised high behind the youth's shoulder with drapery falling over the right edge of the slab).",
+      "Remove 'knees wide apart' and negative-mention traps ('never on the viewer's left') that promote symmetric or inverted knees.",
+      "Keep guided_style_lock (f64f0247) and verbatim J5737 anti-leakage suffix (15a9bea3), plus Option-B framing, oak-leaf octagonal capital, chamfered slab underside, and fused figure-8 red-granite shaft exiting bottom edge."
+    ],
+    "never_attach": [
+      "P4_09a_still_v04.png (fd8b27fdfc954da146399463c8b942b247325f3c0a1d4373288c5748459fa06f)",
+      "P4_09a_still_v05.png (5d43fec6d5713a700b48afd7d212a41ff0d9c7f2dc104946e6ac77a1f0022259)",
+      "P4_09a_still_v06.png (c1b1d3041e9592418941ab78fe2bc0f93a7d7a30a832ce1bf264e77c436f6cae)",
+      "P4_09a_guide_v05.png (a26cf759ef70773e12f5c7eefa6b1b3ea7758af8fcee7bf43191b2de4c3c6ad6)",
+      "P4_08b_ether_monument.jpg / DSC04197 (a97f61e85f4104044202a05b355d0754d07a3abc64e27a34e470e3b918c490fd)"
+    ]
+  },
+  "preserved_holds": [
+    "HOS PR #1113 (J5953 immutable producer bundle — stays OPEN/UNMERGED)",
+    "HOS PR #1104",
+    "HOS PR #1102",
+    "HOS PR #1096",
+    "HOS PR #1079",
+    "J5717",
+    "J5729",
+    "J5924 (P3:08b)",
+    "J5668",
+    "J5669",
+    "J5678",
+    "J4643",
+    "J4644",
+    "HOS 011 status.json",
+    "Ben final watch"
+  ]
+}
