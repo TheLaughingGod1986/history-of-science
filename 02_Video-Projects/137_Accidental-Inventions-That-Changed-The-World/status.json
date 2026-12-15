@@ -35,13 +35,13 @@
       "note": "J3734 £0 pre-build: PACKAGE_MANIFEST.json (Thu 21 Jan 2027), Descriptions/accidental_inventions_long_description_v01.txt, Tags/accidental_inventions_long_tags_v01.txt pass lint:package; re-time chapters on VO PASS."
     },
     "vo": {
-      "state": "doing",
+      "state": "done",
       "due": "2026-12-07",
       "owner": "Codex",
-      "waiting": "J6032 checker repair and re-run; conditional Chief VO PASS for Parts 01-05 v01 (J6027)",
-      "since": "2026-12-11T23:50",
+      "waiting": "",
+      "since": "2026-12-15",
       "underway": false,
-      "note": "J6027 Chief ruling (02_Voiceover/CHIEF_VO_RULING_J6027.md): Parts 01-05 v01 KEEP, no retakes. vo_check FAILs are number/date normalisation false positives confirmed by J5566 native audio; not waived: J6032 repairs the checker and re-runs it; VO PASS takes effect on a clean re-run (Åke accepted by name)."
+      "note": "Chief VO PASS for Parts 01-05 v01 (J6027 conditional, met by J6032 re-run 2026-12-15: 02_Voiceover/J3739_v01/RERUN_vo_check.md; only flag = accepted Åke). WAV sha256: part01 76fbf98d7c6843c64345076a3252019d3b9443a45447242c6475056ce37bea73, part02 340f3641b7a57fe4b8b0bf7b8cc2ab70ee51c0a67bffdb14db7680f4474f3048, part03 3a63e9660a147d2dfad8e9a32147f8678b5e73f1b4ac7d30e9e321b7a38cf17d, part04 20e829cd82889175353081690b66e9dfb7a0cd3550e46496c7ef632fe3cd5835, part05 28e47f246c82eb97568da4169b6d5e0cc4ab376bb5369bba5adac12e5fd77ad2. Spoken 9:52.88; edit applies §4 pause trim and atempo <= 1.06. Ben's final watch is the listening check."
     },
     "shorts_scripts": {
       "state": "done",
@@ -91,5 +91,5 @@
     }
   },
   "claims": [],
-  "next": "J3739 needs audio-capable review of flagged sentences and both Shorts retaken inside 16–19s. No VO PASS or picture spend."
+  "next": "Long VO Parts 01-05 v01 PASS (J6027 condition met by J6032). Next: J3739 retakes S01/S02 to 16-19 s, J6033 independent listen, then Chief Shorts VO PASS. No picture spend before then."
 }
