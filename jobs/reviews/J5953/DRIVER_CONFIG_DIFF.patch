@@ -1,0 +1,70 @@
+2c2
+< """J5931 (copied from the J5895 driver; v05: literal PROMPTS_v04.json resolved_full_prompt VERBATIM, clean v04 guide = Image 3, rows P4:08a P4:09a P5:15a only). J5895 doc: (copied from the J5752 driver; v04: sends each row's literal PROMPTS_v04.json resolved_full_prompt VERBATIM, no base still_prompt wrapper; clean v03 guide = Image 3). J5752 doc: (copied from the J5730 driver + J5754 durable pre-Create receipt from HOS PR1060 e5afdfee): four zero-credit guide-assisted v03 stills for HOS 011 (P4:08a P4:09a P5:07b P5:15a); the matching CLEAN v02 geometry guide is attached as the third image input (exact hash) via the anchor slot. Original J5730 doc follows:
+---
+> """J5953 (copied from the J5931 driver, config only; v06: literal J5932 PROMPTS_v05.json resolved_full_prompt VERBATIM, clean v05 guide = Image 3, row P4:09a only). J5931 doc: (copied from the J5895 driver; v05: literal PROMPTS_v04.json resolved_full_prompt VERBATIM, clean v04 guide = Image 3, rows P4:08a P4:09a P5:15a only). J5895 doc: (copied from the J5752 driver; v04: sends each row's literal PROMPTS_v04.json resolved_full_prompt VERBATIM, no base still_prompt wrapper; clean v03 guide = Image 3). J5752 doc: (copied from the J5730 driver + J5754 durable pre-Create receipt from HOS PR1060 e5afdfee): four zero-credit guide-assisted v03 stills for HOS 011 (P4:08a P4:09a P5:07b P5:15a); the matching CLEAN v02 geometry guide is attached as the third image input (exact hash) via the anchor slot. Original J5730 doc follows:
+10c10
+< usage: still_driver.py dry-run | submit   (submit needs J5931_STILLS_SUBMIT=1)
+---
+> usage: still_driver.py dry-run | submit   (submit needs J5953_STILLS_SUBMIT=1)
+21c21
+< WORK = Path('/Volumes/MiniWork/scratch/J5931')
+---
+> WORK = Path('/Volumes/MiniWork/scratch/J5953')
+23,28c23,28
+< OUT = MEDIA / '04_Generated-Clips/J5931_guided_stills_v05'
+< PRIOR = MEDIA / '04_Generated-Clips/_prior_J5711_to_J5924'
+< EVID = Path.home() / '_desk/J5931/evidence'
+< MANIFEST = Path.home() / '_desk/J5931/PROMPTS_v04.json'
+< MANIFEST_FILE_SHA = '083569177854d4f45b6b05d4a20ee8189920f6df2ce7b84b8b45654cb8b0265f'
+< GUIDES = Path.home() / '_desk/J5931/guides'
+---
+> OUT = MEDIA / '04_Generated-Clips/J5953_guided_stills_v06'
+> PRIOR = MEDIA / '04_Generated-Clips/_prior_all_011_before_J5953'
+> EVID = Path.home() / '_desk/J5953/evidence'
+> MANIFEST = Path.home() / '_desk/J5953/PROMPTS_v05.json'
+> MANIFEST_FILE_SHA = '1048a7f4651836ca8e75a5afeff3c87351bbf893af4320da87aba248d880ba55'
+> GUIDES = Path.home() / '_desk/J5953/guides'
+30,33c30,31
+< EXPECT_PROMPT = {'P4:08a': '0e595722bfd614600badebaec2987522d0f42c46d2798c6d22d6c0536a79225e', 'P4:09a': '637f0b09f0bbee2e4a798c8ed91d7bdfec732b905a253e4aa8b5e6d2055012c0',
+<                  'P5:15a': '1a1d71e9647f12eb2c6d3846654b5154e92651d651fa54bd99881ba0a47a1143'}
+< EXPECT_GUIDE = {'P4:08a': '7a48cae909052e617942f2ea3ef11344ea7a2e1520870d4d7f62f0f1b5cb5473', 'P4:09a': '0bf37c1ea42652e2c22c32c0d3f82ea1c7835bb8c223fb73a226c0b67a9312a5',
+<                 'P5:15a': '6010b711b7b3884c9af02b6b29ee861ed9ab91623584a9354e100a3f963720b9'}
+---
+> EXPECT_PROMPT = {'P4:09a': 'ae18a64cbac566e23dcfe4dbf602d11929caf18f9036f9f48bbfa0e65fb2328f'}
+> EXPECT_GUIDE = {'P4:09a': 'e20b07f645fa07e139554e3b63e9469921f99a83aea8e0206538831343bd4578'}
+37,38c35,36
+< ROWS = 'P4:08a P4:09a P5:15a'.split()
+< SUBMIT_ENV = 'J5931_STILLS_SUBMIT'
+---
+> ROWS = ['P4:09a']
+> SUBMIT_ENV = 'J5953_STILLS_SUBMIT'
+51c49
+<     assert sha(MANIFEST) == MANIFEST_FILE_SHA, 'PROMPTS_v04.json hash changed'
+---
+>     assert sha(MANIFEST) == MANIFEST_FILE_SHA, 'PROMPTS_v05.json hash changed'
+61c59
+<         assert 'clean' in r['clean_guide'] and r['clean_guide'] == f"{tag(rid)}_guide_clean_v04.png", rid
+---
+>         assert 'clean' in r['clean_guide'] and r['clean_guide'] == f"{tag(rid)}_guide_clean_v05.png", rid
+64c62
+<         out.append(dict(row_id=rid, anchor_row='CLEAN_GUIDE_v04', anchor_file=str(g), anchor_sha256=EXPECT_GUIDE[rid], brief=p, brief_sha256=EXPECT_PROMPT[rid]))
+---
+>         out.append(dict(row_id=rid, anchor_row='CLEAN_GUIDE_v05', anchor_file=str(g), anchor_sha256=EXPECT_GUIDE[rid], brief=p, brief_sha256=EXPECT_PROMPT[rid]))
+68,69c66,67
+< PRIOR_SRC = sorted(d for d in _GC.iterdir() if d.is_dir() and not d.name.startswith(('_prior', '._', 'J5931')) and any(f.suffix == '.png' and not f.name.startswith('._') for f in d.iterdir()))
+< assert any(d.name == 'J5752_guided_stills_v03' for d in PRIOR_SRC) and any(d.name == 'J5895_guided_stills_v04' for d in PRIOR_SRC)
+---
+> PRIOR_SRC = sorted(d for d in _GC.iterdir() if d.is_dir() and not d.name.startswith(('_prior', '._', 'J5953')) and any(f.suffix == '.png' and not f.name.startswith('._') for f in d.iterdir()))
+> assert all(any(d.name == n for d in PRIOR_SRC) for n in ('J5752_guided_stills_v03', 'J5895_guided_stills_v04', 'J5931_guided_stills_v05'))
+122c120
+<                 dest=str(OUT / f'{tag(r["row_id"])}_still_v05.png')) for r in rows])
+---
+>                 dest=str(OUT / f'{tag(r["row_id"])}_still_v06.png')) for r in rows])
+218c216
+<         dest = OUT / f'{t}_still_v05.png'
+---
+>         dest = OUT / f'{t}_still_v06.png'
+245c243
+<                 ev.update(gated_create(t, snap, lambda: base.guarded_still_create(p, acc, reservation='none:J5931-zero-credit-still', row=R(d),
+---
+>                 ev.update(gated_create(t, snap, lambda: base.guarded_still_create(p, acc, reservation='none:J5953-zero-credit-still', row=R(d),
