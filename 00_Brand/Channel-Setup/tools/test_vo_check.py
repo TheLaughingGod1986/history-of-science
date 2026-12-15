@@ -56,7 +56,8 @@ class Norm(unittest.TestCase):
         spoken = "On the third of September, nineteen twenty-eight, Fleming returned"
         for heard in ("On 3 September 1928, Fleming returned", "On September 3, 1928, Fleming returned",
                       "On September 3rd, 1928, Fleming returned", "On the 3rd of September, 1928, Fleming returned",
-                      "On Sept. 3, 1928, Fleming returned"):
+                      "On Sept. 3, 1928, Fleming returned",
+                      "On 3rd September 1928, Fleming returned"):
             with self.subTest(heard=heard):
                 self.same(spoken, heard)
                 self.same(heard, spoken)
@@ -85,6 +86,7 @@ class Norm(unittest.TestCase):
             ("the third of September, nineteen twenty-eight", "the third, nineteen twenty-eight"),  # month missing
             ("Saturday the twenty-fifth of May, nineteen forty", "the twenty-fifth of May, nineteen forty"),
             ("Saturday the twenty-fifth of May, nineteen forty", "Saturday May 24th 1940"),
+            ("the third of September, nineteen twenty-eight", "4th September 1928"),
             ("one second later", "one sec later"),
         )
         for script, heard in differ:

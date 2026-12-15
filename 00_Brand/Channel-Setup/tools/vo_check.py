@@ -170,6 +170,9 @@ def written_numbers(text: str) -> str:
     text = re.sub(r"(\d)\s?°\s?C\b", r"\1 degrees Celsius", text)
     text = re.sub(r"(\d)\s?°", r"\1 degrees", text)
     text = re.sub(r"(\d)\s?\.(?=\d)", r"\1 point ", text)  # 1.8 -> 1 point 8 ("one point eight")
+    # 3rd September -> 3 September (a day-month date; canonical_dates() then writes 'the third of september')
+    text = re.sub(r"\b(\d{1,2})(?:st|nd|rd|th)(?=,?\s+(?:jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*\b)",
+                  r"\1", text, flags=re.I)
     return text
 
 
