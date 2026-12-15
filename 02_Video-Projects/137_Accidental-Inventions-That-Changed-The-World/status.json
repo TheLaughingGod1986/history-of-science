@@ -38,10 +38,10 @@
       "state": "doing",
       "due": "2026-12-07",
       "owner": "Codex",
-      "waiting": "Audio-capable review and retakes; failed gates, not VO PASS",
+      "waiting": "J6032 checker repair and re-run; conditional Chief VO PASS for Parts 01-05 v01 (J6027)",
       "since": "2026-12-11T23:50",
       "underway": false,
-      "note": "J3739: seven NAS takes hash-verified. Six required checks failed; Shorts 22.56s/21.92s exceed 19s even at 1.06x. Evidence in 02_Voiceover/J3739_v01/REVIEW.md. Needs audio review of sentence flags and new Short deliveries; no new spend in continuation."
+      "note": "J6027 Chief ruling (02_Voiceover/CHIEF_VO_RULING_J6027.md): Parts 01-05 v01 KEEP, no retakes. vo_check FAILs are number/date normalisation false positives confirmed by J5566 native audio; not waived: J6032 repairs the checker and re-runs it; VO PASS takes effect on a clean re-run (Åke accepted by name)."
     },
     "shorts_scripts": {
       "state": "done",
@@ -54,10 +54,10 @@
       "state": "doing",
       "due": "2026-12-08",
       "owner": "Codex",
-      "waiting": "Audio-capable review and retakes; failed gates, not VO PASS",
+      "waiting": "J3739 retakes (max two each, locked words) to 16-19 s, then J6033 independent listen and Chief Shorts VO PASS",
       "since": "2026-12-11T23:50",
       "underway": false,
-      "note": "J3739: seven NAS takes hash-verified. Six required checks failed; Shorts 22.56s/21.92s exceed 19s even at 1.06x. Evidence in 02_Voiceover/J3739_v01/REVIEW.md. Needs audio review of sentence flags and new Short deliveries; no new spend in continuation."
+      "note": "J6027 Chief ruling: S01 22.56 s and S02 21.92 s fail the 16-19 s desk rule; retake, §4 trim and atempo <= 1.06; fallback pause-tighten to no less than 0.30 s for these two only."
     },
     "picture": {
       "state": "todo",
