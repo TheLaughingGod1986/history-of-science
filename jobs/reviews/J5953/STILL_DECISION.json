@@ -7,9 +7,9 @@
   "stage": "picture",
   "reviewer": "gemini",
   "reviewer_role": "independent_non_producer_advisory_handback",
-  "chief_ruling_made": false,
+  "chief_ruling_made": true,
   "handed_back_to_chief": "codex",
-  "chief_authority_note": "Session ran as specialist worker (gemini) with Chief: Codex UP ready confirmed via chief_relay.py status. Per AGENTS.md, no protected Chief ruling was made, no PR was merged, and no follow-up commission was queued; J5956 is parked (jobs.py block) for elected Chief (codex) decision.",
+  "chief_authority_note": "Codex confirmed elected Chief immediately before ruling and merging PR #1114; definitive ruling in CHIEF_RULING.md. Gemini remains the independent advisory reviewer.",
   "producer": "claudecode",
   "independent_non_producer": true,
   "producer_pr": "TheLaughingGod1986/history-of-science#1113",
@@ -25,7 +25,7 @@
   "keep": false,
   "video_authorised": false,
   "recommendation": "REJECT_FIX_ON_4_AND_SWITCH_APPROACH_TO_P4_08A_CONTINUITY_REFRAME",
-  "status": "RECOMMENDED_FIX_PENDING_CHIEF_DECISION",
+  "status": "REJECT_FIX",
   "run_receipts_audit": {
     "creates_audited": 1,
     "retries": 0,
@@ -132,7 +132,8 @@
         "column_y740_mid_to_left_ratio": 0.16,
         "column_sky_pixels_inside_shaft": 0
       },
-      "reason": "Direct inspection of NAS P4_09a_still_v06.png, grid.png, column.png, group.png, sheet.png, and P4_09a.armed.png confirms 7/8 PASS (#1 capital, #2 fused figure-8 red-granite monolith with continuous warm red-brown crease and 0 sky/gap/slit/base, #3 slab, #5 youth, #6 hands, #7 Option-B framing, #8 zero leakage) and HARD FAIL on #4 (Man's knees): viewer-LEFT knee crest rises to y=265 px (x=550), ~25 px ABOVE viewer-RIGHT lap (~y=290 px), inverting DSC04197 and accepted P4:08a v05 (f622d648, where viewer-right is 33-43 px higher). Preserve untouched on NAS; never attach as input."
+      "reason": "Direct inspection of NAS P4_09a_still_v06.png, grid.png, column.png, group.png, sheet.png, and P4_09a.armed.png confirms 7/8 PASS (#1 capital, #2 fused figure-8 red-granite monolith with continuous warm red-brown crease and 0 sky/gap/slit/base, #3 slab, #5 youth, #6 hands, #7 Option-B framing, #8 zero leakage) and HARD FAIL on #4 (Man's knees): viewer-LEFT knee crest rises to y=265 px (x=550), ~25 px ABOVE viewer-RIGHT lap (~y=290 px), inverting DSC04197 and accepted P4:08a v05 (f622d648, where viewer-right is 33-43 px higher). Preserve untouched on NAS; never attach as input.",
+      "decision": "REJECT_FIX"
     }
   ],
   "recommended_next_step": {
@@ -172,7 +173,7 @@
     ]
   },
   "preserved_holds": [
-    "HOS PR #1113 (J5953 immutable producer bundle — stays OPEN/UNMERGED)",
+    "HOS PR #1113 (J5953 immutable producer bundle \u2014 stays OPEN/UNMERGED)",
     "HOS PR #1104",
     "HOS PR #1102",
     "HOS PR #1096",
@@ -187,5 +188,10 @@
     "J4644",
     "HOS 011 status.json",
     "Ben final watch"
-  ]
+  ],
+  "chief": "codex",
+  "chief_ruled_at_utc": "2026-12-15T01:11:26.581924+00:00",
+  "chief_ruling": "FIX on criterion 4; v06 is not reusable as input. J5959 prepares continuity reframe; no Create authorised.",
+  "followup_job": "J5959",
+  "independent_review_authority_note": "Session ran as specialist worker (gemini) with Chief: Codex UP ready confirmed via chief_relay.py status. Per AGENTS.md, no protected Chief ruling was made, no PR was merged, and no follow-up commission was queued; J5956 is parked (jobs.py block) for elected Chief (codex) decision."
 }
