@@ -38,8 +38,11 @@ class SweepTests(unittest.TestCase):
         self.assertTrue((self.root / 'file').exists())
         self.assertFalse((self.root / 'MOVED_TO_NAS.txt').exists())
 
-    def test_real_rsync_metadata_free_fixture(self):
-        # Put an xattr on source where supported; rsync must not propagate it.
+    def test_real_rsync_observed_metadata_fixture(self):
+        # Enumerate all destination attributes; no APFS result proves NFS suppression.
+        if os.uname().sysname == 'Darwin':
+            import subprocess
+            subprocess.run(['xattr', '-w', 'com.example.j5983', 'metadata', str(self.root / 'file')], check=True)
         if hasattr(os, 'setxattr'):
             os.setxattr(self.root / 'file', 'com.example.j5983' if os.uname().sysname == 'Darwin'
                         else 'user.j5983', b'metadata')
@@ -52,6 +55,13 @@ class SweepTests(unittest.TestCase):
         if hasattr(os, 'listxattr'):
             self.assertNotIn('com.example.j5983', os.listxattr(self.dest / 'file'))
             self.assertNotIn('user.j5983', os.listxattr(self.dest / 'file'))
+        if os.uname().sysname == 'Darwin':
+            attrs = {}
+            for path in sorted(self.dest.rglob('*')):
+                result = subprocess.run(['xattr', '-s', str(path)], capture_output=True, text=True, check=True)
+                attrs[str(path.relative_to(self.dest))] = sorted(result.stdout.splitlines())
+            print('LEGACY_FIXTURE_ALL_XATTR_NAMES=' + repr(attrs))
+            self.assertNotIn('com.example.j5983', attrs['file'])
         self.assertEqual((self.dest / s.pf.SUMS).read_bytes(), s.pf.sums_text(rec['inventory']).encode())
         self.assertTrue((self.root / 'file').exists())
 

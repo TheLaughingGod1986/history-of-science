@@ -1,0 +1,32 @@
+test_adversarial (test_paired_proposal.Parser.test_adversarial) ... ok
+test_only_observed_shape (test_paired_proposal.Parser.test_only_observed_shape) ... ok
+test_ambiguous_payload_namespace (test_paired_proposal.Proposal.test_ambiguous_payload_namespace) ... ok
+test_ancestor_swapped_no_redirect (test_paired_proposal.Proposal.test_ancestor_swapped_no_redirect) ... ok
+test_anchor_initial_link_rejected (test_paired_proposal.Proposal.test_anchor_initial_link_rejected) ... ok
+test_changed_and_removed_sums_final (test_paired_proposal.Proposal.test_changed_and_removed_sums_final) ... ok
+test_changed_sidecar_final (test_paired_proposal.Proposal.test_changed_sidecar_final) ... ok
+test_clock_rollback_monotonic_guard (test_paired_proposal.Proposal.test_clock_rollback_monotonic_guard) ... ok
+test_complete_xattr_observation (test_paired_proposal.Proposal.test_complete_xattr_observation) ... ok
+test_deadline_and_cutoff (test_paired_proposal.Proposal.test_deadline_and_cutoff) ... ok
+test_duplicate_alias_pairing (test_paired_proposal.Proposal.test_duplicate_alias_pairing) ... ok
+test_durable_receipt_external (test_paired_proposal.Proposal.test_durable_receipt_external) ... ok
+test_exact_payload_and_sums (test_paired_proposal.Proposal.test_exact_payload_and_sums) ... ok
+test_exclusive_write_and_lease (test_paired_proposal.Proposal.test_exclusive_write_and_lease) ... ok
+test_files_directories_links_and_sums_pairs (test_paired_proposal.Proposal.test_files_directories_links_and_sums_pairs) ... ok
+test_hardlink_rejected (test_paired_proposal.Proposal.test_hardlink_rejected) ... ok
+test_limits (test_paired_proposal.Proposal.test_limits) ... ok
+test_missing_and_wrong_sums (test_paired_proposal.Proposal.test_missing_and_wrong_sums) ... ok
+test_orphan_and_unknown_extra (test_paired_proposal.Proposal.test_orphan_and_unknown_extra) ... ok
+test_oversize_bounded_before_parse (test_paired_proposal.Proposal.test_oversize_bounded_before_parse) ... ok
+test_path_aliases (test_paired_proposal.Proposal.test_path_aliases) ... ok
+test_payload_changed_and_target_changed (test_paired_proposal.Proposal.test_payload_changed_and_target_changed) ... ok
+test_same_bytes_replaced_final (test_paired_proposal.Proposal.test_same_bytes_replaced_final) ... ok
+test_sidecar_added_or_deleted_final (test_paired_proposal.Proposal.test_sidecar_added_or_deleted_final) ... ok
+test_sidecar_link_and_directory (test_paired_proposal.Proposal.test_sidecar_link_and_directory) ... ok
+test_swap_between_recheck_and_create_is_anchored (test_paired_proposal.Proposal.test_swap_between_recheck_and_create_is_anchored) ... ok
+
+----------------------------------------------------------------------
+Ran 26 tests in 0.082s
+
+OK
+LOCAL_XATTR_NAMES={"SHA256SUMS.txt": ["com.apple.provenance"], "f": ["com.apple.provenance"], "link": ["com.apple.provenance"], "sub": ["com.apple.provenance"], "sub/g": ["com.apple.provenance"]}
