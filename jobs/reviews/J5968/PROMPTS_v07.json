@@ -1,0 +1,121 @@
+{
+ "job": "J5968",
+ "producer": "claudecode",
+ "status": "PROPOSED v07 prep correction - P4:09a ONLY - for independent non-producer Chief review; 0 Creates; no Flow attachment or generation authorised",
+ "ruling": "J5962 FIX (codex, elected acting Chief, 15 Dec 2026) on J5959 draft PR #1116 at 3bd346fa",
+ "revises": "jobs/reviews/J5959/PROMPTS_v06.json (sha256 67144adc, kept unchanged as evidence)",
+ "excluded_rows": {
+  "P5:07b": "v04 5f9d1ba7 ACCEPTED",
+  "P4:08a": "v05 f622d648 ACCEPTED (used read-only as image 1)",
+  "P5:15a": "v05 a7c33f14 ACCEPTED"
+ },
+ "never_attach": [
+  "P4_09a_still_v04.png fd8b27fd",
+  "P4_09a_still_v05.png 5d43fec6",
+  "P4_09a_still_v06.png c1b1d304",
+  "P4_09a_guide_v05.png a26cf759 (labelled) and every other labelled guide",
+  "any archive photograph (incl. DSC04197 a97f61e8)",
+  "10_mint_jar_v01.jpg 311fe7b8 (dropped from this row by the J5956 order; not a ban, a scope note)"
+ ],
+ "unchanged_house_lines": {
+  "landscape": "LANDSCAPE 16:9 wide single still frame, the opening frame of a shot.",
+  "look": "History of Science locked look: premium Animistry-class 3D cartoon, finished materials, warm cinematic period light.",
+  "core_tail": " Opening frame only. No readable words, numbers, letters or text anywhere.",
+  "hard_reject": "HARD REJECT: photoreal photo, live-action, flat 2D, letterbox bars, watermark, text, captions, signs, UI, logos, Orbit orange robot, DNA helix."
+ },
+ "rows": [
+  {
+   "row_id": "P4:09a",
+   "proposed_output": "P4_09a_still_v07.png",
+   "n_images": 3,
+   "exact_ref_count": true,
+   "detail_prefix": "THREE ATTACHED IMAGES",
+   "attachment_order": [
+    {
+     "slot": 1,
+     "file": "J5931_guided_stills_v05/P4_08a_still_v05.png",
+     "sha256": "f622d64899afce7b2501bc3a002ecec1cdfce372f8f079a9dff3ae9f6bd13294",
+     "role": "accepted P4:08a v05 (KEEP_START_ONLY, reusable_as_input, J5931): subject and pose authority; same sculpture, pose, facing, proportions, capital, slab, shaft",
+     "bytes": 1638044
+    },
+    {
+     "slot": 2,
+     "file": "_style_refs/04_sunny_window_v01.jpg",
+     "sha256": "cdb8b421fa121454bb62d9b6dfc1c782c7c95b1634d80c856bb95555cfdc4b45",
+     "role": "house finish, look only",
+     "bytes": 200413
+    },
+    {
+     "slot": 3,
+     "file": "J5932_geometry_guides_v05/P4_09a_guide_clean_v05.png",
+     "sha256": "e20b07f645fa07e139554e3b63e9469921f99a83aea8e0206538831343bd4578",
+     "role": "clean zero-lettering guide: camera framing only (low-angle crop, monument top placement, shaft out of bottom edge, leaves in corners); not pose authority",
+     "bytes": 14111
+    }
+   ],
+   "image_slot_references_in_sent_text": [
+    "Image 1",
+    "Image 2",
+    "image 2",
+    "Image 3",
+    "image 3",
+    "image 3",
+    "image 3",
+    "image 1",
+    "image 1",
+    "image 1",
+    "image 1",
+    "Image 1",
+    "image 1",
+    "image 1"
+   ],
+   "prompt": "Stylised 3D animated historical scene, Pixar-meets-Arcane painterly lighting, no text, no letters, no numbers, no watermark, 16:9. Option B: a CLOSER shot of the SAME Ether Monument sculpture shown in image 1, now from a low angle looking up at the top of the monument against blue sky, autumn leaves on branches in the corners. Keep the sculpture exactly as image 1 shows it: the same two carved figures, the same pose, the same facing and the same proportions; only the camera moves closer and lower. Render it as a premium stylised 3D cartoon stone carving from an animated film: softly simplified rounded forms, smooth matte grey stone; not a photograph. Image 1 controls the two figures; the capital below the slab must follow the explicit octagonal, flat-sided specification below. Build it from the top down. 1) Crowning group, as in image 1, one compact pyramid shape: a bearded man in a wrapped turban and a loose robe sits on the slab facing us and holds a limp youth. On the viewer's left his thigh slopes LOW and down to the slab's front-left cut-off corner, where that knee and the robe over it rest at slab level, with open blue sky above that low thigh and his hip. On the viewer's right his robe drapes over his raised knee, the HIGHEST point of his lap, a rounded draped peak rising directly behind the youth's ribcage and hanging arm, the robe falling over the slab's right edge. A limp, nearly nude youth with short curly hair KNEELS on the slab in front of the man, between that low thigh on the viewer's left and the raised knee on the viewer's right, at the centre of the group: his knees on the slab at the centre, torso upright but sagging back against the man's chest, head tipped back toward the viewer's right, his head joined to his neck and shoulders in one continuous line, one arm hanging straight down in front of the raised knee on the viewer's right. The man looks down; one of his hands presses a small cloth flat against the youth's chest, touching it, and his other hand supports the youth's shoulder, touching it. The youth never reclines sideways, his legs are never folded across the slab, nobody stands, no hand floating in the air. 2) A flat grey slab with cut-off corners, its underside visible from this low angle. 3) Under it ONE single squat capital: a low, flat-sided horizontal stone block (octagonal in plan, straight vertical sides, no flare), wider than it is tall, its whole face covered in one dense continuous band of low carved oak-leaf relief that wraps both column tops together as one piece. Below it the shaft: ONE single solid fused monolith of polished warm red granite, a double-lobed shape like a figure-8 in section, two rounded lobes carved together from one block, with a natural soft vertical shaded crease where the two touching lobes meet. No air gap between the lobes, never two detached cylinders, never a pitch-black cutout slit, and no sky or background visible anywhere inside the shaft. The shaft runs straight down and cleanly out of the bottom of the frame. Never two separate capitals, never a bell-shaped or flaring capital, never twin rounded capitals, no corner scrolls or volutes, no Corinthian or Ionic capital, never two separate or detached column shafts, never a black slit or gap down the shaft. No inscriptions.",
+   "prompt_sha256": "a93c5847d646a0cf1187ace2ee8dba63582f8e73e9c0e48e1f4b775a1df73893",
+   "prompt_v06_sha256": "5000e347392d59f4459a8e6eddc2ab72d908a9ae2ba23f1d157f9db430d6ac92",
+   "prompt_change": {
+    "kind": "insert (J5962 C5, exact wording)",
+    "inserted_sentence": "Image 1 controls the two figures; the capital below the slab must follow the explicit octagonal, flat-sided specification below.",
+    "inserted_immediately_before": "Build it from the top down."
+   },
+   "suffix": "The supplied schematic specifies camera framing only; image 1 specifies the figures' pose and contact. Rebuild every shape as a finished premium 3D cartoon scene in the supplied house style. Do not reproduce schematic lines, red or blue markings, circles, axes, borders, stick figures or flat diagram fills.",
+   "suffix_sha256": "1c0ad4774592ff98a9e533e0664ebb3b4b27878ba960fad3d0f8d64a92205d0f",
+   "suffix_is_verbatim_j5737": false,
+   "suffix_reference_j5737": "The supplied schematic specifies placement and contact only. Rebuild every shape as a finished premium 3D cartoon scene in the supplied house style. Do not reproduce schematic lines, red or blue markings, circles, axes, borders, stick figures or flat diagram fills.",
+   "suffix_reference_j5737_sha256": "15a9bea35fdcd02d7881ca65fb38ba2c068b40139cb7fe9c04743675facf23f6",
+   "suffix_change": {
+    "kind": "first sentence replaced (J5962 C2, exact wording); sentences 2 and 3 byte-for-byte from 15a9bea3",
+    "old_first_sentence": "The supplied schematic specifies placement and contact only.",
+    "new_first_sentence": "The supplied schematic specifies camera framing only; image 1 specifies the figures' pose and contact.",
+    "unchanged_tail": " Rebuild every shape as a finished premium 3D cartoon scene in the supplied house style. Do not reproduce schematic lines, red or blue markings, circles, axes, borders, stick figures or flat diagram fills.",
+    "unchanged_tail_sha256": "e201239914047a123e96eeab72d7e34ca37cc0102a02b16c490fd3fb8cee83b3"
+   },
+   "brief": "Stylised 3D animated historical scene, Pixar-meets-Arcane painterly lighting, no text, no letters, no numbers, no watermark, 16:9. Option B: a CLOSER shot of the SAME Ether Monument sculpture shown in image 1, now from a low angle looking up at the top of the monument against blue sky, autumn leaves on branches in the corners. Keep the sculpture exactly as image 1 shows it: the same two carved figures, the same pose, the same facing and the same proportions; only the camera moves closer and lower. Render it as a premium stylised 3D cartoon stone carving from an animated film: softly simplified rounded forms, smooth matte grey stone; not a photograph. Image 1 controls the two figures; the capital below the slab must follow the explicit octagonal, flat-sided specification below. Build it from the top down. 1) Crowning group, as in image 1, one compact pyramid shape: a bearded man in a wrapped turban and a loose robe sits on the slab facing us and holds a limp youth. On the viewer's left his thigh slopes LOW and down to the slab's front-left cut-off corner, where that knee and the robe over it rest at slab level, with open blue sky above that low thigh and his hip. On the viewer's right his robe drapes over his raised knee, the HIGHEST point of his lap, a rounded draped peak rising directly behind the youth's ribcage and hanging arm, the robe falling over the slab's right edge. A limp, nearly nude youth with short curly hair KNEELS on the slab in front of the man, between that low thigh on the viewer's left and the raised knee on the viewer's right, at the centre of the group: his knees on the slab at the centre, torso upright but sagging back against the man's chest, head tipped back toward the viewer's right, his head joined to his neck and shoulders in one continuous line, one arm hanging straight down in front of the raised knee on the viewer's right. The man looks down; one of his hands presses a small cloth flat against the youth's chest, touching it, and his other hand supports the youth's shoulder, touching it. The youth never reclines sideways, his legs are never folded across the slab, nobody stands, no hand floating in the air. 2) A flat grey slab with cut-off corners, its underside visible from this low angle. 3) Under it ONE single squat capital: a low, flat-sided horizontal stone block (octagonal in plan, straight vertical sides, no flare), wider than it is tall, its whole face covered in one dense continuous band of low carved oak-leaf relief that wraps both column tops together as one piece. Below it the shaft: ONE single solid fused monolith of polished warm red granite, a double-lobed shape like a figure-8 in section, two rounded lobes carved together from one block, with a natural soft vertical shaded crease where the two touching lobes meet. No air gap between the lobes, never two detached cylinders, never a pitch-black cutout slit, and no sky or background visible anywhere inside the shaft. The shaft runs straight down and cleanly out of the bottom of the frame. Never two separate capitals, never a bell-shaped or flaring capital, never twin rounded capitals, no corner scrolls or volutes, no Corinthian or Ionic capital, never two separate or detached column shafts, never a black slit or gap down the shaft. No inscriptions. The supplied schematic specifies camera framing only; image 1 specifies the figures' pose and contact. Rebuild every shape as a finished premium 3D cartoon scene in the supplied house style. Do not reproduce schematic lines, red or blue markings, circles, axes, borders, stick figures or flat diagram fills.",
+   "brief_sha256": "6b6274fec431a947b4d95d6b3244f1f1c59ca3e5c384414d81f3014bf4badb63",
+   "brief_v06_sha256": "cbfe3a478636b48e5c6e48f3a0fe55ded1896de5a62baa042b9048a298810770",
+   "guided_style_lock_reference": "THREE ATTACHED IMAGES. Images 1 and 2 are house-style references only: match their premium Animistry-class 3D cartoon look, rounded stylised shapes, soft finished materials and warm sunlit cinematic light. Use images 1 and 2 for look only; do not copy their objects or layout. Image 3 is NOT a style reference: it is the placement, shape and contact schematic for this shot. Follow image 3 for where each object sits, its outline shape, its proportions and which parts touch; do not take any colour, line or drawing style from image 3.",
+   "guided_style_lock_sha256": "f64f02477a120542c7bf01921ad8f593dea793aca5989baf3903fc76697ab929",
+   "guided_style_lock_sent_literally": false,
+   "continuity_lock": "THREE ATTACHED IMAGES. Image 1 is the accepted wide shot of this same monument: it is the authority for the sculpture itself, its pose, its proportions and which parts touch; this shot is a closer view of exactly that sculpture. Image 2 is a house-style reference only: match its premium Animistry-class 3D cartoon look, rounded stylised shapes, soft finished materials and warm sunlit cinematic light. Use image 2 for look only; do not copy its objects or layout. Image 3 is NOT a style reference: it is the camera-framing schematic for this shot. Follow image 3 only for the camera crop and where the top of the monument sits in the frame; do not take any colour, line, drawing style, figure shape or pose from image 3. Where image 3 and image 1 differ about the figures, follow image 1.",
+   "continuity_lock_sha256": "ca602071d87d9735df9ccaac3054ef6bb64b052a462bcbe25b732376c9960bbe",
+   "continuity_lock_substitutions": [
+    {
+     "old": "Images 1 and 2 are house-style references only: match their premium",
+     "new": "Image 1 is the accepted wide shot of this same monument: it is the authority for the sculpture itself, its pose, its proportions and which parts touch; this shot is a closer view of exactly that sculpture. Image 2 is a house-style reference only: match its premium"
+    },
+    {
+     "old": "Use images 1 and 2 for look only; do not copy their objects or layout.",
+     "new": "Use image 2 for look only; do not copy its objects or layout."
+    },
+    {
+     "old": "it is the placement, shape and contact schematic for this shot. Follow image 3 for where each object sits, its outline shape, its proportions and which parts touch; do not take any colour, line or drawing style from image 3.",
+     "new": "it is the camera-framing schematic for this shot. Follow image 3 only for the camera crop and where the top of the monument sits in the frame; do not take any colour, line, drawing style, figure shape or pose from image 3. Where image 3 and image 1 differ about the figures, follow image 1."
+    }
+   ],
+   "continuity_lock_derivation": "J5962 C1 accepted: f64f0247 with the three substitutions, each old clause found exactly once; reverse re-hashes to f64f0247 (asserted)",
+   "resolved_full_prompt": "THREE ATTACHED IMAGES. Image 1 is the accepted wide shot of this same monument: it is the authority for the sculpture itself, its pose, its proportions and which parts touch; this shot is a closer view of exactly that sculpture. Image 2 is a house-style reference only: match its premium Animistry-class 3D cartoon look, rounded stylised shapes, soft finished materials and warm sunlit cinematic light. Use image 2 for look only; do not copy its objects or layout. Image 3 is NOT a style reference: it is the camera-framing schematic for this shot. Follow image 3 only for the camera crop and where the top of the monument sits in the frame; do not take any colour, line, drawing style, figure shape or pose from image 3. Where image 3 and image 1 differ about the figures, follow image 1.\nLANDSCAPE 16:9 wide single still frame, the opening frame of a shot.\nHistory of Science locked look: premium Animistry-class 3D cartoon, finished materials, warm cinematic period light.\nStylised 3D animated historical scene, Pixar-meets-Arcane painterly lighting, no text, no letters, no numbers, no watermark, 16:9. Option B: a CLOSER shot of the SAME Ether Monument sculpture shown in image 1, now from a low angle looking up at the top of the monument against blue sky, autumn leaves on branches in the corners. Keep the sculpture exactly as image 1 shows it: the same two carved figures, the same pose, the same facing and the same proportions; only the camera moves closer and lower. Render it as a premium stylised 3D cartoon stone carving from an animated film: softly simplified rounded forms, smooth matte grey stone; not a photograph. Image 1 controls the two figures; the capital below the slab must follow the explicit octagonal, flat-sided specification below. Build it from the top down. 1) Crowning group, as in image 1, one compact pyramid shape: a bearded man in a wrapped turban and a loose robe sits on the slab facing us and holds a limp youth. On the viewer's left his thigh slopes LOW and down to the slab's front-left cut-off corner, where that knee and the robe over it rest at slab level, with open blue sky above that low thigh and his hip. On the viewer's right his robe drapes over his raised knee, the HIGHEST point of his lap, a rounded draped peak rising directly behind the youth's ribcage and hanging arm, the robe falling over the slab's right edge. A limp, nearly nude youth with short curly hair KNEELS on the slab in front of the man, between that low thigh on the viewer's left and the raised knee on the viewer's right, at the centre of the group: his knees on the slab at the centre, torso upright but sagging back against the man's chest, head tipped back toward the viewer's right, his head joined to his neck and shoulders in one continuous line, one arm hanging straight down in front of the raised knee on the viewer's right. The man looks down; one of his hands presses a small cloth flat against the youth's chest, touching it, and his other hand supports the youth's shoulder, touching it. The youth never reclines sideways, his legs are never folded across the slab, nobody stands, no hand floating in the air. 2) A flat grey slab with cut-off corners, its underside visible from this low angle. 3) Under it ONE single squat capital: a low, flat-sided horizontal stone block (octagonal in plan, straight vertical sides, no flare), wider than it is tall, its whole face covered in one dense continuous band of low carved oak-leaf relief that wraps both column tops together as one piece. Below it the shaft: ONE single solid fused monolith of polished warm red granite, a double-lobed shape like a figure-8 in section, two rounded lobes carved together from one block, with a natural soft vertical shaded crease where the two touching lobes meet. No air gap between the lobes, never two detached cylinders, never a pitch-black cutout slit, and no sky or background visible anywhere inside the shaft. The shaft runs straight down and cleanly out of the bottom of the frame. Never two separate capitals, never a bell-shaped or flaring capital, never twin rounded capitals, no corner scrolls or volutes, no Corinthian or Ionic capital, never two separate or detached column shafts, never a black slit or gap down the shaft. No inscriptions. The supplied schematic specifies camera framing only; image 1 specifies the figures' pose and contact. Rebuild every shape as a finished premium 3D cartoon scene in the supplied house style. Do not reproduce schematic lines, red or blue markings, circles, axes, borders, stick figures or flat diagram fills. Opening frame only. No readable words, numbers, letters or text anywhere.\nHARD REJECT: photoreal photo, live-action, flat 2D, letterbox bars, watermark, text, captions, signs, UI, logos, Orbit orange robot, DNA helix.",
+   "resolved_full_prompt_sha256": "4ee514e59674ee33f98f90d90f052a4e44160c533f3b14d11e71f40e8aa227ef",
+   "resolved_full_prompt_v06_sha256": "da8675fc92d1f285f84a5008da4d91122f161f9ed436863d8bb6086714ab89fc",
+   "resolved_layout": "continuity_lock \\n landscape \\n look \\n (prompt + ' ' + suffix, whitespace-collapsed) + core_tail \\n hard_reject"
+  }
+ ]
+}
