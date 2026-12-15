@@ -19,7 +19,7 @@ Reviewed: PR #1122 head `aeb224fbf34923381cce0ed69a065d6a3ad819a5` (branch `code
 **B1. The copy is not metadata-free on this Mini, so it will make AppleDouble files on the NAS.** (`sweep_v02.py:64-76`, `sweep_v02.py:114-120`, `REVIEW.md` "Repair" paragraph 2, "Precise proposed amendment")
 
 Evidence, from read-only or `/tmp` checks on the Mini (cleaned up afterwards):
-- `/Volumes/data` is mounted as **NFS** (`192.168.1.119:/volume1/data on /Volumes/data (nfs)`). The Mini's NFS client stores extended attributes as `._` AppleDouble files.
+- The NAS share is mounted on the Mini over **NFS** (`mount` reports the NAS data volume with type `nfs`). The Mini's NFS client stores extended attributes as `._` AppleDouble files.
 - `/usr/bin/rsync` is **openrsync** (protocol 29). `COPYFILE_DISABLE=1 COPY_EXTENDED_ATTRIBUTES_DISABLE=1 rsync -rl --ignore-existing -- src/ dst/` (the PR's exact command) produced a destination file carrying **`com.apple.provenance`**. macOS attaches this attribute to files written by this process tree; it is not copied from the source, so `-rl` and the env vars cannot stop it.
 - A plain Python `open(...,'w')` write also produced `com.apple.provenance`. The kernel's own `SHA256SUMS.txt` write (`open(sums_path,'xb')`, line 117) is a write of that kind.
 - The accepted J5926 record already shows this: `J5926/state.json` records `._SHA256SUMS.txt` on the NAS ("first verify treated ._SHA256SUMS.txt as a diff"). The J5926 REVIEW records 12,919–13,056 AppleDouble entries per root, which is about one for every entry. The old helper used `rsync -a`, which on openrsync does not copy xattrs either, so its sidecars did not come from copying xattrs.
