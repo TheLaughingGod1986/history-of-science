@@ -1,0 +1,30 @@
+--- ../J6158_S1_v02/still_driver.py	2026-12-16 18:39:58
++++ still_driver.py	2026-12-16 18:39:58
+@@ -349,10 +349,24 @@
+         if dest.exists(): raise SystemExit(f'STOP: output exists without receipt {dest}')
+         if os.path.lexists(quarantine_path(dest)): raise SystemExit(f'STOP: quarantined output exists {quarantine_path(dest)}; Chief review, no retry')
+         prompt = prompt_for(d)
+-        base.immutable_bytes(attempt, (json.dumps(dict(at=now(), row_id=d['row_id'], prompt=prompt,
++        # J6158-S1 PROPOSED v02 (disabled; Chief review): first predecessor check under the held shared writer lock,
++        # BEFORE this scope's attempt record exists. Any mismatch raises PredecessorMismatch (SystemExit): nothing
++        # written, no retry. No overrides: the real J6115 pins and the real successor EVID/OUT are checked.
++        import predecessor_check
++        with base.SharedFlowAccounting() as acc0:
++            pred0 = predecessor_check.verify(acc0.snapshot())
++        attempt_bytes = (json.dumps(dict(at=now(), row_id=d['row_id'], prompt=prompt,
+             prompt_sha256=hashlib.sha256(prompt.encode()).hexdigest(), brief_sha256=d['brief_sha256'],
+-            style_refs=refs, anchor_file=d['anchor_file'], anchor_sha256=d['anchor_sha256'], dest=str(dest))) + '\n').encode())
+-        with base.SharedFlowAccounting() as acc, sync_playwright() as pw:
++            style_refs=refs, anchor_file=d['anchor_file'], anchor_sha256=d['anchor_sha256'], dest=str(dest))) + '\n').encode()
++        base.immutable_bytes(attempt, attempt_bytes)
++        attempt_id = dict(name=attempt.name, sha256=hashlib.sha256(attempt_bytes).hexdigest())
++        # J6158-S1 PROPOSED v02: second check in the reviewed successor_attempt mode at the REAL successor EVID (exactly
++        # this no-clobber attempt, these bytes, nothing else). checked() is entered after the writer lock and BEFORE
++        # sync_playwright, all in one `with`, so the same held lock covers the check, browser connection, attachments
++        # and Create, and a mismatch stops before any browser is started.
++        with base.SharedFlowAccounting() as acc, predecessor_check.checked(acc, successor_attempt=attempt_id) as pred, \
++                sync_playwright() as pw:
++            base.immutable_bytes(EVID / f'{t}.predecessor_check.json', (json.dumps(dict(before_attempt=pred0, under_lock=pred)) + '\n').encode())
+             browser = pw.chromium.connect_over_cdp(os.environ.get('ORBIT_FLOW_CDP', 'http://127.0.0.1:9222'))
+             page = base.open_flow_page(browser, flow.FLOW_HOME, lambda c, u: c.goto(u, wait_until='domcontentloaded', timeout=120_000))
+             import attrib
