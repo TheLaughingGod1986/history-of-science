@@ -1,0 +1,13 @@
+check_all.sh in fresh worktree at origin/main bfa5dd05 + jobs/reviews/J6140, 2026-12-16T09:32:24Z: exit 0 (07_Content-Ops/node_modules temporarily symlinked from the shared checkout; first run without it failed only contract tests/package-lint on missing modules, as in J6127)
+-- durable desk handoffs: PASS
+-- email ratchet: PASS
+-- no media: PASS
+-- status board in sync: PASS
+-- ElevenLabs guard tests: PASS
+-- vo_check word tests: PASS
+-- vo_endpoint tests: PASS
+-- atempo check tests: PASS
+-- voice speed (atempo <= 1.06): PASS
+-- contract tests: PASS
+-- package-lint: PASS
+ALL CHECKS PASS

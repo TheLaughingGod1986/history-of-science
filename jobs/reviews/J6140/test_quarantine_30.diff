@@ -1,0 +1,41 @@
+--- ../J6127/test_quarantine_30.py	2026-12-16 09:29:25
++++ test_quarantine_30.py	2026-12-16 09:29:52
+@@ -1,3 +1,4 @@
++# J6140 copy (HERE=J6140, actual v03 module). Only change: module name j6140 and the marked J6140 adaptation.
+ # J6127 copy of accepted J6009 30-test quarantine suite run against the actual corrected J6127/still_driver.py (HERE=J6127). Row-specific edits are marked "J6127 row adaptation".
+ """J6009 offline tests: the 11 J5972 tests (adapted to the v09 driver) plus post-Create quarantine fault injection.
+ No Playwright, browser, uploads, Creates, credits or NAS writes."""
+@@ -6,7 +7,7 @@
+ from types import SimpleNamespace
+ from unittest.mock import Mock, patch
+ HERE=Path(__file__).resolve().parent
+-spec=importlib.util.spec_from_file_location('j6127',HERE/'still_driver.py')
++spec=importlib.util.spec_from_file_location('j6140',HERE/'still_driver.py')
+ D=importlib.util.module_from_spec(spec); spec.loader.exec_module(D)
+ from PIL import Image
+ 
+@@ -284,7 +285,23 @@
+ 
+     def test_shared_inputs_unchanged(self):
+         # J6127 row adaptation: attrib.py unchanged from J5972; manifest is the frozen J6075 P3:08b v07 copy.
+-        self.assertEqual(D.sha(HERE/'attrib.py'),D.sha(HERE.parent/'J5972/attrib.py'))
++        # J6140 adaptation (J6132 Option A, J6140 brief): attrib.py is no longer byte-identical to J5972. Instead every
++        # J5972 definition except snapshot is AST-identical, snapshot differs ONLY by one appended restore_top(page) call
++        # before its return, and the only new definitions are RESTORE_JS, HEADER_JS, HEADER_WAIT_MS and restore_top.
++        import ast as _a
++        def defs(path):
++            out={}
++            for n in _a.parse(Path(path).read_text()).body:
++                if isinstance(n,(_a.FunctionDef,_a.ClassDef)): out[n.name]=n
++                elif isinstance(n,_a.Assign): out[n.targets[0].id]=n
++            return out
++        old,new=defs(HERE.parent/'J5972/attrib.py'),defs(HERE/'attrib.py')
++        self.assertEqual(set(new)-set(old),{'RESTORE_JS','HEADER_JS','HEADER_WAIT_MS','restore_top'}); self.assertEqual(set(old)-set(new),set())
++        for k in old:
++            if k!='snapshot': self.assertEqual(_a.dump(old[k]),_a.dump(new[k]),k)
++        snap=new['snapshot']; extra=snap.body[-2]
++        self.assertEqual(_a.unparse(extra),'restore_top(page)')
++        snap.body=snap.body[:-2]+snap.body[-1:]; self.assertEqual(_a.dump(old['snapshot']),_a.dump(snap))
+         self.assertEqual(D.MANIFEST,(HERE/'PROMPTS_v07.json').resolve())
+         self.assertEqual(D.sha(D.MANIFEST),D.MANIFEST_FILE_SHA)
+         self.assertEqual(D.MANIFEST_FILE_SHA,'fd9af16a4077ec65bb2829694511b8bbf9ccee3c139128e01ef2c2a6631777b1')
