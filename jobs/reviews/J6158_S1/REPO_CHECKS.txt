@@ -1,0 +1,13 @@
+Full HOS check_all.sh on worktree at origin/main 8efc20ec + this directory (exit 0). Node deps: git-ignored symlink to the shared checkout's installed 07_Content-Ops/node_modules (removed before commit); temporary npm cache. No check or assertion changed.
+-- durable desk handoffs: PASS
+-- email ratchet: PASS
+-- no media: PASS
+-- status board in sync: PASS
+-- ElevenLabs guard tests: PASS
+-- vo_check word tests: PASS
+-- vo_endpoint tests: PASS
+-- atempo check tests: PASS
+-- voice speed (atempo <= 1.06): PASS
+-- contract tests: PASS
+-- package-lint: PASS
+ALL CHECKS PASS

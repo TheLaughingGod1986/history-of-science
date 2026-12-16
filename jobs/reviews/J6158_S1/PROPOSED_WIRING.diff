@@ -1,0 +1,23 @@
+--- still_driver.py	2026-12-16 16:33:12
++++ PROPOSED/still_driver.py	2026-12-16 16:35:39
+@@ -349,10 +349,20 @@
+         if dest.exists(): raise SystemExit(f'STOP: output exists without receipt {dest}')
+         if os.path.lexists(quarantine_path(dest)): raise SystemExit(f'STOP: quarantined output exists {quarantine_path(dest)}; Chief review, no retry')
+         prompt = prompt_for(d)
++        # J6158-S1 PROPOSED (disabled; Chief review): predecessor check under the held shared writer lock, BEFORE this
++        # scope's attempt record exists. Any mismatch raises PredecessorMismatch (SystemExit): nothing written, no retry.
++        import predecessor_check
++        with base.SharedFlowAccounting() as acc0:
++            pred0 = predecessor_check.verify(acc0.snapshot())
+         base.immutable_bytes(attempt, (json.dumps(dict(at=now(), row_id=d['row_id'], prompt=prompt,
+             prompt_sha256=hashlib.sha256(prompt.encode()).hexdigest(), brief_sha256=d['brief_sha256'],
+             style_refs=refs, anchor_file=d['anchor_file'], anchor_sha256=d['anchor_sha256'], dest=str(dest))) + '\n').encode())
+         with base.SharedFlowAccounting() as acc, sync_playwright() as pw:
++            # J6158-S1 PROPOSED: re-run under the SAME lock that covers preupload/attachments/Create, before any browser
++            # connection. The successor's own fresh attempt record is the only allowed new successor evidence here.
++            pred = predecessor_check.verify(acc.snapshot(), s1_evid=Path('/nonexistent-successor-evidence-ok'))
++            if sorted(os.listdir(EVID)) != [attempt.name]: raise SystemExit(f'STOP: successor evidence not fresh {sorted(os.listdir(EVID))}')
++            base.immutable_bytes(EVID / f'{t}.predecessor_check.json', (json.dumps(dict(before_attempt=pred0, under_lock=pred)) + '\n').encode())
+             browser = pw.chromium.connect_over_cdp(os.environ.get('ORBIT_FLOW_CDP', 'http://127.0.0.1:9222'))
+             page = base.open_flow_page(browser, flow.FLOW_HOME, lambda c, u: c.goto(u, wait_until='domcontentloaded', timeout=120_000))
+             import attrib

@@ -1,0 +1,33 @@
+--- ../J6140/test_quarantine_30.py	2026-12-16 16:33:03
++++ test_quarantine_30.py	2026-12-16 16:33:40
+@@ -1,3 +1,4 @@
++# J6158-S1 copy (HERE=J6158_S1, actual v04 successor module). Changes: module name j6158_s1 and lines marked "J6158-S1 binding adaptation".
+ # J6140 copy (HERE=J6140, actual v03 module). Only change: module name j6140 and the marked J6140 adaptation.
+ # J6127 copy of accepted J6009 30-test quarantine suite run against the actual corrected J6127/still_driver.py (HERE=J6127). Row-specific edits are marked "J6127 row adaptation".
+ """J6009 offline tests: the 11 J5972 tests (adapted to the v09 driver) plus post-Create quarantine fault injection.
+@@ -7,7 +8,7 @@
+ from types import SimpleNamespace
+ from unittest.mock import Mock, patch
+ HERE=Path(__file__).resolve().parent
+-spec=importlib.util.spec_from_file_location('j6140',HERE/'still_driver.py')
++spec=importlib.util.spec_from_file_location('j6158_s1',HERE/'still_driver.py')
+ D=importlib.util.module_from_spec(spec); spec.loader.exec_module(D)
+ from PIL import Image
+ 
+@@ -281,7 +282,7 @@
+                 setup.assert_not_called(); pcg.assert_not_called()
+         src=(HERE/'still_driver.py').read_text()
+         self.assertEqual(src.count('LIVE_AUTHORIZED = False'),1); self.assertNotIn('LIVE_AUTHORIZED = True',src)
+-        self.assertIn("reservation='none:J6115-zero-credit-still'",src); self.assertIn("MAX_TOTAL_CREDITS = 0",src)
++        self.assertIn("reservation='none:J6158-S1-zero-credit-still'",src); self.assertIn("MAX_TOTAL_CREDITS = 0",src)  # J6158-S1 binding adaptation (was none:J6115-zero-credit-still)
+ 
+     def test_shared_inputs_unchanged(self):
+         # J6127 row adaptation: attrib.py unchanged from J5972; manifest is the frozen J6075 P3:08b v07 copy.
+@@ -296,6 +297,7 @@
+                 elif isinstance(n,_a.Assign): out[n.targets[0].id]=n
+             return out
+         old,new=defs(HERE.parent/'J5972/attrib.py'),defs(HERE/'attrib.py')
++        self.assertEqual(D.sha(HERE/'attrib.py'),'4c9903d745ba146d3ff3e35476cd33775600c1087daf35cf2ce8d205e2b7f861')  # J6158-S1: helper byte-identical to J6140
+         self.assertEqual(set(new)-set(old),{'RESTORE_JS','HEADER_JS','HEADER_WAIT_MS','restore_top'}); self.assertEqual(set(old)-set(new),set())
+         for k in old:
+             if k!='snapshot': self.assertEqual(_a.dump(old[k]),_a.dump(new[k]),k)
