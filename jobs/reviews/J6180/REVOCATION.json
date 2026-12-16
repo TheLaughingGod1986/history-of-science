@@ -1,0 +1,15 @@
+{
+  "decision": "J6203",
+  "status": "REVOKED_NO_REPLACEMENT",
+  "execution_authorized": false,
+  "revoked_armed_driver_sha256": "a470244a1eeeca909b75420512ab2e4fffe7bfcc34c5719895216977e95c4713",
+  "supersedes_execution_authority_of": [
+    "J6180/DECISION.md",
+    "J6180/BINDING.json",
+    "J6180/ARM_ONLY.diff"
+  ],
+  "preserve_historical_files": true,
+  "J6195": "held",
+  "v04": "FIX; not accepted; no rebind",
+  "replacement_armed_driver_sha256": null
+}
