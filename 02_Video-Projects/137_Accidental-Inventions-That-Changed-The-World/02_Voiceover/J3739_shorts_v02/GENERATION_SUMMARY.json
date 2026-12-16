@@ -1,0 +1,66 @@
+[
+  {
+    "stem": "hos137_s01_v02",
+    "duration_s": 24.32,
+    "tts_chars": 299,
+    "scribe_match_pct": 83.33,
+    "settings_sent": {
+      "stability": 0.34,
+      "similarity_boost": 0.78,
+      "style": 0.42,
+      "speed": 1.04,
+      "use_speaker_boost": true
+    },
+    "settings_applied": {
+      "stability": 0.5
+    }
+  },
+  {
+    "stem": "hos137_s01_v03",
+    "duration_s": 25.12,
+    "tts_chars": 299,
+    "scribe_match_pct": 83.33,
+    "settings_sent": {
+      "stability": 0.34,
+      "similarity_boost": 0.78,
+      "style": 0.42,
+      "speed": 1.04,
+      "use_speaker_boost": true
+    },
+    "settings_applied": {
+      "stability": 0.5
+    }
+  },
+  {
+    "stem": "hos137_s02_v02",
+    "duration_s": 23.52,
+    "tts_chars": 279,
+    "scribe_match_pct": 90.48,
+    "settings_sent": {
+      "stability": 0.34,
+      "similarity_boost": 0.78,
+      "style": 0.42,
+      "speed": 1.04,
+      "use_speaker_boost": true
+    },
+    "settings_applied": {
+      "stability": 0.5
+    }
+  },
+  {
+    "stem": "hos137_s02_v03",
+    "duration_s": 22.08,
+    "tts_chars": 279,
+    "scribe_match_pct": 90.48,
+    "settings_sent": {
+      "stability": 0.34,
+      "similarity_boost": 0.78,
+      "style": 0.42,
+      "speed": 1.04,
+      "use_speaker_boost": true
+    },
+    "settings_applied": {
+      "stability": 0.5
+    }
+  }
+]

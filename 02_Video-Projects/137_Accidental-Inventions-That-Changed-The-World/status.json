@@ -51,13 +51,13 @@
       "note": "LOCKED by Acting Chief (gemini, J3687 KEEP, 2026-11-25; HOS PR #775 merged b4622600): 10_Shorts/SHORTS_SCRIPTS_v02.md (sha256 62ff7c99..., S01 42w/48c Sat 26 Dec & S02 42w/54c Fri 25 Dec = 17.2s inside Ben 19 Nov 16-19s rules, ~150 wpm per row, <=4w synced overlays 1.8 MS PULSE / 1974 CHOIR BOOKMARK clear of 0-2s & 9-14s, R7 loop-safe, 0 collisions)"
     },
     "shorts_vo": {
-      "state": "doing",
+      "state": "blocked",
       "due": "2026-12-08",
       "owner": "Codex",
-      "waiting": "J3739 retakes (max two each, locked words) to 16-19 s, then J6033 independent listen and Chief Shorts VO PASS",
+      "waiting": "J3739 retake cap exhausted; independent Chief decision on locked words required",
       "since": "2026-12-11T23:50",
       "underway": false,
-      "note": "J6027 Chief ruling: S01 22.56 s and S02 21.92 s fail the 16-19 s desk rule; retake, §4 trim and atempo <= 1.06; fallback pause-tighten to no less than 0.30 s for these two only."
+      "note": "J6027 bounded retakes complete 16 Dec: S01 v02 24.32s / v03 25.12s; S02 v02 23.52s / v03 22.08s. Best original takes after permitted pause trimming and atempo 1.06: S01 20.383313s, S02 19.136313s. Both FAIL 16–19s; originals preserved; no Shorts VO PASS. Evidence 02_Voiceover/J3739_shorts_v02/."
     },
     "picture": {
       "state": "todo",
@@ -91,5 +91,5 @@
     }
   },
   "claims": [],
-  "next": "J3739 needs audio-capable review of flagged sentences and both Shorts retaken inside 16–19s. No VO PASS or picture spend."
+  "next": "Independent non-producer Chief must decide the HOS 137 Shorts script/length repair after the J6027 retake cap was exhausted; do not spend more voice credit. Long conditional KEEP and J6032 checker-repair evidence remain separate (PR #1136)."
 }
