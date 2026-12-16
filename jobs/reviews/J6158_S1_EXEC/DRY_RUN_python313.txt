@@ -1,0 +1,4 @@
+Traceback (most recent call last):
+  File "/private/tmp/hos-J6195/jobs/reviews/J6158_S1_EXEC/still_driver.py", line 8, in <module>
+    from PIL import Image
+ModuleNotFoundError: No module named 'PIL'

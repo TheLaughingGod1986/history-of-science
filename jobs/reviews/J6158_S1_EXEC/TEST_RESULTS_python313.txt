@@ -1,0 +1,100 @@
+test_predecessor_11 (unittest.loader._FailedTest.test_predecessor_11) ... ERROR
+test_predecessor_check (unittest.loader._FailedTest.test_predecessor_check) ... ERROR
+test_quarantine_30 (unittest.loader._FailedTest.test_quarantine_30) ... ERROR
+test_row_negative (unittest.loader._FailedTest.test_row_negative) ... ERROR
+test_scroll_restore (unittest.loader._FailedTest.test_scroll_restore) ... ERROR
+
+======================================================================
+ERROR: test_predecessor_11 (unittest.loader._FailedTest.test_predecessor_11)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_predecessor_11
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/loader.py", line 396, in _find_test_path
+    module = self._get_module_from_name(name)
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/loader.py", line 339, in _get_module_from_name
+    __import__(name)
+    ~~~~~~~~~~^^^^^^
+  File "/private/tmp/hos-J6195/jobs/reviews/J6158_S1_EXEC/test_predecessor_11.py", line 11, in <module>
+    D=importlib.util.module_from_spec(spec); spec.loader.exec_module(D)
+                                             ~~~~~~~~~~~~~~~~~~~~~~~^^^
+  File "/private/tmp/hos-J6195/jobs/reviews/J6158_S1_EXEC/still_driver.py", line 8, in <module>
+    from PIL import Image
+ModuleNotFoundError: No module named 'PIL'
+
+
+======================================================================
+ERROR: test_predecessor_check (unittest.loader._FailedTest.test_predecessor_check)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_predecessor_check
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/loader.py", line 396, in _find_test_path
+    module = self._get_module_from_name(name)
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/loader.py", line 339, in _get_module_from_name
+    __import__(name)
+    ~~~~~~~~~~^^^^^^
+  File "/private/tmp/hos-J6195/jobs/reviews/J6158_S1_EXEC/test_predecessor_check.py", line 7, in <module>
+    D = importlib.util.module_from_spec(spec); spec.loader.exec_module(D)
+                                               ~~~~~~~~~~~~~~~~~~~~~~~^^^
+  File "/private/tmp/hos-J6195/jobs/reviews/J6158_S1_EXEC/still_driver.py", line 8, in <module>
+    from PIL import Image
+ModuleNotFoundError: No module named 'PIL'
+
+
+======================================================================
+ERROR: test_quarantine_30 (unittest.loader._FailedTest.test_quarantine_30)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_quarantine_30
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/loader.py", line 396, in _find_test_path
+    module = self._get_module_from_name(name)
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/loader.py", line 339, in _get_module_from_name
+    __import__(name)
+    ~~~~~~~~~~^^^^^^
+  File "/private/tmp/hos-J6195/jobs/reviews/J6158_S1_EXEC/test_quarantine_30.py", line 12, in <module>
+    D=importlib.util.module_from_spec(spec); spec.loader.exec_module(D)
+                                             ~~~~~~~~~~~~~~~~~~~~~~~^^^
+  File "/private/tmp/hos-J6195/jobs/reviews/J6158_S1_EXEC/still_driver.py", line 8, in <module>
+    from PIL import Image
+ModuleNotFoundError: No module named 'PIL'
+
+
+======================================================================
+ERROR: test_row_negative (unittest.loader._FailedTest.test_row_negative)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_row_negative
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/loader.py", line 396, in _find_test_path
+    module = self._get_module_from_name(name)
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/loader.py", line 339, in _get_module_from_name
+    __import__(name)
+    ~~~~~~~~~~^^^^^^
+  File "/private/tmp/hos-J6195/jobs/reviews/J6158_S1_EXEC/test_row_negative.py", line 11, in <module>
+    D=importlib.util.module_from_spec(spec); spec.loader.exec_module(D)
+                                             ~~~~~~~~~~~~~~~~~~~~~~~^^^
+  File "/private/tmp/hos-J6195/jobs/reviews/J6158_S1_EXEC/still_driver.py", line 8, in <module>
+    from PIL import Image
+ModuleNotFoundError: No module named 'PIL'
+
+
+======================================================================
+ERROR: test_scroll_restore (unittest.loader._FailedTest.test_scroll_restore)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_scroll_restore
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/loader.py", line 396, in _find_test_path
+    module = self._get_module_from_name(name)
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/loader.py", line 339, in _get_module_from_name
+    __import__(name)
+    ~~~~~~~~~~^^^^^^
+  File "/private/tmp/hos-J6195/jobs/reviews/J6158_S1_EXEC/test_scroll_restore.py", line 10, in <module>
+    D = importlib.util.module_from_spec(spec); spec.loader.exec_module(D)
+                                               ~~~~~~~~~~~~~~~~~~~~~~~^^^
+  File "/private/tmp/hos-J6195/jobs/reviews/J6158_S1_EXEC/still_driver.py", line 8, in <module>
+    from PIL import Image
+ModuleNotFoundError: No module named 'PIL'
+
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.000s
+
+FAILED (errors=5)
