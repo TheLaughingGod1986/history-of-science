@@ -8,7 +8,7 @@ Gemini (`gemini`), specialist worker on the Mac mini executing the bounded succe
 
 All 25 source files (`orbit-with-ben/05_Analytics/ai_spend/ledger.jsonl`, `~/_desk/state/flow/shared/account.jsonl`, runner ledgers for `hos013-pass1`, `hos013-retake1`, `hos013-retake2`, and all 20 receipt/audit/intent/clicked files for `hos013-j4861-retake8`) were preserved byte-for-byte in `~/_desk/J6191/private/sources/` (mode 700) and hashed (`CROSS_CHECK.json` → `preserved_source_hashes`).
 
-- **Canonical `ai_spend` ledger:** 317,146 bytes, sha256 `10599d56d7f57ef08dc8009887353d375a513e5bf4a6c274d0496754272578f2`, 1,382 rows total.
+- **Canonical `ai_spend` ledger:** 317,146 bytes, sha256 `10599d56d7f57ef052d0868a2e93575b2a0662589041db8afd2ce10266edf441`, 1,382 rows total.
 - **81 positive charged takes (7,720 credits):** **81/81 matched 1-to-1** to `pool="flow"`, `kind="spend"`, `film="HOS:013"`, `id="flow:spend:<charge_id>"`, with exact amount match across shared ledger, `ai_spend`, and posted provider balance delta (`before - after` / `provider_debit`). Zero missing exports, zero duplicates, zero amount mismatches, zero alias collisions outside the 8 scopes.
 - **Balance readings distinguished from spends:** 82 `kind="record"` (`id="flow:read:<charge_id>"`) balance readings match the exact pre-take balance (`before` / `before_ui` / `4990`) and are kept distinct from spend totals.
 - **Zero-amount `SESSION_BLOCKED` exception excluded from positive totals:** `HOS:013:P05:08a_wallace_opens_origin:t1` (`HOS013_PASS1`, shared amount `0`, `SESSION_BLOCKED`) has paired `ai_spend` entries `flow:spend:...` (`+100`) and `flow:reversal:...` (`-100`) netting to `0`, kept out of the 81 positive takes / 7,720-credit sum.

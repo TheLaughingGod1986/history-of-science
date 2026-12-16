@@ -1,0 +1,26 @@
+{
+  "sha256": "c245e1aedd5fb28273fb80deb0f4d44086ac61ee2a3a9b79bf0b9239bfb2597a",
+  "bytes": 220130,
+  "events": 801,
+  "prefix_sha256": "bd63b3880c44aed0d2bf064b78a0ee88534d30660eb9a328b86698193e7b6dae",
+  "prefix_events": 793,
+  "tail_ok": true,
+  "charges_before": 207,
+  "charges_after": 207,
+  "charges_unchanged": true,
+  "res_caps_film_unchanged": true,
+  "res_after_active": [],
+  "pending": false,
+  "unposted": 0,
+  "liability": 0,
+  "positive": 81,
+  "positive_sum": 7720,
+  "ai_spend_sha256": "10599d56d7f57ef052d0868a2e93575b2a0662589041db8afd2ce10266edf441",
+  "xcheck": {
+    "missing": [],
+    "dup": [],
+    "mismatch": []
+  },
+  "balance_reads_inscope": 82,
+  "predecessor_ok": true
+}
