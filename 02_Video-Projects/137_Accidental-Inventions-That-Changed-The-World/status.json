@@ -47,17 +47,17 @@
       "state": "done",
       "due": "2026-12-09",
       "owner": "Chief",
-      "since": "2026-11-25",
-      "note": "LOCKED by Acting Chief (gemini, J3687 KEEP, 2026-11-25; HOS PR #775 merged b4622600): 10_Shorts/SHORTS_SCRIPTS_v02.md (sha256 62ff7c99..., S01 42w/48c Sat 26 Dec & S02 42w/54c Fri 25 Dec = 17.2s inside Ben 19 Nov 16-19s rules, ~150 wpm per row, <=4w synced overlays 1.8 MS PULSE / 1974 CHOIR BOOKMARK clear of 0-2s & 9-14s, R7 loop-safe, 0 collisions)"
+      "since": "2026-12-16T20:10",
+      "note": "LOCKED v03 by Claude, independent Chief (J6183, 16 Dec 2026): 10_Shorts/SHORTS_SCRIPTS_v03.md (sha256 885e4b0658dbfd95...), from PR #1163 proposal with one S02 amendment (Spencer restored, April removed). S01 229 chars/54 syll, S02 219 chars/52 syll. v02 (62ff7c99...) kept as history. Ruling and VO commission: 02_Voiceover/CHIEF_SHORTS_V03_LOCK_J6183.md."
     },
     "shorts_vo": {
-      "state": "blocked",
+      "state": "todo",
       "due": "2026-12-08",
       "owner": "Codex",
-      "waiting": "J3739 retake cap exhausted; independent Chief decision on locked words required",
-      "since": "2026-12-11T23:50",
+      "waiting": "J3739 v03 takes (max 2 per Short, 896 submitted chars), then repaired vo_check, J6033 Gemini listen, independent Chief Shorts VO PASS",
+      "since": "2026-12-16T20:10",
       "underway": false,
-      "note": "J6027 bounded retakes complete 16 Dec: S01 v02 24.32s / v03 25.12s; S02 v02 23.52s / v03 22.08s. Best original takes after permitted pause trimming and atempo 1.06: S01 20.383313s, S02 19.136313s. Both FAIL 16–19s; originals preserved; no Shorts VO PASS. Evidence 02_Voiceover/J3739_shorts_v02/."
+      "note": "J6183 commission: exact v03 strings, no tags; bounded over-19 s fallback (pauses >=0.30 s, atempo <=1.06) applies; take 16.0-18.6 s and total cut 16.4-19.0 s measured. v02 takes and fallbacks kept (S01 20.383313s, S02 19.136313s FAIL)."
     },
     "picture": {
       "state": "todo",
