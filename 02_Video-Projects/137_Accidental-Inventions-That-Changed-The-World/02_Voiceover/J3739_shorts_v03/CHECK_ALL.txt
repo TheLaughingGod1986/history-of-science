@@ -1,0 +1,200 @@
+
+== durable desk handoffs
+..............................
+----------------------------------------------------------------------
+Ran 30 tests in 0.081s
+
+OK
+No new messages for Codex.
+
+=== /Volumes/MiniWork/scratch/tmp2iucicfj/inbox/6_031_edit.md
+<!-- hos-desk v1 from=claude to=codex film=031 stage=edit status=task -->
+Decide the handoff
+decision=refresh code=j2324-safe-role-routing pid=100 sha256=78355ee783e8441fb40e7167e56b1fd2def952c7aae8cd4cf818e04d39e2acf2
+{"old_pid": 100, "pid": 101, "code": "j2324-safe-role-routing", "sha256": "78355ee783e8441fb40e7167e56b1fd2def952c7aae8cd4cf818e04d39e2acf2", "confirmed_at": "2026-12-16T19:57:36.181690+00:00"}
+decision=refresh code=j2324-safe-role-routing pid=100 sha256=78355ee783e8441fb40e7167e56b1fd2def952c7aae8cd4cf818e04d39e2acf2
+decision=refresh code=j2324-safe-role-routing pid=100 sha256=78355ee783e8441fb40e7167e56b1fd2def952c7aae8cd4cf818e04d39e2acf2
+
+=== /Volumes/MiniWork/scratch/tmpay_yd3hw/inbox/4_031_edit.md
+<!-- hos-desk v1 from=claude to=chief,codex film=031 stage=edit status=task -->
+Decide the handoff
+
+=== /Volumes/MiniWork/scratch/tmpay_yd3hw/inbox/4_031_edit.md
+<!-- hos-desk v1 from=claude to=chief,codex film=031 stage=edit status=task -->
+Decide the handoff
+No new chief-role messages for grok.
+Handed 4 from codex back to grok
+No new messages for Grok.
+
+=== /Volumes/MiniWork/scratch/tmpay_yd3hw/inbox/4_031_edit.md
+<!-- hos-desk v1 from=claude to=chief,codex film=031 stage=edit status=task -->
+Decide the handoff
+Acknowledged 4 with outcome 9
+No new chief-role messages for grok.
+No new messages for Grok.
+No new messages for Gemini.
+
+=== /Volumes/MiniWork/scratch/tmpzg1xh7i0/inbox/5_031_edit.md
+<!-- hos-desk v1 from=claude to=gemini film=031 stage=edit status=task -->
+Decide the handoff
+agent exited <MagicMock name='run_agent()' id='4435220128'>; message left in /Volumes/MiniWork/scratch/tmpzg1xh7i0/inbox/5_031_edit.md
+HOS desk watcher j2324-safe-role-routing pid=40149 sha256=78355ee783e8441fb40e7167e56b1fd2def952c7aae8cd4cf818e04d39e2acf2
+
+=== /Volumes/MiniWork/scratch/tmpd1rcju8o/inbox/10_031_vo.md
+<!-- hos-desk v1 from=claude to=codex film=031 stage=vo status=task -->
+Check recording
+agent exited 2; message left in /Volumes/MiniWork/scratch/tmpd1rcju8o/inbox/10_031_vo.md
+
+=== /Volumes/MiniWork/scratch/tmpd1rcju8o/inbox/10_031_vo.md
+<!-- hos-desk v1 from=claude to=codex film=031 stage=vo status=task -->
+Check recording
+agent exited 2; message left in /Volumes/MiniWork/scratch/tmpd1rcju8o/inbox/10_031_vo.md
+No new messages for Codex.
+https://github.com/owner/repo/issues/694#issuecomment-1
+
+=== /Volumes/MiniWork/scratch/tmpoldnrck5/inbox/6_031_edit.md
+<!-- hos-desk v1 from=claude to=chief film=031 stage=edit status=task -->
+Decide the handoff
+
+=== /Volumes/MiniWork/scratch/tmpoldnrck5/inbox/6_031_edit.md
+<!-- hos-desk v1 from=claude to=chief film=031 stage=edit status=task -->
+Decide the handoff
+No new messages for Grok.
+No new messages for Grok.
+-- durable desk handoffs: PASS
+
+== email ratchet
+........
+----------------------------------------------------------------------
+Ran 8 tests in 1.897s
+
+OK
+-- email ratchet: PASS
+
+== no media
+-- no media: PASS
+
+== status board in sync
+status files: 137/shorts_vo: status must be one of ['blocked', 'doing', 'done', 'skip', 'todo']
+-- status board in sync: FAIL
+
+== ElevenLabs guard tests
+...........
+----------------------------------------------------------------------
+Ran 11 tests in 0.044s
+
+OK
+-- ElevenLabs guard tests: PASS
+
+== vo_check word tests
+..........
+----------------------------------------------------------------------
+Ran 10 tests in 0.003s
+
+OK
+-- vo_check word tests: PASS
+
+== vo_endpoint tests
+...............
+----------------------------------------------------------------------
+Ran 15 tests in 0.451s
+
+OK
+-- vo_endpoint tests: PASS
+
+== atempo check tests
+.........
+----------------------------------------------------------------------
+Ran 9 tests in 0.000s
+
+OK
+-- atempo check tests: PASS
+
+== voice speed (atempo <= 1.06)
+KNOWN  02_Video-Projects/001_How-Did-We-Discover-Germs/10_Shorts/SHORT_s07_semmelweis_hands_v01.json: atempo (1.07)  [built, never uploaded: rebuild at <=1.06 before any upload]
+KNOWN  02_Video-Projects/001_How-Did-We-Discover-Germs/10_Shorts/SHORT_s09_lister_antiseptic_v01.json: atempo (1.1)  [built, never uploaded: rebuild at <=1.06 before any upload]
+KNOWN  02_Video-Projects/001_How-Did-We-Discover-Germs/10_Shorts/SHORT_s11_curved_flask_v01.json: atempo (1.12)  [superseded by v07 (-3L6HzJ_d_4, public 27 Oct)]
+KNOWN  02_Video-Projects/001_How-Did-We-Discover-Germs/10_Shorts/SHORT_s11_curved_flask_v02.json: atempo (1.12)  [was 1-BZaFIMwYU, now private and unscheduled; v07 aired instead]
+KNOWN  02_Video-Projects/001_How-Did-We-Discover-Germs/10_Shorts/_build_short_s07_semmelweis_hands_v01.py: line 146 ATEMPO = 1.07 (1.07)  [built, never uploaded: rebuild at <=1.06 before any upload]
+KNOWN  02_Video-Projects/001_How-Did-We-Discover-Germs/10_Shorts/_build_short_s09_lister_antiseptic_v01.py: line 142 ATEMPO = 1.10 (1.1)  [built, never uploaded: rebuild at <=1.06 before any upload]
+KNOWN  02_Video-Projects/001_How-Did-We-Discover-Germs/10_Shorts/_build_short_s11_curved_flask_v01.py: line 109 ATEMPO = 1.12 (1.12)  [superseded by v07 (-3L6HzJ_d_4, public 27 Oct)]
+KNOWN  02_Video-Projects/001_How-Did-We-Discover-Germs/10_Shorts/_build_short_s11_curved_flask_v02.py: line 109 ATEMPO = 1.12 (1.12)  [was 1-BZaFIMwYU, now private and unscheduled; v07 aired instead]
+KNOWN  02_Video-Projects/002_How-Did-We-Discover-The-Periodic-Table/10_Shorts/_build_backcat_four_elements_v02.py: line 47 OPEN_RATE = 1.40 (1.4)  [SCHEDULED: v03 inherits this 1.40x open and is qW2OsD4mujc, airs Tue 3 Nov 11:30 London]
+KNOWN  02_Video-Projects/002_How-Did-We-Discover-The-Periodic-Table/10_Shorts/_build_backcat_four_elements_v03.py: line 163 "open_atempo" = 1.4 (1.4)  [SCHEDULED: qW2OsD4mujc, airs Tue 3 Nov 11:30 London]
+KNOWN  02_Video-Projects/002_How-Did-We-Discover-The-Periodic-Table/10_Shorts/hos_002_backcat_four_elements_v02_meta.json: open_atempo (1.4)  [SCHEDULED: v03 inherits this 1.40x open and is qW2OsD4mujc, airs Tue 3 Nov 11:30 London]
+KNOWN  02_Video-Projects/002_How-Did-We-Discover-The-Periodic-Table/10_Shorts/hos_002_backcat_four_elements_v03_meta.json: open_atempo (1.4)  [SCHEDULED: qW2OsD4mujc, airs Tue 3 Nov 11:30 London]
+KNOWN  02_Video-Projects/005_How-Harvey-Proved-Blood-Circulates/10_Shorts/SHORT_s08_capillaries_v01.json: atempo (1.11)  [built, never uploaded: rebuild at <=1.06 before any upload]
+KNOWN  02_Video-Projects/005_How-Harvey-Proved-Blood-Circulates/10_Shorts/_build_short_s08_capillaries_v01.py: line 60 ATEMPO = 1.11 (1.11)  [built, never uploaded: rebuild at <=1.06 before any upload]
+KNOWN  02_Video-Projects/007_The-First-Vaccine/10_Shorts/SHORT_s04_smallpox_test_v01.json: atempo (1.08)  [was -I_GHK-GcFs, now private and unscheduled; J1219 swapped the 13 Nov slot to v04 (1.05) as cLKDiYP55J8 on 29 Oct]
+KNOWN  02_Video-Projects/007_The-First-Vaccine/10_Shorts/SHORT_s04_smallpox_test_v02.json: atempo (1.08)  [superseded local cut, never uploaded]
+KNOWN  02_Video-Projects/007_The-First-Vaccine/10_Shorts/SHORT_s05_vacca_jesty_v01.json: atempo (1.07)  [superseded by v02 before upload]
+KNOWN  02_Video-Projects/007_The-First-Vaccine/10_Shorts/SHORT_s05_vacca_jesty_v02.json: atempo (1.07)  [was 4WUs0beKn0A, now private and unscheduled; J1222 swapped the 17 Nov slot to v05 (1.03) as xgx2lYHhYZM on 30 Oct]
+KNOWN  02_Video-Projects/007_The-First-Vaccine/10_Shorts/SHORT_s05_vacca_jesty_v03.json: atempo (1.07)  [superseded local cut, never uploaded]
+KNOWN  02_Video-Projects/007_The-First-Vaccine/10_Shorts/_build_short_s04_smallpox_test_v01.py: line 76 ATEMPO = 1.08 (1.08)  [was -I_GHK-GcFs, now private and unscheduled; J1219 swapped the 13 Nov slot to v04 (1.05) as cLKDiYP55J8 on 29 Oct]
+KNOWN  02_Video-Projects/007_The-First-Vaccine/10_Shorts/_build_short_s04_smallpox_test_v02.py: line 73 ATEMPO = 1.08 (1.08)  [superseded local cut, never uploaded]
+KNOWN  02_Video-Projects/007_The-First-Vaccine/10_Shorts/_build_short_s05_vacca_jesty_v01.py: line 79 ATEMPO = 1.07 (1.07)  [built v02 (was 4WUs0beKn0A); J1222 swapped the 17 Nov slot to v05 (1.03) as xgx2lYHhYZM on 30 Oct]
+KNOWN  02_Video-Projects/007_The-First-Vaccine/10_Shorts/_build_short_s05_vacca_jesty_v03.py: line 79 ATEMPO = 1.07 (1.07)  [superseded local cut, never uploaded]
+atempo check PASS: no new build above 1.06 (23 known file(s) listed above).
+-- voice speed (atempo <= 1.06): PASS
+
+== contract tests
+npm error code EPERM
+npm error syscall mkdir
+npm error path /Users/benjaminoats/.npm/_cacache
+npm error errno EPERM
+npm error
+npm error Your cache folder contains root-owned files, due to a bug in
+npm error previous versions of npm which has since been addressed.
+npm error
+npm error To permanently fix this problem, please run:
+npm error   sudo chown -R 501:20 "/Users/benjaminoats/.npm"
+npm error Log files were not written due to an error writing to the directory: /Users/benjaminoats/.npm/_logs
+npm error You can rerun the command with `--loglevel=verbose` to see the logs in your terminal
+-- contract tests: FAIL
+
+== package-lint
+npm error code EPERM
+npm error syscall mkdir
+npm error path /Users/benjaminoats/.npm/_cacache
+npm error errno EPERM
+npm error
+npm error Your cache folder contains root-owned files, due to a bug in
+npm error previous versions of npm which has since been addressed.
+npm error
+npm error To permanently fix this problem, please run:
+npm error   sudo chown -R 501:20 "/Users/benjaminoats/.npm"
+npm error Log files were not written due to an error writing to the directory: /Users/benjaminoats/.npm/_logs
+npm error You can rerun the command with `--loglevel=verbose` to see the logs in your terminal
+-- package-lint: FAIL
+
+== review:script accidental_inventions_script_master_v02.md
+npm error code EPERM
+npm error syscall mkdir
+npm error path /Users/benjaminoats/.npm/_cacache
+npm error errno EPERM
+npm error
+npm error Your cache folder contains root-owned files, due to a bug in
+npm error previous versions of npm which has since been addressed.
+npm error
+npm error To permanently fix this problem, please run:
+npm error   sudo chown -R 501:20 "/Users/benjaminoats/.npm"
+npm error Log files were not written due to an error writing to the directory: /Users/benjaminoats/.npm/_logs
+npm error You can rerun the command with `--loglevel=verbose` to see the logs in your terminal
+-- review:script accidental_inventions_script_master_v02.md: FAIL
+
+== gate:episode
+npm error code EPERM
+npm error syscall mkdir
+npm error path /Users/benjaminoats/.npm/_cacache
+npm error errno EPERM
+npm error
+npm error Your cache folder contains root-owned files, due to a bug in
+npm error previous versions of npm which has since been addressed.
+npm error
+npm error To permanently fix this problem, please run:
+npm error   sudo chown -R 501:20 "/Users/benjaminoats/.npm"
+npm error Log files were not written due to an error writing to the directory: /Users/benjaminoats/.npm/_logs
+npm error You can rerun the command with `--loglevel=verbose` to see the logs in your terminal
+-- gate:episode: FAIL
+
+SOME CHECKS FAILED
