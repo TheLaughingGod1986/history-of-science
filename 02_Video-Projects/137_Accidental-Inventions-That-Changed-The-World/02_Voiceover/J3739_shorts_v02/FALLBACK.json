@@ -1,0 +1,82 @@
+[
+  {
+    "source": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/137_Accidental-Inventions-That-Changed-The-World/02_Voiceover/J3739_v01/hos137_s01_v01.wav",
+    "output": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/137_Accidental-Inventions-That-Changed-The-World/02_Voiceover/J3739_shorts_v02/hos137_s01_fallback_v01.wav",
+    "cuts_s": [
+      [
+        3.7731459999999997,
+        4.226687
+      ],
+      [
+        8.670041999999999,
+        8.898937
+      ],
+      [
+        12.129957999999998,
+        12.380208
+      ],
+      [
+        20.637187,
+        20.66575
+      ]
+    ],
+    "sentence_boundaries_s": [
+      [
+        3.6,
+        4.4
+      ],
+      [
+        8.5,
+        9.06
+      ],
+      [
+        11.96,
+        12.54
+      ]
+    ],
+    "atempo": 1.06,
+    "inter_sentence_floor_before_atempo_s": 0.318,
+    "duration_s": 20.383313,
+    "sha256_wav": "43bc611cc2c7dc96cbd89d32e965f9ac0cc0f139d86fac3190fbb433bd19f0b9",
+    "length_verdict": "FAIL",
+    "filter": "[0:a]atrim=start=0:end=3.7731459999999997,asetpts=PTS-STARTPTS[s0];[0:a]atrim=start=4.226687:end=8.670041999999999,asetpts=PTS-STARTPTS[s1];[0:a]atrim=start=8.898937:end=12.129957999999998,asetpts=PTS-STARTPTS[s2];[0:a]atrim=start=12.380208:end=20.637187,asetpts=PTS-STARTPTS[s3];[0:a]atrim=start=20.66575:end=22.56,asetpts=PTS-STARTPTS[s4];[s0][s1][s2][s3][s4]concat=n=5:v=0:a=1,atempo=1.06[out]"
+  },
+  {
+    "source": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/137_Accidental-Inventions-That-Changed-The-World/02_Voiceover/J3739_v01/hos137_s02_v01.wav",
+    "output": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/137_Accidental-Inventions-That-Changed-The-World/02_Voiceover/J3739_shorts_v02/hos137_s02_fallback_v01.wav",
+    "cuts_s": [
+      [
+        2.8217920000000003,
+        3.115
+      ],
+      [
+        7.302687,
+        8.380917
+      ],
+      [
+        12.605208000000001,
+        12.865124999999999
+      ]
+    ],
+    "sentence_boundaries_s": [
+      [
+        2.62,
+        3.4
+      ],
+      [
+        7.1,
+        8.56
+      ],
+      [
+        12.42,
+        13.04
+      ]
+    ],
+    "atempo": 1.06,
+    "inter_sentence_floor_before_atempo_s": 0.318,
+    "duration_s": 19.136313,
+    "sha256_wav": "acbd2dca9d1c88f6dacd880cf454c09942a7137ca9967f5cb3f79effd8168c05",
+    "length_verdict": "FAIL",
+    "filter": "[0:a]atrim=start=0:end=2.8217920000000003,asetpts=PTS-STARTPTS[s0];[0:a]atrim=start=3.115:end=7.302687,asetpts=PTS-STARTPTS[s1];[0:a]atrim=start=8.380917:end=12.605208000000001,asetpts=PTS-STARTPTS[s2];[0:a]atrim=start=12.865124999999999:end=21.92,asetpts=PTS-STARTPTS[s3];[s0][s1][s2][s3]concat=n=4:v=0:a=1,atempo=1.06[out]"
+  }
+]
