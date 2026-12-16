@@ -1,0 +1,27 @@
+[
+  {
+    "case": "baseline",
+    "expected": "ACCEPTED",
+    "actual": "ACCEPTED"
+  },
+  {
+    "case": "symlink_exit_record",
+    "expected": "STOP",
+    "actual": "STOP: STOP: J6158-S1 predecessor check failed (Chief review, no retry, nothing cleared): predecessor exit record missing or changed /Volumes/MiniWork/scratch/tmpjc2_06yy/exit.done (link: /Volumes/MiniWork/scratch/tmpjc2_06yy/exit.done)"
+  },
+  {
+    "case": "symlink_predecessor_evidence_directory",
+    "expected": "STOP",
+    "actual": "STOP: STOP: J6158-S1 predecessor check failed (Chief review, no retry, nothing cleared): missing predecessor artefact /Volumes/MiniWork/scratch/tmpulzsk2f3/old_evidence/P3_08b.attempt.json (link: /Volumes/MiniWork/scratch/tmpulzsk2f3/old_evidence); predecessor evidence dir missing /Volumes/MiniWork/scratch/tmpulzsk2f3/old_evidence (link: /Volumes/MiniWork/scratch/tmpulzsk2f3/old_evidence)"
+  },
+  {
+    "case": "successor_evidence_regular_file",
+    "expected": "STOP",
+    "actual": "STOP: STOP: J6158-S1 predecessor check failed (Chief review, no retry, nothing cleared): successor evidence not fresh: /Volumes/MiniWork/scratch/tmpp6o8lqju/successor_evidence is file (/Volumes/MiniWork/scratch/tmpp6o8lqju/successor_evidence)"
+  },
+  {
+    "case": "successor_output_regular_file",
+    "expected": "STOP",
+    "actual": "STOP: STOP: J6158-S1 predecessor check failed (Chief review, no retry, nothing cleared): successor output not fresh: /Volumes/MiniWork/scratch/tmpjmy2pa_q/successor_output is file (/Volumes/MiniWork/scratch/tmpjmy2pa_q/successor_output)"
+  }
+]
