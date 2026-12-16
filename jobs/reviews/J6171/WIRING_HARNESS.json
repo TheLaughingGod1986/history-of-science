@@ -1,0 +1,1357 @@
+{
+ "summary": {
+  "patched_driver_sha256": "5e6818a29b0c11beca824630fbec31ac0aaf4b5acc877c1460d96042cd9b3ce4",
+  "cases": 30,
+  "passed": 30,
+  "committed_driver_sha256": "5e6818a29b0c11beca824630fbec31ac0aaf4b5acc877c1460d96042cd9b3ce4"
+ },
+ "results": [
+  {
+   "case": "clean_control",
+   "outcome": "BROWSER_REACHED",
+   "ok": true,
+   "checks": {
+    "all_verifies_lock_held": true,
+    "outcome_ok": true,
+    "two_verifies": true,
+    "phase2_before_playwright": true,
+    "same_lock_until_connect": true,
+    "attempt_after_phase1": true
+   },
+   "events": [
+    [
+     "lock_acquire",
+     1
+    ],
+    [
+     "verify",
+     "fresh",
+     true
+    ],
+    [
+     "verify_ok"
+    ],
+    [
+     "lock_release"
+    ],
+    [
+     "write",
+     "P3_08b.attempt.json",
+     false
+    ],
+    [
+     "lock_acquire",
+     2
+    ],
+    [
+     "verify",
+     "successor_attempt",
+     true
+    ],
+    [
+     "verify_ok"
+    ],
+    [
+     "sync_playwright_enter",
+     true
+    ],
+    [
+     "write",
+     "P3_08b.predecessor_check.json",
+     true
+    ],
+    [
+     "browser_connect",
+     true
+    ],
+    [
+     "lock_release"
+    ]
+   ]
+  },
+  {
+   "case": "p1_predecessor_attempt_changed",
+   "outcome": "PREDECESSOR_STOP",
+   "ok": true,
+   "checks": {
+    "all_verifies_lock_held": true,
+    "outcome_ok": true,
+    "no_playwright": true,
+    "no_browser_connect": true,
+    "stopped_in_expected_phase": true,
+    "attempt_written": true,
+    "no_other_successor_writes": true
+   },
+   "events": [
+    [
+     "lock_acquire",
+     1
+    ],
+    [
+     "injected_after_acquire",
+     1
+    ],
+    [
+     "verify",
+     "fresh",
+     true
+    ],
+    [
+     "mismatch",
+     "J6158-S1 predecessor check failed (Chief review, no retry, nothing cleared): predecessor artefact changed /Volumes/MiniWork/scratch/tmpu7cpzhfz/J6115/evidence/P3_08b.attempt.json"
+    ],
+    [
+     "lock_release"
+    ]
+   ]
+  },
+  {
+   "case": "p1_stop_log_changed",
+   "outcome": "PREDECESSOR_STOP",
+   "ok": true,
+   "checks": {
+    "all_verifies_lock_held": true,
+    "outcome_ok": true,
+    "no_playwright": true,
+    "no_browser_connect": true,
+    "stopped_in_expected_phase": true,
+    "attempt_written": true,
+    "no_other_successor_writes": true
+   },
+   "events": [
+    [
+     "lock_acquire",
+     1
+    ],
+    [
+     "injected_after_acquire",
+     1
+    ],
+    [
+     "verify",
+     "fresh",
+     true
+    ],
+    [
+     "mismatch",
+     "J6158-S1 predecessor check failed (Chief review, no retry, nothing cleared): predecessor artefact changed /Volumes/MiniWork/scratch/tmphuq4u4mb/logs/J6115-still-v07.log"
+    ],
+    [
+     "lock_release"
+    ]
+   ]
+  },
+  {
+   "case": "p1_exit_record_symlink_to_moved",
+   "outcome": "PREDECESSOR_STOP",
+   "ok": true,
+   "checks": {
+    "all_verifies_lock_held": true,
+    "outcome_ok": true,
+    "no_playwright": true,
+    "no_browser_connect": true,
+    "stopped_in_expected_phase": true,
+    "attempt_written": true,
+    "no_other_successor_writes": true
+   },
+   "events": [
+    [
+     "lock_acquire",
+     1
+    ],
+    [
+     "injected_after_acquire",
+     1
+    ],
+    [
+     "verify",
+     "fresh",
+     true
+    ],
+    [
+     "mismatch",
+     "J6158-S1 predecessor check failed (Chief review, no retry, nothing cleared): predecessor exit record missing or changed /Volumes/MiniWork/scratch/tmpqz69eb4b/logs/J6115-still-v07.done (link: /Volumes/MiniWork/scratch/tmpqz69eb4b/logs/J6115-still-v07.done)"
+    ],
+    [
+     "lock_release"
+    ]
+   ]
+  },
+  {
+   "case": "p1_exit_record_dangling_link",
+   "outcome": "PREDECESSOR_STOP",
+   "ok": true,
+   "checks": {
+    "all_verifies_lock_held": true,
+    "outcome_ok": true,
+    "no_playwright": true,
+    "no_browser_connect": true,
+    "stopped_in_expected_phase": true,
+    "attempt_written": true,
+    "no_other_successor_writes": true
+   },
+   "events": [
+    [
+     "lock_acquire",
+     1
+    ],
+    [
+     "injected_after_acquire",
+     1
+    ],
+    [
+     "verify",
+     "fresh",
+     true
+    ],
+    [
+     "mismatch",
+     "J6158-S1 predecessor check failed (Chief review, no retry, nothing cleared): predecessor exit record missing or changed /Volumes/MiniWork/scratch/tmpbezn83lj/logs/J6115-still-v07.done (link: /Volumes/MiniWork/scratch/tmpbezn83lj/logs/J6115-still-v07.done)"
+    ],
+    [
+     "lock_release"
+    ]
+   ]
+  },
+  {
+   "case": "p1_predecessor_evidence_dir_symlink_to_moved",
+   "outcome": "PREDECESSOR_STOP",
+   "ok": true,
+   "checks": {
+    "all_verifies_lock_held": true,
+    "outcome_ok": true,
+    "no_playwright": true,
+    "no_browser_connect": true,
+    "stopped_in_expected_phase": true,
+    "attempt_written": true,
+    "no_other_successor_writes": true
+   },
+   "events": [
+    [
+     "lock_acquire",
+     1
+    ],
+    [
+     "injected_after_acquire",
+     1
+    ],
+    [
+     "verify",
+     "fresh",
+     true
+    ],
+    [
+     "mismatch",
+     "J6158-S1 predecessor check failed (Chief review, no retry, nothing cleared): missing predecessor artefact /Volumes/MiniWork/scratch/tmppbije6c0/J6115/evidence/P3_08b.attempt.json (link: /Volumes/MiniWork/scratch/tmppbije6c0/J6115/evidence); predecessor evidence dir missing /Volumes/MiniWork/scratch/"
+    ],
+    [
+     "lock_release"
+    ]
+   ]
+  },
+  {
+   "case": "p1_predecessor_parent_component_symlink",
+   "outcome": "PREDECESSOR_STOP",
+   "ok": true,
+   "checks": {
+    "all_verifies_lock_held": true,
+    "outcome_ok": true,
+    "no_playwright": true,
+    "no_browser_connect": true,
+    "stopped_in_expected_phase": true,
+    "attempt_written": true,
+    "no_other_successor_writes": true
+   },
+   "events": [
+    [
+     "lock_acquire",
+     1
+    ],
+    [
+     "injected_after_acquire",
+     1
+    ],
+    [
+     "verify",
+     "fresh",
+     true
+    ],
+    [
+     "mismatch",
+     "J6158-S1 predecessor check failed (Chief review, no retry, nothing cleared): missing predecessor artefact /Volumes/MiniWork/scratch/tmp4n2cv1yx/J6115/evidence/P3_08b.attempt.json (link: /Volumes/MiniWork/scratch/tmp4n2cv1yx/J6115); predecessor evidence dir missing /Volumes/MiniWork/scratch/tmp4n2cv1"
+    ],
+    [
+     "lock_release"
+    ]
+   ]
+  },
+  {
+   "case": "p1_predecessor_extra_artefact",
+   "outcome": "PREDECESSOR_STOP",
+   "ok": true,
+   "checks": {
+    "all_verifies_lock_held": true,
+    "outcome_ok": true,
+    "no_playwright": true,
+    "no_browser_connect": true,
+    "stopped_in_expected_phase": true,
+    "attempt_written": true,
+    "no_other_successor_writes": true
+   },
+   "events": [
+    [
+     "lock_acquire",
+     1
+    ],
+    [
+     "injected_after_acquire",
+     1
+    ],
+    [
+     "verify",
+     "fresh",
+     true
+    ],
+    [
+     "mismatch",
+     "J6158-S1 predecessor check failed (Chief review, no retry, nothing cleared): predecessor evidence differs: extra=['P3_08b.pre_ids.json'] missing=[]"
+    ],
+    [
+     "lock_release"
+    ]
+   ]
+  },
+  {
+   "case": "p1_predecessor_output_symlink",
+   "outcome": "PREDECESSOR_STOP",
+   "ok": true,
+   "checks": {
+    "all_verifies_lock_held": true,
+    "outcome_ok": true,
+    "no_playwright": true,
+    "no_browser_connect": true,
+    "stopped_in_expected_phase": true,
+    "attempt_written": true,
+    "no_other_successor_writes": true
+   },
+   "events": [
+    [
+     "lock_acquire",
+     1
+    ],
+    [
+     "injected_after_acquire",
+     1
+    ],
+    [
+     "verify",
+     "fresh",
+     true
+    ],
+    [
+     "mismatch",
+     "J6158-S1 predecessor check failed (Chief review, no retry, nothing cleared): predecessor output dir missing /Volumes/MiniWork/scratch/tmp94544jxc/scratch/J6115/J6115_p3_08b_still_v07 (link: /Volumes/MiniWork/scratch/tmp94544jxc/scratch/J6115/J6115_p3_08b_still_v07)"
+    ],
+    [
+     "lock_release"
+    ]
+   ]
+  },
+  {
+   "case": "p1_successor_evidence_regular_file",
+   "outcome": "PREDECESSOR_STOP",
+   "ok": true,
+   "checks": {
+    "all_verifies_lock_held": true,
+    "outcome_ok": true,
+    "no_playwright": true,
+    "no_browser_connect": true,
+    "stopped_in_expected_phase": true,
+    "attempt_written": true,
+    "no_other_successor_writes": true
+   },
+   "events": [
+    [
+     "lock_acquire",
+     1
+    ],
+    [
+     "injected_after_acquire",
+     1
+    ],
+    [
+     "verify",
+     "fresh",
+     true
+    ],
+    [
+     "mismatch",
+     "J6158-S1 predecessor check failed (Chief review, no retry, nothing cleared): successor evidence not fresh: /Volumes/MiniWork/scratch/tmpvexfxo25/J6158-S1/evidence is file (/Volumes/MiniWork/scratch/tmpvexfxo25/J6158-S1/evidence)"
+    ],
+    [
+     "lock_release"
+    ]
+   ]
+  },
+  {
+   "case": "p1_successor_output_regular_file",
+   "outcome": "PREDECESSOR_STOP",
+   "ok": true,
+   "checks": {
+    "all_verifies_lock_held": true,
+    "outcome_ok": true,
+    "no_playwright": true,
+    "no_browser_connect": true,
+    "stopped_in_expected_phase": true,
+    "attempt_written": true,
+    "no_other_successor_writes": true
+   },
+   "events": [
+    [
+     "lock_acquire",
+     1
+    ],
+    [
+     "injected_after_acquire",
+     1
+    ],
+    [
+     "verify",
+     "fresh",
+     true
+    ],
+    [
+     "mismatch",
+     "J6158-S1 predecessor check failed (Chief review, no retry, nothing cleared): successor output not fresh: /Volumes/MiniWork/scratch/tmpx_fy7tow/scratch/J6158-S1/J6158_S1_p3_08b_still_v07 is file (/Volumes/MiniWork/scratch/tmpx_fy7tow/scratch/J6158-S1/J6158_S1_p3_08b_still_v07)"
+    ],
+    [
+     "lock_release"
+    ]
+   ]
+  },
+  {
+   "case": "p1_successor_evidence_dangling_link",
+   "outcome": "PREDECESSOR_STOP",
+   "ok": true,
+   "checks": {
+    "all_verifies_lock_held": true,
+    "outcome_ok": true,
+    "no_playwright": true,
+    "no_browser_connect": true,
+    "stopped_in_expected_phase": true,
+    "attempt_written": true,
+    "no_other_successor_writes": true
+   },
+   "events": [
+    [
+     "lock_acquire",
+     1
+    ],
+    [
+     "injected_after_acquire",
+     1
+    ],
+    [
+     "verify",
+     "fresh",
+     true
+    ],
+    [
+     "mismatch",
+     "J6158-S1 predecessor check failed (Chief review, no retry, nothing cleared): successor evidence not fresh: /Volumes/MiniWork/scratch/tmpth233fk2/J6158-S1/evidence is link (/Volumes/MiniWork/scratch/tmpth233fk2/J6158-S1/evidence)"
+    ],
+    [
+     "lock_release"
+    ]
+   ]
+  },
+  {
+   "case": "p1_successor_output_symlink_to_empty_dir",
+   "outcome": "PREDECESSOR_STOP",
+   "ok": true,
+   "checks": {
+    "all_verifies_lock_held": true,
+    "outcome_ok": true,
+    "no_playwright": true,
+    "no_browser_connect": true,
+    "stopped_in_expected_phase": true,
+    "attempt_written": true,
+    "no_other_successor_writes": true
+   },
+   "events": [
+    [
+     "lock_acquire",
+     1
+    ],
+    [
+     "injected_after_acquire",
+     1
+    ],
+    [
+     "verify",
+     "fresh",
+     true
+    ],
+    [
+     "mismatch",
+     "J6158-S1 predecessor check failed (Chief review, no retry, nothing cleared): successor output not fresh: /Volumes/MiniWork/scratch/tmp_bae921l/scratch/J6158-S1/J6158_S1_p3_08b_still_v07 is link (/Volumes/MiniWork/scratch/tmp_bae921l/scratch/J6158-S1/J6158_S1_p3_08b_still_v07)"
+    ],
+    [
+     "lock_release"
+    ]
+   ]
+  },
+  {
+   "case": "p1_successor_parent_component_symlink",
+   "outcome": "PREDECESSOR_STOP",
+   "ok": true,
+   "checks": {
+    "all_verifies_lock_held": true,
+    "outcome_ok": true,
+    "no_playwright": true,
+    "no_browser_connect": true,
+    "stopped_in_expected_phase": true,
+    "attempt_written": true,
+    "no_other_successor_writes": true
+   },
+   "events": [
+    [
+     "lock_acquire",
+     1
+    ],
+    [
+     "injected_after_acquire",
+     1
+    ],
+    [
+     "verify",
+     "fresh",
+     true
+    ],
+    [
+     "mismatch",
+     "J6158-S1 predecessor check failed (Chief review, no retry, nothing cleared): successor evidence not fresh: /Volumes/MiniWork/scratch/tmp3ivkzips/J6158-S1/evidence is link (/Volumes/MiniWork/scratch/tmp3ivkzips/J6158-S1)"
+    ],
+    [
+     "lock_release"
+    ]
+   ]
+  },
+  {
+   "case": "p1_successor_evidence_not_empty",
+   "outcome": "PREDECESSOR_STOP",
+   "ok": true,
+   "checks": {
+    "all_verifies_lock_held": true,
+    "outcome_ok": true,
+    "no_playwright": true,
+    "no_browser_connect": true,
+    "stopped_in_expected_phase": true,
+    "attempt_written": true,
+    "no_other_successor_writes": true
+   },
+   "events": [
+    [
+     "lock_acquire",
+     1
+    ],
+    [
+     "injected_after_acquire",
+     1
+    ],
+    [
+     "verify",
+     "fresh",
+     true
+    ],
+    [
+     "mismatch",
+     "J6158-S1 predecessor check failed (Chief review, no retry, nothing cleared): successor evidence not fresh: ['P3_08b.receipt.json']"
+    ],
+    [
+     "lock_release"
+    ]
+   ]
+  },
+  {
+   "case": "p1_ledger_pending",
+   "outcome": "PREDECESSOR_STOP",
+   "ok": true,
+   "checks": {
+    "all_verifies_lock_held": true,
+    "outcome_ok": true,
+    "no_playwright": true,
+    "no_browser_connect": true,
+    "stopped_in_expected_phase": true,
+    "attempt_written": true,
+    "no_other_successor_writes": true
+   },
+   "events": [
+    [
+     "lock_acquire",
+     1
+    ],
+    [
+     "injected_after_acquire",
+     1
+    ],
+    [
+     "verify",
+     "fresh",
+     true
+    ],
+    [
+     "mismatch",
+     "J6158-S1 predecessor check failed (Chief review, no retry, nothing cleared): pending charge or unreadable pending state"
+    ],
+    [
+     "lock_release"
+    ]
+   ]
+  },
+  {
+   "case": "p1_ledger_active_reservation",
+   "outcome": "PREDECESSOR_STOP",
+   "ok": true,
+   "checks": {
+    "all_verifies_lock_held": true,
+    "outcome_ok": true,
+    "no_playwright": true,
+    "no_browser_connect": true,
+    "stopped_in_expected_phase": true,
+    "attempt_written": true,
+    "no_other_successor_writes": true
+   },
+   "events": [
+    [
+     "lock_acquire",
+     1
+    ],
+    [
+     "injected_after_acquire",
+     1
+    ],
+    [
+     "verify",
+     "fresh",
+     true
+    ],
+    [
+     "mismatch",
+     "J6158-S1 predecessor check failed (Chief review, no retry, nothing cleared): unidentified active reservation(s): ['x:unknown']"
+    ],
+    [
+     "lock_release"
+    ]
+   ]
+  },
+  {
+   "case": "p1_ledger_j6115_key",
+   "outcome": "PREDECESSOR_STOP",
+   "ok": true,
+   "checks": {
+    "all_verifies_lock_held": true,
+    "outcome_ok": true,
+    "no_playwright": true,
+    "no_browser_connect": true,
+    "stopped_in_expected_phase": true,
+    "attempt_written": true,
+    "no_other_successor_writes": true
+   },
+   "events": [
+    [
+     "lock_acquire",
+     1
+    ],
+    [
+     "injected_after_acquire",
+     1
+    ],
+    [
+     "verify",
+     "fresh",
+     true
+    ],
+    [
+     "mismatch",
+     "J6158-S1 predecessor check failed (Chief review, no retry, nothing cleared): J6115 ledger entries present: ['J6115:P3_08b']"
+    ],
+    [
+     "lock_release"
+    ]
+   ]
+  },
+  {
+   "case": "p2_attempt_bytes_changed",
+   "outcome": "PREDECESSOR_STOP",
+   "ok": true,
+   "checks": {
+    "all_verifies_lock_held": true,
+    "outcome_ok": true,
+    "no_playwright": true,
+    "no_browser_connect": true,
+    "stopped_in_expected_phase": true,
+    "attempt_written": true,
+    "no_other_successor_writes": true
+   },
+   "events": [
+    [
+     "lock_acquire",
+     1
+    ],
+    [
+     "verify",
+     "fresh",
+     true
+    ],
+    [
+     "verify_ok"
+    ],
+    [
+     "lock_release"
+    ],
+    [
+     "write",
+     "P3_08b.attempt.json",
+     false
+    ],
+    [
+     "lock_acquire",
+     2
+    ],
+    [
+     "injected_after_acquire",
+     2
+    ],
+    [
+     "verify",
+     "successor_attempt",
+     true
+    ],
+    [
+     "mismatch",
+     "J6158-S1 predecessor check failed (Chief review, no retry, nothing cleared): successor attempt bytes differ: P3_08b.attempt.json"
+    ],
+    [
+     "lock_release"
+    ]
+   ]
+  },
+  {
+   "case": "p2_attempt_replaced_by_link",
+   "outcome": "PREDECESSOR_STOP",
+   "ok": true,
+   "checks": {
+    "all_verifies_lock_held": true,
+    "outcome_ok": true,
+    "no_playwright": true,
+    "no_browser_connect": true,
+    "stopped_in_expected_phase": true,
+    "attempt_written": true,
+    "no_other_successor_writes": true
+   },
+   "events": [
+    [
+     "lock_acquire",
+     1
+    ],
+    [
+     "verify",
+     "fresh",
+     true
+    ],
+    [
+     "verify_ok"
+    ],
+    [
+     "lock_release"
+    ],
+    [
+     "write",
+     "P3_08b.attempt.json",
+     false
+    ],
+    [
+     "lock_acquire",
+     2
+    ],
+    [
+     "injected_after_acquire",
+     2
+    ],
+    [
+     "verify",
+     "successor_attempt",
+     true
+    ],
+    [
+     "mismatch",
+     "J6158-S1 predecessor check failed (Chief review, no retry, nothing cleared): successor evidence not fresh: P3_08b.attempt.json is not a regular file"
+    ],
+    [
+     "lock_release"
+    ]
+   ]
+  },
+  {
+   "case": "p2_extra_successor_evidence",
+   "outcome": "PREDECESSOR_STOP",
+   "ok": true,
+   "checks": {
+    "all_verifies_lock_held": true,
+    "outcome_ok": true,
+    "no_playwright": true,
+    "no_browser_connect": true,
+    "stopped_in_expected_phase": true,
+    "attempt_written": true,
+    "no_other_successor_writes": true
+   },
+   "events": [
+    [
+     "lock_acquire",
+     1
+    ],
+    [
+     "verify",
+     "fresh",
+     true
+    ],
+    [
+     "verify_ok"
+    ],
+    [
+     "lock_release"
+    ],
+    [
+     "write",
+     "P3_08b.attempt.json",
+     false
+    ],
+    [
+     "lock_acquire",
+     2
+    ],
+    [
+     "injected_after_acquire",
+     2
+    ],
+    [
+     "verify",
+     "successor_attempt",
+     true
+    ],
+    [
+     "mismatch",
+     "J6158-S1 predecessor check failed (Chief review, no retry, nothing cleared): successor evidence not fresh: ['P3_08b.attempt.json', 'P3_08b.pre_ids.json'] (only P3_08b.attempt.json allowed)"
+    ],
+    [
+     "lock_release"
+    ]
+   ]
+  },
+  {
+   "case": "p2_attempt_missing",
+   "outcome": "PREDECESSOR_STOP",
+   "ok": true,
+   "checks": {
+    "all_verifies_lock_held": true,
+    "outcome_ok": true,
+    "no_playwright": true,
+    "no_browser_connect": true,
+    "stopped_in_expected_phase": true,
+    "attempt_written": true,
+    "no_other_successor_writes": true
+   },
+   "events": [
+    [
+     "lock_acquire",
+     1
+    ],
+    [
+     "verify",
+     "fresh",
+     true
+    ],
+    [
+     "verify_ok"
+    ],
+    [
+     "lock_release"
+    ],
+    [
+     "write",
+     "P3_08b.attempt.json",
+     false
+    ],
+    [
+     "lock_acquire",
+     2
+    ],
+    [
+     "injected_after_acquire",
+     2
+    ],
+    [
+     "verify",
+     "successor_attempt",
+     true
+    ],
+    [
+     "mismatch",
+     "J6158-S1 predecessor check failed (Chief review, no retry, nothing cleared): successor evidence missing the expected attempt 'P3_08b.attempt.json'"
+    ],
+    [
+     "lock_release"
+    ]
+   ]
+  },
+  {
+   "case": "p2_successor_evidence_dir_symlink_to_moved",
+   "outcome": "PREDECESSOR_STOP",
+   "ok": true,
+   "checks": {
+    "all_verifies_lock_held": true,
+    "outcome_ok": true,
+    "no_playwright": true,
+    "no_browser_connect": true,
+    "stopped_in_expected_phase": true,
+    "attempt_written": true,
+    "no_other_successor_writes": true
+   },
+   "events": [
+    [
+     "lock_acquire",
+     1
+    ],
+    [
+     "verify",
+     "fresh",
+     true
+    ],
+    [
+     "verify_ok"
+    ],
+    [
+     "lock_release"
+    ],
+    [
+     "write",
+     "P3_08b.attempt.json",
+     false
+    ],
+    [
+     "lock_acquire",
+     2
+    ],
+    [
+     "injected_after_acquire",
+     2
+    ],
+    [
+     "verify",
+     "successor_attempt",
+     true
+    ],
+    [
+     "mismatch",
+     "J6158-S1 predecessor check failed (Chief review, no retry, nothing cleared): successor evidence not fresh: /Volumes/MiniWork/scratch/tmp_ex5k1qk/J6158-S1/evidence is link (/Volumes/MiniWork/scratch/tmp_ex5k1qk/J6158-S1/evidence)"
+    ],
+    [
+     "lock_release"
+    ]
+   ]
+  },
+  {
+   "case": "p2_successor_output_regular_file",
+   "outcome": "PREDECESSOR_STOP",
+   "ok": true,
+   "checks": {
+    "all_verifies_lock_held": true,
+    "outcome_ok": true,
+    "no_playwright": true,
+    "no_browser_connect": true,
+    "stopped_in_expected_phase": true,
+    "attempt_written": true,
+    "no_other_successor_writes": true
+   },
+   "events": [
+    [
+     "lock_acquire",
+     1
+    ],
+    [
+     "verify",
+     "fresh",
+     true
+    ],
+    [
+     "verify_ok"
+    ],
+    [
+     "lock_release"
+    ],
+    [
+     "write",
+     "P3_08b.attempt.json",
+     false
+    ],
+    [
+     "lock_acquire",
+     2
+    ],
+    [
+     "injected_after_acquire",
+     2
+    ],
+    [
+     "verify",
+     "successor_attempt",
+     true
+    ],
+    [
+     "mismatch",
+     "J6158-S1 predecessor check failed (Chief review, no retry, nothing cleared): successor output not fresh: /Volumes/MiniWork/scratch/tmpu2l3hewq/scratch/J6158-S1/J6158_S1_p3_08b_still_v07 is file (/Volumes/MiniWork/scratch/tmpu2l3hewq/scratch/J6158-S1/J6158_S1_p3_08b_still_v07)"
+    ],
+    [
+     "lock_release"
+    ]
+   ]
+  },
+  {
+   "case": "p2_successor_output_not_empty",
+   "outcome": "PREDECESSOR_STOP",
+   "ok": true,
+   "checks": {
+    "all_verifies_lock_held": true,
+    "outcome_ok": true,
+    "no_playwright": true,
+    "no_browser_connect": true,
+    "stopped_in_expected_phase": true,
+    "attempt_written": true,
+    "no_other_successor_writes": true
+   },
+   "events": [
+    [
+     "lock_acquire",
+     1
+    ],
+    [
+     "verify",
+     "fresh",
+     true
+    ],
+    [
+     "verify_ok"
+    ],
+    [
+     "lock_release"
+    ],
+    [
+     "write",
+     "P3_08b.attempt.json",
+     false
+    ],
+    [
+     "lock_acquire",
+     2
+    ],
+    [
+     "injected_after_acquire",
+     2
+    ],
+    [
+     "verify",
+     "successor_attempt",
+     true
+    ],
+    [
+     "mismatch",
+     "J6158-S1 predecessor check failed (Chief review, no retry, nothing cleared): successor output not fresh: ['P3_08b_still_v07.png']"
+    ],
+    [
+     "lock_release"
+    ]
+   ]
+  },
+  {
+   "case": "p2_predecessor_log_changed",
+   "outcome": "PREDECESSOR_STOP",
+   "ok": true,
+   "checks": {
+    "all_verifies_lock_held": true,
+    "outcome_ok": true,
+    "no_playwright": true,
+    "no_browser_connect": true,
+    "stopped_in_expected_phase": true,
+    "attempt_written": true,
+    "no_other_successor_writes": true
+   },
+   "events": [
+    [
+     "lock_acquire",
+     1
+    ],
+    [
+     "verify",
+     "fresh",
+     true
+    ],
+    [
+     "verify_ok"
+    ],
+    [
+     "lock_release"
+    ],
+    [
+     "write",
+     "P3_08b.attempt.json",
+     false
+    ],
+    [
+     "lock_acquire",
+     2
+    ],
+    [
+     "injected_after_acquire",
+     2
+    ],
+    [
+     "verify",
+     "successor_attempt",
+     true
+    ],
+    [
+     "mismatch",
+     "J6158-S1 predecessor check failed (Chief review, no retry, nothing cleared): predecessor artefact changed /Volumes/MiniWork/scratch/tmp5zeu5ppm/logs/J6115-still-v07.log"
+    ],
+    [
+     "lock_release"
+    ]
+   ]
+  },
+  {
+   "case": "p2_exit_record_symlink_to_moved",
+   "outcome": "PREDECESSOR_STOP",
+   "ok": true,
+   "checks": {
+    "all_verifies_lock_held": true,
+    "outcome_ok": true,
+    "no_playwright": true,
+    "no_browser_connect": true,
+    "stopped_in_expected_phase": true,
+    "attempt_written": true,
+    "no_other_successor_writes": true
+   },
+   "events": [
+    [
+     "lock_acquire",
+     1
+    ],
+    [
+     "verify",
+     "fresh",
+     true
+    ],
+    [
+     "verify_ok"
+    ],
+    [
+     "lock_release"
+    ],
+    [
+     "write",
+     "P3_08b.attempt.json",
+     false
+    ],
+    [
+     "lock_acquire",
+     2
+    ],
+    [
+     "injected_after_acquire",
+     2
+    ],
+    [
+     "verify",
+     "successor_attempt",
+     true
+    ],
+    [
+     "mismatch",
+     "J6158-S1 predecessor check failed (Chief review, no retry, nothing cleared): predecessor exit record missing or changed /Volumes/MiniWork/scratch/tmpa5su2ajc/logs/J6115-still-v07.done (link: /Volumes/MiniWork/scratch/tmpa5su2ajc/logs/J6115-still-v07.done)"
+    ],
+    [
+     "lock_release"
+    ]
+   ]
+  },
+  {
+   "case": "p2_predecessor_evidence_dir_symlink_to_moved",
+   "outcome": "PREDECESSOR_STOP",
+   "ok": true,
+   "checks": {
+    "all_verifies_lock_held": true,
+    "outcome_ok": true,
+    "no_playwright": true,
+    "no_browser_connect": true,
+    "stopped_in_expected_phase": true,
+    "attempt_written": true,
+    "no_other_successor_writes": true
+   },
+   "events": [
+    [
+     "lock_acquire",
+     1
+    ],
+    [
+     "verify",
+     "fresh",
+     true
+    ],
+    [
+     "verify_ok"
+    ],
+    [
+     "lock_release"
+    ],
+    [
+     "write",
+     "P3_08b.attempt.json",
+     false
+    ],
+    [
+     "lock_acquire",
+     2
+    ],
+    [
+     "injected_after_acquire",
+     2
+    ],
+    [
+     "verify",
+     "successor_attempt",
+     true
+    ],
+    [
+     "mismatch",
+     "J6158-S1 predecessor check failed (Chief review, no retry, nothing cleared): missing predecessor artefact /Volumes/MiniWork/scratch/tmpfi3hcto9/J6115/evidence/P3_08b.attempt.json (link: /Volumes/MiniWork/scratch/tmpfi3hcto9/J6115/evidence); predecessor evidence dir missing /Volumes/MiniWork/scratch/"
+    ],
+    [
+     "lock_release"
+    ]
+   ]
+  },
+  {
+   "case": "p2_ledger_active_reservation",
+   "outcome": "PREDECESSOR_STOP",
+   "ok": true,
+   "checks": {
+    "all_verifies_lock_held": true,
+    "outcome_ok": true,
+    "no_playwright": true,
+    "no_browser_connect": true,
+    "stopped_in_expected_phase": true,
+    "attempt_written": true,
+    "no_other_successor_writes": true
+   },
+   "events": [
+    [
+     "lock_acquire",
+     1
+    ],
+    [
+     "verify",
+     "fresh",
+     true
+    ],
+    [
+     "verify_ok"
+    ],
+    [
+     "lock_release"
+    ],
+    [
+     "write",
+     "P3_08b.attempt.json",
+     false
+    ],
+    [
+     "lock_acquire",
+     2
+    ],
+    [
+     "injected_after_acquire",
+     2
+    ],
+    [
+     "verify",
+     "successor_attempt",
+     true
+    ],
+    [
+     "mismatch",
+     "J6158-S1 predecessor check failed (Chief review, no retry, nothing cleared): unidentified active reservation(s): ['x:unknown']"
+    ],
+    [
+     "lock_release"
+    ]
+   ]
+  },
+  {
+   "case": "p2_ledger_liability",
+   "outcome": "PREDECESSOR_STOP",
+   "ok": true,
+   "checks": {
+    "all_verifies_lock_held": true,
+    "outcome_ok": true,
+    "no_playwright": true,
+    "no_browser_connect": true,
+    "stopped_in_expected_phase": true,
+    "attempt_written": true,
+    "no_other_successor_writes": true
+   },
+   "events": [
+    [
+     "lock_acquire",
+     1
+    ],
+    [
+     "verify",
+     "fresh",
+     true
+    ],
+    [
+     "verify_ok"
+    ],
+    [
+     "lock_release"
+    ],
+    [
+     "write",
+     "P3_08b.attempt.json",
+     false
+    ],
+    [
+     "lock_acquire",
+     2
+    ],
+    [
+     "injected_after_acquire",
+     2
+    ],
+    [
+     "verify",
+     "successor_attempt",
+     true
+    ],
+    [
+     "mismatch",
+     "J6158-S1 predecessor check failed (Chief review, no retry, nothing cleared): liability not zero: 1"
+    ],
+    [
+     "lock_release"
+    ]
+   ]
+  }
+ ]
+}
