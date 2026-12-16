@@ -1,0 +1,33 @@
+{
+  "accepted_head": "2e55b5732dcca9113954ebcc47afe7e368aa079f",
+  "accepted_by": "J6011",
+  "driver": "jobs/reviews/J6009/still_driver.py",
+  "driver_sha256": "c95a1c2df0f120988293f8871824e8a03fcd0455ad27c7ce0f3e308a43d5a4f6",
+  "baseline_sha256": "9822355d569126256d01c4eaeb92f7f2c22f6c893e18830322aa49e3d8cc44ad",
+  "protected_definitions": {
+    "sha": "0325a83f77e8cf5d3bf1ac84063e139ba39d503f5921fbeddf09d3c2cd2e7ab1",
+    "now": "25f5e554ba8cb7de1b73697443c9be355f14309f363bdbad94c248fd1752c633",
+    "tag": "4ee210930205ef32c624c20ac5c899971c752cfa9725213541406f1da34dea9d",
+    "patch_settle": "ebd0f270deb1bf4f7bf9fa1eb67f9826c3382b420fbc39cf5b8e6edb6d2e5cd7",
+    "R": "0ca3968884718fc06fc47d0ca058d9bbf49bdba3800c2a0a6a32acf6ae177ae4",
+    "setup_paths": "1ed3cafed8f3aec93312ad78e09071094f243815e82cdef47b1fd7e76b154ea9",
+    "_sync_fd": "1be6afd270f94d3c6a5afa63c718895f5a7f21af2ce8ddd5653670bf109c2199",
+    "_sync_dir": "b6d0b63a2ef859089a8dec9f2805adc407197e62363a9382f2de7baca8de0c72",
+    "ensure_durable_dir": "71a0b8dc3fbecbb2eecc53b7dc0d4630efdd36c9e903cf1ef3476886f5c860cc",
+    "durable_new_file": "2cac227e696172a1e9cd31917d5eee1535266d0f24f092c3f3517a46506119b2",
+    "persist_pre_create": "3461996682ebafc6f474f91e9e8fe57717255639a315a81f5e3029ad30d35951",
+    "gated_create": "5caa2de1811ae4733710bf1d62f3a0babd5a5f8850562b4d751511f11a9a5ded",
+    "recovery_check": "ab933444ed45221a3330e880d7df61e4c0d9050b8549505efa2e84910a10e3bf"
+  },
+  "all_13_ast_identical": true,
+  "quarantine_functions": [
+    "quarantine_path",
+    "quarantine",
+    "post_create_guarded",
+    "create_and_attribute"
+  ],
+  "inspected_live_authorized": false,
+  "creates": 0,
+  "attachments": 0,
+  "credits": 0
+}

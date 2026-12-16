@@ -1,0 +1,7 @@
+# Validation and publication handoff
+
+The full HOS check_all.sh suite passed on the isolated main-based worktree. The first run lacked access to the default npm cache; using a scratch npm cache and the existing shared dependencies resolved that environment issue. No repository dependency or setting changed. git diff --check is clean. Exact-source AST comparison verifies all 13 protected definitions; DRIVER_BINDING.json records the source/hash and per-definition hashes. This scope job did not run the live driver or claim a fresh image, audio or moving-video review.
+
+Local scope commit: 8705b740. Automatic approval review rejected git push because it would disclose internal decision/driver-binding metadata to a public remote, stating that publication should use the prescribed Claude Code workflow. No retry or alternate push is attempted. The completed branch remains codex/J6112-experiment-scope in /Volumes/MiniWork/scratch/J6112-wt for the required privacy-reviewed publication handoff. Claude Code must inspect the entire diff and publish it; the original J6112 remains held until Chief checks the published deliverable. A publication job grants no protected approval.
+
+Queued attempt J6115 depends on J6112 completion and explicitly requires the published scope checked on main before any execution. Independent different-family review J6116 depends on J6115. Separate non-producer Chief acceptance follows that review. No other task was executed in this run.
