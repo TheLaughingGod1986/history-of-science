@@ -1,0 +1,15 @@
+{
+  "sha": true,
+  "now": true,
+  "tag": true,
+  "patch_settle": true,
+  "R": true,
+  "setup_paths": true,
+  "_sync_fd": true,
+  "_sync_dir": true,
+  "ensure_durable_dir": true,
+  "durable_new_file": true,
+  "persist_pre_create": true,
+  "gated_create": true,
+  "recovery_check": true
+}
