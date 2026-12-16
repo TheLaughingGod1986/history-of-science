@@ -1,0 +1,18 @@
+--- ../J6158_S1_v02/test_predecessor_check.py	2026-12-16 18:39:58
++++ test_predecessor_check.py	2026-12-16 18:40:39
+@@ -100,7 +100,14 @@
+                     'symlink', 'open', 'immutable_bytes', 'sync_playwright', 'urlopen'):
+             self.assertNotIn(bad, calls)
+         drv = (HERE / 'still_driver.py').read_text()
+-        self.assertNotIn('predecessor_check', drv)  # proposal only; not wired (see PROPOSED_WIRING.diff)
++        # J6171 wiring adaptation (was assertNotIn('predecessor_check', drv): v02 was proposal only). v03 is wired by exactly
++        # the accepted J6158_S1_v02/PROPOSED_WIRING.diff and stays disabled.
++        import hashlib
++        self.assertEqual(hashlib.sha256(drv.encode()).hexdigest(), '5e6818a29b0c11beca824630fbec31ac0aaf4b5acc877c1460d96042cd9b3ce4')
++        self.assertEqual(drv.count('import predecessor_check'), 1)
++        self.assertEqual(drv.count('predecessor_check.verify(acc0.snapshot())'), 1)
++        self.assertEqual(drv.count('predecessor_check.checked(acc, successor_attempt=attempt_id)'), 1)
++        self.assertIn('LIVE_AUTHORIZED = False', drv); self.assertIs(D.LIVE_AUTHORIZED, False)
+ 
+     def test_real_pins_match_published_j6158_evidence(self):
+         import json
