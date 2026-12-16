@@ -1,0 +1,312 @@
+{
+ "job": "J6189",
+ "ledger_sha256": "bd63b3880c44aed0d2bf064b78a0ee88534d30660eb9a328b86698193e7b6dae",
+ "ledger_bytes": 219505,
+ "ledger_events": 793,
+ "parsed_snapshot_sha256": "e998311cab37a579298aa73bdb4745e959d2d44c8902dd3a14c94e5287feab8e",
+ "ledger_totals": {
+  "pending": false,
+  "liability": 0,
+  "unposted": 0,
+  "remaining_reservations": 0,
+  "reservations": 90,
+  "released": 82
+ },
+ "rows": [
+  {
+   "reservation": "HOS013_PASS1",
+   "film": "HOS:013",
+   "active": true,
+   "cap": 6600,
+   "used": 6600,
+   "headroom": 0,
+   "charges": 67,
+   "statuses": {
+    "CHARGED": 66,
+    "SESSION_BLOCKED": 1
+   },
+   "unposted_nonzero": [],
+   "pending": [],
+   "events": {
+    "reserve": 1,
+    "intent": 67,
+    "charged": 67,
+    "posted": 66,
+    "session_blocked": 1
+   },
+   "reserved_at": "2026-11-11T23:22:05+00:00",
+   "last_event_at": "2026-11-19T19:57:16+00:00",
+   "origin_job": "J2529",
+   "scope": "pass 1, 66 Quality rows (J2499 runner; session-block reconciled J3127)",
+   "runner": "_mint_flow_v01_pass1.py",
+   "runner_state": "hos013-pass1",
+   "runner_ledger_sha256": "7899d045b9602af91037f645162f55bdad62151da0a7f8809177692fbec6a581"
+  },
+  {
+   "reservation": "HOS013_R10_T3",
+   "film": "HOS:013",
+   "active": true,
+   "cap": 24,
+   "used": 24,
+   "headroom": 0,
+   "charges": 1,
+   "statuses": {
+    "CHARGED": 1
+   },
+   "unposted_nonzero": [],
+   "pending": [],
+   "events": {
+    "reserve": 1,
+    "intent": 1,
+    "charged": 1,
+    "posted": 1
+   },
+   "reserved_at": "2026-12-14T11:23:50+00:00",
+   "last_event_at": "2026-12-14T11:24:29+00:00",
+   "origin_job": "J4861",
+   "scope": "retake board v08 row 10 take 3 (runner J5207, RUNNER_PASS J5208, review J5884)",
+   "runner": "_mint_flow_v01_retake8.py",
+   "runner_state": "hos013-j4861-retake8",
+   "receipt": {
+    "row_id": "P1:07_darwin_1837_desk",
+    "take": 3,
+    "clip_sha256": "0fb292fd6bd2fda66aa4e505ebc52cfba3c2808d7c35d6f8ee2b3a4e979fa4f7",
+    "raw_sha256": "85f97226b5ee7e088799267aac1d6fd4945734633ec8354daffa8bbefab8c650",
+    "keep": false
+   }
+  },
+  {
+   "reservation": "HOS013_R58_T2",
+   "film": "HOS:013",
+   "active": true,
+   "cap": 24,
+   "used": 24,
+   "headroom": 0,
+   "charges": 1,
+   "statuses": {
+    "CHARGED": 1
+   },
+   "unposted_nonzero": [],
+   "pending": [],
+   "events": {
+    "reserve": 1,
+    "intent": 1,
+    "charged": 1,
+    "posted": 1
+   },
+   "reserved_at": "2026-12-14T11:25:51+00:00",
+   "last_event_at": "2026-12-14T11:26:38+00:00",
+   "origin_job": "J4861",
+   "scope": "retake board v08 row 58 take 2 (runner J5207, RUNNER_PASS J5208, review J5884)",
+   "runner": "_mint_flow_v01_retake8.py",
+   "runner_state": "hos013-j4861-retake8",
+   "receipt": {
+    "row_id": "P5:10_darwin_worried_shelf",
+    "take": 2,
+    "clip_sha256": "a4754fdba97e5bb5292fdf921f9ea56a5706fcd3f47db4e8f1afd81b65e3923e",
+    "raw_sha256": "57f25719c9571a1aa629df851b1cfbea100c6f3f9f0e3cb5b84a99bacfe8ed59",
+    "keep": false
+   }
+  },
+  {
+   "reservation": "HOS013_R61_T2",
+   "film": "HOS:013",
+   "active": true,
+   "cap": 24,
+   "used": 24,
+   "headroom": 0,
+   "charges": 1,
+   "statuses": {
+    "CHARGED": 1
+   },
+   "unposted_nonzero": [],
+   "pending": [],
+   "events": {
+    "reserve": 1,
+    "intent": 1,
+    "charged": 1,
+    "posted": 1
+   },
+   "reserved_at": "2026-12-14T11:27:58+00:00",
+   "last_event_at": "2026-12-14T11:28:39+00:00",
+   "origin_job": "J4861",
+   "scope": "retake board v08 row 61 take 2 (runner J5207, RUNNER_PASS J5208, review J5884)",
+   "runner": "_mint_flow_v01_retake8.py",
+   "runner_state": "hos013-j4861-retake8",
+   "receipt": {
+    "row_id": "P6:04a_mendel_pea_garden",
+    "take": 2,
+    "clip_sha256": "b7f4cd8f8fe94cb86fdc7891e640ac44aa6dd8342295aab418cd5eea412bf5bd",
+    "raw_sha256": "f1dcf3ef8a9ce183769a5cea315c716e7cf14e29ac9aa5940d66f3243c2dc87a",
+    "keep": false
+   }
+  },
+  {
+   "reservation": "HOS013_R64_T2",
+   "film": "HOS:013",
+   "active": true,
+   "cap": 24,
+   "used": 24,
+   "headroom": 0,
+   "charges": 1,
+   "statuses": {
+    "CHARGED": 1
+   },
+   "unposted_nonzero": [],
+   "pending": [],
+   "events": {
+    "reserve": 1,
+    "intent": 1,
+    "charged": 1,
+    "posted": 1
+   },
+   "reserved_at": "2026-12-14T11:29:58+00:00",
+   "last_event_at": "2026-12-14T11:30:48+00:00",
+   "origin_job": "J4861",
+   "scope": "retake board v08 row 64 take 2 (runner J5207, RUNNER_PASS J5208, review J5884)",
+   "runner": "_mint_flow_v01_retake8.py",
+   "runner_state": "hos013-j4861-retake8",
+   "receipt": {
+    "row_id": "P6:06b_spencer_coined",
+    "take": 2,
+    "clip_sha256": "270ce75c4a0753b4414e3b1bf16a28f9d3bb060305533f145f9331e2a22c7849",
+    "raw_sha256": "89d9b2013ab7d9b774d1dfcee3271fc8e6cb2d405fc76611c3b7dd0390505d00",
+    "keep": false
+   }
+  },
+  {
+   "reservation": "HOS013_R65_T2",
+   "film": "HOS:013",
+   "active": true,
+   "cap": 24,
+   "used": 24,
+   "headroom": 0,
+   "charges": 1,
+   "statuses": {
+    "CHARGED": 1
+   },
+   "unposted_nonzero": [],
+   "pending": [],
+   "events": {
+    "reserve": 1,
+    "intent": 1,
+    "charged": 1,
+    "posted": 1
+   },
+   "reserved_at": "2026-12-14T11:32:08+00:00",
+   "last_event_at": "2026-12-14T11:32:57+00:00",
+   "origin_job": "J4861",
+   "scope": "retake board v08 row 65 take 2 (runner J5207, RUNNER_PASS J5208, review J5884)",
+   "runner": "_mint_flow_v01_retake8.py",
+   "runner_state": "hos013-j4861-retake8",
+   "receipt": {
+    "row_id": "P6:07_key_in_lock",
+    "take": 2,
+    "clip_sha256": "ca7824034b8e8a64420f837a8b558b19ac665f08d00a937aa5760016908f24d7",
+    "raw_sha256": "baa5b9da2e03c141db16f372cb200d00075d5ca1b9bebfce723bac65b645e6d1",
+    "keep": false
+   }
+  },
+  {
+   "reservation": "HOS013_RETAKE1",
+   "film": "HOS:013",
+   "active": true,
+   "cap": 800,
+   "used": 800,
+   "headroom": 0,
+   "charges": 8,
+   "statuses": {
+    "CHARGED": 8
+   },
+   "unposted_nonzero": [],
+   "pending": [],
+   "events": {
+    "reserve": 1,
+    "intent": 8,
+    "charged": 8,
+    "posted": 8
+   },
+   "reserved_at": "2026-11-25T22:11:33+00:00",
+   "last_event_at": "2026-11-25T22:29:18+00:00",
+   "origin_job": "J3747",
+   "scope": "take-2 retakes, 8 rows",
+   "runner": "_mint_flow_v01_retake1.py",
+   "runner_state": "hos013-retake1",
+   "runner_ledger_sha256": "85f233cd46820359a5e5e2edb027fab860f10596f2a076c03328bf6a5398e058"
+  },
+  {
+   "reservation": "HOS013_RETAKE2",
+   "film": "HOS:013",
+   "active": true,
+   "cap": 200,
+   "used": 200,
+   "headroom": 0,
+   "charges": 2,
+   "statuses": {
+    "CHARGED": 2
+   },
+   "unposted_nonzero": [],
+   "pending": [],
+   "events": {
+    "reserve": 1,
+    "intent": 2,
+    "charged": 2,
+    "posted": 2
+   },
+   "reserved_at": "2026-11-26T02:03:05+00:00",
+   "last_event_at": "2026-12-03T22:07:14+00:00",
+   "origin_job": "J3760",
+   "scope": "take-3 rows 49 and 63 (Lyell t3 posted later by J4660 / HOS PR 909)",
+   "runner": "_mint_flow_v01_retake2.py",
+   "runner_state": "hos013-retake2",
+   "runner_ledger_sha256": "89e664920fcea15c90854069ee95043d5ea9c2e78fadda5390d40107c4182f3b"
+  }
+ ],
+ "writers": {
+  "open_handles_on_shared_state": 0,
+  "runner_pids_alive": 0,
+  "lock_was_free": true
+ },
+ "proposed_ops": [
+  {
+   "api": "SharedFlowAccounting.release",
+   "key": "HOS013_PASS1",
+   "executed": false
+  },
+  {
+   "api": "SharedFlowAccounting.release",
+   "key": "HOS013_R10_T3",
+   "executed": false
+  },
+  {
+   "api": "SharedFlowAccounting.release",
+   "key": "HOS013_R58_T2",
+   "executed": false
+  },
+  {
+   "api": "SharedFlowAccounting.release",
+   "key": "HOS013_R61_T2",
+   "executed": false
+  },
+  {
+   "api": "SharedFlowAccounting.release",
+   "key": "HOS013_R64_T2",
+   "executed": false
+  },
+  {
+   "api": "SharedFlowAccounting.release",
+   "key": "HOS013_R65_T2",
+   "executed": false
+  },
+  {
+   "api": "SharedFlowAccounting.release",
+   "key": "HOS013_RETAKE1",
+   "executed": false
+  },
+  {
+   "api": "SharedFlowAccounting.release",
+   "key": "HOS013_RETAKE2",
+   "executed": false
+  }
+ ]
+}
