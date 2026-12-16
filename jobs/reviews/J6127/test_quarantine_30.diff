@@ -1,0 +1,181 @@
+--- jobs/reviews/J6009/test_offline.py	2026-12-16 07:43:00
++++ jobs/reviews/J6127/test_quarantine_30.py	2026-12-16 07:45:26
+@@ -1,3 +1,4 @@
++# J6127 copy of accepted J6009 30-test quarantine suite run against the actual corrected J6127/still_driver.py (HERE=J6127). Row-specific edits are marked "J6127 row adaptation".
+ """J6009 offline tests: the 11 J5972 tests (adapted to the v09 driver) plus post-Create quarantine fault injection.
+ No Playwright, browser, uploads, Creates, credits or NAS writes."""
+ import ast, copy, importlib.util, io, json, os, tempfile, unittest
+@@ -5,21 +6,22 @@
+ from types import SimpleNamespace
+ from unittest.mock import Mock, patch
+ HERE=Path(__file__).resolve().parent
+-spec=importlib.util.spec_from_file_location('j6009',HERE/'still_driver.py')
++spec=importlib.util.spec_from_file_location('j6127',HERE/'still_driver.py')
+ D=importlib.util.module_from_spec(spec); spec.loader.exec_module(D)
+ from PIL import Image
+ 
+ class Offline(unittest.TestCase):
+     def test_manifest_single_reversible_change(self):
+-        old=json.loads((HERE.parent/'J5968/PROMPTS_v07.json').read_text())
+-        new=json.loads(D.MANIFEST.read_text()); a=old['rows'][0]; b=new['rows'][0]
++        # J6127 row adaptation: the P4:09a J5968->J5972 one-word change does not exist for P3:08b.
++        # Equivalent check: frozen J6075 manifest bytes, verbatim prompt, exact 3 ordered refs at the corrected binding.
++        self.assertEqual(D.sha(D.MANIFEST),'fd9af16a4077ec65bb2829694511b8bbf9ccee3c139128e01ef2c2a6631777b1')
++        b=json.loads(D.MANIFEST.read_text())['rows'][0]
+         for k in ('prompt','brief','resolved_full_prompt'):
+-            self.assertEqual(b[k].replace('autumn oak leaves on branches in the corners','autumn leaves on branches in the corners'),a[k])
+-            self.assertEqual(D.digest(b[k]),b[k+'_sha256'])
+-        for k in ('suffix','continuity_lock','attachment_order'): self.assertEqual(a[k],b[k])
++            if k in b and k+'_sha256' in b: self.assertEqual(D.digest(b[k]),b[k+'_sha256'])
+         self.assertEqual(D.prompt_for(D.load_rows()[0]),b['resolved_full_prompt'])
+-        self.assertEqual(len(D.style_refs()),3)
+-
++        self.assertEqual(D.digest(b['resolved_full_prompt']),'fbd3900b9c90aa5040a5c84fbf9c55cfa991367f2548edb14fc47ca522bfae08')
++        refs=D.style_refs(); self.assertEqual(len(refs),3)
++        self.assertEqual([r['path'] for r in refs],[str(D._GC/'_style_refs'/'04_sunny_window_v01.jpg'),str(D._GC/'_style_refs'/'10_mint_jar_v01.jpg'),str(D.GUIDES/'P3_08b_guide_clean_v07.png')])
+     def test_submit_env_cannot_arm(self):
+         with patch.dict(os.environ,{D.SUBMIT_ENV:'1'}),patch.object(D,'setup_paths') as setup:
+             with self.assertRaisesRegex(SystemExit,'offline preparation'): D.submit()
+@@ -48,16 +50,16 @@
+     def test_durable_receipt_before_create_no_clobber(self):
+         with tempfile.TemporaryDirectory() as td,patch.object(D,'EVID',Path(td)),patch.object(D,'_sync_fd'):
+             create=Mock(return_value='created')
+-            self.assertEqual(D.gated_create('P4_09a',{'read_at':'offline'},create),'created')
+-            self.assertTrue((Path(td)/'P4_09a.pre_create_accounting.json').exists())
+-            with self.assertRaises(D.base.GuardError): D.gated_create('P4_09a',{'read_at':'offline'},create)
++            self.assertEqual(D.gated_create('P3_08b',{'read_at':'offline'},create),'created')
++            self.assertTrue((Path(td)/'P3_08b.pre_create_accounting.json').exists())
++            with self.assertRaises(D.base.GuardError): D.gated_create('P3_08b',{'read_at':'offline'},create)
+             self.assertEqual(create.call_count,1)
+-            with self.assertRaisesRegex(SystemExit,'crash recovery'): D.recovery_check('P4_09a')
++            with self.assertRaisesRegex(SystemExit,'crash recovery'): D.recovery_check('P3_08b')
+ 
+     def test_durability_failure_never_creates(self):
+         with tempfile.TemporaryDirectory() as td,patch.object(D,'EVID',Path(td)),patch.object(D,'_sync_fd',side_effect=OSError('injected disk sync failure')):
+             create=Mock()
+-            with self.assertRaises(D.base.GuardError): D.gated_create('P4_09a',{'read_at':'offline'},create)
++            with self.assertRaises(D.base.GuardError): D.gated_create('P3_08b',{'read_at':'offline'},create)
+             create.assert_not_called()
+ 
+     def test_base_zero_credit_controls(self):
+@@ -92,16 +94,25 @@
+             with self.assertRaisesRegex(SystemExit,'byte-identical'): D.reject_duplicate(out,prior)
+ 
+     def test_lineage_ast(self):
++        # J6127 row adaptation: J5953 15 + J6009 lineage preserved, except the J6112-permitted row bindings load_rows/style_refs;
++        # plus all 22 J6112/J6126 protected definitions AST-identical to accepted J6009 c95a1c2d.
+         tree=ast.parse((HERE/'still_driver.py').read_text())
+         functions={n.name:D.digest(ast.dump(n,include_attributes=False)) for n in tree.body if isinstance(n,(ast.FunctionDef,ast.ClassDef))}
+         j5953=json.loads((HERE.parent/'J5972/AST_LINEAGE.json').read_text())['preserved']
+         self.assertEqual(len(j5953),15)
+         for name,h in j5953.items(): self.assertEqual(functions[name],h,name)
+-        j5972=json.loads((HERE/'AST_LINEAGE.json').read_text())
+-        self.assertEqual(D.sha(HERE.parent/'J5972/still_driver.py'),j5972['source_sha256'])
+-        for name,h in j5972['preserved'].items(): self.assertEqual(functions[name],h,name)
+-        self.assertEqual(j5972['changed'],['submit'])
+-        self.assertEqual(set(functions)-set(j5972['preserved'])-{'submit'},set(j5972['added']))
++        j5972=json.loads((HERE.parent/'J6009/AST_LINEAGE.json').read_text())
++        for name,h in j5972['preserved'].items():
++            if name not in ('load_rows','style_refs'): self.assertEqual(functions[name],h,name)
++        acc=HERE.parent/'J6009/still_driver.py'
++        self.assertEqual(D.sha(acc),'c95a1c2df0f120988293f8871824e8a03fcd0455ad27c7ce0f3e308a43d5a4f6')
++        at=ast.parse(acc.read_text()); af={n.name:D.digest(ast.dump(n,include_attributes=False)) for n in at.body if isinstance(n,(ast.FunctionDef,ast.ClassDef))}
++        binding=json.loads((HERE.parent/'J6112/DRIVER_BINDING.json').read_text())
++        prot=list(binding['protected_definitions'])+['verify_chips','preupload','rgb_identity','attribution_ok','reject_duplicate']+binding['quarantine_functions']
++        self.assertEqual(len(set(prot)),22)
++        for name in prot: self.assertEqual(functions[name],af[name],name)
++        for name,h in binding['protected_definitions'].items(): self.assertEqual(functions[name],h,name)
++        self.assertEqual({k for k in set(af)|set(functions) if af.get(k)!=functions.get(k)},{'load_rows','style_refs','submit'})
+ 
+ 
+ PROMPT='THREE ATTACHED IMAGES offline fixture prompt'
+@@ -114,7 +125,7 @@
+     """Fake Flow page/still/attrib around the real create_and_attribute + post_create_guarded + quarantine."""
+     def __init__(self,td):
+         self.evid=Path(td)/'evidence'; self.evid.mkdir(); self.out=Path(td)/'out'; self.out.mkdir()
+-        self.dest=self.out/'P4_09a_still_v07.png'; self.rej=D.quarantine_path(self.dest)
++        self.dest=self.out/'P3_08b_still_v07.png'; self.rej=D.quarantine_path(self.dest)
+         self.creates=0; self.save=True; self.balance_after=100
+         self.page=Mock(); self.page.url=PROJECT_URL+'/x'
+         self.page.request.get.side_effect=lambda url,timeout: SimpleNamespace(ok=True,body=lambda: self.dest.read_bytes())
+@@ -130,8 +141,8 @@
+         ev={'ui':{'balances':[100]}}
+         with patch.object(D,'EVID',self.evid),patch.object(D,'style_refs',return_value=[]),\
+              patch.object(D.base,'read_live_balance',side_effect=lambda p:self.balance_after):
+-            return D.post_create_guarded('P4_09a',self.dest,lambda: D.create_and_attribute(self.page,self.st,self.attrib,{},'P4_09a',PROMPT,self.dest,self.pre,Mock(),ev))
+-    def qrec(self): return json.loads((self.evid/'P4_09a.quarantine.json').read_text())
++            return D.post_create_guarded('P3_08b',self.dest,lambda: D.create_and_attribute(self.page,self.st,self.attrib,{},'P3_08b',PROMPT,self.dest,self.pre,Mock(),ev))
++    def qrec(self): return json.loads((self.evid/'P3_08b.quarantine.json').read_text())
+ 
+ class Quarantine(unittest.TestCase):
+     def assert_quarantined(self,h,msg):
+@@ -146,8 +157,8 @@
+         with tempfile.TemporaryDirectory() as td:
+             h=Harness(td); self.assertEqual(h.run(),(100,100))
+             self.assertTrue(h.dest.exists()); self.assertFalse(h.rej.exists()); self.assertEqual(h.creates,1)
+-            self.assertTrue(json.loads((h.evid/'P4_09a.attribution.json').read_text())['ok'])
+-            self.assertFalse((h.evid/'P4_09a.quarantine.json').exists())
++            self.assertTrue(json.loads((h.evid/'P3_08b.attribution.json').read_text())['ok'])
++            self.assertFalse((h.evid/'P3_08b.quarantine.json').exists())
+ 
+     def test_fault_snapshot(self):
+         with tempfile.TemporaryDirectory() as td:
+@@ -189,16 +200,16 @@
+             h=Harness(td)
+             with patch.object(D.base,'read_live_balance',side_effect=D.base.GuardError('balance unreadable')):
+                 saved=png()
+-                with patch.object(Harness,'run',lambda self: D.post_create_guarded('P4_09a',self.dest,lambda: D.create_and_attribute(self.page,self.st,self.attrib,{},'P4_09a',PROMPT,self.dest,self.pre,Mock(),{'ui':{'balances':[100]}}))),\
++                with patch.object(Harness,'run',lambda self: D.post_create_guarded('P3_08b',self.dest,lambda: D.create_and_attribute(self.page,self.st,self.attrib,{},'P3_08b',PROMPT,self.dest,self.pre,Mock(),{'ui':{'balances':[100]}}))),\
+                      patch.object(D,'EVID',h.evid),patch.object(D,'style_refs',return_value=[]):
+                     with self.assertRaisesRegex(SystemExit,'balance unreadable.*QUARANTINED'): h.run()
+             self.assertFalse(h.dest.exists()); self.assertEqual(h.rej.read_bytes(),saved); self.assertEqual(h.creates,1)
+ 
+     def test_fault_attribution_evidence_write(self):
+         with tempfile.TemporaryDirectory() as td:
+-            h=Harness(td); (h.evid/'P4_09a.attribution.json').write_bytes(b'earlier different evidence\n')
++            h=Harness(td); (h.evid/'P3_08b.attribution.json').write_bytes(b'earlier different evidence\n')
+             self.assert_quarantined(h,'immutable destination differs')
+-            self.assertEqual((h.evid/'P4_09a.attribution.json').read_bytes(),b'earlier different evidence\n')
++            self.assertEqual((h.evid/'P3_08b.attribution.json').read_bytes(),b'earlier different evidence\n')
+ 
+     def test_attribution_mismatch_and_ambiguity_quarantine(self):
+         with tempfile.TemporaryDirectory() as td:
+@@ -246,18 +257,18 @@
+ 
+     def test_quarantine_evidence_write_failure_still_stops(self):
+         with tempfile.TemporaryDirectory() as td:
+-            h=Harness(td); (h.evid/'P4_09a.quarantine.json').write_bytes(b'earlier\n'); h.attrib.snapshot.side_effect=RuntimeError('snapshot boom')
++            h=Harness(td); (h.evid/'P3_08b.quarantine.json').write_bytes(b'earlier\n'); h.attrib.snapshot.side_effect=RuntimeError('snapshot boom')
+             with self.assertRaisesRegex(SystemExit,'QUARANTINED'): h.run()
+             self.assertFalse(h.dest.exists()); self.assertTrue(h.rej.exists())
+-            self.assertEqual((h.evid/'P4_09a.quarantine.json').read_bytes(),b'earlier\n'); self.assertEqual(h.creates,1)
++            self.assertEqual((h.evid/'P3_08b.quarantine.json').read_bytes(),b'earlier\n'); self.assertEqual(h.creates,1)
+ 
+     def test_next_run_refuses_after_quarantine(self):
+         with tempfile.TemporaryDirectory() as td:
+             h=Harness(td); h.attrib.snapshot.side_effect=RuntimeError('snapshot boom')
+-            D.base.immutable_bytes(h.evid/'P4_09a.attempt.json',b'{}\n')
++            D.base.immutable_bytes(h.evid/'P3_08b.attempt.json',b'{}\n')
+             with self.assertRaises(SystemExit): h.run()
+             with patch.object(D,'EVID',h.evid):
+-                with self.assertRaisesRegex(SystemExit,'crash recovery'): D.recovery_check('P4_09a')
++                with self.assertRaisesRegex(SystemExit,'crash recovery'): D.recovery_check('P3_08b')
+             src=(HERE/'still_driver.py').read_text()
+             self.assertIn("if os.path.lexists(quarantine_path(dest)): raise SystemExit",src)
+ 
+@@ -269,11 +280,13 @@
+                 setup.assert_not_called(); pcg.assert_not_called()
+         src=(HERE/'still_driver.py').read_text()
+         self.assertEqual(src.count('LIVE_AUTHORIZED = False'),1); self.assertNotIn('LIVE_AUTHORIZED = True',src)
+-        self.assertIn("reservation='none:J5972-zero-credit-still'",src); self.assertIn("MAX_TOTAL_CREDITS = 0",src)
++        self.assertIn("reservation='none:J6115-zero-credit-still'",src); self.assertIn("MAX_TOTAL_CREDITS = 0",src)
+ 
+     def test_shared_inputs_unchanged(self):
++        # J6127 row adaptation: attrib.py unchanged from J5972; manifest is the frozen J6075 P3:08b v07 copy.
+         self.assertEqual(D.sha(HERE/'attrib.py'),D.sha(HERE.parent/'J5972/attrib.py'))
+-        self.assertEqual(D.MANIFEST,(HERE.parent/'J5972/PROMPTS_v08.json').resolve())
++        self.assertEqual(D.MANIFEST,(HERE/'PROMPTS_v07.json').resolve())
+         self.assertEqual(D.sha(D.MANIFEST),D.MANIFEST_FILE_SHA)
++        self.assertEqual(D.MANIFEST_FILE_SHA,'fd9af16a4077ec65bb2829694511b8bbf9ccee3c139128e01ef2c2a6631777b1')
+ 
+ if __name__=='__main__': unittest.main(verbosity=2)
