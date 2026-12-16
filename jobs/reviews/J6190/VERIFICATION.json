@@ -1,0 +1,72 @@
+{
+  "ledger_sha256": "bd63b3880c44aed0d2bf064b78a0ee88534d30660eb9a328b86698193e7b6dae",
+  "events": 793,
+  "pending": false,
+  "liability": 0,
+  "unposted": 0,
+  "rows": [
+    {
+      "key": "HOS013_PASS1",
+      "cap": 6600,
+      "used": 6600,
+      "charged_posted": 66,
+      "zero_resolved": 1
+    },
+    {
+      "key": "HOS013_R10_T3",
+      "cap": 24,
+      "used": 24,
+      "charged_posted": 1,
+      "zero_resolved": 0
+    },
+    {
+      "key": "HOS013_R58_T2",
+      "cap": 24,
+      "used": 24,
+      "charged_posted": 1,
+      "zero_resolved": 0
+    },
+    {
+      "key": "HOS013_R61_T2",
+      "cap": 24,
+      "used": 24,
+      "charged_posted": 1,
+      "zero_resolved": 0
+    },
+    {
+      "key": "HOS013_R64_T2",
+      "cap": 24,
+      "used": 24,
+      "charged_posted": 1,
+      "zero_resolved": 0
+    },
+    {
+      "key": "HOS013_R65_T2",
+      "cap": 24,
+      "used": 24,
+      "charged_posted": 1,
+      "zero_resolved": 0
+    },
+    {
+      "key": "HOS013_RETAKE1",
+      "cap": 800,
+      "used": 800,
+      "charged_posted": 8,
+      "zero_resolved": 0
+    },
+    {
+      "key": "HOS013_RETAKE2",
+      "cap": 200,
+      "used": 200,
+      "charged_posted": 2,
+      "zero_resolved": 0
+    }
+  ],
+  "offline_only_release_test": {
+    "appended_events": 8,
+    "charges_unchanged": true,
+    "active_after": 0,
+    "pending": false,
+    "liability": 0
+  }
+}
