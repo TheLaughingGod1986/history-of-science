@@ -140,60 +140,60 @@ atempo check PASS: no new build above 1.06 (23 known file(s) listed above).
 == contract tests
 npm error code EPERM
 npm error syscall mkdir
-npm error path /Users/benjaminoats/.npm/_cacache
+npm error path $HOME/.npm/_cacache
 npm error errno EPERM
 npm error
 npm error Your cache folder contains root-owned files, due to a bug in
 npm error previous versions of npm which has since been addressed.
 npm error
 npm error To permanently fix this problem, please run:
-npm error   sudo chown -R 501:20 "/Users/benjaminoats/.npm"
-npm error Log files were not written due to an error writing to the directory: /Users/benjaminoats/.npm/_logs
+npm error   sudo chown -R 501:20 "$HOME/.npm"
+npm error Log files were not written due to an error writing to the directory: $HOME/.npm/_logs
 npm error You can rerun the command with `--loglevel=verbose` to see the logs in your terminal
 -- contract tests: FAIL
 
 == package-lint
 npm error code EPERM
 npm error syscall mkdir
-npm error path /Users/benjaminoats/.npm/_cacache
+npm error path $HOME/.npm/_cacache
 npm error errno EPERM
 npm error
 npm error Your cache folder contains root-owned files, due to a bug in
 npm error previous versions of npm which has since been addressed.
 npm error
 npm error To permanently fix this problem, please run:
-npm error   sudo chown -R 501:20 "/Users/benjaminoats/.npm"
-npm error Log files were not written due to an error writing to the directory: /Users/benjaminoats/.npm/_logs
+npm error   sudo chown -R 501:20 "$HOME/.npm"
+npm error Log files were not written due to an error writing to the directory: $HOME/.npm/_logs
 npm error You can rerun the command with `--loglevel=verbose` to see the logs in your terminal
 -- package-lint: FAIL
 
 == review:script accidental_inventions_script_master_v02.md
 npm error code EPERM
 npm error syscall mkdir
-npm error path /Users/benjaminoats/.npm/_cacache
+npm error path $HOME/.npm/_cacache
 npm error errno EPERM
 npm error
 npm error Your cache folder contains root-owned files, due to a bug in
 npm error previous versions of npm which has since been addressed.
 npm error
 npm error To permanently fix this problem, please run:
-npm error   sudo chown -R 501:20 "/Users/benjaminoats/.npm"
-npm error Log files were not written due to an error writing to the directory: /Users/benjaminoats/.npm/_logs
+npm error   sudo chown -R 501:20 "$HOME/.npm"
+npm error Log files were not written due to an error writing to the directory: $HOME/.npm/_logs
 npm error You can rerun the command with `--loglevel=verbose` to see the logs in your terminal
 -- review:script accidental_inventions_script_master_v02.md: FAIL
 
 == gate:episode
 npm error code EPERM
 npm error syscall mkdir
-npm error path /Users/benjaminoats/.npm/_cacache
+npm error path $HOME/.npm/_cacache
 npm error errno EPERM
 npm error
 npm error Your cache folder contains root-owned files, due to a bug in
 npm error previous versions of npm which has since been addressed.
 npm error
 npm error To permanently fix this problem, please run:
-npm error   sudo chown -R 501:20 "/Users/benjaminoats/.npm"
-npm error Log files were not written due to an error writing to the directory: /Users/benjaminoats/.npm/_logs
+npm error   sudo chown -R 501:20 "$HOME/.npm"
+npm error Log files were not written due to an error writing to the directory: $HOME/.npm/_logs
 npm error You can rerun the command with `--loglevel=verbose` to see the logs in your terminal
 -- gate:episode: FAIL
 
