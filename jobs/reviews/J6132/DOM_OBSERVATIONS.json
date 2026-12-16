@@ -1,0 +1,192 @@
+{
+  "job": "J6132",
+  "target_film": "HOS:011",
+  "diagnosed_job": "J6115",
+  "observed_at_utc": "2026-12-16T08:53Z-08:55Z",
+  "operator": "gemini",
+  "mode": "read_only_cdp_under_shared_writer_lock",
+  "privacy_note": "Public-safe booleans, counts, CSS visibility/opacity states, DOM tag/role/attribute shapes, and SHA-256 match booleans only. Zero raw account strings, balances, cookies, screenshots, or private details.",
+  "pinned_references": {
+    "hos_main_head": "703a64264d06054c498b31e501593823758838ef",
+    "shared_base_path": "02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/_mint_flow_v01_pass1.py",
+    "shared_base_sha256": "aa1a51166be7b09e5a9a5034741a1e98438e755ba5375d28f1394fc07202d1ec",
+    "required_account_sha256_prefix8": "81a01c9d",
+    "forbidden_account_sha256_prefix8": "93b0f97e"
+  },
+  "private_trace_immutability": {
+    "j6115_attempt_byte_identical_to_repo": true,
+    "j6115_evidence_dir_files": [
+      "P3_08b.attempt.json"
+    ],
+    "j6115_log_byte_identical_to_run_stop": true,
+    "j6115_done_exit_code": 1,
+    "j6115_live_precheck_ultra_account_verified": true,
+    "j6115_live_precheck_creates": 0,
+    "j6115_live_precheck_attachments": 0,
+    "j6115_live_precheck_pending": false,
+    "j6115_live_precheck_liability_zero": true,
+    "shared_accounting_pending_after_diagnostic": false,
+    "shared_accounting_liability_zero_after_diagnostic": true
+  },
+  "flow_home_observation": {
+    "host_matches_flow": true,
+    "path_has_project": false,
+    "signin_buttons_visible": 0,
+    "open_account_only_visible_count": 0,
+    "read_live_balance_click_selector_count": 1,
+    "before_menu_open": {
+      "accounts_count": 1,
+      "matches_required": true,
+      "matches_forbidden": false,
+      "balances_count": 0,
+      "ultra": false
+    },
+    "after_menu_open_600ms": {
+      "accounts_count": 1,
+      "matches_required": true,
+      "matches_forbidden": false,
+      "balances_count": 1,
+      "balance_is_positive_int": true,
+      "ultra": true,
+      "overlay_emails_count": 1,
+      "overlay_email_matches_required": true,
+      "backdrops_visible": 1
+    },
+    "after_close_overlay_state": {
+      "backdrops": 0,
+      "settings": 0
+    }
+  },
+  "flow_project_page_observation": {
+    "host_matches_flow": true,
+    "path_has_project_50cd9bba": true,
+    "signin_buttons_visible": 0,
+    "vsc_found": true,
+    "gallery_tiles_visible_at_top": 33,
+    "dom_hierarchy": {
+      "header_selector": "flow-tile-view-header header",
+      "account_details_selector": "[aria-label=\"Account details\"]",
+      "account_details_tag": "div",
+      "account_details_role": "button",
+      "account_details_contains_google_account_anchor": true,
+      "google_account_tag": "a",
+      "google_account_role": "button",
+      "account_details_aria_has_email": false,
+      "google_account_aria_has_email": true,
+      "overlay_dialog_selector": ".cdk-overlay-container [role=\"dialog\"]",
+      "overlay_dialog_aria_label_is_account_settings": true,
+      "overlay_dialog_aria_has_email": false,
+      "overlay_dialog_visible_span_has_email": true
+    },
+    "load_timeline_ms": [
+      {
+        "t_ms": 0,
+        "account_details_count": 0,
+        "google_account_visible_count": 0,
+        "accounts_count": 0
+      },
+      {
+        "t_ms": 500,
+        "account_details_count": 0,
+        "google_account_visible_count": 0,
+        "accounts_count": 0
+      },
+      {
+        "t_ms": 1000,
+        "account_details_count": 1,
+        "google_account_visible_count": 1,
+        "accounts_count": 1,
+        "matches_required": true
+      },
+      {
+        "t_ms": 6000,
+        "account_details_count": 1,
+        "google_account_visible_count": 1,
+        "accounts_count": 1,
+        "matches_required": true
+      }
+    ],
+    "at_top_scroll_zero": {
+      "header_visibility": "visible",
+      "header_opacity": "1",
+      "open_account_only_visible_count": 1,
+      "google_account_aria_visible_count": 1,
+      "before_menu_open_balance_evidence": {
+        "host_ok": true,
+        "ultra": false,
+        "accounts_count": 1,
+        "matches_required": true,
+        "matches_forbidden": false,
+        "balances_count": 0
+      },
+      "after_menu_open_600ms_balance_evidence": {
+        "host_ok": true,
+        "ultra": true,
+        "accounts_count": 1,
+        "matches_required": true,
+        "matches_forbidden": false,
+        "balances_count": 1,
+        "balance_is_positive_int": true
+      },
+      "overlay_dialog_emails_count": 1,
+      "overlay_dialog_email_matches_required": true
+    },
+    "scrolled_down_simulating_attrib_snapshot": {
+      "header_visibility": "hidden",
+      "header_opacity": "0",
+      "account_details_computed_visibility": "hidden",
+      "account_details_rect_nonzero": true,
+      "google_account_computed_visibility": "hidden",
+      "google_account_rect_nonzero": true,
+      "open_account_only_visible_count": 0,
+      "google_account_aria_visible_count": 0,
+      "before_menu_open_balance_evidence": {
+        "host_ok": true,
+        "ultra": false,
+        "accounts_count": 0,
+        "balances_count": 0
+      },
+      "read_live_balance_unfiltered_click_succeeded": true,
+      "after_menu_open_600ms_balance_evidence": {
+        "host_ok": true,
+        "ultra": true,
+        "accounts_count": 0,
+        "balances_count": 1
+      },
+      "after_menu_open_600ms_overlay_dialog": {
+        "visible": true,
+        "aria_label_is_account_settings": true,
+        "emails_count": 1,
+        "matches_required": true,
+        "matches_forbidden": false
+      },
+      "reproduces_j6115_exception_line": "_mint_flow_v01_pass1.py:2280 -> verify_account_list([]) -> :202 GuardError('live Flow account is missing or ambiguous')"
+    },
+    "after_scroll_top_recovery": {
+      "header_visibility": "visible",
+      "header_opacity": "1",
+      "open_account_only_visible_count": 1,
+      "google_account_aria_visible_count": 1,
+      "before_menu_open_balance_evidence": {
+        "host_ok": true,
+        "ultra": false,
+        "accounts_count": 1,
+        "matches_required": true,
+        "matches_forbidden": false,
+        "balances_count": 0
+      },
+      "after_menu_open_600ms_balance_evidence": {
+        "host_ok": true,
+        "ultra": true,
+        "accounts_count": 1,
+        "matches_required": true,
+        "matches_forbidden": false,
+        "balances_count": 1
+      },
+      "final_overlay_state": {
+        "backdrops": 0,
+        "settings": 0
+      }
+    }
+  }
+}
