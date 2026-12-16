@@ -1,0 +1,195 @@
+{
+  "job": "J6191",
+  "authority": "J6190 (Codex, elected acting Chief, HOS PR #1169 commit 7934106e)",
+  "agent": "gemini",
+  "base_module": "02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/_mint_flow_v01_pass1.py",
+  "base_module_sha256": "aa1a51166be7b09e5a9a5034741a1e98438e755ba5375d28f1394fc07202d1ec",
+  "started_at": "2026-12-16T21:13:11Z",
+  "finished_at": "2026-12-16T21:13:11Z",
+  "before": {
+    "ledger_sha256": "bd63b3880c44aed0d2bf064b78a0ee88534d30660eb9a328b86698193e7b6dae",
+    "ledger_bytes": 219505,
+    "ledger_events": 793,
+    "parsed_snapshot_sha256": "e998311cab37a579298aa73bdb4745e959d2d44c8902dd3a14c94e5287feab8e",
+    "pending": false,
+    "unposted": 0,
+    "liability": 0,
+    "remaining_reservations": 0,
+    "reservations_total": 90,
+    "active_reservations": [
+      "HOS013_PASS1",
+      "HOS013_R10_T3",
+      "HOS013_R58_T2",
+      "HOS013_R61_T2",
+      "HOS013_R64_T2",
+      "HOS013_R65_T2",
+      "HOS013_RETAKE1",
+      "HOS013_RETAKE2"
+    ],
+    "charges_total": 207
+  },
+  "after": {
+    "ledger_sha256": "c245e1aedd5fb28273fb80deb0f4d44086ac61ee2a3a9b79bf0b9239bfb2597a",
+    "ledger_bytes": 220130,
+    "ledger_events": 801,
+    "parsed_snapshot_sha256": "5958743ca23f3b8d472e11e32d3a42dc27e9458e805f580fda9441d83b5c1c39",
+    "pending": false,
+    "unposted": 0,
+    "liability": 0,
+    "remaining_reservations": 0,
+    "reservations_total": 90,
+    "active_reservations": [],
+    "charges_total": 207
+  },
+  "appended_release_events": [
+    {
+      "index": 1,
+      "kind": "release",
+      "id": "HOS013_PASS1",
+      "at": "2026-12-16T21:13:11+00:00"
+    },
+    {
+      "index": 2,
+      "kind": "release",
+      "id": "HOS013_R10_T3",
+      "at": "2026-12-16T21:13:11+00:00"
+    },
+    {
+      "index": 3,
+      "kind": "release",
+      "id": "HOS013_R58_T2",
+      "at": "2026-12-16T21:13:11+00:00"
+    },
+    {
+      "index": 4,
+      "kind": "release",
+      "id": "HOS013_R61_T2",
+      "at": "2026-12-16T21:13:11+00:00"
+    },
+    {
+      "index": 5,
+      "kind": "release",
+      "id": "HOS013_R64_T2",
+      "at": "2026-12-16T21:13:11+00:00"
+    },
+    {
+      "index": 6,
+      "kind": "release",
+      "id": "HOS013_R65_T2",
+      "at": "2026-12-16T21:13:11+00:00"
+    },
+    {
+      "index": 7,
+      "kind": "release",
+      "id": "HOS013_RETAKE1",
+      "at": "2026-12-16T21:13:11+00:00"
+    },
+    {
+      "index": 8,
+      "kind": "release",
+      "id": "HOS013_RETAKE2",
+      "at": "2026-12-16T21:13:11+00:00"
+    }
+  ],
+  "invariants": {
+    "original_bytes_unchanged_prefix": true,
+    "appended_events_count": 8,
+    "appended_bytes_len": 625,
+    "all_charges_unchanged": true,
+    "all_other_reservation_fields_unchanged": true,
+    "active_reservations_after": 0,
+    "pending_after": false,
+    "unposted_after": 0,
+    "liability_after": 0
+  },
+  "rows": [
+    {
+      "key": "HOS013_PASS1",
+      "film": "HOS:013",
+      "cap": 6600,
+      "used": 6600,
+      "headroom": 0,
+      "charged_posted": 66,
+      "zero_resolved": 1,
+      "active_before": true,
+      "active_after": false
+    },
+    {
+      "key": "HOS013_R10_T3",
+      "film": "HOS:013",
+      "cap": 24,
+      "used": 24,
+      "headroom": 0,
+      "charged_posted": 1,
+      "zero_resolved": 0,
+      "active_before": true,
+      "active_after": false
+    },
+    {
+      "key": "HOS013_R58_T2",
+      "film": "HOS:013",
+      "cap": 24,
+      "used": 24,
+      "headroom": 0,
+      "charged_posted": 1,
+      "zero_resolved": 0,
+      "active_before": true,
+      "active_after": false
+    },
+    {
+      "key": "HOS013_R61_T2",
+      "film": "HOS:013",
+      "cap": 24,
+      "used": 24,
+      "headroom": 0,
+      "charged_posted": 1,
+      "zero_resolved": 0,
+      "active_before": true,
+      "active_after": false
+    },
+    {
+      "key": "HOS013_R64_T2",
+      "film": "HOS:013",
+      "cap": 24,
+      "used": 24,
+      "headroom": 0,
+      "charged_posted": 1,
+      "zero_resolved": 0,
+      "active_before": true,
+      "active_after": false
+    },
+    {
+      "key": "HOS013_R65_T2",
+      "film": "HOS:013",
+      "cap": 24,
+      "used": 24,
+      "headroom": 0,
+      "charged_posted": 1,
+      "zero_resolved": 0,
+      "active_before": true,
+      "active_after": false
+    },
+    {
+      "key": "HOS013_RETAKE1",
+      "film": "HOS:013",
+      "cap": 800,
+      "used": 800,
+      "headroom": 0,
+      "charged_posted": 8,
+      "zero_resolved": 0,
+      "active_before": true,
+      "active_after": false
+    },
+    {
+      "key": "HOS013_RETAKE2",
+      "film": "HOS:013",
+      "cap": 200,
+      "used": 200,
+      "headroom": 0,
+      "charged_posted": 2,
+      "zero_resolved": 0,
+      "active_before": true,
+      "active_after": false
+    }
+  ]
+}
