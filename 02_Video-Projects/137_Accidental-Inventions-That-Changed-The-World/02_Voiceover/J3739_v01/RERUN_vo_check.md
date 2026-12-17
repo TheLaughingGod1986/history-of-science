@@ -1,6 +1,6 @@
 # J6032: repaired vo_check re-run on the seven J3739 v01 takes
 
-Claude Code (claudecode, non-producer worker), 17 Dec 2026 (second run, after the J6244 FIX review). Checker: `00_Brand/Channel-Setup/tools/vo_check.py` as repaired in this PR (every spoken or written number is kept as its full value on both sides, so decimals, percent, currency, years and day-month dates match their written forms and a missing or wrong number word FAILs; every threshold unchanged). Run on the pinned Python 3.12 venv (`faster-whisper small.en`), `--json`, against the NAS WAVs (read only). Long parts: `--script 01_Script/accidental_inventions_script_master_v02.md --part N`; Shorts: `--script 02_Voiceover/J3739_v01/short_s0N_spoken.md`. No audio was listened to by this worker; zero spend.
+Claude Code (claudecode, non-producer worker), 17 Dec 2026 (third run, after the J6032 Chief FIX on numeric verdicts, J6246). Checker: `00_Brand/Channel-Setup/tools/vo_check.py` as repaired in this PR (every spoken or written number is kept as its full value on both sides, so decimals, percent, currency, years and day-month dates match their written forms and a missing or wrong number word FAILs; since J6246 a replace whose number or date values differ, e.g. 1928 heard as 1929 or 25th as 24th, is never demoted to a sounds-alike warning; every threshold unchanged). Run on the pinned Python 3.12 venv (`faster-whisper small.en`), `--json`, against the NAS WAVs (read only). Long parts: `--script 01_Script/accidental_inventions_script_master_v02.md --part N`; Shorts: `--script 02_Voiceover/J3739_v01/short_s0N_spoken.md`. No audio was listened to by this worker; zero spend.
 
 | Take | WAV sha256 | Length | Verdict | Exit |
 |---|---|---|---|---|
@@ -61,7 +61,15 @@ Claude Code (claudecode, non-producer worker), 17 Dec 2026 (second run, after th
 - warn pace 115 wpm (< 145); expect a long film — see STUDIO_PLAYBOOK.md §4 speed
 - warn replace at ~0:10.18: script 'in 74 art fry anchored choir bookmarks' / heard 'in 74 art frye anchored choir bookmarks' — sounds alike (likely the transcriber); listen
 
-## Outcome (J6027 condition not met: parked for Chief)
+## J6246 re-run (numeric verdict fix, 17 Dec 2026)
+
+Checker: this branch at `8761be15` (the vo_check fix commit). The J6032 Chief probe showed `main()` returning PASS when the script's 1928 was heard as 1929, or 25 May as 24 May: the >= 0.7 spelling ratio demoted those replaces to sounds-alike warnings. Now a replace whose number or date values differ always FAILs, with "number/date value differs" in the message. Thresholds and spelling aliases are unchanged. Tests: 22/22 `test_vo_check.py` (6 new `Verdict` tests through `main()` and its exit code, with ASR and media mocked: wrong year, day and amount, a missing number word, correct equivalent forms, spelling aliases), and 15/15 `tests/test_vo_endpoint.py`. The new wrong-year and wrong-day tests FAIL on `ac4ac946`.
+
+The table and flags above come from this run. All seven WAV hashes, verdicts, exit codes and flag lines are byte-identical to the `ac4ac946` run. None of the real takes' word diffs has a differing number or date value (`number_values_differ` is false on every diff), so the fix changes no verdict on these takes. The Part 01 outcome below still applies unchanged.
+
+No audio was listened to by this worker; no spend, no new take, no status change.
+
+## Outcome (earlier run, unchanged: J6027 condition not met, parked for Chief)
 
 Checker head `c2e102fb` (PR #1136 branch), 16/16 `test_vo_check.py` + 15/15 `tests/test_vo_endpoint.py`. All seven WAV hashes are byte-identical to the 15 Dec run and to J6027.
 
