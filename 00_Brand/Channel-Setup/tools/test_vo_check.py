@@ -128,6 +128,8 @@ class Norm(unittest.TestCase):
         self.same("a hundred and sixty-nine", "169")
         self.same("in the sixteen-hundreds", "in the 1600s")
         self.same("ten thousand people", "10,000 people")
+        # HOS 137 Part 01: 'a ten-thousand-ohm resistor' heard as 'a 10 ,000 ohm resistor'
+        self.same("instead of a ten-thousand-ohm resistor", "instead of a 10 ,000 ohm resistor")
 
     def test_lyell_and_better_aliases(self):
         self.same("his friend Charles Lyell", "his friend Charles Lyle")

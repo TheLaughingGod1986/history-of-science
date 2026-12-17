@@ -270,7 +270,7 @@ def numbers(pieces: list[str]) -> list[str | _Number]:
         p = pieces[i]
         nxt = pieces[i + 1] if i + 1 < len(pieces) else ""
         cur = out[-1] if out and isinstance(out[-1], _Number) else None
-        if p in ("a", "an") and nxt and _is_number_piece(nxt) and not DIGITS.match(nxt):
+        if p in ("a", "an") and nxt and _is_number_piece(nxt):
             i += 1  # 'a hundred' = 100, 'a second' = second
             continue
         if p == "and" and cur is not None and nxt and _is_number_piece(nxt) and not cur.digits and not cur.suffix:
