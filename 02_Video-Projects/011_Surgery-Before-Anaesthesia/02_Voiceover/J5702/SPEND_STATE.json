@@ -1,0 +1,27 @@
+{
+  "initial_balance": 55008,
+  "reserved_debit": 5754,
+  "calls": [
+    {
+      "at": "2026-12-13T03:56:14.736600+00:00",
+      "label": "corrective opening TTS",
+      "live_remaining": 55008,
+      "conservative_remaining": 51314,
+      "reserve": 1024,
+      "status": "returned_200"
+    },
+    {
+      "at": "2026-12-13T03:56:36.322833+00:00",
+      "label": "corrective opening Scribe v2",
+      "live_remaining": 54557,
+      "conservative_remaining": 50290,
+      "reserve": 401,
+      "status": "returned_200"
+    }
+  ],
+  "protection": 46846,
+  "envelope": 6008,
+  "prior_initial_balance": 55643,
+  "prior_reserved": 4329,
+  "newly_runnable_prior_obligations": 0
+}

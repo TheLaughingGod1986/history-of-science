@@ -327,3 +327,72 @@ Script score: 91.1/100 · PASS
 -- gate:episode: PASS
 ALL CHECKS PASS
 ```
+
+
+## J5663 — opening repair commissioned, 12 December 2026
+
+Codex acting Chief: the existing opening is not accepted against the question-by-8s and promise-by-15s milestones. Commission a versioned replacement Part 01 through script, Gemini facts, Chief lock, guarded fresh VO, independent VO review and picture/cue retime; see `07_Edit-Project/J5663_opening_decision_v01/DECISION.md`. Preserve the original WAV and all downstream audio samples, J2659 sources and original media. No film-stage PASS, spending, generation or schedule change. J4643 stays held until independent acceptance of the complete repaired set; J4644 remains after J4643.
+
+Documentation validation (not production gate):
+
+```text
+-- durable desk handoffs: PASS
+-- email ratchet: PASS
+-- no media: PASS
+-- status board in sync: PASS
+-- ElevenLabs guard tests: PASS
+-- vo_check word tests: PASS
+-- atempo check tests: PASS
+-- voice speed (atempo <= 1.06): PASS
+-- contract tests: PASS
+-- package-lint: PASS
+ALL CHECKS PASS
+```
+
+
+## J5675 opening review — 13 December 2026
+
+FIX; no script lock or VO spend authority. J5681 repairs the failed score and misapplied timing source; J5675 reviews again before J5676. Original v02/VO and downstream Parts02-05 preserved.
+
+```text
+-- durable desk handoffs: PASS
+-- email ratchet: PASS
+-- no media: PASS
+-- status board in sync: PASS
+-- ElevenLabs guard tests: PASS
+-- vo_check word tests: PASS
+-- atempo check tests: PASS
+-- voice speed (atempo <= 1.06): PASS
+-- contract tests: PASS
+-- package-lint: PASS
+**Decision:** REJECT · **Score:** 87.6 / 100
+-- review:script surgery_script_master_v04_DRAFT.md: FAIL
+**Decision:** BLOCK — VO / Gemini Veo blocked
+Script score: **87.6/100** · REJECT
+-- gate:episode: FAIL
+SOME CHECKS FAILED
+```
+
+
+## J5675 resumed — 13 December 2026: replacement opening locked
+
+Codex acting Chief locks v06 under SCRIPT_LOCK_J5675_v06.md. Gemini J5681 repair and fresh direct Chief checks resolve the opening flags. Parts02–05 remain byte-identical to original v02; original VO and J2659 preserved. Published lock plus completed J5675 enables J5676 only within VO_SCOPE_J5675_v06.md: 1,024 characters, one initial and at most one corrective opening take, maximum 6,008 credits including three bounded Scribe calls. No spend in this review. J5677 independent VO acceptance and J5669/J4643/J4644 remain required; no finished-film or picture PASS.
+
+```text
+-- durable desk handoffs: PASS
+-- email ratchet: PASS
+-- no media: PASS
+-- status board in sync: PASS
+-- ElevenLabs guard tests: PASS
+-- vo_check word tests: PASS
+-- atempo check tests: PASS
+-- voice speed (atempo <= 1.06): PASS
+-- contract tests: PASS
+-- package-lint: PASS
+**Decision:** PASS · **Score:** 90.8 / 100
+-- review:script surgery_script_master_v06.md: PASS
+**Decision:** PASS — VO / Gemini Veo allowed
+Script score: **90.8/100** · PASS
+-- gate:episode: PASS
+ALL CHECKS PASS
+```

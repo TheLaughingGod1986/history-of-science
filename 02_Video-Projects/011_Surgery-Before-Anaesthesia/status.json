@@ -1,9 +1,9 @@
 {
   "film": "011",
   "title": "Anesthesia: The Day Surgery Stopped Hurting",
-  "air": "2026-12-17",
+  "air": "2026-12-24",
   "ready_by": "2026-12-06",
-  "summary": "Slotted Thu 17 Dec 2026 18:00 London (Ben watch Mon 14 Dec; unified J3734 line-up, 25 Nov; promoted into active HOS WIP). Script v02, facts, quote check, and long VO locked (532.720 s, 0 new long VO credits needed). Mechanical picture plan v03 accepted (J2659) and all 26 free rows + timing rough v11 built (J2563, PR #650). No capability hold. Next: \u00a30 Flow pass-1 price pass (66 plates), P5:16b reuse fix, and guarded runner build, plus 16-19s Shorts scripts v03 & thumb brief.",
+  "summary": "17 December planned air remains gated by Ben and all checks. J4643 published FIX review covers all 93 rows; no complete picture acceptance. J5661 scopes 38 generated-scene corrections including P5:04b; J5662 repairs graphics/credits; J5663 resolves opening milestones. Locked narration and J2659 timing/source overrides preserved. No new generation authorized by J5661. J5675 replacement opening script v06 locked; J5676 bounded recording and J5677 acceptance still pending.",
   "stages": {
     "topic": {
       "state": "done",
@@ -11,7 +11,7 @@
     },
     "script": {
       "state": "done",
-      "note": "v02, 91.1 (J0183 / J0224)"
+      "note": "J5675 replacement Part01 locked in v06, script 90.8 and episode PASS; unchanged Parts02–05 retain v02 lock. See SCRIPT_LOCK_J5675_v06.md; J5676 bounded opening-only VO after publication and dependency completion."
     },
     "facts": {
       "state": "done",
@@ -28,7 +28,7 @@
       "state": "done",
       "due": "2026-11-15",
       "owner": "Cursor",
-      "note": "Locked hos_011_vo_v01 (532.72 s, five chapters, Ben Orbit Narrator eleven_v3; WAV sha256 d873f1d0\u2026, MP3 sha256 9fdd84d5\u2026). J2286 listening review of all five chapters: KEEP, no pickups, no re-recording; the two 1.5 s pauses in Across the Ocean sit inside a held beat and stay. Full-file vo_check PASS, 0 word fails. Acting Chief closed J2245 on 10 Nov; lock recorded in VO_STATUS.md (J2475).",
+      "note": "Locked hos_011_vo_v01 (532.72 s, five chapters, Ben Orbit Narrator eleven_v3; WAV sha256 d873f1d0…, MP3 sha256 9fdd84d5…). J2286 listening review of all five chapters: KEEP, no pickups, no re-recording; the two 1.5 s pauses in Across the Ocean sit inside a held beat and stay. Full-file vo_check PASS, 0 word fails. Acting Chief closed J2245 on 10 Nov; lock recorded in VO_STATUS.md (J2475). J5675 now locks a replacement Part01 only in v06; original take remains immutable. J5676 recording and J5677 independent acceptance are still pending; this historical VO PASS does not accept the replacement.",
       "steps": [
         5,
         5
@@ -56,8 +56,8 @@
       "state": "doing",
       "due": "2026-12-08",
       "owner": "Claude",
-      "note": "J4642 63/63 remaining plates complete (10 Dec 00:49-02:50Z, detached tmux J4642-flow started by claudecode, monitored/archived by gemini, 13/13 batches exit=0, 828/828 remaining cr, bal 22442->21614, 886/886 whole-film total, SharedFlowAccounting settled: unposted=0, remaining_reservations=0, liability=0, pending=False, OWB ledger HOS:011=886.0; manifest J4642_REMAINING_COMPLETE_v01.json sha256 32b5fc5c): 36 Veo 3.1 - Lite (180 cr) + 27 Omni 1.2 Flash 720p (648 cr), all 63 MP4s (1280x720, 0 audio, decode_ok=true), receipts, and 0.5s sheets archived on studio-live under hybrid_v01/ strictly PENDING_REVIEW (keep=false). 4 pilot plates KEEP (J5262) and 26 free rows preserved.",
-      "waiting": "Awaiting independent Chief merge of J4642 delivery records PR and J4643 independent non-producer complete picture review of all 63 remaining plates (plus 4 pilot KEEP + 26 free rows) before J4644 final assembly.",
+      "note": "J4642 63/63 remaining plates complete (10 Dec 00:49-02:50Z, detached tmux J4642-flow started by claudecode, monitored/archived by gemini, 13/13 batches exit=0, 828/828 remaining cr, bal 22442->21614, 886/886 whole-film total, SharedFlowAccounting settled: unposted=0, remaining_reservations=0, liability=0, pending=False, OWB ledger HOS:011=886.0; manifest J4642_REMAINING_COMPLETE_v01.json sha256 32b5fc5c): 36 Veo 3.1 - Lite (180 cr) + 27 Omni 1.2 Flash 720p (648 cr), all 63 MP4s (1280x720, 0 audio, decode_ok=true), receipts, and 0.5s sheets archived on studio-live under hybrid_v01/ strictly PENDING_REVIEW (keep=false). 4 pilot plates KEEP (J5262) and 26 free rows preserved. J4643 published FIX audit (PR1032) does not accept the combined set: J5661 scopes 38 scene rows, including P5:04b vapour; J5662 owns graphics/credits and J5663 opening. Original pilot approvals remain historical; no repair or combined-set PASS.",
+      "waiting": "Facts, bounded scene corrections, graphics/credit reconciliation and opening decision, then independent exact-window acceptance before J4643 closes. J4644 remains dependency-held.",
       "since": "2026-12-10",
       "underway": false,
       "steps": [
@@ -72,12 +72,12 @@
       "note": "J4636 retains J2659 timing, locked VO and source overrides; dedicated closing plate; final render must contain no slates.",
       "owner": "codex",
       "underway": false,
-      "waiting": "After J4636 picture chain delivers accepted 93-row set; assembly target 12 Dec, Ben watch 14 Dec"
+      "waiting": "J4643 remains blocked until corrected exact windows and final combined text/credit cues are independently accepted; scope/publication completion alone never releases J4644."
     },
     "thumbnails": {
       "state": "todo",
       "due": "2026-12-12",
-      "waiting": "Brief v01 locked (J3740 / HOS PR #790); \u00a30 Flow Nano Banana 2 key art & serif covers after picture lock"
+      "waiting": "Brief v01 locked (J3740 / HOS PR #790); £0 Flow Nano Banana 2 key art & serif covers after picture lock"
     },
     "ben_ok": {
       "state": "todo",
@@ -91,5 +91,5 @@
     }
   },
   "claims": [],
-  "next": ""
+  "next": "Air moved Thu 17 Dec -> Thu 24 Dec 18:00 London (Chief claude, 13 Dec 19:50Z): 32 of 38 scene windows still need new pictures (J5668), with stills, reviews (J5720, J5669), retime (J5678), review (J4643) and build (J4644) still to come, so the 15 Dec 18:00 watch deadline set on 9 Dec cannot be met. Cut to Ben's watch by Tue 22 Dec 18:00. Not uploaded; nothing on YouTube changes. Lane checks at 17 Dec (7 days) and 22 Dec (2 days)."
 }

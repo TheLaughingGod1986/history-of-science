@@ -1,0 +1,279 @@
+{
+  "job": "J5842",
+  "ref_job": "J5662",
+  "supersedes_rows_from": "GRAPHICS_REPAIRS_MANIFEST_v05.json (P1:07a, P2:07b, P4:06a rebuilt; P2:01, P3:01, P4:01, P5:01 preserved unchanged from J5662_graphics_v05b)",
+  "scope": "Three QA-repaired code-graphic rows from J5841/J5842 plus four unchanged PASSing J5662 chapter cards (GBP 0 / 0 generative credits).",
+  "plan_sha256": "df11c9e00116c7a44390535e0fb569f682735d3f8ed7206ed45926f768ee7238",
+  "stt_sha256": "f7abac2d4bf6c58558eee80e6d201395640d0514988dcbeca795dd21dcf0d577",
+  "film_stage_approved": false,
+  "motion_review": false,
+  "audio_review": false,
+  "spend_gbp": 0,
+  "credits_used": 0,
+  "fps": 30,
+  "frame_size": [
+    1920,
+    1080
+  ],
+  "opening_timing_hold": "P1:07a_cg_three_chapters_map promise at 48.28 s vs standing 15 s milestone depends on J5663 Chief opening ruling; this repair removes the 47.40-50.52 s blank walnut void only while preserving J2659 locked timing and narration.",
+  "delivery_directory": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J5842_graphics_v05c",
+  "preserved_v05b_directory": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J5662_graphics_v05b",
+  "rows": [
+    {
+      "row_id": "P1:07a_cg_three_chapters_map",
+      "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J5842_graphics_v05c/P1_07a_cg_three_chapters_map.mp4",
+      "sha256": "5c12298a3ab2577854784f0fce34691ec480b729100a0cf95abe4dba5e4893ef",
+      "frames": 165,
+      "plan_in_s": 47.4,
+      "plan_out_s": 52.89,
+      "plan_duration_s": 5.49,
+      "actual_duration_s": 5.5,
+      "quantization_error_s": 0.01,
+      "luma_mean_min": 107.43,
+      "luma_p95_min": 192.0,
+      "cues": [
+        {
+          "phrase": "party trick",
+          "word_indices": [
+            146,
+            147
+          ],
+          "raw_stt_indices": [
+            292,
+            294
+          ],
+          "in_s": 50.94,
+          "evidence_end_s": 51.28,
+          "text": "party trick",
+          "out_s": 52.1,
+          "kind": "spoken_label"
+        },
+        {
+          "phrase": "country doctor",
+          "word_indices": [
+            149,
+            150
+          ],
+          "raw_stt_indices": [
+            298,
+            300
+          ],
+          "in_s": 52.2,
+          "evidence_end_s": 52.7,
+          "text": "country doctor",
+          "out_s": 52.89,
+          "kind": "spoken_label"
+        }
+      ],
+      "j5842_action": "rebuilt_v05c_for_picture_qa_polish_gate_pass",
+      "status": "repaired_requires_independent_review",
+      "opening_timing_dependency": "J5663 Chief opening ruling required for 48.28 s vs 15 s promise milestone"
+    },
+    {
+      "row_id": "P2:01_card_p02",
+      "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J5662_graphics_v05b/P2_01_card_p02.mp4",
+      "sha256": "0cf0e444a8bc5813953382f6f656bd44cd33f36f0843216b02831ccf012a5a07",
+      "frames": 89,
+      "plan_in_s": 86.8,
+      "plan_out_s": 89.77,
+      "plan_duration_s": 2.97,
+      "actual_duration_s": 2.966667,
+      "quantization_error_s": -0.003333,
+      "luma_mean_min": 51.56,
+      "luma_p95_min": 91,
+      "cues": [
+        {
+          "kind": "chapter_heading",
+          "roman": "II",
+          "text": "A Gas That Made People Laugh",
+          "in_s": 86.8,
+          "out_s": 88.9,
+          "word_indices": [],
+          "raw_stt_indices": [],
+          "reason": "Readable editorial chapter heading within locked J2659 row boundary and one-label rule"
+        }
+      ],
+      "status": "repaired_requires_independent_review",
+      "j5842_action": "preserved_unchanged_from_v05b_passed_j5841"
+    },
+    {
+      "row_id": "P2:07b_cg_timeline_42yr",
+      "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J5842_graphics_v05c/P2_07b_cg_timeline_42yr.mp4",
+      "sha256": "f624999f2e571fbf77839c3414e9642a88bf77ab84ceebf420b0eca3dec871f1",
+      "frames": 222,
+      "plan_in_s": 147.5,
+      "plan_out_s": 154.9,
+      "plan_duration_s": 7.4,
+      "actual_duration_s": 7.4,
+      "quantization_error_s": 0.0,
+      "luma_mean_min": 55.16,
+      "luma_p95_min": 92.0,
+      "cues": [
+        {
+          "phrase": "March 1842",
+          "word_indices": [
+            368,
+            369
+          ],
+          "raw_stt_indices": [
+            736,
+            738
+          ],
+          "in_s": 149.7,
+          "evidence_end_s": 150.1,
+          "text": "March 1842",
+          "spoken_in_s": 149.0,
+          "out_s": 153.2,
+          "kind": "data_timeline_label",
+          "reconciliation": "Delayed from 149.00 s (and old 149.10 s) to 149.70 s so Crawford Long WHO (146.40-149.60 s) clears with zero overlap."
+        }
+      ],
+      "j5842_action": "rebuilt_v05c_for_picture_qa_polish_gate_pass",
+      "status": "repaired_requires_independent_review"
+    },
+    {
+      "row_id": "P3:01_card_p03",
+      "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J5662_graphics_v05b/P3_01_card_p03.mp4",
+      "sha256": "553b0e0efe901d64c4b904b02d9d8f01798bf41dd98c3a14536fb9ff21cf1163",
+      "frames": 73,
+      "plan_in_s": 175.66,
+      "plan_out_s": 178.08,
+      "plan_duration_s": 2.42,
+      "actual_duration_s": 2.433333,
+      "quantization_error_s": 0.013333,
+      "luma_mean_min": 52.02,
+      "luma_p95_min": 93,
+      "cues": [
+        {
+          "kind": "chapter_heading",
+          "roman": "III",
+          "text": "\"This Is No Humbug\"",
+          "in_s": 175.66,
+          "out_s": 178.08,
+          "word_indices": [],
+          "raw_stt_indices": [],
+          "reason": "Readable editorial chapter heading within locked J2659 row boundary and one-label rule"
+        }
+      ],
+      "status": "repaired_requires_independent_review",
+      "j5842_action": "preserved_unchanged_from_v05b_passed_j5841"
+    },
+    {
+      "row_id": "P4:01_card_p04",
+      "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J5662_graphics_v05b/P4_01_card_p04.mp4",
+      "sha256": "500ccbd60b7dc122bf9bf646ad91f06764e87b88a84e60528e92309df314e24c",
+      "frames": 107,
+      "plan_in_s": 271.88,
+      "plan_out_s": 275.46,
+      "plan_duration_s": 3.58,
+      "actual_duration_s": 3.566667,
+      "quantization_error_s": -0.013333,
+      "luma_mean_min": 51.58,
+      "luma_p95_min": 90,
+      "cues": [
+        {
+          "kind": "chapter_heading",
+          "roman": "IV",
+          "text": "The Fight Over Who Was First",
+          "in_s": 271.88,
+          "out_s": 275.46,
+          "word_indices": [],
+          "raw_stt_indices": [],
+          "reason": "Readable editorial chapter heading within locked J2659 row boundary and one-label rule"
+        }
+      ],
+      "status": "repaired_requires_independent_review",
+      "j5842_action": "preserved_unchanged_from_v05b_passed_j5841"
+    },
+    {
+      "row_id": "P4:06a_cg_master_timeline",
+      "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J5842_graphics_v05c/P4_06a_cg_master_timeline.mp4",
+      "sha256": "d9e406f0cbc98ddb7dc99a6187533e7d3ae1997ffa76ff209a5297b40ba3ac87",
+      "frames": 209,
+      "plan_in_s": 326.94,
+      "plan_out_s": 333.9,
+      "plan_duration_s": 6.96,
+      "actual_duration_s": 6.966667,
+      "quantization_error_s": 0.006667,
+      "luma_mean_min": 61.91,
+      "luma_p95_min": 101.0,
+      "cues": [
+        {
+          "phrase": "two years earlier",
+          "word_indices": [
+            781,
+            782,
+            783
+          ],
+          "raw_stt_indices": [
+            1562,
+            1564,
+            1566
+          ],
+          "in_s": 328.42,
+          "evidence_end_s": 328.82,
+          "text": "1844 — Two years earlier",
+          "out_s": 330.7,
+          "kind": "data_timeline_label",
+          "recap_dates_spoken_before_row": [
+            87.72,
+            149.0,
+            182.6,
+            225.14
+          ]
+        },
+        {
+          "phrase": "Crawford Long",
+          "word_indices": [
+            787,
+            788
+          ],
+          "raw_stt_indices": [
+            1574,
+            1576
+          ],
+          "in_s": 331.3,
+          "evidence_end_s": 331.68,
+          "text": "1842 — Crawford Long",
+          "out_s": 333.9,
+          "kind": "data_timeline_label",
+          "recap_dates_spoken_before_row": [
+            87.72,
+            149.0,
+            182.6,
+            225.14
+          ]
+        }
+      ],
+      "j5842_action": "rebuilt_v05c_for_picture_qa_polish_gate_pass",
+      "status": "repaired_requires_independent_review"
+    },
+    {
+      "row_id": "P5:01_card_p05",
+      "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J5662_graphics_v05b/P5_01_card_p05.mp4",
+      "sha256": "e809f5cfe800ef1095ba7b70b74c77b0a49fb115f8d5df1458b5ac6ae4926eac",
+      "frames": 143,
+      "plan_in_s": 366.26,
+      "plan_out_s": 371.03,
+      "plan_duration_s": 4.77,
+      "actual_duration_s": 4.766667,
+      "quantization_error_s": -0.003333,
+      "luma_mean_min": 51.48,
+      "luma_p95_min": 90,
+      "cues": [
+        {
+          "kind": "chapter_heading",
+          "roman": "V",
+          "text": "Across the Ocean",
+          "in_s": 366.26,
+          "out_s": 369.86,
+          "word_indices": [],
+          "raw_stt_indices": [],
+          "reason": "Readable editorial chapter heading within locked J2659 row boundary and one-label rule"
+        }
+      ],
+      "status": "repaired_requires_independent_review",
+      "j5842_action": "preserved_unchanged_from_v05b_passed_j5841"
+    }
+  ]
+}

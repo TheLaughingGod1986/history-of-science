@@ -15,4 +15,6 @@ Supporting evidence (the private inventory can be supplied through this channel)
 - Final fresh-clone scans: 09:02 UTC 10 Dec (871 heads/tags) and 07:47 UTC 11 Dec (872 heads/tags, 3,495 commits). Both found zero personal-address matches, and no branch or tag reaches a rewritten old commit.
 - All of our working copies were re-cloned from the rewritten history. The original history is kept privately in a verified backup and will not be uploaded publicly.
 
+Addendum (13 December 2026): three later commits carried a personal address in their author or committer identity: e6eb281188315056d2652a3024e61239afb50233 (merge of pull request #1026), 79b79383 (pull request #1028) and 47e7a3ee (merge of pull request #1028). The affected branches were rewritten on 13 December 2026 at 08:08 UTC (32 refs, 54 commits, trees unchanged; new main 369703272098acea57265c2f6bde4d57a8962c74). Pull requests #1026, #1027 and #1028 still hold the old commits through their retained references. Please purge those old commits and cached views too.
+
 Until you confirm the cleanup and we verify it, old pull-request references and cached views are treated as potentially accessible. I understand this cannot remove copies already downloaded elsewhere.

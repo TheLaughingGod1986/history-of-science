@@ -11,9 +11,8 @@ const HOS = "UCXp7HkBIl1LgaznXuZHJyRg";
 const VIDEO = "G0IcPkqhDCg";
 const EXPECT = "2026-12-08T11:30:00Z";
 const TITLE = "What Were Franklin's Bells?";
-const PKG = (
-  "/Volumes/MiniWork/scratch/J4289/hos-wt/02_Video-Projects/008_Lightning-Franklin/10_Shorts/11_Upload-Package/s05_franklins_bells_v02",
-);
+const PKG =
+  "/Volumes/MiniWork/scratch/J4289/hos-wt/02_Video-Projects/008_Lightning-Franklin/10_Shorts/11_Upload-Package/s05_franklins_bells_v02";
 const SRT = path.join(PKG, "Captions/hos_008_s05_franklins_bells_v02.en-GB.srt");
 const OUT = path.join(PKG, "API_READBACK_J4289.json");
 

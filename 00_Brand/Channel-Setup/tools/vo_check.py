@@ -7,11 +7,13 @@ film) against the locked master script:
   FAIL  a spoken word is missing or added (after number/spelling normalisation)
   FAIL  speech mean outside −19 to −28 dB, or peak above −1 dB
   FAIL  a silence longer than 1.5 s (part joins in a full listen file are reported, not failed)
+  FAIL  endpoint incomplete (truncated MP3/WAV frames), last word missing/chopped, or high-level chop (> −18 dB last 10 ms)
   warn  pace under 145 words a minute (the v01 take ran ~140 wpm and 8:58 for 1,283 words)
-  info  duration, pace, loudness, and the time of the first question, the promise and the stakes
+  warn  endpoint last 10 ms RMS above −25 dB (flags for review; replaces retired ≥150 ms < −45 dB raw decay gate)
+  info  duration, pace, loudness, native 10 ms endpoint metrics (stride 1), J2286 qsin delivery rule, and first-minute timings
 
 Usage
-  python3 vo_check.py <audio> --script <…/01_Script/<slug>_script_master_vNN.md> [--part 1] [--json]
+  python3 vo_check.py <audio> --script <…/01_Script/<slug>_script_master_vNN.md> [--part 1] [--compare-wav <wav>] [--json]
 
 --part N checks only that part's lines (Part 01 = everything before "## PART 02").
 Without --part the whole script is used (for the all-parts listen file).
@@ -33,6 +35,11 @@ import subprocess
 import sys
 import unicodedata
 from pathlib import Path
+
+_TOOLS_DIR = Path(__file__).resolve().parent
+if str(_TOOLS_DIR) not in sys.path:
+    sys.path.insert(0, str(_TOOLS_DIR))
+import vo_endpoint  # noqa: E402
 
 MEAN_MIN, MEAN_MAX = -28.0, -19.0
 PEAK_MAX = -1.0
@@ -171,9 +178,32 @@ def transcribe(path: Path):
     try:
         model = WhisperModel("small.en", device="cpu", compute_type="int8")
         segs, _ = model.transcribe(str(path), word_timestamps=True)
-        return [(round(w.start, 2), w.word.strip()) for s in segs for w in s.words]
+        return [(round(w.start, 2), round(w.end, 2), w.word.strip()) for s in segs for w in s.words]
     except TypeError as exc:  # PyAV 19 on Python 3.14: open() got 'metadata_errors'
         return f"transcription crashed ({exc})" 
+
+
+def _word_start_text(item) -> tuple[float, str]:
+    """Accept either (start, word) or (start, end, word) tuples."""
+    if len(item) == 3:
+        return item[0], item[2]
+    return item[0], item[1]
+
+
+def _last_word_info(words) -> dict | None:
+    if not words:
+        return None
+    item = words[-1]
+    if len(item) == 3:
+        start_s, end_s, text = item
+        return {
+            "word": text,
+            "start_s": round(float(start_s), 3),
+            "end_s": round(float(end_s), 3),
+            "duration_s": round(float(end_s) - float(start_s), 3),
+        }
+    start_s, text = item
+    return {"word": text, "start_s": round(float(start_s), 3)}
 
 
 def recheck_window(path: Path, start: float, length: float) -> list[str] | None:
@@ -198,7 +228,7 @@ def contains_in_order(haystack: list[str], needle: list[str]) -> bool:
 
 def first_time(words, phrase: str) -> float | None:
     p = norm(phrase)[:3]
-    seq = [(t, norm(w)) for t, w in words]
+    seq = [(t, norm(w)) for t, w in (_word_start_text(item) for item in words)]
     flat = [(t, x) for t, ws in seq for x in ws]
     for i in range(len(flat) - len(p) + 1):
         if [flat[i + j][1] for j in range(len(p))] == p:
@@ -211,6 +241,8 @@ def main() -> int:
     ap.add_argument("audio", type=Path)
     ap.add_argument("--script", type=Path, required=True)
     ap.add_argument("--part", type=int, default=None)
+    ap.add_argument("--compare-wav", type=Path, default=None,
+                    help="Optional paired 48 kHz stereo WAV measured separately from native MP3")
     ap.add_argument("--json", action="store_true")
     ns = ap.parse_args()
 
@@ -232,6 +264,8 @@ def main() -> int:
     lines = script_lines(ns.script, ns.part)
     script_words = norm(" ".join(lines))
     words = transcribe(ns.audio)
+    last_word: dict | None = None
+    expected_last_word: str | None = None
     if isinstance(words, str):
         # No PASS without listening to the audio (Ben, 4 Oct 2026: align JSON only proves
         # what was sent; 007 Part 03 dropped a clause that the align file still held).
@@ -239,7 +273,14 @@ def main() -> int:
         res["asr"] = None
     else:
         res["asr"] = ASR_MODEL
-        heard = norm(" ".join(w for _, w in words))
+        heard = norm(" ".join(_word_start_text(item)[1] for item in words))
+        last_word = _last_word_info(words)
+        raw_script_tokens = re.findall(r"[A-Za-z0-9'-]+", " ".join(lines))
+        raw_last_is_num = bool(raw_script_tokens and not norm(raw_script_tokens[-1]))
+        if last_word and not norm(last_word["word"]) and raw_last_is_num:
+            expected_last_word = None
+        else:
+            expected_last_word = script_words[-1] if script_words else None
         res["script_words"], res["heard_words"] = len(script_words), len(heard)
         spoken = len(re.findall(r"[A-Za-z0-9']+", " ".join(lines)))
         res["wpm"] = round(spoken / (dur / 60))
@@ -249,7 +290,7 @@ def main() -> int:
         for op, a1, a2, b1, b2 in difflib.SequenceMatcher(None, script_words, heard, autojunk=False).get_opcodes():
             if op == "equal":
                 continue
-            where = words[min(b1, len(words) - 1)][0] if words else 0
+            where = _word_start_text(words[min(b1, len(words) - 1)])[0] if words else 0
             a, b = "".join(script_words[a1:a2]), "".join(heard[b1:b2])
             alike = op == "replace" and difflib.SequenceMatcher(None, a, b).ratio() >= 0.7
             diffs.append({"at": f"{int(where // 60)}:{where % 60:05.2f}", "op": op, "sounds_alike": alike,
@@ -260,7 +301,7 @@ def main() -> int:
         kept = []
         for d, (op, a1, a2, b1, b2) in zip(diffs, [o for o in difflib.SequenceMatcher(None, script_words, heard, autojunk=False).get_opcodes() if o[0] != "equal"]):
             if (a2 - a1) - (b2 - b1) >= 4:
-                where = words[min(b1, len(words) - 1)][0]
+                where = _word_start_text(words[min(b1, len(words) - 1)])[0]
                 start = max(where - 10.0, 0.0)
                 clip = recheck_window(ns.audio, start, 40.0)
                 span = script_words[a1:a2]
@@ -290,6 +331,31 @@ def main() -> int:
                 marks["stakes"] = first_time(words, because)
             res["first_minute"] = marks
 
+    # Raw endpoint check (J5705 / J5709): native decode, every 10 ms frame (stride 1),
+    # file/frame completeness, last word present with plausible duration, no high-level chop.
+    ep_metrics = vo_endpoint.measure_audio_endpoint(ns.audio)
+    ep_gate = vo_endpoint.evaluate_endpoint_gate(
+        ep_metrics,
+        last_word=last_word,
+        expected_last_word=expected_last_word,
+        normalise_fn=norm,
+    )
+    res["endpoint"] = {**ep_metrics, "last_word": last_word, "gate": ep_gate}
+    res["fails"].extend(ep_gate["fails"])
+    res["warns"].extend(ep_gate["warns"])
+    if ns.compare_wav is not None:
+        wav_metrics = vo_endpoint.measure_audio_endpoint(ns.compare_wav)
+        wav_gate = vo_endpoint.evaluate_endpoint_gate(
+            wav_metrics,
+            last_word=last_word,
+            expected_last_word=expected_last_word,
+            normalise_fn=norm,
+        )
+        res["compare_wav_endpoint"] = {**wav_metrics, "last_word": last_word, "gate": wav_gate}
+        res["endpoint_rms_diff_db"] = round(ep_metrics["last_10ms_rms_db"] - wav_metrics["last_10ms_rms_db"], 2)
+        res["fails"].extend(f"compare-wav: {m}" for m in wav_gate["fails"])
+        res["warns"].extend(f"compare-wav: {m}" for m in wav_gate["warns"])
+
     res["verdict"] = "FAIL" if res["fails"] else "PASS"
     if ns.json:
         print(json.dumps(res, indent=2, ensure_ascii=False))
@@ -298,6 +364,13 @@ def main() -> int:
               + (f"  {res.get('wpm')} wpm" if "wpm" in res else ""))
         if res.get("first_minute"):
             print("   first minute: " + "  ".join(f"{k} {v}s" for k, v in res["first_minute"].items()))
+        ep = res.get("endpoint")
+        if ep:
+            print(
+                f"   endpoint ({ep['sample_rate']}Hz {ep['channels']}ch): "
+                f"last_10ms {ep['last_10ms_rms_db']} dB  complete={ep['completeness']['complete']}  "
+                f"verdict={ep['gate']['verdict']}"
+            )
         for x in res["fails"]:
             print(f"   FAIL  {x}")
         for x in res["warns"]:

@@ -264,3 +264,9 @@ Overall FIX, no edit PASS or UAT. New NAS diagnostic contains 57 raw footage bea
 and 47 explicit slates. See `07_Edit-Project/timing_rough_J2652/REVIEW_v03f.md`
 for all seven requested checks, six phone sheets, the opening interpretation for
 Chief and remaining free-art/source work. J2652 remains 2/3. No spend.
+
+## 13 Dec 2026 — J5202 row 63 take 8
+
+Chief codex: **KEEP source 0.00–5.16 s only**, exact video hash and decision in `jobs/reviews/J5202/KEEP.json` and `CHIEF_DECISION.md`. J5201 evidence merged through PR #1024 (`4050c5e9`). Dense-frame decision under J5200; continuous playback remains Ben's finished-cut watch. No film-stage PASS or new generation permission.
+
+Validation output: `ALL CHECKS PASS` (`check_all.sh 02_Video-Projects/013_Darwin-Wallace-Evolution`). Take-8 reservation released after confirmed posted charge; no new spend.

@@ -1,0 +1,55 @@
+{
+  "origin": "J5663",
+  "sequence": [
+    {
+      "kind": "script",
+      "needs": "any",
+      "title": "Draft a compliant anesthesia opening",
+      "plain": "Write the anesthesia opening with its question and promise on time",
+      "id": "J5672"
+    },
+    {
+      "kind": "facts",
+      "needs": "gemini",
+      "title": "Check the revised anesthesia opening claims",
+      "plain": "Check every historical claim in the new anesthesia opening",
+      "id": "J5674"
+    },
+    {
+      "kind": "chief",
+      "needs": "any",
+      "title": "Lock the repaired anesthesia opening and bounded VO scope",
+      "plain": "Approve the checked anesthesia opening and voice recording limits",
+      "id": "J5675"
+    },
+    {
+      "kind": "vo",
+      "needs": "mini",
+      "title": "Record only the locked replacement anesthesia opening",
+      "plain": "Record and check the repaired anesthesia opening",
+      "id": "J5676"
+    },
+    {
+      "kind": "review",
+      "needs": "any",
+      "title": "Accept the replacement anesthesia opening VO",
+      "plain": "Check the new anesthesia voice and opening timings",
+      "id": "J5677"
+    },
+    {
+      "kind": "assembly",
+      "needs": "mini",
+      "title": "Retime anesthesia opening and downstream cues after accepted VO",
+      "plain": "Fit the corrected opening pictures and captions to the new voice",
+      "id": "J5678"
+    }
+  ],
+  "other_repairs": [
+    "J5662",
+    "J5667",
+    "J5668"
+  ],
+  "independent_picture_acceptance": "J5669",
+  "blocked_acceptance_parent": "J4643",
+  "final_assembly": "J4644"
+}
