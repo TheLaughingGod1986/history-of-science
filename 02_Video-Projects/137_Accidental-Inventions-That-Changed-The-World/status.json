@@ -72,10 +72,20 @@
       "waiting": "after picture PASS"
     },
     "thumbnails": {
-      "state": "todo",
+      "state": "doing",
       "due": "2027-01-13",
       "owner": "Codex",
-      "waiting": "08_Thumbnail/THUMBNAIL_BRIEF_v01.md pre-built (J3734); render after Chief VO PASS"
+      "since": "2026-12-17T05:06",
+      "underway": false,
+      "steps": [
+        2,
+        3
+      ],
+      "steps_unit": "long thumbnails built (A + B), awaiting Chief pick",
+      "left": "Chief review & pick",
+      "eta": "2026-12-17",
+      "waiting": "Chief review & pick on J6233 HOS PR",
+      "note": "J6233 (gemini worker, 17 Dec 2026): built long thumbnails A (NEARLY / TRASHED, sha256 46d533102872497c...) and B (WRONG / RESISTOR, sha256 2bc9326ba3078cb9...) from THUMBNAIL_BRIEF_v01.md at 0 Flow credits (Nano Banana 2.1 16:9 x1 High, balance 9980->9980, £0 cash). Verified 168x94 thumb_preview, style_sheet family vs live 001-004, and 8:30 duration badge clearance; masters + preview sheets + create evidence copied to NAS with sha256 parity. Parked for elected Chief (Codex) HOOK/BAND/PHONE review & pick (not approved yet)."
     },
     "ben_ok": {
       "state": "todo",

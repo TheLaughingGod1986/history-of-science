@@ -1,0 +1,52 @@
+{
+  "film": "137",
+  "job": "J6233",
+  "engine": "Flow Image Nano Banana 2.1 16:9 x1 High via the open Flow tab",
+  "price": "0 credits",
+  "styleRefs": [
+    "00_Brand/Channel-Setup/style/long/001_how_did_we_discover_germs.jpg",
+    "01_Character/05_Generation-References/hos-explorer-reference-v01.jpg"
+  ],
+  "plates": {
+    "A": {
+      "hook": "NEARLY TRASHED",
+      "png": "hos_137_thumb_A_nearly_trashed_plate01.png",
+      "jpg": "hos_137_thumb_A_nearly_trashed_plate01.jpg",
+      "createEvidence": "hos_137_thumb_A_nearly_trashed_plate01.create.json",
+      "sha256_png": "a63073a0b3a7d3368cf6505bdd6872a5c9221d9c28125200d19031762e98cfdd",
+      "sha256_jpg": "770b48e3c1e2d75043d266e0a618fa9c5b9123eb3dbbaf02f025e482a41f3e2b",
+      "sha256_create_evidence": "2e3cc1daafe1f635c7af47d8243ea1f7ae4898182d78bbf14a6e9cdfcdb52193",
+      "size": [
+        1280,
+        720
+      ],
+      "creditsBefore": 9980,
+      "creditsAfter": 9980,
+      "creditsUsed": 0,
+      "elapsedSeconds": 47.1,
+      "mintedAt": "2026-12-17T05:02Z"
+    },
+    "B": {
+      "hook": "WRONG RESISTOR",
+      "png": "hos_137_thumb_B_wrong_resistor_plate01.png",
+      "jpg": "hos_137_thumb_B_wrong_resistor_plate01.jpg",
+      "createEvidence": "hos_137_thumb_B_wrong_resistor_plate01.create.json",
+      "sha256_png": "e08ca5f9bed148b025a95762625263bb93344431ed0825dd9817966da4d6c3d8",
+      "sha256_jpg": "a299ecd2fdd177d44469e2130203262ca49c2275f98bcb005184caf7d916faee",
+      "sha256_create_evidence": "4cf379ad604286c5232508e0da6e98e6b76731e447ccfe49ede60cc5fb1a2477",
+      "size": [
+        1280,
+        720
+      ],
+      "creditsBefore": 9980,
+      "creditsAfter": 9980,
+      "creditsUsed": 0,
+      "elapsedSeconds": 40.9,
+      "mintedAt": "2026-12-17T05:03Z"
+    }
+  },
+  "creditsStart": 9980,
+  "liability": 0,
+  "creditsEnd": 9980,
+  "totalCreditsUsed": 0
+}

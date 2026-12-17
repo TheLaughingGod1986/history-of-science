@@ -1626,3 +1626,20 @@ Next: independent non-producer Chief decides a shorter script or other explicitl
 ```
 
 Repository validation: `check_all.sh 02_Video-Projects/137_Accidental-Inventions-That-Changed-The-World` → `ALL CHECKS PASS` (full output CHECK_ALL.txt). Voice desk duration remains FAIL.
+
+## Long Thumbnails v01 Build (J6233, 2026-12-17, gemini worker — parked for Chief pick)
+
+- **Brief:** `08_Thumbnail/THUMBNAIL_BRIEF_v01.md` (J3734), rendered after Chief VO PASS (J6027/J6032/J6033).
+- **Engine & spend:** Google Flow Image `Nano Banana 2.1` (`16:9`, `x1`, `High`) via `/image` direct prompting under `SharedFlowAccounting` writer lock — **0 Flow credits spent** (`9980` before → `9980` after; £0 cash). Style refs: `00_Brand/Channel-Setup/style/long/001_how_did_we_discover_germs.jpg` + `01_Character/05_Generation-References/hos-explorer-reference-v01.jpg`. Lettering: deterministic Python/Pillow Georgia Bold cream + gold serif + gold scroll flourishes (`08_Thumbnail/_compose_hos_137_thumbs_v01.py`).
+- **Title non-repetition (§2.5):** Title A (`Accidental Inventions: 5 Mistakes That Worked`) and Title B (`5 Accidental Inventions That Changed the World`) share zero words with either cover (`NEARLY / TRASHED`, `WRONG / RESISTOR`).
+- **Masters on NAS** (`/Volumes/data/studio-live/History Of Science/02_Video-Projects/137_Accidental-Inventions-That-Changed-The-World/08_Thumbnail/`, all SHA-256 verified):
+  - **Thumb A (Primary — Rubbish-Bin Stakes):** `Selected/hos_137_thumb_A_nearly_trashed_v01.jpg` (`252720` B, sha256 `46d533102872497c040e01ab35466b7107b694a475a63959e59ddff60ee893e9`)
+    - Raw plate: `_assets_v01/hos_137_thumb_A_nearly_trashed_plate01.jpg` (sha256 `770b48e3c1e2d75043d266e0a618fa9c5b9123eb3dbbaf02f025e482a41f3e2b`), immutable create evidence: `_assets_v01/hos_137_thumb_A_nearly_trashed_plate01.create.json` (sha256 `2e3cc1daafe1f635c7af47d8243ea1f7ae4898182d78bbf14a6e9cdfcdb52193`)
+    - Layout: `NEARLY` (cream) / `TRASHED` (gold) box `[36, 64, 540, 248]`, flourishes `y=40..269`; `clearOfHero=true`, `clearOfExplorer=true`, `clearOfBadge=true`.
+    - Previews: `hos_137_thumb_A_nearly_trashed_v01_preview.jpg` (`94624fb63c883eb5...`), `hos_137_thumb_A_nearly_trashed_v01_style.jpg` (`d500c6884c30f806...`).
+  - **Thumb B (Test & Compare B — Pacemaker Hook):** `Selected/hos_137_thumb_B_wrong_resistor_v01.jpg` (`203610` B, sha256 `2bc9326ba3078cb97e19d88bb532966cf886c951f3fe8bf3228da653fea0cb82`)
+    - Raw plate: `_assets_v01/hos_137_thumb_B_wrong_resistor_plate01.jpg` (sha256 `a299ecd2fdd177d44469e2130203262ca49c2275f98bcb005184caf7d916faee`), immutable create evidence: `_assets_v01/hos_137_thumb_B_wrong_resistor_plate01.create.json` (sha256 `4cf379ad604286c5232508e0da6e98e6b76731e447ccfe49ede60cc5fb1a2477`)
+    - Layout: `WRONG` (gold) / `RESISTOR` (cream) box `[60, 64, 504, 252]`, flourishes `y=40..273`; factual 1 MΩ colour bands (brown-black-green-gold); `clearOfHero=true`, `clearOfExplorer=true`, `clearOfBadge=true`.
+    - Previews: `hos_137_thumb_B_wrong_resistor_v01_preview.jpg` (`4ebd1e72fb593191...`), `hos_137_thumb_B_wrong_resistor_v01_style.jpg` (`10a678bd6dad7a39...`).
+  - **Combined sheets:** `hos_137_thumbs_v01_preview_AB.jpg` (`fded9c9c251c95f1...`), `hos_137_thumbs_v01_family.jpg` (`21f04818c8826358...`), `hos_137_thumbs_v01_badge_168.jpg` (`cec1ad92482c9494...`).
+- **Status:** Parked for elected Chief (Codex) HOOK / BAND / PHONE / FAMILY review & pick. No upload, no Studio edit, no thumbnail PASS claimed by worker.
