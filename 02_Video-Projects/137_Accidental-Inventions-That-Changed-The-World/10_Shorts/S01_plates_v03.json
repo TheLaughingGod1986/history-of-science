@@ -1,0 +1,369 @@
+{
+  "short": "S01",
+  "title": "How Did One Wrong Resistor Invent the Pacemaker?",
+  "film": "137_Accidental-Inventions-That-Changed-The-World",
+  "version": "v03_j6235",
+  "written": "2026-12-17",
+  "task": "J6235: no-spend v03 Shorts board with unambiguous cross-cut overlays and 0.40s loop edit recipe",
+  "supersedes": "PR #1189 S01_plates_v02.json (kept unmerged)",
+  "generation_authorized": false,
+  "script": "10_Shorts/SHORTS_SCRIPTS_v03.md",
+  "script_sha256": "885e4b0658dbfd95a70c13f97033838b591585576f6bca86a0930ad793b1306d",
+  "vo_authority": "02_Voiceover/CHIEF_SHORTS_VO_PASS_J6033.md (Claude independent Chief PASS, 17 Dec 2026; atempo 1.03 fallback takes used at 1.00x edit speed)",
+  "vo_file": "02_Voiceover/J3739_shorts_v03/hos137_s01_scriptv03_t1_fallback.wav (NAS studio-live)",
+  "vo_wav_sha256": "7e75c5cab8007101594f22bf5af7269572bcbf87b97071e50271b779a5a9ddd5",
+  "vo_words_file": "02_Voiceover/J3739_shorts_v03/hos137_s01_scriptv03_t1_fallback_words.json",
+  "vo_words_sha256": "bedf8fca56db5cb7ae5c64a20d453794425c23b1eaa8ae756d27e7293eb6ec7a",
+  "take_s": 18.34,
+  "loop_breath_s": 0.4,
+  "total_cut_s": 18.74,
+  "overlay_timeline": [
+    {
+      "id": "S01:OV01",
+      "kind": "CAPTION_F0",
+      "in_s": 0.0,
+      "out_s": 2.0,
+      "duration_s": 2.0,
+      "static_hold_s": 1.65,
+      "priority": "P0_frame0_caption",
+      "text": "One wrong resistor was 100× TOO BIG",
+      "word_anchor": "Frame 0 opening (0.00-2.00s, concrete fact line 1)",
+      "animation": "present_frame0_fade_out_0.35s",
+      "placement": "upper_centre_safe_9x16",
+      "spans_rows": [
+        "S01:R1"
+      ],
+      "crosses_cut": false,
+      "fact_rows": [
+        2
+      ]
+    },
+    {
+      "id": "S01:OV02",
+      "kind": "TEACH_OVERLAY",
+      "in_s": 6.32,
+      "out_s": 8.59,
+      "duration_s": 2.27,
+      "static_hold_s": 1.67,
+      "priority": "P1_teach_overlay_j6033_locked",
+      "text": "10kΩ → 1MΩ",
+      "word_anchor": "100[6.35-6.89] times[6.97-7.42] the[7.46] resistance[7.57-8.25] + 0.34s tail (J6033 lock)",
+      "animation": "hand_inked_0.30s_in_1.67s_hold_0.30s_out",
+      "placement": "16x9_centre_band_clear_of_0_2s_and_9_14s",
+      "spans_rows": [
+        "S01:R2",
+        "S01:R3"
+      ],
+      "crosses_cut": true,
+      "cross_cut_note": "Explicitly crosses the S01:R2 -> S01:R3 picture cut at 8.46 s (6.32-8.46 s over S01:R2, 8.46-8.59 s 0.13 s fade-out tail over S01:R3); clear of 9.00 s title banner by 0.41 s.",
+      "fact_rows": [
+        2
+      ]
+    },
+    {
+      "id": "S01:OV03",
+      "kind": "TITLE_BANNER",
+      "in_s": 9.0,
+      "out_s": 14.0,
+      "duration_s": 5.0,
+      "static_hold_s": 4.4,
+      "priority": "P2_long_title_banner_j6183",
+      "text": "Accidental Inventions: 5 Mistakes That Worked",
+      "word_anchor": "Locked Shorts house title banner window 9.00-14.00 s (never spoken; SHORTS_SCRIPTS_v03.md)",
+      "animation": "soft_fade_0.30s_in_0.30s_out_house_title_banner",
+      "placement": "top_safe_band_9x16",
+      "spans_rows": [
+        "S01:R3",
+        "S01:R4"
+      ],
+      "crosses_cut": true,
+      "cross_cut_note": "Explicitly crosses the S01:R3 -> S01:R4 picture cut at 13.56 s (9.00-13.56 s over S01:R3, 13.56-14.00 s over S01:R4).",
+      "fact_rows": [
+        1
+      ]
+    },
+    {
+      "id": "S01:OV04",
+      "kind": "R7_LOWER_THIRD",
+      "in_s": 14.0,
+      "out_s": 18.44,
+      "duration_s": 4.44,
+      "static_hold_s": 3.84,
+      "priority": "P2_r7_lower_third",
+      "text": "Full story on History of Science",
+      "word_anchor": "Locked R7 window 14.00 s -> total_cut_s (18.74) - 0.30 s = 18.44 s (exits as 0.30 s Frame-0 loop crossfade starts)",
+      "animation": "soft_fade_0.30s_in_0.30s_out",
+      "placement": "lower_third_safe_9x16",
+      "spans_rows": [
+        "S01:R4",
+        "S01:LOOP"
+      ],
+      "crosses_cut": true,
+      "cross_cut_note": "Runs 14.00-18.34 s over S01:R4 and 18.34-18.44 s over S01:R4's 0.10 s post-VO breath, exiting cleanly at 18.44 s before the 0.30 s Frame-0 loop dissolve (18.44-18.74 s).",
+      "fact_rows": [
+        7
+      ]
+    }
+  ],
+  "summary": {
+    "rows": 5,
+    "flow_omni_1_2_flash": 2,
+    "flow_veo_3_1_lite_lower_priority": 2,
+    "reuse_frame0": 1,
+    "start_stills_needed": 4,
+    "video_credits_try1_planned": 36,
+    "still_credits_try1_planned": 0,
+    "video_credits_try1_standard_lite_ref": 46,
+    "overlays": 4
+  },
+  "plates": [
+    {
+      "id": "S01:R1",
+      "board_row": "S01:R1",
+      "row_origin": "v03_j6235",
+      "source_kind": "flow_omni_1_2_flash",
+      "model_justification": "Fragile emissive golden oscilloscope pulse in Frame-0 9:16 hero shot",
+      "explorer": false,
+      "aspect": "9:16",
+      "vo_in_s": 0.0,
+      "vo_out_s": 4.46,
+      "hold_s": 4.46,
+      "spoken": "One wrong resistor sparked modern battery pacemakers.",
+      "continuity_set": "1956 Buffalo electronics workbench framed cleanly in full-bleed 9:16 vertical composition",
+      "camera_move": "Tight vertical push-in from oversized resistor in fingers to pulsing golden oscilloscope behind",
+      "shot_description": "Close-up on a warm 1956 electronics workbench: an engineer's fingers push one oversized colour-banded resistor into a brass-and-bakelite transistor circuit as a crisp golden heartbeat pulse spikes boldly across a curved period oscilloscope screen behind it",
+      "prompt": "Premium 3D cartoon in HOS warm period palette. Close-up on a warm 1956 electronics workbench: an engineer's fingers push one oversized colour-banded resistor into a brass-and-bakelite transistor circuit as a crisp golden heartbeat pulse spikes boldly across a curved period oscilloscope screen behind it Continuity: 1956 Buffalo electronics workbench framed cleanly in full-bleed 9:16 vertical composition. Camera: Tight vertical push-in from oversized resistor in fingers to pulsing golden oscilloscope behind. Warm cinematic lighting, stable illumination, zero flicker. No readable words, letters, dates, or numbers anywhere in frame. Silent picture. Continuous gentle motion through the final frame. No Explorer. No Orbit.",
+      "edit_notes": "Frame-0 hero 9:16 full-bleed plate; moving pulse inside first 1.0 s; source [0.00-0.30s] reused for S01:LOOP crossfade; edit overlays CAPTION_F0 (0.00-2.00s)",
+      "active_overlays": [
+        "S01:OV01"
+      ],
+      "fact_notes_rows": [
+        1,
+        2,
+        3
+      ],
+      "start_still_id": "STILL_S01_R1_9x16",
+      "references": [
+        {
+          "path": "00_Brand/Channel-Setup/style/shorts/hos_004_s01_how_small_cover_live_v06.jpg",
+          "role": "house_style_reference_9x16",
+          "exists": true,
+          "sha256": "4073a3b3c00ce8fbc75a823ee6a0f10b379c370118f67533601dbc38d6868e26"
+        }
+      ],
+      "model_label": "Omni 1.2 Flash",
+      "resolution": "720p (0 cr 1080p upscale, audio stripped, --allow-omni)",
+      "clip_seconds": 6,
+      "video_credits_try1_planned": 18,
+      "video_credits_try1_standard_lite_ref": 18,
+      "video_price_status": "UNCONFIRMED_LIVE_UI (playbook/tool assumes 3 cr/s -> 18 cr 6s / 24 cr 8s; verify 6s/8s options and displayed price before commission)",
+      "still_required": true,
+      "still_model": "Flow Image Nano Banana 2.1",
+      "still_credits_try1_planned": 0,
+      "still_price_status": "UNCONFIRMED_LIVE_UI_9X16 (16:9 observed 0 cr in J6234; verify 9:16 displayed price before commission)",
+      "generation_authorized": false
+    },
+    {
+      "id": "S01:R2",
+      "board_row": "S01:R2",
+      "row_origin": "v03_j6235",
+      "source_kind": "flow_veo_3_1_lite_lower_priority",
+      "model_justification": "Default Veo 3.1 Lite Lower Priority (wooden parts box vertical close-up)",
+      "explorer": false,
+      "aspect": "9:16",
+      "vo_in_s": 4.46,
+      "vo_out_s": 8.46,
+      "hold_s": 4.0,
+      "spoken": "Greatbatch grabbed 100 times the resistance.",
+      "continuity_set": "Same 1956 Buffalo electronics workbench as S01:R1, vertical 9:16 framing",
+      "camera_move": "Overhead 9:16 close-up tilting into the wooden resistor parts tray",
+      "shot_description": "An electrical engineer's hand reaches briskly into a wooden compartmented parts tray filled with small colour-banded resistors and lifts out one conspicuously oversized banded resistor",
+      "prompt": "Premium 3D cartoon in HOS warm period palette. An electrical engineer's hand reaches briskly into a wooden compartmented parts tray filled with small colour-banded resistors and lifts out one conspicuously oversized banded resistor Continuity: Same 1956 Buffalo electronics workbench, vertical 9:16 framing. Camera: Overhead 9:16 close-up tilting into the wooden resistor parts tray. Warm cinematic lighting, stable illumination, zero flicker. No readable words, letters, dates, or numbers anywhere in frame. Silent picture. Continuous gentle motion through the final frame. No Explorer. No Orbit.",
+      "edit_notes": "Edit begins J6033-locked teach overlay '10kΩ → 1MΩ' at 6.32s (16:9 centre band, hand-inked) and explicitly carries it across the 8.46s cut into S01:R3 until 8.59s",
+      "active_overlays": [
+        "S01:OV02"
+      ],
+      "fact_notes_rows": [
+        2
+      ],
+      "start_still_id": "STILL_S01_R2_9x16",
+      "references": [
+        {
+          "path": "00_Brand/Channel-Setup/style/shorts/hos_004_s01_how_small_cover_live_v06.jpg",
+          "role": "house_style_reference_9x16",
+          "exists": true,
+          "sha256": "4073a3b3c00ce8fbc75a823ee6a0f10b379c370118f67533601dbc38d6868e26"
+        },
+        {
+          "path": "04_Generated-Clips/01_Raw/S01_R1_keep_frame.jpg (pending predecessor KEEP)",
+          "role": "continuity_set_reference",
+          "predecessor_row": "S01:R1",
+          "exists": false
+        }
+      ],
+      "model_label": "Veo 3.1 - Lite [Lower Priority]",
+      "resolution": "1080p (default planning tier; Standard Lite 5 cr is NOT automatic fallback)",
+      "clip_seconds": 8,
+      "video_credits_try1_planned": 0,
+      "video_credits_try1_standard_lite_ref": 5,
+      "video_price_status": "POLICY_0CR_ULTRA_20X (verify 0 cr Lower Priority display before commission; 5 cr Standard ref only)",
+      "still_required": true,
+      "still_model": "Flow Image Nano Banana 2.1",
+      "still_credits_try1_planned": 0,
+      "still_price_status": "UNCONFIRMED_LIVE_UI_9X16 (16:9 observed 0 cr in J6234; verify 9:16 displayed price before commission)",
+      "generation_authorized": false
+    },
+    {
+      "id": "S01:R3",
+      "board_row": "S01:R3",
+      "row_origin": "v03_j6235",
+      "source_kind": "flow_omni_1_2_flash",
+      "model_justification": "Fragile emissive golden oscilloscope trace pulsing and pausing cleanly in 9:16",
+      "explorer": false,
+      "aspect": "9:16",
+      "vo_in_s": 8.46,
+      "vo_out_s": 13.56,
+      "hold_s": 5.1,
+      "spoken": "His circuit pulsed, then paused one second like a heartbeat.",
+      "continuity_set": "Same 1956 Buffalo electronics workbench as S01:R1",
+      "camera_move": "Vertical macro push onto the glowing oscilloscope glass beside the wired transistor board",
+      "shot_description": "Across the curved period oscilloscope screen, a razor-sharp golden spike flashes upward briefly, rests completely flat along the glowing baseline for one full second, and beats sharply again like a calm human heart",
+      "prompt": "Premium 3D cartoon in HOS warm period palette. Across the curved period oscilloscope screen, a razor-sharp golden spike flashes upward briefly, rests completely flat along the glowing baseline for one full second, and beats sharply again like a calm human heart Continuity: Same 1956 Buffalo electronics workbench. Camera: Vertical macro push onto the glowing oscilloscope glass beside the wired transistor board. Warm cinematic lighting, stable illumination, zero flicker. No readable words, letters, dates, or numbers anywhere in frame. Silent picture. Continuous gentle motion through the final frame. No Explorer. No Orbit.",
+      "edit_notes": "Edit finishes '10kΩ → 1MΩ' cross-cut tail (8.46-8.59s), then opens 9.00-14.00s long-title banner (crosses 13.56s cut into S01:R4)",
+      "active_overlays": [
+        "S01:OV02",
+        "S01:OV03"
+      ],
+      "fact_notes_rows": [
+        3
+      ],
+      "start_still_id": "STILL_S01_R3_9x16",
+      "references": [
+        {
+          "path": "00_Brand/Channel-Setup/style/shorts/hos_004_s01_how_small_cover_live_v06.jpg",
+          "role": "house_style_reference_9x16",
+          "exists": true,
+          "sha256": "4073a3b3c00ce8fbc75a823ee6a0f10b379c370118f67533601dbc38d6868e26"
+        },
+        {
+          "path": "04_Generated-Clips/01_Raw/S01_R2_keep_frame.jpg (pending predecessor KEEP)",
+          "role": "continuity_set_reference",
+          "predecessor_row": "S01:R2",
+          "exists": false
+        }
+      ],
+      "model_label": "Omni 1.2 Flash",
+      "resolution": "720p (0 cr 1080p upscale, audio stripped, --allow-omni)",
+      "clip_seconds": 6,
+      "video_credits_try1_planned": 18,
+      "video_credits_try1_standard_lite_ref": 18,
+      "video_price_status": "UNCONFIRMED_LIVE_UI (playbook/tool assumes 3 cr/s -> 18 cr 6s / 24 cr 8s; verify 6s/8s options and displayed price before commission)",
+      "still_required": true,
+      "still_model": "Flow Image Nano Banana 2.1",
+      "still_credits_try1_planned": 0,
+      "still_price_status": "UNCONFIRMED_LIVE_UI_9X16 (16:9 observed 0 cr in J6234; verify 9:16 displayed price before commission)",
+      "generation_authorized": false
+    },
+    {
+      "id": "S01:R4",
+      "board_row": "S01:R4",
+      "row_origin": "v03_j6235",
+      "source_kind": "flow_veo_3_1_lite_lower_priority",
+      "model_justification": "Default Veo 3.1 Lite Lower Priority (1960 operating theatre palm close-up)",
+      "explorer": false,
+      "aspect": "9:16",
+      "vo_in_s": 13.56,
+      "vo_out_s": 18.34,
+      "hold_s": 4.78,
+      "spoken": "In 1960, it was implanted, proving once again how",
+      "continuity_set": "June 1960 Buffalo operating theatre, warm vertical 9:16 framing",
+      "camera_move": "Slow vertical push onto a gloved surgical palm holding the compact sealed pacemaker",
+      "shot_description": "In a softly lit 1960 operating theatre, a gloved surgical palm holds Greatbatch's compact two-cubic-inch rounded epoxy-sealed battery pacemaker cleanly in centre frame while a steady warm monitor glows softly behind",
+      "prompt": "Premium 3D cartoon in HOS warm period palette. In a softly lit 1960 operating theatre, a gloved surgical palm holds Greatbatch's compact two-cubic-inch rounded epoxy-sealed battery pacemaker cleanly in centre frame while a steady warm monitor glows softly behind Continuity: June 1960 Buffalo operating theatre, warm vertical 9:16 framing. Camera: Slow vertical push onto a gloved surgical palm holding the compact sealed pacemaker. Warm cinematic lighting, stable illumination, zero flicker. No readable words, letters, dates, or numbers anywhere in frame. Silent picture. Continuous gentle motion through the final frame. No Explorer. No Orbit.",
+      "edit_notes": "Clean Flow prompt (no match-cut instruction); edit finishes title banner (13.56-14.00s), runs R7 lower-third (14.00-18.44s), and uses clip tail [4.78-5.18s] for S01:LOOP",
+      "active_overlays": [
+        "S01:OV03",
+        "S01:OV04"
+      ],
+      "fact_notes_rows": [
+        7
+      ],
+      "start_still_id": "STILL_S01_R4_9x16",
+      "references": [
+        {
+          "path": "00_Brand/Channel-Setup/style/shorts/hos_004_s01_how_small_cover_live_v06.jpg",
+          "role": "house_style_reference_9x16",
+          "exists": true,
+          "sha256": "4073a3b3c00ce8fbc75a823ee6a0f10b379c370118f67533601dbc38d6868e26"
+        }
+      ],
+      "model_label": "Veo 3.1 - Lite [Lower Priority]",
+      "resolution": "1080p (default planning tier; Standard Lite 5 cr is NOT automatic fallback)",
+      "clip_seconds": 8,
+      "video_credits_try1_planned": 0,
+      "video_credits_try1_standard_lite_ref": 5,
+      "video_price_status": "POLICY_0CR_ULTRA_20X (verify 0 cr Lower Priority display before commission; 5 cr Standard ref only)",
+      "still_required": true,
+      "still_model": "Flow Image Nano Banana 2.1",
+      "still_credits_try1_planned": 0,
+      "still_price_status": "UNCONFIRMED_LIVE_UI_9X16 (16:9 observed 0 cr in J6234; verify 9:16 displayed price before commission)",
+      "generation_authorized": false
+    },
+    {
+      "id": "S01:LOOP",
+      "board_row": "S01:R1",
+      "row_origin": "v03_j6235",
+      "source_kind": "reuse_frame0",
+      "model_justification": "Edit-only 0.40 s loop breath reusing approved R4 clip tail and R1 Frame-0 lead-in (zero mint)",
+      "explorer": false,
+      "aspect": "9:16",
+      "vo_in_s": 18.34,
+      "vo_out_s": 18.74,
+      "hold_s": 0.4,
+      "spoken": "",
+      "shot_description": "Edit-only 0.40 s loop breath: 0.10 s post-VO hold on S01:R4 (18.34-18.44s, source [4.78-4.88s]) followed by 0.30 s crossfade (18.44-18.74s) from S01:R4 source [4.88-5.18s] into S01:R1 Frame-0 source [0.00-0.30s]",
+      "prompt": null,
+      "loop_edit_recipe": {
+        "post_vo_tail_cut_in_s": 18.34,
+        "post_vo_tail_cut_out_s": 18.44,
+        "post_vo_tail_source_row": "S01:R4",
+        "post_vo_tail_source_interval_s": [
+          4.78,
+          4.88
+        ],
+        "crossfade_cut_in_s": 18.44,
+        "crossfade_cut_out_s": 18.74,
+        "crossfade_duration_s": 0.3,
+        "crossfade_from_row": "S01:R4",
+        "crossfade_from_source_interval_s": [
+          4.88,
+          5.18
+        ],
+        "crossfade_to_row": "S01:R1",
+        "crossfade_to_source_interval_s": [
+          0.0,
+          0.3
+        ],
+        "continuous_motion_note": "Both source intervals are moving clips (zero freeze); crossfade 0.30 s obeys Shorts house rules <= 0.3 s."
+      },
+      "edit_notes": "Zero new generation. R7 lower-third exits at 18.44 s cleanly before the 0.30 s Frame-0 crossfade.",
+      "active_overlays": [
+        "S01:OV04"
+      ],
+      "fact_notes_rows": [],
+      "start_still_id": null,
+      "references": [],
+      "model_label": "Edit / Code (no Flow generation)",
+      "resolution": "1080p / 9:16 edit native",
+      "clip_seconds": 0,
+      "video_credits_try1_planned": 0,
+      "video_credits_try1_standard_lite_ref": 0,
+      "video_price_status": "VERIFIED_0CR_EDIT_LOCAL",
+      "still_required": false,
+      "still_model": null,
+      "still_credits_try1_planned": 0,
+      "still_price_status": "NOT_APPLICABLE_0CR",
+      "generation_authorized": false
+    }
+  ]
+}

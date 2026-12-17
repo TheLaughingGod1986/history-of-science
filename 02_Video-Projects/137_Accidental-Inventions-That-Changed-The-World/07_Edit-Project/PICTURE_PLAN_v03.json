@@ -1,0 +1,300 @@
+{
+  "film": "137",
+  "slug": "137_Accidental-Inventions-That-Changed-The-World",
+  "working_title": "Accidental Inventions: 5 Mistakes That Worked",
+  "air_date": "2027-01-21",
+  "ben_watch": "2027-01-18",
+  "version": "v03_j6235",
+  "written": "2026-12-17",
+  "task": "J6235",
+  "supersedes": "PICTURE_PLAN_v01.json (kept on main) and PR #1189 PICTURE_PLAN_v02.json (kept unmerged)",
+  "status": "READY_FOR_INDEPENDENT_CHIEF_REVIEW",
+  "generation_authorized": false,
+  "authorized_spend_cap_credits": 0,
+  "script_authority": {
+    "long_script": "01_Script/accidental_inventions_script_master_v02.md",
+    "long_script_sha256": "d2a359c4cb30b707b9ac723693372c6faba1d65ca1d32d8241a2b9a3c25caecb",
+    "long_lock": "J3687 KEEP (25 Nov 2026, HOS PR #775 merged b4622600)",
+    "fact_notes": "01_Script/FACT_NOTES_v02.md",
+    "fact_notes_sha256": "7f5020911bbc8dd5e2f9c2911095c8fd7657ef8b029575fb071e1bcccc6df4b4",
+    "shorts_script": "10_Shorts/SHORTS_SCRIPTS_v03.md",
+    "shorts_script_sha256": "885e4b0658dbfd95a70c13f97033838b591585576f6bca86a0930ad793b1306d",
+    "shorts_lock": "J6183 (Claude independent Chief, 16 Dec 2026)"
+  },
+  "vo_authority": {
+    "long": {
+      "ruling": "02_Voiceover/CHIEF_VO_RULING_J6027.md (KEEP Parts 01-05 v01, conditional on J6032 checker rerun)",
+      "rerun_evidence_pr": "HOS PR #1136 (open, unmerged on main), commit fe40a47fcfbc1b1399796d3405cb1319233294a2",
+      "rerun_file": "02_Voiceover/J3739_v01/RERUN_vo_check.md (Parts 02-05 PASS; Part 01 retains only expressly accepted Åke flag)",
+      "publication_note": "J6235 does not merge or approve PR #1136; PR #1136 resolves through its own existing review before production spend."
+    },
+    "shorts": {
+      "ruling": "02_Voiceover/CHIEF_SHORTS_VO_PASS_J6033.md (Claude independent Chief PASS, 17 Dec 2026)",
+      "s01_fallback_wav": "02_Voiceover/J3739_shorts_v03/hos137_s01_scriptv03_t1_fallback.wav",
+      "s01_wav_sha256": "7e75c5cab8007101594f22bf5af7269572bcbf87b97071e50271b779a5a9ddd5",
+      "s02_fallback_wav": "02_Voiceover/J3739_shorts_v03/hos137_s02_scriptv03_t1_fallback.wav",
+      "s02_wav_sha256": "d3151d85d408dd197c0e43187058735b48b5e0bad6c5a8798c09c125e747af5f"
+    }
+  },
+  "timing_source": {
+    "assumption": "NO SPEED CHANGE (1.00x raw approved Parts 01-05 WAVs, zero pause trimming; Shorts use J6033-passed 1.03 fallback WAVs at 1.00x edit playback). Any later permitted §4 pause trim (>0.6s -> 0.6s) or atempo <=1.06 transform MUST retime all boards, overlays, and chapters before assembly.",
+    "long_vo_total_s": 592.88,
+    "inter_part_breaths_s": 2.4,
+    "chapter_cards_total_s": 6.0,
+    "end_breath_s": 0.6,
+    "end_card_s": 3.5,
+    "full_long_runtime_s": 605.38,
+    "full_long_runtime_mmss": "10:05.38",
+    "chapters": [
+      {
+        "part": "01",
+        "title": "The Wrong Resistor",
+        "chapter_card_id": null,
+        "breath_before_card_s": 0.0,
+        "card_film_in_s": 0.0,
+        "card_film_out_s": 0.0,
+        "vo_film_in_s": 0.0,
+        "youtube_timestamp": "0:00",
+        "replaces_old_script_label": "0:00"
+      },
+      {
+        "part": "02",
+        "title": "The Hot Stove Spill",
+        "chapter_card_id": "P2:01",
+        "breath_before_card_s": 0.6,
+        "card_film_in_s": 122.04,
+        "card_film_out_s": 123.54,
+        "vo_film_in_s": 123.54,
+        "youtube_timestamp": "2:02",
+        "replaces_old_script_label": "1:40"
+      },
+      {
+        "part": "03",
+        "title": "The Flask That Refused to Shatter",
+        "chapter_card_id": "P3:01",
+        "breath_before_card_s": 0.6,
+        "card_film_in_s": 253.82,
+        "card_film_out_s": 255.32,
+        "vo_film_in_s": 255.32,
+        "youtube_timestamp": "4:13",
+        "replaces_old_script_label": "3:25"
+      },
+      {
+        "part": "04",
+        "title": "The Mouldy Dish",
+        "chapter_card_id": "P4:01",
+        "breath_before_card_s": 0.6,
+        "card_film_in_s": 356.64,
+        "card_film_out_s": 358.14,
+        "vo_film_in_s": 358.14,
+        "youtube_timestamp": "5:56",
+        "replaces_old_script_label": "4:55"
+      },
+      {
+        "part": "05",
+        "title": "The Glue That Wouldn't Hold",
+        "chapter_card_id": "P5:01",
+        "breath_before_card_s": 0.6,
+        "card_film_in_s": 482.74,
+        "card_film_out_s": 484.24,
+        "vo_film_in_s": 484.24,
+        "youtube_timestamp": "8:02",
+        "replaces_old_script_label": "6:40"
+      }
+    ]
+  },
+  "flow_model_policy": {
+    "effective": "2026-12-05 (J3691 Google Flow retirement of Veo 3.1 Fast/Quality)",
+    "planning_default": "Veo 3.1 - Lite [Lower Priority] (0 cr policy on Ultra 20x; Standard Lite 5 cr is NOT an automatic fallback)",
+    "fragile_light_and_explorer": "Flow Omni 1.2 Flash (720p only, audio stripped, --allow-omni; bounded first-use style UAT required; 6s/8s options and 3 cr/s price unconfirmed live UI)",
+    "start_stills": "Flow Image Nano Banana 2.1 (1 start still per distinct generated video row; 16:9 observed 0 cr in J6234, 9:16 & live pricing unconfirmed before commission)",
+    "route_lock": "Google Flow only (HOS picture_route: flow_only). No Vertex route.",
+    "reuse_policy": "Budget every distinct coverage row as a separate candidate generation. No blanket reuse."
+  },
+  "flow_accounting_state": {
+    "posted_ai_spend_ledger": {
+      "path": "orbit-with-ben/05_Analytics/ai_spend/ledger.jsonl",
+      "last_flow_left_credits": 9954,
+      "last_flow_at": "2026-12-14T11:32:08+00:00",
+      "cycle_logged_spend": 3160.0,
+      "note": "Authoritative posted ledger record as of J6235 run; shared main was NOT dirtied."
+    },
+    "attributed_unposted_observations": [
+      {
+        "source": "J6232 (claudecode, PR #1189)",
+        "observed_credits": 9980,
+        "observed_at": "2026-12-17T05:12Z",
+        "resets": "2027-01-12 19:14",
+        "status": "attributed observation, NOT a reservation or posted ledger transaction"
+      },
+      {
+        "source": "J6234 (FLOW_MINT_LOG_J6234_v02.json)",
+        "observed_credits": 9980,
+        "observed_at": "2026-12-17T05:24Z-05:25Z",
+        "credits_used": 0,
+        "status": "attributed 0-cr Nano Banana 2.1 thumbnail plate log"
+      }
+    ],
+    "unreconciled_ledger_delta_credits": 26,
+    "known_shared_pool_pending_items": [
+      "HOS:011 J6044/J6046 (0-cr guarded start stills, blocked)",
+      "J4659 (guarded failed-generation accounting reconciliation, blocked)",
+      "Future HOS and OWB builds sharing the same Google AI Ultra 20x Flow credit pool"
+    ],
+    "required_before_commission": "Verify fresh live Flow balance + pending shared liabilities and post through normal ai_spend.py transaction before authorizing spend."
+  },
+  "per_part": [
+    {
+      "part": "01",
+      "vo_wav_sha256": "76fbf98d7c6843c64345076a3252019d3b9443a45447242c6475056ce37bea73",
+      "vo_words_sha256": "2fa0b5724bbcff54e67d6ea93ceae2f468685a67a5d5f1e911fa64d4707967ad",
+      "vo_duration_s": 121.44,
+      "film_offset_s": 0.0,
+      "rows": 26,
+      "flow_omni_1_2_flash": 12,
+      "flow_veo_3_1_lite_lower_priority": 14,
+      "chapter_or_end_card": 0,
+      "start_stills_needed": 26,
+      "video_credits_try1_planned": 228,
+      "still_credits_try1_planned": 0,
+      "video_credits_try1_standard_lite_ref": 298,
+      "overlays": 19,
+      "holds_outside_4_6s": []
+    },
+    {
+      "part": "02",
+      "vo_wav_sha256": "340f3641b7a57fe4b8b0bf7b8cc2ab70ee51c0a67bffdb14db7680f4474f3048",
+      "vo_words_sha256": "f78880f20405d02e713fd43b62b385d431171ed6e3bc0a6ac8a5638f200b1b2c",
+      "vo_duration_s": 129.68,
+      "film_offset_s": 123.54,
+      "rows": 27,
+      "flow_omni_1_2_flash": 5,
+      "flow_veo_3_1_lite_lower_priority": 21,
+      "chapter_or_end_card": 1,
+      "start_stills_needed": 26,
+      "video_credits_try1_planned": 102,
+      "still_credits_try1_planned": 0,
+      "video_credits_try1_standard_lite_ref": 207,
+      "overlays": 11,
+      "holds_outside_4_6s": []
+    },
+    {
+      "part": "03",
+      "vo_wav_sha256": "3a63e9660a147d2dfad8e9a32147f8678b5e73f1b4ac7d30e9e321b7a38cf17d",
+      "vo_words_sha256": "ab67f7b251a0ca38c902082e67f4c1bef9ca6e5edcbcfb34484bdb8a9d396d61",
+      "vo_duration_s": 100.72,
+      "film_offset_s": 255.32,
+      "rows": 22,
+      "flow_omni_1_2_flash": 7,
+      "flow_veo_3_1_lite_lower_priority": 14,
+      "chapter_or_end_card": 1,
+      "start_stills_needed": 21,
+      "video_credits_try1_planned": 138,
+      "still_credits_try1_planned": 0,
+      "video_credits_try1_standard_lite_ref": 208,
+      "overlays": 8,
+      "holds_outside_4_6s": []
+    },
+    {
+      "part": "04",
+      "vo_wav_sha256": "20e829cd82889175353081690b66e9dfb7a0cd3550e46496c7ef632fe3cd5835",
+      "vo_words_sha256": "ff6f02a68a629140e41b7140a0e43a8fca232482f095487508a204f049c93f40",
+      "vo_duration_s": 124.0,
+      "film_offset_s": 358.14,
+      "rows": 26,
+      "flow_omni_1_2_flash": 4,
+      "flow_veo_3_1_lite_lower_priority": 21,
+      "chapter_or_end_card": 1,
+      "start_stills_needed": 25,
+      "video_credits_try1_planned": 78,
+      "still_credits_try1_planned": 0,
+      "video_credits_try1_standard_lite_ref": 183,
+      "overlays": 16,
+      "holds_outside_4_6s": []
+    },
+    {
+      "part": "05",
+      "vo_wav_sha256": "28e47f246c82eb97568da4169b6d5e0cc4ab376bb5369bba5adac12e5fd77ad2",
+      "vo_words_sha256": "9a7ba6126d71bc88718a45a91963f03631e0bc0355ea64c8d1c41f61f5ae9004",
+      "vo_duration_s": 117.04,
+      "film_offset_s": 484.24,
+      "rows": 28,
+      "flow_omni_1_2_flash": 3,
+      "flow_veo_3_1_lite_lower_priority": 23,
+      "chapter_or_end_card": 2,
+      "start_stills_needed": 26,
+      "video_credits_try1_planned": 54,
+      "still_credits_try1_planned": 0,
+      "video_credits_try1_standard_lite_ref": 169,
+      "overlays": 16,
+      "holds_outside_4_6s": []
+    }
+  ],
+  "shorts": [
+    {
+      "short": "S01",
+      "title": "How Did One Wrong Resistor Invent the Pacemaker?",
+      "vo_wav_sha256": "7e75c5cab8007101594f22bf5af7269572bcbf87b97071e50271b779a5a9ddd5",
+      "vo_words_sha256": "bedf8fca56db5cb7ae5c64a20d453794425c23b1eaa8ae756d27e7293eb6ec7a",
+      "take_s": 18.34,
+      "loop_breath_s": 0.4,
+      "total_cut_s": 18.74,
+      "rows": 5,
+      "flow_omni_1_2_flash": 2,
+      "flow_veo_3_1_lite_lower_priority": 2,
+      "reuse_frame0": 1,
+      "start_stills_needed": 4,
+      "video_credits_try1_planned": 36,
+      "still_credits_try1_planned": 0,
+      "video_credits_try1_standard_lite_ref": 46,
+      "overlays": 4
+    },
+    {
+      "short": "S02",
+      "title": "How Did Failed Glue Accidentally Invent Post-it Notes?",
+      "vo_wav_sha256": "d3151d85d408dd197c0e43187058735b48b5e0bad6c5a8798c09c125e747af5f",
+      "vo_words_sha256": "cfaf919d070384004f67427e67e39409bca50086a338432b5a979ae3e56f9e0d",
+      "take_s": 18.25,
+      "loop_breath_s": 0.4,
+      "total_cut_s": 18.65,
+      "rows": 5,
+      "flow_omni_1_2_flash": 0,
+      "flow_veo_3_1_lite_lower_priority": 4,
+      "reuse_frame0": 1,
+      "start_stills_needed": 4,
+      "video_credits_try1_planned": 0,
+      "still_credits_try1_planned": 0,
+      "video_credits_try1_standard_lite_ref": 20,
+      "overlays": 3
+    }
+  ],
+  "totals": {
+    "total_rows": 139,
+    "distinct_video_generations": 132,
+    "omni_1_2_flash_rows": 33,
+    "omni_6s_rows": 26,
+    "omni_8s_rows": 7,
+    "veo_lite_lower_priority_rows": 99,
+    "card_rows": 5,
+    "loop_reuse_rows": 2,
+    "start_stills_needed_total": 132,
+    "start_stills_16x9": 124,
+    "start_stills_9x16": 8,
+    "explorer_rows": 4,
+    "video_credits_try1_planned_lp": 636,
+    "still_credits_try1_planned": 0,
+    "combined_credits_try1_planned_lp": 636,
+    "planning_estimate_1_5x_bounded_retry_lp": 954,
+    "planning_estimate_2x_retry_lp": 1272,
+    "video_credits_try1_standard_lite_reference_only": 1131,
+    "cap_or_reservation_notice": "Planning estimates ONLY. Not an authorized credit cap or reservation. Chief sets actual row/take limits, first-use style UAT sample, total cap, and accounting guards in a separate commission."
+  },
+  "companions": {
+    "overlay_timeline": "07_Edit-Project/OVERLAY_TIMELINE_v03.json",
+    "asset_manifest": "07_Edit-Project/ASSET_MANIFEST_v03.json",
+    "timing_audit": "07_Edit-Project/TIMING_AUDIT_v03.json",
+    "shot_list": "07_Edit-Project/SHOT_LIST_v03.md",
+    "cost_manifest": "07_Edit-Project/COST_MANIFEST_v03.md",
+    "fix_response": "07_Edit-Project/FIX_RESPONSE_J6235_v03.md"
+  }
+}

@@ -1,0 +1,1420 @@
+{
+  "part": "01",
+  "film": "137_Accidental-Inventions-That-Changed-The-World",
+  "version": "v03_j6235",
+  "written": "2026-12-17",
+  "task": "J6235: no-spend v03 picture plan revision resolving all 6 J6232 fixes",
+  "supersedes": "part-01_plates_v01.json (kept on main) and PR #1189 part-01_plates_v02.json (kept unmerged)",
+  "generation_authorized": false,
+  "vo_authority": {
+    "long_ruling": "02_Voiceover/CHIEF_VO_RULING_J6027.md (KEEP Parts 01-05 v01, conditional on J6032 rerun)",
+    "rerun_prerequisite": "HOS PR #1136 commit fe40a47fcfbc1b1399796d3405cb1319233294a2 (RERUN_vo_check.md: Parts 02-05 PASS, Part 01 retains only expressly accepted Åke flag; PR #1136 still open and resolves through its own review)",
+    "speed_assumption": "1.00x raw approved WAV, zero pause trimming (any later §4 pause trim or atempo <= 1.06 requires retiming this board and OVERLAY_TIMELINE_v03.json)"
+  },
+  "vo_file": "02_Voiceover/J3739_v01/hos137_part01_v01.wav (NAS studio-live)",
+  "vo_wav_sha256": "76fbf98d7c6843c64345076a3252019d3b9443a45447242c6475056ce37bea73",
+  "vo_words_file": "02_Voiceover/J3739_v01/stt/hos137_part01_v01/stt_raw.json",
+  "vo_words_sha256": "2fa0b5724bbcff54e67d6ea93ceae2f468685a67a5d5f1e911fa64d4707967ad",
+  "vo_duration_s": 121.44,
+  "film_offset_s": 0.0,
+  "overlay_timeline_file": "07_Edit-Project/OVERLAY_TIMELINE_v03.json",
+  "summary": {
+    "rows": 26,
+    "flow_omni_1_2_flash": 12,
+    "flow_veo_3_1_lite_lower_priority": 14,
+    "chapter_or_end_card": 0,
+    "start_stills_needed": 26,
+    "video_credits_try1_planned": 228,
+    "still_credits_try1_planned": 0,
+    "video_credits_try1_standard_lite_ref": 298,
+    "overlays": 19,
+    "holds_outside_4_6s": []
+  },
+  "plates": [
+    {
+      "id": "P1:01",
+      "board_row": "P1:01",
+      "row_origin": "v01",
+      "source_kind": "flow_omni_1_2_flash",
+      "model_justification": "Fragile emissive CRT oscilloscope glow and pulsing trace in hero opening",
+      "explorer": false,
+      "aspect": "16:9",
+      "vo_in_s": 0.0,
+      "vo_out_s": 5.92,
+      "hold_s": 5.92,
+      "film_in_s": 0.0,
+      "film_out_s": 5.92,
+      "anchor_s": 0.0,
+      "anchor_words": "How did five",
+      "first_shot_drift_s": 0.0,
+      "spoken": "How did five laboratory mistakes survive the rubbish bin and remake the modern world?",
+      "continuity_set": "1956 Buffalo electronics workbench, warm tungsten desk lamp out of upper frame",
+      "camera_move": "Slow push-in from close workbench medium to glowing oscilloscope screen",
+      "shot_description": "An engineer's fingers push one oversized colour-banded resistor into a brass-and-bakelite transistor circuit beside a period oscilloscope; a crisp golden heartbeat pulse spikes cleanly across the curved glass screen",
+      "prompt": "Premium 3D cartoon in HOS warm period palette. An engineer's fingers push one oversized colour-banded resistor into a brass-and-bakelite transistor circuit beside a period oscilloscope; a crisp golden heartbeat pulse spikes cleanly across the curved glass screen Continuity: 1956 Buffalo electronics workbench, warm tungsten desk lamp out of upper frame. Camera: Slow push-in from close workbench medium to glowing oscilloscope screen. Warm cinematic lighting, stable illumination, zero flicker. No readable words, letters, dates, or numbers anywhere in frame. Silent picture. Continuous gentle motion through the final frame. No Explorer. No Orbit.",
+      "edit_notes": "Answer image by 0:04, title question spoken by 0:06; edit adds LABEL 'FIVE LAB MISTAKES' (0.70-4.00s)",
+      "active_overlays": [
+        "P1:OV01"
+      ],
+      "fact_notes_rows": [
+        1,
+        2,
+        3
+      ],
+      "start_still_id": "STILL_P1_01_16x9",
+      "references": [
+        {
+          "path": "00_Brand/Channel-Setup/style/long/001_how_did_we_discover_germs.jpg",
+          "role": "house_style_reference_16x9",
+          "exists": true,
+          "sha256": "4dab1c5420aea0b73db7b4c4c1ba4d363498ec0920b3182b02f6ea3db8734ddc"
+        }
+      ],
+      "model_label": "Omni 1.2 Flash",
+      "resolution": "720p (0 cr 1080p upscale, audio stripped, --allow-omni)",
+      "clip_seconds": 8,
+      "video_credits_try1_planned": 24,
+      "video_credits_try1_standard_lite_ref": 24,
+      "video_price_status": "UNCONFIRMED_LIVE_UI (playbook/tool assumes 3 cr/s -> 18 cr 6s / 24 cr 8s; verify 6s/8s options and displayed price before commission)",
+      "still_required": true,
+      "still_model": "Flow Image Nano Banana 2.1",
+      "still_credits_try1_planned": 0,
+      "still_price_status": "OBSERVED_0CR_16X9_J6234_2026-12-17T05:25Z (verify live displayed still price before commission)",
+      "generation_authorized": false
+    },
+    {
+      "id": "P1:02.1",
+      "board_row": "P1:02",
+      "row_origin": "v01",
+      "source_kind": "flow_omni_1_2_flash",
+      "model_justification": "Fragile emissive oscilloscope glow matching P1:01 set",
+      "explorer": false,
+      "aspect": "16:9",
+      "vo_in_s": 5.92,
+      "vo_out_s": 10.48,
+      "hold_s": 4.56,
+      "film_in_s": 5.92,
+      "film_out_s": 10.48,
+      "anchor_s": 6.04,
+      "anchor_words": "Not by blind",
+      "first_shot_drift_s": -0.12,
+      "spoken": "Not by blind luck. Each time an experiment went wrong,",
+      "continuity_set": "Same 1956 Buffalo workbench as P1:01",
+      "camera_move": "Smooth lateral glide from the glowing wrong resistor to an open blank-ruled laboratory notebook",
+      "shot_description": "The golden heartbeat trace pulses steadily on the period oscilloscope behind the wired breadboard while the engineer's pen pauses above an open cream notebook beside the oversized resistor",
+      "prompt": "Premium 3D cartoon in HOS warm period palette. The golden heartbeat trace pulses steadily on the period oscilloscope behind the wired breadboard while the engineer's pen pauses above an open cream notebook beside the oversized resistor Continuity: Same 1956 Buffalo workbench. Camera: Smooth lateral glide from the glowing wrong resistor to an open blank-ruled laboratory notebook. Warm cinematic lighting, stable illumination, zero flicker. No readable words, letters, dates, or numbers anywhere in frame. Silent picture. Continuous gentle motion through the final frame. No Explorer. No Orbit.",
+      "edit_notes": "Proof and promise opening; clear of labels until P1:02.2",
+      "active_overlays": [],
+      "fact_notes_rows": [
+        1,
+        2,
+        3
+      ],
+      "start_still_id": "STILL_P1_02_1_16x9",
+      "references": [
+        {
+          "path": "00_Brand/Channel-Setup/style/long/001_how_did_we_discover_germs.jpg",
+          "role": "house_style_reference_16x9",
+          "exists": true,
+          "sha256": "4dab1c5420aea0b73db7b4c4c1ba4d363498ec0920b3182b02f6ea3db8734ddc"
+        },
+        {
+          "path": "04_Generated-Clips/01_Raw/P1_01_keep_frame.jpg (pending predecessor KEEP)",
+          "role": "continuity_set_reference",
+          "predecessor_row": "P1:01",
+          "exists": false
+        }
+      ],
+      "model_label": "Omni 1.2 Flash",
+      "resolution": "720p (0 cr 1080p upscale, audio stripped, --allow-omni)",
+      "clip_seconds": 6,
+      "video_credits_try1_planned": 18,
+      "video_credits_try1_standard_lite_ref": 18,
+      "video_price_status": "UNCONFIRMED_LIVE_UI (playbook/tool assumes 3 cr/s -> 18 cr 6s / 24 cr 8s; verify 6s/8s options and displayed price before commission)",
+      "still_required": true,
+      "still_model": "Flow Image Nano Banana 2.1",
+      "still_credits_try1_planned": 0,
+      "still_price_status": "OBSERVED_0CR_16X9_J6234_2026-12-17T05:25Z (verify live displayed still price before commission)",
+      "generation_authorized": false
+    },
+    {
+      "id": "P1:02.2",
+      "board_row": "P1:02",
+      "row_origin": "v03_bespoke",
+      "source_kind": "flow_omni_1_2_flash",
+      "model_justification": "Fragile emissive oscilloscope light reflecting on glasses and notebook",
+      "explorer": false,
+      "aspect": "16:9",
+      "vo_in_s": 10.48,
+      "vo_out_s": 15.11,
+      "hold_s": 4.63,
+      "film_in_s": 10.48,
+      "film_out_s": 15.11,
+      "anchor_s": 6.04,
+      "anchor_words": "Not by blind",
+      "first_shot_drift_s": null,
+      "spoken": "a prepared mind paused to ask why the mistake actually worked.",
+      "continuity_set": "Same 1956 Buffalo workbench as P1:02.1",
+      "camera_move": "Over-the-shoulder close push toward the engineer leaning in to study the pulsing circuit",
+      "shot_description": "The engineer leans forward in quiet concentration, hand resting near the brass dial as the warm golden pulse repeats cleanly across the curved oscilloscope glass",
+      "prompt": "Premium 3D cartoon in HOS warm period palette. The engineer leans forward in quiet concentration, hand resting near the brass dial as the warm golden pulse repeats cleanly across the curved oscilloscope glass Continuity: Same 1956 Buffalo workbench. Camera: Over-the-shoulder close push toward the engineer leaning in to study the pulsing circuit. Warm cinematic lighting, stable illumination, zero flicker. No readable words, letters, dates, or numbers anywhere in frame. Silent picture. Continuous gentle motion through the final frame. No Explorer. No Orbit.",
+      "edit_notes": "Edit adds LABEL 'WHY DID IT WORK?' (11.50-14.80s)",
+      "active_overlays": [
+        "P1:OV02"
+      ],
+      "fact_notes_rows": [
+        1,
+        2,
+        3
+      ],
+      "start_still_id": "STILL_P1_02_2_16x9",
+      "references": [
+        {
+          "path": "00_Brand/Channel-Setup/style/long/001_how_did_we_discover_germs.jpg",
+          "role": "house_style_reference_16x9",
+          "exists": true,
+          "sha256": "4dab1c5420aea0b73db7b4c4c1ba4d363498ec0920b3182b02f6ea3db8734ddc"
+        },
+        {
+          "path": "04_Generated-Clips/01_Raw/P1_02.1_keep_frame.jpg (pending predecessor KEEP)",
+          "role": "continuity_set_reference",
+          "predecessor_row": "P1:02.1",
+          "exists": false
+        }
+      ],
+      "model_label": "Omni 1.2 Flash",
+      "resolution": "720p (0 cr 1080p upscale, audio stripped, --allow-omni)",
+      "clip_seconds": 6,
+      "video_credits_try1_planned": 18,
+      "video_credits_try1_standard_lite_ref": 18,
+      "video_price_status": "UNCONFIRMED_LIVE_UI (playbook/tool assumes 3 cr/s -> 18 cr 6s / 24 cr 8s; verify 6s/8s options and displayed price before commission)",
+      "still_required": true,
+      "still_model": "Flow Image Nano Banana 2.1",
+      "still_credits_try1_planned": 0,
+      "still_price_status": "OBSERVED_0CR_16X9_J6234_2026-12-17T05:25Z (verify live displayed still price before commission)",
+      "generation_authorized": false
+    },
+    {
+      "id": "P1:03.1",
+      "board_row": "P1:03",
+      "row_origin": "v01",
+      "source_kind": "flow_omni_1_2_flash",
+      "model_justification": "Mixed emissive resistor glow, glowing cast-iron stove, and backlit glass flask",
+      "explorer": false,
+      "aspect": "16:9",
+      "vo_in_s": 15.11,
+      "vo_out_s": 19.82,
+      "hold_s": 4.71,
+      "film_in_s": 15.11,
+      "film_out_s": 19.82,
+      "anchor_s": 15.11,
+      "anchor_words": "From a beating",
+      "first_shot_drift_s": 0.0,
+      "spoken": "From a beating heart to shatterproof glass and life-saving mold,",
+      "continuity_set": "Warm sunlit laboratory showcase table bridging all five period worlds",
+      "camera_move": "Continuous left-to-right tracking sweep across three iconic hero props",
+      "shot_description": "A softly pulsing brass circuit and colour-banded resistor sit beside a steaming cast-iron stove top and a spiderwebbed round glass flask holding its curved silhouette intact",
+      "prompt": "Premium 3D cartoon in HOS warm period palette. A softly pulsing brass circuit and colour-banded resistor sit beside a steaming cast-iron stove top and a spiderwebbed round glass flask holding its curved silhouette intact Continuity: Warm sunlit laboratory showcase table bridging all five period worlds. Camera: Continuous left-to-right tracking sweep across three iconic hero props. Warm cinematic lighting, stable illumination, zero flicker. No readable words, letters, dates, or numbers anywhere in frame. Silent picture. Continuous gentle motion through the final frame. No Explorer. No Orbit.",
+      "edit_notes": "Stakes visual sweep (first three inventions)",
+      "active_overlays": [
+        "P1:OV03"
+      ],
+      "fact_notes_rows": [
+        1,
+        9,
+        13
+      ],
+      "start_still_id": "STILL_P1_03_1_16x9",
+      "references": [
+        {
+          "path": "00_Brand/Channel-Setup/style/long/001_how_did_we_discover_germs.jpg",
+          "role": "house_style_reference_16x9",
+          "exists": true,
+          "sha256": "4dab1c5420aea0b73db7b4c4c1ba4d363498ec0920b3182b02f6ea3db8734ddc"
+        }
+      ],
+      "model_label": "Omni 1.2 Flash",
+      "resolution": "720p (0 cr 1080p upscale, audio stripped, --allow-omni)",
+      "clip_seconds": 6,
+      "video_credits_try1_planned": 18,
+      "video_credits_try1_standard_lite_ref": 18,
+      "video_price_status": "UNCONFIRMED_LIVE_UI (playbook/tool assumes 3 cr/s -> 18 cr 6s / 24 cr 8s; verify 6s/8s options and displayed price before commission)",
+      "still_required": true,
+      "still_model": "Flow Image Nano Banana 2.1",
+      "still_credits_try1_planned": 0,
+      "still_price_status": "OBSERVED_0CR_16X9_J6234_2026-12-17T05:25Z (verify live displayed still price before commission)",
+      "generation_authorized": false
+    },
+    {
+      "id": "P1:03.2",
+      "board_row": "P1:03",
+      "row_origin": "v03_bespoke",
+      "source_kind": "flow_omni_1_2_flash",
+      "model_justification": "Translucent backlit glass Petri dish and warm laboratory glow continuing P1:03.1",
+      "explorer": false,
+      "aspect": "16:9",
+      "vo_in_s": 19.82,
+      "vo_out_s": 23.88,
+      "hold_s": 4.06,
+      "film_in_s": 19.82,
+      "film_out_s": 23.88,
+      "anchor_s": 15.11,
+      "anchor_words": "From a beating",
+      "first_shot_drift_s": null,
+      "spoken": "five lab mistakes saved millions, starting in Buffalo.",
+      "continuity_set": "Same showcase table as P1:03.1, continuing sweep right",
+      "camera_move": "Smooth continuation tracking right onto the Petri dish and canary-yellow note, then gentle rise",
+      "shot_description": "A glass Petri dish holding a fuzzy blue-green mould spot ringed by a clear halo sits beside a canary-yellow paper square lifting cleanly off an open cream page",
+      "prompt": "Premium 3D cartoon in HOS warm period palette. A glass Petri dish holding a fuzzy blue-green mould spot ringed by a clear halo sits beside a canary-yellow paper square lifting cleanly off an open cream page Continuity: Same showcase table, continuing sweep right. Camera: Smooth continuation tracking right onto the Petri dish and canary-yellow note, then gentle rise. Warm cinematic lighting, stable illumination, zero flicker. No readable words, letters, dates, or numbers anywhere in frame. Silent picture. Continuous gentle motion through the final frame. No Explorer. No Orbit.",
+      "edit_notes": "Edit adds LABEL 'FIVE PREPARED MINDS' (19.60-22.80s) and WHEN 'Buffalo, 1956' onset at 23.10s",
+      "active_overlays": [
+        "P1:OV03",
+        "P1:OV04"
+      ],
+      "fact_notes_rows": [
+        16,
+        21,
+        23
+      ],
+      "start_still_id": "STILL_P1_03_2_16x9",
+      "references": [
+        {
+          "path": "00_Brand/Channel-Setup/style/long/001_how_did_we_discover_germs.jpg",
+          "role": "house_style_reference_16x9",
+          "exists": true,
+          "sha256": "4dab1c5420aea0b73db7b4c4c1ba4d363498ec0920b3182b02f6ea3db8734ddc"
+        },
+        {
+          "path": "04_Generated-Clips/01_Raw/P1_03.1_keep_frame.jpg (pending predecessor KEEP)",
+          "role": "continuity_set_reference",
+          "predecessor_row": "P1:03.1",
+          "exists": false
+        }
+      ],
+      "model_label": "Omni 1.2 Flash",
+      "resolution": "720p (0 cr 1080p upscale, audio stripped, --allow-omni)",
+      "clip_seconds": 6,
+      "video_credits_try1_planned": 18,
+      "video_credits_try1_standard_lite_ref": 18,
+      "video_price_status": "UNCONFIRMED_LIVE_UI (playbook/tool assumes 3 cr/s -> 18 cr 6s / 24 cr 8s; verify 6s/8s options and displayed price before commission)",
+      "still_required": true,
+      "still_model": "Flow Image Nano Banana 2.1",
+      "still_credits_try1_planned": 0,
+      "still_price_status": "OBSERVED_0CR_16X9_J6234_2026-12-17T05:25Z (verify live displayed still price before commission)",
+      "generation_authorized": false
+    },
+    {
+      "id": "P1:04a.1",
+      "board_row": "P1:04a",
+      "row_origin": "v02_retimed",
+      "source_kind": "flow_veo_3_1_lite_lower_priority",
+      "model_justification": "Default Veo 3.1 Lite Lower Priority (daylit/warm workshop, non-fragile light)",
+      "explorer": false,
+      "aspect": "16:9",
+      "vo_in_s": 23.88,
+      "vo_out_s": 27.92,
+      "hold_s": 4.04,
+      "film_in_s": 23.88,
+      "film_out_s": 27.92,
+      "anchor_s": 24.24,
+      "anchor_words": "In 1956",
+      "first_shot_drift_s": -0.36,
+      "spoken": "In 1956, electrical engineer Wilson",
+      "continuity_set": "1956 Buffalo electronics workbench, same warm palette as P1:01",
+      "camera_move": "Medium establishing push-in across workbench toward Wilson Greatbatch",
+      "shot_description": "Electrical engineer Wilson Greatbatch in neat 1950s shirtsleeves and bow tie leans over a tidy timber electronics bench, assembling a compact brass-and-bakelite oscillator beside a stethoscope and period microphone",
+      "prompt": "Premium 3D cartoon in HOS warm period palette. Electrical engineer Wilson Greatbatch in neat 1950s shirtsleeves and bow tie leans over a tidy timber electronics bench, assembling a compact brass-and-bakelite oscillator beside a stethoscope and period microphone Continuity: 1956 Buffalo electronics workbench, same warm palette. Camera: Medium establishing push-in across workbench toward Wilson Greatbatch. Warm cinematic lighting, stable illumination, zero flicker. No readable words, letters, dates, or numbers anywhere in frame. Silent picture. Continuous gentle motion through the final frame. No Explorer. No Orbit.",
+      "edit_notes": "Edit carries WHEN 'Buffalo, 1956' through 26.40s then opens WHO 'Wilson Greatbatch' at 26.80s",
+      "active_overlays": [
+        "P1:OV04",
+        "P1:OV05"
+      ],
+      "fact_notes_rows": [
+        1
+      ],
+      "start_still_id": "STILL_P1_04a_1_16x9",
+      "references": [
+        {
+          "path": "00_Brand/Channel-Setup/style/long/001_how_did_we_discover_germs.jpg",
+          "role": "house_style_reference_16x9",
+          "exists": true,
+          "sha256": "4dab1c5420aea0b73db7b4c4c1ba4d363498ec0920b3182b02f6ea3db8734ddc"
+        },
+        {
+          "path": "04_Generated-Clips/01_Raw/P1_03.2_keep_frame.jpg (pending predecessor KEEP)",
+          "role": "continuity_set_reference",
+          "predecessor_row": "P1:03.2",
+          "exists": false
+        }
+      ],
+      "model_label": "Veo 3.1 - Lite [Lower Priority]",
+      "resolution": "1080p (default planning tier; Standard Lite 5 cr is NOT automatic fallback)",
+      "clip_seconds": 8,
+      "video_credits_try1_planned": 0,
+      "video_credits_try1_standard_lite_ref": 5,
+      "video_price_status": "POLICY_0CR_ULTRA_20X (verify 0 cr Lower Priority display before commission; 5 cr Standard ref only)",
+      "still_required": true,
+      "still_model": "Flow Image Nano Banana 2.1",
+      "still_credits_try1_planned": 0,
+      "still_price_status": "OBSERVED_0CR_16X9_J6234_2026-12-17T05:25Z (verify live displayed still price before commission)",
+      "generation_authorized": false
+    },
+    {
+      "id": "P1:04a.2",
+      "board_row": "P1:04a",
+      "row_origin": "v03_bespoke",
+      "source_kind": "flow_veo_3_1_lite_lower_priority",
+      "model_justification": "Default Veo 3.1 Lite Lower Priority (close-up hands and soldering bench)",
+      "explorer": false,
+      "aspect": "16:9",
+      "vo_in_s": 27.92,
+      "vo_out_s": 31.96,
+      "hold_s": 4.04,
+      "film_in_s": 27.92,
+      "film_out_s": 31.96,
+      "anchor_s": 24.24,
+      "anchor_words": "In 1956",
+      "first_shot_drift_s": null,
+      "spoken": "Greatbatch was building an oscillator to record heart sounds.",
+      "continuity_set": "Same 1956 Buffalo workbench as P1:04a.1",
+      "camera_move": "Close-up side angle on hands soldering a transistor lead beside the stethoscope",
+      "shot_description": "Greatbatch carefully solders a fine copper lead onto a small bakelite circuit board while a period acoustic stethoscope and coiled microphone wire rest beside his elbow",
+      "prompt": "Premium 3D cartoon in HOS warm period palette. Greatbatch carefully solders a fine copper lead onto a small bakelite circuit board while a period acoustic stethoscope and coiled microphone wire rest beside his elbow Continuity: Same 1956 Buffalo workbench. Camera: Close-up side angle on hands soldering a transistor lead beside the stethoscope. Warm cinematic lighting, stable illumination, zero flicker. No readable words, letters, dates, or numbers anywhere in frame. Silent picture. Continuous gentle motion through the final frame. No Explorer. No Orbit.",
+      "edit_notes": "Edit holds WHO 'Wilson Greatbatch' cleanly until 30.60s",
+      "active_overlays": [
+        "P1:OV05"
+      ],
+      "fact_notes_rows": [
+        1
+      ],
+      "start_still_id": "STILL_P1_04a_2_16x9",
+      "references": [
+        {
+          "path": "00_Brand/Channel-Setup/style/long/001_how_did_we_discover_germs.jpg",
+          "role": "house_style_reference_16x9",
+          "exists": true,
+          "sha256": "4dab1c5420aea0b73db7b4c4c1ba4d363498ec0920b3182b02f6ea3db8734ddc"
+        },
+        {
+          "path": "04_Generated-Clips/01_Raw/P1_04a.1_keep_frame.jpg (pending predecessor KEEP)",
+          "role": "continuity_set_reference",
+          "predecessor_row": "P1:04a.1",
+          "exists": false
+        }
+      ],
+      "model_label": "Veo 3.1 - Lite [Lower Priority]",
+      "resolution": "1080p (default planning tier; Standard Lite 5 cr is NOT automatic fallback)",
+      "clip_seconds": 8,
+      "video_credits_try1_planned": 0,
+      "video_credits_try1_standard_lite_ref": 5,
+      "video_price_status": "POLICY_0CR_ULTRA_20X (verify 0 cr Lower Priority display before commission; 5 cr Standard ref only)",
+      "still_required": true,
+      "still_model": "Flow Image Nano Banana 2.1",
+      "still_credits_try1_planned": 0,
+      "still_price_status": "OBSERVED_0CR_16X9_J6234_2026-12-17T05:25Z (verify live displayed still price before commission)",
+      "generation_authorized": false
+    },
+    {
+      "id": "P1:04b.1",
+      "board_row": "P1:04b",
+      "row_origin": "v02_retimed",
+      "source_kind": "flow_veo_3_1_lite_lower_priority",
+      "model_justification": "Default Veo 3.1 Lite Lower Priority (wooden parts box close-up)",
+      "explorer": false,
+      "aspect": "16:9",
+      "vo_in_s": 31.96,
+      "vo_out_s": 37.45,
+      "hold_s": 5.49,
+      "film_in_s": 31.96,
+      "film_out_s": 37.45,
+      "anchor_s": 31.66,
+      "anchor_words": "Reaching into",
+      "first_shot_drift_s": 0.3,
+      "spoken": "Reaching into his parts box, he accidentally grabbed a one megaohm resistor instead of a ten",
+      "continuity_set": "Same 1956 Buffalo workbench as P1:04a.2",
+      "camera_move": "Tight top-down close-up into an open compartmented wooden resistor box",
+      "shot_description": "Greatbatch's fingers reach casually into a cluttered wooden tray of tiny colour-banded resistors without looking closely and lift out a conspicuously oversized banded resistor",
+      "prompt": "Premium 3D cartoon in HOS warm period palette. Greatbatch's fingers reach casually into a cluttered wooden tray of tiny colour-banded resistors without looking closely and lift out a conspicuously oversized banded resistor Continuity: Same 1956 Buffalo workbench. Camera: Tight top-down close-up into an open compartmented wooden resistor box. Warm cinematic lighting, stable illumination, zero flicker. No readable words, letters, dates, or numbers anywhere in frame. Silent picture. Continuous gentle motion through the final frame. No Explorer. No Orbit.",
+      "edit_notes": "Edit inks animated DATA schematic '10 kΩ -> 1 MΩ (100×)' over moving plate (35.00-39.00s)",
+      "active_overlays": [
+        "P1:OV06"
+      ],
+      "fact_notes_rows": [
+        2
+      ],
+      "start_still_id": "STILL_P1_04b_1_16x9",
+      "references": [
+        {
+          "path": "00_Brand/Channel-Setup/style/long/001_how_did_we_discover_germs.jpg",
+          "role": "house_style_reference_16x9",
+          "exists": true,
+          "sha256": "4dab1c5420aea0b73db7b4c4c1ba4d363498ec0920b3182b02f6ea3db8734ddc"
+        },
+        {
+          "path": "04_Generated-Clips/01_Raw/P1_04a.2_keep_frame.jpg (pending predecessor KEEP)",
+          "role": "continuity_set_reference",
+          "predecessor_row": "P1:04a.2",
+          "exists": false
+        }
+      ],
+      "model_label": "Veo 3.1 - Lite [Lower Priority]",
+      "resolution": "1080p (default planning tier; Standard Lite 5 cr is NOT automatic fallback)",
+      "clip_seconds": 8,
+      "video_credits_try1_planned": 0,
+      "video_credits_try1_standard_lite_ref": 5,
+      "video_price_status": "POLICY_0CR_ULTRA_20X (verify 0 cr Lower Priority display before commission; 5 cr Standard ref only)",
+      "still_required": true,
+      "still_model": "Flow Image Nano Banana 2.1",
+      "still_credits_try1_planned": 0,
+      "still_price_status": "OBSERVED_0CR_16X9_J6234_2026-12-17T05:25Z (verify live displayed still price before commission)",
+      "generation_authorized": false
+    },
+    {
+      "id": "P1:04b.2",
+      "board_row": "P1:04b",
+      "row_origin": "v03_bespoke",
+      "source_kind": "flow_veo_3_1_lite_lower_priority",
+      "model_justification": "Default Veo 3.1 Lite Lower Priority (macro comparison of two resistors on timber bench)",
+      "explorer": false,
+      "aspect": "16:9",
+      "vo_in_s": 37.45,
+      "vo_out_s": 41.89,
+      "hold_s": 4.44,
+      "film_in_s": 37.45,
+      "film_out_s": 41.89,
+      "anchor_s": 31.66,
+      "anchor_words": "Reaching into",
+      "first_shot_drift_s": null,
+      "spoken": "thousand ohm resistor, one hundred times too large.",
+      "continuity_set": "Same 1956 Buffalo workbench as P1:04b.1",
+      "camera_move": "Macro low-angle dolly comparing the intended small resistor on the bench to the oversized one being fitted",
+      "shot_description": "On the timber bench beside a small unpicked colour-banded resistor, the engineer's tweezers clip the much larger wrong resistor firmly into the transistor base socket",
+      "prompt": "Premium 3D cartoon in HOS warm period palette. On the timber bench beside a small unpicked colour-banded resistor, the engineer's tweezers clip the much larger wrong resistor firmly into the transistor base socket Continuity: Same 1956 Buffalo workbench. Camera: Macro low-angle dolly comparing the intended small resistor on the bench to the oversized one being fitted. Warm cinematic lighting, stable illumination, zero flicker. No readable words, letters, dates, or numbers anywhere in frame. Silent picture. Continuous gentle motion through the final frame. No Explorer. No Orbit.",
+      "edit_notes": "Edit finishes DATA schematic (39.00s), then shows FACT '100× larger resistor' (39.40-42.20s)",
+      "active_overlays": [
+        "P1:OV06",
+        "P1:OV07"
+      ],
+      "fact_notes_rows": [
+        2
+      ],
+      "start_still_id": "STILL_P1_04b_2_16x9",
+      "references": [
+        {
+          "path": "00_Brand/Channel-Setup/style/long/001_how_did_we_discover_germs.jpg",
+          "role": "house_style_reference_16x9",
+          "exists": true,
+          "sha256": "4dab1c5420aea0b73db7b4c4c1ba4d363498ec0920b3182b02f6ea3db8734ddc"
+        },
+        {
+          "path": "04_Generated-Clips/01_Raw/P1_04b.1_keep_frame.jpg (pending predecessor KEEP)",
+          "role": "continuity_set_reference",
+          "predecessor_row": "P1:04b.1",
+          "exists": false
+        }
+      ],
+      "model_label": "Veo 3.1 - Lite [Lower Priority]",
+      "resolution": "1080p (default planning tier; Standard Lite 5 cr is NOT automatic fallback)",
+      "clip_seconds": 8,
+      "video_credits_try1_planned": 0,
+      "video_credits_try1_standard_lite_ref": 5,
+      "video_price_status": "POLICY_0CR_ULTRA_20X (verify 0 cr Lower Priority display before commission; 5 cr Standard ref only)",
+      "still_required": true,
+      "still_model": "Flow Image Nano Banana 2.1",
+      "still_credits_try1_planned": 0,
+      "still_price_status": "OBSERVED_0CR_16X9_J6234_2026-12-17T05:25Z (verify live displayed still price before commission)",
+      "generation_authorized": false
+    },
+    {
+      "id": "P1:04c.1",
+      "board_row": "P1:04c",
+      "row_origin": "v02_retimed",
+      "source_kind": "flow_veo_3_1_lite_lower_priority",
+      "model_justification": "Default Veo 3.1 Lite Lower Priority (unpowered circuit suspense beat)",
+      "explorer": false,
+      "aspect": "16:9",
+      "vo_in_s": 41.89,
+      "vo_out_s": 45.92,
+      "hold_s": 4.03,
+      "film_in_s": 41.89,
+      "film_out_s": 45.92,
+      "anchor_s": 41.89,
+      "anchor_words": "What would you",
+      "first_shot_drift_s": 0.0,
+      "spoken": "What would you expect to hear when you wire a circuit a hundred times off?",
+      "continuity_set": "Same 1956 Buffalo workbench as P1:04b.2",
+      "camera_move": "Slow tense push-in on fingers hovering above a bakelite toggle switch",
+      "shot_description": "The engineer's thumb hovers over a heavy black bakelite power toggle on the freshly wired circuit board; the dark curved screen of the unpowered oscilloscope waits quietly behind it",
+      "prompt": "Premium 3D cartoon in HOS warm period palette. The engineer's thumb hovers over a heavy black bakelite power toggle on the freshly wired circuit board; the dark curved screen of the unpowered oscilloscope waits quietly behind it Continuity: Same 1956 Buffalo workbench. Camera: Slow tense push-in on fingers hovering above a bakelite toggle switch. Warm cinematic lighting, stable illumination, zero flicker. No readable words, letters, dates, or numbers anywhere in frame. Silent picture. Continuous gentle motion through the final frame. No Explorer. No Orbit.",
+      "edit_notes": "Edit shows LABEL '100× RESISTOR ERROR' (43.70-46.40s)",
+      "active_overlays": [
+        "P1:OV07",
+        "P1:OV08"
+      ],
+      "fact_notes_rows": [
+        2,
+        3
+      ],
+      "start_still_id": "STILL_P1_04c_1_16x9",
+      "references": [
+        {
+          "path": "00_Brand/Channel-Setup/style/long/001_how_did_we_discover_germs.jpg",
+          "role": "house_style_reference_16x9",
+          "exists": true,
+          "sha256": "4dab1c5420aea0b73db7b4c4c1ba4d363498ec0920b3182b02f6ea3db8734ddc"
+        },
+        {
+          "path": "04_Generated-Clips/01_Raw/P1_04b.2_keep_frame.jpg (pending predecessor KEEP)",
+          "role": "continuity_set_reference",
+          "predecessor_row": "P1:04b.2",
+          "exists": false
+        }
+      ],
+      "model_label": "Veo 3.1 - Lite [Lower Priority]",
+      "resolution": "1080p (default planning tier; Standard Lite 5 cr is NOT automatic fallback)",
+      "clip_seconds": 8,
+      "video_credits_try1_planned": 0,
+      "video_credits_try1_standard_lite_ref": 5,
+      "video_price_status": "POLICY_0CR_ULTRA_20X (verify 0 cr Lower Priority display before commission; 5 cr Standard ref only)",
+      "still_required": true,
+      "still_model": "Flow Image Nano Banana 2.1",
+      "still_credits_try1_planned": 0,
+      "still_price_status": "OBSERVED_0CR_16X9_J6234_2026-12-17T05:25Z (verify live displayed still price before commission)",
+      "generation_authorized": false
+    },
+    {
+      "id": "P1:04c.2",
+      "board_row": "P1:04c",
+      "row_origin": "v03_bespoke",
+      "source_kind": "flow_veo_3_1_lite_lower_priority",
+      "model_justification": "Default Veo 3.1 Lite Lower Priority (hushed anticipation, dark screen)",
+      "explorer": false,
+      "aspect": "16:9",
+      "vo_in_s": 45.92,
+      "vo_out_s": 49.92,
+      "hold_s": 4.0,
+      "film_in_s": 45.92,
+      "film_out_s": 49.92,
+      "anchor_s": 41.89,
+      "anchor_words": "What would you",
+      "first_shot_drift_s": null,
+      "spoken": "Silence or a dead transistor.",
+      "continuity_set": "Same 1956 Buffalo workbench as P1:04c.1",
+      "camera_move": "Close-up on the toggle flipping down and the silent dark oscilloscope glass",
+      "shot_description": "The bakelite switch clicks decisively downward; for a hushed beat the workbench stays still beside the small dark glass oscilloscope face and cold metal transistor casing",
+      "prompt": "Premium 3D cartoon in HOS warm period palette. The bakelite switch clicks decisively downward; for a hushed beat the workbench stays still beside the small dark glass oscilloscope face and cold metal transistor casing Continuity: Same 1956 Buffalo workbench. Camera: Close-up on the toggle flipping down and the silent dark oscilloscope glass. Warm cinematic lighting, stable illumination, zero flicker. No readable words, letters, dates, or numbers anywhere in frame. Silent picture. Continuous gentle motion through the final frame. No Explorer. No Orbit.",
+      "edit_notes": "Clean suspense beat before the golden pulse lands at P1:04.1",
+      "active_overlays": [
+        "P1:OV08"
+      ],
+      "fact_notes_rows": [
+        3
+      ],
+      "start_still_id": "STILL_P1_04c_2_16x9",
+      "references": [
+        {
+          "path": "00_Brand/Channel-Setup/style/long/001_how_did_we_discover_germs.jpg",
+          "role": "house_style_reference_16x9",
+          "exists": true,
+          "sha256": "4dab1c5420aea0b73db7b4c4c1ba4d363498ec0920b3182b02f6ea3db8734ddc"
+        },
+        {
+          "path": "04_Generated-Clips/01_Raw/P1_04c.1_keep_frame.jpg (pending predecessor KEEP)",
+          "role": "continuity_set_reference",
+          "predecessor_row": "P1:04c.1",
+          "exists": false
+        }
+      ],
+      "model_label": "Veo 3.1 - Lite [Lower Priority]",
+      "resolution": "1080p (default planning tier; Standard Lite 5 cr is NOT automatic fallback)",
+      "clip_seconds": 8,
+      "video_credits_try1_planned": 0,
+      "video_credits_try1_standard_lite_ref": 5,
+      "video_price_status": "POLICY_0CR_ULTRA_20X (verify 0 cr Lower Priority display before commission; 5 cr Standard ref only)",
+      "still_required": true,
+      "still_model": "Flow Image Nano Banana 2.1",
+      "still_credits_try1_planned": 0,
+      "still_price_status": "OBSERVED_0CR_16X9_J6234_2026-12-17T05:25Z (verify live displayed still price before commission)",
+      "generation_authorized": false
+    },
+    {
+      "id": "P1:04.1",
+      "board_row": "P1:04",
+      "row_origin": "v01",
+      "source_kind": "flow_omni_1_2_flash",
+      "model_justification": "Fragile emissive golden oscilloscope spike requiring zero flicker",
+      "explorer": false,
+      "aspect": "16:9",
+      "vo_in_s": 49.92,
+      "vo_out_s": 55.62,
+      "hold_s": 5.7,
+      "film_in_s": 49.92,
+      "film_out_s": 55.62,
+      "anchor_s": 49.8,
+      "anchor_words": "Instead, Greatbatch's",
+      "first_shot_drift_s": 0.12,
+      "spoken": "Instead, Greatbatch's circuit suddenly pulsed for one point eight milliseconds,",
+      "continuity_set": "Same 1956 Buffalo workbench as P1:04c.2",
+      "camera_move": "Tight macro push onto the period oscilloscope glass as it wakes",
+      "shot_description": "The dark oscilloscope glass suddenly comes alive as a razor-sharp golden light spike flashes upward briefly, then drops to a clean glowing flat baseline across the screen",
+      "prompt": "Premium 3D cartoon in HOS warm period palette. The dark oscilloscope glass suddenly comes alive as a razor-sharp golden light spike flashes upward briefly, then drops to a clean glowing flat baseline across the screen Continuity: Same 1956 Buffalo workbench. Camera: Tight macro push onto the period oscilloscope glass as it wakes. Warm cinematic lighting, stable illumination, zero flicker. No readable words, letters, dates, or numbers anywhere in frame. Silent picture. Continuous gentle motion through the final frame. No Explorer. No Orbit.",
+      "edit_notes": "Edit draws animated DATA waveform '1.8 ms pulse · 1.0 s pause' (52.80-56.00s); no AI text in plate",
+      "active_overlays": [
+        "P1:OV09"
+      ],
+      "fact_notes_rows": [
+        3
+      ],
+      "start_still_id": "STILL_P1_04_1_16x9",
+      "references": [
+        {
+          "path": "00_Brand/Channel-Setup/style/long/001_how_did_we_discover_germs.jpg",
+          "role": "house_style_reference_16x9",
+          "exists": true,
+          "sha256": "4dab1c5420aea0b73db7b4c4c1ba4d363498ec0920b3182b02f6ea3db8734ddc"
+        },
+        {
+          "path": "04_Generated-Clips/01_Raw/P1_04c.2_keep_frame.jpg (pending predecessor KEEP)",
+          "role": "continuity_set_reference",
+          "predecessor_row": "P1:04c.2",
+          "exists": false
+        }
+      ],
+      "model_label": "Omni 1.2 Flash",
+      "resolution": "720p (0 cr 1080p upscale, audio stripped, --allow-omni)",
+      "clip_seconds": 8,
+      "video_credits_try1_planned": 24,
+      "video_credits_try1_standard_lite_ref": 24,
+      "video_price_status": "UNCONFIRMED_LIVE_UI (playbook/tool assumes 3 cr/s -> 18 cr 6s / 24 cr 8s; verify 6s/8s options and displayed price before commission)",
+      "still_required": true,
+      "still_model": "Flow Image Nano Banana 2.1",
+      "still_credits_try1_planned": 0,
+      "still_price_status": "OBSERVED_0CR_16X9_J6234_2026-12-17T05:25Z (verify live displayed still price before commission)",
+      "generation_authorized": false
+    },
+    {
+      "id": "P1:04.2",
+      "board_row": "P1:04",
+      "row_origin": "v03_bespoke",
+      "source_kind": "flow_omni_1_2_flash",
+      "model_justification": "Fragile emissive golden oscilloscope glow illuminating Greatbatch's surprised face",
+      "explorer": false,
+      "aspect": "16:9",
+      "vo_in_s": 55.62,
+      "vo_out_s": 60.36,
+      "hold_s": 4.74,
+      "film_in_s": 55.62,
+      "film_out_s": 60.36,
+      "anchor_s": 49.8,
+      "anchor_words": "Instead, Greatbatch's",
+      "first_shot_drift_s": null,
+      "spoken": "less than two-thousandths of a second, a tiny fraction of a blink,",
+      "continuity_set": "Same 1956 Buffalo workbench as P1:04.1",
+      "camera_move": "Medium close-up from beside the oscilloscope looking back at Greatbatch's reaction",
+      "shot_description": "Golden light from the pulsing oscilloscope flickers gently across Greatbatch's spectacles as he blinks once in startled amazement and freezes with his hand above the bench",
+      "prompt": "Premium 3D cartoon in HOS warm period palette. Golden light from the pulsing oscilloscope flickers gently across Greatbatch's spectacles as he blinks once in startled amazement and freezes with his hand above the bench Continuity: Same 1956 Buffalo workbench. Camera: Medium close-up from beside the oscilloscope looking back at Greatbatch's reaction. Warm cinematic lighting, stable illumination, zero flicker. No readable words, letters, dates, or numbers anywhere in frame. Silent picture. Continuous gentle motion through the final frame. No Explorer. No Orbit.",
+      "edit_notes": "Edit draws animated SCALE comparison '1.8 ms ≈ fraction of a blink' (56.30-60.20s)",
+      "active_overlays": [
+        "P1:OV09",
+        "P1:OV10"
+      ],
+      "fact_notes_rows": [
+        3
+      ],
+      "start_still_id": "STILL_P1_04_2_16x9",
+      "references": [
+        {
+          "path": "00_Brand/Channel-Setup/style/long/001_how_did_we_discover_germs.jpg",
+          "role": "house_style_reference_16x9",
+          "exists": true,
+          "sha256": "4dab1c5420aea0b73db7b4c4c1ba4d363498ec0920b3182b02f6ea3db8734ddc"
+        },
+        {
+          "path": "04_Generated-Clips/01_Raw/P1_04.1_keep_frame.jpg (pending predecessor KEEP)",
+          "role": "continuity_set_reference",
+          "predecessor_row": "P1:04.1",
+          "exists": false
+        }
+      ],
+      "model_label": "Omni 1.2 Flash",
+      "resolution": "720p (0 cr 1080p upscale, audio stripped, --allow-omni)",
+      "clip_seconds": 6,
+      "video_credits_try1_planned": 18,
+      "video_credits_try1_standard_lite_ref": 18,
+      "video_price_status": "UNCONFIRMED_LIVE_UI (playbook/tool assumes 3 cr/s -> 18 cr 6s / 24 cr 8s; verify 6s/8s options and displayed price before commission)",
+      "still_required": true,
+      "still_model": "Flow Image Nano Banana 2.1",
+      "still_credits_try1_planned": 0,
+      "still_price_status": "OBSERVED_0CR_16X9_J6234_2026-12-17T05:25Z (verify live displayed still price before commission)",
+      "generation_authorized": false
+    },
+    {
+      "id": "P1:04.3",
+      "board_row": "P1:04",
+      "row_origin": "v03_bespoke",
+      "source_kind": "flow_omni_1_2_flash",
+      "model_justification": "Fragile emissive steady repeating heartbeat trace on curved glass",
+      "explorer": false,
+      "aspect": "16:9",
+      "vo_in_s": 60.36,
+      "vo_out_s": 64.47,
+      "hold_s": 4.11,
+      "film_in_s": 60.36,
+      "film_out_s": 64.47,
+      "anchor_s": 49.8,
+      "anchor_words": "Instead, Greatbatch's",
+      "first_shot_drift_s": null,
+      "spoken": "paused one full second and repeated.",
+      "continuity_set": "Same 1956 Buffalo workbench as P1:04.2",
+      "camera_move": "Steady rhythmic side dolly along the oscilloscope face beside a ticking brass pocket watch",
+      "shot_description": "The golden trace rests flat for one measured second while the thin sweep hand of a brass pocket watch ticks once, then another crisp golden spike fires in steady rhythm",
+      "prompt": "Premium 3D cartoon in HOS warm period palette. The golden trace rests flat for one measured second while the thin sweep hand of a brass pocket watch ticks once, then another crisp golden spike fires in steady rhythm Continuity: Same 1956 Buffalo workbench. Camera: Steady rhythmic side dolly along the oscilloscope face beside a ticking brass pocket watch. Warm cinematic lighting, stable illumination, zero flicker. No readable words, letters, dates, or numbers anywhere in frame. Silent picture. Continuous gentle motion through the final frame. No Explorer. No Orbit.",
+      "edit_notes": "Rhythmic 1-second pause and repeat visual proof",
+      "active_overlays": [],
+      "fact_notes_rows": [
+        3
+      ],
+      "start_still_id": "STILL_P1_04_3_16x9",
+      "references": [
+        {
+          "path": "00_Brand/Channel-Setup/style/long/001_how_did_we_discover_germs.jpg",
+          "role": "house_style_reference_16x9",
+          "exists": true,
+          "sha256": "4dab1c5420aea0b73db7b4c4c1ba4d363498ec0920b3182b02f6ea3db8734ddc"
+        },
+        {
+          "path": "04_Generated-Clips/01_Raw/P1_04.2_keep_frame.jpg (pending predecessor KEEP)",
+          "role": "continuity_set_reference",
+          "predecessor_row": "P1:04.2",
+          "exists": false
+        }
+      ],
+      "model_label": "Omni 1.2 Flash",
+      "resolution": "720p (0 cr 1080p upscale, audio stripped, --allow-omni)",
+      "clip_seconds": 6,
+      "video_credits_try1_planned": 18,
+      "video_credits_try1_standard_lite_ref": 18,
+      "video_price_status": "UNCONFIRMED_LIVE_UI (playbook/tool assumes 3 cr/s -> 18 cr 6s / 24 cr 8s; verify 6s/8s options and displayed price before commission)",
+      "still_required": true,
+      "still_model": "Flow Image Nano Banana 2.1",
+      "still_credits_try1_planned": 0,
+      "still_price_status": "OBSERVED_0CR_16X9_J6234_2026-12-17T05:25Z (verify live displayed still price before commission)",
+      "generation_authorized": false
+    },
+    {
+      "id": "P1:04d",
+      "board_row": "P1:04d",
+      "row_origin": "v02_retimed",
+      "source_kind": "flow_omni_1_2_flash",
+      "model_justification": "Fragile emissive golden trace synchronised with warm stylised 3D heart glow",
+      "explorer": false,
+      "aspect": "16:9",
+      "vo_in_s": 64.47,
+      "vo_out_s": 68.48,
+      "hold_s": 4.01,
+      "film_in_s": 64.47,
+      "film_out_s": 68.48,
+      "anchor_s": 64.47,
+      "anchor_words": "It matched the",
+      "first_shot_drift_s": 0.0,
+      "spoken": "It matched the exact rhythm of a human heart.",
+      "continuity_set": "Same 1956 Buffalo workbench as P1:04.3",
+      "camera_move": "Slow pull-back framing both the glowing oscilloscope and the beating stylised heart",
+      "shot_description": "Beside the glowing golden oscilloscope pulse on the workbench, a warm translucent stylised 3D cartoon anatomical heart floats gently in soft amber light, contracting in exact time with each spike",
+      "prompt": "Premium 3D cartoon in HOS warm period palette. Beside the glowing golden oscilloscope pulse on the workbench, a warm translucent stylised 3D cartoon anatomical heart floats gently in soft amber light, contracting in exact time with each spike Continuity: Same 1956 Buffalo workbench. Camera: Slow pull-back framing both the glowing oscilloscope and the beating stylised heart. Warm cinematic lighting, stable illumination, zero flicker. No readable words, letters, dates, or numbers anywhere in frame. Silent picture. Continuous gentle motion through the final frame. No Explorer. No Orbit.",
+      "edit_notes": "Mute-test rhythm match between electrical pulse and heartbeat",
+      "active_overlays": [],
+      "fact_notes_rows": [
+        3
+      ],
+      "start_still_id": "STILL_P1_04d_16x9",
+      "references": [
+        {
+          "path": "00_Brand/Channel-Setup/style/long/001_how_did_we_discover_germs.jpg",
+          "role": "house_style_reference_16x9",
+          "exists": true,
+          "sha256": "4dab1c5420aea0b73db7b4c4c1ba4d363498ec0920b3182b02f6ea3db8734ddc"
+        },
+        {
+          "path": "04_Generated-Clips/01_Raw/P1_04.3_keep_frame.jpg (pending predecessor KEEP)",
+          "role": "continuity_set_reference",
+          "predecessor_row": "P1:04.3",
+          "exists": false
+        }
+      ],
+      "model_label": "Omni 1.2 Flash",
+      "resolution": "720p (0 cr 1080p upscale, audio stripped, --allow-omni)",
+      "clip_seconds": 6,
+      "video_credits_try1_planned": 18,
+      "video_credits_try1_standard_lite_ref": 18,
+      "video_price_status": "UNCONFIRMED_LIVE_UI (playbook/tool assumes 3 cr/s -> 18 cr 6s / 24 cr 8s; verify 6s/8s options and displayed price before commission)",
+      "still_required": true,
+      "still_model": "Flow Image Nano Banana 2.1",
+      "still_credits_try1_planned": 0,
+      "still_price_status": "OBSERVED_0CR_16X9_J6234_2026-12-17T05:25Z (verify live displayed still price before commission)",
+      "generation_authorized": false
+    },
+    {
+      "id": "P1:05a",
+      "board_row": "P1:05a",
+      "row_origin": "v02_retimed",
+      "source_kind": "flow_veo_3_1_lite_lower_priority",
+      "model_justification": "Default Veo 3.1 Lite Lower Priority (daylit 1950s hospital corridor)",
+      "explorer": false,
+      "aspect": "16:9",
+      "vo_in_s": 68.48,
+      "vo_out_s": 74.23,
+      "hold_s": 5.75,
+      "film_in_s": 68.48,
+      "film_out_s": 74.23,
+      "anchor_s": 68.24,
+      "anchor_words": "Before then, external",
+      "first_shot_drift_s": 0.24,
+      "spoken": "Before then, external pacemakers were the size of a television set and painful to use.",
+      "continuity_set": "1950s pale-tiled hospital corridor, warm vintage daylight",
+      "camera_move": "Low-angle tracking shot rolling down a corridor beside an oversized medical trolley",
+      "shot_description": "A bulky, heavy 1950s mains-powered external pacemaker cabinet the size of an old television set rolls down a quiet hospital corridor on a metal trolley, trailing thick coiled power cables",
+      "prompt": "Premium 3D cartoon in HOS warm period palette. A bulky, heavy 1950s mains-powered external pacemaker cabinet the size of an old television set rolls down a quiet hospital corridor on a metal trolley, trailing thick coiled power cables Continuity: 1950s pale-tiled hospital corridor, warm vintage daylight. Camera: Low-angle tracking shot rolling down a corridor beside an oversized medical trolley. Warm cinematic lighting, stable illumination, zero flicker. No readable words, letters, dates, or numbers anywhere in frame. Silent picture. Continuous gentle motion through the final frame. No Explorer. No Orbit.",
+      "edit_notes": "Visual contrast for why a 2-cubic-inch implantable device mattered",
+      "active_overlays": [],
+      "fact_notes_rows": [
+        4
+      ],
+      "start_still_id": "STILL_P1_05a_16x9",
+      "references": [
+        {
+          "path": "00_Brand/Channel-Setup/style/long/001_how_did_we_discover_germs.jpg",
+          "role": "house_style_reference_16x9",
+          "exists": true,
+          "sha256": "4dab1c5420aea0b73db7b4c4c1ba4d363498ec0920b3182b02f6ea3db8734ddc"
+        }
+      ],
+      "model_label": "Veo 3.1 - Lite [Lower Priority]",
+      "resolution": "1080p (default planning tier; Standard Lite 5 cr is NOT automatic fallback)",
+      "clip_seconds": 8,
+      "video_credits_try1_planned": 0,
+      "video_credits_try1_standard_lite_ref": 5,
+      "video_price_status": "POLICY_0CR_ULTRA_20X (verify 0 cr Lower Priority display before commission; 5 cr Standard ref only)",
+      "still_required": true,
+      "still_model": "Flow Image Nano Banana 2.1",
+      "still_credits_try1_planned": 0,
+      "still_price_status": "OBSERVED_0CR_16X9_J6234_2026-12-17T05:25Z (verify live displayed still price before commission)",
+      "generation_authorized": false
+    },
+    {
+      "id": "P1:05",
+      "board_row": "P1:05",
+      "row_origin": "v01",
+      "source_kind": "flow_omni_1_2_flash",
+      "model_justification": "Three named characters plus glowing cardiac monitor trace in Buffalo VA lab",
+      "explorer": false,
+      "aspect": "16:9",
+      "vo_in_s": 74.23,
+      "vo_out_s": 79.55,
+      "hold_s": 5.32,
+      "film_in_s": 74.23,
+      "film_out_s": 79.55,
+      "anchor_s": 74.23,
+      "anchor_words": "Greatbatch teamed",
+      "first_shot_drift_s": 0.0,
+      "spoken": "Greatbatch teamed up with Buffalo surgeons William Chardack and Andrew Gage.",
+      "continuity_set": "1958 Buffalo VA Hospital laboratory, warm overhead lamp lighting",
+      "camera_move": "Medium three-shot gentle arc around the laboratory bench",
+      "shot_description": "Surgeons William Chardack and Andrew Gage and engineer Wilson Greatbatch — all wearing neat bow ties under white lab coats — lean together over a compact palm-sized epoxy-sealed transistor pacemaker beside a steady glowing heartbeat trace",
+      "prompt": "Premium 3D cartoon in HOS warm period palette. Surgeons William Chardack and Andrew Gage and engineer Wilson Greatbatch — all wearing neat bow ties under white lab coats — lean together over a compact palm-sized epoxy-sealed transistor pacemaker beside a steady glowing heartbeat trace Continuity: 1958 Buffalo VA Hospital laboratory, warm overhead lamp lighting. Camera: Medium three-shot gentle arc around the laboratory bench. Warm cinematic lighting, stable illumination, zero flicker. No readable words, letters, dates, or numbers anywhere in frame. Silent picture. Continuous gentle motion through the final frame. No Explorer. No Orbit.",
+      "edit_notes": "Edit times WHO 'William Chardack' (75.10-78.15s), then WHO 'Andrew Gage' (78.25-81.35s crossing cut); LABEL 'BOW TIE TEAM' moved to 101.70s",
+      "active_overlays": [
+        "P1:OV11",
+        "P1:OV12"
+      ],
+      "fact_notes_rows": [
+        5
+      ],
+      "start_still_id": "STILL_P1_05_16x9",
+      "references": [
+        {
+          "path": "00_Brand/Channel-Setup/style/long/001_how_did_we_discover_germs.jpg",
+          "role": "house_style_reference_16x9",
+          "exists": true,
+          "sha256": "4dab1c5420aea0b73db7b4c4c1ba4d363498ec0920b3182b02f6ea3db8734ddc"
+        }
+      ],
+      "model_label": "Omni 1.2 Flash",
+      "resolution": "720p (0 cr 1080p upscale, audio stripped, --allow-omni)",
+      "clip_seconds": 6,
+      "video_credits_try1_planned": 18,
+      "video_credits_try1_standard_lite_ref": 18,
+      "video_price_status": "UNCONFIRMED_LIVE_UI (playbook/tool assumes 3 cr/s -> 18 cr 6s / 24 cr 8s; verify 6s/8s options and displayed price before commission)",
+      "still_required": true,
+      "still_model": "Flow Image Nano Banana 2.1",
+      "still_credits_try1_planned": 0,
+      "still_price_status": "OBSERVED_0CR_16X9_J6234_2026-12-17T05:25Z (verify live displayed still price before commission)",
+      "generation_authorized": false
+    },
+    {
+      "id": "P1:05b",
+      "board_row": "P1:05b",
+      "row_origin": "v02_retimed",
+      "source_kind": "flow_veo_3_1_lite_lower_priority",
+      "model_justification": "Default Veo 3.1 Lite Lower Priority (warm lit animal lab bench, gentle framing)",
+      "explorer": false,
+      "aspect": "16:9",
+      "vo_in_s": 79.55,
+      "vo_out_s": 85.06,
+      "hold_s": 5.51,
+      "film_in_s": 79.55,
+      "film_out_s": 85.06,
+      "anchor_s": 79.55,
+      "anchor_words": "In May 1958",
+      "first_shot_drift_s": 0.0,
+      "spoken": "In May 1958, their tiny prototype controlled a dog's heartbeat.",
+      "continuity_set": "Same 1958 Buffalo VA Hospital animal laboratory as P1:05",
+      "camera_move": "Gentle push-in past the compact sealed pacemaker tray toward a peaceful sleeping dog",
+      "shot_description": "On a warm padded laboratory table a calm dog sleeps peacefully under a soft folded wool blanket while a compact two-cubic-inch epoxy-sealed prototype rests on a steel tray beside a steady warm monitor",
+      "prompt": "Premium 3D cartoon in HOS warm period palette. On a warm padded laboratory table a calm dog sleeps peacefully under a soft folded wool blanket while a compact two-cubic-inch epoxy-sealed prototype rests on a steel tray beside a steady warm monitor Continuity: Same 1958 Buffalo VA Hospital animal laboratory. Camera: Gentle push-in past the compact sealed pacemaker tray toward a peaceful sleeping dog. Warm cinematic lighting, stable illumination, zero flicker. No readable words, letters, dates, or numbers anywhere in frame. Silent picture. Continuous gentle motion through the final frame. No Explorer. No Orbit.",
+      "edit_notes": "Edit completes WHO 'Andrew Gage' (to 81.35s), then shows WHEN 'Buffalo, May 1958' (81.50-84.65s)",
+      "active_overlays": [
+        "P1:OV12",
+        "P1:OV13"
+      ],
+      "fact_notes_rows": [
+        5
+      ],
+      "start_still_id": "STILL_P1_05b_16x9",
+      "references": [
+        {
+          "path": "00_Brand/Channel-Setup/style/long/001_how_did_we_discover_germs.jpg",
+          "role": "house_style_reference_16x9",
+          "exists": true,
+          "sha256": "4dab1c5420aea0b73db7b4c4c1ba4d363498ec0920b3182b02f6ea3db8734ddc"
+        },
+        {
+          "path": "04_Generated-Clips/01_Raw/P1_05_keep_frame.jpg (pending predecessor KEEP)",
+          "role": "continuity_set_reference",
+          "predecessor_row": "P1:05",
+          "exists": false
+        }
+      ],
+      "model_label": "Veo 3.1 - Lite [Lower Priority]",
+      "resolution": "1080p (default planning tier; Standard Lite 5 cr is NOT automatic fallback)",
+      "clip_seconds": 8,
+      "video_credits_try1_planned": 0,
+      "video_credits_try1_standard_lite_ref": 5,
+      "video_price_status": "POLICY_0CR_ULTRA_20X (verify 0 cr Lower Priority display before commission; 5 cr Standard ref only)",
+      "still_required": true,
+      "still_model": "Flow Image Nano Banana 2.1",
+      "still_credits_try1_planned": 0,
+      "still_price_status": "OBSERVED_0CR_16X9_J6234_2026-12-17T05:25Z (verify live displayed still price before commission)",
+      "generation_authorized": false
+    },
+    {
+      "id": "P1:06.1",
+      "board_row": "P1:06",
+      "row_origin": "v02_retimed",
+      "source_kind": "flow_veo_3_1_lite_lower_priority",
+      "model_justification": "Default Veo 3.1 Lite Lower Priority (cool clinical operating room daylight)",
+      "explorer": false,
+      "aspect": "16:9",
+      "vo_in_s": 85.06,
+      "vo_out_s": 89.73,
+      "hold_s": 4.67,
+      "film_in_s": 85.06,
+      "film_out_s": 89.73,
+      "anchor_s": 85.06,
+      "anchor_words": "Then, in October",
+      "first_shot_drift_s": 0.0,
+      "spoken": "Then, in October 1958, Swedish pioneers Rune",
+      "continuity_set": "October 1958 Swedish hospital operating theatre (Solna, Sweden), cool crisp clinical lighting",
+      "camera_move": "Medium establishing push-in across surgical lamps toward two masked Swedish pioneers",
+      "shot_description": "In a bright 1958 Swedish operating theatre, medical engineer Rune Elmqvist and cardiac surgeon Åke Senning stand beside a draped surgical table examining a small round flat rechargeable pacemaker disc",
+      "prompt": "Premium 3D cartoon in HOS warm period palette. In a bright 1958 Swedish operating theatre, medical engineer Rune Elmqvist and cardiac surgeon Åke Senning stand beside a draped surgical table examining a small round flat rechargeable pacemaker disc Continuity: October 1958 Swedish hospital operating theatre (Solna, Sweden), cool crisp clinical lighting. Camera: Medium establishing push-in across surgical lamps toward two masked Swedish pioneers. Warm cinematic lighting, stable illumination, zero flicker. No readable words, letters, dates, or numbers anywhere in frame. Silent picture. Continuous gentle motion through the final frame. No Explorer. No Orbit.",
+      "edit_notes": "Edit shows WHEN 'Sweden, October 1958' (85.50-88.10s) then opens WHO 'Rune Elmqvist' (88.25-91.25s crossing cut)",
+      "active_overlays": [
+        "P1:OV14",
+        "P1:OV15"
+      ],
+      "fact_notes_rows": [
+        6
+      ],
+      "start_still_id": "STILL_P1_06_1_16x9",
+      "references": [
+        {
+          "path": "00_Brand/Channel-Setup/style/long/001_how_did_we_discover_germs.jpg",
+          "role": "house_style_reference_16x9",
+          "exists": true,
+          "sha256": "4dab1c5420aea0b73db7b4c4c1ba4d363498ec0920b3182b02f6ea3db8734ddc"
+        }
+      ],
+      "model_label": "Veo 3.1 - Lite [Lower Priority]",
+      "resolution": "1080p (default planning tier; Standard Lite 5 cr is NOT automatic fallback)",
+      "clip_seconds": 8,
+      "video_credits_try1_planned": 0,
+      "video_credits_try1_standard_lite_ref": 5,
+      "video_price_status": "POLICY_0CR_ULTRA_20X (verify 0 cr Lower Priority display before commission; 5 cr Standard ref only)",
+      "still_required": true,
+      "still_model": "Flow Image Nano Banana 2.1",
+      "still_credits_try1_planned": 0,
+      "still_price_status": "OBSERVED_0CR_16X9_J6234_2026-12-17T05:25Z (verify live displayed still price before commission)",
+      "generation_authorized": false
+    },
+    {
+      "id": "P1:06.2",
+      "board_row": "P1:06",
+      "row_origin": "v03_bespoke",
+      "source_kind": "flow_veo_3_1_lite_lower_priority",
+      "model_justification": "Default Veo 3.1 Lite Lower Priority (surgical hands close-up)",
+      "explorer": false,
+      "aspect": "16:9",
+      "vo_in_s": 89.73,
+      "vo_out_s": 94.64,
+      "hold_s": 4.91,
+      "film_in_s": 89.73,
+      "film_out_s": 94.64,
+      "anchor_s": 85.06,
+      "anchor_words": "Then, in October",
+      "first_shot_drift_s": null,
+      "spoken": "Elmqvist and Åke Senning implanted the very first human pacemaker,",
+      "continuity_set": "Same 1958 Swedish operating theatre as P1:06.1",
+      "camera_move": "Close-up over gloved hands lifting the small round rechargeable pacemaker above steel instruments",
+      "shot_description": "Gloved surgical hands hold the sleek circular rechargeable pacemaker unit carefully under the bright theatre lamp as the two Swedish specialists exchange a focused nod",
+      "prompt": "Premium 3D cartoon in HOS warm period palette. Gloved surgical hands hold the sleek circular rechargeable pacemaker unit carefully under the bright theatre lamp as the two Swedish specialists exchange a focused nod Continuity: Same 1958 Swedish operating theatre. Camera: Close-up over gloved hands lifting the small round rechargeable pacemaker above steel instruments. Warm cinematic lighting, stable illumination, zero flicker. No readable words, letters, dates, or numbers anywhere in frame. Silent picture. Continuous gentle motion through the final frame. No Explorer. No Orbit.",
+      "edit_notes": "Edit finishes WHO 'Rune Elmqvist' (91.25s), then shows WHO 'Åke Senning' (91.35-94.55s)",
+      "active_overlays": [
+        "P1:OV15",
+        "P1:OV16"
+      ],
+      "fact_notes_rows": [
+        6
+      ],
+      "start_still_id": "STILL_P1_06_2_16x9",
+      "references": [
+        {
+          "path": "00_Brand/Channel-Setup/style/long/001_how_did_we_discover_germs.jpg",
+          "role": "house_style_reference_16x9",
+          "exists": true,
+          "sha256": "4dab1c5420aea0b73db7b4c4c1ba4d363498ec0920b3182b02f6ea3db8734ddc"
+        },
+        {
+          "path": "04_Generated-Clips/01_Raw/P1_06.1_keep_frame.jpg (pending predecessor KEEP)",
+          "role": "continuity_set_reference",
+          "predecessor_row": "P1:06.1",
+          "exists": false
+        }
+      ],
+      "model_label": "Veo 3.1 - Lite [Lower Priority]",
+      "resolution": "1080p (default planning tier; Standard Lite 5 cr is NOT automatic fallback)",
+      "clip_seconds": 8,
+      "video_credits_try1_planned": 0,
+      "video_credits_try1_standard_lite_ref": 5,
+      "video_price_status": "POLICY_0CR_ULTRA_20X (verify 0 cr Lower Priority display before commission; 5 cr Standard ref only)",
+      "still_required": true,
+      "still_model": "Flow Image Nano Banana 2.1",
+      "still_credits_try1_planned": 0,
+      "still_price_status": "OBSERVED_0CR_16X9_J6234_2026-12-17T05:25Z (verify live displayed still price before commission)",
+      "generation_authorized": false
+    },
+    {
+      "id": "P1:06.3",
+      "board_row": "P1:06",
+      "row_origin": "v03_bespoke",
+      "source_kind": "flow_veo_3_1_lite_lower_priority",
+      "model_justification": "Default Veo 3.1 Lite Lower Priority (clinical watch and dimmed indicator)",
+      "explorer": false,
+      "aspect": "16:9",
+      "vo_in_s": 94.64,
+      "vo_out_s": 98.7,
+      "hold_s": 4.06,
+      "film_in_s": 94.64,
+      "film_out_s": 98.7,
+      "anchor_s": 85.06,
+      "anchor_words": "Then, in October",
+      "first_shot_drift_s": null,
+      "spoken": "a rechargeable unit that failed after three hours.",
+      "continuity_set": "Same 1958 Swedish operating theatre as P1:06.2",
+      "camera_move": "Tight close-up moving from an induction recharging coil to a ticking wall clock and fading small bulb",
+      "shot_description": "On a steel instrument tray beside the flat round rechargeable pacemaker sits a coiled external charging ring; a simple bedside indicator light dims gently as a clock hand sweeps past three hours",
+      "prompt": "Premium 3D cartoon in HOS warm period palette. On a steel instrument tray beside the flat round rechargeable pacemaker sits a coiled external charging ring; a simple bedside indicator light dims gently as a clock hand sweeps past three hours Continuity: Same 1958 Swedish operating theatre. Camera: Tight close-up moving from an induction recharging coil to a ticking wall clock and fading small bulb. Warm cinematic lighting, stable illumination, zero flicker. No readable words, letters, dates, or numbers anywhere in frame. Silent picture. Continuous gentle motion through the final frame. No Explorer. No Orbit.",
+      "edit_notes": "Illustrates the rechargeable unit failing after three hours",
+      "active_overlays": [],
+      "fact_notes_rows": [
+        6
+      ],
+      "start_still_id": "STILL_P1_06_3_16x9",
+      "references": [
+        {
+          "path": "00_Brand/Channel-Setup/style/long/001_how_did_we_discover_germs.jpg",
+          "role": "house_style_reference_16x9",
+          "exists": true,
+          "sha256": "4dab1c5420aea0b73db7b4c4c1ba4d363498ec0920b3182b02f6ea3db8734ddc"
+        },
+        {
+          "path": "04_Generated-Clips/01_Raw/P1_06.2_keep_frame.jpg (pending predecessor KEEP)",
+          "role": "continuity_set_reference",
+          "predecessor_row": "P1:06.2",
+          "exists": false
+        }
+      ],
+      "model_label": "Veo 3.1 - Lite [Lower Priority]",
+      "resolution": "1080p (default planning tier; Standard Lite 5 cr is NOT automatic fallback)",
+      "clip_seconds": 8,
+      "video_credits_try1_planned": 0,
+      "video_credits_try1_standard_lite_ref": 5,
+      "video_price_status": "POLICY_0CR_ULTRA_20X (verify 0 cr Lower Priority display before commission; 5 cr Standard ref only)",
+      "still_required": true,
+      "still_model": "Flow Image Nano Banana 2.1",
+      "still_credits_try1_planned": 0,
+      "still_price_status": "OBSERVED_0CR_16X9_J6234_2026-12-17T05:25Z (verify live displayed still price before commission)",
+      "generation_authorized": false
+    },
+    {
+      "id": "P1:06a.1",
+      "board_row": "P1:06a",
+      "row_origin": "v02_retimed",
+      "source_kind": "flow_omni_1_2_flash",
+      "model_justification": "Fragile metallic glint on epoxy-sealed mercury-zinc unit and warm monitor glow",
+      "explorer": false,
+      "aspect": "16:9",
+      "vo_in_s": 98.7,
+      "vo_out_s": 102.81,
+      "hold_s": 4.11,
+      "film_in_s": 98.7,
+      "film_out_s": 102.81,
+      "anchor_s": 98.61,
+      "anchor_words": "However, in June",
+      "first_shot_drift_s": 0.09,
+      "spoken": "However, in June 1960, Chardack and Gage",
+      "continuity_set": "June 1960 Buffalo hospital operating theatre, warm focused lighting",
+      "camera_move": "Close-up push onto gloved palm displaying the self-contained pacemaker",
+      "shot_description": "In a warm 1960 Buffalo operating theatre, a gloved surgical palm cradles Greatbatch's compact two-cubic-inch rounded epoxy-sealed pacemaker with tiny silver mercury-zinc cells glinting cleanly inside the translucent casing",
+      "prompt": "Premium 3D cartoon in HOS warm period palette. In a warm 1960 Buffalo operating theatre, a gloved surgical palm cradles Greatbatch's compact two-cubic-inch rounded epoxy-sealed pacemaker with tiny silver mercury-zinc cells glinting cleanly inside the translucent casing Continuity: June 1960 Buffalo hospital operating theatre, warm focused lighting. Camera: Close-up push onto gloved palm displaying the self-contained pacemaker. Warm cinematic lighting, stable illumination, zero flicker. No readable words, letters, dates, or numbers anywhere in frame. Silent picture. Continuous gentle motion through the final frame. No Explorer. No Orbit.",
+      "edit_notes": "Edit shows WHEN 'Buffalo, June 1960' (98.90-101.55s), then opens LABEL 'BOW TIE TEAM' (101.70-104.70s)",
+      "active_overlays": [
+        "P1:OV17",
+        "P1:OV18"
+      ],
+      "fact_notes_rows": [
+        7
+      ],
+      "start_still_id": "STILL_P1_06a_1_16x9",
+      "references": [
+        {
+          "path": "00_Brand/Channel-Setup/style/long/001_how_did_we_discover_germs.jpg",
+          "role": "house_style_reference_16x9",
+          "exists": true,
+          "sha256": "4dab1c5420aea0b73db7b4c4c1ba4d363498ec0920b3182b02f6ea3db8734ddc"
+        }
+      ],
+      "model_label": "Omni 1.2 Flash",
+      "resolution": "720p (0 cr 1080p upscale, audio stripped, --allow-omni)",
+      "clip_seconds": 6,
+      "video_credits_try1_planned": 18,
+      "video_credits_try1_standard_lite_ref": 18,
+      "video_price_status": "UNCONFIRMED_LIVE_UI (playbook/tool assumes 3 cr/s -> 18 cr 6s / 24 cr 8s; verify 6s/8s options and displayed price before commission)",
+      "still_required": true,
+      "still_model": "Flow Image Nano Banana 2.1",
+      "still_credits_try1_planned": 0,
+      "still_price_status": "OBSERVED_0CR_16X9_J6234_2026-12-17T05:25Z (verify live displayed still price before commission)",
+      "generation_authorized": false
+    },
+    {
+      "id": "P1:06a.2",
+      "board_row": "P1:06a",
+      "row_origin": "v03_bespoke",
+      "source_kind": "flow_omni_1_2_flash",
+      "model_justification": "Fragile backlit translucent epoxy housing and steady glowing trace behind",
+      "explorer": false,
+      "aspect": "16:9",
+      "vo_in_s": 102.81,
+      "vo_out_s": 107.09,
+      "hold_s": 4.28,
+      "film_in_s": 102.81,
+      "film_out_s": 107.09,
+      "anchor_s": 98.61,
+      "anchor_words": "However, in June",
+      "first_shot_drift_s": null,
+      "spoken": "completed the implant of Greatbatch's self-contained two cubic",
+      "continuity_set": "Same 1960 Buffalo operating theatre as P1:06a.1",
+      "camera_move": "Slow macro rotation around the sealed two-cubic-inch unit on a clean surgical cloth",
+      "shot_description": "Resting on a folded surgical cloth beside thin insulated leads, the compact self-contained epoxy pacemaker catches warm light while a steady golden cardiac pulse beats softly on the monitor behind",
+      "prompt": "Premium 3D cartoon in HOS warm period palette. Resting on a folded surgical cloth beside thin insulated leads, the compact self-contained epoxy pacemaker catches warm light while a steady golden cardiac pulse beats softly on the monitor behind Continuity: Same 1960 Buffalo operating theatre. Camera: Slow macro rotation around the sealed two-cubic-inch unit on a clean surgical cloth. Warm cinematic lighting, stable illumination, zero flicker. No readable words, letters, dates, or numbers anywhere in frame. Silent picture. Continuous gentle motion through the final frame. No Explorer. No Orbit.",
+      "edit_notes": "Edit finishes LABEL 'BOW TIE TEAM' at 104.70s",
+      "active_overlays": [
+        "P1:OV18"
+      ],
+      "fact_notes_rows": [
+        7
+      ],
+      "start_still_id": "STILL_P1_06a_2_16x9",
+      "references": [
+        {
+          "path": "00_Brand/Channel-Setup/style/long/001_how_did_we_discover_germs.jpg",
+          "role": "house_style_reference_16x9",
+          "exists": true,
+          "sha256": "4dab1c5420aea0b73db7b4c4c1ba4d363498ec0920b3182b02f6ea3db8734ddc"
+        },
+        {
+          "path": "04_Generated-Clips/01_Raw/P1_06a.1_keep_frame.jpg (pending predecessor KEEP)",
+          "role": "continuity_set_reference",
+          "predecessor_row": "P1:06a.1",
+          "exists": false
+        }
+      ],
+      "model_label": "Omni 1.2 Flash",
+      "resolution": "720p (0 cr 1080p upscale, audio stripped, --allow-omni)",
+      "clip_seconds": 6,
+      "video_credits_try1_planned": 18,
+      "video_credits_try1_standard_lite_ref": 18,
+      "video_price_status": "UNCONFIRMED_LIVE_UI (playbook/tool assumes 3 cr/s -> 18 cr 6s / 24 cr 8s; verify 6s/8s options and displayed price before commission)",
+      "still_required": true,
+      "still_model": "Flow Image Nano Banana 2.1",
+      "still_credits_try1_planned": 0,
+      "still_price_status": "OBSERVED_0CR_16X9_J6234_2026-12-17T05:25Z (verify live displayed still price before commission)",
+      "generation_authorized": false
+    },
+    {
+      "id": "P1:06a.3",
+      "board_row": "P1:06a",
+      "row_origin": "v03_bespoke",
+      "source_kind": "flow_veo_3_1_lite_lower_priority",
+      "model_justification": "Default Veo 3.1 Lite Lower Priority (warm sunlit recovery bedside)",
+      "explorer": false,
+      "aspect": "16:9",
+      "vo_in_s": 107.09,
+      "vo_out_s": 111.18,
+      "hold_s": 4.09,
+      "film_in_s": 107.09,
+      "film_out_s": 111.18,
+      "anchor_s": 98.61,
+      "anchor_words": "However, in June",
+      "first_shot_drift_s": null,
+      "spoken": "inch mercury battery pacemaker in a human patient",
+      "continuity_set": "1960 Buffalo hospital recovery room, soft sunlit window",
+      "camera_move": "Gentle dolly across a bright sunlit recovery room beside an elderly gentleman sitting upright in a cardigan",
+      "shot_description": "In a sunlit 1960 hospital armchair by a window, a smiling elderly gentleman rests comfortably with a warm teacup while Chardack and Gage look on with quiet relief",
+      "prompt": "Premium 3D cartoon in HOS warm period palette. In a sunlit 1960 hospital armchair by a window, a smiling elderly gentleman rests comfortably with a warm teacup while Chardack and Gage look on with quiet relief Continuity: 1960 Buffalo hospital recovery room, soft sunlit window. Camera: Gentle dolly across a bright sunlit recovery room beside an elderly gentleman sitting upright in a cardigan. Warm cinematic lighting, stable illumination, zero flicker. No readable words, letters, dates, or numbers anywhere in frame. Silent picture. Continuous gentle motion through the final frame. No Explorer. No Orbit.",
+      "edit_notes": "Edit opens animated cream comparison teach card 'TWO PACEMAKER FIRSTS' (109.50-113.50s crossing cut)",
+      "active_overlays": [
+        "P1:OV19"
+      ],
+      "fact_notes_rows": [
+        7
+      ],
+      "start_still_id": "STILL_P1_06a_3_16x9",
+      "references": [
+        {
+          "path": "00_Brand/Channel-Setup/style/long/001_how_did_we_discover_germs.jpg",
+          "role": "house_style_reference_16x9",
+          "exists": true,
+          "sha256": "4dab1c5420aea0b73db7b4c4c1ba4d363498ec0920b3182b02f6ea3db8734ddc"
+        }
+      ],
+      "model_label": "Veo 3.1 - Lite [Lower Priority]",
+      "resolution": "1080p (default planning tier; Standard Lite 5 cr is NOT automatic fallback)",
+      "clip_seconds": 8,
+      "video_credits_try1_planned": 0,
+      "video_credits_try1_standard_lite_ref": 5,
+      "video_price_status": "POLICY_0CR_ULTRA_20X (verify 0 cr Lower Priority display before commission; 5 cr Standard ref only)",
+      "still_required": true,
+      "still_model": "Flow Image Nano Banana 2.1",
+      "still_credits_try1_planned": 0,
+      "still_price_status": "OBSERVED_0CR_16X9_J6234_2026-12-17T05:25Z (verify live displayed still price before commission)",
+      "generation_authorized": false
+    },
+    {
+      "id": "P1:06a.4",
+      "board_row": "P1:06a",
+      "row_origin": "v03_bespoke",
+      "source_kind": "flow_veo_3_1_lite_lower_priority",
+      "model_justification": "Default Veo 3.1 Lite Lower Priority (warm sunlit seasonal porch transition)",
+      "explorer": false,
+      "aspect": "16:9",
+      "vo_in_s": 111.18,
+      "vo_out_s": 116.21,
+      "hold_s": 5.03,
+      "film_in_s": 111.18,
+      "film_out_s": 116.21,
+      "anchor_s": 98.61,
+      "anchor_words": "However, in June",
+      "first_shot_drift_s": null,
+      "spoken": "who lived another two years, launching modern cardiac pacing.",
+      "continuity_set": "Sunlit 1960s American garden porch, golden late afternoon",
+      "camera_move": "Smooth slow pull-back from the gentleman strolling calmly along a garden path through turning leaves",
+      "shot_description": "The recovered patient walks steadily down a leaf-dappled autumn garden path beside a wooden fence, symbolizing two healthy extra years and the launch of modern cardiac pacing",
+      "prompt": "Premium 3D cartoon in HOS warm period palette. The recovered patient walks steadily down a leaf-dappled autumn garden path beside a wooden fence, symbolizing two healthy extra years and the launch of modern cardiac pacing Continuity: Sunlit 1960s American garden porch, golden late afternoon. Camera: Smooth slow pull-back from the gentleman strolling calmly along a garden path through turning leaves. Warm cinematic lighting, stable illumination, zero flicker. No readable words, letters, dates, or numbers anywhere in frame. Silent picture. Continuous gentle motion through the final frame. No Explorer. No Orbit.",
+      "edit_notes": "Edit finishes 'TWO PACEMAKER FIRSTS' at 113.50s",
+      "active_overlays": [
+        "P1:OV19"
+      ],
+      "fact_notes_rows": [
+        7
+      ],
+      "start_still_id": "STILL_P1_06a_4_16x9",
+      "references": [
+        {
+          "path": "00_Brand/Channel-Setup/style/long/001_how_did_we_discover_germs.jpg",
+          "role": "house_style_reference_16x9",
+          "exists": true,
+          "sha256": "4dab1c5420aea0b73db7b4c4c1ba4d363498ec0920b3182b02f6ea3db8734ddc"
+        }
+      ],
+      "model_label": "Veo 3.1 - Lite [Lower Priority]",
+      "resolution": "1080p (default planning tier; Standard Lite 5 cr is NOT automatic fallback)",
+      "clip_seconds": 8,
+      "video_credits_try1_planned": 0,
+      "video_credits_try1_standard_lite_ref": 5,
+      "video_price_status": "POLICY_0CR_ULTRA_20X (verify 0 cr Lower Priority display before commission; 5 cr Standard ref only)",
+      "still_required": true,
+      "still_model": "Flow Image Nano Banana 2.1",
+      "still_credits_try1_planned": 0,
+      "still_price_status": "OBSERVED_0CR_16X9_J6234_2026-12-17T05:25Z (verify live displayed still price before commission)",
+      "generation_authorized": false
+    },
+    {
+      "id": "P1:06b",
+      "board_row": "P1:06b",
+      "row_origin": "v02_retimed",
+      "source_kind": "flow_veo_3_1_lite_lower_priority",
+      "model_justification": "Default Veo 3.1 Lite Lower Priority (dusk workshop foreshadowing Part 02)",
+      "explorer": false,
+      "aspect": "16:9",
+      "vo_in_s": 116.21,
+      "vo_out_s": 121.44,
+      "hold_s": 5.23,
+      "film_in_s": 116.21,
+      "film_out_s": 121.44,
+      "anchor_s": 116.21,
+      "anchor_words": "But what if",
+      "first_shot_drift_s": 0.0,
+      "spoken": "But what if an accident arrives only after five years of failure and ruin?",
+      "continuity_set": "1830s New England rubber workshop at dusk, cool blue window light",
+      "camera_move": "Slow creeping push across a dusty timber shelf lined with failed rubber goods",
+      "shot_description": "A sagging natural rubber coat hangs limply on a wooden peg beside cracked stiff boots, an empty leather coin purse, and tied twine bundles on a bare 1830s workshop shelf",
+      "prompt": "Premium 3D cartoon in HOS warm period palette. A sagging natural rubber coat hangs limply on a wooden peg beside cracked stiff boots, an empty leather coin purse, and tied twine bundles on a bare 1830s workshop shelf Continuity: 1830s New England rubber workshop at dusk, cool blue window light. Camera: Slow creeping push across a dusty timber shelf lined with failed rubber goods. Warm cinematic lighting, stable illumination, zero flicker. No readable words, letters, dates, or numbers anywhere in frame. Silent picture. Continuous gentle motion through the final frame. No Explorer. No Orbit.",
+      "edit_notes": "Last Part 01 plate (5.23s <= 5.40s); continues 0.60s breath (121.44-122.04s, total 5.83s <= 6.00s) before Chapter Card P2:01",
+      "active_overlays": [],
+      "fact_notes_rows": [
+        8
+      ],
+      "start_still_id": "STILL_P1_06b_16x9",
+      "references": [
+        {
+          "path": "00_Brand/Channel-Setup/style/long/001_how_did_we_discover_germs.jpg",
+          "role": "house_style_reference_16x9",
+          "exists": true,
+          "sha256": "4dab1c5420aea0b73db7b4c4c1ba4d363498ec0920b3182b02f6ea3db8734ddc"
+        }
+      ],
+      "model_label": "Veo 3.1 - Lite [Lower Priority]",
+      "resolution": "1080p (default planning tier; Standard Lite 5 cr is NOT automatic fallback)",
+      "clip_seconds": 8,
+      "video_credits_try1_planned": 0,
+      "video_credits_try1_standard_lite_ref": 5,
+      "video_price_status": "POLICY_0CR_ULTRA_20X (verify 0 cr Lower Priority display before commission; 5 cr Standard ref only)",
+      "still_required": true,
+      "still_model": "Flow Image Nano Banana 2.1",
+      "still_credits_try1_planned": 0,
+      "still_price_status": "OBSERVED_0CR_16X9_J6234_2026-12-17T05:25Z (verify live displayed still price before commission)",
+      "generation_authorized": false
+    }
+  ]
+}
