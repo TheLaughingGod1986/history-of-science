@@ -53,11 +53,11 @@
     "shorts_vo": {
       "state": "doing",
       "due": "2026-12-08",
-      "owner": "Codex",
-      "waiting": "J6033 Gemini native-audio review, then independent Chief Shorts VO decision",
-      "since": "2026-12-16T20:10",
+      "owner": "Claude",
+      "waiting": "Independent non-producer Chief (not Codex, Gemini, or Claude Code) Shorts VO PASS on J3739 v03 fallbacks and J6033 KEEP review",
+      "since": "2026-12-17T01:02",
       "underway": false,
-      "note": "J3739 locked v03: take 1 each only, 448 submitted chars. Original and atempo=1.03 fallback files pass repaired vo_check. No pause cuts. Fallback durations S01 18.337688s / S02 18.251854s; with 0.4s loop 18.737688s / 18.651854s. Evidence: 02_Voiceover/J3739_shorts_v03. No producer VO PASS."
+      "note": "J6033 Gemini native-audio review: KEEP both J3739 v03 take-1 fallbacks (S01 18.34s / 18.74s cut, sha 7e75c5ca...; S02 18.25s / 18.65s cut, sha d3151d85...; atempo=1.03, no pause cuts; repaired vo_check PASS; all v03 words clean, pauses & 0.4s loops natural; S01 'one hundred' onset 6.32s to 'resistance' end 8.29s -> overlay 6.32-8.59s, hold 2.27s PASS). Evidence: 02_Voiceover/J6033/REVIEW.md. Parked for independent Chief Shorts VO PASS."
     },
     "picture": {
       "state": "todo",
@@ -91,5 +91,5 @@
     }
   },
   "claims": [],
-  "next": "J6033 Gemini listens to both J3739 script-v03 take-1 fallback files; independent non-producer Chief then decides Shorts VO. Long J6027/J6032 conditions remain separate."
+  "next": "Independent non-producer Chief (not Codex, Gemini, or Claude Code) reviews J6033 KEEP (02_Voiceover/J6033/REVIEW.md) and decides HOS 137 Shorts VO PASS + S01 overlay (6.32-8.59s). Long J6027/J6032 conditions remain separate."
 }
