@@ -1,0 +1,5769 @@
+{
+  "film": "137",
+  "slug": "137_Accidental-Inventions-That-Changed-The-World",
+  "version": "v04_j6243",
+  "written": "2026-12-17",
+  "supersedes": "PR #1191 OVERLAY_TIMELINE_v03.json (kept unmerged)",
+  "rule": "Independent of cut grid; one label/card at a time; zero overlap; static holds <=4.0s (both longs and Shorts, including every staged state); non-WHO labels <=4 words; WHO at first mention only (13/13 named persons); zero overlay over Explorer beats; explicit incremental timelines and 100% locked marker map.",
+  "derived_counts": {
+    "long_overlay_count": 74,
+    "long_overlay_counts_by_part": {
+      "01": 21,
+      "02": 11,
+      "03": 9,
+      "04": 16,
+      "05": 17
+    },
+    "long_overlay_counts_by_kind": {
+      "LABEL": 16,
+      "WHEN": 27,
+      "WHO": 13,
+      "DATA": 10,
+      "FACT": 4,
+      "SCALE": 4
+    },
+    "short_overlay_count": 7,
+    "short_overlay_counts_by_short": {
+      "S01": 4,
+      "S02": 3
+    },
+    "total_overlay_count": 81,
+    "staged_multi_state_overlays": 15,
+    "max_long_static_hold_s": 3.2,
+    "max_staged_state_static_hold_s": 1.5,
+    "max_short_static_hold_s": 4.0,
+    "static_holds_over_4s_long_and_shorts": 0
+  },
+  "long_parts": {
+    "01": [
+      {
+        "id": "P1:OV01",
+        "kind": "LABEL",
+        "part_in_s": 0.7,
+        "part_out_s": 4.0,
+        "duration_s": 3.3,
+        "static_hold_s": 2.6,
+        "priority": "P3_label",
+        "text": "FIVE LAB MISTAKES",
+        "word_anchor": "five[0.72] laboratory[1.16] mistakes[1.82-2.46]",
+        "animation": "ink_fade_0.35s_in_2.60s_hold_0.35s_out",
+        "placement": "upper_left_clear",
+        "fact_rows": [
+          1
+        ],
+        "film_in_s": 0.7,
+        "film_out_s": 4.0,
+        "spans_rows": [
+          "P1:01"
+        ],
+        "crosses_cut": false
+      },
+      {
+        "id": "P1:OV02",
+        "kind": "LABEL",
+        "part_in_s": 11.5,
+        "part_out_s": 14.8,
+        "duration_s": 3.3,
+        "static_hold_s": 2.6,
+        "priority": "P3_label",
+        "text": "WHY DID IT WORK?",
+        "word_anchor": "ask[12.30] why[12.68] the mistake actually worked[14.58]",
+        "animation": "ink_fade_0.35s_in_2.60s_hold_0.35s_out",
+        "placement": "upper_left_clear",
+        "fact_rows": [
+          1
+        ],
+        "film_in_s": 11.5,
+        "film_out_s": 14.8,
+        "spans_rows": [
+          "P1:02.2"
+        ],
+        "crosses_cut": false
+      },
+      {
+        "id": "P1:OV03",
+        "kind": "LABEL",
+        "part_in_s": 19.6,
+        "part_out_s": 22.8,
+        "duration_s": 3.2,
+        "static_hold_s": 2.5,
+        "priority": "P3_label",
+        "text": "FIVE PREPARED MINDS",
+        "word_anchor": "five[19.94] lab mistakes saved millions[22.04]",
+        "animation": "ink_fade_0.35s_in_2.50s_hold_0.35s_out",
+        "placement": "upper_left_clear",
+        "fact_rows": [
+          1
+        ],
+        "film_in_s": 19.6,
+        "film_out_s": 22.8,
+        "spans_rows": [
+          "P1:03.1",
+          "P1:03.2"
+        ],
+        "crosses_cut": true
+      },
+      {
+        "id": "P1:OV04",
+        "kind": "WHEN",
+        "part_in_s": 23.1,
+        "part_out_s": 26.4,
+        "duration_s": 3.3,
+        "static_hold_s": 2.6,
+        "priority": "P2_when",
+        "text": "Buffalo, 1956",
+        "word_anchor": "Buffalo[23.10-23.58] In[24.90] 1956[25.02-26.16]",
+        "animation": "ink_stamp_0.35s_in_2.60s_hold_0.35s_out",
+        "placement": "upper_left_clear",
+        "fact_rows": [
+          1
+        ],
+        "timeline_links": [
+          {
+            "timeline": "master_1839_1974_discovery_timeline",
+            "node_id": "MT:04a",
+            "node_label": "1956 · Greatbatch",
+            "phase": "progressive_drop"
+          }
+        ],
+        "film_in_s": 23.1,
+        "film_out_s": 26.4,
+        "spans_rows": [
+          "P1:03.2",
+          "P1:04a.1"
+        ],
+        "crosses_cut": true
+      },
+      {
+        "id": "P1:OV05",
+        "kind": "WHO",
+        "part_in_s": 26.8,
+        "part_out_s": 30.6,
+        "duration_s": 3.8,
+        "static_hold_s": 3.0,
+        "priority": "P1_who",
+        "text": "Wilson Greatbatch (1919–2011) — electrical engineer",
+        "word_anchor": "electrical[26.56] engineer[27.02] Wilson[27.56] Greatbatch[27.96-28.60]",
+        "animation": "lower_third_ink_0.40s_in_3.00s_hold_0.40s_out",
+        "placement": "lower_third",
+        "fact_rows": [
+          1
+        ],
+        "film_in_s": 26.8,
+        "film_out_s": 30.6,
+        "spans_rows": [
+          "P1:04a.1",
+          "P1:04a.2"
+        ],
+        "crosses_cut": true
+      },
+      {
+        "id": "P1:OV06",
+        "kind": "DATA",
+        "part_in_s": 35.0,
+        "part_out_s": 39.0,
+        "duration_s": 4.0,
+        "static_hold_s": 1.7,
+        "priority": "P1_data",
+        "text": "10kΩ vs 1MΩ",
+        "word_anchor": "one[35.10] megaohm[35.40] resistor[35.94] instead of a ten[37.14] thousand[37.52] ohm[38.32] resistor[38.54-39.02]",
+        "animation": "staged_ink_schematic_2_states_max_0.90s_hold",
+        "placement": "period_cream_inset_right",
+        "fact_rows": [
+          2
+        ],
+        "states": [
+          {
+            "state_id": "P1:OV06.S1",
+            "part_in_s": 35.0,
+            "part_out_s": 37.0,
+            "duration_s": 2.0,
+            "static_hold_s": 0.9,
+            "labels": [
+              "1MΩ installed"
+            ],
+            "label_word_counts": [
+              2
+            ],
+            "animation": "ink_draw_1.10s_hold_0.90s",
+            "word_anchor": "one[35.10] megaohm[35.40] resistor[35.94-36.50]",
+            "layout": "right_inset_top_resistor_band_inked",
+            "film_in_s": 35.0,
+            "film_out_s": 37.0
+          },
+          {
+            "state_id": "P1:OV06.S2",
+            "part_in_s": 37.0,
+            "part_out_s": 39.0,
+            "duration_s": 2.0,
+            "static_hold_s": 0.8,
+            "labels": [
+              "10kΩ intended"
+            ],
+            "label_word_counts": [
+              2
+            ],
+            "animation": "ink_draw_0.60s_hold_0.80s_fade_out_0.60s",
+            "word_anchor": "ten[37.14] thousand[37.52] ohm[38.32] resistor[38.54-39.02]",
+            "layout": "right_inset_lower_comparison_resistor_inked",
+            "film_in_s": 37.0,
+            "film_out_s": 39.0
+          }
+        ],
+        "layout_note": "2-state resistor swap graphic; individual labels <=2 words each, matching spoken order (1MΩ then 10kΩ).",
+        "film_in_s": 35.0,
+        "film_out_s": 39.0,
+        "spans_rows": [
+          "P1:04b.1",
+          "P1:04b.2"
+        ],
+        "crosses_cut": true
+      },
+      {
+        "id": "P1:OV07",
+        "kind": "FACT",
+        "part_in_s": 39.4,
+        "part_out_s": 42.2,
+        "duration_s": 2.8,
+        "static_hold_s": 2.1,
+        "priority": "P2_fact",
+        "text": "100× larger resistor",
+        "word_anchor": "one[39.50] hundred[39.76] times[40.22] too[40.70] large[40.92-41.42]",
+        "animation": "cream_card_0.35s_in_2.10s_hold_0.35s_out",
+        "placement": "upper_right_clear",
+        "fact_rows": [
+          2
+        ],
+        "film_in_s": 39.4,
+        "film_out_s": 42.2,
+        "spans_rows": [
+          "P1:04b.2",
+          "P1:04c.1"
+        ],
+        "crosses_cut": true
+      },
+      {
+        "id": "P1:OV08",
+        "kind": "LABEL",
+        "part_in_s": 43.7,
+        "part_out_s": 46.4,
+        "duration_s": 2.7,
+        "static_hold_s": 2.0,
+        "priority": "P3_label",
+        "text": "100× RESISTOR ERROR",
+        "word_anchor": "wire[43.72] a circuit a hundred[44.78] times[45.22] off[45.64-45.88]",
+        "animation": "ink_fade_0.35s_in_2.00s_hold_0.35s_out",
+        "placement": "upper_left_clear",
+        "fact_rows": [
+          2
+        ],
+        "film_in_s": 43.7,
+        "film_out_s": 46.4,
+        "spans_rows": [
+          "P1:04c.1",
+          "P1:04c.2"
+        ],
+        "crosses_cut": true
+      },
+      {
+        "id": "P1:OV09",
+        "kind": "DATA",
+        "part_in_s": 52.8,
+        "part_out_s": 55.9,
+        "duration_s": 3.1,
+        "static_hold_s": 1.1,
+        "priority": "P1_data",
+        "text": "1.8 ms pulse",
+        "word_anchor": "pulsed[52.88] for one[53.84] point[54.08] eight[54.46] milliseconds[54.78-55.58]",
+        "animation": "animated_ink_waveform_1.40s_draw_1.10s_hold_0.60s_out",
+        "placement": "period_cream_inset_right",
+        "fact_rows": [
+          3
+        ],
+        "states": [
+          {
+            "state_id": "P1:OV09.S1",
+            "part_in_s": 52.8,
+            "part_out_s": 55.9,
+            "duration_s": 3.1,
+            "static_hold_s": 1.1,
+            "labels": [
+              "1.8 ms pulse"
+            ],
+            "label_word_counts": [
+              3
+            ],
+            "animation": "waveform_spike_draw_1.40s_hold_1.10s_fade_out_0.60s",
+            "word_anchor": "pulsed[52.88] for one[53.84] point[54.08] eight[54.46] milliseconds[54.78-55.58]",
+            "layout": "right_inset_golden_spike_only_no_pause_label_yet",
+            "film_in_s": 52.8,
+            "film_out_s": 55.9
+          }
+        ],
+        "layout_note": "J6243 Fix 1: shows ONLY the 1.8 ms pulse spike when pulsed/1.8 milliseconds is spoken; 1.0 s pause is deferred to P1:OV11 at 60.70-64.30s.",
+        "film_in_s": 52.8,
+        "film_out_s": 55.9,
+        "spans_rows": [
+          "P1:04.1",
+          "P1:04.2"
+        ],
+        "crosses_cut": true
+      },
+      {
+        "id": "P1:OV10",
+        "kind": "SCALE",
+        "part_in_s": 56.1,
+        "part_out_s": 60.35,
+        "duration_s": 4.25,
+        "static_hold_s": 1.65,
+        "priority": "P1_data",
+        "text": "<0.002 s vs blink",
+        "word_anchor": "less[56.06] than two-thousandths[56.56] of a second[57.70-58.14] a tiny fraction of a blink[59.78-60.16]",
+        "animation": "staged_ink_scale_bar_2_states_max_0.85s_hold",
+        "placement": "period_cream_inset_right",
+        "fact_rows": [
+          3
+        ],
+        "states": [
+          {
+            "state_id": "P1:OV10.S1",
+            "part_in_s": 56.1,
+            "part_out_s": 58.35,
+            "duration_s": 2.25,
+            "static_hold_s": 0.85,
+            "labels": [
+              "<0.002 s pulse"
+            ],
+            "label_word_counts": [
+              3
+            ],
+            "animation": "scale_bar_draw_1.40s_hold_0.85s",
+            "word_anchor": "less[56.06] than two-thousandths[56.56] of a second[57.70-58.14]",
+            "layout": "right_inset_micro_pulse_tick",
+            "film_in_s": 56.1,
+            "film_out_s": 58.35
+          },
+          {
+            "state_id": "P1:OV10.S2",
+            "part_in_s": 58.35,
+            "part_out_s": 60.35,
+            "duration_s": 2.0,
+            "static_hold_s": 0.8,
+            "labels": [
+              "100–400 ms blink"
+            ],
+            "label_word_counts": [
+              3
+            ],
+            "animation": "blink_bar_draw_0.60s_hold_0.80s_fade_out_0.60s",
+            "word_anchor": "tiny[58.62] fraction[59.18] of a blink[59.78-60.16]",
+            "layout": "right_inset_wide_blink_bar_below_pulse_tick",
+            "film_in_s": 58.35,
+            "film_out_s": 60.35
+          }
+        ],
+        "layout_note": "Preserves both <0.002 s and 100-400 ms blink comparisons (FACT_NOTES Row 3) in two <=3-word states; exits 0.35s before P1:OV11.",
+        "film_in_s": 56.1,
+        "film_out_s": 60.35,
+        "spans_rows": [
+          "P1:04.2"
+        ],
+        "crosses_cut": false
+      },
+      {
+        "id": "P1:OV11",
+        "kind": "DATA",
+        "part_in_s": 60.7,
+        "part_out_s": 64.3,
+        "duration_s": 3.6,
+        "static_hold_s": 1.4,
+        "priority": "P1_data",
+        "text": "1.0 s pause",
+        "word_anchor": "paused[60.76-61.24] one[61.60] full[61.88] second[62.18-62.64] and[63.16] repeated[63.32-63.92]",
+        "animation": "staged_ink_waveform_pause_2_states_max_1.00s_hold",
+        "placement": "period_cream_inset_right",
+        "fact_rows": [
+          3
+        ],
+        "states": [
+          {
+            "state_id": "P1:OV11.S1",
+            "part_in_s": 60.7,
+            "part_out_s": 63.0,
+            "duration_s": 2.3,
+            "static_hold_s": 1.0,
+            "labels": [
+              "1.0 s pause"
+            ],
+            "label_word_counts": [
+              3
+            ],
+            "animation": "flat_baseline_draw_1.30s_hold_1.00s",
+            "word_anchor": "paused[60.76-61.24] one[61.60] full[61.88] second[62.18-62.64]",
+            "layout": "right_inset_flat_baseline_measured_1s_bracket",
+            "film_in_s": 60.7,
+            "film_out_s": 63.0
+          },
+          {
+            "state_id": "P1:OV11.S2",
+            "part_in_s": 63.0,
+            "part_out_s": 64.3,
+            "duration_s": 1.3,
+            "static_hold_s": 0.4,
+            "labels": [
+              "Pulse repeats"
+            ],
+            "label_word_counts": [
+              2
+            ],
+            "animation": "second_spike_draw_0.40s_hold_0.40s_fade_out_0.50s",
+            "word_anchor": "and[63.16] repeated[63.32-63.92]",
+            "layout": "right_inset_second_golden_spike_fires_in_rhythm",
+            "film_in_s": 63.0,
+            "film_out_s": 64.3
+          }
+        ],
+        "layout_note": "J6243 Fix 1: completes Greatbatch waveform on actual spoken pause/repeat words (60.76-63.92s) over P1:04.3 ticking pocket watch; zero overlap with P1:OV10.",
+        "film_in_s": 60.7,
+        "film_out_s": 64.3,
+        "spans_rows": [
+          "P1:04.3"
+        ],
+        "crosses_cut": false
+      },
+      {
+        "id": "P1:OV12",
+        "kind": "WHO",
+        "part_in_s": 75.1,
+        "part_out_s": 78.1,
+        "duration_s": 3.0,
+        "static_hold_s": 2.3,
+        "priority": "P1_who",
+        "text": "William Chardack (1914–2006) — VA chief of surgery",
+        "word_anchor": "Buffalo[75.80] surgeons[76.28] William[76.88] Chardack[77.26-77.84]",
+        "animation": "lower_third_ink_0.35s_in_2.30s_hold_0.35s_out",
+        "placement": "lower_third",
+        "fact_rows": [
+          5
+        ],
+        "film_in_s": 75.1,
+        "film_out_s": 78.1,
+        "spans_rows": [
+          "P1:05"
+        ],
+        "crosses_cut": false
+      },
+      {
+        "id": "P1:OV13",
+        "kind": "WHO",
+        "part_in_s": 78.2,
+        "part_out_s": 81.2,
+        "duration_s": 3.0,
+        "static_hold_s": 2.3,
+        "priority": "P1_who",
+        "text": "Andrew Gage (1922–2024) — Buffalo VA surgeon",
+        "word_anchor": "Andrew[78.28] Gage[78.68-79.18] (carries across cut at 79.55s)",
+        "animation": "lower_third_ink_0.35s_in_2.30s_hold_0.35s_out",
+        "placement": "lower_third",
+        "fact_rows": [
+          5
+        ],
+        "film_in_s": 78.2,
+        "film_out_s": 81.2,
+        "spans_rows": [
+          "P1:05",
+          "P1:05b"
+        ],
+        "crosses_cut": true
+      },
+      {
+        "id": "P1:OV14",
+        "kind": "WHEN",
+        "part_in_s": 81.3,
+        "part_out_s": 84.6,
+        "duration_s": 3.3,
+        "static_hold_s": 2.6,
+        "priority": "P2_when",
+        "text": "Buffalo, May 1958",
+        "word_anchor": "In[79.92] May[80.08] 1958[80.36-81.36] their tiny prototype[81.90-82.94]",
+        "animation": "ink_stamp_0.35s_in_2.60s_hold_0.35s_out",
+        "placement": "upper_left_clear",
+        "fact_rows": [
+          5
+        ],
+        "film_in_s": 81.3,
+        "film_out_s": 84.6,
+        "spans_rows": [
+          "P1:05b"
+        ],
+        "crosses_cut": false
+      },
+      {
+        "id": "P1:OV15",
+        "kind": "WHEN",
+        "part_in_s": 85.5,
+        "part_out_s": 88.1,
+        "duration_s": 2.6,
+        "static_hold_s": 1.9,
+        "priority": "P2_when",
+        "text": "Sweden, October 1958",
+        "word_anchor": "Then[85.50] in[86.14] October[86.26] 1958[86.78-87.80]",
+        "animation": "ink_stamp_0.35s_in_1.90s_hold_0.35s_out",
+        "placement": "upper_left_clear",
+        "fact_rows": [
+          6
+        ],
+        "film_in_s": 85.5,
+        "film_out_s": 88.1,
+        "spans_rows": [
+          "P1:06.1"
+        ],
+        "crosses_cut": false
+      },
+      {
+        "id": "P1:OV16",
+        "kind": "WHO",
+        "part_in_s": 88.25,
+        "part_out_s": 91.25,
+        "duration_s": 3.0,
+        "static_hold_s": 2.3,
+        "priority": "P1_who",
+        "text": "Rune Elmqvist (1906–1996) — Swedish medical engineer",
+        "word_anchor": "Swedish[88.26] pioneers[88.68] Rune[89.34] Elmqvist[89.80-90.48] (crosses cut 89.73s)",
+        "animation": "lower_third_ink_0.35s_in_2.30s_hold_0.35s_out",
+        "placement": "lower_third",
+        "fact_rows": [
+          6
+        ],
+        "film_in_s": 88.25,
+        "film_out_s": 91.25,
+        "spans_rows": [
+          "P1:06.1",
+          "P1:06.2"
+        ],
+        "crosses_cut": true
+      },
+      {
+        "id": "P1:OV17",
+        "kind": "WHO",
+        "part_in_s": 91.35,
+        "part_out_s": 94.55,
+        "duration_s": 3.2,
+        "static_hold_s": 2.5,
+        "priority": "P1_who",
+        "text": "Åke Senning (1915–2000) — Swedish cardiac surgeon",
+        "word_anchor": "Åke[90.82] Senning[91.22-91.62] implanted[92.04] first human pacemaker[94.60]",
+        "animation": "lower_third_ink_0.35s_in_2.50s_hold_0.35s_out",
+        "placement": "lower_third",
+        "fact_rows": [
+          6
+        ],
+        "film_in_s": 91.35,
+        "film_out_s": 94.55,
+        "spans_rows": [
+          "P1:06.2"
+        ],
+        "crosses_cut": false
+      },
+      {
+        "id": "P1:OV18",
+        "kind": "WHEN",
+        "part_in_s": 98.9,
+        "part_out_s": 101.55,
+        "duration_s": 2.65,
+        "static_hold_s": 1.95,
+        "priority": "P2_when",
+        "text": "Buffalo, June 1960",
+        "word_anchor": "However[99.02] in[99.82] June[100.04] 1960[100.32-101.34]",
+        "animation": "ink_stamp_0.35s_in_1.95s_hold_0.35s_out",
+        "placement": "upper_left_clear",
+        "fact_rows": [
+          7
+        ],
+        "timeline_links": [
+          {
+            "timeline": "master_1839_1974_discovery_timeline",
+            "node_id": "MT:04b",
+            "node_label": "1960 · Human implant",
+            "phase": "progressive_drop"
+          }
+        ],
+        "film_in_s": 98.9,
+        "film_out_s": 101.55,
+        "spans_rows": [
+          "P1:06a.1"
+        ],
+        "crosses_cut": false
+      },
+      {
+        "id": "P1:OV19",
+        "kind": "LABEL",
+        "part_in_s": 101.7,
+        "part_out_s": 104.7,
+        "duration_s": 3.0,
+        "static_hold_s": 2.3,
+        "priority": "P3_label",
+        "text": "BOW TIE TEAM",
+        "word_anchor": "Chardack[101.74] and Gage[102.40] completed the implant of Greatbatch's[104.96]",
+        "animation": "ink_fade_0.35s_in_2.30s_hold_0.35s_out",
+        "placement": "upper_left_clear",
+        "fact_rows": [
+          5,
+          7
+        ],
+        "film_in_s": 101.7,
+        "film_out_s": 104.7,
+        "spans_rows": [
+          "P1:06a.1",
+          "P1:06a.2"
+        ],
+        "crosses_cut": true
+      },
+      {
+        "id": "P1:OV20",
+        "kind": "LABEL",
+        "part_in_s": 105.1,
+        "part_out_s": 108.2,
+        "duration_s": 3.1,
+        "static_hold_s": 2.4,
+        "priority": "P3_label",
+        "text": "TWO PACEMAKER FIRSTS",
+        "word_anchor": "self-contained[105.04] two cubic inch mercury battery pacemaker[108.52-109.18] (crosses cut 107.09s)",
+        "animation": "ink_fade_0.35s_in_2.40s_hold_0.35s_out",
+        "placement": "upper_left_clear",
+        "fact_rows": [
+          6,
+          7
+        ],
+        "film_in_s": 105.1,
+        "film_out_s": 108.2,
+        "spans_rows": [
+          "P1:06a.2",
+          "P1:06a.3"
+        ],
+        "crosses_cut": true
+      },
+      {
+        "id": "P1:OV21",
+        "kind": "DATA",
+        "part_in_s": 108.5,
+        "part_out_s": 114.5,
+        "duration_s": 6.0,
+        "static_hold_s": 2.6,
+        "priority": "P1_data",
+        "text": "1958 vs 1960",
+        "word_anchor": "pacemaker[108.52] in a human patient[110.20-110.76] who lived another two[112.24] years[112.50-112.94] (crosses cut 111.18s)",
+        "animation": "staged_cream_comparison_2_states_max_1.50s_hold",
+        "placement": "period_cream_inset_right",
+        "fact_rows": [
+          6,
+          7
+        ],
+        "states": [
+          {
+            "state_id": "P1:OV21.S1",
+            "part_in_s": 108.5,
+            "part_out_s": 111.2,
+            "duration_s": 2.7,
+            "static_hold_s": 1.1,
+            "labels": [
+              "Sweden · Oct 1958",
+              "3-hour rechargeable"
+            ],
+            "label_word_counts": [
+              4,
+              2
+            ],
+            "animation": "left_column_ink_draw_1.60s_hold_1.10s",
+            "word_anchor": "pacemaker[108.52] in a human patient[110.20-110.76]",
+            "layout": "cream_card_left_column_sweden_1958",
+            "film_in_s": 108.5,
+            "film_out_s": 111.2
+          },
+          {
+            "state_id": "P1:OV21.S2",
+            "part_in_s": 111.2,
+            "part_out_s": 114.5,
+            "duration_s": 3.3,
+            "static_hold_s": 1.5,
+            "labels": [
+              "Buffalo · June 1960",
+              "2-year battery",
+              "US 3,057,356"
+            ],
+            "label_word_counts": [
+              4,
+              2,
+              2
+            ],
+            "animation": "right_column_ink_draw_1.20s_hold_1.50s_fade_out_0.60s",
+            "word_anchor": "lived[111.40] another two[112.24] years[112.50-112.94]",
+            "layout": "cream_card_right_column_buffalo_1960_while_left_dimmed",
+            "film_in_s": 111.2,
+            "film_out_s": 114.5
+          }
+        ],
+        "layout_note": "J6243 Fix 3: replaces v03's 18-word single text block with 2 staged comparison columns; every individual line is <=4 words.",
+        "film_in_s": 108.5,
+        "film_out_s": 114.5,
+        "spans_rows": [
+          "P1:06a.3",
+          "P1:06a.4"
+        ],
+        "crosses_cut": true
+      }
+    ],
+    "02": [
+      {
+        "id": "P2:OV01",
+        "kind": "WHEN",
+        "part_in_s": 0.15,
+        "part_out_s": 3.15,
+        "duration_s": 3.0,
+        "static_hold_s": 2.3,
+        "priority": "P2_when",
+        "text": "1830s",
+        "word_anchor": "In[0.08] the[0.18] 1830s[0.28-1.34]",
+        "animation": "ink_stamp_0.35s_in_2.30s_hold_0.35s_out",
+        "placement": "upper_left_clear",
+        "fact_rows": [
+          8
+        ],
+        "film_in_s": 123.69,
+        "film_out_s": 126.69,
+        "spans_rows": [
+          "P2:01a"
+        ],
+        "crosses_cut": false
+      },
+      {
+        "id": "P2:OV02",
+        "kind": "WHO",
+        "part_in_s": 14.8,
+        "part_out_s": 18.6,
+        "duration_s": 3.8,
+        "static_hold_s": 3.0,
+        "priority": "P1_who",
+        "text": "Charles Goodyear (1800–1860) — self-taught rubber inventor",
+        "word_anchor": "Self-taught[14.60] inventor[15.24] Charles[15.82] Goodyear[16.26-16.74]",
+        "animation": "lower_third_ink_0.40s_in_3.00s_hold_0.40s_out",
+        "placement": "lower_third",
+        "fact_rows": [
+          8
+        ],
+        "film_in_s": 138.34,
+        "film_out_s": 142.14,
+        "spans_rows": [
+          "P2:02"
+        ],
+        "crosses_cut": false
+      },
+      {
+        "id": "P2:OV03",
+        "kind": "WHEN",
+        "part_in_s": 33.5,
+        "part_out_s": 37.4,
+        "duration_s": 3.9,
+        "static_hold_s": 3.2,
+        "priority": "P2_when",
+        "text": "Woburn, 1839",
+        "word_anchor": "early[33.32] 1839[33.70-34.92] workshop in Woburn[36.30-36.70] Massachusetts[36.78-37.70] (crosses cut 35.26s)",
+        "animation": "ink_stamp_0.35s_in_3.20s_hold_0.35s_out",
+        "placement": "upper_left_clear",
+        "fact_rows": [
+          9
+        ],
+        "timeline_links": [
+          {
+            "timeline": "master_1839_1974_discovery_timeline",
+            "node_id": "MT:01a",
+            "node_label": "1839 · Goodyear",
+            "phase": "progressive_drop"
+          }
+        ],
+        "film_in_s": 157.04,
+        "film_out_s": 160.94,
+        "spans_rows": [
+          "P2:02b.1",
+          "P2:02b.2"
+        ],
+        "crosses_cut": true
+      },
+      {
+        "id": "P2:OV04",
+        "kind": "LABEL",
+        "part_in_s": 72.5,
+        "part_out_s": 75.7,
+        "duration_s": 3.2,
+        "static_hold_s": 2.5,
+        "priority": "P3_label",
+        "text": "VULCANISATION CURE",
+        "word_anchor": "five[72.54] more years of testing to dial in the cure[75.18-75.56]",
+        "animation": "ink_fade_0.35s_in_2.50s_hold_0.35s_out",
+        "placement": "upper_left_clear",
+        "fact_rows": [
+          10
+        ],
+        "film_in_s": 196.04,
+        "film_out_s": 199.24,
+        "spans_rows": [
+          "P2:03.1"
+        ],
+        "crosses_cut": false
+      },
+      {
+        "id": "P2:OV05",
+        "kind": "DATA",
+        "part_in_s": 78.7,
+        "part_out_s": 84.1,
+        "duration_s": 5.4,
+        "static_hold_s": 1.9,
+        "priority": "P1_data",
+        "text": "270°F / 132°C cure",
+        "word_anchor": "270[78.86-80.04] degrees Fahrenheit[80.58-81.22] about 132[82.38-83.44] Celsius[83.54-84.14] (crosses cut 81.26s)",
+        "animation": "staged_brass_gauge_2_states_max_1.00s_hold",
+        "placement": "period_cream_inset_right",
+        "fact_rows": [
+          10
+        ],
+        "states": [
+          {
+            "state_id": "P2:OV05.S1",
+            "part_in_s": 78.7,
+            "part_out_s": 81.6,
+            "duration_s": 2.9,
+            "static_hold_s": 1.0,
+            "labels": [
+              "270°F cure"
+            ],
+            "label_word_counts": [
+              2
+            ],
+            "animation": "brass_needle_climb_1.90s_hold_1.00s",
+            "word_anchor": "270[78.86-80.04] degrees Fahrenheit[80.58-81.22]",
+            "layout": "right_inset_brass_dial_fahrenheit_mark",
+            "film_in_s": 202.24,
+            "film_out_s": 205.14
+          },
+          {
+            "state_id": "P2:OV05.S2",
+            "part_in_s": 81.6,
+            "part_out_s": 84.1,
+            "duration_s": 2.5,
+            "static_hold_s": 0.9,
+            "labels": [
+              "132°C"
+            ],
+            "label_word_counts": [
+              1
+            ],
+            "animation": "metric_tick_ink_1.00s_hold_0.90s_fade_out_0.60s",
+            "word_anchor": "about[81.80] 132[82.38-83.44] Celsius[83.54-84.14]",
+            "layout": "right_inset_brass_dial_celsius_submark",
+            "film_in_s": 205.14,
+            "film_out_s": 207.64
+          }
+        ],
+        "layout_note": "2-state brass thermometer dial timed cleanly to Fahrenheit then Celsius.",
+        "film_in_s": 202.24,
+        "film_out_s": 207.64,
+        "spans_rows": [
+          "P2:03.2",
+          "P2:03.3"
+        ],
+        "crosses_cut": true
+      },
+      {
+        "id": "P2:OV06",
+        "kind": "SCALE",
+        "part_in_s": 84.5,
+        "part_out_s": 92.9,
+        "duration_s": 8.4,
+        "static_hold_s": 2.9,
+        "priority": "P1_data",
+        "text": "270°F > 212°F boil",
+        "word_anchor": "hotter[84.68] than boiling water[85.68-86.10] raw rubber turns to runny syrup[88.60-89.00] vulcanized rubber stays tough as leather[91.54-92.50]",
+        "animation": "staged_ink_scale_bar_3_states_max_1.10s_hold",
+        "placement": "period_cream_inset_right",
+        "fact_rows": [
+          8,
+          10
+        ],
+        "states": [
+          {
+            "state_id": "P2:OV06.S1",
+            "part_in_s": 84.5,
+            "part_out_s": 86.7,
+            "duration_s": 2.2,
+            "static_hold_s": 0.8,
+            "labels": [
+              "270°F > 212°F boil"
+            ],
+            "label_word_counts": [
+              4
+            ],
+            "animation": "scale_bar_draw_1.40s_hold_0.80s",
+            "word_anchor": "hotter[84.68] than boiling[85.28] water[85.68-86.10]",
+            "layout": "right_inset_top_temperature_threshold_bar",
+            "film_in_s": 208.04,
+            "film_out_s": 210.24
+          },
+          {
+            "state_id": "P2:OV06.S2",
+            "part_in_s": 86.7,
+            "part_out_s": 89.5,
+            "duration_s": 2.8,
+            "static_hold_s": 1.0,
+            "labels": [
+              "Raw rubber: syrup"
+            ],
+            "label_word_counts": [
+              3
+            ],
+            "animation": "raw_row_ink_1.80s_hold_1.00s",
+            "word_anchor": "raw[86.96] rubber[87.30] turns to runny syrup[88.60-89.00]",
+            "layout": "right_inset_middle_raw_rubber_melt_row",
+            "film_in_s": 210.24,
+            "film_out_s": 213.04
+          },
+          {
+            "state_id": "P2:OV06.S3",
+            "part_in_s": 89.5,
+            "part_out_s": 92.9,
+            "duration_s": 3.4,
+            "static_hold_s": 1.1,
+            "labels": [
+              "Cured: leather-tough"
+            ],
+            "label_word_counts": [
+              2
+            ],
+            "animation": "cured_row_ink_1.70s_hold_1.10s_fade_out_0.60s",
+            "word_anchor": "vulcanized[89.70] rubber stays tough[91.54] as leather[92.16-92.50]",
+            "layout": "right_inset_bottom_cured_rubber_strength_row",
+            "film_in_s": 213.04,
+            "film_out_s": 216.44
+          }
+        ],
+        "layout_note": "J6243 Fix 3: breaks v03's 11-word single string into 3 short <=4-word states synced through 'leather' (92.50s), exiting 0.80s before P2:OV07.",
+        "film_in_s": 208.04,
+        "film_out_s": 216.44,
+        "spans_rows": [
+          "P2:03.3",
+          "P2:03.4",
+          "P2:03.5"
+        ],
+        "crosses_cut": true
+      },
+      {
+        "id": "P2:OV07",
+        "kind": "LABEL",
+        "part_in_s": 93.7,
+        "part_out_s": 97.5,
+        "duration_s": 3.8,
+        "static_hold_s": 3.1,
+        "priority": "P3_label",
+        "text": "PATENT 3,633",
+        "word_anchor": "US[93.76] Patent[94.10] 3633[95.00-97.76] (crosses cut 94.96s)",
+        "animation": "ink_fade_0.35s_in_3.10s_hold_0.35s_out",
+        "placement": "upper_left_clear",
+        "fact_rows": [
+          10
+        ],
+        "film_in_s": 217.24,
+        "film_out_s": 221.04,
+        "spans_rows": [
+          "P2:03.5",
+          "P2:03.6"
+        ],
+        "crosses_cut": true
+      },
+      {
+        "id": "P2:OV08",
+        "kind": "WHEN",
+        "part_in_s": 98.0,
+        "part_out_s": 100.8,
+        "duration_s": 2.8,
+        "static_hold_s": 2.1,
+        "priority": "P2_when",
+        "text": "June 1844",
+        "word_anchor": "in[98.18] June[98.40-98.74] 1844[99.08-100.28]",
+        "animation": "ink_stamp_0.35s_in_2.10s_hold_0.35s_out",
+        "placement": "upper_left_clear",
+        "fact_rows": [
+          10
+        ],
+        "timeline_links": [
+          {
+            "timeline": "master_1839_1974_discovery_timeline",
+            "node_id": "MT:01b",
+            "node_label": "1844 · Patent 3,633",
+            "phase": "progressive_drop"
+          }
+        ],
+        "film_in_s": 221.54,
+        "film_out_s": 224.34,
+        "spans_rows": [
+          "P2:03.6"
+        ],
+        "crosses_cut": false
+      },
+      {
+        "id": "P2:OV09",
+        "kind": "WHEN",
+        "part_in_s": 105.4,
+        "part_out_s": 107.5,
+        "duration_s": 2.1,
+        "static_hold_s": 1.4,
+        "priority": "P2_when",
+        "text": "1860",
+        "word_anchor": "Goodyear[105.20] died[105.66] in 1860[106.24-107.18]",
+        "animation": "ink_stamp_0.35s_in_1.40s_hold_0.35s_out",
+        "placement": "upper_left_clear",
+        "fact_rows": [
+          11
+        ],
+        "film_in_s": 228.94,
+        "film_out_s": 231.04,
+        "spans_rows": [
+          "P2:05.2"
+        ],
+        "crosses_cut": false
+      },
+      {
+        "id": "P2:OV10",
+        "kind": "FACT",
+        "part_in_s": 107.65,
+        "part_out_s": 111.15,
+        "duration_s": 3.5,
+        "static_hold_s": 2.8,
+        "priority": "P2_fact",
+        "text": "Died $200,000 in debt",
+        "word_anchor": "nearly[107.52] $200,000[107.80-109.30] in debt[109.54-109.88] (crosses cut 109.92s)",
+        "animation": "cream_card_0.35s_in_2.80s_hold_0.35s_out",
+        "placement": "upper_right_clear",
+        "fact_rows": [
+          11
+        ],
+        "film_in_s": 231.19,
+        "film_out_s": 234.69,
+        "spans_rows": [
+          "P2:05.2",
+          "P2:05.3"
+        ],
+        "crosses_cut": true
+      },
+      {
+        "id": "P2:OV11",
+        "kind": "WHEN",
+        "part_in_s": 114.6,
+        "part_out_s": 118.0,
+        "duration_s": 3.4,
+        "static_hold_s": 2.7,
+        "priority": "P2_when",
+        "text": "1898 (38 yrs later)",
+        "word_anchor": "founded[114.14] in 1898[115.14-116.34] named in his honor[117.82-118.12]",
+        "animation": "ink_stamp_0.35s_in_2.70s_hold_0.35s_out",
+        "placement": "upper_left_clear",
+        "fact_rows": [
+          12
+        ],
+        "film_in_s": 238.14,
+        "film_out_s": 241.54,
+        "spans_rows": [
+          "P2:05.3",
+          "P2:05.4"
+        ],
+        "crosses_cut": true
+      }
+    ],
+    "03": [
+      {
+        "id": "P3:OV01",
+        "kind": "WHEN",
+        "part_in_s": 0.15,
+        "part_out_s": 3.15,
+        "duration_s": 3.0,
+        "static_hold_s": 2.3,
+        "priority": "P2_when",
+        "text": "Paris, 1903",
+        "word_anchor": "In[0.12] 1903[0.26-1.34] French chemist and painter[3.42]",
+        "animation": "ink_stamp_0.35s_in_2.30s_hold_0.35s_out",
+        "placement": "upper_left_clear",
+        "fact_rows": [
+          13
+        ],
+        "timeline_links": [
+          {
+            "timeline": "master_1839_1974_discovery_timeline",
+            "node_id": "MT:02a",
+            "node_label": "1903 · Bénédictus",
+            "phase": "progressive_drop"
+          }
+        ],
+        "film_in_s": 255.47,
+        "film_out_s": 258.47,
+        "spans_rows": [
+          "P3:02.1"
+        ],
+        "crosses_cut": false
+      },
+      {
+        "id": "P3:OV02",
+        "kind": "WHO",
+        "part_in_s": 3.5,
+        "part_out_s": 7.3,
+        "duration_s": 3.8,
+        "static_hold_s": 3.0,
+        "priority": "P1_who",
+        "text": "Édouard Bénédictus (1878–1930) — French chemist and painter",
+        "word_anchor": "Édouard[3.86] Benedictus[4.44-5.30] climbing a ladder in his Paris[7.00-7.32] (crosses cut 4.40s)",
+        "animation": "lower_third_ink_0.40s_in_3.00s_hold_0.40s_out",
+        "placement": "lower_third",
+        "fact_rows": [
+          13
+        ],
+        "film_in_s": 258.82,
+        "film_out_s": 262.62,
+        "spans_rows": [
+          "P3:02.1",
+          "P3:02.2"
+        ],
+        "crosses_cut": true
+      },
+      {
+        "id": "P3:OV03",
+        "kind": "LABEL",
+        "part_in_s": 21.2,
+        "part_out_s": 24.8,
+        "duration_s": 3.6,
+        "static_hold_s": 2.9,
+        "priority": "P3_label",
+        "text": "SPIDERWEB FLASK",
+        "word_anchor": "The[21.10] flask had fractured into a dense spiderweb[23.32-23.98] (crosses cut 21.88s)",
+        "animation": "ink_fade_0.35s_in_2.90s_hold_0.35s_out",
+        "placement": "upper_left_clear",
+        "fact_rows": [
+          13
+        ],
+        "film_in_s": 276.52,
+        "film_out_s": 280.12,
+        "spans_rows": [
+          "P3:03.2",
+          "P3:03a"
+        ],
+        "crosses_cut": true
+      },
+      {
+        "id": "P3:OV04",
+        "kind": "WHEN",
+        "part_in_s": 51.2,
+        "part_out_s": 54.5,
+        "duration_s": 3.3,
+        "static_hold_s": 2.6,
+        "priority": "P2_when",
+        "text": "Paris, 1909",
+        "word_anchor": "Then[51.08] in[51.80] 1909[51.94-52.92] motorists[54.28-54.92] (crosses cut 51.50s)",
+        "animation": "ink_stamp_0.35s_in_2.60s_hold_0.35s_out",
+        "placement": "upper_left_clear",
+        "fact_rows": [
+          14
+        ],
+        "timeline_links": [
+          {
+            "timeline": "master_1839_1974_discovery_timeline",
+            "node_id": "MT:02b",
+            "node_label": "1909 · Triplex",
+            "phase": "progressive_drop"
+          }
+        ],
+        "film_in_s": 306.52,
+        "film_out_s": 309.82,
+        "spans_rows": [
+          "P3:03d.2",
+          "P3:03e.1"
+        ],
+        "crosses_cut": true
+      },
+      {
+        "id": "P3:OV05",
+        "kind": "LABEL",
+        "part_in_s": 65.5,
+        "part_out_s": 68.3,
+        "duration_s": 2.8,
+        "static_hold_s": 2.1,
+        "priority": "P3_label",
+        "text": "TRIPLEX 1909",
+        "word_anchor": "naming[65.62] the sandwich[66.14] triplex[67.00-67.80]",
+        "animation": "ink_fade_0.35s_in_2.10s_hold_0.35s_out",
+        "placement": "upper_left_clear",
+        "fact_rows": [
+          14
+        ],
+        "film_in_s": 320.82,
+        "film_out_s": 323.62,
+        "spans_rows": [
+          "P3:04"
+        ],
+        "crosses_cut": false
+      },
+      {
+        "id": "P3:OV06",
+        "kind": "WHEN",
+        "part_in_s": 68.6,
+        "part_out_s": 71.85,
+        "duration_s": 3.25,
+        "static_hold_s": 2.55,
+        "priority": "P2_when",
+        "text": "August 1909",
+        "word_anchor": "filed[68.68] his French patent in August[70.38] 1909[70.78-71.76]",
+        "animation": "ink_stamp_0.35s_in_2.55s_hold_0.35s_out",
+        "placement": "upper_left_clear",
+        "fact_rows": [
+          14
+        ],
+        "film_in_s": 323.92,
+        "film_out_s": 327.17,
+        "spans_rows": [
+          "P3:04a"
+        ],
+        "crosses_cut": false
+      },
+      {
+        "id": "P3:OV07",
+        "kind": "WHEN",
+        "part_in_s": 72.2,
+        "part_out_s": 75.0,
+        "duration_s": 2.8,
+        "static_hold_s": 2.1,
+        "priority": "P2_when",
+        "text": "1911",
+        "word_anchor": "founded[72.36] his company in 1911[73.52-74.50] (crosses cut 74.51s cleanly)",
+        "animation": "ink_stamp_0.35s_in_2.10s_hold_0.35s_out",
+        "placement": "upper_left_clear",
+        "fact_rows": [
+          14
+        ],
+        "film_in_s": 327.52,
+        "film_out_s": 330.32,
+        "spans_rows": [
+          "P3:04a",
+          "P3:04b.1"
+        ],
+        "crosses_cut": true
+      },
+      {
+        "id": "P3:OV08",
+        "kind": "WHEN",
+        "part_in_s": 81.8,
+        "part_out_s": 84.15,
+        "duration_s": 2.35,
+        "static_hold_s": 1.65,
+        "priority": "P2_when",
+        "text": "World War I",
+        "word_anchor": "protecting[81.86] eyes[82.46] in[83.20] World[83.36] War[83.72] I[83.96] (sits inside P3:04b.2 gas-mask shot)",
+        "animation": "ink_stamp_0.35s_in_1.65s_hold_0.35s_out",
+        "placement": "upper_left_clear",
+        "fact_rows": [
+          15
+        ],
+        "layout_note": "J6243 Fix 3: adds missing WHEN era stamp for spoken World War I (83.36-83.96s), with zero unsourced year; exits cleanly 0.10s before P3:OV09 FACT.",
+        "film_in_s": 337.12,
+        "film_out_s": 339.47,
+        "spans_rows": [
+          "P3:04b.2"
+        ],
+        "crosses_cut": false
+      },
+      {
+        "id": "P3:OV09",
+        "kind": "FACT",
+        "part_in_s": 84.25,
+        "part_out_s": 87.5,
+        "duration_s": 3.25,
+        "static_hold_s": 2.55,
+        "priority": "P2_fact",
+        "text": "Used in gas masks",
+        "word_anchor": "gas[84.36] masks[84.70-85.24] before becoming standard in modern windscreens[87.32-88.18]",
+        "animation": "cream_card_0.35s_in_2.55s_hold_0.35s_out",
+        "placement": "upper_right_clear",
+        "fact_rows": [
+          15
+        ],
+        "film_in_s": 339.57,
+        "film_out_s": 342.82,
+        "spans_rows": [
+          "P3:04b.3"
+        ],
+        "crosses_cut": false
+      }
+    ],
+    "04": [
+      {
+        "id": "P4:OV01",
+        "kind": "WHEN",
+        "part_in_s": 0.15,
+        "part_out_s": 3.45,
+        "duration_s": 3.3,
+        "static_hold_s": 2.6,
+        "priority": "P2_when",
+        "text": "London, 3 September 1928",
+        "word_anchor": "On[0.08] the 3rd of September[0.68] 1928[1.32-2.44]",
+        "animation": "ink_stamp_0.35s_in_2.60s_hold_0.35s_out",
+        "placement": "upper_left_clear",
+        "fact_rows": [
+          16
+        ],
+        "timeline_links": [
+          {
+            "timeline": "master_1839_1974_discovery_timeline",
+            "node_id": "MT:03a",
+            "node_label": "1928 · Fleming",
+            "phase": "progressive_drop"
+          }
+        ],
+        "film_in_s": 358.29,
+        "film_out_s": 361.59,
+        "spans_rows": [
+          "P4:02.1"
+        ],
+        "crosses_cut": false
+      },
+      {
+        "id": "P4:OV02",
+        "kind": "WHO",
+        "part_in_s": 3.65,
+        "part_out_s": 7.45,
+        "duration_s": 3.8,
+        "static_hold_s": 3.0,
+        "priority": "P1_who",
+        "text": "Alexander Fleming (1881–1955) — St Mary's bacteriologist",
+        "word_anchor": "bacteriologist[3.56] Alexander[4.90] Fleming[5.50-5.96] returned from holiday[7.52] (crosses cut 6.00s)",
+        "animation": "lower_third_ink_0.40s_in_3.00s_hold_0.40s_out",
+        "placement": "lower_third",
+        "fact_rows": [
+          16
+        ],
+        "film_in_s": 361.79,
+        "film_out_s": 365.59,
+        "spans_rows": [
+          "P4:02.1",
+          "P4:02.2"
+        ],
+        "crosses_cut": true
+      },
+      {
+        "id": "P4:OV03",
+        "kind": "LABEL",
+        "part_in_s": 9.5,
+        "part_out_s": 12.3,
+        "duration_s": 2.8,
+        "static_hold_s": 2.1,
+        "priority": "P3_label",
+        "text": "ST MARY'S 1928",
+        "word_anchor": "at[9.64] St.[9.80] Mary's[10.04] Hospital[10.42] in London[11.08-11.52] (crosses cut 11.92s)",
+        "animation": "ink_fade_0.35s_in_2.10s_hold_0.35s_out",
+        "placement": "upper_left_clear",
+        "fact_rows": [
+          16
+        ],
+        "film_in_s": 367.64,
+        "film_out_s": 370.44,
+        "spans_rows": [
+          "P4:02.2",
+          "P4:02a.1"
+        ],
+        "crosses_cut": true
+      },
+      {
+        "id": "P4:OV04",
+        "kind": "WHEN",
+        "part_in_s": 40.2,
+        "part_out_s": 43.2,
+        "duration_s": 3.0,
+        "static_hold_s": 2.3,
+        "priority": "P2_when",
+        "text": "June 1929",
+        "word_anchor": "in[40.72] June[40.92-41.32] 1929[41.52-42.80]",
+        "animation": "ink_stamp_0.35s_in_2.30s_hold_0.35s_out",
+        "placement": "upper_left_clear",
+        "fact_rows": [
+          17
+        ],
+        "film_in_s": 398.34,
+        "film_out_s": 401.34,
+        "spans_rows": [
+          "P4:02c.3"
+        ],
+        "crosses_cut": false
+      },
+      {
+        "id": "P4:OV05",
+        "kind": "LABEL",
+        "part_in_s": 44.0,
+        "part_out_s": 47.4,
+        "duration_s": 3.4,
+        "static_hold_s": 2.7,
+        "priority": "P3_label",
+        "text": "TWELVE-YEAR GAP",
+        "word_anchor": "However[43.68] popular legends skip what happened next[47.18]",
+        "animation": "ink_fade_0.35s_in_2.70s_hold_0.35s_out",
+        "placement": "upper_left_clear",
+        "fact_rows": [
+          17
+        ],
+        "film_in_s": 402.14,
+        "film_out_s": 405.54,
+        "spans_rows": [
+          "P4:03.1"
+        ],
+        "crosses_cut": false
+      },
+      {
+        "id": "P4:OV06",
+        "kind": "DATA",
+        "part_in_s": 52.5,
+        "part_out_s": 56.3,
+        "duration_s": 3.8,
+        "static_hold_s": 1.6,
+        "priority": "P1_data",
+        "text": "1928–1940 (12 yrs)",
+        "word_anchor": "For[52.90] over a decade[53.36-53.90] his paper gathered dust[55.30-55.76]",
+        "animation": "staged_ink_gap_bar_2_states_max_0.80s_hold",
+        "placement": "period_cream_inset_right",
+        "fact_rows": [
+          17,
+          19
+        ],
+        "states": [
+          {
+            "state_id": "P4:OV06.S1",
+            "part_in_s": 52.5,
+            "part_out_s": 54.3,
+            "duration_s": 1.8,
+            "static_hold_s": 0.8,
+            "labels": [
+              "1928–1940 (12 yrs)"
+            ],
+            "label_word_counts": [
+              3
+            ],
+            "animation": "gap_bar_draw_1.00s_hold_0.80s",
+            "word_anchor": "For[52.90] over a decade[53.36-53.90]",
+            "layout": "right_inset_twelve_year_span_bar",
+            "film_in_s": 410.64,
+            "film_out_s": 412.44
+          },
+          {
+            "state_id": "P4:OV06.S2",
+            "part_in_s": 54.3,
+            "part_out_s": 56.3,
+            "duration_s": 2.0,
+            "static_hold_s": 0.8,
+            "labels": [
+              "1929 paper shelved"
+            ],
+            "label_word_counts": [
+              3
+            ],
+            "animation": "journal_tick_ink_0.70s_hold_0.80s_fade_out_0.50s",
+            "word_anchor": "his[54.22] paper[54.44] gathered dust[55.30-55.76]",
+            "layout": "right_inset_1929_journal_marker_along_gap_bar",
+            "film_in_s": 412.44,
+            "film_out_s": 414.44
+          }
+        ],
+        "layout_note": "2-state gap graphic with <=3-word labels; pairs with P4:OV12/P4:OV13/P4:OV15 to complete the locked 12-year gap DATA+SCALE beat.",
+        "film_in_s": 410.64,
+        "film_out_s": 414.44,
+        "spans_rows": [
+          "P4:03.3"
+        ],
+        "crosses_cut": false
+      },
+      {
+        "id": "P4:OV07",
+        "kind": "LABEL",
+        "part_in_s": 57.4,
+        "part_out_s": 60.3,
+        "duration_s": 2.9,
+        "static_hold_s": 2.2,
+        "priority": "P3_label",
+        "text": "OXFORD TEAM 1940",
+        "word_anchor": "at[57.56] Oxford's[57.76] Sir William Dunn School of Pathology[59.64-60.32]",
+        "animation": "ink_fade_0.35s_in_2.20s_hold_0.35s_out",
+        "placement": "upper_left_clear",
+        "fact_rows": [
+          18
+        ],
+        "film_in_s": 415.54,
+        "film_out_s": 418.44,
+        "spans_rows": [
+          "P4:04.1"
+        ],
+        "crosses_cut": false
+      },
+      {
+        "id": "P4:OV08",
+        "kind": "WHO",
+        "part_in_s": 60.45,
+        "part_out_s": 63.45,
+        "duration_s": 3.0,
+        "static_hold_s": 2.3,
+        "priority": "P1_who",
+        "text": "Howard Florey (1898–1968) — Oxford pathology professor",
+        "word_anchor": "pathologist[60.84] Howard[61.64] Florey[62.06-62.52] (crosses cut 60.80s)",
+        "animation": "lower_third_ink_0.35s_in_2.30s_hold_0.35s_out",
+        "placement": "lower_third",
+        "fact_rows": [
+          18
+        ],
+        "film_in_s": 418.59,
+        "film_out_s": 421.59,
+        "spans_rows": [
+          "P4:04.1",
+          "P4:04.2"
+        ],
+        "crosses_cut": true
+      },
+      {
+        "id": "P4:OV09",
+        "kind": "WHO",
+        "part_in_s": 63.55,
+        "part_out_s": 66.55,
+        "duration_s": 3.0,
+        "static_hold_s": 2.3,
+        "priority": "P1_who",
+        "text": "Ernst Chain (1906–1979) — Oxford biochemist",
+        "word_anchor": "biochemist[63.02] Ernst[63.96] Chain[64.52-64.98] (crosses cut 65.02s)",
+        "animation": "lower_third_ink_0.35s_in_2.30s_hold_0.35s_out",
+        "placement": "lower_third",
+        "fact_rows": [
+          18
+        ],
+        "film_in_s": 421.69,
+        "film_out_s": 424.69,
+        "spans_rows": [
+          "P4:04.2",
+          "P4:04.3"
+        ],
+        "crosses_cut": true
+      },
+      {
+        "id": "P4:OV10",
+        "kind": "WHO",
+        "part_in_s": 66.65,
+        "part_out_s": 70.25,
+        "duration_s": 3.6,
+        "static_hold_s": 2.9,
+        "priority": "P1_who",
+        "text": "Norman Heatley (1911–2004) — Oxford biologist",
+        "word_anchor": "biologist[65.52] Norman[66.28] Heatley[66.68-67.18] tackled the chemistry[68.66] (crosses cut 69.06s)",
+        "animation": "lower_third_ink_0.35s_in_2.90s_hold_0.35s_out",
+        "placement": "lower_third",
+        "fact_rows": [
+          18
+        ],
+        "film_in_s": 424.79,
+        "film_out_s": 428.39,
+        "spans_rows": [
+          "P4:04.3",
+          "P4:04a"
+        ],
+        "crosses_cut": true
+      },
+      {
+        "id": "P4:OV11",
+        "kind": "WHEN",
+        "part_in_s": 75.3,
+        "part_out_s": 78.6,
+        "duration_s": 3.3,
+        "static_hold_s": 2.6,
+        "priority": "P2_when",
+        "text": "Oxford, 25 May 1940",
+        "word_anchor": "On[75.30] Saturday the 25th[76.18] of May[76.92] 1940[77.26-78.28]",
+        "animation": "ink_stamp_0.35s_in_2.60s_hold_0.35s_out",
+        "placement": "upper_left_clear",
+        "fact_rows": [
+          19
+        ],
+        "timeline_links": [
+          {
+            "timeline": "master_1839_1974_discovery_timeline",
+            "node_id": "MT:03b",
+            "node_label": "1940 · Oxford proof",
+            "phase": "progressive_drop"
+          }
+        ],
+        "film_in_s": 433.44,
+        "film_out_s": 436.74,
+        "spans_rows": [
+          "P4:04b.1"
+        ],
+        "crosses_cut": false
+      },
+      {
+        "id": "P4:OV12",
+        "kind": "DATA",
+        "part_in_s": 79.9,
+        "part_out_s": 85.1,
+        "duration_s": 5.2,
+        "static_hold_s": 2.3,
+        "priority": "P1_data",
+        "text": "8 mice: 4 treated",
+        "word_anchor": "eight[79.98] mice[80.32-80.68] with lethal streptococci[81.48-82.38] and treated[82.98-83.46] just[83.62] four[84.02-84.38] (crosses cut 84.78s)",
+        "animation": "staged_ink_mouse_split_2_states_max_1.50s_hold",
+        "placement": "period_cream_inset_right",
+        "fact_rows": [
+          19
+        ],
+        "states": [
+          {
+            "state_id": "P4:OV12.S1",
+            "part_in_s": 79.9,
+            "part_out_s": 82.9,
+            "duration_s": 3.0,
+            "static_hold_s": 1.5,
+            "labels": [
+              "8 infected mice"
+            ],
+            "label_word_counts": [
+              3
+            ],
+            "animation": "eight_icons_ink_draw_1.50s_hold_1.50s",
+            "word_anchor": "eight[79.98] mice[80.32-80.68] with lethal streptococci[81.48-82.38]",
+            "layout": "right_inset_8_neutral_mouse_icons_no_treatment_split_yet",
+            "film_in_s": 438.04,
+            "film_out_s": 441.04
+          },
+          {
+            "state_id": "P4:OV12.S2",
+            "part_in_s": 82.9,
+            "part_out_s": 85.1,
+            "duration_s": 2.2,
+            "static_hold_s": 0.8,
+            "labels": [
+              "4 treated"
+            ],
+            "label_word_counts": [
+              2
+            ],
+            "animation": "four_icons_gold_highlight_0.80s_hold_0.80s_fade_out_0.60s",
+            "word_anchor": "treated[82.98-83.46] just[83.62-83.94] four[84.02-84.38]",
+            "layout": "right_inset_4_of_8_icons_inked_gold_held_through_84.38s",
+            "film_in_s": 441.04,
+            "film_out_s": 443.24
+          }
+        ],
+        "layout_note": "J6243 Fix 2: starts on 'eight' (79.98s), splits on 'treated' (82.98s), holds past 'four' (84.02-84.38s) to 85.10s; max state static 1.50s <=4.0s.",
+        "film_in_s": 438.04,
+        "film_out_s": 443.24,
+        "spans_rows": [
+          "P4:04b.2",
+          "P4:04c.1"
+        ],
+        "crosses_cut": true
+      },
+      {
+        "id": "P4:OV13",
+        "kind": "SCALE",
+        "part_in_s": 86.8,
+        "part_out_s": 93.3,
+        "duration_s": 6.5,
+        "static_hold_s": 2.5,
+        "priority": "P1_data",
+        "text": "4 died, 4 survived",
+        "word_anchor": "all four[86.88] untreated[87.32] mice[87.98] died[88.44-88.96] while all four[90.12] treated[90.46] mice[90.96] survived[91.60-92.30] (crosses cuts 89.00s & 93.00s)",
+        "animation": "staged_ink_outcome_chart_2_states_max_1.40s_hold",
+        "placement": "period_cream_inset_right",
+        "fact_rows": [
+          19
+        ],
+        "states": [
+          {
+            "state_id": "P4:OV13.S1",
+            "part_in_s": 86.8,
+            "part_out_s": 89.7,
+            "duration_s": 2.9,
+            "static_hold_s": 1.1,
+            "labels": [
+              "4 untreated died"
+            ],
+            "label_word_counts": [
+              3
+            ],
+            "animation": "left_four_fade_dark_1.20s_hold_1.10s_transition_0.60s",
+            "word_anchor": "four[86.88] untreated[87.32] mice[87.98] died[88.44-88.96]",
+            "layout": "right_inset_left_group_only_zero_survival_spoiler",
+            "film_in_s": 444.94,
+            "film_out_s": 447.84
+          },
+          {
+            "state_id": "P4:OV13.S2",
+            "part_in_s": 89.7,
+            "part_out_s": 93.3,
+            "duration_s": 3.6,
+            "static_hold_s": 1.4,
+            "labels": [
+              "4 treated survived"
+            ],
+            "label_word_counts": [
+              3
+            ],
+            "animation": "right_four_ink_gold_1.60s_hold_1.40s_fade_out_0.60s",
+            "word_anchor": "all[89.84] four[90.12] treated[90.46] mice[90.96] survived[91.60-92.30]",
+            "layout": "right_inset_both_groups_shown_held_through_92.30s_survived",
+            "film_in_s": 447.84,
+            "film_out_s": 451.44
+          }
+        ],
+        "layout_note": "J6243 Fix 2: stages untreated outcome first (86.80-89.70s) with zero early survival reveal, then stages treated survival (89.70-93.30s) holding 1.00s past 'survived' (92.30s); max state static 1.40s <=4.0s.",
+        "film_in_s": 444.94,
+        "film_out_s": 451.44,
+        "spans_rows": [
+          "P4:04c.1",
+          "P4:04c.2",
+          "P4:04d.1"
+        ],
+        "crosses_cut": true
+      },
+      {
+        "id": "P4:OV14",
+        "kind": "WHEN",
+        "part_in_s": 93.8,
+        "part_out_s": 96.8,
+        "duration_s": 3.0,
+        "static_hold_s": 2.3,
+        "priority": "P2_when",
+        "text": "Aug 1940: The Lancet",
+        "word_anchor": "The[94.02] Lancet[94.14-94.80] in August[95.14] 1940[95.58-96.60]",
+        "animation": "ink_stamp_0.35s_in_2.30s_hold_0.35s_out",
+        "placement": "upper_left_clear",
+        "fact_rows": [
+          20
+        ],
+        "film_in_s": 451.94,
+        "film_out_s": 454.94,
+        "spans_rows": [
+          "P4:04d.1"
+        ],
+        "crosses_cut": false
+      },
+      {
+        "id": "P4:OV15",
+        "kind": "WHEN",
+        "part_in_s": 99.5,
+        "part_out_s": 103.2,
+        "duration_s": 3.7,
+        "static_hold_s": 3.0,
+        "priority": "P2_when",
+        "text": "Oxford, 1941",
+        "word_anchor": "injured[99.84] Oxford[100.32] policeman[100.72-101.36] in 1941[101.88-103.16] (crosses cut 101.70s)",
+        "animation": "ink_stamp_0.35s_in_3.00s_hold_0.35s_out",
+        "placement": "upper_left_clear",
+        "fact_rows": [
+          20
+        ],
+        "timeline_links": [
+          {
+            "timeline": "master_1839_1974_discovery_timeline",
+            "node_id": "MT:03c",
+            "node_label": "1941 · Human trials",
+            "phase": "progressive_drop"
+          }
+        ],
+        "film_in_s": 457.64,
+        "film_out_s": 461.34,
+        "spans_rows": [
+          "P4:04d.2",
+          "P4:04d.3"
+        ],
+        "crosses_cut": true
+      },
+      {
+        "id": "P4:OV16",
+        "kind": "WHEN",
+        "part_in_s": 109.8,
+        "part_out_s": 112.9,
+        "duration_s": 3.1,
+        "static_hold_s": 2.4,
+        "priority": "P2_when",
+        "text": "1945 · Nobel Prize",
+        "word_anchor": "the[110.22] 1945[110.36-111.66] Nobel[111.80] Prize[112.26-112.82]",
+        "animation": "ink_stamp_0.35s_in_2.40s_hold_0.35s_out",
+        "placement": "upper_left_clear",
+        "fact_rows": [
+          20
+        ],
+        "film_in_s": 467.94,
+        "film_out_s": 471.04,
+        "spans_rows": [
+          "P4:04d.4"
+        ],
+        "crosses_cut": false
+      }
+    ],
+    "05": [
+      {
+        "id": "P5:OV01",
+        "kind": "WHEN",
+        "part_in_s": 0.15,
+        "part_out_s": 2.5,
+        "duration_s": 2.35,
+        "static_hold_s": 1.65,
+        "priority": "P2_when",
+        "text": "Minnesota, 1968",
+        "word_anchor": "In[0.10] nineteen[0.22] sixty-eight[0.72-1.38] 3M chemist[2.14-2.62]",
+        "animation": "ink_stamp_0.35s_in_1.65s_hold_0.35s_out",
+        "placement": "upper_left_clear",
+        "fact_rows": [
+          21
+        ],
+        "timeline_links": [
+          {
+            "timeline": "post_it_adoption",
+            "step": 1,
+            "of": 5,
+            "node_label": "1968 · Microspheres"
+          },
+          {
+            "timeline": "master_1839_1974_discovery_timeline",
+            "node_id": "MT:05a",
+            "node_label": "1968 · Silver",
+            "phase": "progressive_drop"
+          }
+        ],
+        "film_in_s": 484.39,
+        "film_out_s": 486.74,
+        "spans_rows": [
+          "P5:02"
+        ],
+        "crosses_cut": false
+      },
+      {
+        "id": "P5:OV02",
+        "kind": "WHO",
+        "part_in_s": 2.65,
+        "part_out_s": 6.25,
+        "duration_s": 3.6,
+        "static_hold_s": 2.9,
+        "priority": "P1_who",
+        "text": "Spencer Silver (1941–2021) — 3M senior chemist",
+        "word_anchor": "Spencer[2.72] Silver[3.26-3.72] tried to build a super strong adhesive[6.28] (crosses cut 5.63s)",
+        "animation": "lower_third_ink_0.35s_in_2.90s_hold_0.35s_out",
+        "placement": "lower_third",
+        "fact_rows": [
+          21
+        ],
+        "film_in_s": 486.89,
+        "film_out_s": 490.49,
+        "spans_rows": [
+          "P5:02",
+          "P5:02a.1"
+        ],
+        "crosses_cut": true
+      },
+      {
+        "id": "P5:OV03",
+        "kind": "LABEL",
+        "part_in_s": 9.5,
+        "part_out_s": 13.1,
+        "duration_s": 3.6,
+        "static_hold_s": 2.9,
+        "priority": "P3_label",
+        "text": "MICROSPHERES 1968",
+        "word_anchor": "spheres[9.68-10.22] acrylate[10.74] copolymer[11.42] microspheres[12.28-13.20] (crosses cut 9.64s)",
+        "animation": "ink_fade_0.35s_in_2.90s_hold_0.35s_out",
+        "placement": "upper_left_clear",
+        "fact_rows": [
+          21
+        ],
+        "film_in_s": 493.74,
+        "film_out_s": 497.34,
+        "spans_rows": [
+          "P5:02a.1",
+          "P5:02a.2"
+        ],
+        "crosses_cut": true
+      },
+      {
+        "id": "P5:OV04",
+        "kind": "DATA",
+        "part_in_s": 19.1,
+        "part_out_s": 23.3,
+        "duration_s": 4.2,
+        "static_hold_s": 1.6,
+        "priority": "P1_data",
+        "text": "Spheres vs flat film",
+        "word_anchor": "spheres[19.18] kept their round[20.10] shape[20.50-20.84] instead of flattening[21.40] into a permanent[22.24] film[22.74-23.12] (crosses cut 23.16s)",
+        "animation": "staged_ink_cross_section_2_states_max_0.80s_hold",
+        "placement": "period_cream_inset_right",
+        "fact_rows": [
+          21
+        ],
+        "states": [
+          {
+            "state_id": "P5:OV04.S1",
+            "part_in_s": 19.1,
+            "part_out_s": 21.2,
+            "duration_s": 2.1,
+            "static_hold_s": 0.8,
+            "labels": [
+              "Round spheres: point contact"
+            ],
+            "label_word_counts": [
+              4
+            ],
+            "animation": "spheres_cross_section_draw_1.30s_hold_0.80s",
+            "word_anchor": "spheres[19.18] kept their round[20.10] shape[20.50-20.84]",
+            "layout": "right_inset_top_round_microsphere_contact_points",
+            "film_in_s": 503.34,
+            "film_out_s": 505.44
+          },
+          {
+            "state_id": "P5:OV04.S2",
+            "part_in_s": 21.2,
+            "part_out_s": 23.3,
+            "duration_s": 2.1,
+            "static_hold_s": 0.8,
+            "labels": [
+              "Not a flat film"
+            ],
+            "label_word_counts": [
+              4
+            ],
+            "animation": "flat_film_contrast_draw_0.80s_hold_0.80s_fade_out_0.50s",
+            "word_anchor": "instead[20.94] of flattening[21.40] into a permanent[22.24] film[22.74-23.12]",
+            "layout": "right_inset_lower_crossed_out_flat_glue_layer",
+            "film_in_s": 505.44,
+            "film_out_s": 507.54
+          }
+        ],
+        "layout_note": "2-state cross-section diagram; <=4 words per state label.",
+        "film_in_s": 503.34,
+        "film_out_s": 507.54,
+        "spans_rows": [
+          "P5:02c.1",
+          "P5:02c.2"
+        ],
+        "crosses_cut": true
+      },
+      {
+        "id": "P5:OV05",
+        "kind": "WHEN",
+        "part_in_s": 34.8,
+        "part_out_s": 37.6,
+        "duration_s": 2.8,
+        "static_hold_s": 2.1,
+        "priority": "P2_when",
+        "text": "1972",
+        "word_anchor": "in[35.02] nineteen[35.16] seventy-two[35.64-36.34] (crosses cut 36.38s)",
+        "animation": "ink_stamp_0.35s_in_2.10s_hold_0.35s_out",
+        "placement": "upper_left_clear",
+        "fact_rows": [
+          21
+        ],
+        "film_in_s": 519.04,
+        "film_out_s": 521.84,
+        "spans_rows": [
+          "P5:02d.1",
+          "P5:02d.2"
+        ],
+        "crosses_cut": true
+      },
+      {
+        "id": "P5:OV06",
+        "kind": "WHEN",
+        "part_in_s": 40.6,
+        "part_out_s": 43.1,
+        "duration_s": 2.5,
+        "static_hold_s": 1.8,
+        "priority": "P2_when",
+        "text": "Minnesota, 1974",
+        "word_anchor": "Then[40.44] in nineteen[41.22] seventy-four[41.70-42.44]",
+        "animation": "ink_stamp_0.35s_in_1.80s_hold_0.35s_out",
+        "placement": "upper_left_clear",
+        "fact_rows": [
+          22
+        ],
+        "timeline_links": [
+          {
+            "timeline": "post_it_adoption",
+            "step": 2,
+            "of": 5,
+            "node_label": "1974 · Choir bookmark"
+          },
+          {
+            "timeline": "master_1839_1974_discovery_timeline",
+            "node_id": "MT:05b",
+            "node_label": "1974 · Fry",
+            "phase": "progressive_drop"
+          }
+        ],
+        "film_in_s": 524.84,
+        "film_out_s": 527.34,
+        "spans_rows": [
+          "P5:03a.1"
+        ],
+        "crosses_cut": false
+      },
+      {
+        "id": "P5:OV07",
+        "kind": "WHO",
+        "part_in_s": 43.25,
+        "part_out_s": 46.95,
+        "duration_s": 3.7,
+        "static_hold_s": 3.0,
+        "priority": "P1_who",
+        "text": "Art Fry (born 1931) — 3M chemical engineer",
+        "word_anchor": "engineer[42.92] Art[43.58] Fry[43.90-44.32] grew frustrated at church choir practice[46.80] (crosses cut 44.40s)",
+        "animation": "lower_third_ink_0.35s_in_3.00s_hold_0.35s_out",
+        "placement": "lower_third",
+        "fact_rows": [
+          22
+        ],
+        "film_in_s": 527.49,
+        "film_out_s": 531.19,
+        "spans_rows": [
+          "P5:03a.1",
+          "P5:03a.2"
+        ],
+        "crosses_cut": true
+      },
+      {
+        "id": "P5:OV08",
+        "kind": "WHEN",
+        "part_in_s": 58.6,
+        "part_out_s": 62.8,
+        "duration_s": 4.2,
+        "static_hold_s": 3.1,
+        "priority": "P2_when",
+        "text": "1977 Press 'n Peel",
+        "word_anchor": "early[58.66] nineteen[58.94] seventy-seven[59.42-60.06] Press and Peel[61.42-62.34] flopped[62.66-63.12] (crosses cut 62.54s)",
+        "animation": "ink_stamp_timeline_step3_0.50s_draw_3.10s_hold_0.60s_out",
+        "placement": "upper_left_clear",
+        "fact_rows": [
+          23
+        ],
+        "timeline_links": [
+          {
+            "timeline": "post_it_adoption",
+            "step": 3,
+            "of": 5,
+            "node_label": "1977 · Press 'n Peel"
+          }
+        ],
+        "film_in_s": 542.84,
+        "film_out_s": 547.04,
+        "spans_rows": [
+          "P5:03.1",
+          "P5:03.2"
+        ],
+        "crosses_cut": true
+      },
+      {
+        "id": "P5:OV09",
+        "kind": "WHEN",
+        "part_in_s": 64.0,
+        "part_out_s": 67.4,
+        "duration_s": 3.4,
+        "static_hold_s": 2.7,
+        "priority": "P2_when",
+        "text": "Boise, 1978",
+        "word_anchor": "nineteen[64.14] seventy-eight[64.66-65.36] offices across Boise[67.80] (crosses cut 66.54s)",
+        "animation": "ink_stamp_timeline_step4a_0.35s_in_2.70s_hold_0.35s_out",
+        "placement": "upper_left_clear",
+        "fact_rows": [
+          23
+        ],
+        "timeline_links": [
+          {
+            "timeline": "post_it_adoption",
+            "step": 4,
+            "of": 5,
+            "node_label": "1978 · Boise Blitz"
+          }
+        ],
+        "film_in_s": 548.24,
+        "film_out_s": 551.64,
+        "spans_rows": [
+          "P5:03.2",
+          "P5:03.3"
+        ],
+        "crosses_cut": true
+      },
+      {
+        "id": "P5:OV10",
+        "kind": "LABEL",
+        "part_in_s": 67.6,
+        "part_out_s": 70.6,
+        "duration_s": 3.0,
+        "static_hold_s": 2.3,
+        "priority": "P3_label",
+        "text": "BOISE BLITZ 1978",
+        "word_anchor": "Boise[67.80] Idaho[68.40] with free samples[69.48-70.48]",
+        "animation": "ink_fade_0.35s_in_2.30s_hold_0.35s_out",
+        "placement": "upper_left_clear",
+        "fact_rows": [
+          23
+        ],
+        "film_in_s": 551.84,
+        "film_out_s": 554.84,
+        "spans_rows": [
+          "P5:03.3"
+        ],
+        "crosses_cut": false
+      },
+      {
+        "id": "P5:OV11",
+        "kind": "DATA",
+        "part_in_s": 71.4,
+        "part_out_s": 75.9,
+        "duration_s": 4.5,
+        "static_hold_s": 2.0,
+        "priority": "P1_data",
+        "text": "90%: 9 of 10",
+        "word_anchor": "Ninety[71.48] percent[71.92] of testers[72.54-73.10] nine[73.62] out of every ten[74.88] offices[75.28-75.84]",
+        "animation": "staged_ink_bar_chart_2_states_max_1.00s_hold",
+        "placement": "period_cream_inset_right",
+        "fact_rows": [
+          23
+        ],
+        "states": [
+          {
+            "state_id": "P5:OV11.S1",
+            "part_in_s": 71.4,
+            "part_out_s": 73.5,
+            "duration_s": 2.1,
+            "static_hold_s": 1.0,
+            "labels": [
+              "90% buyer intent"
+            ],
+            "label_word_counts": [
+              3
+            ],
+            "animation": "adoption_curve_spike_draw_1.10s_hold_1.00s",
+            "word_anchor": "Ninety[71.48] percent[71.92] of testers[72.54-73.10]",
+            "layout": "right_inset_post_it_curve_step4_90pct_bar",
+            "film_in_s": 555.64,
+            "film_out_s": 557.74
+          },
+          {
+            "state_id": "P5:OV11.S2",
+            "part_in_s": 73.5,
+            "part_out_s": 75.9,
+            "duration_s": 2.4,
+            "static_hold_s": 1.0,
+            "labels": [
+              "9 of 10 offices"
+            ],
+            "label_word_counts": [
+              4
+            ],
+            "animation": "ten_office_icons_ink_0.90s_hold_1.00s_fade_out_0.50s",
+            "word_anchor": "nine[73.62] out of every ten[74.88] offices[75.28-75.84]",
+            "layout": "right_inset_9_gold_office_icons_of_10_held_through_75.84s",
+            "film_in_s": 557.74,
+            "film_out_s": 560.14
+          }
+        ],
+        "timeline_links": [
+          {
+            "timeline": "post_it_adoption",
+            "step": 4,
+            "of": 5,
+            "node_label": "1978 · 90% (9/10)"
+          }
+        ],
+        "layout_note": "2-state adoption spike + scale comparison; extends to 75.90s to cover spoken 'offices' (75.28-75.84s).",
+        "film_in_s": 555.64,
+        "film_out_s": 560.14,
+        "spans_rows": [
+          "P5:03c"
+        ],
+        "crosses_cut": false
+      },
+      {
+        "id": "P5:OV12",
+        "kind": "FACT",
+        "part_in_s": 76.0,
+        "part_out_s": 78.15,
+        "duration_s": 2.15,
+        "static_hold_s": 1.45,
+        "priority": "P2_fact",
+        "text": "90% wanted to buy",
+        "word_anchor": "said[76.32] they would buy[76.86] them[77.16-77.36] (crosses cut 76.84s)",
+        "animation": "cream_card_0.35s_in_1.45s_hold_0.35s_out",
+        "placement": "upper_right_clear",
+        "fact_rows": [
+          23
+        ],
+        "film_in_s": 560.24,
+        "film_out_s": 562.39,
+        "spans_rows": [
+          "P5:03c",
+          "P5:03d.1"
+        ],
+        "crosses_cut": true
+      },
+      {
+        "id": "P5:OV13",
+        "kind": "WHEN",
+        "part_in_s": 78.3,
+        "part_out_s": 83.7,
+        "duration_s": 5.4,
+        "static_hold_s": 2.5,
+        "priority": "P2_when",
+        "text": "United States, April 1980",
+        "word_anchor": "In[78.26] April[78.44] nineteen[78.82] eighty[79.26-79.64] Post-it Notes launched[81.84-82.22] across the United States[82.70-83.72] (crosses cut 80.85s)",
+        "animation": "staged_timeline_step5_2_states_max_1.30s_hold",
+        "placement": "period_cream_inset_right",
+        "fact_rows": [
+          23
+        ],
+        "states": [
+          {
+            "state_id": "P5:OV13.S1",
+            "part_in_s": 78.3,
+            "part_out_s": 80.8,
+            "duration_s": 2.5,
+            "static_hold_s": 1.2,
+            "labels": [
+              "April 1980"
+            ],
+            "label_word_counts": [
+              2
+            ],
+            "animation": "step5_date_stamp_draw_1.30s_hold_1.20s",
+            "word_anchor": "In[78.26] April[78.44] nineteen[78.82] eighty[79.26-79.64]",
+            "layout": "right_inset_adoption_curve_step5_node_drops",
+            "film_in_s": 562.54,
+            "film_out_s": 565.04
+          },
+          {
+            "state_id": "P5:OV13.S2",
+            "part_in_s": 80.8,
+            "part_out_s": 83.7,
+            "duration_s": 2.9,
+            "static_hold_s": 1.3,
+            "labels": [
+              "1980: US launch"
+            ],
+            "label_word_counts": [
+              3
+            ],
+            "animation": "full_5_node_curve_sweep_1.00s_hold_1.30s_fade_out_0.60s",
+            "word_anchor": "Post-it[80.90] Notes[81.34] launched[81.84] across the United States[82.70-83.72]",
+            "layout": "right_inset_completed_1968_1974_1977_1978_1980_curve",
+            "film_in_s": 565.04,
+            "film_out_s": 567.94
+          }
+        ],
+        "timeline_links": [
+          {
+            "timeline": "post_it_adoption",
+            "step": 5,
+            "of": 5,
+            "node_label": "1980 · US launch"
+          },
+          {
+            "timeline": "master_1839_1974_discovery_timeline",
+            "node_id": "MT:05c",
+            "node_label": "1980 · Post-it launch",
+            "phase": "progressive_drop"
+          }
+        ],
+        "layout_note": "Completes the 5-step Post-it adoption timeline (1968 -> 1974 -> 1977 -> 1978 -> 1980) right on spoken launch words.",
+        "film_in_s": 562.54,
+        "film_out_s": 567.94,
+        "spans_rows": [
+          "P5:03d.1",
+          "P5:03d.2"
+        ],
+        "crosses_cut": true
+      },
+      {
+        "id": "P5:OV14",
+        "kind": "LABEL",
+        "part_in_s": 84.95,
+        "part_out_s": 87.6,
+        "duration_s": 2.65,
+        "static_hold_s": 1.95,
+        "priority": "P3_label",
+        "text": "1839 TO 1974 TIMELINE",
+        "word_anchor": "Look[84.98] across one hundred and thirty-five[86.32] years[87.08-87.52]",
+        "animation": "ink_fade_0.35s_in_1.95s_hold_0.35s_out",
+        "placement": "upper_left_clear",
+        "fact_rows": [
+          24
+        ],
+        "timeline_links": [
+          {
+            "timeline": "master_1839_1974_discovery_timeline",
+            "phase": "final_summary_header"
+          }
+        ],
+        "film_in_s": 569.19,
+        "film_out_s": 571.84,
+        "spans_rows": [
+          "P5:04"
+        ],
+        "crosses_cut": false
+      },
+      {
+        "id": "P5:OV15",
+        "kind": "DATA",
+        "part_in_s": 87.75,
+        "part_out_s": 91.2,
+        "duration_s": 3.45,
+        "static_hold_s": 1.65,
+        "priority": "P1_data",
+        "text": "1839 to 1974",
+        "word_anchor": "from[87.92] Goodyear's[88.18] stove[88.82-89.32] to[89.38] Fry's[89.58] hymnal[90.08-90.54] (crosses cut 90.94s)",
+        "animation": "staged_ink_scroll_unfurl_2_states_max_0.85s_hold",
+        "placement": "period_cream_scroll_overlay",
+        "fact_rows": [
+          9,
+          10,
+          21,
+          22,
+          24
+        ],
+        "states": [
+          {
+            "state_id": "P5:OV15.S1",
+            "part_in_s": 87.75,
+            "part_out_s": 89.45,
+            "duration_s": 1.7,
+            "static_hold_s": 0.8,
+            "labels": [
+              "1839 · Goodyear"
+            ],
+            "label_word_counts": [
+              3
+            ],
+            "animation": "left_pin_ink_draw_0.90s_hold_0.80s",
+            "word_anchor": "from[87.92] Goodyear's[88.18] stove[88.82-89.32]",
+            "layout": "scroll_left_anchor_1839_pin_drops_line_sweeps_right",
+            "film_in_s": 571.99,
+            "film_out_s": 573.69
+          },
+          {
+            "state_id": "P5:OV15.S2",
+            "part_in_s": 89.45,
+            "part_out_s": 91.2,
+            "duration_s": 1.75,
+            "static_hold_s": 0.85,
+            "labels": [
+              "1974: Fry (135 yrs)"
+            ],
+            "label_word_counts": [
+              4
+            ],
+            "animation": "right_pin_span_draw_0.90s_hold_0.85s",
+            "word_anchor": "to[89.38] Fry's[89.58] hymnal[90.08-90.54]",
+            "layout": "scroll_right_anchor_1974_pin_drops_intermediate_ticks_1903_1928_1956_appear",
+            "film_in_s": 573.69,
+            "film_out_s": 575.44
+          }
+        ],
+        "timeline_links": [
+          {
+            "timeline": "master_1839_1974_discovery_timeline",
+            "phase": "final_summary_endpoints"
+          }
+        ],
+        "layout_note": "J6243 Fix 3: replaces v03's single dense 3.8s date-block with an incrementally drawn scroll unfurling on spoken Goodyear's stove -> Fry's hymnal.",
+        "film_in_s": 571.99,
+        "film_out_s": 575.44,
+        "spans_rows": [
+          "P5:04",
+          "P5:04a"
+        ],
+        "crosses_cut": true
+      },
+      {
+        "id": "P5:OV16",
+        "kind": "SCALE",
+        "part_in_s": 91.3,
+        "part_out_s": 95.5,
+        "duration_s": 4.2,
+        "static_hold_s": 1.5,
+        "priority": "P1_data",
+        "text": "135 years, 5 labs",
+        "word_anchor": "None[91.36] succeeded merely because something burned[93.52-94.00] fell[94.14-94.46] or grew[94.76] mold[95.06-95.52]",
+        "animation": "staged_ink_5lab_recap_4_states_max_0.70s_hold_clears_before_explorer",
+        "placement": "period_cream_scroll_overlay",
+        "fact_rows": [
+          1,
+          7,
+          9,
+          13,
+          16,
+          19,
+          21,
+          22,
+          24
+        ],
+        "states": [
+          {
+            "state_id": "P5:OV16.S1",
+            "part_in_s": 91.3,
+            "part_out_s": 93.3,
+            "duration_s": 2.0,
+            "static_hold_s": 0.7,
+            "labels": [
+              "135 years, 5 labs"
+            ],
+            "label_word_counts": [
+              4
+            ],
+            "animation": "five_lab_rail_draw_1.30s_hold_0.70s",
+            "word_anchor": "None[91.36] succeeded[91.74] merely because something[93.04]",
+            "layout": "scroll_header_135_years_5_labs_above_5_short_nodes_1839_1903_1928_1956_1968_74",
+            "film_in_s": 575.54,
+            "film_out_s": 577.54
+          },
+          {
+            "state_id": "P5:OV16.S2",
+            "part_in_s": 93.3,
+            "part_out_s": 94.05,
+            "duration_s": 0.75,
+            "static_hold_s": 0.35,
+            "labels": [
+              "1839 · Burned"
+            ],
+            "label_word_counts": [
+              3
+            ],
+            "animation": "node_1_pulse_0.40s_hold_0.35s",
+            "word_anchor": "burned[93.52-94.00]",
+            "layout": "node_1_1839_goodyear_highlights_on_burned",
+            "film_in_s": 577.54,
+            "film_out_s": 578.29
+          },
+          {
+            "state_id": "P5:OV16.S3",
+            "part_in_s": 94.05,
+            "part_out_s": 94.6,
+            "duration_s": 0.55,
+            "static_hold_s": 0.25,
+            "labels": [
+              "1903 · Fell"
+            ],
+            "label_word_counts": [
+              3
+            ],
+            "animation": "node_2_pulse_0.30s_hold_0.25s",
+            "word_anchor": "fell[94.14-94.46]",
+            "layout": "node_2_1903_benedictus_highlights_on_fell",
+            "film_in_s": 578.29,
+            "film_out_s": 578.84
+          },
+          {
+            "state_id": "P5:OV16.S4",
+            "part_in_s": 94.6,
+            "part_out_s": 95.5,
+            "duration_s": 0.9,
+            "static_hold_s": 0.2,
+            "labels": [
+              "1928 · Mould"
+            ],
+            "label_word_counts": [
+              3
+            ],
+            "animation": "node_3_pulse_0.40s_hold_0.20s_fade_out_0.30s",
+            "word_anchor": "or[94.60] grew[94.76] mold[95.06-95.52]",
+            "layout": "node_3_1928_fleming_highlights_exits_0.06s_before_explorer_P5:05.1",
+            "film_in_s": 578.84,
+            "film_out_s": 579.74
+          }
+        ],
+        "timeline_links": [
+          {
+            "timeline": "master_1839_1974_discovery_timeline",
+            "phase": "final_summary_5lab_recap"
+          }
+        ],
+        "layout_note": "Completes the 5-lab 135-year timeline recap in sync with burned/fell/mould and clears at 95.50s BEFORE Explorer enters P5:05.1 at 95.56s.",
+        "film_in_s": 575.54,
+        "film_out_s": 579.74,
+        "spans_rows": [
+          "P5:04a"
+        ],
+        "crosses_cut": false
+      },
+      {
+        "id": "P5:OV17",
+        "kind": "WHEN",
+        "part_in_s": 105.0,
+        "part_out_s": 108.4,
+        "duration_s": 3.4,
+        "static_hold_s": 2.7,
+        "priority": "P2_when",
+        "text": "1945",
+        "word_anchor": "And[104.90] in[105.04] nineteen[105.18] forty-five[105.72-106.48] radar tube (crosses cut 108.23s)",
+        "animation": "ink_stamp_0.35s_in_2.70s_hold_0.35s_out",
+        "placement": "upper_left_clear",
+        "fact_rows": [
+          24
+        ],
+        "film_in_s": 589.24,
+        "film_out_s": 592.64,
+        "spans_rows": [
+          "P5:05a.1",
+          "P5:05a.2"
+        ],
+        "crosses_cut": true
+      }
+    ]
+  },
+  "shorts": {
+    "S01": [
+      {
+        "id": "S01:OV01",
+        "kind": "CAPTION_F0",
+        "in_s": 0.0,
+        "out_s": 2.0,
+        "duration_s": 2.0,
+        "anim_in_s": 0.0,
+        "static_hold_s": 1.65,
+        "anim_out_s": 0.35,
+        "priority": "P0_frame0_caption",
+        "text": "One wrong resistor was 100× TOO BIG",
+        "word_anchor": "Frame 0 opening (0.00-2.00s, concrete fact line 1)",
+        "animation": "present_frame0_1.65s_hold_fade_out_0.35s",
+        "placement": "upper_centre_safe_9x16",
+        "spans_rows": [
+          "S01:R1"
+        ],
+        "crosses_cut": false,
+        "fact_rows": [
+          2
+        ]
+      },
+      {
+        "id": "S01:OV02",
+        "kind": "TEACH_OVERLAY",
+        "in_s": 6.32,
+        "out_s": 8.59,
+        "duration_s": 2.27,
+        "anim_in_s": 0.3,
+        "static_hold_s": 1.67,
+        "anim_out_s": 0.3,
+        "priority": "P1_teach_overlay_j6033_locked",
+        "text": "10kΩ → 1MΩ",
+        "word_anchor": "100[6.35-6.89] times[6.97-7.42] the[7.46] resistance[7.57-8.25] + 0.34s tail (J6033 lock)",
+        "animation": "hand_inked_0.30s_in_1.67s_hold_0.30s_out",
+        "placement": "16x9_centre_band_clear_of_0_2s_and_9_14s",
+        "spans_rows": [
+          "S01:R2",
+          "S01:R3"
+        ],
+        "crosses_cut": true,
+        "cross_cut_note": "Explicitly crosses the S01:R2 -> S01:R3 picture cut at 8.46 s (6.32-8.46 s over S01:R2, 8.46-8.59 s 0.13 s fade-out tail over S01:R3); clear of 9.00 s title banner by 0.41 s.",
+        "fact_rows": [
+          2
+        ]
+      },
+      {
+        "id": "S01:OV03",
+        "kind": "TITLE_BANNER",
+        "in_s": 9.0,
+        "out_s": 14.0,
+        "duration_s": 5.0,
+        "anim_in_s": 0.5,
+        "static_hold_s": 4.0,
+        "anim_out_s": 0.5,
+        "priority": "P2_long_title_banner_j6183",
+        "text": "Accidental Inventions: 5 Mistakes That Worked",
+        "word_anchor": "Locked Shorts house title banner window 9.00-14.00 s (never spoken; SHORTS_SCRIPTS_v03.md)",
+        "animation": "soft_ink_0.50s_in_4.00s_hold_0.50s_out_house_title_banner",
+        "placement": "top_safe_band_9x16",
+        "spans_rows": [
+          "S01:R3",
+          "S01:R4"
+        ],
+        "crosses_cut": true,
+        "cross_cut_note": "Explicitly crosses the S01:R3 -> S01:R4 picture cut at 13.56 s (9.00-13.56 s over S01:R3, 13.56-14.00 s over S01:R4). J6243 Fix 4: animation updated to 0.50s in + 4.00s static hold + 0.50s out = 5.00s (preserving locked 9.00-14.00s window and wording).",
+        "fact_rows": [
+          1
+        ]
+      },
+      {
+        "id": "S01:OV04",
+        "kind": "R7_LOWER_THIRD",
+        "in_s": 14.0,
+        "out_s": 18.44,
+        "duration_s": 4.44,
+        "anim_in_s": 0.3,
+        "static_hold_s": 3.84,
+        "anim_out_s": 0.3,
+        "priority": "P2_r7_lower_third",
+        "text": "Full story on History of Science",
+        "word_anchor": "Locked R7 window 14.00 s -> total_cut_s (18.74) - 0.30 s = 18.44 s (exits as 0.30 s Frame-0 loop crossfade starts)",
+        "animation": "soft_fade_0.30s_in_3.84s_hold_0.30s_out",
+        "placement": "lower_third_safe_9x16",
+        "spans_rows": [
+          "S01:R4",
+          "S01:LOOP"
+        ],
+        "crosses_cut": true,
+        "cross_cut_note": "Runs 14.00-18.34 s over S01:R4 and 18.34-18.44 s over S01:R4's 0.10 s post-VO breath, exiting cleanly at 18.44 s before the 0.30 s Frame-0 loop dissolve (18.44-18.74 s).",
+        "fact_rows": [
+          7
+        ]
+      }
+    ],
+    "S02": [
+      {
+        "id": "S02:OV01",
+        "kind": "CAPTION_F0",
+        "in_s": 0.0,
+        "out_s": 2.0,
+        "duration_s": 2.0,
+        "anim_in_s": 0.0,
+        "static_hold_s": 1.65,
+        "anim_out_s": 0.35,
+        "priority": "P0_frame0_caption",
+        "text": "Microscopic glue spheres PEEL CLEAN",
+        "word_anchor": "Frame 0 opening (0.00-2.00s, concrete fact line 1)",
+        "animation": "present_frame0_1.65s_hold_fade_out_0.35s",
+        "placement": "upper_centre_safe_9x16",
+        "spans_rows": [
+          "S02:R1"
+        ],
+        "crosses_cut": false,
+        "fact_rows": [
+          21
+        ]
+      },
+      {
+        "id": "S02:OV02",
+        "kind": "TITLE_BANNER",
+        "in_s": 9.0,
+        "out_s": 14.0,
+        "duration_s": 5.0,
+        "anim_in_s": 0.5,
+        "static_hold_s": 4.0,
+        "anim_out_s": 0.5,
+        "priority": "P2_long_title_banner_j6183",
+        "text": "Accidental Inventions: 5 Mistakes That Worked",
+        "word_anchor": "Locked Shorts house title banner window 9.00-14.00 s (never spoken; S02 has NO teach overlay per J6183/J6033)",
+        "animation": "soft_ink_0.50s_in_4.00s_hold_0.50s_out_house_title_banner",
+        "placement": "top_safe_band_9x16",
+        "spans_rows": [
+          "S02:R3",
+          "S02:R4"
+        ],
+        "crosses_cut": true,
+        "cross_cut_note": "Explicitly crosses the S02:R3 -> S02:R4 picture cut at 13.38 s (9.00-13.38 s over S02:R3, 13.38-14.00 s over S02:R4). J6243 Fix 4: animation updated to 0.50s in + 4.00s static hold + 0.50s out = 5.00s (preserving locked 9.00-14.00s window and wording).",
+        "fact_rows": [
+          21
+        ]
+      },
+      {
+        "id": "S02:OV03",
+        "kind": "R7_LOWER_THIRD",
+        "in_s": 14.0,
+        "out_s": 18.35,
+        "duration_s": 4.35,
+        "anim_in_s": 0.3,
+        "static_hold_s": 3.75,
+        "anim_out_s": 0.3,
+        "priority": "P2_r7_lower_third",
+        "text": "Full story on History of Science",
+        "word_anchor": "Locked R7 window 14.00 s -> total_cut_s (18.65) - 0.30 s = 18.35 s (exits as 0.30 s Frame-0 loop crossfade starts)",
+        "animation": "soft_fade_0.30s_in_3.75s_hold_0.30s_out",
+        "placement": "lower_third_safe_9x16",
+        "spans_rows": [
+          "S02:R4",
+          "S02:LOOP"
+        ],
+        "crosses_cut": true,
+        "cross_cut_note": "Runs 14.00-18.25 s over S02:R4 and 18.25-18.35 s over S02:R4's 0.10 s post-VO breath, exiting cleanly at 18.35 s before the 0.30 s Frame-0 loop dissolve (18.35-18.65 s).",
+        "fact_rows": [
+          23
+        ]
+      }
+    ]
+  },
+  "incremental_timelines": {
+    "post_it_adoption": {
+      "description": "Explicit 5-step incremental Post-it adoption curve across Part 05 (0.15-83.70s), reusing spoken WHEN stamps and adding animated states on actual spoken dates/figures without extra VO.",
+      "steps": [
+        {
+          "step": 1,
+          "of": 5,
+          "year": "1968",
+          "node_label": "1968 · Microspheres",
+          "cumulative_visible": [
+            "1968"
+          ],
+          "spoken_anchor": "In nineteen sixty-eight [0.10-1.38]",
+          "overlays": [
+            {
+              "overlay_id": "P5:OV01",
+              "kind": "WHEN",
+              "part_window_s": [
+                0.15,
+                2.5
+              ],
+              "film_window_s": [
+                484.39,
+                486.74
+              ],
+              "static_hold_s": 1.65,
+              "text": "Minnesota, 1968",
+              "state_labels": [
+                "Minnesota, 1968"
+              ]
+            }
+          ]
+        },
+        {
+          "step": 2,
+          "of": 5,
+          "year": "1974",
+          "node_label": "1974 · Choir bookmark",
+          "cumulative_visible": [
+            "1968",
+            "1974"
+          ],
+          "spoken_anchor": "in nineteen seventy-four [41.10-42.44]",
+          "overlays": [
+            {
+              "overlay_id": "P5:OV06",
+              "kind": "WHEN",
+              "part_window_s": [
+                40.6,
+                43.1
+              ],
+              "film_window_s": [
+                524.84,
+                527.34
+              ],
+              "static_hold_s": 1.8,
+              "text": "Minnesota, 1974",
+              "state_labels": [
+                "Minnesota, 1974"
+              ]
+            }
+          ]
+        },
+        {
+          "step": 3,
+          "of": 5,
+          "year": "1977",
+          "node_label": "1977 · Press 'n Peel",
+          "cumulative_visible": [
+            "1968",
+            "1974",
+            "1977"
+          ],
+          "spoken_anchor": "early nineteen seventy-seven ... Press and Peel flopped [58.66-63.12]",
+          "overlays": [
+            {
+              "overlay_id": "P5:OV08",
+              "kind": "WHEN",
+              "part_window_s": [
+                58.6,
+                62.8
+              ],
+              "film_window_s": [
+                542.84,
+                547.04
+              ],
+              "static_hold_s": 3.1,
+              "text": "1977 Press 'n Peel",
+              "state_labels": [
+                "1977 Press 'n Peel"
+              ]
+            }
+          ]
+        },
+        {
+          "step": 4,
+          "of": 5,
+          "year": "1978",
+          "node_label": "1978 · Boise Blitz (90%)",
+          "cumulative_visible": [
+            "1968",
+            "1974",
+            "1977",
+            "1978"
+          ],
+          "spoken_anchor": "nineteen seventy-eight ... Boise ... Ninety percent ... nine out of every ten offices [64.14-75.84]",
+          "overlays": [
+            {
+              "overlay_id": "P5:OV09",
+              "kind": "WHEN",
+              "part_window_s": [
+                64.0,
+                67.4
+              ],
+              "film_window_s": [
+                548.24,
+                551.64
+              ],
+              "static_hold_s": 2.7,
+              "text": "Boise, 1978",
+              "state_labels": [
+                "Boise, 1978"
+              ]
+            },
+            {
+              "overlay_id": "P5:OV11",
+              "kind": "DATA",
+              "part_window_s": [
+                71.4,
+                75.9
+              ],
+              "film_window_s": [
+                555.64,
+                560.14
+              ],
+              "static_hold_s": 2.0,
+              "text": "90%: 9 of 10",
+              "state_labels": [
+                "90% buyer intent",
+                "9 of 10 offices"
+              ]
+            }
+          ]
+        },
+        {
+          "step": 5,
+          "of": 5,
+          "year": "1980",
+          "node_label": "1980 · US launch",
+          "cumulative_visible": [
+            "1968",
+            "1974",
+            "1977",
+            "1978",
+            "1980"
+          ],
+          "spoken_anchor": "April nineteen eighty ... Post-it Notes launched across the United States [78.44-83.72]",
+          "overlays": [
+            {
+              "overlay_id": "P5:OV13",
+              "kind": "WHEN",
+              "part_window_s": [
+                78.3,
+                83.7
+              ],
+              "film_window_s": [
+                562.54,
+                567.94
+              ],
+              "static_hold_s": 2.5,
+              "text": "United States, April 1980",
+              "state_labels": [
+                "April 1980",
+                "1980: US launch"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "master_1839_1974_discovery_timeline": {
+      "description": "Two-layer incremental master timeline: (1) progressive node drops reusing spoken WHEN stamps as each invention's dates are spoken across Parts 01-05, and (2) chronological 1839-1974 staged scroll recap in Part 05 (84.95-95.50s) clearing cleanly before Explorer enters at 95.56s.",
+      "progressive_nodes_by_chronology": [
+        {
+          "node_id": "MT:01",
+          "invention": "Vulcanised rubber",
+          "years": "1839 / 1844",
+          "short_label": "1839 · Goodyear",
+          "overlays": [
+            {
+              "overlay_id": "P2:OV03",
+              "kind": "WHEN",
+              "part_window_s": [
+                33.5,
+                37.4
+              ],
+              "film_window_s": [
+                157.04,
+                160.94
+              ],
+              "static_hold_s": 3.2,
+              "text": "Woburn, 1839",
+              "state_labels": [
+                "Woburn, 1839"
+              ]
+            },
+            {
+              "overlay_id": "P2:OV08",
+              "kind": "WHEN",
+              "part_window_s": [
+                98.0,
+                100.8
+              ],
+              "film_window_s": [
+                221.54,
+                224.34
+              ],
+              "static_hold_s": 2.1,
+              "text": "June 1844",
+              "state_labels": [
+                "June 1844"
+              ]
+            }
+          ]
+        },
+        {
+          "node_id": "MT:02",
+          "invention": "Safety glass (Triplex)",
+          "years": "1903 / 1909",
+          "short_label": "1903 · Bénédictus",
+          "overlays": [
+            {
+              "overlay_id": "P3:OV01",
+              "kind": "WHEN",
+              "part_window_s": [
+                0.15,
+                3.15
+              ],
+              "film_window_s": [
+                255.47,
+                258.47
+              ],
+              "static_hold_s": 2.3,
+              "text": "Paris, 1903",
+              "state_labels": [
+                "Paris, 1903"
+              ]
+            },
+            {
+              "overlay_id": "P3:OV04",
+              "kind": "WHEN",
+              "part_window_s": [
+                51.2,
+                54.5
+              ],
+              "film_window_s": [
+                306.52,
+                309.82
+              ],
+              "static_hold_s": 2.6,
+              "text": "Paris, 1909",
+              "state_labels": [
+                "Paris, 1909"
+              ]
+            }
+          ]
+        },
+        {
+          "node_id": "MT:03",
+          "invention": "Penicillin",
+          "years": "1928 / 1940–41",
+          "short_label": "1928 · Fleming",
+          "overlays": [
+            {
+              "overlay_id": "P4:OV01",
+              "kind": "WHEN",
+              "part_window_s": [
+                0.15,
+                3.45
+              ],
+              "film_window_s": [
+                358.29,
+                361.59
+              ],
+              "static_hold_s": 2.6,
+              "text": "London, 3 September 1928",
+              "state_labels": [
+                "London, 3 September 1928"
+              ]
+            },
+            {
+              "overlay_id": "P4:OV11",
+              "kind": "WHEN",
+              "part_window_s": [
+                75.3,
+                78.6
+              ],
+              "film_window_s": [
+                433.44,
+                436.74
+              ],
+              "static_hold_s": 2.6,
+              "text": "Oxford, 25 May 1940",
+              "state_labels": [
+                "Oxford, 25 May 1940"
+              ]
+            },
+            {
+              "overlay_id": "P4:OV15",
+              "kind": "WHEN",
+              "part_window_s": [
+                99.5,
+                103.2
+              ],
+              "film_window_s": [
+                457.64,
+                461.34
+              ],
+              "static_hold_s": 3.0,
+              "text": "Oxford, 1941",
+              "state_labels": [
+                "Oxford, 1941"
+              ]
+            }
+          ]
+        },
+        {
+          "node_id": "MT:04",
+          "invention": "Implantable pacemaker",
+          "years": "1956 / 1960",
+          "short_label": "1956 · Greatbatch",
+          "overlays": [
+            {
+              "overlay_id": "P1:OV04",
+              "kind": "WHEN",
+              "part_window_s": [
+                23.1,
+                26.4
+              ],
+              "film_window_s": [
+                23.1,
+                26.4
+              ],
+              "static_hold_s": 2.6,
+              "text": "Buffalo, 1956",
+              "state_labels": [
+                "Buffalo, 1956"
+              ]
+            },
+            {
+              "overlay_id": "P1:OV18",
+              "kind": "WHEN",
+              "part_window_s": [
+                98.9,
+                101.55
+              ],
+              "film_window_s": [
+                98.9,
+                101.55
+              ],
+              "static_hold_s": 1.95,
+              "text": "Buffalo, June 1960",
+              "state_labels": [
+                "Buffalo, June 1960"
+              ]
+            }
+          ]
+        },
+        {
+          "node_id": "MT:05",
+          "invention": "Post-it Notes",
+          "years": "1968 / 1974 / 1980",
+          "short_label": "1968–74 · Silver & Fry",
+          "overlays": [
+            {
+              "overlay_id": "P5:OV01",
+              "kind": "WHEN",
+              "part_window_s": [
+                0.15,
+                2.5
+              ],
+              "film_window_s": [
+                484.39,
+                486.74
+              ],
+              "static_hold_s": 1.65,
+              "text": "Minnesota, 1968",
+              "state_labels": [
+                "Minnesota, 1968"
+              ]
+            },
+            {
+              "overlay_id": "P5:OV06",
+              "kind": "WHEN",
+              "part_window_s": [
+                40.6,
+                43.1
+              ],
+              "film_window_s": [
+                524.84,
+                527.34
+              ],
+              "static_hold_s": 1.8,
+              "text": "Minnesota, 1974",
+              "state_labels": [
+                "Minnesota, 1974"
+              ]
+            },
+            {
+              "overlay_id": "P5:OV13",
+              "kind": "WHEN",
+              "part_window_s": [
+                78.3,
+                83.7
+              ],
+              "film_window_s": [
+                562.54,
+                567.94
+              ],
+              "static_hold_s": 2.5,
+              "text": "United States, April 1980",
+              "state_labels": [
+                "April 1980",
+                "1980: US launch"
+              ]
+            }
+          ]
+        }
+      ],
+      "final_part05_staged_unfurl": {
+        "window_part_s": [
+          84.95,
+          95.5
+        ],
+        "window_film_s": [
+          569.19,
+          579.74
+        ],
+        "explorer_entry_part_s": 95.56,
+        "clears_before_explorer_s": 0.06,
+        "stages": [
+          {
+            "overlay_id": "P5:OV14",
+            "kind": "LABEL",
+            "part_window_s": [
+              84.95,
+              87.6
+            ],
+            "film_window_s": [
+              569.19,
+              571.84
+            ],
+            "static_hold_s": 1.95,
+            "text": "1839 TO 1974 TIMELINE",
+            "state_labels": [
+              "1839 TO 1974 TIMELINE"
+            ]
+          },
+          {
+            "overlay_id": "P5:OV15",
+            "kind": "DATA",
+            "part_window_s": [
+              87.75,
+              91.2
+            ],
+            "film_window_s": [
+              571.99,
+              575.44
+            ],
+            "static_hold_s": 1.65,
+            "text": "1839 to 1974",
+            "state_labels": [
+              "1839 · Goodyear",
+              "1974: Fry (135 yrs)"
+            ]
+          },
+          {
+            "overlay_id": "P5:OV16",
+            "kind": "SCALE",
+            "part_window_s": [
+              91.3,
+              95.5
+            ],
+            "film_window_s": [
+              575.54,
+              579.74
+            ],
+            "static_hold_s": 1.5,
+            "text": "135 years, 5 labs",
+            "state_labels": [
+              "135 years, 5 labs",
+              "1839 · Burned",
+              "1903 · Fell",
+              "1928 · Mould"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "marker_to_overlay_map": {
+    "script_file": "01_Script/accidental_inventions_script_master_v02.md",
+    "script_sha256": "d2a359c4cb30b707b9ac723693372c6faba1d65ca1d32d8241a2b9a3c25caecb",
+    "locked_markers_total": 55,
+    "locked_markers_mapped": 55,
+    "locked_markers_unmapped": 0,
+    "additional_spoken_dates_and_mechanisms_mapped": 13,
+    "locked_script_markers": [
+      {
+        "marker_index": 1,
+        "part": "01",
+        "script_line": 7,
+        "kind": "LABEL",
+        "script_marker_text": "FIVE LAB MISTAKES",
+        "mapped_overlays": [
+          {
+            "overlay_id": "P1:OV01",
+            "kind": "LABEL",
+            "part_window_s": [
+              0.7,
+              4.0
+            ],
+            "film_window_s": [
+              0.7,
+              4.0
+            ],
+            "static_hold_s": 2.6,
+            "text": "FIVE LAB MISTAKES",
+            "state_labels": [
+              "FIVE LAB MISTAKES"
+            ]
+          }
+        ],
+        "mapping_note": "Opening label on spoken five laboratory mistakes"
+      },
+      {
+        "marker_index": 2,
+        "part": "01",
+        "script_line": 11,
+        "kind": "LABEL",
+        "script_marker_text": "WHY DID IT WORK?",
+        "mapped_overlays": [
+          {
+            "overlay_id": "P1:OV02",
+            "kind": "LABEL",
+            "part_window_s": [
+              11.5,
+              14.8
+            ],
+            "film_window_s": [
+              11.5,
+              14.8
+            ],
+            "static_hold_s": 2.6,
+            "text": "WHY DID IT WORK?",
+            "state_labels": [
+              "WHY DID IT WORK?"
+            ]
+          }
+        ],
+        "mapping_note": "Promise label on spoken why the mistake actually worked"
+      },
+      {
+        "marker_index": 3,
+        "part": "01",
+        "script_line": 15,
+        "kind": "LABEL",
+        "script_marker_text": "FIVE PREPARED MINDS",
+        "mapped_overlays": [
+          {
+            "overlay_id": "P1:OV03",
+            "kind": "LABEL",
+            "part_window_s": [
+              19.6,
+              22.8
+            ],
+            "film_window_s": [
+              19.6,
+              22.8
+            ],
+            "static_hold_s": 2.5,
+            "text": "FIVE PREPARED MINDS",
+            "state_labels": [
+              "FIVE PREPARED MINDS"
+            ]
+          }
+        ],
+        "mapping_note": "Stakes label on spoken five lab mistakes saved millions"
+      },
+      {
+        "marker_index": 4,
+        "part": "01",
+        "script_line": 19,
+        "kind": "WHO",
+        "script_marker_text": "Wilson Greatbatch (1919–2011) — electrical engineer",
+        "mapped_overlays": [
+          {
+            "overlay_id": "P1:OV05",
+            "kind": "WHO",
+            "part_window_s": [
+              26.8,
+              30.6
+            ],
+            "film_window_s": [
+              26.8,
+              30.6
+            ],
+            "static_hold_s": 3.0,
+            "text": "Wilson Greatbatch (1919–2011) — electrical engineer",
+            "state_labels": [
+              "Wilson Greatbatch (1919–2011) — electrical engineer"
+            ]
+          }
+        ],
+        "mapping_note": "First-mention WHO card (3.80s)"
+      },
+      {
+        "marker_index": 5,
+        "part": "01",
+        "script_line": 19,
+        "kind": "WHEN",
+        "script_marker_text": "Buffalo, 1956",
+        "mapped_overlays": [
+          {
+            "overlay_id": "P1:OV04",
+            "kind": "WHEN",
+            "part_window_s": [
+              23.1,
+              26.4
+            ],
+            "film_window_s": [
+              23.1,
+              26.4
+            ],
+            "static_hold_s": 2.6,
+            "text": "Buffalo, 1956",
+            "state_labels": [
+              "Buffalo, 1956"
+            ]
+          }
+        ],
+        "mapping_note": "Spoken Buffalo/1956 stamp; also drops Master Timeline Node MT:04a"
+      },
+      {
+        "marker_index": 6,
+        "part": "01",
+        "script_line": 19,
+        "kind": "DATA",
+        "script_marker_text": "100× resistor error — 10 kΩ intended vs 1 MΩ installed → 1.8 ms pulse every 1.0 s",
+        "mapped_overlays": [
+          {
+            "overlay_id": "P1:OV06",
+            "kind": "DATA",
+            "part_window_s": [
+              35.0,
+              39.0
+            ],
+            "film_window_s": [
+              35.0,
+              39.0
+            ],
+            "static_hold_s": 1.7,
+            "text": "10kΩ vs 1MΩ",
+            "state_labels": [
+              "1MΩ installed",
+              "10kΩ intended"
+            ]
+          },
+          {
+            "overlay_id": "P1:OV09",
+            "kind": "DATA",
+            "part_window_s": [
+              52.8,
+              55.9
+            ],
+            "film_window_s": [
+              52.8,
+              55.9
+            ],
+            "static_hold_s": 1.1,
+            "text": "1.8 ms pulse",
+            "state_labels": [
+              "1.8 ms pulse"
+            ]
+          },
+          {
+            "overlay_id": "P1:OV11",
+            "kind": "DATA",
+            "part_window_s": [
+              60.7,
+              64.3
+            ],
+            "film_window_s": [
+              60.7,
+              64.3
+            ],
+            "static_hold_s": 1.4,
+            "text": "1.0 s pause",
+            "state_labels": [
+              "1.0 s pause",
+              "Pulse repeats"
+            ]
+          }
+        ],
+        "mapping_note": "Staged across 3 exact spoken moments: 1MΩ/10kΩ swap (P1:OV06 35.00-39.00s), 1.8 ms spike (P1:OV09 52.80-55.90s), 1.0 s pause & repeat (P1:OV11 60.70-64.30s)."
+      },
+      {
+        "marker_index": 7,
+        "part": "01",
+        "script_line": 19,
+        "kind": "SCALE",
+        "script_marker_text": "less than two thousandths of a second — a tiny fraction of a blink (100–400 ms), repeating sixty times a minute like a calm human heartbeat",
+        "mapped_overlays": [
+          {
+            "overlay_id": "P1:OV10",
+            "kind": "SCALE",
+            "part_window_s": [
+              56.1,
+              60.35
+            ],
+            "film_window_s": [
+              56.1,
+              60.35
+            ],
+            "static_hold_s": 1.65,
+            "text": "<0.002 s vs blink",
+            "state_labels": [
+              "<0.002 s pulse",
+              "100–400 ms blink"
+            ]
+          },
+          {
+            "overlay_id": "P1:OV11",
+            "kind": "DATA",
+            "part_window_s": [
+              60.7,
+              64.3
+            ],
+            "film_window_s": [
+              60.7,
+              64.3
+            ],
+            "static_hold_s": 1.4,
+            "text": "1.0 s pause",
+            "state_labels": [
+              "1.0 s pause",
+              "Pulse repeats"
+            ]
+          }
+        ],
+        "mapping_note": "Staged in P1:OV10 (<0.002 s pulse -> 100-400 ms blink, 56.10-60.35s) and P1:OV11 (1.0 s pause -> Pulse repeats, 60.70-64.30s)."
+      },
+      {
+        "marker_index": 8,
+        "part": "01",
+        "script_line": 19,
+        "kind": "FACT",
+        "script_marker_text": "100× larger resistor",
+        "mapped_overlays": [
+          {
+            "overlay_id": "P1:OV07",
+            "kind": "FACT",
+            "part_window_s": [
+              39.4,
+              42.2
+            ],
+            "film_window_s": [
+              39.4,
+              42.2
+            ],
+            "static_hold_s": 2.1,
+            "text": "100× larger resistor",
+            "state_labels": [
+              "100× larger resistor"
+            ]
+          }
+        ],
+        "mapping_note": "3-word FACT card on spoken one hundred times too large"
+      },
+      {
+        "marker_index": 9,
+        "part": "01",
+        "script_line": 19,
+        "kind": "LABEL",
+        "script_marker_text": "100× RESISTOR ERROR",
+        "mapped_overlays": [
+          {
+            "overlay_id": "P1:OV08",
+            "kind": "LABEL",
+            "part_window_s": [
+              43.7,
+              46.4
+            ],
+            "film_window_s": [
+              43.7,
+              46.4
+            ],
+            "static_hold_s": 2.0,
+            "text": "100× RESISTOR ERROR",
+            "state_labels": [
+              "100× RESISTOR ERROR"
+            ]
+          }
+        ],
+        "mapping_note": "3-word LABEL on spoken hundred times off"
+      },
+      {
+        "marker_index": 10,
+        "part": "01",
+        "script_line": 25,
+        "kind": "WHO",
+        "script_marker_text": "William Chardack (1914–2006) — VA chief of surgery",
+        "mapped_overlays": [
+          {
+            "overlay_id": "P1:OV12",
+            "kind": "WHO",
+            "part_window_s": [
+              75.1,
+              78.1
+            ],
+            "film_window_s": [
+              75.1,
+              78.1
+            ],
+            "static_hold_s": 2.3,
+            "text": "William Chardack (1914–2006) — VA chief of surgery",
+            "state_labels": [
+              "William Chardack (1914–2006) — VA chief of surgery"
+            ]
+          }
+        ],
+        "mapping_note": "First-mention WHO card (3.00s)"
+      },
+      {
+        "marker_index": 11,
+        "part": "01",
+        "script_line": 25,
+        "kind": "WHO",
+        "script_marker_text": "Andrew Gage (1922–2024) — Buffalo VA surgeon",
+        "mapped_overlays": [
+          {
+            "overlay_id": "P1:OV13",
+            "kind": "WHO",
+            "part_window_s": [
+              78.2,
+              81.2
+            ],
+            "film_window_s": [
+              78.2,
+              81.2
+            ],
+            "static_hold_s": 2.3,
+            "text": "Andrew Gage (1922–2024) — Buffalo VA surgeon",
+            "state_labels": [
+              "Andrew Gage (1922–2024) — Buffalo VA surgeon"
+            ]
+          }
+        ],
+        "mapping_note": "First-mention WHO card (3.00s, crosses cut 79.55s)"
+      },
+      {
+        "marker_index": 12,
+        "part": "01",
+        "script_line": 25,
+        "kind": "WHEN",
+        "script_marker_text": "Buffalo, 1958–1960",
+        "mapped_overlays": [
+          {
+            "overlay_id": "P1:OV14",
+            "kind": "WHEN",
+            "part_window_s": [
+              81.3,
+              84.6
+            ],
+            "film_window_s": [
+              81.3,
+              84.6
+            ],
+            "static_hold_s": 2.6,
+            "text": "Buffalo, May 1958",
+            "state_labels": [
+              "Buffalo, May 1958"
+            ]
+          },
+          {
+            "overlay_id": "P1:OV18",
+            "kind": "WHEN",
+            "part_window_s": [
+              98.9,
+              101.55
+            ],
+            "film_window_s": [
+              98.9,
+              101.55
+            ],
+            "static_hold_s": 1.95,
+            "text": "Buffalo, June 1960",
+            "state_labels": [
+              "Buffalo, June 1960"
+            ]
+          }
+        ],
+        "mapping_note": "Split on exact spoken dates: Buffalo, May 1958 (P1:OV14 81.30-84.60s) and Buffalo, June 1960 (P1:OV18 98.90-101.55s; also Master Timeline Node MT:04b)."
+      },
+      {
+        "marker_index": 13,
+        "part": "01",
+        "script_line": 25,
+        "kind": "LABEL",
+        "script_marker_text": "BOW TIE TEAM",
+        "mapped_overlays": [
+          {
+            "overlay_id": "P1:OV19",
+            "kind": "LABEL",
+            "part_window_s": [
+              101.7,
+              104.7
+            ],
+            "film_window_s": [
+              101.7,
+              104.7
+            ],
+            "static_hold_s": 2.3,
+            "text": "BOW TIE TEAM",
+            "state_labels": [
+              "BOW TIE TEAM"
+            ]
+          }
+        ],
+        "mapping_note": "Unstacked to second team mention at 101.70-104.70s"
+      },
+      {
+        "marker_index": 14,
+        "part": "01",
+        "script_line": 31,
+        "kind": "WHO",
+        "script_marker_text": "Rune Elmqvist (1906–1996) — Swedish medical engineer",
+        "mapped_overlays": [
+          {
+            "overlay_id": "P1:OV16",
+            "kind": "WHO",
+            "part_window_s": [
+              88.25,
+              91.25
+            ],
+            "film_window_s": [
+              88.25,
+              91.25
+            ],
+            "static_hold_s": 2.3,
+            "text": "Rune Elmqvist (1906–1996) — Swedish medical engineer",
+            "state_labels": [
+              "Rune Elmqvist (1906–1996) — Swedish medical engineer"
+            ]
+          }
+        ],
+        "mapping_note": "First-mention WHO card (3.00s, crosses cut 89.73s)"
+      },
+      {
+        "marker_index": 15,
+        "part": "01",
+        "script_line": 31,
+        "kind": "WHO",
+        "script_marker_text": "Åke Senning (1915–2000) — Swedish cardiac surgeon",
+        "mapped_overlays": [
+          {
+            "overlay_id": "P1:OV17",
+            "kind": "WHO",
+            "part_window_s": [
+              91.35,
+              94.55
+            ],
+            "film_window_s": [
+              91.35,
+              94.55
+            ],
+            "static_hold_s": 2.5,
+            "text": "Åke Senning (1915–2000) — Swedish cardiac surgeon",
+            "state_labels": [
+              "Åke Senning (1915–2000) — Swedish cardiac surgeon"
+            ]
+          }
+        ],
+        "mapping_note": "First-mention WHO card (3.20s)"
+      },
+      {
+        "marker_index": 16,
+        "part": "01",
+        "script_line": 31,
+        "kind": "LABEL",
+        "script_marker_text": "TWO PACEMAKER FIRSTS",
+        "mapped_overlays": [
+          {
+            "overlay_id": "P1:OV20",
+            "kind": "LABEL",
+            "part_window_s": [
+              105.1,
+              108.2
+            ],
+            "film_window_s": [
+              105.1,
+              108.2
+            ],
+            "static_hold_s": 2.4,
+            "text": "TWO PACEMAKER FIRSTS",
+            "state_labels": [
+              "TWO PACEMAKER FIRSTS"
+            ]
+          },
+          {
+            "overlay_id": "P1:OV21",
+            "kind": "DATA",
+            "part_window_s": [
+              108.5,
+              114.5
+            ],
+            "film_window_s": [
+              108.5,
+              114.5
+            ],
+            "static_hold_s": 2.6,
+            "text": "1958 vs 1960",
+            "state_labels": [
+              "Sweden · Oct 1958",
+              "3-hour rechargeable",
+              "Buffalo · June 1960",
+              "2-year battery",
+              "US 3,057,356"
+            ]
+          }
+        ],
+        "mapping_note": "Header label P1:OV20 (105.10-108.20s) followed by staged 2-column comparison card P1:OV21 (108.50-114.50s, <=4-word lines per state)."
+      },
+      {
+        "marker_index": 17,
+        "part": "02",
+        "script_line": 41,
+        "kind": "WHO",
+        "script_marker_text": "Charles Goodyear (1800–1860) — self-taught rubber inventor",
+        "mapped_overlays": [
+          {
+            "overlay_id": "P2:OV02",
+            "kind": "WHO",
+            "part_window_s": [
+              14.8,
+              18.6
+            ],
+            "film_window_s": [
+              138.34,
+              142.14
+            ],
+            "static_hold_s": 3.0,
+            "text": "Charles Goodyear (1800–1860) — self-taught rubber inventor",
+            "state_labels": [
+              "Charles Goodyear (1800–1860) — self-taught rubber inventor"
+            ]
+          }
+        ],
+        "mapping_note": "First-mention WHO card (3.80s)"
+      },
+      {
+        "marker_index": 18,
+        "part": "02",
+        "script_line": 41,
+        "kind": "WHEN",
+        "script_marker_text": "Woburn, 1839",
+        "mapped_overlays": [
+          {
+            "overlay_id": "P2:OV03",
+            "kind": "WHEN",
+            "part_window_s": [
+              33.5,
+              37.4
+            ],
+            "film_window_s": [
+              157.04,
+              160.94
+            ],
+            "static_hold_s": 3.2,
+            "text": "Woburn, 1839",
+            "state_labels": [
+              "Woburn, 1839"
+            ]
+          }
+        ],
+        "mapping_note": "Timed to spoken early 1839 / Woburn, Massachusetts (33.50-37.40s); also Master Timeline Node MT:01a"
+      },
+      {
+        "marker_index": 19,
+        "part": "02",
+        "script_line": 41,
+        "kind": "LABEL",
+        "script_marker_text": "WOBURN 1839",
+        "mapped_overlays": [
+          {
+            "overlay_id": "P2:OV03",
+            "kind": "WHEN",
+            "part_window_s": [
+              33.5,
+              37.4
+            ],
+            "film_window_s": [
+              157.04,
+              160.94
+            ],
+            "static_hold_s": 3.2,
+            "text": "Woburn, 1839",
+            "state_labels": [
+              "Woburn, 1839"
+            ]
+          }
+        ],
+        "mapping_note": "Reuses P2:OV03 WHEN stamp ('Woburn, 1839') at spoken moment to avoid duplicate consecutive stamp"
+      },
+      {
+        "marker_index": 20,
+        "part": "02",
+        "script_line": 49,
+        "kind": "DATA",
+        "script_marker_text": "raw rubber failure vs Goodyear's 1844 vulcanisation cure (U.S. Patent 3,633) — 270°F (132°C) heat with sulfur and white lead after 5 years of refinement",
+        "mapped_overlays": [
+          {
+            "overlay_id": "P2:OV05",
+            "kind": "DATA",
+            "part_window_s": [
+              78.7,
+              84.1
+            ],
+            "film_window_s": [
+              202.24,
+              207.64
+            ],
+            "static_hold_s": 1.9,
+            "text": "270°F / 132°C cure",
+            "state_labels": [
+              "270°F cure",
+              "132°C"
+            ]
+          },
+          {
+            "overlay_id": "P2:OV06",
+            "kind": "SCALE",
+            "part_window_s": [
+              84.5,
+              92.9
+            ],
+            "film_window_s": [
+              208.04,
+              216.44
+            ],
+            "static_hold_s": 2.9,
+            "text": "270°F > 212°F boil",
+            "state_labels": [
+              "270°F > 212°F boil",
+              "Raw rubber: syrup",
+              "Cured: leather-tough"
+            ]
+          },
+          {
+            "overlay_id": "P2:OV07",
+            "kind": "LABEL",
+            "part_window_s": [
+              93.7,
+              97.5
+            ],
+            "film_window_s": [
+              217.24,
+              221.04
+            ],
+            "static_hold_s": 3.1,
+            "text": "PATENT 3,633",
+            "state_labels": [
+              "PATENT 3,633"
+            ]
+          },
+          {
+            "overlay_id": "P2:OV08",
+            "kind": "WHEN",
+            "part_window_s": [
+              98.0,
+              100.8
+            ],
+            "film_window_s": [
+              221.54,
+              224.34
+            ],
+            "static_hold_s": 2.1,
+            "text": "June 1844",
+            "state_labels": [
+              "June 1844"
+            ]
+          }
+        ],
+        "mapping_note": "Staged across spoken 270°F/132°C gauge (P2:OV05), raw vs cured comparison (P2:OV06), Patent 3,633 (P2:OV07), and June 1844 (P2:OV08)."
+      },
+      {
+        "marker_index": 21,
+        "part": "02",
+        "script_line": 49,
+        "kind": "SCALE",
+        "script_marker_text": "hotter than boiling water — where raw rubber turns to runny syrup, vulcanised rubber stays tough as leather",
+        "mapped_overlays": [
+          {
+            "overlay_id": "P2:OV06",
+            "kind": "SCALE",
+            "part_window_s": [
+              84.5,
+              92.9
+            ],
+            "film_window_s": [
+              208.04,
+              216.44
+            ],
+            "static_hold_s": 2.9,
+            "text": "270°F > 212°F boil",
+            "state_labels": [
+              "270°F > 212°F boil",
+              "Raw rubber: syrup",
+              "Cured: leather-tough"
+            ]
+          }
+        ],
+        "mapping_note": "3 staged states (84.50-92.90s): 270°F > 212°F boil -> Raw rubber: syrup -> Cured: leather-tough."
+      },
+      {
+        "marker_index": 22,
+        "part": "02",
+        "script_line": 49,
+        "kind": "LABEL",
+        "script_marker_text": "VULCANISATION CURE",
+        "mapped_overlays": [
+          {
+            "overlay_id": "P2:OV04",
+            "kind": "LABEL",
+            "part_window_s": [
+              72.5,
+              75.7
+            ],
+            "film_window_s": [
+              196.04,
+              199.24
+            ],
+            "static_hold_s": 2.5,
+            "text": "VULCANISATION CURE",
+            "state_labels": [
+              "VULCANISATION CURE"
+            ]
+          }
+        ],
+        "mapping_note": "2-word LABEL on five more years to dial in the cure"
+      },
+      {
+        "marker_index": 23,
+        "part": "02",
+        "script_line": 56,
+        "kind": "WHEN",
+        "script_marker_text": "1844, 1860 & 1898",
+        "mapped_overlays": [
+          {
+            "overlay_id": "P2:OV08",
+            "kind": "WHEN",
+            "part_window_s": [
+              98.0,
+              100.8
+            ],
+            "film_window_s": [
+              221.54,
+              224.34
+            ],
+            "static_hold_s": 2.1,
+            "text": "June 1844",
+            "state_labels": [
+              "June 1844"
+            ]
+          },
+          {
+            "overlay_id": "P2:OV09",
+            "kind": "WHEN",
+            "part_window_s": [
+              105.4,
+              107.5
+            ],
+            "film_window_s": [
+              228.94,
+              231.04
+            ],
+            "static_hold_s": 1.4,
+            "text": "1860",
+            "state_labels": [
+              "1860"
+            ]
+          },
+          {
+            "overlay_id": "P2:OV11",
+            "kind": "WHEN",
+            "part_window_s": [
+              114.6,
+              118.0
+            ],
+            "film_window_s": [
+              238.14,
+              241.54
+            ],
+            "static_hold_s": 2.7,
+            "text": "1898 (38 yrs later)",
+            "state_labels": [
+              "1898 (38 yrs later)"
+            ]
+          }
+        ],
+        "mapping_note": "Each date stamped on its spoken words: June 1844 (P2:OV08; MT:01b), 1860 (P2:OV09), 1898 (P2:OV11)."
+      },
+      {
+        "marker_index": 24,
+        "part": "02",
+        "script_line": 56,
+        "kind": "FACT",
+        "script_marker_text": "Died $200,000 in debt",
+        "mapped_overlays": [
+          {
+            "overlay_id": "P2:OV10",
+            "kind": "FACT",
+            "part_window_s": [
+              107.65,
+              111.15
+            ],
+            "film_window_s": [
+              231.19,
+              234.69
+            ],
+            "static_hold_s": 2.8,
+            "text": "Died $200,000 in debt",
+            "state_labels": [
+              "Died $200,000 in debt"
+            ]
+          }
+        ],
+        "mapping_note": "4-word FACT card on spoken nearly $200,000 in debt"
+      },
+      {
+        "marker_index": 25,
+        "part": "02",
+        "script_line": 56,
+        "kind": "LABEL",
+        "script_marker_text": "PATENT 3,633",
+        "mapped_overlays": [
+          {
+            "overlay_id": "P2:OV07",
+            "kind": "LABEL",
+            "part_window_s": [
+              93.7,
+              97.5
+            ],
+            "film_window_s": [
+              217.24,
+              221.04
+            ],
+            "static_hold_s": 3.1,
+            "text": "PATENT 3,633",
+            "state_labels": [
+              "PATENT 3,633"
+            ]
+          }
+        ],
+        "mapping_note": "2-word LABEL on spoken US Patent 3633"
+      },
+      {
+        "marker_index": 26,
+        "part": "03",
+        "script_line": 66,
+        "kind": "WHO",
+        "script_marker_text": "Édouard Bénédictus (1878–1930) — French chemist and painter",
+        "mapped_overlays": [
+          {
+            "overlay_id": "P3:OV02",
+            "kind": "WHO",
+            "part_window_s": [
+              3.5,
+              7.3
+            ],
+            "film_window_s": [
+              258.82,
+              262.62
+            ],
+            "static_hold_s": 3.0,
+            "text": "Édouard Bénédictus (1878–1930) — French chemist and painter",
+            "state_labels": [
+              "Édouard Bénédictus (1878–1930) — French chemist and painter"
+            ]
+          }
+        ],
+        "mapping_note": "First-mention WHO card (3.80s, crosses cut 4.40s)"
+      },
+      {
+        "marker_index": 27,
+        "part": "03",
+        "script_line": 66,
+        "kind": "WHEN",
+        "script_marker_text": "Paris, 1903",
+        "mapped_overlays": [
+          {
+            "overlay_id": "P3:OV01",
+            "kind": "WHEN",
+            "part_window_s": [
+              0.15,
+              3.15
+            ],
+            "film_window_s": [
+              255.47,
+              258.47
+            ],
+            "static_hold_s": 2.3,
+            "text": "Paris, 1903",
+            "state_labels": [
+              "Paris, 1903"
+            ]
+          }
+        ],
+        "mapping_note": "Timed to spoken 1903 (0.15-3.15s); also Master Timeline Node MT:02a"
+      },
+      {
+        "marker_index": 28,
+        "part": "03",
+        "script_line": 66,
+        "kind": "LABEL",
+        "script_marker_text": "PARIS 1903",
+        "mapped_overlays": [
+          {
+            "overlay_id": "P3:OV01",
+            "kind": "WHEN",
+            "part_window_s": [
+              0.15,
+              3.15
+            ],
+            "film_window_s": [
+              255.47,
+              258.47
+            ],
+            "static_hold_s": 2.3,
+            "text": "Paris, 1903",
+            "state_labels": [
+              "Paris, 1903"
+            ]
+          }
+        ],
+        "mapping_note": "Reuses P3:OV01 WHEN stamp ('Paris, 1903') to avoid stacking"
+      },
+      {
+        "marker_index": 29,
+        "part": "03",
+        "script_line": 72,
+        "kind": "LABEL",
+        "script_marker_text": "SPIDERWEB FLASK",
+        "mapped_overlays": [
+          {
+            "overlay_id": "P3:OV03",
+            "kind": "LABEL",
+            "part_window_s": [
+              21.2,
+              24.8
+            ],
+            "film_window_s": [
+              276.52,
+              280.12
+            ],
+            "static_hold_s": 2.9,
+            "text": "SPIDERWEB FLASK",
+            "state_labels": [
+              "SPIDERWEB FLASK"
+            ]
+          }
+        ],
+        "mapping_note": "2-word LABEL on spoken dense spiderweb"
+      },
+      {
+        "marker_index": 30,
+        "part": "03",
+        "script_line": 80,
+        "kind": "WHEN",
+        "script_marker_text": "Paris, 1909",
+        "mapped_overlays": [
+          {
+            "overlay_id": "P3:OV04",
+            "kind": "WHEN",
+            "part_window_s": [
+              51.2,
+              54.5
+            ],
+            "film_window_s": [
+              306.52,
+              309.82
+            ],
+            "static_hold_s": 2.6,
+            "text": "Paris, 1909",
+            "state_labels": [
+              "Paris, 1909"
+            ]
+          },
+          {
+            "overlay_id": "P3:OV06",
+            "kind": "WHEN",
+            "part_window_s": [
+              68.6,
+              71.85
+            ],
+            "film_window_s": [
+              323.92,
+              327.17
+            ],
+            "static_hold_s": 2.55,
+            "text": "August 1909",
+            "state_labels": [
+              "August 1909"
+            ]
+          }
+        ],
+        "mapping_note": "Paris, 1909 on first 1909 mention (P3:OV04; MT:02b) and August 1909 on patent filing (P3:OV06)."
+      },
+      {
+        "marker_index": 31,
+        "part": "03",
+        "script_line": 80,
+        "kind": "FACT",
+        "script_marker_text": "Used in gas masks",
+        "mapped_overlays": [
+          {
+            "overlay_id": "P3:OV09",
+            "kind": "FACT",
+            "part_window_s": [
+              84.25,
+              87.5
+            ],
+            "film_window_s": [
+              339.57,
+              342.82
+            ],
+            "static_hold_s": 2.55,
+            "text": "Used in gas masks",
+            "state_labels": [
+              "Used in gas masks"
+            ]
+          }
+        ],
+        "mapping_note": "4-word FACT card at 84.25-87.50s right after WHEN 'World War I' (P3:OV08 81.80-84.15s)"
+      },
+      {
+        "marker_index": 32,
+        "part": "03",
+        "script_line": 80,
+        "kind": "LABEL",
+        "script_marker_text": "TRIPLEX 1909",
+        "mapped_overlays": [
+          {
+            "overlay_id": "P3:OV05",
+            "kind": "LABEL",
+            "part_window_s": [
+              65.5,
+              68.3
+            ],
+            "film_window_s": [
+              320.82,
+              323.62
+            ],
+            "static_hold_s": 2.1,
+            "text": "TRIPLEX 1909",
+            "state_labels": [
+              "TRIPLEX 1909"
+            ]
+          }
+        ],
+        "mapping_note": "2-word LABEL on spoken naming the sandwich triplex"
+      },
+      {
+        "marker_index": 33,
+        "part": "04",
+        "script_line": 92,
+        "kind": "WHO",
+        "script_marker_text": "Alexander Fleming (1881–1955) — St Mary's bacteriologist",
+        "mapped_overlays": [
+          {
+            "overlay_id": "P4:OV02",
+            "kind": "WHO",
+            "part_window_s": [
+              3.65,
+              7.45
+            ],
+            "film_window_s": [
+              361.79,
+              365.59
+            ],
+            "static_hold_s": 3.0,
+            "text": "Alexander Fleming (1881–1955) — St Mary's bacteriologist",
+            "state_labels": [
+              "Alexander Fleming (1881–1955) — St Mary's bacteriologist"
+            ]
+          }
+        ],
+        "mapping_note": "First-mention WHO card (3.80s, crosses cut 6.00s)"
+      },
+      {
+        "marker_index": 34,
+        "part": "04",
+        "script_line": 92,
+        "kind": "WHEN",
+        "script_marker_text": "London, September 1928",
+        "mapped_overlays": [
+          {
+            "overlay_id": "P4:OV01",
+            "kind": "WHEN",
+            "part_window_s": [
+              0.15,
+              3.45
+            ],
+            "film_window_s": [
+              358.29,
+              361.59
+            ],
+            "static_hold_s": 2.6,
+            "text": "London, 3 September 1928",
+            "state_labels": [
+              "London, 3 September 1928"
+            ]
+          }
+        ],
+        "mapping_note": "Timed to spoken 3rd of September 1928 (0.15-3.45s); also Master Timeline Node MT:03a"
+      },
+      {
+        "marker_index": 35,
+        "part": "04",
+        "script_line": 92,
+        "kind": "LABEL",
+        "script_marker_text": "ST MARY'S 1928",
+        "mapped_overlays": [
+          {
+            "overlay_id": "P4:OV03",
+            "kind": "LABEL",
+            "part_window_s": [
+              9.5,
+              12.3
+            ],
+            "film_window_s": [
+              367.64,
+              370.44
+            ],
+            "static_hold_s": 2.1,
+            "text": "ST MARY'S 1928",
+            "state_labels": [
+              "ST MARY'S 1928"
+            ]
+          }
+        ],
+        "mapping_note": "3-word LABEL on spoken St. Mary's Hospital in London"
+      },
+      {
+        "marker_index": 36,
+        "part": "04",
+        "script_line": 100,
+        "kind": "DATA",
+        "script_marker_text": "Penicillin's 12-year gap — Sept 1928 discovery & June 1929 paper → May 1940 Oxford test (8 infected mice: 4 treated survived, 4 untreated died) → 1941 clinical proof",
+        "mapped_overlays": [
+          {
+            "overlay_id": "P4:OV01",
+            "kind": "WHEN",
+            "part_window_s": [
+              0.15,
+              3.45
+            ],
+            "film_window_s": [
+              358.29,
+              361.59
+            ],
+            "static_hold_s": 2.6,
+            "text": "London, 3 September 1928",
+            "state_labels": [
+              "London, 3 September 1928"
+            ]
+          },
+          {
+            "overlay_id": "P4:OV04",
+            "kind": "WHEN",
+            "part_window_s": [
+              40.2,
+              43.2
+            ],
+            "film_window_s": [
+              398.34,
+              401.34
+            ],
+            "static_hold_s": 2.3,
+            "text": "June 1929",
+            "state_labels": [
+              "June 1929"
+            ]
+          },
+          {
+            "overlay_id": "P4:OV06",
+            "kind": "DATA",
+            "part_window_s": [
+              52.5,
+              56.3
+            ],
+            "film_window_s": [
+              410.64,
+              414.44
+            ],
+            "static_hold_s": 1.6,
+            "text": "1928–1940 (12 yrs)",
+            "state_labels": [
+              "1928–1940 (12 yrs)",
+              "1929 paper shelved"
+            ]
+          },
+          {
+            "overlay_id": "P4:OV11",
+            "kind": "WHEN",
+            "part_window_s": [
+              75.3,
+              78.6
+            ],
+            "film_window_s": [
+              433.44,
+              436.74
+            ],
+            "static_hold_s": 2.6,
+            "text": "Oxford, 25 May 1940",
+            "state_labels": [
+              "Oxford, 25 May 1940"
+            ]
+          },
+          {
+            "overlay_id": "P4:OV12",
+            "kind": "DATA",
+            "part_window_s": [
+              79.9,
+              85.1
+            ],
+            "film_window_s": [
+              438.04,
+              443.24
+            ],
+            "static_hold_s": 2.3,
+            "text": "8 mice: 4 treated",
+            "state_labels": [
+              "8 infected mice",
+              "4 treated"
+            ]
+          },
+          {
+            "overlay_id": "P4:OV13",
+            "kind": "SCALE",
+            "part_window_s": [
+              86.8,
+              93.3
+            ],
+            "film_window_s": [
+              444.94,
+              451.44
+            ],
+            "static_hold_s": 2.5,
+            "text": "4 died, 4 survived",
+            "state_labels": [
+              "4 untreated died",
+              "4 treated survived"
+            ]
+          },
+          {
+            "overlay_id": "P4:OV15",
+            "kind": "WHEN",
+            "part_window_s": [
+              99.5,
+              103.2
+            ],
+            "film_window_s": [
+              457.64,
+              461.34
+            ],
+            "static_hold_s": 3.0,
+            "text": "Oxford, 1941",
+            "state_labels": [
+              "Oxford, 1941"
+            ]
+          }
+        ],
+        "mapping_note": "Staged across full spoken arc: Sept 1928 (OV01), June 1929 (OV04), 12-yr gap bar (OV06), May 1940 (OV11), 8/4 mice split (OV12 79.90-85.10s), 4 died -> 4 survived (OV13 86.80-93.30s), Oxford 1941 (OV15)."
+      },
+      {
+        "marker_index": 37,
+        "part": "04",
+        "script_line": 100,
+        "kind": "SCALE",
+        "script_marker_text": "twelve years sitting in a neglected medical journal before four surviving mice proved penicillin worked inside a living body",
+        "mapped_overlays": [
+          {
+            "overlay_id": "P4:OV06",
+            "kind": "DATA",
+            "part_window_s": [
+              52.5,
+              56.3
+            ],
+            "film_window_s": [
+              410.64,
+              414.44
+            ],
+            "static_hold_s": 1.6,
+            "text": "1928–1940 (12 yrs)",
+            "state_labels": [
+              "1928–1940 (12 yrs)",
+              "1929 paper shelved"
+            ]
+          },
+          {
+            "overlay_id": "P4:OV13",
+            "kind": "SCALE",
+            "part_window_s": [
+              86.8,
+              93.3
+            ],
+            "film_window_s": [
+              444.94,
+              451.44
+            ],
+            "static_hold_s": 2.5,
+            "text": "4 died, 4 survived",
+            "state_labels": [
+              "4 untreated died",
+              "4 treated survived"
+            ]
+          }
+        ],
+        "mapping_note": "12-year shelved journal span (P4:OV06 52.50-56.30s) paired with staged 4-vs-4 survival outcome (P4:OV13 86.80-93.30s)."
+      },
+      {
+        "marker_index": 38,
+        "part": "04",
+        "script_line": 100,
+        "kind": "LABEL",
+        "script_marker_text": "TWELVE-YEAR GAP",
+        "mapped_overlays": [
+          {
+            "overlay_id": "P4:OV05",
+            "kind": "LABEL",
+            "part_window_s": [
+              44.0,
+              47.4
+            ],
+            "film_window_s": [
+              402.14,
+              405.54
+            ],
+            "static_hold_s": 2.7,
+            "text": "TWELVE-YEAR GAP",
+            "state_labels": [
+              "TWELVE-YEAR GAP"
+            ]
+          }
+        ],
+        "mapping_note": "2-word LABEL introducing the decade gap"
+      },
+      {
+        "marker_index": 39,
+        "part": "04",
+        "script_line": 106,
+        "kind": "WHO",
+        "script_marker_text": "Howard Florey (1898–1968) — Oxford pathology professor",
+        "mapped_overlays": [
+          {
+            "overlay_id": "P4:OV08",
+            "kind": "WHO",
+            "part_window_s": [
+              60.45,
+              63.45
+            ],
+            "film_window_s": [
+              418.59,
+              421.59
+            ],
+            "static_hold_s": 2.3,
+            "text": "Howard Florey (1898–1968) — Oxford pathology professor",
+            "state_labels": [
+              "Howard Florey (1898–1968) — Oxford pathology professor"
+            ]
+          }
+        ],
+        "mapping_note": "First-mention WHO card (3.00s)"
+      },
+      {
+        "marker_index": 40,
+        "part": "04",
+        "script_line": 106,
+        "kind": "WHO",
+        "script_marker_text": "Ernst Chain (1906–1979) — Oxford biochemist",
+        "mapped_overlays": [
+          {
+            "overlay_id": "P4:OV09",
+            "kind": "WHO",
+            "part_window_s": [
+              63.55,
+              66.55
+            ],
+            "film_window_s": [
+              421.69,
+              424.69
+            ],
+            "static_hold_s": 2.3,
+            "text": "Ernst Chain (1906–1979) — Oxford biochemist",
+            "state_labels": [
+              "Ernst Chain (1906–1979) — Oxford biochemist"
+            ]
+          }
+        ],
+        "mapping_note": "First-mention WHO card (3.00s)"
+      },
+      {
+        "marker_index": 41,
+        "part": "04",
+        "script_line": 106,
+        "kind": "WHO",
+        "script_marker_text": "Norman Heatley (1911–2004) — Oxford biologist",
+        "mapped_overlays": [
+          {
+            "overlay_id": "P4:OV10",
+            "kind": "WHO",
+            "part_window_s": [
+              66.65,
+              70.25
+            ],
+            "film_window_s": [
+              424.79,
+              428.39
+            ],
+            "static_hold_s": 2.9,
+            "text": "Norman Heatley (1911–2004) — Oxford biologist",
+            "state_labels": [
+              "Norman Heatley (1911–2004) — Oxford biologist"
+            ]
+          }
+        ],
+        "mapping_note": "First-mention WHO card (3.60s)"
+      },
+      {
+        "marker_index": 42,
+        "part": "04",
+        "script_line": 106,
+        "kind": "WHEN",
+        "script_marker_text": "Oxford, May 1940",
+        "mapped_overlays": [
+          {
+            "overlay_id": "P4:OV11",
+            "kind": "WHEN",
+            "part_window_s": [
+              75.3,
+              78.6
+            ],
+            "film_window_s": [
+              433.44,
+              436.74
+            ],
+            "static_hold_s": 2.6,
+            "text": "Oxford, 25 May 1940",
+            "state_labels": [
+              "Oxford, 25 May 1940"
+            ]
+          }
+        ],
+        "mapping_note": "Timed to spoken Saturday 25th of May 1940 (75.30-78.60s); also Master Timeline Node MT:03b"
+      },
+      {
+        "marker_index": 43,
+        "part": "04",
+        "script_line": 106,
+        "kind": "LABEL",
+        "script_marker_text": "OXFORD TEAM 1940",
+        "mapped_overlays": [
+          {
+            "overlay_id": "P4:OV07",
+            "kind": "LABEL",
+            "part_window_s": [
+              57.4,
+              60.3
+            ],
+            "film_window_s": [
+              415.54,
+              418.44
+            ],
+            "static_hold_s": 2.2,
+            "text": "OXFORD TEAM 1940",
+            "state_labels": [
+              "OXFORD TEAM 1940"
+            ]
+          }
+        ],
+        "mapping_note": "3-word LABEL on Sir William Dunn School of Pathology"
+      },
+      {
+        "marker_index": 44,
+        "part": "05",
+        "script_line": 118,
+        "kind": "WHO",
+        "script_marker_text": "Spencer Silver (1941–2021) — 3M senior chemist",
+        "mapped_overlays": [
+          {
+            "overlay_id": "P5:OV02",
+            "kind": "WHO",
+            "part_window_s": [
+              2.65,
+              6.25
+            ],
+            "film_window_s": [
+              486.89,
+              490.49
+            ],
+            "static_hold_s": 2.9,
+            "text": "Spencer Silver (1941–2021) — 3M senior chemist",
+            "state_labels": [
+              "Spencer Silver (1941–2021) — 3M senior chemist"
+            ]
+          }
+        ],
+        "mapping_note": "First-mention WHO card (3.60s)"
+      },
+      {
+        "marker_index": 45,
+        "part": "05",
+        "script_line": 118,
+        "kind": "WHEN",
+        "script_marker_text": "Minnesota, 1968",
+        "mapped_overlays": [
+          {
+            "overlay_id": "P5:OV01",
+            "kind": "WHEN",
+            "part_window_s": [
+              0.15,
+              2.5
+            ],
+            "film_window_s": [
+              484.39,
+              486.74
+            ],
+            "static_hold_s": 1.65,
+            "text": "Minnesota, 1968",
+            "state_labels": [
+              "Minnesota, 1968"
+            ]
+          }
+        ],
+        "mapping_note": "Post-it adoption Step 1/5 + Master Timeline Node MT:05a"
+      },
+      {
+        "marker_index": 46,
+        "part": "05",
+        "script_line": 118,
+        "kind": "LABEL",
+        "script_marker_text": "MICROSPHERES 1968",
+        "mapped_overlays": [
+          {
+            "overlay_id": "P5:OV03",
+            "kind": "LABEL",
+            "part_window_s": [
+              9.5,
+              13.1
+            ],
+            "film_window_s": [
+              493.74,
+              497.34
+            ],
+            "static_hold_s": 2.9,
+            "text": "MICROSPHERES 1968",
+            "state_labels": [
+              "MICROSPHERES 1968"
+            ]
+          }
+        ],
+        "mapping_note": "2-word LABEL on spoken acrylate copolymer microspheres"
+      },
+      {
+        "marker_index": 47,
+        "part": "05",
+        "script_line": 126,
+        "kind": "WHO",
+        "script_marker_text": "Art Fry (born 1931) — 3M chemical engineer",
+        "mapped_overlays": [
+          {
+            "overlay_id": "P5:OV07",
+            "kind": "WHO",
+            "part_window_s": [
+              43.25,
+              46.95
+            ],
+            "film_window_s": [
+              527.49,
+              531.19
+            ],
+            "static_hold_s": 3.0,
+            "text": "Art Fry (born 1931) — 3M chemical engineer",
+            "state_labels": [
+              "Art Fry (born 1931) — 3M chemical engineer"
+            ]
+          }
+        ],
+        "mapping_note": "First-mention WHO card (3.70s)"
+      },
+      {
+        "marker_index": 48,
+        "part": "05",
+        "script_line": 126,
+        "kind": "WHEN",
+        "script_marker_text": "Minnesota, 1974 & Boise, 1978",
+        "mapped_overlays": [
+          {
+            "overlay_id": "P5:OV06",
+            "kind": "WHEN",
+            "part_window_s": [
+              40.6,
+              43.1
+            ],
+            "film_window_s": [
+              524.84,
+              527.34
+            ],
+            "static_hold_s": 1.8,
+            "text": "Minnesota, 1974",
+            "state_labels": [
+              "Minnesota, 1974"
+            ]
+          },
+          {
+            "overlay_id": "P5:OV09",
+            "kind": "WHEN",
+            "part_window_s": [
+              64.0,
+              67.4
+            ],
+            "film_window_s": [
+              548.24,
+              551.64
+            ],
+            "static_hold_s": 2.7,
+            "text": "Boise, 1978",
+            "state_labels": [
+              "Boise, 1978"
+            ]
+          }
+        ],
+        "mapping_note": "Split on exact spoken dates: Minnesota, 1974 (P5:OV06, Post-it Step 2/5 + MT:05b) and Boise, 1978 (P5:OV09, Post-it Step 4a/5)."
+      },
+      {
+        "marker_index": 49,
+        "part": "05",
+        "script_line": 126,
+        "kind": "DATA",
+        "script_marker_text": "Post-it adoption curve — 1968 microspheres → 1974 choir bookmark → 1977 slow Press 'n Peel test → 1978 Boise Blitz (90% buyer intent) → 1980 US launch",
+        "mapped_overlays": [
+          {
+            "overlay_id": "P5:OV01",
+            "kind": "WHEN",
+            "part_window_s": [
+              0.15,
+              2.5
+            ],
+            "film_window_s": [
+              484.39,
+              486.74
+            ],
+            "static_hold_s": 1.65,
+            "text": "Minnesota, 1968",
+            "state_labels": [
+              "Minnesota, 1968"
+            ]
+          },
+          {
+            "overlay_id": "P5:OV06",
+            "kind": "WHEN",
+            "part_window_s": [
+              40.6,
+              43.1
+            ],
+            "film_window_s": [
+              524.84,
+              527.34
+            ],
+            "static_hold_s": 1.8,
+            "text": "Minnesota, 1974",
+            "state_labels": [
+              "Minnesota, 1974"
+            ]
+          },
+          {
+            "overlay_id": "P5:OV08",
+            "kind": "WHEN",
+            "part_window_s": [
+              58.6,
+              62.8
+            ],
+            "film_window_s": [
+              542.84,
+              547.04
+            ],
+            "static_hold_s": 3.1,
+            "text": "1977 Press 'n Peel",
+            "state_labels": [
+              "1977 Press 'n Peel"
+            ]
+          },
+          {
+            "overlay_id": "P5:OV09",
+            "kind": "WHEN",
+            "part_window_s": [
+              64.0,
+              67.4
+            ],
+            "film_window_s": [
+              548.24,
+              551.64
+            ],
+            "static_hold_s": 2.7,
+            "text": "Boise, 1978",
+            "state_labels": [
+              "Boise, 1978"
+            ]
+          },
+          {
+            "overlay_id": "P5:OV11",
+            "kind": "DATA",
+            "part_window_s": [
+              71.4,
+              75.9
+            ],
+            "film_window_s": [
+              555.64,
+              560.14
+            ],
+            "static_hold_s": 2.0,
+            "text": "90%: 9 of 10",
+            "state_labels": [
+              "90% buyer intent",
+              "9 of 10 offices"
+            ]
+          },
+          {
+            "overlay_id": "P5:OV13",
+            "kind": "WHEN",
+            "part_window_s": [
+              78.3,
+              83.7
+            ],
+            "film_window_s": [
+              562.54,
+              567.94
+            ],
+            "static_hold_s": 2.5,
+            "text": "United States, April 1980",
+            "state_labels": [
+              "April 1980",
+              "1980: US launch"
+            ]
+          }
+        ],
+        "mapping_note": "Explicitly built as a 5-step incremental timeline (incremental_timelines.post_it_adoption) on each spoken year from 0.15s to 83.70s."
+      },
+      {
+        "marker_index": 50,
+        "part": "05",
+        "script_line": 126,
+        "kind": "SCALE",
+        "script_marker_text": "nine out of every ten Boise offices that tried a free pad wanted to buy more",
+        "mapped_overlays": [
+          {
+            "overlay_id": "P5:OV11",
+            "kind": "DATA",
+            "part_window_s": [
+              71.4,
+              75.9
+            ],
+            "film_window_s": [
+              555.64,
+              560.14
+            ],
+            "static_hold_s": 2.0,
+            "text": "90%: 9 of 10",
+            "state_labels": [
+              "90% buyer intent",
+              "9 of 10 offices"
+            ]
+          }
+        ],
+        "mapping_note": "P5:OV11 State 2 ('9 of 10 offices', 73.50-75.90s covering spoken 'nine out of every ten offices' 73.62-75.84s)."
+      },
+      {
+        "marker_index": 51,
+        "part": "05",
+        "script_line": 126,
+        "kind": "FACT",
+        "script_marker_text": "90% wanted to buy",
+        "mapped_overlays": [
+          {
+            "overlay_id": "P5:OV12",
+            "kind": "FACT",
+            "part_window_s": [
+              76.0,
+              78.15
+            ],
+            "film_window_s": [
+              560.24,
+              562.39
+            ],
+            "static_hold_s": 1.45,
+            "text": "90% wanted to buy",
+            "state_labels": [
+              "90% wanted to buy"
+            ]
+          }
+        ],
+        "mapping_note": "4-word FACT card on spoken said they would buy them (76.00-78.15s)"
+      },
+      {
+        "marker_index": 52,
+        "part": "05",
+        "script_line": 126,
+        "kind": "LABEL",
+        "script_marker_text": "BOISE BLITZ 1978",
+        "mapped_overlays": [
+          {
+            "overlay_id": "P5:OV10",
+            "kind": "LABEL",
+            "part_window_s": [
+              67.6,
+              70.6
+            ],
+            "film_window_s": [
+              551.84,
+              554.84
+            ],
+            "static_hold_s": 2.3,
+            "text": "BOISE BLITZ 1978",
+            "state_labels": [
+              "BOISE BLITZ 1978"
+            ]
+          }
+        ],
+        "mapping_note": "3-word LABEL on spoken Boise, Idaho with free samples"
+      },
+      {
+        "marker_index": 53,
+        "part": "05",
+        "script_line": 132,
+        "kind": "DATA",
+        "script_marker_text": "animated 1839–1974 accidental-inventions timeline spanning 135 years across 5 laboratories",
+        "mapped_overlays": [
+          {
+            "overlay_id": "P1:OV04",
+            "kind": "WHEN",
+            "part_window_s": [
+              23.1,
+              26.4
+            ],
+            "film_window_s": [
+              23.1,
+              26.4
+            ],
+            "static_hold_s": 2.6,
+            "text": "Buffalo, 1956",
+            "state_labels": [
+              "Buffalo, 1956"
+            ]
+          },
+          {
+            "overlay_id": "P1:OV18",
+            "kind": "WHEN",
+            "part_window_s": [
+              98.9,
+              101.55
+            ],
+            "film_window_s": [
+              98.9,
+              101.55
+            ],
+            "static_hold_s": 1.95,
+            "text": "Buffalo, June 1960",
+            "state_labels": [
+              "Buffalo, June 1960"
+            ]
+          },
+          {
+            "overlay_id": "P2:OV03",
+            "kind": "WHEN",
+            "part_window_s": [
+              33.5,
+              37.4
+            ],
+            "film_window_s": [
+              157.04,
+              160.94
+            ],
+            "static_hold_s": 3.2,
+            "text": "Woburn, 1839",
+            "state_labels": [
+              "Woburn, 1839"
+            ]
+          },
+          {
+            "overlay_id": "P2:OV08",
+            "kind": "WHEN",
+            "part_window_s": [
+              98.0,
+              100.8
+            ],
+            "film_window_s": [
+              221.54,
+              224.34
+            ],
+            "static_hold_s": 2.1,
+            "text": "June 1844",
+            "state_labels": [
+              "June 1844"
+            ]
+          },
+          {
+            "overlay_id": "P3:OV01",
+            "kind": "WHEN",
+            "part_window_s": [
+              0.15,
+              3.15
+            ],
+            "film_window_s": [
+              255.47,
+              258.47
+            ],
+            "static_hold_s": 2.3,
+            "text": "Paris, 1903",
+            "state_labels": [
+              "Paris, 1903"
+            ]
+          },
+          {
+            "overlay_id": "P3:OV04",
+            "kind": "WHEN",
+            "part_window_s": [
+              51.2,
+              54.5
+            ],
+            "film_window_s": [
+              306.52,
+              309.82
+            ],
+            "static_hold_s": 2.6,
+            "text": "Paris, 1909",
+            "state_labels": [
+              "Paris, 1909"
+            ]
+          },
+          {
+            "overlay_id": "P4:OV01",
+            "kind": "WHEN",
+            "part_window_s": [
+              0.15,
+              3.45
+            ],
+            "film_window_s": [
+              358.29,
+              361.59
+            ],
+            "static_hold_s": 2.6,
+            "text": "London, 3 September 1928",
+            "state_labels": [
+              "London, 3 September 1928"
+            ]
+          },
+          {
+            "overlay_id": "P4:OV11",
+            "kind": "WHEN",
+            "part_window_s": [
+              75.3,
+              78.6
+            ],
+            "film_window_s": [
+              433.44,
+              436.74
+            ],
+            "static_hold_s": 2.6,
+            "text": "Oxford, 25 May 1940",
+            "state_labels": [
+              "Oxford, 25 May 1940"
+            ]
+          },
+          {
+            "overlay_id": "P4:OV15",
+            "kind": "WHEN",
+            "part_window_s": [
+              99.5,
+              103.2
+            ],
+            "film_window_s": [
+              457.64,
+              461.34
+            ],
+            "static_hold_s": 3.0,
+            "text": "Oxford, 1941",
+            "state_labels": [
+              "Oxford, 1941"
+            ]
+          },
+          {
+            "overlay_id": "P5:OV01",
+            "kind": "WHEN",
+            "part_window_s": [
+              0.15,
+              2.5
+            ],
+            "film_window_s": [
+              484.39,
+              486.74
+            ],
+            "static_hold_s": 1.65,
+            "text": "Minnesota, 1968",
+            "state_labels": [
+              "Minnesota, 1968"
+            ]
+          },
+          {
+            "overlay_id": "P5:OV06",
+            "kind": "WHEN",
+            "part_window_s": [
+              40.6,
+              43.1
+            ],
+            "film_window_s": [
+              524.84,
+              527.34
+            ],
+            "static_hold_s": 1.8,
+            "text": "Minnesota, 1974",
+            "state_labels": [
+              "Minnesota, 1974"
+            ]
+          },
+          {
+            "overlay_id": "P5:OV13",
+            "kind": "WHEN",
+            "part_window_s": [
+              78.3,
+              83.7
+            ],
+            "film_window_s": [
+              562.54,
+              567.94
+            ],
+            "static_hold_s": 2.5,
+            "text": "United States, April 1980",
+            "state_labels": [
+              "April 1980",
+              "1980: US launch"
+            ]
+          },
+          {
+            "overlay_id": "P5:OV15",
+            "kind": "DATA",
+            "part_window_s": [
+              87.75,
+              91.2
+            ],
+            "film_window_s": [
+              571.99,
+              575.44
+            ],
+            "static_hold_s": 1.65,
+            "text": "1839 to 1974",
+            "state_labels": [
+              "1839 · Goodyear",
+              "1974: Fry (135 yrs)"
+            ]
+          },
+          {
+            "overlay_id": "P5:OV16",
+            "kind": "SCALE",
+            "part_window_s": [
+              91.3,
+              95.5
+            ],
+            "film_window_s": [
+              575.54,
+              579.74
+            ],
+            "static_hold_s": 1.5,
+            "text": "135 years, 5 labs",
+            "state_labels": [
+              "135 years, 5 labs",
+              "1839 · Burned",
+              "1903 · Fell",
+              "1928 · Mould"
+            ]
+          }
+        ],
+        "mapping_note": "Incrementally built across Parts 01-05 WHEN stamps and chronologically unfurled in staged states P5:OV15 (87.75-91.20s) + P5:OV16 (91.30-95.50s), clearing before Explorer at 95.56s."
+      },
+      {
+        "marker_index": 54,
+        "part": "05",
+        "script_line": 132,
+        "kind": "SCALE",
+        "script_marker_text": "one hundred and thirty-five years of lab errors turned into everyday lifesavers and tools",
+        "mapped_overlays": [
+          {
+            "overlay_id": "P5:OV15",
+            "kind": "DATA",
+            "part_window_s": [
+              87.75,
+              91.2
+            ],
+            "film_window_s": [
+              571.99,
+              575.44
+            ],
+            "static_hold_s": 1.65,
+            "text": "1839 to 1974",
+            "state_labels": [
+              "1839 · Goodyear",
+              "1974: Fry (135 yrs)"
+            ]
+          },
+          {
+            "overlay_id": "P5:OV16",
+            "kind": "SCALE",
+            "part_window_s": [
+              91.3,
+              95.5
+            ],
+            "film_window_s": [
+              575.54,
+              579.74
+            ],
+            "static_hold_s": 1.5,
+            "text": "135 years, 5 labs",
+            "state_labels": [
+              "135 years, 5 labs",
+              "1839 · Burned",
+              "1903 · Fell",
+              "1928 · Mould"
+            ]
+          }
+        ],
+        "mapping_note": "135-year span endpoints (P5:OV15) + 5-lab recap ('135 years, 5 labs', P5:OV16 91.30-95.50s)."
+      },
+      {
+        "marker_index": 55,
+        "part": "05",
+        "script_line": 132,
+        "kind": "LABEL",
+        "script_marker_text": "1839 TO 1974 TIMELINE",
+        "mapped_overlays": [
+          {
+            "overlay_id": "P5:OV14",
+            "kind": "LABEL",
+            "part_window_s": [
+              84.95,
+              87.6
+            ],
+            "film_window_s": [
+              569.19,
+              571.84
+            ],
+            "static_hold_s": 1.95,
+            "text": "1839 TO 1974 TIMELINE",
+            "state_labels": [
+              "1839 TO 1974 TIMELINE"
+            ]
+          }
+        ],
+        "mapping_note": "4-word LABEL on spoken one hundred and thirty-five years"
+      }
+    ],
+    "additional_spoken_markers": [
+      {
+        "part": "01",
+        "kind": "WHEN",
+        "spoken_claim": "October 1958 (Sweden)",
+        "spoken_window_s": [
+          86.26,
+          87.8
+        ],
+        "overlays": [
+          "P1:OV15"
+        ],
+        "mapped_overlays": [
+          {
+            "overlay_id": "P1:OV15",
+            "kind": "WHEN",
+            "part_window_s": [
+              85.5,
+              88.1
+            ],
+            "film_window_s": [
+              85.5,
+              88.1
+            ],
+            "static_hold_s": 1.9,
+            "text": "Sweden, October 1958",
+            "state_labels": [
+              "Sweden, October 1958"
+            ]
+          }
+        ]
+      },
+      {
+        "part": "02",
+        "kind": "WHEN",
+        "spoken_claim": "1830s",
+        "spoken_window_s": [
+          0.28,
+          1.34
+        ],
+        "overlays": [
+          "P2:OV01"
+        ],
+        "mapped_overlays": [
+          {
+            "overlay_id": "P2:OV01",
+            "kind": "WHEN",
+            "part_window_s": [
+              0.15,
+              3.15
+            ],
+            "film_window_s": [
+              123.69,
+              126.69
+            ],
+            "static_hold_s": 2.3,
+            "text": "1830s",
+            "state_labels": [
+              "1830s"
+            ]
+          }
+        ]
+      },
+      {
+        "part": "03",
+        "kind": "WHEN",
+        "spoken_claim": "1911 (company founded)",
+        "spoken_window_s": [
+          73.52,
+          74.5
+        ],
+        "overlays": [
+          "P3:OV07"
+        ],
+        "mapped_overlays": [
+          {
+            "overlay_id": "P3:OV07",
+            "kind": "WHEN",
+            "part_window_s": [
+              72.2,
+              75.0
+            ],
+            "film_window_s": [
+              327.52,
+              330.32
+            ],
+            "static_hold_s": 2.1,
+            "text": "1911",
+            "state_labels": [
+              "1911"
+            ]
+          }
+        ]
+      },
+      {
+        "part": "03",
+        "kind": "WHEN",
+        "spoken_claim": "World War I era",
+        "spoken_window_s": [
+          83.36,
+          83.96
+        ],
+        "overlays": [
+          "P3:OV08"
+        ],
+        "mapped_overlays": [
+          {
+            "overlay_id": "P3:OV08",
+            "kind": "WHEN",
+            "part_window_s": [
+              81.8,
+              84.15
+            ],
+            "film_window_s": [
+              337.12,
+              339.47
+            ],
+            "static_hold_s": 1.65,
+            "text": "World War I",
+            "state_labels": [
+              "World War I"
+            ]
+          }
+        ]
+      },
+      {
+        "part": "04",
+        "kind": "WHEN",
+        "spoken_claim": "June 1929 (Fleming paper)",
+        "spoken_window_s": [
+          40.92,
+          42.8
+        ],
+        "overlays": [
+          "P4:OV04"
+        ],
+        "mapped_overlays": [
+          {
+            "overlay_id": "P4:OV04",
+            "kind": "WHEN",
+            "part_window_s": [
+              40.2,
+              43.2
+            ],
+            "film_window_s": [
+              398.34,
+              401.34
+            ],
+            "static_hold_s": 2.3,
+            "text": "June 1929",
+            "state_labels": [
+              "June 1929"
+            ]
+          }
+        ]
+      },
+      {
+        "part": "04",
+        "kind": "WHEN",
+        "spoken_claim": "August 1940 (The Lancet)",
+        "spoken_window_s": [
+          95.14,
+          96.6
+        ],
+        "overlays": [
+          "P4:OV14"
+        ],
+        "mapped_overlays": [
+          {
+            "overlay_id": "P4:OV14",
+            "kind": "WHEN",
+            "part_window_s": [
+              93.8,
+              96.8
+            ],
+            "film_window_s": [
+              451.94,
+              454.94
+            ],
+            "static_hold_s": 2.3,
+            "text": "Aug 1940: The Lancet",
+            "state_labels": [
+              "Aug 1940: The Lancet"
+            ]
+          }
+        ]
+      },
+      {
+        "part": "04",
+        "kind": "WHEN",
+        "spoken_claim": "1941 (Oxford human trials)",
+        "spoken_window_s": [
+          101.88,
+          103.16
+        ],
+        "overlays": [
+          "P4:OV15"
+        ],
+        "mapped_overlays": [
+          {
+            "overlay_id": "P4:OV15",
+            "kind": "WHEN",
+            "part_window_s": [
+              99.5,
+              103.2
+            ],
+            "film_window_s": [
+              457.64,
+              461.34
+            ],
+            "static_hold_s": 3.0,
+            "text": "Oxford, 1941",
+            "state_labels": [
+              "Oxford, 1941"
+            ]
+          }
+        ]
+      },
+      {
+        "part": "04",
+        "kind": "WHEN",
+        "spoken_claim": "1945 (Nobel Prize)",
+        "spoken_window_s": [
+          110.36,
+          111.66
+        ],
+        "overlays": [
+          "P4:OV16"
+        ],
+        "mapped_overlays": [
+          {
+            "overlay_id": "P4:OV16",
+            "kind": "WHEN",
+            "part_window_s": [
+              109.8,
+              112.9
+            ],
+            "film_window_s": [
+              467.94,
+              471.04
+            ],
+            "static_hold_s": 2.4,
+            "text": "1945 · Nobel Prize",
+            "state_labels": [
+              "1945 · Nobel Prize"
+            ]
+          }
+        ]
+      },
+      {
+        "part": "05",
+        "kind": "DATA",
+        "spoken_claim": "Round spheres vs flat permanent film mechanism",
+        "spoken_window_s": [
+          19.18,
+          23.12
+        ],
+        "overlays": [
+          "P5:OV04"
+        ],
+        "mapped_overlays": [
+          {
+            "overlay_id": "P5:OV04",
+            "kind": "DATA",
+            "part_window_s": [
+              19.1,
+              23.3
+            ],
+            "film_window_s": [
+              503.34,
+              507.54
+            ],
+            "static_hold_s": 1.6,
+            "text": "Spheres vs flat film",
+            "state_labels": [
+              "Round spheres: point contact",
+              "Not a flat film"
+            ]
+          }
+        ]
+      },
+      {
+        "part": "05",
+        "kind": "WHEN",
+        "spoken_claim": "1972 (Silver patent)",
+        "spoken_window_s": [
+          35.16,
+          36.34
+        ],
+        "overlays": [
+          "P5:OV05"
+        ],
+        "mapped_overlays": [
+          {
+            "overlay_id": "P5:OV05",
+            "kind": "WHEN",
+            "part_window_s": [
+              34.8,
+              37.6
+            ],
+            "film_window_s": [
+              519.04,
+              521.84
+            ],
+            "static_hold_s": 2.1,
+            "text": "1972",
+            "state_labels": [
+              "1972"
+            ]
+          }
+        ]
+      },
+      {
+        "part": "05",
+        "kind": "WHEN",
+        "spoken_claim": "1977 (Press 'n Peel store test)",
+        "spoken_window_s": [
+          58.94,
+          62.34
+        ],
+        "overlays": [
+          "P5:OV08"
+        ],
+        "mapped_overlays": [
+          {
+            "overlay_id": "P5:OV08",
+            "kind": "WHEN",
+            "part_window_s": [
+              58.6,
+              62.8
+            ],
+            "film_window_s": [
+              542.84,
+              547.04
+            ],
+            "static_hold_s": 3.1,
+            "text": "1977 Press 'n Peel",
+            "state_labels": [
+              "1977 Press 'n Peel"
+            ]
+          }
+        ]
+      },
+      {
+        "part": "05",
+        "kind": "WHEN",
+        "spoken_claim": "April 1980 (US launch)",
+        "spoken_window_s": [
+          78.44,
+          83.72
+        ],
+        "overlays": [
+          "P5:OV13"
+        ],
+        "mapped_overlays": [
+          {
+            "overlay_id": "P5:OV13",
+            "kind": "WHEN",
+            "part_window_s": [
+              78.3,
+              83.7
+            ],
+            "film_window_s": [
+              562.54,
+              567.94
+            ],
+            "static_hold_s": 2.5,
+            "text": "United States, April 1980",
+            "state_labels": [
+              "April 1980",
+              "1980: US launch"
+            ]
+          }
+        ]
+      },
+      {
+        "part": "05",
+        "kind": "WHEN",
+        "spoken_claim": "1945 (microwave handoff)",
+        "spoken_window_s": [
+          105.18,
+          106.48
+        ],
+        "overlays": [
+          "P5:OV17"
+        ],
+        "mapped_overlays": [
+          {
+            "overlay_id": "P5:OV17",
+            "kind": "WHEN",
+            "part_window_s": [
+              105.0,
+              108.4
+            ],
+            "film_window_s": [
+              589.24,
+              592.64
+            ],
+            "static_hold_s": 2.7,
+            "text": "1945",
+            "state_labels": [
+              "1945"
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

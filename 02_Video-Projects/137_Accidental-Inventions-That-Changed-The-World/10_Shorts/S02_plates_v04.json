@@ -1,0 +1,342 @@
+{
+  "short": "S02",
+  "title": "How Did Failed Glue Accidentally Invent Post-it Notes?",
+  "film": "137_Accidental-Inventions-That-Changed-The-World",
+  "version": "v04_j6243",
+  "written": "2026-12-17",
+  "task": "J6243: no-spend v04 Shorts board with 4.00s title-banner static hold (0.50s in/4.00s hold/0.50s out), preserving J6033 locks and 18.74/18.65s totals",
+  "supersedes": "PR #1189 S02_plates_v02.json and PR #1191 S02_plates_v03.json (kept unmerged)",
+  "generation_authorized": false,
+  "script": "10_Shorts/SHORTS_SCRIPTS_v03.md",
+  "script_sha256": "885e4b0658dbfd95a70c13f97033838b591585576f6bca86a0930ad793b1306d",
+  "vo_authority": "02_Voiceover/CHIEF_SHORTS_VO_PASS_J6033.md (Claude independent Chief PASS, 17 Dec 2026; atempo 1.03 fallback takes used at 1.00x edit speed)",
+  "vo_file": "02_Voiceover/J3739_shorts_v03/hos137_s02_scriptv03_t1_fallback.wav (NAS studio-live)",
+  "vo_wav_sha256": "d3151d85d408dd197c0e43187058735b48b5e0bad6c5a8798c09c125e747af5f",
+  "vo_words_file": "02_Voiceover/J3739_shorts_v03/hos137_s02_scriptv03_t1_fallback_words.json",
+  "vo_words_sha256": "cfaf919d070384004f67427e67e39409bca50086a338432b5a979ae3e56f9e0d",
+  "take_s": 18.25,
+  "loop_breath_s": 0.4,
+  "total_cut_s": 18.65,
+  "overlay_timeline": [
+    {
+      "id": "S02:OV01",
+      "kind": "CAPTION_F0",
+      "in_s": 0.0,
+      "out_s": 2.0,
+      "duration_s": 2.0,
+      "anim_in_s": 0.0,
+      "static_hold_s": 1.65,
+      "anim_out_s": 0.35,
+      "priority": "P0_frame0_caption",
+      "text": "Microscopic glue spheres PEEL CLEAN",
+      "word_anchor": "Frame 0 opening (0.00-2.00s, concrete fact line 1)",
+      "animation": "present_frame0_1.65s_hold_fade_out_0.35s",
+      "placement": "upper_centre_safe_9x16",
+      "spans_rows": [
+        "S02:R1"
+      ],
+      "crosses_cut": false,
+      "fact_rows": [
+        21
+      ]
+    },
+    {
+      "id": "S02:OV02",
+      "kind": "TITLE_BANNER",
+      "in_s": 9.0,
+      "out_s": 14.0,
+      "duration_s": 5.0,
+      "anim_in_s": 0.5,
+      "static_hold_s": 4.0,
+      "anim_out_s": 0.5,
+      "priority": "P2_long_title_banner_j6183",
+      "text": "Accidental Inventions: 5 Mistakes That Worked",
+      "word_anchor": "Locked Shorts house title banner window 9.00-14.00 s (never spoken; S02 has NO teach overlay per J6183/J6033)",
+      "animation": "soft_ink_0.50s_in_4.00s_hold_0.50s_out_house_title_banner",
+      "placement": "top_safe_band_9x16",
+      "spans_rows": [
+        "S02:R3",
+        "S02:R4"
+      ],
+      "crosses_cut": true,
+      "cross_cut_note": "Explicitly crosses the S02:R3 -> S02:R4 picture cut at 13.38 s (9.00-13.38 s over S02:R3, 13.38-14.00 s over S02:R4). J6243 Fix 4: animation updated to 0.50s in + 4.00s static hold + 0.50s out = 5.00s (preserving locked 9.00-14.00s window and wording).",
+      "fact_rows": [
+        21
+      ]
+    },
+    {
+      "id": "S02:OV03",
+      "kind": "R7_LOWER_THIRD",
+      "in_s": 14.0,
+      "out_s": 18.35,
+      "duration_s": 4.35,
+      "anim_in_s": 0.3,
+      "static_hold_s": 3.75,
+      "anim_out_s": 0.3,
+      "priority": "P2_r7_lower_third",
+      "text": "Full story on History of Science",
+      "word_anchor": "Locked R7 window 14.00 s -> total_cut_s (18.65) - 0.30 s = 18.35 s (exits as 0.30 s Frame-0 loop crossfade starts)",
+      "animation": "soft_fade_0.30s_in_3.75s_hold_0.30s_out",
+      "placement": "lower_third_safe_9x16",
+      "spans_rows": [
+        "S02:R4",
+        "S02:LOOP"
+      ],
+      "crosses_cut": true,
+      "cross_cut_note": "Runs 14.00-18.25 s over S02:R4 and 18.25-18.35 s over S02:R4's 0.10 s post-VO breath, exiting cleanly at 18.35 s before the 0.30 s Frame-0 loop dissolve (18.35-18.65 s).",
+      "fact_rows": [
+        23
+      ]
+    }
+  ],
+  "summary": {
+    "rows": 5,
+    "flow_omni_1_2_flash": 0,
+    "flow_veo_3_1_lite_lower_priority": 4,
+    "reuse_frame0": 1,
+    "start_stills_needed": 4,
+    "video_credits_try1_planned": 0,
+    "still_credits_try1_provisional_if_0cr": 0,
+    "video_credits_try1_standard_lite_ref": 20,
+    "overlays": 3
+  },
+  "plates": [
+    {
+      "id": "S02:R1",
+      "board_row": "S02:R1",
+      "row_origin": "v04_j6243",
+      "source_kind": "flow_veo_3_1_lite_lower_priority",
+      "model_justification": "Default Veo 3.1 Lite Lower Priority (sunlit desk vertical Frame-0 hero)",
+      "explorer": false,
+      "aspect": "9:16",
+      "vo_in_s": 0.0,
+      "vo_out_s": 3.16,
+      "hold_s": 3.16,
+      "spoken": "One failed glue invented Post-it Notes.",
+      "continuity_set": "Warm sunlit studio desk framed cleanly in full-bleed 9:16 vertical composition",
+      "camera_move": "Tight vertical macro push onto a bright canary-yellow paper square peeling cleanly off a book page",
+      "shot_description": "On a warm sunlit wooden desk, a crisp canary-yellow paper square peels smoothly off an open cream book page with zero tearing and sticks cleanly onto the facing page, tiny glassy spheres glinting delicately along its adhesive edge",
+      "prompt": "Premium 3D cartoon in HOS warm period palette. On a warm sunlit wooden desk, a crisp canary-yellow paper square peels smoothly off an open cream book page with zero tearing and sticks cleanly onto the facing page, tiny glassy spheres glinting delicately along its adhesive edge Continuity: Warm sunlit studio desk framed cleanly in full-bleed 9:16 vertical composition. Camera: Tight vertical macro push onto a bright canary-yellow paper square peeling cleanly off a book page. Warm cinematic lighting, stable illumination, zero flicker. No readable words, letters, dates, or numbers anywhere in frame. Silent picture. Continuous gentle motion through the final frame. No Explorer. No Orbit.",
+      "edit_notes": "Frame-0 hero 9:16 full-bleed plate; visible peel motion inside first 1.0 s; source [0.00-0.30s] reused for S02:LOOP crossfade; edit overlays CAPTION_F0 (0.00-2.00s)",
+      "active_overlays": [
+        "S02:OV01"
+      ],
+      "fact_notes_rows": [
+        21,
+        23
+      ],
+      "start_still_id": "STILL_S02_R1_9x16",
+      "references": [
+        {
+          "path": "00_Brand/Channel-Setup/style/shorts/hos_004_s01_how_small_cover_live_v06.jpg",
+          "role": "house_style_reference_9x16",
+          "exists": true,
+          "sha256": "4073a3b3c00ce8fbc75a823ee6a0f10b379c370118f67533601dbc38d6868e26"
+        }
+      ],
+      "model_label": "Veo 3.1 - Lite [Lower Priority]",
+      "resolution": "1080p (default planning tier; Standard Lite 5 cr is NOT automatic fallback)",
+      "clip_seconds": 8,
+      "video_credits_try1_planned": 0,
+      "video_credits_try1_standard_lite_ref": 5,
+      "video_price_status": "POLICY_0CR_ULTRA_20X (verify 0 cr Lower Priority display before commission; 5 cr Standard ref only)",
+      "still_required": true,
+      "still_model": "Flow Image Nano Banana 2.1",
+      "still_credits_try1_provisional_if_0cr": 0,
+      "still_credits_confirmed": false,
+      "still_price_status": "UNCONFIRMED_LIVE_UI_9X16 (16:9 observed 0 cr in J6234; verify 9:16 displayed price before commission)",
+      "generation_authorized": false
+    },
+    {
+      "id": "S02:R2",
+      "board_row": "S02:R2",
+      "row_origin": "v04_j6243",
+      "source_kind": "flow_veo_3_1_lite_lower_priority",
+      "model_justification": "Default Veo 3.1 Lite Lower Priority (9:16 microscopic spheres peeling from paper fibres)",
+      "explorer": false,
+      "aspect": "9:16",
+      "vo_in_s": 3.16,
+      "vo_out_s": 8.38,
+      "hold_s": 5.22,
+      "spoken": "Spencer Silver's microscopic spheres peeled cleanly away.",
+      "continuity_set": "Bright sunlit microscopic paper-fibre world, vertical 9:16 macro",
+      "camera_move": "Extreme vertical macro glide as translucent round elastic microspheres spring cleanly off paper fibres",
+      "shot_description": "At microscopic scale, smooth translucent glassy elastic polymer spheres resting along woven cream paper fibres lift gently apart without ripping a single fibre, keeping their round bouncy shape",
+      "prompt": "Premium 3D cartoon in HOS warm period palette. At microscopic scale, smooth translucent glassy elastic polymer spheres resting along woven cream paper fibres lift gently apart without ripping a single fibre, keeping their round bouncy shape Continuity: Bright sunlit microscopic paper-fibre world, vertical 9:16 macro. Camera: Extreme vertical macro glide as translucent round elastic microspheres spring cleanly off paper fibres. Warm cinematic lighting, stable illumination, zero flicker. No readable words, letters, dates, or numbers anywhere in frame. Silent picture. Continuous gentle motion through the final frame. No Explorer. No Orbit.",
+      "edit_notes": "No teach overlay in S02 (dropped per J6183/J6033 lock)",
+      "active_overlays": [],
+      "fact_notes_rows": [
+        21
+      ],
+      "start_still_id": "STILL_S02_R2_9x16",
+      "references": [
+        {
+          "path": "00_Brand/Channel-Setup/style/shorts/hos_004_s01_how_small_cover_live_v06.jpg",
+          "role": "house_style_reference_9x16",
+          "exists": true,
+          "sha256": "4073a3b3c00ce8fbc75a823ee6a0f10b379c370118f67533601dbc38d6868e26"
+        }
+      ],
+      "model_label": "Veo 3.1 - Lite [Lower Priority]",
+      "resolution": "1080p (default planning tier; Standard Lite 5 cr is NOT automatic fallback)",
+      "clip_seconds": 8,
+      "video_credits_try1_planned": 0,
+      "video_credits_try1_standard_lite_ref": 5,
+      "video_price_status": "POLICY_0CR_ULTRA_20X (verify 0 cr Lower Priority display before commission; 5 cr Standard ref only)",
+      "still_required": true,
+      "still_model": "Flow Image Nano Banana 2.1",
+      "still_credits_try1_provisional_if_0cr": 0,
+      "still_credits_confirmed": false,
+      "still_price_status": "UNCONFIRMED_LIVE_UI_9X16 (16:9 observed 0 cr in J6234; verify 9:16 displayed price before commission)",
+      "generation_authorized": false
+    },
+    {
+      "id": "S02:R3",
+      "board_row": "S02:R3",
+      "row_origin": "v04_j6243",
+      "source_kind": "flow_veo_3_1_lite_lower_priority",
+      "model_justification": "Default Veo 3.1 Lite Lower Priority (1974 church choir loft vertical medium close-up)",
+      "explorer": false,
+      "aspect": "9:16",
+      "vo_in_s": 8.38,
+      "vo_out_s": 13.38,
+      "hold_s": 5.0,
+      "spoken": "In seventy-four, Art Fry put the glue on choir bookmarks.",
+      "continuity_set": "1974 Minnesota sunlit wooden church choir loft, vertical 9:16 framing",
+      "camera_move": "Vertical medium push-in onto Art Fry pressing a coated yellow paper bookmark into his open hymnal",
+      "shot_description": "In a warm sunlit 1974 wooden church choir loft, engineer Art Fry presses a coated yellow paper bookmark strip cleanly onto a cream hymnal page; when he tilts the open hymnal upright, the bookmark stays firmly anchored",
+      "prompt": "Premium 3D cartoon in HOS warm period palette. In a warm sunlit 1974 wooden church choir loft, engineer Art Fry presses a coated yellow paper bookmark strip cleanly onto a cream hymnal page; when he tilts the open hymnal upright, the bookmark stays firmly anchored Continuity: 1974 Minnesota sunlit wooden church choir loft, vertical 9:16 framing. Camera: Vertical medium push-in onto Art Fry pressing a coated yellow paper bookmark into his open hymnal. Warm cinematic lighting, stable illumination, zero flicker. No readable words, letters, dates, or numbers anywhere in frame. Silent picture. Continuous gentle motion through the final frame. No Explorer. No Orbit.",
+      "edit_notes": "Edit opens 9.00-14.00s long-title banner (0.50s in / 4.00s hold / 0.50s out; explicitly crosses 13.38s cut into S02:R4)",
+      "active_overlays": [
+        "S02:OV02"
+      ],
+      "fact_notes_rows": [
+        22
+      ],
+      "start_still_id": "STILL_S02_R3_9x16",
+      "references": [
+        {
+          "path": "00_Brand/Channel-Setup/style/shorts/hos_004_s01_how_small_cover_live_v06.jpg",
+          "role": "house_style_reference_9x16",
+          "exists": true,
+          "sha256": "4073a3b3c00ce8fbc75a823ee6a0f10b379c370118f67533601dbc38d6868e26"
+        }
+      ],
+      "model_label": "Veo 3.1 - Lite [Lower Priority]",
+      "resolution": "1080p (default planning tier; Standard Lite 5 cr is NOT automatic fallback)",
+      "clip_seconds": 8,
+      "video_credits_try1_planned": 0,
+      "video_credits_try1_standard_lite_ref": 5,
+      "video_price_status": "POLICY_0CR_ULTRA_20X (verify 0 cr Lower Priority display before commission; 5 cr Standard ref only)",
+      "still_required": true,
+      "still_model": "Flow Image Nano Banana 2.1",
+      "still_credits_try1_provisional_if_0cr": 0,
+      "still_credits_confirmed": false,
+      "still_price_status": "UNCONFIRMED_LIVE_UI_9X16 (16:9 observed 0 cr in J6234; verify 9:16 displayed price before commission)",
+      "generation_authorized": false
+    },
+    {
+      "id": "S02:R4",
+      "board_row": "S02:R4",
+      "row_origin": "v04_j6243",
+      "source_kind": "flow_veo_3_1_lite_lower_priority",
+      "model_justification": "Default Veo 3.1 Lite Lower Priority (1980 launch store shelf vertical shot)",
+      "explorer": false,
+      "aspect": "9:16",
+      "vo_in_s": 13.38,
+      "vo_out_s": 18.25,
+      "hold_s": 4.87,
+      "spoken": "In 1980, the Notes launched nationwide, showing how",
+      "continuity_set": "April 1980 bright American stationery store shelf, vertical 9:16 framing",
+      "camera_move": "Smooth vertical tracking push toward bright canary-yellow note pads stacked on a wooden retail shelf",
+      "shot_description": "In a bright sunlit 1980 retail stationery aisle, tall glowing stacks of canary-yellow square note pads fill a wooden launch shelf as a shopper's hand reaches in and lifts a crisp pad smoothly off the stack",
+      "prompt": "Premium 3D cartoon in HOS warm period palette. In a bright sunlit 1980 retail stationery aisle, tall glowing stacks of canary-yellow square note pads fill a wooden launch shelf as a shopper's hand reaches in and lifts a crisp pad smoothly off the stack Continuity: April 1980 bright American stationery store shelf, vertical 9:16 framing. Camera: Smooth vertical tracking push toward bright canary-yellow note pads stacked on a wooden retail shelf. Warm cinematic lighting, stable illumination, zero flicker. No readable words, letters, dates, or numbers anywhere in frame. Silent picture. Continuous gentle motion through the final frame. No Explorer. No Orbit.",
+      "edit_notes": "1980 launch shelf per J6183 lock (no Boise offices); clean Flow prompt (no match-cut instruction); edit finishes title banner (13.38-14.00s), runs R7 lower-third (14.00-18.35s), and uses clip tail [4.87-5.27s] for S02:LOOP",
+      "active_overlays": [
+        "S02:OV02",
+        "S02:OV03"
+      ],
+      "fact_notes_rows": [
+        23
+      ],
+      "start_still_id": "STILL_S02_R4_9x16",
+      "references": [
+        {
+          "path": "00_Brand/Channel-Setup/style/shorts/hos_004_s01_how_small_cover_live_v06.jpg",
+          "role": "house_style_reference_9x16",
+          "exists": true,
+          "sha256": "4073a3b3c00ce8fbc75a823ee6a0f10b379c370118f67533601dbc38d6868e26"
+        }
+      ],
+      "model_label": "Veo 3.1 - Lite [Lower Priority]",
+      "resolution": "1080p (default planning tier; Standard Lite 5 cr is NOT automatic fallback)",
+      "clip_seconds": 8,
+      "video_credits_try1_planned": 0,
+      "video_credits_try1_standard_lite_ref": 5,
+      "video_price_status": "POLICY_0CR_ULTRA_20X (verify 0 cr Lower Priority display before commission; 5 cr Standard ref only)",
+      "still_required": true,
+      "still_model": "Flow Image Nano Banana 2.1",
+      "still_credits_try1_provisional_if_0cr": 0,
+      "still_credits_confirmed": false,
+      "still_price_status": "UNCONFIRMED_LIVE_UI_9X16 (16:9 observed 0 cr in J6234; verify 9:16 displayed price before commission)",
+      "generation_authorized": false
+    },
+    {
+      "id": "S02:LOOP",
+      "board_row": "S02:R1",
+      "row_origin": "v04_j6243",
+      "source_kind": "reuse_frame0",
+      "model_justification": "Edit-only 0.40 s loop breath reusing approved R4 clip tail and R1 Frame-0 lead-in (zero mint)",
+      "explorer": false,
+      "aspect": "9:16",
+      "vo_in_s": 18.25,
+      "vo_out_s": 18.65,
+      "hold_s": 0.4,
+      "spoken": "",
+      "shot_description": "Edit-only 0.40 s loop breath: 0.10 s post-VO hold on S02:R4 (18.25-18.35s, source [4.87-4.97s]) followed by 0.30 s crossfade (18.35-18.65s) from S02:R4 source [4.97-5.27s] into S02:R1 Frame-0 source [0.00-0.30s]",
+      "prompt": null,
+      "loop_edit_recipe": {
+        "post_vo_tail_cut_in_s": 18.25,
+        "post_vo_tail_cut_out_s": 18.35,
+        "post_vo_tail_source_row": "S02:R4",
+        "post_vo_tail_source_interval_s": [
+          4.87,
+          4.97
+        ],
+        "crossfade_cut_in_s": 18.35,
+        "crossfade_cut_out_s": 18.65,
+        "crossfade_duration_s": 0.3,
+        "crossfade_from_row": "S02:R4",
+        "crossfade_from_source_interval_s": [
+          4.97,
+          5.27
+        ],
+        "crossfade_to_row": "S02:R1",
+        "crossfade_to_source_interval_s": [
+          0.0,
+          0.3
+        ],
+        "continuous_motion_note": "Both source intervals are moving clips (zero freeze); crossfade 0.30 s obeys Shorts house rules <= 0.3 s. Eventual moving join still requires visual motion QA."
+      },
+      "edit_notes": "Zero new generation. R7 lower-third exits at 18.35 s cleanly before the 0.30 s Frame-0 crossfade.",
+      "active_overlays": [
+        "S02:OV03"
+      ],
+      "fact_notes_rows": [],
+      "start_still_id": null,
+      "references": [],
+      "model_label": "Edit / Code (no Flow generation)",
+      "resolution": "1080p / 9:16 edit native",
+      "clip_seconds": 0,
+      "video_credits_try1_planned": 0,
+      "video_credits_try1_standard_lite_ref": 0,
+      "video_price_status": "VERIFIED_0CR_EDIT_LOCAL",
+      "still_required": false,
+      "still_model": null,
+      "still_credits_try1_provisional_if_0cr": 0,
+      "still_credits_confirmed": true,
+      "still_price_status": "NOT_APPLICABLE_0CR",
+      "generation_authorized": false
+    }
+  ]
+}

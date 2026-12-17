@@ -62,8 +62,9 @@
     "picture": {
       "state": "todo",
       "due": "2027-01-05",
-      "owner": "Cursor",
-      "waiting": "£0 PICTURE_PLAN_v01.json + parts 01-05 Flow prompt boards pre-built (J3734); re-time to VO & price-pass after Chief VO PASS"
+      "owner": "Chief",
+      "since": "2026-12-17",
+      "waiting": "independent Chief readiness review of no-spend v04 picture plan, overlay timeline, asset/cost manifest, and timing audit (J6243; resolves all 5 J6242 fixes on PR #1191; generation_authorized=false; PR #1136 long-VO rerun resolves separately through J6032)"
     },
     "edit": {
       "state": "todo",
@@ -91,5 +92,5 @@
     }
   },
   "claims": [],
-  "next": "Picture: re-time PICTURE_PLAN_v01 to the passed long VO (J6027/J6032) and the two Shorts takes, price it, then build. Thumbnails render from THUMBNAIL_BRIEF_v01. Air Thu 21 Jan 2027."
+  "next": "Independent Chief readiness review of HOS 137 picture plan v04 (J6243: P1 pulse/pause & P4 mouse-proof timing fixed, 100% 55/55 locked marker map + World War I era, explicit Post-it & 1839-1974 incremental timelines, Shorts 0.50s/4.00s/0.50s title animation, unified static-hold & derived-count audit; cap 0 cr). PR #1136 resolves separately via J6032. Air Thu 21 Jan 2027."
 }
