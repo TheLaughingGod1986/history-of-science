@@ -1,0 +1,65 @@
+{
+  "note": "Deterministic main() decision-path probe; media measurements and ASR mocked. No audio perception or claim about real takes.",
+  "cases": [
+    {
+      "case": "wrong year",
+      "script": "In nineteen twenty-eight he returned",
+      "heard": "In 1929 he returned",
+      "exit": 0,
+      "verdict": "PASS",
+      "fails": [],
+      "warns": [
+        "pace 120 wpm (< 145); expect a long film \u2014 see STUDIO_PLAYBOOK.md \u00a74 speed",
+        "replace at ~0:00.20: script 'in 1928 he returned' / heard 'in 1929 he returned' \u2014 sounds alike (likely the transcriber); listen"
+      ]
+    },
+    {
+      "case": "missing thousand",
+      "script": "two hundred thousand dollars in debt",
+      "heard": "two hundred dollars in debt",
+      "exit": 1,
+      "verdict": "FAIL",
+      "fails": [
+        "replace at ~0:00.00: script '200000 dollars in debt' / heard '200 dollars in debt' \u2014 listen, then regenerate that sentence alone if real"
+      ],
+      "warns": [
+        "pace 120 wpm (< 145); expect a long film \u2014 see STUDIO_PLAYBOOK.md \u00a74 speed"
+      ]
+    },
+    {
+      "case": "wrong day",
+      "script": "On the twenty-fifth of May he returned",
+      "heard": "On the twenty-fourth of May he returned",
+      "exit": 0,
+      "verdict": "PASS",
+      "fails": [],
+      "warns": [
+        "replace at ~0:00.40: script 'on the 25th of may he' / heard 'on the 24th of may he' \u2014 sounds alike (likely the transcriber); listen"
+      ]
+    },
+    {
+      "case": "correct year",
+      "script": "In nineteen twenty-eight he returned",
+      "heard": "In 1928 he returned",
+      "exit": 0,
+      "verdict": "PASS",
+      "fails": [],
+      "warns": [
+        "pace 120 wpm (< 145); expect a long film \u2014 see STUDIO_PLAYBOOK.md \u00a74 speed"
+      ]
+    },
+    {
+      "case": "missing eight",
+      "script": "one point eight milliseconds elapsed",
+      "heard": "one point milliseconds elapsed",
+      "exit": 1,
+      "verdict": "FAIL",
+      "fails": [
+        "delete at ~0:00.40: script '1 point 8 milliseconds elapsed' / heard '1 point milliseconds elapsed' \u2014 listen, then regenerate that sentence alone if real"
+      ],
+      "warns": [
+        "pace 100 wpm (< 145); expect a long film \u2014 see STUDIO_PLAYBOOK.md \u00a74 speed"
+      ]
+    }
+  ]
+}
