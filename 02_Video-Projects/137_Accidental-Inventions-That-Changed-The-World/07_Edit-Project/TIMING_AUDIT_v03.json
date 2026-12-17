@@ -1,0 +1,821 @@
+{
+  "film": "137",
+  "version": "v03_j6235",
+  "checked_at": "2026-12-17",
+  "verdict": "PASS",
+  "error_count": 0,
+  "errors": [],
+  "checks": {
+    "all_7_audio_wav_sha256_recorded": true,
+    "all_7_word_json_sha256_verified": true,
+    "in_word_cuts_5ms_tolerance": 0,
+    "long_holds_outside_4_6s": 0,
+    "final_part_holds_over_5_40s": 0,
+    "max_first_shot_drift_s": 1.27,
+    "rows_with_drift_over_2s": [],
+    "rows_with_drift_over_1s": [
+      "P3:03a"
+    ],
+    "seven_v02_drift_rows_resolved": [
+      {
+        "board_row": "P3:03",
+        "v03_first_row_id": "P3:03.1",
+        "v02_drift_s": 3.31,
+        "v03_drift_s": 0.1,
+        "v03_vo_window_s": [
+          12.48,
+          17.78
+        ],
+        "anchor_s": 12.38,
+        "spoken": "Imagine hearing glass crash beside your boots and bracing for razor shards.",
+        "resolved": true
+      },
+      {
+        "board_row": "P3:03d",
+        "v03_first_row_id": "P3:03d.1",
+        "v02_drift_s": 2.23,
+        "v03_drift_s": -0.38,
+        "v03_vo_window_s": [
+          43.48,
+          47.5
+        ],
+        "anchor_s": 43.86,
+        "spoken": "He labeled the cracked flask and set it on a shelf,",
+        "resolved": true
+      },
+      {
+        "board_row": "P3:04a",
+        "v03_first_row_id": "P3:04a",
+        "v02_drift_s": 2.17,
+        "v03_drift_s": 0.35,
+        "v03_vo_window_s": [
+          68.51,
+          74.51
+        ],
+        "anchor_s": 68.16,
+        "spoken": "He filed his French patent in August 1909 and founded his company in 1911.",
+        "resolved": true
+      },
+      {
+        "board_row": "P4:02b",
+        "v03_first_row_id": "P4:02b",
+        "v02_drift_s": 2.48,
+        "v03_drift_s": 0.35,
+        "v03_vo_window_s": [
+          23.54,
+          29.54
+        ],
+        "anchor_s": 23.19,
+        "spoken": "Around the mold stretched a clear halo where every nearby bacterium had dissolved.",
+        "resolved": true
+      },
+      {
+        "board_row": "P4:04d",
+        "v03_first_row_id": "P4:04d.1",
+        "v02_drift_s": 2.03,
+        "v03_drift_s": 0.17,
+        "v03_vo_window_s": [
+          93.0,
+          97.1
+        ],
+        "anchor_s": 92.83,
+        "spoken": "Published in The Lancet in August 1940,",
+        "resolved": true
+      },
+      {
+        "board_row": "P5:03c",
+        "v03_first_row_id": "P5:03c",
+        "v02_drift_s": 2.38,
+        "v03_drift_s": 0.0,
+        "v03_vo_window_s": [
+          70.98,
+          76.84
+        ],
+        "anchor_s": 70.98,
+        "spoken": "Ninety percent of testers, nine out of every ten offices said they would",
+        "resolved": true
+      },
+      {
+        "board_row": "P5:05a",
+        "v03_first_row_id": "P5:05a.1",
+        "v02_drift_s": 2.29,
+        "v03_drift_s": -0.22,
+        "v03_vo_window_s": [
+          104.16,
+          108.23
+        ],
+        "anchor_s": 104.38,
+        "spoken": "And in nineteen forty-five, another engineer standing",
+        "resolved": true
+      }
+    ],
+    "long_overlay_overlaps": 0,
+    "long_static_overlays_over_4s": 0,
+    "named_persons_who_cards": "13/13",
+    "unique_generation_prompts": "132/132",
+    "forbidden_prompt_pattern_hits": 0,
+    "shorts_s01_total_cut_s": 18.74,
+    "shorts_s02_total_cut_s": 18.65,
+    "shorts_s01_overlay_window_s": [
+      6.32,
+      8.59
+    ],
+    "generation_authorized_anywhere": false,
+    "full_long_runtime_s": 605.38
+  },
+  "all_first_shot_alignments": [
+    {
+      "part": "01",
+      "row_id": "P1:01",
+      "board_row": "P1:01",
+      "vo_in_s": 0.0,
+      "vo_out_s": 5.92,
+      "anchor_s": 0.0,
+      "drift_s": 0.0,
+      "spoken": "How did five laboratory mistakes survive the rubbish bin and remake the modern world?",
+      "shot_description": "An engineer's fingers push one oversized colour-banded resistor into a brass-and-bakelite transistor circuit beside a period oscilloscope; a crisp golden heartbeat pulse spikes cleanly across the curved glass screen"
+    },
+    {
+      "part": "01",
+      "row_id": "P1:02.1",
+      "board_row": "P1:02",
+      "vo_in_s": 5.92,
+      "vo_out_s": 10.48,
+      "anchor_s": 6.04,
+      "drift_s": -0.12,
+      "spoken": "Not by blind luck. Each time an experiment went wrong,",
+      "shot_description": "The golden heartbeat trace pulses steadily on the period oscilloscope behind the wired breadboard while the engineer's pen pauses above an open cream notebook beside the oversized resistor"
+    },
+    {
+      "part": "01",
+      "row_id": "P1:03.1",
+      "board_row": "P1:03",
+      "vo_in_s": 15.11,
+      "vo_out_s": 19.82,
+      "anchor_s": 15.11,
+      "drift_s": 0.0,
+      "spoken": "From a beating heart to shatterproof glass and life-saving mold,",
+      "shot_description": "A softly pulsing brass circuit and colour-banded resistor sit beside a steaming cast-iron stove top and a spiderwebbed round glass flask holding its curved silhouette intact"
+    },
+    {
+      "part": "01",
+      "row_id": "P1:04a.1",
+      "board_row": "P1:04a",
+      "vo_in_s": 23.88,
+      "vo_out_s": 27.92,
+      "anchor_s": 24.24,
+      "drift_s": -0.36,
+      "spoken": "In 1956, electrical engineer Wilson",
+      "shot_description": "Electrical engineer Wilson Greatbatch in neat 1950s shirtsleeves and bow tie leans over a tidy timber electronics bench, assembling a compact brass-and-bakelite oscillator beside a stethoscope and period microphone"
+    },
+    {
+      "part": "01",
+      "row_id": "P1:04b.1",
+      "board_row": "P1:04b",
+      "vo_in_s": 31.96,
+      "vo_out_s": 37.45,
+      "anchor_s": 31.66,
+      "drift_s": 0.3,
+      "spoken": "Reaching into his parts box, he accidentally grabbed a one megaohm resistor instead of a ten",
+      "shot_description": "Greatbatch's fingers reach casually into a cluttered wooden tray of tiny colour-banded resistors without looking closely and lift out a conspicuously oversized banded resistor"
+    },
+    {
+      "part": "01",
+      "row_id": "P1:04c.1",
+      "board_row": "P1:04c",
+      "vo_in_s": 41.89,
+      "vo_out_s": 45.92,
+      "anchor_s": 41.89,
+      "drift_s": 0.0,
+      "spoken": "What would you expect to hear when you wire a circuit a hundred times off?",
+      "shot_description": "The engineer's thumb hovers over a heavy black bakelite power toggle on the freshly wired circuit board; the dark curved screen of the unpowered oscilloscope waits quietly behind it"
+    },
+    {
+      "part": "01",
+      "row_id": "P1:04.1",
+      "board_row": "P1:04",
+      "vo_in_s": 49.92,
+      "vo_out_s": 55.62,
+      "anchor_s": 49.8,
+      "drift_s": 0.12,
+      "spoken": "Instead, Greatbatch's circuit suddenly pulsed for one point eight milliseconds,",
+      "shot_description": "The dark oscilloscope glass suddenly comes alive as a razor-sharp golden light spike flashes upward briefly, then drops to a clean glowing flat baseline across the screen"
+    },
+    {
+      "part": "01",
+      "row_id": "P1:04d",
+      "board_row": "P1:04d",
+      "vo_in_s": 64.47,
+      "vo_out_s": 68.48,
+      "anchor_s": 64.47,
+      "drift_s": 0.0,
+      "spoken": "It matched the exact rhythm of a human heart.",
+      "shot_description": "Beside the glowing golden oscilloscope pulse on the workbench, a warm translucent stylised 3D cartoon anatomical heart floats gently in soft amber light, contracting in exact time with each spike"
+    },
+    {
+      "part": "01",
+      "row_id": "P1:05a",
+      "board_row": "P1:05a",
+      "vo_in_s": 68.48,
+      "vo_out_s": 74.23,
+      "anchor_s": 68.24,
+      "drift_s": 0.24,
+      "spoken": "Before then, external pacemakers were the size of a television set and painful to use.",
+      "shot_description": "A bulky, heavy 1950s mains-powered external pacemaker cabinet the size of an old television set rolls down a quiet hospital corridor on a metal trolley, trailing thick coiled power cables"
+    },
+    {
+      "part": "01",
+      "row_id": "P1:05",
+      "board_row": "P1:05",
+      "vo_in_s": 74.23,
+      "vo_out_s": 79.55,
+      "anchor_s": 74.23,
+      "drift_s": 0.0,
+      "spoken": "Greatbatch teamed up with Buffalo surgeons William Chardack and Andrew Gage.",
+      "shot_description": "Surgeons William Chardack and Andrew Gage and engineer Wilson Greatbatch — all wearing neat bow ties under white lab coats — lean together over a compact palm-sized epoxy-sealed transistor pacemaker beside a steady glowing heartbeat trace"
+    },
+    {
+      "part": "01",
+      "row_id": "P1:05b",
+      "board_row": "P1:05b",
+      "vo_in_s": 79.55,
+      "vo_out_s": 85.06,
+      "anchor_s": 79.55,
+      "drift_s": 0.0,
+      "spoken": "In May 1958, their tiny prototype controlled a dog's heartbeat.",
+      "shot_description": "On a warm padded laboratory table a calm dog sleeps peacefully under a soft folded wool blanket while a compact two-cubic-inch epoxy-sealed prototype rests on a steel tray beside a steady warm monitor"
+    },
+    {
+      "part": "01",
+      "row_id": "P1:06.1",
+      "board_row": "P1:06",
+      "vo_in_s": 85.06,
+      "vo_out_s": 89.73,
+      "anchor_s": 85.06,
+      "drift_s": 0.0,
+      "spoken": "Then, in October 1958, Swedish pioneers Rune",
+      "shot_description": "In a bright 1958 Swedish operating theatre, medical engineer Rune Elmqvist and cardiac surgeon Åke Senning stand beside a draped surgical table examining a small round flat rechargeable pacemaker disc"
+    },
+    {
+      "part": "01",
+      "row_id": "P1:06a.1",
+      "board_row": "P1:06a",
+      "vo_in_s": 98.7,
+      "vo_out_s": 102.81,
+      "anchor_s": 98.61,
+      "drift_s": 0.09,
+      "spoken": "However, in June 1960, Chardack and Gage",
+      "shot_description": "In a warm 1960 Buffalo operating theatre, a gloved surgical palm cradles Greatbatch's compact two-cubic-inch rounded epoxy-sealed pacemaker with tiny silver mercury-zinc cells glinting cleanly inside the translucent casing"
+    },
+    {
+      "part": "01",
+      "row_id": "P1:06b",
+      "board_row": "P1:06b",
+      "vo_in_s": 116.21,
+      "vo_out_s": 121.44,
+      "anchor_s": 116.21,
+      "drift_s": 0.0,
+      "spoken": "But what if an accident arrives only after five years of failure and ruin?",
+      "shot_description": "A sagging natural rubber coat hangs limply on a wooden peg beside cracked stiff boots, an empty leather coin purse, and tied twine bundles on a bare 1830s workshop shelf"
+    },
+    {
+      "part": "02",
+      "row_id": "P2:01a",
+      "board_row": "P2:01a",
+      "vo_in_s": 0.0,
+      "vo_out_s": 5.98,
+      "anchor_s": 0.0,
+      "drift_s": 0.0,
+      "spoken": "In the 1830s, natural India rubber seemed miraculous until the weather changed.",
+      "shot_description": "Behind paned glass in an 1830s New England shopfront, gleaming freshly made India-rubber coats, boots, and hats stand neatly on wooden forms as curious townsfolk stroll past"
+    },
+    {
+      "part": "02",
+      "row_id": "P2:01b",
+      "board_row": "P2:01b",
+      "vo_in_s": 5.98,
+      "vo_out_s": 9.98,
+      "anchor_s": 6.28,
+      "drift_s": -0.3,
+      "spoken": "In summer heat, coats melted into sticky syrup.",
+      "shot_description": "In shimmering summer heat beside a sun-drenched window, a hanging India-rubber coat softens, stretches limply, and drips thick sticky amber syrup onto the floorboards"
+    },
+    {
+      "part": "02",
+      "row_id": "P2:01c",
+      "board_row": "P2:01c",
+      "vo_in_s": 9.98,
+      "vo_out_s": 14.06,
+      "anchor_s": 9.98,
+      "drift_s": 0.0,
+      "spoken": "In winter frost, they froze brittle and cracked.",
+      "shot_description": "On a snow-dusted wooden porch in icy winter frost, a rigid frozen India-rubber coat snaps sharply with clean brittle cracks like hard toffee when a gloved hand bends its sleeve"
+    },
+    {
+      "part": "02",
+      "row_id": "P2:02",
+      "board_row": "P2:02",
+      "vo_in_s": 14.06,
+      "vo_out_s": 19.84,
+      "anchor_s": 14.06,
+      "drift_s": 0.0,
+      "spoken": "Self-taught inventor Charles Goodyear became obsessed with curing that flaw.",
+      "shot_description": "Self-taught inventor Charles Goodyear in a worn wool waistcoat leans intently over a cluttered timber table lined with glass jars of pale yellow sulfur and white lead powder beside a glowing cast-iron stove, kneading sticky strips of natural India rubber"
+    },
+    {
+      "part": "02",
+      "row_id": "P2:02a.1",
+      "board_row": "P2:02a",
+      "vo_in_s": 19.84,
+      "vo_out_s": 25.8,
+      "anchor_s": 19.84,
+      "drift_s": 0.0,
+      "spoken": "For five exhausting years, he tested nitric acid, sulfur, and white lead,",
+      "shot_description": "Goodyear's tired powder-dusted hands pour clear acid drops from a glass stopper bottle and knead pale yellow sulfur and white lead powder into stubborn grey rubber lumps across a cluttered table"
+    },
+    {
+      "part": "02",
+      "row_id": "P2:02b.1",
+      "board_row": "P2:02b",
+      "vo_in_s": 30.67,
+      "vo_out_s": 35.26,
+      "anchor_s": 30.67,
+      "drift_s": 0.0,
+      "spoken": "So when the famous spill struck in early 1839",
+      "shot_description": "In crisp early-1839 winter snow, a modest clapboard timber workshop in Woburn puffs steady white woodsmoke from its brick chimney while warm stove light glows softly inside its frosted panes"
+    },
+    {
+      "part": "02",
+      "row_id": "P2:03a",
+      "board_row": "P2:03a",
+      "vo_in_s": 40.51,
+      "vo_out_s": 46.38,
+      "anchor_s": 40.51,
+      "drift_s": 0.0,
+      "spoken": "Rubber blended with sulfur and white lead accidentally touched a hot stove.",
+      "shot_description": "A pale ribbon of natural rubber dusted with yellow sulfur and white lead slips accidentally from Goodyear's fingertips and lands directly on the hot iron stove top, curling thin wisps of white smoke"
+    },
+    {
+      "part": "02",
+      "row_id": "P2:03b.1",
+      "board_row": "P2:03b",
+      "vo_in_s": 46.38,
+      "vo_out_s": 50.52,
+      "anchor_s": 46.38,
+      "drift_s": 0.0,
+      "spoken": "Instead of melting, its edges charred like leather,",
+      "shot_description": "Instead of pooling into runny liquid on the glowing stove lid, the rubber ribbon's outer rim chars cleanly into tough dark brown leather while its centre stays dry and intact as iron tongs lift it"
+    },
+    {
+      "part": "02",
+      "row_id": "P2:04.1",
+      "board_row": "P2:04",
+      "vo_in_s": 55.46,
+      "vo_out_s": 60.02,
+      "anchor_s": 55.46,
+      "drift_s": 0.0,
+      "spoken": "Why did nobody else discover vulcanization first?",
+      "shot_description": "Beside the frosted workshop window in Woburn, the young Explorer in messy wavy brown hair, round thin gold glasses, teal long coat, gold atom pin, tan waistcoat, and brown bow tie gently stretches a cool vulcanised rubber strip between two gloved fingers"
+    },
+    {
+      "part": "02",
+      "row_id": "P2:04a",
+      "board_row": "P2:04a",
+      "vo_in_s": 65.32,
+      "vo_out_s": 71.32,
+      "anchor_s": 65.29,
+      "drift_s": 0.03,
+      "spoken": "Years of failed experiments had trained Goodyear to recognize the proof immediately.",
+      "shot_description": "Goodyear lifts the charred, flexible rubber scrap up to the frosted window light, eyes widening in sudden recognition beside an open thick leather-bound notebook filled with inked sketch rows"
+    },
+    {
+      "part": "02",
+      "row_id": "P2:03.1",
+      "board_row": "P2:03",
+      "vo_in_s": 71.32,
+      "vo_out_s": 76.12,
+      "anchor_s": 71.39,
+      "drift_s": -0.07,
+      "spoken": "Then came five more years of testing to dial in the cure,",
+      "shot_description": "Across a long pine workbench, Goodyear lines up neat trays of sulfur-blended rubber strips of varying thicknesses beside a warm red-brick curing oven, refining his formula over five patient years"
+    },
+    {
+      "part": "02",
+      "row_id": "P2:05.1",
+      "board_row": "P2:05",
+      "vo_in_s": 100.87,
+      "vo_out_s": 105.16,
+      "anchor_s": 100.87,
+      "drift_s": 0.0,
+      "spoken": "Yet endless patent lawsuits drained him dry.",
+      "shot_description": "Tall messy stacks of cream parchment court bundles crowd an inventor's wooden desk while empty brass balance scales tip unevenly beside a worn inkwell and quill"
+    },
+    {
+      "part": "02",
+      "row_id": "P2:05a.1",
+      "board_row": "P2:05a",
+      "vo_in_s": 118.75,
+      "vo_out_s": 124.51,
+      "anchor_s": 118.75,
+      "drift_s": 0.0,
+      "spoken": "Goodyear found his answer on a stove. 64 years later in",
+      "shot_description": "In the quiet empty Woburn workshop, the cast-iron stove cools to soft charcoal grey while a single cured rubber strip rests on the bench beside a warm sunlit doorway opening ahead"
+    },
+    {
+      "part": "03",
+      "row_id": "P3:02.1",
+      "board_row": "P3:02",
+      "vo_in_s": 0.0,
+      "vo_out_s": 4.4,
+      "anchor_s": 0.0,
+      "drift_s": 0.0,
+      "spoken": "In 1903, French chemist and painter Édouard",
+      "shot_description": "In a bright sunlit 1903 Paris studio-laboratory blending an artist's easel and glass chemistry shelves, French chemist and painter Édouard Bénédictus pauses at the foot of a tall wooden ladder"
+    },
+    {
+      "part": "03",
+      "row_id": "P3:03.1",
+      "board_row": "P3:03",
+      "vo_in_s": 12.48,
+      "vo_out_s": 17.78,
+      "anchor_s": 12.38,
+      "drift_s": 0.1,
+      "spoken": "Imagine hearing glass crash beside your boots and bracing for razor shards.",
+      "shot_description": "The round clear glass flask strikes the pale stone flagstones beside leather boots; a luminous branching spiderweb of silver cracks races instantly across the glass surface without a single flying shard"
+    },
+    {
+      "part": "03",
+      "row_id": "P3:03a",
+      "board_row": "P3:03a",
+      "vo_in_s": 21.88,
+      "vo_out_s": 27.86,
+      "anchor_s": 20.61,
+      "drift_s": 1.27,
+      "spoken": "fractured into a dense spiderweb, yet every piece stayed glued neatly in place.",
+      "shot_description": "Bénédictus's hand gently lifts the spiderwebbed round glass flask into bright window light and turns it slowly; hundreds of tiny fractured facets glint brightly while every single piece stays bonded cleanly in place"
+    },
+    {
+      "part": "03",
+      "row_id": "P3:03b.1",
+      "board_row": "P3:03b",
+      "vo_in_s": 27.86,
+      "vo_out_s": 32.2,
+      "anchor_s": 28.02,
+      "drift_s": -0.16,
+      "spoken": "Checking his notes, Benedictus solved the mystery.",
+      "shot_description": "At his sunlit wooden desk, Bénédictus turns the crisp cream pages of a thick leather-bound chemistry notebook with his finger while the intact spiderwebbed flask rests quietly beside his inkwell"
+    },
+    {
+      "part": "03",
+      "row_id": "P3:03c",
+      "board_row": "P3:03c",
+      "vo_in_s": 37.57,
+      "vo_out_s": 43.48,
+      "anchor_s": 37.57,
+      "drift_s": 0.0,
+      "spoken": "Its solvent had evaporated, leaving an invisible plastic skin clinging inside the glass.",
+      "shot_description": "Inside the fractured round glass wall, a thin translucent clear plastic membrane clings seamlessly across the inner glass cracks, catching a delicate warm sheen of sunlight as it binds every shard tight"
+    },
+    {
+      "part": "03",
+      "row_id": "P3:03d.1",
+      "board_row": "P3:03d",
+      "vo_in_s": 43.48,
+      "vo_out_s": 47.5,
+      "anchor_s": 43.86,
+      "drift_s": -0.38,
+      "spoken": "He labeled the cracked flask and set it on a shelf,",
+      "shot_description": "Bénédictus ties a small unlettered cream paper tag with twine around the cracked flask's neck and sets it carefully onto an upper wooden laboratory shelf"
+    },
+    {
+      "part": "03",
+      "row_id": "P3:03e.1",
+      "board_row": "P3:03e",
+      "vo_in_s": 51.5,
+      "vo_out_s": 56.73,
+      "anchor_s": 50.66,
+      "drift_s": 0.84,
+      "spoken": "in 1909, after reading about motorists grievously cut by shattering",
+      "shot_description": "On a 1909 Parisian cobbled boulevard, an early open-top vintage motorcar brakes sharply beside a kerb; its flat front glass windscreen snaps into jagged loose shards tumbling onto the bonnet, with no people injured on screen"
+    },
+    {
+      "part": "03",
+      "row_id": "P3:04",
+      "board_row": "P3:04",
+      "vo_in_s": 62.56,
+      "vo_out_s": 68.51,
+      "anchor_s": 61.8,
+      "drift_s": 0.76,
+      "spoken": "a celluloid sheet between two glass panes, naming the sandwich triplex.",
+      "shot_description": "On a sunlit 1909 Paris drafting bench, Bénédictus sandwiches a thin translucent celluloid sheet cleanly between two flat clear glass panes and lowers a warm cast-iron screw press down onto the three-layer glass sandwich"
+    },
+    {
+      "part": "03",
+      "row_id": "P3:04a",
+      "board_row": "P3:04a",
+      "vo_in_s": 68.51,
+      "vo_out_s": 74.51,
+      "anchor_s": 68.16,
+      "drift_s": 0.35,
+      "spoken": "He filed his French patent in August 1909 and founded his company in 1911.",
+      "shot_description": "A heavy brass stamp presses neatly onto a ribbon-tied cream French patent dossier on a polished desk, then the view glides into a bright 1911 Parisian glass workshop filled with neat racks of clear laminated panes"
+    },
+    {
+      "part": "03",
+      "row_id": "P3:04b.1",
+      "board_row": "P3:04b",
+      "vo_in_s": 74.51,
+      "vo_out_s": 79.56,
+      "anchor_s": 74.93,
+      "drift_s": -0.42,
+      "spoken": "Because early glass was costly, car makers hesitated,",
+      "shot_description": "In an early-1910s motor workshop, a craftsman holding a heavy laminated glass pane beside an open brass-radiator car frame pauses while a sceptical coachbuilder points at a tall stack of coins"
+    },
+    {
+      "part": "03",
+      "row_id": "P3:04c.1",
+      "board_row": "P3:04c",
+      "vo_in_s": 88.22,
+      "vo_out_s": 92.27,
+      "anchor_s": 88.59,
+      "drift_s": -0.37,
+      "spoken": "Three accidents, three breakthroughs. Case",
+      "shot_description": "On a sunlit wooden showcase table, the oversized colour-banded resistor, the dark leather-tough vulcanised rubber strip, and the spiderwebbed round glass flask rest side by side in golden light"
+    },
+    {
+      "part": "04",
+      "row_id": "P4:02.1",
+      "board_row": "P4:02",
+      "vo_in_s": 0.0,
+      "vo_out_s": 6.0,
+      "anchor_s": 0.0,
+      "drift_s": 0.0,
+      "spoken": "On the 3rd of September 1928, Scottish bacteriologist Alexander Fleming",
+      "shot_description": "Sunbeams pour through a tall open basement window at St Mary's Hospital in London as Scottish bacteriologist Alexander Fleming in tweed jacket and bow tie steps into his untidy laboratory lined with stacked glass dishes"
+    },
+    {
+      "part": "04",
+      "row_id": "P4:02a.1",
+      "board_row": "P4:02a",
+      "vo_in_s": 11.92,
+      "vo_out_s": 17.74,
+      "anchor_s": 12.09,
+      "drift_s": -0.17,
+      "spoken": "Sorting culture plates of Staphylococcus bacteria, he spotted one open",
+      "shot_description": "Fleming's hands lift clear glass culture plates one by one from a tall wooden tray, checking pale amber agar discs speckled with tiny faceless golden bacterial dots before setting them toward a wash basin"
+    },
+    {
+      "part": "04",
+      "row_id": "P4:02b",
+      "board_row": "P4:02b",
+      "vo_in_s": 23.54,
+      "vo_out_s": 29.54,
+      "anchor_s": 23.19,
+      "drift_s": 0.35,
+      "spoken": "Around the mold stretched a clear halo where every nearby bacterium had dissolved.",
+      "shot_description": "Around the soft fuzzy blue-green mould colony on the amber agar surface, a crystal-clear transparent circular halo expands gently as nearby tiny faceless golden bacterial spheres fade cleanly away"
+    },
+    {
+      "part": "04",
+      "row_id": "P4:02c.1",
+      "board_row": "P4:02c",
+      "vo_in_s": 29.54,
+      "vo_out_s": 34.4,
+      "anchor_s": 29.82,
+      "drift_s": -0.28,
+      "spoken": "Instead of binning it, Fleming tested its antibacterial juice,",
+      "shot_description": "Instead of dropping the dish into the wash tray, Fleming carefully draws golden mould broth up a slender glass pipette and drips it gently into clear glass test tubes"
+    },
+    {
+      "part": "04",
+      "row_id": "P4:03.1",
+      "board_row": "P4:03",
+      "vo_in_s": 43.24,
+      "vo_out_s": 47.59,
+      "anchor_s": 43.24,
+      "drift_s": 0.0,
+      "spoken": "However, popular legends skip what happened next.",
+      "shot_description": "The dark-cloth medical journal is slid quietly into a tight row of tall leather volumes on a high oak library shelf as warm light dims softly around it"
+    },
+    {
+      "part": "04",
+      "row_id": "P4:04.1",
+      "board_row": "P4:04",
+      "vo_in_s": 56.31,
+      "vo_out_s": 60.8,
+      "anchor_s": 56.31,
+      "drift_s": 0.0,
+      "spoken": "Then, at Oxford's Sir William Dunn School of Pathology,",
+      "shot_description": "Inside Oxford's stone-walled pathology laboratory, glass culture flasks, tall glass extraction columns, and brass clamps gleam in warm afternoon sunlight as three focused scientists gather around a busy timber bench"
+    },
+    {
+      "part": "04",
+      "row_id": "P4:04a",
+      "board_row": "P4:04a",
+      "vo_in_s": 69.06,
+      "vo_out_s": 74.78,
+      "anchor_s": 69.06,
+      "drift_s": 0.0,
+      "spoken": "Heatley invented a back-extraction method to harvest pure penicillin.",
+      "shot_description": "Inside Heatley's clever glass back-extraction rig, clear liquid layers separate cleanly inside tall glass columns while concentrated golden-amber drops of purified penicillin fall steadily into a small spotless collection flask"
+    },
+    {
+      "part": "04",
+      "row_id": "P4:04b.1",
+      "board_row": "P4:04b",
+      "vo_in_s": 74.78,
+      "vo_out_s": 78.82,
+      "anchor_s": 74.78,
+      "drift_s": 0.0,
+      "spoken": "On Saturday, the 25th of May 1940,",
+      "shot_description": "In crisp Saturday morning window light, two clean wire laboratory cages sit side by side on the Oxford bench — four gentle white mice in the left cage and four white mice in the right cage beside a small clear vial"
+    },
+    {
+      "part": "04",
+      "row_id": "P4:04c.1",
+      "board_row": "P4:04c",
+      "vo_in_s": 84.78,
+      "vo_out_s": 89.0,
+      "anchor_s": 84.91,
+      "drift_s": -0.13,
+      "spoken": "By morning, all four untreated mice died,",
+      "shot_description": "At quiet Sunday dawn, cool morning window light falls softly across the Oxford bench where the left untreated control cage sits respectfully covered beneath a folded white linen cloth"
+    },
+    {
+      "part": "04",
+      "row_id": "P4:04d.1",
+      "board_row": "P4:04d",
+      "vo_in_s": 93.0,
+      "vo_out_s": 97.1,
+      "anchor_s": 92.83,
+      "drift_s": 0.17,
+      "spoken": "Published in The Lancet in August 1940,",
+      "shot_description": "On a warm sunlit desk, a freshly printed August medical journal lies open with clean blank cream pages beside a tiny gleaming vial of purified penicillin"
+    },
+    {
+      "part": "04",
+      "row_id": "P4:04e.1",
+      "board_row": "P4:04e",
+      "vo_in_s": 113.32,
+      "vo_out_s": 119.02,
+      "anchor_s": 113.41,
+      "drift_s": -0.09,
+      "spoken": "So far, every breakthrough saved human lives. How did our",
+      "shot_description": "Warm sunlight glides past a clean glass vial and laboratory flask onto a tidy wooden office desk holding a brass lamp, pencils, and an open paper notebook"
+    },
+    {
+      "part": "05",
+      "row_id": "P5:02",
+      "board_row": "P5:02",
+      "vo_in_s": 0.0,
+      "vo_out_s": 5.63,
+      "anchor_s": 0.0,
+      "drift_s": 0.0,
+      "spoken": "In nineteen sixty-eight, 3M chemist Spencer Silver tried to build a super strong",
+      "shot_description": "In a bright 1968 Minnesota chemistry laboratory, senior chemist Spencer Silver in a crisp white lab coat examines a clear glass beaker of pale polymer liquid beside a laboratory microscope"
+    },
+    {
+      "part": "05",
+      "row_id": "P5:02a.1",
+      "board_row": "P5:02a",
+      "vo_in_s": 5.63,
+      "vo_out_s": 9.64,
+      "anchor_s": 6.58,
+      "drift_s": -0.95,
+      "spoken": "adhesive. Instead, he made microscopic elastic",
+      "shot_description": "Peering down into the illuminated microscope glass slide, dozens of smooth glassy translucent elastic spheres float and bounce softly against one another in a clear liquid film"
+    },
+    {
+      "part": "05",
+      "row_id": "P5:02b",
+      "board_row": "P5:02b",
+      "vo_in_s": 13.7,
+      "vo_out_s": 17.7,
+      "anchor_s": 13.64,
+      "drift_s": 0.06,
+      "spoken": "People often call it glue that didn't stick at all. That",
+      "shot_description": "A chemist's fingers press a small coated paper slip flat against an open cream page, then peel it smoothly back up with zero tearing and no sticky smear left behind"
+    },
+    {
+      "part": "05",
+      "row_id": "P5:02c.1",
+      "board_row": "P5:02c",
+      "vo_in_s": 17.7,
+      "vo_out_s": 23.16,
+      "anchor_s": 17.18,
+      "drift_s": 0.52,
+      "spoken": "is wrong because the spheres kept their round shape instead of flattening into a permanent film,",
+      "shot_description": "In clean side-view macro, round translucent microspheres sit like tiny marbles along the underside of a paper sheet, keeping their crisp curved shape instead of squashing flat into a solid sticky film"
+    },
+    {
+      "part": "05",
+      "row_id": "P5:02d.1",
+      "board_row": "P5:02d",
+      "vo_in_s": 32.38,
+      "vo_out_s": 36.38,
+      "anchor_s": 32.38,
+      "drift_s": 0.0,
+      "spoken": "Silver patented his microspheres in nineteen seventy-two",
+      "shot_description": "On a neat 1972 desk beside a small corked glass jar of glossy microsphere adhesive rests a crisp cream patent folder sealed with a plain embossed stamp"
+    },
+    {
+      "part": "05",
+      "row_id": "P5:03a.1",
+      "board_row": "P5:03a",
+      "vo_in_s": 40.4,
+      "vo_out_s": 44.4,
+      "anchor_s": 40.06,
+      "drift_s": 0.34,
+      "spoken": "Then in nineteen seventy-four, engineer Art Fry",
+      "shot_description": "In a sunlit wooden church choir loft bathed in warm golden afternoon light, engineer Art Fry stands among fellow choir singers holding a thick open clothbound hymnal"
+    },
+    {
+      "part": "05",
+      "row_id": "P5:03b.1",
+      "board_row": "P5:03b",
+      "vo_in_s": 50.01,
+      "vo_out_s": 54.04,
+      "anchor_s": 50.01,
+      "drift_s": 0.0,
+      "spoken": "Remembering Silver's seminar, Fry coated paper strips",
+      "shot_description": "Back at his tidy 1974 lab bench with an inspired smile, Art Fry dips a neat brush into a jar of Silver's clear microsphere adhesive and coats the upper edge of narrow paper strips"
+    },
+    {
+      "part": "05",
+      "row_id": "P5:03.1",
+      "board_row": "P5:03",
+      "vo_in_s": 58.08,
+      "vo_out_s": 62.54,
+      "anchor_s": 58.08,
+      "drift_s": 0.0,
+      "spoken": "An early nineteen seventy-seven store test called Press and Peel",
+      "shot_description": "On a quiet 1977 stationery shop counter, neat untouched stacks of plain pale yellow note pads sit idle beside pens and rulers while unhurried shoppers stroll past without picking them up"
+    },
+    {
+      "part": "05",
+      "row_id": "P5:03c",
+      "board_row": "P5:03c",
+      "vo_in_s": 70.98,
+      "vo_out_s": 76.84,
+      "anchor_s": 70.98,
+      "drift_s": 0.0,
+      "spoken": "Ninety percent of testers, nine out of every ten offices said they would",
+      "shot_description": "Along a sunlit row of ten 1978 office desks, nine smiling office workers raise bright canary-yellow note pads approvingly in the air while one desk beside them stays clear"
+    },
+    {
+      "part": "05",
+      "row_id": "P5:03d.1",
+      "board_row": "P5:03d",
+      "vo_in_s": 76.84,
+      "vo_out_s": 80.85,
+      "anchor_s": 77.81,
+      "drift_s": -0.97,
+      "spoken": "buy them. In April nineteen eighty, canary yellow",
+      "shot_description": "In a bright sunlit 1980 stationery store, neat glowing pyramids of canary-yellow square note pads fill a wooden display shelf as eager shoppers step toward the aisle"
+    },
+    {
+      "part": "05",
+      "row_id": "P5:04",
+      "board_row": "P5:04",
+      "vo_in_s": 84.94,
+      "vo_out_s": 90.94,
+      "anchor_s": 84.35,
+      "drift_s": 0.59,
+      "spoken": "Look across one hundred and thirty-five years from Goodyear's stove to Fry's hymnal.",
+      "shot_description": "Across a sunlit wooden studio desk flanked by a brass compass and small inkwell, a long clean unlettered cream parchment scroll unrolls smoothly from left to right in golden afternoon light"
+    },
+    {
+      "part": "05",
+      "row_id": "P5:04a",
+      "board_row": "P5:04a",
+      "vo_in_s": 90.94,
+      "vo_out_s": 95.56,
+      "anchor_s": 90.95,
+      "drift_s": -0.01,
+      "spoken": "None succeeded merely because something burned, fell, or grew mold.",
+      "shot_description": "A smoking cast-iron stove miniature, a cracked spiderwebbed glass flask, and a sunlit glass Petri dish with blue-green mould glide past in calm sequence across warm oak timber"
+    },
+    {
+      "part": "05",
+      "row_id": "P5:05.1",
+      "board_row": "P5:05",
+      "vo_in_s": 95.56,
+      "vo_out_s": 99.57,
+      "anchor_s": 95.94,
+      "drift_s": -0.38,
+      "spoken": "Each worked because a prepared mind noticed the",
+      "shot_description": "Beside the unrolled cream parchment scroll in warm golden afternoon light, the young Explorer in messy wavy brown hair, round thin gold glasses, teal long coat, gold atom pin, tan waistcoat, and brown bow tie gently peels a bright canary-yellow square note off a brass-bound notebook"
+    },
+    {
+      "part": "05",
+      "row_id": "P5:05a.1",
+      "board_row": "P5:05a",
+      "vo_in_s": 104.16,
+      "vo_out_s": 108.23,
+      "anchor_s": 104.38,
+      "drift_s": -0.22,
+      "spoken": "And in nineteen forty-five, another engineer standing",
+      "shot_description": "In a dim 1945 electronics testing room, an engineer in a grey overcoat stands beside a softly humming brass-and-glass radar magnetron assembly emitting a warm amber vacuum-tube glow"
+    }
+  ]
+}

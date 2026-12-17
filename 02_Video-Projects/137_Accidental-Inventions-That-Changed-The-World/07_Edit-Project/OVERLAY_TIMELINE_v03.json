@@ -1,0 +1,1769 @@
+{
+  "film": "137",
+  "slug": "137_Accidental-Inventions-That-Changed-The-World",
+  "version": "v03_j6235",
+  "written": "2026-12-17",
+  "rule": "Independent of cut grid; one label/card at a time; zero overlap; static holds <=4.0s; WHO at first mention only (13/13 named persons); Shorts S01/S02 cross-cut spans explicit.",
+  "long_parts": {
+    "01": [
+      {
+        "id": "P1:OV01",
+        "kind": "LABEL",
+        "part_in_s": 0.7,
+        "part_out_s": 4.0,
+        "duration_s": 3.3,
+        "film_in_s": 0.7,
+        "film_out_s": 4.0,
+        "static_hold_s": 2.6,
+        "priority": "P3_label",
+        "text": "FIVE LAB MISTAKES",
+        "word_anchor": "five[0.72] laboratory[1.16] mistakes[1.82-2.46]",
+        "animation": "ink_fade_0.35s_in_0.35s_out",
+        "placement": "upper_left_clear",
+        "fact_rows": [
+          1
+        ],
+        "spans_rows": [
+          "P1:01"
+        ],
+        "crosses_cut": false
+      },
+      {
+        "id": "P1:OV02",
+        "kind": "LABEL",
+        "part_in_s": 11.5,
+        "part_out_s": 14.8,
+        "duration_s": 3.3,
+        "film_in_s": 11.5,
+        "film_out_s": 14.8,
+        "static_hold_s": 2.6,
+        "priority": "P3_label",
+        "text": "WHY DID IT WORK?",
+        "word_anchor": "ask[12.30] why[12.68] the mistake actually worked[14.58]",
+        "animation": "ink_fade_0.35s_in_0.35s_out",
+        "placement": "upper_left_clear",
+        "fact_rows": [
+          1
+        ],
+        "spans_rows": [
+          "P1:02.2"
+        ],
+        "crosses_cut": false
+      },
+      {
+        "id": "P1:OV03",
+        "kind": "LABEL",
+        "part_in_s": 19.6,
+        "part_out_s": 22.8,
+        "duration_s": 3.2,
+        "film_in_s": 19.6,
+        "film_out_s": 22.8,
+        "static_hold_s": 2.5,
+        "priority": "P3_label",
+        "text": "FIVE PREPARED MINDS",
+        "word_anchor": "five[19.94] lab mistakes saved millions[22.04]",
+        "animation": "ink_fade_0.35s_in_0.35s_out",
+        "placement": "upper_left_clear",
+        "fact_rows": [
+          1
+        ],
+        "spans_rows": [
+          "P1:03.1",
+          "P1:03.2"
+        ],
+        "crosses_cut": true
+      },
+      {
+        "id": "P1:OV04",
+        "kind": "WHEN",
+        "part_in_s": 23.1,
+        "part_out_s": 26.4,
+        "duration_s": 3.3,
+        "film_in_s": 23.1,
+        "film_out_s": 26.4,
+        "static_hold_s": 2.6,
+        "priority": "P2_when",
+        "text": "Buffalo, 1956",
+        "word_anchor": "Buffalo[23.10-23.58] In[24.90] 1956[25.02-26.16]",
+        "animation": "ink_stamp_0.35s_in_0.35s_out",
+        "placement": "upper_left_clear",
+        "fact_rows": [
+          1
+        ],
+        "spans_rows": [
+          "P1:03.2",
+          "P1:04a.1"
+        ],
+        "crosses_cut": true
+      },
+      {
+        "id": "P1:OV05",
+        "kind": "WHO",
+        "part_in_s": 26.8,
+        "part_out_s": 30.6,
+        "duration_s": 3.8,
+        "film_in_s": 26.8,
+        "film_out_s": 30.6,
+        "static_hold_s": 3.0,
+        "priority": "P1_who",
+        "text": "Wilson Greatbatch (1919–2011) — electrical engineer",
+        "word_anchor": "electrical[26.56] engineer[27.02] Wilson[27.56] Greatbatch[27.96-28.60]",
+        "animation": "lower_third_ink_0.40s_in_0.40s_out",
+        "placement": "lower_third",
+        "fact_rows": [
+          1
+        ],
+        "spans_rows": [
+          "P1:04a.1",
+          "P1:04a.2"
+        ],
+        "crosses_cut": true
+      },
+      {
+        "id": "P1:OV06",
+        "kind": "DATA",
+        "part_in_s": 35.0,
+        "part_out_s": 39.0,
+        "duration_s": 4.0,
+        "film_in_s": 35.0,
+        "film_out_s": 39.0,
+        "static_hold_s": 1.4,
+        "priority": "P1_data",
+        "text": "10 kΩ intended → 1 MΩ installed (100×)",
+        "word_anchor": "one[35.10] megaohm[35.40] resistor[35.94] instead of a ten[37.14] thousand[37.52] ohm[38.32] resistor[38.54-39.02]",
+        "animation": "animated_ink_schematic_2.0s_draw_1.4s_hold_0.6s_out",
+        "placement": "period_cream_inset_right",
+        "fact_rows": [
+          2
+        ],
+        "spans_rows": [
+          "P1:04b.1",
+          "P1:04b.2"
+        ],
+        "crosses_cut": true
+      },
+      {
+        "id": "P1:OV07",
+        "kind": "FACT",
+        "part_in_s": 39.4,
+        "part_out_s": 42.2,
+        "duration_s": 2.8,
+        "film_in_s": 39.4,
+        "film_out_s": 42.2,
+        "static_hold_s": 2.1,
+        "priority": "P2_fact",
+        "text": "100× larger resistor",
+        "word_anchor": "one[39.50] hundred[39.76] times[40.22] too[40.70] large[40.92-41.42]",
+        "animation": "cream_card_0.35s_in_0.35s_out",
+        "placement": "upper_right_clear",
+        "fact_rows": [
+          2
+        ],
+        "spans_rows": [
+          "P1:04b.2",
+          "P1:04c.1"
+        ],
+        "crosses_cut": true
+      },
+      {
+        "id": "P1:OV08",
+        "kind": "LABEL",
+        "part_in_s": 43.7,
+        "part_out_s": 46.4,
+        "duration_s": 2.7,
+        "film_in_s": 43.7,
+        "film_out_s": 46.4,
+        "static_hold_s": 2.0,
+        "priority": "P3_label",
+        "text": "100× RESISTOR ERROR",
+        "word_anchor": "wire[43.72] a circuit a hundred[44.78] times[45.22] off[45.64-45.88]",
+        "animation": "ink_fade_0.35s_in_0.35s_out",
+        "placement": "upper_left_clear",
+        "fact_rows": [
+          2
+        ],
+        "spans_rows": [
+          "P1:04c.1",
+          "P1:04c.2"
+        ],
+        "crosses_cut": true
+      },
+      {
+        "id": "P1:OV09",
+        "kind": "DATA",
+        "part_in_s": 52.8,
+        "part_out_s": 56.0,
+        "duration_s": 3.2,
+        "film_in_s": 52.8,
+        "film_out_s": 56.0,
+        "static_hold_s": 1.2,
+        "priority": "P1_data",
+        "text": "1.8 ms pulse · 1.0 s pause",
+        "word_anchor": "pulsed[52.88] for one[53.84] point[54.08] eight[54.46] milliseconds[54.78-55.58]",
+        "animation": "animated_ink_waveform_1.4s_draw_1.2s_hold_0.6s_out",
+        "placement": "period_cream_inset_right",
+        "fact_rows": [
+          3
+        ],
+        "spans_rows": [
+          "P1:04.1",
+          "P1:04.2"
+        ],
+        "crosses_cut": true
+      },
+      {
+        "id": "P1:OV10",
+        "kind": "SCALE",
+        "part_in_s": 56.3,
+        "part_out_s": 60.2,
+        "duration_s": 3.9,
+        "film_in_s": 56.3,
+        "film_out_s": 60.2,
+        "static_hold_s": 1.5,
+        "priority": "P1_data",
+        "text": "< 0.002 s · tiny fraction of a blink (100–400 ms)",
+        "word_anchor": "less[56.06] than two-thousandths[56.56] of a second[57.70] a tiny fraction of a blink[59.78-60.16]",
+        "animation": "animated_ink_scale_bar_1.8s_draw_1.5s_hold_0.6s_out",
+        "placement": "period_cream_inset_right",
+        "fact_rows": [
+          3
+        ],
+        "spans_rows": [
+          "P1:04.2"
+        ],
+        "crosses_cut": false
+      },
+      {
+        "id": "P1:OV11",
+        "kind": "WHO",
+        "part_in_s": 75.1,
+        "part_out_s": 78.15,
+        "duration_s": 3.05,
+        "film_in_s": 75.1,
+        "film_out_s": 78.15,
+        "static_hold_s": 2.35,
+        "priority": "P1_who",
+        "text": "William Chardack (1914–2006) — VA chief of surgery",
+        "word_anchor": "Buffalo[75.80] surgeons[76.28] William[76.88] Chardack[77.26-77.84]",
+        "animation": "lower_third_ink_0.35s_in_0.35s_out",
+        "placement": "lower_third",
+        "fact_rows": [
+          5
+        ],
+        "spans_rows": [
+          "P1:05"
+        ],
+        "crosses_cut": false
+      },
+      {
+        "id": "P1:OV12",
+        "kind": "WHO",
+        "part_in_s": 78.25,
+        "part_out_s": 81.35,
+        "duration_s": 3.1,
+        "film_in_s": 78.25,
+        "film_out_s": 81.35,
+        "static_hold_s": 2.4,
+        "priority": "P1_who",
+        "text": "Andrew Gage (1922–2024) — Buffalo VA surgeon",
+        "word_anchor": "Andrew[78.28] Gage[78.68-79.18] (carries across cut at 79.55s)",
+        "animation": "lower_third_ink_0.35s_in_0.35s_out",
+        "placement": "lower_third",
+        "fact_rows": [
+          5
+        ],
+        "spans_rows": [
+          "P1:05",
+          "P1:05b"
+        ],
+        "crosses_cut": true
+      },
+      {
+        "id": "P1:OV13",
+        "kind": "WHEN",
+        "part_in_s": 81.5,
+        "part_out_s": 84.65,
+        "duration_s": 3.15,
+        "film_in_s": 81.5,
+        "film_out_s": 84.65,
+        "static_hold_s": 2.45,
+        "priority": "P2_when",
+        "text": "Buffalo, May 1958",
+        "word_anchor": "In[79.92] May[80.08] 1958[80.36-81.36] their tiny prototype[81.90-82.94]",
+        "animation": "ink_stamp_0.35s_in_0.35s_out",
+        "placement": "upper_left_clear",
+        "fact_rows": [
+          5
+        ],
+        "spans_rows": [
+          "P1:05b"
+        ],
+        "crosses_cut": false
+      },
+      {
+        "id": "P1:OV14",
+        "kind": "WHEN",
+        "part_in_s": 85.5,
+        "part_out_s": 88.1,
+        "duration_s": 2.6,
+        "film_in_s": 85.5,
+        "film_out_s": 88.1,
+        "static_hold_s": 1.9,
+        "priority": "P2_when",
+        "text": "Sweden, October 1958",
+        "word_anchor": "Then[85.50] in[86.14] October[86.26] 1958[86.78-87.80]",
+        "animation": "ink_stamp_0.35s_in_0.35s_out",
+        "placement": "upper_left_clear",
+        "fact_rows": [
+          6
+        ],
+        "spans_rows": [
+          "P1:06.1"
+        ],
+        "crosses_cut": false
+      },
+      {
+        "id": "P1:OV15",
+        "kind": "WHO",
+        "part_in_s": 88.25,
+        "part_out_s": 91.25,
+        "duration_s": 3.0,
+        "film_in_s": 88.25,
+        "film_out_s": 91.25,
+        "static_hold_s": 2.3,
+        "priority": "P1_who",
+        "text": "Rune Elmqvist (1906–1996) — Swedish medical engineer",
+        "word_anchor": "Swedish[88.26] pioneers[88.68] Rune[89.34] Elmqvist[89.80-90.48] (crosses cut 89.73s)",
+        "animation": "lower_third_ink_0.35s_in_0.35s_out",
+        "placement": "lower_third",
+        "fact_rows": [
+          6
+        ],
+        "spans_rows": [
+          "P1:06.1",
+          "P1:06.2"
+        ],
+        "crosses_cut": true
+      },
+      {
+        "id": "P1:OV16",
+        "kind": "WHO",
+        "part_in_s": 91.35,
+        "part_out_s": 94.55,
+        "duration_s": 3.2,
+        "film_in_s": 91.35,
+        "film_out_s": 94.55,
+        "static_hold_s": 2.5,
+        "priority": "P1_who",
+        "text": "Åke Senning (1915–2000) — Swedish cardiac surgeon",
+        "word_anchor": "Åke[90.82] Senning[91.22-91.62] implanted[92.04] first human pacemaker[94.60]",
+        "animation": "lower_third_ink_0.35s_in_0.35s_out",
+        "placement": "lower_third",
+        "fact_rows": [
+          6
+        ],
+        "spans_rows": [
+          "P1:06.2"
+        ],
+        "crosses_cut": false
+      },
+      {
+        "id": "P1:OV17",
+        "kind": "WHEN",
+        "part_in_s": 98.9,
+        "part_out_s": 101.55,
+        "duration_s": 2.65,
+        "film_in_s": 98.9,
+        "film_out_s": 101.55,
+        "static_hold_s": 1.95,
+        "priority": "P2_when",
+        "text": "Buffalo, June 1960",
+        "word_anchor": "However[99.02] in[99.82] June[100.04] 1960[100.32-101.34]",
+        "animation": "ink_stamp_0.35s_in_0.35s_out",
+        "placement": "upper_left_clear",
+        "fact_rows": [
+          7
+        ],
+        "spans_rows": [
+          "P1:06a.1"
+        ],
+        "crosses_cut": false
+      },
+      {
+        "id": "P1:OV18",
+        "kind": "LABEL",
+        "part_in_s": 101.7,
+        "part_out_s": 104.7,
+        "duration_s": 3.0,
+        "film_in_s": 101.7,
+        "film_out_s": 104.7,
+        "static_hold_s": 2.3,
+        "priority": "P3_label",
+        "text": "BOW TIE TEAM",
+        "word_anchor": "Chardack[101.74] and Gage[102.40] completed the implant of Greatbatch's[104.96]",
+        "animation": "ink_fade_0.35s_in_0.35s_out",
+        "placement": "upper_left_clear",
+        "fact_rows": [
+          5,
+          7
+        ],
+        "spans_rows": [
+          "P1:06a.1",
+          "P1:06a.2"
+        ],
+        "crosses_cut": true
+      },
+      {
+        "id": "P1:OV19",
+        "kind": "DATA",
+        "part_in_s": 109.5,
+        "part_out_s": 113.5,
+        "duration_s": 4.0,
+        "film_in_s": 109.5,
+        "film_out_s": 113.5,
+        "static_hold_s": 1.8,
+        "priority": "P1_data",
+        "text": "TWO PACEMAKER FIRSTS: Sweden Oct 1958 (3-hr rechargeable) vs Buffalo June 1960 (self-contained, 2-yr survival, US 3,057,356)",
+        "word_anchor": "human[109.78] patient[110.20] who lived another two[112.24] years[112.50-112.94] (crosses cut 111.18s)",
+        "animation": "animated_cream_comparison_card_1.6s_ink_1.8s_hold_0.6s_out",
+        "placement": "period_cream_inset_right",
+        "fact_rows": [
+          6,
+          7
+        ],
+        "spans_rows": [
+          "P1:06a.3",
+          "P1:06a.4"
+        ],
+        "crosses_cut": true
+      }
+    ],
+    "02": [
+      {
+        "id": "P2:OV01",
+        "kind": "WHEN",
+        "part_in_s": 0.15,
+        "part_out_s": 3.15,
+        "duration_s": 3.0,
+        "film_in_s": 123.69,
+        "film_out_s": 126.69,
+        "static_hold_s": 2.3,
+        "priority": "P2_when",
+        "text": "1830s",
+        "word_anchor": "In[0.08] the[0.18] 1830s[0.28-1.34]",
+        "animation": "ink_stamp_0.35s_in_0.35s_out",
+        "placement": "upper_left_clear",
+        "fact_rows": [
+          8
+        ],
+        "spans_rows": [
+          "P2:01a"
+        ],
+        "crosses_cut": false
+      },
+      {
+        "id": "P2:OV02",
+        "kind": "WHO",
+        "part_in_s": 14.8,
+        "part_out_s": 18.6,
+        "duration_s": 3.8,
+        "film_in_s": 138.34,
+        "film_out_s": 142.14,
+        "static_hold_s": 3.0,
+        "priority": "P1_who",
+        "text": "Charles Goodyear (1800–1860) — self-taught rubber inventor",
+        "word_anchor": "Self-taught[14.60] inventor[15.24] Charles[15.82] Goodyear[16.26-16.74]",
+        "animation": "lower_third_ink_0.40s_in_0.40s_out",
+        "placement": "lower_third",
+        "fact_rows": [
+          8
+        ],
+        "spans_rows": [
+          "P2:02"
+        ],
+        "crosses_cut": false
+      },
+      {
+        "id": "P2:OV03",
+        "kind": "WHEN",
+        "part_in_s": 33.5,
+        "part_out_s": 37.4,
+        "duration_s": 3.9,
+        "film_in_s": 157.04,
+        "film_out_s": 160.94,
+        "static_hold_s": 3.2,
+        "priority": "P2_when",
+        "text": "Woburn, 1839",
+        "word_anchor": "early[33.32] 1839[33.70-34.92] workshop in Woburn[36.30-36.70] Massachusetts[36.78-37.70] (crosses cut 35.26s)",
+        "animation": "ink_stamp_0.35s_in_0.35s_out",
+        "placement": "upper_left_clear",
+        "fact_rows": [
+          9
+        ],
+        "spans_rows": [
+          "P2:02b.1",
+          "P2:02b.2"
+        ],
+        "crosses_cut": true
+      },
+      {
+        "id": "P2:OV04",
+        "kind": "LABEL",
+        "part_in_s": 72.5,
+        "part_out_s": 75.7,
+        "duration_s": 3.2,
+        "film_in_s": 196.04,
+        "film_out_s": 199.24,
+        "static_hold_s": 2.5,
+        "priority": "P3_label",
+        "text": "VULCANISATION CURE",
+        "word_anchor": "five[72.54] more years of testing to dial in the cure[75.18-75.56]",
+        "animation": "ink_fade_0.35s_in_0.35s_out",
+        "placement": "upper_left_clear",
+        "fact_rows": [
+          10
+        ],
+        "spans_rows": [
+          "P2:03.1"
+        ],
+        "crosses_cut": false
+      },
+      {
+        "id": "P2:OV05",
+        "kind": "DATA",
+        "part_in_s": 78.7,
+        "part_out_s": 84.1,
+        "duration_s": 5.4,
+        "film_in_s": 202.24,
+        "film_out_s": 207.64,
+        "static_hold_s": 1.2,
+        "priority": "P1_data",
+        "text": "270°F (132°C) vulcanisation cure",
+        "word_anchor": "270[78.86-80.04] degrees Fahrenheit[80.58-81.22] about 132[82.38-83.44] Celsius[83.54-84.14] (crosses cut 81.26s)",
+        "animation": "animated_brass_gauge_3.6s_climb_1.2s_hold_0.6s_out",
+        "placement": "period_cream_inset_right",
+        "fact_rows": [
+          10
+        ],
+        "spans_rows": [
+          "P2:03.2",
+          "P2:03.3"
+        ],
+        "crosses_cut": true
+      },
+      {
+        "id": "P2:OV06",
+        "kind": "SCALE",
+        "part_in_s": 84.5,
+        "part_out_s": 88.4,
+        "duration_s": 3.9,
+        "film_in_s": 208.04,
+        "film_out_s": 211.94,
+        "static_hold_s": 1.7,
+        "priority": "P1_data",
+        "text": "270°F > boiling water (212°F) · raw rubber melts, cured stays leather-tough",
+        "word_anchor": "hotter[84.68] than boiling[85.28] water[85.68-86.10] raw rubber turns to runny syrup[88.60-89.00] (crosses cut 86.14s)",
+        "animation": "animated_ink_scale_bar_1.6s_draw_1.7s_hold_0.6s_out",
+        "placement": "period_cream_inset_right",
+        "fact_rows": [
+          8,
+          10
+        ],
+        "spans_rows": [
+          "P2:03.3",
+          "P2:03.4"
+        ],
+        "crosses_cut": true
+      },
+      {
+        "id": "P2:OV07",
+        "kind": "LABEL",
+        "part_in_s": 93.7,
+        "part_out_s": 97.5,
+        "duration_s": 3.8,
+        "film_in_s": 217.24,
+        "film_out_s": 221.04,
+        "static_hold_s": 3.1,
+        "priority": "P3_label",
+        "text": "PATENT 3,633",
+        "word_anchor": "US[93.76] Patent[94.10] 3633[95.00-97.76] (crosses cut 94.96s)",
+        "animation": "ink_fade_0.35s_in_0.35s_out",
+        "placement": "upper_left_clear",
+        "fact_rows": [
+          10
+        ],
+        "spans_rows": [
+          "P2:03.5",
+          "P2:03.6"
+        ],
+        "crosses_cut": true
+      },
+      {
+        "id": "P2:OV08",
+        "kind": "WHEN",
+        "part_in_s": 98.0,
+        "part_out_s": 100.8,
+        "duration_s": 2.8,
+        "film_in_s": 221.54,
+        "film_out_s": 224.34,
+        "static_hold_s": 2.1,
+        "priority": "P2_when",
+        "text": "June 1844",
+        "word_anchor": "in[98.18] June[98.40-98.74] 1844[99.08-100.28]",
+        "animation": "ink_stamp_0.35s_in_0.35s_out",
+        "placement": "upper_left_clear",
+        "fact_rows": [
+          10
+        ],
+        "spans_rows": [
+          "P2:03.6"
+        ],
+        "crosses_cut": false
+      },
+      {
+        "id": "P2:OV09",
+        "kind": "WHEN",
+        "part_in_s": 105.4,
+        "part_out_s": 107.5,
+        "duration_s": 2.1,
+        "film_in_s": 228.94,
+        "film_out_s": 231.04,
+        "static_hold_s": 1.4,
+        "priority": "P2_when",
+        "text": "1860",
+        "word_anchor": "Goodyear[105.20] died[105.66] in 1860[106.24-107.18]",
+        "animation": "ink_stamp_0.35s_in_0.35s_out",
+        "placement": "upper_left_clear",
+        "fact_rows": [
+          11
+        ],
+        "spans_rows": [
+          "P2:05.2"
+        ],
+        "crosses_cut": false
+      },
+      {
+        "id": "P2:OV10",
+        "kind": "FACT",
+        "part_in_s": 107.65,
+        "part_out_s": 111.15,
+        "duration_s": 3.5,
+        "film_in_s": 231.19,
+        "film_out_s": 234.69,
+        "static_hold_s": 2.8,
+        "priority": "P2_fact",
+        "text": "Died $200,000 in debt",
+        "word_anchor": "nearly[107.52] $200,000[107.80-109.30] in debt[109.54-109.88] (crosses cut 109.92s)",
+        "animation": "cream_card_0.35s_in_0.35s_out",
+        "placement": "upper_right_clear",
+        "fact_rows": [
+          11
+        ],
+        "spans_rows": [
+          "P2:05.2",
+          "P2:05.3"
+        ],
+        "crosses_cut": true
+      },
+      {
+        "id": "P2:OV11",
+        "kind": "WHEN",
+        "part_in_s": 114.6,
+        "part_out_s": 118.0,
+        "duration_s": 3.4,
+        "film_in_s": 238.14,
+        "film_out_s": 241.54,
+        "static_hold_s": 2.7,
+        "priority": "P2_when",
+        "text": "1898 · 38 years later",
+        "word_anchor": "founded[114.14] in 1898[115.14-116.34] named in his honor[117.82-118.12]",
+        "animation": "ink_stamp_0.35s_in_0.35s_out",
+        "placement": "upper_left_clear",
+        "fact_rows": [
+          12
+        ],
+        "spans_rows": [
+          "P2:05.3",
+          "P2:05.4"
+        ],
+        "crosses_cut": true
+      }
+    ],
+    "03": [
+      {
+        "id": "P3:OV01",
+        "kind": "WHEN",
+        "part_in_s": 0.15,
+        "part_out_s": 3.15,
+        "duration_s": 3.0,
+        "film_in_s": 255.47,
+        "film_out_s": 258.47,
+        "static_hold_s": 2.3,
+        "priority": "P2_when",
+        "text": "Paris, 1903",
+        "word_anchor": "In[0.12] 1903[0.26-1.34] French chemist and painter[3.42]",
+        "animation": "ink_stamp_0.35s_in_0.35s_out",
+        "placement": "upper_left_clear",
+        "fact_rows": [
+          13
+        ],
+        "spans_rows": [
+          "P3:02.1"
+        ],
+        "crosses_cut": false
+      },
+      {
+        "id": "P3:OV02",
+        "kind": "WHO",
+        "part_in_s": 3.5,
+        "part_out_s": 7.3,
+        "duration_s": 3.8,
+        "film_in_s": 258.82,
+        "film_out_s": 262.62,
+        "static_hold_s": 3.0,
+        "priority": "P1_who",
+        "text": "Édouard Bénédictus (1878–1930) — French chemist and painter",
+        "word_anchor": "Édouard[3.86] Benedictus[4.44-5.30] climbing a ladder in his Paris[7.00-7.32] (crosses cut 4.40s)",
+        "animation": "lower_third_ink_0.40s_in_0.40s_out",
+        "placement": "lower_third",
+        "fact_rows": [
+          13
+        ],
+        "spans_rows": [
+          "P3:02.1",
+          "P3:02.2"
+        ],
+        "crosses_cut": true
+      },
+      {
+        "id": "P3:OV03",
+        "kind": "LABEL",
+        "part_in_s": 21.2,
+        "part_out_s": 24.8,
+        "duration_s": 3.6,
+        "film_in_s": 276.52,
+        "film_out_s": 280.12,
+        "static_hold_s": 2.9,
+        "priority": "P3_label",
+        "text": "SPIDERWEB FLASK",
+        "word_anchor": "The[21.10] flask had fractured into a dense spiderweb[23.32-23.98] (crosses cut 21.88s)",
+        "animation": "ink_fade_0.35s_in_0.35s_out",
+        "placement": "upper_left_clear",
+        "fact_rows": [
+          13
+        ],
+        "spans_rows": [
+          "P3:03.2",
+          "P3:03a"
+        ],
+        "crosses_cut": true
+      },
+      {
+        "id": "P3:OV04",
+        "kind": "WHEN",
+        "part_in_s": 51.2,
+        "part_out_s": 54.5,
+        "duration_s": 3.3,
+        "film_in_s": 306.52,
+        "film_out_s": 309.82,
+        "static_hold_s": 2.6,
+        "priority": "P2_when",
+        "text": "Paris, 1909",
+        "word_anchor": "Then[51.08] in[51.80] 1909[51.94-52.92] motorists[54.28-54.92] (crosses cut 51.50s)",
+        "animation": "ink_stamp_0.35s_in_0.35s_out",
+        "placement": "upper_left_clear",
+        "fact_rows": [
+          14
+        ],
+        "spans_rows": [
+          "P3:03d.2",
+          "P3:03e.1"
+        ],
+        "crosses_cut": true
+      },
+      {
+        "id": "P3:OV05",
+        "kind": "LABEL",
+        "part_in_s": 65.5,
+        "part_out_s": 68.3,
+        "duration_s": 2.8,
+        "film_in_s": 320.82,
+        "film_out_s": 323.62,
+        "static_hold_s": 2.1,
+        "priority": "P3_label",
+        "text": "TRIPLEX 1909",
+        "word_anchor": "naming[65.62] the sandwich[66.14] triplex[67.00-67.80]",
+        "animation": "ink_fade_0.35s_in_0.35s_out",
+        "placement": "upper_left_clear",
+        "fact_rows": [
+          14
+        ],
+        "spans_rows": [
+          "P3:04"
+        ],
+        "crosses_cut": false
+      },
+      {
+        "id": "P3:OV06",
+        "kind": "WHEN",
+        "part_in_s": 68.6,
+        "part_out_s": 71.85,
+        "duration_s": 3.25,
+        "film_in_s": 323.92,
+        "film_out_s": 327.17,
+        "static_hold_s": 2.55,
+        "priority": "P2_when",
+        "text": "August 1909",
+        "word_anchor": "filed[68.68] his French patent in August[70.38] 1909[70.78-71.76]",
+        "animation": "ink_stamp_0.35s_in_0.35s_out",
+        "placement": "upper_left_clear",
+        "fact_rows": [
+          14
+        ],
+        "spans_rows": [
+          "P3:04a"
+        ],
+        "crosses_cut": false
+      },
+      {
+        "id": "P3:OV07",
+        "kind": "WHEN",
+        "part_in_s": 72.2,
+        "part_out_s": 75.0,
+        "duration_s": 2.8,
+        "film_in_s": 327.52,
+        "film_out_s": 330.32,
+        "static_hold_s": 2.1,
+        "priority": "P2_when",
+        "text": "1911",
+        "word_anchor": "founded[72.36] his company in 1911[73.52-74.50] (crosses cut 74.51s cleanly)",
+        "animation": "ink_stamp_0.35s_in_0.35s_out",
+        "placement": "upper_left_clear",
+        "fact_rows": [
+          14
+        ],
+        "spans_rows": [
+          "P3:04a",
+          "P3:04b.1"
+        ],
+        "crosses_cut": true
+      },
+      {
+        "id": "P3:OV08",
+        "kind": "FACT",
+        "part_in_s": 82.0,
+        "part_out_s": 85.6,
+        "duration_s": 3.6,
+        "film_in_s": 337.32,
+        "film_out_s": 340.92,
+        "static_hold_s": 2.9,
+        "priority": "P2_fact",
+        "text": "Used in gas masks",
+        "word_anchor": "protecting[81.86] eyes in World[83.36] War I gas[84.36] masks[84.70-85.24] (crosses cut 84.16s)",
+        "animation": "cream_card_0.35s_in_0.35s_out",
+        "placement": "upper_right_clear",
+        "fact_rows": [
+          15
+        ],
+        "spans_rows": [
+          "P3:04b.2",
+          "P3:04b.3"
+        ],
+        "crosses_cut": true
+      }
+    ],
+    "04": [
+      {
+        "id": "P4:OV01",
+        "kind": "WHEN",
+        "part_in_s": 0.15,
+        "part_out_s": 3.45,
+        "duration_s": 3.3,
+        "film_in_s": 358.29,
+        "film_out_s": 361.59,
+        "static_hold_s": 2.6,
+        "priority": "P2_when",
+        "text": "London, 3 September 1928",
+        "word_anchor": "On[0.08] the 3rd of September[0.68] 1928[1.32-2.44]",
+        "animation": "ink_stamp_0.35s_in_0.35s_out",
+        "placement": "upper_left_clear",
+        "fact_rows": [
+          16
+        ],
+        "spans_rows": [
+          "P4:02.1"
+        ],
+        "crosses_cut": false
+      },
+      {
+        "id": "P4:OV02",
+        "kind": "WHO",
+        "part_in_s": 3.65,
+        "part_out_s": 7.45,
+        "duration_s": 3.8,
+        "film_in_s": 361.79,
+        "film_out_s": 365.59,
+        "static_hold_s": 3.0,
+        "priority": "P1_who",
+        "text": "Alexander Fleming (1881–1955) — St Mary's bacteriologist",
+        "word_anchor": "bacteriologist[3.56] Alexander[4.90] Fleming[5.50-5.96] returned from holiday[7.52] (crosses cut 6.00s)",
+        "animation": "lower_third_ink_0.40s_in_0.40s_out",
+        "placement": "lower_third",
+        "fact_rows": [
+          16
+        ],
+        "spans_rows": [
+          "P4:02.1",
+          "P4:02.2"
+        ],
+        "crosses_cut": true
+      },
+      {
+        "id": "P4:OV03",
+        "kind": "LABEL",
+        "part_in_s": 9.5,
+        "part_out_s": 12.3,
+        "duration_s": 2.8,
+        "film_in_s": 367.64,
+        "film_out_s": 370.44,
+        "static_hold_s": 2.1,
+        "priority": "P3_label",
+        "text": "ST MARY'S 1928",
+        "word_anchor": "at[9.64] St.[9.80] Mary's[10.04] Hospital[10.42] in London[11.08-11.52] (crosses cut 11.92s)",
+        "animation": "ink_fade_0.35s_in_0.35s_out",
+        "placement": "upper_left_clear",
+        "fact_rows": [
+          16
+        ],
+        "spans_rows": [
+          "P4:02.2",
+          "P4:02a.1"
+        ],
+        "crosses_cut": true
+      },
+      {
+        "id": "P4:OV04",
+        "kind": "WHEN",
+        "part_in_s": 40.2,
+        "part_out_s": 43.2,
+        "duration_s": 3.0,
+        "film_in_s": 398.34,
+        "film_out_s": 401.34,
+        "static_hold_s": 2.3,
+        "priority": "P2_when",
+        "text": "June 1929",
+        "word_anchor": "in[40.72] June[40.92-41.32] 1929[41.52-42.80]",
+        "animation": "ink_stamp_0.35s_in_0.35s_out",
+        "placement": "upper_left_clear",
+        "fact_rows": [
+          17
+        ],
+        "spans_rows": [
+          "P4:02c.3"
+        ],
+        "crosses_cut": false
+      },
+      {
+        "id": "P4:OV05",
+        "kind": "LABEL",
+        "part_in_s": 44.0,
+        "part_out_s": 47.4,
+        "duration_s": 3.4,
+        "film_in_s": 402.14,
+        "film_out_s": 405.54,
+        "static_hold_s": 2.7,
+        "priority": "P3_label",
+        "text": "TWELVE-YEAR GAP",
+        "word_anchor": "However[43.68] popular legends skip what happened next[47.18]",
+        "animation": "ink_fade_0.35s_in_0.35s_out",
+        "placement": "upper_left_clear",
+        "fact_rows": [
+          17
+        ],
+        "spans_rows": [
+          "P4:03.1"
+        ],
+        "crosses_cut": false
+      },
+      {
+        "id": "P4:OV06",
+        "kind": "DATA",
+        "part_in_s": 52.2,
+        "part_out_s": 56.1,
+        "duration_s": 3.9,
+        "film_in_s": 410.34,
+        "film_out_s": 414.24,
+        "static_hold_s": 1.5,
+        "priority": "P1_data",
+        "text": "1928–1940: 12-year gap · 1929 journal → 1940 Oxford proof",
+        "word_anchor": "For[52.90] over a decade[53.36-53.90] his paper gathered dust[55.30-55.76]",
+        "animation": "animated_ink_gap_timeline_1.8s_draw_1.5s_hold_0.6s_out",
+        "placement": "period_cream_inset_right",
+        "fact_rows": [
+          17,
+          19
+        ],
+        "spans_rows": [
+          "P4:03.2",
+          "P4:03.3"
+        ],
+        "crosses_cut": true
+      },
+      {
+        "id": "P4:OV07",
+        "kind": "LABEL",
+        "part_in_s": 57.4,
+        "part_out_s": 60.3,
+        "duration_s": 2.9,
+        "film_in_s": 415.54,
+        "film_out_s": 418.44,
+        "static_hold_s": 2.2,
+        "priority": "P3_label",
+        "text": "OXFORD TEAM 1940",
+        "word_anchor": "at[57.56] Oxford's[57.76] Sir William Dunn School of Pathology[59.64-60.32]",
+        "animation": "ink_fade_0.35s_in_0.35s_out",
+        "placement": "upper_left_clear",
+        "fact_rows": [
+          18
+        ],
+        "spans_rows": [
+          "P4:04.1"
+        ],
+        "crosses_cut": false
+      },
+      {
+        "id": "P4:OV08",
+        "kind": "WHO",
+        "part_in_s": 60.45,
+        "part_out_s": 63.45,
+        "duration_s": 3.0,
+        "film_in_s": 418.59,
+        "film_out_s": 421.59,
+        "static_hold_s": 2.3,
+        "priority": "P1_who",
+        "text": "Howard Florey (1898–1968) — Oxford pathology professor",
+        "word_anchor": "pathologist[60.84] Howard[61.64] Florey[62.06-62.52] (crosses cut 60.80s)",
+        "animation": "lower_third_ink_0.35s_in_0.35s_out",
+        "placement": "lower_third",
+        "fact_rows": [
+          18
+        ],
+        "spans_rows": [
+          "P4:04.1",
+          "P4:04.2"
+        ],
+        "crosses_cut": true
+      },
+      {
+        "id": "P4:OV09",
+        "kind": "WHO",
+        "part_in_s": 63.55,
+        "part_out_s": 66.55,
+        "duration_s": 3.0,
+        "film_in_s": 421.69,
+        "film_out_s": 424.69,
+        "static_hold_s": 2.3,
+        "priority": "P1_who",
+        "text": "Ernst Chain (1906–1979) — Oxford biochemist",
+        "word_anchor": "biochemist[63.02] Ernst[63.96] Chain[64.52-64.98] (crosses cut 65.02s)",
+        "animation": "lower_third_ink_0.35s_in_0.35s_out",
+        "placement": "lower_third",
+        "fact_rows": [
+          18
+        ],
+        "spans_rows": [
+          "P4:04.2",
+          "P4:04.3"
+        ],
+        "crosses_cut": true
+      },
+      {
+        "id": "P4:OV10",
+        "kind": "WHO",
+        "part_in_s": 66.65,
+        "part_out_s": 70.25,
+        "duration_s": 3.6,
+        "film_in_s": 424.79,
+        "film_out_s": 428.39,
+        "static_hold_s": 2.9,
+        "priority": "P1_who",
+        "text": "Norman Heatley (1911–2004) — Oxford biologist",
+        "word_anchor": "biologist[65.52] Norman[66.28] Heatley[66.68-67.18] tackled the chemistry[68.66] (crosses cut 69.06s)",
+        "animation": "lower_third_ink_0.35s_in_0.35s_out",
+        "placement": "lower_third",
+        "fact_rows": [
+          18
+        ],
+        "spans_rows": [
+          "P4:04.3",
+          "P4:04a"
+        ],
+        "crosses_cut": true
+      },
+      {
+        "id": "P4:OV11",
+        "kind": "WHEN",
+        "part_in_s": 75.3,
+        "part_out_s": 78.6,
+        "duration_s": 3.3,
+        "film_in_s": 433.44,
+        "film_out_s": 436.74,
+        "static_hold_s": 2.6,
+        "priority": "P2_when",
+        "text": "Oxford, 25 May 1940",
+        "word_anchor": "On[75.30] Saturday the 25th[76.18] of May[76.92] 1940[77.26-78.28]",
+        "animation": "ink_stamp_0.35s_in_0.35s_out",
+        "placement": "upper_left_clear",
+        "fact_rows": [
+          19
+        ],
+        "spans_rows": [
+          "P4:04b.1"
+        ],
+        "crosses_cut": false
+      },
+      {
+        "id": "P4:OV12",
+        "kind": "DATA",
+        "part_in_s": 79.6,
+        "part_out_s": 83.6,
+        "duration_s": 4.0,
+        "film_in_s": 437.74,
+        "film_out_s": 441.74,
+        "static_hold_s": 1.6,
+        "priority": "P1_data",
+        "text": "8 mice · 4 treated / 4 untreated",
+        "word_anchor": "injected[79.28] eight[79.98] mice[80.32] ... treated[82.98] just four[84.02-84.38]",
+        "animation": "animated_ink_mouse_split_1.8s_draw_1.6s_hold_0.6s_out",
+        "placement": "period_cream_inset_right",
+        "fact_rows": [
+          19
+        ],
+        "spans_rows": [
+          "P4:04b.2"
+        ],
+        "crosses_cut": false
+      },
+      {
+        "id": "P4:OV13",
+        "kind": "SCALE",
+        "part_in_s": 87.5,
+        "part_out_s": 91.5,
+        "duration_s": 4.0,
+        "film_in_s": 445.64,
+        "film_out_s": 449.64,
+        "static_hold_s": 1.6,
+        "priority": "P1_data",
+        "text": "4 treated survived · 4 untreated died (12-year gap broken)",
+        "word_anchor": "all four untreated[87.32] mice died[88.44-88.96] while all four treated mice survived[91.60-92.30] (crosses cut 89.00s)",
+        "animation": "animated_ink_outcome_chart_1.8s_draw_1.6s_hold_0.6s_out",
+        "placement": "period_cream_inset_right",
+        "fact_rows": [
+          19
+        ],
+        "spans_rows": [
+          "P4:04c.1",
+          "P4:04c.2"
+        ],
+        "crosses_cut": true
+      },
+      {
+        "id": "P4:OV14",
+        "kind": "WHEN",
+        "part_in_s": 93.8,
+        "part_out_s": 96.8,
+        "duration_s": 3.0,
+        "film_in_s": 451.94,
+        "film_out_s": 454.94,
+        "static_hold_s": 2.3,
+        "priority": "P2_when",
+        "text": "August 1940 · The Lancet",
+        "word_anchor": "The[94.02] Lancet[94.14-94.80] in August[95.14] 1940[95.58-96.60]",
+        "animation": "ink_stamp_0.35s_in_0.35s_out",
+        "placement": "upper_left_clear",
+        "fact_rows": [
+          20
+        ],
+        "spans_rows": [
+          "P4:04d.1"
+        ],
+        "crosses_cut": false
+      },
+      {
+        "id": "P4:OV15",
+        "kind": "WHEN",
+        "part_in_s": 99.5,
+        "part_out_s": 103.2,
+        "duration_s": 3.7,
+        "film_in_s": 457.64,
+        "film_out_s": 461.34,
+        "static_hold_s": 3.0,
+        "priority": "P2_when",
+        "text": "Oxford, 1941",
+        "word_anchor": "injured[99.84] Oxford[100.32] policeman[100.72-101.36] in 1941[101.88-103.16] (crosses cut 101.70s)",
+        "animation": "ink_stamp_0.35s_in_0.35s_out",
+        "placement": "upper_left_clear",
+        "fact_rows": [
+          20
+        ],
+        "spans_rows": [
+          "P4:04d.2",
+          "P4:04d.3"
+        ],
+        "crosses_cut": true
+      },
+      {
+        "id": "P4:OV16",
+        "kind": "WHEN",
+        "part_in_s": 109.8,
+        "part_out_s": 112.9,
+        "duration_s": 3.1,
+        "film_in_s": 467.94,
+        "film_out_s": 471.04,
+        "static_hold_s": 2.4,
+        "priority": "P2_when",
+        "text": "1945 · Nobel Prize",
+        "word_anchor": "the[110.22] 1945[110.36-111.66] Nobel[111.80] Prize[112.26-112.82]",
+        "animation": "ink_stamp_0.35s_in_0.35s_out",
+        "placement": "upper_left_clear",
+        "fact_rows": [
+          20
+        ],
+        "spans_rows": [
+          "P4:04d.4"
+        ],
+        "crosses_cut": false
+      }
+    ],
+    "05": [
+      {
+        "id": "P5:OV01",
+        "kind": "WHEN",
+        "part_in_s": 0.15,
+        "part_out_s": 2.5,
+        "duration_s": 2.35,
+        "film_in_s": 484.39,
+        "film_out_s": 486.74,
+        "static_hold_s": 1.65,
+        "priority": "P2_when",
+        "text": "Minnesota, 1968",
+        "word_anchor": "In[0.10] nineteen[0.22] sixty-eight[0.72-1.38] 3M chemist[2.14-2.62]",
+        "animation": "ink_stamp_0.35s_in_0.35s_out",
+        "placement": "upper_left_clear",
+        "fact_rows": [
+          21
+        ],
+        "spans_rows": [
+          "P5:02"
+        ],
+        "crosses_cut": false
+      },
+      {
+        "id": "P5:OV02",
+        "kind": "WHO",
+        "part_in_s": 2.65,
+        "part_out_s": 6.25,
+        "duration_s": 3.6,
+        "film_in_s": 486.89,
+        "film_out_s": 490.49,
+        "static_hold_s": 2.9,
+        "priority": "P1_who",
+        "text": "Spencer Silver (1941–2021) — 3M senior chemist",
+        "word_anchor": "Spencer[2.72] Silver[3.26-3.72] tried to build a super strong adhesive[6.28] (crosses cut 5.63s)",
+        "animation": "lower_third_ink_0.35s_in_0.35s_out",
+        "placement": "lower_third",
+        "fact_rows": [
+          21
+        ],
+        "spans_rows": [
+          "P5:02",
+          "P5:02a.1"
+        ],
+        "crosses_cut": true
+      },
+      {
+        "id": "P5:OV03",
+        "kind": "LABEL",
+        "part_in_s": 9.5,
+        "part_out_s": 13.1,
+        "duration_s": 3.6,
+        "film_in_s": 493.74,
+        "film_out_s": 497.34,
+        "static_hold_s": 2.9,
+        "priority": "P3_label",
+        "text": "MICROSPHERES 1968",
+        "word_anchor": "spheres[9.68-10.22] acrylate[10.74] copolymer[11.42] microspheres[12.28-13.20] (crosses cut 9.64s)",
+        "animation": "ink_fade_0.35s_in_0.35s_out",
+        "placement": "upper_left_clear",
+        "fact_rows": [
+          21
+        ],
+        "spans_rows": [
+          "P5:02a.1",
+          "P5:02a.2"
+        ],
+        "crosses_cut": true
+      },
+      {
+        "id": "P5:OV04",
+        "kind": "DATA",
+        "part_in_s": 19.1,
+        "part_out_s": 23.1,
+        "duration_s": 4.0,
+        "film_in_s": 503.34,
+        "film_out_s": 507.34,
+        "static_hold_s": 1.6,
+        "priority": "P1_data",
+        "text": "Round spheres · point contact vs flat permanent film",
+        "word_anchor": "spheres[19.18] kept their round[20.10] shape instead of flattening into a permanent film[22.74-23.12]",
+        "animation": "animated_ink_cross_section_1.8s_draw_1.6s_hold_0.6s_out",
+        "placement": "period_cream_inset_right",
+        "fact_rows": [
+          21
+        ],
+        "spans_rows": [
+          "P5:02c.1"
+        ],
+        "crosses_cut": false
+      },
+      {
+        "id": "P5:OV05",
+        "kind": "WHEN",
+        "part_in_s": 34.8,
+        "part_out_s": 37.6,
+        "duration_s": 2.8,
+        "film_in_s": 519.04,
+        "film_out_s": 521.84,
+        "static_hold_s": 2.1,
+        "priority": "P2_when",
+        "text": "1972",
+        "word_anchor": "in[35.02] nineteen[35.16] seventy-two[35.64-36.34] (crosses cut 36.38s)",
+        "animation": "ink_stamp_0.35s_in_0.35s_out",
+        "placement": "upper_left_clear",
+        "fact_rows": [
+          21
+        ],
+        "spans_rows": [
+          "P5:02d.1",
+          "P5:02d.2"
+        ],
+        "crosses_cut": true
+      },
+      {
+        "id": "P5:OV06",
+        "kind": "WHEN",
+        "part_in_s": 40.6,
+        "part_out_s": 43.1,
+        "duration_s": 2.5,
+        "film_in_s": 524.84,
+        "film_out_s": 527.34,
+        "static_hold_s": 1.8,
+        "priority": "P2_when",
+        "text": "Minnesota, 1974",
+        "word_anchor": "Then[40.44] in nineteen[41.22] seventy-four[41.70-42.44]",
+        "animation": "ink_stamp_0.35s_in_0.35s_out",
+        "placement": "upper_left_clear",
+        "fact_rows": [
+          22
+        ],
+        "spans_rows": [
+          "P5:03a.1"
+        ],
+        "crosses_cut": false
+      },
+      {
+        "id": "P5:OV07",
+        "kind": "WHO",
+        "part_in_s": 43.25,
+        "part_out_s": 46.95,
+        "duration_s": 3.7,
+        "film_in_s": 527.49,
+        "film_out_s": 531.19,
+        "static_hold_s": 3.0,
+        "priority": "P1_who",
+        "text": "Art Fry (born 1931) — 3M chemical engineer",
+        "word_anchor": "engineer[42.92] Art[43.58] Fry[43.90-44.32] grew frustrated at church choir practice[46.80] (crosses cut 44.40s)",
+        "animation": "lower_third_ink_0.35s_in_0.35s_out",
+        "placement": "lower_third",
+        "fact_rows": [
+          22
+        ],
+        "spans_rows": [
+          "P5:03a.1",
+          "P5:03a.2"
+        ],
+        "crosses_cut": true
+      },
+      {
+        "id": "P5:OV08",
+        "kind": "WHEN",
+        "part_in_s": 58.6,
+        "part_out_s": 62.4,
+        "duration_s": 3.8,
+        "film_in_s": 542.84,
+        "film_out_s": 546.64,
+        "static_hold_s": 3.1,
+        "priority": "P2_when",
+        "text": "1977 · Press 'n Peel",
+        "word_anchor": "early[58.66] nineteen[58.94] seventy-seven[59.42-60.06] Press and Peel[61.42-62.34]",
+        "animation": "ink_stamp_0.35s_in_0.35s_out",
+        "placement": "upper_left_clear",
+        "fact_rows": [
+          23
+        ],
+        "spans_rows": [
+          "P5:03.1"
+        ],
+        "crosses_cut": false
+      },
+      {
+        "id": "P5:OV09",
+        "kind": "WHEN",
+        "part_in_s": 64.0,
+        "part_out_s": 67.4,
+        "duration_s": 3.4,
+        "film_in_s": 548.24,
+        "film_out_s": 551.64,
+        "static_hold_s": 2.7,
+        "priority": "P2_when",
+        "text": "Boise, 1978",
+        "word_anchor": "nineteen[64.14] seventy-eight[64.66-65.36] offices across Boise[67.80] (crosses cut 66.54s)",
+        "animation": "ink_stamp_0.35s_in_0.35s_out",
+        "placement": "upper_left_clear",
+        "fact_rows": [
+          23
+        ],
+        "spans_rows": [
+          "P5:03.2",
+          "P5:03.3"
+        ],
+        "crosses_cut": true
+      },
+      {
+        "id": "P5:OV10",
+        "kind": "LABEL",
+        "part_in_s": 67.6,
+        "part_out_s": 70.6,
+        "duration_s": 3.0,
+        "film_in_s": 551.84,
+        "film_out_s": 554.84,
+        "static_hold_s": 2.3,
+        "priority": "P3_label",
+        "text": "BOISE BLITZ 1978",
+        "word_anchor": "Boise[67.80] Idaho[68.40] with free samples[69.48-70.48]",
+        "animation": "ink_fade_0.35s_in_0.35s_out",
+        "placement": "upper_left_clear",
+        "fact_rows": [
+          23
+        ],
+        "spans_rows": [
+          "P5:03.3"
+        ],
+        "crosses_cut": false
+      },
+      {
+        "id": "P5:OV11",
+        "kind": "DATA",
+        "part_in_s": 71.4,
+        "part_out_s": 75.2,
+        "duration_s": 3.8,
+        "film_in_s": 555.64,
+        "film_out_s": 559.44,
+        "static_hold_s": 1.4,
+        "priority": "P1_data",
+        "text": "90% Boise buyer intent · 9 of 10 offices",
+        "word_anchor": "Ninety[71.48] percent[71.92] of testers[72.54-73.10] nine[73.62] out of every ten[74.88] offices[75.28-75.84]",
+        "animation": "animated_ink_bar_chart_1.8s_draw_1.4s_hold_0.6s_out",
+        "placement": "period_cream_inset_right",
+        "fact_rows": [
+          23
+        ],
+        "spans_rows": [
+          "P5:03c"
+        ],
+        "crosses_cut": false
+      },
+      {
+        "id": "P5:OV12",
+        "kind": "FACT",
+        "part_in_s": 75.35,
+        "part_out_s": 77.85,
+        "duration_s": 2.5,
+        "film_in_s": 559.59,
+        "film_out_s": 562.09,
+        "static_hold_s": 1.8,
+        "priority": "P2_fact",
+        "text": "90% wanted to buy",
+        "word_anchor": "offices[75.28] said[76.32] they would buy[76.86] them[77.16-77.36] (crosses cut 76.84s)",
+        "animation": "cream_card_0.35s_in_0.35s_out",
+        "placement": "upper_right_clear",
+        "fact_rows": [
+          23
+        ],
+        "spans_rows": [
+          "P5:03c",
+          "P5:03d.1"
+        ],
+        "crosses_cut": true
+      },
+      {
+        "id": "P5:OV13",
+        "kind": "WHEN",
+        "part_in_s": 78.3,
+        "part_out_s": 82.2,
+        "duration_s": 3.9,
+        "film_in_s": 562.54,
+        "film_out_s": 566.44,
+        "static_hold_s": 3.2,
+        "priority": "P2_when",
+        "text": "United States, April 1980",
+        "word_anchor": "In[78.26] April[78.44] nineteen[78.82] eighty[79.26-79.64] Post-it Notes launched[81.84-82.22] (crosses cut 80.85s)",
+        "animation": "ink_stamp_0.35s_in_0.35s_out",
+        "placement": "upper_left_clear",
+        "fact_rows": [
+          23
+        ],
+        "spans_rows": [
+          "P5:03d.1",
+          "P5:03d.2"
+        ],
+        "crosses_cut": true
+      },
+      {
+        "id": "P5:OV14",
+        "kind": "LABEL",
+        "part_in_s": 85.0,
+        "part_out_s": 87.6,
+        "duration_s": 2.6,
+        "film_in_s": 569.24,
+        "film_out_s": 571.84,
+        "static_hold_s": 1.9,
+        "priority": "P3_label",
+        "text": "1839 TO 1974 TIMELINE",
+        "word_anchor": "Look[84.98] across one hundred and thirty-five[86.32] years[87.08-87.52]",
+        "animation": "ink_fade_0.35s_in_0.35s_out",
+        "placement": "upper_left_clear",
+        "fact_rows": [
+          24
+        ],
+        "spans_rows": [
+          "P5:04"
+        ],
+        "crosses_cut": false
+      },
+      {
+        "id": "P5:OV15",
+        "kind": "DATA",
+        "part_in_s": 87.8,
+        "part_out_s": 91.6,
+        "duration_s": 3.8,
+        "film_in_s": 572.04,
+        "film_out_s": 575.84,
+        "static_hold_s": 1.0,
+        "priority": "P1_data",
+        "text": "1839–1974 · 135 years, 5 laboratories (1839/44 · 1903/09 · 1928/40 · 1956/60 · 1968/74/80)",
+        "word_anchor": "from[87.92] Goodyear's[88.18] stove to Fry's[89.58] hymnal[90.08-90.54] (crosses cut 90.94s)",
+        "animation": "animated_ink_master_timeline_2.2s_unfurl_1.0s_hold_0.6s_out",
+        "placement": "period_cream_scroll_overlay",
+        "fact_rows": [
+          9,
+          10,
+          13,
+          14,
+          16,
+          19,
+          1,
+          7,
+          21,
+          22,
+          23,
+          24
+        ],
+        "spans_rows": [
+          "P5:04",
+          "P5:04a"
+        ],
+        "crosses_cut": true
+      },
+      {
+        "id": "P5:OV16",
+        "kind": "WHEN",
+        "part_in_s": 105.0,
+        "part_out_s": 108.4,
+        "duration_s": 3.4,
+        "film_in_s": 589.24,
+        "film_out_s": 592.64,
+        "static_hold_s": 2.7,
+        "priority": "P2_when",
+        "text": "1945",
+        "word_anchor": "And[104.90] in[105.04] nineteen[105.18] forty-five[105.72-106.48] radar tube (crosses cut 108.23s)",
+        "animation": "ink_stamp_0.35s_in_0.35s_out",
+        "placement": "upper_left_clear",
+        "fact_rows": [
+          24
+        ],
+        "spans_rows": [
+          "P5:05a.1",
+          "P5:05a.2"
+        ],
+        "crosses_cut": true
+      }
+    ]
+  },
+  "shorts": {
+    "S01": [
+      {
+        "id": "S01:OV01",
+        "kind": "CAPTION_F0",
+        "in_s": 0.0,
+        "out_s": 2.0,
+        "duration_s": 2.0,
+        "static_hold_s": 1.65,
+        "priority": "P0_frame0_caption",
+        "text": "One wrong resistor was 100× TOO BIG",
+        "word_anchor": "Frame 0 opening (0.00-2.00s, concrete fact line 1)",
+        "animation": "present_frame0_fade_out_0.35s",
+        "placement": "upper_centre_safe_9x16",
+        "spans_rows": [
+          "S01:R1"
+        ],
+        "crosses_cut": false,
+        "fact_rows": [
+          2
+        ]
+      },
+      {
+        "id": "S01:OV02",
+        "kind": "TEACH_OVERLAY",
+        "in_s": 6.32,
+        "out_s": 8.59,
+        "duration_s": 2.27,
+        "static_hold_s": 1.67,
+        "priority": "P1_teach_overlay_j6033_locked",
+        "text": "10kΩ → 1MΩ",
+        "word_anchor": "100[6.35-6.89] times[6.97-7.42] the[7.46] resistance[7.57-8.25] + 0.34s tail (J6033 lock)",
+        "animation": "hand_inked_0.30s_in_1.67s_hold_0.30s_out",
+        "placement": "16x9_centre_band_clear_of_0_2s_and_9_14s",
+        "spans_rows": [
+          "S01:R2",
+          "S01:R3"
+        ],
+        "crosses_cut": true,
+        "cross_cut_note": "Explicitly crosses the S01:R2 -> S01:R3 picture cut at 8.46 s (6.32-8.46 s over S01:R2, 8.46-8.59 s 0.13 s fade-out tail over S01:R3); clear of 9.00 s title banner by 0.41 s.",
+        "fact_rows": [
+          2
+        ]
+      },
+      {
+        "id": "S01:OV03",
+        "kind": "TITLE_BANNER",
+        "in_s": 9.0,
+        "out_s": 14.0,
+        "duration_s": 5.0,
+        "static_hold_s": 4.4,
+        "priority": "P2_long_title_banner_j6183",
+        "text": "Accidental Inventions: 5 Mistakes That Worked",
+        "word_anchor": "Locked Shorts house title banner window 9.00-14.00 s (never spoken; SHORTS_SCRIPTS_v03.md)",
+        "animation": "soft_fade_0.30s_in_0.30s_out_house_title_banner",
+        "placement": "top_safe_band_9x16",
+        "spans_rows": [
+          "S01:R3",
+          "S01:R4"
+        ],
+        "crosses_cut": true,
+        "cross_cut_note": "Explicitly crosses the S01:R3 -> S01:R4 picture cut at 13.56 s (9.00-13.56 s over S01:R3, 13.56-14.00 s over S01:R4).",
+        "fact_rows": [
+          1
+        ]
+      },
+      {
+        "id": "S01:OV04",
+        "kind": "R7_LOWER_THIRD",
+        "in_s": 14.0,
+        "out_s": 18.44,
+        "duration_s": 4.44,
+        "static_hold_s": 3.84,
+        "priority": "P2_r7_lower_third",
+        "text": "Full story on History of Science",
+        "word_anchor": "Locked R7 window 14.00 s -> total_cut_s (18.74) - 0.30 s = 18.44 s (exits as 0.30 s Frame-0 loop crossfade starts)",
+        "animation": "soft_fade_0.30s_in_0.30s_out",
+        "placement": "lower_third_safe_9x16",
+        "spans_rows": [
+          "S01:R4",
+          "S01:LOOP"
+        ],
+        "crosses_cut": true,
+        "cross_cut_note": "Runs 14.00-18.34 s over S01:R4 and 18.34-18.44 s over S01:R4's 0.10 s post-VO breath, exiting cleanly at 18.44 s before the 0.30 s Frame-0 loop dissolve (18.44-18.74 s).",
+        "fact_rows": [
+          7
+        ]
+      }
+    ],
+    "S02": [
+      {
+        "id": "S02:OV01",
+        "kind": "CAPTION_F0",
+        "in_s": 0.0,
+        "out_s": 2.0,
+        "duration_s": 2.0,
+        "static_hold_s": 1.65,
+        "priority": "P0_frame0_caption",
+        "text": "Microscopic glue spheres PEEL CLEAN",
+        "word_anchor": "Frame 0 opening (0.00-2.00s, concrete fact line 1)",
+        "animation": "present_frame0_fade_out_0.35s",
+        "placement": "upper_centre_safe_9x16",
+        "spans_rows": [
+          "S02:R1"
+        ],
+        "crosses_cut": false,
+        "fact_rows": [
+          21
+        ]
+      },
+      {
+        "id": "S02:OV02",
+        "kind": "TITLE_BANNER",
+        "in_s": 9.0,
+        "out_s": 14.0,
+        "duration_s": 5.0,
+        "static_hold_s": 4.4,
+        "priority": "P2_long_title_banner_j6183",
+        "text": "Accidental Inventions: 5 Mistakes That Worked",
+        "word_anchor": "Locked Shorts house title banner window 9.00-14.00 s (never spoken; S02 has NO teach overlay per J6183/J6033)",
+        "animation": "soft_fade_0.30s_in_0.30s_out_house_title_banner",
+        "placement": "top_safe_band_9x16",
+        "spans_rows": [
+          "S02:R3",
+          "S02:R4"
+        ],
+        "crosses_cut": true,
+        "cross_cut_note": "Explicitly crosses the S02:R3 -> S02:R4 picture cut at 13.38 s (9.00-13.38 s over S02:R3, 13.38-14.00 s over S02:R4).",
+        "fact_rows": [
+          21
+        ]
+      },
+      {
+        "id": "S02:OV03",
+        "kind": "R7_LOWER_THIRD",
+        "in_s": 14.0,
+        "out_s": 18.35,
+        "duration_s": 4.35,
+        "static_hold_s": 3.75,
+        "priority": "P2_r7_lower_third",
+        "text": "Full story on History of Science",
+        "word_anchor": "Locked R7 window 14.00 s -> total_cut_s (18.65) - 0.30 s = 18.35 s (exits as 0.30 s Frame-0 loop crossfade starts)",
+        "animation": "soft_fade_0.30s_in_0.30s_out",
+        "placement": "lower_third_safe_9x16",
+        "spans_rows": [
+          "S02:R4",
+          "S02:LOOP"
+        ],
+        "crosses_cut": true,
+        "cross_cut_note": "Runs 14.00-18.25 s over S02:R4 and 18.25-18.35 s over S02:R4's 0.10 s post-VO breath, exiting cleanly at 18.35 s before the 0.30 s Frame-0 loop dissolve (18.35-18.65 s).",
+        "fact_rows": [
+          23
+        ]
+      }
+    ]
+  }
+}
