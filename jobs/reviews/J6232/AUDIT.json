@@ -1,0 +1,83 @@
+{
+  "reviewed_head": "ff53a697859280ad485248167e4ab9a704f2585e",
+  "method": "Independent JSON recalculation; 0.005 s in-word tolerance; no audio/motion perception",
+  "boards": [
+    {
+      "path": "07_Edit-Project/parts/part-01_plates_v02.json",
+      "sha256": "3a54653f965499a889a15e971ee56c0b157b032425823b0d634a196da84d63b9",
+      "word_sha256_matches": true,
+      "internal_boundaries": 25,
+      "in_word_cuts": [],
+      "min_hold_s": 4.01,
+      "max_hold_s": 5.51,
+      "generation_disabled": true
+    },
+    {
+      "path": "07_Edit-Project/parts/part-02_plates_v02.json",
+      "sha256": "d63c085cb049421f384234b9711641732aa40d2026681eda8064a93eec3a37f3",
+      "word_sha256_matches": true,
+      "internal_boundaries": 25,
+      "in_word_cuts": [],
+      "min_hold_s": 4.0,
+      "max_hold_s": 5.87,
+      "generation_disabled": true
+    },
+    {
+      "path": "07_Edit-Project/parts/part-03_plates_v02.json",
+      "sha256": "7ede0e20e6b35067482dcf332ed4d4a02e26424f4360cacdddd4c503e8b4e98a",
+      "word_sha256_matches": true,
+      "internal_boundaries": 19,
+      "in_word_cuts": [],
+      "min_hold_s": 4.19,
+      "max_hold_s": 5.99,
+      "generation_disabled": true
+    },
+    {
+      "path": "07_Edit-Project/parts/part-04_plates_v02.json",
+      "sha256": "14b0d4724c8a6d0256bd41f993b68913fb0b7fba78e39c5ddb5ce28df6bcaeec",
+      "word_sha256_matches": true,
+      "internal_boundaries": 24,
+      "in_word_cuts": [],
+      "min_hold_s": 4.08,
+      "max_hold_s": 5.8,
+      "generation_disabled": true
+    },
+    {
+      "path": "07_Edit-Project/parts/part-05_plates_v02.json",
+      "sha256": "f491feb5c0b30704e8f31c8fc7b9eb81978b3c056fb2bf28922bd205d2ce6b29",
+      "word_sha256_matches": true,
+      "internal_boundaries": 24,
+      "in_word_cuts": [],
+      "min_hold_s": 4.02,
+      "max_hold_s": 5.95,
+      "generation_disabled": true
+    },
+    {
+      "path": "10_Shorts/S01_plates_v02.json",
+      "sha256": "f339deb4646ff48071332c3ec78e7b436b532cbe193f58e145af6a1d8473d1de",
+      "word_sha256_matches": true,
+      "internal_boundaries": 4,
+      "in_word_cuts": [],
+      "min_hold_s": 0.4,
+      "max_hold_s": 5.11,
+      "generation_disabled": true
+    },
+    {
+      "path": "10_Shorts/S02_plates_v02.json",
+      "sha256": "2fc2b33efec6334e178c16ea2e2bba26676833b45e11ddcac9d7e76f86bc10f9",
+      "word_sha256_matches": true,
+      "internal_boundaries": 4,
+      "in_word_cuts": [],
+      "min_hold_s": 0.4,
+      "max_hold_s": 5.22,
+      "generation_disabled": true
+    }
+  ],
+  "totals": {
+    "rows": 137,
+    "omni": 34,
+    "lite": 96,
+    "standard_video_credits": 1134,
+    "lower_priority_video_credits": 654
+  }
+}

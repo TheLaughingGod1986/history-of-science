@@ -1,0 +1,16 @@
+Traceback (most recent call last):
+  File "/Volumes/MiniWork/scratch/J6115-hos-execution/jobs/reviews/J6115_EXEC_v03/still_driver.py", line 396, in <module>
+    {'dry-run': dry_run, 'submit': submit}[sys.argv[1]]()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/Volumes/MiniWork/scratch/J6115-hos-execution/jobs/reviews/J6115_EXEC_v03/still_driver.py", line 359, in submit
+    preupload(page, st, refs, attrib, acc)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Volumes/MiniWork/scratch/J6115-hos-execution/jobs/reviews/J6115_EXEC_v03/still_driver.py", line 157, in preupload
+    before = attrib.snapshot(page); balance = base.read_live_balance(page)
+                                              ~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "/Volumes/MiniWork/scratch/J6115-hos-execution/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/_mint_flow_v01_pass1.py", line 2280, in read_live_balance
+    verify_account_list(evidence.get("accounts"))
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Volumes/MiniWork/scratch/J6115-hos-execution/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/_mint_flow_v01_pass1.py", line 202, in verify_account_list
+    raise GuardError("live Flow account is missing or ambiguous")
+j5730_base.GuardError: live Flow account is missing or ambiguous

@@ -1,0 +1,86 @@
+[
+  {
+    "source": "hos137_s01_scriptv03_t1.wav",
+    "output": "hos137_s01_scriptv03_t1_fallback.wav",
+    "atempo": 1.03,
+    "pause_cuts": [],
+    "reason": "Total cut exceeded 19 seconds. Tempo alone suffices; all pauses preserved.",
+    "duration_s": 18.337688,
+    "total_cut_s": 18.737688,
+    "sha256": "7e75c5cab8007101594f22bf5af7269572bcbf87b97071e50271b779a5a9ddd5",
+    "length_gate": "PASS",
+    "api_calls": [
+      {
+        "settings_sent": {
+          "stability": 0.34,
+          "similarity_boost": 0.78,
+          "style": 0.42,
+          "speed": 1.04,
+          "use_speaker_boost": true
+        },
+        "history_item_id": "1LBGsSfD5GjXAsA08EVw",
+        "request_id": "VazllULFzlozmcWMOWOX",
+        "character_cost_header": "101",
+        "applied_settings": {
+          "stability": 0.5
+        },
+        "history_char_delta": 101,
+        "history_model_id": "eleven_v3",
+        "history_record": {
+          "history_item_id": "1LBGsSfD5GjXAsA08EVw",
+          "request_id": "VazllULFzlozmcWMOWOX",
+          "model_id": "eleven_v3",
+          "output_format": "mp3_44100_128",
+          "settings": {
+            "stability": 0.5
+          },
+          "character_count_change": 101
+        },
+        "text_sha256": "fe505d20853fee16f419d76d404dad5d08ffc480e146260f59c3039cd5dcde9a"
+      }
+    ],
+    "submitted_characters": 229
+  },
+  {
+    "source": "hos137_s02_scriptv03_t1.wav",
+    "output": "hos137_s02_scriptv03_t1_fallback.wav",
+    "atempo": 1.03,
+    "pause_cuts": [],
+    "reason": "Total cut exceeded 19 seconds. Tempo alone suffices; all pauses preserved.",
+    "duration_s": 18.251854,
+    "total_cut_s": 18.651854,
+    "sha256": "d3151d85d408dd197c0e43187058735b48b5e0bad6c5a8798c09c125e747af5f",
+    "length_gate": "PASS",
+    "api_calls": [
+      {
+        "settings_sent": {
+          "stability": 0.34,
+          "similarity_boost": 0.78,
+          "style": 0.42,
+          "speed": 1.04,
+          "use_speaker_boost": true
+        },
+        "history_item_id": "7SeDwGaHmA9lNgPEaRjX",
+        "request_id": "k6DNpFM4IDuI8S0aYNXU",
+        "character_cost_header": "96",
+        "applied_settings": {
+          "stability": 0.5
+        },
+        "history_char_delta": 96,
+        "history_model_id": "eleven_v3",
+        "history_record": {
+          "history_item_id": "7SeDwGaHmA9lNgPEaRjX",
+          "request_id": "k6DNpFM4IDuI8S0aYNXU",
+          "model_id": "eleven_v3",
+          "output_format": "mp3_44100_128",
+          "settings": {
+            "stability": 0.5
+          },
+          "character_count_change": 96
+        },
+        "text_sha256": "fafa680193e40e554fde40b2483f68b246dedc087c29570da142c8fa08a5754c"
+      }
+    ],
+    "submitted_characters": 219
+  }
+]

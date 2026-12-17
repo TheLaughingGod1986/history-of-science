@@ -1,0 +1,133 @@
+{
+  "stem": "hos137_s01_v03",
+  "channel": "hos",
+  "voice_preset": "legacy",
+  "voice": "Ben Orbit Narrator",
+  "voice_id": "kDch6ACCIpqgQ0NsU9kk",
+  "model_id": "eleven_v3",
+  "settings": {
+    "stability": 0.34,
+    "similarity_boost": 0.78,
+    "style": 0.42,
+    "speed": 1.04,
+    "use_speaker_boost": true
+  },
+  "settings_sent": {
+    "stability": 0.34,
+    "similarity_boost": 0.78,
+    "style": 0.42,
+    "speed": 1.04,
+    "use_speaker_boost": true
+  },
+  "settings_applied": {
+    "stability": 0.5
+  },
+  "api_calls": [
+    {
+      "settings_sent": {
+        "stability": 0.34,
+        "similarity_boost": 0.78,
+        "style": 0.42,
+        "speed": 1.04,
+        "use_speaker_boost": true
+      },
+      "history_item_id": "hIXA2Jh5ZrNQrmiTfC5c",
+      "request_id": "uHyyeWcTQFJzErCsl5L8",
+      "character_cost_header": "132",
+      "applied_settings": {
+        "stability": 0.5
+      },
+      "history_char_delta": 132,
+      "history_model_id": "eleven_v3",
+      "history_record": {
+        "history_item_id": "hIXA2Jh5ZrNQrmiTfC5c",
+        "request_id": "uHyyeWcTQFJzErCsl5L8",
+        "model_id": "eleven_v3",
+        "output_format": "mp3_44100_128",
+        "settings": {
+          "stability": 0.5
+        },
+        "character_count_change": 132
+      },
+      "text_sha256": "d62d5bc0a791de946840c7c030051f6776ca6c28abcaa60b9e32ae1658350a63"
+    }
+  ],
+  "orders": [
+    "J6027 CHIEF_VO_RULING_J6027.md"
+  ],
+  "retake_of": null,
+  "chapters": [
+    {
+      "title": "take",
+      "chars": 299,
+      "duration_s": 25.12
+    }
+  ],
+  "gap_s": 0.7,
+  "spoken_chars": 299,
+  "words": 43,
+  "duration_s": 25.12,
+  "loudness": {
+    "lufs_integrated": -20.7,
+    "mean_volume_db": -23.8,
+    "max_volume_db": -3.8
+  },
+  "sha256_mp3": "ffd5308b3a54223c2e19b5098dc32ab0b02445bc28c4884338acadb564a86ca4",
+  "scribe": {
+    "transcript": "One wrong resistor sparked modern battery pacemakers. Greatbatch accidentally grabbed 100 times the resistance. His circuit pulsed 1.8 milliseconds. Then it paused one second, matching a human heartbeat and launching implantable pacing in 1960, proving once again how",
+    "script_words": 42,
+    "scribe_words": 39,
+    "match_rate_pct": 83.33,
+    "exact_match": false,
+    "mismatches": [
+      {
+        "op": "replace",
+        "script": [
+          "one",
+          "hundred"
+        ],
+        "scribe": [
+          "100"
+        ]
+      },
+      {
+        "op": "replace",
+        "script": [
+          "one",
+          "point",
+          "eight"
+        ],
+        "scribe": [
+          "1",
+          "8"
+        ]
+      },
+      {
+        "op": "replace",
+        "script": [
+          "nineteen",
+          "sixty"
+        ],
+        "scribe": [
+          "1960"
+        ]
+      }
+    ]
+  },
+  "vo_check": "REVIEW",
+  "credits": {
+    "before": {
+      "used": 73913,
+      "limit": 128179,
+      "remaining": 54266
+    },
+    "after": {
+      "used": 73913,
+      "limit": 128179,
+      "remaining": 54266
+    },
+    "counter_delta": 0
+  },
+  "text": "One wrong resistor sparked modern battery pacemakers, Greatbatch accidentally grabbed one hundred times the resistance, His circuit pulsed one point eight milliseconds, Then it paused one second, matching a human heartbeat and launching implantable pacing in nineteen sixty — proving once again how…",
+  "made_at": "2026-12-16T17:31:09+0000"
+}

@@ -1,0 +1,116 @@
+{
+  "file": "02_Video-Projects/137_Accidental-Inventions-That-Changed-The-World/02_Voiceover/J3739_shorts_v03/hos137_s01_scriptv03_t1_fallback.wav",
+  "part": null,
+  "fails": [],
+  "warns": [
+    "pace 111 wpm (< 145); expect a long film — see STUDIO_PLAYBOOK.md §4 speed",
+    "replace at ~0:03.02: script 'modern battery pacemakers greatbatch grabbed times the' / heard 'modern battery pacemakers great batch grabbed times the' — sounds alike (likely the transcriber); listen"
+  ],
+  "duration_s": 18.34,
+  "duration": "0:18.34",
+  "mean_db": -22.6,
+  "peak_db": -3.9,
+  "pauses_over_1s": [],
+  "asr": "faster-whisper small.en",
+  "script_words": 28,
+  "heard_words": 29,
+  "wpm": 111,
+  "word_diffs": [
+    {
+      "at": "0:03.02",
+      "op": "replace",
+      "sounds_alike": true,
+      "script": "modern battery pacemakers greatbatch grabbed times the",
+      "heard": "modern battery pacemakers great batch grabbed times the"
+    }
+  ],
+  "first_minute": {},
+  "endpoint": {
+    "sample_rate": 48000,
+    "channels": 2,
+    "frames": 880209,
+    "duration_s": 18.337688,
+    "frame_ms": 10,
+    "frame_stride": 1,
+    "last_10ms_rms_db": -34.09,
+    "max_last_100ms_rms_db": -22.39,
+    "last_frame_samples": [
+      -0.023071,
+      -0.023071
+    ],
+    "last_frame_dbfs": -32.74,
+    "last_200ms_10ms_db": [
+      -21.99,
+      -21.23,
+      -21.37,
+      -21.19,
+      -23.39,
+      -24.57,
+      -23.18,
+      -22.29,
+      -21.41,
+      -22.06,
+      -22.39,
+      -24.29,
+      -25.01,
+      -26.46,
+      -27.69,
+      -28.04,
+      -28.18,
+      -28.38,
+      -29.55,
+      -34.09
+    ],
+    "trailing_below_minus45_s": 0.0,
+    "path": "02_Video-Projects/137_Accidental-Inventions-That-Changed-The-World/02_Voiceover/J3739_shorts_v03/hos137_s01_scriptv03_t1_fallback.wav",
+    "format": "wav",
+    "completeness": {
+      "complete": true,
+      "format": "wav",
+      "reasons": [],
+      "details": {
+        "valid_riff": true,
+        "file_bytes": 3520914,
+        "declared_riff_bytes": 3520914,
+        "declared_data_bytes": 3520836,
+        "actual_data_bytes": 3520836,
+        "block_align": 4,
+        "nframes": 880209,
+        "byte_count_exact": true
+      }
+    },
+    "last_word": {
+      "word": "how",
+      "start_s": 17.7,
+      "end_s": 18.18,
+      "duration_s": 0.48
+    },
+    "gate": {
+      "verdict": "PASS",
+      "fails": [],
+      "warns": [],
+      "review_flag": false,
+      "checks": {
+        "file_complete": true,
+        "last_word_ok": true,
+        "no_high_level_chop": true
+      },
+      "thresholds": {
+        "review_db": -25.0,
+        "chop_fail_db": -18.0,
+        "min_word_duration_s": 0.06,
+        "retired_raw_decay_gate": "150 ms below -45 dB retired per J5705 Chief disposition"
+      },
+      "delivery_rule": {
+        "curve": "qsin",
+        "min_ms": 30,
+        "max_ms": 50,
+        "window_ms": 50,
+        "target_tail_dbfs": -50.0,
+        "requires_verified_complete_tail": true,
+        "source": "J2286 / J5705 Chief disposition"
+      }
+    }
+  },
+  "verdict": "PASS"
+}

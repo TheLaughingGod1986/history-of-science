@@ -1,0 +1,157 @@
+--- /Users/benjaminoats/_desk/J6160/wt/jobs/reviews/J6158_S1/test_predecessor_check.py	2026-12-16 16:35:26
++++ test_predecessor_check.py	2026-12-16 17:18:10
+@@ -14,7 +14,7 @@
+ 
+ class Fixture:
+     def __init__(self, td):
+-        t = Path(td); self.t = t
++        t = Path(td).resolve(); self.t = t  # J6163 v02 adaptation: macOS temp roots sit under linked /var; v02 refuses any linked component
+         self.evid = t / 'J6115/evidence'; self.evid.mkdir(parents=True)
+         self.attempt = self.evid / 'P3_08b.attempt.json'; self.attempt.write_bytes(b'{"row_id":"P3:08b"}\n')
+         self.log = t / 'J6115-still-v07.log'; self.log.write_bytes(b'Traceback ... GuardError\n')
+@@ -24,9 +24,9 @@
+         self.s1e = t / 'J6158-S1/evidence'; self.s1o = t / 'J6158_S1_p3_08b_still_v07'
+         self.pinned = {p: P._sha(p) for p in (self.attempt, self.log, self.armed)}
+ 
+-    def run(self, snap=CLEAN):
++    def run(self, snap=CLEAN, **kw):  # J6163 v02 adaptation: **kw passes successor_attempt
+         return P.verify(snap, pinned=self.pinned, done=self.done, j6115_evid=self.evid, j6115_out=self.out,
+-                        s1_evid=self.s1e, s1_out=self.s1o)
++                        s1_evid=self.s1e, s1_out=self.s1o, **kw)
+ 
+ 
+ class Predecessor(unittest.TestCase):
+@@ -112,6 +112,133 @@
+         self.assertEqual(P._sha(HERE.parent / 'J6115_EXEC_v03/still_driver.py'), ev['armed_driver_sha256'])
+ 
+ 
++class PathTypeRegressionsV02(unittest.TestCase):
++    """J6163 v02 regressions for J6162 findings 1-2 (each demonstrated false accept, plus path-component and dangling-link
++    variants). Temp fixtures only."""
++    def setUp(self):
++        self.td = tempfile.TemporaryDirectory(); self.f = Fixture(self.td.name); self.t = self.f.t
++    def tearDown(self):
++        for root, dirs, _ in os.walk(self.t):
++            for d in dirs: os.chmod(os.path.join(root, d), 0o700)
++        self.td.cleanup()
++    def stops(self, pattern, **kw):
++        with self.assertRaisesRegex(P.PredecessorMismatch, pattern): self.f.run(**kw)
++    def moved_link(self, p, dir_=False):
++        real = p.with_name(p.name + '.moved'); p.rename(real); p.symlink_to(real, target_is_directory=dir_); return real
++
++    # finding 1: predecessor evidence replaced by a link to the moved-aside original (bytes unchanged)
++    def test_exit_record_symlink_to_moved_record(self):
++        self.moved_link(self.f.done); self.stops(r'exit record missing or changed .*\(link: ')
++    def test_exit_record_dangling_link(self):
++        self.f.done.unlink(); self.f.done.symlink_to(self.t / 'nowhere.done'); self.stops(r'exit record .*\(link: ')
++    def test_predecessor_evidence_dir_symlink_to_moved_dir(self):
++        self.moved_link(self.f.evid, True)
++        with self.assertRaises(P.PredecessorMismatch) as cm: self.f.run()
++        m = str(cm.exception)
++        self.assertIn('missing predecessor artefact', m); self.assertIn('predecessor evidence dir missing', m)
++        self.assertIn('(link: ' + str(self.f.evid) + ')', m)
++    def test_predecessor_evidence_dir_dangling_link(self):
++        real = self.moved_link(self.f.evid, True); (real / 'P3_08b.attempt.json').unlink(); real.rmdir()
++        self.stops(r'predecessor evidence dir missing .*\(link: ')
++    def test_predecessor_parent_component_symlink(self):
++        self.moved_link(self.t / 'J6115', True)  # evidence dir path now crosses a linked parent
++        self.stops(r'predecessor evidence dir missing .*\(link: ' + str(self.t / 'J6115'))
++    def test_pinned_file_via_linked_parent(self):
++        d = self.t / 'logs'; d.mkdir(); log = d / 'J6115-still-v07.log'; log.write_bytes(b'stop\n')
++        self.f.pinned = {log: P._sha(log)}; self.f.run()
++        self.moved_link(d, True); self.stops(r'missing predecessor artefact .*\(link: ')
++    def test_pinned_dangling_link(self):
++        self.f.log.unlink(); self.f.log.symlink_to(self.t / 'nowhere.log'); self.stops(r'missing predecessor artefact .*\(link: ')
++    def test_attempt_entry_replaced_by_directory(self):
++        self.f.attempt.unlink(); self.f.attempt.mkdir()
++        self.stops(r'missing predecessor artefact .*\(dir: ')
++    def test_predecessor_output_dir_symlink_or_file(self):
++        self.moved_link(self.f.out, True); self.stops(r'predecessor output dir missing .*\(link: ')
++        self.f.out.unlink(); self.f.out.write_bytes(b''); self.stops(r'predecessor output dir missing .*\(file: ')
++        self.f.out.unlink(); self.f.out.symlink_to(self.t / 'nowhere'); self.stops(r'predecessor output dir missing .*\(link: ')
++
++    # finding 2: successor targets must be genuinely absent or a real empty directory
++    def test_successor_evidence_regular_file(self):
++        self.f.s1e.parent.mkdir(parents=True); self.f.s1e.write_bytes(b'collision\n')
++        self.stops(r'successor evidence not fresh: .* is file')
++    def test_successor_output_regular_file(self):
++        self.f.s1o.write_bytes(b'collision\n'); self.stops(r'successor output not fresh: .* is file')
++    def test_successor_targets_symlink_to_empty_dir(self):
++        for target in (self.f.s1e, self.f.s1o):
++            with self.subTest(target=target.name):
++                real = self.t / ('empty_' + target.name); real.mkdir(parents=True)
++                target.parent.mkdir(parents=True, exist_ok=True); target.symlink_to(real, target_is_directory=True)
++                self.stops(r'not fresh: .* is link'); target.unlink()
++    def test_successor_targets_dangling_link(self):
++        for target in (self.f.s1e, self.f.s1o):
++            with self.subTest(target=target.name):
++                target.parent.mkdir(parents=True, exist_ok=True); target.symlink_to(self.t / 'nowhere')
++                self.stops(r'not fresh: .* is link'); target.unlink()
++    def test_successor_parent_component_symlink(self):
++        real = self.t / 'elsewhere'; real.mkdir(); (self.t / 'J6158-S1').symlink_to(real, target_is_directory=True)
++        self.stops(r'successor evidence not fresh: .* is link \(' + str(self.t / 'J6158-S1') + r'\)')
++    def test_successor_parent_dangling_link(self):
++        (self.t / 'J6158-S1').symlink_to(self.t / 'nowhere'); self.stops(r'successor evidence not fresh: .* is link')
++    def test_successor_parent_is_regular_file(self):
++        (self.t / 'J6158-S1').write_bytes(b''); self.stops(r'successor evidence not fresh: .* is other')
++    def test_successor_fifo(self):
++        os.mkfifo(self.f.s1o); self.stops(r'successor output not fresh: .* is other')
++    def test_successor_uninspectable(self):
++        par = self.t / 'J6158-S1'; par.mkdir(); os.chmod(par, 0)
++        if os.access(par, os.X_OK): self.skipTest('running with privileges that bypass permissions')
++        self.stops(r'successor evidence not fresh: .* is error .*PermissionError')
++    def test_relative_paths_refused(self):
++        self.f.s1o = Path('relative/successor_output'); self.stops(r'successor output not fresh: .* is error \(relative')
++    def test_absent_and_empty_real_dirs_still_accepted(self):
++        r = self.f.run(); self.assertEqual(r['s1_evidence']['kind'], 'absent'); self.assertEqual(r['mode'], 'fresh')
++        self.f.s1e.mkdir(parents=True); self.f.s1o.mkdir(); r = self.f.run()
++        self.assertEqual((r['s1_evidence'], r['s1_output']), (dict(kind='dir', entries=[]), dict(kind='dir', entries=[])))
++
++    # successor_attempt mode (the reviewed in-lock second check of PROPOSED_WIRING.diff)
++    def attempt(self, b=b'{"row_id":"P3:08b"}\n'):
++        self.f.s1e.mkdir(parents=True, exist_ok=True); a = self.f.s1e / 'P3_08b.attempt.json'; a.write_bytes(b)
++        return dict(name=a.name, sha256=P.hashlib.sha256(b).hexdigest())
++    def test_attempt_mode_accepts_exact_attempt_only(self):
++        ident = self.attempt(); r = self.f.run(successor_attempt=ident)
++        self.assertTrue(r['ok']); self.assertEqual(r['mode'], 'successor_attempt')
++        self.assertEqual(r['s1_evidence'], dict(kind='dir', entries=['P3_08b.attempt.json']))
++        self.stops(r'successor evidence not fresh: \[\'P3_08b.attempt.json\'\]')  # fresh mode still refuses it
++    def test_attempt_mode_wrong_bytes(self):
++        ident = self.attempt(); (self.f.s1e / ident['name']).write_bytes(b'{"edited":1}\n')
++        self.stops('successor attempt bytes differ', successor_attempt=ident)
++    def test_attempt_mode_extra_or_missing(self):
++        ident = self.attempt(); x = self.f.s1e / 'P3_08b.pre_ids.json'; x.write_bytes(b'{}\n')
++        self.stops('only P3_08b.attempt.json allowed', successor_attempt=ident); x.unlink()
++        (self.f.s1e / ident['name']).unlink(); self.stops('missing the expected attempt', successor_attempt=ident)
++        self.f.s1e.rmdir(); self.stops('missing the expected attempt', successor_attempt=ident)
++    def test_attempt_mode_name_mismatch_or_malformed(self):
++        ident = self.attempt()
++        self.stops('only P3_08b_x.attempt.json allowed', successor_attempt=dict(ident, name='P3_08b_x.attempt.json'))
++        for bad in (dict(ident, name='../P3_08b.attempt.json'), dict(ident, name='P3_08b.receipt.json'),
++                    dict(ident, sha256='0' * 63), dict(name=ident['name'])):
++            with self.subTest(bad=bad): self.stops('identity malformed', successor_attempt=bad)
++    def test_attempt_mode_attempt_is_link_or_dir_linked(self):
++        ident = self.attempt(); a = self.f.s1e / ident['name']; real = self.t / 'outside_attempt.json'
++        a.rename(real); a.symlink_to(real)  # same bytes, reached through a link
++        self.stops('is not a regular file', successor_attempt=ident); a.unlink(); real.rename(a)
++        self.f.run(successor_attempt=ident)
++        self.moved_link(self.f.s1e, True); self.stops(r'successor evidence not fresh: .* is link', successor_attempt=ident)
++    def test_attempt_mode_output_must_still_be_fresh(self):
++        ident = self.attempt(); self.f.s1o.write_bytes(b'png')
++        self.stops(r'successor output not fresh', successor_attempt=ident)
++
++    def test_checked_context_stops_before_body(self):
++        class Acc:
++            def snapshot(self): return CLEAN
++        entered = []
++        self.f.s1o.write_bytes(b'collision')
++        with self.assertRaises(P.PredecessorMismatch):
++            with P.checked(Acc(), pinned=self.f.pinned, done=self.f.done, j6115_evid=self.f.evid, j6115_out=self.f.out,
++                           s1_evid=self.f.s1e, s1_out=self.f.s1o):
++                entered.append(1)
++        self.assertEqual(entered, [])
++
++
+ class SuccessorBindings(unittest.TestCase):
+     def test_no_successor_path_reuses_j6115(self):
+         for v in (D.WORK, D.MEDIA, D.OUT, D.PRIOR, D.EVID, D.GUIDES):

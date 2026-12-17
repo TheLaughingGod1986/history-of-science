@@ -1,0 +1,36 @@
+--- ../J6158_S1_v02/wiring_harness.py	2026-12-16 18:39:58
++++ wiring_harness.py	2026-12-16 18:40:46
+@@ -1,4 +1,5 @@
+ """J6163 offline harness for PROPOSED_WIRING.diff (J6162 required next work).
++J6171 copy: runs against the COMMITTED wired v03 driver; see the marked "J6171 wiring adaptation" in patched_source().
+ 
+ Applies PROPOSED_WIRING.diff with `patch` to a TEMPORARY copy of still_driver.py, executes that patched copy as an
+ in-memory module (its __file__ is set to this directory so its pinned base/manifest bindings resolve read-only), and
+@@ -25,16 +26,21 @@
+ 
+ 
+ def patched_source(tmp):
+-    src = tmp / 'still_driver.py'; shutil.copyfile(HERE / 'still_driver.py', src)
++    # J6171 wiring adaptation: v03 commits the wired driver. The harness re-derives it by applying the accepted
++    # J6158_S1_v02/PROPOSED_WIRING.diff to the accepted v02 driver copy and requires byte equality with the committed
++    # v03 driver, then executes the COMMITTED v03 driver (was: execute the temp patched copy of this directory's driver).
++    V02 = HERE.parent / 'J6158_S1_v02'
++    assert hashlib.sha256((V02 / 'still_driver.py').read_bytes()).hexdigest() == 'b0267a6ff260eb5d5ff0494a47a1653fe0d7d1ac4e274b2f83fa05c2fe13c909'
++    src = tmp / 'still_driver.py'; shutil.copyfile(V02 / 'still_driver.py', src)
+     out = tmp / 'still_driver.patched.py'
+-    r = subprocess.run(['patch', '-s', '-o', str(out), str(src), str(HERE / 'PROPOSED_WIRING.diff')],
++    r = subprocess.run(['patch', '-s', '-o', str(out), str(src), str(V02 / 'PROPOSED_WIRING.diff')],
+                        capture_output=True, text=True)
+     if r.returncode: raise SystemExit(f'patch failed: {r.stdout}{r.stderr}')
+-    text = out.read_text()
++    assert out.read_bytes() == (HERE / 'still_driver.py').read_bytes()  # committed v03 = v02 + accepted diff, exactly
++    path = HERE / 'still_driver.py'; text = path.read_text()
+     assert 'predecessor_check.checked(acc, successor_attempt=attempt_id)' in text
+-    assert 'LIVE_AUTHORIZED = False' in text  # the proposal does not arm anything
+-    assert (HERE / 'still_driver.py').read_bytes() == src.read_bytes()  # committed driver untouched
+-    return out, text
++    assert 'LIVE_AUTHORIZED = False' in text  # wiring does not arm anything
++    return path, text
+ 
+ 
+ def load_patched(path, text):

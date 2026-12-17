@@ -1,0 +1,34 @@
+{
+  "pr_head": "9c0e7f89a1f84fead979959af32160039c2d4ff8",
+  "hashes_checked": 20,
+  "all_hashes_match": true,
+  "hash_results": {
+    "AST_REPORT.json": true,
+    "CONFIG.diff": true,
+    "DRY_RUN.txt": true,
+    "PROMPTS_v07.json": true,
+    "PROPOSED_WIRING.diff": true,
+    "REPORT.md": true,
+    "REPO_CHECKS.txt": true,
+    "TEST_RESULTS.txt": true,
+    "attrib.py": true,
+    "predecessor_check.py": true,
+    "still_driver.py": true,
+    "test_predecessor_11.diff": true,
+    "test_predecessor_11.py": true,
+    "test_predecessor_check.py": true,
+    "test_quarantine_30.diff": true,
+    "test_quarantine_30.py": true,
+    "test_row_negative.diff": true,
+    "test_row_negative.py": true,
+    "test_scroll_restore.diff": true,
+    "test_scroll_restore.py": true
+  },
+  "functions_checked": 29,
+  "changed_functions": [
+    "submit"
+  ],
+  "submit_normalizes_to_accepted": true,
+  "helper_identical": true,
+  "manifest_identical": true
+}

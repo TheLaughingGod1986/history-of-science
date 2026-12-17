@@ -1,0 +1,48 @@
+J6163 v02 offline tests, actual J6158_S1_v02 modules, /opt/homebrew/bin/python3 (Pillow/Playwright installed; nothing installed). 2026-12-16T17:22:07Z
+== test_quarantine_30.py
+Ran 30 tests in 0.344s
+OK
+== test_predecessor_11.py
+Ran 11 tests in 0.017s
+OK
+== test_row_negative.py
+Ran 11 tests in 0.188s
+OK
+== test_scroll_restore.py
+Ran 15 tests in 1.712s
+OK
+== test_predecessor_check.py
+Ran 50 tests in 0.090s
+OK
+== wiring_harness.py (PROPOSED_WIRING.diff applied to a temp driver copy; full output WIRING_HARNESS.json)
+{'patched_driver_sha256': '5e6818a29b0c11beca824630fbec31ac0aaf4b5acc877c1460d96042cd9b3ce4', 'cases': 30, 'passed': 30, 'committed_driver_sha256': 'b0267a6ff260eb5d5ff0494a47a1653fe0d7d1ac4e274b2f83fa05c2fe13c909'}
+  PASS clean_control BROWSER_REACHED
+  PASS p1_predecessor_attempt_changed PREDECESSOR_STOP
+  PASS p1_stop_log_changed PREDECESSOR_STOP
+  PASS p1_exit_record_symlink_to_moved PREDECESSOR_STOP
+  PASS p1_exit_record_dangling_link PREDECESSOR_STOP
+  PASS p1_predecessor_evidence_dir_symlink_to_moved PREDECESSOR_STOP
+  PASS p1_predecessor_parent_component_symlink PREDECESSOR_STOP
+  PASS p1_predecessor_extra_artefact PREDECESSOR_STOP
+  PASS p1_predecessor_output_symlink PREDECESSOR_STOP
+  PASS p1_successor_evidence_regular_file PREDECESSOR_STOP
+  PASS p1_successor_output_regular_file PREDECESSOR_STOP
+  PASS p1_successor_evidence_dangling_link PREDECESSOR_STOP
+  PASS p1_successor_output_symlink_to_empty_dir PREDECESSOR_STOP
+  PASS p1_successor_parent_component_symlink PREDECESSOR_STOP
+  PASS p1_successor_evidence_not_empty PREDECESSOR_STOP
+  PASS p1_ledger_pending PREDECESSOR_STOP
+  PASS p1_ledger_active_reservation PREDECESSOR_STOP
+  PASS p1_ledger_j6115_key PREDECESSOR_STOP
+  PASS p2_attempt_bytes_changed PREDECESSOR_STOP
+  PASS p2_attempt_replaced_by_link PREDECESSOR_STOP
+  PASS p2_extra_successor_evidence PREDECESSOR_STOP
+  PASS p2_attempt_missing PREDECESSOR_STOP
+  PASS p2_successor_evidence_dir_symlink_to_moved PREDECESSOR_STOP
+  PASS p2_successor_output_regular_file PREDECESSOR_STOP
+  PASS p2_successor_output_not_empty PREDECESSOR_STOP
+  PASS p2_predecessor_log_changed PREDECESSOR_STOP
+  PASS p2_exit_record_symlink_to_moved PREDECESSOR_STOP
+  PASS p2_predecessor_evidence_dir_symlink_to_moved PREDECESSOR_STOP
+  PASS p2_ledger_active_reservation PREDECESSOR_STOP
+  PASS p2_ledger_liability PREDECESSOR_STOP
