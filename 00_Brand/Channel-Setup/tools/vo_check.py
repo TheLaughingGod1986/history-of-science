@@ -502,7 +502,10 @@ def main() -> int:
                 continue
             where = _word_start_text(words[min(b1, len(words) - 1)])[0] if words else 0
             a, b = "".join(script_words[a1:a2]), "".join(heard[b1:b2])
-            alike = op == "replace" and difflib.SequenceMatcher(None, a, b).ratio() >= 0.7
+            numeric_change = any(re.search(r"\d", token) or token in MONTHS
+                                 for token in script_words[a1:a2] + heard[b1:b2])
+            alike = (op == "replace" and not numeric_change
+                     and difflib.SequenceMatcher(None, a, b).ratio() >= 0.7)
             diffs.append({"at": f"{int(where // 60)}:{where % 60:05.2f}", "op": op, "sounds_alike": alike,
                           "script": " ".join(script_words[max(a1 - 3, 0):a2 + 3]),
                           "heard": " ".join(heard[max(b1 - 3, 0):b2 + 3])})
