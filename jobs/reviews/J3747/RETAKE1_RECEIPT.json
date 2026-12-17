@@ -13,15 +13,15 @@
   "gbp": 0,
   "archive": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/04_Generated-Clips/archive_v01_retake1",
   "keep": false,
-  "review": "PENDING_REVIEW (keep marks are the Chief's)",
+  "review": "Per-row Chief rulings recorded by J6288 (17 Dec 2026): rows 3, 24, 28, 47, 54 KEEP (J3756); rows 10, 49, 63 RETAKE, each superseded by a later KEEP take (see jobs/reviews/J6288/KEEP_MANIFEST.json). Top-level keep stays false because not every take-2 row is kept.",
   "rows": [
     {
       "row_id": "P1:03a_unlabelled_birds",
       "take": 2,
-      "status": "PENDING_REVIEW",
+      "status": "KEEP",
       "file_state": "GENERATED",
-      "review": "PENDING_REVIEW",
-      "keep": false,
+      "review": "J3756 Chief ruling (claude, 6 Dec 2026, HOS PR #936): KEEP. Recorded by J6288 (17 Dec 2026); media unchanged. keep_window_s = the window J3756 reviewed (plan v02).",
+      "keep": true,
       "flow_model": "Veo 3.1 - Quality",
       "prompt_sha256": "e9cc4a27e2502191cdb550beaff92d18fa8d3267a36a0c79497b5cd57db89a4e",
       "start_still": {
@@ -35,14 +35,19 @@
       "sha256": "d79aa36d4bbe7969e687dc7e1ea42e806c7b8c9c5a60437f9828d87ce357882d",
       "sha256_verified": true,
       "technical_ok": true,
-      "duration_s": 7.916667
+      "duration_s": 7.916667,
+      "keep_window_s": [
+        0.0,
+        4.0
+      ],
+      "keep_ref": "jobs/reviews/J3756/REVIEW.md"
     },
     {
       "row_id": "P1:07_darwin_1837_desk",
       "take": 2,
-      "status": "PENDING_REVIEW",
+      "status": "RETAKE",
       "file_state": "GENERATED",
-      "review": "PENDING_REVIEW",
+      "review": "J3756 Chief ruling: RETAKE (take 2 pen morph 2.00-3.25 s); superseded by take 3 KEEP (J6285, archive_v01_retake8).",
       "keep": false,
       "flow_model": "Veo 3.1 - Quality",
       "prompt_sha256": "4ab7cece6feec2a2715f60ead3742172fcf87887c1e50dc566522e531a9a0c66",
@@ -62,10 +67,10 @@
     {
       "row_id": "P3:02a_malthus_lamplight",
       "take": 2,
-      "status": "PENDING_REVIEW",
+      "status": "KEEP",
       "file_state": "GENERATED",
-      "review": "PENDING_REVIEW",
-      "keep": false,
+      "review": "J3756 Chief ruling (claude, 6 Dec 2026, HOS PR #936): KEEP. Recorded by J6288 (17 Dec 2026); media unchanged. keep_window_s = the window J3756 reviewed (plan v02).",
+      "keep": true,
       "flow_model": "Veo 3.1 - Quality",
       "prompt_sha256": "b0b066655a5607ed6b43c0a78212f401143d2438d35f63b4d1802e65e1766b2a",
       "start_still": {
@@ -79,15 +84,20 @@
       "sha256": "13461c0772667a5d0412a386436136ecf51e63511cdd98334c19b629d889a3f2",
       "sha256_verified": true,
       "technical_ok": true,
-      "duration_s": 7.916667
+      "duration_s": 7.916667,
+      "keep_window_s": [
+        0.0,
+        6.22
+      ],
+      "keep_ref": "jobs/reviews/J3756/REVIEW.md"
     },
     {
       "row_id": "P3:05a_chicks_deep_beaks",
       "take": 2,
-      "status": "PENDING_REVIEW",
+      "status": "KEEP",
       "file_state": "GENERATED",
-      "review": "PENDING_REVIEW",
-      "keep": false,
+      "review": "J3756 Chief ruling (claude, 6 Dec 2026, HOS PR #936): KEEP. Recorded by J6288 (17 Dec 2026); media unchanged. keep_window_s = the window J3756 reviewed (plan v02).",
+      "keep": true,
       "flow_model": "Veo 3.1 - Quality",
       "prompt_sha256": "b2d473140fe634be80c86f42b8338ac57133dc8c6456808047cd3310d81a7326",
       "start_still": {
@@ -101,15 +111,20 @@
       "sha256": "f87f137aadc97d21e66733eda1c6e142d64341ffe6dddda0c7411ef871e4cce9",
       "sha256_verified": true,
       "technical_ok": true,
-      "duration_s": 7.916667
+      "duration_s": 7.916667,
+      "keep_window_s": [
+        0.0,
+        4.54
+      ],
+      "keep_ref": "jobs/reviews/J3756/REVIEW.md"
     },
     {
       "row_id": "P4:10_fairness_25_june",
       "take": 2,
-      "status": "PENDING_REVIEW",
+      "status": "KEEP",
       "file_state": "GENERATED",
-      "review": "PENDING_REVIEW",
-      "keep": false,
+      "review": "J3756 Chief ruling (claude, 6 Dec 2026, HOS PR #936): KEEP. Recorded by J6288 (17 Dec 2026); media unchanged. keep_window_s = the window J3756 reviewed (plan v02).",
+      "keep": true,
       "flow_model": "Veo 3.1 - Quality",
       "prompt_sha256": "c2f11db8c222d771dfd81f1a6704d37455ad283b08db603117fd4fe50edbae37",
       "start_still": {
@@ -123,14 +138,19 @@
       "sha256": "82c4d00dcd95bc791fad566a1cc1d500b9acaebc540f8cc68784fae3c1c18a0e",
       "sha256_verified": true,
       "technical_ok": true,
-      "duration_s": 7.916667
+      "duration_s": 7.916667,
+      "keep_window_s": [
+        0.0,
+        6.08
+      ],
+      "keep_ref": "jobs/reviews/J3756/REVIEW.md"
     },
     {
       "row_id": "P4:12_lyell_hooker_bundle",
       "take": 2,
-      "status": "PENDING_REVIEW",
+      "status": "RETAKE",
       "file_state": "GENERATED",
-      "review": "PENDING_REVIEW",
+      "review": "J3747/J3756: RETAKE; superseded by take 3 KEEP 0.00-5.36 s (J4513, jobs/reviews/J3760/RETAKE2_RECEIPT.json).",
       "keep": false,
       "flow_model": "Veo 3.1 - Quality",
       "prompt_sha256": "dd4a2d08def400cb20f58ea698ce56f4ed530d996b6d5d35690076bb1631ec6e",
@@ -150,10 +170,10 @@
     {
       "row_id": "P5:05a_darwin_writes_origin",
       "take": 2,
-      "status": "PENDING_REVIEW",
+      "status": "KEEP",
       "file_state": "GENERATED",
-      "review": "PENDING_REVIEW",
-      "keep": false,
+      "review": "J3756 Chief ruling (claude, 6 Dec 2026, HOS PR #936): KEEP. Recorded by J6288 (17 Dec 2026); media unchanged. keep_window_s = the window J3756 reviewed (plan v02).",
+      "keep": true,
       "flow_model": "Veo 3.1 - Quality",
       "prompt_sha256": "308ed3b4a3dc7a23b1deda70c0ae9a12094636b616f3864f340e8bfb6f36877a",
       "start_still": {
@@ -167,14 +187,19 @@
       "sha256": "dec05f4a3fd86b0cf2140b45e05d7e7703c647452d8a6d96253903cb6c9ae250",
       "sha256_verified": true,
       "technical_ok": true,
-      "duration_s": 7.916667
+      "duration_s": 7.916667,
+      "keep_window_s": [
+        0.0,
+        6.9
+      ],
+      "keep_ref": "jobs/reviews/J3756/REVIEW.md"
     },
     {
       "row_id": "P6:06a_origin_fifth_edition",
       "take": 2,
-      "status": "PENDING_REVIEW",
+      "status": "RETAKE",
       "file_state": "GENERATED",
-      "review": "PENDING_REVIEW",
+      "review": "J3747/J3756: RETAKE; superseded by take 8 KEEP 0.00-5.16 s (J5202 KEEP.json).",
       "keep": false,
       "flow_model": "Veo 3.1 - Quality",
       "prompt_sha256": "72d14691bfb428e9dbae44da9474a5fc2093622856dab60f93d76355fe852c7d",
