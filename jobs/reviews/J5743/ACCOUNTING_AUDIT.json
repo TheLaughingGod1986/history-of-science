@@ -1,0 +1,108 @@
+{
+ "job": "J5743",
+ "subject": "J5729 P4:09b shared-accounting snapshot read by the Create guard (pending, liability, active reservations, live balance)",
+ "verdict": "NOT RECOVERABLE",
+ "why": "In the J5729 driver the guard put the snapshot only in an in-memory dict (snap) and wrote it to disk only inside the final receipt. The P4:09b run crashed after Create at the attribution tile click (run1_P4_09b.log, Playwright click timeout), so the dict was lost. The receipt was later written by finish_attrib.py with accounting_before_create = null. No file, log line or ledger event captured that guard read.",
+ "searched": [
+  {
+   "item": "P4_09b.receipt.json",
+   "sha256": "0e34ec09a79f3e949c266864b18cac0b7dccb1c9fa8eea37328741e4d9a23dd9",
+   "finding": "accounting_before_create is null"
+  },
+  {
+   "item": "run1_P4_09b.log",
+   "sha256": "b1aa3e0c959a83e3ea9f21689cec8c16f8a665d8ab189fe50e7ff72e39be2b87",
+   "finding": "no accounting values printed"
+  },
+  {
+   "item": "P4_09b.create_evidence.json",
+   "sha256": "795fe11ea676251a1ee55fc7c4d203ad8bfd4055a4a80cb5df34d4122b78ef35",
+   "finding": "UI read only: balances [10030], price text ['Generating will use 0 credits'], read_at 2026-12-13T07:46:07+00:00; has no pending/liability/reservations"
+  },
+  {
+   "item": "P4_09b.attempt.json / pre_ids.json",
+   "finding": "prompt and gallery media ids only; no accounting"
+  },
+  {
+   "item": "~/_desk/state/flow/shared/account.jsonl",
+   "finding": "append-only ledger; the zero-credit path writes no event, so it has no record of the guard read. Its last event is 06:37:38Z (HOS011_J5722_FOUR_STARTS release)"
+  }
+ ],
+ "related_records_not_the_snapshot": [
+  {
+   "item": "J5729 PLAN.json accounting_snapshot (dry-run read)",
+   "at": "2026-12-13T07:45:17Z",
+   "file_mtime_now": "2026-12-13T07:45:19Z",
+   "sha256": "c9fb9441dd337ac9be70a582c54562a5d339d145971ab51f2b80cc9985759145",
+   "values": {
+    "pending": false,
+    "liability": 0,
+    "active_reservations": {
+     "HOS013_PASS1": {
+      "cap": 6600,
+      "film": "HOS:013",
+      "active": true
+     },
+     "HOS013_RETAKE1": {
+      "cap": 800,
+      "film": "HOS:013",
+      "active": true
+     },
+     "HOS013_RETAKE2": {
+      "cap": 200,
+      "film": "HOS:013",
+      "active": true
+     },
+     "HOS013_ROW63_T8": {
+      "cap": 24,
+      "film": "HOS:013",
+      "active": true
+     }
+    }
+   },
+   "caution": "A separate dry-run read about 50 s before the P4 Create. It is not the guard snapshot, and PLAN.json was written with write_text (not immutable), so its content is not proven to be unchanged since then."
+  },
+  {
+   "item": "J5729 P5_04b.receipt.json accounting_before_create (P5 guard read)",
+   "at": "2026-12-13T07:49:01Z",
+   "values": {
+    "pending": false,
+    "liability": 0,
+    "live_balance": 10030,
+    "active_reservations": {
+     "HOS013_PASS1": {
+      "cap": 6600,
+      "film": "HOS:013",
+      "active": true
+     },
+     "HOS013_RETAKE1": {
+      "cap": 800,
+      "film": "HOS:013",
+      "active": true
+     },
+     "HOS013_RETAKE2": {
+      "cap": 200,
+      "film": "HOS:013",
+      "active": true
+     },
+     "HOS013_ROW63_T8": {
+      "cap": 24,
+      "film": "HOS:013",
+      "active": true
+     }
+    },
+    "read_at": "2026-12-13T07:49:01Z"
+   },
+   "caution": "Read about 3 minutes AFTER the P4 Create for a different row. It does not show the state before P4."
+  }
+ ],
+ "present_reads": "None of the values above is labelled as the P4 pre-Create state, and no present-day ledger read was made or used as historical evidence.",
+ "driver_fix": {
+  "file": "still_driver.py",
+  "tests": "test_driver.py",
+  "summary": "snapshot written immutably (fsync) to <row>.pre_create_accounting.json inside the guard before EACH Create; any write failure raises GuardError so Create never runs; receipt copies the on-disk file; any attempt/pre_ids/pre_create_accounting/create_evidence trace without a receipt stops the batch (crash recovery, no retry)"
+ },
+ "old_create_rerun": false,
+ "credits": 0,
+ "gbp": 0
+}

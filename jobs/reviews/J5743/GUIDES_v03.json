@@ -1,0 +1,142 @@
+{
+ "job": "J5743",
+ "row_id": "P4:09b",
+ "version": "v03",
+ "ruling": "J5742 (Squire geometry FIX)",
+ "reference": {
+  "file": "J5712/J5684 cache squire_L0057829.jpg",
+  "path": "/Users/benjaminoats/_desk/J5684/source_cache/images/squire_L0057829.jpg",
+  "sha256": "3adae8ba8aed9bd5175019a5058a6b943fc4b35ff661e85e1dbd7968b0cf0665",
+  "use": "viewed and measured by eye; no pixels copied, pasted or traced"
+ },
+ "liston_reference": "liston_L0012831 21abd4773153fa7703eff3a82ebbd76b8ce4480b650621be7b9bdaf0f0e7c575 (spec unchanged, not redrawn)",
+ "source_observable": [
+  {
+   "feature": "cap_urn_finial",
+   "source": "Dark turned, tiered cap topped by a tall urn-shaped finial"
+  },
+  {
+   "feature": "side_chamber_upright",
+   "source": "Small upright cylinder beside the cap with a small knob on its lid"
+  },
+  {
+   "feature": "side_connector_short_lateral",
+   "source": "Short horizontal arm joins the side cylinder to the cap; the cylinder is not a pin or knob"
+  },
+  {
+   "feature": "pear_chamber",
+   "source": "Glass chamber widest near the top under the cap, tapering to a narrow neck"
+  },
+  {
+   "feature": "sponge",
+   "source": "Natural sponge visibly fills the chamber"
+  },
+  {
+   "feature": "plain_joint",
+   "source": "Narrow chamber neck sits in the flask neck with only a plain collar; nothing attached"
+  },
+  {
+   "feature": "bell_flask",
+   "source": "Broad clear bell-shaped flask: narrow top neck curving out to a wide flat base"
+  },
+  {
+   "feature": "lower_hose_neck_source_position",
+   "source": "Hose coupling with stacked metal collars at the front of the lower flask, above a glass bulb inside the flask, well below the joint"
+  },
+  {
+   "feature": "looping_hose",
+   "source": "Black hose rises from that coupling, loops up and over, down outside the far side and back along the base"
+  },
+  {
+   "feature": "saddle_mouthpiece",
+   "source": "Dark saddle-shaped mouthpiece on a collared metal end, resting low at the near side"
+  }
+ ],
+ "chosen_composition": [
+  "Small table at knee-to-waist height under the inhaler (brief: stands on a small table)",
+  "Inhaler in the foreground at one side, Liston behind at the other (brief)",
+  "Liston drawn as a grey placeholder only; accepted J5667 v02 Liston spec in the prompt is unchanged",
+  "Front-on view matching the museum photo; the 3D film framing comes from the prompt, not this guide",
+  "Cap colour drawn dark; the photo shows a dark metallic sheen and the prompt keeps the earlier \"dark turned\" wording without naming a material"
+ ],
+ "checklist": [
+  {
+   "feature": "cap_urn_finial",
+   "source": "Dark turned, tiered cap topped by a tall urn-shaped finial",
+   "guide": "Cap drawn in three tiers with urn body and pointed finial",
+   "clean_guide_visual_check": "PASS"
+  },
+  {
+   "feature": "side_chamber_upright",
+   "source": "Small upright cylinder beside the cap with a small knob on its lid",
+   "guide": "Upright canister 30x48 px (taller than wide) with lid knob",
+   "clean_guide_visual_check": "PASS"
+  },
+  {
+   "feature": "side_connector_short_lateral",
+   "source": "Short horizontal arm joins the side cylinder to the cap; the cylinder is not a pin or knob",
+   "guide": "Connector 30 px long; the canister is a separate upright body",
+   "clean_guide_visual_check": "PASS"
+  },
+  {
+   "feature": "pear_chamber",
+   "source": "Glass chamber widest near the top under the cap, tapering to a narrow neck",
+   "guide": "Pear outline widest at y~275, neck 26 px",
+   "clean_guide_visual_check": "PASS"
+  },
+  {
+   "feature": "sponge",
+   "source": "Natural sponge visibly fills the chamber",
+   "guide": "Four sponge lumps inside the pear",
+   "clean_guide_visual_check": "PASS"
+  },
+  {
+   "feature": "plain_joint",
+   "source": "Narrow chamber neck sits in the flask neck with only a plain collar; nothing attached",
+   "guide": "Collar + stopper only; the hose passes clear of the joint",
+   "clean_guide_visual_check": "PASS"
+  },
+  {
+   "feature": "bell_flask",
+   "source": "Broad clear bell-shaped flask: narrow top neck curving out to a wide flat base",
+   "guide": "Curved bell outline, base 364 px wide",
+   "clean_guide_visual_check": "PASS"
+  },
+  {
+   "feature": "lower_hose_neck_source_position",
+   "source": "Hose coupling with stacked metal collars at the front of the lower flask, above a glass bulb inside the flask, well below the joint",
+   "guide": "Ringed collar stack at flask front centre, y 520-605, over an inner teardrop bulb",
+   "clean_guide_visual_check": "PASS"
+  },
+  {
+   "feature": "looping_hose",
+   "source": "Black hose rises from that coupling, loops up and over, down outside the far side and back along the base",
+   "guide": "Smooth spline loop, clear of the joint, above the table top",
+   "clean_guide_visual_check": "PASS"
+  },
+  {
+   "feature": "saddle_mouthpiece",
+   "source": "Dark saddle-shaped mouthpiece on a collared metal end, resting low at the near side",
+   "guide": "Saddle with U top on a collared end, resting on the table",
+   "clean_guide_visual_check": "PASS"
+  }
+ ],
+ "clean_guide_visual_check": {
+  "by": "claudecode",
+  "how": "viewed out/P4_09b_guide_clean_v03.png directly (still image) beside the cached L0057829 photo",
+  "result": "10/10 features present; no horizontal pin/knob; no tube or tap at the joint; no text in the clean guide"
+ },
+ "files": {
+  "P4_09b_guide_v03.png": "ad63e98479d585a89fefb0f8d5aacdf01ede37ae89b7cad0504c6da0633e9855",
+  "P4_09b_guide_clean_v03.png": "fbb0b249cc97b3084681658999e1d0659742d8ac83f728c43361a69562a22442"
+ },
+ "drawer": {
+  "file": "draw_squire_guide_v03.py",
+  "sha256": "86b301c582429bee7f7c52c2fe5839ba5db82b8adbb94d084ba0f93d4b58edad"
+ },
+ "prompt": {
+  "file": "PROMPT_P4_09b_v04.json",
+  "brief_v04_sha256": "31a769454ce8c7c10052dc37e62f0f3180573ebf3c1b276109744876ec57ede7"
+ },
+ "status": "INTERNAL GUIDE. No Flow attachment until independent non-producer review and a separate bounded still commission. No generation authorised. GBP 0, credits 0."
+}

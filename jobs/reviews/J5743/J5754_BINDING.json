@@ -1,0 +1,37 @@
+{
+ "job": "J5754",
+ "repairs": "J5748 FIX of PR1060 head 8c0fd5ea23564b90492d565be0f4c4c45c7be6a3",
+ "driver_before_sha256": "582fb92820d9ddc95927fca2f8e5e655aa4c584859cf6c20715c3e67b68ed96b",
+ "driver_sha256": "9822355d569126256d01c4eaeb92f7f2c22f6c893e18830322aa49e3d8cc44ad",
+ "producer_tests_sha256": "ffa456b1806338566eae4b1b7d2a3f19ab99aad26c11a20d91f6b58091d3ea4a",
+ "durability_tests_sha256": "12661436ef0f1b0ff287135d2311156a4440c72d63c4df9d7ae98df0271bbfbe",
+ "j5748_replay_sha256": "d93c5f1a539fd417afdf606178f16e4a49ffc9521ffc037fea3ffbd47dbbf7ab",
+ "j5748_replay_source": "origin/codex/j5748-receipt-review (PR1062) jobs/reviews/J5748/replay.py",
+ "imported_base": "02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/_mint_flow_v01_pass1.py",
+ "imported_base_sha256": "aa1a51166be7b09e5a9a5034741a1e98438e755ba5375d28f1394fc07202d1ec",
+ "imported_base_main_commit": "077571d603e8ae28dd07a79347e2410710805613",
+ "helper_dependency": {
+  "name": "immutable_bytes",
+  "lines": "1847-1856",
+  "source_sha256": "37be0055bc73abdd98d8e7e0f32fe5da01490a5b28c1f139f550cbdecd3dbd16",
+  "changed": false
+ },
+ "results": {
+  "durability_tests": "19/19",
+  "producer_tests": "12/12",
+  "j5748_replay": "9/9",
+  "replay_directory_observation": {
+   "fsync_descriptors": [
+    "file",
+    "file",
+    "directory"
+   ],
+   "callback_count": 0,
+   "guard_error": true
+  }
+ },
+ "unrepaired_driver_under_new_tests": "6/19 FAIL (parent-dir sync, new ancestors, dir-open, dir-sync, parent-sync-after-write, existing same row)",
+ "scope": "pre_create_accounting receipt only; attempt/pre_ids/create_evidence/attribution/receipt still use base.immutable_bytes unchanged",
+ "limitation": "Offline fault injection and process-exit replay only; no power-loss experiment, no Flow/CDP, no Create.",
+ "status": "REPAIRED, PENDING independent non-producer Chief acceptance (not accepted)"
+}

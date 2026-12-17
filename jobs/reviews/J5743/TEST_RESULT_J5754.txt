@@ -1,0 +1,13 @@
+PASS persist_before_create
+PASS snapshot_content
+PASS per_row_file
+PASS write_failure_stops_before_create
+PASS immutable_conflict_stops
+PASS recovery_fresh
+PASS recovery_stops_on_attempt.json
+PASS recovery_stops_on_pre_ids.json
+PASS recovery_stops_on_pre_create_accounting.json
+PASS recovery_stops_on_create_evidence.json
+PASS recovery_receipt_done
+PASS j5729_p4_crash_state_stops
+{"all_pass": true, "n": 12, "results": {"persist_before_create": true, "snapshot_content": true, "per_row_file": true, "write_failure_stops_before_create": true, "immutable_conflict_stops": true, "recovery_fresh": true, "recovery_stops_on_attempt.json": true, "recovery_stops_on_pre_ids.json": true, "recovery_stops_on_pre_create_accounting.json": true, "recovery_stops_on_create_evidence.json": true, "recovery_receipt_done": true, "j5729_p4_crash_state_stops": true}}
