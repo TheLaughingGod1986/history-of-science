@@ -93,6 +93,42 @@ class Norm(unittest.TestCase):
             with self.subTest(script=script, heard=heard):
                 self.assertNotEqual(vo_check.norm(script), vo_check.norm(heard))
 
+    def test_missing_number_and_colliding_dates_fail(self):
+        # J6244 FIX (HOS 7f70764f probe.py): these six pairs compared equal at PR 1136 fe40a47f
+        differ = (
+            ("pulsed for one point eight milliseconds", "pulsed for one point milliseconds"),  # 'eight' missing
+            ("Ninety percent of testers", "percent of testers"),  # 'ninety' missing
+            ("two hundred thousand dollars in debt", "dollars in debt"),  # amount missing
+            ("On the third of September, Fleming returned", "On 23 September, Fleming returned"),
+            ("On Saturday the twenty-fifth of May, Florey injected", "On Saturday 5 May, Florey injected"),
+            ("We may first inspect the flask", "We first of May inspect the flask"),  # modal 'may'
+            ("the twenty-fifth of May", "the fifth of May"),
+            ("the 25th of May", "the 5th of May"),
+            ("On 3 September 1928", "On 23 September 1928"),
+            ("On September 3, 1928", "On September 23, 1928"),
+            ("nineteen twenty-eight", "twenty-eight"),  # century word missing
+            ("nineteen twenty-eight", "1929"),
+            ("two hundred thousand dollars", "two thousand dollars"),
+            ("one second later", "second later"),  # cardinal 'one' missing
+            ("Ninety percent of testers", "Nineteen percent of testers"),
+        )
+        for script, heard in differ:
+            with self.subTest(script=script, heard=heard):
+                self.assertNotEqual(vo_check.norm(script), vo_check.norm(heard))
+                self.assertNotEqual(vo_check.norm(heard), vo_check.norm(script))
+
+    def test_modal_may_is_not_a_date(self):
+        self.assertEqual(vo_check.norm("We may first inspect the flask"), ["we", "may", "1st", "inspect", "the", "flask"])
+        self.same("May the twenty-fifth", "May 25th")
+        self.same("May the twenty-fifth", "the 25th of May")
+
+    def test_spoken_numbers_keep_their_value(self):
+        self.same("in nineteen oh five", "in 1905")
+        self.same("two thousand and eight", "2008")
+        self.same("a hundred and sixty-nine", "169")
+        self.same("in the sixteen-hundreds", "in the 1600s")
+        self.same("ten thousand people", "10,000 people")
+
     def test_lyell_and_better_aliases(self):
         self.same("his friend Charles Lyell", "his friend Charles Lyle")
         self.same("Lyell's book", "Lyle's book")
@@ -131,9 +167,10 @@ class Norm(unittest.TestCase):
                 self.same(f"the {words} attempt", f"the {digits} attempt")
 
     def test_ordinal_words_are_retained(self):
-        self.assertEqual(vo_check.norm("first and second"), ["first", "and", "second"])
-        self.assertEqual(vo_check.norm("one second later"), ["second", "later"])
-        self.assertEqual(vo_check.norm("the 23rd of June"), ["the", "third", "of", "june"])
+        # J6244 FIX: numbers are kept as full values, so 'one' and the 'twenty' of 23rd are retained too
+        self.assertEqual(vo_check.norm("first and second"), ["1st", "and", "2nd"])
+        self.assertEqual(vo_check.norm("one second later"), ["1", "2nd", "later"])
+        self.assertEqual(vo_check.norm("the 23rd of June"), ["the", "23rd", "of", "june"])
 
 
 class ScriptLines(unittest.TestCase):
