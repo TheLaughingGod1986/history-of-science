@@ -1,0 +1,17 @@
+{
+  "fixture": "synthetic DOM: VIDEO readyState=0 with data-media-id, no busy marker",
+  "dom_read": {
+    "container": true,
+    "tiles": 1,
+    "complete_ids": [
+      "unfinished-video"
+    ],
+    "incomplete": 0,
+    "busy": [],
+    "failed": [],
+    "progressbars": 0,
+    "aria_busy": 0,
+    "url": "https://flow.google.com/project/50cd9bba-f890-4aaa-b37d-b7129beda0d3"
+  },
+  "classification": "inactive"
+}

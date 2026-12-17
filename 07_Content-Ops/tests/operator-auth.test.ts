@@ -10,6 +10,7 @@ import { NextRequest } from "next/server";
 const ORIGINAL = {
   CONTENT_OPS_OPERATOR_PASSWORD: process.env.CONTENT_OPS_OPERATOR_PASSWORD,
   ORBIT_TOKEN_ENCRYPTION_KEY: process.env.ORBIT_TOKEN_ENCRYPTION_KEY,
+  DATABASE_URL: process.env.DATABASE_URL,
 };
 
 afterEach(() => {
@@ -56,6 +57,8 @@ describe("requireOperator", () => {
 describe("middleware unauthenticated mutating POST", () => {
   it("returns 401 without an operator session", async () => {
     delete process.env.CONTENT_OPS_OPERATOR_PASSWORD;
+    // Database-configured deploy; holding mode is covered in holding-mode.test.ts.
+    process.env.DATABASE_URL = "postgresql://u@127.0.0.1:5432/db";
     const req = new NextRequest("http://localhost:3000/api/affiliate/go-live", {
       method: "POST",
       headers: { "content-type": "application/json" },

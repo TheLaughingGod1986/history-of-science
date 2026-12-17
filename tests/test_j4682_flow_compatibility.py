@@ -49,6 +49,56 @@ def approve(plan, **changes):
                      approved_at=datetime.now(timezone.utc).isoformat(), pins=guard.pins(plan)), **changes)
 
 
+# J5771 (Chief ruling on J5768): J5249 posted the J2241 target on 9 Dec 2026, so a current ledger copy no longer
+# holds the unposted state guard.prepare needs. The real-copy tests accept exactly two target states: the exact
+# unposted target (the apply path runs), or the exact J5249 posted state, proven against its committed receipt
+# (guard.prepare must then refuse with its exact reason). Any other state fails the test.
+J5249_RECEIPT = REPO / 'jobs/reviews/J5249/APPLIED.json'
+PREPARE_REFUSAL = 'needs exact unposted target CHARGED 100 and no pending charge'
+UNPOSTED = dict(reservation='J2241', amount=100, status='CHARGED', posted=False)
+POSTED = dict(UNPOSTED, posted=True)
+
+
+def target_state(account, spend, receipt=None):
+    """Return 'unposted' or 'posted' for the J2241 target in these ledger bytes; raise ValueError otherwise."""
+    runner, proposal = guard.modules()
+    key = proposal.KEY
+    try:
+        state = runner.SharedFlowAccounting._parse_ledger_bytes(account)
+        events = guard.rows(account)
+        spent = guard.rows(spend)
+    except Exception as exc:  # the parser's GuardError is a RuntimeError; keep one refusal type
+        raise ValueError(f'ledger copy does not parse: {exc}') from exc
+    kinds = [e.get('kind') for e in events if e.get('id') == key]
+    charge = state['charges'].get(key)
+    if state['pending']:
+        raise ValueError('a pending charge is present')
+    if kinds == ['intent', 'charged'] and charge == UNPOSTED:
+        return 'unposted'
+    if kinds != ['intent', 'charged', 'posted'] or charge != POSTED:
+        raise ValueError(f'target is neither exactly unposted nor exactly posted once: {kinds}')
+    receipt = json.loads(J5249_RECEIPT.read_text()) if receipt is None else receipt
+    lines = account.splitlines(keepends=True)
+    at = next(i for i, e in enumerate(events) if e.get('id') == key and e.get('kind') == 'posted')
+    event = events[at]
+    expected = dict(job='J5249', applied=key, event_kind='posted', target_after=POSTED)
+    if {k: receipt.get(k) for k in expected} != expected:
+        raise ValueError('J5249 receipt does not describe this posting')
+    if event.get('evidence') != receipt.get('evidence'):
+        raise ValueError('posted event evidence differs from the J5249 receipt')
+    if (digest(b''.join(lines[:at])), digest(b''.join(lines[:at + 1]))) != (
+            receipt.get('account_before_sha256'), receipt.get('account_after_sha256')):
+        raise ValueError('ledger prefix around the posted event does not match the J5249 receipt hashes')
+    export = 'flow:spend:' + key
+    if (event['evidence'].get('job'), event['evidence'].get('spend_already_exported'),
+            event['evidence'].get('spend_export_id')) != ('J5249', True, export):
+        raise ValueError('posted event evidence does not name J5249 and its spend export')
+    rows = [r for r in spent if r.get('id') == export]
+    if len(rows) != 1 or (rows[0].get('charge'), rows[0].get('amount')) != (key, 100):
+        raise ValueError('posted target needs exactly one matching spend row of 100')
+    return 'posted'
+
+
 class Correction(unittest.TestCase):
     def setUp(self):
         self.tmp = tempfile.TemporaryDirectory()
@@ -149,20 +199,80 @@ class Correction(unittest.TestCase):
         # Session-created immutable snapshots, never the live account in tests.
         a, s = real_copies(self)
         actual, spend = a.read_bytes(), s.read_bytes()
-        plan, candidate, after_spend=guard.prepare(actual,spend,at='2026-12-04T00:00:00+00:00',by='codex')
-        for p in READERS:
-            self.assertEqual(replay(p,actual)['result'],'OK',str(p))
-            self.assertEqual(replay(p,candidate)['result'],'OK',str(p))
-            self.assertEqual(replay(p,actual+guard.encode(dict(kind='unknown',id='bad')))['result'],'REFUSE')
-        self.account.write_bytes(actual)
-        self.spend.write_bytes(spend)
-        self.plan=plan
-        self.execute(True)
-        self.assertEqual(self.account.read_bytes(),candidate)
-        self.assertEqual(self.spend.read_bytes(),after_spend)
-        self.execute(True)
-        self.assertEqual(a.read_bytes(),actual)
-        self.assertEqual(s.read_bytes(),spend)
+        state, prepared = current_state_checks(self, a, s)
+        if state == 'unposted':  # the apply path runs on temporary copies only
+            plan, candidate, after_spend = prepared
+            self.account.write_bytes(actual)
+            self.spend.write_bytes(spend)
+            self.plan = plan
+            self.execute(True)
+            self.assertEqual(self.account.read_bytes(), candidate)
+            self.assertEqual(self.spend.read_bytes(), after_spend)
+            self.execute(True)
+        self.assertEqual((a.read_bytes(), s.read_bytes()), (actual, spend))
+
+    def test_current_state_checks_in_both_valid_states(self):
+        """J5782: the shared real-copy checks run in full on both valid target states (synthetic snapshots)."""
+        # Real ledger events carry timestamps, which the exporters need; the shared fixture omits them.
+        base = b''.join(guard.encode(e) for e in (
+            dict(kind='reserve', id='J2241', cap=900, film='HOS:008', at='2026-12-01T00:00:00+00:00'),
+            dict(kind='intent', id=self.key, reservation='J2241', amount=100, at='2026-12-01T00:01:00+00:00'),
+            dict(kind='charged', id=self.key, evidence={'balance': 12690}, at='2026-12-01T00:02:00+00:00'),
+            dict(kind='release', id='J2241', at='2026-12-01T00:03:00+00:00')))
+        posted, receipt = self.posted_fixture(base)
+        added, spend = export_all(self, base, None)  # the spend ledger as the exporters themselves write it
+        self.assertEqual(added, 1)
+        for name, account, rec, want in (('unposted', base, None, 'unposted'), ('posted', posted, receipt, 'posted')):
+            with self.subTest(name):
+                a, s = Path(self.tmp.name) / f'snap_{name}_account', Path(self.tmp.name) / f'snap_{name}_spend'
+                a.write_bytes(account)
+                s.write_bytes(spend)
+                state, prepared = current_state_checks(self, a, s, rec)
+                self.assertEqual(state, want)
+                self.assertEqual(prepared is None, want == 'posted')
+                self.assertEqual((a.read_bytes(), s.read_bytes()), (account, spend))
+
+    def posted_fixture(self, base=None):
+        """Synthetic ledgers in the J5249 posted state, with a receipt built the way post_entry8.py builds one."""
+        base = self.a if base is None else base
+        evidence = dict(job='J5249', spend_already_exported=True, spend_export_id='flow:spend:' + self.key, quoted_charge=100)
+        posted = guard.encode(dict(kind='posted', id=self.key, evidence=evidence, at='2026-12-09T15:40:00+00:00'))
+        receipt = dict(job='J5249', applied=self.key, event_kind='posted', evidence=evidence, target_after=POSTED,
+                       account_before_sha256=digest(base), account_after_sha256=digest(base + posted))
+        return base + posted, receipt
+
+    def test_target_state_valid_states(self):
+        self.assertEqual(target_state(self.a, self.s), 'unposted')
+        account, receipt = self.posted_fixture()
+        self.assertEqual(target_state(account, self.s, receipt), 'posted')
+        later = account + guard.encode(dict(kind='reserve', id='R9', cap=900, film='HOS:013'))
+        self.assertEqual(target_state(later, self.s, receipt), 'posted')
+        with self.assertRaises(ValueError) as refused:
+            guard.prepare(account, self.s, at='2026-12-04T00:00:00+00:00', by='codex')
+        self.assertEqual(str(refused.exception), PREPARE_REFUSAL)
+
+    def test_target_state_invalid_states_refuse(self):
+        account, receipt = self.posted_fixture()
+        posted_line = account[len(self.a):]
+        spend_row = self.s
+        bad = {
+            'duplicate posted event': (account + posted_line, self.s, receipt),
+            'posted with no receipt match': (account, self.s, dict(receipt, account_after_sha256='0' * 64)),
+            'event inserted before the posting': (self.a + guard.encode(dict(kind='reserve', id='R9', cap=900,
+                                                  film='HOS:013')) + posted_line, self.s, receipt),
+            'evidence differs from receipt': (account, self.s, dict(receipt, evidence=dict(receipt['evidence'], quoted_charge=99))),
+            'receipt for another job': (account, self.s, dict(receipt, job='J9999')),
+            'no spend row': (account, b'', receipt),
+            'duplicate spend row': (account, spend_row + spend_row, receipt),
+            'spend row of another amount': (account, spend_row.replace(b'"amount": 100', b'"amount": 50'), receipt),
+            'reversed instead of posted': (self.aa, self.sa, receipt),
+            'pending charge': (account + guard.encode(dict(kind='reserve', id='R9', cap=900, film='HOS:013'))
+                               + guard.encode(dict(kind='intent', id='P', reservation='R9', amount=100)), self.s, receipt),
+            'torn ledger': (self.a[:-1], self.s, receipt),
+        }
+        for name, (acc, spend, rec) in bad.items():
+            with self.subTest(name), self.assertRaises(ValueError):
+                target_state(acc, spend, rec)
 
     def refuses(self, text, **kw):
         with patch.object(guard, 'inventory', deployment), self.assertRaisesRegex(Exception, text):
@@ -251,33 +361,78 @@ def real_copies(case):
     return a, s
 
 
+def export_all(case, account, spend, repeat=True):
+    """Export through 009, 010 and pinned 013 on temporary copies; all three must agree (J5782: shared by both
+    real-copy tests)."""
+    results = []
+    for path in READERS:
+        mod = load_runner(path)
+        with tempfile.TemporaryDirectory() as tmp:
+            state, target = Path(tmp) / 'shared', Path(tmp) / 'ledger.jsonl'
+            state.mkdir()
+            (state / 'account.jsonl').write_bytes(account)
+            if spend is not None:
+                target.write_bytes(spend)
+            try:
+                with mod.SharedFlowAccounting(state) as acc:
+                    added = acc.export_ai_spend(target, by='test')
+                    again = acc.export_ai_spend(target, by='other') if repeat else 0
+                case.assertEqual(again, 0, path.name)
+                results.append((added, target.read_bytes() if target.exists() else b''))
+            except RuntimeError as exc:
+                results.append(str(exc))
+                case.assertEqual(target.read_bytes() if target.exists() else None, spend)
+            case.assertEqual((state / 'account.jsonl').read_bytes(), account)
+    case.assertEqual(results[0], results[2], '009 differs from pinned 013')
+    case.assertEqual(results[1], results[2], '010 differs from pinned 013')
+    return results[2]
+
+
+UNKNOWN_EVENT = dict(kind='unknown', id='bad')
+PREPARE_AT = dict(at='2026-12-04T00:00:00+00:00', by='codex')
+
+
+def current_state_checks(case, a, s, receipt=None):
+    """J5782: the four J5771 real-copy checks, run in full whatever the valid target state is, by BOTH
+    Correction.test_real_account_copies and Export.test_real_copies:
+      1. current-state replay: every READERS runner replays the current ledger as OK;
+      2. unknown-event refusal: every READERS runner refuses the current ledger plus an unknown event, and the
+         export refuses it too;
+      3. current-state export no-duplicate: exporting the current ledger into the current spend ledger adds 0 rows
+         (and a repeat adds 0) in 009, 010 and pinned 013;
+      4. immutability: the snapshot files are byte-identical after every check.
+    Then the state-specific proof: posted (receipt-bound by target_state) needs guard.prepare to refuse with its
+    exact reason; unposted needs the prepared candidate to replay OK and export with no duplicate. Any other state
+    raises ValueError from target_state, which fails the test. Returns (state, (plan, candidate, after) or None)."""
+    actual, spend = a.read_bytes(), s.read_bytes()
+    state = target_state(actual, spend, receipt)
+    unknown = actual + guard.encode(UNKNOWN_EVENT)
+    for p in READERS:
+        case.assertEqual(replay(p, actual)['result'], 'OK', f'current-state replay: {p}')
+        case.assertEqual(replay(p, unknown)['result'], 'REFUSE', f'unknown-event refusal: {p}')
+    case.assertIsInstance(export_all(case, unknown, spend), str, 'export must refuse an unknown event')
+    case.assertEqual(export_all(case, actual, spend)[0], 0, 'current-state export must add no duplicate')
+    prepared = None
+    if state == 'posted':
+        with case.assertRaises(ValueError) as refused:
+            guard.prepare(actual, spend, **PREPARE_AT)
+        case.assertEqual(str(refused.exception), PREPARE_REFUSAL)
+    else:
+        prepared = guard.prepare(actual, spend, **PREPARE_AT)
+        _, candidate, after = prepared
+        for p in READERS:
+            case.assertEqual(replay(p, candidate)['result'], 'OK', f'candidate replay: {p}')
+        case.assertEqual(export_all(case, candidate, after)[0], 0, 'candidate export must add no duplicate')
+    case.assertEqual((a.read_bytes(), s.read_bytes()), (actual, spend), 'snapshot copies must not change')
+    return state, prepared
+
+
 class Export(unittest.TestCase):
     """009 and 010 must export byte-identically to pinned 013."""
     KEY = 'HOS:013:P05:08a_wallace_opens_origin:t1'
 
     def run_all(self, account, spend, repeat=True):
-        results = []
-        for path in READERS:
-            mod = load_runner(path)
-            with tempfile.TemporaryDirectory() as tmp:
-                state, target = Path(tmp) / 'shared', Path(tmp) / 'ledger.jsonl'
-                state.mkdir()
-                (state / 'account.jsonl').write_bytes(account)
-                if spend is not None:
-                    target.write_bytes(spend)
-                try:
-                    with mod.SharedFlowAccounting(state) as acc:
-                        added = acc.export_ai_spend(target, by='test')
-                        again = acc.export_ai_spend(target, by='other') if repeat else 0
-                    self.assertEqual(again, 0, path.name)
-                    results.append((added, target.read_bytes() if target.exists() else b''))
-                except RuntimeError as exc:
-                    results.append(str(exc))
-                    self.assertEqual(target.read_bytes() if target.exists() else None, spend)
-                self.assertEqual((state / 'account.jsonl').read_bytes(), account)
-        self.assertEqual(results[0], results[2], '009 differs from pinned 013')
-        self.assertEqual(results[1], results[2], '010 differs from pinned 013')
-        return results[2]
+        return export_all(self, account, spend, repeat)
 
     def events(self):
         return [dict(kind='reserve', id='R', cap=900, film='HOS:013'),
@@ -318,14 +473,11 @@ class Export(unittest.TestCase):
     def test_real_copies(self):
         a, s = real_copies(self)
         actual, spend = a.read_bytes(), s.read_bytes()
-        self.assertEqual(self.run_all(actual, spend)[0], 0)
+        current_state_checks(self, a, s)
         added, data = self.run_all(actual, None)
         self.assertGreater(added, 0)
         self.assertNotIn(self.KEY.encode(), data)
         self.assertNotIsInstance(self.run_all(actual, b''), str)
-        _, candidate, after = guard.prepare(actual, spend, at='2026-12-04T00:00:00+00:00', by='codex')
-        self.assertEqual(self.run_all(candidate, after)[0], 0)
-        self.assertIsInstance(self.run_all(actual + guard.encode(dict(kind='future', id='x')), spend), str)
         self.assertEqual((a.read_bytes(), s.read_bytes()), (actual, spend))
 
     def test_pinned_013(self):

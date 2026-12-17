@@ -1,0 +1,29 @@
+{
+  "read_at": "2026-12-16T16:24:42.328572+00:00",
+  "hos_main": "5d06c29ec5f8369333be851bc006337c44a6b286",
+  "attempt_sha256": "2f81ac5c36ebfa46ff11994529e69bc2d3be9d4f79167e4ac2b61ec0c9077446",
+  "attempt_matches_published": true,
+  "stop_log_sha256": "2557fa36dab85b501322852e0173f9d275ded56ba659cf2805718a525d408ebf",
+  "stop_log_matches_published": true,
+  "evidence_files": [
+    "P3_08b.attempt.json"
+  ],
+  "armed_driver_sha256": "ca8f847b32e82fc1af627789958dea00dde552a6bcf1f2031a69eeba8e999fa1",
+  "armed_driver_matches_published": true,
+  "exit_code": "1",
+  "output_files": [],
+  "accounting": {
+    "ledger_sha256": "bd63b3880c44aed0d2bf064b78a0ee88534d30660eb9a328b86698193e7b6dae",
+    "stable_read": true,
+    "pending": false,
+    "liability_zero": true,
+    "prior_job_charge_count": 0,
+    "not_a_live_browser_or_price_read": true
+  },
+  "accepted_hashes": {
+    "still_driver.py": "141dc0ffef301833f62484a7e5b2afdb654c94915a10a1b90f6fa7740d1eaec7",
+    "attrib.py": "4c9903d745ba146d3ff3e35476cd33775600c1087daf35cf2ce8d205e2b7f861",
+    "PROMPTS_v07.json": "fd9af16a4077ec65bb2829694511b8bbf9ccee3c139128e01ef2c2a6631777b1"
+  },
+  "accepted_all_16_hashes_match": true
+}

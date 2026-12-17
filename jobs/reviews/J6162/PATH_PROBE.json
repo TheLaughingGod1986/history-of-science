@@ -1,0 +1,27 @@
+[
+  {
+    "case": "baseline",
+    "expected": "ACCEPTED",
+    "actual": "ACCEPTED"
+  },
+  {
+    "case": "symlink_exit_record",
+    "expected": "STOP",
+    "actual": "ACCEPTED"
+  },
+  {
+    "case": "symlink_predecessor_evidence_directory",
+    "expected": "STOP",
+    "actual": "ACCEPTED"
+  },
+  {
+    "case": "successor_evidence_regular_file",
+    "expected": "STOP",
+    "actual": "ACCEPTED"
+  },
+  {
+    "case": "successor_output_regular_file",
+    "expected": "STOP",
+    "actual": "ACCEPTED"
+  }
+]

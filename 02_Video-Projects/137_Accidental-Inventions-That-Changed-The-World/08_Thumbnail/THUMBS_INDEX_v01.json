@@ -1,0 +1,209 @@
+{
+  "job": "J6233",
+  "film": "137",
+  "slug": "137_Accidental-Inventions-That-Changed-The-World",
+  "maker": "gemini",
+  "spend": "\u00a30 cash. Flow Nano Banana 2.1 stills, 0 credits (9980 before and 9980 after).",
+  "titleNotRepeated": [
+    "Accidental Inventions: 5 Mistakes That Worked",
+    "5 Accidental Inventions That Changed the World"
+  ],
+  "nasMasterDir": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/137_Accidental-Inventions-That-Changed-The-World/08_Thumbnail",
+  "durationBadgeBox1280x720": [
+    1060,
+    610,
+    1264,
+    704
+  ],
+  "A": {
+    "role": "Primary \u2014 Rubbish-Bin Stakes",
+    "file": "hos_137_thumb_A_nearly_trashed_v01.jpg",
+    "nasPath": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/137_Accidental-Inventions-That-Changed-The-World/08_Thumbnail/Selected/hos_137_thumb_A_nearly_trashed_v01.jpg",
+    "words": "NEARLY / TRASHED",
+    "gold": "TRASHED",
+    "cream": "NEARLY",
+    "sha256": "46d533102872497c040e01ab35466b7107b694a475a63959e59ddff60ee893e9",
+    "bytes": 252720,
+    "plate": "hos_137_thumb_A_nearly_trashed_plate01.jpg",
+    "plateSha256": "770b48e3c1e2d75043d266e0a618fa9c5b9123eb3dbbaf02f025e482a41f3e2b",
+    "createEvidence": "hos_137_thumb_A_nearly_trashed_plate01.create.json",
+    "createEvidenceSha256": "2e3cc1daafe1f635c7af47d8243ea1f7ae4898182d78bbf14a6e9cdfcdb52193",
+    "meta": {
+      "letteringBox": [
+        36,
+        64,
+        540,
+        248
+      ],
+      "ornaments": {
+        "topScrollBox": [
+          118,
+          40,
+          458,
+          60
+        ],
+        "bottomScrollBox": [
+          149,
+          251,
+          427,
+          269
+        ]
+      },
+      "heroBox": [
+        548,
+        42,
+        1215,
+        720
+      ],
+      "explorerBox": [
+        106,
+        332,
+        356,
+        720
+      ],
+      "explorerHeightPx": 388,
+      "explorerHeightFrac": 0.539,
+      "placedWords": [
+        {
+          "word": "NEARLY",
+          "kind": "cream",
+          "size": 94,
+          "box": [
+            90,
+            64,
+            485,
+            145
+          ]
+        },
+        {
+          "word": "TRASHED",
+          "kind": "gold",
+          "size": 108,
+          "box": [
+            36,
+            151,
+            540,
+            248
+          ]
+        }
+      ],
+      "clearOfHero": true,
+      "clearOfExplorer": true,
+      "clearOfBadge": true
+    },
+    "previews": {
+      "thumb_preview": {
+        "file": "hos_137_thumb_A_nearly_trashed_v01_preview.jpg",
+        "sha256": "94624fb63c883eb51975dd29e3474881b91d3748682908a5a9c7c186f08da363"
+      },
+      "style_sheet": {
+        "file": "hos_137_thumb_A_nearly_trashed_v01_style.jpg",
+        "sha256": "d500c6884c30f80691eba522a0c0ba790e782f83dc13e0f59c243b6e063dd9ab"
+      }
+    }
+  },
+  "B": {
+    "role": "Test & Compare B \u2014 Pacemaker Hook",
+    "file": "hos_137_thumb_B_wrong_resistor_v01.jpg",
+    "nasPath": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/137_Accidental-Inventions-That-Changed-The-World/08_Thumbnail/Selected/hos_137_thumb_B_wrong_resistor_v01.jpg",
+    "words": "WRONG / RESISTOR",
+    "gold": "WRONG",
+    "cream": "RESISTOR",
+    "sha256": "2bc9326ba3078cb97e19d88bb532966cf886c951f3fe8bf3228da653fea0cb82",
+    "bytes": 203610,
+    "plate": "hos_137_thumb_B_wrong_resistor_plate01.jpg",
+    "plateSha256": "a299ecd2fdd177d44469e2130203262ca49c2275f98bcb005184caf7d916faee",
+    "createEvidence": "hos_137_thumb_B_wrong_resistor_plate01.create.json",
+    "createEvidenceSha256": "4cf379ad604286c5232508e0da6e98e6b76731e447ccfe49ede60cc5fb1a2477",
+    "meta": {
+      "letteringBox": [
+        60,
+        64,
+        504,
+        252
+      ],
+      "ornaments": {
+        "topScrollBox": [
+          112,
+          40,
+          452,
+          60
+        ],
+        "bottomScrollBox": [
+          143,
+          255,
+          421,
+          273
+        ]
+      },
+      "heroBox": [
+        524,
+        18,
+        1270,
+        618
+      ],
+      "explorerBox": [
+        134,
+        336,
+        446,
+        720
+      ],
+      "explorerHeightPx": 384,
+      "explorerHeightFrac": 0.533,
+      "placedWords": [
+        {
+          "word": "WRONG",
+          "kind": "gold",
+          "size": 108,
+          "box": [
+            60,
+            64,
+            504,
+            161
+          ]
+        },
+        {
+          "word": "RESISTOR",
+          "kind": "cream",
+          "size": 94,
+          "box": [
+            63,
+            167,
+            501,
+            252
+          ]
+        }
+      ],
+      "clearOfHero": true,
+      "clearOfExplorer": true,
+      "clearOfBadge": true
+    },
+    "previews": {
+      "thumb_preview": {
+        "file": "hos_137_thumb_B_wrong_resistor_v01_preview.jpg",
+        "sha256": "4ebd1e72fb59319175c747850a011349e163b419d0351d96e5f1147153147d58"
+      },
+      "style_sheet": {
+        "file": "hos_137_thumb_B_wrong_resistor_v01_style.jpg",
+        "sha256": "10a678bd6dad7a39180124939f3a2c2e00174bb01f2c76bf24e4802dd101a357"
+      }
+    }
+  },
+  "combinedSheets": {
+    "preview_AB": {
+      "file": "hos_137_thumbs_v01_preview_AB.jpg",
+      "sha256": "fded9c9c251c95f16f62b9f24d6a54bdfab60e7a530c41e938c7c156dea84bfc"
+    },
+    "family_vs_live": {
+      "file": "hos_137_thumbs_v01_family.jpg",
+      "sha256": "21f04818c8826358dab335270df564f8ce83372e635194ea86c43d48c8543f26"
+    },
+    "badge_168_check": {
+      "file": "hos_137_thumbs_v01_badge_168.jpg",
+      "sha256": "cec1ad92482c94943d71f9df9acfb5560158c88ffc0deedd20f5a14f85ee203c"
+    }
+  },
+  "upload": false,
+  "studio": false,
+  "status": "Staged A/B pair for Chief pick & packaging review (0 Flow credits, \u00a30 cash). Masters on NAS with sha256."
+}

@@ -1,0 +1,98 @@
+interpreter: /opt/homebrew/opt/python@3.14/bin/python3.14 3.14.7 Pillow 12.3.0
+module under test: jobs/reviews/J6140/still_driver.py sha256 141dc0ffef301833f62484a7e5b2afdb654c94915a10a1b90f6fa7740d1eaec7; attrib.py sha256 4c9903d745ba146d3ff3e35476cd33775600c1087daf35cf2ce8d205e2b7f861
+run_at: 2026-12-16T09:31:41Z
+
+===== test_quarantine_30.py =====
+test_attribution_ambiguous_and_mismatch (__main__.Offline.test_attribution_ambiguous_and_mismatch) ... ok
+test_base_zero_credit_controls (__main__.Offline.test_base_zero_credit_controls) ... ok
+test_chip_order_count_and_identity (__main__.Offline.test_chip_order_count_and_identity) ... ok
+test_duplicate_output_rejected (__main__.Offline.test_duplicate_output_rejected) ... ok
+test_durability_failure_never_creates (__main__.Offline.test_durability_failure_never_creates) ... ok
+test_durable_receipt_before_create_no_clobber (__main__.Offline.test_durable_receipt_before_create_no_clobber) ... ok
+test_lineage_ast (__main__.Offline.test_lineage_ast) ... ok
+test_manifest_single_reversible_change (__main__.Offline.test_manifest_single_reversible_change) ... ok
+test_no_browser_in_dry_run (__main__.Offline.test_no_browser_in_dry_run) ... ok
+test_prompt_drift_stops (__main__.Offline.test_prompt_drift_stops) ... ok
+test_submit_env_cannot_arm (__main__.Offline.test_submit_env_cannot_arm) ... ok
+test_attribution_mismatch_and_ambiguity_quarantine (__main__.Quarantine.test_attribution_mismatch_and_ambiguity_quarantine) ... ok
+test_fault_attribution_evidence_write (__main__.Quarantine.test_fault_attribution_evidence_write) ... ok
+test_fault_balance_fell_before_snapshot (__main__.Quarantine.test_fault_balance_fell_before_snapshot) ... ok
+test_fault_balance_read_error (__main__.Quarantine.test_fault_balance_read_error) ... ok
+test_fault_decode (__main__.Quarantine.test_fault_decode) ... ok
+test_fault_navigation_after_detail (__main__.Quarantine.test_fault_navigation_after_detail) ... ok
+test_fault_navigation_before_snapshot (__main__.Quarantine.test_fault_navigation_before_snapshot) ... ok
+test_fault_request_timeout (__main__.Quarantine.test_fault_request_timeout) ... ok
+test_fault_snapshot (__main__.Quarantine.test_fault_snapshot) ... ok
+test_fault_tile_not_found (__main__.Quarantine.test_fault_tile_not_found) ... ok
+test_happy_path_keeps_verified_still (__main__.Quarantine.test_happy_path_keeps_verified_still) ... ok
+test_interrupt_during_create_after_save (__main__.Quarantine.test_interrupt_during_create_after_save) ... ok
+test_live_still_disabled (__main__.Quarantine.test_live_still_disabled) ... ok
+test_next_run_refuses_after_quarantine (__main__.Quarantine.test_next_run_refuses_after_quarantine) ... ok
+test_pre_create_guard_failure_no_output (__main__.Quarantine.test_pre_create_guard_failure_no_output) ... ok
+test_quarantine_evidence_write_failure_still_stops (__main__.Quarantine.test_quarantine_evidence_write_failure_still_stops) ... ok
+test_quarantine_link_failure_records_stop (__main__.Quarantine.test_quarantine_link_failure_records_stop) ... ok
+test_quarantine_never_overwrites_existing (__main__.Quarantine.test_quarantine_never_overwrites_existing) ... ok
+test_shared_inputs_unchanged (__main__.Quarantine.test_shared_inputs_unchanged) ... ok
+
+----------------------------------------------------------------------
+Ran 30 tests in 0.170s
+
+OK
+
+===== test_predecessor_11.py =====
+test_attribution_ambiguous_and_mismatch (__main__.Offline.test_attribution_ambiguous_and_mismatch) ... ok
+test_base_zero_credit_controls (__main__.Offline.test_base_zero_credit_controls) ... ok
+test_chip_order_count_and_identity (__main__.Offline.test_chip_order_count_and_identity) ... ok
+test_duplicate_output_rejected (__main__.Offline.test_duplicate_output_rejected) ... ok
+test_durability_failure_never_creates (__main__.Offline.test_durability_failure_never_creates) ... ok
+test_durable_receipt_before_create_no_clobber (__main__.Offline.test_durable_receipt_before_create_no_clobber) ... ok
+test_lineage_ast (__main__.Offline.test_lineage_ast) ... ok
+test_manifest_single_reversible_change (__main__.Offline.test_manifest_single_reversible_change) ... ok
+test_no_browser_in_dry_run (__main__.Offline.test_no_browser_in_dry_run) ... ok
+test_prompt_drift_stops (__main__.Offline.test_prompt_drift_stops) ... ok
+test_submit_env_cannot_arm (__main__.Offline.test_submit_env_cannot_arm) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.035s
+
+OK
+
+===== test_row_negative.py =====
+test_corrected_binding_only_slots_1_2 (__main__.Row.test_corrected_binding_only_slots_1_2) ... ok
+test_duplicate_output_vs_all_prior_p3_08b_batches (__main__.Row.test_duplicate_output_vs_all_prior_p3_08b_batches) ... ok
+test_existing_attempt_or_quarantine_stops (__main__.Row.test_existing_attempt_or_quarantine_stops) ... ok
+test_forbidden_chip_bytes_rejected (__main__.Row.test_forbidden_chip_bytes_rejected) ... ok
+test_forbidden_input_name_or_bytes_stop (__main__.Row.test_forbidden_input_name_or_bytes_stop) ... ok
+test_module_identity_and_disabled (__main__.Row.test_module_identity_and_disabled) ... ok
+test_submit_refuses_with_env_and_touches_nothing (__main__.Row.test_submit_refuses_with_env_and_touches_nothing) ... ok
+test_wrong_prompt_even_if_manifest_pin_bypassed (__main__.Row.test_wrong_prompt_even_if_manifest_pin_bypassed) ... ok
+test_wrong_prompt_manifest_byte_change_stops (__main__.Row.test_wrong_prompt_manifest_byte_change_stops) ... ok
+test_wrong_ref_count_stops (__main__.Row.test_wrong_ref_count_stops) ... ok
+test_wrong_ref_order_stops (__main__.Row.test_wrong_ref_order_stops) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.099s
+
+OK
+
+===== test_scroll_restore.py =====
+test_base_pinned (__main__.BaseUnchanged.test_base_pinned) ... ok
+test_good_synthetic_account_passes (__main__.BaseUnchanged.test_good_synthetic_account_passes) ... ok
+test_hidden_identity_refused_despite_visible_entitlement (__main__.BaseUnchanged.test_hidden_identity_refused_despite_visible_entitlement) ... ok
+test_signed_out_missing_ambiguous_wrong_forbidden (__main__.BaseUnchanged.test_signed_out_missing_ambiguous_wrong_forbidden) ... ok
+test_inherited_visibility_and_restore (__main__.DomFixture.test_inherited_visibility_and_restore) ... ok
+test_both_balance_calls_see_restored_visible_header (__main__.Preupload.test_both_balance_calls_see_restored_visible_header) ... ok
+test_missing_container_stops_before_attachments (__main__.Preupload.test_missing_container_stops_before_attachments) ... ok
+test_timeout_stops_before_balance_and_attachments (__main__.Preupload.test_timeout_stops_before_balance_and_attachments) ... ok
+test_wrong_and_forbidden_account_rejected_after_restore (__main__.Preupload.test_wrong_and_forbidden_account_rejected_after_restore) ... ok
+test_ambiguous_or_missing_trigger_never_passes_wait (__main__.Restore.test_ambiguous_or_missing_trigger_never_passes_wait) ... ok
+test_helper_is_read_only (__main__.Restore.test_helper_is_read_only) ... ok
+test_missing_container_stops (__main__.Restore.test_missing_container_stops) ... ok
+test_snapshot_restores_top_and_preserves_ids (__main__.Restore.test_snapshot_restores_top_and_preserves_ids) ... ok
+test_unstable_gallery_still_rejected_before_restore (__main__.Restore.test_unstable_gallery_still_rejected_before_restore) ... ok
+test_visibility_timeout_is_bounded_and_explicit (__main__.Restore.test_visibility_timeout_is_bounded_and_explicit) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 1.745s
+
+OK

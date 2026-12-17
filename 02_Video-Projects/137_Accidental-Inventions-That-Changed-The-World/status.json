@@ -35,29 +35,36 @@
       "note": "J3734 £0 pre-build: PACKAGE_MANIFEST.json (Thu 21 Jan 2027), Descriptions/accidental_inventions_long_description_v01.txt, Tags/accidental_inventions_long_tags_v01.txt pass lint:package; re-time chapters on VO PASS."
     },
     "vo": {
-      "state": "todo",
+      "state": "doing",
       "due": "2026-12-07",
       "owner": "Codex",
-      "waiting": "Queued by J3734 (active WIP) — #3 HOS voice priority after 30 Nov reset (behind HOS:136 J3678)"
+      "waiting": "Chief call on J6032 re-run (17 Dec): Parts 02-05 clean; Part 01 has the accepted Åke flag plus 'a one-megohm' heard as 'the one mega ohm' at ~0:34.76 (02_Voiceover/J3739_v01/RERUN_vo_check.md). Conditional J6027 VO PASS not yet in effect.",
+      "since": "2026-12-11T23:50",
+      "underway": false,
+      "note": "J6027 Chief ruling (02_Voiceover/CHIEF_VO_RULING_J6027.md): Parts 01-05 v01 KEEP, no retakes. vo_check FAILs are number/date normalisation false positives confirmed by J5566 native audio; not waived: J6032 repairs the checker and re-runs it; VO PASS takes effect on a clean re-run (Åke accepted by name)."
     },
     "shorts_scripts": {
       "state": "done",
       "due": "2026-12-09",
       "owner": "Chief",
-      "since": "2026-11-25",
-      "note": "LOCKED by Acting Chief (gemini, J3687 KEEP, 2026-11-25; HOS PR #775 merged b4622600): 10_Shorts/SHORTS_SCRIPTS_v02.md (sha256 62ff7c99..., S01 42w/48c Sat 26 Dec & S02 42w/54c Fri 25 Dec = 17.2s inside Ben 19 Nov 16-19s rules, ~150 wpm per row, <=4w synced overlays 1.8 MS PULSE / 1974 CHOIR BOOKMARK clear of 0-2s & 9-14s, R7 loop-safe, 0 collisions)"
+      "since": "2026-12-16T20:10",
+      "note": "LOCKED v03 by Claude, independent Chief (J6183, 16 Dec 2026): 10_Shorts/SHORTS_SCRIPTS_v03.md (sha256 885e4b0658dbfd95...), from PR #1163 proposal with one S02 amendment (Spencer restored, April removed). S01 229 chars/54 syll, S02 219 chars/52 syll. v02 (62ff7c99...) kept as history. Ruling and VO commission: 02_Voiceover/CHIEF_SHORTS_V03_LOCK_J6183.md."
     },
     "shorts_vo": {
-      "state": "todo",
+      "state": "done",
       "due": "2026-12-08",
-      "owner": "Codex",
-      "waiting": "Queued with long VO after J3678 (subject to live ElevenLabs balance)"
+      "owner": "Claude",
+      "waiting": "",
+      "since": "2026-12-17T04:55",
+      "underway": false,
+      "note": "VO PASS (Claude, independent Chief, J6033, 17 Dec 2026; 02_Voiceover/CHIEF_SHORTS_VO_PASS_J6033.md): S01 hos137_s01_scriptv03_t1_fallback.wav (7e75c5ca..., 18.34s / 18.74s cut), S02 hos137_s02_scriptv03_t1_fallback.wav (d3151d85..., 18.25s / 18.65s cut); atempo 1.03, no pause cuts; Gemini native-audio KEEP (J6033/REVIEW.md). S01 overlay 10kΩ → 1MΩ at 6.32-8.59s; S02 none."
     },
     "picture": {
       "state": "todo",
       "due": "2027-01-05",
-      "owner": "Cursor",
-      "waiting": "£0 PICTURE_PLAN_v01.json + parts 01-05 Flow prompt boards pre-built (J3734); re-time to VO & price-pass after Chief VO PASS"
+      "owner": "Chief",
+      "since": "2026-12-17",
+      "waiting": "v04 picture plan PASS for planning (J6243 Chief readiness ruling, PR #1193 merged dd0ef898; generation_authorized=false, cap=0 cr). Blocked before any picture spend on: (1) non-gemini Chief long-VO ruling on J6247 / PR #1197 (post-J6246 PR #1194), (2) live Flow UI pricing confirmation & ai_spend reconciliation, and (3) separate Chief build commission."
     },
     "edit": {
       "state": "todo",
@@ -66,10 +73,20 @@
       "waiting": "after picture PASS"
     },
     "thumbnails": {
-      "state": "todo",
+      "state": "doing",
       "due": "2027-01-13",
-      "owner": "Codex",
-      "waiting": "08_Thumbnail/THUMBNAIL_BRIEF_v01.md pre-built (J3734); render after Chief VO PASS"
+      "owner": "codex",
+      "since": "2026-12-17T05:27",
+      "underway": false,
+      "steps": [
+        3,
+        4
+      ],
+      "steps_unit": "long thumbnail selection recorded; corrected third arm pending",
+      "left": "correct third arm, independent review and final package checks",
+      "eta": "2026-12-18",
+      "waiting": "J6258: correct C after J6257 Chief ruling; B v01 launch/default and A v02 test B selected; no whole-stage PASS",
+      "note": "J6234 (gemini worker, 17 Dec 2026, Chief FIX on J6233): replaced A hook with CRACKED (cream) / GLASS (gold) on approved Plate A art (A v02 sha256 0c0158e4b37a4987...), preserved A v01 (46d53310...) and provisionally preferred B v01 WRONG / RESISTOR (2bc9326b...) untouched, and built third T&C arm C v01 100x / TOO BIG (3bcf6273...) from newly minted 0-cr Flow Nano Banana 2.1 plate02 (exact 4-band Brown-Black-Green-Gold 1 MOhm resistor + compact amber epoxy pacemaker + golden heartbeat spike; 0 Flow credits, 9980->9980, £0 cash; plate01 preserved as provenance). Verified all visual claims against locked FACT_NOTES_v02.md, 168x94 thumb_preview, style_sheet family vs live 001-004, and 8:30 badge clearance; all 19 NAS SHA-256 hashes verified. Packaging panel dispatched; J6233 held for Chief pick after panel (no upload/test/PASS). J6257 Chief ruling (Codex, 17 Dec): B v01 KEEP for launch, A v02 KEEP as test B; C v01 FIX (unnamed hook, physical-size ambiguity, merged hero at phone size). J6258 owns zero-spend third-arm correction. PICK_J6257.md records the ruling; three compliant variants still required."
     },
     "ben_ok": {
       "state": "todo",
@@ -85,5 +102,5 @@
     }
   },
   "claims": [],
-  "next": "Promoted to active HOS WIP & £0 pre-build complete (J3734). Voice queued #3 after HOS:136 post-30-Nov reset -> Thu 21 Jan 2027."
+  "next": "Picture plan v04 PASS for planning (J6243 Chief readiness ruling; PR #1193 merged, cap 0 cr, generation_authorized=false). Blocked before picture commission on non-gemini Chief long-VO ruling (J6247 / PR #1197) + live Flow UI price check & ai_spend reconciliation. Thumbnails: J6258 C v02 panel (J6259-J6262) in flight. Air Thu 21 Jan 2027."
 }

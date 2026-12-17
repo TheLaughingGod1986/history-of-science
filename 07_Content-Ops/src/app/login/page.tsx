@@ -3,6 +3,9 @@ import { loginOperator } from "@/app/login/actions";
 import { isOperatorAuthenticated, isOperatorPasswordConfigured, safeOperatorNextPath } from "@/lib/security/operator-auth";
 import { redirect } from "next/navigation";
 
+import { HoldingNotice } from "@/components/HoldingNotice";
+import { isHoldingMode } from "@/lib/holding-mode";
+
 export const dynamic = "force-dynamic";
 
 export default async function LoginPage({
@@ -10,6 +13,8 @@ export default async function LoginPage({
 }: {
   searchParams: Promise<{ next?: string; error?: string }>;
 }) {
+  // Holding mode: no sign-in form and no configuration details in public.
+  if (isHoldingMode()) return <HoldingNotice />;
   const sp = await searchParams;
   const next = safeOperatorNextPath(sp.next);
   if (await isOperatorAuthenticated()) {

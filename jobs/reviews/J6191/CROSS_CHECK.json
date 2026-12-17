@@ -1,0 +1,374 @@
+{
+  "job": "J6191",
+  "authority": "J6190 (Codex, elected acting Chief, HOS PR #1169 commit 7934106e)",
+  "agent": "gemini",
+  "ai_spend_cross_check": {
+    "canonical_ledger": "orbit-with-ben/05_Analytics/ai_spend/ledger.jsonl",
+    "canonical_ledger_sha256": "10599d56d7f57ef052d0868a2e93575b2a0662589041db8afd2ce10266edf441",
+    "canonical_ledger_bytes": 317146,
+    "total_ai_spend_rows": 1382,
+    "flow_spend_rows_hos013_total": 84,
+    "flow_spend_rows_hos013_sum_credits": 7744,
+    "in_scope_positive_takes": 81,
+    "in_scope_positive_matched_1to1": 81,
+    "in_scope_positive_sum_shared_credits": 7720,
+    "in_scope_positive_sum_ai_spend_credits": 7720,
+    "in_scope_positive_sum_posted_delta_credits": 7720,
+    "missing_exports": 0,
+    "duplicate_exports": 0,
+    "amount_mismatches": 0,
+    "alias_collisions_outside_scope": 0,
+    "balance_readings_distinguished": {
+      "kind": "record",
+      "id_pattern": "flow:read:<charge_id>",
+      "in_scope_count": 82,
+      "all_match_pre_take_balance": true,
+      "counted_in_spend_totals": false
+    },
+    "zero_session_blocked_exception": {
+      "charge_id": "HOS:013:P05:08a_wallace_opens_origin:t1",
+      "reservation": "HOS013_PASS1",
+      "shared_status": "SESSION_BLOCKED",
+      "shared_amount": 0,
+      "ai_spend_rows": 2,
+      "ai_spend_ids": [
+        "flow:spend:HOS:013:P05:08a_wallace_opens_origin:t1",
+        "flow:reversal:HOS:013:P05:08a_wallace_opens_origin:t1"
+      ],
+      "ai_spend_net_credits": 0,
+      "excluded_from_positive_spend_totals": true
+    },
+    "other_hos013_flow_spend_rows": [
+      {
+        "charge_id": "HOS013_ROW63_T8_VIDEO",
+        "reservation": "HOS013_ROW63_T8",
+        "reservation_active": false,
+        "amount": 24
+      }
+    ],
+    "retake8_alias_resolutions": [
+      {
+        "reservation": "HOS013_R10_T3",
+        "charge_id": "HOS013_R10_T3_VIDEO",
+        "prefix": "r10_video_t3",
+        "row": 10,
+        "row_id": "P1:07_darwin_1837_desk",
+        "take": 3,
+        "credits": 24,
+        "before": 10050,
+        "after": 10026
+      },
+      {
+        "reservation": "HOS013_R58_T2",
+        "charge_id": "HOS013_R58_T2_VIDEO",
+        "prefix": "r58_video_t2",
+        "row": 58,
+        "row_id": "P5:10_darwin_worried_shelf",
+        "take": 2,
+        "credits": 24,
+        "before": 10026,
+        "after": 10002
+      },
+      {
+        "reservation": "HOS013_R61_T2",
+        "charge_id": "HOS013_R61_T2_VIDEO",
+        "prefix": "r61_video_t2",
+        "row": 61,
+        "row_id": "P6:04a_mendel_pea_garden",
+        "take": 2,
+        "credits": 24,
+        "before": 10002,
+        "after": 9978
+      },
+      {
+        "reservation": "HOS013_R64_T2",
+        "charge_id": "HOS013_R64_T2_VIDEO",
+        "prefix": "r64_video_t2",
+        "row": 64,
+        "row_id": "P6:06b_spencer_coined",
+        "take": 2,
+        "credits": 24,
+        "before": 9978,
+        "after": 9954
+      },
+      {
+        "reservation": "HOS013_R65_T2",
+        "charge_id": "HOS013_R65_T2_VIDEO",
+        "prefix": "r65_video_t2",
+        "row": 65,
+        "row_id": "P6:07_key_in_lock",
+        "take": 2,
+        "credits": 24,
+        "before": 9954,
+        "after": 9930
+      }
+    ],
+    "runner_ledger_receipt_matches": {
+      "hos013-pass1": {
+        "submitting": 67,
+        "resolved_pending_review": 66,
+        "resolved_session_blocked": 1,
+        "errors": 0
+      },
+      "hos013-retake1": {
+        "submitting": 8,
+        "resolved_pending_review": 8,
+        "errors": 0
+      },
+      "hos013-retake2": {
+        "submitting": 2,
+        "resolved_pending_review": 2,
+        "errors": 0
+      },
+      "hos013-j4861-retake8": {
+        "complete_4file_bundles": 5,
+        "errors": 0
+      }
+    },
+    "per_scope": [
+      {
+        "key": "HOS013_PASS1",
+        "positive_takes": 66,
+        "matched_spends": 66,
+        "shared_credits": 6600,
+        "ai_spend_credits": 6600,
+        "posted_delta_credits": 6600,
+        "zero_takes": 1
+      },
+      {
+        "key": "HOS013_R10_T3",
+        "positive_takes": 1,
+        "matched_spends": 1,
+        "shared_credits": 24,
+        "ai_spend_credits": 24,
+        "posted_delta_credits": 24,
+        "zero_takes": 0
+      },
+      {
+        "key": "HOS013_R58_T2",
+        "positive_takes": 1,
+        "matched_spends": 1,
+        "shared_credits": 24,
+        "ai_spend_credits": 24,
+        "posted_delta_credits": 24,
+        "zero_takes": 0
+      },
+      {
+        "key": "HOS013_R61_T2",
+        "positive_takes": 1,
+        "matched_spends": 1,
+        "shared_credits": 24,
+        "ai_spend_credits": 24,
+        "posted_delta_credits": 24,
+        "zero_takes": 0
+      },
+      {
+        "key": "HOS013_R64_T2",
+        "positive_takes": 1,
+        "matched_spends": 1,
+        "shared_credits": 24,
+        "ai_spend_credits": 24,
+        "posted_delta_credits": 24,
+        "zero_takes": 0
+      },
+      {
+        "key": "HOS013_R65_T2",
+        "positive_takes": 1,
+        "matched_spends": 1,
+        "shared_credits": 24,
+        "ai_spend_credits": 24,
+        "posted_delta_credits": 24,
+        "zero_takes": 0
+      },
+      {
+        "key": "HOS013_RETAKE1",
+        "positive_takes": 8,
+        "matched_spends": 8,
+        "shared_credits": 800,
+        "ai_spend_credits": 800,
+        "posted_delta_credits": 800,
+        "zero_takes": 0
+      },
+      {
+        "key": "HOS013_RETAKE2",
+        "positive_takes": 2,
+        "matched_spends": 2,
+        "shared_credits": 200,
+        "ai_spend_credits": 200,
+        "posted_delta_credits": 200,
+        "zero_takes": 0
+      }
+    ]
+  },
+  "writer_and_origin_verification": {
+    "origin_jobs": {
+      "J2529": "done",
+      "J3747": "done",
+      "J3760": "done",
+      "J4861": "done"
+    },
+    "other_open_hos013_queue_jobs": 0,
+    "pid_file_runners": {
+      "hos013-pass1": {
+        "pid_file_exists": true,
+        "alive": false
+      },
+      "hos013-retake1": {
+        "pid_file_exists": true,
+        "alive": false
+      },
+      "hos013-retake2": {
+        "pid_file_exists": true,
+        "alive": false
+      }
+    },
+    "retake8_runner": {
+      "state_dir": "hos013-j4861-retake8",
+      "files": 20,
+      "pid_file_exists": false,
+      "latest_mtime_utc": "2026-12-14T11:32:58+00:00",
+      "daemon_or_tmux_code": false,
+      "inflight_logs_without_done": 0
+    },
+    "lsof_open_handles": {
+      "shared": 0,
+      "hos013-pass1": 0,
+      "hos013-retake1": 0,
+      "hos013-retake2": 0,
+      "hos013-j4861-retake8": 0
+    },
+    "matching_running_processes": 0,
+    "matching_tmux_sessions": 0,
+    "matching_launchd_jobs": 0,
+    "matching_crontab_entries": 0,
+    "process_cmdlines_printed_or_recorded": false
+  },
+  "preserved_source_hashes": [
+    {
+      "name": "ai_spend_ledger.jsonl",
+      "bytes": 317146,
+      "sha256": "10599d56d7f57ef052d0868a2e93575b2a0662589041db8afd2ce10266edf441"
+    },
+    {
+      "name": "shared_account_step1.jsonl",
+      "bytes": 219505,
+      "sha256": "bd63b3880c44aed0d2bf064b78a0ee88534d30660eb9a328b86698193e7b6dae"
+    },
+    {
+      "name": "hos013-pass1_ledger.jsonl",
+      "bytes": 215090,
+      "sha256": "7899d045b9602af91037f645162f55bdad62151da0a7f8809177692fbec6a581"
+    },
+    {
+      "name": "hos013-retake1_ledger.jsonl",
+      "bytes": 26002,
+      "sha256": "85f233cd46820359a5e5e2edb027fab860f10596f2a076c03328bf6a5398e058"
+    },
+    {
+      "name": "hos013-retake2_ledger.jsonl",
+      "bytes": 6600,
+      "sha256": "89e664920fcea15c90854069ee95043d5ea9c2e78fadda5390d40107c4182f3b"
+    },
+    {
+      "name": "hos013-j4861-retake8/r10_video_t3.charge_audit.json",
+      "bytes": 409,
+      "sha256": "c5764eca0ca11d5df2600d82530968f81382d4b83a81f33a90edeb52f6481a76"
+    },
+    {
+      "name": "hos013-j4861-retake8/r10_video_t3.clicked.json",
+      "bytes": 1139,
+      "sha256": "fdc4941ef2bace6f89f69fd0b5c94171a1273320e30f14cf2e644bf8a67af1b7"
+    },
+    {
+      "name": "hos013-j4861-retake8/r10_video_t3.intent.json",
+      "bytes": 1140,
+      "sha256": "762a39a1dbb589356588bf7a964a6de6a1bdfa9b2b5926e80ba228e34f3f4e2a"
+    },
+    {
+      "name": "hos013-j4861-retake8/r10_video_t3.receipt.json",
+      "bytes": 2362,
+      "sha256": "b4150ac8a6485024528463a4926f21934aec2d74fdd8dd4217bec8c217e0a123"
+    },
+    {
+      "name": "hos013-j4861-retake8/r58_video_t2.charge_audit.json",
+      "bytes": 413,
+      "sha256": "3938057d5131fa71c5da827b6328b1df8ea85f4aae041a3f635340cf0f93b36a"
+    },
+    {
+      "name": "hos013-j4861-retake8/r58_video_t2.clicked.json",
+      "bytes": 1142,
+      "sha256": "a1ba8eac0747e2b61e5ba7a910e3e7aaa5a167e15b29ecb009651d3c8126e122"
+    },
+    {
+      "name": "hos013-j4861-retake8/r58_video_t2.intent.json",
+      "bytes": 1143,
+      "sha256": "4aa4304968b97cd4a9741705fb07930e4daf79156ebd7244b55e91671af73e4c"
+    },
+    {
+      "name": "hos013-j4861-retake8/r58_video_t2.receipt.json",
+      "bytes": 2369,
+      "sha256": "db3a6ceefb6133fdf9e23787f6e20544aeb54d5dba579c82de4e61f73972a60d"
+    },
+    {
+      "name": "hos013-j4861-retake8/r61_video_t2.charge_audit.json",
+      "bytes": 411,
+      "sha256": "ef7afd484c1cd859fe8c86ad8a7c26b09dd899ee9099ac7c45de99da91a859aa"
+    },
+    {
+      "name": "hos013-j4861-retake8/r61_video_t2.clicked.json",
+      "bytes": 1141,
+      "sha256": "4dc47e060a290d3fb4e4d4b1fe8cfdc63f50604dae337837747ee4def7a5eea5"
+    },
+    {
+      "name": "hos013-j4861-retake8/r61_video_t2.intent.json",
+      "bytes": 1142,
+      "sha256": "9606e28c0752a7eab1224626e26925d13be4996dd1939e98eb6a1f72397e625d"
+    },
+    {
+      "name": "hos013-j4861-retake8/r61_video_t2.receipt.json",
+      "bytes": 2366,
+      "sha256": "1d774edcdd1a50db701716b48db1e51d5935fa86a26325f726a7f75b9e65cb3c"
+    },
+    {
+      "name": "hos013-j4861-retake8/r64_video_t2.charge_audit.json",
+      "bytes": 408,
+      "sha256": "52eabf2e8c7ba6ae0418ee80aa3746eea7b87d009e0b32bcfedec7fb0d1334fc"
+    },
+    {
+      "name": "hos013-j4861-retake8/r64_video_t2.clicked.json",
+      "bytes": 1137,
+      "sha256": "97bb8f43b66e364736f9fd00483d5e83caf268ded91e3a6fed05f851020f6555"
+    },
+    {
+      "name": "hos013-j4861-retake8/r64_video_t2.intent.json",
+      "bytes": 1138,
+      "sha256": "5bd5debff69fe233c9254fa4488e3e6f9c46ee6e31cd069c540f8eef61e95936"
+    },
+    {
+      "name": "hos013-j4861-retake8/r64_video_t2.receipt.json",
+      "bytes": 2359,
+      "sha256": "882af7a9bedf27d3870043120caebd2f74ab7bf18c1627dcdc15c2972ee2127f"
+    },
+    {
+      "name": "hos013-j4861-retake8/r65_video_t2.charge_audit.json",
+      "bytes": 404,
+      "sha256": "dc7c3bc828d327ad85cf6117030dac74adccb43dd287e38344ac53294a7f95dc"
+    },
+    {
+      "name": "hos013-j4861-retake8/r65_video_t2.clicked.json",
+      "bytes": 1133,
+      "sha256": "56bc72746c0844c019b246bff83249183856bf3e76b704b017067a4844ee3fdc"
+    },
+    {
+      "name": "hos013-j4861-retake8/r65_video_t2.intent.json",
+      "bytes": 1134,
+      "sha256": "7761e6a96fa1cb5bd428d4a8e64c6be6460aea361ab136234d14a18fa3816765"
+    },
+    {
+      "name": "hos013-j4861-retake8/r65_video_t2.receipt.json",
+      "bytes": 2351,
+      "sha256": "dd8f4db25d7f032c0b24ae05d3ad5f931deb797597f0f68ba3dd757d32e9149d"
+    }
+  ],
+  "private_snapshot_location": "~/_desk/J6191/private/"
+}

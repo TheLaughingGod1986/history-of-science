@@ -1,0 +1,269 @@
+{
+  "generated_utc": "2026-12-15T04:33:52Z",
+  "git_and_hashes": {
+    "changed_files_vs_j5983_parent": [
+      "jobs/reviews/J5983/test_sweep_v02.py",
+      "jobs/reviews/J5989/HASHES.json",
+      "jobs/reviews/J5989/LEGACY_TEST_RESULTS.txt",
+      "jobs/reviews/J5989/OBSERVED_FORMAT.json",
+      "jobs/reviews/J5989/PREFLIGHT_RESULTS.txt",
+      "jobs/reviews/J5989/REPOSITORY_CHECKS.txt",
+      "jobs/reviews/J5989/REVIEW.md",
+      "jobs/reviews/J5989/TEST_RESULTS.txt",
+      "jobs/reviews/J5989/appledouble.py",
+      "jobs/reviews/J5989/paired_proposal.py",
+      "jobs/reviews/J5989/test_paired_proposal.py"
+    ],
+    "changed_files_vs_origin_main": [
+      "jobs/reviews/J5983/INPUT_HASHES.json",
+      "jobs/reviews/J5983/PREFLIGHT_RESULTS.txt",
+      "jobs/reviews/J5983/REPOSITORY_CHECKS.txt",
+      "jobs/reviews/J5983/REVIEW.md",
+      "jobs/reviews/J5983/TEST_RESULTS.txt",
+      "jobs/reviews/J5983/sweep_v02.py",
+      "jobs/reviews/J5983/test_sweep_v02.py",
+      "jobs/reviews/J5989/HASHES.json",
+      "jobs/reviews/J5989/LEGACY_TEST_RESULTS.txt",
+      "jobs/reviews/J5989/OBSERVED_FORMAT.json",
+      "jobs/reviews/J5989/PREFLIGHT_RESULTS.txt",
+      "jobs/reviews/J5989/REPOSITORY_CHECKS.txt",
+      "jobs/reviews/J5989/REVIEW.md",
+      "jobs/reviews/J5989/TEST_RESULTS.txt",
+      "jobs/reviews/J5989/appledouble.py",
+      "jobs/reviews/J5989/paired_proposal.py",
+      "jobs/reviews/J5989/test_paired_proposal.py"
+    ],
+    "j5983_input_hash_count": 12,
+    "j5983_input_hashes_all_match": true,
+    "j5983_stale_review_claims_neither_xattr_nor_sidecars": true,
+    "j5983_stale_test_results_has_old_name": true,
+    "j5989_hash_checks": {
+      "jobs/reviews/J5983/test_sweep_v02.py": {
+        "actual": "946166dedb2e62fc470b8560db611b23e1d40b0e9743d4fe23183159095ff95e",
+        "expected": "946166dedb2e62fc470b8560db611b23e1d40b0e9743d4fe23183159095ff95e",
+        "match": true
+      },
+      "jobs/reviews/J5989/LEGACY_TEST_RESULTS.txt": {
+        "actual": "d96534e9df7216916e0017cbae331cb8e815f387b16a21bfb2499edcdce21a91",
+        "expected": "d96534e9df7216916e0017cbae331cb8e815f387b16a21bfb2499edcdce21a91",
+        "match": true
+      },
+      "jobs/reviews/J5989/OBSERVED_FORMAT.json": {
+        "actual": "d114c5cdf8fd6dc73465cc0008b5e754e90e28722e3fcd9390f23440c4906cc8",
+        "expected": "d114c5cdf8fd6dc73465cc0008b5e754e90e28722e3fcd9390f23440c4906cc8",
+        "match": true
+      },
+      "jobs/reviews/J5989/PREFLIGHT_RESULTS.txt": {
+        "actual": "c8cbfe0a30e91938287dd8ce1a28788ce3d3417798803e9dfbf95e9c883b895e",
+        "expected": "c8cbfe0a30e91938287dd8ce1a28788ce3d3417798803e9dfbf95e9c883b895e",
+        "match": true
+      },
+      "jobs/reviews/J5989/REPOSITORY_CHECKS.txt": {
+        "actual": "d721096e3f56b43cb6680bf7576fa4ae9434a152e0cdb813a9beea585860ed07",
+        "expected": "d721096e3f56b43cb6680bf7576fa4ae9434a152e0cdb813a9beea585860ed07",
+        "match": true
+      },
+      "jobs/reviews/J5989/REVIEW.md": {
+        "actual": "5be73ab73903985eb5fcc59e963201b6a221f7e66155145d443ab189ab4f4205",
+        "expected": "5be73ab73903985eb5fcc59e963201b6a221f7e66155145d443ab189ab4f4205",
+        "match": true
+      },
+      "jobs/reviews/J5989/TEST_RESULTS.txt": {
+        "actual": "18686fd5171c7ccffd32e1d5e6a800185eb6d8e5a76b3c65dd9668d1ae42f8fe",
+        "expected": "18686fd5171c7ccffd32e1d5e6a800185eb6d8e5a76b3c65dd9668d1ae42f8fe",
+        "match": true
+      },
+      "jobs/reviews/J5989/appledouble.py": {
+        "actual": "1071516122a05666095c7623b6d1cee599d88ca4bbac00d93c0674054cbc917e",
+        "expected": "1071516122a05666095c7623b6d1cee599d88ca4bbac00d93c0674054cbc917e",
+        "match": true
+      },
+      "jobs/reviews/J5989/paired_proposal.py": {
+        "actual": "3bad1bdb1b1e6272e43bdab1ce5d2ff12ebb74316d543cd5a2f48e887f02cc77",
+        "expected": "3bad1bdb1b1e6272e43bdab1ce5d2ff12ebb74316d543cd5a2f48e887f02cc77",
+        "match": true
+      },
+      "jobs/reviews/J5989/test_paired_proposal.py": {
+        "actual": "a5b4caa15c1c6603a6e42f78a9f917a362ecfe676b86d9d8e048aaf585997e6c",
+        "expected": "a5b4caa15c1c6603a6e42f78a9f917a362ecfe676b86d9d8e048aaf585997e6c",
+        "match": true
+      }
+    },
+    "j5989_hash_count": 10,
+    "j5989_hashes_all_match": true,
+    "merge_base_with_origin_main": "12210587903b58886eb7277e9eb8fd62cc5ef89c",
+    "observed_format": {
+      "access": "one existing sidecar read-only; no NAS writes",
+      "attributes": [
+        "com.apple.provenance"
+      ],
+      "layout": "4096B/rsrc286",
+      "raw_metadata_published": false,
+      "sha256": "ed495ce473697c3f7e9dc4559ac0e31d857730418767a52acb1c721b8bd15733",
+      "size": 4096,
+      "value_length": 11
+    },
+    "observed_format_matches_j5984_sha256": true,
+    "origin_main": "69db304c316bb4b2e3d7486718a1f33a5c8bea5f",
+    "parent_commit": "aeb224fbf34923381cce0ed69a065d6a3ad819a5",
+    "pinned_extra_hashes": {
+      "jobs/reviews/J5983/REVIEW.md": "8df817735cf3a2e5eca92766bfaac3c3beb3967570dc68296f2358392e294ff9",
+      "jobs/reviews/J5983/TEST_RESULTS.txt": "de58bde7d8ad1cadf2a566710946380410e6eae11be3f6bf457a55f507c647a8",
+      "jobs/reviews/J5983/sweep_v02.py": "8e6d765c7af9ce4b18f7f8fafb98f8a3ff21b81e1047fe37b1a27db7fd3ff200",
+      "jobs/reviews/J5989/HASHES.json": "f1af128703fb7e314f136a1a874918a8dd531c48afba2399afcc7418d2ce068a"
+    },
+    "privacy_clean": true,
+    "privacy_scan_counts": {
+      "email": 0,
+      "local_hostname": 0,
+      "network_url": 0,
+      "nfs_mount_colon": 0,
+      "private_ipv4": 0,
+      "users_path": 0
+    },
+    "target_commit": "744f99f29264d9e582914a8f0ab4c3b058e9c7ca"
+  },
+  "legacy_j5983_check": {
+    "legacy_v02_still_accepts_missing_sums": true,
+    "legacy_v02_still_ignores_dest_id_mismatch": true,
+    "local_apfs_dest_dir_xattrs": [
+      "com.apple.provenance"
+    ]
+  },
+  "parser_adversarial": {
+    "dead_code_len2_eq_0_branch": true,
+    "j5984_all_16_truncated_rejected": true,
+    "j5984_truncated_detail": {
+      "1181": true,
+      "1185": true,
+      "214": true,
+      "2559": true,
+      "2645": true,
+      "2885": true,
+      "3064": true,
+      "308": true,
+      "3624": true,
+      "3969": true,
+      "4085": true,
+      "468": true,
+      "506": true,
+      "509": true,
+      "707": true,
+      "711": true
+    },
+    "live_ditto_163b_rejected": true,
+    "live_ditto_reason": "size 163 out of bounds",
+    "live_ditto_size": 163,
+    "mutations_all_rejected": true,
+    "mutations_failed": [],
+    "mutations_total": 47,
+    "rsrc0_163b_reason": "size 163 out of bounds",
+    "rsrc0_163b_rejected": true,
+    "unused_imports_present": true,
+    "valid_vlen_1": true,
+    "valid_vlen_11": true,
+    "valid_vlen_128": true
+  },
+  "producer_suites": {
+    "j4981_preflight_selftest": {
+      "passed": true,
+      "returncode": 0,
+      "stderr_tail": [],
+      "stdout_tail": [
+        "ok   preserve: regular pointer restored",
+        "ok   preserve: old HEAD not in commit-map",
+        "ok   preserve: root reached through a symlink ancestor",
+        "ok   cache rules account only the listed patterns",
+        "{\"checks\": 67, \"failed\": []}"
+      ]
+    },
+    "j5983_legacy_unittest": {
+      "passed": true,
+      "returncode": 0,
+      "stderr_tail": [
+        "",
+        "----------------------------------------------------------------------",
+        "Ran 27 tests in 0.228s",
+        "",
+        "OK"
+      ],
+      "stdout_tail": [
+        "LEGACY_FIXTURE_ALL_XATTR_NAMES={'SHA256SUMS.txt': ['com.apple.provenance'], 'file': ['com.apple.provenance'], 'link': ['com.apple.provenance'], 'nested': ['com.apple.provenance'], 'nested/other': ['com.apple.provenance']}"
+      ]
+    },
+    "j5989_unittest": {
+      "passed": true,
+      "returncode": 0,
+      "stderr_tail": [
+        "",
+        "----------------------------------------------------------------------",
+        "Ran 26 tests in 0.077s",
+        "",
+        "OK"
+      ],
+      "stdout_tail": [
+        "LOCAL_XATTR_NAMES={\"SHA256SUMS.txt\": [\"com.apple.provenance\"], \"f\": [\"com.apple.provenance\"], \"link\": [\"com.apple.provenance\"], \"sub\": [\"com.apple.provenance\"], \"sub/g\": [\"com.apple.provenance\"]}"
+      ]
+    }
+  },
+  "proposal_adversarial": {
+    "f1_5000b_error": "sidecar size bound",
+    "f1_max_sidecars_0_error": "sidecar count bound",
+    "f1_payload_dot_underscore_100b_passes": true,
+    "f1_payload_dot_underscore_100b_rejected_when_max_sidecars_0": true,
+    "f1_payload_dot_underscore_5000b_falsely_rejected": true,
+    "f2_deadline": {
+      "005959_stop": true,
+      "010000_pass": true,
+      "055500_stop": true,
+      "admits_reserve_0_at_055959": true,
+      "admits_reserve_false_at_055959": true,
+      "admits_reserve_neg_3600_at_055959": true,
+      "admits_reserve_neg_inf_at_055959": true,
+      "default_admits_1s_work_budget_at_055459": true,
+      "naive_stop": true,
+      "offset_plus1_stop": true,
+      "reserve_0_stop_offset_s": 1.0,
+      "reserve_false_stop_offset_s": 1.0,
+      "reserve_neg_3600_stop_offset_s": 3601.0,
+      "reserve_neg_inf_stop_offset_s": "inf",
+      "wall_jump_into_reserve_0556_passes_check": true,
+      "wall_rollback_prior_day_1500_passes_check": true
+    },
+    "f3_anchor_lease": {
+      "double_close_closed_unrelated_fd": true,
+      "double_close_ebadf": true,
+      "double_slash_rejected_with": "OSError:FileNotFoundError",
+      "lease_dual_holder_on_detached_inode": true,
+      "middle_symlink_exc": "NotADirectoryError",
+      "middle_symlink_rejected": true,
+      "save_receipt_second_call_collides": true
+    },
+    "f4_scan_split_verify": {
+      "canonical_accepts_nul_byte": true,
+      "canonical_accepts_surrogate": true,
+      "depth_64_passes": true,
+      "depth_65_rejected": true,
+      "dot_underscore_sums_in_payload_rejected": true,
+      "empty_payload_passes": true,
+      "fifo_rejected": true,
+      "hardlinked_sidecar_err": "hardlinked file is ambiguous",
+      "hardlinked_sidecar_rejected": true,
+      "hardlinked_symlink_accepted": true,
+      "j5992_f1_and_special_names": {
+        "orphan_dot_sums_without_sums_rejected": true,
+        "orphan_sub_g_without_sub_g_rejected": true,
+        "reject_._": true,
+        "reject_._.": true,
+        "reject_._..": true,
+        "reject_sub/._.": true,
+        "twin_for_mismatched_sub_g_rejected": true
+      },
+      "macos_hardlink_symlink_nlink": 2,
+      "same_bytes_sidecar_recreate_caught": true,
+      "sums_bytes_surrogate_exc": "UnicodeEncodeError",
+      "unreadable_file_exc": "PermissionError",
+      "unreadable_file_fails_closed": true
+    }
+  }
+}

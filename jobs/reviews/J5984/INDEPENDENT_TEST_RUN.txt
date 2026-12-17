@@ -1,0 +1,48 @@
+Reviewed PR #1122 head: aeb224fbf34923381cce0ed69a065d6a3ad819a5
+HOS origin/main head:   12210587903b58886eb7277e9eb8fd62cc5ef89c
+Original ~/_desk/J5926/sweep.py sha256: c1ae1296b2588249cd1ef51da0af79f05b0b43075f7d36ade378b3ce18b67926
+rsync --version: openrsync: protocol version 29 | rsync version 2.6.9 compatible
+
+INPUT_HASHES.json vs origin/main: 12 checked, 0 mismatches
+
+=== test_sweep_v02.py (isolated checkout of aeb224fb) ===
+test_all_unexpected_sidecars_stop_before_copy (test_sweep_v02.SweepTests.test_all_unexpected_sidecars_stop_before_copy) ... ok
+test_changed_symlink_target_stops (test_sweep_v02.SweepTests.test_changed_symlink_target_stops) ... ok
+test_exception_is_not_retryable (test_sweep_v02.SweepTests.test_exception_is_not_retryable) ... ok
+test_failed_retry_exhaustion (test_sweep_v02.SweepTests.test_failed_retry_exhaustion) ... ok
+test_file_only_keeps_siblings (test_sweep_v02.SweepTests.test_file_only_keeps_siblings) ... ok
+test_file_only_pin_mismatch (test_sweep_v02.SweepTests.test_file_only_pin_mismatch) ... ok
+test_incomplete_inventory_stops (test_sweep_v02.SweepTests.test_incomplete_inventory_stops) ... ok
+test_interrupted_run_restart_rechecks (test_sweep_v02.SweepTests.test_interrupted_run_restart_rechecks) ... ok
+test_matching_interrupted_run_can_resume (test_sweep_v02.SweepTests.test_matching_interrupted_run_can_resume) ... ok
+test_missing_mount_and_closed_window (test_sweep_v02.SweepTests.test_missing_mount_and_closed_window) ... ok
+test_missing_mount_on_retry (test_sweep_v02.SweepTests.test_missing_mount_on_retry) ... ok
+test_partial_failed_copy_does_not_write_sums (test_sweep_v02.SweepTests.test_partial_failed_copy_does_not_write_sums) ... ok
+test_partial_matching_copy_resumes (test_sweep_v02.SweepTests.test_partial_matching_copy_resumes) ... ok
+test_partial_mismatch_never_overwrites (test_sweep_v02.SweepTests.test_partial_mismatch_never_overwrites) ... ok
+test_real_rsync_metadata_free_fixture (test_sweep_v02.SweepTests.test_real_rsync_metadata_free_fixture) ... ok
+test_reserved_sums_in_source_stops (test_sweep_v02.SweepTests.test_reserved_sums_in_source_stops) ... ok
+test_retry_repeats_all_guards (test_sweep_v02.SweepTests.test_retry_repeats_all_guards) ... ok
+test_sidecar_generated_during_copy_stops (test_sweep_v02.SweepTests.test_sidecar_generated_during_copy_stops) ... ok
+test_source_changes_between_attempts (test_sweep_v02.SweepTests.test_source_changes_between_attempts) ... ok
+test_source_changes_during_successful_copy (test_sweep_v02.SweepTests.test_source_changes_during_successful_copy) ... ok
+test_stop_on_retry_is_terminal (test_sweep_v02.SweepTests.test_stop_on_retry_is_terminal) ... ok
+test_symlink_archive_ancestor (test_sweep_v02.SweepTests.test_symlink_archive_ancestor) ... ok
+test_symlink_destination_ancestor (test_sweep_v02.SweepTests.test_symlink_destination_ancestor) ... ok
+test_symlink_source_ancestor (test_sweep_v02.SweepTests.test_symlink_source_ancestor) ... ok
+test_symlink_target_bytes_not_referent (test_sweep_v02.SweepTests.test_symlink_target_bytes_not_referent) ... ok
+test_usage_and_preservation_change_between_attempts (test_sweep_v02.SweepTests.test_usage_and_preservation_change_between_attempts) ... ok
+test_wrong_or_truncated_sums_stops (test_sweep_v02.SweepTests.test_wrong_or_truncated_sums_stops) ... ok
+
+----------------------------------------------------------------------
+Ran 27 tests in 0.131s
+
+OK
+exit=0
+
+=== r2_preflight.py selftest ===
+lines=68, tail={"checks": 67, "failed": []}, exit=0
+
+=== Synthetic reproduction of Defect 1 (verify() does not require SHA256SUMS.txt) ===
+dest entries: ['a.txt']
+verify(row, dst, base) returned 74 bytes WITHOUT SHA256SUMS.txt present in dest

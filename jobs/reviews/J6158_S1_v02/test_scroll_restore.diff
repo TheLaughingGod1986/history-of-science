@@ -1,0 +1,11 @@
+--- ../J6140/test_scroll_restore.py	2026-12-16 16:33:03
++++ test_scroll_restore.py	2026-12-16 16:33:17
+@@ -6,7 +6,7 @@
+ from pathlib import Path
+ from unittest.mock import Mock, patch
+ HERE = Path(__file__).resolve().parent
+-spec = importlib.util.spec_from_file_location('j6140', HERE / 'still_driver.py')
++spec = importlib.util.spec_from_file_location('j6158_s1', HERE / 'still_driver.py')
+ D = importlib.util.module_from_spec(spec); spec.loader.exec_module(D)
+ import attrib as A
+ assert Path(D.__file__).resolve() == (HERE / 'still_driver.py').resolve()

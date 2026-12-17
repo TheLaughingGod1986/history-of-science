@@ -1,0 +1,41 @@
+{
+  "source_commit": "4e960a2d7d70fbd69208f4cbeb7ac266764a45c8",
+  "source_path": "jobs/reviews/J5972/still_driver.py",
+  "source_sha256": "c064dbdc9cda628923075f494c39a75ecc4b381d4cddccfaff729a4fb61135a5",
+  "preserved": {
+    "R": "0ca3968884718fc06fc47d0ca058d9bbf49bdba3800c2a0a6a32acf6ae177ae4",
+    "_sync_dir": "b6d0b63a2ef859089a8dec9f2805adc407197e62363a9382f2de7baca8de0c72",
+    "_sync_fd": "1be6afd270f94d3c6a5afa63c718895f5a7f21af2ce8ddd5653670bf109c2199",
+    "attribution_ok": "6f20bbd081cbc1fdc01276e4a7f32b07c2f01727efdd4de02a096ae2266b5c76",
+    "digest": "c109f708e3f8fe4140802c45329ebd2789676c58d4caf195f05f42c1bf118bb5",
+    "dry_run": "c742aeaa117094815bfc3dd9091a02bfb685b22f88ede54927ac18823773b820",
+    "durable_new_file": "2cac227e696172a1e9cd31917d5eee1535266d0f24f092c3f3517a46506119b2",
+    "ensure_durable_dir": "71a0b8dc3fbecbb2eecc53b7dc0d4630efdd36c9e903cf1ef3476886f5c860cc",
+    "gated_create": "5caa2de1811ae4733710bf1d62f3a0babd5a5f8850562b4d751511f11a9a5ded",
+    "load_rows": "3b3763bc3f07e3cdb758fd6622e11b82a7403129fd4402bd727141cd32dbfd1c",
+    "now": "25f5e554ba8cb7de1b73697443c9be355f14309f363bdbad94c248fd1752c633",
+    "patch_settle": "ebd0f270deb1bf4f7bf9fa1eb67f9826c3382b420fbc39cf5b8e6edb6d2e5cd7",
+    "persist_pre_create": "3461996682ebafc6f474f91e9e8fe57717255639a315a81f5e3029ad30d35951",
+    "preupload": "a0479241bfb14121de7eb21e2bc03219e7822b6248620dec95eb39addcac4acd",
+    "prompt_for": "8ec4b90b13635f39e9e4f22dc01e08b03eea8cd84373774a62b3ed667186f723",
+    "recovery_check": "ab933444ed45221a3330e880d7df61e4c0d9050b8549505efa2e84910a10e3bf",
+    "reject_duplicate": "9a7eff43a73eb74ccfbaa3dd0aae6017199e5b8c1e53bcec34771fda7d7babac",
+    "rgb_identity": "f192165985721f9e439cda37d22a45f15432ef2cf1f51098ae1a1ec55639f346",
+    "setup_paths": "1ed3cafed8f3aec93312ad78e09071094f243815e82cdef47b1fd7e76b154ea9",
+    "sha": "0325a83f77e8cf5d3bf1ac84063e139ba39d503f5921fbeddf09d3c2cd2e7ab1",
+    "stage_prior": "9b5799072dd66eb5618610673507059e2544cc9900e132ee9b4b9682ae2ae887",
+    "style_refs": "caa8d0167acdbbcecd6e8160a8f412d96bc736b017785bcf982daf37f46e420c",
+    "tag": "4ee210930205ef32c624c20ac5c899971c752cfa9725213541406f1da34dea9d",
+    "verify_chips": "04195293d44c5e634f6660d23f24630250087568b87a88d679f2bf9f42d9a94e"
+  },
+  "changed": [
+    "submit"
+  ],
+  "added": [
+    "create_and_attribute",
+    "post_create_guarded",
+    "quarantine",
+    "quarantine_path"
+  ],
+  "j5953_lineage": "jobs/reviews/J5972/AST_LINEAGE.json (15 J5953 257e360e definitions; all still match)"
+}

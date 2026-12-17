@@ -1,0 +1,111 @@
+{
+  "stem": "hos137_s02_v01",
+  "channel": "hos",
+  "voice_preset": "legacy",
+  "voice": "Ben Orbit Narrator",
+  "voice_id": "kDch6ACCIpqgQ0NsU9kk",
+  "model_id": "eleven_v3",
+  "settings": {
+    "stability": 0.34,
+    "similarity_boost": 0.78,
+    "style": 0.42,
+    "speed": 1.04,
+    "use_speaker_boost": true
+  },
+  "settings_sent": {
+    "stability": 0.34,
+    "similarity_boost": 0.78,
+    "style": 0.42,
+    "speed": 1.04,
+    "use_speaker_boost": true
+  },
+  "settings_applied": {
+    "stability": 0.5
+  },
+  "api_calls": [
+    {
+      "settings_sent": {
+        "stability": 0.34,
+        "similarity_boost": 0.78,
+        "style": 0.42,
+        "speed": 1.04,
+        "use_speaker_boost": true
+      },
+      "history_item_id": "NC369Srr9XVg7w5hoDG6",
+      "request_id": "zQonelhIetRypHm0VE4F",
+      "character_cost_header": "123",
+      "applied_settings": {
+        "stability": 0.5
+      },
+      "history_char_delta": 123,
+      "history_model_id": "eleven_v3",
+      "history_record": {
+        "history_item_id": "NC369Srr9XVg7w5hoDG6",
+        "request_id": "zQonelhIetRypHm0VE4F",
+        "model_id": "eleven_v3",
+        "output_format": "mp3_44100_128",
+        "settings": {
+          "stability": 0.5
+        },
+        "character_count_change": 123
+      },
+      "text_sha256": "21735be6a6bf2730e0251a387d380e1d9a51623c7c7d02578dc1e1eaf0137c88"
+    }
+  ],
+  "orders": [
+    "J3739 / J3687 desk 7157581751"
+  ],
+  "retake_of": null,
+  "chapters": [
+    {
+      "title": "take",
+      "chars": 279,
+      "duration_s": 21.92
+    }
+  ],
+  "gap_s": 0.7,
+  "spoken_chars": 279,
+  "words": 41,
+  "duration_s": 21.92,
+  "loudness": {
+    "lufs_integrated": -19.8,
+    "mean_volume_db": -22.9,
+    "max_volume_db": -3.8
+  },
+  "sha256_mp3": "5973a19206ebc6d988dc0249c655a4ed9eb5f38e3ad28982e6ac498c641075b5",
+  "scribe": {
+    "transcript": "One failed glue invented Post-it Notes. Spencer Silver's microscopic spheres peeled cleanly away. In seventy-four, Art Fry anchored choir bookmarks. When free sample pads hit Boise offices, ninety percent wanted to buy more, launching nationwide in 1980, showing how",
+    "script_words": 42,
+    "scribe_words": 41,
+    "match_rate_pct": 95.24,
+    "exact_match": false,
+    "mismatches": [
+      {
+        "op": "replace",
+        "script": [
+          "nineteen",
+          "eighty"
+        ],
+        "scribe": [
+          "1980"
+        ]
+      }
+    ]
+  },
+  "vo_check": "PASS",
+  "credits": {
+    "before": {
+      "used": 72274,
+      "limit": 128179,
+      "remaining": 55905
+    },
+    "after": {
+      "used": 72406,
+      "limit": 128179,
+      "remaining": 55773
+    },
+    "counter_delta": 132
+  },
+  "text": "One failed glue invented Post-it Notes. Spencer Silver's microscopic spheres peeled cleanly away. In seventy-four, Art Fry anchored choir bookmarks. When free sample pads hit Boise offices, ninety percent wanted to buy more — launching nationwide in nineteen eighty, showing how…",
+  "made_at": "2026-12-11T23:54:59+0000"
+}

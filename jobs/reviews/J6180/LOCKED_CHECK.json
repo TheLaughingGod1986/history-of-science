@@ -1,0 +1,44 @@
+{
+  "at": "2026-12-16T21:36:50.131690+00:00",
+  "accepted_hashes_verified": 18,
+  "writer_lock_held": true,
+  "ledger_unchanged": true,
+  "ledger_sha256": "c245e1aedd5fb28273fb80deb0f4d44086ac61ee2a3a9b79bf0b9239bfb2597a",
+  "ledger_bytes": 220130,
+  "ledger_events": 801,
+  "pending": false,
+  "liability": 0,
+  "unposted": 0,
+  "active_reservations": [],
+  "predecessor": {
+    "pinned": {
+      "/Users/benjaminoats/_desk/J6115/evidence/P3_08b.attempt.json": "2f81ac5c36ebfa46ff11994529e69bc2d3be9d4f79167e4ac2b61ec0c9077446",
+      "/Users/benjaminoats/_desk/logs/J6115-still-v07.log": "2557fa36dab85b501322852e0173f9d275ded56ba659cf2805718a525d408ebf",
+      "/Volumes/MiniWork/scratch/J6180-wt/jobs/reviews/J6115_EXEC_v03/still_driver.py": "ca8f847b32e82fc1af627789958dea00dde552a6bcf1f2031a69eeba8e999fa1"
+    },
+    "mode": "fresh",
+    "j6115_evidence": [
+      "P3_08b.attempt.json"
+    ],
+    "j6115_output": [],
+    "s1_evidence": {
+      "kind": "absent",
+      "entries": null
+    },
+    "s1_output": {
+      "kind": "absent",
+      "entries": null
+    },
+    "accounting": {
+      "pending": false,
+      "liability": 0,
+      "active": [],
+      "j6115_keys": []
+    },
+    "ok": true
+  },
+  "creates": 0,
+  "attachments": 0,
+  "credits": 0,
+  "browser_invoked": false
+}

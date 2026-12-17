@@ -1,0 +1,59 @@
+{
+ "date": "2026-12-15",
+ "roots": {
+  "/Volumes/MiniWork/desk/scratch": {
+   "dest_verdict": "fresh",
+   "destination": "/Volumes/data/mac-mini-archive/mini-tmp-scratch/2026-12-15/J5296-stale-readers-r2/J5268+J5273__vol-MiniWork-desk-scratch__113f4b3ec4",
+   "file_only": true,
+   "finished": "2026-12-15T01:06:25Z",
+   "nas_appledouble_ignored": [
+    "._j5268_mint_remaining_stills.py",
+    "._j5273_mint_fix01_stills.py",
+    "._j5273_package_fix01.py"
+   ],
+   "note": "Copy complete and payload + SHA256SUMS.txt byte-correct on the NAS, but macOS wrote AppleDouble ._ sidecars (com.apple.provenance only, magic 00051607) for every file incl. ._SHA256SUMS.txt; first verify treated ._SHA256SUMS.txt as a diff and kept the local files. A resume now gives r2_preflight dest STOP (unexpected ._ entries), so parked for the Chief per the ruling. Local files untouched; NAS copy left as is.",
+   "payload_entries": 3,
+   "payload_files": 3,
+   "reasons": [
+    "NAS copy differs from source at 1 paths; local kept",
+    "._SHA256SUMS.txt"
+   ],
+   "root": "/Volumes/MiniWork/desk/scratch",
+   "started": "2026-12-15T01:06:23Z",
+   "status": "parked",
+   "usage_reasons": []
+  },
+  "~/_desk/J5133/wt": {
+   "destination": "/Volumes/data/mac-mini-archive/mini-tmp-scratch/2026-12-15/J5296-stale-readers-r2/J5133__home-desk-J5133-wt__69f0e3f8f4",
+   "finished": "2026-12-15T01:19:03Z",
+   "reasons": [
+    "copy interrupted by the worker at ~95 MB of ~430 MB (foreground run hit the tool time limit); preserve eligible, dest fresh at start",
+    "partial NAS copy (with AppleDouble ._ sidecars) left as is; a resume gives r2_preflight dest STOP, so parked for the Chief; local root untouched"
+   ],
+   "root": "~/_desk/J5133/wt",
+   "status": "parked"
+  },
+  "~/_desk/J5151": {
+   "dest_verdict": "fresh",
+   "destination": "/Volumes/data/mac-mini-archive/mini-tmp-scratch/2026-12-15/J5296-stale-readers-r2/J5151__home-desk-J5151__b73fe8f41a",
+   "file_only": true,
+   "finished": "2026-12-15T01:06:23Z",
+   "nas_appledouble_ignored": [
+    "._take6_class.py"
+   ],
+   "note": "Copy complete and payload + SHA256SUMS.txt byte-correct on the NAS, but macOS wrote AppleDouble ._ sidecars (com.apple.provenance only, magic 00051607) for every file incl. ._SHA256SUMS.txt; first verify treated ._SHA256SUMS.txt as a diff and kept the local files. A resume now gives r2_preflight dest STOP (unexpected ._ entries), so parked for the Chief per the ruling. Local files untouched; NAS copy left as is.",
+   "payload_entries": 1,
+   "payload_files": 1,
+   "reasons": [
+    "NAS copy differs from source at 1 paths; local kept",
+    "._SHA256SUMS.txt"
+   ],
+   "root": "~/_desk/J5151",
+   "started": "2026-12-15T01:06:22Z",
+   "status": "parked",
+   "usage_reasons": []
+  }
+ },
+ "started": "2026-12-15T01:06:22Z",
+ "updated": "2026-12-15T01:06:25Z"
+}

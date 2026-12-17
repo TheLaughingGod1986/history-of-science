@@ -1,0 +1,110 @@
+{
+  "stem": "hos137_part05_v01",
+  "channel": "hos",
+  "voice_preset": "long",
+  "voice": "Ben Orbit Narrator",
+  "voice_id": "kDch6ACCIpqgQ0NsU9kk",
+  "model_id": "eleven_v3",
+  "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.78,
+    "style": 0.3,
+    "speed": 0.98,
+    "use_speaker_boost": true
+  },
+  "settings_sent": {
+    "stability": 0.5,
+    "similarity_boost": 0.78,
+    "style": 0.3,
+    "speed": 0.98,
+    "use_speaker_boost": true
+  },
+  "settings_applied": {
+    "stability": 0.5
+  },
+  "api_calls": [
+    {
+      "settings_sent": {
+        "stability": 0.5,
+        "similarity_boost": 0.78,
+        "style": 0.3,
+        "speed": 0.98,
+        "use_speaker_boost": true
+      },
+      "history_item_id": "c8IpIfo3UGpNlA1rNuMH",
+      "request_id": "jaDhKo7XBvTseLEah0Y6",
+      "character_cost_header": "696",
+      "applied_settings": {
+        "stability": 0.5
+      },
+      "history_char_delta": 696,
+      "history_model_id": "eleven_v3",
+      "history_record": {
+        "history_item_id": "c8IpIfo3UGpNlA1rNuMH",
+        "request_id": "jaDhKo7XBvTseLEah0Y6",
+        "model_id": "eleven_v3",
+        "output_format": "mp3_44100_128",
+        "settings": {
+          "stability": 0.5
+        },
+        "character_count_change": 696
+      },
+      "text_sha256": "462f1dd4e64a197e884f1e64f2dfce316e775dbcb30789baeb1b6ef3e857d0f4"
+    }
+  ],
+  "orders": [
+    "J3739 / J3687 desk 7157581751"
+  ],
+  "retake_of": null,
+  "chapters": [
+    {
+      "title": "open",
+      "chars": 1581,
+      "duration_s": 117.04
+    }
+  ],
+  "gap_s": 0.7,
+  "spoken_chars": 1581,
+  "words": 239,
+  "duration_s": 117.04,
+  "loudness": {
+    "lufs_integrated": -20.7,
+    "mean_volume_db": -23.7,
+    "max_volume_db": -4.0
+  },
+  "sha256_mp3": "e75713c66b9c2e8465daff9ff5cd423e43b404f9b3b8e42d8cbce9dbeda17cba",
+  "scribe": {
+    "transcript": "In nineteen sixty-eight, 3M chemist Spencer Silver tried to build a super strong adhesive. Instead, he made microscopic elastic spheres, acrylate copolymer microspheres. People often call it glue that didn't stick at all. That is wrong because the spheres kept their round shape instead of flattening into a permanent film, they created a low adhesion, pressure-sensitive adhesive, holding paper gently, then peeling clean without residue. Silver patented his microspheres in nineteen seventy-two and spent years pitching a solution without a problem. Then in nineteen seventy-four, engineer Art Fry grew frustrated at church choir practice as bookmarks kept slipping from his hymnal. Remembering Silver's seminar, Fry coated paper strips with those microspheres to anchor pages without tearing them. An early nineteen seventy-seven store test called Press and Peel flopped until nineteen seventy-eight when 3M flooded offices across Boise, Idaho, with free samples. Ninety percent of testers, nine out of every ten offices said they would buy them. In April nineteen eighty, canary yellow Post-it Notes launched across the United States. Look across one hundred and thirty-five years from Goodyear's stove to Fry's hymnal. None succeeded merely because something burned, fell, or grew mold. Each worked because a prepared mind noticed the surprise, tested the evidence, and refused to throw it away. And in nineteen forty-five, another engineer standing beside a radar tube reached into his pocket, felt a melted chocolate bar, and asked that same question: Why?",
+    "script_words": 245,
+    "scribe_words": 245,
+    "match_rate_pct": 99.59,
+    "exact_match": false,
+    "mismatches": [
+      {
+        "op": "replace",
+        "script": [
+          "mould"
+        ],
+        "scribe": [
+          "mold"
+        ]
+      }
+    ]
+  },
+  "vo_check": "PASS",
+  "credits": {
+    "before": {
+      "used": 71497,
+      "limit": 128179,
+      "remaining": 56682
+    },
+    "after": {
+      "used": 72231,
+      "limit": 128179,
+      "remaining": 55948
+    },
+    "counter_delta": 734
+  },
+  "text": "In nineteen sixty-eight, 3M chemist Spencer Silver tried to build a super-strong adhesive. Instead, he made microscopic elastic spheres — acrylate copolymer microspheres.\n\nPeople often call it glue that didn't stick at all. That is wrong. Because the spheres kept their round shape instead of flattening into a permanent film, they created a low-adhesion, pressure-sensitive adhesive — holding paper gently, then peeling clean without residue.\n\nSilver patented his microspheres in nineteen seventy-two and spent years pitching a solution without a problem.\n\nThen, in nineteen seventy-four, engineer Art Fry grew frustrated at church choir practice as bookmarks kept slipping from his hymnal. Remembering Silver's seminar, Fry coated paper strips with those microspheres to anchor pages without tearing them.\n\nAn early nineteen seventy-seven store test called Press and Peel flopped — until nineteen seventy-eight, when 3M flooded offices across Boise, Idaho with free samples. Ninety percent of testers — nine out of every ten offices — said they would buy them. In April nineteen eighty, canary-yellow Post-it Notes launched across the United States.\n\nLook across one hundred and thirty-five years — from Goodyear's stove to Fry's hymnal. None succeeded merely because something burned, fell, or grew mould. Each worked because a prepared mind noticed the surprise, tested the evidence, and refused to throw it away.\n\nAnd in nineteen forty-five, another engineer standing beside a radar tube reached into his pocket, felt a melted chocolate bar, and asked that same question: why?",
+  "made_at": "2026-12-11T23:53:57+0000"
+}

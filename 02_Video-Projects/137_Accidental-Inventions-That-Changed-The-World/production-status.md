@@ -116,3 +116,1547 @@ Strictly relevant `≥1M` education neighbours in `evidence_2026-11-24_neighbour
 | 05 | — | — | script `v02` **LOCKED** |
 
 Keep this file current on `main`. A STOP (quota, auth, missing VO) is a line here, not an open branch.
+
+## J3739 narration batch review — 12 December 2026
+
+Seven guarded takes generated in the prior detached run, all NAS WAV hashes verified in this continuation. Six required vo_check failures; both Shorts exceed 19 seconds even at maximum permitted atempo. No audio listening or VO PASS. Detailed receipts, timings, hashes and pasted outputs: `02_Voiceover/J3739_v01/REVIEW.md`. Audio-capable review and new Short deliveries required. No picture spend.
+
+
+# J3739 bounded Shorts retake result — FIX (length)
+
+Codex covering, 16 Dec 2026. Producer evidence only; no listening or VO PASS claimed. J6027 authorizes at most two new takes per Short, then bounded pause trim and atempo <=1.06. That cap is exhausted.
+
+Both locked script hashes match: long `d2a359c4cb30b707b9ac723693372c6faba1d65ca1d32d8241a2b9a3c25caecb`, Shorts `62ff7c99d88c0416f0b6a23191b8fb60e1915776c91fc67e2d5fb67163f0da94`.
+
+| Short | v01 preserved | v02 | v03 | Best legal fallback | Length |
+|---|---:|---:|---:|---:|---|
+| S01 | 22.56 s | 24.32 s | 25.12 s | 20.383313 s | FAIL |
+| S02 | 21.92 s | 23.52 s | 22.08 s | 19.136313 s | FAIL |
+
+All retakes use Ben Orbit Narrator, eleven_v3, house legacy Shorts settings speed 1.04. v02 uses the unchanged original input. v03 replaces sentence-stop punctuation with commas to encourage continuity; no spoken word changes. Exact submitted inputs and API-applied settings are preserved. Total TTS input 1,156 characters, within the approximately 1,200-character cap. Live preflight balance 54,535 / 128,179, paid extension disabled; no top-up or overage. Dry runs preceded each take. House el_client/el_guard handled the one-recorder lock.
+
+Fallback copies start from the shorter v01 originals. Only -45 dB detected silence is removed: >0.6 s pauses to 0.6 s, and sentence boundaries to 0.318 s before atempo 1.06 (at least 0.30 s after). FALLBACK.json preserves boundaries, removed intervals, exact filters, durations and SHA-256. Original media and manifests remain untouched. No word cuts, no endpoint shortening. New media is on the film NAS under `02_Voiceover/J3739_shorts_v02/`; source v01 stays beside it in `J3739_v01/`.
+
+Required vo_check_py312.sh outputs are preserved below. Main still contains the old number matcher; repaired checker from J6032 PR #1136, commit fe40a47fcfbc1b1399796d3405cb1319233294a2, was also run against each new/fallback take with pinned Python 3.12. Thresholds unchanged. Main FAIL is retained, never called PASS. Repaired word/level/endpoint PASS does not override the desk duration FAIL. PR #1136 must complete its own Chief review. The long takes are not regenerated or newly approved in this job.
+
+Next: independent non-producer Chief decides a shorter script or other explicitly scoped remedy; Codex produced these takes and cannot give its own PASS. Gemini J6033 remains the independent listening lane after a compliant delivery. No further retakes, picture spend or publication authorized. No Ben action needed.
+
+## Pasted check outputs
+
+### hos137_s01_fallback_v01_house_vo_check.log
+
+```json
+{
+  "file": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/137_Accidental-Inventions-That-Changed-The-World/02_Voiceover/J3739_shorts_v02/hos137_s01_fallback_v01.wav",
+  "part": null,
+  "fails": [
+    "delete at ~0:08.00: script 'his circuit pulsed point milliseconds then it' / heard 'his circuit pulsed milliseconds then it' — listen, then regenerate that sentence alone if real"
+  ],
+  "warns": [
+    "pace 124 wpm (< 145); expect a long film — see STUDIO_PLAYBOOK.md §4 speed",
+    "replace at ~0:02.50: script 'modern battery pacemakers greatbatch accidentally grabbed times' / heard 'modern battery pacemakers great batch accidentally grabbed times' — sounds alike (likely the transcriber); listen"
+  ],
+  "duration_s": 20.38,
+  "duration": "0:20.38",
+  "mean_db": -23.7,
+  "peak_db": -3.9,
+  "pauses_over_1s": [],
+  "asr": "faster-whisper small.en",
+  "script_words": 34,
+  "heard_words": 34,
+  "wpm": 124,
+  "word_diffs": [
+    {
+      "at": "0:02.50",
+      "op": "replace",
+      "sounds_alike": true,
+      "script": "modern battery pacemakers greatbatch accidentally grabbed times",
+      "heard": "modern battery pacemakers great batch accidentally grabbed times"
+    },
+    {
+      "at": "0:08.00",
+      "op": "delete",
+      "sounds_alike": false,
+      "script": "his circuit pulsed point milliseconds then it",
+      "heard": "his circuit pulsed milliseconds then it"
+    }
+  ],
+  "first_minute": {},
+  "endpoint": {
+    "sample_rate": 48000,
+    "channels": 2,
+    "frames": 978399,
+    "duration_s": 20.383312,
+    "frame_ms": 10,
+    "frame_stride": 1,
+    "last_10ms_rms_db": -72.36,
+    "max_last_100ms_rms_db": -32.58,
+    "last_frame_samples": [
+      -0.000214,
+      -0.000214
+    ],
+    "last_frame_dbfs": -73.39,
+    "last_200ms_10ms_db": [
+      -21.21,
+      -21.49,
+      -21.89,
+      -22.39,
+      -23.14,
+      -24.87,
+      -27.83,
+      -28.71,
+      -30.38,
+      -32.57,
+      -32.58,
+      -33.73,
+      -35.63,
+      -40.82,
+      -50.84,
+      -55.05,
+      -57.52,
+      -60.91,
+      -66.32,
+      -72.36
+    ],
+    "trailing_below_minus45_s": 0.06,
+    "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/137_Accidental-Inventions-That-Changed-The-World/02_Voiceover/J3739_shorts_v02/hos137_s01_fallback_v01.wav",
+    "format": "wav",
+    "completeness": {
+      "complete": true,
+      "format": "wav",
+      "reasons": [],
+      "details": {
+        "valid_riff": true,
+        "file_bytes": 3913674,
+        "declared_riff_bytes": 3913674,
+        "declared_data_bytes": 3913596,
+        "actual_data_bytes": 3913596,
+        "block_align": 4,
+        "nframes": 978399,
+        "byte_count_exact": true
+      }
+    },
+    "last_word": {
+      "word": "how",
+      "start_s": 19.72,
+      "end_s": 20.12,
+      "duration_s": 0.4
+    },
+    "gate": {
+      "verdict": "PASS",
+      "fails": [],
+      "warns": [],
+      "review_flag": false,
+      "checks": {
+        "file_complete": true,
+        "last_word_ok": true,
+        "no_high_level_chop": true
+      },
+      "thresholds": {
+        "review_db": -25.0,
+        "chop_fail_db": -18.0,
+        "min_word_duration_s": 0.06,
+        "retired_raw_decay_gate": "150 ms below -45 dB retired per J5705 Chief disposition"
+      },
+      "delivery_rule": {
+        "curve": "qsin",
+        "min_ms": 30,
+        "max_ms": 50,
+        "window_ms": 50,
+        "target_tail_dbfs": -50.0,
+        "requires_verified_complete_tail": true,
+        "source": "J2286 / J5705 Chief disposition"
+      }
+    }
+  },
+  "verdict": "FAIL"
+}
+```
+
+### hos137_s01_fallback_v01_repaired_vo_check.log
+
+```json
+{
+  "file": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/137_Accidental-Inventions-That-Changed-The-World/02_Voiceover/J3739_shorts_v02/hos137_s01_fallback_v01.wav",
+  "part": null,
+  "fails": [],
+  "warns": [
+    "pace 124 wpm (< 145); expect a long film — see STUDIO_PLAYBOOK.md §4 speed",
+    "replace at ~0:02.50: script 'modern battery pacemakers greatbatch accidentally grabbed times' / heard 'modern battery pacemakers great batch accidentally grabbed times' — sounds alike (likely the transcriber); listen"
+  ],
+  "duration_s": 20.38,
+  "duration": "0:20.38",
+  "mean_db": -23.7,
+  "peak_db": -3.9,
+  "pauses_over_1s": [],
+  "asr": "faster-whisper small.en",
+  "script_words": 34,
+  "heard_words": 35,
+  "wpm": 124,
+  "word_diffs": [
+    {
+      "at": "0:02.50",
+      "op": "replace",
+      "sounds_alike": true,
+      "script": "modern battery pacemakers greatbatch accidentally grabbed times",
+      "heard": "modern battery pacemakers great batch accidentally grabbed times"
+    }
+  ],
+  "first_minute": {},
+  "endpoint": {
+    "sample_rate": 48000,
+    "channels": 2,
+    "frames": 978399,
+    "duration_s": 20.383312,
+    "frame_ms": 10,
+    "frame_stride": 1,
+    "last_10ms_rms_db": -72.36,
+    "max_last_100ms_rms_db": -32.58,
+    "last_frame_samples": [
+      -0.000214,
+      -0.000214
+    ],
+    "last_frame_dbfs": -73.39,
+    "last_200ms_10ms_db": [
+      -21.21,
+      -21.49,
+      -21.89,
+      -22.39,
+      -23.14,
+      -24.87,
+      -27.83,
+      -28.71,
+      -30.38,
+      -32.57,
+      -32.58,
+      -33.73,
+      -35.63,
+      -40.82,
+      -50.84,
+      -55.05,
+      -57.52,
+      -60.91,
+      -66.32,
+      -72.36
+    ],
+    "trailing_below_minus45_s": 0.06,
+    "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/137_Accidental-Inventions-That-Changed-The-World/02_Voiceover/J3739_shorts_v02/hos137_s01_fallback_v01.wav",
+    "format": "wav",
+    "completeness": {
+      "complete": true,
+      "format": "wav",
+      "reasons": [],
+      "details": {
+        "valid_riff": true,
+        "file_bytes": 3913674,
+        "declared_riff_bytes": 3913674,
+        "declared_data_bytes": 3913596,
+        "actual_data_bytes": 3913596,
+        "block_align": 4,
+        "nframes": 978399,
+        "byte_count_exact": true
+      }
+    },
+    "last_word": {
+      "word": "how",
+      "start_s": 19.72,
+      "end_s": 20.12,
+      "duration_s": 0.4
+    },
+    "gate": {
+      "verdict": "PASS",
+      "fails": [],
+      "warns": [],
+      "review_flag": false,
+      "checks": {
+        "file_complete": true,
+        "last_word_ok": true,
+        "no_high_level_chop": true
+      },
+      "thresholds": {
+        "review_db": -25.0,
+        "chop_fail_db": -18.0,
+        "min_word_duration_s": 0.06,
+        "retired_raw_decay_gate": "150 ms below -45 dB retired per J5705 Chief disposition"
+      },
+      "delivery_rule": {
+        "curve": "qsin",
+        "min_ms": 30,
+        "max_ms": 50,
+        "window_ms": 50,
+        "target_tail_dbfs": -50.0,
+        "requires_verified_complete_tail": true,
+        "source": "J2286 / J5705 Chief disposition"
+      }
+    }
+  },
+  "verdict": "PASS"
+}
+```
+
+### hos137_s01_v02_house_vo_check.log
+
+```json
+{
+  "file": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/137_Accidental-Inventions-That-Changed-The-World/02_Voiceover/J3739_shorts_v02/hos137_s01_v02.wav",
+  "part": null,
+  "fails": [
+    "delete at ~0:10.50: script 'his circuit pulsed point milliseconds then it' / heard 'his circuit pulsed milliseconds then it' — listen, then regenerate that sentence alone if real"
+  ],
+  "warns": [
+    "pace 104 wpm (< 145); expect a long film — see STUDIO_PLAYBOOK.md §4 speed",
+    "replace at ~0:03.32: script 'modern battery pacemakers greatbatch accidentally grabbed times' / heard 'modern battery pacemakers great batch accidentally grabbed times' — sounds alike (likely the transcriber); listen"
+  ],
+  "duration_s": 24.32,
+  "duration": "0:24.32",
+  "mean_db": -22.4,
+  "peak_db": -3.8,
+  "pauses_over_1s": [
+    [
+      4.3,
+      1.15
+    ]
+  ],
+  "asr": "faster-whisper small.en",
+  "script_words": 34,
+  "heard_words": 34,
+  "wpm": 104,
+  "word_diffs": [
+    {
+      "at": "0:03.32",
+      "op": "replace",
+      "sounds_alike": true,
+      "script": "modern battery pacemakers greatbatch accidentally grabbed times",
+      "heard": "modern battery pacemakers great batch accidentally grabbed times"
+    },
+    {
+      "at": "0:10.50",
+      "op": "delete",
+      "sounds_alike": false,
+      "script": "his circuit pulsed point milliseconds then it",
+      "heard": "his circuit pulsed milliseconds then it"
+    }
+  ],
+  "first_minute": {},
+  "endpoint": {
+    "sample_rate": 48000,
+    "channels": 2,
+    "frames": 1167360,
+    "duration_s": 24.32,
+    "frame_ms": 10,
+    "frame_stride": 1,
+    "last_10ms_rms_db": -90.35,
+    "max_last_100ms_rms_db": -90.31,
+    "last_frame_samples": [
+      3.1e-05,
+      3.1e-05
+    ],
+    "last_frame_dbfs": -90.17,
+    "last_200ms_10ms_db": [
+      -57.14,
+      -58.99,
+      -61.15,
+      -67.35,
+      -75.79,
+      -83.3,
+      -92.35,
+      -91.04,
+      -90.1,
+      -90.31,
+      -90.31,
+      -90.63,
+      -90.36,
+      -90.31,
+      -90.31,
+      -90.35,
+      -90.97,
+      -90.84,
+      -90.95,
+      -90.35
+    ],
+    "trailing_below_minus45_s": 0.22,
+    "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/137_Accidental-Inventions-That-Changed-The-World/02_Voiceover/J3739_shorts_v02/hos137_s01_v02.wav",
+    "format": "wav",
+    "completeness": {
+      "complete": true,
+      "format": "wav",
+      "reasons": [],
+      "details": {
+        "valid_riff": true,
+        "file_bytes": 4669518,
+        "declared_riff_bytes": 4669518,
+        "declared_data_bytes": 4669440,
+        "actual_data_bytes": 4669440,
+        "block_align": 4,
+        "nframes": 1167360,
+        "byte_count_exact": true
+      }
+    },
+    "last_word": {
+      "word": "how",
+      "start_s": 23.44,
+      "end_s": 23.98,
+      "duration_s": 0.54
+    },
+    "gate": {
+      "verdict": "PASS",
+      "fails": [],
+      "warns": [],
+      "review_flag": false,
+      "checks": {
+        "file_complete": true,
+        "last_word_ok": true,
+        "no_high_level_chop": true
+      },
+      "thresholds": {
+        "review_db": -25.0,
+        "chop_fail_db": -18.0,
+        "min_word_duration_s": 0.06,
+        "retired_raw_decay_gate": "150 ms below -45 dB retired per J5705 Chief disposition"
+      },
+      "delivery_rule": {
+        "curve": "qsin",
+        "min_ms": 30,
+        "max_ms": 50,
+        "window_ms": 50,
+        "target_tail_dbfs": -50.0,
+        "requires_verified_complete_tail": true,
+        "source": "J2286 / J5705 Chief disposition"
+      }
+    }
+  },
+  "verdict": "FAIL"
+}
+```
+
+### hos137_s01_v02_repaired_vo_check.log
+
+```json
+{
+  "file": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/137_Accidental-Inventions-That-Changed-The-World/02_Voiceover/J3739_shorts_v02/hos137_s01_v02.wav",
+  "part": null,
+  "fails": [],
+  "warns": [
+    "pace 104 wpm (< 145); expect a long film — see STUDIO_PLAYBOOK.md §4 speed",
+    "replace at ~0:03.32: script 'modern battery pacemakers greatbatch accidentally grabbed times' / heard 'modern battery pacemakers great batch accidentally grabbed times' — sounds alike (likely the transcriber); listen"
+  ],
+  "duration_s": 24.32,
+  "duration": "0:24.32",
+  "mean_db": -22.4,
+  "peak_db": -3.8,
+  "pauses_over_1s": [
+    [
+      4.3,
+      1.15
+    ]
+  ],
+  "asr": "faster-whisper small.en",
+  "script_words": 34,
+  "heard_words": 35,
+  "wpm": 104,
+  "word_diffs": [
+    {
+      "at": "0:03.32",
+      "op": "replace",
+      "sounds_alike": true,
+      "script": "modern battery pacemakers greatbatch accidentally grabbed times",
+      "heard": "modern battery pacemakers great batch accidentally grabbed times"
+    }
+  ],
+  "first_minute": {},
+  "endpoint": {
+    "sample_rate": 48000,
+    "channels": 2,
+    "frames": 1167360,
+    "duration_s": 24.32,
+    "frame_ms": 10,
+    "frame_stride": 1,
+    "last_10ms_rms_db": -90.35,
+    "max_last_100ms_rms_db": -90.31,
+    "last_frame_samples": [
+      3.1e-05,
+      3.1e-05
+    ],
+    "last_frame_dbfs": -90.17,
+    "last_200ms_10ms_db": [
+      -57.14,
+      -58.99,
+      -61.15,
+      -67.35,
+      -75.79,
+      -83.3,
+      -92.35,
+      -91.04,
+      -90.1,
+      -90.31,
+      -90.31,
+      -90.63,
+      -90.36,
+      -90.31,
+      -90.31,
+      -90.35,
+      -90.97,
+      -90.84,
+      -90.95,
+      -90.35
+    ],
+    "trailing_below_minus45_s": 0.22,
+    "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/137_Accidental-Inventions-That-Changed-The-World/02_Voiceover/J3739_shorts_v02/hos137_s01_v02.wav",
+    "format": "wav",
+    "completeness": {
+      "complete": true,
+      "format": "wav",
+      "reasons": [],
+      "details": {
+        "valid_riff": true,
+        "file_bytes": 4669518,
+        "declared_riff_bytes": 4669518,
+        "declared_data_bytes": 4669440,
+        "actual_data_bytes": 4669440,
+        "block_align": 4,
+        "nframes": 1167360,
+        "byte_count_exact": true
+      }
+    },
+    "last_word": {
+      "word": "how",
+      "start_s": 23.44,
+      "end_s": 23.98,
+      "duration_s": 0.54
+    },
+    "gate": {
+      "verdict": "PASS",
+      "fails": [],
+      "warns": [],
+      "review_flag": false,
+      "checks": {
+        "file_complete": true,
+        "last_word_ok": true,
+        "no_high_level_chop": true
+      },
+      "thresholds": {
+        "review_db": -25.0,
+        "chop_fail_db": -18.0,
+        "min_word_duration_s": 0.06,
+        "retired_raw_decay_gate": "150 ms below -45 dB retired per J5705 Chief disposition"
+      },
+      "delivery_rule": {
+        "curve": "qsin",
+        "min_ms": 30,
+        "max_ms": 50,
+        "window_ms": 50,
+        "target_tail_dbfs": -50.0,
+        "requires_verified_complete_tail": true,
+        "source": "J2286 / J5705 Chief disposition"
+      }
+    }
+  },
+  "verdict": "PASS"
+}
+```
+
+### hos137_s01_v03_house_vo_check.log
+
+```json
+{
+  "file": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/137_Accidental-Inventions-That-Changed-The-World/02_Voiceover/J3739_shorts_v02/hos137_s01_v03.wav",
+  "part": null,
+  "fails": [
+    "delete at ~0:09.82: script 'his circuit pulsed point milliseconds then it' / heard 'his circuit pulsed milliseconds then it' — listen, then regenerate that sentence alone if real"
+  ],
+  "warns": [
+    "pace 100 wpm (< 145); expect a long film — see STUDIO_PLAYBOOK.md §4 speed",
+    "replace at ~0:03.02: script 'modern battery pacemakers greatbatch accidentally grabbed times' / heard 'modern battery pacemakers great batch accidentally grabbed times' — sounds alike (likely the transcriber); listen"
+  ],
+  "duration_s": 25.12,
+  "duration": "0:25.12",
+  "mean_db": -23.8,
+  "peak_db": -3.8,
+  "pauses_over_1s": [],
+  "asr": "faster-whisper small.en",
+  "script_words": 34,
+  "heard_words": 34,
+  "wpm": 100,
+  "word_diffs": [
+    {
+      "at": "0:03.02",
+      "op": "replace",
+      "sounds_alike": true,
+      "script": "modern battery pacemakers greatbatch accidentally grabbed times",
+      "heard": "modern battery pacemakers great batch accidentally grabbed times"
+    },
+    {
+      "at": "0:09.82",
+      "op": "delete",
+      "sounds_alike": false,
+      "script": "his circuit pulsed point milliseconds then it",
+      "heard": "his circuit pulsed milliseconds then it"
+    }
+  ],
+  "first_minute": {},
+  "endpoint": {
+    "sample_rate": 48000,
+    "channels": 2,
+    "frames": 1205760,
+    "duration_s": 25.12,
+    "frame_ms": 10,
+    "frame_stride": 1,
+    "last_10ms_rms_db": -87.08,
+    "max_last_100ms_rms_db": -54.98,
+    "last_frame_samples": [
+      3.1e-05,
+      3.1e-05
+    ],
+    "last_frame_dbfs": -90.17,
+    "last_200ms_10ms_db": [
+      -31.26,
+      -31.43,
+      -32.33,
+      -32.48,
+      -33.27,
+      -34.23,
+      -37.22,
+      -40.79,
+      -45.6,
+      -49.69,
+      -54.98,
+      -60.96,
+      -65.15,
+      -68.44,
+      -69.9,
+      -73.84,
+      -75.22,
+      -79.44,
+      -85.39,
+      -87.08
+    ],
+    "trailing_below_minus45_s": 0.12,
+    "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/137_Accidental-Inventions-That-Changed-The-World/02_Voiceover/J3739_shorts_v02/hos137_s01_v03.wav",
+    "format": "wav",
+    "completeness": {
+      "complete": true,
+      "format": "wav",
+      "reasons": [],
+      "details": {
+        "valid_riff": true,
+        "file_bytes": 4823118,
+        "declared_riff_bytes": 4823118,
+        "declared_data_bytes": 4823040,
+        "actual_data_bytes": 4823040,
+        "block_align": 4,
+        "nframes": 1205760,
+        "byte_count_exact": true
+      }
+    },
+    "last_word": {
+      "word": "how",
+      "start_s": 24.38,
+      "end_s": 24.84,
+      "duration_s": 0.46
+    },
+    "gate": {
+      "verdict": "PASS",
+      "fails": [],
+      "warns": [],
+      "review_flag": false,
+      "checks": {
+        "file_complete": true,
+        "last_word_ok": true,
+        "no_high_level_chop": true
+      },
+      "thresholds": {
+        "review_db": -25.0,
+        "chop_fail_db": -18.0,
+        "min_word_duration_s": 0.06,
+        "retired_raw_decay_gate": "150 ms below -45 dB retired per J5705 Chief disposition"
+      },
+      "delivery_rule": {
+        "curve": "qsin",
+        "min_ms": 30,
+        "max_ms": 50,
+        "window_ms": 50,
+        "target_tail_dbfs": -50.0,
+        "requires_verified_complete_tail": true,
+        "source": "J2286 / J5705 Chief disposition"
+      }
+    }
+  },
+  "verdict": "FAIL"
+}
+```
+
+### hos137_s01_v03_repaired_vo_check.log
+
+```json
+{
+  "file": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/137_Accidental-Inventions-That-Changed-The-World/02_Voiceover/J3739_shorts_v02/hos137_s01_v03.wav",
+  "part": null,
+  "fails": [],
+  "warns": [
+    "pace 100 wpm (< 145); expect a long film — see STUDIO_PLAYBOOK.md §4 speed",
+    "replace at ~0:03.02: script 'modern battery pacemakers greatbatch accidentally grabbed times' / heard 'modern battery pacemakers great batch accidentally grabbed times' — sounds alike (likely the transcriber); listen"
+  ],
+  "duration_s": 25.12,
+  "duration": "0:25.12",
+  "mean_db": -23.8,
+  "peak_db": -3.8,
+  "pauses_over_1s": [],
+  "asr": "faster-whisper small.en",
+  "script_words": 34,
+  "heard_words": 35,
+  "wpm": 100,
+  "word_diffs": [
+    {
+      "at": "0:03.02",
+      "op": "replace",
+      "sounds_alike": true,
+      "script": "modern battery pacemakers greatbatch accidentally grabbed times",
+      "heard": "modern battery pacemakers great batch accidentally grabbed times"
+    }
+  ],
+  "first_minute": {},
+  "endpoint": {
+    "sample_rate": 48000,
+    "channels": 2,
+    "frames": 1205760,
+    "duration_s": 25.12,
+    "frame_ms": 10,
+    "frame_stride": 1,
+    "last_10ms_rms_db": -87.08,
+    "max_last_100ms_rms_db": -54.98,
+    "last_frame_samples": [
+      3.1e-05,
+      3.1e-05
+    ],
+    "last_frame_dbfs": -90.17,
+    "last_200ms_10ms_db": [
+      -31.26,
+      -31.43,
+      -32.33,
+      -32.48,
+      -33.27,
+      -34.23,
+      -37.22,
+      -40.79,
+      -45.6,
+      -49.69,
+      -54.98,
+      -60.96,
+      -65.15,
+      -68.44,
+      -69.9,
+      -73.84,
+      -75.22,
+      -79.44,
+      -85.39,
+      -87.08
+    ],
+    "trailing_below_minus45_s": 0.12,
+    "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/137_Accidental-Inventions-That-Changed-The-World/02_Voiceover/J3739_shorts_v02/hos137_s01_v03.wav",
+    "format": "wav",
+    "completeness": {
+      "complete": true,
+      "format": "wav",
+      "reasons": [],
+      "details": {
+        "valid_riff": true,
+        "file_bytes": 4823118,
+        "declared_riff_bytes": 4823118,
+        "declared_data_bytes": 4823040,
+        "actual_data_bytes": 4823040,
+        "block_align": 4,
+        "nframes": 1205760,
+        "byte_count_exact": true
+      }
+    },
+    "last_word": {
+      "word": "how",
+      "start_s": 24.38,
+      "end_s": 24.84,
+      "duration_s": 0.46
+    },
+    "gate": {
+      "verdict": "PASS",
+      "fails": [],
+      "warns": [],
+      "review_flag": false,
+      "checks": {
+        "file_complete": true,
+        "last_word_ok": true,
+        "no_high_level_chop": true
+      },
+      "thresholds": {
+        "review_db": -25.0,
+        "chop_fail_db": -18.0,
+        "min_word_duration_s": 0.06,
+        "retired_raw_decay_gate": "150 ms below -45 dB retired per J5705 Chief disposition"
+      },
+      "delivery_rule": {
+        "curve": "qsin",
+        "min_ms": 30,
+        "max_ms": 50,
+        "window_ms": 50,
+        "target_tail_dbfs": -50.0,
+        "requires_verified_complete_tail": true,
+        "source": "J2286 / J5705 Chief disposition"
+      }
+    }
+  },
+  "verdict": "PASS"
+}
+```
+
+### hos137_s02_fallback_v01_house_vo_check.log
+
+```json
+{
+  "file": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/137_Accidental-Inventions-That-Changed-The-World/02_Voiceover/J3739_shorts_v02/hos137_s02_fallback_v01.wav",
+  "part": null,
+  "fails": [
+    "delete at ~0:12.30: script 'hit boise offices percent wanted to buy' / heard 'hit boise offices wanted to buy' — listen, then regenerate that sentence alone if real"
+  ],
+  "warns": [
+    "pace 132 wpm (< 145); expect a long film — see STUDIO_PLAYBOOK.md §4 speed"
+  ],
+  "duration_s": 19.14,
+  "duration": "0:19.14",
+  "mean_db": -22.5,
+  "peak_db": -3.8,
+  "pauses_over_1s": [],
+  "asr": "faster-whisper small.en",
+  "script_words": 36,
+  "heard_words": 35,
+  "wpm": 132,
+  "word_diffs": [
+    {
+      "at": "0:12.30",
+      "op": "delete",
+      "sounds_alike": false,
+      "script": "hit boise offices percent wanted to buy",
+      "heard": "hit boise offices wanted to buy"
+    }
+  ],
+  "first_minute": {},
+  "endpoint": {
+    "sample_rate": 48000,
+    "channels": 2,
+    "frames": 918543,
+    "duration_s": 19.136312,
+    "frame_ms": 10,
+    "frame_stride": 1,
+    "last_10ms_rms_db": -49.89,
+    "max_last_100ms_rms_db": -24.95,
+    "last_frame_samples": [
+      0.000793,
+      0.000793
+    ],
+    "last_frame_dbfs": -62.01,
+    "last_200ms_10ms_db": [
+      -22.54,
+      -22.61,
+      -22.21,
+      -22.56,
+      -22.3,
+      -23.55,
+      -23.25,
+      -23.36,
+      -23.67,
+      -24.1,
+      -24.95,
+      -26.11,
+      -26.61,
+      -28.21,
+      -28.45,
+      -29.61,
+      -32.11,
+      -34.81,
+      -38.13,
+      -49.89
+    ],
+    "trailing_below_minus45_s": 0.01,
+    "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/137_Accidental-Inventions-That-Changed-The-World/02_Voiceover/J3739_shorts_v02/hos137_s02_fallback_v01.wav",
+    "format": "wav",
+    "completeness": {
+      "complete": true,
+      "format": "wav",
+      "reasons": [],
+      "details": {
+        "valid_riff": true,
+        "file_bytes": 3674250,
+        "declared_riff_bytes": 3674250,
+        "declared_data_bytes": 3674172,
+        "actual_data_bytes": 3674172,
+        "block_align": 4,
+        "nframes": 918543,
+        "byte_count_exact": true
+      }
+    },
+    "last_word": {
+      "word": "how",
+      "start_s": 18.6,
+      "end_s": 18.98,
+      "duration_s": 0.38
+    },
+    "gate": {
+      "verdict": "PASS",
+      "fails": [],
+      "warns": [],
+      "review_flag": false,
+      "checks": {
+        "file_complete": true,
+        "last_word_ok": true,
+        "no_high_level_chop": true
+      },
+      "thresholds": {
+        "review_db": -25.0,
+        "chop_fail_db": -18.0,
+        "min_word_duration_s": 0.06,
+        "retired_raw_decay_gate": "150 ms below -45 dB retired per J5705 Chief disposition"
+      },
+      "delivery_rule": {
+        "curve": "qsin",
+        "min_ms": 30,
+        "max_ms": 50,
+        "window_ms": 50,
+        "target_tail_dbfs": -50.0,
+        "requires_verified_complete_tail": true,
+        "source": "J2286 / J5705 Chief disposition"
+      }
+    }
+  },
+  "verdict": "FAIL"
+}
+```
+
+### hos137_s02_fallback_v01_repaired_vo_check.log
+
+```json
+{
+  "file": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/137_Accidental-Inventions-That-Changed-The-World/02_Voiceover/J3739_shorts_v02/hos137_s02_fallback_v01.wav",
+  "part": null,
+  "fails": [],
+  "warns": [
+    "pace 132 wpm (< 145); expect a long film — see STUDIO_PLAYBOOK.md §4 speed"
+  ],
+  "duration_s": 19.14,
+  "duration": "0:19.14",
+  "mean_db": -22.5,
+  "peak_db": -3.8,
+  "pauses_over_1s": [],
+  "asr": "faster-whisper small.en",
+  "script_words": 36,
+  "heard_words": 36,
+  "wpm": 132,
+  "word_diffs": [],
+  "first_minute": {},
+  "endpoint": {
+    "sample_rate": 48000,
+    "channels": 2,
+    "frames": 918543,
+    "duration_s": 19.136312,
+    "frame_ms": 10,
+    "frame_stride": 1,
+    "last_10ms_rms_db": -49.89,
+    "max_last_100ms_rms_db": -24.95,
+    "last_frame_samples": [
+      0.000793,
+      0.000793
+    ],
+    "last_frame_dbfs": -62.01,
+    "last_200ms_10ms_db": [
+      -22.54,
+      -22.61,
+      -22.21,
+      -22.56,
+      -22.3,
+      -23.55,
+      -23.25,
+      -23.36,
+      -23.67,
+      -24.1,
+      -24.95,
+      -26.11,
+      -26.61,
+      -28.21,
+      -28.45,
+      -29.61,
+      -32.11,
+      -34.81,
+      -38.13,
+      -49.89
+    ],
+    "trailing_below_minus45_s": 0.01,
+    "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/137_Accidental-Inventions-That-Changed-The-World/02_Voiceover/J3739_shorts_v02/hos137_s02_fallback_v01.wav",
+    "format": "wav",
+    "completeness": {
+      "complete": true,
+      "format": "wav",
+      "reasons": [],
+      "details": {
+        "valid_riff": true,
+        "file_bytes": 3674250,
+        "declared_riff_bytes": 3674250,
+        "declared_data_bytes": 3674172,
+        "actual_data_bytes": 3674172,
+        "block_align": 4,
+        "nframes": 918543,
+        "byte_count_exact": true
+      }
+    },
+    "last_word": {
+      "word": "how",
+      "start_s": 18.6,
+      "end_s": 18.98,
+      "duration_s": 0.38
+    },
+    "gate": {
+      "verdict": "PASS",
+      "fails": [],
+      "warns": [],
+      "review_flag": false,
+      "checks": {
+        "file_complete": true,
+        "last_word_ok": true,
+        "no_high_level_chop": true
+      },
+      "thresholds": {
+        "review_db": -25.0,
+        "chop_fail_db": -18.0,
+        "min_word_duration_s": 0.06,
+        "retired_raw_decay_gate": "150 ms below -45 dB retired per J5705 Chief disposition"
+      },
+      "delivery_rule": {
+        "curve": "qsin",
+        "min_ms": 30,
+        "max_ms": 50,
+        "window_ms": 50,
+        "target_tail_dbfs": -50.0,
+        "requires_verified_complete_tail": true,
+        "source": "J2286 / J5705 Chief disposition"
+      }
+    }
+  },
+  "verdict": "PASS"
+}
+```
+
+### hos137_s02_v02_house_vo_check.log
+
+```json
+{
+  "file": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/137_Accidental-Inventions-That-Changed-The-World/02_Voiceover/J3739_shorts_v02/hos137_s02_v02.wav",
+  "part": null,
+  "fails": [
+    "delete at ~0:15.48: script 'hit boise offices percent wanted to buy' / heard 'hit boise offices wanted to buy' — listen, then regenerate that sentence alone if real"
+  ],
+  "warns": [
+    "pace 107 wpm (< 145); expect a long film — see STUDIO_PLAYBOOK.md §4 speed",
+    "replace at ~0:05.62: script 'silver's microscopic spheres peeled cleanly away in' / heard 'silver's microscopic spheres pealed cleanly away in' — sounds alike (likely the transcriber); listen"
+  ],
+  "duration_s": 23.52,
+  "duration": "0:23.52",
+  "mean_db": -23.3,
+  "peak_db": -4.1,
+  "pauses_over_1s": [],
+  "asr": "faster-whisper small.en",
+  "script_words": 36,
+  "heard_words": 35,
+  "wpm": 107,
+  "word_diffs": [
+    {
+      "at": "0:05.62",
+      "op": "replace",
+      "sounds_alike": true,
+      "script": "silver's microscopic spheres peeled cleanly away in",
+      "heard": "silver's microscopic spheres pealed cleanly away in"
+    },
+    {
+      "at": "0:15.48",
+      "op": "delete",
+      "sounds_alike": false,
+      "script": "hit boise offices percent wanted to buy",
+      "heard": "hit boise offices wanted to buy"
+    }
+  ],
+  "first_minute": {},
+  "endpoint": {
+    "sample_rate": 48000,
+    "channels": 2,
+    "frames": 1128960,
+    "duration_s": 23.52,
+    "frame_ms": 10,
+    "frame_stride": 1,
+    "last_10ms_rms_db": -57.47,
+    "max_last_100ms_rms_db": -28.03,
+    "last_frame_samples": [
+      0.002106,
+      0.002106
+    ],
+    "last_frame_dbfs": -53.53,
+    "last_200ms_10ms_db": [
+      -22.32,
+      -22.5,
+      -22.44,
+      -23.2,
+      -23.2,
+      -23.16,
+      -23.59,
+      -24.32,
+      -25.29,
+      -26.94,
+      -28.03,
+      -29.03,
+      -29.52,
+      -29.92,
+      -31.62,
+      -35.2,
+      -39.39,
+      -43.21,
+      -50.14,
+      -57.47
+    ],
+    "trailing_below_minus45_s": 0.02,
+    "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/137_Accidental-Inventions-That-Changed-The-World/02_Voiceover/J3739_shorts_v02/hos137_s02_v02.wav",
+    "format": "wav",
+    "completeness": {
+      "complete": true,
+      "format": "wav",
+      "reasons": [],
+      "details": {
+        "valid_riff": true,
+        "file_bytes": 4515918,
+        "declared_riff_bytes": 4515918,
+        "declared_data_bytes": 4515840,
+        "actual_data_bytes": 4515840,
+        "block_align": 4,
+        "nframes": 1128960,
+        "byte_count_exact": true
+      }
+    },
+    "last_word": {
+      "word": "how",
+      "start_s": 22.9,
+      "end_s": 23.32,
+      "duration_s": 0.42
+    },
+    "gate": {
+      "verdict": "PASS",
+      "fails": [],
+      "warns": [],
+      "review_flag": false,
+      "checks": {
+        "file_complete": true,
+        "last_word_ok": true,
+        "no_high_level_chop": true
+      },
+      "thresholds": {
+        "review_db": -25.0,
+        "chop_fail_db": -18.0,
+        "min_word_duration_s": 0.06,
+        "retired_raw_decay_gate": "150 ms below -45 dB retired per J5705 Chief disposition"
+      },
+      "delivery_rule": {
+        "curve": "qsin",
+        "min_ms": 30,
+        "max_ms": 50,
+        "window_ms": 50,
+        "target_tail_dbfs": -50.0,
+        "requires_verified_complete_tail": true,
+        "source": "J2286 / J5705 Chief disposition"
+      }
+    }
+  },
+  "verdict": "FAIL"
+}
+```
+
+### hos137_s02_v02_repaired_vo_check.log
+
+```json
+{
+  "file": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/137_Accidental-Inventions-That-Changed-The-World/02_Voiceover/J3739_shorts_v02/hos137_s02_v02.wav",
+  "part": null,
+  "fails": [],
+  "warns": [
+    "pace 107 wpm (< 145); expect a long film — see STUDIO_PLAYBOOK.md §4 speed",
+    "replace at ~0:05.62: script 'silver's microscopic spheres peeled cleanly away in' / heard 'silver's microscopic spheres pealed cleanly away in' — sounds alike (likely the transcriber); listen"
+  ],
+  "duration_s": 23.52,
+  "duration": "0:23.52",
+  "mean_db": -23.3,
+  "peak_db": -4.1,
+  "pauses_over_1s": [],
+  "asr": "faster-whisper small.en",
+  "script_words": 36,
+  "heard_words": 36,
+  "wpm": 107,
+  "word_diffs": [
+    {
+      "at": "0:05.62",
+      "op": "replace",
+      "sounds_alike": true,
+      "script": "silver's microscopic spheres peeled cleanly away in",
+      "heard": "silver's microscopic spheres pealed cleanly away in"
+    }
+  ],
+  "first_minute": {},
+  "endpoint": {
+    "sample_rate": 48000,
+    "channels": 2,
+    "frames": 1128960,
+    "duration_s": 23.52,
+    "frame_ms": 10,
+    "frame_stride": 1,
+    "last_10ms_rms_db": -57.47,
+    "max_last_100ms_rms_db": -28.03,
+    "last_frame_samples": [
+      0.002106,
+      0.002106
+    ],
+    "last_frame_dbfs": -53.53,
+    "last_200ms_10ms_db": [
+      -22.32,
+      -22.5,
+      -22.44,
+      -23.2,
+      -23.2,
+      -23.16,
+      -23.59,
+      -24.32,
+      -25.29,
+      -26.94,
+      -28.03,
+      -29.03,
+      -29.52,
+      -29.92,
+      -31.62,
+      -35.2,
+      -39.39,
+      -43.21,
+      -50.14,
+      -57.47
+    ],
+    "trailing_below_minus45_s": 0.02,
+    "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/137_Accidental-Inventions-That-Changed-The-World/02_Voiceover/J3739_shorts_v02/hos137_s02_v02.wav",
+    "format": "wav",
+    "completeness": {
+      "complete": true,
+      "format": "wav",
+      "reasons": [],
+      "details": {
+        "valid_riff": true,
+        "file_bytes": 4515918,
+        "declared_riff_bytes": 4515918,
+        "declared_data_bytes": 4515840,
+        "actual_data_bytes": 4515840,
+        "block_align": 4,
+        "nframes": 1128960,
+        "byte_count_exact": true
+      }
+    },
+    "last_word": {
+      "word": "how",
+      "start_s": 22.9,
+      "end_s": 23.32,
+      "duration_s": 0.42
+    },
+    "gate": {
+      "verdict": "PASS",
+      "fails": [],
+      "warns": [],
+      "review_flag": false,
+      "checks": {
+        "file_complete": true,
+        "last_word_ok": true,
+        "no_high_level_chop": true
+      },
+      "thresholds": {
+        "review_db": -25.0,
+        "chop_fail_db": -18.0,
+        "min_word_duration_s": 0.06,
+        "retired_raw_decay_gate": "150 ms below -45 dB retired per J5705 Chief disposition"
+      },
+      "delivery_rule": {
+        "curve": "qsin",
+        "min_ms": 30,
+        "max_ms": 50,
+        "window_ms": 50,
+        "target_tail_dbfs": -50.0,
+        "requires_verified_complete_tail": true,
+        "source": "J2286 / J5705 Chief disposition"
+      }
+    }
+  },
+  "verdict": "PASS"
+}
+```
+
+### hos137_s02_v03_house_vo_check.log
+
+```json
+{
+  "file": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/137_Accidental-Inventions-That-Changed-The-World/02_Voiceover/J3739_shorts_v02/hos137_s02_v03.wav",
+  "part": null,
+  "fails": [
+    "delete at ~0:14.28: script 'hit boise offices percent wanted to buy' / heard 'hit boise offices wanted to buy' — listen, then regenerate that sentence alone if real"
+  ],
+  "warns": [
+    "pace 114 wpm (< 145); expect a long film — see STUDIO_PLAYBOOK.md §4 speed"
+  ],
+  "duration_s": 22.08,
+  "duration": "0:22.08",
+  "mean_db": -22.4,
+  "peak_db": -3.5,
+  "pauses_over_1s": [],
+  "asr": "faster-whisper small.en",
+  "script_words": 36,
+  "heard_words": 35,
+  "wpm": 114,
+  "word_diffs": [
+    {
+      "at": "0:14.28",
+      "op": "delete",
+      "sounds_alike": false,
+      "script": "hit boise offices percent wanted to buy",
+      "heard": "hit boise offices wanted to buy"
+    }
+  ],
+  "first_minute": {},
+  "endpoint": {
+    "sample_rate": 48000,
+    "channels": 2,
+    "frames": 1059840,
+    "duration_s": 22.08,
+    "frame_ms": 10,
+    "frame_stride": 1,
+    "last_10ms_rms_db": -49.99,
+    "max_last_100ms_rms_db": -26.83,
+    "last_frame_samples": [
+      0.006409,
+      0.006409
+    ],
+    "last_frame_dbfs": -43.86,
+    "last_200ms_10ms_db": [
+      -26.63,
+      -27.43,
+      -27.58,
+      -27.52,
+      -26.91,
+      -26.11,
+      -27.55,
+      -27.26,
+      -26.89,
+      -27.41,
+      -28.06,
+      -27.45,
+      -27.31,
+      -26.83,
+      -27.59,
+      -29.01,
+      -30.58,
+      -34.45,
+      -43.45,
+      -49.99
+    ],
+    "trailing_below_minus45_s": 0.01,
+    "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/137_Accidental-Inventions-That-Changed-The-World/02_Voiceover/J3739_shorts_v02/hos137_s02_v03.wav",
+    "format": "wav",
+    "completeness": {
+      "complete": true,
+      "format": "wav",
+      "reasons": [],
+      "details": {
+        "valid_riff": true,
+        "file_bytes": 4239438,
+        "declared_riff_bytes": 4239438,
+        "declared_data_bytes": 4239360,
+        "actual_data_bytes": 4239360,
+        "block_align": 4,
+        "nframes": 1059840,
+        "byte_count_exact": true
+      }
+    },
+    "last_word": {
+      "word": "how.",
+      "start_s": 21.56,
+      "end_s": 21.96,
+      "duration_s": 0.4
+    },
+    "gate": {
+      "verdict": "PASS",
+      "fails": [],
+      "warns": [],
+      "review_flag": false,
+      "checks": {
+        "file_complete": true,
+        "last_word_ok": true,
+        "no_high_level_chop": true
+      },
+      "thresholds": {
+        "review_db": -25.0,
+        "chop_fail_db": -18.0,
+        "min_word_duration_s": 0.06,
+        "retired_raw_decay_gate": "150 ms below -45 dB retired per J5705 Chief disposition"
+      },
+      "delivery_rule": {
+        "curve": "qsin",
+        "min_ms": 30,
+        "max_ms": 50,
+        "window_ms": 50,
+        "target_tail_dbfs": -50.0,
+        "requires_verified_complete_tail": true,
+        "source": "J2286 / J5705 Chief disposition"
+      }
+    }
+  },
+  "verdict": "FAIL"
+}
+```
+
+### hos137_s02_v03_repaired_vo_check.log
+
+```json
+{
+  "file": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/137_Accidental-Inventions-That-Changed-The-World/02_Voiceover/J3739_shorts_v02/hos137_s02_v03.wav",
+  "part": null,
+  "fails": [],
+  "warns": [
+    "pace 114 wpm (< 145); expect a long film — see STUDIO_PLAYBOOK.md §4 speed"
+  ],
+  "duration_s": 22.08,
+  "duration": "0:22.08",
+  "mean_db": -22.4,
+  "peak_db": -3.5,
+  "pauses_over_1s": [],
+  "asr": "faster-whisper small.en",
+  "script_words": 36,
+  "heard_words": 36,
+  "wpm": 114,
+  "word_diffs": [],
+  "first_minute": {},
+  "endpoint": {
+    "sample_rate": 48000,
+    "channels": 2,
+    "frames": 1059840,
+    "duration_s": 22.08,
+    "frame_ms": 10,
+    "frame_stride": 1,
+    "last_10ms_rms_db": -49.99,
+    "max_last_100ms_rms_db": -26.83,
+    "last_frame_samples": [
+      0.006409,
+      0.006409
+    ],
+    "last_frame_dbfs": -43.86,
+    "last_200ms_10ms_db": [
+      -26.63,
+      -27.43,
+      -27.58,
+      -27.52,
+      -26.91,
+      -26.11,
+      -27.55,
+      -27.26,
+      -26.89,
+      -27.41,
+      -28.06,
+      -27.45,
+      -27.31,
+      -26.83,
+      -27.59,
+      -29.01,
+      -30.58,
+      -34.45,
+      -43.45,
+      -49.99
+    ],
+    "trailing_below_minus45_s": 0.01,
+    "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/137_Accidental-Inventions-That-Changed-The-World/02_Voiceover/J3739_shorts_v02/hos137_s02_v03.wav",
+    "format": "wav",
+    "completeness": {
+      "complete": true,
+      "format": "wav",
+      "reasons": [],
+      "details": {
+        "valid_riff": true,
+        "file_bytes": 4239438,
+        "declared_riff_bytes": 4239438,
+        "declared_data_bytes": 4239360,
+        "actual_data_bytes": 4239360,
+        "block_align": 4,
+        "nframes": 1059840,
+        "byte_count_exact": true
+      }
+    },
+    "last_word": {
+      "word": "how.",
+      "start_s": 21.56,
+      "end_s": 21.96,
+      "duration_s": 0.4
+    },
+    "gate": {
+      "verdict": "PASS",
+      "fails": [],
+      "warns": [],
+      "review_flag": false,
+      "checks": {
+        "file_complete": true,
+        "last_word_ok": true,
+        "no_high_level_chop": true
+      },
+      "thresholds": {
+        "review_db": -25.0,
+        "chop_fail_db": -18.0,
+        "min_word_duration_s": 0.06,
+        "retired_raw_decay_gate": "150 ms below -45 dB retired per J5705 Chief disposition"
+      },
+      "delivery_rule": {
+        "curve": "qsin",
+        "min_ms": 30,
+        "max_ms": 50,
+        "window_ms": 50,
+        "target_tail_dbfs": -50.0,
+        "requires_verified_complete_tail": true,
+        "source": "J2286 / J5705 Chief disposition"
+      }
+    }
+  },
+  "verdict": "PASS"
+}
+```
+
+Repository validation: `check_all.sh 02_Video-Projects/137_Accidental-Inventions-That-Changed-The-World` → `ALL CHECKS PASS` (full output CHECK_ALL.txt). Voice desk duration remains FAIL.
+
+## Long Thumbnails v01 Build (J6233, 2026-12-17, gemini worker — parked for Chief pick)
+
+- **Brief:** `08_Thumbnail/THUMBNAIL_BRIEF_v01.md` (J3734), rendered after Chief VO PASS (J6027/J6032/J6033).
+- **Engine & spend:** Google Flow Image `Nano Banana 2.1` (`16:9`, `x1`, `High`) via `/image` direct prompting under `SharedFlowAccounting` writer lock — **0 Flow credits spent** (`9980` before → `9980` after; £0 cash). Style refs: `00_Brand/Channel-Setup/style/long/001_how_did_we_discover_germs.jpg` + `01_Character/05_Generation-References/hos-explorer-reference-v01.jpg`. Lettering: deterministic Python/Pillow Georgia Bold cream + gold serif + gold scroll flourishes (`08_Thumbnail/_compose_hos_137_thumbs_v01.py`).
+- **Title non-repetition (§2.5):** Title A (`Accidental Inventions: 5 Mistakes That Worked`) and Title B (`5 Accidental Inventions That Changed the World`) share zero words with either cover (`NEARLY / TRASHED`, `WRONG / RESISTOR`).
+- **Masters on NAS** (`/Volumes/data/studio-live/History Of Science/02_Video-Projects/137_Accidental-Inventions-That-Changed-The-World/08_Thumbnail/`, all SHA-256 verified):
+  - **Thumb A (Primary — Rubbish-Bin Stakes):** `Selected/hos_137_thumb_A_nearly_trashed_v01.jpg` (`252720` B, sha256 `46d533102872497c040e01ab35466b7107b694a475a63959e59ddff60ee893e9`)
+    - Raw plate: `_assets_v01/hos_137_thumb_A_nearly_trashed_plate01.jpg` (sha256 `770b48e3c1e2d75043d266e0a618fa9c5b9123eb3dbbaf02f025e482a41f3e2b`), immutable create evidence: `_assets_v01/hos_137_thumb_A_nearly_trashed_plate01.create.json` (sha256 `2e3cc1daafe1f635c7af47d8243ea1f7ae4898182d78bbf14a6e9cdfcdb52193`)
+    - Layout: `NEARLY` (cream) / `TRASHED` (gold) box `[36, 64, 540, 248]`, flourishes `y=40..269`; `clearOfHero=true`, `clearOfExplorer=true`, `clearOfBadge=true`.
+    - Previews: `hos_137_thumb_A_nearly_trashed_v01_preview.jpg` (`94624fb63c883eb5...`), `hos_137_thumb_A_nearly_trashed_v01_style.jpg` (`d500c6884c30f806...`).
+  - **Thumb B (Test & Compare B — Pacemaker Hook):** `Selected/hos_137_thumb_B_wrong_resistor_v01.jpg` (`203610` B, sha256 `2bc9326ba3078cb97e19d88bb532966cf886c951f3fe8bf3228da653fea0cb82`)
+    - Raw plate: `_assets_v01/hos_137_thumb_B_wrong_resistor_plate01.jpg` (sha256 `a299ecd2fdd177d44469e2130203262ca49c2275f98bcb005184caf7d916faee`), immutable create evidence: `_assets_v01/hos_137_thumb_B_wrong_resistor_plate01.create.json` (sha256 `4cf379ad604286c5232508e0da6e98e6b76731e447ccfe49ede60cc5fb1a2477`)
+    - Layout: `WRONG` (gold) / `RESISTOR` (cream) box `[60, 64, 504, 252]`, flourishes `y=40..273`; factual 1 MΩ colour bands (brown-black-green-gold); `clearOfHero=true`, `clearOfExplorer=true`, `clearOfBadge=true`.
+    - Previews: `hos_137_thumb_B_wrong_resistor_v01_preview.jpg` (`4ebd1e72fb593191...`), `hos_137_thumb_B_wrong_resistor_v01_style.jpg` (`10a678bd6dad7a39...`).
+  - **Combined sheets:** `hos_137_thumbs_v01_preview_AB.jpg` (`fded9c9c251c95f1...`), `hos_137_thumbs_v01_family.jpg` (`21f04818c8826358...`), `hos_137_thumbs_v01_badge_168.jpg` (`cec1ad92482c9494...`).
+- **Status:** Parked for elected Chief (Codex) HOOK / BAND / PHONE / FAMILY review & pick. No upload, no Studio edit, no thumbnail PASS claimed by worker.
+
+## Long Thumbnails v02 Revision — 3-Arm Set A v02 / B v01 / C v01 (J6234, 2026-12-17, gemini worker — Chief FIX on J6233)
+
+- **Chief FIX addressed:** Replaced failed §2.B hook `NEARLY / TRASHED` on Arm A with `CRACKED` (cream) / **`GLASS`** (gold) on the approved Plate A art (`hos_137_thumb_A_nearly_trashed_plate01.jpg`); preserved all v01 originals (`hos_137_thumb_A_nearly_trashed_v01.jpg`, `hos_137_thumb_B_wrong_resistor_v01.jpg`, and all v01 sheets) byte-for-byte untouched; built the brief's third Test & Compare arm **C** (**`100×`** gold / `TOO BIG` cream) required by `THUMBNAIL_AND_TITLE_RULES.md` §2.9.
+- **Engine & spend:** **0 Flow credits** (`9980` → `9980`, £0 cash). Flow Image `Nano Banana 2.1` (`16:9`, `x1`, `High`, `"Generating will use 0 credits"`, `SharedFlowAccounting` lock). Plate C `plate01` had an extra fifth gold band on the left shoulder and was rejected (preserved as provenance, no paint-patching per `studio/RULES.md` Never list); `plate02` minted cleanly with strictly four bands (`Brown–Black–Green–Gold` = `1 MΩ ±5%`).
+- **Source verification (`01_Script/FACT_NOTES_v02.md` & `accidental_inventions_script_master_v02.md`):**
+  - **A v02 (`CRACKED / GLASS`):** Spiderweb-cracked intact glass flask (Row 13, 1903 Bénédictus collodion flask), clear-haloed blue-green *Penicillium* Petri dish (Row 16, Sept 1928 Fleming), blank canary-yellow repositionable note at wastebasket rim (Rows 21–23, Silver/Fry Post-it), Explorer small lower-left, zero AI text.
+  - **B v01 (`WRONG / RESISTOR`, preserved untouched; provisionally preferred by Chief):** Exact 4-band `Brown–Black–Green–Gold` (`1 MΩ ±5%`, 100× larger than `10 kΩ`, Row 2 `PMC3232561`) oversized resistor on brass transistor board + crisp golden heartbeat spike on vintage green CRT oscilloscope (Row 3 `1.8 ms` pulse / `1 s` pause), Explorer small lower-left, zero AI text.
+  - **C v01 (`100× / TOO BIG`):** Exact 4-band `Brown–Black–Green–Gold` (`1 MΩ ±5%`, Row 2) oversized resistor beside compact translucent amber epoxy-potted vintage implantable pacemaker prototype disc with cylindrical mercury cells and transistor wiring (Rows 5 & 7 `PMC3232561` & `US3057356A`, script line 25) + crisp golden heartbeat spike on vintage green CRT oscilloscope (Row 3), Explorer small lower-left, zero AI text.
+- **Title non-repetition (§2.5):** Zero word overlap between any of the three covers (`CRACKED / GLASS`, `WRONG / RESISTOR`, `100× / TOO BIG`) and Title A (`Accidental Inventions: 5 Mistakes That Worked`) or Title B (`5 Accidental Inventions That Changed the World`).
+- **Masters & Sheets on NAS** (`/Volumes/data/studio-live/History Of Science/02_Video-Projects/137_Accidental-Inventions-That-Changed-The-World/08_Thumbnail/`, all 19 SHA-256 hashes verified on NAS; full metadata in `08_Thumbnail/THUMBS_INDEX_v02.json`):
+  - **Arm A v02:** `Selected/hos_137_thumb_A_cracked_glass_v02.jpg` (`254150` B, sha256 `0c0158e4b37a4987b5256c7550fb157cf64e833773bff7160b1969adad0ac546`; lettering `[67, 60, 509, 264]`, scrolls `y=36..285`, `clearOfHero=true`, `clearOfExplorer=true`, `clearOfBadge=true`).
+  - **Arm B v01 (preserved untouched):** `Selected/hos_137_thumb_B_wrong_resistor_v01.jpg` (`203610` B, sha256 `2bc9326ba3078cb97e19d88bb532966cf886c951f3fe8bf3228da653fea0cb82`).
+  - **Arm C v01:** `Selected/hos_137_thumb_C_100x_too_big_v01.jpg` (`215836` B, sha256 `3bcf6273ecd5515e134be00cc6993da3da0b183169f74d7f12119adb25dd1229`; raw plate `_assets_v01/hos_137_thumb_C_100x_too_big_plate02.jpg` `3a2f069c696f774c...`; create evidence `hos_137_thumb_C_100x_too_big_plate02.create.json` `87b372958aee2b6b...`; lettering `[94, 52, 486, 245]`, scrolls `y=28..266`, `clearOfHero=true`, `clearOfExplorer=true`, `clearOfBadge=true`).
+  - **Combined 3-arm sheets:** `hos_137_thumbs_v02_preview_ABC.jpg` (`4f527d94553c1182...`), `hos_137_thumbs_v02_family_ABC.jpg` (`16973f44909efd9d...`), `hos_137_thumbs_v02_badge_168_ABC.jpg` (`caf4dc3ab1eb650d...`).
+  - **Preserved originals verified untouched:** `hos_137_thumb_A_nearly_trashed_v01.jpg` (`46d533102872497c...`), `hos_137_thumb_C_100x_too_big_plate01.jpg` (`6f58cf7547187f33...`, create evidence `2399ae6b9b545164...`).
+- **Next:** Independent `packaging_panel.py` critique + decision queued for the exact revised 3-arm set (`A v02 / B v01 / C v01`) with title, hook, and description; J6233 remains held pending panel decision and elected Chief (Codex) final pick. No upload, no Studio test, no PASS claimed by worker.

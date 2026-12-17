@@ -6,6 +6,9 @@ import { startOfMonth, endOfMonth } from "date-fns";
 import { isDryRun } from "@/lib/env";
 import { getHomeMonetisationCard } from "@/lib/affiliate/analytics";
 
+import { HoldingNotice } from "@/components/HoldingNotice";
+import { isHoldingMode } from "@/lib/holding-mode";
+
 export const dynamic = "force-dynamic";
 
 async function getOverview() {
@@ -187,6 +190,8 @@ function StatCard({ label, value, hint }: { label: string; value: string | numbe
 }
 
 export default async function HomePage() {
+  // Before any Prisma call: a database-free deploy shows the holding page.
+  if (isHoldingMode()) return <HoldingNotice />;
   const data = await getOverview();
   const { workerOnline } = data;
 

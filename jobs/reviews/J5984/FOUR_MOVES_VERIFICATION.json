@@ -1,0 +1,609 @@
+{
+  "canonical_appledouble_template": {
+    "attr_offset": 84,
+    "magic": "00051607",
+    "resource_fork": "empty (286 bytes, standard macOS blank resource fork)",
+    "sha256": "ed495ce473697c3f7e9dc4559ac0e31d857730418767a52acb1c721b8bd15733",
+    "size": 4096,
+    "version": "0x20000",
+    "xattrs": [
+      "com.apple.provenance"
+    ]
+  },
+  "generated_utc": "2026-12-15T03:39:34Z",
+  "nas_mount_type": "nfs",
+  "nas_mounted": true,
+  "roots": {
+    "~/_desk/J5154/wt": {
+      "ancestors_errors": [],
+      "destination": "/Volumes/data/mac-mini-archive/mini-tmp-scratch/2026-12-15/J5296-stale-readers-r2/J5154__home-desk-J5154-wt__652ca5dfc7",
+      "destination_id": "J5154__home-desk-J5154-wt__652ca5dfc7",
+      "elapsed_seconds": 33.4,
+      "git_pointer": {
+        "exact_match_expected_pointer": true,
+        "in_sums": true,
+        "present": true,
+        "sha256": "e15634374117a79b4ead7af5c46c90dff949159866e4ad50e20e50201aa3850c",
+        "text": "gitdir: /Users/benjaminoats/YouTube/History Of Science/.git/worktrees/wt2"
+      },
+      "lane_file": "jobs/reviews/J5926/state_lane1.json",
+      "nas_scan_errors": [],
+      "nas_total_entries": 25838,
+      "parent_dir_sidecar": {
+        "exists": true,
+        "magic": "00051607",
+        "matches_canonical_4096B_provenance_template": true,
+        "sha256": "ed495ce473697c3f7e9dc4559ac0e31d857730418767a52acb1c721b8bd15733",
+        "size": 4096
+      },
+      "reconstructed_source_check": {
+        "expected_files_not_in_sums": [],
+        "expected_matched_on_nas": 12918,
+        "expected_mismatch_on_nas": [],
+        "expected_missing_on_nas": [],
+        "expected_payload_dirs": 1792,
+        "expected_payload_files": 11124,
+        "expected_payload_symlinks": 2,
+        "expected_payload_total": 12918,
+        "git_tracked_dirs": 1792,
+        "git_tracked_total": 11125,
+        "j4981_cache_entries": 0,
+        "matches_worker_bytes": true,
+        "matches_worker_payload_entries": true,
+        "matches_worker_payload_files": true,
+        "payload_bytes_on_nas": 420473527,
+        "sums_not_in_expected": []
+      },
+      "root": "~/_desk/J5154/wt",
+      "sums_binding": {
+        "matches_worker_sums_sha256": true,
+        "nas_sums_sha256": "045585b0faa70a4c5cc5f7c65a90007f81d925af0e06d7c92925c3edfe51e4e1",
+        "rederived_from_expected_matches_sums": true,
+        "sums_hash_mismatch_on_nas": [],
+        "sums_line_count": 11124,
+        "sums_matched_on_nas": 11124,
+        "sums_missing_on_nas": [],
+        "sums_parse_errors": [],
+        "sums_wrong_type_on_nas": []
+      },
+      "symlinks": {
+        "_archive/_archive_orbit/001_Will-We-Ever-Meet-Aliens/07_Edit-Project/capcut_draft_link": {
+          "expected_sha256": "d8d7863d6298223a4ee93682fb4d66aacd086431d59626b954f6694e52a01699",
+          "expected_source": "git_tracked",
+          "expected_target": "/Users/ben/Movies/CapCut/User Data/Projects/com.lveditor.draft/Orbit - 001 Will We Ever Meet Aliens",
+          "nas_present": true,
+          "nas_sha256": "d8d7863d6298223a4ee93682fb4d66aacd086431d59626b954f6694e52a01699",
+          "nas_target": "/Users/ben/Movies/CapCut/User Data/Projects/com.lveditor.draft/Orbit - 001 Will We Ever Meet Aliens",
+          "sha256_match": true,
+          "target_match": true
+        },
+        "_archive/_archive_orbit/01_Orbit-Character/06_Animation-Exports/animation-index.csv": {
+          "expected_sha256": "237947465b1d1af876cd123d42ba073dd02ec0384b54d974ea3367f1f39a3e9b",
+          "expected_source": "git_tracked",
+          "expected_target": "_Library-Docs/animation-index.csv",
+          "nas_present": true,
+          "nas_sha256": "237947465b1d1af876cd123d42ba073dd02ec0384b54d974ea3367f1f39a3e9b",
+          "nas_target": "_Library-Docs/animation-index.csv",
+          "sha256_match": true,
+          "target_match": true
+        }
+      },
+      "unexpected_entries": {
+        "appledouble_entry_id_profiles": {
+          "((9, 3760), (2, 286))": 12919
+        },
+        "appledouble_orphan_list": [],
+        "appledouble_xattr_note": "All entries carry AppleDouble v2 (00051607) with ATTR header at byte offset 84 containing com.apple.provenance (11 bytes) only and an empty resource fork.",
+        "canonical_4096B_count": 12913,
+        "canonical_4096B_provenance_appledouble_sha256": "ed495ce473697c3f7e9dc4559ac0e31d857730418767a52acb1c721b8bd15733",
+        "counts": {
+          "appledouble_orphan_no_twin": 0,
+          "appledouble_twin_in_payload": 12918,
+          "appledouble_twin_is_sums": 1,
+          "dot_underscore_non_magic_or_non_file": 0,
+          "other_unexpected": 0
+        },
+        "dot_underscore_non_magic_list": [],
+        "enumeration_tsv_gz": "jobs/reviews/J5984/unexpected_J5154__home-desk-J5154-wt__652ca5dfc7.tsv.gz",
+        "enumeration_tsv_gz_sha256": "91a6d87c8ecc395750e57632b62fb9a69355cf5d7da6d3185f0cda74ecd2ebd2",
+        "enumeration_tsv_sha256": "e8f0ee981aae66fd8dff8e682d3a2b9d1968c56d9a9958b9d0b0cc2b21209a34",
+        "non_canonical_appledouble_all_exact_prefixes_of_canonical": true,
+        "non_canonical_appledouble_count": 6,
+        "non_canonical_appledouble_entries": [
+          {
+            "exact_prefix_of_canonical_4096B_template": true,
+            "magic": "00051607",
+            "rel": "00_Brand/Channel-Setup/audits/WEEKLY_THUMB_2026-10-28/current_tests/._ETynHpIYLeY_thumb_menu.txt",
+            "sha256": "d4401f2193976c49d8f37a0ba93efb7b51138cfa926d93a260f3b937c2b4e550",
+            "size": 2559
+          },
+          {
+            "exact_prefix_of_canonical_4096B_template": true,
+            "magic": "00051607",
+            "rel": "02_Video-Projects/002_How-Did-We-Discover-The-Periodic-Table/07_Edit-Project/logs/._flow_auth_probe_resume_20260906.json",
+            "sha256": "a8c08c25408188818f9730b95df304f5bfc0181dc585da1950c8692bb162e1fd",
+            "size": 509
+          },
+          {
+            "exact_prefix_of_canonical_4096B_template": true,
+            "magic": "00051607",
+            "rel": "02_Video-Projects/008_Lightning-Franklin/10_Shorts/J4258/v02/._open.txt",
+            "sha256": "1fc161ada6d0cd8a37ac9560a3fb277c1ff51acc6480bac440f5b503172ca821",
+            "size": 4085
+          },
+          {
+            "exact_prefix_of_canonical_4096B_template": true,
+            "magic": "00051607",
+            "rel": "02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/._J2563_PREFLIGHT.json",
+            "sha256": "547b0da1323fcdedd40a4160fadd88c73bf45a2f7676adcb3e395b8f281dbe41",
+            "size": 707
+          },
+          {
+            "exact_prefix_of_canonical_4096B_template": true,
+            "magic": "00051607",
+            "rel": "07_Content-Ops/src/lib/publishing/._adapters.ts",
+            "sha256": "72ec4be339fa7ac81aca46925c21dd6150af2c7bbb51a4eff80a59feaa84bc5a",
+            "size": 2885
+          },
+          {
+            "exact_prefix_of_canonical_4096B_template": true,
+            "magic": "00051607",
+            "rel": "_archive/_archive_orbit/001_Will-We-Ever-Meet-Aliens/03_Seedance-Prompts/04_Remaster-v02/_PASTE_READY/._PASTE_B1_intelligence-rare_5s.txt",
+            "sha256": "f94a0888486b7afe42cf13dbdcf1d9a3aa8fc96475779da360d75fc90d490bb9",
+            "size": 214
+          }
+        ],
+        "other_unexpected_list": [],
+        "sample_first_5": [
+          "appledouble_twin_in_payload\tfile\t4096\t00051607\ted495ce473697c3f7e9dc4559ac0e31d857730418767a52acb1c721b8bd15733\t._.cursor",
+          "appledouble_twin_in_payload\tfile\t4096\t00051607\ted495ce473697c3f7e9dc4559ac0e31d857730418767a52acb1c721b8bd15733\t._.cursorignore",
+          "appledouble_twin_in_payload\tfile\t4096\t00051607\ted495ce473697c3f7e9dc4559ac0e31d857730418767a52acb1c721b8bd15733\t._.git",
+          "appledouble_twin_in_payload\tfile\t4096\t00051607\ted495ce473697c3f7e9dc4559ac0e31d857730418767a52acb1c721b8bd15733\t._.github",
+          "appledouble_twin_in_payload\tfile\t4096\t00051607\ted495ce473697c3f7e9dc4559ac0e31d857730418767a52acb1c721b8bd15733\t._.gitignore"
+        ],
+        "total": 12919
+      },
+      "worker_recorded": {
+        "bytes": 420473527,
+        "nas_appledouble_ignored": 12919,
+        "old_commit": "295e0630dff81cbf72890ea65c726a6c30e6aca2",
+        "old_metadata": "wt2",
+        "payload_entries": 12918,
+        "payload_files": 11124,
+        "sums_sha256": "045585b0faa70a4c5cc5f7c65a90007f81d925af0e06d7c92925c3edfe51e4e1"
+      }
+    },
+    "~/_desk/J5158/hos": {
+      "ancestors_errors": [],
+      "destination": "/Volumes/data/mac-mini-archive/mini-tmp-scratch/2026-12-15/J5296-stale-readers-r2/J5158__home-desk-J5158-hos__0595106d01",
+      "destination_id": "J5158__home-desk-J5158-hos__0595106d01",
+      "elapsed_seconds": 32.6,
+      "git_pointer": {
+        "exact_match_expected_pointer": true,
+        "in_sums": true,
+        "present": true,
+        "sha256": "f64791a7981d9c8fb91e52fa675d0327d3a8fe1b1ce53c40c8586f520323806e",
+        "text": "gitdir: /Users/benjaminoats/YouTube/History Of Science/.git/worktrees/hos1"
+      },
+      "lane_file": "jobs/reviews/J5926/state_lane2.json",
+      "nas_scan_errors": [],
+      "nas_total_entries": 25914,
+      "parent_dir_sidecar": {
+        "exists": true,
+        "magic": "00051607",
+        "matches_canonical_4096B_provenance_template": true,
+        "sha256": "ed495ce473697c3f7e9dc4559ac0e31d857730418767a52acb1c721b8bd15733",
+        "size": 4096
+      },
+      "reconstructed_source_check": {
+        "expected_files_not_in_sums": [],
+        "expected_matched_on_nas": 12956,
+        "expected_mismatch_on_nas": [],
+        "expected_missing_on_nas": [],
+        "expected_payload_dirs": 1800,
+        "expected_payload_files": 11154,
+        "expected_payload_symlinks": 2,
+        "expected_payload_total": 12956,
+        "git_tracked_dirs": 1794,
+        "git_tracked_total": 11134,
+        "j4981_cache_entries": 27,
+        "matches_worker_bytes": true,
+        "matches_worker_payload_entries": true,
+        "matches_worker_payload_files": true,
+        "payload_bytes_on_nas": 421854399,
+        "sums_not_in_expected": []
+      },
+      "root": "~/_desk/J5158/hos",
+      "sums_binding": {
+        "matches_worker_sums_sha256": true,
+        "nas_sums_sha256": "8394e025b782d3c2eb108343b0b8d2f32b91ad555e7af5334f69c41eee268b9b",
+        "rederived_from_expected_matches_sums": true,
+        "sums_hash_mismatch_on_nas": [],
+        "sums_line_count": 11154,
+        "sums_matched_on_nas": 11154,
+        "sums_missing_on_nas": [],
+        "sums_parse_errors": [],
+        "sums_wrong_type_on_nas": []
+      },
+      "symlinks": {
+        "_archive/_archive_orbit/001_Will-We-Ever-Meet-Aliens/07_Edit-Project/capcut_draft_link": {
+          "expected_sha256": "d8d7863d6298223a4ee93682fb4d66aacd086431d59626b954f6694e52a01699",
+          "expected_source": "git_tracked",
+          "expected_target": "/Users/ben/Movies/CapCut/User Data/Projects/com.lveditor.draft/Orbit - 001 Will We Ever Meet Aliens",
+          "nas_present": true,
+          "nas_sha256": "d8d7863d6298223a4ee93682fb4d66aacd086431d59626b954f6694e52a01699",
+          "nas_target": "/Users/ben/Movies/CapCut/User Data/Projects/com.lveditor.draft/Orbit - 001 Will We Ever Meet Aliens",
+          "sha256_match": true,
+          "target_match": true
+        },
+        "_archive/_archive_orbit/01_Orbit-Character/06_Animation-Exports/animation-index.csv": {
+          "expected_sha256": "237947465b1d1af876cd123d42ba073dd02ec0384b54d974ea3367f1f39a3e9b",
+          "expected_source": "git_tracked",
+          "expected_target": "_Library-Docs/animation-index.csv",
+          "nas_present": true,
+          "nas_sha256": "237947465b1d1af876cd123d42ba073dd02ec0384b54d974ea3367f1f39a3e9b",
+          "nas_target": "_Library-Docs/animation-index.csv",
+          "sha256_match": true,
+          "target_match": true
+        }
+      },
+      "unexpected_entries": {
+        "appledouble_entry_id_profiles": {
+          "((9, 3760), (2, 286))": 12957
+        },
+        "appledouble_orphan_list": [],
+        "appledouble_xattr_note": "All entries carry AppleDouble v2 (00051607) with ATTR header at byte offset 84 containing com.apple.provenance (11 bytes) only and an empty resource fork.",
+        "canonical_4096B_count": 12952,
+        "canonical_4096B_provenance_appledouble_sha256": "ed495ce473697c3f7e9dc4559ac0e31d857730418767a52acb1c721b8bd15733",
+        "counts": {
+          "appledouble_orphan_no_twin": 0,
+          "appledouble_twin_in_payload": 12956,
+          "appledouble_twin_is_sums": 1,
+          "dot_underscore_non_magic_or_non_file": 0,
+          "other_unexpected": 0
+        },
+        "dot_underscore_non_magic_list": [],
+        "enumeration_tsv_gz": "jobs/reviews/J5984/unexpected_J5158__home-desk-J5158-hos__0595106d01.tsv.gz",
+        "enumeration_tsv_gz_sha256": "4715f9e7304d33aacf3f103e061c423bb43ee68177bf7b27b6b49990a1b9652c",
+        "enumeration_tsv_sha256": "084b08b6e48954c045439de2d5a1cc665975b5c3cbfb05e86fe7be4750b05015",
+        "non_canonical_appledouble_all_exact_prefixes_of_canonical": true,
+        "non_canonical_appledouble_count": 5,
+        "non_canonical_appledouble_entries": [
+          {
+            "exact_prefix_of_canonical_4096B_template": true,
+            "magic": "00051607",
+            "rel": "02_Video-Projects/002_How-Did-We-Discover-The-Periodic-Table/07_Edit-Project/._part03_mint_flow_v05_meta.json",
+            "sha256": "9976d7b9edd2fefcc1eab9ee5525413fe85d9984e506c0f884fd1062a2207697",
+            "size": 1181
+          },
+          {
+            "exact_prefix_of_canonical_4096B_template": true,
+            "magic": "00051607",
+            "rel": "02_Video-Projects/006_Trees-Are-Made-Of-Air/07_Edit-Project/parts/._part-03_plates_v01.json",
+            "sha256": "364439b277ce05a0a13e4780b8e6f3a0feeaf4a2ef210db454ccc66a2406e876",
+            "size": 2645
+          },
+          {
+            "exact_prefix_of_canonical_4096B_template": true,
+            "magic": "00051607",
+            "rel": "02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/._J2563_PREFLIGHT.json",
+            "sha256": "7ef7dcc8580a7c452d4ad09328796a42c1f5a4ba534077185ca5f88e754aed7b",
+            "size": 3624
+          },
+          {
+            "exact_prefix_of_canonical_4096B_template": true,
+            "magic": "00051607",
+            "rel": "02_Video-Projects/128_Edison-Tesla-Westinghouse-Why-Do-We-Use-AC-Instead-Of-DC/10_Shorts/vo_v03/._hos_128_short_S01_v03_TAKE.json",
+            "sha256": "c76ef4cd29eaae6612eba1c14f69a0d901ea2a4a1500c5d2863c8b45bdbedbed",
+            "size": 468
+          },
+          {
+            "exact_prefix_of_canonical_4096B_template": true,
+            "magic": "00051607",
+            "rel": "jobs/reviews/J3760/._SHEETS_INDEX.json",
+            "sha256": "7e676dcf4dc4e53e59c9667c05973818244e91fb52ee43663ee684e9c01946e9",
+            "size": 711
+          }
+        ],
+        "other_unexpected_list": [],
+        "sample_first_5": [
+          "appledouble_twin_in_payload\tfile\t4096\t00051607\ted495ce473697c3f7e9dc4559ac0e31d857730418767a52acb1c721b8bd15733\t._.cursor",
+          "appledouble_twin_in_payload\tfile\t4096\t00051607\ted495ce473697c3f7e9dc4559ac0e31d857730418767a52acb1c721b8bd15733\t._.cursorignore",
+          "appledouble_twin_in_payload\tfile\t4096\t00051607\ted495ce473697c3f7e9dc4559ac0e31d857730418767a52acb1c721b8bd15733\t._.git",
+          "appledouble_twin_in_payload\tfile\t4096\t00051607\ted495ce473697c3f7e9dc4559ac0e31d857730418767a52acb1c721b8bd15733\t._.github",
+          "appledouble_twin_in_payload\tfile\t4096\t00051607\ted495ce473697c3f7e9dc4559ac0e31d857730418767a52acb1c721b8bd15733\t._.gitignore"
+        ],
+        "total": 12957
+      },
+      "worker_recorded": {
+        "bytes": 421854399,
+        "nas_appledouble_ignored": 12957,
+        "old_commit": "4e96cdf87ec319b8ed2915a7300e4fe41f8c9403",
+        "old_metadata": "hos1",
+        "payload_entries": 12956,
+        "payload_files": 11154,
+        "sums_sha256": "8394e025b782d3c2eb108343b0b8d2f32b91ad555e7af5334f69c41eee268b9b"
+      }
+    },
+    "~/_desk/J5183_wt": {
+      "ancestors_errors": [],
+      "destination": "/Volumes/data/mac-mini-archive/mini-tmp-scratch/2026-12-15/J5296-stale-readers-r2/J5183__home-desk-J5183-wt__41920d9dda",
+      "destination_id": "J5183__home-desk-J5183-wt__41920d9dda",
+      "elapsed_seconds": 34.7,
+      "git_pointer": {
+        "exact_match_expected_pointer": true,
+        "in_sums": true,
+        "present": true,
+        "sha256": "14c33eba02941529e6a88a2bb43f9271ff6f7d9e9e57a58d377967528346354f",
+        "text": "gitdir: /Users/benjaminoats/YouTube/History Of Science/.git/worktrees/J5183_wt"
+      },
+      "lane_file": "jobs/reviews/J5926/state_lane4.json",
+      "nas_scan_errors": [],
+      "nas_total_entries": 25978,
+      "parent_dir_sidecar": {
+        "exists": true,
+        "magic": "00051607",
+        "matches_canonical_4096B_provenance_template": true,
+        "sha256": "ed495ce473697c3f7e9dc4559ac0e31d857730418767a52acb1c721b8bd15733",
+        "size": 4096
+      },
+      "reconstructed_source_check": {
+        "expected_files_not_in_sums": [],
+        "expected_matched_on_nas": 12988,
+        "expected_mismatch_on_nas": [],
+        "expected_missing_on_nas": [],
+        "expected_payload_dirs": 1810,
+        "expected_payload_files": 11175,
+        "expected_payload_symlinks": 3,
+        "expected_payload_total": 12988,
+        "git_tracked_dirs": 1804,
+        "git_tracked_total": 11160,
+        "j4981_cache_entries": 23,
+        "matches_worker_bytes": true,
+        "matches_worker_payload_entries": true,
+        "matches_worker_payload_files": true,
+        "payload_bytes_on_nas": 422085497,
+        "sums_not_in_expected": []
+      },
+      "root": "~/_desk/J5183_wt",
+      "sums_binding": {
+        "matches_worker_sums_sha256": true,
+        "nas_sums_sha256": "574a28e2ecf7e6bd0f6bf9fe7e41059bae90e1dd766ede15bb8791c2d8b7b4b1",
+        "rederived_from_expected_matches_sums": true,
+        "sums_hash_mismatch_on_nas": [],
+        "sums_line_count": 11175,
+        "sums_matched_on_nas": 11175,
+        "sums_missing_on_nas": [],
+        "sums_parse_errors": [],
+        "sums_wrong_type_on_nas": []
+      },
+      "symlinks": {
+        "07_Content-Ops/node_modules": {
+          "expected_sha256": "669f569df30fb9de940d7a026bc8ee21d04dce1c72d7cab1fa5141f616570baf",
+          "expected_source": "j4981_cache_13dec",
+          "expected_target": null,
+          "nas_present": true,
+          "nas_sha256": "669f569df30fb9de940d7a026bc8ee21d04dce1c72d7cab1fa5141f616570baf",
+          "nas_target": "/Users/benjaminoats/YouTube/History Of Science/07_Content-Ops/node_modules",
+          "sha256_match": true,
+          "target_match": false
+        },
+        "_archive/_archive_orbit/001_Will-We-Ever-Meet-Aliens/07_Edit-Project/capcut_draft_link": {
+          "expected_sha256": "d8d7863d6298223a4ee93682fb4d66aacd086431d59626b954f6694e52a01699",
+          "expected_source": "git_tracked",
+          "expected_target": "/Users/ben/Movies/CapCut/User Data/Projects/com.lveditor.draft/Orbit - 001 Will We Ever Meet Aliens",
+          "nas_present": true,
+          "nas_sha256": "d8d7863d6298223a4ee93682fb4d66aacd086431d59626b954f6694e52a01699",
+          "nas_target": "/Users/ben/Movies/CapCut/User Data/Projects/com.lveditor.draft/Orbit - 001 Will We Ever Meet Aliens",
+          "sha256_match": true,
+          "target_match": true
+        },
+        "_archive/_archive_orbit/01_Orbit-Character/06_Animation-Exports/animation-index.csv": {
+          "expected_sha256": "237947465b1d1af876cd123d42ba073dd02ec0384b54d974ea3367f1f39a3e9b",
+          "expected_source": "git_tracked",
+          "expected_target": "_Library-Docs/animation-index.csv",
+          "nas_present": true,
+          "nas_sha256": "237947465b1d1af876cd123d42ba073dd02ec0384b54d974ea3367f1f39a3e9b",
+          "nas_target": "_Library-Docs/animation-index.csv",
+          "sha256_match": true,
+          "target_match": true
+        }
+      },
+      "unexpected_entries": {
+        "appledouble_entry_id_profiles": {
+          "((9, 3760), (2, 286))": 12989
+        },
+        "appledouble_orphan_list": [],
+        "appledouble_xattr_note": "All entries carry AppleDouble v2 (00051607) with ATTR header at byte offset 84 containing com.apple.provenance (11 bytes) only and an empty resource fork.",
+        "canonical_4096B_count": 12985,
+        "canonical_4096B_provenance_appledouble_sha256": "ed495ce473697c3f7e9dc4559ac0e31d857730418767a52acb1c721b8bd15733",
+        "counts": {
+          "appledouble_orphan_no_twin": 0,
+          "appledouble_twin_in_payload": 12988,
+          "appledouble_twin_is_sums": 1,
+          "dot_underscore_non_magic_or_non_file": 0,
+          "other_unexpected": 0
+        },
+        "dot_underscore_non_magic_list": [],
+        "enumeration_tsv_gz": "jobs/reviews/J5984/unexpected_J5183__home-desk-J5183-wt__41920d9dda.tsv.gz",
+        "enumeration_tsv_gz_sha256": "ee088a750a9f3ffabb5ef6036ed745d8c6e5f7227192f38e74bb04887ff3070f",
+        "enumeration_tsv_sha256": "ad13c4aaf295e9441ea687e7608408716c65ef23def89dd65745d99a7d136794",
+        "non_canonical_appledouble_all_exact_prefixes_of_canonical": true,
+        "non_canonical_appledouble_count": 4,
+        "non_canonical_appledouble_entries": [
+          {
+            "exact_prefix_of_canonical_4096B_template": true,
+            "magic": "00051607",
+            "rel": "02_Video-Projects/004_Whats-Really-Inside-An-Atom/10_Shorts/11_Upload-Package/s05_dalton/._STUDIO_READBACK.json",
+            "sha256": "3be7efd5bdf52939f282d4452cee89ff62c0e0e091d3373e7d335cbf999cb729",
+            "size": 1185
+          },
+          {
+            "exact_prefix_of_canonical_4096B_template": true,
+            "magic": "00051607",
+            "rel": "02_Video-Projects/004_Whats-Really-Inside-An-Atom/10_Shorts/qa_s04_cathode_rays_v01/._cuts_s04_cathode_rays_v01.json",
+            "sha256": "d7a8cbdab309a304fed2df8faca289f95de6cd6e064400874d4e425ddb28e9e7",
+            "size": 506
+          },
+          {
+            "exact_prefix_of_canonical_4096B_template": true,
+            "magic": "00051607",
+            "rel": "docs/STANDALONE_SHORTS_TEST_2026-10/qa_shorts_v01/._hos_sa_s6_fleming_mould_v01",
+            "sha256": "49822c29a1421b94f5b0f479d9059bd46cac87cbcf65246d16e96eb5d0981025",
+            "size": 3969
+          },
+          {
+            "exact_prefix_of_canonical_4096B_template": true,
+            "magic": "00051607",
+            "rel": "jobs/reviews/J2169/._Short_C_source_qa",
+            "sha256": "c8a540ab6ed7b061e70bd417e3920a891191431464d42661461ee5b26369e3f1",
+            "size": 3064
+          }
+        ],
+        "other_unexpected_list": [],
+        "sample_first_5": [
+          "appledouble_twin_in_payload\tfile\t4096\t00051607\ted495ce473697c3f7e9dc4559ac0e31d857730418767a52acb1c721b8bd15733\t._.cursor",
+          "appledouble_twin_in_payload\tfile\t4096\t00051607\ted495ce473697c3f7e9dc4559ac0e31d857730418767a52acb1c721b8bd15733\t._.cursorignore",
+          "appledouble_twin_in_payload\tfile\t4096\t00051607\ted495ce473697c3f7e9dc4559ac0e31d857730418767a52acb1c721b8bd15733\t._.git",
+          "appledouble_twin_in_payload\tfile\t4096\t00051607\ted495ce473697c3f7e9dc4559ac0e31d857730418767a52acb1c721b8bd15733\t._.github",
+          "appledouble_twin_in_payload\tfile\t4096\t00051607\ted495ce473697c3f7e9dc4559ac0e31d857730418767a52acb1c721b8bd15733\t._.gitignore"
+        ],
+        "total": 12989
+      },
+      "worker_recorded": {
+        "bytes": 422085497,
+        "nas_appledouble_ignored": 12989,
+        "old_commit": "1ca317fedf0ee2147fc14e0254f2d0e764422ff5",
+        "old_metadata": "J5183_wt",
+        "payload_entries": 12988,
+        "payload_files": 11175,
+        "sums_sha256": "574a28e2ecf7e6bd0f6bf9fe7e41059bae90e1dd766ede15bb8791c2d8b7b4b1"
+      }
+    },
+    "~/_desk/J5267-hos": {
+      "ancestors_errors": [],
+      "destination": "/Volumes/data/mac-mini-archive/mini-tmp-scratch/2026-12-15/J5296-stale-readers-r2/J5267__home-desk-J5267-hos__456384b476",
+      "destination_id": "J5267__home-desk-J5267-hos__456384b476",
+      "elapsed_seconds": 33.4,
+      "git_pointer": {
+        "exact_match_expected_pointer": true,
+        "in_sums": true,
+        "present": true,
+        "sha256": "13dbb0abe7d66d6c788211e5e8baf9c802af7e5b73bb34d16c4a3fbee2654549",
+        "text": "gitdir: /Users/benjaminoats/YouTube/History Of Science/.git/worktrees/J5267-hos"
+      },
+      "lane_file": "jobs/reviews/J5926/state_lane3.json",
+      "nas_scan_errors": [],
+      "nas_total_entries": 26112,
+      "parent_dir_sidecar": {
+        "exists": true,
+        "magic": "00051607",
+        "matches_canonical_4096B_provenance_template": true,
+        "sha256": "ed495ce473697c3f7e9dc4559ac0e31d857730418767a52acb1c721b8bd15733",
+        "size": 4096
+      },
+      "reconstructed_source_check": {
+        "expected_files_not_in_sums": [],
+        "expected_matched_on_nas": 13055,
+        "expected_mismatch_on_nas": [],
+        "expected_missing_on_nas": [],
+        "expected_payload_dirs": 1823,
+        "expected_payload_files": 11230,
+        "expected_payload_symlinks": 2,
+        "expected_payload_total": 13055,
+        "git_tracked_dirs": 1817,
+        "git_tracked_total": 11209,
+        "j4981_cache_entries": 28,
+        "matches_worker_bytes": true,
+        "matches_worker_payload_entries": true,
+        "matches_worker_payload_files": true,
+        "payload_bytes_on_nas": 423139059,
+        "sums_not_in_expected": []
+      },
+      "root": "~/_desk/J5267-hos",
+      "sums_binding": {
+        "matches_worker_sums_sha256": true,
+        "nas_sums_sha256": "2319c82ddae4ad2778862830d2e4108f0303348a68e088e2b4b0f736d4e185d7",
+        "rederived_from_expected_matches_sums": true,
+        "sums_hash_mismatch_on_nas": [],
+        "sums_line_count": 11230,
+        "sums_matched_on_nas": 11230,
+        "sums_missing_on_nas": [],
+        "sums_parse_errors": [],
+        "sums_wrong_type_on_nas": []
+      },
+      "symlinks": {
+        "_archive/_archive_orbit/001_Will-We-Ever-Meet-Aliens/07_Edit-Project/capcut_draft_link": {
+          "expected_sha256": "d8d7863d6298223a4ee93682fb4d66aacd086431d59626b954f6694e52a01699",
+          "expected_source": "git_tracked",
+          "expected_target": "/Users/ben/Movies/CapCut/User Data/Projects/com.lveditor.draft/Orbit - 001 Will We Ever Meet Aliens",
+          "nas_present": true,
+          "nas_sha256": "d8d7863d6298223a4ee93682fb4d66aacd086431d59626b954f6694e52a01699",
+          "nas_target": "/Users/ben/Movies/CapCut/User Data/Projects/com.lveditor.draft/Orbit - 001 Will We Ever Meet Aliens",
+          "sha256_match": true,
+          "target_match": true
+        },
+        "_archive/_archive_orbit/01_Orbit-Character/06_Animation-Exports/animation-index.csv": {
+          "expected_sha256": "237947465b1d1af876cd123d42ba073dd02ec0384b54d974ea3367f1f39a3e9b",
+          "expected_source": "git_tracked",
+          "expected_target": "_Library-Docs/animation-index.csv",
+          "nas_present": true,
+          "nas_sha256": "237947465b1d1af876cd123d42ba073dd02ec0384b54d974ea3367f1f39a3e9b",
+          "nas_target": "_Library-Docs/animation-index.csv",
+          "sha256_match": true,
+          "target_match": true
+        }
+      },
+      "unexpected_entries": {
+        "appledouble_entry_id_profiles": {
+          "((9, 3760), (2, 286))": 13056
+        },
+        "appledouble_orphan_list": [],
+        "appledouble_xattr_note": "All entries carry AppleDouble v2 (00051607) with ATTR header at byte offset 84 containing com.apple.provenance (11 bytes) only and an empty resource fork.",
+        "canonical_4096B_count": 13055,
+        "canonical_4096B_provenance_appledouble_sha256": "ed495ce473697c3f7e9dc4559ac0e31d857730418767a52acb1c721b8bd15733",
+        "counts": {
+          "appledouble_orphan_no_twin": 0,
+          "appledouble_twin_in_payload": 13055,
+          "appledouble_twin_is_sums": 1,
+          "dot_underscore_non_magic_or_non_file": 0,
+          "other_unexpected": 0
+        },
+        "dot_underscore_non_magic_list": [],
+        "enumeration_tsv_gz": "jobs/reviews/J5984/unexpected_J5267__home-desk-J5267-hos__456384b476.tsv.gz",
+        "enumeration_tsv_gz_sha256": "1d2c1231f9c65d4a0c2d7834bafd670e5d4297b15b7654c31c093b36285e5a81",
+        "enumeration_tsv_sha256": "d47e5174e73899fdb4e7e94564e92b727a40993d5cfcaa44a7bc000e26d4917e",
+        "non_canonical_appledouble_all_exact_prefixes_of_canonical": true,
+        "non_canonical_appledouble_count": 1,
+        "non_canonical_appledouble_entries": [
+          {
+            "exact_prefix_of_canonical_4096B_template": true,
+            "magic": "00051607",
+            "rel": "00_Brand/Channel-Setup/ideas/evidence_2026-10-17_J0421/._n_faraday.md",
+            "sha256": "4de08cd8570c4fb029089f8df1ab822768a8b59cd3e9724ddd23a8144cb55de0",
+            "size": 308
+          }
+        ],
+        "other_unexpected_list": [],
+        "sample_first_5": [
+          "appledouble_twin_in_payload\tfile\t4096\t00051607\ted495ce473697c3f7e9dc4559ac0e31d857730418767a52acb1c721b8bd15733\t._.cursor",
+          "appledouble_twin_in_payload\tfile\t4096\t00051607\ted495ce473697c3f7e9dc4559ac0e31d857730418767a52acb1c721b8bd15733\t._.cursorignore",
+          "appledouble_twin_in_payload\tfile\t4096\t00051607\ted495ce473697c3f7e9dc4559ac0e31d857730418767a52acb1c721b8bd15733\t._.git",
+          "appledouble_twin_in_payload\tfile\t4096\t00051607\ted495ce473697c3f7e9dc4559ac0e31d857730418767a52acb1c721b8bd15733\t._.github",
+          "appledouble_twin_in_payload\tfile\t4096\t00051607\ted495ce473697c3f7e9dc4559ac0e31d857730418767a52acb1c721b8bd15733\t._.gitignore"
+        ],
+        "total": 13056
+      },
+      "worker_recorded": {
+        "bytes": 423139059,
+        "nas_appledouble_ignored": 13056,
+        "old_commit": "6f6a21ea562079b0bc89794f2d83b42ba399afd4",
+        "old_metadata": "J5267-hos",
+        "payload_entries": 13055,
+        "payload_files": 11230,
+        "sums_sha256": "2319c82ddae4ad2778862830d2e4108f0303348a68e088e2b4b0f736d4e185d7"
+      }
+    }
+  },
+  "total_elapsed_seconds": 134.1
+}

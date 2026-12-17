@@ -1,0 +1,43 @@
+{
+  "manifest": {
+    "DRY_RUN.txt": true,
+    "PROMPTS_v07.json": true,
+    "REPORT.md": true,
+    "REPO_CHECKS.txt": true,
+    "TEST_RESULTS.txt": true,
+    "V04_V05.diff": true,
+    "active_generation.py": true,
+    "attrib.py": true,
+    "predecessor_check.py": true,
+    "still_driver.py": true,
+    "test_active_generation.py": true,
+    "test_coverage_v05.py": true,
+    "test_predecessor_11.py": true,
+    "test_predecessor_check.py": true,
+    "test_quarantine_30.py": true,
+    "test_row_negative.py": true,
+    "test_scroll_restore.py": true,
+    "wiring_harness.py": true
+  },
+  "v04_comparison": {
+    "PROMPTS_v07.json": true,
+    "active_generation.py": false,
+    "attrib.py": true,
+    "predecessor_check.py": true,
+    "still_driver.py": true,
+    "test_active_generation.py": false,
+    "test_predecessor_11.py": true,
+    "test_predecessor_check.py": true,
+    "test_quarantine_30.py": true,
+    "test_row_negative.py": true,
+    "test_scroll_restore.py": true,
+    "wiring_harness.py": true
+  },
+  "changed_definitions_vs_v03": [
+    "submit"
+  ],
+  "submit_ast_sha256": "3b768707728da14c5226ea58a35ad96e0832f0a4ef0b17b9e7fba1fc01ca64e1",
+  "definition_count": 29,
+  "v04_test_methods_unchanged": true,
+  "v04_test_method_count": 32
+}

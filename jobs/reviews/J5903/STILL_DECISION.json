@@ -1,0 +1,90 @@
+{
+  "review_job": "J5903",
+  "prior_ruling_job": "J5897",
+  "film": "HOS:011",
+  "stage": "picture",
+  "reviewer": "gemini",
+  "reviewer_role": "elected_acting_chief",
+  "producer": "claudecode",
+  "independent_non_producer": true,
+  "producer_pr": "TheLaughingGod1986/history-of-science#1088",
+  "producer_pr_head": "0003318f630314740d323f30e81bc0c2e7d055e7",
+  "producer_pr_disposition": "OPEN_UNMERGED_PRODUCER_BUNDLE",
+  "reviewed_at_utc": "2026-12-14T16:59:00Z",
+  "input_capabilities_used": [
+    "image_input"
+  ],
+  "audio_or_moving_video_claimed": false,
+  "picture_stage_pass": false,
+  "video_authorised": false,
+  "rows": [
+    {
+      "row_id": "P5:05b",
+      "version": "v01",
+      "file": "P5_05b_start_v01.png",
+      "nas_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5903_simpson_sibling_p5_05b_v01/P5_05b_start_v01.png",
+      "sha256": "b03d9ef21554dc82bfb2325a511f2139e333c29c9fa3592c50189d29056dcfad",
+      "bytes": 729973,
+      "size": [
+        1376,
+        768
+      ],
+      "v02_used_window_s": [
+        0.0,
+        5.02
+      ],
+      "v02_source_sha256": "ff6339b359a39c25497acc0b5004584808f570c44d7625733d99c2254de0b0da",
+      "flow_media_id": "9dd75173-30ce-49fe-8b04-8ea52ebf78e4",
+      "decision": "KEEP_START_ONLY",
+      "character_anchor_used": {
+        "row_id": "P5:05a",
+        "sha256": "9b6774c3b24446cce8828256b0c795e49c443ae27af97ae1666114d56badad6b"
+      },
+      "anchor_unlocked_for": [],
+      "still_blocked_descendants": [],
+      "simpson_group_complete_start_stills": [
+        {
+          "row_id": "P5:04b",
+          "version": "v03",
+          "sha256": "12b2bf4c1e4d8a1a1943ed162a80facbdd0756a2f238991ae79ed941f06e3d0d",
+          "ruling_pr": "TheLaughingGod1986/history-of-science#1082"
+        },
+        {
+          "row_id": "P5:05a",
+          "version": "v01",
+          "sha256": "9b6774c3b24446cce8828256b0c795e49c443ae27af97ae1666114d56badad6b",
+          "ruling_pr": "TheLaughingGod1986/history-of-science#1086"
+        },
+        {
+          "row_id": "P5:05b",
+          "version": "v01",
+          "sha256": "b03d9ef21554dc82bfb2325a511f2139e333c29c9fa3592c50189d29056dcfad",
+          "ruling_job": "J5903"
+        }
+      ],
+      "reason": "Direct 3-way and 5x zoomed visual inspection confirms seamless 3-character and dining-room continuity with accepted P5:05a v01 (9b6774c3) and accepted P5:04b v03 (12b2bf4c). All three men keep exact left-to-right order (Keith, Simpson, Duncan), costumes, hair, cravats (Simpson white folded cravat/neckcloth with zero black bow tie; Keith and Duncan black cravats), peaceful slumped-asleep poses beside carved wooden dining chairs, clear air, and a paper-free unlettered room/table/floor. All four producer flags resolved as PASS: (1) Simpson bare upper lip and bare vertical front/centre chin with lower jaw-rim whisker fringe match accepted P5:04b v03 and P5:05a v01; (2) dimly shadowed unlettered wall portraits match P5:04b/P5:05a room continuity; (3) RGB/HSV pixel audit of right-of-lamp background tumbler confirms 0 pixels with G>R (max G-R=-10, RGB 87/77/12) and 0 pixels in green/olive hue band 55-150 deg; (4) chair geometry and hand anatomy read cleanly. Retain J5684 reconstruction qualifications: age-36 Simpson FLAG; Keith and Duncan consistent fictional reconstructions."
+    }
+  ],
+  "preserved_holds": [
+    "J5717",
+    "J5729",
+    "J5895",
+    "J5898",
+    "J5905",
+    "J5668",
+    "J5669",
+    "J5678",
+    "J4643",
+    "J4644",
+    "HOS PR #1057 (J5730 producer bundle)",
+    "HOS PR #1060 (Squire guide v03 / prompt v04)",
+    "HOS PR #1080 (J5744 producer bundle)",
+    "HOS PR #1081 (J5747 producer bundle)",
+    "HOS PR #1084 (J5897 producer bundle)",
+    "HOS PR #1085 (J5898 producer bundle)",
+    "HOS PR #1088 (J5903 producer bundle)",
+    "HOS PR #1089 (J5905 producer bundle)",
+    "HOS 011 status.json",
+    "Ben final watch"
+  ]
+}

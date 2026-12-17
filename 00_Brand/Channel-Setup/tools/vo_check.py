@@ -4,7 +4,8 @@
 Written 27 Sep 2026 from the HOS 004 VO rounds. Checks one audio file (a part or the whole
 film) against the locked master script:
 
-  FAIL  a spoken word is missing or added (after number/spelling normalisation)
+  FAIL  a spoken word is missing or added (after number/spelling normalisation; decimals, percent,
+        currency, degrees and day-month dates match their written forms on both sides, J6032)
   FAIL  speech mean outside −19 to −28 dB, or peak above −1 dB
   FAIL  a silence longer than 1.5 s (part joins in a full listen file are reported, not failed)
   FAIL  endpoint incomplete (truncated MP3/WAV frames), last word missing/chopped, or high-level chop (> −18 dB last 10 ms)
@@ -145,25 +146,239 @@ def script_lines(script: Path, part: int | None) -> list[str]:
     return lines
 
 
+MONTHS = set("january february march april may june july august september october november december".split())
+MONTH_ABBR = {"jan": "january", "feb": "february", "mar": "march", "apr": "april", "jun": "june", "jul": "july",
+              "aug": "august", "sep": "september", "sept": "september", "oct": "october", "nov": "november",
+              "dec": "december"}
+CURRENCY = (("$", "dollars"), ("£", "pounds"), ("€", "euros"))
+SCALE_WORDS = r"(?:\s*(?:thousand|million|billion|trillion)\b)?"
+
+
+def written_numbers(text: str) -> str:
+    """Spell out the written forms a transcriber uses so both sides keep the same words (J6032).
+
+    $200,000 -> 200000 dollars, 90% -> 90 percent, 1.8 -> 1 point 8, 270°F -> 270 degrees fahrenheit.
+    numbers() then turns every digit run and number-word run into its value on both sides.
+    """
+    # The transcriber's word tokens arrive space-joined: "$200 ,000", "1 .8".
+    text = re.sub(r"(?<=\d)\s?,(?=\d{3}\b)", "", text)  # 200,000 -> 200000
+    for sign, word in CURRENCY:
+        text = re.sub(re.escape(sign) + r"\s?(\d+(?:\.\d+)?" + SCALE_WORDS + ")", rf"\1 {word}", text, flags=re.I)
+    text = re.sub(r"(\d)\s?%", r"\1 percent", text)
+    text = re.sub(r"\bper\s+cent\b", "percent", text, flags=re.I)
+    text = re.sub(r"(\d)\s?°\s?F\b", r"\1 degrees Fahrenheit", text)
+    text = re.sub(r"(\d)\s?°\s?C\b", r"\1 degrees Celsius", text)
+    text = re.sub(r"(\d)\s?°", r"\1 degrees", text)
+    text = re.sub(r"(\d)\s?\.(?=\d)", r"\1 point ", text)  # 1.8 -> 1 point 8 ("one point eight")
+    # 3rd September -> 3 September (a day-month date; canonical_dates() then writes 'the third of september')
+    text = re.sub(r"\b(\d{1,2})(?:st|nd|rd|th)(?=,?\s+(?:jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*\b)",
+                  r"\1", text, flags=re.I)
+    return text
+
+
+SMALL_VALUES = {w: n for n, w in enumerate(
+    "zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen "
+    "seventeen eighteen nineteen".split())}
+SMALL_VALUES["nought"] = 0
+TENS_VALUES = {w: 10 * n for n, w in enumerate("twenty thirty forty fifty sixty seventy eighty ninety".split(), 2)}
+SCALE_VALUES = {"hundred": 100, "thousand": 10**3, "million": 10**6, "billion": 10**9, "trillion": 10**12}
+ORDINAL_VALUES = {w: n for n, w in enumerate(ORDINAL_SMALL)}
+ORDINAL_VALUES.update({w: 10 * n for n, w in enumerate(ORDINAL_TENS, 2)})
+ORDINAL_VALUES.update({w: n for n, w in ORDINAL_SCALES})
+DIGITS = re.compile(r"^(\d+)(s|st|nd|rd|th)?$")
+
+
+def ordinal_suffix(n: int) -> str:
+    return "th" if 10 <= n % 100 <= 20 else {1: "st", 2: "nd", 3: "rd"}.get(n % 10, "th")
+
+
+def _number_word(piece: str) -> tuple[str, int, str] | None:
+    """(kind, value, suffix) for one number word: kind is small, tens, scale; suffix '', 's' or 'th'."""
+    for suffix, table in (("", SMALL_VALUES), ("", TENS_VALUES), ("", SCALE_VALUES), ("th", ORDINAL_VALUES)):
+        if piece in table:
+            value = table[piece]
+            kind = "scale" if value >= 100 and value in SCALE_VALUES.values() else "tens" if value >= 20 else "small"
+            return kind, value, suffix
+    if piece.endswith("ies") and piece[:-3] + "y" in TENS_VALUES:  # forties
+        return "tens", TENS_VALUES[piece[:-3] + "y"], "s"
+    if piece.endswith("s") and piece[:-1] in SCALE_VALUES:  # hundreds, thousands
+        return "scale", SCALE_VALUES[piece[:-1]], "s"
+    return None
+
+
+def _is_number_piece(piece: str) -> bool:
+    return bool(DIGITS.match(piece)) or _number_word(piece) is not None
+
+
+class _Number:
+    """One spoken or written number, built word by word: 'two hundred and seventy' -> 270."""
+
+    def __init__(self, digits: bool):
+        self.digits, self.total, self.low, self.last, self.scale = digits, 0, 0, None, None
+        self.suffix, self.oh = "", False
+
+    @property
+    def value(self) -> int:
+        return self.total + self.low
+
+    def accepts(self, kind: str, value: int) -> bool:
+        if self.suffix:
+            return False  # an ordinal or plural ends the number
+        if self.last is None:
+            return True
+        if kind == "small" and value < 10:
+            return (self.last == "tens" and self.low % 10 == 0) or (self.last == "scale" and self.low % 100 == 0)
+        if kind in ("small", "tens"):  # a teen or a tens word
+            return self.last == "scale" and self.low % 100 == 0
+        if value == 100:
+            return self.last in ("small", "tens") and 0 < self.low < 100
+        return (self.low > 0 or self.last == "scale") and (self.scale is None or value < self.scale)
+
+    def add(self, kind: str, value: int, suffix: str) -> None:
+        if value == 100:
+            self.low = (self.low or 1) * 100
+        elif kind == "scale":
+            self.total += (self.low or 1) * value
+            self.low, self.scale = 0, value
+        else:
+            self.low += value
+        self.last = "scale" if kind == "scale" else kind
+        self.suffix = suffix
+
+    def text(self) -> str:
+        n = self.value
+        return f"{n}{ordinal_suffix(n)}" if self.suffix == "th" else f"{n}{self.suffix}"
+
+
+def _year_pair(a: "_Number", b: "_Number") -> bool:
+    """'nineteen twenty-eight' = 1928, 'nineteen oh five' = 1905, 'seventeen forties' = 1740s."""
+    if a.digits or b.digits or a.suffix or a.scale or a.low >= 100 or not 10 <= a.value <= 99:
+        return False
+    return b.oh or (b.scale is None and b.low < 100 and (b.value >= 10 or b.suffix == "s"))
+
+
+def numbers(pieces: list[str]) -> list[str | _Number]:
+    """Collapse every run of number words or digits into its value (J6032, J6244 FIX).
+
+    Both sides keep the number itself: 'one point eight' and '1.8' are both '1 point 8', so a missing
+    'eight' still differs; 'the twenty-fifth' and '25th' are both '25th', so 5 and 25 differ.
+    The 'a'/'and' that only belong to a number ('a hundred and sixty-nine' = 169) are dropped.
+    """
+    out: list[str | _Number] = []
+    i = 0
+    while i < len(pieces):
+        p = pieces[i]
+        nxt = pieces[i + 1] if i + 1 < len(pieces) else ""
+        cur = out[-1] if out and isinstance(out[-1], _Number) else None
+        if p in ("a", "an") and nxt and _is_number_piece(nxt):
+            i += 1  # 'a hundred' = 100, 'a second' = second
+            continue
+        if p == "and" and cur is not None and nxt and _is_number_piece(nxt) and not cur.digits and not cur.suffix:
+            i += 1
+            continue
+        if p == "oh" and cur is not None and nxt in SMALL_VALUES and 0 < SMALL_VALUES[nxt] < 10:
+            num = _Number(False)
+            num.add("small", SMALL_VALUES[nxt], "")
+            num.oh = True
+            out.append(num)
+            i += 2
+            continue
+        m = DIGITS.match(p)
+        if m:
+            num = _Number(True)
+            num.low, num.last = int(m[1]), "small"
+            num.suffix = "th" if m[2] in ("st", "nd", "rd", "th") else (m[2] or "")
+            out.append(num)
+            i += 1
+            continue
+        word = _number_word(p)
+        if word is None:
+            out.append(p)
+            i += 1
+            continue
+        kind, value, suffix = word
+        if cur is not None and cur.digits and kind == "scale" and not cur.suffix and cur.scale is None:
+            cur.digits = False  # '2 million', '200 thousand'
+        if cur is not None and not cur.digits and cur.accepts(kind, value):
+            cur.add(kind, value, suffix)
+        else:
+            num = _Number(False)
+            num.add(kind, value, suffix)
+            out.append(num)
+        i += 1
+    merged: list[str | _Number] = []
+    for item in out:
+        prev = merged[-1] if merged else None
+        if isinstance(item, _Number) and isinstance(prev, _Number) and _year_pair(prev, item):
+            prev.total, prev.low = 0, prev.value * 100 + item.value
+            prev.suffix, prev.scale, prev.last = item.suffix, None, "year"
+            continue
+        merged.append(item)
+    return merged
+
+
+def _day(item) -> _Number | None:
+    return item if isinstance(item, _Number) and 1 <= item.value <= 31 and item.suffix in ("", "th") else None
+
+
+def canonical_dates(items: list) -> list[str]:
+    """Write every day-month date as 'the <Nth> of <month>' with the full day (J6032, J6244 FIX).
+
+    'the third of September', 'September 3rd', 'September 3' and '3 September' all become
+    'the 3rd of september'; 'the twenty-fifth of May' becomes 'the 25th of may' and never
+    equals 'the 5th of may'. A spoken ordinal straight after 'may' or 'march' with no 'the'
+    is not read as a date ('We may first inspect'): only digits ('May 25') are.
+    """
+    p = [MONTH_ABBR.get(x, x) if isinstance(x, str) else x for x in items]
+    out: list = []
+    i = 0
+    while i < len(p):
+        x = p[i]
+        # [the] ORDINAL of MONTH
+        j = i + 1 if x == "the" else i
+        d = _day(p[j]) if j < len(p) else None
+        if d and d.suffix == "th" and j + 2 < len(p) and p[j + 1] == "of" and p[j + 2] in MONTHS:
+            out += ["the", f"{d.value}{ordinal_suffix(d.value)}", "of", p[j + 2]]
+            i = j + 3
+            continue
+        # digit day then month: 3 September, 3rd September
+        d = _day(x)
+        if d and d.digits and i + 1 < len(p) and p[i + 1] in MONTHS:
+            out += ["the", f"{d.value}{ordinal_suffix(d.value)}", "of", p[i + 1]]
+            i += 2
+            continue
+        # MONTH [the] DAY: September 3, September 3rd, May the 25th, May the twenty-fifth
+        if isinstance(x, str) and x in MONTHS:
+            the = i + 1 < len(p) and p[i + 1] == "the"
+            j = i + 2 if the else i + 1
+            d = _day(p[j]) if j < len(p) else None
+            if d and (d.digits or (d.suffix == "th" and (the or x not in ("may", "march")))):
+                out += ["the", f"{d.value}{ordinal_suffix(d.value)}", "of", x]
+                i = j + 1
+                continue
+        out.append(x.text() if isinstance(x, _Number) else x)
+        i += 1
+    return out
+
+
 def norm(text: str) -> list[str]:
+    text = written_numbers(text)
     text = unicodedata.normalize("NFKD", text).encode("ascii", "ignore").decode()  # Röntgen -> Rontgen
     text = text.lower().replace("’", "'").replace("**", "")
     words = re.sub(r"[^a-z0-9' -]+", " ", text).replace("-", " ").split()
-    pieces = [ordinal_tail(p.strip("'")) for w in words for p in ALIASES.get(w, w).split()]
-    is_num = [bool(NUMERAL.match(p)) or p in NUMBER_WORDS for p in pieces]
-    number_context = [is_num[i] or p in ORDINAL_WORDS for i, p in enumerate(pieces)]
-    out: list[str] = []
-    for i, piece in enumerate(pieces):
-        if not piece or is_num[i]:
-            continue
-        nxt = i + 1 < len(pieces) and number_context[i + 1]
-        # "a hundred and sixty-nine" is heard as "169": drop the "a"/"and" that only belong to the number.
-        if piece in ("a", "an") and nxt:
-            continue
-        if piece == "and" and nxt and i > 0 and is_num[i - 1]:
-            continue
-        out.append(piece)
-    return out
+    pieces = [p.strip("'") for w in words for p in ALIASES.get(w, w).split()]
+    return [p for p in canonical_dates(numbers([p for p in pieces if p])) if p]
+
+
+def number_values(tokens: list[str]) -> list[str]:
+    """The number and date values in normalised tokens, in order (1928, 25th, 200000, 1920s, ...)."""
+    return [t for t in tokens if any(c.isdigit() for c in t)]
+
+
+def is_number_text(text: str) -> bool:
+    """True if every word of text is a number (the endpoint check allows a number for the last word)."""
+    toks = norm(text)
+    return bool(toks) and all(DIGITS.match(t) for t in toks)
 
 
 ASR_MODEL = "faster-whisper small.en"
@@ -276,8 +491,8 @@ def main() -> int:
         heard = norm(" ".join(_word_start_text(item)[1] for item in words))
         last_word = _last_word_info(words)
         raw_script_tokens = re.findall(r"[A-Za-z0-9'-]+", " ".join(lines))
-        raw_last_is_num = bool(raw_script_tokens and not norm(raw_script_tokens[-1]))
-        if last_word and not norm(last_word["word"]) and raw_last_is_num:
+        raw_last_is_num = bool(raw_script_tokens and is_number_text(raw_script_tokens[-1]))
+        if last_word and is_number_text(last_word["word"]) and raw_last_is_num:
             expected_last_word = None
         else:
             expected_last_word = script_words[-1] if script_words else None
@@ -292,8 +507,12 @@ def main() -> int:
                 continue
             where = _word_start_text(words[min(b1, len(words) - 1)])[0] if words else 0
             a, b = "".join(script_words[a1:a2]), "".join(heard[b1:b2])
-            alike = op == "replace" and difflib.SequenceMatcher(None, a, b).ratio() >= 0.7
+            # J6246: a changed or missing number/date value is never "sounds alike" (1928 vs 1929,
+            # 25th vs 24th): the >= 0.7 spelling ratio only forgives words with the same values.
+            values_differ = number_values(script_words[a1:a2]) != number_values(heard[b1:b2])
+            alike = op == "replace" and not values_differ and difflib.SequenceMatcher(None, a, b).ratio() >= 0.7
             diffs.append({"at": f"{int(where // 60)}:{where % 60:05.2f}", "op": op, "sounds_alike": alike,
+                          "number_values_differ": values_differ,
                           "script": " ".join(script_words[max(a1 - 3, 0):a2 + 3]),
                           "heard": " ".join(heard[max(b1 - 3, 0):b2 + 3])})
         # A long transcription sometimes skips a stretch it heard fine. Before reporting a
@@ -316,6 +535,8 @@ def main() -> int:
             if d["sounds_alike"]:
                 res["warns"].append(msg + " — sounds alike (likely the transcriber); listen")
             else:
+                if d.get("number_values_differ"):
+                    msg += " — number/date value differs"
                 res["fails"].append(msg + " — listen, then regenerate that sentence alone if real")
         if ns.part in (None, 1):
             questions = [l for l in lines if "?" in l]

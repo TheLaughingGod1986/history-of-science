@@ -1,0 +1,114 @@
+{
+  "review_job": "J5747",
+  "reviewer": "gemini",
+  "checked_at_utc": "2026-12-14T14:32:00Z",
+  "prerequisites_before_create": {
+    "J5746_OWB_PR_1963_merged_at": "2026-12-13T09:22:09Z",
+    "J5746_OWB_PR_1963_merge_sha": "ad49f0a04f55868ddf013be3fcbb484557b12de0",
+    "J5748_HOS_PR_1078_merged_at": "2026-12-14T13:42:33Z",
+    "J5748_HOS_PR_1078_merge_sha": "9ce4076ea1579900ebbed472a9f3257257745f6f",
+    "J5747_preupload_at": "2026-12-14T13:55:14Z",
+    "J5747_attempt_at": "2026-12-14T13:55:27Z",
+    "J5747_pre_ids_at": "2026-12-14T13:55:41Z",
+    "J5747_pre_create_accounting_at": "2026-12-14T13:56:09Z",
+    "J5747_create_entitlement_at": "2026-12-14T13:56:10+00:00",
+    "J5747_create_settings_at": "2026-12-14T13:56:11+00:00",
+    "J5747_attribution_at": "2026-12-14T13:56:53Z",
+    "J5747_receipt_at": "2026-12-14T13:57:05Z",
+    "order_valid": true
+  },
+  "driver_audit": {
+    "accepted_driver_sha256": "9822355d569126256d01c4eaeb92f7f2c22f6c893e18830322aa49e3d8cc44ad",
+    "accepted_driver_matches_J5748": true,
+    "executed_driver_sha256": "076599653650338cc490e7786d3dba93a54227e335531bf32873125fedbc6f4b",
+    "ast_identical_persistence_and_guard_functions": [
+      "_sync_dir",
+      "_sync_fd",
+      "dry_run",
+      "durable_new_file",
+      "ensure_durable_dir",
+      "gated_create",
+      "now",
+      "patch_settle",
+      "persist_pre_create",
+      "recovery_check",
+      "setup_paths",
+      "sha",
+      "stage_prior",
+      "tag"
+    ],
+    "changed_functions_reviewed_and_approved": [
+      "load_rows",
+      "prompt_for",
+      "style_refs",
+      "submit"
+    ],
+    "imported_base_sha256": "aa1a51166be7b09e5a9a5034741a1e98438e755ba5375d28f1394fc07202d1ec",
+    "imported_base_matches_J5748": true
+  },
+  "brief_and_refs": {
+    "j5712_v03_prompt_sha256": "dbcfa72d9afdf7b1d22b76d4703e9802c0162d4e213059555c28e0c997e65a94",
+    "scene_and_inhaler_clauses_replaced": true,
+    "three_image_wrapper_rewritten": true,
+    "rendered_prompt_sha256": "dce03546097e0cd4f5d8c56187ad27711d7362285551eb31ccdd4c9d290300bd",
+    "style_refs_verified": [
+      {
+        "rel": "04_Generated-Clips/_style_refs/04_sunny_window_v01.jpg",
+        "sha256": "cdb8b421fa121454bb62d9b6dfc1c782c7c95b1634d80c856bb95555cfdc4b45",
+        "disk_match": true
+      },
+      {
+        "rel": "04_Generated-Clips/_style_refs/10_mint_jar_v01.jpg",
+        "sha256": "311fe7b886f391eaabe32aabc0be1b1989e483dd814237c7095e3a118d423720",
+        "disk_match": true
+      }
+    ],
+    "character_continuity_anchor_verified": {
+      "row_id": "P3:05a",
+      "sha256": "2e79dd519747e9f6679d82b2648226a455a66b3bc68c9af03d481b827670946f",
+      "disk_and_nas_match": true,
+      "preupload_creates": 0,
+      "preupload_gallery_id": "a80233d4-cd4a-469f-9021-5a62829e7382",
+      "preupload_id_in_pre_ids": true,
+      "armed_chips_visually_confirmed": 3
+    },
+    "l0018234_comparison_only_sha256": "0331f382afdcf30a3c03a7f0d0d24a31594e5b810f63eb627e6343920a5bb882",
+    "l0018234_disk_match": true,
+    "rejected_v01_preserved_sha256": "cc2161ec95b3687e407c5d179fc3179fba029d789ffda80ab04313a9ec4ac270",
+    "rejected_v01_used_as_input": false,
+    "archive_pixels_attached": false,
+    "paint_patch": false
+  },
+  "nas_and_attribution": {
+    "v02_nas_sha256": "50162dd6b97d67a3d0187291a2d09b061d82304fd1986b94eb738e282812048a",
+    "v02_local_scratch_sha256": "50162dd6b97d67a3d0187291a2d09b061d82304fd1986b94eb738e282812048a",
+    "v02_bytes": 692483,
+    "v02_size": [
+      1376,
+      768
+    ],
+    "v02_matches_receipt_and_tile_reencode": true,
+    "pre_create_gallery_ids": 54,
+    "post_create_gallery_ids": 55,
+    "new_media_ids": [
+      "07ffb9b5-3f1f-4fb2-9b48-0f664016568a"
+    ],
+    "new_id_absent_from_pre_ids": true,
+    "detail_prompt_exact": true,
+    "nas_other_pngs_checked_for_duplicates": 217,
+    "duplicates_found": 0
+  },
+  "accounting_and_privacy": {
+    "creates": 1,
+    "retries": 0,
+    "credits": 0,
+    "gbp": 0,
+    "balance_before": 9930,
+    "balance_after": 9930,
+    "pre_create_pending": false,
+    "pre_create_liability": 0,
+    "pre_create_active_reservations_count": 8,
+    "pr_1081_emails_found": 0,
+    "pr_1081_hosted_checks": "ALL_SUCCESS (no-desk-close, no-media, tests)"
+  }
+}

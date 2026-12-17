@@ -1,0 +1,155 @@
+diff --git dev/fd/11 jobs/reviews/J6158_S1_v06/active_generation.py
+index 00000000..25d71ab6 100644
+--- dev/fd/11
++++ jobs/reviews/J6158_S1_v06/active_generation.py
+@@ -1,4 +1,18 @@
+-"""J6207 v05 PROPOSED (offline, disabled; independent review and separate Chief decision required). J6201 v04 guard
++"""J6219 v06 PROPOSED (offline, disabled; different-family independent review and separate non-producer Chief decision
++required). v05 plus the J6213 FIX, as commissioned by J6214:
++  - BOTH scroll ancestors (.cdk-virtual-scrollable containing cdk-virtual-scroll-viewport) must exist; either missing
++    is virtualized, so unknown. Exactly one .virtual-scroll-container.
++  - recognised rows are validated, not trusted by class: a date-header must have no element content; a tile must be
++    exactly flow-grid-tile-container > flow-tile-container > flow-image-tile > img[data-media-id] (tile_unrecognised
++    otherwise, so never inactive); every tile must sit in a tile-row that is a direct gallery child.
++  - every VIDEO and every [data-media-id] outside a tile is orphan media, with or without an ID; video readiness is
++    checked document-wide.
++  - outside the gallery, elements whose tag, class or role names activity are unrecognised.
++INSPECTION_BOUNDARY (below) states what these selectors can and cannot see. They do NOT detect arbitrary unknown
++activity; that remains the job of a verified source in COVERAGE_SOURCES, which is still EMPTY, so every otherwise-idle
++check still STOPs unknown.
++
++Previous docstring: J6207 v05 PROPOSED (offline, disabled; independent review and separate Chief decision required). J6201 v04 guard
+ plus the J6203 FIX: whole-project coverage must be PROVED, video must be READY, unrecognised markup and partial views
+ STOP unknown. J6206 observed no authoritative whole-project activity/completeness source, so COVERAGE_SOURCES is empty
+ and every live check STOPs unknown (missing condition reported in evidence). A stable set of mounted IDs is never proof.
+@@ -44,37 +58,64 @@ PRICE_LINE_RE = re.compile(r'^Generating will use \d+ credits$')
+ STATE_JS = r"""()=>{
+ const out={container:!!document.querySelector('.virtual-scroll-container'),tiles:0,complete_ids:[],incomplete:0,
+  busy:[],failed:[],progressbars:0,aria_busy:0,url:location.href,
+- virtualized:true,all_media_pressed:false,orphan_media:0,unrecognised:[],video_unready:0};
++ virtualized:true,all_media_pressed:false,orphan_media:0,unrecognised:[],video_unready:0,tile_unrecognised:[]};
+ const busyRe=/(^|\s)(\d{1,3}\s?%|generating|queued|in progress|processing|pending|starting)(\s|$|\.|…)/i;
+ const failRe=/(failed|couldn.?t|could not|error|something went wrong|try again)/i;
+ const priceRe=/^Generating will use \d+ credits$/;
+-const vsc=document.querySelector('.virtual-scroll-container');
++const vscs=[...document.querySelectorAll('.virtual-scroll-container')];
++const vsc=vscs.length===1?vscs[0]:null;
++if(vscs.length>1) out.unrecognised.push('multiple.virtual-scroll-container:'+vscs.length);
+ const scr=vsc&&vsc.closest('.cdk-virtual-scrollable');
+ const vp=vsc&&vsc.closest('cdk-virtual-scroll-viewport');
+-// Fail closed: virtualized unless every scroll ancestor provably shows its whole content.
+-out.virtualized=!vsc||(!scr&&!vp)||[scr,vp].some(e=>e&&e.scrollHeight>e.clientHeight+1);
++// J6219: the verified hierarchy needs BOTH scroll ancestors (scrollable outside viewport); either missing fails closed.
++const hier=!!(vsc&&scr&&vp&&scr!==vp&&scr.contains(vp));
++out.virtualized=!hier||[scr,vp].some(e=>e.scrollHeight>e.clientHeight+1);
+ const am=[...document.querySelectorAll('button[aria-label="All media"]')];
+ out.all_media_pressed=am.length===1&&am[0].getAttribute('aria-pressed')==='true';
+ const tiles=[...document.querySelectorAll('flow-grid-tile-container')];
+ out.tiles=tiles.length;
+-for(const m of document.querySelectorAll('[data-media-id]')) if(!m.closest('flow-grid-tile-container')) out.orphan_media++;
++const inTile=e=>!!e.closest('flow-grid-tile-container');
++// J6219: every media element and every VIDEO (with or without an ID) outside a tile is orphan media.
++for(const m of document.querySelectorAll('[data-media-id],video')) if(!inTile(m)) out.orphan_media++;
++// J6219: a tile counts only as the direct child of a tile-row that is a direct child of the single gallery.
++for(const t of tiles){const row=t.parentElement;
++  if(!vsc||!row||row.parentElement!==vsc||!row.classList.contains('tile-row')||(t.parentElement&&t.parentElement.closest('flow-grid-tile-container')))
++    out.unrecognised.push('tile-outside-gallery-row')}
+ if(vsc){for(const row of vsc.children){
+   const ok=row.tagName==='DIV'&&row.classList.contains('virtual-item-container')&&
+-   (row.classList.contains('date-header')||row.classList.contains('tile-row'));
++   (row.classList.contains('date-header')!==row.classList.contains('tile-row'));
+   if(!ok){out.unrecognised.push(row.tagName.toLowerCase()+'.'+[...row.classList].join('.'));continue}
+-  if(row.classList.contains('tile-row')) for(const c of row.children)
++  // J6219: a date-header has no element content in the observed hierarchy; anything inside it is unrecognised.
++  if(row.classList.contains('date-header')){for(const c of row.querySelectorAll('*')) out.unrecognised.push('date-header>'+c.tagName.toLowerCase());continue}
++  for(const c of row.children)
+     if(c.tagName!=='FLOW-GRID-TILE-CONTAINER') out.unrecognised.push(c.tagName.toLowerCase());
+ }}
++// J6219: recognised row contents are validated, not trusted from the class. Only the J6206-observed shape
++// flow-grid-tile-container > flow-tile-container > flow-image-tile > img[data-media-id] (one each, nothing else) passes.
++for(const t of tiles){
++  const a=t.children, b=a.length===1&&a[0].tagName==='FLOW-TILE-CONTAINER'?a[0].children:null;
++  const c=b&&b.length===1&&b[0].tagName==='FLOW-IMAGE-TILE'?b[0].children:null;
++  const ok=c&&c.length===1&&c[0].tagName==='IMG'&&c[0].hasAttribute('data-media-id')&&c[0].children.length===0;
++  if(!ok) out.tile_unrecognised.push((t.getAttribute('aria-label')||'tile').slice(0,80));
++}
++// J6219: outside the gallery, any element whose tag/class/role names activity is unrecognised (bounded name
++// inspection only; it cannot detect arbitrary unknown activity, see INSPECTION_BOUNDARY).
++const actRe=/(pending|progress|generat|queue|loading|spinner|busy|in-?flight|processing)/i;
++for(const e of document.querySelectorAll('body *')){
++  if((vsc&&vsc.contains(e))||e.matches('[role=progressbar],progress,[aria-busy=true]')) continue;
++  const nm=e.tagName+' '+(typeof e.className==='string'?e.className:'')+' '+(e.getAttribute('role')||'');
++  if(actRe.test(nm)) out.unrecognised.push('outside-gallery:'+e.tagName.toLowerCase());
++}
+ const vidOk=v=>v.readyState>=2&&!v.error&&!!v.currentSrc&&isFinite(v.duration)&&v.duration>0;
+ for(const t of tiles){
+   const all=[...t.querySelectorAll('[data-media-id]')];
+   const media=all.filter(m=>(m.tagName==='IMG'&&m.complete&&m.naturalWidth>0)||(m.tagName==='VIDEO'&&vidOk(m)));
+-  for(const v of t.querySelectorAll('video')) if(!vidOk(v)) out.video_unready++;
+   if(media.length===1&&all.length===1) out.complete_ids.push(media[0].getAttribute('data-media-id')); else out.incomplete++;
+   const txt=[t.innerText||'',t.getAttribute('aria-label')||''].join(' ').trim();
+   if(t.querySelector('[role=progressbar],progress,[aria-busy=true]')||busyRe.test(txt)) out.busy.push(txt.slice(0,80));
+   if(failRe.test(txt)) out.failed.push(txt.slice(0,80));
+ }
++for(const v of document.querySelectorAll('video')) if(!vidOk(v)) out.video_unready++;
+ out.progressbars=document.querySelectorAll('[role=progressbar],progress').length;
+ out.aria_busy=document.querySelectorAll('[aria-busy=true]').length;
+ for(const s of document.querySelectorAll('[role=status],[aria-live]')){
+@@ -87,12 +128,22 @@ return out}"""
+ 
+ KEYS = {'container': bool, 'tiles': int, 'complete_ids': list, 'incomplete': int, 'busy': list, 'failed': list,
+         'progressbars': int, 'aria_busy': int, 'url': str,
+-        'virtualized': bool, 'all_media_pressed': bool, 'orphan_media': int, 'unrecognised': list, 'video_unready': int}
++        'virtualized': bool, 'all_media_pressed': bool, 'orphan_media': int, 'unrecognised': list, 'video_unready': int,
++        'tile_unrecognised': list}
+ 
+ # Recognised authoritative whole-project activity/completeness sources. EMPTY: J6206 (HOS PR #1177) found no DOM
+ # count/sentinel, no in-flight markup and only opaque positional batchexecute RPCs. Adding a source needs live
+ # read-only evidence of both idle AND in-flight states, independent review and a separate Chief decision.
+ COVERAGE_SOURCES = ()
++
++# J6219: explicit inspection boundary of STATE_JS. Nothing outside it is claimed.
++INSPECTION_BOUNDARY = (
++    'STATE_JS inspects: the single .virtual-scroll-container and its full subtree against the J6206-observed '
++    'row/tile allowlist; document-wide [data-media-id], VIDEO, IMG readiness inside tiles, [role=progressbar], '
++    'progress, [aria-busy=true], [role=status]/[aria-live] text, and tag/class/role names matching an activity word '
++    'outside the gallery. It cannot see unmounted virtual rows, shadow DOM, iframes, canvas, server-side or '
++    'queued work with no DOM, or activity markup with neutral names outside the gallery. Those are outside the '
++    'boundary and remain the responsibility of a separately verified COVERAGE_SOURCES entry (none exists).')
+ MISSING = ('verified whole-project activity/completeness proof: J6206 observed no authoritative source '
+            '(virtualized gallery 33 of 84 mounted, no count/sentinel, in-flight and VIDEO states NOT OBSERVED)')
+ 
+@@ -136,6 +187,7 @@ def classify(r):
+     if r['busy'] or r['progressbars'] or r['aria_busy']: return 'active'
+     if r['incomplete'] or r['video_unready'] or len(r['complete_ids']) != r['tiles']: return 'incomplete'
+     if len(set(r['complete_ids'])) != len(r['complete_ids']): return 'unknown'
++    if r['tile_unrecognised']: return 'unknown'
+     if r['failed']: return 'failed'
+     return 'inactive'
+ 
+diff --git a/dev/fd/11 b/jobs/reviews/J6158_S1_v06/test_active_generation.py
+index 00000000..a238041c 100644
+--- a/dev/fd/11
++++ b/jobs/reviews/J6158_S1_v06/test_active_generation.py
+@@ -42,7 +42,7 @@ def tearDownModule():
+ def read(**kw):
+     r = dict(container=True, tiles=3, complete_ids=['a', 'b', 'c'], incomplete=0, busy=[], failed=[],
+              progressbars=0, aria_busy=0, url=URL,
+-             virtualized=False, all_media_pressed=True, orphan_media=0, unrecognised=[], video_unready=0)
++             virtualized=False, all_media_pressed=True, orphan_media=0, unrecognised=[], video_unready=0, tile_unrecognised=[])
+     r.update(kw); return r
+ 
+ class Lock:
+diff --git a/dev/fd/11 b/jobs/reviews/J6158_S1_v06/test_coverage_v05.py
+index 00000000..e86846d3 100644
+--- a/dev/fd/11
++++ b/jobs/reviews/J6158_S1_v06/test_coverage_v05.py
+@@ -55,7 +55,7 @@ class FakePage:
+ def idle_read(**kw):
+     r = dict(container=True, tiles=2, complete_ids=['a', 'b'], incomplete=0, busy=[], failed=[], progressbars=0,
+              aria_busy=0, url=URL, virtualized=False, all_media_pressed=True, orphan_media=0, unrecognised=[],
+-             video_unready=0)
++             video_unready=0, tile_unrecognised=[])
+     r.update(kw); return r
+ 
+ 

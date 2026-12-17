@@ -1,0 +1,107 @@
+{
+  "file": "02_Video-Projects/137_Accidental-Inventions-That-Changed-The-World/02_Voiceover/J3739_shorts_v03/hos137_s02_scriptv03_t1_fallback.wav",
+  "part": null,
+  "fails": [],
+  "warns": [
+    "pace 112 wpm (< 145); expect a long film — see STUDIO_PLAYBOOK.md §4 speed"
+  ],
+  "duration_s": 18.25,
+  "duration": "0:18.25",
+  "mean_db": -21.7,
+  "peak_db": -4.2,
+  "pauses_over_1s": [],
+  "asr": "faster-whisper small.en",
+  "script_words": 29,
+  "heard_words": 29,
+  "wpm": 112,
+  "word_diffs": [],
+  "first_minute": {},
+  "endpoint": {
+    "sample_rate": 48000,
+    "channels": 2,
+    "frames": 876089,
+    "duration_s": 18.251854,
+    "frame_ms": 10,
+    "frame_stride": 1,
+    "last_10ms_rms_db": -42.23,
+    "max_last_100ms_rms_db": -22.11,
+    "last_frame_samples": [
+      0.006805,
+      0.006805
+    ],
+    "last_frame_dbfs": -43.34,
+    "last_200ms_10ms_db": [
+      -19.49,
+      -19.22,
+      -19.53,
+      -19.49,
+      -19.66,
+      -19.89,
+      -20.29,
+      -20.96,
+      -21.3,
+      -21.47,
+      -22.11,
+      -23.23,
+      -24.23,
+      -25.92,
+      -26.96,
+      -28.6,
+      -30.02,
+      -32.22,
+      -35.55,
+      -42.23
+    ],
+    "trailing_below_minus45_s": 0.0,
+    "path": "02_Video-Projects/137_Accidental-Inventions-That-Changed-The-World/02_Voiceover/J3739_shorts_v03/hos137_s02_scriptv03_t1_fallback.wav",
+    "format": "wav",
+    "completeness": {
+      "complete": true,
+      "format": "wav",
+      "reasons": [],
+      "details": {
+        "valid_riff": true,
+        "file_bytes": 3504434,
+        "declared_riff_bytes": 3504434,
+        "declared_data_bytes": 3504356,
+        "actual_data_bytes": 3504356,
+        "block_align": 4,
+        "nframes": 876089,
+        "byte_count_exact": true
+      }
+    },
+    "last_word": {
+      "word": "how",
+      "start_s": 17.68,
+      "end_s": 18.1,
+      "duration_s": 0.42
+    },
+    "gate": {
+      "verdict": "PASS",
+      "fails": [],
+      "warns": [],
+      "review_flag": false,
+      "checks": {
+        "file_complete": true,
+        "last_word_ok": true,
+        "no_high_level_chop": true
+      },
+      "thresholds": {
+        "review_db": -25.0,
+        "chop_fail_db": -18.0,
+        "min_word_duration_s": 0.06,
+        "retired_raw_decay_gate": "150 ms below -45 dB retired per J5705 Chief disposition"
+      },
+      "delivery_rule": {
+        "curve": "qsin",
+        "min_ms": 30,
+        "max_ms": 50,
+        "window_ms": 50,
+        "target_tail_dbfs": -50.0,
+        "requires_verified_complete_tail": true,
+        "source": "J2286 / J5705 Chief disposition"
+      }
+    }
+  },
+  "verdict": "PASS"
+}
