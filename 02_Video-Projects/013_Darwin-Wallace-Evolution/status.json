@@ -3,7 +3,7 @@
   "title": "Evolution: The Letter That Forced Darwin to Publish",
   "air": "2026-12-31",
   "ready_by": "2026-12-13",
-  "summary": "Slotted Thu 31 Dec 2026 18:00 London (early Ben watch target Tue 22 Dec; hard cutoff Mon 28 Dec). Script v02, facts, long VO hos_013_vo_v03a (512.48 s), Shorts scripts and Shorts VO locked. Picture done: 66/66 plates Chief KEEP (J6288 manifest, 17 Dec). Next: cut v01 (J6288) -> independent cut review (J6289) -> Ben watch; thumbnails still todo.",
+  "summary": "Slotted Thu 31 Dec 2026 18:00 London (early Ben watch target Tue 22 Dec; hard cutoff Mon 28 Dec). Script v02, facts, long VO hos_013_vo_v03a (512.48 s), Shorts scripts and Shorts VO locked. Picture done: 66/66 plates Chief KEEP (J6288 manifest, 17 Dec). Edit doing (cut v01/v02 polish); 3-arm long thumbnails A/B/C staged at 0 credits (J6304) and dispatched to 3-critic packaging panel.",
   "stages": {
     "topic": {
       "state": "done",
@@ -70,9 +70,20 @@
       "waiting": "J6288 assembling cut v01 from the J2652 v03f-r4 rough with all 66 KEEP windows; then J6289 independent review"
     },
     "thumbnails": {
-      "state": "todo",
+      "state": "doing",
       "due": "2026-12-20",
-      "waiting": "After final edit lock"
+      "owner": "Claude",
+      "since": "2026-12-17",
+      "underway": false,
+      "steps": [
+        1,
+        2
+      ],
+      "steps_unit": "milestones (3-arm set staged -> panel + Chief PASS)",
+      "left": "about 1 hour",
+      "eta": "2026-12-18",
+      "waiting": "3-critic independent packaging panel (hos-013-darwin-thumbs) and Chief PASS before Ben's watch",
+      "note": "J6304 (17 Dec 2026, gemini): 3-arm Test & Compare long set A (BREAK/THE SEAL?), B (SAME/FINCH?, spotless plate02), C (LOCKED/IN 1844) minted via Flow Nano Banana 2.1 at 0 Flow credits (£0 cash, 9980->9980), visually verified with thumb_preview (168x94), style_sheet (vs live 001-004), and provisional 8:35 badge checks; masters on NAS studio-live with SHA-256 manifest (08_Thumbnails/THUMBS_INDEX_v01.json). Dispatched to 3-critic packaging panel; not yet Chief-passed."
     },
     "ben_ok": {
       "state": "todo",

@@ -270,3 +270,17 @@ Chief and remaining free-art/source work. J2652 remains 2/3. No spend.
 Chief codex: **KEEP source 0.00–5.16 s only**, exact video hash and decision in `jobs/reviews/J5202/KEEP.json` and `CHIEF_DECISION.md`. J5201 evidence merged through PR #1024 (`4050c5e9`). Dense-frame decision under J5200; continuous playback remains Ben's finished-cut watch. No film-stage PASS or new generation permission.
 
 Validation output: `ALL CHECKS PASS` (`check_all.sh 02_Video-Projects/013_Darwin-Wallace-Evolution`). Take-8 reservation released after confirmed posted charge; no new spend.
+
+## 2026-12-17 — J6304 Long Thumbnails v01 (3-Arm Test & Compare Set Staged for Packaging Panel)
+
+- **Worker:** `gemini` (J6304, ref J6289) · **Spend:** £0 cash, **0 Flow credits** (`9980 -> 9980`, 4 guarded Flow Nano Banana 2.1 `16:9 x1 High` stills on CDP `:9222` attaching `001_how_did_we_discover_germs.jpg` + `hos-explorer-reference-v01.jpg`; Arm B `plate01` had faint desk paper squiggles and was cleanly reminted as `plate02` on a bare oak desk, never paint-patched).
+- **3-arm set (all masters & preview sheets stored on NAS `/Volumes/data/studio-live/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/08_Thumbnails/`, zero media in git, SHA-256 manifest in `08_Thumbnails/THUMBS_INDEX_v01.json`):**
+  - **Arm A:** `BREAK` (cream) / `THE SEAL?` (gold) — giant blank crimson wax-sealed overseas packet on Darwin's study desk (`hos_013_thumb_A_break_the_seal_v01.jpg`, sha256 `d35a468ea7bcdd9ceca7076218a5d06acf08474d0d8e903f2e2c32d9e656c84c`).
+  - **Arm B:** `SAME` (cream) / `FINCH?` (gold) — two giant contrasting dark Galápagos finches (nut-cracking beak with seed vs needle-thin beak & cactus flower) over spotless bare oak desk (`hos_013_thumb_B_same_finch_v01.jpg`, sha256 `de498ce51d747e34c9c20806963bdf9e0a6d30917129852357fa8417f3d03a60`).
+  - **Arm C:** `LOCKED` (gold) / `IN 1844` (cream, lining figures) — carved mahogany study drawer slightly ajar with heavy brass padlock/key and open notebook showing only a clean dark-ink branching tree sketch (`hos_013_thumb_C_locked_in_1844_v01.jpg`, sha256 `eda5b9753ffd93dfa753757d85028662e327cfd4236c65555a8c038f5d2fbb7b`).
+- **Verification sheets (all visually inspected):**
+  - `thumb_preview.py long` combined (`hos_013_thumbs_v01_preview_ABC.jpg`, sha256 `2ef2e373cf05f46a218f30e5947611cb0504822ef6c353e7ba6dfabc07e0b372`) + per-arm previews: PASS at `168×94` and `360×202`.
+  - `style_sheet.py long` combined (`hos_013_thumbs_v01_family_ABC.jpg`, sha256 `2b058026828d52e89cee90828462444b423224c2f783a66b309547513aaf68e9`) + per-arm sheets: PASS live HOS family match beside `001`–`004`.
+  - Provisional `8:35` duration-badge corner check (`hos_013_thumbs_v01_badge_835_168_ABC.jpg`, sha256 `8ca5673d5e80b2ed7d1425aebc34c1302b5425bcc06c5b47d09936b304edc353`): PASS all 3 corners clear over calm dark wood.
+  - Layout clearance: `clearOfHero=True`, `clearOfExplorer=True`, `clearOfBadge=True` on all 3 arms.
+- **Next:** 3-critic independent packaging panel (`hos-013-darwin-thumbs`) → Claude `DECISION.md` → Chief PASS → Ben watch. No YouTube upload or Studio change.
