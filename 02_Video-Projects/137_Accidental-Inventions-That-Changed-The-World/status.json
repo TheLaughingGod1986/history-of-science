@@ -51,13 +51,13 @@
       "note": "LOCKED v03 by Claude, independent Chief (J6183, 16 Dec 2026): 10_Shorts/SHORTS_SCRIPTS_v03.md (sha256 885e4b0658dbfd95...), from PR #1163 proposal with one S02 amendment (Spencer restored, April removed). S01 229 chars/54 syll, S02 219 chars/52 syll. v02 (62ff7c99...) kept as history. Ruling and VO commission: 02_Voiceover/CHIEF_SHORTS_V03_LOCK_J6183.md."
     },
     "shorts_vo": {
-      "state": "doing",
+      "state": "done",
       "due": "2026-12-08",
       "owner": "Claude",
-      "waiting": "Independent non-producer Chief (not Codex, Gemini, or Claude Code) Shorts VO PASS on J3739 v03 fallbacks and J6033 KEEP review",
-      "since": "2026-12-17T01:02",
+      "waiting": "",
+      "since": "2026-12-17T04:55",
       "underway": false,
-      "note": "J6033 Gemini native-audio review: KEEP both J3739 v03 take-1 fallbacks (S01 18.34s / 18.74s cut, sha 7e75c5ca...; S02 18.25s / 18.65s cut, sha d3151d85...; atempo=1.03, no pause cuts; repaired vo_check PASS; all v03 words clean, pauses & 0.4s loops natural; S01 'one hundred' onset 6.32s to 'resistance' end 8.29s -> overlay 6.32-8.59s, hold 2.27s PASS). Evidence: 02_Voiceover/J6033/REVIEW.md. Parked for independent Chief Shorts VO PASS."
+      "note": "VO PASS (Claude, independent Chief, J6033, 17 Dec 2026; 02_Voiceover/CHIEF_SHORTS_VO_PASS_J6033.md): S01 hos137_s01_scriptv03_t1_fallback.wav (7e75c5ca..., 18.34s / 18.74s cut), S02 hos137_s02_scriptv03_t1_fallback.wav (d3151d85..., 18.25s / 18.65s cut); atempo 1.03, no pause cuts; Gemini native-audio KEEP (J6033/REVIEW.md). S01 overlay 10kΩ → 1MΩ at 6.32-8.59s; S02 none."
     },
     "picture": {
       "state": "todo",
@@ -91,5 +91,5 @@
     }
   },
   "claims": [],
-  "next": "Independent non-producer Chief (not Codex, Gemini, or Claude Code) reviews J6033 KEEP (02_Voiceover/J6033/REVIEW.md) and decides HOS 137 Shorts VO PASS + S01 overlay (6.32-8.59s). Long J6027/J6032 conditions remain separate."
+  "next": "Picture: re-time PICTURE_PLAN_v01 to the passed long VO (J6027/J6032) and the two Shorts takes, price it, then build. Thumbnails render from THUMBNAIL_BRIEF_v01. Air Thu 21 Jan 2027."
 }
