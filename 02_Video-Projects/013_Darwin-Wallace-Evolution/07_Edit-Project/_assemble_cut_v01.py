@@ -710,7 +710,7 @@ def render_beat_video(
             "source_in": round(offset, 3),
             "source_out": round(offset + dur / (retime_factor or 1.0), 3),
             "upscale": upscale,
-            "framing": {"offset": 0.0},
+            "framing": {"offset": round(offset, 3)},
             "video": True,
         }
         inv_rec = {
