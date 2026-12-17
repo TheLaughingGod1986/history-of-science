@@ -1,0 +1,145 @@
+{
+  "film": "137",
+  "slug": "137_Accidental-Inventions-That-Changed-The-World",
+  "working_title": "Accidental Inventions: 5 Mistakes That Worked",
+  "air_date": "2027-01-21",
+  "ben_watch": "2027-01-18",
+  "version": "v02_vo_retimed",
+  "written": "2026-12-17",
+  "task": "J6232",
+  "supersedes": "PICTURE_PLAN_v01.json (kept)",
+  "status": "RETIMED_FOR_CHIEF_BUILD_SCOPE",
+  "generation_authorized": false,
+  "vo": {
+    "long": "J3739_v01 Parts 01-05 (J6027 KEEP, J6032 re-check)",
+    "shorts": "J3739_shorts_v03 t1 fallback (J6033 PASS)"
+  },
+  "cut_rule": "every cut on a measured inter-word gap (Scribe word times), long holds 4-6 s; v01 rows kept by id, new rows lettered, coverage cuts numbered .1/.2",
+  "flow_model_policy": {
+    "effective": "2026-12-05 (J3691 Google Flow retirement of Veo 3.1 Fast/Quality)",
+    "default": "Veo 3.1 - Lite (5 cr standard; 0 cr Lower Priority on Ultra 20x)",
+    "fragile_light_and_explorer": "Flow Omni 1.2 Flash (720p, 8s @ 3 cr/s = 24 cr, 0 cr 1080p upscale, silent/audio-stripped, --allow-omni; bounded first-use style UAT required)",
+    "code_and_archive": "0 cr (Python/ffmpeg house graphics & credited public-domain archive parallax)"
+  },
+  "per_part": [
+    {
+      "part": "01",
+      "rows": 26,
+      "flow_omni_1_2_flash": 14,
+      "flow_veo_3_1_lite": 12,
+      "code_graphic": 0,
+      "chapter_or_end_card": 0,
+      "flow_try1_standard": 312,
+      "flow_try1_lower_priority": 252,
+      "holds_outside_4_6s": [],
+      "vo_duration_s": 121.44,
+      "film_offset_s": 0.0
+    },
+    {
+      "part": "02",
+      "rows": 27,
+      "flow_omni_1_2_flash": 6,
+      "flow_veo_3_1_lite": 20,
+      "code_graphic": 0,
+      "chapter_or_end_card": 1,
+      "flow_try1_standard": 226,
+      "flow_try1_lower_priority": 126,
+      "holds_outside_4_6s": [],
+      "vo_duration_s": 129.68,
+      "film_offset_s": 122.94
+    },
+    {
+      "part": "03",
+      "rows": 21,
+      "flow_omni_1_2_flash": 7,
+      "flow_veo_3_1_lite": 13,
+      "code_graphic": 0,
+      "chapter_or_end_card": 1,
+      "flow_try1_standard": 197,
+      "flow_try1_lower_priority": 132,
+      "holds_outside_4_6s": [],
+      "vo_duration_s": 100.72,
+      "film_offset_s": 254.12
+    },
+    {
+      "part": "04",
+      "rows": 26,
+      "flow_omni_1_2_flash": 3,
+      "flow_veo_3_1_lite": 22,
+      "code_graphic": 0,
+      "chapter_or_end_card": 1,
+      "flow_try1_standard": 176,
+      "flow_try1_lower_priority": 66,
+      "holds_outside_4_6s": [],
+      "vo_duration_s": 124.0,
+      "film_offset_s": 356.34
+    },
+    {
+      "part": "05",
+      "rows": 27,
+      "flow_omni_1_2_flash": 2,
+      "flow_veo_3_1_lite": 23,
+      "code_graphic": 0,
+      "chapter_or_end_card": 2,
+      "flow_try1_standard": 157,
+      "flow_try1_lower_priority": 42,
+      "holds_outside_4_6s": [],
+      "vo_duration_s": 117.04,
+      "film_offset_s": 481.84
+    }
+  ],
+  "shorts": [
+    {
+      "short": "S01",
+      "rows": 5,
+      "flow_omni_1_2_flash": 2,
+      "flow_veo_3_1_lite": 2,
+      "code_graphic": 0,
+      "chapter_or_end_card": 0,
+      "flow_try1_standard": 46,
+      "flow_try1_lower_priority": 36,
+      "holds_outside_4_6s": [],
+      "take_s": 18.34
+    },
+    {
+      "short": "S02",
+      "rows": 5,
+      "flow_omni_1_2_flash": 0,
+      "flow_veo_3_1_lite": 4,
+      "code_graphic": 0,
+      "chapter_or_end_card": 0,
+      "flow_try1_standard": 20,
+      "flow_try1_lower_priority": 0,
+      "holds_outside_4_6s": [],
+      "take_s": 18.25
+    }
+  ],
+  "totals": {
+    "rows": 137,
+    "omni_1_2_flash": 34,
+    "veo_lite": 96,
+    "explorer": 4,
+    "flow_credits_try1_standard": 1134,
+    "flow_credits_try1_lower_priority_lite": 654,
+    "flow_credits_expected_2x_retake_buffer_lp": 1308,
+    "flow_credits_expected_2x_retake_buffer_standard": 2268
+  },
+  "flow_balance": {
+    "live_credits": 9980,
+    "read_at": "2026-12-17T05:12Z",
+    "read": "Flow account menu on the Mini's Flow browser (read-only)",
+    "resets": "2027-01-12 19:14 (Flow menu)",
+    "left_after_2x_lp": 8672,
+    "left_after_2x_standard": 7712
+  },
+  "problems": [],
+  "drift_over_2s": [
+    "P3:03 (+3.3 s)",
+    "P3:03d (+2.2 s)",
+    "P3:04a (+2.2 s)",
+    "P4:02b (+2.5 s)",
+    "P4:04d (+2.0 s)",
+    "P5:03c (+2.4 s)",
+    "P5:05a (+2.3 s)"
+  ]
+}
