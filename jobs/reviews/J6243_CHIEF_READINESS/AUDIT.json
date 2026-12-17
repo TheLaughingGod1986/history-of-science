@@ -1,0 +1,142 @@
+{
+  "film": "137",
+  "reviewed_pr": 1193,
+  "reviewed_head": "5bd8db02bb00fb65da49a827c41d92a28207211c",
+  "reviewer": "gemini",
+  "role": "elected_acting_chief",
+  "wav_hashes": [
+    {
+      "segment": "01",
+      "file": "hos137_part01_v01.wav",
+      "matches": true
+    },
+    {
+      "segment": "02",
+      "file": "hos137_part02_v01.wav",
+      "matches": true
+    },
+    {
+      "segment": "03",
+      "file": "hos137_part03_v01.wav",
+      "matches": true
+    },
+    {
+      "segment": "04",
+      "file": "hos137_part04_v01.wav",
+      "matches": true
+    },
+    {
+      "segment": "05",
+      "file": "hos137_part05_v01.wav",
+      "matches": true
+    },
+    {
+      "segment": "S01",
+      "file": "hos137_s01_scriptv03_t1_fallback.wav",
+      "matches": true
+    },
+    {
+      "segment": "S02",
+      "file": "hos137_s02_scriptv03_t1_fallback.wav",
+      "matches": true
+    }
+  ],
+  "word_hashes": [
+    {
+      "segment": "01",
+      "file": "stt_raw.json",
+      "matches": true
+    },
+    {
+      "segment": "02",
+      "file": "stt_raw.json",
+      "matches": true
+    },
+    {
+      "segment": "03",
+      "file": "stt_raw.json",
+      "matches": true
+    },
+    {
+      "segment": "04",
+      "file": "stt_raw.json",
+      "matches": true
+    },
+    {
+      "segment": "05",
+      "file": "stt_raw.json",
+      "matches": true
+    },
+    {
+      "segment": "S01",
+      "file": "hos137_s01_scriptv03_t1_fallback_words.json",
+      "matches": true
+    },
+    {
+      "segment": "S02",
+      "file": "hos137_s02_scriptv03_t1_fallback_words.json",
+      "matches": true
+    }
+  ],
+  "reference_hashes": [
+    {
+      "reference": "style_16x9",
+      "matches": true
+    },
+    {
+      "reference": "style_9x16",
+      "matches": true
+    },
+    {
+      "reference": "explorer",
+      "matches": true
+    }
+  ],
+  "total_rows": 139,
+  "distinct_prompts": 132,
+  "runtime_recalculated_s": 605.38,
+  "in_word_cuts": 0,
+  "bad_long_holds": 0,
+  "long_overlay_counts": {
+    "01": 21,
+    "02": 11,
+    "03": 9,
+    "04": 16,
+    "05": 17
+  },
+  "short_overlay_counts": {
+    "S01": 4,
+    "S02": 3
+  },
+  "total_overlay_count": 81,
+  "staged_multi_state_overlays": 15,
+  "independent_script_markers": 55,
+  "independent_script_marker_breakdown": {
+    "LABEL": 18,
+    "WHO": 13,
+    "WHEN": 10,
+    "DATA": 5,
+    "SCALE": 5,
+    "FACT": 4
+  },
+  "marker_mismatches": 0,
+  "overlaps": 0,
+  "static_holds_over_4s": 0,
+  "max_long_static_hold_s": 3.2,
+  "max_staged_state_static_hold_s": 1.5,
+  "max_short_static_hold_s": 4.0,
+  "label_word_violations": 0,
+  "explorer_collisions": 0,
+  "board_sync_mismatches": [],
+  "generation_authorized_anywhere": false,
+  "still_credits_confirmed": false,
+  "combined_credits_confirmed": false,
+  "fix_checks": {
+    "fix1_p1_pulse_blink_pause": true,
+    "fix2_p4_mouse_proof": true,
+    "fix3_markers_ww1_timelines_labels": true,
+    "fix4_shorts_title_animation_and_j6033_locks": true,
+    "fix5_derived_counts_unified_holds_honest_pricing": true
+  },
+  "verdict": "PASS_FOR_PLANNING_NO_GENERATION_AUTHORIZED"
+}
