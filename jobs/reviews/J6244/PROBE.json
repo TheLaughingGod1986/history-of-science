@@ -1,0 +1,131 @@
+{
+  "reviewed_head": "fe40a47fcfbc1b1399796d3405cb1319233294a2",
+  "cases": [
+    {
+      "case": "missing decimal digit",
+      "script": "pulsed for one point eight milliseconds",
+      "heard": "pulsed for one point milliseconds",
+      "script_tokens": [
+        "pulsed",
+        "for",
+        "point",
+        "milliseconds"
+      ],
+      "heard_tokens": [
+        "pulsed",
+        "for",
+        "point",
+        "milliseconds"
+      ],
+      "incorrectly_equal": true
+    },
+    {
+      "case": "missing percentage",
+      "script": "Ninety percent of testers",
+      "heard": "percent of testers",
+      "script_tokens": [
+        "percent",
+        "of",
+        "testers"
+      ],
+      "heard_tokens": [
+        "percent",
+        "of",
+        "testers"
+      ],
+      "incorrectly_equal": true
+    },
+    {
+      "case": "missing currency amount",
+      "script": "two hundred thousand dollars in debt",
+      "heard": "dollars in debt",
+      "script_tokens": [
+        "dollars",
+        "in",
+        "debt"
+      ],
+      "heard_tokens": [
+        "dollars",
+        "in",
+        "debt"
+      ],
+      "incorrectly_equal": true
+    },
+    {
+      "case": "wrong day 3/23",
+      "script": "On the third of September, Fleming returned",
+      "heard": "On 23 September, Fleming returned",
+      "script_tokens": [
+        "on",
+        "the",
+        "third",
+        "of",
+        "september",
+        "fleming",
+        "returned"
+      ],
+      "heard_tokens": [
+        "on",
+        "the",
+        "third",
+        "of",
+        "september",
+        "fleming",
+        "returned"
+      ],
+      "incorrectly_equal": true
+    },
+    {
+      "case": "wrong day 25/5",
+      "script": "On Saturday the twenty-fifth of May, Florey injected",
+      "heard": "On Saturday 5 May, Florey injected",
+      "script_tokens": [
+        "on",
+        "saturday",
+        "the",
+        "fifth",
+        "of",
+        "may",
+        "florey",
+        "injected"
+      ],
+      "heard_tokens": [
+        "on",
+        "saturday",
+        "the",
+        "fifth",
+        "of",
+        "may",
+        "florey",
+        "injected"
+      ],
+      "incorrectly_equal": true
+    },
+    {
+      "case": "modal may mistaken for month",
+      "script": "We may first inspect the flask",
+      "heard": "We first of May inspect the flask",
+      "script_tokens": [
+        "we",
+        "the",
+        "first",
+        "of",
+        "may",
+        "inspect",
+        "the",
+        "flask"
+      ],
+      "heard_tokens": [
+        "we",
+        "the",
+        "first",
+        "of",
+        "may",
+        "inspect",
+        "the",
+        "flask"
+      ],
+      "incorrectly_equal": true
+    }
+  ]
+}
