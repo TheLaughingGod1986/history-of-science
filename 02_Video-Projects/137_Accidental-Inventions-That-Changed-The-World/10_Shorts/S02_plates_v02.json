@@ -1,0 +1,140 @@
+{
+  "short": "S02",
+  "film": "137_Accidental-Inventions-That-Changed-The-World",
+  "version": "v02_vo_retimed",
+  "script": "10_Shorts/SHORTS_SCRIPTS_v03.md",
+  "script_sha256": "885e4b0658dbfd95a70c13f97033838b591585576f6bca86a0930ad793b1306d",
+  "vo_file": "02_Voiceover/J3739_shorts_v03/hos137_s02_scriptv03_t1_fallback.wav (NAS studio-live, J6033 PASS)",
+  "vo_words_file": "02_Voiceover/J3739_shorts_v03/hos137_s02_scriptv03_t1_fallback_words.json",
+  "vo_words_sha256": "cfaf919d070384004f67427e67e39409bca50086a338432b5a979ae3e56f9e0d",
+  "take_s": 18.25,
+  "total_cut_s": 18.65,
+  "generation_authorized": false,
+  "summary": {
+    "rows": 5,
+    "flow_omni_1_2_flash": 0,
+    "flow_veo_3_1_lite": 4,
+    "code_graphic": 0,
+    "chapter_or_end_card": 0,
+    "flow_try1_standard": 20,
+    "flow_try1_lower_priority": 0,
+    "holds_outside_4_6s": []
+  },
+  "plates": [
+    {
+      "id": "S02:R1",
+      "board_row": "S02:R1",
+      "row_origin": "new_v02",
+      "source_kind": "flow_veo_3_1_lite",
+      "explorer": false,
+      "vo_in_s": 0.0,
+      "vo_out_s": 3.16,
+      "hold_s": 3.16,
+      "anchor_s": 0.0,
+      "anchor_words": "One failed glue",
+      "spoken": "One failed glue invented Post-it Notes.",
+      "shot_description": "FRAME 0 (9:16 full bleed): sunlit bench, a canary-yellow paper square peels smoothly off an open book page and re-sticks to the next page, tiny microspheres glinting along its edge; visible change by 1.0 s",
+      "prompt": "Premium 3D cartoon in HOS warm period palette. FRAME 0 (9:16 full bleed): sunlit bench, a canary-yellow paper square peels smoothly off an open book page and re-sticks to the next page, tiny microspheres glinting along its edge; visible change by 1.0 s Stable warm light, zero flicker. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Explorer. No Orbit.",
+      "teach_overlays": {
+        "caption_f0": [
+          "Microscopic glue spheres PEEL CLEAN"
+        ]
+      },
+      "clip_seconds": 8,
+      "flow_credits_try1_standard": 5,
+      "flow_credits_try1_lower_priority": 0,
+      "generation_authorized": false,
+      "aspect": "9:16"
+    },
+    {
+      "id": "S02:R2",
+      "board_row": "S02:R2",
+      "row_origin": "new_v02",
+      "source_kind": "flow_veo_3_1_lite",
+      "explorer": false,
+      "vo_in_s": 3.16,
+      "vo_out_s": 8.38,
+      "hold_s": 5.22,
+      "anchor_s": 3.16,
+      "anchor_words": "Spencer Silver's",
+      "spoken": "Spencer Silver's microscopic spheres peeled cleanly away.",
+      "shot_description": "9:16 macro: glassy elastic microspheres spring apart from paper fibres without ripping them",
+      "prompt": "Premium 3D cartoon in HOS warm period palette. 9:16 macro: glassy elastic microspheres spring apart from paper fibres without ripping them Stable warm light, zero flicker. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Explorer. No Orbit.",
+      "teach_overlays": {},
+      "clip_seconds": 8,
+      "flow_credits_try1_standard": 5,
+      "flow_credits_try1_lower_priority": 0,
+      "generation_authorized": false,
+      "aspect": "9:16"
+    },
+    {
+      "id": "S02:R3",
+      "board_row": "S02:R3",
+      "row_origin": "new_v02",
+      "source_kind": "flow_veo_3_1_lite",
+      "explorer": false,
+      "vo_in_s": 8.38,
+      "vo_out_s": 13.38,
+      "hold_s": 5.0,
+      "anchor_s": 8.38,
+      "anchor_words": "In seventy-four",
+      "spoken": "In seventy-four, Art Fry put the glue on choir bookmarks.",
+      "shot_description": "9:16: 1974 choir loft, Art Fry presses a coated paper bookmark into a hymnal and it holds",
+      "prompt": "Premium 3D cartoon in HOS warm period palette. 9:16: 1974 choir loft, Art Fry presses a coated paper bookmark into a hymnal and it holds Stable warm light, zero flicker. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Explorer. No Orbit.",
+      "teach_overlays": {
+        "title_banner": [
+          "9.0–14.0 s long title"
+        ]
+      },
+      "clip_seconds": 8,
+      "flow_credits_try1_standard": 5,
+      "flow_credits_try1_lower_priority": 0,
+      "generation_authorized": false,
+      "aspect": "9:16"
+    },
+    {
+      "id": "S02:R4",
+      "board_row": "S02:R4",
+      "row_origin": "new_v02",
+      "source_kind": "flow_veo_3_1_lite",
+      "explorer": false,
+      "vo_in_s": 13.38,
+      "vo_out_s": 18.25,
+      "hold_s": 4.87,
+      "anchor_s": 13.38,
+      "anchor_words": "In 1980",
+      "spoken": "In 1980, the Notes launched nationwide, showing how",
+      "shot_description": "9:16: 1980 launch, a shop shelf stacked with canary-yellow note pads as a hand lifts one off (replaces v02 Boise offices, J6183); last 0.3 s match-cuts back to Frame 0",
+      "prompt": "Premium 3D cartoon in HOS warm period palette. 9:16: 1980 launch, a shop shelf stacked with canary-yellow note pads as a hand lifts one off (replaces v02 Boise offices, J6183); last 0.3 s match-cuts back to Frame 0 Stable warm light, zero flicker. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Explorer. No Orbit.",
+      "teach_overlays": {
+        "r7": [
+          "14.0 s → runtime − 0.3 s"
+        ]
+      },
+      "clip_seconds": 8,
+      "flow_credits_try1_standard": 5,
+      "flow_credits_try1_lower_priority": 0,
+      "generation_authorized": false,
+      "aspect": "9:16"
+    },
+    {
+      "id": "S02:LOOP",
+      "board_row": "S02:R1",
+      "row_origin": "new_v02",
+      "source_kind": "reuse_frame0",
+      "explorer": false,
+      "vo_in_s": 18.25,
+      "vo_out_s": 18.65,
+      "hold_s": 0.4,
+      "spoken": "",
+      "shot_description": "0.4 s loop breath: tail of the Frame 0 plate, ≤0.3 s crossfade into frame 0 (no new mint)",
+      "prompt": null,
+      "teach_overlays": {},
+      "clip_seconds": 0,
+      "flow_credits_try1_standard": 0,
+      "flow_credits_try1_lower_priority": 0,
+      "generation_authorized": false,
+      "aspect": "9:16"
+    }
+  ]
+}

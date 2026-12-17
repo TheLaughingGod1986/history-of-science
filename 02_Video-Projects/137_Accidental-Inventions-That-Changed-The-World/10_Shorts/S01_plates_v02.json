@@ -1,0 +1,144 @@
+{
+  "short": "S01",
+  "film": "137_Accidental-Inventions-That-Changed-The-World",
+  "version": "v02_vo_retimed",
+  "script": "10_Shorts/SHORTS_SCRIPTS_v03.md",
+  "script_sha256": "885e4b0658dbfd95a70c13f97033838b591585576f6bca86a0930ad793b1306d",
+  "vo_file": "02_Voiceover/J3739_shorts_v03/hos137_s01_scriptv03_t1_fallback.wav (NAS studio-live, J6033 PASS)",
+  "vo_words_file": "02_Voiceover/J3739_shorts_v03/hos137_s01_scriptv03_t1_fallback_words.json",
+  "vo_words_sha256": "bedf8fca56db5cb7ae5c64a20d453794425c23b1eaa8ae756d27e7293eb6ec7a",
+  "take_s": 18.34,
+  "total_cut_s": 18.74,
+  "generation_authorized": false,
+  "summary": {
+    "rows": 5,
+    "flow_omni_1_2_flash": 2,
+    "flow_veo_3_1_lite": 2,
+    "code_graphic": 0,
+    "chapter_or_end_card": 0,
+    "flow_try1_standard": 46,
+    "flow_try1_lower_priority": 36,
+    "holds_outside_4_6s": []
+  },
+  "plates": [
+    {
+      "id": "S01:R1",
+      "board_row": "S01:R1",
+      "row_origin": "new_v02",
+      "source_kind": "flow_omni_1_2_flash",
+      "explorer": false,
+      "vo_in_s": 0.0,
+      "vo_out_s": 4.46,
+      "hold_s": 4.46,
+      "anchor_s": 0.0,
+      "anchor_words": "One wrong resistor",
+      "spoken": "One wrong resistor sparked modern battery pacemakers.",
+      "shot_description": "FRAME 0 (9:16 full bleed): close-up 1956 workbench, an engineer's fingers push one oversized colour-banded resistor into a warm brass-and-bakelite transistor circuit as a crisp golden heartbeat pulse spikes on a small period oscilloscope behind it; visible pulse by 1.0 s",
+      "prompt": "Premium 3D cartoon in HOS warm period palette. FRAME 0 (9:16 full bleed): close-up 1956 workbench, an engineer's fingers push one oversized colour-banded resistor into a warm brass-and-bakelite transistor circuit as a crisp golden heartbeat pulse spikes on a small period oscilloscope behind it; visible pulse by 1.0 s Stable warm light, zero flicker. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Explorer. No Orbit.",
+      "teach_overlays": {
+        "caption_f0": [
+          "One wrong resistor was 100× TOO BIG"
+        ]
+      },
+      "clip_seconds": 6,
+      "flow_credits_try1_standard": 18,
+      "flow_credits_try1_lower_priority": 18,
+      "generation_authorized": false,
+      "aspect": "9:16"
+    },
+    {
+      "id": "S01:R2",
+      "board_row": "S01:R2",
+      "row_origin": "new_v02",
+      "source_kind": "flow_veo_3_1_lite",
+      "explorer": false,
+      "vo_in_s": 4.46,
+      "vo_out_s": 8.46,
+      "hold_s": 4.0,
+      "anchor_s": 4.46,
+      "anchor_words": "Greatbatch grabbed",
+      "spoken": "Greatbatch grabbed 100 times the resistance.",
+      "shot_description": "9:16: Greatbatch's hand picks the oversized 1 MΩ resistor out of a wooden parts box",
+      "prompt": "Premium 3D cartoon in HOS warm period palette. 9:16: Greatbatch's hand picks the oversized 1 MΩ resistor out of a wooden parts box Stable warm light, zero flicker. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Explorer. No Orbit.",
+      "teach_overlays": {
+        "overlay": [
+          "10kΩ → 1MΩ at 6.32–8.59 s (J6033, hand-inked, 16:9 centre band)"
+        ]
+      },
+      "clip_seconds": 8,
+      "flow_credits_try1_standard": 5,
+      "flow_credits_try1_lower_priority": 0,
+      "generation_authorized": false,
+      "aspect": "9:16"
+    },
+    {
+      "id": "S01:R3",
+      "board_row": "S01:R3",
+      "row_origin": "new_v02",
+      "source_kind": "flow_omni_1_2_flash",
+      "explorer": false,
+      "vo_in_s": 8.46,
+      "vo_out_s": 13.56,
+      "hold_s": 5.11,
+      "anchor_s": 8.46,
+      "anchor_words": "His circuit pulsed",
+      "spoken": "His circuit pulsed, then paused one second like a heartbeat.",
+      "shot_description": "9:16: the golden oscilloscope trace pulses, pauses a full second and beats again beside the wired circuit",
+      "prompt": "Premium 3D cartoon in HOS warm period palette. 9:16: the golden oscilloscope trace pulses, pauses a full second and beats again beside the wired circuit Stable warm light, zero flicker. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Explorer. No Orbit.",
+      "teach_overlays": {
+        "title_banner": [
+          "9.0–14.0 s long title"
+        ]
+      },
+      "clip_seconds": 6,
+      "flow_credits_try1_standard": 18,
+      "flow_credits_try1_lower_priority": 18,
+      "generation_authorized": false,
+      "aspect": "9:16"
+    },
+    {
+      "id": "S01:R4",
+      "board_row": "S01:R4",
+      "row_origin": "new_v02",
+      "source_kind": "flow_veo_3_1_lite",
+      "explorer": false,
+      "vo_in_s": 13.56,
+      "vo_out_s": 18.34,
+      "hold_s": 4.78,
+      "anchor_s": 13.56,
+      "anchor_words": "In 1960",
+      "spoken": "In 1960, it was implanted, proving once again how",
+      "shot_description": "9:16: 1960 operating theatre, a gloved palm holds the compact sealed pacemaker; last 0.3 s match-cuts back to the Frame 0 plate",
+      "prompt": "Premium 3D cartoon in HOS warm period palette. 9:16: 1960 operating theatre, a gloved palm holds the compact sealed pacemaker; last 0.3 s match-cuts back to the Frame 0 plate Stable warm light, zero flicker. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Explorer. No Orbit.",
+      "teach_overlays": {
+        "r7": [
+          "14.0 s → runtime − 0.3 s"
+        ]
+      },
+      "clip_seconds": 8,
+      "flow_credits_try1_standard": 5,
+      "flow_credits_try1_lower_priority": 0,
+      "generation_authorized": false,
+      "aspect": "9:16"
+    },
+    {
+      "id": "S01:LOOP",
+      "board_row": "S01:R1",
+      "row_origin": "new_v02",
+      "source_kind": "reuse_frame0",
+      "explorer": false,
+      "vo_in_s": 18.34,
+      "vo_out_s": 18.74,
+      "hold_s": 0.4,
+      "spoken": "",
+      "shot_description": "0.4 s loop breath: tail of the Frame 0 plate, ≤0.3 s crossfade into frame 0 (no new mint)",
+      "prompt": null,
+      "teach_overlays": {},
+      "clip_seconds": 0,
+      "flow_credits_try1_standard": 0,
+      "flow_credits_try1_lower_priority": 0,
+      "generation_authorized": false,
+      "aspect": "9:16"
+    }
+  ]
+}
