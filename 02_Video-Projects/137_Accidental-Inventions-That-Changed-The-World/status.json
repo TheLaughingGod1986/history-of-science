@@ -74,18 +74,18 @@
     "thumbnails": {
       "state": "doing",
       "due": "2027-01-13",
-      "owner": "Codex",
+      "owner": "codex",
       "since": "2026-12-17T05:27",
       "underway": false,
       "steps": [
         3,
         4
       ],
-      "steps_unit": "3-arm long thumbnails built (A v02 + B v01 + C v01), awaiting packaging panel & Chief pick",
-      "left": "independent packaging panel & Chief pick",
+      "steps_unit": "long thumbnail selection recorded; corrected third arm pending",
+      "left": "correct third arm, independent review and final package checks",
       "eta": "2026-12-18",
-      "waiting": "independent packaging panel decision & Chief pick on J6233 / HOS PR #1188",
-      "note": "J6234 (gemini worker, 17 Dec 2026, Chief FIX on J6233): replaced A hook with CRACKED (cream) / GLASS (gold) on approved Plate A art (A v02 sha256 0c0158e4b37a4987...), preserved A v01 (46d53310...) and provisionally preferred B v01 WRONG / RESISTOR (2bc9326b...) untouched, and built third T&C arm C v01 100x / TOO BIG (3bcf6273...) from newly minted 0-cr Flow Nano Banana 2.1 plate02 (exact 4-band Brown-Black-Green-Gold 1 MOhm resistor + compact amber epoxy pacemaker + golden heartbeat spike; 0 Flow credits, 9980->9980, £0 cash; plate01 preserved as provenance). Verified all visual claims against locked FACT_NOTES_v02.md, 168x94 thumb_preview, style_sheet family vs live 001-004, and 8:30 badge clearance; all 19 NAS SHA-256 hashes verified. Packaging panel dispatched; J6233 held for Chief pick after panel (no upload/test/PASS)."
+      "waiting": "J6258: correct C after J6257 Chief ruling; B v01 launch/default and A v02 test B selected; no whole-stage PASS",
+      "note": "J6234 (gemini worker, 17 Dec 2026, Chief FIX on J6233): replaced A hook with CRACKED (cream) / GLASS (gold) on approved Plate A art (A v02 sha256 0c0158e4b37a4987...), preserved A v01 (46d53310...) and provisionally preferred B v01 WRONG / RESISTOR (2bc9326b...) untouched, and built third T&C arm C v01 100x / TOO BIG (3bcf6273...) from newly minted 0-cr Flow Nano Banana 2.1 plate02 (exact 4-band Brown-Black-Green-Gold 1 MOhm resistor + compact amber epoxy pacemaker + golden heartbeat spike; 0 Flow credits, 9980->9980, £0 cash; plate01 preserved as provenance). Verified all visual claims against locked FACT_NOTES_v02.md, 168x94 thumb_preview, style_sheet family vs live 001-004, and 8:30 badge clearance; all 19 NAS SHA-256 hashes verified. Packaging panel dispatched; J6233 held for Chief pick after panel (no upload/test/PASS). J6257 Chief ruling (Codex, 17 Dec): B v01 KEEP for launch, A v02 KEEP as test B; C v01 FIX (unnamed hook, physical-size ambiguity, merged hero at phone size). J6258 owns zero-spend third-arm correction. PICK_J6257.md records the ruling; three compliant variants still required."
     },
     "ben_ok": {
       "state": "todo",
