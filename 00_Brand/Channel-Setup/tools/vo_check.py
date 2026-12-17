@@ -370,6 +370,11 @@ def norm(text: str) -> list[str]:
     return [p for p in canonical_dates(numbers([p for p in pieces if p])) if p]
 
 
+def number_values(tokens: list[str]) -> list[str]:
+    """The number and date values in normalised tokens, in order (1928, 25th, 200000, 1920s, ...)."""
+    return [t for t in tokens if any(c.isdigit() for c in t)]
+
+
 def is_number_text(text: str) -> bool:
     """True if every word of text is a number (the endpoint check allows a number for the last word)."""
     toks = norm(text)
@@ -502,8 +507,12 @@ def main() -> int:
                 continue
             where = _word_start_text(words[min(b1, len(words) - 1)])[0] if words else 0
             a, b = "".join(script_words[a1:a2]), "".join(heard[b1:b2])
-            alike = op == "replace" and difflib.SequenceMatcher(None, a, b).ratio() >= 0.7
+            # J6246: a changed or missing number/date value is never "sounds alike" (1928 vs 1929,
+            # 25th vs 24th): the >= 0.7 spelling ratio only forgives words with the same values.
+            values_differ = number_values(script_words[a1:a2]) != number_values(heard[b1:b2])
+            alike = op == "replace" and not values_differ and difflib.SequenceMatcher(None, a, b).ratio() >= 0.7
             diffs.append({"at": f"{int(where // 60)}:{where % 60:05.2f}", "op": op, "sounds_alike": alike,
+                          "number_values_differ": values_differ,
                           "script": " ".join(script_words[max(a1 - 3, 0):a2 + 3]),
                           "heard": " ".join(heard[max(b1 - 3, 0):b2 + 3])})
         # A long transcription sometimes skips a stretch it heard fine. Before reporting a
@@ -526,6 +535,8 @@ def main() -> int:
             if d["sounds_alike"]:
                 res["warns"].append(msg + " — sounds alike (likely the transcriber); listen")
             else:
+                if d.get("number_values_differ"):
+                    msg += " — number/date value differs"
                 res["fails"].append(msg + " — listen, then regenerate that sentence alone if real")
         if ns.part in (None, 1):
             questions = [l for l in lines if "?" in l]

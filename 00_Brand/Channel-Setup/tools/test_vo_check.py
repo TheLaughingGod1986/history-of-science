@@ -187,5 +187,70 @@ class ScriptLines(unittest.TestCase):
         self.assertEqual(vo_check.script_lines(Path(f.name), 1), ["First line."])
 
 
+class Verdict(unittest.TestCase):
+    """J6246: the real main() verdict and exit code, with ASR and media measurements mocked (no audio)."""
+
+    def verdict(self, script: str, heard: str):
+        import contextlib, io, json
+        from unittest.mock import patch
+        words = [(i * .2, i * .2 + .15, w) for i, w in enumerate(heard.split())]
+        out = io.StringIO()
+        with patch.object(sys, "argv", ["vo_check", "fixture.wav", "--script", "fixture.md", "--part", "2", "--json"]), \
+                patch.object(vo_check, "probe_duration", return_value=3), \
+                patch.object(vo_check, "loudness", return_value=(-23, -3)), \
+                patch.object(vo_check, "silences", return_value=[]), \
+                patch.object(vo_check, "script_lines", return_value=[script]), \
+                patch.object(vo_check, "transcribe", return_value=words), \
+                patch.object(vo_check, "recheck_window", return_value=None), \
+                patch.object(vo_check.vo_endpoint, "measure_audio_endpoint", return_value={}), \
+                patch.object(vo_check.vo_endpoint, "evaluate_endpoint_gate", return_value={"fails": [], "warns": []}), \
+                contextlib.redirect_stdout(out):
+            code = vo_check.main()
+        res = json.loads(out.getvalue())
+        return code, res
+
+    def fails(self, script: str, heard: str):
+        code, res = self.verdict(script, heard)
+        self.assertEqual((code, res["verdict"]), (1, "FAIL"), res)
+        self.assertFalse(any("sounds alike" in w and "replace" in w for w in res["warns"]), res)
+        return res
+
+    def passes(self, script: str, heard: str):
+        code, res = self.verdict(script, heard)
+        self.assertEqual((code, res["verdict"]), (0, "PASS"), res)
+        self.assertEqual(res["fails"], [], res)
+        return res
+
+    def test_wrong_year_fails(self):
+        res = self.fails("In nineteen twenty-eight he returned", "In 1929 he returned")
+        self.assertTrue(any("number/date value differs" in f for f in res["fails"]), res)
+
+    def test_wrong_day_fails(self):
+        self.fails("On the twenty-fifth of May he returned", "On the twenty-fourth of May he returned")
+        self.fails("On May 25 he returned", "On May 24 he returned")
+
+    def test_wrong_amount_fails(self):
+        self.fails("two hundred thousand dollars in debt", "two hundred dollars in debt")
+        self.fails("it cost three hundred pounds then", "it cost two hundred pounds then")
+        self.fails("one point eight milliseconds elapsed", "one point nine milliseconds elapsed")
+
+    def test_missing_number_word_fails(self):
+        self.fails("one point eight milliseconds elapsed", "one point milliseconds elapsed")
+        self.fails("In nineteen twenty-eight he returned", "In he returned")
+
+    def test_correct_equivalent_forms_pass(self):
+        self.passes("In nineteen twenty-eight he returned", "In 1928 he returned")
+        self.passes("On the twenty-fifth of May he returned", "On May 25 he returned")
+        self.passes("two hundred thousand dollars in debt", "$200,000 in debt")
+        self.passes("one point eight milliseconds elapsed", "1.8 milliseconds elapsed")
+
+    def test_spelling_alias_still_sounds_alike(self):
+        # thresholds unchanged: a non-number near-miss stays a warning, not a fail
+        code, res = self.verdict("a garden at Marly near Paris", "a garden at Marley near Paris")
+        self.assertEqual(code, 0, res)
+        self.assertTrue(any("sounds alike" in w for w in res["warns"]), res)
+        self.passes("of the same colour they both moved", "of the same color they both moved")
+
+
 if __name__ == "__main__":
     unittest.main()
