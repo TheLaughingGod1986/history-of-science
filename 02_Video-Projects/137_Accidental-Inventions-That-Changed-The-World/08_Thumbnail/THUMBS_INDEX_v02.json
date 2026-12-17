@@ -1,0 +1,323 @@
+{
+  "job": "J6234",
+  "parentJob": "J6233",
+  "film": "137",
+  "slug": "137_Accidental-Inventions-That-Changed-The-World",
+  "maker": "gemini",
+  "spend": "\u00a30 cash. Flow Nano Banana 2.1 stills, 0 credits total (J6233 plates A/B: 9980->9980; J6234 plate C plate01+plate02: 9980->9980).",
+  "titleNotRepeated": [
+    "Accidental Inventions: 5 Mistakes That Worked",
+    "5 Accidental Inventions That Changed the World"
+  ],
+  "nasMasterDir": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/137_Accidental-Inventions-That-Changed-The-World/08_Thumbnail",
+  "durationBadgeBox1280x720": [
+    1060,
+    610,
+    1264,
+    704
+  ],
+  "sourceVerification": {
+    "sourceFile": "01_Script/FACT_NOTES_v02.md",
+    "scriptFile": "01_Script/accidental_inventions_script_master_v02.md",
+    "A_v02": "Spiderweb-cracked glass flask intact without shattering (Row 13, 1903 Edouard Benedictus collodion-lined flask, US1098342A / EN & FR Wiki); clear-haloed Petri dish with blue-green Penicillium mould (Row 16, 3 Sept 1928 Alexander Fleming, NobelPrize.org); blank canary-yellow repositionable note at wastebasket rim (Rows 21-23, Silver/Fry 3M Post-it, US3691140A / NIHF / 3M). Hook CRACKED / GLASS names the hero object (\u00a72.B) and repeats zero title words (\u00a72.5).",
+    "B_v01": "Oversized ceramic resistor with exact 4-band Brown-Black-Green-Gold colour code (1-0 x 10^5 = 1 MOhm +/-5%, matching Row 2 PMC3232561: Wilson Greatbatch grabbed a 1 MOhm resistor instead of 10 kOhm in 1956, 100x too large) on a vintage brass transistor board beside a green CRT oscilloscope showing a crisp golden heartbeat spike (Row 3, 1.8 ms pulse / 1 s interval). Zero AI text. Hook WRONG / RESISTOR names the hero object (\u00a72.B) and repeats zero title words (\u00a72.5).",
+    "C_v01": "Oversized ceramic resistor with exact 4-band Brown-Black-Green-Gold colour code (1 MOhm +/-5%, 100x larger than 10 kOhm, Row 2 PMC3232561; plate02 reminted so no extra left gold ring appears) beside a compact translucent amber epoxy-potted vintage implantable pacemaker prototype disc with cylindrical mercury cells and transistor wiring (Rows 5 & 7, May 1958 & June 1960 Chardack-Greatbatch 2-cubic-inch epoxy-sealed mercury-battery unit, PMC3232561 & US3057356A, script line 25) and golden heartbeat spike on vintage green CRT oscilloscope (Row 3). Zero AI text. Hook 100x / TOO BIG cites the exact 100x resistor ratio and repeats zero title words (\u00a72.5)."
+  },
+  "A": {
+    "version": "v02",
+    "role": "Test & Compare A \u2014 Cracked Safety-Glass Flask Hook (revised from v01 NEARLY / TRASHED)",
+    "file": "hos_137_thumb_A_cracked_glass_v02.jpg",
+    "nasPath": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/137_Accidental-Inventions-That-Changed-The-World/08_Thumbnail/Selected/hos_137_thumb_A_cracked_glass_v02.jpg",
+    "words": "CRACKED / GLASS",
+    "cream": "CRACKED",
+    "gold": "GLASS",
+    "sha256": "0c0158e4b37a4987b5256c7550fb157cf64e833773bff7160b1969adad0ac546",
+    "bytes": 254150,
+    "plate": "hos_137_thumb_A_nearly_trashed_plate01.jpg",
+    "plateSha256": "770b48e3c1e2d75043d266e0a618fa9c5b9123eb3dbbaf02f025e482a41f3e2b",
+    "createEvidence": "hos_137_thumb_A_nearly_trashed_plate01.create.json",
+    "createEvidenceSha256": "2e3cc1daafe1f635c7af47d8243ea1f7ae4898182d78bbf14a6e9cdfcdb52193",
+    "meta": {
+      "letteringBox": [
+        67,
+        60,
+        509,
+        264
+      ],
+      "ornaments": {
+        "topScrollBox": [
+          118,
+          36,
+          458,
+          56
+        ],
+        "bottomScrollBox": [
+          149,
+          267,
+          427,
+          285
+        ]
+      },
+      "heroBox": [
+        548,
+        42,
+        1215,
+        720
+      ],
+      "explorerBox": [
+        106,
+        332,
+        356,
+        720
+      ],
+      "explorerHeightPx": 388,
+      "explorerHeightFrac": 0.539,
+      "placedWords": [
+        {
+          "word": "CRACKED",
+          "kind": "cream",
+          "size": 96,
+          "box": [
+            67,
+            60,
+            509,
+            147
+          ]
+        },
+        {
+          "word": "GLASS",
+          "kind": "gold",
+          "size": 122,
+          "box": [
+            80,
+            153,
+            496,
+            264
+          ]
+        }
+      ],
+      "clearOfHero": true,
+      "clearOfExplorer": true,
+      "clearOfBadge": true
+    },
+    "previews": {
+      "thumb_preview": {
+        "file": "hos_137_thumb_A_cracked_glass_v02_preview.jpg",
+        "sha256": "e70cbf41887b5915a4008387d0fb9a972b608fd316bd7c8bf97a01b4c0e98190"
+      },
+      "style_sheet": {
+        "file": "hos_137_thumb_A_cracked_glass_v02_style.jpg",
+        "sha256": "be0d0b5ec97b414657269af702a15979c218bd26685ba3b5065ccff219335d56"
+      }
+    }
+  },
+  "B": {
+    "version": "v01 (preserved untouched from J6233; provisionally preferred by Chief)",
+    "role": "Test & Compare B \u2014 Pacemaker Resistor Hook",
+    "file": "hos_137_thumb_B_wrong_resistor_v01.jpg",
+    "nasPath": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/137_Accidental-Inventions-That-Changed-The-World/08_Thumbnail/Selected/hos_137_thumb_B_wrong_resistor_v01.jpg",
+    "words": "WRONG / RESISTOR",
+    "gold": "WRONG",
+    "cream": "RESISTOR",
+    "sha256": "2bc9326ba3078cb97e19d88bb532966cf886c951f3fe8bf3228da653fea0cb82",
+    "bytes": 203610,
+    "plate": "hos_137_thumb_B_wrong_resistor_plate01.jpg",
+    "plateSha256": "a299ecd2fdd177d44469e2130203262ca49c2275f98bcb005184caf7d916faee",
+    "createEvidence": "hos_137_thumb_B_wrong_resistor_plate01.create.json",
+    "createEvidenceSha256": "4cf379ad604286c5232508e0da6e98e6b76731e447ccfe49ede60cc5fb1a2477",
+    "meta": {
+      "letteringBox": [
+        60,
+        64,
+        504,
+        252
+      ],
+      "ornaments": {
+        "topScrollBox": [
+          112,
+          40,
+          452,
+          60
+        ],
+        "bottomScrollBox": [
+          143,
+          255,
+          421,
+          273
+        ]
+      },
+      "heroBox": [
+        524,
+        18,
+        1270,
+        618
+      ],
+      "explorerBox": [
+        134,
+        336,
+        446,
+        720
+      ],
+      "explorerHeightPx": 384,
+      "explorerHeightFrac": 0.533,
+      "placedWords": [
+        {
+          "word": "WRONG",
+          "kind": "gold",
+          "size": 108,
+          "box": [
+            60,
+            64,
+            504,
+            161
+          ]
+        },
+        {
+          "word": "RESISTOR",
+          "kind": "cream",
+          "size": 94,
+          "box": [
+            63,
+            167,
+            501,
+            252
+          ]
+        }
+      ],
+      "clearOfHero": true,
+      "clearOfExplorer": true,
+      "clearOfBadge": true
+    },
+    "previews": {
+      "thumb_preview": {
+        "file": "hos_137_thumb_B_wrong_resistor_v01_preview.jpg",
+        "sha256": "4ebd1e72fb59319175c747850a011349e163b419d0351d96e5f1147153147d58"
+      },
+      "style_sheet": {
+        "file": "hos_137_thumb_B_wrong_resistor_v01_style.jpg",
+        "sha256": "10a678bd6dad7a39180124939f3a2c2e00174bb01f2c76bf24e4802dd101a357"
+      }
+    }
+  },
+  "C": {
+    "version": "v01 (third T&C arm per \u00a72.9, built from plate02)",
+    "role": "Test & Compare C \u2014 100\u00d7 Resistor vs Compact Epoxy Pacemaker",
+    "file": "hos_137_thumb_C_100x_too_big_v01.jpg",
+    "nasPath": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/137_Accidental-Inventions-That-Changed-The-World/08_Thumbnail/Selected/hos_137_thumb_C_100x_too_big_v01.jpg",
+    "words": "100\u00d7 / TOO BIG",
+    "gold": "100\u00d7",
+    "cream": "TOO BIG",
+    "sha256": "3bcf6273ecd5515e134be00cc6993da3da0b183169f74d7f12119adb25dd1229",
+    "bytes": 215836,
+    "plate": "hos_137_thumb_C_100x_too_big_plate02.jpg",
+    "plateSha256": "3a2f069c696f774c7fe66bd88ccb91b4fed8fb1a8bd4e3e6e7d163237c23d210",
+    "createEvidence": "hos_137_thumb_C_100x_too_big_plate02.create.json",
+    "createEvidenceSha256": "87b372958aee2b6b71c0a03acd4c7198f5f8ef8ac18a4ef6a180e36e62601219",
+    "meta": {
+      "letteringBox": [
+        94,
+        52,
+        486,
+        245
+      ],
+      "ornaments": {
+        "topScrollBox": [
+          120,
+          28,
+          460,
+          48
+        ],
+        "bottomScrollBox": [
+          151,
+          248,
+          429,
+          266
+        ]
+      },
+      "heroBox": [
+        560,
+        0,
+        1270,
+        625
+      ],
+      "explorerBox": [
+        68,
+        338,
+        388,
+        720
+      ],
+      "explorerHeightPx": 382,
+      "explorerHeightFrac": 0.531,
+      "placedWords": [
+        {
+          "word": "100\u00d7",
+          "kind": "gold",
+          "size": 136,
+          "box": [
+            124,
+            52,
+            456,
+            152
+          ]
+        },
+        {
+          "word": "TOO BIG",
+          "kind": "cream",
+          "size": 96,
+          "box": [
+            94,
+            158,
+            486,
+            245
+          ]
+        }
+      ],
+      "clearOfHero": true,
+      "clearOfExplorer": true,
+      "clearOfBadge": true
+    },
+    "previews": {
+      "thumb_preview": {
+        "file": "hos_137_thumb_C_100x_too_big_v01_preview.jpg",
+        "sha256": "f72981c725c2fd017cdec1754ae813adcf74eb4d78bc3ba23b847b26278474e0"
+      },
+      "style_sheet": {
+        "file": "hos_137_thumb_C_100x_too_big_v01_style.jpg",
+        "sha256": "013be7bdd126d154808d60844696acf7f470e5dac836dce2666075bb2ff86727"
+      }
+    }
+  },
+  "combinedSheets": {
+    "preview_ABC": {
+      "file": "hos_137_thumbs_v02_preview_ABC.jpg",
+      "nasPath": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/137_Accidental-Inventions-That-Changed-The-World/08_Thumbnail/Selected/hos_137_thumbs_v02_preview_ABC.jpg",
+      "sha256": "4f527d94553c11829946ab5e12352e77d37b99b130d87cf5ab42fc74eb18ae51"
+    },
+    "family_vs_live_ABC": {
+      "file": "hos_137_thumbs_v02_family_ABC.jpg",
+      "nasPath": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/137_Accidental-Inventions-That-Changed-The-World/08_Thumbnail/Selected/hos_137_thumbs_v02_family_ABC.jpg",
+      "sha256": "16973f44909efd9d0680d73659e71a5281aebe770b49d540c62e58a157f00328"
+    },
+    "badge_168_check_ABC": {
+      "file": "hos_137_thumbs_v02_badge_168_ABC.jpg",
+      "nasPath": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/137_Accidental-Inventions-That-Changed-The-World/08_Thumbnail/Selected/hos_137_thumbs_v02_badge_168_ABC.jpg",
+      "sha256": "caf4dc3ab1eb650d7fec22254d99e0af4ca0d7b2e3083381f16c7ebd90112e46"
+    }
+  },
+  "preservedOriginals": {
+    "A_v01_nearly_trashed": {
+      "file": "hos_137_thumb_A_nearly_trashed_v01.jpg",
+      "nasPath": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/137_Accidental-Inventions-That-Changed-The-World/08_Thumbnail/Selected/hos_137_thumb_A_nearly_trashed_v01.jpg",
+      "sha256": "46d533102872497c040e01ab35466b7107b694a475a63959e59ddff60ee893e9"
+    },
+    "C_plate01_rejected_extra_left_gold_band": {
+      "file": "hos_137_thumb_C_100x_too_big_plate01.jpg",
+      "sha256": "6f58cf7547187f331884c64e3c55935b4292db1a0b0ede14932e2a7e84b44783",
+      "createEvidence": "hos_137_thumb_C_100x_too_big_plate01.create.json",
+      "createEvidenceSha256": "2399ae6b9b54516463ee2b88a8a78bfd28b5f5733ff2e8cc7602fb46d8d63fd5"
+    }
+  },
+  "upload": false,
+  "studio": false,
+  "status": "Staged revised 3-arm A v02 / B v01 / C v01 set for independent packaging panel & Chief pick (0 Flow credits, \u00a30 cash). Originals preserved; masters on NAS with sha256."
+}

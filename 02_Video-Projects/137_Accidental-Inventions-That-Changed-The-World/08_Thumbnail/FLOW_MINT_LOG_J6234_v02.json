@@ -1,0 +1,52 @@
+{
+  "film": "137",
+  "job": "J6234",
+  "engine": "Flow Image Nano Banana 2.1 16:9 x1 High via the open Flow tab",
+  "price": "0 credits",
+  "styleRefs": [
+    "00_Brand/Channel-Setup/style/long/001_how_did_we_discover_germs.jpg",
+    "01_Character/05_Generation-References/hos-explorer-reference-v01.jpg"
+  ],
+  "plates": {
+    "C": {
+      "hook": "100\u00d7 TOO BIG",
+      "png": "hos_137_thumb_C_100x_too_big_plate01.png",
+      "jpg": "hos_137_thumb_C_100x_too_big_plate01.jpg",
+      "createEvidence": "hos_137_thumb_C_100x_too_big_plate01.create.json",
+      "sha256_png": "9de1cc9b8af1979e74a7819986282d49098788f8d37f0d7f869983ce57f51090",
+      "sha256_jpg": "6f58cf7547187f331884c64e3c55935b4292db1a0b0ede14932e2a7e84b44783",
+      "sha256_create_evidence": "2399ae6b9b54516463ee2b88a8a78bfd28b5f5733ff2e8cc7602fb46d8d63fd5",
+      "size": [
+        1280,
+        720
+      ],
+      "creditsBefore": 9980,
+      "creditsAfter": 9980,
+      "creditsUsed": 0,
+      "elapsedSeconds": 57.8,
+      "mintedAt": "2026-12-17T05:24Z"
+    },
+    "C_plate02": {
+      "hook": "100\u00d7 TOO BIG",
+      "png": "hos_137_thumb_C_100x_too_big_plate02.png",
+      "jpg": "hos_137_thumb_C_100x_too_big_plate02.jpg",
+      "createEvidence": "hos_137_thumb_C_100x_too_big_plate02.create.json",
+      "sha256_png": "ca8e318495d4500d8ed7264ae7f14e820a5a43951aca866abea3f06a5aade40c",
+      "sha256_jpg": "3a2f069c696f774c7fe66bd88ccb91b4fed8fb1a8bd4e3e6e7d163237c23d210",
+      "sha256_create_evidence": "87b372958aee2b6b71c0a03acd4c7198f5f8ef8ac18a4ef6a180e36e62601219",
+      "size": [
+        1280,
+        720
+      ],
+      "creditsBefore": 9980,
+      "creditsAfter": 9980,
+      "creditsUsed": 0,
+      "elapsedSeconds": 41.4,
+      "mintedAt": "2026-12-17T05:25Z"
+    }
+  },
+  "creditsStart": 9980,
+  "liability": 0,
+  "creditsEnd": 9980,
+  "totalCreditsUsed": 0
+}
