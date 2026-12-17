@@ -1,0 +1,118 @@
+{
+  "file": "02_Video-Projects/137_Accidental-Inventions-That-Changed-The-World/02_Voiceover/J3739_shorts_v03/hos137_s02_scriptv03_t1.mp3",
+  "part": null,
+  "fails": [],
+  "warns": [
+    "pace 109 wpm (< 145); expect a long film — see STUDIO_PLAYBOOK.md §4 speed"
+  ],
+  "duration_s": 18.8,
+  "duration": "0:18.80",
+  "mean_db": -22.2,
+  "peak_db": -4.7,
+  "pauses_over_1s": [],
+  "asr": "faster-whisper small.en",
+  "script_words": 29,
+  "heard_words": 29,
+  "wpm": 109,
+  "word_diffs": [],
+  "first_minute": {},
+  "endpoint": {
+    "sample_rate": 48000,
+    "channels": 2,
+    "frames": 902400,
+    "duration_s": 18.8,
+    "frame_ms": 10,
+    "frame_stride": 1,
+    "last_10ms_rms_db": -46.76,
+    "max_last_100ms_rms_db": -23.75,
+    "last_frame_samples": [
+      0.010834,
+      0.010834
+    ],
+    "last_frame_dbfs": -39.3,
+    "last_200ms_10ms_db": [
+      -19.85,
+      -19.91,
+      -19.89,
+      -20.27,
+      -20.57,
+      -20.87,
+      -21.48,
+      -21.81,
+      -22.11,
+      -22.76,
+      -23.75,
+      -24.92,
+      -26.43,
+      -27.3,
+      -28.85,
+      -30.59,
+      -33.05,
+      -36.26,
+      -42.17,
+      -46.76
+    ],
+    "trailing_below_minus45_s": 0.01,
+    "path": "02_Video-Projects/137_Accidental-Inventions-That-Changed-The-World/02_Voiceover/J3739_shorts_v03/hos137_s02_scriptv03_t1.mp3",
+    "format": "mp3",
+    "completeness": {
+      "complete": true,
+      "format": "mp3",
+      "reasons": [],
+      "details": {
+        "file_bytes": 301868,
+        "id3_bytes": 44,
+        "id3v1_bytes": 0,
+        "id3_tsse": "Lavf63.1.101",
+        "total_mpeg_frames": 786,
+        "audio_mpeg_frames": 785,
+        "frame_count_matches_info": true,
+        "trailing_unparsed_bytes": 0,
+        "info_header": {
+          "tag": "Info",
+          "flags_hex": "0xf",
+          "nframes": 785,
+          "nbytes": 301824,
+          "encoder": "Lavc63.1.",
+          "delay_samples": 576,
+          "padding_samples": 1344,
+          "byte_count_exact": true,
+          "decoded_samples_expected": 902400
+        }
+      }
+    },
+    "last_word": {
+      "word": "how",
+      "start_s": 18.22,
+      "end_s": 18.64,
+      "duration_s": 0.42
+    },
+    "gate": {
+      "verdict": "PASS",
+      "fails": [],
+      "warns": [],
+      "review_flag": false,
+      "checks": {
+        "file_complete": true,
+        "last_word_ok": true,
+        "no_high_level_chop": true
+      },
+      "thresholds": {
+        "review_db": -25.0,
+        "chop_fail_db": -18.0,
+        "min_word_duration_s": 0.06,
+        "retired_raw_decay_gate": "150 ms below -45 dB retired per J5705 Chief disposition"
+      },
+      "delivery_rule": {
+        "curve": "qsin",
+        "min_ms": 30,
+        "max_ms": 50,
+        "window_ms": 50,
+        "target_tail_dbfs": -50.0,
+        "requires_verified_complete_tail": true,
+        "source": "J2286 / J5705 Chief disposition"
+      }
+    }
+  },
+  "verdict": "PASS"
+}

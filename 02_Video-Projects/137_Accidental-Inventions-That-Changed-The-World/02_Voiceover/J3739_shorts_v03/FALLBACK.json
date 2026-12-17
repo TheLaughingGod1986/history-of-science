@@ -1,0 +1,24 @@
+[
+  {
+    "source": "hos137_s01_scriptv03_t1.wav",
+    "output": "hos137_s01_scriptv03_t1_fallback.wav",
+    "atempo": 1.03,
+    "pause_cuts": [],
+    "reason": "Total cut exceeded 19 seconds. Tempo alone suffices; all pauses preserved.",
+    "duration_s": 18.337688,
+    "total_cut_s": 18.737688,
+    "sha256": "7e75c5cab8007101594f22bf5af7269572bcbf87b97071e50271b779a5a9ddd5",
+    "length_gate": "PASS"
+  },
+  {
+    "source": "hos137_s02_scriptv03_t1.wav",
+    "output": "hos137_s02_scriptv03_t1_fallback.wav",
+    "atempo": 1.03,
+    "pause_cuts": [],
+    "reason": "Total cut exceeded 19 seconds. Tempo alone suffices; all pauses preserved.",
+    "duration_s": 18.251854,
+    "total_cut_s": 18.651854,
+    "sha256": "d3151d85d408dd197c0e43187058735b48b5e0bad6c5a8798c09c125e747af5f",
+    "length_gate": "PASS"
+  }
+]
