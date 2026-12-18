@@ -1,0 +1,27 @@
+{
+ "_sync_dir": true,
+ "_sync_fd": true,
+ "dry_run": false,
+ "durable_new_file": true,
+ "ensure_durable_dir": true,
+ "gated_create": true,
+ "load_rows": false,
+ "now": true,
+ "patch_settle": true,
+ "persist_pre_create": true,
+ "prompt_for": false,
+ "recovery_check": true,
+ "setup_paths": true,
+ "sha": true,
+ "stage_prior": true,
+ "style_refs": false,
+ "submit": false,
+ "tag": true,
+ "changed_functions": [
+  "style_refs",
+  "prompt_for",
+  "load_rows",
+  "submit",
+  "dry_run"
+ ]
+}
