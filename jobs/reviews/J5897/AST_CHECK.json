@@ -1,0 +1,18 @@
+{
+ "_sync_fd": true,
+ "_sync_dir": true,
+ "ensure_durable_dir": true,
+ "durable_new_file": true,
+ "persist_pre_create": true,
+ "gated_create": true,
+ "recovery_check": true,
+ "patch_settle": true,
+ "stage_prior": true,
+ "changed_functions": [
+  "submit",
+  "dry_run",
+  "load_rows",
+  "style_refs",
+  "prompt_for"
+ ]
+}
