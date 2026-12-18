@@ -1,0 +1,73 @@
+{
+  "film": "013_Darwin-Wallace-Evolution",
+  "bed": "hos_013_score_v01_synth.wav",
+  "nas_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/05_Music/hos_013_score_v01_synth.wav",
+  "sha256": "86b984605b58397840dce6e2809e60adff8d2c6f434394fb965df4f4713a7f3b",
+  "prompt": "Original full-runtime instrumental chamber score for HOS 013 Evolution: The Letter That Forced Darwin to Publish. Warm C-minor and Eb-major (A4=440) low-harmonic string pads with a delicate period harpsichord/lute explain pulse. Parts 1, 2 and 5 awe and maritime wonder at 64 BPM; Parts 3, 4 and 6 measured mechanism and letter-urgency explain pulse at 70 BPM, with three-second crossfades at every chapter card and a calm resolved close. Leave clear space for British narration.\nPace: 62-72 BPM.\nNOT any earlier HOS or Orbit bed, hos_009_score_v04_synth, hos_009_score_joined_v01, hos_009_score_joined_v02, hos_009_score_joined_v03, hos_009_teach_v01, hos_009_wonder_v01, hos_009_wonder_v02, lightning008_score_bed_v01, lightning008_score_bed_v02, vaccine_score_bed_v01, trees006_score_bed_v01, jupiter-music.mp3, static drone, cosmic space shimmer, pop drums, EDM, vocals, lyrics, horror strings, heroic brass or comedy stings.",
+  "duration_s": 515.0,
+  "bpm_measured": 41.4,
+  "integrated_lufs": -36.5,
+  "vo_integrated_lufs": -19.5,
+  "speech_diff_under_vo_db": {
+    "mean": 16.25,
+    "min": 11.5,
+    "breaches_under_10lu": 0
+  },
+  "source": "Original deterministic NumPy synthesis, J6288, \u00a30, 0 credits",
+  "parts": [
+    {
+      "part": 1,
+      "title": "The Locked Drawer",
+      "start": 0.0,
+      "end": 75.12,
+      "mood": "awe",
+      "bpm": 64,
+      "bars": 4
+    },
+    {
+      "part": 2,
+      "title": "The Birds He Forgot to Label",
+      "start": 75.12,
+      "end": 170.92,
+      "mood": "awe",
+      "bpm": 64,
+      "bars": 4
+    },
+    {
+      "part": 3,
+      "title": "Twenty Years in Secret",
+      "start": 170.92,
+      "end": 273.52,
+      "mood": "explain",
+      "bpm": 70,
+      "bars": 2
+    },
+    {
+      "part": 4,
+      "title": "The Letter from Ternate",
+      "start": 273.52,
+      "end": 363.16,
+      "mood": "explain",
+      "bpm": 70,
+      "bars": 2
+    },
+    {
+      "part": 5,
+      "title": "Two Papers, One Afternoon",
+      "start": 363.16,
+      "end": 447.66,
+      "mood": "awe",
+      "bpm": 64,
+      "bars": 4
+    },
+    {
+      "part": 6,
+      "title": "What Survival of the Fittest Means",
+      "start": 447.66,
+      "end": 515.0,
+      "mood": "explain",
+      "bpm": 70,
+      "bars": 2
+    }
+  ]
+}
