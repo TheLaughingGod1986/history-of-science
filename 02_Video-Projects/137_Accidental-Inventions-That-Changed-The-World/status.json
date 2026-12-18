@@ -75,18 +75,18 @@
     "thumbnails": {
       "state": "doing",
       "due": "2027-01-13",
-      "owner": "claudecode",
-      "since": "2026-12-18T12:08",
+      "owner": "gemini",
+      "since": "2026-12-18T12:55",
       "underway": false,
       "steps": [
         3,
         4
       ],
-      "steps_unit": "long thumbnail selection recorded; C v03 built, independent review pending",
-      "left": "independent non-maker review of C v03, then non-maker Chief acceptance",
-      "eta": "2026-12-18",
-      "waiting": "J6361: C v03 SAVED BY / MOULD awaiting independent non-maker review + Chief acceptance; B v01 launch/default and A v02 test B per J6257/J6262; no whole-stage PASS",
-      "note": "J6234 (gemini worker, 17 Dec 2026, Chief FIX on J6233): replaced A hook with CRACKED (cream) / GLASS (gold) on approved Plate A art (A v02 sha256 0c0158e4b37a4987...), preserved A v01 (46d53310...) and provisionally preferred B v01 WRONG / RESISTOR (2bc9326b...) untouched, and built third T&C arm C v01 100x / TOO BIG (3bcf6273...) from newly minted 0-cr Flow Nano Banana 2.1 plate02 (exact 4-band Brown-Black-Green-Gold 1 MOhm resistor + compact amber epoxy pacemaker + golden heartbeat spike; 0 Flow credits, 9980->9980, £0 cash; plate01 preserved as provenance). Verified all visual claims against locked FACT_NOTES_v02.md, 168x94 thumb_preview, style_sheet family vs live 001-004, and 8:30 badge clearance; all 19 NAS SHA-256 hashes verified. Packaging panel dispatched; J6233 held for Chief pick after panel (no upload/test/PASS). J6257 Chief ruling (Codex, 17 Dec): B v01 KEEP for launch, A v02 KEEP as test B; C v01 FIX (unnamed hook, physical-size ambiguity, merged hero at phone size). J6258 owns zero-spend third-arm correction. PICK_J6257.md records the ruling; three compliant variants still required. J6361 (claudecode worker, 18 Dec 2026, after J6262 Chief FIX on C v02): built third T&C arm C v03 SAVED BY (cream) / MOULD (gold) cec6a9b595023cdc... on a new 0-credit Flow Nano Banana 2.1 Petri-dish plate05 (Fleming 1928 dish, blue-green Penicillium, clear halo, golden colonies; Explorer and dish fully in frame; badge corner clear; 0 Flow credits 9980->9980, £0). plate03/04 rejected for clipping (§2.7). THUMBS_INDEX_v03.json; all 52 prior NAS files hash-verified unchanged. Awaiting independent non-maker review; not approved for use."
+      "steps_unit": "all 3 long T&C thumbnails Chief-PASSed; Shorts covers & final-cut badge check pending",
+      "left": "Shorts custom covers and final-cut duration badge re-check after edit lock",
+      "eta": "2027-01-13",
+      "waiting": "All 3 long T&C arms Chief-PASSed (B v01 launch, A v02 test B, C v03 SAVED BY / MOULD test C per J6257/J6362); waiting on final edit/Shorts for final-cut badge check and Shorts covers",
+      "note": "J6234 (gemini worker, 17 Dec 2026, Chief FIX on J6233): replaced A hook with CRACKED (cream) / GLASS (gold) on approved Plate A art (A v02 sha256 0c0158e4b37a4987...), preserved A v01 (46d53310...) and provisionally preferred B v01 WRONG / RESISTOR (2bc9326b...) untouched, and built third T&C arm C v01 100x / TOO BIG (3bcf6273...) from newly minted 0-cr Flow Nano Banana 2.1 plate02 (exact 4-band Brown-Black-Green-Gold 1 MOhm resistor + compact amber epoxy pacemaker + golden heartbeat spike; 0 Flow credits, 9980->9980, £0 cash; plate01 preserved as provenance). Verified all visual claims against locked FACT_NOTES_v02.md, 168x94 thumb_preview, style_sheet family vs live 001-004, and 8:30 badge clearance; all 19 NAS SHA-256 hashes verified. Packaging panel dispatched; J6233 held for Chief pick after panel (no upload/test/PASS). J6257 Chief ruling (Codex, 17 Dec): B v01 KEEP for launch, A v02 KEEP as test B; C v01 FIX (unnamed hook, physical-size ambiguity, merged hero at phone size). J6258 owns zero-spend third-arm correction. PICK_J6257.md records the ruling; three compliant variants still required. J6361 (claudecode worker, 18 Dec 2026, after J6262 Chief FIX on C v02): built third T&C arm C v03 SAVED BY (cream) / MOULD (gold) cec6a9b595023cdc... on a new 0-credit Flow Nano Banana 2.1 Petri-dish plate05 (Fleming 1928 dish, blue-green Penicillium, clear halo, golden colonies; Explorer and dish fully in frame; badge corner clear; 0 Flow credits 9980->9980, £0). plate03/04 rejected for clipping (§2.7). THUMBS_INDEX_v03.json; all 52 prior NAS files hash-verified unchanged. J6362 Chief ruling (Gemini elected acting Chief, 18 Dec 2026, non-maker): PASS / ACCEPT C v03 SAVED BY / MOULD (cec6a9b5...) as third T&C arm alongside B v01 (launch) and A v02 (test B). Merged HOS PR #1216 (4666f414) and OWB review PR #2095 (9ac96c2c); recorded in ACCEPT_C_V03_J6362.md. Shorts covers and final-cut badge duration check wait on final edit."
     },
     "ben_ok": {
       "state": "todo",
@@ -102,5 +102,5 @@
     }
   },
   "claims": [],
-  "next": "Picture plan v04 PASS for planning (J6243 Chief readiness ruling; PR #1193 merged, cap 0 cr, generation_authorized=false). Blocked before picture commission on non-gemini Chief long-VO ruling (J6247 / PR #1197) + live Flow UI price check & ai_spend reconciliation. Thumbnails: J6258 C v02 panel (J6259-J6262) in flight. Air Thu 21 Jan 2027."
+  "next": "Picture plan v04 PASS for planning (J6243 Chief readiness ruling; PR #1193 merged, cap 0 cr, generation_authorized=false). Blocked before picture commission on non-gemini Chief long-VO ruling (J6247 / PR #1197) + live Flow UI price check & ai_spend reconciliation. Long thumbnails PASSed (B v01 launch, A v02 test B, C v03 SAVED BY / MOULD test C per J6257/J6362); Shorts covers & final-cut badge check wait on edit. Air Thu 21 Jan 2027."
 }
