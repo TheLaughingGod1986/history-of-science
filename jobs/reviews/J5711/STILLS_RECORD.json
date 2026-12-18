@@ -1,0 +1,946 @@
+{
+ "job": "J5711",
+ "scope": "J5707 twelve zero-credit start stills",
+ "request_head": "7e21ac2341e4c7b820cbd8dfbd154406a58a1269",
+ "manifest_sha256": "fa1d4a7fb9d599071f546526628d8baf2ccbb319f71b578d57e094709e9bc680",
+ "base_route": "/Users/benjaminoats/YouTube/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/_mint_flow_v01_pass1.py",
+ "base_route_sha256": "aa1a51166be7b09e5a9a5034741a1e98438e755ba5375d28f1394fc07202d1ec",
+ "style_refs": [
+  {
+   "rel": "04_Generated-Clips/_style_refs/04_sunny_window_v01.jpg",
+   "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/_style_refs/04_sunny_window_v01.jpg",
+   "sha256": "cdb8b421fa121454bb62d9b6dfc1c782c7c95b1634d80c856bb95555cfdc4b45",
+   "width": 1920,
+   "height": 1080
+  },
+  {
+   "rel": "04_Generated-Clips/_style_refs/10_mint_jar_v01.jpg",
+   "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/_style_refs/10_mint_jar_v01.jpg",
+   "sha256": "311fe7b886f391eaabe32aabc0be1b1989e483dd814237c7095e3a118d423720",
+   "width": 1920,
+   "height": 1080
+  }
+ ],
+ "archive_reference_pixels_attached": false,
+ "producer": "claudecode",
+ "reviewer": "codex (independent, pending)",
+ "picture_pass": false,
+ "video_generated": false,
+ "credits_total": 0,
+ "gbp": 0,
+ "rows": [
+  {
+   "row_id": "P2:10a",
+   "status": "PENDING_INDEPENDENT_REVIEW",
+   "file": "P2_10a_start_v01.png",
+   "sha256": "813b954a3b9f9dc1d7defddccb23c73f92544fbeef9b7631224ebc5cc519c6a1",
+   "bytes": 1060494,
+   "size": [
+    1376,
+    768
+   ],
+   "nas_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5711_start_stills_v01/P2_10a_start_v01.png",
+   "nas_sha256_verified": true,
+   "mini_scratch_path": "/Volumes/MiniWork/scratch/J5711/media/04_Generated-Clips/J5711_start_stills_v01/P2_10a_start_v01.png",
+   "brief_sha256": "bb34034302ea5e77bd622234792bde6cb173b766453ec898c2a13b8594b07260",
+   "prompt": "STYLE LOCK from the attached stills: the same premium Animistry-class 3D cartoon look, rounded stylised shapes, soft finished materials, warm sunlit cinematic light. Use them for look only; do not copy their objects or layout.\nLANDSCAPE 16:9 wide single still frame, the opening frame of a shot.\nHistory of Science locked look: premium Animistry-class 3D cartoon, finished materials, warm cinematic period light.\nStylised 3D animated historical scene, Pixar-meets-Arcane painterly lighting, rich period wood, brass and glass textures, no text, no letters, no numbers, no watermark, 16:9. Quiet wooden porch of a rural Georgia doctor's office, dusty coach road winding away under clear daylight; plain unlabelled amber bottle on the porch rail. All paper, labels, books, bottles and documents blank and unlettered; any sourced wording is added in edit by J5662. Opening frame only. No readable words, numbers, letters or text anywhere.\nHARD REJECT: photoreal photo, live-action, flat 2D, letterbox bars, watermark, text, captions, signs, UI, logos, Orbit orange robot, DNA helix.",
+   "prompt_sha256": "71e2cfc7e2dba33d295cddfc7b075ebe624cce291509b4b92075807eeabb6833",
+   "create_read": {
+    "read_at": "2026-12-13T05:18:49+00:00",
+    "models": [
+     "Nano Banana 2.1"
+    ],
+    "outputs": [
+     "x1"
+    ],
+    "aspects": [
+     "16:9"
+    ],
+    "qualities": [
+     "High"
+    ],
+    "prices": [
+     "Generating will use 0 credits"
+    ],
+    "balances": [
+     10050
+    ],
+    "ultra": true,
+    "account_sha256": "81a01c9d841483f444008cd69e98b26019e032ed75b5e33e17409a76c6525ce9",
+    "entitlement_read_at": "2026-12-13T05:18:48+00:00",
+    "settings_read_at": "2026-12-13T05:18:49+00:00"
+   },
+   "shared_accounting_before_create": {
+    "pending": false,
+    "liability": 0,
+    "live_balance": 10050,
+    "active_reservations": {
+     "HOS013_PASS1": {
+      "cap": 6600,
+      "film": "HOS:013",
+      "active": true
+     },
+     "HOS013_RETAKE1": {
+      "cap": 800,
+      "film": "HOS:013",
+      "active": true
+     },
+     "HOS013_RETAKE2": {
+      "cap": 200,
+      "film": "HOS:013",
+      "active": true
+     },
+     "HOS013_ROW63_T8": {
+      "cap": 24,
+      "film": "HOS:013",
+      "active": true
+     }
+    },
+    "read_at": "2026-12-13T05:18:47Z"
+   },
+   "balance_before": 10050,
+   "balance_after": 10050,
+   "credits": 0,
+   "takes": 1,
+   "retries": 0,
+   "generated_at": "2026-12-13T05:19:23Z"
+  },
+  {
+   "row_id": "P3:10a",
+   "status": "PENDING_INDEPENDENT_REVIEW",
+   "file": "P3_10a_start_v01.png",
+   "sha256": "f58e4fe4f129c06364d19fdf2988c921875a8c5e79a1f986b84787f6d008b297",
+   "bytes": 974783,
+   "size": [
+    1376,
+    768
+   ],
+   "nas_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5711_start_stills_v01/P3_10a_start_v01.png",
+   "nas_sha256_verified": true,
+   "mini_scratch_path": "/Volumes/MiniWork/scratch/J5711/media/04_Generated-Clips/J5711_start_stills_v01/P3_10a_start_v01.png",
+   "brief_sha256": "0b768e9ac87d99d8a527f16018698ed4106c88831a6d1964f2630c92401826d0",
+   "prompt": "STYLE LOCK from the attached stills: the same premium Animistry-class 3D cartoon look, rounded stylised shapes, soft finished materials, warm sunlit cinematic light. Use them for look only; do not copy their objects or layout.\nLANDSCAPE 16:9 wide single still frame, the opening frame of a shot.\nHistory of Science locked look: premium Animistry-class 3D cartoon, finished materials, warm cinematic period light.\nStylised 3D animated historical scene, Pixar-meets-Arcane painterly lighting, rich period wood, brass and glass textures, no text, no letters, no numbers, no watermark, 16:9. Daylight ship's cabin table, leather mail pouch beside folded blank journals; grey Atlantic waves past the porthole. All paper, labels, books, bottles and documents blank and unlettered; any sourced wording is added in edit by J5662. Opening frame only. No readable words, numbers, letters or text anywhere.\nHARD REJECT: photoreal photo, live-action, flat 2D, letterbox bars, watermark, text, captions, signs, UI, logos, Orbit orange robot, DNA helix.",
+   "prompt_sha256": "df883209f113022ff5e331e067fc4570f1c1049bac264c69733dc43fc793c2e5",
+   "create_read": {
+    "read_at": "2026-12-13T05:19:40+00:00",
+    "models": [
+     "Nano Banana 2.1"
+    ],
+    "outputs": [
+     "x1"
+    ],
+    "aspects": [
+     "16:9"
+    ],
+    "qualities": [
+     "High"
+    ],
+    "prices": [
+     "Generating will use 0 credits"
+    ],
+    "balances": [
+     10050
+    ],
+    "ultra": true,
+    "account_sha256": "81a01c9d841483f444008cd69e98b26019e032ed75b5e33e17409a76c6525ce9",
+    "entitlement_read_at": "2026-12-13T05:19:39+00:00",
+    "settings_read_at": "2026-12-13T05:19:40+00:00"
+   },
+   "shared_accounting_before_create": {
+    "pending": false,
+    "liability": 0,
+    "live_balance": 10050,
+    "active_reservations": {
+     "HOS013_PASS1": {
+      "cap": 6600,
+      "film": "HOS:013",
+      "active": true
+     },
+     "HOS013_RETAKE1": {
+      "cap": 800,
+      "film": "HOS:013",
+      "active": true
+     },
+     "HOS013_RETAKE2": {
+      "cap": 200,
+      "film": "HOS:013",
+      "active": true
+     },
+     "HOS013_ROW63_T8": {
+      "cap": 24,
+      "film": "HOS:013",
+      "active": true
+     }
+    },
+    "read_at": "2026-12-13T05:19:38Z"
+   },
+   "balance_before": 10050,
+   "balance_after": 10050,
+   "credits": 0,
+   "takes": 1,
+   "retries": 0,
+   "generated_at": "2026-12-13T05:20:02Z"
+  },
+  {
+   "row_id": "P4:02b",
+   "status": "PENDING_INDEPENDENT_REVIEW",
+   "file": "P4_02b_start_v01.png",
+   "sha256": "7fdbc3d1f2bc483aaf6cbf1c70e7a059c587017f53eaf3be614e73d3f8d412bc",
+   "bytes": 664143,
+   "size": [
+    1376,
+    768
+   ],
+   "nas_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5711_start_stills_v01/P4_02b_start_v01.png",
+   "nas_sha256_verified": true,
+   "mini_scratch_path": "/Volumes/MiniWork/scratch/J5711/media/04_Generated-Clips/J5711_start_stills_v01/P4_02b_start_v01.png",
+   "brief_sha256": "e87338584b1f1367aa7b2f58b902f30be841e462634c82268089c99bad7a29e7",
+   "prompt": "STYLE LOCK from the attached stills: the same premium Animistry-class 3D cartoon look, rounded stylised shapes, soft finished materials, warm sunlit cinematic light. Use them for look only; do not copy their objects or layout.\nLANDSCAPE 16:9 wide single still frame, the opening frame of a shot.\nHistory of Science locked look: premium Animistry-class 3D cartoon, finished materials, warm cinematic period light.\nStylised 3D animated historical scene, Pixar-meets-Arcane painterly lighting, rich period wood, brass and glass textures, no text, no letters, no numbers, no watermark, 16:9. Window daylight, glass apothecary bottle of orange-tinted liquid beside a blank red-wax-sealed parchment on a mahogany desk. All paper, labels, books, bottles and documents blank and unlettered; any sourced wording is added in edit by J5662. Opening frame only. No readable words, numbers, letters or text anywhere.\nHARD REJECT: photoreal photo, live-action, flat 2D, letterbox bars, watermark, text, captions, signs, UI, logos, Orbit orange robot, DNA helix.",
+   "prompt_sha256": "d6b2cf9d53daff896d8bbaaec908e5144ad630359ba8420c06d7b24e977dac76",
+   "create_read": {
+    "read_at": "2026-12-13T05:20:18+00:00",
+    "models": [
+     "Nano Banana 2.1"
+    ],
+    "outputs": [
+     "x1"
+    ],
+    "aspects": [
+     "16:9"
+    ],
+    "qualities": [
+     "High"
+    ],
+    "prices": [
+     "Generating will use 0 credits"
+    ],
+    "balances": [
+     10050
+    ],
+    "ultra": true,
+    "account_sha256": "81a01c9d841483f444008cd69e98b26019e032ed75b5e33e17409a76c6525ce9",
+    "entitlement_read_at": "2026-12-13T05:20:17+00:00",
+    "settings_read_at": "2026-12-13T05:20:18+00:00"
+   },
+   "shared_accounting_before_create": {
+    "pending": false,
+    "liability": 0,
+    "live_balance": 10050,
+    "active_reservations": {
+     "HOS013_PASS1": {
+      "cap": 6600,
+      "film": "HOS:013",
+      "active": true
+     },
+     "HOS013_RETAKE1": {
+      "cap": 800,
+      "film": "HOS:013",
+      "active": true
+     },
+     "HOS013_RETAKE2": {
+      "cap": 200,
+      "film": "HOS:013",
+      "active": true
+     },
+     "HOS013_ROW63_T8": {
+      "cap": 24,
+      "film": "HOS:013",
+      "active": true
+     }
+    },
+    "read_at": "2026-12-13T05:20:16Z"
+   },
+   "balance_before": 10050,
+   "balance_after": 10050,
+   "credits": 0,
+   "takes": 1,
+   "retries": 0,
+   "generated_at": "2026-12-13T05:20:40Z"
+  },
+  {
+   "row_id": "P4:03b",
+   "status": "PENDING_INDEPENDENT_REVIEW",
+   "file": "P4_03b_start_v01.png",
+   "sha256": "6bb74ce90910d46516e44a3c607a5a8da4b5f4e329f03f3b05577a5e602e6805",
+   "bytes": 815312,
+   "size": [
+    1376,
+    768
+   ],
+   "nas_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5711_start_stills_v01/P4_03b_start_v01.png",
+   "nas_sha256_verified": true,
+   "mini_scratch_path": "/Volumes/MiniWork/scratch/J5711/media/04_Generated-Clips/J5711_start_stills_v01/P4_03b_start_v01.png",
+   "brief_sha256": "6e800592180aee8c8582ee97b9330ac8eedded5510c0c953b75146c6bfb74a46",
+   "prompt": "STYLE LOCK from the attached stills: the same premium Animistry-class 3D cartoon look, rounded stylised shapes, soft finished materials, warm sunlit cinematic light. Use them for look only; do not copy their objects or layout.\nLANDSCAPE 16:9 wide single still frame, the opening frame of a shot.\nHistory of Science locked look: premium Animistry-class 3D cartoon, finished materials, warm cinematic period light.\nStylised 3D animated historical scene, Pixar-meets-Arcane painterly lighting, rich period wood, brass and glass textures, no text, no letters, no numbers, no watermark, 16:9. Two Boston surgeons in a bright ward corridor unstopper an orange-tinted bottle, waft a hand above it and exchange a knowing smile; no visible vapour. All paper, labels, books, bottles and documents blank and unlettered; any sourced wording is added in edit by J5662. Clear air: no smoke, steam, mist, vapour curls or visible gas anywhere (ether/chloroform depiction rule, J5684). Opening frame only. No readable words, numbers, letters or text anywhere.\nHARD REJECT: photoreal photo, live-action, flat 2D, letterbox bars, watermark, text, captions, signs, UI, logos, Orbit orange robot, DNA helix.",
+   "prompt_sha256": "76d5b30c1b0a158eed7d1eaf9262b395080640234719eb66102d41070ed32763",
+   "create_read": {
+    "read_at": "2026-12-13T05:20:57+00:00",
+    "models": [
+     "Nano Banana 2.1"
+    ],
+    "outputs": [
+     "x1"
+    ],
+    "aspects": [
+     "16:9"
+    ],
+    "qualities": [
+     "High"
+    ],
+    "prices": [
+     "Generating will use 0 credits"
+    ],
+    "balances": [
+     10050
+    ],
+    "ultra": true,
+    "account_sha256": "81a01c9d841483f444008cd69e98b26019e032ed75b5e33e17409a76c6525ce9",
+    "entitlement_read_at": "2026-12-13T05:20:56+00:00",
+    "settings_read_at": "2026-12-13T05:20:57+00:00"
+   },
+   "shared_accounting_before_create": {
+    "pending": false,
+    "liability": 0,
+    "live_balance": 10050,
+    "active_reservations": {
+     "HOS013_PASS1": {
+      "cap": 6600,
+      "film": "HOS:013",
+      "active": true
+     },
+     "HOS013_RETAKE1": {
+      "cap": 800,
+      "film": "HOS:013",
+      "active": true
+     },
+     "HOS013_RETAKE2": {
+      "cap": 200,
+      "film": "HOS:013",
+      "active": true
+     },
+     "HOS013_ROW63_T8": {
+      "cap": 24,
+      "film": "HOS:013",
+      "active": true
+     }
+    },
+    "read_at": "2026-12-13T05:20:56Z"
+   },
+   "balance_before": 10050,
+   "balance_after": 10050,
+   "credits": 0,
+   "takes": 1,
+   "retries": 0,
+   "generated_at": "2026-12-13T05:21:19Z"
+  },
+  {
+   "row_id": "P4:04b",
+   "status": "PENDING_INDEPENDENT_REVIEW",
+   "file": "P4_04b_start_v01.png",
+   "sha256": "87b17526b48e51af42f369f8eba7e3f962dbb9a15aa3fe46816e0c2e451fbe9f",
+   "bytes": 812521,
+   "size": [
+    1376,
+    768
+   ],
+   "nas_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5711_start_stills_v01/P4_04b_start_v01.png",
+   "nas_sha256_verified": true,
+   "mini_scratch_path": "/Volumes/MiniWork/scratch/J5711/media/04_Generated-Clips/J5711_start_stills_v01/P4_04b_start_v01.png",
+   "brief_sha256": "22d3f9771a45d6a9cd7c622db6a6a067db159129b06976fc7558af9de2716ee9",
+   "prompt": "STYLE LOCK from the attached stills: the same premium Animistry-class 3D cartoon look, rounded stylised shapes, soft finished materials, warm sunlit cinematic light. Use them for look only; do not copy their objects or layout.\nLANDSCAPE 16:9 wide single still frame, the opening frame of a shot.\nHistory of Science locked look: premium Animistry-class 3D cartoon, finished materials, warm cinematic period light.\nStylised 3D animated historical scene, Pixar-meets-Arcane painterly lighting, rich period wood, brass and glass textures, no text, no letters, no numbers, no watermark, 16:9. Close daylight push on a steel nib pen resting beside a blank cream letter and brass inkstand. All paper, labels, books, bottles and documents blank and unlettered; any sourced wording is added in edit by J5662. Opening frame only. No readable words, numbers, letters or text anywhere.\nHARD REJECT: photoreal photo, live-action, flat 2D, letterbox bars, watermark, text, captions, signs, UI, logos, Orbit orange robot, DNA helix.",
+   "prompt_sha256": "2cd7b613ce5cb15518dded29ef00ef97670ac05c79e9a14b2aad3d17785b4ddc",
+   "create_read": {
+    "read_at": "2026-12-13T05:21:36+00:00",
+    "models": [
+     "Nano Banana 2.1"
+    ],
+    "outputs": [
+     "x1"
+    ],
+    "aspects": [
+     "16:9"
+    ],
+    "qualities": [
+     "High"
+    ],
+    "prices": [
+     "Generating will use 0 credits"
+    ],
+    "balances": [
+     10050
+    ],
+    "ultra": true,
+    "account_sha256": "81a01c9d841483f444008cd69e98b26019e032ed75b5e33e17409a76c6525ce9",
+    "entitlement_read_at": "2026-12-13T05:21:35+00:00",
+    "settings_read_at": "2026-12-13T05:21:36+00:00"
+   },
+   "shared_accounting_before_create": {
+    "pending": false,
+    "liability": 0,
+    "live_balance": 10050,
+    "active_reservations": {
+     "HOS013_PASS1": {
+      "cap": 6600,
+      "film": "HOS:013",
+      "active": true
+     },
+     "HOS013_RETAKE1": {
+      "cap": 800,
+      "film": "HOS:013",
+      "active": true
+     },
+     "HOS013_RETAKE2": {
+      "cap": 200,
+      "film": "HOS:013",
+      "active": true
+     },
+     "HOS013_ROW63_T8": {
+      "cap": 24,
+      "film": "HOS:013",
+      "active": true
+     }
+    },
+    "read_at": "2026-12-13T05:21:34Z"
+   },
+   "balance_before": 10050,
+   "balance_after": 10050,
+   "credits": 0,
+   "takes": 1,
+   "retries": 0,
+   "generated_at": "2026-12-13T05:21:54Z"
+  },
+  {
+   "row_id": "P4:07a",
+   "status": "PENDING_INDEPENDENT_REVIEW",
+   "file": "P4_07a_start_v01.png",
+   "sha256": "078c8b113904bc6c210b49f5cd7707a044cca449d3c8d8d8a03ade5c7ffabbb9",
+   "bytes": 847440,
+   "size": [
+    1376,
+    768
+   ],
+   "nas_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5711_start_stills_v01/P4_07a_start_v01.png",
+   "nas_sha256_verified": true,
+   "mini_scratch_path": "/Volumes/MiniWork/scratch/J5711/media/04_Generated-Clips/J5711_start_stills_v01/P4_07a_start_v01.png",
+   "brief_sha256": "3431da09ba70888ea44ba7788265b3d5dcb7076c77d2f1710a08fb986e4ebc5b",
+   "prompt": "STYLE LOCK from the attached stills: the same premium Animistry-class 3D cartoon look, rounded stylised shapes, soft finished materials, warm sunlit cinematic light. Use them for look only; do not copy their objects or layout.\nLANDSCAPE 16:9 wide single still frame, the opening frame of a shot.\nHistory of Science locked look: premium Animistry-class 3D cartoon, finished materials, warm cinematic period light.\nStylised 3D animated historical scene, Pixar-meets-Arcane painterly lighting, rich period wood, brass and glass textures, no text, no letters, no numbers, no watermark, 16:9. Slow daylight pan over stacks of blank broadsheets and bound testimony on a dark mahogany table. All paper, labels, books, bottles and documents blank and unlettered; any sourced wording is added in edit by J5662. Opening frame only. No readable words, numbers, letters or text anywhere.\nHARD REJECT: photoreal photo, live-action, flat 2D, letterbox bars, watermark, text, captions, signs, UI, logos, Orbit orange robot, DNA helix.",
+   "prompt_sha256": "53746dd4abedc3235f7013db9ef91c7e344c249e90a76d89dfa6febedc7d69aa",
+   "create_read": {
+    "read_at": "2026-12-13T05:22:11+00:00",
+    "models": [
+     "Nano Banana 2.1"
+    ],
+    "outputs": [
+     "x1"
+    ],
+    "aspects": [
+     "16:9"
+    ],
+    "qualities": [
+     "High"
+    ],
+    "prices": [
+     "Generating will use 0 credits"
+    ],
+    "balances": [
+     10050
+    ],
+    "ultra": true,
+    "account_sha256": "81a01c9d841483f444008cd69e98b26019e032ed75b5e33e17409a76c6525ce9",
+    "entitlement_read_at": "2026-12-13T05:22:10+00:00",
+    "settings_read_at": "2026-12-13T05:22:11+00:00"
+   },
+   "shared_accounting_before_create": {
+    "pending": false,
+    "liability": 0,
+    "live_balance": 10050,
+    "active_reservations": {
+     "HOS013_PASS1": {
+      "cap": 6600,
+      "film": "HOS:013",
+      "active": true
+     },
+     "HOS013_RETAKE1": {
+      "cap": 800,
+      "film": "HOS:013",
+      "active": true
+     },
+     "HOS013_RETAKE2": {
+      "cap": 200,
+      "film": "HOS:013",
+      "active": true
+     },
+     "HOS013_ROW63_T8": {
+      "cap": 24,
+      "film": "HOS:013",
+      "active": true
+     }
+    },
+    "read_at": "2026-12-13T05:22:09Z"
+   },
+   "balance_before": 10050,
+   "balance_after": 10050,
+   "credits": 0,
+   "takes": 1,
+   "retries": 0,
+   "generated_at": "2026-12-13T05:22:32Z"
+  },
+  {
+   "row_id": "P4:07b",
+   "status": "PENDING_INDEPENDENT_REVIEW",
+   "file": "P4_07b_start_v01.png",
+   "sha256": "c7c1b860b60a85ba338be46668dffbc456d9eec3aa7532e83bc1e5cc27ae270b",
+   "bytes": 858409,
+   "size": [
+    1376,
+    768
+   ],
+   "nas_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5711_start_stills_v01/P4_07b_start_v01.png",
+   "nas_sha256_verified": true,
+   "mini_scratch_path": "/Volumes/MiniWork/scratch/J5711/media/04_Generated-Clips/J5711_start_stills_v01/P4_07b_start_v01.png",
+   "brief_sha256": "7bddfaad5400ee6c3ff2084fa7b86e9b6f1249027626cf4b00ef9262a4b82dd5",
+   "prompt": "STYLE LOCK from the attached stills: the same premium Animistry-class 3D cartoon look, rounded stylised shapes, soft finished materials, warm sunlit cinematic light. Use them for look only; do not copy their objects or layout.\nLANDSCAPE 16:9 wide single still frame, the opening frame of a shot.\nHistory of Science locked look: premium Animistry-class 3D cartoon, finished materials, warm cinematic period light.\nStylised 3D animated historical scene, Pixar-meets-Arcane painterly lighting, rich period wood, brass and glass textures, no text, no letters, no numbers, no watermark, 16:9. Pull-back over a wooden gavel beside an empty worn leather purse and blank bills on a law-office table. All paper, labels, books, bottles and documents blank and unlettered; any sourced wording is added in edit by J5662. Opening frame only. No readable words, numbers, letters or text anywhere.\nHARD REJECT: photoreal photo, live-action, flat 2D, letterbox bars, watermark, text, captions, signs, UI, logos, Orbit orange robot, DNA helix.",
+   "prompt_sha256": "32da5c26835509f7e631fad21b8c33952e10a6a2de1d470ce8463e877d3e6b70",
+   "create_read": {
+    "read_at": "2026-12-13T05:22:49+00:00",
+    "models": [
+     "Nano Banana 2.1"
+    ],
+    "outputs": [
+     "x1"
+    ],
+    "aspects": [
+     "16:9"
+    ],
+    "qualities": [
+     "High"
+    ],
+    "prices": [
+     "Generating will use 0 credits"
+    ],
+    "balances": [
+     10050
+    ],
+    "ultra": true,
+    "account_sha256": "81a01c9d841483f444008cd69e98b26019e032ed75b5e33e17409a76c6525ce9",
+    "entitlement_read_at": "2026-12-13T05:22:48+00:00",
+    "settings_read_at": "2026-12-13T05:22:49+00:00"
+   },
+   "shared_accounting_before_create": {
+    "pending": false,
+    "liability": 0,
+    "live_balance": 10050,
+    "active_reservations": {
+     "HOS013_PASS1": {
+      "cap": 6600,
+      "film": "HOS:013",
+      "active": true
+     },
+     "HOS013_RETAKE1": {
+      "cap": 800,
+      "film": "HOS:013",
+      "active": true
+     },
+     "HOS013_RETAKE2": {
+      "cap": 200,
+      "film": "HOS:013",
+      "active": true
+     },
+     "HOS013_ROW63_T8": {
+      "cap": 24,
+      "film": "HOS:013",
+      "active": true
+     }
+    },
+    "read_at": "2026-12-13T05:22:47Z"
+   },
+   "balance_before": 10050,
+   "balance_after": 10050,
+   "credits": 0,
+   "takes": 1,
+   "retries": 0,
+   "generated_at": "2026-12-13T05:23:15Z"
+  },
+  {
+   "row_id": "P4:08a",
+   "status": "PENDING_INDEPENDENT_REVIEW",
+   "file": "P4_08a_start_v01.png",
+   "sha256": "1171ec17c92316c3dfc20bc9800d76a9fba70268f83a1a7f9ce7adf4f752ee72",
+   "bytes": 1611652,
+   "size": [
+    1376,
+    768
+   ],
+   "nas_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5711_start_stills_v01/P4_08a_start_v01.png",
+   "nas_sha256_verified": true,
+   "mini_scratch_path": "/Volumes/MiniWork/scratch/J5711/media/04_Generated-Clips/J5711_start_stills_v01/P4_08a_start_v01.png",
+   "brief_sha256": "ab569981e3c2cc436a6d31822ee5fdcea5606d637a3acefd5f05f9d692e0d02a",
+   "prompt": "STYLE LOCK from the attached stills: the same premium Animistry-class 3D cartoon look, rounded stylised shapes, soft finished materials, warm sunlit cinematic light. Use them for look only; do not copy their objects or layout.\nLANDSCAPE 16:9 wide single still frame, the opening frame of a shot.\nHistory of Science locked look: premium Animistry-class 3D cartoon, finished materials, warm cinematic period light.\nStylised 3D animated historical scene, Pixar-meets-Arcane painterly lighting, rich period wood, brass and glass textures, no text, no letters, no numbers, no watermark, 16:9. Tree-lined gravel path in Boston Public Garden, morning, leading toward the Ether Monument: two-figure group on a foliate capital over a clustered red-granite column (DSC04197 silhouette). All paper, labels, books, bottles and documents blank and unlettered; any sourced wording is added in edit by J5662. Opening frame only. No readable words, numbers, letters or text anywhere.\nHARD REJECT: photoreal photo, live-action, flat 2D, letterbox bars, watermark, text, captions, signs, UI, logos, Orbit orange robot, DNA helix.",
+   "prompt_sha256": "e79f040d86fb79b1cf8880c601ba2569a9c6929038bfe4ecdda0096faa6113a3",
+   "create_read": {
+    "read_at": "2026-12-13T05:23:33+00:00",
+    "models": [
+     "Nano Banana 2.1"
+    ],
+    "outputs": [
+     "x1"
+    ],
+    "aspects": [
+     "16:9"
+    ],
+    "qualities": [
+     "High"
+    ],
+    "prices": [
+     "Generating will use 0 credits"
+    ],
+    "balances": [
+     10050
+    ],
+    "ultra": true,
+    "account_sha256": "81a01c9d841483f444008cd69e98b26019e032ed75b5e33e17409a76c6525ce9",
+    "entitlement_read_at": "2026-12-13T05:23:32+00:00",
+    "settings_read_at": "2026-12-13T05:23:33+00:00"
+   },
+   "shared_accounting_before_create": {
+    "pending": false,
+    "liability": 0,
+    "live_balance": 10050,
+    "active_reservations": {
+     "HOS013_PASS1": {
+      "cap": 6600,
+      "film": "HOS:013",
+      "active": true
+     },
+     "HOS013_RETAKE1": {
+      "cap": 800,
+      "film": "HOS:013",
+      "active": true
+     },
+     "HOS013_RETAKE2": {
+      "cap": 200,
+      "film": "HOS:013",
+      "active": true
+     },
+     "HOS013_ROW63_T8": {
+      "cap": 24,
+      "film": "HOS:013",
+      "active": true
+     }
+    },
+    "read_at": "2026-12-13T05:23:31Z"
+   },
+   "balance_before": 10050,
+   "balance_after": 10050,
+   "credits": 0,
+   "takes": 1,
+   "retries": 0,
+   "generated_at": "2026-12-13T05:23:59Z"
+  },
+  {
+   "row_id": "P4:09a",
+   "status": "PENDING_INDEPENDENT_REVIEW",
+   "file": "P4_09a_start_v01.png",
+   "sha256": "08f352061a0ca983c4d295a4f7df2fa9de3a2258483fa99033b008667027bf29",
+   "bytes": 1476715,
+   "size": [
+    1376,
+    768
+   ],
+   "nas_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5711_start_stills_v01/P4_09a_start_v01.png",
+   "nas_sha256_verified": true,
+   "mini_scratch_path": "/Volumes/MiniWork/scratch/J5711/media/04_Generated-Clips/J5711_start_stills_v01/P4_09a_start_v01.png",
+   "brief_sha256": "71234a1b7557150b8224f29a3a3c2f59ea783283e03491d206d7200fb7ee8449",
+   "prompt": "STYLE LOCK from the attached stills: the same premium Animistry-class 3D cartoon look, rounded stylised shapes, soft finished materials, warm sunlit cinematic light. Use them for look only; do not copy their objects or layout.\nLANDSCAPE 16:9 wide single still frame, the opening frame of a shot.\nHistory of Science locked look: premium Animistry-class 3D cartoon, finished materials, warm cinematic period light.\nStylised 3D animated historical scene, Pixar-meets-Arcane painterly lighting, rich period wood, brass and glass textures, no text, no letters, no numbers, no watermark, 16:9. Option B only: close daylight shot of the Ether Monument crowning group (turbaned, bearded, robed man supporting a limp youth) above the foliate capital, autumn leaves; no inscriptions. All paper, labels, books, bottles and documents blank and unlettered; any sourced wording is added in edit by J5662. Opening frame only. No readable words, numbers, letters or text anywhere.\nHARD REJECT: photoreal photo, live-action, flat 2D, letterbox bars, watermark, text, captions, signs, UI, logos, Orbit orange robot, DNA helix.",
+   "prompt_sha256": "9757d54217bfac0990bdce78f89346266c8541fafa86f47041ce1b857ad55c38",
+   "create_read": {
+    "read_at": "2026-12-13T05:24:16+00:00",
+    "models": [
+     "Nano Banana 2.1"
+    ],
+    "outputs": [
+     "x1"
+    ],
+    "aspects": [
+     "16:9"
+    ],
+    "qualities": [
+     "High"
+    ],
+    "prices": [
+     "Generating will use 0 credits"
+    ],
+    "balances": [
+     10050
+    ],
+    "ultra": true,
+    "account_sha256": "81a01c9d841483f444008cd69e98b26019e032ed75b5e33e17409a76c6525ce9",
+    "entitlement_read_at": "2026-12-13T05:24:15+00:00",
+    "settings_read_at": "2026-12-13T05:24:16+00:00"
+   },
+   "shared_accounting_before_create": {
+    "pending": false,
+    "liability": 0,
+    "live_balance": 10050,
+    "active_reservations": {
+     "HOS013_PASS1": {
+      "cap": 6600,
+      "film": "HOS:013",
+      "active": true
+     },
+     "HOS013_RETAKE1": {
+      "cap": 800,
+      "film": "HOS:013",
+      "active": true
+     },
+     "HOS013_RETAKE2": {
+      "cap": 200,
+      "film": "HOS:013",
+      "active": true
+     },
+     "HOS013_ROW63_T8": {
+      "cap": 24,
+      "film": "HOS:013",
+      "active": true
+     }
+    },
+    "read_at": "2026-12-13T05:24:14Z"
+   },
+   "balance_before": 10050,
+   "balance_after": 10050,
+   "credits": 0,
+   "takes": 1,
+   "retries": 0,
+   "generated_at": "2026-12-13T05:24:37Z"
+  },
+  {
+   "row_id": "P5:07b",
+   "status": "PENDING_INDEPENDENT_REVIEW",
+   "file": "P5_07b_start_v01.png",
+   "sha256": "c36c7c5e918c7a80147fe53c871fc2ab6d810b9e13fc3dec5afdfd07fb057f6e",
+   "bytes": 957804,
+   "size": [
+    1376,
+    768
+   ],
+   "nas_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5711_start_stills_v01/P5_07b_start_v01.png",
+   "nas_sha256_verified": true,
+   "mini_scratch_path": "/Volumes/MiniWork/scratch/J5711/media/04_Generated-Clips/J5711_start_stills_v01/P5_07b_start_v01.png",
+   "brief_sha256": "24f4027325d5b5254c8fb56136c7e34a9081dadb86660d22e5d3b22dea594ed5",
+   "prompt": "STYLE LOCK from the attached stills: the same premium Animistry-class 3D cartoon look, rounded stylised shapes, soft finished materials, warm sunlit cinematic light. Use them for look only; do not copy their objects or layout.\nLANDSCAPE 16:9 wide single still frame, the opening frame of a shot.\nHistory of Science locked look: premium Animistry-class 3D cartoon, finished materials, warm cinematic period light.\nStylised 3D animated historical scene, Pixar-meets-Arcane painterly lighting, rich period wood, brass and glass textures, no text, no letters, no numbers, no watermark, 16:9. Bright morning Victorian dispensary shelf with a neat row of Snow-type inhalers (L0058154 geometry) and blank graduated glass bottles. All paper, labels, books, bottles and documents blank and unlettered; any sourced wording is added in edit by J5662. Clear air: no smoke, steam, mist, vapour curls or visible gas anywhere (ether/chloroform depiction rule, J5684). Opening frame only. No readable words, numbers, letters or text anywhere.\nHARD REJECT: photoreal photo, live-action, flat 2D, letterbox bars, watermark, text, captions, signs, UI, logos, Orbit orange robot, DNA helix.",
+   "prompt_sha256": "b2db3313a35a7977be403cb143bf69d29f50820563a9b67605fc1f0e39af4695",
+   "create_read": {
+    "read_at": "2026-12-13T05:24:54+00:00",
+    "models": [
+     "Nano Banana 2.1"
+    ],
+    "outputs": [
+     "x1"
+    ],
+    "aspects": [
+     "16:9"
+    ],
+    "qualities": [
+     "High"
+    ],
+    "prices": [
+     "Generating will use 0 credits"
+    ],
+    "balances": [
+     10050
+    ],
+    "ultra": true,
+    "account_sha256": "81a01c9d841483f444008cd69e98b26019e032ed75b5e33e17409a76c6525ce9",
+    "entitlement_read_at": "2026-12-13T05:24:54+00:00",
+    "settings_read_at": "2026-12-13T05:24:54+00:00"
+   },
+   "shared_accounting_before_create": {
+    "pending": false,
+    "liability": 0,
+    "live_balance": 10050,
+    "active_reservations": {
+     "HOS013_PASS1": {
+      "cap": 6600,
+      "film": "HOS:013",
+      "active": true
+     },
+     "HOS013_RETAKE1": {
+      "cap": 800,
+      "film": "HOS:013",
+      "active": true
+     },
+     "HOS013_RETAKE2": {
+      "cap": 200,
+      "film": "HOS:013",
+      "active": true
+     },
+     "HOS013_ROW63_T8": {
+      "cap": 24,
+      "film": "HOS:013",
+      "active": true
+     }
+    },
+    "read_at": "2026-12-13T05:24:53Z"
+   },
+   "balance_before": 10050,
+   "balance_after": 10050,
+   "credits": 0,
+   "takes": 1,
+   "retries": 0,
+   "generated_at": "2026-12-13T05:25:16Z"
+  },
+  {
+   "row_id": "P5:09a",
+   "status": "PENDING_INDEPENDENT_REVIEW",
+   "file": "P5_09a_start_v01.png",
+   "sha256": "56368e14b268038685c36df9c4ed941f1675a0dfe761e8d7922a114e6ac74ead",
+   "bytes": 830887,
+   "size": [
+    1376,
+    768
+   ],
+   "nas_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5711_start_stills_v01/P5_09a_start_v01.png",
+   "nas_sha256_verified": true,
+   "mini_scratch_path": "/Volumes/MiniWork/scratch/J5711/media/04_Generated-Clips/J5711_start_stills_v01/P5_09a_start_v01.png",
+   "brief_sha256": "8a60eb498f3cfdb9c769b9d63e3120248418223515dc9d0c2c30a93955f6d36d",
+   "prompt": "STYLE LOCK from the attached stills: the same premium Animistry-class 3D cartoon look, rounded stylised shapes, soft finished materials, warm sunlit cinematic light. Use them for look only; do not copy their objects or layout.\nLANDSCAPE 16:9 wide single still frame, the opening frame of a shot.\nHistory of Science locked look: premium Animistry-class 3D cartoon, finished materials, warm cinematic period light.\nStylised 3D animated historical scene, Pixar-meets-Arcane painterly lighting, rich period wood, brass and glass textures, no text, no letters, no numbers, no watermark, 16:9. Close daylight shot of modern colour-coded anaesthetic vaporiser dials and a flowmeter bank, one float per glass tube, no emissive text. All paper, labels, books, bottles and documents blank and unlettered; any sourced wording is added in edit by J5662. Opening frame only. No readable words, numbers, letters or text anywhere.\nHARD REJECT: photoreal photo, live-action, flat 2D, letterbox bars, watermark, text, captions, signs, UI, logos, Orbit orange robot, DNA helix.",
+   "prompt_sha256": "304f99a82be1ba0793e50f5e78d0dd18d436fd51b39930d537927cbeeb8b2ce4",
+   "create_read": {
+    "read_at": "2026-12-13T05:25:34+00:00",
+    "models": [
+     "Nano Banana 2.1"
+    ],
+    "outputs": [
+     "x1"
+    ],
+    "aspects": [
+     "16:9"
+    ],
+    "qualities": [
+     "High"
+    ],
+    "prices": [
+     "Generating will use 0 credits"
+    ],
+    "balances": [
+     10050
+    ],
+    "ultra": true,
+    "account_sha256": "81a01c9d841483f444008cd69e98b26019e032ed75b5e33e17409a76c6525ce9",
+    "entitlement_read_at": "2026-12-13T05:25:32+00:00",
+    "settings_read_at": "2026-12-13T05:25:34+00:00"
+   },
+   "shared_accounting_before_create": {
+    "pending": false,
+    "liability": 0,
+    "live_balance": 10050,
+    "active_reservations": {
+     "HOS013_PASS1": {
+      "cap": 6600,
+      "film": "HOS:013",
+      "active": true
+     },
+     "HOS013_RETAKE1": {
+      "cap": 800,
+      "film": "HOS:013",
+      "active": true
+     },
+     "HOS013_RETAKE2": {
+      "cap": 200,
+      "film": "HOS:013",
+      "active": true
+     },
+     "HOS013_ROW63_T8": {
+      "cap": 24,
+      "film": "HOS:013",
+      "active": true
+     }
+    },
+    "read_at": "2026-12-13T05:25:32Z"
+   },
+   "balance_before": 10050,
+   "balance_after": 10050,
+   "credits": 0,
+   "takes": 1,
+   "retries": 0,
+   "generated_at": "2026-12-13T05:25:55Z"
+  },
+  {
+   "row_id": "P5:15a",
+   "status": "PENDING_INDEPENDENT_REVIEW",
+   "file": "P5_15a_start_v01.png",
+   "sha256": "c668db69e4c1210ad10506c0cf6cf012783da044655e85a1fbbf3ea450b984bc",
+   "bytes": 703775,
+   "size": [
+    1376,
+    768
+   ],
+   "nas_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5711_start_stills_v01/P5_15a_start_v01.png",
+   "nas_sha256_verified": true,
+   "mini_scratch_path": "/Volumes/MiniWork/scratch/J5711/media/04_Generated-Clips/J5711_start_stills_v01/P5_15a_start_v01.png",
+   "brief_sha256": "57eb69350c08bacc83918ed1390fa51639d2838c7f151ff81ac853f4308b7d6c",
+   "prompt": "STYLE LOCK from the attached stills: the same premium Animistry-class 3D cartoon look, rounded stylised shapes, soft finished materials, warm sunlit cinematic light. Use them for look only; do not copy their objects or layout.\nLANDSCAPE 16:9 wide single still frame, the opening frame of a shot.\nHistory of Science locked look: premium Animistry-class 3D cartoon, finished materials, warm cinematic period light.\nStylised 3D animated historical scene, Pixar-meets-Arcane painterly lighting, rich period wood, brass and glass textures, no text, no letters, no numbers, no watermark, 16:9. Sunlit Victorian hospital bench (no decade or city cue): brass compound microscope and a Lister carbolic steam spray with its paired glass solution vessel (M0003436 arrangement) giving a fine straight spray across a surgical tray. All paper, labels, books, bottles and documents blank and unlettered; any sourced wording is added in edit by J5662. Spray: fine aqueous carbolic spray in straight diverging lines is allowed (sourced); no billowing cloud. Opening frame only. No readable words, numbers, letters or text anywhere.\nHARD REJECT: photoreal photo, live-action, flat 2D, letterbox bars, watermark, text, captions, signs, UI, logos, Orbit orange robot, DNA helix.",
+   "prompt_sha256": "a6c6a5facb7fe3659c9be291893a7b5e34b7522b0948913cf90a0e1b8a594036",
+   "create_read": {
+    "read_at": "2026-12-13T05:26:12+00:00",
+    "models": [
+     "Nano Banana 2.1"
+    ],
+    "outputs": [
+     "x1"
+    ],
+    "aspects": [
+     "16:9"
+    ],
+    "qualities": [
+     "High"
+    ],
+    "prices": [
+     "Generating will use 0 credits"
+    ],
+    "balances": [
+     10050
+    ],
+    "ultra": true,
+    "account_sha256": "81a01c9d841483f444008cd69e98b26019e032ed75b5e33e17409a76c6525ce9",
+    "entitlement_read_at": "2026-12-13T05:26:11+00:00",
+    "settings_read_at": "2026-12-13T05:26:12+00:00"
+   },
+   "shared_accounting_before_create": {
+    "pending": false,
+    "liability": 0,
+    "live_balance": 10050,
+    "active_reservations": {
+     "HOS013_PASS1": {
+      "cap": 6600,
+      "film": "HOS:013",
+      "active": true
+     },
+     "HOS013_RETAKE1": {
+      "cap": 800,
+      "film": "HOS:013",
+      "active": true
+     },
+     "HOS013_RETAKE2": {
+      "cap": 200,
+      "film": "HOS:013",
+      "active": true
+     },
+     "HOS013_ROW63_T8": {
+      "cap": 24,
+      "film": "HOS:013",
+      "active": true
+     }
+    },
+    "read_at": "2026-12-13T05:26:10Z"
+   },
+   "balance_before": 10050,
+   "balance_after": 10050,
+   "credits": 0,
+   "takes": 1,
+   "retries": 0,
+   "generated_at": "2026-12-13T05:26:34Z"
+  }
+ ],
+ "written_at": "2026-12-13T05:26:42Z"
+}
