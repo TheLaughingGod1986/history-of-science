@@ -1,0 +1,34 @@
+20c20
+< WORK = Path('/Volumes/MiniWork/scratch/J5729')
+---
+> WORK = Path('/Volumes/MiniWork/scratch/J5744')
+22,25c22,25
+< OUT = MEDIA / '04_Generated-Clips/J5729_corrected_starts_v02'
+< PRIOR = MEDIA / '04_Generated-Clips/_prior_J5711_J5717_J5718_J5729rec'
+< EVID = Path.home() / '_desk/J5729/evidence'
+< MANIFEST = Path.home() / '_desk/J5729/BRIEFS_v01.json'
+---
+> OUT = MEDIA / '04_Generated-Clips/J5744_simpson_cravat_v03'
+> PRIOR = MEDIA / '04_Generated-Clips/_prior_J5744'
+> EVID = Path.home() / '_desk/J5744/evidence'
+> MANIFEST = Path.home() / '_desk/J5744/BRIEFS_v03.json'
+28,29c28,29
+< ROWS = 'P4:09b P5:04b'.split()
+< SUBMIT_ENV = 'J5729_STILLS_SUBMIT'
+---
+> ROWS = 'P5:04b'.split()
+> SUBMIT_ENV = 'J5744_STILLS_SUBMIT'
+54a55
+> PRIOR_SRC += [Path('/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/'+n) for n in ('J5729_corrected_starts_v02','J5730_sibling_starts_v01','J5724_lite_starts_v01','J5752_guided_stills_v03','J5895_guided_stills_v04')]  # J5744: duplicate-byte rejection vs all earlier 011 still batches
+103c104
+<                 dest=str(OUT / f'{tag(r["row_id"])}_start_v02.png')) for r in rows])
+---
+>                 dest=str(OUT / f'{tag(r["row_id"])}_start_v03.png')) for r in rows])
+199c200
+<         dest = OUT / f'{t}_start_v02.png'
+---
+>         dest = OUT / f'{t}_start_v03.png'
+226c227
+<                 ev.update(gated_create(t, snap, lambda: base.guarded_still_create(p, acc, reservation='none:J5729-zero-credit-still', row=R(d),
+---
+>                 ev.update(gated_create(t, snap, lambda: base.guarded_still_create(p, acc, reservation='none:J5744-zero-credit-still', row=R(d),
