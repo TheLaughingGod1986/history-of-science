@@ -1,0 +1,180 @@
+{
+  "adversarial_checks": {
+    "deadline_adversarial": {
+      "budget_True": "Stop: invalid row budget",
+      "check_at_exact_wall_stop": "Stop: deadline STOP",
+      "exact_055400_b60_r300": "ADMITTED",
+      "exact_055401_b60_r300": "Stop: admission cutoff",
+      "reserve_1e100": "Stop: admission cutoff",
+      "reserve_299_9": "Stop: invalid reserve",
+      "reserve_True": "Stop: invalid reserve"
+    },
+    "finding_A_exit_false": {
+      "receipt_copy": {
+        "exit": false,
+        "stderr": "",
+        "timed_out": false
+      },
+      "reproduced_accepted": true
+    },
+    "finding_B_prewrite_source_validation": {
+      "ambiguous_pair_in_source": {
+        "copy_ran": true,
+        "dest_created": true,
+        "dest_entries": [
+          "._a",
+          "a"
+        ],
+        "error": "Stop: ambiguous payload/twin namespace"
+      },
+      "depth65_in_source": {
+        "copy_ran": true,
+        "dest_created": true,
+        "error": "Stop: path alias"
+      },
+      "sums_twin_in_source": {
+        "copy_ran": true,
+        "dest_created": true,
+        "error": "Stop: orphan sums sidecar"
+      }
+    },
+    "finding_C_parent_twins": {
+      "fifo_parent_twin": "Stop (is_Stop=True): invalid parent twin",
+      "hardlinked_parent_twin": "Stop (is_Stop=True): invalid parent twin",
+      "malformed_parent_twin_exc": "Reject (is_Stop=False): resource fork not the canonical blank map",
+      "missing_owned_component_exc": "FileNotFoundError (is_Stop=False): [Errno 2] No such file or directory: 'missing_comp'",
+      "parent_twin_vlen_enforcement": {
+        "1": "Stop (is_Stop=True): parent provenance length",
+        "10": "Stop (is_Stop=True): parent provenance length",
+        "11": "ACCEPTED (keys=['identity', 'layout', 'partner', 'partner_identity', 'sha256'])",
+        "12": "Stop (is_Stop=True): parent provenance length",
+        "128": "Stop (is_Stop=True): parent provenance length"
+      },
+      "twinless_child_replaced_between_passes_accepted": true,
+      "twinless_child_result": {},
+      "twinless_parent_replaced_between_passes_accepted": true
+    },
+    "finding_D_canonical_boundary_bypasses": {
+      "checked_paths_root_double_slash_parent_overlap_bypass": true,
+      "prepare_copy_dest_double_slash_wrote_before_reject": {
+        "copy_ran": true,
+        "dest_created": true,
+        "error": "Stop: canonical absolute anchor required"
+      },
+      "save_receipt_double_slash_parent_bypass": {
+        "bypassed": true,
+        "wrote_inside_destination": true
+      },
+      "standalone_check_ancestors_unnormalized": {
+        "dotdot": "PASSED",
+        "trailing_slash": "PASSED"
+      }
+    },
+    "lease_adversarial": {
+      "hardlink_after_flock": "Stop: lease replaced",
+      "preexisting_fifo": "Stop: invalid lease file",
+      "preexisting_hardlink": "Stop: invalid lease file",
+      "preexisting_symlink": "OSError: [Errno 62] Too many levels of symbolic links: 'sym.lock'"
+    },
+    "parser_vlen_boundaries": {
+      "0": "Reject: value length 0",
+      "1": "ACCEPTED (len=1)",
+      "11": "ACCEPTED (len=11)",
+      "128": "ACCEPTED (len=128)",
+      "129": "Reject: value length 129"
+    },
+    "positive_consolidation_checks": {
+      "file_only_unreadable_parent": {
+        "dest_entries": [
+          "SHA256SUMS.txt",
+          "keep.bin"
+        ],
+        "sibling_copied": false,
+        "status": "proposal_verified_only"
+      },
+      "mismatched_a_with_valid_twin": "Stop: partial mismatch",
+      "orphan_sums_twin": "Stop: orphan sums sidecar",
+      "orphan_twin_of_unwritten_b": "Stop: orphan or duplicate pairing",
+      "prepare_copy_payload_owned_dotunder": {
+        "metadata": {},
+        "status": "proposal_verified_only"
+      },
+      "real_rsync_fail_redacted": {
+        "has_redacted_marker": true,
+        "is_Stop": true,
+        "leaked_secret_token": false
+      },
+      "resume_valid_subset_with_twin": {
+        "metadata_keys": [
+          "._a"
+        ],
+        "status": "proposal_verified_only"
+      },
+      "verify_mismatched_dest_id": "Stop: destination basename does not match archive_destination_id"
+    }
+  },
+  "git_and_hashes": {
+    "blob_sha256": {
+      "OBSERVED_FORMAT.json": "d114c5cdf8fd6dc73465cc0008b5e754e90e28722e3fcd9390f23440c4906cc8",
+      "PREFLIGHT_RESULTS.txt": "c8cbfe0a30e91938287dd8ce1a28788ce3d3417798803e9dfbf95e9c883b895e",
+      "REPOSITORY_CHECKS.txt": "f34c42be155d3d3d9b9adf9398003bc0a07e3f443abd8e8eb97137b1fb9e5b0b",
+      "REVIEW.md": "e1d387e113b267b06feb434d894e4a95a1c1ad4873069e0ef2fd8212224533e4",
+      "TEST_RESULTS.txt": "c2c61bbd6d0c1633aea75a6ae347976d31d878e39a2769697c01b6c74758a9b7",
+      "appledouble.py": "64a26ed34df9bb6a477de2d297ced55d624254fa10d87ae44cecf3353ba14cd9",
+      "paired_proposal.py": "2e80eb7352d0014bef1c3a44e4668cba702610dd11a2d98068aac18e57767aaf",
+      "sweep_unified.py": "ac2aa0c906039e39a3cfc9e77c930caf66f84641d460b0786c082446e25d4c97",
+      "test_copy_regressions.py": "11ac74775814d4e3e100b0941a78bdf2aee7bba0cf21bcced7df018132689020",
+      "test_paired_proposal.py": "78948d8d6ac97dbf848f548b4d4392badd2bd5d0afc6c367bf73801ae962838d",
+      "test_revision.py": "858d22b114b41c88a057cbcc6d66629c290370dd55f3c555913673563cd95c5b"
+    },
+    "checked_head": "1e0585b7577e2b3d6076f7ef40cac86151a52d77",
+    "diff_file_count": 12,
+    "diff_files": [
+      "jobs/reviews/J5989/HASHES.json",
+      "jobs/reviews/J5989/OBSERVED_FORMAT.json",
+      "jobs/reviews/J5989/PREFLIGHT_RESULTS.txt",
+      "jobs/reviews/J5989/REPOSITORY_CHECKS.txt",
+      "jobs/reviews/J5989/REVIEW.md",
+      "jobs/reviews/J5989/TEST_RESULTS.txt",
+      "jobs/reviews/J5989/appledouble.py",
+      "jobs/reviews/J5989/paired_proposal.py",
+      "jobs/reviews/J5989/sweep_unified.py",
+      "jobs/reviews/J5989/test_copy_regressions.py",
+      "jobs/reviews/J5989/test_paired_proposal.py",
+      "jobs/reviews/J5989/test_revision.py"
+    ],
+    "hashes_json_entries": 11,
+    "hashes_json_mismatches": [],
+    "j4981_preflight_unchanged": true,
+    "j5926_sweep_unchanged": true,
+    "j5983_touched": [],
+    "merge_base": "78832a27b1aa0ed74e845e3daf928097c95b4036",
+    "outside_j5989": [],
+    "privacy": {
+      "email_count": 0,
+      "home_path_count": 0,
+      "ipv4_private_count": 0,
+      "local_domain_count": 0,
+      "local_scratch_path_hits_in_repo_checks": 12,
+      "observed_raw_metadata_published": false,
+      "observed_sha256_matches_j5984": true,
+      "share_url_count": 0,
+      "volumes_data_count": 0
+    }
+  },
+  "job": "J5998",
+  "producer_suites": {
+    "preflight_returncode": 0,
+    "preflight_summary": {
+      "checks": 67,
+      "failed": []
+    },
+    "unittest_ok": true,
+    "unittest_ran": 96,
+    "unittest_returncode": 0,
+    "unittest_seconds": 0.281
+  },
+  "recommendation": "FIX",
+  "reviewed_pr": 1131,
+  "reviewer": "gemini"
+}
