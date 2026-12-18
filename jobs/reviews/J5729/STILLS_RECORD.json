@@ -1,0 +1,230 @@
+{
+ "job": "J5729",
+ "ruling": "OWB jobs/reviews/J5717 REVIEW.md + STILL_DECISIONS.json (Codex acting Chief)",
+ "producer": "claudecode",
+ "reviewer": "codex (independent, pending)",
+ "accepted": false,
+ "p2_08a_recovery": {
+  "status": "RECOVERED_PENDING_INDEPENDENT_REVIEW",
+  "creates": 0,
+  "file": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5729_recovered_P2_08a_v02/P2_08a_start_v02.png",
+  "sha256": "506c71b9f42d159af5eccc6a3d35427851573d20de739ebdc0504914ded62ed7",
+  "nas_sha256_verified": true,
+  "flow_project": "https://flow.google.com/project/50cd9bba-f890-4aaa-b37d-b7129beda0d3",
+  "flow_project_title": "Dec 13 - 05:01",
+  "media_id": "7b021cd6-49c5-461e-a6fb-082dfd655787",
+  "generation_edit_id": "baa9849a-2f10-40c5-9f6d-562f1e910fe6",
+  "detail_prompt_exact_match_J5717_attempt": true,
+  "prompt_sha256": "bcb56b35f0b16fe92d29112c70e280c1965413ef585bfa2556873d6ca128ad28",
+  "flow_info": {
+   "created": "13 Dec 2026",
+   "model": "Nano Banana 2.1",
+   "aspect": "16:9",
+   "resolution": "1K",
+   "thinking": "High",
+   "title": "Physician treating patient in of\u2026"
+  },
+  "time_binding": "Gallery (newest first) puts this tile directly after J5711 P5:15a (receipt 05:26:34Z) and before J5717 P3:03a (attempt 05:49:50Z); the only Create in that window is J5717 P2:08a (attempt 05:49:14Z, guard read 05:49:31Z). Flow info shows date only.",
+  "download": "=s0 JPEG form (house make_still path is =s0-rw; house-path re-encode of the same media id = 9cc525af...; both 1376x768, same generation)",
+  "original_invalid_output_kept": "J5717_anchor_starts_v01/P2_08a_start_v01.png c668db69 (= J5711 P5:15a tile f67b3b83) untouched"
+ },
+ "stale_tile_fix": {
+  "method": "full virtual-scrolled gallery media-ID snapshot before arming (immutable *.pre_ids.json); guard refuses Create if a visible tile id is unknown; make_still treats every pre-existing src as old; after Create exactly one new media id must exist, its =s0 re-encode must equal the saved PNG byte-for-byte, and its Flow detail prompt must equal the submitted prompt; else output renamed .REJECTED_ATTRIBUTION and batch stops",
+  "selftest": "ATTRIBUTION_SELFTEST.json: all 26 prior saved J5711/J5717/J5718 stills re-encode byte-exactly from their own media ids; the J5717 P2:08a stale file maps to old tile f67b3b83, which the pre-snapshot contains",
+  "incident": "Run 1 (P4:09b): Create + save succeeded, then the driver post-check crashed clicking the new tile (gallery left scrolled to the bottom). Attribution completed by finish_attrib.py with no Create; driver fixed (attrib.click_tile) before run 2. P4:09b receipt therefore written by finish_attrib.py."
+ },
+ "manifest_sha256": "6689971f7643d8f50b00d4571d77834af8c3fef7a05f298e04baa42adf9d1f5b",
+ "base_route": "/Users/benjaminoats/YouTube/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/_mint_flow_v01_pass1.py",
+ "base_route_sha256": "aa1a51166be7b09e5a9a5034741a1e98438e755ba5375d28f1394fc07202d1ec",
+ "style_refs": [
+  {
+   "rel": "04_Generated-Clips/_style_refs/04_sunny_window_v01.jpg",
+   "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/_style_refs/04_sunny_window_v01.jpg",
+   "sha256": "cdb8b421fa121454bb62d9b6dfc1c782c7c95b1634d80c856bb95555cfdc4b45",
+   "width": 1920,
+   "height": 1080
+  },
+  {
+   "rel": "04_Generated-Clips/_style_refs/10_mint_jar_v01.jpg",
+   "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/_style_refs/10_mint_jar_v01.jpg",
+   "sha256": "311fe7b886f391eaabe32aabc0be1b1989e483dd814237c7095e3a118d423720",
+   "width": 1920,
+   "height": 1080
+  }
+ ],
+ "archive_reference_pixels_attached": false,
+ "picture_pass": false,
+ "video_generated": false,
+ "creates_total": 2,
+ "credits_total": 0,
+ "gbp": 0,
+ "rows": [
+  {
+   "row_id": "P4:09b",
+   "status": "PENDING_INDEPENDENT_REVIEW",
+   "file": "P4_09b_start_v02.png",
+   "sha256": "031b750154e5f7e3acfdf1c1b7203823b19bfa3eda6f9f2df0c7d740626e2435",
+   "bytes": 610600,
+   "size": [
+    1376,
+    768
+   ],
+   "nas_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5729_corrected_starts_v02/P4_09b_start_v02.png",
+   "nas_sha256_verified": true,
+   "mini_scratch_path": "/Volumes/MiniWork/scratch/J5729/media/04_Generated-Clips/J5729_corrected_starts_v02/P4_09b_start_v02.png",
+   "replaces": {
+    "file": "P4_09b_start_v01.png",
+    "dir": "J5717_anchor_starts_v01",
+    "kept": true
+   },
+   "j5717_fix": "Squire geometry rewritten as one literal clause replacing the contradictory v03 + J5717 geometry clauses: top-cap side fitting, tapered pear chamber, plain chamber/flask joint, separate lower-flask hose neck with mouthpiece; Liston spec unchanged; sponge/glass/air clear.",
+   "brief": "Stylised 3D animated historical scene, Pixar-meets-Arcane painterly lighting, rich period wood, brass and glass textures, no text, no letters, no numbers, no watermark, 16:9. Pale winter daylight in a wooden London operating theatre, Dec 1846; the Squire-type inhaler stands ready on a small table by the operating table while Liston looks on. Robert Liston (J5667 v02 \u00a74, accepted with 6-year age adjustment; anchor Wellcome L0012831): age 52, tall and broad-shouldered commanding surgeon, high receding/balding domed forehead with dark-to-lightly-greying wavy hair curling around the temples and sides above the ears, trim dark-greying side-whiskers along the cheeks, bare clean-shaven upper lip and chin; formal 1840s dark double-breasted frock coat with wide lapels kept ON (never shirtsleeves), dark waistcoat, high white shirt collar, dark cravat/stock. Identical across P4:09b, P5:02a, P5:02b and P5:03b. Degree of greying is a reconstruction choice. Squire-type ether inhaler per Wellcome L0057829 geometry (museum copy of the 1846 type), standing about knee-to-waist height on the small table, built in three stacked parts. TOP: a dark turned-wood cap with a tall urn-shaped finial; from the side of this cap, just above the rim of the glass, a short dark cylindrical side fitting sticks straight out horizontally with a small knob on its end. This is the only side fitting at the top. MIDDLE: a clear glass pear-shaped chamber, rounded and widest at the top just under the cap, tapering downward to a narrow glass neck, visibly stuffed with brown-gold natural sponge. The chamber's narrow neck plugs straight down into the narrow top neck of the flask; this glass-to-glass joint is plain, with no tap, no fitting and no tube attached to it. BOTTOM: a wide clear glass flask shaped like a bell, broad flat base flaring out from a narrow top neck. Low on one side of this flask, close to its base, a separate short horizontal neck with metal collars sticks out; the chunky dark wooden saddle-shaped mouthpiece is fitted on that lower neck, resting on the table, and the black flexible rubber tube starts beside it at that lower neck, loops wide around the outside of the flask and rises back over the flask's shoulder. No tube or tap leaves the sponge chamber or the joint between chamber and flask; no brass tap with a spout. The sponge is physically present; the glass and air are clear - no white cloud, vapour or mist inside or around the vessel. No spherical globe, no brass circulating loop, no cylindrical jar, no glass face cup. All paper, labels, books, bottles and documents blank and unlettered; any sourced wording is added in edit by J5662. Clear air: no smoke, steam, mist, vapour curls or visible gas anywhere (ether/chloroform depiction rule, J5684). Liston geometry (from the bound 1840 engraving, compared not copied, aged to 52): very tall, broad, upright stance, one hand resting on the table edge; large bald dome over the crown and front, with thick dark curly hair at the temples and sides above the ears; bushy curled side-whiskers running down the cheeks to the jaw corners, chin and upper lip clean; long dark double-breasted frock coat with two rows of buttons and a broad turned-down collar with wide lapels, high white collar and dark cravat. Inhaler in the foreground at one side, Liston behind it at the other.",
+   "brief_sha256": "b0f8216f092520a31885d486d6d6f227248bafa9d6ed43c3b44a11b8bdc1b630",
+   "geometry_refs": [
+    "liston_L0012831 21abd4773153fa7703eff3a82ebbd76b8ce4480b650621be7b9bdaf0f0e7c575",
+    "squire_L0057829 3adae8ba8aed9bd5175019a5058a6b943fc4b35ff661e85e1dbd7968b0cf0665"
+   ],
+   "prompt": "STYLE LOCK from the attached stills: the same premium Animistry-class 3D cartoon look, rounded stylised shapes, soft finished materials, warm sunlit cinematic light. Use them for look only; do not copy their objects or layout.\nLANDSCAPE 16:9 wide single still frame, the opening frame of a shot.\nHistory of Science locked look: premium Animistry-class 3D cartoon, finished materials, warm cinematic period light.\nStylised 3D animated historical scene, Pixar-meets-Arcane painterly lighting, rich period wood, brass and glass textures, no text, no letters, no numbers, no watermark, 16:9. Pale winter daylight in a wooden London operating theatre, Dec 1846; the Squire-type inhaler stands ready on a small table by the operating table while Liston looks on. Robert Liston (J5667 v02 \u00a74, accepted with 6-year age adjustment; anchor Wellcome L0012831): age 52, tall and broad-shouldered commanding surgeon, high receding/balding domed forehead with dark-to-lightly-greying wavy hair curling around the temples and sides above the ears, trim dark-greying side-whiskers along the cheeks, bare clean-shaven upper lip and chin; formal 1840s dark double-breasted frock coat with wide lapels kept ON (never shirtsleeves), dark waistcoat, high white shirt collar, dark cravat/stock. Identical across P4:09b, P5:02a, P5:02b and P5:03b. Degree of greying is a reconstruction choice. Squire-type ether inhaler per Wellcome L0057829 geometry (museum copy of the 1846 type), standing about knee-to-waist height on the small table, built in three stacked parts. TOP: a dark turned-wood cap with a tall urn-shaped finial; from the side of this cap, just above the rim of the glass, a short dark cylindrical side fitting sticks straight out horizontally with a small knob on its end. This is the only side fitting at the top. MIDDLE: a clear glass pear-shaped chamber, rounded and widest at the top just under the cap, tapering downward to a narrow glass neck, visibly stuffed with brown-gold natural sponge. The chamber's narrow neck plugs straight down into the narrow top neck of the flask; this glass-to-glass joint is plain, with no tap, no fitting and no tube attached to it. BOTTOM: a wide clear glass flask shaped like a bell, broad flat base flaring out from a narrow top neck. Low on one side of this flask, close to its base, a separate short horizontal neck with metal collars sticks out; the chunky dark wooden saddle-shaped mouthpiece is fitted on that lower neck, resting on the table, and the black flexible rubber tube starts beside it at that lower neck, loops wide around the outside of the flask and rises back over the flask's shoulder. No tube or tap leaves the sponge chamber or the joint between chamber and flask; no brass tap with a spout. The sponge is physically present; the glass and air are clear - no white cloud, vapour or mist inside or around the vessel. No spherical globe, no brass circulating loop, no cylindrical jar, no glass face cup. All paper, labels, books, bottles and documents blank and unlettered; any sourced wording is added in edit by J5662. Clear air: no smoke, steam, mist, vapour curls or visible gas anywhere (ether/chloroform depiction rule, J5684). Liston geometry (from the bound 1840 engraving, compared not copied, aged to 52): very tall, broad, upright stance, one hand resting on the table edge; large bald dome over the crown and front, with thick dark curly hair at the temples and sides above the ears; bushy curled side-whiskers running down the cheeks to the jaw corners, chin and upper lip clean; long dark double-breasted frock coat with two rows of buttons and a broad turned-down collar with wide lapels, high white collar and dark cravat. Inhaler in the foreground at one side, Liston behind it at the other. Opening frame only. No readable words, numbers, letters or text anywhere.\nHARD REJECT: photoreal photo, live-action, flat 2D, letterbox bars, watermark, text, captions, signs, UI, logos, Orbit orange robot, DNA helix.",
+   "prompt_sha256": "9e23add355947ca993759cb8fe657287c0ebb8f528cd5c70928b97a1fdfc8dce",
+   "generation": {
+    "media_id": "e2322ac6-a4c5-4185-90bd-66a1bbaff1a4",
+    "edit_url": "https://flow.google.com/project/50cd9bba-f890-4aaa-b37d-b7129beda0d3/edit/855fc507-ade9-4d99-a9a7-c789d8118897",
+    "flow_label": "Surgeon preparing historical eth\u2026",
+    "pre_create_gallery_ids": 29,
+    "post_create_gallery_ids": 30,
+    "tile_reencode_equals_saved": true,
+    "detail_prompt_exact": true,
+    "completed_by": "finish_attrib.py (driver post-check crashed on click; no Create in this step)"
+   },
+   "create_read": {
+    "read_at": "2026-12-13T07:46:07+00:00",
+    "models": [
+     "Nano Banana 2.1"
+    ],
+    "outputs": [
+     "x1"
+    ],
+    "aspects": [
+     "16:9"
+    ],
+    "qualities": [
+     "High"
+    ],
+    "prices": [
+     "Generating will use 0 credits"
+    ],
+    "balances": [
+     10030
+    ],
+    "ultra": true,
+    "account_sha256": "81a01c9d841483f444008cd69e98b26019e032ed75b5e33e17409a76c6525ce9",
+    "entitlement_read_at": "2026-12-13T07:46:06+00:00",
+    "settings_read_at": "2026-12-13T07:46:07+00:00"
+   },
+   "shared_accounting_before_create": null,
+   "balance_before": 10030,
+   "balance_after": 10030,
+   "credits": 0,
+   "takes": 1,
+   "retries": 0,
+   "generated_at": "2026-12-13T07:48:20Z"
+  },
+  {
+   "row_id": "P5:04b",
+   "status": "PENDING_INDEPENDENT_REVIEW",
+   "file": "P5_04b_start_v02.png",
+   "sha256": "7a2d6cd8a62d193b3bc9cd88b69e51e913606ea419da8b71072abb4d6444c270",
+   "bytes": 572211,
+   "size": [
+    1376,
+    768
+   ],
+   "nas_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5729_corrected_starts_v02/P5_04b_start_v02.png",
+   "nas_sha256_verified": true,
+   "mini_scratch_path": "/Volumes/MiniWork/scratch/J5729/media/04_Generated-Clips/J5729_corrected_starts_v02/P5_04b_start_v02.png",
+   "replaces": {
+    "file": "P5_04b_start_v01.png",
+    "dir": "J5717_anchor_starts_v01",
+    "kept": true
+   },
+   "j5717_fix": "All foreground paper and books removed (table holds only plates, decanters, glasses, lamp); Simpson v03 spec and J5717 geometry clause unchanged.",
+   "brief": "Stylised 3D animated historical scene, Pixar-meets-Arcane painterly lighting, rich period wood, brass and glass textures, no text, no letters, no numbers, no watermark, 16:9. Evening Edinburgh townhouse dining room, 52 Queen Street, Nov 1847, Simpson (36) holds up a small cut-glass bottle of clear liquid toward the lamp-lit room (lamp glow allowed; no flame smoke). James Young Simpson (J5684 ruling 6; J5667 v02 \u00a75, age-adjusted from the c.1860 Moffat photograph): age 36, broad-shouldered Scottish physician, slightly leaner and less grey than at 49, broad forehead, thick full wavy DARK hair to collar/nape length, moderate dark side-whiskers along the cheeks and jaw sides (never clean-shaven cheeks), bare upper lip and bare chin centre; formal 1847 dark frock coat, dark waistcoat, crisp white collar and white cravat; warm evening lamp-lit interior. Identical across P5:04b, P5:05a and P5:05b. Whisker fullness, hair colour and build remain FLAG reconstruction choices. All paper, labels, books, bottles and documents blank and unlettered; any sourced wording is added in edit by J5662. Clear air: no smoke, steam, mist, vapour curls or visible gas anywhere (ether/chloroform depiction rule, J5684). Simpson geometry (from the bound c.1860 photograph, compared not copied, made younger and leaner at 36): broad round face and heavy shoulders, wide forehead; thick wavy dark hair worn long, swept back and falling in loose waves to the collar at the back and sides; side-whiskers grow down the cheeks and meet in a short fringe under the jaw and chin, while the upper lip and the front of the chin stay bare; dark frock coat open over a dark waistcoat, small white cravat. Simpson standing at the dining table, waist-up, arm raised with the small bottle at eye level. The dining table in front of him holds only white dinner plates, cut-glass decanters, wine glasses and the brass oil lamp: there are no papers, no letters, no notes, no books, no cards and no documents anywhere on the table or in the foreground. The walls carry only plain dark framed paintings.",
+   "brief_sha256": "958f04df10bedeb0620754c5f7a7e13693af6c5d699d06077591626a84a17f87",
+   "geometry_refs": [
+    "simpson 55eb5c9bccbc86965e09cf67e0dc1cc3a192be51f417c4ee61238fc936d80b35"
+   ],
+   "prompt": "STYLE LOCK from the attached stills: the same premium Animistry-class 3D cartoon look, rounded stylised shapes, soft finished materials, warm sunlit cinematic light. Use them for look only; do not copy their objects or layout.\nLANDSCAPE 16:9 wide single still frame, the opening frame of a shot.\nHistory of Science locked look: premium Animistry-class 3D cartoon, finished materials, warm cinematic period light.\nStylised 3D animated historical scene, Pixar-meets-Arcane painterly lighting, rich period wood, brass and glass textures, no text, no letters, no numbers, no watermark, 16:9. Evening Edinburgh townhouse dining room, 52 Queen Street, Nov 1847, Simpson (36) holds up a small cut-glass bottle of clear liquid toward the lamp-lit room (lamp glow allowed; no flame smoke). James Young Simpson (J5684 ruling 6; J5667 v02 \u00a75, age-adjusted from the c.1860 Moffat photograph): age 36, broad-shouldered Scottish physician, slightly leaner and less grey than at 49, broad forehead, thick full wavy DARK hair to collar/nape length, moderate dark side-whiskers along the cheeks and jaw sides (never clean-shaven cheeks), bare upper lip and bare chin centre; formal 1847 dark frock coat, dark waistcoat, crisp white collar and white cravat; warm evening lamp-lit interior. Identical across P5:04b, P5:05a and P5:05b. Whisker fullness, hair colour and build remain FLAG reconstruction choices. All paper, labels, books, bottles and documents blank and unlettered; any sourced wording is added in edit by J5662. Clear air: no smoke, steam, mist, vapour curls or visible gas anywhere (ether/chloroform depiction rule, J5684). Simpson geometry (from the bound c.1860 photograph, compared not copied, made younger and leaner at 36): broad round face and heavy shoulders, wide forehead; thick wavy dark hair worn long, swept back and falling in loose waves to the collar at the back and sides; side-whiskers grow down the cheeks and meet in a short fringe under the jaw and chin, while the upper lip and the front of the chin stay bare; dark frock coat open over a dark waistcoat, small white cravat. Simpson standing at the dining table, waist-up, arm raised with the small bottle at eye level. The dining table in front of him holds only white dinner plates, cut-glass decanters, wine glasses and the brass oil lamp: there are no papers, no letters, no notes, no books, no cards and no documents anywhere on the table or in the foreground. The walls carry only plain dark framed paintings. Opening frame only. No readable words, numbers, letters or text anywhere.\nHARD REJECT: photoreal photo, live-action, flat 2D, letterbox bars, watermark, text, captions, signs, UI, logos, Orbit orange robot, DNA helix.",
+   "prompt_sha256": "6881e26e114420c8c7757fd2272eaa522f852a3d5a959348a7f2934af417aeac",
+   "generation": {
+    "media_id": "d3e7eb85-3017-4cf0-8df7-b0bab08417a7",
+    "edit_url": "https://flow.google.com/project/50cd9bba-f890-4aaa-b37d-b7129beda0d3/edit/7d2818ba-cab3-4aa5-9cf5-c6c417c4a70c",
+    "flow_label": "Man holding bottle in room",
+    "pre_create_gallery_ids": 30,
+    "post_create_gallery_ids": 31,
+    "tile_reencode_equals_saved": true,
+    "detail_prompt_exact": true,
+    "completed_by": "still_driver.py post-Create check"
+   },
+   "create_read": {
+    "read_at": "2026-12-13T07:49:03+00:00",
+    "models": [
+     "Nano Banana 2.1"
+    ],
+    "outputs": [
+     "x1"
+    ],
+    "aspects": [
+     "16:9"
+    ],
+    "qualities": [
+     "High"
+    ],
+    "prices": [
+     "Generating will use 0 credits"
+    ],
+    "balances": [
+     10030
+    ],
+    "ultra": true,
+    "account_sha256": "81a01c9d841483f444008cd69e98b26019e032ed75b5e33e17409a76c6525ce9",
+    "entitlement_read_at": "2026-12-13T07:49:02+00:00",
+    "settings_read_at": "2026-12-13T07:49:03+00:00"
+   },
+   "shared_accounting_before_create": {
+    "pending": false,
+    "liability": 0,
+    "live_balance": 10030,
+    "active_reservations": {
+     "HOS013_PASS1": {
+      "cap": 6600,
+      "film": "HOS:013",
+      "active": true
+     },
+     "HOS013_RETAKE1": {
+      "cap": 800,
+      "film": "HOS:013",
+      "active": true
+     },
+     "HOS013_RETAKE2": {
+      "cap": 200,
+      "film": "HOS:013",
+      "active": true
+     },
+     "HOS013_ROW63_T8": {
+      "cap": 24,
+      "film": "HOS:013",
+      "active": true
+     }
+    },
+    "read_at": "2026-12-13T07:49:01Z"
+   },
+   "balance_before": 10030,
+   "balance_after": 10030,
+   "credits": 0,
+   "takes": 1,
+   "retries": 0,
+   "generated_at": "2026-12-13T07:49:52Z"
+  }
+ ],
+ "written_at": "2026-12-13T07:50:39Z"
+}
