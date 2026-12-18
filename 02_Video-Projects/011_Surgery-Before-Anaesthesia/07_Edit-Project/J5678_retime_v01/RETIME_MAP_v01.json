@@ -1,0 +1,1298 @@
+{
+ "job": "J5678",
+ "boundary_s": 86.8,
+ "D_s": 72.88,
+ "delta_s": -13.92,
+ "derivative_sha256": "abb6d94bf8ac8755418b96290a7883f84dfb815885046d8297431e6040c7fbad",
+ "rule": "Every item with in >= 86.80 maps to t + delta; source windows, durations, order, overrides unchanged. Items wholly < 86.80 belong to the replaced opening and are rebuilt from take02 word timing, never shifted.",
+ "inputs": {
+  "07_Edit-Project/PICTURE_PLAN_v05.json": "5f17b3676b264acf7ba13d591c376652864a97736cd2daf102552eeaf6d01726",
+  "07_Edit-Project/OVERLAY_CUE_SCHEDULE_v02.json": "0bff2f8e81eda41ddb3bbb738cb51018d20f85bc1a7cd2906681becba474bb64",
+  "11_Upload-Package/Descriptions/surgery_long_description_v02.txt": "84b221f2fcb22b60fe49174ef4a69720e0f5e99d85df5e5ba088057c79aad8f7",
+  "02_Voiceover/stt/hos_011_vo_v01/words.srt": "a234c8be0cac809af1fa579daea5a0f9003ba7bfb456566a99bbc2a947f7ab44"
+ },
+ "problems": [
+  "cue P1:09c straddles 86.80",
+  "caption cue straddles 86.80"
+ ],
+ "picture": {
+  "downstream_rows": [
+   {
+    "row_id": "P2:01_card_p02",
+    "old_in_s": 86.8,
+    "old_out_s": 89.77,
+    "new_in_s": 72.88,
+    "new_out_s": 75.85,
+    "duration_s": 2.97
+   },
+   {
+    "row_id": "P2:02a",
+    "old_in_s": 89.77,
+    "old_out_s": 95.2,
+    "new_in_s": 75.85,
+    "new_out_s": 81.28,
+    "duration_s": 5.43
+   },
+   {
+    "row_id": "P2:02b",
+    "old_in_s": 95.2,
+    "old_out_s": 101.8,
+    "new_in_s": 81.28,
+    "new_out_s": 87.88,
+    "duration_s": 6.6
+   },
+   {
+    "row_id": "P2:03a",
+    "old_in_s": 101.8,
+    "old_out_s": 108.5,
+    "new_in_s": 87.88,
+    "new_out_s": 94.58,
+    "duration_s": 6.7
+   },
+   {
+    "row_id": "P2:04a_arch_davy_1800",
+    "old_in_s": 108.5,
+    "old_out_s": 113.5,
+    "new_in_s": 94.58,
+    "new_out_s": 99.58,
+    "duration_s": 5.0
+   },
+   {
+    "row_id": "P2:04b",
+    "old_in_s": 113.5,
+    "old_out_s": 121.2,
+    "new_in_s": 99.58,
+    "new_out_s": 107.28,
+    "duration_s": 7.7
+   },
+   {
+    "row_id": "P2:05a_arch_laughing_gas_broadside",
+    "old_in_s": 121.2,
+    "old_out_s": 125.76,
+    "new_in_s": 107.28,
+    "new_out_s": 111.84,
+    "duration_s": 4.56
+   },
+   {
+    "row_id": "P2:05b",
+    "old_in_s": 125.76,
+    "old_out_s": 133.3,
+    "new_in_s": 111.84,
+    "new_out_s": 119.38,
+    "duration_s": 7.54
+   },
+   {
+    "row_id": "P2:06a",
+    "old_in_s": 133.3,
+    "old_out_s": 139.52,
+    "new_in_s": 119.38,
+    "new_out_s": 125.6,
+    "duration_s": 6.22
+   },
+   {
+    "row_id": "P2:07a",
+    "old_in_s": 139.52,
+    "old_out_s": 147.5,
+    "new_in_s": 125.6,
+    "new_out_s": 133.58,
+    "duration_s": 7.98
+   },
+   {
+    "row_id": "P2:07b_cg_timeline_42yr",
+    "old_in_s": 147.5,
+    "old_out_s": 154.9,
+    "new_in_s": 133.58,
+    "new_out_s": 140.98,
+    "duration_s": 7.4
+   },
+   {
+    "row_id": "P2:08a",
+    "old_in_s": 154.9,
+    "old_out_s": 162.5,
+    "new_in_s": 140.98,
+    "new_out_s": 148.58,
+    "duration_s": 7.6
+   },
+   {
+    "row_id": "P2:09a",
+    "old_in_s": 162.5,
+    "old_out_s": 166.14,
+    "new_in_s": 148.58,
+    "new_out_s": 152.22,
+    "duration_s": 3.64
+   },
+   {
+    "row_id": "P2:09b_arch_long_1849",
+    "old_in_s": 166.14,
+    "old_out_s": 173.13,
+    "new_in_s": 152.22,
+    "new_out_s": 159.21,
+    "duration_s": 6.99
+   },
+   {
+    "row_id": "P2:10a",
+    "old_in_s": 173.13,
+    "old_out_s": 175.66,
+    "new_in_s": 159.21,
+    "new_out_s": 161.74,
+    "duration_s": 2.53
+   },
+   {
+    "row_id": "P3:01_card_p03",
+    "old_in_s": 175.66,
+    "old_out_s": 178.08,
+    "new_in_s": 161.74,
+    "new_out_s": 164.16,
+    "duration_s": 2.42
+   },
+   {
+    "row_id": "P3:02a",
+    "old_in_s": 178.08,
+    "old_out_s": 184.6,
+    "new_in_s": 164.16,
+    "new_out_s": 170.68,
+    "duration_s": 6.52
+   },
+   {
+    "row_id": "P3:03a",
+    "old_in_s": 184.6,
+    "old_out_s": 190.5,
+    "new_in_s": 170.68,
+    "new_out_s": 176.58,
+    "duration_s": 5.9
+   },
+   {
+    "row_id": "P3:03b",
+    "old_in_s": 190.5,
+    "old_out_s": 195.08,
+    "new_in_s": 176.58,
+    "new_out_s": 181.16,
+    "duration_s": 4.58
+   },
+   {
+    "row_id": "P3:04a",
+    "old_in_s": 195.08,
+    "old_out_s": 202.74,
+    "new_in_s": 181.16,
+    "new_out_s": 188.82,
+    "duration_s": 7.66
+   },
+   {
+    "row_id": "P3:04b",
+    "old_in_s": 202.74,
+    "old_out_s": 210.7,
+    "new_in_s": 188.82,
+    "new_out_s": 196.78,
+    "duration_s": 7.96
+   },
+   {
+    "row_id": "P3:05a",
+    "old_in_s": 210.7,
+    "old_out_s": 218.7,
+    "new_in_s": 196.78,
+    "new_out_s": 204.78,
+    "duration_s": 8.0
+   },
+   {
+    "row_id": "P3:05b",
+    "old_in_s": 218.7,
+    "old_out_s": 226.68,
+    "new_in_s": 204.78,
+    "new_out_s": 212.76,
+    "duration_s": 7.98
+   },
+   {
+    "row_id": "P3:06a",
+    "old_in_s": 226.68,
+    "old_out_s": 231.89,
+    "new_in_s": 212.76,
+    "new_out_s": 217.97,
+    "duration_s": 5.21
+   },
+   {
+    "row_id": "P3:06b",
+    "old_in_s": 231.89,
+    "old_out_s": 238.97,
+    "new_in_s": 217.97,
+    "new_out_s": 225.05,
+    "duration_s": 7.08
+   },
+   {
+    "row_id": "P3:07a",
+    "old_in_s": 238.97,
+    "old_out_s": 244.08,
+    "new_in_s": 225.05,
+    "new_out_s": 230.16,
+    "duration_s": 5.11
+   },
+   {
+    "row_id": "P3:08a",
+    "old_in_s": 244.08,
+    "old_out_s": 250.86,
+    "new_in_s": 230.16,
+    "new_out_s": 236.94,
+    "duration_s": 6.78
+   },
+   {
+    "row_id": "P3:08b",
+    "old_in_s": 250.86,
+    "old_out_s": 258.5,
+    "new_in_s": 236.94,
+    "new_out_s": 244.58,
+    "duration_s": 7.64
+   },
+   {
+    "row_id": "P3:09a_arch_ether_dome_1847",
+    "old_in_s": 258.5,
+    "old_out_s": 263.97,
+    "new_in_s": 244.58,
+    "new_out_s": 250.05,
+    "duration_s": 5.47
+   },
+   {
+    "row_id": "P3:10a",
+    "old_in_s": 263.97,
+    "old_out_s": 271.88,
+    "new_in_s": 250.05,
+    "new_out_s": 257.96,
+    "duration_s": 7.91
+   },
+   {
+    "row_id": "P4:01_card_p04",
+    "old_in_s": 271.88,
+    "old_out_s": 275.46,
+    "new_in_s": 257.96,
+    "new_out_s": 261.54,
+    "duration_s": 3.58
+   },
+   {
+    "row_id": "P4:02a",
+    "old_in_s": 275.46,
+    "old_out_s": 281.36,
+    "new_in_s": 261.54,
+    "new_out_s": 267.44,
+    "duration_s": 5.9
+   },
+   {
+    "row_id": "P4:02b",
+    "old_in_s": 281.36,
+    "old_out_s": 285.86,
+    "new_in_s": 267.44,
+    "new_out_s": 271.94,
+    "duration_s": 4.5
+   },
+   {
+    "row_id": "P4:03a_arch_letheon_patent",
+    "old_in_s": 285.86,
+    "old_out_s": 290.58,
+    "new_in_s": 271.94,
+    "new_out_s": 276.66,
+    "duration_s": 4.72
+   },
+   {
+    "row_id": "P4:03b",
+    "old_in_s": 290.58,
+    "old_out_s": 297.5,
+    "new_in_s": 276.66,
+    "new_out_s": 283.58,
+    "duration_s": 6.92
+   },
+   {
+    "row_id": "P4:04a",
+    "old_in_s": 297.5,
+    "old_out_s": 304.8,
+    "new_in_s": 283.58,
+    "new_out_s": 290.88,
+    "duration_s": 7.3
+   },
+   {
+    "row_id": "P4:04b",
+    "old_in_s": 304.8,
+    "old_out_s": 309.2,
+    "new_in_s": 290.88,
+    "new_out_s": 295.28,
+    "duration_s": 4.4
+   },
+   {
+    "row_id": "P4:04c_cg_anesthesia_etymology",
+    "old_in_s": 309.2,
+    "old_out_s": 314.5,
+    "new_in_s": 295.28,
+    "new_out_s": 300.58,
+    "duration_s": 5.3
+   },
+   {
+    "row_id": "P4:05a",
+    "old_in_s": 314.5,
+    "old_out_s": 319.5,
+    "new_in_s": 300.58,
+    "new_out_s": 305.58,
+    "duration_s": 5.0
+   },
+   {
+    "row_id": "P4:05b",
+    "old_in_s": 319.5,
+    "old_out_s": 326.94,
+    "new_in_s": 305.58,
+    "new_out_s": 313.02,
+    "duration_s": 7.44
+   },
+   {
+    "row_id": "P4:06a_cg_master_timeline",
+    "old_in_s": 326.94,
+    "old_out_s": 333.9,
+    "new_in_s": 313.02,
+    "new_out_s": 319.98,
+    "duration_s": 6.96
+   },
+   {
+    "row_id": "P4:07a",
+    "old_in_s": 333.9,
+    "old_out_s": 339.25,
+    "new_in_s": 319.98,
+    "new_out_s": 325.33,
+    "duration_s": 5.35
+   },
+   {
+    "row_id": "P4:07b",
+    "old_in_s": 339.25,
+    "old_out_s": 342.44,
+    "new_in_s": 325.33,
+    "new_out_s": 328.52,
+    "duration_s": 3.19
+   },
+   {
+    "row_id": "P4:08a",
+    "old_in_s": 342.44,
+    "old_out_s": 349.5,
+    "new_in_s": 328.52,
+    "new_out_s": 335.58,
+    "duration_s": 7.06
+   },
+   {
+    "row_id": "P4:08b_arch_ether_monument",
+    "old_in_s": 349.5,
+    "old_out_s": 354.8,
+    "new_in_s": 335.58,
+    "new_out_s": 340.88,
+    "duration_s": 5.3
+   },
+   {
+    "row_id": "P4:09a",
+    "old_in_s": 354.8,
+    "old_out_s": 360.2,
+    "new_in_s": 340.88,
+    "new_out_s": 346.28,
+    "duration_s": 5.4
+   },
+   {
+    "row_id": "P4:09b",
+    "old_in_s": 360.2,
+    "old_out_s": 366.26,
+    "new_in_s": 346.28,
+    "new_out_s": 352.34,
+    "duration_s": 6.06
+   },
+   {
+    "row_id": "P5:01_card_p05",
+    "old_in_s": 366.26,
+    "old_out_s": 371.03,
+    "new_in_s": 352.34,
+    "new_out_s": 357.11,
+    "duration_s": 4.77
+   },
+   {
+    "row_id": "P5:02a",
+    "old_in_s": 371.03,
+    "old_out_s": 374.8,
+    "new_in_s": 357.11,
+    "new_out_s": 360.88,
+    "duration_s": 3.77
+   },
+   {
+    "row_id": "P5:02b",
+    "old_in_s": 374.8,
+    "old_out_s": 379.84,
+    "new_in_s": 360.88,
+    "new_out_s": 365.92,
+    "duration_s": 5.04
+   },
+   {
+    "row_id": "P5:03a_arch_squire_inhaler_1846",
+    "old_in_s": 379.84,
+    "old_out_s": 387.8,
+    "new_in_s": 365.92,
+    "new_out_s": 373.88,
+    "duration_s": 7.96
+   },
+   {
+    "row_id": "P5:03b",
+    "old_in_s": 387.8,
+    "old_out_s": 395.2,
+    "new_in_s": 373.88,
+    "new_out_s": 381.28,
+    "duration_s": 7.4
+   },
+   {
+    "row_id": "P5:04a",
+    "old_in_s": 395.2,
+    "old_out_s": 401.96,
+    "new_in_s": 381.28,
+    "new_out_s": 388.04,
+    "duration_s": 6.76
+   },
+   {
+    "row_id": "P5:04b",
+    "old_in_s": 401.96,
+    "old_out_s": 409.5,
+    "new_in_s": 388.04,
+    "new_out_s": 395.58,
+    "duration_s": 7.54
+   },
+   {
+    "row_id": "P5:05a",
+    "old_in_s": 409.5,
+    "old_out_s": 415.48,
+    "new_in_s": 395.58,
+    "new_out_s": 401.56,
+    "duration_s": 5.98
+   },
+   {
+    "row_id": "P5:05b",
+    "old_in_s": 415.48,
+    "old_out_s": 420.5,
+    "new_in_s": 401.56,
+    "new_out_s": 406.58,
+    "duration_s": 5.02
+   },
+   {
+    "row_id": "P5:06a_arch_simpson_1847",
+    "old_in_s": 420.5,
+    "old_out_s": 426.8,
+    "new_in_s": 406.58,
+    "new_out_s": 412.88,
+    "duration_s": 6.3
+   },
+   {
+    "row_id": "P5:06b",
+    "old_in_s": 426.8,
+    "old_out_s": 429.63,
+    "new_in_s": 412.88,
+    "new_out_s": 415.71,
+    "duration_s": 2.83
+   },
+   {
+    "row_id": "P5:07a_arch_snow_chloroform_1858",
+    "old_in_s": 429.63,
+    "old_out_s": 437.6,
+    "new_in_s": 415.71,
+    "new_out_s": 423.68,
+    "duration_s": 7.97
+   },
+   {
+    "row_id": "P5:07b",
+    "old_in_s": 437.6,
+    "old_out_s": 444.14,
+    "new_in_s": 423.68,
+    "new_out_s": 430.22,
+    "duration_s": 6.54
+   },
+   {
+    "row_id": "P5:08a",
+    "old_in_s": 444.14,
+    "old_out_s": 451.8,
+    "new_in_s": 430.22,
+    "new_out_s": 437.88,
+    "duration_s": 7.66
+   },
+   {
+    "row_id": "P5:09a",
+    "old_in_s": 451.8,
+    "old_out_s": 458.5,
+    "new_in_s": 437.88,
+    "new_out_s": 444.58,
+    "duration_s": 6.7
+   },
+   {
+    "row_id": "P5:09b_cg_safety_stadium",
+    "old_in_s": 458.5,
+    "old_out_s": 465.74,
+    "new_in_s": 444.58,
+    "new_out_s": 451.82,
+    "duration_s": 7.24
+   },
+   {
+    "row_id": "P5:10a",
+    "old_in_s": 465.74,
+    "old_out_s": 473.6,
+    "new_in_s": 451.82,
+    "new_out_s": 459.68,
+    "duration_s": 7.86
+   },
+   {
+    "row_id": "P5:11a",
+    "old_in_s": 473.6,
+    "old_out_s": 481.2,
+    "new_in_s": 459.68,
+    "new_out_s": 467.28,
+    "duration_s": 7.6
+   },
+   {
+    "row_id": "P5:11b",
+    "old_in_s": 481.2,
+    "old_out_s": 486.81,
+    "new_in_s": 467.28,
+    "new_out_s": 472.89,
+    "duration_s": 5.61
+   },
+   {
+    "row_id": "P5:12a_cg_anesthetist_monitor",
+    "old_in_s": 486.81,
+    "old_out_s": 491.2,
+    "new_in_s": 472.89,
+    "new_out_s": 477.28,
+    "duration_s": 4.39
+   },
+   {
+    "row_id": "P5:13a",
+    "old_in_s": 491.2,
+    "old_out_s": 497.05,
+    "new_in_s": 477.28,
+    "new_out_s": 483.13,
+    "duration_s": 5.85
+   },
+   {
+    "row_id": "P5:13b",
+    "old_in_s": 497.05,
+    "old_out_s": 502.55,
+    "new_in_s": 483.13,
+    "new_out_s": 488.63,
+    "duration_s": 5.5
+   },
+   {
+    "row_id": "P5:14a",
+    "old_in_s": 502.55,
+    "old_out_s": 510.34,
+    "new_in_s": 488.63,
+    "new_out_s": 496.42,
+    "duration_s": 7.79
+   },
+   {
+    "row_id": "P5:14b",
+    "old_in_s": 510.34,
+    "old_out_s": 516.5,
+    "new_in_s": 496.42,
+    "new_out_s": 502.58,
+    "duration_s": 6.16
+   },
+   {
+    "row_id": "P5:15a",
+    "old_in_s": 516.5,
+    "old_out_s": 524.2,
+    "new_in_s": 502.58,
+    "new_out_s": 510.28,
+    "duration_s": 7.7
+   },
+   {
+    "row_id": "P5:16a",
+    "old_in_s": 524.2,
+    "old_out_s": 528.2,
+    "new_in_s": 510.28,
+    "new_out_s": 514.28,
+    "duration_s": 4.0
+   },
+   {
+    "row_id": "P5:16b_closing_watch_and_globe",
+    "old_in_s": 528.2,
+    "old_out_s": 532.72,
+    "new_in_s": 514.28,
+    "new_out_s": 518.8,
+    "duration_s": 4.52
+   },
+   {
+    "row_id": "P5:17_cream_end_card",
+    "old_in_s": 532.72,
+    "old_out_s": 535.3,
+    "new_in_s": 518.8,
+    "new_out_s": 521.38,
+    "duration_s": 2.58
+   }
+  ],
+  "opening_rows_to_rebuild": [
+   {
+    "row_id": "P1:01a",
+    "old_in_s": 0.0,
+    "old_out_s": 3.16,
+    "vo_excerpt": "Before 1846, the best surgeon in the world"
+   },
+   {
+    "row_id": "P1:01b",
+    "old_in_s": 3.16,
+    "old_out_s": 6.34,
+    "vo_excerpt": "was simply the fastest one. Why?"
+   },
+   {
+    "row_id": "P1:02a",
+    "old_in_s": 6.34,
+    "old_out_s": 10.98,
+    "vo_excerpt": "Because the patient was awake for every second of it, and in Europe and America,"
+   },
+   {
+    "row_id": "P1:02b",
+    "old_in_s": 10.98,
+    "old_out_s": 14.28,
+    "vo_excerpt": "nobody knew how to stop the pain."
+   },
+   {
+    "row_id": "P1:03a",
+    "old_in_s": 14.28,
+    "old_out_s": 18.62,
+    "vo_excerpt": "In London, one surgeon was famous for his speed. His students timed him"
+   },
+   {
+    "row_id": "P1:03b",
+    "old_in_s": 18.62,
+    "old_out_s": 22.8,
+    "vo_excerpt": "with their pocket watches, and he could take off a leg in just a few minutes."
+   },
+   {
+    "row_id": "P1:04a",
+    "old_in_s": 22.8,
+    "old_out_s": 26.78,
+    "vo_excerpt": "Then in one week in the autumn of 1846,"
+   },
+   {
+    "row_id": "P1:04b_cg_stopwatch_scale",
+    "old_in_s": 26.78,
+    "old_out_s": 29.1,
+    "vo_excerpt": "all of that changed."
+   },
+   {
+    "row_id": "P1:05a",
+    "old_in_s": 29.1,
+    "old_out_s": 35.8,
+    "vo_excerpt": "In Boston, a dentist held a glass globe to a young man's face, and the young man felt nothing at all."
+   },
+   {
+    "row_id": "P1:05b",
+    "old_in_s": 35.8,
+    "old_out_s": 40.5,
+    "vo_excerpt": "So how do you put a person safely to sleep and bring them back again?"
+   },
+   {
+    "row_id": "P1:06a",
+    "old_in_s": 40.5,
+    "old_out_s": 47.4,
+    "vo_excerpt": "Who worked it out first? And why did the men who found it spend the rest of their lives arguing about it?"
+   },
+   {
+    "row_id": "P1:07a_cg_three_chapters_map",
+    "old_in_s": 47.4,
+    "old_out_s": 52.89,
+    "vo_excerpt": "By the end of this film, you'll know how a party trick, a country doctor,"
+   },
+   {
+    "row_id": "P1:07b",
+    "old_in_s": 52.89,
+    "old_out_s": 59.5,
+    "vo_excerpt": "and a room full of doubters turned surgery from a race into something you could sleep through."
+   },
+   {
+    "row_id": "P1:08a",
+    "old_in_s": 59.5,
+    "old_out_s": 66.4,
+    "vo_excerpt": "Picture yourself in 1840 about to have an operation. There's no injection, no mask,"
+   },
+   {
+    "row_id": "P1:08b",
+    "old_in_s": 66.4,
+    "old_out_s": 72.0,
+    "vo_excerpt": "no sleep, just a strong drink perhaps and a few people to hold you still."
+   },
+   {
+    "row_id": "P1:09a",
+    "old_in_s": 72.0,
+    "old_out_s": 78.2,
+    "vo_excerpt": "What would you want most from your surgeon? Not a gentle touch. Speed."
+   },
+   {
+    "row_id": "P1:09b",
+    "old_in_s": 78.2,
+    "old_out_s": 81.68,
+    "vo_excerpt": "Surgeons had wished for something better for centuries,"
+   },
+   {
+    "row_id": "P1:09c",
+    "old_in_s": 81.68,
+    "old_out_s": 86.8,
+    "vo_excerpt": "and the strange thing is the answer had already been written down nearly fifty years earlier."
+   }
+  ],
+  "old_picture_extent_s": 535.3,
+  "new_picture_extent_s": 521.38,
+  "parts": [
+   {
+    "part": 1,
+    "title": "The Fastest Knife",
+    "old_in_s": 0.0,
+    "new_in_s": 0.0,
+    "old_out_s": 86.8,
+    "new_out_s": 72.88
+   },
+   {
+    "part": 2,
+    "title": "A Gas That Made People Laugh",
+    "old_in_s": 86.8,
+    "new_in_s": 72.88,
+    "old_out_s": 175.66,
+    "new_out_s": 161.74
+   },
+   {
+    "part": 3,
+    "title": "This Is No Humbug",
+    "old_in_s": 175.66,
+    "new_in_s": 161.74,
+    "old_out_s": 271.88,
+    "new_out_s": 257.96
+   },
+   {
+    "part": 4,
+    "title": "The Fight Over Who Was First",
+    "old_in_s": 271.88,
+    "new_in_s": 257.96,
+    "old_out_s": 366.26,
+    "new_out_s": 352.34
+   },
+   {
+    "part": 5,
+    "title": "Across the Ocean",
+    "old_in_s": 366.26,
+    "new_in_s": 352.34,
+    "old_out_s": 535.3,
+    "new_out_s": 521.38
+   }
+  ]
+ },
+ "overlay_cues": {
+  "shifted": [
+   {
+    "row_id": "P2:02a",
+    "kind": "when",
+    "text": "Bristol, 1800",
+    "old_in_s": 88.94,
+    "new_in_s": 75.02,
+    "old_out_s": 90.94,
+    "new_out_s": 77.02
+   },
+   {
+    "row_id": "P2:02a",
+    "kind": "who",
+    "text": "Humphry Davy (1778\u20131829) \u2014 Bristol chemist",
+    "old_in_s": 91.58,
+    "new_in_s": 77.66,
+    "old_out_s": 94.78,
+    "new_out_s": 80.86
+   },
+   {
+    "row_id": "P2:06a",
+    "kind": "when",
+    "text": "The next morning",
+    "old_in_s": 141.24,
+    "new_in_s": 127.32,
+    "old_out_s": 143.24,
+    "new_out_s": 129.32
+   },
+   {
+    "row_id": "P2:07a",
+    "kind": "who",
+    "text": "Crawford Long (1815\u20131878) \u2014 Georgia physician",
+    "old_in_s": 146.4,
+    "new_in_s": 132.48,
+    "old_out_s": 149.6,
+    "new_out_s": 135.68
+   },
+   {
+    "row_id": "P2:09b_arch_long_1849",
+    "kind": "when",
+    "text": "Seven years later",
+    "old_in_s": 168.68,
+    "new_in_s": 154.76,
+    "old_out_s": 170.68,
+    "new_out_s": 156.76
+   },
+   {
+    "row_id": "P3:02a",
+    "kind": "when",
+    "text": "Hartford",
+    "old_in_s": 176.66,
+    "new_in_s": 162.74,
+    "old_out_s": 178.66,
+    "new_out_s": 164.74
+   },
+   {
+    "row_id": "P3:02a",
+    "kind": "who",
+    "text": "Horace Wells (1815\u20131848) \u2014 Connecticut dentist",
+    "old_in_s": 179.64,
+    "new_in_s": 165.72,
+    "old_out_s": 182.84,
+    "new_out_s": 168.92
+   },
+   {
+    "row_id": "P3:03a",
+    "kind": "when",
+    "text": "The next day",
+    "old_in_s": 185.0,
+    "new_in_s": 171.08,
+    "old_out_s": 187.0,
+    "new_out_s": 173.08
+   },
+   {
+    "row_id": "P3:05a",
+    "kind": "who",
+    "text": "William T. G. Morton (1819\u20131868) \u2014 Boston dentist",
+    "old_in_s": 215.62,
+    "new_in_s": 201.7,
+    "old_out_s": 218.82,
+    "new_out_s": 204.9
+   },
+   {
+    "row_id": "P3:05b",
+    "kind": "label",
+    "text": "ETHER",
+    "old_in_s": 222.44,
+    "new_in_s": 208.52,
+    "old_out_s": 224.44,
+    "new_out_s": 210.52
+   },
+   {
+    "row_id": "P3:06a",
+    "kind": "when",
+    "text": "16 October 1846",
+    "old_in_s": 225.14,
+    "new_in_s": 211.22,
+    "old_out_s": 227.14,
+    "new_out_s": 213.22
+   },
+   {
+    "row_id": "P3:08a",
+    "kind": "who",
+    "text": "John Collins Warren (1778\u20131856) \u2014 Boston surgeon",
+    "old_in_s": 245.58,
+    "new_in_s": 231.66,
+    "old_out_s": 248.78,
+    "new_out_s": 234.86
+   },
+   {
+    "row_id": "P4:02b",
+    "kind": "fact",
+    "text": "Patent",
+    "old_in_s": 288.8,
+    "new_in_s": 274.88,
+    "old_out_s": 290.8,
+    "new_out_s": 276.88
+   },
+   {
+    "row_id": "P4:04a",
+    "kind": "when",
+    "text": "A month after",
+    "old_in_s": 298.6,
+    "new_in_s": 284.68,
+    "old_out_s": 300.6,
+    "new_out_s": 286.68
+   },
+   {
+    "row_id": "P4:04a",
+    "kind": "who",
+    "text": "Oliver Wendell Holmes (1809\u20131894) \u2014 physician and poet",
+    "old_in_s": 302.56,
+    "new_in_s": 288.64,
+    "old_out_s": 305.76,
+    "new_out_s": 291.84
+   },
+   {
+    "row_id": "P4:04c_cg_anesthesia_etymology",
+    "kind": "label",
+    "text": "ANAESTHESIA",
+    "old_in_s": 310.0,
+    "new_in_s": 296.08,
+    "old_out_s": 312.0,
+    "new_out_s": 298.08
+   },
+   {
+    "row_id": "P4:05b",
+    "kind": "who",
+    "text": "Charles T. Jackson (1805\u20131880) \u2014 Boston chemist",
+    "old_in_s": 322.66,
+    "new_in_s": 308.74,
+    "old_out_s": 325.86,
+    "new_out_s": 311.94
+   },
+   {
+    "row_id": "P4:06a_cg_master_timeline",
+    "kind": "data",
+    "text": "Two years earlier",
+    "old_in_s": 328.42,
+    "new_in_s": 314.5,
+    "old_out_s": 330.42,
+    "new_out_s": 316.5
+   },
+   {
+    "row_id": "P4:08a",
+    "kind": "when",
+    "text": "Public garden",
+    "old_in_s": 350.72,
+    "new_in_s": 336.8,
+    "old_out_s": 352.72,
+    "new_out_s": 338.8
+   },
+   {
+    "row_id": "P4:09a",
+    "kind": "fact",
+    "text": "No claimant named",
+    "old_in_s": 359.02,
+    "new_in_s": 345.1,
+    "old_out_s": 361.02,
+    "new_out_s": 347.1
+   },
+   {
+    "row_id": "P5:02a",
+    "kind": "when",
+    "text": "London, 21 December 1846",
+    "old_in_s": 370.46,
+    "new_in_s": 356.54,
+    "old_out_s": 371.8,
+    "new_out_s": 357.88
+   },
+   {
+    "row_id": "P1:03a",
+    "kind": "who",
+    "text": "Robert Liston (1794\u20131847) \u2014 London surgeon",
+    "old_in_s": 371.8,
+    "new_in_s": 357.88,
+    "old_out_s": 375.0,
+    "new_out_s": 361.08
+   },
+   {
+    "row_id": "P5:04b",
+    "kind": "when",
+    "text": "Next year, Edinburgh",
+    "old_in_s": 403.04,
+    "new_in_s": 389.12,
+    "old_out_s": 405.04,
+    "new_out_s": 391.12
+   },
+   {
+    "row_id": "P5:04b",
+    "kind": "who",
+    "text": "James Young Simpson (1811\u20131870) \u2014 Edinburgh obstetrician",
+    "old_in_s": 405.78,
+    "new_in_s": 391.86,
+    "old_out_s": 408.98,
+    "new_out_s": 395.06
+   },
+   {
+    "row_id": "P5:05a",
+    "kind": "label",
+    "text": "CHLOROFORM",
+    "old_in_s": 413.24,
+    "new_in_s": 399.32,
+    "old_out_s": 415.24,
+    "new_out_s": 401.32
+   },
+   {
+    "row_id": "P5:06b",
+    "kind": "when",
+    "text": "1853",
+    "old_in_s": 427.9,
+    "new_in_s": 413.98,
+    "old_out_s": 429.9,
+    "new_out_s": 415.98
+   },
+   {
+    "row_id": "P5:06b",
+    "kind": "who",
+    "text": "John Snow (1813\u20131858) \u2014 London physician",
+    "old_in_s": 431.54,
+    "new_in_s": 417.62,
+    "old_out_s": 434.74,
+    "new_out_s": 420.82
+   },
+   {
+    "row_id": "P5:09a",
+    "kind": "when",
+    "text": "Today",
+    "old_in_s": 452.72,
+    "new_in_s": 438.8,
+    "old_out_s": 454.72,
+    "new_out_s": 440.8
+   },
+   {
+    "row_id": "P5:09b_cg_safety_stadium",
+    "kind": "data",
+    "text": "1 in 100,000",
+    "old_in_s": 460.58,
+    "new_in_s": 446.66,
+    "old_out_s": 462.58,
+    "new_out_s": 448.66
+   },
+   {
+    "row_id": "P5:09b_cg_safety_stadium",
+    "kind": "data",
+    "text": "90,000 people",
+    "old_in_s": 464.94,
+    "new_in_s": 451.02,
+    "old_out_s": 466.94,
+    "new_out_s": 453.02
+   },
+   {
+    "row_id": "P5:11a",
+    "kind": "label",
+    "text": "ANAESTHETIST",
+    "old_in_s": 477.48,
+    "new_in_s": 463.56,
+    "old_out_s": 479.48,
+    "new_out_s": 465.56
+   }
+  ],
+  "opening_rebuild": [
+   {
+    "row_id": "P1:01a",
+    "kind": "when",
+    "text": "Before 1846",
+    "in_s": 0.38
+   },
+   {
+    "row_id": "P1:01b",
+    "kind": "label",
+    "text": "FASTEST",
+    "in_s": 4.24
+   },
+   {
+    "row_id": "P1:02a",
+    "kind": "when",
+    "text": "Europe & America",
+    "in_s": 10.4
+   },
+   {
+    "row_id": "P1:04a",
+    "kind": "when",
+    "text": "Autumn 1846",
+    "in_s": 25.28
+   },
+   {
+    "row_id": "P1:05a",
+    "kind": "label",
+    "text": "GLASS GLOBE",
+    "in_s": 31.42
+   },
+   {
+    "row_id": "P1:08a",
+    "kind": "when",
+    "text": "1840",
+    "in_s": 61.04
+   }
+  ],
+  "held_unchanged_count": 12,
+  "note": "J5662 graphics/credit repairs (merged) and J5668 scene corrections must be folded in before one combined schedule is final; P1:07a promise graphic is provisional per J5663."
+ },
+ "credits": {
+  "shifted": [
+   {
+    "row_id": "P2:04a_arch_davy_1800",
+    "kind": "archive_credit",
+    "text": "Davy, Researches (1800), p. 556",
+    "old_in_s": 108.5,
+    "new_in_s": 94.58,
+    "old_out_s": 113.5,
+    "new_out_s": 99.58
+   },
+   {
+    "row_id": "P2:05a_arch_laughing_gas_broadside",
+    "kind": "archive_credit",
+    "text": "Gillray (1802), Library of Congress / Commons",
+    "old_in_s": 121.2,
+    "new_in_s": 107.28,
+    "old_out_s": 125.76,
+    "new_out_s": 111.84
+   },
+   {
+    "row_id": "P2:09b_arch_long_1849",
+    "kind": "archive_credit",
+    "text": "Long, Southern Med. & Surg. J. (Dec 1849)",
+    "old_in_s": 166.14,
+    "new_in_s": 152.22,
+    "old_out_s": 173.13,
+    "new_out_s": 159.21
+   },
+   {
+    "row_id": "P3:05b",
+    "kind": "archive_credit",
+    "text": "Morton inhaler replica, Wellcome / CC BY 4.0",
+    "old_in_s": 218.7,
+    "new_in_s": 204.78,
+    "old_out_s": 226.68,
+    "new_out_s": 212.76
+   },
+   {
+    "row_id": "P3:09a_arch_ether_dome_1847",
+    "kind": "archive_credit",
+    "text": "Southworth & Hawes (1847), Getty / Commons",
+    "old_in_s": 258.5,
+    "new_in_s": 244.58,
+    "old_out_s": 263.97,
+    "new_out_s": 250.05
+   },
+   {
+    "row_id": "P4:03a_arch_letheon_patent",
+    "kind": "archive_credit",
+    "text": "US Patent No. 4,848 (12 Nov 1846), NLM / USPTO",
+    "old_in_s": 285.86,
+    "new_in_s": 271.94,
+    "old_out_s": 290.58,
+    "new_out_s": 276.66
+   },
+   {
+    "row_id": "P4:08b_arch_ether_monument",
+    "kind": "archive_credit",
+    "text": "Ether Monument (1868), Boston Public Garden / CC0",
+    "old_in_s": 349.5,
+    "new_in_s": 335.58,
+    "old_out_s": 354.8,
+    "new_out_s": 340.88
+   },
+   {
+    "row_id": "P5:03a_arch_squire_inhaler_1846",
+    "kind": "archive_credit",
+    "text": "Squire Ether Inhaler (1846), Wellcome / CC BY 4.0",
+    "old_in_s": 379.84,
+    "new_in_s": 365.92,
+    "old_out_s": 387.8,
+    "new_out_s": 373.88
+   },
+   {
+    "row_id": "P5:04a",
+    "kind": "archive_credit",
+    "text": "E. Board, Liston Operating (1846), Wellcome / CC BY 4.0",
+    "old_in_s": 395.2,
+    "new_in_s": 381.28,
+    "old_out_s": 401.96,
+    "new_out_s": 388.04
+   },
+   {
+    "row_id": "P5:06a_arch_simpson_1847",
+    "kind": "archive_credit",
+    "text": "Simpson, Account of a New Anaesthetic Agent (1847)",
+    "old_in_s": 420.5,
+    "new_in_s": 406.58,
+    "old_out_s": 426.8,
+    "new_out_s": 412.88
+   },
+   {
+    "row_id": "P5:07a_arch_snow_chloroform_1858",
+    "kind": "archive_credit",
+    "text": "Snow, On Chloroform (1858), Countway / Commons",
+    "old_in_s": 429.63,
+    "new_in_s": 415.71,
+    "old_out_s": 437.6,
+    "new_out_s": 423.68
+   },
+   {
+    "row_id": "P5:14a",
+    "kind": "archive_credit",
+    "text": "Cheyne, Antiseptic Surgery (1882), Wellcome / CC BY 4.0",
+    "old_in_s": 502.55,
+    "new_in_s": 488.63,
+    "old_out_s": 510.34,
+    "new_out_s": 496.42
+   },
+   {
+    "row_id": "P1:03a",
+    "kind": "portrait_credit",
+    "text": "Portrait: C. Turner (1840), Wellcome / CC BY 4.0",
+    "old_in_s": 371.8,
+    "new_in_s": 357.88,
+    "old_out_s": 375.0,
+    "new_out_s": 361.08
+   },
+   {
+    "row_id": "P2:02a",
+    "kind": "portrait_credit",
+    "text": "H. Davy, engr. W. Walker (1830), Wellcome / CC BY 4.0",
+    "old_in_s": 91.58,
+    "new_in_s": 77.66,
+    "old_out_s": 94.78,
+    "new_out_s": 80.86
+   },
+   {
+    "row_id": "P2:07a",
+    "kind": "portrait_credit",
+    "text": "C. W. Long, Wellcome / CC BY 4.0",
+    "old_in_s": 146.4,
+    "new_in_s": 132.48,
+    "old_out_s": 149.6,
+    "new_out_s": 135.68
+   }
+  ],
+  "opening_rebuild": [
+   {
+    "row_id": "P1:09b",
+    "kind": "archive_credit",
+    "text": "Par\u00e9 instruments, Wellcome / CC BY 4.0",
+    "in_s": 78.2
+   }
+  ]
+ },
+ "chapters": {
+  "description_v02": [
+   {
+    "old": "0:00",
+    "new": "0:00",
+    "new_s": 0,
+    "title": "The fastest knife in London"
+   },
+   {
+    "old": "1:27",
+    "new": "1:13",
+    "new_s": 73.08,
+    "title": "A gas that made people laugh"
+   },
+   {
+    "old": "2:56",
+    "new": "2:42",
+    "new_s": 162.08,
+    "title": "\"This is no humbug\""
+   },
+   {
+    "old": "4:32",
+    "new": "4:18",
+    "new_s": 258.08,
+    "title": "The fight over who was first"
+   },
+   {
+    "old": "6:06",
+    "new": "5:52",
+    "new_s": 352.08,
+    "title": "Across the ocean"
+   }
+  ],
+  "note": "Chapter 1 (0:00) title kept until the new opening chapter title is confirmed; part boundary 1:27 old -> new from 86.80+delta. Rounding to whole seconds for YouTube."
+ },
+ "captions": {
+  "original_cues": 193,
+  "downstream_cues_shifted": 158,
+  "opening_cues_replaced_by_take02_stt": 34,
+  "straddling": 1,
+  "opening_source": "02_Voiceover/J5702/stt_take02/words.srt"
+ },
+ "still_to_do": [
+  "music bed + end-screen window: no music/end-screen timestamps found in PICTURE_PLAN_v05 or OVERLAY_CUE_SCHEDULE_v02; locate in assembly config (prepare_assembly_v01.py) and shift by delta",
+  "opening rows: new <=8 s rows from take02 word timing, answer image (ether apparatus + patient/surgeon) by 5 s, using only J5668-accepted cleared plates",
+  "fold J5662 corrected graphics/credits and J5668 corrected scene windows into one combined cue/credit schedule; rerun label/credit checks",
+  "accepted-input hashes + composite-frame checks for J5669"
+ ],
+ "problems_resolved": {
+  "cue P1:09c straddles 86.80": "Opening card on the retained bridge \"nearly fifty years earlier\" (row window 81.68-86.80): rebuilt from take02 word timing, not shifted.",
+  "caption cue straddles 86.80": "Single original caption cue running into the 86.80 boundary: the opening captions are replaced wholesale by take02 STT; downstream captions start from the first cue >= 86.80."
+ }
+}
