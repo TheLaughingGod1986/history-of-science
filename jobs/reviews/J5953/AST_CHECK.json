@@ -1,0 +1,27 @@
+{
+ "base": "J5931 still_driver.py sha256 22bb0bf23b29397565c50925fbe5b416a3f9046c497892e81a04dfc676eaae36",
+ "new": "J5953 still_driver.py sha256 780e52271346975a7a1481e9b6e8d8264f05b38f631c50d128a55113732d5e29",
+ "functions": {
+  "sha": "identical",
+  "now": "identical",
+  "tag": "identical",
+  "load_rows": "differs",
+  "stage_prior": "identical",
+  "patch_settle": "identical",
+  "R": "identical",
+  "prompt_for": "identical",
+  "setup_paths": "identical",
+  "style_refs": "identical",
+  "dry_run": "differs",
+  "_sync_fd": "identical",
+  "_sync_dir": "identical",
+  "ensure_durable_dir": "identical",
+  "durable_new_file": "identical",
+  "persist_pre_create": "identical",
+  "gated_create": "identical",
+  "recovery_check": "identical",
+  "submit": "differs"
+ },
+ "identical": 16,
+ "total": 19
+}
