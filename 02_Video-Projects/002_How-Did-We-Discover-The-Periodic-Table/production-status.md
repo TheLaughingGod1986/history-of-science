@@ -384,3 +384,20 @@ Repository checks, clean worktree: ALL CHECKS PASS (J1129_COMPLETION_CHECKS.txt)
 - **Verified unsponsored:** `PACKAGE_MANIFEST.json`, `PACKAGE_UPLOAD_RESULT_2026-09-11_{premiere,shorts}.json`, `SHORTS_UPLOAD_INDEX.json` (`affiliate: none/null`), and live descriptions confirm zero sponsorships, endorsements, or paid placements. Pre-edit `npm run lint:package -- --film 002`: `SKIP` (already public; exit 0).
 - **Studio (`CDP 9460`, `reuse_page`, `desk-lock.sh youtube-buffer`, one setting per save, reload-verified `04:06:01Z–04:10:00Z`):** Set `Paid promotion = No` on `AL_-qlWko_g` (long) and Shorts `uU12JA5rMWg`, `nFQRWmpulTQ`, `CnHwX1L9XHg`, `nba0-f7PPeU`, `LanTHJckYx8`. All 6 reload-verified `Paid No = true`, `Not MFK = true`, `Altered Yes = true`, `Public`, `Save` disabled, unchanged title/description/Related/A/B controls, zero prompts.
 - **Post-session API (`04:10:25Z`) & `channel:audit` (`04:10:27Z`):** All 6 return `hasPaidProductPlacement: false` with exact title/desc/tags/privacy/MFK/comment parity; `npm run channel:audit`: `80 videos, 0 errors.` (£0 spend; pending Chief review.)
+
+## trim_J6347 — Live opening retention trim (18 Dec 2026, gemini)
+
+- **Authority:** Ben's retention-trim rule (`AGENTS.md`, 11 Dec 2026) and 18 Dec 2026 sweep (*"Can we go through all our channels and any film we can trim and improve let's do so"*); Chief ruling in orbit-with-ben `jobs/reviews/J6347/CHIEF_RULING.md` (Cut A only).
+- **Before retention (YouTube Analytics, 18 Dec 2026):** `162` views, `~1,170` impressions. Curve: `102%` at `0:05`, `75%` at `0:10`, `68%` at `0:16`, `61%` at `0:21`, `51%` at `0:27`, `49%` at `0:32`, then flat `46–51%` to `0:54` once the story starts (*"Look around. Iron in a nail."*).
+- **Cut A (`Studio Editor > Trim and cut`, CDP `9224`, `reuse_page`, no public playback):**
+  - **In / out (original 24 fps timeline):** `0:06:00` to `0:26:00` (`videoSegments`: `0–6,041 ms` + `26,039–540,583 ms`).
+  - **Seconds removed:** **`19.998 s`** (nominal `20.000 s` / `480` frames at 24 fps). Removes the two extra rhetorical questions and the *"We climb inside the moment..."* promise; zero clipped words verified on master waveform, `faster-whisper` splice test (`"empty?"` ends `5.64 s`, `"This"` starts `6.18 s`), and Studio Editor preview jump (`5.888 s → 26.043 s`).
+  - **Saved UTC:** `2026-12-18T09:48:33Z`.
+  - **New duration:** **`8:41`** (`521 s` / `520,583 ms`; before `9:01` / `541 s` / `540,625 ms`).
+  - **Processing / privacy / test:** `VIDEO_PROCESSING_STATUS_EDITED` (readback `2026-12-18T09:56:10Z`), `Public` unchanged, T023 (`experimentId=2`) finished / no Test & Compare running.
+  - **Revert to original:** **No (`false`)** — Save dialog stated changes are permanent and cannot be undone (Google Takeout only); post-edit Editor more menu lists only `Keyboard shortcuts`.
+- **Chapters, captions & end screen (readback `09:56:46Z–09:58:10Z`):**
+  - **Chapters:** Shifted `-20 s` in live description to `0:00 / 1:05 / 2:29 / 4:01 / 6:11` (`11_Upload-Package/Descriptions/periodic_table_long_description_v03.txt` and `Chapters/periodic_table_long_chapters_v03.txt`; `v02` preserved unchanged); reload-verified live and all 4 chapter card starts visually confirmed in Studio Editor (`1:05:12`, `2:29:12`, `4:01:12`, `6:11:12`).
+  - **Captions:** No creator manual captions existed (`AL_-qlWko_g:en:asr:` automatic track only); old ASR track cleared after edit completion while YouTube asynchronously regenerates automatic captions (`09:58:10Z`), with regenerated-caption readback included in **`J6356`**.
+  - **End screen:** Auto-shifted `-19,998 ms` (`520,625 ms → 500,627 ms`, `20,000 ms`, all 3 elements intact: `frP_YrNShsU`, `PLEbpfUzWzcXU`, Subscribe); no manual edit needed.
+- **Receipt & checks:** `07_Edit-Project/trim_receipt_J6347/{RECEIPT.json,RECEIPT.md,endscreen_readback.json}`. `npm run channel:audit`: `86 videos, 0 errors.` 7-day post-trim readback queued as **`J6356`** (date hold until `2026-12-25T10:00:00Z`; do not judge on under 20 new views).
