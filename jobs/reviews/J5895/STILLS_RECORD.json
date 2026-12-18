@@ -1,0 +1,505 @@
+{
+ "job": "J5895",
+ "ruling": "OWB jobs/reviews/J5893 CHIEF_REVIEW.md + NEXT_STILLS_BRIEF.md (gemini independent Chief, PR2000 merged 7ae7f3a1)",
+ "producer": "claudecode",
+ "reviewer": "independent non-producer Chief (pending)",
+ "accepted": false,
+ "prompts_source": "OWB PR1999 head fc77f5e2 jobs/reviews/J5893/PROMPTS_v03.json sha256 4d58e44bdd47db30d538c3fb19edbaf278a16d0af27b6d56353a881599e208d4",
+ "guided_style_lock_sha256": "f64f02477a120542c7bf01921ad8f593dea793aca5989baf3903fc76697ab929",
+ "chief_suffix_sha256": "15a9bea35fdcd02d7881ca65fb38ba2c068b40139cb7fe9c04743675facf23f6",
+ "guides_bound": {
+  "P4:08a": "62c1f360b19340929c358b107ce64a602955c3b44c15e589cc35c43565c3d9cf",
+  "P4:09a": "9d8da20df1478725368bd81f8d5aed94d2c30532337b99adc8f3c4c9cadc4b62",
+  "P5:07b": "c5ba8e5fb0d0b09178cf9a2edf7f8e243c81903a2c336d1ef429cde2b8d78497",
+  "P5:15a": "32dbd862d7ccfef3da32c578b3241b36bbdb587d7746e76d648eed80b044ad71"
+ },
+ "labelled_guides_attached": false,
+ "guide_preupload": "preupload_1.json: four CLEAN v03 guides uploaded to the HOS Flow library with NO Create before the first pre-Create snapshot, so they sit in every pre_ids snapshot and cannot be attributed as outputs.",
+ "prompt_note": "Each Create sent the literal PROMPTS_v03.json resolved_full_prompt verbatim (guided_style_lock f64f0247 + row prompt + verbatim J5737 suffix 15a9bea3); the base still_prompt house wrapper was NOT applied. Attachment order: 04_sunny_window_v01.jpg, 10_mint_jar_v01.jpg, <row>_guide_clean_v03.png.",
+ "receipt_code": "Pre-Create accounting receipt code = J5754 persist_pre_create copied byte-identical from the J5752 driver; J5748/J5754/HOS PR1060 remain open; this commission does not accept, modify or depend on them.",
+ "attribution_method": "J5729 method unchanged (detail-prompt slice starts at THREE ATTACHED IMAGES): full virtual-scrolled gallery media-ID snapshot before arming; guard refuses Create on an unknown visible id; exactly one new media id after Create; its =s0 re-encode equals the saved PNG byte for byte; Flow detail prompt equals the submitted prompt; output hashed against all prior J5711/J5717/J5718/J5729/J5730/J5752 stills.",
+ "manifest_sha256": "4d58e44bdd47db30d538c3fb19edbaf278a16d0af27b6d56353a881599e208d4",
+ "base_route": "/Users/benjaminoats/YouTube/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/_mint_flow_v01_pass1.py",
+ "base_route_sha256": "aa1a51166be7b09e5a9a5034741a1e98438e755ba5375d28f1394fc07202d1ec",
+ "style_refs": [
+  {
+   "rel": "04_Generated-Clips/_style_refs/04_sunny_window_v01.jpg",
+   "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/_style_refs/04_sunny_window_v01.jpg",
+   "sha256": "cdb8b421fa121454bb62d9b6dfc1c782c7c95b1634d80c856bb95555cfdc4b45",
+   "width": 1920,
+   "height": 1080
+  },
+  {
+   "rel": "04_Generated-Clips/_style_refs/10_mint_jar_v01.jpg",
+   "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/_style_refs/10_mint_jar_v01.jpg",
+   "sha256": "311fe7b886f391eaabe32aabc0be1b1989e483dd814237c7095e3a118d423720",
+   "width": 1920,
+   "height": 1080
+  }
+ ],
+ "archive_reference_pixels_attached": false,
+ "picture_pass": false,
+ "video_generated": false,
+ "creates_total": 4,
+ "credits_total": 0,
+ "gbp": 0,
+ "rows": [
+  {
+   "row_id": "P4:08a",
+   "status": "PENDING_INDEPENDENT_REVIEW",
+   "producer_check": "FIX (columns separate with dark line; right knee not clearly high)",
+   "file": "P4_08a_still_v04.png",
+   "sha256": "a82c0ef45a69ceb0c6a97fbb878b17edb125b11198a28082cb7e9f7dcaf57170",
+   "bytes": 1520612,
+   "size": [
+    1376,
+    768
+   ],
+   "nas_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5895_guided_stills_v04/P4_08a_still_v04.png",
+   "nas_sha256_verified": true,
+   "mini_scratch_path": "/Volumes/MiniWork/scratch/J5895/media/04_Generated-Clips/J5895_guided_stills_v04/P4_08a_still_v04.png",
+   "clean_guide_v03": {
+    "sha256": "62c1f360b19340929c358b107ce64a602955c3b44c15e589cc35c43565c3d9cf",
+    "attached_file": "P4_08a_guide_clean_v03.png",
+    "attached_as": "third prompt image input (after two house style refs); geometry/composition reference only"
+   },
+   "brief": "THREE ATTACHED IMAGES. Images 1 and 2 are house-style references only: match their premium Animistry-class 3D cartoon look, rounded stylised shapes, soft finished materials and warm sunlit cinematic light. Use images 1 and 2 for look only; do not copy their objects or layout. Image 3 is NOT a style reference: it is the placement, shape and contact schematic for this shot. Follow image 3 for where each object sits, its outline shape, its proportions and which parts touch; do not take any colour, line or drawing style from image 3.\nLANDSCAPE 16:9 wide single still frame, the opening frame of a shot.\nHistory of Science locked look: premium Animistry-class 3D cartoon, finished materials, warm cinematic period light.\nStylised 3D animated historical scene, Pixar-meets-Arcane painterly lighting, no text, no letters, no numbers, no watermark, 16:9. Morning in Boston Public Garden: a tree-lined gravel path leads to the Ether Monument, small in the centre of the frame with its whole height visible, framed by trees, lamp posts and low iron railings, a few distant strollers in period dress. Build the monument from the top down. 1) Crowning group in grey stone, one compact pyramid shape: a bearded man in a wrapped turban and a loose robe SITS facing us, knees wide apart: his knee on the viewer's RIGHT is drawn up HIGH, rising behind the youth's ribcage and hanging arm, and his knee on the viewer's LEFT is clearly LOW, down near the slab's cut-off corner. A limp, nearly nude youth with short curly hair KNEELS on the slab in the gap between the man's knees, in the centre of the group; the youth's body is upright but sagging backward against the man's chest, head dropped back toward the viewer's right, his head joined to his neck and shoulders in one continuous line, one arm hanging straight down over the man's raised right knee. The man looks down at him; one of the man's hands presses a small cloth flat against the youth's chest, touching it, and the man's other hand grips the youth's shoulder, touching it. The youth is vertical, never lying sideways across the man's lap; nobody stands, no hand floating in the air, the group is not mirrored. 2) Under the group, a flat grey stone slab with cut-off corners. 3) Directly under the slab, ONE single squat capital: a low, flat-sided horizontal stone block (octagonal in plan, straight vertical sides, no flare), wider than it is tall, its whole face covered in one dense continuous band of low carved oak-leaf relief that wraps both column tops together as one piece. Below it the shaft: two polished red-granite round columns fused into ONE solid double-barrelled shape, like a figure-8 in section, joined along their whole length with only a soft shaded groove where they meet; no dark line, no slit and no sky or background visible between them. 4) A plain stone base with no inscriptions or reliefs. Never two separate capitals, never a bell-shaped or flaring capital, never twin rounded capitals, no corner scrolls or volutes, no Corinthian or Ionic capital, never a gap or dark line between the two columns. All signs and paper blank and unlettered. The supplied schematic specifies placement and contact only. Rebuild every shape as a finished premium 3D cartoon scene in the supplied house style. Do not reproduce schematic lines, red or blue markings, circles, axes, borders, stick figures or flat diagram fills. Opening frame only. No readable words, numbers, letters or text anywhere.\nHARD REJECT: photoreal photo, live-action, flat 2D, letterbox bars, watermark, text, captions, signs, UI, logos, Orbit orange robot, DNA helix.",
+   "brief_sha256": "213aff1afa38eba3188d193edb632df64a6cb88cdd237dbff60725461c56ce97",
+   "prompt": "THREE ATTACHED IMAGES. Images 1 and 2 are house-style references only: match their premium Animistry-class 3D cartoon look, rounded stylised shapes, soft finished materials and warm sunlit cinematic light. Use images 1 and 2 for look only; do not copy their objects or layout. Image 3 is NOT a style reference: it is the placement, shape and contact schematic for this shot. Follow image 3 for where each object sits, its outline shape, its proportions and which parts touch; do not take any colour, line or drawing style from image 3.\nLANDSCAPE 16:9 wide single still frame, the opening frame of a shot.\nHistory of Science locked look: premium Animistry-class 3D cartoon, finished materials, warm cinematic period light.\nStylised 3D animated historical scene, Pixar-meets-Arcane painterly lighting, no text, no letters, no numbers, no watermark, 16:9. Morning in Boston Public Garden: a tree-lined gravel path leads to the Ether Monument, small in the centre of the frame with its whole height visible, framed by trees, lamp posts and low iron railings, a few distant strollers in period dress. Build the monument from the top down. 1) Crowning group in grey stone, one compact pyramid shape: a bearded man in a wrapped turban and a loose robe SITS facing us, knees wide apart: his knee on the viewer's RIGHT is drawn up HIGH, rising behind the youth's ribcage and hanging arm, and his knee on the viewer's LEFT is clearly LOW, down near the slab's cut-off corner. A limp, nearly nude youth with short curly hair KNEELS on the slab in the gap between the man's knees, in the centre of the group; the youth's body is upright but sagging backward against the man's chest, head dropped back toward the viewer's right, his head joined to his neck and shoulders in one continuous line, one arm hanging straight down over the man's raised right knee. The man looks down at him; one of the man's hands presses a small cloth flat against the youth's chest, touching it, and the man's other hand grips the youth's shoulder, touching it. The youth is vertical, never lying sideways across the man's lap; nobody stands, no hand floating in the air, the group is not mirrored. 2) Under the group, a flat grey stone slab with cut-off corners. 3) Directly under the slab, ONE single squat capital: a low, flat-sided horizontal stone block (octagonal in plan, straight vertical sides, no flare), wider than it is tall, its whole face covered in one dense continuous band of low carved oak-leaf relief that wraps both column tops together as one piece. Below it the shaft: two polished red-granite round columns fused into ONE solid double-barrelled shape, like a figure-8 in section, joined along their whole length with only a soft shaded groove where they meet; no dark line, no slit and no sky or background visible between them. 4) A plain stone base with no inscriptions or reliefs. Never two separate capitals, never a bell-shaped or flaring capital, never twin rounded capitals, no corner scrolls or volutes, no Corinthian or Ionic capital, never a gap or dark line between the two columns. All signs and paper blank and unlettered. The supplied schematic specifies placement and contact only. Rebuild every shape as a finished premium 3D cartoon scene in the supplied house style. Do not reproduce schematic lines, red or blue markings, circles, axes, borders, stick figures or flat diagram fills. Opening frame only. No readable words, numbers, letters or text anywhere.\nHARD REJECT: photoreal photo, live-action, flat 2D, letterbox bars, watermark, text, captions, signs, UI, logos, Orbit orange robot, DNA helix.",
+   "prompt_sha256": "213aff1afa38eba3188d193edb632df64a6cb88cdd237dbff60725461c56ce97",
+   "generation": {
+    "media_id": "97e43b45-881d-4864-bcae-2bf9b17aceef",
+    "edit_url": "https://flow.google.com/project/50cd9bba-f890-4aaa-b37d-b7129beda0d3/edit/ec62b9b3-cacc-4f30-a64c-47046f876d43",
+    "flow_label": "Historical scene in Boston Publi\u2026",
+    "pre_create_gallery_ids": 48,
+    "post_create_gallery_ids": 49,
+    "tile_reencode_equals_saved": true,
+    "detail_prompt_exact": true
+   },
+   "create_read": {
+    "read_at": "2026-12-14T13:36:20+00:00",
+    "models": [
+     "Nano Banana 2.1"
+    ],
+    "outputs": [
+     "x1"
+    ],
+    "aspects": [
+     "16:9"
+    ],
+    "qualities": [
+     "High"
+    ],
+    "prices": [
+     "Generating will use 0 credits"
+    ],
+    "balances": [
+     9930
+    ],
+    "ultra": true,
+    "account_sha256": "81a01c9d841483f444008cd69e98b26019e032ed75b5e33e17409a76c6525ce9",
+    "entitlement_read_at": "2026-12-14T13:36:19+00:00",
+    "settings_read_at": "2026-12-14T13:36:20+00:00"
+   },
+   "shared_accounting_before_create": {
+    "pending": false,
+    "liability": 0,
+    "live_balance": 9930,
+    "active_reservations": {
+     "HOS013_PASS1": {
+      "cap": 6600,
+      "film": "HOS:013",
+      "active": true
+     },
+     "HOS013_RETAKE1": {
+      "cap": 800,
+      "film": "HOS:013",
+      "active": true
+     },
+     "HOS013_RETAKE2": {
+      "cap": 200,
+      "film": "HOS:013",
+      "active": true
+     },
+     "HOS013_R10_T3": {
+      "cap": 24,
+      "film": "HOS:013",
+      "active": true
+     },
+     "HOS013_R58_T2": {
+      "cap": 24,
+      "film": "HOS:013",
+      "active": true
+     },
+     "HOS013_R61_T2": {
+      "cap": 24,
+      "film": "HOS:013",
+      "active": true
+     },
+     "HOS013_R64_T2": {
+      "cap": 24,
+      "film": "HOS:013",
+      "active": true
+     },
+     "HOS013_R65_T2": {
+      "cap": 24,
+      "film": "HOS:013",
+      "active": true
+     }
+    },
+    "read_at": "2026-12-14T13:36:18Z"
+   },
+   "balance_before": 9930,
+   "balance_after": 9930,
+   "credits": 0,
+   "takes": 1,
+   "retries": 0,
+   "generated_at": "2026-12-14T13:37:20Z",
+   "resolved_full_prompt_sha256": "213aff1afa38eba3188d193edb632df64a6cb88cdd237dbff60725461c56ce97",
+   "prompt_sent_equals_resolved_full_prompt": true
+  },
+  {
+   "row_id": "P4:09a",
+   "status": "PENDING_INDEPENDENT_REVIEW",
+   "producer_check": "FIX (dark seam between shafts)",
+   "file": "P4_09a_still_v04.png",
+   "sha256": "fd8b27fdfc954da146399463c8b942b247325f3c0a1d4373288c5748459fa06f",
+   "bytes": 1226227,
+   "size": [
+    1376,
+    768
+   ],
+   "nas_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5895_guided_stills_v04/P4_09a_still_v04.png",
+   "nas_sha256_verified": true,
+   "mini_scratch_path": "/Volumes/MiniWork/scratch/J5895/media/04_Generated-Clips/J5895_guided_stills_v04/P4_09a_still_v04.png",
+   "clean_guide_v03": {
+    "sha256": "9d8da20df1478725368bd81f8d5aed94d2c30532337b99adc8f3c4c9cadc4b62",
+    "attached_file": "P4_09a_guide_clean_v03.png",
+    "attached_as": "third prompt image input (after two house style refs); geometry/composition reference only"
+   },
+   "brief": "THREE ATTACHED IMAGES. Images 1 and 2 are house-style references only: match their premium Animistry-class 3D cartoon look, rounded stylised shapes, soft finished materials and warm sunlit cinematic light. Use images 1 and 2 for look only; do not copy their objects or layout. Image 3 is NOT a style reference: it is the placement, shape and contact schematic for this shot. Follow image 3 for where each object sits, its outline shape, its proportions and which parts touch; do not take any colour, line or drawing style from image 3.\nLANDSCAPE 16:9 wide single still frame, the opening frame of a shot.\nHistory of Science locked look: premium Animistry-class 3D cartoon, finished materials, warm cinematic period light.\nStylised 3D animated historical scene, Pixar-meets-Arcane painterly lighting, no text, no letters, no numbers, no watermark, 16:9. Option B: close daylight shot from a low angle looking up at the top of the Ether Monument against blue sky, autumn leaves on branches in the corners. Render the sculpture as a premium stylised 3D cartoon stone carving from an animated film: softly simplified rounded forms, smooth matte grey stone; not a photograph. Build it from the top down. 1) Crowning group, one compact pyramid shape: a bearded man in a wrapped turban and a loose robe SITS facing us, knees wide apart: his knee on the viewer's RIGHT is drawn up HIGH, rising behind the youth's ribcage and hanging arm, and his knee on the viewer's LEFT is clearly LOW, down near the slab's cut-off corner. A limp, nearly nude youth with short curly hair KNEELS on the slab between the man's knees, at the centre of the group: his body runs downward from his head at upper right to his knees at the centre of the slab, torso upright but sagging back against the man's chest, head dropped back toward the viewer's right, his head joined to his neck and shoulders in one continuous line, one arm hanging straight down over the man's raised right knee. The man looks down; one of his hands presses a small cloth flat against the youth's chest, touching it, and his other hand grips the youth's shoulder, touching it. The youth never reclines sideways, his legs are never folded across the slab, nobody stands, no hand floating in the air, the group is not mirrored. 2) A flat grey slab with cut-off corners, its underside visible from this low angle. 3) Under it ONE single squat capital: a low, flat-sided horizontal stone block (octagonal in plan, straight vertical sides, no flare), wider than it is tall, its whole face covered in one dense continuous band of low carved oak-leaf relief that wraps both column tops together as one piece. Below it the shaft: two polished red-granite round columns fused into ONE solid double-barrelled shape, like a figure-8 in section, joined along their whole length with only a soft shaded groove where they meet; no dark line, no slit and no sky or background visible between them. The columns run out of the bottom of the frame. Never two separate capitals, never a bell-shaped or flaring capital, never twin rounded capitals, no corner scrolls or volutes, no Corinthian or Ionic capital, never a gap or dark line between the two columns. No inscriptions. The supplied schematic specifies placement and contact only. Rebuild every shape as a finished premium 3D cartoon scene in the supplied house style. Do not reproduce schematic lines, red or blue markings, circles, axes, borders, stick figures or flat diagram fills. Opening frame only. No readable words, numbers, letters or text anywhere.\nHARD REJECT: photoreal photo, live-action, flat 2D, letterbox bars, watermark, text, captions, signs, UI, logos, Orbit orange robot, DNA helix.",
+   "brief_sha256": "227126c43be1b5409c486c15a65dcd5e5b8c717b2560716b5662016c9a2dbc83",
+   "prompt": "THREE ATTACHED IMAGES. Images 1 and 2 are house-style references only: match their premium Animistry-class 3D cartoon look, rounded stylised shapes, soft finished materials and warm sunlit cinematic light. Use images 1 and 2 for look only; do not copy their objects or layout. Image 3 is NOT a style reference: it is the placement, shape and contact schematic for this shot. Follow image 3 for where each object sits, its outline shape, its proportions and which parts touch; do not take any colour, line or drawing style from image 3.\nLANDSCAPE 16:9 wide single still frame, the opening frame of a shot.\nHistory of Science locked look: premium Animistry-class 3D cartoon, finished materials, warm cinematic period light.\nStylised 3D animated historical scene, Pixar-meets-Arcane painterly lighting, no text, no letters, no numbers, no watermark, 16:9. Option B: close daylight shot from a low angle looking up at the top of the Ether Monument against blue sky, autumn leaves on branches in the corners. Render the sculpture as a premium stylised 3D cartoon stone carving from an animated film: softly simplified rounded forms, smooth matte grey stone; not a photograph. Build it from the top down. 1) Crowning group, one compact pyramid shape: a bearded man in a wrapped turban and a loose robe SITS facing us, knees wide apart: his knee on the viewer's RIGHT is drawn up HIGH, rising behind the youth's ribcage and hanging arm, and his knee on the viewer's LEFT is clearly LOW, down near the slab's cut-off corner. A limp, nearly nude youth with short curly hair KNEELS on the slab between the man's knees, at the centre of the group: his body runs downward from his head at upper right to his knees at the centre of the slab, torso upright but sagging back against the man's chest, head dropped back toward the viewer's right, his head joined to his neck and shoulders in one continuous line, one arm hanging straight down over the man's raised right knee. The man looks down; one of his hands presses a small cloth flat against the youth's chest, touching it, and his other hand grips the youth's shoulder, touching it. The youth never reclines sideways, his legs are never folded across the slab, nobody stands, no hand floating in the air, the group is not mirrored. 2) A flat grey slab with cut-off corners, its underside visible from this low angle. 3) Under it ONE single squat capital: a low, flat-sided horizontal stone block (octagonal in plan, straight vertical sides, no flare), wider than it is tall, its whole face covered in one dense continuous band of low carved oak-leaf relief that wraps both column tops together as one piece. Below it the shaft: two polished red-granite round columns fused into ONE solid double-barrelled shape, like a figure-8 in section, joined along their whole length with only a soft shaded groove where they meet; no dark line, no slit and no sky or background visible between them. The columns run out of the bottom of the frame. Never two separate capitals, never a bell-shaped or flaring capital, never twin rounded capitals, no corner scrolls or volutes, no Corinthian or Ionic capital, never a gap or dark line between the two columns. No inscriptions. The supplied schematic specifies placement and contact only. Rebuild every shape as a finished premium 3D cartoon scene in the supplied house style. Do not reproduce schematic lines, red or blue markings, circles, axes, borders, stick figures or flat diagram fills. Opening frame only. No readable words, numbers, letters or text anywhere.\nHARD REJECT: photoreal photo, live-action, flat 2D, letterbox bars, watermark, text, captions, signs, UI, logos, Orbit orange robot, DNA helix.",
+   "prompt_sha256": "227126c43be1b5409c486c15a65dcd5e5b8c717b2560716b5662016c9a2dbc83",
+   "generation": {
+    "media_id": "f6b851b4-b951-4181-9973-cc7e091e3be7",
+    "edit_url": "https://flow.google.com/project/50cd9bba-f890-4aaa-b37d-b7129beda0d3/edit/b618aee3-95de-4538-997f-d126fb8cd0be",
+    "flow_label": "3D cartoon monument sculpture scene",
+    "pre_create_gallery_ids": 49,
+    "post_create_gallery_ids": 50,
+    "tile_reencode_equals_saved": true,
+    "detail_prompt_exact": true
+   },
+   "create_read": {
+    "read_at": "2026-12-14T13:38:02+00:00",
+    "models": [
+     "Nano Banana 2.1"
+    ],
+    "outputs": [
+     "x1"
+    ],
+    "aspects": [
+     "16:9"
+    ],
+    "qualities": [
+     "High"
+    ],
+    "prices": [
+     "Generating will use 0 credits"
+    ],
+    "balances": [
+     9930
+    ],
+    "ultra": true,
+    "account_sha256": "81a01c9d841483f444008cd69e98b26019e032ed75b5e33e17409a76c6525ce9",
+    "entitlement_read_at": "2026-12-14T13:38:01+00:00",
+    "settings_read_at": "2026-12-14T13:38:02+00:00"
+   },
+   "shared_accounting_before_create": {
+    "pending": false,
+    "liability": 0,
+    "live_balance": 9930,
+    "active_reservations": {
+     "HOS013_PASS1": {
+      "cap": 6600,
+      "film": "HOS:013",
+      "active": true
+     },
+     "HOS013_RETAKE1": {
+      "cap": 800,
+      "film": "HOS:013",
+      "active": true
+     },
+     "HOS013_RETAKE2": {
+      "cap": 200,
+      "film": "HOS:013",
+      "active": true
+     },
+     "HOS013_R10_T3": {
+      "cap": 24,
+      "film": "HOS:013",
+      "active": true
+     },
+     "HOS013_R58_T2": {
+      "cap": 24,
+      "film": "HOS:013",
+      "active": true
+     },
+     "HOS013_R61_T2": {
+      "cap": 24,
+      "film": "HOS:013",
+      "active": true
+     },
+     "HOS013_R64_T2": {
+      "cap": 24,
+      "film": "HOS:013",
+      "active": true
+     },
+     "HOS013_R65_T2": {
+      "cap": 24,
+      "film": "HOS:013",
+      "active": true
+     }
+    },
+    "read_at": "2026-12-14T13:38:01Z"
+   },
+   "balance_before": 9930,
+   "balance_after": 9930,
+   "credits": 0,
+   "takes": 1,
+   "retries": 0,
+   "generated_at": "2026-12-14T13:38:59Z",
+   "resolved_full_prompt_sha256": "227126c43be1b5409c486c15a65dcd5e5b8c717b2560716b5662016c9a2dbc83",
+   "prompt_sent_equals_resolved_full_prompt": true
+  },
+  {
+   "row_id": "P5:07b",
+   "status": "PENDING_INDEPENDENT_REVIEW",
+   "producer_check": "FIX (narrow tube neck, mouth < half body width)",
+   "file": "P5_07b_still_v04.png",
+   "sha256": "5f9d1ba7ad0c799dfe7765aaa58d64d0a938cd1e782b754e737b9891ab270446",
+   "bytes": 584709,
+   "size": [
+    1376,
+    768
+   ],
+   "nas_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5895_guided_stills_v04/P5_07b_still_v04.png",
+   "nas_sha256_verified": true,
+   "mini_scratch_path": "/Volumes/MiniWork/scratch/J5895/media/04_Generated-Clips/J5895_guided_stills_v04/P5_07b_still_v04.png",
+   "clean_guide_v03": {
+    "sha256": "c5ba8e5fb0d0b09178cf9a2edf7f8e243c81903a2c336d1ef429cde2b8d78497",
+    "attached_file": "P5_07b_guide_clean_v03.png",
+    "attached_as": "third prompt image input (after two house style refs); geometry/composition reference only"
+   },
+   "brief": "THREE ATTACHED IMAGES. Images 1 and 2 are house-style references only: match their premium Animistry-class 3D cartoon look, rounded stylised shapes, soft finished materials and warm sunlit cinematic light. Use images 1 and 2 for look only; do not copy their objects or layout. Image 3 is NOT a style reference: it is the placement, shape and contact schematic for this shot. Follow image 3 for where each object sits, its outline shape, its proportions and which parts touch; do not take any colour, line or drawing style from image 3.\nLANDSCAPE 16:9 wide single still frame, the opening frame of a shot.\nHistory of Science locked look: premium Animistry-class 3D cartoon, finished materials, warm cinematic period light.\nStylised 3D animated historical scene, Pixar-meets-Arcane painterly lighting, rich period wood, brass and glass textures, no text, no letters, no numbers, no watermark, 16:9. Bright morning Victorian dispensary: on a wooden counter three identical Snow-type ether inhalers set out as three separate, well-spaced sets in a row, each set's parts clearly apart from its neighbour's, blank glass bottles on the shelves behind. Build each inhaler in this order. 1) Body: a plain upright cylinder of pale silvery nickel metal, about a hand tall and one and a half times as tall as it is wide, with thin brass rings at its base and shoulder. 2) Neck: on top, a short stack of metal rings stepping inward, ending in a BROAD OPEN round mouth more than half as wide as the body, left open and uncovered so the dark inside of the mouth shows. 3) Cover: standing on the counter beside each body, a separate DEEP CYLINDRICAL metal cover like a short closed tin, about two-thirds as wide as the body and at least half as tall as it is wide, standing CLOSED SIDE UP: its top is a solid, flat, shiny metal disc with no hole and no dark opening, and a small rim runs round its lower edge where it meets the counter; it is a closed cap, not a cup, not a flat disc or coin. 4) In front, a flexible hose about two bodies long, wrapped in tightly woven sage-green cord, lying in one smooth gentle curve with no kinks or sharp bends, with a short plain brass tube at BOTH ends, lying separately on the counter in front of its own body and not touching it, the hose taken apart from the inhaler for display. 5) At the hose's end, a small brass facepiece seen at a three-quarter angle: a squat four-sided pyramid with flat brass faces and straight edges (two of its flat faces visible), boxy and angular, not round, opening into a thick four-sided cushion pad of dark-green velvet. No hose or facepiece touching or overlapping the next set, no chain of joined inhalers, no narrow bottle necks, no round or trumpet-shaped or conical facepiece, no open cup-like cover, no flat lids, no gauges, dials, valves, taps or meters, no badges or plaques, no rubber or plastic masks. All labels and paper blank. Clear air: no smoke, steam, mist or visible vapour. The supplied schematic specifies placement and contact only. Rebuild every shape as a finished premium 3D cartoon scene in the supplied house style. Do not reproduce schematic lines, red or blue markings, circles, axes, borders, stick figures or flat diagram fills. Opening frame only. No readable words, numbers, letters or text anywhere.\nHARD REJECT: photoreal photo, live-action, flat 2D, letterbox bars, watermark, text, captions, signs, UI, logos, Orbit orange robot, DNA helix.",
+   "brief_sha256": "06e0f13c3de5398cebda976ddc1f059645260feb9c8b8ffc51cd5505053dd676",
+   "prompt": "THREE ATTACHED IMAGES. Images 1 and 2 are house-style references only: match their premium Animistry-class 3D cartoon look, rounded stylised shapes, soft finished materials and warm sunlit cinematic light. Use images 1 and 2 for look only; do not copy their objects or layout. Image 3 is NOT a style reference: it is the placement, shape and contact schematic for this shot. Follow image 3 for where each object sits, its outline shape, its proportions and which parts touch; do not take any colour, line or drawing style from image 3.\nLANDSCAPE 16:9 wide single still frame, the opening frame of a shot.\nHistory of Science locked look: premium Animistry-class 3D cartoon, finished materials, warm cinematic period light.\nStylised 3D animated historical scene, Pixar-meets-Arcane painterly lighting, rich period wood, brass and glass textures, no text, no letters, no numbers, no watermark, 16:9. Bright morning Victorian dispensary: on a wooden counter three identical Snow-type ether inhalers set out as three separate, well-spaced sets in a row, each set's parts clearly apart from its neighbour's, blank glass bottles on the shelves behind. Build each inhaler in this order. 1) Body: a plain upright cylinder of pale silvery nickel metal, about a hand tall and one and a half times as tall as it is wide, with thin brass rings at its base and shoulder. 2) Neck: on top, a short stack of metal rings stepping inward, ending in a BROAD OPEN round mouth more than half as wide as the body, left open and uncovered so the dark inside of the mouth shows. 3) Cover: standing on the counter beside each body, a separate DEEP CYLINDRICAL metal cover like a short closed tin, about two-thirds as wide as the body and at least half as tall as it is wide, standing CLOSED SIDE UP: its top is a solid, flat, shiny metal disc with no hole and no dark opening, and a small rim runs round its lower edge where it meets the counter; it is a closed cap, not a cup, not a flat disc or coin. 4) In front, a flexible hose about two bodies long, wrapped in tightly woven sage-green cord, lying in one smooth gentle curve with no kinks or sharp bends, with a short plain brass tube at BOTH ends, lying separately on the counter in front of its own body and not touching it, the hose taken apart from the inhaler for display. 5) At the hose's end, a small brass facepiece seen at a three-quarter angle: a squat four-sided pyramid with flat brass faces and straight edges (two of its flat faces visible), boxy and angular, not round, opening into a thick four-sided cushion pad of dark-green velvet. No hose or facepiece touching or overlapping the next set, no chain of joined inhalers, no narrow bottle necks, no round or trumpet-shaped or conical facepiece, no open cup-like cover, no flat lids, no gauges, dials, valves, taps or meters, no badges or plaques, no rubber or plastic masks. All labels and paper blank. Clear air: no smoke, steam, mist or visible vapour. The supplied schematic specifies placement and contact only. Rebuild every shape as a finished premium 3D cartoon scene in the supplied house style. Do not reproduce schematic lines, red or blue markings, circles, axes, borders, stick figures or flat diagram fills. Opening frame only. No readable words, numbers, letters or text anywhere.\nHARD REJECT: photoreal photo, live-action, flat 2D, letterbox bars, watermark, text, captions, signs, UI, logos, Orbit orange robot, DNA helix.",
+   "prompt_sha256": "06e0f13c3de5398cebda976ddc1f059645260feb9c8b8ffc51cd5505053dd676",
+   "generation": {
+    "media_id": "d46601b7-6d6c-4db4-9ee4-7b7f0efcaf99",
+    "edit_url": "https://flow.google.com/project/50cd9bba-f890-4aaa-b37d-b7129beda0d3/edit/3b3f4b2e-d8da-49ad-93a1-9e07804b4b25",
+    "flow_label": "Victorian dispensary with ether \u2026",
+    "pre_create_gallery_ids": 50,
+    "post_create_gallery_ids": 51,
+    "tile_reencode_equals_saved": true,
+    "detail_prompt_exact": true
+   },
+   "create_read": {
+    "read_at": "2026-12-14T13:39:41+00:00",
+    "models": [
+     "Nano Banana 2.1"
+    ],
+    "outputs": [
+     "x1"
+    ],
+    "aspects": [
+     "16:9"
+    ],
+    "qualities": [
+     "High"
+    ],
+    "prices": [
+     "Generating will use 0 credits"
+    ],
+    "balances": [
+     9930
+    ],
+    "ultra": true,
+    "account_sha256": "81a01c9d841483f444008cd69e98b26019e032ed75b5e33e17409a76c6525ce9",
+    "entitlement_read_at": "2026-12-14T13:39:40+00:00",
+    "settings_read_at": "2026-12-14T13:39:41+00:00"
+   },
+   "shared_accounting_before_create": {
+    "pending": false,
+    "liability": 0,
+    "live_balance": 9930,
+    "active_reservations": {
+     "HOS013_PASS1": {
+      "cap": 6600,
+      "film": "HOS:013",
+      "active": true
+     },
+     "HOS013_RETAKE1": {
+      "cap": 800,
+      "film": "HOS:013",
+      "active": true
+     },
+     "HOS013_RETAKE2": {
+      "cap": 200,
+      "film": "HOS:013",
+      "active": true
+     },
+     "HOS013_R10_T3": {
+      "cap": 24,
+      "film": "HOS:013",
+      "active": true
+     },
+     "HOS013_R58_T2": {
+      "cap": 24,
+      "film": "HOS:013",
+      "active": true
+     },
+     "HOS013_R61_T2": {
+      "cap": 24,
+      "film": "HOS:013",
+      "active": true
+     },
+     "HOS013_R64_T2": {
+      "cap": 24,
+      "film": "HOS:013",
+      "active": true
+     },
+     "HOS013_R65_T2": {
+      "cap": 24,
+      "film": "HOS:013",
+      "active": true
+     }
+    },
+    "read_at": "2026-12-14T13:39:39Z"
+   },
+   "balance_before": 9930,
+   "balance_after": 9930,
+   "credits": 0,
+   "takes": 1,
+   "retries": 0,
+   "generated_at": "2026-12-14T13:40:33Z",
+   "resolved_full_prompt_sha256": "06e0f13c3de5398cebda976ddc1f059645260feb9c8b8ffc51cd5505053dd676",
+   "prompt_sent_equals_resolved_full_prompt": true
+  },
+  {
+   "row_id": "P5:15a",
+   "status": "PENDING_INDEPENDENT_REVIEW",
+   "producer_check": "FIX (spray lands on window sill, not tray bed)",
+   "file": "P5_15a_still_v04.png",
+   "sha256": "e2646ccd88113ec2f87daf3195619f9d161ff4383dffab9ebe15e481e069afa8",
+   "bytes": 621028,
+   "size": [
+    1376,
+    768
+   ],
+   "nas_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5895_guided_stills_v04/P5_15a_still_v04.png",
+   "nas_sha256_verified": true,
+   "mini_scratch_path": "/Volumes/MiniWork/scratch/J5895/media/04_Generated-Clips/J5895_guided_stills_v04/P5_15a_still_v04.png",
+   "clean_guide_v03": {
+    "sha256": "32dbd862d7ccfef3da32c578b3241b36bbdb587d7746e76d648eed80b044ad71",
+    "attached_file": "P5_15a_guide_clean_v03.png",
+    "attached_as": "third prompt image input (after two house style refs); geometry/composition reference only"
+   },
+   "brief": "THREE ATTACHED IMAGES. Images 1 and 2 are house-style references only: match their premium Animistry-class 3D cartoon look, rounded stylised shapes, soft finished materials and warm sunlit cinematic light. Use images 1 and 2 for look only; do not copy their objects or layout. Image 3 is NOT a style reference: it is the placement, shape and contact schematic for this shot. Follow image 3 for where each object sits, its outline shape, its proportions and which parts touch; do not take any colour, line or drawing style from image 3.\nLANDSCAPE 16:9 wide single still frame, the opening frame of a shot.\nHistory of Science locked look: premium Animistry-class 3D cartoon, finished materials, warm cinematic period light.\nStylised 3D animated historical scene, Pixar-meets-Arcane painterly lighting, rich period wood, brass and glass textures, no text, no letters, no numbers, no watermark, 16:9. Sunlit Victorian hospital bench (no decade or city cue), window behind, a brass compound microscope at the far right end. Build the Lister carbolic spray at the near left in this order. 1) An upright cylindrical brass boiler on its flat base, about as tall as the microscope, a straight wooden handle sticking out sideways from its left side, a small square cap on top. 2) A smaller clear glass solution bottle standing on the same bench line, tucked tight against the boiler's right side and partly behind it, the two round vessels overlapping in depth so no bench or background shows between them. 3) ONE small brass nozzle body held in the air just above the bottle: a short straight metal steam pipe runs sideways from the top of the boiler and ends inside this nozzle body, and a thin straight tube rises vertically out of the bottle's neck and ends inside the same nozzle body; both feeds join inside that single nozzle, with no T-joint outside it. 4) A shallow white enamel tray with a few steel instruments sits on the bench to the right, below the nozzle. 5) The spray: a fine, narrow cone of faint straight lines that begins exactly at the tip of the nozzle, as a point touching the metal, and angles steeply down and to the right, landing on the tray's bed among the instruments; its left and right edges land a little inside the tray's left and right rims, so the whole spray stays within the tray, with clear air above and past the tray's right rim. No gap between the nozzle and the spray, no spray starting in empty air, no second spray, no rays or mist beyond the tray, no billowing cloud, no spherical boiler, no bent pipe dipping into the bottle, no gap between boiler and bottle. All labels and paper blank. The supplied schematic specifies placement and contact only. Rebuild every shape as a finished premium 3D cartoon scene in the supplied house style. Do not reproduce schematic lines, red or blue markings, circles, axes, borders, stick figures or flat diagram fills. Opening frame only. No readable words, numbers, letters or text anywhere.\nHARD REJECT: photoreal photo, live-action, flat 2D, letterbox bars, watermark, text, captions, signs, UI, logos, Orbit orange robot, DNA helix.",
+   "brief_sha256": "8cad51250ab9f3d0ad5e5985233eca6a99c5349aa01196d063b7d229c10f35d7",
+   "prompt": "THREE ATTACHED IMAGES. Images 1 and 2 are house-style references only: match their premium Animistry-class 3D cartoon look, rounded stylised shapes, soft finished materials and warm sunlit cinematic light. Use images 1 and 2 for look only; do not copy their objects or layout. Image 3 is NOT a style reference: it is the placement, shape and contact schematic for this shot. Follow image 3 for where each object sits, its outline shape, its proportions and which parts touch; do not take any colour, line or drawing style from image 3.\nLANDSCAPE 16:9 wide single still frame, the opening frame of a shot.\nHistory of Science locked look: premium Animistry-class 3D cartoon, finished materials, warm cinematic period light.\nStylised 3D animated historical scene, Pixar-meets-Arcane painterly lighting, rich period wood, brass and glass textures, no text, no letters, no numbers, no watermark, 16:9. Sunlit Victorian hospital bench (no decade or city cue), window behind, a brass compound microscope at the far right end. Build the Lister carbolic spray at the near left in this order. 1) An upright cylindrical brass boiler on its flat base, about as tall as the microscope, a straight wooden handle sticking out sideways from its left side, a small square cap on top. 2) A smaller clear glass solution bottle standing on the same bench line, tucked tight against the boiler's right side and partly behind it, the two round vessels overlapping in depth so no bench or background shows between them. 3) ONE small brass nozzle body held in the air just above the bottle: a short straight metal steam pipe runs sideways from the top of the boiler and ends inside this nozzle body, and a thin straight tube rises vertically out of the bottle's neck and ends inside the same nozzle body; both feeds join inside that single nozzle, with no T-joint outside it. 4) A shallow white enamel tray with a few steel instruments sits on the bench to the right, below the nozzle. 5) The spray: a fine, narrow cone of faint straight lines that begins exactly at the tip of the nozzle, as a point touching the metal, and angles steeply down and to the right, landing on the tray's bed among the instruments; its left and right edges land a little inside the tray's left and right rims, so the whole spray stays within the tray, with clear air above and past the tray's right rim. No gap between the nozzle and the spray, no spray starting in empty air, no second spray, no rays or mist beyond the tray, no billowing cloud, no spherical boiler, no bent pipe dipping into the bottle, no gap between boiler and bottle. All labels and paper blank. The supplied schematic specifies placement and contact only. Rebuild every shape as a finished premium 3D cartoon scene in the supplied house style. Do not reproduce schematic lines, red or blue markings, circles, axes, borders, stick figures or flat diagram fills. Opening frame only. No readable words, numbers, letters or text anywhere.\nHARD REJECT: photoreal photo, live-action, flat 2D, letterbox bars, watermark, text, captions, signs, UI, logos, Orbit orange robot, DNA helix.",
+   "prompt_sha256": "8cad51250ab9f3d0ad5e5985233eca6a99c5349aa01196d063b7d229c10f35d7",
+   "generation": {
+    "media_id": "2c9a651e-9556-4f0f-9c43-ada435bfe9a1",
+    "edit_url": "https://flow.google.com/project/50cd9bba-f890-4aaa-b37d-b7129beda0d3/edit/aed90720-7be8-4b10-9f68-782a8ac466c2",
+    "flow_label": "Victorian hospital bench and mic\u2026",
+    "pre_create_gallery_ids": 51,
+    "post_create_gallery_ids": 52,
+    "tile_reencode_equals_saved": true,
+    "detail_prompt_exact": true
+   },
+   "create_read": {
+    "read_at": "2026-12-14T13:41:16+00:00",
+    "models": [
+     "Nano Banana 2.1"
+    ],
+    "outputs": [
+     "x1"
+    ],
+    "aspects": [
+     "16:9"
+    ],
+    "qualities": [
+     "High"
+    ],
+    "prices": [
+     "Generating will use 0 credits"
+    ],
+    "balances": [
+     9930
+    ],
+    "ultra": true,
+    "account_sha256": "81a01c9d841483f444008cd69e98b26019e032ed75b5e33e17409a76c6525ce9",
+    "entitlement_read_at": "2026-12-14T13:41:15+00:00",
+    "settings_read_at": "2026-12-14T13:41:16+00:00"
+   },
+   "shared_accounting_before_create": {
+    "pending": false,
+    "liability": 0,
+    "live_balance": 9930,
+    "active_reservations": {
+     "HOS013_PASS1": {
+      "cap": 6600,
+      "film": "HOS:013",
+      "active": true
+     },
+     "HOS013_RETAKE1": {
+      "cap": 800,
+      "film": "HOS:013",
+      "active": true
+     },
+     "HOS013_RETAKE2": {
+      "cap": 200,
+      "film": "HOS:013",
+      "active": true
+     },
+     "HOS013_R10_T3": {
+      "cap": 24,
+      "film": "HOS:013",
+      "active": true
+     },
+     "HOS013_R58_T2": {
+      "cap": 24,
+      "film": "HOS:013",
+      "active": true
+     },
+     "HOS013_R61_T2": {
+      "cap": 24,
+      "film": "HOS:013",
+      "active": true
+     },
+     "HOS013_R64_T2": {
+      "cap": 24,
+      "film": "HOS:013",
+      "active": true
+     },
+     "HOS013_R65_T2": {
+      "cap": 24,
+      "film": "HOS:013",
+      "active": true
+     }
+    },
+    "read_at": "2026-12-14T13:41:14Z"
+   },
+   "balance_before": 9930,
+   "balance_after": 9930,
+   "credits": 0,
+   "takes": 1,
+   "retries": 0,
+   "generated_at": "2026-12-14T13:42:12Z",
+   "resolved_full_prompt_sha256": "8cad51250ab9f3d0ad5e5985233eca6a99c5349aa01196d063b7d229c10f35d7",
+   "prompt_sent_equals_resolved_full_prompt": true
+  }
+ ],
+ "written_at": "2026-12-14T13:43:23Z"
+}
