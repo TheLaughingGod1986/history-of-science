@@ -1,0 +1,41 @@
+# J5983 — archive sweep repair proposal v02
+
+Preparation complete only. J5926 remains STOPPED. No cleanup PASS, removal, resumed controller, production copy, live-root probe, spend or account change is made by this PR. Producer: codex. An independent non-producer review and Chief decision are required before continuation.
+
+The original helper's SHA-256 is c1ae1296b2588249cd1ef51da0af79f05b0b43075f7d36ade378b3ce18b67926. It remains untouched. All J5926 records and J4981 manifest/preflight/rulings remain untouched; this PR adds only this directory.
+
+## Repair
+
+`sweep_v02.py` is a verification-only kernel, not an installable replacement controller. It has no live CLI, source-removal code, moved marker writer, git commands or default successful environment probes. It accepts explicit mount/window/current-usage/current-preservation probes. Each copy attempt calls all four anew, then validates the exact source row and destination with the accepted `r2_preflight`. It pins the first source inventory for all attempts. STOP, unexpected probe results, IO errors, exceptions and interruptions are terminal; only a returned unsuccessful copy may retry, at most three times, through every guard again. Success also repeats guards before sums creation and final verification. A restart trusts no old receipt.
+
+The proposed copy is `rsync -rl --ignore-existing -- <sources> <destination>/` with `COPYFILE_DISABLE=1` and `COPY_EXTENDED_ATTRIBUTES_DISABLE=1`. It copies regular bytes and symlink target text without requesting xattrs, ACLs, ownership, modes or timestamps. It never uses archive mode, deletion, in-place copying or overwrite flags. Only matching partial destinations may be resumed. The exact post-copy inventory includes every path/type/file digest/symlink-target digest and directory; no AppleDouble magic, filename or metadata exemption exists. Sums are created exclusively, fsynced, and checked again against source-derived bytes and destination-derived bytes. A pre-existing mismatching or partial sums file stops rather than being replaced. The source is never removed.
+
+`SHA256SUMS.txt` keeps the accepted legacy format (regular files only). Symlinks are proven separately by exact inventory equality of SHA-256 over `os.fsencode(readlink(path))`, never their referents. The receipt includes this full typed inventory. A future controller must save it durably outside the payload before any separate removal review; the sums file alone is not a symlink receipt. Reserved source sums names and ambiguous newline/backslash names stop.
+
+## Demonstrated evidence and limits
+
+- `TEST_RESULTS.txt`: 27 passing synthetic tests. Actual local rsync copied an xattr-bearing source, nested files, directory and links; final destination was exactly payload plus matching sums, with neither the test xattr nor extra sidecars. Tests cover valid-looking and fake AppleDouble magic, sidecars generated during copy, changed source, matching/mismatching partials, retry exhaustion, guard changes between attempts, missing mount/window, source/destination/archive symlink ancestors, file-only pins and sibling retention, incomplete inventory, wrong sums, interrupts/restarts and external-link target bytes.
+- `PREFLIGHT_RESULTS.txt`: 67 accepted preflight self-checks, zero failures, entirely synthetic.
+- This is not a NAS filesystem experiment and does not establish that the NAS suppresses metadata. Any automatically generated sidecar still produces STOP. No production capability or cleanup approval is inferred from these tests.
+- Guard injection is intentional: production integration is not authorised by J5983. The independently reviewed controller must bind probes to fresh authoritative evidence, not cached statuses or lambdas. The existing helper's usage probe cannot be reused unchanged: its ps/lsof/tmux failure handling and substring matching are insufficient evidence of absence. Every command must check return/parse/coverage; no process exclusion based merely on containing `sweep.py`, no PR truncation (paginate), and no ignored lsof errors. Compare path boundaries and aliases, open files and cwd, all current non-done queue work, open PRs, tmux and launchd references; only the reviewed controller's own exact PID/lease may be excluded. Preservation must reload quarantined metadata and commit-map and re-run `preserve_root` for every orphan on every attempt. File-only rows must rehash every exact pin each time. Worktree membership must be read through the live HOS git-dir only; never run git against orphan roots.
+
+## Precise proposed amendment for existing destinations — NOT IN FORCE
+
+Current existing destinations with extras remain STOP under J4981/J5926. Do not sanitise, delete, overwrite or reinterpret their contents. Do not reuse any success receipt that ignored metadata.
+
+For each of the thirteen locally retained rows only, request separate Chief acceptance of a new destination:
+
+`/Volumes/data/mac-mini-archive/mini-tmp-scratch/<execution-UTC-date>/J5296-stale-readers-r2-v02/<archive_destination_id>/`
+
+The row and unique id must be exactly those in `roots_r2.json`. The new `-v02` namespace is the entire proposed destination amendment; scope, source pins, preservation requirements, exact inventory rule and 01:00–06:00 UTC window are unchanged. No sidecar exception is proposed. Existing `J5296-stale-readers-r2` directories, including partial copies, remain untouched and separately recorded. A present v02 destination must meet the same accepted subset preflight; otherwise STOP, no automatic v03 rollover. If NAS copying creates extras again, STOP and return evidence for review. No amendment for deleting those extras is requested here.
+
+The four already-removed roots (J5154/wt, J5158/hos, J5183_wt, J5267-hos) are excluded from copying and local cleanup. Independently verify their archived payload using a reconstructed source manifest from quarantined trees, tracked object hashes, symlink target bytes, LFS objects and the original cache evidence. The old receipts expose counts, not complete source inventories; missing reconstruction evidence must be reported as unverifiable, never accepted from SHA256SUMS alone. Keep all marker files and archives.
+
+## Exact continuation sequence
+
+1. A non-producer reviews this code, tests and the destination amendment; record findings against the exact commit. The elected Chief rechecks authority and accepts/rejects it. Merging preparation alone does not release J5926.
+2. A separately assigned integration job builds a versioned controller with the fresh fail-closed environment probes above, durable full-inventory receipts, a single-instance lease and explicit per-root selection. Keep the old helper, original lane logs, state files and NAS destinations. Review the controller independently before executing it. No cleanup API is included in this proposal.
+3. A separately authorised read-only verification job audits the four prior moves as above and all thirteen retained/partial rows, recording exact inventories and failures. Keep J4659 held. Do not use git worktree removal or git against any orphan root.
+4. After explicit Chief authority to copy, in 01:00–06:00 UTC with a confirmed mount, run one selected retained row to the accepted v02 destination. Bind mount/window/current-use/preservation guards afresh for every attempt, including process and job/PR checks; stop if the window closes. Record tool hashes, source inventory, both sums and full typed destination inventory outside the destination. No parallel lanes in the first bounded proof.
+5. Independently review that exact receipt. Only a separate authorised removal step may recheck usage, preservation, unchanged source, mount/window and exact archive equality immediately before removing that selected local payload and writing its marker. File-only rows remove only named pinned files; shared parents/siblings remain. Any failed check keeps source and archives unchanged. Do not batch-remove from old receipts. Further rows repeat all checks; no continuation from success counts.
+6. J5926 is complete only after independently verified per-row results and a Chief decision. Compatibility re-inventory and J4659's own guarded-apply conditions are separate gates. No cleanup PASS or release is granted here.
