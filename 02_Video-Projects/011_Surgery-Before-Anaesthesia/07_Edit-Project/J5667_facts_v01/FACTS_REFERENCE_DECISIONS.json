@@ -1,0 +1,821 @@
+{
+  "job": "J5667",
+  "checker": "gemini (agy Gemini 4 Neon)",
+  "rows": [
+    {
+      "row_id": "P1:05b",
+      "source_sha256": "ec0a1118846ab55126ca56aae3602ad07f9af410b65e69ca68fa33635c8c5582",
+      "used_window": [
+        0.0,
+        4.7
+      ],
+      "timeline": [
+        35.8,
+        40.5
+      ],
+      "topics": [
+        {
+          "topic": "vapour visibility and whether depiction falsely represents smoke",
+          "status": "RESOLVED",
+          "finding": "Stills (P1_05b_start/mid/end.jpg) show thick, opaque white smoke curls rising from a sea sponge inside a glass globe and passing directly through the solid glass wall into stylized smoke plumes above the vessel. Scientifically, diethyl ether is a volatile, colourless liquid (b.p. 34.6 C / 94.3 F) whose vapour is completely colourless and invisible to the naked eye at room temperature; moreover, diethyl ether vapour has a relative vapour density of ~2.6 (heavier than air) and sinks rather than curling upward like hot smoke. Evaporative cooling can occasionally cause faint localized moisture condensation only under specific humid/cooling conditions, never opaque upward-curling smoke plumes penetrating glass. The visible white curls in P1:05b falsely represent diethyl ether as smoke. (Note: facts review is not plate KEEP; foreground bottle pseudo-writing also remains an audit FIX.)",
+          "source_url": "https://pubchem.ncbi.nlm.nih.gov/compound/Diethyl-Ether",
+          "quote": "Diethyl ether appears as a clear colorless liquid with an anesthetic odor. Flash point -49 °F. Less dense than water and slightly soluble in water. Hence floats on water. Vapors are heavier than air.",
+          "visual_reference": "Wellcome L0018234, photograph of replica c.1945 of Morton's 1846 two-neck glass ether inhaler (not an original 1846 object)",
+          "rights_credit": "Public domain (US Government / PubChem); Wellcome L0018234: Wellcome Collection / CC BY 4.0",
+          "permitted_visual_description": "A clear glass two-neck globe containing a damp sea sponge and clear colourless liquid ether, with zero opaque white smoke curls or rising plumes. Any visual cue of volatility may rely only on clear wet liquid on the sponge/glass meniscus or subtle refractive shimmer/airflow arrows in dedicated diagram rows, never smoke.",
+          "route_to_chief": null
+        }
+      ]
+    },
+    {
+      "row_id": "P1:07b",
+      "source_sha256": "cc93e42ac7599c1d9fdd5c68077deec4ed7cd115cd95ab120e90b7577e4d3fb5",
+      "used_window": [
+        0.0,
+        6.61
+      ],
+      "timeline": [
+        52.89,
+        59.5
+      ],
+      "topics": [
+        {
+          "topic": "apparatus geometry, date and operator/action",
+          "status": "RESOLVED",
+          "finding": "Stills (P1_07b_start/mid/end.jpg) show a foreground tray holding a THREE-necked glass globe (left angled neck with a thick curved hose, central vertical open neck, right angled neck with cork stopper) mounted on a dark circular stand, with no visible internal sea sponge. This fails fidelity to Morton's 16 October 1846 inhaler as documented by Bigelow (Nov 1846) and approved reference Wellcome L0018234 (a c.1945 replica of Morton's 1846 apparatus): Morton's inhaler was a hand-held TWO-necked glass globe containing ether-soaked sponges, with one aperture admitting air (stoppered when not in use) and the second neck fitted with a short valved mouthpiece—neither a third neck nor a long looped hose. (Facts review is not plate KEEP.)",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10431558/",
+          "quote": "A small two-necked glass globe contains the prepared vapor, together with sponges to enlarge the evaporating surface. One aperture admits the air to the interior of the globe, whence, charged with vapor, it is drawn through the second into the lungs.",
+          "visual_reference": "Wellcome L0018234, photograph of replica c.1945 of Morton's 1846 two-neck glass ether inhaler (https://commons.wikimedia.org/wiki/File:Anaesthetics;_Morton%27s_Ether_Inhaler_Wellcome_L0018234.jpg)",
+          "rights_credit": "Wellcome Collection / CC BY 4.0 (L0018234, replica c.1945); PMC10431558 (Firth, Annals of Surgery Open 2022, CC BY-NC-ND 4.0 citing Bigelow Nov 1846, Public Domain)",
+          "permitted_visual_description": "A hand-held two-necked clear glass globe containing a natural sea sponge soaked with clear colourless ether, with an air-inlet aperture/stopper on one neck and a short valved mouthpiece on the second neck (no third neck and no long hose), resting beside period 1840s pocket watch and surgical instruments in a wooden operating theatre.",
+          "route_to_chief": null
+        }
+      ]
+    },
+    {
+      "row_id": "P3:03a",
+      "source_sha256": "8d4f00bf1d67785b70f4035fc8b4eaa9bd21aa07afa3ebf91ec40d007dad8f80",
+      "used_window": [
+        0.0,
+        5.9
+      ],
+      "timeline": [
+        184.6,
+        190.5
+      ],
+      "topics": [
+        {
+          "topic": "character identity, age, costume and adjacent-shot continuity",
+          "status": "FLAG",
+          "finding": "Horace Wells (b. 21 Jan 1815, Hartford dentist) was age 29 on 11 Dec 1844 when colleague John M. Riggs extracted his molar under nitrous oxide. In P3_03a_start/mid/end.jpg, seated Wells has swept brown hair, prominent dark sideburns, dark frock coat, brown waistcoat, and dark cravat, while standing Riggs holds forceps (and in P3_03a_end.jpg oddly reaches forceps toward the gas-bag stopcock). Across adjacent rows P3:03a, P3:03b, and P3:04b, Wells's face, hair, facial hair, and costume break completely three ways (P3:03a sideburns/frock coat; P3:03b curly hair/clean-shaven/shirt-sleeves; P3:04b resembles colleague Riggs). Standard portraits (including approved File:Horace_Wells_Portrait.jpg, a posthumous 1870s painting by his son Charles Thomas Wells, and Wellcome M0009233 stipple engraving) show Wells clean-shaven on upper lip and chin with 1840s side-parted dark hair and period side-whiskers, matching script v02 ('late twenties, side whiskers'), but conflicting with the J4643 audit note of a 'clean-shaven prompt'; raster pixels of Horace_Wells_Portrait.jpg were not directly inspected locally.",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2606479/",
+          "quote": "Horace Wells was born in Vermont, in 1815, and was in Hartford practicing dentistry as early as 1838, at that time with an office at No. 162½ Main Street. In 1844, however, according to the directory of that date, he was located at No. 8 Asylum Street.",
+          "visual_reference": "Wikimedia Commons File:Horace_Wells_Portrait.jpg (posthumous 1870s portrait by Charles Thomas Wells, https://commons.wikimedia.org/wiki/File:Horace_Wells_Portrait.jpg); Wellcome M0009233 (photograph of reproduction of stipple engraving of Horace Wells, https://wellcomecollection.org/works/wgsn79nk)",
+          "rights_credit": "Public domain (Horace_Wells_Portrait.jpg); Wellcome Collection / CC BY 4.0 (M0009233)",
+          "permitted_visual_description": "Horace Wells as a 29-year-old Hartford dentist (Dec 1844), dark side-parted medium-length hair, clean-shaven upper lip and chin, in an 1840s dark frock coat, waistcoat, and cravat, seated in a wooden/upholstered dental chair holding a silk/rubber nitrous-oxide gas bag with stopcock while colleague John M. Riggs prepares dental forceps for his tooth (not the bag valve). Face, hairstyle, facial-hair choice (locked by Chief), and costume must remain identical across P3:03a, P3:03b, and P3:04b.",
+          "route_to_chief": "Lock one approved Horace Wells character sheet (reconciling script v02 'side whiskers' / posthumous portraits vs J4643 'clean-shaven prompt' after direct inspection of File:Horace_Wells_Portrait.jpg) to hold constant across P3:03a, P3:03b, and P3:04b."
+        }
+      ]
+    },
+    {
+      "row_id": "P3:03b",
+      "source_sha256": "1fd0713c91efa5cf8a5fac0b8dbf02e82e935d7bfdfb47588b4034781768a321",
+      "used_window": [
+        0.0,
+        4.58
+      ],
+      "timeline": [
+        190.5,
+        195.08
+      ],
+      "topics": [
+        {
+          "topic": "character identity, age, costume and adjacent-shot continuity",
+          "status": "FLAG",
+          "finding": "In P3_03b_start/mid/end.jpg (immediately following the 11 Dec 1844 extraction in P3:03a), seated Horace Wells turns into an entirely different person: curly tousled hair, clean-shaven cheeks with no sideburns, different facial structure, and stripped of his frock coat into white shirtsleeves with a dark grey waistcoat and light cravat, while colleague John Riggs remains similar to P3:03a. This directly breaks adjacent-shot continuity with P3:03a and P3:04b; Chief must lock a single Wells anchor sheet across all three shots.",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Horace_Wells_Portrait.jpg",
+          "quote": "Portrait of Horace Wells, by Charles Thomas Wells in the 1870s.",
+          "visual_reference": "Wikimedia Commons File:Horace_Wells_Portrait.jpg (posthumous 1870s portrait by Charles Thomas Wells); Wellcome M0009233 (stipple engraving reproduction, https://wellcomecollection.org/works/wgsn79nk)",
+          "rights_credit": "Public domain (Horace_Wells_Portrait.jpg); Wellcome Collection / CC BY 4.0 (M0009233)",
+          "permitted_visual_description": "The exact same 29-year-old Horace Wells from P3:03a (identical face, dark side-parted hair, Chief-locked facial hair, dark coat/waistcoat/cravat) seated in the same wooden upholstered dental chair touching his jaw in surprise, with the exact same colleague (John Riggs) standing beside him.",
+          "route_to_chief": "Lock one approved Horace Wells character sheet (side-whiskers vs clean-shaven) and hold Wells's face, hair, and costume strictly constant across P3:03a, P3:03b, and P3:04b."
+        },
+        {
+          "topic": "apparatus geometry, date and operator/action",
+          "status": "RESOLVED",
+          "finding": "In P3_03b_mid.jpg and P3_03b_end.jpg, the right edge of the frame reveals an anachronistic 20th-century mechanized dental unit: a plumbed cuspidor/spittoon with curved metal faucet and multiple hanging flexible drill/suction hoses and handpieces. In December 1844 Hartford, dental offices had no plumbed multi-hose dental units or powered drills—even James Beall Morrison's foot-treadle mechanical dental engine was not introduced until 1871, and integrated plumbed/electric multi-hose dental units are 20th-century equipment. (Facts review is not plate KEEP.)",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12357732/",
+          "quote": "beginning with the use of a hand drill, surpassed by the treadle instrument of James Morison in 1871",
+          "visual_reference": null,
+          "rights_credit": "PMC12357732 (Open Access / CC BY 4.0)",
+          "permitted_visual_description": "An 1844 Hartford dental surgery furnished only with a wooden upholstered chair, wooden side table with simple manual hand forceps/extractors and plain glass phials, a ceramic washbasin/pitcher stand, and a hand-held silk/rubber nitrous-oxide gas bag—completely free of plumbed faucets, hanging hoses, drills, or 20th-century dental units.",
+          "route_to_chief": null
+        }
+      ]
+    },
+    {
+      "row_id": "P3:04b",
+      "source_sha256": "65d624096819c5bdd5420d501bf5489439682b6fc5a52a7161579209691820e2",
+      "used_window": [
+        0.0,
+        7.96
+      ],
+      "timeline": [
+        202.74,
+        210.7
+      ],
+      "topics": [
+        {
+          "topic": "character identity, age, costume and adjacent-shot continuity",
+          "status": "FLAG",
+          "finding": "In January 1845 (Boston MGH demonstration), Horace Wells (b. 21 Jan 1815) was age 29–30. In P3_04b_start/mid/end.jpg, the man standing by the gas-bag cart in the centre of the jeering lecture hall is depicted with swept-back hair, prominent nose, white shirtsleeves, tan waistcoat, and white cravat—matching the visual design of colleague John Riggs from P3:03a/b rather than either Wells depiction from P3:03a or P3:03b. This breaks character identity across the Wells sequence; additionally, Wells historically wore a formal coat in a Boston hospital demonstration, not shirtsleeves. (Note: P3:04b also has a 0.043333 s native frame-coverage deficit noted in J4643; facts review is not plate KEEP.)",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2606479/",
+          "quote": "During the next year, 1845, he went to Boston in order to interest the medical men of that city. He met Dr. Warren of the Massachusetts General Hospital, and arranged to use the gas to assist in a surgical operation",
+          "visual_reference": "Wikimedia Commons File:Horace_Wells_Portrait.jpg (posthumous 1870s portrait by Charles Thomas Wells); Wellcome M0009233 (stipple engraving reproduction, https://wellcomecollection.org/works/wgsn79nk)",
+          "rights_credit": "Public domain (Horace_Wells_Portrait.jpg); Wellcome Collection / CC BY 4.0 (M0009233); PMC2606479 (Yale J Biol Med)",
+          "permitted_visual_description": "The exact same Horace Wells (age 29–30, identical face, dark side-parted hair, and Chief-locked facial hair from P3:03a/b) wearing a formal 1840s dark frock coat, waistcoat, and cravat in the Boston hospital lecture hall, holding or standing beside a hand-held nitrous-oxide gas bag while a seated adult patient reacts and male medical students in 1840s dark coats jeer from the wooden tiers.",
+          "route_to_chief": "Lock one approved Horace Wells character sheet across P3:03a, P3:03b, and P3:04b so Wells in Boston (Jan 1845) is unmistakably the same man as in Hartford (Dec 1844), not colleague Riggs."
+        }
+      ]
+    },
+    {
+      "row_id": "P3:05a",
+      "source_sha256": "3df70eaeaf5ba534359d749f5b00bf4a38fdf699c1a467bf5ddc3291bec18701",
+      "used_window": [
+        0.0,
+        8.0
+      ],
+      "timeline": [
+        210.7,
+        218.7
+      ],
+      "topics": [
+        {
+          "topic": "character identity, age, costume and adjacent-shot continuity",
+          "status": "FLAG",
+          "finding": "William T. G. Morton (b. 9 Aug 1819, Boston dentist and Wells's former partner) was age 25 at Wells's January 1845 Boston demonstration and age 27 on 16 October 1846. P3_05a_start/mid/end.jpg depicts Morton as a determined young man in his mid-to-late twenties with dark side-parted hair, a trim dark moustache, dark frock coat, dark waistcoat, and white cravat. This matches Morton's face/moustache in P3:06a, but contradicts P3:06b where Morton loses his moustache and grows large sideburns. Historically, portraits of Morton diverge: the lithograph after William Hudson Jr. (Wellcome M0010199) depicts him clean-shaven/with minimal sideburns, whereas later pre-1868 photographs (including approved File:WilliamMorton.jpg) depict him with a prominent moustache; no verified dated Oct 1846 sitting confirms his exact facial hair on Ether Day, and raster pixels of WilliamMorton.jpg and M0010199 were not directly inspected locally. (Note: P3:05a also has a 0.083333 s frame-coverage deficit.)",
+          "source_url": "https://wellcomecollection.org/works/bt6ygbx8",
+          "quote": "Lithograph on stone by J. H. Pierce after W. Hudson of William Thomas Green Morton (1819-1868) American dentist and physician.",
+          "visual_reference": "Wikimedia Commons File:WilliamMorton.jpg (pre-1868 portrait photograph, https://commons.wikimedia.org/wiki/File:WilliamMorton.jpg); Wellcome M0010199 (lithograph by J. H. Pierce after W. Hudson, https://commons.wikimedia.org/wiki/File:Portrait_of_William_T._G._Morton._Wellcome_M0010199.jpg)",
+          "rights_credit": "Public domain (WilliamMorton.jpg); Wellcome Collection / CC BY 4.0 (M0010199)",
+          "permitted_visual_description": "William T. G. Morton as a 25-year-old Boston dentist in Jan 1845 (dark side-parted hair, dark 1840s frock coat, waistcoat, cravat) leaning over the wooden gallery rail. Whichever historical facial-hair anchor Chief selects (clean-shaven per M0010199 vs trim moustache per later photo WilliamMorton.jpg / existing P3:05a–P3:06a) must be held strictly identical across P3:05a, P3:06a, and P3:06b.",
+          "route_to_chief": "Lock one approved William T. G. Morton portrait anchor (clean-shaven per lithograph Wellcome M0010199 vs trim moustache per File:WilliamMorton.jpg) to hold constant across P3:05a, P3:06a, and P3:06b."
+        }
+      ]
+    },
+    {
+      "row_id": "P3:06a",
+      "source_sha256": "69786215cc7f18ad4af4f5387584711c13fbbbace769098e7e20b0c0797fa47d",
+      "used_window": [
+        0.0,
+        5.21
+      ],
+      "timeline": [
+        226.68,
+        231.89
+      ],
+      "topics": [
+        {
+          "topic": "character identity, age, costume and adjacent-shot continuity",
+          "status": "FLAG",
+          "finding": "On 16 October 1846, William T. G. Morton (b. 9 Aug 1819) was age 27. P3_06a_start/mid/end.jpg depicts Morton with the same face, dark side-parted hair, and trim dark moustache as P3:05a, wearing a dark frock coat, dark waistcoat, and dark cravat (an acceptable 1845-to-1846 cravat change, though on the same day 16 Oct 1846 he must match P3:06b identically—whereas P3:06b strips his moustache, adds large sideburns, changes his nose/face, and changes his waistcoat). Because historical portraits diverge between M0010199 and WilliamMorton.jpg without a dated Oct 1846 portrait confirming facial hair on Ether Day, Chief must lock one Morton anchor across P3:05a, P3:06a, and P3:06b. (Note: P3_06a_mid.jpg also exhibits the translucent superposed table/stand morph recorded in J4643.)",
+          "source_url": "https://wellcomecollection.org/works/bt6ygbx8",
+          "quote": "Lithograph on stone by J. H. Pierce after W. Hudson of William Thomas Green Morton (1819-1868) American dentist and physician.",
+          "visual_reference": "Wikimedia Commons File:WilliamMorton.jpg (pre-1868 portrait photograph); Wellcome M0010199 (lithograph by J. H. Pierce after W. Hudson)",
+          "rights_credit": "Public domain (WilliamMorton.jpg); Wellcome Collection / CC BY 4.0 (M0010199)",
+          "permitted_visual_description": "William T. G. Morton (age 27, 16 Oct 1846) matching the single Chief-locked Morton face, dark side-parted hair, and facial hair from P3:05a, dressed in a dark 1840s frock coat, waistcoat, and cravat that remain 100% identical into the immediately following Ether Dome shot P3:06b.",
+          "route_to_chief": "Lock one approved William T. G. Morton portrait anchor (M0010199 vs WilliamMorton.jpg) and enforce identical face, facial hair, and 16 Oct 1846 costume across P3:06a and P3:06b."
+        },
+        {
+          "topic": "apparatus geometry, date and operator/action",
+          "status": "RESOLVED",
+          "finding": "In P3_06a_start/mid/end.jpg, Morton carries a two-necked round chemistry flask with two open ground-glass laboratory necks, filled halfway with pooled clear liquid and NO internal sea sponge, NO air-inlet cork/stopper, and NO mouthpiece/valve; in P3_06a_mid.jpg a translucent brass ring stand/table materializes across his body and supports the flask in P3_06a_end.jpg. Comparing against Bigelow (Nov 1846, PMC10431558) and approved reference Wellcome L0018234 (photograph of replica c.1945 of Morton's 1846 inhaler), Morton's 16 October 1846 inhaler was a hand-held two-necked glass globe containing ether-soaked sea sponges (not half-filled with free liquid on a chemistry tripod ring), with one air-inlet aperture/stopper and a valved mouthpiece on the second neck. (Facts review is not plate KEEP.)",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10431558/",
+          "quote": "A small two-necked glass globe contains the prepared vapor, together with sponges to enlarge the evaporating surface. One aperture admits the air to the interior of the globe, whence, charged with vapor, it is drawn through the second into the lungs.",
+          "visual_reference": "Wellcome L0018234, photograph of replica c.1945 of Morton's 1846 two-neck glass ether inhaler (https://commons.wikimedia.org/wiki/File:Anaesthetics;_Morton%27s_Ether_Inhaler_Wellcome_L0018234.jpg)",
+          "rights_credit": "Wellcome Collection / CC BY 4.0 (L0018234, replica c.1945); PMC10431558 (CC BY-NC-ND 4.0 citing Bigelow Nov 1846)",
+          "permitted_visual_description": "Morton carrying by hand (no tripod ring stand) a two-necked clear glass globe visibly containing natural sea sponges dampened with colourless ether, with an air-inlet stopper/neck on top and a fitted mouthpiece with valve on the lateral neck, matching the geometry of Wellcome L0018234 (replica c.1945) and carried identically into P3:06b.",
+          "route_to_chief": null
+        }
+      ]
+    },
+    {
+      "row_id": "P3:06b",
+      "source_sha256": "4d26e56028633c78b124cd82755e3b83c1a9e33a0e6c795be792d7618db68a46",
+      "used_window": [
+        0.0,
+        7.08
+      ],
+      "timeline": [
+        231.89,
+        238.97
+      ],
+      "topics": [
+        {
+          "topic": "character identity, age, costume and adjacent-shot continuity",
+          "status": "FLAG",
+          "finding": "In P3_06b_start/mid/end.jpg (16 Oct 1846), Morton abruptly changes face, nose, facial hair, and costume from immediately preceding P3:06a: he loses his moustache, grows large dark sideburns, and switches to a brown patterned waistcoat. Seated patient Edward Gilbert Abbott (b. 2 Sept 1825, age 20–21, Boston printer) is properly shown here as a young adult male (~20) in an open-collared shirt seated in a red-plush operating chair, which then breaks completely in P3:07a (where Abbott becomes a small child) and P3:08a/b (where Abbott changes face, clothes, and chair/bed). No historical portrait of Abbott exists in the approved archive brief, and Morton's 1846 portrait anchor requires Chief lock.",
+          "source_url": "https://www.russellmuseum.org/ether-dome/",
+          "quote": "The demonstration took place in the Ether Dome on October 16, 1846. The patient – a young printer named Gilbert Abbott, who had a vascular neck tumor – announced that he had felt a scratching sensation, but no pain.",
+          "visual_reference": "Morton: Wikimedia Commons File:WilliamMorton.jpg / Wellcome M0010199; Ether Dome context: Southworth & Hawes late spring 1847 daguerreotype (Google Art Project, Public Domain); Abbott: no verified historical portrait exists",
+          "rights_credit": "Public domain (WilliamMorton.jpg; Southworth & Hawes 1847); Wellcome Collection / CC BY 4.0 (M0010199)",
+          "permitted_visual_description": "William T. G. Morton (age 27, identical face/hair/facial hair and dark frock coat/waistcoat/cravat from P3:06a) administering ether to adult male printer Edward Gilbert Abbott (age 20–21, wearing a plain 1840s open-collared pale shirt leaving his left neck/jaw accessible, seated upright in a red-upholstered wooden MGH operating chair). Abbott's exact adult face, hair, shirt, and red operating chair must remain strictly constant across P3:06b, P3:07a, P3:08a, and P3:08b.",
+          "route_to_chief": "Lock one approved William T. G. Morton anchor (M0010199 vs WilliamMorton.jpg) across P3:05a–P3:06b AND approve one single adult-printer character sheet for Edward Gilbert Abbott (no historical portrait exists; unaccepted P3:06b cannot be used silently as an anchor) to hold constant across P3:06b–P3:08b."
+        },
+        {
+          "topic": "apparatus geometry, date and operator/action",
+          "status": "RESOLVED",
+          "finding": "In P3_06b_start/mid/end.jpg, the inhaler changes completely from P3:06a into a SINGLE-necked small glass bulb fitted with a curved narrow drinking-straw-like glass tube pressed to Abbott's lips, containing pooled liquid and a tiny sponge. Compared to Bigelow (Nov 1846, PMC10431558) and approved reference Wellcome L0018234 (photograph of replica c.1945 of Morton's 1846 inhaler), Morton's 1846 inhaler had TWO distinct necks (air-inlet neck plus lateral valved mouthpiece neck) and internal ether-soaked sponges, not a single-necked curved glass straw. (Facts review is not plate KEEP.)",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10431558/",
+          "quote": "A small two-necked glass globe contains the prepared vapor, together with sponges to enlarge the evaporating surface. One aperture admits the air to the interior of the globe, whence, charged with vapor, it is drawn through the second into the lungs.",
+          "visual_reference": "Wellcome L0018234, photograph of replica c.1945 of Morton's 1846 two-neck glass ether inhaler (https://commons.wikimedia.org/wiki/File:Anaesthetics;_Morton%27s_Ether_Inhaler_Wellcome_L0018234.jpg)",
+          "rights_credit": "Wellcome Collection / CC BY 4.0 (L0018234, replica c.1945); PMC10431558 (CC BY-NC-ND 4.0 citing Bigelow Nov 1846)",
+          "permitted_visual_description": "Morton holding the same two-necked clear glass globe with internal sea sponges (matching Wellcome L0018234 replica c.1945 and P3:06a) with its valved mouthpiece gently held to seated adult Abbott's mouth while Abbott inhales and his eyes close.",
+          "route_to_chief": null
+        },
+        {
+          "topic": "vapour visibility and whether depiction falsely represents smoke",
+          "status": "RESOLVED",
+          "finding": "In P3_06b_end.jpg, opaque white smoke-like curls drift upward from the open glass spout directly between Morton and Abbott's face. Scientifically, diethyl ether vapour is completely colourless and invisible to the eye at room temperature, and at relative vapour density ~2.6 is heavier than air (sinking rather than billowing upward in white curls). Depicting opaque white rising curls falsely represents anaesthetic ether vapour as smoke. (Facts review is not plate KEEP.)",
+          "source_url": "https://pubchem.ncbi.nlm.nih.gov/compound/Diethyl-Ether",
+          "quote": "Colorless liquid with a pungent, sweetish odor; Note: A gas above 94 degrees F; [NIOSH]",
+          "visual_reference": null,
+          "rights_credit": "Public domain (US Government / PubChem / NIOSH)",
+          "permitted_visual_description": "Completely clear air around the mouthpiece and inside the glass globe—zero white smoke, haze, or rising vapour curls. Convey ether administration visually through Morton holding the two-neck sponge-filled globe to Abbott's mouth and Abbott's eyelids slowly closing.",
+          "route_to_chief": null
+        }
+      ]
+    },
+    {
+      "row_id": "P3:07a",
+      "source_sha256": "444af052e90289f050d899b157779bd52a0332181bfb7a41f9fd0a90787e0400",
+      "used_window": [
+        0.0,
+        5.11
+      ],
+      "timeline": [
+        238.97,
+        244.08
+      ],
+      "topics": [
+        {
+          "topic": "character identity, age, costume and adjacent-shot continuity",
+          "status": "RESOLVED",
+          "finding": "In P3_07a_start/mid/end.jpg, the Explorer matches canonical cues (teal coat, gold-rim round glasses, messy brown hair, tan waistcoat, brown satchel), but Edward Gilbert Abbott in the red operating chair below becomes a small child (~7–9 years old) wearing a brown waistcoat and short neat hair. Historically, primary MGH surgical records (PMC10431558) and institutional histories (Russell Museum) confirm Edward Gilbert Abbott (b. 1825, d. 1855) was a young ADULT male Boston printer (~20–21 years old in October 1846), never a child. This also breaks adjacent continuity with adult Abbott in P3:06b and P3:08a/b. (Facts review is not plate KEEP.)",
+          "source_url": "https://www.russellmuseum.org/ether-dome/",
+          "quote": "The demonstration took place in the Ether Dome on October 16, 1846. The patient – a young printer named Gilbert Abbott, who had a vascular neck tumor – announced that he had felt a scratching sensation, but no pain.",
+          "visual_reference": "Canonical Explorer character reference (teal coat, gold-rim glasses, tan waistcoat, brown satchel); Southworth & Hawes late spring 1847 Ether Dome daguerreotype (Google Art Project, Public Domain) for period amphitheatre/patient scale; no historical portrait of Abbott exists",
+          "rights_credit": "Public domain (Southworth & Hawes 1847, Google Art Project / J. Paul Getty Museum)",
+          "permitted_visual_description": "Canonical Explorer leaning over the Ether Dome gallery rail holding a pocket watch, looking down at the exact same ADULT (~20–21-year-old) male printer Edward Gilbert Abbott (identical face, messy brown hair, open-collared pale shirt, and upright red-plush wooden operating chair locked by Chief across P3:06b–P3:08b) sleeping peacefully below.",
+          "route_to_chief": null
+        }
+      ]
+    },
+    {
+      "row_id": "P3:08a",
+      "source_sha256": "91d9e0062436b151c5624b5bba79d8dc1af5e013a3dcc15cc23cf7baa3d40549",
+      "used_window": [
+        0.0,
+        6.78
+      ],
+      "timeline": [
+        244.08,
+        250.86
+      ],
+      "topics": [
+        {
+          "topic": "character identity, age, costume and adjacent-shot continuity",
+          "status": "RESOLVED",
+          "finding": "In P3_08a_start/mid/end.jpg, senior surgeon John Collins Warren (b. 1 Aug 1778, age 68 on 16 Oct 1846) is plausibly rendered as an elderly white-haired, clean-shaven surgeon in a dark 1840s frock coat, tan waistcoat, and white cravat (consistent with his c.1855 daguerreotype portrait File:John_Collins_Warren_daguerreotype_circa_1855.jpeg), though note Warren's hair in the c.1855 daguerreotype is sparser/receding on top. However, patient Abbott changes face, hair (now slicked back), and costume (now wearing a closed dark jacket over waistcoat) from P3:06b/P3:07a, and an unexplained female nurse in an apron appears beside the chair (historically MGH Ether Dome operations in 1846/1847, as documented in Southworth & Hawes 1847, were attended by male surgeons, assistants, and students). (Facts review is not plate KEEP.)",
+          "source_url": "https://commons.wikimedia.org/wiki/File:John_Collins_Warren_daguerreotype_circa_1855.jpeg",
+          "quote": "Daguerreotype of Boston surgeon John Collins Warren , circa 1855. Image courtesy of the Harvard University Library.",
+          "visual_reference": "Wikimedia Commons File:John_Collins_Warren_daguerreotype_circa_1855.jpeg (c.1855 daguerreotype portrait of John Collins Warren); Southworth & Hawes late spring 1847 Ether Dome daguerreotype (Google Art Project)",
+          "rights_credit": "Public domain (Harvard University Library / Wikimedia Commons; Southworth & Hawes 1847, Google Art Project)",
+          "permitted_visual_description": "68-year-old John Collins Warren (white/grey receding hair, clean-shaven, dark 1840s frock coat, waistcoat, white cravat) and male period surgical assistants in dark coats attending the exact same ADULT (~20–21) Edward Gilbert Abbott in his open-collared pale shirt from P3:06b/P3:07a, maintaining identical Warren and Abbott appearance into P3:08b.",
+          "route_to_chief": null
+        },
+        {
+          "topic": "apparatus geometry, date and operator/action",
+          "status": "RESOLVED",
+          "finding": "In P3_08a_start/mid/end.jpg, Warren works on the fully clothed patient's WRIST/ABDOMEN, and the red wooden operating chair from P3:06b/P3:07a has morphed into a late-19th/20th-century reclining brown-leather mechanical cast-iron pedestal chair. Primary MGH surgical records for 16 October 1846 (Vol. 30, transcribed in PMC10431558) explicitly record that Abbott was placed in the amphitheatre's upright operating chair and that Warren made an incision over the congenital vascular tumour on the left side of his NECK just beneath the lower jaw—never the wrist or abdomen. (Facts review is not plate KEEP.)",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10431558/",
+          "quote": "The patient having been placed in the operating chair in the amphitheatre an incision two inches & a half (inserted above: three or four inches) in length was made over centre of external tumor just beneath the edge of the jaw",
+          "visual_reference": "Southworth & Hawes late spring 1847 Ether Dome daguerreotype (https://commons.wikimedia.org/wiki/File:Southworth_%26_Hawes_(American,_active_1844_-_1862)_-_Use_of_Ether_for_Anesthesia_-_Google_Art_Project.jpg)",
+          "rights_credit": "PMC10431558 (Firth, Annals of Surgery Open 2022, CC BY-NC-ND 4.0 citing MGH Surgical Records 1846); Public domain (Southworth & Hawes 1847)",
+          "permitted_visual_description": "Adult Abbott seated upright in the same 1840s red-plush wooden MGH operating chair from P3:06b/P3:07a (not a mechanical reclining cast-iron chair), with Warren positioned beside his head/shoulders performing controlled, non-graphic surgical work at the left side of Abbott's neck/under-jaw (never wrist or abdomen), using simple 1840s handheld instruments and linen sponges, no gore.",
+          "route_to_chief": null
+        }
+      ]
+    },
+    {
+      "row_id": "P3:08b",
+      "source_sha256": "266c67e073d69c3bfb35e4d108d3dccb99c5c438304cf62d5bb5449cbc6f0c19",
+      "used_window": [
+        0.0,
+        7.64
+      ],
+      "timeline": [
+        250.86,
+        258.5
+      ],
+      "topics": [
+        {
+          "topic": "character identity, age, costume and adjacent-shot continuity",
+          "status": "RESOLVED",
+          "finding": "In P3_08b_start/mid/end.jpg (immediately following Warren's neck operation on 16 Oct 1846), Warren remains roughly recognizable (white hair, dark frock coat, tan waistcoat, white cravat), but in P3_08b_mid.jpg and P3_08b_end.jpg two foreground clinicians appear wearing anachronistic modern WHITE LAB COATS (alongside two modern-styled female clinicians/students in blazers), and patient Abbott changes position and costume again—now lying flat under a blanket on a wooden hospital bed rather than seated in the red operating chair. Historically, 1840s surgeons wore dark street frock coats (white surgical coats were adopted only in the late 19th century, 1880s–1890s, with antisepsis/asepsis; PMC7428451), and Abbott remained in the operating chair throughout the procedure. (Facts review is not plate KEEP.)",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7428451/",
+          "quote": "Nowadays, nothing could symbolize the modern physician more than the white coat and stethoscope. This was not always the case, however; in the nineteenth century it might have been more common to see the likeness of a doctor in a top hat and black coat, carrying a cane.",
+          "visual_reference": "Wikimedia Commons File:John_Collins_Warren_daguerreotype_circa_1855.jpeg; Southworth & Hawes late spring 1847 Ether Dome daguerreotype (Google Art Project, Public Domain)",
+          "rights_credit": "PMC7428451 (Open Access); Public domain (Warren c.1855; Southworth & Hawes 1847)",
+          "permitted_visual_description": "68-year-old John Collins Warren (same face/hair/dark frock coat/waistcoat/white cravat as P3:08a) turning to address the packed wooden amphitheatre of male physicians and medical students dressed exclusively in 1840s dark frock coats, waistcoats, and cravats (zero white coats, zero modern blazers), while the exact same adult Abbott sits peacefully in the same upright red-plush wooden operating chair (not a horizontal bed) with a small neat linen dressing at his left neck.",
+          "route_to_chief": null
+        },
+        {
+          "topic": "apparatus geometry, date and operator/action",
+          "status": "RESOLVED",
+          "finding": "In P3_08b_mid.jpg and P3_08b_end.jpg, the two white-coated foreground clinicians wear modern BINAURAL FLEXIBLE-TUBE STETHOSCOPES draped around their necks, and the operating chair has been replaced by a horizontal hospital bed. Both are historically erroneous for 16 October 1846: the binaural stethoscope was invented in 1851 (Arthur Leared; Nathan Marsh) and perfected for commercial production by George P. Cammann in 1852/1855 (PMC6408918)—five to nine years AFTER Ether Day—and MGH surgical records confirm Abbott was operated on in the amphitheatre's upright operating chair (PMC10431558). (Facts review is not plate KEEP.)",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6408918/",
+          "quote": "in 1852, George Philip Cammann (1804–1863) perfected the design of the stethoscope for commercial production, that then became the standard.",
+          "visual_reference": "Southworth & Hawes late spring 1847 Ether Dome daguerreotype (https://commons.wikimedia.org/wiki/File:Southworth_%26_Hawes_(American,_active_1844_-_1862)_-_Use_of_Ether_for_Anesthesia_-_Google_Art_Project.jpg)",
+          "rights_credit": "PMC6408918 (Open Access); Public domain (Southworth & Hawes 1847)",
+          "permitted_visual_description": "An 1846 Ether Dome amphitheatre featuring only the upright red-plush wooden operating chair, wooden side table with plain ceramic bowl, linen cloths, and Morton's two-neck glass globe inhaler—completely free of binaural flexible-tube stethoscopes, white coats, and horizontal hospital beds.",
+          "route_to_chief": null
+        }
+      ]
+    },
+    {
+      "row_id": "P4:03b",
+      "source_sha256": "3e741aa887394b53a08f2d28d41e290cd6d3602a164e97118fc7a2cf53c561ca",
+      "used_window": [
+        0.0,
+        6.92
+      ],
+      "timeline": [
+        290.58,
+        297.5
+      ],
+      "topics": [
+        {
+          "topic": "vapour visibility and whether depiction falsely represents smoke",
+          "status": "RESOLVED",
+          "finding": "In P4_03b_start/mid/end.jpg, two period-dressed doctors in a corridor uncork an orange-tinted glass bottle ('Letheon') and waft it toward one doctor's nose, while thick, stylized, cartoon-like opaque white smoke ribbons rise from the bottle neck and form symmetrical swirling curls in P4_03b_mid.jpg and P4_03b_end.jpg. Scientifically, diethyl ether is a clear, colourless liquid (b.p. 34.6 C) whose vapour is completely colourless and invisible to the naked eye at room temperature; its vapour density (~2.6 vs air = 1.0) makes it heavier than air so it sinks rather than curling upward like incense smoke. The visible white smoke ribbons falsely depict ether vapour as smoke. (Facts review is not plate KEEP.)",
+          "source_url": "https://pubchem.ncbi.nlm.nih.gov/compound/Diethyl-Ether",
+          "quote": "2.6 (NTP, 1992) - Heavier than air; will sink (Relative to Air)",
+          "visual_reference": null,
+          "rights_credit": "Public domain (US Government / PubChem / NTP)",
+          "permitted_visual_description": "Two 1840s doctors in dark frock coats uncorking a plain unlabelled orange-tinted glass bottle of clear liquid in a hospital corridor, one gently wafting his hand across the open neck and exchanging a knowing look as he recognizes the smell of ether—with completely clear, invisible air above the bottle mouth (zero white smoke curls or haze).",
+          "route_to_chief": null
+        }
+      ]
+    },
+    {
+      "row_id": "P4:04b",
+      "source_sha256": "8249e92394513fe22894325d63abbd24a996c64b3b2bb753b63effa6ad91358d",
+      "used_window": [
+        0.0,
+        4.4
+      ],
+      "timeline": [
+        304.8,
+        309.2
+      ],
+      "topics": [
+        {
+          "topic": "apparatus geometry, date and operator/action",
+          "status": "RESOLVED",
+          "finding": "Stills (P4_04b_start/mid/end.jpg) depict Oliver Wendell Holmes Sr. writing his 21 November 1846 letter to Morton naming 'anaesthesia', with a modern-style flexible Y-tube BINAURAL STETHOSCOPE resting prominently on the desk behind the brass inkstand (plus generated pseudo-writing on the letter and bottle labels). A binaural flexible-tube stethoscope is anachronistic in November 1846: Arthur Leared and Nathan Marsh did not invent early binaural models until 1851, and George P. Cammann perfected the flexible-tube binaural stethoscope in 1852/1855 (PMC6408918). In 1846 a physician like Holmes used a rigid wooden monaural Laennec-type stethoscope. (Facts review is not plate KEEP.)",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6408918/",
+          "quote": "in 1852, George Philip Cammann (1804–1863) perfected the design of the stethoscope for commercial production, that then became the standard.",
+          "visual_reference": null,
+          "rights_credit": "PMC6408918 (Open Access)",
+          "permitted_visual_description": "An 1846 Boston physician's wooden writing desk with brass inkstand, dip/quill pen, blank or camera-unreadable paper (no generated pseudo-writing; any readable 'ANAESTHESIA' wording belongs in J5662 edit cues), plain unlabelled glass bottles, leather medical bag, and either no stethoscope or a rigid wooden 1840s monaural Laennec stethoscope—never a flexible binaural stethoscope.",
+          "route_to_chief": null
+        }
+      ]
+    },
+    {
+      "row_id": "P4:07a",
+      "source_sha256": "7a2fbcd49eb5877665b3178cfa386edc5cd27a984cfe89753f33bf5872b51b51",
+      "used_window": [
+        0.0,
+        5.35
+      ],
+      "timeline": [
+        333.9,
+        339.25
+      ],
+      "topics": [
+        {
+          "topic": "apparatus geometry, date and operator/action",
+          "status": "RESOLVED",
+          "finding": "Stills (P4_07a_start/mid/end.jpg, illustrating the 1846–1860s priority dispute in newspapers and courtrooms) show stacked newspapers with generated pseudo-writing (especially magnified at right) and a modern-style single-stem-to-Y moulded rubber BINAURAL STETHOSCOPE at left. Even though the priority fight ran from late 1846 into the 1850s–1860s, the depicted instrument is a modern 20th-century single-tube Y-junction binaural stethoscope (anachronistic for the 1846 onset of the dispute, before Leared 1851 / Cammann 1852–1855, and unlike 1850s Cammann dual silk-braided coil-spring tubes with ivory earpieces). (Facts review is not plate KEEP.)",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6408918/",
+          "quote": "in 1852, George Philip Cammann (1804–1863) perfected the design of the stethoscope for commercial production, that then became the standard.",
+          "visual_reference": null,
+          "rights_credit": "PMC6408918 (Open Access)",
+          "permitted_visual_description": "An 1840s–1850s study desk piled with twine-tied paper bundles, blank or out-of-focus text-free broadsheets/dockets (no generated pseudo-writing), leather-bound volumes, spectacles, quill and inkwell, and brass magnifying glass—with no modern binaural flexible-tube stethoscope (omit stethoscope entirely or show only a rigid wooden monaural stethoscope).",
+          "route_to_chief": null
+        }
+      ]
+    },
+    {
+      "row_id": "P4:08a",
+      "source_sha256": "50d6f820a5d5360871ff38a3d9ae40f8cb916216bc9aefb15184dc5d3f0b2df9",
+      "used_window": [
+        0.0,
+        7.06
+      ],
+      "timeline": [
+        342.44,
+        349.5
+      ],
+      "topics": [
+        {
+          "topic": "Ether Monument date, two-figure sculpture and actual relief",
+          "status": "RESOLVED",
+          "finding": "Stills (P4_08a_start/mid/end.jpg) show a narrow white classical column topped by a SINGLE solitary standing statue in an autumn park (and the original generation prompt erroneously dated the scene to the mid-1840s). This directly contradicts both the approved photograph (Wikimedia Commons DSC04197, CC0) and the 1868 official dedication record (City of Boston Document No. 101, b21479574): the Ether Monument in Boston Public Garden was installed/dedicated on Saturday, 27 June 1868 (erected 1867; designed by architects William Robert Ware and Henry Van Brunt, sculpted by John Quincy Adams Ward). It is a 40-foot Gothic-Revival polychrome granite-and-marble fountain monument—not a plain white classical column—crowned by Ward's TWO-FIGURE sculpture of the Good Samaritan cradling an injured stranger on his knee, never a lone standing statue. (Facts review is not plate KEEP.)",
+          "source_url": "https://friendsofthepublicgarden.org/our-parks/the-garden/ether-monument/",
+          "quote": "Atop the Ether monument, two figures sculpted by John Quincy Adams Ward enact a famous Biblical story about the relief of suffering: the Good Samaritan caring for an injured stranger he met on the road.",
+          "visual_reference": "Wikimedia Commons File:Ether_Monument_-_Boston_Public_Garden_-_Boston,_MA_-_DSC04197.jpg (2015 photograph by Daderot of the 1868 Ether Monument by J. Q. A. Ward and Ware & Van Brunt, https://commons.wikimedia.org/wiki/File:Ether_Monument_-_Boston_Public_Garden_-_Boston,_MA_-_DSC04197.jpg)",
+          "rights_credit": "Ether Monument (1868), Boston Public Garden / CC0 1.0 (Daderot)",
+          "permitted_visual_description": "Boston Public Garden in 1868 or later (late-1860s/modern park setting, never mid-1840s) showing the actual 40-foot Gothic-Revival granite-and-marble Ether Monument fountain matching approved DSC04197: tiered stone fountain basin, square die with pointed cuspidated arches and polished red-granite shafts, and a TWO-FIGURE crowning sculpture of the robed Good Samaritan holding a slumped figure on his knee (no solitary standing statue, no invented names).",
+          "route_to_chief": null
+        }
+      ]
+    },
+    {
+      "row_id": "P4:09a",
+      "source_sha256": "af080af183d45252fa54b1fad05e3269c0b4bb0087bcab2b299c83d3f5661e40",
+      "used_window": [
+        0.0,
+        5.4
+      ],
+      "timeline": [
+        354.8,
+        360.2
+      ],
+      "topics": [
+        {
+          "topic": "Ether Monument date, two-figure sculpture and actual relief",
+          "status": "RESOLVED",
+          "finding": "Stills (P4_09a_start/mid/end.jpg) show a low, moss-covered baroque/classical stone pedestal with acanthus corner scrolls sitting directly on cobblestones, bearing an INVENTED rounded-arch stone relief of a 19th-century frock-coated gentleman tending a supine woman on pillows. This does NOT match the actual 1868 Ether Monument (approved Commons DSC04197, CC0) or Boston's official 1868 dedication proceedings (City Document No. 101, b21479574, pp. 12–14): the real monument is a fountain structure whose central die has FOUR marble bas-reliefs by J. Q. A. Ward sunk in the tympana of four pointed and cuspidated Gothic arches supported by stunted shafts of red Gloucester granite, depicting specifically: (1) a surgical operation in a civic hospital under ether, (2) the Angel of Mercy descending to relieve suffering humanity, (3) a military field hospital with a wounded soldier in the hands of surgeons, and (4) an allegory of the Triumph of Science—accompanied by four inscriptions that name none of the four claimants. An invented relief cannot be used as visual proof of the narration's claim. (Facts review is not plate KEEP.)",
+          "source_url": "https://archive.org/details/b21479574",
+          "quote": "These are sunk in the tympana of four pointed and cuspidated arches, supported each by two stunted shafts of red Gloucester granite, the capitals of which are enriched by poppies and oak leaves",
+          "visual_reference": "Wikimedia Commons File:Ether_Monument_-_Boston_Public_Garden_-_Boston,_MA_-_DSC04197.jpg (2015 photograph by Daderot of the 1868 Ether Monument, https://commons.wikimedia.org/wiki/File:Ether_Monument_-_Boston_Public_Garden_-_Boston,_MA_-_DSC04197.jpg)",
+          "rights_credit": "Ether Monument (1868), Boston Public Garden / CC0 1.0 (Daderot); City of Boston Document No. 101 (1868, Public Domain / Internet Archive b21479574)",
+          "permitted_visual_description": "A faithful architectural view of the actual 1868 Ether Monument fountain die matching approved DSC04197: Gothic pointed/cuspidated arches flanked by short polished red-granite shafts with poppy/oak-leaf capitals, showing one of Ward's four actual marble bas-reliefs (civic hospital ether surgery, Angel of Mercy, military field hospital, or Triumph of Science) and clean stone/inscriptions naming none of the four claimants—never an invented classical pedestal or invented bedside relief.",
+          "route_to_chief": null
+        }
+      ]
+    },
+    {
+      "row_id": "P4:09b",
+      "source_sha256": "b93fc94e4635526f87d49945e1c715c047153b50b20d6325fd5431356c21171b",
+      "used_window": [
+        0.0,
+        6.06
+      ],
+      "timeline": [
+        360.2,
+        366.26
+      ],
+      "topics": [
+        {
+          "topic": "apparatus geometry, date and operator/action",
+          "status": "RESOLVED",
+          "finding": "Stills (P4_09b_start/mid/end.jpg, transitioning to Robert Liston's December 1846 London ether trial) show a younger brown-haired surgeon in a stained apron and an elderly spectacled assistant adjusting an ornate, non-historical glass/brass vessel with a spherical bulb, central vertical glass stem, top glass U-loop, side stopcock, and a bottom brass valve/hose looping into a small side bottle. This matches neither Morton's two-neck globe (Wellcome L0018234, replica c.1945) nor the Squire-type ether inhaler commissioned by Liston from pharmacist Peter Squire for 21 December 1846 (approved reference Wellcome L0057829, photograph of a COPY of the Squire-type inhaler): Squire's apparatus was a vertical glass vessel (modified Nooth urn) containing ether-soaked sponges in the upper section whose vapours collected in the lower chamber and passed via a single flexible tube to a valved mouthpiece/metal face mask—and historically Liston was 52 years old, while Peter Squire's nephew William Squire prepared and administered the ether (PMC5370959). (Facts review is not plate KEEP.)",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Copy_of_the_Squire-type_ether_inhaler_first_used_in_1846_Wellcome_L0057829.jpg",
+          "quote": "Vapours from ether-soaked sponges in the top of the inhaler collect in the chamber at the bottom. The vapours are inhaled by the patient through the metal face mask. The device is named after Peter Squire, a pharmacist commissioned by Liston to make the inhaler.",
+          "visual_reference": "Wellcome L0057829, photograph of a copy of the Squire-type ether inhaler first used 21 Dec 1846 (not an original 1846 object, https://commons.wikimedia.org/wiki/File:Copy_of_the_Squire-type_ether_inhaler_first_used_in_1846_Wellcome_L0057829.jpg); Wellcome rcncv2j2 (replica)",
+          "rights_credit": "Squire Ether Inhaler (copy of 1846 type), Wellcome / CC BY 4.0",
+          "permitted_visual_description": "A wooden 1846 London operating theatre (University College Hospital) with 52-year-old Robert Liston (matching Wellcome L0012831, dark-to-greying side-parted wavy hair, prominent sideburns, clean-shaven chin/lip, dark frock coat) and Peter/William Squire preparing a vertical glass Squire-type urn inhaler with internal sponges in the upper chamber and a single flexible breathing tube leading to a mouthpiece/face mask matching Wellcome L0057829 (copy).",
+          "route_to_chief": null
+        },
+        {
+          "topic": "vapour visibility and whether depiction falsely represents smoke",
+          "status": "RESOLVED",
+          "finding": "In P4_09b_mid.jpg and P4_09b_end.jpg, a thick opaque white smoke plume billows upward out of the top of the glass apparatus. Scientifically, diethyl ether vapour is completely colourless at room temperature and heavier than air (relative vapour density ~2.6), so it sinks and does not rise in visible white smoke plumes. This depiction falsely represents ether vapour as smoke. (Facts review is not plate KEEP.)",
+          "source_url": "https://pubchem.ncbi.nlm.nih.gov/compound/Diethyl-Ether",
+          "quote": "Colorless liquid with a pungent, sweetish odor; Note: A gas above 94 degrees F; [NIOSH]",
+          "visual_reference": null,
+          "rights_credit": "Public domain (US Government / PubChem / NIOSH)",
+          "permitted_visual_description": "Clear glass inhaler chamber containing damp sea sponges and clear colourless liquid ether, with completely clear, smoke-free air inside and above the apparatus.",
+          "route_to_chief": null
+        }
+      ]
+    },
+    {
+      "row_id": "P5:02a",
+      "source_sha256": "991bb28bceef6aaadfea743b7bc184ad9828dfabfdc80a8cdaa2c052b3c047c9",
+      "used_window": [
+        0.0,
+        3.77
+      ],
+      "timeline": [
+        371.03,
+        374.8
+      ],
+      "topics": [
+        {
+          "topic": "character identity, age, costume and adjacent-shot continuity",
+          "status": "RESOLVED",
+          "finding": "Robert Liston (b. 28 Oct 1794, d. 7 Dec 1847) was age 52 on 21 December 1846. Approved portrait Wellcome L0012831 (1840 mezzotint by Charles Turner, CC BY 4.0) and Wellcome M0005603 (Ernest Board c.1912 painting) depict Liston as a tall, broad-shouldered man in his late forties/early fifties with wavy side-parted hair, thick prominent sideburns, clean-shaven upper lip and chin, dark frock coat, waistcoat, and dark cravat. In P5_02a_start/mid/end.jpg, the central surgeon is plausibly rendered as a 50s grey-haired, sideburned Liston in a dark frock coat, brown waistcoat, and dark cravat—matching L0012831 much better than P4:09b, P5:02b (younger brown-haired shirtsleeves), or P5:03b (younger clean-shaven swept-back brown hair). However, Liston's appearance and the bearded adult male patient (Frederick Churchill) break continuity completely into P5:02b and P5:03b. (Facts review is not plate KEEP.)",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Portrait_of_Robert_Liston,_by_C._Turner,_1840._Wellcome_L0012831.jpg",
+          "quote": "Portrait of Robert Liston, 3/4 length with left hand on books.",
+          "visual_reference": "Wellcome L0012831, 1840 mezzotint portrait of Robert Liston by Charles Turner (https://commons.wikimedia.org/wiki/File:Portrait_of_Robert_Liston,_by_C._Turner,_1840._Wellcome_L0012831.jpg); Wellcome M0005603, c.1912 oil painting by Ernest Board of Liston operating 21 Dec 1846",
+          "rights_credit": "Portrait: C. Turner (1840), Wellcome / CC BY 4.0 (L0012831); E. Board, Liston Operating (c.1912), Wellcome / CC BY 4.0 (M0005603)",
+          "permitted_visual_description": "52-year-old Robert Liston matching Wellcome L0012831 (tall, broad-shouldered, dark-to-greying wavy hair, prominent dark/greying sideburns, clean-shaven chin and upper lip, dark frock coat, waistcoat, dark cravat) held strictly identical across P4:09b, P5:02a, P5:02b, and P5:03b, alongside a consistent adult male patient (Frederick Churchill, age 36) and young medical student William Squire administering the ether.",
+          "route_to_chief": null
+        },
+        {
+          "topic": "apparatus geometry, date and operator/action",
+          "status": "RESOLVED",
+          "finding": "In P5_02a_start/mid/end.jpg, two errors occur in apparatus and operator/action: (1) Liston himself holds a tiny detached glass bottle/cup to the patient's mouth while an assistant operates a separate large cylindrical glass-and-brass bubbling vessel whose rubber tube loops from the top of the cylinder straight back into its own bottom brass base (not connected to the mouthpiece at all), whereas approved reference Wellcome L0057829 (copy of the Squire-type ether inhaler first used 21 Dec 1846) uses ether-soaked sponges in an upper glass vessel with a single flexible tube connecting directly to the patient's mouthpiece/metal face mask (no bubbling liquid tank and no detached mini-bottle); (2) historically, medical student William Squire (nephew of pharmacist Peter Squire) administered the ether on 21 Dec 1846 while Liston stood ready to operate (PMC5370959; also depicted in Wellcome M0005603). (Facts review is not plate KEEP.)",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5370959/",
+          "quote": "He was the son of Dr William Squire, who gave the famous first administration of ether for Liston while still a student at University College Hospital, using an apparatus designed by his uncle, Peter Squire, the pharmacist.",
+          "visual_reference": "Wellcome L0057829, photograph of a copy of the Squire-type ether inhaler first used 21 Dec 1846 (https://commons.wikimedia.org/wiki/File:Copy_of_the_Squire-type_ether_inhaler_first_used_in_1846_Wellcome_L0057829.jpg); Wellcome M0005603 (Ernest Board painting)",
+          "rights_credit": "Squire Ether Inhaler (copy of 1846 type), Wellcome / CC BY 4.0 (L0057829); E. Board, Wellcome / CC BY 4.0 (M0005603); PMC5370959 (Open Access)",
+          "permitted_visual_description": "At University College Hospital, London (21 Dec 1846), young assistant William Squire holds the mouthpiece/face mask connected by a single continuous flexible tube to Peter Squire's sponge-filled vertical glass ether inhaler (matching copy L0057829, no bubbling water tank or self-looping hose) at the supine patient's mouth, while 52-year-old Robert Liston stands beside the wooden operating table observing calmly.",
+          "route_to_chief": null
+        }
+      ]
+    },
+    {
+      "row_id": "P5:02b",
+      "source_sha256": "380459aa0c55c801363627d38e45703e178c66bc9f1a05f39d980f477e58f32a",
+      "used_window": [
+        0.0,
+        5.04
+      ],
+      "timeline": [
+        374.8,
+        379.84
+      ],
+      "topics": [
+        {
+          "topic": "character identity, age, costume and adjacent-shot continuity",
+          "status": "RESOLVED",
+          "finding": "In P5_02b_start/mid/end.jpg (immediately following P5:02a in the same 21 Dec 1846 UCH operation), the surgeon changes completely from grey-haired 52-year-old Liston in P5:02a into a younger brown-haired man with reddish sideburns, white shirtsleeves, dark grey waistcoat, and tan cravat; simultaneously, the patient loses his beard and changes face/hair from P5:02a. This breaks both historical accuracy (Liston age 52, Wellcome L0012831) and direct adjacent-shot continuity with P5:02a and P5:03b. (Facts review is not plate KEEP; glass jars at left also carry generated pseudo-writing.)",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Portrait_of_Robert_Liston,_by_C._Turner,_1840._Wellcome_L0012831.jpg",
+          "quote": "Portrait of Robert Liston, 3/4 length with left hand on books.",
+          "visual_reference": "Wellcome L0012831, 1840 mezzotint portrait of Robert Liston by Charles Turner (https://commons.wikimedia.org/wiki/File:Portrait_of_Robert_Liston,_by_C._Turner,_1840._Wellcome_L0012831.jpg)",
+          "rights_credit": "Portrait: C. Turner (1840), Wellcome / CC BY 4.0",
+          "permitted_visual_description": "The exact same 52-year-old Robert Liston (matching Wellcome L0012831 and P5:02a: dark-to-greying wavy hair, prominent sideburns, clean-shaven chin/lip, dark frock coat, waistcoat, dark cravat), the same assistant William Squire, and the exact same adult male patient (Frederick Churchill) waking up calmly on the wooden UCH operating table.",
+          "route_to_chief": null
+        },
+        {
+          "topic": "apparatus geometry, date and operator/action",
+          "status": "RESOLVED",
+          "finding": "In P5_02b_start/mid/end.jpg, the apparatus changes completely from P5:02a into a metal wire-frame dome/cage resembling a late-19th-century open-drop chloroform/ether mask (such as the Skinner 1862 or Schimmelbusch 1890 wire mask), held over the waking patient's face. This is anachronistic for 21 December 1846 and directly contradicts approved reference Wellcome L0057829 (copy of the Squire-type glass urn ether inhaler with flexible tube and mouthpiece/mask used by Liston/Squire on 21 Dec 1846), as well as breaking continuity with P5:02a and P5:03a. (Facts review is not plate KEEP.)",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Copy_of_the_Squire-type_ether_inhaler_first_used_in_1846_Wellcome_L0057829.jpg",
+          "quote": "The original Squire-type ether inhaler was used by Robert Liston (1794-1847) on 21 December 1846 to perform the first operation in England under anaesthetic, at University College Hospital London.",
+          "visual_reference": "Wellcome L0057829, photograph of a copy of the Squire-type ether inhaler first used 21 Dec 1846 (https://commons.wikimedia.org/wiki/File:Copy_of_the_Squire-type_ether_inhaler_first_used_in_1846_Wellcome_L0057829.jpg)",
+          "rights_credit": "Squire Ether Inhaler (copy of 1846 type), Wellcome / CC BY 4.0",
+          "permitted_visual_description": "The same Squire-type vertical glass ether inhaler and flexible tube/mouthpiece matching Wellcome L0057829 (copy) set aside on a wooden table beside unlabelled plain jars (no wire-frame open-drop mask and no generated pseudo-writing) as the patient wakes peacefully after the operation.",
+          "route_to_chief": null
+        }
+      ]
+    },
+    {
+      "row_id": "P5:03b",
+      "source_sha256": "1c0bdf87c249e6fcf2d162ba213904dbac5674825276a847fb86ef498ef39f6a",
+      "used_window": [
+        0.0,
+        7.4
+      ],
+      "timeline": [
+        387.8,
+        395.2
+      ],
+      "topics": [
+        {
+          "topic": "character identity, age, costume and adjacent-shot continuity",
+          "status": "RESOLVED",
+          "finding": "In P5_03b_start/mid/end.jpg (Liston addressing the UCH London audience on 21 Dec 1846), Liston morphs a third time into a younger, clean-shaven brown-haired man with swept-back hair, prominent nose, tan waistcoat, and white cravat—visually recycling the John Riggs / P3:04b character design rather than 52-year-old Robert Liston (Wellcome L0012831, thick sideburns, dark-to-greying wavy hair, dark cravat). In addition, the table prop changes yet again into a three-necked spherical flask with twin looped hoses (inconsistent with both P5:02a and approved Squire-type copy Wellcome L0057829). (Facts review is not plate KEEP.)",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Portrait_of_Robert_Liston,_by_C._Turner,_1840._Wellcome_L0012831.jpg",
+          "quote": "Portrait of Robert Liston, 3/4 length with left hand on books.",
+          "visual_reference": "Wellcome L0012831, 1840 mezzotint portrait of Robert Liston by Charles Turner (https://commons.wikimedia.org/wiki/File:Portrait_of_Robert_Liston,_by_C._Turner,_1840._Wellcome_L0012831.jpg); Wellcome L0057829 (copy of Squire-type ether inhaler)",
+          "rights_credit": "Portrait: C. Turner (1840), Wellcome / CC BY 4.0 (L0012831); Squire Ether Inhaler (copy), Wellcome / CC BY 4.0 (L0057829)",
+          "permitted_visual_description": "The exact same 52-year-old Robert Liston from P5:02a/b (matching Wellcome L0012831: tall, broad-shouldered, dark-to-greying wavy hair, prominent sideburns, clean-shaven chin/lip, dark frock coat, waistcoat, dark cravat) addressing the packed UCH London wooden gallery—putting away his pocket watch or gesturing toward the same Squire-type vertical glass ether inhaler matching Wellcome L0057829 (copy), not a three-necked twin-hose globe.",
+          "route_to_chief": null
+        }
+      ]
+    },
+    {
+      "row_id": "P5:04b",
+      "source_sha256": "9fadb98ab5a19d742fa87ba479178c366fc235e7a3b10cfc8e33346c4f43c906",
+      "used_window": [
+        0.0,
+        7.54
+      ],
+      "timeline": [
+        401.96,
+        409.5
+      ],
+      "topics": [
+        {
+          "topic": "character identity, age, costume and adjacent-shot continuity",
+          "status": "RESOLVED",
+          "finding": "James Young Simpson (b. 7 June 1811, d. 6 May 1870, Professor of Midwifery in Edinburgh) was age 36 on 4 November 1847. Approved portrait File:James_Young_Simpson.jpg (c.1860 photograph by John Moffat, Edinburgh; also Wellcome M0001301) and contemporary accounts confirm Simpson's iconic broad forehead, clean-shaven face (no moustache, no beard, no heavy mutton-chop sideburns), and distinctive thick, shoulder-length wavy hair ('lion-like head and mane'). P5_04b_start/mid/end.jpg actually captures Simpson's real appearance well (age mid-30s, shoulder-length wavy dark hair, clean-shaven face, dark coat, dark waistcoat, white cravat), EXCEPT that adjacent rows P5:05a and P5:05b abruptly replace him with completely different short-haired/sideburned and older grey-haired men. Note also bright daytime window light here and in P5:05a/b, whereas the 4 Nov 1847 dining-room test took place in the evening after a day's work (Gordon 1897, p. 106; script v02: 'a dinner table at night'). (Facts review is not plate KEEP.)",
+          "source_url": "https://archive.org/details/sirjamesyoungsim00gord/page/106",
+          "quote": "Dr. Simpson with his two friends and assistants, Drs. Keith and Duncan, sat down to their somewhat hazardous work in Dr. Simpson's dining-room.",
+          "visual_reference": "Wikimedia Commons File:James_Young_Simpson.jpg (c.1860 photograph by John Moffat, Edinburgh, https://commons.wikimedia.org/wiki/File:James_Young_Simpson.jpg); Wellcome M0001301 (https://wellcomecollection.org/works/ybpyzpeu)",
+          "rights_credit": "Public domain (John Moffat c.1860, Wikimedia Commons); Wellcome Collection / CC BY 4.0 (M0001301)",
+          "permitted_visual_description": "36-year-old James Young Simpson matching File:James_Young_Simpson.jpg (broad forehead, thick shoulder-length wavy dark hair, clean-shaven face, dark coat, dark waistcoat, white cravat) at his Edinburgh dining table (52 Queen Street, evening candlelight/warm interior lighting), holding an unlabelled small clear glass stoppered bottle of clear liquid chloroform—with this exact face, long wavy hair, and costume held strictly constant across P5:04b, P5:05a, and P5:05b.",
+          "route_to_chief": null
+        },
+        {
+          "topic": "vapour visibility and whether depiction falsely represents smoke",
+          "status": "RESOLVED",
+          "finding": "In P5_04b_start.jpg and P5_04b_mid.jpg the small cut-glass bottle is stoppered and air is clear, but in P5_04b_end.jpg (after Simpson removes the glass stopper) a faint greyish-white curling wisp appears against the dark left curtain just above the stopper/hand. Scientifically, chloroform (CHCl3, b.p. 61.1 C / 143 F) is a clear, colourless volatile liquid whose vapour is completely colourless and invisible to the eye at room temperature; moreover, its relative vapour density is 4.12 (more than four times heavier than air), so chloroform vapour sinks downward rather than curling upward into the air as a white wisp. Any rising white wisp falsely depicts chloroform vapour as smoke and cannot be cleared as scientifically accurate. (Facts review is not plate KEEP; provisional KEEP does not clear P5:04b.)",
+          "source_url": "https://pubchem.ncbi.nlm.nih.gov/compound/Chloroform",
+          "quote": "4.12 (EPA, 1998) - Heavier than air; will sink (Relative to Air)",
+          "visual_reference": null,
+          "rights_credit": "Public domain (US Government / PubChem / EPA)",
+          "permitted_visual_description": "Simpson inspecting and unstoppering a small clear glass bottle containing clear colourless liquid chloroform with completely clear, wisp-free air around the bottle neck and stopper (zero white vapour curls or smoke).",
+          "route_to_chief": null
+        }
+      ]
+    },
+    {
+      "row_id": "P5:05a",
+      "source_sha256": "a850131ae7ced1ac2b2be39cd0d01853e300d1c0e4abf090160463f7772517c9",
+      "used_window": [
+        0.0,
+        5.98
+      ],
+      "timeline": [
+        409.5,
+        415.48
+      ],
+      "topics": [
+        {
+          "topic": "character identity, age, costume and adjacent-shot continuity",
+          "status": "RESOLVED",
+          "finding": "In P5_05a_start/mid/end.jpg (4 Nov 1847 Edinburgh dining-table chloroform trial with assistants Dr George Skene Keith, b. 1819, age 28, and Dr James Matthews Duncan, b. 1826, age 21), the man representing James Young Simpson (at left) abruptly loses his signature shoulder-length wavy hair from P5:04b and File:James_Young_Simpson.jpg, gaining short cropped hair, large dark sideburns, a different face, and a patterned waistcoat. This directly contradicts Simpson's well-documented historical appearance and breaks continuity with both P5:04b and P5:05b. Additionally, daylight streams through the windows despite the historical evening/night supper-table setting (4 Nov 1847, 52 Queen Street; Gordon 1897, p. 106; PMC5277679). (Facts review is not plate KEEP.)",
+          "source_url": "https://archive.org/details/sirjamesyoungsim00gord/page/106",
+          "quote": "Dr. Simpson with his two friends and assistants, Drs. Keith and Duncan, sat down to their somewhat hazardous work in Dr. Simpson's dining-room.",
+          "visual_reference": "Wikimedia Commons File:James_Young_Simpson.jpg (c.1860 photograph by John Moffat, Edinburgh, https://commons.wikimedia.org/wiki/File:James_Young_Simpson.jpg)",
+          "rights_credit": "Public domain (John Moffat c.1860, Wikimedia Commons); PMC5277679 (Open Access)",
+          "permitted_visual_description": "The exact same 36-year-old James Young Simpson from P5:04b (shoulder-length wavy dark hair, broad forehead, clean-shaven face, dark coat, dark waistcoat, white cravat, matching File:James_Young_Simpson.jpg) seated at his candlelit evening Edinburgh dining table with two younger colleagues in 1847 dark coats/waistcoats (George Keith ~28 and James Matthews Duncan ~21), all three sniffing clear liquid from small glass tumblers with zero visible vapour smoke—holding all three men's faces, hair, and costumes identical into P5:05b.",
+          "route_to_chief": null
+        }
+      ]
+    },
+    {
+      "row_id": "P5:05b",
+      "source_sha256": "ff6339b359a39c25497acc0b5004584808f570c44d7625733d99c2254de0b0da",
+      "used_window": [
+        0.0,
+        5.02
+      ],
+      "timeline": [
+        415.48,
+        420.5
+      ],
+      "topics": [
+        {
+          "topic": "character identity, age, costume and adjacent-shot continuity",
+          "status": "RESOLVED",
+          "finding": "In P5_05b_start/mid/end.jpg (immediately after the three men collapse from the dining table in P5:05a), all three slumped participants change appearance and costume again: the central slumped man (Simpson) is now an older grey-haired/receding man with heavy sideburns and a tan waistcoat (matching neither long-haired 36-year-old Simpson in P5:04b / File:James_Young_Simpson.jpg nor short-haired dark-sideburned Simpson in P5:05a), while both younger assistants also change hair, faces, and coats/trousers, and bright daylight still fills the room rather than evening light. (Facts review is not plate KEEP.)",
+          "source_url": "https://archive.org/details/sirjamesyoungsim00gord/page/106",
+          "quote": "Dr. Simpson with his two friends and assistants, Drs. Keith and Duncan, sat down to their somewhat hazardous work in Dr. Simpson's dining-room.",
+          "visual_reference": "Wikimedia Commons File:James_Young_Simpson.jpg (c.1860 photograph by John Moffat, Edinburgh, https://commons.wikimedia.org/wiki/File:James_Young_Simpson.jpg)",
+          "rights_credit": "Public domain (John Moffat c.1860, Wikimedia Commons; H. Laing Gordon 1897, Internet Archive)",
+          "permitted_visual_description": "The exact same three men from P5:05a—36-year-old James Young Simpson (shoulder-length wavy dark hair, clean-shaven face, dark coat/waistcoat, white cravat matching P5:04b and File:James_Young_Simpson.jpg) plus the exact same George Keith (~28) and James Matthews Duncan (~21) in identical costumes—slumped unconscious on the rug beside the dining table and overturned chairs/tumblers in the same evening candlelit Edinburgh dining room.",
+          "route_to_chief": null
+        }
+      ]
+    },
+    {
+      "row_id": "P5:07b",
+      "source_sha256": "21e98ad52bf541d6f83e6c44bfaaf555ac23596b7833fb83d889036a7a7b716d",
+      "used_window": [
+        0.0,
+        6.54
+      ],
+      "timeline": [
+        437.6,
+        444.14
+      ],
+      "topics": [
+        {
+          "topic": "apparatus geometry, date and operator/action",
+          "status": "RESOLVED",
+          "finding": "Stills (P5_07b_start/mid/end.jpg) show a workbench lined with steampunk-styled embossed single brass cylinders fitted with twin round dial pressure gauges (top and bottom) and rigid pipes leading directly to stiff conical masks with no flexible breathing tube; in addition, P5_07b_end.jpg reveals blatant 20th-century architectural anachronisms—a modern sectional cast-iron radiator with thermostatic valve under the left window and a hanging electric lightbulb pendant lamp at top right. Comparing against approved reference Wellcome L0058154 (Snow-type chloroform inhaler, Savigny & Co., London, 1848–1870, CC BY 4.0): John Snow's inhaler had dual metal canisters (an outer cold-water bath canister and inner chloroform evaporating chamber, without modern pressure-gauge dials) connected via a flexible breathing tube to a velvet-lined brass face mask (shown in L0058154 with face mask A625286). (Facts review is not plate KEEP.)",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Snow-type_chloroform_inhaler,_London,_England,_1848-1870_Wellcome_L0058154.jpg",
+          "quote": "In this inhaler, one canister was used for cold water and the other for chloroform. The brass face mask lined with velvet (shown here from a different example) was attached to the end of the flexible tube so the patient could inhale the anaesthetic vapours.",
+          "visual_reference": "Wellcome L0058154, photograph of Snow-type chloroform inhaler (Savigny & Co., London, 1848–1870, shown with face mask A625286; https://commons.wikimedia.org/wiki/File:Snow-type_chloroform_inhaler,_London,_England,_1848-1870_Wellcome_L0058154.jpg)",
+          "rights_credit": "Wellcome Collection / CC BY 4.0 (L0058154)",
+          "permitted_visual_description": "A mid-19th-century London medical room (no electric pendant lights, no sectional radiators) displaying a Snow-type cylindrical metal water-bath chloroform inhaler with a flexible breathing tube and velvet-lined brass face mask matching Wellcome L0058154 (no pressure-gauge dials), beside plain unlabelled glass stoppered bottles of clear colourless liquid.",
+          "route_to_chief": null
+        },
+        {
+          "topic": "vapour visibility and whether depiction falsely represents smoke",
+          "status": "RESOLVED",
+          "finding": "In P5_07b_mid.jpg and P5_07b_end.jpg, a conspicuous, thick opaque white smoke plume rises vertically out of the top of the middle brass inhaler. Scientifically, both chloroform (b.p. 61.1 C, relative vapour density 4.12) and diethyl ether (b.p. 34.6 C, relative vapour density 2.6) produce completely colourless vapours at room temperature that are heavier than air and sink rather than billowing upward as white smoke. This depiction falsely represents anaesthetic vapour as smoke. (Facts review is not plate KEEP.)",
+          "source_url": "https://pubchem.ncbi.nlm.nih.gov/compound/Chloroform",
+          "quote": "Colorless liquid with a pleasant odor; [NIOSH]",
+          "visual_reference": null,
+          "rights_credit": "Public domain (US Government / PubChem / NIOSH)",
+          "permitted_visual_description": "Completely clear, smoke-free air around and above the Snow-type inhaler and glass bottles (zero white curls, wisps, or plumes).",
+          "route_to_chief": null
+        }
+      ]
+    },
+    {
+      "row_id": "P5:09a",
+      "source_sha256": "cc13bdd2f3c82ca6573b3829b24202192afca7e70c846324c11a26c0c8c249a3",
+      "used_window": [
+        0.0,
+        6.7
+      ],
+      "timeline": [
+        451.8,
+        458.5
+      ],
+      "topics": [
+        {
+          "topic": "apparatus geometry, date and operator/action",
+          "status": "FLAG",
+          "finding": "Stills (P5_09a_start/mid/end.jpg) show a modern operating-room anaesthesia machine flowmeter bank with three vertical graduated glass tubes. Historically, variable-area rotameters/bobbin flowmeters are 20th-century apparatus—invented and patented by Karl Küppers in 1908 and first adapted to an anaesthetic machine by Maximilian Neu in 1910 (PMC9373687)—so they are anachronistic for any 19th-century beat, and appropriate ONLY if timeline 451.80–458.50 s falls within Part 5's modern operating-room safety section (exact word-level stt_raw.json is not in packet/ to confirm the spoken line at 451.80 s). Regardless of period, the depicted flowmeter geometry is MECHANICALLY INCORRECT even for a modern anaesthesia machine: in P5_09a_mid.jpg and P5_09a_end.jpg, EACH single vertical glass flowmeter tube contains MULTIPLE (2 to 4) spherical metal balls stacked and suspended simultaneously at different heights. A real modern anaesthesia flowmeter (rotameter / Thorpe tube; PMC3821264) contains ONE single float (bobbin or ball) per glass tube (gases needing wide range use two separate side-by-side tubes, each with one float), never multiple stacked balls in a single tube. (Facts review is not plate KEEP.)",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9373687/",
+          "quote": "In 1908, Karl Küppers invented and patented the gas flow rotameter, which allowed physicians to regulate gases more precisely. In 1910, Maximiliam Neu designed an apparatus to supply nitrous oxide and oxygen, fitted with a rotameter to measure the flow of each gas",
+          "visual_reference": "Modern anaesthesia workstation Thorpe-tube / rotameter flowmeter standard (PMC3821264: 'The tubes have an antistatic coating on both surfaces, preventing the bobbin from sticking. The bobbin is visible throughout the length of the tube.')",
+          "rights_credit": "PMC9373687 (Open Access, CC BY-NC-ND 4.0); PMC3821264 (Indian J Anaesth 2013, Open Access, CC BY-NC-SA 3.0)",
+          "permitted_visual_description": "If 451.80–458.50 s aligns with the modern anaesthesia safety narration: a modern operating-room anaesthesia workstation displaying clean graduated glass flowmeter tubes with EXACTLY ONE single float/bobbin per vertical tube (or modern digital gas-flow bar displays) and an anaesthetist monitoring patient vitals—never multiple stacked balls inside the same tube. If 451.80–458.50 s is still on a 19th-century beat: omit rotameters entirely.",
+          "route_to_chief": "Verify exact spoken line at 451.80–458.50 s against locked stt_raw.json (not present in packet/) to confirm modern-OR vs historical beat; in all cases reject stacked multi-ball flowmeters and require single-float-per-tube geometry for modern OR."
+        }
+      ]
+    },
+    {
+      "row_id": "P5:15a",
+      "source_sha256": "10f5f2038da9d3500540b57b1aa00b3ea955b333ebcf2ce567c4e3132d829efe",
+      "used_window": [
+        0.0,
+        7.7
+      ],
+      "timeline": [
+        516.5,
+        524.2
+      ],
+      "topics": [
+        {
+          "topic": "apparatus geometry, date and operator/action",
+          "status": "FLAG",
+          "finding": "Stills (P5_15a_start/mid/end.jpg, supporting the forward-handoff line 'The answer to that would need a microscope, a spray, and a surgeon called Joseph Lister') show a Victorian brass compound microscope at left, a cylindrical brass steam boiler over a spirit lamp in the centre emitting a white steam jet to the right, and a modern-looking stamped stainless-steel rectangular instrument tray in the right foreground. Historical date verified: Joseph Lister began carbolic antiseptic wound dressings in 1865 (published 1867) and introduced the carbolic acid spray in 1871, using it from 1871 to 1887 (PMC9854334; approved reference Wellcome M0003436 is a photograph of an 1882 engraving from W. Watson Cheyne, Antiseptic Surgery). Unlike room-temperature ether/chloroform vapour, a genuine Lister steam carbolic spray DID emit a visible white mist of steam and atomized aqueous carbolic acid; HOWEVER, Wellcome M0015167 confirms Lister's steam spray assembly comprised 'various components inculding glass jar, lamp and water container' (steam boiler aspirating carbolic acid solution from a separate glass bottle/jar via a Venturi dip-tube), whereas P5:15a omits the essential glass carbolic-acid reservoir bottle and Venturi suction tube entirely, showing only a bare boiler blowing steam, alongside an anachronistic 20th-century-style stamped stainless-steel tray. Direct raster inspection of approved Wellcome M0003436 was not performed locally because M0003436 pixels are not in packet/.",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9854334/",
+          "quote": "From 1871 to 1887, Lister used a 1:100 dilution of carbolic acid lotion to spray the operating room, believing that the vapor and droplets would be powerful enough to extinguish all germs",
+          "visual_reference": "Wellcome M0003436, photograph of an 1882 engraving from W. Watson Cheyne, Antiseptic Surgery (https://commons.wikimedia.org/wiki/File:Use_of_the_Lister_carbolic_spray,_Antiseptic_surgery,_1882._Wellcome_M0003436.jpg); Wellcome M0015167, photograph of Lister carbolic steam spray components (https://wellcomecollection.org/works/t3hu42yc)",
+          "rights_credit": "Cheyne, Antiseptic Surgery (1882), Wellcome / CC BY 4.0 (M0003436); Wellcome Collection / CC BY 4.0 (M0015167); PMC9854334 (Open Access, CC BY 4.0)",
+          "permitted_visual_description": "A late-Victorian (1870s–1880s) laboratory/theatre table with a brass compound microscope, a complete Lister steam carbolic spray matching Wellcome M0003436 / M0015167 (brass steam boiler heated by a spirit lamp WITH an attached separate glass jar/bottle of carbolic acid solution and vertical aspirating dip-tube meeting the steam nozzle to produce a fine visible white aqueous mist), and period ceramic, glass, or wooden surgical trays/dishes (no 20th-century stamped stainless-steel tray).",
+          "route_to_chief": "Perform direct side-by-side visual inspection against approved Wellcome M0003436 (1882 engraving, pixels not in packet/) and confirm rejection/replacement of P5:15a due to missing carbolic-acid glass reservoir/Venturi atomizer assembly and anachronistic stamped stainless-steel tray."
+        }
+      ]
+    }
+  ],
+  "unresolved_for_chief": [
+    {
+      "rows": [
+        "P3:03a",
+        "P3:03b",
+        "P3:04b"
+      ],
+      "topic": "character identity, age, costume and adjacent-shot continuity",
+      "question": "Lock one approved Horace Wells character sheet (reconciling script v02 'side whiskers' / posthumous portraits vs J4643 'clean-shaven prompt' after direct inspection of File:Horace_Wells_Portrait.jpg) to hold constant across P3:03a, P3:03b, and P3:04b."
+    },
+    {
+      "rows": [
+        "P3:05a",
+        "P3:06a",
+        "P3:06b"
+      ],
+      "topic": "character identity, age, costume and adjacent-shot continuity",
+      "question": "Lock one approved William T. G. Morton portrait anchor (clean-shaven per lithograph Wellcome M0010199 vs trim moustache per later pre-1868 photo File:WilliamMorton.jpg; no dated Oct 1846 portrait confirms Ether Day facial hair) to hold constant across P3:05a, P3:06a, and P3:06b."
+    },
+    {
+      "rows": [
+        "P3:06b",
+        "P3:07a",
+        "P3:08a",
+        "P3:08b"
+      ],
+      "topic": "character identity, age, costume and adjacent-shot continuity",
+      "question": "Approve one single adult (~20–21-year-old male printer) character sheet for Edward Gilbert Abbott (no verified historical portrait exists and unaccepted P3:06b cannot serve silently as an anchor) to hold constant with the red-plush wooden MGH operating chair across P3:06b–P3:08b."
+    },
+    {
+      "rows": [
+        "P5:09a"
+      ],
+      "topic": "apparatus geometry, date and operator/action",
+      "question": "Verify exact spoken line at 451.80–458.50 s against locked stt_raw.json (not present in packet/) to confirm modern-OR vs historical beat; in all cases reject the mechanically erroneous stacked multi-ball flowmeter tubes and require single-float-per-tube geometry for modern OR."
+    },
+    {
+      "rows": [
+        "P5:15a"
+      ],
+      "topic": "apparatus geometry, date and operator/action",
+      "question": "Inspect approved Wellcome M0003436 (1882 engraving, pixels not in packet/) side by side with P5:15a and confirm rejection/replacement for the missing carbolic-acid glass reservoir bottle/Venturi dip-tube assembly and anachronistic stamped stainless-steel instrument tray."
+    }
+  ]
+}
