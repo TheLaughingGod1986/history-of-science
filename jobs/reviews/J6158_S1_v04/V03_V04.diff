@@ -1,0 +1,36 @@
+--- J6158_S1_v03/still_driver.py	2026-12-16 22:04:41
++++ J6158_S1_v04/still_driver.py	2026-12-16 22:05:37
+@@ -1,5 +1,5 @@
+ #!/usr/bin/env python3
+-"""J6158-S1 successor adapter v04 (offline, disabled): J6140 v03 with only identity/path/receipt bindings and prior-batch discovery changed (J6158 DECISION). J6140 v03 was J6127 v02 byte-identical except its docstring line; the only change is the sibling attrib.py scroll restore (J6132 Option A). J6127 corrected J6115 adapter v02 (style-ref binding only; J6126). Lineage: J6009 versioned correction of the J6115 offline driver (HOS PR #1120 @4e960a2d), per J6008 FIX of the J5978 review.
++"""J6201 v04 PROPOSED (offline, disabled): J6158_S1_v03 plus one fail-closed active-generation check call in submit() (active_generation.py), otherwise byte-identical. Previous docstring: J6158-S1 successor adapter v04 (offline, disabled): J6140 v03 with only identity/path/receipt bindings and prior-batch discovery changed (J6158 DECISION). J6140 v03 was J6127 v02 byte-identical except its docstring line; the only change is the sibling attrib.py scroll restore (J6132 Option A). J6127 corrected J6115 adapter v02 (style-ref binding only; J6126). Lineage: J6009 versioned correction of the J6115 offline driver (HOS PR #1120 @4e960a2d), per J6008 FIX of the J5978 review.
+ Only submit() and three new helpers (quarantine_path, quarantine, post_create_guarded) plus create_and_attribute differ:
+ every exception from Create through the durable attribution evidence quarantines any saved still under
+ .REJECTED_ATTRIBUTION.png (never overwriting) and stops with no success receipt and no retry.
+@@ -372,6 +372,12 @@
+             import attrib
+             if '/project/50cd9bba' not in page.url:
+                 page.goto(PROJECT, wait_until='domcontentloaded', timeout=120_000); page.wait_for_timeout(6000)
++            # J6201 PROPOSED (disabled; review + separate Chief decision): fail-closed read-only current-project
++            # active-generation check under this SAME held `acc` lock, BEFORE preupload clears or attaches anything.
++            # Anything but 'inactive' raises ActiveGenerationStop (SystemExit) after durable evidence: no retry.
++            import active_generation
++            active_generation.check(page, acc, attrib, now=now,
++                record=lambda ev: base.immutable_bytes(EVID / f'{t}.active_generation.json', (json.dumps(ev) + '\n').encode()))
+             preupload(page, st, refs, attrib, acc)
+             pre = attrib.snapshot(page)
+             base.immutable_bytes(EVID / f'{t}.pre_ids.json', (json.dumps(dict(at=now(), url=page.url, n=len(pre), media=pre)) + '\n').encode())
+--- J6158_S1_v03/test_predecessor_check.py	2026-12-16 22:04:41
++++ J6158_S1_v04/test_predecessor_check.py	2026-12-16 22:05:52
+@@ -103,7 +103,10 @@
+         # J6171 wiring adaptation (was assertNotIn('predecessor_check', drv): v02 was proposal only). v03 is wired by exactly
+         # the accepted J6158_S1_v02/PROPOSED_WIRING.diff and stays disabled.
+         import hashlib
+-        self.assertEqual(hashlib.sha256(drv.encode()).hexdigest(), '5e6818a29b0c11beca824630fbec31ac0aaf4b5acc877c1460d96042cd9b3ce4')
++        # J6201 adaptation (was: drv hash == v03 5e6818a2...). v04 must equal v03 byte for byte once the ONE documented
++        # active-generation insertion and the docstring prefix are removed; anything else fails here.
++        import test_active_generation as TAG
++        self.assertEqual(hashlib.sha256(TAG.strip_v04(drv).encode()).hexdigest(), '5e6818a29b0c11beca824630fbec31ac0aaf4b5acc877c1460d96042cd9b3ce4')
+         self.assertEqual(drv.count('import predecessor_check'), 1)
+         self.assertEqual(drv.count('predecessor_check.verify(acc0.snapshot())'), 1)
+         self.assertEqual(drv.count('predecessor_check.checked(acc, successor_attempt=attempt_id)'), 1)
