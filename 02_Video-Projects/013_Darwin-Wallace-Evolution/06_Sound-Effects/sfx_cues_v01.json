@@ -1,0 +1,255 @@
+{
+  "film": "013_Darwin-Wallace-Evolution",
+  "cut_seconds": 515.0,
+  "kit": "kit_v01 (own HOS synthesis via scripts/sfx_kit.py make --house hos, seed 6288)",
+  "nas_stem": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/06_Sound-Effects/stem_sfx_v01.wav",
+  "stem_sha256": "be5ebbaaf8fef772ebc30d5da9f2a26d38bbef907981cf7f2999204c2bc04135",
+  "gain_db": {
+    "tick": -3.0,
+    "whoosh_card": -9.5,
+    "rumble": -11.5
+  },
+  "cues": [
+    {
+      "start": 4.72,
+      "kind": "tick",
+      "why": "LABEL: LOCKED AWAY"
+    },
+    {
+      "start": 14.36,
+      "kind": "tick",
+      "why": "LABEL: ONE LETTER"
+    },
+    {
+      "start": 22.2,
+      "kind": "tick",
+      "why": "WHEN: LONDON \u00b7 1830S"
+    },
+    {
+      "start": 28.3,
+      "kind": "tick",
+      "why": "LABEL: FIXED FOREVER?"
+    },
+    {
+      "start": 53.46,
+      "kind": "tick",
+      "why": "DATA: TWENTY YEARS IN A DRAWER"
+    },
+    {
+      "start": 59.84,
+      "kind": "tick",
+      "why": "DATA: OTHER SIDE OF WORLD"
+    },
+    {
+      "start": 75.0,
+      "kind": "whoosh_card",
+      "why": "chapter card: Part 2 The Birds He Forgot to Label"
+    },
+    {
+      "start": 84.32,
+      "kind": "tick",
+      "why": "WHEN: GAL\u00c1PAGOS \u00b7 SEPTEMBER 1835"
+    },
+    {
+      "start": 94.18,
+      "kind": "tick",
+      "why": "FACT: FORGOT TO LABEL FINCHES"
+    },
+    {
+      "start": 106.6,
+      "kind": "tick",
+      "why": "WHO: Nicholas Lawson"
+    },
+    {
+      "start": 111.3,
+      "kind": "tick",
+      "why": "EXPLAINER: ONE SHELL PER ISLAND"
+    },
+    {
+      "start": 123.2,
+      "kind": "tick",
+      "why": "WHO: John Gould"
+    },
+    {
+      "start": 134.92,
+      "kind": "tick",
+      "why": "DATA: WHOLE TOOLBOX OF BEAKS"
+    },
+    {
+      "start": 170.8,
+      "kind": "whoosh_card",
+      "why": "chapter card: Part 3 Twenty Years in Secret"
+    },
+    {
+      "start": 177.64,
+      "kind": "tick",
+      "why": "WHO: Thomas Malthus"
+    },
+    {
+      "start": 185.84,
+      "kind": "tick",
+      "why": "DATA: MOST NEVER SURVIVE"
+    },
+    {
+      "start": 218.74,
+      "kind": "tick",
+      "why": "EXPLAINER: NATURAL SELECTION"
+    },
+    {
+      "start": 228.26,
+      "kind": "tick",
+      "why": "LABEL: CONFESSING A MURDER"
+    },
+    {
+      "start": 231.6,
+      "kind": "tick",
+      "why": "WHO: Emma Darwin"
+    },
+    {
+      "start": 234.6,
+      "kind": "tick",
+      "why": "WHEN: JULY 1844"
+    },
+    {
+      "start": 237.76,
+      "kind": "tick",
+      "why": "LABEL: 230 PAGES \u00b7 IF I DIE"
+    },
+    {
+      "start": 247.04,
+      "kind": "tick",
+      "why": "ARCHIVE: OCTOBER 1844"
+    },
+    {
+      "start": 256.14,
+      "kind": "tick",
+      "why": "DATA: EIGHT YEARS ON BARNACLES"
+    },
+    {
+      "start": 273.4,
+      "kind": "whoosh_card",
+      "why": "chapter card: Part 4 The Letter from Ternate"
+    },
+    {
+      "start": 276.16,
+      "kind": "tick",
+      "why": "WHO: Alfred Russel Wallace"
+    },
+    {
+      "start": 283.27,
+      "kind": "rumble",
+      "why": "P4:03a_helen_burning dramatic fire reveal"
+    },
+    {
+      "start": 283.88,
+      "kind": "tick",
+      "why": "WHEN: AUGUST 1852"
+    },
+    {
+      "start": 291.32,
+      "kind": "tick",
+      "why": "FACT: HIS COLLECTION SANK"
+    },
+    {
+      "start": 304.72,
+      "kind": "tick",
+      "why": "DATA: 125,660 SPECIMENS"
+    },
+    {
+      "start": 308.92,
+      "kind": "tick",
+      "why": "WHEN: FEBRUARY 1858"
+    },
+    {
+      "start": 314.32,
+      "kind": "tick",
+      "why": "ARCHIVE: THE SAME IDEA"
+    },
+    {
+      "start": 342.88,
+      "kind": "tick",
+      "why": "WHO: Charles Lyell"
+    },
+    {
+      "start": 345.88,
+      "kind": "tick",
+      "why": "LABEL: ORIGINALITY SMASHED"
+    },
+    {
+      "start": 363.04,
+      "kind": "whoosh_card",
+      "why": "chapter card: Part 5 Two Papers, One Afternoon"
+    },
+    {
+      "start": 370.88,
+      "kind": "tick",
+      "why": "WHO: Joseph Hooker"
+    },
+    {
+      "start": 383.2,
+      "kind": "tick",
+      "why": "LABEL: TWO EMPTY CHAIRS"
+    },
+    {
+      "start": 403.52,
+      "kind": "tick",
+      "why": "FACT: NO STRIKING DISCOVERY"
+    },
+    {
+      "start": 416.74,
+      "kind": "tick",
+      "why": "WHEN: 24 NOVEMBER 1859"
+    },
+    {
+      "start": 419.98,
+      "kind": "tick",
+      "why": "DATA: 1,250 COPIES PRE-SOLD"
+    },
+    {
+      "start": 438.86,
+      "kind": "tick",
+      "why": "ARCHIVE: DARWINISM \u00b7 1889"
+    },
+    {
+      "start": 447.54,
+      "kind": "whoosh_card",
+      "why": "chapter card: Part 6 What Survival of the Fittest Means"
+    },
+    {
+      "start": 450.2,
+      "kind": "tick",
+      "why": "WHO: Fleeming Jenkin"
+    },
+    {
+      "start": 455.62,
+      "kind": "tick",
+      "why": "LABEL: BLENDED AWAY?"
+    },
+    {
+      "start": 466.64,
+      "kind": "tick",
+      "why": "EXPLAINER: WASHED AWAY BY BLENDING"
+    },
+    {
+      "start": 475.5,
+      "kind": "tick",
+      "why": "WHO: Gregor Mendel"
+    },
+    {
+      "start": 482.88,
+      "kind": "tick",
+      "why": "LABEL: WHOLE LIKE BEADS"
+    },
+    {
+      "start": 491.74,
+      "kind": "tick",
+      "why": "WHO: Herbert Spencer"
+    },
+    {
+      "start": 501.1,
+      "kind": "tick",
+      "why": "LABEL: FIT MEANS FITS"
+    }
+  ],
+  "source": "Own house HOS kit, \u00a30 spend"
+}

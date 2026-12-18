@@ -1,0 +1,1316 @@
+{
+  "verdict": "FAIL",
+  "terminal_loop": null,
+  "video": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/08_Master-Cut/cut_v02/hos_013_cut_v02.mp4",
+  "rules": {
+    "kind_fail": "computer[- ]?(reconstruction|model|generated|simulation|graphic)|\\bsimulation\\b|\\bdiagram|\\bchart\\b|\\bgraph\\b|\\bschematic|\\bannotated\\b|\\blabell?ed\\b|\\bscreen ?shot|\\bwireframe|\\bcad\\b|\\binfographic",
+    "kind_warn": "\\bartist|\\billustration|\\bconcept\\b|\\brender|\\banimation\\b|\\bmap\\b|\\bmosaic\\b|\\bcomposite\\b",
+    "upscale_fail": 2.35,
+    "upscale_warn": 2.0,
+    "max_reuse": 2,
+    "max_stretches": 5,
+    "same_stretch": 10.0,
+    "pixels": "scripts/polish_gate.py"
+  },
+  "failed": [
+    {
+      "cut": 5,
+      "row": "P1:05b_museum_plaques",
+      "source": "P01_05b_museum_plaques_t1.mp4",
+      "title": "own 3D cartoon plate P1:05b_museum_plaques",
+      "t": 26.37,
+      "at": "0:26",
+      "fail": [
+        "split panel: vertical seam at 0.653"
+      ],
+      "warn": [],
+      "offset": 0.0
+    },
+    {
+      "cut": 50,
+      "row": "P3:09b_emma_letter_cupboard",
+      "source": "P03_09b_emma_letter_cupboard_t1.mp4",
+      "title": "own 3D cartoon plate P3:09b_emma_letter_cupboard",
+      "t": 243.75,
+      "at": "4:04",
+      "fail": [
+        "split panel: vertical seam at 0.416"
+      ],
+      "warn": [],
+      "offset": 0.0
+    },
+    {
+      "cut": 101,
+      "row": "P6:08a_reuse_study_beaks_callback",
+      "source": "P01_01_study_beaks_t1.mp4",
+      "title": "own 3D cartoon plate P1:01_study_beaks",
+      "t": 506.0,
+      "at": "8:26",
+      "fail": [
+        "reuse: same stretch as 0:02 (give it a new stretch, or a new render)"
+      ],
+      "warn": [],
+      "offset": 3.82
+    }
+  ],
+  "warn": [
+    {
+      "cut": 6,
+      "row": "P1:06_padlock_shut",
+      "source": "P01_06_padlock_shut_t1.mp4",
+      "title": "own 3D cartoon plate P1:06_padlock_shut",
+      "t": 30.98,
+      "at": "0:31",
+      "fail": [],
+      "warn": [
+        "low detail: edge density 0.019 < film p5 0.0285"
+      ],
+      "offset": 0.0
+    },
+    {
+      "cut": 55,
+      "row": "P3:13b_brass_globe_turn",
+      "source": "P03_13b_brass_globe_turn_t1.mp4",
+      "title": "own 3D cartoon plate P3:13b_brass_globe_turn",
+      "t": 270.45,
+      "at": "4:30",
+      "fail": [],
+      "warn": [
+        "low detail: edge density 0.0237 < film p5 0.0285"
+      ],
+      "offset": 0.0
+    },
+    {
+      "cut": 71,
+      "row": "P4:11_down_house_grief",
+      "source": "P04_11_down_house_grief_t1.mp4",
+      "title": "own 3D cartoon plate P4:11_down_house_grief",
+      "t": 357.79,
+      "at": "5:58",
+      "fail": [],
+      "warn": [
+        "low detail: edge density 0.0284 < film p5 0.0285"
+      ],
+      "offset": 0.0
+    },
+    {
+      "cut": 89,
+      "row": "P5:10_darwin_worried_shelf_beat1",
+      "source": "P05_10_darwin_worried_shelf_t2.mp4",
+      "title": "own 3D cartoon plate P5:10_darwin_worried_shelf_beat1",
+      "t": 444.16,
+      "at": "7:24",
+      "fail": [],
+      "warn": [
+        "low detail: edge density 0.0236 < film p5 0.0285"
+      ],
+      "offset": 0.0
+    },
+    {
+      "cut": 97,
+      "row": "P6:06a_origin_fifth_edition",
+      "source": "P06_06a_origin_fifth_edition_t8.mp4",
+      "title": "own 3D cartoon plate P6:06a_origin_fifth_edition",
+      "t": 488.14,
+      "at": "8:08",
+      "fail": [],
+      "warn": [
+        "low detail: edge density 0.0171 < film p5 0.0285"
+      ],
+      "offset": 0.0
+    }
+  ],
+  "rows": [
+    {
+      "cut": 0,
+      "row": "P1:01_study_beaks",
+      "source": "P01_01_study_beaks_t1.mp4",
+      "title": "own 3D cartoon plate P1:01_study_beaks",
+      "t": 1.91,
+      "at": "0:02",
+      "fail": [],
+      "warn": [],
+      "offset": 0.0
+    },
+    {
+      "cut": 1,
+      "row": "P1:02_drawer_lock",
+      "source": "P01_02_drawer_lock_t1.mp4",
+      "title": "own 3D cartoon plate P1:02_drawer_lock",
+      "t": 5.86,
+      "at": "0:06",
+      "fail": [],
+      "warn": [],
+      "offset": 0.0
+    },
+    {
+      "cut": 2,
+      "row": "P1:03a_unlabelled_birds",
+      "source": "P01_03a_unlabelled_birds_t2.mp4",
+      "title": "own 3D cartoon plate P1:03a_unlabelled_birds",
+      "t": 10.74,
+      "at": "0:11",
+      "fail": [],
+      "warn": [],
+      "offset": 0.0
+    },
+    {
+      "cut": 3,
+      "row": "P1:03b_malay_packet",
+      "source": "P01_03b_malay_packet_t1.mp4",
+      "title": "own 3D cartoon plate P1:03b_malay_packet",
+      "t": 16.9,
+      "at": "0:17",
+      "fail": [],
+      "warn": [],
+      "offset": 0.0
+    },
+    {
+      "cut": 4,
+      "row": "P1:05a_museum_cases",
+      "source": "P01_05a_museum_cases_t1.mp4",
+      "title": "own 3D cartoon plate P1:05a_museum_cases",
+      "t": 21.85,
+      "at": "0:22",
+      "fail": [],
+      "warn": [],
+      "offset": 0.0
+    },
+    {
+      "cut": 5,
+      "row": "P1:05b_museum_plaques",
+      "source": "P01_05b_museum_plaques_t1.mp4",
+      "title": "own 3D cartoon plate P1:05b_museum_plaques",
+      "t": 26.37,
+      "at": "0:26",
+      "fail": [
+        "split panel: vertical seam at 0.653"
+      ],
+      "warn": [],
+      "offset": 0.0
+    },
+    {
+      "cut": 6,
+      "row": "P1:06_padlock_shut",
+      "source": "P01_06_padlock_shut_t1.mp4",
+      "title": "own 3D cartoon plate P1:06_padlock_shut",
+      "t": 30.98,
+      "at": "0:31",
+      "fail": [],
+      "warn": [
+        "low detail: edge density 0.019 < film p5 0.0285"
+      ],
+      "offset": 0.0
+    },
+    {
+      "cut": 7,
+      "row": "P1:07_darwin_1837_desk_wide",
+      "source": "P01_07_darwin_1837_desk_t3.mp4",
+      "title": "own 3D cartoon plate P1:07_darwin_1837_desk_wide",
+      "t": 34.06,
+      "at": "0:34",
+      "fail": [],
+      "warn": [],
+      "offset": 0.0
+    },
+    {
+      "cut": 8,
+      "row": "P1:07_darwin_1837_desk_detail",
+      "source": "P01_07_darwin_1837_desk_t3.mp4",
+      "title": "own 3D cartoon plate P1:07_darwin_1837_desk_wide",
+      "t": 38.01,
+      "at": "0:38",
+      "fail": [],
+      "warn": [],
+      "offset": 2.72
+    },
+    {
+      "cut": 9,
+      "row": "P1:08_cg_i_think_tree_beat1",
+      "source": "code_graphic_013_v03f_r4b_p1_08_cg_i_think_tree_beat1.mp4",
+      "title": "own code graphic P1:08_cg_i_think_tree_beat1",
+      "t": 43.02,
+      "at": "0:43",
+      "fail": [],
+      "warn": [],
+      "offset": 0.0
+    },
+    {
+      "cut": 10,
+      "row": "P1:08_cg_i_think_tree_beat2",
+      "source": "code_graphic_013_v03f_r4_p1_08_cg_i_think_tree_beat2.mp4",
+      "title": "own code graphic P1:08_cg_i_think_tree_beat2",
+      "t": 47.68,
+      "at": "0:48",
+      "fail": [],
+      "warn": [],
+      "offset": 0.0
+    },
+    {
+      "cut": 11,
+      "row": "P1:08_cg_i_think_tree_beat3",
+      "source": "cg_013_P01_08_cg_i_think_tree_beat3_cutv02.mp4",
+      "title": "own code graphic P1:08_cg_i_think_tree_beat3",
+      "t": 52.21,
+      "at": "0:52",
+      "fail": [],
+      "warn": [],
+      "offset": 0.0
+    },
+    {
+      "cut": 12,
+      "row": "P1:09_wallace_hut_split_beat1",
+      "source": "P01_09_wallace_hut_split_t1.mp4",
+      "title": "own 3D cartoon plate P1:09_wallace_hut_split_beat1",
+      "t": 57.79,
+      "at": "0:58",
+      "fail": [],
+      "warn": [],
+      "offset": 0.0
+    },
+    {
+      "cut": 13,
+      "row": "P1:10_cg_globe_arc",
+      "source": "code_graphic_013_v03f_r4_p1_10_cg_globe_arc.mp4",
+      "title": "own code graphic P1:10_cg_globe_arc",
+      "t": 64.19,
+      "at": "1:04",
+      "fail": [],
+      "warn": [],
+      "offset": 0.0
+    },
+    {
+      "cut": 14,
+      "row": "P1:11_beagle_cabin_explorer_beat1",
+      "source": "P01_11_beagle_cabin_explorer_t1.mp4",
+      "title": "own 3D cartoon plate P1:11_beagle_cabin_explorer_beat1",
+      "t": 69.26,
+      "at": "1:09",
+      "fail": [],
+      "warn": [],
+      "offset": 0.0
+    },
+    {
+      "cut": 15,
+      "row": "P1:11_beagle_cabin_explorer_beat2",
+      "source": "P01_11_beagle_cabin_explorer_t1.mp4",
+      "title": "own 3D cartoon plate P1:11_beagle_cabin_explorer_beat1",
+      "t": 73.17,
+      "at": "1:13",
+      "fail": [],
+      "warn": [],
+      "offset": 3.92
+    },
+    {
+      "cut": 16,
+      "row": "P2:01_card_p02",
+      "source": "code_graphic_013_v03f_r4_p2_01_card_p02.mp4",
+      "title": "own code graphic P2:01_card_p02",
+      "t": 78.17,
+      "at": "1:18",
+      "fail": [],
+      "warn": [],
+      "offset": 0.0
+    },
+    {
+      "cut": 17,
+      "row": "P2:02_galapagos_beach_myth",
+      "source": "P02_02_galapagos_beach_myth_t1.mp4",
+      "title": "own 3D cartoon plate P2:02_galapagos_beach_myth",
+      "t": 82.72,
+      "at": "1:23",
+      "fail": [],
+      "warn": [],
+      "offset": 0.0
+    },
+    {
+      "cut": 18,
+      "row": "P2:03_unlabelled_bagging_beat1",
+      "source": "P02_03_unlabelled_bagging_t1.mp4",
+      "title": "own 3D cartoon plate P2:03_unlabelled_bagging_beat1",
+      "t": 87.52,
+      "at": "1:28",
+      "fail": [],
+      "warn": [],
+      "offset": 0.0
+    },
+    {
+      "cut": 19,
+      "row": "P2:04_blank_tags_row",
+      "source": "P02_04_blank_tags_row_t1.mp4",
+      "title": "own 3D cartoon plate P2:04_blank_tags_row",
+      "t": 93.88,
+      "at": "1:34",
+      "fail": [],
+      "warn": [],
+      "offset": 0.0
+    },
+    {
+      "cut": 20,
+      "row": "P2:05_tortoise_overboard_beat1",
+      "source": "P02_05_tortoise_overboard_t1.mp4",
+      "title": "own 3D cartoon plate P2:05_tortoise_overboard_beat1",
+      "t": 98.58,
+      "at": "1:39",
+      "fail": [],
+      "warn": [],
+      "offset": 0.0
+    },
+    {
+      "cut": 21,
+      "row": "P2:05_tortoise_overboard_beat2",
+      "source": "P02_05_tortoise_overboard_t1.mp4",
+      "title": "own 3D cartoon plate P2:05_tortoise_overboard_beat1",
+      "t": 102.39,
+      "at": "1:42",
+      "fail": [],
+      "warn": [],
+      "offset": 3.28
+    },
+    {
+      "cut": 22,
+      "row": "P2:06a_lawson_jetty",
+      "source": "P02_06a_lawson_jetty_t1.mp4",
+      "title": "own 3D cartoon plate P2:06a_lawson_jetty",
+      "t": 107.25,
+      "at": "1:47",
+      "fail": [],
+      "warn": [],
+      "offset": 0.0
+    },
+    {
+      "cut": 23,
+      "row": "P2:06b_cg_tortoise_shells",
+      "source": "code_graphic_013_v03f_r4_p2_06b_cg_tortoise_shells.mp4",
+      "title": "own code graphic P2:06b_cg_tortoise_shells",
+      "t": 112.48,
+      "at": "1:52",
+      "fail": [],
+      "warn": [],
+      "offset": 0.0
+    },
+    {
+      "cut": 24,
+      "row": "P2:07_darwin_notebook_wait",
+      "source": "P02_07_darwin_notebook_wait_t1.mp4",
+      "title": "own 3D cartoon plate P2:07_darwin_notebook_wait",
+      "t": 117.95,
+      "at": "1:58",
+      "fail": [],
+      "warn": [],
+      "offset": 0.0
+    },
+    {
+      "cut": 25,
+      "row": "P2:08a_gould_sorting",
+      "source": "P02_08a_gould_sorting_t1.mp4",
+      "title": "own 3D cartoon plate P2:08a_gould_sorting",
+      "t": 123.85,
+      "at": "2:04",
+      "fail": [],
+      "warn": [],
+      "offset": 0.0
+    },
+    {
+      "cut": 26,
+      "row": "P2:08b_gould_skins_closeup",
+      "source": "P02_08b_gould_skins_closeup_t1.mp4",
+      "title": "own 3D cartoon plate P2:08b_gould_skins_closeup",
+      "t": 129.11,
+      "at": "2:09",
+      "fail": [],
+      "warn": [],
+      "offset": 0.0
+    },
+    {
+      "cut": 27,
+      "row": "P2:09_cg_finch_toolbox_beat1",
+      "source": "code_graphic_013_v03f_r4_p2_09_cg_finch_toolbox_beat1.mp4",
+      "title": "own code graphic P2:09_cg_finch_toolbox_beat1",
+      "t": 134.88,
+      "at": "2:15",
+      "fail": [],
+      "warn": [],
+      "offset": 0.0
+    },
+    {
+      "cut": 28,
+      "row": "P2:09_cg_finch_toolbox_beat2",
+      "source": "code_graphic_013_v03f_r4_p2_09_cg_finch_toolbox_beat2.mp4",
+      "title": "own code graphic P2:09_cg_finch_toolbox_beat2",
+      "t": 141.04,
+      "at": "2:21",
+      "fail": [],
+      "warn": [],
+      "offset": 0.0
+    },
+    {
+      "cut": 29,
+      "row": "P2:10a_explorer_shipmates",
+      "source": "P02_10a_explorer_shipmates_t1.mp4",
+      "title": "own 3D cartoon plate P2:10a_explorer_shipmates",
+      "t": 146.68,
+      "at": "2:27",
+      "fail": [],
+      "warn": [],
+      "offset": 0.0
+    },
+    {
+      "cut": 30,
+      "row": "P2:10b_shipmate_tagged_tray",
+      "source": "code_graphic_013_v03f_r4_p2_10b_shipmate_tagged_tray.mp4",
+      "title": "own code graphic P2:10b_shipmate_tagged_tray",
+      "t": 151.56,
+      "at": "2:32",
+      "fail": [],
+      "warn": [],
+      "offset": 0.0
+    },
+    {
+      "cut": 31,
+      "row": "P2:11_island_split_vision_beat1",
+      "source": "P02_11_island_split_vision_t1.mp4",
+      "title": "own 3D cartoon plate P2:11_island_split_vision_beat1",
+      "t": 155.49,
+      "at": "2:35",
+      "fail": [],
+      "warn": [],
+      "offset": 0.0
+    },
+    {
+      "cut": 32,
+      "row": "P2:11_island_split_vision_beat2",
+      "source": "P02_11_island_split_vision_t1.mp4",
+      "title": "own 3D cartoon plate P2:11_island_split_vision_beat1",
+      "t": 159.49,
+      "at": "2:39",
+      "fail": [],
+      "warn": [],
+      "offset": 4.02
+    },
+    {
+      "cut": 33,
+      "row": "P2:12a_arch_notebook_tree_zoom",
+      "source": "code_graphic_013_v03f_r4_p2_12a_arch_notebook_tree_zoom.mp4",
+      "title": "own code graphic P2:12a_arch_notebook_tree_zoom",
+      "t": 164.7,
+      "at": "2:45",
+      "fail": [],
+      "warn": [],
+      "offset": 0.0
+    },
+    {
+      "cut": 34,
+      "row": "P2:12b_tree_question",
+      "source": "P02_12b_tree_question_t1.mp4",
+      "title": "own 3D cartoon plate P2:12b_tree_question",
+      "t": 169.42,
+      "at": "2:49",
+      "fail": [],
+      "warn": [],
+      "offset": 0.0
+    },
+    {
+      "cut": 35,
+      "row": "P3:01_card_p03",
+      "source": "code_graphic_013_v03f_r4_p3_01_card_p03.mp4",
+      "title": "own code graphic P3:01_card_p03",
+      "t": 172.36,
+      "at": "2:52",
+      "fail": [],
+      "warn": [],
+      "offset": 0.0
+    },
+    {
+      "cut": 36,
+      "row": "P3:02a_malthus_lamplight",
+      "source": "P03_02a_malthus_lamplight_t2.mp4",
+      "title": "own 3D cartoon plate P3:02a_malthus_lamplight",
+      "t": 176.17,
+      "at": "2:56",
+      "fail": [],
+      "warn": [],
+      "offset": 0.0
+    },
+    {
+      "cut": 37,
+      "row": "P3:02b_notebook_d_open",
+      "source": "P03_02b_notebook_d_open_t1.mp4",
+      "title": "own 3D cartoon plate P3:02b_notebook_d_open",
+      "t": 180.58,
+      "at": "3:01",
+      "fail": [],
+      "warn": [],
+      "offset": 3.82
+    },
+    {
+      "cut": 38,
+      "row": "P3:03_cg_malthus_curve_beat1",
+      "source": "code_graphic_013_v03f_r4_p3_03_cg_malthus_curve_beat1.mp4",
+      "title": "own code graphic P3:03_cg_malthus_curve_beat1",
+      "t": 184.72,
+      "at": "3:05",
+      "fail": [],
+      "warn": [],
+      "offset": 0.0
+    },
+    {
+      "cut": 39,
+      "row": "P3:03_cg_malthus_curve_beat2",
+      "source": "code_graphic_013_v03f_r4_p3_03_cg_malthus_curve_beat2.mp4",
+      "title": "own code graphic P3:03_cg_malthus_curve_beat2",
+      "t": 189.45,
+      "at": "3:09",
+      "fail": [],
+      "warn": [],
+      "offset": 0.0
+    },
+    {
+      "cut": 40,
+      "row": "P3:04a_drought_island_seeds",
+      "source": "P03_04a_drought_island_seeds_t1.mp4",
+      "title": "own 3D cartoon plate P3:04a_drought_island_seeds",
+      "t": 194.65,
+      "at": "3:15",
+      "fail": [],
+      "warn": [],
+      "offset": 0.0
+    },
+    {
+      "cut": 41,
+      "row": "P3:04b_finch_cracks_seed",
+      "source": "P03_04b_finch_cracks_seed_t1.mp4",
+      "title": "own 3D cartoon plate P3:04b_finch_cracks_seed",
+      "t": 199.59,
+      "at": "3:20",
+      "fail": [],
+      "warn": [],
+      "offset": 0.0
+    },
+    {
+      "cut": 42,
+      "row": "P3:05a_chicks_deep_beaks",
+      "source": "P03_05a_chicks_deep_beaks_t2.mp4",
+      "title": "own 3D cartoon plate P3:05a_chicks_deep_beaks",
+      "t": 204.28,
+      "at": "3:24",
+      "fail": [],
+      "warn": [],
+      "offset": 0.0
+    },
+    {
+      "cut": 43,
+      "row": "P3:05b_finches_next_generation",
+      "source": "P03_05b_finches_next_generation_t1.mp4",
+      "title": "own 3D cartoon plate P3:05b_finches_next_generation",
+      "t": 209.18,
+      "at": "3:29",
+      "fail": [],
+      "warn": [],
+      "offset": 0.0
+    },
+    {
+      "cut": 44,
+      "row": "P3:06_nature_keeps_fit_beat1",
+      "source": "code_graphic_013_v03f_r4_p3_06_nature_keeps_fit_beat1.mp4",
+      "title": "own code graphic P3:06_nature_keeps_fit_beat1",
+      "t": 213.99,
+      "at": "3:34",
+      "fail": [],
+      "warn": [],
+      "offset": 0.0
+    },
+    {
+      "cut": 45,
+      "row": "P3:06_nature_keeps_fit_beat2",
+      "source": "code_graphic_013_v03f_r4_p3_06_nature_keeps_fit_beat2.mp4",
+      "title": "own code graphic P3:06_nature_keeps_fit_beat2",
+      "t": 217.89,
+      "at": "3:38",
+      "fail": [],
+      "warn": [],
+      "offset": 0.0
+    },
+    {
+      "cut": 46,
+      "row": "P3:07a_darwin_afraid_window",
+      "source": "P03_07a_darwin_afraid_window_t1.mp4",
+      "title": "own 3D cartoon plate P3:07a_darwin_afraid_window",
+      "t": 221.85,
+      "at": "3:42",
+      "fail": [],
+      "warn": [],
+      "offset": 0.0
+    },
+    {
+      "cut": 47,
+      "row": "P3:07b_confessing_murder_letter",
+      "source": "P03_07b_confessing_murder_letter_t1.mp4",
+      "title": "own 3D cartoon plate P3:07b_confessing_murder_letter",
+      "t": 227.02,
+      "at": "3:47",
+      "fail": [],
+      "warn": [],
+      "offset": 0.0
+    },
+    {
+      "cut": 48,
+      "row": "P3:08_emma_study",
+      "source": "P03_08_emma_study_t1.mp4",
+      "title": "own 3D cartoon plate P3:08_emma_study",
+      "t": 232.05,
+      "at": "3:52",
+      "fail": [],
+      "warn": [],
+      "offset": 0.0
+    },
+    {
+      "cut": 49,
+      "row": "P3:09a_essay_1844_sealed",
+      "source": "cg_013_P03_09a_essay_1844_sealed_cutv02.mp4",
+      "title": "own code graphic P3:09a_essay_1844_sealed",
+      "t": 237.42,
+      "at": "3:57",
+      "fail": [],
+      "warn": [],
+      "offset": 0.0
+    },
+    {
+      "cut": 50,
+      "row": "P3:09b_emma_letter_cupboard",
+      "source": "P03_09b_emma_letter_cupboard_t1.mp4",
+      "title": "own 3D cartoon plate P3:09b_emma_letter_cupboard",
+      "t": 243.75,
+      "at": "4:04",
+      "fail": [
+        "split panel: vertical seam at 0.416"
+      ],
+      "warn": [],
+      "offset": 0.0
+    },
+    {
+      "cut": 51,
+      "row": "P3:10a_arch_vestiges_1844",
+      "source": "code_graphic_013_v03f_r4_p3_10a_arch_vestiges_1844.mp4",
+      "title": "own code graphic P3:10a_arch_vestiges_1844",
+      "t": 250.32,
+      "at": "4:10",
+      "fail": [],
+      "warn": [],
+      "offset": 0.0
+    },
+    {
+      "cut": 52,
+      "row": "P3:10b_vestiges_torn_apart",
+      "source": "P03_10b_vestiges_torn_apart_t1.mp4",
+      "title": "own 3D cartoon plate P3:10b_vestiges_torn_apart",
+      "t": 255.88,
+      "at": "4:16",
+      "fail": [],
+      "warn": [],
+      "offset": 0.0
+    },
+    {
+      "cut": 53,
+      "row": "P3:11_barnacles_microscope",
+      "source": "P03_11_barnacles_microscope_t1.mp4",
+      "title": "own 3D cartoon plate P3:11_barnacles_microscope",
+      "t": 259.48,
+      "at": "4:19",
+      "fail": [],
+      "warn": [],
+      "offset": 0.0
+    },
+    {
+      "cut": 54,
+      "row": "P3:12_cg_barnacle_counter",
+      "source": "code_graphic_013_v03f_r4_p3_12_cg_barnacle_counter.mp4",
+      "title": "own code graphic P3:12_cg_barnacle_counter",
+      "t": 264.18,
+      "at": "4:24",
+      "fail": [],
+      "warn": [],
+      "offset": 0.0
+    },
+    {
+      "cut": 55,
+      "row": "P3:13b_brass_globe_turn",
+      "source": "P03_13b_brass_globe_turn_t1.mp4",
+      "title": "own 3D cartoon plate P3:13b_brass_globe_turn",
+      "t": 270.45,
+      "at": "4:30",
+      "fail": [],
+      "warn": [
+        "low detail: edge density 0.0237 < film p5 0.0285"
+      ],
+      "offset": 0.0
+    },
+    {
+      "cut": 56,
+      "row": "P4:01_card_p04",
+      "source": "code_graphic_013_v03f_r4_p4_01_card_p04.mp4",
+      "title": "own code graphic P4:01_card_p04",
+      "t": 274.84,
+      "at": "4:35",
+      "fail": [],
+      "warn": [],
+      "offset": 0.0
+    },
+    {
+      "cut": 57,
+      "row": "P4:02_wallace_collector",
+      "source": "P04_02_wallace_collector_t1.mp4",
+      "title": "own 3D cartoon plate P4:02_wallace_collector",
+      "t": 279.64,
+      "at": "4:40",
+      "fail": [],
+      "warn": [],
+      "offset": 0.0
+    },
+    {
+      "cut": 58,
+      "row": "P4:03a_helen_burning",
+      "source": "P04_03a_helen_burning_t1.mp4",
+      "title": "own 3D cartoon plate P4:03a_helen_burning",
+      "t": 286.37,
+      "at": "4:46",
+      "fail": [],
+      "warn": [],
+      "offset": 0.0
+    },
+    {
+      "cut": 59,
+      "row": "P4:03b_crates_sinking",
+      "source": "P04_03b_crates_sinking_t1.mp4",
+      "title": "own 3D cartoon plate P4:03b_crates_sinking",
+      "t": 291.34,
+      "at": "4:51",
+      "fail": [],
+      "warn": [],
+      "offset": 0.0
+    },
+    {
+      "cut": 60,
+      "row": "P4:04_open_boat_ten_days",
+      "source": "P04_04_open_boat_ten_days_t1.mp4",
+      "title": "own 3D cartoon plate P4:04_open_boat_ten_days",
+      "t": 294.95,
+      "at": "4:55",
+      "fail": [],
+      "warn": [],
+      "offset": 0.0
+    },
+    {
+      "cut": 61,
+      "row": "P4:05_cg_wallace_counter_beat1",
+      "source": "code_graphic_013_v03f_r4_p4_05_cg_wallace_counter_beat1.mp4",
+      "title": "own code graphic P4:05_cg_wallace_counter_beat1",
+      "t": 299.75,
+      "at": "5:00",
+      "fail": [],
+      "warn": [],
+      "offset": 0.0
+    },
+    {
+      "cut": 62,
+      "row": "P4:05_cg_wallace_counter_beat2",
+      "source": "code_graphic_013_v03f_r4_p4_05_cg_wallace_counter_beat2.mp4",
+      "title": "own code graphic P4:05_cg_wallace_counter_beat2",
+      "t": 305.64,
+      "at": "5:06",
+      "fail": [],
+      "warn": [],
+      "offset": 0.0
+    },
+    {
+      "cut": 63,
+      "row": "P4:06a_wallace_fever",
+      "source": "P04_06a_wallace_fever_t1.mp4",
+      "title": "own 3D cartoon plate P4:06a_wallace_fever",
+      "t": 311.77,
+      "at": "5:12",
+      "fail": [],
+      "warn": [],
+      "offset": 0.0
+    },
+    {
+      "cut": 64,
+      "row": "P4:06b_arch_malthus_1798",
+      "source": "code_graphic_013_v03f_r4_p4_06b_arch_malthus_1798.mp4",
+      "title": "own code graphic P4:06b_arch_malthus_1798",
+      "t": 318.17,
+      "at": "5:18",
+      "fail": [],
+      "warn": [],
+      "offset": 0.0
+    },
+    {
+      "cut": 65,
+      "row": "P4:07a_wallace_writes_hut",
+      "source": "P04_07a_wallace_writes_hut_t1.mp4",
+      "title": "own 3D cartoon plate P4:07a_wallace_writes_hut",
+      "t": 324.83,
+      "at": "5:25",
+      "fail": [],
+      "warn": [],
+      "offset": 0.0
+    },
+    {
+      "cut": 66,
+      "row": "P4:07b_packet_to_mailbag",
+      "source": "code_graphic_013_v03f_r4b_p4_07b_packet_to_mailbag.mp4",
+      "title": "own code graphic P4:07b_packet_to_mailbag",
+      "t": 331.09,
+      "at": "5:31",
+      "fail": [],
+      "warn": [],
+      "offset": 0.0
+    },
+    {
+      "cut": 67,
+      "row": "P4:08_midpoint_twist_packet",
+      "source": "P04_08_midpoint_twist_packet_t1.mp4",
+      "title": "own 3D cartoon plate P4:08_midpoint_twist_packet",
+      "t": 335.62,
+      "at": "5:36",
+      "fail": [],
+      "warn": [],
+      "offset": 0.0
+    },
+    {
+      "cut": 68,
+      "row": "P4:09a_darwin_reads_wallace",
+      "source": "P04_09a_darwin_reads_wallace_t1.mp4",
+      "title": "own 3D cartoon plate P4:09a_darwin_reads_wallace",
+      "t": 340.64,
+      "at": "5:41",
+      "fail": [],
+      "warn": [],
+      "offset": 0.0
+    },
+    {
+      "cut": 69,
+      "row": "P4:09b_smashed_letter_pen",
+      "source": "P04_09b_smashed_letter_pen_t1.mp4",
+      "title": "own 3D cartoon plate P4:09b_smashed_letter_pen",
+      "t": 346.77,
+      "at": "5:47",
+      "fail": [],
+      "warn": [],
+      "offset": 0.0
+    },
+    {
+      "cut": 70,
+      "row": "P4:10_fairness_25_june",
+      "source": "P04_10_fairness_25_june_t2.mp4",
+      "title": "own 3D cartoon plate P4:10_fairness_25_june",
+      "t": 352.49,
+      "at": "5:52",
+      "fail": [],
+      "warn": [],
+      "offset": 0.0
+    },
+    {
+      "cut": 71,
+      "row": "P4:11_down_house_grief",
+      "source": "P04_11_down_house_grief_t1.mp4",
+      "title": "own 3D cartoon plate P4:11_down_house_grief",
+      "t": 357.79,
+      "at": "5:58",
+      "fail": [],
+      "warn": [
+        "low detail: edge density 0.0284 < film p5 0.0285"
+      ],
+      "offset": 0.0
+    },
+    {
+      "cut": 72,
+      "row": "P4:12_lyell_hooker_bundle",
+      "source": "P04_12_lyell_hooker_bundle_t3.mp4",
+      "title": "own 3D cartoon plate P4:12_lyell_hooker_bundle",
+      "t": 361.66,
+      "at": "6:02",
+      "fail": [],
+      "warn": [],
+      "offset": 0.0
+    },
+    {
+      "cut": 73,
+      "row": "P5:01_card_p05",
+      "source": "code_graphic_013_v03f_r4_p5_01_card_p05.mp4",
+      "title": "own code graphic P5:01_card_p05",
+      "t": 364.59,
+      "at": "6:05",
+      "fail": [],
+      "warn": [],
+      "offset": 0.0
+    },
+    {
+      "cut": 74,
+      "row": "P5:02a_linnean_reading_beat1",
+      "source": "P05_02a_linnean_reading_t1.mp4",
+      "title": "own 3D cartoon plate P5:02a_linnean_reading_beat1",
+      "t": 367.27,
+      "at": "6:07",
+      "fail": [],
+      "warn": [],
+      "offset": 0.0
+    },
+    {
+      "cut": 75,
+      "row": "P5:02a_linnean_reading_beat2",
+      "source": "P05_02a_linnean_reading_t1.mp4",
+      "title": "own 3D cartoon plate P5:02a_linnean_reading_beat1",
+      "t": 370.17,
+      "at": "6:10",
+      "fail": [],
+      "warn": [],
+      "offset": 2.5
+    },
+    {
+      "cut": 76,
+      "row": "P5:02b_joint_papers_lectern_wide",
+      "source": "code_graphic_013_v03f_r4_p5_02b_joint_papers_lectern_wide.mp4",
+      "title": "own code graphic P5:02b_joint_papers_lectern_wide",
+      "t": 374.27,
+      "at": "6:14",
+      "fail": [],
+      "warn": [],
+      "offset": 0.0
+    },
+    {
+      "cut": 77,
+      "row": "P5:02b_joint_papers_lectern_detail",
+      "source": "code_graphic_013_v03f_r4_p5_02b_joint_papers_lectern_detail.mp4",
+      "title": "own code graphic P5:02b_joint_papers_lectern_detail",
+      "t": 379.55,
+      "at": "6:20",
+      "fail": [],
+      "warn": [],
+      "offset": 0.0
+    },
+    {
+      "cut": 78,
+      "row": "P5:03a_two_empty_chairs",
+      "source": "P05_03a_two_empty_chairs_t1.mp4",
+      "title": "own 3D cartoon plate P5:03a_two_empty_chairs",
+      "t": 385.29,
+      "at": "6:25",
+      "fail": [],
+      "warn": [],
+      "offset": 0.0
+    },
+    {
+      "cut": 79,
+      "row": "P5:03b_wallace_jungle_clearing",
+      "source": "P05_03b_wallace_jungle_clearing_t1.mp4",
+      "title": "own 3D cartoon plate P5:03b_wallace_jungle_clearing",
+      "t": 391.13,
+      "at": "6:31",
+      "fail": [],
+      "warn": [],
+      "offset": 0.0
+    },
+    {
+      "cut": 80,
+      "row": "P5:04a_empty_linnean_hall",
+      "source": "P05_04a_empty_linnean_hall_t1.mp4",
+      "title": "own 3D cartoon plate P5:04a_empty_linnean_hall",
+      "t": 396.13,
+      "at": "6:36",
+      "fail": [],
+      "warn": [],
+      "offset": 0.0
+    },
+    {
+      "cut": 81,
+      "row": "P5:04b_bell_report_1859",
+      "source": "code_graphic_013_v03f_r4_p5_04b_bell_report_1859.mp4",
+      "title": "own code graphic P5:04b_bell_report_1859",
+      "t": 401.43,
+      "at": "6:41",
+      "fail": [],
+      "warn": [],
+      "offset": 0.0
+    },
+    {
+      "cut": 82,
+      "row": "P5:05a_darwin_writes_origin",
+      "source": "P05_05a_darwin_writes_origin_t2.mp4",
+      "title": "own 3D cartoon plate P5:05a_darwin_writes_origin",
+      "t": 406.24,
+      "at": "6:46",
+      "fail": [],
+      "warn": [],
+      "offset": 0.0
+    },
+    {
+      "cut": 83,
+      "row": "P5:05b_arch_origin_1859_title",
+      "source": "code_graphic_013_v03f_r4_p5_05b_arch_origin_1859_title.mp4",
+      "title": "own code graphic P5:05b_arch_origin_1859_title",
+      "t": 410.93,
+      "at": "6:51",
+      "fail": [],
+      "warn": [],
+      "offset": 0.0
+    },
+    {
+      "cut": 84,
+      "row": "P5:06_murray_bookshop",
+      "source": "P05_06_murray_bookshop_t1.mp4",
+      "title": "own 3D cartoon plate P5:06_murray_bookshop",
+      "t": 416.12,
+      "at": "6:56",
+      "fail": [],
+      "warn": [],
+      "offset": 0.0
+    },
+    {
+      "cut": 85,
+      "row": "P5:07_cg_timeline_origin",
+      "source": "code_graphic_013_v03f_r4_p5_07_cg_timeline_origin.mp4",
+      "title": "own code graphic P5:07_cg_timeline_origin",
+      "t": 421.19,
+      "at": "7:01",
+      "fail": [],
+      "warn": [],
+      "offset": 0.0
+    },
+    {
+      "cut": 86,
+      "row": "P5:08a_wallace_opens_origin",
+      "source": "P05_08a_wallace_opens_origin_t2.mp4",
+      "title": "own 3D cartoon plate P5:08a_wallace_opens_origin",
+      "t": 426.2,
+      "at": "7:06",
+      "fail": [],
+      "warn": [],
+      "offset": 0.0
+    },
+    {
+      "cut": 87,
+      "row": "P5:08b_wallace_reads_origin",
+      "source": "P05_08b_wallace_reads_origin_t1.mp4",
+      "title": "own 3D cartoon plate P5:08b_wallace_reads_origin",
+      "t": 431.25,
+      "at": "7:11",
+      "fail": [],
+      "warn": [],
+      "offset": 0.0
+    },
+    {
+      "cut": 88,
+      "row": "P5:09_arch_darwinism_1889",
+      "source": "code_graphic_013_v03f_r4_p5_09_arch_darwinism_1889.mp4",
+      "title": "own code graphic P5:09_arch_darwinism_1889",
+      "t": 437.47,
+      "at": "7:17",
+      "fail": [],
+      "warn": [],
+      "offset": 0.0
+    },
+    {
+      "cut": 89,
+      "row": "P5:10_darwin_worried_shelf_beat1",
+      "source": "P05_10_darwin_worried_shelf_t2.mp4",
+      "title": "own 3D cartoon plate P5:10_darwin_worried_shelf_beat1",
+      "t": 444.16,
+      "at": "7:24",
+      "fail": [],
+      "warn": [
+        "low detail: edge density 0.0236 < film p5 0.0285"
+      ],
+      "offset": 0.0
+    },
+    {
+      "cut": 90,
+      "row": "P6:01_card_p06",
+      "source": "code_graphic_013_v03f_r4_p6_01_card_p06.mp4",
+      "title": "own code graphic P6:01_card_p06",
+      "t": 450.33,
+      "at": "7:30",
+      "fail": [],
+      "warn": [],
+      "offset": 0.0
+    },
+    {
+      "cut": 91,
+      "row": "P6:02b_paint_pots_mix",
+      "source": "P06_02b_paint_pots_mix_t1.mp4",
+      "title": "own 3D cartoon plate P6:02b_paint_pots_mix",
+      "t": 455.57,
+      "at": "7:36",
+      "fail": [],
+      "warn": [],
+      "offset": 0.0
+    },
+    {
+      "cut": 92,
+      "row": "P6:03_cg_blending_beaks_beat1",
+      "source": "code_graphic_013_v03f_r4_p6_03_cg_blending_beaks_beat1.mp4",
+      "title": "own code graphic P6:03_cg_blending_beaks_beat1",
+      "t": 461.61,
+      "at": "7:42",
+      "fail": [],
+      "warn": [],
+      "offset": 0.0
+    },
+    {
+      "cut": 93,
+      "row": "P6:03_cg_blending_beaks_beat2",
+      "source": "code_graphic_013_v03f_r4_p6_03_cg_blending_beaks_beat2.mp4",
+      "title": "own code graphic P6:03_cg_blending_beaks_beat2",
+      "t": 468.07,
+      "at": "7:48",
+      "fail": [],
+      "warn": [],
+      "offset": 0.0
+    },
+    {
+      "cut": 94,
+      "row": "P6:04a_mendel_pea_garden",
+      "source": "P06_04a_mendel_pea_garden_t2.mp4",
+      "title": "own 3D cartoon plate P6:04a_mendel_pea_garden",
+      "t": 472.57,
+      "at": "7:53",
+      "fail": [],
+      "warn": [],
+      "offset": 0.0
+    },
+    {
+      "cut": 95,
+      "row": "P6:04b_arch_mendel_1866_paper",
+      "source": "code_graphic_013_v03f_r4_p6_04b_arch_mendel_1866_paper.mp4",
+      "title": "own code graphic P6:04b_arch_mendel_1866_paper",
+      "t": 476.99,
+      "at": "7:57",
+      "fail": [],
+      "warn": [],
+      "offset": 0.0
+    },
+    {
+      "cut": 96,
+      "row": "P6:05_beads_not_paint",
+      "source": "P06_05_beads_not_paint_t1.mp4",
+      "title": "own 3D cartoon plate P6:05_beads_not_paint",
+      "t": 482.73,
+      "at": "8:03",
+      "fail": [],
+      "warn": [],
+      "offset": 0.0
+    },
+    {
+      "cut": 97,
+      "row": "P6:06a_origin_fifth_edition",
+      "source": "P06_06a_origin_fifth_edition_t8.mp4",
+      "title": "own 3D cartoon plate P6:06a_origin_fifth_edition",
+      "t": 488.14,
+      "at": "8:08",
+      "fail": [],
+      "warn": [
+        "low detail: edge density 0.0171 < film p5 0.0285"
+      ],
+      "offset": 0.0
+    },
+    {
+      "cut": 98,
+      "row": "P6:06b_spencer_coined",
+      "source": "P06_06b_spencer_coined_t2_routeA_v01.mp4",
+      "title": "own 3D cartoon plate P6:06b_spencer_coined",
+      "t": 493.63,
+      "at": "8:14",
+      "fail": [],
+      "warn": [],
+      "offset": 0.0
+    },
+    {
+      "cut": 99,
+      "row": "P6:07_key_in_lock_beat1",
+      "source": "P06_07_key_in_lock_t2.mp4",
+      "title": "own 3D cartoon plate P6:07_key_in_lock_beat1",
+      "t": 498.26,
+      "at": "8:18",
+      "fail": [],
+      "warn": [],
+      "offset": 0.0
+    },
+    {
+      "cut": 100,
+      "row": "P6:07_key_in_lock_beat2",
+      "source": "P06_07_key_in_lock_t2.mp4",
+      "title": "own 3D cartoon plate P6:07_key_in_lock_beat1",
+      "t": 502.1,
+      "at": "8:22",
+      "fail": [],
+      "warn": [],
+      "offset": 3.44
+    },
+    {
+      "cut": 101,
+      "row": "P6:08a_reuse_study_beaks_callback",
+      "source": "P01_01_study_beaks_t1.mp4",
+      "title": "own 3D cartoon plate P1:01_study_beaks",
+      "t": 506.0,
+      "at": "8:26",
+      "fail": [
+        "reuse: same stretch as 0:02 (give it a new stretch, or a new render)"
+      ],
+      "warn": [],
+      "offset": 3.82
+    },
+    {
+      "cut": 102,
+      "row": "P6:08b_darwin_mendel_synthesis",
+      "source": "P06_08b_darwin_mendel_synthesis_t1.mp4",
+      "title": "own 3D cartoon plate P6:08b_darwin_mendel_synthesis",
+      "t": 510.26,
+      "at": "8:30",
+      "fail": [],
+      "warn": [],
+      "offset": 0.0
+    },
+    {
+      "cut": 103,
+      "row": "P6:09_cream_end_card",
+      "source": "code_graphic_013_v03f_r4_p6_09_cream_end_card.mp4",
+      "title": "own code graphic P6:09_cream_end_card",
+      "t": 513.87,
+      "at": "8:34",
+      "fail": [],
+      "warn": [],
+      "offset": 0.0
+    }
+  ],
+  "polish": {
+    "edge_floor": 0.0285,
+    "low_detail_floor": {
+      "std": 13.44,
+      "edge": 0.0259,
+      "calibration": {
+        "video": "025_MarsRobot_full_rough_v02d.mp4",
+        "factor": 1.2,
+        "frames": [
+          {
+            "source": "PIA22223.jpg",
+            "t": 201.0,
+            "std": 12.1,
+            "edge": 0.0223
+          },
+          {
+            "source": "PIA22223.jpg",
+            "t": 216.3,
+            "std": 11.2,
+            "edge": 0.0216
+          },
+          {
+            "source": "PIA22929.jpg",
+            "t": 297.4,
+            "std": 26.54,
+            "edge": 0.5735
+          }
+        ]
+      }
+    }
+  }
+}

@@ -3,7 +3,7 @@
   "title": "Evolution: The Letter That Forced Darwin to Publish",
   "air": "2026-12-31",
   "ready_by": "2026-12-13",
-  "summary": "Slotted Thu 31 Dec 2026 18:00 London (early Ben watch target Tue 22 Dec; hard cutoff Mon 28 Dec). Script v02, facts, long VO hos_013_vo_v03a (512.48 s), Shorts scripts and Shorts VO locked. Picture done: 66/66 plates Chief KEEP (J6288 manifest, 17 Dec). Next: cut v01 (J6288) -> independent cut review (J6289) -> Ben watch; thumbnails still todo.",
+  "summary": "Slotted Thu 31 Dec 2026 18:00 London (early Ben watch target Tue 22 Dec; hard cutoff Mon 28 Dec). Script v02, facts, long VO hos_013_vo_v03a (512.48 s), Shorts scripts and Shorts VO locked. Picture done: 66/66 plates Chief KEEP (row 3 extended to 0.00-5.68 s in J6303). Cut v02 rendered on NAS (J6318, sha 64eaed39) and parked for independent review -> Ben watch; thumbnails still todo.",
   "stages": {
     "topic": {
       "state": "done",
@@ -67,7 +67,11 @@
     "edit": {
       "state": "doing",
       "due": "2026-12-20",
-      "waiting": "J6288 assembling cut v01 from the J2652 v03f-r4 rough with all 66 KEEP windows; then J6289 independent review"
+      "owner": "Claude",
+      "since": "2026-12-18",
+      "underway": false,
+      "waiting": "Independent review of cut v02 (J6318) -> Chief staging for Ben's watch",
+      "note": "J6318 (18 Dec): cut v02 rendered beside v01 on NAS (08_Master-Cut/cut_v02/hos_013_cut_v02.mp4, sha256 64eaed393789) applying J6303 items 2, 3, 4, 8, 9: P3:07a grade lift clears polish_gate (mean 38.64, p95 111.0); P6:06b Route A adds Wikimedia Commons credit 495.54-496.54 s; row 3 KEEP extended 0.00-5.68 s; labels shortened to 20 YEARS TO HIMSELF + 230 PAGES, SEALED across CGs and plates; home paths sanitized ($HOME / Path.home()). Gates: music_gate PASS, sfx_level PASS, 0 unwaived polish/picture_qa FAILs (only the 3 J6303 item-5 waivers remain), HOS 013 package-lint/review:script/gate:episode PASS. £0, 0 credits. Parked for independent review (non-producer)."
     },
     "thumbnails": {
       "state": "todo",
