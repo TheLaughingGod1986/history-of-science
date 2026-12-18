@@ -1,0 +1,1954 @@
+{
+ "job": "J5668",
+ "version": "v01",
+ "by": "claudecode",
+ "generated_utc": "2026-12-13",
+ "generation_done": false,
+ "credits_spent": 0,
+ "cash_gbp": 0,
+ "inputs": {
+  "scope": "J5661_scene_scope_v01/SCENE_REPAIR_SCOPE.json",
+  "facts": "J5667_facts_v02",
+  "ruling": "HOS desk 7665689838 (J5684, PR1045 d6d8d376)",
+  "opening": "J5663_opening_decision_v01"
+ },
+ "counts": {
+  "rows": 38,
+  "deferred_part01": 6,
+  "missing_pixels": 32,
+  "corrected_from_cleared_media": 0,
+  "no_change_proposals": 0
+ },
+ "proposed_cap": {
+  "takes_per_row": 1,
+  "total_credits_at_last_known_prices": 426,
+  "cash_gbp": 0,
+  "note": "Prices are the J4642 posted per-clip credits (Veo 3.1 Lite 5, Omni 1.2 Flash 24); re-read displayed price before any Chief cap."
+ },
+ "rows": [
+  {
+   "row_id": "P1:04a",
+   "source_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P1_04a_t01.mp4",
+   "source_sha256": "7df2eb61ab842fcb9f118d1f78d8bb39cbb150d8ae8e8f311690bbc8295b66fd",
+   "sha_matches_scope": true,
+   "native_frames": 192,
+   "fps": "24/1",
+   "size": "1280x720",
+   "used_window_s": [
+    0.0,
+    3.98
+   ],
+   "timeline_s": [
+    22.8,
+    26.78
+   ],
+   "scope_finding": "FIX: adjacent native frames at 2.000 and 2.041667 s show abrupt reframing from dome/skylight to benches; used-window discontinuity, mean-luma jump 21.6077.",
+   "scope_corrections": [
+    "Select a continuous clean used window with complete native-frame coverage; existing discontinuity is rejected. Preserve full row length and J2659 boundaries."
+   ],
+   "facts": [],
+   "j5684_ruling": null,
+   "still_observation": null,
+   "cleared_candidates_examined": [
+    "NAS hybrid_v01 alternative takes: none (t01 only)",
+    "NAS archive_v01_pass1: empty"
+   ],
+   "original_model": "Omni 1.2 Flash",
+   "original_credits": 24,
+   "disposition": "DEFERRED_J5663",
+   "reason": "Part 01 is replaced (J5663); final window/generation waits for new script, VO and plan v-next. No work for old durations."
+  },
+  {
+   "row_id": "P1:05b",
+   "source_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P1_05b_t01.mp4",
+   "source_sha256": "ec0a1118846ab55126ca56aae3602ad07f9af410b65e69ca68fa33635c8c5582",
+   "sha_matches_scope": true,
+   "native_frames": 192,
+   "fps": "24/1",
+   "size": "1280x720",
+   "used_window_s": [
+    0.0,
+    4.7
+   ],
+   "timeline_s": [
+    35.8,
+    40.5
+   ],
+   "scope_finding": "FIX: foreground bottle at right carries generated pseudo-writing in full-resolution midpoint (2.35 s); conspicuous white vapour merits Chief science/style check too.",
+   "scope_corrections": [
+    "Use an existing cleared, moving, text-free plate supporting the same locked line and composition/action. Preserve blank documents/unlabelled bottles; factual wording only through J5662 edit cues. Do not mask, blur, paint over or generate a repair under this scope.",
+    "Facts lane decides what the scene can honestly show. A provisional KEEP does not clear visible curls; preserve or replace only after that reference decision, without suppressing the issue with a label."
+   ],
+   "facts": [
+    {
+     "topic": "vapour visibility and whether depiction falsely represents smoke",
+     "status": "RESOLVED"
+    }
+   ],
+   "j5684_ruling": null,
+   "still_observation": null,
+   "cleared_candidates_examined": [
+    "NAS hybrid_v01 alternative takes: none (t01 only)",
+    "NAS archive_v01_pass1: empty"
+   ],
+   "original_model": "Omni 1.2 Flash",
+   "original_credits": 24,
+   "disposition": "DEFERRED_J5663",
+   "reason": "Part 01 is replaced (J5663); final window/generation waits for new script, VO and plan v-next. No work for old durations."
+  },
+  {
+   "row_id": "P1:06a",
+   "source_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P1_06a_t01.mp4",
+   "source_sha256": "f6a05104ae65ed7529b27ea9a0ebde03dfb30d46fe6609105815f849fe4b299a",
+   "sha_matches_scope": true,
+   "native_frames": 192,
+   "fps": "24/1",
+   "size": "1280x720",
+   "used_window_s": [
+    0.0,
+    6.9
+   ],
+   "timeline_s": [
+    40.5,
+    47.4
+   ],
+   "scope_finding": "FIX: wax-sealed petitions and scroll carry prominent generated pseudo-writing throughout sampled used window; midpoint 3.45 s confirms dense text-like lines.",
+   "scope_corrections": [
+    "Use an existing cleared, moving, text-free plate supporting the same locked line and composition/action. Preserve blank documents/unlabelled bottles; factual wording only through J5662 edit cues. Do not mask, blur, paint over or generate a repair under this scope."
+   ],
+   "facts": [],
+   "j5684_ruling": null,
+   "still_observation": null,
+   "cleared_candidates_examined": [
+    "NAS hybrid_v01 alternative takes: none (t01 only)",
+    "NAS archive_v01_pass1: empty"
+   ],
+   "original_model": "Omni 1.2 Flash",
+   "original_credits": 24,
+   "disposition": "DEFERRED_J5663",
+   "reason": "Part 01 is replaced (J5663); final window/generation waits for new script, VO and plan v-next. No work for old durations."
+  },
+  {
+   "row_id": "P1:07b",
+   "source_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P1_07b_t01.mp4",
+   "source_sha256": "cc93e42ac7599c1d9fdd5c68077deec4ed7cd115cd95ab120e90b7577e4d3fb5",
+   "sha_matches_scope": true,
+   "native_frames": 192,
+   "fps": "24/1",
+   "size": "1280x720",
+   "used_window_s": [
+    0.0,
+    6.61
+   ],
+   "timeline_s": [
+    52.89,
+    59.5
+   ],
+   "scope_finding": "Globe, watch and theatre are coherent; distinct source from closing plate. Glass has extra neck compared with two-neck prompt: Chief should check apparatus fidelity before accepting.",
+   "scope_corrections": [
+    "Compare exact apparatus and action to the approved source override or sourced facts-lane reference; use a cleared matching plate only. Unresolved equipment remains unaccepted."
+   ],
+   "facts": [
+    {
+     "topic": "apparatus geometry, date and operator/action",
+     "status": "RESOLVED"
+    }
+   ],
+   "j5684_ruling": null,
+   "still_observation": null,
+   "cleared_candidates_examined": [
+    "NAS hybrid_v01 alternative takes: none (t01 only)",
+    "NAS archive_v01_pass1: empty"
+   ],
+   "original_model": "Omni 1.2 Flash",
+   "original_credits": 24,
+   "disposition": "DEFERRED_J5663",
+   "reason": "Part 01 is replaced (J5663); final window/generation waits for new script, VO and plan v-next. No work for old durations."
+  },
+  {
+   "row_id": "P1:09a",
+   "source_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P1_09a_t01.mp4",
+   "source_sha256": "437dcae826b2d7746dc8634f8ce15d00f06db9ee7fe9165370722bc86fe40b3c",
+   "sha_matches_scope": true,
+   "native_frames": 190,
+   "fps": "24/1",
+   "size": "1280x720",
+   "used_window_s": [
+    0.0,
+    6.2
+   ],
+   "timeline_s": [
+    72.0,
+    78.2
+   ],
+   "scope_finding": "FIX: generated handwriting on open notebook at right, visible in full-resolution midpoint 3.10 s; preserve watch-close action in a text-free revision.",
+   "scope_corrections": [
+    "Use an existing cleared, moving, text-free plate supporting the same locked line and composition/action. Preserve blank documents/unlabelled bottles; factual wording only through J5662 edit cues. Do not mask, blur, paint over or generate a repair under this scope."
+   ],
+   "facts": [],
+   "j5684_ruling": null,
+   "still_observation": null,
+   "cleared_candidates_examined": [
+    "NAS hybrid_v01 alternative takes: none (t01 only)",
+    "NAS archive_v01_pass1: empty"
+   ],
+   "original_model": "Veo 3.1 - Lite",
+   "original_credits": 5,
+   "disposition": "DEFERRED_J5663",
+   "reason": "Part 01 is replaced (J5663); final window/generation waits for new script, VO and plan v-next. No work for old durations."
+  },
+  {
+   "row_id": "P1:09c",
+   "source_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P1_09c_t01.mp4",
+   "source_sha256": "97064b912a53b9a36e0f33c12cfba7219c75d1aa59ece701ae38ac5e16dffebd",
+   "sha_matches_scope": true,
+   "native_frames": 192,
+   "fps": "24/1",
+   "size": "1280x720",
+   "used_window_s": [
+    0.0,
+    5.12
+   ],
+   "timeline_s": [
+    81.68,
+    86.8
+   ],
+   "scope_finding": "FIX: open chemistry book has generated diagram annotations/pseudo-writing; midpoint 2.56 s and sampled page turns show it clearly. Use blank/diagram-only pages, with any factual wording added in edit.",
+   "scope_corrections": [
+    "Use an existing cleared, moving, text-free plate supporting the same locked line and composition/action. Preserve blank documents/unlabelled bottles; factual wording only through J5662 edit cues. Do not mask, blur, paint over or generate a repair under this scope."
+   ],
+   "facts": [],
+   "j5684_ruling": null,
+   "still_observation": null,
+   "cleared_candidates_examined": [
+    "NAS hybrid_v01 alternative takes: none (t01 only)",
+    "NAS archive_v01_pass1: empty"
+   ],
+   "original_model": "Omni 1.2 Flash",
+   "original_credits": 24,
+   "disposition": "DEFERRED_J5663",
+   "reason": "Part 01 is replaced (J5663); final window/generation waits for new script, VO and plan v-next. No work for old durations."
+  },
+  {
+   "row_id": "P2:08a",
+   "source_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P2_08a_t01.mp4",
+   "source_sha256": "5bf8c6da943bed5b8ab6ac6ee6d71f0be01f69784ad14ceab42004b543b4233b",
+   "sha_matches_scope": true,
+   "native_frames": 190,
+   "fps": "24/1",
+   "size": "1280x720",
+   "used_window_s": [
+    0.0,
+    7.6
+   ],
+   "timeline_s": [
+    154.9,
+    162.5
+   ],
+   "scope_finding": "Towel treatment and waking patient fit line, but generated pseudo-writing on right-hand bottle label is visible in full-resolution midpoint; remake with unlabelled bottles or approve a clean replacement composition.",
+   "scope_corrections": [
+    "Use an existing cleared, moving, text-free plate supporting the same locked line and composition/action. Preserve blank documents/unlabelled bottles; factual wording only through J5662 edit cues. Do not mask, blur, paint over or generate a repair under this scope."
+   ],
+   "facts": [],
+   "j5684_ruling": null,
+   "still_observation": null,
+   "cleared_candidates_examined": [
+    "NAS hybrid_v01 alternative takes: none (t01 only)",
+    "NAS archive_v01_pass1: empty"
+   ],
+   "original_model": "Veo 3.1 - Lite",
+   "original_credits": 5,
+   "disposition": "MISSING_PIXELS",
+   "reason": "Defect is in the plate's own pixels across the used window of the only existing take; no cleared moving plate fits; no stock/archive route approved.",
+   "request": {
+    "start_frame": "NEW text-free start still to the J5684/J5667 v02 spec (current start frame shares the defect); reference per j5684_ruling and J5667 v02 CHARACTER_CONTINUITY.md/SOURCE_VERIFICATION.json",
+    "duration_format": "8.000 s, 1280x720, 24 fps (192 native frames >= 183 needed for 7.60 s window); used window stays [0,7.6]",
+    "route": "Flow, same model as original: Veo 3.1 - Lite",
+    "takes": 1,
+    "last_known_price_credits": 5,
+    "price_evidence_needed": "Flow displayed per-clip price for this model on the day + Ultra balance and pending-charge readback before and after",
+    "acceptance": [
+     "no generated writing/pseudo-text",
+     "no smoke/visible vapour (clear-air constraint)",
+     "character/apparatus per ruling",
+     "continuous native frames across full window, no morph/cut",
+     "house 3D look; Explorer canonical where present"
+    ],
+    "producer": "claudecode (Flow runner), independent review J5669 codex"
+   }
+  },
+  {
+   "row_id": "P2:10a",
+   "source_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P2_10a_t01.mp4",
+   "source_sha256": "1655e4979256b833dc8bddb534ec091c468383a081f69e084500bee6b592c8c5",
+   "sha_matches_scope": true,
+   "native_frames": 190,
+   "fps": "24/1",
+   "size": "1280x720",
+   "used_window_s": [
+    0.0,
+    2.53
+   ],
+   "timeline_s": [
+    173.13,
+    175.66
+   ],
+   "scope_finding": "Porch and coach-road composition fits, but foreground amber bottle at right carries generated pseudo-writing at full-resolution midpoint. Preserve 2.53 s window in a clean replacement.",
+   "scope_corrections": [
+    "Use an existing cleared, moving, text-free plate supporting the same locked line and composition/action. Preserve blank documents/unlabelled bottles; factual wording only through J5662 edit cues. Do not mask, blur, paint over or generate a repair under this scope."
+   ],
+   "facts": [],
+   "j5684_ruling": null,
+   "still_observation": null,
+   "cleared_candidates_examined": [
+    "NAS hybrid_v01 alternative takes: none (t01 only)",
+    "NAS archive_v01_pass1: empty"
+   ],
+   "original_model": "Veo 3.1 - Lite",
+   "original_credits": 5,
+   "disposition": "MISSING_PIXELS",
+   "reason": "Defect is in the plate's own pixels across the used window of the only existing take; no cleared moving plate fits; no stock/archive route approved.",
+   "request": {
+    "start_frame": "NEW text-free start still to the J5684/J5667 v02 spec (current start frame shares the defect); reference per j5684_ruling and J5667 v02 CHARACTER_CONTINUITY.md/SOURCE_VERIFICATION.json",
+    "duration_format": "8.000 s, 1280x720, 24 fps (192 native frames >= 61 needed for 2.53 s window); used window stays [0,2.53]",
+    "route": "Flow, same model as original: Veo 3.1 - Lite",
+    "takes": 1,
+    "last_known_price_credits": 5,
+    "price_evidence_needed": "Flow displayed per-clip price for this model on the day + Ultra balance and pending-charge readback before and after",
+    "acceptance": [
+     "no generated writing/pseudo-text",
+     "no smoke/visible vapour (clear-air constraint)",
+     "character/apparatus per ruling",
+     "continuous native frames across full window, no morph/cut",
+     "house 3D look; Explorer canonical where present"
+    ],
+    "producer": "claudecode (Flow runner), independent review J5669 codex"
+   }
+  },
+  {
+   "row_id": "P3:03a",
+   "source_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P3_03a_t01.mp4",
+   "source_sha256": "8d4f00bf1d67785b70f4035fc8b4eaa9bd21aa07afa3ebf91ec40d007dad8f80",
+   "sha_matches_scope": true,
+   "native_frames": 190,
+   "fps": "24/1",
+   "size": "1280x720",
+   "used_window_s": [
+    0.0,
+    5.9
+   ],
+   "timeline_s": [
+    184.6,
+    190.5
+   ],
+   "scope_finding": "Wells has large sideburns and swept hair, conflicting with clean-shaven prompt and adjacent P3:03b curly-haired clean-shaven patient. Align character identity across the tooth-extraction sequence.",
+   "scope_corrections": [
+    "Match the facts-lane character sheet and adjacent accepted identity, age, costume and patient position. Do not select a new face arbitrarily or treat adjacent unaccepted rows as approved anchors."
+   ],
+   "facts": [
+    {
+     "topic": "character identity, age, costume and adjacent-shot continuity",
+     "status": "FLAG"
+    }
+   ],
+   "j5684_ruling": "Wells spec (ruling 1)",
+   "still_observation": null,
+   "cleared_candidates_examined": [
+    "NAS hybrid_v01 alternative takes: none (t01 only)",
+    "NAS archive_v01_pass1: empty"
+   ],
+   "original_model": "Veo 3.1 - Lite",
+   "original_credits": 5,
+   "disposition": "MISSING_PIXELS",
+   "reason": "Defect is in the plate's own pixels across the used window of the only existing take; no cleared moving plate fits; no stock/archive route approved.",
+   "request": {
+    "start_frame": "NEW text-free start still to the J5684/J5667 v02 spec (current start frame shares the defect); reference per j5684_ruling and J5667 v02 CHARACTER_CONTINUITY.md/SOURCE_VERIFICATION.json",
+    "duration_format": "8.000 s, 1280x720, 24 fps (192 native frames >= 142 needed for 5.90 s window); used window stays [0,5.9]",
+    "route": "Flow, same model as original: Veo 3.1 - Lite",
+    "takes": 1,
+    "last_known_price_credits": 5,
+    "price_evidence_needed": "Flow displayed per-clip price for this model on the day + Ultra balance and pending-charge readback before and after",
+    "acceptance": [
+     "no generated writing/pseudo-text",
+     "no smoke/visible vapour (clear-air constraint)",
+     "character/apparatus per ruling",
+     "continuous native frames across full window, no morph/cut",
+     "house 3D look; Explorer canonical where present"
+    ],
+    "producer": "claudecode (Flow runner), independent review J5669 codex"
+   }
+  },
+  {
+   "row_id": "P3:03b",
+   "source_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P3_03b_t01.mp4",
+   "source_sha256": "1fd0713c91efa5cf8a5fac0b8dbf02e82e935d7bfdfb47588b4034781768a321",
+   "sha_matches_scope": true,
+   "native_frames": 190,
+   "fps": "24/1",
+   "size": "1280x720",
+   "used_window_s": [
+    0.0,
+    4.58
+   ],
+   "timeline_s": [
+    190.5,
+    195.08
+   ],
+   "scope_finding": "Wells changes face, hair, sideburns and costume against P3:03a; coherent cheek-touch in isolation but not the same apparent person. Right-edge dental equipment also needs period reference before acceptance.",
+   "scope_corrections": [
+    "Match the facts-lane character sheet and adjacent accepted identity, age, costume and patient position. Do not select a new face arbitrarily or treat adjacent unaccepted rows as approved anchors.",
+    "Compare exact apparatus and action to the approved source override or sourced facts-lane reference; use a cleared matching plate only. Unresolved equipment remains unaccepted."
+   ],
+   "facts": [
+    {
+     "topic": "character identity, age, costume and adjacent-shot continuity",
+     "status": "FLAG"
+    },
+    {
+     "topic": "apparatus geometry, date and operator/action",
+     "status": "RESOLVED"
+    }
+   ],
+   "j5684_ruling": "Wells spec (ruling 1)",
+   "still_observation": null,
+   "cleared_candidates_examined": [
+    "NAS hybrid_v01 alternative takes: none (t01 only)",
+    "NAS archive_v01_pass1: empty"
+   ],
+   "original_model": "Veo 3.1 - Lite",
+   "original_credits": 5,
+   "disposition": "MISSING_PIXELS",
+   "reason": "Defect is in the plate's own pixels across the used window of the only existing take; no cleared moving plate fits; no stock/archive route approved.",
+   "request": {
+    "start_frame": "NEW text-free start still to the J5684/J5667 v02 spec (current start frame shares the defect); reference per j5684_ruling and J5667 v02 CHARACTER_CONTINUITY.md/SOURCE_VERIFICATION.json",
+    "duration_format": "8.000 s, 1280x720, 24 fps (192 native frames >= 110 needed for 4.58 s window); used window stays [0,4.58]",
+    "route": "Flow, same model as original: Veo 3.1 - Lite",
+    "takes": 1,
+    "last_known_price_credits": 5,
+    "price_evidence_needed": "Flow displayed per-clip price for this model on the day + Ultra balance and pending-charge readback before and after",
+    "acceptance": [
+     "no generated writing/pseudo-text",
+     "no smoke/visible vapour (clear-air constraint)",
+     "character/apparatus per ruling",
+     "continuous native frames across full window, no morph/cut",
+     "house 3D look; Explorer canonical where present"
+    ],
+    "producer": "claudecode (Flow runner), independent review J5669 codex"
+   }
+  },
+  {
+   "row_id": "P3:04b",
+   "source_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P3_04b_t01.mp4",
+   "source_sha256": "65d624096819c5bdd5420d501bf5489439682b6fc5a52a7161579209691820e2",
+   "sha_matches_scope": true,
+   "native_frames": 190,
+   "fps": "24/1",
+   "size": "1280x720",
+   "used_window_s": [
+    0.0,
+    7.96
+   ],
+   "timeline_s": [
+    202.74,
+    210.7
+   ],
+   "scope_finding": "Jeering gallery fits line, but 7.96 s requested window exceeds 7.916667 s source by 0.043333 s. Resolve exact-frame coverage without freeze/stretch or moving locked boundaries. Character/costume also changes from previous shot.",
+   "scope_corrections": [
+    "Match the facts-lane character sheet and adjacent accepted identity, age, costume and patient position. Do not select a new face arbitrarily or treat adjacent unaccepted rows as approved anchors.",
+    "Replace the whole used window with sufficiently long cleared native-motion coverage. No final-frame repeat, interpolation, freeze, speed change, loop or shifted row boundary; report source frame count and output-frame mapping. If unavailable, request a separately capped replacement decision."
+   ],
+   "facts": [
+    {
+     "topic": "character identity, age, costume and adjacent-shot continuity",
+     "status": "FLAG"
+    }
+   ],
+   "j5684_ruling": "Wells spec (ruling 1)",
+   "still_observation": "190 native frames < 191.04 needed for 7.96 s; no alt take; plus Wells continuity FLAG.",
+   "cleared_candidates_examined": [
+    "NAS hybrid_v01 alternative takes: none (t01 only)",
+    "NAS archive_v01_pass1: empty"
+   ],
+   "original_model": "Veo 3.1 - Lite",
+   "original_credits": 5,
+   "disposition": "MISSING_PIXELS",
+   "reason": "Defect is in the plate's own pixels across the used window of the only existing take; no cleared moving plate fits; no stock/archive route approved.",
+   "request": {
+    "start_frame": "NEW text-free start still to the J5684/J5667 v02 spec (current start frame shares the defect); reference per j5684_ruling and J5667 v02 CHARACTER_CONTINUITY.md/SOURCE_VERIFICATION.json",
+    "duration_format": "8.000 s, 1280x720, 24 fps (192 native frames >= 192 needed for 7.96 s window); used window stays [0,7.96]",
+    "route": "Flow, same model as original: Veo 3.1 - Lite",
+    "takes": 1,
+    "last_known_price_credits": 5,
+    "price_evidence_needed": "Flow displayed per-clip price for this model on the day + Ultra balance and pending-charge readback before and after",
+    "acceptance": [
+     "no generated writing/pseudo-text",
+     "no smoke/visible vapour (clear-air constraint)",
+     "character/apparatus per ruling",
+     "continuous native frames across full window, no morph/cut",
+     "house 3D look; Explorer canonical where present"
+    ],
+    "producer": "claudecode (Flow runner), independent review J5669 codex"
+   }
+  },
+  {
+   "row_id": "P3:05a",
+   "source_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P3_05a_t01.mp4",
+   "source_sha256": "3df70eaeaf5ba534359d749f5b00bf4a38fdf699c1a467bf5ddc3291bec18701",
+   "sha_matches_scope": true,
+   "native_frames": 190,
+   "fps": "24/1",
+   "size": "1280x720",
+   "used_window_s": [
+    0.0,
+    8.0
+   ],
+   "timeline_s": [
+    210.7,
+    218.7
+   ],
+   "scope_finding": "Determined moustached Morton fits prompt, but 8.00 s requested window exceeds 7.916667 s source by 0.083333 s. Resolve coverage explicitly; do not silently repeat final frames.",
+   "scope_corrections": [
+    "Match the facts-lane character sheet and adjacent accepted identity, age, costume and patient position. Do not select a new face arbitrarily or treat adjacent unaccepted rows as approved anchors.",
+    "Replace the whole used window with sufficiently long cleared native-motion coverage. No final-frame repeat, interpolation, freeze, speed change, loop or shifted row boundary; report source frame count and output-frame mapping. If unavailable, request a separately capped replacement decision."
+   ],
+   "facts": [
+    {
+     "topic": "character identity, age, costume and adjacent-shot continuity",
+     "status": "FLAG"
+    }
+   ],
+   "j5684_ruling": "Morton M0010199 bare upper lip, chin-strap beard, age 25 (ruling 2)",
+   "still_observation": "190 native frames < 192 needed for 8.00 s; no alt take; moustached Morton contradicts ruling 2.",
+   "cleared_candidates_examined": [
+    "NAS hybrid_v01 alternative takes: none (t01 only)",
+    "NAS archive_v01_pass1: empty"
+   ],
+   "original_model": "Veo 3.1 - Lite",
+   "original_credits": 5,
+   "disposition": "MISSING_PIXELS",
+   "reason": "Defect is in the plate's own pixels across the used window of the only existing take; no cleared moving plate fits; no stock/archive route approved.",
+   "request": {
+    "start_frame": "NEW text-free start still to the J5684/J5667 v02 spec (current start frame shares the defect); reference per j5684_ruling and J5667 v02 CHARACTER_CONTINUITY.md/SOURCE_VERIFICATION.json",
+    "duration_format": "8.000 s, 1280x720, 24 fps (192 native frames >= 192 needed for 8.00 s window); used window stays [0,8.0]",
+    "route": "Flow, same model as original: Veo 3.1 - Lite",
+    "takes": 1,
+    "last_known_price_credits": 5,
+    "price_evidence_needed": "Flow displayed per-clip price for this model on the day + Ultra balance and pending-charge readback before and after",
+    "acceptance": [
+     "no generated writing/pseudo-text",
+     "no smoke/visible vapour (clear-air constraint)",
+     "character/apparatus per ruling",
+     "continuous native frames across full window, no morph/cut",
+     "house 3D look; Explorer canonical where present"
+    ],
+    "producer": "claudecode (Flow runner), independent review J5669 codex"
+   }
+  },
+  {
+   "row_id": "P3:06a",
+   "source_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P3_06a_t01.mp4",
+   "source_sha256": "69786215cc7f18ad4af4f5387584711c13fbbbace769098e7e20b0c0797fa47d",
+   "sha_matches_scope": true,
+   "native_frames": 192,
+   "fps": "24/1",
+   "size": "1280x720",
+   "used_window_s": [
+    0.0,
+    5.21
+   ],
+   "timeline_s": [
+    226.68,
+    231.89
+   ],
+   "scope_finding": "Two-neck globe and moustached Morton fit prompt, but midpoint at 2.605 s contains translucent superposed table geometry across body: apparent internal dissolve/materialization. Inspect adjacent source frames and replace continuous clean take if confirmed. Treat as suspected dissolve/morph until adjacent native frames locate transition; do not claim continuous-motion review.",
+   "scope_corrections": [
+    "Match the facts-lane character sheet and adjacent accepted identity, age, costume and patient position. Do not select a new face arbitrarily or treat adjacent unaccepted rows as approved anchors.",
+    "Compare exact apparatus and action to the approved source override or sourced facts-lane reference; use a cleared matching plate only. Unresolved equipment remains unaccepted.",
+    "Extract and inspect consecutive native frames around 2.605 s, initially 2.0\u20133.2 s then expand only to localize the suspected morph. Record frame numbers/timestamps and images. Confirmed defect requires clean replacement; a negative narrow probe alone cannot accept the rest of the used window."
+   ],
+   "facts": [
+    {
+     "topic": "character identity, age, costume and adjacent-shot continuity",
+     "status": "FLAG"
+    },
+    {
+     "topic": "apparatus geometry, date and operator/action",
+     "status": "RESOLVED"
+    }
+   ],
+   "j5684_ruling": "Morton M0010199, age 27 Ether Day (ruling 2)",
+   "still_observation": "Native frames 60-65 (2.500-2.708 s): translucent table edge superposed over Morton from frame 61; moustache contradicts ruling 2; small generated flask label.",
+   "cleared_candidates_examined": [
+    "NAS hybrid_v01 alternative takes: none (t01 only)",
+    "NAS archive_v01_pass1: empty"
+   ],
+   "original_model": "Omni 1.2 Flash",
+   "original_credits": 24,
+   "disposition": "MISSING_PIXELS",
+   "reason": "Defect is in the plate's own pixels across the used window of the only existing take; no cleared moving plate fits; no stock/archive route approved.",
+   "request": {
+    "start_frame": "NEW text-free start still to the J5684/J5667 v02 spec (current start frame shares the defect); reference per j5684_ruling and J5667 v02 CHARACTER_CONTINUITY.md/SOURCE_VERIFICATION.json",
+    "duration_format": "8.000 s, 1280x720, 24 fps (192 native frames >= 126 needed for 5.21 s window); used window stays [0,5.21]",
+    "route": "Flow, same model as original: Omni 1.2 Flash",
+    "takes": 1,
+    "last_known_price_credits": 24,
+    "price_evidence_needed": "Flow displayed per-clip price for this model on the day + Ultra balance and pending-charge readback before and after",
+    "acceptance": [
+     "no generated writing/pseudo-text",
+     "no smoke/visible vapour (clear-air constraint)",
+     "character/apparatus per ruling",
+     "continuous native frames across full window, no morph/cut",
+     "house 3D look; Explorer canonical where present"
+    ],
+    "producer": "claudecode (Flow runner), independent review J5669 codex"
+   }
+  },
+  {
+   "row_id": "P3:06b",
+   "source_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P3_06b_t01.mp4",
+   "source_sha256": "4d26e56028633c78b124cd82755e3b83c1a9e33a0e6c795be792d7618db68a46",
+   "sha_matches_scope": true,
+   "native_frames": 192,
+   "fps": "24/1",
+   "size": "1280x720",
+   "used_window_s": [
+    0.0,
+    7.08
+   ],
+   "timeline_s": [
+    231.89,
+    238.97
+   ],
+   "scope_finding": "Morton loses moustache and gains large sideburns versus adjacent P3:06a; glass globe changes neck arrangement. Visible smoke curls at 5-7 s and character mismatch need corrected take matching approved apparatus and Morton.",
+   "scope_corrections": [
+    "Match the facts-lane character sheet and adjacent accepted identity, age, costume and patient position. Do not select a new face arbitrarily or treat adjacent unaccepted rows as approved anchors.",
+    "Compare exact apparatus and action to the approved source override or sourced facts-lane reference; use a cleared matching plate only. Unresolved equipment remains unaccepted.",
+    "Facts lane decides what the scene can honestly show. A provisional KEEP does not clear visible curls; preserve or replace only after that reference decision, without suppressing the issue with a label."
+   ],
+   "facts": [
+    {
+     "topic": "character identity, age, costume and adjacent-shot continuity",
+     "status": "FLAG"
+    },
+    {
+     "topic": "apparatus geometry, date and operator/action",
+     "status": "RESOLVED"
+    },
+    {
+     "topic": "vapour visibility and whether depiction falsely represents smoke",
+     "status": "RESOLVED"
+    }
+   ],
+   "j5684_ruling": "Morton M0010199 + Abbott adult spec (rulings 2,3)",
+   "still_observation": null,
+   "cleared_candidates_examined": [
+    "NAS hybrid_v01 alternative takes: none (t01 only)",
+    "NAS archive_v01_pass1: empty"
+   ],
+   "original_model": "Omni 1.2 Flash",
+   "original_credits": 24,
+   "disposition": "MISSING_PIXELS",
+   "reason": "Defect is in the plate's own pixels across the used window of the only existing take; no cleared moving plate fits; no stock/archive route approved.",
+   "request": {
+    "start_frame": "NEW text-free start still to the J5684/J5667 v02 spec (current start frame shares the defect); reference per j5684_ruling and J5667 v02 CHARACTER_CONTINUITY.md/SOURCE_VERIFICATION.json",
+    "duration_format": "8.000 s, 1280x720, 24 fps (192 native frames >= 170 needed for 7.08 s window); used window stays [0,7.08]",
+    "route": "Flow, same model as original: Omni 1.2 Flash",
+    "takes": 1,
+    "last_known_price_credits": 24,
+    "price_evidence_needed": "Flow displayed per-clip price for this model on the day + Ultra balance and pending-charge readback before and after",
+    "acceptance": [
+     "no generated writing/pseudo-text",
+     "no smoke/visible vapour (clear-air constraint)",
+     "character/apparatus per ruling",
+     "continuous native frames across full window, no morph/cut",
+     "house 3D look; Explorer canonical where present"
+    ],
+    "producer": "claudecode (Flow runner), independent review J5669 codex"
+   }
+  },
+  {
+   "row_id": "P3:07a",
+   "source_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P3_07a_t01.mp4",
+   "source_sha256": "444af052e90289f050d899b157779bd52a0332181bfb7a41f9fd0a90787e0400",
+   "sha_matches_scope": true,
+   "native_frames": 192,
+   "fps": "24/1",
+   "size": "1280x720",
+   "used_window_s": [
+    0.0,
+    5.11
+   ],
+   "timeline_s": [
+    238.97,
+    244.08
+   ],
+   "scope_finding": "Explorer matches main reference cues (teal coat, gold-rim glasses, brown hair, tan waistcoat, satchel), but Abbott becomes a small child in waistcoat rather than the adult printer in P3:06b. Replace with consistent adult Abbott; no character redesign between shots.",
+   "scope_corrections": [
+    "Match the facts-lane character sheet and adjacent accepted identity, age, costume and patient position. Do not select a new face arbitrarily or treat adjacent unaccepted rows as approved anchors.",
+    "Abbott must be the same adult patient, never the small child; preserve canonical Explorer appearance without redesign."
+   ],
+   "facts": [
+    {
+     "topic": "character identity, age, costume and adjacent-shot continuity",
+     "status": "FLAG"
+    }
+   ],
+   "j5684_ruling": "Abbott adult age 21, upright wooden chair (ruling 3)",
+   "still_observation": null,
+   "cleared_candidates_examined": [
+    "NAS hybrid_v01 alternative takes: none (t01 only)",
+    "NAS archive_v01_pass1: empty"
+   ],
+   "original_model": "Omni 1.2 Flash",
+   "original_credits": 24,
+   "disposition": "MISSING_PIXELS",
+   "reason": "Defect is in the plate's own pixels across the used window of the only existing take; no cleared moving plate fits; no stock/archive route approved.",
+   "request": {
+    "start_frame": "NEW text-free start still to the J5684/J5667 v02 spec (current start frame shares the defect); reference per j5684_ruling and J5667 v02 CHARACTER_CONTINUITY.md/SOURCE_VERIFICATION.json",
+    "duration_format": "8.000 s, 1280x720, 24 fps (192 native frames >= 123 needed for 5.11 s window); used window stays [0,5.11]",
+    "route": "Flow, same model as original: Omni 1.2 Flash",
+    "takes": 1,
+    "last_known_price_credits": 24,
+    "price_evidence_needed": "Flow displayed per-clip price for this model on the day + Ultra balance and pending-charge readback before and after",
+    "acceptance": [
+     "no generated writing/pseudo-text",
+     "no smoke/visible vapour (clear-air constraint)",
+     "character/apparatus per ruling",
+     "continuous native frames across full window, no morph/cut",
+     "house 3D look; Explorer canonical where present"
+    ],
+    "producer": "claudecode (Flow runner), independent review J5669 codex"
+   }
+  },
+  {
+   "row_id": "P3:08a",
+   "source_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P3_08a_t01.mp4",
+   "source_sha256": "91d9e0062436b151c5624b5bba79d8dc1af5e013a3dcc15cc23cf7baa3d40549",
+   "sha_matches_scope": true,
+   "native_frames": 190,
+   "fps": "24/1",
+   "size": "1280x720",
+   "used_window_s": [
+    0.0,
+    6.78
+   ],
+   "timeline_s": [
+    244.08,
+    250.86
+   ],
+   "scope_finding": "Surgeon works at wrist/abdomen instead of neck; Abbott changes face/clothes and chair becomes a reclining mechanical chair. Contradicts adjacent neck-operation setup; replace with consistent adult patient and period chair, action at neck without gore.",
+   "scope_corrections": [
+    "Match the facts-lane character sheet and adjacent accepted identity, age, costume and patient position. Do not select a new face arbitrarily or treat adjacent unaccepted rows as approved anchors.",
+    "Compare exact apparatus and action to the approved source override or sourced facts-lane reference; use a cleared matching plate only. Unresolved equipment remains unaccepted.",
+    "Stage the sourced neck procedure, not wrist/abdomen action, with consistent adult Abbott and period chair; no gore."
+   ],
+   "facts": [
+    {
+     "topic": "character identity, age, costume and adjacent-shot continuity",
+     "status": "FLAG"
+    },
+    {
+     "topic": "apparatus geometry, date and operator/action",
+     "status": "RESOLVED"
+    }
+   ],
+   "j5684_ruling": "Abbott + Morton; neck procedure (rulings 2,3)",
+   "still_observation": null,
+   "cleared_candidates_examined": [
+    "NAS hybrid_v01 alternative takes: none (t01 only)",
+    "NAS archive_v01_pass1: empty"
+   ],
+   "original_model": "Veo 3.1 - Lite",
+   "original_credits": 5,
+   "disposition": "MISSING_PIXELS",
+   "reason": "Defect is in the plate's own pixels across the used window of the only existing take; no cleared moving plate fits; no stock/archive route approved.",
+   "request": {
+    "start_frame": "NEW text-free start still to the J5684/J5667 v02 spec (current start frame shares the defect); reference per j5684_ruling and J5667 v02 CHARACTER_CONTINUITY.md/SOURCE_VERIFICATION.json",
+    "duration_format": "8.000 s, 1280x720, 24 fps (192 native frames >= 163 needed for 6.78 s window); used window stays [0,6.78]",
+    "route": "Flow, same model as original: Veo 3.1 - Lite",
+    "takes": 1,
+    "last_known_price_credits": 5,
+    "price_evidence_needed": "Flow displayed per-clip price for this model on the day + Ultra balance and pending-charge readback before and after",
+    "acceptance": [
+     "no generated writing/pseudo-text",
+     "no smoke/visible vapour (clear-air constraint)",
+     "character/apparatus per ruling",
+     "continuous native frames across full window, no morph/cut",
+     "house 3D look; Explorer canonical where present"
+    ],
+    "producer": "claudecode (Flow runner), independent review J5669 codex"
+   }
+  },
+  {
+   "row_id": "P3:08b",
+   "source_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P3_08b_t01.mp4",
+   "source_sha256": "266c67e073d69c3bfb35e4d108d3dccb99c5c438304cf62d5bb5449cbc6f0c19",
+   "sha_matches_scope": true,
+   "native_frames": 190,
+   "fps": "24/1",
+   "size": "1280x720",
+   "used_window_s": [
+    0.0,
+    7.64
+   ],
+   "timeline_s": [
+    250.86,
+    258.5
+   ],
+   "scope_finding": "Foreground clinicians wear modern-looking tubing stethoscopes and white coats; patient changes to horizontal bed. Replace period scene consistent with preceding operating chair and costumes.",
+   "scope_corrections": [
+    "Match the facts-lane character sheet and adjacent accepted identity, age, costume and patient position. Do not select a new face arbitrarily or treat adjacent unaccepted rows as approved anchors.",
+    "Compare exact apparatus and action to the approved source override or sourced facts-lane reference; use a cleared matching plate only. Unresolved equipment remains unaccepted.",
+    "Remove the modern-looking stethoscopes/white-coat setting by choosing an accurate period plate; maintain the preceding patient position."
+   ],
+   "facts": [
+    {
+     "topic": "character identity, age, costume and adjacent-shot continuity",
+     "status": "FLAG"
+    },
+    {
+     "topic": "apparatus geometry, date and operator/action",
+     "status": "RESOLVED"
+    }
+   ],
+   "j5684_ruling": "Abbott + Morton; upright chair, period equipment (rulings 2,3)",
+   "still_observation": null,
+   "cleared_candidates_examined": [
+    "NAS hybrid_v01 alternative takes: none (t01 only)",
+    "NAS archive_v01_pass1: empty"
+   ],
+   "original_model": "Veo 3.1 - Lite",
+   "original_credits": 5,
+   "disposition": "MISSING_PIXELS",
+   "reason": "Defect is in the plate's own pixels across the used window of the only existing take; no cleared moving plate fits; no stock/archive route approved.",
+   "request": {
+    "start_frame": "NEW text-free start still to the J5684/J5667 v02 spec (current start frame shares the defect); reference per j5684_ruling and J5667 v02 CHARACTER_CONTINUITY.md/SOURCE_VERIFICATION.json",
+    "duration_format": "8.000 s, 1280x720, 24 fps (192 native frames >= 184 needed for 7.64 s window); used window stays [0,7.64]",
+    "route": "Flow, same model as original: Veo 3.1 - Lite",
+    "takes": 1,
+    "last_known_price_credits": 5,
+    "price_evidence_needed": "Flow displayed per-clip price for this model on the day + Ultra balance and pending-charge readback before and after",
+    "acceptance": [
+     "no generated writing/pseudo-text",
+     "no smoke/visible vapour (clear-air constraint)",
+     "character/apparatus per ruling",
+     "continuous native frames across full window, no morph/cut",
+     "house 3D look; Explorer canonical where present"
+    ],
+    "producer": "claudecode (Flow runner), independent review J5669 codex"
+   }
+  },
+  {
+   "row_id": "P3:10a",
+   "source_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P3_10a_t01.mp4",
+   "source_sha256": "658d98245249322012954fffee210be0f62d8c65e15c70cbbee5011ab5f1ab64",
+   "sha_matches_scope": true,
+   "native_frames": 190,
+   "fps": "24/1",
+   "size": "1280x720",
+   "used_window_s": [
+    0.0,
+    7.91
+   ],
+   "timeline_s": [
+    263.97,
+    271.88
+   ],
+   "scope_finding": "Foreground medical journals contain generated pseudo-writing in full-resolution midpoint. Keep journals blank and add any necessary sourced text in edit.",
+   "scope_corrections": [
+    "Use an existing cleared, moving, text-free plate supporting the same locked line and composition/action. Preserve blank documents/unlabelled bottles; factual wording only through J5662 edit cues. Do not mask, blur, paint over or generate a repair under this scope."
+   ],
+   "facts": [],
+   "j5684_ruling": null,
+   "still_observation": null,
+   "cleared_candidates_examined": [
+    "NAS hybrid_v01 alternative takes: none (t01 only)",
+    "NAS archive_v01_pass1: empty"
+   ],
+   "original_model": "Veo 3.1 - Lite",
+   "original_credits": 5,
+   "disposition": "MISSING_PIXELS",
+   "reason": "Defect is in the plate's own pixels across the used window of the only existing take; no cleared moving plate fits; no stock/archive route approved.",
+   "request": {
+    "start_frame": "NEW text-free start still to the J5684/J5667 v02 spec (current start frame shares the defect); reference per j5684_ruling and J5667 v02 CHARACTER_CONTINUITY.md/SOURCE_VERIFICATION.json",
+    "duration_format": "8.000 s, 1280x720, 24 fps (192 native frames >= 190 needed for 7.91 s window); used window stays [0,7.91]",
+    "route": "Flow, same model as original: Veo 3.1 - Lite",
+    "takes": 1,
+    "last_known_price_credits": 5,
+    "price_evidence_needed": "Flow displayed per-clip price for this model on the day + Ultra balance and pending-charge readback before and after",
+    "acceptance": [
+     "no generated writing/pseudo-text",
+     "no smoke/visible vapour (clear-air constraint)",
+     "character/apparatus per ruling",
+     "continuous native frames across full window, no morph/cut",
+     "house 3D look; Explorer canonical where present"
+    ],
+    "producer": "claudecode (Flow runner), independent review J5669 codex"
+   }
+  },
+  {
+   "row_id": "P4:02b",
+   "source_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P4_02b_t01.mp4",
+   "source_sha256": "57a8d93200ff81fd1005dfa06abe03a1e351272c0474b1b2328824e2c7adb69e",
+   "sha_matches_scope": true,
+   "native_frames": 192,
+   "fps": "24/1",
+   "size": "1280x720",
+   "used_window_s": [
+    0.0,
+    4.5
+   ],
+   "timeline_s": [
+    281.36,
+    285.86
+   ],
+   "scope_finding": "Generated cursive pseudo-writing fills foreground deed. Replace with blank sealed parchment; overlay sourced text only in edit.",
+   "scope_corrections": [
+    "Use an existing cleared, moving, text-free plate supporting the same locked line and composition/action. Preserve blank documents/unlabelled bottles; factual wording only through J5662 edit cues. Do not mask, blur, paint over or generate a repair under this scope."
+   ],
+   "facts": [],
+   "j5684_ruling": null,
+   "still_observation": null,
+   "cleared_candidates_examined": [
+    "NAS hybrid_v01 alternative takes: none (t01 only)",
+    "NAS archive_v01_pass1: empty"
+   ],
+   "original_model": "Omni 1.2 Flash",
+   "original_credits": 24,
+   "disposition": "MISSING_PIXELS",
+   "reason": "Defect is in the plate's own pixels across the used window of the only existing take; no cleared moving plate fits; no stock/archive route approved.",
+   "request": {
+    "start_frame": "NEW text-free start still to the J5684/J5667 v02 spec (current start frame shares the defect); reference per j5684_ruling and J5667 v02 CHARACTER_CONTINUITY.md/SOURCE_VERIFICATION.json",
+    "duration_format": "8.000 s, 1280x720, 24 fps (192 native frames >= 108 needed for 4.50 s window); used window stays [0,4.5]",
+    "route": "Flow, same model as original: Omni 1.2 Flash",
+    "takes": 1,
+    "last_known_price_credits": 24,
+    "price_evidence_needed": "Flow displayed per-clip price for this model on the day + Ultra balance and pending-charge readback before and after",
+    "acceptance": [
+     "no generated writing/pseudo-text",
+     "no smoke/visible vapour (clear-air constraint)",
+     "character/apparatus per ruling",
+     "continuous native frames across full window, no morph/cut",
+     "house 3D look; Explorer canonical where present"
+    ],
+    "producer": "claudecode (Flow runner), independent review J5669 codex"
+   }
+  },
+  {
+   "row_id": "P4:03b",
+   "source_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P4_03b_t01.mp4",
+   "source_sha256": "3e741aa887394b53a08f2d28d41e290cd6d3602a164e97118fc7a2cf53c561ca",
+   "sha_matches_scope": true,
+   "native_frames": 192,
+   "fps": "24/1",
+   "size": "1280x720",
+   "used_window_s": [
+    0.0,
+    6.92
+   ],
+   "timeline_s": [
+    290.58,
+    297.5
+   ],
+   "scope_finding": "Doctors waft bottle and exchange smiles, period clothes and clear glass. Visible smoke-like curls need scientific/visual ruling: do not imply ether itself is smoke. No text seen.",
+   "scope_corrections": [
+    "Facts lane decides what the scene can honestly show. A provisional KEEP does not clear visible curls; preserve or replace only after that reference decision, without suppressing the issue with a label."
+   ],
+   "facts": [
+    {
+     "topic": "vapour visibility and whether depiction falsely represents smoke",
+     "status": "RESOLVED"
+    }
+   ],
+   "j5684_ruling": null,
+   "still_observation": null,
+   "cleared_candidates_examined": [
+    "NAS hybrid_v01 alternative takes: none (t01 only)",
+    "NAS archive_v01_pass1: empty"
+   ],
+   "original_model": "Omni 1.2 Flash",
+   "original_credits": 24,
+   "disposition": "MISSING_PIXELS",
+   "reason": "Defect is in the plate's own pixels across the used window of the only existing take; no cleared moving plate fits; no stock/archive route approved.",
+   "request": {
+    "start_frame": "NEW text-free start still to the J5684/J5667 v02 spec (current start frame shares the defect); reference per j5684_ruling and J5667 v02 CHARACTER_CONTINUITY.md/SOURCE_VERIFICATION.json",
+    "duration_format": "8.000 s, 1280x720, 24 fps (192 native frames >= 167 needed for 6.92 s window); used window stays [0,6.92]",
+    "route": "Flow, same model as original: Omni 1.2 Flash",
+    "takes": 1,
+    "last_known_price_credits": 24,
+    "price_evidence_needed": "Flow displayed per-clip price for this model on the day + Ultra balance and pending-charge readback before and after",
+    "acceptance": [
+     "no generated writing/pseudo-text",
+     "no smoke/visible vapour (clear-air constraint)",
+     "character/apparatus per ruling",
+     "continuous native frames across full window, no morph/cut",
+     "house 3D look; Explorer canonical where present"
+    ],
+    "producer": "claudecode (Flow runner), independent review J5669 codex"
+   }
+  },
+  {
+   "row_id": "P4:04a",
+   "source_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P4_04a_t01.mp4",
+   "source_sha256": "e2ea0a623349e37e5cf546c7ec85ea67c732f2e5eb1affd163dc6cfaab6ee76b",
+   "sha_matches_scope": true,
+   "native_frames": 190,
+   "fps": "24/1",
+   "size": "1280x720",
+   "used_window_s": [
+    0.0,
+    7.3
+   ],
+   "timeline_s": [
+    297.5,
+    304.8
+   ],
+   "scope_finding": "Generated cursive writing visible on desk papers under spectacles and writing hand. Replace blank papers with edit-added sourced writing if needed.",
+   "scope_corrections": [
+    "Use an existing cleared, moving, text-free plate supporting the same locked line and composition/action. Preserve blank documents/unlabelled bottles; factual wording only through J5662 edit cues. Do not mask, blur, paint over or generate a repair under this scope."
+   ],
+   "facts": [],
+   "j5684_ruling": null,
+   "still_observation": null,
+   "cleared_candidates_examined": [
+    "NAS hybrid_v01 alternative takes: none (t01 only)",
+    "NAS archive_v01_pass1: empty"
+   ],
+   "original_model": "Veo 3.1 - Lite",
+   "original_credits": 5,
+   "disposition": "MISSING_PIXELS",
+   "reason": "Defect is in the plate's own pixels across the used window of the only existing take; no cleared moving plate fits; no stock/archive route approved.",
+   "request": {
+    "start_frame": "NEW text-free start still to the J5684/J5667 v02 spec (current start frame shares the defect); reference per j5684_ruling and J5667 v02 CHARACTER_CONTINUITY.md/SOURCE_VERIFICATION.json",
+    "duration_format": "8.000 s, 1280x720, 24 fps (192 native frames >= 176 needed for 7.30 s window); used window stays [0,7.3]",
+    "route": "Flow, same model as original: Veo 3.1 - Lite",
+    "takes": 1,
+    "last_known_price_credits": 5,
+    "price_evidence_needed": "Flow displayed per-clip price for this model on the day + Ultra balance and pending-charge readback before and after",
+    "acceptance": [
+     "no generated writing/pseudo-text",
+     "no smoke/visible vapour (clear-air constraint)",
+     "character/apparatus per ruling",
+     "continuous native frames across full window, no morph/cut",
+     "house 3D look; Explorer canonical where present"
+    ],
+    "producer": "claudecode (Flow runner), independent review J5669 codex"
+   }
+  },
+  {
+   "row_id": "P4:04b",
+   "source_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P4_04b_t01.mp4",
+   "source_sha256": "8249e92394513fe22894325d63abbd24a996c64b3b2bb753b63effa6ad91358d",
+   "sha_matches_scope": true,
+   "native_frames": 190,
+   "fps": "24/1",
+   "size": "1280x720",
+   "used_window_s": [
+    0.0,
+    4.4
+   ],
+   "timeline_s": [
+    304.8,
+    309.2
+   ],
+   "scope_finding": "Generated pseudo-writing on close-up letter and bottle labels; modern-looking binaural stethoscope behind inkstand also needs removal for 1846 scene.",
+   "scope_corrections": [
+    "Use an existing cleared, moving, text-free plate supporting the same locked line and composition/action. Preserve blank documents/unlabelled bottles; factual wording only through J5662 edit cues. Do not mask, blur, paint over or generate a repair under this scope.",
+    "Compare exact apparatus and action to the approved source override or sourced facts-lane reference; use a cleared matching plate only. Unresolved equipment remains unaccepted."
+   ],
+   "facts": [
+    {
+     "topic": "apparatus geometry, date and operator/action",
+     "status": "RESOLVED"
+    }
+   ],
+   "j5684_ruling": null,
+   "still_observation": null,
+   "cleared_candidates_examined": [
+    "NAS hybrid_v01 alternative takes: none (t01 only)",
+    "NAS archive_v01_pass1: empty"
+   ],
+   "original_model": "Veo 3.1 - Lite",
+   "original_credits": 5,
+   "disposition": "MISSING_PIXELS",
+   "reason": "Defect is in the plate's own pixels across the used window of the only existing take; no cleared moving plate fits; no stock/archive route approved.",
+   "request": {
+    "start_frame": "NEW text-free start still to the J5684/J5667 v02 spec (current start frame shares the defect); reference per j5684_ruling and J5667 v02 CHARACTER_CONTINUITY.md/SOURCE_VERIFICATION.json",
+    "duration_format": "8.000 s, 1280x720, 24 fps (192 native frames >= 106 needed for 4.40 s window); used window stays [0,4.4]",
+    "route": "Flow, same model as original: Veo 3.1 - Lite",
+    "takes": 1,
+    "last_known_price_credits": 5,
+    "price_evidence_needed": "Flow displayed per-clip price for this model on the day + Ultra balance and pending-charge readback before and after",
+    "acceptance": [
+     "no generated writing/pseudo-text",
+     "no smoke/visible vapour (clear-air constraint)",
+     "character/apparatus per ruling",
+     "continuous native frames across full window, no morph/cut",
+     "house 3D look; Explorer canonical where present"
+    ],
+    "producer": "claudecode (Flow runner), independent review J5669 codex"
+   }
+  },
+  {
+   "row_id": "P4:05a",
+   "source_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P4_05a_t01.mp4",
+   "source_sha256": "300604462961774bb585c5f93318a268992d1bea7fcd75e19ac1c4aaedc8b1cd",
+   "sha_matches_scope": true,
+   "native_frames": 192,
+   "fps": "24/1",
+   "size": "1280x720",
+   "used_window_s": [
+    0.0,
+    5.0
+   ],
+   "timeline_s": [
+    314.5,
+    319.5
+   ],
+   "scope_finding": "Confirms prior discontinuity finding: different camera composition appears between 3.0 and 3.5 s. Generated document writing also visible throughout. Require continuous clean shot and blank pages.",
+   "scope_corrections": [
+    "Use an existing cleared, moving, text-free plate supporting the same locked line and composition/action. Preserve blank documents/unlabelled bottles; factual wording only through J5662 edit cues. Do not mask, blur, paint over or generate a repair under this scope.",
+    "Select a continuous clean used window with complete native-frame coverage; existing discontinuity is rejected. Preserve full row length and J2659 boundaries."
+   ],
+   "facts": [],
+   "j5684_ruling": null,
+   "still_observation": null,
+   "cleared_candidates_examined": [
+    "NAS hybrid_v01 alternative takes: none (t01 only)",
+    "NAS archive_v01_pass1: empty"
+   ],
+   "original_model": "Omni 1.2 Flash",
+   "original_credits": 24,
+   "disposition": "MISSING_PIXELS",
+   "reason": "Defect is in the plate's own pixels across the used window of the only existing take; no cleared moving plate fits; no stock/archive route approved.",
+   "request": {
+    "start_frame": "NEW text-free start still to the J5684/J5667 v02 spec (current start frame shares the defect); reference per j5684_ruling and J5667 v02 CHARACTER_CONTINUITY.md/SOURCE_VERIFICATION.json",
+    "duration_format": "8.000 s, 1280x720, 24 fps (192 native frames >= 120 needed for 5.00 s window); used window stays [0,5.0]",
+    "route": "Flow, same model as original: Omni 1.2 Flash",
+    "takes": 1,
+    "last_known_price_credits": 24,
+    "price_evidence_needed": "Flow displayed per-clip price for this model on the day + Ultra balance and pending-charge readback before and after",
+    "acceptance": [
+     "no generated writing/pseudo-text",
+     "no smoke/visible vapour (clear-air constraint)",
+     "character/apparatus per ruling",
+     "continuous native frames across full window, no morph/cut",
+     "house 3D look; Explorer canonical where present"
+    ],
+    "producer": "claudecode (Flow runner), independent review J5669 codex"
+   }
+  },
+  {
+   "row_id": "P4:05b",
+   "source_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P4_05b_t01.mp4",
+   "source_sha256": "3cf3bf2801e431d3145238564507b6cbe8373025f75fabd5b5e0692c7d5417de",
+   "sha_matches_scope": true,
+   "native_frames": 192,
+   "fps": "24/1",
+   "size": "1280x720",
+   "used_window_s": [
+    0.0,
+    7.44
+   ],
+   "timeline_s": [
+    319.5,
+    326.94
+   ],
+   "scope_finding": "Jackson points at notebook full of generated pseudo-writing. Spectacles, bottle and mineral-lined room otherwise fit; remake unlettered notebook.",
+   "scope_corrections": [
+    "Use an existing cleared, moving, text-free plate supporting the same locked line and composition/action. Preserve blank documents/unlabelled bottles; factual wording only through J5662 edit cues. Do not mask, blur, paint over or generate a repair under this scope."
+   ],
+   "facts": [],
+   "j5684_ruling": null,
+   "still_observation": null,
+   "cleared_candidates_examined": [
+    "NAS hybrid_v01 alternative takes: none (t01 only)",
+    "NAS archive_v01_pass1: empty"
+   ],
+   "original_model": "Omni 1.2 Flash",
+   "original_credits": 24,
+   "disposition": "MISSING_PIXELS",
+   "reason": "Defect is in the plate's own pixels across the used window of the only existing take; no cleared moving plate fits; no stock/archive route approved.",
+   "request": {
+    "start_frame": "NEW text-free start still to the J5684/J5667 v02 spec (current start frame shares the defect); reference per j5684_ruling and J5667 v02 CHARACTER_CONTINUITY.md/SOURCE_VERIFICATION.json",
+    "duration_format": "8.000 s, 1280x720, 24 fps (192 native frames >= 179 needed for 7.44 s window); used window stays [0,7.44]",
+    "route": "Flow, same model as original: Omni 1.2 Flash",
+    "takes": 1,
+    "last_known_price_credits": 24,
+    "price_evidence_needed": "Flow displayed per-clip price for this model on the day + Ultra balance and pending-charge readback before and after",
+    "acceptance": [
+     "no generated writing/pseudo-text",
+     "no smoke/visible vapour (clear-air constraint)",
+     "character/apparatus per ruling",
+     "continuous native frames across full window, no morph/cut",
+     "house 3D look; Explorer canonical where present"
+    ],
+    "producer": "claudecode (Flow runner), independent review J5669 codex"
+   }
+  },
+  {
+   "row_id": "P4:07a",
+   "source_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P4_07a_t01.mp4",
+   "source_sha256": "7a2fbcd49eb5877665b3178cfa386edc5cd27a984cfe89753f33bf5872b51b51",
+   "sha_matches_scope": true,
+   "native_frames": 190,
+   "fps": "24/1",
+   "size": "1280x720",
+   "used_window_s": [
+    0.0,
+    5.35
+   ],
+   "timeline_s": [
+    333.9,
+    339.25
+   ],
+   "scope_finding": "Stacked newspapers carry generated headings/pseudo-writing, especially through magnifier at right; modern-looking stethoscope at left. Replace with period props and blank documents or sourced edit composites.",
+   "scope_corrections": [
+    "Use an existing cleared, moving, text-free plate supporting the same locked line and composition/action. Preserve blank documents/unlabelled bottles; factual wording only through J5662 edit cues. Do not mask, blur, paint over or generate a repair under this scope.",
+    "Compare exact apparatus and action to the approved source override or sourced facts-lane reference; use a cleared matching plate only. Unresolved equipment remains unaccepted."
+   ],
+   "facts": [
+    {
+     "topic": "apparatus geometry, date and operator/action",
+     "status": "RESOLVED"
+    }
+   ],
+   "j5684_ruling": null,
+   "still_observation": null,
+   "cleared_candidates_examined": [
+    "NAS hybrid_v01 alternative takes: none (t01 only)",
+    "NAS archive_v01_pass1: empty"
+   ],
+   "original_model": "Veo 3.1 - Lite",
+   "original_credits": 5,
+   "disposition": "MISSING_PIXELS",
+   "reason": "Defect is in the plate's own pixels across the used window of the only existing take; no cleared moving plate fits; no stock/archive route approved.",
+   "request": {
+    "start_frame": "NEW text-free start still to the J5684/J5667 v02 spec (current start frame shares the defect); reference per j5684_ruling and J5667 v02 CHARACTER_CONTINUITY.md/SOURCE_VERIFICATION.json",
+    "duration_format": "8.000 s, 1280x720, 24 fps (192 native frames >= 129 needed for 5.35 s window); used window stays [0,5.35]",
+    "route": "Flow, same model as original: Veo 3.1 - Lite",
+    "takes": 1,
+    "last_known_price_credits": 5,
+    "price_evidence_needed": "Flow displayed per-clip price for this model on the day + Ultra balance and pending-charge readback before and after",
+    "acceptance": [
+     "no generated writing/pseudo-text",
+     "no smoke/visible vapour (clear-air constraint)",
+     "character/apparatus per ruling",
+     "continuous native frames across full window, no morph/cut",
+     "house 3D look; Explorer canonical where present"
+    ],
+    "producer": "claudecode (Flow runner), independent review J5669 codex"
+   }
+  },
+  {
+   "row_id": "P4:07b",
+   "source_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P4_07b_t01.mp4",
+   "source_sha256": "313ce59b40d43100e4875f80670e00d2a6886f752eaebc8cb14872eeb2a2811c",
+   "sha_matches_scope": true,
+   "native_frames": 190,
+   "fps": "24/1",
+   "size": "1280x720",
+   "used_window_s": [
+    0.0,
+    3.19
+   ],
+   "timeline_s": [
+    339.25,
+    342.44
+   ],
+   "scope_finding": "Generated cursive pseudo-writing/signatures dominate legal bills foreground. Gavel and purse fit dispute metaphor, but text must be sourced and added in edit.",
+   "scope_corrections": [
+    "Use an existing cleared, moving, text-free plate supporting the same locked line and composition/action. Preserve blank documents/unlabelled bottles; factual wording only through J5662 edit cues. Do not mask, blur, paint over or generate a repair under this scope."
+   ],
+   "facts": [],
+   "j5684_ruling": null,
+   "still_observation": null,
+   "cleared_candidates_examined": [
+    "NAS hybrid_v01 alternative takes: none (t01 only)",
+    "NAS archive_v01_pass1: empty"
+   ],
+   "original_model": "Veo 3.1 - Lite",
+   "original_credits": 5,
+   "disposition": "MISSING_PIXELS",
+   "reason": "Defect is in the plate's own pixels across the used window of the only existing take; no cleared moving plate fits; no stock/archive route approved.",
+   "request": {
+    "start_frame": "NEW text-free start still to the J5684/J5667 v02 spec (current start frame shares the defect); reference per j5684_ruling and J5667 v02 CHARACTER_CONTINUITY.md/SOURCE_VERIFICATION.json",
+    "duration_format": "8.000 s, 1280x720, 24 fps (192 native frames >= 77 needed for 3.19 s window); used window stays [0,3.19]",
+    "route": "Flow, same model as original: Veo 3.1 - Lite",
+    "takes": 1,
+    "last_known_price_credits": 5,
+    "price_evidence_needed": "Flow displayed per-clip price for this model on the day + Ultra balance and pending-charge readback before and after",
+    "acceptance": [
+     "no generated writing/pseudo-text",
+     "no smoke/visible vapour (clear-air constraint)",
+     "character/apparatus per ruling",
+     "continuous native frames across full window, no morph/cut",
+     "house 3D look; Explorer canonical where present"
+    ],
+    "producer": "claudecode (Flow runner), independent review J5669 codex"
+   }
+  },
+  {
+   "row_id": "P4:08a",
+   "source_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P4_08a_t01.mp4",
+   "source_sha256": "50d6f820a5d5360871ff38a3d9ae40f8cb916216bc9aefb15184dc5d3f0b2df9",
+   "sha_matches_scope": true,
+   "native_frames": 190,
+   "fps": "24/1",
+   "size": "1280x720",
+   "used_window_s": [
+    0.0,
+    7.06
+   ],
+   "timeline_s": [
+    342.44,
+    349.5
+   ],
+   "scope_finding": "Park composition is clean but distant monument is a narrow column topped by one standing figure. Compare against cleared Ether Monument photograph before acceptance; prompt erroneously calls scene mid-1840s despite archive row identifying 1868. Approved P4:08b photograph inspected: actual top has two figures; generated solitary standing statue fails reference match.",
+   "scope_corrections": [
+    "Use approved Ether Monument DSC04197 CC0 as the reference, not a substitute animated still; resolve date and actual relief against sources. No invented carving as evidence of the narration."
+   ],
+   "facts": [
+    {
+     "topic": "Ether Monument date, two-figure sculpture and actual relief",
+     "status": "RESOLVED"
+    }
+   ],
+   "j5684_ruling": null,
+   "still_observation": null,
+   "cleared_candidates_examined": [
+    "NAS hybrid_v01 alternative takes: none (t01 only)",
+    "NAS archive_v01_pass1: empty"
+   ],
+   "original_model": "Veo 3.1 - Lite",
+   "original_credits": 5,
+   "disposition": "MISSING_PIXELS",
+   "reason": "Defect is in the plate's own pixels across the used window of the only existing take; no cleared moving plate fits; no stock/archive route approved.",
+   "request": {
+    "start_frame": "NEW text-free start still to the J5684/J5667 v02 spec (current start frame shares the defect); reference per j5684_ruling and J5667 v02 CHARACTER_CONTINUITY.md/SOURCE_VERIFICATION.json",
+    "duration_format": "8.000 s, 1280x720, 24 fps (192 native frames >= 170 needed for 7.06 s window); used window stays [0,7.06]",
+    "route": "Flow, same model as original: Veo 3.1 - Lite",
+    "takes": 1,
+    "last_known_price_credits": 5,
+    "price_evidence_needed": "Flow displayed per-clip price for this model on the day + Ultra balance and pending-charge readback before and after",
+    "acceptance": [
+     "no generated writing/pseudo-text",
+     "no smoke/visible vapour (clear-air constraint)",
+     "character/apparatus per ruling",
+     "continuous native frames across full window, no morph/cut",
+     "house 3D look; Explorer canonical where present"
+    ],
+    "producer": "claudecode (Flow runner), independent review J5669 codex"
+   }
+  },
+  {
+   "row_id": "P4:09a",
+   "source_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P4_09a_t01.mp4",
+   "source_sha256": "af080af183d45252fa54b1fad05e3269c0b4bb0087bcab2b299c83d3f5661e40",
+   "sha_matches_scope": true,
+   "native_frames": 190,
+   "fps": "24/1",
+   "size": "1280x720",
+   "used_window_s": [
+    0.0,
+    5.4
+   ],
+   "timeline_s": [
+    354.8,
+    360.2
+   ],
+   "scope_finding": "Relief is clean and text-free, but generated carved monument must match actual Ether Monument, not invented proof for no-names claim. Compare approved archive image.",
+   "scope_corrections": [
+    "Use approved Ether Monument DSC04197 CC0 as the reference, not a substitute animated still; resolve date and actual relief against sources. No invented carving as evidence of the narration."
+   ],
+   "facts": [
+    {
+     "topic": "Ether Monument date, two-figure sculpture and actual relief",
+     "status": "RESOLVED"
+    }
+   ],
+   "j5684_ruling": null,
+   "still_observation": null,
+   "cleared_candidates_examined": [
+    "NAS hybrid_v01 alternative takes: none (t01 only)",
+    "NAS archive_v01_pass1: empty"
+   ],
+   "original_model": "Veo 3.1 - Lite",
+   "original_credits": 5,
+   "disposition": "MISSING_PIXELS",
+   "reason": "Defect is in the plate's own pixels across the used window of the only existing take; no cleared moving plate fits; no stock/archive route approved.",
+   "request": {
+    "start_frame": "NEW text-free start still to the J5684/J5667 v02 spec (current start frame shares the defect); reference per j5684_ruling and J5667 v02 CHARACTER_CONTINUITY.md/SOURCE_VERIFICATION.json",
+    "duration_format": "8.000 s, 1280x720, 24 fps (192 native frames >= 130 needed for 5.40 s window); used window stays [0,5.4]",
+    "route": "Flow, same model as original: Veo 3.1 - Lite",
+    "takes": 1,
+    "last_known_price_credits": 5,
+    "price_evidence_needed": "Flow displayed per-clip price for this model on the day + Ultra balance and pending-charge readback before and after",
+    "acceptance": [
+     "no generated writing/pseudo-text",
+     "no smoke/visible vapour (clear-air constraint)",
+     "character/apparatus per ruling",
+     "continuous native frames across full window, no morph/cut",
+     "house 3D look; Explorer canonical where present"
+    ],
+    "producer": "claudecode (Flow runner), independent review J5669 codex"
+   }
+  },
+  {
+   "row_id": "P4:09b",
+   "source_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P4_09b_t01.mp4",
+   "source_sha256": "b93fc94e4635526f87d49945e1c715c047153b50b20d6325fd5431356c21171b",
+   "sha_matches_scope": true,
+   "native_frames": 192,
+   "fps": "24/1",
+   "size": "1280x720",
+   "used_window_s": [
+    0.0,
+    6.06
+   ],
+   "timeline_s": [
+    360.2,
+    366.26
+   ],
+   "scope_finding": "Period theatre and surgeons coherent, but ornate vessel has central neck, valve and circulating tubes; compare approved Squire-type inhaler reference before acceptance. Visible smoke-like emission also needs ruling.",
+   "scope_corrections": [
+    "Compare exact apparatus and action to the approved source override or sourced facts-lane reference; use a cleared matching plate only. Unresolved equipment remains unaccepted.",
+    "Facts lane decides what the scene can honestly show. A provisional KEEP does not clear visible curls; preserve or replace only after that reference decision, without suppressing the issue with a label."
+   ],
+   "facts": [
+    {
+     "topic": "apparatus geometry, date and operator/action",
+     "status": "RESOLVED"
+    },
+    {
+     "topic": "vapour visibility and whether depiction falsely represents smoke",
+     "status": "RESOLVED"
+    }
+   ],
+   "j5684_ruling": null,
+   "still_observation": null,
+   "cleared_candidates_examined": [
+    "NAS hybrid_v01 alternative takes: none (t01 only)",
+    "NAS archive_v01_pass1: empty"
+   ],
+   "original_model": "Omni 1.2 Flash",
+   "original_credits": 24,
+   "disposition": "MISSING_PIXELS",
+   "reason": "Defect is in the plate's own pixels across the used window of the only existing take; no cleared moving plate fits; no stock/archive route approved.",
+   "request": {
+    "start_frame": "NEW text-free start still to the J5684/J5667 v02 spec (current start frame shares the defect); reference per j5684_ruling and J5667 v02 CHARACTER_CONTINUITY.md/SOURCE_VERIFICATION.json",
+    "duration_format": "8.000 s, 1280x720, 24 fps (192 native frames >= 146 needed for 6.06 s window); used window stays [0,6.06]",
+    "route": "Flow, same model as original: Omni 1.2 Flash",
+    "takes": 1,
+    "last_known_price_credits": 24,
+    "price_evidence_needed": "Flow displayed per-clip price for this model on the day + Ultra balance and pending-charge readback before and after",
+    "acceptance": [
+     "no generated writing/pseudo-text",
+     "no smoke/visible vapour (clear-air constraint)",
+     "character/apparatus per ruling",
+     "continuous native frames across full window, no morph/cut",
+     "house 3D look; Explorer canonical where present"
+    ],
+    "producer": "claudecode (Flow runner), independent review J5669 codex"
+   }
+  },
+  {
+   "row_id": "P5:02a",
+   "source_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P5_02a_t01.mp4",
+   "source_sha256": "991bb28bceef6aaadfea743b7bc184ad9828dfabfdc80a8cdaa2c052b3c047c9",
+   "sha_matches_scope": true,
+   "native_frames": 192,
+   "fps": "24/1",
+   "size": "1280x720",
+   "used_window_s": [
+    0.0,
+    3.77
+   ],
+   "timeline_s": [
+    371.03,
+    374.8
+   ],
+   "scope_finding": "Grey-haired Liston administers glass/brass apparatus; compare Squire reference and following shot.",
+   "scope_corrections": [
+    "Match the facts-lane character sheet and adjacent accepted identity, age, costume and patient position. Do not select a new face arbitrarily or treat adjacent unaccepted rows as approved anchors.",
+    "Compare exact apparatus and action to the approved source override or sourced facts-lane reference; use a cleared matching plate only. Unresolved equipment remains unaccepted."
+   ],
+   "facts": [
+    {
+     "topic": "character identity, age, costume and adjacent-shot continuity",
+     "status": "RESOLVED"
+    },
+    {
+     "topic": "apparatus geometry, date and operator/action",
+     "status": "RESOLVED"
+    }
+   ],
+   "j5684_ruling": "Liston portrait spec + Squire inhaler L0057829",
+   "still_observation": null,
+   "cleared_candidates_examined": [
+    "NAS hybrid_v01 alternative takes: none (t01 only)",
+    "NAS archive_v01_pass1: empty"
+   ],
+   "original_model": "Omni 1.2 Flash",
+   "original_credits": 24,
+   "disposition": "MISSING_PIXELS",
+   "reason": "Defect is in the plate's own pixels across the used window of the only existing take; no cleared moving plate fits; no stock/archive route approved.",
+   "request": {
+    "start_frame": "NEW text-free start still to the J5684/J5667 v02 spec (current start frame shares the defect); reference per j5684_ruling and J5667 v02 CHARACTER_CONTINUITY.md/SOURCE_VERIFICATION.json",
+    "duration_format": "8.000 s, 1280x720, 24 fps (192 native frames >= 91 needed for 3.77 s window); used window stays [0,3.77]",
+    "route": "Flow, same model as original: Omni 1.2 Flash",
+    "takes": 1,
+    "last_known_price_credits": 24,
+    "price_evidence_needed": "Flow displayed per-clip price for this model on the day + Ultra balance and pending-charge readback before and after",
+    "acceptance": [
+     "no generated writing/pseudo-text",
+     "no smoke/visible vapour (clear-air constraint)",
+     "character/apparatus per ruling",
+     "continuous native frames across full window, no morph/cut",
+     "house 3D look; Explorer canonical where present"
+    ],
+    "producer": "claudecode (Flow runner), independent review J5669 codex"
+   }
+  },
+  {
+   "row_id": "P5:02b",
+   "source_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P5_02b_t01.mp4",
+   "source_sha256": "380459aa0c55c801363627d38e45703e178c66bc9f1a05f39d980f477e58f32a",
+   "sha_matches_scope": true,
+   "native_frames": 190,
+   "fps": "24/1",
+   "size": "1280x720",
+   "used_window_s": [
+    0.0,
+    5.04
+   ],
+   "timeline_s": [
+    374.8,
+    379.84
+   ],
+   "scope_finding": "Liston hair/sideburns and apparatus change from 02a; pseudo-writing on bottles at left.",
+   "scope_corrections": [
+    "Use an existing cleared, moving, text-free plate supporting the same locked line and composition/action. Preserve blank documents/unlabelled bottles; factual wording only through J5662 edit cues. Do not mask, blur, paint over or generate a repair under this scope.",
+    "Match the facts-lane character sheet and adjacent accepted identity, age, costume and patient position. Do not select a new face arbitrarily or treat adjacent unaccepted rows as approved anchors.",
+    "Compare exact apparatus and action to the approved source override or sourced facts-lane reference; use a cleared matching plate only. Unresolved equipment remains unaccepted."
+   ],
+   "facts": [
+    {
+     "topic": "character identity, age, costume and adjacent-shot continuity",
+     "status": "RESOLVED"
+    },
+    {
+     "topic": "apparatus geometry, date and operator/action",
+     "status": "RESOLVED"
+    }
+   ],
+   "j5684_ruling": "Liston spec + Squire inhaler",
+   "still_observation": null,
+   "cleared_candidates_examined": [
+    "NAS hybrid_v01 alternative takes: none (t01 only)",
+    "NAS archive_v01_pass1: empty"
+   ],
+   "original_model": "Veo 3.1 - Lite",
+   "original_credits": 5,
+   "disposition": "MISSING_PIXELS",
+   "reason": "Defect is in the plate's own pixels across the used window of the only existing take; no cleared moving plate fits; no stock/archive route approved.",
+   "request": {
+    "start_frame": "NEW text-free start still to the J5684/J5667 v02 spec (current start frame shares the defect); reference per j5684_ruling and J5667 v02 CHARACTER_CONTINUITY.md/SOURCE_VERIFICATION.json",
+    "duration_format": "8.000 s, 1280x720, 24 fps (192 native frames >= 121 needed for 5.04 s window); used window stays [0,5.04]",
+    "route": "Flow, same model as original: Veo 3.1 - Lite",
+    "takes": 1,
+    "last_known_price_credits": 5,
+    "price_evidence_needed": "Flow displayed per-clip price for this model on the day + Ultra balance and pending-charge readback before and after",
+    "acceptance": [
+     "no generated writing/pseudo-text",
+     "no smoke/visible vapour (clear-air constraint)",
+     "character/apparatus per ruling",
+     "continuous native frames across full window, no morph/cut",
+     "house 3D look; Explorer canonical where present"
+    ],
+    "producer": "claudecode (Flow runner), independent review J5669 codex"
+   }
+  },
+  {
+   "row_id": "P5:03b",
+   "source_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P5_03b_t01.mp4",
+   "source_sha256": "1c0bdf87c249e6fcf2d162ba213904dbac5674825276a847fb86ef498ef39f6a",
+   "sha_matches_scope": true,
+   "native_frames": 192,
+   "fps": "24/1",
+   "size": "1280x720",
+   "used_window_s": [
+    0.0,
+    7.4
+   ],
+   "timeline_s": [
+    387.8,
+    395.2
+   ],
+   "scope_finding": "Liston becomes younger brown-haired man versus grey-haired 02a; preserve character and apparatus continuity.",
+   "scope_corrections": [
+    "Match the facts-lane character sheet and adjacent accepted identity, age, costume and patient position. Do not select a new face arbitrarily or treat adjacent unaccepted rows as approved anchors."
+   ],
+   "facts": [
+    {
+     "topic": "character identity, age, costume and adjacent-shot continuity",
+     "status": "RESOLVED"
+    }
+   ],
+   "j5684_ruling": "Liston spec",
+   "still_observation": null,
+   "cleared_candidates_examined": [
+    "NAS hybrid_v01 alternative takes: none (t01 only)",
+    "NAS archive_v01_pass1: empty"
+   ],
+   "original_model": "Veo 3.1 - Lite",
+   "original_credits": 5,
+   "disposition": "MISSING_PIXELS",
+   "reason": "Defect is in the plate's own pixels across the used window of the only existing take; no cleared moving plate fits; no stock/archive route approved.",
+   "request": {
+    "start_frame": "NEW text-free start still to the J5684/J5667 v02 spec (current start frame shares the defect); reference per j5684_ruling and J5667 v02 CHARACTER_CONTINUITY.md/SOURCE_VERIFICATION.json",
+    "duration_format": "8.000 s, 1280x720, 24 fps (192 native frames >= 178 needed for 7.40 s window); used window stays [0,7.4]",
+    "route": "Flow, same model as original: Veo 3.1 - Lite",
+    "takes": 1,
+    "last_known_price_credits": 5,
+    "price_evidence_needed": "Flow displayed per-clip price for this model on the day + Ultra balance and pending-charge readback before and after",
+    "acceptance": [
+     "no generated writing/pseudo-text",
+     "no smoke/visible vapour (clear-air constraint)",
+     "character/apparatus per ruling",
+     "continuous native frames across full window, no morph/cut",
+     "house 3D look; Explorer canonical where present"
+    ],
+    "producer": "claudecode (Flow runner), independent review J5669 codex"
+   }
+  },
+  {
+   "row_id": "P5:04b",
+   "source_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P5_04b_t01.mp4",
+   "source_sha256": "9fadb98ab5a19d742fa87ba479178c366fc235e7a3b10cfc8e33346c4f43c906",
+   "sha_matches_scope": true,
+   "native_frames": 192,
+   "fps": "24/1",
+   "size": "1280x720",
+   "used_window_s": [
+    0.0,
+    7.54
+   ],
+   "timeline_s": [
+    401.96,
+    409.5
+   ],
+   "scope_finding": "Long-haired Simpson holds small clear bottle; no conspicuous generated text in samples. Vapour depiction needs science review.",
+   "scope_corrections": [
+    "Match the facts-lane character sheet and adjacent accepted identity, age, costume and patient position. Do not select a new face arbitrarily or treat adjacent unaccepted rows as approved anchors.",
+    "Facts lane decides what the scene can honestly show. A provisional KEEP does not clear visible curls; preserve or replace only after that reference decision, without suppressing the issue with a label."
+   ],
+   "facts": [
+    {
+     "topic": "character identity, age, costume and adjacent-shot continuity",
+     "status": "FLAG"
+    },
+    {
+     "topic": "vapour visibility and whether depiction falsely represents smoke",
+     "status": "RESOLVED"
+    }
+   ],
+   "j5684_ruling": "Simpson age 36, dark side whiskers, bare lip/chin, evening (ruling 6)",
+   "still_observation": "Frames 120/144/156/168 (5.0-7.0 s, inside used window 0-7.54): white smoke-like wisp at left; daylight not evening; no visible side whiskers.",
+   "cleared_candidates_examined": [
+    "NAS hybrid_v01 alternative takes: none (t01 only)",
+    "NAS archive_v01_pass1: empty"
+   ],
+   "original_model": "Omni 1.2 Flash",
+   "original_credits": 24,
+   "disposition": "MISSING_PIXELS",
+   "reason": "Defect is in the plate's own pixels across the used window of the only existing take; no cleared moving plate fits; no stock/archive route approved.",
+   "request": {
+    "start_frame": "NEW text-free start still to the J5684/J5667 v02 spec (current start frame shares the defect); reference per j5684_ruling and J5667 v02 CHARACTER_CONTINUITY.md/SOURCE_VERIFICATION.json",
+    "duration_format": "8.000 s, 1280x720, 24 fps (192 native frames >= 181 needed for 7.54 s window); used window stays [0,7.54]",
+    "route": "Flow, same model as original: Omni 1.2 Flash",
+    "takes": 1,
+    "last_known_price_credits": 24,
+    "price_evidence_needed": "Flow displayed per-clip price for this model on the day + Ultra balance and pending-charge readback before and after",
+    "acceptance": [
+     "no generated writing/pseudo-text",
+     "no smoke/visible vapour (clear-air constraint)",
+     "character/apparatus per ruling",
+     "continuous native frames across full window, no morph/cut",
+     "house 3D look; Explorer canonical where present"
+    ],
+    "producer": "claudecode (Flow runner), independent review J5669 codex"
+   }
+  },
+  {
+   "row_id": "P5:05a",
+   "source_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P5_05a_t01.mp4",
+   "source_sha256": "a850131ae7ced1ac2b2be39cd0d01853e300d1c0e4abf090160463f7772517c9",
+   "sha_matches_scope": true,
+   "native_frames": 192,
+   "fps": "24/1",
+   "size": "1280x720",
+   "used_window_s": [
+    0.0,
+    5.98
+   ],
+   "timeline_s": [
+    409.5,
+    415.48
+   ],
+   "scope_finding": "Simpson changes from long hair in 04b to short hair and large sideburns; three men sniff tumblers.",
+   "scope_corrections": [
+    "Match the facts-lane character sheet and adjacent accepted identity, age, costume and patient position. Do not select a new face arbitrarily or treat adjacent unaccepted rows as approved anchors."
+   ],
+   "facts": [
+    {
+     "topic": "character identity, age, costume and adjacent-shot continuity",
+     "status": "FLAG"
+    }
+   ],
+   "j5684_ruling": "Simpson spec (ruling 6)",
+   "still_observation": null,
+   "cleared_candidates_examined": [
+    "NAS hybrid_v01 alternative takes: none (t01 only)",
+    "NAS archive_v01_pass1: empty"
+   ],
+   "original_model": "Omni 1.2 Flash",
+   "original_credits": 24,
+   "disposition": "MISSING_PIXELS",
+   "reason": "Defect is in the plate's own pixels across the used window of the only existing take; no cleared moving plate fits; no stock/archive route approved.",
+   "request": {
+    "start_frame": "NEW text-free start still to the J5684/J5667 v02 spec (current start frame shares the defect); reference per j5684_ruling and J5667 v02 CHARACTER_CONTINUITY.md/SOURCE_VERIFICATION.json",
+    "duration_format": "8.000 s, 1280x720, 24 fps (192 native frames >= 144 needed for 5.98 s window); used window stays [0,5.98]",
+    "route": "Flow, same model as original: Omni 1.2 Flash",
+    "takes": 1,
+    "last_known_price_credits": 24,
+    "price_evidence_needed": "Flow displayed per-clip price for this model on the day + Ultra balance and pending-charge readback before and after",
+    "acceptance": [
+     "no generated writing/pseudo-text",
+     "no smoke/visible vapour (clear-air constraint)",
+     "character/apparatus per ruling",
+     "continuous native frames across full window, no morph/cut",
+     "house 3D look; Explorer canonical where present"
+    ],
+    "producer": "claudecode (Flow runner), independent review J5669 codex"
+   }
+  },
+  {
+   "row_id": "P5:05b",
+   "source_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P5_05b_t01.mp4",
+   "source_sha256": "ff6339b359a39c25497acc0b5004584808f570c44d7625733d99c2254de0b0da",
+   "sha_matches_scope": true,
+   "native_frames": 192,
+   "fps": "24/1",
+   "size": "1280x720",
+   "used_window_s": [
+    0.0,
+    5.02
+   ],
+   "timeline_s": [
+    415.48,
+    420.5
+   ],
+   "scope_finding": "Slumped men change faces/hair from preceding 05a; central man now older/grey. Match the same participants.",
+   "scope_corrections": [
+    "Match the facts-lane character sheet and adjacent accepted identity, age, costume and patient position. Do not select a new face arbitrarily or treat adjacent unaccepted rows as approved anchors."
+   ],
+   "facts": [
+    {
+     "topic": "character identity, age, costume and adjacent-shot continuity",
+     "status": "FLAG"
+    }
+   ],
+   "j5684_ruling": "Simpson spec (ruling 6)",
+   "still_observation": null,
+   "cleared_candidates_examined": [
+    "NAS hybrid_v01 alternative takes: none (t01 only)",
+    "NAS archive_v01_pass1: empty"
+   ],
+   "original_model": "Omni 1.2 Flash",
+   "original_credits": 24,
+   "disposition": "MISSING_PIXELS",
+   "reason": "Defect is in the plate's own pixels across the used window of the only existing take; no cleared moving plate fits; no stock/archive route approved.",
+   "request": {
+    "start_frame": "NEW text-free start still to the J5684/J5667 v02 spec (current start frame shares the defect); reference per j5684_ruling and J5667 v02 CHARACTER_CONTINUITY.md/SOURCE_VERIFICATION.json",
+    "duration_format": "8.000 s, 1280x720, 24 fps (192 native frames >= 121 needed for 5.02 s window); used window stays [0,5.02]",
+    "route": "Flow, same model as original: Omni 1.2 Flash",
+    "takes": 1,
+    "last_known_price_credits": 24,
+    "price_evidence_needed": "Flow displayed per-clip price for this model on the day + Ultra balance and pending-charge readback before and after",
+    "acceptance": [
+     "no generated writing/pseudo-text",
+     "no smoke/visible vapour (clear-air constraint)",
+     "character/apparatus per ruling",
+     "continuous native frames across full window, no morph/cut",
+     "house 3D look; Explorer canonical where present"
+    ],
+    "producer": "claudecode (Flow runner), independent review J5669 codex"
+   }
+  },
+  {
+   "row_id": "P5:07b",
+   "source_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P5_07b_t01.mp4",
+   "source_sha256": "21e98ad52bf541d6f83e6c44bfaaf555ac23596b7833fb83d889036a7a7b716d",
+   "sha_matches_scope": true,
+   "native_frames": 192,
+   "fps": "24/1",
+   "size": "1280x720",
+   "used_window_s": [
+    0.0,
+    6.54
+   ],
+   "timeline_s": [
+    437.6,
+    444.14
+   ],
+   "scope_finding": "Brass inhalers and coloured bottles need reference comparison; white curls need science review.",
+   "scope_corrections": [
+    "Compare exact apparatus and action to the approved source override or sourced facts-lane reference; use a cleared matching plate only. Unresolved equipment remains unaccepted.",
+    "Facts lane decides what the scene can honestly show. A provisional KEEP does not clear visible curls; preserve or replace only after that reference decision, without suppressing the issue with a label."
+   ],
+   "facts": [
+    {
+     "topic": "apparatus geometry, date and operator/action",
+     "status": "RESOLVED"
+    },
+    {
+     "topic": "vapour visibility and whether depiction falsely represents smoke",
+     "status": "RESOLVED"
+    }
+   ],
+   "j5684_ruling": null,
+   "still_observation": null,
+   "cleared_candidates_examined": [
+    "NAS hybrid_v01 alternative takes: none (t01 only)",
+    "NAS archive_v01_pass1: empty"
+   ],
+   "original_model": "Omni 1.2 Flash",
+   "original_credits": 24,
+   "disposition": "MISSING_PIXELS",
+   "reason": "Defect is in the plate's own pixels across the used window of the only existing take; no cleared moving plate fits; no stock/archive route approved.",
+   "request": {
+    "start_frame": "NEW text-free start still to the J5684/J5667 v02 spec (current start frame shares the defect); reference per j5684_ruling and J5667 v02 CHARACTER_CONTINUITY.md/SOURCE_VERIFICATION.json",
+    "duration_format": "8.000 s, 1280x720, 24 fps (192 native frames >= 157 needed for 6.54 s window); used window stays [0,6.54]",
+    "route": "Flow, same model as original: Omni 1.2 Flash",
+    "takes": 1,
+    "last_known_price_credits": 24,
+    "price_evidence_needed": "Flow displayed per-clip price for this model on the day + Ultra balance and pending-charge readback before and after",
+    "acceptance": [
+     "no generated writing/pseudo-text",
+     "no smoke/visible vapour (clear-air constraint)",
+     "character/apparatus per ruling",
+     "continuous native frames across full window, no morph/cut",
+     "house 3D look; Explorer canonical where present"
+    ],
+    "producer": "claudecode (Flow runner), independent review J5669 codex"
+   }
+  },
+  {
+   "row_id": "P5:09a",
+   "source_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P5_09a_t01.mp4",
+   "source_sha256": "cc13bdd2f3c82ca6573b3829b24202192afca7e70c846324c11a26c0c8c249a3",
+   "sha_matches_scope": true,
+   "native_frames": 190,
+   "fps": "24/1",
+   "size": "1280x720",
+   "used_window_s": [
+    0.0,
+    6.7
+   ],
+   "timeline_s": [
+    451.8,
+    458.5
+   ],
+   "scope_finding": "Modern flowmeters have multiple stacked float-like balls; verify equipment geometry against approved reference.",
+   "scope_corrections": [
+    "Compare exact apparatus and action to the approved source override or sourced facts-lane reference; use a cleared matching plate only. Unresolved equipment remains unaccepted."
+   ],
+   "facts": [
+    {
+     "topic": "apparatus geometry, date and operator/action",
+     "status": "RESOLVED"
+    }
+   ],
+   "j5684_ruling": "one float per Thorpe tube; J5678 retime dependency (ruling 4)",
+   "still_observation": null,
+   "cleared_candidates_examined": [
+    "NAS hybrid_v01 alternative takes: none (t01 only)",
+    "NAS archive_v01_pass1: empty"
+   ],
+   "original_model": "Veo 3.1 - Lite",
+   "original_credits": 5,
+   "disposition": "MISSING_PIXELS",
+   "reason": "Defect is in the plate's own pixels across the used window of the only existing take; no cleared moving plate fits; no stock/archive route approved.",
+   "request": {
+    "start_frame": "NEW text-free start still to the J5684/J5667 v02 spec (current start frame shares the defect); reference per j5684_ruling and J5667 v02 CHARACTER_CONTINUITY.md/SOURCE_VERIFICATION.json",
+    "duration_format": "8.000 s, 1280x720, 24 fps (192 native frames >= 161 needed for 6.70 s window); used window stays [0,6.7]",
+    "route": "Flow, same model as original: Veo 3.1 - Lite",
+    "takes": 1,
+    "last_known_price_credits": 5,
+    "price_evidence_needed": "Flow displayed per-clip price for this model on the day + Ultra balance and pending-charge readback before and after",
+    "acceptance": [
+     "no generated writing/pseudo-text",
+     "no smoke/visible vapour (clear-air constraint)",
+     "character/apparatus per ruling",
+     "continuous native frames across full window, no morph/cut",
+     "house 3D look; Explorer canonical where present"
+    ],
+    "producer": "claudecode (Flow runner), independent review J5669 codex"
+   }
+  },
+  {
+   "row_id": "P5:15a",
+   "source_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P5_15a_t01.mp4",
+   "source_sha256": "10f5f2038da9d3500540b57b1aa00b3ea955b333ebcf2ce567c4e3132d829efe",
+   "sha_matches_scope": true,
+   "native_frames": 192,
+   "fps": "24/1",
+   "size": "1280x720",
+   "used_window_s": [
+    0.0,
+    7.7
+   ],
+   "timeline_s": [
+    516.5,
+    524.2
+   ],
+   "scope_finding": "Brass microscope and heated spray vessel; confirm exact apparatus/date against approved Lister reference before historical acceptance.",
+   "scope_corrections": [
+    "Compare exact apparatus and action to the approved source override or sourced facts-lane reference; use a cleared matching plate only. Unresolved equipment remains unaccepted."
+   ],
+   "facts": [
+    {
+     "topic": "apparatus geometry, date and operator/action",
+     "status": "FLAG"
+    }
+   ],
+   "j5684_ruling": "M0003436 paired vessel/aspirator (ruling 5)",
+   "still_observation": null,
+   "cleared_candidates_examined": [
+    "NAS hybrid_v01 alternative takes: none (t01 only)",
+    "NAS archive_v01_pass1: empty"
+   ],
+   "original_model": "Omni 1.2 Flash",
+   "original_credits": 24,
+   "disposition": "MISSING_PIXELS",
+   "reason": "Defect is in the plate's own pixels across the used window of the only existing take; no cleared moving plate fits; no stock/archive route approved.",
+   "request": {
+    "start_frame": "NEW text-free start still to the J5684/J5667 v02 spec (current start frame shares the defect); reference per j5684_ruling and J5667 v02 CHARACTER_CONTINUITY.md/SOURCE_VERIFICATION.json",
+    "duration_format": "8.000 s, 1280x720, 24 fps (192 native frames >= 185 needed for 7.70 s window); used window stays [0,7.7]",
+    "route": "Flow, same model as original: Omni 1.2 Flash",
+    "takes": 1,
+    "last_known_price_credits": 24,
+    "price_evidence_needed": "Flow displayed per-clip price for this model on the day + Ultra balance and pending-charge readback before and after",
+    "acceptance": [
+     "no generated writing/pseudo-text",
+     "no smoke/visible vapour (clear-air constraint)",
+     "character/apparatus per ruling",
+     "continuous native frames across full window, no morph/cut",
+     "house 3D look; Explorer canonical where present"
+    ],
+    "producer": "claudecode (Flow runner), independent review J5669 codex"
+   }
+  }
+ ]
+}
