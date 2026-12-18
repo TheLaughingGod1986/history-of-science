@@ -1,0 +1,156 @@
+{
+  "job": "J6361",
+  "parentJob": "J6262",
+  "film": "137",
+  "slug": "137_Accidental-Inventions-That-Changed-The-World",
+  "maker": "claudecode",
+  "supersedes": "THUMBS_INDEX_v02.json (preserved untouched); C v02 RESISTOR / STARTED / HEART = Chief FIX (J6262)",
+  "spend": "£0 cash; Flow Nano Banana 2.1 stills at 0 credits (9980->9980, totalCreditsUsed=0); plates 03-05 minted, plate05 used.",
+  "titleNotRepeated": [
+    "Accidental Inventions: 5 Mistakes That Worked",
+    "5 Accidental Inventions That Changed the World"
+  ],
+  "nasMasterDir": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/137_Accidental-Inventions-That-Changed-The-World/08_Thumbnail",
+  "durationBadgeBox1280x720": [
+    1060,
+    610,
+    1264,
+    704
+  ],
+  "sourceVerification": {
+    "sourceFile": "01_Script/FACT_NOTES_v02.md",
+    "scriptFile": "01_Script/accidental_inventions_script_master_v02.md",
+    "C_v03": "Open glass Petri dish of golden-cream Staphylococcus colonies with one fuzzy blue-green Penicillium mould colony ringed by a clear bacteria-free halo (Row 16: NobelPrize.org 'the mould had created a bacteria-free circle around itself'; script lines 91-96, 3 Sept 1928, St Mary's). Hook SAVED BY / MOULD restates script line 13 'life-saving mould' and Rows 19-20 (penicillin saved treated mice 1940, Oxford patient 1941, 1945 Nobel); it claims no more than 'saved'. Zero AI text in plate. No word of either title repeated (§2.5)."
+  },
+  "A": {
+    "version": "v02",
+    "file": "hos_137_thumb_A_cracked_glass_v02.jpg",
+    "nasPath": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/137_Accidental-Inventions-That-Changed-The-World/08_Thumbnail/Selected/hos_137_thumb_A_cracked_glass_v02.jpg",
+    "words": "CRACKED / GLASS",
+    "sha256": "0c0158e4b37a4987b5256c7550fb157cf64e833773bff7160b1969adad0ac546",
+    "role": "Test & Compare B (J6257/J6262)"
+  },
+  "B": {
+    "file": "hos_137_thumb_B_wrong_resistor_v01.jpg",
+    "nasPath": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/137_Accidental-Inventions-That-Changed-The-World/08_Thumbnail/Selected/hos_137_thumb_B_wrong_resistor_v01.jpg",
+    "words": "WRONG / RESISTOR",
+    "sha256": "2bc9326ba3078cb97e19d88bb532966cf886c951f3fe8bf3228da653fea0cb82",
+    "version": "v01",
+    "role": "launch/default (J6257/J6262)"
+  },
+  "C": {
+    "version": "v03",
+    "role": "third Test & Compare arm (§2.9) — Fleming Petri dish, visually distinct from B and A",
+    "file": "hos_137_thumb_C_saved_by_mould_v03.jpg",
+    "nasPath": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/137_Accidental-Inventions-That-Changed-The-World/08_Thumbnail/Selected/hos_137_thumb_C_saved_by_mould_v03.jpg",
+    "sha256": "cec6a9b595023cdc78ff3aa17d7337be4975a4ce6c5c7a85b15c75315a71a75e",
+    "words": "SAVED BY / MOULD",
+    "cream": "SAVED BY",
+    "gold": "MOULD",
+    "bytes": 260829,
+    "plate": "hos_137_thumb_C_saved_by_mould_plate05.jpg",
+    "plateSha256": "bd30b7ca01f7394a78bffa333e2b58c7af51b414e0967dd694896713e4b698a8",
+    "createEvidence": "hos_137_thumb_C_saved_by_mould_plate05.create.json",
+    "createEvidenceSha256": "05701410173aba14dba155a154b21884e9b7720823957308f4a2483d54c5e312",
+    "meta": {
+      "letteringBox": [
+        68,
+        64,
+        497,
+        258
+      ],
+      "ornaments": {
+        "topScrollBox": [
+          112,
+          40,
+          452,
+          60
+        ],
+        "bottomScrollBox": [
+          143,
+          261,
+          421,
+          279
+        ]
+      },
+      "heroBox": [
+        540,
+        85,
+        1240,
+        610
+      ],
+      "explorerBox": [
+        170,
+        310,
+        375,
+        705
+      ],
+      "explorerHeightPx": 395,
+      "explorerHeightFrac": 0.549,
+      "placedWords": [
+        {
+          "word": "SAVED BY",
+          "kind": "cream",
+          "size": 90,
+          "box": [
+            70,
+            64,
+            493,
+            146
+          ]
+        },
+        {
+          "word": "MOULD",
+          "kind": "gold",
+          "size": 118,
+          "box": [
+            68,
+            152,
+            497,
+            258
+          ]
+        }
+      ],
+      "clearOfHero": true,
+      "clearOfExplorer": true,
+      "clearOfBadge": true
+    },
+    "previews": {
+      "thumb_preview": {
+        "file": "hos_137_thumb_C_saved_by_mould_v03_preview.jpg",
+        "nasPath": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/137_Accidental-Inventions-That-Changed-The-World/08_Thumbnail/Selected/hos_137_thumb_C_saved_by_mould_v03_preview.jpg",
+        "sha256": "4eb7b841246678e7f8c8608fa2a224488e3d409675fc102f7b8c2e5fc478985e"
+      },
+      "style_sheet": {
+        "file": "hos_137_thumb_C_saved_by_mould_v03_style.jpg",
+        "nasPath": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/137_Accidental-Inventions-That-Changed-The-World/08_Thumbnail/Selected/hos_137_thumb_C_saved_by_mould_v03_style.jpg",
+        "sha256": "7cfd4f3992ec82d4f44cef27571c99714dd48bbf8e03e32d7aa4040205fb9d7e"
+      }
+    }
+  },
+  "combinedSheets": {
+    "preview_BAC": {
+      "file": "hos_137_thumbs_J6361_preview_ABC.jpg",
+      "nasPath": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/137_Accidental-Inventions-That-Changed-The-World/08_Thumbnail/Selected/hos_137_thumbs_J6361_preview_ABC.jpg",
+      "sha256": "6991743a5fb133291352f9789508de3efd4e518ab89c9d12d46fdb07e92ef6cc"
+    },
+    "family_vs_live_BAC": {
+      "file": "hos_137_thumbs_J6361_family_ABC.jpg",
+      "nasPath": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/137_Accidental-Inventions-That-Changed-The-World/08_Thumbnail/Selected/hos_137_thumbs_J6361_family_ABC.jpg",
+      "sha256": "b546fe60724cc6ed745f2aeb988efdf600536c195637858a031846acc9e7fb9a"
+    },
+    "badge_168_ABC_provisional_8m30": {
+      "file": "hos_137_thumbs_J6361_badge_168_ABC_provisional.jpg",
+      "nasPath": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/137_Accidental-Inventions-That-Changed-The-World/08_Thumbnail/Selected/hos_137_thumbs_J6361_badge_168_ABC_provisional.jpg",
+      "sha256": "7afa57f972369af37599075349011a9b28ce05cc52acb0d3992aec13cb79522a",
+      "note": "provisional until final cut duration"
+    }
+  },
+  "rejectedPlates": {
+    "plate03": "Explorer boots clipped at frame bottom (§2.7); shelves crowd lettering band",
+    "plate04": "glass lid clipped at right frame edge (§2.7)"
+  },
+  "upload": false,
+  "studio": false,
+  "status": "C v03 staged for independent non-maker review and non-maker Chief acceptance; not approved for use."
+}

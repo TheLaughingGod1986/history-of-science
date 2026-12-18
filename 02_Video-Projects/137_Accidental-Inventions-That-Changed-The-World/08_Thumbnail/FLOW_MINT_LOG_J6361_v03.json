@@ -1,0 +1,70 @@
+{
+  "film": "137",
+  "job": "J6361",
+  "engine": "Flow Image Nano Banana 2.1 16:9 x1 High via the open Flow tab",
+  "price": "0 credits",
+  "styleRefs": [
+    "00_Brand/Channel-Setup/style/long/001_how_did_we_discover_germs.jpg",
+    "01_Character/05_Generation-References/hos-explorer-reference-v01.jpg"
+  ],
+  "plates": {
+    "C_plate03": {
+      "hook": "SAVED BY / MOULD",
+      "png": "hos_137_thumb_C_saved_by_mould_plate03.png",
+      "jpg": "hos_137_thumb_C_saved_by_mould_plate03.jpg",
+      "createEvidence": "hos_137_thumb_C_saved_by_mould_plate03.create.json",
+      "sha256_png": "bfe386170be148f75401753f7c29e0b2fc9283178eed18cb289ea6f6c2701da2",
+      "sha256_jpg": "0646e50b1890c30b95dc76d1354028c56b0123270deba4f8def8d22d5c6f61a1",
+      "sha256_create_evidence": "eab339dc53c633c87e8ede6d6959a3a5a3328ac44c128eda9970c8893f8602c5",
+      "size": [
+        1280,
+        720
+      ],
+      "creditsBefore": 9980,
+      "creditsAfter": 9980,
+      "creditsUsed": 0,
+      "elapsedSeconds": 74.6,
+      "mintedAt": "2026-12-18T12:00Z"
+    },
+    "plate04": {
+      "hook": "SAVED BY / MOULD",
+      "png": "hos_137_thumb_C_saved_by_mould_plate04.png",
+      "jpg": "hos_137_thumb_C_saved_by_mould_plate04.jpg",
+      "createEvidence": "hos_137_thumb_C_saved_by_mould_plate04.create.json",
+      "sha256_png": "aa8fd1e9ed872db9c121d29e6a22b74cb9109de2b0c766374fe453790fc859a0",
+      "sha256_jpg": "559333ee2e5fd32149d77bbc50b0ba3a40401c3ee27ec1acc1e3e595dd1bd269",
+      "sha256_create_evidence": "eb4bec4234a24bf77a090d72a2346968686e5477c4fd11db9a570d6514c0b8cb",
+      "size": [
+        1280,
+        720
+      ],
+      "creditsBefore": 9980,
+      "creditsAfter": 9980,
+      "creditsUsed": 0,
+      "elapsedSeconds": 71.0,
+      "mintedAt": "2026-12-18T12:03Z"
+    },
+    "plate05": {
+      "hook": "SAVED BY / MOULD",
+      "png": "hos_137_thumb_C_saved_by_mould_plate05.png",
+      "jpg": "hos_137_thumb_C_saved_by_mould_plate05.jpg",
+      "createEvidence": "hos_137_thumb_C_saved_by_mould_plate05.create.json",
+      "sha256_png": "98bbc924573d72057eb4f138e544948078dffed823b1bf64537058d936121807",
+      "sha256_jpg": "bd30b7ca01f7394a78bffa333e2b58c7af51b414e0967dd694896713e4b698a8",
+      "sha256_create_evidence": "05701410173aba14dba155a154b21884e9b7720823957308f4a2483d54c5e312",
+      "size": [
+        1280,
+        720
+      ],
+      "creditsBefore": 9980,
+      "creditsAfter": 9980,
+      "creditsUsed": 0,
+      "elapsedSeconds": 67.6,
+      "mintedAt": "2026-12-18T12:04Z"
+    }
+  },
+  "creditsStart": 9980,
+  "liability": 0,
+  "creditsEnd": 9980,
+  "totalCreditsUsed": 0
+}
