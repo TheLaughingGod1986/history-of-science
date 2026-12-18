@@ -1,0 +1,74 @@
+2c2
+< """J5743 fix of the J5729 driver (pre-Create accounting persisted per row; crash recovery stops). J5729 (copied from the J5718 driver): two zero-credit corrected start stills for HOS 011 (J5717 FIX rows P4:09b, P5:04b), v02 each.
+---
+> """J5747 (config + anchor-slot + verbatim-prompt copy of the Chief-ACCEPTED J5748 driver 9822355d; receipt/recovery functions byte-identical): ONE corrected zero-credit P3:06a v02 start still for HOS 011; accepted P3:05a anchor 2e79dd51 attached as Image 3 (character continuity); prompt = BRIEFS_v02.json full_prompt verbatim (three-image wrapper). Accepted J5743 doc: J5743 fix of the J5729 driver (pre-Create accounting persisted per row; crash recovery stops). J5729 (copied from the J5718 driver): two zero-credit corrected start stills for HOS 011 (J5717 FIX rows P4:09b, P5:04b), v02 each.
+9c9
+< usage: still_driver.py dry-run | submit   (submit needs J5729_STILLS_SUBMIT=1)
+---
+> usage: still_driver.py dry-run | submit   (submit needs J5747_STILLS_SUBMIT=1)
+20c20
+< WORK = Path('/Volumes/MiniWork/scratch/J5729')
+---
+> WORK = Path('/Volumes/MiniWork/scratch/J5747')
+22,25c22,25
+< OUT = MEDIA / '04_Generated-Clips/J5729_corrected_starts_v02'
+< PRIOR = MEDIA / '04_Generated-Clips/_prior_J5711_J5717_J5718_J5729rec'
+< EVID = Path.home() / '_desk/J5729/evidence'
+< MANIFEST = Path.home() / '_desk/J5729/BRIEFS_v01.json'
+---
+> OUT = MEDIA / '04_Generated-Clips/J5747_morton_entry_v02'
+> PRIOR = MEDIA / '04_Generated-Clips/_prior_J5747'
+> EVID = Path.home() / '_desk/J5747/evidence'
+> MANIFEST = Path.home() / '_desk/J5747/BRIEFS_v02.json'
+28,29c28,32
+< ROWS = 'P4:09b P5:04b'.split()
+< SUBMIT_ENV = 'J5729_STILLS_SUBMIT'
+---
+> ROWS = 'P3:06a'.split()
+> EXPECT_PROMPT = {'P3:06a': 'dce03546097e0cd4f5d8c56187ad27711d7362285551eb31ccdd4c9d290300bd'}
+> EXPECT_ANCHOR = {'P3:06a': '2e79dd519747e9f6679d82b2648226a455a66b3bc68c9af03d481b827670946f'}
+> STYLE_ORDER = ['04_sunny_window_v01.jpg', '10_mint_jar_v01.jpg']
+> SUBMIT_ENV = 'J5747_STILLS_SUBMIT'
+48c51,54
+<         out.append(dict(row_id=rid, j5717_fix=r['j5717_fix'], geometry_refs=r['geometry_refs'], brief=r['brief'], brief_sha256=r['brief_sha256']))
+---
+>         assert hashlib.sha256(r['full_prompt'].encode()).hexdigest() == r['full_prompt_sha256'] == EXPECT_PROMPT[rid], rid
+>         assert sha(r['anchor_file']) == r['anchor_sha256'] == EXPECT_ANCHOR[rid], rid
+>         out.append(dict(row_id=rid, anchor_row=r['anchor_row'], anchor_file=r['anchor_file'], anchor_sha256=r['anchor_sha256'], brief=r['brief'], brief_sha256=r['brief_sha256'],
+>                         full_prompt=r['full_prompt'], full_prompt_sha256=r['full_prompt_sha256']))
+54a61
+> PRIOR_SRC += [Path('/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/'+n) for n in ('J5729_corrected_starts_v02','J5730_sibling_starts_v01','J5724_lite_starts_v01','J5752_guided_stills_v03','J5895_guided_stills_v04','J5744_simpson_cravat_v03')]  # J5747: duplicate-byte rejection vs all earlier 011 still batches
+88,89c95,98
+<     import _flow_still_v01 as st
+<     return base.still_prompt_for_row(st, R(d))
+---
+>     """J5747: the literal BRIEFS_v02 full_prompt (three-image wrapper), verbatim; hash re-checked on every call."""
+>     p = d['full_prompt']
+>     if hashlib.sha256(p.encode()).hexdigest() != EXPECT_PROMPT[d['row_id']]: raise SystemExit(f"STOP: prompt hash mismatch {d['row_id']}")
+>     return p
+97c106,108
+<     return v['house']
+---
+>     refs = v['house']
+>     assert [Path(r['path']).name for r in refs] == STYLE_ORDER, [r['path'] for r in refs]
+>     return refs
+204c215
+<             style_refs=refs, dest=str(dest))) + '\n').encode())
+---
+>             style_refs=refs, anchor_file=d['anchor_file'], anchor_sha256=d['anchor_sha256'], dest=str(dest))) + '\n').encode())
+226c237
+<                 ev.update(gated_create(t, snap, lambda: base.guarded_still_create(p, acc, reservation='none:J5729-zero-credit-still', row=R(d),
+---
+>                 ev.update(gated_create(t, snap, lambda: base.guarded_still_create(p, acc, reservation='none:J5747-zero-credit-still', row=R(d),
+229c240
+<             st.make_still(page, prompt, dest, timeout_s=300, create_guard=guard, style_refs=[r['path'] for r in refs], media_root=MEDIA,
+---
+>             st.make_still(page, prompt, dest, timeout_s=300, create_guard=guard, style_refs=[r['path'] for r in refs] + [d['anchor_file']], media_root=MEDIA, exact_ref_count=True,
+247c258
+<                 try: shown = txt[txt.index('STYLE LOCK'):txt.index('keyboard_return')].strip()
+---
+>                 try: shown = txt[txt.index('THREE ATTACHED IMAGES'):txt.index('keyboard_return')].strip()
+263c274
+<                    attribution=json.loads((EVID / f'{t}.attribution.json').read_text()),
+---
+>                    attribution=json.loads((EVID / f'{t}.attribution.json').read_text()), anchor_sha256_attached=d['anchor_sha256'],
