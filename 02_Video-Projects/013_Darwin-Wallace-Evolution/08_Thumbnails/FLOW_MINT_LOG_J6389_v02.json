@@ -1,0 +1,80 @@
+{
+  "film": "013",
+  "job": "J6389",
+  "engine": "Flow Image Nano Banana 2.1 16:9 x1 High via the open Flow tab",
+  "price": "0 credits",
+  "styleRefs": {
+    "A": [
+      "/Volumes/data/studio-live/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/08_Thumbnails/_assets_v01/hos_013_thumb_A_break_the_seal_plate01.jpg",
+      "/Users/benjaminoats/_desk/J6389/hos/01_Character/05_Generation-References/hos-explorer-reference-v01.jpg"
+    ],
+    "C": [
+      "/Users/benjaminoats/_desk/J6389/hos/00_Brand/Channel-Setup/style/long/001_how_did_we_discover_germs.jpg",
+      "/Users/benjaminoats/_desk/J6389/hos/01_Character/05_Generation-References/hos-explorer-reference-v01.jpg"
+    ],
+    "C2": [
+      "/Users/benjaminoats/_desk/J6389/hos/02_Video-Projects/013_Darwin-Wallace-Evolution/08_Thumbnails/_assets_v02/hos_013_thumb_A_break_the_seal_plate02.jpg",
+      "/Users/benjaminoats/_desk/J6389/hos/01_Character/05_Generation-References/hos-explorer-reference-v01.jpg"
+    ]
+  },
+  "plates": {
+    "A": {
+      "hook": "BREAK / THE SEAL?",
+      "png": "hos_013_thumb_A_break_the_seal_plate02.png",
+      "jpg": "hos_013_thumb_A_break_the_seal_plate02.jpg",
+      "createEvidence": "hos_013_thumb_A_break_the_seal_plate02.create.json",
+      "sha256_png": "34705fa280b8d2448b5ce63ccdb0303586197b075b37184294b5265b63331f27",
+      "sha256_jpg": "e4f82635eec65ab7bde3124e276bd482be0955e28ac6bb67426d458c972ae068",
+      "sha256_create_evidence": "16728cf56cbfc75c8c19a809c6dbad1d5a5d54e9971dd6e080aa36dcdd391672",
+      "size": [
+        1280,
+        720
+      ],
+      "creditsBefore": 9980,
+      "creditsAfter": 9980,
+      "creditsUsed": 0,
+      "elapsedSeconds": 62.9,
+      "mintedAt": "2026-12-19T01:12Z"
+    },
+    "C": {
+      "hook": "DON'T / OPEN IT",
+      "png": "hos_013_thumb_C_dont_open_it_plate01.png",
+      "jpg": "hos_013_thumb_C_dont_open_it_plate01.jpg",
+      "createEvidence": "hos_013_thumb_C_dont_open_it_plate01.create.json",
+      "sha256_png": "6a7f2039bdb1706821a13d122a745876e88b85c6a59f2c813328fc5d946c7f69",
+      "sha256_jpg": "f47a9bddb0db3af6eda31cd16912c8a4311e858d4df32204dfd9d180b7b5d229",
+      "sha256_create_evidence": "311c2b9be23156019fbaa5b4e859ee7f59315defe0115479a7aaa09ea08a272c",
+      "size": [
+        1280,
+        720
+      ],
+      "creditsBefore": 9980,
+      "creditsAfter": 9980,
+      "creditsUsed": 0,
+      "elapsedSeconds": 78.6,
+      "mintedAt": "2026-12-19T01:13Z"
+    },
+    "C2": {
+      "hook": "DON'T / OPEN IT",
+      "png": "hos_013_thumb_C_dont_open_it_plate02.png",
+      "jpg": "hos_013_thumb_C_dont_open_it_plate02.jpg",
+      "createEvidence": "hos_013_thumb_C_dont_open_it_plate02.create.json",
+      "sha256_png": "57c8e2985235538b7091031d39b541404ef3104555b83d566bf128d63d3c5bd9",
+      "sha256_jpg": "251ae5040ddaedf432e22ec295e4fdbff8acac8acb48141333fb28bcbc48e267",
+      "sha256_create_evidence": "cf06bf0853bedf56034589f3753286bc1c8ff9a58f8feba5d163ba5c8d13ac4b",
+      "size": [
+        1280,
+        720
+      ],
+      "creditsBefore": 9980,
+      "creditsAfter": 9980,
+      "creditsUsed": 0,
+      "elapsedSeconds": 71.0,
+      "mintedAt": "2026-12-19T01:15Z"
+    }
+  },
+  "creditsStart": 9980,
+  "liability": 0,
+  "creditsEnd": 9980,
+  "totalCreditsUsed": 0
+}
