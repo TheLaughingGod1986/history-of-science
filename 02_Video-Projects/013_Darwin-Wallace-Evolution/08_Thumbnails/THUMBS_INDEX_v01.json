@@ -1,0 +1,331 @@
+{
+  "job": "J6304",
+  "parentRef": "J6289",
+  "film": "013",
+  "slug": "013_Darwin-Wallace-Evolution",
+  "airDate": "2026-12-31T18:00:00Z",
+  "maker": "gemini",
+  "spend": "\u00a30 cash. Flow Nano Banana 2.1 16:9 stills, 0 credits total (9980->9980, 4 guarded mints incl. B plate02 remint).",
+  "titleNotRepeated": [
+    "Evolution: The Letter That Forced Darwin to Publish",
+    "Why Darwin Kept Natural Selection Secret for 20 Years"
+  ],
+  "nasMasterDir": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/08_Thumbnails",
+  "provisionalDurationBadge": "8:35",
+  "durationBadgeBox1280x720": [
+    1060,
+    610,
+    1264,
+    704
+  ],
+  "sourceVerification": {
+    "sourceFile": "01_Script/FACT_NOTES_v02.md",
+    "scriptFile": "01_Script/darwin_script_master_v02.md",
+    "A_v01": "Giant wax-sealed folded cream parchment overseas packet tied with hemp twine and fastened with a blank glossy crimson wax seal on Darwin's candlelit Victorian study desk beside brass globe/lens (FACT_NOTES_v02 Rows 2, 19, 20: June 1858 overseas packet from Alfred Russel Wallace forcing Darwin to publish; DCP Letter 2285). Zero AI text. Hook BREAK / THE SEAL? makes a concrete dare naming the hero object (\u00a72.B) and repeats zero content words of Title A or Title B (\u00a72.5).",
+    "B_v01": "Two giant contrasting dark Galapagos finches perched side by side on a gnarled branch over a bare polished oak desk (plate02 reminted to eliminate faint paper squiggles present on plate01) \u2014 one massive heavy nut-cracking beak gripping a thick seed, one sleek needle-thin beak reaching toward a golden cactus flower, brass magnifying glass below (FACT_NOTES_v02 Rows 4, 6, 9; Darwin Journal of Researches 1845 pp. 379-380 & John Gould identification). Zero AI text. Hook SAME / FINCH? names the exact subject as a concrete curiosity question (\u00a72.B) and repeats zero title words (\u00a72.5).",
+    "C_v01": "Carved Victorian mahogany study drawer pulled slightly ajar with a heavy antique brass padlock and key, revealing an open leather-bound naturalist notebook showing ONLY a clean dark-ink branching evolutionary tree diagram on blank cream parchment lit by warm candlelight (FACT_NOTES_v02 Rows 1, 10, 12: 1837 Notebook B branching tree sketch & July 1844 230-page species essay sealed with letter to Emma, DCP Letter 761). Zero AI text. Hook LOCKED / IN 1844 names the concrete action and locked year (\u00a72.B) and repeats zero title words (\u00a72.5)."
+  },
+  "A": {
+    "version": "v01",
+    "role": "Test & Compare A \u2014 1858 Wax-Sealed Overseas Packet Hook",
+    "file": "hos_013_thumb_A_break_the_seal_v01.jpg",
+    "nasPath": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/08_Thumbnails/Selected/hos_013_thumb_A_break_the_seal_v01.jpg",
+    "words": "BREAK / THE SEAL?",
+    "cream": "BREAK",
+    "gold": "THE SEAL?",
+    "sha256": "d35a468ea7bcdd9ceca7076218a5d06acf08474d0d8e903f2e2c32d9e656c84c",
+    "bytes": 227682,
+    "plate": "hos_013_thumb_A_break_the_seal_plate01.jpg",
+    "plateNasPath": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/08_Thumbnails/_assets_v01/hos_013_thumb_A_break_the_seal_plate01.jpg",
+    "plateSha256": "91e642ffbc1cc41c99bae64a5d12f7eba08e3612d3199f13648661a101eb6d0a",
+    "createEvidence": "hos_013_thumb_A_break_the_seal_plate01.create.json",
+    "createEvidenceSha256": "3c421b4c300dc2aeb75a9e57d2ceebd70fc880a2a30d44cd82b4aeba66545533",
+    "meta": {
+      "letteringBox": [
+        42,
+        36,
+        530,
+        210
+      ],
+      "ornaments": {
+        "topScrollBox": [
+          116,
+          12,
+          456,
+          32
+        ],
+        "bottomScrollBox": [
+          147,
+          213,
+          425,
+          231
+        ]
+      },
+      "heroBox": [
+        568,
+        80,
+        1280,
+        620
+      ],
+      "explorerBox": [
+        100,
+        235,
+        470,
+        720
+      ],
+      "explorerHeightPx": 485,
+      "explorerHeightFrac": 0.674,
+      "placedWords": [
+        {
+          "word": "BREAK",
+          "kind": "cream",
+          "size": 92,
+          "box": [
+            120,
+            36,
+            451,
+            116
+          ]
+        },
+        {
+          "word": "THE SEAL?",
+          "kind": "gold",
+          "size": 98,
+          "box": [
+            42,
+            122,
+            530,
+            210
+          ]
+        }
+      ],
+      "clearOfHero": true,
+      "clearOfExplorer": true,
+      "clearOfBadge": true
+    },
+    "previews": {
+      "thumb_preview": {
+        "file": "hos_013_thumb_A_break_the_seal_v01_preview.jpg",
+        "nasPath": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/08_Thumbnails/Selected/hos_013_thumb_A_break_the_seal_v01_preview.jpg",
+        "sha256": "d7466a4161e3754374628bd4a6157efcfffa3e2cdc33d41f07c4b2a09a3e74db"
+      },
+      "style_sheet": {
+        "file": "hos_013_thumb_A_break_the_seal_v01_style.jpg",
+        "nasPath": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/08_Thumbnails/Selected/hos_013_thumb_A_break_the_seal_v01_style.jpg",
+        "sha256": "1566d12a5dd1e5d8f4761ab21c0938f734b843762815540b34ca4d09fc8005f2"
+      }
+    }
+  },
+  "B": {
+    "version": "v01 (built from spotless plate02)",
+    "role": "Test & Compare B \u2014 Contrasting Galapagos Finch Beaks Hook",
+    "file": "hos_013_thumb_B_same_finch_v01.jpg",
+    "nasPath": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/08_Thumbnails/Selected/hos_013_thumb_B_same_finch_v01.jpg",
+    "words": "SAME / FINCH?",
+    "cream": "SAME",
+    "gold": "FINCH?",
+    "sha256": "de498ce51d747e34c9c20806963bdf9e0a6d30917129852357fa8417f3d03a60",
+    "bytes": 242994,
+    "plate": "hos_013_thumb_B_same_finch_plate02.jpg",
+    "plateNasPath": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/08_Thumbnails/_assets_v01/hos_013_thumb_B_same_finch_plate02.jpg",
+    "plateSha256": "9b3caaae0db07f319315cdfef977d83262c4026db8182e01717b6c8c3d5dcdcd",
+    "createEvidence": "hos_013_thumb_B_same_finch_plate02.create.json",
+    "createEvidenceSha256": "230701e61667fbe58ba8f27e21f00376bec6a4220ee6619c1f3efbfcf96923fe",
+    "meta": {
+      "letteringBox": [
+        44,
+        46,
+        484,
+        262
+      ],
+      "ornaments": {
+        "topScrollBox": [
+          94,
+          22,
+          434,
+          42
+        ],
+        "bottomScrollBox": [
+          125,
+          265,
+          403,
+          283
+        ]
+      },
+      "heroBox": [
+        520,
+        110,
+        1245,
+        720
+      ],
+      "explorerBox": [
+        75,
+        320,
+        318,
+        720
+      ],
+      "explorerHeightPx": 400,
+      "explorerHeightFrac": 0.556,
+      "placedWords": [
+        {
+          "word": "SAME",
+          "kind": "cream",
+          "size": 108,
+          "box": [
+            106,
+            46,
+            422,
+            143
+          ]
+        },
+        {
+          "word": "FINCH?",
+          "kind": "gold",
+          "size": 122,
+          "box": [
+            44,
+            151,
+            484,
+            262
+          ]
+        }
+      ],
+      "clearOfHero": true,
+      "clearOfExplorer": true,
+      "clearOfBadge": true
+    },
+    "previews": {
+      "thumb_preview": {
+        "file": "hos_013_thumb_B_same_finch_v01_preview.jpg",
+        "nasPath": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/08_Thumbnails/Selected/hos_013_thumb_B_same_finch_v01_preview.jpg",
+        "sha256": "d96612c131b6fab8b1bc45f48ba1100ce8e1d87652d92f531e823843fa68eda5"
+      },
+      "style_sheet": {
+        "file": "hos_013_thumb_B_same_finch_v01_style.jpg",
+        "nasPath": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/08_Thumbnails/Selected/hos_013_thumb_B_same_finch_v01_style.jpg",
+        "sha256": "7c9166d08e75cd75c1998c81d765d06111399158cff581836ad1984c62b3d694"
+      }
+    }
+  },
+  "C": {
+    "version": "v01",
+    "role": "Test & Compare C \u2014 Locked 1844 Drawer & Branching Tree Notebook Hook",
+    "file": "hos_013_thumb_C_locked_in_1844_v01.jpg",
+    "nasPath": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/08_Thumbnails/Selected/hos_013_thumb_C_locked_in_1844_v01.jpg",
+    "words": "LOCKED / IN 1844",
+    "gold": "LOCKED",
+    "cream": "IN 1844",
+    "sha256": "eda5b9753ffd93dfa753757d85028662e327cfd4236c65555a8c038f5d2fbb7b",
+    "bytes": 221098,
+    "plate": "hos_013_thumb_C_locked_in_1844_plate01.jpg",
+    "plateNasPath": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/08_Thumbnails/_assets_v01/hos_013_thumb_C_locked_in_1844_plate01.jpg",
+    "plateSha256": "0e380489090674b5eb9b4fb8d7fa4714ba80e7c0a915d6b278d8898ede92a2bb",
+    "createEvidence": "hos_013_thumb_C_locked_in_1844_plate01.create.json",
+    "createEvidenceSha256": "208e20cda25e8c1e955972dfbefde53ef116eeaed4aeee5a2eebe27719fe80b5",
+    "meta": {
+      "letteringBox": [
+        90,
+        36,
+        495,
+        213
+      ],
+      "ornaments": {
+        "topScrollBox": [
+          122,
+          12,
+          462,
+          32
+        ],
+        "bottomScrollBox": [
+          153,
+          216,
+          431,
+          234
+        ]
+      },
+      "heroBox": [
+        595,
+        80,
+        1275,
+        700
+      ],
+      "explorerBox": [
+        105,
+        245,
+        415,
+        720
+      ],
+      "explorerHeightPx": 475,
+      "explorerHeightFrac": 0.66,
+      "placedWords": [
+        {
+          "word": "LOCKED",
+          "kind": "gold",
+          "size": 98,
+          "box": [
+            90,
+            36,
+            495,
+            124
+          ]
+        },
+        {
+          "word": "IN 1844",
+          "kind": "cream",
+          "size": 94,
+          "box": [
+            140,
+            130,
+            445,
+            213
+          ]
+        }
+      ],
+      "clearOfHero": true,
+      "clearOfExplorer": true,
+      "clearOfBadge": true
+    },
+    "previews": {
+      "thumb_preview": {
+        "file": "hos_013_thumb_C_locked_in_1844_v01_preview.jpg",
+        "nasPath": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/08_Thumbnails/Selected/hos_013_thumb_C_locked_in_1844_v01_preview.jpg",
+        "sha256": "30be540bd83ca47542264b9558ef7d811325382927aff65416bec94b6dd2ecae"
+      },
+      "style_sheet": {
+        "file": "hos_013_thumb_C_locked_in_1844_v01_style.jpg",
+        "nasPath": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/08_Thumbnails/Selected/hos_013_thumb_C_locked_in_1844_v01_style.jpg",
+        "sha256": "cf9c592fe404dc53df840af9a4ecf03c2552ddfa0f86e583a33c942d9afcdf03"
+      }
+    }
+  },
+  "combinedSheets": {
+    "preview_ABC": {
+      "file": "hos_013_thumbs_v01_preview_ABC.jpg",
+      "nasPath": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/08_Thumbnails/Selected/hos_013_thumbs_v01_preview_ABC.jpg",
+      "sha256": "2ef2e373cf05f46a218f30e5947611cb0504822ef6c353e7ba6dfabc07e0b372"
+    },
+    "family_vs_live_ABC": {
+      "file": "hos_013_thumbs_v01_family_ABC.jpg",
+      "nasPath": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/08_Thumbnails/Selected/hos_013_thumbs_v01_family_ABC.jpg",
+      "sha256": "2b058026828d52e89cee90828462444b423224c2f783a66b309547513aaf68e9"
+    },
+    "badge_835_168_check_ABC": {
+      "file": "hos_013_thumbs_v01_badge_835_168_ABC.jpg",
+      "nasPath": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/08_Thumbnails/Selected/hos_013_thumbs_v01_badge_835_168_ABC.jpg",
+      "sha256": "8ca5673d5e80b2ed7d1425aebc34c1302b5425bcc06c5b47d09936b304edc353"
+    }
+  },
+  "rejectedPlatesPreservedOnNas": {
+    "B_plate01_faint_desk_paper_squiggles": {
+      "file": "hos_013_thumb_B_same_finch_plate01.jpg",
+      "nasPath": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/08_Thumbnails/_assets_v01/hos_013_thumb_B_same_finch_plate01.jpg",
+      "sha256": "c18c9e3fcda7a1c0774b2a59ed4c68227d65430ce05f47a78a8d798710c729f9",
+      "createEvidence": "hos_013_thumb_B_same_finch_plate01.create.json",
+      "createEvidenceSha256": "4abc22de7decc34835af426b0d561dd78b8f6f39457d3bfd701b75113bb9695e",
+      "reason": "Faint squiggly AI handwriting lines on desk papers beneath magnifying glass; reminted cleanly as plate02 on a bare oak desk (never paint-patched)."
+    }
+  },
+  "upload": false,
+  "studio": false,
+  "status": "Staged 3-arm A/B/C Test & Compare set for 3-critic independent packaging panel, Chief PASS, and Ben watch (0 Flow credits, \u00a30 cash). All full-res masters and preview sheets stored on NAS with SHA-256 manifest."
+}
