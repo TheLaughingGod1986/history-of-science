@@ -1,0 +1,230 @@
+{
+  "job": "J6389",
+  "decision": "orbit-with-ben 05_Analytics/tests/panels/hos-013-darwin-thumbs/DECISION.md (J6308)",
+  "parentRef": "J6304 (v01, HOS PR #1212)",
+  "film": "013",
+  "slug": "013_Darwin-Wallace-Evolution",
+  "maker": "claudecode",
+  "spend": "£0 cash. Flow Nano Banana 2.1 16:9 x1 High stills, 0 credits (9980->9980, 3 guarded mints).",
+  "nasMasterDir": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/08_Thumbnails",
+  "provisionalDurationBadge": "8:35",
+  "durationBadgeBox1280x720": [
+    1060,
+    610,
+    1264,
+    704
+  ],
+  "testPlan": "2-arm thumbnail-only Test & Compare at upload: A v02 launch/default, C v02 as B (DECISION J6308).",
+  "A": {
+    "version": "v02",
+    "role": "Launch/default arm. v01 with the Explorer shrunk from 0.674 to ~0.57 of frame height, clear of the packet; words, layout, seal and grade unchanged.",
+    "file": "hos_013_thumb_A_break_the_seal_v02.jpg",
+    "nasPath": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/08_Thumbnails/Selected/hos_013_thumb_A_break_the_seal_v02.jpg",
+    "sha256": "008d49fd3dad0a1bd184f4917776bd8d9c6ad51cc70721b016cfa86960c2c53b",
+    "bytes": 213228,
+    "words": "BREAK / THE SEAL?",
+    "cream": "BREAK",
+    "gold": "THE SEAL?",
+    "plate": "hos_013_thumb_A_break_the_seal_plate02.jpg",
+    "plateNasPath": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/08_Thumbnails/_assets_v02/hos_013_thumb_A_break_the_seal_plate02.jpg",
+    "plateSha256": "e4f82635eec65ab7bde3124e276bd482be0955e28ac6bb67426d458c972ae068",
+    "createEvidence": "hos_013_thumb_A_break_the_seal_plate02.create.json",
+    "createEvidenceSha256": "16728cf56cbfc75c8c19a809c6dbad1d5a5d54e9971dd6e080aa36dcdd391672",
+    "explorerHeightFraction": 0.572,
+    "meta": {
+      "letteringBox": [
+        42,
+        36,
+        530,
+        210
+      ],
+      "ornaments": {
+        "topScrollBox": [
+          116,
+          12,
+          456,
+          32
+        ],
+        "bottomScrollBox": [
+          147,
+          213,
+          425,
+          231
+        ]
+      },
+      "heroBox": [
+        568,
+        80,
+        1280,
+        620
+      ],
+      "explorerBox": [
+        140,
+        300,
+        320,
+        712
+      ],
+      "explorerHeightPx": 412,
+      "explorerHeightFrac": 0.572,
+      "placedWords": [
+        {
+          "word": "BREAK",
+          "kind": "cream",
+          "size": 92,
+          "box": [
+            120,
+            36,
+            451,
+            116
+          ]
+        },
+        {
+          "word": "THE SEAL?",
+          "kind": "gold",
+          "size": 98,
+          "box": [
+            42,
+            122,
+            530,
+            210
+          ]
+        }
+      ],
+      "clearOfHero": true,
+      "clearOfExplorer": true,
+      "clearOfBadge": true
+    },
+    "previews": {
+      "thumb_preview": {
+        "file": "hos_013_thumb_A_break_the_seal_v02_preview.jpg",
+        "nasPath": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/08_Thumbnails/Selected/hos_013_thumb_A_break_the_seal_v02_preview.jpg",
+        "sha256": "4c4ea5ffac205c30e2ebdb6cb97bfd5d71b1b1d32a16b88ef093874adc464981"
+      },
+      "style_sheet": {
+        "file": "hos_013_thumb_A_break_the_seal_v02_style.jpg",
+        "nasPath": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/08_Thumbnails/Selected/hos_013_thumb_A_break_the_seal_v02_style.jpg",
+        "sha256": "a81589e5738cc1cf70f72493c00dc75c37e534895298a6fcdc0c56f5b25d1808"
+      }
+    }
+  },
+  "C": {
+    "version": "v02",
+    "role": "Test & Compare B arm. Drawer shut, brass padlock locked through a hasp, ribbon-tied wax-sealed bundle (the 1844 essay) on the desk. No tree, no year.",
+    "file": "hos_013_thumb_C_dont_open_it_v02.jpg",
+    "nasPath": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/08_Thumbnails/Selected/hos_013_thumb_C_dont_open_it_v02.jpg",
+    "sha256": "8a2f60eaf5b46f3a7604c4433d9ab2b4c8f5bd54a9fc153ba6a44ae40842b344",
+    "bytes": 185117,
+    "words": "DON'T / OPEN IT",
+    "cream": "DON'T",
+    "gold": "OPEN IT",
+    "plate": "hos_013_thumb_C_dont_open_it_plate02.jpg",
+    "plateNasPath": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/08_Thumbnails/_assets_v02/hos_013_thumb_C_dont_open_it_plate02.jpg",
+    "plateSha256": "251ae5040ddaedf432e22ec295e4fdbff8acac8acb48141333fb28bcbc48e267",
+    "createEvidence": "hos_013_thumb_C_dont_open_it_plate02.create.json",
+    "createEvidenceSha256": "cf06bf0853bedf56034589f3753286bc1c8ff9a58f8feba5d163ba5c8d13ac4b",
+    "explorerHeightFraction": 0.572,
+    "meta": {
+      "letteringBox": [
+        81,
+        36,
+        491,
+        231
+      ],
+      "ornaments": {
+        "topScrollBox": [
+          116,
+          12,
+          456,
+          32
+        ],
+        "bottomScrollBox": [
+          147,
+          234,
+          425,
+          252
+        ]
+      },
+      "heroBox": [
+        560,
+        140,
+        1280,
+        720
+      ],
+      "explorerBox": [
+        140,
+        300,
+        320,
+        712
+      ],
+      "explorerHeightPx": 412,
+      "explorerHeightFrac": 0.572,
+      "placedWords": [
+        {
+          "word": "DON'T",
+          "kind": "cream",
+          "size": 100,
+          "box": [
+            130,
+            36,
+            442,
+            131
+          ]
+        },
+        {
+          "word": "OPEN IT",
+          "kind": "gold",
+          "size": 104,
+          "box": [
+            81,
+            137,
+            491,
+            231
+          ]
+        }
+      ],
+      "clearOfHero": true,
+      "clearOfExplorer": true,
+      "clearOfBadge": true
+    },
+    "previews": {
+      "thumb_preview": {
+        "file": "hos_013_thumb_C_dont_open_it_v02_preview.jpg",
+        "nasPath": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/08_Thumbnails/Selected/hos_013_thumb_C_dont_open_it_v02_preview.jpg",
+        "sha256": "52d6cb5353e45419848842ddd48d314c73ee4ac2becb23418cfc31f3035b7746"
+      },
+      "style_sheet": {
+        "file": "hos_013_thumb_C_dont_open_it_v02_style.jpg",
+        "nasPath": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/08_Thumbnails/Selected/hos_013_thumb_C_dont_open_it_v02_style.jpg",
+        "sha256": "d2b03a928528b7b1a9912243b5f277895d88bc8ab6c65ac95af4972a64e0f1e4"
+      }
+    }
+  },
+  "combinedSheets": {
+    "preview_AC": {
+      "file": "hos_013_thumbs_v02_preview_AC.jpg",
+      "nasPath": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/08_Thumbnails/Selected/hos_013_thumbs_v02_preview_AC.jpg",
+      "sha256": "cde7774a865f8a450cc372bf647683f196f2f1d3887bb578b7c9be261c05bec2"
+    },
+    "family_vs_live_AC": {
+      "file": "hos_013_thumbs_v02_family_AC.jpg",
+      "nasPath": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/08_Thumbnails/Selected/hos_013_thumbs_v02_family_AC.jpg",
+      "sha256": "ca90918600a31c341d03e414939c8028d2ace4ef1c25f6279c7f52262aa65354"
+    },
+    "badge_835_168_AC": {
+      "file": "hos_013_thumbs_v02_badge_835_168_AC.jpg",
+      "nasPath": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/08_Thumbnails/Selected/hos_013_thumbs_v02_badge_835_168_AC.jpg",
+      "sha256": "a9a67e53697b21db17e507c36ae3fa4f578f4f8710e253ec76752dafd87ad274"
+    }
+  },
+  "rejectedPlatesPreservedOnNas": {
+    "C_plate01": {
+      "file": "hos_013_thumb_C_dont_open_it_plate01.jpg",
+      "nasPath": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/08_Thumbnails/_assets_v02/hos_013_thumb_C_dont_open_it_plate01.jpg",
+      "sha256": "f47a9bddb0db3af6eda31cd16912c8a4311e858d4df32204dfd9d180b7b5d229",
+      "reason": "Explorer ~0.85 of frame height filling the upper-left lettering band, and a flatter 2D look off the house 3D style; reminted as plate02 using A plate02 as the room/Explorer reference."
+    }
+  },
+  "upload": false,
+  "studio": false,
+  "status": "Built for the non-maker 168 px check (J6390); no upload, no Studio change."
+}
