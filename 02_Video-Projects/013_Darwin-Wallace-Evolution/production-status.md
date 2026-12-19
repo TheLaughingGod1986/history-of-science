@@ -284,3 +284,14 @@ Validation output: `ALL CHECKS PASS` (`check_all.sh 02_Video-Projects/013_Darwin
   - Provisional `8:35` duration-badge corner check (`hos_013_thumbs_v01_badge_835_168_ABC.jpg`, sha256 `8ca5673d5e80b2ed7d1425aebc34c1302b5425bcc06c5b47d09936b304edc353`): PASS all 3 corners clear over calm dark wood.
   - Layout clearance: `clearOfHero=True`, `clearOfExplorer=True`, `clearOfBadge=True` on all 3 arms.
 - **Next:** 3-critic independent packaging panel (`hos-013-darwin-thumbs`) → Claude `DECISION.md` → Chief PASS → Ben watch. No YouTube upload or Studio change.
+
+
+## 19 Dec 2026 — J6390 independent thumbnail review (codex)
+
+A v02 launch/default and C v02 thumbnail-only test B: KEEP / Chief PASS. Actual maker: claudecode; independent reviewer: codex. HOS PR #1218 merged as 01fbfcb254e0f17cbae1b702f6bc1b50a8e74019. Full evidence and exact hashes: `jobs/reviews/J6390/REVIEW.md`. Final package watch and release gates remain; no Studio action.
+
+```text
+A v02: HOOK PASS; BAND PASS; PHONE PASS; FACTS PASS; KEEP
+C v02: HOOK PASS; BAND PASS; PHONE PASS; FACTS PASS; LOCKED DRAWER PASS; NO YEAR PASS; KEEP
+NAS masters and review sheets: SHA-256 PASS (9/9)
+```

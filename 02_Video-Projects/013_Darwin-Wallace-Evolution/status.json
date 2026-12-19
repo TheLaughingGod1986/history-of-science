@@ -3,7 +3,7 @@
   "title": "Evolution: The Letter That Forced Darwin to Publish",
   "air": "2026-12-31",
   "ready_by": "2026-12-13",
-  "summary": "Slotted Thu 31 Dec 2026 18:00 London (early Ben watch target Tue 22 Dec; hard cutoff Mon 28 Dec). Script v02, facts, long VO hos_013_vo_v03a (512.48 s), Shorts scripts and Shorts VO locked. Picture done: 66/66 plates Chief KEEP (J6288 manifest, 17 Dec). Edit doing (cut v01/v02 polish); 3-arm long thumbnails A/B/C staged at 0 credits (J6304) and dispatched to 3-critic packaging panel.",
+  "summary": "Slotted Thu 31 Dec 2026 18:00 London (early Ben watch target Tue 22 Dec; hard cutoff Mon 28 Dec). Script v02, facts, long VO hos_013_vo_v03a (512.48 s), Shorts scripts and Shorts VO locked. Picture done: 66/66 plates Chief KEEP (J6288 manifest, 17 Dec). Edit doing (cut v01/v02 polish); Long thumbnails A v02 and C v02 independently KEEP/Chief PASS (J6390); A launch/default, C as thumbnail-only test B. Ben watches the finished package next.",
   "stages": {
     "topic": {
       "state": "done",
@@ -70,20 +70,20 @@
       "waiting": "J6288 assembling cut v01 from the J2652 v03f-r4 rough with all 66 KEEP windows; then J6289 independent review"
     },
     "thumbnails": {
-      "state": "doing",
+      "state": "done",
       "due": "2026-12-20",
-      "owner": "Claude",
+      "owner": "codex",
       "since": "2026-12-17",
       "underway": false,
       "steps": [
-        1,
+        2,
         2
       ],
-      "steps_unit": "milestones (3-arm set staged -> panel + Chief PASS)",
-      "left": "about 1 hour",
-      "eta": "2026-12-18",
-      "waiting": "3-critic independent packaging panel (hos-013-darwin-thumbs) and Chief PASS before Ben's watch",
-      "note": "J6304 (17 Dec 2026, gemini): 3-arm Test & Compare long set A (BREAK/THE SEAL?), B (SAME/FINCH?, spotless plate02), C (LOCKED/IN 1844) minted via Flow Nano Banana 2.1 at 0 Flow credits (£0 cash, 9980->9980), visually verified with thumb_preview (168x94), style_sheet (vs live 001-004), and provisional 8:35 badge checks; masters on NAS studio-live with SHA-256 manifest (08_Thumbnails/THUMBS_INDEX_v01.json). Dispatched to 3-critic packaging panel; not yet Chief-passed."
+      "steps_unit": "milestones (v02 set staged -> independent review and Chief PASS)",
+      "left": "",
+      "eta": "",
+      "waiting": "",
+      "note": "J6390 (19 Dec 2026, codex, independent of maker claudecode): A v02 and C v02 KEEP; HOOK/BAND/PHONE/facts PASS, C closed and locked with no year, nine NAS master/sheet hashes verified. HOS PR #1218 safely merged at 01fbfcb254e0f17cbae1b702f6bc1b50a8e74019. J6308 test plan: A launch/default, C as thumbnail-only test B; finch B dropped. See jobs/reviews/J6390/REVIEW.md. No upload or Studio change; final package still requires Ben watch and release gates."
     },
     "ben_ok": {
       "state": "todo",
