@@ -1,0 +1,1 @@
+Historical checkpoint fba6ee7c was incomplete. Superseded by the completed J6496 revision described in REPORT.md and current regression evidence. No acceptance or execution permission. J5926 STOPPED; J4659 held.
