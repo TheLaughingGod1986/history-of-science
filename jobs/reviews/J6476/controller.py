@@ -73,14 +73,22 @@ def admission(config):
 
 
 def probes(config, now):
-    evidence = config.get('probes')
+    # Re-read caller-owned synthetic evidence on every guard; never a live adapter.
+    root = fixture(config)
+    probe_file = root / 'probes.json'
+    evidence = json.loads(probe_file.read_text()) if probe_file.exists() else config.get('probes')
     need(isinstance(evidence, dict) and set(evidence) == PROBES, 'complete probe set required')
     for name, probe in evidence.items():
         need(isinstance(probe, dict), 'probe record missing')
         need(type(probe.get('exit')) is int and probe['exit'] == 0, 'probe command failed')
         need(probe.get('complete') is True and probe.get('clear') is True, 'probe unknown/partial/busy')
         need(probe.get('scope') == 'whole-studio', 'probe coverage incomplete')
-        age = (now-dt.datetime.fromisoformat(probe['at'])).total_seconds()
+        try:
+            at = dt.datetime.fromisoformat(probe['at'])
+        except (KeyError, TypeError, ValueError) as exc:
+            raise Stop('invalid probe timestamp') from exc
+        need(at.tzinfo is not None and at.utcoffset() == dt.timedelta(0), 'probe requires UTC')
+        age = (now-at).total_seconds()
         need(0 <= age <= 30, 'probe stale or future')
         if name == 'prs':
             need(probe.get('pagination_exhausted') is True, 'PR pagination incomplete')
@@ -177,12 +185,20 @@ def worker(config):
             kernel.parent_twins(str(edge), {child}, deadline)
         need(snapshot(row, deadline) == first, 'source inventory changed')
     guard()
-    if config.get('fault') == 'hung-copy':
-        # Descendant stays in the worker's process group; supervisor must kill both.
-        child = subprocess.Popen([sys.executable, '-c', 'import time; time.sleep(60)'])
-        receipt(root, 'hung-copy.json', dict(worker=os.getpid(), descendant=child.pid))
-        while True:
-            time.sleep(1)
+    def copier(row, destination, timeout):
+        if config.get('fault') == 'hung-copy':
+            child = subprocess.Popen([sys.executable, '-c', 'import time; time.sleep(60)'])
+            receipt(root, 'hung-copy.json', dict(worker=os.getpid(), descendant=child.pid))
+            while True:
+                time.sleep(1)
+        return copy_fixture(row, destination, timeout)
+    def window():
+        deadline.check()
+        kernel.window_end(now())
+        return True
+    def preservation(*args):
+        probes(config, now())
+        return []  # Only after current synthetic preservation/file-pin checks succeed.
     if config.get('fault') == 'hung-verification':
         def hung_verify(*args):
             receipt(root, 'hung-verification.json', dict(worker=os.getpid()))
@@ -191,8 +207,10 @@ def worker(config):
         kernel.verify = hung_verify  # subprocess-local synthetic fault only
     result = kernel.prepare_copy(row, str(parent), str(root / 'archive'),
         dict(now=now, mounted=lambda: mount_identity(root) == pinned_mount,
-             window=lambda: True, usage=lambda *a: (guard() or []), preservation=lambda *a: []),
-        timeout=60, latest_start_s=300, row_budget=config['budget'], copy_once=copy_fixture)
+             window=window, usage=lambda *a: (guard() or []), preservation=preservation),
+        # Accepted kernel requires integer timeout >=60; outer deadline still enforces subminute fixtures.
+        timeout=max(kernel.MIN_TIMEOUT_S, math.ceil(config['budget'])),
+        latest_start_s=math.ceil(config['reserve']), row_budget=config['budget'], copy_once=copier)
     guard()
     receipt(root, 'worker-result.json', dict(result=result, mount=pinned_mount, status='synthetic_verified_only'))
 
@@ -243,10 +261,15 @@ def supervise(config, *, wall_now=None):
                     need((named.st_dev, named.st_ino) == lease_id and named.st_nlink == 1, 'lease replaced')
                     time.sleep(0.01)
                 need(process.returncode == 0, 'worker failed/interrupted')
-                # Kill any leftover descendants even after a nominal worker exit.
-                kill_group(process)
                 need(time.monotonic()-start < allowed, 'late result')
-                probes(config, utc(config, time.monotonic()-start))
+                elapsed = time.monotonic()-start
+                final_now = clock(elapsed)
+                need(final_now < utc(config).replace(hour=6, minute=0, second=0, microsecond=0)
+                     - dt.timedelta(seconds=config['reserve']), 'final reserve cutoff')
+                anchor.revalidate()
+                named = os.stat(LEASE, dir_fd=anchor.fd, follow_symlinks=False)
+                need((named.st_dev, named.st_ino) == lease_id and named.st_nlink == 1, 'final lease replaced')
+                probes(config, final_now)
                 need(mount_identity(root) == mount, 'final mount changed')
                 result = json.loads((root / 'evidence' / 'worker-result.json').read_text())
                 need(result['status'] == 'synthetic_verified_only', 'missing verified result')
@@ -254,9 +277,11 @@ def supervise(config, *, wall_now=None):
                         production_authorized=False, cleanup_authorized=False))
                 return 'synthetic_verified_only'
             finally:
-                kill_group(process)
-        except Exception:
-            receipt(root, 'TERMINAL.json', dict(status='STOP', production_authorized=False,
+                # Never signal an already reaped PID/PGID; it may have been reused.
+                if process.returncode is None:
+                    kill_group(process)
+        except Exception as exc:
+            receipt(root, 'TERMINAL.json', dict(status='STOP', error=type(exc).__name__ + ': ' + str(exc), production_authorized=False,
                                                cleanup_authorized=False))
             return 'STOP'
 

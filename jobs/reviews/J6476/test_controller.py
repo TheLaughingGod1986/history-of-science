@@ -167,3 +167,31 @@ class Controller(unittest.TestCase):
     def test_bound_helpers(self): c.bindings()
 
 if __name__=='__main__': unittest.main(verbosity=2)
+
+class Revisions(unittest.TestCase):
+    setUp = Controller.setUp
+    def test_naive_and_non_utc_probe_stop(self):
+        for stamp in ('2026-12-20T02:00:00', '2026-12-20T03:00:00+01:00'):
+            self.cfg['probes']['ps']['at'] = stamp
+            with self.assertRaises(c.Stop): c.probes(self.cfg, c.utc(self.cfg))
+
+    def test_refresh_file_rechecked(self):
+        path = self.root/'probes.json'
+        path.write_text(json.dumps(self.cfg['probes']))
+        c.probes(self.cfg, c.utc(self.cfg))
+        data = copy.deepcopy(self.cfg['probes']); data['ps']['clear'] = False
+        path.write_text(json.dumps(data))
+        with self.assertRaises(c.Stop): c.probes(self.cfg, c.utc(self.cfg))
+
+    def test_final_clock_cutoff(self):
+        def wall(elapsed):
+            if (self.root/'evidence'/'worker-result.json').exists():
+                return c.utc(self.cfg).replace(hour=5, minute=55)
+            return c.utc(self.cfg, elapsed)
+        self.assertEqual(c.supervise(self.cfg, wall_now=wall), 'STOP')
+        self.assertIn('cutoff', json.loads((self.root/'evidence'/'TERMINAL.json').read_text())['error'])
+
+    def test_no_signal_after_reap(self):
+        with patch.object(c.os, 'killpg', wraps=os.killpg) as kill:
+            self.assertEqual(c.supervise(self.cfg), 'synthetic_verified_only')
+        kill.assert_not_called()
