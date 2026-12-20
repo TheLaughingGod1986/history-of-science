@@ -1,0 +1,271 @@
+{
+  "reviewed_pr": 1222,
+  "reviewed_head": "eeb89106ba9917d8916adc96ebc799349ea54988",
+  "merge_base": "941c3978147bfbc19dd4926961a39f1ad824ed9d",
+  "expected_base": "941c3978147bfbc19dd4926961a39f1ad824ed9d",
+  "expected_accepted_head": "7c7677d4ca9370982d6d8affa1d60493528c6e36",
+  "changed_files": [
+    "jobs/reviews/J6476/ACCEPTED_TEST_RESULTS.txt",
+    "jobs/reviews/J6476/ARTIFACT_HASHES.json",
+    "jobs/reviews/J6476/AUDIT_PLAN.md",
+    "jobs/reviews/J6476/BINDINGS.json",
+    "jobs/reviews/J6476/PREFLIGHT_RESULTS.txt",
+    "jobs/reviews/J6476/REPORT.md",
+    "jobs/reviews/J6476/REPOSITORY_CHECKS.txt",
+    "jobs/reviews/J6476/TEST_RESULTS.txt",
+    "jobs/reviews/J6476/controller.py",
+    "jobs/reviews/J6476/test_controller.py"
+  ],
+  "all_under_j6476": true,
+  "hos011_and_content_ops_diff_bytes": 0,
+  "privacy_hits": {
+    "private_ipv4": [],
+    "dot_local": [],
+    "email": [],
+    "home_path": [],
+    "smb_url": [],
+    "nas_path": []
+  },
+  "bindings_all_match": true,
+  "bindings": {
+    "jobs/reviews/J5989/paired_proposal.py": {
+      "expected": "f191776ded43c56b9556e708c571dc431f3e574f1b94b199a5cbc791cf68083a",
+      "actual": "f191776ded43c56b9556e708c571dc431f3e574f1b94b199a5cbc791cf68083a",
+      "match": true
+    },
+    "jobs/reviews/J5989/sweep_unified.py": {
+      "expected": "d68003e43d22a75a03c2e388919075d0afffd69a933216ce6d5623795adff497",
+      "actual": "d68003e43d22a75a03c2e388919075d0afffd69a933216ce6d5623795adff497",
+      "match": true
+    },
+    "jobs/reviews/J5989/appledouble.py": {
+      "expected": "64a26ed34df9bb6a477de2d297ced55d624254fa10d87ae44cecf3353ba14cd9",
+      "actual": "64a26ed34df9bb6a477de2d297ced55d624254fa10d87ae44cecf3353ba14cd9",
+      "match": true
+    },
+    "jobs/reviews/J4981/r2_preflight.py": {
+      "expected": "05b09e11a87c4feb67dd5c0db9bd20f13db214f1c7b8d7fb44140f8155b6923f",
+      "actual": "05b09e11a87c4feb67dd5c0db9bd20f13db214f1c7b8d7fb44140f8155b6923f",
+      "match": true
+    },
+    "jobs/reviews/J4981/roots_r2.json": {
+      "expected": "8021031b0f6445842f1ffec1083e3575a235cd18516803ad34b63de181fb90e1",
+      "actual": "8021031b0f6445842f1ffec1083e3575a235cd18516803ad34b63de181fb90e1",
+      "match": true
+    },
+    "jobs/reviews/J5926/local_status.json": {
+      "expected": "3d32f38157f86085bc06f76b2435a1fb853326d2be1ef54bb23fb744ce84da10",
+      "actual": "3d32f38157f86085bc06f76b2435a1fb853326d2be1ef54bb23fb744ce84da10",
+      "match": true
+    },
+    "jobs/reviews/J6472/REVIEW.md": {
+      "expected": "7768a3922b12cda26ee98f93f78c69282565187606471c84ea700eb8f66db17d",
+      "actual": "7768a3922b12cda26ee98f93f78c69282565187606471c84ea700eb8f66db17d",
+      "match": true
+    }
+  },
+  "artifacts_all_match": true,
+  "artifacts": {
+    "ACCEPTED_TEST_RESULTS.txt": {
+      "expected": "934c62d27b3f146c23c09a01c3631d6c8a790c91d176f71a86c4b7cbc0c3a9c7",
+      "actual": "934c62d27b3f146c23c09a01c3631d6c8a790c91d176f71a86c4b7cbc0c3a9c7",
+      "match": true
+    },
+    "AUDIT_PLAN.md": {
+      "expected": "f703fa12150e66525a6a435ebc67585a15b2c6e6951a8465caa0ac72175a2507",
+      "actual": "f703fa12150e66525a6a435ebc67585a15b2c6e6951a8465caa0ac72175a2507",
+      "match": true
+    },
+    "BINDINGS.json": {
+      "expected": "adb569d30716eff1039c24353c6c8359632b7883e735108c144e7767f42d3ba9",
+      "actual": "adb569d30716eff1039c24353c6c8359632b7883e735108c144e7767f42d3ba9",
+      "match": true
+    },
+    "PREFLIGHT_RESULTS.txt": {
+      "expected": "c8cbfe0a30e91938287dd8ce1a28788ce3d3417798803e9dfbf95e9c883b895e",
+      "actual": "c8cbfe0a30e91938287dd8ce1a28788ce3d3417798803e9dfbf95e9c883b895e",
+      "match": true
+    },
+    "REPORT.md": {
+      "expected": "740424ddf0706b8fe0577db878604eb4bd726f22484c1fdf2c9fbfbd76f2faff",
+      "actual": "740424ddf0706b8fe0577db878604eb4bd726f22484c1fdf2c9fbfbd76f2faff",
+      "match": true
+    },
+    "REPOSITORY_CHECKS.txt": {
+      "expected": "b09ed4577ed1b768c1357487dcf252a14d4d323e2e88530ba771abf8062cd003",
+      "actual": "b09ed4577ed1b768c1357487dcf252a14d4d323e2e88530ba771abf8062cd003",
+      "match": true
+    },
+    "TEST_RESULTS.txt": {
+      "expected": "4e364d7d2d03cd6ae068490b79a2d65cb1750842392cf0c0f90af8c9bfdd6fd0",
+      "actual": "4e364d7d2d03cd6ae068490b79a2d65cb1750842392cf0c0f90af8c9bfdd6fd0",
+      "match": true
+    },
+    "controller.py": {
+      "expected": "2663e1101b3b1363e196d8e3c17c1155b2fae8a034d26ccecde9ed10042f7850",
+      "actual": "2663e1101b3b1363e196d8e3c17c1155b2fae8a034d26ccecde9ed10042f7850",
+      "match": true
+    },
+    "test_controller.py": {
+      "expected": "71d3fbabcfd8c84bdd096496290e98a44bc5b995438b900f02fa7d0d8ea74aab",
+      "actual": "71d3fbabcfd8c84bdd096496290e98a44bc5b995438b900f02fa7d0d8ea74aab",
+      "match": true
+    }
+  },
+  "manifest_partition": {
+    "total_rows": 17,
+    "retained_count": 13,
+    "retained_rows": [
+      1,
+      4,
+      6,
+      7,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+    ],
+    "removed_count": 4,
+    "removed_rows": [
+      2,
+      3,
+      5,
+      8
+    ],
+    "file_only_rows": [
+      16,
+      17
+    ],
+    "metadata_collision_rows": [
+      1,
+      2,
+      3,
+      6
+    ]
+  },
+  "suite_reruns": {
+    "controller_tests_exit": 0,
+    "controller_tests_summary": [
+      "Ran 22 tests in 2.203s",
+      "",
+      "OK"
+    ],
+    "accepted_j5989_tests_exit": 0,
+    "accepted_j5989_tests_summary": [
+      "Ran 111 tests in 0.334s",
+      "",
+      "OK"
+    ],
+    "preflight_selftest_exit": 0,
+    "preflight_selftest_last_line": "{\"checks\": 67, \"failed\": []}"
+  },
+  "adversarial_probes": {
+    "F1a_hung_copy_phase_bypass": {
+      "supervise": "STOP",
+      "dest_dir_exists": true,
+      "dest_entries": [],
+      "descendant_alive_after_stop": false
+    },
+    "F1b_hung_verification_no_descendant": {
+      "supervise": "STOP",
+      "dest_entries": [
+        "SHA256SUMS.txt",
+        "payload.txt"
+      ],
+      "receipt_keys": [
+        "worker"
+      ]
+    },
+    "F2a_post_exit_wall_0630_accepted": {
+      "supervise": "synthetic_verified_only",
+      "terminal_status": "synthetic_verified_only"
+    },
+    "F2b_wall_rollback_prev_day_accepted": {
+      "supervise": "synthetic_verified_only",
+      "terminal_status": "synthetic_verified_only"
+    },
+    "F3a_transient_mount_swap_accepted": {
+      "supervise": "synthetic_verified_only",
+      "worker_mount_token": "fixture-mount-v2",
+      "supervisor_mount_token": "fixture-mount-v1"
+    },
+    "F3b_preexisting_terminal_copies_then_crashes": {
+      "supervise": null,
+      "exception": "FileExistsError: [Errno 17] File exists: 'TERMINAL.json'",
+      "dest_entries": [
+        "SHA256SUMS.txt",
+        "payload.txt"
+      ]
+    },
+    "F3c_stop_receipt_no_diagnostics": {
+      "supervise": "STOP",
+      "terminal_json": {
+        "cleanup_authorized": false,
+        "production_authorized": false,
+        "status": "STOP"
+      }
+    },
+    "F4a_shared_archive_mutated_before_stop": {
+      "supervise": "STOP",
+      "archive_entries_after_stop": [
+        "2026-12-19",
+        "2026-12-20"
+      ],
+      "created_2026_12_20_before_stop": true,
+      "edge_0_owned_written": true
+    },
+    "F4b_parent_twins_records_discarded": {
+      "supervise": "synthetic_verified_only",
+      "evidence_files": [
+        "STOP.json",
+        "TERMINAL.json",
+        "config.json",
+        "edge-0-intent.json",
+        "edge-0-owned.json",
+        "edge-1-intent.json",
+        "edge-1-owned.json",
+        "edge-2-intent.json",
+        "edge-2-owned.json",
+        "source-first.json",
+        "source-second.json",
+        "worker-result.json"
+      ],
+      "worker_result_keys": [
+        "mount",
+        "result",
+        "status"
+      ]
+    },
+    "F5a_admission_prepare_copy_mismatch": {
+      "admission_allowed_s": 40,
+      "supervise": "STOP",
+      "dest_dir_created_before_stop": true,
+      "dest_entries": []
+    },
+    "F5b_probe_timestamp_edges": {
+      "naive_string": "TypeError: can't subtract offset-naive and offset-aware datetimes",
+      "none_val": "TypeError: fromisoformat: argument must be str",
+      "future_5s": "Stop: probe stale or future",
+      "non_utc_offset_same_instant": "ACCEPTED"
+    },
+    "P_literal_dotunderscore_fail_closed": {
+      "sub_dotunderscore": {
+        "supervise": "STOP",
+        "archive_empty": true
+      },
+      "top_dotunderscore": {
+        "supervise": "STOP",
+        "archive_empty": true
+      },
+      "dir_dotunderscore": {
+        "supervise": "STOP",
+        "archive_empty": true
+      }
+    }
+  }
+}
