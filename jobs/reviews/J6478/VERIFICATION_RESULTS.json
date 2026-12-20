@@ -1,0 +1,259 @@
+{
+  "adversarial_probes": {
+    "probe_A_hung_phase_coverage": {
+      "hung_copy_descendant_pid_alive_after_stop": false,
+      "hung_copy_dest_files": [],
+      "hung_copy_entered_prepare_copy": false,
+      "hung_copy_result": "STOP",
+      "hung_verification_dest_files": [
+        "SHA256SUMS.txt",
+        "payload.txt"
+      ],
+      "hung_verification_entered_verify_after_copy_and_sums": true,
+      "hung_verification_result": "STOP"
+    },
+    "probe_B_post_exit_0555_bypass": {
+      "accepted_despite_wall_clock_at_0555_on_exit": true,
+      "supervise_return": "synthetic_verified_only",
+      "terminal_status": "synthetic_verified_only"
+    },
+    "probe_C_double_kill_group_after_reap": {
+      "killpg_call_count": 2,
+      "same_pgid_killed_twice": true,
+      "supervise_return": "synthetic_verified_only"
+    },
+    "probe_D_timeout_expired_releases_lease_and_swallows_reason": {
+      "has_diagnostic_reason": false,
+      "lease_released_despite_kill_timeout": true,
+      "supervise_return": "STOP",
+      "terminal_json": {
+        "cleanup_authorized": false,
+        "production_authorized": false,
+        "status": "STOP"
+      }
+    },
+    "probe_E_probes_clock_and_static_limits": {
+      "future_at_exception": "Stop: probe stale or future",
+      "naive_at_exception": "TypeError: can't subtract offset-naive and offset-aware datetimes",
+      "non_utc_err": null,
+      "non_utc_offset_accepted": true,
+      "static_probes_fail_at_elapsed_31s": "Stop: probe stale or future"
+    },
+    "probe_F_reserve_timeout_disconnect": {
+      "admission_boundary_checks": {
+        "05:49:50_r600_b10": {
+          "admitted": true,
+          "allowed": 10
+        },
+        "05:49:55_r600_b10": {
+          "admitted": false,
+          "error": "insufficient full row budget"
+        },
+        "05:54:55_r300_b10": {
+          "admitted": false,
+          "error": "insufficient full row budget"
+        }
+      },
+      "config_budget": 120,
+      "config_reserve": 600,
+      "prepare_copy_received": {
+        "latest_start_s": 300,
+        "preservation_stub_returns_empty": true,
+        "row_budget": 120,
+        "timeout": 60,
+        "window_stub_returns_true": true
+      }
+    },
+    "probe_G_literal_dotunderscore": {
+      "root_literal_dotunderscore": {
+        "archive_empty": true,
+        "exact_message": "literal dotunderscore STOP before copy",
+        "stopped": true
+      },
+      "subdir_literal_dotunderscore": {
+        "archive_empty": true,
+        "exact_message": "literal dotunderscore STOP before copy",
+        "stopped": true
+      }
+    },
+    "probe_H_direct_worker_cli_bypass": {
+      "returncode": 0,
+      "stop_json_existed": false,
+      "worker_result_written_while_lease_held_by_other": true
+    },
+    "probe_I_preexisting_terminal_without_stop": {
+      "archive_mutated_before_failure": true,
+      "supervise_return": null,
+      "unhandled_exception": "FileExistsError: [Errno 17] File exists: 'TERMINAL.json'",
+      "worker_result_written_before_failure": true
+    },
+    "probe_J_shared_archive_worker_mount_and_symlink": {
+      "shared_archive_sibling_result": "STOP",
+      "symlink_in_fixture_copier_stop": "fixture copier rejects symlinks",
+      "unrelated_sibling_preserved": true,
+      "worker_side_mount_change_stop": "mount changed"
+    }
+  },
+  "git_and_hashes": {
+    "all_artifact_hashes_match": true,
+    "all_bindings_match": true,
+    "artifact_hashes": {
+      "ACCEPTED_TEST_RESULTS.txt": {
+        "actual": "934c62d27b3f146c23c09a01c3631d6c8a790c91d176f71a86c4b7cbc0c3a9c7",
+        "expected": "934c62d27b3f146c23c09a01c3631d6c8a790c91d176f71a86c4b7cbc0c3a9c7",
+        "match": true
+      },
+      "AUDIT_PLAN.md": {
+        "actual": "f703fa12150e66525a6a435ebc67585a15b2c6e6951a8465caa0ac72175a2507",
+        "expected": "f703fa12150e66525a6a435ebc67585a15b2c6e6951a8465caa0ac72175a2507",
+        "match": true
+      },
+      "BINDINGS.json": {
+        "actual": "adb569d30716eff1039c24353c6c8359632b7883e735108c144e7767f42d3ba9",
+        "expected": "adb569d30716eff1039c24353c6c8359632b7883e735108c144e7767f42d3ba9",
+        "match": true
+      },
+      "PREFLIGHT_RESULTS.txt": {
+        "actual": "c8cbfe0a30e91938287dd8ce1a28788ce3d3417798803e9dfbf95e9c883b895e",
+        "expected": "c8cbfe0a30e91938287dd8ce1a28788ce3d3417798803e9dfbf95e9c883b895e",
+        "match": true
+      },
+      "REPORT.md": {
+        "actual": "740424ddf0706b8fe0577db878604eb4bd726f22484c1fdf2c9fbfbd76f2faff",
+        "expected": "740424ddf0706b8fe0577db878604eb4bd726f22484c1fdf2c9fbfbd76f2faff",
+        "match": true
+      },
+      "REPOSITORY_CHECKS.txt": {
+        "actual": "b09ed4577ed1b768c1357487dcf252a14d4d323e2e88530ba771abf8062cd003",
+        "expected": "b09ed4577ed1b768c1357487dcf252a14d4d323e2e88530ba771abf8062cd003",
+        "match": true
+      },
+      "TEST_RESULTS.txt": {
+        "actual": "4e364d7d2d03cd6ae068490b79a2d65cb1750842392cf0c0f90af8c9bfdd6fd0",
+        "expected": "4e364d7d2d03cd6ae068490b79a2d65cb1750842392cf0c0f90af8c9bfdd6fd0",
+        "match": true
+      },
+      "controller.py": {
+        "actual": "2663e1101b3b1363e196d8e3c17c1155b2fae8a034d26ccecde9ed10042f7850",
+        "expected": "2663e1101b3b1363e196d8e3c17c1155b2fae8a034d26ccecde9ed10042f7850",
+        "match": true
+      },
+      "test_controller.py": {
+        "actual": "71d3fbabcfd8c84bdd096496290e98a44bc5b995438b900f02fa7d0d8ea74aab",
+        "expected": "71d3fbabcfd8c84bdd096496290e98a44bc5b995438b900f02fa7d0d8ea74aab",
+        "match": true
+      }
+    },
+    "artifact_hashes_json_sha256": "12694ae2f560ecfbadbb2fa3b61917e29ff0914973294f5ffb2291ad62dc8d1a",
+    "audit_plan_check": {
+      "file_only_rows": [
+        16,
+        17
+      ],
+      "local_status_count": 17,
+      "metadata_collision_rows": [
+        1,
+        2,
+        3,
+        6
+      ],
+      "removed_count_doc": 4,
+      "removed_exact_match": true,
+      "retained_count_doc": 13,
+      "retained_exact_match": true,
+      "roots_r2_count": 17
+    },
+    "bindings_accepted_head_match": true,
+    "bindings_base_match": true,
+    "bindings_files": {
+      "jobs/reviews/J4981/r2_preflight.py": {
+        "expected": "05b09e11a87c4feb67dd5c0db9bd20f13db214f1c7b8d7fb44140f8155b6923f",
+        "matches_base": true,
+        "matches_pr": true
+      },
+      "jobs/reviews/J4981/roots_r2.json": {
+        "expected": "8021031b0f6445842f1ffec1083e3575a235cd18516803ad34b63de181fb90e1",
+        "matches_base": true,
+        "matches_pr": true
+      },
+      "jobs/reviews/J5926/local_status.json": {
+        "expected": "3d32f38157f86085bc06f76b2435a1fb853326d2be1ef54bb23fb744ce84da10",
+        "matches_base": true,
+        "matches_pr": true
+      },
+      "jobs/reviews/J5989/appledouble.py": {
+        "expected": "64a26ed34df9bb6a477de2d297ced55d624254fa10d87ae44cecf3353ba14cd9",
+        "matches_base": true,
+        "matches_j5989": true,
+        "matches_pr": true
+      },
+      "jobs/reviews/J5989/paired_proposal.py": {
+        "expected": "f191776ded43c56b9556e708c571dc431f3e574f1b94b199a5cbc791cf68083a",
+        "matches_base": true,
+        "matches_j5989": true,
+        "matches_pr": true
+      },
+      "jobs/reviews/J5989/sweep_unified.py": {
+        "expected": "d68003e43d22a75a03c2e388919075d0afffd69a933216ce6d5623795adff497",
+        "matches_base": true,
+        "matches_j5989": true,
+        "matches_pr": true
+      },
+      "jobs/reviews/J6472/REVIEW.md": {
+        "expected": "7768a3922b12cda26ee98f93f78c69282565187606471c84ea700eb8f66db17d",
+        "matches_base": true,
+        "matches_pr": true
+      }
+    },
+    "content_ops_diff": [],
+    "head_parent": "941c3978147bfbc19dd4926961a39f1ad824ed9d",
+    "hos011_manifest_schedule": "2026-12-17T18:00:00.000Z",
+    "hos011_manifest_sha256": "6fc1bdeb75c4c5faa56eadde49aa061036eba843f08c1b6b9a046e1b1b28c6dd",
+    "hos011_manifest_unchanged": true,
+    "merge_base": "941c3978147bfbc19dd4926961a39f1ad824ed9d",
+    "outside_j6476_files": [],
+    "pr_file_count": 10,
+    "pr_files": [
+      "jobs/reviews/J6476/ACCEPTED_TEST_RESULTS.txt",
+      "jobs/reviews/J6476/ARTIFACT_HASHES.json",
+      "jobs/reviews/J6476/AUDIT_PLAN.md",
+      "jobs/reviews/J6476/BINDINGS.json",
+      "jobs/reviews/J6476/PREFLIGHT_RESULTS.txt",
+      "jobs/reviews/J6476/REPORT.md",
+      "jobs/reviews/J6476/REPOSITORY_CHECKS.txt",
+      "jobs/reviews/J6476/TEST_RESULTS.txt",
+      "jobs/reviews/J6476/controller.py",
+      "jobs/reviews/J6476/test_controller.py"
+    ],
+    "privacy_hits": {
+      "dot_local": [],
+      "private_ipv4": [],
+      "real_email": [],
+      "smb_or_afp": [],
+      "users_home": []
+    },
+    "resolved_base": "941c3978147bfbc19dd4926961a39f1ad824ed9d",
+    "resolved_head": "eeb89106ba9917d8916adc96ebc799349ea54988",
+    "resolved_j5989": "7c7677d4ca9370982d6d8affa1d60493528c6e36"
+  },
+  "review_job": "J6478",
+  "reviewed_pr": 1222,
+  "reviewer": "gemini",
+  "targeted_suites": {
+    "accepted_j5989_tests": {
+      "ok": true,
+      "ran": 111,
+      "returncode": 0
+    },
+    "controller_tests": {
+      "ok": true,
+      "ran": 22,
+      "returncode": 0
+    },
+    "j4981_preflight_selftest": {
+      "last_line": "{\"checks\": 67, \"failed\": []}",
+      "ok": true,
+      "returncode": 0
+    }
+  }
+}
