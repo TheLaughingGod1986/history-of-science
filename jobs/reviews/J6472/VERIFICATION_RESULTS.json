@@ -1,0 +1,384 @@
+{
+  "adversarial_checks": {
+    "H2_H3_monotonic_and_file_only": {
+      "file_only_unreadable_parent": {
+        "dest_entries": [
+          "SHA256SUMS.txt",
+          "keep.bin"
+        ],
+        "payload_keys": [
+          "keep.bin"
+        ],
+        "sibling_copied": false,
+        "status": "proposal_verified_only"
+      },
+      "monotonic_exhaust_after_copy": {
+        "error": "Stop: deadline STOP",
+        "is_Stop": true,
+        "rejected": true
+      },
+      "monotonic_exhaust_before_write": {
+        "copy_ran": false,
+        "dest_created": false,
+        "error": "Stop: deadline STOP",
+        "is_Stop": true,
+        "rejected": true
+      }
+    },
+    "finding_A_boolean_exit_rejection": {
+      "exit_0_float": {
+        "accepted": false,
+        "error": "Stop: copy failed, partial destination retained: {'exit': 0.0, 'timed_out': False, 'stderr': ''}",
+        "is_Stop": true
+      },
+      "exit_1": {
+        "accepted": false,
+        "error": "Stop: copy failed, partial destination retained: {'exit': 1, 'timed_out': False, 'stderr': ''}",
+        "is_Stop": true
+      },
+      "exit_False": {
+        "accepted": false,
+        "error": "Stop: copy failed, partial destination retained: {'exit': False, 'timed_out': False, 'stderr': ''}",
+        "is_Stop": true
+      },
+      "exit_None": {
+        "accepted": false,
+        "error": "Stop: copy failed, partial destination retained: {'exit': None, 'timed_out': False, 'stderr': ''}",
+        "is_Stop": true
+      },
+      "exit_True": {
+        "accepted": false,
+        "error": "Stop: copy failed, partial destination retained: {'exit': True, 'timed_out': False, 'stderr': ''}",
+        "is_Stop": true
+      },
+      "timed_out_0": {
+        "accepted": false,
+        "error": "Stop: copy failed, partial destination retained: {'exit': 0, 'timed_out': 0, 'stderr': ''}",
+        "is_Stop": true
+      },
+      "timed_out_True": {
+        "accepted": false,
+        "error": "Stop: copy failed, partial destination retained: {'exit': 0, 'timed_out': True, 'stderr': ''}",
+        "is_Stop": true
+      },
+      "valid_exit_0": {
+        "accepted": true,
+        "status": "proposal_verified_only"
+      }
+    },
+    "finding_B_prewrite_source_validation": {
+      "ambiguous_root_pair": {
+        "copy_ran": false,
+        "dest_created": false,
+        "error": "Stop: ambiguous payload/twin namespace",
+        "is_Stop": true
+      },
+      "ambiguous_subdir_pair": {
+        "copy_ran": false,
+        "dest_created": false,
+        "error": "Stop: ambiguous payload/twin namespace",
+        "is_Stop": true
+      },
+      "depth65_in_source": {
+        "copy_ran": false,
+        "dest_created": false,
+        "error": "Stop: path alias",
+        "is_Stop": true
+      },
+      "edge_subdir_literal_dotunderscore": {
+        "copy_ran": true,
+        "dest_created": true,
+        "error": "Stop: ambiguous payload/twin namespace",
+        "is_Stop": true
+      },
+      "entry_bound_before_write": {
+        "copy_ran": false,
+        "dest_created": false,
+        "error": "Stop: source entry bound",
+        "is_Stop": true
+      },
+      "noncanonical_double_slash_rel": {
+        "copy_ran": false,
+        "dest_created": false,
+        "error": "Stop: path alias",
+        "is_Stop": true
+      },
+      "sums_twin_in_source": {
+        "copy_ran": false,
+        "dest_created": false,
+        "error": "Stop: reserved sums sidecar exists in source",
+        "is_Stop": true
+      }
+    },
+    "finding_C_parent_twins": {
+      "bounded_short_reads": {
+        "attribute": "com.apple.provenance",
+        "keys": [
+          "attribute",
+          "identity",
+          "layout",
+          "partner",
+          "partner_identity",
+          "sha256",
+          "type",
+          "value_sha256"
+        ],
+        "layout": "4096B/rsrc286",
+        "read_call_count": 484,
+        "type": "AppleDouble-v2",
+        "value_sha256_matches": true
+      },
+      "deadline_mid_short_read": {
+        "error": "Stop: deadline STOP",
+        "is_Stop": true,
+        "reads_before_stop": 3,
+        "rejected": true
+      },
+      "fifo_parent_twin": {
+        "error": "Stop: invalid parent twin",
+        "is_Stop": true,
+        "rejected": true
+      },
+      "hardlinked_parent_twin": {
+        "error": "Stop: invalid parent twin",
+        "is_Stop": true,
+        "rejected": true
+      },
+      "malformed_parent_twin": {
+        "error": "Stop: unsupported parent twin",
+        "is_Stop": true,
+        "rejected": true
+      },
+      "missing_owned_component": {
+        "error": "Stop: owned component unavailable",
+        "is_Stop": true,
+        "rejected": true
+      },
+      "parent_twin_vlen_enforcement": {
+        "1": {
+          "accepted": false,
+          "error": "Stop: parent provenance length",
+          "is_Stop": true
+        },
+        "10": {
+          "accepted": false,
+          "error": "Stop: parent provenance length",
+          "is_Stop": true
+        },
+        "11": {
+          "accepted": true,
+          "keys": [
+            "attribute",
+            "identity",
+            "layout",
+            "partner",
+            "partner_identity",
+            "sha256",
+            "type",
+            "value_sha256"
+          ]
+        },
+        "12": {
+          "accepted": false,
+          "error": "Stop: parent provenance length",
+          "is_Stop": true
+        },
+        "128": {
+          "accepted": false,
+          "error": "Stop: parent provenance length",
+          "is_Stop": true
+        }
+      },
+      "trailing_deadline": {
+        "error": "Stop: deadline STOP",
+        "is_Stop": true,
+        "rejected": true
+      },
+      "twinless_child_swap": {
+        "error": "Stop: parent twins changed at final verification",
+        "is_Stop": true,
+        "rejected": true
+      },
+      "twinless_parent_swap": {
+        "error": "Stop: parent twins changed at final verification",
+        "is_Stop": true,
+        "rejected": true
+      }
+    },
+    "finding_D_double_slash_and_canonical_boundaries": {
+      "check_ancestors_dotdot": {
+        "error": "Stop: canonical absolute paths required",
+        "is_Stop": true,
+        "rejected": true
+      },
+      "check_ancestors_double_slash_dest": {
+        "error": "Stop: canonical absolute paths required",
+        "is_Stop": true,
+        "rejected": true
+      },
+      "check_ancestors_trailing_slash": {
+        "error": "Stop: canonical absolute paths required",
+        "is_Stop": true,
+        "rejected": true
+      },
+      "checked_paths_archive_double_slash": {
+        "error": "Stop: canonical absolute paths required",
+        "is_Stop": true,
+        "rejected": true
+      },
+      "checked_paths_dest_double_slash": {
+        "error": "Stop: canonical absolute paths required",
+        "is_Stop": true,
+        "rejected": true
+      },
+      "checked_paths_root_double_slash_parent_overlap": {
+        "error": "Stop: canonical absolute paths required",
+        "is_Stop": true,
+        "rejected": true
+      },
+      "prepare_copy_archive_double_slash": {
+        "copy_ran": false,
+        "dest_created": false,
+        "error": "Stop: canonical absolute paths required",
+        "is_Stop": true,
+        "rejected": true
+      },
+      "prepare_copy_dest_double_slash": {
+        "copy_ran": false,
+        "dest_created": false,
+        "error": "Stop: canonical absolute paths required",
+        "is_Stop": true,
+        "rejected": true
+      },
+      "prepare_copy_root_double_slash": {
+        "copy_ran": false,
+        "dest_created": false,
+        "error": "Stop: canonical absolute paths required",
+        "is_Stop": true,
+        "rejected": true
+      },
+      "save_receipt_dest_dotdot": {
+        "error": "Stop: canonical receipt boundary required",
+        "is_Stop": true,
+        "rejected": true,
+        "wrote_file": false
+      },
+      "save_receipt_dest_double_slash_parent": {
+        "error": "Stop: canonical receipt boundary required",
+        "is_Stop": true,
+        "rejected": true,
+        "wrote_file": false
+      },
+      "save_receipt_dest_trailing_slash": {
+        "error": "Stop: canonical receipt boundary required",
+        "is_Stop": true,
+        "rejected": true,
+        "wrote_file": false
+      },
+      "save_receipt_source_double_slash_parent": {
+        "error": "Stop: canonical receipt boundary required",
+        "is_Stop": true,
+        "rejected": true,
+        "wrote_file": false
+      }
+    }
+  },
+  "git_and_hashes": {
+    "blob_sha256": {
+      "OBSERVED_FORMAT.json": "d114c5cdf8fd6dc73465cc0008b5e754e90e28722e3fcd9390f23440c4906cc8",
+      "PREFLIGHT_RESULTS.txt": "c8cbfe0a30e91938287dd8ce1a28788ce3d3417798803e9dfbf95e9c883b895e",
+      "REPOSITORY_CHECKS.txt": "c554437643d682358a68b5daf30ef443aea6e4b2431cef7f5f1f019fef5875ce",
+      "REVIEW.md": "65734348f561fcbe6d524bd67d857e8052d532a1cc57f0ac2f1af4891b3a0efe",
+      "TEST_RESULTS.txt": "e54bd04486c8af4c357c2f8db85d673755fdd818d02ef3cd7f92ccb7883e71b3",
+      "appledouble.py": "64a26ed34df9bb6a477de2d297ced55d624254fa10d87ae44cecf3353ba14cd9",
+      "paired_proposal.py": "f191776ded43c56b9556e708c571dc431f3e574f1b94b199a5cbc791cf68083a",
+      "sweep_unified.py": "d68003e43d22a75a03c2e388919075d0afffd69a933216ce6d5623795adff497",
+      "test_copy_regressions.py": "11ac74775814d4e3e100b0941a78bdf2aee7bba0cf21bcced7df018132689020",
+      "test_paired_proposal.py": "78948d8d6ac97dbf848f548b4d4392badd2bd5d0afc6c367bf73801ae962838d",
+      "test_review_fixes.py": "71b0ccd4482b8d3138d477b72eb1c9740ab054c7aaa7edfca43e5d198ea459d0",
+      "test_revision.py": "858d22b114b41c88a057cbcc6d66629c290370dd55f3c555913673563cd95c5b"
+    },
+    "checked_head": "7c7677d4ca9370982d6d8affa1d60493528c6e36",
+    "diff_file_count": 13,
+    "diff_files": [
+      "jobs/reviews/J5989/HASHES.json",
+      "jobs/reviews/J5989/OBSERVED_FORMAT.json",
+      "jobs/reviews/J5989/PREFLIGHT_RESULTS.txt",
+      "jobs/reviews/J5989/REPOSITORY_CHECKS.txt",
+      "jobs/reviews/J5989/REVIEW.md",
+      "jobs/reviews/J5989/TEST_RESULTS.txt",
+      "jobs/reviews/J5989/appledouble.py",
+      "jobs/reviews/J5989/paired_proposal.py",
+      "jobs/reviews/J5989/sweep_unified.py",
+      "jobs/reviews/J5989/test_copy_regressions.py",
+      "jobs/reviews/J5989/test_paired_proposal.py",
+      "jobs/reviews/J5989/test_review_fixes.py",
+      "jobs/reviews/J5989/test_revision.py"
+    ],
+    "hashes_json_entries": 12,
+    "hashes_json_extra": [],
+    "hashes_json_mismatches": [],
+    "hashes_json_missing": [],
+    "hos011_schedule_past_disclosure": {
+      "manifest_identical_to_base": true,
+      "manifest_identical_to_origin_main": true,
+      "manifest_schedule": "2026-12-17T18:00:00.000Z",
+      "repo_checks_records_schedule_past_fail": true,
+      "review_md_discloses_schedule_past": true,
+      "zero_diff_in_02_or_07": true
+    },
+    "j4981_preflight_unchanged": true,
+    "j5926_sweep_unchanged": true,
+    "j5983_touched": [],
+    "last_commit_files": [
+      "jobs/reviews/J5989/HASHES.json",
+      "jobs/reviews/J5989/REPOSITORY_CHECKS.txt",
+      "jobs/reviews/J5989/REVIEW.md",
+      "jobs/reviews/J5989/TEST_RESULTS.txt",
+      "jobs/reviews/J5989/paired_proposal.py",
+      "jobs/reviews/J5989/sweep_unified.py",
+      "jobs/reviews/J5989/test_review_fixes.py"
+    ],
+    "merge_base": "78832a27b1aa0ed74e845e3daf928097c95b4036",
+    "outside_j5989": [],
+    "parent_commit": "1e0585b7577e2b3d6076f7ef40cac86151a52d77",
+    "parent_matches_j5998_head": true,
+    "privacy": {
+      "email_count": 0,
+      "home_path_count": 0,
+      "ipv4_private_count": 0,
+      "local_checkout_markers_in_repo_checks": 1,
+      "local_domain_count": 0,
+      "observed_raw_metadata_published": false,
+      "observed_sha256_matches_j5984": true,
+      "share_url_count": 0,
+      "synthetic_scratch_markers_in_repo_checks": 12,
+      "volumes_data_count": 0,
+      "volumes_miniwork_count": 0
+    }
+  },
+  "job": "J6472",
+  "producer_suites": {
+    "new_regressions_in_test_review_fixes": 15,
+    "per_file_unique_counts": {
+      "test_copy_regressions.py": 28,
+      "test_paired_proposal.py": 26,
+      "test_review_fixes.py": 15,
+      "test_revision.py": 18
+    },
+    "preflight_returncode": 0,
+    "preflight_summary": {
+      "checks": 67,
+      "failed": []
+    },
+    "unittest_inherited_executions": 24,
+    "unittest_ok": true,
+    "unittest_ran": 111,
+    "unittest_returncode": 0,
+    "unittest_seconds": 0.308,
+    "unittest_unique_methods": 87
+  },
+  "recommendation": "ACCEPT",
+  "reviewed_pr": 1131,
+  "reviewer": "gemini"
+}
