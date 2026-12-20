@@ -62,12 +62,21 @@ def payload(row):
     require(pf.SUMS not in inv, 'reserved SHA256SUMS.txt exists in source')
     require(all('\n' not in p and '\r' not in p and '\\' not in p for p in inv),
             'source filename cannot be represented unambiguously in sums')
+    require(len(inv) < pp.MAX_ENTRIES, 'source entry bound')
+    require('._' + pf.SUMS not in inv, 'reserved sums sidecar exists in source')
+    for path in inv:
+        parts = pp.canonical(path)
+        if parts[-1].startswith('._'):
+            partner = '/'.join(parts[:-1] + [parts[-1][2:]])
+            require(partner not in inv, 'ambiguous payload/twin namespace')
     return {path: ('dir', '') if entry[0] == 'dir' else entry for path, entry in inv.items()}
 
 
 def check_ancestors(row, dest, archive):
     root = os.path.abspath(os.path.expanduser(row['root']))
-    require(os.path.isabs(dest) and os.path.isabs(archive), 'absolute paths required')
+    for path in (root, dest, archive):
+        require(os.path.isabs(path) and not path.startswith('//') and os.path.normpath(path) == path,
+                'canonical absolute paths required')
     require(os.path.commonpath([dest, archive]) == archive and dest != archive, 'destination outside archive')
     for path in (root, archive, dest):
         current = '/'
@@ -80,7 +89,9 @@ def check_ancestors(row, dest, archive):
 
 def checked_paths(row, dest, archive):
     root = os.path.abspath(os.path.expanduser(row['root']))
-    dest, archive = os.path.abspath(dest), os.path.abspath(archive)
+    for path in (root, dest, archive):
+        require(os.path.isabs(path) and not path.startswith('//') and os.path.normpath(path) == path,
+                'canonical absolute paths required')
     dest_id = row.get('archive_destination_id')
     require(isinstance(dest_id, str) and dest_id and '/' not in dest_id and dest_id not in ('.', '..'),
             'manifest row has no valid archive_destination_id')
@@ -151,14 +162,16 @@ def _parent_twins_pass(parent, created_components, deadline):
     require(isinstance(created_components, (set, frozenset)) and created_components, 'creation evidence required')
     for name in created_components:
         require(len(pp.canonical(name)) == 1 and not name.startswith('._'), 'invalid owned component')
-    records = {}
+    records, partner_identities = {}, {}
     with pp.Anchor(parent) as anchor:
         parent_identity = pp.identity(os.fstat(anchor.fd))
         names = set(os.listdir(anchor.fd))
         require(names <= created_components | {'._'+n for n in created_components}, 'unknown namespace entry')
         for name in created_components:
             deadline.check()
-            st = os.stat(name, dir_fd=anchor.fd, follow_symlinks=False)
+            try: st = os.stat(name, dir_fd=anchor.fd, follow_symlinks=False)
+            except OSError as e: raise Stop('owned component unavailable') from e
+            partner_identities[name] = pp.identity(st)
             require(stat.S_ISDIR(st.st_mode), 'namespace component not directory')
             twin = '._'+name
             if twin not in names: continue
@@ -166,17 +179,28 @@ def _parent_twins_pass(parent, created_components, deadline):
             try:
                 before = os.fstat(fd)
                 require(stat.S_ISREG(before.st_mode) and before.st_nlink == 1 and before.st_size == 4096, 'invalid parent twin')
-                data = os.read(fd, 4097)
+                chunks, size = [], 0
+                while size < 4097:
+                    deadline.check()
+                    chunk = os.read(fd, 4097 - size)
+                    if not chunk: break
+                    chunks.append(chunk)
+                    size += len(chunk)
+                data = b''.join(chunks)
                 require(pp.identity(os.fstat(fd)) == pp.identity(before), 'parent twin changed')
-                parsed = ad.parse(data)
+                try: parsed = ad.parse(data)
+                except (ad.Reject, ValueError) as e: raise Stop('unsupported parent twin') from e
                 require(len(parsed['value']) == 11, 'parent provenance length')
                 require(pp.identity(os.stat(twin, dir_fd=anchor.fd, follow_symlinks=False)) == pp.identity(before), 'parent twin replaced')
-                records[twin] = dict(partner=name, partner_identity=pp.identity(st), sha256=pp.digest(data), layout=parsed['layout'], identity=pp.identity(before))
+                records[twin] = dict(partner=name, partner_identity=pp.identity(st), sha256=pp.digest(data),
+                                     type='AppleDouble-v2', attribute='com.apple.provenance',
+                                     value_sha256=pp.digest(parsed['value']),
+                                     layout=parsed['layout'], identity=pp.identity(before))
             finally: os.close(fd)
         require(set(os.listdir(anchor.fd)) == names, 'namespace changed')
         require(pp.identity(os.fstat(anchor.fd)) == parent_identity, 'namespace parent changed')
         anchor.revalidate()
-    return records
+    return parent_identity, partner_identities, records
 
 
 def parent_twins(parent, created_components, deadline, between=lambda: None):
@@ -184,7 +208,8 @@ def parent_twins(parent, created_components, deadline, between=lambda: None):
     between()
     final = _parent_twins_pass(parent, created_components, deadline)
     require(first == final, 'parent twins changed at final verification')
-    return final
+    deadline.check()
+    return final[2]
 
 
 def prepare_copy(row, dest, archive, probes, *, timeout, latest_start_s, row_budget, copy_once=rsync_once):
@@ -194,7 +219,7 @@ def prepare_copy(row, dest, archive, probes, *, timeout, latest_start_s, row_bud
     diagnostics; the partial destination is left as-is (no overwrite/delete/rollover). Retrying is a new
     invocation that must again pass dest_preflight as a matching subset.
     """
-    deadline = pp.Deadline(probes['now'], row_budget=row_budget)
+    deadline = pp.Deadline(probes['now'], monotonic=probes.get('monotonic', time.monotonic), row_budget=row_budget)
     probes = dict(probes, deadline=deadline)
     dest, archive = os.path.abspath(dest), os.path.abspath(archive)
     baseline = guards(row, dest, archive, probes, None)
@@ -208,7 +233,7 @@ def prepare_copy(row, dest, archive, probes, *, timeout, latest_start_s, row_bud
     deadline.check()
     diag = copy_once(row, dest, budget)
     deadline.check()
-    require(isinstance(diag, dict) and diag.get('exit') == 0 and diag.get('timed_out') is False,
+    require(isinstance(diag, dict) and type(diag.get('exit')) is int and diag['exit'] == 0 and diag.get('timed_out') is False,
             'copy failed, partial destination retained: ' + repr(diag))
     guards(row, dest, archive, probes, baseline)
     window_end(probes['now']())

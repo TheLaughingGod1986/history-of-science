@@ -38,6 +38,22 @@ Next is a fresh independent review by Gemini, who produced neither component. Cl
 
 The thirteen retained rows still need fresh eligibility and inventory audits. The four previously removed roots still require reconstructed-manifest disposition; this proposal does not approve any historical cleanup. Only after independent review and Claude's acceptance may a separately authorized single-row proof occur in 01:00–06:00 UTC, with STOP at 05:55. Nothing in this preparation releases either held job or authorizes deletion.
 
+## J5998 narrow revision (20 December 2026)
+
+Implements Claude's 20 December queue instruction accepting J5998's FIX on PR #1131:
+
+- A: copy diagnostics require an actual integer zero; boolean False is rejected.
+- B: each fresh source inventory is validated for entry/depth bounds, canonical paths, reserved sums twins and ambiguous payload/twin names before destination creation or copy.
+- C: both parent passes compare the parent identity, every owned directory identity (including twinless directories), and all twin records. Reads loop up to 4097 bytes with deadline checks; parser errors and missing owned components raise Stop. Records include parsed type, attribute and value digest; the trailing deadline is checked.
+- D: receipt boundaries, checked paths and direct ancestor checks reject leading double slashes; direct ancestor checks require normpath-canonical arguments.
+- H1: refreshed repository output replaces synthetic scratch paths with a generic marker.
+- H2: prepare_copy accepts an injected monotonic probe. Test totals below distinguish inherited executions.
+- H3: an explicit file-only copy regression verifies pinned named-file selection and exclusion of siblings.
+
+No controller integration, archive reads/writes, production copy, cleanup, mount change or spend occurred. J5926 stays STOPPED; J4659 stays held. This is producer evidence only. A fresh independent non-producer re-verification must check this exact head, followed by Claude's separate acceptance; no acceptance is claimed here.
+
 ## Validation
 
-96 local synthetic/regression tests pass, including 28 adapted copy regressions from J5991 and prior exact-payload/sidecar tests. Inherited verifier tests intentionally run against both baseline and fix fixture classes. Parser mutations cover every byte in structural/header/padding/resource ranges and every truncated size 0–4095. The accepted preflight selftest passes 67 checks. Required check_all.sh reports ALL CHECKS PASS using existing installed Node dependencies via an untracked local link and a temporary npm cache; no dependencies or settings changed. No NAS fixture was created. See TEST_RESULTS.txt, PREFLIGHT_RESULTS.txt and REPOSITORY_CHECKS.txt.
+111 local synthetic/regression test executions pass: the prior 96 plus 15 new A-D/H2/H3 regressions. Of these, 24 are intentionally inherited Proposal executions under Fixes (87 unique test methods). The parser's prior structural mutations and all truncated lengths remain covered. The accepted preflight selftest passes all 67 checks.
+
+Repository check_all.sh passes every check except package-lint: the unchanged HOS 011 manifest has a schedule that is now in the past. That manifest and the lint code are identical to PR #1131's previously reviewed base; this preparation does not change a film schedule to satisfy the clock-dependent check. The refreshed output records the failure honestly. Existing installed Node dependencies are linked locally through an untracked symlink; no dependency or settings change is committed. See TEST_RESULTS.txt, PREFLIGHT_RESULTS.txt and REPOSITORY_CHECKS.txt.

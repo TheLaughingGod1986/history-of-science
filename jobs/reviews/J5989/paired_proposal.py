@@ -245,7 +245,8 @@ def save_receipt(external_anchor, receipt, *, name, deadline, source, destinatio
     canonical(name)
     need('/' not in name, 'single receipt name required')
     for path in (source, destination):
-        need(os.path.isabs(path) and os.path.normpath(path) == path, 'canonical receipt boundary required')
+        need(os.path.isabs(path) and not path.startswith('//') and os.path.normpath(path) == path,
+             'canonical receipt boundary required')
         store = external_anchor.path
         need(os.path.commonpath([store, path]) not in (store, path), 'receipt store overlaps payload')
     deadline.check()
