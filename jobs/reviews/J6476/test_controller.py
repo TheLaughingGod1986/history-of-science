@@ -27,6 +27,11 @@ class Controller(unittest.TestCase):
         self.cfg['probes'] = {n:dict(exit=0,complete=True,clear=True,scope='whole-studio',
             at=self.cfg['now'],pagination_exhausted=True,all_references=True,
             quarantine_commit_map_origin=True,exact_file_only=True) for n in c.PROBES}
+        self.publish_probes()
+    def publish_probes(self, cfg=None):
+        cfg = cfg or self.cfg
+        (self.root/'probes.json').write_text(json.dumps(cfg['probes']))
+
     def terminal(self):
         return json.loads((self.root/'evidence'/'TERMINAL.json').read_text())['status']
     def test_success_is_synthetic_and_keeps_stop(self):
@@ -40,16 +45,16 @@ class Controller(unittest.TestCase):
             for field,value in [('exit',1),('exit',False),('complete',False),('clear',None),('scope','subset'),('at','2026-12-19T02:00:00+00:00')]:
                 cfg=copy.deepcopy(self.cfg); cfg['probes'][name][field]=value
                 with self.subTest(name=name,field=field), self.assertRaises((c.Stop,ValueError)):
-                    c.probes(cfg,c.utc(cfg))
+                    c.probes(cfg,c.utc(cfg),lambda _:cfg['probes'])
             cfg=copy.deepcopy(self.cfg); del cfg['probes'][name]
-            with self.assertRaises(c.Stop): c.probes(cfg,c.utc(cfg))
+            with self.assertRaises(c.Stop): c.probes(cfg,c.utc(cfg),lambda _:cfg['probes'])
     def test_coverage_flags_fail_closed(self):
         for name,field in [('prs','pagination_exhausted'),('queue','all_references'),
              ('preservation','quarantine_commit_map_origin'),('file_pins','exact_file_only')]:
             cfg=copy.deepcopy(self.cfg); cfg['probes'][name][field]=False
-            with self.assertRaises(c.Stop): c.probes(cfg,c.utc(cfg))
+            with self.assertRaises(c.Stop): c.probes(cfg,c.utc(cfg),lambda _:cfg['probes'])
     def test_probe_exception_is_terminal(self):
-        self.cfg['probes']['ps']['at']='bad'
+        self.cfg['probes']['ps']['at']='bad'; self.publish_probes()
         self.assertEqual(c.supervise(self.cfg),'STOP'); self.assertEqual(self.terminal(),'STOP')
         self.assertFalse(list((self.root/'archive').iterdir()))
     def test_admission_bounds(self):
@@ -118,10 +123,10 @@ class Controller(unittest.TestCase):
             (parent/'owned').rename(parent/'preserved'); (parent/'owned').mkdir()
         with self.assertRaises(c.Stop): c.kernel.parent_twins(str(parent),{'owned'},d,between=swap)
     def test_no_terminal_stop_retry(self):
-        self.cfg['probes']['ps']['clear']=False
+        self.cfg['probes']['ps']['clear']=False; self.publish_probes()
         self.assertEqual(c.supervise(self.cfg),'STOP')
         first=(self.root/'evidence'/'STOP.json').read_bytes()
-        self.cfg['probes']['ps']['clear']=True
+        self.cfg['probes']['ps']['clear']=True; self.publish_probes()
         with self.assertRaises(FileExistsError): c.supervise(self.cfg)
         self.assertEqual(first,(self.root/'evidence'/'STOP.json').read_bytes())
     def test_external_stop_precedes_worker(self):
@@ -166,14 +171,14 @@ class Controller(unittest.TestCase):
         with self.assertRaises(c.Stop): c.fixture(dict(self.cfg,fixture='/Volumes/forbidden'))
     def test_bound_helpers(self): c.bindings()
 
-if __name__=='__main__': unittest.main(verbosity=2)
 
 class Revisions(unittest.TestCase):
     setUp = Controller.setUp
+    publish_probes = Controller.publish_probes
     def test_naive_and_non_utc_probe_stop(self):
         for stamp in ('2026-12-20T02:00:00', '2026-12-20T03:00:00+01:00'):
             self.cfg['probes']['ps']['at'] = stamp
-            with self.assertRaises(c.Stop): c.probes(self.cfg, c.utc(self.cfg))
+            with self.assertRaises(c.Stop): c.probes(self.cfg, c.utc(self.cfg), lambda _:self.cfg['probes'])
 
     def test_refresh_file_rechecked(self):
         path = self.root/'probes.json'
@@ -195,3 +200,121 @@ class Revisions(unittest.TestCase):
         with patch.object(c.os, 'killpg', wraps=os.killpg) as kill:
             self.assertEqual(c.supervise(self.cfg), 'synthetic_verified_only')
         kill.assert_not_called()
+
+    def test_probe_timestamp_failures(self):
+        for stamp in (None, 'bad', '2026-12-20T02:00:01+00:00',
+                      '2026-12-20T02:00:00', '2026-12-20T03:00:00+01:00'):
+            data = copy.deepcopy(self.cfg['probes']); data['ps']['at'] = stamp
+            with self.subTest(stamp=stamp), self.assertRaises(c.Stop):
+                c.probes(self.cfg, c.utc(self.cfg), lambda _: data)
+        data['ps'].pop('at')
+        with self.assertRaises(c.Stop): c.probes(self.cfg, c.utc(self.cfg), lambda _:data)
+
+    def test_missing_collector_has_no_static_fallback(self):
+        (self.root/'probes.json').rename(self.root/'preserved-probes.json')
+        with self.assertRaises(c.Stop): c.probes(self.cfg,c.utc(self.cfg))
+
+    def test_refreshed_probe_supports_rows_beyond_30_seconds(self):
+        self.cfg['budget'] = 120
+        c.admission(self.cfg)
+        now = c.utc(self.cfg, 31)
+        for probe in self.cfg['probes'].values(): probe['at'] = now.isoformat()
+        self.publish_probes()
+        c.probes(self.cfg, now)
+        self.cfg['probes']['preservation']['clear'] = False
+        self.publish_probes()
+        with self.assertRaises(c.Stop): c.probes(self.cfg, now)
+
+    def test_copy_fault_enters_bound_kernel_and_copier(self):
+        self.cfg.update(budget=0.4, fault='hung-copy')
+        self.assertEqual(c.supervise(self.cfg), 'STOP')
+        data = json.loads((self.root/'evidence'/'hung-copy.json').read_text())
+        self.assertTrue(data['entered_prepare_copy'])
+        self.assertGreater(data['timeout'], 0)
+        # The descendant is killed with the worker, not allowed to finish sleep(60).
+        result = subprocess.run(['ps', '-o', 'stat=', '-p', str(data['descendant'])], capture_output=True)
+        self.assertTrue(not result.stdout.strip() or result.stdout.strip().startswith(b'Z'))
+
+    def test_kernel_budget_reserve_and_callbacks(self):
+        self.cfg.update(budget=120,reserve=600)
+        original = c.kernel.prepare_copy
+        def inspect(row, dest, archive, hooks, **kw):
+            self.assertEqual(kw['timeout'], 120)
+            self.assertEqual(kw['latest_start_s'], 600)
+            self.assertEqual(kw['row_budget'], 120)
+            self.assertTrue(hooks['window']())
+            self.assertEqual(hooks['preservation'](row,row['root']), [])
+            self.cfg['probes']['file_pins']['clear'] = False; self.publish_probes()
+            with self.assertRaises(c.Stop): hooks['preservation'](row,row['root'])
+            self.cfg['probes']['file_pins']['clear'] = True; self.publish_probes()
+            return original(row,dest,archive,hooks,**kw)
+        with patch.object(c.kernel,'prepare_copy',side_effect=inspect): c.worker(self.cfg)
+        self.assertTrue((self.root/'evidence'/'worker-result.json').exists())
+
+    def test_earlier_reserve_cutoff_admission(self):
+        for now in ('2026-12-20T05:49:55+00:00','2026-12-20T05:50:00+00:00'):
+            with self.assertRaises(c.Stop): c.admission(dict(self.cfg,now=now,reserve=600))
+        with self.assertRaises(c.Stop): c.admission(dict(self.cfg,budget=c.kernel.MAX_TIMEOUT_S+1))
+
+    def test_final_exit_lease_replacement_is_not_signalled(self):
+        class Exited:
+            returncode = 0
+            def poll(self): return self.returncode
+        def launch(*a, **kw):
+            (self.root/'evidence'/'worker-result.json').write_text(json.dumps(dict(status='synthetic_verified_only')))
+            (c.CONTROL/c.LEASE).rename(self.root/'preserved-lease')
+            (c.CONTROL/c.LEASE).touch()
+            return Exited()
+        with patch.object(c.subprocess,'Popen',side_effect=launch), patch.object(c,'kill_group') as kill:
+            self.assertEqual(c.supervise(self.cfg),'STOP')
+        kill.assert_not_called()
+        self.assertIn('lease replaced',json.loads((self.root/'evidence'/'TERMINAL.json').read_text())['error'])
+
+    def test_timeout_expired_releases_lease_and_keeps_diagnostics(self):
+        class Hung:
+            pid = 99999999
+            returncode = None
+            def poll(self): return None
+            def wait(self, timeout): raise subprocess.TimeoutExpired('synthetic',timeout)
+        self.cfg['budget'] = 0.02
+        with patch.object(c.subprocess,'Popen',return_value=Hung()), patch.object(c.os,'killpg') as kill:
+            self.assertEqual(c.supervise(self.cfg),'STOP')
+        self.assertEqual(kill.call_count,1)
+        terminal = json.loads((self.root/'evidence'/'TERMINAL.json').read_text())
+        self.assertIn('TimeoutExpired', terminal['error'])
+        self.assertTrue(any('supervisor deadline' in cause for cause in terminal['causes']))
+        with c.pp.Anchor(str(c.CONTROL)) as anchor,c.pp.lease(anchor,c.LEASE): pass
+        self.assertTrue((self.root/'evidence'/'worker-stderr.txt').exists())
+
+    def test_failed_worker_traceback_retained(self):
+        (self.root/'source'/'._').write_text('payload')
+        self.assertEqual(c.supervise(self.cfg),'STOP')
+        self.assertIn('literal dotunderscore', (self.root/'evidence'/'worker-stderr.txt').read_text())
+
+    def test_nonzero_exit_not_signalled(self):
+        class Exited:
+            returncode = 2
+            def poll(self): return 2
+        with patch.object(c.subprocess,'Popen',return_value=Exited()), patch.object(c,'kill_group') as kill:
+            self.assertEqual(c.supervise(self.cfg),'STOP')
+        kill.assert_not_called()
+
+    def test_larger_reserve_final_clock(self):
+        self.cfg['reserve'] = 600
+        def wall(elapsed):
+            if (self.root/'evidence'/'worker-result.json').exists():
+                return c.utc(self.cfg).replace(hour=5,minute=50)
+            return c.utc(self.cfg,elapsed)
+        self.assertEqual(c.supervise(self.cfg,wall_now=wall),'STOP')
+        self.assertIn('cutoff',json.loads((self.root/'evidence'/'TERMINAL.json').read_text())['error'])
+
+    def test_window_callback_enforces_larger_reserve(self):
+        self.cfg.update(budget=120,reserve=600)
+        original_utc = c.utc
+        def inspect(row,dest,archive,hooks,**kw):
+            with patch.object(c,'utc',return_value=original_utc(self.cfg).replace(hour=5,minute=50)):
+                with self.assertRaises(c.Stop): hooks['window']()
+            raise c.Stop('synthetic inspection complete')
+        with patch.object(c.kernel,'prepare_copy',side_effect=inspect), self.assertRaises(c.Stop): c.worker(self.cfg)
+
+if __name__=='__main__': unittest.main(verbosity=2)

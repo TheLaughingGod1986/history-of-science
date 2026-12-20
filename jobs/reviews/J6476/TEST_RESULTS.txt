@@ -20,8 +20,24 @@ test_probe_exception_is_terminal (test_controller.Controller.test_probe_exceptio
 test_production_path_refused (test_controller.Controller.test_production_path_refused) ... ok
 test_source_root_replacement_detected (test_controller.Controller.test_source_root_replacement_detected) ... ok
 test_success_is_synthetic_and_keeps_stop (test_controller.Controller.test_success_is_synthetic_and_keeps_stop) ... ok
+test_copy_fault_enters_bound_kernel_and_copier (test_controller.Revisions.test_copy_fault_enters_bound_kernel_and_copier) ... ok
+test_earlier_reserve_cutoff_admission (test_controller.Revisions.test_earlier_reserve_cutoff_admission) ... ok
+test_failed_worker_traceback_retained (test_controller.Revisions.test_failed_worker_traceback_retained) ... ok
+test_final_clock_cutoff (test_controller.Revisions.test_final_clock_cutoff) ... ok
+test_final_exit_lease_replacement_is_not_signalled (test_controller.Revisions.test_final_exit_lease_replacement_is_not_signalled) ... ok
+test_kernel_budget_reserve_and_callbacks (test_controller.Revisions.test_kernel_budget_reserve_and_callbacks) ... ok
+test_larger_reserve_final_clock (test_controller.Revisions.test_larger_reserve_final_clock) ... ok
+test_missing_collector_has_no_static_fallback (test_controller.Revisions.test_missing_collector_has_no_static_fallback) ... ok
+test_naive_and_non_utc_probe_stop (test_controller.Revisions.test_naive_and_non_utc_probe_stop) ... ok
+test_no_signal_after_reap (test_controller.Revisions.test_no_signal_after_reap) ... ok
+test_nonzero_exit_not_signalled (test_controller.Revisions.test_nonzero_exit_not_signalled) ... ok
+test_probe_timestamp_failures (test_controller.Revisions.test_probe_timestamp_failures) ... ok
+test_refresh_file_rechecked (test_controller.Revisions.test_refresh_file_rechecked) ... ok
+test_refreshed_probe_supports_rows_beyond_30_seconds (test_controller.Revisions.test_refreshed_probe_supports_rows_beyond_30_seconds) ... ok
+test_timeout_expired_releases_lease_and_keeps_diagnostics (test_controller.Revisions.test_timeout_expired_releases_lease_and_keeps_diagnostics) ... ok
+test_window_callback_enforces_larger_reserve (test_controller.Revisions.test_window_callback_enforces_larger_reserve) ... ok
 
 ----------------------------------------------------------------------
-Ran 22 tests in 2.321s
+Ran 38 tests in 3.158s
 
 OK

@@ -65,18 +65,29 @@ def admission(config):
     budget, reserve = config['budget'], config['reserve']
     for value in (budget, reserve):
         need(type(value) in (int, float) and math.isfinite(value), 'finite numeric bound required')
-    need(budget > 0 and reserve >= 300, 'budget/reserve bound')
+    need(0 < budget <= kernel.MAX_TIMEOUT_S and reserve >= 300, 'budget/reserve bound')
     end = kernel.window_end(now)
     cutoff = end - dt.timedelta(seconds=reserve)
     need((cutoff-now).total_seconds() >= budget, 'insufficient full row budget')
     return min(budget, (cutoff-now).total_seconds())
 
 
-def probes(config, now):
+def fixture_probes(config):
+    """Mandatory current synthetic collector; re-open on EVERY guard.
+
+    No static config fallback and no production collector. The fixture producer
+    must refresh timestamps for long runs. Thirty seconds is evidence freshness,
+    not a row-runtime limit; budgets can extend to the unchanged kernel maximum.
+    """
+    try:
+        return json.loads((fixture(config) / 'probes.json').read_text())
+    except (OSError, ValueError) as exc:
+        raise Stop('current synthetic probe collection unavailable') from exc
+
+
+def probes(config, now, provider=None):
     # Re-read caller-owned synthetic evidence on every guard; never a live adapter.
-    root = fixture(config)
-    probe_file = root / 'probes.json'
-    evidence = json.loads(probe_file.read_text()) if probe_file.exists() else config.get('probes')
+    evidence = (provider or fixture_probes)(config)
     need(isinstance(evidence, dict) and set(evidence) == PROBES, 'complete probe set required')
     for name, probe in evidence.items():
         need(isinstance(probe, dict), 'probe record missing')
@@ -188,12 +199,13 @@ def worker(config):
     def copier(row, destination, timeout):
         if config.get('fault') == 'hung-copy':
             child = subprocess.Popen([sys.executable, '-c', 'import time; time.sleep(60)'])
-            receipt(root, 'hung-copy.json', dict(worker=os.getpid(), descendant=child.pid))
+            receipt(root, 'hung-copy.json', dict(worker=os.getpid(), descendant=child.pid,
+                    entered_prepare_copy=True, timeout=timeout))
             while True:
                 time.sleep(1)
-        return copy_fixture(row, destination, timeout)
+        return copy_fixture(row, destination, min(timeout, config['budget']))
     def window():
-        deadline.check()
+        deadline.check()  # enforces caller's earlier reserve, not kernel's default
         kernel.window_end(now())
         return True
     def preservation(*args):
@@ -220,7 +232,7 @@ def kill_group(process):
         os.killpg(process.pid, signal.SIGKILL)
     except ProcessLookupError:
         pass
-    process.wait(timeout=5)
+    process.wait(timeout=5)  # TimeoutExpired propagates; lease closes, STOP keeps diagnostics
 
 
 def supervise(config, *, wall_now=None):
@@ -234,7 +246,7 @@ def supervise(config, *, wall_now=None):
     bindings()
     CONTROL.mkdir(mode=0o700, exist_ok=True)
     with pp.Anchor(str(CONTROL)) as anchor, pp.lease(anchor, LEASE):
-        lease_stat = os.lstat(CONTROL / LEASE)
+        lease_stat = os.stat(LEASE, dir_fd=anchor.fd, follow_symlinks=False)
         lease_id = (lease_stat.st_dev, lease_stat.st_ino)
         receipt(root, 'STOP.json', dict(status='STOP/incomplete', production_authorized=False,
                                       cleanup_authorized=False))
@@ -245,9 +257,11 @@ def supervise(config, *, wall_now=None):
             mount = mount_identity(root)
             receipt(root, 'config.json', config)
             start = time.monotonic()
-            process = subprocess.Popen([sys.executable, str(HERE / 'controller.py'),
-                '--synthetic-worker', str(root / 'evidence' / 'config.json')],
-                start_new_session=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+            # Keep worker tracebacks, including failures before a result exists.
+            with (root / 'evidence' / 'worker-stderr.txt').open('xb') as diagnostics:
+                process = subprocess.Popen([sys.executable, str(HERE / 'controller.py'),
+                    '--synthetic-worker', str(root / 'evidence' / 'config.json')],
+                    start_new_session=True, stdout=subprocess.DEVNULL, stderr=diagnostics)
             try:
                 while process.poll() is None:
                     elapsed = time.monotonic()-start
@@ -257,7 +271,7 @@ def supervise(config, *, wall_now=None):
                          microsecond=0)-dt.timedelta(seconds=config['reserve']), '05:55 reserve cutoff')
                     need(mount_identity(root) == mount, 'supervisor mount changed')
                     anchor.revalidate()
-                    named = os.lstat(CONTROL / LEASE)
+                    named = os.stat(LEASE, dir_fd=anchor.fd, follow_symlinks=False)
                     need((named.st_dev, named.st_ino) == lease_id and named.st_nlink == 1, 'lease replaced')
                     time.sleep(0.01)
                 need(process.returncode == 0, 'worker failed/interrupted')
@@ -281,7 +295,12 @@ def supervise(config, *, wall_now=None):
                 if process.returncode is None:
                     kill_group(process)
         except Exception as exc:
-            receipt(root, 'TERMINAL.json', dict(status='STOP', error=type(exc).__name__ + ': ' + str(exc), production_authorized=False,
+            causes = []
+            prior = exc.__cause__ or exc.__context__
+            while prior is not None:
+                causes.append(type(prior).__name__ + ': ' + str(prior))
+                prior = prior.__cause__ or prior.__context__
+            receipt(root, 'TERMINAL.json', dict(status='STOP', error=type(exc).__name__ + ': ' + str(exc), causes=causes, production_authorized=False,
                                                cleanup_authorized=False))
             return 'STOP'
 
