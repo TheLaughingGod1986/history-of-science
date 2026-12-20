@@ -1,0 +1,9 @@
+...............................................................................................................
+----------------------------------------------------------------------
+Ran 111 tests in 0.328s
+
+OK
+
+OBSERVED_XATTRS {'.': ['com.apple.provenance'], 'file': ['com.apple.provenance'], 'nested': ['com.apple.provenance'], 'nested/other': ['com.apple.provenance'], 'link': ['com.apple.provenance'], 'SHA256SUMS.txt': ['com.apple.provenance']}
+LOCAL_XATTR_NAMES={".": ["com.apple.provenance"], "SHA256SUMS.txt": ["com.apple.provenance"], "f": ["com.apple.provenance", "com.example.j5989"], "link": ["com.apple.provenance"], "sub": ["com.apple.provenance"], "sub/g": ["com.apple.provenance"]}
+LOCAL_XATTR_NAMES={".": ["com.apple.provenance"], "SHA256SUMS.txt": ["com.apple.provenance"], "f": ["com.apple.provenance", "com.example.j5989"], "link": ["com.apple.provenance"], "sub": ["com.apple.provenance"], "sub/g": ["com.apple.provenance"]}
