@@ -1,0 +1,27 @@
+test_absolute_0555_kills_hung_copy_and_verification (test_controller.Controller.test_absolute_0555_kills_hung_copy_and_verification) ... ok
+test_admission_bounds (test_controller.Controller.test_admission_bounds) ... ok
+test_all_failed_partial_missing_unknown_probes_stop (test_controller.Controller.test_all_failed_partial_missing_unknown_probes_stop) ... ok
+test_bound_helpers (test_controller.Controller.test_bound_helpers) ... ok
+test_changed_mount_stops (test_controller.Controller.test_changed_mount_stops) ... ok
+test_concurrent_studio_lease_rejected (test_controller.Controller.test_concurrent_studio_lease_rejected) ... ok
+test_coverage_flags_fail_closed (test_controller.Controller.test_coverage_flags_fail_closed) ... ok
+test_dual_source_scan_detects_change (test_controller.Controller.test_dual_source_scan_detects_change) ... ok
+test_existing_namespace_never_adopted (test_controller.Controller.test_existing_namespace_never_adopted) ... ok
+test_external_stop_precedes_worker (test_controller.Controller.test_external_stop_precedes_worker) ... ok
+test_hung_copy_and_verification_killed_by_budget (test_controller.Controller.test_hung_copy_and_verification_killed_by_budget) ... ok
+test_interrupted_worker_stops (test_controller.Controller.test_interrupted_worker_stops) ... ok
+test_inventory_change_stops_real_worker (test_controller.Controller.test_inventory_change_stops_real_worker) ... ok
+test_literal_dotunderscore_before_copy (test_controller.Controller.test_literal_dotunderscore_before_copy) ... ok
+test_no_import_execution (test_controller.Controller.test_no_import_execution) ... ok
+test_no_terminal_stop_retry (test_controller.Controller.test_no_terminal_stop_retry) ... ok
+test_owned_edge_replacement_between_guards_stops (test_controller.Controller.test_owned_edge_replacement_between_guards_stops) ... ok
+test_parent_swap_in_real_edge_helper (test_controller.Controller.test_parent_swap_in_real_edge_helper) ... ok
+test_probe_exception_is_terminal (test_controller.Controller.test_probe_exception_is_terminal) ... ok
+test_production_path_refused (test_controller.Controller.test_production_path_refused) ... ok
+test_source_root_replacement_detected (test_controller.Controller.test_source_root_replacement_detected) ... ok
+test_success_is_synthetic_and_keeps_stop (test_controller.Controller.test_success_is_synthetic_and_keeps_stop) ... ok
+
+----------------------------------------------------------------------
+Ran 22 tests in 2.321s
+
+OK

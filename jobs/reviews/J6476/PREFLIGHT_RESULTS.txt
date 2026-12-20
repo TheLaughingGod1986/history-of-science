@@ -1,0 +1,68 @@
+ok   dir: fresh
+ok   dir: partial resume, one file
+ok   dir: partial resume, with symlink
+ok   dir: partial resume, with matching sums
+ok   dir: complete copy
+ok   dest: unreadable top-level dir
+ok   dest: unreadable nested dir with hidden payload
+ok   dest: hidden unrelated payload visible
+ok   dest: chmod 000 nested dir (real PermissionError)
+ok   dest: unreadable file
+ok   dir: complete copy again
+ok   source: unreadable top-level dir
+ok   source: unreadable nested dir with hidden payload
+ok   source: unreadable file
+ok   source: missing, dest missing
+ok   source: missing, dest empty dir
+ok   source: wrong type (file)
+ok   source: root is a symlink
+ok   source: symlink ancestor
+ok   source: pinned file changed
+ok   source: manifest file missing
+ok   source: unsupported entry (fifo)
+ok   dest: unrelated extra file
+ok   dest: unexpected symlink
+ok   dest: mismatching payload
+ok   dest: symlink target differs
+ok   dest: type mismatch (dir for file)
+ok   dest: different sums
+ok   dest: symlink ancestor
+ok   dest: is a file
+ok   dest: is a symlink
+ok   dest: outside archive root
+ok   dest: archive root not mounted
+ok   file-only: fresh
+ok   file-only: partial resume
+ok   file-only: complete with sums
+ok   file-only: sibling present in dest (same bytes as source sibling)
+ok   file-only: nested sibling in dest
+ok   file-only: dest payload mismatch
+ok   file-only: complete again
+ok   file-only: unreadable dest
+ok   file-only: unreadable parent does not matter (named files only)
+ok   file-only: pin mismatch
+ok   file-only: named file missing
+ok   file-only: named file is a symlink
+ok   file-only: named file outside the root
+ok   file-only: names and pins differ
+ok   file-only: missing parent
+ok   preserve: clean orphan with cache only
+ok   preserve: hidden untracked payload
+ok   preserve: unreadable top-level dir hiding payload
+ok   preserve: unreadable root
+ok   preserve: unreadable nested dir hiding payload
+ok   preserve: unreadable nested dir holding tracked file
+ok   preserve: clean again
+ok   preserve: unreadable tracked file
+ok   preserve: tracked file behind symlink ancestor
+ok   preserve: clean after restore
+ok   preserve: unreadable metadata listing
+ok   preserve: unreadable second metadata entry
+ok   preserve: duplicate metadata match
+ok   preserve: clean final
+ok   preserve: .git pointer is a symlink
+ok   preserve: regular pointer restored
+ok   preserve: old HEAD not in commit-map
+ok   preserve: root reached through a symlink ancestor
+ok   cache rules account only the listed patterns
+{"checks": 67, "failed": []}
