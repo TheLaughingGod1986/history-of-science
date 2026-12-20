@@ -1,0 +1,329 @@
+{
+  "f1_to_f5_verification": {
+    "F1_hung_copy_through_prepare_copy": {
+      "descendant_alive_after_stop": false,
+      "dest_files_on_hung_copy": [],
+      "entered_prepare_copy_flag": true,
+      "hung_copy_receipt": {
+        "descendant": 53237,
+        "entered_prepare_copy": true,
+        "timeout": 60,
+        "worker": 53235
+      },
+      "hung_verification_dest_files": [
+        "SHA256SUMS.txt",
+        "payload.txt"
+      ],
+      "hung_verification_return": "STOP",
+      "in_process_prepare_copy_spy": {
+        "copy_once_budget_arg": 60,
+        "copy_once_called_from_prepare_copy": true,
+        "entered_prepare_copy": true,
+        "has_copy_once": true,
+        "stop_msg": "intercepted inside prepare_copy copy_once"
+      },
+      "killpg_call_count": 1,
+      "no_sums_on_hung_copy": true,
+      "no_worker_result": true,
+      "supervise_return": "STOP",
+      "terminal_error": "Stop: supervisor deadline",
+      "terminal_status": "STOP",
+      "worker_alive_after_stop": false
+    },
+    "F2_post_exit_cutoff_lease_clock": {
+      "cutoff_0550_r600": {
+        "error": "Stop: final reserve cutoff",
+        "killpg_calls": 0,
+        "return": "STOP"
+      },
+      "cutoff_0555_r300": {
+        "error": "Stop: final reserve cutoff",
+        "killpg_calls": 0,
+        "return": "STOP"
+      },
+      "post_exit_lease_replaced": {
+        "error": "Stop: final lease replaced",
+        "kill_group_called": false,
+        "return": "STOP"
+      },
+      "post_exit_probes_uses_clock_elapsed": {
+        "error": "Stop: probe stale or future",
+        "return": "STOP"
+      }
+    },
+    "F3_kill_group_timeout_diagnostics": {
+      "nonzero_worker_exit": {
+        "killpg_calls": 0,
+        "return": "STOP",
+        "stderr_contains_dotunderscore": true,
+        "terminal_error": "Stop: worker failed/interrupted"
+      },
+      "normal_success": {
+        "killpg_calls": 0,
+        "return": "synthetic_verified_only"
+      },
+      "timeout_expired_in_kill_group": {
+        "killpg_calls": 1,
+        "lease_released_per_j6496": true,
+        "return": "STOP",
+        "terminal_causes": [
+          "Stop: supervisor deadline"
+        ],
+        "terminal_error": "TimeoutExpired: Command 'synthetic' timed out after 5 seconds",
+        "worker_stderr_exists": true
+      }
+    },
+    "F4_live_probes_utc_freshness": {
+      "freshness_documented_in_code": true,
+      "live_disk_mutation": "Stop: probe unknown/partial/busy",
+      "missing_probes_file": "Stop: current synthetic probe collection unavailable",
+      "refreshed_at_31s_with_120s_budget_passes": true,
+      "timestamp_cases": {
+        "date_only": {
+          "exc_type": "Stop",
+          "is_stop": true,
+          "msg": "probe requires UTC"
+        },
+        "future_1s": {
+          "exc_type": "Stop",
+          "is_stop": true,
+          "msg": "probe stale or future"
+        },
+        "garbage_str": {
+          "exc_type": "Stop",
+          "is_stop": true,
+          "msg": "invalid probe timestamp"
+        },
+        "missing_key": {
+          "exc_type": "Stop",
+          "is_stop": true,
+          "msg": "invalid probe timestamp"
+        },
+        "naive_datetime": {
+          "exc_type": "Stop",
+          "is_stop": true,
+          "msg": "probe requires UTC"
+        },
+        "non_utc_offset": {
+          "exc_type": "Stop",
+          "is_stop": true,
+          "msg": "probe requires UTC"
+        },
+        "none_val": {
+          "exc_type": "Stop",
+          "is_stop": true,
+          "msg": "invalid probe timestamp"
+        },
+        "stale_31s": {
+          "exc_type": "Stop",
+          "is_stop": true,
+          "msg": "probe stale or future"
+        }
+      }
+    },
+    "F5_reserve_budget_and_callbacks": {
+      "budget_120_reserve_600": {
+        "latest_start_s": 600,
+        "pres_file_pins_clear_false": "Stop: probe unknown/partial/busy",
+        "pres_file_pins_exact_file_only_false": "Stop: file-only coverage unknown",
+        "pres_preservation_clear_false": "Stop: probe unknown/partial/busy",
+        "pres_preservation_quarantine_commit_map_origin_false": "Stop: preservation unknown",
+        "preservation_clear_returns_empty": true,
+        "row_budget": 120,
+        "timeout": 120,
+        "window_at_0550_r600": "Stop: deadline STOP",
+        "window_ok_in_window": true
+      },
+      "worker_result_created": true
+    },
+    "standing_invariants": {
+      "retry_blocked_by_stop_json": "FileExistsError: [Errno 17] File exists: 'STOP.json'",
+      "sub_dotunderscore_archive_empty": true,
+      "sub_dotunderscore_return": "STOP",
+      "sub_dotunderscore_stderr_exact": true
+    }
+  },
+  "git_hashes_and_scope": {
+    "all_artifact_hashes_match": true,
+    "all_bindings_match": true,
+    "artifact_hashes": {
+      "ACCEPTED_TEST_RESULTS.txt": {
+        "actual": "20908942db8ad81fca174f19e605870294f567d3c7a8402685d2877bb56089ed",
+        "expected": "20908942db8ad81fca174f19e605870294f567d3c7a8402685d2877bb56089ed",
+        "match": true
+      },
+      "AUDIT_PLAN.md": {
+        "actual": "f703fa12150e66525a6a435ebc67585a15b2c6e6951a8465caa0ac72175a2507",
+        "expected": "f703fa12150e66525a6a435ebc67585a15b2c6e6951a8465caa0ac72175a2507",
+        "match": true
+      },
+      "BINDINGS.json": {
+        "actual": "adb569d30716eff1039c24353c6c8359632b7883e735108c144e7767f42d3ba9",
+        "expected": "adb569d30716eff1039c24353c6c8359632b7883e735108c144e7767f42d3ba9",
+        "match": true
+      },
+      "J6496_CHECKPOINT.md": {
+        "actual": "d09a53899535d2db653e9157d5abbbfb1c180b112bc27f693c12d0972cad921a",
+        "expected": "d09a53899535d2db653e9157d5abbbfb1c180b112bc27f693c12d0972cad921a",
+        "match": true
+      },
+      "PREFLIGHT_RESULTS.txt": {
+        "actual": "c8cbfe0a30e91938287dd8ce1a28788ce3d3417798803e9dfbf95e9c883b895e",
+        "expected": "c8cbfe0a30e91938287dd8ce1a28788ce3d3417798803e9dfbf95e9c883b895e",
+        "match": true
+      },
+      "REPORT.md": {
+        "actual": "41360d141866760b25ee855c7b3b8e243f7ca981d03baf3623a763cccb5de297",
+        "expected": "41360d141866760b25ee855c7b3b8e243f7ca981d03baf3623a763cccb5de297",
+        "match": true
+      },
+      "REPOSITORY_CHECKS.txt": {
+        "actual": "c1bf6f358bda3c1dae2f01391de3bb8dc5a745b31417fb499d2e2c0cc21b9adc",
+        "expected": "c1bf6f358bda3c1dae2f01391de3bb8dc5a745b31417fb499d2e2c0cc21b9adc",
+        "match": true
+      },
+      "TEST_RESULTS.txt": {
+        "actual": "7972d4f63aac7bf1ede31e13f2366c7f2ec00f07c954b594892de2f1eaee99e1",
+        "expected": "7972d4f63aac7bf1ede31e13f2366c7f2ec00f07c954b594892de2f1eaee99e1",
+        "match": true
+      },
+      "controller.py": {
+        "actual": "f8549789e4c773cea811d594a1a6cf2848cbf64c966d1585834cc7ee2ed1028f",
+        "expected": "f8549789e4c773cea811d594a1a6cf2848cbf64c966d1585834cc7ee2ed1028f",
+        "match": true
+      },
+      "test_controller.py": {
+        "actual": "7f6c434904e1ea4649d8b2adcc01c782629fc674ff4e8cc7d05f849d31692dd0",
+        "expected": "7f6c434904e1ea4649d8b2adcc01c782629fc674ff4e8cc7d05f849d31692dd0",
+        "match": true
+      }
+    },
+    "artifact_hashes_complete_coverage": true,
+    "artifact_hashes_json_sha256": "af6452a898779905f9cb4a2ee8109f5ff6f978681729e8629832ff1f2afd66de",
+    "audit_plan_check": {
+      "removed_count": 4,
+      "removed_exact_match": true,
+      "retained_count": 13,
+      "retained_exact_match": true
+    },
+    "bindings_accepted_head_match": true,
+    "bindings_base_match": true,
+    "bindings_files": {
+      "jobs/reviews/J4981/r2_preflight.py": {
+        "expected": "05b09e11a87c4feb67dd5c0db9bd20f13db214f1c7b8d7fb44140f8155b6923f",
+        "matches_base": true,
+        "matches_origin_main": true,
+        "matches_pr": true
+      },
+      "jobs/reviews/J4981/roots_r2.json": {
+        "expected": "8021031b0f6445842f1ffec1083e3575a235cd18516803ad34b63de181fb90e1",
+        "matches_base": true,
+        "matches_origin_main": true,
+        "matches_pr": true
+      },
+      "jobs/reviews/J5926/local_status.json": {
+        "expected": "3d32f38157f86085bc06f76b2435a1fb853326d2be1ef54bb23fb744ce84da10",
+        "matches_base": true,
+        "matches_origin_main": true,
+        "matches_pr": true
+      },
+      "jobs/reviews/J5989/appledouble.py": {
+        "expected": "64a26ed34df9bb6a477de2d297ced55d624254fa10d87ae44cecf3353ba14cd9",
+        "matches_base": true,
+        "matches_j5989": true,
+        "matches_origin_main": true,
+        "matches_pr": true
+      },
+      "jobs/reviews/J5989/paired_proposal.py": {
+        "expected": "f191776ded43c56b9556e708c571dc431f3e574f1b94b199a5cbc791cf68083a",
+        "matches_base": true,
+        "matches_j5989": true,
+        "matches_origin_main": true,
+        "matches_pr": true
+      },
+      "jobs/reviews/J5989/sweep_unified.py": {
+        "expected": "d68003e43d22a75a03c2e388919075d0afffd69a933216ce6d5623795adff497",
+        "matches_base": true,
+        "matches_j5989": true,
+        "matches_origin_main": true,
+        "matches_pr": true
+      },
+      "jobs/reviews/J6472/REVIEW.md": {
+        "expected": "7768a3922b12cda26ee98f93f78c69282565187606471c84ea700eb8f66db17d",
+        "matches_base": true,
+        "matches_origin_main": true,
+        "matches_pr": true
+      }
+    },
+    "commit_chain_exact": true,
+    "content_ops_diff": [],
+    "hos011_manifest_schedule": "2026-12-17T18:00:00.000Z",
+    "hos011_manifest_sha256": "6fc1bdeb75c4c5faa56eadde49aa061036eba843f08c1b6b9a046e1b1b28c6dd",
+    "hos011_manifest_unchanged": true,
+    "merge_base_with_origin_main": "941c3978147bfbc19dd4926961a39f1ad824ed9d",
+    "outside_j6476_files": [],
+    "pr_file_count": 11,
+    "pr_files": [
+      "jobs/reviews/J6476/ACCEPTED_TEST_RESULTS.txt",
+      "jobs/reviews/J6476/ARTIFACT_HASHES.json",
+      "jobs/reviews/J6476/AUDIT_PLAN.md",
+      "jobs/reviews/J6476/BINDINGS.json",
+      "jobs/reviews/J6476/J6496_CHECKPOINT.md",
+      "jobs/reviews/J6476/PREFLIGHT_RESULTS.txt",
+      "jobs/reviews/J6476/REPORT.md",
+      "jobs/reviews/J6476/REPOSITORY_CHECKS.txt",
+      "jobs/reviews/J6476/TEST_RESULTS.txt",
+      "jobs/reviews/J6476/controller.py",
+      "jobs/reviews/J6476/test_controller.py"
+    ],
+    "privacy_clean": true,
+    "privacy_hits": {
+      "dot_local": [],
+      "private_ipv4": [],
+      "real_email": [],
+      "smb_or_afp": [],
+      "users_home": []
+    },
+    "resolved_base": "941c3978147bfbc19dd4926961a39f1ad824ed9d",
+    "resolved_checkpoint": "fba6ee7c39818a45fbd15b3ec76536e72f79c252",
+    "resolved_head": "c798d69de1f46d7d95c9c415cf5e85d134d3062a",
+    "resolved_j5989": "7c7677d4ca9370982d6d8affa1d60493528c6e36",
+    "resolved_origin_main": "45994a8da7eb2cfd90a637fa482b55e710c6ccf5",
+    "resolved_prior_head": "eeb89106ba9917d8916adc96ebc799349ea54988",
+    "revision_diff_files": [
+      "jobs/reviews/J6476/ACCEPTED_TEST_RESULTS.txt",
+      "jobs/reviews/J6476/ARTIFACT_HASHES.json",
+      "jobs/reviews/J6476/J6496_CHECKPOINT.md",
+      "jobs/reviews/J6476/REPORT.md",
+      "jobs/reviews/J6476/REPOSITORY_CHECKS.txt",
+      "jobs/reviews/J6476/TEST_RESULTS.txt",
+      "jobs/reviews/J6476/controller.py",
+      "jobs/reviews/J6476/test_controller.py"
+    ],
+    "unchanged_from_prior": {
+      "jobs/reviews/J6476/AUDIT_PLAN.md": true,
+      "jobs/reviews/J6476/BINDINGS.json": true,
+      "jobs/reviews/J6476/PREFLIGHT_RESULTS.txt": true
+    }
+  },
+  "review_job": "J6497",
+  "reviewed_pr": 1222,
+  "reviewer": "gemini",
+  "targeted_suites": {
+    "accepted_j5989_tests": {
+      "ok": true,
+      "ran": 111,
+      "returncode": 0
+    },
+    "controller_tests": {
+      "ok": true,
+      "ran": 38,
+      "returncode": 0
+    },
+    "j4981_preflight_selftest": {
+      "last_line": "{\"checks\": 67, \"failed\": []}",
+      "ok": true,
+      "returncode": 0
+    }
+  }
+}
