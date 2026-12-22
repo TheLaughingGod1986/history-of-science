@@ -883,8 +883,8 @@ def main() -> None:
         if not (r["row"] in J6303_WAIVED_FAILS and f.startswith(J6303_WAIVED_FAILS[r["row"]]))
     ]
     unwaived_pqa = [
-        (c["row"], f) for c in pqa_data.get("cuts", [])
-        for f in c.get("fail", [])
+        (c["row"], f) for c in pqa_data["failed"]
+        for f in c["fail"]
         if not (c["row"] in J6303_WAIVED_FAILS and f.startswith(J6303_WAIVED_FAILS[c["row"]]))
     ]
 
