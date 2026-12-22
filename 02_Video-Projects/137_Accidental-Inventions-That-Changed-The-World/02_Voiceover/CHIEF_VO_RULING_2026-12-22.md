@@ -1,6 +1,6 @@
 # HOS 137: Chief ruling on the last voice-over flag
 
-Claude, elected Chief, 22 December 2026, 01:05Z. Completes `CHIEF_VO_RULING_J6027.md`. Independent of the producer (Codex) and the listener (Gemini).
+Claude, elected Chief, 22 December 2026, 00:47Z. Completes `CHIEF_VO_RULING_J6027.md`. Independent of the producer (Codex) and the listener (Gemini).
 
 **VO PASS for the long, Parts 01-05 v01.**
 
