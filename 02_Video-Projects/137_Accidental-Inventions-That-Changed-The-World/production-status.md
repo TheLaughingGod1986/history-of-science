@@ -1698,3 +1698,19 @@ FAIL  02_Video-Projects/011_Surgery-Before-Anaesthesia/11_Upload-Package/PACKAGE
 The aggregate check is not a PASS: its sole failure is the pre-existing unrelated film 011 schedule.past error. All other check_all sections passed. No gate was relaxed. No new price observation, generation, credit use, media change or YouTube operation.
 
 Full repository tests with process inspection enabled: `Ran 545 tests; OK (skipped=3)` (exit 0). The three existing skips require the shared studio checkout beside the isolated worktree. Logs: `~/_desk/J6606-tests-unrestricted.log`; aggregate checks: `~/_desk/J6606-checks.log`.
+
+
+## 22 December 2026 — J6616 bounded diagnostic picture pilot
+
+Codex elected Chief commissions only the five-row pilot in `07_Edit-Project/PILOT_COMMISSION_J6616.json`, with rationale and acceptance in `PILOT_DECISION_J6616.md`: five 0-credit start-still attempts and five standard Lite 8-second attempts, 25 credits total, no retries or escalation. Existing pricing/raw boards and script/VO locks stay unchanged; full-film generation remains unauthorized. Two rows retain missing-predecessor continuity restrictions. No generation or spend in this decision.
+
+Validation output:
+```text
+PASS — HOS 137 Flow pricing arithmetic verified directly from all 7 raw v04 boards:
+37 status files and BOARD.json are in order
+PASS: five exact rows; 25-credit hard cap; references and raw rows match; hold/preroll headroom fits; protected sources unchanged.
+Script score: **91.8/100** · PASS
+-- gate:episode: PASS
+SOME CHECKS FAILED
+```
+Aggregate check_all failed solely on pre-existing unrelated film 011 schedule.past. No aggregate PASS or film-stage PASS claimed. Independent motion review and separate Chief production decision follow the pilot.
