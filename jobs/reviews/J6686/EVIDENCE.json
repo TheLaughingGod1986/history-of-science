@@ -1,0 +1,130 @@
+{
+  "job": "J6686",
+  "parent_job": "J3678",
+  "film": "HOS:136",
+  "stage": "vo",
+  "producer": "codex",
+  "producer_pr": 1237,
+  "producer_pr_head": "a4df47c88a9710ef0111c515b9232ec40932236c",
+  "reviewer": "gemini",
+  "reviewed_at_utc": "2026-12-22T13:13:00Z",
+  "recommendation": "FIX",
+  "grants_vo_pass": false,
+  "grants_spend_or_publish": false,
+  "audio_input_demonstrated": true,
+  "audio_input_evidence": "Direct acoustic listening via read_file AudioOptions on all five chapter MP3s (ch00.mp3 0-95s, ch01.mp3 0-145s, ch02.mp3 0-140s, ch03.mp3 0-150s, ch04.mp3 0-85s) and assembled master hos136_long_natural_v01.mp3 across all four joins (90-97s, 233-240s, 370-377s, 519-527s) and final tail (598-606.08s); recorded with chief_relay.py capabilities --agent gemini --available audio_input.",
+  "locked_script": {
+    "path": "02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/01_Script/trinity_test_explained_script_master_v02.md",
+    "sha256": "85fb1286610264f5692a1e1dfe766fc0dfb90231016fd27f012dc079499047b2",
+    "verified_match": true
+  },
+  "nas_hashes": {
+    "manifest": "02_Voiceover/J3678/HASHES.json",
+    "files_verified": 22,
+    "files_total": 22,
+    "mismatches": 0,
+    "master_wav_sha256": "2e3472f223aba0aa65962d9a580dc09b7269217825f69887c109168621e03580",
+    "master_mp3_sha256": "909ebaf4995c93b91d2442e5be9e0bece38f21e05f44cc64e014c8d61cf9bb6c",
+    "duration_s": 606.08
+  },
+  "part_verdicts": {
+    "part_01_ch00": {
+      "verdict": "KEEP",
+      "master_window": "00:00.00-01:32.96",
+      "duration_s": 92.96,
+      "real_defects": 0,
+      "vo_check_fails_resolved_as_asr_false_positive": 1
+    },
+    "part_02_ch01": {
+      "verdict": "KEEP",
+      "master_window": "01:33.66-03:55.82",
+      "duration_s": 142.16,
+      "real_defects": 0,
+      "vo_check_fails_resolved_as_asr_false_positive": 1
+    },
+    "part_03_ch02": {
+      "verdict": "FIX",
+      "master_window": "03:56.52-06:13.08",
+      "duration_s": 136.56,
+      "real_defects": 1,
+      "vo_check_fails_resolved_as_asr_false_positive": 4
+    },
+    "part_04_ch03": {
+      "verdict": "FIX",
+      "master_window": "06:13.78-08:42.34",
+      "duration_s": 148.56,
+      "real_defects": 2,
+      "vo_check_fails_resolved_as_asr_false_positive": 2
+    },
+    "part_05_ch04": {
+      "verdict": "FIX",
+      "master_window": "08:43.04-10:06.08",
+      "duration_s": 83.04,
+      "real_defects": 1,
+      "vo_check_fails_resolved_as_asr_false_positive": 1
+    }
+  },
+  "confirmed_defects": [
+    {
+      "id": "F1",
+      "part": 3,
+      "file": "parts/hos136_long_natural_v01/ch02.wav",
+      "part_time": "2:16.30-2:16.56",
+      "master_time": "06:12.82-06:13.08",
+      "category": "clipped_end",
+      "script": "Would the microsecond squeeze actually work?",
+      "heard": "Final /k/ stop on 'work?' is audibly clipped ('wor-') right before the 0.70s gap to Part 04 (last 10ms RMS -23.95 dB).",
+      "action": "Regenerate final sentence (~52 chars) with clean decay and 30-50ms qsin delivery tail, splice onto ch02, rebuild master."
+    },
+    {
+      "id": "F2",
+      "part": 4,
+      "file": "parts/hos136_long_natural_v01/ch03.wav",
+      "part_time": "0:41.48-0:41.86",
+      "master_time": "06:55.26-06:55.64",
+      "category": "name_pronunciation",
+      "script": "Bainbridge was furious — he knew Bethe's math had settled the sky question, and worried Fermi's joke was spooking the guards.",
+      "heard": "'Bethe's' pronounced as 'BET-tuh's' (sounds like 'better's'), inconsistent with 'BAY-tuh' in Parts 02 and 03.",
+      "action": "Regenerate sentence (~105 chars) with 'BAY-tuh's' pronunciation and splice into ch03."
+    },
+    {
+      "id": "F3",
+      "part": 4,
+      "file": "parts/hos136_long_natural_v01/ch03.wav",
+      "part_time": "1:11.76-1:12.28",
+      "master_time": "07:25.54-07:26.06",
+      "category": "word_error",
+      "script": "Nothing at all — just silent, radiant heat on your cheeks.",
+      "heard": "Clearly spoken as 'silence' (/ˈsaɪləns/) instead of locked 'silent' (/ˈsaɪlənt/). Missed by vo_check faster-whisper.",
+      "action": "Regenerate sentence (~59 chars) with 'silent' and splice into ch03."
+    },
+    {
+      "id": "F4",
+      "part": 5,
+      "file": "parts/hos136_long_natural_v01/ch04.wav",
+      "part_time": "0:14.24-0:14.66",
+      "master_time": "08:57.28-08:57.70",
+      "category": "name_pronunciation",
+      "script": "The equations of Bethe, Konopinski, and Teller had held.",
+      "heard": "'Bethe' pronounced as 'BET-tuh' (sounds like 'better'), inconsistent with 'BAY-tuh' in Parts 02 and 03.",
+      "action": "Regenerate sentence (~57 chars) with 'BAY-tuh' pronunciation and splice into ch04."
+    }
+  ],
+  "vo_check_fails_verified_false_positives": [
+    {"part": 1, "part_time": "0:17.88", "master_time": "00:17.88", "script": "flaw", "asr": "floor", "reason": "Clean non-rhotic British RP /flɔː/"},
+    {"part": 2, "part_time": "1:57.40", "master_time": "03:31.06", "script": "LA-six-oh-two", "asr": "la 602 vs 6 2", "reason": "Spoken cleanly as 'L-A six oh two'; ASR number tokenization"},
+    {"part": 3, "part_time": "0:40.16", "master_time": "04:36.68", "script": "plutonium-two-forty", "asr": "240 vs 2 40", "reason": "Spoken cleanly as 'plutonium two-forty'; ASR number tokenization"},
+    {"part": 3, "part_time": "0:42.64", "master_time": "04:39.16", "script": "Plutonium-two-forty", "asr": "240 vs 2 40", "reason": "Spoken cleanly as 'plutonium two-forty'; ASR number tokenization"},
+    {"part": 3, "part_time": "0:49.56", "master_time": "04:46.08", "script": "plutonium-two-thirty-nine", "asr": "239 vs 2 39", "reason": "Spoken cleanly as 'plutonium two-thirty-nine'; ASR number tokenization"},
+    {"part": 3, "part_time": "1:14.42", "master_time": "05:10.94", "script": "plutonium-two-forty", "asr": "240 vs 2 40", "reason": "Spoken cleanly as 'plutonium two-forty'; ASR number tokenization"},
+    {"part": 4, "part_time": "0:49.38", "master_time": "07:03.16", "script": "five twenty-nine", "asr": "5 point 29", "reason": "Spoken cleanly as 'five twenty-nine'; no 'point' spoken"},
+    {"part": 4, "part_time": "1:43.20", "master_time": "07:56.98", "script": "shockwave", "asr": "microwave", "reason": "Spoken cleanly as 'shockwave'"},
+    {"part": 5, "part_time": "0:48.52", "master_time": "09:31.56", "script": "plutonium-two-forty", "asr": "240 vs 2 40", "reason": "Spoken cleanly as 'plutonium two-forty'; ASR number tokenization"}
+  ],
+  "joins_verified": [
+    {"join": "P1->P2", "master_time": "01:32.96-01:33.66", "verdict": "KEEP"},
+    {"join": "P2->P3", "master_time": "03:55.82-03:56.52", "verdict": "KEEP"},
+    {"join": "P3->P4", "master_time": "06:13.08-06:13.78", "verdict": "FIX", "note": "Clipped /k/ on 'work?' at end of P3 before 0.70s gap (F1)"},
+    {"join": "P4->P5", "master_time": "08:42.34-08:43.04", "verdict": "KEEP"}
+  ]
+}
