@@ -1,0 +1,140 @@
+{
+  "file": "02_Video-Projects/128_Edison-Tesla-Westinghouse-Why-Do-We-Use-AC-Instead-Of-DC/02_Voiceover/parts/hos128_long_natural_v01/ch02.wav",
+  "part": 3,
+  "fails": [
+    "replace at ~0:56.04: script 'sparks quiet relentless torque on the 18th' / heard 'sparks quiet relentless talk on the 18th' — listen, then regenerate that sentence alone if real"
+  ],
+  "warns": [
+    "pace 130 wpm (< 145); expect a long film — see STUDIO_PLAYBOOK.md §4 speed",
+    "replace at ~0:07.48: script 'motors early alternating current sputtered and stalled' / heard 'motors early alternating currents sputtered and stalled' — sounds alike (likely the transcriber); listen",
+    "replace at ~1:30.26: script 'an option on ferraris's design now alternating' / heard 'an option on ferraris design now alternating' — sounds alike (likely the transcriber); listen"
+  ],
+  "duration_s": 98.88,
+  "duration": "1:38.88",
+  "mean_db": -23.8,
+  "peak_db": -3.8,
+  "pauses_over_1s": [
+    [
+      56.79,
+      1.01
+    ]
+  ],
+  "asr": "faster-whisper small.en",
+  "script_words": 205,
+  "heard_words": 205,
+  "wpm": 130,
+  "word_diffs": [
+    {
+      "at": "0:07.48",
+      "op": "replace",
+      "sounds_alike": true,
+      "number_values_differ": false,
+      "script": "motors early alternating current sputtered and stalled",
+      "heard": "motors early alternating currents sputtered and stalled"
+    },
+    {
+      "at": "0:56.04",
+      "op": "replace",
+      "sounds_alike": false,
+      "number_values_differ": false,
+      "script": "sparks quiet relentless torque on the 18th",
+      "heard": "sparks quiet relentless talk on the 18th"
+    },
+    {
+      "at": "1:30.26",
+      "op": "replace",
+      "sounds_alike": true,
+      "number_values_differ": false,
+      "script": "an option on ferraris's design now alternating",
+      "heard": "an option on ferraris design now alternating"
+    }
+  ],
+  "endpoint": {
+    "sample_rate": 48000,
+    "channels": 2,
+    "frames": 4746240,
+    "duration_s": 98.88,
+    "frame_ms": 10,
+    "frame_stride": 1,
+    "last_10ms_rms_db": -48.8,
+    "max_last_100ms_rms_db": -38.49,
+    "last_frame_samples": [
+      0.001221,
+      0.001221
+    ],
+    "last_frame_dbfs": -58.27,
+    "last_200ms_10ms_db": [
+      -36.93,
+      -35.14,
+      -36.63,
+      -38.06,
+      -37.29,
+      -38.06,
+      -36.57,
+      -38.78,
+      -50.46,
+      -56.71,
+      -61.63,
+      -64.18,
+      -54.93,
+      -42.74,
+      -40.47,
+      -38.49,
+      -41.98,
+      -44.85,
+      -47.06,
+      -48.8
+    ],
+    "trailing_below_minus45_s": 0.02,
+    "path": "02_Video-Projects/128_Edison-Tesla-Westinghouse-Why-Do-We-Use-AC-Instead-Of-DC/02_Voiceover/parts/hos128_long_natural_v01/ch02.wav",
+    "format": "wav",
+    "completeness": {
+      "complete": true,
+      "format": "wav",
+      "reasons": [],
+      "details": {
+        "valid_riff": true,
+        "file_bytes": 18985038,
+        "declared_riff_bytes": 18985038,
+        "declared_data_bytes": 18984960,
+        "actual_data_bytes": 18984960,
+        "block_align": 4,
+        "nframes": 4746240,
+        "byte_count_exact": true
+      }
+    },
+    "last_word": {
+      "word": "closed.",
+      "start_s": 98.14,
+      "end_s": 98.52,
+      "duration_s": 0.38
+    },
+    "gate": {
+      "verdict": "PASS",
+      "fails": [],
+      "warns": [],
+      "review_flag": false,
+      "checks": {
+        "file_complete": true,
+        "last_word_ok": true,
+        "no_high_level_chop": true
+      },
+      "thresholds": {
+        "review_db": -25.0,
+        "chop_fail_db": -18.0,
+        "min_word_duration_s": 0.06,
+        "retired_raw_decay_gate": "150 ms below -45 dB retired per J5705 Chief disposition"
+      },
+      "delivery_rule": {
+        "curve": "qsin",
+        "min_ms": 30,
+        "max_ms": 50,
+        "window_ms": 50,
+        "target_tail_dbfs": -50.0,
+        "requires_verified_complete_tail": true,
+        "source": "J2286 / J5705 Chief disposition"
+      }
+    }
+  },
+  "verdict": "FAIL"
+}

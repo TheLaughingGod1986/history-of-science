@@ -1,0 +1,213 @@
+{
+  "file": "02_Video-Projects/128_Edison-Tesla-Westinghouse-Why-Do-We-Use-AC-Instead-Of-DC/02_Voiceover/parts/hos128_long_natural_v01/ch05.wav",
+  "part": 6,
+  "fails": [
+    "silence 1.71s at 2:17.09",
+    "delete at ~1:44.34: script 'the sky itself text draft metadata non spoken film hos 128 working title not final packaging pass revision v03 j3659' / heard 'the sky itself revision v03 blocking' — number/date value differs — listen, then regenerate that sentence alone if real",
+    "delete at ~1:47.00: script 'pass revision v03 j3659 2026 11 25 applying all 6 j3630 j3629 blocking fixes 3' / heard 'itself revision v03 blocking fixers word' — number/date value differs — listen, then regenerate that sentence alone if real",
+    "replace at ~1:47.84: script 'j3630 j3629 blocking fixes 3 minor alignment polishes from v02 timing caveat word counts and' / heard 'revision v03 blocking fixers word counts and' — number/date value differs — listen, then regenerate that sentence alone if real",
+    "insert at ~2:01.72: script 'cadence standing 4 6 s cuts' / heard 'cadence standing 4 to 6 seconds cuts' — listen, then regenerate that sentence alone if real",
+    "replace at ~2:02.66: script 'standing 4 6 s cuts broken out' / heard '4 to 6 seconds cuts broken out' — listen, then regenerate that sentence alone if real",
+    "delete at ~2:06.48: script 'after vo lock hos 2026 11 e2 applies only to 8 10 gate status awaits' / heard 'after vo lock gate status awaits' — number/date value differs — listen, then regenerate that sentence alone if real"
+  ],
+  "warns": [
+    "pace 127 wpm (< 145); expect a long film — see STUDIO_PLAYBOOK.md §4 speed",
+    "replace at ~1:51.76: script 'and nominal 150 wpm timestamps are planning estimates' / heard 'and nominal 150 watt per minute time stamps are planning estimates' — sounds alike (likely the transcriber); listen"
+  ],
+  "duration_s": 138.8,
+  "duration": "2:18.80",
+  "mean_db": -22.3,
+  "peak_db": -3.7,
+  "pauses_over_1s": [
+    [
+      21.82,
+      1.36
+    ],
+    [
+      35.06,
+      1.27
+    ],
+    [
+      38.27,
+      1.21
+    ],
+    [
+      42.78,
+      1.17
+    ],
+    [
+      54.97,
+      1.31
+    ],
+    [
+      81.78,
+      1.25
+    ],
+    [
+      89.98,
+      1.16
+    ],
+    [
+      105.84,
+      1.08
+    ],
+    [
+      119.27,
+      1.14
+    ],
+    [
+      137.09,
+      1.71
+    ]
+  ],
+  "asr": "faster-whisper small.en",
+  "script_words": 289,
+  "heard_words": 253,
+  "wpm": 127,
+  "word_diffs": [
+    {
+      "at": "1:44.34",
+      "op": "delete",
+      "sounds_alike": false,
+      "number_values_differ": true,
+      "script": "the sky itself text draft metadata non spoken film hos 128 working title not final packaging pass revision v03 j3659",
+      "heard": "the sky itself revision v03 blocking"
+    },
+    {
+      "at": "1:47.00",
+      "op": "delete",
+      "sounds_alike": false,
+      "number_values_differ": true,
+      "script": "pass revision v03 j3659 2026 11 25 applying all 6 j3630 j3629 blocking fixes 3",
+      "heard": "itself revision v03 blocking fixers word"
+    },
+    {
+      "at": "1:47.84",
+      "op": "replace",
+      "sounds_alike": false,
+      "number_values_differ": true,
+      "script": "j3630 j3629 blocking fixes 3 minor alignment polishes from v02 timing caveat word counts and",
+      "heard": "revision v03 blocking fixers word counts and"
+    },
+    {
+      "at": "1:51.76",
+      "op": "replace",
+      "sounds_alike": true,
+      "number_values_differ": false,
+      "script": "and nominal 150 wpm timestamps are planning estimates",
+      "heard": "and nominal 150 watt per minute time stamps are planning estimates"
+    },
+    {
+      "at": "2:01.72",
+      "op": "insert",
+      "sounds_alike": false,
+      "number_values_differ": false,
+      "script": "cadence standing 4 6 s cuts",
+      "heard": "cadence standing 4 to 6 seconds cuts"
+    },
+    {
+      "at": "2:02.66",
+      "op": "replace",
+      "sounds_alike": false,
+      "number_values_differ": false,
+      "script": "standing 4 6 s cuts broken out",
+      "heard": "4 to 6 seconds cuts broken out"
+    },
+    {
+      "at": "2:06.48",
+      "op": "delete",
+      "sounds_alike": false,
+      "number_values_differ": true,
+      "script": "after vo lock hos 2026 11 e2 applies only to 8 10 gate status awaits",
+      "heard": "after vo lock gate status awaits"
+    }
+  ],
+  "endpoint": {
+    "sample_rate": 48000,
+    "channels": 2,
+    "frames": 6662400,
+    "duration_s": 138.8,
+    "frame_ms": 10,
+    "frame_stride": 1,
+    "last_10ms_rms_db": -90.47,
+    "max_last_100ms_rms_db": -90.28,
+    "last_frame_samples": [
+      3.1e-05,
+      3.1e-05
+    ],
+    "last_frame_dbfs": -90.17,
+    "last_200ms_10ms_db": [
+      -86.07,
+      -86.07,
+      -86.77,
+      -90.71,
+      -86.38,
+      -87.93,
+      -87.66,
+      -88.36,
+      -89.74,
+      -90.95,
+      -92.5,
+      -90.28,
+      -90.64,
+      -91.61,
+      -92.67,
+      -92.39,
+      -90.73,
+      -93.72,
+      -90.88,
+      -90.47
+    ],
+    "trailing_below_minus45_s": 1.73,
+    "path": "02_Video-Projects/128_Edison-Tesla-Westinghouse-Why-Do-We-Use-AC-Instead-Of-DC/02_Voiceover/parts/hos128_long_natural_v01/ch05.wav",
+    "format": "wav",
+    "completeness": {
+      "complete": true,
+      "format": "wav",
+      "reasons": [],
+      "details": {
+        "valid_riff": true,
+        "file_bytes": 26649678,
+        "declared_riff_bytes": 26649678,
+        "declared_data_bytes": 26649600,
+        "actual_data_bytes": 26649600,
+        "block_align": 4,
+        "nframes": 6662400,
+        "byte_count_exact": true
+      }
+    },
+    "last_word": {
+      "word": "spend.",
+      "start_s": 136.46,
+      "end_s": 136.84,
+      "duration_s": 0.38
+    },
+    "gate": {
+      "verdict": "PASS",
+      "fails": [],
+      "warns": [],
+      "review_flag": false,
+      "checks": {
+        "file_complete": true,
+        "last_word_ok": true,
+        "no_high_level_chop": true
+      },
+      "thresholds": {
+        "review_db": -25.0,
+        "chop_fail_db": -18.0,
+        "min_word_duration_s": 0.06,
+        "retired_raw_decay_gate": "150 ms below -45 dB retired per J5705 Chief disposition"
+      },
+      "delivery_rule": {
+        "curve": "qsin",
+        "min_ms": 30,
+        "max_ms": 50,
+        "window_ms": 50,
+        "target_tail_dbfs": -50.0,
+        "requires_verified_complete_tail": true,
+        "source": "J2286 / J5705 Chief disposition"
+      }
+    }
+  },
+  "verdict": "FAIL"
+}

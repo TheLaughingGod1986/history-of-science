@@ -3,7 +3,7 @@
   "title": "Why Do We Use AC Instead of DC? (Edison vs Tesla)",
   "air": "2027-01-07",
   "ready_by": "2026-12-07",
-  "summary": "Search-led Film 1 (Cluster 1, hos-search-2027-01) slotted Thu 7 Jan 2027 18:00 London (Ben watch Mon 4 Jan; unified J3734 line-up, 25 Nov). Script v03, facts, and Shorts scripts v03 LOCKED (J3660, PR #762). £0 pre-build complete (J3734): PICTURE_PLAN_v01.json + parts 01-06 Flow prompt boards (post-5-Dec Veo 3.1 - Lite / Omni 1.2 Flash, generation_authorized: false), lint-passing PACKAGE_MANIFEST.json + Descriptions + Tags, and 08_Thumbnail/THUMBNAIL_BRIEF_v01.md. First HOS film in voice order after Mon 30 Nov 10:50Z ElevenLabs reset (J3670 long VO, J3671 Shorts VO).",
+  "summary": "Long narration recorded 22 Dec; failed checks and non-spoken metadata tail must be repaired before Chief VO PASS. Air Thu 7 Jan 2027. Search-led Film 1 (Cluster 1, hos-search-2027-01) slotted Thu 7 Jan 2027 18:00 London (Ben watch Mon 4 Jan; unified J3734 line-up, 25 Nov). Script v03, facts, and Shorts scripts v03 LOCKED (J3660, PR #762). £0 pre-build complete (J3734): PICTURE_PLAN_v01.json + parts 01-06 Flow prompt boards (post-5-Dec Veo 3.1 - Lite / Omni 1.2 Flash, generation_authorized: false), lint-passing PACKAGE_MANIFEST.json + Descriptions + Tags, and 08_Thumbnail/THUMBNAIL_BRIEF_v01.md. First HOS film in voice order after Mon 30 Nov 10:50Z ElevenLabs reset (J3670 long VO, J3671 Shorts VO).",
   "stages": {
     "topic": {
       "state": "done",
@@ -27,9 +27,12 @@
       "note": "J3734 £0 pre-build: PACKAGE_MANIFEST.json (Thu 7 Jan 2027), Descriptions/edison_tesla_long_description_v01.txt, Tags/edison_tesla_long_tags_v01.txt pass lint:package; re-time chapters on VO PASS."
     },
     "vo": {
-      "state": "todo",
+      "state": "blocked",
       "due": "2026-12-02",
-      "waiting": "J3670 queued — #1 HOS voice priority right after Mon 30 Nov 10:50Z ElevenLabs reset"
+      "waiting": "J6675 independent Gemini listening, then J3670 repairs and required check PASS before Chief VO decision.",
+      "owner": "codex",
+      "underway": false,
+      "note": "22 Dec: six-part natural v01 recorded, 669.5 s raw. All six required per-part checks FAIL. Part 6 includes explicitly non-spoken metadata; pauses and disputed word flags need repair/review. See 02_Voiceover/VO_STATUS_natural_v01.md. No production approval."
     },
     "shorts_scripts": {
       "state": "done",
@@ -73,5 +76,5 @@
     }
   },
   "claims": [],
-  "next": "£0 pre-build complete (J3734). Voice J3670 (long) + J3671 (Shorts) #1 in HOS queue right after Mon 30 Nov 10:50Z reset -> snap pre-built boards to VO -> Thu 7 Jan 2027."
+  "next": "Independent Gemini listening on raw narration, repair failed pauses and metadata tail in a new version, then required checks and non-producer Chief VO decision. No picture spend before PASS."
 }

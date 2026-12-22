@@ -1,0 +1,609 @@
+{
+  "stem": "hos128_long_natural_v01",
+  "channel": "hos",
+  "voice_preset": "natural",
+  "voice": "Ben Orbit Narrator",
+  "voice_id": "kDch6ACCIpqgQ0NsU9kk",
+  "model_id": "eleven_v3",
+  "voice_test": null,
+  "sample_preset": null,
+  "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.78,
+    "style": 0.3,
+    "speed": 0.98,
+    "use_speaker_boost": true
+  },
+  "settings_sent": {
+    "stability": 0.5,
+    "similarity_boost": 0.78,
+    "style": 0.3,
+    "speed": 0.98,
+    "use_speaker_boost": true
+  },
+  "settings_applied": [
+    {
+      "stability": 0.5
+    },
+    {
+      "stability": 0.5
+    },
+    {
+      "stability": 0.5
+    },
+    {
+      "stability": 0.5
+    },
+    {
+      "stability": 0.5
+    },
+    {
+      "stability": 0.5
+    }
+  ],
+  "v3_accepted_stability_values": [
+    0.0,
+    0.5,
+    1.0
+  ],
+  "api_calls": [
+    {
+      "settings_sent": {
+        "stability": 0.5,
+        "similarity_boost": 0.78,
+        "style": 0.3,
+        "speed": 0.98,
+        "use_speaker_boost": true
+      },
+      "history_item_id": "p22iHboEq8dkkbNqMLoY",
+      "request_id": "SMGClhYIwXTDZRuoXpSV",
+      "character_cost_header": "585",
+      "applied_settings": {
+        "stability": 0.5
+      },
+      "history_char_delta": 585,
+      "history_model_id": "eleven_v3",
+      "history_record": {
+        "history_item_id": "p22iHboEq8dkkbNqMLoY",
+        "request_id": "SMGClhYIwXTDZRuoXpSV",
+        "model_id": "eleven_v3",
+        "output_format": "mp3_44100_128",
+        "settings": {
+          "stability": 0.5
+        },
+        "character_count_change": 585
+      },
+      "text_sha256": "eb8b0c9d96137cc8ab574fb0b0833d6fce14858b19749f7e7bf899c7157dbebc"
+    },
+    {
+      "settings_sent": {
+        "stability": 0.5,
+        "similarity_boost": 0.78,
+        "style": 0.3,
+        "speed": 0.98,
+        "use_speaker_boost": true
+      },
+      "history_item_id": "4sLnW4XbanrtXn5rRL7q",
+      "request_id": "fdaKtuYNO1eS0kCCsvNk",
+      "character_cost_header": "770",
+      "applied_settings": {
+        "stability": 0.5
+      },
+      "history_char_delta": 770,
+      "history_model_id": "eleven_v3",
+      "history_record": {
+        "history_item_id": "4sLnW4XbanrtXn5rRL7q",
+        "request_id": "fdaKtuYNO1eS0kCCsvNk",
+        "model_id": "eleven_v3",
+        "output_format": "mp3_44100_128",
+        "settings": {
+          "stability": 0.5
+        },
+        "character_count_change": 770
+      },
+      "text_sha256": "b0ad57509df265b7d5e7f6f29fb7e05f47e4bcc36a7731a8dd8c77468f20f417"
+    },
+    {
+      "settings_sent": {
+        "stability": 0.5,
+        "similarity_boost": 0.78,
+        "style": 0.3,
+        "speed": 0.98,
+        "use_speaker_boost": true
+      },
+      "history_item_id": "DjUj7Aa6y8jvaV0CEwuq",
+      "request_id": "Jhu1earXo5e7jEGjRJvd",
+      "character_cost_header": "602",
+      "applied_settings": {
+        "stability": 0.5
+      },
+      "history_char_delta": 602,
+      "history_model_id": "eleven_v3",
+      "history_record": {
+        "history_item_id": "DjUj7Aa6y8jvaV0CEwuq",
+        "request_id": "Jhu1earXo5e7jEGjRJvd",
+        "model_id": "eleven_v3",
+        "output_format": "mp3_44100_128",
+        "settings": {
+          "stability": 0.5
+        },
+        "character_count_change": 602
+      },
+      "text_sha256": "6391f47803ce147566eac342617679ee09d81949ff1f3553682365f2df923a4d"
+    },
+    {
+      "settings_sent": {
+        "stability": 0.5,
+        "similarity_boost": 0.78,
+        "style": 0.3,
+        "speed": 0.98,
+        "use_speaker_boost": true
+      },
+      "history_item_id": "0TDhiYqZyr5WNXNCYusq",
+      "request_id": "E8ptrFbrztnOnuQY62ik",
+      "character_cost_header": "576",
+      "applied_settings": {
+        "stability": 0.5
+      },
+      "history_char_delta": 576,
+      "history_model_id": "eleven_v3",
+      "history_record": {
+        "history_item_id": "0TDhiYqZyr5WNXNCYusq",
+        "request_id": "E8ptrFbrztnOnuQY62ik",
+        "model_id": "eleven_v3",
+        "output_format": "mp3_44100_128",
+        "settings": {
+          "stability": 0.5
+        },
+        "character_count_change": 576
+      },
+      "text_sha256": "170eca1193e6a8c862224a77b23f5c1edc55a611f813d61de79e6481042d9d1d"
+    },
+    {
+      "settings_sent": {
+        "stability": 0.5,
+        "similarity_boost": 0.78,
+        "style": 0.3,
+        "speed": 0.98,
+        "use_speaker_boost": true
+      },
+      "history_item_id": "08VeTKUfNvyrP5okfcrl",
+      "request_id": "vrenpi3c18ntK5ztHQVE",
+      "character_cost_header": "646",
+      "applied_settings": {
+        "stability": 0.5
+      },
+      "history_char_delta": 646,
+      "history_model_id": "eleven_v3",
+      "history_record": {
+        "history_item_id": "08VeTKUfNvyrP5okfcrl",
+        "request_id": "vrenpi3c18ntK5ztHQVE",
+        "model_id": "eleven_v3",
+        "output_format": "mp3_44100_128",
+        "settings": {
+          "stability": 0.5
+        },
+        "character_count_change": 646
+      },
+      "text_sha256": "32f6657320f49d1ec8b809f3ba9fef845c3873bd65db18fbe343e3451521e0b4"
+    },
+    {
+      "settings_sent": {
+        "stability": 0.5,
+        "similarity_boost": 0.78,
+        "style": 0.3,
+        "speed": 0.98,
+        "use_speaker_boost": true
+      },
+      "history_item_id": "S3d2pB854iBv4xpNfAJf",
+      "request_id": "VmverkRDvddHoS1Xl5La",
+      "character_cost_header": "808",
+      "applied_settings": {
+        "stability": 0.5
+      },
+      "history_char_delta": 808,
+      "history_model_id": "eleven_v3",
+      "history_record": {
+        "history_item_id": "S3d2pB854iBv4xpNfAJf",
+        "request_id": "VmverkRDvddHoS1Xl5La",
+        "model_id": "eleven_v3",
+        "output_format": "mp3_44100_128",
+        "settings": {
+          "stability": 0.5
+        },
+        "character_count_change": 808
+      },
+      "text_sha256": "c68585137aed252b0a33f8cc043911d33dfc07fdbfa6cd59bbefa7fb47a43444"
+    }
+  ],
+  "orders": [
+    "J3660",
+    "J3670"
+  ],
+  "retake_of": null,
+  "chapters": [
+    {
+      "title": "open",
+      "chars": 1329,
+      "duration_s": 99.36,
+      "history_item_id": "p22iHboEq8dkkbNqMLoY",
+      "request_id": "SMGClhYIwXTDZRuoXpSV",
+      "applied_settings": {
+        "stability": 0.5
+      },
+      "history_char_delta": 585
+    },
+    {
+      "title": "The Trick That Shrank the Wire · ~1:25 nominal · case file desk · ~1.5 s",
+      "chars": 1751,
+      "duration_s": 126.8,
+      "history_item_id": "4sLnW4XbanrtXn5rRL7q",
+      "request_id": "fdaKtuYNO1eS0kCCsvNk",
+      "applied_settings": {
+        "stability": 0.5
+      },
+      "history_char_delta": 770
+    },
+    {
+      "title": "The Motor Without Sparks · ~3:15 nominal · case file desk · ~1.5 s",
+      "chars": 1368,
+      "duration_s": 98.88,
+      "history_item_id": "DjUj7Aa6y8jvaV0CEwuq",
+      "request_id": "Jhu1earXo5e7jEGjRJvd",
+      "applied_settings": {
+        "stability": 0.5
+      },
+      "history_char_delta": 602
+    },
+    {
+      "title": "The War of the Currents · ~4:40 nominal · case file desk · ~1.5 s",
+      "chars": 1309,
+      "duration_s": 98.32,
+      "history_item_id": "0TDhiYqZyr5WNXNCYusq",
+      "request_id": "E8ptrFbrztnOnuQY62ik",
+      "applied_settings": {
+        "stability": 0.5
+      },
+      "history_char_delta": 576
+    },
+    {
+      "title": "The White City and Niagara · ~5:55 nominal · case file desk · ~1.5 s",
+      "chars": 1468,
+      "duration_s": 103.84,
+      "history_item_id": "08VeTKUfNvyrP5okfcrl",
+      "request_id": "vrenpi3c18ntK5ztHQVE",
+      "applied_settings": {
+        "stability": 0.5
+      },
+      "history_char_delta": 646
+    },
+    {
+      "title": "Why Both Currents Won · ~7:25 nominal · case file desk · ~1.5 s",
+      "chars": 1837,
+      "duration_s": 138.8,
+      "history_item_id": "S3d2pB854iBv4xpNfAJf",
+      "request_id": "VmverkRDvddHoS1Xl5La",
+      "applied_settings": {
+        "stability": 0.5
+      },
+      "history_char_delta": 808
+    }
+  ],
+  "gap_s": 0.7,
+  "spoken_chars": 9062,
+  "words": 1370,
+  "duration_s": 669.5,
+  "loudness": {
+    "lufs_integrated": -19.5,
+    "mean_volume_db": -22.7,
+    "max_volume_db": -3.7
+  },
+  "sha256_mp3": "bac39b9f03efaa33f29f85834922bb0425dd1552da5067e933c8e24523d5e651",
+  "scribe": {
+    "transcript": "Why does every wall socket use alternating current instead of Edison's direct current? Because transformers lift alternating current to cross whole cities, and that physics sparked the battle that wired your home. At stake were vast fortunes in copper, deadly high-voltage risks, and the surprise twist that still puts direct current inside your phone today. It began on the afternoon of the 4th of September, 1882, in Lower Manhattan, when Thomas Edison switched on Pearl Street Station, bringing his central station direct current system to New York. Eight months earlier, thirty-four-year-old Edison had proved the concept under London's Holborn Viaduct. Pearl Street was his full-scale American launch, about four hundred lamps across roughly eighty-five customers at one hundred and ten volts, covering just a quarter of a square mile, barely a ten-minute walk across. Picture yourself on those cobbles, watching workmen lay eighty thousand feet of twin copper conductors underground, the costliest part of the project. Push low-voltage direct current past a mile, and resistance losses and voltage drops demanded ruinous amounts of copper. Edison would have needed a power station in every neighborhood. So how could you shrink the wire, cut the wasted heat, and still power a safe bedside lamp? The physics is clear. Power equals voltage times current. What heats a wire is current, and wasted heat grows with the square of the current. Raise voltage ten times, and you need one-tenth of the current. Ten times the voltage meant one-hundredth the wasted heat. The catch was safety. You cannot feed thousands of volts straight into a house lamp. You needed to step voltage up for travel and safely down at the door. In the eighteen eighties, direct current had no simple box to shift voltage. Alternating current did. Because it reverses direction repeatedly, its shifting magnetic field induces a new voltage in a neighboring coil with no moving parts. In eighteen eighty-five, building on earlier European trials, three Budapest engineers unveiled a closed iron core device wired in parallel so lamps switched independently. They helped popularize its name, the transformer. That year, George Westinghouse, rich from inventing the railway air brake, bought American rights to early European transformers and backed engineer William Stanley. On the twentieth of March, eighteen eighty-six, in Great Barrington, Massachusetts, Stanley flipped the switch inside an old rubber mill. First, he proved transformers could raise and lower voltage, stepping five hundred volts up sixfold to three thousand volts across thirty series lamps, then back to five hundred volts. Then, along Main Street, wires fastened to elm trees carried five hundred volts to six basement transformers, delivering one hundred volts, thirty times lower than that peak, to twenty businesses. The transformer principle worked. Scaling it into a wider network was the next challenge. Yet Edison still held one trump card. What couldn't alternating current do yet? Cities didn't just want parlor lights. Factories needed motors. Direct current already ran motors. Early alternating current sputtered and stalled. In June eighteen eighty-four, twenty-seven-year-old Nikola Tesla, born in what is now Croatia, reached New York and took a job at the Edison Machine Works. When Edison declined to back his ideas, Tesla soon struck out on his own to build an alternating current motor. Tesla's mechanism was pure elegance. Instead of one alternating wave, send two or more waves out of step, like two hands pushing a child's roundabout from opposite sides in steady rhythm. As coils energized in sequence around a ring, they built a smooth, rotating magnetic field that dragged a metal rotor round automatically. No sliding brushes, no sparks, quiet, relentless torque. On the eighteenth of March, eighteen eighty-eight, Italian physics professor Galileo Ferraris presented the same rotating field discovery in Turin, yet never patented his work. Weeks later, on the first of May, eighteen eighty-eight, Tesla won his foundational American patents for the polyphase induction motor. In July eighteen eighty-eight, Westinghouse saw the proof, licensed Tesla's patents, and took an option on Ferraris's design. Now alternating current had both transformers and a rugged factory motor. Surely Edison would switch sides. Case closed? Wrong. Even after one of his own engineers wrote a confidential eighteen eighty-six report advising on alternating current, Thomas Edison held fast to direct current, unwilling to give up the patents and royalties built around his system. Overhead high-voltage lines truly were poorly insulated back then, and the great blizzard of March eighteen eighty-eight tore tangled wires down across New York. Edison's camp leaned hard into that fear. Electrical engineer Harold Brown staged grim public demonstrations, arguing alternating current was deadlier than direct current, receiving workspace and technical backing from Edison's West Orange laboratory. When New York State adopted electrical execution, Brown colluded to obtain secondhand Westinghouse alternating current generators for its first electric chair. On the sixth of August, eighteen ninety, the execution of William Kemmler at Auburn Prison was badly botched, needing a second jolt and triggering widespread public shock. Meanwhile, financiers read the ledger. On the fifteenth of April, eighteen ninety-two, they merged Edison’s company with rival Thompson-Houston to form General Electric, dropping Edison’s name from the door. Now Westinghouse and General Electric faced off for America’s grandest stage. Who would light the World’s Fair? For the eighteen ninety-three World’s Columbian Exposition in Chicago, General Electric bid five hundred and fifty-four thousand dollars. George Westinghouse undercut them by more than a quarter at three hundred and ninety-nine thousand dollars and won. Then came the twist. General Electric controlled Edison’s bulb patent and refused to sell Westinghouse a single lamp. Imagine standing in Westinghouse’s workshop with ninety-three thousand planned lamps to build before opening day. Barred from Edison’s sealed globe, Westinghouse’s engineers rushed out a two-piece stopper lamp plugged like a glass bottle. When the fair opened in May eighteen ninety-three, alternating current flooded the white halls with golden light, creating the White City, while Nikola Tesla demonstrated his polyphase system on the floor. Encouraged by European polyphase trials and Westinghouse’s Chicago showcase, Niagara Falls developers contracted Westinghouse in October eighteen ninety-three for five thousand horsepower polyphase generators. Soon, even General Electric adopted alternating current. On the twenty-sixth of August, eighteen ninety-five, the Adams Power Plant began delivering local power. Then on the fifteenth of November, eighteen ninety-six, Niagara began long-distance transmission twenty-two miles to Buffalo, New York, more than twenty times Edison’s original reach. One grid had linked a waterfall to a distant city. So did direct current vanish forever? Look at the wall socket beside you. Its electricity is alternating current, completing fifty full cycles a second in Britain and Europe, or sixty cycles a second in North America. Fifty or sixty complete cycles every single second, reversing direction twice on every cycle. Beyond your town, transformers boost that current to high transmission voltages to cross whole countries with minimal loss, then step it safely down for your walls. Yet there is a quiet twist. What would you feel if you touched your phone charger right now? Gentle warmth, because electronics inside convert wall alternating current back into direct current for every battery and microchip. And beneath our oceans, Edison’s idea returned. With solid-state converters that never existed in eighteen eighty-two, engineers can now step direct current to high voltages too. Today, ultra-long undersea cables run on high-voltage direct current, avoiding the extra losses that alternating current suffers under the sea. Alternating current won the war that wired the modern world, and modern physics found room for both. Nearly half a century after Niagara lit Buffalo, physicists in the New Mexico desert faced an even sharper calculation, checking whether their first atomic test could ignite the sky itself. Revision VO three. Blocking fixes word counts and nominal one hundred and fifty word per minute timestamps are planning estimates only, not measured VO takes. Picture cadence standing four to six seconds cuts broken out on the plate board after VO lock. Gate status awaits J3660 verification and chief script lock before any VO or picture spend.",
+    "audio_tags_stripped": false,
+    "script_words": 1404,
+    "scribe_words": 1369,
+    "match_rate_pct": 95.16,
+    "exact_match": false,
+    "mismatches": [
+      {
+        "op": "replace",
+        "script": [
+          "fourth"
+        ],
+        "scribe": [
+          "4th"
+        ]
+      },
+      {
+        "op": "replace",
+        "script": [
+          "eighteen",
+          "eighty",
+          "two"
+        ],
+        "scribe": [
+          "1882"
+        ]
+      },
+      {
+        "op": "replace",
+        "script": [
+          "neighbourhood"
+        ],
+        "scribe": [
+          "neighborhood"
+        ]
+      },
+      {
+        "op": "replace",
+        "script": [
+          "neighbouring"
+        ],
+        "scribe": [
+          "neighboring"
+        ]
+      },
+      {
+        "op": "replace",
+        "script": [
+          "popularise"
+        ],
+        "scribe": [
+          "popularize"
+        ]
+      },
+      {
+        "op": "replace",
+        "script": [
+          "parlour"
+        ],
+        "scribe": [
+          "parlor"
+        ]
+      },
+      {
+        "op": "replace",
+        "script": [
+          "energised"
+        ],
+        "scribe": [
+          "energized"
+        ]
+      },
+      {
+        "op": "replace",
+        "script": [
+          "edison's"
+        ],
+        "scribe": [
+          "edisons"
+        ]
+      },
+      {
+        "op": "replace",
+        "script": [
+          "thomson"
+        ],
+        "scribe": [
+          "thompson"
+        ]
+      },
+      {
+        "op": "replace",
+        "script": [
+          "edison's"
+        ],
+        "scribe": [
+          "edisons"
+        ]
+      },
+      {
+        "op": "replace",
+        "script": [
+          "america's"
+        ],
+        "scribe": [
+          "americas"
+        ]
+      },
+      {
+        "op": "replace",
+        "script": [
+          "world's"
+        ],
+        "scribe": [
+          "worlds"
+        ]
+      },
+      {
+        "op": "replace",
+        "script": [
+          "world's"
+        ],
+        "scribe": [
+          "worlds"
+        ]
+      },
+      {
+        "op": "replace",
+        "script": [
+          "edison's"
+        ],
+        "scribe": [
+          "edisons"
+        ]
+      },
+      {
+        "op": "replace",
+        "script": [
+          "westinghouse's"
+        ],
+        "scribe": [
+          "westinghouses"
+        ]
+      },
+      {
+        "op": "replace",
+        "script": [
+          "edison's"
+        ],
+        "scribe": [
+          "edisons"
+        ]
+      },
+      {
+        "op": "replace",
+        "script": [
+          "westinghouse's"
+        ],
+        "scribe": [
+          "westinghouses"
+        ]
+      },
+      {
+        "op": "replace",
+        "script": [
+          "westinghouse's"
+        ],
+        "scribe": [
+          "westinghouses"
+        ]
+      },
+      {
+        "op": "replace",
+        "script": [
+          "edison's"
+        ],
+        "scribe": [
+          "edisons"
+        ]
+      },
+      {
+        "op": "replace",
+        "script": [
+          "edison's"
+        ],
+        "scribe": [
+          "edisons"
+        ]
+      },
+      {
+        "op": "delete",
+        "script": [
+          "text",
+          "draft",
+          "metadata",
+          "non",
+          "spoken",
+          "film",
+          "hos",
+          "128",
+          "working",
+          "title",
+          "not",
+          "final",
+          "packaging",
+          "pass"
+        ],
+        "scribe": []
+      },
+      {
+        "op": "replace",
+        "script": [
+          "v03",
+          "j3659",
+          "2026",
+          "11",
+          "25",
+          "applying",
+          "all",
+          "6",
+          "j3630",
+          "j3629"
+        ],
+        "scribe": [
+          "vo",
+          "three"
+        ]
+      },
+      {
+        "op": "delete",
+        "script": [
+          "3",
+          "minor",
+          "alignment",
+          "polishes",
+          "from",
+          "v02",
+          "timing",
+          "caveat"
+        ],
+        "scribe": []
+      },
+      {
+        "op": "replace",
+        "script": [
+          "150",
+          "wpm"
+        ],
+        "scribe": [
+          "one",
+          "hundred",
+          "and",
+          "fifty",
+          "word",
+          "per",
+          "minute"
+        ]
+      },
+      {
+        "op": "replace",
+        "script": [
+          "4",
+          "6",
+          "s"
+        ],
+        "scribe": [
+          "four",
+          "to",
+          "six",
+          "seconds"
+        ]
+      },
+      {
+        "op": "delete",
+        "script": [
+          "hos",
+          "2026",
+          "11",
+          "e2",
+          "applies",
+          "only",
+          "to",
+          "008",
+          "010"
+        ],
+        "scribe": []
+      }
+    ]
+  },
+  "vo_check": "PASS",
+  "credits": {
+    "before": {
+      "used": 94773,
+      "limit": 128179,
+      "remaining": 33406
+    },
+    "after": {
+      "used": 98760,
+      "limit": 128179,
+      "remaining": 29419
+    },
+    "counter_delta": 3987
+  },
+  "text": "Why does every wall socket use alternating current instead of Edison's direct current?\n\nBecause transformers lift alternating current to cross whole cities — and that physics sparked the battle that wired your home.\n\nAt stake were vast fortunes in copper, deadly high-voltage risks, and the surprise twist that still puts direct current inside your phone today.\n\nIt began on the afternoon of the fourth of September, eighteen eighty-two, in Lower Manhattan, when Thomas Edison switched on Pearl Street Station, bringing his central-station direct-current system to New York.\n\nEight months earlier, thirty-four-year-old Edison had proved the concept under London's Holborn Viaduct. Pearl Street was his full-scale American launch: about four hundred lamps across roughly eighty-five customers at one hundred and ten volts, covering just a quarter of a square mile — barely a ten-minute walk across.\n\nPicture yourself on those cobbles, watching workmen lay eighty thousand feet of twin copper conductors underground — the costliest part of the project. Push low-voltage direct current past a mile, and resistance losses and voltage drops demanded ruinous amounts of copper. Edison would have needed a power station in every neighbourhood.\n\nSo how could you shrink the wire, cut the wasted heat, and still power a safe bedside lamp?\n\nThe physics is clear. Power equals voltage times current.\n\nWhat heats a wire is current, and wasted heat grows with the square of the current. Raise voltage ten times, and you need one tenth of the current. Ten times the voltage meant one hundredth the wasted heat.\n\nThe catch was safety: you cannot feed thousands of volts straight into a house lamp. You needed to step voltage up for travel, and safely down at the door.\n\nIn the eighteen-eighties, direct current had no simple box to shift voltage. Alternating current did. Because it reverses direction repeatedly, its shifting magnetic field induces a new voltage in a neighbouring coil, with no moving parts.\n\nIn eighteen eighty-five, building on earlier European trials, three Budapest engineers unveiled a closed-iron-core device wired in parallel so lamps switched independently. They helped popularise its name: the transformer.\n\nThat year, George Westinghouse — rich from inventing the railway air brake — bought American rights to early European transformers and backed engineer William Stanley.\n\nOn the twentieth of March, eighteen eighty-six, in Great Barrington, Massachusetts, Stanley flipped the switch inside an old rubber mill.\n\nFirst, he proved transformers could raise and lower voltage — stepping five hundred volts up sixfold to three thousand volts across thirty series lamps, then back to five hundred volts. Then along Main Street, wires fastened to elm trees carried five hundred volts to six basement transformers, delivering one hundred volts — thirty times lower than that peak — to twenty businesses.\n\nThe transformer principle worked. Scaling it into a wider network was the next challenge. Yet Edison still held one trump card. What couldn't alternating current do yet?\n\nCities didn't just want parlour lights. Factories needed motors. Direct current already ran motors; early alternating current sputtered and stalled.\n\nIn June eighteen eighty-four, twenty-seven-year-old Nikola Tesla, born in what is now Croatia, reached New York and took a job at the Edison Machine Works. When Edison declined to back his ideas, Tesla soon struck out on his own to build an alternating-current motor.\n\nTesla's mechanism was pure elegance. Instead of one alternating wave, send two or more waves out of step — like two hands pushing a child's roundabout from opposite sides in steady rhythm.\n\nAs coils energised in sequence around a ring, they built a smooth, rotating magnetic field that dragged a metal rotor round automatically. No sliding brushes. No sparks. Quiet, relentless torque.\n\nOn the eighteenth of March, eighteen eighty-eight, Italian physics professor Galileo Ferraris presented the same rotating-field discovery in Turin — yet never patented his work.\n\nWeeks later, on the first of May, eighteen eighty-eight, Tesla won his foundational American patents for the polyphase induction motor. In July eighteen eighty-eight, Westinghouse saw the proof, licensed Tesla's patents, and took an option on Ferraris's design.\n\nNow alternating current had both transformers and a rugged factory motor. Surely Edison would switch sides? Case closed?\n\nWrong. Even after one of his own engineers wrote a confidential eighteen eighty-six report advising on alternating current, Thomas Edison held fast to direct current — unwilling to give up the patents and royalties built around his system.\n\nOverhead high-voltage lines truly were poorly insulated back then, and the Great Blizzard of March eighteen eighty-eight tore tangled wires down across New York. Edison's camp leaned hard into that fear.\n\nElectrical engineer Harold Brown staged grim public demonstrations arguing alternating current was deadlier than direct current, receiving workspace and technical backing from Edison's West Orange laboratory.\n\nWhen New York State adopted electrical execution, Brown colluded to obtain secondhand Westinghouse alternating-current generators for its first electric chair. On the sixth of August, eighteen ninety, the execution of William Kemmler at Auburn Prison was badly botched — needing a second jolt and triggering widespread public shock.\n\nMeanwhile, financiers read the ledger. On the fifteenth of April, eighteen ninety-two, they merged Edison's company with rival Thomson-Houston to form General Electric, dropping Edison's name from the door.\n\nNow Westinghouse and General Electric faced off for America's grandest stage. Who would light the world's fair?\n\nFor the eighteen ninety-three World's Columbian Exposition in Chicago, General Electric bid five hundred and fifty-four thousand dollars. George Westinghouse undercut them by more than a quarter at three hundred and ninety-nine thousand dollars and won.\n\nThen came the twist. General Electric controlled Edison's bulb patent and refused to sell Westinghouse a single lamp.\n\nImagine standing in Westinghouse's workshop with ninety-three thousand planned lamps to build before opening day. Barred from Edison's sealed globe, Westinghouse's engineers rushed out a two-piece stopper lamp, plugged like a glass bottle.\n\nWhen the fair opened in May eighteen ninety-three, alternating current flooded the white halls with golden light, creating the White City, while Nikola Tesla demonstrated his polyphase system on the floor.\n\nEncouraged by European polyphase trials and Westinghouse's Chicago showcase, Niagara Falls developers contracted Westinghouse in October eighteen ninety-three for five-thousand-horsepower polyphase generators. Soon even General Electric adopted alternating current.\n\nOn the twenty-sixth of August, eighteen ninety-five, the Adams Power Plant began delivering local power. Then on the fifteenth of November, eighteen ninety-six, Niagara began long-distance transmission twenty-two miles to Buffalo, New York — more than twenty times Edison's original reach.\n\nOne grid had linked a waterfall to a distant city. So did direct current vanish forever?\n\nLook at the wall socket beside you. Its electricity is alternating current, completing fifty full cycles a second in Britain and Europe, or sixty cycles a second in North America — fifty or sixty complete cycles every single second, reversing direction twice on every cycle.\n\nBeyond your town, transformers boost that current to high transmission voltages to cross whole countries with minimal loss, then step it safely down for your walls.\n\nYet there is a quiet twist. What would you feel if you touched your phone charger right now? Gentle warmth — because electronics inside convert wall alternating current back into direct current for every battery and microchip.\n\nAnd beneath our oceans, Edison's idea returned. With solid-state converters that never existed in eighteen eighty-two, engineers can now step direct current to high voltages too. Today, ultra-long undersea cables run on high-voltage direct current, avoiding the extra losses that alternating current suffers under the sea.\n\nAlternating current won the war that wired the modern world — and modern physics found room for both.\n\nNearly half a century after Niagara lit Buffalo, physicists in the New Mexico desert faced an even sharper calculation — checking whether their first atomic test could ignite the sky itself.\n\n```text Draft metadata (non-spoken): - Film: HOS:128 (working title — not final packaging PASS) - Revision: v03 (J3659, 2026-11-25, applying all 6 J3630/J3629 blocking fixes + 3 minor alignment polishes from v02) - Timing caveat: Word counts and nominal 150 wpm timestamps are planning estimates only, not measured VO takes. - Picture cadence: Standing 4-6 s cuts broken out on the plate board after VO lock (HOS-2026-11-E2 applies only to 008-010). - Gate status: Awaits J3660 verification and Chief script lock before any VO or picture spend. ```",
+  "text_for_scribe": "Why does every wall socket use alternating current instead of Edison's direct current?\n\nBecause transformers lift alternating current to cross whole cities — and that physics sparked the battle that wired your home.\n\nAt stake were vast fortunes in copper, deadly high-voltage risks, and the surprise twist that still puts direct current inside your phone today.\n\nIt began on the afternoon of the fourth of September, eighteen eighty-two, in Lower Manhattan, when Thomas Edison switched on Pearl Street Station, bringing his central-station direct-current system to New York.\n\nEight months earlier, thirty-four-year-old Edison had proved the concept under London's Holborn Viaduct. Pearl Street was his full-scale American launch: about four hundred lamps across roughly eighty-five customers at one hundred and ten volts, covering just a quarter of a square mile — barely a ten-minute walk across.\n\nPicture yourself on those cobbles, watching workmen lay eighty thousand feet of twin copper conductors underground — the costliest part of the project. Push low-voltage direct current past a mile, and resistance losses and voltage drops demanded ruinous amounts of copper. Edison would have needed a power station in every neighbourhood.\n\nSo how could you shrink the wire, cut the wasted heat, and still power a safe bedside lamp?\n\nThe physics is clear. Power equals voltage times current.\n\nWhat heats a wire is current, and wasted heat grows with the square of the current. Raise voltage ten times, and you need one tenth of the current. Ten times the voltage meant one hundredth the wasted heat.\n\nThe catch was safety: you cannot feed thousands of volts straight into a house lamp. You needed to step voltage up for travel, and safely down at the door.\n\nIn the eighteen-eighties, direct current had no simple box to shift voltage. Alternating current did. Because it reverses direction repeatedly, its shifting magnetic field induces a new voltage in a neighbouring coil, with no moving parts.\n\nIn eighteen eighty-five, building on earlier European trials, three Budapest engineers unveiled a closed-iron-core device wired in parallel so lamps switched independently. They helped popularise its name: the transformer.\n\nThat year, George Westinghouse — rich from inventing the railway air brake — bought American rights to early European transformers and backed engineer William Stanley.\n\nOn the twentieth of March, eighteen eighty-six, in Great Barrington, Massachusetts, Stanley flipped the switch inside an old rubber mill.\n\nFirst, he proved transformers could raise and lower voltage — stepping five hundred volts up sixfold to three thousand volts across thirty series lamps, then back to five hundred volts. Then along Main Street, wires fastened to elm trees carried five hundred volts to six basement transformers, delivering one hundred volts — thirty times lower than that peak — to twenty businesses.\n\nThe transformer principle worked. Scaling it into a wider network was the next challenge. Yet Edison still held one trump card. What couldn't alternating current do yet?\n\nCities didn't just want parlour lights. Factories needed motors. Direct current already ran motors; early alternating current sputtered and stalled.\n\nIn June eighteen eighty-four, twenty-seven-year-old Nikola Tesla, born in what is now Croatia, reached New York and took a job at the Edison Machine Works. When Edison declined to back his ideas, Tesla soon struck out on his own to build an alternating-current motor.\n\nTesla's mechanism was pure elegance. Instead of one alternating wave, send two or more waves out of step — like two hands pushing a child's roundabout from opposite sides in steady rhythm.\n\nAs coils energised in sequence around a ring, they built a smooth, rotating magnetic field that dragged a metal rotor round automatically. No sliding brushes. No sparks. Quiet, relentless torque.\n\nOn the eighteenth of March, eighteen eighty-eight, Italian physics professor Galileo Ferraris presented the same rotating-field discovery in Turin — yet never patented his work.\n\nWeeks later, on the first of May, eighteen eighty-eight, Tesla won his foundational American patents for the polyphase induction motor. In July eighteen eighty-eight, Westinghouse saw the proof, licensed Tesla's patents, and took an option on Ferraris's design.\n\nNow alternating current had both transformers and a rugged factory motor. Surely Edison would switch sides? Case closed?\n\nWrong. Even after one of his own engineers wrote a confidential eighteen eighty-six report advising on alternating current, Thomas Edison held fast to direct current — unwilling to give up the patents and royalties built around his system.\n\nOverhead high-voltage lines truly were poorly insulated back then, and the Great Blizzard of March eighteen eighty-eight tore tangled wires down across New York. Edison's camp leaned hard into that fear.\n\nElectrical engineer Harold Brown staged grim public demonstrations arguing alternating current was deadlier than direct current, receiving workspace and technical backing from Edison's West Orange laboratory.\n\nWhen New York State adopted electrical execution, Brown colluded to obtain secondhand Westinghouse alternating-current generators for its first electric chair. On the sixth of August, eighteen ninety, the execution of William Kemmler at Auburn Prison was badly botched — needing a second jolt and triggering widespread public shock.\n\nMeanwhile, financiers read the ledger. On the fifteenth of April, eighteen ninety-two, they merged Edison's company with rival Thomson-Houston to form General Electric, dropping Edison's name from the door.\n\nNow Westinghouse and General Electric faced off for America's grandest stage. Who would light the world's fair?\n\nFor the eighteen ninety-three World's Columbian Exposition in Chicago, General Electric bid five hundred and fifty-four thousand dollars. George Westinghouse undercut them by more than a quarter at three hundred and ninety-nine thousand dollars and won.\n\nThen came the twist. General Electric controlled Edison's bulb patent and refused to sell Westinghouse a single lamp.\n\nImagine standing in Westinghouse's workshop with ninety-three thousand planned lamps to build before opening day. Barred from Edison's sealed globe, Westinghouse's engineers rushed out a two-piece stopper lamp, plugged like a glass bottle.\n\nWhen the fair opened in May eighteen ninety-three, alternating current flooded the white halls with golden light, creating the White City, while Nikola Tesla demonstrated his polyphase system on the floor.\n\nEncouraged by European polyphase trials and Westinghouse's Chicago showcase, Niagara Falls developers contracted Westinghouse in October eighteen ninety-three for five-thousand-horsepower polyphase generators. Soon even General Electric adopted alternating current.\n\nOn the twenty-sixth of August, eighteen ninety-five, the Adams Power Plant began delivering local power. Then on the fifteenth of November, eighteen ninety-six, Niagara began long-distance transmission twenty-two miles to Buffalo, New York — more than twenty times Edison's original reach.\n\nOne grid had linked a waterfall to a distant city. So did direct current vanish forever?\n\nLook at the wall socket beside you. Its electricity is alternating current, completing fifty full cycles a second in Britain and Europe, or sixty cycles a second in North America — fifty or sixty complete cycles every single second, reversing direction twice on every cycle.\n\nBeyond your town, transformers boost that current to high transmission voltages to cross whole countries with minimal loss, then step it safely down for your walls.\n\nYet there is a quiet twist. What would you feel if you touched your phone charger right now? Gentle warmth — because electronics inside convert wall alternating current back into direct current for every battery and microchip.\n\nAnd beneath our oceans, Edison's idea returned. With solid-state converters that never existed in eighteen eighty-two, engineers can now step direct current to high voltages too. Today, ultra-long undersea cables run on high-voltage direct current, avoiding the extra losses that alternating current suffers under the sea.\n\nAlternating current won the war that wired the modern world — and modern physics found room for both.\n\nNearly half a century after Niagara lit Buffalo, physicists in the New Mexico desert faced an even sharper calculation — checking whether their first atomic test could ignite the sky itself.\n\n```text Draft metadata (non-spoken): - Film: HOS:128 (working title — not final packaging PASS) - Revision: v03 (J3659, 2026-11-25, applying all 6 J3630/J3629 blocking fixes + 3 minor alignment polishes from v02) - Timing caveat: Word counts and nominal 150 wpm timestamps are planning estimates only, not measured VO takes. - Picture cadence: Standing 4-6 s cuts broken out on the plate board after VO lock (HOS-2026-11-E2 applies only to 008-010). - Gate status: Awaits J3660 verification and Chief script lock before any VO or picture spend. ```",
+  "made_at": "2026-12-22T10:28:58+0000"
+}
