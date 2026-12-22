@@ -9,17 +9,37 @@
   "processing": "processed",
   "releasePass": false,
   "pendingStudio": [
-    "End screen last 20 s: Subscribe + VbPubYd6Fbs",
-    "Card at 310 s and justified second topical card",
-    "Existing series playlist",
-    "Timing-checked script en-GB captions; preserve existing tracks",
-    "Pinned question at Public if unavailable while private",
-    "Final screenshots and complete checklist"
+    "Pinned question once observed Public (follow-up J6776)",
+    "Chief review of J6769 finishing"
   ],
   "benApproval": {
     "job": "J6319",
     "at": "2026-12-22T17:40:52.829Z",
     "cut": "v02",
     "sha256": "64eaed393789f0b49eafd63ffef52e13f3d1da64d73605b0b6b07aa828d67201"
+  },
+  "studioFinishing": {
+    "at": "2026-12-22T23:45Z",
+    "by": "claudecode (J6769 runs 2-3)",
+    "endScreen": "Subscribe + VbPubYd6Fbs 8:15-8:35",
+    "cards": [
+      {
+        "at": "5:10",
+        "videoId": "VbPubYd6Fbs"
+      },
+      {
+        "at": "7:00",
+        "videoId": "ETynHpIYLeY"
+      }
+    ],
+    "playlist": "How Did We Discover…? series",
+    "captions": {
+      "file": "Captions/hos_013_cut_v02.en-GB.srt",
+      "sha256": "d6b57f7f800d35792ec0875ec2f6a35da327deaa83c87b0453558a74edb18362",
+      "track": "en-GB standard serving; en asr preserved"
+    },
+    "premiere": "off",
+    "paidPromotion": "No",
+    "readback": "jobs/reviews/J6769/READBACK.md"
   }
 }

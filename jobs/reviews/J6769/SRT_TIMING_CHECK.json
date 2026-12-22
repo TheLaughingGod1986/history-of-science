@@ -1,0 +1,16 @@
+{
+ "threshold_db": -40.0,
+ "cues": 140,
+ "speech_s": 316.9,
+ "speech_covered_pct": 99.59,
+ "uncovered_speech_runs_ge150ms": [
+  [
+   258.87,
+   259.03
+  ]
+ ],
+ "cues_mostly_silent": [],
+ "onset_lag_median_s": 0.06,
+ "onset_lag_max_s": 0.5,
+ "cues_onset_lag_gt_0_5s": []
+}
