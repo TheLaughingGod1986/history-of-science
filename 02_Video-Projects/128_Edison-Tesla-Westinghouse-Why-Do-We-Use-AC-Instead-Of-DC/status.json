@@ -29,10 +29,10 @@
     "vo": {
       "state": "blocked",
       "due": "2026-12-02",
-      "waiting": "J6675 independent Gemini listening, then J3670 repairs and required check PASS before Chief VO decision.",
+      "waiting": "J3670 reopened for v02 repairs (P1 16.25s pause trim, P5 74.82s pause trim, P6 106.250s metadata-tail cut; 0 TTS pickups), then vo_check_py312 on traceable spoken-only extraction, v02 cut listen, and non-producer Chief VO decision.",
       "owner": "codex",
       "underway": false,
-      "note": "22 Dec: six-part natural v01 recorded, 669.5 s raw. All six required per-part checks FAIL. Part 6 includes explicitly non-spoken metadata; pauses and disputed word flags need repair/review. See 02_Voiceover/VO_STATUS_natural_v01.md. No production approval."
+      "note": "22 Dec: J6675 independent Gemini listening (demonstrated audio_input, 15/15 local+NAS hashes verified) returned FIX. All 5 disputed Whisper/Scribe words (travel, sixfold, torque, secondhand, light) confirmed cleanly spoken (0 pickups, £0). Confirmed P1 1.56s pause, P5 1.85s pause, and P6 spoken metadata tail; exact 10ms RMS cut points in 02_Voiceover/GEMINI_LISTENING_REVIEW_natural_v01.md. No VO PASS; picture/thumbnail spend blocked."
     },
     "shorts_scripts": {
       "state": "done",
@@ -76,5 +76,5 @@
     }
   },
   "claims": [],
-  "next": "Independent Gemini listening on raw narration, repair failed pauses and metadata tail in a new version, then required checks and non-producer Chief VO decision. No picture spend before PASS."
+  "next": "Reopened J3670 builds natural v02 (P1 [16.550,17.550]s & P5 [75.100,76.300]s pause trims, P6 cut 106.250s + J2286 qsin fade; 0 TTS pickups), runs vo_check_py312 on traceable spoken-only extraction of locked v03, then independent v02 cut listen and non-producer Chief VO decision. No picture spend before PASS."
 }

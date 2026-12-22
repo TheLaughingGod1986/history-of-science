@@ -249,3 +249,17 @@ ALL CHECKS PASS
 ```
 
 These checks validate the records and existing script/package; the six audio FAILs above remain unresolved.
+
+## J6675 independent Gemini listening review — 22 Dec 2026 (FIX)
+
+- Full findings & exact 10 ms RMS waveform-verified repair scope: [`02_Voiceover/GEMINI_LISTENING_REVIEW_natural_v01.md`](02_Voiceover/GEMINI_LISTENING_REVIEW_natural_v01.md).
+- **Pre-review verification:** Locked master `edison_tesla_ac_dc_script_master_v03.md` SHA-256 `c389c3cfbf758f5f261103bc6aa174cdb85dcc6f48c7e546f50ae63c98d3bb8b` matched; all 15 `AUDIO_HASHES_natural_v01.json` files verified 15/15 local + 15/15 NAS (`30/30` instances, `0` mismatches).
+- **Demonstrated `audio_input`:** Direct acoustic listening via `read_file` (`AudioOptions`, one clip per read, `0` omitted) across all 6 full parts (`ch00.mp3`–`ch05.mp3`) plus zoomed windows on all 5 disputed words and the Part 6 tail (recorded in `chief_relay.py capabilities`).
+- **Verdict: FIX** (`£0.00` / `0` ElevenLabs credits spent; raw `v01` media and `checks_natural_v01/` preserved untouched; no VO PASS claimed; picture/thumbnail/upload spend remains blocked):
+  - **All 5 disputed Whisper vs Scribe words confirmed cleanly spoken** (`travel`, `sixfold`, `torque` RP `/tɔːk/`, `secondhand`, `light`) — **0 sentence pickups needed**. Zero omitted, repeated, or stumbled lines across all 6 parts.
+  - **Opening timing verified** from Scribe + direct listening: title question `0.10–6.08 s` (`< 0:08`), core answer `7.14–11.52 s` (promise ends `16.20 s`), stakes `17.82–28.68 s` (`16.82 s` after P1 trim), first real fact `29.92–43.70 s` (`42.70 s` after P1 trim, `< 0:45`).
+  - **Concrete `v02` repair scope (reopened `J3670`):**
+    1. Part 1 (`ch00`): remove `[16.550 s, 17.550 s]` (`1.000 s` of `-87` to `-92.6 dBFS` digital floor) with `5–10 ms` micro-crossfade → `~0.60 s` pause, `~98.36 s`.
+    2. Part 5 (`ch04`): remove `[75.100 s, 76.300 s]` (`1.200 s` of `-80` to `-92 dBFS` digital floor) with `5–10 ms` micro-crossfade → `~0.65 s` pause, `~102.64 s`.
+    3. Part 6 (`ch05`): hard-cut at `106.250 s` local (`440 ms` post-`"itself."` tail, `650 ms` before `"Revision"` at `106.90 s`) with J2286 `30–50 ms qsin` delivery fade over `106.200–106.250 s` → removes `32.55 s` spoken metadata + `1.71 s` tail silence, `106.25 s`.
+    4. Parts 2–4: carry forward untouched spoken audio (`0` TTS spend); rebuild `hos128_long_natural_v02` (`~634.75 s` / `10:34.75`, `atempo = 1.00`), copy to NAS with SHA-256 hashes, run unchanged `vo_check_py312.sh` on all 6 parts against a traceable spoken-only extraction of unchanged locked master v03 (excluding only the fenced `Draft metadata (non-spoken)` block), then independent `v02` cut listen and separate non-producer Chief VO decision.
