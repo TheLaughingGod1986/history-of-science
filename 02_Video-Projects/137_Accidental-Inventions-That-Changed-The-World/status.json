@@ -63,8 +63,8 @@
       "state": "todo",
       "due": "2027-01-05",
       "owner": "Chief",
-      "since": "2026-12-22T01:05",
-      "waiting": "Long VO PASS in force (PR #1197, 22 Dec) and live Flow UI prices verified (J6232, 22 Dec: balance 9,980 cr resetting 12 Jan 19:14; 132 stills 0 cr; Veo 3.1 - Lite [Lower Priority] ABSENT; Veo 3.1 - Lite 5 cr flat; Omni 1.2 Flash 720p 3 cr/s; cheapest rule-compliant Lite-first = 660 cr, +4 Explorer Omni = 709 cr, v04 33-Omni crossfade-safe = 1,062 cr, v04 as-is = 1,131 cr; generation_authorized=false, cap=0 cr). Parked for Chief build scope & pilot commission (P1:01, P1:04a.1, P2:04.1, S01:R1, S02:R1)."
+      "since": "2026-12-22T01:22",
+      "waiting": "Long VO PASS in force (PR #1197, 22 Dec); live Flow pricing & cumulative arithmetic corrected (J6232/J6601, verify_flow_pricing_v04.py PASS): balance 9,980 cr posted append-only in ai_spend (584ccd690f, +15 cr unexplained delta vs preserved 20 Dec 9,965; 15 cr open Quadrantids reservations in account.jsonl -> 9,965 cr unreserved headroom, resets 12 Jan 19:14); 132 stills 0 cr; Lower Priority absent; Veo 3.1 - Lite 5 cr flat; Omni 1.2 Flash 720p piecewise (3 cr/s for 3s-10s, +6 cr/s for 11s-15s -> 15s=60 cr). Scenario totals (NOT retry ceilings): upfront mixes 660 / 709 / 1,062 / 1,131 cr; cumulative after 132 Lite = 729 cr (+4 Explorer) or 1,227 cr (+33 tight Omni); 5-row pilot = 25 cr Lite-only / 64 cr alt mixed / 79 cr cumulative 5 Lite + 3 Omni (pilot-first full totals reusing 5 accepted clips: 660 / 714 / 750 / 1,077 / 1,062 cr). generation_authorized=false, cap=0 cr; parked for Chief review & explicit bounded 5-row pilot cap."
     },
     "edit": {
       "state": "todo",
@@ -102,5 +102,5 @@
     }
   },
   "claims": [],
-  "next": "Long VO PASS (PR #1197) + Shorts VO PASS (J6033) + live Flow pricing complete (J6232, 22 Dec: 660 cr Lite-first / 709 cr +Explorer Omni / 1,062 cr v04-Omni-tightened / 1,131 cr v04-as-is vs 9,980 cr live balance resetting 12 Jan; 132 stills 0 cr; Lower Priority absent). Parked for Chief build-scope & pilot commission (P1:01, P1:04a.1, P2:04.1, S01:R1, S02:R1). Long thumbnails PASSed; air Thu 21 Jan 2027."
+  "next": "Long VO PASS (PR #1197) + Shorts VO PASS (J6033) + corrected Flow pricing & ledger reconciliation complete (J6232/J6601, verify_flow_pricing_v04.py PASS: 9,980 cr live posted 584ccd690f / 9,965 cr unreserved headroom after 15 cr open Quadrantids reservations, resets 12 Jan; upfront mixes 660/709/1,062/1,131 cr vs cumulative after 132 Lite 729/1,227/1,296 cr; 5-row pilot 25 Lite / 64 alt mixed / 79 cumulative 5 Lite+3 Omni; pilot-first full build 660/714/1,077 cr reusing 5 clips; all scenario totals, not retry ceilings). Parked for Chief review & bounded 5-row pilot cap (generation_authorized=false, cap=0). Long thumbnails PASSed; air Thu 21 Jan 2027."
 }

@@ -135,18 +135,31 @@
   "flow_model_policy": {
     "effective": "2026-12-05 (J3691 Google Flow retirement of Veo 3.1 Fast/Quality)",
     "planning_default": "Veo 3.1 - Lite (5 cr flat for 4s/6s/8s, 16:9 & 9:16, confirmed live 22 Dec 2026; Veo 3.1 - Lite [Lower Priority] is ABSENT in live Flow UI)",
-    "fragile_light_and_explorer": "Flow Omni 1.2 Flash (720p only, 3 cr/s confirmed live on 1s slider: 5s=15, 6s=18, 7s=21, 8s=24 cr, 16:9 & 9:16, audio stripped) OR UAT-verified Veo 3.1 - Lite (5 cr flat, per STUDIO_PLAYBOOK.md §5)",
+    "fragile_light_and_explorer": "Flow Omni 1.2 Flash (720p only, piecewise linear on 1s slider in both 16:9 & 9:16: 3 cr/s for 3s-10s [9-30 cr], +6 cr/s for 11s-15s [36, 42, 48, 54, 60 cr]; all 33 HOS 137 Omni rows [5s-8s] sit in the 3s-10s 3 cr/s band; audio stripped) OR UAT-verified Veo 3.1 - Lite (5 cr flat, per STUDIO_PLAYBOOK.md §5)",
     "start_stills": "Flow Image Nano Banana 2.1 (1 start still per distinct generated video row; 0 credits CONFIRMED LIVE on 22 Dec 2026 for both 16:9 and 9:16 at x1; Nano Banana 3/2 Lite/Pro also 0 cr)",
     "route_lock": "Google Flow only (HOS picture_route: flow_only). No Vertex route.",
-    "reuse_policy": "Budget every distinct coverage row as a separate candidate generation. No blanket reuse."
+    "reuse_policy": "Budget every distinct coverage row as a separate candidate generation. Pilot-first routing explicitly counts consumed pilot attempts and reuses the 5 accepted pilot clips so only the remaining 127 rows are generated."
   },
   "flow_accounting_state": {
     "posted_ai_spend_ledger": {
       "path": "orbit-with-ben/05_Analytics/ai_spend/ledger.jsonl",
-      "last_flow_left_credits": 9965,
-      "last_flow_at": "2026-12-20T05:29:06Z",
-      "cycle_logged_spend": 3160.0,
-      "note": "Authoritative posted ledger record after J6480 Quadrantids takes (shared main NOT dirtied)."
+      "last_flow_left_credits": 9980,
+      "last_flow_at": "2026-12-22T01:18:51Z",
+      "reconciliation_commit": "orbit-with-ben 584ccd690f",
+      "cycle_logged_spend": 2165.0,
+      "prior_posted_left_credits": 9965,
+      "prior_posted_at": "2026-12-20T05:29:06Z",
+      "unexplained_balance_delta_credits": 15,
+      "note": "Append-only J6601 Flow UI balance record posted via ai_spend.py --git (584ccd690f) after read-only reload (0 Create). Preserves 20 Dec 9,965 post-J6480 reading and unexplained +15 cr discrepancy without inventing a refund or overwriting history."
+    },
+    "shared_flow_account_reservations": {
+      "path": "~/_desk/state/flow/shared/account.jsonl",
+      "open_reservations_credits": 15,
+      "open_reservations": [
+        "OWB_QUADRANTIDS_J6433 (cap 20, spent 10, remaining 10 cr; job done, unreleased)",
+        "OWB_QUADRANTIDS_J6480 (cap 10, spent 5, remaining 5 cr; job done, unreleased)"
+      ],
+      "effective_unreserved_headroom_credits": 9965
     },
     "attributed_unposted_observations": [
       {
@@ -164,21 +177,23 @@
         "status": "attributed 0-cr Nano Banana 2.1 thumbnail plate log"
       },
       {
-        "source": "J6232 (gemini worker, read-only CDP :9222 reload)",
+        "source": "J6232 & J6601 (gemini worker, read-only CDP :9222 reloads)",
         "observed_credits": 9980,
-        "observed_at": "2026-12-22T00:58Z",
+        "observed_at": "2026-12-22T00:58Z-01:18Z",
         "resets": "2027-01-12 19:14",
         "credits_used": 0,
-        "status": "live reloaded Flow UI reading (0 Create clicks); +15 cr unreconciled delta vs 20 Dec posted ledger (9,965)"
+        "status": "live reloaded Flow UI readings (0 Create clicks); now posted append-only to ai_spend ledger (584ccd690f), preserving the +15 cr unexplained delta vs 20 Dec 9,965"
       }
     ],
     "unreconciled_ledger_delta_credits": 15,
     "known_shared_pool_pending_items": [
+      "Open unreleased Quadrantids reservations in ~/_desk/state/flow/shared/account.jsonl: 15 cr total (OWB_QUADRANTIDS_J6433 10 cr + OWB_QUADRANTIDS_J6480 5 cr) -> 9,965 cr effective unreserved headroom",
+      "J4659 (blocked): guarded historical -100 cr accounting apply for HOS:008:P05:13_rods_spread:J2241:t1 (historical settlement, no live debit)",
       "HOS:011 J6044/J6046 (0-cr guarded start stills, blocked)",
-      "J4659 (guarded failed-generation accounting reconciliation, blocked)",
-      "Future HOS and OWB builds sharing the same Google AI Ultra 20x Flow credit pool"
+      "Two historical Nov 2026 charged-but-unposted intents in account.jsonl under released Nov reservations (HOS:009:P04:08_halley_visit_c1:t1 100 cr, HOS:013:P05:08a_wallace_opens_origin:t1 100 cr)",
+      "Future HOS (128, 136, 010, 011 edits) and OWB builds sharing the same Google AI Ultra 20x Flow credit pool"
     ],
-    "required_before_commission": "Verify fresh live Flow balance + pending shared liabilities and post through normal ai_spend.py transaction before authorizing spend."
+    "required_before_commission": "Chief reviews corrected cumulative/pilot-first pricing (verified by verify_flow_pricing_v04.py) and issues a separate explicit build/pilot credit cap before any Create click. Preferred next scope: bounded 5-row pilot, not a full build."
   },
   "per_part": [
     {
@@ -326,17 +341,33 @@
     "video_planning_estimate_2x_retry_lp": 1272,
     "video_credits_try1_standard_lite_reference_only": 1131,
     "unknown_pricing_items": [],
-    "cap_or_reservation_notice": "Live Flow UI prices verified 22 Dec 2026 (0 credits spent, no Create). Generation remains unauthorized (generation_authorized=false, cap=0 cr) pending Chief build-scope commission.",
-    "live_verified_at_utc": "2026-12-22T01:02:00Z",
+    "cap_or_reservation_notice": "Live Flow UI prices verified 22 Dec 2026 (0 credits spent, no Create) and ledger reconciled (orbit-with-ben 584ccd690f). Generation remains unauthorized (generation_authorized=false, cap=0 cr) pending Chief review and explicit pilot cap.",
+    "live_verified_at_utc": "2026-12-22T01:18:00Z",
     "live_flow_balance_credits": 9980,
+    "open_shared_pool_reservations_credits": 15,
+    "effective_unreserved_headroom_credits": 9965,
     "live_flow_resets": "2027-01-12 19:14",
     "veo_lite_lower_priority_available": false,
     "still_credits_try1_live_confirmed": 0,
-    "option_a_cheapest_rule_compliant_lite_first_try1": 660,
-    "option_b_lite_plus_4_explorer_omni_try1": 709,
-    "option_c_v04_33_omni_tightened_crossfade_safe_try1": 1062,
-    "option_c_v04_33_omni_hardcut_ceil_try1": 1023,
-    "option_d_v04_as_is_live_prices_try1": 1131
+    "scenario_totals_notice": "All totals below are deterministic scenario totals (0 extra retries modelled), NOT retry ceilings.",
+    "alt_a_upfront_132_lite_scenario_credits": 660,
+    "alt_b_upfront_128_lite_4_explorer_omni_scenario_credits": 709,
+    "alt_c_upfront_99_lite_33_tight_omni_scenario_credits": 1062,
+    "alt_c_upfront_99_lite_33_hardcut_omni_scenario_credits": 1023,
+    "alt_d_upfront_99_lite_33_v04_as_is_scenario_credits": 1131,
+    "cum_b_132_lite_then_4_explorer_omni_scenario_credits": 729,
+    "cum_c_132_lite_then_33_tight_omni_scenario_credits": 1227,
+    "cum_c_132_lite_then_33_hardcut_omni_scenario_credits": 1188,
+    "cum_d_132_lite_then_33_v04_as_is_scenario_credits": 1296,
+    "pilot_5_lite_only_scenario_credits": 25,
+    "pilot_5_alt_mixed_first_attempt_scenario_credits": 64,
+    "pilot_5_cum_lite_plus_1_explorer_omni_scenario_credits": 43,
+    "pilot_5_cum_lite_plus_3_omni_comparisons_scenario_credits": 79,
+    "pilot_first_route_p1_all_lite_132_scenario_credits": 660,
+    "pilot_first_route_p2a_explorer_escalated_132_scenario_credits": 714,
+    "pilot_first_route_p2b_full_pilot_then_explorer_132_scenario_credits": 750,
+    "pilot_first_route_p3a_full_pilot_then_30_tight_omni_132_scenario_credits": 1077,
+    "pilot_first_route_p3b_mixed_pilot_then_30_tight_omni_132_scenario_credits": 1062
   },
   "companions": {
     "overlay_timeline": "07_Edit-Project/OVERLAY_TIMELINE_v04.json",
@@ -345,18 +376,25 @@
     "shot_list": "07_Edit-Project/SHOT_LIST_v04.md",
     "cost_manifest": "07_Edit-Project/COST_MANIFEST_v04.md",
     "fix_response": "07_Edit-Project/FIX_RESPONSE_J6243_v04.md",
-    "live_flow_pricing": "07_Edit-Project/FLOW_PRICING_LIVE_2026-12-22_J6232.json"
+    "live_flow_pricing": "07_Edit-Project/FLOW_PRICING_LIVE_2026-12-22_J6232.json",
+    "pricing_arithmetic_checker": "07_Edit-Project/verify_flow_pricing_v04.py"
   },
   "live_flow_pricing_2026_12_22": {
     "evidence_file": "07_Edit-Project/FLOW_PRICING_LIVE_2026-12-22_J6232.json",
+    "arithmetic_checker": "07_Edit-Project/verify_flow_pricing_v04.py",
     "observed_balance_credits": 9980,
     "resets": "2027-01-12 19:14",
-    "ai_spend_ledger_last_credits": 9965,
+    "ai_spend_ledger_posted_credits": 9980,
+    "ai_spend_reconciliation_commit": "orbit-with-ben 584ccd690f",
+    "prior_posted_ledger_credits": 9965,
+    "unexplained_balance_delta_credits": 15,
+    "open_shared_pool_reservations_credits": 15,
+    "effective_unreserved_headroom_credits": 9965,
     "stills_132_credits": 0,
     "veo_lite_lower_priority_present": false,
     "veo_lite_standard_credits": 5,
-    "omni_1_2_flash_720p_credits_per_s": 3,
-    "recommended_cheapest_option": "Option A: Veo 3.1 - Lite (8s, 5 cr) first on all 132 rows = 660 cr Try 1 (1.5x est 990 cr), escalating to Omni 1.2 Flash 720p at ceil(hold+0.5s) ONLY on UAT fail (ceiling 1,062 cr if all 33 fragile-light/Explorer rows need Omni; 709 cr if only 4 Explorer rows need Omni; 1,131 cr for v04 unoptimized 6s/8s).",
+    "omni_1_2_flash_720p_schedule": "Piecewise linear (16:9 & 9:16, 720p, x1): 3 cr/s for 3s-10s (9-30 cr), then +6 cr/s for 11s-15s (36, 42, 48, 54, 60 cr). All HOS 137 rows (5s-8s) sit in the 3s-10s 3 cr/s band.",
+    "pricing_summary_not_retry_ceilings": "Alternative upfront first-attempt mixes (132 attempts): Alt A all-Lite 660 cr | Alt B 128 Lite + 4 Explorer Omni 709 cr | Alt C 99 Lite + 33 Tight Omni 1,062 cr (hard-cut 1,023) | Alt D v04 as-is 1,131 cr. Cumulative escalation after all 132 Lite (660 cr): +4 Explorer Omni = 729 cr | +33 Tight Omni = 1,227 cr (hard-cut 1,188) | +33 v04 as-is = 1,296 cr. Bounded 5-row pilot: 25 cr Lite-only | 64 cr alternative mixed first-attempt | 43 cr cumulative 5 Lite + P2:04.1 Omni | 79 cr cumulative 5 Lite + 3 Omni comparisons. Pilot-first full 132-row routing (reusing 5 accepted pilot clips, counting consumed pilot attempts): 660 cr (P1) | 714 cr (P2a) | 750 cr (P2b) | 1,077 cr (P3a) | 1,062 cr (P3b). All figures are deterministic scenario totals, not retry ceilings.",
     "first_rows_pilot": [
       "P1:01",
       "P1:04a.1",
