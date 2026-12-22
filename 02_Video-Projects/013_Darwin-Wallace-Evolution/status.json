@@ -3,7 +3,7 @@
   "title": "Evolution: The Letter That Forced Darwin to Publish",
   "air": "2026-12-31",
   "ready_by": "2026-12-13",
-  "summary": "Slotted Thu 31 Dec 2026 18:00 London (early Ben watch target Tue 22 Dec; hard cutoff Mon 28 Dec). Script v02, facts, long VO hos_013_vo_v03a (512.48 s), Shorts scripts and Shorts VO locked. Picture done: 66/66 plates Chief KEEP (row 3 extended to 0.00-5.68 s in J6303). Cut v02 on NAS (J6318, sha 64eaed39), independently reviewed KEEP in J6319; Chief watch staging underway in J6604. Three-arm long thumbnails A/B/C staged at 0 credits (J6304); packaging panel remains separate.",
+  "summary": "Slotted Thu 31 Dec 2026 18:00 London (early Ben watch target Tue 22 Dec; hard cutoff Mon 28 Dec). Script v02, facts, long VO hos_013_vo_v03a (512.48 s), Shorts scripts and Shorts VO locked. Picture done: 66/66 plates Chief KEEP (row 3 extended to 0.00-5.68 s in J6303). Cut v02 on NAS (J6318, sha 64eaed39), independently reviewed KEEP in J6319; exact v02 checksum-staged for Ben in J6604 (target 22 Dec; cutoff 28 Dec; publication held until OK). Three-arm long thumbnails A/B/C staged at 0 credits (J6304); packaging panel remains separate.",
   "stages": {
     "topic": {
       "state": "done",
@@ -67,11 +67,11 @@
     "edit": {
       "state": "doing",
       "due": "2026-12-20",
-      "owner": "Claude",
-      "since": "2026-12-18",
+      "owner": "codex",
+      "since": "2026-12-22",
       "underway": false,
-      "waiting": "Independent review of cut v02 (J6318) -> Chief staging for Ben's watch",
-      "note": "J6318 (18 Dec): cut v02 rendered beside v01 on NAS (08_Master-Cut/cut_v02/hos_013_cut_v02.mp4, sha256 64eaed393789) applying J6303 items 2, 3, 4, 8, 9: P3:07a grade lift clears polish_gate (mean 38.64, p95 111.0); P6:06b Route A adds Wikimedia Commons credit 495.54-496.54 s; row 3 KEEP extended 0.00-5.68 s; labels shortened to 20 YEARS TO HIMSELF + 230 PAGES, SEALED across CGs and plates; home paths sanitized ($HOME / Path.home()). Gates: music_gate PASS, sfx_level PASS, 0 unwaived polish/picture_qa FAILs (only the 3 J6303 item-5 waivers remain), HOS 013 package-lint/review:script/gate:episode PASS. £0, 0 credits. Parked for independent review (non-producer)."
+      "waiting": "Ben watch of exact accepted v02: target 22 Dec, cutoff 28 Dec; no publication before OK",
+      "note": "J6318 (18 Dec): cut v02 rendered beside v01 on NAS (08_Master-Cut/cut_v02/hos_013_cut_v02.mp4, sha256 64eaed393789) applying J6303 items 2, 3, 4, 8, 9: P3:07a grade lift clears polish_gate (mean 38.64, p95 111.0); P6:06b Route A adds Wikimedia Commons credit 495.54-496.54 s; row 3 KEEP extended 0.00-5.68 s; labels shortened to 20 YEARS TO HIMSELF + 230 PAGES, SEALED across CGs and plates; home paths sanitized ($HOME / Path.home()). Gates: music_gate PASS, sfx_level PASS, 0 unwaived polish/picture_qa FAILs (only the 3 J6303 item-5 waivers remain), HOS 013 package-lint/review:script/gate:episode PASS. £0, 0 credits. Parked for independent review (non-producer). J6319 independent KEEP accepted by Chief; J6604 checksum-verified exact master in watch storage. Score fit and faint globe map-ink note retained for Ben."
     },
     "thumbnails": {
       "state": "doing",
@@ -90,9 +90,12 @@
       "note": "J6304 (17 Dec 2026, gemini): 3-arm Test & Compare long set A (BREAK/THE SEAL?), B (SAME/FINCH?, spotless plate02), C (LOCKED/IN 1844) minted via Flow Nano Banana 2.1 at 0 Flow credits (£0 cash, 9980->9980), visually verified with thumb_preview (168x94), style_sheet (vs live 001-004), and provisional 8:35 badge checks; masters on NAS studio-live with SHA-256 manifest (08_Thumbnails/THUMBS_INDEX_v01.json). Dispatched to 3-critic packaging panel; not yet Chief-passed."
     },
     "ben_ok": {
-      "state": "todo",
+      "state": "doing",
       "due": "2026-12-22",
-      "waiting": "Target early Ben watch Tue 22 Dec (hard cutoff Mon 28 Dec) for Thu 31 Dec air"
+      "waiting": "Watch exact cut v02 by 28 Dec; target 22 Dec. Check synth-score fit and faint globe map mark at 4:30.",
+      "owner": "Ben",
+      "since": "2026-12-22",
+      "underway": false
     },
     "scheduled": {
       "state": "todo",
