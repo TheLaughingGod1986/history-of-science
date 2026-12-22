@@ -3,7 +3,7 @@
   "title": "Evolution: The Letter That Forced Darwin to Publish",
   "air": "2026-12-31",
   "ready_by": "2026-12-13",
-  "summary": "Slotted Thu 31 Dec 2026 18:00 London (early Ben watch target Tue 22 Dec; hard cutoff Mon 28 Dec). Script v02, facts, long VO hos_013_vo_v03a (512.48 s), Shorts scripts and Shorts VO locked. Picture done: 66/66 plates Chief KEEP (row 3 extended to 0.00-5.68 s in J6303). Cut v02 on NAS (J6318, sha 64eaed39), independently reviewed KEEP in J6319; exact v02 checksum-staged for Ben in J6604 (target 22 Dec; cutoff 28 Dec; publication held until OK). Three-arm long thumbnails A/B/C staged at 0 credits (J6304); packaging panel remains separate.",
+  "summary": "Slotted Thu 31 Dec 2026 18:00 London (early Ben watch target Tue 22 Dec; hard cutoff Mon 28 Dec). Script v02, facts, long VO hos_013_vo_v03a (512.48 s), Shorts scripts and Shorts VO locked. Picture done: 66/66 plates Chief KEEP (row 3 extended to 0.00-5.68 s in J6303). Cut v02 on NAS (J6318, sha 64eaed39), independently reviewed KEEP in J6319; exact v02 checksum-staged for Ben in J6604 (target 22 Dec; cutoff 28 Dec; publication held until OK). Long thumbnails A v02 and C v02 independently KEEP and Chief PASS (J6390): A is the launch thumbnail, C is thumbnail-only test B.",
   "stages": {
     "topic": {
       "state": "done",
@@ -74,20 +74,20 @@
       "note": "J6318 (18 Dec): cut v02 rendered beside v01 on NAS (08_Master-Cut/cut_v02/hos_013_cut_v02.mp4, sha256 64eaed393789) applying J6303 items 2, 3, 4, 8, 9: P3:07a grade lift clears polish_gate (mean 38.64, p95 111.0); P6:06b Route A adds Wikimedia Commons credit 495.54-496.54 s; row 3 KEEP extended 0.00-5.68 s; labels shortened to 20 YEARS TO HIMSELF + 230 PAGES, SEALED across CGs and plates; home paths sanitized ($HOME / Path.home()). Gates: music_gate PASS, sfx_level PASS, 0 unwaived polish/picture_qa FAILs (only the 3 J6303 item-5 waivers remain), HOS 013 package-lint/review:script/gate:episode PASS. £0, 0 credits. Parked for independent review (non-producer). J6319 independent KEEP accepted by Chief; J6604 checksum-verified exact master in watch storage. Score fit and faint globe map-ink note retained for Ben."
     },
     "thumbnails": {
-      "state": "doing",
+      "state": "done",
       "due": "2026-12-20",
-      "owner": "Claude",
+      "owner": "codex",
       "since": "2026-12-17",
       "underway": false,
       "steps": [
-        1,
+        2,
         2
       ],
-      "steps_unit": "milestones (3-arm set staged -> panel + Chief PASS)",
-      "left": "about 1 hour",
-      "eta": "2026-12-18",
-      "waiting": "3-critic independent packaging panel (hos-013-darwin-thumbs) and Chief PASS before Ben's watch",
-      "note": "J6304 (17 Dec 2026, gemini): 3-arm Test & Compare long set A (BREAK/THE SEAL?), B (SAME/FINCH?, spotless plate02), C (LOCKED/IN 1844) minted via Flow Nano Banana 2.1 at 0 Flow credits (£0 cash, 9980->9980), visually verified with thumb_preview (168x94), style_sheet (vs live 001-004), and provisional 8:35 badge checks; masters on NAS studio-live with SHA-256 manifest (08_Thumbnails/THUMBS_INDEX_v01.json). Dispatched to 3-critic packaging panel; not yet Chief-passed."
+      "steps_unit": "milestones (v02 set staged -> independent review and Chief PASS)",
+      "left": "",
+      "eta": "",
+      "waiting": "",
+      "note": "J6390 (19 Dec 2026, codex, independent of maker claudecode): A v02 and C v02 KEEP; HOOK/BAND/PHONE/facts PASS, C closed and locked with no year, nine NAS master/sheet hashes verified. HOS PR #1218 safely merged at 01fbfcb254e0f17cbae1b702f6bc1b50a8e74019. J6308 test plan: A launch/default, C as thumbnail-only test B; finch B dropped. See jobs/reviews/J6390/REVIEW.md. No upload or Studio change; final package still requires Ben watch and release gates."
     },
     "ben_ok": {
       "state": "doing",
