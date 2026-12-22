@@ -1,0 +1,177 @@
+{
+  "job": "J6616",
+  "date": "2026-12-22",
+  "authority": "codex elected Chief; relay status checked before decision",
+  "scope": "Five-row diagnostic pilot only; separate from unchanged zero-authority full-film pricing records",
+  "generation_authorized": true,
+  "authorized_spend_cap_credits": 25,
+  "real_money_cap": 0,
+  "full_film_generation_authorized": false,
+  "worker": "codex on Mini; normal video-lane fallbacks gemini then claudecode, Cursor last",
+  "still_model": "Flow Nano Banana 2.1",
+  "still_outputs": 1,
+  "video_resolution": "1080p where offered at the verified 5-credit price; never 360p; stop on incompatible resolution/price",
+  "max_video_attempts_total": 5,
+  "max_still_attempts_total": 5,
+  "automatic_retries": false,
+  "automatic_omni_escalation": false,
+  "rows": [
+    {
+      "id": "P1:01",
+      "board": "07_Edit-Project/parts/part-01_plates_v04.json",
+      "board_sha256": "990f3d3b14882e1031e4adb748c2e7cfcd65304d19cb987f3cf24dad4c20c1ad",
+      "row_sha256": "9aafcb6defca09e913e3d362a4e4200a740168e66103b7c1467a0a8acf046800",
+      "aspect": "16:9",
+      "hold_s": 5.92,
+      "start_still_id": "STILL_P1_01_16x9",
+      "references": [
+        {
+          "path": "00_Brand/Channel-Setup/style/long/001_how_did_we_discover_germs.jpg",
+          "role": "house_style_reference_16x9",
+          "exists": true,
+          "sha256": "4dab1c5420aea0b73db7b4c4c1ba4d363498ec0920b3182b02f6ea3db8734ddc"
+        }
+      ],
+      "pending_continuity_references": [],
+      "model": "Veo 3.1 - Lite",
+      "clip_seconds": 8,
+      "outputs": 1,
+      "max_video_attempts": 1,
+      "max_still_attempts": 1,
+      "max_row_video_credits": 5,
+      "max_still_credits": 0
+    },
+    {
+      "id": "P1:04a.1",
+      "board": "07_Edit-Project/parts/part-01_plates_v04.json",
+      "board_sha256": "990f3d3b14882e1031e4adb748c2e7cfcd65304d19cb987f3cf24dad4c20c1ad",
+      "row_sha256": "a356a4c7e9aaffad1b215274358c155d8ea24f3388eacc165e92761d87fdba00",
+      "aspect": "16:9",
+      "hold_s": 4.04,
+      "start_still_id": "STILL_P1_04a_1_16x9",
+      "references": [
+        {
+          "path": "00_Brand/Channel-Setup/style/long/001_how_did_we_discover_germs.jpg",
+          "role": "house_style_reference_16x9",
+          "exists": true,
+          "sha256": "4dab1c5420aea0b73db7b4c4c1ba4d363498ec0920b3182b02f6ea3db8734ddc"
+        }
+      ],
+      "pending_continuity_references": [
+        {
+          "path": "04_Generated-Clips/01_Raw/P1_03.2_keep_frame.jpg (pending predecessor KEEP)",
+          "role": "continuity_set_reference",
+          "predecessor_row": "P1:03.2",
+          "exists": false
+        }
+      ],
+      "model": "Veo 3.1 - Lite",
+      "clip_seconds": 8,
+      "outputs": 1,
+      "max_video_attempts": 1,
+      "max_still_attempts": 1,
+      "max_row_video_credits": 5,
+      "max_still_credits": 0
+    },
+    {
+      "id": "P2:04.1",
+      "board": "07_Edit-Project/parts/part-02_plates_v04.json",
+      "board_sha256": "e3acddf25628e66dc3898595de11a2fb9d317309ad6827ac99bda742355a4d0f",
+      "row_sha256": "d7c379523d4f75e0a8c283b5b23848a6261069e1e5123803b883a268299ecbcb",
+      "aspect": "16:9",
+      "hold_s": 4.56,
+      "start_still_id": "STILL_P2_04_1_16x9",
+      "references": [
+        {
+          "path": "00_Brand/Channel-Setup/style/long/001_how_did_we_discover_germs.jpg",
+          "role": "house_style_reference_16x9",
+          "exists": true,
+          "sha256": "4dab1c5420aea0b73db7b4c4c1ba4d363498ec0920b3182b02f6ea3db8734ddc"
+        },
+        {
+          "path": "01_Character/05_Generation-References/hos-explorer-reference-v01.jpg",
+          "role": "explorer_character_lock",
+          "exists": true,
+          "sha256": "24659dc1d761e9371de9411ca8b56cd5ad3e2587674a8cbdf66a3b84e451476d"
+        }
+      ],
+      "pending_continuity_references": [
+        {
+          "path": "04_Generated-Clips/01_Raw/P2_03b.2_keep_frame.jpg (pending predecessor KEEP)",
+          "role": "continuity_set_reference",
+          "predecessor_row": "P2:03b.2",
+          "exists": false
+        }
+      ],
+      "model": "Veo 3.1 - Lite",
+      "clip_seconds": 8,
+      "outputs": 1,
+      "max_video_attempts": 1,
+      "max_still_attempts": 1,
+      "max_row_video_credits": 5,
+      "max_still_credits": 0
+    },
+    {
+      "id": "S01:R1",
+      "board": "10_Shorts/S01_plates_v04.json",
+      "board_sha256": "dd8017fe50c7e10d95bf641cb0fbb0ada8e2083579e049bca9fe89ae6485dfd7",
+      "row_sha256": "99c66895aaa16b02892b66618142f205f3ab049650db2dc1ab2ca8659c154c39",
+      "aspect": "9:16",
+      "hold_s": 4.46,
+      "start_still_id": "STILL_S01_R1_9x16",
+      "references": [
+        {
+          "path": "00_Brand/Channel-Setup/style/shorts/hos_004_s01_how_small_cover_live_v06.jpg",
+          "role": "house_style_reference_9x16",
+          "exists": true,
+          "sha256": "4073a3b3c00ce8fbc75a823ee6a0f10b379c370118f67533601dbc38d6868e26"
+        }
+      ],
+      "pending_continuity_references": [],
+      "model": "Veo 3.1 - Lite",
+      "clip_seconds": 8,
+      "outputs": 1,
+      "max_video_attempts": 1,
+      "max_still_attempts": 1,
+      "max_row_video_credits": 5,
+      "max_still_credits": 0
+    },
+    {
+      "id": "S02:R1",
+      "board": "10_Shorts/S02_plates_v04.json",
+      "board_sha256": "92b00359a1b46c1a1c283b9d62cf5c94e584b4d549cb64cd2c66a0652ec37762",
+      "row_sha256": "ad88813c33336079cf0faaae4746ce3c8cce90e813b222484bcfe4974fbf7c5a",
+      "aspect": "9:16",
+      "hold_s": 3.16,
+      "start_still_id": "STILL_S02_R1_9x16",
+      "references": [
+        {
+          "path": "00_Brand/Channel-Setup/style/shorts/hos_004_s01_how_small_cover_live_v06.jpg",
+          "role": "house_style_reference_9x16",
+          "exists": true,
+          "sha256": "4073a3b3c00ce8fbc75a823ee6a0f10b379c370118f67533601dbc38d6868e26"
+        }
+      ],
+      "pending_continuity_references": [],
+      "model": "Veo 3.1 - Lite",
+      "clip_seconds": 8,
+      "outputs": 1,
+      "max_video_attempts": 1,
+      "max_still_attempts": 1,
+      "max_row_video_credits": 5,
+      "max_still_credits": 0
+    }
+  ],
+  "pre_create_requirements": [
+    "Verify immutable source board, selected row and reference hashes; copy prompts unchanged; explicit route override applies only to these rows.",
+    "Inventory prior attempts and pending charges for exact row ids across shared ledger, manifests and Flow; consumed or uncertain attempts count against per-row limit and 25-credit total; never duplicate a pending submission.",
+    "Acquire existing shared Flow writer/account lock; reload signed-in studio Ultra account, balance, entitlement, model, duration, aspect, resolution, x1 and displayed price immediately before each Create.",
+    "Reconcile fresh balance minus every open shared reservation and unposted charge; reserve remaining pilot ceiling atomically; stop if guard cannot prove sufficient unreserved subscription credits. Do not close another job reservation.",
+    "Stills must display 0 credits; each paid clip must display exactly 5 credits; no top-up, paid overage, alternative model or automatic retry.",
+    "Before animating each row, visually inspect and record its start still against house/character references, subject, composition and factual constraints; failed still ends that row without video spend.",
+    "Append all attempts and observed debits to shared accounting and ai_spend; disputed/pending charges remain consumed until guarded settlement. Unexplained historical +15 stays unexplained."
+  ],
+  "handoff": "Independent non-maker QA with demonstrated moving_video_input; Chief reviews exact evidence before any wider commission. No automatic production KEEP or full-film route.",
+  "worker_job": "J6619",
+  "independent_review_job": "J6620"
+}
