@@ -1,0 +1,83 @@
+[
+  {
+    "revision": "ca77d27d68f46e7041a7f37a5a8ba8cfe64e51bf^",
+    "script": "in twenty-one twenty-five",
+    "heard": "in 2125",
+    "script_tokens": [
+      "in",
+      "2125"
+    ],
+    "heard_tokens": [
+      "in",
+      "2125"
+    ],
+    "exit_code": 0,
+    "verdict": "PASS",
+    "fails": []
+  },
+  {
+    "revision": "ca77d27d68f46e7041a7f37a5a8ba8cfe64e51bf^",
+    "script": "one forty-second of the sample",
+    "heard": "one 42nd of the sample",
+    "script_tokens": [
+      "1",
+      "42nd",
+      "of",
+      "the",
+      "sample"
+    ],
+    "heard_tokens": [
+      "1",
+      "42nd",
+      "of",
+      "the",
+      "sample"
+    ],
+    "exit_code": 0,
+    "verdict": "PASS",
+    "fails": []
+  },
+  {
+    "revision": "ca77d27d68f46e7041a7f37a5a8ba8cfe64e51bf",
+    "script": "in twenty-one twenty-five",
+    "heard": "in 2125",
+    "script_tokens": [
+      "in",
+      "20",
+      "125"
+    ],
+    "heard_tokens": [
+      "in",
+      "2125"
+    ],
+    "exit_code": 1,
+    "verdict": "FAIL",
+    "fails": [
+      "replace at ~0:00.20: script 'in 20 125' / heard 'in 2125' \u2014 number/date value differs \u2014 listen, then regenerate that sentence alone if real"
+    ]
+  },
+  {
+    "revision": "ca77d27d68f46e7041a7f37a5a8ba8cfe64e51bf",
+    "script": "one forty-second of the sample",
+    "heard": "one 42nd of the sample",
+    "script_tokens": [
+      "140",
+      "2nd",
+      "of",
+      "the",
+      "sample"
+    ],
+    "heard_tokens": [
+      "1",
+      "42nd",
+      "of",
+      "the",
+      "sample"
+    ],
+    "exit_code": 1,
+    "verdict": "FAIL",
+    "fails": [
+      "replace at ~0:00.00: script '140 2nd of the sample' / heard '1 42nd of the sample' \u2014 number/date value differs \u2014 listen, then regenerate that sentence alone if real"
+    ]
+  }
+]
