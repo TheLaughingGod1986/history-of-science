@@ -109,6 +109,57 @@ class ActivePricing(unittest.TestCase):
         path.write_text(json.dumps(doc))
         self.assert_rejected('video_credits_try1_planned')
 
+    def corrupt_markdown_cell(self, label, column, replacement):
+        path = self.checker.with_name('COST_MANIFEST_v04.md')
+        lines = path.read_text().splitlines()
+        for index, line in enumerate(lines):
+            if line.startswith('| ' + label + ' |'):
+                cells = line.split('|')
+                cells[column + 1] = ' ' + replacement + ' '
+                lines[index] = '|'.join(cells)
+                break
+        else:
+            self.fail('Missing fixture row ' + label)
+        path.write_text('\n'.join(lines) + '\n')
+
+    def test_markdown_part01_cum_d_corruption_fails(self):
+        self.corrupt_markdown_cell('Part 01', 11, '`368`')
+        self.assert_rejected('Markdown Part 01.Cum D')
+
+    def test_markdown_total_corruption_fails(self):
+        self.corrupt_markdown_cell('**Total**', 11, '**`1,306`**')
+        self.assert_rejected('Markdown Total.Cum D')
+
+    def test_every_markdown_numeric_cell_is_checked(self):
+        path = self.checker.with_name('COST_MANIFEST_v04.md')
+        original = path.read_text()
+        for label in ['Part 01', 'Part 02', 'Part 03', 'Part 04', 'Part 05',
+                      'Short S01', 'Short S02', '**Total**']:
+            for column in range(1, 12):
+                with self.subTest(label=label, column=column):
+                    path.write_text(original)
+                    self.corrupt_markdown_cell(label, column, '`9999`')
+                    self.assert_rejected('Markdown ' + label.replace('*', '') + '.')
+
+    def test_markdown_composite_values_are_checked(self):
+        for column, replacement in [(1, '26 (25)'), (3, '14 (`71`)'),
+                                     (4, '12 (`5/5/3` = `207`)'),
+                                     (4, '12 (`5/5/2` = `208`)')]:
+            with self.subTest(column=column, replacement=replacement):
+                self.corrupt_markdown_cell('Part 01', column, replacement)
+                self.assert_rejected('Markdown Part 01.')
+                shutil.copy2(FILM / '07_Edit-Project/COST_MANIFEST_v04.md',
+                             self.checker.with_name('COST_MANIFEST_v04.md'))
+
+    def test_markdown_missing_duplicate_or_extra_row_fails(self):
+        path = self.checker.with_name('COST_MANIFEST_v04.md')
+        original = path.read_text()
+        row = next(line for line in original.splitlines() if line.startswith('| Part 01 |'))
+        for replacement in ('', row + '\n' + row, row + '\n' + row.replace('Part 01', 'Part 06')):
+            with self.subTest(replacement=replacement):
+                path.write_text(original.replace(row, replacement))
+                self.assert_rejected('Markdown segment table: row membership/order mismatch')
+
     def test_generation_and_cap_remain_disabled(self):
         for field, value in [('generation_authorized', True), ('authorized_spend_cap_credits', 25)]:
             with self.subTest(field=field):

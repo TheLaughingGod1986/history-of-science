@@ -146,6 +146,45 @@ def verify_active_costs(plan: dict, live: dict, segments: list[tuple[str, list[d
     }, "historical LP totals not preserved", errors)
 
 
+def verify_segment_table(markdown: str, expected_rows: list[tuple[str, list[list[int]]]], errors: list[str]) -> None:
+    """Check each published numeric cell, including composite counts and totals.
+
+    Expected values come from raw boards, never from the live-price JSON or
+    other Markdown numbers. Formatting markers and thousands separators are
+    allowed; malformed, missing, duplicate or extra table rows fail closed.
+    """
+    headers = [line for line in markdown.splitlines() if line.startswith("| Segment | Rows (Gen) |")]
+    check(len(headers) == 1, "Markdown segment table: expected exactly one header", errors)
+    if len(headers) != 1:
+        return
+    lines = markdown.splitlines()
+    start = lines.index(headers[0]) + 2  # skip header and separator
+    table = []
+    for line in lines[start:]:
+        if not line.startswith("|"):
+            break
+        table.append([re.sub(r"[*`]", "", cell).strip() for cell in line.strip().strip("|").split("|")])
+    labels = [row[0] for row in table]
+    check(labels == [label for label, _ in expected_rows], "Markdown segment table: row membership/order mismatch", errors)
+    columns = ["Rows (Gen)", "Cards / Loop", "v04 Lite", "v04 Omni Tight",
+               "Alt A", "Alt B", "Alt C", "Alt D", "Cum B", "Cum C", "Cum D"]
+    number = r"(?:[1-9][0-9]{0,2}(?:,[0-9]{3})+|0|[1-9][0-9]*)"
+    patterns = [rf"{number} \({number}\)", number, rf"{number} \({number}\)",
+                rf"{number} \({number}/{number}/{number} = {number}\)"] + [number] * 7
+    for label, expected_cells in expected_rows:
+        matches = [row for row in table if row[0] == label]
+        if len(matches) != 1:
+            continue
+        row = matches[0]
+        check(len(row) == 12, f"Markdown {label}: expected 12 cells, got {len(row)}", errors)
+        if len(row) != 12:
+            continue
+        for column, cell, pattern, expected in zip(columns, row[1:], patterns, expected_cells):
+            numbers = [int(n.replace(",", "")) for n in re.findall(number, cell)]
+            check(re.fullmatch(pattern, cell) is not None and numbers == expected,
+                  f"Markdown {label}.{column}: got {cell!r}, expected numbers {expected}", errors)
+
+
 def main() -> int:
     errors: list[str] = []
 
@@ -173,6 +212,7 @@ def main() -> int:
     all_rows = 0
     all_non_gen = 0
     seg_by_key = {row["key"]: row for row in live["per_segment_breakdown"]}
+    markdown_rows: list[tuple[str, list[list[int]]]] = []
 
     for seg_name, seg_key, path in SEGMENT_FILES:
         board = json.loads(path.read_text())
@@ -194,6 +234,18 @@ def main() -> int:
         omni_tight = sum(omni_720p_price(tight_crossfade_s(r["hold_s"])) for r in omni_rows)
         omni_hard = sum(omni_720p_price(hardcut_s(r["hold_s"])) for r in omni_rows)
         omni_asis = sum(omni_720p_price(int(r["clip_seconds"])) for r in omni_rows)
+
+        # All 11 numeric columns, including count/cost and duration composites.
+        markdown_rows.append((seg_name, [
+            [len(plates), len(gen)], [len(non_gen)],
+            [len(lite_rows), LITE_FLAT_CR * len(lite_rows)],
+            [len(omni_rows), *[sum(tight_crossfade_s(r["hold_s"]) == seconds for r in omni_rows)
+                              for seconds in (5, 6, 7)], omni_tight],
+            [lite_all], [LITE_FLAT_CR * (len(gen) - len(exp_rows)) + exp_tight],
+            [LITE_FLAT_CR * len(lite_rows) + omni_tight],
+            [LITE_FLAT_CR * len(lite_rows) + omni_asis],
+            [lite_all + exp_tight], [lite_all + omni_tight], [lite_all + omni_asis],
+        ]))
 
         seg_rec = seg_by_key.get(seg_key)
         check(seg_rec is not None, f"Missing segment {seg_key}", errors)
@@ -221,6 +273,11 @@ def main() -> int:
             }
             for k, expected_v in checks.items():
                 check(seg_rec.get(k) == expected_v, f"{seg_key}.{k}: got {seg_rec.get(k)}, expected {expected_v}", errors)
+
+    total_cells = [[sum(cells[column][item] for _, cells in markdown_rows)
+                    for item in range(len(markdown_rows[0][1][column]))]
+                   for column in range(11)]
+    verify_segment_table(manifest_md, markdown_rows + [("Total", total_cells)], errors)
 
     by_id = {r["id"]: r for r in all_gen}
     v04_lite = [r for r in all_gen if r["source_kind"] == "flow_veo_3_1_lite_lower_priority"]
