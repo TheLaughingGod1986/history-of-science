@@ -1,0 +1,2713 @@
+{
+  "job": "J6288",
+  "film": "013_Darwin-Wallace-Evolution",
+  "version": "cut_v01",
+  "approved": false,
+  "gbp_spent": 0,
+  "credits_spent": 0,
+  "resolution": "1920x1080",
+  "fps": 50,
+  "duration_s": 515.0,
+  "beats_total": 104,
+  "status_counts": {
+    "chief_keep_plate": 69,
+    "v03f_r4_code_graphic": 35
+  },
+  "master": {
+    "nas_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/08_Master-Cut/cut_v01/hos_013_cut_v01.mp4",
+    "sha256": "2ca6c4e699659f0dfcd0ba8fde027457114e2b749afb9ccf98d4703543d0b5cb"
+  },
+  "stems": {
+    "vo": {
+      "nas_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/08_Master-Cut/cut_v01/stem_vo_v01.wav",
+      "sha256": "1904cbf3457c9be041b8a838db412254e0278b1027283cf463ec0aa707f8e4e5"
+    },
+    "music": {
+      "nas_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/08_Master-Cut/cut_v01/stem_music_v01.wav",
+      "sha256": "86b984605b58397840dce6e2809e60adff8d2c6f434394fb965df4f4713a7f3b"
+    },
+    "sfx": {
+      "nas_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/08_Master-Cut/cut_v01/stem_sfx_v01.wav",
+      "sha256": "be5ebbaaf8fef772ebc30d5da9f2a26d38bbef907981cf7f2999204c2bc04135"
+    }
+  },
+  "keep_manifest_sha256": "c8475a871d8b23821a864b353a56a7d4582263340a97e1038c95673e53dd2e04",
+  "plan_sha256": "2d1d8b724a96bd5288d76c3f731cbf86dd46ffc42bd16a1e5d8a568718f3b201",
+  "vo_sha256": "837178125a72fb250d255f1039c5cb7f8630bbb313cf23801a1155f257d796e0",
+  "review_flags_for_J6289": [
+    "Row 3 (P1:03a_unlabelled_birds): uses plan v03f 0.00-5.68 s at 1.0x; J3756 reviewed 0.00-4.00 s (1.68 s tail for J6289 review).",
+    "Row 28 (P3:05a_chicks_deep_beaks): slight x1.0220 retime keeps shot strictly inside J3756-reviewed 0.00-4.54 s.",
+    "Row 64 (P6:06b_spencer_coined Route A): Herbert Spencer WHO card rendered with show_portrait=False per J6285 (no duplicate medallion over portrait half).",
+    "Music score hos_013_score_v01_synth.wav is £0 deterministic NumPy synthesis (C-minor/Eb-major); ear-review fit stays for J6289/Chief and Ben's watch."
+  ],
+  "gates": {
+    "polish_gate": {
+      "rc": 1,
+      "log": "07_Edit-Project/cut_v01_pack/polish_gate_v01.txt"
+    },
+    "picture_qa": {
+      "rc": 1,
+      "log": "07_Edit-Project/cut_v01_pack/picture_qa_v01.txt",
+      "note": "Rerun by claudecode 16:11Z with framing.offset = source_in (assembler wrote 0.0, faking 6 \"replays frames\" FAILs). Real: 3 visual (P1:05b seam, P3:07a near-black, P3:09b seam) + P6:08a callback same-stretch."
+    },
+    "music_gate": {
+      "rc": 0,
+      "log": "07_Edit-Project/cut_v01_pack/music_gate_v01.txt"
+    },
+    "sfx_level": {
+      "rc": 0,
+      "log": "07_Edit-Project/cut_v01_pack/sfx_level_v01.txt"
+    },
+    "check_all": {
+      "rc": 0,
+      "log": "07_Edit-Project/cut_v01_pack/check_all_v01.txt",
+      "note": "Worktree run failed only on missing node_modules (vitest/zod); rerun in shared HOS checkout: ALL CHECKS PASS."
+    }
+  },
+  "contact_sheets": [
+    "07_Edit-Project/cut_v01_pack/contact_sheet_v01_01.jpg",
+    "07_Edit-Project/cut_v01_pack/contact_sheet_v01_02.jpg",
+    "07_Edit-Project/cut_v01_pack/contact_sheet_v01_03.jpg",
+    "07_Edit-Project/cut_v01_pack/contact_sheet_v01_04.jpg",
+    "07_Edit-Project/cut_v01_pack/contact_sheet_v01_05.jpg",
+    "07_Edit-Project/cut_v01_pack/contact_sheet_v01_06.jpg"
+  ],
+  "beats": [
+    {
+      "index": 0,
+      "row": "P1:01_study_beaks",
+      "keep_row_id": "P1:01_study_beaks",
+      "part": 1,
+      "start_s": 0.0,
+      "end_s": 3.82,
+      "duration_s": 3.82,
+      "frames": 191,
+      "status": "chief_keep_plate",
+      "source": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/04_Generated-Clips/archive_v01_pass1/P01_01_study_beaks_t1.mp4",
+      "source_sha256": "37a68217244b397eef0cdcbdfb0dfbb07fe7750f200134c5c400790e724c35c3",
+      "window_s": [
+        0.0,
+        3.82
+      ],
+      "retime_factor": null,
+      "crop": null,
+      "upscale": 1.5,
+      "overlays": [
+        {
+          "kind": "WHO",
+          "text": "Charles Darwin",
+          "local_s": [
+            0.5,
+            3.82
+          ],
+          "show_portrait": true
+        }
+      ],
+      "note": "pass 1 take 1 KEEP (pass-1 review)"
+    },
+    {
+      "index": 1,
+      "row": "P1:02_drawer_lock",
+      "keep_row_id": "P1:02_drawer_lock",
+      "part": 1,
+      "start_s": 3.82,
+      "end_s": 7.9,
+      "duration_s": 4.08,
+      "frames": 204,
+      "status": "chief_keep_plate",
+      "source": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/04_Generated-Clips/archive_v01_pass1/P01_02_drawer_lock_t1.mp4",
+      "source_sha256": "60dc3d6c432cc801205c785a4a7654d32327bdedfd3c6d84cf0d93bc0a90c12d",
+      "window_s": [
+        0.0,
+        4.08
+      ],
+      "retime_factor": null,
+      "crop": null,
+      "upscale": 1.5,
+      "overlays": [
+        {
+          "kind": "WHO",
+          "text": "Charles Darwin",
+          "local_s": [
+            0.0,
+            0.48
+          ],
+          "show_portrait": true
+        },
+        {
+          "kind": "LABEL",
+          "text": "LOCKED AWAY",
+          "local_s": [
+            0.9,
+            3.9
+          ],
+          "show_portrait": true
+        }
+      ],
+      "note": "pass 1 take 1 KEEP (pass-1 review)"
+    },
+    {
+      "index": 2,
+      "row": "P1:03a_unlabelled_birds",
+      "keep_row_id": "P1:03a_unlabelled_birds",
+      "part": 1,
+      "start_s": 7.9,
+      "end_s": 13.58,
+      "duration_s": 5.68,
+      "frames": 284,
+      "status": "chief_keep_plate",
+      "source": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/04_Generated-Clips/archive_v01_retake1/P01_03a_unlabelled_birds_t2.mp4",
+      "source_sha256": "d79aa36d4bbe7969e687dc7e1ea42e806c7b8c9c5a60437f9828d87ce357882d",
+      "window_s": [
+        0.0,
+        5.68
+      ],
+      "retime_factor": null,
+      "crop": null,
+      "upscale": 1.5,
+      "overlays": [],
+      "note": "take 2, Chief (claude) J3756 6 Dec, HOS PR #936 | FLAG FOR J6289: plan v03f runs 0.00-5.68s vs J3756 reviewed 0.00-4.00s (1.68s tail)"
+    },
+    {
+      "index": 3,
+      "row": "P1:03b_malay_packet",
+      "keep_row_id": "P1:03b_malay_packet",
+      "part": 1,
+      "start_s": 13.58,
+      "end_s": 20.22,
+      "duration_s": 6.64,
+      "frames": 332,
+      "status": "chief_keep_plate",
+      "source": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/04_Generated-Clips/archive_v01_pass1/P01_03b_malay_packet_t1.mp4",
+      "source_sha256": "3545dfee7de7653831c33da0c0e57d92cac57da78cdc62151d1c4a841398756b",
+      "window_s": [
+        0.0,
+        6.64
+      ],
+      "retime_factor": null,
+      "crop": null,
+      "upscale": 1.5,
+      "overlays": [
+        {
+          "kind": "LABEL",
+          "text": "ONE LETTER",
+          "local_s": [
+            0.78,
+            3.98
+          ],
+          "show_portrait": true
+        }
+      ],
+      "note": "pass 1 take 1 KEEP (pass-1 review)"
+    },
+    {
+      "index": 4,
+      "row": "P1:05a_museum_cases",
+      "keep_row_id": "P1:05a_museum_cases",
+      "part": 1,
+      "start_s": 20.22,
+      "end_s": 23.48,
+      "duration_s": 3.26,
+      "frames": 163,
+      "status": "chief_keep_plate",
+      "source": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/04_Generated-Clips/archive_v01_pass1/P01_05a_museum_cases_t1.mp4",
+      "source_sha256": "36dc0c611c7ffa4dc1b36f093fca8f8d42ef88bc5101b238d1364ef2bca690e9",
+      "window_s": [
+        0.0,
+        3.26
+      ],
+      "retime_factor": null,
+      "crop": null,
+      "upscale": 1.5,
+      "overlays": [
+        {
+          "kind": "WHEN",
+          "text": "LONDON · 1830S",
+          "local_s": [
+            1.98,
+            3.26
+          ],
+          "show_portrait": true
+        }
+      ],
+      "note": "pass 1 take 1 KEEP (pass-1 review)"
+    },
+    {
+      "index": 5,
+      "row": "P1:05b_museum_plaques",
+      "keep_row_id": "P1:05b_museum_plaques",
+      "part": 1,
+      "start_s": 23.48,
+      "end_s": 29.26,
+      "duration_s": 5.78,
+      "frames": 289,
+      "status": "chief_keep_plate",
+      "source": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/04_Generated-Clips/archive_v01_pass1/P01_05b_museum_plaques_t1.mp4",
+      "source_sha256": "e1b4148a8fdb466ea7ed74b214d9b417a4d352ca5358e3541919660276bd73e2",
+      "window_s": [
+        0.0,
+        5.78
+      ],
+      "retime_factor": null,
+      "crop": null,
+      "upscale": 1.5,
+      "overlays": [
+        {
+          "kind": "WHEN",
+          "text": "LONDON · 1830S",
+          "local_s": [
+            0.0,
+            2.12
+          ],
+          "show_portrait": true
+        },
+        {
+          "kind": "LABEL",
+          "text": "FIXED FOREVER?",
+          "local_s": [
+            4.82,
+            5.78
+          ],
+          "show_portrait": true
+        }
+      ],
+      "note": "pass 1 take 1 KEEP (pass-1 review)"
+    },
+    {
+      "index": 6,
+      "row": "P1:06_padlock_shut",
+      "keep_row_id": "P1:06_padlock_shut",
+      "part": 1,
+      "start_s": 29.26,
+      "end_s": 32.7,
+      "duration_s": 3.44,
+      "frames": 172,
+      "status": "chief_keep_plate",
+      "source": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/04_Generated-Clips/archive_v01_pass1/P01_06_padlock_shut_t1.mp4",
+      "source_sha256": "c4d2efca6ce54ea72f2610869d00d5a08c794adc601ab9a8e735564ce5fa93ad",
+      "window_s": [
+        0.0,
+        3.44
+      ],
+      "retime_factor": null,
+      "crop": null,
+      "upscale": 1.5,
+      "overlays": [
+        {
+          "kind": "LABEL",
+          "text": "FIXED FOREVER?",
+          "local_s": [
+            0.0,
+            2.44
+          ],
+          "show_portrait": true
+        }
+      ],
+      "note": "pass 1 take 1 KEEP (pass-1 review)"
+    },
+    {
+      "index": 7,
+      "row": "P1:07_darwin_1837_desk_wide",
+      "keep_row_id": "P1:07_darwin_1837_desk",
+      "part": 1,
+      "start_s": 32.7,
+      "end_s": 35.42,
+      "duration_s": 2.72,
+      "frames": 136,
+      "status": "chief_keep_plate",
+      "source": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/04_Generated-Clips/archive_v01_retake8/P01_07_darwin_1837_desk_t3.mp4",
+      "source_sha256": "0fb292fd6bd2fda66aa4e505ebc52cfba3c2808d7c35d6f8ee2b3a4e979fa4f7",
+      "window_s": [
+        0.0,
+        2.72
+      ],
+      "retime_factor": null,
+      "crop": null,
+      "upscale": 1.5,
+      "overlays": [],
+      "note": "take 3, Chief (gemini) J6285, 17 Dec"
+    },
+    {
+      "index": 8,
+      "row": "P1:07_darwin_1837_desk_detail",
+      "keep_row_id": "P1:07_darwin_1837_desk",
+      "part": 1,
+      "start_s": 35.42,
+      "end_s": 40.6,
+      "duration_s": 5.18,
+      "frames": 259,
+      "status": "chief_keep_plate",
+      "source": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/04_Generated-Clips/archive_v01_retake8/P01_07_darwin_1837_desk_t3.mp4",
+      "source_sha256": "0fb292fd6bd2fda66aa4e505ebc52cfba3c2808d7c35d6f8ee2b3a4e979fa4f7",
+      "window_s": [
+        2.72,
+        7.9
+      ],
+      "retime_factor": null,
+      "crop": "centred_88pct_detail",
+      "upscale": 1.705,
+      "overlays": [],
+      "note": "take 3, Chief (gemini) J6285, 17 Dec"
+    },
+    {
+      "index": 9,
+      "row": "P1:08_cg_i_think_tree_beat1",
+      "part": 1,
+      "start_s": 40.6,
+      "end_s": 45.44,
+      "duration_s": 4.84,
+      "frames": 242,
+      "status": "v03f_r4_code_graphic",
+      "source": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/code_graphics_v03f/code_graphic_013_v03f_r4b_p1_08_cg_i_think_tree_beat1.mp4",
+      "source_sha256": "8386a0bcec701f3c2aa8a06ebf445336e63ff055eee759c7e0a8ec7a3200c479",
+      "window_s": [
+        0.0,
+        4.84
+      ],
+      "retime_factor": null,
+      "crop": null,
+      "overlays": []
+    },
+    {
+      "index": 10,
+      "row": "P1:08_cg_i_think_tree_beat2",
+      "part": 1,
+      "start_s": 45.44,
+      "end_s": 49.92,
+      "duration_s": 4.48,
+      "frames": 224,
+      "status": "v03f_r4_code_graphic",
+      "source": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/code_graphics_v03f/code_graphic_013_v03f_r4_p1_08_cg_i_think_tree_beat2.mp4",
+      "source_sha256": "d7dda5ca9a56a1d3fc4b1f9cdfbd99fcfec8c7831be59dc6fe95423478fa8947",
+      "window_s": [
+        0.0,
+        4.48
+      ],
+      "retime_factor": null,
+      "crop": null,
+      "overlays": []
+    },
+    {
+      "index": 11,
+      "row": "P1:08_cg_i_think_tree_beat3",
+      "part": 1,
+      "start_s": 49.92,
+      "end_s": 54.5,
+      "duration_s": 4.58,
+      "frames": 229,
+      "status": "v03f_r4_code_graphic",
+      "source": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/code_graphics_v03f/code_graphic_013_v03f_r4b_p1_08_cg_i_think_tree_beat3.mp4",
+      "source_sha256": "60d5494a7c24c4c4fafcc4e260f74279778da02eb111f7edc6a61f12c12a4cc8",
+      "window_s": [
+        0.0,
+        4.58
+      ],
+      "retime_factor": null,
+      "crop": null,
+      "overlays": []
+    },
+    {
+      "index": 12,
+      "row": "P1:09_wallace_hut_split_beat1",
+      "keep_row_id": "P1:09_wallace_hut_split",
+      "part": 1,
+      "start_s": 54.5,
+      "end_s": 61.08,
+      "duration_s": 6.58,
+      "frames": 329,
+      "status": "chief_keep_plate",
+      "source": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/04_Generated-Clips/archive_v01_pass1/P01_09_wallace_hut_split_t1.mp4",
+      "source_sha256": "64ae099145dfa1c34279a8f1933dcce5cd870e7fc002bc9e1b144343d54882f0",
+      "window_s": [
+        0.0,
+        6.58
+      ],
+      "retime_factor": null,
+      "crop": null,
+      "upscale": 1.5,
+      "overlays": [
+        {
+          "kind": "DATA",
+          "text": "TWENTY YEARS IN A DRAWER",
+          "local_s": [
+            0.0,
+            2.56
+          ],
+          "show_portrait": true
+        },
+        {
+          "kind": "DATA",
+          "text": "OTHER SIDE OF WORLD",
+          "local_s": [
+            5.34,
+            6.58
+          ],
+          "show_portrait": true
+        }
+      ],
+      "note": "pass 1 take 1 KEEP (pass-1 review)"
+    },
+    {
+      "index": 13,
+      "row": "P1:10_cg_globe_arc",
+      "part": 1,
+      "start_s": 61.08,
+      "end_s": 67.3,
+      "duration_s": 6.22,
+      "frames": 311,
+      "status": "v03f_r4_code_graphic",
+      "source": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/code_graphics_v03f/code_graphic_013_v03f_r4_p1_10_cg_globe_arc.mp4",
+      "source_sha256": "8032847eafeb35221d8eaba4583321600b4869702a1e03dd5be251ac1e93ffa6",
+      "window_s": [
+        0.0,
+        6.22
+      ],
+      "retime_factor": null,
+      "crop": null,
+      "overlays": []
+    },
+    {
+      "index": 14,
+      "row": "P1:11_beagle_cabin_explorer_beat1",
+      "keep_row_id": "P1:11_beagle_cabin_explorer",
+      "part": 1,
+      "start_s": 67.3,
+      "end_s": 71.22,
+      "duration_s": 3.92,
+      "frames": 196,
+      "status": "chief_keep_plate",
+      "source": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/04_Generated-Clips/archive_v01_pass1/P01_11_beagle_cabin_explorer_t1.mp4",
+      "source_sha256": "923bed9d7cd90e2529405d0ed87b4a769f1037efaa531d45d95f4da3f69b9f10",
+      "window_s": [
+        0.0,
+        3.92
+      ],
+      "retime_factor": null,
+      "crop": null,
+      "upscale": 1.5,
+      "overlays": [],
+      "note": "pass 1 take 1 KEEP (pass-1 review)"
+    },
+    {
+      "index": 15,
+      "row": "P1:11_beagle_cabin_explorer_beat2",
+      "keep_row_id": "P1:11_beagle_cabin_explorer",
+      "part": 1,
+      "start_s": 71.22,
+      "end_s": 75.12,
+      "duration_s": 3.9,
+      "frames": 195,
+      "status": "chief_keep_plate",
+      "source": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/04_Generated-Clips/archive_v01_pass1/P01_11_beagle_cabin_explorer_t1.mp4",
+      "source_sha256": "923bed9d7cd90e2529405d0ed87b4a769f1037efaa531d45d95f4da3f69b9f10",
+      "window_s": [
+        3.92,
+        7.82
+      ],
+      "retime_factor": null,
+      "crop": "centred_88pct_detail",
+      "upscale": 1.705,
+      "overlays": [],
+      "note": "pass 1 take 1 KEEP (pass-1 review)"
+    },
+    {
+      "index": 16,
+      "row": "P2:01_card_p02",
+      "part": 2,
+      "start_s": 75.12,
+      "end_s": 81.22,
+      "duration_s": 6.1,
+      "frames": 305,
+      "status": "v03f_r4_code_graphic",
+      "source": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/code_graphics_v03f/code_graphic_013_v03f_r4_p2_01_card_p02.mp4",
+      "source_sha256": "cdf55bc574a85968cf18b8e70e5ac96c782097d4fc2fe5b1a548b0217babf6d9",
+      "window_s": [
+        0.0,
+        6.1
+      ],
+      "retime_factor": null,
+      "crop": null,
+      "overlays": []
+    },
+    {
+      "index": 17,
+      "row": "P2:02_galapagos_beach_myth",
+      "keep_row_id": "P2:02_galapagos_beach_myth",
+      "part": 2,
+      "start_s": 81.22,
+      "end_s": 84.22,
+      "duration_s": 3.0,
+      "frames": 150,
+      "status": "chief_keep_plate",
+      "source": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/04_Generated-Clips/archive_v01_pass1/P02_02_galapagos_beach_myth_t1.mp4",
+      "source_sha256": "d3b2c39de4cc1a47140d353d33185993cada504d5a353a5d38669672b1a2aab7",
+      "window_s": [
+        0.0,
+        3.0
+      ],
+      "retime_factor": null,
+      "crop": null,
+      "upscale": 1.5,
+      "overlays": [],
+      "note": "pass 1 take 1 KEEP (pass-1 review)"
+    },
+    {
+      "index": 18,
+      "row": "P2:03_unlabelled_bagging_beat1",
+      "keep_row_id": "P2:03_unlabelled_bagging",
+      "part": 2,
+      "start_s": 84.22,
+      "end_s": 90.82,
+      "duration_s": 6.6,
+      "frames": 330,
+      "status": "chief_keep_plate",
+      "source": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/04_Generated-Clips/archive_v01_pass1/P02_03_unlabelled_bagging_t1.mp4",
+      "source_sha256": "8813d267291dff799d545a15cb32c684d8b0545e4be06511d077a951e9fe52ca",
+      "window_s": [
+        0.0,
+        6.6
+      ],
+      "retime_factor": null,
+      "crop": null,
+      "upscale": 1.5,
+      "overlays": [
+        {
+          "kind": "WHEN",
+          "text": "GALÁPAGOS · SEPTEMBER 1835",
+          "local_s": [
+            0.1,
+            3.7
+          ],
+          "show_portrait": true
+        }
+      ],
+      "note": "pass 1 take 1 KEEP (pass-1 review)"
+    },
+    {
+      "index": 19,
+      "row": "P2:04_blank_tags_row",
+      "keep_row_id": "P2:04_blank_tags_row",
+      "part": 2,
+      "start_s": 90.82,
+      "end_s": 96.94,
+      "duration_s": 6.12,
+      "frames": 306,
+      "status": "chief_keep_plate",
+      "source": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/04_Generated-Clips/archive_v01_pass1/P02_04_blank_tags_row_t1.mp4",
+      "source_sha256": "fb29ad16a297f8bb32eb06eb17099f64b6927a6d38c20a8dc734686b90005fd6",
+      "window_s": [
+        0.0,
+        6.12
+      ],
+      "retime_factor": null,
+      "crop": null,
+      "upscale": 1.5,
+      "overlays": [
+        {
+          "kind": "FACT",
+          "text": "FORGOT TO LABEL FINCHES",
+          "local_s": [
+            3.36,
+            6.12
+          ],
+          "show_portrait": true
+        }
+      ],
+      "note": "pass 1 take 1 KEEP (pass-1 review)"
+    },
+    {
+      "index": 20,
+      "row": "P2:05_tortoise_overboard_beat1",
+      "keep_row_id": "P2:05_tortoise_overboard",
+      "part": 2,
+      "start_s": 96.94,
+      "end_s": 100.22,
+      "duration_s": 3.28,
+      "frames": 164,
+      "status": "chief_keep_plate",
+      "source": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/04_Generated-Clips/archive_v01_pass1/P02_05_tortoise_overboard_t1.mp4",
+      "source_sha256": "15dec197839c6d4314a7b0bdd8abfc5dee3316891c5fc95b1f3a164202be0b6a",
+      "window_s": [
+        0.0,
+        3.28
+      ],
+      "retime_factor": null,
+      "crop": null,
+      "upscale": 1.5,
+      "overlays": [
+        {
+          "kind": "FACT",
+          "text": "FORGOT TO LABEL FINCHES",
+          "local_s": [
+            0.0,
+            0.74
+          ],
+          "show_portrait": true
+        }
+      ],
+      "note": "pass 1 take 1 KEEP (pass-1 review)"
+    },
+    {
+      "index": 21,
+      "row": "P2:05_tortoise_overboard_beat2",
+      "keep_row_id": "P2:05_tortoise_overboard",
+      "part": 2,
+      "start_s": 100.22,
+      "end_s": 104.56,
+      "duration_s": 4.34,
+      "frames": 217,
+      "status": "chief_keep_plate",
+      "source": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/04_Generated-Clips/archive_v01_pass1/P02_05_tortoise_overboard_t1.mp4",
+      "source_sha256": "15dec197839c6d4314a7b0bdd8abfc5dee3316891c5fc95b1f3a164202be0b6a",
+      "window_s": [
+        3.28,
+        7.62
+      ],
+      "retime_factor": null,
+      "crop": "centred_88pct_detail",
+      "upscale": 1.705,
+      "overlays": [],
+      "note": "pass 1 take 1 KEEP (pass-1 review)"
+    },
+    {
+      "index": 22,
+      "row": "P2:06a_lawson_jetty",
+      "keep_row_id": "P2:06a_lawson_jetty",
+      "part": 2,
+      "start_s": 104.56,
+      "end_s": 109.94,
+      "duration_s": 5.38,
+      "frames": 269,
+      "status": "chief_keep_plate",
+      "source": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/04_Generated-Clips/archive_v01_pass1/P02_06a_lawson_jetty_t1.mp4",
+      "source_sha256": "3ad6f3b95a57e1804a58d8b5f3f5d47731283c98776ad905bb5e7e1b513989d9",
+      "window_s": [
+        0.0,
+        5.38
+      ],
+      "retime_factor": null,
+      "crop": null,
+      "upscale": 1.5,
+      "overlays": [
+        {
+          "kind": "WHO",
+          "text": "Nicholas Lawson",
+          "local_s": [
+            2.04,
+            5.38
+          ],
+          "show_portrait": true
+        }
+      ],
+      "note": "pass 1 take 1 KEEP (pass-1 review)"
+    },
+    {
+      "index": 23,
+      "row": "P2:06b_cg_tortoise_shells",
+      "part": 2,
+      "start_s": 109.94,
+      "end_s": 115.02,
+      "duration_s": 5.08,
+      "frames": 254,
+      "status": "v03f_r4_code_graphic",
+      "source": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/code_graphics_v03f/code_graphic_013_v03f_r4_p2_06b_cg_tortoise_shells.mp4",
+      "source_sha256": "ade10ebfb8f9c10b0ec63eae6d8c4cc9f9d03cc97a8cd6bd24afdfb372236388",
+      "window_s": [
+        0.0,
+        5.08
+      ],
+      "retime_factor": null,
+      "crop": null,
+      "overlays": []
+    },
+    {
+      "index": 24,
+      "row": "P2:07_darwin_notebook_wait",
+      "keep_row_id": "P2:07_darwin_notebook_wait",
+      "part": 2,
+      "start_s": 115.02,
+      "end_s": 120.88,
+      "duration_s": 5.86,
+      "frames": 293,
+      "status": "chief_keep_plate",
+      "source": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/04_Generated-Clips/archive_v01_pass1/P02_07_darwin_notebook_wait_t1.mp4",
+      "source_sha256": "a897c9984f49800a59bb991d6461f3883df6a62a7f1bf11249f5c441a8a89ecd",
+      "window_s": [
+        0.0,
+        5.86
+      ],
+      "retime_factor": null,
+      "crop": null,
+      "upscale": 1.5,
+      "overlays": [],
+      "note": "pass 1 take 1 KEEP (pass-1 review)"
+    },
+    {
+      "index": 25,
+      "row": "P2:08a_gould_sorting",
+      "keep_row_id": "P2:08a_gould_sorting",
+      "part": 2,
+      "start_s": 120.88,
+      "end_s": 126.82,
+      "duration_s": 5.94,
+      "frames": 297,
+      "status": "chief_keep_plate",
+      "source": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/04_Generated-Clips/archive_v01_pass1/P02_08a_gould_sorting_t1.mp4",
+      "source_sha256": "fa5f78e0cd1a9cbe4da35aa388868ec416ee320d27eaed5c06ea68d130117cd5",
+      "window_s": [
+        0.0,
+        5.94
+      ],
+      "retime_factor": null,
+      "crop": null,
+      "upscale": 1.5,
+      "overlays": [
+        {
+          "kind": "WHO",
+          "text": "John Gould",
+          "local_s": [
+            2.32,
+            5.94
+          ],
+          "show_portrait": true
+        }
+      ],
+      "note": "pass 1 take 1 KEEP (pass-1 review)"
+    },
+    {
+      "index": 26,
+      "row": "P2:08b_gould_skins_closeup",
+      "keep_row_id": "P2:08b_gould_skins_closeup",
+      "part": 2,
+      "start_s": 126.82,
+      "end_s": 131.4,
+      "duration_s": 4.58,
+      "frames": 229,
+      "status": "chief_keep_plate",
+      "source": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/04_Generated-Clips/archive_v01_pass1/P02_08b_gould_skins_closeup_t1.mp4",
+      "source_sha256": "47fc7ca5445b772b4e1f2201fd5fb5956e1de86bc3d02e4a4f4802473e011318",
+      "window_s": [
+        0.0,
+        4.58
+      ],
+      "retime_factor": null,
+      "crop": null,
+      "upscale": 1.5,
+      "overlays": [
+        {
+          "kind": "WHO",
+          "text": "John Gould",
+          "local_s": [
+            0.0,
+            0.18
+          ],
+          "show_portrait": true
+        }
+      ],
+      "note": "pass 1 take 1 KEEP (pass-1 review)"
+    },
+    {
+      "index": 27,
+      "row": "P2:09_cg_finch_toolbox_beat1",
+      "part": 2,
+      "start_s": 131.4,
+      "end_s": 138.36,
+      "duration_s": 6.96,
+      "frames": 348,
+      "status": "v03f_r4_code_graphic",
+      "source": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/code_graphics_v03f/code_graphic_013_v03f_r4_p2_09_cg_finch_toolbox_beat1.mp4",
+      "source_sha256": "22dd80cc3a8f5ad4a592f9b37e63efaaac540a2f6ec7e4009f0c373b0af471ad",
+      "window_s": [
+        0.0,
+        6.96
+      ],
+      "retime_factor": null,
+      "crop": null,
+      "overlays": []
+    },
+    {
+      "index": 28,
+      "row": "P2:09_cg_finch_toolbox_beat2",
+      "part": 2,
+      "start_s": 138.36,
+      "end_s": 143.72,
+      "duration_s": 5.36,
+      "frames": 268,
+      "status": "v03f_r4_code_graphic",
+      "source": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/code_graphics_v03f/code_graphic_013_v03f_r4_p2_09_cg_finch_toolbox_beat2.mp4",
+      "source_sha256": "de91243e9132c3f1bdb8aa36bc30270f630e278eaf2fb832b5e72a7d439fb417",
+      "window_s": [
+        0.0,
+        5.36
+      ],
+      "retime_factor": null,
+      "crop": null,
+      "overlays": []
+    },
+    {
+      "index": 29,
+      "row": "P2:10a_explorer_shipmates",
+      "keep_row_id": "P2:10a_explorer_shipmates",
+      "part": 2,
+      "start_s": 143.72,
+      "end_s": 149.64,
+      "duration_s": 5.92,
+      "frames": 296,
+      "status": "chief_keep_plate",
+      "source": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/04_Generated-Clips/archive_v01_pass1/P02_10a_explorer_shipmates_t1.mp4",
+      "source_sha256": "4c72bdc24dd89a9cfedbc91caa2224b63a3d8231691aea6d597e1adfb4001fce",
+      "window_s": [
+        0.0,
+        5.92
+      ],
+      "retime_factor": null,
+      "crop": null,
+      "upscale": 1.5,
+      "overlays": [],
+      "note": "pass 1 take 1 KEEP (pass-1 review)"
+    },
+    {
+      "index": 30,
+      "row": "P2:10b_shipmate_tagged_tray",
+      "part": 2,
+      "start_s": 149.64,
+      "end_s": 153.48,
+      "duration_s": 3.84,
+      "frames": 192,
+      "status": "v03f_r4_code_graphic",
+      "source": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/code_graphics_v03f/code_graphic_013_v03f_r4_p2_10b_shipmate_tagged_tray.mp4",
+      "source_sha256": "ea4f0ad996dc22c37f5b02e1a22aec85f7d433bda1af8d829c52cf1098547ce1",
+      "window_s": [
+        0.0,
+        3.84
+      ],
+      "retime_factor": null,
+      "crop": null,
+      "overlays": []
+    },
+    {
+      "index": 31,
+      "row": "P2:11_island_split_vision_beat1",
+      "keep_row_id": "P2:11_island_split_vision",
+      "part": 2,
+      "start_s": 153.48,
+      "end_s": 157.5,
+      "duration_s": 4.02,
+      "frames": 201,
+      "status": "chief_keep_plate",
+      "source": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/04_Generated-Clips/archive_v01_pass1/P02_11_island_split_vision_t1.mp4",
+      "source_sha256": "4d0ae5f4484b699038efe4f864fc3314a1b55a0d28b7ad12d28da7e463c7444f",
+      "window_s": [
+        0.0,
+        3.953
+      ],
+      "retime_factor": 1.016842,
+      "crop": null,
+      "upscale": 1.5,
+      "overlays": [],
+      "note": "pass 1 take 1 KEEP (pass-1 review) | Chief #6822411223 retime x1.0168 (7.917->8.05s for exact 8.00s beat1+beat2)"
+    },
+    {
+      "index": 32,
+      "row": "P2:11_island_split_vision_beat2",
+      "keep_row_id": "P2:11_island_split_vision",
+      "part": 2,
+      "start_s": 157.5,
+      "end_s": 161.48,
+      "duration_s": 3.98,
+      "frames": 199,
+      "status": "chief_keep_plate",
+      "source": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/04_Generated-Clips/archive_v01_pass1/P02_11_island_split_vision_t1.mp4",
+      "source_sha256": "4d0ae5f4484b699038efe4f864fc3314a1b55a0d28b7ad12d28da7e463c7444f",
+      "window_s": [
+        4.02,
+        7.934
+      ],
+      "retime_factor": 1.016842,
+      "crop": "centred_88pct_detail",
+      "upscale": 1.705,
+      "overlays": [],
+      "note": "pass 1 take 1 KEEP (pass-1 review) | Chief #6822411223 retime x1.0168 (7.917->8.05s for exact 8.00s beat1+beat2)"
+    },
+    {
+      "index": 33,
+      "row": "P2:12a_arch_notebook_tree_zoom",
+      "part": 2,
+      "start_s": 161.48,
+      "end_s": 167.92,
+      "duration_s": 6.44,
+      "frames": 322,
+      "status": "v03f_r4_code_graphic",
+      "source": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/code_graphics_v03f/code_graphic_013_v03f_r4_p2_12a_arch_notebook_tree_zoom.mp4",
+      "source_sha256": "f4d4defc71884829ac88e223f00f92a8602657bf18a884355dce4571b45ecfac",
+      "window_s": [
+        0.0,
+        6.44
+      ],
+      "retime_factor": null,
+      "crop": null,
+      "overlays": []
+    },
+    {
+      "index": 34,
+      "row": "P2:12b_tree_question",
+      "keep_row_id": "P2:12b_tree_question",
+      "part": 2,
+      "start_s": 167.92,
+      "end_s": 170.92,
+      "duration_s": 3.0,
+      "frames": 150,
+      "status": "chief_keep_plate",
+      "source": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/04_Generated-Clips/archive_v01_pass1/P02_12b_tree_question_t1.mp4",
+      "source_sha256": "7958d7a6ccde9113b76eb7228f616915f41544a3474c37b80de6893a08809269",
+      "window_s": [
+        0.0,
+        3.0
+      ],
+      "retime_factor": null,
+      "crop": null,
+      "upscale": 1.5,
+      "overlays": [],
+      "note": "pass 1 take 1 KEEP (pass-1 review)"
+    },
+    {
+      "index": 35,
+      "row": "P3:01_card_p03",
+      "part": 3,
+      "start_s": 170.92,
+      "end_s": 173.8,
+      "duration_s": 2.88,
+      "frames": 144,
+      "status": "v03f_r4_code_graphic",
+      "source": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/code_graphics_v03f/code_graphic_013_v03f_r4_p3_01_card_p03.mp4",
+      "source_sha256": "ddacfef2d8bdecc910832b9883ee5e27fc8c31d78c803497cea89ed78b0625a0",
+      "window_s": [
+        0.0,
+        2.88
+      ],
+      "retime_factor": null,
+      "crop": null,
+      "overlays": []
+    },
+    {
+      "index": 36,
+      "row": "P3:02a_malthus_lamplight",
+      "keep_row_id": "P3:02a_malthus_lamplight",
+      "part": 3,
+      "start_s": 173.8,
+      "end_s": 178.54,
+      "duration_s": 4.74,
+      "frames": 237,
+      "status": "chief_keep_plate",
+      "source": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/04_Generated-Clips/archive_v01_retake1/P03_02a_malthus_lamplight_t2.mp4",
+      "source_sha256": "13461c0772667a5d0412a386436136ecf51e63511cdd98334c19b629d889a3f2",
+      "window_s": [
+        0.0,
+        4.74
+      ],
+      "retime_factor": null,
+      "crop": null,
+      "upscale": 1.5,
+      "overlays": [
+        {
+          "kind": "WHO",
+          "text": "Thomas Malthus",
+          "local_s": [
+            3.84,
+            4.74
+          ],
+          "show_portrait": true
+        }
+      ],
+      "note": "take 2, Chief (claude) J3756 6 Dec, HOS PR #936"
+    },
+    {
+      "index": 37,
+      "row": "P3:02b_notebook_d_open",
+      "keep_row_id": "P3:02b_notebook_d_open",
+      "part": 3,
+      "start_s": 178.54,
+      "end_s": 182.62,
+      "duration_s": 4.08,
+      "frames": 204,
+      "status": "chief_keep_plate",
+      "source": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/04_Generated-Clips/archive_v01_pass1/P03_02b_notebook_d_open_t1.mp4",
+      "source_sha256": "5ede492e92cdbbf2e5b434ac6994033b60cbce42db14e5563905162b7d17a3d7",
+      "window_s": [
+        3.82,
+        7.9
+      ],
+      "retime_factor": null,
+      "crop": null,
+      "upscale": 1.5,
+      "overlays": [
+        {
+          "kind": "WHO",
+          "text": "Thomas Malthus",
+          "local_s": [
+            0.0,
+            2.9
+          ],
+          "show_portrait": true
+        }
+      ],
+      "note": "pass 1 take 1 KEEP (pass-1 review) | Chief #6822305911/#6822411223 shifted in-point 3.82-7.90s"
+    },
+    {
+      "index": 38,
+      "row": "P3:03_cg_malthus_curve_beat1",
+      "part": 3,
+      "start_s": 182.62,
+      "end_s": 186.82,
+      "duration_s": 4.2,
+      "frames": 210,
+      "status": "v03f_r4_code_graphic",
+      "source": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/code_graphics_v03f/code_graphic_013_v03f_r4_p3_03_cg_malthus_curve_beat1.mp4",
+      "source_sha256": "6649fe1c27a1848f1d8b0c46060bd1779694e40d6313309c46e071936eb001d9",
+      "window_s": [
+        0.0,
+        4.2
+      ],
+      "retime_factor": null,
+      "crop": null,
+      "overlays": []
+    },
+    {
+      "index": 39,
+      "row": "P3:03_cg_malthus_curve_beat2",
+      "part": 3,
+      "start_s": 186.82,
+      "end_s": 192.08,
+      "duration_s": 5.26,
+      "frames": 263,
+      "status": "v03f_r4_code_graphic",
+      "source": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/code_graphics_v03f/code_graphic_013_v03f_r4_p3_03_cg_malthus_curve_beat2.mp4",
+      "source_sha256": "8a2856409b570079c0142be469a8bdaed280b37a1e4d7e8fbd35c653e258dc6d",
+      "window_s": [
+        0.0,
+        5.26
+      ],
+      "retime_factor": null,
+      "crop": null,
+      "overlays": []
+    },
+    {
+      "index": 40,
+      "row": "P3:04a_drought_island_seeds",
+      "keep_row_id": "P3:04a_drought_island_seeds",
+      "part": 3,
+      "start_s": 192.08,
+      "end_s": 197.22,
+      "duration_s": 5.14,
+      "frames": 257,
+      "status": "chief_keep_plate",
+      "source": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/04_Generated-Clips/archive_v01_pass1/P03_04a_drought_island_seeds_t1.mp4",
+      "source_sha256": "a943ffaaa083d456c32097713f2a58106a69d149df94e89fe9db92f2fb96e56b",
+      "window_s": [
+        0.0,
+        5.14
+      ],
+      "retime_factor": null,
+      "crop": null,
+      "upscale": 1.5,
+      "overlays": [],
+      "note": "pass 1 take 1 KEEP (pass-1 review)"
+    },
+    {
+      "index": 41,
+      "row": "P3:04b_finch_cracks_seed",
+      "keep_row_id": "P3:04b_finch_cracks_seed",
+      "part": 3,
+      "start_s": 197.22,
+      "end_s": 201.96,
+      "duration_s": 4.74,
+      "frames": 237,
+      "status": "chief_keep_plate",
+      "source": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/04_Generated-Clips/archive_v01_pass1/P03_04b_finch_cracks_seed_t1.mp4",
+      "source_sha256": "575014b1213eeac34e99e88eb33b06243208fc25934a8b5d54f4d87494599336",
+      "window_s": [
+        0.0,
+        4.74
+      ],
+      "retime_factor": null,
+      "crop": null,
+      "upscale": 1.5,
+      "overlays": [],
+      "note": "pass 1 take 1 KEEP (pass-1 review)"
+    },
+    {
+      "index": 42,
+      "row": "P3:05a_chicks_deep_beaks",
+      "keep_row_id": "P3:05a_chicks_deep_beaks",
+      "part": 3,
+      "start_s": 201.96,
+      "end_s": 206.6,
+      "duration_s": 4.64,
+      "frames": 232,
+      "status": "chief_keep_plate",
+      "source": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/04_Generated-Clips/archive_v01_retake1/P03_05a_chicks_deep_beaks_t2.mp4",
+      "source_sha256": "f87f137aadc97d21e66733eda1c6e142d64341ffe6dddda0c7411ef871e4cce9",
+      "window_s": [
+        0.0,
+        4.54
+      ],
+      "retime_factor": 1.022026,
+      "crop": null,
+      "upscale": 1.5,
+      "overlays": [],
+      "note": "take 2, Chief (claude) J3756 6 Dec, HOS PR #936 | Kept strictly inside J3756 reviewed 0.00-4.54s via x1.0220"
+    },
+    {
+      "index": 43,
+      "row": "P3:05b_finches_next_generation",
+      "keep_row_id": "P3:05b_finches_next_generation",
+      "part": 3,
+      "start_s": 206.6,
+      "end_s": 211.76,
+      "duration_s": 5.16,
+      "frames": 258,
+      "status": "chief_keep_plate",
+      "source": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/04_Generated-Clips/archive_v01_pass1/P03_05b_finches_next_generation_t1.mp4",
+      "source_sha256": "0a62a9536568604611f05d2537c0e9f3aeba242f04c04abc5fb1835a7895dff4",
+      "window_s": [
+        0.0,
+        5.16
+      ],
+      "retime_factor": null,
+      "crop": null,
+      "upscale": 1.5,
+      "overlays": [],
+      "note": "pass 1 take 1 KEEP (pass-1 review)"
+    },
+    {
+      "index": 44,
+      "row": "P3:06_nature_keeps_fit_beat1",
+      "part": 3,
+      "start_s": 211.76,
+      "end_s": 216.22,
+      "duration_s": 4.46,
+      "frames": 223,
+      "status": "v03f_r4_code_graphic",
+      "source": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/code_graphics_v03f/code_graphic_013_v03f_r4_p3_06_nature_keeps_fit_beat1.mp4",
+      "source_sha256": "ca9291f37f142a65808cb4e5e760a15a8484bd0dd19dbb1d917e0b8fa0b6ab7b",
+      "window_s": [
+        0.0,
+        4.46
+      ],
+      "retime_factor": null,
+      "crop": null,
+      "overlays": []
+    },
+    {
+      "index": 45,
+      "row": "P3:06_nature_keeps_fit_beat2",
+      "part": 3,
+      "start_s": 216.22,
+      "end_s": 219.56,
+      "duration_s": 3.34,
+      "frames": 167,
+      "status": "v03f_r4_code_graphic",
+      "source": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/code_graphics_v03f/code_graphic_013_v03f_r4_p3_06_nature_keeps_fit_beat2.mp4",
+      "source_sha256": "c47e08a45816cae678009cb2d94c3990b8d2dd243122c5f8e12a718f5006fd3a",
+      "window_s": [
+        0.0,
+        3.34
+      ],
+      "retime_factor": null,
+      "crop": null,
+      "overlays": []
+    },
+    {
+      "index": 46,
+      "row": "P3:07a_darwin_afraid_window",
+      "keep_row_id": "P3:07a_darwin_afraid_window",
+      "part": 3,
+      "start_s": 219.56,
+      "end_s": 224.14,
+      "duration_s": 4.58,
+      "frames": 229,
+      "status": "chief_keep_plate",
+      "source": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/04_Generated-Clips/archive_v01_pass1/P03_07a_darwin_afraid_window_t1.mp4",
+      "source_sha256": "95a93ef7c184718db5ec595478cd8cd002e3d1915848d82bdcff6b4fff60d779",
+      "window_s": [
+        0.0,
+        4.58
+      ],
+      "retime_factor": null,
+      "crop": null,
+      "upscale": 1.5,
+      "overlays": [
+        {
+          "kind": "EXPLAINER",
+          "text": "NATURAL SELECTION",
+          "local_s": [
+            0.0,
+            2.78
+          ],
+          "show_portrait": true
+        }
+      ],
+      "note": "pass 1 take 1 KEEP (pass-1 review)"
+    },
+    {
+      "index": 47,
+      "row": "P3:07b_confessing_murder_letter",
+      "keep_row_id": "P3:07b_confessing_murder_letter",
+      "part": 3,
+      "start_s": 224.14,
+      "end_s": 229.9,
+      "duration_s": 5.76,
+      "frames": 288,
+      "status": "chief_keep_plate",
+      "source": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/04_Generated-Clips/archive_v01_pass1/P03_07b_confessing_murder_letter_t1.mp4",
+      "source_sha256": "8b7e15d52cab8480be9a6d3ceb37e845cb4d6be84ee5cc832522f7dc79c5bdb3",
+      "window_s": [
+        0.0,
+        5.76
+      ],
+      "retime_factor": null,
+      "crop": null,
+      "upscale": 1.5,
+      "overlays": [
+        {
+          "kind": "LABEL",
+          "text": "CONFESSING A MURDER",
+          "local_s": [
+            4.12,
+            5.76
+          ],
+          "show_portrait": true
+        }
+      ],
+      "note": "pass 1 take 1 KEEP (pass-1 review)"
+    },
+    {
+      "index": 48,
+      "row": "P3:08_emma_study",
+      "keep_row_id": "P3:08_emma_study",
+      "part": 3,
+      "start_s": 229.9,
+      "end_s": 234.2,
+      "duration_s": 4.3,
+      "frames": 215,
+      "status": "chief_keep_plate",
+      "source": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/04_Generated-Clips/archive_v01_pass1/P03_08_emma_study_t1.mp4",
+      "source_sha256": "cd6bf7c794a47c81efea3f1a72d56113720400ad1e10a514f4fd178d28f4c16c",
+      "window_s": [
+        0.0,
+        4.3
+      ],
+      "retime_factor": null,
+      "crop": null,
+      "upscale": 1.5,
+      "overlays": [
+        {
+          "kind": "LABEL",
+          "text": "CONFESSING A MURDER",
+          "local_s": [
+            0.0,
+            1.7
+          ],
+          "show_portrait": true
+        },
+        {
+          "kind": "WHO",
+          "text": "Emma Darwin",
+          "local_s": [
+            1.7,
+            4.3
+          ],
+          "show_portrait": true
+        }
+      ],
+      "note": "pass 1 take 1 KEEP (pass-1 review)"
+    },
+    {
+      "index": 49,
+      "row": "P3:09a_essay_1844_sealed",
+      "part": 3,
+      "start_s": 234.2,
+      "end_s": 240.64,
+      "duration_s": 6.44,
+      "frames": 322,
+      "status": "v03f_r4_code_graphic",
+      "source": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/code_graphics_v03f/code_graphic_013_v03f_r4_p3_09a_essay_1844_sealed.mp4",
+      "source_sha256": "6fc22aa196ed5eb3afa29c8773804ddc29dbe46cfabd4fa995eba9f089c1bebc",
+      "window_s": [
+        0.0,
+        6.44
+      ],
+      "retime_factor": null,
+      "crop": null,
+      "overlays": []
+    },
+    {
+      "index": 50,
+      "row": "P3:09b_emma_letter_cupboard",
+      "keep_row_id": "P3:09b_emma_letter_cupboard",
+      "part": 3,
+      "start_s": 240.64,
+      "end_s": 246.86,
+      "duration_s": 6.22,
+      "frames": 311,
+      "status": "chief_keep_plate",
+      "source": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/04_Generated-Clips/archive_v01_pass1/P03_09b_emma_letter_cupboard_t1.mp4",
+      "source_sha256": "6187e461f0e9b151ca26fa4dfaea7fc368811b04c917bde035c82e16511e33e1",
+      "window_s": [
+        0.0,
+        6.22
+      ],
+      "retime_factor": null,
+      "crop": null,
+      "upscale": 1.5,
+      "overlays": [
+        {
+          "kind": "LABEL",
+          "text": "230 PAGES · IF I DIE",
+          "local_s": [
+            0.0,
+            0.62
+          ],
+          "show_portrait": true
+        }
+      ],
+      "note": "pass 1 take 1 KEEP (pass-1 review)"
+    },
+    {
+      "index": 51,
+      "row": "P3:10a_arch_vestiges_1844",
+      "part": 3,
+      "start_s": 246.86,
+      "end_s": 253.78,
+      "duration_s": 6.92,
+      "frames": 346,
+      "status": "v03f_r4_code_graphic",
+      "source": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/code_graphics_v03f/code_graphic_013_v03f_r4_p3_10a_arch_vestiges_1844.mp4",
+      "source_sha256": "465228cfbdc3e9ea09e2c46edf9e8f9781a9bf503d27152fdcc6f89ca0b9f5bf",
+      "window_s": [
+        0.0,
+        6.92
+      ],
+      "retime_factor": null,
+      "crop": null,
+      "overlays": []
+    },
+    {
+      "index": 52,
+      "row": "P3:10b_vestiges_torn_apart",
+      "keep_row_id": "P3:10b_vestiges_torn_apart",
+      "part": 3,
+      "start_s": 253.78,
+      "end_s": 257.98,
+      "duration_s": 4.2,
+      "frames": 210,
+      "status": "chief_keep_plate",
+      "source": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/04_Generated-Clips/archive_v01_pass1/P03_10b_vestiges_torn_apart_t1.mp4",
+      "source_sha256": "cf820f0e63a0dc92b824cf96cc59bfeedb17ec22c418ae556d99dec5156ae383",
+      "window_s": [
+        0.0,
+        4.2
+      ],
+      "retime_factor": null,
+      "crop": null,
+      "upscale": 1.5,
+      "overlays": [
+        {
+          "kind": "DATA",
+          "text": "EIGHT YEARS ON BARNACLES",
+          "local_s": [
+            2.36,
+            4.2
+          ],
+          "show_portrait": true
+        }
+      ],
+      "note": "pass 1 take 1 KEEP (pass-1 review)"
+    },
+    {
+      "index": 53,
+      "row": "P3:11_barnacles_microscope",
+      "keep_row_id": "P3:11_barnacles_microscope",
+      "part": 3,
+      "start_s": 257.98,
+      "end_s": 260.98,
+      "duration_s": 3.0,
+      "frames": 150,
+      "status": "chief_keep_plate",
+      "source": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/04_Generated-Clips/archive_v01_pass1/P03_11_barnacles_microscope_t1.mp4",
+      "source_sha256": "a9311278fb722a3c5effc619b66ba9e7ecd86bfa72c13bf16c90afad425a79f3",
+      "window_s": [
+        0.0,
+        3.0
+      ],
+      "retime_factor": null,
+      "crop": null,
+      "upscale": 1.5,
+      "overlays": [
+        {
+          "kind": "DATA",
+          "text": "EIGHT YEARS ON BARNACLES",
+          "local_s": [
+            0.0,
+            1.76
+          ],
+          "show_portrait": true
+        }
+      ],
+      "note": "pass 1 take 1 KEEP (pass-1 review)"
+    },
+    {
+      "index": 54,
+      "row": "P3:12_cg_barnacle_counter",
+      "part": 3,
+      "start_s": 260.98,
+      "end_s": 267.38,
+      "duration_s": 6.4,
+      "frames": 320,
+      "status": "v03f_r4_code_graphic",
+      "source": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/code_graphics_v03f/code_graphic_013_v03f_r4_p3_12_cg_barnacle_counter.mp4",
+      "source_sha256": "73be56b1409d1f8df8c1e3387c8efbc427801e42507d9320d4864aafccaaf5a0",
+      "window_s": [
+        0.0,
+        6.4
+      ],
+      "retime_factor": null,
+      "crop": null,
+      "overlays": []
+    },
+    {
+      "index": 55,
+      "row": "P3:13b_brass_globe_turn",
+      "keep_row_id": "P3:13b_brass_globe_turn",
+      "part": 3,
+      "start_s": 267.38,
+      "end_s": 273.52,
+      "duration_s": 6.14,
+      "frames": 307,
+      "status": "chief_keep_plate",
+      "source": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/04_Generated-Clips/archive_v01_pass1/P03_13b_brass_globe_turn_t1.mp4",
+      "source_sha256": "780f0ddcea03ef5157e3388536e920fb36aaece0bf4abe2dc1aa3940c441a548",
+      "window_s": [
+        0.0,
+        6.14
+      ],
+      "retime_factor": null,
+      "crop": null,
+      "upscale": 1.5,
+      "overlays": [],
+      "note": "pass 1 take 1 KEEP (pass-1 review)"
+    },
+    {
+      "index": 56,
+      "row": "P4:01_card_p04",
+      "part": 4,
+      "start_s": 273.52,
+      "end_s": 276.16,
+      "duration_s": 2.64,
+      "frames": 132,
+      "status": "v03f_r4_code_graphic",
+      "source": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/code_graphics_v03f/code_graphic_013_v03f_r4_p4_01_card_p04.mp4",
+      "source_sha256": "065b7049a080ffb7adcbe23034b92574cd9a3f2c971d4624899c753ec7fedb37",
+      "window_s": [
+        0.0,
+        2.64
+      ],
+      "retime_factor": null,
+      "crop": null,
+      "overlays": []
+    },
+    {
+      "index": 57,
+      "row": "P4:02_wallace_collector",
+      "keep_row_id": "P4:02_wallace_collector",
+      "part": 4,
+      "start_s": 276.16,
+      "end_s": 283.12,
+      "duration_s": 6.96,
+      "frames": 348,
+      "status": "chief_keep_plate",
+      "source": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/04_Generated-Clips/archive_v01_pass1/P04_02_wallace_collector_t1.mp4",
+      "source_sha256": "6a41beae9fc9cc9f894ecfc2758ce82b41b0ac700546a04ebafd48cb4186aa14",
+      "window_s": [
+        0.0,
+        6.96
+      ],
+      "retime_factor": null,
+      "crop": null,
+      "upscale": 1.5,
+      "overlays": [
+        {
+          "kind": "WHO",
+          "text": "Alfred Russel Wallace",
+          "local_s": [
+            0.0,
+            3.8
+          ],
+          "show_portrait": true
+        }
+      ],
+      "note": "pass 1 take 1 KEEP (pass-1 review)"
+    },
+    {
+      "index": 58,
+      "row": "P4:03a_helen_burning",
+      "keep_row_id": "P4:03a_helen_burning",
+      "part": 4,
+      "start_s": 283.12,
+      "end_s": 289.62,
+      "duration_s": 6.5,
+      "frames": 325,
+      "status": "chief_keep_plate",
+      "source": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/04_Generated-Clips/archive_v01_pass1/P04_03a_helen_burning_t1.mp4",
+      "source_sha256": "e14296654ffc8da956cd6db5d767eaab056a82f343ce44e564427432eb149928",
+      "window_s": [
+        0.0,
+        6.5
+      ],
+      "retime_factor": null,
+      "crop": null,
+      "upscale": 1.5,
+      "overlays": [
+        {
+          "kind": "WHEN",
+          "text": "AUGUST 1852",
+          "local_s": [
+            0.76,
+            4.26
+          ],
+          "show_portrait": true
+        }
+      ],
+      "note": "pass 1 take 1 KEEP (pass-1 review)"
+    },
+    {
+      "index": 59,
+      "row": "P4:03b_crates_sinking",
+      "keep_row_id": "P4:03b_crates_sinking",
+      "part": 4,
+      "start_s": 289.62,
+      "end_s": 293.06,
+      "duration_s": 3.44,
+      "frames": 172,
+      "status": "chief_keep_plate",
+      "source": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/04_Generated-Clips/archive_v01_pass1/P04_03b_crates_sinking_t1.mp4",
+      "source_sha256": "ab90ba926e16f9e3d4319c1836a6d5701b90e9a55a90ac5e46ebfccfa20e61ed",
+      "window_s": [
+        0.0,
+        3.44
+      ],
+      "retime_factor": null,
+      "crop": null,
+      "upscale": 1.5,
+      "overlays": [
+        {
+          "kind": "FACT",
+          "text": "HIS COLLECTION SANK",
+          "local_s": [
+            1.7,
+            3.44
+          ],
+          "show_portrait": true
+        }
+      ],
+      "note": "pass 1 take 1 KEEP (pass-1 review)"
+    },
+    {
+      "index": 60,
+      "row": "P4:04_open_boat_ten_days",
+      "keep_row_id": "P4:04_open_boat_ten_days",
+      "part": 4,
+      "start_s": 293.06,
+      "end_s": 296.84,
+      "duration_s": 3.78,
+      "frames": 189,
+      "status": "chief_keep_plate",
+      "source": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/04_Generated-Clips/archive_v01_pass1/P04_04_open_boat_ten_days_t1.mp4",
+      "source_sha256": "66781e8f6ed37db653f445c58d7b4aac60fa915f9a00c6f00377e1ccb6569390",
+      "window_s": [
+        0.0,
+        3.78
+      ],
+      "retime_factor": null,
+      "crop": null,
+      "upscale": 1.5,
+      "overlays": [
+        {
+          "kind": "FACT",
+          "text": "HIS COLLECTION SANK",
+          "local_s": [
+            0.0,
+            0.86
+          ],
+          "show_portrait": true
+        }
+      ],
+      "note": "pass 1 take 1 KEEP (pass-1 review)"
+    },
+    {
+      "index": 61,
+      "row": "P4:05_cg_wallace_counter_beat1",
+      "part": 4,
+      "start_s": 296.84,
+      "end_s": 302.66,
+      "duration_s": 5.82,
+      "frames": 291,
+      "status": "v03f_r4_code_graphic",
+      "source": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/code_graphics_v03f/code_graphic_013_v03f_r4_p4_05_cg_wallace_counter_beat1.mp4",
+      "source_sha256": "9202f75997432d8f961a599394266e176333b8f6ead6c7e9eb0158509d0d6935",
+      "window_s": [
+        0.0,
+        5.82
+      ],
+      "retime_factor": null,
+      "crop": null,
+      "overlays": []
+    },
+    {
+      "index": 62,
+      "row": "P4:05_cg_wallace_counter_beat2",
+      "part": 4,
+      "start_s": 302.66,
+      "end_s": 308.62,
+      "duration_s": 5.96,
+      "frames": 298,
+      "status": "v03f_r4_code_graphic",
+      "source": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/code_graphics_v03f/code_graphic_013_v03f_r4_p4_05_cg_wallace_counter_beat2.mp4",
+      "source_sha256": "116616edb57bc9933529e7fd6ace18a923fb8a68531f2d24dbd71c2be16502fe",
+      "window_s": [
+        0.0,
+        5.96
+      ],
+      "retime_factor": null,
+      "crop": null,
+      "overlays": []
+    },
+    {
+      "index": 63,
+      "row": "P4:06a_wallace_fever",
+      "keep_row_id": "P4:06a_wallace_fever",
+      "part": 4,
+      "start_s": 308.62,
+      "end_s": 314.92,
+      "duration_s": 6.3,
+      "frames": 315,
+      "status": "chief_keep_plate",
+      "source": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/04_Generated-Clips/archive_v01_pass1/P04_06a_wallace_fever_t1.mp4",
+      "source_sha256": "9009bd468846095522ca1b7814c8bb22a036d192745b3a3f230c6394cc77211c",
+      "window_s": [
+        0.0,
+        6.3
+      ],
+      "retime_factor": null,
+      "crop": null,
+      "upscale": 1.5,
+      "overlays": [
+        {
+          "kind": "WHEN",
+          "text": "FEBRUARY 1858",
+          "local_s": [
+            0.3,
+            3.8
+          ],
+          "show_portrait": true
+        },
+        {
+          "kind": "ARCHIVE",
+          "text": "THE SAME IDEA",
+          "local_s": [
+            5.7,
+            6.3
+          ],
+          "show_portrait": true
+        }
+      ],
+      "note": "pass 1 take 1 KEEP (pass-1 review)"
+    },
+    {
+      "index": 64,
+      "row": "P4:06b_arch_malthus_1798",
+      "part": 4,
+      "start_s": 314.92,
+      "end_s": 321.42,
+      "duration_s": 6.5,
+      "frames": 325,
+      "status": "v03f_r4_code_graphic",
+      "source": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/code_graphics_v03f/code_graphic_013_v03f_r4_p4_06b_arch_malthus_1798.mp4",
+      "source_sha256": "a3b44ae42c60eb62d1596a08b858275f913af28509d1e76d88920aeb531837d6",
+      "window_s": [
+        0.0,
+        6.5
+      ],
+      "retime_factor": null,
+      "crop": null,
+      "overlays": []
+    },
+    {
+      "index": 65,
+      "row": "P4:07a_wallace_writes_hut",
+      "keep_row_id": "P4:07a_wallace_writes_hut",
+      "part": 4,
+      "start_s": 321.42,
+      "end_s": 328.24,
+      "duration_s": 6.82,
+      "frames": 341,
+      "status": "chief_keep_plate",
+      "source": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/04_Generated-Clips/archive_v01_pass1/P04_07a_wallace_writes_hut_t1.mp4",
+      "source_sha256": "cf336394e0f48cc9f1ccabd747cd98acdf42eedf7cd34e8929dfa073f1d01a59",
+      "window_s": [
+        0.0,
+        6.82
+      ],
+      "retime_factor": null,
+      "crop": null,
+      "upscale": 1.5,
+      "overlays": [],
+      "note": "pass 1 take 1 KEEP (pass-1 review)"
+    },
+    {
+      "index": 66,
+      "row": "P4:07b_packet_to_mailbag",
+      "part": 4,
+      "start_s": 328.24,
+      "end_s": 333.94,
+      "duration_s": 5.7,
+      "frames": 285,
+      "status": "v03f_r4_code_graphic",
+      "source": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/code_graphics_v03f/code_graphic_013_v03f_r4b_p4_07b_packet_to_mailbag.mp4",
+      "source_sha256": "b166bf767c360c7093ae2d84f94136f7ca37a2a7c79dae07c9b5b7387623f5aa",
+      "window_s": [
+        0.0,
+        5.7
+      ],
+      "retime_factor": null,
+      "crop": null,
+      "overlays": []
+    },
+    {
+      "index": 67,
+      "row": "P4:08_midpoint_twist_packet",
+      "keep_row_id": "P4:08_midpoint_twist_packet",
+      "part": 4,
+      "start_s": 333.94,
+      "end_s": 337.3,
+      "duration_s": 3.36,
+      "frames": 168,
+      "status": "chief_keep_plate",
+      "source": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/04_Generated-Clips/archive_v01_pass1/P04_08_midpoint_twist_packet_t1.mp4",
+      "source_sha256": "bad6741aececb51d2d77db09c7a633925375537c9cc2428a9fcb6bc4dcda57df",
+      "window_s": [
+        0.0,
+        3.36
+      ],
+      "retime_factor": null,
+      "crop": null,
+      "upscale": 1.5,
+      "overlays": [],
+      "note": "pass 1 take 1 KEEP (pass-1 review)"
+    },
+    {
+      "index": 68,
+      "row": "P4:09a_darwin_reads_wallace",
+      "keep_row_id": "P4:09a_darwin_reads_wallace",
+      "part": 4,
+      "start_s": 337.3,
+      "end_s": 343.98,
+      "duration_s": 6.68,
+      "frames": 334,
+      "status": "chief_keep_plate",
+      "source": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/04_Generated-Clips/archive_v01_pass1/P04_09a_darwin_reads_wallace_t1.mp4",
+      "source_sha256": "d167fdaa96d52e661a861052daea49d84a59ce17bfb03ded0a6591c861598fc2",
+      "window_s": [
+        0.0,
+        6.68
+      ],
+      "retime_factor": null,
+      "crop": null,
+      "upscale": 1.5,
+      "overlays": [
+        {
+          "kind": "WHO",
+          "text": "Charles Lyell",
+          "local_s": [
+            5.58,
+            6.68
+          ],
+          "show_portrait": true
+        }
+      ],
+      "note": "pass 1 take 1 KEEP (pass-1 review)"
+    },
+    {
+      "index": 69,
+      "row": "P4:09b_smashed_letter_pen",
+      "keep_row_id": "P4:09b_smashed_letter_pen",
+      "part": 4,
+      "start_s": 343.98,
+      "end_s": 349.56,
+      "duration_s": 5.58,
+      "frames": 279,
+      "status": "chief_keep_plate",
+      "source": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/04_Generated-Clips/archive_v01_pass1/P04_09b_smashed_letter_pen_t1.mp4",
+      "source_sha256": "dacb60bd68a5c892d5f9fd5e0e2e36f9e2a4866d7bbe933bfbcf8ae92ed8b89a",
+      "window_s": [
+        0.0,
+        5.58
+      ],
+      "retime_factor": null,
+      "crop": null,
+      "upscale": 1.5,
+      "overlays": [
+        {
+          "kind": "WHO",
+          "text": "Charles Lyell",
+          "local_s": [
+            0.0,
+            1.9
+          ],
+          "show_portrait": true
+        },
+        {
+          "kind": "LABEL",
+          "text": "ORIGINALITY SMASHED",
+          "local_s": [
+            1.9,
+            5.5
+          ],
+          "show_portrait": true
+        }
+      ],
+      "note": "pass 1 take 1 KEEP (pass-1 review)"
+    },
+    {
+      "index": 70,
+      "row": "P4:10_fairness_25_june",
+      "keep_row_id": "P4:10_fairness_25_june",
+      "part": 4,
+      "start_s": 349.56,
+      "end_s": 355.42,
+      "duration_s": 5.86,
+      "frames": 293,
+      "status": "chief_keep_plate",
+      "source": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/04_Generated-Clips/archive_v01_retake1/P04_10_fairness_25_june_t2.mp4",
+      "source_sha256": "82c4d00dcd95bc791fad566a1cc1d500b9acaebc540f8cc68784fae3c1c18a0e",
+      "window_s": [
+        0.0,
+        5.86
+      ],
+      "retime_factor": null,
+      "crop": null,
+      "upscale": 1.5,
+      "overlays": [],
+      "note": "take 2, Chief (claude) J3756 6 Dec, HOS PR #936"
+    },
+    {
+      "index": 71,
+      "row": "P4:11_down_house_grief",
+      "keep_row_id": "P4:11_down_house_grief",
+      "part": 4,
+      "start_s": 355.42,
+      "end_s": 360.16,
+      "duration_s": 4.74,
+      "frames": 237,
+      "status": "chief_keep_plate",
+      "source": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/04_Generated-Clips/archive_v01_pass1/P04_11_down_house_grief_t1.mp4",
+      "source_sha256": "797eaadce55c54113c0c56ada50473b85e49c9fbe810ef8d3e7ebf8dbea058dc",
+      "window_s": [
+        0.0,
+        4.74
+      ],
+      "retime_factor": null,
+      "crop": null,
+      "upscale": 1.5,
+      "overlays": [],
+      "note": "pass 1 take 1 KEEP (pass-1 review)"
+    },
+    {
+      "index": 72,
+      "row": "P4:12_lyell_hooker_bundle",
+      "keep_row_id": "P4:12_lyell_hooker_bundle",
+      "part": 4,
+      "start_s": 360.16,
+      "end_s": 363.16,
+      "duration_s": 3.0,
+      "frames": 150,
+      "status": "chief_keep_plate",
+      "source": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/04_Generated-Clips/archive_v01_retake2/P04_12_lyell_hooker_bundle_t3.mp4",
+      "source_sha256": "b0b6c361d4e93b956097e929d2f2a8111848eba00348cc60dd58b6a661cf1962",
+      "window_s": [
+        0.0,
+        3.0
+      ],
+      "retime_factor": null,
+      "crop": null,
+      "upscale": 1.5,
+      "overlays": [],
+      "note": "take 3 0.00-5.36 s, Chief J4513, recorded J5230"
+    },
+    {
+      "index": 73,
+      "row": "P5:01_card_p05",
+      "part": 5,
+      "start_s": 363.16,
+      "end_s": 366.02,
+      "duration_s": 2.86,
+      "frames": 143,
+      "status": "v03f_r4_code_graphic",
+      "source": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/code_graphics_v03f/code_graphic_013_v03f_r4_p5_01_card_p05.mp4",
+      "source_sha256": "4ce836213251c79a7d255dc21b7cebd2e75052e032d8b4798cd59cada957ee8f",
+      "window_s": [
+        0.0,
+        2.86
+      ],
+      "retime_factor": null,
+      "crop": null,
+      "overlays": []
+    },
+    {
+      "index": 74,
+      "row": "P5:02a_linnean_reading_beat1",
+      "keep_row_id": "P5:02a_linnean_reading",
+      "part": 5,
+      "start_s": 366.02,
+      "end_s": 368.52,
+      "duration_s": 2.5,
+      "frames": 125,
+      "status": "chief_keep_plate",
+      "source": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/04_Generated-Clips/archive_v01_pass1/P05_02a_linnean_reading_t1.mp4",
+      "source_sha256": "dc7de232f76b5bde854dd1cb512cf2a868349fa81f9126e6d0ccfda39b9911ea",
+      "window_s": [
+        0.0,
+        2.5
+      ],
+      "retime_factor": null,
+      "crop": null,
+      "upscale": 1.5,
+      "overlays": [],
+      "note": "pass 1 take 1 KEEP (pass-1 review)"
+    },
+    {
+      "index": 75,
+      "row": "P5:02a_linnean_reading_beat2",
+      "keep_row_id": "P5:02a_linnean_reading",
+      "part": 5,
+      "start_s": 368.52,
+      "end_s": 371.82,
+      "duration_s": 3.3,
+      "frames": 165,
+      "status": "chief_keep_plate",
+      "source": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/04_Generated-Clips/archive_v01_pass1/P05_02a_linnean_reading_t1.mp4",
+      "source_sha256": "dc7de232f76b5bde854dd1cb512cf2a868349fa81f9126e6d0ccfda39b9911ea",
+      "window_s": [
+        2.5,
+        5.8
+      ],
+      "retime_factor": null,
+      "crop": "centred_88pct_detail",
+      "upscale": 1.705,
+      "overlays": [
+        {
+          "kind": "WHO",
+          "text": "Joseph Hooker",
+          "local_s": [
+            2.36,
+            3.3
+          ],
+          "show_portrait": true
+        }
+      ],
+      "note": "pass 1 take 1 KEEP (pass-1 review)"
+    },
+    {
+      "index": 76,
+      "row": "P5:02b_joint_papers_lectern_wide",
+      "part": 5,
+      "start_s": 371.82,
+      "end_s": 376.72,
+      "duration_s": 4.9,
+      "frames": 245,
+      "status": "v03f_r4_code_graphic",
+      "source": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/code_graphics_v03f/code_graphic_013_v03f_r4_p5_02b_joint_papers_lectern_wide.mp4",
+      "source_sha256": "f10216385ea0652adda4e022bf2c67d7b6c1bbd560c3799ca08d5c6156f5ce04",
+      "window_s": [
+        0.0,
+        4.9
+      ],
+      "retime_factor": null,
+      "crop": null,
+      "overlays": []
+    },
+    {
+      "index": 77,
+      "row": "P5:02b_joint_papers_lectern_detail",
+      "part": 5,
+      "start_s": 376.72,
+      "end_s": 382.38,
+      "duration_s": 5.66,
+      "frames": 283,
+      "status": "v03f_r4_code_graphic",
+      "source": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/code_graphics_v03f/code_graphic_013_v03f_r4_p5_02b_joint_papers_lectern_detail.mp4",
+      "source_sha256": "2e48cfa2689eebc7b9a5e69037c00172c801a44f3d852c29aa99a2e474e81c76",
+      "window_s": [
+        0.0,
+        5.66
+      ],
+      "retime_factor": null,
+      "crop": null,
+      "overlays": []
+    },
+    {
+      "index": 78,
+      "row": "P5:03a_two_empty_chairs",
+      "keep_row_id": "P5:03a_two_empty_chairs",
+      "part": 5,
+      "start_s": 382.38,
+      "end_s": 388.2,
+      "duration_s": 5.82,
+      "frames": 291,
+      "status": "chief_keep_plate",
+      "source": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/04_Generated-Clips/archive_v01_pass1/P05_03a_two_empty_chairs_t1.mp4",
+      "source_sha256": "c9bb651faf9d6d17266df305bbeca5308f73ff9f45134506eb0305dc66b15a4e",
+      "window_s": [
+        0.0,
+        5.82
+      ],
+      "retime_factor": null,
+      "crop": null,
+      "upscale": 1.5,
+      "overlays": [
+        {
+          "kind": "LABEL",
+          "text": "TWO EMPTY CHAIRS",
+          "local_s": [
+            0.82,
+            4.42
+          ],
+          "show_portrait": true
+        }
+      ],
+      "note": "pass 1 take 1 KEEP (pass-1 review)"
+    },
+    {
+      "index": 79,
+      "row": "P5:03b_wallace_jungle_clearing",
+      "keep_row_id": "P5:03b_wallace_jungle_clearing",
+      "part": 5,
+      "start_s": 388.2,
+      "end_s": 394.06,
+      "duration_s": 5.86,
+      "frames": 293,
+      "status": "chief_keep_plate",
+      "source": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/04_Generated-Clips/archive_v01_pass1/P05_03b_wallace_jungle_clearing_t1.mp4",
+      "source_sha256": "470715a0d13e5aeae43c97251b61d04d715d1d74a2d091efe47ab5e7794893f8",
+      "window_s": [
+        0.0,
+        5.86
+      ],
+      "retime_factor": null,
+      "crop": null,
+      "upscale": 1.5,
+      "overlays": [],
+      "note": "pass 1 take 1 KEEP (pass-1 review)"
+    },
+    {
+      "index": 80,
+      "row": "P5:04a_empty_linnean_hall",
+      "keep_row_id": "P5:04a_empty_linnean_hall",
+      "part": 5,
+      "start_s": 394.06,
+      "end_s": 398.2,
+      "duration_s": 4.14,
+      "frames": 207,
+      "status": "chief_keep_plate",
+      "source": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/04_Generated-Clips/archive_v01_pass1/P05_04a_empty_linnean_hall_t1.mp4",
+      "source_sha256": "c9d642728dcddba3f0ee4896ec85e3dc450124c947abc11a95547780c897a439",
+      "window_s": [
+        0.0,
+        4.14
+      ],
+      "retime_factor": null,
+      "crop": null,
+      "upscale": 1.5,
+      "overlays": [],
+      "note": "pass 1 take 1 KEEP (pass-1 review)"
+    },
+    {
+      "index": 81,
+      "row": "P5:04b_bell_report_1859",
+      "part": 5,
+      "start_s": 398.2,
+      "end_s": 404.66,
+      "duration_s": 6.46,
+      "frames": 323,
+      "status": "v03f_r4_code_graphic",
+      "source": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/code_graphics_v03f/code_graphic_013_v03f_r4_p5_04b_bell_report_1859.mp4",
+      "source_sha256": "ebc3078eb13a8a3728fd9ed131b49f4e4672e810c39abb9e4e907d6c2de37885",
+      "window_s": [
+        0.0,
+        6.46
+      ],
+      "retime_factor": null,
+      "crop": null,
+      "overlays": []
+    },
+    {
+      "index": 82,
+      "row": "P5:05a_darwin_writes_origin",
+      "keep_row_id": "P5:05a_darwin_writes_origin",
+      "part": 5,
+      "start_s": 404.66,
+      "end_s": 407.82,
+      "duration_s": 3.16,
+      "frames": 158,
+      "status": "chief_keep_plate",
+      "source": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/04_Generated-Clips/archive_v01_retake1/P05_05a_darwin_writes_origin_t2.mp4",
+      "source_sha256": "dec05f4a3fd86b0cf2140b45e05d7e7703c647452d8a6d96253903cb6c9ae250",
+      "window_s": [
+        0.0,
+        3.16
+      ],
+      "retime_factor": null,
+      "crop": null,
+      "upscale": 1.5,
+      "overlays": [
+        {
+          "kind": "FACT",
+          "text": "NO STRIKING DISCOVERY",
+          "local_s": [
+            0.0,
+            2.46
+          ],
+          "show_portrait": true
+        }
+      ],
+      "note": "take 2, Chief (claude) J3756 6 Dec, HOS PR #936"
+    },
+    {
+      "index": 83,
+      "row": "P5:05b_arch_origin_1859_title",
+      "part": 5,
+      "start_s": 407.82,
+      "end_s": 414.04,
+      "duration_s": 6.22,
+      "frames": 311,
+      "status": "v03f_r4_code_graphic",
+      "source": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/code_graphics_v03f/code_graphic_013_v03f_r4_p5_05b_arch_origin_1859_title.mp4",
+      "source_sha256": "0368e8a51b34ed75c7e3df3132612629f970a2beb113b6aad45aa5d39c939336",
+      "window_s": [
+        0.0,
+        6.22
+      ],
+      "retime_factor": null,
+      "crop": null,
+      "overlays": []
+    },
+    {
+      "index": 84,
+      "row": "P5:06_murray_bookshop",
+      "keep_row_id": "P5:06_murray_bookshop",
+      "part": 5,
+      "start_s": 414.04,
+      "end_s": 418.2,
+      "duration_s": 4.16,
+      "frames": 208,
+      "status": "chief_keep_plate",
+      "source": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/04_Generated-Clips/archive_v01_pass1/P05_06_murray_bookshop_t1.mp4",
+      "source_sha256": "87e35853e7c047bf5ed9e970498bcd0d67cfd16a02a4143535faadd3f7411ef5",
+      "window_s": [
+        0.0,
+        4.16
+      ],
+      "retime_factor": null,
+      "crop": null,
+      "upscale": 1.5,
+      "overlays": [
+        {
+          "kind": "WHEN",
+          "text": "24 NOVEMBER 1859",
+          "local_s": [
+            2.7,
+            4.16
+          ],
+          "show_portrait": true
+        }
+      ],
+      "note": "pass 1 take 1 KEEP (pass-1 review)"
+    },
+    {
+      "index": 85,
+      "row": "P5:07_cg_timeline_origin",
+      "part": 5,
+      "start_s": 418.2,
+      "end_s": 424.18,
+      "duration_s": 5.98,
+      "frames": 299,
+      "status": "v03f_r4_code_graphic",
+      "source": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/code_graphics_v03f/code_graphic_013_v03f_r4_p5_07_cg_timeline_origin.mp4",
+      "source_sha256": "119e97f981b2e3481d321bcf7127e52c6bb89f7de8aaffcb5c9cc3616d3f7882",
+      "window_s": [
+        0.0,
+        5.98
+      ],
+      "retime_factor": null,
+      "crop": null,
+      "overlays": []
+    },
+    {
+      "index": 86,
+      "row": "P5:08a_wallace_opens_origin",
+      "keep_row_id": "P5:08a_wallace_opens_origin",
+      "part": 5,
+      "start_s": 424.18,
+      "end_s": 428.22,
+      "duration_s": 4.04,
+      "frames": 202,
+      "status": "chief_keep_plate",
+      "source": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/04_Generated-Clips/archive_v01_pass1/P05_08a_wallace_opens_origin_t2.mp4",
+      "source_sha256": "4f831312a32c9d8f8a6b2520842af608f7c8ccddafb10906d2ed52b48137aa5c",
+      "window_s": [
+        0.0,
+        4.04
+      ],
+      "retime_factor": null,
+      "crop": null,
+      "upscale": 1.5,
+      "overlays": [],
+      "note": "pass 1 take 1, Chief (claude) J3178 5 Dec"
+    },
+    {
+      "index": 87,
+      "row": "P5:08b_wallace_reads_origin",
+      "keep_row_id": "P5:08b_wallace_reads_origin",
+      "part": 5,
+      "start_s": 428.22,
+      "end_s": 434.28,
+      "duration_s": 6.06,
+      "frames": 303,
+      "status": "chief_keep_plate",
+      "source": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/04_Generated-Clips/archive_v01_pass1/P05_08b_wallace_reads_origin_t1.mp4",
+      "source_sha256": "641b40ba5cf30290bda56b64b401422e801a7800d79d1327376dc44357edfffa",
+      "window_s": [
+        0.0,
+        6.06
+      ],
+      "retime_factor": null,
+      "crop": null,
+      "upscale": 1.5,
+      "overlays": [],
+      "note": "pass 1 take 1, Chief (claude) J3178 5 Dec"
+    },
+    {
+      "index": 88,
+      "row": "P5:09_arch_darwinism_1889",
+      "part": 5,
+      "start_s": 434.28,
+      "end_s": 440.66,
+      "duration_s": 6.38,
+      "frames": 319,
+      "status": "v03f_r4_code_graphic",
+      "source": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/code_graphics_v03f/code_graphic_013_v03f_r4_p5_09_arch_darwinism_1889.mp4",
+      "source_sha256": "bd2de77cd30d6a857f509417f4eab8178a7b7f7867b8ed75f953ee2e7c40b99a",
+      "window_s": [
+        0.0,
+        6.38
+      ],
+      "retime_factor": null,
+      "crop": null,
+      "overlays": []
+    },
+    {
+      "index": 89,
+      "row": "P5:10_darwin_worried_shelf_beat1",
+      "keep_row_id": "P5:10_darwin_worried_shelf",
+      "part": 5,
+      "start_s": 440.66,
+      "end_s": 447.66,
+      "duration_s": 7.0,
+      "frames": 350,
+      "status": "chief_keep_plate",
+      "source": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/04_Generated-Clips/archive_v01_retake8/P05_10_darwin_worried_shelf_t2.mp4",
+      "source_sha256": "a4754fdba97e5bb5292fdf921f9ea56a5706fcd3f47db4e8f1afd81b65e3923e",
+      "window_s": [
+        0.0,
+        7.0
+      ],
+      "retime_factor": null,
+      "crop": null,
+      "upscale": 1.5,
+      "overlays": [
+        {
+          "kind": "ARCHIVE",
+          "text": "DARWINISM · 1889",
+          "local_s": [
+            0.0,
+            1.8
+          ],
+          "show_portrait": true
+        }
+      ],
+      "note": "take 2, Chief (gemini) J6285, 17 Dec"
+    },
+    {
+      "index": 90,
+      "row": "P6:01_card_p06",
+      "part": 6,
+      "start_s": 447.66,
+      "end_s": 453.0,
+      "duration_s": 5.34,
+      "frames": 267,
+      "status": "v03f_r4_code_graphic",
+      "source": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/code_graphics_v03f/code_graphic_013_v03f_r4_p6_01_card_p06.mp4",
+      "source_sha256": "276223f485ea9bfca4004ae0ad1a40bfda2317c2f2d8982912b008d6acb219f0",
+      "window_s": [
+        0.0,
+        5.34
+      ],
+      "retime_factor": null,
+      "crop": null,
+      "overlays": []
+    },
+    {
+      "index": 91,
+      "row": "P6:02b_paint_pots_mix",
+      "keep_row_id": "P6:02b_paint_pots_mix",
+      "part": 6,
+      "start_s": 453.0,
+      "end_s": 458.14,
+      "duration_s": 5.14,
+      "frames": 257,
+      "status": "chief_keep_plate",
+      "source": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/04_Generated-Clips/archive_v01_pass1/P06_02b_paint_pots_mix_t1.mp4",
+      "source_sha256": "8a0efce2f9faac951dc4da36e0ff74757b37ce46624436cd21aa7dfca2a19ab9",
+      "window_s": [
+        0.0,
+        5.14
+      ],
+      "retime_factor": null,
+      "crop": null,
+      "upscale": 1.5,
+      "overlays": [
+        {
+          "kind": "WHO",
+          "text": "Fleeming Jenkin",
+          "local_s": [
+            0.0,
+            0.6
+          ],
+          "show_portrait": true
+        },
+        {
+          "kind": "LABEL",
+          "text": "BLENDED AWAY?",
+          "local_s": [
+            2.62,
+            5.14
+          ],
+          "show_portrait": true
+        }
+      ],
+      "note": "pass 1 take 1, Chief (claude) J3178 5 Dec"
+    },
+    {
+      "index": 92,
+      "row": "P6:03_cg_blending_beaks_beat1",
+      "part": 6,
+      "start_s": 458.14,
+      "end_s": 465.08,
+      "duration_s": 6.94,
+      "frames": 347,
+      "status": "v03f_r4_code_graphic",
+      "source": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/code_graphics_v03f/code_graphic_013_v03f_r4_p6_03_cg_blending_beaks_beat1.mp4",
+      "source_sha256": "35b54fb6a611008917ed192c2098be8c3744e8b30c0b1f742cc6261570b95443",
+      "window_s": [
+        0.0,
+        6.94
+      ],
+      "retime_factor": null,
+      "crop": null,
+      "overlays": []
+    },
+    {
+      "index": 93,
+      "row": "P6:03_cg_blending_beaks_beat2",
+      "part": 6,
+      "start_s": 465.08,
+      "end_s": 471.06,
+      "duration_s": 5.98,
+      "frames": 299,
+      "status": "v03f_r4_code_graphic",
+      "source": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/code_graphics_v03f/code_graphic_013_v03f_r4_p6_03_cg_blending_beaks_beat2.mp4",
+      "source_sha256": "dccb460d1a787e09ce38a9ec00ed3dae40f3a6c3f270a4aa71e9de43475f453c",
+      "window_s": [
+        0.0,
+        5.98
+      ],
+      "retime_factor": null,
+      "crop": null,
+      "overlays": []
+    },
+    {
+      "index": 94,
+      "row": "P6:04a_mendel_pea_garden",
+      "keep_row_id": "P6:04a_mendel_pea_garden",
+      "part": 6,
+      "start_s": 471.06,
+      "end_s": 474.08,
+      "duration_s": 3.02,
+      "frames": 151,
+      "status": "chief_keep_plate",
+      "source": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/04_Generated-Clips/archive_v01_retake8/P06_04a_mendel_pea_garden_t2.mp4",
+      "source_sha256": "b7f4cd8f8fe94cb86fdc7891e640ac44aa6dd8342295aab418cd5eea412bf5bd",
+      "window_s": [
+        0.0,
+        3.02
+      ],
+      "retime_factor": null,
+      "crop": null,
+      "upscale": 1.5,
+      "overlays": [],
+      "note": "take 2, Chief (gemini) J6285, 17 Dec"
+    },
+    {
+      "index": 95,
+      "row": "P6:04b_arch_mendel_1866_paper",
+      "part": 6,
+      "start_s": 474.08,
+      "end_s": 479.9,
+      "duration_s": 5.82,
+      "frames": 291,
+      "status": "v03f_r4_code_graphic",
+      "source": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/code_graphics_v03f/code_graphic_013_v03f_r4_p6_04b_arch_mendel_1866_paper.mp4",
+      "source_sha256": "6ae4fd8982482cb7b5bea42cac94ddef7eb073278865151d00688f1e2f8c9d1f",
+      "window_s": [
+        0.0,
+        5.82
+      ],
+      "retime_factor": null,
+      "crop": null,
+      "overlays": []
+    },
+    {
+      "index": 96,
+      "row": "P6:05_beads_not_paint",
+      "keep_row_id": "P6:05_beads_not_paint",
+      "part": 6,
+      "start_s": 479.9,
+      "end_s": 485.56,
+      "duration_s": 5.66,
+      "frames": 283,
+      "status": "chief_keep_plate",
+      "source": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/04_Generated-Clips/archive_v01_pass1/P06_05_beads_not_paint_t1.mp4",
+      "source_sha256": "727f49def4209db9634955f4a669bc972c4b85e331f35d1878078d99c04e95be",
+      "window_s": [
+        0.0,
+        5.66
+      ],
+      "retime_factor": null,
+      "crop": null,
+      "upscale": 1.5,
+      "overlays": [
+        {
+          "kind": "LABEL",
+          "text": "WHOLE LIKE BEADS",
+          "local_s": [
+            2.98,
+            5.66
+          ],
+          "show_portrait": true
+        }
+      ],
+      "note": "pass 1 take 1, Chief (claude) J3178 5 Dec"
+    },
+    {
+      "index": 97,
+      "row": "P6:06a_origin_fifth_edition",
+      "keep_row_id": "P6:06a_origin_fifth_edition",
+      "part": 6,
+      "start_s": 485.56,
+      "end_s": 490.72,
+      "duration_s": 5.16,
+      "frames": 258,
+      "status": "chief_keep_plate",
+      "source": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/04_Generated-Clips/archive_v01_retake7/P06_06a_origin_fifth_edition_t8.mp4",
+      "source_sha256": "15dfde2ce61ad647dcfff644e30fddf54050c5a56dfc07550b57ae8616ae49f8",
+      "window_s": [
+        0.0,
+        5.16
+      ],
+      "retime_factor": null,
+      "crop": null,
+      "upscale": 1.5,
+      "overlays": [
+        {
+          "kind": "LABEL",
+          "text": "WHOLE LIKE BEADS",
+          "local_s": [
+            0.0,
+            0.82
+          ],
+          "show_portrait": true
+        }
+      ],
+      "note": "take 8 0.00-5.16 s, Chief (codex) J5202 KEEP.json, 13 Dec"
+    },
+    {
+      "index": 98,
+      "row": "P6:06b_spencer_coined",
+      "keep_row_id": "P6:06b_spencer_coined",
+      "part": 6,
+      "start_s": 490.72,
+      "end_s": 496.54,
+      "duration_s": 5.82,
+      "frames": 291,
+      "status": "chief_keep_plate",
+      "source": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/04_Generated-Clips/archive_v01_retake8/P06_06b_spencer_coined_t2_routeA_v01.mp4",
+      "source_sha256": "05bc1012fa83fe929633af2431ecad4efd15ba92f4a8767e3f41caaed1fdaa42",
+      "window_s": [
+        0.0,
+        5.82
+      ],
+      "retime_factor": null,
+      "crop": null,
+      "upscale": 1.5,
+      "overlays": [
+        {
+          "kind": "WHO",
+          "text": "Herbert Spencer",
+          "local_s": [
+            1.02,
+            4.82
+          ],
+          "show_portrait": false
+        }
+      ],
+      "note": "Route A plate (J6286), Chief (gemini) KEEP J6287, 17 Dec, HOS PR #1208"
+    },
+    {
+      "index": 99,
+      "row": "P6:07_key_in_lock_beat1",
+      "keep_row_id": "P6:07_key_in_lock",
+      "part": 6,
+      "start_s": 496.54,
+      "end_s": 499.98,
+      "duration_s": 3.44,
+      "frames": 172,
+      "status": "chief_keep_plate",
+      "source": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/04_Generated-Clips/archive_v01_retake8/P06_07_key_in_lock_t2.mp4",
+      "source_sha256": "ca7824034b8e8a64420f837a8b558b19ac665f08d00a937aa5760016908f24d7",
+      "window_s": [
+        0.0,
+        3.44
+      ],
+      "retime_factor": null,
+      "crop": null,
+      "upscale": 1.5,
+      "overlays": [],
+      "note": "take 2, Chief (gemini) J6285, 17 Dec"
+    },
+    {
+      "index": 100,
+      "row": "P6:07_key_in_lock_beat2",
+      "keep_row_id": "P6:07_key_in_lock",
+      "part": 6,
+      "start_s": 499.98,
+      "end_s": 504.22,
+      "duration_s": 4.24,
+      "frames": 212,
+      "status": "chief_keep_plate",
+      "source": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/04_Generated-Clips/archive_v01_retake8/P06_07_key_in_lock_t2.mp4",
+      "source_sha256": "ca7824034b8e8a64420f837a8b558b19ac665f08d00a937aa5760016908f24d7",
+      "window_s": [
+        3.44,
+        7.68
+      ],
+      "retime_factor": null,
+      "crop": "centred_88pct_detail",
+      "upscale": 1.705,
+      "overlays": [
+        {
+          "kind": "LABEL",
+          "text": "FIT MEANS FITS",
+          "local_s": [
+            1.12,
+            4.24
+          ],
+          "show_portrait": true
+        }
+      ],
+      "note": "take 2, Chief (gemini) J6285, 17 Dec"
+    },
+    {
+      "index": 101,
+      "row": "P6:08a_reuse_study_beaks_callback",
+      "keep_row_id": "P1:01_study_beaks",
+      "part": 6,
+      "start_s": 504.22,
+      "end_s": 507.78,
+      "duration_s": 3.56,
+      "frames": 178,
+      "status": "chief_keep_plate",
+      "source": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/04_Generated-Clips/archive_v01_pass1/P01_01_study_beaks_t1.mp4",
+      "source_sha256": "37a68217244b397eef0cdcbdfb0dfbb07fe7750f200134c5c400790e724c35c3",
+      "window_s": [
+        3.82,
+        7.38
+      ],
+      "retime_factor": null,
+      "crop": null,
+      "upscale": 1.5,
+      "overlays": [
+        {
+          "kind": "LABEL",
+          "text": "FIT MEANS FITS",
+          "local_s": [
+            0.0,
+            0.38
+          ],
+          "show_portrait": true
+        }
+      ],
+      "note": "pass 1 take 1 KEEP (pass-1 review)"
+    },
+    {
+      "index": 102,
+      "row": "P6:08b_darwin_mendel_synthesis",
+      "keep_row_id": "P6:08b_darwin_mendel_synthesis",
+      "part": 6,
+      "start_s": 507.78,
+      "end_s": 512.74,
+      "duration_s": 4.96,
+      "frames": 248,
+      "status": "chief_keep_plate",
+      "source": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/04_Generated-Clips/archive_v01_pass1/P06_08b_darwin_mendel_synthesis_t1.mp4",
+      "source_sha256": "45c388088bcb4fb561967df348232f38d6fc4377c23d0c6efcbffbc9ea06531c",
+      "window_s": [
+        0.0,
+        4.96
+      ],
+      "retime_factor": null,
+      "crop": null,
+      "upscale": 1.5,
+      "overlays": [],
+      "note": "pass 1 take 1, Chief (claude) J3178 5 Dec"
+    },
+    {
+      "index": 103,
+      "row": "P6:09_cream_end_card",
+      "part": 6,
+      "start_s": 512.74,
+      "end_s": 515.0,
+      "duration_s": 2.26,
+      "frames": 113,
+      "status": "v03f_r4_code_graphic",
+      "source": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/code_graphics_v03f/code_graphic_013_v03f_r4_p6_09_cream_end_card.mp4",
+      "source_sha256": "026a3a93cca6e2bd8c09ff6bc124d73fe2ff7d64a741319841a3e21673b73a5a",
+      "window_s": [
+        0.0,
+        2.26
+      ],
+      "retime_factor": null,
+      "crop": null,
+      "overlays": []
+    }
+  ]
+}
