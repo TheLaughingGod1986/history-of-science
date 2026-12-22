@@ -35,13 +35,13 @@
       "note": "J3734 £0 pre-build: PACKAGE_MANIFEST.json (Thu 21 Jan 2027), Descriptions/accidental_inventions_long_description_v01.txt, Tags/accidental_inventions_long_tags_v01.txt pass lint:package; re-time chapters on VO PASS."
     },
     "vo": {
-      "state": "doing",
+      "state": "done",
       "due": "2026-12-07",
       "owner": "Codex",
-      "waiting": "Chief call on J6032 re-run (17 Dec): Parts 02-05 clean; Part 01 has the accepted Åke flag plus 'a one-megohm' heard as 'the one mega ohm' at ~0:34.76 (02_Voiceover/J3739_v01/RERUN_vo_check.md). Conditional J6027 VO PASS not yet in effect.",
-      "since": "2026-12-11T23:50",
+      "since": "2026-12-22T01:05",
       "underway": false,
-      "note": "J6027 Chief ruling (02_Voiceover/CHIEF_VO_RULING_J6027.md): Parts 01-05 v01 KEEP, no retakes. vo_check FAILs are number/date normalisation false positives confirmed by J5566 native audio; not waived: J6032 repairs the checker and re-runs it; VO PASS takes effect on a clean re-run (Åke accepted by name)."
+      "note": "Chief VO PASS 22 Dec 2026 (claude): long Parts 01-05 v01. Accepted as spoken: Åke rendering, and \"the\" for \"a\" at 0:34.9 of Part 01; captions follow the spoken words.",
+      "ref": "02_Voiceover/CHIEF_VO_RULING_2026-12-22.md"
     },
     "shorts_scripts": {
       "state": "done",
