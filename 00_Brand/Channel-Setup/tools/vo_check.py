@@ -365,6 +365,19 @@ def norm(text: str) -> list[str]:
     text = written_numbers(text)
     text = unicodedata.normalize("NFKD", text).encode("ascii", "ignore").decode()  # Röntgen -> Rontgen
     text = text.lower().replace("’", "'").replace("**", "")
+    # J6751: colloquial hundreds, before hyphens/punctuation are discarded.
+    # A comma or sentence boundary deliberately cannot join two separate numbers.
+    unit = r"(?:one|two|three|four|five|six|seven|eight|nine)"
+    tens = r"(?:twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety)"
+    short = rf"\b({unit})[ -]+({tens}(?:[ -]+{unit})?|oh[ -]+{unit})\b"
+
+    def short_value(match):
+        head, tail = match.groups()
+        parts = tail.replace("-", " ").split()
+        value = sum(SMALL_VALUES.get(w, TENS_VALUES.get(w, 0)) for w in parts)
+        return str(SMALL_VALUES[head] * 100 + value)
+
+    text = re.sub(short, short_value, text)
     words = re.sub(r"[^a-z0-9' -]+", " ", text).replace("-", " ").split()
     pieces = [p.strip("'") for w in words for p in ALIASES.get(w, w).split()]
     return [p for p in canonical_dates(numbers([p for p in pieces if p])) if p]

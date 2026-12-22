@@ -221,6 +221,21 @@ class Verdict(unittest.TestCase):
         self.assertEqual(res["fails"], [], res)
         return res
 
+    def test_short_hundreds_pass(self):
+        for spoken, value in (("two-forty", 240), ("two thirty-nine", 239),
+                              ("six-oh-two", 602), ("five twenty-nine", 529)):
+            with self.subTest(spoken=spoken):
+                self.passes(f"measured {value} units", f"measured {spoken} units")
+                self.passes(f"measured {spoken} units", f"measured {value} units")
+
+    def test_short_hundreds_do_not_waive_changes(self):
+        self.fails("measured 240 units", "measured two forty-one units")
+        self.fails("measured two hundred units", "measured two units")
+        self.fails("measured two hundred and four units", "measured two four units")
+        self.fails("measured 240 units", "measured two, forty units")
+        self.fails("measured 240 units", "measured 2 40 units")
+        self.fails("measured two-forty units", "measured forty units")
+
     def test_wrong_year_fails(self):
         res = self.fails("In nineteen twenty-eight he returned", "In 1929 he returned")
         self.assertTrue(any("number/date value differs" in f for f in res["fails"]), res)
