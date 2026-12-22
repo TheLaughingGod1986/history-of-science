@@ -295,3 +295,15 @@ A v02: HOOK PASS; BAND PASS; PHONE PASS; FACTS PASS; KEEP
 C v02: HOOK PASS; BAND PASS; PHONE PASS; FACTS PASS; LOCKED DRAWER PASS; NO YEAR PASS; KEEP
 NAS masters and review sheets: SHA-256 PASS (9/9)
 ```
+
+## J6719 listing package — 22 December 2026
+
+```text
+check_all.sh 013: ALL CHECKS PASS
+review:script: PASS 92.6/100
+gate:episode: Decision PASS
+lint:package --film 013: PASS
+youtube:package --dry-run: ok true; private; 2026-12-31T18:00:00.000Z
+```
+
+New description and tags are v02; exact Ben-approved v02 master and approved launch thumbnail hash-match. Package panel review remains before upload. No YouTube change. Evidence: jobs/reviews/J6719/PACKAGE_CHECKS.md.

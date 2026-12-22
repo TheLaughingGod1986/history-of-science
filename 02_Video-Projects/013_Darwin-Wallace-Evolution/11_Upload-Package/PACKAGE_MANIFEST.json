@@ -1,11 +1,11 @@
 {
   "format": "longform",
-  "video": null,
+  "video": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/08_Master-Cut/cut_v02/hos_013_cut_v02.mp4",
   "youtubeId": null,
   "title": "Evolution: The Letter That Forced Darwin to Publish",
   "titleVariant": "A",
-  "descriptionFile": "Descriptions/darwin_long_description_v01.txt",
-  "tagsFile": "Tags/darwin_long_tags_v01.txt",
+  "descriptionFile": "Descriptions/darwin_long_description_v02.txt",
+  "tagsFile": "Tags/darwin_long_tags_v02.txt",
   "chaptersFile": null,
   "pinnedCommentFile": null,
   "thumbnail": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/08_Thumbnails/Selected/hos_013_thumb_A_break_the_seal_v02.jpg",
@@ -25,7 +25,7 @@
   "affiliate": null,
   "channel": "@HistoryOfScienceYT",
   "premiere": false,
-  "note": "Scaffold (5 Nov 2026, J2240). Current planned slot Thu 31 Dec 2026 18:00 London; schedule field is authoritative. Long script v02 (92.6 PASS, J0307), FACT_NOTES_v02 (30 OK, J0304/J0307) and long VO hos_013_vo_v03a (512.48 s, -19.5 LUFS, vo_check 0 fails, J1310) locked. Chapters timed to hos_013_vo_v03a (0:00, 1:15, 2:51, 4:36, 6:06, 7:28). J6308/J6390 supersede the earlier title test: thumbnail-only two-arm test, A v02 launch/default and C v02 as test B. The title remains Evolution: The Letter That Forced Darwin to Publish; the alternate title remains a proposal, not an armed test. Exact thumbnail hashes and independent KEEP: jobs/reviews/J6390/REVIEW.md. Two Test B search-titled Shorts in 10_Shorts/SHORTS_SCRIPTS_v02.md ('How Did Darwin Discover Evolution?', 'What Is Survival of the Fittest?'). Neighbours from 00_Brand/Channel-Setup/ideas/evidence_2026-10-15_J0295/n_darwin.json (gate PASS, 13 education >=1M; TED-Ed/TED yes). Nothing changed on YouTube now.",
+  "note": "Scaffold (5 Nov 2026, J2240). Current planned slot Thu 31 Dec 2026 18:00 London; schedule field is authoritative. Long script v02 (92.6 PASS, J0307), FACT_NOTES_v02 (30 OK, J0304/J0307) and long VO hos_013_vo_v03a (512.48 s, -19.5 LUFS, vo_check 0 fails, J1310) locked. Chapters timed to hos_013_vo_v03a (0:00, 1:15, 2:51, 4:36, 6:06, 7:28). J6308/J6390 supersede the earlier title test: thumbnail-only two-arm test, A v02 launch/default and C v02 as test B. The title remains Evolution: The Letter That Forced Darwin to Publish; the alternate title remains a proposal, not an armed test. Exact thumbnail hashes and independent KEEP: jobs/reviews/J6390/REVIEW.md. Two Test B search-titled Shorts in 10_Shorts/SHORTS_SCRIPTS_v02.md ('How Did Darwin Discover Evolution?', 'What Is Survival of the Fittest?'). Neighbours from 00_Brand/Channel-Setup/ideas/evidence_2026-10-15_J0295/n_darwin.json (gate PASS, 13 education >=1M; TED-Ed/TED yes). Nothing changed on YouTube now. J6719: Ben approved exact cut v02 via board J6319. Description v02 follows the 11 Dec format; chapter starts are floored from cut_v02 part starts 0,75.12,170.92,273.52,363.16,447.66 s. Sources derive from verified FACT_NOTES_v02; no spoken words changed. Longs have no Buffer cross-post.",
   "neighbours": {
     "phrases": [
       "evolution",
@@ -42,7 +42,7 @@
       },
       {
         "id": "hOfRN0KihOU",
-        "channel": "Kurzgesagt – In a Nutshell",
+        "channel": "Kurzgesagt \u2013 In a Nutshell",
         "title": "How Evolution works",
         "views": 11446082
       },
@@ -114,5 +114,12 @@
       }
     ],
     "note": "From 00_Brand/Channel-Setup/ideas/evidence_2026-10-15_J0295/n_darwin.json (gate PASS: 13 education >=1M; TED-Ed/TED yes)."
-  }
+  },
+  "endScreenTargetVideoId": "VbPubYd6Fbs",
+  "infoCards": [
+    {
+      "atSeconds": 310,
+      "videoId": "VbPubYd6Fbs"
+    }
+  ]
 }
