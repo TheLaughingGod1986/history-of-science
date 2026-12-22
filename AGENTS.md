@@ -8,6 +8,10 @@ Read this first, whatever agent you are (Cursor, Claude Code, Codex or others). 
 
 **The week (Ben, 7 Nov 2026):** **1 long + 4 Shorts a week** (was 1 long + 3 Shorts). Thursday 18:00 London for the long (normal publish, no Premiere); Shorts at 11:30 on Saturday (go-public-day Short for the new long; Thursday 11:30 would air before the long), Friday, Sunday and Tuesday. Never more than one Short a day; never a Short before its long is public; fill gaps only with ready approved cuts. Full table: `STUDIO_PLAYBOOK.md` §1 / `HOS_STRATEGY.md` → *The week*.
 
+**Shorts are paused on YouTube (Ben, 22 Dec 2026: *"let's pause the shorts for a bit ... just post the shorts to social media channels and link the full film on YouTube"*).** The Thursday long goes on as normal. No History of Science Short is published or scheduled on YouTube until Ben lifts this. A finished Short goes to Instagram, Facebook and TikTok with the full film's link, one a day at most, through `social/hos/SOCIAL_ONLY.json` in `orbit-with-ben` (`STUDIO_PLAYBOOK.md` §12 there). No new Short is made while finished ones are waiting; after that, at most two per new long. This replaces every Shorts number below.
+
+**Every finished long gets two scores out of 10 before Ben's watch (Ben, 22 Dec 2026):** topic, title and thumbnail; then the film (`orbit-with-ben` `05_Analytics/scorecard/README.md`). It is marked by someone other than its builder, and anything weak is fixed before it goes live. The scores advise until the 24 December review.
+
 **Not this repo:** Orbit With Ben (`orbit-with-ben`, `@OrbitWithBen`) is a separate channel and repo. Never upload, schedule or post HOS work there, or Orbit work here.
 
 ## Docs in force
