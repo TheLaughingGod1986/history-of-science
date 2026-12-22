@@ -35,10 +35,12 @@
       "note": "J3734 £0 pre-build: PACKAGE_MANIFEST.json (Thu 14 Jan 2027), Descriptions/trinity_test_long_description_v01.txt, Tags/trinity_test_long_tags_v01.txt pass lint:package; re-time chapters on VO PASS."
     },
     "vo": {
-      "state": "todo",
+      "state": "blocked",
       "due": "2026-12-04",
-      "owner": "Codex",
-      "waiting": "J3678 queued — #2 HOS voice priority after 30 Nov reset (behind HOS:128 J3670)"
+      "owner": "codex",
+      "waiting": "J6686 independent listening, then non-producer Chief decision; all five strict checks FAIL",
+      "since": "2026-12-22",
+      "note": "J3678 recorded hos136_long_natural_v01, 606.08s, HOS natural speed 0.98. Exact locked script verified; 22 NAS files hash-verified. No VO PASS. Evidence: 02_Voiceover/J3678/VO_STATUS.md."
     },
     "shorts_scripts": {
       "state": "done",
@@ -90,5 +92,5 @@
     }
   },
   "claims": [],
-  "next": "£0 pre-build complete (J3734). Voice J3678 (long) + J3679 (Shorts) #2 in HOS queue after HOS:128 post-30-Nov reset -> Thu 14 Jan 2027."
+  "next": "J6686 independently listens to the Trinity narration; Chief decides exact repairs before VO PASS and picture spend."
 }

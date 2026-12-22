@@ -1,0 +1,144 @@
+{
+  "file": "02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/02_Voiceover/parts/hos136_long_natural_v01/ch04.wav",
+  "part": 5,
+  "fails": [
+    "replace at ~0:48.52: script 'neutrons from plutonium 2 40 in 1944 they' / heard 'neutrons from plutonium 240 in 1944 they' — number/date value differs — listen, then regenerate that sentence alone if real"
+  ],
+  "warns": [
+    "pace 128 wpm (< 145); expect a long film — see STUDIO_PLAYBOOK.md §4 speed",
+    "replace at ~0:02.88: script 'sand beneath the vaporised tower had fused' / heard 'sand beneath the vaporized tower had fused' — sounds alike (likely the transcriber); listen",
+    "replace at ~0:07.90: script 'that scientists named trinitite overhead the sky' / heard 'that scientists named trinotite overhead the sky' — sounds alike (likely the transcriber); listen"
+  ],
+  "duration_s": 83.04,
+  "duration": "1:23.04",
+  "mean_db": -23.6,
+  "peak_db": -3.9,
+  "pauses_over_1s": [
+    [
+      17.14,
+      1.14
+    ],
+    [
+      63.96,
+      1.29
+    ]
+  ],
+  "asr": "faster-whisper small.en",
+  "script_words": 173,
+  "heard_words": 172,
+  "wpm": 128,
+  "word_diffs": [
+    {
+      "at": "0:02.88",
+      "op": "replace",
+      "sounds_alike": true,
+      "number_values_differ": false,
+      "script": "sand beneath the vaporised tower had fused",
+      "heard": "sand beneath the vaporized tower had fused"
+    },
+    {
+      "at": "0:07.90",
+      "op": "replace",
+      "sounds_alike": true,
+      "number_values_differ": false,
+      "script": "that scientists named trinitite overhead the sky",
+      "heard": "that scientists named trinotite overhead the sky"
+    },
+    {
+      "at": "0:48.52",
+      "op": "replace",
+      "sounds_alike": false,
+      "number_values_differ": true,
+      "script": "neutrons from plutonium 2 40 in 1944 they",
+      "heard": "neutrons from plutonium 240 in 1944 they"
+    }
+  ],
+  "endpoint": {
+    "sample_rate": 48000,
+    "channels": 2,
+    "frames": 3985920,
+    "duration_s": 83.04,
+    "frame_ms": 10,
+    "frame_stride": 1,
+    "last_10ms_rms_db": -91.76,
+    "max_last_100ms_rms_db": -47.58,
+    "last_frame_samples": [
+      3.1e-05,
+      3.1e-05
+    ],
+    "last_frame_dbfs": -90.17,
+    "last_200ms_10ms_db": [
+      -57.9,
+      -62.94,
+      -63.0,
+      -68.04,
+      -67.35,
+      -59.43,
+      -42.34,
+      -40.42,
+      -41.12,
+      -43.65,
+      -47.58,
+      -52.38,
+      -55.42,
+      -62.95,
+      -65.94,
+      -73.02,
+      -77.96,
+      -82.81,
+      -92.44,
+      -91.76
+    ],
+    "trailing_below_minus45_s": 0.1,
+    "path": "02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/02_Voiceover/parts/hos136_long_natural_v01/ch04.wav",
+    "format": "wav",
+    "completeness": {
+      "complete": true,
+      "format": "wav",
+      "reasons": [],
+      "details": {
+        "valid_riff": true,
+        "file_bytes": 15943758,
+        "declared_riff_bytes": 15943758,
+        "declared_data_bytes": 15943680,
+        "actual_data_bytes": 15943680,
+        "block_align": 4,
+        "nframes": 3985920,
+        "byte_count_exact": true
+      }
+    },
+    "last_word": {
+      "word": "court.",
+      "start_s": 82.32,
+      "end_s": 82.78,
+      "duration_s": 0.46
+    },
+    "gate": {
+      "verdict": "PASS",
+      "fails": [],
+      "warns": [],
+      "review_flag": false,
+      "checks": {
+        "file_complete": true,
+        "last_word_ok": true,
+        "no_high_level_chop": true
+      },
+      "thresholds": {
+        "review_db": -25.0,
+        "chop_fail_db": -18.0,
+        "min_word_duration_s": 0.06,
+        "retired_raw_decay_gate": "150 ms below -45 dB retired per J5705 Chief disposition"
+      },
+      "delivery_rule": {
+        "curve": "qsin",
+        "min_ms": 30,
+        "max_ms": 50,
+        "window_ms": 50,
+        "target_tail_dbfs": -50.0,
+        "requires_verified_complete_tail": true,
+        "source": "J2286 / J5705 Chief disposition"
+      }
+    }
+  },
+  "verdict": "FAIL"
+}
