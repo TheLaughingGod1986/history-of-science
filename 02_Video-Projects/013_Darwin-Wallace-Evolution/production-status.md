@@ -307,3 +307,29 @@ youtube:package --dry-run: ok true; private; 2026-12-31T18:00:00.000Z
 ```
 
 New description and tags are v02; exact Ben-approved v02 master and approved launch thumbnail hash-match. Package panel review remains before upload. No YouTube change. Evidence: jobs/reviews/J6719/PACKAGE_CHECKS.md.
+
+## J6732 approved panel text applied — 22 December 2026
+
+Applied the exact description v03 and chapter 1:15 from J6723 DECISION.md (OWB PR #2214 merged, Claude approval recorded in J6732). Prior descriptions remain unchanged. Manifest points to v03 and removes only the stale VO chapter sentence. Title, tags, cut, thumbnails and Private schedule are unchanged. No upload, Studio change or spend.
+
+```text
+-- durable desk handoffs: PASS
+-- email ratchet: PASS
+-- no media: PASS
+-- status board in sync: PASS
+-- ElevenLabs guard tests: PASS
+-- vo_check word tests: PASS
+-- vo_endpoint tests: PASS
+-- atempo check tests: PASS
+-- voice speed (atempo <= 1.06): PASS
+-- contract tests: PASS
+-- package-lint: PASS
+-- review:script darwin_script_master_v02.md: PASS
+-- gate:episode: PASS
+ALL CHECKS PASS
+PASS  02_Video-Projects/013_Darwin-Wallace-Evolution/11_Upload-Package/PACKAGE_MANIFEST.json
+youtube:package --dry-run: exit 0; ok true; dryRun true; private; 2026-12-31T18:00:00.000Z; tagCount 8; description v03.
+Exact description comparison with approved DECISION.md: MATCH; all other description blocks unchanged.
+```
+
+Existing lint warning: captionsFile is absent (captions from the script). The first dry run resolved the package but exited 1 for a missing generated Prisma module in this fresh worktree; linking the existing local generated dependency gave exit 0. Independent text comparison and Chief merge remain required before J6719 uploads.
