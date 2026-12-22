@@ -1,0 +1,135 @@
+{
+  "file": "/Users/benjaminoats/YouTube/History Of Science/02_Video-Projects/128_Edison-Tesla-Westinghouse-Why-Do-We-Use-AC-Instead-Of-DC/02_Voiceover/parts/hos128_long_natural_v01/ch03.wav",
+  "part": 4,
+  "fails": [
+    "replace at ~0:54.20: script 'colluded to obtain secondhand westinghouse alternating current' / heard 'colluded to obtain 2nd hand westinghouse alternating current' — number/date value differs — listen, then regenerate that sentence alone if real",
+    "replace at ~1:36.58: script 'stage who would light the world's fair' / heard 'stage who would like the world's fair' — listen, then regenerate that sentence alone if real"
+  ],
+  "warns": [
+    "pace 118 wpm (< 145); expect a long film — see STUDIO_PLAYBOOK.md §4 speed"
+  ],
+  "duration_s": 98.32,
+  "duration": "1:38.32",
+  "mean_db": -22.4,
+  "peak_db": -3.7,
+  "pauses_over_1s": [
+    [
+      48.06,
+      1.01
+    ],
+    [
+      60.11,
+      1.05
+    ]
+  ],
+  "asr": "faster-whisper small.en",
+  "script_words": 185,
+  "heard_words": 186,
+  "wpm": 118,
+  "word_diffs": [
+    {
+      "at": "0:54.20",
+      "op": "replace",
+      "sounds_alike": false,
+      "number_values_differ": true,
+      "script": "colluded to obtain secondhand westinghouse alternating current",
+      "heard": "colluded to obtain 2nd hand westinghouse alternating current"
+    },
+    {
+      "at": "1:36.58",
+      "op": "replace",
+      "sounds_alike": false,
+      "number_values_differ": false,
+      "script": "stage who would light the world's fair",
+      "heard": "stage who would like the world's fair"
+    }
+  ],
+  "endpoint": {
+    "sample_rate": 48000,
+    "channels": 2,
+    "frames": 4719360,
+    "duration_s": 98.32,
+    "frame_ms": 10,
+    "frame_stride": 1,
+    "last_10ms_rms_db": -31.28,
+    "max_last_100ms_rms_db": -27.71,
+    "last_frame_samples": [
+      -0.004456,
+      -0.004456
+    ],
+    "last_frame_dbfs": -47.02,
+    "last_200ms_10ms_db": [
+      -22.11,
+      -22.43,
+      -23.54,
+      -23.7,
+      -24.06,
+      -24.78,
+      -25.85,
+      -25.68,
+      -25.25,
+      -31.09,
+      -28.46,
+      -30.1,
+      -28.4,
+      -27.91,
+      -32.83,
+      -43.88,
+      -27.71,
+      -35.86,
+      -30.18,
+      -31.28
+    ],
+    "trailing_below_minus45_s": 0.0,
+    "path": "/Users/benjaminoats/YouTube/History Of Science/02_Video-Projects/128_Edison-Tesla-Westinghouse-Why-Do-We-Use-AC-Instead-Of-DC/02_Voiceover/parts/hos128_long_natural_v01/ch03.wav",
+    "format": "wav",
+    "completeness": {
+      "complete": true,
+      "format": "wav",
+      "reasons": [],
+      "details": {
+        "valid_riff": true,
+        "file_bytes": 18877518,
+        "declared_riff_bytes": 18877518,
+        "declared_data_bytes": 18877440,
+        "actual_data_bytes": 18877440,
+        "block_align": 4,
+        "nframes": 4719360,
+        "byte_count_exact": true
+      }
+    },
+    "last_word": {
+      "word": "fair?",
+      "start_s": 97.94,
+      "end_s": 98.24,
+      "duration_s": 0.3
+    },
+    "gate": {
+      "verdict": "PASS",
+      "fails": [],
+      "warns": [],
+      "review_flag": false,
+      "checks": {
+        "file_complete": true,
+        "last_word_ok": true,
+        "no_high_level_chop": true
+      },
+      "thresholds": {
+        "review_db": -25.0,
+        "chop_fail_db": -18.0,
+        "min_word_duration_s": 0.06,
+        "retired_raw_decay_gate": "150 ms below -45 dB retired per J5705 Chief disposition"
+      },
+      "delivery_rule": {
+        "curve": "qsin",
+        "min_ms": 30,
+        "max_ms": 50,
+        "window_ms": 50,
+        "target_tail_dbfs": -50.0,
+        "requires_verified_complete_tail": true,
+        "source": "J2286 / J5705 Chief disposition"
+      }
+    }
+  },
+  "verdict": "FAIL"
+}
