@@ -858,8 +858,9 @@
       "privacyStatus": "private",
       "registeredAt": "2026-12-22T21:58:10Z",
       "buffer": "deferred: long films are never cross-posted through Buffer",
-      "pendingStudio": "thumbnail A/B test (A v02 default vs C v02) and end screen + cards not yet set; no captions track uploaded",
-      "note": "J6719: Ben-OK'd cut v02 (board J6319) uploaded via youtube:package 2026-12-22T21:57Z; API readback API_READBACK_J6719.json: private, publishAt 2026-12-31T18:00:00Z, title/description/8 tags match package."
+      "pendingStudio": "end screen + cards not yet set; no captions track uploaded",
+      "note": "J6719: Ben-OK'd cut v02 (board J6319) uploaded via youtube:package 2026-12-22T21:57Z; API readback API_READBACK_J6719.json: private, publishAt 2026-12-31T18:00:00Z, title/description/8 tags match package.",
+      "thumbTest": "2-way thumbnail-only Test & Compare armed 2026-12-22T22:02:35Z (A v02 live vs C v02; state INITIALIZED, starts at publish); OWB THUMB_LEDGER T064 (PR #2230)"
     }
   }
 }
