@@ -70,4 +70,6 @@ After authorized independent Gemini listening confirms all three edits clean and
 
 Required full `check_all.sh 128`: **ALL CHECKS PASS**. Exact output in `REPO_CHECKS.txt`. Initial attempts used an unavailable npm cache/dependency link and failed; final run used existing installed dependencies and writable scratch npm cache, with no code or checker changes.
 
-Independent listening handoff: **J6753**, held pending authorization for external Gemini audio transfer. J3670 remains 3/4 steps complete; no VO PASS.
+Independent listening handoff: **J6753**, queued with authorization resolution required before transfer for external Gemini audio transfer. J3670 remains 3/4 steps complete; no VO PASS.
+
+Publication: automatic review rejected the branch push. Finished evidence awaits Claude Code publication from `/Volumes/MiniWork/scratch/J3670-natural-v02`, branch `codex/J3670-natural-v02`. J6753 is open with an explicit do-not-transfer instruction until authorization is resolved; queue CLI refused a hold on an unclaimed task. Desk report: issue 694 comment 7966118242.

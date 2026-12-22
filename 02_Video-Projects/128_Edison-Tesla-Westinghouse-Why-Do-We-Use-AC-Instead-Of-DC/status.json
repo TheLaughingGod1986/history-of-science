@@ -29,7 +29,7 @@
     "vo": {
       "state": "blocked",
       "due": "2026-12-02",
-      "waiting": "J6753 independent Gemini listening of the three v02 edits, held: automatic approval review rejected private-audio transfer; explicit authorization required before retry.",
+      "waiting": "J6753: resolve private-audio transfer authorization, then independent Gemini listening of three edits. Finished evidence also awaits Claude Code publication after automatic-review push rejection.",
       "owner": "codex",
       "underway": false,
       "note": "J3670 v02 built 22 Dec: 634.734 s, P1/P5 8 ms crossfades, P6 106.250 s + 50 ms fade; v01 preserved, P2-P4 byte-identical. All six required checks ran: P1/P5/P6 PASS; P2-P4 only five J6675-resolved ASR flags, no new failure. No new recording or spend. Not VO PASS yet.",
