@@ -63,8 +63,8 @@
       "state": "todo",
       "due": "2027-01-05",
       "owner": "Chief",
-      "since": "2026-12-17",
-      "waiting": "v04 picture plan PASS for planning (J6243 Chief readiness ruling, PR #1193 merged dd0ef898; generation_authorized=false, cap=0 cr). Blocked before any picture spend on: (1) non-gemini Chief long-VO ruling on J6247 / PR #1197 (post-J6246 PR #1194), (2) live Flow UI pricing confirmation & ai_spend reconciliation, and (3) separate Chief build commission."
+      "since": "2026-12-22T01:05",
+      "waiting": "Long VO PASS in force (PR #1197, 22 Dec) and live Flow UI prices verified (J6232, 22 Dec: balance 9,980 cr resetting 12 Jan 19:14; 132 stills 0 cr; Veo 3.1 - Lite [Lower Priority] ABSENT; Veo 3.1 - Lite 5 cr flat; Omni 1.2 Flash 720p 3 cr/s; cheapest rule-compliant Lite-first = 660 cr, +4 Explorer Omni = 709 cr, v04 33-Omni crossfade-safe = 1,062 cr, v04 as-is = 1,131 cr; generation_authorized=false, cap=0 cr). Parked for Chief build scope & pilot commission (P1:01, P1:04a.1, P2:04.1, S01:R1, S02:R1)."
     },
     "edit": {
       "state": "todo",
@@ -102,5 +102,5 @@
     }
   },
   "claims": [],
-  "next": "Picture plan v04 PASS for planning (J6243 Chief readiness ruling; PR #1193 merged, cap 0 cr, generation_authorized=false). Blocked before picture commission on non-gemini Chief long-VO ruling (J6247 / PR #1197) + live Flow UI price check & ai_spend reconciliation. Long thumbnails PASSed (B v01 launch, A v02 test B, C v03 SAVED BY / MOULD test C per J6257/J6362); Shorts covers & final-cut badge check wait on edit. Air Thu 21 Jan 2027."
+  "next": "Long VO PASS (PR #1197) + Shorts VO PASS (J6033) + live Flow pricing complete (J6232, 22 Dec: 660 cr Lite-first / 709 cr +Explorer Omni / 1,062 cr v04-Omni-tightened / 1,131 cr v04-as-is vs 9,980 cr live balance resetting 12 Jan; 132 stills 0 cr; Lower Priority absent). Parked for Chief build-scope & pilot commission (P1:01, P1:04a.1, P2:04.1, S01:R1, S02:R1). Long thumbnails PASSed; air Thu 21 Jan 2027."
 }
