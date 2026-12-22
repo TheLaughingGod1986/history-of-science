@@ -1,0 +1,330 @@
+{
+  "schema": 1,
+  "job": "J6632",
+  "source_job": "J6619",
+  "append_only_supplement": true,
+  "original_records_preserved": true,
+  "stills": [
+    {
+      "kind": "append_reported_still_outcome",
+      "row_id": "P1:01",
+      "source_job": "J6619",
+      "source_report_sha256": "6f926e6f4d7aa13c867cbd6ccb6c8b4efbb29336194a1c21c757daed907ba283",
+      "original_receipt_sha256": "4a1f5371c381e0c9f322a01dcbffcfcb05bcb759863f12811d5dd3b0857fbfdc",
+      "still_sha256": "fdf34c07b596112f46798ebaf9164839d7b0858b2c44ec18c8c893ebce32a718",
+      "still_name": "STILL_P1_01_16x9_t01.png",
+      "dimensions": [
+        1376,
+        768
+      ],
+      "board": "07_Edit-Project/parts/part-01_plates_v04.json",
+      "board_sha256": "990f3d3b14882e1031e4adb748c2e7cfcd65304d19cb987f3cf24dad4c20c1ad",
+      "row_sha256": "9aafcb6defca09e913e3d362a4e4200a740168e66103b7c1467a0a8acf046800",
+      "prompt_sha256": "dad6b508d65013d9b5c4714676354af1378c40bd29bd03531a2d772803bca805",
+      "references": [
+        {
+          "path": "00_Brand/Channel-Setup/style/long/001_how_did_we_discover_germs.jpg",
+          "role": "house_style_reference_16x9",
+          "sha256": "4dab1c5420aea0b73db7b4c4c1ba4d363498ec0920b3182b02f6ea3db8734ddc"
+        }
+      ],
+      "reported_visual_outcome": "FAIL_RESISTOR_COLOUR_BANDS",
+      "reason": "Brown-yellow-green-red bands; neither locked 1 megohm nor 10 kilohm.",
+      "attribution": "Gemini original worker report, preserved; Codex verified bytes and transcribed outcome only",
+      "aspect_exact": false,
+      "aspect_note": "1376:768 or 768:1376 is near target; no crop/stretch authorized",
+      "production_keep": false
+    },
+    {
+      "kind": "append_reported_still_outcome",
+      "row_id": "P1:04a.1",
+      "source_job": "J6619",
+      "source_report_sha256": "6f926e6f4d7aa13c867cbd6ccb6c8b4efbb29336194a1c21c757daed907ba283",
+      "original_receipt_sha256": "6db990c74fcdfe9702b4c3ddff954ee0a44df61ddd67a8f2783af68eee788576",
+      "still_sha256": "d70d685c61b1810f5933349a464dbafc658c8eeec5fcc81c67dc30230a9c2051",
+      "still_name": "STILL_P1_04a_1_16x9_t01.png",
+      "dimensions": [
+        1376,
+        768
+      ],
+      "board": "07_Edit-Project/parts/part-01_plates_v04.json",
+      "board_sha256": "990f3d3b14882e1031e4adb748c2e7cfcd65304d19cb987f3cf24dad4c20c1ad",
+      "row_sha256": "a356a4c7e9aaffad1b215274358c155d8ea24f3388eacc165e92761d87fdba00",
+      "prompt_sha256": "4a6eabe46fe23d8580a46e679a4ade2879403ce8477aef9562501934da1df7f1",
+      "references": [
+        {
+          "path": "00_Brand/Channel-Setup/style/long/001_how_did_we_discover_germs.jpg",
+          "role": "house_style_reference_16x9",
+          "sha256": "4dab1c5420aea0b73db7b4c4c1ba4d363498ec0920b3182b02f6ea3db8734ddc"
+        }
+      ],
+      "reported_visual_outcome": "PASS_FOR_DIAGNOSTIC_ANIMATION",
+      "reason": "Worker reported clean period bench, subject and anatomy; not independent motion QA.",
+      "attribution": "Gemini original worker report, preserved; Codex verified bytes and transcribed outcome only",
+      "aspect_exact": false,
+      "aspect_note": "1376:768 or 768:1376 is near target; no crop/stretch authorized",
+      "production_keep": false
+    },
+    {
+      "kind": "append_reported_still_outcome",
+      "row_id": "P2:04.1",
+      "source_job": "J6619",
+      "source_report_sha256": "6f926e6f4d7aa13c867cbd6ccb6c8b4efbb29336194a1c21c757daed907ba283",
+      "original_receipt_sha256": "f4c6db986cdc1dc981ac313f5851f8c8c4a708c366c3a51c6ca6c763492d2177",
+      "still_sha256": "6b75e02ea2347fdbbe0c0c74b6707ee5b629978d5a87bec5406a050176acc0f4",
+      "still_name": "STILL_P2_04_1_16x9_t01.png",
+      "dimensions": [
+        1376,
+        768
+      ],
+      "board": "07_Edit-Project/parts/part-02_plates_v04.json",
+      "board_sha256": "e3acddf25628e66dc3898595de11a2fb9d317309ad6827ac99bda742355a4d0f",
+      "row_sha256": "d7c379523d4f75e0a8c283b5b23848a6261069e1e5123803b883a268299ecbcb",
+      "prompt_sha256": "10a8b682dcd13148636f36bddc185ac013d924e9938f125f3cd76ba8fb65972a",
+      "references": [
+        {
+          "path": "00_Brand/Channel-Setup/style/long/001_how_did_we_discover_germs.jpg",
+          "role": "house_style_reference_16x9",
+          "sha256": "4dab1c5420aea0b73db7b4c4c1ba4d363498ec0920b3182b02f6ea3db8734ddc"
+        },
+        {
+          "path": "01_Character/05_Generation-References/hos-explorer-reference-v01.jpg",
+          "role": "explorer_character_lock",
+          "sha256": "24659dc1d761e9371de9411ca8b56cd5ad3e2587674a8cbdf66a3b84e451476d"
+        }
+      ],
+      "reported_visual_outcome": "PASS_FOR_DIAGNOSTIC_ANIMATION",
+      "reason": "Worker reported Explorer reference match and rubber action; not independent motion QA.",
+      "attribution": "Gemini original worker report, preserved; Codex verified bytes and transcribed outcome only",
+      "aspect_exact": false,
+      "aspect_note": "1376:768 or 768:1376 is near target; no crop/stretch authorized",
+      "production_keep": false
+    },
+    {
+      "kind": "append_reported_still_outcome",
+      "row_id": "S01:R1",
+      "source_job": "J6619",
+      "source_report_sha256": "6f926e6f4d7aa13c867cbd6ccb6c8b4efbb29336194a1c21c757daed907ba283",
+      "original_receipt_sha256": "f32676b8ccaa976cc7303c96212563ec556258b9b09a4ef522f96280c8e4f3cd",
+      "still_sha256": "2aceea937e836179fc7a6bd55a7e3a713873e68cdef281067f7238d838902d00",
+      "still_name": "STILL_S01_R1_9x16_t01.png",
+      "dimensions": [
+        768,
+        1376
+      ],
+      "board": "10_Shorts/S01_plates_v04.json",
+      "board_sha256": "dd8017fe50c7e10d95bf641cb0fbb0ada8e2083579e049bca9fe89ae6485dfd7",
+      "row_sha256": "99c66895aaa16b02892b66618142f205f3ab049650db2dc1ab2ca8659c154c39",
+      "prompt_sha256": "21aabbab35f00b059ca6b1defe225b87981587daf74bdb4f928023f61d3be44b",
+      "references": [
+        {
+          "path": "00_Brand/Channel-Setup/style/shorts/hos_004_s01_how_small_cover_live_v06.jpg",
+          "role": "house_style_reference_9x16",
+          "sha256": "4073a3b3c00ce8fbc75a823ee6a0f10b379c370118f67533601dbc38d6868e26"
+        }
+      ],
+      "reported_visual_outcome": "FAIL_RESISTOR_COLOUR_BANDS",
+      "reason": "Red-orange-yellow bands, texture drift and garbled markings; no animation allowed.",
+      "attribution": "Gemini original worker report, preserved; Codex verified bytes and transcribed outcome only",
+      "aspect_exact": false,
+      "aspect_note": "1376:768 or 768:1376 is near target; no crop/stretch authorized",
+      "production_keep": false
+    },
+    {
+      "kind": "append_reported_still_outcome",
+      "row_id": "S02:R1",
+      "source_job": "J6619",
+      "source_report_sha256": "6f926e6f4d7aa13c867cbd6ccb6c8b4efbb29336194a1c21c757daed907ba283",
+      "original_receipt_sha256": "924cd8d3ce212af56a8fb9c4ec0eceef2cb34ea1f26b00bdc9a17f1268c5880b",
+      "still_sha256": "69d2c651e86ede647f79451331df9ea36c27c9efcb58c17ddcf04a49b4782e88",
+      "still_name": "STILL_S02_R1_9x16_t01.png",
+      "dimensions": [
+        768,
+        1376
+      ],
+      "board": "10_Shorts/S02_plates_v04.json",
+      "board_sha256": "92b00359a1b46c1a1c283b9d62cf5c94e584b4d549cb64cd2c66a0652ec37762",
+      "row_sha256": "ad88813c33336079cf0faaae4746ce3c8cce90e813b222484bcfe4974fbf7c5a",
+      "prompt_sha256": "c3d2c1525fbbef332e2e0dc893ffce95a84696f920bc3956f732ca6481528280",
+      "references": [
+        {
+          "path": "00_Brand/Channel-Setup/style/shorts/hos_004_s01_how_small_cover_live_v06.jpg",
+          "role": "house_style_reference_9x16",
+          "sha256": "4073a3b3c00ce8fbc75a823ee6a0f10b379c370118f67533601dbc38d6868e26"
+        }
+      ],
+      "reported_visual_outcome": "PASS_FOR_DIAGNOSTIC_ANIMATION",
+      "reason": "Worker reported clean paper-peel control; not independent motion QA.",
+      "attribution": "Gemini original worker report, preserved; Codex verified bytes and transcribed outcome only",
+      "aspect_exact": false,
+      "aspect_note": "1376:768 or 768:1376 is near target; no crop/stretch authorized",
+      "production_keep": false
+    }
+  ],
+  "video": {
+    "kind": "existing_video_recovery",
+    "job": "J6632",
+    "source_job": "J6619",
+    "row_id": "P1:04a.1",
+    "attempt": 1,
+    "charge_id": "HOS:137:J6619:P1:04a.1:t01",
+    "reservation_id": "HOS137_PILOT_J6619",
+    "submission_at": "2026-12-22T05:12:05+00:00",
+    "project_id": "2632e682-3b98-428f-b65a-f1f3f681ab0b",
+    "chat_title": "Wilson Greatbatch 1956 Workbench",
+    "observed_chat_url": null,
+    "prompt_sha256": "4a6eabe46fe23d8580a46e679a4ade2879403ce8477aef9562501934da1df7f1",
+    "start_still_sha256": "d70d685c61b1810f5933349a464dbafc658c8eeec5fcc81c67dc30230a9c2051",
+    "intent_sha256": "21c87eb96d41108c60d64b4c85bbdbe7d744a5e22e2938f413a5a20395b12bc7",
+    "outcome": "UNAVAILABLE_PROVIDER_DELETED_MEDIA_CARD",
+    "observed_message": "Video has been deleted",
+    "observed_at": "2026-12-22T05:31:25+00:00",
+    "identity_limits": "Exact project and chat, matching full submitted prompt and source-image ingredient, linked by original intent timestamp. No downloadable provider video identity or video timestamp is exposed. Deleted-card cause/actor/time unknown. This is not proof of generation failure or refund.",
+    "downloaded": false,
+    "raw_sha256": null,
+    "silent_sha256": null,
+    "dimensions": null,
+    "duration": null,
+    "streams": null,
+    "decode_result": "NOT_RUN_NO_MEDIA",
+    "aspect_full_bleed": "NOT_VERIFIABLE_NO_MEDIA",
+    "production_keep": false,
+    "independent_motion_qa": "NOT_RUN",
+    "new_create_clicks": 0,
+    "new_credits": 0,
+    "cash": 0
+  },
+  "accounting": {
+    "kind": "accounting_observation",
+    "observed_at": "2026-12-22T05:31:25+00:00",
+    "verified_ultra": true,
+    "balance": 9980,
+    "charge": {
+      "reservation": "HOS137_PILOT_J6619",
+      "amount": 5,
+      "status": "CHARGED",
+      "posted": false
+    },
+    "reservation": {
+      "cap": 15,
+      "film": "HOS:137",
+      "active": true
+    },
+    "active_reservations": {
+      "OWB_QUADRANTIDS_J6433": {
+        "cap": 20,
+        "film": "OWB:quadrantids-2027-01-04",
+        "active": true
+      },
+      "OWB_QUADRANTIDS_J6480": {
+        "cap": 10,
+        "film": "OWB:quadrantids-2027-01-04",
+        "active": true
+      },
+      "HOS137_PILOT_J6619": {
+        "cap": 15,
+        "film": "HOS:137",
+        "active": true
+      }
+    },
+    "unposted": 5,
+    "remaining_reservations": 25,
+    "liability": 30,
+    "pending": false,
+    "shared_ledger_sha256": "6a01aa78cc10686730c318e28a6c1d688fca6b83f10db45cf4db5ecf9c5a9b0f",
+    "events_at_or_after_submission": [
+      {
+        "at": "2026-12-22T05:12:05+00:00",
+        "cap": 15,
+        "film": "HOS:137",
+        "id": "HOS137_PILOT_J6619",
+        "kind": "reserve"
+      },
+      {
+        "amount": 5,
+        "at": "2026-12-22T05:12:05+00:00",
+        "id": "HOS:137:J6619:P1:04a.1:t01",
+        "kind": "intent",
+        "reservation": "HOS137_PILOT_J6619"
+      },
+      {
+        "at": "2026-12-22T05:12:05+00:00",
+        "evidence": {
+          "at": "2026-12-22T05:12:05+00:00",
+          "ui": {
+            "account_sha256": "81a01c9d841483f444008cd69e98b26019e032ed75b5e33e17409a76c6525ce9",
+            "aspects": [
+              "16:9"
+            ],
+            "balances": [
+              9980
+            ],
+            "create_count": 1,
+            "durations": [
+              "8s"
+            ],
+            "entitlement_read_at": "2026-12-22T05:12:04+00:00",
+            "host": "flow.google.com",
+            "model_choices": [
+              "Omni 1.2 Flash",
+              "Veo 3.1 - Lite"
+            ],
+            "models": [
+              "Veo 3.1 - Lite"
+            ],
+            "outputs": [
+              "x1"
+            ],
+            "pill": "Veo 3.1 - Lite crop_16_9 8s x1",
+            "prices": [
+              "Generating will use 5 credits"
+            ],
+            "resolution_control": "native_lite_no_selector",
+            "ultra": true
+          }
+        },
+        "id": "HOS:137:J6619:P1:04a.1:t01",
+        "kind": "charged"
+      }
+    ],
+    "reconciliation": "NOT_SETTLED_NO_EXACT_DEBIT_PROOF",
+    "historical_plus_15": "UNEXPLAINED_UNCHANGED",
+    "mutation": "No reconcile_posted, refund, release or ledger rewrite; charge remains consumed."
+  },
+  "local_evidence_fingerprints": [
+    {
+      "name": "chat.png",
+      "sha256": "3a7bd8471cf8e65e036fe569710f300295f3647f81e11f6e8e523c31d2cc709b"
+    },
+    {
+      "name": "reloaded.png",
+      "sha256": "c8cfa4fbd81f187d01e128fa4f7da6e1fb8831dcf723ff7dc066a8e56c3e547a"
+    },
+    {
+      "name": "final.png",
+      "sha256": "c8cfa4fbd81f187d01e128fa4f7da6e1fb8831dcf723ff7dc066a8e56c3e547a"
+    },
+    {
+      "name": "dom_chat.json",
+      "sha256": "d37db4e1f1e8f241749507043466b5718db876b9e35e5369eb5dda07f6458361"
+    },
+    {
+      "name": "dom_reloaded.json",
+      "sha256": "b7241e8fd16d7c4cb800bc6a8330b86ba7ccca079a9083feda90c67f46321be6"
+    },
+    {
+      "name": "dom_final.json",
+      "sha256": "b7241e8fd16d7c4cb800bc6a8330b86ba7ccca079a9083feda90c67f46321be6"
+    },
+    {
+      "name": "account_final.json",
+      "sha256": "01f1d47fbb556122f270f7f7a89b8453f351306e501ad73aaf9e4ebfaac60a18"
+    },
+    {
+      "name": "report.md",
+      "sha256": "6f926e6f4d7aa13c867cbd6ccb6c8b4efbb29336194a1c21c757daed907ba283"
+    }
+  ],
+  "next_check_utc": "2026-12-22T08:00:00Z",
+  "required_evidence": "Exact asset availability/identity plus attributable provider debit or explicit charge-level settlement. Corrected harvest must select this chat/result rather than a gallery still. No Create retry."
+}
