@@ -1,0 +1,105 @@
+{
+ "job": "J6688",
+ "parent_job": "J3678",
+ "film": "HOS:136",
+ "stage": "vo",
+ "reviewer": "claudecode",
+ "reviewer_audio_input": false,
+ "reviewed": {
+  "producer_pr": 1237,
+  "producer_head": "a4df47c88a9710ef0111c515b9232ec40932236c",
+  "listen_pr": 1238,
+  "listen_head": "fec666bfe6e54f381406f5095d459e45462ee6df"
+ },
+ "locked_script_sha256": "85fb1286610264f5692a1e1dfe766fc0dfb90231016fd27f012dc079499047b2",
+ "verdict": "FIX/HOLD",
+ "grants_vo_pass": false,
+ "grants_spend": false,
+ "provenance": {
+  "j6686_session": "ae8341f5-2865-487f-bd95-e1969c4b6071",
+  "j6675_sessions": [
+   "0d48ce3d-c675-405a-8aba-4cba02381cf7",
+   "b86edd28-2bc3-4b8a-bb53-1fbaadbf47a6"
+  ],
+  "tool_output_identical_across_sessions": true,
+  "media_cache_names_match_hashes": true,
+  "probes": [
+   {
+    "clip": "sample_k.mp3",
+    "sha256": "d074def15e647b8941357c57fa259019be540ca598ede3a5b871b5072ebce4c7",
+    "route": "agy gemini-4-neon-high read_file AudioOptions",
+    "result": "order + high-tone count right; split long low tone; timing off <=0.25 s"
+   },
+   {
+    "clip": "sample_q.mp3",
+    "sha256": "fa8c55cb4e5176626d1ba85380b71fff8f0c78ddeeffa6e9631d2101218481c5",
+    "route": "agy gemini-4-neon-high read_file AudioOptions",
+    "result": "high tone, silence, low tone, white noise all named in order; boundaries off up to 0.6 s; one invented gap"
+   }
+  ],
+  "ruling": "acoustic input reaches gemini on agy mp3 read; J6675 text-only retraction was a mistaken self-report; timing below ~0.5 s and WAV reads not reliable"
+ },
+ "vo_check_fail_lines": {
+  "per_part": [
+   1,
+   1,
+   4,
+   2,
+   1
+  ],
+  "total": 9,
+  "checker_number_shortform_gap": 6,
+  "whisper_only_contradicted_by_scribe_and_listener": 3
+ },
+ "repairs": [
+  {
+   "id": "F1",
+   "part": 3,
+   "file": "ch02",
+   "chars": 44,
+   "text": "Would the microsecond squeeze actually work?",
+   "evidence": "measured: file ends mid-sound, last 10 ms -20.9 dB RMS; heard by J6686"
+  },
+  {
+   "id": "F2",
+   "part": 4,
+   "file": "ch03",
+   "chars": 125,
+   "text": "Bainbridge was furious — he knew Bethe's math had settled the sky question, and worried Fermi's joke was spooking the guards.",
+   "evidence": "heard by J6686; whisper 'betters'"
+  },
+  {
+   "id": "F3",
+   "part": 4,
+   "file": "ch03",
+   "chars": 58,
+   "text": "Nothing at all — just silent, radiant heat on your cheeks.",
+   "evidence": "heard by J6686; Scribe 'silence' at master 445.54 s"
+  },
+  {
+   "id": "F4",
+   "part": 5,
+   "file": "ch04",
+   "chars": 56,
+   "text": "The equations of Bethe, Konopinski, and Teller had held.",
+   "evidence": "heard by J6686 only"
+  }
+ ],
+ "repair_chars_nominal": 283,
+ "max_takes_per_sentence_proposed": 3,
+ "worst_case_chars": 849,
+ "tail_measurements_last10ms_db": {
+  "ch00": -30.9,
+  "ch01": -88.0,
+  "ch02": -20.9,
+  "ch03": -59.9,
+  "ch04": -88.8
+ },
+ "next": [
+  "Chief: authorise 4 pickups (283 chars)",
+  "separate vo_check short-form number PR + tests",
+  "record + versioned splice v02 + rerun 5 vo_checks",
+  "independent mp3-clip listen of repairs + joins 1/3/4",
+  "non-producer Chief VO decision incl. whisper-only flags 1/7/8"
+ ]
+}
