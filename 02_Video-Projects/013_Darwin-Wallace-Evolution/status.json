@@ -3,7 +3,7 @@
   "title": "Evolution: The Letter That Forced Darwin to Publish",
   "air": "2026-12-31",
   "ready_by": "2026-12-13",
-  "summary": "Slotted Thu 31 Dec 2026 18:00 London (early Ben watch target Tue 22 Dec; hard cutoff Mon 28 Dec). Script v02, facts, long VO hos_013_vo_v03a (512.48 s), Shorts scripts and Shorts VO locked. Picture done: 66/66 plates Chief KEEP (row 3 extended to 0.00-5.68 s in J6303). Cut v02 on NAS (J6318, sha 64eaed39), independently reviewed KEEP in J6319; exact v02 checksum-staged for Ben in J6604 (target 22 Dec; cutoff 28 Dec; publication held until OK). Long thumbnails A v02 and C v02 independently KEEP and Chief PASS (J6390): A is the launch thumbnail, C is thumbnail-only test B.",
+  "summary": "Ben approved exact cut v02 on 22 Dec at 17:40:52.829Z (J6319). Existing upload bJkyjRru668 is processed, Private and scheduled for 31 Dec 18:00 UTC. J6769 reload confirms package description/tags, not Made for Kids and AI Yes. Studio finishing remains; no final release PASS.",
   "stages": {
     "topic": {
       "state": "done",
@@ -65,13 +65,13 @@
       "note": "J6288 (17 Dec 2026): all 66 plates have a Chief KEEP; one manifest (row, file, sha256 re-hashed from NAS, plan v03f in/out) at jobs/reviews/J6288/KEEP_MANIFEST.json. 48 pass-1 KEEP; rows 56,57,59,60,62,66 pass 1 (Chief claude J3178, 5 Dec); rows 3,24,28,47,54 take 2 (Chief claude J3756, 6 Dec, HOS PR #936; recorded now in jobs/reviews/J3747/RETAKE1_RECEIPT.json); row 49 take 3 0.00-5.36 s (J4513); row 63 take 8 0.00-5.16 s (Chief codex J5202 KEEP.json); rows 10 t3, 58 t2, 61 t2, 65 t2 (Chief gemini J6285, HOS PR #1206); row 64 Route A plate 05bc1012fa83 0.00-5.82 s (J6286 build, Chief gemini KEEP J6287, HOS PR #1208). Rows 5, 6, 36, 59 are KEEP but not used in plan v03f. Flag for the cut: plan v03f runs row 3 to 5.68 s and row 28 to 4.64 s, past the J3756-reviewed 4.00 s / 4.54 s. £0, 0 credits, no media changed."
     },
     "edit": {
-      "state": "doing",
+      "state": "done",
       "due": "2026-12-20",
       "owner": "codex",
       "since": "2026-12-22",
       "underway": false,
-      "waiting": "Ben watch of exact accepted v02: target 22 Dec, cutoff 28 Dec; no publication before OK",
-      "note": "J6318 (18 Dec): cut v02 rendered beside v01 on NAS (08_Master-Cut/cut_v02/hos_013_cut_v02.mp4, sha256 64eaed393789) applying J6303 items 2, 3, 4, 8, 9: P3:07a grade lift clears polish_gate (mean 38.64, p95 111.0); P6:06b Route A adds Wikimedia Commons credit 495.54-496.54 s; row 3 KEEP extended 0.00-5.68 s; labels shortened to 20 YEARS TO HIMSELF + 230 PAGES, SEALED across CGs and plates; home paths sanitized ($HOME / Path.home()). Gates: music_gate PASS, sfx_level PASS, 0 unwaived polish/picture_qa FAILs (only the 3 J6303 item-5 waivers remain), HOS 013 package-lint/review:script/gate:episode PASS. £0, 0 credits. Parked for independent review (non-producer). J6319 independent KEEP accepted by Chief; J6604 checksum-verified exact master in watch storage. Score fit and faint globe map-ink note retained for Ben."
+      "waiting": "",
+      "note": "J6318 (18 Dec): cut v02 rendered beside v01 on NAS (08_Master-Cut/cut_v02/hos_013_cut_v02.mp4, sha256 64eaed393789) applying J6303 items 2, 3, 4, 8, 9: P3:07a grade lift clears polish_gate (mean 38.64, p95 111.0); P6:06b Route A adds Wikimedia Commons credit 495.54-496.54 s; row 3 KEEP extended 0.00-5.68 s; labels shortened to 20 YEARS TO HIMSELF + 230 PAGES, SEALED across CGs and plates; home paths sanitized ($HOME / Path.home()). Gates: music_gate PASS, sfx_level PASS, 0 unwaived polish/picture_qa FAILs (only the 3 J6303 item-5 waivers remain), HOS 013 package-lint/review:script/gate:episode PASS. £0, 0 credits. Parked for independent review (non-producer). J6319 independent KEEP accepted by Chief; J6604 checksum-verified exact master in watch storage. Score fit and faint globe map-ink note retained for Ben. Ben approved exact cut v02 through J6319 at 2026-12-22T17:40:52.829Z; approval is complete."
     },
     "thumbnails": {
       "state": "done",
@@ -90,19 +90,23 @@
       "note": "J6390 (19 Dec 2026, codex, independent of maker claudecode): A v02 and C v02 KEEP; HOOK/BAND/PHONE/facts PASS, C closed and locked with no year, nine NAS master/sheet hashes verified. HOS PR #1218 safely merged at 01fbfcb254e0f17cbae1b702f6bc1b50a8e74019. J6308 test plan: A launch/default, C as thumbnail-only test B; finch B dropped. See jobs/reviews/J6390/REVIEW.md. No upload or Studio change; final package still requires Ben watch and release gates."
     },
     "ben_ok": {
-      "state": "doing",
+      "state": "done",
       "due": "2026-12-22",
-      "waiting": "Watch exact cut v02 by 28 Dec; target 22 Dec. Check synth-score fit and faint globe map mark at 4:30.",
+      "waiting": "",
       "owner": "Ben",
       "since": "2026-12-22",
-      "underway": false
+      "underway": false,
+      "note": " Ben approved exact cut v02 through J6319 at 2026-12-22T17:40:52.829Z; approval is complete."
     },
     "scheduled": {
-      "state": "todo",
+      "state": "doing",
       "due": "2026-12-29",
-      "waiting": "After Ben watch OK (target Thu 31 Dec 2026 18:00 London)"
+      "waiting": "Finish Studio end screen, cards, playlist, captions and final checklist; no release PASS yet.",
+      "owner": "codex",
+      "note": "J6719 upload bJkyjRru668; J6769 22:35Z hard reload confirms processed, Private + 31 Dec 18:00 UTC, AI Yes, not Made for Kids, exact description and tag strings. POST_UPLOAD_RECORD_v01.json preserves immutable upload receipt."
     }
   },
   "claims": [],
-  "next": ""
+  "next": "",
+  "youtubeId": "bJkyjRru668"
 }

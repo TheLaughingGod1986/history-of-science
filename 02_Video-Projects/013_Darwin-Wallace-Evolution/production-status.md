@@ -333,3 +333,9 @@ Exact description comparison with approved DECISION.md: MATCH; all other descrip
 ```
 
 Existing lint warning: captionsFile is absent (captions from the script). The first dry run resolved the package but exited 1 for a missing generated Prisma module in this fresh worktree; linking the existing local generated dependency gave exit 0. Independent Gemini comparison returned MATCH for the exact opener, chapter 1:15, remaining description blocks and manifest diff (agy, gemini-4-neon-high; text supplied directly, no filesystem or CI review claimed). Full local output: /private/tmp/J6732-gemini-review.txt. Chief merge remains required before J6719 uploads.
+
+## J6769 fresh readback — 22 December 2026
+
+Ben approval of exact v02 is complete (J6319, 17:40:52.829Z). Existing upload `bJkyjRru668` hard-reloaded at 22:35:47Z: processed, Private, scheduled 31 December 18:00 UK/UTC; not Made for Kids; AI disclosure Yes in Studio; description matches v03 and all eight exact tag strings match v02 (Studio sorts them). Two-arm thumbnail-only experiment 1 is INITIALIZED/NOT_PUBLIC, armed rather than running. No Studio writes or test changes. `channel:audit`: 87 videos, 0 errors. `lint:package --film 013`: PASS, existing captions warning.
+
+Studio stopped responding during playlist inspection; raw CDP evaluation and bounded recovery also timed out. Helpers stopped without Save. End screen, cards, playlist, script captions, pinned question and final screenshots remain unverified/unfinished; no release PASS. Post-upload identity and state live in `11_Upload-Package/POST_UPLOAD_RECORD_v01.json`, preserving the historical upload manifest and receipts. Detailed sanitized readback is beside it.
