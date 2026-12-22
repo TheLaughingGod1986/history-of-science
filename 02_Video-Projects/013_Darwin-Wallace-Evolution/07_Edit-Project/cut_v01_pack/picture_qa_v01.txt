@@ -1,0 +1,10 @@
+FAIL   0:26 row P1:05b_museum_plaques P01_05b_museum_plaques_t1.mp4: split panel: vertical seam at 0.653
+FAIL   3:42 row P3:07a_darwin_afraid_window P03_07a_darwin_afraid_window_t1.mp4: near-black: mean 26.38, p95 88.0
+FAIL   4:04 row P3:09b_emma_letter_cupboard P03_09b_emma_letter_cupboard_t1.mp4: split panel: vertical seam at 0.416
+FAIL   8:26 row P6:08a_reuse_study_beaks_callback P01_01_study_beaks_t1.mp4: reuse: same stretch as 0:02 (give it a new stretch, or a new render)
+WARN   0:31 row P1:06_padlock_shut P01_06_padlock_shut_t1.mp4: low detail: edge density 0.019 < film p5 0.0285
+WARN   4:30 row P3:13b_brass_globe_turn P03_13b_brass_globe_turn_t1.mp4: low detail: edge density 0.0237 < film p5 0.0285
+WARN   5:58 row P4:11_down_house_grief P04_11_down_house_grief_t1.mp4: low detail: edge density 0.0284 < film p5 0.0285
+WARN   7:24 row P5:10_darwin_worried_shelf_beat1 P05_10_darwin_worried_shelf_t2.mp4: low detail: edge density 0.0236 < film p5 0.0285
+WARN   8:08 row P6:06a_origin_fifth_edition P06_06a_origin_fifth_edition_t8.mp4: low detail: edge density 0.0171 < film p5 0.0285
+picture QA FAIL: 4 of 104 cuts fail, 5 to look at -> pqa_fix/PICTURE_QA.md, pqa_fix/picture_qa_review.jpg
