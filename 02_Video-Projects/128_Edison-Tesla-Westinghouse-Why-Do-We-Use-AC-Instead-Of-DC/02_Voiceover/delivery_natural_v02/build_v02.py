@@ -1,7 +1,7 @@
 from pathlib import Path
 import json,hashlib,subprocess,shutil,wave,re
 W=Path('/Volumes/MiniWork/scratch/J3670-natural-v02')
-R=Path('/Users/benjaminoats/YouTube/History Of Science')
+R=Path(__file__).resolve().parents[4]  # HOS checkout root (repo-relative; J6677)
 P=next((W/'02_Video-Projects').glob('128*')); V=P/'02_Voiceover'; S=R/P.relative_to(W)/'02_Voiceover'
 H=lambda p:hashlib.sha256(p.read_bytes()).hexdigest()
 master=P/'01_Script/edison_tesla_ac_dc_script_master_v03.md'
