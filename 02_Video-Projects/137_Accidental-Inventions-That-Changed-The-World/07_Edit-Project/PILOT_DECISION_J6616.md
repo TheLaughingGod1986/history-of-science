@@ -51,3 +51,5 @@ The independent review returns KEEP/FIX per row, exact usable intervals and any 
 ## Validation and limits
 
 Pricing verifier: PASS against all seven unchanged raw boards. Status-board check: 37 status files and BOARD.json in order. Commission audit: five unique pinned rows, 5 x 5 = 25 credits, three existing reference hashes match, unchanged raw/script/VO evidence. Aggregate check_all retains the unrelated film 011 schedule.past failure; no aggregate PASS or waiver. No generation, credit spend, YouTube change, film-stage PASS or Ben action in this decision.
+
+Queue handoff: J6619 owns guarded pilot execution after J6616; J6620 owns independent motion review after J6619. Do not queue a duplicate review.

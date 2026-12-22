@@ -172,5 +172,6 @@
     "Append all attempts and observed debits to shared accounting and ai_spend; disputed/pending charges remain consumed until guarded settlement. Unexplained historical +15 stays unexplained."
   ],
   "handoff": "Independent non-maker QA with demonstrated moving_video_input; Chief reviews exact evidence before any wider commission. No automatic production KEEP or full-film route.",
-  "worker_job": "J6619"
+  "worker_job": "J6619",
+  "independent_review_job": "J6620"
 }
