@@ -1,0 +1,40 @@
+{
+  "job": "J6206",
+  "checked_at": "2026-12-16T22:54:17.132322+00:00",
+  "raw_media_ids_checked_against": 61,
+  "files": {
+    "LOCKED_CHECK.json": {
+      "bytes": 1435,
+      "emails_found": 0,
+      "secret_or_token_patterns_found": 0,
+      "private_ips_found": 0,
+      "raw_media_ids_found": 0,
+      "clean": true
+    },
+    "OBSERVATION.json": {
+      "bytes": 53511,
+      "emails_found": 0,
+      "secret_or_token_patterns_found": 0,
+      "private_ips_found": 0,
+      "raw_media_ids_found": 0,
+      "clean": true
+    },
+    "FIXTURES.json": {
+      "bytes": 5021,
+      "emails_found": 0,
+      "secret_or_token_patterns_found": 0,
+      "private_ips_found": 0,
+      "raw_media_ids_found": 0,
+      "clean": true
+    },
+    "REPORT.md": {
+      "bytes": 10137,
+      "emails_found": 0,
+      "secret_or_token_patterns_found": 0,
+      "private_ips_found": 0,
+      "raw_media_ids_found": 0,
+      "clean": true
+    }
+  },
+  "passed": true
+}

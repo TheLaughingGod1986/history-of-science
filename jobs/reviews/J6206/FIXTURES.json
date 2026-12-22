@@ -1,0 +1,43 @@
+{
+  "job": "J6206",
+  "purpose": "Sanitized structural DOM fixtures derived from live read-only Flow observation of project 50cd9bba-f890-4aaa-b37d-b7129beda0d3 for J6207 offline actual-JavaScript regression tests. All media IDs, URLs, account identifiers, and prompt labels are synthetic placeholders.",
+  "observed_idle_dom_hierarchy": {
+    "scrollable_ancestor": "div.cdk-virtual-scrollable.page-container.no-header",
+    "viewport_wrapper": "cdk-virtual-scroll-viewport.tiles-container.cdk-virtual-scroll-orientation-vertical",
+    "content_wrapper": "div.cdk-virtual-scroll-content-wrapper",
+    "gallery_container": "div.virtual-scroll-container",
+    "row_types": [
+      "div.date-header.virtual-item-container",
+      "div.tile-row.virtual-item-container"
+    ],
+    "tile_hierarchy": "flow-grid-tile-container[role=group] > flow-tile-container > flow-image-tile > img.image.fluid-image[data-media-id]",
+    "filter_bar": "flow-media-filter-bar (button[aria-label='All media'][aria-pressed='true'], Images, Characters, Scenes, Uploads, Advanced filters)",
+    "live_region_idle": "div[aria-live='polite'] (empty)",
+    "observed_counts": {
+      "mounted_at_scrollTop_0": 33,
+      "discovered_over_full_virtual_scroll": 84,
+      "unmounted_at_scrollTop_0": 51,
+      "step0_overlap_at_bottom": 0,
+      "video_elements_in_project": 0,
+      "dom_total_count_attributes": 0,
+      "progressbars_idle": 0,
+      "aria_busy_idle": 0
+    }
+  },
+  "sanitized_html_fixtures": {
+    "observed_idle_virtualized_top_slice_html": "<div class=\"cdk-virtual-scrollable page-container no-header\" style=\"overflow-y:auto;height:940px\"><div class=\"mat-context-menu-trigger content-container no-header\" style=\"height:6925px\"><flow-media-filter-bar><button aria-label=\"All media\" aria-pressed=\"true\">dashboard</button><button aria-label=\"Images\" aria-pressed=\"false\">image</button><button aria-label=\"Scenes\" aria-pressed=\"false\">movie</button></flow-media-filter-bar><cdk-virtual-scroll-viewport class=\"cdk-virtual-scroll-viewport tiles-container cdk-virtual-scroll-orientation-vertical\" style=\"height:6849px\"><div class=\"cdk-virtual-scroll-content-wrapper\" style=\"transform: translateY(0px);\"><div class=\"virtual-scroll-container\" style=\"height:2589px\"><div class=\"date-header virtual-item-container\" style=\"height:40px;\"></div><div class=\"tile-row virtual-item-container\" style=\"height:250px;\"><flow-grid-tile-container role=\"group\" class=\"mat-context-menu-trigger\" aria-label=\"placeholder-tile-1\"><flow-tile-container><flow-image-tile><img class=\"image fluid-image\" data-media-id=\"fixture-id-001\" src=\"data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7\" style=\"aspect-ratio: 1.77778 / 1;\"></flow-image-tile></flow-tile-container></flow-grid-tile-container><flow-grid-tile-container role=\"group\" class=\"mat-context-menu-trigger\" aria-label=\"placeholder-tile-2\"><flow-tile-container><flow-image-tile><img class=\"image fluid-image\" data-media-id=\"fixture-id-002\" src=\"data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7\" style=\"aspect-ratio: 1.77778 / 1;\"></flow-image-tile></flow-tile-container></flow-grid-tile-container></div></div></div></cdk-virtual-scroll-viewport></div></div><div aria-live=\"polite\"></div>",
+    "observed_subset_filter_active_html": "<flow-media-filter-bar><button aria-label=\"All media\" aria-pressed=\"false\">dashboard</button><button aria-label=\"Images\" aria-pressed=\"true\">image</button></flow-media-filter-bar>",
+    "observed_transient_unloaded_img_tile_html": "<flow-grid-tile-container role=\"group\" class=\"mat-context-menu-trigger\" aria-label=\"placeholder-unloaded-img\"><flow-tile-container><flow-image-tile><img class=\"image fluid-image\" data-media-id=\"fixture-id-unloaded\" src=\"\" style=\"aspect-ratio: 1.77778 / 1;\"></flow-image-tile></flow-tile-container></flow-grid-tile-container>"
+  },
+  "synthetic_not_observed_test_scenarios_required_for_J6207": {
+    "note": "The following states were NOT OBSERVED in live production and MUST be tested via offline synthetic actual-JavaScript fixtures that fail closed (STOP active/incomplete/unknown, NEVER inactive).",
+    "scenarios": [
+      "virtualized_unmounted_in_flight_tile_below_viewport (scrollHeight > clientHeight, top mounted tiles all complete, no authoritative project-level completeness proof -> MUST STOP unknown, never inactive)",
+      "unrecognised_in_flight_custom_element_or_marker_outside_flow_grid_tile_container (no progressbar/aria-busy -> MUST NOT return inactive)",
+      "video_with_data_media_id_readyState_0_no_error (unloaded video -> MUST NOT count complete)",
+      "video_with_data_media_id_media_error_nonzero (error video -> MUST NOT count complete)",
+      "video_with_data_media_id_no_src_and_no_source_children (no-source video -> MUST NOT count complete)",
+      "subset_filter_active_all_media_not_pressed (partial gallery view -> MUST STOP unknown)"
+    ]
+  }
+}
