@@ -1,0 +1,95 @@
+{
+  "job": "J6319",
+  "reviewed_pr": 1214,
+  "reviewed_head": "73b168e9b6b881084acd0183c9d5f3003d27fae9",
+  "master": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/08_Master-Cut/cut_v02/hos_013_cut_v02.mp4",
+  "sha256": "64eaed393789f0b49eafd63ffef52e13f3d1da64d73605b0b6b07aa828d67201",
+  "bytes": 396688843,
+  "duration_s": 515.0,
+  "frames": 25750,
+  "fps": "50/1",
+  "full_decode_exit": 0,
+  "blackdetect": {
+    "settings": "d=0.1:pix_th=0.10",
+    "events": 0
+  },
+  "silencedetect": {
+    "settings": "n=-50dB:d=1.5",
+    "events": 0
+  },
+  "loudness_lufs": -14.3,
+  "lra_lu": 4.1,
+  "true_peak_dbfs": -1.1,
+  "decoded_pcm_sha256": "1e6c4516a2740fb939f596a1acf36f899c561e38c9aefed69fcc10b8ecbb483f",
+  "v01_v02_pcm_identical": true,
+  "stem_sha256": {
+    "vo": "1904cbf3457c9be041b8a838db412254e0278b1027283cf463ec0aa707f8e4e5",
+    "music": "86b984605b58397840dce6e2809e60adff8d2c6f434394fb965df4f4713a7f3b",
+    "sfx": "be5ebbaaf8fef772ebc30d5da9f2a26d38bbef907981cf7f2999204c2bc04135"
+  },
+  "stems_identical": true,
+  "timeline_and_windows_identical": true,
+  "picture_qa_raw_verdict": "FAIL",
+  "picture_qa_failed": [
+    {
+      "cut": 5,
+      "row": "P1:05b_museum_plaques",
+      "source": "P01_05b_museum_plaques_t1.mp4",
+      "title": "own 3D cartoon plate P1:05b_museum_plaques",
+      "t": 26.37,
+      "at": "0:26",
+      "fail": [
+        "split panel: vertical seam at 0.653"
+      ],
+      "warn": [],
+      "offset": 0.0
+    },
+    {
+      "cut": 50,
+      "row": "P3:09b_emma_letter_cupboard",
+      "source": "P03_09b_emma_letter_cupboard_t1.mp4",
+      "title": "own 3D cartoon plate P3:09b_emma_letter_cupboard",
+      "t": 243.75,
+      "at": "4:04",
+      "fail": [
+        "split panel: vertical seam at 0.416"
+      ],
+      "warn": [],
+      "offset": 0.0
+    },
+    {
+      "cut": 101,
+      "row": "P6:08a_reuse_study_beaks_callback",
+      "source": "P01_01_study_beaks_t1.mp4",
+      "title": "own 3D cartoon plate P1:01_study_beaks",
+      "t": 506.0,
+      "at": "8:26",
+      "fail": [
+        "reuse: same stretch as 0:02 (give it a new stretch, or a new render)"
+      ],
+      "warn": [],
+      "offset": 3.82
+    }
+  ],
+  "picture_qa_warn_count": 5,
+  "home_path_scan": {
+    "changed_files": 36,
+    "findings": 0
+  },
+  "visually_inspected_seconds": [
+    54.5,
+    55.5,
+    222.0,
+    239.0,
+    240.9,
+    492.5,
+    494.5,
+    495.9
+  ],
+  "input_used": [
+    "image_input",
+    "text_and_programmatic_measurements"
+  ],
+  "audio_input": false,
+  "moving_video_input": false
+}
