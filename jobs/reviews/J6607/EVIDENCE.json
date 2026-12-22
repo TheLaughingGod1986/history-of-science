@@ -1,0 +1,123 @@
+{
+  "job": "J6607",
+  "film": "137",
+  "slug": "137_Accidental-Inventions-That-Changed-The-World",
+  "review_date_utc": "2026-12-22",
+  "reviewer_agent": "macbook-2",
+  "reviewer_independent_non_maker": true,
+  "producer_agent": "codex",
+  "source_jobs": ["J6606", "J6601", "J6232"],
+  "reviewed_pr": 1227,
+  "reviewed_branch": "gemini/J6232-hos137-flow-pricing",
+  "base_commit_before_correction": "fd3c5583209859ff37f6e188f6eefa7393cbf212",
+  "reviewed_head_sha": "d0da755656dcb1c988624c94acd8b4fccb75a2fc",
+  "recommendation": "KEEP",
+  "chief_acceptance_claimed": false,
+  "generation_authorized": false,
+  "authorized_spend_cap_credits": 0,
+  "cash_spent_gbp": 0,
+  "credits_spent": 0,
+  "media_perception_used": false,
+  "seven_file_correction_diff": [
+    "02_Video-Projects/137_Accidental-Inventions-That-Changed-The-World/07_Edit-Project/COST_MANIFEST_v04.md",
+    "02_Video-Projects/137_Accidental-Inventions-That-Changed-The-World/07_Edit-Project/J6606_CORRECTION.md",
+    "02_Video-Projects/137_Accidental-Inventions-That-Changed-The-World/07_Edit-Project/PICTURE_PLAN_v04.json",
+    "02_Video-Projects/137_Accidental-Inventions-That-Changed-The-World/07_Edit-Project/verify_flow_pricing_v04.py",
+    "02_Video-Projects/137_Accidental-Inventions-That-Changed-The-World/production-status.md",
+    "02_Video-Projects/137_Accidental-Inventions-That-Changed-The-World/status.json",
+    "tests/test_hos137_flow_pricing.py"
+  ],
+  "verified_active_alt_d": {
+    "cost_scenario": "alt_d_99_lite_plus_33_v04_as_is_omni",
+    "parts": {
+      "01": 298,
+      "02": 207,
+      "03": 208,
+      "04": 183,
+      "05": 169
+    },
+    "shorts": {
+      "S01": 46,
+      "S02": 20
+    },
+    "sum_credits": 1131,
+    "stills_credits": 0,
+    "veo_lite_rows": 99,
+    "omni_rows": 33,
+    "historical_lp_excluded_from_active_totals": true,
+    "historical_lp_preserved": {
+      "available": false,
+      "confirmed": false,
+      "parts": {
+        "01": 228,
+        "02": 102,
+        "03": 138,
+        "04": 78,
+        "05": 54
+      },
+      "shorts": {
+        "S01": 36,
+        "S02": 0
+      },
+      "totals": {
+        "try1_lp": 636,
+        "retry_1_5x_lp": 954,
+        "retry_2x_lp": 1272
+      }
+    }
+  },
+  "verified_scenarios": {
+    "upfront_mixes_132": {
+      "alt_a": 660,
+      "alt_b": 709,
+      "alt_c": 1062,
+      "alt_c_hardcut": 1023,
+      "alt_d": 1131
+    },
+    "cumulative_after_132_lite": {
+      "cum_b": 729,
+      "cum_c": 1227,
+      "cum_c_hardcut": 1188,
+      "cum_d": 1296
+    },
+    "pilot_5_rows": {
+      "lite_only": 25,
+      "alt_mixed": 64,
+      "cum_plus_explorer": 43,
+      "cum_plus_3_omni": 79
+    },
+    "pilot_first_full_132": {
+      "p1": 660,
+      "p2a": 714,
+      "p2b": 750,
+      "p3a": 1077,
+      "p3b": 1062
+    },
+    "ledger": {
+      "live_flow_credits": 9980,
+      "ai_spend_commit": "584ccd690f",
+      "prior_posted_credits": 9965,
+      "unexplained_delta_credits": 15,
+      "open_reservations_credits": 15,
+      "effective_unreserved_headroom_credits": 9965
+    }
+  },
+  "protected_evidence_unchanged": {
+    "vs_fd3c5583209859ff37f6e188f6eefa7393cbf212": true,
+    "vs_origin_main": true
+  },
+  "checks": {
+    "verify_flow_pricing_v04": "PASS",
+    "tests_hos137_flow_pricing": "11/11 OK",
+    "extra_adversarial_cli_mutations": "11/11 rejected cleanly",
+    "full_repo_tests_resolved_tmpdir": "545 OK (skipped=3)",
+    "status_board": "PASS (37 status files and BOARD.json in order)",
+    "lint_package_film_137": "PASS (existing captions warning)",
+    "core_sync_check": "PASS (63 shared files)",
+    "test_weekly_public_audit": "4/4 OK",
+    "test_no_private_network": "5/5 OK",
+    "check_all_sh": "EXIT 1 (SOME CHECKS FAILED solely on pre-existing unrelated film 011 schedule.past; never claimed aggregate PASS)",
+    "github_pr_1227_required_ci": "ALL SUCCESS on d0da755656dcb1c988624c94acd8b4fccb75a2fc"
+  },
+  "holds_unchanged": ["J6606", "J6232"]
+}
