@@ -24,3 +24,5 @@ youtube:package --dry-run: ok true; private; publishAt 2026-12-31T18:00:00.000Z
 The packaging panel must read the new description before package approval/upload. Existing J6308/J6390 decisions cover the title and thumbnail assets. No new film-stage PASS is issued here. No upload, schedule or privacy change occurred. HOS longs do not cross-post to Buffer.
 
 Disk: required nas_offload.py --apply found nothing old enough to move (about 9.6 GB free). This job uses the mounted MiniWork scratch; no render/download started.
+
+Gemini advisory fact check is preserved verbatim in GEMINI_FACT_CHECK.md (FLAG, four precision/source-attribution points). All four were applied to our description: omitted unsourced Kent, changed publication race to priority/credit, clarified island labelling and expanded source attribution within six lines. No spoken line changed. These revisions still await the independent package panel.
