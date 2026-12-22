@@ -1,0 +1,175 @@
+{
+  "file": "02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/02_Voiceover/parts/hos136_long_natural_v01/ch03.wav",
+  "part": 4,
+  "fails": [
+    "insert at ~0:50.16: script 'then at 5 29 in the' / heard 'then at 5 point 29 in the' — listen, then regenerate that sentence alone if real",
+    "replace at ~1:44.05: script 'passed as the shockwave swept past the' / heard 'passed as the microwave swept past the' — listen, then regenerate that sentence alone if real"
+  ],
+  "warns": [
+    "pace 124 wpm (< 145); expect a long film — see STUDIO_PLAYBOOK.md §4 speed",
+    "replace at ~0:10.68: script 'mexico's jornada del muerto desert scheduled for' / heard 'mexico's jornada del muertos desert scheduled for' — sounds alike (likely the transcriber); listen",
+    "replace at ~0:41.80: script 'furious he knew bethe's math had settled' / heard 'furious he knew betters math had settled' — sounds alike (likely the transcriber); listen",
+    "replace at ~1:27.51: script 'with the simplest instrument in physics tiny' / heard 'with the simplest instruments in physics tiny' — sounds alike (likely the transcriber); listen",
+    "replace at ~2:09.87: script 'modern los alamos re analysis near 25 kilotons' / heard 'modern los alamos reanalysis near 25 kilotons' — sounds alike (likely the transcriber); listen"
+  ],
+  "duration_s": 148.56,
+  "duration": "2:28.56",
+  "mean_db": -23.6,
+  "peak_db": -3.7,
+  "pauses_over_1s": [
+    [
+      37.14,
+      1.2
+    ],
+    [
+      80.97,
+      1.11
+    ],
+    [
+      139.98,
+      1.14
+    ]
+  ],
+  "asr": "faster-whisper small.en",
+  "script_words": 301,
+  "heard_words": 301,
+  "wpm": 124,
+  "word_diffs": [
+    {
+      "at": "0:10.68",
+      "op": "replace",
+      "sounds_alike": true,
+      "number_values_differ": false,
+      "script": "mexico's jornada del muerto desert scheduled for",
+      "heard": "mexico's jornada del muertos desert scheduled for"
+    },
+    {
+      "at": "0:41.80",
+      "op": "replace",
+      "sounds_alike": true,
+      "number_values_differ": false,
+      "script": "furious he knew bethe's math had settled",
+      "heard": "furious he knew betters math had settled"
+    },
+    {
+      "at": "0:50.16",
+      "op": "insert",
+      "sounds_alike": false,
+      "number_values_differ": false,
+      "script": "then at 5 29 in the",
+      "heard": "then at 5 point 29 in the"
+    },
+    {
+      "at": "1:27.51",
+      "op": "replace",
+      "sounds_alike": true,
+      "number_values_differ": false,
+      "script": "with the simplest instrument in physics tiny",
+      "heard": "with the simplest instruments in physics tiny"
+    },
+    {
+      "at": "1:44.05",
+      "op": "replace",
+      "sounds_alike": false,
+      "number_values_differ": false,
+      "script": "passed as the shockwave swept past the",
+      "heard": "passed as the microwave swept past the"
+    },
+    {
+      "at": "2:09.87",
+      "op": "replace",
+      "sounds_alike": true,
+      "number_values_differ": false,
+      "script": "modern los alamos re analysis near 25 kilotons",
+      "heard": "modern los alamos reanalysis near 25 kilotons"
+    }
+  ],
+  "endpoint": {
+    "sample_rate": 48000,
+    "channels": 2,
+    "frames": 7130880,
+    "duration_s": 148.56,
+    "frame_ms": 10,
+    "frame_stride": 1,
+    "last_10ms_rms_db": -62.89,
+    "max_last_100ms_rms_db": -42.17,
+    "last_frame_samples": [
+      -9.2e-05,
+      -9.2e-05
+    ],
+    "last_frame_dbfs": -80.72,
+    "last_200ms_10ms_db": [
+      -40.26,
+      -38.35,
+      -39.61,
+      -38.61,
+      -38.68,
+      -39.29,
+      -41.26,
+      -38.33,
+      -39.51,
+      -41.75,
+      -42.86,
+      -43.03,
+      -42.17,
+      -44.32,
+      -47.2,
+      -48.54,
+      -50.99,
+      -50.93,
+      -59.26,
+      -62.89
+    ],
+    "trailing_below_minus45_s": 0.06,
+    "path": "02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/02_Voiceover/parts/hos136_long_natural_v01/ch03.wav",
+    "format": "wav",
+    "completeness": {
+      "complete": true,
+      "format": "wav",
+      "reasons": [],
+      "details": {
+        "valid_riff": true,
+        "file_bytes": 28523598,
+        "declared_riff_bytes": 28523598,
+        "declared_data_bytes": 28523520,
+        "actual_data_bytes": 28523520,
+        "block_align": 4,
+        "nframes": 7130880,
+        "byte_count_exact": true
+      }
+    },
+    "last_word": {
+      "word": "seconds.",
+      "start_s": 147.57,
+      "end_s": 148.01,
+      "duration_s": 0.44
+    },
+    "gate": {
+      "verdict": "PASS",
+      "fails": [],
+      "warns": [],
+      "review_flag": false,
+      "checks": {
+        "file_complete": true,
+        "last_word_ok": true,
+        "no_high_level_chop": true
+      },
+      "thresholds": {
+        "review_db": -25.0,
+        "chop_fail_db": -18.0,
+        "min_word_duration_s": 0.06,
+        "retired_raw_decay_gate": "150 ms below -45 dB retired per J5705 Chief disposition"
+      },
+      "delivery_rule": {
+        "curve": "qsin",
+        "min_ms": 30,
+        "max_ms": 50,
+        "window_ms": 50,
+        "target_tail_dbfs": -50.0,
+        "requires_verified_complete_tail": true,
+        "source": "J2286 / J5705 Chief disposition"
+      }
+    }
+  },
+  "verdict": "FAIL"
+}

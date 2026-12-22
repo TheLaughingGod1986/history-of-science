@@ -1,0 +1,469 @@
+{
+  "stem": "hos136_long_natural_v01",
+  "channel": "hos",
+  "voice_preset": "long",
+  "voice": "Ben Orbit Narrator",
+  "voice_id": "kDch6ACCIpqgQ0NsU9kk",
+  "model_id": "eleven_v3",
+  "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.78,
+    "style": 0.3,
+    "speed": 0.98,
+    "use_speaker_boost": true
+  },
+  "settings_sent": {
+    "stability": 0.5,
+    "similarity_boost": 0.78,
+    "style": 0.3,
+    "speed": 0.98,
+    "use_speaker_boost": true
+  },
+  "settings_applied": [
+    {
+      "stability": 0.5
+    },
+    {
+      "stability": 0.5
+    },
+    {
+      "stability": 0.5
+    },
+    {
+      "stability": 0.5
+    },
+    {
+      "stability": 0.5
+    }
+  ],
+  "api_calls": [
+    {
+      "settings_sent": {
+        "stability": 0.5,
+        "similarity_boost": 0.78,
+        "style": 0.3,
+        "speed": 0.98,
+        "use_speaker_boost": true
+      },
+      "history_item_id": "a2XQL2Z5Q2aBkMMGRrYe",
+      "request_id": "KhYmfV881VjcPCYgHqk3",
+      "character_cost_header": "559",
+      "applied_settings": {
+        "stability": 0.5
+      },
+      "history_char_delta": 559,
+      "history_model_id": "eleven_v3",
+      "history_record": {
+        "history_item_id": "a2XQL2Z5Q2aBkMMGRrYe",
+        "request_id": "KhYmfV881VjcPCYgHqk3",
+        "model_id": "eleven_v3",
+        "output_format": "mp3_44100_128",
+        "settings": {
+          "stability": 0.5
+        },
+        "character_count_change": 559
+      },
+      "text_sha256": "0908a262a04d8e3878e64f3f56fd1c9f14b9ad5e56b7d322bbf07b5ddaa84fd0"
+    },
+    {
+      "settings_sent": {
+        "stability": 0.5,
+        "similarity_boost": 0.78,
+        "style": 0.3,
+        "speed": 0.98,
+        "use_speaker_boost": true
+      },
+      "history_item_id": "eRbZAd68D4N8tMQjeXHC",
+      "request_id": "yqoACoskvCv7unQxAXbX",
+      "character_cost_header": "828",
+      "applied_settings": {
+        "stability": 0.5
+      },
+      "history_char_delta": 828,
+      "history_model_id": "eleven_v3",
+      "history_record": {
+        "history_item_id": "eRbZAd68D4N8tMQjeXHC",
+        "request_id": "yqoACoskvCv7unQxAXbX",
+        "model_id": "eleven_v3",
+        "output_format": "mp3_44100_128",
+        "settings": {
+          "stability": 0.5
+        },
+        "character_count_change": 828
+      },
+      "text_sha256": "b5752bc11f97ced659fea6e5e74a67c06585bde837c09aa954c4a74ee0f768dc"
+    },
+    {
+      "settings_sent": {
+        "stability": 0.5,
+        "similarity_boost": 0.78,
+        "style": 0.3,
+        "speed": 0.98,
+        "use_speaker_boost": true
+      },
+      "history_item_id": "WOt9lVizO8hhWNymKeuM",
+      "request_id": "vXDXXD2xtPUZwdqKxH8h",
+      "character_cost_header": "728",
+      "applied_settings": {
+        "stability": 0.5
+      },
+      "history_char_delta": 728,
+      "history_model_id": "eleven_v3",
+      "history_record": {
+        "history_item_id": "WOt9lVizO8hhWNymKeuM",
+        "request_id": "vXDXXD2xtPUZwdqKxH8h",
+        "model_id": "eleven_v3",
+        "output_format": "mp3_44100_128",
+        "settings": {
+          "stability": 0.5
+        },
+        "character_count_change": 728
+      },
+      "text_sha256": "fa84a57e6934ac2a5b48cb002b5863005770dbae276cc0db975c9deac051c70d"
+    },
+    {
+      "settings_sent": {
+        "stability": 0.5,
+        "similarity_boost": 0.78,
+        "style": 0.3,
+        "speed": 0.98,
+        "use_speaker_boost": true
+      },
+      "history_item_id": "Gja7RllAr46zPePAc955",
+      "request_id": "s8LN6a6ZaM58CpX36Mui",
+      "character_cost_header": "798",
+      "applied_settings": {
+        "stability": 0.5
+      },
+      "history_char_delta": 798,
+      "history_model_id": "eleven_v3",
+      "history_record": {
+        "history_item_id": "Gja7RllAr46zPePAc955",
+        "request_id": "s8LN6a6ZaM58CpX36Mui",
+        "model_id": "eleven_v3",
+        "output_format": "mp3_44100_128",
+        "settings": {
+          "stability": 0.5
+        },
+        "character_count_change": 798
+      },
+      "text_sha256": "1688adc254c9ed3d7ccd38b78a0c3754ad3a5ec470b4f9181f34d16e7854010a"
+    },
+    {
+      "settings_sent": {
+        "stability": 0.5,
+        "similarity_boost": 0.78,
+        "style": 0.3,
+        "speed": 0.98,
+        "use_speaker_boost": true
+      },
+      "history_item_id": "gNUzVTzD6VBU9PQmaXmj",
+      "request_id": "gKzDQifzHubkvE2EegIu",
+      "character_cost_header": "502",
+      "applied_settings": {
+        "stability": 0.5
+      },
+      "history_char_delta": 502,
+      "history_model_id": "eleven_v3",
+      "history_record": {
+        "history_item_id": "gNUzVTzD6VBU9PQmaXmj",
+        "request_id": "gKzDQifzHubkvE2EegIu",
+        "model_id": "eleven_v3",
+        "output_format": "mp3_44100_128",
+        "settings": {
+          "stability": 0.5
+        },
+        "character_count_change": 502
+      },
+      "text_sha256": "14ec6a1c0000d79f53df747651317c5a7c3f6dfbe0d085da6f1a86de22801bf2"
+    }
+  ],
+  "orders": [
+    "J3677",
+    "claude-2026-12-22-0950Z-J3678"
+  ],
+  "retake_of": null,
+  "chapters": [
+    {
+      "title": "open",
+      "chars": 1270,
+      "duration_s": 92.96
+    },
+    {
+      "title": "Checking the Sky · 1:35 · ~1.5 s",
+      "chars": 1881,
+      "duration_s": 142.16
+    },
+    {
+      "title": "The Plutonium Trap · 3:15 · ~1.5 s",
+      "chars": 1655,
+      "duration_s": 136.56
+    },
+    {
+      "title": "Dawn in the Desert · 5:00 · ~1.5 s",
+      "chars": 1814,
+      "duration_s": 148.56
+    },
+    {
+      "title": "What the Equations Proved · 6:50 · ~1.5 s",
+      "chars": 1141,
+      "duration_s": 83.04
+    }
+  ],
+  "gap_s": 0.7,
+  "spoken_chars": 7761,
+  "words": 1240,
+  "duration_s": 606.08,
+  "loudness": {
+    "lufs_integrated": -19.7,
+    "mean_volume_db": -23.0,
+    "max_volume_db": -3.6
+  },
+  "sha256_mp3": "909ebaf4995c93b91d2442e5be9e0bece38f21e05f44cc64e014c8d61cf9bb6c",
+  "scribe": {
+    "transcript": "Could the first atomic test in 1945 have ignited Earth's entire sky? No, and not by luck. Three years earlier, physicists proved Earth's air cools far too fast to catch nuclear fire. Yet before dawn, a secret plutonium flaw put the test at risk, forcing a microsecond redesign measured with torn paper. Nearly four-fifths of the air you are breathing right now is nitrogen, seventy-eight percent of Earth's atmosphere. In July 1942, J. Robert Oppenheimer gathered leading theorists at the University of California, Berkeley, to test whether a fission device was even possible. Then Edward Teller asked a question that turned the room cold. Nobody feared ordinary chemical fire, oxygen burning like a match. Teller's mystery was nuclear fusion. What if a fission core heated surrounding air to tens of millions of degrees? Could two nitrogen fourteen nuclei slam together, fuse, release fresh energy, and heat the next layer of air in an unknown runaway chain reaction? Imagine standing beside that chalkboard, realizing one mistake could turn the sky itself into a star. Oppenheimer paused to consult project leader Arthur Compton, then handed the mystery to his sharpest theorists. Why did the equations rule out an ignited sky? Hans Bethe and Emil Konopinski attacked the problem from first principles. For the sky to ignite, nuclear fusion in hot air had to generate energy faster than that hot patch could cool down. So they measured both sides of the ledger. Nitrogen nuclei carry seven positive protons each, so they repel one another fiercely. Only a tiny fraction of collisions fuse, even at extreme temperatures. Meanwhile, as air turns into superheated plasma, free electrons whip past charged nuclei and violently brake, pouring out X-rays and light. Physicists call this braking radiation bremsstrahlung. Along with inverse Compton scattering, it bleeds heat straight out of the fireball into the cold sky around it. Here was the paradox at the heart of the physics. At every reachable temperature, radiation drained energy faster than nitrogen fusion could replace it, keeping a safety factor above one even under the worst assumptions. Trying to ignite the atmosphere was like trying to boil a frozen lake with a spark that loses heat faster than it can ever burn. Wait, then why do so many people still repeat the story of three chances in a million? Fourteen years after the test, in 1959, a magazine interview with Arthur Compton quoted that figure as a safety cutoff. Hans Bethe later rejected the claim outright, calling atmospheric ignition simply impossible. Their wartime math had left no chance of setting the sky ablaze. After the war, in August 1946, Konopinski, Teller, and a colleague wrote up the complete proof in Los Alamos report LA-six-O-two. Its verdict was plain. Energy losses to radiation always overcompensate the gains from nuclear reactions. The sky was safe. Case closed? Not yet. Because in April 1944, an unexpected mystery inside a quiet wooden shack at Los Alamos suddenly threatened to wreck the entire project. In early 1943, Oppenheimer built the secret laboratory at Los Alamos, New Mexico, with Bethe leading theoretical physics. Their simplest plan for plutonium was a gun-type device, firing one subcritical piece into another down a barrel. Then, in April 1944, physicist Emilio Segrè tested the first tiny samples of plutonium bred inside a nuclear reactor at Oak Ridge. His detectors clicked far too fast. Reactor plutonium carried an unwanted sibling isotope, plutonium-240. Plutonium-240 splits on its own, spontaneous fission, at thousands of times the rate of plutonium-239, flooding the metal with stray neutrons. In a slow gun barrel taking milliseconds to close, a stray neutron would spark the chain reaction too early, blowing the core apart in a weak fizzle before it could assemble. The gun plan was dead overnight. Why? Because to beat plutonium-240, Los Alamos had to compress a solid sphere symmetrically from every direction in mere microseconds, millionths of a second. In one microsecond, light itself travels barely three hundred meters, about three football fields. How do you turn an outward blast into a perfectly round inward squeeze? With explosive lenses. Just as curved glass lenses bend scattered light rays to a single focus, paired blocks of fast and slow chemical explosives shaped diverging shock waves into one smooth converging sphere. Nobody had ever tested anything like it, and the secret math left almost no room for error. So Oppenheimer and his test directors insisted on one full desert experiment first. Would the microsecond squeeze actually work? On the morning of the sixteenth of July, nineteen forty-five, the test device sat atop a hundred-foot steel tower in New Mexico's Jornada del Muerto desert. Scheduled for four in the morning, a fierce desert rainstorm forced test director Kenneth Bainbridge to hold the countdown for nearly ninety tense minutes. Earlier, before zero hour, Enrico Fermi famously offered a dark humor side bet at base camp ten miles away on whether the test would ignite New Mexico or the entire planet. Bainbridge was furious. He knew Bethe's math had settled the sky question and worried Fermi's joke was spooking the guards. Then at five twenty-nine in the morning, the rain cleared and the countdown reached zero. Imagine holding dark welding glass up to your face ten miles away in pitch blackness when the whole desert suddenly turns brighter than noon. What would you hear first? Nothing at all. Just silence, radiant heat on your cheeks. Forty seconds later, the air blast finally crossed those ten miles to base camp. Separately from his pre-shot joke, Fermi was ready with the simplest instrument in physics. Tiny scraps of paper torn from his notebook. Standing in still air, he dropped them from about six feet high before, during, and after the wave passed. As the shock wave swept past, the falling scraps jumped horizontally by roughly two and a half meters, about the length of a small sofa. From that single number, Fermi immediately estimated a blast equal to ten thousand tons of TNT. Later measurements put the full yield near twenty-one kilotons, and a modern Los Alamos reanalysis near twenty-five kilotons. Because Fermi scraps measured only the air blast, not the energy carried away as light and heat. Even so, with nothing but torn paper, he nailed the right order of magnitude in seconds. When the dust settled, the desert sand beneath the vaporized tower had fused into pale green glass that scientists named trinitite. Overhead, the sky remained clear blue. The equations of Bethe, Konopinski, and Teller had held. Because radiative cooling strips energy from hot plasma faster than nitrogen can fuse, no fission explosion, and not even far larger fusion tests years later, could ever turn Earth's atmosphere into a self-sustaining fireball. And look at the deeper lesson that links every scene in this story. When nature threw physicists two terrifying surprises, a potential atmospheric chain reaction in nineteen forty-two and stray neutrons from plutonium-two forty in nineteen forty-four, they did not guess. They calculated the cooling rates, measured the isotopes, reshaped shock waves to the microsecond, and checked the answer with falling scraps of paper. Nearly three years before that desert dawn, however, Enrico Fermi had already lit the very first self-sustaining nuclear chain reaction in human history, quietly with zero explosion inside a pile of black graphite bricks beneath a Chicago squash court.",
+    "script_words": 1260,
+    "scribe_words": 1243,
+    "match_rate_pct": 96.67,
+    "exact_match": false,
+    "mismatches": [
+      {
+        "op": "replace",
+        "script": [
+          "nineteen",
+          "forty",
+          "five"
+        ],
+        "scribe": [
+          "1945"
+        ]
+      },
+      {
+        "op": "replace",
+        "script": [
+          "nineteen",
+          "forty",
+          "two"
+        ],
+        "scribe": [
+          "1942"
+        ]
+      },
+      {
+        "op": "replace",
+        "script": [
+          "nineteen",
+          "fifty",
+          "nine"
+        ],
+        "scribe": [
+          "1959"
+        ]
+      },
+      {
+        "op": "replace",
+        "script": [
+          "nineteen",
+          "forty",
+          "six"
+        ],
+        "scribe": [
+          "1946"
+        ]
+      },
+      {
+        "op": "replace",
+        "script": [
+          "oh"
+        ],
+        "scribe": [
+          "o"
+        ]
+      },
+      {
+        "op": "replace",
+        "script": [
+          "nineteen",
+          "forty",
+          "four"
+        ],
+        "scribe": [
+          "1944"
+        ]
+      },
+      {
+        "op": "replace",
+        "script": [
+          "nineteen",
+          "forty",
+          "three"
+        ],
+        "scribe": [
+          "1943"
+        ]
+      },
+      {
+        "op": "replace",
+        "script": [
+          "nineteen",
+          "forty",
+          "four"
+        ],
+        "scribe": [
+          "1944"
+        ]
+      },
+      {
+        "op": "replace",
+        "script": [
+          "two",
+          "forty"
+        ],
+        "scribe": [
+          "240"
+        ]
+      },
+      {
+        "op": "replace",
+        "script": [
+          "two",
+          "forty"
+        ],
+        "scribe": [
+          "240"
+        ]
+      },
+      {
+        "op": "replace",
+        "script": [
+          "two",
+          "thirty",
+          "nine"
+        ],
+        "scribe": [
+          "239"
+        ]
+      },
+      {
+        "op": "replace",
+        "script": [
+          "two",
+          "forty"
+        ],
+        "scribe": [
+          "240"
+        ]
+      },
+      {
+        "op": "replace",
+        "script": [
+          "metres"
+        ],
+        "scribe": [
+          "meters"
+        ]
+      },
+      {
+        "op": "replace",
+        "script": [
+          "shockwaves"
+        ],
+        "scribe": [
+          "shock",
+          "waves"
+        ]
+      },
+      {
+        "op": "replace",
+        "script": [
+          "humour"
+        ],
+        "scribe": [
+          "humor"
+        ]
+      },
+      {
+        "op": "replace",
+        "script": [
+          "silent"
+        ],
+        "scribe": [
+          "silence"
+        ]
+      },
+      {
+        "op": "replace",
+        "script": [
+          "shockwave"
+        ],
+        "scribe": [
+          "shock",
+          "wave"
+        ]
+      },
+      {
+        "op": "replace",
+        "script": [
+          "metres"
+        ],
+        "scribe": [
+          "meters"
+        ]
+      },
+      {
+        "op": "replace",
+        "script": [
+          "re",
+          "analysis"
+        ],
+        "scribe": [
+          "reanalysis"
+        ]
+      },
+      {
+        "op": "replace",
+        "script": [
+          "fermi's"
+        ],
+        "scribe": [
+          "fermi"
+        ]
+      },
+      {
+        "op": "replace",
+        "script": [
+          "vaporised"
+        ],
+        "scribe": [
+          "vaporized"
+        ]
+      },
+      {
+        "op": "replace",
+        "script": [
+          "shockwaves"
+        ],
+        "scribe": [
+          "shock",
+          "waves"
+        ]
+      }
+    ]
+  },
+  "vo_check": "PASS",
+  "credits": {
+    "before": {
+      "used": 102567,
+      "limit": 128179,
+      "remaining": 25612
+    },
+    "after": {
+      "used": 105982,
+      "limit": 128179,
+      "remaining": 22197
+    },
+    "counter_delta": 3415
+  },
+  "text": "Could the first atomic test in nineteen forty-five have ignited Earth's entire sky?\n\nNo — and not by luck. Three years earlier, physicists proved Earth's air cools far too fast to catch nuclear fire.\n\nYet before dawn, a secret plutonium flaw put the test at risk — forcing a microsecond redesign measured with torn paper.\n\nNearly four-fifths of the air you are breathing right now is nitrogen — seventy-eight percent of Earth's atmosphere.\n\nIn July nineteen forty-two, J. Robert Oppenheimer gathered leading theorists at the University of California, Berkeley, to test whether a fission device was even possible.\n\nThen Edward Teller asked a question that turned the room cold. Nobody feared ordinary chemical fire — oxygen burning like a match. Teller's mystery was nuclear fusion.\n\nWhat if a fission core heated surrounding air to tens of millions of degrees? Could two nitrogen-fourteen nuclei slam together, fuse, release fresh energy, and heat the next layer of air in an unknown runaway chain reaction?\n\nImagine standing beside that chalkboard, realizing one mistake could turn the sky itself into a star.\n\nOppenheimer paused to consult project leader Arthur Compton, then handed the mystery to his sharpest theorists. Why did the equations rule out an ignited sky?\n\nHans Bethe and Emil Konopinski attacked the problem from first principles. For the sky to ignite, nuclear fusion in hot air had to generate energy faster than that hot patch could cool down.\n\nSo they measured both sides of the ledger. Nitrogen nuclei carry seven positive protons each, so they repel one another fiercely. Only a tiny fraction of collisions fuse, even at extreme temperatures.\n\nMeanwhile, as air turns into superheated plasma, free electrons whip past charged nuclei and violently brake, pouring out X-rays and light. Physicists call this braking radiation Bremsstrahlung. Along with inverse Compton scattering, it bleeds heat straight out of the fireball into the cold sky around it.\n\nHere was the paradox at the heart of the physics. At every reachable temperature, radiation drained energy faster than nitrogen fusion could replace it, keeping a safety factor above one even under the worst assumptions. Trying to ignite the atmosphere was like trying to boil a frozen lake with a spark that loses heat faster than it can ever burn.\n\nWait — then why do so many people still repeat the story of \"three chances in a million\"?\n\nFourteen years after the test, in nineteen fifty-nine, a magazine interview with Arthur Compton quoted that figure as a safety cutoff. Hans Bethe later rejected the claim outright, calling atmospheric ignition simply impossible: their wartime math had left no chance of setting the sky ablaze.\n\nAfter the war, in August nineteen forty-six, Konopinski, Teller, and a colleague wrote up the complete proof in Los Alamos report LA-six-oh-two. Its verdict was plain: energy losses to radiation always overcompensate the gains from nuclear reactions.\n\nThe sky was safe. Case closed? Not yet. Because in April nineteen forty-four, an unexpected mystery inside a quiet wooden shack at Los Alamos suddenly threatened to wreck the entire project.\n\nIn early nineteen forty-three, Oppenheimer built the secret laboratory at Los Alamos, New Mexico, with Bethe leading theoretical physics. Their simplest plan for plutonium was a gun-type device, firing one subcritical piece into another down a barrel.\n\nThen, in April nineteen forty-four, physicist Emilio Segrè tested the first tiny samples of plutonium bred inside a nuclear reactor at Oak Ridge. His detectors clicked far too fast.\n\nReactor plutonium carried an unwanted sibling isotope: plutonium-two-forty. Plutonium-two-forty splits on its own — spontaneous fission — at thousands of times the rate of plutonium-two-thirty-nine, flooding the metal with stray neutrons.\n\nIn a slow gun barrel taking milliseconds to close, a stray neutron would spark the chain reaction too early, blowing the core apart in a weak fizzle before it could assemble.\n\nThe gun plan was dead overnight. Why? Because to beat plutonium-two-forty, Los Alamos had to compress a solid sphere symmetrically from every direction in mere microseconds — millionths of a second. In one microsecond, light itself travels barely three hundred metres, about three football fields.\n\nHow do you turn an outward blast into a perfectly round inward squeeze? With explosive lenses. Just as curved glass lenses bend scattered light rays to a single focus, paired blocks of fast and slow chemical explosives shaped diverging shockwaves into one smooth, converging sphere.\n\nNobody had ever tested anything like it, and the secret math left almost no room for error. So Oppenheimer and his test directors insisted on one full desert experiment first. Would the microsecond squeeze actually work?\n\nOn the morning of the sixteenth of July, nineteen forty-five, the test device sat atop a hundred-foot steel tower in New Mexico's Jornada del Muerto desert. Scheduled for four in the morning, a fierce desert rainstorm forced test director Kenneth Bainbridge to hold the countdown for nearly ninety tense minutes.\n\nEarlier, before zero hour, Enrico Fermi famously offered a dark-humour side bet at Base Camp ten miles away on whether the test would ignite New Mexico or the entire planet. Bainbridge was furious — he knew Bethe's math had settled the sky question, and worried Fermi's joke was spooking the guards.\n\nThen, at five twenty-nine in the morning, the rain cleared and the countdown reached zero.\n\nImagine holding dark welding glass up to your face ten miles away in pitch blackness, when the whole desert suddenly turns brighter than noon. What would you hear first? Nothing at all — just silent, radiant heat on your cheeks.\n\nForty seconds later, the air blast finally crossed those ten miles to Base Camp.\n\nSeparately from his pre-shot joke, Fermi was ready with the simplest instrument in physics: tiny scraps of paper torn from his notebook. Standing in still air, he dropped them from about six feet high before, during, and after the wave passed.\n\nAs the shockwave swept past, the falling scraps jumped horizontally by roughly two and a half metres — about the length of a small sofa. From that single number, Fermi immediately estimated a blast equal to ten thousand tons of TNT.\n\nLater measurements put the full yield near twenty-one kilotons — and a modern Los Alamos re-analysis near twenty-five kilotons — because Fermi's scraps measured only the air blast, not the energy carried away as light and heat. Even so, with nothing but torn paper, he nailed the right order of magnitude in seconds.\n\nWhen the dust settled, the desert sand beneath the vaporised tower had fused into pale green glass that scientists named trinitite. Overhead, the sky remained clear blue.\n\nThe equations of Bethe, Konopinski, and Teller had held. Because radiative cooling strips energy from hot plasma faster than nitrogen can fuse, no fission explosion — and not even far larger fusion tests years later — could ever turn Earth's atmosphere into a self-sustaining fireball.\n\nAnd look at the deeper lesson that links every scene in this story: when nature threw physicists two terrifying surprises — a potential atmospheric chain reaction in nineteen forty-two, and stray neutrons from plutonium-two-forty in nineteen forty-four — they did not guess. They calculated the cooling rates, measured the isotopes, reshaped shockwaves to the microsecond, and checked the answer with falling scraps of paper.\n\nNearly three years before that desert dawn, however, Enrico Fermi had already lit the very first self-sustaining nuclear chain reaction in human history — quietly, with zero explosion, inside a pile of black graphite bricks beneath a Chicago squash court.",
+  "made_at": "2026-12-22T13:04:07+0000"
+}

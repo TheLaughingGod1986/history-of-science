@@ -1,0 +1,144 @@
+{
+  "file": "02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/02_Voiceover/parts/hos136_long_natural_v01/ch01.wav",
+  "part": 2,
+  "fails": [
+    "replace at ~1:56.36: script 'alamos report la 6 2 its verdict was' / heard 'alamos report la 602 its verdict was' — number/date value differs — listen, then regenerate that sentence alone if real"
+  ],
+  "warns": [
+    "pace 130 wpm (< 145); expect a long film — see STUDIO_PLAYBOOK.md §4 speed",
+    "replace at ~0:02.30: script 'and emil konopinski attacked the problem from' / heard 'and emil konopinski attack the problem from' — sounds alike (likely the transcriber); listen",
+    "replace at ~0:38.18: script 'nuclei and violently brake pouring out x' / heard 'nuclei and violently break pouring out x' — sounds alike (likely the transcriber); listen",
+    "replace at ~0:43.46: script 'physicists call this braking radiation bremsstrahlung along' / heard 'physicists call this breaking radiation bremsstrahlung along' — sounds alike (likely the transcriber); listen"
+  ],
+  "duration_s": 142.16,
+  "duration": "2:22.16",
+  "mean_db": -22.5,
+  "peak_db": -3.8,
+  "pauses_over_1s": [],
+  "asr": "faster-whisper small.en",
+  "script_words": 299,
+  "heard_words": 298,
+  "wpm": 130,
+  "word_diffs": [
+    {
+      "at": "0:02.30",
+      "op": "replace",
+      "sounds_alike": true,
+      "number_values_differ": false,
+      "script": "and emil konopinski attacked the problem from",
+      "heard": "and emil konopinski attack the problem from"
+    },
+    {
+      "at": "0:38.18",
+      "op": "replace",
+      "sounds_alike": true,
+      "number_values_differ": false,
+      "script": "nuclei and violently brake pouring out x",
+      "heard": "nuclei and violently break pouring out x"
+    },
+    {
+      "at": "0:43.46",
+      "op": "replace",
+      "sounds_alike": true,
+      "number_values_differ": false,
+      "script": "physicists call this braking radiation bremsstrahlung along",
+      "heard": "physicists call this breaking radiation bremsstrahlung along"
+    },
+    {
+      "at": "1:56.36",
+      "op": "replace",
+      "sounds_alike": false,
+      "number_values_differ": true,
+      "script": "alamos report la 6 2 its verdict was",
+      "heard": "alamos report la 602 its verdict was"
+    }
+  ],
+  "endpoint": {
+    "sample_rate": 48000,
+    "channels": 2,
+    "frames": 6823680,
+    "duration_s": 142.16,
+    "frame_ms": 10,
+    "frame_stride": 1,
+    "last_10ms_rms_db": -90.98,
+    "max_last_100ms_rms_db": -50.61,
+    "last_frame_samples": [
+      0.0,
+      0.0
+    ],
+    "last_frame_dbfs": -240.0,
+    "last_200ms_10ms_db": [
+      -65.91,
+      -70.02,
+      -72.83,
+      -56.7,
+      -44.11,
+      -41.73,
+      -39.47,
+      -41.31,
+      -41.37,
+      -47.92,
+      -50.61,
+      -54.16,
+      -54.85,
+      -57.88,
+      -64.79,
+      -72.51,
+      -80.57,
+      -87.25,
+      -92.39,
+      -90.98
+    ],
+    "trailing_below_minus45_s": 0.11,
+    "path": "02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/02_Voiceover/parts/hos136_long_natural_v01/ch01.wav",
+    "format": "wav",
+    "completeness": {
+      "complete": true,
+      "format": "wav",
+      "reasons": [],
+      "details": {
+        "valid_riff": true,
+        "file_bytes": 27294798,
+        "declared_riff_bytes": 27294798,
+        "declared_data_bytes": 27294720,
+        "actual_data_bytes": 27294720,
+        "block_align": 4,
+        "nframes": 6823680,
+        "byte_count_exact": true
+      }
+    },
+    "last_word": {
+      "word": "project.",
+      "start_s": 141.28,
+      "end_s": 141.8,
+      "duration_s": 0.52
+    },
+    "gate": {
+      "verdict": "PASS",
+      "fails": [],
+      "warns": [],
+      "review_flag": false,
+      "checks": {
+        "file_complete": true,
+        "last_word_ok": true,
+        "no_high_level_chop": true
+      },
+      "thresholds": {
+        "review_db": -25.0,
+        "chop_fail_db": -18.0,
+        "min_word_duration_s": 0.06,
+        "retired_raw_decay_gate": "150 ms below -45 dB retired per J5705 Chief disposition"
+      },
+      "delivery_rule": {
+        "curve": "qsin",
+        "min_ms": 30,
+        "max_ms": 50,
+        "window_ms": 50,
+        "target_tail_dbfs": -50.0,
+        "requires_verified_complete_tail": true,
+        "source": "J2286 / J5705 Chief disposition"
+      }
+    }
+  },
+  "verdict": "FAIL"
+}
