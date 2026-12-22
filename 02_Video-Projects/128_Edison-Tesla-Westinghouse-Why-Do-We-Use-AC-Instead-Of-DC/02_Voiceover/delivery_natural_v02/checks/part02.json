@@ -1,0 +1,153 @@
+{
+  "file": "/Users/benjaminoats/YouTube/History Of Science/02_Video-Projects/128_Edison-Tesla-Westinghouse-Why-Do-We-Use-AC-Instead-Of-DC/02_Voiceover/parts/hos128_long_natural_v02/ch01.wav",
+  "part": 2,
+  "fails": [
+    "delete at ~0:27.20: script 'voltage up for travel and safely down' / heard 'voltage up for and safely down' — listen, then regenerate that sentence alone if real",
+    "replace at ~1:31.44: script '500 volts up sixfold to 3000 volts' / heard '500 volts up 6 fold to 3000 volts' — number/date value differs — listen, then regenerate that sentence alone if real"
+  ],
+  "warns": [
+    "pace 130 wpm (< 145); expect a long film — see STUDIO_PLAYBOOK.md §4 speed",
+    "replace at ~0:44.56: script 'voltage in a neighbouring coil with no' / heard 'voltage in a neighboring coil with no' — sounds alike (likely the transcriber); listen",
+    "replace at ~1:01.32: script 'independently they helped popularise its name the' / heard 'independently they helped popularize its name the' — sounds alike (likely the transcriber); listen",
+    "replace at ~1:08.74: script 'the railway air brake bought american rights' / heard 'the railway air break bought american rights' — sounds alike (likely the transcriber); listen"
+  ],
+  "duration_s": 126.8,
+  "duration": "2:06.80",
+  "mean_db": -21.8,
+  "peak_db": -3.7,
+  "pauses_over_1s": [],
+  "asr": "faster-whisper small.en",
+  "script_words": 264,
+  "heard_words": 264,
+  "wpm": 130,
+  "word_diffs": [
+    {
+      "at": "0:27.20",
+      "op": "delete",
+      "sounds_alike": false,
+      "number_values_differ": false,
+      "script": "voltage up for travel and safely down",
+      "heard": "voltage up for and safely down"
+    },
+    {
+      "at": "0:44.56",
+      "op": "replace",
+      "sounds_alike": true,
+      "number_values_differ": false,
+      "script": "voltage in a neighbouring coil with no",
+      "heard": "voltage in a neighboring coil with no"
+    },
+    {
+      "at": "1:01.32",
+      "op": "replace",
+      "sounds_alike": true,
+      "number_values_differ": false,
+      "script": "independently they helped popularise its name the",
+      "heard": "independently they helped popularize its name the"
+    },
+    {
+      "at": "1:08.74",
+      "op": "replace",
+      "sounds_alike": true,
+      "number_values_differ": false,
+      "script": "the railway air brake bought american rights",
+      "heard": "the railway air break bought american rights"
+    },
+    {
+      "at": "1:31.44",
+      "op": "replace",
+      "sounds_alike": false,
+      "number_values_differ": true,
+      "script": "500 volts up sixfold to 3000 volts",
+      "heard": "500 volts up 6 fold to 3000 volts"
+    }
+  ],
+  "endpoint": {
+    "sample_rate": 48000,
+    "channels": 2,
+    "frames": 6086400,
+    "duration_s": 126.8,
+    "frame_ms": 10,
+    "frame_stride": 1,
+    "last_10ms_rms_db": -75.66,
+    "max_last_100ms_rms_db": -40.8,
+    "last_frame_samples": [
+      -0.000122,
+      -0.000122
+    ],
+    "last_frame_dbfs": -78.27,
+    "last_200ms_10ms_db": [
+      -73.9,
+      -65.98,
+      -50.62,
+      -38.73,
+      -36.07,
+      -34.82,
+      -36.06,
+      -36.79,
+      -37.52,
+      -38.96,
+      -40.8,
+      -43.61,
+      -46.63,
+      -50.18,
+      -54.47,
+      -59.88,
+      -65.87,
+      -68.68,
+      -73.86,
+      -75.66
+    ],
+    "trailing_below_minus45_s": 0.08,
+    "path": "/Users/benjaminoats/YouTube/History Of Science/02_Video-Projects/128_Edison-Tesla-Westinghouse-Why-Do-We-Use-AC-Instead-Of-DC/02_Voiceover/parts/hos128_long_natural_v02/ch01.wav",
+    "format": "wav",
+    "completeness": {
+      "complete": true,
+      "format": "wav",
+      "reasons": [],
+      "details": {
+        "valid_riff": true,
+        "file_bytes": 24345678,
+        "declared_riff_bytes": 24345678,
+        "declared_data_bytes": 24345600,
+        "actual_data_bytes": 24345600,
+        "block_align": 4,
+        "nframes": 6086400,
+        "byte_count_exact": true
+      }
+    },
+    "last_word": {
+      "word": "yet?",
+      "start_s": 126.18,
+      "end_s": 126.58,
+      "duration_s": 0.4
+    },
+    "gate": {
+      "verdict": "PASS",
+      "fails": [],
+      "warns": [],
+      "review_flag": false,
+      "checks": {
+        "file_complete": true,
+        "last_word_ok": true,
+        "no_high_level_chop": true
+      },
+      "thresholds": {
+        "review_db": -25.0,
+        "chop_fail_db": -18.0,
+        "min_word_duration_s": 0.06,
+        "retired_raw_decay_gate": "150 ms below -45 dB retired per J5705 Chief disposition"
+      },
+      "delivery_rule": {
+        "curve": "qsin",
+        "min_ms": 30,
+        "max_ms": 50,
+        "window_ms": 50,
+        "target_tail_dbfs": -50.0,
+        "requires_verified_complete_tail": true,
+        "source": "J2286 / J5705 Chief disposition"
+      }
+    }
+  },
+  "verdict": "FAIL"
+}

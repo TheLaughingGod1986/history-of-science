@@ -1,0 +1,131 @@
+{
+  "file": "/Users/benjaminoats/YouTube/History Of Science/02_Video-Projects/128_Edison-Tesla-Westinghouse-Why-Do-We-Use-AC-Instead-Of-DC/02_Voiceover/parts/hos128_long_natural_v02/ch00.wav",
+  "part": 1,
+  "fails": [],
+  "warns": [
+    "pace 129 wpm (< 145); expect a long film — see STUDIO_PLAYBOOK.md §4 speed"
+  ],
+  "duration_s": 98.35,
+  "duration": "1:38.35",
+  "mean_db": -23.8,
+  "peak_db": -4.0,
+  "pauses_over_1s": [
+    [
+      6.11,
+      1.02
+    ],
+    [
+      27.7,
+      1.17
+    ],
+    [
+      42.71,
+      1.41
+    ],
+    [
+      77.28,
+      1.1
+    ],
+    [
+      86.85,
+      1.09
+    ]
+  ],
+  "asr": "faster-whisper small.en",
+  "script_words": 202,
+  "heard_words": 202,
+  "wpm": 129,
+  "word_diffs": [],
+  "first_minute": {
+    "title_question": 91.04,
+    "stakes": 7.12
+  },
+  "endpoint": {
+    "sample_rate": 48000,
+    "channels": 2,
+    "frames": 4720896,
+    "duration_s": 98.352,
+    "frame_ms": 10,
+    "frame_stride": 1,
+    "last_10ms_rms_db": -40.55,
+    "max_last_100ms_rms_db": -38.35,
+    "last_frame_samples": [
+      -0.000183,
+      -0.000183
+    ],
+    "last_frame_dbfs": -74.75,
+    "last_200ms_10ms_db": [
+      -29.27,
+      -40.87,
+      -34.31,
+      -35.96,
+      -40.61,
+      -42.44,
+      -43.63,
+      -51.49,
+      -58.37,
+      -62.84,
+      -70.33,
+      -69.85,
+      -72.35,
+      -55.23,
+      -38.35,
+      -46.43,
+      -42.82,
+      -42.8,
+      -40.16,
+      -40.55
+    ],
+    "trailing_below_minus45_s": 0.0,
+    "path": "/Users/benjaminoats/YouTube/History Of Science/02_Video-Projects/128_Edison-Tesla-Westinghouse-Why-Do-We-Use-AC-Instead-Of-DC/02_Voiceover/parts/hos128_long_natural_v02/ch00.wav",
+    "format": "wav",
+    "completeness": {
+      "complete": true,
+      "format": "wav",
+      "reasons": [],
+      "details": {
+        "valid_riff": true,
+        "file_bytes": 18883662,
+        "declared_riff_bytes": 18883662,
+        "declared_data_bytes": 18883584,
+        "actual_data_bytes": 18883584,
+        "block_align": 4,
+        "nframes": 4720896,
+        "byte_count_exact": true
+      }
+    },
+    "last_word": {
+      "word": "lamp?",
+      "start_s": 97.8,
+      "end_s": 98.12,
+      "duration_s": 0.32
+    },
+    "gate": {
+      "verdict": "PASS",
+      "fails": [],
+      "warns": [],
+      "review_flag": false,
+      "checks": {
+        "file_complete": true,
+        "last_word_ok": true,
+        "no_high_level_chop": true
+      },
+      "thresholds": {
+        "review_db": -25.0,
+        "chop_fail_db": -18.0,
+        "min_word_duration_s": 0.06,
+        "retired_raw_decay_gate": "150 ms below -45 dB retired per J5705 Chief disposition"
+      },
+      "delivery_rule": {
+        "curve": "qsin",
+        "min_ms": 30,
+        "max_ms": 50,
+        "window_ms": 50,
+        "target_tail_dbfs": -50.0,
+        "requires_verified_complete_tail": true,
+        "source": "J2286 / J5705 Chief disposition"
+      }
+    }
+  },
+  "verdict": "PASS"
+}
