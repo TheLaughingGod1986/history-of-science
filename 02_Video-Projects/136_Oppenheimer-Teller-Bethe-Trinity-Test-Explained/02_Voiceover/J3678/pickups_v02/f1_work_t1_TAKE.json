@@ -1,0 +1,100 @@
+{
+  "stem": "f1_work_t1",
+  "channel": "hos",
+  "voice_preset": "long",
+  "voice": "Ben Orbit Narrator",
+  "voice_id": "kDch6ACCIpqgQ0NsU9kk",
+  "model_id": "eleven_v3",
+  "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.78,
+    "style": 0.3,
+    "speed": 0.98,
+    "use_speaker_boost": true
+  },
+  "settings_sent": {
+    "stability": 0.5,
+    "similarity_boost": 0.78,
+    "style": 0.3,
+    "speed": 0.98,
+    "use_speaker_boost": true
+  },
+  "settings_applied": {
+    "stability": 0.5
+  },
+  "api_calls": [
+    {
+      "settings_sent": {
+        "stability": 0.5,
+        "similarity_boost": 0.78,
+        "style": 0.3,
+        "speed": 0.98,
+        "use_speaker_boost": true
+      },
+      "history_item_id": "qoAQCk2n8RLMT6wlysgO",
+      "request_id": "gbqBY0fbB3P2oLW7DzmE",
+      "character_cost_header": "19",
+      "applied_settings": {
+        "stability": 0.5
+      },
+      "history_char_delta": 19,
+      "history_model_id": "eleven_v3",
+      "history_record": {
+        "history_item_id": "qoAQCk2n8RLMT6wlysgO",
+        "request_id": "gbqBY0fbB3P2oLW7DzmE",
+        "model_id": "eleven_v3",
+        "output_format": "mp3_44100_128",
+        "settings": {
+          "stability": 0.5
+        },
+        "character_count_change": 19
+      },
+      "text_sha256": "ab514babdebe429cd86029e648fcb4fe84e046a8ff5bceb18060c347f5230222"
+    }
+  ],
+  "orders": [
+    "J6690"
+  ],
+  "retake_of": null,
+  "chapters": [
+    {
+      "title": "take",
+      "chars": 44,
+      "duration_s": 2.88
+    }
+  ],
+  "gap_s": 0.7,
+  "spoken_chars": 44,
+  "words": 6,
+  "duration_s": 2.88,
+  "loudness": {
+    "lufs_integrated": -19.4,
+    "mean_volume_db": -22.1,
+    "max_volume_db": -5.3
+  },
+  "sha256_mp3": "8bbf04d95f473fa4b90526ad874e2fdbfe9a0521102cf1c7a23220bf50213b49",
+  "scribe": {
+    "transcript": "Would the microsecond squeeze actually work?",
+    "script_words": 6,
+    "scribe_words": 6,
+    "match_rate_pct": 100.0,
+    "exact_match": true,
+    "mismatches": []
+  },
+  "vo_check": "PASS",
+  "credits": {
+    "before": {
+      "used": 106167,
+      "limit": 128179,
+      "remaining": 22012
+    },
+    "after": {
+      "used": 106167,
+      "limit": 128179,
+      "remaining": 22012
+    },
+    "counter_delta": 0
+  },
+  "text": "Would the microsecond squeeze actually work?",
+  "made_at": "2026-12-22T21:40:28+0000"
+}

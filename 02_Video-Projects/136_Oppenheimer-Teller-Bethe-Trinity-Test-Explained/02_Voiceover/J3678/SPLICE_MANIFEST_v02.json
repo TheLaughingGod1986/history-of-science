@@ -1,0 +1,292 @@
+{
+  "job": "J3678",
+  "order": "J6690 (Chief claude, 2026-12-22T20:00Z)",
+  "producer": "gemini",
+  "script_path": "02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/01_Script/trinity_test_explained_script_master_v02.md",
+  "script_sha256": "85fb1286610264f5692a1e1dfe766fc0dfb90231016fd27f012dc079499047b2",
+  "credits": {
+    "before_remaining": 22012,
+    "after_remaining": 21741,
+    "limit": 128179,
+    "account_counter_delta": 271,
+    "nominal_chars_sent": 589,
+    "authorized_nominal_cap": 849,
+    "reserve_required": 10000,
+    "headroom_above_reserve": 11741
+  },
+  "v01_preserved": "22/22 NAS files verified untouched (exact SHA-256 and byte match)",
+  "v02_master": {
+    "wav": {
+      "path": "hos136_long_natural_v02.wav",
+      "sha256": "8be09c541470e56cba5884f6e0c78a12f2ef918f99a7a7448ea7fc4dd1037946",
+      "bytes": 116191758
+    },
+    "mp3": {
+      "path": "hos136_long_natural_v02.mp3",
+      "sha256": "ab4a239ecf192f7f68750522452c436b6378fc3f194515d0950af952ff228fb3",
+      "bytes": 9683756
+    },
+    "duration_s": 605.165,
+    "gap_s": 0.7
+  },
+  "chapters_v02": [
+    {
+      "part": 1,
+      "stem": "ch00",
+      "status": "unchanged (byte-identical copy of v01)",
+      "duration_s": 92.96,
+      "wav_sha256": "aaa4ebbc00c9ca042869675528c83d81f4a55b8a129fda39ee0999dab124c69c"
+    },
+    {
+      "part": 2,
+      "stem": "ch01",
+      "status": "unchanged (byte-identical copy of v01)",
+      "duration_s": 142.16,
+      "wav_sha256": "bcb0c51fb0fd53b4c831c9e644e7c057e92f83ffb8c065fc2140f3ec0801d80c"
+    },
+    {
+      "part": 3,
+      "stem": "ch02",
+      "status": "F1 spliced (f1_work_t1 [0.040..2.770] onto ch02_v01 [0..134.000]; pre-fade last 10ms -68.90 dB, 35ms qsin delivery fade -> final -88.80 dB)",
+      "duration_s": 136.73,
+      "wav_sha256": "6b742b56146457d0fe511be8fa8a84d86486dbea2099a7c7c3d459118a15c72d"
+    },
+    {
+      "part": 4,
+      "stem": "ch03",
+      "status": "F3 spliced (f3_silent_t1 full [0..4.160] +1.0 dB + 0.850s gap between ch03_v01 [0..70.050] and [75.475..end]); F2 UNRESOLVED (3/3 takes said 'Bets'; v01 F2 preserved)",
+      "duration_s": 148.145,
+      "wav_sha256": "2bfc9a4af86d53d113f55b5e7ffadaf104262f7e4e68ea5188ab022cc097a1ba"
+    },
+    {
+      "part": 5,
+      "stem": "ch04",
+      "status": "F4 spliced (f4_equations_t2 [0.060..3.440] -0.5 dB + 0.950s gap between ch04_v01 [0..13.200] and [18.200..end])",
+      "duration_s": 82.37,
+      "wav_sha256": "5855e8bd3256a94b036504a114d20a62b4bfbeccd91a741bf794171ea1d7bea3"
+    }
+  ],
+  "pickups": [
+    {
+      "defect_id": "F1",
+      "stem": "f1_work_t1",
+      "decision": "KEEP (spliced into ch02_v02)",
+      "heard_note": "Clean '/k/' release on 'work?', natural rising question; raw last 10 ms -47.2 dB, pre-fade trimmed last 10 ms -68.90 dB, final ch02_v02 last 10 ms -88.80 dB.",
+      "text": "Would the microsecond squeeze actually work?",
+      "spoken_chars": 44,
+      "duration_s": 2.88,
+      "lufs_integrated": -19.4,
+      "scribe_match_pct": 100.0,
+      "history_item_id": "qoAQCk2n8RLMT6wlysgO",
+      "request_id": "gbqBY0fbB3P2oLW7DzmE",
+      "character_cost_header": "19",
+      "settings_sent": {
+        "stability": 0.5,
+        "similarity_boost": 0.78,
+        "style": 0.3,
+        "speed": 0.98,
+        "use_speaker_boost": true
+      },
+      "settings_applied": {
+        "stability": 0.5
+      },
+      "mp3_sha256": "8bbf04d95f473fa4b90526ad874e2fdbfe9a0521102cf1c7a23220bf50213b49",
+      "wav_sha256": "700705c2acabc356d9e055cfb6c44d9c5b79e0b10b76ab337d897dfc59e0fc05"
+    },
+    {
+      "defect_id": "F2",
+      "stem": "f2_bainbridge_t1",
+      "decision": "REJECT",
+      "heard_note": "Collapsed 'Bethe's' to 1-syllable 'Bets' (/b\u025bts/).",
+      "text": "Bainbridge was furious \u2014 he knew Bethe's math had settled the sky question, and worried Fermi's joke was spooking the guards.",
+      "spoken_chars": 125,
+      "duration_s": 8.0,
+      "lufs_integrated": -19.9,
+      "scribe_match_pct": 100.0,
+      "history_item_id": "SUJntt7JGPqX4WfNZd6P",
+      "request_id": "2heBRlDfX0eaJPBqmj9Q",
+      "character_cost_header": "55",
+      "settings_sent": {
+        "stability": 0.5,
+        "similarity_boost": 0.78,
+        "style": 0.3,
+        "speed": 0.98,
+        "use_speaker_boost": true
+      },
+      "settings_applied": {
+        "stability": 0.5
+      },
+      "mp3_sha256": "b9aa546c990368ed3100c105af52b5b85b11ebad8da9ea9e119bce77574ceb2b",
+      "wav_sha256": "70297c25f1fa14881959185a7755141330f93fee7fbef3b90d9bbd46c462dcc4"
+    },
+    {
+      "defect_id": "F2",
+      "stem": "f2_bainbridge_t2",
+      "decision": "REJECT",
+      "heard_note": "Collapsed 'Bethe's' to 1-syllable 'Bets' (/b\u025bts/).",
+      "text": "Bainbridge was furious \u2014 he knew Bethe's math had settled the sky question, and worried Fermi's joke was spooking the guards.",
+      "spoken_chars": 125,
+      "duration_s": 8.16,
+      "lufs_integrated": -19.4,
+      "scribe_match_pct": 100.0,
+      "history_item_id": "a7puCYGuQZyUU4eFBn5y",
+      "request_id": "tSFui6uC7JzOA9coX0Bi",
+      "character_cost_header": "55",
+      "settings_sent": {
+        "stability": 0.5,
+        "similarity_boost": 0.78,
+        "style": 0.3,
+        "speed": 0.98,
+        "use_speaker_boost": true
+      },
+      "settings_applied": {
+        "stability": 0.5
+      },
+      "mp3_sha256": "66fc1220c22d3699e43dc119e7d339f003105ceeb7fb63785960ef57fe4b6293",
+      "wav_sha256": "7a5630563f1289d0a3735443a14c5686e6c09393259898c2b15d55425d56c2ad"
+    },
+    {
+      "defect_id": "F2",
+      "stem": "f2_bainbridge_t3",
+      "decision": "REJECT (3-take cap reached)",
+      "heard_note": "Collapsed 'Bethe's' to 1-syllable 'Bets' (/b\u025bts/). Stopped at 3-take cap; preserved v01 'BET-tuh's' in ch03_v02 rather than degrading to 'Bets'.",
+      "text": "Bainbridge was furious \u2014 he knew Bethe's math had settled the sky question, and worried Fermi's joke was spooking the guards.",
+      "spoken_chars": 125,
+      "duration_s": 8.4,
+      "lufs_integrated": -19.4,
+      "scribe_match_pct": 100.0,
+      "history_item_id": "XSGjeiuFy4kEIcCikl4p",
+      "request_id": "wyMCVlJfQzNIRr8VkCc0",
+      "character_cost_header": "55",
+      "settings_sent": {
+        "stability": 0.5,
+        "similarity_boost": 0.78,
+        "style": 0.3,
+        "speed": 0.98,
+        "use_speaker_boost": true
+      },
+      "settings_applied": {
+        "stability": 0.5
+      },
+      "mp3_sha256": "83f34becf537d97224e7df560603caa02c6e26c9488327b9ecd2524f5ab9ef67",
+      "wav_sha256": "5572b98e8cb2cfc2373dbd6e8730762ad6dd1bb85875f6948c54bf33a0c828b8"
+    },
+    {
+      "defect_id": "F3",
+      "stem": "f3_silent_t1",
+      "decision": "KEEP (spliced into ch03_v02)",
+      "heard_note": "Crisp 'silent' (distinct final /t/) and full 'cheeks.' (/s/ preserved by keeping full 4.160 s clip).",
+      "text": "Nothing at all \u2014 just silent, radiant heat on your cheeks.",
+      "spoken_chars": 58,
+      "duration_s": 4.16,
+      "lufs_integrated": -20.8,
+      "scribe_match_pct": 100.0,
+      "history_item_id": "zjrX1LczY9VgHAX1pGH7",
+      "request_id": "1fYgdGWA9ZpHzmHob9EB",
+      "character_cost_header": "26",
+      "settings_sent": {
+        "stability": 0.5,
+        "similarity_boost": 0.78,
+        "style": 0.3,
+        "speed": 0.98,
+        "use_speaker_boost": true
+      },
+      "settings_applied": {
+        "stability": 0.5
+      },
+      "mp3_sha256": "d11da1f2558316f897fa865a35ed8f03385aeb1220fe00b54de59236bdf9ce88",
+      "wav_sha256": "b2e291bb336defa09d23e6280d7d55ca43f6ddff5bc99bd8d6dff86b99063e3e"
+    },
+    {
+      "defect_id": "F4",
+      "stem": "f4_equations_t1",
+      "decision": "REJECT",
+      "heard_note": "Pronounced 'Bethe' as 'BET-tuh' (same error as v01).",
+      "text": "The equations of Bethe, Konopinski, and Teller had held.",
+      "spoken_chars": 56,
+      "duration_s": 3.68,
+      "lufs_integrated": -18.6,
+      "scribe_match_pct": 100.0,
+      "history_item_id": "Xf7BOH2QO4zqyUkkYuT5",
+      "request_id": "UP1wP6GDSSAnLw1ejLcm",
+      "character_cost_header": "25",
+      "settings_sent": {
+        "stability": 0.5,
+        "similarity_boost": 0.78,
+        "style": 0.3,
+        "speed": 0.98,
+        "use_speaker_boost": true
+      },
+      "settings_applied": {
+        "stability": 0.5
+      },
+      "mp3_sha256": "51c0ad2d4631fced86b64aeffcdd99c45092213d4c5c4175489b362b02de2bfb",
+      "wav_sha256": "688b3ee04d8fafb7b37b817c1b34af76ef893e76d0afd514ac9e401fdaabee86"
+    },
+    {
+      "defect_id": "F4",
+      "stem": "f4_equations_t2",
+      "decision": "KEEP (spliced into ch04_v02)",
+      "heard_note": "Clean 'BAY-tuh' matching Parts 02 & 03 ('Hans BAY-tuh', 'with BAY-tuh').",
+      "text": "The equations of Bethe, Konopinski, and Teller had held.",
+      "spoken_chars": 56,
+      "duration_s": 3.44,
+      "lufs_integrated": -19.3,
+      "scribe_match_pct": 100.0,
+      "history_item_id": "pypR5yyW9SUqGdlS2T1e",
+      "request_id": "dYlP1Bsi2f4FfJniuHBS",
+      "character_cost_header": "25",
+      "settings_sent": {
+        "stability": 0.5,
+        "similarity_boost": 0.78,
+        "style": 0.3,
+        "speed": 0.98,
+        "use_speaker_boost": true
+      },
+      "settings_applied": {
+        "stability": 0.5
+      },
+      "mp3_sha256": "8f3eb7ffb9076e255d3a64a6d4d992923fac45d1ae590be14a3375b303afd923",
+      "wav_sha256": "8bcf60abf59d767118f6a7ae612cab298be221aac824d84cecb3e84fa2cf6f3f"
+    }
+  ],
+  "review_clips_nas": [
+    {
+      "path": "review_clips_v02/clip_01_join1_p1_to_p2.mp3",
+      "sha256": "26f8039c519b0fa8a54059054afd4cda2c0eeaa84974bac8b53c53cd832283ac",
+      "bytes": 192812
+    },
+    {
+      "path": "review_clips_v02/clip_02_f1_and_join3_p3_to_p4.mp3",
+      "sha256": "603888b6d4064181fb62e4ddd0d1c7b96467d8391d619c556fd230ef7de5fc21",
+      "bytes": 247724
+    },
+    {
+      "path": "review_clips_v02/clip_03_f2_v01_preserved_in_ch03_v02.mp3",
+      "sha256": "2095cbef4232244938fa193deb9d06235bd0b9662582ccd534a00b464fce2d04",
+      "bytes": 233132
+    },
+    {
+      "path": "review_clips_v02/clip_04_f3_silent_spliced_in_ch03_v02.mp3",
+      "sha256": "e549e763f91330e5e3986ef1384c49800349b5cf7594228ceb77d908601654d0",
+      "bytes": 233132
+    },
+    {
+      "path": "review_clips_v02/clip_05_join4_p4_to_p5.mp3",
+      "sha256": "f55754449d432af8404168db033bd720b46b325b8a188f430eb5849cbe38305e",
+      "bytes": 177068
+    },
+    {
+      "path": "review_clips_v02/clip_06_f4_bethe_spliced_in_ch04_v02.mp3",
+      "sha256": "9103714298b6eb4de62c0fa1de764ca41c929ea258b5d3ab57d3e64f69cd6ef0",
+      "bytes": 233132
+    },
+    {
+      "path": "review_clips_v02/clip_07_ch04_tail_untouched.mp3",
+      "sha256": "282b7d639e179b05dfefeb2e8de431d02707864a8bc50339487a7bf19be76c73",
+      "bytes": 102956
+    }
+  ],
+  "vo_pass": false,
+  "parked_reason": "F2 ('Bethe's') exhausted the 3-take cap with all 3 takes collapsing to 1-syllable 'Bets'; F1, F3, and F4 are fixed and spliced cleanly into v02. Parked for Chief ruling on F2 and independent review/PASS."
+}
