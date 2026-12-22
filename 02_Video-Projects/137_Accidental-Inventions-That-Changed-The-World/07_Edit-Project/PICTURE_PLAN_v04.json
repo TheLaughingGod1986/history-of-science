@@ -204,14 +204,15 @@
       "film_offset_s": 0.0,
       "rows": 26,
       "flow_omni_1_2_flash": 12,
-      "flow_veo_3_1_lite_lower_priority": 14,
       "chapter_or_end_card": 0,
       "start_stills_needed": 26,
-      "video_credits_try1_planned": 228,
+      "video_credits_try1_planned": 298,
       "still_credits_try1_provisional_if_0cr": 0,
       "video_credits_try1_standard_lite_ref": 298,
       "overlays": 21,
-      "holds_outside_4_6s": []
+      "holds_outside_4_6s": [],
+      "flow_veo_3_1_lite": 14,
+      "cost_scenario": "alt_d_99_lite_plus_33_v04_as_is_omni"
     },
     {
       "part": "02",
@@ -221,14 +222,15 @@
       "film_offset_s": 123.54,
       "rows": 27,
       "flow_omni_1_2_flash": 5,
-      "flow_veo_3_1_lite_lower_priority": 21,
       "chapter_or_end_card": 1,
       "start_stills_needed": 26,
-      "video_credits_try1_planned": 102,
+      "video_credits_try1_planned": 207,
       "still_credits_try1_provisional_if_0cr": 0,
       "video_credits_try1_standard_lite_ref": 207,
       "overlays": 11,
-      "holds_outside_4_6s": []
+      "holds_outside_4_6s": [],
+      "flow_veo_3_1_lite": 21,
+      "cost_scenario": "alt_d_99_lite_plus_33_v04_as_is_omni"
     },
     {
       "part": "03",
@@ -238,14 +240,15 @@
       "film_offset_s": 255.32,
       "rows": 22,
       "flow_omni_1_2_flash": 7,
-      "flow_veo_3_1_lite_lower_priority": 14,
       "chapter_or_end_card": 1,
       "start_stills_needed": 21,
-      "video_credits_try1_planned": 138,
+      "video_credits_try1_planned": 208,
       "still_credits_try1_provisional_if_0cr": 0,
       "video_credits_try1_standard_lite_ref": 208,
       "overlays": 9,
-      "holds_outside_4_6s": []
+      "holds_outside_4_6s": [],
+      "flow_veo_3_1_lite": 14,
+      "cost_scenario": "alt_d_99_lite_plus_33_v04_as_is_omni"
     },
     {
       "part": "04",
@@ -255,14 +258,15 @@
       "film_offset_s": 358.14,
       "rows": 26,
       "flow_omni_1_2_flash": 4,
-      "flow_veo_3_1_lite_lower_priority": 21,
       "chapter_or_end_card": 1,
       "start_stills_needed": 25,
-      "video_credits_try1_planned": 78,
+      "video_credits_try1_planned": 183,
       "still_credits_try1_provisional_if_0cr": 0,
       "video_credits_try1_standard_lite_ref": 183,
       "overlays": 16,
-      "holds_outside_4_6s": []
+      "holds_outside_4_6s": [],
+      "flow_veo_3_1_lite": 21,
+      "cost_scenario": "alt_d_99_lite_plus_33_v04_as_is_omni"
     },
     {
       "part": "05",
@@ -272,14 +276,15 @@
       "film_offset_s": 484.24,
       "rows": 28,
       "flow_omni_1_2_flash": 3,
-      "flow_veo_3_1_lite_lower_priority": 23,
       "chapter_or_end_card": 2,
       "start_stills_needed": 26,
-      "video_credits_try1_planned": 54,
+      "video_credits_try1_planned": 169,
       "still_credits_try1_provisional_if_0cr": 0,
       "video_credits_try1_standard_lite_ref": 169,
       "overlays": 17,
-      "holds_outside_4_6s": []
+      "holds_outside_4_6s": [],
+      "flow_veo_3_1_lite": 23,
+      "cost_scenario": "alt_d_99_lite_plus_33_v04_as_is_omni"
     }
   ],
   "shorts": [
@@ -293,13 +298,14 @@
       "total_cut_s": 18.74,
       "rows": 5,
       "flow_omni_1_2_flash": 2,
-      "flow_veo_3_1_lite_lower_priority": 2,
       "reuse_frame0": 1,
       "start_stills_needed": 4,
-      "video_credits_try1_planned": 36,
+      "video_credits_try1_planned": 46,
       "still_credits_try1_provisional_if_0cr": 0,
       "video_credits_try1_standard_lite_ref": 46,
-      "overlays": 4
+      "overlays": 4,
+      "flow_veo_3_1_lite": 2,
+      "cost_scenario": "alt_d_99_lite_plus_33_v04_as_is_omni"
     },
     {
       "short": "S02",
@@ -311,13 +317,14 @@
       "total_cut_s": 18.65,
       "rows": 5,
       "flow_omni_1_2_flash": 0,
-      "flow_veo_3_1_lite_lower_priority": 4,
       "reuse_frame0": 1,
       "start_stills_needed": 4,
-      "video_credits_try1_planned": 0,
+      "video_credits_try1_planned": 20,
       "still_credits_try1_provisional_if_0cr": 0,
       "video_credits_try1_standard_lite_ref": 20,
-      "overlays": 3
+      "overlays": 3,
+      "flow_veo_3_1_lite": 4,
+      "cost_scenario": "alt_d_99_lite_plus_33_v04_as_is_omni"
     }
   ],
   "totals": {
@@ -326,19 +333,15 @@
     "omni_1_2_flash_rows": 33,
     "omni_6s_rows": 26,
     "omni_8s_rows": 7,
-    "veo_lite_lower_priority_rows": 99,
     "card_rows": 5,
     "loop_reuse_rows": 2,
     "start_stills_needed_total": 132,
     "start_stills_16x9": 124,
     "start_stills_9x16": 8,
     "explorer_rows": 4,
-    "video_credits_try1_planned_lp": 636,
     "still_credits_try1_provisional_if_0cr_confirmed": 0,
     "still_credits_confirmed": true,
     "combined_credits_confirmed": true,
-    "video_planning_estimate_1_5x_bounded_retry_lp": 954,
-    "video_planning_estimate_2x_retry_lp": 1272,
     "video_credits_try1_standard_lite_reference_only": 1131,
     "unknown_pricing_items": [],
     "cap_or_reservation_notice": "Live Flow UI prices verified 22 Dec 2026 (0 credits spent, no Create) and ledger reconciled (orbit-with-ben 584ccd690f). Generation remains unauthorized (generation_authorized=false, cap=0 cr) pending Chief review and explicit pilot cap.",
@@ -367,7 +370,13 @@
     "pilot_first_route_p2a_explorer_escalated_132_scenario_credits": 714,
     "pilot_first_route_p2b_full_pilot_then_explorer_132_scenario_credits": 750,
     "pilot_first_route_p3a_full_pilot_then_30_tight_omni_132_scenario_credits": 1077,
-    "pilot_first_route_p3b_mixed_pilot_then_30_tight_omni_132_scenario_credits": 1062
+    "pilot_first_route_p3b_mixed_pilot_then_30_tight_omni_132_scenario_credits": 1062,
+    "veo_lite_rows": 99,
+    "video_credits_try1_planned": 1131,
+    "combined_credits_try1_planned": 1131,
+    "cost_scenario": "alt_d_99_lite_plus_33_v04_as_is_omni",
+    "selected_scenario_available": true,
+    "confirmation_scope": "Arithmetic at attributed 22 Dec recorded prices for selected available Alt D only; not a live balance guarantee, reservation, production-route approval or spend authorization."
   },
   "companions": {
     "overlay_timeline": "07_Edit-Project/OVERLAY_TIMELINE_v04.json",
@@ -402,5 +411,69 @@
       "S01:R1",
       "S02:R1"
     ]
+  },
+  "historical_unavailable_lower_priority": {
+    "available": false,
+    "confirmed": false,
+    "reason": "Lower Priority absent in the recorded 22 Dec Flow UI. Historical estimates only; excluded from active costs. Raw boards and ASSET_MANIFEST_v04.json retain original source labels and estimates as evidence, never a commission.",
+    "per_part": [
+      {
+        "part": "01",
+        "flow_veo_3_1_lite_lower_priority": 14,
+        "video_credits_try1_planned": 228
+      },
+      {
+        "part": "02",
+        "flow_veo_3_1_lite_lower_priority": 21,
+        "video_credits_try1_planned": 102
+      },
+      {
+        "part": "03",
+        "flow_veo_3_1_lite_lower_priority": 14,
+        "video_credits_try1_planned": 138
+      },
+      {
+        "part": "04",
+        "flow_veo_3_1_lite_lower_priority": 21,
+        "video_credits_try1_planned": 78
+      },
+      {
+        "part": "05",
+        "flow_veo_3_1_lite_lower_priority": 23,
+        "video_credits_try1_planned": 54
+      }
+    ],
+    "shorts": [
+      {
+        "short": "S01",
+        "flow_veo_3_1_lite_lower_priority": 2,
+        "video_credits_try1_planned": 36
+      },
+      {
+        "short": "S02",
+        "flow_veo_3_1_lite_lower_priority": 4,
+        "video_credits_try1_planned": 0
+      }
+    ],
+    "totals": {
+      "video_credits_try1_planned_lp": 636,
+      "video_planning_estimate_1_5x_bounded_retry_lp": 954,
+      "video_planning_estimate_2x_retry_lp": 1272,
+      "veo_lite_lower_priority_rows": 99
+    }
+  },
+  "active_cost_scenario": {
+    "id": "alt_d_99_lite_plus_33_v04_as_is_omni",
+    "available": true,
+    "purpose": "Available-price budget baseline matching v04 Omni durations; NOT a production commission or selection over the separate alternatives.",
+    "lite_model": "Veo 3.1 - Lite",
+    "lite_credits_per_attempt": 5,
+    "omni_model": "Omni 1.2 Flash",
+    "omni_resolution": "720p",
+    "duration_policy": "Preserve raw Omni clip_seconds; historical Lower Priority rows priced as standard Lite.",
+    "prices_evidence": "07_Edit-Project/FLOW_PRICING_LIVE_2026-12-22_J6232.json",
+    "consumer_rule": "Consumers must explicitly select active_cost_scenario.id and use the matching per_part/shorts cost_scenario. Raw boards and ASSET_MANIFEST_v04.json are historical geometry/timing/source evidence, not active pricing or generation instructions.",
+    "generation_authorized": false,
+    "authorized_spend_cap_credits": 0
   }
 }

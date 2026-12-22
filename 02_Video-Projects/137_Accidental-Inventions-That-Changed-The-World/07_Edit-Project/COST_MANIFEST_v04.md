@@ -121,3 +121,30 @@ After the 5-row pilot finishes and all 5 accepted pilot clips (`P1:01`, `P1:04a.
   - Explorer character lock (4 rows: `P2:04.1`, `P2:04.2`, `P5:05.1`, `P5:05.2`): `01_Character/05_Generation-References/hos-explorer-reference-v01.jpg` (`24659dc1...`)
 - **Reusable HOS 137 video/still plates:** `0` (`04_Generated-Clips/01_Raw/` empty).
 - **Pre-commission gate:** `generation_authorized: false`, `authorized_spend_cap_credits: 0`. No bulk or pilot spend is approved. Next step is Chief review of this corrected pricing package and (if approved) a separate explicit commission + credit cap for the bounded 5-row pilot.
+
+## J6606 active cost normalization (22 Dec 2026)
+
+The active machine-readable cost scenario is explicitly
+`alt_d_99_lite_plus_33_v04_as_is_omni`: the available-price v04 accounting
+baseline, with 99 standard Lite attempts at 5 credits and 33 Omni attempts
+at the raw board durations. Parts 01–05 cost 298 / 207 / 208 / 183 / 169;
+Shorts S01 / S02 cost 46 / 20. The active video and combined first-attempt
+sums are both **1,131 credits** (stills 0). This accounting baseline does not
+commission that route over the other alternatives above.
+
+Each active segment and the totals name that exact `cost_scenario`. Consumers
+must select `active_cost_scenario.id` explicitly. Lower Priority counts and
+the old 636 / 954 / 1272 estimates now live only in
+`historical_unavailable_lower_priority` (`available=false`, `confirmed=false`),
+outside active confirmed totals. Raw v04 boards, timing, source labels and the
+asset manifest retain their historical values; they are evidence, never active
+pricing or a generation commission. The original UI observations remain
+attributed to Gemini; this correction makes no new UI price claim.
+
+`verify_flow_pricing_v04.py` now checks active segment membership, scenario
+selection, standard Lite availability/prices, every segment cost, their sum,
+confirmation flags and preservation of the excluded LP history against the
+seven raw boards. `python3 -m unittest tests.test_hos137_flow_pricing -v`
+runs the real verifier in disposable film copies, including corrupt costs for
+all seven segments and unavailable LP costs reintroduced into confirmed totals.
+Generation remains unauthorized and the cap remains 0 credits.

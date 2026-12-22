@@ -59,6 +59,93 @@ def check(cond: bool, msg: str, errors: list[str]) -> None:
         errors.append(msg)
 
 
+
+ACTIVE_SCENARIO = "alt_d_99_lite_plus_33_v04_as_is_omni"
+
+
+def verify_active_costs(plan: dict, live: dict, segments: list[tuple[str, list[dict]]], errors: list[str]) -> None:
+    """Price active segments from raw rows; historical LP labels are not prices.
+
+    Only Alt D is the active accounting baseline. Other alternatives remain
+    separate scenarios, with no production routing or spend authorization.
+    """
+    active = plan.get("active_cost_scenario", {})
+    pt = plan["totals"]
+    ui = live["live_ui_prices_x1"]
+    check(active.get("id") == ACTIVE_SCENARIO, "active scenario must explicitly select available Alt D", errors)
+    check(active.get("available") is True, "active scenario must be available", errors)
+    check(active.get("generation_authorized") is False and active.get("authorized_spend_cap_credits") == 0,
+          "active scenario must not authorize generation/spend", errors)
+    check(active.get("lite_model") == "Veo 3.1 - Lite" and active.get("lite_credits_per_attempt") == LITE_FLAT_CR,
+          "active scenario must use standard 5-credit Lite", errors)
+    check(active.get("omni_model") == "Omni 1.2 Flash" and active.get("omni_resolution") == "720p",
+          "active scenario must use recorded 720p Omni", errors)
+    check(ui.get("veo_3_1_lite_lower_priority_present") is False and pt.get("veo_lite_lower_priority_available") is False,
+          "Lower Priority availability must agree with recorded absent UI", errors)
+    check(pt.get("cost_scenario") == ACTIVE_SCENARIO and pt.get("selected_scenario_available") is True,
+          "active totals scenario/availability mismatch", errors)
+    check(pt.get("combined_credits_confirmed") is True and pt.get("still_credits_confirmed") is True
+          and pt.get("unknown_pricing_items") == [], "active price confirmation flags mismatch", errors)
+    # No unavailable estimates may be reintroduced alongside confirmed active totals.
+    check(not any("_lp" in k or "lower_priority" in k for k in pt if k != "veo_lite_lower_priority_available"),
+          "unavailable LP field in active confirmed totals", errors)
+    historical = plan.get("historical_unavailable_lower_priority", {})
+    check(historical.get("available") is False and historical.get("confirmed") is False,
+          "historical Lower Priority estimates must be explicitly unavailable/unconfirmed", errors)
+
+    expected_keys = [key for key, _ in segments]
+    records = plan["per_part"] + plan["shorts"]
+    record_keys = ["part-" + r["part"] if "part" in r else r["short"] for r in records]
+    check(record_keys == expected_keys, "active segment membership/order mismatch", errors)
+    total = 0
+    historical_total = 0
+    total_lite = 0
+    for key, rows in segments:
+        matches = [r for r, rk in zip(records, record_keys) if rk == key]
+        check(len(matches) == 1, f"{key}: expected exactly one active cost record", errors)
+        if len(matches) != 1:
+            continue
+        rec = matches[0]
+        lite = [r for r in rows if r["source_kind"] == "flow_veo_3_1_lite_lower_priority"]
+        omni = [r for r in rows if r["source_kind"] == "flow_omni_1_2_flash"]
+        omni_cost = sum(omni_720p_price(int(r["clip_seconds"])) for r in omni)
+        total_lite += len(lite)
+        historical_total += omni_cost
+        expected = len(lite) * LITE_FLAT_CR + omni_cost
+        total += expected
+        aspect = "9:16" if key.startswith("S") else "16:9"
+        check(ui["veo_3_1_lite"][aspect] == {"4s": 5, "6s": 5, "8s": 5},
+              f"{key}: recorded Lite prices differ from active standard price", errors)
+        check(rec.get("cost_scenario") == ACTIVE_SCENARIO, f"{key}: explicit cost scenario mismatch", errors)
+        for field, value in {
+            "rows": len(rows), "flow_veo_3_1_lite": len(lite),
+            "flow_omni_1_2_flash": len(omni), "start_stills_needed": len(lite) + len(omni),
+            "video_credits_try1_planned": expected, "video_credits_try1_standard_lite_ref": expected,
+            "still_credits_try1_provisional_if_0cr": 0,
+        }.items():
+            check(rec.get(field) == value, f"{key}.{field}: got {rec.get(field)}, expected {value}", errors)
+        check("flow_veo_3_1_lite_lower_priority" not in rec, f"{key}: historical LP model count in active record", errors)
+        group, ident = ("shorts", "short") if key.startswith("S") else ("per_part", "part")
+        old = [r for r in historical.get(group, []) if r.get(ident) == rec[ident]]
+        check(len(old) == 1 and old[0].get("video_credits_try1_planned") == omni_cost
+              and old[0].get("flow_veo_3_1_lite_lower_priority") == len(lite),
+              f"{key}: historical LP estimate not preserved", errors)
+    check(sum(r.get("video_credits_try1_planned", 0) for r in records) == total,
+          "active segment sum mismatch", errors)
+    for field in ("video_credits_try1_planned", "combined_credits_try1_planned",
+                  "video_credits_try1_standard_lite_reference_only", "alt_d_upfront_99_lite_33_v04_as_is_scenario_credits"):
+        check(pt.get(field) == total, f"active totals.{field}: got {pt.get(field)}, expected {total}", errors)
+    for field in ("still_credits_try1_provisional_if_0cr_confirmed", "still_credits_try1_live_confirmed"):
+        check(pt.get(field) == 0, f"active totals.{field} must be zero", errors)
+    check(pt.get("veo_lite_rows") == total_lite, "active Lite row count mismatch", errors)
+    check(historical.get("totals") == {
+        "video_credits_try1_planned_lp": historical_total,
+        "video_planning_estimate_1_5x_bounded_retry_lp": math.ceil(historical_total * 1.5),
+        "video_planning_estimate_2x_retry_lp": historical_total * 2,
+        "veo_lite_lower_priority_rows": total_lite,
+    }, "historical LP totals not preserved", errors)
+
+
 def main() -> int:
     errors: list[str] = []
 
@@ -81,6 +168,7 @@ def main() -> int:
     check(expected_slider["10s"] == 30 and expected_slider["11s"] == 36 and expected_slider["15s"] == 60, "Piecewise kink check", errors)
 
     # 3. Recompute everything directly from the 7 raw v04 plate boards
+    raw_segments: list[tuple[str, list[dict]]] = []
     all_gen: list[dict] = []
     all_rows = 0
     all_non_gen = 0
@@ -89,6 +177,7 @@ def main() -> int:
     for seg_name, seg_key, path in SEGMENT_FILES:
         board = json.loads(path.read_text())
         plates = board["plates"]
+        raw_segments.append((seg_key, plates))
         gen = [r for r in plates if r["source_kind"] in ("flow_omni_1_2_flash", "flow_veo_3_1_lite_lower_priority")]
         non_gen = [r for r in plates if r not in gen]
         lite_rows = [r for r in gen if r["source_kind"] == "flow_veo_3_1_lite_lower_priority"]
@@ -248,6 +337,8 @@ def main() -> int:
     for label, got, exp in plan_checks:
         check(got == exp, f"{label}: got {got}, expected {exp}", errors)
 
+    verify_active_costs(plan, live, raw_segments, errors)
+
     # 6. Ledger reconciliation arithmetic
     bal = live["live_balance_and_ledger_reconciliation"]
     res_sum = sum(r["remaining_reserved_credits"] for r in bal["open_shared_pool_reservations"])
@@ -288,6 +379,7 @@ def main() -> int:
     print(f"  Rows: {all_rows} total = {len(all_gen)} generated ({len(v04_lite)} Lite + {len(v04_omni)} Omni; {len(exp_all)} Explorer) + {all_non_gen} non-generated")
     print(f"  Stills: 132 (124 16:9 + 8 9:16) = 0 cr")
     print(f"  Omni 720p piecewise UI: 3s-10s = 3 cr/s (9-30 cr); 11s-15s = +6 cr/s (36, 42, 48, 54, 60 cr)")
+    print("  Active available Alt D: parts=298/207/208/183/169; Shorts=46/20; sum=1131 cr; historical LP excluded")
     print(f"  Alternative upfront mixes (132 attempts): Alt A={alt_a} | Alt B={alt_b} | Alt C={alt_c} (hard={alt_c_hard}) | Alt D={alt_d}")
     print(f"  Cumulative after 132 Lite ({all_lite}): +4 Exp={cum_b} | +33 Tight={cum_c} (hard={cum_c_hard}) | +33 As-Is={cum_d}")
     print(f"  5-row pilot: Lite-only={pilot_lite} | Alt mixed={pilot_alt_mixed} | Cum +Exp={pilot_cum_exp} | Cum +3 Omni={pilot_cum_3}")
