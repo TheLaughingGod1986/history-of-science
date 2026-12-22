@@ -228,6 +228,18 @@ class Verdict(unittest.TestCase):
                 self.passes(f"measured {value} units", f"measured {spoken} units")
                 self.passes(f"measured {spoken} units", f"measured {value} units")
 
+    def test_short_hundreds_preserve_compound_boundaries(self):
+        for spoken, written in (
+            ("in twenty-one twenty-five", "in 2125"),
+            ("in twenty-two thirty-six", "in 2236"),
+            ("one forty-second of the sample", "one 42nd of the sample"),
+            ("two thirty-first of the sample", "two 31st of the sample"),
+            ("one forty-second", "one forty second"),
+        ):
+            with self.subTest(spoken=spoken):
+                self.passes(spoken, written)
+                self.passes(written, spoken)
+
     def test_short_hundreds_do_not_waive_changes(self):
         self.fails("measured 240 units", "measured two forty-one units")
         self.fails("measured two hundred units", "measured two units")

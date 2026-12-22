@@ -369,7 +369,7 @@ def norm(text: str) -> list[str]:
     # A comma or sentence boundary deliberately cannot join two separate numbers.
     unit = r"(?:one|two|three|four|five|six|seven|eight|nine)"
     tens = r"(?:twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety)"
-    short = rf"\b({unit})[ -]+({tens}(?:[ -]+{unit})?|oh[ -]+{unit})\b"
+    short = rf"(?<![\w-])({unit})[ -]+({tens}(?:[ -]+{unit})?|oh[ -]+{unit})(?![\w-])"
 
     def short_value(match):
         head, tail = match.groups()
@@ -377,7 +377,16 @@ def norm(text: str) -> list[str]:
         value = sum(SMALL_VALUES.get(w, TENS_VALUES.get(w, 0)) for w in parts)
         return str(SMALL_VALUES[head] * 100 + value)
 
-    text = re.sub(short, short_value, text)
+    def bounded_short_value(match):
+        # Do not take a suffix/prefix out of a larger spoken number or ordinal.
+        before = re.search(r"([a-z]+)[ -]+$", text[:match.start()])
+        after = re.match(r"[ -]+([a-z]+)", text[match.end():])
+        if (before and before[1] in NUMBER_WORDS) or (
+                after and (after[1] in NUMBER_WORDS or after[1] in ORDINAL_WORDS)):
+            return match[0]
+        return short_value(match)
+
+    text = re.sub(short, bounded_short_value, text)
     words = re.sub(r"[^a-z0-9' -]+", " ", text).replace("-", " ").split()
     pieces = [p.strip("'") for w in words for p in ALIASES.get(w, w).split()]
     return [p for p in canonical_dates(numbers([p for p in pieces if p])) if p]
