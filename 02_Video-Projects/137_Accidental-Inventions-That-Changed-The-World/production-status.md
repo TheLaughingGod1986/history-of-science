@@ -1660,3 +1660,41 @@ Repository validation: `check_all.sh 02_Video-Projects/137_Accidental-Inventions
   - **Combined 3-arm sheets:** `hos_137_thumbs_v02_preview_ABC.jpg` (`4f527d94553c1182...`), `hos_137_thumbs_v02_family_ABC.jpg` (`16973f44909efd9d...`), `hos_137_thumbs_v02_badge_168_ABC.jpg` (`caf4dc3ab1eb650d...`).
   - **Preserved originals verified untouched:** `hos_137_thumb_A_nearly_trashed_v01.jpg` (`46d533102872497c...`), `hos_137_thumb_C_100x_too_big_plate01.jpg` (`6f58cf7547187f33...`, create evidence `2399ae6b9b545164...`).
 - **Next:** Independent `packaging_panel.py` critique + decision queued for the exact revised 3-arm set (`A v02 / B v01 / C v01`) with title, hook, and description; J6233 remains held pending panel decision and elected Chief (Codex) final pick. No upload, no Studio test, no PASS claimed by worker.
+
+
+## J6606 — active Flow costs correction, 22 Dec 2026
+
+Active Alt D accounting baseline: parts 298/207/208/183/169 plus Shorts 46/20 = 1,131 credits. LP estimates preserved separately as unavailable/unconfirmed history. Raw boards, VO/script locks and scenario alternatives preserved. Independent review required; generation_authorized=false, cap=0.
+
+Pricing verifier output:
+
+```text
+PASS — HOS 137 Flow pricing arithmetic verified directly from all 7 raw v04 boards:
+  Rows: 139 total = 132 generated (99 Lite + 33 Omni; 4 Explorer) + 7 non-generated
+  Stills: 132 (124 16:9 + 8 9:16) = 0 cr
+  Omni 720p piecewise UI: 3s-10s = 3 cr/s (9-30 cr); 11s-15s = +6 cr/s (36, 42, 48, 54, 60 cr)
+  Active available Alt D: parts=298/207/208/183/169; Shorts=46/20; sum=1131 cr; historical LP excluded
+  Alternative upfront mixes (132 attempts): Alt A=660 | Alt B=709 | Alt C=1062 (hard=1023) | Alt D=1131
+  Cumulative after 132 Lite (660): +4 Exp=729 | +33 Tight=1227 (hard=1188) | +33 As-Is=1296
+  5-row pilot: Lite-only=25 | Alt mixed=64 | Cum +Exp=43 | Cum +3 Omni=79
+  Pilot-first full 132 rows (5 clips reused, consumed pilot counted): P1=660 | P2a=714 | P2b=750 | P3a=1077 | P3b=1062
+  Ledger: live=9980 cr (584ccd690f), prior=9965 cr (+15 unexplained), open_res=15 cr -> 9965 cr unreserved
+  Authorization: generation_authorized=false, authorized_spend_cap_credits=0
+```
+
+Additional checks:
+
+```text
+11 real-CLI regression tests: OK (including seven corrupt segment costs and unavailable LP in confirmed totals)
+37 status files and BOARD.json are in order
+PASS  02_Video-Projects/137_Accidental-Inventions-That-Changed-The-World/11_Upload-Package/PACKAGE_MANIFEST.json
+review:script: PASS 91.8/100
+gate:episode: PASS (9/9)
+check_all.sh: SOME CHECKS FAILED
+FAIL  02_Video-Projects/011_Surgery-Before-Anaesthesia/11_Upload-Package/PACKAGE_MANIFEST.json
+   FAIL [schedule.past] schedule is in the past
+```
+
+The aggregate check is not a PASS: its sole failure is the pre-existing unrelated film 011 schedule.past error. All other check_all sections passed. No gate was relaxed. No new price observation, generation, credit use, media change or YouTube operation.
+
+Full repository tests with process inspection enabled: `Ran 545 tests; OK (skipped=3)` (exit 0). The three existing skips require the shared studio checkout beside the isolated worktree. Logs: `~/_desk/J6606-tests-unrestricted.log`; aggregate checks: `~/_desk/J6606-checks.log`.
