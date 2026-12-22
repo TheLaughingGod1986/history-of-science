@@ -1,0 +1,74 @@
+{
+  "job": "J6347",
+  "video_id": "AL_-qlWko_g",
+  "authority": "Ben (11 Dec 2026 retention-trim rule + 18 Dec 2026 chat sweep) + Chief ruling (orbit-with-ben jobs/reviews/J6347/CHIEF_RULING.md) for Cut A only",
+  "cut_saved_by": "gemini",
+  "editor_saved_utc": "2026-12-18T09:48:33Z",
+  "removed_seconds": 19.998,
+  "removed_nominal_seconds": 20.0,
+  "removed_frames_24fps": 480,
+  "original_timecode_24fps": "0:06:00-0:26:00",
+  "video_segments_ms": [
+    {"start": 0, "end": 6041},
+    {"start": 26039, "end": 540583}
+  ],
+  "before_duration": "9:01",
+  "before_length_seconds": 541,
+  "before_duration_ms": 540625,
+  "after_duration": "8:41",
+  "after_length_seconds": 521,
+  "actual_duration_ms": 520583,
+  "readback_utc": "2026-12-18T09:56:46Z",
+  "processing": "VIDEO_PROCESSING_STATUS_EDITED",
+  "privacy": "VIDEO_PRIVACY_PUBLIC (unchanged)",
+  "test": "T023 (experimentId=2) CREATOR_EXPERIMENT_STATE_FINISHED (CREATOR_EXPERIMENT_RESULT_STATE_NOT_ENOUGH_DATA, Arm 1 retained); none running (unchanged)",
+  "before_retention": {
+    "source": "YouTube Analytics (18 Dec 2026 snapshot; orbit-with-ben jobs/reviews/J6347/CHIEF_RULING.md)",
+    "views": 162,
+    "impressions_approx": 1170,
+    "curve_pct": {
+      "0:05": 102,
+      "0:10": 75,
+      "0:16": 68,
+      "0:21": 61,
+      "0:27": 51,
+      "0:32": 49,
+      "0:32_to_0:54_hold": "46-51%"
+    }
+  },
+  "description_sha256": "a375f31756122ad801d4da8d7becb7e80b31e1e1dadf1deff760a6d1fff2d69a",
+  "description_file": "11_Upload-Package/Descriptions/periodic_table_long_description_v03.txt",
+  "description_original_unchanged": "11_Upload-Package/Descriptions/periodic_table_long_description_v02.txt",
+  "chapters_file": "11_Upload-Package/Chapters/periodic_table_long_chapters_v03.txt",
+  "chapters": [
+    "0:00 Why the Four Elements Failed",
+    "1:05 Lavoisier, Triads and Newlands' Octaves",
+    "2:29 Measuring Atomic Weight",
+    "4:01 Why Mendeleev Left Empty Gaps (1869)",
+    "6:11 The Discovery of Gallium (1875)"
+  ],
+  "description_change": "Only chapter timestamps shifted -20s; all surrounding live description text preserved byte-for-byte. All 4 shifted chapters (1:05, 2:29, 4:01, 6:11) visually verified on their parchment chapter cards in Studio Editor.",
+  "captions": {
+    "creator_manual_tracks": 0,
+    "before_track": "AL_-qlWko_g:en:asr: (TRANSLATION_SOURCE_AUTOMATIC, en-GB display group)",
+    "after_readback_utc": "2026-12-18T09:58:10Z",
+    "status": "regenerating_async (old ASR track cleared after edit completion; non-primary asset regeneration verified in J6356 7-day readback)"
+  },
+  "end_screen": {
+    "before_start_ms": 520625,
+    "after_start_ms": 500627,
+    "duration_ms": 20000,
+    "ends_ms": 520627,
+    "targets": [
+      "video:frP_YrNShsU",
+      "playlist:PLEbpfUzWzcXU",
+      "subscribe"
+    ],
+    "change": "YouTube auto-shifted -19998ms (520625ms -> 500627ms); all 3 elements intact, no manual edit needed."
+  },
+  "revert_to_original_offered": false,
+  "revert_note": "Studio Save dialog stated edits are permanent and cannot be undone (Google Takeout only); post-edit Editor more menu offers only Keyboard shortcuts (no Revert to original option).",
+  "channel_audit": "86 videos, 0 errors (npm run channel:audit, 2026-12-18T09:57Z)",
+  "followup_readback_job": "J6356",
+  "media_review": "Cut boundaries (0:06:00-0:26:00) verified against master waveform & faster-whisper (zero clipped words on spliced test audio), Studio Editor waveform & preview jump (5.888s -> 26.043s), and post-edit Studio Editor chapter card frames (1:05, 2:29, 4:01, 6:11). No public playback."
+}
