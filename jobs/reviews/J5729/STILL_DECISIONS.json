@@ -1,0 +1,47 @@
+{
+  "job": "J5729",
+  "parent_job": "J5717",
+  "producer": "claudecode",
+  "producer_pr": "HOS#1056",
+  "producer_head": "4abfcae602a0bcb81ba0082b7a8c2325721ecd09",
+  "reviewer": "gemini",
+  "reviewer_role": "worker (independent non-producer under Chief claude 2026-12-22T20:10Z ruling)",
+  "reviewed_at_utc": "2026-12-22T21:00:00Z",
+  "input_capability": "still_image_only (read_file MediaResolution=high on native 1376x768 PNGs; no audio or moving-video input claimed)",
+  "overall_verdict": "KEEP",
+  "picture_stage_pass": false,
+  "video_authorised": false,
+  "j5717_closes_without_another_ruling": true,
+  "rows": [
+    {
+      "row_id": "P2:08a",
+      "version": "v02",
+      "nas_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5729_recovered_P2_08a_v02/P2_08a_start_v02.png",
+      "sha256": "506c71b9f42d159af5eccc6a3d35427851573d20de739ebdc0504914ded62ed7",
+      "dimensions": [1376, 768],
+      "verdict": "KEEP",
+      "accepted_scope": "start_anchor_only",
+      "reason": "Recovered without Create (media 7b021cd6, generation baa9849a, prompt sha bcb56b35). Clear 1842 Georgia office scene: Long holds white cloth over seated patient's nose and mouth; unlabelled amber bottle; blank pad/book; clear air; zero text; textual reconstruction qualification retained."
+    },
+    {
+      "row_id": "P4:09b",
+      "version": "v02",
+      "nas_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5729_corrected_starts_v02/P4_09b_start_v02.png",
+      "sha256": "031b750154e5f7e3acfdf1c1b7203823b19bfa3eda6f9f2df0c7d740626e2435",
+      "dimensions": [1376, 768],
+      "verdict": "KEEP",
+      "accepted_scope": "start_anchor_only",
+      "reason": "Chief FIX test not met: SOURCES_v01.md has no 1846 inhaler drawing, earlier M0011572 filename is absent on Wikimedia Commons and was replaced in J2659/J5667_facts_v02 by museum-copy photo squire_L0057829.jpg (lower sloping side tubulure above base rim, not base floor). P4:09b v02 puts the hose neck cleanly on the lower bell flask side below the plain chamber-flask joint, with clear sponge, clear glass/air, zero text, and strong Liston likeness (liston_L0012831.jpg)."
+    },
+    {
+      "row_id": "P5:04b",
+      "version": "v02",
+      "nas_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5729_corrected_starts_v02/P5_04b_start_v02.png",
+      "sha256": "7a2d6cd8a62d193b3bc9cd88b69e51e913606ea419da8b71072abb4d6444c270",
+      "dimensions": [1376, 768],
+      "verdict": "KEEP",
+      "accepted_scope": "start_anchor_only",
+      "reason": "Chief FIX test not met: contemporary 1840s Edinburgh portraits of Simpson show dark neckwear and a dark bow tie (Hill & Adamson calotype 1843-1847, National Galleries of Scotland 67683, File:Sir James Young Simpson 1843-47.jpg; Archer 1848 life lithograph Wellcome V0005446). Dining table is completely free of papers/text, clear air, warm evening lighting, suitable age-36 Simpson reconstruction. Continuity note: J5744 (HOS PR #1082) also accepted white-cravat P5:04b v03 (12b2bf4c) with accepted siblings P5:05a (J5897) and P5:05b (J5903)."
+    }
+  ]
+}
