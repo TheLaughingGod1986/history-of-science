@@ -1,0 +1,4277 @@
+{
+  "verdict": "PASS",
+  "terminal_loop": null,
+  "video": "",
+  "rules": {
+    "kind_fail": "computer[- ]?(reconstruction|model|generated|simulation|graphic)|\\bsimulation\\b|\\bdiagram|\\bchart\\b|\\bgraph\\b|\\bschematic|\\bannotated\\b|\\blabell?ed\\b|\\bscreen ?shot|\\bwireframe|\\bcad\\b|\\binfographic",
+    "kind_warn": "\\bartist|\\billustration|\\bconcept\\b|\\brender|\\banimation\\b|\\bmap\\b|\\bmosaic\\b|\\bcomposite\\b",
+    "upscale_fail": 2.35,
+    "upscale_warn": 2.0,
+    "max_reuse": 2,
+    "max_stretches": 5,
+    "same_stretch": 10.0,
+    "pixels": "not run (no video)"
+  },
+  "failed": [],
+  "warn": [
+    {
+      "cut": 0,
+      "row": null,
+      "source": "flow_P1_01a.mp4",
+      "title": "3D cartoon Flow plate",
+      "t": 2.65,
+      "at": "0:03",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": 0.0
+    },
+    {
+      "cut": 1,
+      "row": null,
+      "source": "flow_P1_02a.mp4",
+      "title": "3D cartoon Flow plate",
+      "t": 6.66,
+      "at": "0:07",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": 0.0
+    },
+    {
+      "cut": 2,
+      "row": null,
+      "source": "cg_P1_03a.mp4",
+      "title": "house code graphic, own render",
+      "t": 8.86,
+      "at": "0:09",
+      "fail": [],
+      "warn": [
+        "kind of picture: 'house code graphic, own render' (render), look at it full size",
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": null
+    },
+    {
+      "cut": 3,
+      "row": null,
+      "source": "cg_P1_03a2.mp4",
+      "title": "house code graphic, own render",
+      "t": 12.16,
+      "at": "0:12",
+      "fail": [],
+      "warn": [
+        "kind of picture: 'house code graphic, own render' (render), look at it full size",
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": null
+    },
+    {
+      "cut": 4,
+      "row": null,
+      "source": "flow_P1_04a.mp4",
+      "title": "3D cartoon Flow plate",
+      "t": 17.29,
+      "at": "0:17",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": 0.0
+    },
+    {
+      "cut": 5,
+      "row": null,
+      "source": "flow_P1_04b.mp4",
+      "title": "3D cartoon Flow plate",
+      "t": 22.13,
+      "at": "0:22",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": null
+    },
+    {
+      "cut": 6,
+      "row": null,
+      "source": "flow_P1_05a.mp4",
+      "title": "3D cartoon Flow plate",
+      "t": 26.87,
+      "at": "0:27",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": 0.0
+    },
+    {
+      "cut": 7,
+      "row": null,
+      "source": "cg_P1_05b.mp4",
+      "title": "house code graphic, own render",
+      "t": 30.84,
+      "at": "0:31",
+      "fail": [],
+      "warn": [
+        "kind of picture: 'house code graphic, own render' (render), look at it full size",
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": null
+    },
+    {
+      "cut": 8,
+      "row": null,
+      "source": "flow_P1_06a.mp4",
+      "title": "3D cartoon Flow plate",
+      "t": 34.47,
+      "at": "0:34",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": 0.0
+    },
+    {
+      "cut": 9,
+      "row": null,
+      "source": "flow_P1_06b.mp4",
+      "title": "3D cartoon Flow plate",
+      "t": 38.52,
+      "at": "0:39",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": 0.0
+    },
+    {
+      "cut": 10,
+      "row": null,
+      "source": "flow_P1_06b2.mp4",
+      "title": "3D cartoon Flow plate",
+      "t": 42.02,
+      "at": "0:42",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": 0.0
+    },
+    {
+      "cut": 11,
+      "row": null,
+      "source": "flow_P1_07a.mp4",
+      "title": "3D cartoon Flow plate",
+      "t": 45.83,
+      "at": "0:46",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": 0.0
+    },
+    {
+      "cut": 12,
+      "row": null,
+      "source": "flow_P1_08a.mp4",
+      "title": "3D cartoon Flow plate",
+      "t": 50.77,
+      "at": "0:51",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": 0.0
+    },
+    {
+      "cut": 13,
+      "row": null,
+      "source": "cg_P1_09a.mp4",
+      "title": "house code graphic, own render",
+      "t": 54.92,
+      "at": "0:55",
+      "fail": [],
+      "warn": [
+        "kind of picture: 'house code graphic, own render' (render), look at it full size",
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": null
+    },
+    {
+      "cut": 14,
+      "row": null,
+      "source": "cg_P1_10a.mp4",
+      "title": "house code graphic, own render",
+      "t": 59.16,
+      "at": "0:59",
+      "fail": [],
+      "warn": [
+        "kind of picture: 'house code graphic, own render' (render), look at it full size",
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": null
+    },
+    {
+      "cut": 15,
+      "row": null,
+      "source": "cg_P1_11a.mp4",
+      "title": "house code graphic, own render",
+      "t": 64.63,
+      "at": "1:05",
+      "fail": [],
+      "warn": [
+        "kind of picture: 'house code graphic, own render' (render), look at it full size",
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": null
+    },
+    {
+      "cut": 16,
+      "row": null,
+      "source": "cg_P1_11b.mp4",
+      "title": "house code graphic, own render",
+      "t": 68.84,
+      "at": "1:09",
+      "fail": [],
+      "warn": [
+        "kind of picture: 'house code graphic, own render' (render), look at it full size",
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": null
+    },
+    {
+      "cut": 17,
+      "row": null,
+      "source": "cg_P1_11b2.mp4",
+      "title": "house code graphic, own render",
+      "t": 72.0,
+      "at": "1:12",
+      "fail": [],
+      "warn": [
+        "kind of picture: 'house code graphic, own render' (render), look at it full size",
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": null
+    },
+    {
+      "cut": 18,
+      "row": null,
+      "source": "flow_P1_12a.mp4",
+      "title": "3D cartoon Flow plate",
+      "t": 75.17,
+      "at": "1:15",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": 0.0
+    },
+    {
+      "cut": 19,
+      "row": null,
+      "source": "flow_P1_12b.mp4",
+      "title": "3D cartoon Flow plate",
+      "t": 79.06,
+      "at": "1:19",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": 0.0
+    },
+    {
+      "cut": 20,
+      "row": null,
+      "source": "flow_P1_13a.mp4",
+      "title": "3D cartoon Flow plate",
+      "t": 83.51,
+      "at": "1:24",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": 0.0
+    },
+    {
+      "cut": 21,
+      "row": null,
+      "source": "flow_P1_13b.mp4",
+      "title": "3D cartoon Flow plate",
+      "t": 87.4,
+      "at": "1:27",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": 0.0
+    },
+    {
+      "cut": 22,
+      "row": null,
+      "source": "flow_P1_14a.mp4",
+      "title": "3D cartoon Flow plate",
+      "t": 91.07,
+      "at": "1:31",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": 0.0
+    },
+    {
+      "cut": 23,
+      "row": null,
+      "source": "card_P2_K.mp4",
+      "title": "house chapter / end card",
+      "t": 93.31,
+      "at": "1:33",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": null
+    },
+    {
+      "cut": 24,
+      "row": null,
+      "source": "flow_P2_15a.mp4",
+      "title": "3D cartoon Flow plate",
+      "t": 96.19,
+      "at": "1:36",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": 0.0
+    },
+    {
+      "cut": 25,
+      "row": null,
+      "source": "cg_P2_16a.mp4",
+      "title": "house code graphic, own render",
+      "t": 100.3,
+      "at": "1:40",
+      "fail": [],
+      "warn": [
+        "kind of picture: 'house code graphic, own render' (render), look at it full size",
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": null
+    },
+    {
+      "cut": 26,
+      "row": null,
+      "source": "cg_P2_16b.mp4",
+      "title": "house code graphic, own render",
+      "t": 104.76,
+      "at": "1:45",
+      "fail": [],
+      "warn": [
+        "kind of picture: 'house code graphic, own render' (render), look at it full size",
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": null
+    },
+    {
+      "cut": 27,
+      "row": null,
+      "source": "flow_P2_17a.mp4",
+      "title": "3D cartoon Flow plate",
+      "t": 109.31,
+      "at": "1:49",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": 0.0
+    },
+    {
+      "cut": 28,
+      "row": null,
+      "source": "cg_P2_18a.mp4",
+      "title": "house code graphic, own render",
+      "t": 112.88,
+      "at": "1:53",
+      "fail": [],
+      "warn": [
+        "kind of picture: 'house code graphic, own render' (render), look at it full size",
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": null
+    },
+    {
+      "cut": 29,
+      "row": null,
+      "source": "cg_P2_18a2.mp4",
+      "title": "house code graphic, own render",
+      "t": 116.13,
+      "at": "1:56",
+      "fail": [],
+      "warn": [
+        "kind of picture: 'house code graphic, own render' (render), look at it full size",
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": null
+    },
+    {
+      "cut": 30,
+      "row": null,
+      "source": "cg_P2_19a.mp4",
+      "title": "house code graphic, own render",
+      "t": 120.32,
+      "at": "2:00",
+      "fail": [],
+      "warn": [
+        "kind of picture: 'house code graphic, own render' (render), look at it full size",
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": null
+    },
+    {
+      "cut": 31,
+      "row": null,
+      "source": "cg_P2_20a.mp4",
+      "title": "house code graphic, own render",
+      "t": 125.61,
+      "at": "2:06",
+      "fail": [],
+      "warn": [
+        "kind of picture: 'house code graphic, own render' (render), look at it full size",
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": null
+    },
+    {
+      "cut": 32,
+      "row": null,
+      "source": "cg_P2_20b.mp4",
+      "title": "house code graphic, own render",
+      "t": 129.94,
+      "at": "2:10",
+      "fail": [],
+      "warn": [
+        "kind of picture: 'house code graphic, own render' (render), look at it full size",
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": null
+    },
+    {
+      "cut": 33,
+      "row": null,
+      "source": "cg_P2_20b2.mp4",
+      "title": "house code graphic, own render",
+      "t": 133.72,
+      "at": "2:14",
+      "fail": [],
+      "warn": [
+        "kind of picture: 'house code graphic, own render' (render), look at it full size",
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": null
+    },
+    {
+      "cut": 34,
+      "row": null,
+      "source": "cg_P2_21a.mp4",
+      "title": "house code graphic, own render",
+      "t": 137.89,
+      "at": "2:18",
+      "fail": [],
+      "warn": [
+        "kind of picture: 'house code graphic, own render' (render), look at it full size",
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": null
+    },
+    {
+      "cut": 35,
+      "row": null,
+      "source": "cg_P2_22a.mp4",
+      "title": "house code graphic, own render",
+      "t": 141.84,
+      "at": "2:22",
+      "fail": [],
+      "warn": [
+        "kind of picture: 'house code graphic, own render' (render), look at it full size",
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": null
+    },
+    {
+      "cut": 36,
+      "row": null,
+      "source": "cg_P2_22b.mp4",
+      "title": "house code graphic, own render",
+      "t": 146.05,
+      "at": "2:26",
+      "fail": [],
+      "warn": [
+        "kind of picture: 'house code graphic, own render' (render), look at it full size",
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": null
+    },
+    {
+      "cut": 37,
+      "row": null,
+      "source": "flow_P2_23a.mp4",
+      "title": "3D cartoon Flow plate",
+      "t": 150.16,
+      "at": "2:30",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": 0.0
+    },
+    {
+      "cut": 38,
+      "row": null,
+      "source": "cg_P2_24a.mp4",
+      "title": "house code graphic, own render",
+      "t": 153.67,
+      "at": "2:34",
+      "fail": [],
+      "warn": [
+        "kind of picture: 'house code graphic, own render' (render), look at it full size",
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": null
+    },
+    {
+      "cut": 39,
+      "row": null,
+      "source": "cg_P2_24a2.mp4",
+      "title": "house code graphic, own render",
+      "t": 157.47,
+      "at": "2:37",
+      "fail": [],
+      "warn": [
+        "kind of picture: 'house code graphic, own render' (render), look at it full size",
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": null
+    },
+    {
+      "cut": 40,
+      "row": null,
+      "source": "cg_P2_24b.mp4",
+      "title": "house code graphic, own render",
+      "t": 161.68,
+      "at": "2:42",
+      "fail": [],
+      "warn": [
+        "kind of picture: 'house code graphic, own render' (render), look at it full size",
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": null
+    },
+    {
+      "cut": 41,
+      "row": null,
+      "source": "flow_P2_25a.mp4",
+      "title": "3D cartoon Flow plate",
+      "t": 165.57,
+      "at": "2:46",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": 0.0
+    },
+    {
+      "cut": 42,
+      "row": null,
+      "source": "flow_P2_25b.mp4",
+      "title": "3D cartoon Flow plate",
+      "t": 169.97,
+      "at": "2:50",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": 0.0
+    },
+    {
+      "cut": 43,
+      "row": null,
+      "source": "flow_P2_26a.mp4",
+      "title": "3D cartoon Flow plate",
+      "t": 174.52,
+      "at": "2:55",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": 0.0
+    },
+    {
+      "cut": 44,
+      "row": null,
+      "source": "flow_P2_26a2.mp4",
+      "title": "3D cartoon Flow plate",
+      "t": 177.75,
+      "at": "2:58",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": 0.0
+    },
+    {
+      "cut": 45,
+      "row": null,
+      "source": "flow_P2_27a.mp4",
+      "title": "3D cartoon Flow plate",
+      "t": 181.35,
+      "at": "3:01",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": 0.0
+    },
+    {
+      "cut": 46,
+      "row": null,
+      "source": "flow_P2_27b.mp4",
+      "title": "3D cartoon Flow plate",
+      "t": 186.12,
+      "at": "3:06",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": 0.0
+    },
+    {
+      "cut": 47,
+      "row": null,
+      "source": "flow_P2_28a.mp4",
+      "title": "3D cartoon Flow plate",
+      "t": 191.08,
+      "at": "3:11",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": 0.0
+    },
+    {
+      "cut": 48,
+      "row": null,
+      "source": "cg_P2_28b.mp4",
+      "title": "house code graphic, own render",
+      "t": 194.8,
+      "at": "3:15",
+      "fail": [],
+      "warn": [
+        "kind of picture: 'house code graphic, own render' (render), look at it full size",
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": null
+    },
+    {
+      "cut": 49,
+      "row": null,
+      "source": "flow_P2_28b2.mp4",
+      "title": "3D cartoon Flow plate",
+      "t": 198.64,
+      "at": "3:19",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": 0.0
+    },
+    {
+      "cut": 50,
+      "row": null,
+      "source": "flow_P2_29a.mp4",
+      "title": "3D cartoon Flow plate",
+      "t": 203.39,
+      "at": "3:23",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": 0.0
+    },
+    {
+      "cut": 51,
+      "row": null,
+      "source": "archive_LA602_COVER.jpg",
+      "title": "archive photograph (see plan archive list)",
+      "t": 208.26,
+      "at": "3:28",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": null
+    },
+    {
+      "cut": 52,
+      "row": null,
+      "source": "flow_P2_29b2.mp4",
+      "title": "3D cartoon Flow plate",
+      "t": 211.67,
+      "at": "3:32",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": 0.0
+    },
+    {
+      "cut": 53,
+      "row": null,
+      "source": "archive_LA602_COVER.jpg",
+      "title": "archive photograph (see plan archive list)",
+      "t": 214.09,
+      "at": "3:34",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": null
+    },
+    {
+      "cut": 54,
+      "row": null,
+      "source": "cg_P2_30b.mp4",
+      "title": "house code graphic, own render",
+      "t": 218.27,
+      "at": "3:38",
+      "fail": [],
+      "warn": [
+        "kind of picture: 'house code graphic, own render' (render), look at it full size",
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": null
+    },
+    {
+      "cut": 55,
+      "row": null,
+      "source": "flow_P2_31a.mp4",
+      "title": "3D cartoon Flow plate",
+      "t": 221.82,
+      "at": "3:42",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": 0.0
+    },
+    {
+      "cut": 56,
+      "row": null,
+      "source": "flow_P2_32a.mp4",
+      "title": "3D cartoon Flow plate",
+      "t": 223.35,
+      "at": "3:43",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": 0.0
+    },
+    {
+      "cut": 57,
+      "row": null,
+      "source": "flow_P2_33a.mp4",
+      "title": "3D cartoon Flow plate",
+      "t": 224.66,
+      "at": "3:45",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": 0.0
+    },
+    {
+      "cut": 58,
+      "row": null,
+      "source": "flow_P2_34a.mp4",
+      "title": "3D cartoon Flow plate",
+      "t": 227.4,
+      "at": "3:47",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": 0.0
+    },
+    {
+      "cut": 59,
+      "row": null,
+      "source": "flow_P2_34b.mp4",
+      "title": "3D cartoon Flow plate",
+      "t": 231.26,
+      "at": "3:51",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": 0.0
+    },
+    {
+      "cut": 60,
+      "row": null,
+      "source": "flow_P2_34b2.mp4",
+      "title": "3D cartoon Flow plate",
+      "t": 234.42,
+      "at": "3:54",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": 0.0
+    },
+    {
+      "cut": 61,
+      "row": null,
+      "source": "card_P3_K.mp4",
+      "title": "house chapter / end card",
+      "t": 236.16,
+      "at": "3:56",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": null
+    },
+    {
+      "cut": 62,
+      "row": null,
+      "source": "archive_LOS_ALAMOS_1940S.jpg",
+      "title": "archive photograph (see plan archive list)",
+      "t": 239.43,
+      "at": "3:59",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": null
+    },
+    {
+      "cut": 63,
+      "row": null,
+      "source": "flow_P3_35b.mp4",
+      "title": "3D cartoon Flow plate",
+      "t": 244.51,
+      "at": "4:05",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": 0.0
+    },
+    {
+      "cut": 64,
+      "row": null,
+      "source": "cg_P3_36a.mp4",
+      "title": "house code graphic, own render",
+      "t": 249.03,
+      "at": "4:09",
+      "fail": [],
+      "warn": [
+        "kind of picture: 'house code graphic, own render' (render), look at it full size",
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": null
+    },
+    {
+      "cut": 65,
+      "row": null,
+      "source": "cg_P3_36b.mp4",
+      "title": "house code graphic, own render",
+      "t": 253.71,
+      "at": "4:14",
+      "fail": [],
+      "warn": [
+        "kind of picture: 'house code graphic, own render' (render), look at it full size",
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": null
+    },
+    {
+      "cut": 66,
+      "row": null,
+      "source": "flow_P3_37a.mp4",
+      "title": "3D cartoon Flow plate",
+      "t": 258.42,
+      "at": "4:18",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": 0.0
+    },
+    {
+      "cut": 67,
+      "row": null,
+      "source": "flow_P3_37b.mp4",
+      "title": "3D cartoon Flow plate",
+      "t": 262.9,
+      "at": "4:23",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": 0.0
+    },
+    {
+      "cut": 68,
+      "row": null,
+      "source": "flow_P3_37b2.mp4",
+      "title": "3D cartoon Flow plate",
+      "t": 266.75,
+      "at": "4:27",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": 0.0
+    },
+    {
+      "cut": 69,
+      "row": null,
+      "source": "flow_P3_38a.mp4",
+      "title": "3D cartoon Flow plate",
+      "t": 270.1,
+      "at": "4:30",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": 0.0
+    },
+    {
+      "cut": 70,
+      "row": null,
+      "source": "cg_P3_39a.mp4",
+      "title": "house code graphic, own render",
+      "t": 274.1,
+      "at": "4:34",
+      "fail": [],
+      "warn": [
+        "kind of picture: 'house code graphic, own render' (render), look at it full size",
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": null
+    },
+    {
+      "cut": 71,
+      "row": null,
+      "source": "cg_P3_39b.mp4",
+      "title": "house code graphic, own render",
+      "t": 277.5,
+      "at": "4:38",
+      "fail": [],
+      "warn": [
+        "kind of picture: 'house code graphic, own render' (render), look at it full size",
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": null
+    },
+    {
+      "cut": 72,
+      "row": null,
+      "source": "cg_P3_40a.mp4",
+      "title": "house code graphic, own render",
+      "t": 280.44,
+      "at": "4:40",
+      "fail": [],
+      "warn": [
+        "kind of picture: 'house code graphic, own render' (render), look at it full size",
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": null
+    },
+    {
+      "cut": 73,
+      "row": null,
+      "source": "cg_P3_40b.mp4",
+      "title": "house code graphic, own render",
+      "t": 283.82,
+      "at": "4:44",
+      "fail": [],
+      "warn": [
+        "kind of picture: 'house code graphic, own render' (render), look at it full size",
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": null
+    },
+    {
+      "cut": 74,
+      "row": null,
+      "source": "cg_P3_40c.mp4",
+      "title": "house code graphic, own render",
+      "t": 288.21,
+      "at": "4:48",
+      "fail": [],
+      "warn": [
+        "kind of picture: 'house code graphic, own render' (render), look at it full size",
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": null
+    },
+    {
+      "cut": 75,
+      "row": null,
+      "source": "cg_P3_41a.mp4",
+      "title": "house code graphic, own render",
+      "t": 293.45,
+      "at": "4:53",
+      "fail": [],
+      "warn": [
+        "kind of picture: 'house code graphic, own render' (render), look at it full size",
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": null
+    },
+    {
+      "cut": 76,
+      "row": null,
+      "source": "cg_P3_41b.mp4",
+      "title": "house code graphic, own render",
+      "t": 298.07,
+      "at": "4:58",
+      "fail": [],
+      "warn": [
+        "kind of picture: 'house code graphic, own render' (render), look at it full size",
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": null
+    },
+    {
+      "cut": 77,
+      "row": null,
+      "source": "cg_P3_41c.mp4",
+      "title": "house code graphic, own render",
+      "t": 302.85,
+      "at": "5:03",
+      "fail": [],
+      "warn": [
+        "kind of picture: 'house code graphic, own render' (render), look at it full size",
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": null
+    },
+    {
+      "cut": 78,
+      "row": null,
+      "source": "flow_P3_42a.mp4",
+      "title": "3D cartoon Flow plate",
+      "t": 306.81,
+      "at": "5:07",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": 0.0
+    },
+    {
+      "cut": 79,
+      "row": null,
+      "source": "flow_P3_43a.mp4",
+      "title": "3D cartoon Flow plate",
+      "t": 308.98,
+      "at": "5:09",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": 0.0
+    },
+    {
+      "cut": 80,
+      "row": null,
+      "source": "cg_P3_44a.mp4",
+      "title": "house code graphic, own render",
+      "t": 311.31,
+      "at": "5:11",
+      "fail": [],
+      "warn": [
+        "kind of picture: 'house code graphic, own render' (render), look at it full size",
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": null
+    },
+    {
+      "cut": 81,
+      "row": null,
+      "source": "cg_P3_44b.mp4",
+      "title": "house code graphic, own render",
+      "t": 315.09,
+      "at": "5:15",
+      "fail": [],
+      "warn": [
+        "kind of picture: 'house code graphic, own render' (render), look at it full size",
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": null
+    },
+    {
+      "cut": 82,
+      "row": null,
+      "source": "cg_P3_44c.mp4",
+      "title": "house code graphic, own render",
+      "t": 320.04,
+      "at": "5:20",
+      "fail": [],
+      "warn": [
+        "kind of picture: 'house code graphic, own render' (render), look at it full size",
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": null
+    },
+    {
+      "cut": 83,
+      "row": null,
+      "source": "flow_P3_45a.mp4",
+      "title": "3D cartoon Flow plate",
+      "t": 324.5,
+      "at": "5:24",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": 0.0
+    },
+    {
+      "cut": 84,
+      "row": null,
+      "source": "cg_P3_45b.mp4",
+      "title": "house code graphic, own render",
+      "t": 328.74,
+      "at": "5:29",
+      "fail": [],
+      "warn": [
+        "kind of picture: 'house code graphic, own render' (render), look at it full size",
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": null
+    },
+    {
+      "cut": 85,
+      "row": null,
+      "source": "cg_P3_46a.mp4",
+      "title": "house code graphic, own render",
+      "t": 334.12,
+      "at": "5:34",
+      "fail": [],
+      "warn": [
+        "kind of picture: 'house code graphic, own render' (render), look at it full size",
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": null
+    },
+    {
+      "cut": 86,
+      "row": null,
+      "source": "flow_P3_47a.mp4",
+      "title": "3D cartoon Flow plate",
+      "t": 338.39,
+      "at": "5:38",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": 0.0
+    },
+    {
+      "cut": 87,
+      "row": null,
+      "source": "cg_P3_48a.mp4",
+      "title": "house code graphic, own render",
+      "t": 342.78,
+      "at": "5:43",
+      "fail": [],
+      "warn": [
+        "kind of picture: 'house code graphic, own render' (render), look at it full size",
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": null
+    },
+    {
+      "cut": 88,
+      "row": null,
+      "source": "cg_P3_48b.mp4",
+      "title": "house code graphic, own render",
+      "t": 347.55,
+      "at": "5:48",
+      "fail": [],
+      "warn": [
+        "kind of picture: 'house code graphic, own render' (render), look at it full size",
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": null
+    },
+    {
+      "cut": 89,
+      "row": null,
+      "source": "cg_P3_48c.mp4",
+      "title": "house code graphic, own render",
+      "t": 351.04,
+      "at": "5:51",
+      "fail": [],
+      "warn": [
+        "kind of picture: 'house code graphic, own render' (render), look at it full size",
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": null
+    },
+    {
+      "cut": 90,
+      "row": null,
+      "source": "cg_P3_48c2.mp4",
+      "title": "house code graphic, own render",
+      "t": 354.17,
+      "at": "5:54",
+      "fail": [],
+      "warn": [
+        "kind of picture: 'house code graphic, own render' (render), look at it full size",
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": null
+    },
+    {
+      "cut": 91,
+      "row": null,
+      "source": "flow_P3_49a.mp4",
+      "title": "3D cartoon Flow plate",
+      "t": 356.7,
+      "at": "5:57",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": 0.0
+    },
+    {
+      "cut": 92,
+      "row": null,
+      "source": "flow_P3_49b.mp4",
+      "title": "3D cartoon Flow plate",
+      "t": 360.31,
+      "at": "6:00",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": 0.0
+    },
+    {
+      "cut": 93,
+      "row": null,
+      "source": "flow_P3_50a.mp4",
+      "title": "3D cartoon Flow plate",
+      "t": 364.49,
+      "at": "6:04",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": 0.0
+    },
+    {
+      "cut": 94,
+      "row": null,
+      "source": "flow_P3_50b.mp4",
+      "title": "3D cartoon Flow plate",
+      "t": 368.09,
+      "at": "6:08",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": 0.0
+    },
+    {
+      "cut": 95,
+      "row": null,
+      "source": "flow_P3_51a.mp4",
+      "title": "3D cartoon Flow plate",
+      "t": 371.67,
+      "at": "6:12",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": 0.0
+    },
+    {
+      "cut": 96,
+      "row": null,
+      "source": "card_P4_K.mp4",
+      "title": "house chapter / end card",
+      "t": 373.56,
+      "at": "6:14",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": null
+    },
+    {
+      "cut": 97,
+      "row": null,
+      "source": "archive_TRINITY_TOWER.jpg",
+      "title": "archive photograph (see plan archive list)",
+      "t": 375.97,
+      "at": "6:16",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": null
+    },
+    {
+      "cut": 98,
+      "row": null,
+      "source": "flow_P4_52b.mp4",
+      "title": "3D cartoon Flow plate",
+      "t": 379.75,
+      "at": "6:20",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": 0.0
+    },
+    {
+      "cut": 99,
+      "row": null,
+      "source": "flow_P4_52b2.mp4",
+      "title": "3D cartoon Flow plate",
+      "t": 383.6,
+      "at": "6:24",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": 0.0
+    },
+    {
+      "cut": 100,
+      "row": null,
+      "source": "flow_P4_53a.mp4",
+      "title": "3D cartoon Flow plate",
+      "t": 388.0,
+      "at": "6:28",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": 0.0
+    },
+    {
+      "cut": 101,
+      "row": null,
+      "source": "flow_P4_53b.mp4",
+      "title": "3D cartoon Flow plate",
+      "t": 391.88,
+      "at": "6:32",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": 0.0
+    },
+    {
+      "cut": 102,
+      "row": null,
+      "source": "flow_P4_53b2.mp4",
+      "title": "3D cartoon Flow plate",
+      "t": 395.13,
+      "at": "6:35",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": 0.0
+    },
+    {
+      "cut": 103,
+      "row": null,
+      "source": "archive_BASE_CAMP_1945.jpg",
+      "title": "archive photograph (see plan archive list)",
+      "t": 398.62,
+      "at": "6:39",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": null
+    },
+    {
+      "cut": 104,
+      "row": null,
+      "source": "flow_P4_54b.mp4",
+      "title": "3D cartoon Flow plate",
+      "t": 402.62,
+      "at": "6:43",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": 0.0
+    },
+    {
+      "cut": 105,
+      "row": null,
+      "source": "flow_P4_54c.mp4",
+      "title": "3D cartoon Flow plate",
+      "t": 406.49,
+      "at": "6:46",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": 0.0
+    },
+    {
+      "cut": 106,
+      "row": null,
+      "source": "flow_P4_54c2.mp4",
+      "title": "3D cartoon Flow plate",
+      "t": 409.88,
+      "at": "6:50",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": 0.0
+    },
+    {
+      "cut": 107,
+      "row": null,
+      "source": "flow_P4_55a.mp4",
+      "title": "3D cartoon Flow plate",
+      "t": 412.96,
+      "at": "6:53",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": 0.0
+    },
+    {
+      "cut": 108,
+      "row": null,
+      "source": "flow_P4_55b.mp4",
+      "title": "3D cartoon Flow plate",
+      "t": 417.2,
+      "at": "6:57",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": 0.0
+    },
+    {
+      "cut": 109,
+      "row": null,
+      "source": "flow_P4_56a.mp4",
+      "title": "3D cartoon Flow plate",
+      "t": 421.76,
+      "at": "7:02",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": 0.0
+    },
+    {
+      "cut": 110,
+      "row": null,
+      "source": "flow_P4_56b.mp4",
+      "title": "3D cartoon Flow plate",
+      "t": 425.54,
+      "at": "7:06",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": 0.0
+    },
+    {
+      "cut": 111,
+      "row": null,
+      "source": "flow_P4_57a.mp4",
+      "title": "3D cartoon Flow plate",
+      "t": 430.1,
+      "at": "7:10",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": 0.0
+    },
+    {
+      "cut": 112,
+      "row": null,
+      "source": "archive_TRINITY_FIREBALL_016S.jpg",
+      "title": "archive photograph (see plan archive list)",
+      "t": 434.27,
+      "at": "7:14",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": null
+    },
+    {
+      "cut": 113,
+      "row": null,
+      "source": "flow_P4_57b2.mp4",
+      "title": "3D cartoon Flow plate",
+      "t": 437.65,
+      "at": "7:18",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": 0.0
+    },
+    {
+      "cut": 114,
+      "row": null,
+      "source": "flow_P4_58a.mp4",
+      "title": "3D cartoon Flow plate",
+      "t": 440.63,
+      "at": "7:21",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": 0.0
+    },
+    {
+      "cut": 115,
+      "row": null,
+      "source": "flow_P4_59a.mp4",
+      "title": "3D cartoon Flow plate",
+      "t": 444.41,
+      "at": "7:24",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": 0.0
+    },
+    {
+      "cut": 116,
+      "row": null,
+      "source": "cg_P4_60a.mp4",
+      "title": "house code graphic, own render",
+      "t": 448.72,
+      "at": "7:29",
+      "fail": [],
+      "warn": [
+        "kind of picture: 'house code graphic, own render' (render), look at it full size",
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": null
+    },
+    {
+      "cut": 117,
+      "row": null,
+      "source": "cg_P4_60a2.mp4",
+      "title": "house code graphic, own render",
+      "t": 451.98,
+      "at": "7:32",
+      "fail": [],
+      "warn": [
+        "kind of picture: 'house code graphic, own render' (render), look at it full size",
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": null
+    },
+    {
+      "cut": 118,
+      "row": null,
+      "source": "flow_P4_61a.mp4",
+      "title": "3D cartoon Flow plate",
+      "t": 455.5,
+      "at": "7:36",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": 0.0
+    },
+    {
+      "cut": 119,
+      "row": null,
+      "source": "flow_P4_61b.mp4",
+      "title": "3D cartoon Flow plate",
+      "t": 459.06,
+      "at": "7:39",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": null
+    },
+    {
+      "cut": 120,
+      "row": null,
+      "source": "flow_P4_61b2.mp4",
+      "title": "3D cartoon Flow plate",
+      "t": 462.62,
+      "at": "7:43",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": null
+    },
+    {
+      "cut": 121,
+      "row": null,
+      "source": "flow_P4_62a.mp4",
+      "title": "3D cartoon Flow plate",
+      "t": 466.12,
+      "at": "7:46",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": null
+    },
+    {
+      "cut": 122,
+      "row": null,
+      "source": "cg_P4_62a2.mp4",
+      "title": "house code graphic, own render",
+      "t": 469.13,
+      "at": "7:49",
+      "fail": [],
+      "warn": [
+        "kind of picture: 'house code graphic, own render' (render), look at it full size",
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": null
+    },
+    {
+      "cut": 123,
+      "row": null,
+      "source": "cg_P4_62b.mp4",
+      "title": "house code graphic, own render",
+      "t": 472.41,
+      "at": "7:52",
+      "fail": [],
+      "warn": [
+        "kind of picture: 'house code graphic, own render' (render), look at it full size",
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": null
+    },
+    {
+      "cut": 124,
+      "row": null,
+      "source": "cg_P4_63a.mp4",
+      "title": "house code graphic, own render",
+      "t": 476.17,
+      "at": "7:56",
+      "fail": [],
+      "warn": [
+        "kind of picture: 'house code graphic, own render' (render), look at it full size",
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": null
+    },
+    {
+      "cut": 125,
+      "row": null,
+      "source": "cg_P4_63b.mp4",
+      "title": "house code graphic, own render",
+      "t": 480.33,
+      "at": "8:00",
+      "fail": [],
+      "warn": [
+        "kind of picture: 'house code graphic, own render' (render), look at it full size",
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": null
+    },
+    {
+      "cut": 126,
+      "row": null,
+      "source": "flow_P4_63b2.mp4",
+      "title": "3D cartoon Flow plate",
+      "t": 483.78,
+      "at": "8:04",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": 0.0
+    },
+    {
+      "cut": 127,
+      "row": null,
+      "source": "flow_P4_64a.mp4",
+      "title": "3D cartoon Flow plate",
+      "t": 486.56,
+      "at": "8:07",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": 0.0
+    },
+    {
+      "cut": 128,
+      "row": null,
+      "source": "cg_P4_64b.mp4",
+      "title": "house code graphic, own render",
+      "t": 490.99,
+      "at": "8:11",
+      "fail": [],
+      "warn": [
+        "kind of picture: 'house code graphic, own render' (render), look at it full size",
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": null
+    },
+    {
+      "cut": 129,
+      "row": null,
+      "source": "cg_P4_65a.mp4",
+      "title": "house code graphic, own render",
+      "t": 496.52,
+      "at": "8:17",
+      "fail": [],
+      "warn": [
+        "kind of picture: 'house code graphic, own render' (render), look at it full size",
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": null
+    },
+    {
+      "cut": 130,
+      "row": null,
+      "source": "cg_P4_65b.mp4",
+      "title": "house code graphic, own render",
+      "t": 501.81,
+      "at": "8:22",
+      "fail": [],
+      "warn": [
+        "kind of picture: 'house code graphic, own render' (render), look at it full size",
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": null
+    },
+    {
+      "cut": 131,
+      "row": null,
+      "source": "cg_P4_65c.mp4",
+      "title": "house code graphic, own render",
+      "t": 506.38,
+      "at": "8:26",
+      "fail": [],
+      "warn": [
+        "kind of picture: 'house code graphic, own render' (render), look at it full size",
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": null
+    },
+    {
+      "cut": 132,
+      "row": null,
+      "source": "cg_P4_65c2.mp4",
+      "title": "house code graphic, own render",
+      "t": 510.3,
+      "at": "8:30",
+      "fail": [],
+      "warn": [
+        "kind of picture: 'house code graphic, own render' (render), look at it full size",
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": null
+    },
+    {
+      "cut": 133,
+      "row": null,
+      "source": "flow_P4_66a.mp4",
+      "title": "3D cartoon Flow plate",
+      "t": 513.84,
+      "at": "8:34",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": null
+    },
+    {
+      "cut": 134,
+      "row": null,
+      "source": "cg_P4_66b.mp4",
+      "title": "house code graphic, own render",
+      "t": 517.9,
+      "at": "8:38",
+      "fail": [],
+      "warn": [
+        "kind of picture: 'house code graphic, own render' (render), look at it full size",
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": null
+    },
+    {
+      "cut": 135,
+      "row": null,
+      "source": "card_P5_K.mp4",
+      "title": "house chapter / end card",
+      "t": 520.81,
+      "at": "8:41",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": null
+    },
+    {
+      "cut": 136,
+      "row": null,
+      "source": "archive_TRINITY_CLOUD.jpg",
+      "title": "archive photograph (see plan archive list)",
+      "t": 522.54,
+      "at": "8:43",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": null
+    },
+    {
+      "cut": 137,
+      "row": null,
+      "source": "archive_TRINITITE.jpg",
+      "title": "archive photograph (see plan archive list)",
+      "t": 525.54,
+      "at": "8:46",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": null
+    },
+    {
+      "cut": 138,
+      "row": null,
+      "source": "flow_P5_67b2.mp4",
+      "title": "3D cartoon Flow plate",
+      "t": 528.75,
+      "at": "8:49",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": 0.0
+    },
+    {
+      "cut": 139,
+      "row": null,
+      "source": "flow_P5_68a.mp4",
+      "title": "3D cartoon Flow plate",
+      "t": 532.16,
+      "at": "8:52",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": 0.0
+    },
+    {
+      "cut": 140,
+      "row": null,
+      "source": "flow_P5_69a.mp4",
+      "title": "3D cartoon Flow plate",
+      "t": 536.08,
+      "at": "8:56",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": 0.0
+    },
+    {
+      "cut": 141,
+      "row": null,
+      "source": "cg_P5_70a.mp4",
+      "title": "house code graphic, own render",
+      "t": 539.85,
+      "at": "9:00",
+      "fail": [],
+      "warn": [
+        "kind of picture: 'house code graphic, own render' (render), look at it full size",
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": null
+    },
+    {
+      "cut": 142,
+      "row": null,
+      "source": "cg_P5_70a2.mp4",
+      "title": "house code graphic, own render",
+      "t": 543.05,
+      "at": "9:03",
+      "fail": [],
+      "warn": [
+        "kind of picture: 'house code graphic, own render' (render), look at it full size",
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": null
+    },
+    {
+      "cut": 143,
+      "row": null,
+      "source": "cg_P5_70b.mp4",
+      "title": "house code graphic, own render",
+      "t": 546.12,
+      "at": "9:06",
+      "fail": [],
+      "warn": [
+        "kind of picture: 'house code graphic, own render' (render), look at it full size",
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": null
+    },
+    {
+      "cut": 144,
+      "row": null,
+      "source": "flow_P5_70c.mp4",
+      "title": "3D cartoon Flow plate",
+      "t": 549.4,
+      "at": "9:09",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": 0.0
+    },
+    {
+      "cut": 145,
+      "row": null,
+      "source": "flow_P5_70c2.mp4",
+      "title": "3D cartoon Flow plate",
+      "t": 552.93,
+      "at": "9:13",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": 0.0
+    },
+    {
+      "cut": 146,
+      "row": null,
+      "source": "flow_P5_71a.mp4",
+      "title": "3D cartoon Flow plate",
+      "t": 556.75,
+      "at": "9:17",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": 0.0
+    },
+    {
+      "cut": 147,
+      "row": null,
+      "source": "flow_P5_71b.mp4",
+      "title": "3D cartoon Flow plate",
+      "t": 560.86,
+      "at": "9:21",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": 0.0
+    },
+    {
+      "cut": 148,
+      "row": null,
+      "source": "flow_P5_71c.mp4",
+      "title": "3D cartoon Flow plate",
+      "t": 565.11,
+      "at": "9:25",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": 0.0
+    },
+    {
+      "cut": 149,
+      "row": null,
+      "source": "cg_P5_71d.mp4",
+      "title": "house code graphic, own render",
+      "t": 569.6,
+      "at": "9:30",
+      "fail": [],
+      "warn": [
+        "kind of picture: 'house code graphic, own render' (render), look at it full size",
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": null
+    },
+    {
+      "cut": 150,
+      "row": null,
+      "source": "cg_P5_71d2.mp4",
+      "title": "house code graphic, own render",
+      "t": 572.85,
+      "at": "9:33",
+      "fail": [],
+      "warn": [
+        "kind of picture: 'house code graphic, own render' (render), look at it full size",
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": null
+    },
+    {
+      "cut": 151,
+      "row": null,
+      "source": "cg_P5_72a.mp4",
+      "title": "house code graphic, own render",
+      "t": 575.95,
+      "at": "9:36",
+      "fail": [],
+      "warn": [
+        "kind of picture: 'house code graphic, own render' (render), look at it full size",
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": null
+    },
+    {
+      "cut": 152,
+      "row": null,
+      "source": "flow_P5_72b.mp4",
+      "title": "3D cartoon Flow plate",
+      "t": 579.77,
+      "at": "9:40",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": null
+    },
+    {
+      "cut": 153,
+      "row": null,
+      "source": "flow_P5_72b2.mp4",
+      "title": "3D cartoon Flow plate",
+      "t": 583.27,
+      "at": "9:43",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": 0.0
+    },
+    {
+      "cut": 154,
+      "row": null,
+      "source": "flow_P5_73a.mp4",
+      "title": "3D cartoon Flow plate",
+      "t": 587.58,
+      "at": "9:48",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": 0.0
+    },
+    {
+      "cut": 155,
+      "row": null,
+      "source": "flow_P5_73b.mp4",
+      "title": "3D cartoon Flow plate",
+      "t": 592.83,
+      "at": "9:53",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": 0.0
+    },
+    {
+      "cut": 156,
+      "row": null,
+      "source": "flow_P5_73c.mp4",
+      "title": "3D cartoon Flow plate",
+      "t": 597.07,
+      "at": "9:57",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": 0.0
+    },
+    {
+      "cut": 157,
+      "row": null,
+      "source": "flow_P5_73c2.mp4",
+      "title": "3D cartoon Flow plate",
+      "t": 601.06,
+      "at": "10:01",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": 0.0
+    },
+    {
+      "cut": 158,
+      "row": null,
+      "source": "card_P5_END.mp4",
+      "title": "house chapter / end card",
+      "t": 605.57,
+      "at": "10:06",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": null
+    }
+  ],
+  "rows": [
+    {
+      "cut": 0,
+      "row": null,
+      "source": "flow_P1_01a.mp4",
+      "title": "3D cartoon Flow plate",
+      "t": 2.65,
+      "at": "0:03",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": 0.0
+    },
+    {
+      "cut": 1,
+      "row": null,
+      "source": "flow_P1_02a.mp4",
+      "title": "3D cartoon Flow plate",
+      "t": 6.66,
+      "at": "0:07",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": 0.0
+    },
+    {
+      "cut": 2,
+      "row": null,
+      "source": "cg_P1_03a.mp4",
+      "title": "house code graphic, own render",
+      "t": 8.86,
+      "at": "0:09",
+      "fail": [],
+      "warn": [
+        "kind of picture: 'house code graphic, own render' (render), look at it full size",
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": null
+    },
+    {
+      "cut": 3,
+      "row": null,
+      "source": "cg_P1_03a2.mp4",
+      "title": "house code graphic, own render",
+      "t": 12.16,
+      "at": "0:12",
+      "fail": [],
+      "warn": [
+        "kind of picture: 'house code graphic, own render' (render), look at it full size",
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": null
+    },
+    {
+      "cut": 4,
+      "row": null,
+      "source": "flow_P1_04a.mp4",
+      "title": "3D cartoon Flow plate",
+      "t": 17.29,
+      "at": "0:17",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": 0.0
+    },
+    {
+      "cut": 5,
+      "row": null,
+      "source": "flow_P1_04b.mp4",
+      "title": "3D cartoon Flow plate",
+      "t": 22.13,
+      "at": "0:22",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": null
+    },
+    {
+      "cut": 6,
+      "row": null,
+      "source": "flow_P1_05a.mp4",
+      "title": "3D cartoon Flow plate",
+      "t": 26.87,
+      "at": "0:27",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": 0.0
+    },
+    {
+      "cut": 7,
+      "row": null,
+      "source": "cg_P1_05b.mp4",
+      "title": "house code graphic, own render",
+      "t": 30.84,
+      "at": "0:31",
+      "fail": [],
+      "warn": [
+        "kind of picture: 'house code graphic, own render' (render), look at it full size",
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": null
+    },
+    {
+      "cut": 8,
+      "row": null,
+      "source": "flow_P1_06a.mp4",
+      "title": "3D cartoon Flow plate",
+      "t": 34.47,
+      "at": "0:34",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": 0.0
+    },
+    {
+      "cut": 9,
+      "row": null,
+      "source": "flow_P1_06b.mp4",
+      "title": "3D cartoon Flow plate",
+      "t": 38.52,
+      "at": "0:39",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": 0.0
+    },
+    {
+      "cut": 10,
+      "row": null,
+      "source": "flow_P1_06b2.mp4",
+      "title": "3D cartoon Flow plate",
+      "t": 42.02,
+      "at": "0:42",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": 0.0
+    },
+    {
+      "cut": 11,
+      "row": null,
+      "source": "flow_P1_07a.mp4",
+      "title": "3D cartoon Flow plate",
+      "t": 45.83,
+      "at": "0:46",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": 0.0
+    },
+    {
+      "cut": 12,
+      "row": null,
+      "source": "flow_P1_08a.mp4",
+      "title": "3D cartoon Flow plate",
+      "t": 50.77,
+      "at": "0:51",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": 0.0
+    },
+    {
+      "cut": 13,
+      "row": null,
+      "source": "cg_P1_09a.mp4",
+      "title": "house code graphic, own render",
+      "t": 54.92,
+      "at": "0:55",
+      "fail": [],
+      "warn": [
+        "kind of picture: 'house code graphic, own render' (render), look at it full size",
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": null
+    },
+    {
+      "cut": 14,
+      "row": null,
+      "source": "cg_P1_10a.mp4",
+      "title": "house code graphic, own render",
+      "t": 59.16,
+      "at": "0:59",
+      "fail": [],
+      "warn": [
+        "kind of picture: 'house code graphic, own render' (render), look at it full size",
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": null
+    },
+    {
+      "cut": 15,
+      "row": null,
+      "source": "cg_P1_11a.mp4",
+      "title": "house code graphic, own render",
+      "t": 64.63,
+      "at": "1:05",
+      "fail": [],
+      "warn": [
+        "kind of picture: 'house code graphic, own render' (render), look at it full size",
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": null
+    },
+    {
+      "cut": 16,
+      "row": null,
+      "source": "cg_P1_11b.mp4",
+      "title": "house code graphic, own render",
+      "t": 68.84,
+      "at": "1:09",
+      "fail": [],
+      "warn": [
+        "kind of picture: 'house code graphic, own render' (render), look at it full size",
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": null
+    },
+    {
+      "cut": 17,
+      "row": null,
+      "source": "cg_P1_11b2.mp4",
+      "title": "house code graphic, own render",
+      "t": 72.0,
+      "at": "1:12",
+      "fail": [],
+      "warn": [
+        "kind of picture: 'house code graphic, own render' (render), look at it full size",
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": null
+    },
+    {
+      "cut": 18,
+      "row": null,
+      "source": "flow_P1_12a.mp4",
+      "title": "3D cartoon Flow plate",
+      "t": 75.17,
+      "at": "1:15",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": 0.0
+    },
+    {
+      "cut": 19,
+      "row": null,
+      "source": "flow_P1_12b.mp4",
+      "title": "3D cartoon Flow plate",
+      "t": 79.06,
+      "at": "1:19",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": 0.0
+    },
+    {
+      "cut": 20,
+      "row": null,
+      "source": "flow_P1_13a.mp4",
+      "title": "3D cartoon Flow plate",
+      "t": 83.51,
+      "at": "1:24",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": 0.0
+    },
+    {
+      "cut": 21,
+      "row": null,
+      "source": "flow_P1_13b.mp4",
+      "title": "3D cartoon Flow plate",
+      "t": 87.4,
+      "at": "1:27",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": 0.0
+    },
+    {
+      "cut": 22,
+      "row": null,
+      "source": "flow_P1_14a.mp4",
+      "title": "3D cartoon Flow plate",
+      "t": 91.07,
+      "at": "1:31",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": 0.0
+    },
+    {
+      "cut": 23,
+      "row": null,
+      "source": "card_P2_K.mp4",
+      "title": "house chapter / end card",
+      "t": 93.31,
+      "at": "1:33",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": null
+    },
+    {
+      "cut": 24,
+      "row": null,
+      "source": "flow_P2_15a.mp4",
+      "title": "3D cartoon Flow plate",
+      "t": 96.19,
+      "at": "1:36",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": 0.0
+    },
+    {
+      "cut": 25,
+      "row": null,
+      "source": "cg_P2_16a.mp4",
+      "title": "house code graphic, own render",
+      "t": 100.3,
+      "at": "1:40",
+      "fail": [],
+      "warn": [
+        "kind of picture: 'house code graphic, own render' (render), look at it full size",
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": null
+    },
+    {
+      "cut": 26,
+      "row": null,
+      "source": "cg_P2_16b.mp4",
+      "title": "house code graphic, own render",
+      "t": 104.76,
+      "at": "1:45",
+      "fail": [],
+      "warn": [
+        "kind of picture: 'house code graphic, own render' (render), look at it full size",
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": null
+    },
+    {
+      "cut": 27,
+      "row": null,
+      "source": "flow_P2_17a.mp4",
+      "title": "3D cartoon Flow plate",
+      "t": 109.31,
+      "at": "1:49",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": 0.0
+    },
+    {
+      "cut": 28,
+      "row": null,
+      "source": "cg_P2_18a.mp4",
+      "title": "house code graphic, own render",
+      "t": 112.88,
+      "at": "1:53",
+      "fail": [],
+      "warn": [
+        "kind of picture: 'house code graphic, own render' (render), look at it full size",
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": null
+    },
+    {
+      "cut": 29,
+      "row": null,
+      "source": "cg_P2_18a2.mp4",
+      "title": "house code graphic, own render",
+      "t": 116.13,
+      "at": "1:56",
+      "fail": [],
+      "warn": [
+        "kind of picture: 'house code graphic, own render' (render), look at it full size",
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": null
+    },
+    {
+      "cut": 30,
+      "row": null,
+      "source": "cg_P2_19a.mp4",
+      "title": "house code graphic, own render",
+      "t": 120.32,
+      "at": "2:00",
+      "fail": [],
+      "warn": [
+        "kind of picture: 'house code graphic, own render' (render), look at it full size",
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": null
+    },
+    {
+      "cut": 31,
+      "row": null,
+      "source": "cg_P2_20a.mp4",
+      "title": "house code graphic, own render",
+      "t": 125.61,
+      "at": "2:06",
+      "fail": [],
+      "warn": [
+        "kind of picture: 'house code graphic, own render' (render), look at it full size",
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": null
+    },
+    {
+      "cut": 32,
+      "row": null,
+      "source": "cg_P2_20b.mp4",
+      "title": "house code graphic, own render",
+      "t": 129.94,
+      "at": "2:10",
+      "fail": [],
+      "warn": [
+        "kind of picture: 'house code graphic, own render' (render), look at it full size",
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": null
+    },
+    {
+      "cut": 33,
+      "row": null,
+      "source": "cg_P2_20b2.mp4",
+      "title": "house code graphic, own render",
+      "t": 133.72,
+      "at": "2:14",
+      "fail": [],
+      "warn": [
+        "kind of picture: 'house code graphic, own render' (render), look at it full size",
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": null
+    },
+    {
+      "cut": 34,
+      "row": null,
+      "source": "cg_P2_21a.mp4",
+      "title": "house code graphic, own render",
+      "t": 137.89,
+      "at": "2:18",
+      "fail": [],
+      "warn": [
+        "kind of picture: 'house code graphic, own render' (render), look at it full size",
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": null
+    },
+    {
+      "cut": 35,
+      "row": null,
+      "source": "cg_P2_22a.mp4",
+      "title": "house code graphic, own render",
+      "t": 141.84,
+      "at": "2:22",
+      "fail": [],
+      "warn": [
+        "kind of picture: 'house code graphic, own render' (render), look at it full size",
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": null
+    },
+    {
+      "cut": 36,
+      "row": null,
+      "source": "cg_P2_22b.mp4",
+      "title": "house code graphic, own render",
+      "t": 146.05,
+      "at": "2:26",
+      "fail": [],
+      "warn": [
+        "kind of picture: 'house code graphic, own render' (render), look at it full size",
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": null
+    },
+    {
+      "cut": 37,
+      "row": null,
+      "source": "flow_P2_23a.mp4",
+      "title": "3D cartoon Flow plate",
+      "t": 150.16,
+      "at": "2:30",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": 0.0
+    },
+    {
+      "cut": 38,
+      "row": null,
+      "source": "cg_P2_24a.mp4",
+      "title": "house code graphic, own render",
+      "t": 153.67,
+      "at": "2:34",
+      "fail": [],
+      "warn": [
+        "kind of picture: 'house code graphic, own render' (render), look at it full size",
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": null
+    },
+    {
+      "cut": 39,
+      "row": null,
+      "source": "cg_P2_24a2.mp4",
+      "title": "house code graphic, own render",
+      "t": 157.47,
+      "at": "2:37",
+      "fail": [],
+      "warn": [
+        "kind of picture: 'house code graphic, own render' (render), look at it full size",
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": null
+    },
+    {
+      "cut": 40,
+      "row": null,
+      "source": "cg_P2_24b.mp4",
+      "title": "house code graphic, own render",
+      "t": 161.68,
+      "at": "2:42",
+      "fail": [],
+      "warn": [
+        "kind of picture: 'house code graphic, own render' (render), look at it full size",
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": null
+    },
+    {
+      "cut": 41,
+      "row": null,
+      "source": "flow_P2_25a.mp4",
+      "title": "3D cartoon Flow plate",
+      "t": 165.57,
+      "at": "2:46",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": 0.0
+    },
+    {
+      "cut": 42,
+      "row": null,
+      "source": "flow_P2_25b.mp4",
+      "title": "3D cartoon Flow plate",
+      "t": 169.97,
+      "at": "2:50",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": 0.0
+    },
+    {
+      "cut": 43,
+      "row": null,
+      "source": "flow_P2_26a.mp4",
+      "title": "3D cartoon Flow plate",
+      "t": 174.52,
+      "at": "2:55",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": 0.0
+    },
+    {
+      "cut": 44,
+      "row": null,
+      "source": "flow_P2_26a2.mp4",
+      "title": "3D cartoon Flow plate",
+      "t": 177.75,
+      "at": "2:58",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": 0.0
+    },
+    {
+      "cut": 45,
+      "row": null,
+      "source": "flow_P2_27a.mp4",
+      "title": "3D cartoon Flow plate",
+      "t": 181.35,
+      "at": "3:01",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": 0.0
+    },
+    {
+      "cut": 46,
+      "row": null,
+      "source": "flow_P2_27b.mp4",
+      "title": "3D cartoon Flow plate",
+      "t": 186.12,
+      "at": "3:06",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": 0.0
+    },
+    {
+      "cut": 47,
+      "row": null,
+      "source": "flow_P2_28a.mp4",
+      "title": "3D cartoon Flow plate",
+      "t": 191.08,
+      "at": "3:11",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": 0.0
+    },
+    {
+      "cut": 48,
+      "row": null,
+      "source": "cg_P2_28b.mp4",
+      "title": "house code graphic, own render",
+      "t": 194.8,
+      "at": "3:15",
+      "fail": [],
+      "warn": [
+        "kind of picture: 'house code graphic, own render' (render), look at it full size",
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": null
+    },
+    {
+      "cut": 49,
+      "row": null,
+      "source": "flow_P2_28b2.mp4",
+      "title": "3D cartoon Flow plate",
+      "t": 198.64,
+      "at": "3:19",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": 0.0
+    },
+    {
+      "cut": 50,
+      "row": null,
+      "source": "flow_P2_29a.mp4",
+      "title": "3D cartoon Flow plate",
+      "t": 203.39,
+      "at": "3:23",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": 0.0
+    },
+    {
+      "cut": 51,
+      "row": null,
+      "source": "archive_LA602_COVER.jpg",
+      "title": "archive photograph (see plan archive list)",
+      "t": 208.26,
+      "at": "3:28",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": null
+    },
+    {
+      "cut": 52,
+      "row": null,
+      "source": "flow_P2_29b2.mp4",
+      "title": "3D cartoon Flow plate",
+      "t": 211.67,
+      "at": "3:32",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": 0.0
+    },
+    {
+      "cut": 53,
+      "row": null,
+      "source": "archive_LA602_COVER.jpg",
+      "title": "archive photograph (see plan archive list)",
+      "t": 214.09,
+      "at": "3:34",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": null
+    },
+    {
+      "cut": 54,
+      "row": null,
+      "source": "cg_P2_30b.mp4",
+      "title": "house code graphic, own render",
+      "t": 218.27,
+      "at": "3:38",
+      "fail": [],
+      "warn": [
+        "kind of picture: 'house code graphic, own render' (render), look at it full size",
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": null
+    },
+    {
+      "cut": 55,
+      "row": null,
+      "source": "flow_P2_31a.mp4",
+      "title": "3D cartoon Flow plate",
+      "t": 221.82,
+      "at": "3:42",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": 0.0
+    },
+    {
+      "cut": 56,
+      "row": null,
+      "source": "flow_P2_32a.mp4",
+      "title": "3D cartoon Flow plate",
+      "t": 223.35,
+      "at": "3:43",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": 0.0
+    },
+    {
+      "cut": 57,
+      "row": null,
+      "source": "flow_P2_33a.mp4",
+      "title": "3D cartoon Flow plate",
+      "t": 224.66,
+      "at": "3:45",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": 0.0
+    },
+    {
+      "cut": 58,
+      "row": null,
+      "source": "flow_P2_34a.mp4",
+      "title": "3D cartoon Flow plate",
+      "t": 227.4,
+      "at": "3:47",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": 0.0
+    },
+    {
+      "cut": 59,
+      "row": null,
+      "source": "flow_P2_34b.mp4",
+      "title": "3D cartoon Flow plate",
+      "t": 231.26,
+      "at": "3:51",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": 0.0
+    },
+    {
+      "cut": 60,
+      "row": null,
+      "source": "flow_P2_34b2.mp4",
+      "title": "3D cartoon Flow plate",
+      "t": 234.42,
+      "at": "3:54",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": 0.0
+    },
+    {
+      "cut": 61,
+      "row": null,
+      "source": "card_P3_K.mp4",
+      "title": "house chapter / end card",
+      "t": 236.16,
+      "at": "3:56",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": null
+    },
+    {
+      "cut": 62,
+      "row": null,
+      "source": "archive_LOS_ALAMOS_1940S.jpg",
+      "title": "archive photograph (see plan archive list)",
+      "t": 239.43,
+      "at": "3:59",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": null
+    },
+    {
+      "cut": 63,
+      "row": null,
+      "source": "flow_P3_35b.mp4",
+      "title": "3D cartoon Flow plate",
+      "t": 244.51,
+      "at": "4:05",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": 0.0
+    },
+    {
+      "cut": 64,
+      "row": null,
+      "source": "cg_P3_36a.mp4",
+      "title": "house code graphic, own render",
+      "t": 249.03,
+      "at": "4:09",
+      "fail": [],
+      "warn": [
+        "kind of picture: 'house code graphic, own render' (render), look at it full size",
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": null
+    },
+    {
+      "cut": 65,
+      "row": null,
+      "source": "cg_P3_36b.mp4",
+      "title": "house code graphic, own render",
+      "t": 253.71,
+      "at": "4:14",
+      "fail": [],
+      "warn": [
+        "kind of picture: 'house code graphic, own render' (render), look at it full size",
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": null
+    },
+    {
+      "cut": 66,
+      "row": null,
+      "source": "flow_P3_37a.mp4",
+      "title": "3D cartoon Flow plate",
+      "t": 258.42,
+      "at": "4:18",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": 0.0
+    },
+    {
+      "cut": 67,
+      "row": null,
+      "source": "flow_P3_37b.mp4",
+      "title": "3D cartoon Flow plate",
+      "t": 262.9,
+      "at": "4:23",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": 0.0
+    },
+    {
+      "cut": 68,
+      "row": null,
+      "source": "flow_P3_37b2.mp4",
+      "title": "3D cartoon Flow plate",
+      "t": 266.75,
+      "at": "4:27",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": 0.0
+    },
+    {
+      "cut": 69,
+      "row": null,
+      "source": "flow_P3_38a.mp4",
+      "title": "3D cartoon Flow plate",
+      "t": 270.1,
+      "at": "4:30",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": 0.0
+    },
+    {
+      "cut": 70,
+      "row": null,
+      "source": "cg_P3_39a.mp4",
+      "title": "house code graphic, own render",
+      "t": 274.1,
+      "at": "4:34",
+      "fail": [],
+      "warn": [
+        "kind of picture: 'house code graphic, own render' (render), look at it full size",
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": null
+    },
+    {
+      "cut": 71,
+      "row": null,
+      "source": "cg_P3_39b.mp4",
+      "title": "house code graphic, own render",
+      "t": 277.5,
+      "at": "4:38",
+      "fail": [],
+      "warn": [
+        "kind of picture: 'house code graphic, own render' (render), look at it full size",
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": null
+    },
+    {
+      "cut": 72,
+      "row": null,
+      "source": "cg_P3_40a.mp4",
+      "title": "house code graphic, own render",
+      "t": 280.44,
+      "at": "4:40",
+      "fail": [],
+      "warn": [
+        "kind of picture: 'house code graphic, own render' (render), look at it full size",
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": null
+    },
+    {
+      "cut": 73,
+      "row": null,
+      "source": "cg_P3_40b.mp4",
+      "title": "house code graphic, own render",
+      "t": 283.82,
+      "at": "4:44",
+      "fail": [],
+      "warn": [
+        "kind of picture: 'house code graphic, own render' (render), look at it full size",
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": null
+    },
+    {
+      "cut": 74,
+      "row": null,
+      "source": "cg_P3_40c.mp4",
+      "title": "house code graphic, own render",
+      "t": 288.21,
+      "at": "4:48",
+      "fail": [],
+      "warn": [
+        "kind of picture: 'house code graphic, own render' (render), look at it full size",
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": null
+    },
+    {
+      "cut": 75,
+      "row": null,
+      "source": "cg_P3_41a.mp4",
+      "title": "house code graphic, own render",
+      "t": 293.45,
+      "at": "4:53",
+      "fail": [],
+      "warn": [
+        "kind of picture: 'house code graphic, own render' (render), look at it full size",
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": null
+    },
+    {
+      "cut": 76,
+      "row": null,
+      "source": "cg_P3_41b.mp4",
+      "title": "house code graphic, own render",
+      "t": 298.07,
+      "at": "4:58",
+      "fail": [],
+      "warn": [
+        "kind of picture: 'house code graphic, own render' (render), look at it full size",
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": null
+    },
+    {
+      "cut": 77,
+      "row": null,
+      "source": "cg_P3_41c.mp4",
+      "title": "house code graphic, own render",
+      "t": 302.85,
+      "at": "5:03",
+      "fail": [],
+      "warn": [
+        "kind of picture: 'house code graphic, own render' (render), look at it full size",
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": null
+    },
+    {
+      "cut": 78,
+      "row": null,
+      "source": "flow_P3_42a.mp4",
+      "title": "3D cartoon Flow plate",
+      "t": 306.81,
+      "at": "5:07",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": 0.0
+    },
+    {
+      "cut": 79,
+      "row": null,
+      "source": "flow_P3_43a.mp4",
+      "title": "3D cartoon Flow plate",
+      "t": 308.98,
+      "at": "5:09",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": 0.0
+    },
+    {
+      "cut": 80,
+      "row": null,
+      "source": "cg_P3_44a.mp4",
+      "title": "house code graphic, own render",
+      "t": 311.31,
+      "at": "5:11",
+      "fail": [],
+      "warn": [
+        "kind of picture: 'house code graphic, own render' (render), look at it full size",
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": null
+    },
+    {
+      "cut": 81,
+      "row": null,
+      "source": "cg_P3_44b.mp4",
+      "title": "house code graphic, own render",
+      "t": 315.09,
+      "at": "5:15",
+      "fail": [],
+      "warn": [
+        "kind of picture: 'house code graphic, own render' (render), look at it full size",
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": null
+    },
+    {
+      "cut": 82,
+      "row": null,
+      "source": "cg_P3_44c.mp4",
+      "title": "house code graphic, own render",
+      "t": 320.04,
+      "at": "5:20",
+      "fail": [],
+      "warn": [
+        "kind of picture: 'house code graphic, own render' (render), look at it full size",
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": null
+    },
+    {
+      "cut": 83,
+      "row": null,
+      "source": "flow_P3_45a.mp4",
+      "title": "3D cartoon Flow plate",
+      "t": 324.5,
+      "at": "5:24",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": 0.0
+    },
+    {
+      "cut": 84,
+      "row": null,
+      "source": "cg_P3_45b.mp4",
+      "title": "house code graphic, own render",
+      "t": 328.74,
+      "at": "5:29",
+      "fail": [],
+      "warn": [
+        "kind of picture: 'house code graphic, own render' (render), look at it full size",
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": null
+    },
+    {
+      "cut": 85,
+      "row": null,
+      "source": "cg_P3_46a.mp4",
+      "title": "house code graphic, own render",
+      "t": 334.12,
+      "at": "5:34",
+      "fail": [],
+      "warn": [
+        "kind of picture: 'house code graphic, own render' (render), look at it full size",
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": null
+    },
+    {
+      "cut": 86,
+      "row": null,
+      "source": "flow_P3_47a.mp4",
+      "title": "3D cartoon Flow plate",
+      "t": 338.39,
+      "at": "5:38",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": 0.0
+    },
+    {
+      "cut": 87,
+      "row": null,
+      "source": "cg_P3_48a.mp4",
+      "title": "house code graphic, own render",
+      "t": 342.78,
+      "at": "5:43",
+      "fail": [],
+      "warn": [
+        "kind of picture: 'house code graphic, own render' (render), look at it full size",
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": null
+    },
+    {
+      "cut": 88,
+      "row": null,
+      "source": "cg_P3_48b.mp4",
+      "title": "house code graphic, own render",
+      "t": 347.55,
+      "at": "5:48",
+      "fail": [],
+      "warn": [
+        "kind of picture: 'house code graphic, own render' (render), look at it full size",
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": null
+    },
+    {
+      "cut": 89,
+      "row": null,
+      "source": "cg_P3_48c.mp4",
+      "title": "house code graphic, own render",
+      "t": 351.04,
+      "at": "5:51",
+      "fail": [],
+      "warn": [
+        "kind of picture: 'house code graphic, own render' (render), look at it full size",
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": null
+    },
+    {
+      "cut": 90,
+      "row": null,
+      "source": "cg_P3_48c2.mp4",
+      "title": "house code graphic, own render",
+      "t": 354.17,
+      "at": "5:54",
+      "fail": [],
+      "warn": [
+        "kind of picture: 'house code graphic, own render' (render), look at it full size",
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": null
+    },
+    {
+      "cut": 91,
+      "row": null,
+      "source": "flow_P3_49a.mp4",
+      "title": "3D cartoon Flow plate",
+      "t": 356.7,
+      "at": "5:57",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": 0.0
+    },
+    {
+      "cut": 92,
+      "row": null,
+      "source": "flow_P3_49b.mp4",
+      "title": "3D cartoon Flow plate",
+      "t": 360.31,
+      "at": "6:00",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": 0.0
+    },
+    {
+      "cut": 93,
+      "row": null,
+      "source": "flow_P3_50a.mp4",
+      "title": "3D cartoon Flow plate",
+      "t": 364.49,
+      "at": "6:04",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": 0.0
+    },
+    {
+      "cut": 94,
+      "row": null,
+      "source": "flow_P3_50b.mp4",
+      "title": "3D cartoon Flow plate",
+      "t": 368.09,
+      "at": "6:08",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": 0.0
+    },
+    {
+      "cut": 95,
+      "row": null,
+      "source": "flow_P3_51a.mp4",
+      "title": "3D cartoon Flow plate",
+      "t": 371.67,
+      "at": "6:12",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": 0.0
+    },
+    {
+      "cut": 96,
+      "row": null,
+      "source": "card_P4_K.mp4",
+      "title": "house chapter / end card",
+      "t": 373.56,
+      "at": "6:14",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": null
+    },
+    {
+      "cut": 97,
+      "row": null,
+      "source": "archive_TRINITY_TOWER.jpg",
+      "title": "archive photograph (see plan archive list)",
+      "t": 375.97,
+      "at": "6:16",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": null
+    },
+    {
+      "cut": 98,
+      "row": null,
+      "source": "flow_P4_52b.mp4",
+      "title": "3D cartoon Flow plate",
+      "t": 379.75,
+      "at": "6:20",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": 0.0
+    },
+    {
+      "cut": 99,
+      "row": null,
+      "source": "flow_P4_52b2.mp4",
+      "title": "3D cartoon Flow plate",
+      "t": 383.6,
+      "at": "6:24",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": 0.0
+    },
+    {
+      "cut": 100,
+      "row": null,
+      "source": "flow_P4_53a.mp4",
+      "title": "3D cartoon Flow plate",
+      "t": 388.0,
+      "at": "6:28",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": 0.0
+    },
+    {
+      "cut": 101,
+      "row": null,
+      "source": "flow_P4_53b.mp4",
+      "title": "3D cartoon Flow plate",
+      "t": 391.88,
+      "at": "6:32",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": 0.0
+    },
+    {
+      "cut": 102,
+      "row": null,
+      "source": "flow_P4_53b2.mp4",
+      "title": "3D cartoon Flow plate",
+      "t": 395.13,
+      "at": "6:35",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": 0.0
+    },
+    {
+      "cut": 103,
+      "row": null,
+      "source": "archive_BASE_CAMP_1945.jpg",
+      "title": "archive photograph (see plan archive list)",
+      "t": 398.62,
+      "at": "6:39",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": null
+    },
+    {
+      "cut": 104,
+      "row": null,
+      "source": "flow_P4_54b.mp4",
+      "title": "3D cartoon Flow plate",
+      "t": 402.62,
+      "at": "6:43",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": 0.0
+    },
+    {
+      "cut": 105,
+      "row": null,
+      "source": "flow_P4_54c.mp4",
+      "title": "3D cartoon Flow plate",
+      "t": 406.49,
+      "at": "6:46",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": 0.0
+    },
+    {
+      "cut": 106,
+      "row": null,
+      "source": "flow_P4_54c2.mp4",
+      "title": "3D cartoon Flow plate",
+      "t": 409.88,
+      "at": "6:50",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": 0.0
+    },
+    {
+      "cut": 107,
+      "row": null,
+      "source": "flow_P4_55a.mp4",
+      "title": "3D cartoon Flow plate",
+      "t": 412.96,
+      "at": "6:53",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": 0.0
+    },
+    {
+      "cut": 108,
+      "row": null,
+      "source": "flow_P4_55b.mp4",
+      "title": "3D cartoon Flow plate",
+      "t": 417.2,
+      "at": "6:57",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": 0.0
+    },
+    {
+      "cut": 109,
+      "row": null,
+      "source": "flow_P4_56a.mp4",
+      "title": "3D cartoon Flow plate",
+      "t": 421.76,
+      "at": "7:02",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": 0.0
+    },
+    {
+      "cut": 110,
+      "row": null,
+      "source": "flow_P4_56b.mp4",
+      "title": "3D cartoon Flow plate",
+      "t": 425.54,
+      "at": "7:06",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": 0.0
+    },
+    {
+      "cut": 111,
+      "row": null,
+      "source": "flow_P4_57a.mp4",
+      "title": "3D cartoon Flow plate",
+      "t": 430.1,
+      "at": "7:10",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": 0.0
+    },
+    {
+      "cut": 112,
+      "row": null,
+      "source": "archive_TRINITY_FIREBALL_016S.jpg",
+      "title": "archive photograph (see plan archive list)",
+      "t": 434.27,
+      "at": "7:14",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": null
+    },
+    {
+      "cut": 113,
+      "row": null,
+      "source": "flow_P4_57b2.mp4",
+      "title": "3D cartoon Flow plate",
+      "t": 437.65,
+      "at": "7:18",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": 0.0
+    },
+    {
+      "cut": 114,
+      "row": null,
+      "source": "flow_P4_58a.mp4",
+      "title": "3D cartoon Flow plate",
+      "t": 440.63,
+      "at": "7:21",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": 0.0
+    },
+    {
+      "cut": 115,
+      "row": null,
+      "source": "flow_P4_59a.mp4",
+      "title": "3D cartoon Flow plate",
+      "t": 444.41,
+      "at": "7:24",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": 0.0
+    },
+    {
+      "cut": 116,
+      "row": null,
+      "source": "cg_P4_60a.mp4",
+      "title": "house code graphic, own render",
+      "t": 448.72,
+      "at": "7:29",
+      "fail": [],
+      "warn": [
+        "kind of picture: 'house code graphic, own render' (render), look at it full size",
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": null
+    },
+    {
+      "cut": 117,
+      "row": null,
+      "source": "cg_P4_60a2.mp4",
+      "title": "house code graphic, own render",
+      "t": 451.98,
+      "at": "7:32",
+      "fail": [],
+      "warn": [
+        "kind of picture: 'house code graphic, own render' (render), look at it full size",
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": null
+    },
+    {
+      "cut": 118,
+      "row": null,
+      "source": "flow_P4_61a.mp4",
+      "title": "3D cartoon Flow plate",
+      "t": 455.5,
+      "at": "7:36",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": 0.0
+    },
+    {
+      "cut": 119,
+      "row": null,
+      "source": "flow_P4_61b.mp4",
+      "title": "3D cartoon Flow plate",
+      "t": 459.06,
+      "at": "7:39",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": null
+    },
+    {
+      "cut": 120,
+      "row": null,
+      "source": "flow_P4_61b2.mp4",
+      "title": "3D cartoon Flow plate",
+      "t": 462.62,
+      "at": "7:43",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": null
+    },
+    {
+      "cut": 121,
+      "row": null,
+      "source": "flow_P4_62a.mp4",
+      "title": "3D cartoon Flow plate",
+      "t": 466.12,
+      "at": "7:46",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": null
+    },
+    {
+      "cut": 122,
+      "row": null,
+      "source": "cg_P4_62a2.mp4",
+      "title": "house code graphic, own render",
+      "t": 469.13,
+      "at": "7:49",
+      "fail": [],
+      "warn": [
+        "kind of picture: 'house code graphic, own render' (render), look at it full size",
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": null
+    },
+    {
+      "cut": 123,
+      "row": null,
+      "source": "cg_P4_62b.mp4",
+      "title": "house code graphic, own render",
+      "t": 472.41,
+      "at": "7:52",
+      "fail": [],
+      "warn": [
+        "kind of picture: 'house code graphic, own render' (render), look at it full size",
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": null
+    },
+    {
+      "cut": 124,
+      "row": null,
+      "source": "cg_P4_63a.mp4",
+      "title": "house code graphic, own render",
+      "t": 476.17,
+      "at": "7:56",
+      "fail": [],
+      "warn": [
+        "kind of picture: 'house code graphic, own render' (render), look at it full size",
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": null
+    },
+    {
+      "cut": 125,
+      "row": null,
+      "source": "cg_P4_63b.mp4",
+      "title": "house code graphic, own render",
+      "t": 480.33,
+      "at": "8:00",
+      "fail": [],
+      "warn": [
+        "kind of picture: 'house code graphic, own render' (render), look at it full size",
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": null
+    },
+    {
+      "cut": 126,
+      "row": null,
+      "source": "flow_P4_63b2.mp4",
+      "title": "3D cartoon Flow plate",
+      "t": 483.78,
+      "at": "8:04",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": 0.0
+    },
+    {
+      "cut": 127,
+      "row": null,
+      "source": "flow_P4_64a.mp4",
+      "title": "3D cartoon Flow plate",
+      "t": 486.56,
+      "at": "8:07",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": 0.0
+    },
+    {
+      "cut": 128,
+      "row": null,
+      "source": "cg_P4_64b.mp4",
+      "title": "house code graphic, own render",
+      "t": 490.99,
+      "at": "8:11",
+      "fail": [],
+      "warn": [
+        "kind of picture: 'house code graphic, own render' (render), look at it full size",
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": null
+    },
+    {
+      "cut": 129,
+      "row": null,
+      "source": "cg_P4_65a.mp4",
+      "title": "house code graphic, own render",
+      "t": 496.52,
+      "at": "8:17",
+      "fail": [],
+      "warn": [
+        "kind of picture: 'house code graphic, own render' (render), look at it full size",
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": null
+    },
+    {
+      "cut": 130,
+      "row": null,
+      "source": "cg_P4_65b.mp4",
+      "title": "house code graphic, own render",
+      "t": 501.81,
+      "at": "8:22",
+      "fail": [],
+      "warn": [
+        "kind of picture: 'house code graphic, own render' (render), look at it full size",
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": null
+    },
+    {
+      "cut": 131,
+      "row": null,
+      "source": "cg_P4_65c.mp4",
+      "title": "house code graphic, own render",
+      "t": 506.38,
+      "at": "8:26",
+      "fail": [],
+      "warn": [
+        "kind of picture: 'house code graphic, own render' (render), look at it full size",
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": null
+    },
+    {
+      "cut": 132,
+      "row": null,
+      "source": "cg_P4_65c2.mp4",
+      "title": "house code graphic, own render",
+      "t": 510.3,
+      "at": "8:30",
+      "fail": [],
+      "warn": [
+        "kind of picture: 'house code graphic, own render' (render), look at it full size",
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": null
+    },
+    {
+      "cut": 133,
+      "row": null,
+      "source": "flow_P4_66a.mp4",
+      "title": "3D cartoon Flow plate",
+      "t": 513.84,
+      "at": "8:34",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": null
+    },
+    {
+      "cut": 134,
+      "row": null,
+      "source": "cg_P4_66b.mp4",
+      "title": "house code graphic, own render",
+      "t": 517.9,
+      "at": "8:38",
+      "fail": [],
+      "warn": [
+        "kind of picture: 'house code graphic, own render' (render), look at it full size",
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": null
+    },
+    {
+      "cut": 135,
+      "row": null,
+      "source": "card_P5_K.mp4",
+      "title": "house chapter / end card",
+      "t": 520.81,
+      "at": "8:41",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": null
+    },
+    {
+      "cut": 136,
+      "row": null,
+      "source": "archive_TRINITY_CLOUD.jpg",
+      "title": "archive photograph (see plan archive list)",
+      "t": 522.54,
+      "at": "8:43",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": null
+    },
+    {
+      "cut": 137,
+      "row": null,
+      "source": "archive_TRINITITE.jpg",
+      "title": "archive photograph (see plan archive list)",
+      "t": 525.54,
+      "at": "8:46",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": null
+    },
+    {
+      "cut": 138,
+      "row": null,
+      "source": "flow_P5_67b2.mp4",
+      "title": "3D cartoon Flow plate",
+      "t": 528.75,
+      "at": "8:49",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": 0.0
+    },
+    {
+      "cut": 139,
+      "row": null,
+      "source": "flow_P5_68a.mp4",
+      "title": "3D cartoon Flow plate",
+      "t": 532.16,
+      "at": "8:52",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": 0.0
+    },
+    {
+      "cut": 140,
+      "row": null,
+      "source": "flow_P5_69a.mp4",
+      "title": "3D cartoon Flow plate",
+      "t": 536.08,
+      "at": "8:56",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": 0.0
+    },
+    {
+      "cut": 141,
+      "row": null,
+      "source": "cg_P5_70a.mp4",
+      "title": "house code graphic, own render",
+      "t": 539.85,
+      "at": "9:00",
+      "fail": [],
+      "warn": [
+        "kind of picture: 'house code graphic, own render' (render), look at it full size",
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": null
+    },
+    {
+      "cut": 142,
+      "row": null,
+      "source": "cg_P5_70a2.mp4",
+      "title": "house code graphic, own render",
+      "t": 543.05,
+      "at": "9:03",
+      "fail": [],
+      "warn": [
+        "kind of picture: 'house code graphic, own render' (render), look at it full size",
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": null
+    },
+    {
+      "cut": 143,
+      "row": null,
+      "source": "cg_P5_70b.mp4",
+      "title": "house code graphic, own render",
+      "t": 546.12,
+      "at": "9:06",
+      "fail": [],
+      "warn": [
+        "kind of picture: 'house code graphic, own render' (render), look at it full size",
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": null
+    },
+    {
+      "cut": 144,
+      "row": null,
+      "source": "flow_P5_70c.mp4",
+      "title": "3D cartoon Flow plate",
+      "t": 549.4,
+      "at": "9:09",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": 0.0
+    },
+    {
+      "cut": 145,
+      "row": null,
+      "source": "flow_P5_70c2.mp4",
+      "title": "3D cartoon Flow plate",
+      "t": 552.93,
+      "at": "9:13",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": 0.0
+    },
+    {
+      "cut": 146,
+      "row": null,
+      "source": "flow_P5_71a.mp4",
+      "title": "3D cartoon Flow plate",
+      "t": 556.75,
+      "at": "9:17",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": 0.0
+    },
+    {
+      "cut": 147,
+      "row": null,
+      "source": "flow_P5_71b.mp4",
+      "title": "3D cartoon Flow plate",
+      "t": 560.86,
+      "at": "9:21",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": 0.0
+    },
+    {
+      "cut": 148,
+      "row": null,
+      "source": "flow_P5_71c.mp4",
+      "title": "3D cartoon Flow plate",
+      "t": 565.11,
+      "at": "9:25",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": 0.0
+    },
+    {
+      "cut": 149,
+      "row": null,
+      "source": "cg_P5_71d.mp4",
+      "title": "house code graphic, own render",
+      "t": 569.6,
+      "at": "9:30",
+      "fail": [],
+      "warn": [
+        "kind of picture: 'house code graphic, own render' (render), look at it full size",
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": null
+    },
+    {
+      "cut": 150,
+      "row": null,
+      "source": "cg_P5_71d2.mp4",
+      "title": "house code graphic, own render",
+      "t": 572.85,
+      "at": "9:33",
+      "fail": [],
+      "warn": [
+        "kind of picture: 'house code graphic, own render' (render), look at it full size",
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": null
+    },
+    {
+      "cut": 151,
+      "row": null,
+      "source": "cg_P5_72a.mp4",
+      "title": "house code graphic, own render",
+      "t": 575.95,
+      "at": "9:36",
+      "fail": [],
+      "warn": [
+        "kind of picture: 'house code graphic, own render' (render), look at it full size",
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": null
+    },
+    {
+      "cut": 152,
+      "row": null,
+      "source": "flow_P5_72b.mp4",
+      "title": "3D cartoon Flow plate",
+      "t": 579.77,
+      "at": "9:40",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": null
+    },
+    {
+      "cut": 153,
+      "row": null,
+      "source": "flow_P5_72b2.mp4",
+      "title": "3D cartoon Flow plate",
+      "t": 583.27,
+      "at": "9:43",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": 0.0
+    },
+    {
+      "cut": 154,
+      "row": null,
+      "source": "flow_P5_73a.mp4",
+      "title": "3D cartoon Flow plate",
+      "t": 587.58,
+      "at": "9:48",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": 0.0
+    },
+    {
+      "cut": 155,
+      "row": null,
+      "source": "flow_P5_73b.mp4",
+      "title": "3D cartoon Flow plate",
+      "t": 592.83,
+      "at": "9:53",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": 0.0
+    },
+    {
+      "cut": 156,
+      "row": null,
+      "source": "flow_P5_73c.mp4",
+      "title": "3D cartoon Flow plate",
+      "t": 597.07,
+      "at": "9:57",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": 0.0
+    },
+    {
+      "cut": 157,
+      "row": null,
+      "source": "flow_P5_73c2.mp4",
+      "title": "3D cartoon Flow plate",
+      "t": 601.06,
+      "at": "10:01",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": 0.0
+    },
+    {
+      "cut": 158,
+      "row": null,
+      "source": "card_P5_END.mp4",
+      "title": "house chapter / end card",
+      "t": 605.57,
+      "at": "10:06",
+      "fail": [],
+      "warn": [
+        "sharpness: upscale not recorded in the cut list"
+      ],
+      "offset": null
+    }
+  ],
+  "polish": null
+}

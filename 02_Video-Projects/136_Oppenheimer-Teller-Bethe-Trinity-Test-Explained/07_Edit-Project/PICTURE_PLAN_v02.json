@@ -1,0 +1,193 @@
+{
+  "film": "136",
+  "slug": "136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained",
+  "version": "v02_j6868",
+  "task": "J6868",
+  "supersedes": "PICTURE_PLAN_v01.json (pre-VO, 42 rows)",
+  "status": "V02_ARCHIVE_OPENED_AWAITS_INDEPENDENT_REVIEW_AND_CHIEF_PRICE_PASS",
+  "generation_authorized": false,
+  "script_file": "01_Script/trinity_test_explained_script_master_v03.md",
+  "script_sha256": "0e4702c4186a659b4449a97f9854367e901a84191ac424e8ec920cf3b55ec5cb",
+  "vo": {
+    "wav": "02_Voiceover/hos136_long_natural_v03.wav",
+    "wav_sha256": "efd4c297e84acf5ab80cba004bc79382347a19c2c822f5abcc87f00f2948797e",
+    "duration_s": 603.565,
+    "timings": "02_Voiceover/delivery_natural_v03/WORD_TIMINGS.json",
+    "timings_sha256": "9abd72f6dfc5ad3c92b02e9976782029a762f4d49dc73117594256a7e193feca"
+  },
+  "edit_timeline": {
+    "insert_s_per_part_join": 0.8,
+    "card_edit_s": 1.5,
+    "edit_duration_s": 610.765
+  },
+  "rules": [
+    "a picture for every line (every one of the 73 lines starts its own cut)",
+    "labels four words or fewer",
+    "text cards at most 3.8 s",
+    "no blur or slow motion behind diagrams (paper texture or a darkened clip at normal speed)",
+    "two cuts from one clip only when adjacent",
+    "every Flow prompt names its year and place and no real person",
+    "one slow camera move and at most one small motion; nothing handled; held stills where the still shows the action",
+    "no people shown harmed; the fireball only as archive, never over people; weapon diagrams conceptual, no dimensions"
+  ],
+  "archive": {
+    "TRINITY_FIREBALL_016S": {
+      "wanted": "Trinity fireball about 0.016 s after detonation, Berlyn Brixner / LANL, US government, public domain",
+      "rows": [
+        "P4:57b"
+      ],
+      "status": "OPENED_LOOKED_AT",
+      "source": "https://commons.wikimedia.org/wiki/File:Trinity_Test_Fireball_16ms.jpg",
+      "px": "1483x1000",
+      "sha256": "4051fb602835982a83618266dedb87a773a9033e598870dfc0c7f2fb08d4d3e6",
+      "licence": "Public domain (US government; Berlyn Brixner / LANL, PA-98-0520)",
+      "looked": "Black-and-white dome of the fireball on a flat horizon, dust skirt at its foot, black sky. No people, no structures. Matches."
+    },
+    "TRINITY_TOWER": {
+      "wanted": "Trinity 100-foot shot tower, July 1945, LANL / US Army, public domain",
+      "rows": [
+        "P4:52a"
+      ],
+      "status": "OPENED_LOOKED_AT",
+      "source": "https://commons.wikimedia.org/wiki/File:Trinity_tower.jpg",
+      "px": "800x954 (portrait)",
+      "sha256": "ad89eaa458cb9f45905d27056eb826ef6585726fa6aac09c97a4648c53c6856e",
+      "licence": "Public domain (US government), July 1945",
+      "looked": "Steel lattice tower with the shot cab on top, cumulus sky, mountains behind, two Army trucks and a jeep at the base. Matches. Only 800 px wide: show as a framed print on a dark backdrop, not full frame."
+    },
+    "LA602_COVER": {
+      "wanted": "Los Alamos report LA-602 cover sheet, August 1946 (declassified), US government, public domain",
+      "rows": [
+        "P2:29b",
+        "P2:30a"
+      ],
+      "status": "OPENED_LOOKED_AT",
+      "source": "https://web.archive.org/web/2020id_/https://fas.org/sgp/othergov/doe/lanl/docs1/00329010.pdf (FAS copy of the LANL report, page 2)",
+      "px": "PDF 22 pages, 603x783 pt",
+      "sha256": "59d8b38647354c91731a147e6fc26d2c64016e88dc7d3a4e894ac3ca13683a45",
+      "licence": "Public domain (US government report, approved for public release)",
+      "looked": "Page 1 is a stamp/routing sheet only (do not use). Page 2 is the title page: \"LA-602\", \"August 14, 1946\", \"IGNITION OF THE ATMOSPHERE WITH NUCLEAR BOMBS\", report written by E. J. Konopinski, C. Marvin, E. Teller; black redaction bars and stamps. Use page 2: P2:29b whole page, P2:30a the title line only."
+    },
+    "LOS_ALAMOS_1940S": {
+      "wanted": "Los Alamos Tech Area street, c. 1944: wartime huts, parked cars and a few people walking (US Army, public domain)",
+      "rows": [
+        "P3:35a"
+      ],
+      "status": "OPENED_LOOKED_AT",
+      "source": "https://commons.wikimedia.org/wiki/File:Los_Alamos_Tech_Area.jpg",
+      "px": "635x391",
+      "sha256": "69a471581b65a3bc236f4456689e005bcda00b67efccd39462fe5941f096c899",
+      "licence": "Public domain (United States Army, c. 1944)",
+      "looked": "Street in the Tech Area: wooden huts, two-storey lab blocks, 1940s cars and trucks, a few people walking. Matches the period. REPLACES the first pick File:Los_Alamos_aerial_view.jpeg, which when opened turned out to be a modern colour aerial (1990s buildings, full car parks) and is rejected. Small: framed print on a dark backdrop."
+    },
+    "TRINITITE": {
+      "wanted": "trinitite sample, green glass from the Trinity site, Commons free licence",
+      "rows": [
+        "P5:67b"
+      ],
+      "status": "OPENED_LOOKED_AT",
+      "source": "https://commons.wikimedia.org/wiki/File:Trinitite_from_Trinity_Site.jpg",
+      "px": "1920x1083 (thumb of 4000x2256)",
+      "sha256": "a1e17a0dd86d400430e65a0f23dd40032e313a7699667cb98fc6b428b867eb6c",
+      "licence": "CC BY-SA 3.0 (Commons uploader; credit in the description)",
+      "looked": "One green, bubbled glassy lump on a plain white sheet with a soft shadow. Matches."
+    },
+    "BASE_CAMP_1945": {
+      "wanted": "Trinity Base Camp huts, 1945, LANL / US Army, public domain",
+      "rows": [
+        "P4:54a"
+      ],
+      "status": "OPENED_LOOKED_AT",
+      "source": "https://commons.wikimedia.org/wiki/File:Trinity_basecamp.jpg",
+      "px": "1920x1539 (thumb of 2188x1754)",
+      "sha256": "5d6911ec68e2bcc636f39d6721e326705e7bdef1e2b053ab3bdf36a6e8774dd0",
+      "licence": "Public domain (US government), c. May 1945",
+      "looked": "High view of Base Camp: rows of huts, trucks, an Aermotor windmill bottom right, flat desert and mountains. Negative number in the bottom-right corner: crop it out. Matches."
+    },
+    "TRINITY_CLOUD": {
+      "wanted": "Trinity cloud rising, seconds after detonation, LANL, public domain",
+      "rows": [
+        "P5:67a"
+      ],
+      "status": "OPENED_LOOKED_AT",
+      "source": "https://commons.wikimedia.org/wiki/File:Trinity_Detonation_T%26B.jpg",
+      "px": "1624x956",
+      "sha256": "d6668f4da5e221b3606b43d91f4a38a27f022814865eb2317e029cf3d08f7464",
+      "licence": "Public domain (US Department of Energy), 16 July 1945",
+      "looked": "Orange-tinted cloud rising on its stem seconds after detonation, low dust along the horizon. No people. Matches."
+    }
+  },
+  "pricing": {
+    "source": "Last live Flow price read 22 Dec 2026 (137 FLOW_PRICING_LIVE_2026-12-22_J6232.json): Nano Banana 2.1 still 0 cr; Veo 3.1 - Lite 5 cr per 8 s clip. Re-read live before the first mint.",
+    "gbp": 0,
+    "stills_0cr": 85,
+    "lite_clips_try1": 79,
+    "credits_try1": 395,
+    "retry_rule": "one retry in four clips (one retry per row at most, for a fault you can name)",
+    "retries": 20,
+    "retry_credits": 100,
+    "credits_total_with_retries": 495,
+    "omni": "none planned"
+  },
+  "totals": {
+    "flow_still_then_veo_3_1_lite": 85,
+    "code_graphic": 61,
+    "chapter_or_end_card": 5,
+    "archive_parallax": 8,
+    "cuts_on_words": 154,
+    "flow_stills_0cr": 85,
+    "lite_clips": 79,
+    "held_stills_no_clip": 6
+  },
+  "flags": [
+    "P1:03a 1.63 s (under 2 s: a short line or clause; holds on its own words)",
+    "P2:29b2 1.83 s (under 2 s: a short line or clause; holds on its own words)",
+    "P2:31a 1.75 s (under 2 s: a short line or clause; holds on its own words)",
+    "P2:32a 1.31 s (under 2 s: a short line or clause; holds on its own words)",
+    "P2:33a 1.29 s (under 2 s: a short line or clause; holds on its own words)",
+    "P3:43a 1.26 s (under 2 s: a short line or clause; holds on its own words)",
+    "P5:71d2 1.92 s (under 2 s: a short line or clause; holds on its own words)"
+  ],
+  "parts": [
+    {
+      "part": "01",
+      "title": "The Chalkboard Scare",
+      "film_in_s": 0.0,
+      "film_out_s": 92.96,
+      "cuts": 23,
+      "board": "parts/part-01_plates_v02.json"
+    },
+    {
+      "part": "02",
+      "title": "Checking the Sky",
+      "film_in_s": 93.66,
+      "film_out_s": 235.82,
+      "cuts": 38,
+      "board": "parts/part-02_plates_v02.json"
+    },
+    {
+      "part": "03",
+      "title": "The Plutonium Trap",
+      "film_in_s": 236.52,
+      "film_out_s": 373.25,
+      "cuts": 35,
+      "board": "parts/part-03_plates_v02.json"
+    },
+    {
+      "part": "04",
+      "title": "Dawn in the Desert",
+      "film_in_s": 373.95,
+      "film_out_s": 520.495,
+      "cuts": 39,
+      "board": "parts/part-04_plates_v02.json"
+    },
+    {
+      "part": "05",
+      "title": "What the Equations Proved",
+      "film_in_s": 521.195,
+      "film_out_s": 603.565,
+      "cuts": 24,
+      "board": "parts/part-05_plates_v02.json"
+    }
+  ]
+}
