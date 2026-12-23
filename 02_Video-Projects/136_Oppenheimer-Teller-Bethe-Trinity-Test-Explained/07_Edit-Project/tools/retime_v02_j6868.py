@@ -18,7 +18,7 @@ chap = json.load(open(VO/'CHAPTER_TIMINGS.json'))
 parts = {c['part']: (c['start_s'], c['end_s']) for c in chap['parts']}
 LINES = {l['line']: l for l in json.load(open(F/'07_Edit-Project/LINES_v03.json'))['rows']}
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
-from beats_v02_j6868 import BEATS, ARCHIVE
+from beats_v02_j6868 import BEATS, ARCHIVE, ARCHIVE_OPENED
 norm = lambda s: re.sub(r'[^a-z0-9]', '', s.lower())
 NW = [norm(w['text']) for w in words]
 LITE, RETRY_EVERY = 5, 4
@@ -90,7 +90,7 @@ for n, cid in enumerate(order):
     else:
         row['credits_try1'] = 0
         if k in ('A', 'C'): row['backdrop'] = ex['backdrop']
-        if k == 'A': row['archive_ref'] = desc; row['archive_status'] = 'TO_OPEN: open and look at the file before use (licence, crop, what it shows)'
+        if k == 'A': row['archive_ref'] = desc; row['archive_status'] = 'OPENED_LOOKED_AT'; row['archive_source'] = ARCHIVE_OPENED[desc]
         if ex.get('crop'): row['crop'] = ex['crop']
     if k != 'K' and row['dur_s'] > 6.0 + 1e-6: OVER.append((cid, row['dur_s']))
     if k != 'K' and row['dur_s'] < 2.0: flags.append(f'{cid} {row["dur_s"]} s (under 2 s: a short line or clause; holds on its own words)')
@@ -134,7 +134,7 @@ for p, rs in bypart.items():
                 'generation_authorized': False, 'plates': rs})
     json.dump(doc, open(F/f'07_Edit-Project/parts/part-0{p}_plates_v02.json', 'w'), indent=2, ensure_ascii=False)
 plan = {'film': '136', 'slug': F.name, 'version': 'v02_j6868', 'task': 'J6868', 'supersedes': 'PICTURE_PLAN_v01.json (pre-VO, 42 rows)',
-        'status': 'V02_AWAITS_ARCHIVE_OPENS_INDEPENDENT_REVIEW_AND_CHIEF_PRICE_PASS', 'generation_authorized': False,
+        'status': 'V02_ARCHIVE_OPENED_AWAITS_INDEPENDENT_REVIEW_AND_CHIEF_PRICE_PASS', 'generation_authorized': False,
         'script_file': '01_Script/trinity_test_explained_script_master_v03.md',
         'script_sha256': hashlib.sha256((F/'01_Script/trinity_test_explained_script_master_v03.md').read_bytes()).hexdigest(),
         'vo': {'wav': chap['wav'], 'wav_sha256': chap['wav_sha256'], 'duration_s': chap['duration_s'], 'timings': '02_Voiceover/delivery_natural_v03/WORD_TIMINGS.json',
@@ -144,7 +144,7 @@ plan = {'film': '136', 'slug': F.name, 'version': 'v02_j6868', 'task': 'J6868', 
                   'no blur or slow motion behind diagrams (paper texture or a darkened clip at normal speed)', 'two cuts from one clip only when adjacent',
                   'every Flow prompt names its year and place and no real person', 'one slow camera move and at most one small motion; nothing handled; held stills where the still shows the action',
                   'no people shown harmed; the fireball only as archive, never over people; weapon diagrams conceptual, no dimensions'],
-        'archive': {k: {'wanted': v, 'rows': sorted(r['id'] for r in rows if r.get('archive_ref') == k), 'status': 'TO_OPEN'} for k, v in ARCHIVE.items() if uses.get(k)},
+        'archive': {k: {'wanted': v, 'rows': sorted(r['id'] for r in rows if r.get('archive_ref') == k), 'status': 'OPENED_LOOKED_AT', **ARCHIVE_OPENED[k]} for k, v in ARCHIVE.items() if uses.get(k)},
         'pricing': pricing, 'totals': tot, 'flags': flags,
         'parts': [{'part': f'0{p}', 'title': TITLES.get(p), 'film_in_s': parts[p][0], 'film_out_s': parts[p][1], 'cuts': len(rs), 'board': f'parts/part-0{p}_plates_v02.json'} for p, rs in bypart.items()]}
 json.dump(plan, open(F/'07_Edit-Project/PICTURE_PLAN_v02.json', 'w'), indent=2, ensure_ascii=False)

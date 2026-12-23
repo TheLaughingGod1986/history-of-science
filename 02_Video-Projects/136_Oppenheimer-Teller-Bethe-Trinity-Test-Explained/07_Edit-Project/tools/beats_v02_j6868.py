@@ -34,10 +34,29 @@ ARCHIVE = {
  'TRINITY_FIREBALL_016S': 'Trinity fireball about 0.016 s after detonation, Berlyn Brixner / LANL, US government, public domain',
  'TRINITY_TOWER': 'Trinity 100-foot shot tower, July 1945, LANL / US Army, public domain',
  'LA602_COVER': 'Los Alamos report LA-602 cover sheet, August 1946 (declassified), US government, public domain',
- 'LOS_ALAMOS_1940S': 'Los Alamos technical area from the air, mid-1940s, LANL, public domain',
+ 'LOS_ALAMOS_1940S': 'Los Alamos Tech Area street, c. 1944: wartime huts, parked cars and a few people walking (US Army, public domain)',
  'TRINITITE': 'trinitite sample, green glass from the Trinity site, Commons free licence',
  'BASE_CAMP_1945': 'Trinity Base Camp huts, 1945, LANL / US Army, public domain',
  'TRINITY_CLOUD': 'Trinity cloud rising, seconds after detonation, LANL, public domain',
+}
+
+# J6868 run 3 (claudecode, 23 Dec 2026): every ARCHIVE picture downloaded, opened and looked at. Files are kept off git
+# (images are gitignored) in ~/_desk/J6868cc3/dl; source + SHA-256 let anyone re-fetch the same bytes.
+ARCHIVE_OPENED = {
+ 'TRINITY_FIREBALL_016S': dict(source='https://commons.wikimedia.org/wiki/File:Trinity_Test_Fireball_16ms.jpg', px='1483x1000', sha256='4051fb602835982a83618266dedb87a773a9033e598870dfc0c7f2fb08d4d3e6',
+   licence='Public domain (US government; Berlyn Brixner / LANL, PA-98-0520)', looked='Black-and-white dome of the fireball on a flat horizon, dust skirt at its foot, black sky. No people, no structures. Matches.'),
+ 'TRINITY_TOWER': dict(source='https://commons.wikimedia.org/wiki/File:Trinity_tower.jpg', px='800x954 (portrait)', sha256='ad89eaa458cb9f45905d27056eb826ef6585726fa6aac09c97a4648c53c6856e',
+   licence='Public domain (US government), July 1945', looked='Steel lattice tower with the shot cab on top, cumulus sky, mountains behind, two Army trucks and a jeep at the base. Matches. Only 800 px wide: show as a framed print on a dark backdrop, not full frame.'),
+ 'LA602_COVER': dict(source='https://web.archive.org/web/2020id_/https://fas.org/sgp/othergov/doe/lanl/docs1/00329010.pdf (FAS copy of the LANL report, page 2)', px='PDF 22 pages, 603x783 pt', sha256='59d8b38647354c91731a147e6fc26d2c64016e88dc7d3a4e894ac3ca13683a45',
+   licence='Public domain (US government report, approved for public release)', looked='Page 1 is a stamp/routing sheet only (do not use). Page 2 is the title page: "LA-602", "August 14, 1946", "IGNITION OF THE ATMOSPHERE WITH NUCLEAR BOMBS", report written by E. J. Konopinski, C. Marvin, E. Teller; black redaction bars and stamps. Use page 2: P2:29b whole page, P2:30a the title line only.'),
+ 'LOS_ALAMOS_1940S': dict(source='https://commons.wikimedia.org/wiki/File:Los_Alamos_Tech_Area.jpg', px='635x391', sha256='69a471581b65a3bc236f4456689e005bcda00b67efccd39462fe5941f096c899',
+   licence='Public domain (United States Army, c. 1944)', looked='Street in the Tech Area: wooden huts, two-storey lab blocks, 1940s cars and trucks, a few people walking. Matches the period. REPLACES the first pick File:Los_Alamos_aerial_view.jpeg, which when opened turned out to be a modern colour aerial (1990s buildings, full car parks) and is rejected. Small: framed print on a dark backdrop.'),
+ 'TRINITITE': dict(source='https://commons.wikimedia.org/wiki/File:Trinitite_from_Trinity_Site.jpg', px='1920x1083 (thumb of 4000x2256)', sha256='a1e17a0dd86d400430e65a0f23dd40032e313a7699667cb98fc6b428b867eb6c',
+   licence='CC BY-SA 3.0 (Commons uploader; credit in the description)', looked='One green, bubbled glassy lump on a plain white sheet with a soft shadow. Matches.'),
+ 'BASE_CAMP_1945': dict(source='https://commons.wikimedia.org/wiki/File:Trinity_basecamp.jpg', px='1920x1539 (thumb of 2188x1754)', sha256='5d6911ec68e2bcc636f39d6721e326705e7bdef1e2b053ab3bdf36a6e8774dd0',
+   licence='Public domain (US government), c. May 1945', looked='High view of Base Camp: rows of huts, trucks, an Aermotor windmill bottom right, flat desert and mountains. Negative number in the bottom-right corner: crop it out. Matches.'),
+ 'TRINITY_CLOUD': dict(source='https://commons.wikimedia.org/wiki/File:Trinity_Detonation_T%26B.jpg', px='1624x956', sha256='d6668f4da5e221b3606b43d91f4a38a27f022814865eb2317e029cf3d08f7464',
+   licence='Public domain (US Department of Energy), 16 July 1945', looked='Orange-tinted cloud rising on its stem seconds after detonation, low dust along the horizon. No people. Matches.'),
 }
 
 BEATS = {
@@ -106,7 +125,7 @@ BEATS = {
  'P2:34b2': ('F', 'threatened to', 'Los Alamos, New Mexico, spring 1944: the small wooden lab shack at dusk under heavy grey clouds over the pine mesa; slow push in.', {}),
  # ---------------- Part 03: The Plutonium Trap ----------------
  'P3:K': ('K', '', 'Chapter card: The Plutonium Trap (case file desk)', {}),
- 'P3:35a': ('A', 'In early', 'LOS_ALAMOS_1940S', {'when': ['Los Alamos, 1943']}, {'backdrop': 'the photograph itself, split into two depth layers in the edit with a slow push (no other plate)'}),
+ 'P3:35a': ('A', 'In early', 'LOS_ALAMOS_1940S', {'when': ['Los Alamos, New Mexico']}, {'backdrop': 'framed print on a dark paper backdrop with a slow push (photo is 635 px; c. 1944, so no 1943 date on screen)'}),
  'P3:35b': ('F', 'New Mexico,', f'Los Alamos, New Mexico, 1943: {BETHE} stands at a chalkboard in a plain timber office, a few colleagues seated at desks; slow push in.', {}),
  'P3:36a': ('C', 'Their simplest', 'Own house diagram, conceptual and simplified (no dimensions): a long tube with one block at each end.', {'label': ['THE GUN PLAN']}, {'backdrop': PAPER}),
  'P3:36b': ('C', 'firing one', 'Same diagram, next step: one block slides down the tube into the other and they join.', {}, {'backdrop': PAPER}),
@@ -145,7 +164,7 @@ BEATS = {
 BEATS.update({
  # ---------------- Part 04: Dawn in the Desert ----------------
  'P4:K': ('K', '', 'Chapter card: Dawn in the Desert (case file desk)', {}),
- 'P4:52a': ('A', 'On the', 'TRINITY_TOWER', {'when': ['New Mexico, 16 July 1945']}, {'backdrop': 'the photograph itself, split into two depth layers in the edit with a slow push (no other plate)'}),
+ 'P4:52a': ('A', 'On the', 'TRINITY_TOWER', {'when': ['New Mexico, 16 July 1945']}, {'backdrop': 'framed print on a dark paper backdrop with a slow push (photo is 800 px, portrait)'}),
  'P4:52b': ('F', 'test device', 'The Jornada del Muerto desert, New Mexico, before dawn on 16 July 1945: a hundred-foot steel tower with a small shed at its top stands alone on flat scrubland under dark clouds; slow push in.', {'label': ['100-FOOT TOWER']}),
  'P4:52b2': ('F', 'in New', 'The Jornada del Muerto desert, New Mexico, before dawn on 16 July 1945: the wide empty basin of scrub around the far-off tower, dark mountains on the horizon; slow pan.', {'when': ['Jornada del Muerto']}),
  'P4:53a': ('F', 'Scheduled for', 'New Mexico desert before dawn, 16 July 1945: rain streaks across the lone steel tower beneath dark storm clouds, a faint flicker of lightning far off; the camera holds wide.', {'label': ['STORM DELAY']}),

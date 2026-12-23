@@ -36,10 +36,10 @@
       "dur_s": 5.83,
       "spoken_under_cut": "In early nineteen forty-three, Oppenheimer built the secret laboratory at Los Alamos,",
       "source_kind": "archive_parallax",
-      "shot_description": "Los Alamos technical area from the air, mid-1940s, LANL, public domain",
+      "shot_description": "Los Alamos Tech Area street, c. 1944: wartime huts, parked cars and a few people walking (US Army, public domain)",
       "teach_overlays": {
         "when": [
-          "Los Alamos, 1943"
+          "Los Alamos, New Mexico"
         ]
       },
       "generation_authorized": false,
@@ -51,9 +51,16 @@
         }
       },
       "credits_try1": 0,
-      "backdrop": "the photograph itself, split into two depth layers in the edit with a slow push (no other plate)",
+      "backdrop": "framed print on a dark paper backdrop with a slow push (photo is 635 px; c. 1944, so no 1943 date on screen)",
       "archive_ref": "LOS_ALAMOS_1940S",
-      "archive_status": "TO_OPEN: open and look at the file before use (licence, crop, what it shows)"
+      "archive_status": "OPENED_LOOKED_AT",
+      "archive_source": {
+        "source": "https://commons.wikimedia.org/wiki/File:Los_Alamos_Tech_Area.jpg",
+        "px": "635x391",
+        "sha256": "69a471581b65a3bc236f4456689e005bcda00b67efccd39462fe5941f096c899",
+        "licence": "Public domain (United States Army, c. 1944)",
+        "looked": "Street in the Tech Area: wooden huts, two-storey lab blocks, 1940s cars and trucks, a few people walking. Matches the period. REPLACES the first pick File:Los_Alamos_aerial_view.jpeg, which when opened turned out to be a modern colour aerial (1990s buildings, full car parks) and is rejected. Small: framed print on a dark backdrop."
+      }
     },
     {
       "id": "P3:35b",

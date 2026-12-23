@@ -643,7 +643,14 @@
       "credits_try1": 0,
       "backdrop": "P2:29a Lite clip (report folder on desk) at normal speed, darkened 45% under the diagram (no blur, no slow motion)",
       "archive_ref": "LA602_COVER",
-      "archive_status": "TO_OPEN: open and look at the file before use (licence, crop, what it shows)"
+      "archive_status": "OPENED_LOOKED_AT",
+      "archive_source": {
+        "source": "https://web.archive.org/web/2020id_/https://fas.org/sgp/othergov/doe/lanl/docs1/00329010.pdf (FAS copy of the LANL report, page 2)",
+        "px": "PDF 22 pages, 603x783 pt",
+        "sha256": "59d8b38647354c91731a147e6fc26d2c64016e88dc7d3a4e894ac3ca13683a45",
+        "licence": "Public domain (US government report, approved for public release)",
+        "looked": "Page 1 is a stamp/routing sheet only (do not use). Page 2 is the title page: \"LA-602\", \"August 14, 1946\", \"IGNITION OF THE ATMOSPHERE WITH NUCLEAR BOMBS\", report written by E. J. Konopinski, C. Marvin, E. Teller; black redaction bars and stamps. Use page 2: P2:29b whole page, P2:30a the title line only."
+      }
     },
     {
       "id": "P2:29b2",
@@ -676,7 +683,14 @@
       "credits_try1": 0,
       "backdrop": "P2:29b2 Lite clip (closed report folder on desk) at normal speed, darkened 45% under the diagram (no blur, no slow motion)",
       "archive_ref": "LA602_COVER",
-      "archive_status": "TO_OPEN: open and look at the file before use (licence, crop, what it shows)",
+      "archive_status": "OPENED_LOOKED_AT",
+      "archive_source": {
+        "source": "https://web.archive.org/web/2020id_/https://fas.org/sgp/othergov/doe/lanl/docs1/00329010.pdf (FAS copy of the LANL report, page 2)",
+        "px": "PDF 22 pages, 603x783 pt",
+        "sha256": "59d8b38647354c91731a147e6fc26d2c64016e88dc7d3a4e894ac3ca13683a45",
+        "licence": "Public domain (US government report, approved for public release)",
+        "looked": "Page 1 is a stamp/routing sheet only (do not use). Page 2 is the title page: \"LA-602\", \"August 14, 1946\", \"IGNITION OF THE ATMOSPHERE WITH NUCLEAR BOMBS\", report written by E. J. Konopinski, C. Marvin, E. Teller; black redaction bars and stamps. Use page 2: P2:29b whole page, P2:30a the title line only."
+      },
       "crop": "title block only, a different crop from P2:29b"
     },
     {

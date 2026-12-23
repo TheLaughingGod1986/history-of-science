@@ -42,7 +42,14 @@
       "credits_try1": 0,
       "backdrop": "the photograph itself, split into two depth layers in the edit with a slow push (no other plate)",
       "archive_ref": "TRINITY_CLOUD",
-      "archive_status": "TO_OPEN: open and look at the file before use (licence, crop, what it shows)"
+      "archive_status": "OPENED_LOOKED_AT",
+      "archive_source": {
+        "source": "https://commons.wikimedia.org/wiki/File:Trinity_Detonation_T%26B.jpg",
+        "px": "1624x956",
+        "sha256": "d6668f4da5e221b3606b43d91f4a38a27f022814865eb2317e029cf3d08f7464",
+        "licence": "Public domain (US Department of Energy), 16 July 1945",
+        "looked": "Orange-tinted cloud rising on its stem seconds after detonation, low dust along the horizon. No people. Matches."
+      }
     },
     {
       "id": "P5:67b",
@@ -69,7 +76,14 @@
       "credits_try1": 0,
       "backdrop": "P5:68a Lite clip (clear blue desert sky) at normal speed, darkened 45% under the diagram (no blur, no slow motion)",
       "archive_ref": "TRINITITE",
-      "archive_status": "TO_OPEN: open and look at the file before use (licence, crop, what it shows)"
+      "archive_status": "OPENED_LOOKED_AT",
+      "archive_source": {
+        "source": "https://commons.wikimedia.org/wiki/File:Trinitite_from_Trinity_Site.jpg",
+        "px": "1920x1083 (thumb of 4000x2256)",
+        "sha256": "a1e17a0dd86d400430e65a0f23dd40032e313a7699667cb98fc6b428b867eb6c",
+        "licence": "CC BY-SA 3.0 (Commons uploader; credit in the description)",
+        "looked": "One green, bubbled glassy lump on a plain white sheet with a soft shadow. Matches."
+      }
     },
     {
       "id": "P5:67b2",

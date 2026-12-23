@@ -16,7 +16,7 @@ v01 (42 rows, written before the voice) is kept as it was; v02 is new files.
 | Cards | 4 chapter cards on the 0.7 s part gaps (+0.8 s silence in the edit = 1.5 s each) and the end card (4 s) |
 | Flow plates | 85 stills (Nano Banana 2.1, 0 cr); 79 become Veo 3.1 - Lite 8 s clips; 6 stay still because the still already shows the action |
 | Own diagrams | 61 (house code-graphic kit, 0 cr) |
-| Archive | 8 rows from 7 pictures (all still **TO_OPEN**, see below) |
+| Archive | 8 rows from 7 pictures, all opened and looked at (run 3, see "Archive opened") |
 | Edit length | 610.765 s (VO + 4 × 0.8 s + 4 s end card) |
 
 ## Credits
@@ -47,8 +47,21 @@ Price from the last live read (22 Dec 2026, 137 `FLOW_PRICING_LIVE_2026-12-22_J6
 - Word timings are faster-whisper (8 words placed from a loudness scan where ASR dropped them); times can run a little early.
 - The labels "ONLY THE BLAST" (P4:65c) and the energy split diagram follow the script's wording, not a new claim.
 
+## Archive opened (run 3, 23 Dec 2026)
+Each file was downloaded, opened full size and looked at; source, size, SHA-256, licence and what it shows are in
+`PICTURE_PLAN_v02.json` -> `archive` and on each archive row (`archive_source`). Files are off git in `~/_desk/J6868cc3/dl`.
+
+| Key | File | Licence | Note |
+|---|---|---|---|
+| TRINITY_FIREBALL_016S | Commons Trinity_Test_Fireball_16ms.jpg (1483x1000) | PD, Brixner / LANL | matches; no people |
+| TRINITY_TOWER | Commons Trinity_tower.jpg (800x954) | PD, July 1945 | matches; small, so framed print on dark paper (P4:52a backdrop changed) |
+| LA602_COVER | LA-602 PDF via FAS (Wayback), page 2 | PD, US report | page 1 is a stamp sheet; page 2 = title page, 14 Aug 1946, Konopinski / Marvin / Teller |
+| LOS_ALAMOS_1940S | Commons Los_Alamos_Tech_Area.jpg (635x391) | PD, US Army c. 1944 | **swap**: the first pick (Los_Alamos_aerial_view.jpeg) is a modern colour aerial, rejected. Label now "Los Alamos, New Mexico" (no 1943 over a c. 1944 photo); framed print |
+| TRINITITE | Commons Trinitite_from_Trinity_Site.jpg | **CC BY-SA 3.0** | matches; needs a credit line in the description |
+| BASE_CAMP_1945 | Commons Trinity_basecamp.jpg | PD, c. May 1945 | matches; crop out the negative number bottom right |
+| TRINITY_CLOUD | Commons Trinity_Detonation_T&B.jpg (1624x956) | PD, DOE | matches; no people |
+
+Rebuilt after the swap: 159 cuts, repeat rule PASS (0 of 159 fail); credits unchanged (archive rows cost 0).
+
 ## Not done yet (next run)
-1. **Open and look at the 7 archive pictures** (TRINITY_FIREBALL_016S, TRINITY_TOWER, LA602_COVER, LOS_ALAMOS_1940S,
-   TRINITITE, BASE_CAMP_1945, TRINITY_CLOUD): find the file, read its licence, look at it full size, set crop. Until then the
-   plan status says so, and any picture that fails is swapped for a Flow plate or diagram.
-2. Independent review of the plan (not the maker), then the Chief's price pass.
+1. Independent review of the plan (not the maker, not claudecode), then the Chief's price pass.
