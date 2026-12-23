@@ -1,0 +1,729 @@
+{
+ "job": "J6856",
+ "film": "128",
+ "by": "claudecode",
+ "gbp": 0,
+ "credits": 0,
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "word_timings": "02_Voiceover/delivery_natural_v02/WORD_TIMINGS.json",
+ "rows": [
+  {
+   "row": "P1:07a",
+   "kind": "code_graphic",
+   "edit_in_s": 54.992,
+   "edit_dur_s": 3.78,
+   "frames": 113,
+   "spoken": "about four hundred lamps across roughly eighty-five customers",
+   "label": "~400 LAMPS / ~85 CUSTOMERS (readouts)",
+   "backdrop": "paper texture",
+   "final": true,
+   "files": [
+    {
+     "name": "hos128_p1_07a_v01.mp4",
+     "sha256": "ce9e6a144f5d467f2a6bb3af5bd787e00d7e4545dce7dc15ad6afa94f632eb4d",
+     "bytes": 958624
+    }
+   ],
+   "stills": [
+    "hos128_p1_07a_v01_t00.94.jpg",
+    "hos128_p1_07a_v01_t02.27.jpg",
+    "hos128_p1_07a_v01_t03.63.jpg"
+   ],
+   "min_mean_luma": 66.8,
+   "min_p95_luma": 74.9
+  },
+  {
+   "row": "P1:07b",
+   "kind": "code_graphic",
+   "edit_in_s": 58.772,
+   "edit_dur_s": 5.07,
+   "frames": 152,
+   "spoken": "at one hundred and ten volts, covering just a quarter of a square mile,",
+   "label": "¼ SQUARE MILE",
+   "backdrop": "paper texture",
+   "final": true,
+   "files": [
+    {
+     "name": "hos128_p1_07b_v01.mp4",
+     "sha256": "601d48cbff3e6697a1902e0defb2a172864b95c1c665c454a0bdc26a366bd436",
+     "bytes": 1063116
+    }
+   ],
+   "stills": [
+    "hos128_p1_07b_v01_t01.27.jpg",
+    "hos128_p1_07b_v01_t03.04.jpg",
+    "hos128_p1_07b_v01_t04.92.jpg"
+   ],
+   "min_mean_luma": 66.8,
+   "min_p95_luma": 74.9
+  },
+  {
+   "row": "N1:DC_DROPa",
+   "kind": "code_graphic",
+   "edit_in_s": 78.412,
+   "edit_dur_s": 4.94,
+   "frames": 148,
+   "spoken": "Push low-voltage direct current past a mile, and resistance losses and",
+   "label": "VOLTAGE SAGS",
+   "backdrop": "paper texture",
+   "final": true,
+   "files": [
+    {
+     "name": "hos128_n1_dc_dropa_v01.mp4",
+     "sha256": "155cd2dec0643e7347ebb8d16c8892b5acef4467233914b549d6f96dc5a5c4ad",
+     "bytes": 1052652
+    }
+   ],
+   "stills": [
+    "hos128_n1_dc_dropa_v01_t01.24.jpg",
+    "hos128_n1_dc_dropa_v01_t02.96.jpg",
+    "hos128_n1_dc_dropa_v01_t04.79.jpg"
+   ],
+   "min_mean_luma": 66.8,
+   "min_p95_luma": 74.9
+  },
+  {
+   "row": "N1:DC_DROPb",
+   "kind": "code_graphic",
+   "edit_in_s": 83.352,
+   "edit_dur_s": 4.64,
+   "frames": 139,
+   "spoken": "voltage drops demanded ruinous amounts of copper.",
+   "label": "MORE COPPER, STILL DIM",
+   "backdrop": "paper texture",
+   "final": true,
+   "files": [
+    {
+     "name": "hos128_n1_dc_dropb_v01.mp4",
+     "sha256": "06b161c0ea7f5e444dddb6a5b59d4f60155e7fc62129a569ce0aef3598907783",
+     "bytes": 981024
+    }
+   ],
+   "stills": [
+    "hos128_n1_dc_dropb_v01_t01.16.jpg",
+    "hos128_n1_dc_dropb_v01_t02.78.jpg",
+    "hos128_n1_dc_dropb_v01_t04.49.jpg"
+   ],
+   "min_mean_luma": 73.1,
+   "min_p95_luma": 125.4
+  },
+  {
+   "row": "P2:01",
+   "kind": "chapter_or_end_card",
+   "edit_in_s": 98.352,
+   "edit_dur_s": 1.5,
+   "frames": 45,
+   "spoken": "",
+   "label": "Chapter card: The Trick That Shrank the Wire (case file desk)",
+   "backdrop": "case-file desk (paper texture)",
+   "final": true,
+   "files": [
+    {
+     "name": "hos128_p2_01_v01.mp4",
+     "sha256": "2322db078af6d1ceef7e8e7cd84e2dd2a3615eb03f4a10d33461d340b97da14a",
+     "bytes": 403033
+    }
+   ],
+   "stills": [
+    "hos128_p2_01_v01_t00.75.jpg"
+   ],
+   "min_mean_luma": 66.8,
+   "min_p95_luma": 74.9
+  },
+  {
+   "row": "P2:02a",
+   "kind": "code_graphic",
+   "edit_in_s": 99.852,
+   "edit_dur_s": 4.1,
+   "frames": 123,
+   "spoken": "The physics is clear. Power equals voltage times current.",
+   "label": "POWER = VOLTAGE × CURRENT",
+   "backdrop": "paper texture",
+   "final": true,
+   "files": [
+    {
+     "name": "hos128_p2_02a_v01.mp4",
+     "sha256": "bf36b7781e053987ac27b3591a5b12ac09466097dcbaacb52e26efdfcc4f18e0",
+     "bytes": 874635
+    }
+   ],
+   "stills": [
+    "hos128_p2_02a_v01_t01.02.jpg",
+    "hos128_p2_02a_v01_t02.46.jpg",
+    "hos128_p2_02a_v01_t03.95.jpg"
+   ],
+   "min_mean_luma": 66.8,
+   "min_p95_luma": 74.9
+  },
+  {
+   "row": "P2:02c",
+   "kind": "code_graphic",
+   "edit_in_s": 109.832,
+   "edit_dur_s": 4.81,
+   "frames": 144,
+   "spoken": "Raise voltage ten times, and you need one-tenth of the current.",
+   "label": "10× VOLTAGE, 1/10 CURRENT",
+   "backdrop": "paper texture",
+   "final": true,
+   "files": [
+    {
+     "name": "hos128_p2_02c_v01.mp4",
+     "sha256": "2874f338e305f8091a38c594d37767edc760191c79afcc69187969189dd16520",
+     "bytes": 964639
+    }
+   ],
+   "stills": [
+    "hos128_p2_02c_v01_t01.20.jpg",
+    "hos128_p2_02c_v01_t02.89.jpg",
+    "hos128_p2_02c_v01_t04.66.jpg"
+   ],
+   "min_mean_luma": 74.3,
+   "min_p95_luma": 172.8
+  },
+  {
+   "row": "P2:02d",
+   "kind": "code_graphic",
+   "edit_in_s": 114.642,
+   "edit_dur_s": 4.93,
+   "frames": 148,
+   "spoken": "Ten times the voltage meant one-hundredth the wasted heat.",
+   "label": "ONE-HUNDREDTH THE HEAT",
+   "backdrop": "paper texture",
+   "final": true,
+   "files": [
+    {
+     "name": "hos128_p2_02d_v01.mp4",
+     "sha256": "8bb5303016fe4384fe41a9d341143fec0fdc4414bf8e9015abe386ec92d7c94b",
+     "bytes": 996344
+    }
+   ],
+   "stills": [
+    "hos128_p2_02d_v01_t01.23.jpg",
+    "hos128_p2_02d_v01_t02.96.jpg",
+    "hos128_p2_02d_v01_t04.78.jpg"
+   ],
+   "min_mean_luma": 66.8,
+   "min_p95_luma": 74.9
+  },
+  {
+   "row": "N2:INDUCTIONa",
+   "kind": "code_graphic",
+   "edit_in_s": 130.992,
+   "edit_dur_s": 4.96,
+   "frames": 149,
+   "spoken": "In the eighteen eighties, direct current had no simple box to shift voltage.",
+   "label": "NO VOLTAGE BOX",
+   "backdrop": "paper texture",
+   "final": true,
+   "files": [
+    {
+     "name": "hos128_n2_inductiona_v01.mp4",
+     "sha256": "47f6974e558a4b36eea24adae755d8a947c11fc9c8c63b9414070fe5275fa2ce",
+     "bytes": 1014902
+    }
+   ],
+   "stills": [
+    "hos128_n2_inductiona_v01_t01.24.jpg",
+    "hos128_n2_inductiona_v01_t02.98.jpg",
+    "hos128_n2_inductiona_v01_t04.81.jpg"
+   ],
+   "min_mean_luma": 66.8,
+   "min_p95_luma": 74.2
+  },
+  {
+   "row": "N2:INDUCTIONb",
+   "kind": "code_graphic",
+   "edit_in_s": 135.952,
+   "edit_dur_s": 2.07,
+   "frames": 62,
+   "spoken": "Alternating current did.",
+   "label": "DC / AC (tags)",
+   "backdrop": "paper texture",
+   "final": true,
+   "files": [
+    {
+     "name": "hos128_n2_inductionb_v01.mp4",
+     "sha256": "241ae653feef2f83e4ebd5c20cfd77e0ac14dfeeb92e4a764bfefeec09af8c28",
+     "bytes": 418278
+    }
+   ],
+   "stills": [
+    "hos128_n2_inductionb_v01_t00.52.jpg",
+    "hos128_n2_inductionb_v01_t01.24.jpg",
+    "hos128_n2_inductionb_v01_t01.92.jpg"
+   ],
+   "min_mean_luma": 67.1,
+   "min_p95_luma": 74.9
+  },
+  {
+   "row": "N2:INDUCTIONd",
+   "kind": "code_graphic",
+   "edit_in_s": 142.652,
+   "edit_dur_s": 5.6,
+   "frames": 168,
+   "spoken": "induces a new voltage in a neighboring coil with no moving parts.",
+   "label": "CHANGING FIELD, NEW VOLTAGE",
+   "backdrop": "darkened clip N2:INDUCTIONc (lay in when made)",
+   "final": false,
+   "files": [
+    {
+     "name": "hos128_n2_inductiond_v01_paper_preview.mp4",
+     "sha256": "f62dd937818ec50598057e407e30fb5343317c543084988208bdc8261114fd56",
+     "bytes": 2280461
+    },
+    {
+     "name": "hos128_n2_inductiond_v01_overlay.mov",
+     "sha256": "9227872f427ac4c934e944e2c60b3d3d2921833200257ab0e1b2065913e4d2ac",
+     "bytes": 179363070
+    }
+   ],
+   "stills": [
+    "hos128_n2_inductiond_v01_t01.40.jpg",
+    "hos128_n2_inductiond_v01_t03.36.jpg",
+    "hos128_n2_inductiond_v01_t05.45.jpg"
+   ],
+   "min_mean_luma": 66.8,
+   "min_p95_luma": 74.9
+  },
+  {
+   "row": "P2:08a",
+   "kind": "code_graphic",
+   "edit_in_s": 185.292,
+   "edit_dur_s": 4.4,
+   "frames": 132,
+   "spoken": "First, he proved transformers could raise and lower voltage,",
+   "label": "RAISE THE VOLTAGE",
+   "backdrop": "paper texture",
+   "final": true,
+   "files": [
+    {
+     "name": "hos128_p2_08a_v01.mp4",
+     "sha256": "8081338b086c92f19444633f32f405bd1f66599ecdf1c66699fb359b80334fb0",
+     "bytes": 936815
+    }
+   ],
+   "stills": [
+    "hos128_p2_08a_v01_t01.10.jpg",
+    "hos128_p2_08a_v01_t02.64.jpg",
+    "hos128_p2_08a_v01_t04.25.jpg"
+   ],
+   "min_mean_luma": 66.8,
+   "min_p95_luma": 74.9
+  },
+  {
+   "row": "P2:08b",
+   "kind": "code_graphic",
+   "edit_in_s": 189.692,
+   "edit_dur_s": 4.71,
+   "frames": 141,
+   "spoken": "stepping five hundred volts up sixfold to three thousand volts",
+   "label": "SIX TIMES HIGHER",
+   "backdrop": "paper texture",
+   "final": true,
+   "files": [
+    {
+     "name": "hos128_p2_08b_v01.mp4",
+     "sha256": "da419f016d338d9f0396bec40742868971a4344a1e5e233cffd6a6864fbdc64c",
+     "bytes": 939389
+    }
+   ],
+   "stills": [
+    "hos128_p2_08b_v01_t01.18.jpg",
+    "hos128_p2_08b_v01_t02.83.jpg",
+    "hos128_p2_08b_v01_t04.56.jpg"
+   ],
+   "min_mean_luma": 68.0,
+   "min_p95_luma": 74.6
+  },
+  {
+   "row": "P2:08e",
+   "kind": "code_graphic",
+   "edit_in_s": 204.092,
+   "edit_dur_s": 5.41,
+   "frames": 162,
+   "spoken": "five hundred volts to six basement transformers, delivering one hundred volts,",
+   "label": "SIX BASEMENT TRANSFORMERS",
+   "backdrop": "paper texture",
+   "final": true,
+   "files": [
+    {
+     "name": "hos128_p2_08e_v01.mp4",
+     "sha256": "e5cbc4fe2897b25f5789e7754d42f12eafbf57f5453162491d1900ca82f28569",
+     "bytes": 1206523
+    }
+   ],
+   "stills": [
+    "hos128_p2_08e_v01_t01.35.jpg",
+    "hos128_p2_08e_v01_t03.25.jpg",
+    "hos128_p2_08e_v01_t05.26.jpg"
+   ],
+   "min_mean_luma": 66.8,
+   "min_p95_luma": 74.9
+  },
+  {
+   "row": "P2:08f",
+   "kind": "code_graphic",
+   "edit_in_s": 209.502,
+   "edit_dur_s": 5.07,
+   "frames": 152,
+   "spoken": "thirty times lower than that peak, to twenty businesses.",
+   "label": "THIRTY TIMES LOWER, then 20 BUSINESSES",
+   "backdrop": "paper texture",
+   "final": true,
+   "files": [
+    {
+     "name": "hos128_p2_08f_v01.mp4",
+     "sha256": "d5e25d9fb9c995ea3434c53727c7598becc6482aadc967bf0460c3870c8dc4bb",
+     "bytes": 1041591
+    }
+   ],
+   "stills": [
+    "hos128_p2_08f_v01_t01.27.jpg",
+    "hos128_p2_08f_v01_t03.04.jpg",
+    "hos128_p2_08f_v01_t04.92.jpg"
+   ],
+   "min_mean_luma": 66.0,
+   "min_p95_luma": 74.9
+  },
+  {
+   "row": "P3:01",
+   "kind": "chapter_or_end_card",
+   "edit_in_s": 226.652,
+   "edit_dur_s": 1.5,
+   "frames": 45,
+   "spoken": "",
+   "label": "Chapter card: The Motor Without Sparks (case file desk)",
+   "backdrop": "case-file desk (paper texture)",
+   "final": true,
+   "files": [
+    {
+     "name": "hos128_p3_01_v01.mp4",
+     "sha256": "2a67a3da15b4d7a7865ed23310ec87aca86ec1eb3f0236d20cc02bf1d4ac2f92",
+     "bytes": 391805
+    }
+   ],
+   "stills": [
+    "hos128_p3_01_v01_t00.75.jpg"
+   ],
+   "min_mean_luma": 66.8,
+   "min_p95_luma": 74.9
+  },
+  {
+   "row": "P3:05b",
+   "kind": "code_graphic",
+   "edit_in_s": 261.242,
+   "edit_dur_s": 2.59,
+   "frames": 78,
+   "spoken": "send two or more waves out of step,",
+   "label": "TWO STAGGERED WAVES",
+   "backdrop": "paper texture",
+   "final": true,
+   "files": [
+    {
+     "name": "hos128_p3_05b_v01.mp4",
+     "sha256": "79ab44ca2384bd63ff1100d25291f19ff1f279503f07fd5d3e9e3ca7f3ce3c73",
+     "bytes": 938222
+    }
+   ],
+   "stills": [
+    "hos128_p3_05b_v01_t00.65.jpg",
+    "hos128_p3_05b_v01_t01.55.jpg",
+    "hos128_p3_05b_v01_t02.44.jpg"
+   ],
+   "min_mean_luma": 66.8,
+   "min_p95_luma": 74.9
+  },
+  {
+   "row": "N3:ROTATINGa",
+   "kind": "code_graphic",
+   "edit_in_s": 269.792,
+   "edit_dur_s": 5.61,
+   "frames": 168,
+   "spoken": "As coils energized in sequence around a ring, they built a smooth, rotating magnetic",
+   "label": "ROTATING FIELD",
+   "backdrop": "paper texture",
+   "final": true,
+   "files": [
+    {
+     "name": "hos128_n3_rotatinga_v01.mp4",
+     "sha256": "a46b3fc82ebfd897c819255c8a32a56ef4f6df702360186b27d431cd6a8a09e5",
+     "bytes": 1308404
+    }
+   ],
+   "stills": [
+    "hos128_n3_rotatinga_v01_t01.40.jpg",
+    "hos128_n3_rotatinga_v01_t03.37.jpg",
+    "hos128_n3_rotatinga_v01_t05.46.jpg"
+   ],
+   "min_mean_luma": 66.8,
+   "min_p95_luma": 74.9
+  },
+  {
+   "row": "P4:01",
+   "kind": "chapter_or_end_card",
+   "edit_in_s": 327.032,
+   "edit_dur_s": 1.5,
+   "frames": 45,
+   "spoken": "",
+   "label": "Chapter card: The War of the Currents (case file desk)",
+   "backdrop": "case-file desk (paper texture)",
+   "final": true,
+   "files": [
+    {
+     "name": "hos128_p4_01_v01.mp4",
+     "sha256": "09a57cfafcad382160c6190714c346699b3290a2a3c366ffa47b881128c800cd",
+     "bytes": 390545
+    }
+   ],
+   "stills": [
+    "hos128_p4_01_v01_t00.75.jpg"
+   ],
+   "min_mean_luma": 66.8,
+   "min_p95_luma": 74.9
+  },
+  {
+   "row": "P5:01",
+   "kind": "chapter_or_end_card",
+   "edit_in_s": 426.852,
+   "edit_dur_s": 1.5,
+   "frames": 45,
+   "spoken": "",
+   "label": "Chapter card: The White City and Niagara (case file desk)",
+   "backdrop": "case-file desk (paper texture)",
+   "final": true,
+   "files": [
+    {
+     "name": "hos128_p5_01_v01.mp4",
+     "sha256": "7273ecea11fcde35d018f0456b8b79564bfa0c59edf0e9a85f7116877f89d620",
+     "bytes": 394500
+    }
+   ],
+   "stills": [
+    "hos128_p5_01_v01_t00.75.jpg"
+   ],
+   "min_mean_luma": 66.8,
+   "min_p95_luma": 74.9
+  },
+  {
+   "row": "P5:08a",
+   "kind": "code_graphic",
+   "edit_in_s": 520.772,
+   "edit_dur_s": 3.45,
+   "frames": 104,
+   "spoken": "more than twenty times Edison’s original reach.",
+   "label": "UNDER 1 MILE / 22 MILES",
+   "backdrop": "darkened clip P5:07b (lay in when made)",
+   "final": false,
+   "files": [
+    {
+     "name": "hos128_p5_08a_v01_paper_preview.mp4",
+     "sha256": "e64dd33cd8323cae4e6683e5e5c5a1010c7fe3c221aa75ac51e66e7f88433490",
+     "bytes": 673484
+    },
+    {
+     "name": "hos128_p5_08a_v01_overlay.mov",
+     "sha256": "685512b651b25add2836d9712b59e9db471400f7e65bb83bd103391b02115f80",
+     "bytes": 40877636
+    }
+   ],
+   "stills": [
+    "hos128_p5_08a_v01_t00.86.jpg",
+    "hos128_p5_08a_v01_t02.07.jpg",
+    "hos128_p5_08a_v01_t03.30.jpg"
+   ],
+   "min_mean_luma": 66.8,
+   "min_p95_luma": 74.9
+  },
+  {
+   "row": "P6:01",
+   "kind": "chapter_or_end_card",
+   "edit_in_s": 530.984,
+   "edit_dur_s": 1.5,
+   "frames": 45,
+   "spoken": "",
+   "label": "Chapter card: Why Both Currents Won (case file desk)",
+   "backdrop": "case-file desk (paper texture)",
+   "final": true,
+   "files": [
+    {
+     "name": "hos128_p6_01_v01.mp4",
+     "sha256": "34702034438760d72934d567c31d756e8bd186a5ba69618c5ecff8c9ea3e4067",
+     "bytes": 388426
+    }
+   ],
+   "stills": [
+    "hos128_p6_01_v01_t00.75.jpg"
+   ],
+   "min_mean_luma": 66.8,
+   "min_p95_luma": 74.9
+  },
+  {
+   "row": "N6:AC_WAVEb",
+   "kind": "code_graphic",
+   "edit_in_s": 536.432,
+   "edit_dur_s": 5.84,
+   "frames": 175,
+   "spoken": "alternating current, completing fifty full cycles a second in Britain and Europe,",
+   "label": "50 CYCLES A SECOND",
+   "backdrop": "paper texture",
+   "final": true,
+   "files": [
+    {
+     "name": "hos128_n6_ac_waveb_v01.mp4",
+     "sha256": "3f37aaf5f40b28f45910dc6c2378b7a072e6081e51cba0e03b92305446e980aa",
+     "bytes": 1996104
+    }
+   ],
+   "stills": [
+    "hos128_n6_ac_waveb_v01_t01.46.jpg",
+    "hos128_n6_ac_waveb_v01_t03.50.jpg",
+    "hos128_n6_ac_waveb_v01_t05.69.jpg"
+   ],
+   "min_mean_luma": 66.8,
+   "min_p95_luma": 74.9
+  },
+  {
+   "row": "N6:AC_WAVEc",
+   "kind": "code_graphic",
+   "edit_in_s": 542.272,
+   "edit_dur_s": 3.38,
+   "frames": 101,
+   "spoken": "or sixty cycles a second in North America.",
+   "label": "60 CYCLES A SECOND",
+   "backdrop": "paper texture",
+   "final": true,
+   "files": [
+    {
+     "name": "hos128_n6_ac_wavec_v01.mp4",
+     "sha256": "08b4e57d43551b3b4a04dc7e938f50a01ce7cd95c6350c896c2bb980f0cbae64",
+     "bytes": 1144391
+    }
+   ],
+   "stills": [
+    "hos128_n6_ac_wavec_v01_t00.84.jpg",
+    "hos128_n6_ac_wavec_v01_t02.03.jpg",
+    "hos128_n6_ac_wavec_v01_t03.23.jpg"
+   ],
+   "min_mean_luma": 71.0,
+   "min_p95_luma": 75.9
+  },
+  {
+   "row": "N6:AC_WAVEe",
+   "kind": "code_graphic",
+   "edit_in_s": 550.682,
+   "edit_dur_s": 4.99,
+   "frames": 150,
+   "spoken": "reversing direction twice on every cycle.",
+   "label": "TWICE EVERY CYCLE",
+   "backdrop": "darkened clip N6:AC_WAVEd (lay in when made)",
+   "final": false,
+   "files": [
+    {
+     "name": "hos128_n6_ac_wavee_v01_paper_preview.mp4",
+     "sha256": "305d4929660f551f4fe8868800a8f173a13a6d2574444e52376c74e094c31595",
+     "bytes": 1067219
+    },
+    {
+     "name": "hos128_n6_ac_wavee_v01_overlay.mov",
+     "sha256": "7c777e16ff2382ebf633a0e67a4ef949dfe5ed97a8157825fb975a86aef73b9f",
+     "bytes": 50721763
+    }
+   ],
+   "stills": [
+    "hos128_n6_ac_wavee_v01_t01.25.jpg",
+    "hos128_n6_ac_wavee_v01_t02.99.jpg",
+    "hos128_n6_ac_wavee_v01_t04.84.jpg"
+   ],
+   "min_mean_luma": 66.8,
+   "min_p95_luma": 74.6
+  },
+  {
+   "row": "N6:RECTIFYa",
+   "kind": "code_graphic",
+   "edit_in_s": 578.412,
+   "edit_dur_s": 4.9,
+   "frames": 147,
+   "spoken": "because electronics inside convert wall alternating current",
+   "label": "AC TO DC",
+   "backdrop": "darkened clip P6:03c (lay in when made)",
+   "final": false,
+   "files": [
+    {
+     "name": "hos128_n6_rectifya_v01_paper_preview.mp4",
+     "sha256": "0c4084fed1b1de6b1340577d265b740d7cd34249146b4874e5fee2e9ef709eb5",
+     "bytes": 1357275
+    },
+    {
+     "name": "hos128_n6_rectifya_v01_overlay.mov",
+     "sha256": "48e404a1c981c3f6493f8778d0e37aea695d4bd57240fe190220193833b82da8",
+     "bytes": 54496149
+    }
+   ],
+   "stills": [
+    "hos128_n6_rectifya_v01_t01.23.jpg",
+    "hos128_n6_rectifya_v01_t02.94.jpg",
+    "hos128_n6_rectifya_v01_t04.75.jpg"
+   ],
+   "min_mean_luma": 66.8,
+   "min_p95_luma": 73.9
+  },
+  {
+   "row": "N6:RECTIFYb",
+   "kind": "code_graphic",
+   "edit_in_s": 583.312,
+   "edit_dur_s": 5.46,
+   "frames": 164,
+   "spoken": "back into direct current for every battery and microchip.",
+   "label": "STEADY DC",
+   "backdrop": "darkened clip P6:03c (lay in when made)",
+   "final": false,
+   "files": [
+    {
+     "name": "hos128_n6_rectifyb_v01_paper_preview.mp4",
+     "sha256": "75c9e5f830fde26c46f14c9173d7fd49fea6665992ceec528f21ea93b1ea51f6",
+     "bytes": 1139293
+    },
+    {
+     "name": "hos128_n6_rectifyb_v01_overlay.mov",
+     "sha256": "ac31a6ae7946c3d5bc761c5312e2de5de1c0c20d890e68f7bbdcb8b316a8c326",
+     "bytes": 46216982
+    }
+   ],
+   "stills": [
+    "hos128_n6_rectifyb_v01_t01.36.jpg",
+    "hos128_n6_rectifyb_v01_t03.28.jpg",
+    "hos128_n6_rectifyb_v01_t05.31.jpg"
+   ],
+   "min_mean_luma": 67.6,
+   "min_p95_luma": 74.6
+  },
+  {
+   "row": "P6:05",
+   "kind": "chapter_or_end_card",
+   "edit_in_s": 638.734,
+   "edit_dur_s": 4.0,
+   "frames": 120,
+   "spoken": "",
+   "label": "End card (STUDIO_PLAYBOOK.md section 7)",
+   "backdrop": "case-file desk (paper texture)",
+   "final": true,
+   "files": [
+    {
+     "name": "hos128_p6_05_v01.mp4",
+     "sha256": "164d7ddcb6623894fa901250b2cee71ee2f11c4e0445661adac1795eb2c975ff",
+     "bytes": 710097
+    }
+   ],
+   "stills": [
+    "hos128_p6_05_v01_t02.00.jpg"
+   ],
+   "min_mean_luma": 66.8,
+   "min_p95_luma": 74.9
+  }
+ ],
+ "note": "P2:02c and P2:02d re-rendered after a glyph fix (1/10, 1/100); MANIFEST_v01_partial.json merged in"
+}
