@@ -1,0 +1,954 @@
+{
+  "film": "136",
+  "slug": "136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained",
+  "job": "J6911",
+  "parent_job": "J6880",
+  "maker": "claudecode",
+  "reviewer": "gemini",
+  "reviewed_at_utc": "2026-12-23T17:36:52Z",
+  "scope": "Strictly the 81 Parts 01-05 stills made by claudecode (2026-12-23T15:05-16:18Z). Excludes all 16 make_first stills made by gemini (checked independently by claudecode in the companion job).",
+  "source_manifest": {
+    "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/04_Generated-Clips/stills_v02/STILLS_MANIFEST_v02.json",
+    "sha256": "819703db7c12b8a174da01985ed28b109591a3095cb260624b0c554d817878ae",
+    "all_81_disk_sha256_verified": true,
+    "credits_debited": 0,
+    "gbp": 0
+  },
+  "rules_checked": [
+    "07_Edit-Project/CHIEF_RULING_PICTURES_v02.md",
+    "07_Edit-Project/CHIEF_ROW_CHANGES_v02.json"
+  ],
+  "method": "All 81 PNGs opened at full resolution (1376x768) via native read_file beside their spoken lines (LINES_v03.json / part-01..05_plates_v02.json) and CHIEF_ROW_CHANGES_v02.json overrides.",
+  "counts": {
+    "checked": 81,
+    "KEEP": 77,
+    "FIX": 4
+  },
+  "fix_rows": [
+    "P1:02a",
+    "P1:06b2",
+    "P2:26a2",
+    "P5:70c"
+  ],
+  "test_clips_in_scope": {
+    "P1:01a": "KEEP",
+    "P1:08a": "KEEP",
+    "other_test_clips_in_companion_job": [
+      "P1:07a",
+      "P2:28b2"
+    ]
+  },
+  "held_still_in_scope": {
+    "P5:72b2": "KEEP (single rested-subject held still, 0 cr, no clip)"
+  },
+  "targeted_dial_console_print_checks": {
+    "P1:04a": "KEEP (unmarked smooth ivory gauge)",
+    "P3:38a": "KEEP (unmarked smooth ivory gauge)",
+    "P4:53b2": "KEEP (unmarked console switches & blank ivory meters, no clock)",
+    "P4:56a": "KEEP (unmarked console switches & blank dials, no clock)",
+    "P5:73b": "KEEP (unmarked smooth ivory gauge, blank nameplate)",
+    "P2:26a2": "FIX (readable 'Sunday News' + garbled 'magazine magazine')",
+    "P2:27b": "KEEP (cleanly blurred grey column blocks, zero readable text)"
+  },
+  "per_part_readiness": {
+    "part-01": {
+      "claudecode_rows_checked": 13,
+      "claudecode_keep": 11,
+      "claudecode_fix": 2,
+      "claudecode_fix_rows": [
+        "P1:02a",
+        "P1:06b2"
+      ],
+      "claudecode_subset_all_keep": false,
+      "companion_make_first_rows_not_judged_here": [
+        "P1:05a",
+        "P1:06b",
+        "P1:07a",
+        "P1:13a"
+      ],
+      "whole_part_ready_from_this_check_alone": false
+    },
+    "part-02": {
+      "claudecode_rows_checked": 20,
+      "claudecode_keep": 19,
+      "claudecode_fix": 1,
+      "claudecode_fix_rows": [
+        "P2:26a2"
+      ],
+      "claudecode_subset_all_keep": false,
+      "companion_make_first_rows_not_judged_here": [
+        "P2:15a",
+        "P2:17a",
+        "P2:28b2"
+      ],
+      "whole_part_ready_from_this_check_alone": false
+    },
+    "part-03": {
+      "claudecode_rows_checked": 16,
+      "claudecode_keep": 16,
+      "claudecode_fix": 0,
+      "claudecode_fix_rows": [],
+      "claudecode_subset_all_keep": true,
+      "companion_make_first_rows_not_judged_here": [
+        "P3:35b",
+        "P3:37b",
+        "P3:50a"
+      ],
+      "whole_part_ready_from_this_check_alone": false
+    },
+    "part-04": {
+      "claudecode_rows_checked": 17,
+      "claudecode_keep": 17,
+      "claudecode_fix": 0,
+      "claudecode_fix_rows": [],
+      "claudecode_subset_all_keep": true,
+      "companion_make_first_rows_not_judged_here": [
+        "P4:53b",
+        "P4:54b",
+        "P4:55a",
+        "P4:61a",
+        "P4:62a",
+        "P4:66a"
+      ],
+      "whole_part_ready_from_this_check_alone": false
+    },
+    "part-05": {
+      "claudecode_rows_checked": 15,
+      "claudecode_keep": 14,
+      "claudecode_fix": 1,
+      "claudecode_fix_rows": [
+        "P5:70c"
+      ],
+      "claudecode_subset_all_keep": false,
+      "companion_make_first_rows_not_judged_here": [],
+      "whole_part_ready_from_this_check_alone": false
+    }
+  },
+  "j6877_reopen_note": "Did NOT reopen J6877 per J6911 instruction 4; J6880 consolidation check combines FIXes from both split checks into one bounded J6877 retry (claudecode remints these 4 FIXes, gemini re-checks).",
+  "rows": {
+    "P1:01a": {
+      "row_id": "P1:01a",
+      "part": "part-01",
+      "maker": "claudecode",
+      "reviewer": "gemini",
+      "file": "P1_01a_t1.png",
+      "sha256": "f2ae6de6bc64f0fb46f9e0678debdb3054e8874c206af0b4713f791544a2e288",
+      "spoken": "Could the first atomic test in nineteen forty-five have ignited Earth's entire sky?",
+      "decision": "KEEP",
+      "note": "Test-clip row (opening tower): KEEP. Clean pre-dawn 100-foot steel tower, desert scrub, 1940s trucks/shacks, zero text."
+    },
+    "P1:02a": {
+      "row_id": "P1:02a",
+      "part": "part-01",
+      "maker": "claudecode",
+      "reviewer": "gemini",
+      "file": "P1_02a_t1.png",
+      "sha256": "f2a6d934b75c8c051812174fe460cbaa34df738b8dc4dbd6bd102408a74556cb",
+      "spoken": "No and not by luck.",
+      "decision": "FIX",
+      "fix_note": "Readable English text ('Equation =') and garbled pseudo-math appear on the hero green chalkboard, plus a wall clock hangs directly above the board. Exact fix: remint the chalkboard with clean non-readable geometric chalk curves and concentric arcs only (zero English words or pseudo-math text) and remove the wall clock above the board."
+    },
+    "P1:04a": {
+      "row_id": "P1:04a",
+      "part": "part-01",
+      "maker": "claudecode",
+      "reviewer": "gemini",
+      "file": "P1_04a_t1.png",
+      "sha256": "5af7004276365324e70356aca2eeeb4165c06bdf5222c1a03cdf66d6f09b6aec",
+      "spoken": "Yet before dawn, a secret plutonium flaw put the test at risk forcing a microsecond redesign measured with torn paper.",
+      "decision": "KEEP",
+      "note": "Gauge check: KEEP. Period brass counter box has a completely unmarked smooth ivory gauge window with a single dark needle, zero numbers/ticks."
+    },
+    "P1:04b": {
+      "row_id": "P1:04b",
+      "part": "part-01",
+      "maker": "claudecode",
+      "reviewer": "gemini",
+      "file": "P1_04b_t1.png",
+      "sha256": "4c85b271ae820663662e1a0c7b58e8be5640c05d1a32fc94a35f5e3581d374d0",
+      "spoken": "Yet before dawn, a secret plutonium flaw put the test at risk forcing a microsecond redesign measured with torn paper.",
+      "decision": "KEEP"
+    },
+    "P1:06a": {
+      "row_id": "P1:06a",
+      "part": "part-01",
+      "maker": "claudecode",
+      "reviewer": "gemini",
+      "file": "P1_06a_t1.png",
+      "sha256": "85df097191bdbf09971080d3513f50c72291997c8f8dd89968c5ef11928c3513",
+      "spoken": "In July nineteen forty-two, J. Robert Oppenheimer gathered leading theorists at the University of California, Berkeley, to test whether a fission device was even possible.",
+      "decision": "KEEP"
+    },
+    "P1:06b2": {
+      "row_id": "P1:06b2",
+      "part": "part-01",
+      "maker": "claudecode",
+      "reviewer": "gemini",
+      "file": "P1_06b2_t1.png",
+      "sha256": "29142b0db66e586a8510dd305543e8327b7cf706be899382d67935b57c1f34ac",
+      "spoken": "In July nineteen forty-two, J. Robert Oppenheimer gathered leading theorists at the University of California, Berkeley, to test whether a fission device was even possible.",
+      "decision": "FIX",
+      "fix_note": "Close-up tabletop slate is filled across its right half with large, prominent garbled cursive pseudo-equations ('-2euph hqbl', '2Lgorbr'). Exact fix: remint the tabletop slate with clean geometric chalk arcs, concentric circles, and simple axes only (zero letters, words, or pseudo-text)."
+    },
+    "P1:08a": {
+      "row_id": "P1:08a",
+      "part": "part-01",
+      "maker": "claudecode",
+      "reviewer": "gemini",
+      "file": "P1_08a_t1.png",
+      "sha256": "f339803afb74047f56e4f209d15ac5d479a580dc5f780baf62e6ea615ac727c6",
+      "spoken": "Nobody feared ordinary chemical fire oxygen burning like a match.",
+      "decision": "KEEP",
+      "note": "Test-clip row (match flame): KEEP. Single wooden match burning cleanly on dark tray, steady orange-blue flame, no readable text on worn matchbox."
+    },
+    "P1:10a": {
+      "row_id": "P1:10a",
+      "part": "part-01",
+      "maker": "claudecode",
+      "reviewer": "gemini",
+      "file": "P1_10a_t1.png",
+      "sha256": "a1df8a15f851f715af8b648c7f6a16869772a43f185768bd6b1894e0c512fe9e",
+      "spoken": "What if a fission core heated surrounding air to tens of millions of degrees?",
+      "decision": "KEEP"
+    },
+    "P1:11b2": {
+      "row_id": "P1:11b2",
+      "part": "part-01",
+      "maker": "claudecode",
+      "reviewer": "gemini",
+      "file": "P1_11b2_t1.png",
+      "sha256": "db3a5d7ab486e4a427e8dc06205391a446042918098d3b14438d7d3fb3020cd8",
+      "spoken": "Could two nitrogen-fourteen nuclei slam together, fuse, release fresh energy, and heat the next layer of air in an unknown runaway chain reaction?",
+      "decision": "KEEP"
+    },
+    "P1:12a": {
+      "row_id": "P1:12a",
+      "part": "part-01",
+      "maker": "claudecode",
+      "reviewer": "gemini",
+      "file": "P1_12a_t1.png",
+      "sha256": "b69efad16d0ba5dbc1d30c11cf4162482ec823407dbba8260354d3d8c724d458",
+      "spoken": "Imagine standing beside that chalkboard, realizing one mistake could turn the sky itself into a star.",
+      "decision": "KEEP"
+    },
+    "P1:12b": {
+      "row_id": "P1:12b",
+      "part": "part-01",
+      "maker": "claudecode",
+      "reviewer": "gemini",
+      "file": "P1_12b_t1.png",
+      "sha256": "b541d584b5de0802fdaac4e64249a255e40eaec83492134f6ce6ee91ea081006",
+      "spoken": "Imagine standing beside that chalkboard, realizing one mistake could turn the sky itself into a star.",
+      "decision": "KEEP"
+    },
+    "P1:13b": {
+      "row_id": "P1:13b",
+      "part": "part-01",
+      "maker": "claudecode",
+      "reviewer": "gemini",
+      "file": "P1_13b_t1.png",
+      "sha256": "b4ea7edc93f246c68a753afb2c0c080467b99f4cc7821ec7441f7d97da320967",
+      "spoken": "Oppenheimer paused to consult project leader Arthur Compton, then handed the mystery to his sharpest theorists.",
+      "decision": "KEEP"
+    },
+    "P1:14a": {
+      "row_id": "P1:14a",
+      "part": "part-01",
+      "maker": "claudecode",
+      "reviewer": "gemini",
+      "file": "P1_14a_t1.png",
+      "sha256": "8f49d41a87cb0681f6944f36f77d72ea41a6a4d7b92d7730aafb3640d21b03a6",
+      "spoken": "Why did the equations rule out an ignited sky?",
+      "decision": "KEEP"
+    },
+    "P2:19a": {
+      "row_id": "P2:19a",
+      "part": "part-02",
+      "maker": "claudecode",
+      "reviewer": "gemini",
+      "file": "P2_19a_t1.png",
+      "sha256": "2064d4662f70c079e18be56263ee142ebd00da352d3c140a3e8962a5af8dedd6",
+      "spoken": "Only a tiny fraction of collisions fuse, even at extreme temperatures.",
+      "decision": "KEEP"
+    },
+    "P2:20b2": {
+      "row_id": "P2:20b2",
+      "part": "part-02",
+      "maker": "claudecode",
+      "reviewer": "gemini",
+      "file": "P2_20b2_t1.png",
+      "sha256": "1c7c000274a1580d79f639ee81d93545f858a68e71972c6a1c4c0afb242d83d1",
+      "spoken": "Meanwhile, as air turns into superheated plasma, free electrons whip past charged nuclei and violently brake, pouring out X-rays and light.",
+      "decision": "KEEP"
+    },
+    "P2:22b": {
+      "row_id": "P2:22b",
+      "part": "part-02",
+      "maker": "claudecode",
+      "reviewer": "gemini",
+      "file": "P2_22b_t1.png",
+      "sha256": "3ccd91bebcb6c7a78b3ae20dacbbad9657b9e6fa78fe47c8ea6fb659a5e782f1",
+      "spoken": "Along with inverse Compton scattering, it bleeds heat straight out of the fireball into the cold sky around it.",
+      "decision": "KEEP"
+    },
+    "P2:23a": {
+      "row_id": "P2:23a",
+      "part": "part-02",
+      "maker": "claudecode",
+      "reviewer": "gemini",
+      "file": "P2_23a_t1.png",
+      "sha256": "1b257be0b66daf9491a2b8e86b82fd4fc45cd973a08ed1e49b5c61ea262b0568",
+      "spoken": "Here was the paradox at the heart of the physics.",
+      "decision": "KEEP"
+    },
+    "P2:24a2": {
+      "row_id": "P2:24a2",
+      "part": "part-02",
+      "maker": "claudecode",
+      "reviewer": "gemini",
+      "file": "P2_24a2_t1.png",
+      "sha256": "570647a3cc81b8cad08912ce2636a17a7f8c9fe97ed54dc2ba20d95c0127875c",
+      "spoken": "At every reachable temperature, radiation drained energy faster than nitrogen fusion could replace it, keeping a safety factor above one even under the worst assumptions.",
+      "decision": "KEEP"
+    },
+    "P2:25a": {
+      "row_id": "P2:25a",
+      "part": "part-02",
+      "maker": "claudecode",
+      "reviewer": "gemini",
+      "file": "P2_25a_t1.png",
+      "sha256": "bbdca348b237078d444b887d3685a3386f9c53952d3970bd41c8b801d9cb5677",
+      "spoken": "Trying to ignite the atmosphere was like trying to boil a frozen lake with a spark that loses heat faster than it can ever burn.",
+      "decision": "KEEP"
+    },
+    "P2:25b": {
+      "row_id": "P2:25b",
+      "part": "part-02",
+      "maker": "claudecode",
+      "reviewer": "gemini",
+      "file": "P2_25b_t1.png",
+      "sha256": "ace385be30274dd43726ecd05569915cce5055b3249bff06b2e3e809fd10a32e",
+      "spoken": "Trying to ignite the atmosphere was like trying to boil a frozen lake with a spark that loses heat faster than it can ever burn.",
+      "decision": "KEEP"
+    },
+    "P2:26a": {
+      "row_id": "P2:26a",
+      "part": "part-02",
+      "maker": "claudecode",
+      "reviewer": "gemini",
+      "file": "P2_26a_t1.png",
+      "sha256": "c7dc529ed6fcb003e5d92aafd2e522240f5633fd7439b8105e7147d2ee4a3fc0",
+      "spoken": "Wait then why do so many people still repeat the story of \"three chances in a million\"?",
+      "decision": "KEEP"
+    },
+    "P2:26a2": {
+      "row_id": "P2:26a2",
+      "part": "part-02",
+      "maker": "claudecode",
+      "reviewer": "gemini",
+      "file": "P2_26a2_t1.png",
+      "sha256": "2c5bd57cf9caa9a3141a52aaea35f01cd54be4645cfa10034253d7acd0ae9165",
+      "spoken": "Wait then why do so many people still repeat the story of \"three chances in a million\"?",
+      "decision": "FIX",
+      "fix_note": "Hero newspaper on the kitchen table prints readable masthead text ('Sunday News') and garbled repeated subhead text ('Sunday news ... magazine magazine'). Exact fix: remint with the folded newspaper magazine closed showing only soft-focus vintage pictorial cover art (or folded face-down) beside the coffee mug, with zero readable masthead words or subhead print anywhere."
+    },
+    "P2:27a": {
+      "row_id": "P2:27a",
+      "part": "part-02",
+      "maker": "claudecode",
+      "reviewer": "gemini",
+      "file": "P2_27a_t1.png",
+      "sha256": "401a6095a9972eaf7e8d60310de0900cd1bc5e74dd37ebdb40eccca0114a9159",
+      "spoken": "Fourteen years after the test, in nineteen fifty-nine, a magazine interview with Arthur Compton quoted that figure as a safety cutoff.",
+      "decision": "KEEP"
+    },
+    "P2:27b": {
+      "row_id": "P2:27b",
+      "part": "part-02",
+      "maker": "claudecode",
+      "reviewer": "gemini",
+      "file": "P2_27b_t1.png",
+      "sha256": "d2485bc09f10694b62f000078cf0dd28817181d04d89130c970e27281cbd95bb",
+      "spoken": "Fourteen years after the test, in nineteen fifty-nine, a magazine interview with Arthur Compton quoted that figure as a safety cutoff.",
+      "decision": "KEEP",
+      "note": "Print check: KEEP. Open glossy magazine spread shows vintage B&W desert photo surrounded by cleanly blurred grey column blocks, zero readable text."
+    },
+    "P2:28a": {
+      "row_id": "P2:28a",
+      "part": "part-02",
+      "maker": "claudecode",
+      "reviewer": "gemini",
+      "file": "P2_28a_t1.png",
+      "sha256": "fe6cef1e2f2c9c08f69634b0c6d6640910625d070228a86f6fd78103f3cbad52",
+      "spoken": "Hans Bethe later rejected the claim outright, calling atmospheric ignition simply impossible: their wartime math had left no chance of setting the sky ablaze.",
+      "decision": "KEEP"
+    },
+    "P2:29a": {
+      "row_id": "P2:29a",
+      "part": "part-02",
+      "maker": "claudecode",
+      "reviewer": "gemini",
+      "file": "P2_29a_t1.png",
+      "sha256": "ccfb04ee2fa85655809a2207e8ad7f367d9cb487d33ad07347315047337d6185",
+      "spoken": "After the war, in August nineteen forty-six, Konopinski, Teller, and a colleague wrote up the complete proof in Los Alamos report LA-six-oh-two.",
+      "decision": "KEEP"
+    },
+    "P2:29b2": {
+      "row_id": "P2:29b2",
+      "part": "part-02",
+      "maker": "claudecode",
+      "reviewer": "gemini",
+      "file": "P2_29b2_t1.png",
+      "sha256": "656a6bbb71086622369d181dfe7199555eb34ffc81f869a66003a329b7cc5037",
+      "spoken": "After the war, in August nineteen forty-six, Konopinski, Teller, and a colleague wrote up the complete proof in Los Alamos report LA-six-oh-two.",
+      "decision": "KEEP"
+    },
+    "P2:31a": {
+      "row_id": "P2:31a",
+      "part": "part-02",
+      "maker": "claudecode",
+      "reviewer": "gemini",
+      "file": "P2_31a_t1.png",
+      "sha256": "6aa24f9e13d81ebd2de18296c6e679b576ace60145e862ce9230c0f5a5d96426",
+      "spoken": "The sky was safe.",
+      "decision": "KEEP"
+    },
+    "P2:32a": {
+      "row_id": "P2:32a",
+      "part": "part-02",
+      "maker": "claudecode",
+      "reviewer": "gemini",
+      "file": "P2_32a_t1.png",
+      "sha256": "19409f6a063c36d6df2f075d14431de9767110d2266c68e3aadc484f53a1bce8",
+      "spoken": "Case closed?",
+      "decision": "KEEP"
+    },
+    "P2:33a": {
+      "row_id": "P2:33a",
+      "part": "part-02",
+      "maker": "claudecode",
+      "reviewer": "gemini",
+      "file": "P2_33a_t1.png",
+      "sha256": "15c63906670f7fe5b531b8fc37f1d7a08b212e0fa0706951de73648b7aa02f56",
+      "spoken": "Not yet.",
+      "decision": "KEEP"
+    },
+    "P2:34a": {
+      "row_id": "P2:34a",
+      "part": "part-02",
+      "maker": "claudecode",
+      "reviewer": "gemini",
+      "file": "P2_34a_t1.png",
+      "sha256": "2817e86c6e83ab11509a05e497e08f6243938b86f262376c34b88b1ccae93a4e",
+      "spoken": "Because in April nineteen forty-four, an unexpected mystery inside a quiet wooden shack at Los Alamos suddenly threatened to wreck the entire project.",
+      "decision": "KEEP"
+    },
+    "P2:34b": {
+      "row_id": "P2:34b",
+      "part": "part-02",
+      "maker": "claudecode",
+      "reviewer": "gemini",
+      "file": "P2_34b_t1.png",
+      "sha256": "5962da05e0d23f1a24659303f812d4d7fc97c5306b670c06bf4b7e1dcd2577d9",
+      "spoken": "Because in April nineteen forty-four, an unexpected mystery inside a quiet wooden shack at Los Alamos suddenly threatened to wreck the entire project.",
+      "decision": "KEEP"
+    },
+    "P2:34b2": {
+      "row_id": "P2:34b2",
+      "part": "part-02",
+      "maker": "claudecode",
+      "reviewer": "gemini",
+      "file": "P2_34b2_t1.png",
+      "sha256": "6b34d044b9fd3252b3b25f790f9044a53bea0fb4bb0568e46d66703aab17da2f",
+      "spoken": "Because in April nineteen forty-four, an unexpected mystery inside a quiet wooden shack at Los Alamos suddenly threatened to wreck the entire project.",
+      "decision": "KEEP"
+    },
+    "P3:37a": {
+      "row_id": "P3:37a",
+      "part": "part-03",
+      "maker": "claudecode",
+      "reviewer": "gemini",
+      "file": "P3_37a_t1.png",
+      "sha256": "6b11fd649165cd401b8d2b1b73d1b1c1b6b6ec7a45989c54985567687f2b464d",
+      "spoken": "Then, in April nineteen forty-four, physicist Emilio Segr\u00e8 tested the first tiny samples of plutonium bred inside a nuclear reactor at Oak Ridge.",
+      "decision": "KEEP",
+      "note": "Location check: KEEP. Correct sunlit Los Alamos pine mesa wooden lab shack (replaces earlier Oak Ridge error)."
+    },
+    "P3:37b2": {
+      "row_id": "P3:37b2",
+      "part": "part-03",
+      "maker": "claudecode",
+      "reviewer": "gemini",
+      "file": "P3_37b2_t1.png",
+      "sha256": "03b849238a5838d9d7efaceae176ce224ce4774f332844d467c586429d199a56",
+      "spoken": "Then, in April nineteen forty-four, physicist Emilio Segr\u00e8 tested the first tiny samples of plutonium bred inside a nuclear reactor at Oak Ridge.",
+      "decision": "KEEP"
+    },
+    "P3:38a": {
+      "row_id": "P3:38a",
+      "part": "part-03",
+      "maker": "claudecode",
+      "reviewer": "gemini",
+      "file": "P3_38a_t1.png",
+      "sha256": "c0029ef31a98f03b3f1d71fc4594d998a600f5b0d83c0a97a6bf0bf4136dff4d",
+      "spoken": "His detectors clicked far too fast.",
+      "decision": "KEEP",
+      "note": "Gauge check: KEEP. Brass-and-glass counter box has a completely unmarked smooth ivory gauge window with single needle, zero numbers/ticks."
+    },
+    "P3:40a": {
+      "row_id": "P3:40a",
+      "part": "part-03",
+      "maker": "claudecode",
+      "reviewer": "gemini",
+      "file": "P3_40a_t1.png",
+      "sha256": "b2b9fab9d71cd75aeae8ff585b8458d7c7847cb3795989d80e1b7451b8eb7ce3",
+      "spoken": "Plutonium-two-forty splits on its own spontaneous fission at thousands of times the rate of plutonium-two-thirty-nine, flooding the metal with stray neutrons.",
+      "decision": "KEEP"
+    },
+    "P3:41a": {
+      "row_id": "P3:41a",
+      "part": "part-03",
+      "maker": "claudecode",
+      "reviewer": "gemini",
+      "file": "P3_41a_t1.png",
+      "sha256": "f885209bd84e5c27404a8630b669ae7e4043afc3bcdad0dcd8fc948c86d20230",
+      "spoken": "In a slow gun barrel taking milliseconds to close, a stray neutron would spark the chain reaction too early, blowing the core apart in a weak fizzle before it could assemble.",
+      "decision": "KEEP"
+    },
+    "P3:42a": {
+      "row_id": "P3:42a",
+      "part": "part-03",
+      "maker": "claudecode",
+      "reviewer": "gemini",
+      "file": "P3_42a_t1.png",
+      "sha256": "842e224621a39e8c2410c40fc7c318ec637bfb8e89da20e256eecea8f2b1a0c5",
+      "spoken": "The gun plan was dead overnight.",
+      "decision": "KEEP"
+    },
+    "P3:44a": {
+      "row_id": "P3:44a",
+      "part": "part-03",
+      "maker": "claudecode",
+      "reviewer": "gemini",
+      "file": "P3_44a_t1.png",
+      "sha256": "2f767c94236d96ad7b287e2b2f9174157ad02ebce9a54ef67623862a2c55a3bb",
+      "spoken": "Because to beat plutonium-two-forty, Los Alamos had to compress a solid sphere symmetrically from every direction in mere microseconds millionths of a second.",
+      "decision": "KEEP"
+    },
+    "P3:45a": {
+      "row_id": "P3:45a",
+      "part": "part-03",
+      "maker": "claudecode",
+      "reviewer": "gemini",
+      "file": "P3_45a_t1.png",
+      "sha256": "348e90a40695bc114ebacee987ddf8804f1d6c27d410927717abd3e3c77580eb",
+      "spoken": "In one microsecond, light itself travels barely three hundred metres, about three football fields.",
+      "decision": "KEEP"
+    },
+    "P3:46a": {
+      "row_id": "P3:46a",
+      "part": "part-03",
+      "maker": "claudecode",
+      "reviewer": "gemini",
+      "file": "P3_46a_t1.png",
+      "sha256": "d48fc10eb2d2111b93caa466fd4318bd0d6eb66cded57186cc45f042769b9599",
+      "spoken": "How do you turn an outward blast into a perfectly round inward squeeze?",
+      "decision": "KEEP"
+    },
+    "P3:47a": {
+      "row_id": "P3:47a",
+      "part": "part-03",
+      "maker": "claudecode",
+      "reviewer": "gemini",
+      "file": "P3_47a_t1.png",
+      "sha256": "8f95822fb7c9440aaaa7136e86e44750fe16fb64453207fc7f90a635e13e6231",
+      "spoken": "With explosive lenses.",
+      "decision": "KEEP"
+    },
+    "P3:48a": {
+      "row_id": "P3:48a",
+      "part": "part-03",
+      "maker": "claudecode",
+      "reviewer": "gemini",
+      "file": "P3_48a_t1.png",
+      "sha256": "7b327abfbcbd840b342231d423ac400e350311cd8f2d50a010ae2de11015fc16",
+      "spoken": "Just as curved glass lenses bend scattered light rays to a single focus, paired blocks of fast and slow chemical explosives shaped diverging shockwaves into one smooth, converging sphere.",
+      "decision": "KEEP"
+    },
+    "P3:48c2": {
+      "row_id": "P3:48c2",
+      "part": "part-03",
+      "maker": "claudecode",
+      "reviewer": "gemini",
+      "file": "P3_48c2_t1.png",
+      "sha256": "4b5cd85e4fae2bdcd2a417c1d568857839910a93cd67185b59bd37182287106f",
+      "spoken": "Just as curved glass lenses bend scattered light rays to a single focus, paired blocks of fast and slow chemical explosives shaped diverging shockwaves into one smooth, converging sphere.",
+      "decision": "KEEP"
+    },
+    "P3:49a": {
+      "row_id": "P3:49a",
+      "part": "part-03",
+      "maker": "claudecode",
+      "reviewer": "gemini",
+      "file": "P3_49a_t1.png",
+      "sha256": "c61a7d35be68153f4274c3350583fffae41e5ae24a796dd9d9ecd42c10d09993",
+      "spoken": "Nobody had ever tested anything like it, and the secret math left almost no room for error.",
+      "decision": "KEEP"
+    },
+    "P3:49b": {
+      "row_id": "P3:49b",
+      "part": "part-03",
+      "maker": "claudecode",
+      "reviewer": "gemini",
+      "file": "P3_49b_t1.png",
+      "sha256": "b3c50fef531f6e58bb560da59dbef98d2427875d6ddd5fb7ec43b0043f861a24",
+      "spoken": "Nobody had ever tested anything like it, and the secret math left almost no room for error.",
+      "decision": "KEEP"
+    },
+    "P3:50b": {
+      "row_id": "P3:50b",
+      "part": "part-03",
+      "maker": "claudecode",
+      "reviewer": "gemini",
+      "file": "P3_50b_t1.png",
+      "sha256": "5e35219ba1cafab8641c528f20bbf94711f22764e7bd75b30eea3c8b176a06b4",
+      "spoken": "So Oppenheimer and his test directors insisted on one full desert experiment first.",
+      "decision": "KEEP"
+    },
+    "P3:51a": {
+      "row_id": "P3:51a",
+      "part": "part-03",
+      "maker": "claudecode",
+      "reviewer": "gemini",
+      "file": "P3_51a_t1.png",
+      "sha256": "8bd20f3c4502d3b02ce547c4b2ec185c58435f7d28be7b83368beea3f9e61993",
+      "spoken": "Would the microsecond squeeze actually work?",
+      "decision": "KEEP"
+    },
+    "P4:52b": {
+      "row_id": "P4:52b",
+      "part": "part-04",
+      "maker": "claudecode",
+      "reviewer": "gemini",
+      "file": "P4_52b_t1.png",
+      "sha256": "a5d383535da304dbbb657761d1e94312c5b61a8a6460ee8a778ec1d2cb760d69",
+      "spoken": "On the morning of the sixteenth of July, nineteen forty-five, the test device sat atop a hundred-foot steel tower in New Mexico's Jornada del Muerto desert.",
+      "decision": "KEEP"
+    },
+    "P4:52b2": {
+      "row_id": "P4:52b2",
+      "part": "part-04",
+      "maker": "claudecode",
+      "reviewer": "gemini",
+      "file": "P4_52b2_t1.png",
+      "sha256": "46cec4171dde2912036db6fb83e9643b3f44f08e38e6b9aa521029c46321e990",
+      "spoken": "On the morning of the sixteenth of July, nineteen forty-five, the test device sat atop a hundred-foot steel tower in New Mexico's Jornada del Muerto desert.",
+      "decision": "KEEP"
+    },
+    "P4:53a": {
+      "row_id": "P4:53a",
+      "part": "part-04",
+      "maker": "claudecode",
+      "reviewer": "gemini",
+      "file": "P4_53a_t1.png",
+      "sha256": "77d255c589c5feca8eb35464d204b89156fc249fe960d856a6703eb53b153248",
+      "spoken": "Scheduled for four in the morning, a fierce desert rainstorm forced test director Kenneth Bainbridge to hold the countdown for nearly ninety tense minutes.",
+      "decision": "KEEP"
+    },
+    "P4:53b2": {
+      "row_id": "P4:53b2",
+      "part": "part-04",
+      "maker": "claudecode",
+      "reviewer": "gemini",
+      "file": "P4_53b2_t1.png",
+      "sha256": "033e4c8a32059ade182ed52351b2d17265be8b2f7ef867641732c729c949ddea",
+      "spoken": "Scheduled for four in the morning, a fierce desert rainstorm forced test director Kenneth Bainbridge to hold the countdown for nearly ninety tense minutes.",
+      "decision": "KEEP",
+      "note": "Console/clock check: KEEP. Clean S-10000 wooden bunker console with unmarked brass toggle switches and blank smooth ivory meters, zero wall clock."
+    },
+    "P4:54c": {
+      "row_id": "P4:54c",
+      "part": "part-04",
+      "maker": "claudecode",
+      "reviewer": "gemini",
+      "file": "P4_54c_t1.png",
+      "sha256": "f231482aabbc81beab31dc8c040e4260e6acae9d0650b7994686a74314b43c9a",
+      "spoken": "Earlier, before zero hour, Enrico Fermi famously offered a dark-humour side bet at Base Camp ten miles away on whether the test would ignite New Mexico or the entire planet.",
+      "decision": "KEEP"
+    },
+    "P4:54c2": {
+      "row_id": "P4:54c2",
+      "part": "part-04",
+      "maker": "claudecode",
+      "reviewer": "gemini",
+      "file": "P4_54c2_t1.png",
+      "sha256": "0aa30d95054ee84661629edeac28acab967109eb7e4618745a95c012327dea3b",
+      "spoken": "Earlier, before zero hour, Enrico Fermi famously offered a dark-humour side bet at Base Camp ten miles away on whether the test would ignite New Mexico or the entire planet.",
+      "decision": "KEEP"
+    },
+    "P4:55b": {
+      "row_id": "P4:55b",
+      "part": "part-04",
+      "maker": "claudecode",
+      "reviewer": "gemini",
+      "file": "P4_55b_t1.png",
+      "sha256": "06862ceea3f2c424937315fe5d162d3f3d9233600926116d05cd83728b18f6d5",
+      "spoken": "Bainbridge was furious he knew the math had settled the sky question, and worried Fermi's joke was spooking the guards.",
+      "decision": "KEEP"
+    },
+    "P4:56a": {
+      "row_id": "P4:56a",
+      "part": "part-04",
+      "maker": "claudecode",
+      "reviewer": "gemini",
+      "file": "P4_56a_t1.png",
+      "sha256": "03cef9a8be6cf5d3f1f5d14fe68ed6f8640c83ba988ca73dcf4526dd5c53d7e7",
+      "spoken": "Then, at five twenty-nine in the morning, the rain cleared and the countdown reached zero.",
+      "decision": "KEEP",
+      "note": "Console/clock check: KEEP. Glowing amber indicator bulb above clean wooden console with unmarked brass switches and blank dials, zero wall clock."
+    },
+    "P4:56b": {
+      "row_id": "P4:56b",
+      "part": "part-04",
+      "maker": "claudecode",
+      "reviewer": "gemini",
+      "file": "P4_56b_t1.png",
+      "sha256": "44bedf139b1c8aede8220b75d4eb6c81964e5505ab944296e1c2228affecf8b4",
+      "spoken": "Then, at five twenty-nine in the morning, the rain cleared and the countdown reached zero.",
+      "decision": "KEEP"
+    },
+    "P4:57a": {
+      "row_id": "P4:57a",
+      "part": "part-04",
+      "maker": "claudecode",
+      "reviewer": "gemini",
+      "file": "P4_57a_t1.png",
+      "sha256": "d91a21a45dcaf41c3d364396d0c1b2c776e5ec90b345fdad8b6c1ed8e304c91d",
+      "spoken": "Imagine holding dark welding glass up to your face ten miles away in pitch blackness, when the whole desert suddenly turns brighter than noon.",
+      "decision": "KEEP"
+    },
+    "P4:57b2": {
+      "row_id": "P4:57b2",
+      "part": "part-04",
+      "maker": "claudecode",
+      "reviewer": "gemini",
+      "file": "P4_57b2_t1.png",
+      "sha256": "2cd54ae36576c761859260e79f7859d372ec1ea3274e09112be2bd3819a36a5d",
+      "spoken": "Imagine holding dark welding glass up to your face ten miles away in pitch blackness, when the whole desert suddenly turns brighter than noon.",
+      "decision": "KEEP"
+    },
+    "P4:59a": {
+      "row_id": "P4:59a",
+      "part": "part-04",
+      "maker": "claudecode",
+      "reviewer": "gemini",
+      "file": "P4_59a_t1.png",
+      "sha256": "6788399a103968fc9047cf4fd5b007ee3400925039b91f54159458f2298fc2ac",
+      "spoken": "Nothing at all just silent, radiant heat on your cheeks.",
+      "decision": "KEEP"
+    },
+    "P4:61b": {
+      "row_id": "P4:61b",
+      "part": "part-04",
+      "maker": "claudecode",
+      "reviewer": "gemini",
+      "file": "P4_61b_t1.png",
+      "sha256": "199948af85a90d0ab003f661f646783f21537df118330299471181d7cbe5093f",
+      "spoken": "Separately from his pre-shot joke, Fermi was ready with the simplest instrument in physics: tiny scraps of paper torn from his notebook.",
+      "decision": "KEEP"
+    },
+    "P4:62b": {
+      "row_id": "P4:62b",
+      "part": "part-04",
+      "maker": "claudecode",
+      "reviewer": "gemini",
+      "file": "P4_62b_t1.png",
+      "sha256": "64ece25ec0c0d21cd31d245e3b1119547fd99ef8eeafc5f5dce485aedb3333e0",
+      "spoken": "Standing in still air, he dropped them from about six feet high before, during, and after the wave passed.",
+      "decision": "KEEP"
+    },
+    "P4:63b2": {
+      "row_id": "P4:63b2",
+      "part": "part-04",
+      "maker": "claudecode",
+      "reviewer": "gemini",
+      "file": "P4_63b2_t1.png",
+      "sha256": "001788b44e1ad15a3b5f0c88229c959d996983df36191288ca8ccd352279f10c",
+      "spoken": "As the shockwave swept past, the falling scraps jumped horizontally by roughly two and a half metres about the length of a small sofa.",
+      "decision": "KEEP"
+    },
+    "P4:64a": {
+      "row_id": "P4:64a",
+      "part": "part-04",
+      "maker": "claudecode",
+      "reviewer": "gemini",
+      "file": "P4_64a_t1.png",
+      "sha256": "11a3462196f6619bff359d386bd965b61b521a7e23ea31264a99befb78b0f241",
+      "spoken": "From that single number, Fermi immediately estimated a blast equal to ten thousand tons of TNT.",
+      "decision": "KEEP"
+    },
+    "P4:65b": {
+      "row_id": "P4:65b",
+      "part": "part-04",
+      "maker": "claudecode",
+      "reviewer": "gemini",
+      "file": "P4_65b_t1.png",
+      "sha256": "6388e692dfaf4c8618fd669b8947d63ee3dbaffb5802b687e627054ee1e172c9",
+      "spoken": "Later measurements put the full yield near twenty-one kilotons and a modern Los Alamos re-analysis near twenty-five kilotons because Fermi's scraps measured only the air blast, not the energy carried away as light and heat.",
+      "decision": "KEEP"
+    },
+    "P5:67b2": {
+      "row_id": "P5:67b2",
+      "part": "part-05",
+      "maker": "claudecode",
+      "reviewer": "gemini",
+      "file": "P5_67b2_t1.png",
+      "sha256": "c9164daf2b48c9c8a00db4558f9ed444eee3f88155e1894c02877f805065f15f",
+      "spoken": "When the dust settled, the desert sand beneath the vaporised tower had fused into pale green glass that scientists named trinitite.",
+      "decision": "KEEP"
+    },
+    "P5:68a": {
+      "row_id": "P5:68a",
+      "part": "part-05",
+      "maker": "claudecode",
+      "reviewer": "gemini",
+      "file": "P5_68a_t1.png",
+      "sha256": "57dfad0aef167adde732f2b3d7d9f2c0a09d4a8ab3e7fbd0862b0d380a7c570e",
+      "spoken": "Overhead, the sky remained clear blue.",
+      "decision": "KEEP"
+    },
+    "P5:69a": {
+      "row_id": "P5:69a",
+      "part": "part-05",
+      "maker": "claudecode",
+      "reviewer": "gemini",
+      "file": "P5_69a_t1.png",
+      "sha256": "600b1ecb0b88742f3b1ac730fbef77256c77a7b14b0ca3146d2b010a5efda958",
+      "spoken": "The equations of Bethe, Konopinski, and Teller had held.",
+      "decision": "KEEP"
+    },
+    "P5:70b": {
+      "row_id": "P5:70b",
+      "part": "part-05",
+      "maker": "claudecode",
+      "reviewer": "gemini",
+      "file": "P5_70b_t1.png",
+      "sha256": "41ac98fdb0837dd1ac300aafeffdfee737c844bdc678288cd8a2020af1e0a42e",
+      "spoken": "Because radiative cooling strips energy from hot plasma faster than nitrogen can fuse, no fission explosion and not even far larger fusion tests years later could ever turn Earth's atmosphere into a self-sustaining fireball.",
+      "decision": "KEEP"
+    },
+    "P5:70c": {
+      "row_id": "P5:70c",
+      "part": "part-05",
+      "maker": "claudecode",
+      "reviewer": "gemini",
+      "file": "P5_70c_t1.png",
+      "sha256": "57753e13e4b1fcbd3e3f3256cc65ec081e92538164f70cecef5130ccac58a1f6",
+      "spoken": "Because radiative cooling strips energy from hot plasma faster than nitrogen can fuse, no fission explosion and not even far larger fusion tests years later could ever turn Earth's atmosphere into a self-sustaining fireball.",
+      "decision": "FIX",
+      "fix_note": "Shows an anachronistic retro cartoon spaceship cabin interior (riveted green wall, chunky dials, toggle switches occupying the left ~40% of the frame looking out a porthole) instead of an unobstructed exterior orbital view of Earth's 1950s dawn horizon (no crewed orbital spacecraft existed in the 1950s, and the fixed cabin wall breaks the 7.07 s slow horizon drift covering P5:70c + P5:70c2). Exact fix: remove the spacecraft cabin interior, porthole window, and instrument panel completely, showing only an unobstructed exterior orbital view of Earth's curved dawn horizon and calm blue atmospheric limb against deep space (matching the exterior framing of P4:54c2)."
+    },
+    "P5:71a": {
+      "row_id": "P5:71a",
+      "part": "part-05",
+      "maker": "claudecode",
+      "reviewer": "gemini",
+      "file": "P5_71a_t1.png",
+      "sha256": "62a5cdcee7c5858607471cfd5f5834fb6e53d4355a6aaa09b6eb350a39d2fd2d",
+      "spoken": "And look at the deeper lesson that links every scene in this story: when nature threw physicists two terrifying surprises a potential atmospheric chain reaction in nineteen forty-two, and stray neutrons from plutonium-two-forty in nineteen forty-four they did not guess.",
+      "decision": "KEEP"
+    },
+    "P5:71b": {
+      "row_id": "P5:71b",
+      "part": "part-05",
+      "maker": "claudecode",
+      "reviewer": "gemini",
+      "file": "P5_71b_t1.png",
+      "sha256": "73af0819e2412f1980bba263721f381a73087ed04515a0c1000efd62dde734e5",
+      "spoken": "And look at the deeper lesson that links every scene in this story: when nature threw physicists two terrifying surprises a potential atmospheric chain reaction in nineteen forty-two, and stray neutrons from plutonium-two-forty in nineteen forty-four they did not guess.",
+      "decision": "KEEP"
+    },
+    "P5:71c": {
+      "row_id": "P5:71c",
+      "part": "part-05",
+      "maker": "claudecode",
+      "reviewer": "gemini",
+      "file": "P5_71c_t1.png",
+      "sha256": "d36d2e8f375c952265f0d382f73aa5fc7e250783d4fadd6230275b1834dd27fc",
+      "spoken": "And look at the deeper lesson that links every scene in this story: when nature threw physicists two terrifying surprises a potential atmospheric chain reaction in nineteen forty-two, and stray neutrons from plutonium-two-forty in nineteen forty-four they did not guess.",
+      "decision": "KEEP"
+    },
+    "P5:71d2": {
+      "row_id": "P5:71d2",
+      "part": "part-05",
+      "maker": "claudecode",
+      "reviewer": "gemini",
+      "file": "P5_71d2_t1.png",
+      "sha256": "681556600790b800488a966d63bc4006cc5c8f6d98573433a31b47c4b0af6efe",
+      "spoken": "And look at the deeper lesson that links every scene in this story: when nature threw physicists two terrifying surprises a potential atmospheric chain reaction in nineteen forty-two, and stray neutrons from plutonium-two-forty in nineteen forty-four they did not guess.",
+      "decision": "KEEP"
+    },
+    "P5:72b": {
+      "row_id": "P5:72b",
+      "part": "part-05",
+      "maker": "claudecode",
+      "reviewer": "gemini",
+      "file": "P5_72b_t1.png",
+      "sha256": "c99d85ebbb0a3a781ffb141494256986848072add63306b13f5f5c867dcf8d53",
+      "spoken": "They calculated the cooling rates, measured the isotopes, reshaped shockwaves to the microsecond, and checked the answer with falling scraps of paper.",
+      "decision": "KEEP"
+    },
+    "P5:72b2": {
+      "row_id": "P5:72b2",
+      "part": "part-05",
+      "maker": "claudecode",
+      "reviewer": "gemini",
+      "file": "P5_72b2_t1.png",
+      "sha256": "d38498f79496d410f35519799241b3ff7e58977fd31615a90fa94c1c41a3eff1",
+      "spoken": "They calculated the cooling rates, measured the isotopes, reshaped shockwaves to the microsecond, and checked the answer with falling scraps of paper.",
+      "decision": "KEEP",
+      "note": "Single rested-subject held still (0 cr, no clip): KEEP. Torn white paper scraps resting peacefully on desert sand beside closed field notebook, static balanced framing, zero text."
+    },
+    "P5:73a": {
+      "row_id": "P5:73a",
+      "part": "part-05",
+      "maker": "claudecode",
+      "reviewer": "gemini",
+      "file": "P5_73a_t1.png",
+      "sha256": "eee9a2ab5a5575b3e5e482639aa97db1cb9b54b29481a02a6f1a95b02a24918e",
+      "spoken": "Nearly three years before that desert dawn, however, Enrico Fermi had already lit the very first self-sustaining nuclear chain reaction in human history quietly, with zero explosion, inside a pile of black graphite bricks beneath a Chicago squash court.",
+      "decision": "KEEP"
+    },
+    "P5:73b": {
+      "row_id": "P5:73b",
+      "part": "part-05",
+      "maker": "claudecode",
+      "reviewer": "gemini",
+      "file": "P5_73b_t1.png",
+      "sha256": "957e19bfb5000c5aa6d2690acbdf140b076430e20cf7ab8f07021043d4aa32e3",
+      "spoken": "Nearly three years before that desert dawn, however, Enrico Fermi had already lit the very first self-sustaining nuclear chain reaction in human history quietly, with zero explosion, inside a pile of black graphite bricks beneath a Chicago squash court.",
+      "decision": "KEEP",
+      "note": "Gauge check: KEEP. CP-1 wooden instrument panel has a completely unmarked smooth ivory gauge window with single rising needle, blank nameplate, zero numbers/ticks."
+    },
+    "P5:73c": {
+      "row_id": "P5:73c",
+      "part": "part-05",
+      "maker": "claudecode",
+      "reviewer": "gemini",
+      "file": "P5_73c_t1.png",
+      "sha256": "7a1d3ff363af337d2b67a1b3983f77fb3f9036a9e1d855961131408573507017",
+      "spoken": "Nearly three years before that desert dawn, however, Enrico Fermi had already lit the very first self-sustaining nuclear chain reaction in human history quietly, with zero explosion, inside a pile of black graphite bricks beneath a Chicago squash court.",
+      "decision": "KEEP"
+    },
+    "P5:73c2": {
+      "row_id": "P5:73c2",
+      "part": "part-05",
+      "maker": "claudecode",
+      "reviewer": "gemini",
+      "file": "P5_73c2_t1.png",
+      "sha256": "851d7d23a1a67f2107abe5128947fd333740c4ddb36b1289b2c9ec3e5c33d718",
+      "spoken": "Nearly three years before that desert dawn, however, Enrico Fermi had already lit the very first self-sustaining nuclear chain reaction in human history quietly, with zero explosion, inside a pile of black graphite bricks beneath a Chicago squash court.",
+      "decision": "KEEP"
+    }
+  }
+}
