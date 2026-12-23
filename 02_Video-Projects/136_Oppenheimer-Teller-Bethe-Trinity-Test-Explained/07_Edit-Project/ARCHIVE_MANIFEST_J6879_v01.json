@@ -1,0 +1,404 @@
+{
+ "job": "J6879",
+ "film": "136",
+ "slug": "136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained",
+ "by": "claudecode",
+ "generated_utc": "2026-12-23T13:58:08Z",
+ "gbp": 0,
+ "credits": 0,
+ "governed_by": [
+  "07_Edit-Project/CHIEF_RULING_PICTURES_v02.md",
+  "07_Edit-Project/CHIEF_ROW_CHANGES_v02.json",
+  "07_Edit-Project/PICTURE_PLAN_v02.json"
+ ],
+ "studio_live_root": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/07_Edit-Project/J6879_archive_v01",
+ "counts": {
+  "originals": 7,
+  "archive_rows": 8,
+  "prepared_files": 8,
+  "cropped": 4,
+  "untouched": 4
+ },
+ "contact_sheet": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/07_Edit-Project/J6879_archive_v01/contact_sheets/HOS136_J6879_contact_v01.jpg",
+ "trinitite_attribution": {
+  "description_credit": "Trinitite sample: User:Scherff (CC BY-SA 3.0), Wikimedia Commons (File:Trinitite_from_Trinity_Site.jpg)",
+  "on_screen_credit": "Wikimedia / Scherff, CC BY-SA 3.0",
+  "on_screen_style": "bottom-left Didot italic, timed clear of the TRINITITE label (one label at a time)",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "source_page": "https://commons.wikimedia.org/wiki/File:Trinitite_from_Trinity_Site.jpg"
+ },
+ "licence_pages_all": {
+  "TRINITY_FIREBALL_016S": {
+   "url": "https://commons.wikimedia.org/wiki/File:Trinity_Test_Fireball_16ms.jpg",
+   "status": 200,
+   "final_url": "https://commons.wikimedia.org/wiki/File:Trinity_Test_Fireball_16ms.jpg",
+   "found": [
+    "PD-USGov",
+    "PD-US",
+    "Public domain"
+   ],
+   "checked_utc": "2026-12-23T13:56:09Z"
+  },
+  "TRINITY_TOWER": {
+   "url": "https://commons.wikimedia.org/wiki/File:Trinity_tower.jpg",
+   "status": 200,
+   "final_url": "https://commons.wikimedia.org/wiki/File:Trinity_tower.jpg",
+   "found": [
+    "PD-USGov",
+    "PD-USGov-DOE",
+    "PD-US",
+    "Public domain"
+   ],
+   "checked_utc": "2026-12-23T13:56:22Z"
+  },
+  "LOS_ALAMOS_1940S": {
+   "url": "https://commons.wikimedia.org/wiki/File:Los_Alamos_Tech_Area.jpg",
+   "status": 200,
+   "final_url": "https://commons.wikimedia.org/wiki/File:Los_Alamos_Tech_Area.jpg",
+   "found": [
+    "PD-USGov",
+    "PD-US",
+    "Public domain"
+   ],
+   "checked_utc": "2026-12-23T13:56:34Z"
+  },
+  "TRINITITE": {
+   "url": "https://commons.wikimedia.org/wiki/File:Trinitite_from_Trinity_Site.jpg",
+   "status": 200,
+   "final_url": "https://commons.wikimedia.org/wiki/File:Trinitite_from_Trinity_Site.jpg",
+   "found": [
+    "cc-by-sa-3.0",
+    "CC BY-SA 3.0",
+    "Scherff"
+   ],
+   "checked_utc": "2026-12-23T13:56:47Z"
+  },
+  "BASE_CAMP_1945": {
+   "url": "https://commons.wikimedia.org/wiki/File:Trinity_basecamp.jpg",
+   "status": 200,
+   "final_url": "https://commons.wikimedia.org/wiki/File:Trinity_basecamp.jpg",
+   "found": [
+    "PD-USGov",
+    "PD-USGov-DOE",
+    "PD-US",
+    "Public domain"
+   ],
+   "checked_utc": "2026-12-23T13:56:59Z"
+  },
+  "TRINITY_CLOUD": {
+   "url": "https://commons.wikimedia.org/wiki/File:Trinity_Detonation_T%26B.jpg",
+   "status": 200,
+   "final_url": "https://commons.wikimedia.org/wiki/File:Trinity_Detonation_T%26B.jpg",
+   "found": [
+    "PD-USGov",
+    "PD-USGov-DOE",
+    "PD-US",
+    "Public domain"
+   ],
+   "checked_utc": "2026-12-23T13:57:11Z"
+  },
+  "LA602_COVER": {
+   "url": "https://web.archive.org/web/2020/https://fas.org/sgp/othergov/doe/lanl/docs1/00329010.pdf",
+   "error": "HTTP Error 503: Service Unavailable",
+   "checked_utc": "2026-12-23T13:57:34Z"
+  },
+  "LA602_FAS_LIVE": {
+   "url": "https://fas.org/sgp/othergov/doe/lanl/docs1/00329010.pdf",
+   "status": 202,
+   "final_url": "https://sgp.fas.org/othergov/doe/lanl/docs1/00329010.pdf",
+   "found": [],
+   "checked_utc": "2026-12-23T13:57:47Z"
+  }
+ },
+ "pictures": [
+  {
+   "row": "P2:29b",
+   "ref": "LA602_COVER",
+   "prepared_file": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/07_Edit-Project/J6879_archive_v01/prepared/HOS136_P2-29b_LA602_COVER_page2_v01.png",
+   "prepared_sha256": "2487d64167986476a73750be8c4440ca5a36014a61c2fb7f1cd2d935322ba5c2",
+   "prepared_px": [
+    2300,
+    2480
+   ],
+   "prepared_bytes": 33916,
+   "operation": "PDF page 2 rendered 300 dpi (PDFKit), crop (185, 0, 2485, 2480): inside left margin rule (removes yellow PDF annotation icon + left-edge scan dirt) and above the LANL barcode sticker block; right edge inside the black page-edge line",
+   "original_file": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/07_Edit-Project/J6879_archive_v01/raw/LA602_COVER.pdf",
+   "original_url": "https://web.archive.org/web/2020id_/https://fas.org/sgp/othergov/doe/lanl/docs1/00329010.pdf",
+   "original_bytes": 1597559,
+   "original_sha256": "59d8b38647354c91731a147e6fc26d2c64016e88dc7d3a4e894ac3ca13683a45",
+   "original_px": "PDF 22 pages; page 2 = 1-bit CCITT scan ~2500x3230, rendered 300 dpi -> 2541x3229",
+   "commons_api_sha1_match": null,
+   "plan_sha256": "59d8b38647354c91731a147e6fc26d2c64016e88dc7d3a4e894ac3ca13683a45",
+   "plan_sha256_match": true,
+   "licence": "Public domain (US government report; page stamped APPROVED FOR PUBLIC RELEASE)",
+   "author": "E. J. Konopinski, C. Marvin, E. Teller, Los Alamos, 14 Aug 1946",
+   "licence_page_check": {
+    "url": "https://web.archive.org/web/2020/https://fas.org/sgp/othergov/doe/lanl/docs1/00329010.pdf",
+    "error": "HTTP Error 503: Service Unavailable",
+    "checked_utc": "2026-12-23T13:57:34Z"
+   },
+   "looked": "LA-602 title page, typed 14 Aug 1946: \"APPROVED FOR PUBLIC RELEASE\" header stamp, UNCLASSIFIED / VERIFIED UNCLASSIFIED stamps, black redaction bars, \"LA - 602\", \"August 14, 1946\", \"IGNITION OF THE ATMOSPHERE WITH NUCLEAR BOMBS\", \"REPORT WRITTEN BY: E. J. Konopinski, C. Marvin, E. Teller\". Yellow annotation icon, left scan dirt, LANL barcode sticker and bottom redaction block are outside the crop.",
+   "edit_note": "Whole title page; edit places it on the moving dark archival paper texture (0 cr; P2:29a+P2:29b = 9.74 s > 8.0 s), never stretched or looped."
+  },
+  {
+   "row": "P2:30a",
+   "ref": "LA602_COVER",
+   "prepared_file": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/07_Edit-Project/J6879_archive_v01/prepared/HOS136_P2-30a_LA602_TITLE_v01.png",
+   "prepared_sha256": "c4bc9da6cf415498ced6762ea22f690f324af79a32d2d5355c819389ae5c23cf",
+   "prepared_px": [
+    1904,
+    612
+   ],
+   "prepared_bytes": 8176,
+   "operation": "same render, crop (265, 1061, 2169, 1673) = 'LA - 602' / redaction line / 'August 14, 1946' / 'IGNITION OF THE ATMOSPHERE WITH NUCLEAR BOMBS'; ink lift = 3x3 min filter (1-bit scan already max contrast; thickens broken typewriter strokes); no text altered",
+   "original_file": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/07_Edit-Project/J6879_archive_v01/raw/LA602_COVER.pdf",
+   "original_url": "https://web.archive.org/web/2020id_/https://fas.org/sgp/othergov/doe/lanl/docs1/00329010.pdf",
+   "original_bytes": 1597559,
+   "original_sha256": "59d8b38647354c91731a147e6fc26d2c64016e88dc7d3a4e894ac3ca13683a45",
+   "original_px": "PDF 22 pages; page 2 = 1-bit CCITT scan ~2500x3230, rendered 300 dpi -> 2541x3229",
+   "commons_api_sha1_match": null,
+   "plan_sha256": "59d8b38647354c91731a147e6fc26d2c64016e88dc7d3a4e894ac3ca13683a45",
+   "plan_sha256_match": true,
+   "licence": "Public domain (US government report; page stamped APPROVED FOR PUBLIC RELEASE)",
+   "author": "E. J. Konopinski, C. Marvin, E. Teller, Los Alamos, 14 Aug 1946",
+   "licence_page_check": {
+    "url": "https://web.archive.org/web/2020/https://fas.org/sgp/othergov/doe/lanl/docs1/00329010.pdf",
+    "error": "HTTP Error 503: Service Unavailable",
+    "checked_utc": "2026-12-23T13:57:34Z"
+   },
+   "looked": "\"LA - 602\" / redacted line / \"August 14, 1946\" + \"This document contains 20 pages\" / \"IGNITION OF THE ATMOSPHERE WITH NUCLEAR BOMBS\". 1-bit typewriter scan: the title line and report number read; the date is broken type and reads only roughly, so any on-screen date should come from a label, not the scan.",
+   "edit_note": "Tight title block, ink lifted."
+  },
+  {
+   "row": "P4:54a",
+   "ref": "BASE_CAMP_1945",
+   "prepared_file": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/07_Edit-Project/J6879_archive_v01/prepared/HOS136_P4-54a_BASE_CAMP_1945_v01.png",
+   "prepared_sha256": "e5561870413b9ced5911849a9d1dff2c1e8a3b149f17819d955684acc5d58f0e",
+   "prepared_px": [
+    2184,
+    1684
+   ],
+   "prepared_bytes": 4029421,
+   "operation": "crop (4, 0, 2188, 1684): bottom 70 px (4.0%) removes cut-off white negative number bottom-right; left 4 px dark scan edge",
+   "original_file": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/07_Edit-Project/J6879_archive_v01/raw/BASE_CAMP_1945.jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Trinity_basecamp.jpg",
+   "original_bytes": 1130642,
+   "original_sha256": "e1543efb1244e9c8de9649838a0bb4ae782486a230f5eb47f3ab010afd59c0c7",
+   "original_px": [
+    2188,
+    1754
+   ],
+   "commons_api_sha1_match": true,
+   "plan_sha256": "5d6911ec68e2bcc636f39d6721e326705e7bdef1e2b053ab3bdf36a6e8774dd0",
+   "plan_sha256_match": false,
+   "licence": "Public domain",
+   "author": "US federal government (DOE/LANL), c. May 1945",
+   "licence_page_check": {
+    "url": "https://commons.wikimedia.org/wiki/File:Trinity_basecamp.jpg",
+    "status": 200,
+    "final_url": "https://commons.wikimedia.org/wiki/File:Trinity_basecamp.jpg",
+    "found": [
+     "PD-USGov",
+     "PD-USGov-DOE",
+     "PD-US",
+     "Public domain"
+    ],
+    "checked_utc": "2026-12-23T13:56:59Z"
+   },
+   "looked": "High view of Base Camp: rows of wooden huts, Army trucks, an Aermotor windmill bottom right, flat desert to the mountains. Negative number gone.",
+   "edit_note": "Overlay \"Base Camp, 10 miles\"."
+  },
+  {
+   "row": "P4:52a",
+   "ref": "TRINITY_TOWER",
+   "prepared_file": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/07_Edit-Project/J6879_archive_v01/prepared/HOS136_P4-52a_TRINITY_TOWER_v01.png",
+   "prepared_sha256": "97eaab3642213432e765e998ab17e74cbf3fc0a5a19a2085e7e6568e0318f8dc",
+   "prepared_px": [
+    788,
+    940
+   ],
+   "prepared_bytes": 491656,
+   "operation": "crop (12, 0, 800, 940): trims bottom-left corner scan edge (12 px left, 14 px bottom); edit shows it as framed print on dark paper",
+   "original_file": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/07_Edit-Project/J6879_archive_v01/raw/TRINITY_TOWER.jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Trinity_tower.jpg",
+   "original_bytes": 143966,
+   "original_sha256": "ad89eaa458cb9f45905d27056eb826ef6585726fa6aac09c97a4648c53c6856e",
+   "original_px": [
+    800,
+    954
+   ],
+   "commons_api_sha1_match": true,
+   "plan_sha256": "ad89eaa458cb9f45905d27056eb826ef6585726fa6aac09c97a4648c53c6856e",
+   "plan_sha256_match": true,
+   "licence": "Public domain",
+   "author": "US federal government (DOE/LANL), July 1945",
+   "licence_page_check": {
+    "url": "https://commons.wikimedia.org/wiki/File:Trinity_tower.jpg",
+    "status": 200,
+    "final_url": "https://commons.wikimedia.org/wiki/File:Trinity_tower.jpg",
+    "found": [
+     "PD-USGov",
+     "PD-USGov-DOE",
+     "PD-US",
+     "Public domain"
+    ],
+    "checked_utc": "2026-12-23T13:56:22Z"
+   },
+   "looked": "Steel lattice shot tower with the cab on top, cumulus sky, mountains, jeep and truck at the base. Corner scan edge trimmed.",
+   "edit_note": "Framed print on dark paper (800 px source) or darkened adjacent P4:52b (7.57 s <= 8.0 s); overlay \"16 July 1945 · NM\"."
+  },
+  {
+   "row": "P3:35a",
+   "ref": "LOS_ALAMOS_1940S",
+   "prepared_file": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/07_Edit-Project/J6879_archive_v01/prepared/HOS136_P3-35a_LOS_ALAMOS_1940S_v01.jpg",
+   "prepared_sha256": "69a471581b65a3bc236f4456689e005bcda00b67efccd39462fe5941f096c899",
+   "prepared_px": [
+    635,
+    391
+   ],
+   "prepared_bytes": 69802,
+   "operation": "untouched copy (no crop needed)",
+   "original_file": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/07_Edit-Project/J6879_archive_v01/raw/LOS_ALAMOS_1940S.jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Los_Alamos_Tech_Area.jpg",
+   "original_bytes": 69802,
+   "original_sha256": "69a471581b65a3bc236f4456689e005bcda00b67efccd39462fe5941f096c899",
+   "original_px": [
+    635,
+    391
+   ],
+   "commons_api_sha1_match": true,
+   "plan_sha256": "69a471581b65a3bc236f4456689e005bcda00b67efccd39462fe5941f096c899",
+   "plan_sha256_match": true,
+   "licence": "Public domain",
+   "author": "United States Army, c.1944",
+   "licence_page_check": {
+    "url": "https://commons.wikimedia.org/wiki/File:Los_Alamos_Tech_Area.jpg",
+    "status": 200,
+    "final_url": "https://commons.wikimedia.org/wiki/File:Los_Alamos_Tech_Area.jpg",
+    "found": [
+     "PD-USGov",
+     "PD-US",
+     "Public domain"
+    ],
+    "checked_utc": "2026-12-23T13:56:34Z"
+   },
+   "looked": "Tech Area street: wooden huts, two-storey lab blocks, 1940s cars and trucks, a few people walking in winter coats. No border; untouched.",
+   "edit_note": "Framed print on dark paper (635 px source). Do not put a 1943 date over this c.1944 photo; timeline marker for P3:35a reads 1943 on the timeline graphic only, not as a caption on the photo."
+  },
+  {
+   "row": "P5:67b",
+   "ref": "TRINITITE",
+   "prepared_file": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/07_Edit-Project/J6879_archive_v01/prepared/HOS136_P5-67b_TRINITITE_v01.jpg",
+   "prepared_sha256": "11c43c6afcaf477ac440bb367588dc958950766ec95a6307249464a6ce0c1bd6",
+   "prepared_px": [
+    4000,
+    2256
+   ],
+   "prepared_bytes": 1058519,
+   "operation": "untouched copy (no crop needed)",
+   "original_file": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/07_Edit-Project/J6879_archive_v01/raw/TRINITITE.jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/7/77/Trinitite_from_Trinity_Site.jpg",
+   "original_bytes": 1058519,
+   "original_sha256": "11c43c6afcaf477ac440bb367588dc958950766ec95a6307249464a6ce0c1bd6",
+   "original_px": [
+    4000,
+    2256
+   ],
+   "commons_api_sha1_match": true,
+   "plan_sha256": "a1e17a0dd86d400430e65a0f23dd40032e313a7699667cb98fc6b428b867eb6c",
+   "plan_sha256_match": false,
+   "licence": "CC BY-SA 3.0",
+   "author": "User:Scherff (own work, 14 Jul 2011)",
+   "licence_page_check": {
+    "url": "https://commons.wikimedia.org/wiki/File:Trinitite_from_Trinity_Site.jpg",
+    "status": 200,
+    "final_url": "https://commons.wikimedia.org/wiki/File:Trinitite_from_Trinity_Site.jpg",
+    "found": [
+     "cc-by-sa-3.0",
+     "CC BY-SA 3.0",
+     "Scherff"
+    ],
+    "checked_utc": "2026-12-23T13:56:47Z"
+   },
+   "looked": "One green bubbled glassy lump on a plain white sheet with a soft shadow. Full 4000x2256 original (plan hashed a 1920 thumb).",
+   "edit_note": "Backdrop = adjacent P5:67b2 darkened 45% (combined 6.42 s), normal speed. MANDATORY credits below."
+  },
+  {
+   "row": "P4:57b",
+   "ref": "TRINITY_FIREBALL_016S",
+   "prepared_file": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/07_Edit-Project/J6879_archive_v01/prepared/HOS136_P4-57b_TRINITY_FIREBALL_016S_v01.jpg",
+   "prepared_sha256": "4051fb602835982a83618266dedb87a773a9033e598870dfc0c7f2fb08d4d3e6",
+   "prepared_px": [
+    1483,
+    1000
+   ],
+   "prepared_bytes": 219893,
+   "operation": "untouched copy (no crop needed)",
+   "original_file": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/07_Edit-Project/J6879_archive_v01/raw/TRINITY_FIREBALL_016S.jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/7/78/Trinity_Test_Fireball_16ms.jpg",
+   "original_bytes": 219893,
+   "original_sha256": "4051fb602835982a83618266dedb87a773a9033e598870dfc0c7f2fb08d4d3e6",
+   "original_px": [
+    1483,
+    1000
+   ],
+   "commons_api_sha1_match": true,
+   "plan_sha256": "4051fb602835982a83618266dedb87a773a9033e598870dfc0c7f2fb08d4d3e6",
+   "plan_sha256_match": true,
+   "licence": "Public domain",
+   "author": "Berlyn Brixner / Los Alamos National Laboratory (PA-98-0520)",
+   "licence_page_check": {
+    "url": "https://commons.wikimedia.org/wiki/File:Trinity_Test_Fireball_16ms.jpg",
+    "status": 200,
+    "final_url": "https://commons.wikimedia.org/wiki/File:Trinity_Test_Fireball_16ms.jpg",
+    "found": [
+     "PD-USGov",
+     "PD-US",
+     "Public domain"
+    ],
+    "checked_utc": "2026-12-23T13:56:09Z"
+   },
+   "looked": "Black-and-white fireball dome on a flat horizon with dust skirt, black sky; no caption or scale bar in this copy. Untouched.",
+   "edit_note": "Fireball only as Brixner archive, never over people."
+  },
+  {
+   "row": "P5:67a",
+   "ref": "TRINITY_CLOUD",
+   "prepared_file": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/07_Edit-Project/J6879_archive_v01/prepared/HOS136_P5-67a_TRINITY_CLOUD_v01.jpg",
+   "prepared_sha256": "d6668f4da5e221b3606b43d91f4a38a27f022814865eb2317e029cf3d08f7464",
+   "prepared_px": [
+    1624,
+    956
+   ],
+   "prepared_bytes": 230972,
+   "operation": "untouched copy (no crop needed)",
+   "original_file": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/07_Edit-Project/J6879_archive_v01/raw/TRINITY_CLOUD.jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Trinity_Detonation_T%26B.jpg",
+   "original_bytes": 230972,
+   "original_sha256": "d6668f4da5e221b3606b43d91f4a38a27f022814865eb2317e029cf3d08f7464",
+   "original_px": [
+    1624,
+    956
+   ],
+   "commons_api_sha1_match": true,
+   "plan_sha256": "d6668f4da5e221b3606b43d91f4a38a27f022814865eb2317e029cf3d08f7464",
+   "plan_sha256_match": true,
+   "licence": "Public domain",
+   "author": "US Department of Energy (via Trinity and Beyond), 16 Jul 1945",
+   "licence_page_check": {
+    "url": "https://commons.wikimedia.org/wiki/File:Trinity_Detonation_T%26B.jpg",
+    "status": 200,
+    "final_url": "https://commons.wikimedia.org/wiki/File:Trinity_Detonation_T%26B.jpg",
+    "found": [
+     "PD-USGov",
+     "PD-USGov-DOE",
+     "PD-US",
+     "Public domain"
+    ],
+    "checked_utc": "2026-12-23T13:57:11Z"
+   },
+   "looked": "Orange cloud rising on its stem seconds after detonation, dust along the horizon. Natural dark vignette, no border. Untouched.",
+   "edit_note": ""
+  }
+ ]
+}
