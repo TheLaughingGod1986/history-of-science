@@ -3,7 +3,7 @@
   "title": "Why Do We Use AC Instead of DC? (Edison vs Tesla)",
   "air": "2027-01-07",
   "ready_by": "2026-12-07",
-  "summary": "Long narration recorded 22 Dec; failed checks and non-spoken metadata tail must be repaired before Chief VO PASS. Air Thu 7 Jan 2027. Search-led Film 1 (Cluster 1, hos-search-2027-01) slotted Thu 7 Jan 2027 18:00 London (Ben watch Mon 4 Jan; unified J3734 line-up, 25 Nov). Script v03, facts, and Shorts scripts v03 LOCKED (J3660, PR #762). £0 pre-build complete (J3734): PICTURE_PLAN_v01.json + parts 01-06 Flow prompt boards (post-5-Dec Veo 3.1 - Lite / Omni 1.2 Flash, generation_authorized: false), lint-passing PACKAGE_MANIFEST.json + Descriptions + Tags, and 08_Thumbnail/THUMBNAIL_BRIEF_v01.md. First HOS film in voice order after Mon 30 Nov 10:50Z ElevenLabs reset (J3670 long VO, J3671 Shorts VO).",
+  "summary": "Long narration v02 repaired and checked; awaiting independent listening of three edits. Air Thu 7 Jan 2027. Long narration recorded 22 Dec; failed checks and non-spoken metadata tail must be repaired before Chief VO PASS. Air Thu 7 Jan 2027. Search-led Film 1 (Cluster 1, hos-search-2027-01) slotted Thu 7 Jan 2027 18:00 London (Ben watch Mon 4 Jan; unified J3734 line-up, 25 Nov). Script v03, facts, and Shorts scripts v03 LOCKED (J3660, PR #762). £0 pre-build complete (J3734): PICTURE_PLAN_v01.json + parts 01-06 Flow prompt boards (post-5-Dec Veo 3.1 - Lite / Omni 1.2 Flash, generation_authorized: false), lint-passing PACKAGE_MANIFEST.json + Descriptions + Tags, and 08_Thumbnail/THUMBNAIL_BRIEF_v01.md. First HOS film in voice order after Mon 30 Nov 10:50Z ElevenLabs reset (J3670 long VO, J3671 Shorts VO).",
   "stages": {
     "topic": {
       "state": "done",
@@ -29,10 +29,15 @@
     "vo": {
       "state": "blocked",
       "due": "2026-12-02",
-      "waiting": "J3670 reopened for v02 repairs (P1 16.25s pause trim, P5 74.82s pause trim, P6 106.250s metadata-tail cut; 0 TTS pickups), then vo_check_py312 on traceable spoken-only extraction, v02 cut listen, and non-producer Chief VO decision.",
+      "waiting": "J6753: resolve private-audio transfer authorization, then independent Gemini listening of three edits. Finished evidence also awaits Claude Code publication after automatic-review push rejection.",
       "owner": "codex",
       "underway": false,
-      "note": "22 Dec: J6675 independent Gemini listening (demonstrated audio_input, 15/15 local+NAS hashes verified) returned FIX. All 5 disputed Whisper/Scribe words (travel, sixfold, torque, secondhand, light) confirmed cleanly spoken (0 pickups, £0). Confirmed P1 1.56s pause, P5 1.85s pause, and P6 spoken metadata tail; exact 10ms RMS cut points in 02_Voiceover/GEMINI_LISTENING_REVIEW_natural_v01.md. No VO PASS; picture/thumbnail spend blocked."
+      "note": "J3670 v02 built 22 Dec: 634.734 s, P1/P5 8 ms crossfades, P6 106.250 s + 50 ms fade; v01 preserved, P2-P4 byte-identical. All six required checks ran: P1/P5/P6 PASS; P2-P4 only five J6675-resolved ASR flags, no new failure. No new recording or spend. Not VO PASS yet.",
+      "steps": [
+        3,
+        4
+      ],
+      "steps_unit": "steps"
     },
     "shorts_scripts": {
       "state": "done",
@@ -76,5 +81,5 @@
     }
   },
   "claims": [],
-  "next": "Reopened J3670 builds natural v02 (P1 [16.550,17.550]s & P5 [75.100,76.300]s pause trims, P6 cut 106.250s + J2286 qsin fade; 0 TTS pickups), runs vo_check_py312 on traceable spoken-only extraction of locked v03, then independent v02 cut listen and non-producer Chief VO decision. No picture spend before PASS."
+  "next": "Authorize the requested Gemini audio transfer, independently hear three v02 edit clips, then apply the existing conditional Chief approval. No picture spend until listening clean."
 }

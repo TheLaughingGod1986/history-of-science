@@ -1,0 +1,119 @@
+{
+  "file": "02_Video-Projects/128_Edison-Tesla-Westinghouse-Why-Do-We-Use-AC-Instead-Of-DC/02_Voiceover/parts/hos128_long_natural_v02/ch04.wav",
+  "part": 5,
+  "fails": [],
+  "warns": [
+    "pace 127 wpm (< 145); expect a long film — see STUDIO_PLAYBOOK.md §4 speed"
+  ],
+  "duration_s": 102.63,
+  "duration": "1:42.63",
+  "mean_db": -22.8,
+  "peak_db": -3.8,
+  "pauses_over_1s": [
+    [
+      23.57,
+      1.4
+    ],
+    [
+      54.33,
+      1.21
+    ],
+    [
+      95.27,
+      1.17
+    ]
+  ],
+  "asr": "faster-whisper small.en",
+  "script_words": 191,
+  "heard_words": 191,
+  "wpm": 127,
+  "word_diffs": [],
+  "endpoint": {
+    "sample_rate": 48000,
+    "channels": 2,
+    "frames": 4926336,
+    "duration_s": 102.632,
+    "frame_ms": 10,
+    "frame_stride": 1,
+    "last_10ms_rms_db": -90.99,
+    "max_last_100ms_rms_db": -60.29,
+    "last_frame_samples": [
+      6.1e-05,
+      6.1e-05
+    ],
+    "last_frame_dbfs": -84.29,
+    "last_200ms_10ms_db": [
+      -30.2,
+      -40.87,
+      -40.3,
+      -35.13,
+      -40.36,
+      -39.89,
+      -43.87,
+      -48.04,
+      -54.34,
+      -59.29,
+      -60.29,
+      -62.34,
+      -74.07,
+      -73.79,
+      -73.99,
+      -76.12,
+      -79.87,
+      -82.35,
+      -96.51,
+      -90.99
+    ],
+    "trailing_below_minus45_s": 0.13,
+    "path": "02_Video-Projects/128_Edison-Tesla-Westinghouse-Why-Do-We-Use-AC-Instead-Of-DC/02_Voiceover/parts/hos128_long_natural_v02/ch04.wav",
+    "format": "wav",
+    "completeness": {
+      "complete": true,
+      "format": "wav",
+      "reasons": [],
+      "details": {
+        "valid_riff": true,
+        "file_bytes": 19705422,
+        "declared_riff_bytes": 19705422,
+        "declared_data_bytes": 19705344,
+        "actual_data_bytes": 19705344,
+        "block_align": 4,
+        "nframes": 4926336,
+        "byte_count_exact": true
+      }
+    },
+    "last_word": {
+      "word": "forever?",
+      "start_s": 101.8,
+      "end_s": 102.28,
+      "duration_s": 0.48
+    },
+    "gate": {
+      "verdict": "PASS",
+      "fails": [],
+      "warns": [],
+      "review_flag": false,
+      "checks": {
+        "file_complete": true,
+        "last_word_ok": true,
+        "no_high_level_chop": true
+      },
+      "thresholds": {
+        "review_db": -25.0,
+        "chop_fail_db": -18.0,
+        "min_word_duration_s": 0.06,
+        "retired_raw_decay_gate": "150 ms below -45 dB retired per J5705 Chief disposition"
+      },
+      "delivery_rule": {
+        "curve": "qsin",
+        "min_ms": 30,
+        "max_ms": 50,
+        "window_ms": 50,
+        "target_tail_dbfs": -50.0,
+        "requires_verified_complete_tail": true,
+        "source": "J2286 / J5705 Chief disposition"
+      }
+    }
+  },
+  "verdict": "PASS"
+}
