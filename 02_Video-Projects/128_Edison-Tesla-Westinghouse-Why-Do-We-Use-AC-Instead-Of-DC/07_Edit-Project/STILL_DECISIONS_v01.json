@@ -2,11 +2,11 @@
  "film": "128",
  "job": "J6858",
  "checker": "claudecode (did not make the stills; maker gemini J6793)",
- "at": "2026-12-23",
+ "at": "2026-12-23 (recheck 17:3xZ)",
  "stills": "NAS studio-live/History Of Science/02_Video-Projects/128_.../04_Generated-Clips/stills_v03, STILLS_MANIFEST_v03.json (104 rows)",
  "rule": "CHIEF_RULING_PICTURES_v03.md + CHIEF_ROW_CHANGES_v03.json (changed prompts checked against the manifest: all match)",
  "method": "Every still opened at full size (1376x768) beside its spoken line.",
- "status": "complete: 97 KEEP, 7 FIX",
+ "status": "complete: 104 KEEP, 0 FIX (7 take-1 FIX rows rechecked on take 2, all KEEP; manifest STILLS_MANIFEST_v03.json sha 626732bfa6bc)",
  "test_clips_kept": [
   "P1:01a",
   "P1:03a",
@@ -16,42 +16,15 @@
  "parts_kept_whole": [
   "part-01",
   "part-02",
-  "part-03"
+  "part-03",
+  "part-04",
+  "part-05",
+  "part-06"
  ],
- "clips_may_start": "The four test clips, then Parts 01, 02, 03; in Parts 04-06 every KEEP row may start, and the FIX rows wait for the retry.",
- "fix_list": {
-  "P4:05b": {
-   "fault": "The lecturer reads as Tesla (centre-parted dark hair, thin moustache), so viewers would think Tesla argued AC was deadlier.",
-   "change": "Replace 'a sharp-faced engineer with a clipped moustache' with 'a sharp-faced engineer with swept-back light brown hair, side whiskers and a clipped moustache' (his look in P4:07b)."
-  },
-  "P4:08c": {
-   "fault": "Readable shop-sign lettering behind the crowd ('...ARY SHOPS', 'SHOPS').",
-   "change": "Add 'plain shop fronts with blank signboards and no lettering anywhere' to the prompt."
-  },
-  "P4:09b": {
-   "fault": "Readable heading 'Agreement' at the top of the page.",
-   "change": "Add 'the page shows only faint wavy ink lines, no heading and no words' to the prompt."
-  },
-  "P4:09c": {
-   "fault": "Cravats, Regency coats, candles and quills read as about 1800, not 1892 (wrong period).",
-   "change": "Replace 'businessmen in frock coats' with '1892 businessmen in dark frock coats with high starched collars and neckties, moustaches and beards, under gas lamps, no candles or quills'."
-  },
-  "P5:03e": {
-   "fault": "Tied-back hair and stocks read as 1770s glassblowers, not 1892 Westinghouse engineers (wrong period).",
-   "change": "Add '1892 engineers with short side-parted hair and moustaches, in shirtsleeves, waistcoats and neckties' to the prompt."
-  },
-  "P6:04b": {
-   "fault": "Arched-window brick hall with glass tube jars reads as 19th-century equipment over a line saying these converters never existed in 1882.",
-   "change": "Replace the setting with 'a modern concrete-and-steel converter hall with smooth grey walls and bright even lighting; flat grey solid-state valve modules hang in rows; no arched windows, no glass tubes'."
-  },
-  "P6:04c": {
-   "fault": "Retro refinery towers and analogue dials read as a 1950s plant, not a modern HVDC converter station.",
-   "change": "Add 'a modern control room with plain dark flat screens, engineers in white hard hats and hi-vis vests, the window showing a clean modern hall of grey converter stacks glowing soft blue; no refinery towers, no dials'."
-  }
- },
+ "clips_may_start": "All rows: the four test clips, then Parts 01-06 in order. Every still is KEEP.",
  "counts": {
-  "KEEP": 97,
-  "FIX": 7
+  "KEEP": 104,
+  "FIX": 0
  },
  "rows": {
   "P1:01a": {
@@ -441,12 +414,19 @@
   },
   "P4:05b": {
    "part": "part-04",
-   "file": "P4_05b_t1.png",
-   "sha256_12": "5579e73ff11c",
+   "file": "P4_05b_t2.png",
+   "sha256_12": "31b15378f37d",
    "spoken": "arguing alternating current was deadlier than direct current,",
-   "decision": "FIX",
-   "fault": "The lecturer reads as Tesla (centre-parted dark hair, thin moustache), so viewers would think Tesla argued AC was deadlier.",
-   "change": "Replace 'a sharp-faced engineer with a clipped moustache' with 'a sharp-faced engineer with swept-back light brown hair, side whiskers and a clipped moustache' (his look in P4:07b)."
+   "decision": "KEEP",
+   "take1": {
+    "file": "P4_05b_t1.png",
+    "sha256_12": "5579e73ff11c",
+    "decision": "FIX",
+    "fault": "The lecturer reads as Tesla (centre-parted dark hair, thin moustache), so viewers would think Tesla argued AC was deadlier.",
+    "change": "Replace 'a sharp-faced engineer with a clipped moustache' with 'a sharp-faced engineer with swept-back light brown hair, side whiskers and a clipped moustache' (his look in P4:07b)."
+   },
+   "note": "Lecturer now has swept-back light brown hair, side whiskers and moustache as in P4:07b; no longer reads as Tesla. Blackboard behind carries garbled chalk scrawl (heading close to 'Scientifics' only when zoomed), period-plausible, not a real word: KEEP.",
+   "rechecked": "2026-12-23 J6858 recheck after J6793 take 2"
   },
   "P4:06a": {
    "part": "part-04",
@@ -486,12 +466,19 @@
   },
   "P4:08c": {
    "part": "part-04",
-   "file": "P4_08c_t1.png",
-   "sha256_12": "37b9cf17d76a",
+   "file": "P4_08c_t2.png",
+   "sha256_12": "e3884e5b9f0e",
    "spoken": "needing a second jolt and triggering widespread public shock.",
-   "decision": "FIX",
-   "fault": "Readable shop-sign lettering behind the crowd ('...ARY SHOPS', 'SHOPS').",
-   "change": "Add 'plain shop fronts with blank signboards and no lettering anywhere' to the prompt."
+   "decision": "KEEP",
+   "take1": {
+    "file": "P4_08c_t1.png",
+    "sha256_12": "37b9cf17d76a",
+    "decision": "FIX",
+    "fault": "Readable shop-sign lettering behind the crowd ('...ARY SHOPS', 'SHOPS').",
+    "change": "Add 'plain shop fronts with blank signboards and no lettering anywhere' to the prompt."
+   },
+   "note": "Shop signboards blank; broadsheets show grey blocks only; 1890 rainy corner, shocked passers-by. KEEP.",
+   "rechecked": "2026-12-23 J6858 recheck after J6793 take 2"
   },
   "P4:09a": {
    "part": "part-04",
@@ -502,21 +489,35 @@
   },
   "P4:09b": {
    "part": "part-04",
-   "file": "P4_09b_t1.png",
-   "sha256_12": "2e26694dec46",
+   "file": "P4_09b_t2.png",
+   "sha256_12": "8530b6e8d0b4",
    "spoken": "On the fifteenth of April, eighteen ninety-two,",
-   "decision": "FIX",
-   "fault": "Readable heading 'Agreement' at the top of the page.",
-   "change": "Add 'the page shows only faint wavy ink lines, no heading and no words' to the prompt."
+   "decision": "KEEP",
+   "take1": {
+    "file": "P4_09b_t1.png",
+    "sha256_12": "2e26694dec46",
+    "decision": "FIX",
+    "fault": "Readable heading 'Agreement' at the top of the page.",
+    "change": "Add 'the page shows only faint wavy ink lines, no heading and no words' to the prompt."
+   },
+   "note": "Heading is now an unreadable blur; signature is a flourish, not a word; hand and pen fine. KEEP.",
+   "rechecked": "2026-12-23 J6858 recheck after J6793 take 2"
   },
   "P4:09c": {
    "part": "part-04",
-   "file": "P4_09c_t1.png",
-   "sha256_12": "05b3eb7dedab",
+   "file": "P4_09c_t2.png",
+   "sha256_12": "741be058a1d3",
    "spoken": "they merged Edison’s company with rival Thompson-Houston",
-   "decision": "FIX",
-   "fault": "Cravats, Regency coats, candles and quills read as about 1800, not 1892 (wrong period).",
-   "change": "Replace 'businessmen in frock coats' with '1892 businessmen in dark frock coats with high starched collars and neckties, moustaches and beards, under gas lamps, no candles or quills'."
+   "decision": "KEEP",
+   "take1": {
+    "file": "P4_09c_t1.png",
+    "sha256_12": "05b3eb7dedab",
+    "decision": "FIX",
+    "fault": "Cravats, Regency coats, candles and quills read as about 1800, not 1892 (wrong period).",
+    "change": "Replace 'businessmen in frock coats' with '1892 businessmen in dark frock coats with high starched collars and neckties, moustaches and beards, under gas lamps, no candles or quills'."
+   },
+   "note": "Frock coats, starched collars, neckties, beards and moustaches; gas-lamp chandelier; no candles or quills. Reads as 1890s boardroom handshake. Wall maps carry no readable text. KEEP.",
+   "rechecked": "2026-12-23 J6858 recheck after J6793 take 2"
   },
   "P4:09d": {
    "part": "part-04",
@@ -584,12 +585,19 @@
   },
   "P5:03e": {
    "part": "part-05",
-   "file": "P5_03e_t1.png",
-   "sha256_12": "43b3ae2d75f2",
+   "file": "P5_03e_t2.png",
+   "sha256_12": "bced3d430e50",
    "spoken": "Barred from Edison’s sealed globe, Westinghouse’s engineers rushed",
-   "decision": "FIX",
-   "fault": "Tied-back hair and stocks read as 1770s glassblowers, not 1892 Westinghouse engineers (wrong period).",
-   "change": "Add '1892 engineers with short side-parted hair and moustaches, in shirtsleeves, waistcoats and neckties' to the prompt."
+   "decision": "KEEP",
+   "take1": {
+    "file": "P5_03e_t1.png",
+    "sha256_12": "43b3ae2d75f2",
+    "decision": "FIX",
+    "fault": "Tied-back hair and stocks read as 1770s glassblowers, not 1892 Westinghouse engineers (wrong period).",
+    "change": "Add '1892 engineers with short side-parted hair and moustaches, in shirtsleeves, waistcoats and neckties' to the prompt."
+   },
+   "note": "Short side-parted hair, moustaches, shirtsleeves, waistcoats; reads as 1890s workshop; gloved hands holding the sealed globe are whole. KEEP.",
+   "rechecked": "2026-12-23 J6858 recheck after J6793 take 2"
   },
   "P5:03f": {
    "part": "part-05",
@@ -735,21 +743,35 @@
   },
   "P6:04b": {
    "part": "part-06",
-   "file": "P6_04b_t1.png",
-   "sha256_12": "6de0af466c0a",
+   "file": "P6_04b_t2.png",
+   "sha256_12": "9235a16499b2",
    "spoken": "With solid-state converters that never existed in eighteen eighty-two,",
-   "decision": "FIX",
-   "fault": "Arched-window brick hall with glass tube jars reads as 19th-century equipment over a line saying these converters never existed in 1882.",
-   "change": "Replace the setting with 'a modern concrete-and-steel converter hall with smooth grey walls and bright even lighting; flat grey solid-state valve modules hang in rows; no arched windows, no glass tubes'."
+   "decision": "KEEP",
+   "take1": {
+    "file": "P6_04b_t1.png",
+    "sha256_12": "6de0af466c0a",
+    "decision": "FIX",
+    "fault": "Arched-window brick hall with glass tube jars reads as 19th-century equipment over a line saying these converters never existed in 1882.",
+    "change": "Replace the setting with 'a modern concrete-and-steel converter hall with smooth grey walls and bright even lighting; flat grey solid-state valve modules hang in rows; no arched windows, no glass tubes'."
+   },
+   "note": "Modern concrete-and-steel hall, grey modules glowing blue, no arched windows or glass tubes; no text. KEEP.",
+   "rechecked": "2026-12-23 J6858 recheck after J6793 take 2"
   },
   "P6:04c": {
    "part": "part-06",
-   "file": "P6_04c_t1.png",
-   "sha256_12": "4f0d12afe495",
+   "file": "P6_04c_t2.png",
+   "sha256_12": "845761077db2",
    "spoken": "engineers can now step direct current to high voltages too.",
-   "decision": "FIX",
-   "fault": "Retro refinery towers and analogue dials read as a 1950s plant, not a modern HVDC converter station.",
-   "change": "Add 'a modern control room with plain dark flat screens, engineers in white hard hats and hi-vis vests, the window showing a clean modern hall of grey converter stacks glowing soft blue; no refinery towers, no dials'."
+   "decision": "KEEP",
+   "take1": {
+    "file": "P6_04c_t1.png",
+    "sha256_12": "4f0d12afe495",
+    "decision": "FIX",
+    "fault": "Retro refinery towers and analogue dials read as a 1950s plant, not a modern HVDC converter station.",
+    "change": "Add 'a modern control room with plain dark flat screens, engineers in white hard hats and hi-vis vests, the window showing a clean modern hall of grey converter stacks glowing soft blue; no refinery towers, no dials'."
+   },
+   "note": "Modern control room, blank dark screens, hard hats and hi-vis; window shows blue-lit converter stacks (could pass for server racks, small miss); no dials or refinery towers; no text. KEEP.",
+   "rechecked": "2026-12-23 J6858 recheck after J6793 take 2"
   },
   "P6:04d": {
    "part": "part-06",
@@ -809,5 +831,36 @@
    "spoken": "could ignite the sky itself.",
    "decision": "KEEP"
   }
- }
+ },
+ "fix_list_take1": {
+  "P4:05b": {
+   "fault": "The lecturer reads as Tesla (centre-parted dark hair, thin moustache), so viewers would think Tesla argued AC was deadlier.",
+   "change": "Replace 'a sharp-faced engineer with a clipped moustache' with 'a sharp-faced engineer with swept-back light brown hair, side whiskers and a clipped moustache' (his look in P4:07b)."
+  },
+  "P4:08c": {
+   "fault": "Readable shop-sign lettering behind the crowd ('...ARY SHOPS', 'SHOPS').",
+   "change": "Add 'plain shop fronts with blank signboards and no lettering anywhere' to the prompt."
+  },
+  "P4:09b": {
+   "fault": "Readable heading 'Agreement' at the top of the page.",
+   "change": "Add 'the page shows only faint wavy ink lines, no heading and no words' to the prompt."
+  },
+  "P4:09c": {
+   "fault": "Cravats, Regency coats, candles and quills read as about 1800, not 1892 (wrong period).",
+   "change": "Replace 'businessmen in frock coats' with '1892 businessmen in dark frock coats with high starched collars and neckties, moustaches and beards, under gas lamps, no candles or quills'."
+  },
+  "P5:03e": {
+   "fault": "Tied-back hair and stocks read as 1770s glassblowers, not 1892 Westinghouse engineers (wrong period).",
+   "change": "Add '1892 engineers with short side-parted hair and moustaches, in shirtsleeves, waistcoats and neckties' to the prompt."
+  },
+  "P6:04b": {
+   "fault": "Arched-window brick hall with glass tube jars reads as 19th-century equipment over a line saying these converters never existed in 1882.",
+   "change": "Replace the setting with 'a modern concrete-and-steel converter hall with smooth grey walls and bright even lighting; flat grey solid-state valve modules hang in rows; no arched windows, no glass tubes'."
+  },
+  "P6:04c": {
+   "fault": "Retro refinery towers and analogue dials read as a 1950s plant, not a modern HVDC converter station.",
+   "change": "Add 'a modern control room with plain dark flat screens, engineers in white hard hats and hi-vis vests, the window showing a clean modern hall of grey converter stacks glowing soft blue; no refinery towers, no dials'."
+  }
+ },
+ "fix_list": {}
 }
