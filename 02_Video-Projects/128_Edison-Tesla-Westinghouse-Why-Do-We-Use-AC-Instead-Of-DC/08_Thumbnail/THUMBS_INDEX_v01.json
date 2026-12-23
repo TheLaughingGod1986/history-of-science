@@ -1,0 +1,349 @@
+{
+  "job": "J6864",
+  "brief": "08_Thumbnail/THUMBNAIL_BRIEF_v01.md",
+  "film": "128",
+  "slug": "128_Edison-Tesla-Westinghouse-Why-Do-We-Use-AC-Instead-Of-DC",
+  "airDate": "2027-01-07T18:00:00Z",
+  "maker": "gemini",
+  "spend": "£0 cash. Flow Nano Banana 2.1 16:9 x1 High stills, 0 credits (9980->9980, 3 guarded mints).",
+  "titleNotRepeated": [
+    "Why Do We Use AC Instead of DC? (Edison vs Tesla)",
+    "Edison vs Tesla: Why Alternating Current Beat DC"
+  ],
+  "nasMasterDir": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/128_Edison-Tesla-Westinghouse-Why-Do-We-Use-AC-Instead-Of-DC/08_Thumbnail",
+  "lockedVoSeconds": 634.734,
+  "provisionalDurationBadge": "10:35",
+  "durationBadgeBox1280x720": [
+    1054,
+    610,
+    1264,
+    704
+  ],
+  "sourceVerification": {
+    "sourceFile": "01_Script/FACT_NOTES_v03.md",
+    "scriptFile": "01_Script/edison_tesla_ac_dc_script_master_v03.md",
+    "opening0to30s": "0:00-0:30: Why wall sockets use AC instead of Edison's DC -> because transformers lift AC to cross whole cities -> vast fortunes in copper, deadly high-voltage risks -> 4 Sep 1882 Pearl Street Station."
+  },
+  "A": {
+    "version": "v01",
+    "role": "Option A (Physics Stakes): 1882 twin half-moon copper conduit overheating with shimmering heat haze beside gleaming brass transformer lifting thin golden AC wire.",
+    "file": "hos_128_thumb_A_wasted_as_heat_v01.jpg",
+    "nasPath": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/128_Edison-Tesla-Westinghouse-Why-Do-We-Use-AC-Instead-Of-DC/08_Thumbnail/Selected/hos_128_thumb_A_wasted_as_heat_v01.jpg",
+    "sha256": "c0bdc655fe0e2e7e6362fadc9fb0855bb53d624b900b082c0cafd2e9a857ac8a",
+    "bytes": 218751,
+    "size": [
+      1280,
+      720
+    ],
+    "words": "WASTED AS / HEAT",
+    "wordCount": 3,
+    "cream": "WASTED AS",
+    "gold": "HEAT",
+    "plate": "hos_128_thumb_A_wasted_as_heat_plate01.jpg",
+    "plateNasPath": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/128_Edison-Tesla-Westinghouse-Why-Do-We-Use-AC-Instead-Of-DC/08_Thumbnail/_assets_v01/hos_128_thumb_A_wasted_as_heat_plate01.jpg",
+    "plateSha256": "41b83575ee1c8268930722cfb91b0ef8e09ecba68faf86ef174889d18472c3c4",
+    "createEvidence": "hos_128_thumb_A_wasted_as_heat_plate01.create.json",
+    "createEvidenceSha256": "68449563e3028b4ade0125eb74022880918cbe538f6f627d924d6aadfd2298de",
+    "explorerHeightPx": 395,
+    "explorerHeightFraction": 0.549,
+    "factGrounding": "FACT_NOTES_v03 Rows 4-5 (twin half-moon copper underground conductors at 110 V DC; I^2R heat losses) and opening 0:05-0:20.",
+    "meta": {
+      "letteringBox": [
+        61,
+        36,
+        511,
+        220
+      ],
+      "ornaments": {
+        "topScrollBox": [
+          116,
+          12,
+          456,
+          32
+        ],
+        "bottomScrollBox": [
+          147,
+          223,
+          425,
+          241
+        ]
+      },
+      "heroBox": [
+        562,
+        24,
+        1280,
+        720
+      ],
+      "explorerBox": [
+        140,
+        310,
+        340,
+        705
+      ],
+      "explorerHeightPx": 395,
+      "explorerHeightFrac": 0.549,
+      "placedWords": [
+        {
+          "word": "WASTED AS",
+          "kind": "cream",
+          "size": 78,
+          "box": [
+            61,
+            36,
+            511,
+            106
+          ]
+        },
+        {
+          "word": "HEAT",
+          "kind": "gold",
+          "size": 124,
+          "box": [
+            107,
+            112,
+            465,
+            220
+          ]
+        }
+      ],
+      "clearOfHero": true,
+      "clearOfExplorer": true,
+      "clearOfBadge": true
+    },
+    "previews": {
+      "thumb_preview": {
+        "file": "hos_128_thumb_A_wasted_as_heat_v01_preview.jpg",
+        "nasPath": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/128_Edison-Tesla-Westinghouse-Why-Do-We-Use-AC-Instead-Of-DC/08_Thumbnail/Selected/hos_128_thumb_A_wasted_as_heat_v01_preview.jpg",
+        "sha256": "36f3119ef0796644d145938c67b0163a8181f91fb2d85d8770fdc48f45409b23"
+      },
+      "style_sheet": {
+        "file": "hos_128_thumb_A_wasted_as_heat_v01_style.jpg",
+        "nasPath": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/128_Edison-Tesla-Westinghouse-Why-Do-We-Use-AC-Instead-Of-DC/08_Thumbnail/Selected/hos_128_thumb_A_wasted_as_heat_v01_style.jpg",
+        "sha256": "393980bad7b791eab04c5dfa6466141becd9e575c716e1c483c8b9c92a917ae4"
+      }
+    }
+  },
+  "B": {
+    "version": "v01",
+    "role": "Option B (Distance / Scale): 1895-96 Niagara Falls Adams Power Plant 5,000-hp brass generator feeding glowing golden lines across twilight hills to Buffalo 22 miles away.",
+    "file": "hos_128_thumb_B_22_miles_away_v01.jpg",
+    "nasPath": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/128_Edison-Tesla-Westinghouse-Why-Do-We-Use-AC-Instead-Of-DC/08_Thumbnail/Selected/hos_128_thumb_B_22_miles_away_v01.jpg",
+    "sha256": "0366bd6a37e77ebfd2ad5d2bf2901053ff575d075912957e664d74cfbf4a473e",
+    "bytes": 249226,
+    "size": [
+      1280,
+      720
+    ],
+    "words": "22 MILES / AWAY",
+    "wordCount": 3,
+    "cream": "AWAY",
+    "gold": "22 MILES",
+    "plate": "hos_128_thumb_B_22_miles_away_plate01.jpg",
+    "plateNasPath": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/128_Edison-Tesla-Westinghouse-Why-Do-We-Use-AC-Instead-Of-DC/08_Thumbnail/_assets_v01/hos_128_thumb_B_22_miles_away_plate01.jpg",
+    "plateSha256": "9c4efff191744801cc774f5e5a594c972e7e9b193a340ea8e24a23f8f7fa197b",
+    "createEvidence": "hos_128_thumb_B_22_miles_away_plate01.create.json",
+    "createEvidenceSha256": "9b2af9d295a437586aa3e16af5536bf4710361ee07af62f23e1048a7e780f1ad",
+    "explorerHeightPx": 468,
+    "explorerHeightFraction": 0.65,
+    "factGrounding": "FACT_NOTES_v03 Rows 18-19 (NPS NRIS 75001212: 5,000-hp Westinghouse generators, 22 miles to Buffalo on 15 Nov 1896) and opening 0:05 'cross whole cities'.",
+    "meta": {
+      "letteringBox": [
+        108,
+        26,
+        459,
+        181
+      ],
+      "ornaments": {
+        "topScrollBox": [
+          114,
+          8,
+          454,
+          28
+        ],
+        "bottomScrollBox": [
+          145,
+          184,
+          423,
+          202
+        ]
+      },
+      "heroBox": [
+        555,
+        40,
+        1280,
+        720
+      ],
+      "explorerBox": [
+        132,
+        224,
+        306,
+        692
+      ],
+      "explorerHeightPx": 468,
+      "explorerHeightFrac": 0.65,
+      "placedWords": [
+        {
+          "word": "22 MILES",
+          "kind": "gold",
+          "size": 86,
+          "box": [
+            108,
+            26,
+            459,
+            104
+          ]
+        },
+        {
+          "word": "AWAY",
+          "kind": "cream",
+          "size": 84,
+          "box": [
+            144,
+            108,
+            423,
+            181
+          ]
+        }
+      ],
+      "clearOfHero": true,
+      "clearOfExplorer": true,
+      "clearOfBadge": true
+    },
+    "previews": {
+      "thumb_preview": {
+        "file": "hos_128_thumb_B_22_miles_away_v01_preview.jpg",
+        "nasPath": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/128_Edison-Tesla-Westinghouse-Why-Do-We-Use-AC-Instead-Of-DC/08_Thumbnail/Selected/hos_128_thumb_B_22_miles_away_v01_preview.jpg",
+        "sha256": "b88730c3cabfa2d57f525f35e0d10fddd95c89be1c41b9a7f7a8e9f6e7e49d9c"
+      },
+      "style_sheet": {
+        "file": "hos_128_thumb_B_22_miles_away_v01_style.jpg",
+        "nasPath": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/128_Edison-Tesla-Westinghouse-Why-Do-We-Use-AC-Instead-Of-DC/08_Thumbnail/Selected/hos_128_thumb_B_22_miles_away_v01_style.jpg",
+        "sha256": "975318021551bab36ea3b61b625c2d60f804f3365045d70996faedbe1d3588b2"
+      }
+    }
+  },
+  "C": {
+    "version": "v01",
+    "role": "Option C (Transformer Hero): Giant 1886 closed-core brass-and-copper ring transformer arcing cleanly on candlelit Victorian oak bench beside Edison filament bulbs.",
+    "file": "hos_128_thumb_C_high_voltage_v01.jpg",
+    "nasPath": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/128_Edison-Tesla-Westinghouse-Why-Do-We-Use-AC-Instead-Of-DC/08_Thumbnail/Selected/hos_128_thumb_C_high_voltage_v01.jpg",
+    "sha256": "f51c21ea1e5ff29a4f6c22ae69a29fe899a947b561fd54d60bd4485bbc8b684e",
+    "bytes": 237790,
+    "size": [
+      1280,
+      720
+    ],
+    "words": "HIGH / VOLTAGE",
+    "wordCount": 2,
+    "cream": "VOLTAGE",
+    "gold": "HIGH",
+    "plate": "hos_128_thumb_C_high_voltage_plate01.jpg",
+    "plateNasPath": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/128_Edison-Tesla-Westinghouse-Why-Do-We-Use-AC-Instead-Of-DC/08_Thumbnail/_assets_v01/hos_128_thumb_C_high_voltage_plate01.jpg",
+    "plateSha256": "c8dbaade32234333086b204b0fbc5dc92d3c1a71f8c9a3549e275b7b26138e76",
+    "createEvidence": "hos_128_thumb_C_high_voltage_plate01.create.json",
+    "createEvidenceSha256": "ce9f6ce5e030282313622b39f9ab1e78540fc7f979ce98defdf1eeed7bf461c8",
+    "explorerHeightPx": 397,
+    "explorerHeightFraction": 0.551,
+    "factGrounding": "FACT_NOTES_v03 Rows 6 & 8 (1885-86 closed-iron-core parallel transformer; step-up/step-down high voltage) and opening 0:05-0:18.",
+    "meta": {
+      "letteringBox": [
+        83,
+        36,
+        489,
+        225
+      ],
+      "ornaments": {
+        "topScrollBox": [
+          116,
+          12,
+          456,
+          32
+        ],
+        "bottomScrollBox": [
+          147,
+          228,
+          425,
+          246
+        ]
+      },
+      "heroBox": [
+        560,
+        38,
+        1280,
+        720
+      ],
+      "explorerBox": [
+        112,
+        308,
+        268,
+        705
+      ],
+      "explorerHeightPx": 397,
+      "explorerHeightFrac": 0.551,
+      "placedWords": [
+        {
+          "word": "HIGH",
+          "kind": "gold",
+          "size": 112,
+          "box": [
+            128,
+            36,
+            443,
+            138
+          ]
+        },
+        {
+          "word": "VOLTAGE",
+          "kind": "cream",
+          "size": 88,
+          "box": [
+            83,
+            144,
+            489,
+            225
+          ]
+        }
+      ],
+      "clearOfHero": true,
+      "clearOfExplorer": true,
+      "clearOfBadge": true
+    },
+    "previews": {
+      "thumb_preview": {
+        "file": "hos_128_thumb_C_high_voltage_v01_preview.jpg",
+        "nasPath": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/128_Edison-Tesla-Westinghouse-Why-Do-We-Use-AC-Instead-Of-DC/08_Thumbnail/Selected/hos_128_thumb_C_high_voltage_v01_preview.jpg",
+        "sha256": "2d22629c88abfa78db31cd2d8576a718574b0ec6bf8c23fee07439f3127f8dad"
+      },
+      "style_sheet": {
+        "file": "hos_128_thumb_C_high_voltage_v01_style.jpg",
+        "nasPath": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/128_Edison-Tesla-Westinghouse-Why-Do-We-Use-AC-Instead-Of-DC/08_Thumbnail/Selected/hos_128_thumb_C_high_voltage_v01_style.jpg",
+        "sha256": "e99563e3aaf3dae55c5d270aaca4f6505b14063fb119d3d1cbfd136a6046d15f"
+      }
+    }
+  },
+  "combinedSheets": {
+    "preview_ABC": {
+      "file": "hos_128_thumbs_v01_preview_ABC.jpg",
+      "nasPath": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/128_Edison-Tesla-Westinghouse-Why-Do-We-Use-AC-Instead-Of-DC/08_Thumbnail/Selected/hos_128_thumbs_v01_preview_ABC.jpg",
+      "sha256": "7838e425928b83f237486f0bbdd07a8d0951a79a0b7b7aeda615412e33c90cc6"
+    },
+    "family_vs_live_ABC": {
+      "file": "hos_128_thumbs_v01_family_ABC.jpg",
+      "nasPath": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/128_Edison-Tesla-Westinghouse-Why-Do-We-Use-AC-Instead-Of-DC/08_Thumbnail/Selected/hos_128_thumbs_v01_family_ABC.jpg",
+      "sha256": "d6ea69ee6c1af77bef19a79bceb4e4d91967ad1c7ae9669a635b32c1c848fe9d"
+    },
+    "badge_1035_168_ABC": {
+      "file": "hos_128_thumbs_v01_badge_1035_168_ABC.jpg",
+      "nasPath": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/128_Edison-Tesla-Westinghouse-Why-Do-We-Use-AC-Instead-Of-DC/08_Thumbnail/Selected/hos_128_thumbs_v01_badge_1035_168_ABC.jpg",
+      "sha256": "078372bf7767b3e53bc13b8a07db8db3cc2b2689c0a80a20268c152126f8c8b1"
+    },
+    "vs_best_performers_168": {
+      "file": "hos_128_thumbs_v01_vs_best_performers_168.jpg",
+      "nasPath": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/128_Edison-Tesla-Westinghouse-Why-Do-We-Use-AC-Instead-Of-DC/08_Thumbnail/Selected/hos_128_thumbs_v01_vs_best_performers_168.jpg",
+      "sha256": "26a8f4ec0b9ae21cd2acbe3eaa84bab870cd4a029fe1c22dd88d1151834d5e5f"
+    }
+  },
+  "upload": false,
+  "studio": false,
+  "status": "Built by gemini (0 credits, GBP 0) for non-maker phone-size check beside channel's best performers and Chief pick; no upload, no Studio change."
+}

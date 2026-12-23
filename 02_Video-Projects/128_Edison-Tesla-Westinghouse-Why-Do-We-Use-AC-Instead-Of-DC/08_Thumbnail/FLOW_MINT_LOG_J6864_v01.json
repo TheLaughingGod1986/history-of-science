@@ -1,0 +1,80 @@
+{
+  "film": "128",
+  "job": "J6864",
+  "engine": "Flow Image Nano Banana 2.1 16:9 x1 High via the open Flow tab",
+  "price": "0 credits",
+  "styleRefs": {
+    "A": [
+      "/Volumes/MiniWork/scratch/J6864-hos-wt/00_Brand/Channel-Setup/style/long/001_how_did_we_discover_germs.jpg",
+      "/Volumes/MiniWork/scratch/J6864-hos-wt/01_Character/05_Generation-References/hos-explorer-reference-v01.jpg"
+    ],
+    "B": [
+      "/Volumes/MiniWork/scratch/J6864-hos-wt/00_Brand/Channel-Setup/style/long/001_how_did_we_discover_germs.jpg",
+      "/Volumes/MiniWork/scratch/J6864-hos-wt/01_Character/05_Generation-References/hos-explorer-reference-v01.jpg"
+    ],
+    "C": [
+      "/Volumes/MiniWork/scratch/J6864-hos-wt/00_Brand/Channel-Setup/style/long/004_whats_really_inside_an_atom_A.jpg",
+      "/Volumes/MiniWork/scratch/J6864-hos-wt/01_Character/05_Generation-References/hos-explorer-reference-v01.jpg"
+    ]
+  },
+  "plates": {
+    "A": {
+      "hook": "WASTED AS / HEAT",
+      "png": "hos_128_thumb_A_wasted_as_heat_plate01.png",
+      "jpg": "hos_128_thumb_A_wasted_as_heat_plate01.jpg",
+      "createEvidence": "hos_128_thumb_A_wasted_as_heat_plate01.create.json",
+      "sha256_png": "ca7013475b71b7dee961aa1ec22117b01d1bfadb9cf40d3c4bad3d20533e766e",
+      "sha256_jpg": "41b83575ee1c8268930722cfb91b0ef8e09ecba68faf86ef174889d18472c3c4",
+      "sha256_create_evidence": "68449563e3028b4ade0125eb74022880918cbe538f6f627d924d6aadfd2298de",
+      "size": [
+        1280,
+        720
+      ],
+      "creditsBefore": 9980,
+      "creditsAfter": 9980,
+      "creditsUsed": 0,
+      "elapsedSeconds": 60.4,
+      "mintedAt": "2026-12-23T10:51Z"
+    },
+    "B": {
+      "hook": "22 MILES / AWAY",
+      "png": "hos_128_thumb_B_22_miles_away_plate01.png",
+      "jpg": "hos_128_thumb_B_22_miles_away_plate01.jpg",
+      "createEvidence": "hos_128_thumb_B_22_miles_away_plate01.create.json",
+      "sha256_png": "a5522953589894acbce7c5c6fe87a1fa738239209224a124f1948f422ea70db1",
+      "sha256_jpg": "9c4efff191744801cc774f5e5a594c972e7e9b193a340ea8e24a23f8f7fa197b",
+      "sha256_create_evidence": "9b2af9d295a437586aa3e16af5536bf4710361ee07af62f23e1048a7e780f1ad",
+      "size": [
+        1280,
+        720
+      ],
+      "creditsBefore": 9980,
+      "creditsAfter": 9980,
+      "creditsUsed": 0,
+      "elapsedSeconds": 72.2,
+      "mintedAt": "2026-12-23T10:53Z"
+    },
+    "C": {
+      "hook": "HIGH / VOLTAGE",
+      "png": "hos_128_thumb_C_high_voltage_plate01.png",
+      "jpg": "hos_128_thumb_C_high_voltage_plate01.jpg",
+      "createEvidence": "hos_128_thumb_C_high_voltage_plate01.create.json",
+      "sha256_png": "09a8c2a9885fbc7076e305748d37f09f0940436eaa09c80c85fab3001b75dc48",
+      "sha256_jpg": "c8dbaade32234333086b204b0fbc5dc92d3c1a71f8c9a3549e275b7b26138e76",
+      "sha256_create_evidence": "ce9f6ce5e030282313622b39f9ab1e78540fc7f979ce98defdf1eeed7bf461c8",
+      "size": [
+        1280,
+        720
+      ],
+      "creditsBefore": 9980,
+      "creditsAfter": 9980,
+      "creditsUsed": 0,
+      "elapsedSeconds": 56.4,
+      "mintedAt": "2026-12-23T10:54Z"
+    }
+  },
+  "creditsStart": 9980,
+  "liability": 15,
+  "creditsEnd": 9980,
+  "totalCreditsUsed": 0
+}
