@@ -1,0 +1,29 @@
+2c2
+< """J6046 v06 rear-gallery still: ONE guarded Flow Nano Banana 2.1 /image Create at 0 credits.
+---
+> """J6046 v08 gallery-only still: ONE guarded Flow Nano Banana 2.1 /image Create at 0 credits.
+16,20c16,19
+< JOB = "J6046"; ATTEMPT = "v06_rear_gallery"
+< KIT = Path.home() / "_desk/J6046v06"
+< PROMPTS = {  # take -> (file, sha). Take 2 = v03 with only the Warren sentence changed for the J6796 FIX faults
+<     1: (KIT / "PROMPT_v03.txt", "2f014ebf43d03a41e754c7ac41c2605373a6468a74c806a3ee7b3add13aaa2fa"),
+<     2: (KIT / "PROMPT_v04.txt", "5ddb54b4e08f4d7fc349eb9232e40cc3010ab9ef15a46b0674b188f27e3b2d7b"),
+---
+> JOB = "J6046"; ATTEMPT = "v08_gallery_only"
+> KIT = Path.home() / "_desk/J6046v08"
+> PROMPTS = {  # take -> (file, sha). PROMPT_v05 = v04 with only Chief 23 Dec 10:01Z edits (a)+(b); take 2 may get a v06 for a named fault
+>     1: (KIT / "PROMPT_v05.txt", "b719473dfeafa5419361ef80d515216a072884f98a79e0f944107b429cce697a"),
+28,29c27,28
+< STATE = Path.home() / "_desk/state/flow/hos011-j6046-v06"
+< NAS_OUT = Path("/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J6046_p3_08b_v06_rear_gallery")
+---
+> STATE = Path.home() / "_desk/state/flow/hos011-j6046-v08"
+> NAS_OUT = Path("/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J6046_p3_08b_v08_gallery_only")
+69c68
+<     run = f"{JOB}v06{tag}{'d' if mode=='dryrun' else 's'}{time.strftime('%H%M%S', time.gmtime())}"
+---
+>     run = f"{JOB}v08{tag}{'d' if mode=='dryrun' else 's'}{time.strftime('%H%M%S', time.gmtime())}"
+77c76
+<     out = STATE / f"P3_08b_start_v06_{tag}.png"
+---
+>     out = STATE / f"P3_08b_start_v08_{tag}.png"
