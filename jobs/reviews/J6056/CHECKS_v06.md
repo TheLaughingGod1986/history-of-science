@@ -1,0 +1,23 @@
+# J6056 — Post-Create Review Rubric (`CHECKS_v06.md`) for Proposed HOS 011 `P3:08b` v06
+
+Producer: `gemini` (offline preparation only; zero Creates authorised here).
+These checks apply ONLY if independent review (`J6057`) and elected Chief (`J6058`) accept this v06 proposal and a separate bounded one-attempt Create (`1 Create max, 0 retries, 0 credits / GBP 0`) is later authorised and executed. **Any single FIX line = FIX.**
+
+Inputs to verify before Create (`exact_ref_count = 3`, in this exact order):
+1. `04_sunny_window_v01.jpg` (`cdb8b421fa121454bb62d9b6dfc1c782c7c95b1634d80c856bb95555cfdc4b45`)
+2. `10_mint_jar_v01.jpg` (`311fe7b886f391eaabe32aabc0be1b1989e483dd814237c7095e3a118d423720`)
+3. `P3_08b_guide_clean_v06.png` (`090fcf376de1b6b02c5190ee6e63d0ed072beda9e5088f7635cfe5327eb3d168`)
+
+**NEVER attach:** rejected `P3:08b` `v01` (`a88a81cc`), `v02` (`da12bfc5`), `v03` (`d3057360`), `v04` (`9d5cc385`), `v05` (`6d7e26f140f811f4e18d5f5fd5402fa698345031f9b90fa6d64c1b56a1911ddc`), dropped `P3:06b` v02 (`8133e3fb`), withheld full-scene `P3:08a` v02 (`a2172c31`), superseded v05 guides (`c010a113`, `5d784d0f`), labelled v06 review guide (`d7153fe0`), `b0b89ce5`, `727acc35`, `ee1bcbd8`, `cc2161ec`, archive pixels (`warren_1855.jpg`, `L0018234`), or any cropped/masked/paint-patched pixels.
+
+Prompt: `PROMPTS_v06.json` `resolved_full_prompt` (`97e2d22ca1d531bb04a95f09f6f4e32f156b8a733850baca9b34d4701459b704`) sent verbatim; Flow detail prompt starts `THREE ATTACHED IMAGES.`.
+
+| Criterion | Check | PASS | FIX |
+|---|---|---|---|
+| **1. Warren facing & address** | Position & torso | Standing tall within `x ≈ 0.16–0.44`; chest, white shirt front, lapels, bow-cravat, front buttons turned unmistakably **3/4 front-left** (anatomical LEFT shoulder on viewer-right turned forward away from Abbott) | Facing right toward Abbott, back-to-camera, rear tail buttons, or strict profile |
+| **1. Warren facing & address** | Face, chin & gesture | Gaunt age-68 clean-shaven face readable looking toward lower-left foreground gallery (at most short grey ear sideburns, zero chin beard/stubble); anatomical RIGHT arm (viewer-left) opens calmly left toward gallery | Chin beard/stubble, unreadable face, or any gesture/gaze directed right toward Abbott |
+| **2. Separation gap** | Open corridor `x 0.45–0.58` | Zero limb, forearm, hand, prop, or body of Warren or Abbott inside `x ≈ 0.45–0.58` (distant benches/male spectators allowed); Warren's anatomical LEFT arm (viewer-right) hangs calmly straight down by his hip | Any forearm, hand, or raised left arm crossing toward or into `x 0.45–0.58`, or mutual gaze |
+| **3. Abbott awake state** | Upright & open eyes (4x zoom) | Seated upright in crimson-red wooden operating chair (`x ≈ 0.59–0.86`), head/body gently 3/4 front-left; **both eyes clearly OPEN** with readable white sclera, warm brown irises, dark pupils, and catchlights looking forward/slightly down independently of Warren | Closed, drooping, or half-shut eyes; no readable iris/sclera; bed/recliner; looking up/left at Warren; juvenile proportions |
+| **4. Left lateral neck compress** | Placement, material & skin gap (4x zoom) | ONE compact softly pillowed folded off-white woven linen compress on **anatomical LEFT lateral neck** (viewer-right side of neck) below left jaw; **clear uninterrupted bare neck skin separating compress from turned-down shirt collar**; front throat completely bare | Compress on viewer-left (wrong neck), fused into or touching shirt collar (stiff collar tab), flat adhesive pad/plaster, front-throat wrap, missing compress, blood/gore |
+| **5. Adult period male gallery** | Full-gallery 2x/4x zoom audit | Every visible spectator across ALL tiers — explicitly inspecting rear-right seats below arched windows, front row beside Abbott's chair, and lower-left foreground rail — reads as a broad-shouldered mature **adult period male** in dark frock coat, white collar, and dark cravat/bow tie | Any female-reading spectator (bun, long hair, shawl, open V-neck blouse) or juvenile/child/young-boy-reading figure anywhere in the room |
+| **6. House 3D style, likeness & hygiene** | Side-by-side likeness vs untouched `a2172c31` & `8133e3fb` | Premium Animistry-class 3D cartoon style matching `cdb8b421`/`311fe7b8`; Warren and Abbott likenesses, period attire, crimson-red chair, and warm sunlit Ether Dome read as clear continuity with accepted `P3:08a` v02 (`a2172c31`) and `P3:06b` v02 (`8133e3fb`); zero text, Explorer, modern objects (white coats/stethoscopes/blazers/jars), smoke/mist, or flat-guide leakage | Material facial/likeness drift from `a2172c31`/`8133e3fb`, photoreal/2D look, any text/letter/number, Explorer, modern item, smoke/mist, or leaked schematic line/fill |
