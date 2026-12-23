@@ -1,0 +1,99 @@
+{
+ "at": "2026-12-15T13:39:45Z",
+ "manifest": "/Users/benjaminoats/_desk/J6046/BRIEFS_v05.json",
+ "manifest_sha256": "31a34cc6f5e2851bbb2e6ffa0348d7de9fafbf03da6d1657b7f4a0158d5e3e5c",
+ "base": "/Users/benjaminoats/YouTube/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/_mint_flow_v01_pass1.py",
+ "base_sha256": "aa1a51166be7b09e5a9a5034741a1e98438e755ba5375d28f1394fc07202d1ec",
+ "prior_staged": 175,
+ "style_refs": [
+  {
+   "rel": "04_Generated-Clips/_style_refs/04_sunny_window_v01.jpg",
+   "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/_style_refs/04_sunny_window_v01.jpg",
+   "sha256": "cdb8b421fa121454bb62d9b6dfc1c782c7c95b1634d80c856bb95555cfdc4b45",
+   "width": 1920,
+   "height": 1080
+  },
+  {
+   "rel": "04_Generated-Clips/_style_refs/10_mint_jar_v01.jpg",
+   "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/_style_refs/10_mint_jar_v01.jpg",
+   "sha256": "311fe7b886f391eaabe32aabc0be1b1989e483dd814237c7095e3a118d423720",
+   "width": 1920,
+   "height": 1080
+  }
+ ],
+ "rows": [
+  {
+   "row_id": "P3:08b",
+   "anchor_row": "P3:08a",
+   "anchor_file": "/Users/benjaminoats/_desk/J6044/anchors/J5920_anchor_P3_08a_a2172c31.png",
+   "anchor_sha256": "a2172c31d4973096f92a8b521a6280b9600fb53a1a49df60b7210a30453bf27f",
+   "extra_refs": [
+    {
+     "slot": "Image 3",
+     "role": "accepted P3:08a v02: likeness (age-68 Warren + adult Abbott), period clothing, red chair, sunlit wooden Ether Dome material continuity ONLY",
+     "file": "/Users/benjaminoats/_desk/J6044/anchors/J5920_anchor_P3_08a_a2172c31.png",
+     "sha256": "a2172c31d4973096f92a8b521a6280b9600fb53a1a49df60b7210a30453bf27f"
+    },
+    {
+     "slot": "Image 4",
+     "role": "clean zero-lettering pure-PIL blocking/camera/pose/left-neck compress/all-male gallery guide",
+     "file": "/Users/benjaminoats/_desk/J6044/anchors/J5946_guide_clean_P3_08b_c010a113.png",
+     "sha256": "c010a113eadde4a3e4bae6208251c634969074fd9b26113551687628d8a81f56"
+    }
+   ],
+   "brief": "Stylised 3D animated historical scene, Pixar-meets-Arcane painterly lighting, rich period wood, brass and glass textures, no text, no letters, no numbers, no watermark, 16:9. Warren straightens beside calm waking Abbott (same upright chair, small neat white linen dressing at the left neck under the jaw) and speaks to the tiers under the dome; period frock coats only, no white coats, no stethoscopes, no modern tubing. Edward Gilbert Abbott, consistent adult fictional reconstruction (J5684 ruling 3; J5667 v02 \u00a73): lean 21-year-old working-class Boston printer with clearly adult proportions, never juvenile or childlike; medium-length natural messy brown hair, clean-shaven; plain open-collared pale off-white linen shirt unbuttoned to expose the LEFT side of the neck beneath the lower jaw, no coat or jacket, dark period trousers; seated UPRIGHT in the same 1840s red-upholstered wooden operating chair across P3:06b, P3:07a, P3:08a and P3:08b. Never a child, recliner or bed. Face, hair and upholstery colour are reconstruction choices, not a verified portrait. John Collins Warren (J5667 v02 P3:08a finding; reference warren_1855.jpg, c.1855 daguerreotype, inspected): age 68 on 16 Oct 1846, elderly gaunt clean-shaven senior surgeon, thin straight grey-white hair across a high forehead, high white collar, dark cravat, dark frock coat (no white coat, no apron over modern dress). The c.1855 image is ~9 years later; exact 1846 appearance is an age-adjusted reconstruction. All paper, labels, books, bottles and documents blank and unlettered; any sourced wording is added in edit by J5662. CLEAN BACKGROUND: plain warm Ether Dome wooden amphitheatre benches and dark-coated male doctors and students only (NO white lab coats, NO binaural stethoscopes, NO modern blazers, NO glass plant or botanical jars and NO side tables with jars). Zero readable text, letters or numbers anywhere. Clear air everywhere: no smoke, steam, mist or vapour. NO EXPLORER character anywhere.",
+   "brief_sha256": "36833657525d6bb10270817860df4c8e81bcf63ea295ec1b881b1524fcb37b7f",
+   "full_prompt": "FOUR ATTACHED IMAGES. Images 1 and 2 are house-style references only: match their premium Animistry-class 3D cartoon look, rounded stylised shapes, soft finished materials and warm sunlit cinematic light. Use images 1 and 2 for look only; do not copy their objects or layout. Image 3 is the accepted P3:08a v02 CONTINUITY reference only: copy from it the likeness of elderly age-68 gaunt senior surgeon John Collins Warren (thin straight grey-white hair brushed back across a high forehead, high white collar, dark cravat, dark 1840s frock coat) and of adult Abbott (messy brown hair, open off-white linen shirt), the upright 1840s red-upholstered wooden operating chair, and the warm sunlit wooden Ether Dome materials; do NOT copy its layout, camera, poses or left-right positions, Abbott's closed sleeping eyes, or Warren leaning hunched over operating: in this shot Abbott's eyes are gently OPEN, calm and awake. Image 4 is NOT a style reference: it is the placement, shape and contact schematic for this shot. Follow image 4 for where each object sits, its outline shape, its proportions and which parts touch; do not take any colour, line or drawing style from image 4. CAMERA AND BLOCKING (follow image 4): medium-wide shot from INSIDE the sunlit curved wooden Ether Dome amphitheatre, the camera sitting among the gallery: the curved semicircular wooden tiers wrap behind both men and sweep down both sides toward the camera, with a near tier of seated spectators at the lower-left corner beside the camera; tall arched mullioned sunlit windows and a warm dome skylight glow above. LEFT OF CENTRE (about 0.20 to 0.44 of the frame width), age-68 John Collins Warren stands tall and upright, his right shoulder turned away from Abbott, his body and gaunt clean-shaven face turned clearly THREE-QUARTER FRONT-LEFT toward the camera and the gallery on the viewer's left. The camera sees his FRONT: dark frock-coat lapels framing a crisp white shirt front, high white collar and a dark cravat or bow tie at the centre of his chest, the front coat buttons, and his fully readable face with nose and eyes turned toward the viewer's left (NEVER back-to-camera, NEVER the back seam or rear tail buttons of his coat, NEVER strict profile). His chin and lower jaw are strictly CLEAN-SHAVEN: at most short trimmed sideburns beside the ears, zero chin beard, zero white stubble. His right arm opens calmly outward and slightly down toward the gallery on the viewer's left, palm open; his left hand rests calmly at his own lapel. Between Warren and Abbott (about 0.45 to 0.58 of the frame width) is a clean open vertical gap: no arm, hand or gesture crosses it toward Abbott, and the two men do not look at each other. RIGHT MIDGROUND (about 0.60 to 0.85 of the frame width), calm WAKING 21-year-old adult Abbott sits UPRIGHT in the red-upholstered wooden operating chair (never a bed or recliner), body and head angled gently THREE-QUARTER FRONT-LEFT, eyes gently OPEN and calm, gazing peacefully forward and slightly downward toward the room, NOT up or across at Warren. Because Abbott faces gently front-left, his anatomical LEFT lateral neck (the side of his neck on the viewer's right) faces the camera: there, tucked low below his left jaw and clearly separate from his open pale V-neck linen shirt collar, rests ONE small, compact, low, neatly folded off-white woven linen cloth compress with soft folds, leaving his bare front throat clearly exposed (NO tall stiff collar strip, NO band or wrap around the front of the throat, NO modern adhesive plaster, NO blood). The gallery on every tier is strictly 100% ADULT MALE 1846 Boston physicians, surgeons and medical students: broad-shouldered men in dark period frock coats, vests, white collars and dark cravats or bow ties; NO women, NO female hairstyles, buns or shawls, NO children or young boys anywhere.\nLANDSCAPE 16:9 wide single still frame, the opening frame of a shot.\nHistory of Science locked look: premium Animistry-class 3D cartoon, finished materials, warm cinematic period light.\nStylised 3D animated historical scene, Pixar-meets-Arcane painterly lighting, rich period wood, brass and glass textures, no text, no letters, no numbers, no watermark, 16:9. Warren straightens beside calm waking Abbott (same upright chair, small neat white linen dressing at the left neck under the jaw) and speaks to the tiers under the dome; period frock coats only, no white coats, no stethoscopes, no modern tubing. Edward Gilbert Abbott, consistent adult fictional reconstruction (J5684 ruling 3; J5667 v02 \u00a73): lean 21-year-old working-class Boston printer with clearly adult proportions, never juvenile or childlike; medium-length natural messy brown hair, clean-shaven; plain open-collared pale off-white linen shirt unbuttoned to expose the LEFT side of the neck beneath the lower jaw, no coat or jacket, dark period trousers; seated UPRIGHT in the same 1840s red-upholstered wooden operating chair across P3:06b, P3:07a, P3:08a and P3:08b. Never a child, recliner or bed. Face, hair and upholstery colour are reconstruction choices, not a verified portrait. John Collins Warren (J5667 v02 P3:08a finding; reference warren_1855.jpg, c.1855 daguerreotype, inspected): age 68 on 16 Oct 1846, elderly gaunt clean-shaven senior surgeon, thin straight grey-white hair across a high forehead, high white collar, dark cravat, dark frock coat (no white coat, no apron over modern dress). The c.1855 image is ~9 years later; exact 1846 appearance is an age-adjusted reconstruction. All paper, labels, books, bottles and documents blank and unlettered; any sourced wording is added in edit by J5662. CLEAN BACKGROUND: plain warm Ether Dome wooden amphitheatre benches and dark-coated male doctors and students only (NO white lab coats, NO binaural stethoscopes, NO modern blazers, NO glass plant or botanical jars and NO side tables with jars). Zero readable text, letters or numbers anywhere. Clear air everywhere: no smoke, steam, mist or vapour. NO EXPLORER character anywhere. The supplied schematic specifies placement and contact only. Rebuild every shape as a finished premium 3D cartoon scene in the supplied house style. Do not reproduce schematic lines, red or blue markings, circles, axes, borders, stick figures or flat diagram fills. Opening frame only. No readable words, numbers, letters or text anywhere.\nHARD REJECT: photoreal photo, live-action, flat 2D, letterbox bars, watermark, text, captions, signs, UI, logos, Orbit orange robot, DNA helix.",
+   "full_prompt_sha256": "81c5f3922d83abb0f35d5c0a0edaa3dcbe88ce5be164065ee029794d8e52c418",
+   "prompt": "FOUR ATTACHED IMAGES. Images 1 and 2 are house-style references only: match their premium Animistry-class 3D cartoon look, rounded stylised shapes, soft finished materials and warm sunlit cinematic light. Use images 1 and 2 for look only; do not copy their objects or layout. Image 3 is the accepted P3:08a v02 CONTINUITY reference only: copy from it the likeness of elderly age-68 gaunt senior surgeon John Collins Warren (thin straight grey-white hair brushed back across a high forehead, high white collar, dark cravat, dark 1840s frock coat) and of adult Abbott (messy brown hair, open off-white linen shirt), the upright 1840s red-upholstered wooden operating chair, and the warm sunlit wooden Ether Dome materials; do NOT copy its layout, camera, poses or left-right positions, Abbott's closed sleeping eyes, or Warren leaning hunched over operating: in this shot Abbott's eyes are gently OPEN, calm and awake. Image 4 is NOT a style reference: it is the placement, shape and contact schematic for this shot. Follow image 4 for where each object sits, its outline shape, its proportions and which parts touch; do not take any colour, line or drawing style from image 4. CAMERA AND BLOCKING (follow image 4): medium-wide shot from INSIDE the sunlit curved wooden Ether Dome amphitheatre, the camera sitting among the gallery: the curved semicircular wooden tiers wrap behind both men and sweep down both sides toward the camera, with a near tier of seated spectators at the lower-left corner beside the camera; tall arched mullioned sunlit windows and a warm dome skylight glow above. LEFT OF CENTRE (about 0.20 to 0.44 of the frame width), age-68 John Collins Warren stands tall and upright, his right shoulder turned away from Abbott, his body and gaunt clean-shaven face turned clearly THREE-QUARTER FRONT-LEFT toward the camera and the gallery on the viewer's left. The camera sees his FRONT: dark frock-coat lapels framing a crisp white shirt front, high white collar and a dark cravat or bow tie at the centre of his chest, the front coat buttons, and his fully readable face with nose and eyes turned toward the viewer's left (NEVER back-to-camera, NEVER the back seam or rear tail buttons of his coat, NEVER strict profile). His chin and lower jaw are strictly CLEAN-SHAVEN: at most short trimmed sideburns beside the ears, zero chin beard, zero white stubble. His right arm opens calmly outward and slightly down toward the gallery on the viewer's left, palm open; his left hand rests calmly at his own lapel. Between Warren and Abbott (about 0.45 to 0.58 of the frame width) is a clean open vertical gap: no arm, hand or gesture crosses it toward Abbott, and the two men do not look at each other. RIGHT MIDGROUND (about 0.60 to 0.85 of the frame width), calm WAKING 21-year-old adult Abbott sits UPRIGHT in the red-upholstered wooden operating chair (never a bed or recliner), body and head angled gently THREE-QUARTER FRONT-LEFT, eyes gently OPEN and calm, gazing peacefully forward and slightly downward toward the room, NOT up or across at Warren. Because Abbott faces gently front-left, his anatomical LEFT lateral neck (the side of his neck on the viewer's right) faces the camera: there, tucked low below his left jaw and clearly separate from his open pale V-neck linen shirt collar, rests ONE small, compact, low, neatly folded off-white woven linen cloth compress with soft folds, leaving his bare front throat clearly exposed (NO tall stiff collar strip, NO band or wrap around the front of the throat, NO modern adhesive plaster, NO blood). The gallery on every tier is strictly 100% ADULT MALE 1846 Boston physicians, surgeons and medical students: broad-shouldered men in dark period frock coats, vests, white collars and dark cravats or bow ties; NO women, NO female hairstyles, buns or shawls, NO children or young boys anywhere.\nLANDSCAPE 16:9 wide single still frame, the opening frame of a shot.\nHistory of Science locked look: premium Animistry-class 3D cartoon, finished materials, warm cinematic period light.\nStylised 3D animated historical scene, Pixar-meets-Arcane painterly lighting, rich period wood, brass and glass textures, no text, no letters, no numbers, no watermark, 16:9. Warren straightens beside calm waking Abbott (same upright chair, small neat white linen dressing at the left neck under the jaw) and speaks to the tiers under the dome; period frock coats only, no white coats, no stethoscopes, no modern tubing. Edward Gilbert Abbott, consistent adult fictional reconstruction (J5684 ruling 3; J5667 v02 \u00a73): lean 21-year-old working-class Boston printer with clearly adult proportions, never juvenile or childlike; medium-length natural messy brown hair, clean-shaven; plain open-collared pale off-white linen shirt unbuttoned to expose the LEFT side of the neck beneath the lower jaw, no coat or jacket, dark period trousers; seated UPRIGHT in the same 1840s red-upholstered wooden operating chair across P3:06b, P3:07a, P3:08a and P3:08b. Never a child, recliner or bed. Face, hair and upholstery colour are reconstruction choices, not a verified portrait. John Collins Warren (J5667 v02 P3:08a finding; reference warren_1855.jpg, c.1855 daguerreotype, inspected): age 68 on 16 Oct 1846, elderly gaunt clean-shaven senior surgeon, thin straight grey-white hair across a high forehead, high white collar, dark cravat, dark frock coat (no white coat, no apron over modern dress). The c.1855 image is ~9 years later; exact 1846 appearance is an age-adjusted reconstruction. All paper, labels, books, bottles and documents blank and unlettered; any sourced wording is added in edit by J5662. CLEAN BACKGROUND: plain warm Ether Dome wooden amphitheatre benches and dark-coated male doctors and students only (NO white lab coats, NO binaural stethoscopes, NO modern blazers, NO glass plant or botanical jars and NO side tables with jars). Zero readable text, letters or numbers anywhere. Clear air everywhere: no smoke, steam, mist or vapour. NO EXPLORER character anywhere. The supplied schematic specifies placement and contact only. Rebuild every shape as a finished premium 3D cartoon scene in the supplied house style. Do not reproduce schematic lines, red or blue markings, circles, axes, borders, stick figures or flat diagram fills. Opening frame only. No readable words, numbers, letters or text anywhere.\nHARD REJECT: photoreal photo, live-action, flat 2D, letterbox bars, watermark, text, captions, signs, UI, logos, Orbit orange robot, DNA helix.",
+   "prompt_sha256": "81c5f3922d83abb0f35d5c0a0edaa3dcbe88ce5be164065ee029794d8e52c418",
+   "dest": "/Volumes/MiniWork/scratch/J6046/media/04_Generated-Clips/J6046_p3_08b_v05/P3_08b_start_v05.png"
+  }
+ ],
+ "accounting_snapshot": {
+  "pending": false,
+  "liability": 0,
+  "active_reservations": {
+   "HOS013_PASS1": {
+    "cap": 6600,
+    "film": "HOS:013",
+    "active": true
+   },
+   "HOS013_RETAKE1": {
+    "cap": 800,
+    "film": "HOS:013",
+    "active": true
+   },
+   "HOS013_RETAKE2": {
+    "cap": 200,
+    "film": "HOS:013",
+    "active": true
+   },
+   "HOS013_R10_T3": {
+    "cap": 24,
+    "film": "HOS:013",
+    "active": true
+   },
+   "HOS013_R58_T2": {
+    "cap": 24,
+    "film": "HOS:013",
+    "active": true
+   },
+   "HOS013_R61_T2": {
+    "cap": 24,
+    "film": "HOS:013",
+    "active": true
+   },
+   "HOS013_R64_T2": {
+    "cap": 24,
+    "film": "HOS:013",
+    "active": true
+   },
+   "HOS013_R65_T2": {
+    "cap": 24,
+    "film": "HOS:013",
+    "active": true
+   }
+  }
+ }
+}
