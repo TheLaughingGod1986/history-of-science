@@ -1,0 +1,767 @@
+{
+ "film": "128",
+ "job": "J6858",
+ "checker": "claudecode (did not make the stills; maker gemini J6793)",
+ "at": "2026-12-23",
+ "stills": "NAS studio-live/.../04_Generated-Clips/stills_v03, STILLS_MANIFEST_v03.json",
+ "rule": "CHIEF_RULING_PICTURES_v03.md + CHIEF_ROW_CHANGES_v03.json",
+ "status": "partial: Part 1 (17) and all 12 make_first people rows + 4 test-clip rows checked at full size; Parts 2-6 non-people rows pending (next run)",
+ "test_clips_kept": [
+  "P1:01a",
+  "P1:03a",
+  "P2:09b",
+  "P1:03b"
+ ],
+ "parts_kept": [
+  "part-01"
+ ],
+ "clips_may_start": "Test clips P1:01a, P1:03a, P2:09b, P1:03b and Part 1 rows",
+ "fix_list": {
+  "P4:05b": {
+   "fault": "The lecturer reads as Tesla (centre-parted dark hair, thin moustache), so viewers would think Tesla argued AC was deadlier.",
+   "change": "Replace 'a sharp-faced engineer with a clipped moustache' with 'a sharp-faced engineer with swept-back light brown hair, side whiskers and a clipped moustache' (the look he has in P4:07b); keep the rest of the prompt."
+  }
+ },
+ "counts": {
+  "KEEP": 27,
+  "FIX": 1,
+  "PENDING": 76
+ },
+ "rows": {
+  "P1:01a": {
+   "part": "part-01",
+   "file": "P1_01a_t1.png",
+   "sha256_12": "09188b5dc5c0",
+   "spoken": "Why does every wall socket use alternating current",
+   "decision": "KEEP"
+  },
+  "P1:01b": {
+   "part": "part-01",
+   "file": "P1_01b_t1.png",
+   "sha256_12": "c58afabc4edc",
+   "spoken": "instead of Edison's direct current?",
+   "decision": "KEEP"
+  },
+  "P1:02a": {
+   "part": "part-01",
+   "file": "P1_02a_t1.png",
+   "sha256_12": "ab8b6d67bef0",
+   "spoken": "Because transformers lift alternating current to cross whole cities,",
+   "decision": "KEEP"
+  },
+  "P1:02b": {
+   "part": "part-01",
+   "file": "P1_02b_t1.png",
+   "sha256_12": "9160f01e408e",
+   "spoken": "and that physics sparked the battle that wired your home.",
+   "decision": "KEEP"
+  },
+  "P1:03a": {
+   "part": "part-01",
+   "file": "P1_03a_t1.png",
+   "sha256_12": "5aa69d3611f7",
+   "spoken": "At stake were vast fortunes in copper, deadly high-voltage risks,",
+   "decision": "KEEP"
+  },
+  "P1:03b": {
+   "part": "part-01",
+   "file": "P1_03b_t1.png",
+   "sha256_12": "c20d8a03c7be",
+   "spoken": "and the surprise twist that still puts direct current",
+   "decision": "KEEP"
+  },
+  "P1:03c": {
+   "part": "part-01",
+   "file": "P1_03c_t1.png",
+   "sha256_12": "7d1f2962d144",
+   "spoken": "inside your phone today.",
+   "decision": "KEEP"
+  },
+  "P1:04b": {
+   "part": "part-01",
+   "file": "P1_04b_t1.png",
+   "sha256_12": "41ed09002fa5",
+   "spoken": "in Lower Manhattan, when Thomas Edison switched on Pearl Street Station,",
+   "decision": "KEEP"
+  },
+  "P1:04c": {
+   "part": "part-01",
+   "file": "P1_04c_t1.png",
+   "sha256_12": "a63053468334",
+   "spoken": "bringing his central station direct current system to New York.",
+   "decision": "KEEP",
+   "note": "Tiny garbled shop sign beyond the window; not readable."
+  },
+  "P1:06": {
+   "part": "part-01",
+   "file": "P1_06_t1.png",
+   "sha256_12": "cd97d7dcf730",
+   "spoken": "Pearl Street was his full-scale American launch,",
+   "decision": "KEEP"
+  },
+  "P1:07c": {
+   "part": "part-01",
+   "file": "P1_07c_t1.png",
+   "sha256_12": "994672627057",
+   "spoken": "barely a ten-minute walk across.",
+   "decision": "KEEP"
+  },
+  "P1:08a": {
+   "part": "part-01",
+   "file": "P1_08a_t1.png",
+   "sha256_12": "a6395bf8856e",
+   "spoken": "Picture yourself on those cobbles, watching workmen lay eighty",
+   "decision": "KEEP",
+   "note": "Shop fascia glyphs at frame edge; not readable."
+  },
+  "P1:08b": {
+   "part": "part-01",
+   "file": "P1_08b_t1.png",
+   "sha256_12": "b61c77cd40ce",
+   "spoken": "thousand feet of twin copper conductors underground,",
+   "decision": "KEEP"
+  },
+  "P1:08c": {
+   "part": "part-01",
+   "file": "P1_08c_t1.png",
+   "sha256_12": "4f23fb923b93",
+   "spoken": "the costliest part of the project.",
+   "decision": "KEEP"
+  },
+  "N1:STATIONS": {
+   "part": "part-01",
+   "file": "N1_STATIONS_t1.png",
+   "sha256_12": "4c9247ddb92b",
+   "spoken": "Edison would have needed a power station in every neighborhood.",
+   "decision": "KEEP",
+   "note": "Reads as a smoky chimney grid more than small powerhouses; small miss, KEEP."
+  },
+  "N1:LAMPa": {
+   "part": "part-01",
+   "file": "N1_LAMPa_t2.png",
+   "sha256_12": "12fc9c3c2f5b",
+   "spoken": "So how could you shrink the wire, cut the wasted heat,",
+   "decision": "KEEP"
+  },
+  "N1:LAMPb": {
+   "part": "part-01",
+   "file": "N1_LAMPb_t1.png",
+   "sha256_12": "d3baa89a1497",
+   "spoken": "and still power a safe bedside lamp?",
+   "decision": "KEEP"
+  },
+  "P2:02b": {
+   "part": "part-02",
+   "file": "P2_02b_t1.png",
+   "sha256_12": "5de0630abffd",
+   "spoken": "What heats a wire is current, and wasted heat grows with the square of the current.",
+   "decision": "PENDING"
+  },
+  "N2:SAFETYa": {
+   "part": "part-02",
+   "file": "N2_SAFETYa_t1.png",
+   "sha256_12": "ccf322629b39",
+   "spoken": "The catch was safety. You cannot feed thousands of volts straight into a house lamp.",
+   "decision": "PENDING"
+  },
+  "N2:SAFETYb": {
+   "part": "part-02",
+   "file": "N2_SAFETYb_t1.png",
+   "sha256_12": "f22fc752d8ce",
+   "spoken": "You needed to step voltage up for travel and safely down at the door.",
+   "decision": "PENDING"
+  },
+  "N2:INDUCTIONc": {
+   "part": "part-02",
+   "file": "N2_INDUCTIONc_t1.png",
+   "sha256_12": "9f2156593e6b",
+   "spoken": "Because it reverses direction repeatedly, its shifting magnetic field",
+   "decision": "PENDING"
+  },
+  "P2:03a": {
+   "part": "part-02",
+   "file": "P2_03a_t1.png",
+   "sha256_12": "2956607a7668",
+   "spoken": "In eighteen eighty-five, building on earlier European trials,",
+   "decision": "PENDING"
+  },
+  "P2:03b": {
+   "part": "part-02",
+   "file": "P2_03b_t1.png",
+   "sha256_12": "c6b7fb97ab26",
+   "spoken": "three Budapest engineers unveiled a closed iron core device",
+   "decision": "PENDING"
+  },
+  "P2:04a": {
+   "part": "part-02",
+   "file": "P2_04a_t1.png",
+   "sha256_12": "d7e94413250a",
+   "spoken": "wired in parallel so lamps switched independently.",
+   "decision": "PENDING"
+  },
+  "P2:04b": {
+   "part": "part-02",
+   "file": "P2_04b_t1.png",
+   "sha256_12": "9c057aec146f",
+   "spoken": "They helped popularize its name, the transformer.",
+   "decision": "PENDING"
+  },
+  "P2:05b": {
+   "part": "part-02",
+   "file": "P2_05b_t1.png",
+   "sha256_12": "aa1fc0521673",
+   "spoken": "bought American rights to early European transformers",
+   "decision": "PENDING"
+  },
+  "P2:07a": {
+   "part": "part-02",
+   "file": "P2_07a_t1.png",
+   "sha256_12": "864e26987fa2",
+   "spoken": "On the twentieth of March, eighteen eighty-six, in Great Barrington, Massachusetts,",
+   "decision": "PENDING"
+  },
+  "P2:07b": {
+   "part": "part-02",
+   "file": "P2_07b_t1.png",
+   "sha256_12": "205de12a688b",
+   "spoken": "Stanley flipped the switch inside an old rubber mill.",
+   "decision": "KEEP"
+  },
+  "P2:08c": {
+   "part": "part-02",
+   "file": "P2_08c_t1.png",
+   "sha256_12": "4faf1dd858f2",
+   "spoken": "across thirty series lamps, then back to five hundred volts.",
+   "decision": "PENDING"
+  },
+  "P2:08d": {
+   "part": "part-02",
+   "file": "P2_08d_t2.png",
+   "sha256_12": "8a3d920e4b20",
+   "spoken": "Then, along Main Street, wires fastened to elm trees carried",
+   "decision": "PENDING"
+  },
+  "P2:09a": {
+   "part": "part-02",
+   "file": "P2_09a_t1.png",
+   "sha256_12": "b7c941da3205",
+   "spoken": "The transformer principle worked.",
+   "decision": "PENDING"
+  },
+  "P2:09b": {
+   "part": "part-02",
+   "file": "P2_09b_t2.png",
+   "sha256_12": "9443a1106878",
+   "spoken": "Scaling it into a wider network was the next challenge.",
+   "decision": "KEEP"
+  },
+  "P2:09c": {
+   "part": "part-02",
+   "file": "P2_09c_t1.png",
+   "sha256_12": "08f9370ce8cd",
+   "spoken": "Yet Edison still held one trump card. What couldn't alternating current do yet?",
+   "decision": "PENDING"
+  },
+  "P3:02a": {
+   "part": "part-03",
+   "file": "P3_02a_t1.png",
+   "sha256_12": "e2610a272e85",
+   "spoken": "Cities didn't just want parlor lights. Factories needed motors.",
+   "decision": "PENDING"
+  },
+  "P3:02b": {
+   "part": "part-03",
+   "file": "P3_02b_t1.png",
+   "sha256_12": "d17e27dcb50c",
+   "spoken": "Direct current already ran motors.",
+   "decision": "PENDING"
+  },
+  "P3:02c": {
+   "part": "part-03",
+   "file": "P3_02c_t2.png",
+   "sha256_12": "0b492e50e446",
+   "spoken": "Early alternating current sputtered and stalled.",
+   "decision": "PENDING"
+  },
+  "P3:03b": {
+   "part": "part-03",
+   "file": "P3_03b_t1.png",
+   "sha256_12": "3e1d5ba051b4",
+   "spoken": "reached New York and took a job at the Edison Machine Works.",
+   "decision": "KEEP"
+  },
+  "P3:04a": {
+   "part": "part-03",
+   "file": "P3_04a_t1.png",
+   "sha256_12": "0ad953802755",
+   "spoken": "When Edison declined to back his ideas,",
+   "decision": "KEEP"
+  },
+  "P3:04b": {
+   "part": "part-03",
+   "file": "P3_04b_t1.png",
+   "sha256_12": "a25cea6b3ec2",
+   "spoken": "Tesla soon struck out on his own to build an alternating current motor.",
+   "decision": "KEEP"
+  },
+  "P3:05a": {
+   "part": "part-03",
+   "file": "P3_05a_t1.png",
+   "sha256_12": "c2e272a9ec42",
+   "spoken": "Tesla's mechanism was pure elegance. Instead of one alternating wave,",
+   "decision": "PENDING"
+  },
+  "P3:05c": {
+   "part": "part-03",
+   "file": "P3_05c_t1.png",
+   "sha256_12": "1eb4a3596ef9",
+   "spoken": "like two hands pushing a child's roundabout from opposite sides in steady rhythm.",
+   "decision": "PENDING"
+  },
+  "N3:ROTATINGb": {
+   "part": "part-03",
+   "file": "N3_ROTATINGb_t1.png",
+   "sha256_12": "237c7685c111",
+   "spoken": "field that dragged a metal rotor round automatically. No sliding brushes,",
+   "decision": "PENDING"
+  },
+  "N3:ROTATINGc": {
+   "part": "part-03",
+   "file": "N3_ROTATINGc_t1.png",
+   "sha256_12": "e1bba15d96ee",
+   "spoken": "no sparks, quiet, relentless torque.",
+   "decision": "PENDING"
+  },
+  "P3:06": {
+   "part": "part-03",
+   "file": "P3_06_t1.png",
+   "sha256_12": "c4563bc644f6",
+   "spoken": "On the eighteenth of March, eighteen eighty-eight, Italian physics professor",
+   "decision": "PENDING"
+  },
+  "P3:08": {
+   "part": "part-03",
+   "file": "P3_08_t1.png",
+   "sha256_12": "c6a336f22792",
+   "spoken": "yet never patented his work.",
+   "decision": "PENDING"
+  },
+  "P3:09b": {
+   "part": "part-03",
+   "file": "P3_09b_t1.png",
+   "sha256_12": "9e8ffba3524d",
+   "spoken": "foundational American patents for the polyphase induction motor.",
+   "decision": "PENDING"
+  },
+  "P3:09d": {
+   "part": "part-03",
+   "file": "P3_09d_t1.png",
+   "sha256_12": "7fbe3f653356",
+   "spoken": "licensed Tesla's patents, and took an option on Ferraris's design.",
+   "decision": "KEEP",
+   "note": "Cursive heading on the contract paper is garbled, not readable; fine. Watch it in the clip."
+  },
+  "N3:BOTHa": {
+   "part": "part-03",
+   "file": "N3_BOTHa_t1.png",
+   "sha256_12": "a8d95f57e758",
+   "spoken": "Now alternating current had both transformers and a rugged factory motor.",
+   "decision": "PENDING"
+  },
+  "N3:BOTHb": {
+   "part": "part-03",
+   "file": "N3_BOTHb_t1.png",
+   "sha256_12": "7a8131f71cc5",
+   "spoken": "Surely Edison would switch sides. Case closed?",
+   "decision": "KEEP"
+  },
+  "P4:03a": {
+   "part": "part-04",
+   "file": "P4_03a_t1.png",
+   "sha256_12": "016bab7e6be4",
+   "spoken": "Wrong. Even after one of his own engineers wrote a confidential",
+   "decision": "PENDING"
+  },
+  "P4:03b": {
+   "part": "part-04",
+   "file": "P4_03b_t1.png",
+   "sha256_12": "5ac5c879259b",
+   "spoken": "eighteen eighty-six report advising on alternating current,",
+   "decision": "PENDING"
+  },
+  "P4:02b": {
+   "part": "part-04",
+   "file": "P4_02b_t1.png",
+   "sha256_12": "73e058dc44ba",
+   "spoken": "unwilling to give up the patents and royalties built around his system.",
+   "decision": "PENDING"
+  },
+  "P4:04b": {
+   "part": "part-04",
+   "file": "P4_04b_t1.png",
+   "sha256_12": "441704831df4",
+   "spoken": "and the great blizzard of March eighteen eighty-eight",
+   "decision": "PENDING"
+  },
+  "P4:04d": {
+   "part": "part-04",
+   "file": "P4_04d_t2.png",
+   "sha256_12": "570a0e075562",
+   "spoken": "Edison's camp leaned hard into that fear.",
+   "decision": "PENDING"
+  },
+  "P4:05b": {
+   "part": "part-04",
+   "file": "P4_05b_t1.png",
+   "sha256_12": "5579e73ff11c",
+   "spoken": "arguing alternating current was deadlier than direct current,",
+   "decision": "FIX",
+   "fault": "The lecturer reads as Tesla (centre-parted dark hair, thin moustache), so viewers would think Tesla argued AC was deadlier.",
+   "change": "Replace 'a sharp-faced engineer with a clipped moustache' with 'a sharp-faced engineer with swept-back light brown hair, side whiskers and a clipped moustache' (the look he has in P4:07b); keep the rest of the prompt."
+  },
+  "P4:06a": {
+   "part": "part-04",
+   "file": "P4_06a_t1.png",
+   "sha256_12": "8ee332fe3fc1",
+   "spoken": "receiving workspace and technical backing",
+   "decision": "PENDING"
+  },
+  "P4:07b": {
+   "part": "part-04",
+   "file": "P4_07b_t1.png",
+   "sha256_12": "578aa2b1597d",
+   "spoken": "Brown colluded to obtain secondhand Westinghouse alternating",
+   "decision": "KEEP",
+   "note": "This is the look Brown should keep across rows."
+  },
+  "P4:07c": {
+   "part": "part-04",
+   "file": "P4_07c_t1.png",
+   "sha256_12": "87d661974b75",
+   "spoken": "current generators for its first electric chair.",
+   "decision": "PENDING"
+  },
+  "P4:08a": {
+   "part": "part-04",
+   "file": "P4_08a_t2.png",
+   "sha256_12": "8e49f8b271af",
+   "spoken": "On the sixth of August, eighteen ninety,",
+   "decision": "PENDING"
+  },
+  "P4:08b": {
+   "part": "part-04",
+   "file": "P4_08b_t1.png",
+   "sha256_12": "e3e8d3b88adc",
+   "spoken": "the execution of William Kemmler at Auburn Prison was badly botched,",
+   "decision": "PENDING"
+  },
+  "P4:08c": {
+   "part": "part-04",
+   "file": "P4_08c_t1.png",
+   "sha256_12": "37b9cf17d76a",
+   "spoken": "needing a second jolt and triggering widespread public shock.",
+   "decision": "PENDING"
+  },
+  "P4:09a": {
+   "part": "part-04",
+   "file": "P4_09a_t1.png",
+   "sha256_12": "2159e418bbf3",
+   "spoken": "Meanwhile, financiers read the ledger.",
+   "decision": "PENDING"
+  },
+  "P4:09b": {
+   "part": "part-04",
+   "file": "P4_09b_t1.png",
+   "sha256_12": "2e26694dec46",
+   "spoken": "On the fifteenth of April, eighteen ninety-two,",
+   "decision": "PENDING"
+  },
+  "P4:09c": {
+   "part": "part-04",
+   "file": "P4_09c_t1.png",
+   "sha256_12": "05b3eb7dedab",
+   "spoken": "they merged Edison’s company with rival Thompson-Houston",
+   "decision": "PENDING"
+  },
+  "P4:09d": {
+   "part": "part-04",
+   "file": "P4_09d_t1.png",
+   "sha256_12": "3a329fd01435",
+   "spoken": "to form General Electric, dropping Edison’s name from the door.",
+   "decision": "PENDING"
+  },
+  "N4:FACEOFFa": {
+   "part": "part-04",
+   "file": "N4_FACEOFFa_t1.png",
+   "sha256_12": "45ba97167b45",
+   "spoken": "Now Westinghouse and General Electric faced off for America’s grandest stage.",
+   "decision": "PENDING"
+  },
+  "N4:FACEOFFb": {
+   "part": "part-04",
+   "file": "N4_FACEOFFb_t2.png",
+   "sha256_12": "c70aed5e42d9",
+   "spoken": "Who would light the World’s Fair?",
+   "decision": "PENDING"
+  },
+  "P5:02b": {
+   "part": "part-05",
+   "file": "P5_02b_t1.png",
+   "sha256_12": "472f8dfa0508",
+   "spoken": "General Electric bid five hundred and fifty-four thousand dollars.",
+   "decision": "PENDING"
+  },
+  "P5:02c": {
+   "part": "part-05",
+   "file": "P5_02c_t1.png",
+   "sha256_12": "93664e92af18",
+   "spoken": "George Westinghouse undercut them by more than a quarter",
+   "decision": "KEEP"
+  },
+  "P5:03a": {
+   "part": "part-05",
+   "file": "P5_03a_t1.png",
+   "sha256_12": "b5cb02c0ce72",
+   "spoken": "Then came the twist. General Electric controlled Edison’s bulb patent",
+   "decision": "PENDING"
+  },
+  "P5:03b": {
+   "part": "part-05",
+   "file": "P5_03b_t1.png",
+   "sha256_12": "983d7b33111d",
+   "spoken": "and refused to sell Westinghouse a single lamp.",
+   "decision": "PENDING"
+  },
+  "P5:03c": {
+   "part": "part-05",
+   "file": "P5_03c_t1.png",
+   "sha256_12": "89b7c372d5da",
+   "spoken": "Imagine standing in Westinghouse’s workshop with ninety-three",
+   "decision": "PENDING"
+  },
+  "P5:03d": {
+   "part": "part-05",
+   "file": "P5_03d_t1.png",
+   "sha256_12": "1a4082d872b8",
+   "spoken": "thousand planned lamps to build before opening day.",
+   "decision": "PENDING"
+  },
+  "P5:03e": {
+   "part": "part-05",
+   "file": "P5_03e_t1.png",
+   "sha256_12": "43b3ae2d75f2",
+   "spoken": "Barred from Edison’s sealed globe, Westinghouse’s engineers rushed",
+   "decision": "PENDING"
+  },
+  "P5:03f": {
+   "part": "part-05",
+   "file": "P5_03f_t1.png",
+   "sha256_12": "670970483cb0",
+   "spoken": "out a two-piece stopper lamp plugged like a glass bottle.",
+   "decision": "PENDING"
+  },
+  "P5:04b": {
+   "part": "part-05",
+   "file": "P5_04b_t1.png",
+   "sha256_12": "a46afac965ba",
+   "spoken": "alternating current flooded the white halls with golden light,",
+   "decision": "PENDING"
+  },
+  "P5:05": {
+   "part": "part-05",
+   "file": "P5_05_t1.png",
+   "sha256_12": "dc1a1861837d",
+   "spoken": "while Nikola Tesla demonstrated his polyphase system on the floor.",
+   "decision": "KEEP"
+  },
+  "P5:06a": {
+   "part": "part-05",
+   "file": "P5_06a_t1.png",
+   "sha256_12": "8e6aa69dc76d",
+   "spoken": "Encouraged by European polyphase trials and Westinghouse’s Chicago showcase,",
+   "decision": "PENDING"
+  },
+  "P5:06c": {
+   "part": "part-05",
+   "file": "P5_06c_t1.png",
+   "sha256_12": "058483f4ec6b",
+   "spoken": "for five thousand horsepower polyphase generators.",
+   "decision": "PENDING"
+  },
+  "P5:06d": {
+   "part": "part-05",
+   "file": "P5_06d_t1.png",
+   "sha256_12": "735d6d2d4253",
+   "spoken": "Soon, even General Electric adopted alternating current.",
+   "decision": "PENDING"
+  },
+  "P5:06f": {
+   "part": "part-05",
+   "file": "P5_06f_t1.png",
+   "sha256_12": "f9ad6509ac5b",
+   "spoken": "the Adams Power Plant began delivering local power.",
+   "decision": "PENDING"
+  },
+  "P5:07a": {
+   "part": "part-05",
+   "file": "P5_07a_t2.png",
+   "sha256_12": "6bd739c05400",
+   "spoken": "Then on the fifteenth of November, eighteen ninety-six, Niagara began",
+   "decision": "PENDING"
+  },
+  "P5:07b": {
+   "part": "part-05",
+   "file": "P5_07b_t1.png",
+   "sha256_12": "41e65e91d6f2",
+   "spoken": "long-distance transmission twenty-two miles to Buffalo, New York,",
+   "decision": "PENDING"
+  },
+  "P5:08b": {
+   "part": "part-05",
+   "file": "P5_08b_t2.png",
+   "sha256_12": "8678b8247758",
+   "spoken": "One grid had linked a waterfall to a distant city.",
+   "decision": "PENDING"
+  },
+  "P5:08c": {
+   "part": "part-05",
+   "file": "P5_08c_t1.png",
+   "sha256_12": "d3559caefffc",
+   "spoken": "So did direct current vanish forever?",
+   "decision": "PENDING"
+  },
+  "N6:AC_WAVEa": {
+   "part": "part-06",
+   "file": "N6_AC_WAVEa_t1.png",
+   "sha256_12": "cfc2080d7bcd",
+   "spoken": "Look at the wall socket beside you. Its electricity is",
+   "decision": "PENDING"
+  },
+  "N6:AC_WAVEd": {
+   "part": "part-06",
+   "file": "N6_AC_WAVEd_t1.png",
+   "sha256_12": "adab9ac8dfa6",
+   "spoken": "Fifty or sixty complete cycles every single second,",
+   "decision": "PENDING"
+  },
+  "P6:02a": {
+   "part": "part-06",
+   "file": "P6_02a_t1.png",
+   "sha256_12": "8f7cdde85151",
+   "spoken": "Beyond your town, transformers boost that current to high transmission",
+   "decision": "PENDING"
+  },
+  "P6:02b": {
+   "part": "part-06",
+   "file": "P6_02b_t1.png",
+   "sha256_12": "a97048be256f",
+   "spoken": "voltages to cross whole countries with minimal loss,",
+   "decision": "PENDING"
+  },
+  "P6:02c": {
+   "part": "part-06",
+   "file": "P6_02c_t1.png",
+   "sha256_12": "1fab2f141503",
+   "spoken": "then step it safely down for your walls.",
+   "decision": "PENDING"
+  },
+  "P6:03a": {
+   "part": "part-06",
+   "file": "P6_03a_t1.png",
+   "sha256_12": "50019d7264bd",
+   "spoken": "Yet there is a quiet twist.",
+   "decision": "PENDING"
+  },
+  "P6:03b": {
+   "part": "part-06",
+   "file": "P6_03b_t1.png",
+   "sha256_12": "cbe0bd3b93a8",
+   "spoken": "What would you feel if you touched your phone charger right now?",
+   "decision": "PENDING"
+  },
+  "P6:03c": {
+   "part": "part-06",
+   "file": "P6_03c_t2.png",
+   "sha256_12": "bca5706acb6f",
+   "spoken": "Gentle warmth,",
+   "decision": "PENDING"
+  },
+  "P6:04a": {
+   "part": "part-06",
+   "file": "P6_04a_t1.png",
+   "sha256_12": "5938dd3b746f",
+   "spoken": "And beneath our oceans, Edison’s idea returned.",
+   "decision": "PENDING"
+  },
+  "P6:04b": {
+   "part": "part-06",
+   "file": "P6_04b_t1.png",
+   "sha256_12": "6de0af466c0a",
+   "spoken": "With solid-state converters that never existed in eighteen eighty-two,",
+   "decision": "PENDING"
+  },
+  "P6:04c": {
+   "part": "part-06",
+   "file": "P6_04c_t1.png",
+   "sha256_12": "4f0d12afe495",
+   "spoken": "engineers can now step direct current to high voltages too.",
+   "decision": "PENDING"
+  },
+  "P6:04d": {
+   "part": "part-06",
+   "file": "P6_04d_t2.png",
+   "sha256_12": "c18e7ccfd7a8",
+   "spoken": "Today, ultra-long undersea cables",
+   "decision": "PENDING"
+  },
+  "P6:04e": {
+   "part": "part-06",
+   "file": "P6_04e_t1.png",
+   "sha256_12": "c7f2e99c7ece",
+   "spoken": "run on high-voltage direct current, avoiding the extra losses",
+   "decision": "PENDING"
+  },
+  "P6:04f": {
+   "part": "part-06",
+   "file": "P6_04f_t1.png",
+   "sha256_12": "da67ea4397b3",
+   "spoken": "that alternating current suffers under the sea.",
+   "decision": "PENDING"
+  },
+  "N6:BOTHa": {
+   "part": "part-06",
+   "file": "N6_BOTHa_t1.png",
+   "sha256_12": "df1e18b70657",
+   "spoken": "Alternating current won the war that wired the modern world,",
+   "decision": "PENDING"
+  },
+  "N6:BOTHb": {
+   "part": "part-06",
+   "file": "N6_BOTHb_t1.png",
+   "sha256_12": "622148a8d8a4",
+   "spoken": "and modern physics found room for both.",
+   "decision": "PENDING"
+  },
+  "N6:NEXTb": {
+   "part": "part-06",
+   "file": "N6_NEXTb_t1.png",
+   "sha256_12": "c34fdc24f78a",
+   "spoken": "physicists in the New Mexico desert faced an even sharper calculation,",
+   "decision": "PENDING"
+  },
+  "N6:NEXTc": {
+   "part": "part-06",
+   "file": "N6_NEXTc_t2.png",
+   "sha256_12": "e48e9450256b",
+   "spoken": "checking whether their first atomic test",
+   "decision": "PENDING"
+  },
+  "N6:NEXTd": {
+   "part": "part-06",
+   "file": "N6_NEXTd_t1.png",
+   "sha256_12": "a19a98f4f0b6",
+   "spoken": "could ignite the sky itself.",
+   "decision": "PENDING"
+  }
+ }
+}
