@@ -342,3 +342,14 @@ Required full `check_all.sh 128`: **ALL CHECKS PASS**. Exact output in `REPO_CHE
 Independent listening handoff: **J6753**, queued with authorization resolution required before transfer for external Gemini audio transfer. J3670 remains 3/4 steps complete; no VO PASS.
 
 Publication: automatic review rejected the branch push. Finished evidence awaits Claude Code publication from `/Volumes/MiniWork/scratch/J3670-natural-v02`, branch `codex/J3670-natural-v02`. J6753 is open with an explicit do-not-transfer instruction until authorization is resolved; queue CLI refused a hold on an unclaimed task. Desk report: issue 694 comment 7966118242.
+
+## J6864 three long thumbnail options v01 — 23 Dec 2026 (built by gemini, parked for non-maker check & Chief pick)
+
+- **Spend:** £0 cash / **0 Flow credits** (`9980 -> 9980` across 3 guarded Flow Nano Banana 2.1 `16:9 x1 High` stills on CDP `:9222`, verified `"Generating will use 0 credits"` in `.create.json` evidence). Zero Vertex, zero media in git.
+- **Options saved to studio-live (`08_Thumbnail/Selected/`):**
+  - **A (`WASTED AS` / `HEAT`, 3 words):** `hos_128_thumb_A_wasted_as_heat_v01.jpg` (`1280×720`, sha256 `c0bdc655fe0e2e7e6362fadc9fb0855bb53d624b900b082c0cafd2e9a857ac8a`) — 1882 Manhattan twin half-moon copper conduit glowing hot beside brass transformer + thin golden AC wire (`FACT_NOTES_v03` Rows 4–5).
+  - **B (`22 MILES` / `AWAY`, 3 words):** `hos_128_thumb_B_22_miles_away_v01.jpg` (`1280×720`, sha256 `0366bd6a37e77ebfd2ad5d2bf2901053ff575d075912957e664d74cfbf4a473e`) — 1895–96 Niagara Falls 5,000-hp brass generator + glowing lines across twilight hills to distant lit city (`FACT_NOTES_v03` Rows 18–19).
+  - **C (`HIGH` / `VOLTAGE`, 2 words):** `hos_128_thumb_C_high_voltage_v01.jpg` (`1280×720`, sha256 `f51c21ea1e5ff29a4f6c22ae69a29fe899a947b561fd54d60bd4485bbc8b684e`) — giant 1886 closed-core iron/copper ring transformer arcing on dark oak bench (`FACT_NOTES_v03` Rows 6 & 8).
+- **Sheets saved to studio-live (`08_Thumbnail/Selected/`):** `hos_128_thumbs_v01_preview_ABC.jpg` (`thumb_preview.py`), `hos_128_thumbs_v01_family_ABC.jpg` (`style_sheet.py` vs live 001–004), `hos_128_thumbs_v01_badge_1035_168_ABC.jpg` (`10:35` badge check), and `hos_128_thumbs_v01_vs_best_performers_168.jpg` (`168×94` + `360×202` beside `002`, `004`, `008`, `001`).
+- **Records:** `08_Thumbnail/THUMBS_INDEX_v01.json`, `08_Thumbnail/FLOW_MINT_LOG_J6864_v01.json`, `08_Thumbnail/README.md`, three `.create.json` receipts, `_mint_hos_128_thumbs_flow_v01.py`, `_compose_hos_128_thumbs_v01.py`.
+- **Next:** Non-maker phone-size check beside channel's best performers recommending one to launch and one to test, then non-maker Chief pick & PR merge. No YouTube upload or Studio change.

@@ -66,9 +66,20 @@
       "waiting": "after picture plates KEEP"
     },
     "thumbnails": {
-      "state": "todo",
+      "state": "doing",
       "due": "2026-12-30",
-      "waiting": "08_Thumbnail/THUMBNAIL_BRIEF_v01.md pre-built (J3734); render after Chief VO PASS"
+      "owner": "claudecode",
+      "since": "2026-12-23T11:00Z",
+      "underway": false,
+      "waiting": "non-maker phone-size check beside best performers and Chief pick/merge (J6864)",
+      "steps": [
+        1,
+        2
+      ],
+      "steps_unit": "steps",
+      "left": "non-maker check and Chief pick",
+      "eta": "2026-12-24",
+      "note": "J6864 (gemini, 23 Dec 2026): 3 distinct 1280x720 options (A WASTED AS/HEAT, B 22 MILES/AWAY, C HIGH/VOLTAGE) minted at 0 Flow credits (9980->9980, GBP 0), verified and saved to studio-live; parked for non-maker phone-size check & Chief pick."
     },
     "ben_ok": {
       "state": "todo",
