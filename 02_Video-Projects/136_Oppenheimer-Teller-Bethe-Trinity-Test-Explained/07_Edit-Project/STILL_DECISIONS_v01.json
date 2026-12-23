@@ -1,0 +1,985 @@
+{
+ "film": "136",
+ "made_by": "Chief (claude), 23 December 2026: both non-maker checks put together, no still re-judged",
+ "keep": 92,
+ "fix": [
+  "P2:28b2",
+  "P1:02a",
+  "P1:06b2",
+  "P2:26a2",
+  "P5:70c"
+ ],
+ "clips_may_start_on": "every KEEP row; the FIX rows wait for a KEEP on their second take",
+ "rows": [
+  {
+   "row_id": "P1:01a",
+   "file": "P1_01a_t1.png",
+   "sha256": "f2ae6de6bc64f0fb46f9e0678debdb3054e8874c206af0b4713f791544a2e288",
+   "maker": "claudecode",
+   "reviewer": "gemini",
+   "decision": "KEEP",
+   "fix": null,
+   "from": "STILL_DECISIONS_parts01_05_81rows_v01.json"
+  },
+  {
+   "row_id": "P1:02a",
+   "file": "P1_02a_t1.png",
+   "sha256": "f2a6d934b75c8c051812174fe460cbaa34df738b8dc4dbd6bd102408a74556cb",
+   "maker": "claudecode",
+   "reviewer": "gemini",
+   "decision": "FIX",
+   "fix": "Readable English text ('Equation =') and garbled pseudo-math appear on the hero green chalkboard, plus a wall clock hangs directly above the board. Exact fix: remint the chalkboard with clean non-readable geometric chalk curves and concentric arcs only (zero English words or pseudo-math text) and remove the wall clock above the board.",
+   "from": "STILL_DECISIONS_parts01_05_81rows_v01.json"
+  },
+  {
+   "row_id": "P1:04a",
+   "file": "P1_04a_t1.png",
+   "sha256": "5af7004276365324e70356aca2eeeb4165c06bdf5222c1a03cdf66d6f09b6aec",
+   "maker": "claudecode",
+   "reviewer": "gemini",
+   "decision": "KEEP",
+   "fix": null,
+   "from": "STILL_DECISIONS_parts01_05_81rows_v01.json"
+  },
+  {
+   "row_id": "P1:04b",
+   "file": "P1_04b_t1.png",
+   "sha256": "4c85b271ae820663662e1a0c7b58e8be5640c05d1a32fc94a35f5e3581d374d0",
+   "maker": "claudecode",
+   "reviewer": "gemini",
+   "decision": "KEEP",
+   "fix": null,
+   "from": "STILL_DECISIONS_parts01_05_81rows_v01.json"
+  },
+  {
+   "row_id": "P1:05a",
+   "file": "P1_05a_t1.png",
+   "sha256": "cc47531f89a9c9761a995032713c8bca0b9c010a3017af90bb2401259217f362",
+   "maker": "gemini",
+   "reviewer": "claudecode",
+   "decision": "KEEP",
+   "fix": null,
+   "from": "STILL_DECISIONS_make_first_16rows_v01.json"
+  },
+  {
+   "row_id": "P1:06a",
+   "file": "P1_06a_t1.png",
+   "sha256": "85df097191bdbf09971080d3513f50c72291997c8f8dd89968c5ef11928c3513",
+   "maker": "claudecode",
+   "reviewer": "gemini",
+   "decision": "KEEP",
+   "fix": null,
+   "from": "STILL_DECISIONS_parts01_05_81rows_v01.json"
+  },
+  {
+   "row_id": "P1:06b",
+   "file": "P1_06b_t1.png",
+   "sha256": "3738be5b0c3293fcb6bd4a225f784be44a8f2db7afbaf95eaaf2b6e1bba95e5a",
+   "maker": "gemini",
+   "reviewer": "claudecode",
+   "decision": "KEEP",
+   "fix": null,
+   "from": "STILL_DECISIONS_make_first_16rows_v01.json"
+  },
+  {
+   "row_id": "P1:06b2",
+   "file": "P1_06b2_t1.png",
+   "sha256": "29142b0db66e586a8510dd305543e8327b7cf706be899382d67935b57c1f34ac",
+   "maker": "claudecode",
+   "reviewer": "gemini",
+   "decision": "FIX",
+   "fix": "Close-up tabletop slate is filled across its right half with large, prominent garbled cursive pseudo-equations ('-2euph hqbl', '2Lgorbr'). Exact fix: remint the tabletop slate with clean geometric chalk arcs, concentric circles, and simple axes only (zero letters, words, or pseudo-text).",
+   "from": "STILL_DECISIONS_parts01_05_81rows_v01.json"
+  },
+  {
+   "row_id": "P1:07a",
+   "file": "P1_07a_t1.png",
+   "sha256": "7ffcd3327c46ae57624f09eddb11ab7ccb23b972948b49cdb325122abe8eb719",
+   "maker": "gemini",
+   "reviewer": "claudecode",
+   "decision": "KEEP",
+   "fix": null,
+   "from": "STILL_DECISIONS_make_first_16rows_v01.json"
+  },
+  {
+   "row_id": "P1:08a",
+   "file": "P1_08a_t1.png",
+   "sha256": "f339803afb74047f56e4f209d15ac5d479a580dc5f780baf62e6ea615ac727c6",
+   "maker": "claudecode",
+   "reviewer": "gemini",
+   "decision": "KEEP",
+   "fix": null,
+   "from": "STILL_DECISIONS_parts01_05_81rows_v01.json"
+  },
+  {
+   "row_id": "P1:10a",
+   "file": "P1_10a_t1.png",
+   "sha256": "a1df8a15f851f715af8b648c7f6a16869772a43f185768bd6b1894e0c512fe9e",
+   "maker": "claudecode",
+   "reviewer": "gemini",
+   "decision": "KEEP",
+   "fix": null,
+   "from": "STILL_DECISIONS_parts01_05_81rows_v01.json"
+  },
+  {
+   "row_id": "P1:11b2",
+   "file": "P1_11b2_t1.png",
+   "sha256": "db3a5d7ab486e4a427e8dc06205391a446042918098d3b14438d7d3fb3020cd8",
+   "maker": "claudecode",
+   "reviewer": "gemini",
+   "decision": "KEEP",
+   "fix": null,
+   "from": "STILL_DECISIONS_parts01_05_81rows_v01.json"
+  },
+  {
+   "row_id": "P1:12a",
+   "file": "P1_12a_t1.png",
+   "sha256": "b69efad16d0ba5dbc1d30c11cf4162482ec823407dbba8260354d3d8c724d458",
+   "maker": "claudecode",
+   "reviewer": "gemini",
+   "decision": "KEEP",
+   "fix": null,
+   "from": "STILL_DECISIONS_parts01_05_81rows_v01.json"
+  },
+  {
+   "row_id": "P1:12b",
+   "file": "P1_12b_t1.png",
+   "sha256": "b541d584b5de0802fdaac4e64249a255e40eaec83492134f6ce6ee91ea081006",
+   "maker": "claudecode",
+   "reviewer": "gemini",
+   "decision": "KEEP",
+   "fix": null,
+   "from": "STILL_DECISIONS_parts01_05_81rows_v01.json"
+  },
+  {
+   "row_id": "P1:13a",
+   "file": "P1_13a_t1.png",
+   "sha256": "dcae14844a8d518da96fa1ff47ff0954bc0c8788a2d943b46a2e9d238d5abce4",
+   "maker": "gemini",
+   "reviewer": "claudecode",
+   "decision": "KEEP",
+   "fix": null,
+   "from": "STILL_DECISIONS_make_first_16rows_v01.json"
+  },
+  {
+   "row_id": "P1:13b",
+   "file": "P1_13b_t1.png",
+   "sha256": "b4ea7edc93f246c68a753afb2c0c080467b99f4cc7821ec7441f7d97da320967",
+   "maker": "claudecode",
+   "reviewer": "gemini",
+   "decision": "KEEP",
+   "fix": null,
+   "from": "STILL_DECISIONS_parts01_05_81rows_v01.json"
+  },
+  {
+   "row_id": "P1:14a",
+   "file": "P1_14a_t1.png",
+   "sha256": "8f49d41a87cb0681f6944f36f77d72ea41a6a4d7b92d7730aafb3640d21b03a6",
+   "maker": "claudecode",
+   "reviewer": "gemini",
+   "decision": "KEEP",
+   "fix": null,
+   "from": "STILL_DECISIONS_parts01_05_81rows_v01.json"
+  },
+  {
+   "row_id": "P2:15a",
+   "file": "P2_15a_t1.png",
+   "sha256": "9efa006afc6908946ab8557f8946524a870eb89ab6f07bbd376d772552e94483",
+   "maker": "gemini",
+   "reviewer": "claudecode",
+   "decision": "KEEP",
+   "fix": null,
+   "from": "STILL_DECISIONS_make_first_16rows_v01.json"
+  },
+  {
+   "row_id": "P2:17a",
+   "file": "P2_17a_t1.png",
+   "sha256": "1ea898ec37ca46bd6973b6e41ea72ccd1f27f7fdc47aff5e9be8515513e37726",
+   "maker": "gemini",
+   "reviewer": "claudecode",
+   "decision": "KEEP",
+   "fix": null,
+   "from": "STILL_DECISIONS_make_first_16rows_v01.json"
+  },
+  {
+   "row_id": "P2:19a",
+   "file": "P2_19a_t1.png",
+   "sha256": "2064d4662f70c079e18be56263ee142ebd00da352d3c140a3e8962a5af8dedd6",
+   "maker": "claudecode",
+   "reviewer": "gemini",
+   "decision": "KEEP",
+   "fix": null,
+   "from": "STILL_DECISIONS_parts01_05_81rows_v01.json"
+  },
+  {
+   "row_id": "P2:20b2",
+   "file": "P2_20b2_t1.png",
+   "sha256": "1c7c000274a1580d79f639ee81d93545f858a68e71972c6a1c4c0afb242d83d1",
+   "maker": "claudecode",
+   "reviewer": "gemini",
+   "decision": "KEEP",
+   "fix": null,
+   "from": "STILL_DECISIONS_parts01_05_81rows_v01.json"
+  },
+  {
+   "row_id": "P2:22b",
+   "file": "P2_22b_t1.png",
+   "sha256": "3ccd91bebcb6c7a78b3ae20dacbbad9657b9e6fa78fe47c8ea6fb659a5e782f1",
+   "maker": "claudecode",
+   "reviewer": "gemini",
+   "decision": "KEEP",
+   "fix": null,
+   "from": "STILL_DECISIONS_parts01_05_81rows_v01.json"
+  },
+  {
+   "row_id": "P2:23a",
+   "file": "P2_23a_t1.png",
+   "sha256": "1b257be0b66daf9491a2b8e86b82fd4fc45cd973a08ed1e49b5c61ea262b0568",
+   "maker": "claudecode",
+   "reviewer": "gemini",
+   "decision": "KEEP",
+   "fix": null,
+   "from": "STILL_DECISIONS_parts01_05_81rows_v01.json"
+  },
+  {
+   "row_id": "P2:24a2",
+   "file": "P2_24a2_t1.png",
+   "sha256": "570647a3cc81b8cad08912ce2636a17a7f8c9fe97ed54dc2ba20d95c0127875c",
+   "maker": "claudecode",
+   "reviewer": "gemini",
+   "decision": "KEEP",
+   "fix": null,
+   "from": "STILL_DECISIONS_parts01_05_81rows_v01.json"
+  },
+  {
+   "row_id": "P2:25a",
+   "file": "P2_25a_t1.png",
+   "sha256": "bbdca348b237078d444b887d3685a3386f9c53952d3970bd41c8b801d9cb5677",
+   "maker": "claudecode",
+   "reviewer": "gemini",
+   "decision": "KEEP",
+   "fix": null,
+   "from": "STILL_DECISIONS_parts01_05_81rows_v01.json"
+  },
+  {
+   "row_id": "P2:25b",
+   "file": "P2_25b_t1.png",
+   "sha256": "ace385be30274dd43726ecd05569915cce5055b3249bff06b2e3e809fd10a32e",
+   "maker": "claudecode",
+   "reviewer": "gemini",
+   "decision": "KEEP",
+   "fix": null,
+   "from": "STILL_DECISIONS_parts01_05_81rows_v01.json"
+  },
+  {
+   "row_id": "P2:26a",
+   "file": "P2_26a_t1.png",
+   "sha256": "c7dc529ed6fcb003e5d92aafd2e522240f5633fd7439b8105e7147d2ee4a3fc0",
+   "maker": "claudecode",
+   "reviewer": "gemini",
+   "decision": "KEEP",
+   "fix": null,
+   "from": "STILL_DECISIONS_parts01_05_81rows_v01.json"
+  },
+  {
+   "row_id": "P2:26a2",
+   "file": "P2_26a2_t1.png",
+   "sha256": "2c5bd57cf9caa9a3141a52aaea35f01cd54be4645cfa10034253d7acd0ae9165",
+   "maker": "claudecode",
+   "reviewer": "gemini",
+   "decision": "FIX",
+   "fix": "Hero newspaper on the kitchen table prints readable masthead text ('Sunday News') and garbled repeated subhead text ('Sunday news ... magazine magazine'). Exact fix: remint with the folded newspaper magazine closed showing only soft-focus vintage pictorial cover art (or folded face-down) beside the coffee mug, with zero readable masthead words or subhead print anywhere.",
+   "from": "STILL_DECISIONS_parts01_05_81rows_v01.json"
+  },
+  {
+   "row_id": "P2:27a",
+   "file": "P2_27a_t1.png",
+   "sha256": "401a6095a9972eaf7e8d60310de0900cd1bc5e74dd37ebdb40eccca0114a9159",
+   "maker": "claudecode",
+   "reviewer": "gemini",
+   "decision": "KEEP",
+   "fix": null,
+   "from": "STILL_DECISIONS_parts01_05_81rows_v01.json"
+  },
+  {
+   "row_id": "P2:27b",
+   "file": "P2_27b_t1.png",
+   "sha256": "d2485bc09f10694b62f000078cf0dd28817181d04d89130c970e27281cbd95bb",
+   "maker": "claudecode",
+   "reviewer": "gemini",
+   "decision": "KEEP",
+   "fix": null,
+   "from": "STILL_DECISIONS_parts01_05_81rows_v01.json"
+  },
+  {
+   "row_id": "P2:28a",
+   "file": "P2_28a_t1.png",
+   "sha256": "fe6cef1e2f2c9c08f69634b0c6d6640910625d070228a86f6fd78103f3cbad52",
+   "maker": "claudecode",
+   "reviewer": "gemini",
+   "decision": "KEEP",
+   "fix": null,
+   "from": "STILL_DECISIONS_parts01_05_81rows_v01.json"
+  },
+  {
+   "row_id": "P2:28b2",
+   "file": "P2_28b2_t1.png",
+   "sha256": "8461d09257c085abe657325fde6b44fab8505c4ae0689287128f841cf7026b14",
+   "maker": "gemini",
+   "reviewer": "claudecode",
+   "decision": "FIX",
+   "fix": "Turn the Explorer three-quarters to his right so he faces left through the doorway with his eyes on the rising chalk curve (keep the hallway, doorway, slate, light and pose otherwise unchanged).",
+   "from": "STILL_DECISIONS_make_first_16rows_v01.json"
+  },
+  {
+   "row_id": "P2:29a",
+   "file": "P2_29a_t1.png",
+   "sha256": "ccfb04ee2fa85655809a2207e8ad7f367d9cb487d33ad07347315047337d6185",
+   "maker": "claudecode",
+   "reviewer": "gemini",
+   "decision": "KEEP",
+   "fix": null,
+   "from": "STILL_DECISIONS_parts01_05_81rows_v01.json"
+  },
+  {
+   "row_id": "P2:29b2",
+   "file": "P2_29b2_t1.png",
+   "sha256": "656a6bbb71086622369d181dfe7199555eb34ffc81f869a66003a329b7cc5037",
+   "maker": "claudecode",
+   "reviewer": "gemini",
+   "decision": "KEEP",
+   "fix": null,
+   "from": "STILL_DECISIONS_parts01_05_81rows_v01.json"
+  },
+  {
+   "row_id": "P2:31a",
+   "file": "P2_31a_t1.png",
+   "sha256": "6aa24f9e13d81ebd2de18296c6e679b576ace60145e862ce9230c0f5a5d96426",
+   "maker": "claudecode",
+   "reviewer": "gemini",
+   "decision": "KEEP",
+   "fix": null,
+   "from": "STILL_DECISIONS_parts01_05_81rows_v01.json"
+  },
+  {
+   "row_id": "P2:32a",
+   "file": "P2_32a_t1.png",
+   "sha256": "19409f6a063c36d6df2f075d14431de9767110d2266c68e3aadc484f53a1bce8",
+   "maker": "claudecode",
+   "reviewer": "gemini",
+   "decision": "KEEP",
+   "fix": null,
+   "from": "STILL_DECISIONS_parts01_05_81rows_v01.json"
+  },
+  {
+   "row_id": "P2:33a",
+   "file": "P2_33a_t1.png",
+   "sha256": "15c63906670f7fe5b531b8fc37f1d7a08b212e0fa0706951de73648b7aa02f56",
+   "maker": "claudecode",
+   "reviewer": "gemini",
+   "decision": "KEEP",
+   "fix": null,
+   "from": "STILL_DECISIONS_parts01_05_81rows_v01.json"
+  },
+  {
+   "row_id": "P2:34a",
+   "file": "P2_34a_t1.png",
+   "sha256": "2817e86c6e83ab11509a05e497e08f6243938b86f262376c34b88b1ccae93a4e",
+   "maker": "claudecode",
+   "reviewer": "gemini",
+   "decision": "KEEP",
+   "fix": null,
+   "from": "STILL_DECISIONS_parts01_05_81rows_v01.json"
+  },
+  {
+   "row_id": "P2:34b",
+   "file": "P2_34b_t1.png",
+   "sha256": "5962da05e0d23f1a24659303f812d4d7fc97c5306b670c06bf4b7e1dcd2577d9",
+   "maker": "claudecode",
+   "reviewer": "gemini",
+   "decision": "KEEP",
+   "fix": null,
+   "from": "STILL_DECISIONS_parts01_05_81rows_v01.json"
+  },
+  {
+   "row_id": "P2:34b2",
+   "file": "P2_34b2_t1.png",
+   "sha256": "6b34d044b9fd3252b3b25f790f9044a53bea0fb4bb0568e46d66703aab17da2f",
+   "maker": "claudecode",
+   "reviewer": "gemini",
+   "decision": "KEEP",
+   "fix": null,
+   "from": "STILL_DECISIONS_parts01_05_81rows_v01.json"
+  },
+  {
+   "row_id": "P3:35b",
+   "file": "P3_35b_t1.png",
+   "sha256": "df0e7cfff1e33e3da10877cc839010d30d05d86a8357669951fec76d034e7c29",
+   "maker": "gemini",
+   "reviewer": "claudecode",
+   "decision": "KEEP",
+   "fix": null,
+   "from": "STILL_DECISIONS_make_first_16rows_v01.json"
+  },
+  {
+   "row_id": "P3:37a",
+   "file": "P3_37a_t1.png",
+   "sha256": "6b11fd649165cd401b8d2b1b73d1b1c1b6b6ec7a45989c54985567687f2b464d",
+   "maker": "claudecode",
+   "reviewer": "gemini",
+   "decision": "KEEP",
+   "fix": null,
+   "from": "STILL_DECISIONS_parts01_05_81rows_v01.json"
+  },
+  {
+   "row_id": "P3:37b",
+   "file": "P3_37b_t1.png",
+   "sha256": "2f9f0f9eff3dd56b37577e54cc70a49f395dc67bb2a9cabc281fa5b8f2529714",
+   "maker": "gemini",
+   "reviewer": "claudecode",
+   "decision": "KEEP",
+   "fix": null,
+   "from": "STILL_DECISIONS_make_first_16rows_v01.json"
+  },
+  {
+   "row_id": "P3:37b2",
+   "file": "P3_37b2_t1.png",
+   "sha256": "03b849238a5838d9d7efaceae176ce224ce4774f332844d467c586429d199a56",
+   "maker": "claudecode",
+   "reviewer": "gemini",
+   "decision": "KEEP",
+   "fix": null,
+   "from": "STILL_DECISIONS_parts01_05_81rows_v01.json"
+  },
+  {
+   "row_id": "P3:38a",
+   "file": "P3_38a_t1.png",
+   "sha256": "c0029ef31a98f03b3f1d71fc4594d998a600f5b0d83c0a97a6bf0bf4136dff4d",
+   "maker": "claudecode",
+   "reviewer": "gemini",
+   "decision": "KEEP",
+   "fix": null,
+   "from": "STILL_DECISIONS_parts01_05_81rows_v01.json"
+  },
+  {
+   "row_id": "P3:40a",
+   "file": "P3_40a_t1.png",
+   "sha256": "b2b9fab9d71cd75aeae8ff585b8458d7c7847cb3795989d80e1b7451b8eb7ce3",
+   "maker": "claudecode",
+   "reviewer": "gemini",
+   "decision": "KEEP",
+   "fix": null,
+   "from": "STILL_DECISIONS_parts01_05_81rows_v01.json"
+  },
+  {
+   "row_id": "P3:41a",
+   "file": "P3_41a_t1.png",
+   "sha256": "f885209bd84e5c27404a8630b669ae7e4043afc3bcdad0dcd8fc948c86d20230",
+   "maker": "claudecode",
+   "reviewer": "gemini",
+   "decision": "KEEP",
+   "fix": null,
+   "from": "STILL_DECISIONS_parts01_05_81rows_v01.json"
+  },
+  {
+   "row_id": "P3:42a",
+   "file": "P3_42a_t1.png",
+   "sha256": "842e224621a39e8c2410c40fc7c318ec637bfb8e89da20e256eecea8f2b1a0c5",
+   "maker": "claudecode",
+   "reviewer": "gemini",
+   "decision": "KEEP",
+   "fix": null,
+   "from": "STILL_DECISIONS_parts01_05_81rows_v01.json"
+  },
+  {
+   "row_id": "P3:44a",
+   "file": "P3_44a_t1.png",
+   "sha256": "2f767c94236d96ad7b287e2b2f9174157ad02ebce9a54ef67623862a2c55a3bb",
+   "maker": "claudecode",
+   "reviewer": "gemini",
+   "decision": "KEEP",
+   "fix": null,
+   "from": "STILL_DECISIONS_parts01_05_81rows_v01.json"
+  },
+  {
+   "row_id": "P3:45a",
+   "file": "P3_45a_t1.png",
+   "sha256": "348e90a40695bc114ebacee987ddf8804f1d6c27d410927717abd3e3c77580eb",
+   "maker": "claudecode",
+   "reviewer": "gemini",
+   "decision": "KEEP",
+   "fix": null,
+   "from": "STILL_DECISIONS_parts01_05_81rows_v01.json"
+  },
+  {
+   "row_id": "P3:46a",
+   "file": "P3_46a_t1.png",
+   "sha256": "d48fc10eb2d2111b93caa466fd4318bd0d6eb66cded57186cc45f042769b9599",
+   "maker": "claudecode",
+   "reviewer": "gemini",
+   "decision": "KEEP",
+   "fix": null,
+   "from": "STILL_DECISIONS_parts01_05_81rows_v01.json"
+  },
+  {
+   "row_id": "P3:47a",
+   "file": "P3_47a_t1.png",
+   "sha256": "8f95822fb7c9440aaaa7136e86e44750fe16fb64453207fc7f90a635e13e6231",
+   "maker": "claudecode",
+   "reviewer": "gemini",
+   "decision": "KEEP",
+   "fix": null,
+   "from": "STILL_DECISIONS_parts01_05_81rows_v01.json"
+  },
+  {
+   "row_id": "P3:48a",
+   "file": "P3_48a_t1.png",
+   "sha256": "7b327abfbcbd840b342231d423ac400e350311cd8f2d50a010ae2de11015fc16",
+   "maker": "claudecode",
+   "reviewer": "gemini",
+   "decision": "KEEP",
+   "fix": null,
+   "from": "STILL_DECISIONS_parts01_05_81rows_v01.json"
+  },
+  {
+   "row_id": "P3:48c2",
+   "file": "P3_48c2_t1.png",
+   "sha256": "4b5cd85e4fae2bdcd2a417c1d568857839910a93cd67185b59bd37182287106f",
+   "maker": "claudecode",
+   "reviewer": "gemini",
+   "decision": "KEEP",
+   "fix": null,
+   "from": "STILL_DECISIONS_parts01_05_81rows_v01.json"
+  },
+  {
+   "row_id": "P3:49a",
+   "file": "P3_49a_t1.png",
+   "sha256": "c61a7d35be68153f4274c3350583fffae41e5ae24a796dd9d9ecd42c10d09993",
+   "maker": "claudecode",
+   "reviewer": "gemini",
+   "decision": "KEEP",
+   "fix": null,
+   "from": "STILL_DECISIONS_parts01_05_81rows_v01.json"
+  },
+  {
+   "row_id": "P3:49b",
+   "file": "P3_49b_t1.png",
+   "sha256": "b3c50fef531f6e58bb560da59dbef98d2427875d6ddd5fb7ec43b0043f861a24",
+   "maker": "claudecode",
+   "reviewer": "gemini",
+   "decision": "KEEP",
+   "fix": null,
+   "from": "STILL_DECISIONS_parts01_05_81rows_v01.json"
+  },
+  {
+   "row_id": "P3:50a",
+   "file": "P3_50a_t1.png",
+   "sha256": "9942765ea8df8026ea8bf492f9341ab1da323b8574e09165806db8b0c796c5ae",
+   "maker": "gemini",
+   "reviewer": "claudecode",
+   "decision": "KEEP",
+   "fix": null,
+   "from": "STILL_DECISIONS_make_first_16rows_v01.json"
+  },
+  {
+   "row_id": "P3:50b",
+   "file": "P3_50b_t1.png",
+   "sha256": "5e35219ba1cafab8641c528f20bbf94711f22764e7bd75b30eea3c8b176a06b4",
+   "maker": "claudecode",
+   "reviewer": "gemini",
+   "decision": "KEEP",
+   "fix": null,
+   "from": "STILL_DECISIONS_parts01_05_81rows_v01.json"
+  },
+  {
+   "row_id": "P3:51a",
+   "file": "P3_51a_t1.png",
+   "sha256": "8bd20f3c4502d3b02ce547c4b2ec185c58435f7d28be7b83368beea3f9e61993",
+   "maker": "claudecode",
+   "reviewer": "gemini",
+   "decision": "KEEP",
+   "fix": null,
+   "from": "STILL_DECISIONS_parts01_05_81rows_v01.json"
+  },
+  {
+   "row_id": "P4:52b",
+   "file": "P4_52b_t1.png",
+   "sha256": "a5d383535da304dbbb657761d1e94312c5b61a8a6460ee8a778ec1d2cb760d69",
+   "maker": "claudecode",
+   "reviewer": "gemini",
+   "decision": "KEEP",
+   "fix": null,
+   "from": "STILL_DECISIONS_parts01_05_81rows_v01.json"
+  },
+  {
+   "row_id": "P4:52b2",
+   "file": "P4_52b2_t1.png",
+   "sha256": "46cec4171dde2912036db6fb83e9643b3f44f08e38e6b9aa521029c46321e990",
+   "maker": "claudecode",
+   "reviewer": "gemini",
+   "decision": "KEEP",
+   "fix": null,
+   "from": "STILL_DECISIONS_parts01_05_81rows_v01.json"
+  },
+  {
+   "row_id": "P4:53a",
+   "file": "P4_53a_t1.png",
+   "sha256": "77d255c589c5feca8eb35464d204b89156fc249fe960d856a6703eb53b153248",
+   "maker": "claudecode",
+   "reviewer": "gemini",
+   "decision": "KEEP",
+   "fix": null,
+   "from": "STILL_DECISIONS_parts01_05_81rows_v01.json"
+  },
+  {
+   "row_id": "P4:53b",
+   "file": "P4_53b_t1.png",
+   "sha256": "d2411c779c9be7b7579a753d55c8928537788f7c87bfcfda21464f6cb3b36412",
+   "maker": "gemini",
+   "reviewer": "claudecode",
+   "decision": "KEEP",
+   "fix": null,
+   "from": "STILL_DECISIONS_make_first_16rows_v01.json"
+  },
+  {
+   "row_id": "P4:53b2",
+   "file": "P4_53b2_t1.png",
+   "sha256": "033e4c8a32059ade182ed52351b2d17265be8b2f7ef867641732c729c949ddea",
+   "maker": "claudecode",
+   "reviewer": "gemini",
+   "decision": "KEEP",
+   "fix": null,
+   "from": "STILL_DECISIONS_parts01_05_81rows_v01.json"
+  },
+  {
+   "row_id": "P4:54b",
+   "file": "P4_54b_t1.png",
+   "sha256": "d7ccea6ce3f3f38ae403057db8c9ab0c1c9cf1597991273b72a60bafab2829f1",
+   "maker": "gemini",
+   "reviewer": "claudecode",
+   "decision": "KEEP",
+   "fix": null,
+   "from": "STILL_DECISIONS_make_first_16rows_v01.json"
+  },
+  {
+   "row_id": "P4:54c",
+   "file": "P4_54c_t1.png",
+   "sha256": "f231482aabbc81beab31dc8c040e4260e6acae9d0650b7994686a74314b43c9a",
+   "maker": "claudecode",
+   "reviewer": "gemini",
+   "decision": "KEEP",
+   "fix": null,
+   "from": "STILL_DECISIONS_parts01_05_81rows_v01.json"
+  },
+  {
+   "row_id": "P4:54c2",
+   "file": "P4_54c2_t1.png",
+   "sha256": "0aa30d95054ee84661629edeac28acab967109eb7e4618745a95c012327dea3b",
+   "maker": "claudecode",
+   "reviewer": "gemini",
+   "decision": "KEEP",
+   "fix": null,
+   "from": "STILL_DECISIONS_parts01_05_81rows_v01.json"
+  },
+  {
+   "row_id": "P4:55a",
+   "file": "P4_55a_t1.png",
+   "sha256": "28874ada6ebc9c6708f7ce8e24457b30dd1a930674afecb529baec667d7d296d",
+   "maker": "gemini",
+   "reviewer": "claudecode",
+   "decision": "KEEP",
+   "fix": null,
+   "from": "STILL_DECISIONS_make_first_16rows_v01.json"
+  },
+  {
+   "row_id": "P4:55b",
+   "file": "P4_55b_t1.png",
+   "sha256": "06862ceea3f2c424937315fe5d162d3f3d9233600926116d05cd83728b18f6d5",
+   "maker": "claudecode",
+   "reviewer": "gemini",
+   "decision": "KEEP",
+   "fix": null,
+   "from": "STILL_DECISIONS_parts01_05_81rows_v01.json"
+  },
+  {
+   "row_id": "P4:56a",
+   "file": "P4_56a_t1.png",
+   "sha256": "03cef9a8be6cf5d3f1f5d14fe68ed6f8640c83ba988ca73dcf4526dd5c53d7e7",
+   "maker": "claudecode",
+   "reviewer": "gemini",
+   "decision": "KEEP",
+   "fix": null,
+   "from": "STILL_DECISIONS_parts01_05_81rows_v01.json"
+  },
+  {
+   "row_id": "P4:56b",
+   "file": "P4_56b_t1.png",
+   "sha256": "44bedf139b1c8aede8220b75d4eb6c81964e5505ab944296e1c2228affecf8b4",
+   "maker": "claudecode",
+   "reviewer": "gemini",
+   "decision": "KEEP",
+   "fix": null,
+   "from": "STILL_DECISIONS_parts01_05_81rows_v01.json"
+  },
+  {
+   "row_id": "P4:57a",
+   "file": "P4_57a_t1.png",
+   "sha256": "d91a21a45dcaf41c3d364396d0c1b2c776e5ec90b345fdad8b6c1ed8e304c91d",
+   "maker": "claudecode",
+   "reviewer": "gemini",
+   "decision": "KEEP",
+   "fix": null,
+   "from": "STILL_DECISIONS_parts01_05_81rows_v01.json"
+  },
+  {
+   "row_id": "P4:57b2",
+   "file": "P4_57b2_t1.png",
+   "sha256": "2cd54ae36576c761859260e79f7859d372ec1ea3274e09112be2bd3819a36a5d",
+   "maker": "claudecode",
+   "reviewer": "gemini",
+   "decision": "KEEP",
+   "fix": null,
+   "from": "STILL_DECISIONS_parts01_05_81rows_v01.json"
+  },
+  {
+   "row_id": "P4:59a",
+   "file": "P4_59a_t1.png",
+   "sha256": "6788399a103968fc9047cf4fd5b007ee3400925039b91f54159458f2298fc2ac",
+   "maker": "claudecode",
+   "reviewer": "gemini",
+   "decision": "KEEP",
+   "fix": null,
+   "from": "STILL_DECISIONS_parts01_05_81rows_v01.json"
+  },
+  {
+   "row_id": "P4:61a",
+   "file": "P4_61a_t1.png",
+   "sha256": "26c279bf9620126bfa70e1088d59f208e4b83e7a1f394c00d4f9875797fca823",
+   "maker": "gemini",
+   "reviewer": "claudecode",
+   "decision": "KEEP",
+   "fix": null,
+   "from": "STILL_DECISIONS_make_first_16rows_v01.json"
+  },
+  {
+   "row_id": "P4:61b",
+   "file": "P4_61b_t1.png",
+   "sha256": "199948af85a90d0ab003f661f646783f21537df118330299471181d7cbe5093f",
+   "maker": "claudecode",
+   "reviewer": "gemini",
+   "decision": "KEEP",
+   "fix": null,
+   "from": "STILL_DECISIONS_parts01_05_81rows_v01.json"
+  },
+  {
+   "row_id": "P4:62a",
+   "file": "P4_62a_t1.png",
+   "sha256": "bc9e70632b425dd1e51123c019b6c0a7bcfbdaf14abde0a538e01c24481fb2cd",
+   "maker": "gemini",
+   "reviewer": "claudecode",
+   "decision": "KEEP",
+   "fix": null,
+   "from": "STILL_DECISIONS_make_first_16rows_v01.json"
+  },
+  {
+   "row_id": "P4:62b",
+   "file": "P4_62b_t1.png",
+   "sha256": "64ece25ec0c0d21cd31d245e3b1119547fd99ef8eeafc5f5dce485aedb3333e0",
+   "maker": "claudecode",
+   "reviewer": "gemini",
+   "decision": "KEEP",
+   "fix": null,
+   "from": "STILL_DECISIONS_parts01_05_81rows_v01.json"
+  },
+  {
+   "row_id": "P4:63b2",
+   "file": "P4_63b2_t1.png",
+   "sha256": "001788b44e1ad15a3b5f0c88229c959d996983df36191288ca8ccd352279f10c",
+   "maker": "claudecode",
+   "reviewer": "gemini",
+   "decision": "KEEP",
+   "fix": null,
+   "from": "STILL_DECISIONS_parts01_05_81rows_v01.json"
+  },
+  {
+   "row_id": "P4:64a",
+   "file": "P4_64a_t1.png",
+   "sha256": "11a3462196f6619bff359d386bd965b61b521a7e23ea31264a99befb78b0f241",
+   "maker": "claudecode",
+   "reviewer": "gemini",
+   "decision": "KEEP",
+   "fix": null,
+   "from": "STILL_DECISIONS_parts01_05_81rows_v01.json"
+  },
+  {
+   "row_id": "P4:65b",
+   "file": "P4_65b_t1.png",
+   "sha256": "6388e692dfaf4c8618fd669b8947d63ee3dbaffb5802b687e627054ee1e172c9",
+   "maker": "claudecode",
+   "reviewer": "gemini",
+   "decision": "KEEP",
+   "fix": null,
+   "from": "STILL_DECISIONS_parts01_05_81rows_v01.json"
+  },
+  {
+   "row_id": "P4:66a",
+   "file": "P4_66a_t1.png",
+   "sha256": "b33aa484542ac1cd8176703ce3bf246213971198f5c1d6e9d794e82a5fa255f4",
+   "maker": "gemini",
+   "reviewer": "claudecode",
+   "decision": "KEEP",
+   "fix": null,
+   "from": "STILL_DECISIONS_make_first_16rows_v01.json"
+  },
+  {
+   "row_id": "P5:67b2",
+   "file": "P5_67b2_t1.png",
+   "sha256": "c9164daf2b48c9c8a00db4558f9ed444eee3f88155e1894c02877f805065f15f",
+   "maker": "claudecode",
+   "reviewer": "gemini",
+   "decision": "KEEP",
+   "fix": null,
+   "from": "STILL_DECISIONS_parts01_05_81rows_v01.json"
+  },
+  {
+   "row_id": "P5:68a",
+   "file": "P5_68a_t1.png",
+   "sha256": "57dfad0aef167adde732f2b3d7d9f2c0a09d4a8ab3e7fbd0862b0d380a7c570e",
+   "maker": "claudecode",
+   "reviewer": "gemini",
+   "decision": "KEEP",
+   "fix": null,
+   "from": "STILL_DECISIONS_parts01_05_81rows_v01.json"
+  },
+  {
+   "row_id": "P5:69a",
+   "file": "P5_69a_t1.png",
+   "sha256": "600b1ecb0b88742f3b1ac730fbef77256c77a7b14b0ca3146d2b010a5efda958",
+   "maker": "claudecode",
+   "reviewer": "gemini",
+   "decision": "KEEP",
+   "fix": null,
+   "from": "STILL_DECISIONS_parts01_05_81rows_v01.json"
+  },
+  {
+   "row_id": "P5:70b",
+   "file": "P5_70b_t1.png",
+   "sha256": "41ac98fdb0837dd1ac300aafeffdfee737c844bdc678288cd8a2020af1e0a42e",
+   "maker": "claudecode",
+   "reviewer": "gemini",
+   "decision": "KEEP",
+   "fix": null,
+   "from": "STILL_DECISIONS_parts01_05_81rows_v01.json"
+  },
+  {
+   "row_id": "P5:70c",
+   "file": "P5_70c_t1.png",
+   "sha256": "57753e13e4b1fcbd3e3f3256cc65ec081e92538164f70cecef5130ccac58a1f6",
+   "maker": "claudecode",
+   "reviewer": "gemini",
+   "decision": "FIX",
+   "fix": "Shows an anachronistic retro cartoon spaceship cabin interior (riveted green wall, chunky dials, toggle switches occupying the left ~40% of the frame looking out a porthole) instead of an unobstructed exterior orbital view of Earth's 1950s dawn horizon (no crewed orbital spacecraft existed in the 1950s, and the fixed cabin wall breaks the 7.07 s slow horizon drift covering P5:70c + P5:70c2). Exact fix: remove the spacecraft cabin interior, porthole window, and instrument panel completely, showing only an unobstructed exterior orbital view of Earth's curved dawn horizon and calm blue atmospheric limb against deep space (matching the exterior framing of P4:54c2).",
+   "from": "STILL_DECISIONS_parts01_05_81rows_v01.json"
+  },
+  {
+   "row_id": "P5:71a",
+   "file": "P5_71a_t1.png",
+   "sha256": "62a5cdcee7c5858607471cfd5f5834fb6e53d4355a6aaa09b6eb350a39d2fd2d",
+   "maker": "claudecode",
+   "reviewer": "gemini",
+   "decision": "KEEP",
+   "fix": null,
+   "from": "STILL_DECISIONS_parts01_05_81rows_v01.json"
+  },
+  {
+   "row_id": "P5:71b",
+   "file": "P5_71b_t1.png",
+   "sha256": "73af0819e2412f1980bba263721f381a73087ed04515a0c1000efd62dde734e5",
+   "maker": "claudecode",
+   "reviewer": "gemini",
+   "decision": "KEEP",
+   "fix": null,
+   "from": "STILL_DECISIONS_parts01_05_81rows_v01.json"
+  },
+  {
+   "row_id": "P5:71c",
+   "file": "P5_71c_t1.png",
+   "sha256": "d36d2e8f375c952265f0d382f73aa5fc7e250783d4fadd6230275b1834dd27fc",
+   "maker": "claudecode",
+   "reviewer": "gemini",
+   "decision": "KEEP",
+   "fix": null,
+   "from": "STILL_DECISIONS_parts01_05_81rows_v01.json"
+  },
+  {
+   "row_id": "P5:71d2",
+   "file": "P5_71d2_t1.png",
+   "sha256": "681556600790b800488a966d63bc4006cc5c8f6d98573433a31b47c4b0af6efe",
+   "maker": "claudecode",
+   "reviewer": "gemini",
+   "decision": "KEEP",
+   "fix": null,
+   "from": "STILL_DECISIONS_parts01_05_81rows_v01.json"
+  },
+  {
+   "row_id": "P5:72b",
+   "file": "P5_72b_t1.png",
+   "sha256": "c99d85ebbb0a3a781ffb141494256986848072add63306b13f5f5c867dcf8d53",
+   "maker": "claudecode",
+   "reviewer": "gemini",
+   "decision": "KEEP",
+   "fix": null,
+   "from": "STILL_DECISIONS_parts01_05_81rows_v01.json"
+  },
+  {
+   "row_id": "P5:72b2",
+   "file": "P5_72b2_t1.png",
+   "sha256": "d38498f79496d410f35519799241b3ff7e58977fd31615a90fa94c1c41a3eff1",
+   "maker": "claudecode",
+   "reviewer": "gemini",
+   "decision": "KEEP",
+   "fix": null,
+   "from": "STILL_DECISIONS_parts01_05_81rows_v01.json"
+  },
+  {
+   "row_id": "P5:73a",
+   "file": "P5_73a_t1.png",
+   "sha256": "eee9a2ab5a5575b3e5e482639aa97db1cb9b54b29481a02a6f1a95b02a24918e",
+   "maker": "claudecode",
+   "reviewer": "gemini",
+   "decision": "KEEP",
+   "fix": null,
+   "from": "STILL_DECISIONS_parts01_05_81rows_v01.json"
+  },
+  {
+   "row_id": "P5:73b",
+   "file": "P5_73b_t1.png",
+   "sha256": "957e19bfb5000c5aa6d2690acbdf140b076430e20cf7ab8f07021043d4aa32e3",
+   "maker": "claudecode",
+   "reviewer": "gemini",
+   "decision": "KEEP",
+   "fix": null,
+   "from": "STILL_DECISIONS_parts01_05_81rows_v01.json"
+  },
+  {
+   "row_id": "P5:73c",
+   "file": "P5_73c_t1.png",
+   "sha256": "7a1d3ff363af337d2b67a1b3983f77fb3f9036a9e1d855961131408573507017",
+   "maker": "claudecode",
+   "reviewer": "gemini",
+   "decision": "KEEP",
+   "fix": null,
+   "from": "STILL_DECISIONS_parts01_05_81rows_v01.json"
+  },
+  {
+   "row_id": "P5:73c2",
+   "file": "P5_73c2_t1.png",
+   "sha256": "851d7d23a1a67f2107abe5128947fd333740c4ddb36b1289b2c9ec3e5c33d718",
+   "maker": "claudecode",
+   "reviewer": "gemini",
+   "decision": "KEEP",
+   "fix": null,
+   "from": "STILL_DECISIONS_parts01_05_81rows_v01.json"
+  }
+ ]
+}
