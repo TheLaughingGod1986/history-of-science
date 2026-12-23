@@ -14,7 +14,7 @@
    - **`P1:04a` (`PEARL_STREET_EXTERIOR`):** Corrected from exterior building engraving to **engraving of the interior dynamo room of Edison's Pearl Street central station, New York (circa 1882-1885)**.
    - **`P5:02a` (`FAIR_CONSTRUCTION`):** Corrected from construction photograph to **1892 colour chromolithograph print by Charles S. Graham of the Electrical Building for the 1893 World's Columbian Exposition in Chicago (not a photograph)**.
 3. **Crops inside scan borders, captions and copyright strips:** All **11** ruling-named rows (`P5:04a`, `P4:06b`, `P1:05a`, `P3:09c`, `P1:05b`, `P4:02a`, `P3:07`, `P5:06b`, `P4:04a`, `P4:07a`, `N6:NEXTa`) were cropped cleanly and visually verified after cropping; two additional clean trims were applied (`P3:09a` asymmetric blank white margins trimmed & converted to 8-bit grayscale PNG for smooth downscaling; `P5:04c` ~0.6–0.9% hairline perimeter scan edge trimmed). Seven already full-bleed edge-to-edge originals (`P1:04a`, `P2:05a`, `P2:06`, `P3:03a`, `P4:05a`, `P5:02a`, `P5:06e`) were copied untouched into `prepared/`.
-4. **Licence verification:** All 20 licence pages returned HTTP 200 on 23 Dec 2026 UTC — 19 Public domain (18 Commons PD templates + USPTO US Patent 381,968 granted 1 May 1888) and 1 `No restrictions` / `No known copyright restrictions` (`NY_CAPITOL`, 1900 Internet Archive Book Images / LoC). All 19 Commons downloads matched the Commons API SHA-1 byte for byte.
+4. **Licence verification:** All 20 licence pages returned HTTP 200 on 23 Dec 2026 UTC — 19 Public domain (18 Commons PD templates + USPTO US Patent 381,968 granted 1 May 1888) and 1 `No restrictions` / `No known copyright restrictions` (`NY_CAPITOL`, 1900 Internet Archive Book Images). All 19 Commons downloads matched the Commons API SHA-1 byte for byte.
 
 ## All 20 Archive Pictures — Visual Inspection & Preparation Summary
 
@@ -189,9 +189,9 @@
 ### 14. `P4:07a` — `NY_CAPITOL`
 - **Source file:** `File:Albany - The State Capitol, 1900.jpg`
 - **Licence page:** https://commons.wikimedia.org/wiki/File:Albany_-_The_State_Capitol,_1900.jpg (HTTP 200; `No restrictions (No known copyright restrictions)`; templates: Flickr-no known copyright restrictions)
-- **Description:** 1900 halftone photograph of the New York State Capitol in Albany (Trolley Trips Through New England, Internet Archive / LoC).
+- **Description:** 1900 halftone photograph of the New York State Capitol in Albany (Trolley Trips Through New England, Internet Archive).
 - **Visual check (1 line):** 1900 halftone view looking over treetops and a streetcar-lined avenue toward the multi-towered New York State Capitol in Albany, cropped inside the thin book-scan borders.
-- **Credit line:** `New York State Capitol, Albany, 1900 (LoC / No restrictions)`
+- **Credit line:** `New York State Capitol, Albany, 1900 (Internet Archive / No restrictions)`
 - **Edit framing note:** Cropped to 1667x1198; sits over a moving clip from Part 4 per ruling.
 - **Original (`studio-live`):** `J6857_archive_v01/raw/hos128_p4_07a_ny_capitol_orig.jpg` · `1728×1248` JPEG · `432,781` B · SHA-256 `a71fbf15bc24dcbb7018985a7a14c3fec9f2fe5f983f569740081cde3325706d` (NAS readback verified)
 - **Prepared (`studio-live`):** `J6857_archive_v01/prepared/hos128_p4_07a_ny_capitol_prep.jpg` · `1667×1198` JPEG · `911,249` B · SHA-256 `2abd46b8d96cb6d9c93ad76032aa7b600769a402d013f3ec107da5e285392e17` (NAS readback verified)
