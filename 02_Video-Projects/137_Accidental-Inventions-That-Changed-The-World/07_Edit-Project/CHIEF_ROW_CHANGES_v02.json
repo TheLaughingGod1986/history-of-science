@@ -3,23 +3,24 @@
  "for": "PICTURE_PLAN_v04.json, parts/part-01..05_plates_v04.json and 10_Shorts/S01..S02_plates_v04.json",
  "rule": "Where a row is listed here, this wins over the plates. Every Flow row is listed.",
  "at": "2026-12-23",
- "by": "claudecode (worker draft J6867, for the Chief)",
+ "by": "claudecode (worker J6867, Chief ruling on CHECK_J6867 applied 23 Dec)",
  "ruling": "J6620 test: one slow camera move and at most one small motion; nobody picks up, turns over, hands over, tears, peels or pours anything; if the still shows the action it stays still; no real names; resistor values only in our graphics; no dial faces with marks; every prompt names its year and place.",
  "count": {
   "flow_rows_v04": 132,
-  "moved_to_our_graphic": 5,
+  "moved_to_our_graphic": 4,
   "moved_to_archive": 0,
-  "clips_left": 127,
-  "credits_first_try": 635,
+  "clips_left": 128,
+  "credits_first_try": 640,
   "retries_one_in_four": 32,
   "credits_retries": 160,
-  "credits_total": 795,
-  "credit_basis": "5 credits a clip (Veo 3.1 Lite 8 s); Omni rows priced the same here by the brief",
+  "credits_total": 800,
+  "credit_limit": 800,
+  "model": "flow_veo_3_1_lite",
+  "credit_basis": "5 credits a clip (Veo 3.1 Lite)",
   "gbp": 0,
   "generated": 0
  },
  "moved": [
-  "P1:04b.1",
   "P1:04b.2",
   "P5:02c.3",
   "S01:R2",
@@ -29,625 +30,625 @@
   "P1:01": {
    "prompt": "Premium 3D cartoon in the HOS warm period palette. 1956, an electronics workbench in Buffalo, New York: a brass-and-bakelite transistor circuit on a timber bench beside a period oscilloscope with a curved dark-green screen, an engineer's hand resting still beside the circuit. The only motion in the scene: a single golden heartbeat pulse spikes across the screen and returns to a flat line. Camera: slow push-in from the bench to the oscilloscope screen. One continuous shot. Stable warm light, zero flicker. Hands and props stay exactly where they are; nothing is picked up, turned over, handed over, torn, peeled or poured. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Orbit. No Explorer.",
    "why": "Removed the resistor being pushed in: test stills drew wrong bands and Lite changes handled objects. The resistor value goes in our own graphic.",
-   "model": "flow_omni_1_2_flash",
+   "model": "flow_veo_3_1_lite",
    "hold_s": 5.92
   },
   "P1:02.1": {
    "prompt": "Premium 3D cartoon in the HOS warm period palette. 1956, an electronics workbench in Buffalo, New York: a wired breadboard, a period oscilloscope showing a golden pulse, and an open blank cream notebook with a pen lying on it. The only motion in the scene: the golden pulse repeats on the screen. Camera: smooth lateral glide from the circuit to the open notebook. One continuous shot. Stable warm light, zero flicker. Hands and props stay exactly where they are; nothing is picked up, turned over, handed over, torn, peeled or poured. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Orbit. No Explorer.",
    "why": "Pen no longer moves; no resistor in the picture; year and place named.",
-   "model": "flow_omni_1_2_flash",
+   "model": "flow_veo_3_1_lite",
    "hold_s": 4.56
   },
   "P1:02.2": {
    "prompt": "Premium 3D cartoon in the HOS warm period palette. 1956, an electronics workbench in Buffalo, New York: an engineer in shirtsleeves and bow tie leans toward a glowing period oscilloscope, one hand resting flat on the bench. The only motion in the scene: he blinks once. Camera: slow over-the-shoulder push toward the screen. One continuous shot. Stable warm light, zero flicker. Hands and props stay exactly where they are; nothing is picked up, turned over, handed over, torn, peeled or poured. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Orbit. No Explorer.",
    "why": "Removed the brass dial (dial faces draw marks); year and place named.",
-   "model": "flow_omni_1_2_flash",
+   "model": "flow_veo_3_1_lite",
    "hold_s": 4.63
   },
   "P1:03.1": {
    "prompt": "Premium 3D cartoon in the HOS warm period palette. A warm present-day studio showcase table: a small brass-and-bakelite circuit with no visible components, a cast-iron stove top with a wisp of steam, and a round glass flask covered in spiderweb cracks but whole. The only motion in the scene: the wisp of steam rises. Camera: slow left-to-right tracking shot along the table. One continuous shot. Stable warm light, zero flicker. Hands and props stay exactly where they are; nothing is picked up, turned over, handed over, torn, peeled or poured. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Orbit. No Explorer.",
    "why": "No resistor bands in generated pictures; place named.",
-   "model": "flow_omni_1_2_flash",
+   "model": "flow_veo_3_1_lite",
    "hold_s": 4.71
   },
   "P1:03.2": {
    "prompt": "Premium 3D cartoon in the HOS warm period palette. A warm present-day studio showcase table: a glass Petri dish with a fuzzy blue-green mould spot ringed by a clear halo, beside a canary-yellow paper square lying on an open cream book page with one corner curled up. Nothing in the scene moves; only the camera moves. Camera: slow tracking shot right, continuing along the table. One continuous shot. Stable warm light, zero flicker. Hands and props stay exactly where they are; nothing is picked up, turned over, handed over, torn, peeled or poured. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Orbit. No Explorer.",
    "why": "Note no longer lifts itself off the page (the S02 test floated it); place named.",
-   "model": "flow_omni_1_2_flash",
+   "model": "flow_veo_3_1_lite",
    "hold_s": 4.06
   },
   "P1:04a.1": {
    "prompt": "Premium 3D cartoon in the HOS warm period palette. 1956, an electronics workbench in Buffalo, New York: a neat engineer in his late thirties, short dark hair, glasses, 1950s shirtsleeves and bow tie, leans over a compact brass-and-bakelite oscillator beside a stethoscope and a period microphone. The only motion in the scene: he glances from the oscillator to the stethoscope. Camera: slow push-in across the bench. One continuous shot. Stable warm light, zero flicker. Hands and props stay exactly where they are; nothing is picked up, turned over, handed over, torn, peeled or poured. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Orbit. No Explorer.",
    "why": "Real name removed (Flow refused the named prompt in the test); assembling action removed.",
-   "model": "flow_veo_3_1_lite_lower_priority",
+   "model": "flow_veo_3_1_lite",
    "hold_s": 4.04
   },
   "P1:04a.2": {
    "prompt": "Premium 3D cartoon in the HOS warm period palette. 1956, an electronics workbench in Buffalo, New York: close on an engineer's hands holding a soldering iron still against a copper lead on a small bakelite circuit board, a stethoscope beside his elbow. The only motion in the scene: a thin wisp of solder smoke rises. Camera: slow side-angle push-in. One continuous shot. Stable warm light, zero flicker. Hands and props stay exactly where they are; nothing is picked up, turned over, handed over, torn, peeled or poured. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Orbit. No Explorer.",
    "why": "The still shows the soldering, so the hands stay still; name removed; year and place named.",
-   "model": "flow_veo_3_1_lite_lower_priority",
+   "model": "flow_veo_3_1_lite",
    "hold_s": 4.04
   },
   "P1:04b.1": {
-   "source_kind": "code_graphic",
-   "note": "Our own graphic: an open parts tray with the intended 10 kilohm resistor (brown, black, orange) and the 1 megohm one he took (brown, black, green), with the values written by us.",
-   "why": "Reaching in and lifting one part is a handled action Lite cannot keep, and resistor bands are ours only.",
-   "was": "flow_veo_3_1_lite_lower_priority"
+   "prompt": "Premium 3D cartoon in the HOS warm period palette. 1956, an electronics workbench in Buffalo, New York: an engineer's hand resting still on the timber bench beside a closed-lid wooden parts tray, a period oscilloscope with a dark screen behind. Nothing in the scene moves; only the camera moves. Camera: slow push-in toward the closed parts tray. One continuous shot. Stable warm light, zero flicker. Hands and props stay exactly where they are; nothing is picked up, turned over, handed over, torn, peeled or poured. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Orbit. No Explorer.",
+   "why": "Back to a clip (Chief J6867 fault 5): no reaching in, a still hand beside a closed-lid tray, no resistor or bands in the picture.",
+   "model": "flow_veo_3_1_lite",
+   "hold_s": 5.49
   },
   "P1:04b.2": {
    "source_kind": "code_graphic",
-   "note": "Same graphic continues: the two resistors side by side with '10 kΩ' and '1 MΩ' and 'x100' in our type.",
-   "why": "Clipping a part into a socket is a handled action; the 'one hundred times too large' line needs exact values only our graphic can give.",
+   "note": "Our own animated graphic (one only, 4.44 s): two hand-inked resistors in our bands, '1 MΩ installed' then '10 kΩ intended', staged on the words; no static hold over 4.0 s. It absorbs P1:OV06 (dropped). No 'x100' in it: P1:OV07 carries that, moved clear of the graphic onto P1:04c.1.",
+   "why": "Clipping a part into a socket is a handled action; exact values only our graphic can give. Only graphic in the run, so no two full-frame graphics back to back.",
    "was": "flow_veo_3_1_lite_lower_priority"
   },
   "P1:04c.1": {
    "prompt": "Premium 3D cartoon in the HOS warm period palette. 1956, an electronics workbench in Buffalo, New York: an engineer's thumb rests just above a black bakelite toggle switch on a freshly wired circuit board, a dark unpowered oscilloscope behind. Nothing in the scene moves; only the camera moves. Camera: slow tense push-in on the switch. One continuous shot. Stable warm light, zero flicker. Hands and props stay exactly where they are; nothing is picked up, turned over, handed over, torn, peeled or poured. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Orbit. No Explorer.",
    "why": "Year and place named; no motion beyond the camera.",
-   "model": "flow_veo_3_1_lite_lower_priority",
+   "model": "flow_veo_3_1_lite",
    "hold_s": 4.03
   },
   "P1:04c.2": {
    "prompt": "Premium 3D cartoon in the HOS warm period palette. 1956, an electronics workbench in Buffalo, New York: a black bakelite toggle switch already pushed down on a circuit board, beside a dark oscilloscope screen and a cold metal transistor casing. Nothing in the scene moves; only the camera moves. Camera: very slow push-in on the dark screen. One continuous shot. Stable warm light, zero flicker. Hands and props stay exactly where they are; nothing is picked up, turned over, handed over, torn, peeled or poured. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Orbit. No Explorer.",
    "why": "The switch is already down in the still, so nothing is flipped.",
-   "model": "flow_veo_3_1_lite_lower_priority",
+   "model": "flow_veo_3_1_lite",
    "hold_s": 4.0
   },
   "P1:04.1": {
    "prompt": "Premium 3D cartoon in the HOS warm period palette. 1956, an electronics workbench in Buffalo, New York: close on a period oscilloscope's curved dark glass screen. The only motion in the scene: a sharp golden spike flashes up once, then settles to a flat glowing baseline. Camera: tight slow push on the screen. One continuous shot. Stable warm light, zero flicker. Hands and props stay exactly where they are; nothing is picked up, turned over, handed over, torn, peeled or poured. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Orbit. No Explorer.",
    "why": "Year and place named.",
-   "model": "flow_omni_1_2_flash",
+   "model": "flow_veo_3_1_lite",
    "hold_s": 5.7
   },
   "P1:04.2": {
    "prompt": "Premium 3D cartoon in the HOS warm period palette. 1956, an electronics workbench in Buffalo, New York: an engineer in his late thirties with glasses and bow tie, seen from beside a glowing oscilloscope, his hand held still above the bench. The only motion in the scene: golden light from the screen glints on his glasses as he blinks once. Camera: slow push-in on his face. One continuous shot. Stable warm light, zero flicker. Hands and props stay exactly where they are; nothing is picked up, turned over, handed over, torn, peeled or poured. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Orbit. No Explorer.",
    "why": "Real name removed; year and place named.",
-   "model": "flow_omni_1_2_flash",
+   "model": "flow_veo_3_1_lite",
    "hold_s": 4.74
   },
   "P1:04.3": {
    "prompt": "Premium 3D cartoon in the HOS warm period palette. 1956, an electronics workbench in Buffalo, New York: the glowing face of a period oscilloscope with a flat golden baseline. The only motion in the scene: after a pause one crisp golden spike fires, then the line rests flat again. Camera: slow side dolly along the screen. One continuous shot. Stable warm light, zero flicker. Hands and props stay exactly where they are; nothing is picked up, turned over, handed over, torn, peeled or poured. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Orbit. No Explorer.",
    "why": "Removed the ticking pocket watch (a dial face with marks).",
-   "model": "flow_omni_1_2_flash",
+   "model": "flow_veo_3_1_lite",
    "hold_s": 4.11
   },
   "P1:04d": {
    "prompt": "Premium 3D cartoon in the HOS warm period palette. 1956, an electronics workbench in Buffalo, New York: beside a glowing oscilloscope pulse, a warm translucent stylised cartoon heart floats in soft amber light. The only motion in the scene: the heart contracts once in time with a spike. Camera: slow pull-back framing screen and heart. One continuous shot. Stable warm light, zero flicker. Hands and props stay exactly where they are; nothing is picked up, turned over, handed over, torn, peeled or poured. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Orbit. No Explorer.",
    "why": "Year and place named.",
-   "model": "flow_omni_1_2_flash",
+   "model": "flow_veo_3_1_lite",
    "hold_s": 4.01
   },
   "P1:05a": {
    "prompt": "Premium 3D cartoon in the HOS warm period palette. 1950s, a pale-tiled American hospital corridor: a bulky mains-powered external pacemaker cabinet the size of an old television stands on a metal trolley, thick power cables coiled beneath it. Nothing in the scene moves; only the camera moves. Camera: low-angle tracking shot past the trolley. One continuous shot. Stable warm light, zero flicker. Hands and props stay exactly where they are; nothing is picked up, turned over, handed over, torn, peeled or poured. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Orbit. No Explorer.",
    "why": "The trolley no longer rolls by itself; year and place named.",
-   "model": "flow_veo_3_1_lite_lower_priority",
+   "model": "flow_veo_3_1_lite",
    "hold_s": 5.75
   },
   "P1:05": {
    "prompt": "Premium 3D cartoon in the HOS warm period palette. 1958, a hospital laboratory in Buffalo, New York: two surgeons and an engineer, all in bow ties under white lab coats, lean over a palm-sized epoxy-sealed transistor pacemaker lying on the bench beside a glowing heartbeat trace. The only motion in the scene: the trace pulses. Camera: gentle arc around the bench. One continuous shot. Stable warm light, zero flicker. Hands and props stay exactly where they are; nothing is picked up, turned over, handed over, torn, peeled or poured. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Orbit. No Explorer.",
    "why": "Three real names removed.",
-   "model": "flow_omni_1_2_flash",
+   "model": "flow_veo_3_1_lite",
    "hold_s": 5.32
   },
   "P1:05b": {
    "prompt": "Premium 3D cartoon in the HOS warm period palette. 1958, a hospital animal laboratory in Buffalo, New York: a calm dog sleeps under a folded wool blanket on a padded table, a small epoxy-sealed prototype on a steel tray beside it. The only motion in the scene: the dog breathes slowly. Camera: gentle push-in past the tray to the dog. One continuous shot. Stable warm light, zero flicker. Hands and props stay exactly where they are; nothing is picked up, turned over, handed over, torn, peeled or poured. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Orbit. No Explorer.",
    "why": "Year and place named.",
-   "model": "flow_veo_3_1_lite_lower_priority",
+   "model": "flow_veo_3_1_lite",
    "hold_s": 5.51
   },
   "P1:06.1": {
    "prompt": "Premium 3D cartoon in the HOS warm period palette. October 1958, an operating theatre in Solna, Sweden: a medical engineer and a cardiac surgeon in surgical caps and gowns stand by a draped table looking at a small flat round pacemaker on a steel tray. Nothing in the scene moves; only the camera moves. Camera: slow push-in under the surgical lamps. One continuous shot. Stable warm light, zero flicker. Hands and props stay exactly where they are; nothing is picked up, turned over, handed over, torn, peeled or poured. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Orbit. No Explorer.",
    "why": "Two real names removed; nobody lifts the device.",
-   "model": "flow_veo_3_1_lite_lower_priority",
+   "model": "flow_veo_3_1_lite",
    "hold_s": 4.67
   },
   "P1:06.2": {
    "prompt": "Premium 3D cartoon in the HOS warm period palette. October 1958, an operating theatre in Solna, Sweden: gloved hands hold a sleek flat round rechargeable pacemaker still under a bright theatre lamp. The only motion in the scene: the surgeon above nods once. Camera: slow push-in on the device. One continuous shot. Stable warm light, zero flicker. Hands and props stay exactly where they are; nothing is picked up, turned over, handed over, torn, peeled or poured. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Orbit. No Explorer.",
    "why": "Hands hold still; nothing lifted.",
-   "model": "flow_veo_3_1_lite_lower_priority",
+   "model": "flow_veo_3_1_lite",
    "hold_s": 4.91
   },
   "P1:06.3": {
    "prompt": "Premium 3D cartoon in the HOS warm period palette. October 1958, an operating theatre in Solna, Sweden: a flat round pacemaker beside a coiled external charging ring on a steel instrument tray, with a small plain indicator lamp. The only motion in the scene: the indicator lamp dims and goes out. Camera: slow push from the charging ring to the lamp. One continuous shot. Stable warm light, zero flicker. Hands and props stay exactly where they are; nothing is picked up, turned over, handed over, torn, peeled or poured. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Orbit. No Explorer.",
    "why": "Removed the wall clock (dial face). 'Three hours' is in the voice.",
-   "model": "flow_veo_3_1_lite_lower_priority",
+   "model": "flow_veo_3_1_lite",
    "hold_s": 4.06
   },
   "P1:06a.1": {
    "prompt": "Premium 3D cartoon in the HOS warm period palette. June 1960, an operating theatre in Buffalo, New York: a gloved palm holds still a compact rounded epoxy-sealed pacemaker with small silver cells visible inside its translucent casing. Nothing in the scene moves; only the camera moves. Camera: close slow push-in on the palm. One continuous shot. Stable warm light, zero flicker. Hands and props stay exactly where they are; nothing is picked up, turned over, handed over, torn, peeled or poured. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Orbit. No Explorer.",
    "why": "Real name removed; year and place named.",
-   "model": "flow_omni_1_2_flash",
+   "model": "flow_veo_3_1_lite",
    "hold_s": 4.11
   },
   "P1:06a.2": {
    "prompt": "Premium 3D cartoon in the HOS warm period palette. June 1960, an operating theatre in Buffalo, New York: a compact sealed pacemaker rests on a folded surgical cloth beside thin insulated leads, a heartbeat monitor behind. The only motion in the scene: the golden pulse beats on the monitor. Camera: slow macro arc around the device. One continuous shot. Stable warm light, zero flicker. Hands and props stay exactly where they are; nothing is picked up, turned over, handed over, torn, peeled or poured. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Orbit. No Explorer.",
    "why": "Year and place named.",
-   "model": "flow_omni_1_2_flash",
+   "model": "flow_veo_3_1_lite",
    "hold_s": 4.28
   },
   "P1:06a.3": {
    "prompt": "Premium 3D cartoon in the HOS warm period palette. 1960, a sunlit hospital recovery room in Buffalo, New York: a smiling elderly man rests in an armchair by the window holding a teacup still in his lap, two surgeons in white coats beside him. The only motion in the scene: the elderly man smiles. Camera: gentle dolly across the room. One continuous shot. Stable warm light, zero flicker. Hands and props stay exactly where they are; nothing is picked up, turned over, handed over, torn, peeled or poured. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Orbit. No Explorer.",
    "why": "Two real names removed; teacup held still.",
-   "model": "flow_veo_3_1_lite_lower_priority",
+   "model": "flow_veo_3_1_lite",
    "hold_s": 4.09
   },
   "P1:06a.4": {
    "prompt": "Premium 3D cartoon in the HOS warm period palette. Early 1960s, a leafy autumn garden path near Buffalo, New York: an elderly man walks slowly beside a wooden fence. The only motion in the scene: his slow walk. Camera: smooth slow pull-back ahead of him. One continuous shot. Stable warm light, zero flicker. Hands and props stay exactly where they are; nothing is picked up, turned over, handed over, torn, peeled or poured. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Orbit. No Explorer.",
    "why": "Year and place named.",
-   "model": "flow_veo_3_1_lite_lower_priority",
+   "model": "flow_veo_3_1_lite",
    "hold_s": 5.03
   },
   "P1:06b": {
    "prompt": "Premium 3D cartoon in the HOS warm period palette. 1830s, a dusty New England rubber workshop at dusk: a sagging natural-rubber coat on a wooden peg, cracked stiff boots, an empty leather purse and tied twine on a bare shelf. Nothing in the scene moves; only the camera moves. Camera: slow creeping push along the shelf. One continuous shot. Stable warm light, zero flicker. Hands and props stay exactly where they are; nothing is picked up, turned over, handed over, torn, peeled or poured. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Orbit. No Explorer.",
    "why": "Prompt made self-contained.",
-   "model": "flow_veo_3_1_lite_lower_priority",
+   "model": "flow_veo_3_1_lite",
    "hold_s": 5.23
   },
   "P2:01a": {
    "prompt": "Premium 3D cartoon in the HOS warm period palette. 1830s, a New England street shopfront in pale morning sun: glossy India-rubber coats, boots and hats on wooden forms behind paned glass. The only motion in the scene: townsfolk stroll past. Camera: slow push-in to the window. One continuous shot. Stable warm light, zero flicker. Hands and props stay exactly where they are; nothing is picked up, turned over, handed over, torn, peeled or poured. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Orbit. No Explorer.",
    "why": "Prompt made self-contained.",
-   "model": "flow_veo_3_1_lite_lower_priority",
+   "model": "flow_veo_3_1_lite",
    "hold_s": 5.98
   },
   "P2:01b": {
    "prompt": "Premium 3D cartoon in the HOS warm period palette. 1830s, a New England shop in summer heat: a hanging India-rubber coat sagging by a sunny window. The only motion in the scene: one slow drop of sticky amber drips from its hem. Camera: slow tilt down the coat to the floorboards. One continuous shot. Stable warm light, zero flicker. Hands and props stay exactly where they are; nothing is picked up, turned over, handed over, torn, peeled or poured. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Orbit. No Explorer.",
    "why": "No stretching; one drip only.",
-   "model": "flow_veo_3_1_lite_lower_priority",
+   "model": "flow_veo_3_1_lite",
    "hold_s": 4.0
   },
   "P2:01c": {
    "prompt": "Premium 3D cartoon in the HOS warm period palette. 1830s, a New England timber porch in winter frost: a rigid frozen India-rubber coat hangs on a peg, white crack lines already across its stiff sleeve. The only motion in the scene: frost glitters. Camera: slow close push on the cracked sleeve. One continuous shot. Stable warm light, zero flicker. Hands and props stay exactly where they are; nothing is picked up, turned over, handed over, torn, peeled or poured. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Orbit. No Explorer.",
    "why": "Removed the gloved hand bending the sleeve (handled action); the still shows the cracks.",
-   "model": "flow_veo_3_1_lite_lower_priority",
+   "model": "flow_veo_3_1_lite",
    "hold_s": 4.08
   },
   "P2:02": {
    "prompt": "Premium 3D cartoon in the HOS warm period palette. 1830s, a Massachusetts rubber workshop by a glowing cast-iron stove: a self-taught inventor in his late thirties, thin face, side whiskers, worn wool waistcoat, rests both hands on a lump of grey rubber on a table of glass jars of yellow sulfur and white powder. The only motion in the scene: steam rises from the stove. Camera: slow push-in across the jars to him. One continuous shot. Stable warm light, zero flicker. Hands and props stay exactly where they are; nothing is picked up, turned over, handed over, torn, peeled or poured. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Orbit. No Explorer.",
    "why": "Real name removed; kneading removed.",
-   "model": "flow_omni_1_2_flash",
+   "model": "flow_veo_3_1_lite",
    "hold_s": 5.78
   },
   "P2:02a.1": {
    "prompt": "Premium 3D cartoon in the HOS warm period palette. 1830s, a Massachusetts rubber workshop: a cluttered table of glass jars of yellow sulfur and white lead powder, stoppered bottles and grey rubber lumps dusted with powder. The only motion in the scene: a thin vapour rises from one open flask. Camera: slow side dolly along the table. One continuous shot. Stable warm light, zero flicker. Hands and props stay exactly where they are; nothing is picked up, turned over, handed over, torn, peeled or poured. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Orbit. No Explorer.",
    "why": "Pouring and kneading removed; the still shows the mess of failed mixes.",
-   "model": "flow_veo_3_1_lite_lower_priority",
+   "model": "flow_veo_3_1_lite",
    "hold_s": 5.96
   },
   "P2:02a.2": {
    "prompt": "Premium 3D cartoon in the HOS warm period palette. 1830s, a Massachusetts debtors' prison: a tired inventor in a worn waistcoat sits on a plain wooden bench in a stone cell, an empty watch chain hanging from his pocket, tall iron bars behind. The only motion in the scene: he lowers his head. Camera: slow lateral pan from the bars to him. One continuous shot. Stable warm light, zero flicker. Hands and props stay exactly where they are; nothing is picked up, turned over, handed over, torn, peeled or poured. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Orbit. No Explorer.",
    "why": "Removed the watch sliding across a pawn counter (handled, and a second scene); the empty chain carries the pawning.",
-   "model": "flow_veo_3_1_lite_lower_priority",
+   "model": "flow_veo_3_1_lite",
    "hold_s": 4.87
   },
   "P2:02b.1": {
    "prompt": "Premium 3D cartoon in the HOS warm period palette. Early 1839, a snowy village road in Woburn, Massachusetts at dusk: a small clapboard workshop with warm stove light in its frosted windows. The only motion in the scene: white woodsmoke drifts from the chimney. Camera: slow push-in toward the workshop. One continuous shot. Stable warm light, zero flicker. Hands and props stay exactly where they are; nothing is picked up, turned over, handed over, torn, peeled or poured. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Orbit. No Explorer.",
    "why": "Kept; wording aligned.",
-   "model": "flow_veo_3_1_lite_lower_priority",
+   "model": "flow_veo_3_1_lite",
    "hold_s": 4.59
   },
   "P2:02b.2": {
    "prompt": "Premium 3D cartoon in the HOS warm period palette. 1839, inside a crowded timber workshop in Woburn, Massachusetts: an inventor in his late thirties with side whiskers holds a strip of powder-dusted rubber still above a black cast-iron stove. The only motion in the scene: steam rises from the stove. Camera: slow medium push-in. One continuous shot. Stable warm light, zero flicker. Hands and props stay exactly where they are; nothing is picked up, turned over, handed over, torn, peeled or poured. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Orbit. No Explorer.",
    "why": "Real name removed; gesturing and carrying removed.",
-   "model": "flow_veo_3_1_lite_lower_priority",
+   "model": "flow_veo_3_1_lite",
    "hold_s": 5.25
   },
   "P2:03a": {
    "prompt": "Premium 3D cartoon in the HOS warm period palette. 1839, a workshop in Woburn, Massachusetts: a pale ribbon of rubber dusted with yellow sulfur lies on a hot black cast-iron stove top. The only motion in the scene: thin wisps of white smoke curl up from it. Camera: tight slow macro push. One continuous shot. Stable warm light, zero flicker. Hands and props stay exactly where they are; nothing is picked up, turned over, handed over, torn, peeled or poured. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Orbit. No Explorer.",
    "why": "The drop from his fingers cannot be kept by Lite; the still shows the ribbon already on the stove.",
-   "model": "flow_omni_1_2_flash",
+   "model": "flow_veo_3_1_lite",
    "hold_s": 5.87
   },
   "P2:03b.1": {
    "prompt": "Premium 3D cartoon in the HOS warm period palette. 1839, a workshop in Woburn, Massachusetts: a scorched rubber scrap on a hot iron stove lid, its rim charred dark brown like leather, its centre dry and whole, not melted. Nothing in the scene moves; only the camera moves. Camera: slow macro push-in. One continuous shot. Stable warm light, zero flicker. Hands and props stay exactly where they are; nothing is picked up, turned over, handed over, torn, peeled or poured. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Orbit. No Explorer.",
    "why": "Tongs lifting removed.",
-   "model": "flow_omni_1_2_flash",
+   "model": "flow_veo_3_1_lite",
    "hold_s": 4.14
   },
   "P2:03b.2": {
    "prompt": "Premium 3D cartoon in the HOS warm period palette. 1839, outside a timber workshop in Woburn, Massachusetts on a frosty night: a dark scorched rubber strip nailed to the frosted doorframe, still supple and unbroken. The only motion in the scene: frost glitters on the wood. Camera: slow close push. One continuous shot. Stable warm light, zero flicker. Hands and props stay exactly where they are; nothing is picked up, turned over, handed over, torn, peeled or poured. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Orbit. No Explorer.",
    "why": "Removed the finger flicking the strip (handled action).",
-   "model": "flow_veo_3_1_lite_lower_priority",
+   "model": "flow_veo_3_1_lite",
    "hold_s": 4.94
   },
   "P2:04.1": {
-   "prompt": "Premium 3D cartoon in the HOS warm period palette. 1839, a timber workshop in Woburn, Massachusetts by a frosted window: the young Explorer with messy wavy brown hair, round thin gold glasses, teal long coat, gold atom pin, tan waistcoat, brown bow tie and knitted gloves holds a short dark rubber strip still between both hands at chest height. The only motion in the scene: he smiles. Camera: slow gentle push-in. One continuous shot. Stable warm light, zero flicker. Hands and props stay exactly where they are; nothing is picked up, turned over, handed over, torn, peeled or poured. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Orbit.",
-   "why": "Test clip: stretching made the strip grow and reset mid-shot. Now he holds it still; one smile.",
-   "model": "flow_omni_1_2_flash",
+   "prompt": "Premium 3D cartoon in the HOS warm period palette. 1839, a timber workshop in Woburn, Massachusetts by a frosted window: the young Explorer with messy wavy brown hair, round thin gold glasses, teal long coat, gold atom pin, tan waistcoat, brown bow tie and knitted gloves holds a short dark rubber strip still between both hands at chest height. The only motion in the scene: he smiles. Camera: slow gentle push-in. One continuous shot. Stable warm light, zero flicker. Hands and props stay exactly where they are; nothing is picked up, turned over, handed over, torn, peeled or poured. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Orbit. The Explorer exactly as the attached character sheet.",
+   "why": "Test clip: stretching made the strip grow and reset mid-shot. Now he holds it still; one smile. Character-sheet lock restored (Chief J6867 fault 3).",
+   "model": "flow_veo_3_1_lite",
    "hold_s": 4.56
   },
   "P2:04.2": {
-   "prompt": "Premium 3D cartoon in the HOS warm period palette. 1839, a timber workshop in Woburn, Massachusetts by a frosted window: the young Explorer (messy wavy brown hair, round thin gold glasses, teal long coat, gold atom pin, tan waistcoat, brown bow tie) stands beside a wooden rubbish pail, a short dark rubber strip resting on the bench beside him. The only motion in the scene: he gives one delighted nod. Camera: slow side push-in. One continuous shot. Stable warm light, zero flicker. Hands and props stay exactly where they are; nothing is picked up, turned over, handed over, torn, peeled or poured. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Orbit.",
-   "why": "Releasing, snapping back and walking out removed (three motions, one handled).",
-   "model": "flow_omni_1_2_flash",
+   "prompt": "Premium 3D cartoon in the HOS warm period palette. 1839, a timber workshop in Woburn, Massachusetts by a frosted window: the young Explorer (messy wavy brown hair, round thin gold glasses, teal long coat, gold atom pin, tan waistcoat, brown bow tie, knitted gloves) stands beside a wooden rubbish pail, a short dark rubber strip resting on the bench beside him. The only motion in the scene: he gives one delighted nod. Camera: slow side push-in. One continuous shot. Stable warm light, zero flicker. Hands and props stay exactly where they are; nothing is picked up, turned over, handed over, torn, peeled or poured. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Orbit. The Explorer exactly as the attached character sheet.",
+   "why": "Releasing, snapping back and walking out removed (three motions, one handled). Character-sheet lock restored (Chief J6867 fault 3). Knitted gloves kept for scene continuity.",
+   "model": "flow_veo_3_1_lite",
    "hold_s": 5.3
   },
   "P2:04a": {
    "prompt": "Premium 3D cartoon in the HOS warm period palette. 1839, a timber workshop in Woburn, Massachusetts: an inventor in his late thirties with side whiskers holds a small charred rubber scrap still against frosted window light, an open notebook of inked sketch rows on the bench. The only motion in the scene: his eyes widen. Camera: slow push-in on his face and the scrap. One continuous shot. Stable warm light, zero flicker. Hands and props stay exactly where they are; nothing is picked up, turned over, handed over, torn, peeled or poured. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Orbit. No Explorer.",
    "why": "Real name and the lift removed; the notebook's sketch rows must stay unreadable.",
-   "model": "flow_veo_3_1_lite_lower_priority",
+   "model": "flow_veo_3_1_lite",
    "hold_s": 6.0
   },
   "P2:03.1": {
    "prompt": "Premium 3D cartoon in the HOS warm period palette. 1840s, a New England rubber curing room with a red-brick oven: trays of rubber test strips of different thicknesses lined up along a long pine bench. The only motion in the scene: heat shimmer above the oven. Camera: slow medium dolly along the trays. One continuous shot. Stable warm light, zero flicker. Hands and props stay exactly where they are; nothing is picked up, turned over, handed over, torn, peeled or poured. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Orbit. No Explorer.",
    "why": "Lining up removed; name removed.",
-   "model": "flow_veo_3_1_lite_lower_priority",
+   "model": "flow_veo_3_1_lite",
    "hold_s": 4.8
   },
   "P2:03.2": {
    "prompt": "Premium 3D cartoon in the HOS warm period palette. 1840s, a New England curing room: inside a warm brick oven, rubber strips bake on an iron rack, the iron door ajar. The only motion in the scene: a soft orange glow breathes inside the oven. Camera: close slow push into the oven. One continuous shot. Stable warm light, zero flicker. Hands and props stay exactly where they are; nothing is picked up, turned over, handed over, torn, peeled or poured. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Orbit. No Explorer.",
    "why": "Removed the thermometer dial (dial face).",
-   "model": "flow_veo_3_1_lite_lower_priority",
+   "model": "flow_veo_3_1_lite",
    "hold_s": 5.14
   },
   "P2:03.3": {
    "prompt": "Premium 3D cartoon in the HOS warm period palette. 1840s, a New England curing room hearth: a copper kettle at a rolling boil beside a closed iron curing chamber. The only motion in the scene: white steam puffs from the kettle. Camera: slow glide from the kettle to the chamber. One continuous shot. Stable warm light, zero flicker. Hands and props stay exactly where they are; nothing is picked up, turned over, handed over, torn, peeled or poured. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Orbit. No Explorer.",
    "why": "Year and place named.",
-   "model": "flow_veo_3_1_lite_lower_priority",
+   "model": "flow_veo_3_1_lite",
    "hold_s": 4.88
   },
   "P2:03.4": {
    "prompt": "Premium 3D cartoon in the HOS warm period palette. 1840s, a New England curing room bench: two warm iron plates side by side, a pale raw rubber strip slumped into a glossy puddle on one, a dark vulcanised strip crisp and firm on the other. The only motion in the scene: the puddle spreads slightly. Camera: slow top-down push. One continuous shot. Stable warm light, zero flicker. Hands and props stay exactly where they are; nothing is picked up, turned over, handed over, torn, peeled or poured. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Orbit. No Explorer.",
    "why": "Keeps the comparison; only the raw strip moves, nothing held.",
-   "model": "flow_veo_3_1_lite_lower_priority",
+   "model": "flow_veo_3_1_lite",
    "hold_s": 4.6
   },
   "P2:03.5": {
    "prompt": "Premium 3D cartoon in the HOS warm period palette. 1844, a New England workshop bench: a dark vulcanised rubber strip lies flat and unbroken beside a folded leather apron, tough as leather. Nothing in the scene moves; only the camera moves. Camera: slow close pull-back. One continuous shot. Stable warm light, zero flicker. Hands and props stay exactly where they are; nothing is picked up, turned over, handed over, torn, peeled or poured. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Orbit. No Explorer.",
    "why": "Stretching in hands removed (the test failure); the line only needs 'tough as leather'.",
-   "model": "flow_veo_3_1_lite_lower_priority",
+   "model": "flow_veo_3_1_lite",
    "hold_s": 4.22
   },
   "P2:03.6": {
    "prompt": "Premium 3D cartoon in the HOS warm period palette. 1844, a sunlit New England study desk: a rolled cream parchment document tied with a burgundy ribbon and a blank red wax seal, beside a dark swatch of vulcanised rubber. Nothing in the scene moves; only the camera moves. Camera: slow push-in on the parchment. One continuous shot. Stable warm light, zero flicker. Hands and props stay exactly where they are; nothing is picked up, turned over, handed over, torn, peeled or poured. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Orbit. No Explorer.",
    "why": "Kept; seal stays blank.",
-   "model": "flow_veo_3_1_lite_lower_priority",
+   "model": "flow_veo_3_1_lite",
    "hold_s": 5.91
   },
   "P2:05.1": {
    "prompt": "Premium 3D cartoon in the HOS warm period palette. 1850s, a dim New England study: tall stacks of ribbon-tied legal bundles crowd a wooden desk beside a worn inkwell, a quill and a brass balance already tipped to one side. Nothing in the scene moves; only the camera moves. Camera: slow sombre dolly along the stacks. One continuous shot. Stable warm light, zero flicker. Hands and props stay exactly where they are; nothing is picked up, turned over, handed over, torn, peeled or poured. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Orbit. No Explorer.",
    "why": "Scales no longer tip on screen.",
-   "model": "flow_veo_3_1_lite_lower_priority",
+   "model": "flow_veo_3_1_lite",
    "hold_s": 4.29
   },
   "P2:05.2": {
    "prompt": "Premium 3D cartoon in the HOS warm period palette. 1860, a dim New England study at twilight: a thick worn leather account book lies closed beside folded wire spectacles on a bare desk, an empty chair beside it. The only motion in the scene: dusk light fades through the window. Camera: gentle slow pull-back. One continuous shot. Stable warm light, zero flicker. Hands and props stay exactly where they are; nothing is picked up, turned over, handed over, torn, peeled or poured. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Orbit. No Explorer.",
    "why": "Year and place named.",
-   "model": "flow_veo_3_1_lite_lower_priority",
+   "model": "flow_veo_3_1_lite",
    "hold_s": 4.76
   },
   "P2:05.3": {
    "prompt": "Premium 3D cartoon in the HOS warm period palette. 1898, a sunlit brick rubber-works courtyard in Akron, Ohio. The only motion in the scene: golden autumn leaves drift across the cobbles. Camera: smooth slow crane rise over the courtyard. One continuous shot. Stable warm light, zero flicker. Hands and props stay exactly where they are; nothing is picked up, turned over, handed over, torn, peeled or poured. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Orbit. No Explorer.",
    "why": "One place, one year: removed the 1860 street transition Flow cannot do in one shot.",
-   "model": "flow_veo_3_1_lite_lower_priority",
+   "model": "flow_veo_3_1_lite",
    "hold_s": 4.78
   },
   "P2:05.4": {
    "prompt": "Premium 3D cartoon in the HOS warm period palette. 1898, a rubber works in Akron, Ohio: black vulcanised carriage tyres stand in a row on a timber rack in morning sun. Nothing in the scene moves; only the camera moves. Camera: slow tracking shot along the rack. One continuous shot. Stable warm light, zero flicker. Hands and props stay exactly where they are; nothing is picked up, turned over, handed over, torn, peeled or poured. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Orbit. No Explorer.",
    "why": "Tyres no longer roll by themselves.",
-   "model": "flow_veo_3_1_lite_lower_priority",
+   "model": "flow_veo_3_1_lite",
    "hold_s": 4.05
   },
   "P2:05a.1": {
    "prompt": "Premium 3D cartoon in the HOS warm period palette. 1839, a quiet workshop in Woburn, Massachusetts at twilight: a cooling cast-iron stove, a single cured rubber strip on the bench, a sunlit open doorway beyond. Nothing in the scene moves; only the camera moves. Camera: slow reverse dolly from the stove toward the doorway. One continuous shot. Stable warm light, zero flicker. Hands and props stay exactly where they are; nothing is picked up, turned over, handed over, torn, peeled or poured. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Orbit. No Explorer.",
    "why": "Year and place named.",
-   "model": "flow_veo_3_1_lite_lower_priority",
+   "model": "flow_veo_3_1_lite",
    "hold_s": 5.76
   },
   "P2:05a.2": {
    "prompt": "Premium 3D cartoon in the HOS warm period palette. 1903, a sunlit Paris artist-chemist studio: canvases, pigment jars and tall wooden apothecary shelves, a round clear glass flask near the top beside a wooden ladder. The only motion in the scene: dust motes drift in the window light. Camera: smooth forward glide toward the shelves. One continuous shot. Stable warm light, zero flicker. Hands and props stay exactly where they are; nothing is picked up, turned over, handed over, torn, peeled or poured. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Orbit. No Explorer.",
    "why": "Kept; wording aligned.",
-   "model": "flow_veo_3_1_lite_lower_priority",
+   "model": "flow_veo_3_1_lite",
    "hold_s": 5.17
   },
   "P3:02.1": {
    "prompt": "Premium 3D cartoon in the HOS warm period palette. 1903, a sunlit Paris studio-laboratory with an easel and glass chemistry shelves: a French chemist and painter in his mid-twenties, dark moustache, waistcoat and rolled sleeves, stands at the foot of a tall wooden ladder. The only motion in the scene: he looks up at the shelves. Camera: slow glide past the easel to him. One continuous shot. Stable warm light, zero flicker. Hands and props stay exactly where they are; nothing is picked up, turned over, handed over, torn, peeled or poured. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Orbit. No Explorer.",
    "why": "Real name removed.",
-   "model": "flow_omni_1_2_flash",
+   "model": "flow_veo_3_1_lite",
    "hold_s": 4.4
   },
   "P3:02.2": {
    "prompt": "Premium 3D cartoon in the HOS warm period palette. 1903, a sunlit Paris studio-laboratory: a young French chemist with a dark moustache stands near the top of a tall wooden ladder, his hand resting near a row of clear round flasks on a high shelf. Nothing in the scene moves; only the camera moves. Camera: slow upward tilt from the ladder to the shelf. One continuous shot. Stable warm light, zero flicker. Hands and props stay exactly where they are; nothing is picked up, turned over, handed over, torn, peeled or poured. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Orbit. No Explorer.",
    "why": "Climbing and reaching removed; real name removed.",
-   "model": "flow_omni_1_2_flash",
+   "model": "flow_veo_3_1_lite",
    "hold_s": 4.06
   },
   "P3:02.3": {
    "prompt": "Premium 3D cartoon in the HOS warm period palette. 1903, a Paris studio-laboratory: a high wooden shelf with a row of clear round flasks and one empty gap where a flask stood. Nothing in the scene moves; only the camera moves. Camera: slow tilt down from the gap past the ladder to the pale stone floor. One continuous shot. Stable warm light, zero flicker. Hands and props stay exactly where they are; nothing is picked up, turned over, handed over, torn, peeled or poured. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Orbit. No Explorer.",
    "why": "A falling flask cannot be kept by Lite; the empty gap and the tilt to the floor tell it. The knock is in the voice.",
-   "model": "flow_omni_1_2_flash",
+   "model": "flow_veo_3_1_lite",
    "hold_s": 4.02
   },
   "P3:03.1": {
    "prompt": "Premium 3D cartoon in the HOS warm period palette. 1903, a Paris studio-laboratory: a round clear glass flask lying on pale stone flagstones beside a pair of leather boots, a web of silver cracks across it, no shards anywhere. The only motion in the scene: a glint of light runs across the cracks. Camera: low floor-level slow push-in. One continuous shot. Stable warm light, zero flicker. Hands and props stay exactly where they are; nothing is picked up, turned over, handed over, torn, peeled or poured. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Orbit. No Explorer.",
    "why": "The strike is not shown; the still shows the cracked but whole flask.",
-   "model": "flow_omni_1_2_flash",
+   "model": "flow_veo_3_1_lite",
    "hold_s": 5.3
   },
   "P3:03.2": {
    "prompt": "Premium 3D cartoon in the HOS warm period palette. 1903, a Paris studio-laboratory floor seen from above: a whole round flask covered in fine spiderweb cracks on stone, no loose splinters. Nothing in the scene moves; only the camera moves. Camera: slow top-down push. One continuous shot. Stable warm light, zero flicker. Hands and props stay exactly where they are; nothing is picked up, turned over, handed over, torn, peeled or poured. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Orbit. No Explorer.",
    "why": "Year and place named.",
-   "model": "flow_omni_1_2_flash",
+   "model": "flow_veo_3_1_lite",
    "hold_s": 4.1
   },
   "P3:03a": {
    "prompt": "Premium 3D cartoon in the HOS warm period palette. 1903, a Paris studio window: a man's hand holds a spiderweb-cracked round glass flask still against bright window light, every piece in place. The only motion in the scene: the cracks glint. Camera: slow close push-in. One continuous shot. Stable warm light, zero flicker. Hands and props stay exactly where they are; nothing is picked up, turned over, handed over, torn, peeled or poured. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Orbit. No Explorer.",
    "why": "Lifting and turning removed; name removed.",
-   "model": "flow_omni_1_2_flash",
+   "model": "flow_veo_3_1_lite",
    "hold_s": 5.98
   },
   "P3:03b.1": {
    "prompt": "Premium 3D cartoon in the HOS warm period palette. 1903, a sunlit Paris laboratory desk: a thick open leather-bound notebook with blank cream pages beside an inkwell and the cracked round flask. The only motion in the scene: dust motes drift in the light. Camera: slow over-the-shoulder push. One continuous shot. Stable warm light, zero flicker. Hands and props stay exactly where they are; nothing is picked up, turned over, handed over, torn, peeled or poured. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Orbit. No Explorer.",
    "why": "Page turning removed; name removed.",
-   "model": "flow_veo_3_1_lite_lower_priority",
+   "model": "flow_veo_3_1_lite",
    "hold_s": 4.34
   },
   "P3:03b.2": {
    "prompt": "Premium 3D cartoon in the HOS warm period palette. 1903, a sunlit Paris laboratory desk: a small corked apothecary bottle of clear syrupy liquid beside an open notebook. Nothing in the scene moves; only the camera moves. Camera: slow close glide onto the bottle. One continuous shot. Stable warm light, zero flicker. Hands and props stay exactly where they are; nothing is picked up, turned over, handed over, torn, peeled or poured. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Orbit. No Explorer.",
    "why": "Tilting and swirling removed.",
-   "model": "flow_veo_3_1_lite_lower_priority",
+   "model": "flow_veo_3_1_lite",
    "hold_s": 5.37
   },
   "P3:03c": {
    "prompt": "Premium 3D cartoon in the HOS warm period palette. 1903, a Paris laboratory bench: extreme macro inside a cracked round glass flask, a thin clear film clinging across the inner cracks. The only motion in the scene: a warm sheen of light slides across the film. Camera: extreme macro slow glide. One continuous shot. Stable warm light, zero flicker. Hands and props stay exactly where they are; nothing is picked up, turned over, handed over, torn, peeled or poured. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Orbit. No Explorer.",
    "why": "Year and place named.",
-   "model": "flow_omni_1_2_flash",
+   "model": "flow_veo_3_1_lite",
    "hold_s": 5.91
   },
   "P3:03d.1": {
    "prompt": "Premium 3D cartoon in the HOS warm period palette. 1903, a Paris laboratory: a cracked round flask with a small blank cream tag tied at its neck stands on an upper wooden shelf. Nothing in the scene moves; only the camera moves. Camera: slow medium push-in. One continuous shot. Stable warm light, zero flicker. Hands and props stay exactly where they are; nothing is picked up, turned over, handed over, torn, peeled or poured. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Orbit. No Explorer.",
    "why": "Tying and placing removed; tag stays blank.",
-   "model": "flow_veo_3_1_lite_lower_priority",
+   "model": "flow_veo_3_1_lite",
    "hold_s": 4.02
   },
   "P3:03d.2": {
    "prompt": "Premium 3D cartoon in the HOS warm period palette. 1903 to 1909, a high wooden shelf in a Paris laboratory: the tagged cracked flask sits untouched under drifting dust. The only motion in the scene: warm sunlight slowly gives way to cool shadow. Camera: locked slow push-in. One continuous shot. Stable warm light, zero flicker. Hands and props stay exactly where they are; nothing is picked up, turned over, handed over, torn, peeled or poured. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Orbit. No Explorer.",
    "why": "Year and place named.",
-   "model": "flow_veo_3_1_lite_lower_priority",
+   "model": "flow_veo_3_1_lite",
    "hold_s": 4.0
   },
   "P3:03e.1": {
    "prompt": "Premium 3D cartoon in the HOS warm period palette. 1909, a tree-lined cobbled Paris boulevard: an early open-top motorcar stands at the kerb, its flat front windscreen shattered into jagged pieces on the bonnet, nobody in sight. Nothing in the scene moves; only the camera moves. Camera: slow side tracking shot along the car. One continuous shot. Stable warm light, zero flicker. Hands and props stay exactly where they are; nothing is picked up, turned over, handed over, torn, peeled or poured. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Orbit. No Explorer.",
    "why": "Braking and shattering removed; the still shows the result. No people, no injury.",
-   "model": "flow_veo_3_1_lite_lower_priority",
+   "model": "flow_veo_3_1_lite",
    "hold_s": 5.23
   },
   "P3:03e.2": {
    "prompt": "Premium 3D cartoon in the HOS warm period palette. 1909, a sunlit Paris studio: a French chemist in his early thirties with a dark moustache sits holding a folded newspaper with no readable print in his lap, the dusty cracked flask high on the shelf behind. The only motion in the scene: he looks up at the flask. Camera: slow tilt up from the paper to the shelf. One continuous shot. Stable warm light, zero flicker. Hands and props stay exactly where they are; nothing is picked up, turned over, handed over, torn, peeled or poured. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Orbit. No Explorer.",
    "why": "Lowering the paper removed; name removed; print stays unreadable.",
-   "model": "flow_veo_3_1_lite_lower_priority",
+   "model": "flow_veo_3_1_lite",
    "hold_s": 5.83
   },
   "P3:04": {
    "prompt": "Premium 3D cartoon in the HOS warm period palette. 1909, a sunlit Paris workshop bench: a cast-iron screw press already clamped down on a sandwich of two clear glass panes with a thin celluloid sheet between them. Nothing in the scene moves; only the camera moves. Camera: slow close push-in. One continuous shot. Stable warm light, zero flicker. Hands and props stay exactly where they are; nothing is picked up, turned over, handed over, torn, peeled or poured. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Orbit. No Explorer.",
    "why": "Sandwiching and lowering removed; still shows the press closed.",
-   "model": "flow_veo_3_1_lite_lower_priority",
+   "model": "flow_veo_3_1_lite",
    "hold_s": 5.95
   },
   "P3:04a": {
    "prompt": "Premium 3D cartoon in the HOS warm period palette. 1911, a bright Paris glass workshop: racks of clear laminated glass panes in neat rows. The only motion in the scene: sunlight glints along the panes. Camera: slow glide along the racks. One continuous shot. Stable warm light, zero flicker. Hands and props stay exactly where they are; nothing is picked up, turned over, handed over, torn, peeled or poured. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Orbit. No Explorer.",
    "why": "Removed the stamping and the dissolve (two scenes); the 1909 patent date goes in our overlay.",
-   "model": "flow_veo_3_1_lite_lower_priority",
+   "model": "flow_veo_3_1_lite",
    "hold_s": 6.0
   },
   "P3:04b.1": {
    "prompt": "Premium 3D cartoon in the HOS warm period palette. Early 1910s, a European motor workshop: a heavy laminated glass pane rests on a stand beside an open brass-radiator car frame, a coachbuilder in an apron frowning beside a tall stack of coins. The only motion in the scene: the coachbuilder shakes his head once. Camera: slow medium dolly. One continuous shot. Stable warm light, zero flicker. Hands and props stay exactly where they are; nothing is picked up, turned over, handed over, torn, peeled or poured. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Orbit. No Explorer.",
    "why": "Holding and pointing removed; one head shake.",
-   "model": "flow_veo_3_1_lite_lower_priority",
+   "model": "flow_veo_3_1_lite",
    "hold_s": 5.05
   },
   "P3:04b.2": {
    "prompt": "Premium 3D cartoon in the HOS warm period palette. About 1916, a French army supply room: canvas First World War gas masks rest on a wooden table, their round laminated glass eyepieces clear and intact. Nothing in the scene moves; only the camera moves. Camera: slow close push-in. One continuous shot. Stable warm light, zero flicker. Hands and props stay exactly where they are; nothing is picked up, turned over, handed over, torn, peeled or poured. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Orbit. No Explorer.",
    "why": "Year and place named; no combat.",
-   "model": "flow_veo_3_1_lite_lower_priority",
+   "model": "flow_veo_3_1_lite",
    "hold_s": 4.6
   },
   "P3:04b.3": {
-   "prompt": "Premium 3D cartoon in the HOS warm period palette. Late 1920s, a tree-lined European avenue: a touring car with a curved laminated windscreen drives gently along in warm afternoon sun. Nothing in the scene moves; only the camera moves. Camera: smooth tracking shot alongside. One continuous shot. Stable warm light, zero flicker. Hands and props stay exactly where they are; nothing is picked up, turned over, handed over, torn, peeled or poured. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Orbit. No Explorer.",
-   "why": "Year and place named (script VISUAL MUST names 1920s motorcar windscreens).",
-   "model": "flow_veo_3_1_lite_lower_priority",
+   "prompt": "Premium 3D cartoon in the HOS warm period palette. Late 1920s, a tree-lined European avenue: a touring car with a flat laminated windscreen in warm afternoon sun. The only motion in the scene: the touring car glides gently forward along the avenue. Camera: smooth tracking shot alongside. One continuous shot. Stable warm light, zero flicker. Hands and props stay exactly where they are; nothing is picked up, turned over, handed over, torn, peeled or poured. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Orbit. No Explorer.",
+   "why": "Year and place named (script VISUAL MUST names 1920s motorcar windscreens). Car motion is the one motion; flat period windscreen (Chief J6867 fault 2).",
+   "model": "flow_veo_3_1_lite",
    "hold_s": 4.06
   },
   "P3:04c.1": {
    "prompt": "Premium 3D cartoon in the HOS warm period palette. A warm present-day studio showcase table: a small brass-and-bakelite circuit, a dark leather-tough rubber strip and a spiderweb-cracked round flask side by side in golden light. Nothing in the scene moves; only the camera moves. Camera: slow tracking shot along the table. One continuous shot. Stable warm light, zero flicker. Hands and props stay exactly where they are; nothing is picked up, turned over, handed over, torn, peeled or poured. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Orbit. No Explorer.",
    "why": "Removed the colour-banded resistor.",
-   "model": "flow_veo_3_1_lite_lower_priority",
+   "model": "flow_veo_3_1_lite",
    "hold_s": 4.05
   },
   "P3:04c.2": {
    "prompt": "Premium 3D cartoon in the HOS warm period palette. A present-day studio showcase table leading to a shadowed wooden laboratory shelf: a round glass Petri dish rests on the shelf. The only motion in the scene: dust motes drift. Camera: smooth slow slide from the table to the shelf. One continuous shot. Stable warm light, zero flicker. Hands and props stay exactly where they are; nothing is picked up, turned over, handed over, torn, peeled or poured. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Orbit. No Explorer.",
    "why": "Place named.",
-   "model": "flow_veo_3_1_lite_lower_priority",
+   "model": "flow_veo_3_1_lite",
    "hold_s": 4.42
   },
   "P3:04c.3": {
    "prompt": "Premium 3D cartoon in the HOS warm period palette. 1929 to 1940, a shadowed London laboratory shelf: a lone glass Petri dish beside a closed burgundy journal with a blank cover, dust on the glass lid. The only motion in the scene: dust settles slowly. Camera: slow push-in. One continuous shot. Stable warm light, zero flicker. Hands and props stay exactly where they are; nothing is picked up, turned over, handed over, torn, peeled or poured. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Orbit. No Explorer.",
    "why": "Year and place named.",
-   "model": "flow_veo_3_1_lite_lower_priority",
+   "model": "flow_veo_3_1_lite",
    "hold_s": 4.03
   },
   "P4:02.1": {
-   "prompt": "Premium 3D cartoon in the HOS warm period palette. September 1928, St Mary's Hospital basement laboratory, London: a Scottish bacteriologist in his late forties, swept-back hair, tweed jacket and bow tie, stands in his untidy lab of stacked glass dishes by a tall open window. The only motion in the scene: sunlight falls through the window. Camera: slow push-in. One continuous shot. Stable warm light, zero flicker. Hands and props stay exactly where they are; nothing is picked up, turned over, handed over, torn, peeled or poured. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Orbit. No Explorer.",
-   "why": "Real name removed; walking in removed.",
-   "model": "flow_veo_3_1_lite_lower_priority",
+   "prompt": "Premium 3D cartoon in the HOS warm period palette. September 1928, a London hospital laboratory: a Scottish bacteriologist in his late forties, swept-back hair, tweed jacket and bow tie, stands in his untidy lab of stacked glass dishes by a tall open window. The only motion in the scene: sunlight falls through the window. Camera: slow push-in. One continuous shot. Stable warm light, zero flicker. Hands and props stay exactly where they are; nothing is picked up, turned over, handed over, torn, peeled or poured. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Orbit. No Explorer.",
+   "why": "Real name removed; walking in removed. Hospital name removed (Chief J6867 fault 1).",
+   "model": "flow_veo_3_1_lite",
    "hold_s": 6.0
   },
   "P4:02.2": {
-   "prompt": "Premium 3D cartoon in the HOS warm period palette. September 1928, St Mary's Hospital basement laboratory, London: a leather holiday satchel already on a cluttered bench of glass culture dishes and brass microscopes, a bacteriologist in tweed beside it. The only motion in the scene: he glances at the dishes. Camera: slow medium push. One continuous shot. Stable warm light, zero flicker. Hands and props stay exactly where they are; nothing is picked up, turned over, handed over, torn, peeled or poured. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Orbit. No Explorer.",
-   "why": "Setting the satchel down removed; name removed.",
-   "model": "flow_veo_3_1_lite_lower_priority",
+   "prompt": "Premium 3D cartoon in the HOS warm period palette. September 1928, a London hospital laboratory: a leather holiday satchel already on a cluttered bench of glass culture dishes and brass microscopes, a bacteriologist in tweed beside it. The only motion in the scene: he glances at the dishes. Camera: slow medium push. One continuous shot. Stable warm light, zero flicker. Hands and props stay exactly where they are; nothing is picked up, turned over, handed over, torn, peeled or poured. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Orbit. No Explorer.",
+   "why": "Setting the satchel down removed; name removed. Hospital name removed (Chief J6867 fault 1).",
+   "model": "flow_veo_3_1_lite",
    "hold_s": 5.92
   },
   "P4:02a.1": {
-   "prompt": "Premium 3D cartoon in the HOS warm period palette. September 1928, St Mary's Hospital laboratory, London: a tall stack of glass culture plates of pale amber agar dotted with tiny golden bacterial colonies on a bench beside a wash basin. Nothing in the scene moves; only the camera moves. Camera: slow glide along the stack. One continuous shot. Stable warm light, zero flicker. Hands and props stay exactly where they are; nothing is picked up, turned over, handed over, torn, peeled or poured. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Orbit. No Explorer.",
-   "why": "Lifting plates one by one removed; name removed.",
-   "model": "flow_veo_3_1_lite_lower_priority",
+   "prompt": "Premium 3D cartoon in the HOS warm period palette. September 1928, a London hospital laboratory: a tall stack of glass culture plates of pale amber agar dotted with tiny golden bacterial colonies on a bench beside a wash basin. Nothing in the scene moves; only the camera moves. Camera: slow glide along the stack. One continuous shot. Stable warm light, zero flicker. Hands and props stay exactly where they are; nothing is picked up, turned over, handed over, torn, peeled or poured. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Orbit. No Explorer.",
+   "why": "Lifting plates one by one removed; name removed. Hospital name removed (Chief J6867 fault 1).",
+   "model": "flow_veo_3_1_lite",
    "hold_s": 5.82
   },
   "P4:02a.2": {
-   "prompt": "Premium 3D cartoon in the HOS warm period palette. September 1928, St Mary's Hospital laboratory, London: a bacteriologist's hand holds a glass Petri dish still in bright sunlight, a fuzzy blue-green mould speck near its rim. Nothing in the scene moves; only the camera moves. Camera: slow push-in to the mould. One continuous shot. Stable warm light, zero flicker. Hands and props stay exactly where they are; nothing is picked up, turned over, handed over, torn, peeled or poured. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Orbit. No Explorer.",
-   "why": "Lifting removed; name removed.",
-   "model": "flow_veo_3_1_lite_lower_priority",
+   "prompt": "Premium 3D cartoon in the HOS warm period palette. September 1928, a London hospital laboratory: a bacteriologist's hand holds a glass Petri dish still in bright sunlight, a fuzzy blue-green mould speck near its rim. Nothing in the scene moves; only the camera moves. Camera: slow push-in to the mould. One continuous shot. Stable warm light, zero flicker. Hands and props stay exactly where they are; nothing is picked up, turned over, handed over, torn, peeled or poured. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Orbit. No Explorer.",
+   "why": "Lifting removed; name removed. Hospital name removed (Chief J6867 fault 1).",
+   "model": "flow_veo_3_1_lite",
    "hold_s": 5.8
   },
   "P4:02b": {
-   "prompt": "Premium 3D cartoon in the HOS warm period palette. September 1928, St Mary's Hospital laboratory, London: macro of an open Petri dish, a fuzzy blue-green mould colony on amber agar. The only motion in the scene: a clear ring slowly widens around it as nearby golden bacterial dots fade. Camera: very slow macro push. One continuous shot. Stable warm light, zero flicker. Hands and props stay exactly where they are; nothing is picked up, turned over, handed over, torn, peeled or poured. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Orbit. No Explorer.",
-   "why": "Year and place named.",
-   "model": "flow_veo_3_1_lite_lower_priority",
+   "prompt": "Premium 3D cartoon in the HOS warm period palette. September 1928, a London hospital laboratory: macro of an open Petri dish, a fuzzy blue-green mould colony on amber agar. The only motion in the scene: a clear ring slowly widens around it as nearby golden bacterial dots fade. Camera: very slow macro push. One continuous shot. Stable warm light, zero flicker. Hands and props stay exactly where they are; nothing is picked up, turned over, handed over, torn, peeled or poured. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Orbit. No Explorer.",
+   "why": "Year and place named. Hospital name removed (Chief J6867 fault 1).",
+   "model": "flow_veo_3_1_lite",
    "hold_s": 6.0
   },
   "P4:02c.1": {
-   "prompt": "Premium 3D cartoon in the HOS warm period palette. 1928, St Mary's Hospital laboratory, London: a rack of clear test tubes of golden mould broth beside the Petri dish, a slender glass pipette resting on the bench. Nothing in the scene moves; only the camera moves. Camera: slow glide along the rack. One continuous shot. Stable warm light, zero flicker. Hands and props stay exactly where they are; nothing is picked up, turned over, handed over, torn, peeled or poured. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Orbit. No Explorer.",
-   "why": "Drawing and dripping with the pipette removed (pouring).",
-   "model": "flow_veo_3_1_lite_lower_priority",
+   "prompt": "Premium 3D cartoon in the HOS warm period palette. 1928, a London hospital laboratory: a rack of clear test tubes of golden mould broth beside the Petri dish, a slender glass pipette resting on the bench. Nothing in the scene moves; only the camera moves. Camera: slow glide along the rack. One continuous shot. Stable warm light, zero flicker. Hands and props stay exactly where they are; nothing is picked up, turned over, handed over, torn, peeled or poured. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Orbit. No Explorer.",
+   "why": "Drawing and dripping with the pipette removed (pouring). Hospital name removed (Chief J6867 fault 1).",
+   "model": "flow_veo_3_1_lite",
    "hold_s": 4.86
   },
   "P4:02c.2": {
-   "prompt": "Premium 3D cartoon in the HOS warm period palette. 1929, St Mary's Hospital laboratory, London: a fountain pen resting on blank cream manuscript sheets beside a clear broth flask and a Petri dish. Nothing in the scene moves; only the camera moves. Camera: slow push-in on the sheets. One continuous shot. Stable warm light, zero flicker. Hands and props stay exactly where they are; nothing is picked up, turned over, handed over, torn, peeled or poured. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Orbit. No Explorer.",
-   "why": "Writing removed (handled pen; writing makes text).",
-   "model": "flow_veo_3_1_lite_lower_priority",
+   "prompt": "Premium 3D cartoon in the HOS warm period palette. 1929, a London hospital laboratory: a fountain pen resting on blank cream manuscript sheets beside a clear broth flask and a Petri dish. Nothing in the scene moves; only the camera moves. Camera: slow push-in on the sheets. One continuous shot. Stable warm light, zero flicker. Hands and props stay exactly where they are; nothing is picked up, turned over, handed over, torn, peeled or poured. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Orbit. No Explorer.",
+   "why": "Writing removed (handled pen; writing makes text). Hospital name removed (Chief J6867 fault 1).",
+   "model": "flow_veo_3_1_lite",
    "hold_s": 4.29
   },
   "P4:02c.3": {
    "prompt": "Premium 3D cartoon in the HOS warm period palette. 1929, a London medical library: a dark-cloth bound journal lies on an oak reading table beside folded spectacles in afternoon sun. Nothing in the scene moves; only the camera moves. Camera: slow push-in. One continuous shot. Stable warm light, zero flicker. Hands and props stay exactly where they are; nothing is picked up, turned over, handed over, torn, peeled or poured. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Orbit. No Explorer.",
    "why": "Setting down removed.",
-   "model": "flow_veo_3_1_lite_lower_priority",
+   "model": "flow_veo_3_1_lite",
    "hold_s": 4.55
   },
   "P4:03.1": {
    "prompt": "Premium 3D cartoon in the HOS warm period palette. 1929, a London medical library: a dark-cloth journal in a tight row of tall leather volumes on a high oak shelf. The only motion in the scene: the window light slowly dims. Camera: slow push-in on the row. One continuous shot. Stable warm light, zero flicker. Hands and props stay exactly where they are; nothing is picked up, turned over, handed over, torn, peeled or poured. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Orbit. No Explorer.",
    "why": "Sliding onto the shelf removed.",
-   "model": "flow_veo_3_1_lite_lower_priority",
+   "model": "flow_veo_3_1_lite",
    "hold_s": 4.35
   },
   "P4:03.2": {
    "prompt": "Premium 3D cartoon in the HOS warm period palette. 1930s, a London laboratory bench in cool daylight: a small glass flask of amber mould extract, faintly cloudy, droplets on its neck. The only motion in the scene: the liquid turns a little cloudier. Camera: slow close push. One continuous shot. Stable warm light, zero flicker. Hands and props stay exactly where they are; nothing is picked up, turned over, handed over, torn, peeled or poured. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Orbit. No Explorer.",
    "why": "Year and place named.",
-   "model": "flow_veo_3_1_lite_lower_priority",
+   "model": "flow_veo_3_1_lite",
    "hold_s": 4.71
   },
   "P4:03.3": {
    "prompt": "Premium 3D cartoon in the HOS warm period palette. 1930s, a London medical library: a dark-cloth journal untouched on a high oak shelf. The only motion in the scene: shafts of window light sweep slowly across it. Camera: slow push-in. One continuous shot. Stable warm light, zero flicker. Hands and props stay exactly where they are; nothing is picked up, turned over, handed over, torn, peeled or poured. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Orbit. No Explorer.",
    "why": "Year and place named.",
-   "model": "flow_veo_3_1_lite_lower_priority",
+   "model": "flow_veo_3_1_lite",
    "hold_s": 4.01
   },
   "P4:04.1": {
-   "prompt": "Premium 3D cartoon in the HOS warm period palette. 1940, the Sir William Dunn School of Pathology, Oxford: a stone-walled laboratory of glass culture flasks, tall glass columns and brass clamps, three scientists in white coats around a timber bench. Nothing in the scene moves; only the camera moves. Camera: slow establishing push-in. One continuous shot. Stable warm light, zero flicker. Hands and props stay exactly where they are; nothing is picked up, turned over, handed over, torn, peeled or poured. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Orbit. No Explorer.",
-   "why": "Year and place named.",
-   "model": "flow_omni_1_2_flash",
+   "prompt": "Premium 3D cartoon in the HOS warm period palette. 1940, a stone-walled pathology laboratory in Oxford: a laboratory of glass culture flasks, tall glass columns and brass clamps, three scientists in white coats around a timber bench. Nothing in the scene moves; only the camera moves. Camera: slow establishing push-in. One continuous shot. Stable warm light, zero flicker. Hands and props stay exactly where they are; nothing is picked up, turned over, handed over, torn, peeled or poured. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Orbit. No Explorer.",
+   "why": "Year and place named; institution name removed (Chief J6867 fault 1).",
+   "model": "flow_veo_3_1_lite",
    "hold_s": 4.49
   },
   "P4:04.2": {
    "prompt": "Premium 3D cartoon in the HOS warm period palette. 1940, a pathology laboratory in Oxford: an Australian pathologist in his early forties, neat side-parted hair and a white coat, points at a flask of pale broth while a dark-haired biochemist with a moustache stands at a glass burette. Nothing in the scene moves; only the camera moves. Camera: slow medium push. One continuous shot. Stable warm light, zero flicker. Hands and props stay exactly where they are; nothing is picked up, turned over, handed over, torn, peeled or poured. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Orbit. No Explorer.",
    "why": "Two real names removed; adjusting removed, one point held.",
-   "model": "flow_omni_1_2_flash",
+   "model": "flow_veo_3_1_lite",
    "hold_s": 4.22
   },
   "P4:04.3": {
    "prompt": "Premium 3D cartoon in the HOS warm period palette. 1940, a pathology laboratory in Oxford: a lean young biologist in a white coat stands with his hands resting on an apparatus of rubber tubing and glass valves, two colleagues leaning in. Nothing in the scene moves; only the camera moves. Camera: slow push-in on the apparatus. One continuous shot. Stable warm light, zero flicker. Hands and props stay exactly where they are; nothing is picked up, turned over, handed over, torn, peeled or poured. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Orbit. No Explorer.",
    "why": "Real name removed; fitting tubing removed.",
-   "model": "flow_omni_1_2_flash",
+   "model": "flow_veo_3_1_lite",
    "hold_s": 4.04
   },
   "P4:04a": {
    "prompt": "Premium 3D cartoon in the HOS warm period palette. 1940, a pathology laboratory in Oxford: a glass extraction rig of tall columns with clear liquid layers. The only motion in the scene: golden-amber drops fall steadily into a small collection flask. Camera: slow close push. One continuous shot. Stable warm light, zero flicker. Hands and props stay exactly where they are; nothing is picked up, turned over, handed over, torn, peeled or poured. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Orbit. No Explorer.",
    "why": "Year and place named; no person handles anything.",
-   "model": "flow_omni_1_2_flash",
+   "model": "flow_veo_3_1_lite",
    "hold_s": 5.72
   },
   "P4:04b.1": {
    "prompt": "Premium 3D cartoon in the HOS warm period palette. May 1940, a pathology laboratory in Oxford on a Saturday morning: two wire cages on a bench, four white mice in each, a small clear vial between them. The only motion in the scene: the mice sniff about. Camera: slow push-in. One continuous shot. Stable warm light, zero flicker. Hands and props stay exactly where they are; nothing is picked up, turned over, handed over, torn, peeled or poured. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Orbit. No Explorer.",
    "why": "Year and place named.",
-   "model": "flow_veo_3_1_lite_lower_priority",
+   "model": "flow_veo_3_1_lite",
    "hold_s": 4.04
   },
   "P4:04b.2": {
    "prompt": "Premium 3D cartoon in the HOS warm period palette. May 1940, a pathology laboratory in Oxford: a small amber vial and a glass syringe lying beside the right-hand cage of four white mice, the left-hand cage beside it. Nothing in the scene moves; only the camera moves. Camera: slow push-in on the right-hand cage. One continuous shot. Stable warm light, zero flicker. Hands and props stay exactly where they are; nothing is picked up, turned over, handed over, torn, peeled or poured. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Orbit. No Explorer.",
    "why": "Lifting and measuring a dose removed; name removed.",
-   "model": "flow_veo_3_1_lite_lower_priority",
+   "model": "flow_veo_3_1_lite",
    "hold_s": 5.96
   },
   "P4:04c.1": {
    "prompt": "Premium 3D cartoon in the HOS warm period palette. May 1940, a pathology laboratory in Oxford at Sunday dawn: the left-hand cage covered by a folded white linen cloth, cool light on the bench. Nothing in the scene moves; only the camera moves. Camera: slow push-in. One continuous shot. Stable warm light, zero flicker. Hands and props stay exactly where they are; nothing is picked up, turned over, handed over, torn, peeled or poured. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Orbit. No Explorer.",
    "why": "Year and place named.",
-   "model": "flow_veo_3_1_lite_lower_priority",
+   "model": "flow_veo_3_1_lite",
    "hold_s": 4.22
   },
   "P4:04c.2": {
    "prompt": "Premium 3D cartoon in the HOS warm period palette. May 1940, a pathology laboratory in Oxford at sunrise: four healthy white mice in the right-hand cage, a pathologist in a white coat soft in the background. The only motion in the scene: the mice groom and scurry. Camera: slow push-in on the cage. One continuous shot. Stable warm light, zero flicker. Hands and props stay exactly where they are; nothing is picked up, turned over, handed over, torn, peeled or poured. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Orbit. No Explorer.",
    "why": "Real name removed.",
-   "model": "flow_veo_3_1_lite_lower_priority",
+   "model": "flow_veo_3_1_lite",
    "hold_s": 4.0
   },
   "P4:04d.1": {
    "prompt": "Premium 3D cartoon in the HOS warm period palette. August 1940, a sunlit study desk in Oxford: an open medical journal with blank cream pages beside a tiny vial of purified penicillin. Nothing in the scene moves; only the camera moves. Camera: slow push-in. One continuous shot. Stable warm light, zero flicker. Hands and props stay exactly where they are; nothing is picked up, turned over, handed over, torn, peeled or poured. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Orbit. No Explorer.",
    "why": "Year and place named; pages stay blank.",
-   "model": "flow_veo_3_1_lite_lower_priority",
+   "model": "flow_veo_3_1_lite",
    "hold_s": 4.1
   },
   "P4:04d.2": {
    "prompt": "Premium 3D cartoon in the HOS warm period palette. February 1941, a hospital ward in Oxford: a British police constable's helmet on a wooden chair beside a bed of crisp white linen and a glass medicine tray. The only motion in the scene: morning light moves softly over the linen. Camera: slow push-in. One continuous shot. Stable warm light, zero flicker. Hands and props stay exactly where they are; nothing is picked up, turned over, handed over, torn, peeled or poured. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Orbit. No Explorer.",
    "why": "Kept; wording aligned.",
-   "model": "flow_veo_3_1_lite_lower_priority",
+   "model": "flow_veo_3_1_lite",
    "hold_s": 4.6
   },
   "P4:04d.3": {
    "prompt": "Premium 3D cartoon in the HOS warm period palette. 1944, an American penicillin production laboratory: rows of clear glass vials standing on a long sunlit tray. Nothing in the scene moves; only the camera moves. Camera: smooth glide along the rows. One continuous shot. Stable warm light, zero flicker. Hands and props stay exactly where they are; nothing is picked up, turned over, handed over, torn, peeled or poured. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Orbit. No Explorer.",
    "why": "Vials no longer move by themselves; year and place named.",
-   "model": "flow_veo_3_1_lite_lower_priority",
+   "model": "flow_veo_3_1_lite",
    "hold_s": 5.66
   },
   "P4:04d.4": {
    "prompt": "Premium 3D cartoon in the HOS warm period palette. December 1945, Stockholm: three plain gold medals with no lettering in open crimson velvet cases on a polished oak table. Nothing in the scene moves; only the camera moves. Camera: slow push-in in warm light. One continuous shot. Stable warm light, zero flicker. Hands and props stay exactly where they are; nothing is picked up, turned over, handed over, torn, peeled or poured. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Orbit. No Explorer.",
    "why": "Year and place named; medals stay unlettered.",
-   "model": "flow_veo_3_1_lite_lower_priority",
+   "model": "flow_veo_3_1_lite",
    "hold_s": 5.96
   },
   "P4:04e.1": {
    "prompt": "Premium 3D cartoon in the HOS warm period palette. A present-day sunlit office: a tidy wooden desk with a brass lamp, pencils and an open blank paper notebook. Nothing in the scene moves; only the camera moves. Camera: slow glide across the desk. One continuous shot. Stable warm light, zero flicker. Hands and props stay exactly where they are; nothing is picked up, turned over, handed over, torn, peeled or poured. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Orbit. No Explorer.",
    "why": "Removed the vial-to-desk transition (two scenes); place named.",
-   "model": "flow_veo_3_1_lite_lower_priority",
+   "model": "flow_veo_3_1_lite",
    "hold_s": 5.7
   },
   "P4:04e.2": {
    "prompt": "Premium 3D cartoon in the HOS warm period palette. A present-day sunlit office: a single canary-yellow square paper note stuck to the corner edge of a wooden desk. The only motion in the scene: its free edge flutters slightly in a breeze. Camera: slow push-in. One continuous shot. Stable warm light, zero flicker. Hands and props stay exactly where they are; nothing is picked up, turned over, handed over, torn, peeled or poured. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Orbit. No Explorer.",
    "why": "Place named.",
-   "model": "flow_veo_3_1_lite_lower_priority",
+   "model": "flow_veo_3_1_lite",
    "hold_s": 4.98
   },
   "P5:02": {
    "prompt": "Premium 3D cartoon in the HOS warm period palette. 1968, a chemistry laboratory in Minnesota: a senior chemist in his late twenties, short hair, glasses and a white coat, looks at a beaker of pale polymer liquid on the bench beside a microscope. Nothing in the scene moves; only the camera moves. Camera: slow push-in. One continuous shot. Stable warm light, zero flicker. Hands and props stay exactly where they are; nothing is picked up, turned over, handed over, torn, peeled or poured. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Orbit. No Explorer.",
    "why": "Real name removed.",
-   "model": "flow_veo_3_1_lite_lower_priority",
+   "model": "flow_veo_3_1_lite",
    "hold_s": 5.63
   },
   "P5:02a.1": {
    "prompt": "Premium 3D cartoon in the HOS warm period palette. 1968, a laboratory in Minnesota, seen through a microscope: smooth translucent glassy spheres in a clear liquid film. The only motion in the scene: the spheres drift and nudge each other. Camera: slow macro drift. One continuous shot. Stable warm light, zero flicker. Hands and props stay exactly where they are; nothing is picked up, turned over, handed over, torn, peeled or poured. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Orbit. No Explorer.",
    "why": "Year and place named.",
-   "model": "flow_veo_3_1_lite_lower_priority",
+   "model": "flow_veo_3_1_lite",
    "hold_s": 4.01
   },
   "P5:02a.2": {
    "prompt": "Premium 3D cartoon in the HOS warm period palette. 1968, Minnesota, under a microscope: springy round translucent spheres resting on woven cream paper fibres. Nothing in the scene moves; only the camera moves. Camera: slow macro glide. One continuous shot. Stable warm light, zero flicker. Hands and props stay exactly where they are; nothing is picked up, turned over, handed over, torn, peeled or poured. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Orbit. No Explorer.",
    "why": "Squishing and rebounding removed; spheres stay round.",
-   "model": "flow_veo_3_1_lite_lower_priority",
+   "model": "flow_veo_3_1_lite",
    "hold_s": 4.06
   },
   "P5:02b": {
    "prompt": "Premium 3D cartoon in the HOS warm period palette. 1968, a laboratory bench in Minnesota: a small coated paper slip lying on an open cream page, one corner lifted and clean, a fingertip resting beside it. Nothing in the scene moves; only the camera moves. Camera: slow close push-in. One continuous shot. Stable warm light, zero flicker. Hands and props stay exactly where they are; nothing is picked up, turned over, handed over, torn, peeled or poured. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Orbit. No Explorer.",
    "why": "Pressing and peeling removed; the still shows the lifted corner and no smear.",
-   "model": "flow_veo_3_1_lite_lower_priority",
+   "model": "flow_veo_3_1_lite",
    "hold_s": 4.0
   },
   "P5:02c.1": {
    "prompt": "Premium 3D cartoon in the HOS warm period palette. 1968, Minnesota, macro cross-section: round translucent spheres like tiny marbles along the underside of a paper sheet, keeping their round shape. Nothing in the scene moves; only the camera moves. Camera: slow side macro glide. One continuous shot. Stable warm light, zero flicker. Hands and props stay exactly where they are; nothing is picked up, turned over, handed over, torn, peeled or poured. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Orbit. No Explorer.",
    "why": "Year and place named.",
-   "model": "flow_veo_3_1_lite_lower_priority",
+   "model": "flow_veo_3_1_lite",
    "hold_s": 5.46
   },
   "P5:02c.2": {
    "prompt": "Premium 3D cartoon in the HOS warm period palette. 1968, Minnesota, macro cross-section: round translucent spheres between two paper sheets, touching the lower sheet only at tiny contact points. Nothing in the scene moves; only the camera moves. Camera: slow macro push on a contact point. One continuous shot. Stable warm light, zero flicker. Hands and props stay exactly where they are; nothing is picked up, turned over, handed over, torn, peeled or poured. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Orbit. No Explorer.",
    "why": "Pressing removed; the still shows the tiny contact points.",
-   "model": "flow_veo_3_1_lite_lower_priority",
+   "model": "flow_veo_3_1_lite",
    "hold_s": 4.42
   },
   "P5:02c.3": {
@@ -659,145 +660,145 @@
   "P5:02d.1": {
    "prompt": "Premium 3D cartoon in the HOS warm period palette. 1972, an office in Minnesota: a small corked jar of glossy adhesive beside a cream folder with a plain blank stamp on a desk. Nothing in the scene moves; only the camera moves. Camera: slow push-in. One continuous shot. Stable warm light, zero flicker. Hands and props stay exactly where they are; nothing is picked up, turned over, handed over, torn, peeled or poured. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Orbit. No Explorer.",
    "why": "Kept; wording aligned.",
-   "model": "flow_veo_3_1_lite_lower_priority",
+   "model": "flow_veo_3_1_lite",
    "hold_s": 4.0
   },
   "P5:02d.2": {
    "prompt": "Premium 3D cartoon in the HOS warm period palette. 1970s, a wood-panelled seminar room in Minnesota: a chemist in a white coat holds a paper strip still at the front while seated colleagues look puzzled. The only motion in the scene: the colleagues tilt their heads. Camera: slow push-in. One continuous shot. Stable warm light, zero flicker. Hands and props stay exactly where they are; nothing is picked up, turned over, handed over, torn, peeled or poured. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Orbit. No Explorer.",
    "why": "Real name and the demonstration removed; one small motion.",
-   "model": "flow_veo_3_1_lite_lower_priority",
+   "model": "flow_veo_3_1_lite",
    "hold_s": 4.02
   },
   "P5:03a.1": {
    "prompt": "Premium 3D cartoon in the HOS warm period palette. 1974, a sunlit wooden church choir loft in Minnesota: an engineer in his early forties, short hair, glasses and a cardigan, stands among choir singers holding an open clothbound hymnal. The only motion in the scene: he looks down at the page. Camera: slow push-in. One continuous shot. Stable warm light, zero flicker. Hands and props stay exactly where they are; nothing is picked up, turned over, handed over, torn, peeled or poured. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Orbit. No Explorer.",
    "why": "Real name removed; 'Art' removed.",
-   "model": "flow_veo_3_1_lite_lower_priority",
+   "model": "flow_veo_3_1_lite",
    "hold_s": 4.0
   },
   "P5:03a.2": {
    "prompt": "Premium 3D cartoon in the HOS warm period palette. 1974, a church choir loft in Minnesota: an engineer holds an open hymnal still, three loose paper bookmarks lying on the wooden floor at his feet. The only motion in the scene: he frowns. Camera: slow tilt from the hymnal down to the bookmarks. One continuous shot. Stable warm light, zero flicker. Hands and props stay exactly where they are; nothing is picked up, turned over, handed over, torn, peeled or poured. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Orbit. No Explorer.",
    "why": "Falling bookmarks removed; the still shows them on the floor.",
-   "model": "flow_veo_3_1_lite_lower_priority",
+   "model": "flow_veo_3_1_lite",
    "hold_s": 5.61
   },
   "P5:03b.1": {
    "prompt": "Premium 3D cartoon in the HOS warm period palette. 1974, an engineering lab bench in Minnesota: narrow paper strips laid out beside a jar of clear adhesive with a small brush resting in it, an engineer in a cardigan smiling. Nothing in the scene moves; only the camera moves. Camera: slow push-in on the strips. One continuous shot. Stable warm light, zero flicker. Hands and props stay exactly where they are; nothing is picked up, turned over, handed over, torn, peeled or poured. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Orbit. No Explorer.",
    "why": "Dipping and coating removed; names removed.",
-   "model": "flow_veo_3_1_lite_lower_priority",
+   "model": "flow_veo_3_1_lite",
    "hold_s": 4.03
   },
   "P5:03b.2": {
    "prompt": "Premium 3D cartoon in the HOS warm period palette. 1974, a lab bench in Minnesota: an open cream hymnal stands upright on the bench with a yellow paper bookmark stuck firmly at the top of one page. Nothing in the scene moves; only the camera moves. Camera: slow push-in on the bookmark. One continuous shot. Stable warm light, zero flicker. Hands and props stay exactly where they are; nothing is picked up, turned over, handed over, torn, peeled or poured. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Orbit. No Explorer.",
    "why": "Pressing, lifting and peeling removed; the still shows it holding.",
-   "model": "flow_veo_3_1_lite_lower_priority",
+   "model": "flow_veo_3_1_lite",
    "hold_s": 4.04
   },
   "P5:03.1": {
    "prompt": "Premium 3D cartoon in the HOS warm period palette. 1977, a quiet American stationery shop counter: untouched stacks of plain pale yellow note pads beside pens. The only motion in the scene: shoppers stroll past in the background. Camera: slow push-in. One continuous shot. Stable warm light, zero flicker. Hands and props stay exactly where they are; nothing is picked up, turned over, handed over, torn, peeled or poured. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Orbit. No Explorer.",
    "why": "Kept; wording aligned.",
-   "model": "flow_veo_3_1_lite_lower_priority",
+   "model": "flow_veo_3_1_lite",
    "hold_s": 4.46
   },
   "P5:03.2": {
    "prompt": "Premium 3D cartoon in the HOS warm period palette. 1978, a bright office floor in Boise, Idaho: stacks of canary-yellow sample note pads already on every wooden desk beside typewriters and in-trays. Nothing in the scene moves; only the camera moves. Camera: slow tracking shot along the desks. One continuous shot. Stable warm light, zero flicker. Hands and props stay exactly where they are; nothing is picked up, turned over, handed over, torn, peeled or poured. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Orbit. No Explorer.",
    "why": "Placing the stacks removed; place named.",
-   "model": "flow_veo_3_1_lite_lower_priority",
+   "model": "flow_veo_3_1_lite",
    "hold_s": 4.0
   },
   "P5:03.3": {
    "prompt": "Premium 3D cartoon in the HOS warm period palette. 1978, an office in Boise, Idaho: canary-yellow notes already stuck on manila folders, a desk lamp shade and a telephone. Nothing in the scene moves; only the camera moves. Camera: slow glide across the desk. One continuous shot. Stable warm light, zero flicker. Hands and props stay exactly where they are; nothing is picked up, turned over, handed over, torn, peeled or poured. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Orbit. No Explorer.",
    "why": "Peeling and sticking removed.",
-   "model": "flow_veo_3_1_lite_lower_priority",
+   "model": "flow_veo_3_1_lite",
    "hold_s": 4.44
   },
   "P5:03c": {
    "prompt": "Premium 3D cartoon in the HOS warm period palette. 1978, an office in Boise, Idaho: along a sunlit row of desks, smiling office workers hold canary-yellow note pads up still, one desk empty. The only motion in the scene: they smile. Camera: slow tracking shot along the row. One continuous shot. Stable warm light, zero flicker. Hands and props stay exactly where they are; nothing is picked up, turned over, handed over, torn, peeled or poured. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Orbit. No Explorer.",
    "why": "Raising removed; pads held still.",
-   "model": "flow_veo_3_1_lite_lower_priority",
+   "model": "flow_veo_3_1_lite",
    "hold_s": 5.86
   },
   "P5:03d.1": {
    "prompt": "Premium 3D cartoon in the HOS warm period palette. April 1980, a bright American stationery store: pyramids of canary-yellow square note pads fill a wooden display shelf. The only motion in the scene: shoppers walk toward the aisle. Camera: slow push-in. One continuous shot. Stable warm light, zero flicker. Hands and props stay exactly where they are; nothing is picked up, turned over, handed over, torn, peeled or poured. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Orbit. No Explorer.",
    "why": "Kept; wording aligned.",
-   "model": "flow_veo_3_1_lite_lower_priority",
+   "model": "flow_veo_3_1_lite",
    "hold_s": 4.01
   },
   "P5:03d.2": {
    "prompt": "Premium 3D cartoon in the HOS warm period palette. 1980, an American stationery store: a wooden shelf of canary-yellow note pads with gaps where pads have gone, a shopper's hand resting on one. Nothing in the scene moves; only the camera moves. Camera: slow glide along the shelf. One continuous shot. Stable warm light, zero flicker. Hands and props stay exactly where they are; nothing is picked up, turned over, handed over, torn, peeled or poured. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Orbit. No Explorer.",
    "why": "Lifting pads removed; gaps tell it.",
-   "model": "flow_veo_3_1_lite_lower_priority",
+   "model": "flow_veo_3_1_lite",
    "hold_s": 4.09
   },
   "P5:04": {
    "prompt": "Premium 3D cartoon in the HOS warm period palette. A warm present-day studio oak desk: a long unlettered cream parchment scroll lies already unrolled beside a brass compass and an inkwell. Nothing in the scene moves; only the camera moves. Camera: slow tracking shot left to right along the scroll. One continuous shot. Stable warm light, zero flicker. Hands and props stay exactly where they are; nothing is picked up, turned over, handed over, torn, peeled or poured. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Orbit. No Explorer.",
    "why": "Unrolling by itself removed.",
-   "model": "flow_veo_3_1_lite_lower_priority",
+   "model": "flow_veo_3_1_lite",
    "hold_s": 6.0
   },
   "P5:04a": {
    "prompt": "Premium 3D cartoon in the HOS warm period palette. A warm present-day studio oak desk: a small cast-iron stove model with a wisp of smoke, a spiderweb-cracked flask and a Petri dish with blue-green mould in a row. The only motion in the scene: the wisp of smoke rises. Camera: slow tracking shot along the row. One continuous shot. Stable warm light, zero flicker. Hands and props stay exactly where they are; nothing is picked up, turned over, handed over, torn, peeled or poured. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Orbit. No Explorer.",
    "why": "Props no longer glide past; the camera moves.",
-   "model": "flow_veo_3_1_lite_lower_priority",
+   "model": "flow_veo_3_1_lite",
    "hold_s": 4.62
   },
   "P5:05.1": {
-   "prompt": "Premium 3D cartoon in the HOS warm period palette. A warm present-day studio oak desk with an unrolled cream scroll: the young Explorer with messy wavy brown hair, round thin gold glasses, teal long coat, gold atom pin, tan waistcoat, brown bow tie and knitted gloves holds a canary-yellow paper square still in one hand. The only motion in the scene: he smiles. Camera: slow push-in. One continuous shot. Stable warm light, zero flicker. Hands and props stay exactly where they are; nothing is picked up, turned over, handed over, torn, peeled or poured. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Orbit.",
-   "why": "Peeling removed.",
-   "model": "flow_omni_1_2_flash",
+   "prompt": "Premium 3D cartoon in the HOS warm period palette. A warm present-day studio oak desk with an unrolled cream scroll: the young Explorer with messy wavy brown hair, round thin gold glasses, teal long coat, gold atom pin, tan waistcoat, brown bow tie and knitted gloves holds a canary-yellow paper square still in one hand. The only motion in the scene: he smiles. Camera: slow push-in. One continuous shot. Stable warm light, zero flicker. Hands and props stay exactly where they are; nothing is picked up, turned over, handed over, torn, peeled or poured. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Orbit. The Explorer exactly as the attached character sheet.",
+   "why": "Peeling removed. Character-sheet lock restored (Chief J6867 fault 3).",
+   "model": "flow_veo_3_1_lite",
    "hold_s": 4.01
   },
   "P5:05.2": {
-   "prompt": "Premium 3D cartoon in the HOS warm period palette. A warm present-day studio oak desk: a canary-yellow note stuck on the right end of an unrolled cream scroll, the young Explorer (messy wavy brown hair, round thin gold glasses, teal long coat, gold atom pin, tan waistcoat, brown bow tie) standing beside it. The only motion in the scene: he nods once. Camera: slow pull-back. One continuous shot. Stable warm light, zero flicker. Hands and props stay exactly where they are; nothing is picked up, turned over, handed over, torn, peeled or poured. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Orbit.",
-   "why": "Sticking and walking out removed.",
-   "model": "flow_omni_1_2_flash",
+   "prompt": "Premium 3D cartoon in the HOS warm period palette. A warm present-day studio oak desk: a canary-yellow note stuck on the right end of an unrolled cream scroll, the young Explorer (messy wavy brown hair, round thin gold glasses, teal long coat, gold atom pin, tan waistcoat, brown bow tie, knitted gloves) standing beside it. The only motion in the scene: he nods once. Camera: slow pull-back. One continuous shot. Stable warm light, zero flicker. Hands and props stay exactly where they are; nothing is picked up, turned over, handed over, torn, peeled or poured. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Orbit. The Explorer exactly as the attached character sheet.",
+   "why": "Sticking and walking out removed. Character-sheet lock restored (Chief J6867 fault 3). Knitted gloves kept for scene continuity.",
+   "model": "flow_veo_3_1_lite",
    "hold_s": 4.59
   },
   "P5:05a.1": {
    "prompt": "Premium 3D cartoon in the HOS warm period palette. 1945, a dim American radar testing laboratory: an engineer in a grey overcoat stands beside a brass-and-glass magnetron assembly in amber valve glow. Nothing in the scene moves; only the camera moves. Camera: slow push-in. One continuous shot. Stable warm light, zero flicker. Hands and props stay exactly where they are; nothing is picked up, turned over, handed over, torn, peeled or poured. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Orbit. No Explorer.",
    "why": "Kept; wording aligned.",
-   "model": "flow_omni_1_2_flash",
+   "model": "flow_veo_3_1_lite",
    "hold_s": 4.07
   },
   "P5:05a.2": {
    "prompt": "Premium 3D cartoon in the HOS warm period palette. 1945, an American radar laboratory: close on the pocket of a grey wool overcoat, a soft paper-wrapped chocolate bar sagging over its edge. Nothing in the scene moves; only the camera moves. Camera: slow push-in on the pocket. One continuous shot. Stable warm light, zero flicker. Hands and props stay exactly where they are; nothing is picked up, turned over, handed over, torn, peeled or poured. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Orbit. No Explorer.",
    "why": "Reaching in and pulling out removed; the still shows the melted bar.",
-   "model": "flow_veo_3_1_lite_lower_priority",
+   "model": "flow_veo_3_1_lite",
    "hold_s": 4.39
   },
   "P5:05a.3": {
    "prompt": "Premium 3D cartoon in the HOS warm period palette. 1945, an American radar laboratory: an engineer in a grey overcoat holds a softened chocolate bar still, beside a brass radar assembly. The only motion in the scene: he raises one eyebrow. Camera: slow push-in on his face. One continuous shot. Stable warm light, zero flicker. Hands and props stay exactly where they are; nothing is picked up, turned over, handed over, torn, peeled or poured. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Orbit. No Explorer.",
    "why": "Year and place named.",
-   "model": "flow_veo_3_1_lite_lower_priority",
+   "model": "flow_veo_3_1_lite",
    "hold_s": 4.42
   },
   "S01:R1": {
-   "prompt": "Premium 3D cartoon in the HOS warm period palette. 1956, an electronics workbench in Buffalo, New York: a brass-and-bakelite transistor circuit with an engineer's hand resting beside it, a curved period oscilloscope screen behind. The only motion in the scene: one golden heartbeat spike flashes across the screen. Camera: slow close push-in. One continuous shot. Stable warm light, zero flicker. Hands and props stay exactly where they are; nothing is picked up, turned over, handed over, torn, peeled or poured. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Orbit. No Explorer.",
+   "prompt": "Premium 3D cartoon in the HOS warm period palette. Vertical 9:16 full-bleed composition, subject centred. 1956, an electronics workbench in Buffalo, New York: a brass-and-bakelite transistor circuit with an engineer's hand resting beside it, a curved period oscilloscope screen behind. The only motion in the scene: one golden heartbeat spike flashes across the screen. Camera: slow close push-in. One continuous shot. Stable warm light, zero flicker. Hands and props stay exactly where they are; nothing is picked up, turned over, handed over, torn, peeled or poured. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Orbit. No Explorer.",
    "why": "Resistor push-in removed; resistor bands only in our graphic.",
-   "model": "flow_omni_1_2_flash",
+   "model": "flow_veo_3_1_lite",
    "hold_s": 4.46
   },
   "S01:R2": {
    "source_kind": "code_graphic",
-   "note": "Our own vertical graphic: the 10 kΩ and 1 MΩ resistors with our bands and 'x100'.",
+   "note": "Our own full-bleed vertical 9:16 animated graphic: the 10 kΩ and 1 MΩ resistors with our bands, '10 kΩ → 1 MΩ' then 'x100', text inside the 16:9 centre band, no static hold over 4.0 s. It absorbs S01:OV02 (dropped), so the values are not doubled.",
    "why": "Lifting from a tray is a handled action; the '100 times' line needs exact values.",
    "was": "flow_veo_3_1_lite_lower_priority"
   },
   "S01:R3": {
-   "prompt": "Premium 3D cartoon in the HOS warm period palette. 1956, an electronics workbench in Buffalo, New York: a curved period oscilloscope screen. The only motion in the scene: a sharp golden spike, a flat second, then another spike. Camera: slow push-in. One continuous shot. Stable warm light, zero flicker. Hands and props stay exactly where they are; nothing is picked up, turned over, handed over, torn, peeled or poured. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Orbit. No Explorer.",
+   "prompt": "Premium 3D cartoon in the HOS warm period palette. Vertical 9:16 full-bleed composition, subject centred. 1956, an electronics workbench in Buffalo, New York: a curved period oscilloscope screen. The only motion in the scene: a sharp golden spike, a flat second, then another spike. Camera: slow push-in. One continuous shot. Stable warm light, zero flicker. Hands and props stay exactly where they are; nothing is picked up, turned over, handed over, torn, peeled or poured. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Orbit. No Explorer.",
    "why": "Year and place named.",
-   "model": "flow_omni_1_2_flash",
+   "model": "flow_veo_3_1_lite",
    "hold_s": 5.1
   },
   "S01:R4": {
-   "prompt": "Premium 3D cartoon in the HOS warm period palette. June 1960, an operating theatre in Buffalo, New York: a gloved palm holds still a compact rounded epoxy-sealed pacemaker, a monitor glowing behind. Nothing in the scene moves; only the camera moves. Camera: slow close push-in. One continuous shot. Stable warm light, zero flicker. Hands and props stay exactly where they are; nothing is picked up, turned over, handed over, torn, peeled or poured. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Orbit. No Explorer.",
+   "prompt": "Premium 3D cartoon in the HOS warm period palette. Vertical 9:16 full-bleed composition, subject centred. June 1960, an operating theatre in Buffalo, New York: a gloved palm holds still a compact rounded epoxy-sealed pacemaker, a monitor glowing behind. Nothing in the scene moves; only the camera moves. Camera: slow close push-in. One continuous shot. Stable warm light, zero flicker. Hands and props stay exactly where they are; nothing is picked up, turned over, handed over, torn, peeled or poured. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Orbit. No Explorer.",
    "why": "Real name removed.",
-   "model": "flow_veo_3_1_lite_lower_priority",
+   "model": "flow_veo_3_1_lite",
    "hold_s": 4.78
   },
   "S02:R1": {
-   "prompt": "Premium 3D cartoon in the HOS warm period palette. A warm present-day studio desk: a canary-yellow paper square stuck on the right page of an open cream book, one corner lifted clean. Nothing in the scene moves; only the camera moves. Camera: very slow push-in. One continuous shot. Stable warm light, zero flicker. Hands and props stay exactly where they are; nothing is picked up, turned over, handed over, torn, peeled or poured. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Orbit. No Explorer.",
-   "why": "Test clip: the self-peeling note floated and grew beads. Now nothing moves but the camera.",
-   "model": "flow_veo_3_1_lite_lower_priority",
+   "prompt": "Premium 3D cartoon in the HOS warm period palette. Vertical 9:16 full-bleed composition, subject centred. A warm present-day studio desk: a canary-yellow paper square stuck on the right page of an open cream book, one corner lifted, the note stuck firmly to the page. The only motion in the scene: the lifted corner of the note flutters gently from the first second; no peeling. Camera: slow push-in. One continuous shot. Stable warm light, zero flicker. Hands and props stay exactly where they are; nothing is picked up, turned over, handed over, torn, peeled or poured. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Orbit. No Explorer.",
+   "why": "Test clip: the self-peeling note floated and grew beads. Now only the lifted corner flutters from the first second (Frame 0 already moving); no peeling (Chief J6867 fault 4).",
+   "model": "flow_veo_3_1_lite",
    "hold_s": 3.16
   },
   "S02:R2": {
@@ -807,16 +808,61 @@
    "was": "flow_veo_3_1_lite_lower_priority"
   },
   "S02:R3": {
-   "prompt": "Premium 3D cartoon in the HOS warm period palette. 1974, a church choir loft in Minnesota: an engineer in a cardigan holds an open hymnal upright with a yellow paper bookmark stuck at the top of the page. Nothing in the scene moves; only the camera moves. Camera: slow push-in on the bookmark. One continuous shot. Stable warm light, zero flicker. Hands and props stay exactly where they are; nothing is picked up, turned over, handed over, torn, peeled or poured. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Orbit. No Explorer.",
+   "prompt": "Premium 3D cartoon in the HOS warm period palette. Vertical 9:16 full-bleed composition, subject centred. 1974, a church choir loft in Minnesota: an engineer in a cardigan holds an open hymnal upright with a yellow paper bookmark stuck at the top of the page. Nothing in the scene moves; only the camera moves. Camera: slow push-in on the bookmark. One continuous shot. Stable warm light, zero flicker. Hands and props stay exactly where they are; nothing is picked up, turned over, handed over, torn, peeled or poured. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Orbit. No Explorer.",
    "why": "Pressing and tilting removed; real name removed.",
-   "model": "flow_veo_3_1_lite_lower_priority",
+   "model": "flow_veo_3_1_lite",
    "hold_s": 5.0
   },
   "S02:R4": {
-   "prompt": "Premium 3D cartoon in the HOS warm period palette. April 1980, an American stationery store: tall stacks of canary-yellow note pads on a wooden shelf, a shopper's hand resting on the top pad. Nothing in the scene moves; only the camera moves. Camera: slow push-in. One continuous shot. Stable warm light, zero flicker. Hands and props stay exactly where they are; nothing is picked up, turned over, handed over, torn, peeled or poured. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Orbit. No Explorer.",
+   "prompt": "Premium 3D cartoon in the HOS warm period palette. Vertical 9:16 full-bleed composition, subject centred. April 1980, an American stationery store: tall stacks of canary-yellow note pads on a wooden shelf, a shopper's hand resting on the top pad. Nothing in the scene moves; only the camera moves. Camera: slow push-in. One continuous shot. Stable warm light, zero flicker. Hands and props stay exactly where they are; nothing is picked up, turned over, handed over, torn, peeled or poured. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Orbit. No Explorer.",
    "why": "Lifting removed.",
-   "model": "flow_veo_3_1_lite_lower_priority",
+   "model": "flow_veo_3_1_lite",
    "hold_s": 4.87
   }
+ },
+ "overlay_changes": {
+  "P1:OV06": {
+   "action": "dropped",
+   "why": "absorbed into the P1:04b.2 graphic (Chief J6867 fault 5)"
+  },
+  "P1:OV07": {
+   "action": "moved",
+   "was": {
+    "film_in_s": 39.4,
+    "film_out_s": 42.2
+   },
+   "now": {
+    "film_in_s": 41.95,
+    "film_out_s": 43.55,
+    "duration_s": 1.6,
+    "spans_rows": [
+     "P1:04c.1"
+    ],
+    "crosses_cut": false
+   },
+   "why": "clear of the P1:04b.2 graphic (37.45-41.89 s) and ends before P1:OV08 at 43.70 s"
+  },
+  "S01:OV02": {
+   "action": "dropped",
+   "why": "absorbed into the S01:R2 graphic (Chief J6867 fault 5)"
+  }
+ },
+ "order": {
+  "first": "P1:01",
+  "rule": "P1:01 is made first, alone, to prove the oscilloscope glow. If it fails twice, stop the oscilloscope cluster and park it for the Chief.",
+  "oscilloscope_cluster": [
+   "P1:01",
+   "P1:02.1",
+   "P1:02.2",
+   "P1:04b.1",
+   "P1:04c.1",
+   "P1:04c.2",
+   "P1:04.1",
+   "P1:04.2",
+   "P1:04.3",
+   "P1:04d",
+   "S01:R1",
+   "S01:R3"
+  ]
  }
 }
