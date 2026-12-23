@@ -385,3 +385,18 @@ Recorded and spliced 23 December 2026 under Chief's 23 Dec 01:00Z ruling (`01_Sc
 - **Per-part `vo_check_py312.sh` (`v03` against `v03` script):** Zero flags on F1, F2, F3, or F4; Part 03 (`ch02.wav`) endpoint PASS `-88.8 dB`; Part 04 (`ch03.wav`, `2:26.54`, mean `-23.6 dB`, peak `-3.2 dB`, `126 wpm`, endpoint `-61.87 dB` PASS) has only settled J6690 Whisper flag `5:29` and untouched-audio Whisper chunk-shift flag at `1:44.28` (`as the shockwave swept past`, byte-identical to `v02`/`v01`, verified in `clip_06`). Full pasted outputs in `02_Voiceover/J3678/VO_STATUS_v03.md`.
 - **Short MP3 clips for `J6766` on NAS (`review_clips_v03/`):** `clip_01_f1_work_and_join3_v03.mp3` (`c5390823...`), `clip_02_f2_bainbridge_v03_spliced_in_ch03_v03.mp3` (`d6096948...`), `clip_03_f3_silent_spliced_in_ch03_v03.mp3` (`06304abe...`), `clip_04_f4_bethe_spliced_in_ch04_v03.mp3` (`6ce39869...`), `clip_05_part5_1m20s62_ch04_tail_v03.mp3` (`2f211749...`), plus optional `clip_06_ch03_1m44s_shockwave_untouched_v03.mp3` (`d3df60df...`).
 - **Next:** `J6766` independent non-producer Gemini listen on MacBook (final check before VO PASS).
+
+---
+
+# J6766 Independent Blind Acoustic Review (`macbook-2` / Gemini, 23 December 2026) — VO PASS
+
+- **Audio capability demonstrated before judgement:** Blind randomized test tone (`probe_tone.wav`: exact `880 Hz` opening tone and `2` short beeps confirmed against unread ground truth) + plain opening sentence of `parts/hos136_long_natural_v03/ch00.mp3` (`0:00–0:15`). Blind verdict written before reading `VO_STATUS*`, `SPLICE_MANIFEST*`, or PR `#1244`/`#1251`.
+- **Direct acoustic listen (`review_clips_v03/*`, `review_clips_v02/*`, `pickups_v03/t1..t2`, `pickups_v02/f2_t1..t3`, unchanged `v01/ch04.mp3`, and `v03/ch04.mp3`):**
+  - **F1 + Join 3:** CLEAN (`"work?"` crisp `/k/` release, seamless splice, clean Join 3).
+  - **F2 (new v03 line):** CLEAN (`"Bainbridge was furious — he knew the math had settled the sky question, and worried Fermi's joke was spooking the guards."` using `t2`, seamless splice; cleanly resolves v02 `"BET-tuh's"` and 3/3 rejected `"Bets"` takes).
+  - **F3:** CLEAN (crisp `"silent"` and `"cheeks."`, seamless splice).
+  - **F4:** CLEAN (`"BAY-tuh"` matching Part 02, seamless splice).
+  - **Part 5 at `1:20.62` (`a` vs `the`):** CLEAN — identical to unchanged `v01`; unambiguously says `"beneath a Chicago squash court"` (`/θ/+/ə/` liaison, ASR false positive).
+  - **Part 4 at `1:44.28` (`shockwave` untouched) & Joins 1 & 4:** CLEAN (Whisper chunk-shift deletion flag is false positive).
+- **Hashes:** All listened NAS MP3s verified 100% SHA-256 exact match against `HASHES_v02.json` and `HASHES_v03.json` (`hos136_long_natural_v03.mp3` = `1ab287ebf82522ac8a7722da083cae464626b4d8e94ed7f935c5a22863bbead7`).
+- **Verdict (per Chief's 23 Dec 01:00Z standing ruling in `CHIEF_RULING_v03_LINE.md`):** **ALL CLEAN — HOS 136 long narration (`hos136_long_natural_v03`) is PASSED for picture work with no further ruling.** Full report: `jobs/reviews/J6766/REVIEW.md` and `jobs/reviews/J6766/EVIDENCE.json`. £0 spend.

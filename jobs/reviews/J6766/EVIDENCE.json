@@ -1,0 +1,134 @@
+{
+  "job": "J6766",
+  "parent_job": "J3678",
+  "film": "136",
+  "slug": "136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained",
+  "reviewer": "macbook-2",
+  "reviewer_kind": "independent_non_producer_gemini_macbook",
+  "reviewed_at_utc": "2026-12-23T09:58:00Z",
+  "blind_protocol": true,
+  "audio_capability_probe": {
+    "tool": "read_file(AudioOptions)",
+    "test_tone": {
+      "heard": "0.8s steady pure sine wave ~880 Hz (A5), 0.3s silence, 2 short ~0.15s beeps",
+      "ground_truth": {
+        "freq1_hz": 880.0,
+        "freq2_hz": 329.63,
+        "n_beeps": 2,
+        "duration_s": 1.7
+      },
+      "notes": "Exact match on freq1 (880 Hz) and beep count (2); pitch-direction guess on second tone (guessed higher ~1046.5 Hz vs actual 329.63 Hz) noted transparently."
+    },
+    "film_sentence": {
+      "file": "parts/hos136_long_natural_v03/ch00.mp3",
+      "window_ms": [0, 15000],
+      "heard": "Warm, dry close-miked British male narrator (Ben Orbit Narrator): 'Could the first atomic test in nineteen forty-five have ignited Earth's entire sky?' (rising question intonation) -> ~0.5s pause -> 'No — and not by luck.' -> ~0.4s breath -> 'Three years earlier, physicists proved Earth's air cools far too fast to catch nuclear fire.'"
+    }
+  },
+  "verdict": "PASS",
+  "narration_passed_for_picture": true,
+  "master_passed": {
+    "mp3": "hos136_long_natural_v03.mp3",
+    "mp3_sha256": "1ab287ebf82522ac8a7722da083cae464626b4d8e94ed7f935c5a22863bbead7",
+    "script_v03_sha256": "0e4702c4186a659b4449a97f9854367e901a84191ac424e8ec920cf3b55ec5cb"
+  },
+  "findings": {
+    "F1_and_join3": {
+      "verdict": "CLEAN",
+      "clips": [
+        "review_clips_v03/clip_01_f1_work_and_join3_v03.mp3",
+        "review_clips_v02/clip_02_f1_and_join3_p3_to_p4.mp3"
+      ],
+      "note": "Crisp /k/ release on 'work?' with natural rising inflection; seamless splice and clean Join 3 chapter pause."
+    },
+    "F2_v03_new_line": {
+      "verdict": "CLEAN",
+      "clips": [
+        "review_clips_v03/clip_02_f2_bainbridge_v03_spliced_in_ch03_v03.mp3",
+        "J3678/pickups_v03/f2_bainbridge_v03_t1.mp3",
+        "J3678/pickups_v03/f2_bainbridge_v03_t2.mp3"
+      ],
+      "note": "Matches locked v03 script ('he knew the math had settled the sky question'); spliced clip uses t2 (better measured cadence after 'furious', clean 'guards' release); seamless splice boundaries."
+    },
+    "F2_v02_historical": {
+      "verdict": "FAIL_SUPERSEDED_BY_V03",
+      "clips": [
+        "review_clips_v02/clip_03_f2_v01_preserved_in_ch03_v02.mp3",
+        "pickups_v02/f2_bainbridge_t1.mp3",
+        "pickups_v02/f2_bainbridge_t2.mp3",
+        "pickups_v02/f2_bainbridge_t3.mp3"
+      ],
+      "note": "v02 preserved clip says 'BET-tuh's/better's' (inconsistent with 'BAY-tuh'); all 3 rejected v02 takes say single-syllable 'Bets'. Cleanly resolved by v03."
+    },
+    "F3_silent": {
+      "verdict": "CLEAN",
+      "clips": [
+        "review_clips_v03/clip_03_f3_silent_spliced_in_ch03_v03.mp3",
+        "review_clips_v02/clip_04_f3_silent_spliced_in_ch03_v02.mp3"
+      ],
+      "note": "Crisp 'silent' (clear final /t/) and full 'cheeks.'; seamless splice boundaries."
+    },
+    "F4_bethe": {
+      "verdict": "CLEAN",
+      "clips": [
+        "review_clips_v03/clip_04_f4_bethe_spliced_in_ch04_v03.mp3",
+        "review_clips_v02/clip_06_f4_bethe_spliced_in_ch04_v02.mp3"
+      ],
+      "note": "Clean 'BAY-tuh' matching Part 02 ('Hans Bethe'); seamless splice boundaries."
+    },
+    "part5_1m20s62_a_vs_the": {
+      "verdict": "CLEAN_ASR_FALSE_POSITIVE",
+      "clips": [
+        "review_clips_v03/clip_05_part5_1m20s62_ch04_tail_v03.mp3",
+        "review_clips_v02/clip_07_ch04_tail_untouched.mp3",
+        "parts/hos136_long_natural_v01/ch04.mp3",
+        "parts/hos136_long_natural_v03/ch04.mp3"
+      ],
+      "note": "Identical to unchanged v01 tail; clearly says 'beneath a Chicago squash court' (/θ/+/ə/ connected-speech liaison, no /ð/ onset of 'the')."
+    },
+    "part4_1m44s28_shockwave_untouched": {
+      "verdict": "CLEAN_ASR_FALSE_POSITIVE",
+      "clips": [
+        "review_clips_v03/clip_06_ch03_1m44s_shockwave_untouched_v03.mp3"
+      ],
+      "note": "Crisp 'As the shock wave swept past, the falling scraps jumped horizontally...'; Whisper chunk-shift deletion flag is false positive."
+    },
+    "joins_1_and_4": {
+      "verdict": "CLEAN",
+      "clips": [
+        "review_clips_v02/clip_01_join1_p1_to_p2.mp3",
+        "review_clips_v02/clip_05_join4_p4_to_p5.mp3"
+      ],
+      "note": "Clean chapter pauses, matching levels, no clicks or pops."
+    }
+  },
+  "sha256_verified": {
+    "hos136_long_natural_v01.mp3": "909ebaf4995c93b91d2442e5be9e0bece38f21e05f44cc64e014c8d61cf9bb6c",
+    "hos136_long_natural_v02.mp3": "ab4a239ecf192f7f68750522452c436b6378fc3f194515d0950af952ff228fb3",
+    "hos136_long_natural_v03.mp3": "1ab287ebf82522ac8a7722da083cae464626b4d8e94ed7f935c5a22863bbead7",
+    "parts/hos136_long_natural_v01/ch04.mp3": "e3c39d72a0c751059de134c1cd7789ba274a18ee5d1a95240feef7c07cef1ba2",
+    "parts/hos136_long_natural_v03/ch00.mp3": "e4734d9c623ba395d6738dd48ff9df9e9c9b42c7789a2ad2020559dcc77650ac",
+    "parts/hos136_long_natural_v03/ch01.mp3": "02d8e2585fe56cc548e2061f267ede72d6a94a15481716c8ca56de4a1b49c22f",
+    "parts/hos136_long_natural_v03/ch02.mp3": "fec07e7d494c706b6eab71ef526f8c95e2969a396e6b9f7c5a142b6401f74017",
+    "parts/hos136_long_natural_v03/ch03.mp3": "77c974026f73382d44c9c68f1abf60d6aaacdf4f83fc05ea84a05236173785b1",
+    "parts/hos136_long_natural_v03/ch04.mp3": "458842078eafece09d345196eb4c29f7e89a5516c7d37ad9a982655d6139aa20",
+    "review_clips_v03/clip_01_f1_work_and_join3_v03.mp3": "c5390823a598d05e7912f85fd1b608f036e4ee49dd51cacc14e70935dcfcdfe1",
+    "review_clips_v03/clip_02_f2_bainbridge_v03_spliced_in_ch03_v03.mp3": "d60969482ea99cfa00e8a0e5ad2ff5ba38e537781c5fa4d5704e4223c30226ab",
+    "review_clips_v03/clip_03_f3_silent_spliced_in_ch03_v03.mp3": "06304abea5db965a99eaa02a8b6496cc8dc3f7eabf4bde6c8ed1604233cc42b1",
+    "review_clips_v03/clip_04_f4_bethe_spliced_in_ch04_v03.mp3": "6ce3986912a88bdfb07ebde8e11c70af201116ac7d9185e76f9955248b913296",
+    "review_clips_v03/clip_05_part5_1m20s62_ch04_tail_v03.mp3": "2f211749b9164c7cb50094fe622f68560512e468af2a9d72df091f952db8bb6f",
+    "review_clips_v03/clip_06_ch03_1m44s_shockwave_untouched_v03.mp3": "d3df60dfaa1a6d860b0045a3ad23d2e6d0a53f9691389b16787f4eab41429d78",
+    "J3678/pickups_v03/f2_bainbridge_v03_t1.mp3": "02e6e8f84b570b3e6a82af325e1bc52f66e4fa961986ce1e72b9b8abe83c5a70",
+    "J3678/pickups_v03/f2_bainbridge_v03_t2.mp3": "3ddec45ef06426f9efada389edb9cb1e767c5d38a7a5f4ae24c21e5546ce7578",
+    "review_clips_v02/clip_01_join1_p1_to_p2.mp3": "26f8039c519b0fa8a54059054afd4cda2c0eeaa84974bac8b53c53cd832283ac",
+    "review_clips_v02/clip_02_f1_and_join3_p3_to_p4.mp3": "603888b6d4064181fb62e4ddd0d1c7b96467d8391d619c556fd230ef7de5fc21",
+    "review_clips_v02/clip_03_f2_v01_preserved_in_ch03_v02.mp3": "2095cbef4232244938fa193deb9d06235bd0b9662582ccd534a00b464fce2d04",
+    "review_clips_v02/clip_04_f3_silent_spliced_in_ch03_v02.mp3": "e549e763f91330e5e3986ef1384c49800349b5cf7594228ceb77d908601654d0",
+    "review_clips_v02/clip_05_join4_p4_to_p5.mp3": "f55754449d432af8404168db033bd720b46b325b8a188f430eb5849cbe38305e",
+    "review_clips_v02/clip_06_f4_bethe_spliced_in_ch04_v02.mp3": "9103714298b6eb4de62c0fa1de764ca41c929ea258b5d3ab57d3e64f69cd6ef0",
+    "review_clips_v02/clip_07_ch04_tail_untouched.mp3": "282b7d639e179b05dfefeb2e8de431d02707864a8bc50339487a7bf19be76c73",
+    "pickups_v02/f2_bainbridge_t1.mp3": "b9aa546c990368ed3100c105af52b5b85b11ebad8da9ea9e119bce77574ceb2b",
+    "pickups_v02/f2_bainbridge_t2.mp3": "66fc1220c22d3699e43dc119e7d339f003105ceeb7fb63785960ef57fe4b6293",
+    "pickups_v02/f2_bainbridge_t3.mp3": "83f34becf537d97224e7df560603caa02c6e26c9488327b9ecd2524f5ab9ef67"
+  }
+}

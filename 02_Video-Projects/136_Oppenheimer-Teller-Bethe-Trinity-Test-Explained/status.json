@@ -35,13 +35,13 @@
       "note": "J3734 £0 pre-build: PACKAGE_MANIFEST.json (Thu 14 Jan 2027), Descriptions/trinity_test_long_description_v01.txt, Tags/trinity_test_long_tags_v01.txt pass lint:package; re-time chapters on VO PASS."
     },
     "vo": {
-      "state": "blocked",
+      "state": "done",
       "due": "2026-12-04",
-      "owner": "gemini",
+      "owner": "Chief",
       "since": "2026-12-23",
       "underway": false,
-      "waiting": "J6766 independent non-producer Gemini listen on MacBook (F1, F2 v03, F3, F4, Part 5 at 1:20.62) — final check before VO PASS",
-      "note": "J3678 v03 F2 pickup & splice complete (codex t1 + gemini t2 KEEP, CHIEF_RULING_v03_LINE; script v03 sha256 0e4702c4...). Spliced f2_bainbridge_v03_t2 (-1.0 dB) into ch03_v03 beside v02; full master hos136_long_natural_v03 (603.565s, atempo 1.00). 242 nominal chars / 110 account delta, 21,631 left (11,631 above 10k reserve). 22/22 v01 & 91/91 v02 untouched, 83/83 v03 NAS-hashed. Short MP3 clips in review_clips_v03/ ready for J6766. Evidence: 02_Voiceover/J3678/VO_STATUS_v03.md."
+      "waiting": "",
+      "note": "PASSED for picture work (23 Dec 2026, J6766 independent blind acoustic listen by macbook-2 Gemini under Chief's 23 Dec 01:00Z CHIEF_RULING_v03_LINE.md standing ruling): hos136_long_natural_v03 (603.565s, atempo 1.00, MP3 sha256 1ab287eb..., locked script v03 sha256 0e4702c4...). F1+Join3, F2 (new v03 line t2), F3, F4, Part 5 1:20.62 ('beneath a Chicago squash court', ASR false positive), Part 4 1:44.28 shockwave, and Joins 1 & 4 all verified CLEAN by ear; all NAS SHA-256 hashes matched. Evidence: jobs/reviews/J6766/REVIEW.md & 02_Voiceover/J3678/VO_STATUS_v03.md."
     },
     "shorts_scripts": {
       "state": "done",
@@ -93,5 +93,5 @@
     }
   },
   "claims": [],
-  "next": "J6766 independent non-producer Gemini listen on MacBook of review_clips_v03/ (F1, F2 v03, F3, F4, Part 5 at 1:20.62); if clean, narration v03 passes for picture work with no further ruling."
+  "next": "Narration v03 PASSED for picture work (J6766 independent blind listen); re-time picture boards & chapters to hos136_long_natural_v03 and proceed to picture stage."
 }
