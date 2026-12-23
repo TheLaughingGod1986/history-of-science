@@ -1,0 +1,56 @@
+{
+ "job": "J6929",
+ "by": "claudecode",
+ "film": "HOS:128",
+ "row": "P4:04b",
+ "covers": [
+  "P4:04b",
+  "P4:04c"
+ ],
+ "basis": "J6923 non-maker ruling STILL_DECISION_P4_04b_J6923_v01.json (HOS PR #1284): t2 FIX (carriage-sleigh fusion front right; pseudo-lettering on front-left shopfront).",
+ "file_name_note": "Brief names this record STILL_REMINT_P4_04b_J6926_v01.json; the job that made the take is J6929.",
+ "prompt_change": "CHIEF_ROW_CHANGES_v03.json P4:04b core verbatim, with the brief's two additions (separate horse-drawn carriages on spoked wheels and sleighs on runners, never fused, zero motor cars; plain brick shopfronts with blank fascia boards and clear frosted windows, no lettering) inserted after the blizzard clause.",
+ "file": "studio-live/History Of Science/02_Video-Projects/128_Edison-Tesla-Westinghouse-Why-Do-We-Use-AC-Instead-Of-DC/04_Generated-Clips/stills_v03/P4_04b_t3.png",
+ "sha256": "704a1ccf071dc0f559771c864d87fd1abe3f89da566ce787ad2d83f76e403ee5",
+ "bytes": 1268122,
+ "dimensions": [
+  1376,
+  768
+ ],
+ "t1_untouched": {
+  "file": "studio-live/History Of Science/02_Video-Projects/128_Edison-Tesla-Westinghouse-Why-Do-We-Use-AC-Instead-Of-DC/04_Generated-Clips/stills_v03/P4_04b_t1.png",
+  "sha256": "441704831df426b4aa3d0ddd6c43072f34798ee13b4a36503734a0f89a2b1ae1"
+ },
+ "t2_untouched_fallback": {
+  "file": "studio-live/History Of Science/02_Video-Projects/128_Edison-Tesla-Westinghouse-Why-Do-We-Use-AC-Instead-Of-DC/04_Generated-Clips/stills_v03/P4_04b_t2.png",
+  "sha256": "c47cf4a7721e75e84b534d88843f73c3b64127ce84efc2b47f8d1bcf2ea7220d"
+ },
+ "tool": "Flow Nano Banana 2.1, 16:9, x1, High, 0 credits (J6793 guarded runner, take-3 copy ~/_desk/J6929/run_stills_v03_t3.py)",
+ "model_pill": "🍌 Nano Banana 2.1 crop_16_9 x1",
+ "price_readback": [
+  "Generating will use 0 credits"
+ ],
+ "balance_before": 9370,
+ "balance_after": 9370,
+ "credits_debited": 0,
+ "gbp": 0,
+ "created_utc": "2026-12-23T22:09:19Z",
+ "completed_utc": "2026-12-23T22:10:01Z",
+ "prompt_sha256": "21c784923af64ba95aeceba32d668ead6dd6afd309702d17a535247e6d07d24e",
+ "prompt": "TWO ATTACHED IMAGES. Images 1 and 2 establish the premium History of Science 3D cartoon house look only: rounded stylised forms, finished tactile materials and warm cinematic period light. Do not copy their plants, jars, objects or layouts.\nLANDSCAPE 16:9 single opening still frame.\nPremium 3D cartoon in the HOS warm period palette. An 1888 New York street of brick buildings and tall wooden poles carrying dense overhead wires in a howling blizzard, with distinct, separate horse-drawn carriages and wooden sleighs half-buried in snow: every wheeled carriage has a horse harnessed in front and spoked wooden wheels only; every sleigh sits cleanly on curved runners only; never fuse a coach with a sleigh; zero motor cars or modern vehicles; plain 1888 brick shopfronts with completely blank wooden fascia boards and clear snow-frosted windows, no signboards, no lettering or pseudo-text anywhere; snow lashes sideways, and the overloaded wires sag, snap and fall; static camera. One continuous shot. Stable warm light, zero flicker, zero lava drip or molten bead. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Explorer. No Orbit.\nHARD REJECT: photoreal photo, live-action, flat 2D, letterbox bars, watermark, text, readable letters, numbers, captions, signs, UI, logos, Explorer boy, Orbit orange robot, DNA helix, plants or jars from the style refs.",
+ "attachments": [
+  {
+   "slot": 1,
+   "upload_name": "hos128_style1_cdb8b421.jpg",
+   "sha256": "cdb8b421fa121454bb62d9b6dfc1c782c7c95b1634d80c856bb95555cfdc4b45"
+  },
+  {
+   "slot": 2,
+   "upload_name": "hos128_style2_311fe7b8.jpg",
+   "sha256": "311fe7b886f391eaabe32aabc0be1b1989e483dd814237c7095e3a118d423720"
+  }
+ ],
+ "receipt": "~/_desk/state/flow/hos128-j6793-stills/P4_04b_t3.receipt.json (Mini); NAS stills_v03/evidence + STILLS_MANIFEST_v03.json (t2 entry kept under prior_takes)",
+ "status": "PENDING_INDEPENDENT_REVIEW",
+ "maker_note": "Maker did not review the still (brief: non-maker check follows)."
+}
