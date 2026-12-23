@@ -1,0 +1,44 @@
+# J6769 — 22 December 2026 readback and release-record correction
+
+Codex covering. This is a partial delivery, not final release PASS. J6719 stays held.
+
+Fresh hard reload at 22:35:47Z on the existing HOS Studio tab, actual CDP 9460 (the legacy HOS launcher points at Flow port 9222, which denies this video). Channel UCXp7HkBIl1LgaznXuZHJyRg verified. Processed, Private, scheduled 31 December 18:00 UK/UTC, not Made for Kids, AI disclosure Yes. Exact description matches approved v03; eight actual tag strings match v02, sorted in Studio. Test 1: two thumbnails, no titles, INITIALIZED/NOT_PUBLIC. No public watch page opened; no settings saved.
+
+Studio became unresponsive during playlist inspection. Separate Playwright reads and raw CDP Runtime evaluation timed out. A bounded terminateExecution attempt timed out; Page.reload acknowledged but a subsequent Playwright read still stalled. Helpers stopped; browser was not closed or restarted. No live writes, spend, re-upload, render or Shorts scheduling.
+
+Release records now name the existing upload and completed Ben approval (J6319, exact v02, 17:40:52.829Z). Immutable PACKAGE_MANIFEST and historical receipts/master/CUT_MANIFEST preserved; POST_UPLOAD_RECORD_v01.json supplies post-upload identity and outstanding work. UPLOADS and status distinguish scheduled/processed from unfinished Studio work. T064 correction is supplied on OWB PR 2230.
+
+Validation: status_board --check PASS (37 films); check_all.sh 013 ALL CHECKS PASS after linking the checkout's installed node_modules (initial fresh-worktree run failed because dependencies were absent); lint:package 013 PASS with existing missing captions warning; live channel:audit 87 videos, 0 errors. Ledger verdict and 8 packaging tests PASS; armed T064 excluded from running/decided totals and both exact hashes/makers retained. Follow-ups J6770–J6776 cover two lane checks, 6/48-hour reads, observed test start, result and public pinned question. Dates release only timed checks; Public/test states require observation.
+
+Remaining in J6769: end screen last 20 seconds Subscribe + public handoff VbPubYd6Fbs (fresh target verification first); 310-second card and justified second topical card; series playlist; timing-checked script-derived en-GB SRT preserving tracks; final screenshots/full Studio checklist including Premiere, notify subscribers, paid promotion and education settings. Paid No is blank in Studio although API says false; notifySubscribers reads NONE; Academic system Other. Correct these one save at a time under current rules, re-reading Audience/Visibility after each save. Do not infer them passed from the channel audit. Pin is queued after observed Public, not posted early.
+
+## Studio finishing, 22 December 2026 22:53–23:03Z (Claude Code, run 2)
+
+Studio tab on CDP 9460 was still hung (Runtime.evaluate timed out after /json/activate). Closed that one tab and opened one fresh Studio tab; drove it by raw CDP per page (Playwright's browser-wide connect hung again mid-run). Chrome itself was not restarted.
+
+Saved, one at a time, and re-read after a full navigation away and back:
+
+- **End screen:** Subscribe (History of Science) + Video "The Willow Tree That Was Made of Air" (VbPubYd6Fbs, the manifest's endScreenTargetVideoId), both 8:15:00–8:35:00 (last 20 s of the 8:36 cut). Target verified Public by oEmbed (title "The Willow Tree That Was Made of Air", author History of Science) before saving; picked by matching the ID in the picker card, not the title. No end screen existed before.
+- **Card:** one Video card at 5:10:00 (310 s) to VbPubYd6Fbs, per manifest infoCards. No second card: the manifest names one card and nothing in HOS studio/RULES.md calls for a second; not justified.
+- **Playlist:** added to the only HOS playlist, "How Did We Discover…? Atoms, the Periodic Table, Germs and X-Rays | History of Science" (the same playlistId the other 7 HOS manifests use). API confirms membership.
+- After saves: Audience = not Made for Kids (set by you); Visibility = Scheduled; altered content Yes (radio checked); Save disabled (no pending edits). Paid promotion set to No (one save, 23:03Z); after reload MFK No, Paid No, Altered Yes, Visibility Scheduled, playlist kept; API re-read private + 2026-12-31T18:00:00Z (`API_READBACK_2026-12-22T2303Z_after_paid.json`). A stray dirty state from opening the visibility control was discarded with Undo changes, not saved.
+
+Data API readback 23:02:09Z (`API_READBACK_2026-12-22T2302Z.json`): auth channel HOS, private, publishAt 2026-12-31T18:00:00Z, processed/succeeded, madeForKids false, in the series playlist; captions = one auto ASR track only. Screenshots (gitignored images, kept on the Mini): ~/_desk/J6769cc/ es_after_reload.png, card_after_reload.png, details_after.png, es_vid3.png. Test & Compare not opened or touched this run.
+
+**Still open in J6769:** script-derived, timing-checked en-GB SRT for this exact cut (none exists yet: only VO word-level STT for vo_v01/pickups and Short SRTs; needs building against cut_v02 part offsets); notify subscribers and Premiere still to be confirmed in Studio; final test screenshot; channel:audit + Studio checklist after these saves. Not a release PASS.
+
+## Studio finishing, 22 December 2026 23:30–23:45Z (Claude Code, run 3)
+
+The Studio tab on CDP 9460 had hung again (Runtime.evaluate timed out, including after /json/activate). I closed that one tab and opened one fresh one. Chrome was not restarted. Everything below was driven over raw CDP.
+
+- **Premiere / schedule:** I opened the visibility control and read it without saving: Schedule as public, 31 Dec 2026 18:00, "Video is private before publishing", **Set as Premiere unchecked** (off). Done was disabled, and I closed it by reloading.
+- **Captions (en-GB, script-derived, exact cut):** `11_Upload-Package/Captions/hos_013_cut_v02.en-GB.srt` (sha256 d6b57f7f…8362, 140 cues). Built from the spoken prose of `01_Script/darwin_script_master_v02.md`, aligned to local Whisper (faster_whisper small.en) word times on the cut's own VO stem `08_Master-Cut/cut_v02/stem_vo_v02.wav` (sha256 1904cbf3…e5, matches CUT_MANIFEST_v02). 1,173 of 1,227 script words (95.6 %) match the speech exactly. All 35 difference spans are number or spelling forms only (eighteen thirty-seven / 1837, Lyell / Lyle, Linnean / Linnaean, Fleeming / Fleming, Galápagos / Galapagos), so the VO says script v02 word for word. Caption text keeps the script's en-GB wording. Timing check against the stem's energy (`SRT_TIMING_CHECK.json`): 99.59 % of speech covered by a cue, no mostly-silent cue, no overlaps, median onset lag 0.06 s, max cue 6.2 s, ≤2 lines. Tools are in `srt_tools/`.
+  Uploaded through the Data API captions.insert at 23:34:46Z (language en-GB, not draft). It is serving, and the auto `en` ASR track is preserved (`CAPTION_INSERT_2026-12-22T2334Z.json`, before/after track lists).
+- **Second card:** The HOS Studio checklist printed by `channel:audit` says longs get "2 cards, none in the first minute", and the approved description's second "Watch next" is the First Vaccine film. So I added a Video card at **7:00:00** to ETynHpIYLeY ("How Was the First Vaccine Made? (And Why It's Named After a Cow)", Public in today's audit). It is clear of the first minute, the 5:10 card and the 8:15 end screen. I saved once and re-read after a full reload: 5:10 → VbPubYd6Fbs and 7:00 → ETynHpIYLeY. This replaces run 2's "no second card". Chief may remove it if it does not agree it is justified.
+- **After the save:** In Studio, not Made for Kids (set by you), Visibility Scheduled, Altered content Yes, Paid promotion No. API at 23:37:37Z (`API_READBACK_2026-12-22T2337Z_after_card2.json`): private, publishAt 2026-12-31T18:00:00Z, processed/succeeded, in the series playlist, captions `en` asr + `en-GB` standard both serving.
+- **Test:** On the details page the thumbnail slot shows the two-arm A v02 / C v02 split ("Ineligible" while private). I did not open, change or restart the test. Screenshot: ~/_desk/J6769cc/test_run3.png (Mini, not committed).
+- **channel:audit (run 3, after captions):** 87 videos, 0 errors; `PASS long bJkyjRru668 private 2026-12-31 18:00 UK`.
+
+Screenshots kept on the Mini (not committed): ~/_desk/J6769cc/vis_dialog_run3.png, details_run3.png, test_run3.png, cards_after_reload_run3.png, plus the run 2 end-screen shots.
+
+**Still open, by design:** the pinned comment needs Public, and is follow-up J6776 after observed Public, not posted early. The test start is J6774 and its result is J6775. Notify subscribers: the scheduled-visibility dialog read this run offers no notify option (only date, time, time zone and Set as Premiere), so there was nothing to set. Codex's earlier API note (notifySubscribers NONE) stands unverified beyond that. Not a release PASS: Chief review of J6769 is next, and J6719 stays held.

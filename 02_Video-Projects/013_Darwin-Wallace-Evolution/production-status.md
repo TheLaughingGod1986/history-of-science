@@ -333,3 +333,13 @@ Exact description comparison with approved DECISION.md: MATCH; all other descrip
 ```
 
 Existing lint warning: captionsFile is absent (captions from the script). The first dry run resolved the package but exited 1 for a missing generated Prisma module in this fresh worktree; linking the existing local generated dependency gave exit 0. Independent Gemini comparison returned MATCH for the exact opener, chapter 1:15, remaining description blocks and manifest diff (agy, gemini-4-neon-high; text supplied directly, no filesystem or CI review claimed). Full local output: /private/tmp/J6732-gemini-review.txt. Chief merge remains required before J6719 uploads.
+
+## J6769 fresh readback — 22 December 2026
+
+Ben approval of exact v02 is complete (J6319, 17:40:52.829Z). Existing upload `bJkyjRru668` hard-reloaded at 22:35:47Z: processed, Private, scheduled 31 December 18:00 UK/UTC; not Made for Kids; AI disclosure Yes in Studio; description matches v03 and all eight exact tag strings match v02 (Studio sorts them). Two-arm thumbnail-only experiment 1 is INITIALIZED/NOT_PUBLIC, armed rather than running. No Studio writes or test changes. `channel:audit`: 87 videos, 0 errors. `lint:package --film 013`: PASS, existing captions warning.
+
+Studio stopped responding during playlist inspection; raw CDP evaluation and bounded recovery also timed out. Helpers stopped without Save. End screen, cards, playlist, script captions, pinned question and final screenshots remain unverified/unfinished; no release PASS. Post-upload identity and state live in `11_Upload-Package/POST_UPLOAD_RECORD_v01.json`, preserving the historical upload manifest and receipts. Detailed sanitized readback is beside it.
+
+## J6769 Studio finishing — 22 December 2026 (Claude Code, runs 2–3)
+
+End screen Subscribe + VbPubYd6Fbs (8:15–8:35); cards 5:10 → VbPubYd6Fbs and 7:00 → ETynHpIYLeY; series playlist; Paid promotion No; Premiere off. Script-derived en-GB SRT for exact cut v02 (`11_Upload-Package/Captions/hos_013_cut_v02.en-GB.srt`, 140 cues, aligned to the cut's VO stem, 99.6 % of speech covered) uploaded and serving beside the kept ASR track. After each save: not Made for Kids, Altered Yes, Scheduled; API private + 2026-12-31T18:00:00Z. `channel:audit` 87 videos, 0 errors. Pinned question waits for observed Public. Not a release PASS; Chief review next. Details: `jobs/reviews/J6769/READBACK.md`.

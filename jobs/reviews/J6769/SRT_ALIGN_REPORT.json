@@ -1,0 +1,226 @@
+{
+ "script_words": 1227,
+ "asr_words": 1213,
+ "matched": 1173,
+ "match_ratio": 0.956,
+ "cues": 140,
+ "first": 0.0,
+ "last_end": 512.57,
+ "max_line": 44,
+ "max_lines": 2,
+ "overlaps": 0,
+ "min_dur": 0.8,
+ "max_dur": 6.16,
+ "diffs": [
+  {
+   "tag": "replace",
+   "script": "twenty",
+   "asr": "20",
+   "t": 5.96
+  },
+  {
+   "tag": "replace",
+   "script": "eighteen-thirties,",
+   "asr": "1830s",
+   "t": 22.2
+  },
+  {
+   "tag": "replace",
+   "script": "eighteen thirty-seven,",
+   "asr": "1837",
+   "t": 34.28
+  },
+  {
+   "tag": "replace",
+   "script": "twenty-eight-year-old",
+   "asr": "28 -year -old",
+   "t": 36.06
+  },
+  {
+   "tag": "replace",
+   "script": "twenty",
+   "asr": "20",
+   "t": 53.46
+  },
+  {
+   "tag": "replace",
+   "script": "eighteen fifty-eight,",
+   "asr": "1858",
+   "t": 55.98
+  },
+  {
+   "tag": "replace",
+   "script": "Galápagos",
+   "asr": "Galapagos",
+   "t": 77.2
+  },
+  {
+   "tag": "replace",
+   "script": "eighteen thirty-five,",
+   "asr": "1835",
+   "t": 84.32
+  },
+  {
+   "tag": "replace",
+   "script": "vice-governor,",
+   "asr": "vice governor",
+   "t": 105.92
+  },
+  {
+   "tag": "replace",
+   "script": "labelled",
+   "asr": "labeled",
+   "t": 144.68
+  },
+  {
+   "tag": "replace",
+   "script": "twenty-eighth",
+   "asr": "28th",
+   "t": 171.3
+  },
+  {
+   "tag": "replace",
+   "script": "eighteen thirty-eight,",
+   "asr": "1838",
+   "t": 172.54
+  },
+  {
+   "tag": "replace",
+   "script": "eighteen forty-four",
+   "asr": "1844",
+   "t": 234.36
+  },
+  {
+   "tag": "replace",
+   "script": "two hundred and thirty",
+   "asr": "230",
+   "t": 237.76
+  },
+  {
+   "tag": "replace",
+   "script": "Russel",
+   "asr": "Russell",
+   "t": 276.6
+  },
+  {
+   "tag": "replace",
+   "script": "eighteen fifty-two,",
+   "asr": "1852",
+   "t": 283.88
+  },
+  {
+   "tag": "replace",
+   "script": "ten",
+   "asr": "10",
+   "t": 293.94
+  },
+  {
+   "tag": "delete",
+   "script": "to",
+   "asr": "",
+   "t": null
+  },
+  {
+   "tag": "replace",
+   "script": "a hundred and twenty-five thousand",
+   "asr": "125 ,000",
+   "t": 304.7
+  },
+  {
+   "tag": "replace",
+   "script": "eighteen fifty-eight,",
+   "asr": "1858",
+   "t": 309.16
+  },
+  {
+   "tag": "replace",
+   "script": "twenty",
+   "asr": "20",
+   "t": 316.78
+  },
+  {
+   "tag": "replace",
+   "script": "eighteenth",
+   "asr": "18th",
+   "t": 337.48
+  },
+  {
+   "tag": "replace",
+   "script": "eighteen fifty-eight,",
+   "asr": "1858",
+   "t": 338.38
+  },
+  {
+   "tag": "replace",
+   "script": "Lyell:",
+   "asr": "Lyle.",
+   "t": 343.4
+  },
+  {
+   "tag": "replace",
+   "script": "first",
+   "asr": "1st",
+   "t": 366.6
+  },
+  {
+   "tag": "replace",
+   "script": "eighteen fifty-eight,",
+   "asr": "1858",
+   "t": 367.32
+  },
+  {
+   "tag": "replace",
+   "script": "Lyell",
+   "asr": "Lyle",
+   "t": 370.18
+  },
+  {
+   "tag": "replace",
+   "script": "Linnean",
+   "asr": "Linnaean",
+   "t": 374.92
+  },
+  {
+   "tag": "replace",
+   "script": "twenty-fourth",
+   "asr": "24th",
+   "t": 415.48
+  },
+  {
+   "tag": "replace",
+   "script": "eighteen fifty-nine,",
+   "asr": "1859",
+   "t": 416.74
+  },
+  {
+   "tag": "replace",
+   "script": "Fleeming",
+   "asr": "Fleming",
+   "t": 450.2
+  },
+  {
+   "tag": "replace",
+   "script": "eighteen sixty-seven.",
+   "asr": "1867.",
+   "t": 451.86
+  },
+  {
+   "tag": "replace",
+   "script": "half-better",
+   "asr": "half better",
+   "t": 462.66
+  },
+  {
+   "tag": "replace",
+   "script": "quarter-better.",
+   "asr": "quarter better.",
+   "t": 464.5
+  },
+  {
+   "tag": "replace",
+   "script": "eighteen sixty-six,",
+   "asr": "1866",
+   "t": 472.96
+  }
+ ]
+}
