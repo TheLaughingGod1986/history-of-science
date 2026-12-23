@@ -1,0 +1,1749 @@
+{
+ "job": "J6878",
+ "film": "136",
+ "slug": "136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained",
+ "by": "gemini",
+ "gbp": 0,
+ "credits": 0,
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "word_timings": "02_Voiceover/delivery_natural_v03/WORD_TIMINGS.json",
+ "chief_ruling": "07_Edit-Project/CHIEF_RULING_PICTURES_v02.md",
+ "chief_row_changes": "07_Edit-Project/CHIEF_ROW_CHANGES_v02.json",
+ "counts": {
+  "code_graphics": 45,
+  "chapter_or_end_cards": 5,
+  "list_b_alpha_overlays": 16
+ },
+ "dropped_overlays": [
+  {
+   "row": "P4:62b",
+   "dropped": "dropped from ~6 ft",
+   "reason": "Chief ruling List B #6: duplicate of P4:62a2 (~6 ft drop); P4:62b moved to Flow clip (Group A4)"
+  }
+ ],
+ "rows": [
+  {
+   "row": "P1:03a",
+   "kind": "code_graphic",
+   "edit_in_s": 8.04,
+   "edit_dur_s": 1.63,
+   "vo_in_s": 8.04,
+   "vo_out_s": 9.67,
+   "frames": 49,
+   "spoken": "Three years earlier,",
+   "label": "AIR COOLS FASTER",
+   "backdrop": "paper texture",
+   "final": true,
+   "files": [
+    {
+     "name": "hos136_p1_03a_v01.mp4",
+     "sha256": "05dfe699113a5f62ebd5f7f9c65f49e2bc1707a8ef7473ee5ef63152883b036f",
+     "bytes": 576587
+    }
+   ],
+   "stills": [
+    "hos136_p1_03a_v01_t00.41.jpg",
+    "hos136_p1_03a_v01_t00.98.jpg",
+    "hos136_p1_03a_v01_t01.48.jpg"
+   ],
+   "min_mean_luma": 68.9,
+   "min_p95_luma": 74.2
+  },
+  {
+   "row": "P1:03a2",
+   "kind": "code_graphic",
+   "edit_in_s": 9.67,
+   "edit_dur_s": 4.99,
+   "vo_in_s": 9.67,
+   "vo_out_s": 14.66,
+   "frames": 150,
+   "spoken": "physicists proved Earth's air cools far too fast to catch nuclear fire.",
+   "label": "(no label; continuation)",
+   "backdrop": "paper texture",
+   "final": true,
+   "files": [
+    {
+     "name": "hos136_p1_03a2_v01.mp4",
+     "sha256": "e5233116f6284c0e842ccc6cfa9439c3f39da8be4c97f1fff960e24d2d5dea04",
+     "bytes": 1677118
+    }
+   ],
+   "stills": [
+    "hos136_p1_03a2_v01_t01.25.jpg",
+    "hos136_p1_03a2_v01_t02.99.jpg",
+    "hos136_p1_03a2_v01_t04.84.jpg"
+   ],
+   "min_mean_luma": 67.1,
+   "min_p95_luma": 71.0
+  },
+  {
+   "row": "P1:05b",
+   "kind": "code_graphic",
+   "edit_in_s": 29.39,
+   "edit_dur_s": 2.91,
+   "vo_in_s": 29.39,
+   "vo_out_s": 32.3,
+   "frames": 87,
+   "spoken": "seventy-eight percent of Earth's atmosphere.",
+   "label": "78% nitrogen",
+   "backdrop": "paper texture",
+   "final": true,
+   "files": [
+    {
+     "name": "hos136_p1_05b_v01.mp4",
+     "sha256": "c6501cef7294dc832d44c1a6a8c653b5fce78d60d61934add65efe3d1daa1735",
+     "bytes": 593153
+    }
+   ],
+   "stills": [
+    "hos136_p1_05b_v01_t00.73.jpg",
+    "hos136_p1_05b_v01_t01.75.jpg",
+    "hos136_p1_05b_v01_t02.76.jpg"
+   ],
+   "min_mean_luma": 68.3,
+   "min_p95_luma": 77.6
+  },
+  {
+   "row": "P1:09a",
+   "kind": "code_graphic",
+   "edit_in_s": 53.52,
+   "edit_dur_s": 2.79,
+   "vo_in_s": 53.52,
+   "vo_out_s": 56.31,
+   "frames": 84,
+   "spoken": "Teller's mystery was nuclear fusion.",
+   "label": "NUCLEAR FUSION",
+   "backdrop": "paper texture",
+   "final": true,
+   "files": [
+    {
+     "name": "hos136_p1_09a_v01.mp4",
+     "sha256": "6658e965679e2d1c150bc25b53ccd6e2676129beeccf04cf27ecb47af260849c",
+     "bytes": 600278
+    }
+   ],
+   "stills": [
+    "hos136_p1_09a_v01_t00.70.jpg",
+    "hos136_p1_09a_v01_t01.67.jpg",
+    "hos136_p1_09a_v01_t02.64.jpg"
+   ],
+   "min_mean_luma": 68.4,
+   "min_p95_luma": 74.2
+  },
+  {
+   "row": "P1:11a",
+   "kind": "code_graphic",
+   "edit_in_s": 62.0,
+   "edit_dur_s": 5.27,
+   "vo_in_s": 62.0,
+   "vo_out_s": 67.27,
+   "frames": 158,
+   "spoken": "Could two nitrogen-fourteen nuclei slam together, fuse,",
+   "label": "NITROGEN FUSION?",
+   "backdrop": "paper texture",
+   "final": true,
+   "files": [
+    {
+     "name": "hos136_p1_11a_v01.mp4",
+     "sha256": "312d6de6fc78bd81b511c7a4eedc2cab008dff4639d32e6c3e1fa556c3641e54",
+     "bytes": 1296369
+    }
+   ],
+   "stills": [
+    "hos136_p1_11a_v01_t01.32.jpg",
+    "hos136_p1_11a_v01_t03.16.jpg",
+    "hos136_p1_11a_v01_t05.12.jpg"
+   ],
+   "min_mean_luma": 70.1,
+   "min_p95_luma": 77.6
+  },
+  {
+   "row": "P1:11b",
+   "kind": "code_graphic",
+   "edit_in_s": 67.27,
+   "edit_dur_s": 3.13,
+   "vo_in_s": 67.27,
+   "vo_out_s": 70.4,
+   "frames": 94,
+   "spoken": "release fresh energy, and heat the next layer of",
+   "label": "A RUNAWAY CHAIN?",
+   "backdrop": "paper texture",
+   "final": true,
+   "files": [
+    {
+     "name": "hos136_p1_11b_v01.mp4",
+     "sha256": "0dcd6d0f8dafbb50870a9ba056808b74248bc8693d96759a3573e4c0d386fb9f",
+     "bytes": 778175
+    }
+   ],
+   "stills": [
+    "hos136_p1_11b_v01_t00.78.jpg",
+    "hos136_p1_11b_v01_t01.88.jpg",
+    "hos136_p1_11b_v01_t02.98.jpg"
+   ],
+   "min_mean_luma": 72.0,
+   "min_p95_luma": 80.5
+  },
+  {
+   "row": "P2:K",
+   "kind": "chapter_or_end_card",
+   "edit_in_s": 92.96,
+   "edit_dur_s": 1.5,
+   "vo_in_s": 92.96,
+   "vo_out_s": 93.66,
+   "frames": 45,
+   "spoken": "",
+   "label": "Chapter card: Checking the Sky (case file desk)",
+   "backdrop": "case-file desk (paper texture)",
+   "final": true,
+   "files": [
+    {
+     "name": "hos136_p2_k_v01.mp4",
+     "sha256": "922018fc0d1118ada10e3b35f51a3b34c0bc880c222d37cfe06ac24461f461cc",
+     "bytes": 369480
+    }
+   ],
+   "stills": [
+    "hos136_p2_k_v01_t00.75.jpg"
+   ],
+   "min_mean_luma": 70.1,
+   "min_p95_luma": 77.6
+  },
+  {
+   "row": "P2:16a",
+   "kind": "code_graphic",
+   "edit_in_s": 99.53,
+   "edit_dur_s": 3.13,
+   "vo_in_s": 98.73,
+   "vo_out_s": 101.86,
+   "frames": 94,
+   "spoken": "For the sky to ignite, nuclear fusion",
+   "label": "HEAT IN, HEAT OUT",
+   "backdrop": "paper texture",
+   "final": true,
+   "files": [
+    {
+     "name": "hos136_p2_16a_v01.mp4",
+     "sha256": "37c4053f1bc534bfa8b6b05f42bd1063bc1fcf20f411b61d9e059cde50942d68",
+     "bytes": 719445
+    }
+   ],
+   "stills": [
+    "hos136_p2_16a_v01_t00.78.jpg",
+    "hos136_p2_16a_v01_t01.88.jpg",
+    "hos136_p2_16a_v01_t02.98.jpg"
+   ],
+   "min_mean_luma": 70.1,
+   "min_p95_luma": 77.6
+  },
+  {
+   "row": "P2:16b",
+   "kind": "code_graphic",
+   "edit_in_s": 102.66,
+   "edit_dur_s": 5.8,
+   "vo_in_s": 101.86,
+   "vo_out_s": 107.66,
+   "frames": 174,
+   "spoken": "in hot air had to generate energy faster than that hot patch could cool down.",
+   "label": "(no label; continuation)",
+   "backdrop": "paper texture",
+   "final": true,
+   "files": [
+    {
+     "name": "hos136_p2_16b_v01.mp4",
+     "sha256": "5fef4bb705117d9d27978b452a1e177295fd59cf556e6e303644eab9ba9bd722",
+     "bytes": 1235243
+    }
+   ],
+   "stills": [
+    "hos136_p2_16b_v01_t01.45.jpg",
+    "hos136_p2_16b_v01_t03.48.jpg",
+    "hos136_p2_16b_v01_t05.65.jpg"
+   ],
+   "min_mean_luma": 71.9,
+   "min_p95_luma": 78.5
+  },
+  {
+   "row": "P2:18a",
+   "kind": "code_graphic",
+   "edit_in_s": 111.75,
+   "edit_dur_s": 3.87,
+   "vo_in_s": 110.95,
+   "vo_out_s": 114.82,
+   "frames": 116,
+   "spoken": "Nitrogen nuclei carry seven positive protons each,",
+   "label": "7 PROTONS EACH",
+   "backdrop": "paper texture",
+   "final": true,
+   "files": [
+    {
+     "name": "hos136_p2_18a_v01.mp4",
+     "sha256": "ae50f2d77cee783d8477fa405f790d1c0cf9d1b79298100e597cf919c5c1c9cb",
+     "bytes": 965154
+    }
+   ],
+   "stills": [
+    "hos136_p2_18a_v01_t00.97.jpg",
+    "hos136_p2_18a_v01_t02.32.jpg",
+    "hos136_p2_18a_v01_t03.72.jpg"
+   ],
+   "min_mean_luma": 73.4,
+   "min_p95_luma": 88.0
+  },
+  {
+   "row": "P2:18a2",
+   "kind": "code_graphic",
+   "edit_in_s": 115.62,
+   "edit_dur_s": 2.63,
+   "vo_in_s": 114.82,
+   "vo_out_s": 117.45,
+   "frames": 79,
+   "spoken": "so they repel one another fiercely.",
+   "label": "THEY REPEL",
+   "backdrop": "paper texture",
+   "final": true,
+   "files": [
+    {
+     "name": "hos136_p2_18a2_v01.mp4",
+     "sha256": "6043ebe4db37655395b5e53f1fb95f0b715a74281a3220ef59a72db32dbaa5be",
+     "bytes": 640341
+    }
+   ],
+   "stills": [
+    "hos136_p2_18a2_v01_t00.66.jpg",
+    "hos136_p2_18a2_v01_t01.58.jpg",
+    "hos136_p2_18a2_v01_t02.48.jpg"
+   ],
+   "min_mean_luma": 73.1,
+   "min_p95_luma": 89.7
+  },
+  {
+   "row": "P2:20a",
+   "kind": "code_graphic",
+   "edit_in_s": 123.99,
+   "edit_dur_s": 4.85,
+   "vo_in_s": 123.19,
+   "vo_out_s": 128.04,
+   "frames": 146,
+   "spoken": "Meanwhile, as air turns into superheated plasma, free",
+   "label": "HOT PLASMA",
+   "backdrop": "paper texture",
+   "final": true,
+   "files": [
+    {
+     "name": "hos136_p2_20a_v01.mp4",
+     "sha256": "b91a79c3a210c80ef53e0179a58a47af630642ece998c624687e8c5f67e5e81b",
+     "bytes": 1661674
+    }
+   ],
+   "stills": [
+    "hos136_p2_20a_v01_t01.21.jpg",
+    "hos136_p2_20a_v01_t02.91.jpg",
+    "hos136_p2_20a_v01_t04.70.jpg"
+   ],
+   "min_mean_luma": 74.5,
+   "min_p95_luma": 91.7
+  },
+  {
+   "row": "P2:20b",
+   "kind": "code_graphic",
+   "edit_in_s": 128.84,
+   "edit_dur_s": 3.8,
+   "vo_in_s": 128.04,
+   "vo_out_s": 131.84,
+   "frames": 114,
+   "spoken": "electrons whip past charged nuclei and violently",
+   "label": "(no label; continuation)",
+   "backdrop": "paper texture",
+   "final": true,
+   "files": [
+    {
+     "name": "hos136_p2_20b_v01.mp4",
+     "sha256": "8c3f689bf098afb4a41310c2b6635a3ebb55de43d844dc7d16f53e0d2b66c032",
+     "bytes": 815289
+    }
+   ],
+   "stills": [
+    "hos136_p2_20b_v01_t00.95.jpg",
+    "hos136_p2_20b_v01_t02.28.jpg",
+    "hos136_p2_20b_v01_t03.65.jpg"
+   ],
+   "min_mean_luma": 71.4,
+   "min_p95_luma": 78.6
+  },
+  {
+   "row": "P2:21a",
+   "kind": "code_graphic",
+   "edit_in_s": 136.39,
+   "edit_dur_s": 4.61,
+   "vo_in_s": 135.59,
+   "vo_out_s": 140.2,
+   "frames": 138,
+   "spoken": "Physicists call this braking radiation Bremsstrahlung.",
+   "label": "BREMSSTRAHLUNG",
+   "backdrop": "paper texture",
+   "final": true,
+   "files": [
+    {
+     "name": "hos136_p2_21a_v01.mp4",
+     "sha256": "63618824dfc8f1c74e22c49c70c437082b76425b04b57f0b6bc5e27c0b814b5e",
+     "bytes": 2012102
+    }
+   ],
+   "stills": [
+    "hos136_p2_21a_v01_t01.15.jpg",
+    "hos136_p2_21a_v01_t02.77.jpg",
+    "hos136_p2_21a_v01_t04.46.jpg"
+   ],
+   "min_mean_luma": 72.2,
+   "min_p95_luma": 88.4
+  },
+  {
+   "row": "P2:22a",
+   "kind": "code_graphic",
+   "edit_in_s": 141.0,
+   "edit_dur_s": 3.28,
+   "vo_in_s": 140.2,
+   "vo_out_s": 143.48,
+   "frames": 98,
+   "spoken": "Along with inverse Compton scattering, it",
+   "label": "INVERSE COMPTON",
+   "backdrop": "paper texture",
+   "final": true,
+   "files": [
+    {
+     "name": "hos136_p2_22a_v01.mp4",
+     "sha256": "72525db1325b88f3556c5aea76ff13e4536ccabe959b0d1e6ec892dde83c271b",
+     "bytes": 836980
+    }
+   ],
+   "stills": [
+    "hos136_p2_22a_v01_t00.82.jpg",
+    "hos136_p2_22a_v01_t01.97.jpg",
+    "hos136_p2_22a_v01_t03.13.jpg"
+   ],
+   "min_mean_luma": 70.3,
+   "min_p95_luma": 77.6
+  },
+  {
+   "row": "P2:24a",
+   "kind": "code_graphic",
+   "edit_in_s": 152.5,
+   "edit_dur_s": 3.94,
+   "vo_in_s": 151.7,
+   "vo_out_s": 155.64,
+   "frames": 118,
+   "spoken": "At every reachable temperature, radiation drained",
+   "label": "LOSSES ALWAYS WIN",
+   "backdrop": "paper texture",
+   "final": true,
+   "files": [
+    {
+     "name": "hos136_p2_24a_v01.mp4",
+     "sha256": "c24e0fc1478e5406cf7f7303c240e953fc1b067dbe0971729e9c04e2d0a72297",
+     "bytes": 856701
+    }
+   ],
+   "stills": [
+    "hos136_p2_24a_v01_t00.98.jpg",
+    "hos136_p2_24a_v01_t02.36.jpg",
+    "hos136_p2_24a_v01_t03.79.jpg"
+   ],
+   "min_mean_luma": 70.1,
+   "min_p95_luma": 77.6
+  },
+  {
+   "row": "P2:24b",
+   "kind": "code_graphic",
+   "edit_in_s": 160.11,
+   "edit_dur_s": 4.73,
+   "vo_in_s": 159.31,
+   "vo_out_s": 164.04,
+   "frames": 142,
+   "spoken": "keeping a safety factor above one even under the worst assumptions.",
+   "label": "safety factor > 1",
+   "backdrop": "paper texture",
+   "final": true,
+   "files": [
+    {
+     "name": "hos136_p2_24b_v01.mp4",
+     "sha256": "4afc951321553b16413c98962ed999fb899dcc2efaac8a9076337c898823dfe9",
+     "bytes": 940606
+    }
+   ],
+   "stills": [
+    "hos136_p2_24b_v01_t01.18.jpg",
+    "hos136_p2_24b_v01_t02.84.jpg",
+    "hos136_p2_24b_v01_t04.58.jpg"
+   ],
+   "min_mean_luma": 70.7,
+   "min_p95_luma": 77.6
+  },
+  {
+   "row": "P2:28b",
+   "kind": "code_graphic",
+   "edit_in_s": 194.12,
+   "edit_dur_s": 2.96,
+   "vo_in_s": 193.32,
+   "vo_out_s": 196.28,
+   "frames": 89,
+   "spoken": "atmospheric ignition simply impossible:",
+   "label": "IGNITION: IMPOSSIBLE",
+   "backdrop": "paper texture",
+   "final": true,
+   "files": [
+    {
+     "name": "hos136_p2_28b_v01.mp4",
+     "sha256": "868f1a8ac4ca0959bc30e92d3deb2e14f844e239e3ec6ff7d270329f43c09f74",
+     "bytes": 613326
+    }
+   ],
+   "stills": [
+    "hos136_p2_28b_v01_t00.74.jpg",
+    "hos136_p2_28b_v01_t01.78.jpg",
+    "hos136_p2_28b_v01_t02.81.jpg"
+   ],
+   "min_mean_luma": 71.1,
+   "min_p95_luma": 78.2
+  },
+  {
+   "row": "P2:30b",
+   "kind": "code_graphic",
+   "edit_in_s": 216.4,
+   "edit_dur_s": 5.35,
+   "vo_in_s": 215.6,
+   "vo_out_s": 220.95,
+   "frames": 160,
+   "spoken": "to radiation always overcompensate the gains from nuclear reactions.",
+   "label": "LOSSES OVERCOMPENSATE",
+   "backdrop": "paper texture",
+   "final": true,
+   "files": [
+    {
+     "name": "hos136_p2_30b_v01.mp4",
+     "sha256": "0226c54fc6274d7237cdc3a02597f5acfdd818c5baef36094daaa804802dd06d",
+     "bytes": 1096627
+    }
+   ],
+   "stills": [
+    "hos136_p2_30b_v01_t01.34.jpg",
+    "hos136_p2_30b_v01_t03.21.jpg",
+    "hos136_p2_30b_v01_t05.20.jpg"
+   ],
+   "min_mean_luma": 70.5,
+   "min_p95_luma": 77.6
+  },
+  {
+   "row": "P3:K",
+   "kind": "chapter_or_end_card",
+   "edit_in_s": 236.62,
+   "edit_dur_s": 1.5,
+   "vo_in_s": 235.82,
+   "vo_out_s": 236.51,
+   "frames": 45,
+   "spoken": "",
+   "label": "Chapter card: The Plutonium Trap (case file desk)",
+   "backdrop": "case-file desk (paper texture)",
+   "final": true,
+   "files": [
+    {
+     "name": "hos136_p3_k_v01.mp4",
+     "sha256": "9f4f8955ac0fc608d5363af11b094bc87a18db2d2102c9c1627ee2fec69b5bf7",
+     "bytes": 374442
+    }
+   ],
+   "stills": [
+    "hos136_p3_k_v01_t00.75.jpg"
+   ],
+   "min_mean_luma": 70.1,
+   "min_p95_luma": 77.6
+  },
+  {
+   "row": "P3:36a",
+   "kind": "code_graphic",
+   "edit_in_s": 248.29,
+   "edit_dur_s": 4.67,
+   "vo_in_s": 246.69,
+   "vo_out_s": 251.36,
+   "frames": 140,
+   "spoken": "Their simplest plan for plutonium was a gun-type device,",
+   "label": "THE GUN PLAN",
+   "backdrop": "paper texture",
+   "final": true,
+   "files": [
+    {
+     "name": "hos136_p3_36a_v01.mp4",
+     "sha256": "478536dda887268a4ee88bb401e0c8d93132b3ed6e5d02b90d531e1d87ea1685",
+     "bytes": 957968
+    }
+   ],
+   "stills": [
+    "hos136_p3_36a_v01_t01.17.jpg",
+    "hos136_p3_36a_v01_t02.80.jpg",
+    "hos136_p3_36a_v01_t04.52.jpg"
+   ],
+   "min_mean_luma": 70.1,
+   "min_p95_luma": 77.2
+  },
+  {
+   "row": "P3:36b",
+   "kind": "code_graphic",
+   "edit_in_s": 252.96,
+   "edit_dur_s": 4.7,
+   "vo_in_s": 251.36,
+   "vo_out_s": 256.06,
+   "frames": 141,
+   "spoken": "firing one subcritical piece into another down a barrel.",
+   "label": "(no label; continuation)",
+   "backdrop": "paper texture",
+   "final": true,
+   "files": [
+    {
+     "name": "hos136_p3_36b_v01.mp4",
+     "sha256": "96b1dace720e6fd7974f27eccf79eae54d5235f1405b3eb7579de1f7f1af6586",
+     "bytes": 880800
+    }
+   ],
+   "stills": [
+    "hos136_p3_36b_v01_t01.18.jpg",
+    "hos136_p3_36b_v01_t02.82.jpg",
+    "hos136_p3_36b_v01_t04.55.jpg"
+   ],
+   "min_mean_luma": 71.6,
+   "min_p95_luma": 77.6
+  },
+  {
+   "row": "P3:39a",
+   "kind": "code_graphic",
+   "edit_in_s": 273.31,
+   "edit_dur_s": 4.78,
+   "vo_in_s": 271.71,
+   "vo_out_s": 276.49,
+   "frames": 143,
+   "spoken": "Reactor plutonium carried an unwanted sibling isotope:",
+   "label": "(no label; isotopes 239/240)",
+   "backdrop": "paper texture",
+   "final": true,
+   "files": [
+    {
+     "name": "hos136_p3_39a_v01.mp4",
+     "sha256": "c62b1707f44123c7699e62dbfd42f3106e32b8c026f382098be6ba951668ff9f",
+     "bytes": 1029582
+    }
+   ],
+   "stills": [
+    "hos136_p3_39a_v01_t01.20.jpg",
+    "hos136_p3_39a_v01_t02.87.jpg",
+    "hos136_p3_39a_v01_t04.63.jpg"
+   ],
+   "min_mean_luma": 70.1,
+   "min_p95_luma": 77.6
+  },
+  {
+   "row": "P3:39b",
+   "kind": "code_graphic",
+   "edit_in_s": 278.09,
+   "edit_dur_s": 2.02,
+   "vo_in_s": 276.49,
+   "vo_out_s": 278.51,
+   "frames": 61,
+   "spoken": "plutonium-two-forty.",
+   "label": "PLUTONIUM-240",
+   "backdrop": "paper texture",
+   "final": true,
+   "files": [
+    {
+     "name": "hos136_p3_39b_v01.mp4",
+     "sha256": "ee927a187442c90fc4d6db0820d0ec766accb3f9bc6de4f1fe60dbd9138d4695",
+     "bytes": 548461
+    }
+   ],
+   "stills": [
+    "hos136_p3_39b_v01_t00.51.jpg",
+    "hos136_p3_39b_v01_t01.21.jpg",
+    "hos136_p3_39b_v01_t01.87.jpg"
+   ],
+   "min_mean_luma": 77.9,
+   "min_p95_luma": 151.7
+  },
+  {
+   "row": "P3:40b",
+   "kind": "code_graphic",
+   "edit_in_s": 283.98,
+   "edit_dur_s": 2.88,
+   "vo_in_s": 282.38,
+   "vo_out_s": 285.26,
+   "frames": 86,
+   "spoken": "spontaneous fission at thousands of times",
+   "label": "thousands of times faster",
+   "backdrop": "paper texture",
+   "final": true,
+   "files": [
+    {
+     "name": "hos136_p3_40b_v01.mp4",
+     "sha256": "952290081fd9fe238de9edffdc29556e6b5e65932ed72bd5f2ed2e6423fb024f",
+     "bytes": 581856
+    }
+   ],
+   "stills": [
+    "hos136_p3_40b_v01_t00.72.jpg",
+    "hos136_p3_40b_v01_t01.73.jpg",
+    "hos136_p3_40b_v01_t02.73.jpg"
+   ],
+   "min_mean_luma": 70.6,
+   "min_p95_luma": 78.2
+  },
+  {
+   "row": "P3:40c",
+   "kind": "code_graphic",
+   "edit_in_s": 286.86,
+   "edit_dur_s": 5.9,
+   "vo_in_s": 285.26,
+   "vo_out_s": 291.16,
+   "frames": 177,
+   "spoken": "the rate of plutonium-two-thirty-nine, flooding the metal with stray neutrons.",
+   "label": "STRAY NEUTRONS",
+   "backdrop": "paper texture",
+   "final": true,
+   "files": [
+    {
+     "name": "hos136_p3_40c_v01.mp4",
+     "sha256": "7b6e604b093d70867a4ada41647ca004276be4accedbee1264795f574754cea7",
+     "bytes": 1836291
+    }
+   ],
+   "stills": [
+    "hos136_p3_40c_v01_t01.48.jpg",
+    "hos136_p3_40c_v01_t03.54.jpg",
+    "hos136_p3_40c_v01_t05.75.jpg"
+   ],
+   "min_mean_luma": 76.9,
+   "min_p95_luma": 150.8
+  },
+  {
+   "row": "P3:41b",
+   "kind": "code_graphic",
+   "edit_in_s": 297.33,
+   "edit_dur_s": 4.68,
+   "vo_in_s": 295.73,
+   "vo_out_s": 300.41,
+   "frames": 140,
+   "spoken": "a stray neutron would spark the chain reaction too early,",
+   "label": "(no label; early neutron)",
+   "backdrop": "paper texture",
+   "final": true,
+   "files": [
+    {
+     "name": "hos136_p3_41b_v01.mp4",
+     "sha256": "5b019f84ef3275028b93c840343892ab188b0564ffac3028cfd5883de67e916e",
+     "bytes": 954652
+    }
+   ],
+   "stills": [
+    "hos136_p3_41b_v01_t01.17.jpg",
+    "hos136_p3_41b_v01_t02.81.jpg",
+    "hos136_p3_41b_v01_t04.53.jpg"
+   ],
+   "min_mean_luma": 71.6,
+   "min_p95_luma": 77.6
+  },
+  {
+   "row": "P3:41c",
+   "kind": "code_graphic",
+   "edit_in_s": 302.01,
+   "edit_dur_s": 4.87,
+   "vo_in_s": 300.41,
+   "vo_out_s": 305.28,
+   "frames": 146,
+   "spoken": "blowing the core apart in a weak fizzle before it could assemble.",
+   "label": "A FIZZLE",
+   "backdrop": "paper texture",
+   "final": true,
+   "files": [
+    {
+     "name": "hos136_p3_41c_v01.mp4",
+     "sha256": "5ea705725b3ebf18f9d3479a34e1e377864eb1581d416bace5128edc7efeffc1",
+     "bytes": 1000930
+    }
+   ],
+   "stills": [
+    "hos136_p3_41c_v01_t01.22.jpg",
+    "hos136_p3_41c_v01_t02.92.jpg",
+    "hos136_p3_41c_v01_t04.72.jpg"
+   ],
+   "min_mean_luma": 70.4,
+   "min_p95_luma": 78.6
+  },
+  {
+   "row": "P3:44b",
+   "kind": "code_graphic",
+   "edit_in_s": 314.6,
+   "edit_dur_s": 4.18,
+   "vo_in_s": 313.0,
+   "vo_out_s": 317.18,
+   "frames": 125,
+   "spoken": "Alamos had to compress a solid sphere symmetrically",
+   "label": "(no label; inward squeeze)",
+   "backdrop": "paper texture",
+   "final": true,
+   "files": [
+    {
+     "name": "hos136_p3_44b_v01.mp4",
+     "sha256": "b4152c133879e6e38f391f553e85fce6babe918654359139f6457b9aea4c06a7",
+     "bytes": 1012970
+    }
+   ],
+   "stills": [
+    "hos136_p3_44b_v01_t01.04.jpg",
+    "hos136_p3_44b_v01_t02.51.jpg",
+    "hos136_p3_44b_v01_t04.03.jpg"
+   ],
+   "min_mean_luma": 72.5,
+   "min_p95_luma": 88.7
+  },
+  {
+   "row": "P3:44c",
+   "kind": "code_graphic",
+   "edit_in_s": 318.78,
+   "edit_dur_s": 5.72,
+   "vo_in_s": 317.18,
+   "vo_out_s": 322.9,
+   "frames": 172,
+   "spoken": "from every direction in mere microseconds millionths of a second.",
+   "label": "millionths of a second",
+   "backdrop": "paper texture",
+   "final": true,
+   "files": [
+    {
+     "name": "hos136_p3_44c_v01.mp4",
+     "sha256": "7c56596b11378bfc8289a9b16137ab606b1d4f028efdd942e5c7b8940b1a1ef9",
+     "bytes": 1455293
+    }
+   ],
+   "stills": [
+    "hos136_p3_44c_v01_t01.43.jpg",
+    "hos136_p3_44c_v01_t03.43.jpg",
+    "hos136_p3_44c_v01_t05.57.jpg"
+   ],
+   "min_mean_luma": 72.8,
+   "min_p95_luma": 89.1
+  },
+  {
+   "row": "P3:45b",
+   "kind": "code_graphic",
+   "edit_in_s": 327.7,
+   "edit_dur_s": 5.27,
+   "vo_in_s": 326.1,
+   "vo_out_s": 331.37,
+   "frames": 158,
+   "spoken": "travels barely three hundred metres, about three football fields.",
+   "label": "300 m per µs",
+   "backdrop": "paper texture",
+   "final": true,
+   "files": [
+    {
+     "name": "hos136_p3_45b_v01.mp4",
+     "sha256": "1973b2a57ba87fd0125a048c7642a67d2d709a420da0c56804f9dcf0a8bcc414",
+     "bytes": 1051987
+    }
+   ],
+   "stills": [
+    "hos136_p3_45b_v01_t01.32.jpg",
+    "hos136_p3_45b_v01_t03.16.jpg",
+    "hos136_p3_45b_v01_t05.12.jpg"
+   ],
+   "min_mean_luma": 70.4,
+   "min_p95_luma": 78.2
+  },
+  {
+   "row": "P3:48b",
+   "kind": "code_graphic",
+   "edit_in_s": 347.27,
+   "edit_dur_s": 3.75,
+   "vo_in_s": 345.67,
+   "vo_out_s": 349.42,
+   "frames": 112,
+   "spoken": "paired blocks of fast and slow chemical explosives",
+   "label": "FAST AND SLOW",
+   "backdrop": "paper texture",
+   "final": true,
+   "files": [
+    {
+     "name": "hos136_p3_48b_v01.mp4",
+     "sha256": "13f8da92b423557473785f8b9f1301c26d16ffe36b142c10ec6371d9a08526c5",
+     "bytes": 711974
+    }
+   ],
+   "stills": [
+    "hos136_p3_48b_v01_t00.94.jpg",
+    "hos136_p3_48b_v01_t02.25.jpg",
+    "hos136_p3_48b_v01_t03.60.jpg"
+   ],
+   "min_mean_luma": 79.0,
+   "min_p95_luma": 133.6
+  },
+  {
+   "row": "P3:48c",
+   "kind": "code_graphic",
+   "edit_in_s": 351.02,
+   "edit_dur_s": 3.24,
+   "vo_in_s": 349.42,
+   "vo_out_s": 352.66,
+   "frames": 97,
+   "spoken": "shaped diverging shockwaves into",
+   "label": "ONE ROUND SQUEEZE",
+   "backdrop": "paper texture",
+   "final": true,
+   "files": [
+    {
+     "name": "hos136_p3_48c_v01.mp4",
+     "sha256": "90e72385978171da78851f94cbb3b9c9dd22aff80ce13720a6848deca1fad3f9",
+     "bytes": 918332
+    }
+   ],
+   "stills": [
+    "hos136_p3_48c_v01_t00.81.jpg",
+    "hos136_p3_48c_v01_t01.94.jpg",
+    "hos136_p3_48c_v01_t03.09.jpg"
+   ],
+   "min_mean_luma": 72.6,
+   "min_p95_luma": 78.5
+  },
+  {
+   "row": "P4:K",
+   "kind": "chapter_or_end_card",
+   "edit_in_s": 374.85,
+   "edit_dur_s": 1.5,
+   "vo_in_s": 373.25,
+   "vo_out_s": 373.87,
+   "frames": 45,
+   "spoken": "",
+   "label": "Chapter card: Dawn in the Desert (case file desk)",
+   "backdrop": "case-file desk (paper texture)",
+   "final": true,
+   "files": [
+    {
+     "name": "hos136_p4_k_v01.mp4",
+     "sha256": "0ddd5890187c8b5c336c9d7f560a1088e8c018d0d0df2550c47bbaa25662cefa",
+     "bytes": 369476
+    }
+   ],
+   "stills": [
+    "hos136_p4_k_v01_t00.75.jpg"
+   ],
+   "min_mean_luma": 70.1,
+   "min_p95_luma": 77.6
+  },
+  {
+   "row": "P4:60a",
+   "kind": "code_graphic",
+   "edit_in_s": 449.36,
+   "edit_dur_s": 3.52,
+   "vo_in_s": 446.96,
+   "vo_out_s": 450.48,
+   "frames": 106,
+   "spoken": "Forty seconds later, the air blast finally",
+   "label": "40 s · 10 miles",
+   "backdrop": "paper texture",
+   "final": true,
+   "files": [
+    {
+     "name": "hos136_p4_60a_v01.mp4",
+     "sha256": "278498f24ae5622b9a257c71abab4d54026b366415f58c711d92150d5f393bdd",
+     "bytes": 758880
+    }
+   ],
+   "stills": [
+    "hos136_p4_60a_v01_t00.88.jpg",
+    "hos136_p4_60a_v01_t02.11.jpg",
+    "hos136_p4_60a_v01_t03.37.jpg"
+   ],
+   "min_mean_luma": 72.9,
+   "min_p95_luma": 78.6
+  },
+  {
+   "row": "P4:60a2",
+   "kind": "code_graphic",
+   "edit_in_s": 452.88,
+   "edit_dur_s": 2.99,
+   "vo_in_s": 450.48,
+   "vo_out_s": 453.47,
+   "frames": 90,
+   "spoken": "crossed those ten miles to Base Camp.",
+   "label": "(no label; arrival at 40 s)",
+   "backdrop": "paper texture",
+   "final": true,
+   "files": [
+    {
+     "name": "hos136_p4_60a2_v01.mp4",
+     "sha256": "c0b42b8e9a68df7f40797b5c2bc9dd779521645e99a38fc32cc4d098f53a572e",
+     "bytes": 661510
+    }
+   ],
+   "stills": [
+    "hos136_p4_60a2_v01_t00.75.jpg",
+    "hos136_p4_60a2_v01_t01.79.jpg",
+    "hos136_p4_60a2_v01_t02.84.jpg"
+   ],
+   "min_mean_luma": 73.4,
+   "min_p95_luma": 79.5
+  },
+  {
+   "row": "P4:62a2",
+   "kind": "code_graphic",
+   "edit_in_s": 469.96,
+   "edit_dur_s": 3.15,
+   "vo_in_s": 467.56,
+   "vo_out_s": 470.71,
+   "frames": 94,
+   "spoken": "them from about six feet high before,",
+   "label": "~6 ft drop",
+   "backdrop": "paper texture",
+   "final": true,
+   "files": [
+    {
+     "name": "hos136_p4_62a2_v01.mp4",
+     "sha256": "1d07c38d4a44124f9182060bd75f07518b16700075e89342389af3f168779cd7",
+     "bytes": 612139
+    }
+   ],
+   "stills": [
+    "hos136_p4_62a2_v01_t00.79.jpg",
+    "hos136_p4_62a2_v01_t01.89.jpg",
+    "hos136_p4_62a2_v01_t03.00.jpg"
+   ],
+   "min_mean_luma": 70.1,
+   "min_p95_luma": 77.6
+  },
+  {
+   "row": "P4:63a",
+   "kind": "code_graphic",
+   "edit_in_s": 476.51,
+   "edit_dur_s": 4.11,
+   "vo_in_s": 474.11,
+   "vo_out_s": 478.22,
+   "frames": 123,
+   "spoken": "As the shockwave swept past, the falling scraps",
+   "label": "(no label; shockwave shift)",
+   "backdrop": "paper texture",
+   "final": true,
+   "files": [
+    {
+     "name": "hos136_p4_63a_v01.mp4",
+     "sha256": "897bb68cd2a230753035947d3bdd15e8640d49eed73ad48ad45ea73f2df39d5c",
+     "bytes": 835207
+    }
+   ],
+   "stills": [
+    "hos136_p4_63a_v01_t01.03.jpg",
+    "hos136_p4_63a_v01_t02.47.jpg",
+    "hos136_p4_63a_v01_t03.96.jpg"
+   ],
+   "min_mean_luma": 71.3,
+   "min_p95_luma": 78.2
+  },
+  {
+   "row": "P4:63b",
+   "kind": "code_graphic",
+   "edit_in_s": 480.62,
+   "edit_dur_s": 4.22,
+   "vo_in_s": 478.22,
+   "vo_out_s": 482.44,
+   "frames": 127,
+   "spoken": "jumped horizontally by roughly two and a half metres",
+   "label": "~2.5 m sideways",
+   "backdrop": "paper texture",
+   "final": true,
+   "files": [
+    {
+     "name": "hos136_p4_63b_v01.mp4",
+     "sha256": "d265a186f37223db394a6f003885ecf1331ef69a7e86d5be9617ccef09ad6515",
+     "bytes": 886511
+    }
+   ],
+   "stills": [
+    "hos136_p4_63b_v01_t01.05.jpg",
+    "hos136_p4_63b_v01_t02.53.jpg",
+    "hos136_p4_63b_v01_t04.07.jpg"
+   ],
+   "min_mean_luma": 71.2,
+   "min_p95_luma": 78.2
+  },
+  {
+   "row": "P4:64b",
+   "kind": "code_graphic",
+   "edit_in_s": 490.4,
+   "edit_dur_s": 5.97,
+   "vo_in_s": 488.0,
+   "vo_out_s": 493.97,
+   "frames": 179,
+   "spoken": "immediately estimated a blast equal to ten thousand tons of TNT.",
+   "label": "~10 kilotons (Fermi)",
+   "backdrop": "paper texture",
+   "final": true,
+   "files": [
+    {
+     "name": "hos136_p4_64b_v01.mp4",
+     "sha256": "5a5b7533939bf00b3d3f915142fa7825d52eb613b22c25ca6820c1e913e153e0",
+     "bytes": 1199834
+    }
+   ],
+   "stills": [
+    "hos136_p4_64b_v01_t01.49.jpg",
+    "hos136_p4_64b_v01_t03.58.jpg",
+    "hos136_p4_64b_v01_t05.82.jpg"
+   ],
+   "min_mean_luma": 70.4,
+   "min_p95_luma": 77.6
+  },
+  {
+   "row": "P4:65a",
+   "kind": "code_graphic",
+   "edit_in_s": 496.37,
+   "edit_dur_s": 5.11,
+   "vo_in_s": 493.97,
+   "vo_out_s": 499.08,
+   "frames": 153,
+   "spoken": "Later measurements put the full yield near twenty-one kilotons",
+   "label": "~21 kilotons (later)",
+   "backdrop": "paper texture",
+   "final": true,
+   "files": [
+    {
+     "name": "hos136_p4_65a_v01.mp4",
+     "sha256": "6c72c420da09327816d9ce9ef197f5a9fcdc846cf7758121aa3cc705f74a2b92",
+     "bytes": 1024437
+    }
+   ],
+   "stills": [
+    "hos136_p4_65a_v01_t01.28.jpg",
+    "hos136_p4_65a_v01_t03.07.jpg",
+    "hos136_p4_65a_v01_t04.96.jpg"
+   ],
+   "min_mean_luma": 73.0,
+   "min_p95_luma": 79.5
+  },
+  {
+   "row": "P4:65c",
+   "kind": "code_graphic",
+   "edit_in_s": 506.94,
+   "edit_dur_s": 3.68,
+   "vo_in_s": 504.54,
+   "vo_out_s": 508.22,
+   "frames": 110,
+   "spoken": "because Fermi's scraps measured only the air blast,",
+   "label": "ONLY THE BLAST",
+   "backdrop": "paper texture",
+   "final": true,
+   "files": [
+    {
+     "name": "hos136_p4_65c_v01.mp4",
+     "sha256": "6b659eb0e831d579c326694e04408488b3e1e79bd38a8dda71fb6e9ff97d37f3",
+     "bytes": 729891
+    }
+   ],
+   "stills": [
+    "hos136_p4_65c_v01_t00.92.jpg",
+    "hos136_p4_65c_v01_t02.21.jpg",
+    "hos136_p4_65c_v01_t03.53.jpg"
+   ],
+   "min_mean_luma": 70.1,
+   "min_p95_luma": 77.2
+  },
+  {
+   "row": "P4:65c2",
+   "kind": "code_graphic",
+   "edit_in_s": 510.62,
+   "edit_dur_s": 4.16,
+   "vo_in_s": 508.22,
+   "vo_out_s": 512.38,
+   "frames": 125,
+   "spoken": "not the energy carried away as light and heat.",
+   "label": "(no label; light & heat)",
+   "backdrop": "paper texture",
+   "final": true,
+   "files": [
+    {
+     "name": "hos136_p4_65c2_v01.mp4",
+     "sha256": "26d33b269a9f59ae5f0527782220d671adcbcb252d3814be3de8bddf29cf4ff1",
+     "bytes": 850887
+    }
+   ],
+   "stills": [
+    "hos136_p4_65c2_v01_t01.04.jpg",
+    "hos136_p4_65c2_v01_t02.50.jpg",
+    "hos136_p4_65c2_v01_t04.01.jpg"
+   ],
+   "min_mean_luma": 74.9,
+   "min_p95_luma": 121.5
+  },
+  {
+   "row": "P4:66b",
+   "kind": "code_graphic",
+   "edit_in_s": 517.7,
+   "edit_dur_s": 5.195,
+   "vo_in_s": 515.3,
+   "vo_out_s": 520.495,
+   "frames": 156,
+   "spoken": "torn paper, he nailed the right order of magnitude in seconds.",
+   "label": "RIGHT ORDER OF MAGNITUDE",
+   "backdrop": "paper texture",
+   "final": true,
+   "files": [
+    {
+     "name": "hos136_p4_66b_v01.mp4",
+     "sha256": "ba30147fdee0da949605db48cf5ba31d26d6718022bddf30b82f52875d044334",
+     "bytes": 1128496
+    }
+   ],
+   "stills": [
+    "hos136_p4_66b_v01_t01.30.jpg",
+    "hos136_p4_66b_v01_t03.12.jpg",
+    "hos136_p4_66b_v01_t05.04.jpg"
+   ],
+   "min_mean_luma": 70.2,
+   "min_p95_luma": 77.6
+  },
+  {
+   "row": "P5:K",
+   "kind": "chapter_or_end_card",
+   "edit_in_s": 522.895,
+   "edit_dur_s": 1.5,
+   "vo_in_s": 520.495,
+   "vo_out_s": 521.13,
+   "frames": 45,
+   "spoken": "",
+   "label": "Chapter card: What the Equations Proved (case file desk)",
+   "backdrop": "case-file desk (paper texture)",
+   "final": true,
+   "files": [
+    {
+     "name": "hos136_p5_k_v01.mp4",
+     "sha256": "9606959063c5e4367975a1d5d3688fa17058ab1761ac56202e9d9350783dd04a",
+     "bytes": 383246
+    }
+   ],
+   "stills": [
+    "hos136_p5_k_v01_t00.75.jpg"
+   ],
+   "min_mean_luma": 70.1,
+   "min_p95_luma": 77.6
+  },
+  {
+   "row": "P5:70a",
+   "kind": "code_graphic",
+   "edit_in_s": 541.4,
+   "edit_dur_s": 3.3,
+   "vo_in_s": 538.2,
+   "vo_out_s": 541.5,
+   "frames": 99,
+   "spoken": "Because radiative cooling strips energy from hot",
+   "label": "COOLING ALWAYS WINS",
+   "backdrop": "paper texture",
+   "final": true,
+   "files": [
+    {
+     "name": "hos136_p5_70a_v01.mp4",
+     "sha256": "b3ca1b2e6dc6a608230d25903dd6ec487fd208e2703a13a2ac00067db6b36bf2",
+     "bytes": 698068
+    }
+   ],
+   "stills": [
+    "hos136_p5_70a_v01_t00.82.jpg",
+    "hos136_p5_70a_v01_t01.98.jpg",
+    "hos136_p5_70a_v01_t03.15.jpg"
+   ],
+   "min_mean_luma": 71.0,
+   "min_p95_luma": 78.2
+  },
+  {
+   "row": "P5:70a2",
+   "kind": "code_graphic",
+   "edit_in_s": 544.7,
+   "edit_dur_s": 3.09,
+   "vo_in_s": 541.5,
+   "vo_out_s": 544.59,
+   "frames": 93,
+   "spoken": "plasma faster than nitrogen can fuse,",
+   "label": "(no label; cooling arrows)",
+   "backdrop": "paper texture",
+   "final": true,
+   "files": [
+    {
+     "name": "hos136_p5_70a2_v01.mp4",
+     "sha256": "219d42cddc24b12ef01521f4af73c18694c01bbf7c84f953b419ad52745e348d",
+     "bytes": 730471
+    }
+   ],
+   "stills": [
+    "hos136_p5_70a2_v01_t00.77.jpg",
+    "hos136_p5_70a2_v01_t01.85.jpg",
+    "hos136_p5_70a2_v01_t02.94.jpg"
+   ],
+   "min_mean_luma": 71.9,
+   "min_p95_luma": 78.5
+  },
+  {
+   "row": "P5:71d",
+   "kind": "code_graphic",
+   "edit_in_s": 570.5,
+   "edit_dur_s": 4.59,
+   "vo_in_s": 567.3,
+   "vo_out_s": 571.89,
+   "frames": 138,
+   "spoken": "stray neutrons from plutonium-two-forty in nineteen forty-four",
+   "label": "TWO SURPRISES, TWO ANSWERS",
+   "backdrop": "paper texture",
+   "final": true,
+   "files": [
+    {
+     "name": "hos136_p5_71d_v01.mp4",
+     "sha256": "b920a46cb012302e1311e5e7a640cb42affe51a54bbeba594db17bbf7c638a4f",
+     "bytes": 961313
+    }
+   ],
+   "stills": [
+    "hos136_p5_71d_v01_t01.15.jpg",
+    "hos136_p5_71d_v01_t02.75.jpg",
+    "hos136_p5_71d_v01_t04.44.jpg"
+   ],
+   "min_mean_luma": 69.9,
+   "min_p95_luma": 75.3
+  },
+  {
+   "row": "P5:72a",
+   "kind": "code_graphic",
+   "edit_in_s": 577.01,
+   "edit_dur_s": 4.28,
+   "vo_in_s": 573.81,
+   "vo_out_s": 578.09,
+   "frames": 128,
+   "spoken": "They calculated the cooling rates, measured the isotopes,",
+   "label": "CALCULATE, MEASURE, CHECK + 1942-1946 TIMELINE RECAP",
+   "backdrop": "paper texture",
+   "final": true,
+   "files": [
+    {
+     "name": "hos136_p5_72a_v01.mp4",
+     "sha256": "648a68d8903aa36ddf65884df7144dcee659226f101ffeb50d56e3e321872c44",
+     "bytes": 1000315
+    }
+   ],
+   "stills": [
+    "hos136_p5_72a_v01_t01.07.jpg",
+    "hos136_p5_72a_v01_t02.57.jpg",
+    "hos136_p5_72a_v01_t04.13.jpg"
+   ],
+   "min_mean_luma": 70.1,
+   "min_p95_luma": 77.6
+  },
+  {
+   "row": "P5:END",
+   "kind": "chapter_or_end_card",
+   "edit_in_s": 606.765,
+   "edit_dur_s": 4.0,
+   "vo_in_s": 603.565,
+   "vo_out_s": 607.565,
+   "frames": 120,
+   "spoken": "",
+   "label": "End card (STUDIO_PLAYBOOK.md section 7)",
+   "backdrop": "case-file desk (paper texture)",
+   "final": true,
+   "files": [
+    {
+     "name": "hos136_p5_end_v01.mp4",
+     "sha256": "fee3f8b99dd24b8df96b411ef7399b90fd3c7a4602fc29b77588b19d19c17ca7",
+     "bytes": 680145
+    }
+   ],
+   "stills": [
+    "hos136_p5_end_v01_t02.00.jpg"
+   ],
+   "min_mean_luma": 70.1,
+   "min_p95_luma": 77.6
+  }
+ ],
+ "list_b_overlays": [
+  {
+   "row": "P1:06a",
+   "kind": "timeline",
+   "dur_s": 4.34,
+   "frames": 130,
+   "windows_s": [
+    [
+     0.25,
+     3.65
+    ]
+   ],
+   "text": "Berkeley, July 1942",
+   "spoken": "In July nineteen forty-two, J. Robert Oppenheimer gathered",
+   "file": "hos136_p1_06a_overlay_v01.mov",
+   "sha256": "e5b0a679b0f7e87cfbf9ca081ae4a82b183c9ed62bcb94cf59c6459b7bb7fbab",
+   "bytes": 20716291,
+   "preview_stills": [
+    "hos136_p1_06a_overlay_v01_t01.95.jpg"
+   ]
+  },
+  {
+   "row": "P1:06b",
+   "kind": "who",
+   "dur_s": 3.76,
+   "frames": 113,
+   "windows_s": [
+    [
+     0.2,
+     2.65
+    ]
+   ],
+   "text": "J. Robert Oppenheimer | 1904-1967 · Berkeley study leader",
+   "spoken": "leading theorists at the University of California, Berkeley, to",
+   "file": "hos136_p1_06b_overlay_v01.mov",
+   "sha256": "efaa80864ba10c000e78aaf00e9724330c9c42c84ef7a9e1a73d7a5136881b72",
+   "bytes": 17580192,
+   "preview_stills": [
+    "hos136_p1_06b_overlay_v01_t01.43.jpg"
+   ]
+  },
+  {
+   "row": "P1:07a",
+   "kind": "who",
+   "dur_s": 4.39,
+   "frames": 132,
+   "windows_s": [
+    [
+     0.25,
+     3.85
+    ]
+   ],
+   "text": "Edward Teller | 1908-2003 · Theoretical physicist",
+   "spoken": "Then Edward Teller asked a question that turned the room cold.",
+   "file": "hos136_p1_07a_overlay_v01.mov",
+   "sha256": "1829329eebd2da3042e4d85072824f442f7da02fe7bd87313dd836483751cf33",
+   "bytes": 22251127,
+   "preview_stills": [
+    "hos136_p1_07a_overlay_v01_t02.05.jpg"
+   ]
+  },
+  {
+   "row": "P1:13a",
+   "kind": "who",
+   "dur_s": 4.22,
+   "frames": 127,
+   "windows_s": [
+    [
+     0.25,
+     3.75
+    ]
+   ],
+   "text": "Arthur Compton | 1892-1962 · Metallurgical Lab director",
+   "spoken": "Oppenheimer paused to consult project leader Arthur Compton,",
+   "file": "hos136_p1_13a_overlay_v01.mov",
+   "sha256": "bfb5093e5f900603ecbc99efffe00842e15d2c6c509a81a4e65835e0faf2f066",
+   "bytes": 22691462,
+   "preview_stills": [
+    "hos136_p1_13a_overlay_v01_t02.00.jpg"
+   ]
+  },
+  {
+   "row": "P2:15a",
+   "kind": "who+timeline",
+   "dur_s": 5.07,
+   "frames": 152,
+   "windows_s": [
+    [
+     0.15,
+     2.85
+    ],
+    [
+     3.15,
+     4.95
+    ]
+   ],
+   "text": "Hans Bethe | 1906-2005 · Theoretical physics chief -> 1942-1943",
+   "spoken": "Hans Bethe and Emil Konopinski attacked the problem from first principles.",
+   "file": "hos136_p2_15a_overlay_v01.mov",
+   "sha256": "d858126ad7c5edbe93ed7c8c45c5f97bbb13c4f942f1d3986e87167b3afc3664",
+   "bytes": 25535975,
+   "preview_stills": [
+    "hos136_p2_15a_overlay_v01_t01.50.jpg",
+    "hos136_p2_15a_overlay_v01_t04.05.jpg"
+   ]
+  },
+  {
+   "row": "P2:17a",
+   "kind": "who",
+   "dur_s": 3.29,
+   "frames": 99,
+   "windows_s": [
+    [
+     0.2,
+     2.65
+    ]
+   ],
+   "text": "Emil Konopinski | 1911-1990 · Nuclear theorist",
+   "spoken": "So they measured both sides of the ledger.",
+   "file": "hos136_p2_17a_overlay_v01.mov",
+   "sha256": "7eb3ab9503b7c2ec6021390d28765f7c592b19fccb1d556d64fd99afe2710335",
+   "bytes": 15154484,
+   "preview_stills": [
+    "hos136_p2_17a_overlay_v01_t01.43.jpg"
+   ]
+  },
+  {
+   "row": "P2:27b",
+   "kind": "fact",
+   "dur_s": 5.43,
+   "frames": 163,
+   "windows_s": [
+    [
+     0.45,
+     3.95
+    ]
+   ],
+   "text": "Myth came in 1959",
+   "spoken": "a magazine interview with Arthur Compton quoted that figure as a safety cutoff.",
+   "file": "hos136_p2_27b_overlay_v01.mov",
+   "sha256": "9809b0ff113c7ecfe10acf2ce537fa39bb65e5618fcf3946ec8ebf0b9c5f483c",
+   "bytes": 15118684,
+   "preview_stills": [
+    "hos136_p2_27b_overlay_v01_t02.20.jpg"
+   ]
+  },
+  {
+   "row": "P2:29a",
+   "kind": "timeline",
+   "dur_s": 4.76,
+   "frames": 143,
+   "windows_s": [
+    [
+     0.3,
+     3.8
+    ]
+   ],
+   "text": "Los Alamos, August 1946",
+   "spoken": "After the war, in August nineteen forty-six, Konopinski,",
+   "file": "hos136_p2_29a_overlay_v01.mov",
+   "sha256": "b3c0136868386c2d49291e806bb735315ed21aaf0b466f53c1a2f730e2bb9b18",
+   "bytes": 23435449,
+   "preview_stills": [
+    "hos136_p2_29a_overlay_v01_t02.05.jpg"
+   ]
+  },
+  {
+   "row": "P3:35a",
+   "kind": "timeline",
+   "dur_s": 5.83,
+   "frames": 175,
+   "windows_s": [
+    [
+     0.3,
+     3.8
+    ]
+   ],
+   "text": "Los Alamos, 1943",
+   "spoken": "In early nineteen forty-three, Oppenheimer built the secret laboratory at Los Alamos,",
+   "file": "hos136_p3_35a_overlay_v01.mov",
+   "sha256": "f82830d1ab0baed3712d3a6a92a6e580ce66d0357fcd0e3f8ca15c2176b5abb9",
+   "bytes": 23209423,
+   "preview_stills": [
+    "hos136_p3_35a_overlay_v01_t02.05.jpg"
+   ]
+  },
+  {
+   "row": "P3:37a",
+   "kind": "timeline",
+   "dur_s": 4.72,
+   "frames": 142,
+   "windows_s": [
+    [
+     0.3,
+     3.8
+    ]
+   ],
+   "text": "Los Alamos, April 1944",
+   "spoken": "Then, in April nineteen forty-four, physicist Emilio",
+   "file": "hos136_p3_37a_overlay_v01.mov",
+   "sha256": "548ab67d9be62155c1733c51631effd6e1ee70e24bf7ea498fdae8eb439cc116",
+   "bytes": 22723007,
+   "preview_stills": [
+    "hos136_p3_37a_overlay_v01_t02.05.jpg"
+   ]
+  },
+  {
+   "row": "P3:37b",
+   "kind": "who",
+   "dur_s": 4.24,
+   "frames": 127,
+   "windows_s": [
+    [
+     0.25,
+     3.75
+    ]
+   ],
+   "text": "Emilio Segrè | 1905-1989 · Experimental physicist",
+   "spoken": "Segrè tested the first tiny samples of plutonium",
+   "file": "hos136_p3_37b_overlay_v01.mov",
+   "sha256": "12971156cb66f19cd39e2c1f08a2a85c96ee09e404bd55a1ce8de33bd736152f",
+   "bytes": 21546303,
+   "preview_stills": [
+    "hos136_p3_37b_overlay_v01_t02.00.jpg"
+   ]
+  },
+  {
+   "row": "P4:52a",
+   "kind": "timeline+tightened",
+   "dur_s": 4.19,
+   "frames": 126,
+   "windows_s": [
+    [
+     0.25,
+     2.75
+    ]
+   ],
+   "text": "16 July 1945 · NM",
+   "spoken": "On the morning of the sixteenth of July, nineteen forty-five, the",
+   "file": "hos136_p4_52a_overlay_v01.mov",
+   "sha256": "1d09c08b7baafbeca7bceedff9718ff35cce1a22e2ed538c342aa364556f45a8",
+   "bytes": 15913844,
+   "preview_stills": [
+    "hos136_p4_52a_overlay_v01_t01.50.jpg"
+   ]
+  },
+  {
+   "row": "P4:53b",
+   "kind": "who",
+   "dur_s": 3.28,
+   "frames": 98,
+   "windows_s": [
+    [
+     0.2,
+     2.65
+    ]
+   ],
+   "text": "Kenneth Bainbridge | 1904-1996 · Trinity test director",
+   "spoken": "forced test director Kenneth Bainbridge to hold the",
+   "file": "hos136_p4_53b_overlay_v01.mov",
+   "sha256": "06a22470eac37a4e13263c4c92507c2f549defac8504b64374d13ac7fc43765c",
+   "bytes": 16519876,
+   "preview_stills": [
+    "hos136_p4_53b_overlay_v01_t01.43.jpg"
+   ]
+  },
+  {
+   "row": "P4:54a",
+   "kind": "tightened",
+   "dur_s": 3.75,
+   "frames": 112,
+   "windows_s": [
+    [
+     0.2,
+     2.6
+    ]
+   ],
+   "text": "Base Camp, 10 miles",
+   "spoken": "Earlier, before zero hour, Enrico",
+   "file": "hos136_p4_54a_overlay_v01.mov",
+   "sha256": "31ca778240eb72cf3b8188189620320c66ab82fb6b920f99256f991bd997e188",
+   "bytes": 12033112,
+   "preview_stills": [
+    "hos136_p4_54a_overlay_v01_t01.40.jpg"
+   ]
+  },
+  {
+   "row": "P4:54b",
+   "kind": "who",
+   "dur_s": 4.24,
+   "frames": 127,
+   "windows_s": [
+    [
+     0.25,
+     3.75
+    ]
+   ],
+   "text": "Enrico Fermi | 1901-1954 · Nuclear physicist",
+   "spoken": "Fermi famously offered a dark-humour side bet at Base Camp",
+   "file": "hos136_p4_54b_overlay_v01.mov",
+   "sha256": "29a5afc009ce815e806961cfa08d2bc1f54bb685153e39f316051ee1346fa9e4",
+   "bytes": 20011474,
+   "preview_stills": [
+    "hos136_p4_54b_overlay_v01_t02.00.jpg"
+   ]
+  },
+  {
+   "row": "P4:61b",
+   "kind": "label+fact",
+   "dur_s": 7.13,
+   "frames": 214,
+   "windows_s": [
+    [
+     0.2,
+     2.4
+    ],
+    [
+     3.2,
+     6.6
+    ]
+   ],
+   "text": "PAPER SCRAPS (0.2-2.4s) -> Measured blast with paper (3.2-6.6s, clear)",
+   "spoken": "with the simplest instrument in physics: tiny scraps of paper torn from his notebook.",
+   "file": "hos136_p4_61b_overlay_v01.mov",
+   "sha256": "ef4c2b2bfffecab9bc94e25eff46b1dbb6702e146a3252a441e1a8a7eb26f92b",
+   "bytes": 25532481,
+   "preview_stills": [
+    "hos136_p4_61b_overlay_v01_t01.30.jpg",
+    "hos136_p4_61b_overlay_v01_t04.90.jpg"
+   ]
+  }
+ ],
+ "contact_sheets": [
+  {
+   "name": "OVERLAYS_SHEET_v01_1.jpg",
+   "sha256": "346fc492e7867f25cf7bd0f0276eb7f72f2b68d9ad23ca743da3439206df84af",
+   "bytes": 249659
+  },
+  {
+   "name": "OVERLAYS_SHEET_v01_2.jpg",
+   "sha256": "c9050b60728e6081c7385d9f1b2c5c5295e8500fc7bc641f4b0a9480525b836d",
+   "bytes": 242597
+  },
+  {
+   "name": "STILLS_SHEET_v01_1.jpg",
+   "sha256": "36bc395eabc811d071dc143469637552e378bf879112a1166898041eae31c6e3",
+   "bytes": 309892
+  },
+  {
+   "name": "STILLS_SHEET_v01_2.jpg",
+   "sha256": "2ddd8498891014526cec4afa34e1fb225263273399065de082b96225c98ae610",
+   "bytes": 318849
+  },
+  {
+   "name": "STILLS_SHEET_v01_3.jpg",
+   "sha256": "aa96730777e37afa74ccca1915d371be82ab838176fe90bfa4cd6e88be45e884",
+   "bytes": 345060
+  },
+  {
+   "name": "STILLS_SHEET_v01_4.jpg",
+   "sha256": "143f44289c56d1f105ce73b9bb93328ace746928008fb4bcf61a426a5df9b609",
+   "bytes": 343459
+  },
+  {
+   "name": "STILLS_SHEET_v01_5.jpg",
+   "sha256": "8941143b47a1c0dbf71478e8e7166b6c9d534402e89476fc5e3b1d378f7e2843",
+   "bytes": 304773
+  },
+  {
+   "name": "STILLS_SHEET_v01_6.jpg",
+   "sha256": "7caa4c2ec3c18094026d81194f580182f35f2aba0501a210b1e8bbebd8ab84f0",
+   "bytes": 324975
+  },
+  {
+   "name": "STILLS_SHEET_v01_7.jpg",
+   "sha256": "ada4f3864846225646c98e2bae7dae4c6d387cb483bbc773d1c872bf22f24804",
+   "bytes": 80864
+  }
+ ]
+}
