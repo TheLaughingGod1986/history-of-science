@@ -1,0 +1,73 @@
+{
+  "job": "J6046",
+  "status": "OFFLINE PROPOSAL ONLY; NOT EXECUTABLE",
+  "producer": "codex (offline proposal author only; live producer remains for Chief to reconcile)",
+  "authority": "Claude 22 Dec 20:10Z appended ruling",
+  "row": "P3:08b",
+  "source_window_seconds": [
+    0,
+    7.64
+  ],
+  "source_sha256": "266c67e073d69c3bfb35e4d108d3dccb99c5c438304cf62d5bb5449cbc6f0c19",
+  "script_path": "02_Video-Projects/011_Surgery-Before-Anaesthesia/01_Script/surgery_script_master_v06.md",
+  "script_sha256": "22132052397dc2d31388b9bdf7f9b1b02086a2c1708cf3203c76732498191727",
+  "spoken_line": "When it was over, Warren is said to have turned to the packed room and told them: \"Gentlemen, this is no humbug.\"",
+  "prompt_sha256": "04aa135473dfd9a2639612fc564b8e691e5df6890e4097af8831542fab645f4e",
+  "proposed_reference_order": [
+    {
+      "slot": 1,
+      "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/_style_refs/04_sunny_window_v01.jpg",
+      "sha256": "cdb8b421fa121454bb62d9b6dfc1c782c7c95b1634d80c856bb95555cfdc4b45",
+      "observed_sha256": "cdb8b421fa121454bb62d9b6dfc1c782c7c95b1634d80c856bb95555cfdc4b45",
+      "verified": true,
+      "role": "House look only; never copy jars, plants or layout"
+    },
+    {
+      "slot": 2,
+      "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/_style_refs/10_mint_jar_v01.jpg",
+      "sha256": "311fe7b886f391eaabe32aabc0be1b1989e483dd814237c7095e3a118d423720",
+      "observed_sha256": "311fe7b886f391eaabe32aabc0be1b1989e483dd814237c7095e3a118d423720",
+      "verified": true,
+      "role": "House look only; never copy jars, plants or layout"
+    },
+    {
+      "slot": 3,
+      "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5920_abbott_descendants_v02/P3_08a_start_v02.png",
+      "sha256": "a2172c31d4973096f92a8b521a6280b9600fb53a1a49df60b7210a30453bf27f",
+      "observed_sha256": "a2172c31d4973096f92a8b521a6280b9600fb53a1a49df60b7210a30453bf27f",
+      "verified": true,
+      "role": "Warren grey-white hair, high white collar and dark charcoal coat; Ether Dome materials/daylight only. Do not copy foreground action or camera composition."
+    }
+  ],
+  "removed_reference": "Old blocking guide c010a113: incompatible with new rear view; never attach",
+  "live_submission_allowed": false,
+  "cap": {
+    "creates": 1,
+    "retries": 0,
+    "credits": 0,
+    "gbp": 0
+  },
+  "required_before_live": [
+    "Independent non-maker script/composition/reference review",
+    "Chief resolves old four-reference/config-only and claudecode-only restrictions for revised three-reference prompt",
+    "Fresh guarded adapter, immutable new attempt identity and paths; offline guard/negative tests published before browser work",
+    "Reconcile all historical attempts, active generation, accounting and recovery traces under shared writer lock; unknown state stops"
+  ],
+  "never_attach_source": "J6044 BRIEFS_v05.json exclusions retained; additionally every rejected v05 and later candidate, old blocking guides, archive pixels. Full exact hash inventory required before live adapter.",
+  "preserve": [
+    "All rejected stills and traces",
+    "Locked narration and source window",
+    "Film status and downstream acceptance/Ben-watch holds"
+  ],
+  "version": "v02",
+  "prompt_file": "PROMPT_v02.txt",
+  "cap_interpretation": "Proposed future live cap only: one Flow Create displaying exactly 0 credits. This offline proposal authorises zero Creates.",
+  "never_attach_sha256": [
+    "c010a113eadde4a3e4bae6208251c634969074fd9b26113551687628d8a81f56",
+    "5d784d0f9a3f56b47b7cea39d3824d95bf7d4d5f8df2bba36d688e8dcfd4a1bd",
+    "6d7e26f140f811f4e18d5f5fd5402fa698345031f9b90fa6d64c1b56a1911ddc",
+    "8133e3fb5440b6c8634a801ecca34603c1ea126f2940cf4ddb8edd8d2c71ed97"
+  ],
+  "exclusion_inventory_complete": false,
+  "review_state": "v01 independent textual FIX preserved; v02 addresses framing/wording/cap issues; independent visual reference review and v02 review remain outstanding"
+}
