@@ -1,0 +1,27 @@
+{
+  "job": "J6057",
+  "reviewer": "claudecode",
+  "reviewer_family": "claude",
+  "producer_job": "J6056",
+  "producer": "gemini",
+  "independent": true,
+  "reviewed_pr": 1141,
+  "reviewed_head": "44d2290ad31971913ccbbe6b19cbd1f08492f903",
+  "verdict": "FIX",
+  "verifier_result": "ALL CHECKS PASS",
+  "reproduced_hashes": {
+    "clean_guide": "090fcf376de1b6b02c5190ee6e63d0ed072beda9e5088f7635cfe5327eb3d168",
+    "labelled_guide": "d7153fe0b12dbbc3769e42cac602f3ad86871d4c3402b0ffca328d5ba16642ef",
+    "measure": "c0b1fb926b23bc252088af37decf0408e145f355d41f5dfd205975f2ad01f54b",
+    "resolved_full_prompt": "97e2d22ca1d531bb04a95f09f6f4e32f156b8a733850baca9b34d4701459b704"
+  },
+  "criteria": {"1": "MET", "2": "MET", "3": "MET_with_R4", "4": "MET", "5": "MET", "6": "NOT_MET_at_proposal_level_R2"},
+  "required_changes": [
+    "R1 correct precedent claim: P4:09a v06 c1b1d304 was Chief FIX (J5956); P4:08a/P5:15a v05 accepted but not Warren/Abbott likeness rows",
+    "R2 make Criterion 6 an explicit FIX-open Chief decision: (a) one 0-credit text-likeness attempt with auto-FIX on drift, or (b) separately scoped fresh neutral character plate; reviewer recommends (a)",
+    "R3 replace dangling '(P3:08a likeness:' and '(P3:06b/P3:08a likeness:' with '(continuity likeness:' and re-hash",
+    "R4 lower Abbott pupils ~2-3 px in guide to match 'forward/slightly down' prose; re-hash"
+  ],
+  "no_generation": {"creates": 0, "attachments": 0, "nas_writes": 0, "credits": 0, "gbp": 0},
+  "holds_changed": false
+}
