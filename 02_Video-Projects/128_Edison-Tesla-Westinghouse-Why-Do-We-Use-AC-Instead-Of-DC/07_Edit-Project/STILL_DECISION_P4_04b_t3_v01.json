@@ -1,0 +1,78 @@
+{
+  "job": "J6930",
+  "completes_gate_job": "J6923",
+  "film": "HOS:128",
+  "row": "P4:04b",
+  "covers": [
+    "P4:04b",
+    "P4:04c"
+  ],
+  "use_s": 6.58,
+  "take": 3,
+  "final_still_attempt": true,
+  "maker": {
+    "agent": "claudecode",
+    "job": "J6929",
+    "receipt_file": "02_Video-Projects/128_Edison-Tesla-Westinghouse-Why-Do-We-Use-AC-Instead-Of-DC/07_Edit-Project/STILL_REMINT_P4_04b_J6926_v01.json",
+    "receipt_pr": "TheLaughingGod1986/history-of-science#1285",
+    "receipt_merge": "e84c8f9f278f665eb6ccd575ef1f33ca2d07e4cc"
+  },
+  "checker": {
+    "agent": "gemini",
+    "role": "non-maker acting Chief",
+    "checked_at_utc": "2026-12-23T22:18:00Z",
+    "method": "Direct full-size 1376x768 inspection of P4_04b_t3.png alongside P4_04b_t2.png plus four 100% detail crops (left vehicle and shopfront, right sleigh and shopfront, center street vehicles, upper brick buildings and overhead wires), plus on-disk NAS and Mini SHA256 and Flow receipt verification."
+  },
+  "decision": "KEEP",
+  "file": "studio-live/History Of Science/02_Video-Projects/128_Edison-Tesla-Westinghouse-Why-Do-We-Use-AC-Instead-Of-DC/04_Generated-Clips/stills_v03/P4_04b_t3.png",
+  "sha256": "704a1ccf071dc0f559771c864d87fd1abe3f89da566ce787ad2d83f76e403ee5",
+  "bytes": 1268122,
+  "dimensions": [
+    1376,
+    768
+  ],
+  "prior_takes_untouched": {
+    "t1": {
+      "file": "studio-live/History Of Science/02_Video-Projects/128_Edison-Tesla-Westinghouse-Why-Do-We-Use-AC-Instead-Of-DC/04_Generated-Clips/stills_v03/P4_04b_t1.png",
+      "sha256": "441704831df426b4aa3d0ddd6c43072f34798ee13b4a36503734a0f89a2b1ae1",
+      "bytes": 1337189,
+      "verified_untouched": true
+    },
+    "t2": {
+      "file": "studio-live/History Of Science/02_Video-Projects/128_Edison-Tesla-Westinghouse-Why-Do-We-Use-AC-Instead-Of-DC/04_Generated-Clips/stills_v03/P4_04b_t2.png",
+      "sha256": "c47cf4a7721e75e84b534d88843f73c3b64127ce84efc2b47f8d1bcf2ea7220d",
+      "bytes": 1346696,
+      "verified_untouched": true,
+      "status": "UNUSED_FALLBACK"
+    }
+  },
+  "receipt_verification": {
+    "status": "PASS",
+    "mini_receipt": "~/_desk/state/flow/hos128-j6793-stills/P4_04b_t3.receipt.json",
+    "nas_manifest": "studio-live/History Of Science/02_Video-Projects/128_Edison-Tesla-Westinghouse-Why-Do-We-Use-AC-Instead-Of-DC/04_Generated-Clips/stills_v03/STILLS_MANIFEST_v03.json",
+    "tool": "Flow Nano Banana 2.1, 16:9, x1, High",
+    "model_pill": "\ud83c\udf4c Nano Banana 2.1 crop_16_9 x1",
+    "price_readback": [
+      "Generating will use 0 credits"
+    ],
+    "balance_before": 9370,
+    "balance_after": 9370,
+    "credits_debited": 0,
+    "gbp": 0,
+    "nas_sha256_match": true,
+    "mini_local_sha256_match": true
+  },
+  "checks": {
+    "vehicles_and_coherence": "PASS: zero motor cars or modern vehicles. Foreground left shows a coherent horse-drawn closed carriage (horse in winter blanket and harness, bearded coachman in top hat holding reins, four properly placed spoked wooden wheels, warm carriage lanterns). Foreground right shows a separate, coherent horse-drawn wooden sleigh moving down the street (harnessed horse, top-hatted driver facing forward cleanly, curved runners). Center distance shows one small horse-drawn carriage receding in the blizzard mist. Eliminates t2's mutated carriage-sleigh fusion and riders staring into a solid cab wall.",
+    "setting_wires_palette_shopfronts": "PASS: 1888 New York brick tenement buildings and warm gas streetlamps on both sides; tall wooden cross-arm utility poles carrying dense sagging overhead wires with visibly snapped and dangling wires in howling sideways blizzard snow; warm HOS 3D cartoon period palette matching style refs; both left and right shopfronts have completely blank wooden fascia boards and clear snow-frosted multi-pane windows with zero readable text, numbers, logos, watermarks, or garbled signboards. Period pedestrians only; no Explorer, no Orbit.",
+    "minor_notes": [
+      "Right foreground sleigh shows a small curved hoop/strut tucked behind the horse's hind legs near the front runner bend; it reads naturally as harness/runner ironwork at viewing distance and is far cleaner than t2's fused coach-sleigh and shopfront pseudo-text."
+    ]
+  },
+  "next_step": {
+    "unblock_job": "J6924",
+    "kept_still": "studio-live/History Of Science/02_Video-Projects/128_Edison-Tesla-Westinghouse-Why-Do-We-Use-AC-Instead-Of-DC/04_Generated-Clips/stills_v03/P4_04b_t3.png",
+    "kept_still_sha256": "704a1ccf071dc0f559771c864d87fd1abe3f89da566ce787ad2d83f76e403ee5",
+    "note": "J6923 completed with P4_04b_t3.png so J6924 immediately animates P4:04b (covering P4:04b and P4:04c, use_s 6.58) from P4_04b_t3.png (NOT t1 or t2)."
+  }
+}
