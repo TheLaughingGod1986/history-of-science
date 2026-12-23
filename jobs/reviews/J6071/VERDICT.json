@@ -1,0 +1,58 @@
+{
+  "job": "J6071",
+  "reviewer": "gemini",
+  "reviewer_family": "gemini",
+  "producer_job": "J6070",
+  "producer": "claudecode",
+  "producer_family": "claude",
+  "independent_from_j6070_producer": true,
+  "prior_v06_producer_disclosed": "gemini produced superseded J6056 v06 (HOS #1141); claudecode produced J6070 v07 (HOS #1144); Codex elected Chief expressly routed J6071 to gemini",
+  "reviewed_pr": 1144,
+  "reviewed_head": "14a856c3308bb2453003dce015ba0155f74634ae",
+  "j6058_ruling_head": "bcea614ef34ba07301970ec4dad9d2d16befa8a0",
+  "j6057_review_head": "50944c312c7c8a8e538f022b1913c34049e99c78",
+  "j6056_proposal_head": "44d2290ad31971913ccbbe6b19cbd1f08492f903",
+  "verdict": "FIX",
+  "payload_verdict": "PASS_no_guide_or_prompt_changes_needed",
+  "verifier_result": "ALL CHECKS PASS",
+  "reproduced_hashes": {
+    "clean_guide": "c1593c582e684d46ab064c763b2d081927fbda9e93fa485e002fc27f0c97766f",
+    "labelled_guide": "5a32857bcd2c702f1e1cc3509a27257a9f3901baf780c8a7494dbf7e34b0f71c",
+    "measure": "af488ff4eaf4a36a311086cd96d03502e9a7c079232f65fd7101bf9f4802ca24",
+    "prompts_v07_json": "fd9af16a4077ec65bb2829694511b8bbf9ccee3c139128e01ef2c2a6631777b1",
+    "guides_v07_json": "ce8f9c2061645e0ff559e4c5e388be73cefd53f730f63514f6429dbabad963d2",
+    "resolved_full_prompt": "fbd3900b9c90aa5040a5c84fbf9c55cfa991367f2548edb14fc47ca522bfae08",
+    "blocking": "67f20d2ae3cf58f5675a4fb9ead667f1eb4cd3b1fa4f89279e5ac77deadfb833"
+  },
+  "r1_to_r4": {
+    "R1_precedent": "PASS",
+    "R2_criterion_6_fix_open_route_a": "PASS",
+    "R3_dangling_image_names_blocking_only": "PASS",
+    "R4_abbott_gaze_drop_2px_open_sclera": "PASS",
+    "compress_advisory_26px_gap_preserved": "PASS"
+  },
+  "criteria": {
+    "1": "MET",
+    "2": "MET",
+    "3": "MET",
+    "4": "MET",
+    "5": "MET",
+    "6": "FIX-OPEN_by_design_for_J6072_Chief_decision"
+  },
+  "required_changes": [
+    "F1: update stale J6057/J6058 gate IDs to J6071/J6072 and cite J6058 in ruling in mkprompts_v07.py -> GUIDES_v07.json; assert in verify_proposal_v07.py and refresh VERIFY_v07.txt + GUIDES hash in PROPOSAL_v07.md",
+    "F2: fix misplaced (5a32857b) hash in CHECKS_v07.md line 11 so it attaches to labelled v07 review guide rather than superseded v06 guides",
+    "F3: hedge remaining unhedged mechanism/outcome assertions in PROPOSAL_v07.md §1/§3 (lines 34-35, 88, 91, 95) as hypotheses/targets, fix 'unchanged from v07' -> 'unchanged from v06' (line 79), and include draft PR #1141 in §5 holds (line 117)"
+  ],
+  "no_generation": {
+    "creates": 0,
+    "attachments": 0,
+    "browser_sessions": 0,
+    "live_driver_runs": 0,
+    "nas_writes": 0,
+    "credits": 0,
+    "gbp": 0
+  },
+  "holds_changed": false,
+  "next_job": "J6072"
+}
