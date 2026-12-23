@@ -1,0 +1,4473 @@
+{
+  "film": "137",
+  "slug": "137_Accidental-Inventions-That-Changed-The-World",
+  "version": "v05_j6899",
+  "written": "2026-12-23",
+  "supersedes": "ASSET_MANIFEST_v04.json",
+  "generation_authorized": false,
+  "authorized_spend_cap_credits": 0,
+  "approved_shared_references": {
+    "style_16x9": {
+      "path": "00_Brand/Channel-Setup/style/long/001_how_did_we_discover_germs.jpg",
+      "role": "house_style_reference_16x9",
+      "exists": true,
+      "sha256": "4dab1c5420aea0b73db7b4c4c1ba4d363498ec0920b3182b02f6ea3db8734ddc"
+    },
+    "style_9x16": {
+      "path": "00_Brand/Channel-Setup/style/shorts/hos_004_s01_how_small_cover_live_v06.jpg",
+      "role": "house_style_reference_9x16",
+      "exists": true,
+      "sha256": "4073a3b3c00ce8fbc75a823ee6a0f10b379c370118f67533601dbc38d6868e26"
+    },
+    "explorer": {
+      "path": "01_Character/05_Generation-References/hos-explorer-reference-v01.jpg",
+      "role": "explorer_character_lock",
+      "exists": true,
+      "sha256": "24659dc1d761e9371de9411ca8b56cd5ad3e2587674a8cbdf66a3b84e451476d"
+    }
+  },
+  "existing_hos137_video_or_still_plates": {
+    "count": 0,
+    "checked_paths": [
+      "02_Video-Projects/137_Accidental-Inventions-That-Changed-The-World/04_Generated-Clips/01_Raw (empty)",
+      "/Volumes/data/studio-live/History Of Science/02_Video-Projects/137_Accidental-Inventions-That-Changed-The-World/ (only 02_Voiceover and 08_Thumbnail; thumbnail plates are not video plates)"
+    ]
+  },
+  "summary": {
+    "total_rows": 139,
+    "distinct_flow_video_generations": 128,
+    "flow_veo_3_1_lite_rows": 128,
+    "omni_1_2_flash_rows": 0,
+    "code_graphic_rows": 4,
+    "code_graphic_row_ids": [
+      "P1:04b.2",
+      "P5:02c.3",
+      "S01:R2",
+      "S02:R2"
+    ],
+    "code_graphics_rendered_pending_non_maker_qa": 4,
+    "card_rows": 5,
+    "loop_reuse_rows": 2,
+    "start_stills_needed_total": 128,
+    "start_stills_16x9": 122,
+    "start_stills_9x16": 6,
+    "explorer_rows": 4,
+    "video_credits_try1_planned": 640,
+    "retries_one_in_four": 32,
+    "video_credits_retries": 160,
+    "video_credits_total_limit": 800,
+    "code_graphics_credits_spent": 0,
+    "code_graphics_gbp_spent": 0,
+    "generation_authorized_flow_clips": false,
+    "note": "Aligned to CHIEF_ROW_CHANGES_v02.json (128 Veo 3.1 - Lite clips = 640 try-1 + 160 retries = 800 cr ceiling; 4 house code graphics built at GBP 0 / 0 Flow credits under J6899, awaiting non-maker QA)."
+  },
+  "pre_commission_verifications_required": [
+    "Verify Omni 1.2 Flash 6s and 8s Length slider availability and live displayed credit cost on Flow UI before commission.",
+    "Verify Veo 3.1 - Lite [Lower Priority] 0-credit display on Ultra 20x before Create (Standard Lite 5 cr is NOT an automatic fallback).",
+    "Verify Flow Image Nano Banana 2.1 live displayed credit cost for both 16:9 and 9:16 stills; reprice before Create if any tier is non-zero.",
+    "Run bounded first-use style UAT on Omni 1.2 Flash (720p) and Veo 3.1 Lite Lower Priority before batching.",
+    "Record fresh live Flow balance and reconcile pending/unposted shared liabilities via normal orbit-with-ben scripts/ai_spend.py transaction (never dirtying shared main)."
+  ],
+  "rows": [
+    {
+      "id": "P1:01",
+      "scope": "part-01",
+      "aspect": "16:9",
+      "source_kind": "flow_veo_3_1_lite",
+      "model_label": "Veo 3.1 - Lite",
+      "clip_seconds": 8,
+      "start_still_needed": true,
+      "start_still_id": "STILL_P1_01_16x9",
+      "start_still_model": "Flow Image Nano Banana 2.1",
+      "approved_reusable_asset": null,
+      "reusable_asset_reason": "No approved HOS 137 video/still plates exist yet; distinct candidate generation budgeted per J6232 scope",
+      "references": [
+        {
+          "path": "00_Brand/Channel-Setup/style/long/001_how_did_we_discover_germs.jpg",
+          "role": "house_style_reference_16x9",
+          "exists": true,
+          "sha256": "4dab1c5420aea0b73db7b4c4c1ba4d363498ec0920b3182b02f6ea3db8734ddc"
+        }
+      ],
+      "video_credits_try1_planned": 5,
+      "still_credits_try1_provisional_if_0cr": 0,
+      "still_credits_confirmed": true,
+      "video_credits_try1_standard_lite_ref": 5,
+      "video_price_status": "CONFIRMED_LIVE_2026-12-22_5CR_FLAT_LITE (CHIEF_ROW_CHANGES_v02.json)",
+      "still_price_status": "CONFIRMED_LIVE_2026-12-22_0CR_NANO_BANANA_2_1"
+    },
+    {
+      "id": "P1:02.1",
+      "scope": "part-01",
+      "aspect": "16:9",
+      "source_kind": "flow_veo_3_1_lite",
+      "model_label": "Veo 3.1 - Lite",
+      "clip_seconds": 6,
+      "start_still_needed": true,
+      "start_still_id": "STILL_P1_02_1_16x9",
+      "start_still_model": "Flow Image Nano Banana 2.1",
+      "approved_reusable_asset": null,
+      "reusable_asset_reason": "No approved HOS 137 video/still plates exist yet; distinct candidate generation budgeted per J6232 scope",
+      "references": [
+        {
+          "path": "00_Brand/Channel-Setup/style/long/001_how_did_we_discover_germs.jpg",
+          "role": "house_style_reference_16x9",
+          "exists": true,
+          "sha256": "4dab1c5420aea0b73db7b4c4c1ba4d363498ec0920b3182b02f6ea3db8734ddc"
+        },
+        {
+          "path": "04_Generated-Clips/01_Raw/P1_01_keep_frame.jpg (pending predecessor KEEP)",
+          "role": "continuity_set_reference",
+          "predecessor_row": "P1:01",
+          "exists": false
+        }
+      ],
+      "video_credits_try1_planned": 5,
+      "still_credits_try1_provisional_if_0cr": 0,
+      "still_credits_confirmed": true,
+      "video_credits_try1_standard_lite_ref": 5,
+      "video_price_status": "CONFIRMED_LIVE_2026-12-22_5CR_FLAT_LITE (CHIEF_ROW_CHANGES_v02.json)",
+      "still_price_status": "CONFIRMED_LIVE_2026-12-22_0CR_NANO_BANANA_2_1"
+    },
+    {
+      "id": "P1:02.2",
+      "scope": "part-01",
+      "aspect": "16:9",
+      "source_kind": "flow_veo_3_1_lite",
+      "model_label": "Veo 3.1 - Lite",
+      "clip_seconds": 6,
+      "start_still_needed": true,
+      "start_still_id": "STILL_P1_02_2_16x9",
+      "start_still_model": "Flow Image Nano Banana 2.1",
+      "approved_reusable_asset": null,
+      "reusable_asset_reason": "No approved HOS 137 video/still plates exist yet; distinct candidate generation budgeted per J6232 scope",
+      "references": [
+        {
+          "path": "00_Brand/Channel-Setup/style/long/001_how_did_we_discover_germs.jpg",
+          "role": "house_style_reference_16x9",
+          "exists": true,
+          "sha256": "4dab1c5420aea0b73db7b4c4c1ba4d363498ec0920b3182b02f6ea3db8734ddc"
+        },
+        {
+          "path": "04_Generated-Clips/01_Raw/P1_02.1_keep_frame.jpg (pending predecessor KEEP)",
+          "role": "continuity_set_reference",
+          "predecessor_row": "P1:02.1",
+          "exists": false
+        }
+      ],
+      "video_credits_try1_planned": 5,
+      "still_credits_try1_provisional_if_0cr": 0,
+      "still_credits_confirmed": true,
+      "video_credits_try1_standard_lite_ref": 5,
+      "video_price_status": "CONFIRMED_LIVE_2026-12-22_5CR_FLAT_LITE (CHIEF_ROW_CHANGES_v02.json)",
+      "still_price_status": "CONFIRMED_LIVE_2026-12-22_0CR_NANO_BANANA_2_1"
+    },
+    {
+      "id": "P1:03.1",
+      "scope": "part-01",
+      "aspect": "16:9",
+      "source_kind": "flow_veo_3_1_lite",
+      "model_label": "Veo 3.1 - Lite",
+      "clip_seconds": 6,
+      "start_still_needed": true,
+      "start_still_id": "STILL_P1_03_1_16x9",
+      "start_still_model": "Flow Image Nano Banana 2.1",
+      "approved_reusable_asset": null,
+      "reusable_asset_reason": "No approved HOS 137 video/still plates exist yet; distinct candidate generation budgeted per J6232 scope",
+      "references": [
+        {
+          "path": "00_Brand/Channel-Setup/style/long/001_how_did_we_discover_germs.jpg",
+          "role": "house_style_reference_16x9",
+          "exists": true,
+          "sha256": "4dab1c5420aea0b73db7b4c4c1ba4d363498ec0920b3182b02f6ea3db8734ddc"
+        }
+      ],
+      "video_credits_try1_planned": 5,
+      "still_credits_try1_provisional_if_0cr": 0,
+      "still_credits_confirmed": true,
+      "video_credits_try1_standard_lite_ref": 5,
+      "video_price_status": "CONFIRMED_LIVE_2026-12-22_5CR_FLAT_LITE (CHIEF_ROW_CHANGES_v02.json)",
+      "still_price_status": "CONFIRMED_LIVE_2026-12-22_0CR_NANO_BANANA_2_1"
+    },
+    {
+      "id": "P1:03.2",
+      "scope": "part-01",
+      "aspect": "16:9",
+      "source_kind": "flow_veo_3_1_lite",
+      "model_label": "Veo 3.1 - Lite",
+      "clip_seconds": 6,
+      "start_still_needed": true,
+      "start_still_id": "STILL_P1_03_2_16x9",
+      "start_still_model": "Flow Image Nano Banana 2.1",
+      "approved_reusable_asset": null,
+      "reusable_asset_reason": "No approved HOS 137 video/still plates exist yet; distinct candidate generation budgeted per J6232 scope",
+      "references": [
+        {
+          "path": "00_Brand/Channel-Setup/style/long/001_how_did_we_discover_germs.jpg",
+          "role": "house_style_reference_16x9",
+          "exists": true,
+          "sha256": "4dab1c5420aea0b73db7b4c4c1ba4d363498ec0920b3182b02f6ea3db8734ddc"
+        },
+        {
+          "path": "04_Generated-Clips/01_Raw/P1_03.1_keep_frame.jpg (pending predecessor KEEP)",
+          "role": "continuity_set_reference",
+          "predecessor_row": "P1:03.1",
+          "exists": false
+        }
+      ],
+      "video_credits_try1_planned": 5,
+      "still_credits_try1_provisional_if_0cr": 0,
+      "still_credits_confirmed": true,
+      "video_credits_try1_standard_lite_ref": 5,
+      "video_price_status": "CONFIRMED_LIVE_2026-12-22_5CR_FLAT_LITE (CHIEF_ROW_CHANGES_v02.json)",
+      "still_price_status": "CONFIRMED_LIVE_2026-12-22_0CR_NANO_BANANA_2_1"
+    },
+    {
+      "id": "P1:04a.1",
+      "scope": "part-01",
+      "aspect": "16:9",
+      "source_kind": "flow_veo_3_1_lite",
+      "model_label": "Veo 3.1 - Lite",
+      "clip_seconds": 8,
+      "start_still_needed": true,
+      "start_still_id": "STILL_P1_04a_1_16x9",
+      "start_still_model": "Flow Image Nano Banana 2.1",
+      "approved_reusable_asset": null,
+      "reusable_asset_reason": "No approved HOS 137 video/still plates exist yet; distinct candidate generation budgeted per J6232 scope",
+      "references": [
+        {
+          "path": "00_Brand/Channel-Setup/style/long/001_how_did_we_discover_germs.jpg",
+          "role": "house_style_reference_16x9",
+          "exists": true,
+          "sha256": "4dab1c5420aea0b73db7b4c4c1ba4d363498ec0920b3182b02f6ea3db8734ddc"
+        },
+        {
+          "path": "04_Generated-Clips/01_Raw/P1_03.2_keep_frame.jpg (pending predecessor KEEP)",
+          "role": "continuity_set_reference",
+          "predecessor_row": "P1:03.2",
+          "exists": false
+        }
+      ],
+      "video_credits_try1_planned": 5,
+      "still_credits_try1_provisional_if_0cr": 0,
+      "still_credits_confirmed": true,
+      "video_credits_try1_standard_lite_ref": 5,
+      "video_price_status": "CONFIRMED_LIVE_2026-12-22_5CR_FLAT_LITE (CHIEF_ROW_CHANGES_v02.json)",
+      "still_price_status": "CONFIRMED_LIVE_2026-12-22_0CR_NANO_BANANA_2_1"
+    },
+    {
+      "id": "P1:04a.2",
+      "scope": "part-01",
+      "aspect": "16:9",
+      "source_kind": "flow_veo_3_1_lite",
+      "model_label": "Veo 3.1 - Lite",
+      "clip_seconds": 8,
+      "start_still_needed": true,
+      "start_still_id": "STILL_P1_04a_2_16x9",
+      "start_still_model": "Flow Image Nano Banana 2.1",
+      "approved_reusable_asset": null,
+      "reusable_asset_reason": "No approved HOS 137 video/still plates exist yet; distinct candidate generation budgeted per J6232 scope",
+      "references": [
+        {
+          "path": "00_Brand/Channel-Setup/style/long/001_how_did_we_discover_germs.jpg",
+          "role": "house_style_reference_16x9",
+          "exists": true,
+          "sha256": "4dab1c5420aea0b73db7b4c4c1ba4d363498ec0920b3182b02f6ea3db8734ddc"
+        },
+        {
+          "path": "04_Generated-Clips/01_Raw/P1_04a.1_keep_frame.jpg (pending predecessor KEEP)",
+          "role": "continuity_set_reference",
+          "predecessor_row": "P1:04a.1",
+          "exists": false
+        }
+      ],
+      "video_credits_try1_planned": 5,
+      "still_credits_try1_provisional_if_0cr": 0,
+      "still_credits_confirmed": true,
+      "video_credits_try1_standard_lite_ref": 5,
+      "video_price_status": "CONFIRMED_LIVE_2026-12-22_5CR_FLAT_LITE (CHIEF_ROW_CHANGES_v02.json)",
+      "still_price_status": "CONFIRMED_LIVE_2026-12-22_0CR_NANO_BANANA_2_1"
+    },
+    {
+      "id": "P1:04b.1",
+      "scope": "part-01",
+      "aspect": "16:9",
+      "source_kind": "flow_veo_3_1_lite",
+      "model_label": "Veo 3.1 - Lite",
+      "clip_seconds": 8,
+      "start_still_needed": true,
+      "start_still_id": "STILL_P1_04b_1_16x9",
+      "start_still_model": "Flow Image Nano Banana 2.1",
+      "approved_reusable_asset": null,
+      "reusable_asset_reason": "No approved HOS 137 video/still plates exist yet; distinct candidate generation budgeted per J6232 scope",
+      "references": [
+        {
+          "path": "00_Brand/Channel-Setup/style/long/001_how_did_we_discover_germs.jpg",
+          "role": "house_style_reference_16x9",
+          "exists": true,
+          "sha256": "4dab1c5420aea0b73db7b4c4c1ba4d363498ec0920b3182b02f6ea3db8734ddc"
+        },
+        {
+          "path": "04_Generated-Clips/01_Raw/P1_04a.2_keep_frame.jpg (pending predecessor KEEP)",
+          "role": "continuity_set_reference",
+          "predecessor_row": "P1:04a.2",
+          "exists": false
+        }
+      ],
+      "video_credits_try1_planned": 5,
+      "still_credits_try1_provisional_if_0cr": 0,
+      "still_credits_confirmed": true,
+      "video_credits_try1_standard_lite_ref": 5,
+      "video_price_status": "CONFIRMED_LIVE_2026-12-22_5CR_FLAT_LITE (CHIEF_ROW_CHANGES_v02.json)",
+      "still_price_status": "CONFIRMED_LIVE_2026-12-22_0CR_NANO_BANANA_2_1"
+    },
+    {
+      "id": "P1:04b.2",
+      "scope": "part-01",
+      "aspect": "16:9",
+      "source_kind": "code_graphic",
+      "model_label": "House code graphic (Python/Pillow/ffmpeg, GBP 0, 0 Flow credits)",
+      "clip_seconds": 4.4333,
+      "start_still_needed": false,
+      "start_still_id": null,
+      "start_still_model": null,
+      "approved_reusable_asset": null,
+      "reusable_asset_reason": "No approved HOS 137 video/still plates exist yet; distinct candidate generation budgeted per J6232 scope",
+      "references": [
+        {
+          "path": "00_Brand/Channel-Setup/style/long/001_how_did_we_discover_germs.jpg",
+          "role": "house_style_reference_16x9",
+          "exists": true,
+          "sha256": "4dab1c5420aea0b73db7b4c4c1ba4d363498ec0920b3182b02f6ea3db8734ddc"
+        },
+        {
+          "path": "04_Generated-Clips/01_Raw/P1_04b.1_keep_frame.jpg (pending predecessor KEEP)",
+          "role": "continuity_set_reference",
+          "predecessor_row": "P1:04b.1",
+          "exists": false
+        }
+      ],
+      "video_credits_try1_planned": 0,
+      "still_credits_try1_provisional_if_0cr": 0,
+      "still_credits_confirmed": true,
+      "video_credits_try1_standard_lite_ref": 0,
+      "video_price_status": "GBP_0_ZERO_FLOW_CREDITS_CODE_GRAPHIC",
+      "still_price_status": "NOT_APPLICABLE_CODE_GRAPHIC",
+      "frames": 133,
+      "fps": 30,
+      "rendered_asset": {
+        "job": "J6899",
+        "nas_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/137_Accidental-Inventions-That-Changed-The-World/07_Edit-Project/J6899_code_graphics_v01/hos137_p1_04b_2_v01.mp4",
+        "file": "hos137_p1_04b_2_v01.mp4",
+        "sha256": "6cfad3460a096c11df18abca5b989a04e937ab81c788e1b54876572d48f12d98",
+        "bytes": 1507058,
+        "size": [
+          1920,
+          1080
+        ],
+        "frames": 133,
+        "actual_dur_s": 4.4333,
+        "stills": [
+          {
+            "t_s": 0.4,
+            "name": "hos137_p1_04b_2_v01_t00.40.jpg",
+            "sha256": "63db796f8cd3387ee91d4e65129d698936d68626f3298224a29e4e897605a5ff",
+            "bytes": 149047
+          },
+          {
+            "t_s": 1.35,
+            "name": "hos137_p1_04b_2_v01_t01.35.jpg",
+            "sha256": "e4486ea1b8e081e74104770ae95c7bdbb13a39b939570065b10c7c49b1482e0c",
+            "bytes": 182428
+          },
+          {
+            "t_s": 2.55,
+            "name": "hos137_p1_04b_2_v01_t02.55.jpg",
+            "sha256": "b77b87683f13e33e6590567a069d5cbcb19efbabc1edcf09ee289da308b5ce3c",
+            "bytes": 204543
+          },
+          {
+            "t_s": 3.85,
+            "name": "hos137_p1_04b_2_v01_t03.85.jpg",
+            "sha256": "74047bdc6e7bb90a87cef2b8dd0ac90725294fd382d510f423e6aef3aa9d3e9c",
+            "bytes": 202126
+          }
+        ],
+        "qa_status": "PENDING_NON_MAKER_QA"
+      },
+      "chief_row_change_note": "Our own animated graphic (one only, 4.44 s): two hand-inked resistors in our bands, '1 MΩ installed' then '10 kΩ intended', staged on the words; no static hold over 4.0 s. It absorbs P1:OV06 (dropped). No 'x100' in it: P1:OV07 carries that, moved clear of the graphic onto P1:04c.1."
+    },
+    {
+      "id": "P1:04c.1",
+      "scope": "part-01",
+      "aspect": "16:9",
+      "source_kind": "flow_veo_3_1_lite",
+      "model_label": "Veo 3.1 - Lite",
+      "clip_seconds": 8,
+      "start_still_needed": true,
+      "start_still_id": "STILL_P1_04c_1_16x9",
+      "start_still_model": "Flow Image Nano Banana 2.1",
+      "approved_reusable_asset": null,
+      "reusable_asset_reason": "No approved HOS 137 video/still plates exist yet; distinct candidate generation budgeted per J6232 scope",
+      "references": [
+        {
+          "path": "00_Brand/Channel-Setup/style/long/001_how_did_we_discover_germs.jpg",
+          "role": "house_style_reference_16x9",
+          "exists": true,
+          "sha256": "4dab1c5420aea0b73db7b4c4c1ba4d363498ec0920b3182b02f6ea3db8734ddc"
+        },
+        {
+          "path": "04_Generated-Clips/01_Raw/P1_04b.2_keep_frame.jpg (pending predecessor KEEP)",
+          "role": "continuity_set_reference",
+          "predecessor_row": "P1:04b.2",
+          "exists": false
+        }
+      ],
+      "video_credits_try1_planned": 5,
+      "still_credits_try1_provisional_if_0cr": 0,
+      "still_credits_confirmed": true,
+      "video_credits_try1_standard_lite_ref": 5,
+      "video_price_status": "CONFIRMED_LIVE_2026-12-22_5CR_FLAT_LITE (CHIEF_ROW_CHANGES_v02.json)",
+      "still_price_status": "CONFIRMED_LIVE_2026-12-22_0CR_NANO_BANANA_2_1"
+    },
+    {
+      "id": "P1:04c.2",
+      "scope": "part-01",
+      "aspect": "16:9",
+      "source_kind": "flow_veo_3_1_lite",
+      "model_label": "Veo 3.1 - Lite",
+      "clip_seconds": 8,
+      "start_still_needed": true,
+      "start_still_id": "STILL_P1_04c_2_16x9",
+      "start_still_model": "Flow Image Nano Banana 2.1",
+      "approved_reusable_asset": null,
+      "reusable_asset_reason": "No approved HOS 137 video/still plates exist yet; distinct candidate generation budgeted per J6232 scope",
+      "references": [
+        {
+          "path": "00_Brand/Channel-Setup/style/long/001_how_did_we_discover_germs.jpg",
+          "role": "house_style_reference_16x9",
+          "exists": true,
+          "sha256": "4dab1c5420aea0b73db7b4c4c1ba4d363498ec0920b3182b02f6ea3db8734ddc"
+        },
+        {
+          "path": "04_Generated-Clips/01_Raw/P1_04c.1_keep_frame.jpg (pending predecessor KEEP)",
+          "role": "continuity_set_reference",
+          "predecessor_row": "P1:04c.1",
+          "exists": false
+        }
+      ],
+      "video_credits_try1_planned": 5,
+      "still_credits_try1_provisional_if_0cr": 0,
+      "still_credits_confirmed": true,
+      "video_credits_try1_standard_lite_ref": 5,
+      "video_price_status": "CONFIRMED_LIVE_2026-12-22_5CR_FLAT_LITE (CHIEF_ROW_CHANGES_v02.json)",
+      "still_price_status": "CONFIRMED_LIVE_2026-12-22_0CR_NANO_BANANA_2_1"
+    },
+    {
+      "id": "P1:04.1",
+      "scope": "part-01",
+      "aspect": "16:9",
+      "source_kind": "flow_veo_3_1_lite",
+      "model_label": "Veo 3.1 - Lite",
+      "clip_seconds": 8,
+      "start_still_needed": true,
+      "start_still_id": "STILL_P1_04_1_16x9",
+      "start_still_model": "Flow Image Nano Banana 2.1",
+      "approved_reusable_asset": null,
+      "reusable_asset_reason": "No approved HOS 137 video/still plates exist yet; distinct candidate generation budgeted per J6232 scope",
+      "references": [
+        {
+          "path": "00_Brand/Channel-Setup/style/long/001_how_did_we_discover_germs.jpg",
+          "role": "house_style_reference_16x9",
+          "exists": true,
+          "sha256": "4dab1c5420aea0b73db7b4c4c1ba4d363498ec0920b3182b02f6ea3db8734ddc"
+        },
+        {
+          "path": "04_Generated-Clips/01_Raw/P1_04c.2_keep_frame.jpg (pending predecessor KEEP)",
+          "role": "continuity_set_reference",
+          "predecessor_row": "P1:04c.2",
+          "exists": false
+        }
+      ],
+      "video_credits_try1_planned": 5,
+      "still_credits_try1_provisional_if_0cr": 0,
+      "still_credits_confirmed": true,
+      "video_credits_try1_standard_lite_ref": 5,
+      "video_price_status": "CONFIRMED_LIVE_2026-12-22_5CR_FLAT_LITE (CHIEF_ROW_CHANGES_v02.json)",
+      "still_price_status": "CONFIRMED_LIVE_2026-12-22_0CR_NANO_BANANA_2_1"
+    },
+    {
+      "id": "P1:04.2",
+      "scope": "part-01",
+      "aspect": "16:9",
+      "source_kind": "flow_veo_3_1_lite",
+      "model_label": "Veo 3.1 - Lite",
+      "clip_seconds": 6,
+      "start_still_needed": true,
+      "start_still_id": "STILL_P1_04_2_16x9",
+      "start_still_model": "Flow Image Nano Banana 2.1",
+      "approved_reusable_asset": null,
+      "reusable_asset_reason": "No approved HOS 137 video/still plates exist yet; distinct candidate generation budgeted per J6232 scope",
+      "references": [
+        {
+          "path": "00_Brand/Channel-Setup/style/long/001_how_did_we_discover_germs.jpg",
+          "role": "house_style_reference_16x9",
+          "exists": true,
+          "sha256": "4dab1c5420aea0b73db7b4c4c1ba4d363498ec0920b3182b02f6ea3db8734ddc"
+        },
+        {
+          "path": "04_Generated-Clips/01_Raw/P1_04.1_keep_frame.jpg (pending predecessor KEEP)",
+          "role": "continuity_set_reference",
+          "predecessor_row": "P1:04.1",
+          "exists": false
+        }
+      ],
+      "video_credits_try1_planned": 5,
+      "still_credits_try1_provisional_if_0cr": 0,
+      "still_credits_confirmed": true,
+      "video_credits_try1_standard_lite_ref": 5,
+      "video_price_status": "CONFIRMED_LIVE_2026-12-22_5CR_FLAT_LITE (CHIEF_ROW_CHANGES_v02.json)",
+      "still_price_status": "CONFIRMED_LIVE_2026-12-22_0CR_NANO_BANANA_2_1"
+    },
+    {
+      "id": "P1:04.3",
+      "scope": "part-01",
+      "aspect": "16:9",
+      "source_kind": "flow_veo_3_1_lite",
+      "model_label": "Veo 3.1 - Lite",
+      "clip_seconds": 6,
+      "start_still_needed": true,
+      "start_still_id": "STILL_P1_04_3_16x9",
+      "start_still_model": "Flow Image Nano Banana 2.1",
+      "approved_reusable_asset": null,
+      "reusable_asset_reason": "No approved HOS 137 video/still plates exist yet; distinct candidate generation budgeted per J6232 scope",
+      "references": [
+        {
+          "path": "00_Brand/Channel-Setup/style/long/001_how_did_we_discover_germs.jpg",
+          "role": "house_style_reference_16x9",
+          "exists": true,
+          "sha256": "4dab1c5420aea0b73db7b4c4c1ba4d363498ec0920b3182b02f6ea3db8734ddc"
+        },
+        {
+          "path": "04_Generated-Clips/01_Raw/P1_04.2_keep_frame.jpg (pending predecessor KEEP)",
+          "role": "continuity_set_reference",
+          "predecessor_row": "P1:04.2",
+          "exists": false
+        }
+      ],
+      "video_credits_try1_planned": 5,
+      "still_credits_try1_provisional_if_0cr": 0,
+      "still_credits_confirmed": true,
+      "video_credits_try1_standard_lite_ref": 5,
+      "video_price_status": "CONFIRMED_LIVE_2026-12-22_5CR_FLAT_LITE (CHIEF_ROW_CHANGES_v02.json)",
+      "still_price_status": "CONFIRMED_LIVE_2026-12-22_0CR_NANO_BANANA_2_1"
+    },
+    {
+      "id": "P1:04d",
+      "scope": "part-01",
+      "aspect": "16:9",
+      "source_kind": "flow_veo_3_1_lite",
+      "model_label": "Veo 3.1 - Lite",
+      "clip_seconds": 6,
+      "start_still_needed": true,
+      "start_still_id": "STILL_P1_04d_16x9",
+      "start_still_model": "Flow Image Nano Banana 2.1",
+      "approved_reusable_asset": null,
+      "reusable_asset_reason": "No approved HOS 137 video/still plates exist yet; distinct candidate generation budgeted per J6232 scope",
+      "references": [
+        {
+          "path": "00_Brand/Channel-Setup/style/long/001_how_did_we_discover_germs.jpg",
+          "role": "house_style_reference_16x9",
+          "exists": true,
+          "sha256": "4dab1c5420aea0b73db7b4c4c1ba4d363498ec0920b3182b02f6ea3db8734ddc"
+        },
+        {
+          "path": "04_Generated-Clips/01_Raw/P1_04.3_keep_frame.jpg (pending predecessor KEEP)",
+          "role": "continuity_set_reference",
+          "predecessor_row": "P1:04.3",
+          "exists": false
+        }
+      ],
+      "video_credits_try1_planned": 5,
+      "still_credits_try1_provisional_if_0cr": 0,
+      "still_credits_confirmed": true,
+      "video_credits_try1_standard_lite_ref": 5,
+      "video_price_status": "CONFIRMED_LIVE_2026-12-22_5CR_FLAT_LITE (CHIEF_ROW_CHANGES_v02.json)",
+      "still_price_status": "CONFIRMED_LIVE_2026-12-22_0CR_NANO_BANANA_2_1"
+    },
+    {
+      "id": "P1:05a",
+      "scope": "part-01",
+      "aspect": "16:9",
+      "source_kind": "flow_veo_3_1_lite",
+      "model_label": "Veo 3.1 - Lite",
+      "clip_seconds": 8,
+      "start_still_needed": true,
+      "start_still_id": "STILL_P1_05a_16x9",
+      "start_still_model": "Flow Image Nano Banana 2.1",
+      "approved_reusable_asset": null,
+      "reusable_asset_reason": "No approved HOS 137 video/still plates exist yet; distinct candidate generation budgeted per J6232 scope",
+      "references": [
+        {
+          "path": "00_Brand/Channel-Setup/style/long/001_how_did_we_discover_germs.jpg",
+          "role": "house_style_reference_16x9",
+          "exists": true,
+          "sha256": "4dab1c5420aea0b73db7b4c4c1ba4d363498ec0920b3182b02f6ea3db8734ddc"
+        }
+      ],
+      "video_credits_try1_planned": 5,
+      "still_credits_try1_provisional_if_0cr": 0,
+      "still_credits_confirmed": true,
+      "video_credits_try1_standard_lite_ref": 5,
+      "video_price_status": "CONFIRMED_LIVE_2026-12-22_5CR_FLAT_LITE (CHIEF_ROW_CHANGES_v02.json)",
+      "still_price_status": "CONFIRMED_LIVE_2026-12-22_0CR_NANO_BANANA_2_1"
+    },
+    {
+      "id": "P1:05",
+      "scope": "part-01",
+      "aspect": "16:9",
+      "source_kind": "flow_veo_3_1_lite",
+      "model_label": "Veo 3.1 - Lite",
+      "clip_seconds": 6,
+      "start_still_needed": true,
+      "start_still_id": "STILL_P1_05_16x9",
+      "start_still_model": "Flow Image Nano Banana 2.1",
+      "approved_reusable_asset": null,
+      "reusable_asset_reason": "No approved HOS 137 video/still plates exist yet; distinct candidate generation budgeted per J6232 scope",
+      "references": [
+        {
+          "path": "00_Brand/Channel-Setup/style/long/001_how_did_we_discover_germs.jpg",
+          "role": "house_style_reference_16x9",
+          "exists": true,
+          "sha256": "4dab1c5420aea0b73db7b4c4c1ba4d363498ec0920b3182b02f6ea3db8734ddc"
+        }
+      ],
+      "video_credits_try1_planned": 5,
+      "still_credits_try1_provisional_if_0cr": 0,
+      "still_credits_confirmed": true,
+      "video_credits_try1_standard_lite_ref": 5,
+      "video_price_status": "CONFIRMED_LIVE_2026-12-22_5CR_FLAT_LITE (CHIEF_ROW_CHANGES_v02.json)",
+      "still_price_status": "CONFIRMED_LIVE_2026-12-22_0CR_NANO_BANANA_2_1"
+    },
+    {
+      "id": "P1:05b",
+      "scope": "part-01",
+      "aspect": "16:9",
+      "source_kind": "flow_veo_3_1_lite",
+      "model_label": "Veo 3.1 - Lite",
+      "clip_seconds": 8,
+      "start_still_needed": true,
+      "start_still_id": "STILL_P1_05b_16x9",
+      "start_still_model": "Flow Image Nano Banana 2.1",
+      "approved_reusable_asset": null,
+      "reusable_asset_reason": "No approved HOS 137 video/still plates exist yet; distinct candidate generation budgeted per J6232 scope",
+      "references": [
+        {
+          "path": "00_Brand/Channel-Setup/style/long/001_how_did_we_discover_germs.jpg",
+          "role": "house_style_reference_16x9",
+          "exists": true,
+          "sha256": "4dab1c5420aea0b73db7b4c4c1ba4d363498ec0920b3182b02f6ea3db8734ddc"
+        },
+        {
+          "path": "04_Generated-Clips/01_Raw/P1_05_keep_frame.jpg (pending predecessor KEEP)",
+          "role": "continuity_set_reference",
+          "predecessor_row": "P1:05",
+          "exists": false
+        }
+      ],
+      "video_credits_try1_planned": 5,
+      "still_credits_try1_provisional_if_0cr": 0,
+      "still_credits_confirmed": true,
+      "video_credits_try1_standard_lite_ref": 5,
+      "video_price_status": "CONFIRMED_LIVE_2026-12-22_5CR_FLAT_LITE (CHIEF_ROW_CHANGES_v02.json)",
+      "still_price_status": "CONFIRMED_LIVE_2026-12-22_0CR_NANO_BANANA_2_1"
+    },
+    {
+      "id": "P1:06.1",
+      "scope": "part-01",
+      "aspect": "16:9",
+      "source_kind": "flow_veo_3_1_lite",
+      "model_label": "Veo 3.1 - Lite",
+      "clip_seconds": 8,
+      "start_still_needed": true,
+      "start_still_id": "STILL_P1_06_1_16x9",
+      "start_still_model": "Flow Image Nano Banana 2.1",
+      "approved_reusable_asset": null,
+      "reusable_asset_reason": "No approved HOS 137 video/still plates exist yet; distinct candidate generation budgeted per J6232 scope",
+      "references": [
+        {
+          "path": "00_Brand/Channel-Setup/style/long/001_how_did_we_discover_germs.jpg",
+          "role": "house_style_reference_16x9",
+          "exists": true,
+          "sha256": "4dab1c5420aea0b73db7b4c4c1ba4d363498ec0920b3182b02f6ea3db8734ddc"
+        }
+      ],
+      "video_credits_try1_planned": 5,
+      "still_credits_try1_provisional_if_0cr": 0,
+      "still_credits_confirmed": true,
+      "video_credits_try1_standard_lite_ref": 5,
+      "video_price_status": "CONFIRMED_LIVE_2026-12-22_5CR_FLAT_LITE (CHIEF_ROW_CHANGES_v02.json)",
+      "still_price_status": "CONFIRMED_LIVE_2026-12-22_0CR_NANO_BANANA_2_1"
+    },
+    {
+      "id": "P1:06.2",
+      "scope": "part-01",
+      "aspect": "16:9",
+      "source_kind": "flow_veo_3_1_lite",
+      "model_label": "Veo 3.1 - Lite",
+      "clip_seconds": 8,
+      "start_still_needed": true,
+      "start_still_id": "STILL_P1_06_2_16x9",
+      "start_still_model": "Flow Image Nano Banana 2.1",
+      "approved_reusable_asset": null,
+      "reusable_asset_reason": "No approved HOS 137 video/still plates exist yet; distinct candidate generation budgeted per J6232 scope",
+      "references": [
+        {
+          "path": "00_Brand/Channel-Setup/style/long/001_how_did_we_discover_germs.jpg",
+          "role": "house_style_reference_16x9",
+          "exists": true,
+          "sha256": "4dab1c5420aea0b73db7b4c4c1ba4d363498ec0920b3182b02f6ea3db8734ddc"
+        },
+        {
+          "path": "04_Generated-Clips/01_Raw/P1_06.1_keep_frame.jpg (pending predecessor KEEP)",
+          "role": "continuity_set_reference",
+          "predecessor_row": "P1:06.1",
+          "exists": false
+        }
+      ],
+      "video_credits_try1_planned": 5,
+      "still_credits_try1_provisional_if_0cr": 0,
+      "still_credits_confirmed": true,
+      "video_credits_try1_standard_lite_ref": 5,
+      "video_price_status": "CONFIRMED_LIVE_2026-12-22_5CR_FLAT_LITE (CHIEF_ROW_CHANGES_v02.json)",
+      "still_price_status": "CONFIRMED_LIVE_2026-12-22_0CR_NANO_BANANA_2_1"
+    },
+    {
+      "id": "P1:06.3",
+      "scope": "part-01",
+      "aspect": "16:9",
+      "source_kind": "flow_veo_3_1_lite",
+      "model_label": "Veo 3.1 - Lite",
+      "clip_seconds": 8,
+      "start_still_needed": true,
+      "start_still_id": "STILL_P1_06_3_16x9",
+      "start_still_model": "Flow Image Nano Banana 2.1",
+      "approved_reusable_asset": null,
+      "reusable_asset_reason": "No approved HOS 137 video/still plates exist yet; distinct candidate generation budgeted per J6232 scope",
+      "references": [
+        {
+          "path": "00_Brand/Channel-Setup/style/long/001_how_did_we_discover_germs.jpg",
+          "role": "house_style_reference_16x9",
+          "exists": true,
+          "sha256": "4dab1c5420aea0b73db7b4c4c1ba4d363498ec0920b3182b02f6ea3db8734ddc"
+        },
+        {
+          "path": "04_Generated-Clips/01_Raw/P1_06.2_keep_frame.jpg (pending predecessor KEEP)",
+          "role": "continuity_set_reference",
+          "predecessor_row": "P1:06.2",
+          "exists": false
+        }
+      ],
+      "video_credits_try1_planned": 5,
+      "still_credits_try1_provisional_if_0cr": 0,
+      "still_credits_confirmed": true,
+      "video_credits_try1_standard_lite_ref": 5,
+      "video_price_status": "CONFIRMED_LIVE_2026-12-22_5CR_FLAT_LITE (CHIEF_ROW_CHANGES_v02.json)",
+      "still_price_status": "CONFIRMED_LIVE_2026-12-22_0CR_NANO_BANANA_2_1"
+    },
+    {
+      "id": "P1:06a.1",
+      "scope": "part-01",
+      "aspect": "16:9",
+      "source_kind": "flow_veo_3_1_lite",
+      "model_label": "Veo 3.1 - Lite",
+      "clip_seconds": 6,
+      "start_still_needed": true,
+      "start_still_id": "STILL_P1_06a_1_16x9",
+      "start_still_model": "Flow Image Nano Banana 2.1",
+      "approved_reusable_asset": null,
+      "reusable_asset_reason": "No approved HOS 137 video/still plates exist yet; distinct candidate generation budgeted per J6232 scope",
+      "references": [
+        {
+          "path": "00_Brand/Channel-Setup/style/long/001_how_did_we_discover_germs.jpg",
+          "role": "house_style_reference_16x9",
+          "exists": true,
+          "sha256": "4dab1c5420aea0b73db7b4c4c1ba4d363498ec0920b3182b02f6ea3db8734ddc"
+        }
+      ],
+      "video_credits_try1_planned": 5,
+      "still_credits_try1_provisional_if_0cr": 0,
+      "still_credits_confirmed": true,
+      "video_credits_try1_standard_lite_ref": 5,
+      "video_price_status": "CONFIRMED_LIVE_2026-12-22_5CR_FLAT_LITE (CHIEF_ROW_CHANGES_v02.json)",
+      "still_price_status": "CONFIRMED_LIVE_2026-12-22_0CR_NANO_BANANA_2_1"
+    },
+    {
+      "id": "P1:06a.2",
+      "scope": "part-01",
+      "aspect": "16:9",
+      "source_kind": "flow_veo_3_1_lite",
+      "model_label": "Veo 3.1 - Lite",
+      "clip_seconds": 6,
+      "start_still_needed": true,
+      "start_still_id": "STILL_P1_06a_2_16x9",
+      "start_still_model": "Flow Image Nano Banana 2.1",
+      "approved_reusable_asset": null,
+      "reusable_asset_reason": "No approved HOS 137 video/still plates exist yet; distinct candidate generation budgeted per J6232 scope",
+      "references": [
+        {
+          "path": "00_Brand/Channel-Setup/style/long/001_how_did_we_discover_germs.jpg",
+          "role": "house_style_reference_16x9",
+          "exists": true,
+          "sha256": "4dab1c5420aea0b73db7b4c4c1ba4d363498ec0920b3182b02f6ea3db8734ddc"
+        },
+        {
+          "path": "04_Generated-Clips/01_Raw/P1_06a.1_keep_frame.jpg (pending predecessor KEEP)",
+          "role": "continuity_set_reference",
+          "predecessor_row": "P1:06a.1",
+          "exists": false
+        }
+      ],
+      "video_credits_try1_planned": 5,
+      "still_credits_try1_provisional_if_0cr": 0,
+      "still_credits_confirmed": true,
+      "video_credits_try1_standard_lite_ref": 5,
+      "video_price_status": "CONFIRMED_LIVE_2026-12-22_5CR_FLAT_LITE (CHIEF_ROW_CHANGES_v02.json)",
+      "still_price_status": "CONFIRMED_LIVE_2026-12-22_0CR_NANO_BANANA_2_1"
+    },
+    {
+      "id": "P1:06a.3",
+      "scope": "part-01",
+      "aspect": "16:9",
+      "source_kind": "flow_veo_3_1_lite",
+      "model_label": "Veo 3.1 - Lite",
+      "clip_seconds": 8,
+      "start_still_needed": true,
+      "start_still_id": "STILL_P1_06a_3_16x9",
+      "start_still_model": "Flow Image Nano Banana 2.1",
+      "approved_reusable_asset": null,
+      "reusable_asset_reason": "No approved HOS 137 video/still plates exist yet; distinct candidate generation budgeted per J6232 scope",
+      "references": [
+        {
+          "path": "00_Brand/Channel-Setup/style/long/001_how_did_we_discover_germs.jpg",
+          "role": "house_style_reference_16x9",
+          "exists": true,
+          "sha256": "4dab1c5420aea0b73db7b4c4c1ba4d363498ec0920b3182b02f6ea3db8734ddc"
+        }
+      ],
+      "video_credits_try1_planned": 5,
+      "still_credits_try1_provisional_if_0cr": 0,
+      "still_credits_confirmed": true,
+      "video_credits_try1_standard_lite_ref": 5,
+      "video_price_status": "CONFIRMED_LIVE_2026-12-22_5CR_FLAT_LITE (CHIEF_ROW_CHANGES_v02.json)",
+      "still_price_status": "CONFIRMED_LIVE_2026-12-22_0CR_NANO_BANANA_2_1"
+    },
+    {
+      "id": "P1:06a.4",
+      "scope": "part-01",
+      "aspect": "16:9",
+      "source_kind": "flow_veo_3_1_lite",
+      "model_label": "Veo 3.1 - Lite",
+      "clip_seconds": 8,
+      "start_still_needed": true,
+      "start_still_id": "STILL_P1_06a_4_16x9",
+      "start_still_model": "Flow Image Nano Banana 2.1",
+      "approved_reusable_asset": null,
+      "reusable_asset_reason": "No approved HOS 137 video/still plates exist yet; distinct candidate generation budgeted per J6232 scope",
+      "references": [
+        {
+          "path": "00_Brand/Channel-Setup/style/long/001_how_did_we_discover_germs.jpg",
+          "role": "house_style_reference_16x9",
+          "exists": true,
+          "sha256": "4dab1c5420aea0b73db7b4c4c1ba4d363498ec0920b3182b02f6ea3db8734ddc"
+        }
+      ],
+      "video_credits_try1_planned": 5,
+      "still_credits_try1_provisional_if_0cr": 0,
+      "still_credits_confirmed": true,
+      "video_credits_try1_standard_lite_ref": 5,
+      "video_price_status": "CONFIRMED_LIVE_2026-12-22_5CR_FLAT_LITE (CHIEF_ROW_CHANGES_v02.json)",
+      "still_price_status": "CONFIRMED_LIVE_2026-12-22_0CR_NANO_BANANA_2_1"
+    },
+    {
+      "id": "P1:06b",
+      "scope": "part-01",
+      "aspect": "16:9",
+      "source_kind": "flow_veo_3_1_lite",
+      "model_label": "Veo 3.1 - Lite",
+      "clip_seconds": 8,
+      "start_still_needed": true,
+      "start_still_id": "STILL_P1_06b_16x9",
+      "start_still_model": "Flow Image Nano Banana 2.1",
+      "approved_reusable_asset": null,
+      "reusable_asset_reason": "No approved HOS 137 video/still plates exist yet; distinct candidate generation budgeted per J6232 scope",
+      "references": [
+        {
+          "path": "00_Brand/Channel-Setup/style/long/001_how_did_we_discover_germs.jpg",
+          "role": "house_style_reference_16x9",
+          "exists": true,
+          "sha256": "4dab1c5420aea0b73db7b4c4c1ba4d363498ec0920b3182b02f6ea3db8734ddc"
+        }
+      ],
+      "video_credits_try1_planned": 5,
+      "still_credits_try1_provisional_if_0cr": 0,
+      "still_credits_confirmed": true,
+      "video_credits_try1_standard_lite_ref": 5,
+      "video_price_status": "CONFIRMED_LIVE_2026-12-22_5CR_FLAT_LITE (CHIEF_ROW_CHANGES_v02.json)",
+      "still_price_status": "CONFIRMED_LIVE_2026-12-22_0CR_NANO_BANANA_2_1"
+    },
+    {
+      "id": "P2:01",
+      "scope": "part-02",
+      "aspect": "16:9",
+      "source_kind": "chapter_or_end_card",
+      "model_label": "Edit / Code (no Flow generation)",
+      "clip_seconds": 0,
+      "start_still_needed": false,
+      "start_still_id": null,
+      "approved_reusable_asset": null,
+      "references": [],
+      "video_credits_try1_planned": 0,
+      "still_credits_try1_provisional_if_0cr": 0,
+      "still_credits_confirmed": true,
+      "video_credits_try1_standard_lite_ref": 0,
+      "price_status": "VERIFIED_0CR_EDIT_LOCAL"
+    },
+    {
+      "id": "P2:01a",
+      "scope": "part-02",
+      "aspect": "16:9",
+      "source_kind": "flow_veo_3_1_lite",
+      "model_label": "Veo 3.1 - Lite",
+      "clip_seconds": 8,
+      "start_still_needed": true,
+      "start_still_id": "STILL_P2_01a_16x9",
+      "start_still_model": "Flow Image Nano Banana 2.1",
+      "approved_reusable_asset": null,
+      "reusable_asset_reason": "No approved HOS 137 video/still plates exist yet; distinct candidate generation budgeted per J6232 scope",
+      "references": [
+        {
+          "path": "00_Brand/Channel-Setup/style/long/001_how_did_we_discover_germs.jpg",
+          "role": "house_style_reference_16x9",
+          "exists": true,
+          "sha256": "4dab1c5420aea0b73db7b4c4c1ba4d363498ec0920b3182b02f6ea3db8734ddc"
+        }
+      ],
+      "video_credits_try1_planned": 5,
+      "still_credits_try1_provisional_if_0cr": 0,
+      "still_credits_confirmed": true,
+      "video_credits_try1_standard_lite_ref": 5,
+      "video_price_status": "CONFIRMED_LIVE_2026-12-22_5CR_FLAT_LITE (CHIEF_ROW_CHANGES_v02.json)",
+      "still_price_status": "CONFIRMED_LIVE_2026-12-22_0CR_NANO_BANANA_2_1"
+    },
+    {
+      "id": "P2:01b",
+      "scope": "part-02",
+      "aspect": "16:9",
+      "source_kind": "flow_veo_3_1_lite",
+      "model_label": "Veo 3.1 - Lite",
+      "clip_seconds": 8,
+      "start_still_needed": true,
+      "start_still_id": "STILL_P2_01b_16x9",
+      "start_still_model": "Flow Image Nano Banana 2.1",
+      "approved_reusable_asset": null,
+      "reusable_asset_reason": "No approved HOS 137 video/still plates exist yet; distinct candidate generation budgeted per J6232 scope",
+      "references": [
+        {
+          "path": "00_Brand/Channel-Setup/style/long/001_how_did_we_discover_germs.jpg",
+          "role": "house_style_reference_16x9",
+          "exists": true,
+          "sha256": "4dab1c5420aea0b73db7b4c4c1ba4d363498ec0920b3182b02f6ea3db8734ddc"
+        },
+        {
+          "path": "04_Generated-Clips/01_Raw/P2_01a_keep_frame.jpg (pending predecessor KEEP)",
+          "role": "continuity_set_reference",
+          "predecessor_row": "P2:01a",
+          "exists": false
+        }
+      ],
+      "video_credits_try1_planned": 5,
+      "still_credits_try1_provisional_if_0cr": 0,
+      "still_credits_confirmed": true,
+      "video_credits_try1_standard_lite_ref": 5,
+      "video_price_status": "CONFIRMED_LIVE_2026-12-22_5CR_FLAT_LITE (CHIEF_ROW_CHANGES_v02.json)",
+      "still_price_status": "CONFIRMED_LIVE_2026-12-22_0CR_NANO_BANANA_2_1"
+    },
+    {
+      "id": "P2:01c",
+      "scope": "part-02",
+      "aspect": "16:9",
+      "source_kind": "flow_veo_3_1_lite",
+      "model_label": "Veo 3.1 - Lite",
+      "clip_seconds": 8,
+      "start_still_needed": true,
+      "start_still_id": "STILL_P2_01c_16x9",
+      "start_still_model": "Flow Image Nano Banana 2.1",
+      "approved_reusable_asset": null,
+      "reusable_asset_reason": "No approved HOS 137 video/still plates exist yet; distinct candidate generation budgeted per J6232 scope",
+      "references": [
+        {
+          "path": "00_Brand/Channel-Setup/style/long/001_how_did_we_discover_germs.jpg",
+          "role": "house_style_reference_16x9",
+          "exists": true,
+          "sha256": "4dab1c5420aea0b73db7b4c4c1ba4d363498ec0920b3182b02f6ea3db8734ddc"
+        },
+        {
+          "path": "04_Generated-Clips/01_Raw/P2_01b_keep_frame.jpg (pending predecessor KEEP)",
+          "role": "continuity_set_reference",
+          "predecessor_row": "P2:01b",
+          "exists": false
+        }
+      ],
+      "video_credits_try1_planned": 5,
+      "still_credits_try1_provisional_if_0cr": 0,
+      "still_credits_confirmed": true,
+      "video_credits_try1_standard_lite_ref": 5,
+      "video_price_status": "CONFIRMED_LIVE_2026-12-22_5CR_FLAT_LITE (CHIEF_ROW_CHANGES_v02.json)",
+      "still_price_status": "CONFIRMED_LIVE_2026-12-22_0CR_NANO_BANANA_2_1"
+    },
+    {
+      "id": "P2:02",
+      "scope": "part-02",
+      "aspect": "16:9",
+      "source_kind": "flow_veo_3_1_lite",
+      "model_label": "Veo 3.1 - Lite",
+      "clip_seconds": 8,
+      "start_still_needed": true,
+      "start_still_id": "STILL_P2_02_16x9",
+      "start_still_model": "Flow Image Nano Banana 2.1",
+      "approved_reusable_asset": null,
+      "reusable_asset_reason": "No approved HOS 137 video/still plates exist yet; distinct candidate generation budgeted per J6232 scope",
+      "references": [
+        {
+          "path": "00_Brand/Channel-Setup/style/long/001_how_did_we_discover_germs.jpg",
+          "role": "house_style_reference_16x9",
+          "exists": true,
+          "sha256": "4dab1c5420aea0b73db7b4c4c1ba4d363498ec0920b3182b02f6ea3db8734ddc"
+        }
+      ],
+      "video_credits_try1_planned": 5,
+      "still_credits_try1_provisional_if_0cr": 0,
+      "still_credits_confirmed": true,
+      "video_credits_try1_standard_lite_ref": 5,
+      "video_price_status": "CONFIRMED_LIVE_2026-12-22_5CR_FLAT_LITE (CHIEF_ROW_CHANGES_v02.json)",
+      "still_price_status": "CONFIRMED_LIVE_2026-12-22_0CR_NANO_BANANA_2_1"
+    },
+    {
+      "id": "P2:02a.1",
+      "scope": "part-02",
+      "aspect": "16:9",
+      "source_kind": "flow_veo_3_1_lite",
+      "model_label": "Veo 3.1 - Lite",
+      "clip_seconds": 8,
+      "start_still_needed": true,
+      "start_still_id": "STILL_P2_02a_1_16x9",
+      "start_still_model": "Flow Image Nano Banana 2.1",
+      "approved_reusable_asset": null,
+      "reusable_asset_reason": "No approved HOS 137 video/still plates exist yet; distinct candidate generation budgeted per J6232 scope",
+      "references": [
+        {
+          "path": "00_Brand/Channel-Setup/style/long/001_how_did_we_discover_germs.jpg",
+          "role": "house_style_reference_16x9",
+          "exists": true,
+          "sha256": "4dab1c5420aea0b73db7b4c4c1ba4d363498ec0920b3182b02f6ea3db8734ddc"
+        },
+        {
+          "path": "04_Generated-Clips/01_Raw/P2_02_keep_frame.jpg (pending predecessor KEEP)",
+          "role": "continuity_set_reference",
+          "predecessor_row": "P2:02",
+          "exists": false
+        }
+      ],
+      "video_credits_try1_planned": 5,
+      "still_credits_try1_provisional_if_0cr": 0,
+      "still_credits_confirmed": true,
+      "video_credits_try1_standard_lite_ref": 5,
+      "video_price_status": "CONFIRMED_LIVE_2026-12-22_5CR_FLAT_LITE (CHIEF_ROW_CHANGES_v02.json)",
+      "still_price_status": "CONFIRMED_LIVE_2026-12-22_0CR_NANO_BANANA_2_1"
+    },
+    {
+      "id": "P2:02a.2",
+      "scope": "part-02",
+      "aspect": "16:9",
+      "source_kind": "flow_veo_3_1_lite",
+      "model_label": "Veo 3.1 - Lite",
+      "clip_seconds": 8,
+      "start_still_needed": true,
+      "start_still_id": "STILL_P2_02a_2_16x9",
+      "start_still_model": "Flow Image Nano Banana 2.1",
+      "approved_reusable_asset": null,
+      "reusable_asset_reason": "No approved HOS 137 video/still plates exist yet; distinct candidate generation budgeted per J6232 scope",
+      "references": [
+        {
+          "path": "00_Brand/Channel-Setup/style/long/001_how_did_we_discover_germs.jpg",
+          "role": "house_style_reference_16x9",
+          "exists": true,
+          "sha256": "4dab1c5420aea0b73db7b4c4c1ba4d363498ec0920b3182b02f6ea3db8734ddc"
+        }
+      ],
+      "video_credits_try1_planned": 5,
+      "still_credits_try1_provisional_if_0cr": 0,
+      "still_credits_confirmed": true,
+      "video_credits_try1_standard_lite_ref": 5,
+      "video_price_status": "CONFIRMED_LIVE_2026-12-22_5CR_FLAT_LITE (CHIEF_ROW_CHANGES_v02.json)",
+      "still_price_status": "CONFIRMED_LIVE_2026-12-22_0CR_NANO_BANANA_2_1"
+    },
+    {
+      "id": "P2:02b.1",
+      "scope": "part-02",
+      "aspect": "16:9",
+      "source_kind": "flow_veo_3_1_lite",
+      "model_label": "Veo 3.1 - Lite",
+      "clip_seconds": 8,
+      "start_still_needed": true,
+      "start_still_id": "STILL_P2_02b_1_16x9",
+      "start_still_model": "Flow Image Nano Banana 2.1",
+      "approved_reusable_asset": null,
+      "reusable_asset_reason": "No approved HOS 137 video/still plates exist yet; distinct candidate generation budgeted per J6232 scope",
+      "references": [
+        {
+          "path": "00_Brand/Channel-Setup/style/long/001_how_did_we_discover_germs.jpg",
+          "role": "house_style_reference_16x9",
+          "exists": true,
+          "sha256": "4dab1c5420aea0b73db7b4c4c1ba4d363498ec0920b3182b02f6ea3db8734ddc"
+        }
+      ],
+      "video_credits_try1_planned": 5,
+      "still_credits_try1_provisional_if_0cr": 0,
+      "still_credits_confirmed": true,
+      "video_credits_try1_standard_lite_ref": 5,
+      "video_price_status": "CONFIRMED_LIVE_2026-12-22_5CR_FLAT_LITE (CHIEF_ROW_CHANGES_v02.json)",
+      "still_price_status": "CONFIRMED_LIVE_2026-12-22_0CR_NANO_BANANA_2_1"
+    },
+    {
+      "id": "P2:02b.2",
+      "scope": "part-02",
+      "aspect": "16:9",
+      "source_kind": "flow_veo_3_1_lite",
+      "model_label": "Veo 3.1 - Lite",
+      "clip_seconds": 8,
+      "start_still_needed": true,
+      "start_still_id": "STILL_P2_02b_2_16x9",
+      "start_still_model": "Flow Image Nano Banana 2.1",
+      "approved_reusable_asset": null,
+      "reusable_asset_reason": "No approved HOS 137 video/still plates exist yet; distinct candidate generation budgeted per J6232 scope",
+      "references": [
+        {
+          "path": "00_Brand/Channel-Setup/style/long/001_how_did_we_discover_germs.jpg",
+          "role": "house_style_reference_16x9",
+          "exists": true,
+          "sha256": "4dab1c5420aea0b73db7b4c4c1ba4d363498ec0920b3182b02f6ea3db8734ddc"
+        },
+        {
+          "path": "04_Generated-Clips/01_Raw/P2_02b.1_keep_frame.jpg (pending predecessor KEEP)",
+          "role": "continuity_set_reference",
+          "predecessor_row": "P2:02b.1",
+          "exists": false
+        }
+      ],
+      "video_credits_try1_planned": 5,
+      "still_credits_try1_provisional_if_0cr": 0,
+      "still_credits_confirmed": true,
+      "video_credits_try1_standard_lite_ref": 5,
+      "video_price_status": "CONFIRMED_LIVE_2026-12-22_5CR_FLAT_LITE (CHIEF_ROW_CHANGES_v02.json)",
+      "still_price_status": "CONFIRMED_LIVE_2026-12-22_0CR_NANO_BANANA_2_1"
+    },
+    {
+      "id": "P2:03a",
+      "scope": "part-02",
+      "aspect": "16:9",
+      "source_kind": "flow_veo_3_1_lite",
+      "model_label": "Veo 3.1 - Lite",
+      "clip_seconds": 8,
+      "start_still_needed": true,
+      "start_still_id": "STILL_P2_03a_16x9",
+      "start_still_model": "Flow Image Nano Banana 2.1",
+      "approved_reusable_asset": null,
+      "reusable_asset_reason": "No approved HOS 137 video/still plates exist yet; distinct candidate generation budgeted per J6232 scope",
+      "references": [
+        {
+          "path": "00_Brand/Channel-Setup/style/long/001_how_did_we_discover_germs.jpg",
+          "role": "house_style_reference_16x9",
+          "exists": true,
+          "sha256": "4dab1c5420aea0b73db7b4c4c1ba4d363498ec0920b3182b02f6ea3db8734ddc"
+        },
+        {
+          "path": "04_Generated-Clips/01_Raw/P2_02b.2_keep_frame.jpg (pending predecessor KEEP)",
+          "role": "continuity_set_reference",
+          "predecessor_row": "P2:02b.2",
+          "exists": false
+        }
+      ],
+      "video_credits_try1_planned": 5,
+      "still_credits_try1_provisional_if_0cr": 0,
+      "still_credits_confirmed": true,
+      "video_credits_try1_standard_lite_ref": 5,
+      "video_price_status": "CONFIRMED_LIVE_2026-12-22_5CR_FLAT_LITE (CHIEF_ROW_CHANGES_v02.json)",
+      "still_price_status": "CONFIRMED_LIVE_2026-12-22_0CR_NANO_BANANA_2_1"
+    },
+    {
+      "id": "P2:03b.1",
+      "scope": "part-02",
+      "aspect": "16:9",
+      "source_kind": "flow_veo_3_1_lite",
+      "model_label": "Veo 3.1 - Lite",
+      "clip_seconds": 6,
+      "start_still_needed": true,
+      "start_still_id": "STILL_P2_03b_1_16x9",
+      "start_still_model": "Flow Image Nano Banana 2.1",
+      "approved_reusable_asset": null,
+      "reusable_asset_reason": "No approved HOS 137 video/still plates exist yet; distinct candidate generation budgeted per J6232 scope",
+      "references": [
+        {
+          "path": "00_Brand/Channel-Setup/style/long/001_how_did_we_discover_germs.jpg",
+          "role": "house_style_reference_16x9",
+          "exists": true,
+          "sha256": "4dab1c5420aea0b73db7b4c4c1ba4d363498ec0920b3182b02f6ea3db8734ddc"
+        },
+        {
+          "path": "04_Generated-Clips/01_Raw/P2_03a_keep_frame.jpg (pending predecessor KEEP)",
+          "role": "continuity_set_reference",
+          "predecessor_row": "P2:03a",
+          "exists": false
+        }
+      ],
+      "video_credits_try1_planned": 5,
+      "still_credits_try1_provisional_if_0cr": 0,
+      "still_credits_confirmed": true,
+      "video_credits_try1_standard_lite_ref": 5,
+      "video_price_status": "CONFIRMED_LIVE_2026-12-22_5CR_FLAT_LITE (CHIEF_ROW_CHANGES_v02.json)",
+      "still_price_status": "CONFIRMED_LIVE_2026-12-22_0CR_NANO_BANANA_2_1"
+    },
+    {
+      "id": "P2:03b.2",
+      "scope": "part-02",
+      "aspect": "16:9",
+      "source_kind": "flow_veo_3_1_lite",
+      "model_label": "Veo 3.1 - Lite",
+      "clip_seconds": 8,
+      "start_still_needed": true,
+      "start_still_id": "STILL_P2_03b_2_16x9",
+      "start_still_model": "Flow Image Nano Banana 2.1",
+      "approved_reusable_asset": null,
+      "reusable_asset_reason": "No approved HOS 137 video/still plates exist yet; distinct candidate generation budgeted per J6232 scope",
+      "references": [
+        {
+          "path": "00_Brand/Channel-Setup/style/long/001_how_did_we_discover_germs.jpg",
+          "role": "house_style_reference_16x9",
+          "exists": true,
+          "sha256": "4dab1c5420aea0b73db7b4c4c1ba4d363498ec0920b3182b02f6ea3db8734ddc"
+        },
+        {
+          "path": "04_Generated-Clips/01_Raw/P2_03b.1_keep_frame.jpg (pending predecessor KEEP)",
+          "role": "continuity_set_reference",
+          "predecessor_row": "P2:03b.1",
+          "exists": false
+        }
+      ],
+      "video_credits_try1_planned": 5,
+      "still_credits_try1_provisional_if_0cr": 0,
+      "still_credits_confirmed": true,
+      "video_credits_try1_standard_lite_ref": 5,
+      "video_price_status": "CONFIRMED_LIVE_2026-12-22_5CR_FLAT_LITE (CHIEF_ROW_CHANGES_v02.json)",
+      "still_price_status": "CONFIRMED_LIVE_2026-12-22_0CR_NANO_BANANA_2_1"
+    },
+    {
+      "id": "P2:04.1",
+      "scope": "part-02",
+      "aspect": "16:9",
+      "source_kind": "flow_veo_3_1_lite",
+      "model_label": "Veo 3.1 - Lite",
+      "clip_seconds": 6,
+      "start_still_needed": true,
+      "start_still_id": "STILL_P2_04_1_16x9",
+      "start_still_model": "Flow Image Nano Banana 2.1",
+      "approved_reusable_asset": null,
+      "reusable_asset_reason": "No approved HOS 137 video/still plates exist yet; distinct candidate generation budgeted per J6232 scope",
+      "references": [
+        {
+          "path": "00_Brand/Channel-Setup/style/long/001_how_did_we_discover_germs.jpg",
+          "role": "house_style_reference_16x9",
+          "exists": true,
+          "sha256": "4dab1c5420aea0b73db7b4c4c1ba4d363498ec0920b3182b02f6ea3db8734ddc"
+        },
+        {
+          "path": "01_Character/05_Generation-References/hos-explorer-reference-v01.jpg",
+          "role": "explorer_character_lock",
+          "exists": true,
+          "sha256": "24659dc1d761e9371de9411ca8b56cd5ad3e2587674a8cbdf66a3b84e451476d"
+        },
+        {
+          "path": "04_Generated-Clips/01_Raw/P2_03b.2_keep_frame.jpg (pending predecessor KEEP)",
+          "role": "continuity_set_reference",
+          "predecessor_row": "P2:03b.2",
+          "exists": false
+        }
+      ],
+      "video_credits_try1_planned": 5,
+      "still_credits_try1_provisional_if_0cr": 0,
+      "still_credits_confirmed": true,
+      "video_credits_try1_standard_lite_ref": 5,
+      "video_price_status": "CONFIRMED_LIVE_2026-12-22_5CR_FLAT_LITE (CHIEF_ROW_CHANGES_v02.json)",
+      "still_price_status": "CONFIRMED_LIVE_2026-12-22_0CR_NANO_BANANA_2_1"
+    },
+    {
+      "id": "P2:04.2",
+      "scope": "part-02",
+      "aspect": "16:9",
+      "source_kind": "flow_veo_3_1_lite",
+      "model_label": "Veo 3.1 - Lite",
+      "clip_seconds": 6,
+      "start_still_needed": true,
+      "start_still_id": "STILL_P2_04_2_16x9",
+      "start_still_model": "Flow Image Nano Banana 2.1",
+      "approved_reusable_asset": null,
+      "reusable_asset_reason": "No approved HOS 137 video/still plates exist yet; distinct candidate generation budgeted per J6232 scope",
+      "references": [
+        {
+          "path": "00_Brand/Channel-Setup/style/long/001_how_did_we_discover_germs.jpg",
+          "role": "house_style_reference_16x9",
+          "exists": true,
+          "sha256": "4dab1c5420aea0b73db7b4c4c1ba4d363498ec0920b3182b02f6ea3db8734ddc"
+        },
+        {
+          "path": "01_Character/05_Generation-References/hos-explorer-reference-v01.jpg",
+          "role": "explorer_character_lock",
+          "exists": true,
+          "sha256": "24659dc1d761e9371de9411ca8b56cd5ad3e2587674a8cbdf66a3b84e451476d"
+        },
+        {
+          "path": "04_Generated-Clips/01_Raw/P2_04.1_keep_frame.jpg (pending predecessor KEEP)",
+          "role": "continuity_set_reference",
+          "predecessor_row": "P2:04.1",
+          "exists": false
+        }
+      ],
+      "video_credits_try1_planned": 5,
+      "still_credits_try1_provisional_if_0cr": 0,
+      "still_credits_confirmed": true,
+      "video_credits_try1_standard_lite_ref": 5,
+      "video_price_status": "CONFIRMED_LIVE_2026-12-22_5CR_FLAT_LITE (CHIEF_ROW_CHANGES_v02.json)",
+      "still_price_status": "CONFIRMED_LIVE_2026-12-22_0CR_NANO_BANANA_2_1"
+    },
+    {
+      "id": "P2:04a",
+      "scope": "part-02",
+      "aspect": "16:9",
+      "source_kind": "flow_veo_3_1_lite",
+      "model_label": "Veo 3.1 - Lite",
+      "clip_seconds": 8,
+      "start_still_needed": true,
+      "start_still_id": "STILL_P2_04a_16x9",
+      "start_still_model": "Flow Image Nano Banana 2.1",
+      "approved_reusable_asset": null,
+      "reusable_asset_reason": "No approved HOS 137 video/still plates exist yet; distinct candidate generation budgeted per J6232 scope",
+      "references": [
+        {
+          "path": "00_Brand/Channel-Setup/style/long/001_how_did_we_discover_germs.jpg",
+          "role": "house_style_reference_16x9",
+          "exists": true,
+          "sha256": "4dab1c5420aea0b73db7b4c4c1ba4d363498ec0920b3182b02f6ea3db8734ddc"
+        },
+        {
+          "path": "04_Generated-Clips/01_Raw/P2_04.2_keep_frame.jpg (pending predecessor KEEP)",
+          "role": "continuity_set_reference",
+          "predecessor_row": "P2:04.2",
+          "exists": false
+        }
+      ],
+      "video_credits_try1_planned": 5,
+      "still_credits_try1_provisional_if_0cr": 0,
+      "still_credits_confirmed": true,
+      "video_credits_try1_standard_lite_ref": 5,
+      "video_price_status": "CONFIRMED_LIVE_2026-12-22_5CR_FLAT_LITE (CHIEF_ROW_CHANGES_v02.json)",
+      "still_price_status": "CONFIRMED_LIVE_2026-12-22_0CR_NANO_BANANA_2_1"
+    },
+    {
+      "id": "P2:03.1",
+      "scope": "part-02",
+      "aspect": "16:9",
+      "source_kind": "flow_veo_3_1_lite",
+      "model_label": "Veo 3.1 - Lite",
+      "clip_seconds": 8,
+      "start_still_needed": true,
+      "start_still_id": "STILL_P2_03_1_16x9",
+      "start_still_model": "Flow Image Nano Banana 2.1",
+      "approved_reusable_asset": null,
+      "reusable_asset_reason": "No approved HOS 137 video/still plates exist yet; distinct candidate generation budgeted per J6232 scope",
+      "references": [
+        {
+          "path": "00_Brand/Channel-Setup/style/long/001_how_did_we_discover_germs.jpg",
+          "role": "house_style_reference_16x9",
+          "exists": true,
+          "sha256": "4dab1c5420aea0b73db7b4c4c1ba4d363498ec0920b3182b02f6ea3db8734ddc"
+        }
+      ],
+      "video_credits_try1_planned": 5,
+      "still_credits_try1_provisional_if_0cr": 0,
+      "still_credits_confirmed": true,
+      "video_credits_try1_standard_lite_ref": 5,
+      "video_price_status": "CONFIRMED_LIVE_2026-12-22_5CR_FLAT_LITE (CHIEF_ROW_CHANGES_v02.json)",
+      "still_price_status": "CONFIRMED_LIVE_2026-12-22_0CR_NANO_BANANA_2_1"
+    },
+    {
+      "id": "P2:03.2",
+      "scope": "part-02",
+      "aspect": "16:9",
+      "source_kind": "flow_veo_3_1_lite",
+      "model_label": "Veo 3.1 - Lite",
+      "clip_seconds": 8,
+      "start_still_needed": true,
+      "start_still_id": "STILL_P2_03_2_16x9",
+      "start_still_model": "Flow Image Nano Banana 2.1",
+      "approved_reusable_asset": null,
+      "reusable_asset_reason": "No approved HOS 137 video/still plates exist yet; distinct candidate generation budgeted per J6232 scope",
+      "references": [
+        {
+          "path": "00_Brand/Channel-Setup/style/long/001_how_did_we_discover_germs.jpg",
+          "role": "house_style_reference_16x9",
+          "exists": true,
+          "sha256": "4dab1c5420aea0b73db7b4c4c1ba4d363498ec0920b3182b02f6ea3db8734ddc"
+        },
+        {
+          "path": "04_Generated-Clips/01_Raw/P2_03.1_keep_frame.jpg (pending predecessor KEEP)",
+          "role": "continuity_set_reference",
+          "predecessor_row": "P2:03.1",
+          "exists": false
+        }
+      ],
+      "video_credits_try1_planned": 5,
+      "still_credits_try1_provisional_if_0cr": 0,
+      "still_credits_confirmed": true,
+      "video_credits_try1_standard_lite_ref": 5,
+      "video_price_status": "CONFIRMED_LIVE_2026-12-22_5CR_FLAT_LITE (CHIEF_ROW_CHANGES_v02.json)",
+      "still_price_status": "CONFIRMED_LIVE_2026-12-22_0CR_NANO_BANANA_2_1"
+    },
+    {
+      "id": "P2:03.3",
+      "scope": "part-02",
+      "aspect": "16:9",
+      "source_kind": "flow_veo_3_1_lite",
+      "model_label": "Veo 3.1 - Lite",
+      "clip_seconds": 8,
+      "start_still_needed": true,
+      "start_still_id": "STILL_P2_03_3_16x9",
+      "start_still_model": "Flow Image Nano Banana 2.1",
+      "approved_reusable_asset": null,
+      "reusable_asset_reason": "No approved HOS 137 video/still plates exist yet; distinct candidate generation budgeted per J6232 scope",
+      "references": [
+        {
+          "path": "00_Brand/Channel-Setup/style/long/001_how_did_we_discover_germs.jpg",
+          "role": "house_style_reference_16x9",
+          "exists": true,
+          "sha256": "4dab1c5420aea0b73db7b4c4c1ba4d363498ec0920b3182b02f6ea3db8734ddc"
+        },
+        {
+          "path": "04_Generated-Clips/01_Raw/P2_03.2_keep_frame.jpg (pending predecessor KEEP)",
+          "role": "continuity_set_reference",
+          "predecessor_row": "P2:03.2",
+          "exists": false
+        }
+      ],
+      "video_credits_try1_planned": 5,
+      "still_credits_try1_provisional_if_0cr": 0,
+      "still_credits_confirmed": true,
+      "video_credits_try1_standard_lite_ref": 5,
+      "video_price_status": "CONFIRMED_LIVE_2026-12-22_5CR_FLAT_LITE (CHIEF_ROW_CHANGES_v02.json)",
+      "still_price_status": "CONFIRMED_LIVE_2026-12-22_0CR_NANO_BANANA_2_1"
+    },
+    {
+      "id": "P2:03.4",
+      "scope": "part-02",
+      "aspect": "16:9",
+      "source_kind": "flow_veo_3_1_lite",
+      "model_label": "Veo 3.1 - Lite",
+      "clip_seconds": 8,
+      "start_still_needed": true,
+      "start_still_id": "STILL_P2_03_4_16x9",
+      "start_still_model": "Flow Image Nano Banana 2.1",
+      "approved_reusable_asset": null,
+      "reusable_asset_reason": "No approved HOS 137 video/still plates exist yet; distinct candidate generation budgeted per J6232 scope",
+      "references": [
+        {
+          "path": "00_Brand/Channel-Setup/style/long/001_how_did_we_discover_germs.jpg",
+          "role": "house_style_reference_16x9",
+          "exists": true,
+          "sha256": "4dab1c5420aea0b73db7b4c4c1ba4d363498ec0920b3182b02f6ea3db8734ddc"
+        },
+        {
+          "path": "04_Generated-Clips/01_Raw/P2_03.3_keep_frame.jpg (pending predecessor KEEP)",
+          "role": "continuity_set_reference",
+          "predecessor_row": "P2:03.3",
+          "exists": false
+        }
+      ],
+      "video_credits_try1_planned": 5,
+      "still_credits_try1_provisional_if_0cr": 0,
+      "still_credits_confirmed": true,
+      "video_credits_try1_standard_lite_ref": 5,
+      "video_price_status": "CONFIRMED_LIVE_2026-12-22_5CR_FLAT_LITE (CHIEF_ROW_CHANGES_v02.json)",
+      "still_price_status": "CONFIRMED_LIVE_2026-12-22_0CR_NANO_BANANA_2_1"
+    },
+    {
+      "id": "P2:03.5",
+      "scope": "part-02",
+      "aspect": "16:9",
+      "source_kind": "flow_veo_3_1_lite",
+      "model_label": "Veo 3.1 - Lite",
+      "clip_seconds": 8,
+      "start_still_needed": true,
+      "start_still_id": "STILL_P2_03_5_16x9",
+      "start_still_model": "Flow Image Nano Banana 2.1",
+      "approved_reusable_asset": null,
+      "reusable_asset_reason": "No approved HOS 137 video/still plates exist yet; distinct candidate generation budgeted per J6232 scope",
+      "references": [
+        {
+          "path": "00_Brand/Channel-Setup/style/long/001_how_did_we_discover_germs.jpg",
+          "role": "house_style_reference_16x9",
+          "exists": true,
+          "sha256": "4dab1c5420aea0b73db7b4c4c1ba4d363498ec0920b3182b02f6ea3db8734ddc"
+        },
+        {
+          "path": "04_Generated-Clips/01_Raw/P2_03.4_keep_frame.jpg (pending predecessor KEEP)",
+          "role": "continuity_set_reference",
+          "predecessor_row": "P2:03.4",
+          "exists": false
+        }
+      ],
+      "video_credits_try1_planned": 5,
+      "still_credits_try1_provisional_if_0cr": 0,
+      "still_credits_confirmed": true,
+      "video_credits_try1_standard_lite_ref": 5,
+      "video_price_status": "CONFIRMED_LIVE_2026-12-22_5CR_FLAT_LITE (CHIEF_ROW_CHANGES_v02.json)",
+      "still_price_status": "CONFIRMED_LIVE_2026-12-22_0CR_NANO_BANANA_2_1"
+    },
+    {
+      "id": "P2:03.6",
+      "scope": "part-02",
+      "aspect": "16:9",
+      "source_kind": "flow_veo_3_1_lite",
+      "model_label": "Veo 3.1 - Lite",
+      "clip_seconds": 8,
+      "start_still_needed": true,
+      "start_still_id": "STILL_P2_03_6_16x9",
+      "start_still_model": "Flow Image Nano Banana 2.1",
+      "approved_reusable_asset": null,
+      "reusable_asset_reason": "No approved HOS 137 video/still plates exist yet; distinct candidate generation budgeted per J6232 scope",
+      "references": [
+        {
+          "path": "00_Brand/Channel-Setup/style/long/001_how_did_we_discover_germs.jpg",
+          "role": "house_style_reference_16x9",
+          "exists": true,
+          "sha256": "4dab1c5420aea0b73db7b4c4c1ba4d363498ec0920b3182b02f6ea3db8734ddc"
+        }
+      ],
+      "video_credits_try1_planned": 5,
+      "still_credits_try1_provisional_if_0cr": 0,
+      "still_credits_confirmed": true,
+      "video_credits_try1_standard_lite_ref": 5,
+      "video_price_status": "CONFIRMED_LIVE_2026-12-22_5CR_FLAT_LITE (CHIEF_ROW_CHANGES_v02.json)",
+      "still_price_status": "CONFIRMED_LIVE_2026-12-22_0CR_NANO_BANANA_2_1"
+    },
+    {
+      "id": "P2:05.1",
+      "scope": "part-02",
+      "aspect": "16:9",
+      "source_kind": "flow_veo_3_1_lite",
+      "model_label": "Veo 3.1 - Lite",
+      "clip_seconds": 8,
+      "start_still_needed": true,
+      "start_still_id": "STILL_P2_05_1_16x9",
+      "start_still_model": "Flow Image Nano Banana 2.1",
+      "approved_reusable_asset": null,
+      "reusable_asset_reason": "No approved HOS 137 video/still plates exist yet; distinct candidate generation budgeted per J6232 scope",
+      "references": [
+        {
+          "path": "00_Brand/Channel-Setup/style/long/001_how_did_we_discover_germs.jpg",
+          "role": "house_style_reference_16x9",
+          "exists": true,
+          "sha256": "4dab1c5420aea0b73db7b4c4c1ba4d363498ec0920b3182b02f6ea3db8734ddc"
+        }
+      ],
+      "video_credits_try1_planned": 5,
+      "still_credits_try1_provisional_if_0cr": 0,
+      "still_credits_confirmed": true,
+      "video_credits_try1_standard_lite_ref": 5,
+      "video_price_status": "CONFIRMED_LIVE_2026-12-22_5CR_FLAT_LITE (CHIEF_ROW_CHANGES_v02.json)",
+      "still_price_status": "CONFIRMED_LIVE_2026-12-22_0CR_NANO_BANANA_2_1"
+    },
+    {
+      "id": "P2:05.2",
+      "scope": "part-02",
+      "aspect": "16:9",
+      "source_kind": "flow_veo_3_1_lite",
+      "model_label": "Veo 3.1 - Lite",
+      "clip_seconds": 8,
+      "start_still_needed": true,
+      "start_still_id": "STILL_P2_05_2_16x9",
+      "start_still_model": "Flow Image Nano Banana 2.1",
+      "approved_reusable_asset": null,
+      "reusable_asset_reason": "No approved HOS 137 video/still plates exist yet; distinct candidate generation budgeted per J6232 scope",
+      "references": [
+        {
+          "path": "00_Brand/Channel-Setup/style/long/001_how_did_we_discover_germs.jpg",
+          "role": "house_style_reference_16x9",
+          "exists": true,
+          "sha256": "4dab1c5420aea0b73db7b4c4c1ba4d363498ec0920b3182b02f6ea3db8734ddc"
+        },
+        {
+          "path": "04_Generated-Clips/01_Raw/P2_05.1_keep_frame.jpg (pending predecessor KEEP)",
+          "role": "continuity_set_reference",
+          "predecessor_row": "P2:05.1",
+          "exists": false
+        }
+      ],
+      "video_credits_try1_planned": 5,
+      "still_credits_try1_provisional_if_0cr": 0,
+      "still_credits_confirmed": true,
+      "video_credits_try1_standard_lite_ref": 5,
+      "video_price_status": "CONFIRMED_LIVE_2026-12-22_5CR_FLAT_LITE (CHIEF_ROW_CHANGES_v02.json)",
+      "still_price_status": "CONFIRMED_LIVE_2026-12-22_0CR_NANO_BANANA_2_1"
+    },
+    {
+      "id": "P2:05.3",
+      "scope": "part-02",
+      "aspect": "16:9",
+      "source_kind": "flow_veo_3_1_lite",
+      "model_label": "Veo 3.1 - Lite",
+      "clip_seconds": 8,
+      "start_still_needed": true,
+      "start_still_id": "STILL_P2_05_3_16x9",
+      "start_still_model": "Flow Image Nano Banana 2.1",
+      "approved_reusable_asset": null,
+      "reusable_asset_reason": "No approved HOS 137 video/still plates exist yet; distinct candidate generation budgeted per J6232 scope",
+      "references": [
+        {
+          "path": "00_Brand/Channel-Setup/style/long/001_how_did_we_discover_germs.jpg",
+          "role": "house_style_reference_16x9",
+          "exists": true,
+          "sha256": "4dab1c5420aea0b73db7b4c4c1ba4d363498ec0920b3182b02f6ea3db8734ddc"
+        }
+      ],
+      "video_credits_try1_planned": 5,
+      "still_credits_try1_provisional_if_0cr": 0,
+      "still_credits_confirmed": true,
+      "video_credits_try1_standard_lite_ref": 5,
+      "video_price_status": "CONFIRMED_LIVE_2026-12-22_5CR_FLAT_LITE (CHIEF_ROW_CHANGES_v02.json)",
+      "still_price_status": "CONFIRMED_LIVE_2026-12-22_0CR_NANO_BANANA_2_1"
+    },
+    {
+      "id": "P2:05.4",
+      "scope": "part-02",
+      "aspect": "16:9",
+      "source_kind": "flow_veo_3_1_lite",
+      "model_label": "Veo 3.1 - Lite",
+      "clip_seconds": 8,
+      "start_still_needed": true,
+      "start_still_id": "STILL_P2_05_4_16x9",
+      "start_still_model": "Flow Image Nano Banana 2.1",
+      "approved_reusable_asset": null,
+      "reusable_asset_reason": "No approved HOS 137 video/still plates exist yet; distinct candidate generation budgeted per J6232 scope",
+      "references": [
+        {
+          "path": "00_Brand/Channel-Setup/style/long/001_how_did_we_discover_germs.jpg",
+          "role": "house_style_reference_16x9",
+          "exists": true,
+          "sha256": "4dab1c5420aea0b73db7b4c4c1ba4d363498ec0920b3182b02f6ea3db8734ddc"
+        },
+        {
+          "path": "04_Generated-Clips/01_Raw/P2_05.3_keep_frame.jpg (pending predecessor KEEP)",
+          "role": "continuity_set_reference",
+          "predecessor_row": "P2:05.3",
+          "exists": false
+        }
+      ],
+      "video_credits_try1_planned": 5,
+      "still_credits_try1_provisional_if_0cr": 0,
+      "still_credits_confirmed": true,
+      "video_credits_try1_standard_lite_ref": 5,
+      "video_price_status": "CONFIRMED_LIVE_2026-12-22_5CR_FLAT_LITE (CHIEF_ROW_CHANGES_v02.json)",
+      "still_price_status": "CONFIRMED_LIVE_2026-12-22_0CR_NANO_BANANA_2_1"
+    },
+    {
+      "id": "P2:05a.1",
+      "scope": "part-02",
+      "aspect": "16:9",
+      "source_kind": "flow_veo_3_1_lite",
+      "model_label": "Veo 3.1 - Lite",
+      "clip_seconds": 8,
+      "start_still_needed": true,
+      "start_still_id": "STILL_P2_05a_1_16x9",
+      "start_still_model": "Flow Image Nano Banana 2.1",
+      "approved_reusable_asset": null,
+      "reusable_asset_reason": "No approved HOS 137 video/still plates exist yet; distinct candidate generation budgeted per J6232 scope",
+      "references": [
+        {
+          "path": "00_Brand/Channel-Setup/style/long/001_how_did_we_discover_germs.jpg",
+          "role": "house_style_reference_16x9",
+          "exists": true,
+          "sha256": "4dab1c5420aea0b73db7b4c4c1ba4d363498ec0920b3182b02f6ea3db8734ddc"
+        }
+      ],
+      "video_credits_try1_planned": 5,
+      "still_credits_try1_provisional_if_0cr": 0,
+      "still_credits_confirmed": true,
+      "video_credits_try1_standard_lite_ref": 5,
+      "video_price_status": "CONFIRMED_LIVE_2026-12-22_5CR_FLAT_LITE (CHIEF_ROW_CHANGES_v02.json)",
+      "still_price_status": "CONFIRMED_LIVE_2026-12-22_0CR_NANO_BANANA_2_1"
+    },
+    {
+      "id": "P2:05a.2",
+      "scope": "part-02",
+      "aspect": "16:9",
+      "source_kind": "flow_veo_3_1_lite",
+      "model_label": "Veo 3.1 - Lite",
+      "clip_seconds": 8,
+      "start_still_needed": true,
+      "start_still_id": "STILL_P2_05a_2_16x9",
+      "start_still_model": "Flow Image Nano Banana 2.1",
+      "approved_reusable_asset": null,
+      "reusable_asset_reason": "No approved HOS 137 video/still plates exist yet; distinct candidate generation budgeted per J6232 scope",
+      "references": [
+        {
+          "path": "00_Brand/Channel-Setup/style/long/001_how_did_we_discover_germs.jpg",
+          "role": "house_style_reference_16x9",
+          "exists": true,
+          "sha256": "4dab1c5420aea0b73db7b4c4c1ba4d363498ec0920b3182b02f6ea3db8734ddc"
+        }
+      ],
+      "video_credits_try1_planned": 5,
+      "still_credits_try1_provisional_if_0cr": 0,
+      "still_credits_confirmed": true,
+      "video_credits_try1_standard_lite_ref": 5,
+      "video_price_status": "CONFIRMED_LIVE_2026-12-22_5CR_FLAT_LITE (CHIEF_ROW_CHANGES_v02.json)",
+      "still_price_status": "CONFIRMED_LIVE_2026-12-22_0CR_NANO_BANANA_2_1"
+    },
+    {
+      "id": "P3:01",
+      "scope": "part-03",
+      "aspect": "16:9",
+      "source_kind": "chapter_or_end_card",
+      "model_label": "Edit / Code (no Flow generation)",
+      "clip_seconds": 0,
+      "start_still_needed": false,
+      "start_still_id": null,
+      "approved_reusable_asset": null,
+      "references": [],
+      "video_credits_try1_planned": 0,
+      "still_credits_try1_provisional_if_0cr": 0,
+      "still_credits_confirmed": true,
+      "video_credits_try1_standard_lite_ref": 0,
+      "price_status": "VERIFIED_0CR_EDIT_LOCAL"
+    },
+    {
+      "id": "P3:02.1",
+      "scope": "part-03",
+      "aspect": "16:9",
+      "source_kind": "flow_veo_3_1_lite",
+      "model_label": "Veo 3.1 - Lite",
+      "clip_seconds": 6,
+      "start_still_needed": true,
+      "start_still_id": "STILL_P3_02_1_16x9",
+      "start_still_model": "Flow Image Nano Banana 2.1",
+      "approved_reusable_asset": null,
+      "reusable_asset_reason": "No approved HOS 137 video/still plates exist yet; distinct candidate generation budgeted per J6232 scope",
+      "references": [
+        {
+          "path": "00_Brand/Channel-Setup/style/long/001_how_did_we_discover_germs.jpg",
+          "role": "house_style_reference_16x9",
+          "exists": true,
+          "sha256": "4dab1c5420aea0b73db7b4c4c1ba4d363498ec0920b3182b02f6ea3db8734ddc"
+        }
+      ],
+      "video_credits_try1_planned": 5,
+      "still_credits_try1_provisional_if_0cr": 0,
+      "still_credits_confirmed": true,
+      "video_credits_try1_standard_lite_ref": 5,
+      "video_price_status": "CONFIRMED_LIVE_2026-12-22_5CR_FLAT_LITE (CHIEF_ROW_CHANGES_v02.json)",
+      "still_price_status": "CONFIRMED_LIVE_2026-12-22_0CR_NANO_BANANA_2_1"
+    },
+    {
+      "id": "P3:02.2",
+      "scope": "part-03",
+      "aspect": "16:9",
+      "source_kind": "flow_veo_3_1_lite",
+      "model_label": "Veo 3.1 - Lite",
+      "clip_seconds": 6,
+      "start_still_needed": true,
+      "start_still_id": "STILL_P3_02_2_16x9",
+      "start_still_model": "Flow Image Nano Banana 2.1",
+      "approved_reusable_asset": null,
+      "reusable_asset_reason": "No approved HOS 137 video/still plates exist yet; distinct candidate generation budgeted per J6232 scope",
+      "references": [
+        {
+          "path": "00_Brand/Channel-Setup/style/long/001_how_did_we_discover_germs.jpg",
+          "role": "house_style_reference_16x9",
+          "exists": true,
+          "sha256": "4dab1c5420aea0b73db7b4c4c1ba4d363498ec0920b3182b02f6ea3db8734ddc"
+        },
+        {
+          "path": "04_Generated-Clips/01_Raw/P3_02.1_keep_frame.jpg (pending predecessor KEEP)",
+          "role": "continuity_set_reference",
+          "predecessor_row": "P3:02.1",
+          "exists": false
+        }
+      ],
+      "video_credits_try1_planned": 5,
+      "still_credits_try1_provisional_if_0cr": 0,
+      "still_credits_confirmed": true,
+      "video_credits_try1_standard_lite_ref": 5,
+      "video_price_status": "CONFIRMED_LIVE_2026-12-22_5CR_FLAT_LITE (CHIEF_ROW_CHANGES_v02.json)",
+      "still_price_status": "CONFIRMED_LIVE_2026-12-22_0CR_NANO_BANANA_2_1"
+    },
+    {
+      "id": "P3:02.3",
+      "scope": "part-03",
+      "aspect": "16:9",
+      "source_kind": "flow_veo_3_1_lite",
+      "model_label": "Veo 3.1 - Lite",
+      "clip_seconds": 6,
+      "start_still_needed": true,
+      "start_still_id": "STILL_P3_02_3_16x9",
+      "start_still_model": "Flow Image Nano Banana 2.1",
+      "approved_reusable_asset": null,
+      "reusable_asset_reason": "No approved HOS 137 video/still plates exist yet; distinct candidate generation budgeted per J6232 scope",
+      "references": [
+        {
+          "path": "00_Brand/Channel-Setup/style/long/001_how_did_we_discover_germs.jpg",
+          "role": "house_style_reference_16x9",
+          "exists": true,
+          "sha256": "4dab1c5420aea0b73db7b4c4c1ba4d363498ec0920b3182b02f6ea3db8734ddc"
+        },
+        {
+          "path": "04_Generated-Clips/01_Raw/P3_02.2_keep_frame.jpg (pending predecessor KEEP)",
+          "role": "continuity_set_reference",
+          "predecessor_row": "P3:02.2",
+          "exists": false
+        }
+      ],
+      "video_credits_try1_planned": 5,
+      "still_credits_try1_provisional_if_0cr": 0,
+      "still_credits_confirmed": true,
+      "video_credits_try1_standard_lite_ref": 5,
+      "video_price_status": "CONFIRMED_LIVE_2026-12-22_5CR_FLAT_LITE (CHIEF_ROW_CHANGES_v02.json)",
+      "still_price_status": "CONFIRMED_LIVE_2026-12-22_0CR_NANO_BANANA_2_1"
+    },
+    {
+      "id": "P3:03.1",
+      "scope": "part-03",
+      "aspect": "16:9",
+      "source_kind": "flow_veo_3_1_lite",
+      "model_label": "Veo 3.1 - Lite",
+      "clip_seconds": 6,
+      "start_still_needed": true,
+      "start_still_id": "STILL_P3_03_1_16x9",
+      "start_still_model": "Flow Image Nano Banana 2.1",
+      "approved_reusable_asset": null,
+      "reusable_asset_reason": "No approved HOS 137 video/still plates exist yet; distinct candidate generation budgeted per J6232 scope",
+      "references": [
+        {
+          "path": "00_Brand/Channel-Setup/style/long/001_how_did_we_discover_germs.jpg",
+          "role": "house_style_reference_16x9",
+          "exists": true,
+          "sha256": "4dab1c5420aea0b73db7b4c4c1ba4d363498ec0920b3182b02f6ea3db8734ddc"
+        },
+        {
+          "path": "04_Generated-Clips/01_Raw/P3_02.3_keep_frame.jpg (pending predecessor KEEP)",
+          "role": "continuity_set_reference",
+          "predecessor_row": "P3:02.3",
+          "exists": false
+        }
+      ],
+      "video_credits_try1_planned": 5,
+      "still_credits_try1_provisional_if_0cr": 0,
+      "still_credits_confirmed": true,
+      "video_credits_try1_standard_lite_ref": 5,
+      "video_price_status": "CONFIRMED_LIVE_2026-12-22_5CR_FLAT_LITE (CHIEF_ROW_CHANGES_v02.json)",
+      "still_price_status": "CONFIRMED_LIVE_2026-12-22_0CR_NANO_BANANA_2_1"
+    },
+    {
+      "id": "P3:03.2",
+      "scope": "part-03",
+      "aspect": "16:9",
+      "source_kind": "flow_veo_3_1_lite",
+      "model_label": "Veo 3.1 - Lite",
+      "clip_seconds": 6,
+      "start_still_needed": true,
+      "start_still_id": "STILL_P3_03_2_16x9",
+      "start_still_model": "Flow Image Nano Banana 2.1",
+      "approved_reusable_asset": null,
+      "reusable_asset_reason": "No approved HOS 137 video/still plates exist yet; distinct candidate generation budgeted per J6232 scope",
+      "references": [
+        {
+          "path": "00_Brand/Channel-Setup/style/long/001_how_did_we_discover_germs.jpg",
+          "role": "house_style_reference_16x9",
+          "exists": true,
+          "sha256": "4dab1c5420aea0b73db7b4c4c1ba4d363498ec0920b3182b02f6ea3db8734ddc"
+        },
+        {
+          "path": "04_Generated-Clips/01_Raw/P3_03.1_keep_frame.jpg (pending predecessor KEEP)",
+          "role": "continuity_set_reference",
+          "predecessor_row": "P3:03.1",
+          "exists": false
+        }
+      ],
+      "video_credits_try1_planned": 5,
+      "still_credits_try1_provisional_if_0cr": 0,
+      "still_credits_confirmed": true,
+      "video_credits_try1_standard_lite_ref": 5,
+      "video_price_status": "CONFIRMED_LIVE_2026-12-22_5CR_FLAT_LITE (CHIEF_ROW_CHANGES_v02.json)",
+      "still_price_status": "CONFIRMED_LIVE_2026-12-22_0CR_NANO_BANANA_2_1"
+    },
+    {
+      "id": "P3:03a",
+      "scope": "part-03",
+      "aspect": "16:9",
+      "source_kind": "flow_veo_3_1_lite",
+      "model_label": "Veo 3.1 - Lite",
+      "clip_seconds": 8,
+      "start_still_needed": true,
+      "start_still_id": "STILL_P3_03a_16x9",
+      "start_still_model": "Flow Image Nano Banana 2.1",
+      "approved_reusable_asset": null,
+      "reusable_asset_reason": "No approved HOS 137 video/still plates exist yet; distinct candidate generation budgeted per J6232 scope",
+      "references": [
+        {
+          "path": "00_Brand/Channel-Setup/style/long/001_how_did_we_discover_germs.jpg",
+          "role": "house_style_reference_16x9",
+          "exists": true,
+          "sha256": "4dab1c5420aea0b73db7b4c4c1ba4d363498ec0920b3182b02f6ea3db8734ddc"
+        },
+        {
+          "path": "04_Generated-Clips/01_Raw/P3_03.2_keep_frame.jpg (pending predecessor KEEP)",
+          "role": "continuity_set_reference",
+          "predecessor_row": "P3:03.2",
+          "exists": false
+        }
+      ],
+      "video_credits_try1_planned": 5,
+      "still_credits_try1_provisional_if_0cr": 0,
+      "still_credits_confirmed": true,
+      "video_credits_try1_standard_lite_ref": 5,
+      "video_price_status": "CONFIRMED_LIVE_2026-12-22_5CR_FLAT_LITE (CHIEF_ROW_CHANGES_v02.json)",
+      "still_price_status": "CONFIRMED_LIVE_2026-12-22_0CR_NANO_BANANA_2_1"
+    },
+    {
+      "id": "P3:03b.1",
+      "scope": "part-03",
+      "aspect": "16:9",
+      "source_kind": "flow_veo_3_1_lite",
+      "model_label": "Veo 3.1 - Lite",
+      "clip_seconds": 8,
+      "start_still_needed": true,
+      "start_still_id": "STILL_P3_03b_1_16x9",
+      "start_still_model": "Flow Image Nano Banana 2.1",
+      "approved_reusable_asset": null,
+      "reusable_asset_reason": "No approved HOS 137 video/still plates exist yet; distinct candidate generation budgeted per J6232 scope",
+      "references": [
+        {
+          "path": "00_Brand/Channel-Setup/style/long/001_how_did_we_discover_germs.jpg",
+          "role": "house_style_reference_16x9",
+          "exists": true,
+          "sha256": "4dab1c5420aea0b73db7b4c4c1ba4d363498ec0920b3182b02f6ea3db8734ddc"
+        },
+        {
+          "path": "04_Generated-Clips/01_Raw/P3_03a_keep_frame.jpg (pending predecessor KEEP)",
+          "role": "continuity_set_reference",
+          "predecessor_row": "P3:03a",
+          "exists": false
+        }
+      ],
+      "video_credits_try1_planned": 5,
+      "still_credits_try1_provisional_if_0cr": 0,
+      "still_credits_confirmed": true,
+      "video_credits_try1_standard_lite_ref": 5,
+      "video_price_status": "CONFIRMED_LIVE_2026-12-22_5CR_FLAT_LITE (CHIEF_ROW_CHANGES_v02.json)",
+      "still_price_status": "CONFIRMED_LIVE_2026-12-22_0CR_NANO_BANANA_2_1"
+    },
+    {
+      "id": "P3:03b.2",
+      "scope": "part-03",
+      "aspect": "16:9",
+      "source_kind": "flow_veo_3_1_lite",
+      "model_label": "Veo 3.1 - Lite",
+      "clip_seconds": 8,
+      "start_still_needed": true,
+      "start_still_id": "STILL_P3_03b_2_16x9",
+      "start_still_model": "Flow Image Nano Banana 2.1",
+      "approved_reusable_asset": null,
+      "reusable_asset_reason": "No approved HOS 137 video/still plates exist yet; distinct candidate generation budgeted per J6232 scope",
+      "references": [
+        {
+          "path": "00_Brand/Channel-Setup/style/long/001_how_did_we_discover_germs.jpg",
+          "role": "house_style_reference_16x9",
+          "exists": true,
+          "sha256": "4dab1c5420aea0b73db7b4c4c1ba4d363498ec0920b3182b02f6ea3db8734ddc"
+        },
+        {
+          "path": "04_Generated-Clips/01_Raw/P3_03b.1_keep_frame.jpg (pending predecessor KEEP)",
+          "role": "continuity_set_reference",
+          "predecessor_row": "P3:03b.1",
+          "exists": false
+        }
+      ],
+      "video_credits_try1_planned": 5,
+      "still_credits_try1_provisional_if_0cr": 0,
+      "still_credits_confirmed": true,
+      "video_credits_try1_standard_lite_ref": 5,
+      "video_price_status": "CONFIRMED_LIVE_2026-12-22_5CR_FLAT_LITE (CHIEF_ROW_CHANGES_v02.json)",
+      "still_price_status": "CONFIRMED_LIVE_2026-12-22_0CR_NANO_BANANA_2_1"
+    },
+    {
+      "id": "P3:03c",
+      "scope": "part-03",
+      "aspect": "16:9",
+      "source_kind": "flow_veo_3_1_lite",
+      "model_label": "Veo 3.1 - Lite",
+      "clip_seconds": 8,
+      "start_still_needed": true,
+      "start_still_id": "STILL_P3_03c_16x9",
+      "start_still_model": "Flow Image Nano Banana 2.1",
+      "approved_reusable_asset": null,
+      "reusable_asset_reason": "No approved HOS 137 video/still plates exist yet; distinct candidate generation budgeted per J6232 scope",
+      "references": [
+        {
+          "path": "00_Brand/Channel-Setup/style/long/001_how_did_we_discover_germs.jpg",
+          "role": "house_style_reference_16x9",
+          "exists": true,
+          "sha256": "4dab1c5420aea0b73db7b4c4c1ba4d363498ec0920b3182b02f6ea3db8734ddc"
+        },
+        {
+          "path": "04_Generated-Clips/01_Raw/P3_03b.2_keep_frame.jpg (pending predecessor KEEP)",
+          "role": "continuity_set_reference",
+          "predecessor_row": "P3:03b.2",
+          "exists": false
+        }
+      ],
+      "video_credits_try1_planned": 5,
+      "still_credits_try1_provisional_if_0cr": 0,
+      "still_credits_confirmed": true,
+      "video_credits_try1_standard_lite_ref": 5,
+      "video_price_status": "CONFIRMED_LIVE_2026-12-22_5CR_FLAT_LITE (CHIEF_ROW_CHANGES_v02.json)",
+      "still_price_status": "CONFIRMED_LIVE_2026-12-22_0CR_NANO_BANANA_2_1"
+    },
+    {
+      "id": "P3:03d.1",
+      "scope": "part-03",
+      "aspect": "16:9",
+      "source_kind": "flow_veo_3_1_lite",
+      "model_label": "Veo 3.1 - Lite",
+      "clip_seconds": 8,
+      "start_still_needed": true,
+      "start_still_id": "STILL_P3_03d_1_16x9",
+      "start_still_model": "Flow Image Nano Banana 2.1",
+      "approved_reusable_asset": null,
+      "reusable_asset_reason": "No approved HOS 137 video/still plates exist yet; distinct candidate generation budgeted per J6232 scope",
+      "references": [
+        {
+          "path": "00_Brand/Channel-Setup/style/long/001_how_did_we_discover_germs.jpg",
+          "role": "house_style_reference_16x9",
+          "exists": true,
+          "sha256": "4dab1c5420aea0b73db7b4c4c1ba4d363498ec0920b3182b02f6ea3db8734ddc"
+        },
+        {
+          "path": "04_Generated-Clips/01_Raw/P3_03c_keep_frame.jpg (pending predecessor KEEP)",
+          "role": "continuity_set_reference",
+          "predecessor_row": "P3:03c",
+          "exists": false
+        }
+      ],
+      "video_credits_try1_planned": 5,
+      "still_credits_try1_provisional_if_0cr": 0,
+      "still_credits_confirmed": true,
+      "video_credits_try1_standard_lite_ref": 5,
+      "video_price_status": "CONFIRMED_LIVE_2026-12-22_5CR_FLAT_LITE (CHIEF_ROW_CHANGES_v02.json)",
+      "still_price_status": "CONFIRMED_LIVE_2026-12-22_0CR_NANO_BANANA_2_1"
+    },
+    {
+      "id": "P3:03d.2",
+      "scope": "part-03",
+      "aspect": "16:9",
+      "source_kind": "flow_veo_3_1_lite",
+      "model_label": "Veo 3.1 - Lite",
+      "clip_seconds": 8,
+      "start_still_needed": true,
+      "start_still_id": "STILL_P3_03d_2_16x9",
+      "start_still_model": "Flow Image Nano Banana 2.1",
+      "approved_reusable_asset": null,
+      "reusable_asset_reason": "No approved HOS 137 video/still plates exist yet; distinct candidate generation budgeted per J6232 scope",
+      "references": [
+        {
+          "path": "00_Brand/Channel-Setup/style/long/001_how_did_we_discover_germs.jpg",
+          "role": "house_style_reference_16x9",
+          "exists": true,
+          "sha256": "4dab1c5420aea0b73db7b4c4c1ba4d363498ec0920b3182b02f6ea3db8734ddc"
+        },
+        {
+          "path": "04_Generated-Clips/01_Raw/P3_03d.1_keep_frame.jpg (pending predecessor KEEP)",
+          "role": "continuity_set_reference",
+          "predecessor_row": "P3:03d.1",
+          "exists": false
+        }
+      ],
+      "video_credits_try1_planned": 5,
+      "still_credits_try1_provisional_if_0cr": 0,
+      "still_credits_confirmed": true,
+      "video_credits_try1_standard_lite_ref": 5,
+      "video_price_status": "CONFIRMED_LIVE_2026-12-22_5CR_FLAT_LITE (CHIEF_ROW_CHANGES_v02.json)",
+      "still_price_status": "CONFIRMED_LIVE_2026-12-22_0CR_NANO_BANANA_2_1"
+    },
+    {
+      "id": "P3:03e.1",
+      "scope": "part-03",
+      "aspect": "16:9",
+      "source_kind": "flow_veo_3_1_lite",
+      "model_label": "Veo 3.1 - Lite",
+      "clip_seconds": 8,
+      "start_still_needed": true,
+      "start_still_id": "STILL_P3_03e_1_16x9",
+      "start_still_model": "Flow Image Nano Banana 2.1",
+      "approved_reusable_asset": null,
+      "reusable_asset_reason": "No approved HOS 137 video/still plates exist yet; distinct candidate generation budgeted per J6232 scope",
+      "references": [
+        {
+          "path": "00_Brand/Channel-Setup/style/long/001_how_did_we_discover_germs.jpg",
+          "role": "house_style_reference_16x9",
+          "exists": true,
+          "sha256": "4dab1c5420aea0b73db7b4c4c1ba4d363498ec0920b3182b02f6ea3db8734ddc"
+        }
+      ],
+      "video_credits_try1_planned": 5,
+      "still_credits_try1_provisional_if_0cr": 0,
+      "still_credits_confirmed": true,
+      "video_credits_try1_standard_lite_ref": 5,
+      "video_price_status": "CONFIRMED_LIVE_2026-12-22_5CR_FLAT_LITE (CHIEF_ROW_CHANGES_v02.json)",
+      "still_price_status": "CONFIRMED_LIVE_2026-12-22_0CR_NANO_BANANA_2_1"
+    },
+    {
+      "id": "P3:03e.2",
+      "scope": "part-03",
+      "aspect": "16:9",
+      "source_kind": "flow_veo_3_1_lite",
+      "model_label": "Veo 3.1 - Lite",
+      "clip_seconds": 8,
+      "start_still_needed": true,
+      "start_still_id": "STILL_P3_03e_2_16x9",
+      "start_still_model": "Flow Image Nano Banana 2.1",
+      "approved_reusable_asset": null,
+      "reusable_asset_reason": "No approved HOS 137 video/still plates exist yet; distinct candidate generation budgeted per J6232 scope",
+      "references": [
+        {
+          "path": "00_Brand/Channel-Setup/style/long/001_how_did_we_discover_germs.jpg",
+          "role": "house_style_reference_16x9",
+          "exists": true,
+          "sha256": "4dab1c5420aea0b73db7b4c4c1ba4d363498ec0920b3182b02f6ea3db8734ddc"
+        },
+        {
+          "path": "04_Generated-Clips/01_Raw/P3_03e.1_keep_frame.jpg (pending predecessor KEEP)",
+          "role": "continuity_set_reference",
+          "predecessor_row": "P3:03e.1",
+          "exists": false
+        }
+      ],
+      "video_credits_try1_planned": 5,
+      "still_credits_try1_provisional_if_0cr": 0,
+      "still_credits_confirmed": true,
+      "video_credits_try1_standard_lite_ref": 5,
+      "video_price_status": "CONFIRMED_LIVE_2026-12-22_5CR_FLAT_LITE (CHIEF_ROW_CHANGES_v02.json)",
+      "still_price_status": "CONFIRMED_LIVE_2026-12-22_0CR_NANO_BANANA_2_1"
+    },
+    {
+      "id": "P3:04",
+      "scope": "part-03",
+      "aspect": "16:9",
+      "source_kind": "flow_veo_3_1_lite",
+      "model_label": "Veo 3.1 - Lite",
+      "clip_seconds": 8,
+      "start_still_needed": true,
+      "start_still_id": "STILL_P3_04_16x9",
+      "start_still_model": "Flow Image Nano Banana 2.1",
+      "approved_reusable_asset": null,
+      "reusable_asset_reason": "No approved HOS 137 video/still plates exist yet; distinct candidate generation budgeted per J6232 scope",
+      "references": [
+        {
+          "path": "00_Brand/Channel-Setup/style/long/001_how_did_we_discover_germs.jpg",
+          "role": "house_style_reference_16x9",
+          "exists": true,
+          "sha256": "4dab1c5420aea0b73db7b4c4c1ba4d363498ec0920b3182b02f6ea3db8734ddc"
+        }
+      ],
+      "video_credits_try1_planned": 5,
+      "still_credits_try1_provisional_if_0cr": 0,
+      "still_credits_confirmed": true,
+      "video_credits_try1_standard_lite_ref": 5,
+      "video_price_status": "CONFIRMED_LIVE_2026-12-22_5CR_FLAT_LITE (CHIEF_ROW_CHANGES_v02.json)",
+      "still_price_status": "CONFIRMED_LIVE_2026-12-22_0CR_NANO_BANANA_2_1"
+    },
+    {
+      "id": "P3:04a",
+      "scope": "part-03",
+      "aspect": "16:9",
+      "source_kind": "flow_veo_3_1_lite",
+      "model_label": "Veo 3.1 - Lite",
+      "clip_seconds": 8,
+      "start_still_needed": true,
+      "start_still_id": "STILL_P3_04a_16x9",
+      "start_still_model": "Flow Image Nano Banana 2.1",
+      "approved_reusable_asset": null,
+      "reusable_asset_reason": "No approved HOS 137 video/still plates exist yet; distinct candidate generation budgeted per J6232 scope",
+      "references": [
+        {
+          "path": "00_Brand/Channel-Setup/style/long/001_how_did_we_discover_germs.jpg",
+          "role": "house_style_reference_16x9",
+          "exists": true,
+          "sha256": "4dab1c5420aea0b73db7b4c4c1ba4d363498ec0920b3182b02f6ea3db8734ddc"
+        }
+      ],
+      "video_credits_try1_planned": 5,
+      "still_credits_try1_provisional_if_0cr": 0,
+      "still_credits_confirmed": true,
+      "video_credits_try1_standard_lite_ref": 5,
+      "video_price_status": "CONFIRMED_LIVE_2026-12-22_5CR_FLAT_LITE (CHIEF_ROW_CHANGES_v02.json)",
+      "still_price_status": "CONFIRMED_LIVE_2026-12-22_0CR_NANO_BANANA_2_1"
+    },
+    {
+      "id": "P3:04b.1",
+      "scope": "part-03",
+      "aspect": "16:9",
+      "source_kind": "flow_veo_3_1_lite",
+      "model_label": "Veo 3.1 - Lite",
+      "clip_seconds": 8,
+      "start_still_needed": true,
+      "start_still_id": "STILL_P3_04b_1_16x9",
+      "start_still_model": "Flow Image Nano Banana 2.1",
+      "approved_reusable_asset": null,
+      "reusable_asset_reason": "No approved HOS 137 video/still plates exist yet; distinct candidate generation budgeted per J6232 scope",
+      "references": [
+        {
+          "path": "00_Brand/Channel-Setup/style/long/001_how_did_we_discover_germs.jpg",
+          "role": "house_style_reference_16x9",
+          "exists": true,
+          "sha256": "4dab1c5420aea0b73db7b4c4c1ba4d363498ec0920b3182b02f6ea3db8734ddc"
+        }
+      ],
+      "video_credits_try1_planned": 5,
+      "still_credits_try1_provisional_if_0cr": 0,
+      "still_credits_confirmed": true,
+      "video_credits_try1_standard_lite_ref": 5,
+      "video_price_status": "CONFIRMED_LIVE_2026-12-22_5CR_FLAT_LITE (CHIEF_ROW_CHANGES_v02.json)",
+      "still_price_status": "CONFIRMED_LIVE_2026-12-22_0CR_NANO_BANANA_2_1"
+    },
+    {
+      "id": "P3:04b.2",
+      "scope": "part-03",
+      "aspect": "16:9",
+      "source_kind": "flow_veo_3_1_lite",
+      "model_label": "Veo 3.1 - Lite",
+      "clip_seconds": 8,
+      "start_still_needed": true,
+      "start_still_id": "STILL_P3_04b_2_16x9",
+      "start_still_model": "Flow Image Nano Banana 2.1",
+      "approved_reusable_asset": null,
+      "reusable_asset_reason": "No approved HOS 137 video/still plates exist yet; distinct candidate generation budgeted per J6232 scope",
+      "references": [
+        {
+          "path": "00_Brand/Channel-Setup/style/long/001_how_did_we_discover_germs.jpg",
+          "role": "house_style_reference_16x9",
+          "exists": true,
+          "sha256": "4dab1c5420aea0b73db7b4c4c1ba4d363498ec0920b3182b02f6ea3db8734ddc"
+        }
+      ],
+      "video_credits_try1_planned": 5,
+      "still_credits_try1_provisional_if_0cr": 0,
+      "still_credits_confirmed": true,
+      "video_credits_try1_standard_lite_ref": 5,
+      "video_price_status": "CONFIRMED_LIVE_2026-12-22_5CR_FLAT_LITE (CHIEF_ROW_CHANGES_v02.json)",
+      "still_price_status": "CONFIRMED_LIVE_2026-12-22_0CR_NANO_BANANA_2_1"
+    },
+    {
+      "id": "P3:04b.3",
+      "scope": "part-03",
+      "aspect": "16:9",
+      "source_kind": "flow_veo_3_1_lite",
+      "model_label": "Veo 3.1 - Lite",
+      "clip_seconds": 8,
+      "start_still_needed": true,
+      "start_still_id": "STILL_P3_04b_3_16x9",
+      "start_still_model": "Flow Image Nano Banana 2.1",
+      "approved_reusable_asset": null,
+      "reusable_asset_reason": "No approved HOS 137 video/still plates exist yet; distinct candidate generation budgeted per J6232 scope",
+      "references": [
+        {
+          "path": "00_Brand/Channel-Setup/style/long/001_how_did_we_discover_germs.jpg",
+          "role": "house_style_reference_16x9",
+          "exists": true,
+          "sha256": "4dab1c5420aea0b73db7b4c4c1ba4d363498ec0920b3182b02f6ea3db8734ddc"
+        }
+      ],
+      "video_credits_try1_planned": 5,
+      "still_credits_try1_provisional_if_0cr": 0,
+      "still_credits_confirmed": true,
+      "video_credits_try1_standard_lite_ref": 5,
+      "video_price_status": "CONFIRMED_LIVE_2026-12-22_5CR_FLAT_LITE (CHIEF_ROW_CHANGES_v02.json)",
+      "still_price_status": "CONFIRMED_LIVE_2026-12-22_0CR_NANO_BANANA_2_1"
+    },
+    {
+      "id": "P3:04c.1",
+      "scope": "part-03",
+      "aspect": "16:9",
+      "source_kind": "flow_veo_3_1_lite",
+      "model_label": "Veo 3.1 - Lite",
+      "clip_seconds": 8,
+      "start_still_needed": true,
+      "start_still_id": "STILL_P3_04c_1_16x9",
+      "start_still_model": "Flow Image Nano Banana 2.1",
+      "approved_reusable_asset": null,
+      "reusable_asset_reason": "No approved HOS 137 video/still plates exist yet; distinct candidate generation budgeted per J6232 scope",
+      "references": [
+        {
+          "path": "00_Brand/Channel-Setup/style/long/001_how_did_we_discover_germs.jpg",
+          "role": "house_style_reference_16x9",
+          "exists": true,
+          "sha256": "4dab1c5420aea0b73db7b4c4c1ba4d363498ec0920b3182b02f6ea3db8734ddc"
+        }
+      ],
+      "video_credits_try1_planned": 5,
+      "still_credits_try1_provisional_if_0cr": 0,
+      "still_credits_confirmed": true,
+      "video_credits_try1_standard_lite_ref": 5,
+      "video_price_status": "CONFIRMED_LIVE_2026-12-22_5CR_FLAT_LITE (CHIEF_ROW_CHANGES_v02.json)",
+      "still_price_status": "CONFIRMED_LIVE_2026-12-22_0CR_NANO_BANANA_2_1"
+    },
+    {
+      "id": "P3:04c.2",
+      "scope": "part-03",
+      "aspect": "16:9",
+      "source_kind": "flow_veo_3_1_lite",
+      "model_label": "Veo 3.1 - Lite",
+      "clip_seconds": 8,
+      "start_still_needed": true,
+      "start_still_id": "STILL_P3_04c_2_16x9",
+      "start_still_model": "Flow Image Nano Banana 2.1",
+      "approved_reusable_asset": null,
+      "reusable_asset_reason": "No approved HOS 137 video/still plates exist yet; distinct candidate generation budgeted per J6232 scope",
+      "references": [
+        {
+          "path": "00_Brand/Channel-Setup/style/long/001_how_did_we_discover_germs.jpg",
+          "role": "house_style_reference_16x9",
+          "exists": true,
+          "sha256": "4dab1c5420aea0b73db7b4c4c1ba4d363498ec0920b3182b02f6ea3db8734ddc"
+        },
+        {
+          "path": "04_Generated-Clips/01_Raw/P3_04c.1_keep_frame.jpg (pending predecessor KEEP)",
+          "role": "continuity_set_reference",
+          "predecessor_row": "P3:04c.1",
+          "exists": false
+        }
+      ],
+      "video_credits_try1_planned": 5,
+      "still_credits_try1_provisional_if_0cr": 0,
+      "still_credits_confirmed": true,
+      "video_credits_try1_standard_lite_ref": 5,
+      "video_price_status": "CONFIRMED_LIVE_2026-12-22_5CR_FLAT_LITE (CHIEF_ROW_CHANGES_v02.json)",
+      "still_price_status": "CONFIRMED_LIVE_2026-12-22_0CR_NANO_BANANA_2_1"
+    },
+    {
+      "id": "P3:04c.3",
+      "scope": "part-03",
+      "aspect": "16:9",
+      "source_kind": "flow_veo_3_1_lite",
+      "model_label": "Veo 3.1 - Lite",
+      "clip_seconds": 8,
+      "start_still_needed": true,
+      "start_still_id": "STILL_P3_04c_3_16x9",
+      "start_still_model": "Flow Image Nano Banana 2.1",
+      "approved_reusable_asset": null,
+      "reusable_asset_reason": "No approved HOS 137 video/still plates exist yet; distinct candidate generation budgeted per J6232 scope",
+      "references": [
+        {
+          "path": "00_Brand/Channel-Setup/style/long/001_how_did_we_discover_germs.jpg",
+          "role": "house_style_reference_16x9",
+          "exists": true,
+          "sha256": "4dab1c5420aea0b73db7b4c4c1ba4d363498ec0920b3182b02f6ea3db8734ddc"
+        },
+        {
+          "path": "04_Generated-Clips/01_Raw/P3_04c.2_keep_frame.jpg (pending predecessor KEEP)",
+          "role": "continuity_set_reference",
+          "predecessor_row": "P3:04c.2",
+          "exists": false
+        }
+      ],
+      "video_credits_try1_planned": 5,
+      "still_credits_try1_provisional_if_0cr": 0,
+      "still_credits_confirmed": true,
+      "video_credits_try1_standard_lite_ref": 5,
+      "video_price_status": "CONFIRMED_LIVE_2026-12-22_5CR_FLAT_LITE (CHIEF_ROW_CHANGES_v02.json)",
+      "still_price_status": "CONFIRMED_LIVE_2026-12-22_0CR_NANO_BANANA_2_1"
+    },
+    {
+      "id": "P4:01",
+      "scope": "part-04",
+      "aspect": "16:9",
+      "source_kind": "chapter_or_end_card",
+      "model_label": "Edit / Code (no Flow generation)",
+      "clip_seconds": 0,
+      "start_still_needed": false,
+      "start_still_id": null,
+      "approved_reusable_asset": null,
+      "references": [],
+      "video_credits_try1_planned": 0,
+      "still_credits_try1_provisional_if_0cr": 0,
+      "still_credits_confirmed": true,
+      "video_credits_try1_standard_lite_ref": 0,
+      "price_status": "VERIFIED_0CR_EDIT_LOCAL"
+    },
+    {
+      "id": "P4:02.1",
+      "scope": "part-04",
+      "aspect": "16:9",
+      "source_kind": "flow_veo_3_1_lite",
+      "model_label": "Veo 3.1 - Lite",
+      "clip_seconds": 8,
+      "start_still_needed": true,
+      "start_still_id": "STILL_P4_02_1_16x9",
+      "start_still_model": "Flow Image Nano Banana 2.1",
+      "approved_reusable_asset": null,
+      "reusable_asset_reason": "No approved HOS 137 video/still plates exist yet; distinct candidate generation budgeted per J6232 scope",
+      "references": [
+        {
+          "path": "00_Brand/Channel-Setup/style/long/001_how_did_we_discover_germs.jpg",
+          "role": "house_style_reference_16x9",
+          "exists": true,
+          "sha256": "4dab1c5420aea0b73db7b4c4c1ba4d363498ec0920b3182b02f6ea3db8734ddc"
+        }
+      ],
+      "video_credits_try1_planned": 5,
+      "still_credits_try1_provisional_if_0cr": 0,
+      "still_credits_confirmed": true,
+      "video_credits_try1_standard_lite_ref": 5,
+      "video_price_status": "CONFIRMED_LIVE_2026-12-22_5CR_FLAT_LITE (CHIEF_ROW_CHANGES_v02.json)",
+      "still_price_status": "CONFIRMED_LIVE_2026-12-22_0CR_NANO_BANANA_2_1"
+    },
+    {
+      "id": "P4:02.2",
+      "scope": "part-04",
+      "aspect": "16:9",
+      "source_kind": "flow_veo_3_1_lite",
+      "model_label": "Veo 3.1 - Lite",
+      "clip_seconds": 8,
+      "start_still_needed": true,
+      "start_still_id": "STILL_P4_02_2_16x9",
+      "start_still_model": "Flow Image Nano Banana 2.1",
+      "approved_reusable_asset": null,
+      "reusable_asset_reason": "No approved HOS 137 video/still plates exist yet; distinct candidate generation budgeted per J6232 scope",
+      "references": [
+        {
+          "path": "00_Brand/Channel-Setup/style/long/001_how_did_we_discover_germs.jpg",
+          "role": "house_style_reference_16x9",
+          "exists": true,
+          "sha256": "4dab1c5420aea0b73db7b4c4c1ba4d363498ec0920b3182b02f6ea3db8734ddc"
+        },
+        {
+          "path": "04_Generated-Clips/01_Raw/P4_02.1_keep_frame.jpg (pending predecessor KEEP)",
+          "role": "continuity_set_reference",
+          "predecessor_row": "P4:02.1",
+          "exists": false
+        }
+      ],
+      "video_credits_try1_planned": 5,
+      "still_credits_try1_provisional_if_0cr": 0,
+      "still_credits_confirmed": true,
+      "video_credits_try1_standard_lite_ref": 5,
+      "video_price_status": "CONFIRMED_LIVE_2026-12-22_5CR_FLAT_LITE (CHIEF_ROW_CHANGES_v02.json)",
+      "still_price_status": "CONFIRMED_LIVE_2026-12-22_0CR_NANO_BANANA_2_1"
+    },
+    {
+      "id": "P4:02a.1",
+      "scope": "part-04",
+      "aspect": "16:9",
+      "source_kind": "flow_veo_3_1_lite",
+      "model_label": "Veo 3.1 - Lite",
+      "clip_seconds": 8,
+      "start_still_needed": true,
+      "start_still_id": "STILL_P4_02a_1_16x9",
+      "start_still_model": "Flow Image Nano Banana 2.1",
+      "approved_reusable_asset": null,
+      "reusable_asset_reason": "No approved HOS 137 video/still plates exist yet; distinct candidate generation budgeted per J6232 scope",
+      "references": [
+        {
+          "path": "00_Brand/Channel-Setup/style/long/001_how_did_we_discover_germs.jpg",
+          "role": "house_style_reference_16x9",
+          "exists": true,
+          "sha256": "4dab1c5420aea0b73db7b4c4c1ba4d363498ec0920b3182b02f6ea3db8734ddc"
+        },
+        {
+          "path": "04_Generated-Clips/01_Raw/P4_02.2_keep_frame.jpg (pending predecessor KEEP)",
+          "role": "continuity_set_reference",
+          "predecessor_row": "P4:02.2",
+          "exists": false
+        }
+      ],
+      "video_credits_try1_planned": 5,
+      "still_credits_try1_provisional_if_0cr": 0,
+      "still_credits_confirmed": true,
+      "video_credits_try1_standard_lite_ref": 5,
+      "video_price_status": "CONFIRMED_LIVE_2026-12-22_5CR_FLAT_LITE (CHIEF_ROW_CHANGES_v02.json)",
+      "still_price_status": "CONFIRMED_LIVE_2026-12-22_0CR_NANO_BANANA_2_1"
+    },
+    {
+      "id": "P4:02a.2",
+      "scope": "part-04",
+      "aspect": "16:9",
+      "source_kind": "flow_veo_3_1_lite",
+      "model_label": "Veo 3.1 - Lite",
+      "clip_seconds": 8,
+      "start_still_needed": true,
+      "start_still_id": "STILL_P4_02a_2_16x9",
+      "start_still_model": "Flow Image Nano Banana 2.1",
+      "approved_reusable_asset": null,
+      "reusable_asset_reason": "No approved HOS 137 video/still plates exist yet; distinct candidate generation budgeted per J6232 scope",
+      "references": [
+        {
+          "path": "00_Brand/Channel-Setup/style/long/001_how_did_we_discover_germs.jpg",
+          "role": "house_style_reference_16x9",
+          "exists": true,
+          "sha256": "4dab1c5420aea0b73db7b4c4c1ba4d363498ec0920b3182b02f6ea3db8734ddc"
+        },
+        {
+          "path": "04_Generated-Clips/01_Raw/P4_02a.1_keep_frame.jpg (pending predecessor KEEP)",
+          "role": "continuity_set_reference",
+          "predecessor_row": "P4:02a.1",
+          "exists": false
+        }
+      ],
+      "video_credits_try1_planned": 5,
+      "still_credits_try1_provisional_if_0cr": 0,
+      "still_credits_confirmed": true,
+      "video_credits_try1_standard_lite_ref": 5,
+      "video_price_status": "CONFIRMED_LIVE_2026-12-22_5CR_FLAT_LITE (CHIEF_ROW_CHANGES_v02.json)",
+      "still_price_status": "CONFIRMED_LIVE_2026-12-22_0CR_NANO_BANANA_2_1"
+    },
+    {
+      "id": "P4:02b",
+      "scope": "part-04",
+      "aspect": "16:9",
+      "source_kind": "flow_veo_3_1_lite",
+      "model_label": "Veo 3.1 - Lite",
+      "clip_seconds": 8,
+      "start_still_needed": true,
+      "start_still_id": "STILL_P4_02b_16x9",
+      "start_still_model": "Flow Image Nano Banana 2.1",
+      "approved_reusable_asset": null,
+      "reusable_asset_reason": "No approved HOS 137 video/still plates exist yet; distinct candidate generation budgeted per J6232 scope",
+      "references": [
+        {
+          "path": "00_Brand/Channel-Setup/style/long/001_how_did_we_discover_germs.jpg",
+          "role": "house_style_reference_16x9",
+          "exists": true,
+          "sha256": "4dab1c5420aea0b73db7b4c4c1ba4d363498ec0920b3182b02f6ea3db8734ddc"
+        },
+        {
+          "path": "04_Generated-Clips/01_Raw/P4_02a.2_keep_frame.jpg (pending predecessor KEEP)",
+          "role": "continuity_set_reference",
+          "predecessor_row": "P4:02a.2",
+          "exists": false
+        }
+      ],
+      "video_credits_try1_planned": 5,
+      "still_credits_try1_provisional_if_0cr": 0,
+      "still_credits_confirmed": true,
+      "video_credits_try1_standard_lite_ref": 5,
+      "video_price_status": "CONFIRMED_LIVE_2026-12-22_5CR_FLAT_LITE (CHIEF_ROW_CHANGES_v02.json)",
+      "still_price_status": "CONFIRMED_LIVE_2026-12-22_0CR_NANO_BANANA_2_1"
+    },
+    {
+      "id": "P4:02c.1",
+      "scope": "part-04",
+      "aspect": "16:9",
+      "source_kind": "flow_veo_3_1_lite",
+      "model_label": "Veo 3.1 - Lite",
+      "clip_seconds": 8,
+      "start_still_needed": true,
+      "start_still_id": "STILL_P4_02c_1_16x9",
+      "start_still_model": "Flow Image Nano Banana 2.1",
+      "approved_reusable_asset": null,
+      "reusable_asset_reason": "No approved HOS 137 video/still plates exist yet; distinct candidate generation budgeted per J6232 scope",
+      "references": [
+        {
+          "path": "00_Brand/Channel-Setup/style/long/001_how_did_we_discover_germs.jpg",
+          "role": "house_style_reference_16x9",
+          "exists": true,
+          "sha256": "4dab1c5420aea0b73db7b4c4c1ba4d363498ec0920b3182b02f6ea3db8734ddc"
+        },
+        {
+          "path": "04_Generated-Clips/01_Raw/P4_02b_keep_frame.jpg (pending predecessor KEEP)",
+          "role": "continuity_set_reference",
+          "predecessor_row": "P4:02b",
+          "exists": false
+        }
+      ],
+      "video_credits_try1_planned": 5,
+      "still_credits_try1_provisional_if_0cr": 0,
+      "still_credits_confirmed": true,
+      "video_credits_try1_standard_lite_ref": 5,
+      "video_price_status": "CONFIRMED_LIVE_2026-12-22_5CR_FLAT_LITE (CHIEF_ROW_CHANGES_v02.json)",
+      "still_price_status": "CONFIRMED_LIVE_2026-12-22_0CR_NANO_BANANA_2_1"
+    },
+    {
+      "id": "P4:02c.2",
+      "scope": "part-04",
+      "aspect": "16:9",
+      "source_kind": "flow_veo_3_1_lite",
+      "model_label": "Veo 3.1 - Lite",
+      "clip_seconds": 8,
+      "start_still_needed": true,
+      "start_still_id": "STILL_P4_02c_2_16x9",
+      "start_still_model": "Flow Image Nano Banana 2.1",
+      "approved_reusable_asset": null,
+      "reusable_asset_reason": "No approved HOS 137 video/still plates exist yet; distinct candidate generation budgeted per J6232 scope",
+      "references": [
+        {
+          "path": "00_Brand/Channel-Setup/style/long/001_how_did_we_discover_germs.jpg",
+          "role": "house_style_reference_16x9",
+          "exists": true,
+          "sha256": "4dab1c5420aea0b73db7b4c4c1ba4d363498ec0920b3182b02f6ea3db8734ddc"
+        },
+        {
+          "path": "04_Generated-Clips/01_Raw/P4_02c.1_keep_frame.jpg (pending predecessor KEEP)",
+          "role": "continuity_set_reference",
+          "predecessor_row": "P4:02c.1",
+          "exists": false
+        }
+      ],
+      "video_credits_try1_planned": 5,
+      "still_credits_try1_provisional_if_0cr": 0,
+      "still_credits_confirmed": true,
+      "video_credits_try1_standard_lite_ref": 5,
+      "video_price_status": "CONFIRMED_LIVE_2026-12-22_5CR_FLAT_LITE (CHIEF_ROW_CHANGES_v02.json)",
+      "still_price_status": "CONFIRMED_LIVE_2026-12-22_0CR_NANO_BANANA_2_1"
+    },
+    {
+      "id": "P4:02c.3",
+      "scope": "part-04",
+      "aspect": "16:9",
+      "source_kind": "flow_veo_3_1_lite",
+      "model_label": "Veo 3.1 - Lite",
+      "clip_seconds": 8,
+      "start_still_needed": true,
+      "start_still_id": "STILL_P4_02c_3_16x9",
+      "start_still_model": "Flow Image Nano Banana 2.1",
+      "approved_reusable_asset": null,
+      "reusable_asset_reason": "No approved HOS 137 video/still plates exist yet; distinct candidate generation budgeted per J6232 scope",
+      "references": [
+        {
+          "path": "00_Brand/Channel-Setup/style/long/001_how_did_we_discover_germs.jpg",
+          "role": "house_style_reference_16x9",
+          "exists": true,
+          "sha256": "4dab1c5420aea0b73db7b4c4c1ba4d363498ec0920b3182b02f6ea3db8734ddc"
+        }
+      ],
+      "video_credits_try1_planned": 5,
+      "still_credits_try1_provisional_if_0cr": 0,
+      "still_credits_confirmed": true,
+      "video_credits_try1_standard_lite_ref": 5,
+      "video_price_status": "CONFIRMED_LIVE_2026-12-22_5CR_FLAT_LITE (CHIEF_ROW_CHANGES_v02.json)",
+      "still_price_status": "CONFIRMED_LIVE_2026-12-22_0CR_NANO_BANANA_2_1"
+    },
+    {
+      "id": "P4:03.1",
+      "scope": "part-04",
+      "aspect": "16:9",
+      "source_kind": "flow_veo_3_1_lite",
+      "model_label": "Veo 3.1 - Lite",
+      "clip_seconds": 8,
+      "start_still_needed": true,
+      "start_still_id": "STILL_P4_03_1_16x9",
+      "start_still_model": "Flow Image Nano Banana 2.1",
+      "approved_reusable_asset": null,
+      "reusable_asset_reason": "No approved HOS 137 video/still plates exist yet; distinct candidate generation budgeted per J6232 scope",
+      "references": [
+        {
+          "path": "00_Brand/Channel-Setup/style/long/001_how_did_we_discover_germs.jpg",
+          "role": "house_style_reference_16x9",
+          "exists": true,
+          "sha256": "4dab1c5420aea0b73db7b4c4c1ba4d363498ec0920b3182b02f6ea3db8734ddc"
+        },
+        {
+          "path": "04_Generated-Clips/01_Raw/P4_02c.3_keep_frame.jpg (pending predecessor KEEP)",
+          "role": "continuity_set_reference",
+          "predecessor_row": "P4:02c.3",
+          "exists": false
+        }
+      ],
+      "video_credits_try1_planned": 5,
+      "still_credits_try1_provisional_if_0cr": 0,
+      "still_credits_confirmed": true,
+      "video_credits_try1_standard_lite_ref": 5,
+      "video_price_status": "CONFIRMED_LIVE_2026-12-22_5CR_FLAT_LITE (CHIEF_ROW_CHANGES_v02.json)",
+      "still_price_status": "CONFIRMED_LIVE_2026-12-22_0CR_NANO_BANANA_2_1"
+    },
+    {
+      "id": "P4:03.2",
+      "scope": "part-04",
+      "aspect": "16:9",
+      "source_kind": "flow_veo_3_1_lite",
+      "model_label": "Veo 3.1 - Lite",
+      "clip_seconds": 8,
+      "start_still_needed": true,
+      "start_still_id": "STILL_P4_03_2_16x9",
+      "start_still_model": "Flow Image Nano Banana 2.1",
+      "approved_reusable_asset": null,
+      "reusable_asset_reason": "No approved HOS 137 video/still plates exist yet; distinct candidate generation budgeted per J6232 scope",
+      "references": [
+        {
+          "path": "00_Brand/Channel-Setup/style/long/001_how_did_we_discover_germs.jpg",
+          "role": "house_style_reference_16x9",
+          "exists": true,
+          "sha256": "4dab1c5420aea0b73db7b4c4c1ba4d363498ec0920b3182b02f6ea3db8734ddc"
+        }
+      ],
+      "video_credits_try1_planned": 5,
+      "still_credits_try1_provisional_if_0cr": 0,
+      "still_credits_confirmed": true,
+      "video_credits_try1_standard_lite_ref": 5,
+      "video_price_status": "CONFIRMED_LIVE_2026-12-22_5CR_FLAT_LITE (CHIEF_ROW_CHANGES_v02.json)",
+      "still_price_status": "CONFIRMED_LIVE_2026-12-22_0CR_NANO_BANANA_2_1"
+    },
+    {
+      "id": "P4:03.3",
+      "scope": "part-04",
+      "aspect": "16:9",
+      "source_kind": "flow_veo_3_1_lite",
+      "model_label": "Veo 3.1 - Lite",
+      "clip_seconds": 8,
+      "start_still_needed": true,
+      "start_still_id": "STILL_P4_03_3_16x9",
+      "start_still_model": "Flow Image Nano Banana 2.1",
+      "approved_reusable_asset": null,
+      "reusable_asset_reason": "No approved HOS 137 video/still plates exist yet; distinct candidate generation budgeted per J6232 scope",
+      "references": [
+        {
+          "path": "00_Brand/Channel-Setup/style/long/001_how_did_we_discover_germs.jpg",
+          "role": "house_style_reference_16x9",
+          "exists": true,
+          "sha256": "4dab1c5420aea0b73db7b4c4c1ba4d363498ec0920b3182b02f6ea3db8734ddc"
+        },
+        {
+          "path": "04_Generated-Clips/01_Raw/P4_03.2_keep_frame.jpg (pending predecessor KEEP)",
+          "role": "continuity_set_reference",
+          "predecessor_row": "P4:03.2",
+          "exists": false
+        }
+      ],
+      "video_credits_try1_planned": 5,
+      "still_credits_try1_provisional_if_0cr": 0,
+      "still_credits_confirmed": true,
+      "video_credits_try1_standard_lite_ref": 5,
+      "video_price_status": "CONFIRMED_LIVE_2026-12-22_5CR_FLAT_LITE (CHIEF_ROW_CHANGES_v02.json)",
+      "still_price_status": "CONFIRMED_LIVE_2026-12-22_0CR_NANO_BANANA_2_1"
+    },
+    {
+      "id": "P4:04.1",
+      "scope": "part-04",
+      "aspect": "16:9",
+      "source_kind": "flow_veo_3_1_lite",
+      "model_label": "Veo 3.1 - Lite",
+      "clip_seconds": 6,
+      "start_still_needed": true,
+      "start_still_id": "STILL_P4_04_1_16x9",
+      "start_still_model": "Flow Image Nano Banana 2.1",
+      "approved_reusable_asset": null,
+      "reusable_asset_reason": "No approved HOS 137 video/still plates exist yet; distinct candidate generation budgeted per J6232 scope",
+      "references": [
+        {
+          "path": "00_Brand/Channel-Setup/style/long/001_how_did_we_discover_germs.jpg",
+          "role": "house_style_reference_16x9",
+          "exists": true,
+          "sha256": "4dab1c5420aea0b73db7b4c4c1ba4d363498ec0920b3182b02f6ea3db8734ddc"
+        }
+      ],
+      "video_credits_try1_planned": 5,
+      "still_credits_try1_provisional_if_0cr": 0,
+      "still_credits_confirmed": true,
+      "video_credits_try1_standard_lite_ref": 5,
+      "video_price_status": "CONFIRMED_LIVE_2026-12-22_5CR_FLAT_LITE (CHIEF_ROW_CHANGES_v02.json)",
+      "still_price_status": "CONFIRMED_LIVE_2026-12-22_0CR_NANO_BANANA_2_1"
+    },
+    {
+      "id": "P4:04.2",
+      "scope": "part-04",
+      "aspect": "16:9",
+      "source_kind": "flow_veo_3_1_lite",
+      "model_label": "Veo 3.1 - Lite",
+      "clip_seconds": 6,
+      "start_still_needed": true,
+      "start_still_id": "STILL_P4_04_2_16x9",
+      "start_still_model": "Flow Image Nano Banana 2.1",
+      "approved_reusable_asset": null,
+      "reusable_asset_reason": "No approved HOS 137 video/still plates exist yet; distinct candidate generation budgeted per J6232 scope",
+      "references": [
+        {
+          "path": "00_Brand/Channel-Setup/style/long/001_how_did_we_discover_germs.jpg",
+          "role": "house_style_reference_16x9",
+          "exists": true,
+          "sha256": "4dab1c5420aea0b73db7b4c4c1ba4d363498ec0920b3182b02f6ea3db8734ddc"
+        },
+        {
+          "path": "04_Generated-Clips/01_Raw/P4_04.1_keep_frame.jpg (pending predecessor KEEP)",
+          "role": "continuity_set_reference",
+          "predecessor_row": "P4:04.1",
+          "exists": false
+        }
+      ],
+      "video_credits_try1_planned": 5,
+      "still_credits_try1_provisional_if_0cr": 0,
+      "still_credits_confirmed": true,
+      "video_credits_try1_standard_lite_ref": 5,
+      "video_price_status": "CONFIRMED_LIVE_2026-12-22_5CR_FLAT_LITE (CHIEF_ROW_CHANGES_v02.json)",
+      "still_price_status": "CONFIRMED_LIVE_2026-12-22_0CR_NANO_BANANA_2_1"
+    },
+    {
+      "id": "P4:04.3",
+      "scope": "part-04",
+      "aspect": "16:9",
+      "source_kind": "flow_veo_3_1_lite",
+      "model_label": "Veo 3.1 - Lite",
+      "clip_seconds": 6,
+      "start_still_needed": true,
+      "start_still_id": "STILL_P4_04_3_16x9",
+      "start_still_model": "Flow Image Nano Banana 2.1",
+      "approved_reusable_asset": null,
+      "reusable_asset_reason": "No approved HOS 137 video/still plates exist yet; distinct candidate generation budgeted per J6232 scope",
+      "references": [
+        {
+          "path": "00_Brand/Channel-Setup/style/long/001_how_did_we_discover_germs.jpg",
+          "role": "house_style_reference_16x9",
+          "exists": true,
+          "sha256": "4dab1c5420aea0b73db7b4c4c1ba4d363498ec0920b3182b02f6ea3db8734ddc"
+        },
+        {
+          "path": "04_Generated-Clips/01_Raw/P4_04.2_keep_frame.jpg (pending predecessor KEEP)",
+          "role": "continuity_set_reference",
+          "predecessor_row": "P4:04.2",
+          "exists": false
+        }
+      ],
+      "video_credits_try1_planned": 5,
+      "still_credits_try1_provisional_if_0cr": 0,
+      "still_credits_confirmed": true,
+      "video_credits_try1_standard_lite_ref": 5,
+      "video_price_status": "CONFIRMED_LIVE_2026-12-22_5CR_FLAT_LITE (CHIEF_ROW_CHANGES_v02.json)",
+      "still_price_status": "CONFIRMED_LIVE_2026-12-22_0CR_NANO_BANANA_2_1"
+    },
+    {
+      "id": "P4:04a",
+      "scope": "part-04",
+      "aspect": "16:9",
+      "source_kind": "flow_veo_3_1_lite",
+      "model_label": "Veo 3.1 - Lite",
+      "clip_seconds": 8,
+      "start_still_needed": true,
+      "start_still_id": "STILL_P4_04a_16x9",
+      "start_still_model": "Flow Image Nano Banana 2.1",
+      "approved_reusable_asset": null,
+      "reusable_asset_reason": "No approved HOS 137 video/still plates exist yet; distinct candidate generation budgeted per J6232 scope",
+      "references": [
+        {
+          "path": "00_Brand/Channel-Setup/style/long/001_how_did_we_discover_germs.jpg",
+          "role": "house_style_reference_16x9",
+          "exists": true,
+          "sha256": "4dab1c5420aea0b73db7b4c4c1ba4d363498ec0920b3182b02f6ea3db8734ddc"
+        },
+        {
+          "path": "04_Generated-Clips/01_Raw/P4_04.3_keep_frame.jpg (pending predecessor KEEP)",
+          "role": "continuity_set_reference",
+          "predecessor_row": "P4:04.3",
+          "exists": false
+        }
+      ],
+      "video_credits_try1_planned": 5,
+      "still_credits_try1_provisional_if_0cr": 0,
+      "still_credits_confirmed": true,
+      "video_credits_try1_standard_lite_ref": 5,
+      "video_price_status": "CONFIRMED_LIVE_2026-12-22_5CR_FLAT_LITE (CHIEF_ROW_CHANGES_v02.json)",
+      "still_price_status": "CONFIRMED_LIVE_2026-12-22_0CR_NANO_BANANA_2_1"
+    },
+    {
+      "id": "P4:04b.1",
+      "scope": "part-04",
+      "aspect": "16:9",
+      "source_kind": "flow_veo_3_1_lite",
+      "model_label": "Veo 3.1 - Lite",
+      "clip_seconds": 8,
+      "start_still_needed": true,
+      "start_still_id": "STILL_P4_04b_1_16x9",
+      "start_still_model": "Flow Image Nano Banana 2.1",
+      "approved_reusable_asset": null,
+      "reusable_asset_reason": "No approved HOS 137 video/still plates exist yet; distinct candidate generation budgeted per J6232 scope",
+      "references": [
+        {
+          "path": "00_Brand/Channel-Setup/style/long/001_how_did_we_discover_germs.jpg",
+          "role": "house_style_reference_16x9",
+          "exists": true,
+          "sha256": "4dab1c5420aea0b73db7b4c4c1ba4d363498ec0920b3182b02f6ea3db8734ddc"
+        },
+        {
+          "path": "04_Generated-Clips/01_Raw/P4_04a_keep_frame.jpg (pending predecessor KEEP)",
+          "role": "continuity_set_reference",
+          "predecessor_row": "P4:04a",
+          "exists": false
+        }
+      ],
+      "video_credits_try1_planned": 5,
+      "still_credits_try1_provisional_if_0cr": 0,
+      "still_credits_confirmed": true,
+      "video_credits_try1_standard_lite_ref": 5,
+      "video_price_status": "CONFIRMED_LIVE_2026-12-22_5CR_FLAT_LITE (CHIEF_ROW_CHANGES_v02.json)",
+      "still_price_status": "CONFIRMED_LIVE_2026-12-22_0CR_NANO_BANANA_2_1"
+    },
+    {
+      "id": "P4:04b.2",
+      "scope": "part-04",
+      "aspect": "16:9",
+      "source_kind": "flow_veo_3_1_lite",
+      "model_label": "Veo 3.1 - Lite",
+      "clip_seconds": 8,
+      "start_still_needed": true,
+      "start_still_id": "STILL_P4_04b_2_16x9",
+      "start_still_model": "Flow Image Nano Banana 2.1",
+      "approved_reusable_asset": null,
+      "reusable_asset_reason": "No approved HOS 137 video/still plates exist yet; distinct candidate generation budgeted per J6232 scope",
+      "references": [
+        {
+          "path": "00_Brand/Channel-Setup/style/long/001_how_did_we_discover_germs.jpg",
+          "role": "house_style_reference_16x9",
+          "exists": true,
+          "sha256": "4dab1c5420aea0b73db7b4c4c1ba4d363498ec0920b3182b02f6ea3db8734ddc"
+        },
+        {
+          "path": "04_Generated-Clips/01_Raw/P4_04b.1_keep_frame.jpg (pending predecessor KEEP)",
+          "role": "continuity_set_reference",
+          "predecessor_row": "P4:04b.1",
+          "exists": false
+        }
+      ],
+      "video_credits_try1_planned": 5,
+      "still_credits_try1_provisional_if_0cr": 0,
+      "still_credits_confirmed": true,
+      "video_credits_try1_standard_lite_ref": 5,
+      "video_price_status": "CONFIRMED_LIVE_2026-12-22_5CR_FLAT_LITE (CHIEF_ROW_CHANGES_v02.json)",
+      "still_price_status": "CONFIRMED_LIVE_2026-12-22_0CR_NANO_BANANA_2_1"
+    },
+    {
+      "id": "P4:04c.1",
+      "scope": "part-04",
+      "aspect": "16:9",
+      "source_kind": "flow_veo_3_1_lite",
+      "model_label": "Veo 3.1 - Lite",
+      "clip_seconds": 8,
+      "start_still_needed": true,
+      "start_still_id": "STILL_P4_04c_1_16x9",
+      "start_still_model": "Flow Image Nano Banana 2.1",
+      "approved_reusable_asset": null,
+      "reusable_asset_reason": "No approved HOS 137 video/still plates exist yet; distinct candidate generation budgeted per J6232 scope",
+      "references": [
+        {
+          "path": "00_Brand/Channel-Setup/style/long/001_how_did_we_discover_germs.jpg",
+          "role": "house_style_reference_16x9",
+          "exists": true,
+          "sha256": "4dab1c5420aea0b73db7b4c4c1ba4d363498ec0920b3182b02f6ea3db8734ddc"
+        },
+        {
+          "path": "04_Generated-Clips/01_Raw/P4_04b.2_keep_frame.jpg (pending predecessor KEEP)",
+          "role": "continuity_set_reference",
+          "predecessor_row": "P4:04b.2",
+          "exists": false
+        }
+      ],
+      "video_credits_try1_planned": 5,
+      "still_credits_try1_provisional_if_0cr": 0,
+      "still_credits_confirmed": true,
+      "video_credits_try1_standard_lite_ref": 5,
+      "video_price_status": "CONFIRMED_LIVE_2026-12-22_5CR_FLAT_LITE (CHIEF_ROW_CHANGES_v02.json)",
+      "still_price_status": "CONFIRMED_LIVE_2026-12-22_0CR_NANO_BANANA_2_1"
+    },
+    {
+      "id": "P4:04c.2",
+      "scope": "part-04",
+      "aspect": "16:9",
+      "source_kind": "flow_veo_3_1_lite",
+      "model_label": "Veo 3.1 - Lite",
+      "clip_seconds": 8,
+      "start_still_needed": true,
+      "start_still_id": "STILL_P4_04c_2_16x9",
+      "start_still_model": "Flow Image Nano Banana 2.1",
+      "approved_reusable_asset": null,
+      "reusable_asset_reason": "No approved HOS 137 video/still plates exist yet; distinct candidate generation budgeted per J6232 scope",
+      "references": [
+        {
+          "path": "00_Brand/Channel-Setup/style/long/001_how_did_we_discover_germs.jpg",
+          "role": "house_style_reference_16x9",
+          "exists": true,
+          "sha256": "4dab1c5420aea0b73db7b4c4c1ba4d363498ec0920b3182b02f6ea3db8734ddc"
+        },
+        {
+          "path": "04_Generated-Clips/01_Raw/P4_04c.1_keep_frame.jpg (pending predecessor KEEP)",
+          "role": "continuity_set_reference",
+          "predecessor_row": "P4:04c.1",
+          "exists": false
+        }
+      ],
+      "video_credits_try1_planned": 5,
+      "still_credits_try1_provisional_if_0cr": 0,
+      "still_credits_confirmed": true,
+      "video_credits_try1_standard_lite_ref": 5,
+      "video_price_status": "CONFIRMED_LIVE_2026-12-22_5CR_FLAT_LITE (CHIEF_ROW_CHANGES_v02.json)",
+      "still_price_status": "CONFIRMED_LIVE_2026-12-22_0CR_NANO_BANANA_2_1"
+    },
+    {
+      "id": "P4:04d.1",
+      "scope": "part-04",
+      "aspect": "16:9",
+      "source_kind": "flow_veo_3_1_lite",
+      "model_label": "Veo 3.1 - Lite",
+      "clip_seconds": 8,
+      "start_still_needed": true,
+      "start_still_id": "STILL_P4_04d_1_16x9",
+      "start_still_model": "Flow Image Nano Banana 2.1",
+      "approved_reusable_asset": null,
+      "reusable_asset_reason": "No approved HOS 137 video/still plates exist yet; distinct candidate generation budgeted per J6232 scope",
+      "references": [
+        {
+          "path": "00_Brand/Channel-Setup/style/long/001_how_did_we_discover_germs.jpg",
+          "role": "house_style_reference_16x9",
+          "exists": true,
+          "sha256": "4dab1c5420aea0b73db7b4c4c1ba4d363498ec0920b3182b02f6ea3db8734ddc"
+        }
+      ],
+      "video_credits_try1_planned": 5,
+      "still_credits_try1_provisional_if_0cr": 0,
+      "still_credits_confirmed": true,
+      "video_credits_try1_standard_lite_ref": 5,
+      "video_price_status": "CONFIRMED_LIVE_2026-12-22_5CR_FLAT_LITE (CHIEF_ROW_CHANGES_v02.json)",
+      "still_price_status": "CONFIRMED_LIVE_2026-12-22_0CR_NANO_BANANA_2_1"
+    },
+    {
+      "id": "P4:04d.2",
+      "scope": "part-04",
+      "aspect": "16:9",
+      "source_kind": "flow_veo_3_1_lite",
+      "model_label": "Veo 3.1 - Lite",
+      "clip_seconds": 8,
+      "start_still_needed": true,
+      "start_still_id": "STILL_P4_04d_2_16x9",
+      "start_still_model": "Flow Image Nano Banana 2.1",
+      "approved_reusable_asset": null,
+      "reusable_asset_reason": "No approved HOS 137 video/still plates exist yet; distinct candidate generation budgeted per J6232 scope",
+      "references": [
+        {
+          "path": "00_Brand/Channel-Setup/style/long/001_how_did_we_discover_germs.jpg",
+          "role": "house_style_reference_16x9",
+          "exists": true,
+          "sha256": "4dab1c5420aea0b73db7b4c4c1ba4d363498ec0920b3182b02f6ea3db8734ddc"
+        }
+      ],
+      "video_credits_try1_planned": 5,
+      "still_credits_try1_provisional_if_0cr": 0,
+      "still_credits_confirmed": true,
+      "video_credits_try1_standard_lite_ref": 5,
+      "video_price_status": "CONFIRMED_LIVE_2026-12-22_5CR_FLAT_LITE (CHIEF_ROW_CHANGES_v02.json)",
+      "still_price_status": "CONFIRMED_LIVE_2026-12-22_0CR_NANO_BANANA_2_1"
+    },
+    {
+      "id": "P4:04d.3",
+      "scope": "part-04",
+      "aspect": "16:9",
+      "source_kind": "flow_veo_3_1_lite",
+      "model_label": "Veo 3.1 - Lite",
+      "clip_seconds": 8,
+      "start_still_needed": true,
+      "start_still_id": "STILL_P4_04d_3_16x9",
+      "start_still_model": "Flow Image Nano Banana 2.1",
+      "approved_reusable_asset": null,
+      "reusable_asset_reason": "No approved HOS 137 video/still plates exist yet; distinct candidate generation budgeted per J6232 scope",
+      "references": [
+        {
+          "path": "00_Brand/Channel-Setup/style/long/001_how_did_we_discover_germs.jpg",
+          "role": "house_style_reference_16x9",
+          "exists": true,
+          "sha256": "4dab1c5420aea0b73db7b4c4c1ba4d363498ec0920b3182b02f6ea3db8734ddc"
+        }
+      ],
+      "video_credits_try1_planned": 5,
+      "still_credits_try1_provisional_if_0cr": 0,
+      "still_credits_confirmed": true,
+      "video_credits_try1_standard_lite_ref": 5,
+      "video_price_status": "CONFIRMED_LIVE_2026-12-22_5CR_FLAT_LITE (CHIEF_ROW_CHANGES_v02.json)",
+      "still_price_status": "CONFIRMED_LIVE_2026-12-22_0CR_NANO_BANANA_2_1"
+    },
+    {
+      "id": "P4:04d.4",
+      "scope": "part-04",
+      "aspect": "16:9",
+      "source_kind": "flow_veo_3_1_lite",
+      "model_label": "Veo 3.1 - Lite",
+      "clip_seconds": 8,
+      "start_still_needed": true,
+      "start_still_id": "STILL_P4_04d_4_16x9",
+      "start_still_model": "Flow Image Nano Banana 2.1",
+      "approved_reusable_asset": null,
+      "reusable_asset_reason": "No approved HOS 137 video/still plates exist yet; distinct candidate generation budgeted per J6232 scope",
+      "references": [
+        {
+          "path": "00_Brand/Channel-Setup/style/long/001_how_did_we_discover_germs.jpg",
+          "role": "house_style_reference_16x9",
+          "exists": true,
+          "sha256": "4dab1c5420aea0b73db7b4c4c1ba4d363498ec0920b3182b02f6ea3db8734ddc"
+        }
+      ],
+      "video_credits_try1_planned": 5,
+      "still_credits_try1_provisional_if_0cr": 0,
+      "still_credits_confirmed": true,
+      "video_credits_try1_standard_lite_ref": 5,
+      "video_price_status": "CONFIRMED_LIVE_2026-12-22_5CR_FLAT_LITE (CHIEF_ROW_CHANGES_v02.json)",
+      "still_price_status": "CONFIRMED_LIVE_2026-12-22_0CR_NANO_BANANA_2_1"
+    },
+    {
+      "id": "P4:04e.1",
+      "scope": "part-04",
+      "aspect": "16:9",
+      "source_kind": "flow_veo_3_1_lite",
+      "model_label": "Veo 3.1 - Lite",
+      "clip_seconds": 8,
+      "start_still_needed": true,
+      "start_still_id": "STILL_P4_04e_1_16x9",
+      "start_still_model": "Flow Image Nano Banana 2.1",
+      "approved_reusable_asset": null,
+      "reusable_asset_reason": "No approved HOS 137 video/still plates exist yet; distinct candidate generation budgeted per J6232 scope",
+      "references": [
+        {
+          "path": "00_Brand/Channel-Setup/style/long/001_how_did_we_discover_germs.jpg",
+          "role": "house_style_reference_16x9",
+          "exists": true,
+          "sha256": "4dab1c5420aea0b73db7b4c4c1ba4d363498ec0920b3182b02f6ea3db8734ddc"
+        }
+      ],
+      "video_credits_try1_planned": 5,
+      "still_credits_try1_provisional_if_0cr": 0,
+      "still_credits_confirmed": true,
+      "video_credits_try1_standard_lite_ref": 5,
+      "video_price_status": "CONFIRMED_LIVE_2026-12-22_5CR_FLAT_LITE (CHIEF_ROW_CHANGES_v02.json)",
+      "still_price_status": "CONFIRMED_LIVE_2026-12-22_0CR_NANO_BANANA_2_1"
+    },
+    {
+      "id": "P4:04e.2",
+      "scope": "part-04",
+      "aspect": "16:9",
+      "source_kind": "flow_veo_3_1_lite",
+      "model_label": "Veo 3.1 - Lite",
+      "clip_seconds": 8,
+      "start_still_needed": true,
+      "start_still_id": "STILL_P4_04e_2_16x9",
+      "start_still_model": "Flow Image Nano Banana 2.1",
+      "approved_reusable_asset": null,
+      "reusable_asset_reason": "No approved HOS 137 video/still plates exist yet; distinct candidate generation budgeted per J6232 scope",
+      "references": [
+        {
+          "path": "00_Brand/Channel-Setup/style/long/001_how_did_we_discover_germs.jpg",
+          "role": "house_style_reference_16x9",
+          "exists": true,
+          "sha256": "4dab1c5420aea0b73db7b4c4c1ba4d363498ec0920b3182b02f6ea3db8734ddc"
+        },
+        {
+          "path": "04_Generated-Clips/01_Raw/P4_04e.1_keep_frame.jpg (pending predecessor KEEP)",
+          "role": "continuity_set_reference",
+          "predecessor_row": "P4:04e.1",
+          "exists": false
+        }
+      ],
+      "video_credits_try1_planned": 5,
+      "still_credits_try1_provisional_if_0cr": 0,
+      "still_credits_confirmed": true,
+      "video_credits_try1_standard_lite_ref": 5,
+      "video_price_status": "CONFIRMED_LIVE_2026-12-22_5CR_FLAT_LITE (CHIEF_ROW_CHANGES_v02.json)",
+      "still_price_status": "CONFIRMED_LIVE_2026-12-22_0CR_NANO_BANANA_2_1"
+    },
+    {
+      "id": "P5:01",
+      "scope": "part-05",
+      "aspect": "16:9",
+      "source_kind": "chapter_or_end_card",
+      "model_label": "Edit / Code (no Flow generation)",
+      "clip_seconds": 0,
+      "start_still_needed": false,
+      "start_still_id": null,
+      "approved_reusable_asset": null,
+      "references": [],
+      "video_credits_try1_planned": 0,
+      "still_credits_try1_provisional_if_0cr": 0,
+      "still_credits_confirmed": true,
+      "video_credits_try1_standard_lite_ref": 0,
+      "price_status": "VERIFIED_0CR_EDIT_LOCAL"
+    },
+    {
+      "id": "P5:02",
+      "scope": "part-05",
+      "aspect": "16:9",
+      "source_kind": "flow_veo_3_1_lite",
+      "model_label": "Veo 3.1 - Lite",
+      "clip_seconds": 8,
+      "start_still_needed": true,
+      "start_still_id": "STILL_P5_02_16x9",
+      "start_still_model": "Flow Image Nano Banana 2.1",
+      "approved_reusable_asset": null,
+      "reusable_asset_reason": "No approved HOS 137 video/still plates exist yet; distinct candidate generation budgeted per J6232 scope",
+      "references": [
+        {
+          "path": "00_Brand/Channel-Setup/style/long/001_how_did_we_discover_germs.jpg",
+          "role": "house_style_reference_16x9",
+          "exists": true,
+          "sha256": "4dab1c5420aea0b73db7b4c4c1ba4d363498ec0920b3182b02f6ea3db8734ddc"
+        }
+      ],
+      "video_credits_try1_planned": 5,
+      "still_credits_try1_provisional_if_0cr": 0,
+      "still_credits_confirmed": true,
+      "video_credits_try1_standard_lite_ref": 5,
+      "video_price_status": "CONFIRMED_LIVE_2026-12-22_5CR_FLAT_LITE (CHIEF_ROW_CHANGES_v02.json)",
+      "still_price_status": "CONFIRMED_LIVE_2026-12-22_0CR_NANO_BANANA_2_1"
+    },
+    {
+      "id": "P5:02a.1",
+      "scope": "part-05",
+      "aspect": "16:9",
+      "source_kind": "flow_veo_3_1_lite",
+      "model_label": "Veo 3.1 - Lite",
+      "clip_seconds": 8,
+      "start_still_needed": true,
+      "start_still_id": "STILL_P5_02a_1_16x9",
+      "start_still_model": "Flow Image Nano Banana 2.1",
+      "approved_reusable_asset": null,
+      "reusable_asset_reason": "No approved HOS 137 video/still plates exist yet; distinct candidate generation budgeted per J6232 scope",
+      "references": [
+        {
+          "path": "00_Brand/Channel-Setup/style/long/001_how_did_we_discover_germs.jpg",
+          "role": "house_style_reference_16x9",
+          "exists": true,
+          "sha256": "4dab1c5420aea0b73db7b4c4c1ba4d363498ec0920b3182b02f6ea3db8734ddc"
+        },
+        {
+          "path": "04_Generated-Clips/01_Raw/P5_02_keep_frame.jpg (pending predecessor KEEP)",
+          "role": "continuity_set_reference",
+          "predecessor_row": "P5:02",
+          "exists": false
+        }
+      ],
+      "video_credits_try1_planned": 5,
+      "still_credits_try1_provisional_if_0cr": 0,
+      "still_credits_confirmed": true,
+      "video_credits_try1_standard_lite_ref": 5,
+      "video_price_status": "CONFIRMED_LIVE_2026-12-22_5CR_FLAT_LITE (CHIEF_ROW_CHANGES_v02.json)",
+      "still_price_status": "CONFIRMED_LIVE_2026-12-22_0CR_NANO_BANANA_2_1"
+    },
+    {
+      "id": "P5:02a.2",
+      "scope": "part-05",
+      "aspect": "16:9",
+      "source_kind": "flow_veo_3_1_lite",
+      "model_label": "Veo 3.1 - Lite",
+      "clip_seconds": 8,
+      "start_still_needed": true,
+      "start_still_id": "STILL_P5_02a_2_16x9",
+      "start_still_model": "Flow Image Nano Banana 2.1",
+      "approved_reusable_asset": null,
+      "reusable_asset_reason": "No approved HOS 137 video/still plates exist yet; distinct candidate generation budgeted per J6232 scope",
+      "references": [
+        {
+          "path": "00_Brand/Channel-Setup/style/long/001_how_did_we_discover_germs.jpg",
+          "role": "house_style_reference_16x9",
+          "exists": true,
+          "sha256": "4dab1c5420aea0b73db7b4c4c1ba4d363498ec0920b3182b02f6ea3db8734ddc"
+        },
+        {
+          "path": "04_Generated-Clips/01_Raw/P5_02a.1_keep_frame.jpg (pending predecessor KEEP)",
+          "role": "continuity_set_reference",
+          "predecessor_row": "P5:02a.1",
+          "exists": false
+        }
+      ],
+      "video_credits_try1_planned": 5,
+      "still_credits_try1_provisional_if_0cr": 0,
+      "still_credits_confirmed": true,
+      "video_credits_try1_standard_lite_ref": 5,
+      "video_price_status": "CONFIRMED_LIVE_2026-12-22_5CR_FLAT_LITE (CHIEF_ROW_CHANGES_v02.json)",
+      "still_price_status": "CONFIRMED_LIVE_2026-12-22_0CR_NANO_BANANA_2_1"
+    },
+    {
+      "id": "P5:02b",
+      "scope": "part-05",
+      "aspect": "16:9",
+      "source_kind": "flow_veo_3_1_lite",
+      "model_label": "Veo 3.1 - Lite",
+      "clip_seconds": 8,
+      "start_still_needed": true,
+      "start_still_id": "STILL_P5_02b_16x9",
+      "start_still_model": "Flow Image Nano Banana 2.1",
+      "approved_reusable_asset": null,
+      "reusable_asset_reason": "No approved HOS 137 video/still plates exist yet; distinct candidate generation budgeted per J6232 scope",
+      "references": [
+        {
+          "path": "00_Brand/Channel-Setup/style/long/001_how_did_we_discover_germs.jpg",
+          "role": "house_style_reference_16x9",
+          "exists": true,
+          "sha256": "4dab1c5420aea0b73db7b4c4c1ba4d363498ec0920b3182b02f6ea3db8734ddc"
+        }
+      ],
+      "video_credits_try1_planned": 5,
+      "still_credits_try1_provisional_if_0cr": 0,
+      "still_credits_confirmed": true,
+      "video_credits_try1_standard_lite_ref": 5,
+      "video_price_status": "CONFIRMED_LIVE_2026-12-22_5CR_FLAT_LITE (CHIEF_ROW_CHANGES_v02.json)",
+      "still_price_status": "CONFIRMED_LIVE_2026-12-22_0CR_NANO_BANANA_2_1"
+    },
+    {
+      "id": "P5:02c.1",
+      "scope": "part-05",
+      "aspect": "16:9",
+      "source_kind": "flow_veo_3_1_lite",
+      "model_label": "Veo 3.1 - Lite",
+      "clip_seconds": 8,
+      "start_still_needed": true,
+      "start_still_id": "STILL_P5_02c_1_16x9",
+      "start_still_model": "Flow Image Nano Banana 2.1",
+      "approved_reusable_asset": null,
+      "reusable_asset_reason": "No approved HOS 137 video/still plates exist yet; distinct candidate generation budgeted per J6232 scope",
+      "references": [
+        {
+          "path": "00_Brand/Channel-Setup/style/long/001_how_did_we_discover_germs.jpg",
+          "role": "house_style_reference_16x9",
+          "exists": true,
+          "sha256": "4dab1c5420aea0b73db7b4c4c1ba4d363498ec0920b3182b02f6ea3db8734ddc"
+        },
+        {
+          "path": "04_Generated-Clips/01_Raw/P5_02b_keep_frame.jpg (pending predecessor KEEP)",
+          "role": "continuity_set_reference",
+          "predecessor_row": "P5:02b",
+          "exists": false
+        }
+      ],
+      "video_credits_try1_planned": 5,
+      "still_credits_try1_provisional_if_0cr": 0,
+      "still_credits_confirmed": true,
+      "video_credits_try1_standard_lite_ref": 5,
+      "video_price_status": "CONFIRMED_LIVE_2026-12-22_5CR_FLAT_LITE (CHIEF_ROW_CHANGES_v02.json)",
+      "still_price_status": "CONFIRMED_LIVE_2026-12-22_0CR_NANO_BANANA_2_1"
+    },
+    {
+      "id": "P5:02c.2",
+      "scope": "part-05",
+      "aspect": "16:9",
+      "source_kind": "flow_veo_3_1_lite",
+      "model_label": "Veo 3.1 - Lite",
+      "clip_seconds": 8,
+      "start_still_needed": true,
+      "start_still_id": "STILL_P5_02c_2_16x9",
+      "start_still_model": "Flow Image Nano Banana 2.1",
+      "approved_reusable_asset": null,
+      "reusable_asset_reason": "No approved HOS 137 video/still plates exist yet; distinct candidate generation budgeted per J6232 scope",
+      "references": [
+        {
+          "path": "00_Brand/Channel-Setup/style/long/001_how_did_we_discover_germs.jpg",
+          "role": "house_style_reference_16x9",
+          "exists": true,
+          "sha256": "4dab1c5420aea0b73db7b4c4c1ba4d363498ec0920b3182b02f6ea3db8734ddc"
+        },
+        {
+          "path": "04_Generated-Clips/01_Raw/P5_02c.1_keep_frame.jpg (pending predecessor KEEP)",
+          "role": "continuity_set_reference",
+          "predecessor_row": "P5:02c.1",
+          "exists": false
+        }
+      ],
+      "video_credits_try1_planned": 5,
+      "still_credits_try1_provisional_if_0cr": 0,
+      "still_credits_confirmed": true,
+      "video_credits_try1_standard_lite_ref": 5,
+      "video_price_status": "CONFIRMED_LIVE_2026-12-22_5CR_FLAT_LITE (CHIEF_ROW_CHANGES_v02.json)",
+      "still_price_status": "CONFIRMED_LIVE_2026-12-22_0CR_NANO_BANANA_2_1"
+    },
+    {
+      "id": "P5:02c.3",
+      "scope": "part-05",
+      "aspect": "16:9",
+      "source_kind": "code_graphic",
+      "model_label": "House code graphic (Python/Pillow/ffmpeg, GBP 0, 0 Flow credits)",
+      "clip_seconds": 4.8,
+      "start_still_needed": false,
+      "start_still_id": null,
+      "start_still_model": null,
+      "approved_reusable_asset": null,
+      "reusable_asset_reason": "No approved HOS 137 video/still plates exist yet; distinct candidate generation budgeted per J6232 scope",
+      "references": [
+        {
+          "path": "00_Brand/Channel-Setup/style/long/001_how_did_we_discover_germs.jpg",
+          "role": "house_style_reference_16x9",
+          "exists": true,
+          "sha256": "4dab1c5420aea0b73db7b4c4c1ba4d363498ec0920b3182b02f6ea3db8734ddc"
+        },
+        {
+          "path": "04_Generated-Clips/01_Raw/P5_02c.2_keep_frame.jpg (pending predecessor KEEP)",
+          "role": "continuity_set_reference",
+          "predecessor_row": "P5:02c.2",
+          "exists": false
+        }
+      ],
+      "video_credits_try1_planned": 0,
+      "still_credits_try1_provisional_if_0cr": 0,
+      "still_credits_confirmed": true,
+      "video_credits_try1_standard_lite_ref": 0,
+      "video_price_status": "GBP_0_ZERO_FLOW_CREDITS_CODE_GRAPHIC",
+      "still_price_status": "NOT_APPLICABLE_CODE_GRAPHIC",
+      "frames": 144,
+      "fps": 30,
+      "rendered_asset": {
+        "job": "J6899",
+        "nas_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/137_Accidental-Inventions-That-Changed-The-World/07_Edit-Project/J6899_code_graphics_v01/hos137_p5_02c_3_v01.mp4",
+        "file": "hos137_p5_02c_3_v01.mp4",
+        "sha256": "3c01f6d6582298df9b4fcde4fafc264420a40335fb2642481688c66407653809",
+        "bytes": 1590490,
+        "size": [
+          1920,
+          1080
+        ],
+        "frames": 144,
+        "actual_dur_s": 4.8,
+        "stills": [
+          {
+            "t_s": 0.85,
+            "name": "hos137_p5_02c_3_v01_t00.85.jpg",
+            "sha256": "bccd54ecc0466b3b7416369c3124330c31a9546ef755de9f47616c7751985421",
+            "bytes": 234491
+          },
+          {
+            "t_s": 2.55,
+            "name": "hos137_p5_02c_3_v01_t02.55.jpg",
+            "sha256": "87167165edf7be84f27dc69b52b36af376a061a64cdebc19aeb521cf6b98a359",
+            "bytes": 235748
+          },
+          {
+            "t_s": 3.45,
+            "name": "hos137_p5_02c_3_v01_t03.45.jpg",
+            "sha256": "2c45b3cf73fc16a23975e26c4d28a1dd27f6f5d42fcaa71cd9481181fd0df839",
+            "bytes": 244918
+          },
+          {
+            "t_s": 4.35,
+            "name": "hos137_p5_02c_3_v01_t04.35.jpg",
+            "sha256": "8e9b929726f0923aef91c51f57e087b3e6200ef4bb9f2b3c271479582f626c51",
+            "bytes": 249390
+          }
+        ],
+        "qa_status": "PENDING_NON_MAKER_QA"
+      },
+      "chief_row_change_note": "Our own graphic: a cross-section of the strip lifting away, every sphere staying on the upper sheet and the lower page left clean."
+    },
+    {
+      "id": "P5:02d.1",
+      "scope": "part-05",
+      "aspect": "16:9",
+      "source_kind": "flow_veo_3_1_lite",
+      "model_label": "Veo 3.1 - Lite",
+      "clip_seconds": 8,
+      "start_still_needed": true,
+      "start_still_id": "STILL_P5_02d_1_16x9",
+      "start_still_model": "Flow Image Nano Banana 2.1",
+      "approved_reusable_asset": null,
+      "reusable_asset_reason": "No approved HOS 137 video/still plates exist yet; distinct candidate generation budgeted per J6232 scope",
+      "references": [
+        {
+          "path": "00_Brand/Channel-Setup/style/long/001_how_did_we_discover_germs.jpg",
+          "role": "house_style_reference_16x9",
+          "exists": true,
+          "sha256": "4dab1c5420aea0b73db7b4c4c1ba4d363498ec0920b3182b02f6ea3db8734ddc"
+        }
+      ],
+      "video_credits_try1_planned": 5,
+      "still_credits_try1_provisional_if_0cr": 0,
+      "still_credits_confirmed": true,
+      "video_credits_try1_standard_lite_ref": 5,
+      "video_price_status": "CONFIRMED_LIVE_2026-12-22_5CR_FLAT_LITE (CHIEF_ROW_CHANGES_v02.json)",
+      "still_price_status": "CONFIRMED_LIVE_2026-12-22_0CR_NANO_BANANA_2_1"
+    },
+    {
+      "id": "P5:02d.2",
+      "scope": "part-05",
+      "aspect": "16:9",
+      "source_kind": "flow_veo_3_1_lite",
+      "model_label": "Veo 3.1 - Lite",
+      "clip_seconds": 8,
+      "start_still_needed": true,
+      "start_still_id": "STILL_P5_02d_2_16x9",
+      "start_still_model": "Flow Image Nano Banana 2.1",
+      "approved_reusable_asset": null,
+      "reusable_asset_reason": "No approved HOS 137 video/still plates exist yet; distinct candidate generation budgeted per J6232 scope",
+      "references": [
+        {
+          "path": "00_Brand/Channel-Setup/style/long/001_how_did_we_discover_germs.jpg",
+          "role": "house_style_reference_16x9",
+          "exists": true,
+          "sha256": "4dab1c5420aea0b73db7b4c4c1ba4d363498ec0920b3182b02f6ea3db8734ddc"
+        }
+      ],
+      "video_credits_try1_planned": 5,
+      "still_credits_try1_provisional_if_0cr": 0,
+      "still_credits_confirmed": true,
+      "video_credits_try1_standard_lite_ref": 5,
+      "video_price_status": "CONFIRMED_LIVE_2026-12-22_5CR_FLAT_LITE (CHIEF_ROW_CHANGES_v02.json)",
+      "still_price_status": "CONFIRMED_LIVE_2026-12-22_0CR_NANO_BANANA_2_1"
+    },
+    {
+      "id": "P5:03a.1",
+      "scope": "part-05",
+      "aspect": "16:9",
+      "source_kind": "flow_veo_3_1_lite",
+      "model_label": "Veo 3.1 - Lite",
+      "clip_seconds": 8,
+      "start_still_needed": true,
+      "start_still_id": "STILL_P5_03a_1_16x9",
+      "start_still_model": "Flow Image Nano Banana 2.1",
+      "approved_reusable_asset": null,
+      "reusable_asset_reason": "No approved HOS 137 video/still plates exist yet; distinct candidate generation budgeted per J6232 scope",
+      "references": [
+        {
+          "path": "00_Brand/Channel-Setup/style/long/001_how_did_we_discover_germs.jpg",
+          "role": "house_style_reference_16x9",
+          "exists": true,
+          "sha256": "4dab1c5420aea0b73db7b4c4c1ba4d363498ec0920b3182b02f6ea3db8734ddc"
+        }
+      ],
+      "video_credits_try1_planned": 5,
+      "still_credits_try1_provisional_if_0cr": 0,
+      "still_credits_confirmed": true,
+      "video_credits_try1_standard_lite_ref": 5,
+      "video_price_status": "CONFIRMED_LIVE_2026-12-22_5CR_FLAT_LITE (CHIEF_ROW_CHANGES_v02.json)",
+      "still_price_status": "CONFIRMED_LIVE_2026-12-22_0CR_NANO_BANANA_2_1"
+    },
+    {
+      "id": "P5:03a.2",
+      "scope": "part-05",
+      "aspect": "16:9",
+      "source_kind": "flow_veo_3_1_lite",
+      "model_label": "Veo 3.1 - Lite",
+      "clip_seconds": 8,
+      "start_still_needed": true,
+      "start_still_id": "STILL_P5_03a_2_16x9",
+      "start_still_model": "Flow Image Nano Banana 2.1",
+      "approved_reusable_asset": null,
+      "reusable_asset_reason": "No approved HOS 137 video/still plates exist yet; distinct candidate generation budgeted per J6232 scope",
+      "references": [
+        {
+          "path": "00_Brand/Channel-Setup/style/long/001_how_did_we_discover_germs.jpg",
+          "role": "house_style_reference_16x9",
+          "exists": true,
+          "sha256": "4dab1c5420aea0b73db7b4c4c1ba4d363498ec0920b3182b02f6ea3db8734ddc"
+        },
+        {
+          "path": "04_Generated-Clips/01_Raw/P5_03a.1_keep_frame.jpg (pending predecessor KEEP)",
+          "role": "continuity_set_reference",
+          "predecessor_row": "P5:03a.1",
+          "exists": false
+        }
+      ],
+      "video_credits_try1_planned": 5,
+      "still_credits_try1_provisional_if_0cr": 0,
+      "still_credits_confirmed": true,
+      "video_credits_try1_standard_lite_ref": 5,
+      "video_price_status": "CONFIRMED_LIVE_2026-12-22_5CR_FLAT_LITE (CHIEF_ROW_CHANGES_v02.json)",
+      "still_price_status": "CONFIRMED_LIVE_2026-12-22_0CR_NANO_BANANA_2_1"
+    },
+    {
+      "id": "P5:03b.1",
+      "scope": "part-05",
+      "aspect": "16:9",
+      "source_kind": "flow_veo_3_1_lite",
+      "model_label": "Veo 3.1 - Lite",
+      "clip_seconds": 8,
+      "start_still_needed": true,
+      "start_still_id": "STILL_P5_03b_1_16x9",
+      "start_still_model": "Flow Image Nano Banana 2.1",
+      "approved_reusable_asset": null,
+      "reusable_asset_reason": "No approved HOS 137 video/still plates exist yet; distinct candidate generation budgeted per J6232 scope",
+      "references": [
+        {
+          "path": "00_Brand/Channel-Setup/style/long/001_how_did_we_discover_germs.jpg",
+          "role": "house_style_reference_16x9",
+          "exists": true,
+          "sha256": "4dab1c5420aea0b73db7b4c4c1ba4d363498ec0920b3182b02f6ea3db8734ddc"
+        }
+      ],
+      "video_credits_try1_planned": 5,
+      "still_credits_try1_provisional_if_0cr": 0,
+      "still_credits_confirmed": true,
+      "video_credits_try1_standard_lite_ref": 5,
+      "video_price_status": "CONFIRMED_LIVE_2026-12-22_5CR_FLAT_LITE (CHIEF_ROW_CHANGES_v02.json)",
+      "still_price_status": "CONFIRMED_LIVE_2026-12-22_0CR_NANO_BANANA_2_1"
+    },
+    {
+      "id": "P5:03b.2",
+      "scope": "part-05",
+      "aspect": "16:9",
+      "source_kind": "flow_veo_3_1_lite",
+      "model_label": "Veo 3.1 - Lite",
+      "clip_seconds": 8,
+      "start_still_needed": true,
+      "start_still_id": "STILL_P5_03b_2_16x9",
+      "start_still_model": "Flow Image Nano Banana 2.1",
+      "approved_reusable_asset": null,
+      "reusable_asset_reason": "No approved HOS 137 video/still plates exist yet; distinct candidate generation budgeted per J6232 scope",
+      "references": [
+        {
+          "path": "00_Brand/Channel-Setup/style/long/001_how_did_we_discover_germs.jpg",
+          "role": "house_style_reference_16x9",
+          "exists": true,
+          "sha256": "4dab1c5420aea0b73db7b4c4c1ba4d363498ec0920b3182b02f6ea3db8734ddc"
+        },
+        {
+          "path": "04_Generated-Clips/01_Raw/P5_03b.1_keep_frame.jpg (pending predecessor KEEP)",
+          "role": "continuity_set_reference",
+          "predecessor_row": "P5:03b.1",
+          "exists": false
+        }
+      ],
+      "video_credits_try1_planned": 5,
+      "still_credits_try1_provisional_if_0cr": 0,
+      "still_credits_confirmed": true,
+      "video_credits_try1_standard_lite_ref": 5,
+      "video_price_status": "CONFIRMED_LIVE_2026-12-22_5CR_FLAT_LITE (CHIEF_ROW_CHANGES_v02.json)",
+      "still_price_status": "CONFIRMED_LIVE_2026-12-22_0CR_NANO_BANANA_2_1"
+    },
+    {
+      "id": "P5:03.1",
+      "scope": "part-05",
+      "aspect": "16:9",
+      "source_kind": "flow_veo_3_1_lite",
+      "model_label": "Veo 3.1 - Lite",
+      "clip_seconds": 8,
+      "start_still_needed": true,
+      "start_still_id": "STILL_P5_03_1_16x9",
+      "start_still_model": "Flow Image Nano Banana 2.1",
+      "approved_reusable_asset": null,
+      "reusable_asset_reason": "No approved HOS 137 video/still plates exist yet; distinct candidate generation budgeted per J6232 scope",
+      "references": [
+        {
+          "path": "00_Brand/Channel-Setup/style/long/001_how_did_we_discover_germs.jpg",
+          "role": "house_style_reference_16x9",
+          "exists": true,
+          "sha256": "4dab1c5420aea0b73db7b4c4c1ba4d363498ec0920b3182b02f6ea3db8734ddc"
+        }
+      ],
+      "video_credits_try1_planned": 5,
+      "still_credits_try1_provisional_if_0cr": 0,
+      "still_credits_confirmed": true,
+      "video_credits_try1_standard_lite_ref": 5,
+      "video_price_status": "CONFIRMED_LIVE_2026-12-22_5CR_FLAT_LITE (CHIEF_ROW_CHANGES_v02.json)",
+      "still_price_status": "CONFIRMED_LIVE_2026-12-22_0CR_NANO_BANANA_2_1"
+    },
+    {
+      "id": "P5:03.2",
+      "scope": "part-05",
+      "aspect": "16:9",
+      "source_kind": "flow_veo_3_1_lite",
+      "model_label": "Veo 3.1 - Lite",
+      "clip_seconds": 8,
+      "start_still_needed": true,
+      "start_still_id": "STILL_P5_03_2_16x9",
+      "start_still_model": "Flow Image Nano Banana 2.1",
+      "approved_reusable_asset": null,
+      "reusable_asset_reason": "No approved HOS 137 video/still plates exist yet; distinct candidate generation budgeted per J6232 scope",
+      "references": [
+        {
+          "path": "00_Brand/Channel-Setup/style/long/001_how_did_we_discover_germs.jpg",
+          "role": "house_style_reference_16x9",
+          "exists": true,
+          "sha256": "4dab1c5420aea0b73db7b4c4c1ba4d363498ec0920b3182b02f6ea3db8734ddc"
+        }
+      ],
+      "video_credits_try1_planned": 5,
+      "still_credits_try1_provisional_if_0cr": 0,
+      "still_credits_confirmed": true,
+      "video_credits_try1_standard_lite_ref": 5,
+      "video_price_status": "CONFIRMED_LIVE_2026-12-22_5CR_FLAT_LITE (CHIEF_ROW_CHANGES_v02.json)",
+      "still_price_status": "CONFIRMED_LIVE_2026-12-22_0CR_NANO_BANANA_2_1"
+    },
+    {
+      "id": "P5:03.3",
+      "scope": "part-05",
+      "aspect": "16:9",
+      "source_kind": "flow_veo_3_1_lite",
+      "model_label": "Veo 3.1 - Lite",
+      "clip_seconds": 8,
+      "start_still_needed": true,
+      "start_still_id": "STILL_P5_03_3_16x9",
+      "start_still_model": "Flow Image Nano Banana 2.1",
+      "approved_reusable_asset": null,
+      "reusable_asset_reason": "No approved HOS 137 video/still plates exist yet; distinct candidate generation budgeted per J6232 scope",
+      "references": [
+        {
+          "path": "00_Brand/Channel-Setup/style/long/001_how_did_we_discover_germs.jpg",
+          "role": "house_style_reference_16x9",
+          "exists": true,
+          "sha256": "4dab1c5420aea0b73db7b4c4c1ba4d363498ec0920b3182b02f6ea3db8734ddc"
+        },
+        {
+          "path": "04_Generated-Clips/01_Raw/P5_03.2_keep_frame.jpg (pending predecessor KEEP)",
+          "role": "continuity_set_reference",
+          "predecessor_row": "P5:03.2",
+          "exists": false
+        }
+      ],
+      "video_credits_try1_planned": 5,
+      "still_credits_try1_provisional_if_0cr": 0,
+      "still_credits_confirmed": true,
+      "video_credits_try1_standard_lite_ref": 5,
+      "video_price_status": "CONFIRMED_LIVE_2026-12-22_5CR_FLAT_LITE (CHIEF_ROW_CHANGES_v02.json)",
+      "still_price_status": "CONFIRMED_LIVE_2026-12-22_0CR_NANO_BANANA_2_1"
+    },
+    {
+      "id": "P5:03c",
+      "scope": "part-05",
+      "aspect": "16:9",
+      "source_kind": "flow_veo_3_1_lite",
+      "model_label": "Veo 3.1 - Lite",
+      "clip_seconds": 8,
+      "start_still_needed": true,
+      "start_still_id": "STILL_P5_03c_16x9",
+      "start_still_model": "Flow Image Nano Banana 2.1",
+      "approved_reusable_asset": null,
+      "reusable_asset_reason": "No approved HOS 137 video/still plates exist yet; distinct candidate generation budgeted per J6232 scope",
+      "references": [
+        {
+          "path": "00_Brand/Channel-Setup/style/long/001_how_did_we_discover_germs.jpg",
+          "role": "house_style_reference_16x9",
+          "exists": true,
+          "sha256": "4dab1c5420aea0b73db7b4c4c1ba4d363498ec0920b3182b02f6ea3db8734ddc"
+        },
+        {
+          "path": "04_Generated-Clips/01_Raw/P5_03.3_keep_frame.jpg (pending predecessor KEEP)",
+          "role": "continuity_set_reference",
+          "predecessor_row": "P5:03.3",
+          "exists": false
+        }
+      ],
+      "video_credits_try1_planned": 5,
+      "still_credits_try1_provisional_if_0cr": 0,
+      "still_credits_confirmed": true,
+      "video_credits_try1_standard_lite_ref": 5,
+      "video_price_status": "CONFIRMED_LIVE_2026-12-22_5CR_FLAT_LITE (CHIEF_ROW_CHANGES_v02.json)",
+      "still_price_status": "CONFIRMED_LIVE_2026-12-22_0CR_NANO_BANANA_2_1"
+    },
+    {
+      "id": "P5:03d.1",
+      "scope": "part-05",
+      "aspect": "16:9",
+      "source_kind": "flow_veo_3_1_lite",
+      "model_label": "Veo 3.1 - Lite",
+      "clip_seconds": 8,
+      "start_still_needed": true,
+      "start_still_id": "STILL_P5_03d_1_16x9",
+      "start_still_model": "Flow Image Nano Banana 2.1",
+      "approved_reusable_asset": null,
+      "reusable_asset_reason": "No approved HOS 137 video/still plates exist yet; distinct candidate generation budgeted per J6232 scope",
+      "references": [
+        {
+          "path": "00_Brand/Channel-Setup/style/long/001_how_did_we_discover_germs.jpg",
+          "role": "house_style_reference_16x9",
+          "exists": true,
+          "sha256": "4dab1c5420aea0b73db7b4c4c1ba4d363498ec0920b3182b02f6ea3db8734ddc"
+        }
+      ],
+      "video_credits_try1_planned": 5,
+      "still_credits_try1_provisional_if_0cr": 0,
+      "still_credits_confirmed": true,
+      "video_credits_try1_standard_lite_ref": 5,
+      "video_price_status": "CONFIRMED_LIVE_2026-12-22_5CR_FLAT_LITE (CHIEF_ROW_CHANGES_v02.json)",
+      "still_price_status": "CONFIRMED_LIVE_2026-12-22_0CR_NANO_BANANA_2_1"
+    },
+    {
+      "id": "P5:03d.2",
+      "scope": "part-05",
+      "aspect": "16:9",
+      "source_kind": "flow_veo_3_1_lite",
+      "model_label": "Veo 3.1 - Lite",
+      "clip_seconds": 8,
+      "start_still_needed": true,
+      "start_still_id": "STILL_P5_03d_2_16x9",
+      "start_still_model": "Flow Image Nano Banana 2.1",
+      "approved_reusable_asset": null,
+      "reusable_asset_reason": "No approved HOS 137 video/still plates exist yet; distinct candidate generation budgeted per J6232 scope",
+      "references": [
+        {
+          "path": "00_Brand/Channel-Setup/style/long/001_how_did_we_discover_germs.jpg",
+          "role": "house_style_reference_16x9",
+          "exists": true,
+          "sha256": "4dab1c5420aea0b73db7b4c4c1ba4d363498ec0920b3182b02f6ea3db8734ddc"
+        },
+        {
+          "path": "04_Generated-Clips/01_Raw/P5_03d.1_keep_frame.jpg (pending predecessor KEEP)",
+          "role": "continuity_set_reference",
+          "predecessor_row": "P5:03d.1",
+          "exists": false
+        }
+      ],
+      "video_credits_try1_planned": 5,
+      "still_credits_try1_provisional_if_0cr": 0,
+      "still_credits_confirmed": true,
+      "video_credits_try1_standard_lite_ref": 5,
+      "video_price_status": "CONFIRMED_LIVE_2026-12-22_5CR_FLAT_LITE (CHIEF_ROW_CHANGES_v02.json)",
+      "still_price_status": "CONFIRMED_LIVE_2026-12-22_0CR_NANO_BANANA_2_1"
+    },
+    {
+      "id": "P5:04",
+      "scope": "part-05",
+      "aspect": "16:9",
+      "source_kind": "flow_veo_3_1_lite",
+      "model_label": "Veo 3.1 - Lite",
+      "clip_seconds": 8,
+      "start_still_needed": true,
+      "start_still_id": "STILL_P5_04_16x9",
+      "start_still_model": "Flow Image Nano Banana 2.1",
+      "approved_reusable_asset": null,
+      "reusable_asset_reason": "No approved HOS 137 video/still plates exist yet; distinct candidate generation budgeted per J6232 scope",
+      "references": [
+        {
+          "path": "00_Brand/Channel-Setup/style/long/001_how_did_we_discover_germs.jpg",
+          "role": "house_style_reference_16x9",
+          "exists": true,
+          "sha256": "4dab1c5420aea0b73db7b4c4c1ba4d363498ec0920b3182b02f6ea3db8734ddc"
+        }
+      ],
+      "video_credits_try1_planned": 5,
+      "still_credits_try1_provisional_if_0cr": 0,
+      "still_credits_confirmed": true,
+      "video_credits_try1_standard_lite_ref": 5,
+      "video_price_status": "CONFIRMED_LIVE_2026-12-22_5CR_FLAT_LITE (CHIEF_ROW_CHANGES_v02.json)",
+      "still_price_status": "CONFIRMED_LIVE_2026-12-22_0CR_NANO_BANANA_2_1"
+    },
+    {
+      "id": "P5:04a",
+      "scope": "part-05",
+      "aspect": "16:9",
+      "source_kind": "flow_veo_3_1_lite",
+      "model_label": "Veo 3.1 - Lite",
+      "clip_seconds": 8,
+      "start_still_needed": true,
+      "start_still_id": "STILL_P5_04a_16x9",
+      "start_still_model": "Flow Image Nano Banana 2.1",
+      "approved_reusable_asset": null,
+      "reusable_asset_reason": "No approved HOS 137 video/still plates exist yet; distinct candidate generation budgeted per J6232 scope",
+      "references": [
+        {
+          "path": "00_Brand/Channel-Setup/style/long/001_how_did_we_discover_germs.jpg",
+          "role": "house_style_reference_16x9",
+          "exists": true,
+          "sha256": "4dab1c5420aea0b73db7b4c4c1ba4d363498ec0920b3182b02f6ea3db8734ddc"
+        },
+        {
+          "path": "04_Generated-Clips/01_Raw/P5_04_keep_frame.jpg (pending predecessor KEEP)",
+          "role": "continuity_set_reference",
+          "predecessor_row": "P5:04",
+          "exists": false
+        }
+      ],
+      "video_credits_try1_planned": 5,
+      "still_credits_try1_provisional_if_0cr": 0,
+      "still_credits_confirmed": true,
+      "video_credits_try1_standard_lite_ref": 5,
+      "video_price_status": "CONFIRMED_LIVE_2026-12-22_5CR_FLAT_LITE (CHIEF_ROW_CHANGES_v02.json)",
+      "still_price_status": "CONFIRMED_LIVE_2026-12-22_0CR_NANO_BANANA_2_1"
+    },
+    {
+      "id": "P5:05.1",
+      "scope": "part-05",
+      "aspect": "16:9",
+      "source_kind": "flow_veo_3_1_lite",
+      "model_label": "Veo 3.1 - Lite",
+      "clip_seconds": 6,
+      "start_still_needed": true,
+      "start_still_id": "STILL_P5_05_1_16x9",
+      "start_still_model": "Flow Image Nano Banana 2.1",
+      "approved_reusable_asset": null,
+      "reusable_asset_reason": "No approved HOS 137 video/still plates exist yet; distinct candidate generation budgeted per J6232 scope",
+      "references": [
+        {
+          "path": "00_Brand/Channel-Setup/style/long/001_how_did_we_discover_germs.jpg",
+          "role": "house_style_reference_16x9",
+          "exists": true,
+          "sha256": "4dab1c5420aea0b73db7b4c4c1ba4d363498ec0920b3182b02f6ea3db8734ddc"
+        },
+        {
+          "path": "01_Character/05_Generation-References/hos-explorer-reference-v01.jpg",
+          "role": "explorer_character_lock",
+          "exists": true,
+          "sha256": "24659dc1d761e9371de9411ca8b56cd5ad3e2587674a8cbdf66a3b84e451476d"
+        },
+        {
+          "path": "04_Generated-Clips/01_Raw/P5_04a_keep_frame.jpg (pending predecessor KEEP)",
+          "role": "continuity_set_reference",
+          "predecessor_row": "P5:04a",
+          "exists": false
+        }
+      ],
+      "video_credits_try1_planned": 5,
+      "still_credits_try1_provisional_if_0cr": 0,
+      "still_credits_confirmed": true,
+      "video_credits_try1_standard_lite_ref": 5,
+      "video_price_status": "CONFIRMED_LIVE_2026-12-22_5CR_FLAT_LITE (CHIEF_ROW_CHANGES_v02.json)",
+      "still_price_status": "CONFIRMED_LIVE_2026-12-22_0CR_NANO_BANANA_2_1"
+    },
+    {
+      "id": "P5:05.2",
+      "scope": "part-05",
+      "aspect": "16:9",
+      "source_kind": "flow_veo_3_1_lite",
+      "model_label": "Veo 3.1 - Lite",
+      "clip_seconds": 6,
+      "start_still_needed": true,
+      "start_still_id": "STILL_P5_05_2_16x9",
+      "start_still_model": "Flow Image Nano Banana 2.1",
+      "approved_reusable_asset": null,
+      "reusable_asset_reason": "No approved HOS 137 video/still plates exist yet; distinct candidate generation budgeted per J6232 scope",
+      "references": [
+        {
+          "path": "00_Brand/Channel-Setup/style/long/001_how_did_we_discover_germs.jpg",
+          "role": "house_style_reference_16x9",
+          "exists": true,
+          "sha256": "4dab1c5420aea0b73db7b4c4c1ba4d363498ec0920b3182b02f6ea3db8734ddc"
+        },
+        {
+          "path": "01_Character/05_Generation-References/hos-explorer-reference-v01.jpg",
+          "role": "explorer_character_lock",
+          "exists": true,
+          "sha256": "24659dc1d761e9371de9411ca8b56cd5ad3e2587674a8cbdf66a3b84e451476d"
+        },
+        {
+          "path": "04_Generated-Clips/01_Raw/P5_05.1_keep_frame.jpg (pending predecessor KEEP)",
+          "role": "continuity_set_reference",
+          "predecessor_row": "P5:05.1",
+          "exists": false
+        }
+      ],
+      "video_credits_try1_planned": 5,
+      "still_credits_try1_provisional_if_0cr": 0,
+      "still_credits_confirmed": true,
+      "video_credits_try1_standard_lite_ref": 5,
+      "video_price_status": "CONFIRMED_LIVE_2026-12-22_5CR_FLAT_LITE (CHIEF_ROW_CHANGES_v02.json)",
+      "still_price_status": "CONFIRMED_LIVE_2026-12-22_0CR_NANO_BANANA_2_1"
+    },
+    {
+      "id": "P5:05a.1",
+      "scope": "part-05",
+      "aspect": "16:9",
+      "source_kind": "flow_veo_3_1_lite",
+      "model_label": "Veo 3.1 - Lite",
+      "clip_seconds": 6,
+      "start_still_needed": true,
+      "start_still_id": "STILL_P5_05a_1_16x9",
+      "start_still_model": "Flow Image Nano Banana 2.1",
+      "approved_reusable_asset": null,
+      "reusable_asset_reason": "No approved HOS 137 video/still plates exist yet; distinct candidate generation budgeted per J6232 scope",
+      "references": [
+        {
+          "path": "00_Brand/Channel-Setup/style/long/001_how_did_we_discover_germs.jpg",
+          "role": "house_style_reference_16x9",
+          "exists": true,
+          "sha256": "4dab1c5420aea0b73db7b4c4c1ba4d363498ec0920b3182b02f6ea3db8734ddc"
+        }
+      ],
+      "video_credits_try1_planned": 5,
+      "still_credits_try1_provisional_if_0cr": 0,
+      "still_credits_confirmed": true,
+      "video_credits_try1_standard_lite_ref": 5,
+      "video_price_status": "CONFIRMED_LIVE_2026-12-22_5CR_FLAT_LITE (CHIEF_ROW_CHANGES_v02.json)",
+      "still_price_status": "CONFIRMED_LIVE_2026-12-22_0CR_NANO_BANANA_2_1"
+    },
+    {
+      "id": "P5:05a.2",
+      "scope": "part-05",
+      "aspect": "16:9",
+      "source_kind": "flow_veo_3_1_lite",
+      "model_label": "Veo 3.1 - Lite",
+      "clip_seconds": 8,
+      "start_still_needed": true,
+      "start_still_id": "STILL_P5_05a_2_16x9",
+      "start_still_model": "Flow Image Nano Banana 2.1",
+      "approved_reusable_asset": null,
+      "reusable_asset_reason": "No approved HOS 137 video/still plates exist yet; distinct candidate generation budgeted per J6232 scope",
+      "references": [
+        {
+          "path": "00_Brand/Channel-Setup/style/long/001_how_did_we_discover_germs.jpg",
+          "role": "house_style_reference_16x9",
+          "exists": true,
+          "sha256": "4dab1c5420aea0b73db7b4c4c1ba4d363498ec0920b3182b02f6ea3db8734ddc"
+        },
+        {
+          "path": "04_Generated-Clips/01_Raw/P5_05a.1_keep_frame.jpg (pending predecessor KEEP)",
+          "role": "continuity_set_reference",
+          "predecessor_row": "P5:05a.1",
+          "exists": false
+        }
+      ],
+      "video_credits_try1_planned": 5,
+      "still_credits_try1_provisional_if_0cr": 0,
+      "still_credits_confirmed": true,
+      "video_credits_try1_standard_lite_ref": 5,
+      "video_price_status": "CONFIRMED_LIVE_2026-12-22_5CR_FLAT_LITE (CHIEF_ROW_CHANGES_v02.json)",
+      "still_price_status": "CONFIRMED_LIVE_2026-12-22_0CR_NANO_BANANA_2_1"
+    },
+    {
+      "id": "P5:05a.3",
+      "scope": "part-05",
+      "aspect": "16:9",
+      "source_kind": "flow_veo_3_1_lite",
+      "model_label": "Veo 3.1 - Lite",
+      "clip_seconds": 8,
+      "start_still_needed": true,
+      "start_still_id": "STILL_P5_05a_3_16x9",
+      "start_still_model": "Flow Image Nano Banana 2.1",
+      "approved_reusable_asset": null,
+      "reusable_asset_reason": "No approved HOS 137 video/still plates exist yet; distinct candidate generation budgeted per J6232 scope",
+      "references": [
+        {
+          "path": "00_Brand/Channel-Setup/style/long/001_how_did_we_discover_germs.jpg",
+          "role": "house_style_reference_16x9",
+          "exists": true,
+          "sha256": "4dab1c5420aea0b73db7b4c4c1ba4d363498ec0920b3182b02f6ea3db8734ddc"
+        },
+        {
+          "path": "04_Generated-Clips/01_Raw/P5_05a.2_keep_frame.jpg (pending predecessor KEEP)",
+          "role": "continuity_set_reference",
+          "predecessor_row": "P5:05a.2",
+          "exists": false
+        }
+      ],
+      "video_credits_try1_planned": 5,
+      "still_credits_try1_provisional_if_0cr": 0,
+      "still_credits_confirmed": true,
+      "video_credits_try1_standard_lite_ref": 5,
+      "video_price_status": "CONFIRMED_LIVE_2026-12-22_5CR_FLAT_LITE (CHIEF_ROW_CHANGES_v02.json)",
+      "still_price_status": "CONFIRMED_LIVE_2026-12-22_0CR_NANO_BANANA_2_1"
+    },
+    {
+      "id": "P5:06",
+      "scope": "part-05",
+      "aspect": "16:9",
+      "source_kind": "chapter_or_end_card",
+      "model_label": "Edit / Code (no Flow generation)",
+      "clip_seconds": 0,
+      "start_still_needed": false,
+      "start_still_id": null,
+      "approved_reusable_asset": null,
+      "references": [],
+      "video_credits_try1_planned": 0,
+      "still_credits_try1_provisional_if_0cr": 0,
+      "still_credits_confirmed": true,
+      "video_credits_try1_standard_lite_ref": 0,
+      "price_status": "VERIFIED_0CR_EDIT_LOCAL"
+    },
+    {
+      "id": "S01:R1",
+      "scope": "S01",
+      "aspect": "9:16",
+      "source_kind": "flow_veo_3_1_lite",
+      "model_label": "Veo 3.1 - Lite",
+      "clip_seconds": 6,
+      "start_still_needed": true,
+      "start_still_id": "STILL_S01_R1_9x16",
+      "start_still_model": "Flow Image Nano Banana 2.1",
+      "approved_reusable_asset": null,
+      "reusable_asset_reason": "No approved HOS 137 Shorts video/still plates exist yet; budgeted as separate generation",
+      "references": [
+        {
+          "path": "00_Brand/Channel-Setup/style/shorts/hos_004_s01_how_small_cover_live_v06.jpg",
+          "role": "house_style_reference_9x16",
+          "exists": true,
+          "sha256": "4073a3b3c00ce8fbc75a823ee6a0f10b379c370118f67533601dbc38d6868e26"
+        }
+      ],
+      "video_credits_try1_planned": 5,
+      "still_credits_try1_provisional_if_0cr": 0,
+      "still_credits_confirmed": true,
+      "video_credits_try1_standard_lite_ref": 5,
+      "video_price_status": "CONFIRMED_LIVE_2026-12-22_5CR_FLAT_LITE (CHIEF_ROW_CHANGES_v02.json)",
+      "still_price_status": "CONFIRMED_LIVE_2026-12-22_0CR_NANO_BANANA_2_1"
+    },
+    {
+      "id": "S01:R2",
+      "scope": "S01",
+      "aspect": "9:16",
+      "source_kind": "code_graphic",
+      "model_label": "House code graphic (Python/Pillow/ffmpeg, GBP 0, 0 Flow credits)",
+      "clip_seconds": 4.0,
+      "start_still_needed": false,
+      "start_still_id": null,
+      "start_still_model": null,
+      "approved_reusable_asset": null,
+      "reusable_asset_reason": "No approved HOS 137 Shorts video/still plates exist yet; budgeted as separate generation",
+      "references": [
+        {
+          "path": "00_Brand/Channel-Setup/style/shorts/hos_004_s01_how_small_cover_live_v06.jpg",
+          "role": "house_style_reference_9x16",
+          "exists": true,
+          "sha256": "4073a3b3c00ce8fbc75a823ee6a0f10b379c370118f67533601dbc38d6868e26"
+        },
+        {
+          "path": "04_Generated-Clips/01_Raw/S01_R1_keep_frame.jpg (pending predecessor KEEP)",
+          "role": "continuity_set_reference",
+          "predecessor_row": "S01:R1",
+          "exists": false
+        }
+      ],
+      "video_credits_try1_planned": 0,
+      "still_credits_try1_provisional_if_0cr": 0,
+      "still_credits_confirmed": true,
+      "video_credits_try1_standard_lite_ref": 0,
+      "video_price_status": "GBP_0_ZERO_FLOW_CREDITS_CODE_GRAPHIC",
+      "still_price_status": "NOT_APPLICABLE_CODE_GRAPHIC",
+      "frames": 120,
+      "fps": 30,
+      "rendered_asset": {
+        "job": "J6899",
+        "nas_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/137_Accidental-Inventions-That-Changed-The-World/07_Edit-Project/J6899_code_graphics_v01/hos137_s01_r2_v01.mp4",
+        "file": "hos137_s01_r2_v01.mp4",
+        "sha256": "c922187ebcf5a026fca6a4f9e9a83aff93c9eb960e97d9b475af435e7cddffbf",
+        "bytes": 1515834,
+        "size": [
+          1080,
+          1920
+        ],
+        "frames": 120,
+        "actual_dur_s": 4.0,
+        "stills": [
+          {
+            "t_s": 0.45,
+            "name": "hos137_s01_r2_v01_t00.45.jpg",
+            "sha256": "4635759f35048a457d14495874a31c5c8926eab46ee4da02f8f633061b65e40c",
+            "bytes": 224776
+          },
+          {
+            "t_s": 1.25,
+            "name": "hos137_s01_r2_v01_t01.25.jpg",
+            "sha256": "76d58f01d4fed79b482fcef266bffc6045ae842894100af90672fc9403197d2f",
+            "bytes": 252453
+          },
+          {
+            "t_s": 2.35,
+            "name": "hos137_s01_r2_v01_t02.35.jpg",
+            "sha256": "94a82758c1dfa9656e48ee24218186c650798c4430ec3017197a39b4086b74a3",
+            "bytes": 252708
+          },
+          {
+            "t_s": 3.6,
+            "name": "hos137_s01_r2_v01_t03.60.jpg",
+            "sha256": "b9e463bb0da368b94b45731304b497ac339eb53f71657e6eedef07fb881bf983",
+            "bytes": 246243
+          }
+        ],
+        "qa_status": "PENDING_NON_MAKER_QA"
+      },
+      "chief_row_change_note": "Our own full-bleed vertical 9:16 animated graphic: the 10 kΩ and 1 MΩ resistors with our bands, '10 kΩ → 1 MΩ' then 'x100', text inside the 16:9 centre band, no static hold over 4.0 s. It absorbs S01:OV02 (dropped), so the values are not doubled."
+    },
+    {
+      "id": "S01:R3",
+      "scope": "S01",
+      "aspect": "9:16",
+      "source_kind": "flow_veo_3_1_lite",
+      "model_label": "Veo 3.1 - Lite",
+      "clip_seconds": 6,
+      "start_still_needed": true,
+      "start_still_id": "STILL_S01_R3_9x16",
+      "start_still_model": "Flow Image Nano Banana 2.1",
+      "approved_reusable_asset": null,
+      "reusable_asset_reason": "No approved HOS 137 Shorts video/still plates exist yet; budgeted as separate generation",
+      "references": [
+        {
+          "path": "00_Brand/Channel-Setup/style/shorts/hos_004_s01_how_small_cover_live_v06.jpg",
+          "role": "house_style_reference_9x16",
+          "exists": true,
+          "sha256": "4073a3b3c00ce8fbc75a823ee6a0f10b379c370118f67533601dbc38d6868e26"
+        },
+        {
+          "path": "04_Generated-Clips/01_Raw/S01_R2_keep_frame.jpg (pending predecessor KEEP)",
+          "role": "continuity_set_reference",
+          "predecessor_row": "S01:R2",
+          "exists": false
+        }
+      ],
+      "video_credits_try1_planned": 5,
+      "still_credits_try1_provisional_if_0cr": 0,
+      "still_credits_confirmed": true,
+      "video_credits_try1_standard_lite_ref": 5,
+      "video_price_status": "CONFIRMED_LIVE_2026-12-22_5CR_FLAT_LITE (CHIEF_ROW_CHANGES_v02.json)",
+      "still_price_status": "CONFIRMED_LIVE_2026-12-22_0CR_NANO_BANANA_2_1"
+    },
+    {
+      "id": "S01:R4",
+      "scope": "S01",
+      "aspect": "9:16",
+      "source_kind": "flow_veo_3_1_lite",
+      "model_label": "Veo 3.1 - Lite",
+      "clip_seconds": 8,
+      "start_still_needed": true,
+      "start_still_id": "STILL_S01_R4_9x16",
+      "start_still_model": "Flow Image Nano Banana 2.1",
+      "approved_reusable_asset": null,
+      "reusable_asset_reason": "No approved HOS 137 Shorts video/still plates exist yet; budgeted as separate generation",
+      "references": [
+        {
+          "path": "00_Brand/Channel-Setup/style/shorts/hos_004_s01_how_small_cover_live_v06.jpg",
+          "role": "house_style_reference_9x16",
+          "exists": true,
+          "sha256": "4073a3b3c00ce8fbc75a823ee6a0f10b379c370118f67533601dbc38d6868e26"
+        }
+      ],
+      "video_credits_try1_planned": 5,
+      "still_credits_try1_provisional_if_0cr": 0,
+      "still_credits_confirmed": true,
+      "video_credits_try1_standard_lite_ref": 5,
+      "video_price_status": "CONFIRMED_LIVE_2026-12-22_5CR_FLAT_LITE (CHIEF_ROW_CHANGES_v02.json)",
+      "still_price_status": "CONFIRMED_LIVE_2026-12-22_0CR_NANO_BANANA_2_1"
+    },
+    {
+      "id": "S01:LOOP",
+      "scope": "S01",
+      "aspect": "9:16",
+      "source_kind": "reuse_frame0",
+      "model_label": "Edit reuse (R4 tail + R1 Frame-0 [0.00-0.30s])",
+      "clip_seconds": 0,
+      "start_still_needed": false,
+      "start_still_id": null,
+      "approved_reusable_asset": {
+        "source_row": "S01:R1",
+        "source_interval_s": [
+          0.0,
+          0.3
+        ],
+        "exists": false,
+        "note": "Generated by R1 above; reused in edit"
+      },
+      "references": [],
+      "video_credits_try1_planned": 0,
+      "still_credits_try1_provisional_if_0cr": 0,
+      "still_credits_confirmed": true,
+      "video_credits_try1_standard_lite_ref": 0,
+      "price_status": "VERIFIED_0CR_EDIT_REUSE"
+    },
+    {
+      "id": "S02:R1",
+      "scope": "S02",
+      "aspect": "9:16",
+      "source_kind": "flow_veo_3_1_lite",
+      "model_label": "Veo 3.1 - Lite",
+      "clip_seconds": 8,
+      "start_still_needed": true,
+      "start_still_id": "STILL_S02_R1_9x16",
+      "start_still_model": "Flow Image Nano Banana 2.1",
+      "approved_reusable_asset": null,
+      "reusable_asset_reason": "No approved HOS 137 Shorts video/still plates exist yet; budgeted as separate generation",
+      "references": [
+        {
+          "path": "00_Brand/Channel-Setup/style/shorts/hos_004_s01_how_small_cover_live_v06.jpg",
+          "role": "house_style_reference_9x16",
+          "exists": true,
+          "sha256": "4073a3b3c00ce8fbc75a823ee6a0f10b379c370118f67533601dbc38d6868e26"
+        }
+      ],
+      "video_credits_try1_planned": 5,
+      "still_credits_try1_provisional_if_0cr": 0,
+      "still_credits_confirmed": true,
+      "video_credits_try1_standard_lite_ref": 5,
+      "video_price_status": "CONFIRMED_LIVE_2026-12-22_5CR_FLAT_LITE (CHIEF_ROW_CHANGES_v02.json)",
+      "still_price_status": "CONFIRMED_LIVE_2026-12-22_0CR_NANO_BANANA_2_1"
+    },
+    {
+      "id": "S02:R2",
+      "scope": "S02",
+      "aspect": "9:16",
+      "source_kind": "code_graphic",
+      "model_label": "House code graphic (Python/Pillow/ffmpeg, GBP 0, 0 Flow credits)",
+      "clip_seconds": 5.2333,
+      "start_still_needed": false,
+      "start_still_id": null,
+      "start_still_model": null,
+      "approved_reusable_asset": null,
+      "reusable_asset_reason": "No approved HOS 137 Shorts video/still plates exist yet; budgeted as separate generation",
+      "references": [
+        {
+          "path": "00_Brand/Channel-Setup/style/shorts/hos_004_s01_how_small_cover_live_v06.jpg",
+          "role": "house_style_reference_9x16",
+          "exists": true,
+          "sha256": "4073a3b3c00ce8fbc75a823ee6a0f10b379c370118f67533601dbc38d6868e26"
+        }
+      ],
+      "video_credits_try1_planned": 0,
+      "still_credits_try1_provisional_if_0cr": 0,
+      "still_credits_confirmed": true,
+      "video_credits_try1_standard_lite_ref": 0,
+      "video_price_status": "GBP_0_ZERO_FLOW_CREDITS_CODE_GRAPHIC",
+      "still_price_status": "NOT_APPLICABLE_CODE_GRAPHIC",
+      "frames": 157,
+      "fps": 30,
+      "rendered_asset": {
+        "job": "J6899",
+        "nas_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/137_Accidental-Inventions-That-Changed-The-World/07_Edit-Project/J6899_code_graphics_v01/hos137_s02_r2_v01.mp4",
+        "file": "hos137_s02_r2_v01.mp4",
+        "sha256": "ca5f6b0dd106acf61ffeda14ce02ad016765d40e272bdc52cb5013b64ea3879a",
+        "bytes": 1791674,
+        "size": [
+          1080,
+          1920
+        ],
+        "frames": 157,
+        "actual_dur_s": 5.2333,
+        "stills": [
+          {
+            "t_s": 0.8,
+            "name": "hos137_s02_r2_v01_t00.80.jpg",
+            "sha256": "62f636b4d6833ff1c027394e8ebcb737d40444a5ea484a006834cabb0398fd9a",
+            "bytes": 361793
+          },
+          {
+            "t_s": 2.3,
+            "name": "hos137_s02_r2_v01_t02.30.jpg",
+            "sha256": "029f26594509456ddee54158297fda9b586f55e70492fd941283b18abeac5ed7",
+            "bytes": 363137
+          },
+          {
+            "t_s": 3.95,
+            "name": "hos137_s02_r2_v01_t03.95.jpg",
+            "sha256": "36d3c3652636d1d3ec5662e35ca27478abe98c4f98823cd7c85a8503fd0eb0da",
+            "bytes": 365737
+          },
+          {
+            "t_s": 4.9,
+            "name": "hos137_s02_r2_v01_t04.90.jpg",
+            "sha256": "69a33d5124478ef5317c24063a861a1e41441ed61c5fcb8cbbbf0e49df53c175",
+            "bytes": 379373
+          }
+        ],
+        "qa_status": "PENDING_NON_MAKER_QA"
+      },
+      "chief_row_change_note": "Our own vertical graphic: the spheres lifting off the paper fibres, round and clean."
+    },
+    {
+      "id": "S02:R3",
+      "scope": "S02",
+      "aspect": "9:16",
+      "source_kind": "flow_veo_3_1_lite",
+      "model_label": "Veo 3.1 - Lite",
+      "clip_seconds": 8,
+      "start_still_needed": true,
+      "start_still_id": "STILL_S02_R3_9x16",
+      "start_still_model": "Flow Image Nano Banana 2.1",
+      "approved_reusable_asset": null,
+      "reusable_asset_reason": "No approved HOS 137 Shorts video/still plates exist yet; budgeted as separate generation",
+      "references": [
+        {
+          "path": "00_Brand/Channel-Setup/style/shorts/hos_004_s01_how_small_cover_live_v06.jpg",
+          "role": "house_style_reference_9x16",
+          "exists": true,
+          "sha256": "4073a3b3c00ce8fbc75a823ee6a0f10b379c370118f67533601dbc38d6868e26"
+        }
+      ],
+      "video_credits_try1_planned": 5,
+      "still_credits_try1_provisional_if_0cr": 0,
+      "still_credits_confirmed": true,
+      "video_credits_try1_standard_lite_ref": 5,
+      "video_price_status": "CONFIRMED_LIVE_2026-12-22_5CR_FLAT_LITE (CHIEF_ROW_CHANGES_v02.json)",
+      "still_price_status": "CONFIRMED_LIVE_2026-12-22_0CR_NANO_BANANA_2_1"
+    },
+    {
+      "id": "S02:R4",
+      "scope": "S02",
+      "aspect": "9:16",
+      "source_kind": "flow_veo_3_1_lite",
+      "model_label": "Veo 3.1 - Lite",
+      "clip_seconds": 8,
+      "start_still_needed": true,
+      "start_still_id": "STILL_S02_R4_9x16",
+      "start_still_model": "Flow Image Nano Banana 2.1",
+      "approved_reusable_asset": null,
+      "reusable_asset_reason": "No approved HOS 137 Shorts video/still plates exist yet; budgeted as separate generation",
+      "references": [
+        {
+          "path": "00_Brand/Channel-Setup/style/shorts/hos_004_s01_how_small_cover_live_v06.jpg",
+          "role": "house_style_reference_9x16",
+          "exists": true,
+          "sha256": "4073a3b3c00ce8fbc75a823ee6a0f10b379c370118f67533601dbc38d6868e26"
+        }
+      ],
+      "video_credits_try1_planned": 5,
+      "still_credits_try1_provisional_if_0cr": 0,
+      "still_credits_confirmed": true,
+      "video_credits_try1_standard_lite_ref": 5,
+      "video_price_status": "CONFIRMED_LIVE_2026-12-22_5CR_FLAT_LITE (CHIEF_ROW_CHANGES_v02.json)",
+      "still_price_status": "CONFIRMED_LIVE_2026-12-22_0CR_NANO_BANANA_2_1"
+    },
+    {
+      "id": "S02:LOOP",
+      "scope": "S02",
+      "aspect": "9:16",
+      "source_kind": "reuse_frame0",
+      "model_label": "Edit reuse (R4 tail + R1 Frame-0 [0.00-0.30s])",
+      "clip_seconds": 0,
+      "start_still_needed": false,
+      "start_still_id": null,
+      "approved_reusable_asset": {
+        "source_row": "S02:R1",
+        "source_interval_s": [
+          0.0,
+          0.3
+        ],
+        "exists": false,
+        "note": "Generated by R1 above; reused in edit"
+      },
+      "references": [],
+      "video_credits_try1_planned": 0,
+      "still_credits_try1_provisional_if_0cr": 0,
+      "still_credits_confirmed": true,
+      "video_credits_try1_standard_lite_ref": 0,
+      "price_status": "VERIFIED_0CR_EDIT_REUSE"
+    }
+  ],
+  "task": "J6899",
+  "governed_by": "07_Edit-Project/CHIEF_ROW_CHANGES_v02.json (HOS PR #1263, d4dfebe4)",
+  "overlay_timeline": "07_Edit-Project/OVERLAY_TIMELINE_v05.json",
+  "code_graphics_manifest": "07_Edit-Project/CODE_GRAPHICS_MANIFEST_v01_J6899.json",
+  "overlay_changes": {
+    "P1:OV06": {
+      "action": "dropped",
+      "why": "absorbed into the P1:04b.2 graphic (Chief J6867 fault 5)"
+    },
+    "P1:OV07": {
+      "action": "moved",
+      "was": {
+        "film_in_s": 39.4,
+        "film_out_s": 42.2
+      },
+      "now": {
+        "film_in_s": 41.95,
+        "film_out_s": 43.55,
+        "duration_s": 1.6,
+        "spans_rows": [
+          "P1:04c.1"
+        ],
+        "crosses_cut": false
+      },
+      "why": "clear of the P1:04b.2 graphic (37.45-41.89 s) and ends before P1:OV08 at 43.70 s"
+    },
+    "S01:OV02": {
+      "action": "dropped",
+      "why": "absorbed into the S01:R2 graphic (Chief J6867 fault 5)"
+    }
+  }
+}

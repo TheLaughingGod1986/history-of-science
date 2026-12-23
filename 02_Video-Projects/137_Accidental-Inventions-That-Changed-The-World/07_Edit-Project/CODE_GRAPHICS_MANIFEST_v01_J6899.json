@@ -1,0 +1,317 @@
+{
+  "job": "J6899",
+  "film": "137",
+  "slug": "137_Accidental-Inventions-That-Changed-The-World",
+  "version": "v01",
+  "by": "gemini",
+  "gbp": 0,
+  "flow_credits": 0,
+  "fps": 30,
+  "chief_row_changes": "07_Edit-Project/CHIEF_ROW_CHANGES_v02.json",
+  "overlay_timeline_v05": "07_Edit-Project/OVERLAY_TIMELINE_v05.json",
+  "asset_manifest_v05": "07_Edit-Project/ASSET_MANIFEST_v05.json",
+  "nas_output_dir": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/137_Accidental-Inventions-That-Changed-The-World/07_Edit-Project/J6899_code_graphics_v01",
+  "counts": {
+    "code_graphics": 4,
+    "long_16x9": 2,
+    "short_9x16": 2,
+    "stills": 16,
+    "contact_sheets": 2
+  },
+  "overlay_changes_applied": {
+    "P1:OV06": {
+      "action": "dropped",
+      "absorbed_into": "P1:04b.2",
+      "why": "absorbed into P1:04b.2 code graphic (Chief J6867 fault 5)"
+    },
+    "P1:OV07": {
+      "action": "moved",
+      "was": {
+        "film_in_s": 39.4,
+        "film_out_s": 42.2
+      },
+      "now": {
+        "film_in_s": 41.95,
+        "film_out_s": 43.55,
+        "duration_s": 1.6,
+        "spans_rows": [
+          "P1:04c.1"
+        ],
+        "crosses_cut": false
+      },
+      "why": "clear of P1:04b.2 graphic (37.45-41.89 s) and ends before P1:OV08 at 43.70 s"
+    },
+    "S01:OV02": {
+      "action": "dropped",
+      "absorbed_into": "S01:R2",
+      "why": "absorbed into S01:R2 code graphic (Chief J6867 fault 5)"
+    }
+  },
+  "rows": [
+    {
+      "row": "P1:04b.2",
+      "scope": "part-01",
+      "aspect": "16:9",
+      "size": [
+        1920,
+        1080
+      ],
+      "source_kind": "code_graphic",
+      "vo_in_s": 37.45,
+      "vo_out_s": 41.89,
+      "target_dur_s": 4.44,
+      "actual_dur_s": 4.4333,
+      "frames": 133,
+      "fps": 30,
+      "spoken": "thousand ohm resistor, one hundred times too large.",
+      "label": "Two hand-inked resistors: 1 MΩ (Brown-Black-Green-Gold) installed vs 10 kΩ (Brown-Black-Orange-Gold) intended; NO x100 text; absorbs P1:OV06",
+      "file": "hos137_p1_04b_2_v01.mp4",
+      "sha256": "6cfad3460a096c11df18abca5b989a04e937ab81c788e1b54876572d48f12d98",
+      "bytes": 1507058,
+      "stills": [
+        {
+          "t_s": 0.4,
+          "name": "hos137_p1_04b_2_v01_t00.40.jpg",
+          "sha256": "63db796f8cd3387ee91d4e65129d698936d68626f3298224a29e4e897605a5ff",
+          "bytes": 149047
+        },
+        {
+          "t_s": 1.35,
+          "name": "hos137_p1_04b_2_v01_t01.35.jpg",
+          "sha256": "e4486ea1b8e081e74104770ae95c7bdbb13a39b939570065b10c7c49b1482e0c",
+          "bytes": 182428
+        },
+        {
+          "t_s": 2.55,
+          "name": "hos137_p1_04b_2_v01_t02.55.jpg",
+          "sha256": "b77b87683f13e33e6590567a069d5cbcb19efbabc1edcf09ee289da308b5ce3c",
+          "bytes": 204543
+        },
+        {
+          "t_s": 3.85,
+          "name": "hos137_p1_04b_2_v01_t03.85.jpg",
+          "sha256": "74047bdc6e7bb90a87cef2b8dd0ac90725294fd382d510f423e6aef3aa9d3e9c",
+          "bytes": 202126
+        }
+      ],
+      "min_mean_luma": 75.4,
+      "min_p95_luma": 82.2,
+      "qa": {
+        "status": "PENDING_NON_MAKER_QA",
+        "maker_self_checks": {
+          "ffprobe_30fps_cfr_silent_bt709": "PASS",
+          "near_black_gate": "PASS",
+          "max_static_hold_s": 0.73,
+          "static_hold_under_4s": true,
+          "no_x100_text": "PASS (verified absent; P1:OV07 carries '100× larger resistor' on P1:04c.1)"
+        }
+      }
+    },
+    {
+      "row": "P5:02c.3",
+      "scope": "part-05",
+      "aspect": "16:9",
+      "size": [
+        1920,
+        1080
+      ],
+      "source_kind": "code_graphic",
+      "vo_in_s": 27.58,
+      "vo_out_s": 32.38,
+      "target_dur_s": 4.8,
+      "actual_dur_s": 4.8,
+      "frames": 144,
+      "fps": 30,
+      "spoken": "holding paper gently, then peeling clean without residue.",
+      "label": "Animated cross-section: golden adhesive strip lifting cleanly off paper fibres, all 16 microspheres on upper sheet, lower page spotless",
+      "file": "hos137_p5_02c_3_v01.mp4",
+      "sha256": "3c01f6d6582298df9b4fcde4fafc264420a40335fb2642481688c66407653809",
+      "bytes": 1590490,
+      "stills": [
+        {
+          "t_s": 0.85,
+          "name": "hos137_p5_02c_3_v01_t00.85.jpg",
+          "sha256": "bccd54ecc0466b3b7416369c3124330c31a9546ef755de9f47616c7751985421",
+          "bytes": 234491
+        },
+        {
+          "t_s": 2.55,
+          "name": "hos137_p5_02c_3_v01_t02.55.jpg",
+          "sha256": "87167165edf7be84f27dc69b52b36af376a061a64cdebc19aeb521cf6b98a359",
+          "bytes": 235748
+        },
+        {
+          "t_s": 3.45,
+          "name": "hos137_p5_02c_3_v01_t03.45.jpg",
+          "sha256": "2c45b3cf73fc16a23975e26c4d28a1dd27f6f5d42fcaa71cd9481181fd0df839",
+          "bytes": 244918
+        },
+        {
+          "t_s": 4.35,
+          "name": "hos137_p5_02c_3_v01_t04.35.jpg",
+          "sha256": "8e9b929726f0923aef91c51f57e087b3e6200ef4bb9f2b3c271479582f626c51",
+          "bytes": 249390
+        }
+      ],
+      "min_mean_luma": 87.1,
+      "min_p95_luma": 190.8,
+      "qa": {
+        "status": "PENDING_NON_MAKER_QA",
+        "maker_self_checks": {
+          "ffprobe_30fps_cfr_silent_bt709": "PASS",
+          "near_black_gate": "PASS",
+          "max_static_hold_s": 0.77,
+          "static_hold_under_4s": true
+        }
+      }
+    },
+    {
+      "row": "S01:R2",
+      "scope": "S01",
+      "aspect": "9:16",
+      "size": [
+        1080,
+        1920
+      ],
+      "source_kind": "code_graphic",
+      "vo_in_s": 4.46,
+      "vo_out_s": 8.46,
+      "target_dur_s": 4.0,
+      "actual_dur_s": 4.0,
+      "frames": 120,
+      "fps": 30,
+      "spoken": "Greatbatch grabbed 100 times the resistance.",
+      "label": "Full-bleed 9:16 resistors (10 kΩ Brown-Black-Orange-Gold & 1 MΩ Brown-Black-Green-Gold), staged '10 kΩ → 1 MΩ' then '×100' inside 16:9 centre band; absorbs S01:OV02",
+      "file": "hos137_s01_r2_v01.mp4",
+      "sha256": "c922187ebcf5a026fca6a4f9e9a83aff93c9eb960e97d9b475af435e7cddffbf",
+      "bytes": 1515834,
+      "stills": [
+        {
+          "t_s": 0.45,
+          "name": "hos137_s01_r2_v01_t00.45.jpg",
+          "sha256": "4635759f35048a457d14495874a31c5c8926eab46ee4da02f8f633061b65e40c",
+          "bytes": 224776
+        },
+        {
+          "t_s": 1.25,
+          "name": "hos137_s01_r2_v01_t01.25.jpg",
+          "sha256": "76d58f01d4fed79b482fcef266bffc6045ae842894100af90672fc9403197d2f",
+          "bytes": 252453
+        },
+        {
+          "t_s": 2.35,
+          "name": "hos137_s01_r2_v01_t02.35.jpg",
+          "sha256": "94a82758c1dfa9656e48ee24218186c650798c4430ec3017197a39b4086b74a3",
+          "bytes": 252708
+        },
+        {
+          "t_s": 3.6,
+          "name": "hos137_s01_r2_v01_t03.60.jpg",
+          "sha256": "b9e463bb0da368b94b45731304b497ac339eb53f71657e6eedef07fb881bf983",
+          "bytes": 246243
+        }
+      ],
+      "min_mean_luma": 77.9,
+      "min_p95_luma": 83.5,
+      "qa": {
+        "status": "PENDING_NON_MAKER_QA",
+        "maker_self_checks": {
+          "ffprobe_30fps_cfr_silent_bt709": "PASS",
+          "near_black_gate": "PASS",
+          "max_static_hold_s": 0.13,
+          "static_hold_under_4s": true,
+          "gate_shorts_open_full_bleed": {
+            "verdict": "PASS",
+            "frame0_fails": 0,
+            "clip_fails": 0,
+            "clip_warns": 0,
+            "min_sharp_top": 0.165,
+            "min_sharp_bottom": 0.166
+          },
+          "centre_band_16x9_text_enforced": "PASS (all text asserted inside y in [656.25, 1263.75])"
+        }
+      }
+    },
+    {
+      "row": "S02:R2",
+      "scope": "S02",
+      "aspect": "9:16",
+      "size": [
+        1080,
+        1920
+      ],
+      "source_kind": "code_graphic",
+      "vo_in_s": 3.16,
+      "vo_out_s": 8.38,
+      "target_dur_s": 5.22,
+      "actual_dur_s": 5.2333,
+      "frames": 157,
+      "fps": 30,
+      "spoken": "Spencer Silver's microscopic spheres peeled cleanly away.",
+      "label": "Full-bleed 9:16 cross-section of 12 round microspheres lifting cleanly off woven paper fibres, centre-band hero framing, zero teach overlay",
+      "file": "hos137_s02_r2_v01.mp4",
+      "sha256": "ca5f6b0dd106acf61ffeda14ce02ad016765d40e272bdc52cb5013b64ea3879a",
+      "bytes": 1791674,
+      "stills": [
+        {
+          "t_s": 0.8,
+          "name": "hos137_s02_r2_v01_t00.80.jpg",
+          "sha256": "62f636b4d6833ff1c027394e8ebcb737d40444a5ea484a006834cabb0398fd9a",
+          "bytes": 361793
+        },
+        {
+          "t_s": 2.3,
+          "name": "hos137_s02_r2_v01_t02.30.jpg",
+          "sha256": "029f26594509456ddee54158297fda9b586f55e70492fd941283b18abeac5ed7",
+          "bytes": 363137
+        },
+        {
+          "t_s": 3.95,
+          "name": "hos137_s02_r2_v01_t03.95.jpg",
+          "sha256": "36d3c3652636d1d3ec5662e35ca27478abe98c4f98823cd7c85a8503fd0eb0da",
+          "bytes": 365737
+        },
+        {
+          "t_s": 4.9,
+          "name": "hos137_s02_r2_v01_t04.90.jpg",
+          "sha256": "69a33d5124478ef5317c24063a861a1e41441ed61c5fcb8cbbbf0e49df53c175",
+          "bytes": 379373
+        }
+      ],
+      "min_mean_luma": 107.8,
+      "min_p95_luma": 200.6,
+      "qa": {
+        "status": "PENDING_NON_MAKER_QA",
+        "maker_self_checks": {
+          "ffprobe_30fps_cfr_silent_bt709": "PASS",
+          "near_black_gate": "PASS",
+          "max_static_hold_s": 0.5,
+          "static_hold_under_4s": true,
+          "gate_shorts_open_full_bleed": {
+            "verdict": "PASS",
+            "frame0_fails": 0,
+            "clip_fails": 0,
+            "clip_warns": 0,
+            "min_sharp_top": 0.184,
+            "min_sharp_bottom": 0.632
+          },
+          "centre_band_16x9_text_enforced": "PASS (zero teach-overlay text per J6183/J6033 lock)"
+        }
+      }
+    }
+  ],
+  "contact_sheets": [
+    {
+      "name": "STILLS_SHEET_16x9_v01.jpg",
+      "sha256": "4978452b3f67dadbf717d7fb5ed1e86e550bde8bd39b2dfc470b758bc11eb610",
+      "bytes": 423129,
+      "aspect": "16:9"
+    },
+    {
+      "name": "STILLS_SHEET_9x16_v01.jpg",
+      "sha256": "ea21de96adad592acbb0647a3d6e49a2f7eb5b9058fa1420551d918a6b5ca22b",
+      "bytes": 496080,
+      "aspect": "9:16"
+    }
+  ]
+}
