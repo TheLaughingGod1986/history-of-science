@@ -1,0 +1,1319 @@
+{
+ "film": "128",
+ "job": "J6925",
+ "supersedes": "CLIP_DECISIONS_v01.json (J6860, PR #1280)",
+ "checker": "claudecode (did not make the clips; maker gemini J6859 and J6924)",
+ "at": "2026-12-23",
+ "clips": "NAS studio-live/History Of Science/02_Video-Projects/128_.../04_Generated-Clips/clips_v01, CLIPS_MANIFEST_v01.json (104 rows, 520 credits); retry takes t02 for N6:AC_WAVEa, P5:03f, P4:04b from J6924 (PR #1287), 15 credits",
+ "rule": "CHIEF_RULING_PICTURES_v03.md + CHIEF_ROW_CHANGES_v03.json (use_s from the changes file where listed, else the v03 plate edit_dur_s; P4:04b covers P4:04c, P5:02c covers P5:02d)",
+ "method": "Each _silent.mp4 decoded at 8 fps: a 0.5 s frame sheet of the whole 8 s (unused seconds dimmed) and a six-frame strip of the used span, both beside the spoken line; frame-difference, freeze and luma-step numbers for every frame in the used span. Stills only, no motion playback claimed. Flagged rows opened full size. J6925 re-ran the same J6860 builder on the 3 t02 clips (silent sha256 checked against the J6924 manifest), opened full-size frames, and compared N6:AC_WAVEa t01 vs t02 at 3.5 s.",
+ "seconds": "Every row uses the clip from 0.00 s for its edit length (use_s). No freeze found in any used span; the largest luma steps (P1:01b, P6:04a) are camera moves past light, not flicker.",
+ "counts": {
+  "clips_checked": 104,
+  "KEEP": 104,
+  "FIX": 0,
+  "rechecked_in_J6925": 3
+ },
+ "rows_kept_of_154": {
+  "clip_rows_kept": 104,
+  "covered_rows": "P5:02d kept with P5:02c; P4:04c kept with P4:04b",
+  "note": "All 104 clip rows KEEP; diagrams, cards and archive rows were all KEEP after J6902. Picture rows are complete for assembly (J6862)."
+ },
+ "credits": {
+  "spent_by_J6859": 520,
+  "fix_retries_J6924": 15,
+  "total": 535,
+  "limit": 600
+ },
+ "rows": {
+  "N1:LAMPa": {
+   "clip": "N1_LAMPa_lite8s_t01_silent.mp4",
+   "take": 1,
+   "spoken": "So how could you shrink the wire, cut the wasted heat,",
+   "use_s": "0.00-3.56",
+   "metrics_8fps": {
+    "max_frame_diff": 3.63,
+    "longest_freeze_s": 0.0,
+    "max_luma_step": 0.36
+   },
+   "decision": "KEEP"
+  },
+  "N1:LAMPb": {
+   "clip": "N1_LAMPb_lite8s_t01_silent.mp4",
+   "take": 1,
+   "spoken": "and still power a safe bedside lamp?",
+   "use_s": "0.00-2.82",
+   "metrics_8fps": {
+    "max_frame_diff": 7.8,
+    "longest_freeze_s": 0.0,
+    "max_luma_step": 0.9
+   },
+   "decision": "KEEP",
+   "note": "Light dust motes; few and steady, kept."
+  },
+  "N1:STATIONS": {
+   "clip": "N1_STATIONS_lite8s_t01_silent.mp4",
+   "take": 1,
+   "spoken": "Edison would have needed a power station in every neighborhood.",
+   "use_s": "0.00-3.98",
+   "metrics_8fps": {
+    "max_frame_diff": 12.12,
+    "longest_freeze_s": 0.0,
+    "max_luma_step": 0.6
+   },
+   "decision": "KEEP"
+  },
+  "N2:INDUCTIONc": {
+   "clip": "N2_INDUCTIONc_lite8s_t01_silent.mp4",
+   "take": 1,
+   "spoken": "Because it reverses direction repeatedly, its shifting magnetic field",
+   "use_s": "0.00-4.63",
+   "metrics_8fps": {
+    "max_frame_diff": 6.52,
+    "longest_freeze_s": 0.0,
+    "max_luma_step": 1.35
+   },
+   "decision": "KEEP"
+  },
+  "N2:SAFETYa": {
+   "clip": "N2_SAFETYa_lite8s_t01_silent.mp4",
+   "take": 1,
+   "spoken": "The catch was safety. You cannot feed thousands of volts straight into a house lamp.",
+   "use_s": "0.00-5.58",
+   "metrics_8fps": {
+    "max_frame_diff": 7.92,
+    "longest_freeze_s": 0.0,
+    "max_luma_step": 1.63
+   },
+   "decision": "KEEP"
+  },
+  "N2:SAFETYb": {
+   "clip": "N2_SAFETYb_lite8s_t01_silent.mp4",
+   "take": 1,
+   "spoken": "You needed to step voltage up for travel and safely down at the door.",
+   "use_s": "0.00-5.84",
+   "metrics_8fps": {
+    "max_frame_diff": 4.12,
+    "longest_freeze_s": 0.0,
+    "max_luma_step": 0.56
+   },
+   "decision": "KEEP"
+  },
+  "N3:BOTHa": {
+   "clip": "N3_BOTHa_lite8s_t01_silent.mp4",
+   "take": 1,
+   "spoken": "Now alternating current had both transformers and a rugged factory motor.",
+   "use_s": "0.00-5.42",
+   "metrics_8fps": {
+    "max_frame_diff": 6.44,
+    "longest_freeze_s": 0.0,
+    "max_luma_step": 0.73
+   },
+   "decision": "KEEP"
+  },
+  "N3:BOTHb": {
+   "clip": "N3_BOTHb_lite8s_t02_silent.mp4",
+   "take": 2,
+   "spoken": "Surely Edison would switch sides. Case closed?",
+   "use_s": "0.00-3.90",
+   "metrics_8fps": {
+    "max_frame_diff": 2.63,
+    "longest_freeze_s": 0.0,
+    "max_luma_step": 0.31
+   },
+   "decision": "KEEP"
+  },
+  "N3:ROTATINGb": {
+   "clip": "N3_ROTATINGb_lite8s_t01_silent.mp4",
+   "take": 1,
+   "spoken": "field that dragged a metal rotor round automatically. No sliding brushes,",
+   "use_s": "0.00-5.71",
+   "metrics_8fps": {
+    "max_frame_diff": 3.8,
+    "longest_freeze_s": 0.0,
+    "max_luma_step": 0.59
+   },
+   "decision": "KEEP",
+   "note": "Faint smoke wisps rise from about 3.3 s; slight, kept."
+  },
+  "N3:ROTATINGc": {
+   "clip": "N3_ROTATINGc_lite8s_t01_silent.mp4",
+   "take": 1,
+   "spoken": "no sparks, quiet, relentless torque.",
+   "use_s": "0.00-4.86",
+   "metrics_8fps": {
+    "max_frame_diff": 5.6,
+    "longest_freeze_s": 0.0,
+    "max_luma_step": 0.65
+   },
+   "decision": "KEEP"
+  },
+  "N4:FACEOFFa": {
+   "clip": "N4_FACEOFFa_lite8s_t01_silent.mp4",
+   "take": 1,
+   "spoken": "Now Westinghouse and General Electric faced off for America’s grandest stage.",
+   "use_s": "0.00-5.55",
+   "metrics_8fps": {
+    "max_frame_diff": 9.84,
+    "longest_freeze_s": 0.0,
+    "max_luma_step": 0.68
+   },
+   "decision": "KEEP"
+  },
+  "N4:FACEOFFb": {
+   "clip": "N4_FACEOFFb_lite8s_t01_silent.mp4",
+   "take": 1,
+   "spoken": "Who would light the World’s Fair?",
+   "use_s": "0.00-2.24",
+   "metrics_8fps": {
+    "max_frame_diff": 4.08,
+    "longest_freeze_s": 0.0,
+    "max_luma_step": 0.61
+   },
+   "decision": "KEEP"
+  },
+  "N6:AC_WAVEa": {
+   "clip": "N6_AC_WAVEa_lite8s_t02_silent.mp4",
+   "take": 2,
+   "silent_sha256": "b07cb915266bfe089d842828d575edcd8b11aec43be542192b5a3061785ef157",
+   "spoken": "Look at the wall socket beside you. Its electricity is",
+   "use_s": "0.00-3.95",
+   "metrics_8fps": {
+    "max_frame_diff": 2.07,
+    "longest_freeze_s": 0.0,
+    "max_luma_step": 0.29
+   },
+   "decision": "KEEP",
+   "check": "Air is clear. Side-by-side with take 1 at 3.5 s, the glowing swarm over the armchair and wall is gone; only a few faint, unlit specks show near the lamp at full size, the same level kept for N1:LAMPb. Socket, armchair and rug stay put; slow push-in only.",
+   "replaces": {
+    "clip": "N6_AC_WAVEa_lite8s_t01_silent.mp4",
+    "decision_v01": "FIX",
+    "fault_v01": "Glowing dust motes appear from about 2.0 s and pile up over the wall and the armchair until the scene looks speckled.",
+    "made_by": "gemini J6924"
+   }
+  },
+  "N6:AC_WAVEd": {
+   "clip": "N6_AC_WAVEd_lite8s_t01_silent.mp4",
+   "take": 1,
+   "spoken": "Fifty or sixty complete cycles every single second,",
+   "use_s": "0.00-5.03",
+   "metrics_8fps": {
+    "max_frame_diff": 4.58,
+    "longest_freeze_s": 0.0,
+    "max_luma_step": 0.76
+   },
+   "decision": "KEEP"
+  },
+  "N6:BOTHa": {
+   "clip": "N6_BOTHa_lite8s_t01_silent.mp4",
+   "take": 1,
+   "spoken": "Alternating current won the war that wired the modern world,",
+   "use_s": "0.00-4.24",
+   "metrics_8fps": {
+    "max_frame_diff": 3.35,
+    "longest_freeze_s": 0.0,
+    "max_luma_step": 0.41
+   },
+   "decision": "KEEP"
+  },
+  "N6:BOTHb": {
+   "clip": "N6_BOTHb_lite8s_t01_silent.mp4",
+   "take": 1,
+   "spoken": "and modern physics found room for both.",
+   "use_s": "0.00-3.84",
+   "metrics_8fps": {
+    "max_frame_diff": 3.22,
+    "longest_freeze_s": 0.0,
+    "max_luma_step": 0.47
+   },
+   "decision": "KEEP"
+  },
+  "N6:NEXTb": {
+   "clip": "N6_NEXTb_lite8s_t01_silent.mp4",
+   "take": 1,
+   "spoken": "physicists in the New Mexico desert faced an even sharper calculation,",
+   "use_s": "0.00-5.60",
+   "metrics_8fps": {
+    "max_frame_diff": 3.59,
+    "longest_freeze_s": 0.0,
+    "max_luma_step": 0.34
+   },
+   "decision": "KEEP"
+  },
+  "N6:NEXTc": {
+   "clip": "N6_NEXTc_lite8s_t01_silent.mp4",
+   "take": 1,
+   "spoken": "checking whether their first atomic test",
+   "use_s": "0.00-3.05",
+   "metrics_8fps": {
+    "max_frame_diff": 7.42,
+    "longest_freeze_s": 0.0,
+    "max_luma_step": 0.68
+   },
+   "decision": "KEEP"
+  },
+  "N6:NEXTd": {
+   "clip": "N6_NEXTd_lite8s_t01_silent.mp4",
+   "take": 1,
+   "spoken": "could ignite the sky itself.",
+   "use_s": "0.00-2.95",
+   "metrics_8fps": {
+    "max_frame_diff": 2.93,
+    "longest_freeze_s": 0.0,
+    "max_luma_step": 0.33
+   },
+   "decision": "KEEP"
+  },
+  "P1:01a": {
+   "clip": "P1_01a_lite8s_t01_silent.mp4",
+   "take": 1,
+   "spoken": "Why does every wall socket use alternating current",
+   "use_s": "0.00-3.78",
+   "metrics_8fps": {
+    "max_frame_diff": 3.16,
+    "longest_freeze_s": 0.0,
+    "max_luma_step": 0.57
+   },
+   "decision": "KEEP"
+  },
+  "P1:01b": {
+   "clip": "P1_01b_lite8s_t01_silent.mp4",
+   "take": 1,
+   "spoken": "instead of Edison's direct current?",
+   "use_s": "0.00-3.36",
+   "metrics_8fps": {
+    "max_frame_diff": 12.45,
+    "longest_freeze_s": 0.0,
+    "max_luma_step": 3.19
+   },
+   "decision": "KEEP",
+   "note": "Luma step 3.2 is the camera passing a cage lamp; no flicker."
+  },
+  "P1:02a": {
+   "clip": "P1_02a_lite8s_t01_silent.mp4",
+   "take": 1,
+   "spoken": "Because transformers lift alternating current to cross whole cities,",
+   "use_s": "0.00-4.73",
+   "metrics_8fps": {
+    "max_frame_diff": 9.7,
+    "longest_freeze_s": 0.0,
+    "max_luma_step": 0.52
+   },
+   "decision": "KEEP"
+  },
+  "P1:02b": {
+   "clip": "P1_02b_lite8s_t01_silent.mp4",
+   "take": 1,
+   "spoken": "and that physics sparked the battle that wired your home.",
+   "use_s": "0.00-4.94",
+   "metrics_8fps": {
+    "max_frame_diff": 9.88,
+    "longest_freeze_s": 0.0,
+    "max_luma_step": 0.78
+   },
+   "decision": "KEEP"
+  },
+  "P1:03a": {
+   "clip": "P1_03a_lite8s_t01_silent.mp4",
+   "take": 1,
+   "spoken": "At stake were vast fortunes in copper, deadly high-voltage risks,",
+   "use_s": "0.00-5.36",
+   "metrics_8fps": {
+    "max_frame_diff": 5.04,
+    "longest_freeze_s": 0.0,
+    "max_luma_step": 0.91
+   },
+   "decision": "KEEP"
+  },
+  "P1:03b": {
+   "clip": "P1_03b_lite8s_t01_silent.mp4",
+   "take": 1,
+   "spoken": "and the surprise twist that still puts direct current",
+   "use_s": "0.00-3.52",
+   "metrics_8fps": {
+    "max_frame_diff": 6.17,
+    "longest_freeze_s": 0.0,
+    "max_luma_step": 0.59
+   },
+   "decision": "KEEP"
+  },
+  "P1:03c": {
+   "clip": "P1_03c_lite8s_t01_silent.mp4",
+   "take": 1,
+   "spoken": "inside your phone today.",
+   "use_s": "0.00-3.22",
+   "metrics_8fps": {
+    "max_frame_diff": 5.69,
+    "longest_freeze_s": 0.0,
+    "max_luma_step": 0.64
+   },
+   "decision": "KEEP"
+  },
+  "P1:04b": {
+   "clip": "P1_04b_lite8s_t01_silent.mp4",
+   "take": 1,
+   "spoken": "in Lower Manhattan, when Thomas Edison switched on Pearl Street Station,",
+   "use_s": "0.00-5.09",
+   "metrics_8fps": {
+    "max_frame_diff": 2.8,
+    "longest_freeze_s": 0.0,
+    "max_luma_step": 0.36
+   },
+   "decision": "KEEP"
+  },
+  "P1:04c": {
+   "clip": "P1_04c_lite8s_t01_silent.mp4",
+   "take": 1,
+   "spoken": "bringing his central station direct current system to New York.",
+   "use_s": "0.00-5.60",
+   "metrics_8fps": {
+    "max_frame_diff": 7.41,
+    "longest_freeze_s": 0.0,
+    "max_luma_step": 0.72
+   },
+   "decision": "KEEP"
+  },
+  "P1:06": {
+   "clip": "P1_06_lite8s_t01_silent.mp4",
+   "take": 1,
+   "spoken": "Pearl Street was his full-scale American launch,",
+   "use_s": "0.00-3.70",
+   "metrics_8fps": {
+    "max_frame_diff": 3.79,
+    "longest_freeze_s": 0.0,
+    "max_luma_step": 0.69
+   },
+   "decision": "KEEP"
+  },
+  "P1:07c": {
+   "clip": "P1_07c_lite8s_t01_silent.mp4",
+   "take": 1,
+   "spoken": "barely a ten-minute walk across.",
+   "use_s": "0.00-3.19",
+   "metrics_8fps": {
+    "max_frame_diff": 1.95,
+    "longest_freeze_s": 0.0,
+    "max_luma_step": 0.28
+   },
+   "decision": "KEEP"
+  },
+  "P1:08a": {
+   "clip": "P1_08a_lite8s_t01_silent.mp4",
+   "take": 1,
+   "spoken": "Picture yourself on those cobbles, watching workmen lay eighty",
+   "use_s": "0.00-3.90",
+   "metrics_8fps": {
+    "max_frame_diff": 5.66,
+    "longest_freeze_s": 0.0,
+    "max_luma_step": 0.61
+   },
+   "decision": "KEEP"
+  },
+  "P1:08b": {
+   "clip": "P1_08b_lite8s_t01_silent.mp4",
+   "take": 1,
+   "spoken": "thousand feet of twin copper conductors underground,",
+   "use_s": "0.00-4.14",
+   "metrics_8fps": {
+    "max_frame_diff": 6.16,
+    "longest_freeze_s": 0.0,
+    "max_luma_step": 1.61
+   },
+   "decision": "KEEP"
+  },
+  "P1:08c": {
+   "clip": "P1_08c_lite8s_t01_silent.mp4",
+   "take": 1,
+   "spoken": "the costliest part of the project.",
+   "use_s": "0.00-3.34",
+   "metrics_8fps": {
+    "max_frame_diff": 3.49,
+    "longest_freeze_s": 0.0,
+    "max_luma_step": 0.73
+   },
+   "decision": "KEEP"
+  },
+  "P2:02b": {
+   "clip": "P2_02b_lite8s_t01_silent.mp4",
+   "take": 1,
+   "spoken": "What heats a wire is current, and wasted heat grows with the square of the current.",
+   "use_s": "0.00-5.88",
+   "metrics_8fps": {
+    "max_frame_diff": 6.69,
+    "longest_freeze_s": 0.0,
+    "max_luma_step": 0.5
+   },
+   "decision": "KEEP"
+  },
+  "P2:03a": {
+   "clip": "P2_03a_lite8s_t01_silent.mp4",
+   "take": 1,
+   "spoken": "In eighteen eighty-five, building on earlier European trials,",
+   "use_s": "0.00-3.78",
+   "metrics_8fps": {
+    "max_frame_diff": 5.31,
+    "longest_freeze_s": 0.0,
+    "max_luma_step": 0.53
+   },
+   "decision": "KEEP"
+  },
+  "P2:03b": {
+   "clip": "P2_03b_lite8s_t01_silent.mp4",
+   "take": 1,
+   "spoken": "three Budapest engineers unveiled a closed iron core device",
+   "use_s": "0.00-5.14",
+   "metrics_8fps": {
+    "max_frame_diff": 5.41,
+    "longest_freeze_s": 0.0,
+    "max_luma_step": 0.63
+   },
+   "decision": "KEEP"
+  },
+  "P2:04a": {
+   "clip": "P2_04a_lite8s_t01_silent.mp4",
+   "take": 1,
+   "spoken": "wired in parallel so lamps switched independently.",
+   "use_s": "0.00-3.58",
+   "metrics_8fps": {
+    "max_frame_diff": 13.44,
+    "longest_freeze_s": 0.0,
+    "max_luma_step": 0.72
+   },
+   "decision": "KEEP"
+  },
+  "P2:04b": {
+   "clip": "P2_04b_lite8s_t01_silent.mp4",
+   "take": 1,
+   "spoken": "They helped popularize its name, the transformer.",
+   "use_s": "0.00-4.18",
+   "metrics_8fps": {
+    "max_frame_diff": 6.8,
+    "longest_freeze_s": 0.0,
+    "max_luma_step": 0.61
+   },
+   "decision": "KEEP"
+  },
+  "P2:05b": {
+   "clip": "P2_05b_lite8s_t01_silent.mp4",
+   "take": 1,
+   "spoken": "bought American rights to early European transformers",
+   "use_s": "0.00-3.86",
+   "metrics_8fps": {
+    "max_frame_diff": 5.44,
+    "longest_freeze_s": 0.0,
+    "max_luma_step": 0.52
+   },
+   "decision": "KEEP"
+  },
+  "P2:07a": {
+   "clip": "P2_07a_lite8s_t01_silent.mp4",
+   "take": 1,
+   "spoken": "On the twentieth of March, eighteen eighty-six, in Great Barrington, Massachusetts,",
+   "use_s": "0.00-4.80",
+   "metrics_8fps": {
+    "max_frame_diff": 3.17,
+    "longest_freeze_s": 0.0,
+    "max_luma_step": 0.45
+   },
+   "decision": "KEEP"
+  },
+  "P2:07b": {
+   "clip": "P2_07b_lite8s_t01_silent.mp4",
+   "take": 1,
+   "spoken": "Stanley flipped the switch inside an old rubber mill.",
+   "use_s": "0.00-4.06",
+   "metrics_8fps": {
+    "max_frame_diff": 2.05,
+    "longest_freeze_s": 0.0,
+    "max_luma_step": 0.37
+   },
+   "decision": "KEEP"
+  },
+  "P2:08c": {
+   "clip": "P2_08c_lite8s_t01_silent.mp4",
+   "take": 1,
+   "spoken": "across thirty series lamps, then back to five hundred volts.",
+   "use_s": "0.00-4.71",
+   "metrics_8fps": {
+    "max_frame_diff": 9.34,
+    "longest_freeze_s": 0.0,
+    "max_luma_step": 1.3
+   },
+   "decision": "KEEP"
+  },
+  "P2:08d": {
+   "clip": "P2_08d_lite8s_t01_silent.mp4",
+   "take": 1,
+   "spoken": "Then, along Main Street, wires fastened to elm trees carried",
+   "use_s": "0.00-4.98",
+   "metrics_8fps": {
+    "max_frame_diff": 9.18,
+    "longest_freeze_s": 0.0,
+    "max_luma_step": 0.73
+   },
+   "decision": "KEEP"
+  },
+  "P2:09a": {
+   "clip": "P2_09a_lite8s_t01_silent.mp4",
+   "take": 1,
+   "spoken": "The transformer principle worked.",
+   "use_s": "0.00-2.15",
+   "metrics_8fps": {
+    "max_frame_diff": 8.0,
+    "longest_freeze_s": 0.0,
+    "max_luma_step": 0.66
+   },
+   "decision": "KEEP"
+  },
+  "P2:09b": {
+   "clip": "P2_09b_lite8s_t01_silent.mp4",
+   "take": 1,
+   "spoken": "Scaling it into a wider network was the next challenge.",
+   "use_s": "0.00-3.95",
+   "metrics_8fps": {
+    "max_frame_diff": 5.07,
+    "longest_freeze_s": 0.0,
+    "max_luma_step": 0.5
+   },
+   "decision": "KEEP"
+  },
+  "P2:09c": {
+   "clip": "P2_09c_lite8s_t01_silent.mp4",
+   "take": 1,
+   "spoken": "Yet Edison still held one trump card. What couldn't alternating current do yet?",
+   "use_s": "0.00-5.98",
+   "metrics_8fps": {
+    "max_frame_diff": 13.23,
+    "longest_freeze_s": 0.0,
+    "max_luma_step": 1.15
+   },
+   "decision": "KEEP"
+  },
+  "P3:02a": {
+   "clip": "P3_02a_lite8s_t01_silent.mp4",
+   "take": 1,
+   "spoken": "Cities didn't just want parlor lights. Factories needed motors.",
+   "use_s": "0.00-4.04",
+   "metrics_8fps": {
+    "max_frame_diff": 7.48,
+    "longest_freeze_s": 0.0,
+    "max_luma_step": 0.57
+   },
+   "decision": "KEEP"
+  },
+  "P3:02b": {
+   "clip": "P3_02b_lite8s_t01_silent.mp4",
+   "take": 1,
+   "spoken": "Direct current already ran motors.",
+   "use_s": "0.00-2.48",
+   "metrics_8fps": {
+    "max_frame_diff": 8.1,
+    "longest_freeze_s": 0.0,
+    "max_luma_step": 0.44
+   },
+   "decision": "KEEP"
+  },
+  "P3:02c": {
+   "clip": "P3_02c_lite8s_t01_silent.mp4",
+   "take": 1,
+   "spoken": "Early alternating current sputtered and stalled.",
+   "use_s": "0.00-3.62",
+   "metrics_8fps": {
+    "max_frame_diff": 7.67,
+    "longest_freeze_s": 0.0,
+    "max_luma_step": 0.49
+   },
+   "decision": "KEEP"
+  },
+  "P3:03b": {
+   "clip": "P3_03b_lite8s_t01_silent.mp4",
+   "take": 1,
+   "spoken": "reached New York and took a job at the Edison Machine Works.",
+   "use_s": "0.00-4.13",
+   "metrics_8fps": {
+    "max_frame_diff": 6.76,
+    "longest_freeze_s": 0.0,
+    "max_luma_step": 0.68
+   },
+   "decision": "KEEP"
+  },
+  "P3:04a": {
+   "clip": "P3_04a_lite8s_t01_silent.mp4",
+   "take": 1,
+   "spoken": "When Edison declined to back his ideas,",
+   "use_s": "0.00-2.51",
+   "metrics_8fps": {
+    "max_frame_diff": 2.75,
+    "longest_freeze_s": 0.0,
+    "max_luma_step": 0.3
+   },
+   "decision": "KEEP"
+  },
+  "P3:04b": {
+   "clip": "P3_04b_lite8s_t01_silent.mp4",
+   "take": 1,
+   "spoken": "Tesla soon struck out on his own to build an alternating current motor.",
+   "use_s": "0.00-5.35",
+   "metrics_8fps": {
+    "max_frame_diff": 3.52,
+    "longest_freeze_s": 0.0,
+    "max_luma_step": 0.35
+   },
+   "decision": "KEEP"
+  },
+  "P3:05a": {
+   "clip": "P3_05a_lite8s_t01_silent.mp4",
+   "take": 1,
+   "spoken": "Tesla's mechanism was pure elegance. Instead of one alternating wave,",
+   "use_s": "0.00-5.11",
+   "metrics_8fps": {
+    "max_frame_diff": 12.39,
+    "longest_freeze_s": 0.0,
+    "max_luma_step": 1.21
+   },
+   "decision": "KEEP"
+  },
+  "P3:05c": {
+   "clip": "P3_05c_lite8s_t01_silent.mp4",
+   "take": 1,
+   "spoken": "like two hands pushing a child's roundabout from opposite sides in steady rhythm.",
+   "use_s": "0.00-5.96",
+   "metrics_8fps": {
+    "max_frame_diff": 8.31,
+    "longest_freeze_s": 0.0,
+    "max_luma_step": 0.78
+   },
+   "decision": "KEEP",
+   "note": "Children on the roundabout change places as it turns; no face is close enough to read as a changed face, kept."
+  },
+  "P3:06": {
+   "clip": "P3_06_lite8s_t01_silent.mp4",
+   "take": 1,
+   "spoken": "On the eighteenth of March, eighteen eighty-eight, Italian physics professor",
+   "use_s": "0.00-4.46",
+   "metrics_8fps": {
+    "max_frame_diff": 5.57,
+    "longest_freeze_s": 0.0,
+    "max_luma_step": 0.47
+   },
+   "decision": "KEEP"
+  },
+  "P3:08": {
+   "clip": "P3_08_lite8s_t01_silent.mp4",
+   "take": 1,
+   "spoken": "yet never patented his work.",
+   "use_s": "0.00-2.80",
+   "metrics_8fps": {
+    "max_frame_diff": 4.46,
+    "longest_freeze_s": 0.0,
+    "max_luma_step": 0.51
+   },
+   "decision": "KEEP"
+  },
+  "P3:09b": {
+   "clip": "P3_09b_lite8s_t01_silent.mp4",
+   "take": 1,
+   "spoken": "foundational American patents for the polyphase induction motor.",
+   "use_s": "0.00-4.89",
+   "metrics_8fps": {
+    "max_frame_diff": 6.65,
+    "longest_freeze_s": 0.0,
+    "max_luma_step": 0.62
+   },
+   "decision": "KEEP"
+  },
+  "P3:09d": {
+   "clip": "P3_09d_lite8s_t01_silent.mp4",
+   "take": 1,
+   "spoken": "licensed Tesla's patents, and took an option on Ferraris's design.",
+   "use_s": "0.00-5.46",
+   "metrics_8fps": {
+    "max_frame_diff": 3.04,
+    "longest_freeze_s": 0.0,
+    "max_luma_step": 0.41
+   },
+   "decision": "KEEP"
+  },
+  "P4:02b": {
+   "clip": "P4_02b_lite8s_t01_silent.mp4",
+   "take": 1,
+   "spoken": "unwilling to give up the patents and royalties built around his system.",
+   "use_s": "0.00-5.50",
+   "metrics_8fps": {
+    "max_frame_diff": 8.62,
+    "longest_freeze_s": 0.0,
+    "max_luma_step": 1.07
+   },
+   "decision": "KEEP",
+   "note": "Pages lift and a dust swirl appears from about 4 s; matches the stylised still, kept."
+  },
+  "P4:03a": {
+   "clip": "P4_03a_lite8s_t01_silent.mp4",
+   "take": 1,
+   "spoken": "Wrong. Even after one of his own engineers wrote a confidential",
+   "use_s": "0.00-3.98",
+   "metrics_8fps": {
+    "max_frame_diff": 6.42,
+    "longest_freeze_s": 0.0,
+    "max_luma_step": 0.75
+   },
+   "decision": "KEEP",
+   "note": "A loose page floats in the air from frame 0; it is in the kept still, kept."
+  },
+  "P4:03b": {
+   "clip": "P4_03b_lite8s_t01_silent.mp4",
+   "take": 1,
+   "spoken": "eighteen eighty-six report advising on alternating current,",
+   "use_s": "0.00-4.58",
+   "metrics_8fps": {
+    "max_frame_diff": 4.3,
+    "longest_freeze_s": 0.0,
+    "max_luma_step": 0.52
+   },
+   "decision": "KEEP"
+  },
+  "P4:04b": {
+   "clip": "P4_04b_lite8s_t02_silent.mp4",
+   "take": 2,
+   "silent_sha256": "2f42e1438df877451d444c3faa064c6d4795cdcf036342f2e7c6b28bf96c07d5",
+   "spoken": "and the great blizzard of March eighteen eighty-eight / tore tangled wires down across New York.",
+   "use_s": "0.00-6.58",
+   "metrics_8fps": {
+    "max_frame_diff": 5.3,
+    "longest_freeze_s": 0.0,
+    "max_luma_step": 1.61
+   },
+   "covers": [
+    "P4:04b",
+    "P4:04c"
+   ],
+   "decision": "KEEP",
+   "check": "Only a horse-drawn closed carriage and a horse-drawn sleigh, with top-hatted drivers and pedestrians in period coats; no motor car or any motor vehicle anywhere in the 8 s. Sagging, iced wires hang across the street throughout; a snow gust sweeps from the right at about 2.5-3.5 s and briefly hides the far street, which reads as the blizzard. Covers P4:04c.",
+   "replaces": {
+    "clip": "P4_04b_lite8s_t01_silent.mp4",
+    "decision_v01": "FIX",
+    "fault_v01": "The parked vehicles in the 1888 blizzard street are motor cars, boxy with roofs and spoked wheels (they are in the kept still too). There were no cars in New York in 1888, so a viewer would doubt the scene. The wires also never visibly snap.",
+    "made_by": "gemini J6924"
+   }
+  },
+  "P4:04d": {
+   "clip": "P4_04d_lite8s_t01_silent.mp4",
+   "take": 1,
+   "spoken": "Edison's camp leaned hard into that fear.",
+   "use_s": "0.00-4.11",
+   "metrics_8fps": {
+    "max_frame_diff": 5.25,
+    "longest_freeze_s": 0.0,
+    "max_luma_step": 0.58
+   },
+   "decision": "KEEP"
+  },
+  "P4:05b": {
+   "clip": "P4_05b_lite8s_t01_silent.mp4",
+   "take": 1,
+   "spoken": "arguing alternating current was deadlier than direct current,",
+   "use_s": "0.00-4.43",
+   "metrics_8fps": {
+    "max_frame_diff": 12.05,
+    "longest_freeze_s": 0.0,
+    "max_luma_step": 1.16
+   },
+   "decision": "KEEP",
+   "note": "An audience member rises into the left foreground at about 3.5 s; reads as a natural start at the sparks, kept."
+  },
+  "P4:06a": {
+   "clip": "P4_06a_lite8s_t01_silent.mp4",
+   "take": 1,
+   "spoken": "receiving workspace and technical backing",
+   "use_s": "0.00-2.76",
+   "metrics_8fps": {
+    "max_frame_diff": 8.87,
+    "longest_freeze_s": 0.0,
+    "max_luma_step": 0.87
+   },
+   "decision": "KEEP"
+  },
+  "P4:07b": {
+   "clip": "P4_07b_lite8s_t01_silent.mp4",
+   "take": 1,
+   "spoken": "Brown colluded to obtain secondhand Westinghouse alternating",
+   "use_s": "0.00-4.48",
+   "metrics_8fps": {
+    "max_frame_diff": 1.96,
+    "longest_freeze_s": 0.0,
+    "max_luma_step": 0.21
+   },
+   "decision": "KEEP"
+  },
+  "P4:07c": {
+   "clip": "P4_07c_lite8s_t01_silent.mp4",
+   "take": 1,
+   "spoken": "current generators for its first electric chair.",
+   "use_s": "0.00-4.33",
+   "metrics_8fps": {
+    "max_frame_diff": 2.34,
+    "longest_freeze_s": 0.0,
+    "max_luma_step": 0.37
+   },
+   "decision": "KEEP"
+  },
+  "P4:08a": {
+   "clip": "P4_08a_lite8s_t01_silent.mp4",
+   "take": 1,
+   "spoken": "On the sixth of August, eighteen ninety,",
+   "use_s": "0.00-2.57",
+   "metrics_8fps": {
+    "max_frame_diff": 11.98,
+    "longest_freeze_s": 0.0,
+    "max_luma_step": 0.66
+   },
+   "decision": "KEEP"
+  },
+  "P4:08b": {
+   "clip": "P4_08b_lite8s_t01_silent.mp4",
+   "take": 1,
+   "spoken": "the execution of William Kemmler at Auburn Prison was badly botched,",
+   "use_s": "0.00-5.50",
+   "metrics_8fps": {
+    "max_frame_diff": 9.3,
+    "longest_freeze_s": 0.0,
+    "max_luma_step": 0.67
+   },
+   "decision": "KEEP"
+  },
+  "P4:08c": {
+   "clip": "P4_08c_lite8s_t01_silent.mp4",
+   "take": 1,
+   "spoken": "needing a second jolt and triggering widespread public shock.",
+   "use_s": "0.00-5.35",
+   "metrics_8fps": {
+    "max_frame_diff": 12.09,
+    "longest_freeze_s": 0.0,
+    "max_luma_step": 0.67
+   },
+   "decision": "KEEP"
+  },
+  "P4:09a": {
+   "clip": "P4_09a_lite8s_t01_silent.mp4",
+   "take": 1,
+   "spoken": "Meanwhile, financiers read the ledger.",
+   "use_s": "0.00-2.99",
+   "metrics_8fps": {
+    "max_frame_diff": 4.22,
+    "longest_freeze_s": 0.0,
+    "max_luma_step": 0.34
+   },
+   "decision": "KEEP"
+  },
+  "P4:09b": {
+   "clip": "P4_09b_lite8s_t01_silent.mp4",
+   "take": 1,
+   "spoken": "On the fifteenth of April, eighteen ninety-two,",
+   "use_s": "0.00-3.21",
+   "metrics_8fps": {
+    "max_frame_diff": 4.46,
+    "longest_freeze_s": 0.0,
+    "max_luma_step": 0.59
+   },
+   "decision": "KEEP"
+  },
+  "P4:09c": {
+   "clip": "P4_09c_lite8s_t01_silent.mp4",
+   "take": 1,
+   "spoken": "they merged Edison’s company with rival Thompson-Houston",
+   "use_s": "0.00-4.45",
+   "metrics_8fps": {
+    "max_frame_diff": 8.79,
+    "longest_freeze_s": 0.0,
+    "max_luma_step": 0.82
+   },
+   "decision": "KEEP"
+  },
+  "P4:09d": {
+   "clip": "P4_09d_lite8s_t01_silent.mp4",
+   "take": 1,
+   "spoken": "to form General Electric, dropping Edison’s name from the door.",
+   "use_s": "0.00-5.25",
+   "metrics_8fps": {
+    "max_frame_diff": 8.4,
+    "longest_freeze_s": 0.0,
+    "max_luma_step": 1.34
+   },
+   "decision": "KEEP"
+  },
+  "P5:02b": {
+   "clip": "P5_02b_lite8s_t01_silent.mp4",
+   "take": 1,
+   "spoken": "General Electric bid five hundred and fifty-four thousand dollars.",
+   "use_s": "0.00-4.28",
+   "metrics_8fps": {
+    "max_frame_diff": 3.53,
+    "longest_freeze_s": 0.0,
+    "max_luma_step": 0.49
+   },
+   "decision": "KEEP"
+  },
+  "P5:02c": {
+   "clip": "P5_02c_lite8s_t01_silent.mp4",
+   "take": 1,
+   "spoken": "George Westinghouse undercut them by more than a quarter / at three hundred and ninety-nine thousand dollars and won.",
+   "use_s": "0.00-7.54",
+   "metrics_8fps": {
+    "max_frame_diff": 2.6,
+    "longest_freeze_s": 0.0,
+    "max_luma_step": 0.38
+   },
+   "covers": [
+    "P5:02c",
+    "P5:02d"
+   ],
+   "decision": "KEEP"
+  },
+  "P5:03a": {
+   "clip": "P5_03a_lite8s_t01_silent.mp4",
+   "take": 1,
+   "spoken": "Then came the twist. General Electric controlled Edison’s bulb patent",
+   "use_s": "0.00-4.72",
+   "metrics_8fps": {
+    "max_frame_diff": 7.88,
+    "longest_freeze_s": 0.0,
+    "max_luma_step": 0.63
+   },
+   "decision": "KEEP"
+  },
+  "P5:03b": {
+   "clip": "P5_03b_lite8s_t01_silent.mp4",
+   "take": 1,
+   "spoken": "and refused to sell Westinghouse a single lamp.",
+   "use_s": "0.00-3.58",
+   "metrics_8fps": {
+    "max_frame_diff": 4.3,
+    "longest_freeze_s": 0.0,
+    "max_luma_step": 0.48
+   },
+   "decision": "KEEP"
+  },
+  "P5:03c": {
+   "clip": "P5_03c_lite8s_t01_silent.mp4",
+   "take": 1,
+   "spoken": "Imagine standing in Westinghouse’s workshop with ninety-three",
+   "use_s": "0.00-4.36",
+   "metrics_8fps": {
+    "max_frame_diff": 3.34,
+    "longest_freeze_s": 0.0,
+    "max_luma_step": 0.53
+   },
+   "decision": "KEEP"
+  },
+  "P5:03d": {
+   "clip": "P5_03d_lite8s_t01_silent.mp4",
+   "take": 1,
+   "spoken": "thousand planned lamps to build before opening day.",
+   "use_s": "0.00-3.66",
+   "metrics_8fps": {
+    "max_frame_diff": 4.76,
+    "longest_freeze_s": 0.0,
+    "max_luma_step": 0.64
+   },
+   "decision": "KEEP"
+  },
+  "P5:03e": {
+   "clip": "P5_03e_lite8s_t01_silent.mp4",
+   "take": 1,
+   "spoken": "Barred from Edison’s sealed globe, Westinghouse’s engineers rushed",
+   "use_s": "0.00-4.57",
+   "metrics_8fps": {
+    "max_frame_diff": 5.59,
+    "longest_freeze_s": 0.0,
+    "max_luma_step": 0.5
+   },
+   "decision": "KEEP"
+  },
+  "P5:03f": {
+   "clip": "P5_03f_lite8s_t02_silent.mp4",
+   "take": 2,
+   "silent_sha256": "ec52e66e9d8f9cbe49b07c3e1d123b3fb190d058befb2be3a43b4afc6b8abbf3",
+   "spoken": "out a two-piece stopper lamp plugged like a glass bottle.",
+   "use_s": "0.00-4.57",
+   "metrics_8fps": {
+    "max_frame_diff": 5.08,
+    "longest_freeze_s": 0.0,
+    "max_luma_step": 0.53
+   },
+   "decision": "KEEP",
+   "check": "No sawdust burst at any point in the 8 s. The wood shavings on the bench are in the kept still and stay where they are. Hands, stoppered globe and mould hold steady through the used span; slow push-in only.",
+   "replaces": {
+    "clip": "P5_03f_lite8s_t01_silent.mp4",
+    "decision_v01": "FIX",
+    "fault_v01": "A cloud of sawdust bursts from the wooden mould at about 1.0 s and drifts across the glass globe for the rest of the used span, by itself.",
+    "made_by": "gemini J6924"
+   }
+  },
+  "P5:04b": {
+   "clip": "P5_04b_lite8s_t01_silent.mp4",
+   "take": 1,
+   "spoken": "alternating current flooded the white halls with golden light,",
+   "use_s": "0.00-3.95",
+   "metrics_8fps": {
+    "max_frame_diff": 5.14,
+    "longest_freeze_s": 0.0,
+    "max_luma_step": 0.52
+   },
+   "decision": "KEEP"
+  },
+  "P5:05": {
+   "clip": "P5_05_lite8s_t01_silent.mp4",
+   "take": 1,
+   "spoken": "while Nikola Tesla demonstrated his polyphase system on the floor.",
+   "use_s": "0.00-5.10",
+   "metrics_8fps": {
+    "max_frame_diff": 7.04,
+    "longest_freeze_s": 0.0,
+    "max_luma_step": 0.87
+   },
+   "decision": "KEEP"
+  },
+  "P5:06a": {
+   "clip": "P5_06a_lite8s_t01_silent.mp4",
+   "take": 1,
+   "spoken": "Encouraged by European polyphase trials and Westinghouse’s Chicago showcase,",
+   "use_s": "0.00-5.40",
+   "metrics_8fps": {
+    "max_frame_diff": 6.68,
+    "longest_freeze_s": 0.0,
+    "max_luma_step": 0.61
+   },
+   "decision": "KEEP"
+  },
+  "P5:06c": {
+   "clip": "P5_06c_lite8s_t01_silent.mp4",
+   "take": 1,
+   "spoken": "for five thousand horsepower polyphase generators.",
+   "use_s": "0.00-3.99",
+   "metrics_8fps": {
+    "max_frame_diff": 8.19,
+    "longest_freeze_s": 0.0,
+    "max_luma_step": 0.74
+   },
+   "decision": "KEEP"
+  },
+  "P5:06d": {
+   "clip": "P5_06d_lite8s_t01_silent.mp4",
+   "take": 1,
+   "spoken": "Soon, even General Electric adopted alternating current.",
+   "use_s": "0.00-4.39",
+   "metrics_8fps": {
+    "max_frame_diff": 3.04,
+    "longest_freeze_s": 0.0,
+    "max_luma_step": 0.46
+   },
+   "decision": "KEEP"
+  },
+  "P5:06f": {
+   "clip": "P5_06f_lite8s_t01_silent.mp4",
+   "take": 1,
+   "spoken": "the Adams Power Plant began delivering local power.",
+   "use_s": "0.00-4.24",
+   "metrics_8fps": {
+    "max_frame_diff": 3.73,
+    "longest_freeze_s": 0.0,
+    "max_luma_step": 0.41
+   },
+   "decision": "KEEP"
+  },
+  "P5:07a": {
+   "clip": "P5_07a_lite8s_t01_silent.mp4",
+   "take": 1,
+   "spoken": "Then on the fifteenth of November, eighteen ninety-six, Niagara began",
+   "use_s": "0.00-4.75",
+   "metrics_8fps": {
+    "max_frame_diff": 7.02,
+    "longest_freeze_s": 0.0,
+    "max_luma_step": 0.38
+   },
+   "decision": "KEEP"
+  },
+  "P5:07b": {
+   "clip": "P5_07b_lite8s_t01_silent.mp4",
+   "take": 1,
+   "spoken": "long-distance transmission twenty-two miles to Buffalo, New York,",
+   "use_s": "0.00-4.85",
+   "metrics_8fps": {
+    "max_frame_diff": 3.27,
+    "longest_freeze_s": 0.0,
+    "max_luma_step": 0.46
+   },
+   "decision": "KEEP"
+  },
+  "P5:08b": {
+   "clip": "P5_08b_lite8s_t01_silent.mp4",
+   "take": 1,
+   "spoken": "One grid had linked a waterfall to a distant city.",
+   "use_s": "0.00-4.01",
+   "metrics_8fps": {
+    "max_frame_diff": 3.37,
+    "longest_freeze_s": 0.0,
+    "max_luma_step": 0.51
+   },
+   "decision": "KEEP"
+  },
+  "P5:08c": {
+   "clip": "P5_08c_lite8s_t01_silent.mp4",
+   "take": 1,
+   "spoken": "So did direct current vanish forever?",
+   "use_s": "0.00-2.75",
+   "metrics_8fps": {
+    "max_frame_diff": 4.62,
+    "longest_freeze_s": 0.0,
+    "max_luma_step": 0.41
+   },
+   "decision": "KEEP"
+  },
+  "P6:02a": {
+   "clip": "P6_02a_lite8s_t01_silent.mp4",
+   "take": 1,
+   "spoken": "Beyond your town, transformers boost that current to high transmission",
+   "use_s": "0.00-4.66",
+   "metrics_8fps": {
+    "max_frame_diff": 5.66,
+    "longest_freeze_s": 0.0,
+    "max_luma_step": 0.63
+   },
+   "decision": "KEEP"
+  },
+  "P6:02b": {
+   "clip": "P6_02b_lite8s_t01_silent.mp4",
+   "take": 1,
+   "spoken": "voltages to cross whole countries with minimal loss,",
+   "use_s": "0.00-4.34",
+   "metrics_8fps": {
+    "max_frame_diff": 4.04,
+    "longest_freeze_s": 0.0,
+    "max_luma_step": 0.57
+   },
+   "decision": "KEEP"
+  },
+  "P6:02c": {
+   "clip": "P6_02c_lite8s_t01_silent.mp4",
+   "take": 1,
+   "spoken": "then step it safely down for your walls.",
+   "use_s": "0.00-4.18",
+   "metrics_8fps": {
+    "max_frame_diff": 3.36,
+    "longest_freeze_s": 0.0,
+    "max_luma_step": 0.32
+   },
+   "decision": "KEEP"
+  },
+  "P6:03a": {
+   "clip": "P6_03a_lite8s_t01_silent.mp4",
+   "take": 1,
+   "spoken": "Yet there is a quiet twist.",
+   "use_s": "0.00-2.49",
+   "metrics_8fps": {
+    "max_frame_diff": 5.42,
+    "longest_freeze_s": 0.0,
+    "max_luma_step": 0.33
+   },
+   "decision": "KEEP",
+   "note": "A few glowing motes from about 1.5 s; short use, kept."
+  },
+  "P6:03b": {
+   "clip": "P6_03b_lite8s_t01_silent.mp4",
+   "take": 1,
+   "spoken": "What would you feel if you touched your phone charger right now?",
+   "use_s": "0.00-4.51",
+   "metrics_8fps": {
+    "max_frame_diff": 3.5,
+    "longest_freeze_s": 0.0,
+    "max_luma_step": 0.96
+   },
+   "decision": "KEEP"
+  },
+  "P6:03c": {
+   "clip": "P6_03c_lite8s_t01_silent.mp4",
+   "take": 1,
+   "spoken": "Gentle warmth,",
+   "use_s": "0.00-2.56",
+   "metrics_8fps": {
+    "max_frame_diff": 1.67,
+    "longest_freeze_s": 0.0,
+    "max_luma_step": 0.31
+   },
+   "decision": "KEEP"
+  },
+  "P6:04a": {
+   "clip": "P6_04a_lite8s_t01_silent.mp4",
+   "take": 1,
+   "spoken": "And beneath our oceans, Edison’s idea returned.",
+   "use_s": "0.00-3.78",
+   "metrics_8fps": {
+    "max_frame_diff": 11.93,
+    "longest_freeze_s": 0.0,
+    "max_luma_step": 3.48
+   },
+   "decision": "KEEP",
+   "note": "Luma step 3.5 is the sun-ray pattern under water; no flicker."
+  },
+  "P6:04b": {
+   "clip": "P6_04b_lite8s_t01_silent.mp4",
+   "take": 1,
+   "spoken": "With solid-state converters that never existed in eighteen eighty-two,",
+   "use_s": "0.00-4.70",
+   "metrics_8fps": {
+    "max_frame_diff": 11.06,
+    "longest_freeze_s": 0.0,
+    "max_luma_step": 0.93
+   },
+   "decision": "KEEP"
+  },
+  "P6:04c": {
+   "clip": "P6_04c_lite8s_t01_silent.mp4",
+   "take": 1,
+   "spoken": "engineers can now step direct current to high voltages too.",
+   "use_s": "0.00-5.15",
+   "metrics_8fps": {
+    "max_frame_diff": 6.21,
+    "longest_freeze_s": 0.0,
+    "max_luma_step": 0.81
+   },
+   "decision": "KEEP"
+  },
+  "P6:04d": {
+   "clip": "P6_04d_lite8s_t01_silent.mp4",
+   "take": 1,
+   "spoken": "Today, ultra-long undersea cables",
+   "use_s": "0.00-3.87",
+   "metrics_8fps": {
+    "max_frame_diff": 10.16,
+    "longest_freeze_s": 0.0,
+    "max_luma_step": 0.69
+   },
+   "decision": "KEEP"
+  },
+  "P6:04e": {
+   "clip": "P6_04e_lite8s_t01_silent.mp4",
+   "take": 1,
+   "spoken": "run on high-voltage direct current, avoiding the extra losses",
+   "use_s": "0.00-5.08",
+   "metrics_8fps": {
+    "max_frame_diff": 13.52,
+    "longest_freeze_s": 0.0,
+    "max_luma_step": 1.56
+   },
+   "decision": "KEEP"
+  },
+  "P6:04f": {
+   "clip": "P6_04f_lite8s_t01_silent.mp4",
+   "take": 1,
+   "spoken": "that alternating current suffers under the sea.",
+   "use_s": "0.00-4.22",
+   "metrics_8fps": {
+    "max_frame_diff": 5.33,
+    "longest_freeze_s": 0.0,
+    "max_luma_step": 0.79
+   },
+   "decision": "KEEP"
+  }
+ }
+}
