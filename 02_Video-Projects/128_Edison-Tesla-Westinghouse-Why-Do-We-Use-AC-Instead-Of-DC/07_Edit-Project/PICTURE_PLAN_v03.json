@@ -4,14 +4,8 @@
   "task": "J6801",
   "supersedes_for_review": "v02_j6791 (HOS PR #1253 head 407d1193, kept unmerged)",
   "review_answered": "J6792 (HOS PR #1254 head 80c60f92): F1-F11, M1-M3; closure table in PICTURE_PLAN_v03_NOTES.md",
-  "status": "V03_NOT_READY_ARCHIVE_REFERENCES_UNVERIFIED",
-  "archive_unverified": [
-    "NIAGARA_1890S",
-    "NIAGARA_LATER",
-    "STANLEY_A",
-    "TESLA_PATENT",
-    "WEST_ORANGE_LAB"
-  ],
+  "status": "V03_AWAITS_INDEPENDENT_RECHECK_AND_CHIEF_PRICE_PASS",
+  "archive_unverified": [],
   "generation_authorized": false,
   "script_file": "01_Script/edison_tesla_ac_dc_script_master_v03.md",
   "script_sha256": "c389c3cfbf758f5f261103bc6aa174cdb85dcc6f48c7e546f50ae63c98d3bb8b",
@@ -326,11 +320,16 @@
         ],
         "shows": "Photograph of Niagara Falls in the 1890s",
         "search": "Niagara Falls 1890s photograph",
-        "file": null,
-        "url": null,
-        "license": null,
-        "date": null,
-        "verified_utc": null
+        "file": "File:Falls of Niagara LCCN2002716220.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Falls_of_Niagara_LCCN2002716220.jpg",
+        "license": "Public domain",
+        "date": "1886",
+        "verified_utc": "2026-12-23T03:32Z",
+        "size_px": [
+          1536,
+          1190
+        ],
+        "note": "George Barker photograph, 1886 (LoC): closest dated PD photo of the falls found; the WHEN card dates the October 1893 contract, not the photo"
       },
       "NIAGARA_LATER": {
         "rows": [
@@ -338,11 +337,16 @@
         ],
         "shows": "Photograph of Buffalo or Niagara lit by electric light, about 1896-1901",
         "search": "Buffalo electric illumination 1901",
-        "file": null,
-        "url": null,
-        "license": null,
-        "date": null,
-        "verified_utc": null
+        "file": "File:Electric tower LCCN93510725.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Electric_tower_LCCN93510725.jpg",
+        "license": "Public domain",
+        "date": "1901",
+        "verified_utc": "2026-12-23T03:32Z",
+        "size_px": [
+          1123,
+          1536
+        ],
+        "note": "C. D. Arnold night photograph of the Electric Tower, Pan-American Exposition, Buffalo, 1901, lit by electric light; crop off the printed caption strip at the bottom"
       },
       "NYC_WIRES_1880S": {
         "rows": [
@@ -401,11 +405,16 @@
         ],
         "shows": "William Stanley Jr. portrait photograph",
         "search": "William Stanley Jr",
-        "file": null,
-        "url": null,
-        "license": null,
-        "date": null,
-        "verified_utc": null
+        "file": "File:William-Stanley jr.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:William-Stanley_jr.jpg",
+        "license": "Public domain",
+        "date": "circa 1895",
+        "verified_utc": "2026-12-23T03:32Z",
+        "size_px": [
+          303,
+          396
+        ],
+        "note": "in Commons Category:William Stanley, Jr. (the American engineer, not the British W. F. Stanley); only 303 x 396 px: a small cut-out portrait over the moving backdrop, never full-frame"
       },
       "TESLA_A": {
         "rows": [
@@ -430,11 +439,17 @@
         ],
         "shows": "Drawing sheet of Tesla's US patent 381,968 Electro-Magnetic Motor, granted 1 May 1888",
         "search": "US381968 Tesla motor patent",
-        "file": null,
-        "url": null,
-        "license": null,
-        "date": null,
-        "verified_utc": null
+        "file": "US381968A drawing sheet 1 (USPTO via Google Patents)",
+        "url": "https://patents.google.com/patent/US381968A/en",
+        "license": "Public domain (US patent published 1 May 1888)",
+        "date": "1888-05-01",
+        "verified_utc": "2026-12-23T03:32Z",
+        "image_url": "https://patentimages.storage.googleapis.com/80/2f/49/f4dd0854eee2ac/US381968-drawings-page-1.png",
+        "size_px": [
+          2320,
+          3408
+        ],
+        "note": "not on Commons; sheet 1 reads \"N. Tesla, Electro-Magnetic Motor, No. 381,968, Patented May 1, 1888\"; 1-bit scan, so scale with area averaging, not nearest-neighbour"
       },
       "WESTINGHOUSE_A": {
         "rows": [
@@ -476,11 +491,16 @@
         ],
         "shows": "Photograph of Edison's West Orange laboratory buildings, about 1888-1890",
         "search": "Edison laboratory West Orange 1888",
-        "file": null,
-        "url": null,
-        "license": null,
-        "date": null,
-        "verified_utc": null
+        "file": "File:Full view of West Orange Laboratory in 1888. (ec549db735aa4348b39e3b29f94a925c).jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Full_view_of_West_Orange_Laboratory_in_1888._(ec549db735aa4348b39e3b29f94a925c).jpg",
+        "license": "Public domain",
+        "date": "1888",
+        "verified_utc": "2026-12-23T03:32Z",
+        "size_px": [
+          4252,
+          3318
+        ],
+        "note": "Thomas Edison National Historical Park photograph; buildings 1 and 5 in winter, 1888"
       },
       "WHITE_CITY_NIGHT": {
         "rows": [

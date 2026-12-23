@@ -4,7 +4,7 @@ This repairs v02 (J6791, HOS PR #1253 head `407d1193`, kept unmerged) after the 
 
 Built by `tools/retime_v03_j6801.py` from `tools/beats_v03_j6801.py` (one picture per cut) and `tools/archive_v03_j6801.py` (archive files). Run it with `HOS128_WAV=<path to the passed WAV>`, because media is not in git. The tool checks the WAV against the ruling's hash before it writes anything.
 
-**Status: NOT READY.** 5 of the 21 archive pictures still have no verified file (list below). The plan's `status` field says so, and it changes only when every archive entry has a file, licence and read time.
+**Status: awaits the independent re-check and the Chief's price pass.** All 21 archive pictures now have a verified file, licence and read time (the last 5 were added on the second J6801 run, 23 Dec 2026). The plan's `status` field changes only when every archive entry is verified.
 
 ## What the tool checks (it stops on any failure)
 - Every one of the 1,272 words in `WORD_TIMINGS.json` sits under exactly one cut. No cut falls inside a word.
@@ -52,7 +52,7 @@ Verified on Wikimedia Commons (API imageinfo, 23 Dec 2026, public domain or "No 
 
 Also verified: the 1888 blizzard in New York (New-York Historical Society), the 1904 photo of the Adams plant generators (804 px, never full-frame), and Rose and Duane Street in New York, about 1890 (in the Commons utility-poles category; the re-check confirms the wires show).
 
-**Still unverified (plan NOT READY):** STANLEY_A (P2:06; the Commons "William Stanley (inventor)" category is a different, British inventor), TESLA_PATENT (P3:09a, US 381,968), WEST_ORANGE_LAB (P4:06b; the park photos found are 1902 or later, too late for a WHEN 1888 card), NIAGARA_1890S (P5:06b), NIAGARA_LATER (N6:NEXTa). Commons full-text search was refusing requests ("too busy") during this run; category and exact-title reads worked. If a file can't be found for a row, that row goes back to Flow (+5 cr each). All 5 together would put try-1 at 550 cr; then B and C together would go over 600 and the tool stops, so the Chief would choose which escalation to drop. The tool re-runs the scenarios, and any scenario over 600 fails it.
+**Verified on the second J6801 run (23 Dec 2026), so no row goes back to Flow and the price is unchanged:** STANLEY_A (P2:06) = `William-Stanley jr.jpg`, about 1895, in Commons Category:William Stanley, Jr. (the American engineer, not the British W. F. Stanley); only 303 x 396 px, so a small cut-out over the snowy Main Street backdrop, never full-frame. TESLA_PATENT (P3:09a) = sheet 1 of US patent 381,968 (USPTO scan via Google Patents, https://patents.google.com/patent/US381968A/en), 2320 x 3408 px; the sheet reads "N. Tesla, Electro-Magnetic Motor, No. 381,968, Patented May 1, 1888"; public domain (published 1888). It is not on Commons. WEST_ORANGE_LAB (P4:06b) = `Full view of West Orange Laboratory in 1888. (ec549db7...).jpg`, 1888, 4252 x 3318 px. NIAGARA_1890S (P5:06b) = George Barker's `Falls of Niagara LCCN2002716220.jpg`, 1886 (LoC): the closest dated public-domain photo of the falls found; the WHEN card dates the October 1893 contract, not the photo. NIAGARA_LATER (N6:NEXTa) = C. D. Arnold's night photo `Electric tower LCCN93510725.jpg`, Buffalo, 1901, lit by electric light; crop off the printed caption strip. Commons full-text search was refusing requests on the first run; category and exact-title reads found these.
 
 Three planned archive rows went back to Flow because the files found were unsafe: an Auburn prison photo whose place couldn't be confirmed, a French print that shows the execution itself (not dignified), and a Pearl Street file whose subject (dynamo room) couldn't be confirmed.
 
@@ -75,4 +75,4 @@ Three planned archive rows went back to Flow because the files found were unsafe
 | M3 look references | Rows are listed per person, and the tool checks they match the prompts | `reference_pictures_needed.look_references` |
 
 ## For the re-check
-The independent re-check must read the exact final commit of this PR. Things to look at: the 8 unverified archive rows; the 39 rows tagged fragile light; whether the short single-clause cuts under 4 s (listed in `flags`) hold as pictures.
+The independent re-check must read the exact final commit of this PR. Things to look at: the archive picture choices that are not an exact date match (Edison about 1877, Tesla about 1890, the Capitol in 1900, the Adams plant in 1904, Niagara in 1886); the 39 rows tagged fragile light; whether the short single-clause cuts under 4 s (listed in `flags`) hold as pictures.

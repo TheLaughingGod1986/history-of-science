@@ -518,11 +518,17 @@
       "archive": {
         "shows": "Drawing sheet of Tesla's US patent 381,968 Electro-Magnetic Motor, granted 1 May 1888",
         "search": "US381968 Tesla motor patent",
-        "file": null,
-        "url": null,
-        "license": null,
-        "date": null,
-        "verified_utc": null
+        "file": "US381968A drawing sheet 1 (USPTO via Google Patents)",
+        "url": "https://patents.google.com/patent/US381968A/en",
+        "license": "Public domain (US patent published 1 May 1888)",
+        "date": "1888-05-01",
+        "verified_utc": "2026-12-23T03:32Z",
+        "image_url": "https://patentimages.storage.googleapis.com/80/2f/49/f4dd0854eee2ac/US381968-drawings-page-1.png",
+        "size_px": [
+          2320,
+          3408
+        ],
+        "note": "not on Commons; sheet 1 reads \"N. Tesla, Electro-Magnetic Motor, No. 381,968, Patented May 1, 1888\"; 1-bit scan, so scale with area averaging, not nearest-neighbour"
       },
       "vo_in_s": 296.992,
       "vo_out_s": 301.542,
