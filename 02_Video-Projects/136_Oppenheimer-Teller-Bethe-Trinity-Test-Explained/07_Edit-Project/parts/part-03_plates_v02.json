@@ -1,0 +1,761 @@
+{
+  "part": "03",
+  "film": "136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained",
+  "working_title": "Trinity Test Explained: Could It Ignite the Sky?",
+  "generation_authorized": false,
+  "title": "Part 03: The Plutonium Trap",
+  "version": "v02_j6868_vo_natural_v03",
+  "task": "J6868",
+  "script_file": "01_Script/trinity_test_explained_script_master_v03.md",
+  "vo_file": "02_Voiceover/hos136_long_natural_v03.wav",
+  "vo_timings": "02_Voiceover/delivery_natural_v03/WORD_TIMINGS.json",
+  "vo_duration_s": 603.565,
+  "part_window_s": [
+    236.52,
+    373.25
+  ],
+  "plates": [
+    {
+      "id": "P3:K",
+      "line": null,
+      "film_in_s": 235.82,
+      "film_out_s": 236.51,
+      "dur_s": 0.69,
+      "spoken_under_cut": "",
+      "source_kind": "chapter_or_end_card",
+      "shot_description": "Chapter card: The Plutonium Trap (case file desk)",
+      "teach_overlays": {},
+      "generation_authorized": false,
+      "credits_try1": 0
+    },
+    {
+      "id": "P3:35a",
+      "line": 35,
+      "film_in_s": 236.51,
+      "film_out_s": 242.34,
+      "dur_s": 5.83,
+      "spoken_under_cut": "In early nineteen forty-three, Oppenheimer built the secret laboratory at Los Alamos,",
+      "source_kind": "archive_parallax",
+      "shot_description": "Los Alamos technical area from the air, mid-1940s, LANL, public domain",
+      "teach_overlays": {
+        "when": [
+          "Los Alamos, 1943"
+        ]
+      },
+      "generation_authorized": false,
+      "overlay_timing": {
+        "when": {
+          "in_s": 236.51,
+          "out_s": 240.31,
+          "max_s": 3.8
+        }
+      },
+      "credits_try1": 0,
+      "backdrop": "the photograph itself, split into two depth layers in the edit with a slow push (no other plate)",
+      "archive_ref": "LOS_ALAMOS_1940S",
+      "archive_status": "TO_OPEN: open and look at the file before use (licence, crop, what it shows)"
+    },
+    {
+      "id": "P3:35b",
+      "line": 35,
+      "film_in_s": 242.34,
+      "film_out_s": 246.69,
+      "dur_s": 4.35,
+      "spoken_under_cut": "New Mexico, with Bethe leading theoretical physics.",
+      "source_kind": "flow_still_then_veo_3_1_lite",
+      "shot_description": "Los Alamos, New Mexico, 1943: a broad-faced German-born physicist in his late thirties with a high forehead and swept-back dark hair, in a rumpled cardigan stands at a chalkboard in a plain timber office, a few colleagues seated at desks; slow push in.",
+      "teach_overlays": {},
+      "generation_authorized": false,
+      "still_model": "Nano Banana 2.1 (0 cr)",
+      "prompt": "Premium 3D cartoon in the HOS warm period palette. Los Alamos, New Mexico, 1943: a broad-faced German-born physicist in his late thirties with a high forehead and swept-back dark hair, in a rumpled cardigan stands at a chalkboard in a plain timber office, a few colleagues seated at desks; slow push in. One continuous shot, one slow camera move, at most one small motion; hands stay still and nothing is handled. Stable warm light. No readable words or numbers anywhere. Silent. No Explorer. No Orbit.",
+      "hold_still": false,
+      "clip_model": "Veo 3.1 - Lite 8 s (5 cr)",
+      "credits_try1": 5
+    },
+    {
+      "id": "P3:36a",
+      "line": 36,
+      "film_in_s": 246.69,
+      "film_out_s": 251.36,
+      "dur_s": 4.67,
+      "spoken_under_cut": "Their simplest plan for plutonium was a gun-type device,",
+      "source_kind": "code_graphic",
+      "shot_description": "Own house diagram, conceptual and simplified (no dimensions): a long tube with one block at each end.",
+      "teach_overlays": {
+        "label": [
+          "THE GUN PLAN"
+        ]
+      },
+      "generation_authorized": false,
+      "overlay_timing": {
+        "label": {
+          "in_s": 246.69,
+          "out_s": 250.49,
+          "max_s": 3.8
+        }
+      },
+      "credits_try1": 0,
+      "backdrop": "full-frame house diagram on the moving period-paper texture of the house code-graphic kit"
+    },
+    {
+      "id": "P3:36b",
+      "line": 36,
+      "film_in_s": 251.36,
+      "film_out_s": 256.06,
+      "dur_s": 4.7,
+      "spoken_under_cut": "firing one subcritical piece into another down a barrel.",
+      "source_kind": "code_graphic",
+      "shot_description": "Same diagram, next step: one block slides down the tube into the other and they join.",
+      "teach_overlays": {},
+      "generation_authorized": false,
+      "credits_try1": 0,
+      "backdrop": "full-frame house diagram on the moving period-paper texture of the house code-graphic kit"
+    },
+    {
+      "id": "P3:37a",
+      "line": 37,
+      "film_in_s": 256.06,
+      "film_out_s": 260.78,
+      "dur_s": 4.72,
+      "spoken_under_cut": "Then, in April nineteen forty-four, physicist Emilio",
+      "source_kind": "flow_still_then_veo_3_1_lite",
+      "shot_description": "Oak Ridge, Tennessee, 1944: a large plain concrete reactor building among pine trees at dawn; slow push in.",
+      "teach_overlays": {
+        "when": [
+          "Los Alamos, April 1944"
+        ]
+      },
+      "generation_authorized": false,
+      "overlay_timing": {
+        "when": {
+          "in_s": 256.06,
+          "out_s": 259.86,
+          "max_s": 3.8
+        }
+      },
+      "still_model": "Nano Banana 2.1 (0 cr)",
+      "prompt": "Premium 3D cartoon in the HOS warm period palette. Oak Ridge, Tennessee, 1944: a large plain concrete reactor building among pine trees at dawn; slow push in. One continuous shot, one slow camera move, at most one small motion; hands stay still and nothing is handled. Stable warm light. No readable words or numbers anywhere. Silent. No Explorer. No Orbit.",
+      "hold_still": false,
+      "clip_model": "Veo 3.1 - Lite 8 s (5 cr)",
+      "credits_try1": 5
+    },
+    {
+      "id": "P3:37b",
+      "line": 37,
+      "film_in_s": 260.78,
+      "film_out_s": 265.02,
+      "dur_s": 4.24,
+      "spoken_under_cut": "Segrè tested the first tiny samples of plutonium",
+      "source_kind": "flow_still_then_veo_3_1_lite",
+      "shot_description": "Los Alamos, New Mexico, April 1944: a compact Italian-born physicist in his late thirties with receding dark hair and thick eyebrows, in a white lab coat leans over a brass-and-glass counter on a wooden bench in a small timber lab, watching it intently; slow push in.",
+      "teach_overlays": {
+        "who": [
+          "Emilio Segrè (1905–1989)"
+        ]
+      },
+      "generation_authorized": false,
+      "overlay_timing": {
+        "who": {
+          "in_s": 260.78,
+          "out_s": 264.58,
+          "max_s": 3.8
+        }
+      },
+      "still_model": "Nano Banana 2.1 (0 cr)",
+      "prompt": "Premium 3D cartoon in the HOS warm period palette. Los Alamos, New Mexico, April 1944: a compact Italian-born physicist in his late thirties with receding dark hair and thick eyebrows, in a white lab coat leans over a brass-and-glass counter on a wooden bench in a small timber lab, watching it intently; slow push in. One continuous shot, one slow camera move, at most one small motion; hands stay still and nothing is handled. Stable warm light. No readable words or numbers anywhere. Silent. No Explorer. No Orbit.",
+      "hold_still": false,
+      "clip_model": "Veo 3.1 - Lite 8 s (5 cr)",
+      "credits_try1": 5
+    },
+    {
+      "id": "P3:37b2",
+      "line": 37,
+      "film_in_s": 265.02,
+      "film_out_s": 268.48,
+      "dur_s": 3.46,
+      "spoken_under_cut": "bred inside a nuclear reactor at Oak Ridge.",
+      "source_kind": "flow_still_then_veo_3_1_lite",
+      "shot_description": "Oak Ridge, Tennessee, 1944: a long concrete reactor face with rows of small square ports under work lights, no people; slow pan along the face.",
+      "teach_overlays": {},
+      "generation_authorized": false,
+      "still_model": "Nano Banana 2.1 (0 cr)",
+      "prompt": "Premium 3D cartoon in the HOS warm period palette. Oak Ridge, Tennessee, 1944: a long concrete reactor face with rows of small square ports under work lights, no people; slow pan along the face. One continuous shot, one slow camera move, at most one small motion; hands stay still and nothing is handled. Stable warm light. No readable words or numbers anywhere. Silent. No Explorer. No Orbit.",
+      "hold_still": false,
+      "clip_model": "Veo 3.1 - Lite 8 s (5 cr)",
+      "credits_try1": 5
+    },
+    {
+      "id": "P3:38a",
+      "line": 38,
+      "film_in_s": 268.48,
+      "film_out_s": 271.71,
+      "dur_s": 3.23,
+      "spoken_under_cut": "His detectors clicked far too fast.",
+      "source_kind": "flow_still_then_veo_3_1_lite",
+      "shot_description": "Los Alamos, New Mexico, 1944: close-up of a brass counter dial on a wooden bench, its needle flicking rapidly back and forth; the camera holds.",
+      "teach_overlays": {
+        "label": [
+          "FAR TOO FAST"
+        ]
+      },
+      "generation_authorized": false,
+      "overlay_timing": {
+        "label": {
+          "in_s": 268.48,
+          "out_s": 271.71,
+          "max_s": 3.8
+        }
+      },
+      "still_model": "Nano Banana 2.1 (0 cr)",
+      "prompt": "Premium 3D cartoon in the HOS warm period palette. Los Alamos, New Mexico, 1944: close-up of a brass counter dial on a wooden bench, its needle flicking rapidly back and forth; the camera holds. One continuous shot, one slow camera move, at most one small motion; hands stay still and nothing is handled. Stable warm light. No readable words or numbers anywhere. Silent. No Explorer. No Orbit.",
+      "hold_still": false,
+      "clip_model": "Veo 3.1 - Lite 8 s (5 cr)",
+      "credits_try1": 5
+    },
+    {
+      "id": "P3:39a",
+      "line": 39,
+      "film_in_s": 271.71,
+      "film_out_s": 276.49,
+      "dur_s": 4.78,
+      "spoken_under_cut": "Reactor plutonium carried an unwanted sibling isotope:",
+      "source_kind": "code_graphic",
+      "shot_description": "Own house diagram: plutonium atoms drawn as circles; most marked 239, a few heavier ones marked 240.",
+      "teach_overlays": {},
+      "generation_authorized": false,
+      "credits_try1": 0,
+      "backdrop": "full-frame house diagram on the moving period-paper texture of the house code-graphic kit"
+    },
+    {
+      "id": "P3:39b",
+      "line": 39,
+      "film_in_s": 276.49,
+      "film_out_s": 278.51,
+      "dur_s": 2.02,
+      "spoken_under_cut": "plutonium-two-forty.",
+      "source_kind": "code_graphic",
+      "shot_description": "Same diagram: the 240 atoms glow red.",
+      "teach_overlays": {
+        "label": [
+          "PLUTONIUM-240"
+        ]
+      },
+      "generation_authorized": false,
+      "overlay_timing": {
+        "label": {
+          "in_s": 276.49,
+          "out_s": 278.51,
+          "max_s": 3.8
+        }
+      },
+      "credits_try1": 0,
+      "backdrop": "full-frame house diagram on the moving period-paper texture of the house code-graphic kit"
+    },
+    {
+      "id": "P3:40a",
+      "line": 40,
+      "film_in_s": 278.51,
+      "film_out_s": 282.38,
+      "dur_s": 3.87,
+      "spoken_under_cut": "Plutonium-two-forty splits on its own",
+      "source_kind": "code_graphic",
+      "shot_description": "Same diagram, next step: a 240 atom splits by itself into two pieces with no neutron hitting it.",
+      "teach_overlays": {
+        "label": [
+          "SPLITS ON ITS OWN"
+        ]
+      },
+      "generation_authorized": false,
+      "overlay_timing": {
+        "label": {
+          "in_s": 278.51,
+          "out_s": 282.31,
+          "max_s": 3.8
+        }
+      },
+      "credits_try1": 0,
+      "backdrop": "full-frame house diagram on the moving period-paper texture of the house code-graphic kit"
+    },
+    {
+      "id": "P3:40b",
+      "line": 40,
+      "film_in_s": 282.38,
+      "film_out_s": 285.26,
+      "dur_s": 2.88,
+      "spoken_under_cut": "spontaneous fission at thousands of times",
+      "source_kind": "code_graphic",
+      "shot_description": "Same diagram: a rate bar for 240 rises thousands of times higher than the bar for 239.",
+      "teach_overlays": {
+        "data": [
+          "thousands of times faster"
+        ]
+      },
+      "generation_authorized": false,
+      "overlay_timing": {
+        "data": {
+          "in_s": 282.38,
+          "out_s": 285.26,
+          "max_s": 3.8
+        }
+      },
+      "credits_try1": 0,
+      "backdrop": "full-frame house diagram on the moving period-paper texture of the house code-graphic kit"
+    },
+    {
+      "id": "P3:40c",
+      "line": 40,
+      "film_in_s": 285.26,
+      "film_out_s": 291.16,
+      "dur_s": 5.9,
+      "spoken_under_cut": "the rate of plutonium-two-thirty-nine, flooding the metal with stray neutrons.",
+      "source_kind": "code_graphic",
+      "shot_description": "Same diagram: stray neutron dots stream out across the whole metal.",
+      "teach_overlays": {
+        "label": [
+          "STRAY NEUTRONS"
+        ]
+      },
+      "generation_authorized": false,
+      "overlay_timing": {
+        "label": {
+          "in_s": 285.26,
+          "out_s": 289.06,
+          "max_s": 3.8
+        }
+      },
+      "credits_try1": 0,
+      "backdrop": "full-frame house diagram on the moving period-paper texture of the house code-graphic kit"
+    },
+    {
+      "id": "P3:41a",
+      "line": 41,
+      "film_in_s": 291.16,
+      "film_out_s": 295.73,
+      "dur_s": 4.57,
+      "spoken_under_cut": "In a slow gun barrel taking milliseconds to close,",
+      "source_kind": "code_graphic",
+      "shot_description": "Back to the gun diagram: the block moves slowly down the tube while a millisecond clock ticks.",
+      "teach_overlays": {
+        "data": [
+          "milliseconds to close"
+        ]
+      },
+      "generation_authorized": false,
+      "overlay_timing": {
+        "data": {
+          "in_s": 291.16,
+          "out_s": 294.96,
+          "max_s": 3.8
+        }
+      },
+      "credits_try1": 0,
+      "backdrop": "full-frame house diagram on the moving period-paper texture of the house code-graphic kit"
+    },
+    {
+      "id": "P3:41b",
+      "line": 41,
+      "film_in_s": 295.73,
+      "film_out_s": 300.41,
+      "dur_s": 4.68,
+      "spoken_under_cut": "a stray neutron would spark the chain reaction too early,",
+      "source_kind": "code_graphic",
+      "shot_description": "Same diagram, next step: a stray neutron dot arrives before the blocks meet and sparks an early flash.",
+      "teach_overlays": {},
+      "generation_authorized": false,
+      "credits_try1": 0,
+      "backdrop": "full-frame house diagram on the moving period-paper texture of the house code-graphic kit"
+    },
+    {
+      "id": "P3:41c",
+      "line": 41,
+      "film_in_s": 300.41,
+      "film_out_s": 305.28,
+      "dur_s": 4.87,
+      "spoken_under_cut": "blowing the core apart in a weak fizzle before it could assemble.",
+      "source_kind": "code_graphic",
+      "shot_description": "Same diagram: the blocks fly apart in a weak puff before they meet.",
+      "teach_overlays": {
+        "label": [
+          "A FIZZLE"
+        ]
+      },
+      "generation_authorized": false,
+      "overlay_timing": {
+        "label": {
+          "in_s": 300.41,
+          "out_s": 304.21,
+          "max_s": 3.8
+        }
+      },
+      "credits_try1": 0,
+      "backdrop": "full-frame house diagram on the moving period-paper texture of the house code-graphic kit"
+    },
+    {
+      "id": "P3:42a",
+      "line": 42,
+      "film_in_s": 305.28,
+      "film_out_s": 308.35,
+      "dur_s": 3.07,
+      "spoken_under_cut": "The gun plan was dead overnight.",
+      "source_kind": "flow_still_then_veo_3_1_lite",
+      "shot_description": "Los Alamos, 1944: a long chalkboard sketch of a simple tube with a single chalk line struck through it, in a quiet office at night; slow push in.",
+      "teach_overlays": {},
+      "generation_authorized": false,
+      "still_model": "Nano Banana 2.1 (0 cr)",
+      "prompt": "Premium 3D cartoon in the HOS warm period palette. Los Alamos, 1944: a long chalkboard sketch of a simple tube with a single chalk line struck through it, in a quiet office at night; slow push in. One continuous shot, one slow camera move, at most one small motion; hands stay still and nothing is handled. Stable warm light. No readable words or numbers anywhere. Silent. No Explorer. No Orbit.",
+      "hold_still": false,
+      "clip_model": "Veo 3.1 - Lite 8 s (5 cr)",
+      "credits_try1": 5
+    },
+    {
+      "id": "P3:43a",
+      "line": 43,
+      "film_in_s": 308.35,
+      "film_out_s": 309.61,
+      "dur_s": 1.26,
+      "spoken_under_cut": "Why?",
+      "source_kind": "flow_still_then_veo_3_1_lite",
+      "shot_description": "Los Alamos, 1944: the same quiet office, a lamp glowing over an empty desk; the camera holds.",
+      "teach_overlays": {},
+      "generation_authorized": false,
+      "still_model": "Nano Banana 2.1 (0 cr)",
+      "prompt": "Premium 3D cartoon in the HOS warm period palette. Los Alamos, 1944: the same quiet office, a lamp glowing over an empty desk; the camera holds. One continuous shot, one slow camera move, at most one small motion; hands stay still and nothing is handled. Stable warm light. No readable words or numbers anywhere. Silent. No Explorer. No Orbit.",
+      "hold_still": false,
+      "clip_model": "Veo 3.1 - Lite 8 s (5 cr)",
+      "credits_try1": 5
+    },
+    {
+      "id": "P3:44a",
+      "line": 44,
+      "film_in_s": 309.61,
+      "film_out_s": 313.0,
+      "dur_s": 3.39,
+      "spoken_under_cut": "Because to beat plutonium-two-forty, Los",
+      "source_kind": "code_graphic",
+      "shot_description": "Own house diagram, conceptual and simplified (no dimensions): a sphere at centre with arrows pointing in from every direction.",
+      "teach_overlays": {
+        "label": [
+          "SQUEEZE FROM EVERYWHERE"
+        ]
+      },
+      "generation_authorized": false,
+      "overlay_timing": {
+        "label": {
+          "in_s": 309.61,
+          "out_s": 313.0,
+          "max_s": 3.8
+        }
+      },
+      "credits_try1": 0,
+      "backdrop": "full-frame house diagram on the moving period-paper texture of the house code-graphic kit"
+    },
+    {
+      "id": "P3:44b",
+      "line": 44,
+      "film_in_s": 313.0,
+      "film_out_s": 317.18,
+      "dur_s": 4.18,
+      "spoken_under_cut": "Alamos had to compress a solid sphere symmetrically",
+      "source_kind": "code_graphic",
+      "shot_description": "Same diagram, next step: the arrows press evenly and the sphere shrinks smaller and denser.",
+      "teach_overlays": {},
+      "generation_authorized": false,
+      "credits_try1": 0,
+      "backdrop": "full-frame house diagram on the moving period-paper texture of the house code-graphic kit"
+    },
+    {
+      "id": "P3:44c",
+      "line": 44,
+      "film_in_s": 317.18,
+      "film_out_s": 322.9,
+      "dur_s": 5.72,
+      "spoken_under_cut": "from every direction in mere microseconds millionths of a second.",
+      "source_kind": "code_graphic",
+      "shot_description": "Same diagram: a clock beside it marks millionths of a second.",
+      "teach_overlays": {
+        "data": [
+          "millionths of a second"
+        ]
+      },
+      "generation_authorized": false,
+      "overlay_timing": {
+        "data": {
+          "in_s": 317.18,
+          "out_s": 320.98,
+          "max_s": 3.8
+        }
+      },
+      "credits_try1": 0,
+      "backdrop": "full-frame house diagram on the moving period-paper texture of the house code-graphic kit"
+    },
+    {
+      "id": "P3:45a",
+      "line": 45,
+      "film_in_s": 322.9,
+      "film_out_s": 326.1,
+      "dur_s": 3.2,
+      "spoken_under_cut": "In one microsecond, light itself",
+      "source_kind": "flow_still_then_veo_3_1_lite",
+      "shot_description": "A long empty American football field at night in 1944, floodlit, white yard lines stretching away; slow push along the field.",
+      "teach_overlays": {},
+      "generation_authorized": false,
+      "still_model": "Nano Banana 2.1 (0 cr)",
+      "prompt": "Premium 3D cartoon in the HOS warm period palette. A long empty American football field at night in 1944, floodlit, white yard lines stretching away; slow push along the field. One continuous shot, one slow camera move, at most one small motion; hands stay still and nothing is handled. Stable warm light. No readable words or numbers anywhere. Silent. No Explorer. No Orbit.",
+      "hold_still": false,
+      "clip_model": "Veo 3.1 - Lite 8 s (5 cr)",
+      "credits_try1": 5
+    },
+    {
+      "id": "P3:45b",
+      "line": 45,
+      "film_in_s": 326.1,
+      "film_out_s": 331.37,
+      "dur_s": 5.27,
+      "spoken_under_cut": "travels barely three hundred metres, about three football fields.",
+      "source_kind": "code_graphic",
+      "shot_description": "Own house diagram: a light beam crosses three football fields side by side in one microsecond.",
+      "teach_overlays": {
+        "scale": [
+          "~300 m in 1 µs"
+        ]
+      },
+      "generation_authorized": false,
+      "overlay_timing": {
+        "scale": {
+          "in_s": 326.1,
+          "out_s": 329.9,
+          "max_s": 3.8
+        }
+      },
+      "credits_try1": 0,
+      "backdrop": "full-frame house diagram on the moving period-paper texture of the house code-graphic kit"
+    },
+    {
+      "id": "P3:46a",
+      "line": 46,
+      "film_in_s": 331.37,
+      "film_out_s": 336.88,
+      "dur_s": 5.51,
+      "spoken_under_cut": "How do you turn an outward blast into a perfectly round inward squeeze?",
+      "source_kind": "code_graphic",
+      "shot_description": "Own house diagram: arrows pushing outward from a ring turn round and point inward.",
+      "teach_overlays": {
+        "label": [
+          "OUTWARD TO INWARD?"
+        ]
+      },
+      "generation_authorized": false,
+      "overlay_timing": {
+        "label": {
+          "in_s": 331.37,
+          "out_s": 335.17,
+          "max_s": 3.8
+        }
+      },
+      "credits_try1": 0,
+      "backdrop": "full-frame house diagram on the moving period-paper texture of the house code-graphic kit"
+    },
+    {
+      "id": "P3:47a",
+      "line": 47,
+      "film_in_s": 336.88,
+      "film_out_s": 339.9,
+      "dur_s": 3.02,
+      "spoken_under_cut": "With explosive lenses.",
+      "source_kind": "flow_still_then_veo_3_1_lite",
+      "shot_description": "A 1944 Los Alamos optics bench: a curved glass lens focuses a beam of warm light to one bright point on a small white screen; slow push in.",
+      "teach_overlays": {
+        "label": [
+          "EXPLOSIVE LENSES"
+        ]
+      },
+      "generation_authorized": false,
+      "overlay_timing": {
+        "label": {
+          "in_s": 336.88,
+          "out_s": 339.9,
+          "max_s": 3.8
+        }
+      },
+      "still_model": "Nano Banana 2.1 (0 cr)",
+      "prompt": "Premium 3D cartoon in the HOS warm period palette. A 1944 Los Alamos optics bench: a curved glass lens focuses a beam of warm light to one bright point on a small white screen; slow push in. One continuous shot, one slow camera move, at most one small motion; hands stay still and nothing is handled. Stable warm light. No readable words or numbers anywhere. Silent. No Explorer. No Orbit.",
+      "hold_still": false,
+      "clip_model": "Veo 3.1 - Lite 8 s (5 cr)",
+      "credits_try1": 5
+    },
+    {
+      "id": "P3:48a",
+      "line": 48,
+      "film_in_s": 339.9,
+      "film_out_s": 345.67,
+      "dur_s": 5.77,
+      "spoken_under_cut": "Just as curved glass lenses bend scattered light rays to a single focus,",
+      "source_kind": "code_graphic",
+      "shot_description": "Own house diagram: scattered light rays pass through a curved glass lens and meet at one focus.",
+      "teach_overlays": {},
+      "generation_authorized": false,
+      "credits_try1": 0,
+      "backdrop": "full-frame house diagram on the moving period-paper texture of the house code-graphic kit"
+    },
+    {
+      "id": "P3:48b",
+      "line": 48,
+      "film_in_s": 345.67,
+      "film_out_s": 349.42,
+      "dur_s": 3.75,
+      "spoken_under_cut": "paired blocks of fast and slow chemical explosives",
+      "source_kind": "code_graphic",
+      "shot_description": "Same diagram, next step, conceptual (no dimensions): fast and slow wedges side by side bend a spreading ripple.",
+      "teach_overlays": {
+        "label": [
+          "FAST AND SLOW"
+        ]
+      },
+      "generation_authorized": false,
+      "overlay_timing": {
+        "label": {
+          "in_s": 345.67,
+          "out_s": 349.42,
+          "max_s": 3.8
+        }
+      },
+      "credits_try1": 0,
+      "backdrop": "full-frame house diagram on the moving period-paper texture of the house code-graphic kit"
+    },
+    {
+      "id": "P3:48c",
+      "line": 48,
+      "film_in_s": 349.42,
+      "film_out_s": 352.66,
+      "dur_s": 3.24,
+      "spoken_under_cut": "shaped diverging shockwaves into",
+      "source_kind": "code_graphic",
+      "shot_description": "Same diagram: many ripples join into one smooth round wave moving inward.",
+      "teach_overlays": {
+        "label": [
+          "ONE ROUND SQUEEZE"
+        ]
+      },
+      "generation_authorized": false,
+      "overlay_timing": {
+        "label": {
+          "in_s": 349.42,
+          "out_s": 352.66,
+          "max_s": 3.8
+        }
+      },
+      "credits_try1": 0,
+      "backdrop": "full-frame house diagram on the moving period-paper texture of the house code-graphic kit"
+    },
+    {
+      "id": "P3:48c2",
+      "line": 48,
+      "film_in_s": 352.66,
+      "film_out_s": 355.68,
+      "dur_s": 3.02,
+      "spoken_under_cut": "one smooth, converging sphere.",
+      "source_kind": "code_graphic",
+      "shot_description": "Same diagram: the inward wave closes evenly on a small sphere at the centre.",
+      "teach_overlays": {},
+      "generation_authorized": false,
+      "credits_try1": 0,
+      "backdrop": "full-frame house diagram on the moving period-paper texture of the house code-graphic kit"
+    },
+    {
+      "id": "P3:49a",
+      "line": 49,
+      "film_in_s": 355.68,
+      "film_out_s": 357.72,
+      "dur_s": 2.04,
+      "spoken_under_cut": "Nobody had ever tested anything",
+      "source_kind": "flow_still_then_veo_3_1_lite",
+      "shot_description": "Los Alamos, New Mexico, 1945: a blackboard crowded with equations in a dim office, a single lamp on; slow push in.",
+      "teach_overlays": {},
+      "generation_authorized": false,
+      "still_model": "Nano Banana 2.1 (0 cr)",
+      "prompt": "Premium 3D cartoon in the HOS warm period palette. Los Alamos, New Mexico, 1945: a blackboard crowded with equations in a dim office, a single lamp on; slow push in. One continuous shot, one slow camera move, at most one small motion; hands stay still and nothing is handled. Stable warm light. No readable words or numbers anywhere. Silent. No Explorer. No Orbit.",
+      "hold_still": false,
+      "clip_model": "Veo 3.1 - Lite 8 s (5 cr)",
+      "credits_try1": 5
+    },
+    {
+      "id": "P3:49b",
+      "line": 49,
+      "film_in_s": 357.72,
+      "film_out_s": 362.9,
+      "dur_s": 5.18,
+      "spoken_under_cut": "like it, and the secret math left almost no room for error.",
+      "source_kind": "flow_still_then_veo_3_1_lite",
+      "shot_description": "Los Alamos, 1945: a desk covered in stacked handwritten calculation sheets and a slide rule under a lamp; slow push in.",
+      "teach_overlays": {},
+      "generation_authorized": false,
+      "still_model": "Nano Banana 2.1 (0 cr)",
+      "prompt": "Premium 3D cartoon in the HOS warm period palette. Los Alamos, 1945: a desk covered in stacked handwritten calculation sheets and a slide rule under a lamp; slow push in. One continuous shot, one slow camera move, at most one small motion; hands stay still and nothing is handled. Stable warm light. No readable words or numbers anywhere. Silent. No Explorer. No Orbit.",
+      "hold_still": false,
+      "clip_model": "Veo 3.1 - Lite 8 s (5 cr)",
+      "credits_try1": 5
+    },
+    {
+      "id": "P3:50a",
+      "line": 50,
+      "film_in_s": 362.9,
+      "film_out_s": 366.085,
+      "dur_s": 3.185,
+      "spoken_under_cut": "So Oppenheimer and his test directors",
+      "source_kind": "flow_still_then_veo_3_1_lite",
+      "shot_description": "Los Alamos, 1945: a very thin American physicist in his late thirties with close-cropped dark hair and a narrow face, in a loose grey suit stands at a window looking out at the pine mesa in morning light; slow push in.",
+      "teach_overlays": {},
+      "generation_authorized": false,
+      "still_model": "Nano Banana 2.1 (0 cr)",
+      "prompt": "Premium 3D cartoon in the HOS warm period palette. Los Alamos, 1945: a very thin American physicist in his late thirties with close-cropped dark hair and a narrow face, in a loose grey suit stands at a window looking out at the pine mesa in morning light; slow push in. One continuous shot, one slow camera move, at most one small motion; hands stay still and nothing is handled. Stable warm light. No readable words or numbers anywhere. Silent. No Explorer. No Orbit.",
+      "hold_still": false,
+      "clip_model": "Veo 3.1 - Lite 8 s (5 cr)",
+      "credits_try1": 5
+    },
+    {
+      "id": "P3:50b",
+      "line": 50,
+      "film_in_s": 366.085,
+      "film_out_s": 370.09,
+      "dur_s": 4.005,
+      "spoken_under_cut": "insisted on one full desert experiment first.",
+      "source_kind": "flow_still_then_veo_3_1_lite",
+      "shot_description": "The Jornada del Muerto desert, New Mexico, spring 1945: an empty flat basin of scrub under a wide sky with mountains far off; slow pan.",
+      "teach_overlays": {
+        "label": [
+          "ONE FULL TEST"
+        ]
+      },
+      "generation_authorized": false,
+      "overlay_timing": {
+        "label": {
+          "in_s": 366.085,
+          "out_s": 369.885,
+          "max_s": 3.8
+        }
+      },
+      "still_model": "Nano Banana 2.1 (0 cr)",
+      "prompt": "Premium 3D cartoon in the HOS warm period palette. The Jornada del Muerto desert, New Mexico, spring 1945: an empty flat basin of scrub under a wide sky with mountains far off; slow pan. One continuous shot, one slow camera move, at most one small motion; hands stay still and nothing is handled. Stable warm light. No readable words or numbers anywhere. Silent. No Explorer. No Orbit.",
+      "hold_still": false,
+      "clip_model": "Veo 3.1 - Lite 8 s (5 cr)",
+      "credits_try1": 5
+    },
+    {
+      "id": "P3:51a",
+      "line": 51,
+      "film_in_s": 370.09,
+      "film_out_s": 373.25,
+      "dur_s": 3.16,
+      "spoken_under_cut": "Would the microsecond squeeze actually work?",
+      "source_kind": "flow_still_then_veo_3_1_lite",
+      "shot_description": "The New Mexico desert at dusk, 1945: a half-built steel tower frame against an orange sky; slow push in.",
+      "teach_overlays": {},
+      "generation_authorized": false,
+      "still_model": "Nano Banana 2.1 (0 cr)",
+      "prompt": "Premium 3D cartoon in the HOS warm period palette. The New Mexico desert at dusk, 1945: a half-built steel tower frame against an orange sky; slow push in. One continuous shot, one slow camera move, at most one small motion; hands stay still and nothing is handled. Stable warm light. No readable words or numbers anywhere. Silent. No Explorer. No Orbit.",
+      "hold_still": false,
+      "clip_model": "Veo 3.1 - Lite 8 s (5 cr)",
+      "credits_try1": 5
+    }
+  ]
+}

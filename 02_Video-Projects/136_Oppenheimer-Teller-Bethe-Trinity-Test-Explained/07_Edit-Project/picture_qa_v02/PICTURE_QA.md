@@ -1,0 +1,167 @@
+# Picture QA: PASS
+
+source checks only (no video) · 159 cuts · 0 fail · 159 for Claude to look at full size
+
+## Claude looks at these full size
+
+- **0:03** row None · flow_P1_01a.mp4 (3D cartoon Flow plate): sharpness: upscale not recorded in the cut list
+- **0:07** row None · flow_P1_02a.mp4 (3D cartoon Flow plate): sharpness: upscale not recorded in the cut list
+- **0:09** row None · cg_P1_03a.mp4 (house code graphic, own render): kind of picture: 'house code graphic, own render' (render), look at it full size; sharpness: upscale not recorded in the cut list
+- **0:12** row None · cg_P1_03a2.mp4 (house code graphic, own render): kind of picture: 'house code graphic, own render' (render), look at it full size; sharpness: upscale not recorded in the cut list
+- **0:17** row None · flow_P1_04a.mp4 (3D cartoon Flow plate): sharpness: upscale not recorded in the cut list
+- **0:22** row None · flow_P1_04b.mp4 (3D cartoon Flow plate): sharpness: upscale not recorded in the cut list
+- **0:27** row None · flow_P1_05a.mp4 (3D cartoon Flow plate): sharpness: upscale not recorded in the cut list
+- **0:31** row None · cg_P1_05b.mp4 (house code graphic, own render): kind of picture: 'house code graphic, own render' (render), look at it full size; sharpness: upscale not recorded in the cut list
+- **0:34** row None · flow_P1_06a.mp4 (3D cartoon Flow plate): sharpness: upscale not recorded in the cut list
+- **0:39** row None · flow_P1_06b.mp4 (3D cartoon Flow plate): sharpness: upscale not recorded in the cut list
+- **0:42** row None · flow_P1_06b2.mp4 (3D cartoon Flow plate): sharpness: upscale not recorded in the cut list
+- **0:46** row None · flow_P1_07a.mp4 (3D cartoon Flow plate): sharpness: upscale not recorded in the cut list
+- **0:51** row None · flow_P1_08a.mp4 (3D cartoon Flow plate): sharpness: upscale not recorded in the cut list
+- **0:55** row None · cg_P1_09a.mp4 (house code graphic, own render): kind of picture: 'house code graphic, own render' (render), look at it full size; sharpness: upscale not recorded in the cut list
+- **0:59** row None · cg_P1_10a.mp4 (house code graphic, own render): kind of picture: 'house code graphic, own render' (render), look at it full size; sharpness: upscale not recorded in the cut list
+- **1:05** row None · cg_P1_11a.mp4 (house code graphic, own render): kind of picture: 'house code graphic, own render' (render), look at it full size; sharpness: upscale not recorded in the cut list
+- **1:09** row None · cg_P1_11b.mp4 (house code graphic, own render): kind of picture: 'house code graphic, own render' (render), look at it full size; sharpness: upscale not recorded in the cut list
+- **1:12** row None · cg_P1_11b2.mp4 (house code graphic, own render): kind of picture: 'house code graphic, own render' (render), look at it full size; sharpness: upscale not recorded in the cut list
+- **1:15** row None · flow_P1_12a.mp4 (3D cartoon Flow plate): sharpness: upscale not recorded in the cut list
+- **1:19** row None · flow_P1_12b.mp4 (3D cartoon Flow plate): sharpness: upscale not recorded in the cut list
+- **1:24** row None · flow_P1_13a.mp4 (3D cartoon Flow plate): sharpness: upscale not recorded in the cut list
+- **1:27** row None · flow_P1_13b.mp4 (3D cartoon Flow plate): sharpness: upscale not recorded in the cut list
+- **1:31** row None · flow_P1_14a.mp4 (3D cartoon Flow plate): sharpness: upscale not recorded in the cut list
+- **1:33** row None · card_P2_K.mp4 (house chapter / end card): sharpness: upscale not recorded in the cut list
+- **1:36** row None · flow_P2_15a.mp4 (3D cartoon Flow plate): sharpness: upscale not recorded in the cut list
+- **1:40** row None · cg_P2_16a.mp4 (house code graphic, own render): kind of picture: 'house code graphic, own render' (render), look at it full size; sharpness: upscale not recorded in the cut list
+- **1:45** row None · cg_P2_16b.mp4 (house code graphic, own render): kind of picture: 'house code graphic, own render' (render), look at it full size; sharpness: upscale not recorded in the cut list
+- **1:49** row None · flow_P2_17a.mp4 (3D cartoon Flow plate): sharpness: upscale not recorded in the cut list
+- **1:53** row None · cg_P2_18a.mp4 (house code graphic, own render): kind of picture: 'house code graphic, own render' (render), look at it full size; sharpness: upscale not recorded in the cut list
+- **1:56** row None · cg_P2_18a2.mp4 (house code graphic, own render): kind of picture: 'house code graphic, own render' (render), look at it full size; sharpness: upscale not recorded in the cut list
+- **2:00** row None · cg_P2_19a.mp4 (house code graphic, own render): kind of picture: 'house code graphic, own render' (render), look at it full size; sharpness: upscale not recorded in the cut list
+- **2:06** row None · cg_P2_20a.mp4 (house code graphic, own render): kind of picture: 'house code graphic, own render' (render), look at it full size; sharpness: upscale not recorded in the cut list
+- **2:10** row None · cg_P2_20b.mp4 (house code graphic, own render): kind of picture: 'house code graphic, own render' (render), look at it full size; sharpness: upscale not recorded in the cut list
+- **2:14** row None · cg_P2_20b2.mp4 (house code graphic, own render): kind of picture: 'house code graphic, own render' (render), look at it full size; sharpness: upscale not recorded in the cut list
+- **2:18** row None · cg_P2_21a.mp4 (house code graphic, own render): kind of picture: 'house code graphic, own render' (render), look at it full size; sharpness: upscale not recorded in the cut list
+- **2:22** row None · cg_P2_22a.mp4 (house code graphic, own render): kind of picture: 'house code graphic, own render' (render), look at it full size; sharpness: upscale not recorded in the cut list
+- **2:26** row None · cg_P2_22b.mp4 (house code graphic, own render): kind of picture: 'house code graphic, own render' (render), look at it full size; sharpness: upscale not recorded in the cut list
+- **2:30** row None · flow_P2_23a.mp4 (3D cartoon Flow plate): sharpness: upscale not recorded in the cut list
+- **2:34** row None · cg_P2_24a.mp4 (house code graphic, own render): kind of picture: 'house code graphic, own render' (render), look at it full size; sharpness: upscale not recorded in the cut list
+- **2:37** row None · cg_P2_24a2.mp4 (house code graphic, own render): kind of picture: 'house code graphic, own render' (render), look at it full size; sharpness: upscale not recorded in the cut list
+- **2:42** row None · cg_P2_24b.mp4 (house code graphic, own render): kind of picture: 'house code graphic, own render' (render), look at it full size; sharpness: upscale not recorded in the cut list
+- **2:46** row None · flow_P2_25a.mp4 (3D cartoon Flow plate): sharpness: upscale not recorded in the cut list
+- **2:50** row None · flow_P2_25b.mp4 (3D cartoon Flow plate): sharpness: upscale not recorded in the cut list
+- **2:55** row None · flow_P2_26a.mp4 (3D cartoon Flow plate): sharpness: upscale not recorded in the cut list
+- **2:58** row None · flow_P2_26a2.mp4 (3D cartoon Flow plate): sharpness: upscale not recorded in the cut list
+- **3:01** row None · flow_P2_27a.mp4 (3D cartoon Flow plate): sharpness: upscale not recorded in the cut list
+- **3:06** row None · flow_P2_27b.mp4 (3D cartoon Flow plate): sharpness: upscale not recorded in the cut list
+- **3:11** row None · flow_P2_28a.mp4 (3D cartoon Flow plate): sharpness: upscale not recorded in the cut list
+- **3:15** row None · cg_P2_28b.mp4 (house code graphic, own render): kind of picture: 'house code graphic, own render' (render), look at it full size; sharpness: upscale not recorded in the cut list
+- **3:19** row None · flow_P2_28b2.mp4 (3D cartoon Flow plate): sharpness: upscale not recorded in the cut list
+- **3:23** row None · flow_P2_29a.mp4 (3D cartoon Flow plate): sharpness: upscale not recorded in the cut list
+- **3:28** row None · archive_LA602_COVER.jpg (archive photograph (see plan archive list)): sharpness: upscale not recorded in the cut list
+- **3:32** row None · flow_P2_29b2.mp4 (3D cartoon Flow plate): sharpness: upscale not recorded in the cut list
+- **3:34** row None · archive_LA602_COVER.jpg (archive photograph (see plan archive list)): sharpness: upscale not recorded in the cut list
+- **3:38** row None · cg_P2_30b.mp4 (house code graphic, own render): kind of picture: 'house code graphic, own render' (render), look at it full size; sharpness: upscale not recorded in the cut list
+- **3:42** row None · flow_P2_31a.mp4 (3D cartoon Flow plate): sharpness: upscale not recorded in the cut list
+- **3:43** row None · flow_P2_32a.mp4 (3D cartoon Flow plate): sharpness: upscale not recorded in the cut list
+- **3:45** row None · flow_P2_33a.mp4 (3D cartoon Flow plate): sharpness: upscale not recorded in the cut list
+- **3:47** row None · flow_P2_34a.mp4 (3D cartoon Flow plate): sharpness: upscale not recorded in the cut list
+- **3:51** row None · flow_P2_34b.mp4 (3D cartoon Flow plate): sharpness: upscale not recorded in the cut list
+- **3:54** row None · flow_P2_34b2.mp4 (3D cartoon Flow plate): sharpness: upscale not recorded in the cut list
+- **3:56** row None · card_P3_K.mp4 (house chapter / end card): sharpness: upscale not recorded in the cut list
+- **3:59** row None · archive_LOS_ALAMOS_1940S.jpg (archive photograph (see plan archive list)): sharpness: upscale not recorded in the cut list
+- **4:05** row None · flow_P3_35b.mp4 (3D cartoon Flow plate): sharpness: upscale not recorded in the cut list
+- **4:09** row None · cg_P3_36a.mp4 (house code graphic, own render): kind of picture: 'house code graphic, own render' (render), look at it full size; sharpness: upscale not recorded in the cut list
+- **4:14** row None · cg_P3_36b.mp4 (house code graphic, own render): kind of picture: 'house code graphic, own render' (render), look at it full size; sharpness: upscale not recorded in the cut list
+- **4:18** row None · flow_P3_37a.mp4 (3D cartoon Flow plate): sharpness: upscale not recorded in the cut list
+- **4:23** row None · flow_P3_37b.mp4 (3D cartoon Flow plate): sharpness: upscale not recorded in the cut list
+- **4:27** row None · flow_P3_37b2.mp4 (3D cartoon Flow plate): sharpness: upscale not recorded in the cut list
+- **4:30** row None · flow_P3_38a.mp4 (3D cartoon Flow plate): sharpness: upscale not recorded in the cut list
+- **4:34** row None · cg_P3_39a.mp4 (house code graphic, own render): kind of picture: 'house code graphic, own render' (render), look at it full size; sharpness: upscale not recorded in the cut list
+- **4:38** row None · cg_P3_39b.mp4 (house code graphic, own render): kind of picture: 'house code graphic, own render' (render), look at it full size; sharpness: upscale not recorded in the cut list
+- **4:40** row None · cg_P3_40a.mp4 (house code graphic, own render): kind of picture: 'house code graphic, own render' (render), look at it full size; sharpness: upscale not recorded in the cut list
+- **4:44** row None · cg_P3_40b.mp4 (house code graphic, own render): kind of picture: 'house code graphic, own render' (render), look at it full size; sharpness: upscale not recorded in the cut list
+- **4:48** row None · cg_P3_40c.mp4 (house code graphic, own render): kind of picture: 'house code graphic, own render' (render), look at it full size; sharpness: upscale not recorded in the cut list
+- **4:53** row None · cg_P3_41a.mp4 (house code graphic, own render): kind of picture: 'house code graphic, own render' (render), look at it full size; sharpness: upscale not recorded in the cut list
+- **4:58** row None · cg_P3_41b.mp4 (house code graphic, own render): kind of picture: 'house code graphic, own render' (render), look at it full size; sharpness: upscale not recorded in the cut list
+- **5:03** row None · cg_P3_41c.mp4 (house code graphic, own render): kind of picture: 'house code graphic, own render' (render), look at it full size; sharpness: upscale not recorded in the cut list
+- **5:07** row None · flow_P3_42a.mp4 (3D cartoon Flow plate): sharpness: upscale not recorded in the cut list
+- **5:09** row None · flow_P3_43a.mp4 (3D cartoon Flow plate): sharpness: upscale not recorded in the cut list
+- **5:11** row None · cg_P3_44a.mp4 (house code graphic, own render): kind of picture: 'house code graphic, own render' (render), look at it full size; sharpness: upscale not recorded in the cut list
+- **5:15** row None · cg_P3_44b.mp4 (house code graphic, own render): kind of picture: 'house code graphic, own render' (render), look at it full size; sharpness: upscale not recorded in the cut list
+- **5:20** row None · cg_P3_44c.mp4 (house code graphic, own render): kind of picture: 'house code graphic, own render' (render), look at it full size; sharpness: upscale not recorded in the cut list
+- **5:24** row None · flow_P3_45a.mp4 (3D cartoon Flow plate): sharpness: upscale not recorded in the cut list
+- **5:29** row None · cg_P3_45b.mp4 (house code graphic, own render): kind of picture: 'house code graphic, own render' (render), look at it full size; sharpness: upscale not recorded in the cut list
+- **5:34** row None · cg_P3_46a.mp4 (house code graphic, own render): kind of picture: 'house code graphic, own render' (render), look at it full size; sharpness: upscale not recorded in the cut list
+- **5:38** row None · flow_P3_47a.mp4 (3D cartoon Flow plate): sharpness: upscale not recorded in the cut list
+- **5:43** row None · cg_P3_48a.mp4 (house code graphic, own render): kind of picture: 'house code graphic, own render' (render), look at it full size; sharpness: upscale not recorded in the cut list
+- **5:48** row None · cg_P3_48b.mp4 (house code graphic, own render): kind of picture: 'house code graphic, own render' (render), look at it full size; sharpness: upscale not recorded in the cut list
+- **5:51** row None · cg_P3_48c.mp4 (house code graphic, own render): kind of picture: 'house code graphic, own render' (render), look at it full size; sharpness: upscale not recorded in the cut list
+- **5:54** row None · cg_P3_48c2.mp4 (house code graphic, own render): kind of picture: 'house code graphic, own render' (render), look at it full size; sharpness: upscale not recorded in the cut list
+- **5:57** row None · flow_P3_49a.mp4 (3D cartoon Flow plate): sharpness: upscale not recorded in the cut list
+- **6:00** row None · flow_P3_49b.mp4 (3D cartoon Flow plate): sharpness: upscale not recorded in the cut list
+- **6:04** row None · flow_P3_50a.mp4 (3D cartoon Flow plate): sharpness: upscale not recorded in the cut list
+- **6:08** row None · flow_P3_50b.mp4 (3D cartoon Flow plate): sharpness: upscale not recorded in the cut list
+- **6:12** row None · flow_P3_51a.mp4 (3D cartoon Flow plate): sharpness: upscale not recorded in the cut list
+- **6:14** row None · card_P4_K.mp4 (house chapter / end card): sharpness: upscale not recorded in the cut list
+- **6:16** row None · archive_TRINITY_TOWER.jpg (archive photograph (see plan archive list)): sharpness: upscale not recorded in the cut list
+- **6:20** row None · flow_P4_52b.mp4 (3D cartoon Flow plate): sharpness: upscale not recorded in the cut list
+- **6:24** row None · flow_P4_52b2.mp4 (3D cartoon Flow plate): sharpness: upscale not recorded in the cut list
+- **6:28** row None · flow_P4_53a.mp4 (3D cartoon Flow plate): sharpness: upscale not recorded in the cut list
+- **6:32** row None · flow_P4_53b.mp4 (3D cartoon Flow plate): sharpness: upscale not recorded in the cut list
+- **6:35** row None · flow_P4_53b2.mp4 (3D cartoon Flow plate): sharpness: upscale not recorded in the cut list
+- **6:39** row None · archive_BASE_CAMP_1945.jpg (archive photograph (see plan archive list)): sharpness: upscale not recorded in the cut list
+- **6:43** row None · flow_P4_54b.mp4 (3D cartoon Flow plate): sharpness: upscale not recorded in the cut list
+- **6:46** row None · flow_P4_54c.mp4 (3D cartoon Flow plate): sharpness: upscale not recorded in the cut list
+- **6:50** row None · flow_P4_54c2.mp4 (3D cartoon Flow plate): sharpness: upscale not recorded in the cut list
+- **6:53** row None · flow_P4_55a.mp4 (3D cartoon Flow plate): sharpness: upscale not recorded in the cut list
+- **6:57** row None · flow_P4_55b.mp4 (3D cartoon Flow plate): sharpness: upscale not recorded in the cut list
+- **7:02** row None · flow_P4_56a.mp4 (3D cartoon Flow plate): sharpness: upscale not recorded in the cut list
+- **7:06** row None · flow_P4_56b.mp4 (3D cartoon Flow plate): sharpness: upscale not recorded in the cut list
+- **7:10** row None · flow_P4_57a.mp4 (3D cartoon Flow plate): sharpness: upscale not recorded in the cut list
+- **7:14** row None · archive_TRINITY_FIREBALL_016S.jpg (archive photograph (see plan archive list)): sharpness: upscale not recorded in the cut list
+- **7:18** row None · flow_P4_57b2.mp4 (3D cartoon Flow plate): sharpness: upscale not recorded in the cut list
+- **7:21** row None · flow_P4_58a.mp4 (3D cartoon Flow plate): sharpness: upscale not recorded in the cut list
+- **7:24** row None · flow_P4_59a.mp4 (3D cartoon Flow plate): sharpness: upscale not recorded in the cut list
+- **7:29** row None · cg_P4_60a.mp4 (house code graphic, own render): kind of picture: 'house code graphic, own render' (render), look at it full size; sharpness: upscale not recorded in the cut list
+- **7:32** row None · cg_P4_60a2.mp4 (house code graphic, own render): kind of picture: 'house code graphic, own render' (render), look at it full size; sharpness: upscale not recorded in the cut list
+- **7:36** row None · flow_P4_61a.mp4 (3D cartoon Flow plate): sharpness: upscale not recorded in the cut list
+- **7:39** row None · flow_P4_61b.mp4 (3D cartoon Flow plate): sharpness: upscale not recorded in the cut list
+- **7:43** row None · flow_P4_61b2.mp4 (3D cartoon Flow plate): sharpness: upscale not recorded in the cut list
+- **7:46** row None · flow_P4_62a.mp4 (3D cartoon Flow plate): sharpness: upscale not recorded in the cut list
+- **7:49** row None · cg_P4_62a2.mp4 (house code graphic, own render): kind of picture: 'house code graphic, own render' (render), look at it full size; sharpness: upscale not recorded in the cut list
+- **7:52** row None · cg_P4_62b.mp4 (house code graphic, own render): kind of picture: 'house code graphic, own render' (render), look at it full size; sharpness: upscale not recorded in the cut list
+- **7:56** row None · cg_P4_63a.mp4 (house code graphic, own render): kind of picture: 'house code graphic, own render' (render), look at it full size; sharpness: upscale not recorded in the cut list
+- **8:00** row None · cg_P4_63b.mp4 (house code graphic, own render): kind of picture: 'house code graphic, own render' (render), look at it full size; sharpness: upscale not recorded in the cut list
+- **8:04** row None · flow_P4_63b2.mp4 (3D cartoon Flow plate): sharpness: upscale not recorded in the cut list
+- **8:07** row None · flow_P4_64a.mp4 (3D cartoon Flow plate): sharpness: upscale not recorded in the cut list
+- **8:11** row None · cg_P4_64b.mp4 (house code graphic, own render): kind of picture: 'house code graphic, own render' (render), look at it full size; sharpness: upscale not recorded in the cut list
+- **8:17** row None · cg_P4_65a.mp4 (house code graphic, own render): kind of picture: 'house code graphic, own render' (render), look at it full size; sharpness: upscale not recorded in the cut list
+- **8:22** row None · cg_P4_65b.mp4 (house code graphic, own render): kind of picture: 'house code graphic, own render' (render), look at it full size; sharpness: upscale not recorded in the cut list
+- **8:26** row None · cg_P4_65c.mp4 (house code graphic, own render): kind of picture: 'house code graphic, own render' (render), look at it full size; sharpness: upscale not recorded in the cut list
+- **8:30** row None · cg_P4_65c2.mp4 (house code graphic, own render): kind of picture: 'house code graphic, own render' (render), look at it full size; sharpness: upscale not recorded in the cut list
+- **8:34** row None · flow_P4_66a.mp4 (3D cartoon Flow plate): sharpness: upscale not recorded in the cut list
+- **8:38** row None · cg_P4_66b.mp4 (house code graphic, own render): kind of picture: 'house code graphic, own render' (render), look at it full size; sharpness: upscale not recorded in the cut list
+- **8:41** row None · card_P5_K.mp4 (house chapter / end card): sharpness: upscale not recorded in the cut list
+- **8:43** row None · archive_TRINITY_CLOUD.jpg (archive photograph (see plan archive list)): sharpness: upscale not recorded in the cut list
+- **8:46** row None · archive_TRINITITE.jpg (archive photograph (see plan archive list)): sharpness: upscale not recorded in the cut list
+- **8:49** row None · flow_P5_67b2.mp4 (3D cartoon Flow plate): sharpness: upscale not recorded in the cut list
+- **8:52** row None · flow_P5_68a.mp4 (3D cartoon Flow plate): sharpness: upscale not recorded in the cut list
+- **8:56** row None · flow_P5_69a.mp4 (3D cartoon Flow plate): sharpness: upscale not recorded in the cut list
+- **9:00** row None · cg_P5_70a.mp4 (house code graphic, own render): kind of picture: 'house code graphic, own render' (render), look at it full size; sharpness: upscale not recorded in the cut list
+- **9:03** row None · cg_P5_70a2.mp4 (house code graphic, own render): kind of picture: 'house code graphic, own render' (render), look at it full size; sharpness: upscale not recorded in the cut list
+- **9:06** row None · cg_P5_70b.mp4 (house code graphic, own render): kind of picture: 'house code graphic, own render' (render), look at it full size; sharpness: upscale not recorded in the cut list
+- **9:09** row None · flow_P5_70c.mp4 (3D cartoon Flow plate): sharpness: upscale not recorded in the cut list
+- **9:13** row None · flow_P5_70c2.mp4 (3D cartoon Flow plate): sharpness: upscale not recorded in the cut list
+- **9:17** row None · flow_P5_71a.mp4 (3D cartoon Flow plate): sharpness: upscale not recorded in the cut list
+- **9:21** row None · flow_P5_71b.mp4 (3D cartoon Flow plate): sharpness: upscale not recorded in the cut list
+- **9:25** row None · flow_P5_71c.mp4 (3D cartoon Flow plate): sharpness: upscale not recorded in the cut list
+- **9:30** row None · cg_P5_71d.mp4 (house code graphic, own render): kind of picture: 'house code graphic, own render' (render), look at it full size; sharpness: upscale not recorded in the cut list
+- **9:33** row None · cg_P5_71d2.mp4 (house code graphic, own render): kind of picture: 'house code graphic, own render' (render), look at it full size; sharpness: upscale not recorded in the cut list
+- **9:36** row None · cg_P5_72a.mp4 (house code graphic, own render): kind of picture: 'house code graphic, own render' (render), look at it full size; sharpness: upscale not recorded in the cut list
+- **9:40** row None · flow_P5_72b.mp4 (3D cartoon Flow plate): sharpness: upscale not recorded in the cut list
+- **9:43** row None · flow_P5_72b2.mp4 (3D cartoon Flow plate): sharpness: upscale not recorded in the cut list
+- **9:48** row None · flow_P5_73a.mp4 (3D cartoon Flow plate): sharpness: upscale not recorded in the cut list
+- **9:53** row None · flow_P5_73b.mp4 (3D cartoon Flow plate): sharpness: upscale not recorded in the cut list
+- **9:57** row None · flow_P5_73c.mp4 (3D cartoon Flow plate): sharpness: upscale not recorded in the cut list
+- **10:01** row None · flow_P5_73c2.mp4 (3D cartoon Flow plate): sharpness: upscale not recorded in the cut list
+- **10:06** row None · card_P5_END.mp4 (house chapter / end card): sharpness: upscale not recorded in the cut list
+
+Claude's own look still covers every cut on the per-row sheet: would a viewer trust this as a real, sharp, finished picture of what the sentence says?

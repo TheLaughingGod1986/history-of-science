@@ -1,0 +1,477 @@
+{
+  "part": "05",
+  "film": "136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained",
+  "working_title": "Trinity Test Explained: Could It Ignite the Sky?",
+  "generation_authorized": false,
+  "title": "Part 05: What the Equations Proved",
+  "version": "v02_j6868_vo_natural_v03",
+  "task": "J6868",
+  "script_file": "01_Script/trinity_test_explained_script_master_v03.md",
+  "vo_file": "02_Voiceover/hos136_long_natural_v03.wav",
+  "vo_timings": "02_Voiceover/delivery_natural_v03/WORD_TIMINGS.json",
+  "vo_duration_s": 603.565,
+  "part_window_s": [
+    521.195,
+    603.565
+  ],
+  "plates": [
+    {
+      "id": "P5:K",
+      "line": null,
+      "film_in_s": 520.495,
+      "film_out_s": 521.13,
+      "dur_s": 0.635,
+      "spoken_under_cut": "",
+      "source_kind": "chapter_or_end_card",
+      "shot_description": "Chapter card: What the Equations Proved (case file desk)",
+      "teach_overlays": {},
+      "generation_authorized": false,
+      "credits_try1": 0
+    },
+    {
+      "id": "P5:67a",
+      "line": 67,
+      "film_in_s": 521.13,
+      "film_out_s": 523.95,
+      "dur_s": 2.82,
+      "spoken_under_cut": "When the dust settled, the desert sand beneath the",
+      "source_kind": "archive_parallax",
+      "shot_description": "Trinity cloud rising, seconds after detonation, LANL, public domain",
+      "teach_overlays": {},
+      "generation_authorized": false,
+      "credits_try1": 0,
+      "backdrop": "the photograph itself, split into two depth layers in the edit with a slow push (no other plate)",
+      "archive_ref": "TRINITY_CLOUD",
+      "archive_status": "TO_OPEN: open and look at the file before use (licence, crop, what it shows)"
+    },
+    {
+      "id": "P5:67b",
+      "line": 67,
+      "film_in_s": 523.95,
+      "film_out_s": 527.12,
+      "dur_s": 3.17,
+      "spoken_under_cut": "vaporised tower had fused into pale green",
+      "source_kind": "archive_parallax",
+      "shot_description": "trinitite sample, green glass from the Trinity site, Commons free licence",
+      "teach_overlays": {
+        "label": [
+          "TRINITITE"
+        ]
+      },
+      "generation_authorized": false,
+      "overlay_timing": {
+        "label": {
+          "in_s": 523.95,
+          "out_s": 527.12,
+          "max_s": 3.8
+        }
+      },
+      "credits_try1": 0,
+      "backdrop": "P5:68a Lite clip (clear blue desert sky) at normal speed, darkened 45% under the diagram (no blur, no slow motion)",
+      "archive_ref": "TRINITITE",
+      "archive_status": "TO_OPEN: open and look at the file before use (licence, crop, what it shows)"
+    },
+    {
+      "id": "P5:67b2",
+      "line": 67,
+      "film_in_s": 527.12,
+      "film_out_s": 530.37,
+      "dur_s": 3.25,
+      "spoken_under_cut": "glass that scientists named trinitite.",
+      "source_kind": "flow_still_then_veo_3_1_lite",
+      "shot_description": "The Trinity site, New Mexico, late July 1945: close-up of desert sand scattered with small pale-green glassy beads glinting under a clear blue sky; slow push in.",
+      "teach_overlays": {},
+      "generation_authorized": false,
+      "still_model": "Nano Banana 2.1 (0 cr)",
+      "prompt": "Premium 3D cartoon in the HOS warm period palette. The Trinity site, New Mexico, late July 1945: close-up of desert sand scattered with small pale-green glassy beads glinting under a clear blue sky; slow push in. One continuous shot, one slow camera move, at most one small motion; hands stay still and nothing is handled. Stable warm light. No readable words or numbers anywhere. Silent. No Explorer. No Orbit.",
+      "hold_still": false,
+      "clip_model": "Veo 3.1 - Lite 8 s (5 cr)",
+      "credits_try1": 5
+    },
+    {
+      "id": "P5:68a",
+      "line": 68,
+      "film_in_s": 530.37,
+      "film_out_s": 533.96,
+      "dur_s": 3.59,
+      "spoken_under_cut": "Overhead, the sky remained clear blue.",
+      "source_kind": "flow_still_then_veo_3_1_lite",
+      "shot_description": "The New Mexico desert in late morning, July 1945: a clear deep-blue sky over empty scrubland and far mountains; slow tilt up into the blue.",
+      "teach_overlays": {
+        "label": [
+          "CLEAR BLUE SKY"
+        ]
+      },
+      "generation_authorized": false,
+      "overlay_timing": {
+        "label": {
+          "in_s": 530.37,
+          "out_s": 533.96,
+          "max_s": 3.8
+        }
+      },
+      "still_model": "Nano Banana 2.1 (0 cr)",
+      "prompt": "Premium 3D cartoon in the HOS warm period palette. The New Mexico desert in late morning, July 1945: a clear deep-blue sky over empty scrubland and far mountains; slow tilt up into the blue. One continuous shot, one slow camera move, at most one small motion; hands stay still and nothing is handled. Stable warm light. No readable words or numbers anywhere. Silent. No Explorer. No Orbit.",
+      "hold_still": false,
+      "clip_model": "Veo 3.1 - Lite 8 s (5 cr)",
+      "credits_try1": 5
+    },
+    {
+      "id": "P5:69a",
+      "line": 69,
+      "film_in_s": 533.96,
+      "film_out_s": 538.2,
+      "dur_s": 4.24,
+      "spoken_under_cut": "The equations of Bethe, Konopinski, and Teller had held.",
+      "source_kind": "flow_still_then_veo_3_1_lite",
+      "shot_description": "A 1943 Los Alamos office: a green slate of neat chalk curves under a warm lamp, chalk dust in the beam; slow push in.",
+      "teach_overlays": {},
+      "generation_authorized": false,
+      "still_model": "Nano Banana 2.1 (0 cr)",
+      "prompt": "Premium 3D cartoon in the HOS warm period palette. A 1943 Los Alamos office: a green slate of neat chalk curves under a warm lamp, chalk dust in the beam; slow push in. One continuous shot, one slow camera move, at most one small motion; hands stay still and nothing is handled. Stable warm light. No readable words or numbers anywhere. Silent. No Explorer. No Orbit.",
+      "hold_still": false,
+      "clip_model": "Veo 3.1 - Lite 8 s (5 cr)",
+      "credits_try1": 5
+    },
+    {
+      "id": "P5:70a",
+      "line": 70,
+      "film_in_s": 538.2,
+      "film_out_s": 541.5,
+      "dur_s": 3.3,
+      "spoken_under_cut": "Because radiative cooling strips energy from hot",
+      "source_kind": "code_graphic",
+      "shot_description": "The heat-loss wall diagram once more: cooling always outruns nitrogen fusion.",
+      "teach_overlays": {
+        "label": [
+          "COOLING ALWAYS WINS"
+        ]
+      },
+      "generation_authorized": false,
+      "overlay_timing": {
+        "label": {
+          "in_s": 538.2,
+          "out_s": 541.5,
+          "max_s": 3.8
+        }
+      },
+      "credits_try1": 0,
+      "backdrop": "full-frame house diagram on the moving period-paper texture of the house code-graphic kit"
+    },
+    {
+      "id": "P5:70a2",
+      "line": 70,
+      "film_in_s": 541.5,
+      "film_out_s": 544.59,
+      "dur_s": 3.09,
+      "spoken_under_cut": "plasma faster than nitrogen can fuse,",
+      "source_kind": "code_graphic",
+      "shot_description": "Same diagram, next step: the cooling arrows outrun the fusion arrow again, every time.",
+      "teach_overlays": {},
+      "generation_authorized": false,
+      "credits_try1": 0,
+      "backdrop": "full-frame house diagram on the moving period-paper texture of the house code-graphic kit"
+    },
+    {
+      "id": "P5:70b",
+      "line": 70,
+      "film_in_s": 544.59,
+      "film_out_s": 547.64,
+      "dur_s": 3.05,
+      "spoken_under_cut": "no fission explosion and not even far",
+      "source_kind": "code_graphic",
+      "shot_description": "Same diagram: a far larger fusion test bar is added; its fusion curve still stays below the cooling wall.",
+      "teach_overlays": {},
+      "generation_authorized": false,
+      "credits_try1": 0,
+      "backdrop": "full-frame house diagram on the moving period-paper texture of the house code-graphic kit"
+    },
+    {
+      "id": "P5:70c",
+      "line": 70,
+      "film_in_s": 547.64,
+      "film_out_s": 551.16,
+      "dur_s": 3.52,
+      "spoken_under_cut": "larger fusion tests years later could ever turn",
+      "source_kind": "flow_still_then_veo_3_1_lite",
+      "shot_description": "Earth from high orbit at dawn today, a thin calm blue band of atmosphere over the curve of the planet; slow drift along the horizon.",
+      "teach_overlays": {},
+      "generation_authorized": false,
+      "still_model": "Nano Banana 2.1 (0 cr)",
+      "prompt": "Premium 3D cartoon in the HOS warm period palette. Earth from high orbit at dawn today, a thin calm blue band of atmosphere over the curve of the planet; slow drift along the horizon. One continuous shot, one slow camera move, at most one small motion; hands stay still and nothing is handled. Stable warm light. No readable words or numbers anywhere. Silent. No Explorer. No Orbit.",
+      "hold_still": false,
+      "clip_model": "Veo 3.1 - Lite 8 s (5 cr)",
+      "credits_try1": 5
+    },
+    {
+      "id": "P5:70c2",
+      "line": 70,
+      "film_in_s": 551.16,
+      "film_out_s": 554.71,
+      "dur_s": 3.55,
+      "spoken_under_cut": "Earth's atmosphere into a self-sustaining fireball.",
+      "source_kind": "flow_still_then_veo_3_1_lite",
+      "shot_description": "Earth from high orbit today: the thin blue limb of the atmosphere glows softly over the night side of the planet; slow drift along the limb.",
+      "teach_overlays": {},
+      "generation_authorized": false,
+      "still_model": "Nano Banana 2.1 (0 cr)",
+      "prompt": "Premium 3D cartoon in the HOS warm period palette. Earth from high orbit today: the thin blue limb of the atmosphere glows softly over the night side of the planet; slow drift along the limb. One continuous shot, one slow camera move, at most one small motion; hands stay still and nothing is handled. Stable warm light. No readable words or numbers anywhere. Silent. No Explorer. No Orbit.",
+      "hold_still": false,
+      "clip_model": "Veo 3.1 - Lite 8 s (5 cr)",
+      "credits_try1": 5
+    },
+    {
+      "id": "P5:71a",
+      "line": 71,
+      "film_in_s": 554.71,
+      "film_out_s": 558.79,
+      "dur_s": 4.08,
+      "spoken_under_cut": "And look at the deeper lesson that links every scene in this story:",
+      "source_kind": "flow_still_then_veo_3_1_lite",
+      "shot_description": "A 1940s Los Alamos wooden hallway at dusk lined with closed office doors, one lamp lit at the end; slow push down the hallway.",
+      "teach_overlays": {},
+      "generation_authorized": false,
+      "still_model": "Nano Banana 2.1 (0 cr)",
+      "prompt": "Premium 3D cartoon in the HOS warm period palette. A 1940s Los Alamos wooden hallway at dusk lined with closed office doors, one lamp lit at the end; slow push down the hallway. One continuous shot, one slow camera move, at most one small motion; hands stay still and nothing is handled. Stable warm light. No readable words or numbers anywhere. Silent. No Explorer. No Orbit.",
+      "hold_still": false,
+      "clip_model": "Veo 3.1 - Lite 8 s (5 cr)",
+      "credits_try1": 5
+    },
+    {
+      "id": "P5:71b",
+      "line": 71,
+      "film_in_s": 558.79,
+      "film_out_s": 562.92,
+      "dur_s": 4.13,
+      "spoken_under_cut": "when nature threw physicists two terrifying surprises",
+      "source_kind": "flow_still_then_veo_3_1_lite",
+      "shot_description": "Berkeley, 1942: the green chalkboard of chalk circles and arrows from the seminar room, now quiet and empty under lamplight; slow push in.",
+      "teach_overlays": {},
+      "generation_authorized": false,
+      "still_model": "Nano Banana 2.1 (0 cr)",
+      "prompt": "Premium 3D cartoon in the HOS warm period palette. Berkeley, 1942: the green chalkboard of chalk circles and arrows from the seminar room, now quiet and empty under lamplight; slow push in. One continuous shot, one slow camera move, at most one small motion; hands stay still and nothing is handled. Stable warm light. No readable words or numbers anywhere. Silent. No Explorer. No Orbit.",
+      "hold_still": false,
+      "clip_model": "Veo 3.1 - Lite 8 s (5 cr)",
+      "credits_try1": 5
+    },
+    {
+      "id": "P5:71c",
+      "line": 71,
+      "film_in_s": 562.92,
+      "film_out_s": 567.3,
+      "dur_s": 4.38,
+      "spoken_under_cut": "a potential atmospheric chain reaction in nineteen forty-two, and",
+      "source_kind": "flow_still_then_veo_3_1_lite",
+      "shot_description": "Los Alamos, 1944: the small wooden lab shack bench with its brass counter and glass-covered sample, lit by one bulb; slow pan along the bench.",
+      "teach_overlays": {},
+      "generation_authorized": false,
+      "still_model": "Nano Banana 2.1 (0 cr)",
+      "prompt": "Premium 3D cartoon in the HOS warm period palette. Los Alamos, 1944: the small wooden lab shack bench with its brass counter and glass-covered sample, lit by one bulb; slow pan along the bench. One continuous shot, one slow camera move, at most one small motion; hands stay still and nothing is handled. Stable warm light. No readable words or numbers anywhere. Silent. No Explorer. No Orbit.",
+      "hold_still": false,
+      "clip_model": "Veo 3.1 - Lite 8 s (5 cr)",
+      "credits_try1": 5
+    },
+    {
+      "id": "P5:71d",
+      "line": 71,
+      "film_in_s": 567.3,
+      "film_out_s": 571.89,
+      "dur_s": 4.59,
+      "spoken_under_cut": "stray neutrons from plutonium-two-forty in nineteen forty-four",
+      "source_kind": "code_graphic",
+      "shot_description": "Own house diagram: the two surprises side by side, each with its answer: \"sky: cooling\" and \"plutonium: implosion\".",
+      "teach_overlays": {
+        "label": [
+          "TWO SURPRISES, TWO ANSWERS"
+        ]
+      },
+      "generation_authorized": false,
+      "overlay_timing": {
+        "label": {
+          "in_s": 567.3,
+          "out_s": 571.1,
+          "max_s": 3.8
+        }
+      },
+      "credits_try1": 0,
+      "backdrop": "full-frame house diagram on the moving period-paper texture of the house code-graphic kit"
+    },
+    {
+      "id": "P5:71d2",
+      "line": 71,
+      "film_in_s": 571.89,
+      "film_out_s": 573.81,
+      "dur_s": 1.92,
+      "spoken_under_cut": "they did not guess.",
+      "source_kind": "code_graphic",
+      "shot_description": "Same diagram: under each answer, a small check mark is inked.",
+      "teach_overlays": {
+        "label": [
+          "CALCULATED, NOT GUESSED"
+        ]
+      },
+      "generation_authorized": false,
+      "overlay_timing": {
+        "label": {
+          "in_s": 571.89,
+          "out_s": 573.81,
+          "max_s": 3.8
+        }
+      },
+      "credits_try1": 0,
+      "backdrop": "full-frame house diagram on the moving period-paper texture of the house code-graphic kit"
+    },
+    {
+      "id": "P5:72a",
+      "line": 72,
+      "film_in_s": 573.81,
+      "film_out_s": 578.09,
+      "dur_s": 4.28,
+      "spoken_under_cut": "They calculated the cooling rates, measured the isotopes,",
+      "source_kind": "code_graphic",
+      "shot_description": "Own house diagram: four small icons drawn one after another: a cooling curve, an isotope, a round inward wave, a paper scrap.",
+      "teach_overlays": {
+        "label": [
+          "CALCULATE, MEASURE, CHECK"
+        ]
+      },
+      "generation_authorized": false,
+      "overlay_timing": {
+        "label": {
+          "in_s": 573.81,
+          "out_s": 577.61,
+          "max_s": 3.8
+        }
+      },
+      "credits_try1": 0,
+      "backdrop": "full-frame house diagram on the moving period-paper texture of the house code-graphic kit"
+    },
+    {
+      "id": "P5:72b",
+      "line": 72,
+      "film_in_s": 578.09,
+      "film_out_s": 581.44,
+      "dur_s": 3.35,
+      "spoken_under_cut": "reshaped shockwaves to the microsecond, and",
+      "source_kind": "flow_still_then_veo_3_1_lite",
+      "shot_description": "Base Camp, New Mexico, dawn on 16 July 1945: a few small paper scraps resting on the sand in long gold light; the camera holds.",
+      "teach_overlays": {},
+      "generation_authorized": false,
+      "still_model": "Nano Banana 2.1 (0 cr)",
+      "prompt": "Premium 3D cartoon in the HOS warm period palette. Base Camp, New Mexico, dawn on 16 July 1945: a few small paper scraps resting on the sand in long gold light; the camera holds. One continuous shot, one slow camera move, at most one small motion; hands stay still and nothing is handled. Stable warm light. No readable words or numbers anywhere. Silent. No Explorer. No Orbit.",
+      "hold_still": true,
+      "clip_model": null,
+      "credits_try1": 0,
+      "edit_motion": "still frame with a slow push in the edit; the still already shows the action (J6620 rule)"
+    },
+    {
+      "id": "P5:72b2",
+      "line": 72,
+      "film_in_s": 581.44,
+      "film_out_s": 585.09,
+      "dur_s": 3.65,
+      "spoken_under_cut": "checked the answer with falling scraps of paper.",
+      "source_kind": "flow_still_then_veo_3_1_lite",
+      "shot_description": "Base Camp, New Mexico, dawn on 16 July 1945: a closed field notebook and a pencil rest on a wooden table in long gold light; slow push in.",
+      "teach_overlays": {},
+      "generation_authorized": false,
+      "still_model": "Nano Banana 2.1 (0 cr)",
+      "prompt": "Premium 3D cartoon in the HOS warm period palette. Base Camp, New Mexico, dawn on 16 July 1945: a closed field notebook and a pencil rest on a wooden table in long gold light; slow push in. One continuous shot, one slow camera move, at most one small motion; hands stay still and nothing is handled. Stable warm light. No readable words or numbers anywhere. Silent. No Explorer. No Orbit.",
+      "hold_still": false,
+      "clip_model": "Veo 3.1 - Lite 8 s (5 cr)",
+      "credits_try1": 5
+    },
+    {
+      "id": "P5:73a",
+      "line": 73,
+      "film_in_s": 585.09,
+      "film_out_s": 590.06,
+      "dur_s": 4.97,
+      "spoken_under_cut": "Nearly three years before that desert dawn, however, Enrico Fermi had",
+      "source_kind": "flow_still_then_veo_3_1_lite",
+      "shot_description": "Chicago, Illinois, December 1942: a squash court under the stands of a stadium, a dark tall stack of graphite blocks lit by a few lamps, no people; slow push in.",
+      "teach_overlays": {
+        "when": [
+          "Chicago, 2 December 1942"
+        ]
+      },
+      "generation_authorized": false,
+      "overlay_timing": {
+        "when": {
+          "in_s": 585.09,
+          "out_s": 588.89,
+          "max_s": 3.8
+        }
+      },
+      "still_model": "Nano Banana 2.1 (0 cr)",
+      "prompt": "Premium 3D cartoon in the HOS warm period palette. Chicago, Illinois, December 1942: a squash court under the stands of a stadium, a dark tall stack of graphite blocks lit by a few lamps, no people; slow push in. One continuous shot, one slow camera move, at most one small motion; hands stay still and nothing is handled. Stable warm light. No readable words or numbers anywhere. Silent. No Explorer. No Orbit.",
+      "hold_still": false,
+      "clip_model": "Veo 3.1 - Lite 8 s (5 cr)",
+      "credits_try1": 5
+    },
+    {
+      "id": "P5:73b",
+      "line": 73,
+      "film_in_s": 590.06,
+      "film_out_s": 595.59,
+      "dur_s": 5.53,
+      "spoken_under_cut": "already lit the very first self-sustaining nuclear chain reaction in human history",
+      "source_kind": "flow_still_then_veo_3_1_lite",
+      "shot_description": "Chicago, December 1942: close-up of the stacked graphite blocks of the pile in dim lamplight, a slow rising instrument needle on a panel beside it; slow push in.",
+      "teach_overlays": {},
+      "generation_authorized": false,
+      "still_model": "Nano Banana 2.1 (0 cr)",
+      "prompt": "Premium 3D cartoon in the HOS warm period palette. Chicago, December 1942: close-up of the stacked graphite blocks of the pile in dim lamplight, a slow rising instrument needle on a panel beside it; slow push in. One continuous shot, one slow camera move, at most one small motion; hands stay still and nothing is handled. Stable warm light. No readable words or numbers anywhere. Silent. No Explorer. No Orbit.",
+      "hold_still": false,
+      "clip_model": "Veo 3.1 - Lite 8 s (5 cr)",
+      "credits_try1": 5
+    },
+    {
+      "id": "P5:73c",
+      "line": 73,
+      "film_in_s": 595.59,
+      "film_out_s": 598.55,
+      "dur_s": 2.96,
+      "spoken_under_cut": "quietly, with zero explosion,",
+      "source_kind": "flow_still_then_veo_3_1_lite",
+      "shot_description": "Chicago, Illinois, December 1942: a grey winter afternoon outside the stone stadium, one lit window glowing under the stands; slow push in.",
+      "teach_overlays": {},
+      "generation_authorized": false,
+      "still_model": "Nano Banana 2.1 (0 cr)",
+      "prompt": "Premium 3D cartoon in the HOS warm period palette. Chicago, Illinois, December 1942: a grey winter afternoon outside the stone stadium, one lit window glowing under the stands; slow push in. One continuous shot, one slow camera move, at most one small motion; hands stay still and nothing is handled. Stable warm light. No readable words or numbers anywhere. Silent. No Explorer. No Orbit.",
+      "hold_still": false,
+      "clip_model": "Veo 3.1 - Lite 8 s (5 cr)",
+      "credits_try1": 5
+    },
+    {
+      "id": "P5:73c2",
+      "line": 73,
+      "film_in_s": 598.55,
+      "film_out_s": 603.565,
+      "dur_s": 5.015,
+      "spoken_under_cut": "inside a pile of black graphite bricks beneath a Chicago squash court.",
+      "source_kind": "flow_still_then_veo_3_1_lite",
+      "shot_description": "Chicago, Illinois, December 1942: a squash court under the stone stands of a stadium, a tall dark stack of graphite blocks under a few hanging lamps, no people; slow pan up the stack.",
+      "teach_overlays": {},
+      "generation_authorized": false,
+      "still_model": "Nano Banana 2.1 (0 cr)",
+      "prompt": "Premium 3D cartoon in the HOS warm period palette. Chicago, Illinois, December 1942: a squash court under the stone stands of a stadium, a tall dark stack of graphite blocks under a few hanging lamps, no people; slow pan up the stack. One continuous shot, one slow camera move, at most one small motion; hands stay still and nothing is handled. Stable warm light. No readable words or numbers anywhere. Silent. No Explorer. No Orbit.",
+      "hold_still": false,
+      "clip_model": "Veo 3.1 - Lite 8 s (5 cr)",
+      "credits_try1": 5
+    },
+    {
+      "id": "P5:END",
+      "line": null,
+      "film_in_s": 603.565,
+      "film_out_s": 607.565,
+      "dur_s": 4.0,
+      "spoken_under_cut": "",
+      "source_kind": "chapter_or_end_card",
+      "shot_description": "End card",
+      "teach_overlays": {},
+      "generation_authorized": false,
+      "credits_try1": 0
+    }
+  ]
+}

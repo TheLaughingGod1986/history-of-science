@@ -1,0 +1,519 @@
+{
+  "part": "01",
+  "film": "136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained",
+  "working_title": "Trinity Test Explained: Could It Ignite the Sky?",
+  "generation_authorized": false,
+  "title": "Part 01: The Chalkboard Scare",
+  "version": "v02_j6868_vo_natural_v03",
+  "task": "J6868",
+  "script_file": "01_Script/trinity_test_explained_script_master_v03.md",
+  "vo_file": "02_Voiceover/hos136_long_natural_v03.wav",
+  "vo_timings": "02_Voiceover/delivery_natural_v03/WORD_TIMINGS.json",
+  "vo_duration_s": 603.565,
+  "part_window_s": [
+    0.0,
+    92.96
+  ],
+  "plates": [
+    {
+      "id": "P1:01a",
+      "line": 1,
+      "film_in_s": 0.0,
+      "film_out_s": 5.29,
+      "dur_s": 5.29,
+      "spoken_under_cut": "Could the first atomic test in nineteen forty-five have ignited Earth's entire sky?",
+      "source_kind": "flow_still_then_veo_3_1_lite",
+      "shot_description": "Pre-dawn New Mexico desert, July 1945: a lone hundred-foot steel tower stands on flat scrubland under a deep blue sky with distant mountains; the camera pushes in slowly toward the tower.",
+      "teach_overlays": {
+        "label": [
+          "COULD IT IGNITE?"
+        ]
+      },
+      "generation_authorized": false,
+      "overlay_timing": {
+        "label": {
+          "in_s": 0.0,
+          "out_s": 3.8,
+          "max_s": 3.8
+        }
+      },
+      "still_model": "Nano Banana 2.1 (0 cr)",
+      "prompt": "Premium 3D cartoon in the HOS warm period palette. Pre-dawn New Mexico desert, July 1945: a lone hundred-foot steel tower stands on flat scrubland under a deep blue sky with distant mountains; the camera pushes in slowly toward the tower. One continuous shot, one slow camera move, at most one small motion; hands stay still and nothing is handled. Stable warm light. No readable words or numbers anywhere. Silent. No Explorer. No Orbit.",
+      "hold_still": false,
+      "clip_model": "Veo 3.1 - Lite 8 s (5 cr)",
+      "credits_try1": 5
+    },
+    {
+      "id": "P1:02a",
+      "line": 2,
+      "film_in_s": 5.29,
+      "film_out_s": 8.04,
+      "dur_s": 2.75,
+      "spoken_under_cut": "No and not by luck.",
+      "source_kind": "flow_still_then_veo_3_1_lite",
+      "shot_description": "A 1942 university seminar room in Berkeley, California: a green chalkboard covered in neat chalk equations in warm lamplight, chalk dust hanging in the beam; slow push in.",
+      "teach_overlays": {},
+      "generation_authorized": false,
+      "still_model": "Nano Banana 2.1 (0 cr)",
+      "prompt": "Premium 3D cartoon in the HOS warm period palette. A 1942 university seminar room in Berkeley, California: a green chalkboard covered in neat chalk equations in warm lamplight, chalk dust hanging in the beam; slow push in. One continuous shot, one slow camera move, at most one small motion; hands stay still and nothing is handled. Stable warm light. No readable words or numbers anywhere. Silent. No Explorer. No Orbit.",
+      "hold_still": false,
+      "clip_model": "Veo 3.1 - Lite 8 s (5 cr)",
+      "credits_try1": 5
+    },
+    {
+      "id": "P1:03a",
+      "line": 3,
+      "film_in_s": 8.04,
+      "film_out_s": 9.67,
+      "dur_s": 1.63,
+      "spoken_under_cut": "Three years earlier,",
+      "source_kind": "code_graphic",
+      "shot_description": "Own house diagram, chalk on slate: a small hot patch of air glows; heat arrows pour out of it into cold darkness faster than one small spark arrow adds heat; the patch fades.",
+      "teach_overlays": {
+        "label": [
+          "AIR COOLS FASTER"
+        ]
+      },
+      "generation_authorized": false,
+      "overlay_timing": {
+        "label": {
+          "in_s": 8.04,
+          "out_s": 9.67,
+          "max_s": 3.8
+        }
+      },
+      "credits_try1": 0,
+      "backdrop": "full-frame house diagram on the moving period-paper texture of the house code-graphic kit"
+    },
+    {
+      "id": "P1:03a2",
+      "line": 3,
+      "film_in_s": 9.67,
+      "film_out_s": 14.66,
+      "dur_s": 4.99,
+      "spoken_under_cut": "physicists proved Earth's air cools far too fast to catch nuclear fire.",
+      "source_kind": "code_graphic",
+      "shot_description": "Same diagram, next step: the cooling arrows grow longer than the spark arrow can ever be; the patch goes dark.",
+      "teach_overlays": {},
+      "generation_authorized": false,
+      "credits_try1": 0,
+      "backdrop": "full-frame house diagram on the moving period-paper texture of the house code-graphic kit"
+    },
+    {
+      "id": "P1:04a",
+      "line": 4,
+      "film_in_s": 14.66,
+      "film_out_s": 19.92,
+      "dur_s": 5.26,
+      "spoken_under_cut": "Yet before dawn, a secret plutonium flaw put the test at risk",
+      "source_kind": "flow_still_then_veo_3_1_lite",
+      "shot_description": "A 1944 Los Alamos, New Mexico timber laboratory at night: a small metal sample sits under a glass cover on a wooden bench beside a brass counter whose needle flickers; slow push in.",
+      "teach_overlays": {},
+      "generation_authorized": false,
+      "still_model": "Nano Banana 2.1 (0 cr)",
+      "prompt": "Premium 3D cartoon in the HOS warm period palette. A 1944 Los Alamos, New Mexico timber laboratory at night: a small metal sample sits under a glass cover on a wooden bench beside a brass counter whose needle flickers; slow push in. One continuous shot, one slow camera move, at most one small motion; hands stay still and nothing is handled. Stable warm light. No readable words or numbers anywhere. Silent. No Explorer. No Orbit.",
+      "hold_still": false,
+      "clip_model": "Veo 3.1 - Lite 8 s (5 cr)",
+      "credits_try1": 5
+    },
+    {
+      "id": "P1:04b",
+      "line": 4,
+      "film_in_s": 19.92,
+      "film_out_s": 24.34,
+      "dur_s": 4.42,
+      "spoken_under_cut": "forcing a microsecond redesign measured with torn paper.",
+      "source_kind": "flow_still_then_veo_3_1_lite",
+      "shot_description": "Base Camp in the New Mexico desert at dawn, July 1945: small white paper scraps hang in the still air above packed sand, lit low and gold by the sunrise; the camera holds, then eases in.",
+      "teach_overlays": {},
+      "generation_authorized": false,
+      "still_model": "Nano Banana 2.1 (0 cr)",
+      "prompt": "Premium 3D cartoon in the HOS warm period palette. Base Camp in the New Mexico desert at dawn, July 1945: small white paper scraps hang in the still air above packed sand, lit low and gold by the sunrise; the camera holds, then eases in. One continuous shot, one slow camera move, at most one small motion; hands stay still and nothing is handled. Stable warm light. No readable words or numbers anywhere. Silent. No Explorer. No Orbit.",
+      "hold_still": true,
+      "clip_model": null,
+      "credits_try1": 0,
+      "edit_motion": "still frame with a slow push in the edit; the still already shows the action (J6620 rule)"
+    },
+    {
+      "id": "P1:05a",
+      "line": 5,
+      "film_in_s": 24.34,
+      "film_out_s": 29.39,
+      "dur_s": 5.05,
+      "spoken_under_cut": "Nearly four-fifths of the air you are breathing right now is nitrogen",
+      "source_kind": "flow_still_then_veo_3_1_lite",
+      "shot_description": "A sunny park in New Mexico today: a person in a light jacket breathes in calmly, soft visible air swirling gently around their face; slow push in.",
+      "teach_overlays": {},
+      "generation_authorized": false,
+      "still_model": "Nano Banana 2.1 (0 cr)",
+      "prompt": "Premium 3D cartoon in the HOS warm period palette. A sunny park in New Mexico today: a person in a light jacket breathes in calmly, soft visible air swirling gently around their face; slow push in. One continuous shot, one slow camera move, at most one small motion; hands stay still and nothing is handled. Stable warm light. No readable words or numbers anywhere. Silent. No Explorer. No Orbit.",
+      "hold_still": false,
+      "clip_model": "Veo 3.1 - Lite 8 s (5 cr)",
+      "credits_try1": 5
+    },
+    {
+      "id": "P1:05b",
+      "line": 5,
+      "film_in_s": 29.39,
+      "film_out_s": 32.3,
+      "dur_s": 2.91,
+      "spoken_under_cut": "seventy-eight percent of Earth's atmosphere.",
+      "source_kind": "code_graphic",
+      "shot_description": "Own house diagram: a glass cylinder of air fills with blue nitrogen pairs to the 78% mark, with oxygen and a thin sliver of other gases above.",
+      "teach_overlays": {
+        "data": [
+          "78% nitrogen"
+        ]
+      },
+      "generation_authorized": false,
+      "overlay_timing": {
+        "data": {
+          "in_s": 29.39,
+          "out_s": 32.3,
+          "max_s": 3.8
+        }
+      },
+      "credits_try1": 0,
+      "backdrop": "full-frame house diagram on the moving period-paper texture of the house code-graphic kit"
+    },
+    {
+      "id": "P1:06a",
+      "line": 6,
+      "film_in_s": 32.3,
+      "film_out_s": 36.64,
+      "dur_s": 4.34,
+      "spoken_under_cut": "In July nineteen forty-two, J. Robert Oppenheimer gathered",
+      "source_kind": "flow_still_then_veo_3_1_lite",
+      "shot_description": "Sunlit exterior of a 1942 stone university building in Berkeley, California, eucalyptus trees in the summer haze; the camera drifts slowly toward one open upstairs window.",
+      "teach_overlays": {
+        "when": [
+          "Berkeley, July 1942"
+        ]
+      },
+      "generation_authorized": false,
+      "overlay_timing": {
+        "when": {
+          "in_s": 32.3,
+          "out_s": 36.1,
+          "max_s": 3.8
+        }
+      },
+      "still_model": "Nano Banana 2.1 (0 cr)",
+      "prompt": "Premium 3D cartoon in the HOS warm period palette. Sunlit exterior of a 1942 stone university building in Berkeley, California, eucalyptus trees in the summer haze; the camera drifts slowly toward one open upstairs window. One continuous shot, one slow camera move, at most one small motion; hands stay still and nothing is handled. Stable warm light. No readable words or numbers anywhere. Silent. No Explorer. No Orbit.",
+      "hold_still": false,
+      "clip_model": "Veo 3.1 - Lite 8 s (5 cr)",
+      "credits_try1": 5
+    },
+    {
+      "id": "P1:06b",
+      "line": 6,
+      "film_in_s": 36.64,
+      "film_out_s": 40.4,
+      "dur_s": 3.76,
+      "spoken_under_cut": "leading theorists at the University of California, Berkeley, to",
+      "source_kind": "flow_still_then_veo_3_1_lite",
+      "shot_description": "Inside a 1942 Berkeley seminar room, a very thin American physicist in his late thirties with close-cropped dark hair and a narrow face, in a loose grey suit sits at the head of a long oak table among a few seated colleagues, listening, a chalkboard of notes behind them; slow push in.",
+      "teach_overlays": {
+        "who": [
+          "J. Robert Oppenheimer (1904–1967)"
+        ]
+      },
+      "generation_authorized": false,
+      "overlay_timing": {
+        "who": {
+          "in_s": 36.64,
+          "out_s": 40.4,
+          "max_s": 3.8
+        }
+      },
+      "still_model": "Nano Banana 2.1 (0 cr)",
+      "prompt": "Premium 3D cartoon in the HOS warm period palette. Inside a 1942 Berkeley seminar room, a very thin American physicist in his late thirties with close-cropped dark hair and a narrow face, in a loose grey suit sits at the head of a long oak table among a few seated colleagues, listening, a chalkboard of notes behind them; slow push in. One continuous shot, one slow camera move, at most one small motion; hands stay still and nothing is handled. Stable warm light. No readable words or numbers anywhere. Silent. No Explorer. No Orbit.",
+      "hold_still": false,
+      "clip_model": "Veo 3.1 - Lite 8 s (5 cr)",
+      "credits_try1": 5
+    },
+    {
+      "id": "P1:06b2",
+      "line": 6,
+      "film_in_s": 40.4,
+      "film_out_s": 43.63,
+      "dur_s": 3.23,
+      "spoken_under_cut": "test whether a fission device was even possible.",
+      "source_kind": "flow_still_then_veo_3_1_lite",
+      "shot_description": "Berkeley, California, July 1942: close-up of a chalk-dusted green slate with neat rows of chalk equations beside an open window, summer light falling across it; slow push in.",
+      "teach_overlays": {},
+      "generation_authorized": false,
+      "still_model": "Nano Banana 2.1 (0 cr)",
+      "prompt": "Premium 3D cartoon in the HOS warm period palette. Berkeley, California, July 1942: close-up of a chalk-dusted green slate with neat rows of chalk equations beside an open window, summer light falling across it; slow push in. One continuous shot, one slow camera move, at most one small motion; hands stay still and nothing is handled. Stable warm light. No readable words or numbers anywhere. Silent. No Explorer. No Orbit.",
+      "hold_still": false,
+      "clip_model": "Veo 3.1 - Lite 8 s (5 cr)",
+      "credits_try1": 5
+    },
+    {
+      "id": "P1:07a",
+      "line": 7,
+      "film_in_s": 43.63,
+      "film_out_s": 48.02,
+      "dur_s": 4.39,
+      "spoken_under_cut": "Then Edward Teller asked a question that turned the room cold.",
+      "source_kind": "flow_still_then_veo_3_1_lite",
+      "shot_description": "Berkeley, 1942: a heavy-browed Hungarian-born physicist in his mid-thirties with thick dark eyebrows and wavy dark hair, in a tweed jacket stands at a green chalkboard beside two chalk circles drawn close together, his chalk hand resting still against the slate; the room behind him silent; slow push in.",
+      "teach_overlays": {
+        "who": [
+          "Edward Teller (1908–2003)"
+        ]
+      },
+      "generation_authorized": false,
+      "overlay_timing": {
+        "who": {
+          "in_s": 43.63,
+          "out_s": 47.43,
+          "max_s": 3.8
+        }
+      },
+      "still_model": "Nano Banana 2.1 (0 cr)",
+      "prompt": "Premium 3D cartoon in the HOS warm period palette. Berkeley, 1942: a heavy-browed Hungarian-born physicist in his mid-thirties with thick dark eyebrows and wavy dark hair, in a tweed jacket stands at a green chalkboard beside two chalk circles drawn close together, his chalk hand resting still against the slate; the room behind him silent; slow push in. One continuous shot, one slow camera move, at most one small motion; hands stay still and nothing is handled. Stable warm light. No readable words or numbers anywhere. Silent. No Explorer. No Orbit.",
+      "hold_still": false,
+      "clip_model": "Veo 3.1 - Lite 8 s (5 cr)",
+      "credits_try1": 5
+    },
+    {
+      "id": "P1:08a",
+      "line": 8,
+      "film_in_s": 48.02,
+      "film_out_s": 53.52,
+      "dur_s": 5.5,
+      "spoken_under_cut": "Nobody feared ordinary chemical fire oxygen burning like a match.",
+      "source_kind": "flow_still_then_veo_3_1_lite",
+      "shot_description": "Berkeley, California, 1942: close-up of a single wooden match burning with a small steady orange flame on a dark desk; the camera holds and eases in slowly.",
+      "teach_overlays": {
+        "label": [
+          "NOT ORDINARY FIRE"
+        ]
+      },
+      "generation_authorized": false,
+      "overlay_timing": {
+        "label": {
+          "in_s": 48.02,
+          "out_s": 51.82,
+          "max_s": 3.8
+        }
+      },
+      "still_model": "Nano Banana 2.1 (0 cr)",
+      "prompt": "Premium 3D cartoon in the HOS warm period palette. Berkeley, California, 1942: close-up of a single wooden match burning with a small steady orange flame on a dark desk; the camera holds and eases in slowly. One continuous shot, one slow camera move, at most one small motion; hands stay still and nothing is handled. Stable warm light. No readable words or numbers anywhere. Silent. No Explorer. No Orbit.",
+      "hold_still": false,
+      "clip_model": "Veo 3.1 - Lite 8 s (5 cr)",
+      "credits_try1": 5
+    },
+    {
+      "id": "P1:09a",
+      "line": 9,
+      "film_in_s": 53.52,
+      "film_out_s": 56.31,
+      "dur_s": 2.79,
+      "spoken_under_cut": "Teller's mystery was nuclear fusion.",
+      "source_kind": "code_graphic",
+      "shot_description": "Own house diagram, chalk on slate: two small nuclei drawn as circles move together and merge with a bright flash.",
+      "teach_overlays": {
+        "label": [
+          "NUCLEAR FUSION"
+        ]
+      },
+      "generation_authorized": false,
+      "overlay_timing": {
+        "label": {
+          "in_s": 53.52,
+          "out_s": 56.31,
+          "max_s": 3.8
+        }
+      },
+      "credits_try1": 0,
+      "backdrop": "full-frame house diagram on the moving period-paper texture of the house code-graphic kit"
+    },
+    {
+      "id": "P1:10a",
+      "line": 10,
+      "film_in_s": 56.31,
+      "film_out_s": 62.0,
+      "dur_s": 5.69,
+      "spoken_under_cut": "What if a fission core heated surrounding air to tens of millions of degrees?",
+      "source_kind": "code_graphic",
+      "shot_description": "Own house diagram: a small glowing core at centre; a thermometer bar beside it climbs to tens of millions of degrees as a ring of air around it turns orange.",
+      "teach_overlays": {
+        "data": [
+          "tens of millions °C"
+        ]
+      },
+      "generation_authorized": false,
+      "overlay_timing": {
+        "data": {
+          "in_s": 56.31,
+          "out_s": 60.11,
+          "max_s": 3.8
+        }
+      },
+      "credits_try1": 0,
+      "backdrop": "full-frame house diagram on the moving period-paper texture of the house code-graphic kit"
+    },
+    {
+      "id": "P1:11a",
+      "line": 11,
+      "film_in_s": 62.0,
+      "film_out_s": 67.27,
+      "dur_s": 5.27,
+      "spoken_under_cut": "Could two nitrogen-fourteen nuclei slam together, fuse,",
+      "source_kind": "code_graphic",
+      "shot_description": "Own house diagram: two nitrogen-14 nuclei (7 protons each) slam together and fuse, releasing a burst of energy arrows.",
+      "teach_overlays": {
+        "label": [
+          "NITROGEN FUSION?"
+        ]
+      },
+      "generation_authorized": false,
+      "overlay_timing": {
+        "label": {
+          "in_s": 62.0,
+          "out_s": 65.8,
+          "max_s": 3.8
+        }
+      },
+      "credits_try1": 0,
+      "backdrop": "full-frame house diagram on the moving period-paper texture of the house code-graphic kit"
+    },
+    {
+      "id": "P1:11b",
+      "line": 11,
+      "film_in_s": 67.27,
+      "film_out_s": 70.4,
+      "dur_s": 3.13,
+      "spoken_under_cut": "release fresh energy, and heat the next layer of",
+      "source_kind": "code_graphic",
+      "shot_description": "Same diagram, next step: the energy heats the next ring of air, and a dotted question-mark arrow asks whether that ring fuses too, ring after ring.",
+      "teach_overlays": {
+        "label": [
+          "A RUNAWAY CHAIN?"
+        ]
+      },
+      "generation_authorized": false,
+      "overlay_timing": {
+        "label": {
+          "in_s": 67.27,
+          "out_s": 70.4,
+          "max_s": 3.8
+        }
+      },
+      "credits_try1": 0,
+      "backdrop": "full-frame house diagram on the moving period-paper texture of the house code-graphic kit"
+    },
+    {
+      "id": "P1:11b2",
+      "line": 11,
+      "film_in_s": 70.4,
+      "film_out_s": 73.61,
+      "dur_s": 3.21,
+      "spoken_under_cut": "air in an unknown runaway chain reaction?",
+      "source_kind": "code_graphic",
+      "shot_description": "Same diagram: the rings spread outward one after another across a sketched globe, each one a question mark.",
+      "teach_overlays": {},
+      "generation_authorized": false,
+      "credits_try1": 0,
+      "backdrop": "full-frame house diagram on the moving period-paper texture of the house code-graphic kit"
+    },
+    {
+      "id": "P1:12a",
+      "line": 12,
+      "film_in_s": 73.61,
+      "film_out_s": 76.73,
+      "dur_s": 3.12,
+      "spoken_under_cut": "Imagine standing beside that chalkboard,",
+      "source_kind": "flow_still_then_veo_3_1_lite",
+      "shot_description": "Berkeley, 1942, at eye level beside a green chalkboard full of chalk circles and arrows in warm lamplight, chalk dust hanging in the beam; the camera slowly slides along the board.",
+      "teach_overlays": {},
+      "generation_authorized": false,
+      "still_model": "Nano Banana 2.1 (0 cr)",
+      "prompt": "Premium 3D cartoon in the HOS warm period palette. Berkeley, 1942, at eye level beside a green chalkboard full of chalk circles and arrows in warm lamplight, chalk dust hanging in the beam; the camera slowly slides along the board. One continuous shot, one slow camera move, at most one small motion; hands stay still and nothing is handled. Stable warm light. No readable words or numbers anywhere. Silent. No Explorer. No Orbit.",
+      "hold_still": false,
+      "clip_model": "Veo 3.1 - Lite 8 s (5 cr)",
+      "credits_try1": 5
+    },
+    {
+      "id": "P1:12b",
+      "line": 12,
+      "film_in_s": 76.73,
+      "film_out_s": 81.4,
+      "dur_s": 4.67,
+      "spoken_under_cut": "realizing one mistake could turn the sky itself into a star.",
+      "source_kind": "flow_still_then_veo_3_1_lite",
+      "shot_description": "A calm night sky over the dark California hills in 1942, stars bright and still above a quiet town; the camera tilts slowly up into the stars.",
+      "teach_overlays": {},
+      "generation_authorized": false,
+      "still_model": "Nano Banana 2.1 (0 cr)",
+      "prompt": "Premium 3D cartoon in the HOS warm period palette. A calm night sky over the dark California hills in 1942, stars bright and still above a quiet town; the camera tilts slowly up into the stars. One continuous shot, one slow camera move, at most one small motion; hands stay still and nothing is handled. Stable warm light. No readable words or numbers anywhere. Silent. No Explorer. No Orbit.",
+      "hold_still": false,
+      "clip_model": "Veo 3.1 - Lite 8 s (5 cr)",
+      "credits_try1": 5
+    },
+    {
+      "id": "P1:13a",
+      "line": 13,
+      "film_in_s": 81.4,
+      "film_out_s": 85.62,
+      "dur_s": 4.22,
+      "spoken_under_cut": "Oppenheimer paused to consult project leader Arthur Compton,",
+      "source_kind": "flow_still_then_veo_3_1_lite",
+      "shot_description": "A 1942 university office at dusk: a tall American physicist in his fifties with a neat grey moustache, in a dark three-piece suit sits at a wooden desk under a green study lamp reading a typed page, a black telephone beside him; slow push in.",
+      "teach_overlays": {
+        "who": [
+          "Arthur Compton (1892–1962)"
+        ]
+      },
+      "generation_authorized": false,
+      "overlay_timing": {
+        "who": {
+          "in_s": 81.4,
+          "out_s": 85.2,
+          "max_s": 3.8
+        }
+      },
+      "still_model": "Nano Banana 2.1 (0 cr)",
+      "prompt": "Premium 3D cartoon in the HOS warm period palette. A 1942 university office at dusk: a tall American physicist in his fifties with a neat grey moustache, in a dark three-piece suit sits at a wooden desk under a green study lamp reading a typed page, a black telephone beside him; slow push in. One continuous shot, one slow camera move, at most one small motion; hands stay still and nothing is handled. Stable warm light. No readable words or numbers anywhere. Silent. No Explorer. No Orbit.",
+      "hold_still": false,
+      "clip_model": "Veo 3.1 - Lite 8 s (5 cr)",
+      "credits_try1": 5
+    },
+    {
+      "id": "P1:13b",
+      "line": 13,
+      "film_in_s": 85.62,
+      "film_out_s": 89.18,
+      "dur_s": 3.56,
+      "spoken_under_cut": "then handed the mystery to his sharpest theorists.",
+      "source_kind": "flow_still_then_veo_3_1_lite",
+      "shot_description": "A 1942 Berkeley study: a typed memo lies on a wooden desk beside two sharpened pencils and a slide rule under a warm lamp; slow push in.",
+      "teach_overlays": {},
+      "generation_authorized": false,
+      "still_model": "Nano Banana 2.1 (0 cr)",
+      "prompt": "Premium 3D cartoon in the HOS warm period palette. A 1942 Berkeley study: a typed memo lies on a wooden desk beside two sharpened pencils and a slide rule under a warm lamp; slow push in. One continuous shot, one slow camera move, at most one small motion; hands stay still and nothing is handled. Stable warm light. No readable words or numbers anywhere. Silent. No Explorer. No Orbit.",
+      "hold_still": false,
+      "clip_model": "Veo 3.1 - Lite 8 s (5 cr)",
+      "credits_try1": 5
+    },
+    {
+      "id": "P1:14a",
+      "line": 14,
+      "film_in_s": 89.18,
+      "film_out_s": 92.96,
+      "dur_s": 3.78,
+      "spoken_under_cut": "Why did the equations rule out an ignited sky?",
+      "source_kind": "flow_still_then_veo_3_1_lite",
+      "shot_description": "Night over the California coast in 1942: a deep calm sky with a thin band of dawn light at the horizon; slow pan along the horizon.",
+      "teach_overlays": {},
+      "generation_authorized": false,
+      "still_model": "Nano Banana 2.1 (0 cr)",
+      "prompt": "Premium 3D cartoon in the HOS warm period palette. Night over the California coast in 1942: a deep calm sky with a thin band of dawn light at the horizon; slow pan along the horizon. One continuous shot, one slow camera move, at most one small motion; hands stay still and nothing is handled. Stable warm light. No readable words or numbers anywhere. Silent. No Explorer. No Orbit.",
+      "hold_still": false,
+      "clip_model": "Veo 3.1 - Lite 8 s (5 cr)",
+      "credits_try1": 5
+    }
+  ]
+}

@@ -1,0 +1,810 @@
+{
+  "part": "02",
+  "film": "136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained",
+  "working_title": "Trinity Test Explained: Could It Ignite the Sky?",
+  "generation_authorized": false,
+  "title": "Part 02: Checking the Sky",
+  "version": "v02_j6868_vo_natural_v03",
+  "task": "J6868",
+  "script_file": "01_Script/trinity_test_explained_script_master_v03.md",
+  "vo_file": "02_Voiceover/hos136_long_natural_v03.wav",
+  "vo_timings": "02_Voiceover/delivery_natural_v03/WORD_TIMINGS.json",
+  "vo_duration_s": 603.565,
+  "part_window_s": [
+    93.66,
+    235.82
+  ],
+  "plates": [
+    {
+      "id": "P2:K",
+      "line": null,
+      "film_in_s": 92.96,
+      "film_out_s": 93.66,
+      "dur_s": 0.7,
+      "spoken_under_cut": "",
+      "source_kind": "chapter_or_end_card",
+      "shot_description": "Chapter card: Checking the Sky (case file desk)",
+      "teach_overlays": {},
+      "generation_authorized": false,
+      "credits_try1": 0
+    },
+    {
+      "id": "P2:15a",
+      "line": 15,
+      "film_in_s": 93.66,
+      "film_out_s": 98.73,
+      "dur_s": 5.07,
+      "spoken_under_cut": "Hans Bethe and Emil Konopinski attacked the problem from first principles.",
+      "source_kind": "flow_still_then_veo_3_1_lite",
+      "shot_description": "A sunlit 1942 physics room: a broad-faced German-born physicist in his late thirties with a high forehead and swept-back dark hair, in a rumpled cardigan writes slowly with chalk across a green slate while a young bespectacled American theorist in his early thirties with neat dark hair, in shirtsleeves and a narrow tie sits at a wooden desk beside a mechanical calculator; slow push in.",
+      "teach_overlays": {
+        "who": [
+          "Hans Bethe (1906–2005)"
+        ]
+      },
+      "generation_authorized": false,
+      "overlay_timing": {
+        "who": {
+          "in_s": 93.66,
+          "out_s": 97.46,
+          "max_s": 3.8
+        }
+      },
+      "still_model": "Nano Banana 2.1 (0 cr)",
+      "prompt": "Premium 3D cartoon in the HOS warm period palette. A sunlit 1942 physics room: a broad-faced German-born physicist in his late thirties with a high forehead and swept-back dark hair, in a rumpled cardigan writes slowly with chalk across a green slate while a young bespectacled American theorist in his early thirties with neat dark hair, in shirtsleeves and a narrow tie sits at a wooden desk beside a mechanical calculator; slow push in. One continuous shot, one slow camera move, at most one small motion; hands stay still and nothing is handled. Stable warm light. No readable words or numbers anywhere. Silent. No Explorer. No Orbit.",
+      "hold_still": false,
+      "clip_model": "Veo 3.1 - Lite 8 s (5 cr)",
+      "credits_try1": 5
+    },
+    {
+      "id": "P2:16a",
+      "line": 16,
+      "film_in_s": 98.73,
+      "film_out_s": 101.86,
+      "dur_s": 3.13,
+      "spoken_under_cut": "For the sky to ignite, nuclear fusion",
+      "source_kind": "code_graphic",
+      "shot_description": "Own house diagram: a balance scale; on one pan \"fusion heat in\", on the other \"cooling out\".",
+      "teach_overlays": {
+        "label": [
+          "HEAT IN, HEAT OUT"
+        ]
+      },
+      "generation_authorized": false,
+      "overlay_timing": {
+        "label": {
+          "in_s": 98.73,
+          "out_s": 101.86,
+          "max_s": 3.8
+        }
+      },
+      "credits_try1": 0,
+      "backdrop": "full-frame house diagram on the moving period-paper texture of the house code-graphic kit"
+    },
+    {
+      "id": "P2:16b",
+      "line": 16,
+      "film_in_s": 101.86,
+      "film_out_s": 107.66,
+      "dur_s": 5.8,
+      "spoken_under_cut": "in hot air had to generate energy faster than that hot patch could cool down.",
+      "source_kind": "code_graphic",
+      "shot_description": "Same diagram, next step: the sky ignites only if the heat-in pan sinks; arrows show both sides growing.",
+      "teach_overlays": {},
+      "generation_authorized": false,
+      "credits_try1": 0,
+      "backdrop": "full-frame house diagram on the moving period-paper texture of the house code-graphic kit"
+    },
+    {
+      "id": "P2:17a",
+      "line": 17,
+      "film_in_s": 107.66,
+      "film_out_s": 110.95,
+      "dur_s": 3.29,
+      "spoken_under_cut": "So they measured both sides of the ledger.",
+      "source_kind": "flow_still_then_veo_3_1_lite",
+      "shot_description": "1942 physics room: a young bespectacled American theorist in his early thirties with neat dark hair, in shirtsleeves and a narrow tie reads a printed table of numbers at a desk beside a brass slide rule and a stack of scratch pads under a lamp; slow push in.",
+      "teach_overlays": {
+        "who": [
+          "Emil Konopinski (1911–1990)"
+        ]
+      },
+      "generation_authorized": false,
+      "overlay_timing": {
+        "who": {
+          "in_s": 107.66,
+          "out_s": 110.95,
+          "max_s": 3.8
+        }
+      },
+      "still_model": "Nano Banana 2.1 (0 cr)",
+      "prompt": "Premium 3D cartoon in the HOS warm period palette. 1942 physics room: a young bespectacled American theorist in his early thirties with neat dark hair, in shirtsleeves and a narrow tie reads a printed table of numbers at a desk beside a brass slide rule and a stack of scratch pads under a lamp; slow push in. One continuous shot, one slow camera move, at most one small motion; hands stay still and nothing is handled. Stable warm light. No readable words or numbers anywhere. Silent. No Explorer. No Orbit.",
+      "hold_still": false,
+      "clip_model": "Veo 3.1 - Lite 8 s (5 cr)",
+      "credits_try1": 5
+    },
+    {
+      "id": "P2:18a",
+      "line": 18,
+      "film_in_s": 110.95,
+      "film_out_s": 114.82,
+      "dur_s": 3.87,
+      "spoken_under_cut": "Nitrogen nuclei carry seven positive protons each,",
+      "source_kind": "code_graphic",
+      "shot_description": "Own house diagram: two nitrogen nuclei, each marked with seven plus signs, approach and swerve apart along curved paths.",
+      "teach_overlays": {
+        "label": [
+          "7 PROTONS EACH"
+        ]
+      },
+      "generation_authorized": false,
+      "overlay_timing": {
+        "label": {
+          "in_s": 110.95,
+          "out_s": 114.75,
+          "max_s": 3.8
+        }
+      },
+      "credits_try1": 0,
+      "backdrop": "full-frame house diagram on the moving period-paper texture of the house code-graphic kit"
+    },
+    {
+      "id": "P2:18a2",
+      "line": 18,
+      "film_in_s": 114.82,
+      "film_out_s": 117.45,
+      "dur_s": 2.63,
+      "spoken_under_cut": "so they repel one another fiercely.",
+      "source_kind": "code_graphic",
+      "shot_description": "Same diagram, next step: curved repulsion arrows push the two nuclei apart before they touch.",
+      "teach_overlays": {
+        "label": [
+          "THEY REPEL"
+        ]
+      },
+      "generation_authorized": false,
+      "overlay_timing": {
+        "label": {
+          "in_s": 114.82,
+          "out_s": 117.45,
+          "max_s": 3.8
+        }
+      },
+      "credits_try1": 0,
+      "backdrop": "full-frame house diagram on the moving period-paper texture of the house code-graphic kit"
+    },
+    {
+      "id": "P2:19a",
+      "line": 19,
+      "film_in_s": 117.45,
+      "film_out_s": 123.19,
+      "dur_s": 5.74,
+      "spoken_under_cut": "Only a tiny fraction of collisions fuse, even at extreme temperatures.",
+      "source_kind": "code_graphic",
+      "shot_description": "Same diagram, many pairs: of a hundred colliding pairs, only one tiny pair fuses with a small flash; the rest bounce away.",
+      "teach_overlays": {
+        "label": [
+          "FEW COLLISIONS FUSE"
+        ]
+      },
+      "generation_authorized": false,
+      "overlay_timing": {
+        "label": {
+          "in_s": 117.45,
+          "out_s": 121.25,
+          "max_s": 3.8
+        }
+      },
+      "credits_try1": 0,
+      "backdrop": "full-frame house diagram on the moving period-paper texture of the house code-graphic kit"
+    },
+    {
+      "id": "P2:20a",
+      "line": 20,
+      "film_in_s": 123.19,
+      "film_out_s": 128.04,
+      "dur_s": 4.85,
+      "spoken_under_cut": "Meanwhile, as air turns into superheated plasma, free",
+      "source_kind": "code_graphic",
+      "shot_description": "Own house diagram: hot air becomes plasma; free electrons drawn as small dots stream between larger charged nuclei.",
+      "teach_overlays": {
+        "label": [
+          "HOT PLASMA"
+        ]
+      },
+      "generation_authorized": false,
+      "overlay_timing": {
+        "label": {
+          "in_s": 123.19,
+          "out_s": 126.99,
+          "max_s": 3.8
+        }
+      },
+      "credits_try1": 0,
+      "backdrop": "full-frame house diagram on the moving period-paper texture of the house code-graphic kit"
+    },
+    {
+      "id": "P2:20b",
+      "line": 20,
+      "film_in_s": 128.04,
+      "film_out_s": 131.84,
+      "dur_s": 3.8,
+      "spoken_under_cut": "electrons whip past charged nuclei and violently",
+      "source_kind": "code_graphic",
+      "shot_description": "Same diagram, next step: an electron bends sharply past a nucleus and gives off a wavy arrow of X-ray light.",
+      "teach_overlays": {},
+      "generation_authorized": false,
+      "credits_try1": 0,
+      "backdrop": "full-frame house diagram on the moving period-paper texture of the house code-graphic kit"
+    },
+    {
+      "id": "P2:20b2",
+      "line": 20,
+      "film_in_s": 131.84,
+      "film_out_s": 135.59,
+      "dur_s": 3.75,
+      "spoken_under_cut": "brake, pouring out X-rays and light.",
+      "source_kind": "code_graphic",
+      "shot_description": "Same diagram: wavy X-ray and light arrows stream out of the plasma in every direction.",
+      "teach_overlays": {
+        "label": [
+          "X-RAYS AND LIGHT"
+        ]
+      },
+      "generation_authorized": false,
+      "overlay_timing": {
+        "label": {
+          "in_s": 131.84,
+          "out_s": 135.59,
+          "max_s": 3.8
+        }
+      },
+      "credits_try1": 0,
+      "backdrop": "full-frame house diagram on the moving period-paper texture of the house code-graphic kit"
+    },
+    {
+      "id": "P2:21a",
+      "line": 21,
+      "film_in_s": 135.59,
+      "film_out_s": 140.2,
+      "dur_s": 4.61,
+      "spoken_under_cut": "Physicists call this braking radiation Bremsstrahlung.",
+      "source_kind": "code_graphic",
+      "shot_description": "Same diagram: the wavy arrows multiply in every direction away from the plasma.",
+      "teach_overlays": {
+        "label": [
+          "BREMSSTRAHLUNG"
+        ]
+      },
+      "generation_authorized": false,
+      "overlay_timing": {
+        "label": {
+          "in_s": 135.59,
+          "out_s": 139.39,
+          "max_s": 3.8
+        }
+      },
+      "credits_try1": 0,
+      "backdrop": "full-frame house diagram on the moving period-paper texture of the house code-graphic kit"
+    },
+    {
+      "id": "P2:22a",
+      "line": 22,
+      "film_in_s": 140.2,
+      "film_out_s": 143.48,
+      "dur_s": 3.28,
+      "spoken_under_cut": "Along with inverse Compton scattering, it",
+      "source_kind": "code_graphic",
+      "shot_description": "Same diagram, next step: light bounces off fast electrons and carries away more energy (inverse Compton).",
+      "teach_overlays": {
+        "label": [
+          "INVERSE COMPTON"
+        ]
+      },
+      "generation_authorized": false,
+      "overlay_timing": {
+        "label": {
+          "in_s": 140.2,
+          "out_s": 143.48,
+          "max_s": 3.8
+        }
+      },
+      "credits_try1": 0,
+      "backdrop": "full-frame house diagram on the moving period-paper texture of the house code-graphic kit"
+    },
+    {
+      "id": "P2:22b",
+      "line": 22,
+      "film_in_s": 143.48,
+      "film_out_s": 148.61,
+      "dur_s": 5.13,
+      "spoken_under_cut": "bleeds heat straight out of the fireball into the cold sky around it.",
+      "source_kind": "code_graphic",
+      "shot_description": "Same diagram: a glowing ball loses heat outward through wavy arrows into a dark cold sky and dims.",
+      "teach_overlays": {},
+      "generation_authorized": false,
+      "credits_try1": 0,
+      "backdrop": "full-frame house diagram on the moving period-paper texture of the house code-graphic kit"
+    },
+    {
+      "id": "P2:23a",
+      "line": 23,
+      "film_in_s": 148.61,
+      "film_out_s": 151.7,
+      "dur_s": 3.09,
+      "spoken_under_cut": "Here was the paradox at the heart of the physics.",
+      "source_kind": "flow_still_then_veo_3_1_lite",
+      "shot_description": "A 1943 physics room at Los Alamos, New Mexico, at night: a green slate covered in neat curves and equations under one lamp, an empty chair in front of it; slow push in.",
+      "teach_overlays": {},
+      "generation_authorized": false,
+      "still_model": "Nano Banana 2.1 (0 cr)",
+      "prompt": "Premium 3D cartoon in the HOS warm period palette. A 1943 physics room at Los Alamos, New Mexico, at night: a green slate covered in neat curves and equations under one lamp, an empty chair in front of it; slow push in. One continuous shot, one slow camera move, at most one small motion; hands stay still and nothing is handled. Stable warm light. No readable words or numbers anywhere. Silent. No Explorer. No Orbit.",
+      "hold_still": false,
+      "clip_model": "Veo 3.1 - Lite 8 s (5 cr)",
+      "credits_try1": 5
+    },
+    {
+      "id": "P2:24a",
+      "line": 24,
+      "film_in_s": 151.7,
+      "film_out_s": 155.64,
+      "dur_s": 3.94,
+      "spoken_under_cut": "At every reachable temperature, radiation drained",
+      "source_kind": "code_graphic",
+      "shot_description": "Own house diagram: a steep golden heat-loss curve climbs like a wall; a faint fusion-gain curve stays below it at every temperature.",
+      "teach_overlays": {
+        "label": [
+          "LOSSES ALWAYS WIN"
+        ]
+      },
+      "generation_authorized": false,
+      "overlay_timing": {
+        "label": {
+          "in_s": 151.7,
+          "out_s": 155.5,
+          "max_s": 3.8
+        }
+      },
+      "credits_try1": 0,
+      "backdrop": "full-frame house diagram on the moving period-paper texture of the house code-graphic kit"
+    },
+    {
+      "id": "P2:24a2",
+      "line": 24,
+      "film_in_s": 155.64,
+      "film_out_s": 159.31,
+      "dur_s": 3.67,
+      "spoken_under_cut": "energy faster than nitrogen fusion could replace it,",
+      "source_kind": "code_graphic",
+      "shot_description": "Same diagram, next step: a shaded gap opens between the two curves at every temperature.",
+      "teach_overlays": {},
+      "generation_authorized": false,
+      "credits_try1": 0,
+      "backdrop": "full-frame house diagram on the moving period-paper texture of the house code-graphic kit"
+    },
+    {
+      "id": "P2:24b",
+      "line": 24,
+      "film_in_s": 159.31,
+      "film_out_s": 164.04,
+      "dur_s": 4.73,
+      "spoken_under_cut": "keeping a safety factor above one even under the worst assumptions.",
+      "source_kind": "code_graphic",
+      "shot_description": "Same diagram, next step: a safety-factor bar stays above the line at 1 even when the worst-case gain curve is drawn.",
+      "teach_overlays": {
+        "data": [
+          "safety factor > 1"
+        ]
+      },
+      "generation_authorized": false,
+      "overlay_timing": {
+        "data": {
+          "in_s": 159.31,
+          "out_s": 163.11,
+          "max_s": 3.8
+        }
+      },
+      "credits_try1": 0,
+      "backdrop": "full-frame house diagram on the moving period-paper texture of the house code-graphic kit"
+    },
+    {
+      "id": "P2:25a",
+      "line": 25,
+      "film_in_s": 164.04,
+      "film_out_s": 167.1,
+      "dur_s": 3.06,
+      "spoken_under_cut": "Trying to ignite the atmosphere was like trying",
+      "source_kind": "flow_still_then_veo_3_1_lite",
+      "shot_description": "A frozen mountain lake in New Mexico under a winter dawn in 1943, thick blue ice stretching to the far shore; slow pan across the ice.",
+      "teach_overlays": {},
+      "generation_authorized": false,
+      "still_model": "Nano Banana 2.1 (0 cr)",
+      "prompt": "Premium 3D cartoon in the HOS warm period palette. A frozen mountain lake in New Mexico under a winter dawn in 1943, thick blue ice stretching to the far shore; slow pan across the ice. One continuous shot, one slow camera move, at most one small motion; hands stay still and nothing is handled. Stable warm light. No readable words or numbers anywhere. Silent. No Explorer. No Orbit.",
+      "hold_still": false,
+      "clip_model": "Veo 3.1 - Lite 8 s (5 cr)",
+      "credits_try1": 5
+    },
+    {
+      "id": "P2:25b",
+      "line": 25,
+      "film_in_s": 167.1,
+      "film_out_s": 172.85,
+      "dur_s": 5.75,
+      "spoken_under_cut": "to boil a frozen lake with a spark that loses heat faster than it can ever burn.",
+      "source_kind": "flow_still_then_veo_3_1_lite",
+      "shot_description": "Close-up, New Mexico mountains, winter 1943: a single small spark lands on thick lake ice and winks out at once in dawn light; the camera holds.",
+      "teach_overlays": {},
+      "generation_authorized": false,
+      "still_model": "Nano Banana 2.1 (0 cr)",
+      "prompt": "Premium 3D cartoon in the HOS warm period palette. Close-up, New Mexico mountains, winter 1943: a single small spark lands on thick lake ice and winks out at once in dawn light; the camera holds. One continuous shot, one slow camera move, at most one small motion; hands stay still and nothing is handled. Stable warm light. No readable words or numbers anywhere. Silent. No Explorer. No Orbit.",
+      "hold_still": false,
+      "clip_model": "Veo 3.1 - Lite 8 s (5 cr)",
+      "credits_try1": 5
+    },
+    {
+      "id": "P2:26a",
+      "line": 26,
+      "film_in_s": 172.85,
+      "film_out_s": 176.2,
+      "dur_s": 3.35,
+      "spoken_under_cut": "Wait then why do so many people still repeat",
+      "source_kind": "flow_still_then_veo_3_1_lite",
+      "shot_description": "A 1950s American living room at evening: a folded Sunday newspaper magazine lies on a coffee table under a lamp; slow push in.",
+      "teach_overlays": {
+        "label": [
+          "\"THREE IN A MILLION\"?"
+        ]
+      },
+      "generation_authorized": false,
+      "overlay_timing": {
+        "label": {
+          "in_s": 172.85,
+          "out_s": 176.2,
+          "max_s": 3.8
+        }
+      },
+      "still_model": "Nano Banana 2.1 (0 cr)",
+      "prompt": "Premium 3D cartoon in the HOS warm period palette. A 1950s American living room at evening: a folded Sunday newspaper magazine lies on a coffee table under a lamp; slow push in. One continuous shot, one slow camera move, at most one small motion; hands stay still and nothing is handled. Stable warm light. No readable words or numbers anywhere. Silent. No Explorer. No Orbit.",
+      "hold_still": false,
+      "clip_model": "Veo 3.1 - Lite 8 s (5 cr)",
+      "credits_try1": 5
+    },
+    {
+      "id": "P2:26a2",
+      "line": 26,
+      "film_in_s": 176.2,
+      "film_out_s": 179.29,
+      "dur_s": 3.09,
+      "spoken_under_cut": "the story of \"three chances in a million\"?",
+      "source_kind": "flow_still_then_veo_3_1_lite",
+      "shot_description": "A 1950s American kitchen table at evening: the folded magazine lies open beside a cup of coffee under a hanging lamp, columns of unreadable print; slow drift across the page.",
+      "teach_overlays": {},
+      "generation_authorized": false,
+      "still_model": "Nano Banana 2.1 (0 cr)",
+      "prompt": "Premium 3D cartoon in the HOS warm period palette. A 1950s American kitchen table at evening: the folded magazine lies open beside a cup of coffee under a hanging lamp, columns of unreadable print; slow drift across the page. One continuous shot, one slow camera move, at most one small motion; hands stay still and nothing is handled. Stable warm light. No readable words or numbers anywhere. Silent. No Explorer. No Orbit.",
+      "hold_still": false,
+      "clip_model": "Veo 3.1 - Lite 8 s (5 cr)",
+      "credits_try1": 5
+    },
+    {
+      "id": "P2:27a",
+      "line": 27,
+      "film_in_s": 179.29,
+      "film_out_s": 183.41,
+      "dur_s": 4.12,
+      "spoken_under_cut": "Fourteen years after the test, in nineteen fifty-nine,",
+      "source_kind": "flow_still_then_veo_3_1_lite",
+      "shot_description": "A 1959 American library reading room: an open glossy magazine supplement lies on a long wooden table under a green reading lamp; slow push in.",
+      "teach_overlays": {
+        "when": [
+          "1959"
+        ]
+      },
+      "generation_authorized": false,
+      "overlay_timing": {
+        "when": {
+          "in_s": 179.29,
+          "out_s": 183.09,
+          "max_s": 3.8
+        }
+      },
+      "still_model": "Nano Banana 2.1 (0 cr)",
+      "prompt": "Premium 3D cartoon in the HOS warm period palette. A 1959 American library reading room: an open glossy magazine supplement lies on a long wooden table under a green reading lamp; slow push in. One continuous shot, one slow camera move, at most one small motion; hands stay still and nothing is handled. Stable warm light. No readable words or numbers anywhere. Silent. No Explorer. No Orbit.",
+      "hold_still": false,
+      "clip_model": "Veo 3.1 - Lite 8 s (5 cr)",
+      "credits_try1": 5
+    },
+    {
+      "id": "P2:27b",
+      "line": 27,
+      "film_in_s": 183.41,
+      "film_out_s": 188.84,
+      "dur_s": 5.43,
+      "spoken_under_cut": "a magazine interview with Arthur Compton quoted that figure as a safety cutoff.",
+      "source_kind": "flow_still_then_veo_3_1_lite",
+      "shot_description": "Close-up, 1959 American library: the open magazine page with columns of unreadable print and a black-and-white photo of a desert, warm lamp light; slow drift across the page.",
+      "teach_overlays": {},
+      "generation_authorized": false,
+      "still_model": "Nano Banana 2.1 (0 cr)",
+      "prompt": "Premium 3D cartoon in the HOS warm period palette. Close-up, 1959 American library: the open magazine page with columns of unreadable print and a black-and-white photo of a desert, warm lamp light; slow drift across the page. One continuous shot, one slow camera move, at most one small motion; hands stay still and nothing is handled. Stable warm light. No readable words or numbers anywhere. Silent. No Explorer. No Orbit.",
+      "hold_still": false,
+      "clip_model": "Veo 3.1 - Lite 8 s (5 cr)",
+      "credits_try1": 5
+    },
+    {
+      "id": "P2:28a",
+      "line": 28,
+      "film_in_s": 188.84,
+      "film_out_s": 193.32,
+      "dur_s": 4.48,
+      "spoken_under_cut": "Hans Bethe later rejected the claim outright, calling",
+      "source_kind": "flow_still_then_veo_3_1_lite",
+      "shot_description": "A 1960s university study in Ithaca, New York: a scholarly journal lies open on a desk beside a typewriter and a pipe under warm light; slow push in.",
+      "teach_overlays": {},
+      "generation_authorized": false,
+      "still_model": "Nano Banana 2.1 (0 cr)",
+      "prompt": "Premium 3D cartoon in the HOS warm period palette. A 1960s university study in Ithaca, New York: a scholarly journal lies open on a desk beside a typewriter and a pipe under warm light; slow push in. One continuous shot, one slow camera move, at most one small motion; hands stay still and nothing is handled. Stable warm light. No readable words or numbers anywhere. Silent. No Explorer. No Orbit.",
+      "hold_still": false,
+      "clip_model": "Veo 3.1 - Lite 8 s (5 cr)",
+      "credits_try1": 5
+    },
+    {
+      "id": "P2:28b",
+      "line": 28,
+      "film_in_s": 193.32,
+      "film_out_s": 196.28,
+      "dur_s": 2.96,
+      "spoken_under_cut": "atmospheric ignition simply impossible:",
+      "source_kind": "code_graphic",
+      "shot_description": "Own house diagram: the heat-loss wall again, with the fusion curve far below it.",
+      "teach_overlays": {
+        "label": [
+          "IGNITION: IMPOSSIBLE"
+        ]
+      },
+      "generation_authorized": false,
+      "overlay_timing": {
+        "label": {
+          "in_s": 193.32,
+          "out_s": 196.28,
+          "max_s": 3.8
+        }
+      },
+      "credits_try1": 0,
+      "backdrop": "full-frame house diagram on the moving period-paper texture of the house code-graphic kit"
+    },
+    {
+      "id": "P2:28b2",
+      "line": 28,
+      "film_in_s": 196.28,
+      "film_out_s": 201.01,
+      "dur_s": 4.73,
+      "spoken_under_cut": "their wartime math had left no chance of setting the sky ablaze.",
+      "source_kind": "flow_still_then_veo_3_1_lite",
+      "shot_description": "Los Alamos, New Mexico, 1943: a quiet office with a green slate of neat chalk curves and a lamp left on over an empty chair at night; slow push in.",
+      "teach_overlays": {},
+      "generation_authorized": false,
+      "still_model": "Nano Banana 2.1 (0 cr)",
+      "prompt": "Premium 3D cartoon in the HOS warm period palette. Los Alamos, New Mexico, 1943: a quiet office with a green slate of neat chalk curves and a lamp left on over an empty chair at night; slow push in. One continuous shot, one slow camera move, at most one small motion; hands stay still and nothing is handled. Stable warm light. No readable words or numbers anywhere. Silent. No Explorer. No Orbit.",
+      "hold_still": false,
+      "clip_model": "Veo 3.1 - Lite 8 s (5 cr)",
+      "credits_try1": 5
+    },
+    {
+      "id": "P2:29a",
+      "line": 29,
+      "film_in_s": 201.01,
+      "film_out_s": 205.77,
+      "dur_s": 4.76,
+      "spoken_under_cut": "After the war, in August nineteen forty-six, Konopinski,",
+      "source_kind": "flow_still_then_veo_3_1_lite",
+      "shot_description": "A Los Alamos, New Mexico archive office in August 1946: a cream report folder rests on an oak desk beside a desk lamp and a rubber stamp; slow push in.",
+      "teach_overlays": {
+        "when": [
+          "Los Alamos, August 1946"
+        ]
+      },
+      "generation_authorized": false,
+      "overlay_timing": {
+        "when": {
+          "in_s": 201.01,
+          "out_s": 204.81,
+          "max_s": 3.8
+        }
+      },
+      "still_model": "Nano Banana 2.1 (0 cr)",
+      "prompt": "Premium 3D cartoon in the HOS warm period palette. A Los Alamos, New Mexico archive office in August 1946: a cream report folder rests on an oak desk beside a desk lamp and a rubber stamp; slow push in. One continuous shot, one slow camera move, at most one small motion; hands stay still and nothing is handled. Stable warm light. No readable words or numbers anywhere. Silent. No Explorer. No Orbit.",
+      "hold_still": false,
+      "clip_model": "Veo 3.1 - Lite 8 s (5 cr)",
+      "credits_try1": 5
+    },
+    {
+      "id": "P2:29b",
+      "line": 29,
+      "film_in_s": 205.77,
+      "film_out_s": 210.75,
+      "dur_s": 4.98,
+      "spoken_under_cut": "Teller, and a colleague wrote up the complete proof in Los Alamos report",
+      "source_kind": "archive_parallax",
+      "shot_description": "Los Alamos report LA-602 cover sheet, August 1946 (declassified), US government, public domain",
+      "teach_overlays": {
+        "fact": [
+          "Report LA-602"
+        ]
+      },
+      "generation_authorized": false,
+      "overlay_timing": {
+        "fact": {
+          "in_s": 205.77,
+          "out_s": 209.57,
+          "max_s": 3.8
+        }
+      },
+      "credits_try1": 0,
+      "backdrop": "P2:29a Lite clip (report folder on desk) at normal speed, darkened 45% under the diagram (no blur, no slow motion)",
+      "archive_ref": "LA602_COVER",
+      "archive_status": "TO_OPEN: open and look at the file before use (licence, crop, what it shows)"
+    },
+    {
+      "id": "P2:29b2",
+      "line": 29,
+      "film_in_s": 210.75,
+      "film_out_s": 212.58,
+      "dur_s": 1.83,
+      "spoken_under_cut": "LA-six-oh-two.",
+      "source_kind": "flow_still_then_veo_3_1_lite",
+      "shot_description": "Los Alamos, New Mexico, August 1946: a closed cream report folder rests squarely on an oak desk under a lamp, a rubber stamp beside it; the camera holds, then eases in.",
+      "teach_overlays": {},
+      "generation_authorized": false,
+      "still_model": "Nano Banana 2.1 (0 cr)",
+      "prompt": "Premium 3D cartoon in the HOS warm period palette. Los Alamos, New Mexico, August 1946: a closed cream report folder rests squarely on an oak desk under a lamp, a rubber stamp beside it; the camera holds, then eases in. One continuous shot, one slow camera move, at most one small motion; hands stay still and nothing is handled. Stable warm light. No readable words or numbers anywhere. Silent. No Explorer. No Orbit.",
+      "hold_still": false,
+      "clip_model": "Veo 3.1 - Lite 8 s (5 cr)",
+      "credits_try1": 5
+    },
+    {
+      "id": "P2:30a",
+      "line": 30,
+      "film_in_s": 212.58,
+      "film_out_s": 215.6,
+      "dur_s": 3.02,
+      "spoken_under_cut": "Its verdict was plain: energy losses",
+      "source_kind": "archive_parallax",
+      "shot_description": "Los Alamos report LA-602 cover sheet, August 1946 (declassified), US government, public domain",
+      "teach_overlays": {},
+      "generation_authorized": false,
+      "credits_try1": 0,
+      "backdrop": "P2:29b2 Lite clip (closed report folder on desk) at normal speed, darkened 45% under the diagram (no blur, no slow motion)",
+      "archive_ref": "LA602_COVER",
+      "archive_status": "TO_OPEN: open and look at the file before use (licence, crop, what it shows)",
+      "crop": "title block only, a different crop from P2:29b"
+    },
+    {
+      "id": "P2:30b",
+      "line": 30,
+      "film_in_s": 215.6,
+      "film_out_s": 220.95,
+      "dur_s": 5.35,
+      "spoken_under_cut": "to radiation always overcompensate the gains from nuclear reactions.",
+      "source_kind": "code_graphic",
+      "shot_description": "Own house diagram: two bars; \"losses to radiation\" towers over \"gains from nuclear reactions\".",
+      "teach_overlays": {
+        "label": [
+          "LOSSES OVERCOMPENSATE"
+        ]
+      },
+      "generation_authorized": false,
+      "overlay_timing": {
+        "label": {
+          "in_s": 215.6,
+          "out_s": 219.4,
+          "max_s": 3.8
+        }
+      },
+      "credits_try1": 0,
+      "backdrop": "full-frame house diagram on the moving period-paper texture of the house code-graphic kit"
+    },
+    {
+      "id": "P2:31a",
+      "line": 31,
+      "film_in_s": 220.95,
+      "film_out_s": 222.7,
+      "dur_s": 1.75,
+      "spoken_under_cut": "The sky was safe.",
+      "source_kind": "flow_still_then_veo_3_1_lite",
+      "shot_description": "New Mexico desert at full morning, 1945: a clear pale-blue sky over calm scrubland and distant mountains; slow tilt up into the sky.",
+      "teach_overlays": {},
+      "generation_authorized": false,
+      "still_model": "Nano Banana 2.1 (0 cr)",
+      "prompt": "Premium 3D cartoon in the HOS warm period palette. New Mexico desert at full morning, 1945: a clear pale-blue sky over calm scrubland and distant mountains; slow tilt up into the sky. One continuous shot, one slow camera move, at most one small motion; hands stay still and nothing is handled. Stable warm light. No readable words or numbers anywhere. Silent. No Explorer. No Orbit.",
+      "hold_still": false,
+      "clip_model": "Veo 3.1 - Lite 8 s (5 cr)",
+      "credits_try1": 5
+    },
+    {
+      "id": "P2:32a",
+      "line": 32,
+      "film_in_s": 222.7,
+      "film_out_s": 224.01,
+      "dur_s": 1.31,
+      "spoken_under_cut": "Case closed?",
+      "source_kind": "flow_still_then_veo_3_1_lite",
+      "shot_description": "A 1944 Los Alamos office: a manila folder lies closed on a wooden desk under a lamp; the camera holds.",
+      "teach_overlays": {},
+      "generation_authorized": false,
+      "still_model": "Nano Banana 2.1 (0 cr)",
+      "prompt": "Premium 3D cartoon in the HOS warm period palette. A 1944 Los Alamos office: a manila folder lies closed on a wooden desk under a lamp; the camera holds. One continuous shot, one slow camera move, at most one small motion; hands stay still and nothing is handled. Stable warm light. No readable words or numbers anywhere. Silent. No Explorer. No Orbit.",
+      "hold_still": false,
+      "clip_model": "Veo 3.1 - Lite 8 s (5 cr)",
+      "credits_try1": 5
+    },
+    {
+      "id": "P2:33a",
+      "line": 33,
+      "film_in_s": 224.01,
+      "film_out_s": 225.3,
+      "dur_s": 1.29,
+      "spoken_under_cut": "Not yet.",
+      "source_kind": "flow_still_then_veo_3_1_lite",
+      "shot_description": "Night at 1944 Los Alamos, New Mexico: one small wooden shack on the pine mesa with a single lit window; slow push in.",
+      "teach_overlays": {},
+      "generation_authorized": false,
+      "still_model": "Nano Banana 2.1 (0 cr)",
+      "prompt": "Premium 3D cartoon in the HOS warm period palette. Night at 1944 Los Alamos, New Mexico: one small wooden shack on the pine mesa with a single lit window; slow push in. One continuous shot, one slow camera move, at most one small motion; hands stay still and nothing is handled. Stable warm light. No readable words or numbers anywhere. Silent. No Explorer. No Orbit.",
+      "hold_still": false,
+      "clip_model": "Veo 3.1 - Lite 8 s (5 cr)",
+      "credits_try1": 5
+    },
+    {
+      "id": "P2:34a",
+      "line": 34,
+      "film_in_s": 225.3,
+      "film_out_s": 229.5,
+      "dur_s": 4.2,
+      "spoken_under_cut": "Because in April nineteen forty-four, an unexpected mystery",
+      "source_kind": "flow_still_then_veo_3_1_lite",
+      "shot_description": "Los Alamos, New Mexico, spring 1944: rows of timber laboratory huts on the pine mesa under a grey sky; slow pan along the huts.",
+      "teach_overlays": {},
+      "generation_authorized": false,
+      "still_model": "Nano Banana 2.1 (0 cr)",
+      "prompt": "Premium 3D cartoon in the HOS warm period palette. Los Alamos, New Mexico, spring 1944: rows of timber laboratory huts on the pine mesa under a grey sky; slow pan along the huts. One continuous shot, one slow camera move, at most one small motion; hands stay still and nothing is handled. Stable warm light. No readable words or numbers anywhere. Silent. No Explorer. No Orbit.",
+      "hold_still": false,
+      "clip_model": "Veo 3.1 - Lite 8 s (5 cr)",
+      "credits_try1": 5
+    },
+    {
+      "id": "P2:34b",
+      "line": 34,
+      "film_in_s": 229.5,
+      "film_out_s": 233.02,
+      "dur_s": 3.52,
+      "spoken_under_cut": "inside a quiet wooden shack at Los Alamos suddenly",
+      "source_kind": "flow_still_then_veo_3_1_lite",
+      "shot_description": "Inside a small 1944 wooden lab shack at Los Alamos: a workbench with a brass counter and a glass-covered sample, lit by one bulb; slow push in.",
+      "teach_overlays": {},
+      "generation_authorized": false,
+      "still_model": "Nano Banana 2.1 (0 cr)",
+      "prompt": "Premium 3D cartoon in the HOS warm period palette. Inside a small 1944 wooden lab shack at Los Alamos: a workbench with a brass counter and a glass-covered sample, lit by one bulb; slow push in. One continuous shot, one slow camera move, at most one small motion; hands stay still and nothing is handled. Stable warm light. No readable words or numbers anywhere. Silent. No Explorer. No Orbit.",
+      "hold_still": false,
+      "clip_model": "Veo 3.1 - Lite 8 s (5 cr)",
+      "credits_try1": 5
+    },
+    {
+      "id": "P2:34b2",
+      "line": 34,
+      "film_in_s": 233.02,
+      "film_out_s": 235.82,
+      "dur_s": 2.8,
+      "spoken_under_cut": "threatened to wreck the entire project.",
+      "source_kind": "flow_still_then_veo_3_1_lite",
+      "shot_description": "Los Alamos, New Mexico, spring 1944: the small wooden lab shack at dusk under heavy grey clouds over the pine mesa; slow push in.",
+      "teach_overlays": {},
+      "generation_authorized": false,
+      "still_model": "Nano Banana 2.1 (0 cr)",
+      "prompt": "Premium 3D cartoon in the HOS warm period palette. Los Alamos, New Mexico, spring 1944: the small wooden lab shack at dusk under heavy grey clouds over the pine mesa; slow push in. One continuous shot, one slow camera move, at most one small motion; hands stay still and nothing is handled. Stable warm light. No readable words or numbers anywhere. Silent. No Explorer. No Orbit.",
+      "hold_still": false,
+      "clip_model": "Veo 3.1 - Lite 8 s (5 cr)",
+      "credits_try1": 5
+    }
+  ]
+}

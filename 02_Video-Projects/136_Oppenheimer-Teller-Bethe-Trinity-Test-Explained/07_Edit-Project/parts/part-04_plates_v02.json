@@ -1,0 +1,896 @@
+{
+  "part": "04",
+  "film": "136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained",
+  "working_title": "Trinity Test Explained: Could It Ignite the Sky?",
+  "generation_authorized": false,
+  "title": "Part 04: Dawn in the Desert",
+  "version": "v02_j6868_vo_natural_v03",
+  "task": "J6868",
+  "script_file": "01_Script/trinity_test_explained_script_master_v03.md",
+  "vo_file": "02_Voiceover/hos136_long_natural_v03.wav",
+  "vo_timings": "02_Voiceover/delivery_natural_v03/WORD_TIMINGS.json",
+  "vo_duration_s": 603.565,
+  "part_window_s": [
+    373.95,
+    520.495
+  ],
+  "plates": [
+    {
+      "id": "P4:K",
+      "line": null,
+      "film_in_s": 373.25,
+      "film_out_s": 373.87,
+      "dur_s": 0.62,
+      "spoken_under_cut": "",
+      "source_kind": "chapter_or_end_card",
+      "shot_description": "Chapter card: Dawn in the Desert (case file desk)",
+      "teach_overlays": {},
+      "generation_authorized": false,
+      "credits_try1": 0
+    },
+    {
+      "id": "P4:52a",
+      "line": 52,
+      "film_in_s": 373.87,
+      "film_out_s": 378.06,
+      "dur_s": 4.19,
+      "spoken_under_cut": "On the morning of the sixteenth of July, nineteen forty-five, the",
+      "source_kind": "archive_parallax",
+      "shot_description": "Trinity 100-foot shot tower, July 1945, LANL / US Army, public domain",
+      "teach_overlays": {
+        "when": [
+          "New Mexico, 16 July 1945"
+        ]
+      },
+      "generation_authorized": false,
+      "overlay_timing": {
+        "when": {
+          "in_s": 373.87,
+          "out_s": 377.67,
+          "max_s": 3.8
+        }
+      },
+      "credits_try1": 0,
+      "backdrop": "the photograph itself, split into two depth layers in the edit with a slow push (no other plate)",
+      "archive_ref": "TRINITY_TOWER",
+      "archive_status": "TO_OPEN: open and look at the file before use (licence, crop, what it shows)"
+    },
+    {
+      "id": "P4:52b",
+      "line": 52,
+      "film_in_s": 378.06,
+      "film_out_s": 381.44,
+      "dur_s": 3.38,
+      "spoken_under_cut": "test device sat atop a hundred-foot steel tower",
+      "source_kind": "flow_still_then_veo_3_1_lite",
+      "shot_description": "The Jornada del Muerto desert, New Mexico, before dawn on 16 July 1945: a hundred-foot steel tower with a small shed at its top stands alone on flat scrubland under dark clouds; slow push in.",
+      "teach_overlays": {
+        "label": [
+          "100-FOOT TOWER"
+        ]
+      },
+      "generation_authorized": false,
+      "overlay_timing": {
+        "label": {
+          "in_s": 378.06,
+          "out_s": 381.44,
+          "max_s": 3.8
+        }
+      },
+      "still_model": "Nano Banana 2.1 (0 cr)",
+      "prompt": "Premium 3D cartoon in the HOS warm period palette. The Jornada del Muerto desert, New Mexico, before dawn on 16 July 1945: a hundred-foot steel tower with a small shed at its top stands alone on flat scrubland under dark clouds; slow push in. One continuous shot, one slow camera move, at most one small motion; hands stay still and nothing is handled. Stable warm light. No readable words or numbers anywhere. Silent. No Explorer. No Orbit.",
+      "hold_still": false,
+      "clip_model": "Veo 3.1 - Lite 8 s (5 cr)",
+      "credits_try1": 5
+    },
+    {
+      "id": "P4:52b2",
+      "line": 52,
+      "film_in_s": 381.44,
+      "film_out_s": 385.75,
+      "dur_s": 4.31,
+      "spoken_under_cut": "in New Mexico's Jornada del Muerto desert.",
+      "source_kind": "flow_still_then_veo_3_1_lite",
+      "shot_description": "The Jornada del Muerto desert, New Mexico, before dawn on 16 July 1945: the wide empty basin of scrub around the far-off tower, dark mountains on the horizon; slow pan.",
+      "teach_overlays": {
+        "when": [
+          "Jornada del Muerto"
+        ]
+      },
+      "generation_authorized": false,
+      "overlay_timing": {
+        "when": {
+          "in_s": 381.44,
+          "out_s": 385.24,
+          "max_s": 3.8
+        }
+      },
+      "still_model": "Nano Banana 2.1 (0 cr)",
+      "prompt": "Premium 3D cartoon in the HOS warm period palette. The Jornada del Muerto desert, New Mexico, before dawn on 16 July 1945: the wide empty basin of scrub around the far-off tower, dark mountains on the horizon; slow pan. One continuous shot, one slow camera move, at most one small motion; hands stay still and nothing is handled. Stable warm light. No readable words or numbers anywhere. Silent. No Explorer. No Orbit.",
+      "hold_still": false,
+      "clip_model": "Veo 3.1 - Lite 8 s (5 cr)",
+      "credits_try1": 5
+    },
+    {
+      "id": "P4:53a",
+      "line": 53,
+      "film_in_s": 385.75,
+      "film_out_s": 390.24,
+      "dur_s": 4.49,
+      "spoken_under_cut": "Scheduled for four in the morning, a fierce desert rainstorm",
+      "source_kind": "flow_still_then_veo_3_1_lite",
+      "shot_description": "New Mexico desert before dawn, 16 July 1945: rain streaks across the lone steel tower beneath dark storm clouds, a faint flicker of lightning far off; the camera holds wide.",
+      "teach_overlays": {
+        "label": [
+          "STORM DELAY"
+        ]
+      },
+      "generation_authorized": false,
+      "overlay_timing": {
+        "label": {
+          "in_s": 385.75,
+          "out_s": 389.55,
+          "max_s": 3.8
+        }
+      },
+      "still_model": "Nano Banana 2.1 (0 cr)",
+      "prompt": "Premium 3D cartoon in the HOS warm period palette. New Mexico desert before dawn, 16 July 1945: rain streaks across the lone steel tower beneath dark storm clouds, a faint flicker of lightning far off; the camera holds wide. One continuous shot, one slow camera move, at most one small motion; hands stay still and nothing is handled. Stable warm light. No readable words or numbers anywhere. Silent. No Explorer. No Orbit.",
+      "hold_still": false,
+      "clip_model": "Veo 3.1 - Lite 8 s (5 cr)",
+      "credits_try1": 5
+    },
+    {
+      "id": "P4:53b",
+      "line": 53,
+      "film_in_s": 390.24,
+      "film_out_s": 393.52,
+      "dur_s": 3.28,
+      "spoken_under_cut": "forced test director Kenneth Bainbridge to hold the",
+      "source_kind": "flow_still_then_veo_3_1_lite",
+      "shot_description": "Inside a 1945 timber-and-earth control bunker in the New Mexico desert at night: a lean American physicist in his early forties with short fair hair, in a khaki field shirt stands beside a panel of switches and a wall clock, rain on the small window behind; slow push in.",
+      "teach_overlays": {
+        "who": [
+          "Kenneth Bainbridge (1904–1996)"
+        ]
+      },
+      "generation_authorized": false,
+      "overlay_timing": {
+        "who": {
+          "in_s": 390.24,
+          "out_s": 393.52,
+          "max_s": 3.8
+        }
+      },
+      "still_model": "Nano Banana 2.1 (0 cr)",
+      "prompt": "Premium 3D cartoon in the HOS warm period palette. Inside a 1945 timber-and-earth control bunker in the New Mexico desert at night: a lean American physicist in his early forties with short fair hair, in a khaki field shirt stands beside a panel of switches and a wall clock, rain on the small window behind; slow push in. One continuous shot, one slow camera move, at most one small motion; hands stay still and nothing is handled. Stable warm light. No readable words or numbers anywhere. Silent. No Explorer. No Orbit.",
+      "hold_still": false,
+      "clip_model": "Veo 3.1 - Lite 8 s (5 cr)",
+      "credits_try1": 5
+    },
+    {
+      "id": "P4:53b2",
+      "line": 53,
+      "film_in_s": 393.52,
+      "film_out_s": 396.75,
+      "dur_s": 3.23,
+      "spoken_under_cut": "countdown for nearly ninety tense minutes.",
+      "source_kind": "flow_still_then_veo_3_1_lite",
+      "shot_description": "Inside a 1945 control bunker in the New Mexico desert at night: a round wall clock above a row of switches, rain running down the small window; the camera holds.",
+      "teach_overlays": {
+        "label": [
+          "~90-MINUTE HOLD"
+        ]
+      },
+      "generation_authorized": false,
+      "overlay_timing": {
+        "label": {
+          "in_s": 393.52,
+          "out_s": 396.75,
+          "max_s": 3.8
+        }
+      },
+      "still_model": "Nano Banana 2.1 (0 cr)",
+      "prompt": "Premium 3D cartoon in the HOS warm period palette. Inside a 1945 control bunker in the New Mexico desert at night: a round wall clock above a row of switches, rain running down the small window; the camera holds. One continuous shot, one slow camera move, at most one small motion; hands stay still and nothing is handled. Stable warm light. No readable words or numbers anywhere. Silent. No Explorer. No Orbit.",
+      "hold_still": false,
+      "clip_model": "Veo 3.1 - Lite 8 s (5 cr)",
+      "credits_try1": 5
+    },
+    {
+      "id": "P4:54a",
+      "line": 54,
+      "film_in_s": 396.75,
+      "film_out_s": 400.5,
+      "dur_s": 3.75,
+      "spoken_under_cut": "Earlier, before zero hour, Enrico",
+      "source_kind": "archive_parallax",
+      "shot_description": "Trinity Base Camp huts, 1945, LANL / US Army, public domain",
+      "teach_overlays": {
+        "when": [
+          "Base Camp, 10 miles out"
+        ]
+      },
+      "generation_authorized": false,
+      "overlay_timing": {
+        "when": {
+          "in_s": 396.75,
+          "out_s": 400.5,
+          "max_s": 3.8
+        }
+      },
+      "credits_try1": 0,
+      "backdrop": "the photograph itself, split into two depth layers in the edit with a slow push (no other plate)",
+      "archive_ref": "BASE_CAMP_1945",
+      "archive_status": "TO_OPEN: open and look at the file before use (licence, crop, what it shows)"
+    },
+    {
+      "id": "P4:54b",
+      "line": 54,
+      "film_in_s": 400.5,
+      "film_out_s": 404.74,
+      "dur_s": 4.24,
+      "spoken_under_cut": "Fermi famously offered a dark-humour side bet at Base Camp",
+      "source_kind": "flow_still_then_veo_3_1_lite",
+      "shot_description": "Base Camp in the New Mexico desert, night of 15 July 1945: a short balding Italian-born physicist in his mid-forties with a long nose, in a khaki field jacket sits at a wooden table under a hanging lamp, smiling slightly, a notebook closed in front of him; slow push in.",
+      "teach_overlays": {
+        "who": [
+          "Enrico Fermi (1901–1954)"
+        ]
+      },
+      "generation_authorized": false,
+      "overlay_timing": {
+        "who": {
+          "in_s": 400.5,
+          "out_s": 404.3,
+          "max_s": 3.8
+        }
+      },
+      "still_model": "Nano Banana 2.1 (0 cr)",
+      "prompt": "Premium 3D cartoon in the HOS warm period palette. Base Camp in the New Mexico desert, night of 15 July 1945: a short balding Italian-born physicist in his mid-forties with a long nose, in a khaki field jacket sits at a wooden table under a hanging lamp, smiling slightly, a notebook closed in front of him; slow push in. One continuous shot, one slow camera move, at most one small motion; hands stay still and nothing is handled. Stable warm light. No readable words or numbers anywhere. Silent. No Explorer. No Orbit.",
+      "hold_still": false,
+      "clip_model": "Veo 3.1 - Lite 8 s (5 cr)",
+      "credits_try1": 5
+    },
+    {
+      "id": "P4:54c",
+      "line": 54,
+      "film_in_s": 404.74,
+      "film_out_s": 408.24,
+      "dur_s": 3.5,
+      "spoken_under_cut": "ten miles away on whether the test would ignite New",
+      "source_kind": "flow_still_then_veo_3_1_lite",
+      "shot_description": "The New Mexico desert at night, July 1945, seen from Base Camp: a dark flat plain stretching ten miles to a faint point of light at the far tower; slow pan.",
+      "teach_overlays": {
+        "label": [
+          "FERMI'S SIDE BET"
+        ]
+      },
+      "generation_authorized": false,
+      "overlay_timing": {
+        "label": {
+          "in_s": 404.74,
+          "out_s": 408.24,
+          "max_s": 3.8
+        }
+      },
+      "still_model": "Nano Banana 2.1 (0 cr)",
+      "prompt": "Premium 3D cartoon in the HOS warm period palette. The New Mexico desert at night, July 1945, seen from Base Camp: a dark flat plain stretching ten miles to a faint point of light at the far tower; slow pan. One continuous shot, one slow camera move, at most one small motion; hands stay still and nothing is handled. Stable warm light. No readable words or numbers anywhere. Silent. No Explorer. No Orbit.",
+      "hold_still": false,
+      "clip_model": "Veo 3.1 - Lite 8 s (5 cr)",
+      "credits_try1": 5
+    },
+    {
+      "id": "P4:54c2",
+      "line": 54,
+      "film_in_s": 408.24,
+      "film_out_s": 411.52,
+      "dur_s": 3.28,
+      "spoken_under_cut": "Mexico or the entire planet.",
+      "source_kind": "flow_still_then_veo_3_1_lite",
+      "shot_description": "Earth seen from high orbit at night today, the thin blue band of atmosphere calm over dark land; slow drift.",
+      "teach_overlays": {},
+      "generation_authorized": false,
+      "still_model": "Nano Banana 2.1 (0 cr)",
+      "prompt": "Premium 3D cartoon in the HOS warm period palette. Earth seen from high orbit at night today, the thin blue band of atmosphere calm over dark land; slow drift. One continuous shot, one slow camera move, at most one small motion; hands stay still and nothing is handled. Stable warm light. No readable words or numbers anywhere. Silent. No Explorer. No Orbit.",
+      "hold_still": false,
+      "clip_model": "Veo 3.1 - Lite 8 s (5 cr)",
+      "credits_try1": 5
+    },
+    {
+      "id": "P4:55a",
+      "line": 55,
+      "film_in_s": 411.52,
+      "film_out_s": 414.4,
+      "dur_s": 2.88,
+      "spoken_under_cut": "Bainbridge was furious he knew",
+      "source_kind": "flow_still_then_veo_3_1_lite",
+      "shot_description": "Base Camp, New Mexico, night of 15 July 1945: a lean American physicist in his early forties with short fair hair, in a khaki field shirt frowns across a wooden table in lamplight, arms folded; slow push in.",
+      "teach_overlays": {},
+      "generation_authorized": false,
+      "still_model": "Nano Banana 2.1 (0 cr)",
+      "prompt": "Premium 3D cartoon in the HOS warm period palette. Base Camp, New Mexico, night of 15 July 1945: a lean American physicist in his early forties with short fair hair, in a khaki field shirt frowns across a wooden table in lamplight, arms folded; slow push in. One continuous shot, one slow camera move, at most one small motion; hands stay still and nothing is handled. Stable warm light. No readable words or numbers anywhere. Silent. No Explorer. No Orbit.",
+      "hold_still": false,
+      "clip_model": "Veo 3.1 - Lite 8 s (5 cr)",
+      "credits_try1": 5
+    },
+    {
+      "id": "P4:55b",
+      "line": 55,
+      "film_in_s": 414.4,
+      "film_out_s": 420.0,
+      "dur_s": 5.6,
+      "spoken_under_cut": "the math had settled the sky question, and worried Fermi's joke was spooking the guards.",
+      "source_kind": "flow_still_then_veo_3_1_lite",
+      "shot_description": "Base Camp, New Mexico, July 1945: two soldiers in 1940s army uniforms stand guard by a jeep under a dark sky, glancing at each other; the camera holds.",
+      "teach_overlays": {},
+      "generation_authorized": false,
+      "still_model": "Nano Banana 2.1 (0 cr)",
+      "prompt": "Premium 3D cartoon in the HOS warm period palette. Base Camp, New Mexico, July 1945: two soldiers in 1940s army uniforms stand guard by a jeep under a dark sky, glancing at each other; the camera holds. One continuous shot, one slow camera move, at most one small motion; hands stay still and nothing is handled. Stable warm light. No readable words or numbers anywhere. Silent. No Explorer. No Orbit.",
+      "hold_still": false,
+      "clip_model": "Veo 3.1 - Lite 8 s (5 cr)",
+      "credits_try1": 5
+    },
+    {
+      "id": "P4:56a",
+      "line": 56,
+      "film_in_s": 420.0,
+      "film_out_s": 423.52,
+      "dur_s": 3.52,
+      "spoken_under_cut": "Then, at five twenty-nine in the morning,",
+      "source_kind": "flow_still_then_veo_3_1_lite",
+      "shot_description": "Inside the 1945 New Mexico control bunker: a round wall clock reads 5:29 in dim light above a row of switches; the camera holds, then eases in.",
+      "teach_overlays": {
+        "when": [
+          "5:29 a.m."
+        ]
+      },
+      "generation_authorized": false,
+      "overlay_timing": {
+        "when": {
+          "in_s": 420.0,
+          "out_s": 423.52,
+          "max_s": 3.8
+        }
+      },
+      "still_model": "Nano Banana 2.1 (0 cr)",
+      "prompt": "Premium 3D cartoon in the HOS warm period palette. Inside the 1945 New Mexico control bunker: a round wall clock reads 5:29 in dim light above a row of switches; the camera holds, then eases in. One continuous shot, one slow camera move, at most one small motion; hands stay still and nothing is handled. Stable warm light. No readable words or numbers anywhere. Silent. No Explorer. No Orbit.",
+      "hold_still": false,
+      "clip_model": "Veo 3.1 - Lite 8 s (5 cr)",
+      "credits_try1": 5
+    },
+    {
+      "id": "P4:56b",
+      "line": 56,
+      "film_in_s": 423.52,
+      "film_out_s": 427.56,
+      "dur_s": 4.04,
+      "spoken_under_cut": "the rain cleared and the countdown reached zero.",
+      "source_kind": "flow_still_then_veo_3_1_lite",
+      "shot_description": "The New Mexico desert just before dawn, 16 July 1945: the storm clouds break apart and a few stars show above the lone tower; slow tilt up.",
+      "teach_overlays": {},
+      "generation_authorized": false,
+      "still_model": "Nano Banana 2.1 (0 cr)",
+      "prompt": "Premium 3D cartoon in the HOS warm period palette. The New Mexico desert just before dawn, 16 July 1945: the storm clouds break apart and a few stars show above the lone tower; slow tilt up. One continuous shot, one slow camera move, at most one small motion; hands stay still and nothing is handled. Stable warm light. No readable words or numbers anywhere. Silent. No Explorer. No Orbit.",
+      "hold_still": false,
+      "clip_model": "Veo 3.1 - Lite 8 s (5 cr)",
+      "credits_try1": 5
+    },
+    {
+      "id": "P4:57a",
+      "line": 57,
+      "film_in_s": 427.56,
+      "film_out_s": 432.64,
+      "dur_s": 5.08,
+      "spoken_under_cut": "Imagine holding dark welding glass up to your face ten",
+      "source_kind": "flow_still_then_veo_3_1_lite",
+      "shot_description": "Base Camp, New Mexico, before dawn on 16 July 1945: a row of observers seen from behind, lying on the sand facing away from the distant tower, dark glass in hand; the camera holds wide.",
+      "teach_overlays": {},
+      "generation_authorized": false,
+      "still_model": "Nano Banana 2.1 (0 cr)",
+      "prompt": "Premium 3D cartoon in the HOS warm period palette. Base Camp, New Mexico, before dawn on 16 July 1945: a row of observers seen from behind, lying on the sand facing away from the distant tower, dark glass in hand; the camera holds wide. One continuous shot, one slow camera move, at most one small motion; hands stay still and nothing is handled. Stable warm light. No readable words or numbers anywhere. Silent. No Explorer. No Orbit.",
+      "hold_still": false,
+      "clip_model": "Veo 3.1 - Lite 8 s (5 cr)",
+      "credits_try1": 5
+    },
+    {
+      "id": "P4:57b",
+      "line": 57,
+      "film_in_s": 432.64,
+      "film_out_s": 435.9,
+      "dur_s": 3.26,
+      "spoken_under_cut": "miles away in pitch blackness, when the",
+      "source_kind": "archive_parallax",
+      "shot_description": "Trinity fireball about 0.016 s after detonation, Berlyn Brixner / LANL, US government, public domain",
+      "teach_overlays": {
+        "fact": [
+          "Brighter than noon"
+        ]
+      },
+      "generation_authorized": false,
+      "overlay_timing": {
+        "fact": {
+          "in_s": 432.64,
+          "out_s": 435.9,
+          "max_s": 3.8
+        }
+      },
+      "credits_try1": 0,
+      "backdrop": "the photograph itself, split into two depth layers in the edit with a slow push (no other plate)",
+      "archive_ref": "TRINITY_FIREBALL_016S",
+      "archive_status": "TO_OPEN: open and look at the file before use (licence, crop, what it shows)"
+    },
+    {
+      "id": "P4:57b2",
+      "line": 57,
+      "film_in_s": 435.9,
+      "film_out_s": 439.41,
+      "dur_s": 3.51,
+      "spoken_under_cut": "whole desert suddenly turns brighter than noon.",
+      "source_kind": "flow_still_then_veo_3_1_lite",
+      "shot_description": "The New Mexico desert at dawn, 16 July 1945, seen from ten miles away: the whole empty plain and the far mountains lit bright gold as if at noon, no people; the camera holds wide.",
+      "teach_overlays": {},
+      "generation_authorized": false,
+      "still_model": "Nano Banana 2.1 (0 cr)",
+      "prompt": "Premium 3D cartoon in the HOS warm period palette. The New Mexico desert at dawn, 16 July 1945, seen from ten miles away: the whole empty plain and the far mountains lit bright gold as if at noon, no people; the camera holds wide. One continuous shot, one slow camera move, at most one small motion; hands stay still and nothing is handled. Stable warm light. No readable words or numbers anywhere. Silent. No Explorer. No Orbit.",
+      "hold_still": false,
+      "clip_model": "Veo 3.1 - Lite 8 s (5 cr)",
+      "credits_try1": 5
+    },
+    {
+      "id": "P4:58a",
+      "line": 58,
+      "film_in_s": 439.41,
+      "film_out_s": 441.86,
+      "dur_s": 2.45,
+      "spoken_under_cut": "What would you hear first?",
+      "source_kind": "flow_still_then_veo_3_1_lite",
+      "shot_description": "The New Mexico desert at dawn, 16 July 1945: a far-off glow lights the whole plain gold and empty, total stillness; the camera holds.",
+      "teach_overlays": {},
+      "generation_authorized": false,
+      "still_model": "Nano Banana 2.1 (0 cr)",
+      "prompt": "Premium 3D cartoon in the HOS warm period palette. The New Mexico desert at dawn, 16 July 1945: a far-off glow lights the whole plain gold and empty, total stillness; the camera holds. One continuous shot, one slow camera move, at most one small motion; hands stay still and nothing is handled. Stable warm light. No readable words or numbers anywhere. Silent. No Explorer. No Orbit.",
+      "hold_still": false,
+      "clip_model": "Veo 3.1 - Lite 8 s (5 cr)",
+      "credits_try1": 5
+    },
+    {
+      "id": "P4:59a",
+      "line": 59,
+      "film_in_s": 441.86,
+      "film_out_s": 446.96,
+      "dur_s": 5.1,
+      "spoken_under_cut": "Nothing at all just silent, radiant heat on your cheeks.",
+      "source_kind": "flow_still_then_veo_3_1_lite",
+      "shot_description": "Base Camp, New Mexico, 16 July 1945: warm gold light washes over an empty wooden table and a canvas tent wall, nothing moving; slow push in.",
+      "teach_overlays": {
+        "label": [
+          "SILENT HEAT FIRST"
+        ]
+      },
+      "generation_authorized": false,
+      "overlay_timing": {
+        "label": {
+          "in_s": 441.86,
+          "out_s": 445.66,
+          "max_s": 3.8
+        }
+      },
+      "still_model": "Nano Banana 2.1 (0 cr)",
+      "prompt": "Premium 3D cartoon in the HOS warm period palette. Base Camp, New Mexico, 16 July 1945: warm gold light washes over an empty wooden table and a canvas tent wall, nothing moving; slow push in. One continuous shot, one slow camera move, at most one small motion; hands stay still and nothing is handled. Stable warm light. No readable words or numbers anywhere. Silent. No Explorer. No Orbit.",
+      "hold_still": false,
+      "clip_model": "Veo 3.1 - Lite 8 s (5 cr)",
+      "credits_try1": 5
+    },
+    {
+      "id": "P4:60a",
+      "line": 60,
+      "film_in_s": 446.96,
+      "film_out_s": 450.48,
+      "dur_s": 3.52,
+      "spoken_under_cut": "Forty seconds later, the air blast finally",
+      "source_kind": "code_graphic",
+      "shot_description": "Own house diagram: a map line ten miles long from the tower to Base Camp; a pressure ring travels along it while a clock counts to 40 s.",
+      "teach_overlays": {
+        "data": [
+          "~40 s to cross 10 miles"
+        ]
+      },
+      "generation_authorized": false,
+      "overlay_timing": {
+        "data": {
+          "in_s": 446.96,
+          "out_s": 450.48,
+          "max_s": 3.8
+        }
+      },
+      "credits_try1": 0,
+      "backdrop": "full-frame house diagram on the moving period-paper texture of the house code-graphic kit"
+    },
+    {
+      "id": "P4:60a2",
+      "line": 60,
+      "film_in_s": 450.48,
+      "film_out_s": 453.47,
+      "dur_s": 2.99,
+      "spoken_under_cut": "crossed those ten miles to Base Camp.",
+      "source_kind": "code_graphic",
+      "shot_description": "Same diagram, next step: the pressure ring reaches the Base Camp dot and the clock stops at 40 s.",
+      "teach_overlays": {},
+      "generation_authorized": false,
+      "credits_try1": 0,
+      "backdrop": "full-frame house diagram on the moving period-paper texture of the house code-graphic kit"
+    },
+    {
+      "id": "P4:61a",
+      "line": 61,
+      "film_in_s": 453.47,
+      "film_out_s": 457.54,
+      "dur_s": 4.07,
+      "spoken_under_cut": "Separately from his pre-shot joke, Fermi was ready",
+      "source_kind": "flow_still_then_veo_3_1_lite",
+      "shot_description": "Base Camp, New Mexico, dawn on 16 July 1945: a short balding Italian-born physicist in his mid-forties with a long nose, in a khaki field jacket stands on open sand in the gold light, looking calmly toward the horizon, notebook in his other hand; slow push in.",
+      "teach_overlays": {},
+      "generation_authorized": false,
+      "still_model": "Nano Banana 2.1 (0 cr)",
+      "prompt": "Premium 3D cartoon in the HOS warm period palette. Base Camp, New Mexico, dawn on 16 July 1945: a short balding Italian-born physicist in his mid-forties with a long nose, in a khaki field jacket stands on open sand in the gold light, looking calmly toward the horizon, notebook in his other hand; slow push in. One continuous shot, one slow camera move, at most one small motion; hands stay still and nothing is handled. Stable warm light. No readable words or numbers anywhere. Silent. No Explorer. No Orbit.",
+      "hold_still": false,
+      "clip_model": "Veo 3.1 - Lite 8 s (5 cr)",
+      "credits_try1": 5
+    },
+    {
+      "id": "P4:61b",
+      "line": 61,
+      "film_in_s": 457.54,
+      "film_out_s": 460.58,
+      "dur_s": 3.04,
+      "spoken_under_cut": "with the simplest instrument in physics:",
+      "source_kind": "flow_still_then_veo_3_1_lite",
+      "shot_description": "Close-up, Base Camp, New Mexico, July 1945: an open notebook on a wooden table with a few small torn paper scraps already lying beside it in gold dawn light; the camera holds.",
+      "teach_overlays": {
+        "label": [
+          "PAPER SCRAPS"
+        ]
+      },
+      "generation_authorized": false,
+      "overlay_timing": {
+        "label": {
+          "in_s": 457.54,
+          "out_s": 460.58,
+          "max_s": 3.8
+        }
+      },
+      "still_model": "Nano Banana 2.1 (0 cr)",
+      "prompt": "Premium 3D cartoon in the HOS warm period palette. Close-up, Base Camp, New Mexico, July 1945: an open notebook on a wooden table with a few small torn paper scraps already lying beside it in gold dawn light; the camera holds. One continuous shot, one slow camera move, at most one small motion; hands stay still and nothing is handled. Stable warm light. No readable words or numbers anywhere. Silent. No Explorer. No Orbit.",
+      "hold_still": true,
+      "clip_model": null,
+      "credits_try1": 0,
+      "edit_motion": "still frame with a slow push in the edit; the still already shows the action (J6620 rule)"
+    },
+    {
+      "id": "P4:61b2",
+      "line": 61,
+      "film_in_s": 460.58,
+      "film_out_s": 464.67,
+      "dur_s": 4.09,
+      "spoken_under_cut": "tiny scraps of paper torn from his notebook.",
+      "source_kind": "flow_still_then_veo_3_1_lite",
+      "shot_description": "Base Camp, New Mexico, dawn on 16 July 1945: close-up of a handful of tiny white paper scraps resting on an open notebook page in gold light; the camera holds.",
+      "teach_overlays": {},
+      "generation_authorized": false,
+      "still_model": "Nano Banana 2.1 (0 cr)",
+      "prompt": "Premium 3D cartoon in the HOS warm period palette. Base Camp, New Mexico, dawn on 16 July 1945: close-up of a handful of tiny white paper scraps resting on an open notebook page in gold light; the camera holds. One continuous shot, one slow camera move, at most one small motion; hands stay still and nothing is handled. Stable warm light. No readable words or numbers anywhere. Silent. No Explorer. No Orbit.",
+      "hold_still": true,
+      "clip_model": null,
+      "credits_try1": 0,
+      "edit_motion": "still frame with a slow push in the edit; the still already shows the action (J6620 rule)"
+    },
+    {
+      "id": "P4:62a",
+      "line": 62,
+      "film_in_s": 464.67,
+      "film_out_s": 467.56,
+      "dur_s": 2.89,
+      "spoken_under_cut": "Standing in still air, he dropped",
+      "source_kind": "flow_still_then_veo_3_1_lite",
+      "shot_description": "Base Camp, New Mexico, dawn on 16 July 1945: a handful of tiny white paper scraps hang in still air at chest height above packed sand, gold light behind; the camera holds.",
+      "teach_overlays": {},
+      "generation_authorized": false,
+      "still_model": "Nano Banana 2.1 (0 cr)",
+      "prompt": "Premium 3D cartoon in the HOS warm period palette. Base Camp, New Mexico, dawn on 16 July 1945: a handful of tiny white paper scraps hang in still air at chest height above packed sand, gold light behind; the camera holds. One continuous shot, one slow camera move, at most one small motion; hands stay still and nothing is handled. Stable warm light. No readable words or numbers anywhere. Silent. No Explorer. No Orbit.",
+      "hold_still": true,
+      "clip_model": null,
+      "credits_try1": 0,
+      "edit_motion": "still frame with a slow push in the edit; the still already shows the action (J6620 rule)"
+    },
+    {
+      "id": "P4:62a2",
+      "line": 62,
+      "film_in_s": 467.56,
+      "film_out_s": 470.71,
+      "dur_s": 3.15,
+      "spoken_under_cut": "them from about six feet high before,",
+      "source_kind": "code_graphic",
+      "shot_description": "Own house diagram: a stick-figure height marker of about six feet with scraps drawn falling straight down beside it.",
+      "teach_overlays": {
+        "scale": [
+          "~6 ft drop"
+        ]
+      },
+      "generation_authorized": false,
+      "overlay_timing": {
+        "scale": {
+          "in_s": 467.56,
+          "out_s": 470.71,
+          "max_s": 3.8
+        }
+      },
+      "credits_try1": 0,
+      "backdrop": "full-frame house diagram on the moving period-paper texture of the house code-graphic kit"
+    },
+    {
+      "id": "P4:62b",
+      "line": 62,
+      "film_in_s": 470.71,
+      "film_out_s": 474.11,
+      "dur_s": 3.4,
+      "spoken_under_cut": "during, and after the wave passed.",
+      "source_kind": "code_graphic",
+      "shot_description": "Own house diagram: scraps fall straight down from about six feet before the wave, side by side with the same drop during and after.",
+      "teach_overlays": {
+        "scale": [
+          "dropped from ~6 ft"
+        ]
+      },
+      "generation_authorized": false,
+      "overlay_timing": {
+        "scale": {
+          "in_s": 470.71,
+          "out_s": 474.11,
+          "max_s": 3.8
+        }
+      },
+      "credits_try1": 0,
+      "backdrop": "full-frame house diagram on the moving period-paper texture of the house code-graphic kit"
+    },
+    {
+      "id": "P4:63a",
+      "line": 63,
+      "film_in_s": 474.11,
+      "film_out_s": 478.22,
+      "dur_s": 4.11,
+      "spoken_under_cut": "As the shockwave swept past, the falling scraps",
+      "source_kind": "code_graphic",
+      "shot_description": "Same diagram, next step: the shockwave line sweeps past and the falling scraps shift sideways.",
+      "teach_overlays": {},
+      "generation_authorized": false,
+      "credits_try1": 0,
+      "backdrop": "full-frame house diagram on the moving period-paper texture of the house code-graphic kit"
+    },
+    {
+      "id": "P4:63b",
+      "line": 63,
+      "film_in_s": 478.22,
+      "film_out_s": 482.44,
+      "dur_s": 4.22,
+      "spoken_under_cut": "jumped horizontally by roughly two and a half metres",
+      "source_kind": "code_graphic",
+      "shot_description": "Same diagram: a measured arrow along the sand shows the scraps landed about two and a half metres away, beside a small sofa outline for scale.",
+      "teach_overlays": {
+        "data": [
+          "~2.5 m sideways"
+        ]
+      },
+      "generation_authorized": false,
+      "overlay_timing": {
+        "data": {
+          "in_s": 478.22,
+          "out_s": 482.02,
+          "max_s": 3.8
+        }
+      },
+      "credits_try1": 0,
+      "backdrop": "full-frame house diagram on the moving period-paper texture of the house code-graphic kit"
+    },
+    {
+      "id": "P4:63b2",
+      "line": 63,
+      "film_in_s": 482.44,
+      "film_out_s": 485.13,
+      "dur_s": 2.69,
+      "spoken_under_cut": "about the length of a small sofa.",
+      "source_kind": "flow_still_then_veo_3_1_lite",
+      "shot_description": "A plain 1940s American living room in daylight: a small two-seat sofa against a wall, no people; slow push in.",
+      "teach_overlays": {
+        "scale": [
+          "about a small sofa"
+        ]
+      },
+      "generation_authorized": false,
+      "overlay_timing": {
+        "scale": {
+          "in_s": 482.44,
+          "out_s": 485.13,
+          "max_s": 3.8
+        }
+      },
+      "still_model": "Nano Banana 2.1 (0 cr)",
+      "prompt": "Premium 3D cartoon in the HOS warm period palette. A plain 1940s American living room in daylight: a small two-seat sofa against a wall, no people; slow push in. One continuous shot, one slow camera move, at most one small motion; hands stay still and nothing is handled. Stable warm light. No readable words or numbers anywhere. Silent. No Explorer. No Orbit.",
+      "hold_still": false,
+      "clip_model": "Veo 3.1 - Lite 8 s (5 cr)",
+      "credits_try1": 5
+    },
+    {
+      "id": "P4:64a",
+      "line": 64,
+      "film_in_s": 485.13,
+      "film_out_s": 488.0,
+      "dur_s": 2.87,
+      "spoken_under_cut": "From that single number, Fermi",
+      "source_kind": "flow_still_then_veo_3_1_lite",
+      "shot_description": "Base Camp, New Mexico, 1945: a notebook page with a short hand-written sum lies on a wooden table beside a pencil in morning light; slow push in.",
+      "teach_overlays": {},
+      "generation_authorized": false,
+      "still_model": "Nano Banana 2.1 (0 cr)",
+      "prompt": "Premium 3D cartoon in the HOS warm period palette. Base Camp, New Mexico, 1945: a notebook page with a short hand-written sum lies on a wooden table beside a pencil in morning light; slow push in. One continuous shot, one slow camera move, at most one small motion; hands stay still and nothing is handled. Stable warm light. No readable words or numbers anywhere. Silent. No Explorer. No Orbit.",
+      "hold_still": false,
+      "clip_model": "Veo 3.1 - Lite 8 s (5 cr)",
+      "credits_try1": 5
+    },
+    {
+      "id": "P4:64b",
+      "line": 64,
+      "film_in_s": 488.0,
+      "film_out_s": 493.97,
+      "dur_s": 5.97,
+      "spoken_under_cut": "immediately estimated a blast equal to ten thousand tons of TNT.",
+      "source_kind": "code_graphic",
+      "shot_description": "Own house diagram: one number in, one estimate out: 10,000 tons of TNT.",
+      "teach_overlays": {
+        "data": [
+          "~10 kilotons (Fermi)"
+        ]
+      },
+      "generation_authorized": false,
+      "overlay_timing": {
+        "data": {
+          "in_s": 488.0,
+          "out_s": 491.8,
+          "max_s": 3.8
+        }
+      },
+      "credits_try1": 0,
+      "backdrop": "full-frame house diagram on the moving period-paper texture of the house code-graphic kit"
+    },
+    {
+      "id": "P4:65a",
+      "line": 65,
+      "film_in_s": 493.97,
+      "film_out_s": 499.08,
+      "dur_s": 5.11,
+      "spoken_under_cut": "Later measurements put the full yield near twenty-one kilotons",
+      "source_kind": "code_graphic",
+      "shot_description": "Same diagram, next step: a second bar for the full yield, near 21 kilotons.",
+      "teach_overlays": {
+        "data": [
+          "~21 kilotons (later)"
+        ]
+      },
+      "generation_authorized": false,
+      "overlay_timing": {
+        "data": {
+          "in_s": 493.97,
+          "out_s": 497.77,
+          "max_s": 3.8
+        }
+      },
+      "credits_try1": 0,
+      "backdrop": "full-frame house diagram on the moving period-paper texture of the house code-graphic kit"
+    },
+    {
+      "id": "P4:65b",
+      "line": 65,
+      "film_in_s": 499.08,
+      "film_out_s": 504.54,
+      "dur_s": 5.46,
+      "spoken_under_cut": "and a modern Los Alamos re-analysis near twenty-five kilotons",
+      "source_kind": "code_graphic",
+      "shot_description": "Same diagram: a third bar for the modern Los Alamos re-analysis, near 25 kilotons.",
+      "teach_overlays": {
+        "data": [
+          "~25 kilotons (re-analysis)"
+        ]
+      },
+      "generation_authorized": false,
+      "overlay_timing": {
+        "data": {
+          "in_s": 499.08,
+          "out_s": 502.88,
+          "max_s": 3.8
+        }
+      },
+      "credits_try1": 0,
+      "backdrop": "full-frame house diagram on the moving period-paper texture of the house code-graphic kit"
+    },
+    {
+      "id": "P4:65c",
+      "line": 65,
+      "film_in_s": 504.54,
+      "film_out_s": 508.22,
+      "dur_s": 3.68,
+      "spoken_under_cut": "because Fermi's scraps measured only the air blast,",
+      "source_kind": "code_graphic",
+      "shot_description": "Same diagram: the energy splits into air blast (the part the scraps measured) and light and heat (the part they could not).",
+      "teach_overlays": {
+        "label": [
+          "ONLY THE BLAST"
+        ]
+      },
+      "generation_authorized": false,
+      "overlay_timing": {
+        "label": {
+          "in_s": 504.54,
+          "out_s": 508.22,
+          "max_s": 3.8
+        }
+      },
+      "credits_try1": 0,
+      "backdrop": "full-frame house diagram on the moving period-paper texture of the house code-graphic kit"
+    },
+    {
+      "id": "P4:65c2",
+      "line": 65,
+      "film_in_s": 508.22,
+      "film_out_s": 512.38,
+      "dur_s": 4.16,
+      "spoken_under_cut": "not the energy carried away as light and heat.",
+      "source_kind": "code_graphic",
+      "shot_description": "Same diagram: the light and heat share glows larger than the blast share.",
+      "teach_overlays": {},
+      "generation_authorized": false,
+      "credits_try1": 0,
+      "backdrop": "full-frame house diagram on the moving period-paper texture of the house code-graphic kit"
+    },
+    {
+      "id": "P4:66a",
+      "line": 66,
+      "film_in_s": 512.38,
+      "film_out_s": 515.3,
+      "dur_s": 2.92,
+      "spoken_under_cut": "Even so, with nothing but",
+      "source_kind": "flow_still_then_veo_3_1_lite",
+      "shot_description": "Base Camp, New Mexico, 1945: a few small paper scraps rest on packed sand in low morning sun; slow push in.",
+      "teach_overlays": {},
+      "generation_authorized": false,
+      "still_model": "Nano Banana 2.1 (0 cr)",
+      "prompt": "Premium 3D cartoon in the HOS warm period palette. Base Camp, New Mexico, 1945: a few small paper scraps rest on packed sand in low morning sun; slow push in. One continuous shot, one slow camera move, at most one small motion; hands stay still and nothing is handled. Stable warm light. No readable words or numbers anywhere. Silent. No Explorer. No Orbit.",
+      "hold_still": true,
+      "clip_model": null,
+      "credits_try1": 0,
+      "edit_motion": "still frame with a slow push in the edit; the still already shows the action (J6620 rule)"
+    },
+    {
+      "id": "P4:66b",
+      "line": 66,
+      "film_in_s": 515.3,
+      "film_out_s": 520.495,
+      "dur_s": 5.195,
+      "spoken_under_cut": "torn paper, he nailed the right order of magnitude in seconds.",
+      "source_kind": "code_graphic",
+      "shot_description": "Own house diagram: 10 kt beside 21 kt on a scale of powers of ten; both land in the same box.",
+      "teach_overlays": {
+        "label": [
+          "RIGHT ORDER OF MAGNITUDE"
+        ]
+      },
+      "generation_authorized": false,
+      "overlay_timing": {
+        "label": {
+          "in_s": 515.3,
+          "out_s": 519.1,
+          "max_s": 3.8
+        }
+      },
+      "credits_try1": 0,
+      "backdrop": "full-frame house diagram on the moving period-paper texture of the house code-graphic kit"
+    }
+  ]
+}

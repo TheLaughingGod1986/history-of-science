@@ -1,0 +1,158 @@
+{
+  "film": "136",
+  "slug": "136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained",
+  "version": "v02_j6868",
+  "task": "J6868",
+  "supersedes": "PICTURE_PLAN_v01.json (pre-VO, 42 rows)",
+  "status": "V02_AWAITS_ARCHIVE_OPENS_INDEPENDENT_REVIEW_AND_CHIEF_PRICE_PASS",
+  "generation_authorized": false,
+  "script_file": "01_Script/trinity_test_explained_script_master_v03.md",
+  "script_sha256": "0e4702c4186a659b4449a97f9854367e901a84191ac424e8ec920cf3b55ec5cb",
+  "vo": {
+    "wav": "02_Voiceover/hos136_long_natural_v03.wav",
+    "wav_sha256": "efd4c297e84acf5ab80cba004bc79382347a19c2c822f5abcc87f00f2948797e",
+    "duration_s": 603.565,
+    "timings": "02_Voiceover/delivery_natural_v03/WORD_TIMINGS.json",
+    "timings_sha256": "9abd72f6dfc5ad3c92b02e9976782029a762f4d49dc73117594256a7e193feca"
+  },
+  "edit_timeline": {
+    "insert_s_per_part_join": 0.8,
+    "card_edit_s": 1.5,
+    "edit_duration_s": 610.765
+  },
+  "rules": [
+    "a picture for every line (every one of the 73 lines starts its own cut)",
+    "labels four words or fewer",
+    "text cards at most 3.8 s",
+    "no blur or slow motion behind diagrams (paper texture or a darkened clip at normal speed)",
+    "two cuts from one clip only when adjacent",
+    "every Flow prompt names its year and place and no real person",
+    "one slow camera move and at most one small motion; nothing handled; held stills where the still shows the action",
+    "no people shown harmed; the fireball only as archive, never over people; weapon diagrams conceptual, no dimensions"
+  ],
+  "archive": {
+    "TRINITY_FIREBALL_016S": {
+      "wanted": "Trinity fireball about 0.016 s after detonation, Berlyn Brixner / LANL, US government, public domain",
+      "rows": [
+        "P4:57b"
+      ],
+      "status": "TO_OPEN"
+    },
+    "TRINITY_TOWER": {
+      "wanted": "Trinity 100-foot shot tower, July 1945, LANL / US Army, public domain",
+      "rows": [
+        "P4:52a"
+      ],
+      "status": "TO_OPEN"
+    },
+    "LA602_COVER": {
+      "wanted": "Los Alamos report LA-602 cover sheet, August 1946 (declassified), US government, public domain",
+      "rows": [
+        "P2:29b",
+        "P2:30a"
+      ],
+      "status": "TO_OPEN"
+    },
+    "LOS_ALAMOS_1940S": {
+      "wanted": "Los Alamos technical area from the air, mid-1940s, LANL, public domain",
+      "rows": [
+        "P3:35a"
+      ],
+      "status": "TO_OPEN"
+    },
+    "TRINITITE": {
+      "wanted": "trinitite sample, green glass from the Trinity site, Commons free licence",
+      "rows": [
+        "P5:67b"
+      ],
+      "status": "TO_OPEN"
+    },
+    "BASE_CAMP_1945": {
+      "wanted": "Trinity Base Camp huts, 1945, LANL / US Army, public domain",
+      "rows": [
+        "P4:54a"
+      ],
+      "status": "TO_OPEN"
+    },
+    "TRINITY_CLOUD": {
+      "wanted": "Trinity cloud rising, seconds after detonation, LANL, public domain",
+      "rows": [
+        "P5:67a"
+      ],
+      "status": "TO_OPEN"
+    }
+  },
+  "pricing": {
+    "source": "Last live Flow price read 22 Dec 2026 (137 FLOW_PRICING_LIVE_2026-12-22_J6232.json): Nano Banana 2.1 still 0 cr; Veo 3.1 - Lite 5 cr per 8 s clip. Re-read live before the first mint.",
+    "gbp": 0,
+    "stills_0cr": 85,
+    "lite_clips_try1": 79,
+    "credits_try1": 395,
+    "retry_rule": "one retry in four clips (one retry per row at most, for a fault you can name)",
+    "retries": 20,
+    "retry_credits": 100,
+    "credits_total_with_retries": 495,
+    "omni": "none planned"
+  },
+  "totals": {
+    "flow_still_then_veo_3_1_lite": 85,
+    "code_graphic": 61,
+    "chapter_or_end_card": 5,
+    "archive_parallax": 8,
+    "cuts_on_words": 154,
+    "flow_stills_0cr": 85,
+    "lite_clips": 79,
+    "held_stills_no_clip": 6
+  },
+  "flags": [
+    "P1:03a 1.63 s (under 2 s: a short line or clause; holds on its own words)",
+    "P2:29b2 1.83 s (under 2 s: a short line or clause; holds on its own words)",
+    "P2:31a 1.75 s (under 2 s: a short line or clause; holds on its own words)",
+    "P2:32a 1.31 s (under 2 s: a short line or clause; holds on its own words)",
+    "P2:33a 1.29 s (under 2 s: a short line or clause; holds on its own words)",
+    "P3:43a 1.26 s (under 2 s: a short line or clause; holds on its own words)",
+    "P5:71d2 1.92 s (under 2 s: a short line or clause; holds on its own words)"
+  ],
+  "parts": [
+    {
+      "part": "01",
+      "title": "The Chalkboard Scare",
+      "film_in_s": 0.0,
+      "film_out_s": 92.96,
+      "cuts": 23,
+      "board": "parts/part-01_plates_v02.json"
+    },
+    {
+      "part": "02",
+      "title": "Checking the Sky",
+      "film_in_s": 93.66,
+      "film_out_s": 235.82,
+      "cuts": 38,
+      "board": "parts/part-02_plates_v02.json"
+    },
+    {
+      "part": "03",
+      "title": "The Plutonium Trap",
+      "film_in_s": 236.52,
+      "film_out_s": 373.25,
+      "cuts": 35,
+      "board": "parts/part-03_plates_v02.json"
+    },
+    {
+      "part": "04",
+      "title": "Dawn in the Desert",
+      "film_in_s": 373.95,
+      "film_out_s": 520.495,
+      "cuts": 39,
+      "board": "parts/part-04_plates_v02.json"
+    },
+    {
+      "part": "05",
+      "title": "What the Equations Proved",
+      "film_in_s": 521.195,
+      "film_out_s": 603.565,
+      "cuts": 24,
+      "board": "parts/part-05_plates_v02.json"
+    }
+  ]
+}
