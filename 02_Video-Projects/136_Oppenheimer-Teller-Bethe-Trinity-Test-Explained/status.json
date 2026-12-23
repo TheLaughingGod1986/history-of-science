@@ -79,10 +79,13 @@
     "thumbnails": {
       "state": "doing",
       "due": "2027-01-02",
-      "owner": "gemini",
-      "since": "2026-12-23",
+      "owner": "claudecode",
+      "since": "2026-12-23T17:10Z",
       "underway": false,
-      "waiting": "Three 1280x720 thumbnail options queued from 08_Thumbnail/THUMBNAIL_BRIEF_v01.md (0 cr), then non-maker phone check"
+      "waiting": "non-maker phone-size check beside best performers and Chief pick/merge (J6886)",
+      "left": "non-maker check and Chief pick",
+      "eta": "2026-12-24",
+      "note": "J6886 (claudecode after gemini setup, 23 Dec 2026): 3 distinct 1280x720 options (A AIR ON/FIRE?, B MEASURED BY/PAPER, C ZERO/CHANCE?) minted at 0 Flow credits (9980->9980, GBP 0), composited in Pillow, verified and saved to studio-live with SHA-256; parked for non-maker phone check & Chief pick."
     },
     "ben_ok": {
       "state": "todo",

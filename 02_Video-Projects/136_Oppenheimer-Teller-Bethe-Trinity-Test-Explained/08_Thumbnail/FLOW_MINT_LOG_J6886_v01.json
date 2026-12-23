@@ -1,0 +1,83 @@
+{
+  "film": "136",
+  "job": "J6886",
+  "engine": "Flow Image Nano Banana 2.1 16:9 x1 High via the open Flow tab",
+  "price": "0 credits",
+  "styleRefs": {
+    "A": [
+      "/Volumes/MiniWork/worktrees/J6886-hos136-thumbs/00_Brand/Channel-Setup/style/long/004_whats_really_inside_an_atom_A.jpg",
+      "/Volumes/MiniWork/worktrees/J6886-hos136-thumbs/01_Character/05_Generation-References/hos-explorer-reference-v01.jpg"
+    ],
+    "B": [
+      "/Volumes/MiniWork/worktrees/J6886-hos136-thumbs/00_Brand/Channel-Setup/style/long/001_how_did_we_discover_germs.jpg",
+      "/Volumes/MiniWork/worktrees/J6886-hos136-thumbs/01_Character/05_Generation-References/hos-explorer-reference-v01.jpg"
+    ],
+    "C": [
+      "/Volumes/MiniWork/worktrees/J6886-hos136-thumbs/00_Brand/Channel-Setup/style/long/001_how_did_we_discover_germs.jpg",
+      "/Volumes/MiniWork/worktrees/J6886-hos136-thumbs/01_Character/05_Generation-References/hos-explorer-reference-v01.jpg"
+    ]
+  },
+  "plates": {
+    "A": {
+      "hook": "AIR ON / FIRE?",
+      "plateTag": "plate01",
+      "png": "hos_136_thumb_A_air_on_fire_plate01.png",
+      "jpg": "hos_136_thumb_A_air_on_fire_plate01.jpg",
+      "createEvidence": "hos_136_thumb_A_air_on_fire_plate01.create.json",
+      "sha256_png": "3ae9a5f06aa16f1acdbbde1826fae18b3c3fd254a3136e314443046d492003e2",
+      "sha256_jpg": "19a5ef5782a01de61730e8ac08d058520e7cb453e1394b76208f85f688323477",
+      "sha256_create_evidence": "389c5a849fc3d1451cf52b8a21f5169f0140c90e57d1d989a5345dd316370bd5",
+      "size": [
+        1280,
+        720
+      ],
+      "creditsBefore": 9980,
+      "creditsAfter": 9980,
+      "creditsUsed": 0,
+      "elapsedSeconds": 62.4,
+      "mintedAt": "2026-12-23T17:04Z"
+    },
+    "B": {
+      "hook": "MEASURED BY / PAPER",
+      "plateTag": "plate01",
+      "png": "hos_136_thumb_B_measured_by_paper_plate01.png",
+      "jpg": "hos_136_thumb_B_measured_by_paper_plate01.jpg",
+      "createEvidence": "hos_136_thumb_B_measured_by_paper_plate01.create.json",
+      "sha256_png": "b6b81d90893b93b31715cb74ad5a0a6eddbaa28813deff347b68886cbf2873ff",
+      "sha256_jpg": "fec5673e398ba5373957c728631448141a209bdb47ba9fc7e5ea16aca7ab41f7",
+      "sha256_create_evidence": "a71a0c04faa6fd8a7378fedd6f9e46bb55494febf131c88d0245ed642d916f90",
+      "size": [
+        1280,
+        720
+      ],
+      "creditsBefore": 9980,
+      "creditsAfter": 9980,
+      "creditsUsed": 0,
+      "elapsedSeconds": 70.7,
+      "mintedAt": "2026-12-23T17:06Z"
+    },
+    "C": {
+      "hook": "ZERO / CHANCE?",
+      "plateTag": "plate01",
+      "png": "hos_136_thumb_C_zero_chance_plate01.png",
+      "jpg": "hos_136_thumb_C_zero_chance_plate01.jpg",
+      "createEvidence": "hos_136_thumb_C_zero_chance_plate01.create.json",
+      "sha256_png": "951a0f884790758c12daf8b3c08ff3bde1eef895b3730f1b97a139150db610a4",
+      "sha256_jpg": "04b8f7c347911ef399876594747baa094151171b102dd4293c45ddd1eccfc40f",
+      "sha256_create_evidence": "4b3b157f5f9ffdf6b78ca423535bcafedd4f0bfb787d0314324d15b4d2312a05",
+      "size": [
+        1280,
+        720
+      ],
+      "creditsBefore": 9980,
+      "creditsAfter": 9980,
+      "creditsUsed": 0,
+      "elapsedSeconds": 64.2,
+      "mintedAt": "2026-12-23T17:07Z"
+    }
+  },
+  "creditsStart": 9980,
+  "liability": 15,
+  "creditsEnd": 9980,
+  "totalCreditsUsed": 0
+}

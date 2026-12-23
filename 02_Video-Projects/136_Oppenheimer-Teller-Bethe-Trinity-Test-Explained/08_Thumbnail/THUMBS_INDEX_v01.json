@@ -1,0 +1,349 @@
+{
+  "job": "J6886",
+  "brief": "08_Thumbnail/THUMBNAIL_BRIEF_v01.md",
+  "film": "136",
+  "slug": "136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained",
+  "airDate": "2027-01-14T18:00:00Z",
+  "maker": "gemini",
+  "spend": "£0 cash. Flow Nano Banana 2.1 16:9 x1 High stills, 0 credits (9980->9980, guarded mints).",
+  "titleNotRepeated": [
+    "Trinity Test Explained: Could It Ignite the Sky?",
+    "Why Oppenheimer's Trinity Test Didn't Ignite the Sky"
+  ],
+  "nasMasterDir": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/08_Thumbnail",
+  "lockedVoSeconds": 603.565,
+  "provisionalDurationBadge": "10:11",
+  "durationBadgeBox1280x720": [
+    1054,
+    610,
+    1264,
+    704
+  ],
+  "sourceVerification": {
+    "sourceFile": "01_Script/FACT_NOTES_v02.md",
+    "scriptFile": "01_Script/trinity_test_explained_script_master_v03.md",
+    "opening0to30s": "0:00-0:30: Could the first atomic test in 1945 have ignited Earth's entire sky? -> No, physicists proved Earth's air cools far too fast to catch nuclear fire -> microsecond redesign measured with torn paper -> 78% nitrogen atmosphere."
+  },
+  "A": {
+    "version": "v01",
+    "role": "Option A (Atmospheric Scare): Pre-dawn 100-foot New Mexico steel test tower beneath deep-indigo starry sky with luminous radiative cooling aura and unlettered 1942 chalk cooling curves.",
+    "file": "hos_136_thumb_A_air_on_fire_v01.jpg",
+    "nasPath": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/08_Thumbnail/Selected/hos_136_thumb_A_air_on_fire_v01.jpg",
+    "sha256": "391bdeb16cec32c4df3ec121e206dbad2f8e9fb9ea69a2749b014e982ccca347",
+    "bytes": 229736,
+    "size": [
+      1280,
+      720
+    ],
+    "words": "AIR ON / FIRE?",
+    "wordCount": 3,
+    "cream": "AIR ON",
+    "gold": "FIRE?",
+    "plate": "hos_136_thumb_A_air_on_fire_plate01.jpg",
+    "plateNasPath": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/08_Thumbnail/_assets_v01/hos_136_thumb_A_air_on_fire_plate01.jpg",
+    "plateSha256": "19a5ef5782a01de61730e8ac08d058520e7cb453e1394b76208f85f688323477",
+    "createEvidence": "hos_136_thumb_A_air_on_fire_plate01.create.json",
+    "createEvidenceSha256": "389c5a849fc3d1451cf52b8a21f5169f0140c90e57d1d989a5345dd316370bd5",
+    "explorerHeightPx": 395,
+    "explorerHeightFraction": 0.549,
+    "factGrounding": "FACT_NOTES_v02 Rows 1, 2, 5, 7, 8 (100-ft steel tower, atmospheric ignition question, radiative cooling) & opening 0:00-0:15.",
+    "meta": {
+      "letteringBox": [
+        109,
+        36,
+        463,
+        237
+      ],
+      "ornaments": {
+        "topScrollBox": [
+          116,
+          12,
+          456,
+          32
+        ],
+        "bottomScrollBox": [
+          147,
+          240,
+          425,
+          258
+        ]
+      },
+      "heroBox": [
+        560,
+        24,
+        1280,
+        720
+      ],
+      "explorerBox": [
+        110,
+        310,
+        340,
+        705
+      ],
+      "explorerHeightPx": 395,
+      "explorerHeightFrac": 0.549,
+      "placedWords": [
+        {
+          "word": "AIR ON",
+          "kind": "cream",
+          "size": 92,
+          "box": [
+            120,
+            36,
+            453,
+            120
+          ]
+        },
+        {
+          "word": "FIRE?",
+          "kind": "gold",
+          "size": 122,
+          "box": [
+            109,
+            126,
+            463,
+            237
+          ]
+        }
+      ],
+      "clearOfHero": true,
+      "clearOfExplorer": true,
+      "clearOfBadge": true
+    },
+    "previews": {
+      "thumb_preview": {
+        "file": "hos_136_thumb_A_air_on_fire_v01_preview.jpg",
+        "nasPath": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/08_Thumbnail/Selected/hos_136_thumb_A_air_on_fire_v01_preview.jpg",
+        "sha256": "390bfd01f50ff357f89d63e6eb0947c0a4705f85280126814e62232613c95edc"
+      },
+      "style_sheet": {
+        "file": "hos_136_thumb_A_air_on_fire_v01_style.jpg",
+        "nasPath": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/08_Thumbnail/Selected/hos_136_thumb_A_air_on_fire_v01_style.jpg",
+        "sha256": "b97bc6e296e7fc3ed0ed358dbda5aab2493b3cf73fa2475155274e0d6a5839bd"
+      }
+    }
+  },
+  "B": {
+    "version": "v01",
+    "role": "Option B (Fermi's Paper Scrap): Warm dawn desert Base Camp parapet with crisp white torn notebook paper scraps sweeping sideways across a gleaming brass ruler.",
+    "file": "hos_136_thumb_B_measured_by_paper_v01.jpg",
+    "nasPath": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/08_Thumbnail/Selected/hos_136_thumb_B_measured_by_paper_v01.jpg",
+    "sha256": "e3cef24088a8bff6f915da9915cd9228b50a5c16c1cd73c283dd4606a36d2663",
+    "bytes": 207168,
+    "size": [
+      1280,
+      720
+    ],
+    "words": "MEASURED BY / PAPER",
+    "wordCount": 3,
+    "cream": "MEASURED BY",
+    "gold": "PAPER",
+    "plate": "hos_136_thumb_B_measured_by_paper_plate01.jpg",
+    "plateNasPath": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/08_Thumbnail/_assets_v01/hos_136_thumb_B_measured_by_paper_plate01.jpg",
+    "plateSha256": "fec5673e398ba5373957c728631448141a209bdb47ba9fc7e5ea16aca7ab41f7",
+    "createEvidence": "hos_136_thumb_B_measured_by_paper_plate01.create.json",
+    "createEvidenceSha256": "a71a0c04faa6fd8a7378fedd6f9e46bb55494febf131c88d0245ed642d916f90",
+    "explorerHeightPx": 395,
+    "explorerHeightFraction": 0.549,
+    "factGrounding": "FACT_NOTES_v02 Rows 17, 18, 19 (Fermi 10 miles away, 40 s after flash, torn paper scraps shifted ~2.5 m -> ~10 kt estimate) & opening 0:15-0:24.",
+    "meta": {
+      "letteringBox": [
+        50,
+        34,
+        522,
+        205
+      ],
+      "ornaments": {
+        "topScrollBox": [
+          116,
+          10,
+          456,
+          30
+        ],
+        "bottomScrollBox": [
+          147,
+          208,
+          425,
+          226
+        ]
+      },
+      "heroBox": [
+        560,
+        40,
+        1280,
+        720
+      ],
+      "explorerBox": [
+        110,
+        310,
+        340,
+        705
+      ],
+      "explorerHeightPx": 395,
+      "explorerHeightFrac": 0.549,
+      "placedWords": [
+        {
+          "word": "MEASURED BY",
+          "kind": "cream",
+          "size": 68,
+          "box": [
+            50,
+            34,
+            522,
+            97
+          ]
+        },
+        {
+          "word": "PAPER",
+          "kind": "gold",
+          "size": 118,
+          "box": [
+            83,
+            103,
+            489,
+            205
+          ]
+        }
+      ],
+      "clearOfHero": true,
+      "clearOfExplorer": true,
+      "clearOfBadge": true
+    },
+    "previews": {
+      "thumb_preview": {
+        "file": "hos_136_thumb_B_measured_by_paper_v01_preview.jpg",
+        "nasPath": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/08_Thumbnail/Selected/hos_136_thumb_B_measured_by_paper_v01_preview.jpg",
+        "sha256": "db1932ba1ce4099820f98b49630461b2ab41f8da6d3f0b9b156012ffa994d308"
+      },
+      "style_sheet": {
+        "file": "hos_136_thumb_B_measured_by_paper_v01_style.jpg",
+        "nasPath": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/08_Thumbnail/Selected/hos_136_thumb_B_measured_by_paper_v01_style.jpg",
+        "sha256": "9a6527fd4ef34d744cefa81e2de09a218dea6195908ca4224898f7ccab444da1"
+      }
+    }
+  },
+  "C": {
+    "version": "v01",
+    "role": "Option C (Proof & Verdict): Warm tungsten banker's desk lamp over a blank archival cream report folder beside luminous pale-green trinitite glass beads on New Mexico sand.",
+    "file": "hos_136_thumb_C_zero_chance_v01.jpg",
+    "nasPath": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/08_Thumbnail/Selected/hos_136_thumb_C_zero_chance_v01.jpg",
+    "sha256": "203b85caf560760664ce085400609934b8e22fc92ffba85de3bb45d829973a21",
+    "bytes": 193348,
+    "size": [
+      1280,
+      720
+    ],
+    "words": "ZERO / CHANCE?",
+    "wordCount": 2,
+    "cream": "CHANCE?",
+    "gold": "ZERO",
+    "plate": "hos_136_thumb_C_zero_chance_plate01.jpg",
+    "plateNasPath": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/08_Thumbnail/_assets_v01/hos_136_thumb_C_zero_chance_plate01.jpg",
+    "plateSha256": "04b8f7c347911ef399876594747baa094151171b102dd4293c45ddd1eccfc40f",
+    "createEvidence": "hos_136_thumb_C_zero_chance_plate01.create.json",
+    "createEvidenceSha256": "4b3b157f5f9ffdf6b78ca423535bcafedd4f0bfb787d0314324d15b4d2312a05",
+    "explorerHeightPx": 395,
+    "explorerHeightFraction": 0.549,
+    "factGrounding": "FACT_NOTES_v02 Rows 7, 8, 9, 20 (LA-602 proof, Bethe 'no chance whatever', pale-green trinitite glass beads) & opening 0:07-0:15.",
+    "meta": {
+      "letteringBox": [
+        86,
+        36,
+        486,
+        227
+      ],
+      "ornaments": {
+        "topScrollBox": [
+          116,
+          12,
+          456,
+          32
+        ],
+        "bottomScrollBox": [
+          147,
+          230,
+          425,
+          248
+        ]
+      },
+      "heroBox": [
+        560,
+        38,
+        1280,
+        720
+      ],
+      "explorerBox": [
+        110,
+        310,
+        340,
+        705
+      ],
+      "explorerHeightPx": 395,
+      "explorerHeightFrac": 0.549,
+      "placedWords": [
+        {
+          "word": "ZERO",
+          "kind": "gold",
+          "size": 114,
+          "box": [
+            126,
+            36,
+            447,
+            139
+          ]
+        },
+        {
+          "word": "CHANCE?",
+          "kind": "cream",
+          "size": 90,
+          "box": [
+            86,
+            145,
+            486,
+            227
+          ]
+        }
+      ],
+      "clearOfHero": true,
+      "clearOfExplorer": true,
+      "clearOfBadge": true
+    },
+    "previews": {
+      "thumb_preview": {
+        "file": "hos_136_thumb_C_zero_chance_v01_preview.jpg",
+        "nasPath": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/08_Thumbnail/Selected/hos_136_thumb_C_zero_chance_v01_preview.jpg",
+        "sha256": "d45bd67e05233ad66b91c3ab00caf0757879e9135d9f899c6bf6d27d4dc7bd6d"
+      },
+      "style_sheet": {
+        "file": "hos_136_thumb_C_zero_chance_v01_style.jpg",
+        "nasPath": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/08_Thumbnail/Selected/hos_136_thumb_C_zero_chance_v01_style.jpg",
+        "sha256": "7c5a6ca2440fc78e349f5be73e8350fbe144d43dcb9e448846ddb4951d66c940"
+      }
+    }
+  },
+  "combinedSheets": {
+    "preview_ABC": {
+      "file": "hos_136_thumbs_v01_preview_ABC.jpg",
+      "nasPath": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/08_Thumbnail/Selected/hos_136_thumbs_v01_preview_ABC.jpg",
+      "sha256": "2f6d952838e540073326344763ca28116432bd2512891271196dc66be64f6dad"
+    },
+    "family_vs_live_ABC": {
+      "file": "hos_136_thumbs_v01_family_ABC.jpg",
+      "nasPath": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/08_Thumbnail/Selected/hos_136_thumbs_v01_family_ABC.jpg",
+      "sha256": "30dd35360989f97d3267744f1da35ae10246247cb3139537053ad10ff3312729"
+    },
+    "badge_1011_168_ABC": {
+      "file": "hos_136_thumbs_v01_badge_1011_168_ABC.jpg",
+      "nasPath": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/08_Thumbnail/Selected/hos_136_thumbs_v01_badge_1011_168_ABC.jpg",
+      "sha256": "02df02209b25c3ddb97d0f2684402b1776cc9a30a8749236603d841d4cb1d547"
+    },
+    "vs_best_performers_168": {
+      "file": "hos_136_thumbs_v01_vs_best_performers_168.jpg",
+      "nasPath": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/08_Thumbnail/Selected/hos_136_thumbs_v01_vs_best_performers_168.jpg",
+      "sha256": "302ebf76b0d10efe5c4313ce59eed0c76239b4c94a2d7d87c0e83ce5183b9c4f"
+    }
+  },
+  "upload": false,
+  "studio": false,
+  "status": "Built by gemini (0 credits, GBP 0) for non-maker phone-size check beside channel's best performers and Chief pick; no upload, no Studio change."
+}

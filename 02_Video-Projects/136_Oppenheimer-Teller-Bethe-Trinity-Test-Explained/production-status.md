@@ -400,3 +400,8 @@ Recorded and spliced 23 December 2026 under Chief's 23 Dec 01:00Z ruling (`01_Sc
   - **Part 4 at `1:44.28` (`shockwave` untouched) & Joins 1 & 4:** CLEAN (Whisper chunk-shift deletion flag is false positive).
 - **Hashes:** All listened NAS MP3s verified 100% SHA-256 exact match against `HASHES_v02.json` and `HASHES_v03.json` (`hos136_long_natural_v03.mp3` = `1ab287ebf82522ac8a7722da083cae464626b4d8e94ed7f935c5a22863bbead7`).
 - **Verdict (per Chief's 23 Dec 01:00Z standing ruling in `CHIEF_RULING_v03_LINE.md`):** **ALL CLEAN — HOS 136 long narration (`hos136_long_natural_v03`) is PASSED for picture work with no further ruling.** Full report: `jobs/reviews/J6766/REVIEW.md` and `jobs/reviews/J6766/EVIDENCE.json`. £0 spend.
+
+# J6886 Long thumbnails v01 (claudecode, 23 December 2026), parked for non-maker check
+
+- Three 1280×720 options minted at 0 Flow credits (9980 → 9980), lettering composited in Pillow: **A** AIR ON / FIRE? (test tower aura), **B** MEASURED BY / PAPER (Fermi's paper scraps), **C** ZERO / CHANCE? (lamp, report, trinitite). No title words, no war imagery, no AI text.
+- Masters, plates and sheets (preview, family, `10:11` badge, best performers) on studio-live `08_Thumbnail/`; hashes in `08_Thumbnail/THUMBS_INDEX_v01.json`. Next: non-maker phone check, then Chief pick. £0.
