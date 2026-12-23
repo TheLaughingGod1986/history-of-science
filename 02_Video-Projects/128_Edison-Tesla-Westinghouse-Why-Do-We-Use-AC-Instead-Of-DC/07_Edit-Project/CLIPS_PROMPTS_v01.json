@@ -1,0 +1,739 @@
+{
+  "film": "128",
+  "job": "J6859",
+  "rule": "Rewritten from each kept still per Claude Chief 23 Dec 10:12Z: one slow camera move + at most one small motion, zero hand-object manipulation, preserve composition and object identities throughout; no new objects or writing.",
+  "rows": {
+    "P1:01a": {
+      "part": "01",
+      "is_test_clip": true,
+      "still_file": "P1_01a_t1.png",
+      "still_sha256_12": "09188b5dc5c0",
+      "prompt": "Slow, steady push-in toward the wooden window and plugged-in wall socket while the soft pale-blue alternating light ripple glides smoothly along the existing wall cord and overhead wire outside at dusk. Warm interior lamplight and dusk sky remain steady with zero flicker. Preserve the supplied composition and object identities throughout; no new objects or writing. Silent.",
+      "note": "Rewritten from kept still P1_01a_t1.png: plug already seated in socket, blue wave already visible on cord and outside wire; only slow push-in + gentle light pulse travel."
+    },
+    "P1:03a": {
+      "part": "01",
+      "is_test_clip": true,
+      "still_file": "P1_03a_t1.png",
+      "still_sha256_12": "5aa69d3611f7",
+      "prompt": "Slow, smooth push-in over the open trench of gleaming copper bars toward the leaning wooden utility pole at dusk, while small bright sparks gently pop and fade at the overhead pole insulator. Warm streetlamp light stays steady with zero flicker; carriages, horses, pedestrians, wheelbarrows, and copper bars remain calm and steady in place. Preserve the supplied composition and object identities throughout; no new objects or writing. Silent.",
+      "note": "Rewritten from kept still P1_03a_t1.png: copper bars already laid in trench, sparks already visible at pole insulator; slow push-in + gentle insulator sparks."
+    },
+    "P2:09b": {
+      "part": "02",
+      "is_test_clip": true,
+      "still_file": "P2_09b_t2.png",
+      "still_sha256_12": "9443a1106878",
+      "prompt": "Slow, gentle push-in on the kneeling Explorer and the open brass compass beside the wooden transformer box on the brick wall. The compass needle trembles subtly inside the open brass casing and the Explorer blinks naturally while holding his hands, compass, satchel, and posture completely steady in warm golden sunlight; zero flicker. Preserve the supplied composition and object identities throughout; no new objects or writing. Silent.",
+      "note": "Rewritten from kept still P2_09b_t2.png: Explorer already kneels holding open brass compass near wall wire; hands and compass remain completely steady, only subtle needle tremor + blink + slow push-in."
+    },
+    "P1:03b": {
+      "part": "01",
+      "is_test_clip": true,
+      "still_file": "P1_03b_t1.png",
+      "still_sha256_12": "c20d8a03c7be",
+      "prompt": "Slow, steady push-in toward the gleaming copper-wound coil on the lamplit 1880s workbench as the central copper drum rotates smoothly in place on its brass shaft. Both men stay calmly posed with subtle natural breathing and blinking, keeping their hands, faces, and tools completely steady; warm hanging lamplight stays stable with zero flicker. Preserve the supplied composition and object identities throughout; no new objects or writing. Silent.",
+      "note": "Rewritten from kept still P1_03b_t1.png: both men already positioned at bench with hands placed; no hand-object grabbing or moving; slow push-in + smooth coil drum spin."
+    },
+    "P1:01b": {
+      "part": "01",
+      "still_file": "P1_01b_t1.png",
+      "still_sha256_12": "c58afabc4edc",
+      "prompt": "Slow, smooth forward dolly along the curved brick underground tunnel beside the twin thick copper pipes and the receding row of warm caged lamps. Warm golden lamplight stays completely steady with zero flicker; faint dust motes drift gently in the warm glow. Preserve the supplied composition and object identities throughout; no new objects or writing. Silent.",
+      "note": "From kept still P1_01b_t1.png: twin copper pipes and warm lamps in brick tunnel."
+    },
+    "P1:02a": {
+      "part": "01",
+      "still_file": "P1_02a_t1.png",
+      "still_sha256_12": "ab8b6d67bef0",
+      "prompt": "Slow, gentle push-in past the rooftop brick chimney and copper-coil transformer overlooking the dusk town rooftops. Thin wisps of chimney smoke drift slowly upward across the twilight sky while the two bright overhead wires and warm window lights remain steady with zero flicker. Preserve the supplied composition and object identities throughout; no new objects or writing. Silent.",
+      "note": "From kept still P1_02a_t1.png: chimney transformer and glowing overhead wires."
+    },
+    "P1:02b": {
+      "part": "01",
+      "still_file": "P1_02b_t1.png",
+      "still_sha256_12": "9160f01e408e",
+      "prompt": "Slow, smooth lateral tracking glide along the quiet cobbled street past the row of brick and stone period houses at dusk. Faint wisps of smoke drift slowly from the rooftop chimneys while the warm glowing windows and dusk sky stay calm and steady with zero flicker. Preserve the supplied composition and object identities throughout; no new objects or writing. Silent.",
+      "note": "From kept still P1_02b_t1.png: lit period rowhouses at dusk."
+    },
+    "P1:03c": {
+      "part": "01",
+      "still_file": "P1_03c_t1.png",
+      "still_sha256_12": "7d1f2962d144",
+      "prompt": "Slow, steady push-in over the cutaway smartphone resting on the sunlit wooden workbench. A soft amber light pulse flows smoothly along the existing glowing internal circuit path from the battery while faint dust motes drift in the warm window sunbeam; the phone and background tools remain completely still. Preserve the supplied composition and object identities throughout; no new objects or writing. Silent.",
+      "note": "From kept still P1_03c_t1.png: cutaway smartphone on wooden workbench."
+    },
+    "P1:04b": {
+      "part": "01",
+      "still_file": "P1_04b_t1.png",
+      "still_sha256_12": "41ed09002fa5",
+      "prompt": "Slow, gentle ease-in across the 1882 banking office. The man keeps his right hand steady on the brass wall switch and the two bankers remain standing calmly behind the desk, all three with subtle natural breathing and blinking while warm wall and desk lamplight stays completely steady with zero flicker. Preserve the supplied composition and object identities throughout; no new objects or writing. Silent.",
+      "note": "From kept still P1_04b_t1.png: finger already on wall switch and lamps already lit; keep hands and lights steady."
+    },
+    "P1:04c": {
+      "part": "01",
+      "still_file": "P1_04c_t1.png",
+      "still_sha256_12": "a63053468334",
+      "prompt": "Slow, smooth push-in down the row of large copper-wound dynamos and steam boilers inside the brick power station hall. The central flywheels and copper armatures rotate steadily in place while soft white steam rises gently from the boiler pipes; warm hanging lamps and furnace glow stay stable with zero flicker. Preserve the supplied composition and object identities throughout; no new objects or writing. Silent.",
+      "note": "From kept still P1_04c_t1.png: Pearl Street dynamo hall with boilers and spinning armatures."
+    },
+    "P1:06": {
+      "part": "01",
+      "still_file": "P1_06_t1.png",
+      "still_sha256_12": "cd97d7dcf730",
+      "prompt": "Slow, gentle push-in toward the smiling clerk seated at the desk beneath the warm glowing hanging electric bulb. He stays calmly seated with his hands resting still on the desk, blinking naturally with subtle breathing while distant streetlamp mist drifts softly outside the tall evening windows; warm light stays steady with zero flicker. Preserve the supplied composition and object identities throughout; no new objects or writing. Silent.",
+      "note": "From kept still P1_06_t1.png: clerk seated looking up at bulb, hands resting on desk."
+    },
+    "P1:07c": {
+      "part": "01",
+      "still_file": "P1_07c_t1.png",
+      "still_sha256_12": "994672627057",
+      "prompt": "Slow, smooth high-angle aerial drift over the warmly lit city block surrounded by dimmer evening brick blocks. Faint wisps of smoke rise lazily from rooftop chimneys while warm streetlamp and window light remains steady with zero flicker and tiny street figures stay calm. Preserve the supplied composition and object identities throughout; no new objects or writing. Silent.",
+      "note": "From kept still P1_07c_t1.png: twilight aerial of warmly lit Lower Manhattan block."
+    },
+    "P1:08a": {
+      "part": "01",
+      "still_file": "P1_08a_t1.png",
+      "still_sha256_12": "a6395bf8856e",
+      "prompt": "Slow, gentle push-in along the sunlit 1882 cobblestone street beside the open wooden-shored trench. Soft pale dust drifts gently through the warm morning light while the workmen, shovels, background carriages, and pedestrians remain calm and steady in their positions without lifting or swinging tools. Preserve the supplied composition and object identities throughout; no new objects or writing. Silent.",
+      "note": "From kept still P1_08a_t1.png: sunlit trench workmen; avoid tool swinging so shovels do not morph."
+    },
+    "P1:08b": {
+      "part": "01",
+      "still_file": "P1_08b_t1.png",
+      "still_sha256_12": "b61c77cd40ce",
+      "prompt": "Slow, smooth push-in along the twin gleaming copper conductors resting inside the iron trench trough beside the warm lantern. The gloved workmen hold their posture steady along the copper rods with subtle natural breathing while faint warm dust drifts gently past the steady lantern glow; nobody lifts or shifts the rods. Preserve the supplied composition and object identities throughout; no new objects or writing. Silent.",
+      "note": "From kept still P1_08b_t1.png: gloved workmen already holding twin copper conductors in trough; keep rods still."
+    },
+    "P1:08c": {
+      "part": "01",
+      "still_file": "P1_08c_t1.png",
+      "still_sha256_12": "4f23fb923b93",
+      "prompt": "Slow, gentle push-in on the bowler-hatted man standing beside the trench and the stacked gleaming copper bars at dusk. He remains posed thoughtfully with his hand resting steadily at his chin, blinking naturally with subtle breathing while the warm post lantern glows steadily with zero flicker. Preserve the supplied composition and object identities throughout; no new objects or writing. Silent.",
+      "note": "From kept still P1_08c_t1.png: bowler-hatted supervisor looking at copper ingot pile."
+    },
+    "N1:STATIONS": {
+      "part": "01",
+      "still_file": "N1_STATIONS_t1.png",
+      "still_sha256_12": "4c9247ddb92b",
+      "prompt": "Slow, smooth elevated aerial glide over the twilight 1880s city grid of brick blocks and factory chimneys toward the distant harbour. Pale plumes of smoke drift slowly upward from the many rooftop smokestacks while warm street and window lights stay completely steady with zero flicker. Preserve the supplied composition and object identities throughout; no new objects or writing. Silent.",
+      "note": "From kept still N1_STATIONS_t1.png: twilight city grid with multiple neighborhood smokestacks."
+    },
+    "N1:LAMPa": {
+      "part": "01",
+      "still_file": "N1_LAMPa_t2.png",
+      "still_sha256_12": "12fc9c3c2f5b",
+      "prompt": "Slow, smooth lateral glide along the wooden table from the thick copper cable toward the slim dark wire and steady glowing brass lamp. Faint wispy heat shimmer rises gently off the thick copper cable while the warm filament bulb and soft daylight window remain steady with zero flicker; both wires stay completely still. Preserve the supplied composition and object identities throughout; no new objects or writing. Silent.",
+      "note": "From kept still N1_LAMPa_t2.png: thick copper cable with faint heat shimmer beside slim dark wire feeding brass lamp."
+    },
+    "N1:LAMPb": {
+      "part": "01",
+      "still_file": "N1_LAMPb_t1.png",
+      "still_sha256_12": "d3baa89a1497",
+      "prompt": "Slow, gentle push-in toward the warm glowing bedside filament lamp beside the closed book, round spectacles, and antique key on the wooden nightstand. Tiny golden dust motes drift softly in the steady warm lamplight with zero flicker while all bedside objects remain completely still. Preserve the supplied composition and object identities throughout; no new objects or writing. Silent.",
+      "note": "From kept still N1_LAMPb_t1.png: bedside filament lamp, spectacles, book, and key."
+    },
+    "P2:02b": {
+      "part": "02",
+      "still_file": "P2_02b_t1.png",
+      "still_sha256_12": "5de0630abffd",
+      "prompt": "Slow, steady push-in on the glowing orange heated braided wire clamped between the two brass posts on the workshop bench. Soft wispy heat shimmer rises gently above the warm glowing strand while the brass clamps, coils, and tools remain completely still with zero flicker. Preserve the supplied composition and object identities throughout; no new objects or writing. Silent.",
+      "note": "From kept still P2_02b_t1.png: glowing heated wire clamped between two brass posts."
+    },
+    "N2:SAFETYa": {
+      "part": "02",
+      "still_file": "N2_SAFETYa_t1.png",
+      "still_sha256_12": "ccf322629b39",
+      "prompt": "Slow, gentle push-in toward the brick house bay window and dusk street where a crackling pale-blue electrical arc shimmers subtly along the overhead wire from the wooden pole to the brick eaves. Warm streetlamps and dusk sky remain completely steady with zero flicker. Preserve the supplied composition and object identities throughout; no new objects or writing. Silent.",
+      "note": "From kept still N2_SAFETYa_t1.png: high-voltage blue arc on house drop wire at dusk."
+    },
+    "N2:SAFETYb": {
+      "part": "02",
+      "still_file": "N2_SAFETYb_t1.png",
+      "still_sha256_12": "f22fc752d8ce",
+      "prompt": "Slow, smooth push-in toward the small brass step-down box on the wooden porch and the steady warm glowing oil-style electric lamp inside the brick house window. Faint golden dust motes drift gently in the warm light while the wire, brass box, door, and lamp stay completely steady with zero flicker. Preserve the supplied composition and object identities throughout; no new objects or writing. Silent.",
+      "note": "From kept still N2_SAFETYb_t1.png: brass step-down box on porch wired to warm window lamp."
+    },
+    "N2:INDUCTIONc": {
+      "part": "02",
+      "still_file": "N2_INDUCTIONc_t1.png",
+      "still_sha256_12": "9f2156593e6b",
+      "prompt": "Slow, gentle orbital push-in over the closed iron ring wrapped with two copper wire coils on the wooden workshop bench. A soft pale-golden magnetic aura pulses gently around the iron ring while tiny dust motes drift in the warm window sunlight; all wires, tools, jars, and papers stay completely still. Preserve the supplied composition and object identities throughout; no new objects or writing. Silent.",
+      "note": "From kept still N2_INDUCTIONc_t1.png: closed iron ring with dual copper windings on bench."
+    },
+    "P2:03a": {
+      "part": "02",
+      "still_file": "P2_03a_t1.png",
+      "still_sha256_12": "2956607a7668",
+      "prompt": "Slow, smooth high-angle push-in across the snowy-windowed 1885 European electrical workshop hall. Soft wisps of white steam rise gently near the rear machinery and overhead pulley belts turn smoothly while craftsmen remain calmly positioned at their workbenches; warm hanging lamps stay completely steady with zero flicker. Preserve the supplied composition and object identities throughout; no new objects or writing. Silent.",
+      "note": "From kept still P2_03a_t1.png: wide brick workshop hall with snow outside tall windows."
+    },
+    "P2:03b": {
+      "part": "02",
+      "still_file": "P2_03b_t1.png",
+      "still_sha256_12": "c6b7fb97ab26",
+      "prompt": "Slow, gentle push-in on the three Budapest workshop engineers leaning over the large dark iron ring with copper coils on the wooden workbench. All three keep their hands and posture steady on the iron ring and copper wire with subtle natural breathing and blinking while warm window daylight stays completely steady with zero flicker; nobody lifts or pulls the wire. Preserve the supplied composition and object identities throughout; no new objects or writing. Silent.",
+      "note": "From kept still P2_03b_t1.png: three engineers positioned over closed iron ring; keep hands still so wire doesn't morph."
+    },
+    "P2:04a": {
+      "part": "02",
+      "still_file": "P2_04a_t1.png",
+      "still_sha256_12": "d7e94413250a",
+      "prompt": "Slow, smooth lateral tracking glide along the wooden wall panel mounted with five brass lamp sconces wired in parallel, four glowing steadily warm and the fourth bulb unlit. Faint golden dust motes drift gently in the sunlit shaft while every bulb, cord, and switch stays completely steady with zero flicker. Preserve the supplied composition and object identities throughout; no new objects or writing. Silent.",
+      "note": "From kept still P2_04a_t1.png: five parallel wall bulbs (four lit, one off)."
+    },
+    "P2:04b": {
+      "part": "02",
+      "still_file": "P2_04b_t1.png",
+      "still_sha256_12": "9c057aec146f",
+      "prompt": "Slow, gentle push-in toward the closed-core copper-wound ring transformer sitting on its wooden base beside two steady glowing brass filament bulbs on the sunlit workshop bench. Tiny dust motes float softly in the warm daylight while the bulbs, coils, cords, and tools stay completely still with zero flicker. Preserve the supplied composition and object identities throughout; no new objects or writing. Silent.",
+      "note": "From kept still P2_04b_t1.png: toroidal transformer beside two glowing bulbs."
+    },
+    "P2:05b": {
+      "part": "02",
+      "still_file": "P2_05b_t1.png",
+      "still_sha256_12": "aa1fc0521673",
+      "prompt": "Slow, smooth push-in along the sunlit 1880s brick harbour wharf beside the docked steamship, wooden cargo crane, horse team, and dockworkers. Pale steam drifts gently from the ship funnel and misty background while the suspended wooden crate sways imperceptibly; workers, crates, and horses remain calm and steady in place without handing or dropping boxes. Preserve the supplied composition and object identities throughout; no new objects or writing. Silent.",
+      "note": "From kept still P2_05b_t1.png: harbor dock loading crates; keep workers and crates steady."
+    },
+    "P2:07a": {
+      "part": "02",
+      "still_file": "P2_07a_t1.png",
+      "still_sha256_12": "864e26987fa2",
+      "prompt": "Slow, smooth high-angle aerial drift over the snow-covered brick rubber mill beside the frozen river and twilight Massachusetts village street. Pale smoke drifts lazily upward from the tall brick smokestacks while warm glowing mill windows reflect steadily on the ice with zero flicker. Preserve the supplied composition and object identities throughout; no new objects or writing. Silent.",
+      "note": "From kept still P2_07a_t1.png: snowy Great Barrington brick mill at dusk."
+    },
+    "P2:07b": {
+      "part": "02",
+      "still_file": "P2_07b_t1.png",
+      "still_sha256_12": "205de12a688b",
+      "prompt": "Slow, gentle ease-in inside the sunlit old rubber mill where the moustached engineer keeps his right hand resting steadily on the wooden wall switch beside the glowing caged lamp and copper coil. He breathes and blinks naturally while keeping his hand and posture still; background wooden pulleys turn slowly in the dusty sunbeam and the lamp stays steady with zero flicker. Preserve the supplied composition and object identities throughout; no new objects or writing. Silent.",
+      "note": "From kept still P2_07b_t1.png: hand already gripping wall switch and bulb already lit; keep hand and bulb steady."
+    },
+    "P2:08c": {
+      "part": "02",
+      "still_file": "P2_08c_t1.png",
+      "still_sha256_12": "4faf1dd858f2",
+      "prompt": "Slow, smooth push-in through the timber mill rafters along the receding festoon of warm glowing electric bulbs strung on dark wires. Tiny dust motes drift gently in the warm shafts of window light while every suspended bulb glows completely steadily with zero flicker and distant gears stay calm. Preserve the supplied composition and object identities throughout; no new objects or writing. Silent.",
+      "note": "From kept still P2_08c_t1.png: 30 series lamps strung along mill rafters."
+    },
+    "P2:08d": {
+      "part": "02",
+      "still_file": "P2_08d_t2.png",
+      "still_sha256_12": "8a3d920e4b20",
+      "prompt": "Slow, smooth forward dolly down the quiet snow-covered Massachusetts main street at twilight beneath the dark overhead wires strung from bare elm trees to the warmly lit wooden porches. Dusk sky and glowing house windows remain completely steady with zero flicker as subtle winter stillness holds. Preserve the supplied composition and object identities throughout; no new objects or writing. Silent.",
+      "note": "From kept still P2_08d_t2.png: snowy Great Barrington elm-lined Main Street at twilight."
+    },
+    "P2:09a": {
+      "part": "02",
+      "still_file": "P2_09a_t1.png",
+      "still_sha256_12": "b7c941da3205",
+      "prompt": "Slow, gentle push-in along the snowy dusk shopfronts where warm glowing electric light fills the timber display windows. Tiny gentle snow flurries drift softly through the twilight air while the townsfolk in top hats and coats stand calmly admiring the steady lit windows with zero flicker. Preserve the supplied composition and object identities throughout; no new objects or writing. Silent.",
+      "note": "From kept still P2_09a_t1.png: Great Barrington lit shop windows in snow."
+    },
+    "P2:09c": {
+      "part": "02",
+      "still_file": "P2_09c_t1.png",
+      "still_sha256_12": "08f9370ce8cd",
+      "prompt": "Slow, steady forward glide down the centre aisle of the quiet, sunlit 1880s factory machine hall beneath the overhead belt pulleys and single glowing hanging bulb. Faint golden dust motes drift slowly in the window sunbeams while all belts, pulleys, lathes, and toolboxes remain completely motionless and the hanging bulb glows steadily with zero flicker. Preserve the supplied composition and object identities throughout; no new objects or writing. Silent.",
+      "note": "From kept still P2_09c_t1.png: quiet factory hall with motionless belts/lathes and one glowing bulb."
+    },
+    "P3:02a": {
+      "part": "03",
+      "still_file": "P3_02a_t1.png",
+      "still_sha256_12": "e2610a272e85",
+      "prompt": "Slow, smooth wide push-in across the sunlit 1880s factory machine hall. Overhead line-shaft pulleys and drive belts turn steadily in place while faint dust motes drift in the warm window sunbeams and the machinists stay calmly positioned at their benches and carts; hanging lamps glow steadily with zero flicker. Preserve the supplied composition and object identities throughout; no new objects or writing. Silent.",
+      "note": "From kept still P3_02a_t1.png: busy 1880s factory hall with overhead drive belts."
+    },
+    "P3:02b": {
+      "part": "03",
+      "still_file": "P3_02b_t1.png",
+      "still_sha256_12": "d17e27dcb50c",
+      "prompt": "Slow, steady push-in on the cast-iron direct-current bench motor driving the leather belt to the small workshop lathe. The pulley, belt, and copper commutator rotate smoothly in place with tiny soft sparks at the copper brushes while tools and shavings stay completely still; warm daylight remains steady with zero flicker. Preserve the supplied composition and object identities throughout; no new objects or writing. Silent.",
+      "note": "From kept still P3_02b_t1.png: DC bench motor driving belt lathe with brush sparks."
+    },
+    "P3:02c": {
+      "part": "03",
+      "still_file": "P3_02c_t2.png",
+      "still_sha256_12": "0b492e50e446",
+      "prompt": "Slow, gentle push-in toward the stalled iron-and-copper bench motor beneath the glowing hanging filament bulb. The central shaft shudders slightly back and forth without spinning as a thin wisp of pale smoke curls gently from the copper coil; the hanging bulb, knife switch, wires, and tools stay completely steady with zero flicker. Preserve the supplied composition and object identities throughout; no new objects or writing. Silent.",
+      "note": "From kept still P3_02c_t2.png: stalled AC motor with wisp of smoke under glowing bulb."
+    },
+    "P3:03b": {
+      "part": "03",
+      "still_file": "P3_03b_t1.png",
+      "still_sha256_12": "3e1d5ba051b4",
+      "prompt": "Slow, gentle push-in on the tall lean young engineer standing in mid-stride with his leather suitcase outside the warmly lit brick workshop doorway on a rainy 1884 New York street. Steady fine rain falls through the misty blue twilight while warm streetlamps and workshop windows glow steadily with zero flicker; he holds his suitcase and posture calm without swinging or dropping it. Preserve the supplied composition and object identities throughout; no new objects or writing. Silent.",
+      "note": "From kept still P3_03b_t1.png: engineer outside brick works in rain; keep suitcase steady."
+    },
+    "P3:04a": {
+      "part": "03",
+      "still_file": "P3_04a_t1.png",
+      "still_sha256_12": "0ad953802755",
+      "prompt": "Slow, gentle push-in on the stout clean-shaven inventor seated behind his lamplit study desk with his hands resting on stacks of coil sketches. He keeps both hands and all papers completely steady on the desk, blinking naturally with subtle breathing while the warm desk lamp glows steadily with zero flicker. Preserve the supplied composition and object identities throughout; no new objects or writing. Silent.",
+      "note": "From kept still P3_04a_t1.png: hands already resting on coil sketches; keep papers and hands still."
+    },
+    "P3:04b": {
+      "part": "03",
+      "still_file": "P3_04b_t1.png",
+      "still_sha256_12": "a25cea6b3ec2",
+      "prompt": "Slow, gentle ease-in on the tall lean young engineer leaning over the segmented copper-wound ring on his lamplit night workbench. He keeps both hands resting steadily on the copper coil ring, blinking naturally with subtle breathing while the kerosene lamp glows steadily with zero flicker and tiny dust motes float softly in the warm light. Preserve the supplied composition and object identities throughout; no new objects or writing. Silent.",
+      "note": "From kept still P3_04b_t1.png: hands already placed on copper stator ring; keep hands and coils steady."
+    },
+    "P3:05a": {
+      "part": "03",
+      "still_file": "P3_05a_t1.png",
+      "still_sha256_12": "c2e272a9ec42",
+      "prompt": "Slow, smooth orbital push-in over the flat iron ring wrapped with copper windings and the upright copper cylinder at its centre on the sunlit wooden workbench. The central copper cylinder rotates smoothly and quietly in place while faint dust motes drift through the warm window light; all tools and drawings remain completely still. Preserve the supplied composition and object identities throughout; no new objects or writing. Silent.",
+      "note": "From kept still P3_05a_t1.png: flat copper-wound stator ring with central copper cylinder rotor."
+    },
+    "P3:05c": {
+      "part": "03",
+      "still_file": "P3_05c_t1.png",
+      "still_sha256_12": "1eb4a3596ef9",
+      "prompt": "Slow, gentle push-in on the sunlit Victorian park roundabout where smiling children hold the rails and two adults stand on opposite sides in golden afternoon light. Soft dappled leaves sway gently in the trees overhead and warm dust motes drift through the sunbeams while the roundabout, children, and adults remain calm and steady in composition with zero flicker. Preserve the supplied composition and object identities throughout; no new objects or writing. Silent.",
+      "note": "From kept still P3_05c_t1.png: Victorian park roundabout; avoid wild spinning or hand detaching so figures don't morph."
+    },
+    "N3:ROTATINGb": {
+      "part": "03",
+      "still_file": "N3_ROTATINGb_t1.png",
+      "still_sha256_12": "237c7685c111",
+      "prompt": "Slow, steady push-in on the upright copper-wound stator ring and the smooth copper rotor disc mounted on its steel shaft on the sunlit wooden bench. The central copper disc spins smoothly and silently on its axle with zero sparks while faint dust motes drift in the warm window light; glassware and tools remain completely still. Preserve the supplied composition and object identities throughout; no new objects or writing. Silent.",
+      "note": "From kept still N3_ROTATINGb_t1.png: upright copper stator ring with spinning central copper disc."
+    },
+    "N3:ROTATINGc": {
+      "part": "03",
+      "still_file": "N3_ROTATINGc_t1.png",
+      "still_sha256_12": "e1bba15d96ee",
+      "prompt": "Slow, smooth push-in along the sunlit workshop bench where a quiet brushless flywheel drives a leather belt turning a wooden-bed lathe. The flywheel, belt, and lathe spindle rotate steadily and smoothly with zero sparks while faint dust motes float in the warm window light; bench wrenches and oil can remain completely still. Preserve the supplied composition and object identities throughout; no new objects or writing. Silent.",
+      "note": "From kept still N3_ROTATINGc_t1.png: smooth belt-driven bench lathe with zero sparks."
+    },
+    "P3:06": {
+      "part": "03",
+      "still_file": "P3_06_t1.png",
+      "still_sha256_12": "c4563bc644f6",
+      "prompt": "Slow, gentle push-in toward the brass-and-copper tabletop demonstration apparatus resting on the sunlit wooden lecture-hall desk. Tiny golden dust motes drift softly through the warm shafts of light from the arched windows while the brass coils, gears, books, and distant blackboard remain completely still with zero flicker. Preserve the supplied composition and object identities throughout; no new objects or writing. Silent.",
+      "note": "From kept still P3_06_t1.png: Ferraris lecture hall brass coil apparatus."
+    },
+    "P3:08": {
+      "part": "03",
+      "still_file": "P3_08_t1.png",
+      "still_sha256_12": "c6a336f22792",
+      "prompt": "Slow, gentle push-in toward the brass laboratory coil instrument resting on its wooden base beside unrolled sketches and a folded red ribbon on the sunlit study table. Fine dust motes float lazily in the warm afternoon window beam while the instrument, books, quill inkwell, and ribbon remain completely still with zero flicker. Preserve the supplied composition and object identities throughout; no new objects or writing. Silent.",
+      "note": "From kept still P3_08_t1.png: unpatented coil model beside red ribbon and sketches."
+    },
+    "P3:09b": {
+      "part": "03",
+      "still_file": "P3_09b_t1.png",
+      "still_sha256_12": "9e8ffba3524d",
+      "prompt": "Slow, steady push-in on the brass-and-copper polyphase induction motor resting on its timber base beneath the warm hanging workshop lamp. The central brass rotor hub spins smoothly and quietly inside the six copper stator coils while faint dust motes drift in the steady warm lamplight with zero flicker; scrolls, oil can, and gears remain completely still. Preserve the supplied composition and object identities throughout; no new objects or writing. Silent.",
+      "note": "From kept still P3_09b_t1.png: polyphase induction motor model under workshop lamp."
+    },
+    "P3:09d": {
+      "part": "03",
+      "still_file": "P3_09d_t1.png",
+      "still_sha256_12": "7fbe3f653356",
+      "prompt": "Slow, gentle ease-in on the broad-shouldered industrialist and the tall lean young engineer shaking hands warmly across the sunlit panelled office table beside the small brass motor model and inkwell. Both men hold their handshake and friendly expressions steady with subtle natural breathing and blinking while warm window daylight stays completely steady with zero flicker. Preserve the supplied composition and object identities throughout; no new objects or writing. Silent.",
+      "note": "From kept still P3_09d_t1.png: handshake already joined across desk; hold handshake steady so hands don't morph."
+    },
+    "N3:BOTHa": {
+      "part": "03",
+      "still_file": "N3_BOTHa_t1.png",
+      "still_sha256_12": "a8d95f57e758",
+      "prompt": "Slow, steady push-in on the brass-cased transformer wired across the wooden workbench to the compact spinning electric motor beneath a warm hanging lamp. The motor rotor turns smoothly inside its housing while faint dust motes drift through the steady warm lamplight and window glow with zero flicker; wires, tools, and open notebook stay completely still. Preserve the supplied composition and object identities throughout; no new objects or writing. Silent.",
+      "note": "From kept still N3_BOTHa_t1.png: transformer wired to spinning AC motor on bench."
+    },
+    "N3:BOTHb": {
+      "part": "03",
+      "still_file": "N3_BOTHb_t1.png",
+      "still_sha256_12": "7a8131f71cc5",
+      "prompt": "Slow, gentle push-in on the stout clean-shaven inventor seated behind his lamplit night desk with his hands resting steadily on the tied bundle of patent papers. He breathes and blinks naturally with a resolved expression while keeping both hands, the paper bundle, and desk instruments completely still; the warm oil lamp glows steadily with zero flicker. Preserve the supplied composition and object identities throughout; no new objects or writing. Silent.",
+      "note": "From kept still N3_BOTHb_t1.png: hands already resting on tied patent bundle; keep hands and papers still."
+    },
+    "P4:03a": {
+      "part": "04",
+      "still_file": "P4_03a_t1.png",
+      "still_sha256_12": "016bab7e6be4",
+      "prompt": "Slow, gentle push-in toward the open leather-bound technical ledger and fluttering pages on the sunlit wooden desk. The raised paper sheets sway softly in a light draft through the open sunlit doorway while tiny dust motes drift in the warm sunbeam; books, inkwell, and magnifying glasses stay completely still. Preserve the supplied composition and object identities throughout; no new objects or writing. Silent.",
+      "note": "From kept still P4_03a_t1.png: open leather technical report with pages lifted in breeze."
+    },
+    "P4:03b": {
+      "part": "04",
+      "still_file": "P4_03b_t1.png",
+      "still_sha256_12": "5ac5c879259b",
+      "prompt": "Slow, gentle ease-in on the closed leather-bound confidential report with its red wax seal resting on the polished wooden desk beneath the warm brass lamp. The sleeved hand resting atop the closed cover stays completely steady while faint dust motes drift softly in the steady warm lamplight with zero flicker; nobody lifts or slides the book. Preserve the supplied composition and object identities throughout; no new objects or writing. Silent.",
+      "note": "From kept still P4_03b_t1.png: hand already resting flat on closed wax-sealed report; keep hand and book still."
+    },
+    "P4:02b": {
+      "part": "04",
+      "still_file": "P4_02b_t1.png",
+      "still_sha256_12": "73e058dc44ba",
+      "prompt": "Slow, gentle push-in on the open handwritten ledger beside the warm glowing brass desk lamp, stacked leather books, and quill inkwell at dusk. The two raised ledger pages flutter very slightly in a gentle draft while tiny golden dust motes drift in the steady warm lamplight with zero flicker. Preserve the supplied composition and object identities throughout; no new objects or writing. Silent.",
+      "note": "From kept still P4_02b_t1.png: open ledger beside brass lamp and stacked patent volumes."
+    },
+    "P4:04b": {
+      "part": "04",
+      "still_file": "P4_04b_t1.png",
+      "still_sha256_12": "441704831df4",
+      "prompt": "Slow, subtle push-in down the snow-choked 1888 New York brick street lined with ice-laden overhead utility wires and wooden poles during a heavy blizzard. Heavy snow lashes sideways across the street and the sagging frosted wires sway gently in the wind while warm streetlamps glow steadily with zero flicker; carriages stay calm in the snow. Preserve the supplied composition and object identities throughout; no new objects or writing. Silent.",
+      "note": "From kept still P4_04b_t1.png: 1888 blizzard street with snow-laden sagging wires and one broken wire."
+    },
+    "P4:04d": {
+      "part": "04",
+      "still_file": "P4_04d_t2.png",
+      "still_sha256_12": "570a0e075562",
+      "prompt": "Slow, gentle push-in across the sunlit 1880s brick printshop where a cap-wearing pressman stands beside a cast-iron printing press turning out lightning-bolt warning sheets. The heavy press rollers and gears rotate slowly in place while the pressman keeps his hands steady at the side wheel and the stacks of printed sheets stay completely still; warm lamps glow steadily with zero flicker. Preserve the supplied composition and object identities throughout; no new objects or writing. Silent.",
+      "note": "From kept still P4_04d_t2.png: printing press with lightning-bolt sheets; keep hands and paper stacks still."
+    },
+    "P4:05b": {
+      "part": "04",
+      "still_file": "P4_05b_t2.png",
+      "still_sha256_12": "31b15378f37d",
+      "prompt": "Slow, gentle push-in across the wood-panelled 1880s lecture hall toward the brass spark coil crackling on the demonstration bench. Small bright sparks crackle steadily across the brass terminals while the demonstrator keeps his hands and posture steady and the alarmed audience remains seated with subtle natural breathing and blinking; warm wall sconces stay stable with zero flicker. Preserve the supplied composition and object identities throughout; no new objects or writing. Silent.",
+      "note": "From kept still P4_05b_t2.png: lecture hall demonstration with crackling brass spark apparatus."
+    },
+    "P4:06a": {
+      "part": "04",
+      "still_file": "P4_06a_t1.png",
+      "still_sha256_12": "8ee332fe3fc1",
+      "prompt": "Slow, smooth tracking push-in along the sunlit timber electrical laboratory workbench lined with copper coils, glass flasks, and brass needle meters. Tiny golden dust motes drift gently through the warm window sunbeams while the brass meter needle quivers slightly and the overhead shaded lamps glow completely steadily with zero flicker. Preserve the supplied composition and object identities throughout; no new objects or writing. Silent.",
+      "note": "From kept still P4_06a_t1.png: electrical test workshop benches with copper coils and brass meter."
+    },
+    "P4:07b": {
+      "part": "04",
+      "still_file": "P4_07b_t1.png",
+      "still_sha256_12": "578aa2b1597d",
+      "prompt": "Slow, gentle push-in inside the twilight timber warehouse where a moustached man in a dark suit watches workmen steady a large brass generator seated inside a straw-packed wooden shipping crate beneath an overhead hoist. Everyone holds their posture and hands calmly steady with subtle natural breathing and blinking while hanging lanterns glow steadily with zero flicker; nobody lifts or swings the generator. Preserve the supplied composition and object identities throughout; no new objects or writing. Silent.",
+      "note": "From kept still P4_07b_t1.png: warehouse crating secondhand brass generator; keep men and generator steady."
+    },
+    "P4:07c": {
+      "part": "04",
+      "still_file": "P4_07c_t1.png",
+      "still_sha256_12": "87d661974b75",
+      "prompt": "Slow, gentle push-in across the dusk cobbled courtyard where a wooden crate sits aboard a horse-drawn wagon partially draped in dark canvas. Faint mist drifts past the steady glowing courtyard wall lanterns while the horses shift their ears slightly and the three men hold their hands and positions calm and steady without pulling or dropping the tarp. Preserve the supplied composition and object identities throughout; no new objects or writing. Silent.",
+      "note": "From kept still P4_07c_t1.png: dusk wagon courtyard with crated generator under dark canvas."
+    },
+    "P4:08a": {
+      "part": "04",
+      "still_file": "P4_08a_t2.png",
+      "still_sha256_12": "8e49f8b271af",
+      "prompt": "Slow, solemn forward glide along the tall wet grey stone prison wall and misty watchtower in light dawn rain. Fine gentle rain falls softly onto the puddles and wet cobblestones while pale morning mist drifts slowly beyond the distant watchtower; lighting stays completely steady with zero flicker. Preserve the supplied composition and object identities throughout; no new objects or writing. Silent.",
+      "note": "From kept still P4_08a_t2.png: wet stone prison wall and watchtower in dawn rain."
+    },
+    "P4:08b": {
+      "part": "04",
+      "still_file": "P4_08b_t1.png",
+      "still_sha256_12": "e3e8d3b88adc",
+      "prompt": "Slow, solemn push-in toward the grand wet stone steps and arched doorway of the period courthouse in steady evening rain. Gentle rain falls past the steady glowing brass entrance lamps while the umbrella-holding figures stand calmly ascending the steps without jostling or changing umbrellas; warm reflections shimmer softly on the wet pavement. Preserve the supplied composition and object identities throughout; no new objects or writing. Silent.",
+      "note": "From kept still P4_08b_t1.png: rainy stone steps with period figures under umbrellas."
+    },
+    "P4:08c": {
+      "part": "04",
+      "still_file": "P4_08c_t2.png",
+      "still_sha256_12": "e3884e5b9f0e",
+      "prompt": "Slow, gentle push-in on the alarmed 1890 crowd gathered beneath umbrellas around a rainy street-corner newsstand holding blank-text illustrated broadsheets. Steady fine rain falls past the warm glowing streetlamp while the bystanders hold their newspapers and umbrellas completely steady with subtle natural blinking and breathing; nobody folds or hands papers. Preserve the supplied composition and object identities throughout; no new objects or writing. Silent.",
+      "note": "From kept still P4_08c_t2.png: rainy newsstand crowd holding papers; keep papers and hands still."
+    },
+    "P4:09a": {
+      "part": "04",
+      "still_file": "P4_09a_t1.png",
+      "still_sha256_12": "2159e418bbf3",
+      "prompt": "Slow, gentle push-in on the three dark-suited financiers leaning over a large open ledger beside a glowing green-shaded banker's lamp. All three keep their hands and posture steady on the ledger and table with subtle natural breathing and blinking while warm desk light stays completely stable with zero flicker. Preserve the supplied composition and object identities throughout; no new objects or writing. Silent.",
+      "note": "From kept still P4_09a_t1.png: three financiers examining ledger under green banker's lamp."
+    },
+    "P4:09b": {
+      "part": "04",
+      "still_file": "P4_09b_t2.png",
+      "still_sha256_12": "8530b6e8d0b4",
+      "prompt": "Slow, gentle push-in on the sunlit wooden table where a sleeved hand holds a fountain pen poised at the flourished ink line beside a red wax seal on an open parchment volume. Fine golden dust motes drift softly in the warm afternoon light while the hand, pen, wax seal, inkwell, and brass stamp remain completely steady with zero flicker; no writing or letters appear. Preserve the supplied composition and object identities throughout; no new objects or writing. Silent.",
+      "note": "From kept still P4_09b_t2.png: pen already touching wax-sealed parchment; keep hand still so no text appears."
+    },
+    "P4:09c": {
+      "part": "04",
+      "still_file": "P4_09c_t2.png",
+      "still_sha256_12": "741be058a1d3",
+      "prompt": "Slow, gentle ease-in down the wood-panelled 1892 boardroom table where two executives lean forward shaking hands as bearded board members in frock coats watch from both sides. Everyone holds their poses and handshake calmly steady with subtle natural breathing and blinking while the brass chandelier and tall back window glow steadily with zero flicker. Preserve the supplied composition and object identities throughout; no new objects or writing. Silent.",
+      "note": "From kept still P4_09c_t2.png: 1892 boardroom handshake; hold poses and handshake steady."
+    },
+    "P4:09d": {
+      "part": "04",
+      "still_file": "P4_09d_t1.png",
+      "still_sha256_12": "3a329fd01435",
+      "prompt": "Slow, steady close push-in on the panelled wooden entrance door where two leather-gloved hands hold a wooden screwdriver and a fresh blank polished brass nameplate beside an older tarnished brass plate. Both gloved hands, the screwdriver, screws, and brass plates remain completely steady in warm daylight with zero flicker; no letters or engravings appear. Preserve the supplied composition and object identities throughout; no new objects or writing. Silent.",
+      "note": "From kept still P4_09d_t1.png: gloved hands with screwdriver and blank brass nameplate; keep hands and plate steady."
+    },
+    "N4:FACEOFFa": {
+      "part": "04",
+      "still_file": "N4_FACEOFFa_t1.png",
+      "still_sha256_12": "45ba97167b45",
+      "prompt": "Slow, smooth forward dolly down the twilight cobbled street between two grand competing electrical showroom windows, one displaying gleaming copper generators on the left and the other rows of glowing filament bulbs on the right. Warm golden showroom and streetlamp light glows steadily with zero flicker while distant carriages and pedestrians remain calm in the soft evening mist. Preserve the supplied composition and object identities throughout; no new objects or writing. Silent.",
+      "note": "From kept still N4_FACEOFFa_t1.png: rival AC dynamo and bulb showroom windows across cobbled street."
+    },
+    "N4:FACEOFFb": {
+      "part": "04",
+      "still_file": "N4_FACEOFFb_t2.png",
+      "still_sha256_12": "c70aed5e42d9",
+      "prompt": "Slow, smooth elevated aerial glide over the grand classical white domed exhibition halls surrounded by wooden scaffolding around a dark central reflecting basin at twilight. Gentle ripples shimmer softly across the reflecting pool beneath the fading sunset clouds while scaffolding, carts, and timber stacks remain completely still with zero flicker. Preserve the supplied composition and object identities throughout; no new objects or writing. Silent.",
+      "note": "From kept still N4_FACEOFFb_t2.png: 1893 World's Fair white halls under construction at dusk."
+    },
+    "P5:02b": {
+      "part": "05",
+      "still_file": "P5_02b_t1.png",
+      "still_sha256_12": "472f8dfa0508",
+      "prompt": "Slow, gentle push-in over the sunlit wooden drafting table holding two wax-sealed cream envelopes, a warm glowing filament bulb, and a sleeved hand resting lightly on a plain paper sheet. Tiny dust motes drift softly in the warm window sunbeam while the hand, envelopes, wooden ruler, inkwells, and lamp remain completely still with zero flicker; nobody slides or lifts the papers. Preserve the supplied composition and object identities throughout; no new objects or writing. Silent.",
+      "note": "From kept still P5_02b_t1.png: hand resting on bid sheet beside sealed envelopes; keep hand and envelopes still."
+    },
+    "P5:02c": {
+      "part": "05",
+      "still_file": "P5_02c_t1.png",
+      "still_sha256_12": "93664e92af18",
+      "prompt": "Slow, gentle ease-in across the sunlit 1892 drafting room where the broad-shouldered industrialist shakes hands with the older fair official while resting his other hand lightly on the sealed envelope already lying on the unrolled architectural plans. All three men hold their poses, handshake, and the sealed envelope completely steady with subtle natural breathing and blinking while window daylight stays steady with zero flicker; nobody slides or lifts the envelope. Preserve the supplied composition and object identities throughout; no new objects or writing. Silent.",
+      "note": "From kept still P5_02c_t1.png (per Claude Chief 23 Dec 10:12Z): envelope is already on table and handshake already joined; nobody slides it."
+    },
+    "P5:03a": {
+      "part": "05",
+      "still_file": "P5_03a_t1.png",
+      "still_sha256_12": "b5cb02c0ce72",
+      "prompt": "Slow, steady push-in on the heavy brass padlock securing the oak-and-glass display case that holds a clear glass filament bulb on a sunlit wooden table. Tiny golden dust motes float gently through the warm window sunbeams while the padlock, case, glass bulb, and background books stay completely still with zero flicker. Preserve the supplied composition and object identities throughout; no new objects or writing. Silent.",
+      "note": "From kept still P5_03a_t1.png: brass padlock locking glass bulb inside oak display case."
+    },
+    "P5:03b": {
+      "part": "05",
+      "still_file": "P5_03b_t1.png",
+      "still_sha256_12": "983d7b33111d",
+      "prompt": "Slow, gentle push-in inside the sunlit wooden storeroom where a clerk in a waistcoat holds the lid propped open over an empty straw-lined wooden shipping crate amid rows of empty crates. He keeps his hands and the crate lid completely steady with subtle natural breathing and blinking while soft dust motes drift through the window sunbeam; nobody lifts or closes the lid. Preserve the supplied composition and object identities throughout; no new objects or writing. Silent.",
+      "note": "From kept still P5_03b_t1.png: clerk holding lid over empty wooden crate; keep lid and hands steady."
+    },
+    "P5:03c": {
+      "part": "05",
+      "still_file": "P5_03c_t1.png",
+      "still_sha256_12": "89b7c372d5da",
+      "prompt": "Slow, smooth wide push-in across the bustling sunlit 1892 glassworks workshop lined with glowing brick annealing furnaces and rows of glass-blowing benches. Soft plumes of steam and warm furnace heat shimmer rise gently through the bright shafts of window light while the glassworkers keep their stances and glowing bulbs calm and steady with zero flicker. Preserve the supplied composition and object identities throughout; no new objects or writing. Silent.",
+      "note": "From kept still P5_03c_t1.png: 1892 glassworks with furnaces and workers; keep tools and molten glass steady."
+    },
+    "P5:03d": {
+      "part": "05",
+      "still_file": "P5_03d_t1.png",
+      "still_sha256_12": "1a4082d872b8",
+      "prompt": "Slow, steady forward glide down the long sunlit wooden warehouse aisle flanked by towering shelves of empty wooden lamp crates where a flat-capped foreman stands looking down at his pocket watch. Tiny dust motes drift slowly in the golden window rays while the foreman holds his pocket watch and stance completely steady with subtle breathing and blinking. Preserve the supplied composition and object identities throughout; no new objects or writing. Silent.",
+      "note": "From kept still P5_03d_t1.png: foreman holding pocket watch in long crate warehouse; keep watch still."
+    },
+    "P5:03e": {
+      "part": "05",
+      "still_file": "P5_03e_t2.png",
+      "still_sha256_12": "bced3d430e50",
+      "prompt": "Slow, gentle ease-in on the three moustached 1890s engineers gathered at a wooden glass-shop workbench beside a glowing brick furnace, one holding a clear glass globe in gloved hands while another peers through a brass magnifying glass. All three hold their hands, magnifying glass, and clear glass globe completely steady with subtle natural breathing and blinking while the background furnace glows steadily with zero flicker. Preserve the supplied composition and object identities throughout; no new objects or writing. Silent.",
+      "note": "From kept still P5_03e_t2.png: engineers inspecting glass bulb with magnifying glass; keep hands, lens, and globe still."
+    },
+    "P5:03f": {
+      "part": "05",
+      "still_file": "P5_03f_t1.png",
+      "still_sha256_12": "670970483cb0",
+      "prompt": "Slow, gentle close push-in on the two hands holding a clear two-piece stoppered glass globe with its frosted glass plug already seated in the neck above an open carved wooden mould on the sunlit workbench. Fine golden dust motes drift gently in the warm window light while both hands, the stoppered glass globe, and the carved wooden mould remain completely steady with zero flicker; nobody pulls or twists the stopper. Preserve the supplied composition and object identities throughout; no new objects or writing. Silent.",
+      "note": "From kept still P5_03f_t1.png: hands already holding seated two-piece stopper lamp; keep hands and stopper still."
+    },
+    "P5:04b": {
+      "part": "05",
+      "still_file": "P5_04b_t1.png",
+      "still_sha256_12": "a46afac965ba",
+      "prompt": "Slow, smooth push-in along the stone balustrade of the grand illuminated 1893 white exhibition halls at twilight where the smiling Explorer holds his open dark-blue notebook. Gentle fountain spray rises softly and golden lights ripple across the reflecting basin while the Explorer keeps his hands, open notebook, satchel, and glasses completely steady with a natural blink and subtle breath; zero flicker. Preserve the supplied composition and object identities throughout; no new objects or writing. Silent.",
+      "note": "From kept still P5_04b_t1.png: Explorer holding open notebook at illuminated World's Fair; keep notebook and hands still."
+    },
+    "P5:05": {
+      "part": "05",
+      "still_file": "P5_05_t1.png",
+      "still_sha256_12": "dc1a1861837d",
+      "prompt": "Slow, gentle push-in across the sunlit vaulted glass exhibition hall toward the gleaming brass polyphase gear-and-coil demonstration unit spinning on a wooden table before a fascinated Victorian crowd. The central copper-and-brass ring rotates smoothly in place with a steady warm golden sheen while the tall lean demonstrator keeps his hand resting steadily near the control and spectators stand calmly with subtle breathing and blinking; zero flicker. Preserve the supplied composition and object identities throughout; no new objects or writing. Silent.",
+      "note": "From kept still P5_05_t1.png: polyphase exhibition demo; spin central brass ring smoothly while keeping hands and crowd calm."
+    },
+    "P5:06a": {
+      "part": "05",
+      "still_file": "P5_06a_t1.png",
+      "still_sha256_12": "8e6aa69dc76d",
+      "prompt": "Slow, smooth elevated aerial glide over the sunlit stone watermill hydroelectric house nestled beside a foaming mountain river with wooden power poles running down the green valley road. The wooden waterwheel rotates smoothly and white river rapids flow gently downstream while pine trees, poles, and wires stay steady in crisp sunlit clarity with zero flicker. Preserve the supplied composition and object identities throughout; no new objects or writing. Silent.",
+      "note": "From kept still P5_06a_t1.png: Alpine watermill hydro station with valley transmission poles."
+    },
+    "P5:06c": {
+      "part": "05",
+      "still_file": "P5_06c_t1.png",
+      "still_sha256_12": "058483f4ec6b",
+      "prompt": "Slow, steady push-in inside the sunlit tall assembly hall showcasing a colossal brass-and-copper polyphase generator surrounded by workmen on ladders and timber scaffolding. Tiny dust motes drift gently through the warm skylight beams while all workmen hold their stances and tools calmly steady with subtle breathing; lighting remains completely stable with zero flicker. Preserve the supplied composition and object identities throughout; no new objects or writing. Silent.",
+      "note": "From kept still P5_06c_t1.png: massive 5,000 hp generator assembly hall; keep workmen and tools steady."
+    },
+    "P5:06d": {
+      "part": "05",
+      "still_file": "P5_06d_t1.png",
+      "still_sha256_12": "735d6d2d4253",
+      "prompt": "Slow, gentle push-in across the sunlit brick factory floor where workmen stand beside a smaller wheeled dynamo cart on the left and a large iron-and-copper alternating-current generator resting beneath a chain hoist on the right. Soft dust motes float in the warm window sunbeams while every worker keeps his hands and posture steady on the chains and housing; nobody pushes or swings the machines. Preserve the supplied composition and object identities throughout; no new objects or writing. Silent.",
+      "note": "From kept still P5_06d_t1.png: factory floor transitioning to AC generator; keep men and machines steady."
+    },
+    "P5:06f": {
+      "part": "05",
+      "still_file": "P5_06f_t1.png",
+      "still_sha256_12": "f9ad6509ac5b",
+      "prompt": "Slow, smooth high-angle push-in inside the towering stone hydroelectric turbine hall where twin turquoise waterfalls plunge down vertical shafts beside massive brass generators. White foaming water surges steadily downward with soft rising mist while the heavy brass generator rotors turn smoothly in place and warm lantern light stays stable with zero flicker. Preserve the supplied composition and object identities throughout; no new objects or writing. Silent.",
+      "note": "From kept still P5_06f_t1.png: Adams Power Plant interior waterfalls and brass turbines."
+    },
+    "P5:07a": {
+      "part": "05",
+      "still_file": "P5_07a_t2.png",
+      "still_sha256_12": "6bd739c05400",
+      "prompt": "Slow, smooth lateral glide across the snow-covered Niagara riverbank at winter twilight where the warmly glowing arched stone powerhouse feeds luminous golden power lines running across wooden poles toward the horizon. Soft river mist drifts slowly below the gorge while the glowing golden wires and powerhouse windows remain completely steady with zero flicker. Preserve the supplied composition and object identities throughout; no new objects or writing. Silent.",
+      "note": "From kept still P5_07a_t2.png: snowy Niagara powerhouse feeding glowing golden transmission line."
+    },
+    "P5:07b": {
+      "part": "05",
+      "still_file": "P5_07b_t1.png",
+      "still_sha256_12": "41e65e91d6f2",
+      "prompt": "Slow, smooth elevated aerial push-in over the evening 1896 brick city of Buffalo beside the lake harbour as the glowing golden transmission line curves across the fields into the warmly illuminated streets. Pale wisps of chimney and steamboat smoke drift softly upward while the glowing line, streetlamps, and brick building windows remain completely steady with zero flicker. Preserve the supplied composition and object identities throughout; no new objects or writing. Silent.",
+      "note": "From kept still P5_07b_t1.png: 1896 Buffalo aerial with glowing transmission line reaching lit streets."
+    },
+    "P5:08b": {
+      "part": "05",
+      "still_file": "P5_08b_t2.png",
+      "still_sha256_12": "8678b8247758",
+      "prompt": "Slow, smooth moonlit aerial drift over the misty Niagara waterfall and illuminated stone powerhouse as the luminous golden transmission line stretches toward the glowing low-rise 1896 city on the horizon. Soft white mist rises gently from the roaring falls and river below while the glowing golden line, powerhouse windows, and distant city lights remain completely steady with zero flicker. Preserve the supplied composition and object identities throughout; no new objects or writing. Silent.",
+      "note": "From kept still P5_08b_t2.png: moonlit Niagara gorge linking waterfall powerhouse to distant lit Buffalo."
+    },
+    "P5:08c": {
+      "part": "05",
+      "still_file": "P5_08c_t1.png",
+      "still_sha256_12": "d3559caefffc",
+      "prompt": "Slow, quiet push-in toward the solitary warm streetlamp glowing beside a dark brick corner storefront and blank hanging signboard on a misty 1890s cobblestone street at night. Faint evening mist drifts softly past the steady warm glass lantern while the cobblestones, dark shopfronts, and blank wooden sign remain completely still with zero flicker. Preserve the supplied composition and object identities throughout; no new objects or writing. Silent.",
+      "note": "From kept still P5_08c_t1.png: solitary warm streetlamp on quiet misty brick street corner."
+    },
+    "N6:AC_WAVEa": {
+      "part": "06",
+      "still_file": "N6_AC_WAVEa_t1.png",
+      "still_sha256_12": "cfc2080d7bcd",
+      "prompt": "Slow, gentle push-in toward the cream double wall socket beside the textured armchair and warm glowing background floor lamp in a cosy evening living room. Tiny golden dust motes drift softly through the steady warm lamplight with zero flicker while the wall socket, baseboard, rug, and armchair remain completely still. Preserve the supplied composition and object identities throughout; no new objects or writing. Silent.",
+      "note": "From kept still N6_AC_WAVEa_t1.png: modern double wall socket beside armchair in warm room."
+    },
+    "N6:AC_WAVEd": {
+      "part": "06",
+      "still_file": "N6_AC_WAVEd_t1.png",
+      "still_sha256_12": "adab9ac8dfa6",
+      "prompt": "Slow, smooth push-in across the quiet modern wooden kitchen table beneath the warm hanging dome lamp toward the twilight window overlooking distant silhouetted power pylons. Warm kitchen lamplight and dusk sky remain completely steady with zero flicker while the loaf of bread, ceramic bowl, chairs, and distant pylons stay still. Preserve the supplied composition and object identities throughout; no new objects or writing. Silent.",
+      "note": "From kept still N6_AC_WAVEd_t1.png: warm kitchen lamp with distant power pylons outside dusk window."
+    },
+    "P6:02a": {
+      "part": "06",
+      "still_file": "P6_02a_t1.png",
+      "still_sha256_12": "8f7cdde85151",
+      "prompt": "Slow, smooth elevated aerial push-in over the sunlit modern power station and steel transformer substation feeding high-voltage steel pylons marching across golden rolling hills. Soft white steam wisps rise gently from the power-station vents while warm sunset light and pylon lines stay completely steady with zero flicker. Preserve the supplied composition and object identities throughout; no new objects or writing. Silent.",
+      "note": "From kept still P6_02a_t1.png: modern power station, transformer yard, and steel pylons at golden hour."
+    },
+    "P6:02b": {
+      "part": "06",
+      "still_file": "P6_02b_t1.png",
+      "still_sha256_12": "a97048be256f",
+      "prompt": "Slow, sweeping aerial glide along the line of tall steel transmission pylons striding across misty golden-hour hills toward a distant sprawling sunlit city. Thin wisps of golden valley mist drift slowly between the trees and hills while warm sunset clouds and steel pylons stay calm and steady with zero flicker. Preserve the supplied composition and object identities throughout; no new objects or writing. Silent.",
+      "note": "From kept still P6_02b_t1.png: cross-country transmission pylons across misty hills at sunset."
+    },
+    "P6:02c": {
+      "part": "06",
+      "still_file": "P6_02c_t1.png",
+      "still_sha256_12": "1fab2f141503",
+      "prompt": "Slow, gentle push-in toward the wooden neighbourhood utility pole with its grey cylindrical step-down transformer feeding overhead drop wires into a cosy twilight wooden cottage with warmly glowing windows. Evening trees and tall grass sway imperceptibly in a soft breeze while the warm window glow and dusk sky remain completely steady with zero flicker. Preserve the supplied composition and object identities throughout; no new objects or writing. Silent.",
+      "note": "From kept still P6_02c_t1.png: pole-mounted step-down transformer feeding twilight cottage."
+    },
+    "P6:03a": {
+      "part": "06",
+      "still_file": "P6_03a_t1.png",
+      "still_sha256_12": "50019d7264bd",
+      "prompt": "Slow, gentle push-in on the white power brick plugged into the bedroom wall socket beside a warm bedside lamp, cable running neatly to a dark smartphone resting on the wooden nightstand. Tiny golden dust motes drift softly in the warm steady lamplight with zero flicker while the charger, cord, phone, alarm clock, and books stay completely still. Preserve the supplied composition and object identities throughout; no new objects or writing. Silent.",
+      "note": "From kept still P6_03a_t1.png: plugged-in phone charger brick and charging phone on bedside table."
+    },
+    "P6:03b": {
+      "part": "06",
+      "still_file": "P6_03b_t1.png",
+      "still_sha256_12": "cbe0bd3b93a8",
+      "prompt": "Slow, gentle close push-in on the sleeved hand resting its fingertips lightly atop the white wall-socket charger brick plugged into a sunlit plaster wall. Tiny dust motes float gently in the warm afternoon light while the hand, fingertips, charger brick, braided cable, and wooden desk remain completely steady with zero flicker; nobody unplugs or shifts the charger. Preserve the supplied composition and object identities throughout; no new objects or writing. Silent.",
+      "note": "From kept still P6_03b_t1.png: fingertips already resting on plugged-in charger; keep hand and charger still."
+    },
+    "P6:03c": {
+      "part": "06",
+      "still_file": "P6_03c_t2.png",
+      "still_sha256_12": "bca5706acb6f",
+      "prompt": "Slow, subtle close push-in on the white wall charger brick plugged into the warm-lit plaster wall socket, its faint amber seam lines glowing softly with gentle warmth. Tiny dust motes drift slowly in the warm air while the charger, socket, and subtle amber warmth stay smooth and steady with zero flicker. Preserve the supplied composition and object identities throughout; no new objects or writing. Silent.",
+      "note": "From kept still P6_03c_t2.png: close-up of warm glowing white charger brick in wall socket."
+    },
+    "P6:04a": {
+      "part": "06",
+      "still_file": "P6_04a_t1.png",
+      "still_sha256_12": "5938dd3b746f",
+      "prompt": "Slow, smooth underwater forward glide along the heavy armoured undersea power cable winding across the sunlit sandy ocean floor. Soft golden sunbeams shimmer gently down through the blue water as small bubbles rise slowly and kelp fronds sway lightly in the current; the heavy seabed cable stays firmly anchored and still. Preserve the supplied composition and object identities throughout; no new objects or writing. Silent.",
+      "note": "From kept still P6_04a_t1.png: armoured undersea power cable on sunlit ocean floor."
+    },
+    "P6:04b": {
+      "part": "06",
+      "still_file": "P6_04b_t2.png",
+      "still_sha256_12": "9235a16499b2",
+      "prompt": "Slow, steady forward glide down the central walkway of the vast modern high-voltage converter hall lined with towering suspended grey-and-blue glowing solid-state converter valve stacks beneath bright overhead skylights. Soft pale blue indicator edges glow calmly with zero flicker while tiny dust motes drift gently in the skylight beams; all equipment and railings remain completely still. Preserve the supplied composition and object identities throughout; no new objects or writing. Silent.",
+      "note": "From kept still P6_04b_t2.png: modern HVDC solid-state converter hall."
+    },
+    "P6:04c": {
+      "part": "06",
+      "still_file": "P6_04c_t2.png",
+      "still_sha256_12": "845761077db2",
+      "prompt": "Slow, gentle push-in inside the modern glass-walled control room where hard-hatted engineers in high-visibility vests watch rows of tall blue-lit converter stacks through the wide observation window. Soft pale blue light across the converter modules brightens gently and steadily with zero flicker while the engineers hold their seated and standing poses calmly with subtle natural breathing. Preserve the supplied composition and object identities throughout; no new objects or writing. Silent.",
+      "note": "From kept still P6_04c_t2.png: modern control room engineers overlooking glowing converter stacks."
+    },
+    "P6:04d": {
+      "part": "06",
+      "still_file": "P6_04d_t2.png",
+      "still_sha256_12": "c18e7ccfd7a8",
+      "prompt": "Slow, smooth high-angle aerial tracking glide beside the modern cable-laying vessel sailing across golden sunlit ocean waves with its massive deck cable drum paying a single dark submarine cable smoothly over the stern gantry. White ocean wake foams gently behind the stern while sunlit sea swells roll steadily and the ship structure stays completely solid with zero flicker. Preserve the supplied composition and object identities throughout; no new objects or writing. Silent.",
+      "note": "From kept still P6_04d_t2.png: modern ocean cable-laying ship at golden hour."
+    },
+    "P6:04e": {
+      "part": "06",
+      "still_file": "P6_04e_t1.png",
+      "still_sha256_12": "c7f2e99c7ece",
+      "prompt": "Slow, smooth underwater forward glide along the heavy segmented seabed cable whose collared joints glow softly with warm amber light beneath a sunlit green-blue ocean. Tiny air bubbles rise gently and small background fish drift calmly past swaying sea plants while the warm glowing cable remains completely steady and anchored with zero flicker. Preserve the supplied composition and object identities throughout; no new objects or writing. Silent.",
+      "note": "From kept still P6_04e_t1.png: glowing HVDC seabed cable with small fish and sea plants."
+    },
+    "P6:04f": {
+      "part": "06",
+      "still_file": "P6_04f_t1.png",
+      "still_sha256_12": "da67ea4397b3",
+      "prompt": "Slow, smooth underwater aerial glide along the luminous golden-glowing high-voltage direct-current cable snaking far into the dark deep-ocean floor. Fine deep-sea sediment specks drift lazily in the dim blue currents while the steady golden glow flows softly along the armoured cable with zero flicker. Preserve the supplied composition and object identities throughout; no new objects or writing. Silent.",
+      "note": "From kept still P6_04f_t1.png: luminous golden HVDC cable winding across dark ocean floor."
+    },
+    "N6:BOTHa": {
+      "part": "06",
+      "still_file": "N6_BOTHa_t1.png",
+      "still_sha256_12": "df1e18b70657",
+      "prompt": "Slow, sweeping golden-hour aerial glide along the sunlit coastal cliffs lined with tall steel transmission pylons leading into a warm glowing modern skyline beside calm ocean coves. Gentle white ocean surf rolls smoothly along the shoreline while sunset clouds, glowing city towers, and steel pylons remain completely steady with zero flicker. Preserve the supplied composition and object identities throughout; no new objects or writing. Silent.",
+      "note": "From kept still N6_BOTHa_t1.png: coastal transmission pylons feeding modern sunset skyline."
+    },
+    "N6:BOTHb": {
+      "part": "06",
+      "still_file": "N6_BOTHb_t1.png",
+      "still_sha256_12": "622148a8d8a4",
+      "prompt": "Slow, smooth coastal aerial push-in over the cliffside converter station where a glowing golden undersea direct-current cable rises from foaming ocean surf to meet overhead alternating-current transmission lines crossing the misty green hills. Gentle ocean waves wash softly against the rocky shore and faint coastal mist drifts slowly while all glowing lines stay completely steady with zero flicker. Preserve the supplied composition and object identities throughout; no new objects or writing. Silent.",
+      "note": "From kept still N6_BOTHb_t1.png: cliffside substation linking glowing undersea DC cable to overhead AC pylons."
+    },
+    "N6:NEXTb": {
+      "part": "06",
+      "still_file": "N6_NEXTb_t1.png",
+      "still_sha256_12": "c34fdc24f78a",
+      "prompt": "Slow, quiet aerial drift across the twilight New Mexico desert scrubland toward three small wooden research shacks with warmly glowing windows and a vintage pickup truck parked beneath distant dark mesas. Faint evening dusk stillness holds across the desert sky while warm window lights remain completely steady with zero flicker. Preserve the supplied composition and object identities throughout; no new objects or writing. Silent.",
+      "note": "From kept still N6_NEXTb_t1.png: dusk New Mexico desert outpost shacks (next-film teaser)."
+    },
+    "N6:NEXTc": {
+      "part": "06",
+      "still_file": "N6_NEXTc_t2.png",
+      "still_sha256_12": "e48e9450256b",
+      "prompt": "Slow, quiet push-in across the wooden research cabin desk covered with slide rules, pencils, and calculation pads beneath a steady glowing green-shaded desk lamp, looking out the window toward the distant desert test tower at dawn. Tiny dust motes drift gently in the steady warm lamplight with zero flicker while all papers, slide rules, and tools stay completely still. Preserve the supplied composition and object identities throughout; no new objects or writing. Silent.",
+      "note": "From kept still N6_NEXTc_t2.png: calculation desk overlooking desert tower at dawn."
+    },
+    "N6:NEXTd": {
+      "part": "06",
+      "still_file": "N6_NEXTd_t1.png",
+      "still_sha256_12": "a19a98f4f0b6",
+      "prompt": "Slow, solemn push-in across the silent dawn desert floor toward the tall steel lattice test tower silhouetted against the pale amber horizon and deep navy morning sky. Faint wispy ground dust drifts gently across the sunlit sand while the tower and horizon light remain completely steady with zero flicker. Preserve the supplied composition and object identities throughout; no new objects or writing. Silent.",
+      "note": "From kept still N6_NEXTd_t1.png: desert steel test tower at dawn."
+    }
+  }
+}

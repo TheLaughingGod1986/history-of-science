@@ -353,3 +353,17 @@ Publication: automatic review rejected the branch push. Finished evidence awaits
 - **Sheets saved to studio-live (`08_Thumbnail/Selected/`):** `hos_128_thumbs_v01_preview_ABC.jpg` (`thumb_preview.py`), `hos_128_thumbs_v01_family_ABC.jpg` (`style_sheet.py` vs live 001–004), `hos_128_thumbs_v01_badge_1035_168_ABC.jpg` (`10:35` badge check), and `hos_128_thumbs_v01_vs_best_performers_168.jpg` (`168×94` + `360×202` beside `002`, `004`, `008`, `001`).
 - **Records:** `08_Thumbnail/THUMBS_INDEX_v01.json`, `08_Thumbnail/FLOW_MINT_LOG_J6864_v01.json`, `08_Thumbnail/README.md`, three `.create.json` receipts, `_mint_hos_128_thumbs_flow_v01.py`, `_compose_hos_128_thumbs_v01.py`.
 - **Next:** Non-maker phone-size check beside channel's best performers recommending one to launch and one to test, then non-maker Chief pick & PR merge. No YouTube upload or Studio change.
+
+## J6859 moving clips v01 — 23 Dec 2026 (built by gemini, parked for non-maker QA J6860)
+
+- **Scope & compliance:** All **104 / 104** kept stills (`STILL_DECISIONS_v01.json`, `claudecode` J6858) animated via guarded Flow **Veo 3.1 - Lite** (`16:9`, `8 s`, `x1`, `5 cr`/clip, exact-chat J6619 harvest method, sound stripped, decode-verified) per `CHIEF_RULING_PICTURES_v03.md`, `CHIEF_ROW_CHANGES_v03.json`, and Claude Chief's 23 Dec 10:12Z single-move/no-object-handling rule.
+- **Four test clips (`P1:01a`, `P1:03a`, `P2:09b`, `P1:03b`):** **4 / 4 PASS** on direct moving-video inspection (`FPS=2`, full 8 s) before running Parts 01–06.
+- **Full batch (`Parts 01–06`):** **104 / 104 HARVESTED** (`Part 01: 17/17`, `Part 02: 16/16`, `Part 03: 16/16`, `Part 04: 18/18`, `Part 05: 18/18`, `Part 06: 19/19`). One transient Flow error on `N3:BOTHb` t01 (`0 cr` debited, reversed via `SharedFlowAccounting.reverse_policy_refusal`) recovered cleanly on t02 (`5 cr`).
+- **Verification (all 104 silent MP4s on NAS `04_Generated-Clips/clips_v01/`):** `1280×720`, `8.0 s`, `24 fps`, `h264/yuv420p`, `silent_audio_streams=0`, `decode_ok=True`, `end_empty=True`, SHA-256 bit-for-bit matched to `CLIPS_MANIFEST_v01.json` (`269.34 MB` silent / `284.50 MB` raw; zero media in git).
+- **Spend:** **520 / 600 Flow credits** (`9,980 -> 9,460`, **80 cr headroom** for any J6860 retries; **GBP 0 cash**). All Flow reservations released; final balance `9,460` logged to `05_Analytics/ai_spend/ledger.jsonl`.
+- **Records:** `07_Edit-Project/CLIPS_MANIFEST_v01.json`, `07_Edit-Project/CLIPS_PROMPTS_v01.json`, `07_Edit-Project/CLIPS_REPORT_J6859_v01.md`.
+- **Local CI (`00_Brand/Channel-Setup/tools/check_all.sh 128`):**
+```text
+ALL CHECKS PASS
+```
+- **Next:** Independent non-maker clip QA (**`J6860`**, `claudecode`) to inspect dense frame sheets and issue `CLIP_DECISIONS_v01.json`. No clip KEEP or `picture` PASS claimed here.
