@@ -1,0 +1,197 @@
+{
+  "film": "136",
+  "slug": "136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained",
+  "job": "J6910",
+  "for": "J6880 consolidation (Acting Chief gemini ruling, 23 Dec 2026)",
+  "reviewed_at_utc": "2026-12-23",
+  "scope": "16 make_first stills made by gemini in J6877; none of the 81 claudecode-made stills judged here",
+  "method": "Each still opened at full size (1376x768) from the NAS stills_v02 folder beside its LINES_v03 line and its CHIEF_ROW_CHANGES_v02 prompt (changes file wins over plates); Explorer rows checked against 01_Character/05_Generation-References/hos-explorer-reference-v01.jpg; sha256 of every file matched STILLS_MANIFEST_v02.json. Bar: KEEP unless a viewer would doubt the scene.",
+  "summary": {
+    "keep": 15,
+    "fix": 1,
+    "test_clip_rows": {
+      "P1:07a": "KEEP",
+      "P2:28b2": "FIX"
+    }
+  },
+  "credits_spent": 0,
+  "gbp_spent": 0,
+  "rows": [
+    {
+      "row_id": "P1:05a",
+      "file": "04_Generated-Clips/stills_v02/P1_05a_t1.png",
+      "file_sha256": "cc47531f89a9c9761a995032713c8bca0b9c010a3017af90bb2401259217f362",
+      "maker": "gemini",
+      "maker_job": "J6877",
+      "reviewer": "claudecode",
+      "decision": "KEEP",
+      "fix": null,
+      "notes": "Person in light jacket under tall trees, adobe walls and mesas: present-day New Mexico park. Face and hands clean (hands in pockets). No text."
+    },
+    {
+      "row_id": "P1:06b",
+      "file": "04_Generated-Clips/stills_v02/P1_06b_t1.png",
+      "file_sha256": "3738be5b0c3293fcb6bd4a225f784be44a8f2db7afbaf95eaaf2b6e1bba95e5a",
+      "maker": "gemini",
+      "maker_job": "J6877",
+      "reviewer": "claudecode",
+      "decision": "KEEP",
+      "fix": null,
+      "notes": "Thin man, close-cropped dark hair, grey suit at head of long oak table among seated colleagues; 1940s room. Chalkboard scrawl is soft, unreadable background texture. Hands clean."
+    },
+    {
+      "row_id": "P1:07a",
+      "file": "04_Generated-Clips/stills_v02/P1_07a_t1.png",
+      "file_sha256": "7ffcd3327c46ae57624f09eddb11ab7ccb23b972948b49cdb325122abe8eb719",
+      "maker": "gemini",
+      "maker_job": "J6877",
+      "reviewer": "claudecode",
+      "decision": "KEEP",
+      "fix": null,
+      "notes": "TEST-CLIP ROW. Heavy-browed man, wavy dark hair, tweed jacket, hands still at sides beside a green slate with two chalk circles close together; seated colleagues watch. Period right, faces and hands clean, board has only the two circles. Back-of-head colleague in the foreground is large but reads as an over-the-shoulder view."
+    },
+    {
+      "row_id": "P1:13a",
+      "file": "04_Generated-Clips/stills_v02/P1_13a_t1.png",
+      "file_sha256": "dcae14844a8d518da96fa1ff47ff0954bc0c8788a2d943b46a2e9d238d5abce4",
+      "maker": "gemini",
+      "maker_job": "J6877",
+      "reviewer": "claudecode",
+      "decision": "KEEP",
+      "fix": null,
+      "notes": "Grey-moustached man, dark three-piece suit, hands flat on desk, green lamp, rotary phone, closed folder, Chicago skyline through window at dusk. Loose page on the desk and chalkboard carry only illegible scrawl."
+    },
+    {
+      "row_id": "P2:15a",
+      "file": "04_Generated-Clips/stills_v02/P2_15a_t1.png",
+      "file_sha256": "9efa006afc6908946ab8557f8946524a870eb89ab6f07bbd376d772552e94483",
+      "maker": "gemini",
+      "maker_job": "J6877",
+      "reviewer": "claudecode",
+      "decision": "KEEP",
+      "fix": null,
+      "notes": "Broad-faced man in cardigan by green slate of chalk arcs, hands at sides; bespectacled young man in shirtsleeves and narrow tie beside a brass calculator. Period right, faces and hands clean. Faint scrawl on the slate stays unreadable at full size."
+    },
+    {
+      "row_id": "P2:17a",
+      "file": "04_Generated-Clips/stills_v02/P2_17a_t1.png",
+      "file_sha256": "1ea898ec37ca46bd6973b6e41ea72ccd1f27f7fdc47aff5e9be8515513e37726",
+      "maker": "gemini",
+      "maker_job": "J6877",
+      "reviewer": "claudecode",
+      "decision": "KEEP",
+      "fix": null,
+      "notes": "Same bespectacled young theorist as P2:15a (consistent), hands still, brass slide rule, cream pads, lamp. Background chalk and loose paper carry only illegible scrawl."
+    },
+    {
+      "row_id": "P2:28b2",
+      "file": "04_Generated-Clips/stills_v02/P2_28b2_t1.png",
+      "file_sha256": "8461d09257c085abe657325fde6b44fab8505c4ae0689287128f841cf7026b14",
+      "maker": "gemini",
+      "maker_job": "J6877",
+      "reviewer": "claudecode",
+      "decision": "FIX",
+      "fix": "Turn the Explorer three-quarters to his right so he faces left through the doorway with his eyes on the rising chalk curve (keep the hallway, doorway, slate, light and pose otherwise unchanged).",
+      "notes": "TEST-CLIP ROW. Explorer on model against 01_Character/05_Generation-References/hos-explorer-reference-v01.jpg: tousled brown hair, round gold glasses, teal long coat, mustard waistcoat with chain, brown cravat, leather satchel; hands still. Fault = wrong action: he looks off-frame right, away from the room, so the beat (a relieved nod at the curve) would play as a nod at nothing. Minor: a few chalk pseudo-equations beside the curve (soft; acceptable if the retry keeps them faint)."
+    },
+    {
+      "row_id": "P3:35b",
+      "file": "04_Generated-Clips/stills_v02/P3_35b_t1.png",
+      "file_sha256": "df0e7cfff1e33e3da10877cc839010d30d05d86a8357669951fec76d034e7c29",
+      "maker": "gemini",
+      "maker_job": "J6877",
+      "reviewer": "claudecode",
+      "decision": "KEEP",
+      "fix": null,
+      "notes": "Same broad-faced cardigan man (consistent with P2:15a) at a chalkboard in a plain timber office, colleagues (men and women) seated, desert through the windows: Los Alamos 1943 reads right. Hands behind his back. Board scrawl unreadable."
+    },
+    {
+      "row_id": "P3:37b",
+      "file": "04_Generated-Clips/stills_v02/P3_37b_t1.png",
+      "file_sha256": "2f9f0f9eff3dd56b37577e54cc70a49f395dc67bb2a9cabc281fa5b8f2529714",
+      "maker": "gemini",
+      "maker_job": "J6877",
+      "reviewer": "claudecode",
+      "decision": "KEEP",
+      "fix": null,
+      "notes": "Compact man, receding dark hair, thick brows, white lab coat leaning over a brass-and-glass counting apparatus in a timber lab, desert outside. Hands clean. Right-hand background slate has larger chalk pseudo-maths, but it is soft and out of focus; it does not read as words."
+    },
+    {
+      "row_id": "P3:50a",
+      "file": "04_Generated-Clips/stills_v02/P3_50a_t1.png",
+      "file_sha256": "9942765ea8df8026ea8bf492f9341ab1da323b8574e09165806db8b0c796c5ae",
+      "maker": "gemini",
+      "maker_job": "J6877",
+      "reviewer": "claudecode",
+      "decision": "KEEP",
+      "fix": null,
+      "notes": "Thin man, close-cropped hair, grey suit (consistent with P1:06b) at a window onto pine forest and mesa cliffs. Hand on bench is clean. No text."
+    },
+    {
+      "row_id": "P4:53b",
+      "file": "04_Generated-Clips/stills_v02/P4_53b_t1.png",
+      "file_sha256": "d2411c779c9be7b7579a753d55c8928537788f7c87bfcfda21464f6cb3b36412",
+      "maker": "gemini",
+      "maker_job": "J6877",
+      "reviewer": "claudecode",
+      "decision": "KEEP",
+      "fix": null,
+      "notes": "Lean fair-haired man in khaki shirt beside a wooden console of brass toggles and unmarked dials, rain streaking a riveted window, timber bunker at night. Hands clean, no clock, no text."
+    },
+    {
+      "row_id": "P4:54b",
+      "file": "04_Generated-Clips/stills_v02/P4_54b_t1.png",
+      "file_sha256": "d7ccea6ce3f3f38ae403057db8c9ab0c1c9cf1597991273b72a60bafab2829f1",
+      "maker": "gemini",
+      "maker_job": "J6877",
+      "reviewer": "claudecode",
+      "decision": "KEEP",
+      "fix": null,
+      "notes": "Short balding long-nosed man in khaki field jacket at a table under a hanging lamp, slight smile, closed notebook; night tent at Base Camp. Hands clean. Faint stencil on a crate is unreadable."
+    },
+    {
+      "row_id": "P4:55a",
+      "file": "04_Generated-Clips/stills_v02/P4_55a_t1.png",
+      "file_sha256": "28874ada6ebc9c6708f7ce8e24457b30dd1a930674afecb529baec667d7d296d",
+      "maker": "gemini",
+      "maker_job": "J6877",
+      "reviewer": "claudecode",
+      "decision": "KEEP",
+      "fix": null,
+      "notes": "Fair-haired man in khaki shirt frowning, arms folded, lamplit table at night. Clear anger beat. Note for the edit: his hair is fuller and face older than P4:53b, but khaki and fair hair carry the identity; papers on the desk carry only illegible scrawl."
+    },
+    {
+      "row_id": "P4:61a",
+      "file": "04_Generated-Clips/stills_v02/P4_61a_t1.png",
+      "file_sha256": "26c279bf9620126bfa70e1088d59f208e4b83e7a1f394c00d4f9875797fca823",
+      "maker": "gemini",
+      "maker_job": "J6877",
+      "reviewer": "claudecode",
+      "decision": "KEEP",
+      "fix": null,
+      "notes": "Same balding Fermi figure (consistent with P4:54b) standing on open desert sand at dawn, notebook in breast pocket, hands at sides, tents behind. Clean."
+    },
+    {
+      "row_id": "P4:62a",
+      "file": "04_Generated-Clips/stills_v02/P4_62a_t1.png",
+      "file_sha256": "bc9e70632b425dd1e51123c019b6c0a7bcfbdaf14abde0a538e01c24481fb2cd",
+      "maker": "gemini",
+      "maker_job": "J6877",
+      "reviewer": "claudecode",
+      "decision": "KEEP",
+      "fix": null,
+      "notes": "Same Fermi figure in golden sunrise light looking down at the sand ahead, hands at sides, tents, poles and mesas behind. Clean."
+    },
+    {
+      "row_id": "P4:66a",
+      "file": "04_Generated-Clips/stills_v02/P4_66a_t1.png",
+      "file_sha256": "b33aa484542ac1cd8176703ce3bf246213971198f5c1d6e9d794e82a5fa255f4",
+      "maker": "gemini",
+      "maker_job": "J6877",
+      "reviewer": "claudecode",
+      "decision": "KEEP",
+      "fix": null,
+      "notes": "Explorer on model against hos-explorer-reference-v01.jpg (hair, round gold glasses, teal coat, mustard waistcoat, brown cravat, satchel, brown boots), crouched by a timber-and-sandbag parapet, hands on knees, smiling down at paper scraps beside a flat brass ruler, Base Camp tents behind. Tiny scribble marks on two scraps are unreadable at full size (and fit scraps torn from a notebook)."
+    }
+  ]
+}
