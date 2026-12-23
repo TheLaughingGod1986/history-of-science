@@ -1,0 +1,392 @@
+{
+  "part": "01",
+  "title": "Part 01 — T",
+  "film": "128_Edison-Tesla-Westinghouse-Why-Do-We-Use-AC-Instead-Of-DC",
+  "working_title": "Why Do We Use AC Instead of DC? (Edison vs Tesla)",
+  "version": "v02_j6791_vo_natural_v02",
+  "task": "J6791",
+  "generation_authorized": false,
+  "script_file": "01_Script/edison_tesla_ac_dc_script_master_v03.md",
+  "script_sha256": "c389c3cfbf758f5f261103bc6aa174cdb85dcc6f48c7e546f50ae63c98d3bb8b",
+  "vo_file": "02_Voiceover/hos128_long_natural_v02.wav",
+  "vo_duration_s": 634.734,
+  "vo_timings": "02_Voiceover/delivery_natural_v02/WORD_TIMINGS.json",
+  "part_window_s": [
+    0,
+    98.352
+  ],
+  "flow_policy": "Nano Banana 2.1 still (0 cr) as start frame, then Veo 3.1 - Lite 8 s (5 cr). Omni 1.2 Flash rows from v01 moved to Lite. No named people in any prompt.",
+  "plates": [
+    {
+      "id": "P1:01a",
+      "v01_row": "P1:01",
+      "film_in_s": 0.0,
+      "film_out_s": 3.78,
+      "dur_s": 3.78,
+      "spoken_under_cut": "Why does every wall socket use alternating current",
+      "source_kind": "flow_still_then_veo_3_1_lite",
+      "explorer": false,
+      "shot_description": "warm golden-lit 3D cartoon workshop cutaway: a modern wall socket glows with a crisp pulsing blue-gold alternating wave, snapping back to a Victorian iron-and-copper transformer lifting a thin gleaming wire across a glowing city skyline (ANSWER IMAGE by 0:05; TITLE QUESTION ends ~0:05.2 nominal)",
+      "teach_overlays": {
+        "label": [
+          "WHY AC WON"
+        ]
+      },
+      "generation_authorized": false,
+      "still_model": "Nano Banana 2.1 (0 cr)",
+      "clip_model": "Veo 3.1 - Lite 8 s (5 cr)",
+      "prompt": "Premium 3D cartoon (angle 1 of 2 on this beat: new camera position, same set) in HOS warm period palette. warm golden-lit 3D cartoon workshop cutaway: a modern wall socket glows with a crisp pulsing blue-gold alternating wave, snapping back to a Victorian iron-and-copper transformer lifting a thin gleaming wire across a glowing city skyline Stable warm light, zero flicker, zero lava drip or molten bead. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Explorer. No Orbit.",
+      "credits_try1": 5
+    },
+    {
+      "id": "P1:01b",
+      "v01_row": "P1:01",
+      "film_in_s": 3.78,
+      "film_out_s": 7.14,
+      "dur_s": 3.36,
+      "spoken_under_cut": "instead of Edison's direct current?",
+      "source_kind": "flow_still_then_veo_3_1_lite",
+      "explorer": false,
+      "shot_description": "warm golden-lit 3D cartoon workshop cutaway: a modern wall socket glows with a crisp pulsing blue-gold alternating wave, snapping back to a Victorian iron-and-copper transformer lifting a thin gleaming wire across a glowing city skyline (ANSWER IMAGE by 0:05; TITLE QUESTION ends ~0:05.2 nominal)",
+      "teach_overlays": {},
+      "generation_authorized": false,
+      "still_model": "Nano Banana 2.1 (0 cr)",
+      "clip_model": "Veo 3.1 - Lite 8 s (5 cr)",
+      "prompt": "Premium 3D cartoon (angle 2 of 2 on this beat: new camera position, same set) in HOS warm period palette. warm golden-lit 3D cartoon workshop cutaway: a modern wall socket glows with a crisp pulsing blue-gold alternating wave, snapping back to a Victorian iron-and-copper transformer lifting a thin gleaming wire across a glowing city skyline Stable warm light, zero flicker, zero lava drip or molten bead. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Explorer. No Orbit.",
+      "credits_try1": 5
+    },
+    {
+      "id": "P1:02a",
+      "v01_row": "P1:02",
+      "film_in_s": 7.14,
+      "film_out_s": 11.87,
+      "dur_s": 4.73,
+      "spoken_under_cut": "Because transformers lift alternating current to cross whole cities,",
+      "source_kind": "flow_still_then_veo_3_1_lite",
+      "explorer": false,
+      "shot_description": "3D cartoon street cutaway of an 1882 Manhattan trench: workmen lower heavy underground copper conductors beside dimming warm street lamps while a thin overhead AC wire hums cleanly past a bronze transformer box (CORE ANSWER & PROMISE land ~0:12.8 nominal, inside 0:15)",
+      "teach_overlays": {
+        "label": [
+          "HEAT IN WIRES"
+        ]
+      },
+      "generation_authorized": false,
+      "still_model": "Nano Banana 2.1 (0 cr)",
+      "clip_model": "Veo 3.1 - Lite 8 s (5 cr)",
+      "prompt": "Premium 3D cartoon (angle 1 of 2 on this beat: new camera position, same set) in HOS warm period palette. 3D cartoon street cutaway of an 1882 Manhattan trench: workmen lower heavy underground copper conductors beside dimming warm street lamps while a thin overhead AC wire hums cleanly past a bronze transformer box Stable warm light, zero flicker, zero lava drip or molten bead. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Explorer. No Orbit.",
+      "credits_try1": 5
+    },
+    {
+      "id": "P1:02b",
+      "v01_row": "P1:02",
+      "film_in_s": 11.87,
+      "film_out_s": 16.812,
+      "dur_s": 4.942,
+      "spoken_under_cut": "and that physics sparked the battle that wired your home.",
+      "source_kind": "flow_still_then_veo_3_1_lite",
+      "explorer": false,
+      "shot_description": "3D cartoon street cutaway of an 1882 Manhattan trench: workmen lower heavy underground copper conductors beside dimming warm street lamps while a thin overhead AC wire hums cleanly past a bronze transformer box (CORE ANSWER & PROMISE land ~0:12.8 nominal, inside 0:15)",
+      "teach_overlays": {},
+      "generation_authorized": false,
+      "still_model": "Nano Banana 2.1 (0 cr)",
+      "clip_model": "Veo 3.1 - Lite 8 s (5 cr)",
+      "prompt": "Premium 3D cartoon (angle 2 of 2 on this beat: new camera position, same set) in HOS warm period palette. 3D cartoon street cutaway of an 1882 Manhattan trench: workmen lower heavy underground copper conductors beside dimming warm street lamps while a thin overhead AC wire hums cleanly past a bronze transformer box Stable warm light, zero flicker, zero lava drip or molten bead. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Explorer. No Orbit.",
+      "credits_try1": 5
+    },
+    {
+      "id": "P1:03a",
+      "v01_row": "P1:03",
+      "film_in_s": 16.812,
+      "film_out_s": 22.172,
+      "dur_s": 5.36,
+      "spoken_under_cut": "At stake were vast fortunes in copper, deadly high-voltage risks,",
+      "source_kind": "flow_still_then_veo_3_1_lite",
+      "explorer": false,
+      "shot_description": "3D cartoon dramatic contrast: glowing 1882 carbon bulbs over an expensive trench of copper feeders, cutting to a broad-shouldered American industrialist with a full walrus moustache and side whiskers, in a dark frock coat and a tall lean young engineer with a thin dark moustache and centre-parted dark hair, in a dark tailored three-piece suit beside a gleaming brass spinning coil (STAKES land ~0:22.4 nominal, inside 0:25)",
+      "teach_overlays": {
+        "label": [
+          "WAR OF CURRENTS"
+        ]
+      },
+      "generation_authorized": false,
+      "still_model": "Nano Banana 2.1 (0 cr)",
+      "clip_model": "Veo 3.1 - Lite 8 s (5 cr)",
+      "prompt": "Premium 3D cartoon (angle 1 of 2 on this beat: new camera position, same set) in HOS warm period palette. 3D cartoon dramatic contrast: glowing 1882 carbon bulbs over an expensive trench of copper feeders, cutting to a broad-shouldered American industrialist with a full walrus moustache and side whiskers, in a dark frock coat and a tall lean young engineer with a thin dark moustache and centre-parted dark hair, in a dark tailored three-piece suit beside a gleaming brass spinning coil Stable warm light, zero flicker, zero lava drip or molten bead. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Explorer. No Orbit.",
+      "credits_try1": 5
+    },
+    {
+      "id": "P1:03b",
+      "v01_row": "P1:03",
+      "film_in_s": 22.172,
+      "film_out_s": 28.912,
+      "dur_s": 6.74,
+      "spoken_under_cut": "and the surprise twist that still puts direct current inside your phone today.",
+      "source_kind": "flow_still_then_veo_3_1_lite",
+      "explorer": false,
+      "shot_description": "3D cartoon dramatic contrast: glowing 1882 carbon bulbs over an expensive trench of copper feeders, cutting to a broad-shouldered American industrialist with a full walrus moustache and side whiskers, in a dark frock coat and a tall lean young engineer with a thin dark moustache and centre-parted dark hair, in a dark tailored three-piece suit beside a gleaming brass spinning coil (STAKES land ~0:22.4 nominal, inside 0:25)",
+      "teach_overlays": {},
+      "generation_authorized": false,
+      "still_model": "Nano Banana 2.1 (0 cr)",
+      "clip_model": "Veo 3.1 - Lite 8 s (5 cr)",
+      "prompt": "Premium 3D cartoon (angle 2 of 2 on this beat: new camera position, same set) in HOS warm period palette. 3D cartoon dramatic contrast: glowing 1882 carbon bulbs over an expensive trench of copper feeders, cutting to a broad-shouldered American industrialist with a full walrus moustache and side whiskers, in a dark frock coat and a tall lean young engineer with a thin dark moustache and centre-parted dark hair, in a dark tailored three-piece suit beside a gleaming brass spinning coil Stable warm light, zero flicker, zero lava drip or molten bead. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Explorer. No Orbit.",
+      "credits_try1": 5
+    },
+    {
+      "id": "P1:04a",
+      "v01_row": "P1:04",
+      "film_in_s": 28.912,
+      "film_out_s": 33.462,
+      "dur_s": 4.55,
+      "spoken_under_cut": "It began on the afternoon of the 4th of September, 1882,",
+      "source_kind": "flow_still_then_veo_3_1_lite",
+      "explorer": false,
+      "shot_description": "3D cartoon 1882 Lower Manhattan brick powerhouse at 257 Pearl Street: six giant iron dynamos driven by coal-fired steam engines spin with clean warm sparks as golden light blooms across office and shop windows (FIRST REAL FACT lands ~0:36.0 nominal, before 0:45; sequential card 1)",
+      "teach_overlays": {
+        "when": [
+          "New York, 4 September 1882"
+        ]
+      },
+      "generation_authorized": false,
+      "still_model": "Nano Banana 2.1 (0 cr)",
+      "clip_model": "Veo 3.1 - Lite 8 s (5 cr)",
+      "prompt": "Premium 3D cartoon (angle 1 of 3 on this beat: new camera position, same set) in HOS warm period palette. 3D cartoon 1882 Lower Manhattan brick powerhouse at 257 Pearl Street: six giant iron dynamos driven by coal-fired steam engines spin with clean warm sparks as golden light blooms across office and shop windows Stable warm light, zero flicker, zero lava drip or molten bead. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Explorer. No Orbit.",
+      "credits_try1": 5
+    },
+    {
+      "id": "P1:04b",
+      "v01_row": "P1:04",
+      "film_in_s": 33.462,
+      "film_out_s": 38.552,
+      "dur_s": 5.09,
+      "spoken_under_cut": "in Lower Manhattan, when Thomas Edison switched on Pearl Street Station,",
+      "source_kind": "flow_still_then_veo_3_1_lite",
+      "explorer": false,
+      "shot_description": "3D cartoon 1882 Lower Manhattan brick powerhouse at 257 Pearl Street: six giant iron dynamos driven by coal-fired steam engines spin with clean warm sparks as golden light blooms across office and shop windows (FIRST REAL FACT lands ~0:36.0 nominal, before 0:45; sequential card 1)",
+      "teach_overlays": {},
+      "generation_authorized": false,
+      "still_model": "Nano Banana 2.1 (0 cr)",
+      "clip_model": "Veo 3.1 - Lite 8 s (5 cr)",
+      "prompt": "Premium 3D cartoon (angle 2 of 3 on this beat: new camera position, same set) in HOS warm period palette. 3D cartoon 1882 Lower Manhattan brick powerhouse at 257 Pearl Street: six giant iron dynamos driven by coal-fired steam engines spin with clean warm sparks as golden light blooms across office and shop windows Stable warm light, zero flicker, zero lava drip or molten bead. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Explorer. No Orbit.",
+      "credits_try1": 5
+    },
+    {
+      "id": "P1:04c",
+      "v01_row": "P1:04",
+      "film_in_s": 38.552,
+      "film_out_s": 44.152,
+      "dur_s": 5.6,
+      "spoken_under_cut": "bringing his central station direct current system to New York.",
+      "source_kind": "flow_still_then_veo_3_1_lite",
+      "explorer": false,
+      "shot_description": "3D cartoon 1882 Lower Manhattan brick powerhouse at 257 Pearl Street: six giant iron dynamos driven by coal-fired steam engines spin with clean warm sparks as golden light blooms across office and shop windows (FIRST REAL FACT lands ~0:36.0 nominal, before 0:45; sequential card 1)",
+      "teach_overlays": {},
+      "generation_authorized": false,
+      "still_model": "Nano Banana 2.1 (0 cr)",
+      "clip_model": "Veo 3.1 - Lite 8 s (5 cr)",
+      "prompt": "Premium 3D cartoon (angle 3 of 3 on this beat: new camera position, same set) in HOS warm period palette. 3D cartoon 1882 Lower Manhattan brick powerhouse at 257 Pearl Street: six giant iron dynamos driven by coal-fired steam engines spin with clean warm sparks as golden light blooms across office and shop windows Stable warm light, zero flicker, zero lava drip or molten bead. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Explorer. No Orbit.",
+      "credits_try1": 5
+    },
+    {
+      "id": "P1:05a",
+      "v01_row": "P1:05",
+      "film_in_s": 44.152,
+      "film_out_s": 47.702,
+      "dur_s": 3.55,
+      "spoken_under_cut": "Eight months earlier, thirty-four-year-old Edison had proved the",
+      "source_kind": "archive_parallax",
+      "explorer": false,
+      "shot_description": "3D cartoon archival portrait parallax of Thomas Edison (credited archive engraving over warm moving powerhouse plate, sequential card 2, 3–4 s)",
+      "teach_overlays": {
+        "who": [
+          "Thomas Edison (1847–1931) — inventor & station founder"
+        ]
+      },
+      "generation_authorized": false,
+      "credits_try1": 0,
+      "archive_need": "credited public-domain portrait or engraving (Commons/LoC), parallax over a moving 0-cr house plate; no Flow face"
+    },
+    {
+      "id": "P1:05b",
+      "v01_row": "P1:05",
+      "film_in_s": 47.702,
+      "film_out_s": 51.292,
+      "dur_s": 3.59,
+      "spoken_under_cut": "concept under London's Holborn Viaduct.",
+      "source_kind": "archive_parallax",
+      "explorer": false,
+      "shot_description": "3D cartoon archival portrait parallax of Thomas Edison (credited archive engraving over warm moving powerhouse plate, sequential card 2, 3–4 s)",
+      "teach_overlays": {},
+      "generation_authorized": false,
+      "credits_try1": 0,
+      "archive_need": "credited public-domain portrait or engraving (Commons/LoC), parallax over a moving 0-cr house plate; no Flow face"
+    },
+    {
+      "id": "P1:06",
+      "v01_row": "P1:06",
+      "film_in_s": 51.292,
+      "film_out_s": 54.992,
+      "dur_s": 3.7,
+      "spoken_under_cut": "Pearl Street was his full-scale American launch,",
+      "source_kind": "flow_still_then_veo_3_1_lite",
+      "explorer": false,
+      "shot_description": "3D cartoon cutaway of Pearl Street's glowing Wall Street windows (moving plate between cards, sequential card 3)",
+      "teach_overlays": {
+        "fact": [
+          "400 lamps, day one"
+        ]
+      },
+      "generation_authorized": false,
+      "still_model": "Nano Banana 2.1 (0 cr)",
+      "clip_model": "Veo 3.1 - Lite 8 s (5 cr)",
+      "prompt": "Premium 3D cartoon in HOS warm period palette. 3D cartoon cutaway of Pearl Street's glowing Wall Street windows Stable warm light, zero flicker, zero lava drip or molten bead. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Explorer. No Orbit.",
+      "credits_try1": 5
+    },
+    {
+      "id": "P1:07a",
+      "v01_row": "P1:07",
+      "film_in_s": 54.992,
+      "film_out_s": 61.132,
+      "dur_s": 6.14,
+      "spoken_under_cut": "about four hundred lamps across roughly eighty-five customers at one hundred and ten volts,",
+      "source_kind": "code_graphic",
+      "explorer": false,
+      "shot_description": "cream-on-brown inked launch meter drawing on over a moving Lower Manhattan street map (sequential card 4; one card at a time)",
+      "teach_overlays": {
+        "data": [
+          "Pearl Street launch — 110 V DC, ~400 lamps, ~85 customers, 0.25 sq mi district"
+        ],
+        "scale": [
+          "barely a ten-minute walk across"
+        ]
+      },
+      "generation_authorized": false,
+      "credits_try1": 0,
+      "build_stage": "1 of 2: the diagram adds its next step on this cut"
+    },
+    {
+      "id": "P1:07b",
+      "v01_row": "P1:07",
+      "film_in_s": 61.132,
+      "film_out_s": 67.032,
+      "dur_s": 5.9,
+      "spoken_under_cut": "covering just a quarter of a square mile, barely a ten-minute walk across.",
+      "source_kind": "code_graphic",
+      "explorer": false,
+      "shot_description": "cream-on-brown inked launch meter drawing on over a moving Lower Manhattan street map (sequential card 4; one card at a time)",
+      "teach_overlays": {},
+      "generation_authorized": false,
+      "credits_try1": 0,
+      "build_stage": "2 of 2: the diagram adds its next step on this cut"
+    },
+    {
+      "id": "P1:08a",
+      "v01_row": "P1:08",
+      "film_in_s": 67.032,
+      "film_out_s": 72.052,
+      "dur_s": 5.02,
+      "spoken_under_cut": "Picture yourself on those cobbles, watching workmen lay eighty thousand feet",
+      "source_kind": "flow_still_then_veo_3_1_lite",
+      "explorer": false,
+      "shot_description": "3D cartoon workmen in 1882 caps lower twin half-moon copper conductors into a Manhattan conduit while an inked copper-cost balance tilts sharply downwards",
+      "teach_overlays": {
+        "label": [
+          "COSTLY COPPER"
+        ]
+      },
+      "generation_authorized": false,
+      "still_model": "Nano Banana 2.1 (0 cr)",
+      "clip_model": "Veo 3.1 - Lite 8 s (5 cr)",
+      "prompt": "Premium 3D cartoon (angle 1 of 2 on this beat: new camera position, same set) in HOS warm period palette. 3D cartoon workmen in 1882 caps lower twin half-moon copper conductors into a Manhattan conduit while an inked copper-cost balance tilts sharply downwards Stable warm light, zero flicker, zero lava drip or molten bead. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Explorer. No Orbit.",
+      "credits_try1": 5
+    },
+    {
+      "id": "P1:08b",
+      "v01_row": "P1:08",
+      "film_in_s": 72.052,
+      "film_out_s": 78.412,
+      "dur_s": 6.36,
+      "spoken_under_cut": "of twin copper conductors underground, the costliest part of the project.",
+      "source_kind": "flow_still_then_veo_3_1_lite",
+      "explorer": false,
+      "shot_description": "3D cartoon workmen in 1882 caps lower twin half-moon copper conductors into a Manhattan conduit while an inked copper-cost balance tilts sharply downwards",
+      "teach_overlays": {},
+      "generation_authorized": false,
+      "still_model": "Nano Banana 2.1 (0 cr)",
+      "clip_model": "Veo 3.1 - Lite 8 s (5 cr)",
+      "prompt": "Premium 3D cartoon (angle 2 of 2 on this beat: new camera position, same set) in HOS warm period palette. 3D cartoon workmen in 1882 caps lower twin half-moon copper conductors into a Manhattan conduit while an inked copper-cost balance tilts sharply downwards Stable warm light, zero flicker, zero lava drip or molten bead. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Explorer. No Orbit.",
+      "credits_try1": 5
+    },
+    {
+      "id": "N1:DC_DROPa",
+      "v01_row": null,
+      "film_in_s": 78.412,
+      "film_out_s": 83.352,
+      "dur_s": 4.94,
+      "spoken_under_cut": "Push low-voltage direct current past a mile, and resistance losses and",
+      "source_kind": "code_graphic",
+      "explorer": false,
+      "shot_description": "Own house diagram, cream-on-brown ink on period paper: a 110 V DC line runs from a powerhouse; a voltage gauge at each quarter-mile falls while the wire thickens to compensate; past one mile the lamp at the end dims (how DC loses voltage over distance).",
+      "teach_overlays": {
+        "data": [
+          "110 V DC: voltage sags with distance"
+        ]
+      },
+      "generation_authorized": false,
+      "credits_try1": 0,
+      "build_stage": "1 of 2: the diagram adds its next step on this cut"
+    },
+    {
+      "id": "N1:DC_DROPb",
+      "v01_row": null,
+      "film_in_s": 83.352,
+      "film_out_s": 87.992,
+      "dur_s": 4.64,
+      "spoken_under_cut": "voltage drops demanded ruinous amounts of copper.",
+      "source_kind": "code_graphic",
+      "explorer": false,
+      "shot_description": "Own house diagram, cream-on-brown ink on period paper: a 110 V DC line runs from a powerhouse; a voltage gauge at each quarter-mile falls while the wire thickens to compensate; past one mile the lamp at the end dims (how DC loses voltage over distance).",
+      "teach_overlays": {},
+      "generation_authorized": false,
+      "credits_try1": 0,
+      "build_stage": "2 of 2: the diagram adds its next step on this cut"
+    },
+    {
+      "id": "N1:STATIONS",
+      "v01_row": null,
+      "film_in_s": 87.992,
+      "film_out_s": 91.972,
+      "dur_s": 3.98,
+      "spoken_under_cut": "Edison would have needed a power station in every neighborhood.",
+      "source_kind": "flow_still_then_veo_3_1_lite",
+      "explorer": false,
+      "shot_description": "3D cartoon bird's-eye 1880s Manhattan street grid at dusk: small brick powerhouses with chimneys sit on almost every block, each lighting only its own few streets in warm pools of light.",
+      "teach_overlays": {
+        "label": [
+          "A STATION PER DISTRICT"
+        ]
+      },
+      "generation_authorized": false,
+      "still_model": "Nano Banana 2.1 (0 cr)",
+      "clip_model": "Veo 3.1 - Lite 8 s (5 cr)",
+      "prompt": "Premium 3D cartoon in HOS warm period palette. 3D cartoon bird's-eye 1880s Manhattan street grid at dusk: small brick powerhouses with chimneys sit on almost every block, each lighting only its own few streets in warm pools of light. Stable warm light, zero flicker, zero lava drip or molten bead. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Explorer. No Orbit.",
+      "credits_try1": 5
+    },
+    {
+      "id": "N1:LAMP",
+      "v01_row": null,
+      "film_in_s": 91.972,
+      "film_out_s": 98.352,
+      "dur_s": 6.38,
+      "spoken_under_cut": "So how could you shrink the wire, cut the wasted heat, and still power a safe bedside lamp?",
+      "source_kind": "flow_still_then_veo_3_1_lite",
+      "explorer": false,
+      "shot_description": "3D cartoon close-up of a small Victorian bedside lamp with a carbon-filament bulb glowing softly on a wooden nightstand, a thin wire leading off into the dark, warm candle-like light.",
+      "teach_overlays": {},
+      "generation_authorized": false,
+      "still_model": "Nano Banana 2.1 (0 cr)",
+      "clip_model": "Veo 3.1 - Lite 8 s (5 cr)",
+      "prompt": "Premium 3D cartoon in HOS warm period palette. 3D cartoon close-up of a small Victorian bedside lamp with a carbon-filament bulb glowing softly on a wooden nightstand, a thin wire leading off into the dark, warm candle-like light. Stable warm light, zero flicker, zero lava drip or molten bead. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Explorer. No Orbit.",
+      "credits_try1": 5
+    }
+  ]
+}

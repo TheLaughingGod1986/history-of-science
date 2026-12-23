@@ -1,0 +1,146 @@
+{
+  "film": "128",
+  "version": "v02_j6791",
+  "task": "J6791",
+  "status": "RETIMED_TO_VO_NATURAL_V02_AWAITS_NON_MAKER_SCRIPT_CHECK_AND_CHIEF_PRICE_PASS",
+  "generation_authorized": false,
+  "script_file": "01_Script/edison_tesla_ac_dc_script_master_v03.md",
+  "vo": {
+    "ruling": "02_Voiceover/CHIEF_RULING_VO_natural_v02.md",
+    "duration_s": 634.734,
+    "timings": "02_Voiceover/delivery_natural_v02/WORD_TIMINGS.json",
+    "timings_sha256": "3ea3bb4f2390fc09ee3f9ca2c4d2e6c96e4fd715c8020f5dd29e8a10710e4567"
+  },
+  "cut_rule": "Each row starts on its script line (ANCHORS in tools/retime_v02_j6791.py); picture changes every 4-6 s at the widest word gap; no in-word cuts; chapter cards 1.5 s over the part gap; end card 4 s after the last word (extend per STUDIO_PLAYBOOK.md section 7 at edit).",
+  "first_minute": {
+    "answer image on screen (P1:01)": {
+      "line_starts_s": 0.0,
+      "line_ends_s": 0.0,
+      "limit_s": 5.0,
+      "starts_by_limit": true,
+      "ends_by_limit": true
+    },
+    "title question": {
+      "line_starts_s": 0.1,
+      "line_ends_s": 6.08,
+      "limit_s": 8.0,
+      "starts_by_limit": true,
+      "ends_by_limit": true
+    },
+    "promise (Because transformers ... home)": {
+      "line_starts_s": 7.14,
+      "line_ends_s": 16.2,
+      "limit_s": 15.0,
+      "starts_by_limit": true,
+      "ends_by_limit": false
+    },
+    "stakes (At stake ... today)": {
+      "line_starts_s": 16.812,
+      "line_ends_s": 27.672,
+      "limit_s": 25.0,
+      "starts_by_limit": true,
+      "ends_by_limit": false
+    },
+    "first real fact (4 September 1882 ... Pearl Street)": {
+      "line_starts_s": 28.912,
+      "line_ends_s": 38.312,
+      "limit_s": 45.0,
+      "starts_by_limit": true,
+      "ends_by_limit": true
+    }
+  },
+  "explorer_first_on_screen_s": 213.772,
+  "library_reuse": "No accepted HOS library plate shows this film's places, people or apparatus (searched 02_Video-Projects for Edison/Tesla/Westinghouse/Pearl Street/Niagara: none). Reused: the Explorer character sheet (01_Character) and the house code-graphic kit. Archive portraits are credited public-domain images at 0 cr.",
+  "reference_pictures_needed": [
+    "Explorer character sheet (01_Character/CHARACTER_BIBLE.md sheet) for P2:09 and P5:05",
+    "Public-domain portraits for archive parallax: Edison (P1:05), Westinghouse (P2:05), William Stanley Jr. (P2:06), Tesla (P3:03, P3:09), Galileo Ferraris (P3:06), Harold P. Brown (P4:05), Edison + Westinghouse (P4:02)",
+    "Look references (PD photos used only as still references, never named in the prompt) for the inventor, engineer and industrialist described in P1:03, P3:04, P5:03, P5:04",
+    "Period references: Pearl Street Station dynamo room engraving (P1:04, P1:06); Ganz ZBD closed-core transformer (P2:03, P2:04); Great Barrington 1886 transformer (P2:07, P2:09); Tesla 1888 induction motor patent drawing (P3:05, N3:BOTH); 1888 blizzard wire photos (P4:04); 1893 Court of Honor at night (P5:04, P5:05); Adams Power Plant generator hall (P5:06)",
+    "Each new start frame seeds from the last KEEP still in the same set (STUDIO_PLAYBOOK plate library rule 2)"
+  ],
+  "pricing": {
+    "source": "Live Flow price read 22 Dec 2026 (137 FLOW_PRICING_LIVE_2026-12-22_J6232.json): Nano Banana 2.1 still 0 cr; Veo 3.1 - Lite 5 cr for a 4-8 s clip; Lower Priority not offered.",
+    "stills_0cr": 84,
+    "lite_clips_try1": 84,
+    "credits_try1": 420,
+    "retakes_one_in_four": 21,
+    "credits_with_retakes": 525,
+    "gbp": 0,
+    "zero_credit_rows": 51
+  },
+  "totals": {
+    "cuts": 135,
+    "flow_stills_0cr": 84,
+    "lite_clips": 84,
+    "code_graphic": 29,
+    "archive_parallax": 16,
+    "card": 6,
+    "explorer_clips": 3
+  },
+  "flags": [
+    "P1:01a 3.78 s (under 4 s: a 6.5-8 s line split in two, or a short sequential card)",
+    "P1:01b 3.36 s (under 4 s: a 6.5-8 s line split in two, or a short sequential card)",
+    "P1:03b 6.74 s (over 6.5 s)",
+    "P1:05a 3.55 s (under 4 s: a 6.5-8 s line split in two, or a short sequential card)",
+    "P1:05b 3.59 s (under 4 s: a 6.5-8 s line split in two, or a short sequential card)",
+    "P1:06 3.7 s (under 4 s: a 6.5-8 s line split in two, or a short sequential card)",
+    "N1:STATIONS 3.98 s (under 4 s: a 6.5-8 s line split in two, or a short sequential card)",
+    "P2:02b 3.62 s (under 4 s: a 6.5-8 s line split in two, or a short sequential card)",
+    "P2:03a 3.78 s (under 4 s: a 6.5-8 s line split in two, or a short sequential card)",
+    "P2:04a 3.58 s (under 4 s: a 6.5-8 s line split in two, or a short sequential card)",
+    "P2:05b 3.86 s (under 4 s: a 6.5-8 s line split in two, or a short sequential card)",
+    "P2:06 2.96 s (under 4 s: a 6.5-8 s line split in two, or a short sequential card)",
+    "P3:04b 3.62 s (under 4 s: a 6.5-8 s line split in two, or a short sequential card)",
+    "P3:05b 3.8 s (under 4 s: a 6.5-8 s line split in two, or a short sequential card)",
+    "P3:08 2.8 s (under 4 s: a 6.5-8 s line split in two, or a short sequential card)",
+    "N3:BOTHb 3.9 s (under 4 s: a 6.5-8 s line split in two, or a short sequential card)",
+    "P4:03a 3.72 s (under 4 s: a 6.5-8 s line split in two, or a short sequential card)",
+    "N4:FACEOFFb 3.762 s (under 4 s: a 6.5-8 s line split in two, or a short sequential card)",
+    "N6:AC_WAVEd 3.96 s (under 4 s: a 6.5-8 s line split in two, or a short sequential card)",
+    "N6:BOTHb 3.84 s (under 4 s: a 6.5-8 s line split in two, or a short sequential card)"
+  ],
+  "parts": [
+    {
+      "part": "01",
+      "film_in_s": 0,
+      "film_out_s": 98.352,
+      "cuts": 20,
+      "board": "parts/part-01_plates_v02.json"
+    },
+    {
+      "part": "02",
+      "film_in_s": 99.052,
+      "film_out_s": 225.852,
+      "cuts": 27,
+      "board": "parts/part-02_plates_v02.json"
+    },
+    {
+      "part": "03",
+      "film_in_s": 226.552,
+      "film_out_s": 325.432,
+      "cuts": 22,
+      "board": "parts/part-03_plates_v02.json"
+    },
+    {
+      "part": "04",
+      "film_in_s": 326.132,
+      "film_out_s": 424.452,
+      "cuts": 21,
+      "board": "parts/part-04_plates_v02.json"
+    },
+    {
+      "part": "05",
+      "film_in_s": 425.152,
+      "film_out_s": 527.784,
+      "cuts": 21,
+      "board": "parts/part-05_plates_v02.json"
+    },
+    {
+      "part": "06",
+      "film_in_s": 528.484,
+      "film_out_s": 634.734,
+      "cuts": 24,
+      "board": "parts/part-06_plates_v02.json"
+    }
+  ]
+}
