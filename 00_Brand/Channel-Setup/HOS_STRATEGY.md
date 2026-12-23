@@ -27,6 +27,8 @@ Inspiration: [Animistry](https://www.youtube.com/@ytAnimistry) for the look and 
 
 ## The week
 
+**One new long film a month (Ben, 23 Dec 2026: *"let's grow FOH I think it has the best opportunity and potential atm"*).** Field Order History gets the time and the voice credits. Films already recorded keep their dates (013, 128, 136, 137, 011); after them, one a month, on a Thursday at 18:00. Shorts are paused on YouTube (Ben, 22 Dec). This replaces the weekly numbers below and in the docs listed here; the studio rule is in orbit-with-ben `AGENTS.md`, *Locked weekly targets*.
+
 **Ben, 7 Nov 2026:** one long and **four** Shorts a week (was three; Test B closed as not passed on 9 Dec 2026 — search-question titles stay allowed, no 2-Short cap; see AGENTS.md). Never more than one Short a day.
 
 | Day (UK) | Type | Job |
