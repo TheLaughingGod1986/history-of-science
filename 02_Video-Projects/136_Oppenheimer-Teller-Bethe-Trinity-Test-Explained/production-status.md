@@ -372,3 +372,16 @@ This session (`gemini`) produced the v02 pickups and splices, so producer listen
    - (a) Accept `ch03_v02` as built (retaining v01's 2-syllable `"BET-tuh's"` while F1, F3, and F4 are cleanly fixed), or
    - (b) Authorize a bounded pronunciation-dictionary or TTS-only phonetic route (note `el_client.py` currently does not allow-list `/v1/pronunciation-dictionaries`, and `eleven_v3` dictionary support would need verification before spend).
 2. **Independent verification & VO PASS:** Merge this PR (and J6751 PR `#1242` when ready), and run/confirm an independent non-producer listen on the short MP3 clips above before VO PASS and any picture/thumbnail spend.
+
+---
+
+# J3678 Trinity narration v03 F2 pickup & splice (`CHIEF_RULING_v03_LINE`, 23 December 2026)
+
+Recorded and spliced 23 December 2026 under Chief's 23 Dec 01:00Z ruling (`01_Script/CHIEF_RULING_v03_LINE.md`, locked script `01_Script/trinity_test_explained_script_master_v03.md` SHA-256 `0e4702c4186a659b4449a97f9854367e901a84191ac424e8ec920cf3b55ec5cb`: `"he knew the math had settled the sky question"`). **No VO PASS granted by producer; no picture, thumbnail, or scheduling spend.**
+
+- **Voice & credits:** Ben Orbit Narrator (`eleven_v3`, HOS natural preset speed `0.98`, `--floor 10000`, dry-run first). Live balance `21,741 -> 21,686` (`codex` Take 1 `f2_bainbridge_v03_t1`) `-> 21,631` (`gemini` Take 2 `f2_bainbridge_v03_t2`, KEEP) of `128,179` (`110` account delta, `242` nominal chars across `2/2` allowed takes, `11,631` above `10,000` reserve, £0 cash).
+- **Master `hos136_long_natural_v03` (`603.565 s`, `atempo 1.00`):** WAV `efd4c297e84acf5ab80cba004bc79382347a19c2c822f5abcc87f00f2948797e` (`115,884,558` B), MP3 `1ab287ebf82522ac8a7722da083cae464626b4d8e94ed7f935c5a22863bbead7` (`9,658,028` B). `ch00/ch01/ch02/ch04` byte-identical to `v02`; `ch03_v03` (`146.545 s`, WAV `cb0235e0...`) splices `f2_bainbridge_v03_t2` (`-1.0 dB`) cleanly into `ch03_v02` while preserving `F3` and byte-identical tail `[73.875..end]`.
+- **NAS integrity:** `22/22` `v01` untouched, `91/91` `v02` untouched, `83/83` `v03` files synced and SHA-256 verified (`02_Voiceover/J3678/HASHES_v03.json`).
+- **Per-part `vo_check_py312.sh` (`v03` against `v03` script):** Zero flags on F1, F2, F3, or F4; Part 03 (`ch02.wav`) endpoint PASS `-88.8 dB`; Part 04 (`ch03.wav`, `2:26.54`, mean `-23.6 dB`, peak `-3.2 dB`, `126 wpm`, endpoint `-61.87 dB` PASS) has only settled J6690 Whisper flag `5:29` and untouched-audio Whisper chunk-shift flag at `1:44.28` (`as the shockwave swept past`, byte-identical to `v02`/`v01`, verified in `clip_06`). Full pasted outputs in `02_Voiceover/J3678/VO_STATUS_v03.md`.
+- **Short MP3 clips for `J6766` on NAS (`review_clips_v03/`):** `clip_01_f1_work_and_join3_v03.mp3` (`c5390823...`), `clip_02_f2_bainbridge_v03_spliced_in_ch03_v03.mp3` (`d6096948...`), `clip_03_f3_silent_spliced_in_ch03_v03.mp3` (`06304abe...`), `clip_04_f4_bethe_spliced_in_ch04_v03.mp3` (`6ce39869...`), `clip_05_part5_1m20s62_ch04_tail_v03.mp3` (`2f211749...`), plus optional `clip_06_ch03_1m44s_shockwave_untouched_v03.mp3` (`d3df60df...`).
+- **Next:** `J6766` independent non-producer Gemini listen on MacBook (final check before VO PASS).

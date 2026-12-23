@@ -1,0 +1,100 @@
+{
+  "stem": "f2_bainbridge_v03_t2",
+  "channel": "hos",
+  "voice_preset": "long",
+  "voice": "Ben Orbit Narrator",
+  "voice_id": "kDch6ACCIpqgQ0NsU9kk",
+  "model_id": "eleven_v3",
+  "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.78,
+    "style": 0.3,
+    "speed": 0.98,
+    "use_speaker_boost": true
+  },
+  "settings_sent": {
+    "stability": 0.5,
+    "similarity_boost": 0.78,
+    "style": 0.3,
+    "speed": 0.98,
+    "use_speaker_boost": true
+  },
+  "settings_applied": {
+    "stability": 0.5
+  },
+  "api_calls": [
+    {
+      "settings_sent": {
+        "stability": 0.5,
+        "similarity_boost": 0.78,
+        "style": 0.3,
+        "speed": 0.98,
+        "use_speaker_boost": true
+      },
+      "history_item_id": "6ZVZwhidGED7OM9KD0Yv",
+      "request_id": "HevuqO1d44Hewwb2amkZ",
+      "character_cost_header": "53",
+      "applied_settings": {
+        "stability": 0.5
+      },
+      "history_char_delta": 53,
+      "history_model_id": "eleven_v3",
+      "history_record": {
+        "history_item_id": "6ZVZwhidGED7OM9KD0Yv",
+        "request_id": "HevuqO1d44Hewwb2amkZ",
+        "model_id": "eleven_v3",
+        "output_format": "mp3_44100_128",
+        "settings": {
+          "stability": 0.5
+        },
+        "character_count_change": 53
+      },
+      "text_sha256": "16c5ff637ccfdccf2e6c2b71031553aed207ecb21bbaeee2abebd9236f572d8e"
+    }
+  ],
+  "orders": [
+    "CHIEF_RULING_v03_LINE"
+  ],
+  "retake_of": null,
+  "chapters": [
+    {
+      "title": "take",
+      "chars": 121,
+      "duration_s": 7.6
+    }
+  ],
+  "gap_s": 0.7,
+  "spoken_chars": 121,
+  "words": 21,
+  "duration_s": 7.6,
+  "loudness": {
+    "lufs_integrated": -19.5,
+    "mean_volume_db": -22.5,
+    "max_volume_db": -4.4
+  },
+  "sha256_mp3": "3ddec45ef06426f9efada389edb9cb1e767c5d38a7a5f4ae24c21e5546ce7578",
+  "scribe": {
+    "transcript": "Bainbridge was furious. He knew the math had settled the sky question and worried Fermi's joke was spooking the guards",
+    "script_words": 20,
+    "scribe_words": 20,
+    "match_rate_pct": 100.0,
+    "exact_match": true,
+    "mismatches": []
+  },
+  "vo_check": "PASS",
+  "credits": {
+    "before": {
+      "used": 106493,
+      "limit": 128179,
+      "remaining": 21686
+    },
+    "after": {
+      "used": 106493,
+      "limit": 128179,
+      "remaining": 21686
+    },
+    "counter_delta": 0
+  },
+  "text": "Bainbridge was furious — he knew the math had settled the sky question, and worried Fermi's joke was spooking the guards.",
+  "made_at": "2026-12-23T01:08:27+0000"
+}

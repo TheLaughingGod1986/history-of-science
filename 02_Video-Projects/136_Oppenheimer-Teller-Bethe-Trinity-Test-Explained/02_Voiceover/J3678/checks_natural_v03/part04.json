@@ -1,0 +1,161 @@
+{
+  "file": "02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/02_Voiceover/parts/hos136_long_natural_v03/ch03.wav",
+  "part": 4,
+  "fails": [
+    "replace at ~0:47.98: script 'guards then at 529 in the morning' / heard 'guards then at 5 point 29 in the morning' — number/date value differs — listen, then regenerate that sentence alone if real",
+    "delete at ~1:44.28: script 'passed as the shockwave swept past the falling scraps jumped' / heard 'passed as the falling scraps jumped' — listen, then regenerate that sentence alone if real"
+  ],
+  "warns": [
+    "pace 126 wpm (< 145); expect a long film — see STUDIO_PLAYBOOK.md §4 speed",
+    "replace at ~0:10.68: script 'mexico's jornada del muerto desert scheduled for' / heard 'mexico's jornada del muertos desert scheduled for' — sounds alike (likely the transcriber); listen",
+    "replace at ~2:07.86: script 'modern los alamos re analysis near 25 kilotons' / heard 'modern los alamos reanalysis near 25 kilotons' — sounds alike (likely the transcriber); listen"
+  ],
+  "duration_s": 146.54,
+  "duration": "2:26.54",
+  "mean_db": -23.6,
+  "peak_db": -3.2,
+  "pauses_over_1s": [
+    [
+      37.14,
+      1.05
+    ],
+    [
+      45.7,
+      1.01
+    ],
+    [
+      78.95,
+      1.11
+    ],
+    [
+      137.97,
+      1.14
+    ]
+  ],
+  "asr": "faster-whisper small.en",
+  "script_words": 300,
+  "heard_words": 297,
+  "wpm": 126,
+  "word_diffs": [
+    {
+      "at": "0:10.68",
+      "op": "replace",
+      "sounds_alike": true,
+      "number_values_differ": false,
+      "script": "mexico's jornada del muerto desert scheduled for",
+      "heard": "mexico's jornada del muertos desert scheduled for"
+    },
+    {
+      "at": "0:47.98",
+      "op": "replace",
+      "sounds_alike": false,
+      "number_values_differ": true,
+      "script": "guards then at 529 in the morning",
+      "heard": "guards then at 5 point 29 in the morning"
+    },
+    {
+      "at": "1:44.28",
+      "op": "delete",
+      "sounds_alike": false,
+      "number_values_differ": false,
+      "script": "passed as the shockwave swept past the falling scraps jumped",
+      "heard": "passed as the falling scraps jumped"
+    },
+    {
+      "at": "2:07.86",
+      "op": "replace",
+      "sounds_alike": true,
+      "number_values_differ": false,
+      "script": "modern los alamos re analysis near 25 kilotons",
+      "heard": "modern los alamos reanalysis near 25 kilotons"
+    }
+  ],
+  "endpoint": {
+    "sample_rate": 48000,
+    "channels": 2,
+    "frames": 7034160,
+    "duration_s": 146.545,
+    "frame_ms": 10,
+    "frame_stride": 1,
+    "last_10ms_rms_db": -61.87,
+    "max_last_100ms_rms_db": -42.5,
+    "last_frame_samples": [
+      -9.2e-05,
+      -9.2e-05
+    ],
+    "last_frame_dbfs": -80.72,
+    "last_200ms_10ms_db": [
+      -39.78,
+      -40.1,
+      -38.8,
+      -38.32,
+      -38.88,
+      -39.23,
+      -39.56,
+      -39.81,
+      -39.22,
+      -39.82,
+      -42.71,
+      -42.78,
+      -42.5,
+      -43.01,
+      -45.72,
+      -48.0,
+      -49.27,
+      -50.14,
+      -56.15,
+      -61.87
+    ],
+    "trailing_below_minus45_s": 0.06,
+    "path": "02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/02_Voiceover/parts/hos136_long_natural_v03/ch03.wav",
+    "format": "wav",
+    "completeness": {
+      "complete": true,
+      "format": "wav",
+      "reasons": [],
+      "details": {
+        "valid_riff": true,
+        "file_bytes": 28136718,
+        "declared_riff_bytes": 28136718,
+        "declared_data_bytes": 28136640,
+        "actual_data_bytes": 28136640,
+        "block_align": 4,
+        "nframes": 7034160,
+        "byte_count_exact": true
+      }
+    },
+    "last_word": {
+      "word": "seconds.",
+      "start_s": 145.56,
+      "end_s": 146.08,
+      "duration_s": 0.52
+    },
+    "gate": {
+      "verdict": "PASS",
+      "fails": [],
+      "warns": [],
+      "review_flag": false,
+      "checks": {
+        "file_complete": true,
+        "last_word_ok": true,
+        "no_high_level_chop": true
+      },
+      "thresholds": {
+        "review_db": -25.0,
+        "chop_fail_db": -18.0,
+        "min_word_duration_s": 0.06,
+        "retired_raw_decay_gate": "150 ms below -45 dB retired per J5705 Chief disposition"
+      },
+      "delivery_rule": {
+        "curve": "qsin",
+        "min_ms": 30,
+        "max_ms": 50,
+        "window_ms": 50,
+        "target_tail_dbfs": -50.0,
+        "requires_verified_complete_tail": true,
+        "source": "J2286 / J5705 Chief disposition"
+      }
+    }
+  },
+  "verdict": "FAIL"
+}

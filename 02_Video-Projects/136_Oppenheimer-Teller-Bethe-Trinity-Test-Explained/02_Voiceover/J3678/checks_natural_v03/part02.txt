@@ -1,0 +1,7 @@
+FAIL  ch01.wav  2:22.16  mean -22.5 dB  peak -3.8 dB  130 wpm
+   endpoint (48000Hz 2ch): last_10ms -90.98 dB  complete=True  verdict=PASS
+   FAIL  replace at ~1:56.36: script 'alamos report la 6 2 its verdict was' / heard 'alamos report la 602 its verdict was' — number/date value differs — listen, then regenerate that sentence alone if real
+   warn  pace 130 wpm (< 145); expect a long film — see STUDIO_PLAYBOOK.md §4 speed
+   warn  replace at ~0:02.30: script 'and emil konopinski attacked the problem from' / heard 'and emil konopinski attack the problem from' — sounds alike (likely the transcriber); listen
+   warn  replace at ~0:38.18: script 'nuclei and violently brake pouring out x' / heard 'nuclei and violently break pouring out x' — sounds alike (likely the transcriber); listen
+   warn  replace at ~0:43.46: script 'physicists call this braking radiation bremsstrahlung along' / heard 'physicists call this breaking radiation bremsstrahlung along' — sounds alike (likely the transcriber); listen

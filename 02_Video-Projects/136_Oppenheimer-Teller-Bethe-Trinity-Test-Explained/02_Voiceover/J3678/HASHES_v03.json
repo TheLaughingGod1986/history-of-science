@@ -1,0 +1,508 @@
+{
+  "job": "J3678",
+  "version": "v03",
+  "nas_root": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/02_Voiceover",
+  "v01_untouched_verified": "22/22",
+  "v02_untouched_verified": "91/91",
+  "v03_file_count": 83,
+  "files": [
+    {
+      "path": "hos136_long_natural_v03.wav",
+      "sha256": "efd4c297e84acf5ab80cba004bc79382347a19c2c822f5abcc87f00f2948797e",
+      "bytes": 115884558,
+      "nas_verified": true
+    },
+    {
+      "path": "hos136_long_natural_v03.mp3",
+      "sha256": "1ab287ebf82522ac8a7722da083cae464626b4d8e94ed7f935c5a22863bbead7",
+      "bytes": 9658028,
+      "nas_verified": true
+    },
+    {
+      "path": "parts/hos136_long_natural_v03/ch00.mp3",
+      "sha256": "e4734d9c623ba395d6738dd48ff9df9e9c9b42c7789a2ad2020559dcc77650ac",
+      "bytes": 1488395,
+      "nas_verified": true
+    },
+    {
+      "path": "parts/hos136_long_natural_v03/ch00.wav",
+      "sha256": "aaa4ebbc00c9ca042869675528c83d81f4a55b8a129fda39ee0999dab124c69c",
+      "bytes": 17848398,
+      "nas_verified": true
+    },
+    {
+      "path": "parts/hos136_long_natural_v03/ch01.mp3",
+      "sha256": "02d8e2585fe56cc548e2061f267ede72d6a94a15481716c8ca56de4a1b49c22f",
+      "bytes": 2275830,
+      "nas_verified": true
+    },
+    {
+      "path": "parts/hos136_long_natural_v03/ch01.wav",
+      "sha256": "bcb0c51fb0fd53b4c831c9e644e7c057e92f83ffb8c065fc2140f3ec0801d80c",
+      "bytes": 27294798,
+      "nas_verified": true
+    },
+    {
+      "path": "parts/hos136_long_natural_v03/ch02.mp3",
+      "sha256": "fec07e7d494c706b6eab71ef526f8c95e2969a396e6b9f7c5a142b6401f74017",
+      "bytes": 2188844,
+      "nas_verified": true
+    },
+    {
+      "path": "parts/hos136_long_natural_v03/ch02.wav",
+      "sha256": "6b742b56146457d0fe511be8fa8a84d86486dbea2099a7c7c3d459118a15c72d",
+      "bytes": 26252238,
+      "nas_verified": true
+    },
+    {
+      "path": "parts/hos136_long_natural_v03/ch03.mp3",
+      "sha256": "77c974026f73382d44c9c68f1abf60d6aaacdf4f83fc05ea84a05236173785b1",
+      "bytes": 2345900,
+      "nas_verified": true
+    },
+    {
+      "path": "parts/hos136_long_natural_v03/ch03.wav",
+      "sha256": "cb0235e0e97600e2ca7a134c4e1d45095a2fac5c830022c4490a02c172826298",
+      "bytes": 28136718,
+      "nas_verified": true
+    },
+    {
+      "path": "parts/hos136_long_natural_v03/ch04.mp3",
+      "sha256": "458842078eafece09d345196eb4c29f7e89a5516c7d37ad9a982655d6139aa20",
+      "bytes": 1319084,
+      "nas_verified": true
+    },
+    {
+      "path": "parts/hos136_long_natural_v03/ch04.wav",
+      "sha256": "5855e8bd3256a94b036504a114d20a62b4bfbeccd91a741bf794171ea1d7bea3",
+      "bytes": 15815118,
+      "nas_verified": true
+    },
+    {
+      "path": "parts/hos136_long_natural_v03/concat.txt",
+      "sha256": "39bc8d98dea7dc16fd5d19a767f23e432da8bd68ac5309e3a2ecb203360e8888",
+      "bytes": 140,
+      "nas_verified": true
+    },
+    {
+      "path": "parts/hos136_long_natural_v03/gap.wav",
+      "sha256": "51d0ba2b49d741f0d1fa1c2db9eb39746688506d07cbdf14e98455cac9448d67",
+      "bytes": 134478,
+      "nas_verified": true
+    },
+    {
+      "path": "review_clips_v03/clip_01_f1_work_and_join3_v03.mp3",
+      "sha256": "c5390823a598d05e7912f85fd1b608f036e4ee49dd51cacc14e70935dcfcdfe1",
+      "bytes": 248876,
+      "nas_verified": true
+    },
+    {
+      "path": "review_clips_v03/clip_02_f2_bainbridge_v03_spliced_in_ch03_v03.mp3",
+      "sha256": "d60969482ea99cfa00e8a0e5ad2ff5ba38e537781c5fa4d5704e4223c30226ab",
+      "bytes": 281132,
+      "nas_verified": true
+    },
+    {
+      "path": "review_clips_v03/clip_03_f3_silent_spliced_in_ch03_v03.mp3",
+      "sha256": "06304abea5db965a99eaa02a8b6496cc8dc3f7eabf4bde6c8ed1604233cc42b1",
+      "bytes": 240812,
+      "nas_verified": true
+    },
+    {
+      "path": "review_clips_v03/clip_04_f4_bethe_spliced_in_ch04_v03.mp3",
+      "sha256": "6ce3986912a88bdfb07ebde8e11c70af201116ac7d9185e76f9955248b913296",
+      "bytes": 240812,
+      "nas_verified": true
+    },
+    {
+      "path": "review_clips_v03/clip_05_part5_1m20s62_ch04_tail_v03.mp3",
+      "sha256": "2f211749b9164c7cb50094fe622f68560512e468af2a9d72df091f952db8bb6f",
+      "bytes": 111020,
+      "nas_verified": true
+    },
+    {
+      "path": "review_clips_v03/clip_06_ch03_1m44s_shockwave_untouched_v03.mp3",
+      "sha256": "d3df60dfaa1a6d860b0045a3ad23d2e6d0a53f9691389b16787f4eab41429d78",
+      "bytes": 185132,
+      "nas_verified": true
+    },
+    {
+      "path": "checks_natural_v03/part01.exit",
+      "sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865",
+      "bytes": 2,
+      "nas_verified": true
+    },
+    {
+      "path": "checks_natural_v03/part01.json",
+      "sha256": "be8396a64cdf9a4de5b0588e86214a99f449332b9c1d1877e693ef392b12dc11",
+      "bytes": 3082,
+      "nas_verified": true
+    },
+    {
+      "path": "checks_natural_v03/part01.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "nas_verified": true
+    },
+    {
+      "path": "checks_natural_v03/part01.txt",
+      "sha256": "dfb04c2d6d05234b752d5b850b76cdabe67fc5aa3627721431d04a96abc1d952",
+      "bytes": 444,
+      "nas_verified": true
+    },
+    {
+      "path": "checks_natural_v03/part02.exit",
+      "sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865",
+      "bytes": 2,
+      "nas_verified": true
+    },
+    {
+      "path": "checks_natural_v03/part02.json",
+      "sha256": "f05010bc58009ba80a29f83bbf27ca7a6ffd985bdba45d55e72099c5c94a1197",
+      "bytes": 4373,
+      "nas_verified": true
+    },
+    {
+      "path": "checks_natural_v03/part02.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "nas_verified": true
+    },
+    {
+      "path": "checks_natural_v03/part02.txt",
+      "sha256": "d51a2b35d43dcd84cf20b1693ab995aa0ae8ece8f816cd0a5d8bf9c0a3bff764",
+      "bytes": 1024,
+      "nas_verified": true
+    },
+    {
+      "path": "checks_natural_v03/part03.exit",
+      "sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865",
+      "bytes": 2,
+      "nas_verified": true
+    },
+    {
+      "path": "checks_natural_v03/part03.json",
+      "sha256": "9ee5a3d237ddf780e087111820b0b4cc871837dd32376a9690f8787e91534de2",
+      "bytes": 4405,
+      "nas_verified": true
+    },
+    {
+      "path": "checks_natural_v03/part03.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "nas_verified": true
+    },
+    {
+      "path": "checks_natural_v03/part03.txt",
+      "sha256": "bc6ea1e072a14ed6f383ce19b9d14a0b63581f1ab27ee76c0ec9d0b537eb45b8",
+      "bytes": 1095,
+      "nas_verified": true
+    },
+    {
+      "path": "checks_natural_v03/part04.exit",
+      "sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865",
+      "bytes": 2,
+      "nas_verified": true
+    },
+    {
+      "path": "checks_natural_v03/part04.json",
+      "sha256": "639ac8cb49b8de8cc687872460ab330cd2ec80f40f164f648a31a702978047a8",
+      "bytes": 4530,
+      "nas_verified": true
+    },
+    {
+      "path": "checks_natural_v03/part04.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "nas_verified": true
+    },
+    {
+      "path": "checks_natural_v03/part04.txt",
+      "sha256": "8ef9d292a51030793b63475f2c127d88afc765685d877cb831e19d12a955e5fd",
+      "bytes": 1026,
+      "nas_verified": true
+    },
+    {
+      "path": "checks_natural_v03/part05.exit",
+      "sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865",
+      "bytes": 2,
+      "nas_verified": true
+    },
+    {
+      "path": "checks_natural_v03/part05.json",
+      "sha256": "fd1f5d5cd8736f4634c7b93fba8a2b1500a715f347180c319d8cfb431b6a1232",
+      "bytes": 4449,
+      "nas_verified": true
+    },
+    {
+      "path": "checks_natural_v03/part05.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "nas_verified": true
+    },
+    {
+      "path": "checks_natural_v03/part05.txt",
+      "sha256": "4d6b01e3854c415e95ce7b0950da736844e536e423e205203e7f1324f3144080",
+      "bytes": 1026,
+      "nas_verified": true
+    },
+    {
+      "path": "J3678/pickups_v03/BALANCE_AFTER.json",
+      "sha256": "dfa0df180b96128575a470c2a8292eb8adf9d2d3a670e2f3929b8b94eaedbf76",
+      "bytes": 62,
+      "nas_verified": true
+    },
+    {
+      "path": "J3678/pickups_v03/BALANCE_BEFORE.json",
+      "sha256": "45de848340c8966e7c6f8053205b70eaf5c007003e83fa5a113c74d499edc412",
+      "bytes": 62,
+      "nas_verified": true
+    },
+    {
+      "path": "J3678/pickups_v03/f2_bainbridge_v03_t1.mp3",
+      "sha256": "02e6e8f84b570b3e6a82af325e1bc52f66e4fa961986ce1e72b9b8abe83c5a70",
+      "bytes": 116012,
+      "nas_verified": true
+    },
+    {
+      "path": "J3678/pickups_v03/f2_bainbridge_v03_t1.wav",
+      "sha256": "b0a4f47ac422391f1ef0d11973cb00eb2d1c07b6160619043762d9699e33d2b1",
+      "bytes": 1382478,
+      "nas_verified": true
+    },
+    {
+      "path": "J3678/pickups_v03/f2_bainbridge_v03_t1_TAKE.json",
+      "sha256": "8fd541ecc6839e0c4588ddb6a6a4e9d295018885008445c9192e05d061b27c0c",
+      "bytes": 2521,
+      "nas_verified": true
+    },
+    {
+      "path": "J3678/pickups_v03/f2_bainbridge_v03_t2.mp3",
+      "sha256": "3ddec45ef06426f9efada389edb9cb1e767c5d38a7a5f4ae24c21e5546ce7578",
+      "bytes": 122540,
+      "nas_verified": true
+    },
+    {
+      "path": "J3678/pickups_v03/f2_bainbridge_v03_t2.wav",
+      "sha256": "59f52fed78446dc9896d28cd2131012af2313494486d3755953c2f0ba1de52ba",
+      "bytes": 1459278,
+      "nas_verified": true
+    },
+    {
+      "path": "J3678/pickups_v03/f2_bainbridge_v03_t2_TAKE.json",
+      "sha256": "7d6bac6acdd91ac7efd7ba32a06deae098096db13ba4a9664fb1b05a2b6dead7",
+      "bytes": 2521,
+      "nas_verified": true
+    },
+    {
+      "path": "J3678/pickups_v03/f2_v03.txt",
+      "sha256": "c1b83f3640728e6b342e938d1ddadc29c8b2e42c67dc009dbdf81283e9436b96",
+      "bytes": 124,
+      "nas_verified": true
+    },
+    {
+      "path": "J3678/pickups_v03/parts/f2_bainbridge_v03_t1/ch00.mp3",
+      "sha256": "17383c33df4a724d0ff257b1616e88b9e1a66e0b5ccf0e097b1dbb888ffd2e76",
+      "bytes": 116235,
+      "nas_verified": true
+    },
+    {
+      "path": "J3678/pickups_v03/parts/f2_bainbridge_v03_t1/ch00.wav",
+      "sha256": "b0a4f47ac422391f1ef0d11973cb00eb2d1c07b6160619043762d9699e33d2b1",
+      "bytes": 1382478,
+      "nas_verified": true
+    },
+    {
+      "path": "J3678/pickups_v03/parts/f2_bainbridge_v03_t1/ch00_CALL.json",
+      "sha256": "1299d908058cf9d017186309b99503844a1c12186740d7b8e4ca52b05cbc9082",
+      "bytes": 728,
+      "nas_verified": true
+    },
+    {
+      "path": "J3678/pickups_v03/parts/f2_bainbridge_v03_t1/concat.txt",
+      "sha256": "b0f0e06348409fdb6bacad4c325117f8024d2b2b9047d152506d1241a3987025",
+      "bytes": 16,
+      "nas_verified": true
+    },
+    {
+      "path": "J3678/pickups_v03/parts/f2_bainbridge_v03_t1/gap.wav",
+      "sha256": "51d0ba2b49d741f0d1fa1c2db9eb39746688506d07cbdf14e98455cac9448d67",
+      "bytes": 134478,
+      "nas_verified": true
+    },
+    {
+      "path": "J3678/pickups_v03/parts/f2_bainbridge_v03_t2/ch00.mp3",
+      "sha256": "c356430adda98a6c3551590850ceed2b1874c18d3173b0d56f53572e28468efe",
+      "bytes": 122505,
+      "nas_verified": true
+    },
+    {
+      "path": "J3678/pickups_v03/parts/f2_bainbridge_v03_t2/ch00.wav",
+      "sha256": "59f52fed78446dc9896d28cd2131012af2313494486d3755953c2f0ba1de52ba",
+      "bytes": 1459278,
+      "nas_verified": true
+    },
+    {
+      "path": "J3678/pickups_v03/parts/f2_bainbridge_v03_t2/ch00_CALL.json",
+      "sha256": "d457def9af43e0c485c7610eae55293bf85560e35b3ba124854fb4b65ab9eb45",
+      "bytes": 728,
+      "nas_verified": true
+    },
+    {
+      "path": "J3678/pickups_v03/parts/f2_bainbridge_v03_t2/concat.txt",
+      "sha256": "b0f0e06348409fdb6bacad4c325117f8024d2b2b9047d152506d1241a3987025",
+      "bytes": 16,
+      "nas_verified": true
+    },
+    {
+      "path": "J3678/pickups_v03/parts/f2_bainbridge_v03_t2/gap.wav",
+      "sha256": "51d0ba2b49d741f0d1fa1c2db9eb39746688506d07cbdf14e98455cac9448d67",
+      "bytes": 134478,
+      "nas_verified": true
+    },
+    {
+      "path": "J3678/pickups_v03/stt/f2_bainbridge_v03_t1/stt_raw.json",
+      "sha256": "eb99519d88a110eaf8fcc67f5cfdfa73d3efae4d5fed10e05be594859528cff2",
+      "bytes": 4897,
+      "nas_verified": true
+    },
+    {
+      "path": "J3678/pickups_v03/stt/f2_bainbridge_v03_t1/words.srt",
+      "sha256": "0194055ca42413cca136444aaa738664570c87f0a14a39b2899cc47c84c7a886",
+      "bytes": 217,
+      "nas_verified": true
+    },
+    {
+      "path": "J3678/pickups_v03/stt/f2_bainbridge_v03_t2/stt_raw.json",
+      "sha256": "1ac8aeb8fee056a5f15c41454fe4adde523d63e1bbe385eb2570dafcb8c1a9db",
+      "bytes": 4899,
+      "nas_verified": true
+    },
+    {
+      "path": "J3678/pickups_v03/stt/f2_bainbridge_v03_t2/words.srt",
+      "sha256": "d016fddb8fe4e4964f56feb478403ab4014777ade5f5f0b947cdcce8ab830f7a",
+      "bytes": 217,
+      "nas_verified": true
+    },
+    {
+      "path": "J3678/checks_natural_v03/part01.exit",
+      "sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865",
+      "bytes": 2,
+      "nas_verified": true
+    },
+    {
+      "path": "J3678/checks_natural_v03/part01.json",
+      "sha256": "be8396a64cdf9a4de5b0588e86214a99f449332b9c1d1877e693ef392b12dc11",
+      "bytes": 3082,
+      "nas_verified": true
+    },
+    {
+      "path": "J3678/checks_natural_v03/part01.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "nas_verified": true
+    },
+    {
+      "path": "J3678/checks_natural_v03/part01.txt",
+      "sha256": "dfb04c2d6d05234b752d5b850b76cdabe67fc5aa3627721431d04a96abc1d952",
+      "bytes": 444,
+      "nas_verified": true
+    },
+    {
+      "path": "J3678/checks_natural_v03/part02.exit",
+      "sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865",
+      "bytes": 2,
+      "nas_verified": true
+    },
+    {
+      "path": "J3678/checks_natural_v03/part02.json",
+      "sha256": "f05010bc58009ba80a29f83bbf27ca7a6ffd985bdba45d55e72099c5c94a1197",
+      "bytes": 4373,
+      "nas_verified": true
+    },
+    {
+      "path": "J3678/checks_natural_v03/part02.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "nas_verified": true
+    },
+    {
+      "path": "J3678/checks_natural_v03/part02.txt",
+      "sha256": "d51a2b35d43dcd84cf20b1693ab995aa0ae8ece8f816cd0a5d8bf9c0a3bff764",
+      "bytes": 1024,
+      "nas_verified": true
+    },
+    {
+      "path": "J3678/checks_natural_v03/part03.exit",
+      "sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865",
+      "bytes": 2,
+      "nas_verified": true
+    },
+    {
+      "path": "J3678/checks_natural_v03/part03.json",
+      "sha256": "9ee5a3d237ddf780e087111820b0b4cc871837dd32376a9690f8787e91534de2",
+      "bytes": 4405,
+      "nas_verified": true
+    },
+    {
+      "path": "J3678/checks_natural_v03/part03.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "nas_verified": true
+    },
+    {
+      "path": "J3678/checks_natural_v03/part03.txt",
+      "sha256": "bc6ea1e072a14ed6f383ce19b9d14a0b63581f1ab27ee76c0ec9d0b537eb45b8",
+      "bytes": 1095,
+      "nas_verified": true
+    },
+    {
+      "path": "J3678/checks_natural_v03/part04.exit",
+      "sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865",
+      "bytes": 2,
+      "nas_verified": true
+    },
+    {
+      "path": "J3678/checks_natural_v03/part04.json",
+      "sha256": "639ac8cb49b8de8cc687872460ab330cd2ec80f40f164f648a31a702978047a8",
+      "bytes": 4530,
+      "nas_verified": true
+    },
+    {
+      "path": "J3678/checks_natural_v03/part04.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "nas_verified": true
+    },
+    {
+      "path": "J3678/checks_natural_v03/part04.txt",
+      "sha256": "8ef9d292a51030793b63475f2c127d88afc765685d877cb831e19d12a955e5fd",
+      "bytes": 1026,
+      "nas_verified": true
+    },
+    {
+      "path": "J3678/checks_natural_v03/part05.exit",
+      "sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865",
+      "bytes": 2,
+      "nas_verified": true
+    },
+    {
+      "path": "J3678/checks_natural_v03/part05.json",
+      "sha256": "fd1f5d5cd8736f4634c7b93fba8a2b1500a715f347180c319d8cfb431b6a1232",
+      "bytes": 4449,
+      "nas_verified": true
+    },
+    {
+      "path": "J3678/checks_natural_v03/part05.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "nas_verified": true
+    },
+    {
+      "path": "J3678/checks_natural_v03/part05.txt",
+      "sha256": "4d6b01e3854c415e95ce7b0950da736844e536e423e205203e7f1324f3144080",
+      "bytes": 1026,
+      "nas_verified": true
+    }
+  ]
+}

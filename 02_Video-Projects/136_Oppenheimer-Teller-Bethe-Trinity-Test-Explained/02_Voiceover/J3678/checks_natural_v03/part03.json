@@ -1,0 +1,144 @@
+{
+  "file": "02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/02_Voiceover/parts/hos136_long_natural_v03/ch02.wav",
+  "part": 3,
+  "fails": [
+    "replace at ~0:40.58: script 'sibling isotope plutonium 2 40 plutonium 2 40' / heard 'sibling isotope plutonium 240 plutonium 240 splits' — number/date value differs — listen, then regenerate that sentence alone if real",
+    "replace at ~0:43.10: script '2 40 plutonium 2 40 splits on its' / heard 'plutonium 240 plutonium 240 splits on its' — number/date value differs — listen, then regenerate that sentence alone if real",
+    "replace at ~0:50.06: script 'rate of plutonium 2 39 flooding the metal' / heard 'rate of plutonium 239 flooding the metal' — number/date value differs — listen, then regenerate that sentence alone if real",
+    "replace at ~1:14.88: script 'to beat plutonium 2 40 los alamos had' / heard 'to beat plutonium 240 los alamos had' — number/date value differs — listen, then regenerate that sentence alone if real"
+  ],
+  "warns": [
+    "pace 115 wpm (< 145); expect a long film — see STUDIO_PLAYBOOK.md §4 speed"
+  ],
+  "duration_s": 136.73,
+  "duration": "2:16.73",
+  "mean_db": -22.8,
+  "peak_db": -3.6,
+  "pauses_over_1s": [],
+  "asr": "faster-whisper small.en",
+  "script_words": 256,
+  "heard_words": 252,
+  "wpm": 115,
+  "word_diffs": [
+    {
+      "at": "0:40.58",
+      "op": "replace",
+      "sounds_alike": false,
+      "number_values_differ": true,
+      "script": "sibling isotope plutonium 2 40 plutonium 2 40",
+      "heard": "sibling isotope plutonium 240 plutonium 240 splits"
+    },
+    {
+      "at": "0:43.10",
+      "op": "replace",
+      "sounds_alike": false,
+      "number_values_differ": true,
+      "script": "2 40 plutonium 2 40 splits on its",
+      "heard": "plutonium 240 plutonium 240 splits on its"
+    },
+    {
+      "at": "0:50.06",
+      "op": "replace",
+      "sounds_alike": false,
+      "number_values_differ": true,
+      "script": "rate of plutonium 2 39 flooding the metal",
+      "heard": "rate of plutonium 239 flooding the metal"
+    },
+    {
+      "at": "1:14.88",
+      "op": "replace",
+      "sounds_alike": false,
+      "number_values_differ": true,
+      "script": "to beat plutonium 2 40 los alamos had",
+      "heard": "to beat plutonium 240 los alamos had"
+    }
+  ],
+  "endpoint": {
+    "sample_rate": 48000,
+    "channels": 2,
+    "frames": 6563040,
+    "duration_s": 136.73,
+    "frame_ms": 10,
+    "frame_stride": 1,
+    "last_10ms_rms_db": -88.8,
+    "max_last_100ms_rms_db": -38.11,
+    "last_frame_samples": [
+      0.0,
+      0.0
+    ],
+    "last_frame_dbfs": -240.0,
+    "last_200ms_10ms_db": [
+      -25.86,
+      -31.85,
+      -26.75,
+      -28.78,
+      -34.66,
+      -26.34,
+      -36.21,
+      -33.72,
+      -47.06,
+      -39.71,
+      -38.11,
+      -51.54,
+      -56.83,
+      -56.56,
+      -61.44,
+      -62.0,
+      -68.71,
+      -67.74,
+      -71.72,
+      -88.8
+    ],
+    "trailing_below_minus45_s": 0.09,
+    "path": "02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/02_Voiceover/parts/hos136_long_natural_v03/ch02.wav",
+    "format": "wav",
+    "completeness": {
+      "complete": true,
+      "format": "wav",
+      "reasons": [],
+      "details": {
+        "valid_riff": true,
+        "file_bytes": 26252238,
+        "declared_riff_bytes": 26252238,
+        "declared_data_bytes": 26252160,
+        "actual_data_bytes": 26252160,
+        "block_align": 4,
+        "nframes": 6563040,
+        "byte_count_exact": true
+      }
+    },
+    "last_word": {
+      "word": "work?",
+      "start_s": 136.18,
+      "end_s": 136.54,
+      "duration_s": 0.36
+    },
+    "gate": {
+      "verdict": "PASS",
+      "fails": [],
+      "warns": [],
+      "review_flag": false,
+      "checks": {
+        "file_complete": true,
+        "last_word_ok": true,
+        "no_high_level_chop": true
+      },
+      "thresholds": {
+        "review_db": -25.0,
+        "chop_fail_db": -18.0,
+        "min_word_duration_s": 0.06,
+        "retired_raw_decay_gate": "150 ms below -45 dB retired per J5705 Chief disposition"
+      },
+      "delivery_rule": {
+        "curve": "qsin",
+        "min_ms": 30,
+        "max_ms": 50,
+        "window_ms": 50,
+        "target_tail_dbfs": -50.0,
+        "requires_verified_complete_tail": true,
+        "source": "J2286 / J5705 Chief disposition"
+      }
+    }
+  },
+  "verdict": "FAIL"
+}
