@@ -1,0 +1,1137 @@
+{
+  "job": "J6857",
+  "film": "128",
+  "slug": "128_Edison-Tesla-Westinghouse-Why-Do-We-Use-AC-Instead-Of-DC",
+  "by": "macbook-2",
+  "generated_utc": "2026-12-23T10:46:20Z",
+  "gbp": 0,
+  "credits": 0,
+  "governed_by": [
+    "07_Edit-Project/CHIEF_RULING_PICTURES_v03.md",
+    "07_Edit-Project/CHIEF_ROW_CHANGES_v03.json",
+    "07_Edit-Project/PICTURE_PLAN_v03.json"
+  ],
+  "studio_live_root": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/128_Edison-Tesla-Westinghouse-Why-Do-We-Use-AC-Instead-Of-DC/07_Edit-Project/J6857_archive_v01",
+  "row_changes_applied": {
+    "P4:04a": "Reassigned from dropped NYC_WIRES_1880S (Rose und Duane Street) to BLIZZARD_1888 (File:Blizzard 1888 01.jpg); credited 'New York, March 1888'; cropped inside scan borders.",
+    "P4:04c": "No longer uses an archive photograph; covered by the P4:04b Flow clip per CHIEF_ROW_CHANGES_v03.json.",
+    "dropped_from_plan": [
+      {
+        "archive_ref": "NYC_WIRES_1880S",
+        "plan_file": "File:Amerikanischer Photograph um 1890 - Rose und Duane Street (Zeno Fotografie).jpg",
+        "why": "Replaced by BLIZZARD_1888 on P4:04a per CHIEF_ROW_CHANGES_v03.json (Rose and Duane Street photo showed adverts and almost no overhead wires)."
+      }
+    ]
+  },
+  "description_corrections": [
+    {
+      "row": "P1:04a",
+      "archive_ref": "PEARL_STREET_EXTERIOR",
+      "was": "1882 engraving of the Pearl Street central station building, Lower Manhattan",
+      "now": "Engraving of the interior dynamo room of Edison's Pearl Street central station, New York (circa 1882-1885)."
+    },
+    {
+      "row": "P5:02a",
+      "archive_ref": "FAIR_CONSTRUCTION",
+      "was": "Photograph of the World's Columbian Exposition halls under construction, 1891-1892",
+      "now": "1892 colour chromolithograph print by Charles S. Graham of the Electrical Building for the 1893 World's Columbian Exposition in Chicago (not a photograph)."
+    }
+  ],
+  "counts": {
+    "total_archive_pictures": 20,
+    "ruling_required_crops": 11,
+    "total_cropped": 13,
+    "clean_uncropped_copies": 7,
+    "licence_pages_verified": 20,
+    "nas_files_sha256_verified": 42
+  },
+  "contact_sheets": [
+    {
+      "filename": "hos128_archive_contact_sheet_originals_v01.jpg",
+      "studio_live_rel": "J6857_archive_v01/contact_sheets/hos128_archive_contact_sheet_originals_v01.jpg",
+      "bytes": 556252,
+      "sha256": "6ed051f0172482dc8bab631c0812f88c0f1bc8d829c51eeb420bc95478d027ae",
+      "nas_sha256_verified": true
+    },
+    {
+      "filename": "hos128_archive_contact_sheet_prepared_v01.jpg",
+      "studio_live_rel": "J6857_archive_v01/contact_sheets/hos128_archive_contact_sheet_prepared_v01.jpg",
+      "bytes": 565447,
+      "sha256": "c158e8d69a2ec03ddf54909925ee09d53b9e7245a22eac265d33422aa20c8b4d",
+      "nas_sha256_verified": true
+    }
+  ],
+  "pictures": [
+    {
+      "index": 1,
+      "row": "P1:04a",
+      "archive_ref": "PEARL_STREET_EXTERIOR",
+      "plan_file": "File:Edision PowerPlant, Pearl Street NYC.jpg",
+      "licence_page_url": "https://commons.wikimedia.org/wiki/File:Edision_PowerPlant,_Pearl_Street_NYC.jpg",
+      "licence_page_http_status": 200,
+      "licence_verified": "Public domain (Public domain)",
+      "licence_templates": [
+        "PD-OLD"
+      ],
+      "checked_utc": "2026-12-23T10:39:43Z",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Edision_PowerPlant%2C_Pearl_Street_NYC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "description_corrected": true,
+      "corrected_description": "Engraving of the interior dynamo room of Edison's Pearl Street central station, New York (circa 1882-1885).",
+      "really_shows": "Wood engraving of the interior dynamo room at Edison's Pearl Street station showing a long row of large Jumbo steam dynamos tended by engineers in waistcoats and bowler hats.",
+      "credit_line": "Pearl Street dynamo room, c. 1885 (Deutsches Museum / PD)",
+      "edit_framing_note": "Full-bleed 2560x1440; sits over a moving clip from Part 1 per CHIEF_RULING_PICTURES_v03.md.",
+      "original": {
+        "filename": "hos128_p1_04a_pearl_street_exterior_orig.jpg",
+        "studio_live_rel": "J6857_archive_v01/raw/hos128_p1_04a_pearl_street_exterior_orig.jpg",
+        "bytes": 1374728,
+        "px": [
+          2560,
+          1440
+        ],
+        "format": "JPEG",
+        "sha256": "399c76b0115fdff47e81bf9db0d1154de13996416b81676d571fcd4e90134328",
+        "api_sha1_match": true,
+        "nas_sha256_verified": true
+      },
+      "prepared": {
+        "filename": "hos128_p1_04a_pearl_street_exterior_prep.jpg",
+        "studio_live_rel": "J6857_archive_v01/prepared/hos128_p1_04a_pearl_street_exterior_prep.jpg",
+        "cropped": false,
+        "ruling_crop_required": false,
+        "crop_box_xywh_px": [
+          0,
+          0,
+          2560,
+          1440
+        ],
+        "crop_reason": "Clean full-bleed 2560x1440 engraving; no scan border or caption.",
+        "bytes": 1374728,
+        "px": [
+          2560,
+          1440
+        ],
+        "format": "JPEG",
+        "sha256": "399c76b0115fdff47e81bf9db0d1154de13996416b81676d571fcd4e90134328",
+        "nas_sha256_verified": true
+      },
+      "previous_wrong_description": "1882 engraving of the Pearl Street central station building, Lower Manhattan"
+    },
+    {
+      "index": 2,
+      "row": "P1:05a",
+      "archive_ref": "EDISON_1878",
+      "plan_file": "File:Edison and phonograph edit1.jpg",
+      "licence_page_url": "https://commons.wikimedia.org/wiki/File:Edison_and_phonograph_edit1.jpg",
+      "licence_page_http_status": 200,
+      "licence_verified": "Public domain (Public domain)",
+      "licence_templates": [
+        "LOC-image",
+        "PD-old"
+      ],
+      "checked_utc": "2026-12-23T10:39:47Z",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/0/03/Edison_and_phonograph_edit1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "description_corrected": false,
+      "corrected_description": "Studio portrait photograph of Thomas Edison (circa 1877-1878, Levin C. Handy / Library of Congress), cropped to head and shoulders only.",
+      "really_shows": "Studio photograph of a young clean-shaven Thomas Edison in dark jacket and bow tie, cropped tightly to head and shoulders so his 1877 tinfoil phonograph is completely excluded.",
+      "credit_line": "Thomas Edison, c. 1878 (Library of Congress / PD)",
+      "edit_framing_note": "Cropped to 779x1015 head-and-shoulders portrait over moving backdrop.",
+      "original": {
+        "filename": "hos128_p1_05a_edison_1878_orig.jpg",
+        "studio_live_rel": "J6857_archive_v01/raw/hos128_p1_05a_edison_1878_orig.jpg",
+        "bytes": 2429137,
+        "px": [
+          2640,
+          3327
+        ],
+        "format": "JPEG",
+        "sha256": "629f9a08de6f9bd3f55453709ed3f3d18e6b57aba869b4b1fa73e74874123e8d",
+        "api_sha1_match": true,
+        "nas_sha256_verified": true
+      },
+      "prepared": {
+        "filename": "hos128_p1_05a_edison_1878_prep.jpg",
+        "studio_live_rel": "J6857_archive_v01/prepared/hos128_p1_05a_edison_1878_prep.jpg",
+        "cropped": true,
+        "ruling_crop_required": true,
+        "crop_box_xywh_px": [
+          1610,
+          549,
+          779,
+          1015
+        ],
+        "crop_reason": "Ruling: head and shoulders only, excluding the 1877 tinfoil phonograph, table, hand on the crank, and left shirt cuff.",
+        "bytes": 280621,
+        "px": [
+          779,
+          1015
+        ],
+        "format": "JPEG",
+        "sha256": "450a972f3fff5b77b647ee3d36054f0e76434e8bbb725e015569e56ce409eb66",
+        "nas_sha256_verified": true
+      }
+    },
+    {
+      "index": 3,
+      "row": "P1:05b",
+      "archive_ref": "HOLBORN_VIADUCT",
+      "plan_file": "File:LONDON ILLUSTR(1872) p1.033 THE NEW HOLBORN VIADUCT.jpg",
+      "licence_page_url": "https://commons.wikimedia.org/wiki/File:LONDON_ILLUSTR(1872)_p1.033_THE_NEW_HOLBORN_VIADUCT.jpg",
+      "licence_page_http_status": 200,
+      "licence_verified": "Public domain (Public domain)",
+      "licence_templates": [
+        "PD-old-70-1923"
+      ],
+      "checked_utc": "2026-12-23T10:39:51Z",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/LONDON_ILLUSTR%281872%29_p1.033_THE_NEW_HOLBORN_VIADUCT.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "description_corrected": false,
+      "corrected_description": "1872 engraving of London's Holborn Viaduct (British Library Mechanical Curator).",
+      "really_shows": "1872 Victorian street-level engraving looking beneath the iron arches of London's Holborn Viaduct with horse-drawn carriages and pedestrians, cropped clean of page margins and engraved caption text.",
+      "credit_line": "Holborn Viaduct, London, 1872 (British Library / PD)",
+      "edit_framing_note": "Cropped to 1583x1044; sits over a moving clip from Part 1 per ruling.",
+      "original": {
+        "filename": "hos128_p1_05b_holborn_viaduct_orig.jpg",
+        "studio_live_rel": "J6857_archive_v01/raw/hos128_p1_05b_holborn_viaduct_orig.jpg",
+        "bytes": 1665006,
+        "px": [
+          1779,
+          1382
+        ],
+        "format": "JPEG",
+        "sha256": "542dc6d820d95a2d88d43b1099fd185c98ed223337f2c2f6e441b93777147bbf",
+        "api_sha1_match": true,
+        "nas_sha256_verified": true
+      },
+      "prepared": {
+        "filename": "hos128_p1_05b_holborn_viaduct_prep.jpg",
+        "studio_live_rel": "J6857_archive_v01/prepared/hos128_p1_05b_holborn_viaduct_prep.jpg",
+        "cropped": true,
+        "ruling_crop_required": true,
+        "crop_box_xywh_px": [
+          103,
+          122,
+          1583,
+          1044
+        ],
+        "crop_reason": "Ruling: crop inside cream page margins and remove bottom engraved text ('J. T. Wood', '278 & 279 Strand', 'The New Holborn Viaduct.').",
+        "bytes": 719771,
+        "px": [
+          1583,
+          1044
+        ],
+        "format": "JPEG",
+        "sha256": "cc6840372365a4fd7b451eb8e7fce0153a7e92dee11f9f922f8139ca1fb40da2",
+        "nas_sha256_verified": true
+      }
+    },
+    {
+      "index": 4,
+      "row": "P2:05a",
+      "archive_ref": "WESTINGHOUSE_A",
+      "plan_file": "File:George Westinghouse 1884.png",
+      "licence_page_url": "https://commons.wikimedia.org/wiki/File:George_Westinghouse_1884.png",
+      "licence_page_http_status": 200,
+      "licence_verified": "Public domain (Public domain)",
+      "licence_templates": [
+        "PD-US",
+        "PD-US-1923"
+      ],
+      "checked_utc": "2026-12-23T10:39:56Z",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/George_Westinghouse_1884.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "description_corrected": false,
+      "corrected_description": "Monochrome portrait photograph of George Westinghouse (1884).",
+      "really_shows": "Monochrome studio head-and-shoulders portrait of George Westinghouse in his late thirties with dark side-parted hair, a full walrus moustache and side whiskers, bow tie, and dark coat.",
+      "credit_line": "George Westinghouse, 1884 (Public domain)",
+      "edit_framing_note": "Clean 1000x1313 portrait over moving backdrop.",
+      "original": {
+        "filename": "hos128_p2_05a_westinghouse_a_orig.png",
+        "studio_live_rel": "J6857_archive_v01/raw/hos128_p2_05a_westinghouse_a_orig.png",
+        "bytes": 505374,
+        "px": [
+          1000,
+          1313
+        ],
+        "format": "PNG",
+        "sha256": "689ee35464b7c77e2790a2f97e1275c5fe595b1f810728aaed0f1d41e2b92786",
+        "api_sha1_match": true,
+        "nas_sha256_verified": true
+      },
+      "prepared": {
+        "filename": "hos128_p2_05a_westinghouse_a_prep.png",
+        "studio_live_rel": "J6857_archive_v01/prepared/hos128_p2_05a_westinghouse_a_prep.png",
+        "cropped": false,
+        "ruling_crop_required": false,
+        "crop_box_xywh_px": [
+          0,
+          0,
+          1000,
+          1313
+        ],
+        "crop_reason": "Clean full-bleed portrait; no scan border or caption.",
+        "bytes": 505374,
+        "px": [
+          1000,
+          1313
+        ],
+        "format": "PNG",
+        "sha256": "689ee35464b7c77e2790a2f97e1275c5fe595b1f810728aaed0f1d41e2b92786",
+        "nas_sha256_verified": true
+      }
+    },
+    {
+      "index": 5,
+      "row": "P2:06",
+      "archive_ref": "STANLEY_A",
+      "plan_file": "File:William-Stanley jr.jpg",
+      "licence_page_url": "https://commons.wikimedia.org/wiki/File:William-Stanley_jr.jpg",
+      "licence_page_http_status": 200,
+      "licence_verified": "Public domain (Public domain)",
+      "licence_templates": [
+        "PD-old-70"
+      ],
+      "checked_utc": "2026-12-23T10:40:01Z",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/9/96/William-Stanley_jr.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "description_corrected": false,
+      "corrected_description": "Portrait photograph of electrical engineer William Stanley Jr. (circa 1895).",
+      "really_shows": "Small halftone head-and-shoulders portrait of electrical engineer William Stanley Jr. facing forward in a jacket and white bow tie with a moustache.",
+      "credit_line": "William Stanley Jr., c. 1895 (Public domain)",
+      "edit_framing_note": "Small 303x396 source: frame small as a portrait insert over moving backdrop, never full-frame.",
+      "original": {
+        "filename": "hos128_p2_06_stanley_a_orig.jpg",
+        "studio_live_rel": "J6857_archive_v01/raw/hos128_p2_06_stanley_a_orig.jpg",
+        "bytes": 29817,
+        "px": [
+          303,
+          396
+        ],
+        "format": "JPEG",
+        "sha256": "71da18593acef3d4a83e34680b62848bc20f0fdeaf152bf667252fe655958360",
+        "api_sha1_match": true,
+        "nas_sha256_verified": true
+      },
+      "prepared": {
+        "filename": "hos128_p2_06_stanley_a_prep.jpg",
+        "studio_live_rel": "J6857_archive_v01/prepared/hos128_p2_06_stanley_a_prep.jpg",
+        "cropped": false,
+        "ruling_crop_required": false,
+        "crop_box_xywh_px": [
+          0,
+          0,
+          303,
+          396
+        ],
+        "crop_reason": "Clean full-bleed 303x396 portrait; frame small over moving backdrop, never full-frame.",
+        "bytes": 29817,
+        "px": [
+          303,
+          396
+        ],
+        "format": "JPEG",
+        "sha256": "71da18593acef3d4a83e34680b62848bc20f0fdeaf152bf667252fe655958360",
+        "nas_sha256_verified": true
+      }
+    },
+    {
+      "index": 6,
+      "row": "P3:03a",
+      "archive_ref": "TESLA_A",
+      "plan_file": "File:Tesla circa 1890.jpeg",
+      "licence_page_url": "https://commons.wikimedia.org/wiki/File:Tesla_circa_1890.jpeg",
+      "licence_page_http_status": 200,
+      "licence_verified": "Public domain (Public domain)",
+      "licence_templates": [
+        "PD-old-100-expired"
+      ],
+      "checked_utc": "2026-12-23T10:40:05Z",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/7/79/Tesla_circa_1890.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "description_corrected": false,
+      "corrected_description": "Portrait photograph of Nikola Tesla by Napoleon Sarony (circa 1890).",
+      "really_shows": "Napoleon Sarony three-quarter studio portrait of Nikola Tesla around age 34 with centre-parted dark hair, neat moustache, stiff wing collar, and dark buttoned coat.",
+      "credit_line": "Nikola Tesla, c. 1890 (Napoleon Sarony / PD)",
+      "edit_framing_note": "Clean 940x1260 portrait over moving backdrop.",
+      "original": {
+        "filename": "hos128_p3_03a_tesla_a_orig.jpeg",
+        "studio_live_rel": "J6857_archive_v01/raw/hos128_p3_03a_tesla_a_orig.jpeg",
+        "bytes": 411897,
+        "px": [
+          940,
+          1260
+        ],
+        "format": "JPEG",
+        "sha256": "d828b62b90f6d6a2645cfd9ce71f93bcc5d361cef8cf84efb983a6930d5304b3",
+        "api_sha1_match": true,
+        "nas_sha256_verified": true
+      },
+      "prepared": {
+        "filename": "hos128_p3_03a_tesla_a_prep.jpeg",
+        "studio_live_rel": "J6857_archive_v01/prepared/hos128_p3_03a_tesla_a_prep.jpeg",
+        "cropped": false,
+        "ruling_crop_required": false,
+        "crop_box_xywh_px": [
+          0,
+          0,
+          940,
+          1260
+        ],
+        "crop_reason": "Clean full-bleed portrait; no scan border or caption.",
+        "bytes": 411897,
+        "px": [
+          940,
+          1260
+        ],
+        "format": "JPEG",
+        "sha256": "d828b62b90f6d6a2645cfd9ce71f93bcc5d361cef8cf84efb983a6930d5304b3",
+        "nas_sha256_verified": true
+      }
+    },
+    {
+      "index": 7,
+      "row": "P3:07",
+      "archive_ref": "FERRARIS_A",
+      "plan_file": "File:Galileo Ferraris.jpg",
+      "licence_page_url": "https://commons.wikimedia.org/wiki/File:Galileo_Ferraris.jpg",
+      "licence_page_http_status": 200,
+      "licence_verified": "Public domain (Public domain)",
+      "licence_templates": [
+        "PD-1996",
+        "PD-Italy",
+        "PD-old"
+      ],
+      "checked_utc": "2026-12-23T10:40:09Z",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Galileo_Ferraris.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "description_corrected": false,
+      "corrected_description": "Portrait of Italian physicist Galileo Ferraris (circa 1890, after Gibson of Chicago).",
+      "really_shows": "Halftone vignette profile portrait of bearded Italian physicist Galileo Ferraris in a dark jacket and bow tie, cropped clean of his signature and Italian caption below.",
+      "credit_line": "Galileo Ferraris, c. 1890 (Public domain)",
+      "edit_framing_note": "Cropped to 1088x1297 portrait over moving backdrop.",
+      "original": {
+        "filename": "hos128_p3_07_ferraris_a_orig.jpg",
+        "studio_live_rel": "J6857_archive_v01/raw/hos128_p3_07_ferraris_a_orig.jpg",
+        "bytes": 266316,
+        "px": [
+          1134,
+          1707
+        ],
+        "format": "JPEG",
+        "sha256": "f7af9ba8d9d4d324cbd6e2104d968db117852c0753a6597d249aa3c79c1d8e85",
+        "api_sha1_match": true,
+        "nas_sha256_verified": true
+      },
+      "prepared": {
+        "filename": "hos128_p3_07_ferraris_a_prep.jpg",
+        "studio_live_rel": "J6857_archive_v01/prepared/hos128_p3_07_ferraris_a_prep.jpg",
+        "cropped": true,
+        "ruling_crop_required": true,
+        "crop_box_xywh_px": [
+          23,
+          34,
+          1088,
+          1297
+        ],
+        "crop_reason": "Ruling: crop out signature and Italian biographical/credit caption at bottom.",
+        "bytes": 450305,
+        "px": [
+          1088,
+          1297
+        ],
+        "format": "JPEG",
+        "sha256": "53df5a531716cb8e8264fd504012ae472302e9975278c6c9cad23463a5bb7413",
+        "nas_sha256_verified": true
+      }
+    },
+    {
+      "index": 8,
+      "row": "P3:09a",
+      "archive_ref": "TESLA_PATENT",
+      "plan_file": "US381968A drawing sheet 1 (USPTO via Google Patents)",
+      "licence_page_url": "https://patents.google.com/patent/US381968A/en",
+      "licence_page_http_status": 200,
+      "licence_verified": "Public domain (US patent US381968A granted 1888-05-01; US patents published before 1931 and all USPTO patent drawings are public domain)",
+      "licence_templates": [
+        "USPTO patent US381968A (1888-05-01)"
+      ],
+      "checked_utc": "2026-12-23T10:40:14Z",
+      "download_url": "https://patentimages.storage.googleapis.com/80/2f/49/f4dd0854eee2ac/US381968-drawings-page-1.png",
+      "description_corrected": false,
+      "corrected_description": "USPTO drawing sheet 1 of Nikola Tesla's US Patent 381,968 Electro-Magnetic Motor (granted 1 May 1888).",
+      "really_shows": "USPTO drawing sheet 1 of Tesla's May 1, 1888 Electro-Magnetic Motor patent (No. 381,968) showing two columns of rotating-field coil diagrams (Figs. 1-8 and 1a-8a) and signatures, centred with dead margins trimmed.",
+      "credit_line": "US Patent 381,968, 1 May 1888 (USPTO / PD)",
+      "edit_framing_note": "Trimmed to 1694x2743 8-bit grayscale PNG (original is 1-bit); scale with area averaging in edit; sits over a moving clip from Part 3 per ruling.",
+      "original": {
+        "filename": "hos128_p3_09a_tesla_patent_orig.png",
+        "studio_live_rel": "J6857_archive_v01/raw/hos128_p3_09a_tesla_patent_orig.png",
+        "bytes": 77850,
+        "px": [
+          2320,
+          3408
+        ],
+        "format": "PNG",
+        "sha256": "985eb0b64c2e71c2848c55e0e8ded9c3288675b7dcadaa51b07bb3b77a88e0c7",
+        "api_sha1_match": null,
+        "nas_sha256_verified": true
+      },
+      "prepared": {
+        "filename": "hos128_p3_09a_tesla_patent_prep.png",
+        "studio_live_rel": "J6857_archive_v01/prepared/hos128_p3_09a_tesla_patent_prep.png",
+        "cropped": true,
+        "ruling_crop_required": false,
+        "crop_box_xywh_px": [
+          104,
+          307,
+          1694,
+          2743
+        ],
+        "crop_reason": "Trim wide asymmetric blank white page margins while keeping full patent header, Figs. 1-8/1a-8a, and inventor/witness signatures; saved as 8-bit grayscale PNG for clean edit downscaling.",
+        "bytes": 71068,
+        "px": [
+          1694,
+          2743
+        ],
+        "format": "PNG",
+        "sha256": "4b304b00ea3b7b65e1985a70b3a31bad7c332a60c4472ca1ff31c602ce16bd28",
+        "nas_sha256_verified": true
+      }
+    },
+    {
+      "index": 9,
+      "row": "P3:09c",
+      "archive_ref": "WESTINGHOUSE_B",
+      "plan_file": "File:Geo. Westinghouse LCCN2014685004.jpg",
+      "licence_page_url": "https://commons.wikimedia.org/wiki/File:Geo._Westinghouse_LCCN2014685004.jpg",
+      "licence_page_http_status": 200,
+      "licence_verified": "Public domain (Public domain)",
+      "licence_templates": [
+        "LOC-image",
+        "PD-Bain",
+        "PD-US-no notice"
+      ],
+      "checked_utc": "2026-12-23T10:40:18Z",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/d/df/Geo._Westinghouse_LCCN2014685004.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "description_corrected": false,
+      "corrected_description": "Glass-negative portrait photograph of George Westinghouse (Bain News Service / Library of Congress).",
+      "really_shows": "Bain News Service studio portrait of an older grey-haired George Westinghouse with a white moustache, bow tie, and dark coat, cropped inside the black glass-plate borders and below the top handwriting.",
+      "credit_line": "George Westinghouse (Bain News Service / LoC / PD)",
+      "edit_framing_note": "Cropped to 3782x5007 portrait over moving backdrop (distinct from WESTINGHOUSE_A).",
+      "original": {
+        "filename": "hos128_p3_09c_westinghouse_b_orig.jpg",
+        "studio_live_rel": "J6857_archive_v01/raw/hos128_p3_09c_westinghouse_b_orig.jpg",
+        "bytes": 2855903,
+        "px": [
+          4216,
+          5835
+        ],
+        "format": "JPEG",
+        "sha256": "9a9bc0b531237e7b3249247fd297b436679797f5551de7ede28b770e879c3d66",
+        "api_sha1_match": true,
+        "nas_sha256_verified": true
+      },
+      "prepared": {
+        "filename": "hos128_p3_09c_westinghouse_b_prep.jpg",
+        "studio_live_rel": "J6857_archive_v01/prepared/hos128_p3_09c_westinghouse_b_prep.jpg",
+        "cropped": true,
+        "ruling_crop_required": true,
+        "crop_box_xywh_px": [
+          202,
+          525,
+          3782,
+          5007
+        ],
+        "crop_reason": "Ruling: crop inside black glass-negative borders on all four sides and remove top handwriting ('GEO. WESTINGHOUSE 1049-12').",
+        "bytes": 4318987,
+        "px": [
+          3782,
+          5007
+        ],
+        "format": "JPEG",
+        "sha256": "c9404637f49ff1f5440250110727a3fd616c2fbca91213b3450dd56fd2d782a7",
+        "nas_sha256_verified": true
+      }
+    },
+    {
+      "index": 10,
+      "row": "P4:02a",
+      "archive_ref": "EDISON_1889",
+      "plan_file": "File:Portrait of Thomas Edison taken in Paris. (2e22ff675f494472862464315ff4a265).jpg",
+      "licence_page_url": "https://commons.wikimedia.org/wiki/File:Portrait_of_Thomas_Edison_taken_in_Paris._(2e22ff675f494472862464315ff4a265).jpg",
+      "licence_page_http_status": 200,
+      "licence_verified": "Public domain (Public domain)",
+      "licence_templates": [
+        "PD-US-expired"
+      ],
+      "checked_utc": "2026-12-23T10:40:23Z",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Portrait_of_Thomas_Edison_taken_in_Paris._%282e22ff675f494472862464315ff4a265%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "description_corrected": false,
+      "corrected_description": "Sepia studio portrait photograph of Thomas Edison taken in Paris (circa 1889, Thomas Edison National Historical Park).",
+      "really_shows": "Sepia three-quarter profile portrait of Thomas Edison in Paris around 1889 in a dark coat, waistcoat, and bow tie, cropped inside the cabinet-card borders and above the V. Daireaux studio imprint.",
+      "credit_line": "Thomas Edison, Paris, c. 1889 (NPS / PD)",
+      "edit_framing_note": "Cropped to 1163x1622 portrait over moving backdrop.",
+      "original": {
+        "filename": "hos128_p4_02a_edison_1889_orig.jpg",
+        "studio_live_rel": "J6857_archive_v01/raw/hos128_p4_02a_edison_1889_orig.jpg",
+        "bytes": 823839,
+        "px": [
+          1268,
+          1924
+        ],
+        "format": "JPEG",
+        "sha256": "62a5c4aa8d923f11a48e9e223f1c11f43d336e4b1f2819a1e8d381c75f8afd7e",
+        "api_sha1_match": true,
+        "nas_sha256_verified": true
+      },
+      "prepared": {
+        "filename": "hos128_p4_02a_edison_1889_prep.jpg",
+        "studio_live_rel": "J6857_archive_v01/prepared/hos128_p4_02a_edison_1889_prep.jpg",
+        "cropped": true,
+        "ruling_crop_required": true,
+        "crop_box_xywh_px": [
+          57,
+          48,
+          1163,
+          1622
+        ],
+        "crop_reason": "Ruling: crop inside cabinet-card mount borders and remove bottom studio imprint ('V. Daireaux / 156 & 158, RUE DE RIVOLI').",
+        "bytes": 600533,
+        "px": [
+          1163,
+          1622
+        ],
+        "format": "JPEG",
+        "sha256": "0f28d305e958c10d951bf920f794d74b2537c107d617183305e8ba90cefb8715",
+        "nas_sha256_verified": true
+      }
+    },
+    {
+      "index": 11,
+      "row": "P4:04a",
+      "archive_ref": "BLIZZARD_1888",
+      "plan_file": "File:Blizzard 1888 01.jpg",
+      "licence_page_url": "https://commons.wikimedia.org/wiki/File:Blizzard_1888_01.jpg",
+      "licence_page_http_status": 200,
+      "licence_verified": "Public domain (Public domain)",
+      "licence_templates": [
+        "PD-US"
+      ],
+      "checked_utc": "2026-12-23T10:40:28Z",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Blizzard_1888_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "description_corrected": false,
+      "corrected_description": "Photograph of a snow-choked New York City street beneath dense overhead wires after the March 1888 blizzard (Museum of the City of New York / New-York Historical Society).",
+      "really_shows": "March 1888 photograph of pedestrians standing in deep snowdrifts along a brick New York City street beneath a dense canopy of overhead telegraph and electric wires, cropped inside all four white scan borders.",
+      "credit_line": "New York, March 1888 (Public domain)",
+      "edit_framing_note": "Reassigned to P4:04a per CHIEF_ROW_CHANGES_v03.json (P4:04c now covered by P4:04b Flow clip). Cropped to 2846x3652; sits over a moving clip from Part 4 per ruling.",
+      "original": {
+        "filename": "hos128_p4_04a_blizzard_1888_orig.jpg",
+        "studio_live_rel": "J6857_archive_v01/raw/hos128_p4_04a_blizzard_1888_orig.jpg",
+        "bytes": 1958278,
+        "px": [
+          3208,
+          3911
+        ],
+        "format": "JPEG",
+        "sha256": "c3cfc258c86806cb8f0f030c9dbadc5afe339a16fcae7608cf5391c1fb4e487f",
+        "api_sha1_match": true,
+        "nas_sha256_verified": true
+      },
+      "prepared": {
+        "filename": "hos128_p4_04a_blizzard_1888_prep.jpg",
+        "studio_live_rel": "J6857_archive_v01/prepared/hos128_p4_04a_blizzard_1888_prep.jpg",
+        "cropped": true,
+        "ruling_crop_required": true,
+        "crop_box_xywh_px": [
+          176,
+          110,
+          2846,
+          3652
+        ],
+        "crop_reason": "Ruling: crop strictly inside skewed white scan borders on all four edges (now assigned to P4:04a per CHIEF_ROW_CHANGES_v03.json).",
+        "bytes": 3358151,
+        "px": [
+          2846,
+          3652
+        ],
+        "format": "JPEG",
+        "sha256": "fc98a01b9e92eda814abb146b0a67f9226ca1f2b5e3610bf53f88c308b7ddfd3",
+        "nas_sha256_verified": true
+      }
+    },
+    {
+      "index": 12,
+      "row": "P4:05a",
+      "archive_ref": "BROWN_A",
+      "plan_file": "File:Harold P. Brown.jpg",
+      "licence_page_url": "https://commons.wikimedia.org/wiki/File:Harold_P._Brown.jpg",
+      "licence_page_http_status": 200,
+      "licence_verified": "Public domain (Public domain)",
+      "licence_templates": [
+        "PD-US-expired"
+      ],
+      "checked_utc": "2026-12-23T10:40:33Z",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/5/55/Harold_P._Brown.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "description_corrected": false,
+      "corrected_description": "Portrait photograph of electrical engineer Harold P. Brown (Electric Railway Gazette, 16 Nov 1895).",
+      "really_shows": "Small 1895 halftone head-and-shoulders portrait of electrical engineer Harold P. Brown with short dark hair, thick dark moustache, stiff white collar, and dark jacket.",
+      "credit_line": "Harold P. Brown, 1895 (Electric Railway Gazette / PD)",
+      "edit_framing_note": "Small 435x616 source: frame small as a portrait insert over moving backdrop, never full-frame.",
+      "original": {
+        "filename": "hos128_p4_05a_brown_a_orig.jpg",
+        "studio_live_rel": "J6857_archive_v01/raw/hos128_p4_05a_brown_a_orig.jpg",
+        "bytes": 142288,
+        "px": [
+          435,
+          616
+        ],
+        "format": "JPEG",
+        "sha256": "1051e61297ecb591ed140148dd2cc562b6e7d44b3830439159281bcb03084758",
+        "api_sha1_match": true,
+        "nas_sha256_verified": true
+      },
+      "prepared": {
+        "filename": "hos128_p4_05a_brown_a_prep.jpg",
+        "studio_live_rel": "J6857_archive_v01/prepared/hos128_p4_05a_brown_a_prep.jpg",
+        "cropped": false,
+        "ruling_crop_required": false,
+        "crop_box_xywh_px": [
+          0,
+          0,
+          435,
+          616
+        ],
+        "crop_reason": "Clean full-bleed 435x616 portrait; frame small over moving backdrop, never full-frame.",
+        "bytes": 142288,
+        "px": [
+          435,
+          616
+        ],
+        "format": "JPEG",
+        "sha256": "1051e61297ecb591ed140148dd2cc562b6e7d44b3830439159281bcb03084758",
+        "nas_sha256_verified": true
+      }
+    },
+    {
+      "index": 13,
+      "row": "P4:06b",
+      "archive_ref": "WEST_ORANGE_LAB",
+      "plan_file": "File:Full view of West Orange Laboratory in 1888. (ec549db735aa4348b39e3b29f94a925c).jpg",
+      "licence_page_url": "https://commons.wikimedia.org/wiki/File:Full_view_of_West_Orange_Laboratory_in_1888._(ec549db735aa4348b39e3b29f94a925c).jpg",
+      "licence_page_http_status": 200,
+      "licence_verified": "Public domain (Public domain)",
+      "licence_templates": [
+        "PD-US-expired"
+      ],
+      "checked_utc": "2026-12-23T10:40:37Z",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/8/82/Full_view_of_West_Orange_Laboratory_in_1888._%28ec549db735aa4348b39e3b29f94a925c%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "description_corrected": false,
+      "corrected_description": "Winter 1888 photograph of Thomas Edison's West Orange laboratory complex (Buildings 1 and 5, Thomas Edison National Historical Park).",
+      "really_shows": "1888 winter photograph of Edison's brick West Orange laboratory complex behind a white picket fence and snowy street, cropped clear of the dark top-left obstruction, scan borders, and bottom museum caption.",
+      "credit_line": "West Orange Laboratory, 1888 (NPS / PD)",
+      "edit_framing_note": "Cropped to 3584x2797 over moving backdrop.",
+      "original": {
+        "filename": "hos128_p4_06b_west_orange_lab_orig.jpg",
+        "studio_live_rel": "J6857_archive_v01/raw/hos128_p4_06b_west_orange_lab_orig.jpg",
+        "bytes": 2600383,
+        "px": [
+          4252,
+          3318
+        ],
+        "format": "JPEG",
+        "sha256": "0e7ca729c0911966431fa2ca1b908a750331e3a364286e7fe7142f73fec4eab0",
+        "api_sha1_match": true,
+        "nas_sha256_verified": true
+      },
+      "prepared": {
+        "filename": "hos128_p4_06b_west_orange_lab_prep.jpg",
+        "studio_live_rel": "J6857_archive_v01/prepared/hos128_p4_06b_west_orange_lab_prep.jpg",
+        "cropped": true,
+        "ruling_crop_required": true,
+        "crop_box_xywh_px": [
+          532,
+          106,
+          3584,
+          2797
+        ],
+        "crop_reason": "Ruling: crop clear of dark curved top-left obstruction, scan borders, lower-left handwritten mark, and bottom museum mount caption.",
+        "bytes": 1710899,
+        "px": [
+          3584,
+          2797
+        ],
+        "format": "JPEG",
+        "sha256": "90c282cd6f001b6c81bf048eeb3ef70069fd8c1d1d096d170ffea7f8a539a273",
+        "nas_sha256_verified": true
+      }
+    },
+    {
+      "index": 14,
+      "row": "P4:07a",
+      "archive_ref": "NY_CAPITOL",
+      "plan_file": "File:Albany - The State Capitol, 1900.jpg",
+      "licence_page_url": "https://commons.wikimedia.org/wiki/File:Albany_-_The_State_Capitol,_1900.jpg",
+      "licence_page_http_status": 200,
+      "licence_verified": "No restrictions (No known copyright restrictions)",
+      "licence_templates": [
+        "Flickr-no known copyright restrictions"
+      ],
+      "checked_utc": "2026-12-23T10:40:43Z",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/2/24/Albany_-_The_State_Capitol%2C_1900.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "description_corrected": false,
+      "corrected_description": "1900 halftone photograph of the New York State Capitol in Albany (Trolley Trips Through New England, Internet Archive / LoC).",
+      "really_shows": "1900 halftone view looking over treetops and a streetcar-lined avenue toward the multi-towered New York State Capitol in Albany, cropped inside the thin book-scan borders.",
+      "credit_line": "New York State Capitol, Albany, 1900 (LoC / No restrictions)",
+      "edit_framing_note": "Cropped to 1667x1198; sits over a moving clip from Part 4 per ruling.",
+      "original": {
+        "filename": "hos128_p4_07a_ny_capitol_orig.jpg",
+        "studio_live_rel": "J6857_archive_v01/raw/hos128_p4_07a_ny_capitol_orig.jpg",
+        "bytes": 432781,
+        "px": [
+          1728,
+          1248
+        ],
+        "format": "JPEG",
+        "sha256": "a71fbf15bc24dcbb7018985a7a14c3fec9f2fe5f983f569740081cde3325706d",
+        "api_sha1_match": true,
+        "nas_sha256_verified": true
+      },
+      "prepared": {
+        "filename": "hos128_p4_07a_ny_capitol_prep.jpg",
+        "studio_live_rel": "J6857_archive_v01/prepared/hos128_p4_07a_ny_capitol_prep.jpg",
+        "cropped": true,
+        "ruling_crop_required": true,
+        "crop_box_xywh_px": [
+          35,
+          25,
+          1667,
+          1198
+        ],
+        "crop_reason": "Ruling: crop inside thin book-scan borders on all four edges while preserving spires and streetcar.",
+        "bytes": 911249,
+        "px": [
+          1667,
+          1198
+        ],
+        "format": "JPEG",
+        "sha256": "2abd46b8d96cb6d9c93ad76032aa7b600769a402d013f3ec107da5e285392e17",
+        "nas_sha256_verified": true
+      }
+    },
+    {
+      "index": 15,
+      "row": "P5:02a",
+      "archive_ref": "FAIR_CONSTRUCTION",
+      "plan_file": "File:Electrical building, World's Columbian Exposition, Chicago, 1892.jpg",
+      "licence_page_url": "https://commons.wikimedia.org/wiki/File:Electrical_building,_World%27s_Columbian_Exposition,_Chicago,_1892.jpg",
+      "licence_page_http_status": 200,
+      "licence_verified": "Public domain (Public domain)",
+      "licence_templates": [
+        "LOC-image",
+        "PD-US-1923"
+      ],
+      "checked_utc": "2026-12-23T10:40:47Z",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Electrical_building%2C_World%27s_Columbian_Exposition%2C_Chicago%2C_1892.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "description_corrected": true,
+      "corrected_description": "1892 colour chromolithograph print by Charles S. Graham of the Electrical Building for the 1893 World's Columbian Exposition in Chicago (not a photograph).",
+      "really_shows": "1892 colour chromolithograph print by Charles S. Graham showing the finished Electrical Building at Chicago's World's Columbian Exposition glowing with golden arch light and rooftop searchlights beside a crowded lagoon.",
+      "credit_line": "Electrical Building, 1892 print by C. S. Graham (LoC / PD)",
+      "edit_framing_note": "Full-bleed 8299x5157 colour print over moving backdrop.",
+      "original": {
+        "filename": "hos128_p5_02a_fair_construction_orig.jpg",
+        "studio_live_rel": "J6857_archive_v01/raw/hos128_p5_02a_fair_construction_orig.jpg",
+        "bytes": 15878311,
+        "px": [
+          8299,
+          5157
+        ],
+        "format": "JPEG",
+        "sha256": "dd3f7fcf4c33e47e73a9eac1246d99ca9a0c9c68c60943260534b6566fdfcabc",
+        "api_sha1_match": true,
+        "nas_sha256_verified": true
+      },
+      "prepared": {
+        "filename": "hos128_p5_02a_fair_construction_prep.jpg",
+        "studio_live_rel": "J6857_archive_v01/prepared/hos128_p5_02a_fair_construction_prep.jpg",
+        "cropped": false,
+        "ruling_crop_required": false,
+        "crop_box_xywh_px": [
+          0,
+          0,
+          8299,
+          5157
+        ],
+        "crop_reason": "Clean full-bleed 8299x5157 1892 chromolithograph print; no scan border or caption strip.",
+        "bytes": 15878311,
+        "px": [
+          8299,
+          5157
+        ],
+        "format": "JPEG",
+        "sha256": "dd3f7fcf4c33e47e73a9eac1246d99ca9a0c9c68c60943260534b6566fdfcabc",
+        "nas_sha256_verified": true
+      },
+      "previous_wrong_description": "Photograph of the World's Columbian Exposition halls under construction, 1891-1892"
+    },
+    {
+      "index": 16,
+      "row": "P5:04a",
+      "archive_ref": "COURT_OF_HONOR",
+      "plan_file": "File:Administration Building at Night, from Electricity Building, William Henry Jackson, 1893.jpg",
+      "licence_page_url": "https://commons.wikimedia.org/wiki/File:Administration_Building_at_Night,_from_Electricity_Building,_William_Henry_Jackson,_1893.jpg",
+      "licence_page_http_status": 200,
+      "licence_verified": "Public domain (Public domain)",
+      "licence_templates": [
+        "PD-1923"
+      ],
+      "checked_utc": "2026-12-23T10:41:02Z",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Administration_Building_at_Night%2C_from_Electricity_Building%2C_William_Henry_Jackson%2C_1893.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "description_corrected": false,
+      "corrected_description": "1893 night photograph of the Administration Building from the Electricity Building at the World's Columbian Exposition by William Henry Jackson.",
+      "really_shows": "1893 William Henry Jackson night photograph of the electrically lit Administration Building dome and colonnades across Chicago's Court of Honor, cropped strictly inside the photographic plate with the tan border, caption, and 2011 Ball State scan copyright strip removed.",
+      "credit_line": "Chicago World's Fair, 1893 (W. H. Jackson / PD)",
+      "edit_framing_note": "Cropped to 3263x4159 over moving backdrop.",
+      "original": {
+        "filename": "hos128_p5_04a_court_of_honor_orig.jpg",
+        "studio_live_rel": "J6857_archive_v01/raw/hos128_p5_04a_court_of_honor_orig.jpg",
+        "bytes": 1860293,
+        "px": [
+          4194,
+          5251
+        ],
+        "format": "JPEG",
+        "sha256": "b27675af53aa736f3ad388e3d0895902f9a421543914d9fe963fe8202d71c23e",
+        "api_sha1_match": true,
+        "nas_sha256_verified": true
+      },
+      "prepared": {
+        "filename": "hos128_p5_04a_court_of_honor_prep.jpg",
+        "studio_live_rel": "J6857_archive_v01/prepared/hos128_p5_04a_court_of_honor_prep.jpg",
+        "cropped": true,
+        "ruling_crop_required": true,
+        "crop_box_xywh_px": [
+          512,
+          499,
+          3263,
+          4159
+        ],
+        "crop_reason": "Ruling: crop strictly inside inner 1893 photographic plate, removing tan book border, printed caption, and 'Copyright 2011, Ball State University. All rights reserved.' strip.",
+        "bytes": 3482793,
+        "px": [
+          3263,
+          4159
+        ],
+        "format": "JPEG",
+        "sha256": "b2457c01893841760f8802a52dd0e34f0b96d04f44316009946a8b81e7a08241",
+        "nas_sha256_verified": true
+      }
+    },
+    {
+      "index": 17,
+      "row": "P5:04c",
+      "archive_ref": "WHITE_CITY_NIGHT",
+      "plan_file": "File:Agricultural Building At Night, From North West, William Henry Jackson, 1893.jpg",
+      "licence_page_url": "https://commons.wikimedia.org/wiki/File:Agricultural_Building_At_Night,_From_North_West,_William_Henry_Jackson,_1893.jpg",
+      "licence_page_http_status": 200,
+      "licence_verified": "Public domain (Public domain)",
+      "licence_templates": [
+        "PD-1923"
+      ],
+      "checked_utc": "2026-12-23T10:41:08Z",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Agricultural_Building_At_Night%2C_From_North_West%2C_William_Henry_Jackson%2C_1893.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "description_corrected": false,
+      "corrected_description": "1893 night photograph of the illuminated Agricultural Building at the World's Columbian Exposition by William Henry Jackson.",
+      "really_shows": "1893 William Henry Jackson night photograph of the illuminated Agricultural Building reflected in the Grand Basin under a searchlight beam beside lit fountains, with hairline perimeter scan edge trimmed.",
+      "credit_line": "Chicago World's Fair, 1893 (W. H. Jackson / PD)",
+      "edit_framing_note": "Cropped to 4137x3205; sits over a moving clip from Part 5 per ruling.",
+      "original": {
+        "filename": "hos128_p5_04c_white_city_night_orig.jpg",
+        "studio_live_rel": "J6857_archive_v01/raw/hos128_p5_04c_white_city_night_orig.jpg",
+        "bytes": 1606246,
+        "px": [
+          4200,
+          3254
+        ],
+        "format": "JPEG",
+        "sha256": "6c023ecf0ac9758e9919627bf76af2faa1c6df9d9a6102ecc9f765085dfa7fc9",
+        "api_sha1_match": true,
+        "nas_sha256_verified": true
+      },
+      "prepared": {
+        "filename": "hos128_p5_04c_white_city_night_prep.jpg",
+        "studio_live_rel": "J6857_archive_v01/prepared/hos128_p5_04c_white_city_night_prep.jpg",
+        "cropped": true,
+        "ruling_crop_required": false,
+        "crop_box_xywh_px": [
+          25,
+          20,
+          4137,
+          3205
+        ],
+        "crop_reason": "Trim hairline scan edge (~0.6-0.9%) on perimeter; no caption or copyright strip present.",
+        "bytes": 4135554,
+        "px": [
+          4137,
+          3205
+        ],
+        "format": "JPEG",
+        "sha256": "d28437c59d68c6a8452b0c0be349d6b9660cecb28e3b53f558027a6182053f47",
+        "nas_sha256_verified": true
+      }
+    },
+    {
+      "index": 18,
+      "row": "P5:06b",
+      "archive_ref": "NIAGARA_1890S",
+      "plan_file": "File:Falls of Niagara LCCN2002716220.jpg",
+      "licence_page_url": "https://commons.wikimedia.org/wiki/File:Falls_of_Niagara_LCCN2002716220.jpg",
+      "licence_page_http_status": 200,
+      "licence_verified": "Public domain (Public domain)",
+      "licence_templates": [
+        "LOC-image",
+        "PD-old-100-1923"
+      ],
+      "checked_utc": "2026-12-23T10:41:13Z",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Falls_of_Niagara_LCCN2002716220.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "description_corrected": false,
+      "corrected_description": "1886 photograph of Niagara Falls by George Barker (Library of Congress).",
+      "really_shows": "1886 George Barker monochrome photograph of Niagara Falls plunging into rising mist with a small sightseeing steamboat on the river below, cropped inside all four white scan borders.",
+      "credit_line": "Niagara Falls, 1886 (George Barker / LoC / PD)",
+      "edit_framing_note": "Cropped to 1477x1145; sits over a moving clip from Part 5 per ruling.",
+      "original": {
+        "filename": "hos128_p5_06b_niagara_1890s_orig.jpg",
+        "studio_live_rel": "J6857_archive_v01/raw/hos128_p5_06b_niagara_1890s_orig.jpg",
+        "bytes": 201034,
+        "px": [
+          1536,
+          1190
+        ],
+        "format": "JPEG",
+        "sha256": "eda458db570dd42d972375e96d82e7aac349ebe1b291caf0580b16a3e6940386",
+        "api_sha1_match": true,
+        "nas_sha256_verified": true
+      },
+      "prepared": {
+        "filename": "hos128_p5_06b_niagara_1890s_prep.jpg",
+        "studio_live_rel": "J6857_archive_v01/prepared/hos128_p5_06b_niagara_1890s_prep.jpg",
+        "cropped": true,
+        "ruling_crop_required": true,
+        "crop_box_xywh_px": [
+          22,
+          26,
+          1477,
+          1145
+        ],
+        "crop_reason": "Ruling: crop inside white scan borders on all four sides.",
+        "bytes": 334121,
+        "px": [
+          1477,
+          1145
+        ],
+        "format": "JPEG",
+        "sha256": "d2bea37f9c601d5ffed2af96a4ab56172535c5eef6089050fb0e11f661504b5e",
+        "nas_sha256_verified": true
+      }
+    },
+    {
+      "index": 19,
+      "row": "P5:06e",
+      "archive_ref": "ADAMS_PLANT",
+      "plan_file": "File:Westinghouse Generators at Niagara Falls.jpg",
+      "licence_page_url": "https://commons.wikimedia.org/wiki/File:Westinghouse_Generators_at_Niagara_Falls.jpg",
+      "licence_page_http_status": 200,
+      "licence_verified": "Public domain (Public domain)",
+      "licence_templates": [
+        "PD-US"
+      ],
+      "checked_utc": "2026-12-23T10:41:17Z",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Westinghouse_Generators_at_Niagara_Falls.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "description_corrected": false,
+      "corrected_description": "1904 interior photograph of the ten 5,000-horsepower Westinghouse AC generators at the Adams Power Plant, Niagara Falls.",
+      "really_shows": "1904 interior photograph from an iron catwalk showing the row of large vertical-shaft Westinghouse AC generators inside Niagara's Adams Power Plant hall.",
+      "credit_line": "Adams Power Plant, Niagara, 1904 (Westinghouse / LoC / PD)",
+      "edit_framing_note": "Small 804x538 source: frame inside picture over moving backdrop, never full-frame.",
+      "original": {
+        "filename": "hos128_p5_06e_adams_plant_orig.jpg",
+        "studio_live_rel": "J6857_archive_v01/raw/hos128_p5_06e_adams_plant_orig.jpg",
+        "bytes": 103799,
+        "px": [
+          804,
+          538
+        ],
+        "format": "JPEG",
+        "sha256": "98c07e03248577d79f278d46d58d6847ffd4d8fa38ec6e10f18ce0e20e6f8dde",
+        "api_sha1_match": true,
+        "nas_sha256_verified": true
+      },
+      "prepared": {
+        "filename": "hos128_p5_06e_adams_plant_prep.jpg",
+        "studio_live_rel": "J6857_archive_v01/prepared/hos128_p5_06e_adams_plant_prep.jpg",
+        "cropped": false,
+        "ruling_crop_required": false,
+        "crop_box_xywh_px": [
+          0,
+          0,
+          804,
+          538
+        ],
+        "crop_reason": "Clean full-bleed 804x538 photograph; frame inside picture, never full-frame.",
+        "bytes": 103799,
+        "px": [
+          804,
+          538
+        ],
+        "format": "JPEG",
+        "sha256": "98c07e03248577d79f278d46d58d6847ffd4d8fa38ec6e10f18ce0e20e6f8dde",
+        "nas_sha256_verified": true
+      }
+    },
+    {
+      "index": 20,
+      "row": "N6:NEXTa",
+      "archive_ref": "NIAGARA_LATER",
+      "plan_file": "File:Electric tower LCCN93510725.jpg",
+      "licence_page_url": "https://commons.wikimedia.org/wiki/File:Electric_tower_LCCN93510725.jpg",
+      "licence_page_http_status": 200,
+      "licence_verified": "Public domain (Public domain)",
+      "licence_templates": [
+        "LOC-image",
+        "PD-old-70-1923"
+      ],
+      "checked_utc": "2026-12-23T10:41:21Z",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Electric_tower_LCCN93510725.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "description_corrected": false,
+      "corrected_description": "1901 night photograph of the electrically lit Electric Tower at the Pan-American Exposition in Buffalo by C. D. Arnold (Library of Congress).",
+      "really_shows": "1901 C. D. Arnold night photograph of the Electric Tower in Buffalo blazing with electric lights above lamp-lined plazas, cropped inside scan borders and above the bottom title and copyright strip.",
+      "credit_line": "Electric Tower, Buffalo, 1901 (C. D. Arnold / LoC / PD)",
+      "edit_framing_note": "Cropped to 1073x1422; sits over a moving clip from Part 5/6 per ruling.",
+      "original": {
+        "filename": "hos128_n6_nexta_niagara_later_orig.jpg",
+        "studio_live_rel": "J6857_archive_v01/raw/hos128_n6_nexta_niagara_later_orig.jpg",
+        "bytes": 171567,
+        "px": [
+          1123,
+          1536
+        ],
+        "format": "JPEG",
+        "sha256": "3e47797f225e79c85031b65f903c5825430fa5bebef54473677ace3f9b7fa6aa",
+        "api_sha1_match": true,
+        "nas_sha256_verified": true
+      },
+      "prepared": {
+        "filename": "hos128_n6_nexta_niagara_later_prep.jpg",
+        "studio_live_rel": "J6857_archive_v01/prepared/hos128_n6_nexta_niagara_later_prep.jpg",
+        "cropped": true,
+        "ruling_crop_required": true,
+        "crop_box_xywh_px": [
+          25,
+          25,
+          1073,
+          1422
+        ],
+        "crop_reason": "Ruling: crop inside white scan borders and remove bottom caption/copyright strip ('518 Electric Tower' and 'Copyright 1901 by C. D. Arnold').",
+        "bytes": 276411,
+        "px": [
+          1073,
+          1422
+        ],
+        "format": "JPEG",
+        "sha256": "48fe8a7c6cad418c9449e14c7ee8baf99f8c0b6d566fffe8aba69d77b07ac6c2",
+        "nas_sha256_verified": true
+      }
+    }
+  ]
+}
