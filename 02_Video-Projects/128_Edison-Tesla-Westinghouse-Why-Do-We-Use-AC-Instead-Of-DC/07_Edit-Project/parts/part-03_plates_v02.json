@@ -1,0 +1,366 @@
+{
+  "part": "03",
+  "title": "Part 03 — T",
+  "film": "128_Edison-Tesla-Westinghouse-Why-Do-We-Use-AC-Instead-Of-DC",
+  "working_title": "Why Do We Use AC Instead of DC? (Edison vs Tesla)",
+  "version": "v02_j6791_vo_natural_v02",
+  "task": "J6791",
+  "mint": false,
+  "generation_authorized": false,
+  "script_file": "01_Script/edison_tesla_ac_dc_script_master_v03.md",
+  "script_sha256": "c389c3cfbf758f5f261103bc6aa174cdb85dcc6f48c7e546f50ae63c98d3bb8b",
+  "vo_file": "02_Voiceover/hos128_long_natural_v02.wav",
+  "vo_duration_s": 634.734,
+  "post_5_dec_flow_policy": "Veo 3.1 - Lite (5 cr / 0 cr Lower Priority on Ultra 20x) default; Flow Omni 1.2 Flash (720p, 24 cr for 8s, audio stripped, --allow-omni) for fragile light & Explorer (J3691).",
+  "plates": [
+    {
+      "id": "P3:01a",
+      "v01_row": "P3:01",
+      "film_in_s": 226.552,
+      "film_out_s": 230.592,
+      "dur_s": 4.04,
+      "spoken_under_cut": "Cities didn't just want parlor lights. Factories needed motors.",
+      "source_kind": "chapter_or_end_card",
+      "shot_description": "The Motor Without Sparks · ~3:15 nominal · case file desk · ~1.5 s",
+      "teach_overlays": {},
+      "generation_authorized": false,
+      "library_reuse": "NOT_YET_MATCHED (J6791 step 2)",
+      "credits_try1": 0
+    },
+    {
+      "id": "P3:01b",
+      "v01_row": "P3:01",
+      "film_in_s": 230.592,
+      "film_out_s": 236.302,
+      "dur_s": 5.71,
+      "spoken_under_cut": "Direct current already ran motors. Early alternating current sputtered and stalled.",
+      "source_kind": "chapter_or_end_card",
+      "shot_description": "The Motor Without Sparks · ~3:15 nominal · case file desk · ~1.5 s",
+      "teach_overlays": {},
+      "generation_authorized": false,
+      "library_reuse": "NOT_YET_MATCHED (J6791 step 2)",
+      "credits_try1": 0
+    },
+    {
+      "id": "P3:02a",
+      "v01_row": "P3:02",
+      "film_in_s": 236.302,
+      "film_out_s": 240.422,
+      "dur_s": 4.12,
+      "spoken_under_cut": "In June eighteen eighty-four, twenty-seven-year-old Nikola Tesla,",
+      "source_kind": "flow_still_then_veo_3_1_lite",
+      "shot_description": "3D cartoon 1880s factory floor: leather belts drive lathes from a humming DC motor while tiny amber sparks crackle at its copper brushes; beside it sits an idle AC wire powering only hanging lamps",
+      "teach_overlays": {
+        "label": [
+          "LIGHTS WITHOUT MOTORS"
+        ]
+      },
+      "generation_authorized": false,
+      "library_reuse": "NOT_YET_MATCHED (J6791 step 2)",
+      "still_model": "Nano Banana 2.1 (0 cr)",
+      "clip_model": "Veo 3.1 - Lite 8 s (5 cr)",
+      "prompt": "Premium 3D cartoon (angle 1 of 2 on this beat, new camera position) in HOS warm period palette. 3D cartoon 1880s factory floor: leather belts drive lathes from a humming DC motor while tiny amber sparks crackle at its copper brushes; beside it sits an idle AC wire powering only hanging lamps Stable warm light, zero flicker, zero lava drip or molten bead. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Explorer. No Orbit.",
+      "credits_try1": 5
+    },
+    {
+      "id": "P3:02b",
+      "v01_row": "P3:02",
+      "film_in_s": 240.422,
+      "film_out_s": 246.372,
+      "dur_s": 5.95,
+      "spoken_under_cut": "born in what is now Croatia, reached New York and took a job at the Edison Machine Works.",
+      "source_kind": "flow_still_then_veo_3_1_lite",
+      "shot_description": "3D cartoon 1880s factory floor: leather belts drive lathes from a humming DC motor while tiny amber sparks crackle at its copper brushes; beside it sits an idle AC wire powering only hanging lamps",
+      "teach_overlays": {},
+      "generation_authorized": false,
+      "library_reuse": "NOT_YET_MATCHED (J6791 step 2)",
+      "still_model": "Nano Banana 2.1 (0 cr)",
+      "clip_model": "Veo 3.1 - Lite 8 s (5 cr)",
+      "prompt": "Premium 3D cartoon (angle 2 of 2 on this beat, new camera position) in HOS warm period palette. 3D cartoon 1880s factory floor: leather belts drive lathes from a humming DC motor while tiny amber sparks crackle at its copper brushes; beside it sits an idle AC wire powering only hanging lamps Stable warm light, zero flicker, zero lava drip or molten bead. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Explorer. No Orbit.",
+      "credits_try1": 5
+    },
+    {
+      "id": "P3:03a",
+      "v01_row": "P3:03",
+      "film_in_s": 246.372,
+      "film_out_s": 251.412,
+      "dur_s": 5.04,
+      "spoken_under_cut": "When Edison declined to back his ideas, Tesla soon struck out on his own",
+      "source_kind": "archive_parallax",
+      "shot_description": "3D cartoon archival portrait parallax of Nikola Tesla transitioning to a lamplit Manhattan drafting board with glowing geometric coil sketches (credited archive portrait over moving workshop plate, sequential card 1)",
+      "teach_overlays": {
+        "who": [
+          "Nikola Tesla (1856–1943) — electrical engineer"
+        ]
+      },
+      "generation_authorized": false,
+      "library_reuse": "NOT_YET_MATCHED (J6791 step 2)",
+      "credits_try1": 0
+    },
+    {
+      "id": "P3:03b",
+      "v01_row": "P3:03",
+      "film_in_s": 251.412,
+      "film_out_s": 257.302,
+      "dur_s": 5.89,
+      "spoken_under_cut": "to build an alternating current motor. Tesla's mechanism was pure elegance.",
+      "source_kind": "archive_parallax",
+      "shot_description": "3D cartoon archival portrait parallax of Nikola Tesla transitioning to a lamplit Manhattan drafting board with glowing geometric coil sketches (credited archive portrait over moving workshop plate, sequential card 1)",
+      "teach_overlays": {},
+      "generation_authorized": false,
+      "library_reuse": "NOT_YET_MATCHED (J6791 step 2)",
+      "credits_try1": 0
+    },
+    {
+      "id": "P3:03c",
+      "v01_row": "P3:03",
+      "film_in_s": 257.302,
+      "film_out_s": 262.232,
+      "dur_s": 4.93,
+      "spoken_under_cut": "Instead of one alternating wave, send two or more waves out of step,",
+      "source_kind": "archive_parallax",
+      "shot_description": "3D cartoon archival portrait parallax of Nikola Tesla transitioning to a lamplit Manhattan drafting board with glowing geometric coil sketches (credited archive portrait over moving workshop plate, sequential card 1)",
+      "teach_overlays": {},
+      "generation_authorized": false,
+      "library_reuse": "NOT_YET_MATCHED (J6791 step 2)",
+      "credits_try1": 0
+    },
+    {
+      "id": "P3:04a",
+      "v01_row": "P3:04",
+      "film_in_s": 262.232,
+      "film_out_s": 267.712,
+      "dur_s": 5.48,
+      "spoken_under_cut": "like two hands pushing a child's roundabout from opposite sides in steady rhythm.",
+      "source_kind": "flow_still_then_veo_3_1_lite",
+      "shot_description": "3D cartoon rainy 1884 New York street outside the a stout clean-shaven 1880s American inventor in a dark waistcoat and loosened tie Machine Works as a tall lean moustachioed 1880s electrical engineer with centre-parted dark hair in a dark tailored suit steps out carrying rolled blueprints (sequential card 2)",
+      "teach_overlays": {
+        "when": [
+          "New York, June 1884"
+        ]
+      },
+      "generation_authorized": false,
+      "library_reuse": "NOT_YET_MATCHED (J6791 step 2)",
+      "still_model": "Nano Banana 2.1 (0 cr)",
+      "clip_model": "Veo 3.1 - Lite 8 s (5 cr)",
+      "prompt": "Premium 3D cartoon (angle 1 of 2 on this beat, new camera position) in HOS warm period palette. 3D cartoon rainy 1884 New York street outside the the inventor Machine Works as the engineer steps out carrying rolled blueprints (sequential card 2) No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Explorer. No Orbit.",
+      "credits_try1": 5
+    },
+    {
+      "id": "P3:04b",
+      "v01_row": "P3:04",
+      "film_in_s": 267.712,
+      "film_out_s": 272.562,
+      "dur_s": 4.85,
+      "spoken_under_cut": "As coils energized in sequence around a ring, they built a smooth,",
+      "source_kind": "flow_still_then_veo_3_1_lite",
+      "shot_description": "3D cartoon rainy 1884 New York street outside the a stout clean-shaven 1880s American inventor in a dark waistcoat and loosened tie Machine Works as a tall lean moustachioed 1880s electrical engineer with centre-parted dark hair in a dark tailored suit steps out carrying rolled blueprints (sequential card 2)",
+      "teach_overlays": {},
+      "generation_authorized": false,
+      "library_reuse": "NOT_YET_MATCHED (J6791 step 2)",
+      "still_model": "Nano Banana 2.1 (0 cr)",
+      "clip_model": "Veo 3.1 - Lite 8 s (5 cr)",
+      "prompt": "Premium 3D cartoon (angle 2 of 2 on this beat, new camera position) in HOS warm period palette. 3D cartoon rainy 1884 New York street outside the the inventor Machine Works as the engineer steps out carrying rolled blueprints (sequential card 2) No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Explorer. No Orbit.",
+      "credits_try1": 5
+    },
+    {
+      "id": "P3:05a",
+      "v01_row": "P3:05",
+      "film_in_s": 272.562,
+      "film_out_s": 277.712,
+      "dur_s": 5.15,
+      "spoken_under_cut": "rotating magnetic field that dragged a metal rotor round automatically.",
+      "source_kind": "flow_still_then_veo_3_1_lite",
+      "shot_description": "3D cartoon period ink-and-brass explainer: a copper ring of coils lights in staggered pulses, pulling an invisible warm-gold magnetic wave smoothly in a circle so a solid copper cylinder spins swiftly with zero brushes touching it",
+      "teach_overlays": {
+        "label": [
+          "ROTATING FIELD"
+        ]
+      },
+      "generation_authorized": false,
+      "library_reuse": "NOT_YET_MATCHED (J6791 step 2)",
+      "still_model": "Nano Banana 2.1 (0 cr)",
+      "clip_model": "Veo 3.1 - Lite 8 s (5 cr)",
+      "prompt": "Premium 3D cartoon (angle 1 of 2 on this beat, new camera position) in HOS warm period palette. 3D cartoon period ink-and-brass explainer: a copper ring of coils lights in staggered pulses, pulling an invisible warm-gold magnetic wave smoothly in a circle so a solid copper cylinder spins swiftly with zero brushes touching it No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Explorer. No Orbit.",
+      "credits_try1": 5
+    },
+    {
+      "id": "P3:05b",
+      "v01_row": "P3:05",
+      "film_in_s": 277.712,
+      "film_out_s": 281.932,
+      "dur_s": 4.22,
+      "spoken_under_cut": "No sliding brushes, no sparks, quiet,",
+      "source_kind": "flow_still_then_veo_3_1_lite",
+      "shot_description": "3D cartoon period ink-and-brass explainer: a copper ring of coils lights in staggered pulses, pulling an invisible warm-gold magnetic wave smoothly in a circle so a solid copper cylinder spins swiftly with zero brushes touching it",
+      "teach_overlays": {},
+      "generation_authorized": false,
+      "library_reuse": "NOT_YET_MATCHED (J6791 step 2)",
+      "still_model": "Nano Banana 2.1 (0 cr)",
+      "clip_model": "Veo 3.1 - Lite 8 s (5 cr)",
+      "prompt": "Premium 3D cartoon (angle 2 of 2 on this beat, new camera position) in HOS warm period palette. 3D cartoon period ink-and-brass explainer: a copper ring of coils lights in staggered pulses, pulling an invisible warm-gold magnetic wave smoothly in a circle so a solid copper cylinder spins swiftly with zero brushes touching it No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Explorer. No Orbit.",
+      "credits_try1": 5
+    },
+    {
+      "id": "P3:06a",
+      "v01_row": "P3:06",
+      "film_in_s": 281.932,
+      "film_out_s": 286.982,
+      "dur_s": 5.05,
+      "spoken_under_cut": "relentless torque. On the eighteenth of March, eighteen eighty-eight,",
+      "source_kind": "archive_parallax",
+      "shot_description": "3D cartoon archival portrait parallax of Galileo Ferraris lecturing beside a brass induction model in Turin (credited archive portrait over moving plate, sequential card 1)",
+      "teach_overlays": {
+        "who": [
+          "Galileo Ferraris (1847–1897) — physics professor"
+        ]
+      },
+      "generation_authorized": false,
+      "library_reuse": "NOT_YET_MATCHED (J6791 step 2)",
+      "credits_try1": 0
+    },
+    {
+      "id": "P3:06b",
+      "v01_row": "P3:06",
+      "film_in_s": 286.982,
+      "film_out_s": 292.062,
+      "dur_s": 5.08,
+      "spoken_under_cut": "Italian physics professor Galileo Ferraris presented the same rotating",
+      "source_kind": "archive_parallax",
+      "shot_description": "3D cartoon archival portrait parallax of Galileo Ferraris lecturing beside a brass induction model in Turin (credited archive portrait over moving plate, sequential card 1)",
+      "teach_overlays": {},
+      "generation_authorized": false,
+      "library_reuse": "NOT_YET_MATCHED (J6791 step 2)",
+      "credits_try1": 0
+    },
+    {
+      "id": "P3:07a",
+      "v01_row": "P3:07",
+      "film_in_s": 292.062,
+      "film_out_s": 296.562,
+      "dur_s": 4.5,
+      "spoken_under_cut": "field discovery in Turin, yet never patented his work.",
+      "source_kind": "flow_still_then_veo_3_1_lite",
+      "shot_description": "moving close-up of Ferraris's Turin lecture paper beside an unsealed ribbon (sequential card 2)",
+      "teach_overlays": {
+        "when": [
+          "Turin, 18 March 1888"
+        ]
+      },
+      "generation_authorized": false,
+      "library_reuse": "NOT_YET_MATCHED (J6791 step 2)",
+      "still_model": "Nano Banana 2.1 (0 cr)",
+      "clip_model": "Veo 3.1 - Lite 8 s (5 cr)",
+      "prompt": "Premium 3D cartoon (angle 1 of 3 on this beat, new camera position) in HOS warm period palette. moving close-up of the Italian professor's Turin lecture paper beside an unsealed ribbon (sequential card 2) No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Explorer. No Orbit.",
+      "credits_try1": 5
+    },
+    {
+      "id": "P3:07b",
+      "v01_row": "P3:07",
+      "film_in_s": 296.562,
+      "film_out_s": 300.922,
+      "dur_s": 4.36,
+      "spoken_under_cut": "Weeks later, on the first of May, eighteen eighty-eight, Tesla",
+      "source_kind": "flow_still_then_veo_3_1_lite",
+      "shot_description": "moving close-up of Ferraris's Turin lecture paper beside an unsealed ribbon (sequential card 2)",
+      "teach_overlays": {},
+      "generation_authorized": false,
+      "library_reuse": "NOT_YET_MATCHED (J6791 step 2)",
+      "still_model": "Nano Banana 2.1 (0 cr)",
+      "clip_model": "Veo 3.1 - Lite 8 s (5 cr)",
+      "prompt": "Premium 3D cartoon (angle 2 of 3 on this beat, new camera position) in HOS warm period palette. moving close-up of the Italian professor's Turin lecture paper beside an unsealed ribbon (sequential card 2) No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Explorer. No Orbit.",
+      "credits_try1": 5
+    },
+    {
+      "id": "P3:07c",
+      "v01_row": "P3:07",
+      "film_in_s": 300.922,
+      "film_out_s": 306.432,
+      "dur_s": 5.51,
+      "spoken_under_cut": "won his foundational American patents for the polyphase induction motor.",
+      "source_kind": "flow_still_then_veo_3_1_lite",
+      "shot_description": "moving close-up of Ferraris's Turin lecture paper beside an unsealed ribbon (sequential card 2)",
+      "teach_overlays": {},
+      "generation_authorized": false,
+      "library_reuse": "NOT_YET_MATCHED (J6791 step 2)",
+      "still_model": "Nano Banana 2.1 (0 cr)",
+      "clip_model": "Veo 3.1 - Lite 8 s (5 cr)",
+      "prompt": "Premium 3D cartoon (angle 3 of 3 on this beat, new camera position) in HOS warm period palette. moving close-up of the Italian professor's Turin lecture paper beside an unsealed ribbon (sequential card 2) No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Explorer. No Orbit.",
+      "credits_try1": 5
+    },
+    {
+      "id": "P3:08a",
+      "v01_row": "P3:08",
+      "film_in_s": 306.432,
+      "film_out_s": 310.652,
+      "dur_s": 4.22,
+      "spoken_under_cut": "In July eighteen eighty-eight, Westinghouse saw the proof,",
+      "source_kind": "flow_still_then_veo_3_1_lite",
+      "shot_description": "cream-on-brown teach card fading in cleanly over the moving Turin study (sequential card 3)",
+      "teach_overlays": {
+        "fact": [
+          "Never patented his motor"
+        ]
+      },
+      "generation_authorized": false,
+      "library_reuse": "NOT_YET_MATCHED (J6791 step 2)",
+      "still_model": "Nano Banana 2.1 (0 cr)",
+      "clip_model": "Veo 3.1 - Lite 8 s (5 cr)",
+      "prompt": "Premium 3D cartoon (angle 1 of 2 on this beat, new camera position) in HOS warm period palette. cream-on-brown teach card fading in cleanly over the moving Turin study (sequential card 3) No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Explorer. No Orbit.",
+      "credits_try1": 5
+    },
+    {
+      "id": "P3:08b",
+      "v01_row": "P3:08",
+      "film_in_s": 310.652,
+      "film_out_s": 315.772,
+      "dur_s": 5.12,
+      "spoken_under_cut": "licensed Tesla's patents, and took an option on Ferraris's design.",
+      "source_kind": "flow_still_then_veo_3_1_lite",
+      "shot_description": "cream-on-brown teach card fading in cleanly over the moving Turin study (sequential card 3)",
+      "teach_overlays": {},
+      "generation_authorized": false,
+      "library_reuse": "NOT_YET_MATCHED (J6791 step 2)",
+      "still_model": "Nano Banana 2.1 (0 cr)",
+      "clip_model": "Veo 3.1 - Lite 8 s (5 cr)",
+      "prompt": "Premium 3D cartoon (angle 2 of 2 on this beat, new camera position) in HOS warm period palette. cream-on-brown teach card fading in cleanly over the moving Turin study (sequential card 3) No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Explorer. No Orbit.",
+      "credits_try1": 5
+    },
+    {
+      "id": "P3:09a",
+      "v01_row": "P3:09",
+      "film_in_s": 315.772,
+      "film_out_s": 320.112,
+      "dur_s": 4.34,
+      "spoken_under_cut": "Now alternating current had both transformers and a rugged",
+      "source_kind": "archive_parallax",
+      "shot_description": "3D cartoon archival portrait cuts of Tesla and Westinghouse signing patent papers over a brass motor model (HOTU rivalry/partnership framing)",
+      "teach_overlays": {
+        "when": [
+          "1 May 1888"
+        ]
+      },
+      "generation_authorized": false,
+      "library_reuse": "NOT_YET_MATCHED (J6791 step 2)",
+      "credits_try1": 0
+    },
+    {
+      "id": "P3:09b",
+      "v01_row": "P3:09",
+      "film_in_s": 320.112,
+      "film_out_s": 325.432,
+      "dur_s": 5.32,
+      "spoken_under_cut": "factory motor. Surely Edison would switch sides. Case closed?",
+      "source_kind": "archive_parallax",
+      "shot_description": "3D cartoon archival portrait cuts of Tesla and Westinghouse signing patent papers over a brass motor model (HOTU rivalry/partnership framing)",
+      "teach_overlays": {},
+      "generation_authorized": false,
+      "library_reuse": "NOT_YET_MATCHED (J6791 step 2)",
+      "credits_try1": 0
+    }
+  ],
+  "part_window_s": [
+    226.552,
+    325.432
+  ]
+}

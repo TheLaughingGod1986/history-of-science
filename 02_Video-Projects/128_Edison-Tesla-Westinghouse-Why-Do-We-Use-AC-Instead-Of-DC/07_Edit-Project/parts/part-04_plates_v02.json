@@ -1,0 +1,375 @@
+{
+  "part": "04",
+  "title": "Part 04 — T",
+  "film": "128_Edison-Tesla-Westinghouse-Why-Do-We-Use-AC-Instead-Of-DC",
+  "working_title": "Why Do We Use AC Instead of DC? (Edison vs Tesla)",
+  "version": "v02_j6791_vo_natural_v02",
+  "task": "J6791",
+  "mint": false,
+  "generation_authorized": false,
+  "script_file": "01_Script/edison_tesla_ac_dc_script_master_v03.md",
+  "script_sha256": "c389c3cfbf758f5f261103bc6aa174cdb85dcc6f48c7e546f50ae63c98d3bb8b",
+  "vo_file": "02_Voiceover/hos128_long_natural_v02.wav",
+  "vo_duration_s": 634.734,
+  "post_5_dec_flow_policy": "Veo 3.1 - Lite (5 cr / 0 cr Lower Priority on Ultra 20x) default; Flow Omni 1.2 Flash (720p, 24 cr for 8s, audio stripped, --allow-omni) for fragile light & Explorer (J3691).",
+  "plates": [
+    {
+      "id": "P4:01a",
+      "v01_row": "P4:01",
+      "film_in_s": 326.132,
+      "film_out_s": 331.942,
+      "dur_s": 5.81,
+      "spoken_under_cut": "Wrong. Even after one of his own engineers wrote a confidential eighteen eighty-six report",
+      "source_kind": "chapter_or_end_card",
+      "shot_description": "The War of the Currents · ~4:40 nominal · case file desk · ~1.5 s",
+      "teach_overlays": {},
+      "generation_authorized": false,
+      "library_reuse": "NOT_YET_MATCHED (J6791 step 2)",
+      "credits_try1": 0
+    },
+    {
+      "id": "P4:01b",
+      "v01_row": "P4:01",
+      "film_in_s": 331.942,
+      "film_out_s": 336.652,
+      "dur_s": 4.71,
+      "spoken_under_cut": "advising on alternating current, Thomas Edison held fast to",
+      "source_kind": "chapter_or_end_card",
+      "shot_description": "The War of the Currents · ~4:40 nominal · case file desk · ~1.5 s",
+      "teach_overlays": {},
+      "generation_authorized": false,
+      "library_reuse": "NOT_YET_MATCHED (J6791 step 2)",
+      "credits_try1": 0
+    },
+    {
+      "id": "P4:02a",
+      "v01_row": "P4:02",
+      "film_in_s": 336.652,
+      "film_out_s": 341.072,
+      "dur_s": 4.42,
+      "spoken_under_cut": "direct current, unwilling to give up the patents and royalties",
+      "source_kind": "archive_parallax",
+      "shot_description": "3D cartoon 1886 New York office desk: an open confidential engineering report advising on system limits and AC sits pushed aside under Thomas Edison's hand, cutting to dramatic back-and-forth archival portrait frames of Edison and Westinghouse (aligned to 1886; sequential card 1)",
+      "teach_overlays": {
+        "when": [
+          "New York, 1886"
+        ]
+      },
+      "generation_authorized": false,
+      "library_reuse": "NOT_YET_MATCHED (J6791 step 2)",
+      "credits_try1": 0
+    },
+    {
+      "id": "P4:02b",
+      "v01_row": "P4:02",
+      "film_in_s": 341.072,
+      "film_out_s": 345.462,
+      "dur_s": 4.39,
+      "spoken_under_cut": "built around his system. Overhead high-voltage lines",
+      "source_kind": "archive_parallax",
+      "shot_description": "3D cartoon 1886 New York office desk: an open confidential engineering report advising on system limits and AC sits pushed aside under Thomas Edison's hand, cutting to dramatic back-and-forth archival portrait frames of Edison and Westinghouse (aligned to 1886; sequential card 1)",
+      "teach_overlays": {},
+      "generation_authorized": false,
+      "library_reuse": "NOT_YET_MATCHED (J6791 step 2)",
+      "credits_try1": 0
+    },
+    {
+      "id": "P4:03a",
+      "v01_row": "P4:03",
+      "film_in_s": 345.462,
+      "film_out_s": 350.172,
+      "dur_s": 4.71,
+      "spoken_under_cut": "truly were poorly insulated back then, and the great blizzard of March",
+      "source_kind": "flow_still_then_veo_3_1_lite",
+      "shot_description": "warm brass desk lamp casts long shadows over a stout clean-shaven 1880s American inventor in a dark waistcoat and loosened tie DC patent ledgers (moving plate, sequential label 2)",
+      "teach_overlays": {
+        "label": [
+          "CASE CLOSED? WRONG"
+        ]
+      },
+      "generation_authorized": false,
+      "library_reuse": "NOT_YET_MATCHED (J6791 step 2)",
+      "still_model": "Nano Banana 2.1 (0 cr)",
+      "clip_model": "Veo 3.1 - Lite 8 s (5 cr)",
+      "prompt": "Premium 3D cartoon (angle 1 of 3 on this beat, new camera position) in HOS warm period palette. warm brass desk lamp casts long shadows over the inventor's DC patent ledgers (moving plate, sequential label 2) Stable warm light, zero flicker, zero lava drip or molten bead. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Explorer. No Orbit.",
+      "credits_try1": 5
+    },
+    {
+      "id": "P4:03b",
+      "v01_row": "P4:03",
+      "film_in_s": 350.172,
+      "film_out_s": 354.922,
+      "dur_s": 4.75,
+      "spoken_under_cut": "eighteen eighty-eight tore tangled wires down across New York.",
+      "source_kind": "flow_still_then_veo_3_1_lite",
+      "shot_description": "warm brass desk lamp casts long shadows over a stout clean-shaven 1880s American inventor in a dark waistcoat and loosened tie DC patent ledgers (moving plate, sequential label 2)",
+      "teach_overlays": {},
+      "generation_authorized": false,
+      "library_reuse": "NOT_YET_MATCHED (J6791 step 2)",
+      "still_model": "Nano Banana 2.1 (0 cr)",
+      "clip_model": "Veo 3.1 - Lite 8 s (5 cr)",
+      "prompt": "Premium 3D cartoon (angle 2 of 3 on this beat, new camera position) in HOS warm period palette. warm brass desk lamp casts long shadows over the inventor's DC patent ledgers (moving plate, sequential label 2) Stable warm light, zero flicker, zero lava drip or molten bead. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Explorer. No Orbit.",
+      "credits_try1": 5
+    },
+    {
+      "id": "P4:03c",
+      "v01_row": "P4:03",
+      "film_in_s": 354.922,
+      "film_out_s": 360.192,
+      "dur_s": 5.27,
+      "spoken_under_cut": "Edison's camp leaned hard into that fear. Electrical engineer",
+      "source_kind": "flow_still_then_veo_3_1_lite",
+      "shot_description": "warm brass desk lamp casts long shadows over a stout clean-shaven 1880s American inventor in a dark waistcoat and loosened tie DC patent ledgers (moving plate, sequential label 2)",
+      "teach_overlays": {},
+      "generation_authorized": false,
+      "library_reuse": "NOT_YET_MATCHED (J6791 step 2)",
+      "still_model": "Nano Banana 2.1 (0 cr)",
+      "clip_model": "Veo 3.1 - Lite 8 s (5 cr)",
+      "prompt": "Premium 3D cartoon (angle 3 of 3 on this beat, new camera position) in HOS warm period palette. warm brass desk lamp casts long shadows over the inventor's DC patent ledgers (moving plate, sequential label 2) Stable warm light, zero flicker, zero lava drip or molten bead. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Explorer. No Orbit.",
+      "credits_try1": 5
+    },
+    {
+      "id": "P4:04a",
+      "v01_row": "P4:04",
+      "film_in_s": 360.192,
+      "film_out_s": 364.482,
+      "dur_s": 4.29,
+      "spoken_under_cut": "Harold Brown staged grim public demonstrations,",
+      "source_kind": "flow_still_then_veo_3_1_lite",
+      "shot_description": "3D cartoon snowy March 1888 Manhattan street with snapped overhead wires swaying in wind, cutting to a New York lecture hall and printing press",
+      "teach_overlays": {
+        "when": [
+          "New York, March 1888"
+        ]
+      },
+      "generation_authorized": false,
+      "library_reuse": "NOT_YET_MATCHED (J6791 step 2)",
+      "still_model": "Nano Banana 2.1 (0 cr)",
+      "clip_model": "Veo 3.1 - Lite 8 s (5 cr)",
+      "prompt": "Premium 3D cartoon (angle 1 of 2 on this beat, new camera position) in HOS warm period palette. 3D cartoon snowy March 1888 Manhattan street with snapped overhead wires swaying in wind, cutting to a New York lecture hall and printing press No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Explorer. No Orbit.",
+      "credits_try1": 5
+    },
+    {
+      "id": "P4:04b",
+      "v01_row": "P4:04",
+      "film_in_s": 364.482,
+      "film_out_s": 368.652,
+      "dur_s": 4.17,
+      "spoken_under_cut": "arguing alternating current was deadlier than direct current,",
+      "source_kind": "flow_still_then_veo_3_1_lite",
+      "shot_description": "3D cartoon snowy March 1888 Manhattan street with snapped overhead wires swaying in wind, cutting to a New York lecture hall and printing press",
+      "teach_overlays": {},
+      "generation_authorized": false,
+      "library_reuse": "NOT_YET_MATCHED (J6791 step 2)",
+      "still_model": "Nano Banana 2.1 (0 cr)",
+      "clip_model": "Veo 3.1 - Lite 8 s (5 cr)",
+      "prompt": "Premium 3D cartoon (angle 2 of 2 on this beat, new camera position) in HOS warm period palette. 3D cartoon snowy March 1888 Manhattan street with snapped overhead wires swaying in wind, cutting to a New York lecture hall and printing press No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Explorer. No Orbit.",
+      "credits_try1": 5
+    },
+    {
+      "id": "P4:05a",
+      "v01_row": "P4:05",
+      "film_in_s": 368.652,
+      "film_out_s": 373.022,
+      "dur_s": 4.37,
+      "spoken_under_cut": "receiving workspace and technical backing from Edison's West",
+      "source_kind": "archive_parallax",
+      "shot_description": "3D cartoon archival portrait parallax of Harold P. Brown beside stacked warning pamphlets in West Orange (credited archive portrait over moving press plate, sequential card 1)",
+      "teach_overlays": {
+        "who": [
+          "Harold P. Brown (1857–1944) — electrical engineer"
+        ]
+      },
+      "generation_authorized": false,
+      "library_reuse": "NOT_YET_MATCHED (J6791 step 2)",
+      "credits_try1": 0
+    },
+    {
+      "id": "P4:05b",
+      "v01_row": "P4:05",
+      "film_in_s": 373.022,
+      "film_out_s": 378.53,
+      "dur_s": 5.508,
+      "spoken_under_cut": "Orange laboratory. When New York State adopted electrical execution,",
+      "source_kind": "archive_parallax",
+      "shot_description": "3D cartoon archival portrait parallax of Harold P. Brown beside stacked warning pamphlets in West Orange (credited archive portrait over moving press plate, sequential card 1)",
+      "teach_overlays": {},
+      "generation_authorized": false,
+      "library_reuse": "NOT_YET_MATCHED (J6791 step 2)",
+      "credits_try1": 0
+    },
+    {
+      "id": "P4:06a",
+      "v01_row": "P4:06",
+      "film_in_s": 378.53,
+      "film_out_s": 384.41,
+      "dur_s": 5.88,
+      "spoken_under_cut": "Brown colluded to obtain secondhand Westinghouse alternating current generators",
+      "source_kind": "flow_still_then_veo_3_1_lite",
+      "shot_description": "moving plate of the West Orange laboratory exterior at dusk (sequential card 2)",
+      "teach_overlays": {
+        "when": [
+          "West Orange, 1888"
+        ]
+      },
+      "generation_authorized": false,
+      "library_reuse": "NOT_YET_MATCHED (J6791 step 2)",
+      "still_model": "Nano Banana 2.1 (0 cr)",
+      "clip_model": "Veo 3.1 - Lite 8 s (5 cr)",
+      "prompt": "Premium 3D cartoon (angle 1 of 2 on this beat, new camera position) in HOS warm period palette. moving plate of the West Orange laboratory exterior at dusk (sequential card 2) No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Explorer. No Orbit.",
+      "credits_try1": 5
+    },
+    {
+      "id": "P4:06b",
+      "v01_row": "P4:06",
+      "film_in_s": 384.41,
+      "film_out_s": 389.91,
+      "dur_s": 5.5,
+      "spoken_under_cut": "for its first electric chair. On the sixth of August, eighteen ninety,",
+      "source_kind": "flow_still_then_veo_3_1_lite",
+      "shot_description": "moving plate of the West Orange laboratory exterior at dusk (sequential card 2)",
+      "teach_overlays": {},
+      "generation_authorized": false,
+      "library_reuse": "NOT_YET_MATCHED (J6791 step 2)",
+      "still_model": "Nano Banana 2.1 (0 cr)",
+      "clip_model": "Veo 3.1 - Lite 8 s (5 cr)",
+      "prompt": "Premium 3D cartoon (angle 2 of 2 on this beat, new camera position) in HOS warm period palette. moving plate of the West Orange laboratory exterior at dusk (sequential card 2) No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Explorer. No Orbit.",
+      "credits_try1": 5
+    },
+    {
+      "id": "P4:07a",
+      "v01_row": "P4:07",
+      "film_in_s": 389.91,
+      "film_out_s": 395.41,
+      "dur_s": 5.5,
+      "spoken_under_cut": "the execution of William Kemmler at Auburn Prison was badly botched,",
+      "source_kind": "flow_still_then_veo_3_1_lite",
+      "shot_description": "3D cartoon sombre Victorian courthouse steps and rain-wet newspaper front pages (dignified, zero graphic imagery; sequential card 1)",
+      "teach_overlays": {
+        "who": [
+          "William Kemmler (1860–1890) — first electrocution prisoner"
+        ]
+      },
+      "generation_authorized": false,
+      "library_reuse": "NOT_YET_MATCHED (J6791 step 2)",
+      "still_model": "Nano Banana 2.1 (0 cr)",
+      "clip_model": "Veo 3.1 - Lite 8 s (5 cr)",
+      "prompt": "Premium 3D cartoon (angle 1 of 3 on this beat, new camera position) in HOS warm period palette. 3D cartoon sombre Victorian courthouse steps and rain-wet newspaper front pages (dignified, zero graphic imagery; sequential card 1) No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Explorer. No Orbit.",
+      "credits_try1": 5
+    },
+    {
+      "id": "P4:07b",
+      "v01_row": "P4:07",
+      "film_in_s": 395.41,
+      "film_out_s": 400.3,
+      "dur_s": 4.89,
+      "spoken_under_cut": "needing a second jolt and triggering widespread public shock.",
+      "source_kind": "flow_still_then_veo_3_1_lite",
+      "shot_description": "3D cartoon sombre Victorian courthouse steps and rain-wet newspaper front pages (dignified, zero graphic imagery; sequential card 1)",
+      "teach_overlays": {},
+      "generation_authorized": false,
+      "library_reuse": "NOT_YET_MATCHED (J6791 step 2)",
+      "still_model": "Nano Banana 2.1 (0 cr)",
+      "clip_model": "Veo 3.1 - Lite 8 s (5 cr)",
+      "prompt": "Premium 3D cartoon (angle 2 of 3 on this beat, new camera position) in HOS warm period palette. 3D cartoon sombre Victorian courthouse steps and rain-wet newspaper front pages (dignified, zero graphic imagery; sequential card 1) No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Explorer. No Orbit.",
+      "credits_try1": 5
+    },
+    {
+      "id": "P4:07c",
+      "v01_row": "P4:07",
+      "film_in_s": 400.3,
+      "film_out_s": 405.54,
+      "dur_s": 5.24,
+      "spoken_under_cut": "Meanwhile, financiers read the ledger. On the fifteenth of April,",
+      "source_kind": "flow_still_then_veo_3_1_lite",
+      "shot_description": "3D cartoon sombre Victorian courthouse steps and rain-wet newspaper front pages (dignified, zero graphic imagery; sequential card 1)",
+      "teach_overlays": {},
+      "generation_authorized": false,
+      "library_reuse": "NOT_YET_MATCHED (J6791 step 2)",
+      "still_model": "Nano Banana 2.1 (0 cr)",
+      "clip_model": "Veo 3.1 - Lite 8 s (5 cr)",
+      "prompt": "Premium 3D cartoon (angle 3 of 3 on this beat, new camera position) in HOS warm period palette. 3D cartoon sombre Victorian courthouse steps and rain-wet newspaper front pages (dignified, zero graphic imagery; sequential card 1) No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Explorer. No Orbit.",
+      "credits_try1": 5
+    },
+    {
+      "id": "P4:08a",
+      "v01_row": "P4:08",
+      "film_in_s": 405.54,
+      "film_out_s": 411.41,
+      "dur_s": 5.87,
+      "spoken_under_cut": "eighteen ninety-two, they merged Edison’s company with rival Thompson-Houston",
+      "source_kind": "flow_still_then_veo_3_1_lite",
+      "shot_description": "moving close-up of ink ripples on an 1890 broadsheet (sequential card 2)",
+      "teach_overlays": {
+        "when": [
+          "Auburn, 6 August 1890"
+        ]
+      },
+      "generation_authorized": false,
+      "library_reuse": "NOT_YET_MATCHED (J6791 step 2)",
+      "still_model": "Nano Banana 2.1 (0 cr)",
+      "clip_model": "Veo 3.1 - Lite 8 s (5 cr)",
+      "prompt": "Premium 3D cartoon (angle 1 of 2 on this beat, new camera position) in HOS warm period palette. moving close-up of ink ripples on an 1890 broadsheet (sequential card 2) No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Explorer. No Orbit.",
+      "credits_try1": 5
+    },
+    {
+      "id": "P4:08b",
+      "v01_row": "P4:08",
+      "film_in_s": 411.41,
+      "film_out_s": 416.2,
+      "dur_s": 4.79,
+      "spoken_under_cut": "to form General Electric, dropping Edison’s name from the door.",
+      "source_kind": "flow_still_then_veo_3_1_lite",
+      "shot_description": "moving close-up of ink ripples on an 1890 broadsheet (sequential card 2)",
+      "teach_overlays": {},
+      "generation_authorized": false,
+      "library_reuse": "NOT_YET_MATCHED (J6791 step 2)",
+      "still_model": "Nano Banana 2.1 (0 cr)",
+      "clip_model": "Veo 3.1 - Lite 8 s (5 cr)",
+      "prompt": "Premium 3D cartoon (angle 2 of 2 on this beat, new camera position) in HOS warm period palette. moving close-up of ink ripples on an 1890 broadsheet (sequential card 2) No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Explorer. No Orbit.",
+      "credits_try1": 5
+    },
+    {
+      "id": "P4:09a",
+      "v01_row": "P4:09",
+      "film_in_s": 416.2,
+      "film_out_s": 422.21,
+      "dur_s": 6.01,
+      "spoken_under_cut": "Now Westinghouse and General Electric faced off for America’s grandest stage.",
+      "source_kind": "flow_still_then_veo_3_1_lite",
+      "shot_description": "3D cartoon Wall Street boardroom where a brass nameplate \"EDISON ELECTRIC\" is lifted down and replaced with \"GENERAL ELECTRIC\"",
+      "teach_overlays": {
+        "when": [
+          "15 April 1892"
+        ]
+      },
+      "generation_authorized": false,
+      "library_reuse": "NOT_YET_MATCHED (J6791 step 2)",
+      "still_model": "Nano Banana 2.1 (0 cr)",
+      "clip_model": "Veo 3.1 - Lite 8 s (5 cr)",
+      "prompt": "Premium 3D cartoon (angle 1 of 2 on this beat, new camera position) in HOS warm period palette. 3D cartoon Wall Street boardroom where a brass nameplate \"EDISON ELECTRIC\" is lifted down and replaced with \"GENERAL ELECTRIC\" No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Explorer. No Orbit.",
+      "credits_try1": 5
+    },
+    {
+      "id": "P4:09b",
+      "v01_row": "P4:09",
+      "film_in_s": 422.21,
+      "film_out_s": 424.452,
+      "dur_s": 2.242,
+      "spoken_under_cut": "Who would light the World’s Fair?",
+      "source_kind": "flow_still_then_veo_3_1_lite",
+      "shot_description": "3D cartoon Wall Street boardroom where a brass nameplate \"EDISON ELECTRIC\" is lifted down and replaced with \"GENERAL ELECTRIC\"",
+      "teach_overlays": {},
+      "generation_authorized": false,
+      "library_reuse": "NOT_YET_MATCHED (J6791 step 2)",
+      "still_model": "Nano Banana 2.1 (0 cr)",
+      "clip_model": "Veo 3.1 - Lite 8 s (5 cr)",
+      "prompt": "Premium 3D cartoon (angle 2 of 2 on this beat, new camera position) in HOS warm period palette. 3D cartoon Wall Street boardroom where a brass nameplate \"EDISON ELECTRIC\" is lifted down and replaced with \"GENERAL ELECTRIC\" No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Explorer. No Orbit.",
+      "credits_try1": 5
+    }
+  ],
+  "part_window_s": [
+    326.132,
+    424.452
+  ]
+}
