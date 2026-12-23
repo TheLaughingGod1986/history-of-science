@@ -11,8 +11,8 @@ from pathlib import Path
 from PIL import Image
 from playwright.sync_api import sync_playwright
 
-HOS = Path("/Users/benjaminoats/YouTube/History Of Science")
-OWB = Path("/Users/benjaminoats/YouTube/orbit-with-ben")
+HOS = Path.home() / ("YouTube/History Of Science")
+OWB = Path.home() / ("YouTube/orbit-with-ben")
 JOB = "J6046"; ATTEMPT = "v06_rear_gallery"
 KIT = Path.home() / "_desk/J6046v06"
 PROMPTS = {  # take -> (file, sha). Take 2 = v03 with only the Warren sentence changed for the J6796 FIX faults

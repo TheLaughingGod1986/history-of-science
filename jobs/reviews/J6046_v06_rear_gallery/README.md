@@ -22,3 +22,4 @@ J6796 (codex, OWB PR #2238) returned FIX on take 1 and named two faults: part of
 - `scripts/take.py` now selects the prompt per take. Take 1 keeps v03.
 
 Maker's notes, not a verdict: the white collar now reads clearly above the coat. Warren's head is turned away, but a small ear/sideburn/cheek edge still shows on the right side of his head, and he takes up more of the left third than "a small cropped part" suggests. The gallery is packed, the faces are restrained and astonished, and the patient and operating floor are out of frame. **Both takes are now used. A non-maker who can see still pictures decides KEEP or FIX. No third take without a new Chief decision.**
+- Repo copies of `t2.receipt.json` and `scripts/take.py` have the home directory written as `~` / `Path.home()`. The byte-exact originals and their hashes are on the NAS.
