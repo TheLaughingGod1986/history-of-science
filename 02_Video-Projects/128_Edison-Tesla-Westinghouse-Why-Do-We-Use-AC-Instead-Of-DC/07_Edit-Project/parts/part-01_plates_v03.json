@@ -229,11 +229,16 @@
       "archive": {
         "shows": "1882 engraving of the Pearl Street central station building, Lower Manhattan",
         "search": "Pearl Street station 1882 engraving",
-        "file": null,
-        "url": null,
-        "license": null,
-        "date": null,
-        "verified_utc": null
+        "file": "File:Edision PowerPlant, Pearl Street NYC.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Edision_PowerPlant,_Pearl_Street_NYC.jpg",
+        "license": "Public domain",
+        "date": "circa 1885",
+        "verified_utc": "2026-12-23T03:00Z",
+        "size_px": [
+          2560,
+          1440
+        ],
+        "note": "file description: \"Edisons first central power plant for direct current (DC) in the Pearl Street, New York City\", about 1885"
       },
       "vo_in_s": 28.912,
       "vo_out_s": 33.462,
@@ -280,23 +285,15 @@
       "film_out_s": 44.152,
       "dur_s": 5.6,
       "spoken_under_cut": "bringing his central station direct current system to New York.",
-      "source_kind": "archive_parallax",
+      "source_kind": "flow_still_then_veo_3_1_lite",
       "explorer": false,
-      "shot_description": "1882 Scientific American engraving of the Pearl Street dynamo room",
+      "shot_description": "Six giant iron dynamos driven by coal-fired steam engines spin in a row with clean warm sparks; through tall windows, office and shop windows across the street bloom with golden light; slow dolly along the dynamos.",
       "teach_overlays": {},
       "generation_authorized": false,
-      "credits_try1": 0,
-      "backdrop": "the engraving itself, split into two depth layers in the edit with a slow push (no other plate)",
-      "archive_ref": "PEARL_DYNAMO_ROOM",
-      "archive": {
-        "shows": "1882 Scientific American engraving of the Pearl Street dynamo room",
-        "search": "Pearl Street dynamo room Scientific American 1882",
-        "file": null,
-        "url": null,
-        "license": null,
-        "date": null,
-        "verified_utc": null
-      },
+      "still_model": "Nano Banana 2.1 (0 cr)",
+      "clip_model": "Veo 3.1 - Lite 8 s (5 cr)",
+      "prompt": "Premium 3D cartoon in the HOS warm period palette. Six giant iron dynamos driven by coal-fired steam engines spin in a row with clean warm sparks; through tall windows, office and shop windows across the street bloom with golden light; slow dolly along the dynamos. One continuous shot. Stable warm light, zero flicker, zero lava drip or molten bead. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Explorer. No Orbit.",
+      "credits_try1": 5,
       "vo_in_s": 38.552,
       "vo_out_s": 44.152,
       "edit_in_s": 38.552,
@@ -321,11 +318,16 @@
       "archive": {
         "shows": "Thomas Edison portrait photograph, about 1878-1882 (age about 31-35)",
         "search": "Thomas Edison 1878 Brady",
-        "file": null,
-        "url": null,
-        "license": null,
-        "date": null,
-        "verified_utc": null
+        "file": "File:Edison and phonograph edit1.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Edison_and_phonograph_edit1.jpg",
+        "license": "Public domain",
+        "date": "circa 1877",
+        "verified_utc": "2026-12-23T03:00Z",
+        "size_px": [
+          2640,
+          3327
+        ],
+        "note": "closest dated PD portrait: about 1877, age 30 (the line is about him at 34)"
       },
       "vo_in_s": 44.152,
       "vo_out_s": 47.702,
@@ -351,11 +353,16 @@
       "archive": {
         "shows": "Engraving of London's Holborn Viaduct, about 1869-1882",
         "search": "Holborn Viaduct engraving",
-        "file": null,
-        "url": null,
-        "license": null,
-        "date": null,
-        "verified_utc": null
+        "file": "File:LONDON ILLUSTR(1872) p1.033 THE NEW HOLBORN VIADUCT.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:LONDON_ILLUSTR(1872)_p1.033_THE_NEW_HOLBORN_VIADUCT.jpg",
+        "license": "Public domain",
+        "date": "1872",
+        "verified_utc": "2026-12-23T03:00Z",
+        "size_px": [
+          1779,
+          1382
+        ],
+        "note": ""
       },
       "vo_in_s": 47.702,
       "vo_out_s": 51.292,

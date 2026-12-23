@@ -118,11 +118,16 @@
       "archive": {
         "shows": "Thomas Edison portrait photograph taken in Paris, about 1889",
         "search": "Portrait of Thomas Edison taken in Paris",
-        "file": null,
-        "url": null,
-        "license": null,
-        "date": null,
-        "verified_utc": null
+        "file": "File:Portrait of Thomas Edison taken in Paris. (2e22ff675f494472862464315ff4a265).jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Portrait_of_Thomas_Edison_taken_in_Paris._(2e22ff675f494472862464315ff4a265).jpg",
+        "license": "Public domain",
+        "date": "circa 1889",
+        "verified_utc": "2026-12-23T03:00Z",
+        "size_px": [
+          1268,
+          1924
+        ],
+        "note": ""
       },
       "vo_in_s": 334.692,
       "vo_out_s": 338.012,
@@ -294,11 +299,16 @@
       "archive": {
         "shows": "Harold P. Brown portrait (photograph or published engraving)",
         "search": "Harold P. Brown",
-        "file": null,
-        "url": null,
-        "license": null,
-        "date": null,
-        "verified_utc": null
+        "file": "File:Harold P. Brown.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Harold_P._Brown.jpg",
+        "license": "Public domain",
+        "date": "1895",
+        "verified_utc": "2026-12-23T03:00Z",
+        "size_px": [
+          435,
+          616
+        ],
+        "note": "only 435 x 616 px: frame small inside the picture, never full-frame"
       },
       "vo_in_s": 359.032,
       "vo_out_s": 364.482,
@@ -408,11 +418,16 @@
       "archive": {
         "shows": "Photograph of the New York State Capitol, Albany, 1880s-1890s",
         "search": "New York State Capitol 1890",
-        "file": null,
-        "url": null,
-        "license": null,
-        "date": null,
-        "verified_utc": null
+        "file": "File:Albany - The State Capitol, 1900.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Albany_-_The_State_Capitol,_1900.jpg",
+        "license": "No restrictions",
+        "date": "1900",
+        "verified_utc": "2026-12-23T03:00Z",
+        "size_px": [
+          1728,
+          1248
+        ],
+        "note": "1900 photograph (the line is 1888-89)"
       },
       "vo_in_s": 375.22,
       "vo_out_s": 378.53,
@@ -471,9 +486,9 @@
       "film_out_s": 389.91,
       "dur_s": 2.57,
       "spoken_under_cut": "On the sixth of August, eighteen ninety,",
-      "source_kind": "archive_parallax",
+      "source_kind": "flow_still_then_veo_3_1_lite",
       "explorer": false,
-      "shot_description": "Photograph or engraving of Auburn Prison exterior, 19th century",
+      "shot_description": "A high grey stone prison wall under a pale overcast summer dawn, rain-wet, no people; slow tilt up.",
       "teach_overlays": {
         "when": [
           "Auburn, 6 August 1890"
@@ -486,18 +501,10 @@
           "out_s": 389.91
         }
       },
-      "credits_try1": 0,
-      "backdrop": "the photograph itself, split into two depth layers in the edit with a slow push (no other plate)",
-      "archive_ref": "AUBURN_PRISON",
-      "archive": {
-        "shows": "Photograph or engraving of Auburn Prison exterior, 19th century",
-        "search": "Auburn Prison 19th century",
-        "file": null,
-        "url": null,
-        "license": null,
-        "date": null,
-        "verified_utc": null
-      },
+      "still_model": "Nano Banana 2.1 (0 cr)",
+      "clip_model": "Veo 3.1 - Lite 8 s (5 cr)",
+      "prompt": "Premium 3D cartoon in the HOS warm period palette. A high grey stone prison wall under a pale overcast summer dawn, rain-wet, no people; slow tilt up. One continuous shot. Stable warm light, zero flicker, zero lava drip or molten bead. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Explorer. No Orbit.",
+      "credits_try1": 5,
       "vo_in_s": 387.34,
       "vo_out_s": 389.91,
       "edit_in_s": 389.74,
@@ -543,23 +550,15 @@
       "film_out_s": 400.76,
       "dur_s": 5.35,
       "spoken_under_cut": "needing a second jolt and triggering widespread public shock.",
-      "source_kind": "archive_parallax",
+      "source_kind": "flow_still_then_veo_3_1_lite",
       "explorer": false,
-      "shot_description": "An August 1890 newspaper front page reporting the Kemmler execution (Chronicling America)",
+      "shot_description": "On a rainy 1890 street corner, passers-by in coats and hats stop in shock over freshly printed broadsheets, the pages showing only blurred grey columns; slow push.",
       "teach_overlays": {},
       "generation_authorized": false,
-      "credits_try1": 0,
-      "backdrop": "the newspaper page itself, split into two depth layers in the edit with a slow push (no other plate)",
-      "archive_ref": "KEMMLER_PAPER",
-      "archive": {
-        "shows": "An August 1890 newspaper front page reporting the Kemmler execution (Chronicling America)",
-        "search": "Kemmler execution 1890 newspaper",
-        "file": null,
-        "url": null,
-        "license": null,
-        "date": null,
-        "verified_utc": null
-      },
+      "still_model": "Nano Banana 2.1 (0 cr)",
+      "clip_model": "Veo 3.1 - Lite 8 s (5 cr)",
+      "prompt": "Premium 3D cartoon in the HOS warm period palette. On a rainy 1890 street corner, passers-by in coats and hats stop in shock over freshly printed broadsheets, the pages showing only blurred grey columns; slow push. One continuous shot. Stable warm light, zero flicker, zero lava drip or molten bead. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Explorer. No Orbit.",
+      "credits_try1": 5,
       "vo_in_s": 395.41,
       "vo_out_s": 400.76,
       "edit_in_s": 397.81,
