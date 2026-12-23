@@ -1,0 +1,1787 @@
+[
+ {
+  "id": "P1:01",
+  "model": "flow_omni_1_2_flash",
+  "hold_s": 5.92,
+  "explorer": false,
+  "flags": [
+   "HANDLED:push",
+   "RESISTOR"
+  ],
+  "spoken": "How did five laboratory mistakes survive the rubbish bin and remake the modern world?",
+  "continuity_set": "1956 Buffalo electronics workbench, warm tungsten desk lamp out of upper frame",
+  "camera_move": "Slow push-in from close workbench medium to glowing oscilloscope screen",
+  "prompt_v04": "Premium 3D cartoon in HOS warm period palette. An engineer's fingers push one oversized colour-banded resistor into a brass-and-bakelite transistor circuit beside a period oscilloscope; a crisp golden heartbeat pulse spikes cleanly across the curved glass screen Continuity: 1956 Buffalo electronics workbench, warm tungsten desk lamp out of upper frame. Camera: Slow push-in from close workbench medium to glowing oscilloscope screen. Warm cinematic lighting, stable illumination, zero flicker. No readable words, letters, dates, or numbers anywhere in frame. Silent picture. Continuous gentle motion through the final frame. No Explorer. No Orbit."
+ },
+ {
+  "id": "P1:02.1",
+  "model": "flow_omni_1_2_flash",
+  "hold_s": 4.56,
+  "explorer": false,
+  "flags": [
+   "HANDLED:open",
+   "RESISTOR",
+   "YEAR/PLACE_NOT_SELF_CONTAINED"
+  ],
+  "spoken": "Not by blind luck. Each time an experiment went wrong,",
+  "continuity_set": "Same 1956 Buffalo workbench as P1:01",
+  "camera_move": "Smooth lateral glide from the glowing wrong resistor to an open blank-ruled laboratory notebook",
+  "prompt_v04": "Premium 3D cartoon in HOS warm period palette. The golden heartbeat trace pulses steadily on the period oscilloscope behind the wired breadboard while the engineer's pen pauses above an open cream notebook beside the oversized resistor Continuity: Same 1956 Buffalo workbench. Camera: Smooth lateral glide from the glowing wrong resistor to an open blank-ruled laboratory notebook. Warm cinematic lighting, stable illumination, zero flicker. No readable words, letters, dates, or numbers anywhere in frame. Silent picture. Continuous gentle motion through the final frame. No Explorer. No Orbit."
+ },
+ {
+  "id": "P1:02.2",
+  "model": "flow_omni_1_2_flash",
+  "hold_s": 4.63,
+  "explorer": false,
+  "flags": [
+   "DIAL",
+   "YEAR/PLACE_NOT_SELF_CONTAINED"
+  ],
+  "spoken": "a prepared mind paused to ask why the mistake actually worked.",
+  "continuity_set": "Same 1956 Buffalo workbench as P1:02.1",
+  "camera_move": "Over-the-shoulder close push toward the engineer leaning in to study the pulsing circuit",
+  "prompt_v04": "Premium 3D cartoon in HOS warm period palette. The engineer leans forward in quiet concentration, hand resting near the brass dial as the warm golden pulse repeats cleanly across the curved oscilloscope glass Continuity: Same 1956 Buffalo workbench. Camera: Over-the-shoulder close push toward the engineer leaning in to study the pulsing circuit. Warm cinematic lighting, stable illumination, zero flicker. No readable words, letters, dates, or numbers anywhere in frame. Silent picture. Continuous gentle motion through the final frame. No Explorer. No Orbit."
+ },
+ {
+  "id": "P1:03.1",
+  "model": "flow_omni_1_2_flash",
+  "hold_s": 4.71,
+  "explorer": false,
+  "flags": [
+   "RESISTOR",
+   "YEAR/PLACE_NOT_SELF_CONTAINED"
+  ],
+  "spoken": "From a beating heart to shatterproof glass and life-saving mold,",
+  "continuity_set": "Warm sunlit laboratory showcase table bridging all five period worlds",
+  "camera_move": "Continuous left-to-right tracking sweep across three iconic hero props",
+  "prompt_v04": "Premium 3D cartoon in HOS warm period palette. A softly pulsing brass circuit and colour-banded resistor sit beside a steaming cast-iron stove top and a spiderwebbed round glass flask holding its curved silhouette intact Continuity: Warm sunlit laboratory showcase table bridging all five period worlds. Camera: Continuous left-to-right tracking sweep across three iconic hero props. Warm cinematic lighting, stable illumination, zero flicker. No readable words, letters, dates, or numbers anywhere in frame. Silent picture. Continuous gentle motion through the final frame. No Explorer. No Orbit."
+ },
+ {
+  "id": "P1:03.2",
+  "model": "flow_omni_1_2_flash",
+  "hold_s": 4.06,
+  "explorer": false,
+  "flags": [
+   "HANDLED:lifting/open",
+   "YEAR/PLACE_NOT_SELF_CONTAINED"
+  ],
+  "spoken": "five lab mistakes saved millions, starting in Buffalo.",
+  "continuity_set": "Same showcase table as P1:03.1, continuing sweep right",
+  "camera_move": "Smooth continuation tracking right onto the Petri dish and canary-yellow note, then gentle rise",
+  "prompt_v04": "Premium 3D cartoon in HOS warm period palette. A glass Petri dish holding a fuzzy blue-green mould spot ringed by a clear halo sits beside a canary-yellow paper square lifting cleanly off an open cream page Continuity: Same showcase table, continuing sweep right. Camera: Smooth continuation tracking right onto the Petri dish and canary-yellow note, then gentle rise. Warm cinematic lighting, stable illumination, zero flicker. No readable words, letters, dates, or numbers anywhere in frame. Silent picture. Continuous gentle motion through the final frame. No Explorer. No Orbit."
+ },
+ {
+  "id": "P1:04a.1",
+  "model": "flow_veo_3_1_lite_lower_priority",
+  "hold_s": 4.04,
+  "explorer": false,
+  "flags": [
+   "NAME:Greatbatch/Wilson",
+   "HANDLED:tie"
+  ],
+  "spoken": "In 1956, electrical engineer Wilson",
+  "continuity_set": "1956 Buffalo electronics workbench, same warm palette as P1:01",
+  "camera_move": "Medium establishing push-in across workbench toward Wilson Greatbatch",
+  "prompt_v04": "Premium 3D cartoon in HOS warm period palette. Electrical engineer Wilson Greatbatch in neat 1950s shirtsleeves and bow tie leans over a tidy timber electronics bench, assembling a compact brass-and-bakelite oscillator beside a stethoscope and period microphone Continuity: 1956 Buffalo electronics workbench, same warm palette. Camera: Medium establishing push-in across workbench toward Wilson Greatbatch. Warm cinematic lighting, stable illumination, zero flicker. No readable words, letters, dates, or numbers anywhere in frame. Silent picture. Continuous gentle motion through the final frame. No Explorer. No Orbit."
+ },
+ {
+  "id": "P1:04a.2",
+  "model": "flow_veo_3_1_lite_lower_priority",
+  "hold_s": 4.04,
+  "explorer": false,
+  "flags": [
+   "NAME:Greatbatch",
+   "YEAR/PLACE_NOT_SELF_CONTAINED"
+  ],
+  "spoken": "Greatbatch was building an oscillator to record heart sounds.",
+  "continuity_set": "Same 1956 Buffalo workbench as P1:04a.1",
+  "camera_move": "Close-up side angle on hands soldering a transistor lead beside the stethoscope",
+  "prompt_v04": "Premium 3D cartoon in HOS warm period palette. Greatbatch carefully solders a fine copper lead onto a small bakelite circuit board while a period acoustic stethoscope and coiled microphone wire rest beside his elbow Continuity: Same 1956 Buffalo workbench. Camera: Close-up side angle on hands soldering a transistor lead beside the stethoscope. Warm cinematic lighting, stable illumination, zero flicker. No readable words, letters, dates, or numbers anywhere in frame. Silent picture. Continuous gentle motion through the final frame. No Explorer. No Orbit."
+ },
+ {
+  "id": "P1:04b.1",
+  "model": "flow_veo_3_1_lite_lower_priority",
+  "hold_s": 5.49,
+  "explorer": false,
+  "flags": [
+   "NAME:Greatbatch",
+   "HANDLED:lift/reach",
+   "RESISTOR",
+   "YEAR/PLACE_NOT_SELF_CONTAINED"
+  ],
+  "spoken": "Reaching into his parts box, he accidentally grabbed a one megaohm resistor instead of a ten",
+  "continuity_set": "Same 1956 Buffalo workbench as P1:04a.2",
+  "camera_move": "Tight top-down close-up into an open compartmented wooden resistor box",
+  "prompt_v04": "Premium 3D cartoon in HOS warm period palette. Greatbatch's fingers reach casually into a cluttered wooden tray of tiny colour-banded resistors without looking closely and lift out a conspicuously oversized banded resistor Continuity: Same 1956 Buffalo workbench. Camera: Tight top-down close-up into an open compartmented wooden resistor box. Warm cinematic lighting, stable illumination, zero flicker. No readable words, letters, dates, or numbers anywhere in frame. Silent picture. Continuous gentle motion through the final frame. No Explorer. No Orbit."
+ },
+ {
+  "id": "P1:04b.2",
+  "model": "flow_veo_3_1_lite_lower_priority",
+  "hold_s": 4.44,
+  "explorer": false,
+  "flags": [
+   "RESISTOR",
+   "YEAR/PLACE_NOT_SELF_CONTAINED"
+  ],
+  "spoken": "thousand ohm resistor, one hundred times too large.",
+  "continuity_set": "Same 1956 Buffalo workbench as P1:04b.1",
+  "camera_move": "Macro low-angle dolly comparing the intended small resistor on the bench to the oversized one being fitted",
+  "prompt_v04": "Premium 3D cartoon in HOS warm period palette. On the timber bench beside a small unpicked colour-banded resistor, the engineer's tweezers clip the much larger wrong resistor firmly into the transistor base socket Continuity: Same 1956 Buffalo workbench. Camera: Macro low-angle dolly comparing the intended small resistor on the bench to the oversized one being fitted. Warm cinematic lighting, stable illumination, zero flicker. No readable words, letters, dates, or numbers anywhere in frame. Silent picture. Continuous gentle motion through the final frame. No Explorer. No Orbit."
+ },
+ {
+  "id": "P1:04c.1",
+  "model": "flow_veo_3_1_lite_lower_priority",
+  "hold_s": 4.03,
+  "explorer": false,
+  "flags": [
+   "YEAR/PLACE_NOT_SELF_CONTAINED"
+  ],
+  "spoken": "What would you expect to hear when you wire a circuit a hundred times off?",
+  "continuity_set": "Same 1956 Buffalo workbench as P1:04b.2",
+  "camera_move": "Slow tense push-in on fingers hovering above a bakelite toggle switch",
+  "prompt_v04": "Premium 3D cartoon in HOS warm period palette. The engineer's thumb hovers over a heavy black bakelite power toggle on the freshly wired circuit board; the dark curved screen of the unpowered oscilloscope waits quietly behind it Continuity: Same 1956 Buffalo workbench. Camera: Slow tense push-in on fingers hovering above a bakelite toggle switch. Warm cinematic lighting, stable illumination, zero flicker. No readable words, letters, dates, or numbers anywhere in frame. Silent picture. Continuous gentle motion through the final frame. No Explorer. No Orbit."
+ },
+ {
+  "id": "P1:04c.2",
+  "model": "flow_veo_3_1_lite_lower_priority",
+  "hold_s": 4.0,
+  "explorer": false,
+  "flags": [
+   "YEAR/PLACE_NOT_SELF_CONTAINED"
+  ],
+  "spoken": "Silence or a dead transistor.",
+  "continuity_set": "Same 1956 Buffalo workbench as P1:04c.1",
+  "camera_move": "Close-up on the toggle flipping down and the silent dark oscilloscope glass",
+  "prompt_v04": "Premium 3D cartoon in HOS warm period palette. The bakelite switch clicks decisively downward; for a hushed beat the workbench stays still beside the small dark glass oscilloscope face and cold metal transistor casing Continuity: Same 1956 Buffalo workbench. Camera: Close-up on the toggle flipping down and the silent dark oscilloscope glass. Warm cinematic lighting, stable illumination, zero flicker. No readable words, letters, dates, or numbers anywhere in frame. Silent picture. Continuous gentle motion through the final frame. No Explorer. No Orbit."
+ },
+ {
+  "id": "P1:04.1",
+  "model": "flow_omni_1_2_flash",
+  "hold_s": 5.7,
+  "explorer": false,
+  "flags": [
+   "HANDLED:drops",
+   "YEAR/PLACE_NOT_SELF_CONTAINED"
+  ],
+  "spoken": "Instead, Greatbatch's circuit suddenly pulsed for one point eight milliseconds,",
+  "continuity_set": "Same 1956 Buffalo workbench as P1:04c.2",
+  "camera_move": "Tight macro push onto the period oscilloscope glass as it wakes",
+  "prompt_v04": "Premium 3D cartoon in HOS warm period palette. The dark oscilloscope glass suddenly comes alive as a razor-sharp golden light spike flashes upward briefly, then drops to a clean glowing flat baseline across the screen Continuity: Same 1956 Buffalo workbench. Camera: Tight macro push onto the period oscilloscope glass as it wakes. Warm cinematic lighting, stable illumination, zero flicker. No readable words, letters, dates, or numbers anywhere in frame. Silent picture. Continuous gentle motion through the final frame. No Explorer. No Orbit."
+ },
+ {
+  "id": "P1:04.2",
+  "model": "flow_omni_1_2_flash",
+  "hold_s": 4.74,
+  "explorer": false,
+  "flags": [
+   "NAME:Greatbatch",
+   "YEAR/PLACE_NOT_SELF_CONTAINED"
+  ],
+  "spoken": "less than two-thousandths of a second, a tiny fraction of a blink,",
+  "continuity_set": "Same 1956 Buffalo workbench as P1:04.1",
+  "camera_move": "Medium close-up from beside the oscilloscope looking back at Greatbatch's reaction",
+  "prompt_v04": "Premium 3D cartoon in HOS warm period palette. Golden light from the pulsing oscilloscope flickers gently across Greatbatch's spectacles as he blinks once in startled amazement and freezes with his hand above the bench Continuity: Same 1956 Buffalo workbench. Camera: Medium close-up from beside the oscilloscope looking back at Greatbatch's reaction. Warm cinematic lighting, stable illumination, zero flicker. No readable words, letters, dates, or numbers anywhere in frame. Silent picture. Continuous gentle motion through the final frame. No Explorer. No Orbit."
+ },
+ {
+  "id": "P1:04.3",
+  "model": "flow_omni_1_2_flash",
+  "hold_s": 4.11,
+  "explorer": false,
+  "flags": [
+   "YEAR/PLACE_NOT_SELF_CONTAINED"
+  ],
+  "spoken": "paused one full second and repeated.",
+  "continuity_set": "Same 1956 Buffalo workbench as P1:04.2",
+  "camera_move": "Steady rhythmic side dolly along the oscilloscope face beside a ticking brass pocket watch",
+  "prompt_v04": "Premium 3D cartoon in HOS warm period palette. The golden trace rests flat for one measured second while the thin sweep hand of a brass pocket watch ticks once, then another crisp golden spike fires in steady rhythm Continuity: Same 1956 Buffalo workbench. Camera: Steady rhythmic side dolly along the oscilloscope face beside a ticking brass pocket watch. Warm cinematic lighting, stable illumination, zero flicker. No readable words, letters, dates, or numbers anywhere in frame. Silent picture. Continuous gentle motion through the final frame. No Explorer. No Orbit."
+ },
+ {
+  "id": "P1:04d",
+  "model": "flow_omni_1_2_flash",
+  "hold_s": 4.01,
+  "explorer": false,
+  "flags": [
+   "YEAR/PLACE_NOT_SELF_CONTAINED"
+  ],
+  "spoken": "It matched the exact rhythm of a human heart.",
+  "continuity_set": "Same 1956 Buffalo workbench as P1:04.3",
+  "camera_move": "Slow pull-back framing both the glowing oscilloscope and the beating stylised heart",
+  "prompt_v04": "Premium 3D cartoon in HOS warm period palette. Beside the glowing golden oscilloscope pulse on the workbench, a warm translucent stylised 3D cartoon anatomical heart floats gently in soft amber light, contracting in exact time with each spike Continuity: Same 1956 Buffalo workbench. Camera: Slow pull-back framing both the glowing oscilloscope and the beating stylised heart. Warm cinematic lighting, stable illumination, zero flicker. No readable words, letters, dates, or numbers anywhere in frame. Silent picture. Continuous gentle motion through the final frame. No Explorer. No Orbit."
+ },
+ {
+  "id": "P1:05a",
+  "model": "flow_veo_3_1_lite_lower_priority",
+  "hold_s": 5.75,
+  "explorer": false,
+  "flags": [
+   "YEAR/PLACE_NOT_SELF_CONTAINED"
+  ],
+  "spoken": "Before then, external pacemakers were the size of a television set and painful to use.",
+  "continuity_set": "1950s pale-tiled hospital corridor, warm vintage daylight",
+  "camera_move": "Low-angle tracking shot rolling down a corridor beside an oversized medical trolley",
+  "prompt_v04": "Premium 3D cartoon in HOS warm period palette. A bulky, heavy 1950s mains-powered external pacemaker cabinet the size of an old television set rolls down a quiet hospital corridor on a metal trolley, trailing thick coiled power cables Continuity: 1950s pale-tiled hospital corridor, warm vintage daylight. Camera: Low-angle tracking shot rolling down a corridor beside an oversized medical trolley. Warm cinematic lighting, stable illumination, zero flicker. No readable words, letters, dates, or numbers anywhere in frame. Silent picture. Continuous gentle motion through the final frame. No Explorer. No Orbit."
+ },
+ {
+  "id": "P1:05",
+  "model": "flow_omni_1_2_flash",
+  "hold_s": 5.32,
+  "explorer": false,
+  "flags": [
+   "NAME:Andrew/Chardack/Gage/Greatbatch/William/Wilson",
+   "HANDLED:ties"
+  ],
+  "spoken": "Greatbatch teamed up with Buffalo surgeons William Chardack and Andrew Gage.",
+  "continuity_set": "1958 Buffalo VA Hospital laboratory, warm overhead lamp lighting",
+  "camera_move": "Medium three-shot gentle arc around the laboratory bench",
+  "prompt_v04": "Premium 3D cartoon in HOS warm period palette. Surgeons William Chardack and Andrew Gage and engineer Wilson Greatbatch — all wearing neat bow ties under white lab coats — lean together over a compact palm-sized epoxy-sealed transistor pacemaker beside a steady glowing heartbeat trace Continuity: 1958 Buffalo VA Hospital laboratory, warm overhead lamp lighting. Camera: Medium three-shot gentle arc around the laboratory bench. Warm cinematic lighting, stable illumination, zero flicker. No readable words, letters, dates, or numbers anywhere in frame. Silent picture. Continuous gentle motion through the final frame. No Explorer. No Orbit."
+ },
+ {
+  "id": "P1:05b",
+  "model": "flow_veo_3_1_lite_lower_priority",
+  "hold_s": 5.51,
+  "explorer": false,
+  "flags": [
+   "YEAR/PLACE_NOT_SELF_CONTAINED"
+  ],
+  "spoken": "In May 1958, their tiny prototype controlled a dog's heartbeat.",
+  "continuity_set": "Same 1958 Buffalo VA Hospital animal laboratory as P1:05",
+  "camera_move": "Gentle push-in past the compact sealed pacemaker tray toward a peaceful sleeping dog",
+  "prompt_v04": "Premium 3D cartoon in HOS warm period palette. On a warm padded laboratory table a calm dog sleeps peacefully under a soft folded wool blanket while a compact two-cubic-inch epoxy-sealed prototype rests on a steel tray beside a steady warm monitor Continuity: Same 1958 Buffalo VA Hospital animal laboratory. Camera: Gentle push-in past the compact sealed pacemaker tray toward a peaceful sleeping dog. Warm cinematic lighting, stable illumination, zero flicker. No readable words, letters, dates, or numbers anywhere in frame. Silent picture. Continuous gentle motion through the final frame. No Explorer. No Orbit."
+ },
+ {
+  "id": "P1:06.1",
+  "model": "flow_veo_3_1_lite_lower_priority",
+  "hold_s": 4.67,
+  "explorer": false,
+  "flags": [
+   "NAME:Elmqvist/Rune/Senning/Åke"
+  ],
+  "spoken": "Then, in October 1958, Swedish pioneers Rune",
+  "continuity_set": "October 1958 Swedish hospital operating theatre (Solna, Sweden), cool crisp clinical lighting",
+  "camera_move": "Medium establishing push-in across surgical lamps toward two masked Swedish pioneers",
+  "prompt_v04": "Premium 3D cartoon in HOS warm period palette. In a bright 1958 Swedish operating theatre, medical engineer Rune Elmqvist and cardiac surgeon Åke Senning stand beside a draped surgical table examining a small round flat rechargeable pacemaker disc Continuity: October 1958 Swedish hospital operating theatre (Solna, Sweden), cool crisp clinical lighting. Camera: Medium establishing push-in across surgical lamps toward two masked Swedish pioneers. Warm cinematic lighting, stable illumination, zero flicker. No readable words, letters, dates, or numbers anywhere in frame. Silent picture. Continuous gentle motion through the final frame. No Explorer. No Orbit."
+ },
+ {
+  "id": "P1:06.2",
+  "model": "flow_veo_3_1_lite_lower_priority",
+  "hold_s": 4.91,
+  "explorer": false,
+  "flags": [
+   "YEAR/PLACE_NOT_SELF_CONTAINED"
+  ],
+  "spoken": "Elmqvist and Åke Senning implanted the very first human pacemaker,",
+  "continuity_set": "Same 1958 Swedish operating theatre as P1:06.1",
+  "camera_move": "Close-up over gloved hands lifting the small round rechargeable pacemaker above steel instruments",
+  "prompt_v04": "Premium 3D cartoon in HOS warm period palette. Gloved surgical hands hold the sleek circular rechargeable pacemaker unit carefully under the bright theatre lamp as the two Swedish specialists exchange a focused nod Continuity: Same 1958 Swedish operating theatre. Camera: Close-up over gloved hands lifting the small round rechargeable pacemaker above steel instruments. Warm cinematic lighting, stable illumination, zero flicker. No readable words, letters, dates, or numbers anywhere in frame. Silent picture. Continuous gentle motion through the final frame. No Explorer. No Orbit."
+ },
+ {
+  "id": "P1:06.3",
+  "model": "flow_veo_3_1_lite_lower_priority",
+  "hold_s": 4.06,
+  "explorer": false,
+  "flags": [
+   "DIAL",
+   "YEAR/PLACE_NOT_SELF_CONTAINED"
+  ],
+  "spoken": "a rechargeable unit that failed after three hours.",
+  "continuity_set": "Same 1958 Swedish operating theatre as P1:06.2",
+  "camera_move": "Tight close-up moving from an induction recharging coil to a ticking wall clock and fading small bulb",
+  "prompt_v04": "Premium 3D cartoon in HOS warm period palette. On a steel instrument tray beside the flat round rechargeable pacemaker sits a coiled external charging ring; a simple bedside indicator light dims gently as a clock hand sweeps past three hours Continuity: Same 1958 Swedish operating theatre. Camera: Tight close-up moving from an induction recharging coil to a ticking wall clock and fading small bulb. Warm cinematic lighting, stable illumination, zero flicker. No readable words, letters, dates, or numbers anywhere in frame. Silent picture. Continuous gentle motion through the final frame. No Explorer. No Orbit."
+ },
+ {
+  "id": "P1:06a.1",
+  "model": "flow_omni_1_2_flash",
+  "hold_s": 4.11,
+  "explorer": false,
+  "flags": [
+   "NAME:Greatbatch"
+  ],
+  "spoken": "However, in June 1960, Chardack and Gage",
+  "continuity_set": "June 1960 Buffalo hospital operating theatre, warm focused lighting",
+  "camera_move": "Close-up push onto gloved palm displaying the self-contained pacemaker",
+  "prompt_v04": "Premium 3D cartoon in HOS warm period palette. In a warm 1960 Buffalo operating theatre, a gloved surgical palm cradles Greatbatch's compact two-cubic-inch rounded epoxy-sealed pacemaker with tiny silver mercury-zinc cells glinting cleanly inside the translucent casing Continuity: June 1960 Buffalo hospital operating theatre, warm focused lighting. Camera: Close-up push onto gloved palm displaying the self-contained pacemaker. Warm cinematic lighting, stable illumination, zero flicker. No readable words, letters, dates, or numbers anywhere in frame. Silent picture. Continuous gentle motion through the final frame. No Explorer. No Orbit."
+ },
+ {
+  "id": "P1:06a.2",
+  "model": "flow_omni_1_2_flash",
+  "hold_s": 4.28,
+  "explorer": false,
+  "flags": [
+   "YEAR/PLACE_NOT_SELF_CONTAINED"
+  ],
+  "spoken": "completed the implant of Greatbatch's self-contained two cubic",
+  "continuity_set": "Same 1960 Buffalo operating theatre as P1:06a.1",
+  "camera_move": "Slow macro rotation around the sealed two-cubic-inch unit on a clean surgical cloth",
+  "prompt_v04": "Premium 3D cartoon in HOS warm period palette. Resting on a folded surgical cloth beside thin insulated leads, the compact self-contained epoxy pacemaker catches warm light while a steady golden cardiac pulse beats softly on the monitor behind Continuity: Same 1960 Buffalo operating theatre. Camera: Slow macro rotation around the sealed two-cubic-inch unit on a clean surgical cloth. Warm cinematic lighting, stable illumination, zero flicker. No readable words, letters, dates, or numbers anywhere in frame. Silent picture. Continuous gentle motion through the final frame. No Explorer. No Orbit."
+ },
+ {
+  "id": "P1:06a.3",
+  "model": "flow_veo_3_1_lite_lower_priority",
+  "hold_s": 4.09,
+  "explorer": false,
+  "flags": [
+   "NAME:Chardack/Gage"
+  ],
+  "spoken": "inch mercury battery pacemaker in a human patient",
+  "continuity_set": "1960 Buffalo hospital recovery room, soft sunlit window",
+  "camera_move": "Gentle dolly across a bright sunlit recovery room beside an elderly gentleman sitting upright in a cardigan",
+  "prompt_v04": "Premium 3D cartoon in HOS warm period palette. In a sunlit 1960 hospital armchair by a window, a smiling elderly gentleman rests comfortably with a warm teacup while Chardack and Gage look on with quiet relief Continuity: 1960 Buffalo hospital recovery room, soft sunlit window. Camera: Gentle dolly across a bright sunlit recovery room beside an elderly gentleman sitting upright in a cardigan. Warm cinematic lighting, stable illumination, zero flicker. No readable words, letters, dates, or numbers anywhere in frame. Silent picture. Continuous gentle motion through the final frame. No Explorer. No Orbit."
+ },
+ {
+  "id": "P1:06a.4",
+  "model": "flow_veo_3_1_lite_lower_priority",
+  "hold_s": 5.03,
+  "explorer": false,
+  "flags": [
+   "YEAR/PLACE_NOT_SELF_CONTAINED"
+  ],
+  "spoken": "who lived another two years, launching modern cardiac pacing.",
+  "continuity_set": "Sunlit 1960s American garden porch, golden late afternoon",
+  "camera_move": "Smooth slow pull-back from the gentleman strolling calmly along a garden path through turning leaves",
+  "prompt_v04": "Premium 3D cartoon in HOS warm period palette. The recovered patient walks steadily down a leaf-dappled autumn garden path beside a wooden fence, symbolizing two healthy extra years and the launch of modern cardiac pacing Continuity: Sunlit 1960s American garden porch, golden late afternoon. Camera: Smooth slow pull-back from the gentleman strolling calmly along a garden path through turning leaves. Warm cinematic lighting, stable illumination, zero flicker. No readable words, letters, dates, or numbers anywhere in frame. Silent picture. Continuous gentle motion through the final frame. No Explorer. No Orbit."
+ },
+ {
+  "id": "P1:06b",
+  "model": "flow_veo_3_1_lite_lower_priority",
+  "hold_s": 5.23,
+  "explorer": false,
+  "flags": [
+   "YEAR/PLACE_NOT_SELF_CONTAINED"
+  ],
+  "spoken": "But what if an accident arrives only after five years of failure and ruin?",
+  "continuity_set": "1830s New England rubber workshop at dusk, cool blue window light",
+  "camera_move": "Slow creeping push across a dusty timber shelf lined with failed rubber goods",
+  "prompt_v04": "Premium 3D cartoon in HOS warm period palette. A sagging natural rubber coat hangs limply on a wooden peg beside cracked stiff boots, an empty leather coin purse, and tied twine bundles on a bare 1830s workshop shelf Continuity: 1830s New England rubber workshop at dusk, cool blue window light. Camera: Slow creeping push across a dusty timber shelf lined with failed rubber goods. Warm cinematic lighting, stable illumination, zero flicker. No readable words, letters, dates, or numbers anywhere in frame. Silent picture. Continuous gentle motion through the final frame. No Explorer. No Orbit."
+ },
+ {
+  "id": "P2:01a",
+  "model": "flow_veo_3_1_lite_lower_priority",
+  "hold_s": 5.98,
+  "explorer": false,
+  "flags": [
+   "YEAR/PLACE_NOT_SELF_CONTAINED"
+  ],
+  "spoken": "In the 1830s, natural India rubber seemed miraculous until the weather changed.",
+  "continuity_set": "1830s New England street shopfront in crisp pale morning sunlight",
+  "camera_move": "Slow push-in toward a timber-framed shop window displaying glossy India-rubber goods",
+  "prompt_v04": "Premium 3D cartoon in HOS warm period palette. Behind paned glass in an 1830s New England shopfront, gleaming freshly made India-rubber coats, boots, and hats stand neatly on wooden forms as curious townsfolk stroll past Continuity: 1830s New England street shopfront in crisp pale morning sunlight. Camera: Slow push-in toward a timber-framed shop window displaying glossy India-rubber goods. Warm cinematic lighting, stable illumination, zero flicker. No readable words, letters, dates, or numbers anywhere in frame. Silent picture. Continuous gentle motion through the final frame. No Explorer. No Orbit."
+ },
+ {
+  "id": "P2:01b",
+  "model": "flow_veo_3_1_lite_lower_priority",
+  "hold_s": 4.0,
+  "explorer": false,
+  "flags": [
+   "HANDLED:stretches",
+   "YEAR/PLACE_NOT_SELF_CONTAINED"
+  ],
+  "spoken": "In summer heat, coats melted into sticky syrup.",
+  "continuity_set": "Same 1830s New England shop interior in blazing summer afternoon sun",
+  "camera_move": "Slow tilt down along a sagging rubber coat melting toward timber floorboards",
+  "prompt_v04": "Premium 3D cartoon in HOS warm period palette. In shimmering summer heat beside a sun-drenched window, a hanging India-rubber coat softens, stretches limply, and drips thick sticky amber syrup onto the floorboards Continuity: Same 1830s New England shop interior in blazing summer afternoon sun. Camera: Slow tilt down along a sagging rubber coat melting toward timber floorboards. Warm cinematic lighting, stable illumination, zero flicker. No readable words, letters, dates, or numbers anywhere in frame. Silent picture. Continuous gentle motion through the final frame. No Explorer. No Orbit."
+ },
+ {
+  "id": "P2:01c",
+  "model": "flow_veo_3_1_lite_lower_priority",
+  "hold_s": 4.08,
+  "explorer": false,
+  "flags": [
+   "YEAR/PLACE_NOT_SELF_CONTAINED"
+  ],
+  "spoken": "In winter frost, they froze brittle and cracked.",
+  "continuity_set": "Same 1830s New England timber porch under sparkling winter frost",
+  "camera_move": "Close-up push on gloved hands trying to fold a frozen rubber coat",
+  "prompt_v04": "Premium 3D cartoon in HOS warm period palette. On a snow-dusted wooden porch in icy winter frost, a rigid frozen India-rubber coat snaps sharply with clean brittle cracks like hard toffee when a gloved hand bends its sleeve Continuity: Same 1830s New England timber porch under sparkling winter frost. Camera: Close-up push on gloved hands trying to fold a frozen rubber coat. Warm cinematic lighting, stable illumination, zero flicker. No readable words, letters, dates, or numbers anywhere in frame. Silent picture. Continuous gentle motion through the final frame. No Explorer. No Orbit."
+ },
+ {
+  "id": "P2:02",
+  "model": "flow_omni_1_2_flash",
+  "hold_s": 5.78,
+  "explorer": false,
+  "flags": [
+   "NAME:Charles/Goodyear",
+   "HANDLED:kneading",
+   "YEAR/PLACE_NOT_SELF_CONTAINED"
+  ],
+  "spoken": "Self-taught inventor Charles Goodyear became obsessed with curing that flaw.",
+  "continuity_set": "1830s Massachusetts rubber workshop, warm glowing cast-iron stove beside winter window",
+  "camera_move": "Medium push-in across cluttered powder jars toward Charles Goodyear at his workbench",
+  "prompt_v04": "Premium 3D cartoon in HOS warm period palette. Self-taught inventor Charles Goodyear in a worn wool waistcoat leans intently over a cluttered timber table lined with glass jars of pale yellow sulfur and white lead powder beside a glowing cast-iron stove, kneading sticky strips of natural India rubber Continuity: 1830s Massachusetts rubber workshop, warm glowing cast-iron stove beside winter window. Camera: Medium push-in across cluttered powder jars toward Charles Goodyear at his workbench. Warm cinematic lighting, stable illumination, zero flicker. No readable words, letters, dates, or numbers anywhere in frame. Silent picture. Continuous gentle motion through the final frame. No Explorer. No Orbit."
+ },
+ {
+  "id": "P2:02a.1",
+  "model": "flow_veo_3_1_lite_lower_priority",
+  "hold_s": 5.96,
+  "explorer": false,
+  "flags": [
+   "NAME:Goodyear",
+   "HANDLED:drops/knead/pour",
+   "YEAR/PLACE_NOT_SELF_CONTAINED"
+  ],
+  "spoken": "For five exhausting years, he tested nitric acid, sulfur, and white lead,",
+  "continuity_set": "Same 1830s Massachusetts workshop as P2:02",
+  "camera_move": "Close-up side dolly past bubbling glass flasks and dusting bowls of yellow and white powder",
+  "prompt_v04": "Premium 3D cartoon in HOS warm period palette. Goodyear's tired powder-dusted hands pour clear acid drops from a glass stopper bottle and knead pale yellow sulfur and white lead powder into stubborn grey rubber lumps across a cluttered table Continuity: Same 1830s Massachusetts workshop. Camera: Close-up side dolly past bubbling glass flasks and dusting bowls of yellow and white powder. Warm cinematic lighting, stable illumination, zero flicker. No readable words, letters, dates, or numbers anywhere in frame. Silent picture. Continuous gentle motion through the final frame. No Explorer. No Orbit."
+ },
+ {
+  "id": "P2:02a.2",
+  "model": "flow_veo_3_1_lite_lower_priority",
+  "hold_s": 4.87,
+  "explorer": false,
+  "flags": [
+   "NAME:Goodyear",
+   "HANDLED:slides",
+   "YEAR/PLACE_NOT_SELF_CONTAINED"
+  ],
+  "spoken": "pawning his belongings and landing repeatedly in debtor's prison.",
+  "continuity_set": "1830s dim wooden pawnshop counter transitioning to stone cell window",
+  "camera_move": "Slow lateral pan from a brass pocket watch slid across a wooden counter to iron cell bars in grey window light",
+  "prompt_v04": "Premium 3D cartoon in HOS warm period palette. Goodyear slides his last brass pocket watch across a dark wooden counter, then sits hunched on a plain wooden bench sketching rubber notes beside tall iron debtors' prison bars Continuity: 1830s dim wooden pawnshop counter transitioning to stone cell window. Camera: Slow lateral pan from a brass pocket watch slid across a wooden counter to iron cell bars in grey window light. Warm cinematic lighting, stable illumination, zero flicker. No readable words, letters, dates, or numbers anywhere in frame. Silent picture. Continuous gentle motion through the final frame. No Explorer. No Orbit."
+ },
+ {
+  "id": "P2:02b.1",
+  "model": "flow_veo_3_1_lite_lower_priority",
+  "hold_s": 4.59,
+  "explorer": false,
+  "flags": [],
+  "spoken": "So when the famous spill struck in early 1839",
+  "continuity_set": "Early-1839 Woburn, Massachusetts snowy village road, pale winter dusk",
+  "camera_move": "Slow exterior push-in toward a small timber rubber workshop with glowing amber windows",
+  "prompt_v04": "Premium 3D cartoon in HOS warm period palette. In crisp early-1839 winter snow, a modest clapboard timber workshop in Woburn puffs steady white woodsmoke from its brick chimney while warm stove light glows softly inside its frosted panes Continuity: Early-1839 Woburn, Massachusetts snowy village road, pale winter dusk. Camera: Slow exterior push-in toward a small timber rubber workshop with glowing amber windows. Warm cinematic lighting, stable illumination, zero flicker. No readable words, letters, dates, or numbers anywhere in frame. Silent picture. Continuous gentle motion through the final frame. No Explorer. No Orbit."
+ },
+ {
+  "id": "P2:02b.2",
+  "model": "flow_veo_3_1_lite_lower_priority",
+  "hold_s": 5.25,
+  "explorer": false,
+  "flags": [
+   "NAME:Goodyear"
+  ],
+  "spoken": "at a workshop in Woburn, Massachusetts, it was no idle fluke.",
+  "continuity_set": "Inside the same 1839 Woburn timber workshop as P2:02b.1",
+  "camera_move": "Medium tracking shot following Goodyear carrying a sulfur-dusted rubber ribbon past the hot cast-iron stove",
+  "prompt_v04": "Premium 3D cartoon in HOS warm period palette. Inside the crowded Woburn workshop, Goodyear gestures animatedly while holding a fresh strip of sulfur-and-white-lead rubber just inches above the steaming black cast-iron stove Continuity: Inside the same 1839 Woburn timber workshop. Camera: Medium tracking shot following Goodyear carrying a sulfur-dusted rubber ribbon past the hot cast-iron stove. Warm cinematic lighting, stable illumination, zero flicker. No readable words, letters, dates, or numbers anywhere in frame. Silent picture. Continuous gentle motion through the final frame. No Explorer. No Orbit."
+ },
+ {
+  "id": "P2:03a",
+  "model": "flow_omni_1_2_flash",
+  "hold_s": 5.87,
+  "explorer": false,
+  "flags": [
+   "NAME:Goodyear",
+   "YEAR/PLACE_NOT_SELF_CONTAINED"
+  ],
+  "spoken": "Rubber blended with sulfur and white lead accidentally touched a hot stove.",
+  "continuity_set": "Same 1839 Woburn cast-iron stove as P2:02b.2",
+  "camera_move": "Tight macro slow-motion tilt following the falling rubber ribbon onto the glowing stove lid",
+  "prompt_v04": "Premium 3D cartoon in HOS warm period palette. A pale ribbon of natural rubber dusted with yellow sulfur and white lead slips accidentally from Goodyear's fingertips and lands directly on the hot iron stove top, curling thin wisps of white smoke Continuity: Same 1839 Woburn cast-iron stove. Camera: Tight macro slow-motion tilt following the falling rubber ribbon onto the glowing stove lid. Warm cinematic lighting, stable illumination, zero flicker. No readable words, letters, dates, or numbers anywhere in frame. Silent picture. Continuous gentle motion through the final frame. No Explorer. No Orbit."
+ },
+ {
+  "id": "P2:03b.1",
+  "model": "flow_omni_1_2_flash",
+  "hold_s": 4.14,
+  "explorer": false,
+  "flags": [
+   "HANDLED:lift",
+   "YEAR/PLACE_NOT_SELF_CONTAINED"
+  ],
+  "spoken": "Instead of melting, its edges charred like leather,",
+  "continuity_set": "Same 1839 Woburn cast-iron stove top as P2:03a",
+  "camera_move": "Macro push-in as tongs lift the scorched rubber scrap off the glowing iron",
+  "prompt_v04": "Premium 3D cartoon in HOS warm period palette. Instead of pooling into runny liquid on the glowing stove lid, the rubber ribbon's outer rim chars cleanly into tough dark brown leather while its centre stays dry and intact as iron tongs lift it Continuity: Same 1839 Woburn cast-iron stove top. Camera: Macro push-in as tongs lift the scorched rubber scrap off the glowing iron. Warm cinematic lighting, stable illumination, zero flicker. No readable words, letters, dates, or numbers anywhere in frame. Silent picture. Continuous gentle motion through the final frame. No Explorer. No Orbit."
+ },
+ {
+  "id": "P2:03b.2",
+  "model": "flow_veo_3_1_lite_lower_priority",
+  "hold_s": 4.94,
+  "explorer": false,
+  "flags": [],
+  "spoken": "staying dry and springy, even nailed outside in winter frost.",
+  "continuity_set": "Outside the same 1839 Woburn workshop door covered in glittering winter frost",
+  "camera_move": "Close-up dolly on the cured scrap nailed to a frosty timber door as a gloved finger flexes it",
+  "prompt_v04": "Premium 3D cartoon in HOS warm period palette. Nailed to the snow-frosted wooden doorframe outside in bitter winter air, the dark scorched rubber strip bends and springs back cleanly with crisp flexibility when flicked by a gloved finger Continuity: Outside the same 1839 Woburn workshop door covered in glittering winter frost. Camera: Close-up dolly on the cured scrap nailed to a frosty timber door as a gloved finger flexes it. Warm cinematic lighting, stable illumination, zero flicker. No readable words, letters, dates, or numbers anywhere in frame. Silent picture. Continuous gentle motion through the final frame. No Explorer. No Orbit."
+ },
+ {
+  "id": "P2:04.1",
+  "model": "flow_omni_1_2_flash",
+  "hold_s": 4.56,
+  "explorer": true,
+  "flags": [
+   "HANDLED:stretches/tie",
+   "YEAR/PLACE_NOT_SELF_CONTAINED"
+  ],
+  "spoken": "Why did nobody else discover vulcanization first?",
+  "continuity_set": "Same 1839 Woburn workshop by the frosted window",
+  "camera_move": "Medium close-up gentle push on the Explorer beside the frosted workshop window",
+  "prompt_v04": "Premium 3D cartoon in HOS warm period palette. Beside the frosted workshop window in Woburn, the young Explorer in messy wavy brown hair, round thin gold glasses, teal long coat, gold atom pin, tan waistcoat, and brown bow tie gently stretches a cool vulcanised rubber strip between two gloved fingers Continuity: Same 1839 Woburn workshop by the frosted window. Camera: Medium close-up gentle push on the Explorer beside the frosted workshop window. Warm cinematic lighting, stable illumination, zero flicker. No readable words, letters, dates, or numbers anywhere in frame. Silent picture. Continuous gentle motion through the final frame. The Explorer (exact match to attached Explorer reference: messy wavy brown hair, round thin gold glasses, teal long coat, gold atom pin, tan waistcoat, brown bow tie). No Orbit."
+ },
+ {
+  "id": "P2:04.2",
+  "model": "flow_omni_1_2_flash",
+  "hold_s": 5.3,
+  "explorer": true,
+  "flags": [
+   "YEAR/PLACE_NOT_SELF_CONTAINED"
+  ],
+  "spoken": "Because anyone else would have scraped a scorched scrap off a stove and binned it.",
+  "continuity_set": "Same 1839 Woburn workshop window as P2:04.1",
+  "camera_move": "Side medium angle watching the Explorer react and step cleanly out of frame past an iron bin",
+  "prompt_v04": "Premium 3D cartoon in HOS warm period palette. The Explorer releases one end of the rubber strip so it snaps briskly back into shape, flashes a delighted nod past an ordinary wooden rubbish pail on the floor, and steps gracefully out of frame Continuity: Same 1839 Woburn workshop window. Camera: Side medium angle watching the Explorer react and step cleanly out of frame past an iron bin. Warm cinematic lighting, stable illumination, zero flicker. No readable words, letters, dates, or numbers anywhere in frame. Silent picture. Continuous gentle motion through the final frame. The Explorer (exact match to attached Explorer reference: messy wavy brown hair, round thin gold glasses, teal long coat, gold atom pin, tan waistcoat, brown bow tie). No Orbit."
+ },
+ {
+  "id": "P2:04a",
+  "model": "flow_veo_3_1_lite_lower_priority",
+  "hold_s": 6.0,
+  "explorer": false,
+  "flags": [
+   "NAME:Goodyear",
+   "HANDLED:lifts/open",
+   "YEAR/PLACE_NOT_SELF_CONTAINED"
+  ],
+  "spoken": "Years of failed experiments had trained Goodyear to recognize the proof immediately.",
+  "continuity_set": "Same 1839 Woburn workshop bench as P2:04.2",
+  "camera_move": "Slow push-in on Goodyear holding the charred springy scrap toward bright winter window light",
+  "prompt_v04": "Premium 3D cartoon in HOS warm period palette. Goodyear lifts the charred, flexible rubber scrap up to the frosted window light, eyes widening in sudden recognition beside an open thick leather-bound notebook filled with inked sketch rows Continuity: Same 1839 Woburn workshop bench. Camera: Slow push-in on Goodyear holding the charred springy scrap toward bright winter window light. Warm cinematic lighting, stable illumination, zero flicker. No readable words, letters, dates, or numbers anywhere in frame. Silent picture. Continuous gentle motion through the final frame. No Explorer. No Orbit."
+ },
+ {
+  "id": "P2:03.1",
+  "model": "flow_veo_3_1_lite_lower_priority",
+  "hold_s": 4.8,
+  "explorer": false,
+  "flags": [
+   "NAME:Goodyear",
+   "YEAR/PLACE_NOT_SELF_CONTAINED"
+  ],
+  "spoken": "Then came five more years of testing to dial in the cure,",
+  "continuity_set": "1840s Goodyear curing room, warm brick hearth and wooden drying racks",
+  "camera_move": "Slow medium dolly across rows of neatly arranged rubber test strips waiting beside a brick curing oven",
+  "prompt_v04": "Premium 3D cartoon in HOS warm period palette. Across a long pine workbench, Goodyear lines up neat trays of sulfur-blended rubber strips of varying thicknesses beside a warm red-brick curing oven, refining his formula over five patient years Continuity: 1840s Goodyear curing room, warm brick hearth and wooden drying racks. Camera: Slow medium dolly across rows of neatly arranged rubber test strips waiting beside a brick curing oven. Warm cinematic lighting, stable illumination, zero flicker. No readable words, letters, dates, or numbers anywhere in frame. Silent picture. Continuous gentle motion through the final frame. No Explorer. No Orbit."
+ },
+ {
+  "id": "P2:03.2",
+  "model": "flow_veo_3_1_lite_lower_priority",
+  "hold_s": 5.14,
+  "explorer": false,
+  "flags": [
+   "DIAL",
+   "YEAR/PLACE_NOT_SELF_CONTAINED"
+  ],
+  "spoken": "baking the sulfur and white lead blend at 270 degrees Fahrenheit,",
+  "continuity_set": "Same 1840s curing room brick oven as P2:03.1",
+  "camera_move": "Close-up push as the heavy iron oven door swings slightly open beside a climbing brass thermometer dial",
+  "prompt_v04": "Premium 3D cartoon in HOS warm period palette. Inside the warm brick curing oven, sulfur-and-white-lead rubber strips bake steadily on an iron rack while the dark pointer needle on a plain brass thermometer dial climbs smoothly upward Continuity: Same 1840s curing room brick oven. Camera: Close-up push as the heavy iron oven door swings slightly open beside a climbing brass thermometer dial. Warm cinematic lighting, stable illumination, zero flicker. No readable words, letters, dates, or numbers anywhere in frame. Silent picture. Continuous gentle motion through the final frame. No Explorer. No Orbit."
+ },
+ {
+  "id": "P2:03.3",
+  "model": "flow_veo_3_1_lite_lower_priority",
+  "hold_s": 4.88,
+  "explorer": false,
+  "flags": [
+   "YEAR/PLACE_NOT_SELF_CONTAINED"
+  ],
+  "spoken": "about 132 Celsius, hotter than boiling water,",
+  "continuity_set": "Same 1840s curing room bench as P2:03.2",
+  "camera_move": "Medium side-by-side bench glide from a briskly boiling copper kettle to the hotter iron curing plate",
+  "prompt_v04": "Premium 3D cartoon in HOS warm period palette. A polished copper kettle puffs thick white steam at a rolling boil on one side of the hearth while just beside it the hotter iron curing chamber holds steady dry heat around its baking strips Continuity: Same 1840s curing room bench. Camera: Medium side-by-side bench glide from a briskly boiling copper kettle to the hotter iron curing plate. Warm cinematic lighting, stable illumination, zero flicker. No readable words, letters, dates, or numbers anywhere in frame. Silent picture. Continuous gentle motion through the final frame. No Explorer. No Orbit."
+ },
+ {
+  "id": "P2:03.4",
+  "model": "flow_veo_3_1_lite_lower_priority",
+  "hold_s": 4.6,
+  "explorer": false,
+  "flags": [
+   "YEAR/PLACE_NOT_SELF_CONTAINED"
+  ],
+  "spoken": "where raw rubber turns to runny syrup, yet vulcanized rubber",
+  "continuity_set": "Same 1840s curing room bench as P2:03.3",
+  "camera_move": "Tight macro top-down comparison across two warm iron dishes",
+  "prompt_v04": "Premium 3D cartoon in HOS warm period palette. On two side-by-side warm iron plates, a pale strip of untreated raw rubber collapses into glossy runny syrup while the dark vulcanised strip beside it holds its crisp firm shape untouched Continuity: Same 1840s curing room bench. Camera: Tight macro top-down comparison across two warm iron dishes. Warm cinematic lighting, stable illumination, zero flicker. No readable words, letters, dates, or numbers anywhere in frame. Silent picture. Continuous gentle motion through the final frame. No Explorer. No Orbit."
+ },
+ {
+  "id": "P2:03.5",
+  "model": "flow_veo_3_1_lite_lower_priority",
+  "hold_s": 4.22,
+  "explorer": false,
+  "flags": [
+   "NAME:Goodyear",
+   "HANDLED:pulls/stretches",
+   "YEAR/PLACE_NOT_SELF_CONTAINED"
+  ],
+  "spoken": "stays tough as leather, to win US Patent",
+  "continuity_set": "Same 1840s curing room bench as P2:03.4",
+  "camera_move": "Close-up pull-back as Goodyear's hands twist, stretch, and flex the finished dark rubber strip",
+  "prompt_v04": "Premium 3D cartoon in HOS warm period palette. Goodyear pulls and bends the cool dark vulcanised strip vigorously between both hands; it stretches smoothly like supple tough leather and snaps cleanly back flat without a single crack Continuity: Same 1840s curing room bench. Camera: Close-up pull-back as Goodyear's hands twist, stretch, and flex the finished dark rubber strip. Warm cinematic lighting, stable illumination, zero flicker. No readable words, letters, dates, or numbers anywhere in frame. Silent picture. Continuous gentle motion through the final frame. No Explorer. No Orbit."
+ },
+ {
+  "id": "P2:03.6",
+  "model": "flow_veo_3_1_lite_lower_priority",
+  "hold_s": 5.91,
+  "explorer": false,
+  "flags": [],
+  "spoken": "3633 in June 1844.",
+  "continuity_set": "1844 sunlit mahogany study desk with cured rubber sample",
+  "camera_move": "Slow elegant push-in onto a ribbon-tied cream parchment patent scroll with a red wax seal",
+  "prompt_v04": "Premium 3D cartoon in HOS warm period palette. On a sunlit wooden drafting desk beside a neat dark swatch of vulcanised rubber, a rolled cream parchment patent document tied with a burgundy ribbon and stamped with a blank red wax seal rests in golden window light Continuity: 1844 sunlit mahogany study desk with cured rubber sample. Camera: Slow elegant push-in onto a ribbon-tied cream parchment patent scroll with a red wax seal. Warm cinematic lighting, stable illumination, zero flicker. No readable words, letters, dates, or numbers anywhere in frame. Silent picture. Continuous gentle motion through the final frame. No Explorer. No Orbit."
+ },
+ {
+  "id": "P2:05.1",
+  "model": "flow_veo_3_1_lite_lower_priority",
+  "hold_s": 4.29,
+  "explorer": false,
+  "flags": [
+   "YEAR/PLACE_NOT_SELF_CONTAINED"
+  ],
+  "spoken": "Yet endless patent lawsuits drained him dry.",
+  "continuity_set": "1850s dim mahogany study desk, cool overcast window light",
+  "camera_move": "Slow sombre dolly across tall stacks of ribbon-tied legal folders and tipping brass scales",
+  "prompt_v04": "Premium 3D cartoon in HOS warm period palette. Tall messy stacks of cream parchment court bundles crowd an inventor's wooden desk while empty brass balance scales tip unevenly beside a worn inkwell and quill Continuity: 1850s dim mahogany study desk, cool overcast window light. Camera: Slow sombre dolly across tall stacks of ribbon-tied legal folders and tipping brass scales. Warm cinematic lighting, stable illumination, zero flicker. No readable words, letters, dates, or numbers anywhere in frame. Silent picture. Continuous gentle motion through the final frame. No Explorer. No Orbit."
+ },
+ {
+  "id": "P2:05.2",
+  "model": "flow_veo_3_1_lite_lower_priority",
+  "hold_s": 4.76,
+  "explorer": false,
+  "flags": [
+   "YEAR/PLACE_NOT_SELF_CONTAINED"
+  ],
+  "spoken": "Goodyear died in 1860, nearly $200,000 in debt,",
+  "continuity_set": "Same 1860 dim study room as P2:05.1",
+  "camera_move": "Gentle slow pull-back from a closed worn leather ledger and folded spectacles beside an empty chair",
+  "prompt_v04": "Premium 3D cartoon in HOS warm period palette. In quiet twilight, a thick worn leather account book lies closed beside folded wire spectacles on a bare wooden desk next to an empty wooden chair as dusk settles through the window Continuity: Same 1860 dim study room. Camera: Gentle slow pull-back from a closed worn leather ledger and folded spectacles beside an empty chair. Warm cinematic lighting, stable illumination, zero flicker. No readable words, letters, dates, or numbers anywhere in frame. Silent picture. Continuous gentle motion through the final frame. No Explorer. No Orbit."
+ },
+ {
+  "id": "P2:05.3",
+  "model": "flow_veo_3_1_lite_lower_priority",
+  "hold_s": 4.78,
+  "explorer": false,
+  "flags": [],
+  "spoken": "38 years before the Goodyear Tire and Rubber Company was founded",
+  "continuity_set": "Transition from 1860 autumn street to late-1890s American brick factory yard",
+  "camera_move": "Smooth gliding crane rise over autumn leaves blowing past timber eaves toward a warm sunlit red-brick factory",
+  "prompt_v04": "Premium 3D cartoon in HOS warm period palette. Golden autumn leaves drift across a quiet cobbled lane as the view glides smoothly forward into the sunlit brick courtyard of a bustling late-nineteenth-century American rubber works Continuity: Transition from 1860 autumn street to late-1890s American brick factory yard. Camera: Smooth gliding crane rise over autumn leaves blowing past timber eaves toward a warm sunlit red-brick factory. Warm cinematic lighting, stable illumination, zero flicker. No readable words, letters, dates, or numbers anywhere in frame. Silent picture. Continuous gentle motion through the final frame. No Explorer. No Orbit."
+ },
+ {
+  "id": "P2:05.4",
+  "model": "flow_veo_3_1_lite_lower_priority",
+  "hold_s": 4.05,
+  "explorer": false,
+  "flags": [
+   "YEAR/PLACE_NOT_SELF_CONTAINED"
+  ],
+  "spoken": "in 1898 and named in his honor.",
+  "continuity_set": "Same 1898 American brick factory workshop as P2:05.3",
+  "camera_move": "Medium tracking shot along a sunlit wooden rack of gleaming black vulcanised tyres",
+  "prompt_v04": "Premium 3D cartoon in HOS warm period palette. Inside a sunlit 1898 workshop, crisp newly moulded black vulcanised rubber carriage and motor tyres roll smoothly along a timber inspection rack in warm golden morning sun Continuity: Same 1898 American brick factory workshop. Camera: Medium tracking shot along a sunlit wooden rack of gleaming black vulcanised tyres. Warm cinematic lighting, stable illumination, zero flicker. No readable words, letters, dates, or numbers anywhere in frame. Silent picture. Continuous gentle motion through the final frame. No Explorer. No Orbit."
+ },
+ {
+  "id": "P2:05a.1",
+  "model": "flow_veo_3_1_lite_lower_priority",
+  "hold_s": 5.76,
+  "explorer": false,
+  "flags": [
+   "HANDLED:opening"
+  ],
+  "spoken": "Goodyear found his answer on a stove. 64 years later in",
+  "continuity_set": "1839 Woburn workshop cooling stove, soft twilight",
+  "camera_move": "Slow reverse dolly pulling away from the quiet dark cast-iron stove toward an open wooden doorway",
+  "prompt_v04": "Premium 3D cartoon in HOS warm period palette. In the quiet empty Woburn workshop, the cast-iron stove cools to soft charcoal grey while a single cured rubber strip rests on the bench beside a warm sunlit doorway opening ahead Continuity: 1839 Woburn workshop cooling stove, soft twilight. Camera: Slow reverse dolly pulling away from the quiet dark cast-iron stove toward an open wooden doorway. Warm cinematic lighting, stable illumination, zero flicker. No readable words, letters, dates, or numbers anywhere in frame. Silent picture. Continuous gentle motion through the final frame. No Explorer. No Orbit."
+ },
+ {
+  "id": "P2:05a.2",
+  "model": "flow_veo_3_1_lite_lower_priority",
+  "hold_s": 5.17,
+  "explorer": false,
+  "flags": [],
+  "spoken": "Paris, another discovery fell off a ladder and refused to break apart",
+  "continuity_set": "1903 sunlit Paris artist-chemist studio, tall windows and apothecary shelves",
+  "camera_move": "Smooth forward glide through the studio toward a tall wooden ladder leaning against glass-lined shelves",
+  "prompt_v04": "Premium 3D cartoon in HOS warm period palette. Sunlight streams through tall Parisian atelier windows across painted canvases, pigment jars, and tall wooden apothecary shelves where a round clear glass flask glints near the top of a wooden ladder Continuity: 1903 sunlit Paris artist-chemist studio, tall windows and apothecary shelves. Camera: Smooth forward glide through the studio toward a tall wooden ladder leaning against glass-lined shelves. Warm cinematic lighting, stable illumination, zero flicker. No readable words, letters, dates, or numbers anywhere in frame. Silent picture. Continuous gentle motion through the final frame. No Explorer. No Orbit."
+ },
+ {
+  "id": "P3:02.1",
+  "model": "flow_omni_1_2_flash",
+  "hold_s": 4.4,
+  "explorer": false,
+  "flags": [
+   "NAME:Bénédictus/Édouard"
+  ],
+  "spoken": "In 1903, French chemist and painter Édouard",
+  "continuity_set": "1903 sunlit Paris studio-laboratory filled with canvases, pigments, and tall apothecary shelves",
+  "camera_move": "Medium establishing glide past an easel and pigment jars toward Édouard Bénédictus",
+  "prompt_v04": "Premium 3D cartoon in HOS warm period palette. In a bright sunlit 1903 Paris studio-laboratory blending an artist's easel and glass chemistry shelves, French chemist and painter Édouard Bénédictus pauses at the foot of a tall wooden ladder Continuity: 1903 sunlit Paris studio-laboratory filled with canvases, pigments, and tall apothecary shelves. Camera: Medium establishing glide past an easel and pigment jars toward Édouard Bénédictus. Warm cinematic lighting, stable illumination, zero flicker. No readable words, letters, dates, or numbers anywhere in frame. Silent picture. Continuous gentle motion through the final frame. No Explorer. No Orbit."
+ },
+ {
+  "id": "P3:02.2",
+  "model": "flow_omni_1_2_flash",
+  "hold_s": 4.06,
+  "explorer": false,
+  "flags": [
+   "NAME:Bénédictus",
+   "HANDLED:reaching",
+   "YEAR/PLACE_NOT_SELF_CONTAINED"
+  ],
+  "spoken": "Benedictus was climbing a ladder in his Paris laboratory",
+  "continuity_set": "Same 1903 Paris studio-laboratory as P3:02.1",
+  "camera_move": "Low-angle upward tilt tracking Bénédictus climbing the wooden ladder toward the top shelf",
+  "prompt_v04": "Premium 3D cartoon in HOS warm period palette. Bénédictus climbs steadily up the tall wooden ladder, reaching his hand toward a row of sunlit clear round chemistry flasks arranged along the high mahogany shelf Continuity: Same 1903 Paris studio-laboratory. Camera: Low-angle upward tilt tracking Bénédictus climbing the wooden ladder toward the top shelf. Warm cinematic lighting, stable illumination, zero flicker. No readable words, letters, dates, or numbers anywhere in frame. Silent picture. Continuous gentle motion through the final frame. No Explorer. No Orbit."
+ },
+ {
+  "id": "P3:02.3",
+  "model": "flow_omni_1_2_flash",
+  "hold_s": 4.02,
+  "explorer": false,
+  "flags": [
+   "NAME:Bénédictus",
+   "YEAR/PLACE_NOT_SELF_CONTAINED"
+  ],
+  "spoken": "when he accidentally knocked a glass flask to the stone floor.",
+  "continuity_set": "Same 1903 Paris studio-laboratory as P3:02.2",
+  "camera_move": "Dynamic downward follow tracking the nudged glass flask falling toward pale stone flagstones",
+  "prompt_v04": "Premium 3D cartoon in HOS warm period palette. Bénédictus's coat cuff accidentally nudges a round clear glass flask off the high wooden shelf; it tips over the edge and plunges downward through a shaft of Paris sunlight toward the stone floor Continuity: Same 1903 Paris studio-laboratory. Camera: Dynamic downward follow tracking the nudged glass flask falling toward pale stone flagstones. Warm cinematic lighting, stable illumination, zero flicker. No readable words, letters, dates, or numbers anywhere in frame. Silent picture. Continuous gentle motion through the final frame. No Explorer. No Orbit."
+ },
+ {
+  "id": "P3:03.1",
+  "model": "flow_omni_1_2_flash",
+  "hold_s": 5.3,
+  "explorer": false,
+  "flags": [
+   "NAME:Bénédictus",
+   "YEAR/PLACE_NOT_SELF_CONTAINED"
+  ],
+  "spoken": "Imagine hearing glass crash beside your boots and bracing for razor shards.",
+  "continuity_set": "Same 1903 Paris stone floor beside Bénédictus's leather boots",
+  "camera_move": "Dramatic low floor-level slow-motion push-in right beside leather boots",
+  "prompt_v04": "Premium 3D cartoon in HOS warm period palette. The round clear glass flask strikes the pale stone flagstones beside leather boots; a luminous branching spiderweb of silver cracks races instantly across the glass surface without a single flying shard Continuity: Same 1903 Paris stone floor beside Bénédictus's leather boots. Camera: Dramatic low floor-level slow-motion push-in right beside leather boots. Warm cinematic lighting, stable illumination, zero flicker. No readable words, letters, dates, or numbers anywhere in frame. Silent picture. Continuous gentle motion through the final frame. No Explorer. No Orbit."
+ },
+ {
+  "id": "P3:03.2",
+  "model": "flow_omni_1_2_flash",
+  "hold_s": 4.1,
+  "explorer": false,
+  "flags": [
+   "YEAR/PLACE_NOT_SELF_CONTAINED"
+  ],
+  "spoken": "What would you see when you look down? The flask had",
+  "continuity_set": "Same 1903 Paris stone floor as P3:03.1",
+  "camera_move": "High top-down POV tilt looking straight down from ladder height onto the intact cracked flask",
+  "prompt_v04": "Premium 3D cartoon in HOS warm period palette. Looking straight down beside the leather boots, the fallen round flask sits completely whole in its curved silhouette on the stone floor, shimmering with fine spiderweb fractures and zero loose splinters around it Continuity: Same 1903 Paris stone floor. Camera: High top-down POV tilt looking straight down from ladder height onto the intact cracked flask. Warm cinematic lighting, stable illumination, zero flicker. No readable words, letters, dates, or numbers anywhere in frame. Silent picture. Continuous gentle motion through the final frame. No Explorer. No Orbit."
+ },
+ {
+  "id": "P3:03a",
+  "model": "flow_omni_1_2_flash",
+  "hold_s": 5.98,
+  "explorer": false,
+  "flags": [
+   "NAME:Bénédictus",
+   "HANDLED:lifts/place",
+   "YEAR/PLACE_NOT_SELF_CONTAINED"
+  ],
+  "spoken": "fractured into a dense spiderweb, yet every piece stayed glued neatly in place.",
+  "continuity_set": "Same 1903 Paris studio window as P3:03.2",
+  "camera_move": "Close-up gentle rotation as Bénédictus lifts the cracked flask against sunlit window glass",
+  "prompt_v04": "Premium 3D cartoon in HOS warm period palette. Bénédictus's hand gently lifts the spiderwebbed round glass flask into bright window light and turns it slowly; hundreds of tiny fractured facets glint brightly while every single piece stays bonded cleanly in place Continuity: Same 1903 Paris studio window. Camera: Close-up gentle rotation as Bénédictus lifts the cracked flask against sunlit window glass. Warm cinematic lighting, stable illumination, zero flicker. No readable words, letters, dates, or numbers anywhere in frame. Silent picture. Continuous gentle motion through the final frame. No Explorer. No Orbit."
+ },
+ {
+  "id": "P3:03b.1",
+  "model": "flow_veo_3_1_lite_lower_priority",
+  "hold_s": 4.34,
+  "explorer": false,
+  "flags": [
+   "NAME:Bénédictus",
+   "YEAR/PLACE_NOT_SELF_CONTAINED"
+  ],
+  "spoken": "Checking his notes, Benedictus solved the mystery.",
+  "continuity_set": "Same 1903 Paris laboratory desk as P3:03a",
+  "camera_move": "Medium over-the-shoulder push as Bénédictus turns pages of his open laboratory notebook",
+  "prompt_v04": "Premium 3D cartoon in HOS warm period palette. At his sunlit wooden desk, Bénédictus turns the crisp cream pages of a thick leather-bound chemistry notebook with his finger while the intact spiderwebbed flask rests quietly beside his inkwell Continuity: Same 1903 Paris laboratory desk. Camera: Medium over-the-shoulder push as Bénédictus turns pages of his open laboratory notebook. Warm cinematic lighting, stable illumination, zero flicker. No readable words, letters, dates, or numbers anywhere in frame. Silent picture. Continuous gentle motion through the final frame. No Explorer. No Orbit."
+ },
+ {
+  "id": "P3:03b.2",
+  "model": "flow_veo_3_1_lite_lower_priority",
+  "hold_s": 5.37,
+  "explorer": false,
+  "flags": [
+   "NAME:Bénédictus",
+   "HANDLED:open",
+   "YEAR/PLACE_NOT_SELF_CONTAINED"
+  ],
+  "spoken": "The flask had once held collodion, a liquid solution of cellulose nitrate.",
+  "continuity_set": "Same 1903 Paris laboratory desk as P3:03b.1",
+  "camera_move": "Tight close-up glide onto a small corked glass bottle of thick clear syrupy liquid beside the cracked flask",
+  "prompt_v04": "Premium 3D cartoon in HOS warm period palette. Beside the open notebook sits a small corked apothecary bottle of clear glossy syrupy liquid; Bénédictus tilts it gently so the slow viscous liquid swirls smoothly along the glass wall Continuity: Same 1903 Paris laboratory desk. Camera: Tight close-up glide onto a small corked glass bottle of thick clear syrupy liquid beside the cracked flask. Warm cinematic lighting, stable illumination, zero flicker. No readable words, letters, dates, or numbers anywhere in frame. Silent picture. Continuous gentle motion through the final frame. No Explorer. No Orbit."
+ },
+ {
+  "id": "P3:03c",
+  "model": "flow_omni_1_2_flash",
+  "hold_s": 5.91,
+  "explorer": false,
+  "flags": [
+   "YEAR/PLACE_NOT_SELF_CONTAINED"
+  ],
+  "spoken": "Its solvent had evaporated, leaving an invisible plastic skin clinging inside the glass.",
+  "continuity_set": "Same 1903 Paris laboratory bench as P3:03b.2",
+  "camera_move": "Extreme macro slow glide peering into the mouth and inner curved wall of the cracked flask",
+  "prompt_v04": "Premium 3D cartoon in HOS warm period palette. Inside the fractured round glass wall, a thin translucent clear plastic membrane clings seamlessly across the inner glass cracks, catching a delicate warm sheen of sunlight as it binds every shard tight Continuity: Same 1903 Paris laboratory bench. Camera: Extreme macro slow glide peering into the mouth and inner curved wall of the cracked flask. Warm cinematic lighting, stable illumination, zero flicker. No readable words, letters, dates, or numbers anywhere in frame. Silent picture. Continuous gentle motion through the final frame. No Explorer. No Orbit."
+ },
+ {
+  "id": "P3:03d.1",
+  "model": "flow_veo_3_1_lite_lower_priority",
+  "hold_s": 4.02,
+  "explorer": false,
+  "flags": [
+   "NAME:Bénédictus",
+   "HANDLED:ties",
+   "YEAR/PLACE_NOT_SELF_CONTAINED"
+  ],
+  "spoken": "He labeled the cracked flask and set it on a shelf,",
+  "continuity_set": "Same 1903 Paris laboratory shelf as P3:03c",
+  "camera_move": "Medium close-up following Bénédictus tying a small blank cream tag around the flask neck and lifting it onto a high shelf",
+  "prompt_v04": "Premium 3D cartoon in HOS warm period palette. Bénédictus ties a small unlettered cream paper tag with twine around the cracked flask's neck and sets it carefully onto an upper wooden laboratory shelf Continuity: Same 1903 Paris laboratory shelf. Camera: Medium close-up following Bénédictus tying a small blank cream tag around the flask neck and lifting it onto a high shelf. Warm cinematic lighting, stable illumination, zero flicker. No readable words, letters, dates, or numbers anywhere in frame. Silent picture. Continuous gentle motion through the final frame. No Explorer. No Orbit."
+ },
+ {
+  "id": "P3:03d.2",
+  "model": "flow_veo_3_1_lite_lower_priority",
+  "hold_s": 4.0,
+  "explorer": false,
+  "flags": [
+   "YEAR/PLACE_NOT_SELF_CONTAINED"
+  ],
+  "spoken": "where it sat untouched for six years. Then,",
+  "continuity_set": "Same high 1903-1909 Paris laboratory shelf as P3:03d.1",
+  "camera_move": "Locked slow push-in on the untouched shelved flask as warm summer light shifts smoothly to cool winter dusk and golden spring",
+  "prompt_v04": "Premium 3D cartoon in HOS warm period palette. Resting undisturbed on the high timber shelf, the tagged spiderwebbed flask collects fine drifting dust motes as warm golden sunbeams sweep steadily into cool winter shadows across six quiet years Continuity: Same high 1903-1909 Paris laboratory shelf. Camera: Locked slow push-in on the untouched shelved flask as warm summer light shifts smoothly to cool winter dusk and golden spring. Warm cinematic lighting, stable illumination, zero flicker. No readable words, letters, dates, or numbers anywhere in frame. Silent picture. Continuous gentle motion through the final frame. No Explorer. No Orbit."
+ },
+ {
+  "id": "P3:03e.1",
+  "model": "flow_veo_3_1_lite_lower_priority",
+  "hold_s": 5.23,
+  "explorer": false,
+  "flags": [
+   "HANDLED:open"
+  ],
+  "spoken": "in 1909, after reading about motorists grievously cut by shattering",
+  "continuity_set": "1909 Paris tree-lined cobbled boulevard in crisp afternoon daylight",
+  "camera_move": "Medium side tracking shot of an early brass-headlamp open motorcar braking suddenly on wet cobbles",
+  "prompt_v04": "Premium 3D cartoon in HOS warm period palette. On a 1909 Parisian cobbled boulevard, an early open-top vintage motorcar brakes sharply beside a kerb; its flat front glass windscreen snaps into jagged loose shards tumbling onto the bonnet, with no people injured on screen Continuity: 1909 Paris tree-lined cobbled boulevard in crisp afternoon daylight. Camera: Medium side tracking shot of an early brass-headlamp open motorcar braking suddenly on wet cobbles. Warm cinematic lighting, stable illumination, zero flicker. No readable words, letters, dates, or numbers anywhere in frame. Silent picture. Continuous gentle motion through the final frame. No Explorer. No Orbit."
+ },
+ {
+  "id": "P3:03e.2",
+  "model": "flow_veo_3_1_lite_lower_priority",
+  "hold_s": 5.83,
+  "explorer": false,
+  "flags": [
+   "NAME:Bénédictus",
+   "HANDLED:lowers",
+   "YEAR/PLACE_NOT_SELF_CONTAINED"
+  ],
+  "spoken": "windscreens in Paris car crashes, Benedictus remembered that flask. He pressed",
+  "continuity_set": "Same 1909 Paris studio-laboratory as P3:03d.2",
+  "camera_move": "Medium tilt up from Bénédictus lowering a folded blank-print broadsheet paper toward the cracked flask high on the shelf",
+  "prompt_v04": "Premium 3D cartoon in HOS warm period palette. Back in his sunlit Paris studio, Bénédictus lowers a folded cream newspaper on his desk and looks sharply upward toward the dusty spiderwebbed flask sitting high on the timber shelf Continuity: Same 1909 Paris studio-laboratory. Camera: Medium tilt up from Bénédictus lowering a folded blank-print broadsheet paper toward the cracked flask high on the shelf. Warm cinematic lighting, stable illumination, zero flicker. No readable words, letters, dates, or numbers anywhere in frame. Silent picture. Continuous gentle motion through the final frame. No Explorer. No Orbit."
+ },
+ {
+  "id": "P3:04",
+  "model": "flow_veo_3_1_lite_lower_priority",
+  "hold_s": 5.95,
+  "explorer": false,
+  "flags": [
+   "NAME:Bénédictus",
+   "HANDLED:lowers/press"
+  ],
+  "spoken": "a celluloid sheet between two glass panes, naming the sandwich triplex.",
+  "continuity_set": "1909 Paris workshop drafting table, warm sunlight",
+  "camera_move": "Close-up push-in as gloved hands lower two clear glass panes around a thin celluloid sheet under a brass warm press",
+  "prompt_v04": "Premium 3D cartoon in HOS warm period palette. On a sunlit 1909 Paris drafting bench, Bénédictus sandwiches a thin translucent celluloid sheet cleanly between two flat clear glass panes and lowers a warm cast-iron screw press down onto the three-layer glass sandwich Continuity: 1909 Paris workshop drafting table, warm sunlight. Camera: Close-up push-in as gloved hands lower two clear glass panes around a thin celluloid sheet under a brass warm press. Warm cinematic lighting, stable illumination, zero flicker. No readable words, letters, dates, or numbers anywhere in frame. Silent picture. Continuous gentle motion through the final frame. No Explorer. No Orbit."
+ },
+ {
+  "id": "P3:04a",
+  "model": "flow_veo_3_1_lite_lower_priority",
+  "hold_s": 6.0,
+  "explorer": false,
+  "flags": [
+   "HANDLED:presses"
+  ],
+  "spoken": "He filed his French patent in August 1909 and founded his company in 1911.",
+  "continuity_set": "1909 Paris patent desk dissolving cleanly to 1911 sunlit Paris glass workshop front",
+  "camera_move": "Close-up on a brass wax seal stamping a blank parchment dossier, gliding through a doorway into a freshly painted small glassworks",
+  "prompt_v04": "Premium 3D cartoon in HOS warm period palette. A heavy brass stamp presses neatly onto a ribbon-tied cream French patent dossier on a polished desk, then the view glides into a bright 1911 Parisian glass workshop filled with neat racks of clear laminated panes Continuity: 1909 Paris patent desk dissolving cleanly to 1911 sunlit Paris glass workshop front. Camera: Close-up on a brass wax seal stamping a blank parchment dossier, gliding through a doorway into a freshly painted small glassworks. Warm cinematic lighting, stable illumination, zero flicker. No readable words, letters, dates, or numbers anywhere in frame. Silent picture. Continuous gentle motion through the final frame. No Explorer. No Orbit."
+ },
+ {
+  "id": "P3:04b.1",
+  "model": "flow_veo_3_1_lite_lower_priority",
+  "hold_s": 5.05,
+  "explorer": false,
+  "flags": [
+   "HANDLED:open",
+   "YEAR/PLACE_NOT_SELF_CONTAINED"
+  ],
+  "spoken": "Because early glass was costly, car makers hesitated,",
+  "continuity_set": "Early-1910s European motorcar workshop, warm window light",
+  "camera_move": "Medium dolly past a vintage touring car chassis as an inspector shakes his head over a thick glass pane",
+  "prompt_v04": "Premium 3D cartoon in HOS warm period palette. In an early-1910s motor workshop, a craftsman holding a heavy laminated glass pane beside an open brass-radiator car frame pauses while a sceptical coachbuilder points at a tall stack of coins Continuity: Early-1910s European motorcar workshop, warm window light. Camera: Medium dolly past a vintage touring car chassis as an inspector shakes his head over a thick glass pane. Warm cinematic lighting, stable illumination, zero flicker. No readable words, letters, dates, or numbers anywhere in frame. Silent picture. Continuous gentle motion through the final frame. No Explorer. No Orbit."
+ },
+ {
+  "id": "P3:04b.2",
+  "model": "flow_veo_3_1_lite_lower_priority",
+  "hold_s": 4.6,
+  "explorer": false,
+  "flags": [
+   "YEAR/PLACE_NOT_SELF_CONTAINED"
+  ],
+  "spoken": "so triplex saw its first mass use protecting eyes in World War I",
+  "continuity_set": "1910s timber field supply bench, muted warm daylight (no gore or combat)",
+  "camera_move": "Close-up slow push onto a pair of period olive-canvas gas masks resting peacefully on a wooden supply table",
+  "prompt_v04": "Premium 3D cartoon in HOS warm period palette. On a neat wooden equipment table, period canvas World War One gas masks rest calmly in warm angled light, their twin circular laminated glass eyepieces gleaming intact and clear Continuity: 1910s timber field supply bench, muted warm daylight (no gore or combat). Camera: Close-up slow push onto a pair of period olive-canvas gas masks resting peacefully on a wooden supply table. Warm cinematic lighting, stable illumination, zero flicker. No readable words, letters, dates, or numbers anywhere in frame. Silent picture. Continuous gentle motion through the final frame. No Explorer. No Orbit."
+ },
+ {
+  "id": "P3:04b.3",
+  "model": "flow_veo_3_1_lite_lower_priority",
+  "hold_s": 4.06,
+  "explorer": false,
+  "flags": [
+   "YEAR/PLACE_NOT_SELF_CONTAINED"
+  ],
+  "spoken": "gas masks before becoming standard in modern windscreens.",
+  "continuity_set": "Sunlit tree-lined avenue, golden afternoon light",
+  "camera_move": "Smooth forward glide along a gleaming curved motorcar windscreen reflecting blue sky and golden leaves",
+  "prompt_v04": "Premium 3D cartoon in HOS warm period palette. A clean curved automotive windscreen gleams smoothly in warm afternoon sun on a classic touring car cruising gently down a sunlit tree-lined boulevard, showing laminated safety glass in everyday life Continuity: Sunlit tree-lined avenue, golden afternoon light. Camera: Smooth forward glide along a gleaming curved motorcar windscreen reflecting blue sky and golden leaves. Warm cinematic lighting, stable illumination, zero flicker. No readable words, letters, dates, or numbers anywhere in frame. Silent picture. Continuous gentle motion through the final frame. No Explorer. No Orbit."
+ },
+ {
+  "id": "P3:04c.1",
+  "model": "flow_veo_3_1_lite_lower_priority",
+  "hold_s": 4.05,
+  "explorer": false,
+  "flags": [
+   "RESISTOR",
+   "YEAR/PLACE_NOT_SELF_CONTAINED"
+  ],
+  "spoken": "Three accidents, three breakthroughs. Case",
+  "continuity_set": "Warm sunlit mahogany studio showcase desk",
+  "camera_move": "Slow lateral dolly across three iconic discovery props arranged side by side",
+  "prompt_v04": "Premium 3D cartoon in HOS warm period palette. On a sunlit wooden showcase table, the oversized colour-banded resistor, the dark leather-tough vulcanised rubber strip, and the spiderwebbed round glass flask rest side by side in golden light Continuity: Warm sunlit mahogany studio showcase desk. Camera: Slow lateral dolly across three iconic discovery props arranged side by side. Warm cinematic lighting, stable illumination, zero flicker. No readable words, letters, dates, or numbers anywhere in frame. Silent picture. Continuous gentle motion through the final frame. No Explorer. No Orbit."
+ },
+ {
+  "id": "P3:04c.2",
+  "model": "flow_veo_3_1_lite_lower_priority",
+  "hold_s": 4.42,
+  "explorer": false,
+  "flags": [
+   "HANDLED:slides",
+   "YEAR/PLACE_NOT_SELF_CONTAINED"
+  ],
+  "spoken": "closed? Not yet, because our fourth mistake sat forgotten",
+  "continuity_set": "Same showcase desk transitioning into cool shadowed London lab shelf",
+  "camera_move": "Continuous glide from the sunlit trio into cool dusty shadow toward a solitary glass Petri dish",
+  "prompt_v04": "Premium 3D cartoon in HOS warm period palette. The camera slides smoothly past the sunlit inventions into a quiet shadowed wooden shelf where a forgotten round glass Petri dish rests beneath soft drifting dust motes Continuity: Same showcase desk transitioning into cool shadowed London lab shelf. Camera: Continuous glide from the sunlit trio into cool dusty shadow toward a solitary glass Petri dish. Warm cinematic lighting, stable illumination, zero flicker. No readable words, letters, dates, or numbers anywhere in frame. Silent picture. Continuous gentle motion through the final frame. No Explorer. No Orbit."
+ },
+ {
+  "id": "P3:04c.3",
+  "model": "flow_veo_3_1_lite_lower_priority",
+  "hold_s": 4.03,
+  "explorer": false,
+  "flags": [
+   "YEAR/PLACE_NOT_SELF_CONTAINED"
+  ],
+  "spoken": "for 12 years before anyone proved it could save a single life",
+  "continuity_set": "Same shadowed wooden lab shelf as P3:04c.2",
+  "camera_move": "Tight slow push-in onto the glass Petri dish beside a dust-coated bound medical journal",
+  "prompt_v04": "Premium 3D cartoon in HOS warm period palette. Dust settles gently across the glass lid of the lone Petri dish and an unopened burgundy medical journal beside it, hinting at twelve silent years waiting for proof Continuity: Same shadowed wooden lab shelf. Camera: Tight slow push-in onto the glass Petri dish beside a dust-coated bound medical journal. Warm cinematic lighting, stable illumination, zero flicker. No readable words, letters, dates, or numbers anywhere in frame. Silent picture. Continuous gentle motion through the final frame. No Explorer. No Orbit."
+ },
+ {
+  "id": "P4:02.1",
+  "model": "flow_veo_3_1_lite_lower_priority",
+  "hold_s": 6.0,
+  "explorer": false,
+  "flags": [
+   "NAME:Alexander/Fleming",
+   "HANDLED:open/pour/tie"
+  ],
+  "spoken": "On the 3rd of September 1928, Scottish bacteriologist Alexander Fleming",
+  "continuity_set": "September 1928 St Mary's Hospital basement laboratory in London, warm sunlit window",
+  "camera_move": "Medium establishing push-in as Alexander Fleming enters his cluttered basement lab",
+  "prompt_v04": "Premium 3D cartoon in HOS warm period palette. Sunbeams pour through a tall open basement window at St Mary's Hospital in London as Scottish bacteriologist Alexander Fleming in tweed jacket and bow tie steps into his untidy laboratory lined with stacked glass dishes Continuity: September 1928 St Mary's Hospital basement laboratory in London, warm sunlit window. Camera: Medium establishing push-in as Alexander Fleming enters his cluttered basement lab. Warm cinematic lighting, stable illumination, zero flicker. No readable words, letters, dates, or numbers anywhere in frame. Silent picture. Continuous gentle motion through the final frame. No Explorer. No Orbit."
+ },
+ {
+  "id": "P4:02.2",
+  "model": "flow_veo_3_1_lite_lower_priority",
+  "hold_s": 5.92,
+  "explorer": false,
+  "flags": [
+   "NAME:Fleming",
+   "HANDLED:open/sets down",
+   "YEAR/PLACE_NOT_SELF_CONTAINED"
+  ],
+  "spoken": "returned from holiday to his untidy laboratory at St. Mary's Hospital in London.",
+  "continuity_set": "Same 1928 St Mary's Hospital basement lab as P4:02.1",
+  "camera_move": "Smooth lateral pan following Fleming setting down his leather bag beside tall messy stacks of Petri dishes",
+  "prompt_v04": "Premium 3D cartoon in HOS warm period palette. Fleming sets down his leather holiday satchel beside a cluttered wooden bench piled high with glass culture dishes, brass microscopes, and open trays near the breezy window Continuity: Same 1928 St Mary's Hospital basement lab. Camera: Smooth lateral pan following Fleming setting down his leather bag beside tall messy stacks of Petri dishes. Warm cinematic lighting, stable illumination, zero flicker. No readable words, letters, dates, or numbers anywhere in frame. Silent picture. Continuous gentle motion through the final frame. No Explorer. No Orbit."
+ },
+ {
+  "id": "P4:02a.1",
+  "model": "flow_veo_3_1_lite_lower_priority",
+  "hold_s": 5.82,
+  "explorer": false,
+  "flags": [
+   "NAME:Fleming",
+   "HANDLED:lift",
+   "YEAR/PLACE_NOT_SELF_CONTAINED"
+  ],
+  "spoken": "Sorting culture plates of Staphylococcus bacteria, he spotted one open",
+  "continuity_set": "Same 1928 St Mary's Hospital lab bench as P4:02.2",
+  "camera_move": "Close-up overhead angle on Fleming's hands inspecting stacked glass culture dishes",
+  "prompt_v04": "Premium 3D cartoon in HOS warm period palette. Fleming's hands lift clear glass culture plates one by one from a tall wooden tray, checking pale amber agar discs speckled with tiny faceless golden bacterial dots before setting them toward a wash basin Continuity: Same 1928 St Mary's Hospital lab bench. Camera: Close-up overhead angle on Fleming's hands inspecting stacked glass culture dishes. Warm cinematic lighting, stable illumination, zero flicker. No readable words, letters, dates, or numbers anywhere in frame. Silent picture. Continuous gentle motion through the final frame. No Explorer. No Orbit."
+ },
+ {
+  "id": "P4:02a.2",
+  "model": "flow_veo_3_1_lite_lower_priority",
+  "hold_s": 5.8,
+  "explorer": false,
+  "flags": [
+   "NAME:Fleming",
+   "HANDLED:lifting",
+   "YEAR/PLACE_NOT_SELF_CONTAINED"
+  ],
+  "spoken": "dish contaminated by a speck of blue-green Penicillium mold.",
+  "continuity_set": "Same 1928 St Mary's Hospital lab bench as P4:02a.1",
+  "camera_move": "Tight push-in as Fleming halts mid-motion, holding one open glass dish up toward the sunlit window",
+  "prompt_v04": "Premium 3D cartoon in HOS warm period palette. Fleming pauses suddenly, lifting one slightly uncovered glass Petri dish into bright sunlight where a distinct fuzzy blue-green speck of Penicillium mould grows near its rim Continuity: Same 1928 St Mary's Hospital lab bench. Camera: Tight push-in as Fleming halts mid-motion, holding one open glass dish up toward the sunlit window. Warm cinematic lighting, stable illumination, zero flicker. No readable words, letters, dates, or numbers anywhere in frame. Silent picture. Continuous gentle motion through the final frame. No Explorer. No Orbit."
+ },
+ {
+  "id": "P4:02b",
+  "model": "flow_veo_3_1_lite_lower_priority",
+  "hold_s": 6.0,
+  "explorer": false,
+  "flags": [
+   "YEAR/PLACE_NOT_SELF_CONTAINED"
+  ],
+  "spoken": "Around the mold stretched a clear halo where every nearby bacterium had dissolved.",
+  "continuity_set": "Same open glass Petri dish from P4:02a.2",
+  "camera_move": "Extreme macro slow push-in centered on the blue-green mould colony and its crystal-clear halo",
+  "prompt_v04": "Premium 3D cartoon in HOS warm period palette. Around the soft fuzzy blue-green mould colony on the amber agar surface, a crystal-clear transparent circular halo expands gently as nearby tiny faceless golden bacterial spheres fade cleanly away Continuity: Same open glass Petri dish. Camera: Extreme macro slow push-in centered on the blue-green mould colony and its crystal-clear halo. Warm cinematic lighting, stable illumination, zero flicker. No readable words, letters, dates, or numbers anywhere in frame. Silent picture. Continuous gentle motion through the final frame. No Explorer. No Orbit."
+ },
+ {
+  "id": "P4:02c.1",
+  "model": "flow_veo_3_1_lite_lower_priority",
+  "hold_s": 4.86,
+  "explorer": false,
+  "flags": [
+   "NAME:Fleming",
+   "HANDLED:dropping",
+   "YEAR/PLACE_NOT_SELF_CONTAINED"
+  ],
+  "spoken": "Instead of binning it, Fleming tested its antibacterial juice,",
+  "continuity_set": "Same 1928 St Mary's Hospital lab bench as P4:02b",
+  "camera_move": "Medium close-up of Fleming drawing pale mould broth into a glass pipette above a wooden test-tube rack",
+  "prompt_v04": "Premium 3D cartoon in HOS warm period palette. Instead of dropping the dish into the wash tray, Fleming carefully draws golden mould broth up a slender glass pipette and drips it gently into clear glass test tubes Continuity: Same 1928 St Mary's Hospital lab bench. Camera: Medium close-up of Fleming drawing pale mould broth into a glass pipette above a wooden test-tube rack. Warm cinematic lighting, stable illumination, zero flicker. No readable words, letters, dates, or numbers anywhere in frame. Silent picture. Continuous gentle motion through the final frame. No Explorer. No Orbit."
+ },
+ {
+  "id": "P4:02c.2",
+  "model": "flow_veo_3_1_lite_lower_priority",
+  "hold_s": 4.29,
+  "explorer": false,
+  "flags": [
+   "NAME:Fleming",
+   "YEAR/PLACE_NOT_SELF_CONTAINED"
+  ],
+  "spoken": "named it penicillin, and published his paper in the British Journal",
+  "continuity_set": "Same 1928-1929 St Mary's Hospital bench as P4:02c.1",
+  "camera_move": "Close-up side glide from a clear broth flask to Fleming's fountain pen writing on cream paper",
+  "prompt_v04": "Premium 3D cartoon in HOS warm period palette. Beside a labelled-free clear broth flask and Petri dish, Fleming's fountain pen glides cleanly across crisp cream manuscript sheets bound for scientific publication Continuity: Same 1928-1929 St Mary's Hospital bench. Camera: Close-up side glide from a clear broth flask to Fleming's fountain pen writing on cream paper. Warm cinematic lighting, stable illumination, zero flicker. No readable words, letters, dates, or numbers anywhere in frame. Silent picture. Continuous gentle motion through the final frame. No Explorer. No Orbit."
+ },
+ {
+  "id": "P4:02c.3",
+  "model": "flow_veo_3_1_lite_lower_priority",
+  "hold_s": 4.55,
+  "explorer": false,
+  "flags": [],
+  "spoken": "of Experimental Pathology in June 1929.",
+  "continuity_set": "1929 London medical library table, warm window light",
+  "camera_move": "Slow push-in onto a freshly bound dark-cloth medical journal placed squarely on a polished oak desk",
+  "prompt_v04": "Premium 3D cartoon in HOS warm period palette. A neatly bound dark-cloth medical journal is set squarely down onto an oak library reading table beside folded spectacles, catching clean afternoon sunlight Continuity: 1929 London medical library table, warm window light. Camera: Slow push-in onto a freshly bound dark-cloth medical journal placed squarely on a polished oak desk. Warm cinematic lighting, stable illumination, zero flicker. No readable words, letters, dates, or numbers anywhere in frame. Silent picture. Continuous gentle motion through the final frame. No Explorer. No Orbit."
+ },
+ {
+  "id": "P4:03.1",
+  "model": "flow_veo_3_1_lite_lower_priority",
+  "hold_s": 4.35,
+  "explorer": false,
+  "flags": [
+   "YEAR/PLACE_NOT_SELF_CONTAINED"
+  ],
+  "spoken": "However, popular legends skip what happened next.",
+  "continuity_set": "Same 1929 London medical library as P4:02c.3",
+  "camera_move": "Slow pull-back as a hand slides the bound medical journal high onto a tall wooden library shelf",
+  "prompt_v04": "Premium 3D cartoon in HOS warm period palette. The dark-cloth medical journal is slid quietly into a tight row of tall leather volumes on a high oak library shelf as warm light dims softly around it Continuity: Same 1929 London medical library. Camera: Slow pull-back as a hand slides the bound medical journal high onto a tall wooden library shelf. Warm cinematic lighting, stable illumination, zero flicker. No readable words, letters, dates, or numbers anywhere in frame. Silent picture. Continuous gentle motion through the final frame. No Explorer. No Orbit."
+ },
+ {
+  "id": "P4:03.2",
+  "model": "flow_veo_3_1_lite_lower_priority",
+  "hold_s": 4.71,
+  "explorer": false,
+  "flags": [
+   "YEAR/PLACE_NOT_SELF_CONTAINED"
+  ],
+  "spoken": "Fleming could not purify or stabilize penicillin in bulk.",
+  "continuity_set": "1930s London laboratory bench, muted cool daylight",
+  "camera_move": "Close-up push on a glass flask of pale yellow penicillin broth turning cloudy and inert on a bench",
+  "prompt_v04": "Premium 3D cartoon in HOS warm period palette. On a quiet laboratory bench, a small glass flask of delicate amber mould extract turns faintly cloudy as tiny droplets condense on its neck, showing how quickly the raw broth broke down before purification Continuity: 1930s London laboratory bench, muted cool daylight. Camera: Close-up push on a glass flask of pale yellow penicillin broth turning cloudy and inert on a bench. Warm cinematic lighting, stable illumination, zero flicker. No readable words, letters, dates, or numbers anywhere in frame. Silent picture. Continuous gentle motion through the final frame. No Explorer. No Orbit."
+ },
+ {
+  "id": "P4:03.3",
+  "model": "flow_veo_3_1_lite_lower_priority",
+  "hold_s": 4.01,
+  "explorer": false,
+  "flags": [
+   "YEAR/PLACE_NOT_SELF_CONTAINED"
+  ],
+  "spoken": "For over a decade, his paper gathered dust.",
+  "continuity_set": "Same oak library shelf as P4:03.1",
+  "camera_move": "Locked slow push-in as beams of sunlight sweep repeatedly across the dusty journal spine",
+  "prompt_v04": "Premium 3D cartoon in HOS warm period palette. High on the quiet oak shelf, soft shafts of golden window light sweep steadily across the untouched dark-cloth journal as fine dust motes drift slowly down through the air Continuity: Same oak library shelf. Camera: Locked slow push-in as beams of sunlight sweep repeatedly across the dusty journal spine. Warm cinematic lighting, stable illumination, zero flicker. No readable words, letters, dates, or numbers anywhere in frame. Silent picture. Continuous gentle motion through the final frame. No Explorer. No Orbit."
+ },
+ {
+  "id": "P4:04.1",
+  "model": "flow_omni_1_2_flash",
+  "hold_s": 4.49,
+  "explorer": false,
+  "flags": [
+   "NAME:William"
+  ],
+  "spoken": "Then, at Oxford's Sir William Dunn School of Pathology,",
+  "continuity_set": "1940 Oxford Sir William Dunn School of Pathology laboratory, warm stone arches and glass flasks",
+  "camera_move": "Medium establishing glide through warm sunlit Oxford lab windows onto a bustling chemistry bench",
+  "prompt_v04": "Premium 3D cartoon in HOS warm period palette. Inside Oxford's stone-walled pathology laboratory, glass culture flasks, tall glass extraction columns, and brass clamps gleam in warm afternoon sunlight as three focused scientists gather around a busy timber bench Continuity: 1940 Oxford Sir William Dunn School of Pathology laboratory, warm stone arches and glass flasks. Camera: Medium establishing glide through warm sunlit Oxford lab windows onto a bustling chemistry bench. Warm cinematic lighting, stable illumination, zero flicker. No readable words, letters, dates, or numbers anywhere in frame. Silent picture. Continuous gentle motion through the final frame. No Explorer. No Orbit."
+ },
+ {
+  "id": "P4:04.2",
+  "model": "flow_omni_1_2_flash",
+  "hold_s": 4.22,
+  "explorer": false,
+  "flags": [
+   "NAME:Chain/Ernst/Florey/Howard",
+   "YEAR/PLACE_NOT_SELF_CONTAINED"
+  ],
+  "spoken": "pathologist Howard Florey, biochemist Ernst Chain,",
+  "continuity_set": "Same 1940 Oxford pathology laboratory as P4:04.1",
+  "camera_move": "Medium two-shot slow arc framing Howard Florey and Ernst Chain inspecting clear amber glass flasks",
+  "prompt_v04": "Premium 3D cartoon in HOS warm period palette. Pathologist Howard Florey in a neat white lab coat points carefully to a glass flask of pale broth while biochemist Ernst Chain adjusts a glass burette beside warm backlit chemistry glassware Continuity: Same 1940 Oxford pathology laboratory. Camera: Medium two-shot slow arc framing Howard Florey and Ernst Chain inspecting clear amber glass flasks. Warm cinematic lighting, stable illumination, zero flicker. No readable words, letters, dates, or numbers anywhere in frame. Silent picture. Continuous gentle motion through the final frame. No Explorer. No Orbit."
+ },
+ {
+  "id": "P4:04.3",
+  "model": "flow_omni_1_2_flash",
+  "hold_s": 4.04,
+  "explorer": false,
+  "flags": [
+   "NAME:Heatley/Norman",
+   "YEAR/PLACE_NOT_SELF_CONTAINED"
+  ],
+  "spoken": "and biologist Norman Heatley tackled the chemistry.",
+  "continuity_set": "Same 1940 Oxford pathology laboratory as P4:04.2",
+  "camera_move": "Medium close-up push on biologist Norman Heatley fitting glass tubing into a tall wooden stand",
+  "prompt_v04": "Premium 3D cartoon in HOS warm period palette. Biologist Norman Heatley steps cleanly to the bench, fitting slender rubber tubing and glass valves together with calm ingenuity as all three Oxford scientists lean over the chemical apparatus Continuity: Same 1940 Oxford pathology laboratory. Camera: Medium close-up push on biologist Norman Heatley fitting glass tubing into a tall wooden stand. Warm cinematic lighting, stable illumination, zero flicker. No readable words, letters, dates, or numbers anywhere in frame. Silent picture. Continuous gentle motion through the final frame. No Explorer. No Orbit."
+ },
+ {
+  "id": "P4:04a",
+  "model": "flow_omni_1_2_flash",
+  "hold_s": 5.72,
+  "explorer": false,
+  "flags": [
+   "NAME:Heatley",
+   "HANDLED:drops",
+   "YEAR/PLACE_NOT_SELF_CONTAINED"
+  ],
+  "spoken": "Heatley invented a back-extraction method to harvest pure penicillin.",
+  "continuity_set": "Same 1940 Oxford laboratory extraction rig as P4:04.3",
+  "camera_move": "Macro vertical tilt following glowing amber droplets dripping down glass back-extraction columns into a pure flask",
+  "prompt_v04": "Premium 3D cartoon in HOS warm period palette. Inside Heatley's clever glass back-extraction rig, clear liquid layers separate cleanly inside tall glass columns while concentrated golden-amber drops of purified penicillin fall steadily into a small spotless collection flask Continuity: Same 1940 Oxford laboratory extraction rig. Camera: Macro vertical tilt following glowing amber droplets dripping down glass back-extraction columns into a pure flask. Warm cinematic lighting, stable illumination, zero flicker. No readable words, letters, dates, or numbers anywhere in frame. Silent picture. Continuous gentle motion through the final frame. No Explorer. No Orbit."
+ },
+ {
+  "id": "P4:04b.1",
+  "model": "flow_veo_3_1_lite_lower_priority",
+  "hold_s": 4.04,
+  "explorer": false,
+  "flags": [
+   "YEAR/PLACE_NOT_SELF_CONTAINED"
+  ],
+  "spoken": "On Saturday, the 25th of May 1940,",
+  "continuity_set": "Same 1940 Oxford laboratory bench in crisp morning daylight",
+  "camera_move": "Medium push-in across sunlit bench showing two tidy wire cages with four white mice in each",
+  "prompt_v04": "Premium 3D cartoon in HOS warm period palette. In crisp Saturday morning window light, two clean wire laboratory cages sit side by side on the Oxford bench — four gentle white mice in the left cage and four white mice in the right cage beside a small clear vial Continuity: Same 1940 Oxford laboratory bench in crisp morning daylight. Camera: Medium push-in across sunlit bench showing two tidy wire cages with four white mice in each. Warm cinematic lighting, stable illumination, zero flicker. No readable words, letters, dates, or numbers anywhere in frame. Silent picture. Continuous gentle motion through the final frame. No Explorer. No Orbit."
+ },
+ {
+  "id": "P4:04b.2",
+  "model": "flow_veo_3_1_lite_lower_priority",
+  "hold_s": 5.96,
+  "explorer": false,
+  "flags": [
+   "NAME:Florey",
+   "HANDLED:lifts",
+   "YEAR/PLACE_NOT_SELF_CONTAINED"
+  ],
+  "spoken": "Florey injected eight mice with lethal streptococci and treated just four.",
+  "continuity_set": "Same 1940 Oxford laboratory bench as P4:04b.1",
+  "camera_move": "Smooth side dolly showing gloved hands setting a small glass syringe neatly beside only the right-hand cage",
+  "prompt_v04": "Premium 3D cartoon in HOS warm period palette. Florey's gloved hand lifts the small amber penicillin vial and measures a clear dose carefully beside the four mice in the treated right-hand cage while the left-hand control cage remains untouched Continuity: Same 1940 Oxford laboratory bench. Camera: Smooth side dolly showing gloved hands setting a small glass syringe neatly beside only the right-hand cage. Warm cinematic lighting, stable illumination, zero flicker. No readable words, letters, dates, or numbers anywhere in frame. Silent picture. Continuous gentle motion through the final frame. No Explorer. No Orbit."
+ },
+ {
+  "id": "P4:04c.1",
+  "model": "flow_veo_3_1_lite_lower_priority",
+  "hold_s": 4.22,
+  "explorer": false,
+  "flags": [
+   "YEAR/PLACE_NOT_SELF_CONTAINED"
+  ],
+  "spoken": "By morning, all four untreated mice died,",
+  "continuity_set": "Same 1940 Oxford laboratory bench at pale Sunday dawn",
+  "camera_move": "Slow respectful pan in pale dawn light across the left control cage draped softly with a plain white linen cloth",
+  "prompt_v04": "Premium 3D cartoon in HOS warm period palette. At quiet Sunday dawn, cool morning window light falls softly across the Oxford bench where the left untreated control cage sits respectfully covered beneath a folded white linen cloth Continuity: Same 1940 Oxford laboratory bench at pale Sunday dawn. Camera: Slow respectful pan in pale dawn light across the left control cage draped softly with a plain white linen cloth. Warm cinematic lighting, stable illumination, zero flicker. No readable words, letters, dates, or numbers anywhere in frame. Silent picture. Continuous gentle motion through the final frame. No Explorer. No Orbit."
+ },
+ {
+  "id": "P4:04c.2",
+  "model": "flow_veo_3_1_lite_lower_priority",
+  "hold_s": 4.0,
+  "explorer": false,
+  "flags": [
+   "NAME:Florey",
+   "YEAR/PLACE_NOT_SELF_CONTAINED"
+  ],
+  "spoken": "while all four treated mice survived.",
+  "continuity_set": "Same 1940 Oxford laboratory bench at warm sunrise as P4:04c.1",
+  "camera_move": "Warm close-up push onto the sunlit right-hand cage where four lively white mice scamper and nibble happily",
+  "prompt_v04": "Premium 3D cartoon in HOS warm period palette. Golden sunrise spills across the right-hand treated cage where all four white mice scurry briskly and groom cleanly in bright health while Florey smiles softly in the background Continuity: Same 1940 Oxford laboratory bench at warm sunrise. Camera: Warm close-up push onto the sunlit right-hand cage where four lively white mice scamper and nibble happily. Warm cinematic lighting, stable illumination, zero flicker. No readable words, letters, dates, or numbers anywhere in frame. Silent picture. Continuous gentle motion through the final frame. No Explorer. No Orbit."
+ },
+ {
+  "id": "P4:04d.1",
+  "model": "flow_veo_3_1_lite_lower_priority",
+  "hold_s": 4.1,
+  "explorer": false,
+  "flags": [
+   "HANDLED:open"
+  ],
+  "spoken": "Published in The Lancet in August 1940,",
+  "continuity_set": "August 1940 Oxford study desk in warm summer daylight",
+  "camera_move": "Close-up push-in on a crisp freshly printed medical journal laid open beside a clean amber penicillin vial",
+  "prompt_v04": "Premium 3D cartoon in HOS warm period palette. On a warm sunlit desk, a freshly printed August medical journal lies open with clean blank cream pages beside a tiny gleaming vial of purified penicillin Continuity: August 1940 Oxford study desk in warm summer daylight. Camera: Close-up push-in on a crisp freshly printed medical journal laid open beside a clean amber penicillin vial. Warm cinematic lighting, stable illumination, zero flicker. No readable words, letters, dates, or numbers anywhere in frame. Silent picture. Continuous gentle motion through the final frame. No Explorer. No Orbit."
+ },
+ {
+  "id": "P4:04d.2",
+  "model": "flow_veo_3_1_lite_lower_priority",
+  "hold_s": 4.6,
+  "explorer": false,
+  "flags": [],
+  "spoken": "followed by Oxford human trials beginning with an injured Oxford policeman",
+  "continuity_set": "February 1941 Oxford hospital ward, soft morning window light",
+  "camera_move": "Gentle slow glide past a bedside wooden chair holding a dark British constable's helmet beside crisp white sheets",
+  "prompt_v04": "Premium 3D cartoon in HOS warm period palette. In a calm sunlit 1941 Oxford hospital ward, a dark British police constable's helmet rests neatly on a wooden chair beside crisp white bed linens and a glass medicine tray Continuity: February 1941 Oxford hospital ward, soft morning window light. Camera: Gentle slow glide past a bedside wooden chair holding a dark British constable's helmet beside crisp white sheets. Warm cinematic lighting, stable illumination, zero flicker. No readable words, letters, dates, or numbers anywhere in frame. Silent picture. Continuous gentle motion through the final frame. No Explorer. No Orbit."
+ },
+ {
+  "id": "P4:04d.3",
+  "model": "flow_veo_3_1_lite_lower_priority",
+  "hold_s": 5.66,
+  "explorer": false,
+  "flags": [
+   "YEAR/PLACE_NOT_SELF_CONTAINED"
+  ],
+  "spoken": "in 1941, their laboratory proof launched the antibiotic era",
+  "continuity_set": "Mid-1940s bright clean pharmaceutical laboratory tray",
+  "camera_move": "Smooth overhead tracking sweep across gleaming rows of small clear glass medicine vials with metal caps",
+  "prompt_v04": "Premium 3D cartoon in HOS warm period palette. Rows of spotless clear glass antibiotic vials move smoothly along a warm sunlit laboratory tray, symbolizing the birth of the modern antibiotic era saving countless lives Continuity: Mid-1940s bright clean pharmaceutical laboratory tray. Camera: Smooth overhead tracking sweep across gleaming rows of small clear glass medicine vials with metal caps. Warm cinematic lighting, stable illumination, zero flicker. No readable words, letters, dates, or numbers anywhere in frame. Silent picture. Continuous gentle motion through the final frame. No Explorer. No Orbit."
+ },
+ {
+  "id": "P4:04d.4",
+  "model": "flow_veo_3_1_lite_lower_priority",
+  "hold_s": 5.96,
+  "explorer": false,
+  "flags": [
+   "HANDLED:open"
+  ],
+  "spoken": "and earned Fleming, Florey, and Chain the 1945 Nobel Prize.",
+  "continuity_set": "1945 warm ceremonial oak table, golden spotlight",
+  "camera_move": "Slow reverent push-in onto three embossed gold medallions resting inside open crimson velvet presentation cases",
+  "prompt_v04": "Premium 3D cartoon in HOS warm period palette. Three gleaming unlettered embossed gold prize medallions rest neatly inside open crimson velvet cases on a polished oak table in warm golden celebratory light Continuity: 1945 warm ceremonial oak table, golden spotlight. Camera: Slow reverent push-in onto three embossed gold medallions resting inside open crimson velvet presentation cases. Warm cinematic lighting, stable illumination, zero flicker. No readable words, letters, dates, or numbers anywhere in frame. Silent picture. Continuous gentle motion through the final frame. No Explorer. No Orbit."
+ },
+ {
+  "id": "P4:04e.1",
+  "model": "flow_veo_3_1_lite_lower_priority",
+  "hold_s": 5.7,
+  "explorer": false,
+  "flags": [
+   "HANDLED:open",
+   "YEAR/PLACE_NOT_SELF_CONTAINED"
+  ],
+  "spoken": "So far, every breakthrough saved human lives. How did our",
+  "continuity_set": "Warm sunlit transition from medical vial and flask to a modern wooden office desk",
+  "camera_move": "Smooth lateral glide leaving behind a medicine vial and glass flask and entering a tidy sunlit office workspace",
+  "prompt_v04": "Premium 3D cartoon in HOS warm period palette. Warm sunlight glides past a clean glass vial and laboratory flask onto a tidy wooden office desk holding a brass lamp, pencils, and an open paper notebook Continuity: Warm sunlit transition from medical vial and flask to a modern wooden office desk. Camera: Smooth lateral glide leaving behind a medicine vial and glass flask and entering a tidy sunlit office workspace. Warm cinematic lighting, stable illumination, zero flicker. No readable words, letters, dates, or numbers anywhere in frame. Silent picture. Continuous gentle motion through the final frame. No Explorer. No Orbit."
+ },
+ {
+  "id": "P4:04e.2",
+  "model": "flow_veo_3_1_lite_lower_priority",
+  "hold_s": 4.98,
+  "explorer": false,
+  "flags": [
+   "YEAR/PLACE_NOT_SELF_CONTAINED"
+  ],
+  "spoken": "final laboratory mistake end up stuck quietly to the edge of your desk?",
+  "continuity_set": "Same sunlit wooden office desk as P4:04e.1",
+  "camera_move": "Tight slow push-in onto a single bright canary-yellow paper square stuck gently to the corner of the desk",
+  "prompt_v04": "Premium 3D cartoon in HOS warm period palette. Stuck quietly to the warm wooden corner edge of the sunlit desk, a single bright canary-yellow square paper note flutters gently in a soft breeze from the window Continuity: Same sunlit wooden office desk. Camera: Tight slow push-in onto a single bright canary-yellow paper square stuck gently to the corner of the desk. Warm cinematic lighting, stable illumination, zero flicker. No readable words, letters, dates, or numbers anywhere in frame. Silent picture. Continuous gentle motion through the final frame. No Explorer. No Orbit."
+ },
+ {
+  "id": "P5:02",
+  "model": "flow_veo_3_1_lite_lower_priority",
+  "hold_s": 5.63,
+  "explorer": false,
+  "flags": [
+   "NAME:Silver/Spencer"
+  ],
+  "spoken": "In nineteen sixty-eight, 3M chemist Spencer Silver tried to build a super strong",
+  "continuity_set": "1968 Minnesota industrial chemistry laboratory, crisp warm daylight",
+  "camera_move": "Medium push-in onto chemist Spencer Silver holding a clear beaker beside a sleek brass-and-enamel microscope",
+  "prompt_v04": "Premium 3D cartoon in HOS warm period palette. In a bright 1968 Minnesota chemistry laboratory, senior chemist Spencer Silver in a crisp white lab coat examines a clear glass beaker of pale polymer liquid beside a laboratory microscope Continuity: 1968 Minnesota industrial chemistry laboratory, crisp warm daylight. Camera: Medium push-in onto chemist Spencer Silver holding a clear beaker beside a sleek brass-and-enamel microscope. Warm cinematic lighting, stable illumination, zero flicker. No readable words, letters, dates, or numbers anywhere in frame. Silent picture. Continuous gentle motion through the final frame. No Explorer. No Orbit."
+ },
+ {
+  "id": "P5:02a.1",
+  "model": "flow_veo_3_1_lite_lower_priority",
+  "hold_s": 4.01,
+  "explorer": false,
+  "flags": [
+   "HANDLED:slide",
+   "YEAR/PLACE_NOT_SELF_CONTAINED"
+  ],
+  "spoken": "adhesive. Instead, he made microscopic elastic",
+  "continuity_set": "Same 1968 Minnesota chemistry lab transitioning into bright microscope field",
+  "camera_move": "Smooth push into the microscope eyepiece revealing luminous translucent elastic spheres drifting gently",
+  "prompt_v04": "Premium 3D cartoon in HOS warm period palette. Peering down into the illuminated microscope glass slide, dozens of smooth glassy translucent elastic spheres float and bounce softly against one another in a clear liquid film Continuity: Same 1968 Minnesota chemistry lab transitioning into bright microscope field. Camera: Smooth push into the microscope eyepiece revealing luminous translucent elastic spheres drifting gently. Warm cinematic lighting, stable illumination, zero flicker. No readable words, letters, dates, or numbers anywhere in frame. Silent picture. Continuous gentle motion through the final frame. No Explorer. No Orbit."
+ },
+ {
+  "id": "P5:02a.2",
+  "model": "flow_veo_3_1_lite_lower_priority",
+  "hold_s": 4.06,
+  "explorer": false,
+  "flags": [
+   "DIAL",
+   "YEAR/PLACE_NOT_SELF_CONTAINED"
+  ],
+  "spoken": "spheres, acrylate copolymer microspheres.",
+  "continuity_set": "Same sunlit microscope field as P5:02a.1",
+  "camera_move": "Macro slow orbit around translucent bouncy acrylate spheres resting gently along cream paper fibres",
+  "prompt_v04": "Premium 3D cartoon in HOS warm period palette. At microscopic scale, springy round translucent polymer microspheres rest lightly along warm woven cream paper fibres, squishing slightly and rebounding smoothly into perfect round balls Continuity: Same sunlit microscope field. Camera: Macro slow orbit around translucent bouncy acrylate spheres resting gently along cream paper fibres. Warm cinematic lighting, stable illumination, zero flicker. No readable words, letters, dates, or numbers anywhere in frame. Silent picture. Continuous gentle motion through the final frame. No Explorer. No Orbit."
+ },
+ {
+  "id": "P5:02b",
+  "model": "flow_veo_3_1_lite_lower_priority",
+  "hold_s": 4.0,
+  "explorer": false,
+  "flags": [
+   "HANDLED:open/peel/press/smear/tearing"
+  ],
+  "spoken": "People often call it glue that didn't stick at all. That",
+  "continuity_set": "1968 Minnesota laboratory bench in warm sunlight",
+  "camera_move": "Close-up side angle watching fingers gently peel a small paper slip off a cream notebook page",
+  "prompt_v04": "Premium 3D cartoon in HOS warm period palette. A chemist's fingers press a small coated paper slip flat against an open cream page, then peel it smoothly back up with zero tearing and no sticky smear left behind Continuity: 1968 Minnesota laboratory bench in warm sunlight. Camera: Close-up side angle watching fingers gently peel a small paper slip off a cream notebook page. Warm cinematic lighting, stable illumination, zero flicker. No readable words, letters, dates, or numbers anywhere in frame. Silent picture. Continuous gentle motion through the final frame. No Explorer. No Orbit."
+ },
+ {
+  "id": "P5:02c.1",
+  "model": "flow_veo_3_1_lite_lower_priority",
+  "hold_s": 5.46,
+  "explorer": false,
+  "flags": [
+   "YEAR/PLACE_NOT_SELF_CONTAINED"
+  ],
+  "spoken": "is wrong because the spheres kept their round shape instead of flattening into a permanent film,",
+  "continuity_set": "Same warm-lit microscopic cross-section world as P5:02a.2",
+  "camera_move": "Macro horizontal glide comparing round springy spheres against a flat smeared glue layer",
+  "prompt_v04": "Premium 3D cartoon in HOS warm period palette. In clean side-view macro, round translucent microspheres sit like tiny marbles along the underside of a paper sheet, keeping their crisp curved shape instead of squashing flat into a solid sticky film Continuity: Same warm-lit microscopic cross-section world. Camera: Macro horizontal glide comparing round springy spheres against a flat smeared glue layer. Warm cinematic lighting, stable illumination, zero flicker. No readable words, letters, dates, or numbers anywhere in frame. Silent picture. Continuous gentle motion through the final frame. No Explorer. No Orbit."
+ },
+ {
+  "id": "P5:02c.2",
+  "model": "flow_veo_3_1_lite_lower_priority",
+  "hold_s": 4.42,
+  "explorer": false,
+  "flags": [
+   "HANDLED:lower/presses",
+   "YEAR/PLACE_NOT_SELF_CONTAINED"
+  ],
+  "spoken": "they created a low adhesion, pressure-sensitive adhesive,",
+  "continuity_set": "Same microscopic cross-section world as P5:02c.1",
+  "camera_move": "Tight macro push-in watching the round spheres touch the lower paper surface only at tiny tangent points",
+  "prompt_v04": "Premium 3D cartoon in HOS warm period palette. As upper paper presses lightly downward, the translucent round microspheres touch the lower page only at delicate tiny contact points, gripping gently with low adhesion Continuity: Same microscopic cross-section world. Camera: Tight macro push-in watching the round spheres touch the lower paper surface only at tiny tangent points. Warm cinematic lighting, stable illumination, zero flicker. No readable words, letters, dates, or numbers anywhere in frame. Silent picture. Continuous gentle motion through the final frame. No Explorer. No Orbit."
+ },
+ {
+  "id": "P5:02c.3",
+  "model": "flow_veo_3_1_lite_lower_priority",
+  "hold_s": 4.8,
+  "explorer": false,
+  "flags": [
+   "HANDLED:carrying/lower/peels",
+   "YEAR/PLACE_NOT_SELF_CONTAINED"
+  ],
+  "spoken": "holding paper gently, then peeling clean without residue.",
+  "continuity_set": "Same microscopic cross-section world transitioning back to sunlit bench as P5:02c.2",
+  "camera_move": "Smooth upward pull-back as the coated paper strip lifts cleanly away leaving the lower page completely spotless",
+  "prompt_v04": "Premium 3D cartoon in HOS warm period palette. The paper strip peels gently upward, carrying every single round microsphere neatly back up with it and leaving the cream lower paper page spotless and unmarred Continuity: Same microscopic cross-section world transitioning back to sunlit bench. Camera: Smooth upward pull-back as the coated paper strip lifts cleanly away leaving the lower page completely spotless. Warm cinematic lighting, stable illumination, zero flicker. No readable words, letters, dates, or numbers anywhere in frame. Silent picture. Continuous gentle motion through the final frame. No Explorer. No Orbit."
+ },
+ {
+  "id": "P5:02d.1",
+  "model": "flow_veo_3_1_lite_lower_priority",
+  "hold_s": 4.0,
+  "explorer": false,
+  "flags": [],
+  "spoken": "Silver patented his microspheres in nineteen seventy-two",
+  "continuity_set": "1972 Minnesota office bench, warm sunlit wood",
+  "camera_move": "Close-up push onto a ribbon-tied cream patent folder beside a small glass jar of clear adhesive",
+  "prompt_v04": "Premium 3D cartoon in HOS warm period palette. On a neat 1972 desk beside a small corked glass jar of glossy microsphere adhesive rests a crisp cream patent folder sealed with a plain embossed stamp Continuity: 1972 Minnesota office bench, warm sunlit wood. Camera: Close-up push onto a ribbon-tied cream patent folder beside a small glass jar of clear adhesive. Warm cinematic lighting, stable illumination, zero flicker. No readable words, letters, dates, or numbers anywhere in frame. Silent picture. Continuous gentle motion through the final frame. No Explorer. No Orbit."
+ },
+ {
+  "id": "P5:02d.2",
+  "model": "flow_veo_3_1_lite_lower_priority",
+  "hold_s": 4.02,
+  "explorer": false,
+  "flags": [
+   "NAME:Silver/Spencer",
+   "YEAR/PLACE_NOT_SELF_CONTAINED"
+  ],
+  "spoken": "and spent years pitching a solution without a problem.",
+  "continuity_set": "1970s Minnesota company seminar room, warm wood panelling",
+  "camera_move": "Medium wide dolly from Spencer Silver holding up a coated card toward a polite but puzzled small audience",
+  "prompt_v04": "Premium 3D cartoon in HOS warm period palette. At the front of a warm wood-panelled 1970s seminar room, Spencer Silver enthusiastically demonstrates a peelable paper strip while seated colleagues tilt their heads in polite puzzlement Continuity: 1970s Minnesota company seminar room, warm wood panelling. Camera: Medium wide dolly from Spencer Silver holding up a coated card toward a polite but puzzled small audience. Warm cinematic lighting, stable illumination, zero flicker. No readable words, letters, dates, or numbers anywhere in frame. Silent picture. Continuous gentle motion through the final frame. No Explorer. No Orbit."
+ },
+ {
+  "id": "P5:03a.1",
+  "model": "flow_veo_3_1_lite_lower_priority",
+  "hold_s": 4.0,
+  "explorer": false,
+  "flags": [
+   "NAME:Fry",
+   "HANDLED:open"
+  ],
+  "spoken": "Then in nineteen seventy-four, engineer Art Fry",
+  "continuity_set": "1974 Minnesota wooden church choir loft bathed in warm stained-glass sunbeams",
+  "camera_move": "Medium establishing push-in across oak choir pews toward chemical engineer Art Fry holding an open hymnal",
+  "prompt_v04": "Premium 3D cartoon in HOS warm period palette. In a sunlit wooden church choir loft bathed in warm golden afternoon light, engineer Art Fry stands among fellow choir singers holding a thick open clothbound hymnal Continuity: 1974 Minnesota wooden church choir loft bathed in warm stained-glass sunbeams. Camera: Medium establishing push-in across oak choir pews toward chemical engineer Art Fry holding an open hymnal. Warm cinematic lighting, stable illumination, zero flicker. No readable words, letters, dates, or numbers anywhere in frame. Silent picture. Continuous gentle motion through the final frame. No Explorer. No Orbit."
+ },
+ {
+  "id": "P5:03a.2",
+  "model": "flow_veo_3_1_lite_lower_priority",
+  "hold_s": 5.61,
+  "explorer": false,
+  "flags": [
+   "NAME:Fry",
+   "HANDLED:slide",
+   "YEAR/PLACE_NOT_SELF_CONTAINED"
+  ],
+  "spoken": "grew frustrated at church choir practice as bookmarks kept slipping from his hymnal.",
+  "continuity_set": "Same 1974 church choir loft as P5:03a.1",
+  "camera_move": "Close-up downward tilt following loose paper scraps slipping out of the open hymnal and fluttering to the oak floor",
+  "prompt_v04": "Premium 3D cartoon in HOS warm period palette. As Art Fry turns a hymnal page, three ordinary loose paper bookmarks slide right out of the spine and flutter helplessly down to the wooden floor while Fry frowns in mild frustration Continuity: Same 1974 church choir loft. Camera: Close-up downward tilt following loose paper scraps slipping out of the open hymnal and fluttering to the oak floor. Warm cinematic lighting, stable illumination, zero flicker. No readable words, letters, dates, or numbers anywhere in frame. Silent picture. Continuous gentle motion through the final frame. No Explorer. No Orbit."
+ },
+ {
+  "id": "P5:03b.1",
+  "model": "flow_veo_3_1_lite_lower_priority",
+  "hold_s": 4.03,
+  "explorer": false,
+  "flags": [
+   "NAME:Fry/Silver",
+   "HANDLED:dips"
+  ],
+  "spoken": "Remembering Silver's seminar, Fry coated paper strips",
+  "continuity_set": "1974 Minnesota engineering lab bench, warm desk lighting",
+  "camera_move": "Close-up push-in on Art Fry brushing thin microsphere adhesive along the edge of narrow paper strips",
+  "prompt_v04": "Premium 3D cartoon in HOS warm period palette. Back at his tidy 1974 lab bench with an inspired smile, Art Fry dips a neat brush into a jar of Silver's clear microsphere adhesive and coats the upper edge of narrow paper strips Continuity: 1974 Minnesota engineering lab bench, warm desk lighting. Camera: Close-up push-in on Art Fry brushing thin microsphere adhesive along the edge of narrow paper strips. Warm cinematic lighting, stable illumination, zero flicker. No readable words, letters, dates, or numbers anywhere in frame. Silent picture. Continuous gentle motion through the final frame. No Explorer. No Orbit."
+ },
+ {
+  "id": "P5:03b.2",
+  "model": "flow_veo_3_1_lite_lower_priority",
+  "hold_s": 4.04,
+  "explorer": false,
+  "flags": [
+   "NAME:Fry",
+   "HANDLED:lifts/open/peels/presses/torn",
+   "YEAR/PLACE_NOT_SELF_CONTAINED"
+  ],
+  "spoken": "with those microspheres to anchor pages without tearing them.",
+  "continuity_set": "Same 1974 lab bench as P5:03b.1",
+  "camera_move": "Tight close-up as Fry presses a coated strip into the open hymnal, shakes the book, then peels it cleanly away",
+  "prompt_v04": "Premium 3D cartoon in HOS warm period palette. Fry presses a coated paper strip gently onto a cream hymnal page, lifts the open book upright so the bookmark stays firmly anchored, then peels it cleanly away without a single torn fibre Continuity: Same 1974 lab bench. Camera: Tight close-up as Fry presses a coated strip into the open hymnal, shakes the book, then peels it cleanly away. Warm cinematic lighting, stable illumination, zero flicker. No readable words, letters, dates, or numbers anywhere in frame. Silent picture. Continuous gentle motion through the final frame. No Explorer. No Orbit."
+ },
+ {
+  "id": "P5:03.1",
+  "model": "flow_veo_3_1_lite_lower_priority",
+  "hold_s": 4.46,
+  "explorer": false,
+  "flags": [],
+  "spoken": "An early nineteen seventy-seven store test called Press and Peel",
+  "continuity_set": "1977 sunlit American stationery shop counter",
+  "camera_move": "Slow lateral dolly past neat untouched stacks of pale yellow pads on a quiet wooden shop counter",
+  "prompt_v04": "Premium 3D cartoon in HOS warm period palette. On a quiet 1977 stationery shop counter, neat untouched stacks of plain pale yellow note pads sit idle beside pens and rulers while unhurried shoppers stroll past without picking them up Continuity: 1977 sunlit American stationery shop counter. Camera: Slow lateral dolly past neat untouched stacks of pale yellow pads on a quiet wooden shop counter. Warm cinematic lighting, stable illumination, zero flicker. No readable words, letters, dates, or numbers anywhere in frame. Silent picture. Continuous gentle motion through the final frame. No Explorer. No Orbit."
+ },
+ {
+  "id": "P5:03.2",
+  "model": "flow_veo_3_1_lite_lower_priority",
+  "hold_s": 4.0,
+  "explorer": false,
+  "flags": [
+   "HANDLED:place"
+  ],
+  "spoken": "flopped until nineteen seventy-eight when 3M",
+  "continuity_set": "1978 sunny Boise, Idaho office floor with wooden desks and classic typewriters",
+  "camera_move": "Energetic medium tracking glide across bustling office desks as crisp stacks of bright canary-yellow pads are placed beside every typewriter",
+  "prompt_v04": "Premium 3D cartoon in HOS warm period palette. In a bright bustling 1978 Boise office, cheerful messengers place fresh stacks of bright canary-yellow sample note pads onto every wooden desk beside vintage typewriters and in-trays Continuity: 1978 sunny Boise, Idaho office floor with wooden desks and classic typewriters. Camera: Energetic medium tracking glide across bustling office desks as crisp stacks of bright canary-yellow pads are placed beside every typewriter. Warm cinematic lighting, stable illumination, zero flicker. No readable words, letters, dates, or numbers anywhere in frame. Silent picture. Continuous gentle motion through the final frame. No Explorer. No Orbit."
+ },
+ {
+  "id": "P5:03.3",
+  "model": "flow_veo_3_1_lite_lower_priority",
+  "hold_s": 4.44,
+  "explorer": false,
+  "flags": [
+   "HANDLED:peel/stick",
+   "YEAR/PLACE_NOT_SELF_CONTAINED"
+  ],
+  "spoken": "flooded offices across Boise, Idaho, with free samples.",
+  "continuity_set": "Same 1978 Boise office desks as P5:03.2",
+  "camera_move": "Close-up montage-like smooth pan across hands peeling bright yellow notes onto file folders and desk lamps",
+  "prompt_v04": "Premium 3D cartoon in HOS warm period palette. Office workers' hands enthusiastically peel crisp canary-yellow notes off free sample pads and stick them neatly onto manila folders, desk lamp shades, and telephone receivers Continuity: Same 1978 Boise office desks. Camera: Close-up montage-like smooth pan across hands peeling bright yellow notes onto file folders and desk lamps. Warm cinematic lighting, stable illumination, zero flicker. No readable words, letters, dates, or numbers anywhere in frame. Silent picture. Continuous gentle motion through the final frame. No Explorer. No Orbit."
+ },
+ {
+  "id": "P5:03c",
+  "model": "flow_veo_3_1_lite_lower_priority",
+  "hold_s": 5.86,
+  "explorer": false,
+  "flags": [
+   "HANDLED:raise",
+   "YEAR/PLACE_NOT_SELF_CONTAINED"
+  ],
+  "spoken": "Ninety percent of testers, nine out of every ten offices said they would",
+  "continuity_set": "Same 1978 Boise office floor as P5:03.3",
+  "camera_move": "Smooth wide tracking dolly down a sunlit row of ten wooden desks where nine smiling workers hold up bright canary-yellow pads",
+  "prompt_v04": "Premium 3D cartoon in HOS warm period palette. Along a sunlit row of ten 1978 office desks, nine smiling office workers raise bright canary-yellow note pads approvingly in the air while one desk beside them stays clear Continuity: Same 1978 Boise office floor. Camera: Smooth wide tracking dolly down a sunlit row of ten wooden desks where nine smiling workers hold up bright canary-yellow pads. Warm cinematic lighting, stable illumination, zero flicker. No readable words, letters, dates, or numbers anywhere in frame. Silent picture. Continuous gentle motion through the final frame. No Explorer. No Orbit."
+ },
+ {
+  "id": "P5:03d.1",
+  "model": "flow_veo_3_1_lite_lower_priority",
+  "hold_s": 4.01,
+  "explorer": false,
+  "flags": [],
+  "spoken": "buy them. In April nineteen eighty, canary yellow",
+  "continuity_set": "April 1980 bright American retail stationery aisle, warm morning sunlight",
+  "camera_move": "Medium push-in toward a wooden retail display shelf stacked high with glowing rows of bright canary-yellow note pads",
+  "prompt_v04": "Premium 3D cartoon in HOS warm period palette. In a bright sunlit 1980 stationery store, neat glowing pyramids of canary-yellow square note pads fill a wooden display shelf as eager shoppers step toward the aisle Continuity: April 1980 bright American retail stationery aisle, warm morning sunlight. Camera: Medium push-in toward a wooden retail display shelf stacked high with glowing rows of bright canary-yellow note pads. Warm cinematic lighting, stable illumination, zero flicker. No readable words, letters, dates, or numbers anywhere in frame. Silent picture. Continuous gentle motion through the final frame. No Explorer. No Orbit."
+ },
+ {
+  "id": "P5:03d.2",
+  "model": "flow_veo_3_1_lite_lower_priority",
+  "hold_s": 4.09,
+  "explorer": false,
+  "flags": [
+   "HANDLED:lifting/reach",
+   "YEAR/PLACE_NOT_SELF_CONTAINED"
+  ],
+  "spoken": "Post-it Notes launched across the United States.",
+  "continuity_set": "Same April 1980 stationery aisle as P5:03d.1",
+  "camera_move": "Close-up lateral pan as several hands lift bright canary-yellow note pads smoothly off the shelf",
+  "prompt_v04": "Premium 3D cartoon in HOS warm period palette. Shoppers' hands reach happily across the wooden shelf, lifting crisp canary-yellow note pads one after another in warm golden daylight Continuity: Same April 1980 stationery aisle. Camera: Close-up lateral pan as several hands lift bright canary-yellow note pads smoothly off the shelf. Warm cinematic lighting, stable illumination, zero flicker. No readable words, letters, dates, or numbers anywhere in frame. Silent picture. Continuous gentle motion through the final frame. No Explorer. No Orbit."
+ },
+ {
+  "id": "P5:04",
+  "model": "flow_veo_3_1_lite_lower_priority",
+  "hold_s": 6.0,
+  "explorer": false,
+  "flags": [
+   "YEAR/PLACE_NOT_SELF_CONTAINED"
+  ],
+  "spoken": "Look across one hundred and thirty-five years from Goodyear's stove to Fry's hymnal.",
+  "continuity_set": "Warm sunlit HOS studio oak desk in golden afternoon light",
+  "camera_move": "Smooth top-down glide following a long blank cream parchment scroll unrolling steadily across the oak desk",
+  "prompt_v04": "Premium 3D cartoon in HOS warm period palette. Across a sunlit wooden studio desk flanked by a brass compass and small inkwell, a long clean unlettered cream parchment scroll unrolls smoothly from left to right in golden afternoon light Continuity: Warm sunlit HOS studio oak desk in golden afternoon light. Camera: Smooth top-down glide following a long blank cream parchment scroll unrolling steadily across the oak desk. Warm cinematic lighting, stable illumination, zero flicker. No readable words, letters, dates, or numbers anywhere in frame. Silent picture. Continuous gentle motion through the final frame. No Explorer. No Orbit."
+ },
+ {
+  "id": "P5:04a",
+  "model": "flow_veo_3_1_lite_lower_priority",
+  "hold_s": 4.62,
+  "explorer": false,
+  "flags": [
+   "YEAR/PLACE_NOT_SELF_CONTAINED"
+  ],
+  "spoken": "None succeeded merely because something burned, fell, or grew mold.",
+  "continuity_set": "Same warm sunlit studio showcase atmosphere as P5:04",
+  "camera_move": "Continuous smooth tracking dolly passing three iconic accident props in warm golden light",
+  "prompt_v04": "Premium 3D cartoon in HOS warm period palette. A smoking cast-iron stove miniature, a cracked spiderwebbed glass flask, and a sunlit glass Petri dish with blue-green mould glide past in calm sequence across warm oak timber Continuity: Same warm sunlit studio showcase atmosphere. Camera: Continuous smooth tracking dolly passing three iconic accident props in warm golden light. Warm cinematic lighting, stable illumination, zero flicker. No readable words, letters, dates, or numbers anywhere in frame. Silent picture. Continuous gentle motion through the final frame. No Explorer. No Orbit."
+ },
+ {
+  "id": "P5:05.1",
+  "model": "flow_omni_1_2_flash",
+  "hold_s": 4.01,
+  "explorer": true,
+  "flags": [
+   "HANDLED:peels/tie",
+   "YEAR/PLACE_NOT_SELF_CONTAINED"
+  ],
+  "spoken": "Each worked because a prepared mind noticed the",
+  "continuity_set": "Same sunlit studio oak desk with unrolled cream parchment scroll as P5:04",
+  "camera_move": "Medium close-up gentle push on the Explorer beside the sunlit desk",
+  "prompt_v04": "Premium 3D cartoon in HOS warm period palette. Beside the unrolled cream parchment scroll in warm golden afternoon light, the young Explorer in messy wavy brown hair, round thin gold glasses, teal long coat, gold atom pin, tan waistcoat, and brown bow tie gently peels a bright canary-yellow square note off a brass-bound notebook Continuity: Same sunlit studio oak desk with unrolled cream parchment scroll. Camera: Medium close-up gentle push on the Explorer beside the sunlit desk. Warm cinematic lighting, stable illumination, zero flicker. No readable words, letters, dates, or numbers anywhere in frame. Silent picture. Continuous gentle motion through the final frame. The Explorer (exact match to attached Explorer reference: messy wavy brown hair, round thin gold glasses, teal long coat, gold atom pin, tan waistcoat, brown bow tie). No Orbit."
+ },
+ {
+  "id": "P5:05.2",
+  "model": "flow_omni_1_2_flash",
+  "hold_s": 4.59,
+  "explorer": true,
+  "flags": [
+   "HANDLED:sticks",
+   "YEAR/PLACE_NOT_SELF_CONTAINED"
+  ],
+  "spoken": "surprise, tested the evidence, and refused to throw it away.",
+  "continuity_set": "Same sunlit studio oak desk as P5:05.1",
+  "camera_move": "Medium side angle watching the Explorer place the yellow note onto the scroll, smile, and step cleanly out of frame",
+  "prompt_v04": "Premium 3D cartoon in HOS warm period palette. The Explorer sticks the canary-yellow note neatly onto the right end of the sunlit parchment scroll, pauses to smile in quiet wonder at the row of discoveries, and steps gently back out of frame Continuity: Same sunlit studio oak desk. Camera: Medium side angle watching the Explorer place the yellow note onto the scroll, smile, and step cleanly out of frame. Warm cinematic lighting, stable illumination, zero flicker. No readable words, letters, dates, or numbers anywhere in frame. Silent picture. Continuous gentle motion through the final frame. The Explorer (exact match to attached Explorer reference: messy wavy brown hair, round thin gold glasses, teal long coat, gold atom pin, tan waistcoat, brown bow tie). No Orbit."
+ },
+ {
+  "id": "P5:05a.1",
+  "model": "flow_omni_1_2_flash",
+  "hold_s": 4.07,
+  "explorer": false,
+  "flags": [],
+  "spoken": "And in nineteen forty-five, another engineer standing",
+  "continuity_set": "1945 dimly lit American radar testing laboratory, warm amber vacuum-tube glow",
+  "camera_move": "Medium establishing push-in on an engineer in a 1940s wool coat standing beside a glowing copper-and-glass radar tube",
+  "prompt_v04": "Premium 3D cartoon in HOS warm period palette. In a dim 1945 electronics testing room, an engineer in a grey overcoat stands beside a softly humming brass-and-glass radar magnetron assembly emitting a warm amber vacuum-tube glow Continuity: 1945 dimly lit American radar testing laboratory, warm amber vacuum-tube glow. Camera: Medium establishing push-in on an engineer in a 1940s wool coat standing beside a glowing copper-and-glass radar tube. Warm cinematic lighting, stable illumination, zero flicker. No readable words, letters, dates, or numbers anywhere in frame. Silent picture. Continuous gentle motion through the final frame. No Explorer. No Orbit."
+ },
+ {
+  "id": "P5:05a.2",
+  "model": "flow_veo_3_1_lite_lower_priority",
+  "hold_s": 4.39,
+  "explorer": false,
+  "flags": [
+   "YEAR/PLACE_NOT_SELF_CONTAINED"
+  ],
+  "spoken": "beside a radar tube reached into his pocket, felt a melted",
+  "continuity_set": "Same 1945 radar laboratory as P5:05a.1",
+  "camera_move": "Close-up tilt down to the engineer's coat pocket as his hand reaches in and pulls out a softened paper-wrapped chocolate bar",
+  "prompt_v04": "Premium 3D cartoon in HOS warm period palette. The engineer slips his hand casually into his wool overcoat pocket and withdraws a plain paper-wrapped chocolate bar that bends softly and melts warmly between his fingers Continuity: Same 1945 radar laboratory. Camera: Close-up tilt down to the engineer's coat pocket as his hand reaches in and pulls out a softened paper-wrapped chocolate bar. Warm cinematic lighting, stable illumination, zero flicker. No readable words, letters, dates, or numbers anywhere in frame. Silent picture. Continuous gentle motion through the final frame. No Explorer. No Orbit."
+ },
+ {
+  "id": "P5:05a.3",
+  "model": "flow_veo_3_1_lite_lower_priority",
+  "hold_s": 4.42,
+  "explorer": false,
+  "flags": [
+   "HANDLED:raises",
+   "YEAR/PLACE_NOT_SELF_CONTAINED"
+  ],
+  "spoken": "chocolate bar, and asked that same question: Why?",
+  "continuity_set": "Same 1945 radar laboratory as P5:05a.2",
+  "camera_move": "Slow close-up push on the engineer glancing from the soft melted chocolate bar back toward the glowing radar apparatus",
+  "prompt_v04": "Premium 3D cartoon in HOS warm period palette. Holding the softened chocolate bar in one hand, the engineer raises an intrigued eyebrow and looks thoughtfully back toward the brass radar assembly in quiet curiosity Continuity: Same 1945 radar laboratory. Camera: Slow close-up push on the engineer glancing from the soft melted chocolate bar back toward the glowing radar apparatus. Warm cinematic lighting, stable illumination, zero flicker. No readable words, letters, dates, or numbers anywhere in frame. Silent picture. Continuous gentle motion through the final frame. No Explorer. No Orbit."
+ },
+ {
+  "id": "S01:R1",
+  "model": "flow_omni_1_2_flash",
+  "hold_s": 4.46,
+  "explorer": false,
+  "flags": [
+   "HANDLED:close/push",
+   "RESISTOR"
+  ],
+  "spoken": "One wrong resistor sparked modern battery pacemakers.",
+  "continuity_set": "1956 Buffalo electronics workbench framed cleanly in full-bleed 9:16 vertical composition",
+  "camera_move": "Tight vertical push-in from oversized resistor in fingers to pulsing golden oscilloscope behind",
+  "prompt_v04": "Premium 3D cartoon in HOS warm period palette. Close-up on a warm 1956 electronics workbench: an engineer's fingers push one oversized colour-banded resistor into a brass-and-bakelite transistor circuit as a crisp golden heartbeat pulse spikes boldly across a curved period oscilloscope screen behind it Continuity: 1956 Buffalo electronics workbench framed cleanly in full-bleed 9:16 vertical composition. Camera: Tight vertical push-in from oversized resistor in fingers to pulsing golden oscilloscope behind. Warm cinematic lighting, stable illumination, zero flicker. No readable words, letters, dates, or numbers anywhere in frame. Silent picture. Continuous gentle motion through the final frame. No Explorer. No Orbit."
+ },
+ {
+  "id": "S01:R2",
+  "model": "flow_veo_3_1_lite_lower_priority",
+  "hold_s": 4.0,
+  "explorer": false,
+  "flags": [
+   "HANDLED:lifts/reaches",
+   "RESISTOR",
+   "YEAR/PLACE_NOT_SELF_CONTAINED"
+  ],
+  "spoken": "Greatbatch grabbed 100 times the resistance.",
+  "continuity_set": "Same 1956 Buffalo electronics workbench as S01:R1, vertical 9:16 framing",
+  "camera_move": "Overhead 9:16 close-up tilting into the wooden resistor parts tray",
+  "prompt_v04": "Premium 3D cartoon in HOS warm period palette. An electrical engineer's hand reaches briskly into a wooden compartmented parts tray filled with small colour-banded resistors and lifts out one conspicuously oversized banded resistor Continuity: Same 1956 Buffalo electronics workbench, vertical 9:16 framing. Camera: Overhead 9:16 close-up tilting into the wooden resistor parts tray. Warm cinematic lighting, stable illumination, zero flicker. No readable words, letters, dates, or numbers anywhere in frame. Silent picture. Continuous gentle motion through the final frame. No Explorer. No Orbit."
+ },
+ {
+  "id": "S01:R3",
+  "model": "flow_omni_1_2_flash",
+  "hold_s": 5.1,
+  "explorer": false,
+  "flags": [
+   "YEAR/PLACE_NOT_SELF_CONTAINED"
+  ],
+  "spoken": "His circuit pulsed, then paused one second like a heartbeat.",
+  "continuity_set": "Same 1956 Buffalo electronics workbench as S01:R1",
+  "camera_move": "Vertical macro push onto the glowing oscilloscope glass beside the wired transistor board",
+  "prompt_v04": "Premium 3D cartoon in HOS warm period palette. Across the curved period oscilloscope screen, a razor-sharp golden spike flashes upward briefly, rests completely flat along the glowing baseline for one full second, and beats sharply again like a calm human heart Continuity: Same 1956 Buffalo electronics workbench. Camera: Vertical macro push onto the glowing oscilloscope glass beside the wired transistor board. Warm cinematic lighting, stable illumination, zero flicker. No readable words, letters, dates, or numbers anywhere in frame. Silent picture. Continuous gentle motion through the final frame. No Explorer. No Orbit."
+ },
+ {
+  "id": "S01:R4",
+  "model": "flow_veo_3_1_lite_lower_priority",
+  "hold_s": 4.78,
+  "explorer": false,
+  "flags": [
+   "NAME:Greatbatch"
+  ],
+  "spoken": "In 1960, it was implanted, proving once again how",
+  "continuity_set": "June 1960 Buffalo operating theatre, warm vertical 9:16 framing",
+  "camera_move": "Slow vertical push onto a gloved surgical palm holding the compact sealed pacemaker",
+  "prompt_v04": "Premium 3D cartoon in HOS warm period palette. In a softly lit 1960 operating theatre, a gloved surgical palm holds Greatbatch's compact two-cubic-inch rounded epoxy-sealed battery pacemaker cleanly in centre frame while a steady warm monitor glows softly behind Continuity: June 1960 Buffalo operating theatre, warm vertical 9:16 framing. Camera: Slow vertical push onto a gloved surgical palm holding the compact sealed pacemaker. Warm cinematic lighting, stable illumination, zero flicker. No readable words, letters, dates, or numbers anywhere in frame. Silent picture. Continuous gentle motion through the final frame. No Explorer. No Orbit."
+ },
+ {
+  "id": "S02:R1",
+  "model": "flow_veo_3_1_lite_lower_priority",
+  "hold_s": 3.16,
+  "explorer": false,
+  "flags": [
+   "HANDLED:open/peels/sticks/tearing",
+   "YEAR/PLACE_NOT_SELF_CONTAINED"
+  ],
+  "spoken": "One failed glue invented Post-it Notes.",
+  "continuity_set": "Warm sunlit studio desk framed cleanly in full-bleed 9:16 vertical composition",
+  "camera_move": "Tight vertical macro push onto a bright canary-yellow paper square peeling cleanly off a book page",
+  "prompt_v04": "Premium 3D cartoon in HOS warm period palette. On a warm sunlit wooden desk, a crisp canary-yellow paper square peels smoothly off an open cream book page with zero tearing and sticks cleanly onto the facing page, tiny glassy spheres glinting delicately along its adhesive edge Continuity: Warm sunlit studio desk framed cleanly in full-bleed 9:16 vertical composition. Camera: Tight vertical macro push onto a bright canary-yellow paper square peeling cleanly off a book page. Warm cinematic lighting, stable illumination, zero flicker. No readable words, letters, dates, or numbers anywhere in frame. Silent picture. Continuous gentle motion through the final frame. No Explorer. No Orbit."
+ },
+ {
+  "id": "S02:R2",
+  "model": "flow_veo_3_1_lite_lower_priority",
+  "hold_s": 5.22,
+  "explorer": false,
+  "flags": [
+   "HANDLED:lift",
+   "DIAL",
+   "YEAR/PLACE_NOT_SELF_CONTAINED"
+  ],
+  "spoken": "Spencer Silver's microscopic spheres peeled cleanly away.",
+  "continuity_set": "Bright sunlit microscopic paper-fibre world, vertical 9:16 macro",
+  "camera_move": "Extreme vertical macro glide as translucent round elastic microspheres spring cleanly off paper fibres",
+  "prompt_v04": "Premium 3D cartoon in HOS warm period palette. At microscopic scale, smooth translucent glassy elastic polymer spheres resting along woven cream paper fibres lift gently apart without ripping a single fibre, keeping their round bouncy shape Continuity: Bright sunlit microscopic paper-fibre world, vertical 9:16 macro. Camera: Extreme vertical macro glide as translucent round elastic microspheres spring cleanly off paper fibres. Warm cinematic lighting, stable illumination, zero flicker. No readable words, letters, dates, or numbers anywhere in frame. Silent picture. Continuous gentle motion through the final frame. No Explorer. No Orbit."
+ },
+ {
+  "id": "S02:R3",
+  "model": "flow_veo_3_1_lite_lower_priority",
+  "hold_s": 5.0,
+  "explorer": false,
+  "flags": [
+   "NAME:Fry",
+   "HANDLED:open/presses"
+  ],
+  "spoken": "In seventy-four, Art Fry put the glue on choir bookmarks.",
+  "continuity_set": "1974 Minnesota sunlit wooden church choir loft, vertical 9:16 framing",
+  "camera_move": "Vertical medium push-in onto Art Fry pressing a coated yellow paper bookmark into his open hymnal",
+  "prompt_v04": "Premium 3D cartoon in HOS warm period palette. In a warm sunlit 1974 wooden church choir loft, engineer Art Fry presses a coated yellow paper bookmark strip cleanly onto a cream hymnal page; when he tilts the open hymnal upright, the bookmark stays firmly anchored Continuity: 1974 Minnesota sunlit wooden church choir loft, vertical 9:16 framing. Camera: Vertical medium push-in onto Art Fry pressing a coated yellow paper bookmark into his open hymnal. Warm cinematic lighting, stable illumination, zero flicker. No readable words, letters, dates, or numbers anywhere in frame. Silent picture. Continuous gentle motion through the final frame. No Explorer. No Orbit."
+ },
+ {
+  "id": "S02:R4",
+  "model": "flow_veo_3_1_lite_lower_priority",
+  "hold_s": 4.87,
+  "explorer": false,
+  "flags": [
+   "HANDLED:lifts/reaches"
+  ],
+  "spoken": "In 1980, the Notes launched nationwide, showing how",
+  "continuity_set": "April 1980 bright American stationery store shelf, vertical 9:16 framing",
+  "camera_move": "Smooth vertical tracking push toward bright canary-yellow note pads stacked on a wooden retail shelf",
+  "prompt_v04": "Premium 3D cartoon in HOS warm period palette. In a bright sunlit 1980 retail stationery aisle, tall glowing stacks of canary-yellow square note pads fill a wooden launch shelf as a shopper's hand reaches in and lifts a crisp pad smoothly off the stack Continuity: April 1980 bright American stationery store shelf, vertical 9:16 framing. Camera: Smooth vertical tracking push toward bright canary-yellow note pads stacked on a wooden retail shelf. Warm cinematic lighting, stable illumination, zero flicker. No readable words, letters, dates, or numbers anywhere in frame. Silent picture. Continuous gentle motion through the final frame. No Explorer. No Orbit."
+ }
+]
