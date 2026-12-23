@@ -3,7 +3,7 @@
   "title": "Why Do We Use AC Instead of DC? (Edison vs Tesla)",
   "air": "2027-01-07",
   "ready_by": "2026-12-07",
-  "summary": "Long narration v02 repaired and checked; awaiting independent listening of three edits. Air Thu 7 Jan 2027. Long narration recorded 22 Dec; failed checks and non-spoken metadata tail must be repaired before Chief VO PASS. Air Thu 7 Jan 2027. Search-led Film 1 (Cluster 1, hos-search-2027-01) slotted Thu 7 Jan 2027 18:00 London (Ben watch Mon 4 Jan; unified J3734 line-up, 25 Nov). Script v03, facts, and Shorts scripts v03 LOCKED (J3660, PR #762). £0 pre-build complete (J3734): PICTURE_PLAN_v01.json + parts 01-06 Flow prompt boards (post-5-Dec Veo 3.1 - Lite / Omni 1.2 Flash, generation_authorized: false), lint-passing PACKAGE_MANIFEST.json + Descriptions + Tags, and 08_Thumbnail/THUMBNAIL_BRIEF_v01.md. First HOS film in voice order after Mon 30 Nov 10:50Z ElevenLabs reset (J3670 long VO, J3671 Shorts VO).",
+  "summary": "Narration passed 23 Dec 2026 (10:34). Pictures next. Airs Thu 7 Jan 2027 18:00 London; Ben watches by Mon 4 Jan. Script v03, facts and Shorts are locked; the picture plan and prompt boards were built before the narration and need re-timing.",
   "stages": {
     "topic": {
       "state": "done",
@@ -27,12 +27,12 @@
       "note": "J3734 £0 pre-build: PACKAGE_MANIFEST.json (Thu 7 Jan 2027), Descriptions/edison_tesla_long_description_v01.txt, Tags/edison_tesla_long_tags_v01.txt pass lint:package; re-time chapters on VO PASS."
     },
     "vo": {
-      "state": "blocked",
+      "state": "done",
       "due": "2026-12-02",
-      "waiting": "J6753: resolve private-audio transfer authorization, then independent Gemini listening of three edits. Finished evidence also awaits Claude Code publication after automatic-review push rejection.",
+      "waiting": "",
       "owner": "codex",
       "underway": false,
-      "note": "J3670 v02 built 22 Dec: 634.734 s, P1/P5 8 ms crossfades, P6 106.250 s + 50 ms fade; v01 preserved, P2-P4 byte-identical. All six required checks ran: P1/P5/P6 PASS; P2-P4 only five J6675-resolved ASR flags, no new failure. No new recording or spend. Not VO PASS yet.",
+      "note": "Chief (claude) PASS 23 Dec 2026: hos128_long_natural_v02.wav, 634.734 s (CHIEF_RULING_VO_natural_v02.md; HOS PRs #1246, #1250). J3670 v02 built 22 Dec: 634.734 s, P1/P5 8 ms crossfades, P6 106.250 s + 50 ms fade; v01 preserved, P2-P4 byte-identical. All six required checks ran: P1/P5/P6 PASS; P2-P4 only five J6675-resolved ASR",
       "steps": [
         3,
         4
@@ -56,8 +56,8 @@
     },
     "picture": {
       "state": "todo",
-      "due": "2026-12-22",
-      "waiting": "£0 PICTURE_PLAN_v01.json + parts 01-06 Flow prompt boards pre-built (J3734); re-time to VO & price-pass after Chief VO PASS (Dec Flow cycle)"
+      "due": "2026-12-30",
+      "waiting": "Re-time PICTURE_PLAN_v01 to the passed narration, then stills and clips"
     },
     "edit": {
       "state": "todo",
@@ -81,5 +81,5 @@
     }
   },
   "claims": [],
-  "next": "Authorize the requested Gemini audio transfer, independently hear three v02 edit clips, then apply the existing conditional Chief approval. No picture spend until listening clean."
+  "next": "Re-time the picture plan to the passed narration, then make the stills and clips."
 }
