@@ -57,8 +57,18 @@
     "picture": {
       "state": "doing",
       "due": "2026-12-28",
-      "waiting": "Stills, diagrams and archive crops started 23 Dec (CHIEF_RULING_PICTURES_v03.md); clips after the stills are kept",
-      "owner": "gemini"
+      "owner": "claudecode",
+      "since": "2026-12-23T22:44Z",
+      "underway": false,
+      "waiting": "non-maker check of 3 J6924 retry clips (J6925) -> CLIP_DECISIONS_v02.json",
+      "steps": [
+        104,
+        104
+      ],
+      "steps_unit": "clips",
+      "left": "non-maker check of 3 retry clips (J6925)",
+      "eta": "2026-12-24",
+      "note": "J6924 (gemini, 23 Dec 2026): 3 retry Veo 3.1 Lite 8 s clips (N6:AC_WAVEa t02, P5:03f t02, P4:04b t02 from J6930-KEEP P4_04b_t3.png) harvested at 15 Flow credits (9260->9245; HOS 128 total 535/600, GBP 0 cash), t01 untouched; parked for non-maker check (J6925). Prior: 101/104 KEEP in J6860."
     },
     "edit": {
       "state": "todo",
