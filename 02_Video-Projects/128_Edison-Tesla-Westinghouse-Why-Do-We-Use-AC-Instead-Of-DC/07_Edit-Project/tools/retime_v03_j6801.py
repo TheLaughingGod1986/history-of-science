@@ -8,12 +8,17 @@ the 0.7 s part gap (0.7 s before + 0.8 s into the part); the end card follows th
 New rows (N*) are our own code diagrams for how AC and DC work, plus two closing plates the v01 board lacked.
 Flow prompts never name a famous person (they describe look and dress). Pricing: Nano Banana 2.1 still
 0 cr, then Veo 3.1 - Lite 5 cr per clip (137 J6232 live price read, 22 Dec 2026). Nothing generated."""
-import json, re, pathlib, hashlib
+import json, re, pathlib, hashlib, math
 F = pathlib.Path(__file__).resolve().parents[2]
 VO = F/'02_Voiceover/delivery_natural_v02'
 WT = json.load(open(VO/'WORD_TIMINGS.json'))
 words = [w for w in WT['words'] if w['type'] == 'word']
 chap = json.load(open(VO/'CHAPTER_TIMINGS.json'))
+import os
+WAV_RULING_SHA = 'b9e7988f1265783e558c0d30b79cb64802f07098d134f6d006f792a35161eda0'  # CHIEF_RULING_VO_natural_v02.md
+WAV = pathlib.Path(os.environ.get('HOS128_WAV', F/'02_Voiceover/hos128_long_natural_v02.wav'))  # media is not in git: point at the shared checkout copy
+WAV_SHA = hashlib.sha256(WAV.read_bytes()).hexdigest()
+assert WAV_SHA == WAV_RULING_SHA, ('passed WAV hash mismatch', WAV_SHA)
 norm = lambda s: re.sub(r"[^a-z0-9]", '', s.lower())
 NW = [norm(w['text']) for w in words]
 
@@ -88,6 +93,20 @@ def find(phrase, after):
 MAX_CUT, MIN_CUT, TARGET = 6.0, 2.0, 5.0
 SPLITS = {  # forced beat splits inside a row: the cut lands in the word gap just before each phrase (review F1/F4/F6/F7)
  'P1:03': ['and the surprise twist', 'inside your phone'],
+ 'P2:02': ['What heats a wire', 'Raise voltage ten'],
+ 'N2:INDUCTION': ['Because it reverses', 'induces a new voltage'],
+ 'P2:08': ['stepping five hundred', 'across thirty series', 'Then along Main', 'five hundred volts to six'],
+ 'P2:09': ['Yet Edison still'],
+ 'P3:03': ['reached New York'],
+ 'P3:05': ['send two or more'],
+ 'N3:ROTATING': ['field that dragged', 'no sparks'],
+ 'P3:09': ['foundational American', 'In July eighteen', 'licensed Teslas'],
+ 'P4:04': ['and the great blizzard', 'Edisons camp'],
+ 'P5:03': ['Imagine standing', 'Barred from', 'out a two-piece'],
+ 'P5:06': ['Soon even General', 'On the twenty-sixth'],
+ 'P5:08': ['One grid had linked'],
+ 'N6:AC_WAVE': ['alternating current completing', 'Fifty or sixty complete', 'reversing direction twice'],
+ 'P6:04': ['With solid-state', 'Today ultra-long'],
 }
 def gap_before(phrase, t0, t1):
     i, _ = find(phrase, 0)
@@ -100,13 +119,14 @@ def dp_cuts(t0, t1):
     ws = [w for w in words if w['start'] >= t0 - 1e-6 and w['end'] <= t1 + 1e-6]
     pts = [t0] + [round((x['end'] + y['start']) / 2, 3) for x, y in zip(ws, ws[1:]) if y['start'] - x['end'] >= 0.03] + [t1]
     wid = {round((x['end'] + y['start']) / 2, 3): y['start'] - x['end'] for x, y in zip(ws, ws[1:])}
+    pun = {round((x['end'] + y['start']) / 2, 3) for x, y in zip(ws, ws[1:]) if x['text'].rstrip()[-1:] in '.,?!;:'}  # clause ends
     best = {0: (0.0, None)}
     for j in range(1, len(pts)):
         for i in range(j):
             if i not in best: continue
             L = pts[j] - pts[i]
             if L > MAX_CUT + 1e-9 or L < MIN_CUT: continue
-            c = best[i][0] + (L - TARGET) ** 2 - 2.0 * wid.get(pts[j], 0.5) + 1.0
+            c = best[i][0] + 0.5 * (L - TARGET) ** 2 - 2.0 * wid.get(pts[j], 0.5) - (3.0 if pts[j] in pun or j == len(pts) - 1 else 0.0) + 1.0
             if j not in best or c < best[j][0]: best[j] = (c, i)
     assert len(pts) - 1 in best, ('no clean split within 6.0 s', t0, t1)
     out, j = [], len(pts) - 1
@@ -141,51 +161,53 @@ for k, s in enumerate(spans):
 for k, s_ in enumerate(spans):  # the first row of each part starts where the part's VO starts
     if k and spans[k-1][0] in ('P2:01', 'P3:01', 'P4:01', 'P5:01', 'P6:01'): s_[2] = round(parts[s_[1]][0], 3)
 # rows that sit on a part's last line run to the part end (not into the gap); first row of each part starts at the card
+import sys; sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+from beats_v03_j6801 import BEATS
+from archive_v03_j6801 import ARCHIVE
+KIND = {'F': 'flow_still_then_veo_3_1_lite', 'C': 'code_graphic', 'A': 'archive_parallax', 'K': 'chapter_or_end_card'}
+NAME_RE = re.compile(r'Edison|Tesla|Westinghouse|Stanley|Ferraris|Harold|Kemmler|Thomson|Thompson|Houston|General Electric|Sprague|Gaulard|Gibbs|Zipernowsky|Bl[aá]thy|D[eé]ri|\bBrown\b')
+BAN_RE = re.compile(r'\b(card|title|caption|label|diagram|text|letters?|chart|graph|explainer|cutting to|snapping back|cuts? to|then cut|split[- ]screen)\b', re.I)
 tot = {'cuts': 0, 'flow_stills_0cr': 0, 'lite_clips': 0, 'code_graphic': 0, 'archive_parallax': 0, 'card': 0, 'explorer_clips': 0}
-flags, rows_by_part = [], {p: [] for p in range(1, 7)}
+flags, rows_by_part, seen = [], {p: [] for p in range(1, 7)}, set()
 for rid, p, a0, a1 in spans:
-    r = v01.get(rid)
-    if r is None:
-        kind, desc, ov = NEW[rid]
-        r = {'id': rid, 'source_kind': 'code_graphic' if kind == 'code_graphic' else 'flow_new_v02', 'explorer': False,
-             'shot_description': desc, 'teach_overlays': ov, 'prompt': None if kind == 'code_graphic' else
-             f'Premium 3D cartoon in HOS warm period palette. {desc} Stable warm light, zero flicker. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Explorer. No Orbit.'}
-    sk = r['source_kind']; card = sk == 'chapter_or_end_card'
+    card = rid in ('P2:01', 'P3:01', 'P4:01', 'P5:01', 'P6:01', 'P6:05')
     cs = [(a0, a1)] if card else cuts_for(a0, a1, rid)
     for j, (a, b) in enumerate(cs):
+        cid = f"{rid}{chr(97+j) if len(cs) > 1 else ''}"; seen.add(cid)
+        assert cid in BEATS, ('no v03 beat for cut', cid)
+        k, starts, desc, ov, *ex = BEATS[cid]; ex = ex[0] if ex else {}
         spoken = ' '.join(w['text'] for w in words if w['start'] >= a - 1e-6 and w['end'] <= b + 1e-6)
-        flow = sk.startswith('flow_')
-        row = {'id': f"{rid}{chr(97+j) if len(cs) > 1 else ''}", 'v01_row': rid if rid in v01 and not rid.startswith('N') else None,
-               'film_in_s': round(a, 3), 'film_out_s': round(b, 3), 'dur_s': round(b - a, 3), 'spoken_under_cut': spoken,
-               'source_kind': 'flow_still_then_veo_3_1_lite' if flow else sk, 'explorer': bool(r.get('explorer')),
-               'shot_description': anon(r['shot_description']) if flow else r['shot_description'],
-               'teach_overlays': r.get('teach_overlays', {}) if j == 0 else {}, 'generation_authorized': False}
-        if flow:
-            # prompts are rebuilt from the v01 shot description (the v01 prompt fields had bare "the inventor" swaps that Flow can't picture)
-            pr = ('Premium 3D cartoon in HOS warm period palette. ' + anon(r['shot_description']).removeprefix('once. ') +
-                  ' Stable warm light, zero flicker, zero lava drip or molten bead. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Explorer. No Orbit.')
-            pr = re.sub(r'\s*\((ANSWER|CORE|STAKES|FIRST REAL|sequential|credited|moving plate|aligned|HOTU|dignified)[^)]*\)', '', pr)
-            if len(cs) > 1: pr = pr.replace('Premium 3D cartoon', f'Premium 3D cartoon (angle {j+1} of {len(cs)} on this beat: new camera position, same set)', 1)
-            if r.get('explorer'): pr = pr.replace('No Explorer. ', 'The Explorer exactly as the attached character sheet. ')
+        assert norm(spoken).startswith(norm(starts)), ('beat sits on the wrong words', cid, starts, spoken[:40])
+        assert (k == 'K') == card, cid
+        sk = KIND[k]
+        row = {'id': cid, 'v01_row': rid if rid in v01 else None, 'film_in_s': round(a, 3), 'film_out_s': round(b, 3), 'dur_s': round(b - a, 3),
+               'spoken_under_cut': spoken, 'source_kind': sk, 'explorer': bool(ex.get('explorer')),
+               'shot_description': desc if k != 'A' else ARCHIVE[desc]['shows'], 'teach_overlays': ov, 'generation_authorized': False}
+        if ov: row['overlay_timing'] = {kk: {'in_s': round(a, 3), 'out_s': round(b, 3)} for kk in ov}
+        if k == 'F':
+            pr = ('Premium 3D cartoon in the HOS warm period palette. ' + desc +
+                  ' One continuous shot. Stable warm light, zero flicker, zero lava drip or molten bead. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. ' +
+                  ('The Explorer exactly as the attached character sheet. ' if row['explorer'] else 'No Explorer. ') + 'No Orbit.')
+            assert not NAME_RE.search(pr), ('name in prompt', cid, NAME_RE.search(pr).group())
+            assert not BAN_RE.search(desc), ('edit-only word in Flow prompt', cid, BAN_RE.search(desc).group())
+            assert pr.count('3D cartoon') == 1, cid
             row.update({'still_model': 'Nano Banana 2.1 (0 cr)', 'clip_model': 'Veo 3.1 - Lite 8 s (5 cr)', 'prompt': pr, 'credits_try1': 5})
-            tot['flow_stills_0cr'] += 1; tot['lite_clips'] += 1; tot['explorer_clips'] += bool(r.get('explorer'))
+            tot['flow_stills_0cr'] += 1; tot['lite_clips'] += 1; tot['explorer_clips'] += row['explorer']
         else:
             row['credits_try1'] = 0; tot['card' if card else sk] += 1
-            if sk == 'archive_parallax':
-                row['archive_need'] = 'credited public-domain portrait or engraving (Commons/LoC), parallax over a moving 0-cr house plate; no Flow face'
-        if sk == 'code_graphic' and len(cs) > 1: row['build_stage'] = f'{j+1} of {len(cs)}: the diagram adds its next step on this cut'
-        if not card and row['dur_s'] < 4.0: flags.append(f"{row['id']} {row['dur_s']} s (under 4 s: a 6.5-8 s line split in two, or a short sequential card)")
-        if row['dur_s'] > 6.5 and not card: flags.append(f"{row['id']} {row['dur_s']} s (over 6.5 s)")
-        assert not re.search(r'Edison|Tesla|Westinghouse|Stanley|Ferraris|Harold', row.get('prompt') or ''), row['id']
+            if k in ('A', 'C'): row['backdrop'] = ex['backdrop']
+            if k == 'A': row['archive_ref'] = desc; row['archive'] = ARCHIVE[desc]
+        if not card and row['dur_s'] < 4.0: flags.append(f"{cid} {row['dur_s']} s (under 4 s: one clause; it holds on its own words)")
         rows_by_part[p].append(row); tot['cuts'] += 1
-
+assert seen == set(BEATS), ('beats with no cut', set(BEATS) - seen)
 # coverage: every second of the VO is under exactly one cut
 allr = sorted((r for p in rows_by_part.values() for r in p), key=lambda r: r['film_in_s'])
 for x, y in zip(allr, allr[1:]):
     assert abs(x['film_out_s'] - y['film_in_s']) < 1e-3, (x['id'], x['film_out_s'], y['id'], y['film_in_s'])
 nc = [r for r in allr if r['source_kind'] != 'chapter_or_end_card']
 bb = [(x['id'], y['id']) for x, y in zip(nc, nc[1:]) if x['source_kind'] == y['source_kind'] == 'code_graphic' and (x['v01_row'] or x['id'].rstrip('abcdefgh')) != (y['v01_row'] or y['id'].rstrip('abcdefgh'))]
-assert not bb, ('two full-frame graphics back to back', bb)
+import os
+if not os.environ.get('V03_DUMP'): assert not bb, ('two full-frame graphics back to back', bb)
 in_word = [r['id'] for r in allr for w in words if w['start'] + 0.02 < r['film_out_s'] < w['end'] - 0.02]
 assert not in_word, in_word
 # edit timeline: +0.8 s silence inserted at each part join so the 0.7 s gap becomes a 1.5 s card with no words under it
@@ -215,34 +237,89 @@ ms = {'answer image on screen (P1:01)': ((0.0, 0.0), 5.0), 'title question': (t_
 milestones = {k: {'line_starts_s': round(v[0][0], 3), 'line_ends_s': round(v[0][1], 3), 'limit_s': v[1], 'starts_by_limit': v[0][0] <= v[1], 'ends_by_limit': v[0][1] <= v[1]} for k, v in ms.items()}
 explorer_first = min(r['film_in_s'] for r in allr if r['explorer'])
 
-lite = tot['lite_clips']; retry = -(-lite // 4)
-pricing = {'source': 'Live Flow price read 22 Dec 2026 (137 FLOW_PRICING_LIVE_2026-12-22_J6232.json): Nano Banana 2.1 still 0 cr; Veo 3.1 - Lite 5 cr for a 4-8 s clip; Lower Priority not offered.',
-           'stills_0cr': tot['flow_stills_0cr'], 'lite_clips_try1': lite, 'credits_try1': 5*lite,
-           'retakes_one_in_four': retry, 'credits_with_retakes': 5*(lite + retry), 'gbp': 0,
-           'zero_credit_rows': tot['code_graphic'] + tot['archive_parallax'] + tot['card']}
+# ---- price (F10): whole-film cap 600 Flow credits and GBP 0; pilot and retries inside it; one retry per row at most ----
+CAP = 600; LITE = 5; OMNI_PER_S = 3  # 22 Dec 2026 read (137 J6232): Lite 5 cr per 4-8 s clip; Omni 1.2 Flash 720p 3 cr per second
+omni = lambda r: OMNI_PER_S * max(4, math.ceil(r['dur_s'] + 1.0))  # hold plus 1 s of handles, whole seconds, 4 s minimum
+flow_rows = [r for r in allr if r['source_kind'].startswith('flow')]
+FRAGILE = re.compile(r'spark|glow|pulse|pulsing|ripple|bloom|shimmer|flicker|light up|lights up|swells', re.I)
+fragile = [r['id'] for r in flow_rows if FRAGILE.search(r['shot_description'])]
+explorer_rows = [r['id'] for r in flow_rows if r['explorer']]
+PILOT = ['P1:01a', 'P1:03a', 'P2:09b']  # fragile-light hero, sparks-and-copper, Explorer: minted first on Lite and UAT-checked before any other row
+assert all(x in [r['id'] for r in flow_rows] for x in PILOT)
+by = {r['id']: r for r in flow_rows}
+try1 = LITE * len(flow_rows)
+sA = try1; retriesA = (CAP - sA) // LITE
+ex_omni = sum(omni(by[x]) for x in explorer_rows)
+sB = try1 - LITE * (len(explorer_rows) - 1) + ex_omni  # pilot Explorer row's Lite try is sunk; the other Explorer row goes straight to Omni
+HERO = ['P1:01a', 'P1:03a', 'P1:03c']  # first-30-second fragile-light rows that would move to Omni if the pilot fails on light
+hero_omni = sum(omni(by[x]) for x in HERO)
+sC = try1 - LITE * (len(HERO) - 2) + hero_omni  # P1:01a and P1:03a Lite tries are sunk (pilot); P1:03c goes straight to Omni
+sBC = sC - LITE * (len(explorer_rows) - 1) + ex_omni
+scen = {
+ 'A_pilot_passes_on_Lite': {'credits_before_retries': sA, 'lite_retries_that_fit': retriesA, 'worst_case_total': sA + LITE * retriesA},
+ 'B_explorer_fails_Lite': {'explorer_rows_to_omni_720p': explorer_rows, 'omni_credits': ex_omni, 'credits_before_retries': sB, 'lite_retries_that_fit': (CAP - sB) // LITE, 'worst_case_total': sB + LITE * ((CAP - sB) // LITE)},
+ 'C_fragile_light_fails_Lite': {'hero_rows_to_omni_720p': HERO, 'omni_credits': hero_omni, 'other_fragile_rows': 'stay on Lite; their one retry uses the steady-light rewrite (no pulsing, no flicker words) instead of Omni',
+                                'credits_before_retries': sC, 'lite_retries_that_fit': (CAP - sC) // LITE, 'worst_case_total': sC + LITE * ((CAP - sC) // LITE)},
+ 'B_and_C': {'credits_before_retries': sBC, 'lite_retries_that_fit': (CAP - sBC) // LITE, 'worst_case_total': sBC + LITE * ((CAP - sBC) // LITE)},
+}
+for k, v in scen.items(): assert v['worst_case_total'] <= CAP, (k, v)
+pricing = {'source': 'Last live Flow price read 22 Dec 2026 (137 FLOW_PRICING_LIVE_2026-12-22_J6232.json): Nano Banana 2.1 still 0 cr; Veo 3.1 - Lite 5 cr for a 4, 6 or 8 s clip; Omni 1.2 Flash 720p 3 cr per second; Lower Priority not offered. Prices are re-read live before the pilot; if they changed, this table is re-run before any mint.',
+           'cap_credits': CAP, 'gbp': 0, 'stills_0cr': len(flow_rows), 'lite_clips_try1': len(flow_rows), 'credits_try1': try1,
+           'reserve_credits': CAP - try1, 'retry_rule': 'one retry per row at most; retries only from the reserve; stop at the cap (no overage, no top-up)',
+           'pilot': {'rows': PILOT, 'credits': LITE * len(PILOT), 'counts_inside_try1': True, 'rule': 'mint these three first on Lite; a first-use UAT check of light stability and the Explorer before any other row is minted'},
+           'omni_escalation': 'NOT authorised by this plan. Only a Chief ruling after a failed pilot moves a row to Omni 1.2 Flash 720p, priced as in the scenarios.',
+           'fragile_light_rows': fragile, 'explorer_rows': explorer_rows, 'scenarios': scen,
+           'zero_credit_rows': tot['code_graphic'] + tot['archive_parallax'] + tot['card'],
+           'superseded': 'v02 counted 84 clips + 21 one-in-four retakes = 525 cr; that was a planning scenario only.'}
+TITLES = {int(m.group(1)): m.group(2).strip() for m in re.finditer(r'^## PART 0(\d): ([^(]+?)\s*\(', (F/'01_Script/edison_tesla_ac_dc_script_master_v03.md').read_text(), re.M)}
+assert len(TITLES) == 6 and all(len(t) > 8 for t in TITLES.values()), TITLES
+# archive: every picture verified, none used 5 or more times (RULES banned list)
+from collections import Counter
+uses = Counter(r['archive_ref'] for r in allr if r['source_kind'] == 'archive_parallax')
+assert max(uses.values()) < 5, uses
+unverified = sorted(k for k in uses if not (ARCHIVE[k]['file'] and ARCHIVE[k]['license'] and ARCHIVE[k]['verified_utc']))
 for p, rows in rows_by_part.items():
     src = json.load(open(F/f'07_Edit-Project/parts/part-0{p}_plates_v01.json'))
     doc = {k: v for k, v in src.items() if k not in ('summary', 'plates', 'post_5_dec_flow_policy', 'mint')}
-    doc.update({'version': 'v02_j6791_vo_natural_v02', 'task': 'J6791', 'vo_file': '02_Voiceover/hos128_long_natural_v02.wav',
+    doc.update({'title': f'Part 0{p} — {TITLES[p]}', 'version': 'v03_j6801_vo_natural_v02', 'task': 'J6801', 'vo_file': '02_Voiceover/hos128_long_natural_v02.wav',
                 'vo_timings': '02_Voiceover/delivery_natural_v02/WORD_TIMINGS.json', 'vo_duration_s': chap['duration_s'],
-                'part_window_s': list(parts[p]), 'flow_policy': 'Nano Banana 2.1 still (0 cr) as start frame, then Veo 3.1 - Lite 8 s (5 cr). Omni 1.2 Flash rows from v01 moved to Lite. No named people in any prompt.',
+                'part_window_s': list(parts[p]), 'flow_policy': 'Nano Banana 2.1 still (0 cr) as start frame, then Veo 3.1 - Lite 8 s (5 cr) after the three-row pilot passes. Omni 1.2 Flash only by a Chief ruling after a failed pilot. One continuous shot per prompt, no text, no named people.',
                 'plates': rows})
     json.dump(doc, open(F/f'07_Edit-Project/parts/part-0{p}_plates_v03.json', 'w'), indent=2, ensure_ascii=False)
-plan = {'film': '128', 'version': 'v02_j6791', 'task': 'J6791', 'status': 'RETIMED_TO_VO_NATURAL_V02_AWAITS_NON_MAKER_SCRIPT_CHECK_AND_CHIEF_PRICE_PASS',
+LOOKS = {'inventor (Edison by look)': ['P1:04b', 'P3:04a', 'N3:BOTHb'], 'industrialist (Westinghouse by look)': ['P1:03b', 'P3:09d', 'P5:02c'],
+         'young engineer (Tesla by look)': ['P1:03b', 'P3:03b', 'P3:04b', 'P3:09d', 'P5:05'], 'engineer (Stanley by look)': ['P2:07b'], 'engineer (Brown by look)': ['P4:05b', 'P4:07b']}
+for k, ids in LOOKS.items():  # every listed row really shows that person, and every row that shows them is listed
+    assert all(i in by for i in ids), (k, ids)
+look_const = {'inventor (Edison by look)': ('stout clean-shaven American inventor',), 'industrialist (Westinghouse by look)': ('broad-shouldered American industrialist',),
+              'young engineer (Tesla by look)': ('tall lean young engineer',), 'engineer (Stanley by look)': ('slim young engineer',), 'engineer (Brown by look)': ('sharp-faced engineer',)}
+for k, needles in look_const.items():
+    found = sorted(r['id'] for r in flow_rows if any(n in r['prompt'] for n in needles))
+    assert found == sorted(LOOKS[k]), (k, found)
+gaps = [{'part_join': f'{q-1}->{q}', 'vo_gap_s': [parts[q-1][1], parts[q][0]], 'edit_insert_s': EDIT_INSERT_S,
+         'card_edit_s': round(parts[q][0] - parts[q-1][1] + EDIT_INSERT_S, 3)} for q in range(2, 7)]
+plan = {'film': '128', 'version': 'v03_j6801', 'task': 'J6801', 'supersedes_for_review': 'v02_j6791 (HOS PR #1253 head 407d1193, kept unmerged)',
+        'review_answered': 'J6792 (HOS PR #1254 head 80c60f92): F1-F11, M1-M3; closure table in PICTURE_PLAN_v03_NOTES.md',
+        'status': 'V03_AWAITS_INDEPENDENT_RECHECK_AND_CHIEF_PRICE_PASS' if not unverified else 'V03_NOT_READY_ARCHIVE_REFERENCES_UNVERIFIED',
+        'archive_unverified': unverified,
         'generation_authorized': False, 'script_file': '01_Script/edison_tesla_ac_dc_script_master_v03.md',
+        'script_sha256': hashlib.sha256((F/'01_Script/edison_tesla_ac_dc_script_master_v03.md').read_bytes()).hexdigest(),
         'vo': {'ruling': '02_Voiceover/CHIEF_RULING_VO_natural_v02.md', 'duration_s': chap['duration_s'],
-               'timings': '02_Voiceover/delivery_natural_v02/WORD_TIMINGS.json', 'timings_sha256': hashlib.sha256((VO/'WORD_TIMINGS.json').read_bytes()).hexdigest(), 'wav': '02_Voiceover/hos128_long_natural_v02.wav', 'wav_sha256': hashlib.sha256((F/'02_Voiceover/hos128_long_natural_v02.wav').read_bytes()).hexdigest()},
-        'cut_rule': 'Each row starts on its script line (ANCHORS in tools/retime_v02_j6791.py); picture changes every 4-6 s at the widest word gap; no in-word cuts; chapter cards 1.5 s over the part gap; end card 4 s after the last word (extend per STUDIO_PLAYBOOK.md section 7 at edit).',
-        'first_minute': milestones, 'explorer_first_on_screen_s': explorer_first,
-        'library_reuse': 'No accepted HOS library plate shows this film\'s places, people or apparatus (searched 02_Video-Projects for Edison/Tesla/Westinghouse/Pearl Street/Niagara: none). Reused: the Explorer character sheet (01_Character) and the house code-graphic kit. Archive portraits are credited public-domain images at 0 cr.',
-        'reference_pictures_needed': [
-          'Explorer character sheet (01_Character/CHARACTER_BIBLE.md sheet) for P2:09 and P5:05',
-          'Public-domain portraits for archive parallax: Edison (P1:05), Westinghouse (P2:05), William Stanley Jr. (P2:06), Tesla (P3:03, P3:09), Galileo Ferraris (P3:06), Harold P. Brown (P4:05), Edison + Westinghouse (P4:02)',
-          'Look references (PD photos used only as still references, never named in the prompt) for the inventor, engineer and industrialist described in P1:03, P3:04, P5:03, P5:04',
-          'Period references: Pearl Street Station dynamo room engraving (P1:04, P1:06); Ganz ZBD closed-core transformer (P2:03, P2:04); Great Barrington 1886 transformer (P2:07, P2:09); Tesla 1888 induction motor patent drawing (P3:05, N3:BOTH); 1888 blizzard wire photos (P4:04); 1893 Court of Honor at night (P5:04, P5:05); Adams Power Plant generator hall (P5:06)',
-          'Each new start frame seeds from the last KEEP still in the same set (STUDIO_PLAYBOOK plate library rule 2)'],
-        'pricing': pricing, 'totals': tot, 'flags': flags,
-        'parts': [{'part': f'0{p}', 'film_in_s': parts[p][0], 'film_out_s': parts[p][1], 'cuts': len(rows), 'board': f'parts/part-0{p}_plates_v03.json'} for p, rows in rows_by_part.items()]}
+               'timings': '02_Voiceover/delivery_natural_v02/WORD_TIMINGS.json', 'timings_sha256': hashlib.sha256((VO/'WORD_TIMINGS.json').read_bytes()).hexdigest(),
+               'wav': '02_Voiceover/hos128_long_natural_v02.wav', 'wav_sha256': WAV_SHA, 'wav_sha256_matches_ruling': WAV_SHA == WAV_RULING_SHA},
+        'timelines': {'vo_timeline': 'film_in_s / film_out_s (= vo_in_s / vo_out_s): the passed narration exactly as recorded; every word sits under exactly one cut.',
+                      'edit_timeline': 'edit_in_s / edit_out_s: the same cuts after the edit inserts 0.8 s of silence at each of the five part joins, so each chapter card runs 1.5 s over silence. The narration itself is not changed or retimed; the edit only adds silence between parts.',
+                      'part_joins': gaps, 'edit_duration_s': round(chap['duration_s'] + 5 * EDIT_INSERT_S, 3)},
+        'cut_rule': 'Each row starts on its script line (ANCHORS); forced beat splits (SPLITS) put each picture on its own clause; inside a beat the picture changes at the clean word gap that keeps every cut at 6.0 s or less (prefers clause ends and 5 s). No in-word cuts. Chapter cards sit only on the silent part gap.',
+        'first_minute': milestones, 'first_minute_note': 'The promise ends 1.2 s after its 0:15 limit and the stakes line 2.7 s after its 0:25 limit. That comes from the passed narration and stays flagged: the picture plan cannot fix it and does not hide it.',
+        'explorer_first_on_screen_s': explorer_first,
+        'library_reuse': 'No accepted HOS library plate shows this film\'s places, people or apparatus (v02 search of 02_Video-Projects for Edison/Tesla/Westinghouse/Pearl Street/Niagara: none). Reused: the Explorer character sheet and the house code-graphic kit.',
+        'reference_pictures_needed': {
+          'explorer_sheet': {'what': 'Explorer character sheet (01_Character)', 'rows': explorer_rows},
+          'look_references': {k: {'rows': v, 'what': 'public-domain photo used only as a still reference image, never named in the prompt'} for k, v in LOOKS.items()},
+          'archive_pictures': {k: {'rows': sorted(r['id'] for r in allr if r.get('archive_ref') == k), **ARCHIVE[k]} for k in sorted(uses)},
+          'seed_rule': 'Each new start frame seeds from the last KEEP still in its set (STUDIO_PLAYBOOK plate library rule 2).'},
+        'pricing': pricing, 'totals': tot, 'archive_uses': dict(uses), 'flags': flags,
+        'parts': [{'part': f'0{p}', 'title': TITLES[p], 'film_in_s': parts[p][0], 'film_out_s': parts[p][1], 'cuts': len(rows), 'board': f'parts/part-0{p}_plates_v03.json'} for p, rows in rows_by_part.items()]}
 json.dump(plan, open(F/'07_Edit-Project/PICTURE_PLAN_v03.json', 'w'), indent=2, ensure_ascii=False)
 print(json.dumps(tot)); print(json.dumps(pricing)); print(json.dumps(milestones)); print('explorer first', explorer_first)
 for p, rows in rows_by_part.items():

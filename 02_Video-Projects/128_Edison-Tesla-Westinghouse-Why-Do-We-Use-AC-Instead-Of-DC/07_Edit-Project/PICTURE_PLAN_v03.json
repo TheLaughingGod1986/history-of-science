@@ -1,0 +1,727 @@
+{
+  "film": "128",
+  "version": "v03_j6801",
+  "task": "J6801",
+  "supersedes_for_review": "v02_j6791 (HOS PR #1253 head 407d1193, kept unmerged)",
+  "review_answered": "J6792 (HOS PR #1254 head 80c60f92): F1-F11, M1-M3; closure table in PICTURE_PLAN_v03_NOTES.md",
+  "status": "V03_NOT_READY_ARCHIVE_REFERENCES_UNVERIFIED",
+  "archive_unverified": [
+    "ADAMS_PLANT",
+    "AUBURN_PRISON",
+    "BLIZZARD_1888",
+    "BROWN_A",
+    "COURT_OF_HONOR",
+    "EDISON_1878",
+    "EDISON_1889",
+    "FAIR_CONSTRUCTION",
+    "FERRARIS_A",
+    "HOLBORN_VIADUCT",
+    "KEMMLER_PAPER",
+    "NIAGARA_1890S",
+    "NIAGARA_LATER",
+    "NYC_WIRES_1880S",
+    "NY_CAPITOL",
+    "PEARL_DYNAMO_ROOM",
+    "PEARL_STREET_EXTERIOR",
+    "STANLEY_A",
+    "TESLA_A",
+    "TESLA_PATENT",
+    "WESTINGHOUSE_A",
+    "WESTINGHOUSE_B",
+    "WEST_ORANGE_LAB",
+    "WHITE_CITY_NIGHT"
+  ],
+  "generation_authorized": false,
+  "script_file": "01_Script/edison_tesla_ac_dc_script_master_v03.md",
+  "script_sha256": "c389c3cfbf758f5f261103bc6aa174cdb85dcc6f48c7e546f50ae63c98d3bb8b",
+  "vo": {
+    "ruling": "02_Voiceover/CHIEF_RULING_VO_natural_v02.md",
+    "duration_s": 634.734,
+    "timings": "02_Voiceover/delivery_natural_v02/WORD_TIMINGS.json",
+    "timings_sha256": "016fa709337a08fca49536365eaf510ec3c8f6bdbd32eff5f975bfea94ed3431",
+    "wav": "02_Voiceover/hos128_long_natural_v02.wav",
+    "wav_sha256": "b9e7988f1265783e558c0d30b79cb64802f07098d134f6d006f792a35161eda0",
+    "wav_sha256_matches_ruling": true
+  },
+  "timelines": {
+    "vo_timeline": "film_in_s / film_out_s (= vo_in_s / vo_out_s): the passed narration exactly as recorded; every word sits under exactly one cut.",
+    "edit_timeline": "edit_in_s / edit_out_s: the same cuts after the edit inserts 0.8 s of silence at each of the five part joins, so each chapter card runs 1.5 s over silence. The narration itself is not changed or retimed; the edit only adds silence between parts.",
+    "part_joins": [
+      {
+        "part_join": "1->2",
+        "vo_gap_s": [
+          98.352,
+          99.052
+        ],
+        "edit_insert_s": 0.8,
+        "card_edit_s": 1.5
+      },
+      {
+        "part_join": "2->3",
+        "vo_gap_s": [
+          225.852,
+          226.552
+        ],
+        "edit_insert_s": 0.8,
+        "card_edit_s": 1.5
+      },
+      {
+        "part_join": "3->4",
+        "vo_gap_s": [
+          325.432,
+          326.132
+        ],
+        "edit_insert_s": 0.8,
+        "card_edit_s": 1.5
+      },
+      {
+        "part_join": "4->5",
+        "vo_gap_s": [
+          424.452,
+          425.152
+        ],
+        "edit_insert_s": 0.8,
+        "card_edit_s": 1.5
+      },
+      {
+        "part_join": "5->6",
+        "vo_gap_s": [
+          527.784,
+          528.484
+        ],
+        "edit_insert_s": 0.8,
+        "card_edit_s": 1.5
+      }
+    ],
+    "edit_duration_s": 638.734
+  },
+  "cut_rule": "Each row starts on its script line (ANCHORS); forced beat splits (SPLITS) put each picture on its own clause; inside a beat the picture changes at the clean word gap that keeps every cut at 6.0 s or less (prefers clause ends and 5 s). No in-word cuts. Chapter cards sit only on the silent part gap.",
+  "first_minute": {
+    "answer image on screen (P1:01)": {
+      "line_starts_s": 0.0,
+      "line_ends_s": 0.0,
+      "limit_s": 5.0,
+      "starts_by_limit": true,
+      "ends_by_limit": true
+    },
+    "title question": {
+      "line_starts_s": 0.1,
+      "line_ends_s": 6.08,
+      "limit_s": 8.0,
+      "starts_by_limit": true,
+      "ends_by_limit": true
+    },
+    "promise (Because transformers ... home)": {
+      "line_starts_s": 7.14,
+      "line_ends_s": 16.2,
+      "limit_s": 15.0,
+      "starts_by_limit": true,
+      "ends_by_limit": false
+    },
+    "stakes (At stake ... today)": {
+      "line_starts_s": 16.812,
+      "line_ends_s": 27.672,
+      "limit_s": 25.0,
+      "starts_by_limit": true,
+      "ends_by_limit": false
+    },
+    "first real fact (4 September 1882 ... Pearl Street)": {
+      "line_starts_s": 28.912,
+      "line_ends_s": 38.312,
+      "limit_s": 45.0,
+      "starts_by_limit": true,
+      "ends_by_limit": true
+    }
+  },
+  "first_minute_note": "The promise ends 1.2 s after its 0:15 limit and the stakes line 2.7 s after its 0:25 limit. That comes from the passed narration and stays flagged: the picture plan cannot fix it and does not hide it.",
+  "explorer_first_on_screen_s": 215.922,
+  "library_reuse": "No accepted HOS library plate shows this film's places, people or apparatus (v02 search of 02_Video-Projects for Edison/Tesla/Westinghouse/Pearl Street/Niagara: none). Reused: the Explorer character sheet and the house code-graphic kit.",
+  "reference_pictures_needed": {
+    "explorer_sheet": {
+      "what": "Explorer character sheet (01_Character)",
+      "rows": [
+        "P2:09b",
+        "P5:04b"
+      ]
+    },
+    "look_references": {
+      "inventor (Edison by look)": {
+        "rows": [
+          "P1:04b",
+          "P3:04a",
+          "N3:BOTHb"
+        ],
+        "what": "public-domain photo used only as a still reference image, never named in the prompt"
+      },
+      "industrialist (Westinghouse by look)": {
+        "rows": [
+          "P1:03b",
+          "P3:09d",
+          "P5:02c"
+        ],
+        "what": "public-domain photo used only as a still reference image, never named in the prompt"
+      },
+      "young engineer (Tesla by look)": {
+        "rows": [
+          "P1:03b",
+          "P3:03b",
+          "P3:04b",
+          "P3:09d",
+          "P5:05"
+        ],
+        "what": "public-domain photo used only as a still reference image, never named in the prompt"
+      },
+      "engineer (Stanley by look)": {
+        "rows": [
+          "P2:07b"
+        ],
+        "what": "public-domain photo used only as a still reference image, never named in the prompt"
+      },
+      "engineer (Brown by look)": {
+        "rows": [
+          "P4:05b",
+          "P4:07b"
+        ],
+        "what": "public-domain photo used only as a still reference image, never named in the prompt"
+      }
+    },
+    "archive_pictures": {
+      "ADAMS_PLANT": {
+        "rows": [
+          "P5:06e"
+        ],
+        "shows": "Photograph of the Adams Power Plant generator hall, Niagara Falls, about 1895-1896",
+        "search": "Adams Power Plant Niagara",
+        "file": null,
+        "url": null,
+        "license": null,
+        "date": null,
+        "verified_utc": null
+      },
+      "AUBURN_PRISON": {
+        "rows": [
+          "P4:08a"
+        ],
+        "shows": "Photograph or engraving of Auburn Prison exterior, 19th century",
+        "search": "Auburn Prison 19th century",
+        "file": null,
+        "url": null,
+        "license": null,
+        "date": null,
+        "verified_utc": null
+      },
+      "BLIZZARD_1888": {
+        "rows": [
+          "P4:04c"
+        ],
+        "shows": "Photograph of snapped and tangled wires in New York after the March 1888 blizzard",
+        "search": "Blizzard of 1888 New York wires",
+        "file": null,
+        "url": null,
+        "license": null,
+        "date": null,
+        "verified_utc": null
+      },
+      "BROWN_A": {
+        "rows": [
+          "P4:05a"
+        ],
+        "shows": "Harold P. Brown portrait (photograph or published engraving)",
+        "search": "Harold P. Brown",
+        "file": null,
+        "url": null,
+        "license": null,
+        "date": null,
+        "verified_utc": null
+      },
+      "COURT_OF_HONOR": {
+        "rows": [
+          "P5:04a"
+        ],
+        "shows": "Photograph of the Court of Honor, World's Columbian Exposition, 1893",
+        "search": "Court of Honor 1893",
+        "file": null,
+        "url": null,
+        "license": null,
+        "date": null,
+        "verified_utc": null
+      },
+      "EDISON_1878": {
+        "rows": [
+          "P1:05a"
+        ],
+        "shows": "Thomas Edison portrait photograph, about 1878-1882 (age about 31-35)",
+        "search": "Thomas Edison 1878 Brady",
+        "file": null,
+        "url": null,
+        "license": null,
+        "date": null,
+        "verified_utc": null
+      },
+      "EDISON_1889": {
+        "rows": [
+          "P4:02a"
+        ],
+        "shows": "Thomas Edison portrait photograph taken in Paris, about 1889",
+        "search": "Portrait of Thomas Edison taken in Paris",
+        "file": null,
+        "url": null,
+        "license": null,
+        "date": null,
+        "verified_utc": null
+      },
+      "FAIR_CONSTRUCTION": {
+        "rows": [
+          "P5:02a"
+        ],
+        "shows": "Photograph of the World's Columbian Exposition halls under construction, 1891-1892",
+        "search": "Columbian Exposition construction 1892",
+        "file": null,
+        "url": null,
+        "license": null,
+        "date": null,
+        "verified_utc": null
+      },
+      "FERRARIS_A": {
+        "rows": [
+          "P3:07"
+        ],
+        "shows": "Galileo Ferraris portrait photograph, about 1890",
+        "search": "Galileo Ferraris",
+        "file": null,
+        "url": null,
+        "license": null,
+        "date": null,
+        "verified_utc": null
+      },
+      "HOLBORN_VIADUCT": {
+        "rows": [
+          "P1:05b"
+        ],
+        "shows": "Engraving of London's Holborn Viaduct, about 1869-1882",
+        "search": "Holborn Viaduct engraving",
+        "file": null,
+        "url": null,
+        "license": null,
+        "date": null,
+        "verified_utc": null
+      },
+      "KEMMLER_PAPER": {
+        "rows": [
+          "P4:08c"
+        ],
+        "shows": "An August 1890 newspaper front page reporting the Kemmler execution (Chronicling America)",
+        "search": "Kemmler execution 1890 newspaper",
+        "file": null,
+        "url": null,
+        "license": null,
+        "date": null,
+        "verified_utc": null
+      },
+      "NIAGARA_1890S": {
+        "rows": [
+          "P5:06b"
+        ],
+        "shows": "Photograph of Niagara Falls in the 1890s",
+        "search": "Niagara Falls 1890s photograph",
+        "file": null,
+        "url": null,
+        "license": null,
+        "date": null,
+        "verified_utc": null
+      },
+      "NIAGARA_LATER": {
+        "rows": [
+          "N6:NEXTa"
+        ],
+        "shows": "Photograph of Buffalo or Niagara lit by electric light, about 1896-1901",
+        "search": "Buffalo electric illumination 1901",
+        "file": null,
+        "url": null,
+        "license": null,
+        "date": null,
+        "verified_utc": null
+      },
+      "NYC_WIRES_1880S": {
+        "rows": [
+          "P4:04a"
+        ],
+        "shows": "Photograph of dense overhead telegraph and electric wires on a New York street, 1880s",
+        "search": "overhead wires New York 1880s",
+        "file": null,
+        "url": null,
+        "license": null,
+        "date": null,
+        "verified_utc": null
+      },
+      "NY_CAPITOL": {
+        "rows": [
+          "P4:07a"
+        ],
+        "shows": "Photograph of the New York State Capitol, Albany, 1880s-1890s",
+        "search": "New York State Capitol 1890",
+        "file": null,
+        "url": null,
+        "license": null,
+        "date": null,
+        "verified_utc": null
+      },
+      "PEARL_DYNAMO_ROOM": {
+        "rows": [
+          "P1:04c"
+        ],
+        "shows": "1882 Scientific American engraving of the Pearl Street dynamo room",
+        "search": "Pearl Street dynamo room Scientific American 1882",
+        "file": null,
+        "url": null,
+        "license": null,
+        "date": null,
+        "verified_utc": null
+      },
+      "PEARL_STREET_EXTERIOR": {
+        "rows": [
+          "P1:04a"
+        ],
+        "shows": "1882 engraving of the Pearl Street central station building, Lower Manhattan",
+        "search": "Pearl Street station 1882 engraving",
+        "file": null,
+        "url": null,
+        "license": null,
+        "date": null,
+        "verified_utc": null
+      },
+      "STANLEY_A": {
+        "rows": [
+          "P2:06"
+        ],
+        "shows": "William Stanley Jr. portrait photograph",
+        "search": "William Stanley Jr",
+        "file": null,
+        "url": null,
+        "license": null,
+        "date": null,
+        "verified_utc": null
+      },
+      "TESLA_A": {
+        "rows": [
+          "P3:03a"
+        ],
+        "shows": "Nikola Tesla portrait photograph by Napoleon Sarony, about 1890",
+        "search": "Tesla Sarony 1890",
+        "file": null,
+        "url": null,
+        "license": null,
+        "date": null,
+        "verified_utc": null
+      },
+      "TESLA_PATENT": {
+        "rows": [
+          "P3:09a"
+        ],
+        "shows": "Drawing sheet of Tesla's US patent 381,968 Electro-Magnetic Motor, granted 1 May 1888",
+        "search": "US381968 Tesla motor patent",
+        "file": null,
+        "url": null,
+        "license": null,
+        "date": null,
+        "verified_utc": null
+      },
+      "WESTINGHOUSE_A": {
+        "rows": [
+          "P2:05a"
+        ],
+        "shows": "George Westinghouse portrait photograph, 1880s",
+        "search": "George Westinghouse portrait",
+        "file": null,
+        "url": null,
+        "license": null,
+        "date": null,
+        "verified_utc": null
+      },
+      "WESTINGHOUSE_B": {
+        "rows": [
+          "P3:09c"
+        ],
+        "shows": "A second, different George Westinghouse portrait (not WESTINGHOUSE_A)",
+        "search": "George Westinghouse",
+        "file": null,
+        "url": null,
+        "license": null,
+        "date": null,
+        "verified_utc": null
+      },
+      "WEST_ORANGE_LAB": {
+        "rows": [
+          "P4:06b"
+        ],
+        "shows": "Photograph of Edison's West Orange laboratory buildings, about 1888-1890",
+        "search": "Edison laboratory West Orange 1888",
+        "file": null,
+        "url": null,
+        "license": null,
+        "date": null,
+        "verified_utc": null
+      },
+      "WHITE_CITY_NIGHT": {
+        "rows": [
+          "P5:04c"
+        ],
+        "shows": "Photograph of the World's Columbian Exposition illuminated at night, 1893",
+        "search": "Columbian Exposition illuminated night",
+        "file": null,
+        "url": null,
+        "license": null,
+        "date": null,
+        "verified_utc": null
+      }
+    },
+    "seed_rule": "Each new start frame seeds from the last KEEP still in its set (STUDIO_PLAYBOOK plate library rule 2)."
+  },
+  "pricing": {
+    "source": "Last live Flow price read 22 Dec 2026 (137 FLOW_PRICING_LIVE_2026-12-22_J6232.json): Nano Banana 2.1 still 0 cr; Veo 3.1 - Lite 5 cr for a 4, 6 or 8 s clip; Omni 1.2 Flash 720p 3 cr per second; Lower Priority not offered. Prices are re-read live before the pilot; if they changed, this table is re-run before any mint.",
+    "cap_credits": 600,
+    "gbp": 0,
+    "stills_0cr": 102,
+    "lite_clips_try1": 102,
+    "credits_try1": 510,
+    "reserve_credits": 90,
+    "retry_rule": "one retry per row at most; retries only from the reserve; stop at the cap (no overage, no top-up)",
+    "pilot": {
+      "rows": [
+        "P1:01a",
+        "P1:03a",
+        "P2:09b"
+      ],
+      "credits": 15,
+      "counts_inside_try1": true,
+      "rule": "mint these three first on Lite; a first-use UAT check of light stability and the Explorer before any other row is minted"
+    },
+    "omni_escalation": "NOT authorised by this plan. Only a Chief ruling after a failed pilot moves a row to Omni 1.2 Flash 720p, priced as in the scenarios.",
+    "fragile_light_rows": [
+      "P1:01a",
+      "P1:01b",
+      "P1:02a",
+      "P1:02b",
+      "P1:03a",
+      "P1:04b",
+      "P1:06",
+      "N1:LAMPa",
+      "N1:LAMPb",
+      "P2:02b",
+      "N2:SAFETYb",
+      "N2:INDUCTIONc",
+      "P2:04b",
+      "P2:07b",
+      "P2:08c",
+      "P2:09a",
+      "P2:09c",
+      "P3:02b",
+      "P3:02c",
+      "N3:ROTATINGc",
+      "N3:BOTHa",
+      "P4:05b",
+      "N4:FACEOFFa",
+      "P5:03c",
+      "P5:04b",
+      "P5:05",
+      "P5:07a",
+      "P5:07b",
+      "P5:08b",
+      "P5:08c",
+      "N6:AC_WAVEd",
+      "P6:02c",
+      "P6:03c",
+      "P6:04b",
+      "P6:04e",
+      "P6:04f",
+      "N6:BOTHb",
+      "N6:NEXTd"
+    ],
+    "explorer_rows": [
+      "P2:09b",
+      "P5:04b"
+    ],
+    "scenarios": {
+      "A_pilot_passes_on_Lite": {
+        "credits_before_retries": 510,
+        "lite_retries_that_fit": 18,
+        "worst_case_total": 600
+      },
+      "B_explorer_fails_Lite": {
+        "explorer_rows_to_omni_720p": [
+          "P2:09b",
+          "P5:04b"
+        ],
+        "omni_credits": 30,
+        "credits_before_retries": 535,
+        "lite_retries_that_fit": 13,
+        "worst_case_total": 600
+      },
+      "C_fragile_light_fails_Lite": {
+        "hero_rows_to_omni_720p": [
+          "P1:01a",
+          "P1:03a",
+          "P1:03c"
+        ],
+        "omni_credits": 51,
+        "other_fragile_rows": "stay on Lite; their one retry uses the steady-light rewrite (no pulsing, no flicker words) instead of Omni",
+        "credits_before_retries": 556,
+        "lite_retries_that_fit": 8,
+        "worst_case_total": 596
+      },
+      "B_and_C": {
+        "credits_before_retries": 581,
+        "lite_retries_that_fit": 3,
+        "worst_case_total": 596
+      }
+    },
+    "zero_credit_rows": 52,
+    "superseded": "v02 counted 84 clips + 21 one-in-four retakes = 525 cr; that was a planning scenario only."
+  },
+  "totals": {
+    "cuts": 154,
+    "flow_stills_0cr": 102,
+    "lite_clips": 102,
+    "code_graphic": 22,
+    "archive_parallax": 24,
+    "card": 6,
+    "explorer_clips": 2
+  },
+  "archive_uses": {
+    "PEARL_STREET_EXTERIOR": 1,
+    "PEARL_DYNAMO_ROOM": 1,
+    "EDISON_1878": 1,
+    "HOLBORN_VIADUCT": 1,
+    "WESTINGHOUSE_A": 1,
+    "STANLEY_A": 1,
+    "TESLA_A": 1,
+    "FERRARIS_A": 1,
+    "TESLA_PATENT": 1,
+    "WESTINGHOUSE_B": 1,
+    "EDISON_1889": 1,
+    "NYC_WIRES_1880S": 1,
+    "BLIZZARD_1888": 1,
+    "BROWN_A": 1,
+    "WEST_ORANGE_LAB": 1,
+    "NY_CAPITOL": 1,
+    "AUBURN_PRISON": 1,
+    "KEMMLER_PAPER": 1,
+    "FAIR_CONSTRUCTION": 1,
+    "COURT_OF_HONOR": 1,
+    "WHITE_CITY_NIGHT": 1,
+    "NIAGARA_1890S": 1,
+    "ADAMS_PLANT": 1,
+    "NIAGARA_LATER": 1
+  },
+  "flags": [
+    "P1:01a 3.78 s (under 4 s: one clause; it holds on its own words)",
+    "P1:01b 3.36 s (under 4 s: one clause; it holds on its own words)",
+    "P1:03b 3.52 s (under 4 s: one clause; it holds on its own words)",
+    "P1:03c 3.22 s (under 4 s: one clause; it holds on its own words)",
+    "P1:05a 3.55 s (under 4 s: one clause; it holds on its own words)",
+    "P1:05b 3.59 s (under 4 s: one clause; it holds on its own words)",
+    "P1:06 3.7 s (under 4 s: one clause; it holds on its own words)",
+    "P1:07a 3.78 s (under 4 s: one clause; it holds on its own words)",
+    "P1:07c 3.19 s (under 4 s: one clause; it holds on its own words)",
+    "P1:08a 3.9 s (under 4 s: one clause; it holds on its own words)",
+    "P1:08c 3.34 s (under 4 s: one clause; it holds on its own words)",
+    "N1:STATIONS 3.98 s (under 4 s: one clause; it holds on its own words)",
+    "N1:LAMPa 3.56 s (under 4 s: one clause; it holds on its own words)",
+    "N1:LAMPb 2.82 s (under 4 s: one clause; it holds on its own words)",
+    "N2:INDUCTIONb 2.07 s (under 4 s: one clause; it holds on its own words)",
+    "P2:03a 3.78 s (under 4 s: one clause; it holds on its own words)",
+    "P2:04a 3.58 s (under 4 s: one clause; it holds on its own words)",
+    "P2:05b 3.86 s (under 4 s: one clause; it holds on its own words)",
+    "P2:06 2.96 s (under 4 s: one clause; it holds on its own words)",
+    "P2:09a 2.15 s (under 4 s: one clause; it holds on its own words)",
+    "P2:09b 3.95 s (under 4 s: one clause; it holds on its own words)",
+    "P3:02b 2.48 s (under 4 s: one clause; it holds on its own words)",
+    "P3:02c 3.62 s (under 4 s: one clause; it holds on its own words)",
+    "P3:04a 2.51 s (under 4 s: one clause; it holds on its own words)",
+    "P3:05b 2.59 s (under 4 s: one clause; it holds on its own words)",
+    "P3:08 2.8 s (under 4 s: one clause; it holds on its own words)",
+    "N3:BOTHb 3.9 s (under 4 s: one clause; it holds on its own words)",
+    "P4:03a 3.98 s (under 4 s: one clause; it holds on its own words)",
+    "P4:02a 3.32 s (under 4 s: one clause; it holds on its own words)",
+    "P4:04b 3.16 s (under 4 s: one clause; it holds on its own words)",
+    "P4:04c 3.42 s (under 4 s: one clause; it holds on its own words)",
+    "P4:06a 2.76 s (under 4 s: one clause; it holds on its own words)",
+    "P4:06b 3.548 s (under 4 s: one clause; it holds on its own words)",
+    "P4:07a 3.31 s (under 4 s: one clause; it holds on its own words)",
+    "P4:08a 2.57 s (under 4 s: one clause; it holds on its own words)",
+    "P4:09a 2.99 s (under 4 s: one clause; it holds on its own words)",
+    "P4:09b 3.21 s (under 4 s: one clause; it holds on its own words)",
+    "N4:FACEOFFb 2.242 s (under 4 s: one clause; it holds on its own words)",
+    "P5:02c 3.56 s (under 4 s: one clause; it holds on its own words)",
+    "P5:02d 3.98 s (under 4 s: one clause; it holds on its own words)",
+    "P5:03b 3.58 s (under 4 s: one clause; it holds on its own words)",
+    "P5:03d 3.66 s (under 4 s: one clause; it holds on its own words)",
+    "P5:04a 3.01 s (under 4 s: one clause; it holds on its own words)",
+    "P5:04b 3.95 s (under 4 s: one clause; it holds on its own words)",
+    "P5:04c 2.26 s (under 4 s: one clause; it holds on its own words)",
+    "P5:06c 3.99 s (under 4 s: one clause; it holds on its own words)",
+    "P5:06e 3.435 s (under 4 s: one clause; it holds on its own words)",
+    "P5:08a 3.45 s (under 4 s: one clause; it holds on its own words)",
+    "P5:08c 2.752 s (under 4 s: one clause; it holds on its own words)",
+    "N6:AC_WAVEa 3.948 s (under 4 s: one clause; it holds on its own words)",
+    "N6:AC_WAVEc 3.38 s (under 4 s: one clause; it holds on its own words)",
+    "P6:03a 2.49 s (under 4 s: one clause; it holds on its own words)",
+    "P6:03c 2.56 s (under 4 s: one clause; it holds on its own words)",
+    "P6:04a 3.78 s (under 4 s: one clause; it holds on its own words)",
+    "P6:04d 3.87 s (under 4 s: one clause; it holds on its own words)",
+    "N6:BOTHb 3.84 s (under 4 s: one clause; it holds on its own words)",
+    "N6:NEXTa 3.48 s (under 4 s: one clause; it holds on its own words)",
+    "N6:NEXTc 3.05 s (under 4 s: one clause; it holds on its own words)",
+    "N6:NEXTd 2.952 s (under 4 s: one clause; it holds on its own words)"
+  ],
+  "parts": [
+    {
+      "part": "01",
+      "title": "The Copper Problem",
+      "film_in_s": 0,
+      "film_out_s": 98.352,
+      "cuts": 24,
+      "board": "parts/part-01_plates_v03.json"
+    },
+    {
+      "part": "02",
+      "title": "The Trick That Shrank the Wire",
+      "film_in_s": 99.052,
+      "film_out_s": 225.852,
+      "cuts": 29,
+      "board": "parts/part-02_plates_v03.json"
+    },
+    {
+      "part": "03",
+      "title": "The Motor Without Sparks",
+      "film_in_s": 226.552,
+      "film_out_s": 325.432,
+      "cuts": 23,
+      "board": "parts/part-03_plates_v03.json"
+    },
+    {
+      "part": "04",
+      "title": "The War of the Currents",
+      "film_in_s": 326.132,
+      "film_out_s": 424.452,
+      "cuts": 25,
+      "board": "parts/part-04_plates_v03.json"
+    },
+    {
+      "part": "05",
+      "title": "The White City and Niagara",
+      "film_in_s": 425.152,
+      "film_out_s": 527.784,
+      "cuts": 26,
+      "board": "parts/part-05_plates_v03.json"
+    },
+    {
+      "part": "06",
+      "title": "Why Both Currents Won",
+      "film_in_s": 528.484,
+      "film_out_s": 634.734,
+      "cuts": 27,
+      "board": "parts/part-06_plates_v03.json"
+    }
+  ]
+}

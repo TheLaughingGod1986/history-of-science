@@ -1,0 +1,762 @@
+{
+  "part": "02",
+  "title": "Part 02 — The Trick That Shrank the Wire",
+  "film": "128_Edison-Tesla-Westinghouse-Why-Do-We-Use-AC-Instead-Of-DC",
+  "working_title": "Why Do We Use AC Instead of DC? (Edison vs Tesla)",
+  "version": "v03_j6801_vo_natural_v02",
+  "task": "J6801",
+  "generation_authorized": false,
+  "script_file": "01_Script/edison_tesla_ac_dc_script_master_v03.md",
+  "script_sha256": "c389c3cfbf758f5f261103bc6aa174cdb85dcc6f48c7e546f50ae63c98d3bb8b",
+  "vo_file": "02_Voiceover/hos128_long_natural_v02.wav",
+  "vo_duration_s": 634.734,
+  "vo_timings": "02_Voiceover/delivery_natural_v02/WORD_TIMINGS.json",
+  "part_window_s": [
+    99.052,
+    225.852
+  ],
+  "flow_policy": "Nano Banana 2.1 still (0 cr) as start frame, then Veo 3.1 - Lite 8 s (5 cr) after the three-row pilot passes. Omni 1.2 Flash only by a Chief ruling after a failed pilot. One continuous shot per prompt, no text, no named people.",
+  "plates": [
+    {
+      "id": "P2:01",
+      "v01_row": "P2:01",
+      "film_in_s": 98.352,
+      "film_out_s": 99.052,
+      "dur_s": 0.7,
+      "spoken_under_cut": "",
+      "source_kind": "chapter_or_end_card",
+      "explorer": false,
+      "shot_description": "Chapter card: The Trick That Shrank the Wire (case file desk)",
+      "teach_overlays": {},
+      "generation_authorized": false,
+      "credits_try1": 0,
+      "vo_in_s": 98.352,
+      "vo_out_s": 99.052,
+      "edit_in_s": 98.352,
+      "edit_out_s": 99.852,
+      "edit_dur_s": 1.5
+    },
+    {
+      "id": "P2:02a",
+      "v01_row": "P2:02",
+      "film_in_s": 99.052,
+      "film_out_s": 103.152,
+      "dur_s": 4.1,
+      "spoken_under_cut": "The physics is clear. Power equals voltage times current.",
+      "source_kind": "code_graphic",
+      "explorer": false,
+      "shot_description": "Own house diagram on a warm drafting-desk texture: POWER = VOLTAGE × CURRENT draws on, with a brass voltage dial and a current arrow.",
+      "teach_overlays": {},
+      "generation_authorized": false,
+      "credits_try1": 0,
+      "backdrop": "full-frame house diagram on the moving period-paper texture of the house code-graphic kit",
+      "vo_in_s": 99.052,
+      "vo_out_s": 103.152,
+      "edit_in_s": 99.852,
+      "edit_out_s": 103.952,
+      "edit_dur_s": 4.1
+    },
+    {
+      "id": "P2:02b",
+      "v01_row": "P2:02",
+      "film_in_s": 103.152,
+      "film_out_s": 109.032,
+      "dur_s": 5.88,
+      "spoken_under_cut": "What heats a wire is current, and wasted heat grows with the square of the current.",
+      "source_kind": "flow_still_then_veo_3_1_lite",
+      "explorer": false,
+      "shot_description": "Close-up of a copper wire on a workbench carrying heavy current: it glows deeper and deeper orange as heat shimmer rises from it in a dim workshop.",
+      "teach_overlays": {},
+      "generation_authorized": false,
+      "still_model": "Nano Banana 2.1 (0 cr)",
+      "clip_model": "Veo 3.1 - Lite 8 s (5 cr)",
+      "prompt": "Premium 3D cartoon in the HOS warm period palette. Close-up of a copper wire on a workbench carrying heavy current: it glows deeper and deeper orange as heat shimmer rises from it in a dim workshop. One continuous shot. Stable warm light, zero flicker, zero lava drip or molten bead. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Explorer. No Orbit.",
+      "credits_try1": 5,
+      "vo_in_s": 103.152,
+      "vo_out_s": 109.032,
+      "edit_in_s": 103.952,
+      "edit_out_s": 109.832,
+      "edit_dur_s": 5.88
+    },
+    {
+      "id": "P2:02c",
+      "v01_row": "P2:02",
+      "film_in_s": 109.032,
+      "film_out_s": 113.842,
+      "dur_s": 4.81,
+      "spoken_under_cut": "Raise voltage ten times, and you need one-tenth of the current.",
+      "source_kind": "code_graphic",
+      "explorer": false,
+      "shot_description": "Own house diagram: two wires side by side; the voltage dial climbs ten times while the current arrow shrinks to one tenth.",
+      "teach_overlays": {
+        "data": [
+          "Raise voltage 10x: current 1/10, heat loss 1/100"
+        ]
+      },
+      "generation_authorized": false,
+      "overlay_timing": {
+        "data": {
+          "in_s": 109.032,
+          "out_s": 113.842
+        }
+      },
+      "credits_try1": 0,
+      "backdrop": "P2:02b Lite clip (glowing wire), defocused and slowed to half speed under the picture",
+      "vo_in_s": 109.032,
+      "vo_out_s": 113.842,
+      "edit_in_s": 109.832,
+      "edit_out_s": 114.642,
+      "edit_dur_s": 4.81
+    },
+    {
+      "id": "P2:02d",
+      "v01_row": "P2:02",
+      "film_in_s": 113.842,
+      "film_out_s": 118.772,
+      "dur_s": 4.93,
+      "spoken_under_cut": "Ten times the voltage meant one-hundredth the wasted heat.",
+      "source_kind": "code_graphic",
+      "explorer": false,
+      "shot_description": "Same diagram, next step: an inked heat-loss bar drops to one hundredth of its height.",
+      "teach_overlays": {
+        "scale": [
+          "ten times voltage, one hundredth heat"
+        ]
+      },
+      "generation_authorized": false,
+      "overlay_timing": {
+        "scale": {
+          "in_s": 113.842,
+          "out_s": 118.772
+        }
+      },
+      "credits_try1": 0,
+      "backdrop": "P2:02b Lite clip (glowing wire), defocused and slowed to half speed under the picture",
+      "vo_in_s": 113.842,
+      "vo_out_s": 118.772,
+      "edit_in_s": 114.642,
+      "edit_out_s": 119.572,
+      "edit_dur_s": 4.93
+    },
+    {
+      "id": "N2:SAFETYa",
+      "v01_row": null,
+      "film_in_s": 118.772,
+      "film_out_s": 124.352,
+      "dur_s": 5.58,
+      "spoken_under_cut": "The catch was safety. You cannot feed thousands of volts straight into a house lamp.",
+      "source_kind": "flow_still_then_veo_3_1_lite",
+      "explorer": false,
+      "shot_description": "An 1880s street at dusk: a thin overhead wire hums with faint blue crackle as it nears a brick house where a small parlour lamp waits unlit; the camera follows the wire to the house.",
+      "teach_overlays": {},
+      "generation_authorized": false,
+      "still_model": "Nano Banana 2.1 (0 cr)",
+      "clip_model": "Veo 3.1 - Lite 8 s (5 cr)",
+      "prompt": "Premium 3D cartoon in the HOS warm period palette. An 1880s street at dusk: a thin overhead wire hums with faint blue crackle as it nears a brick house where a small parlour lamp waits unlit; the camera follows the wire to the house. One continuous shot. Stable warm light, zero flicker, zero lava drip or molten bead. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Explorer. No Orbit.",
+      "credits_try1": 5,
+      "vo_in_s": 118.772,
+      "vo_out_s": 124.352,
+      "edit_in_s": 119.572,
+      "edit_out_s": 125.152,
+      "edit_dur_s": 5.58
+    },
+    {
+      "id": "N2:SAFETYb",
+      "v01_row": null,
+      "film_in_s": 124.352,
+      "film_out_s": 130.192,
+      "dur_s": 5.84,
+      "spoken_under_cut": "You needed to step voltage up for travel and safely down at the door.",
+      "source_kind": "flow_still_then_veo_3_1_lite",
+      "explorer": false,
+      "shot_description": "At the front door of the brick house, a small brass step-down box glows softly and a plain short wire carries gentle light to the parlour lamp, which lights; slow push in.",
+      "teach_overlays": {
+        "label": [
+          "STEP UP, STEP DOWN"
+        ]
+      },
+      "generation_authorized": false,
+      "overlay_timing": {
+        "label": {
+          "in_s": 124.352,
+          "out_s": 130.192
+        }
+      },
+      "still_model": "Nano Banana 2.1 (0 cr)",
+      "clip_model": "Veo 3.1 - Lite 8 s (5 cr)",
+      "prompt": "Premium 3D cartoon in the HOS warm period palette. At the front door of the brick house, a small brass step-down box glows softly and a plain short wire carries gentle light to the parlour lamp, which lights; slow push in. One continuous shot. Stable warm light, zero flicker, zero lava drip or molten bead. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Explorer. No Orbit.",
+      "credits_try1": 5,
+      "vo_in_s": 124.352,
+      "vo_out_s": 130.192,
+      "edit_in_s": 125.152,
+      "edit_out_s": 130.992,
+      "edit_dur_s": 5.84
+    },
+    {
+      "id": "N2:INDUCTIONa",
+      "v01_row": null,
+      "film_in_s": 130.192,
+      "film_out_s": 135.152,
+      "dur_s": 4.96,
+      "spoken_under_cut": "In the eighteen eighties, direct current had no simple box to shift voltage.",
+      "source_kind": "code_graphic",
+      "explorer": false,
+      "shot_description": "Own house diagram: a direct current drawn as a flat steady line; beside it an empty outline of a box with a question mark — no simple way to shift its voltage.",
+      "teach_overlays": {},
+      "generation_authorized": false,
+      "credits_try1": 0,
+      "backdrop": "full-frame house diagram on the moving period-paper texture of the house code-graphic kit",
+      "vo_in_s": 130.192,
+      "vo_out_s": 135.152,
+      "edit_in_s": 130.992,
+      "edit_out_s": 135.952,
+      "edit_dur_s": 4.96
+    },
+    {
+      "id": "N2:INDUCTIONb",
+      "v01_row": null,
+      "film_in_s": 135.152,
+      "film_out_s": 137.222,
+      "dur_s": 2.07,
+      "spoken_under_cut": "Alternating current did.",
+      "source_kind": "code_graphic",
+      "explorer": false,
+      "shot_description": "Same diagram, next step: an alternating current drawn as a wave that reverses back and forth.",
+      "teach_overlays": {},
+      "generation_authorized": false,
+      "credits_try1": 0,
+      "backdrop": "full-frame house diagram on the moving period-paper texture of the house code-graphic kit",
+      "vo_in_s": 135.152,
+      "vo_out_s": 137.222,
+      "edit_in_s": 135.952,
+      "edit_out_s": 138.022,
+      "edit_dur_s": 2.07
+    },
+    {
+      "id": "N2:INDUCTIONc",
+      "v01_row": null,
+      "film_in_s": 137.222,
+      "film_out_s": 141.852,
+      "dur_s": 4.63,
+      "spoken_under_cut": "Because it reverses direction repeatedly, its shifting magnetic field",
+      "source_kind": "flow_still_then_veo_3_1_lite",
+      "explorer": false,
+      "shot_description": "Close-up of two copper coils wound on a closed iron ring on a period workbench; a soft warm shimmer swells and fades through the iron in a steady rhythm; slow orbit around the ring.",
+      "teach_overlays": {},
+      "generation_authorized": false,
+      "still_model": "Nano Banana 2.1 (0 cr)",
+      "clip_model": "Veo 3.1 - Lite 8 s (5 cr)",
+      "prompt": "Premium 3D cartoon in the HOS warm period palette. Close-up of two copper coils wound on a closed iron ring on a period workbench; a soft warm shimmer swells and fades through the iron in a steady rhythm; slow orbit around the ring. One continuous shot. Stable warm light, zero flicker, zero lava drip or molten bead. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Explorer. No Orbit.",
+      "credits_try1": 5,
+      "vo_in_s": 137.222,
+      "vo_out_s": 141.852,
+      "edit_in_s": 138.022,
+      "edit_out_s": 142.652,
+      "edit_dur_s": 4.63
+    },
+    {
+      "id": "N2:INDUCTIONd",
+      "v01_row": null,
+      "film_in_s": 141.852,
+      "film_out_s": 147.452,
+      "dur_s": 5.6,
+      "spoken_under_cut": "induces a new voltage in a neighboring coil with no moving parts.",
+      "source_kind": "code_graphic",
+      "explorer": false,
+      "shot_description": "Own house diagram: the first coil's field lines swell and collapse through the iron core and draw a matching wave in the second coil; no moving parts.",
+      "teach_overlays": {
+        "label": [
+          "CHANGING FIELD, NEW VOLTAGE"
+        ]
+      },
+      "generation_authorized": false,
+      "overlay_timing": {
+        "label": {
+          "in_s": 141.852,
+          "out_s": 147.452
+        }
+      },
+      "credits_try1": 0,
+      "backdrop": "N2:INDUCTIONc Lite clip (coils on an iron ring), defocused and slowed to half speed under the picture",
+      "vo_in_s": 141.852,
+      "vo_out_s": 147.452,
+      "edit_in_s": 142.652,
+      "edit_out_s": 148.252,
+      "edit_dur_s": 5.6
+    },
+    {
+      "id": "P2:03a",
+      "v01_row": "P2:03",
+      "film_in_s": 147.452,
+      "film_out_s": 151.232,
+      "dur_s": 3.78,
+      "spoken_under_cut": "In eighteen eighty-five, building on earlier European trials,",
+      "source_kind": "flow_still_then_veo_3_1_lite",
+      "explorer": false,
+      "shot_description": "An 1885 Budapest engineering works: a tall brick workshop hall with gas lamps, workbenches and coils of copper wire, snow on the windowsills; slow crane down into the hall.",
+      "teach_overlays": {
+        "when": [
+          "Budapest, 1885"
+        ]
+      },
+      "generation_authorized": false,
+      "overlay_timing": {
+        "when": {
+          "in_s": 147.452,
+          "out_s": 151.232
+        }
+      },
+      "still_model": "Nano Banana 2.1 (0 cr)",
+      "clip_model": "Veo 3.1 - Lite 8 s (5 cr)",
+      "prompt": "Premium 3D cartoon in the HOS warm period palette. An 1885 Budapest engineering works: a tall brick workshop hall with gas lamps, workbenches and coils of copper wire, snow on the windowsills; slow crane down into the hall. One continuous shot. Stable warm light, zero flicker, zero lava drip or molten bead. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Explorer. No Orbit.",
+      "credits_try1": 5,
+      "vo_in_s": 147.452,
+      "vo_out_s": 151.232,
+      "edit_in_s": 148.252,
+      "edit_out_s": 152.032,
+      "edit_dur_s": 3.78
+    },
+    {
+      "id": "P2:03b",
+      "v01_row": "P2:03",
+      "film_in_s": 151.232,
+      "film_out_s": 156.372,
+      "dur_s": 5.14,
+      "spoken_under_cut": "three Budapest engineers unveiled a closed iron core device",
+      "source_kind": "flow_still_then_veo_3_1_lite",
+      "explorer": false,
+      "shot_description": "Three engineers in waistcoats and aprons wind neat copper coils around a closed iron ring on a workbench; slow push in on their hands.",
+      "teach_overlays": {},
+      "generation_authorized": false,
+      "still_model": "Nano Banana 2.1 (0 cr)",
+      "clip_model": "Veo 3.1 - Lite 8 s (5 cr)",
+      "prompt": "Premium 3D cartoon in the HOS warm period palette. Three engineers in waistcoats and aprons wind neat copper coils around a closed iron ring on a workbench; slow push in on their hands. One continuous shot. Stable warm light, zero flicker, zero lava drip or molten bead. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Explorer. No Orbit.",
+      "credits_try1": 5,
+      "vo_in_s": 151.232,
+      "vo_out_s": 156.372,
+      "edit_in_s": 152.032,
+      "edit_out_s": 157.172,
+      "edit_dur_s": 5.14
+    },
+    {
+      "id": "P2:04a",
+      "v01_row": "P2:04",
+      "film_in_s": 156.372,
+      "film_out_s": 159.952,
+      "dur_s": 3.58,
+      "spoken_under_cut": "wired in parallel so lamps switched independently.",
+      "source_kind": "flow_still_then_veo_3_1_lite",
+      "explorer": false,
+      "shot_description": "A row of five lamps wired in parallel on a workshop wall: one lamp switches off and on by its own small switch while the others stay steady and bright.",
+      "teach_overlays": {},
+      "generation_authorized": false,
+      "still_model": "Nano Banana 2.1 (0 cr)",
+      "clip_model": "Veo 3.1 - Lite 8 s (5 cr)",
+      "prompt": "Premium 3D cartoon in the HOS warm period palette. A row of five lamps wired in parallel on a workshop wall: one lamp switches off and on by its own small switch while the others stay steady and bright. One continuous shot. Stable warm light, zero flicker, zero lava drip or molten bead. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Explorer. No Orbit.",
+      "credits_try1": 5,
+      "vo_in_s": 156.372,
+      "vo_out_s": 159.952,
+      "edit_in_s": 157.172,
+      "edit_out_s": 160.752,
+      "edit_dur_s": 3.58
+    },
+    {
+      "id": "P2:04b",
+      "v01_row": "P2:04",
+      "film_in_s": 159.952,
+      "film_out_s": 164.132,
+      "dur_s": 4.18,
+      "spoken_under_cut": "They helped popularize its name, the transformer.",
+      "source_kind": "flow_still_then_veo_3_1_lite",
+      "explorer": false,
+      "shot_description": "The finished closed-core ring transformer sits on the workbench, humming softly, with two lamps glowing beside it; slow orbit around it.",
+      "teach_overlays": {
+        "label": [
+          "CLOSED-CORE TRANSFORMER"
+        ]
+      },
+      "generation_authorized": false,
+      "overlay_timing": {
+        "label": {
+          "in_s": 159.952,
+          "out_s": 164.132
+        }
+      },
+      "still_model": "Nano Banana 2.1 (0 cr)",
+      "clip_model": "Veo 3.1 - Lite 8 s (5 cr)",
+      "prompt": "Premium 3D cartoon in the HOS warm period palette. The finished closed-core ring transformer sits on the workbench, humming softly, with two lamps glowing beside it; slow orbit around it. One continuous shot. Stable warm light, zero flicker, zero lava drip or molten bead. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Explorer. No Orbit.",
+      "credits_try1": 5,
+      "vo_in_s": 159.952,
+      "vo_out_s": 164.132,
+      "edit_in_s": 160.752,
+      "edit_out_s": 164.932,
+      "edit_dur_s": 4.18
+    },
+    {
+      "id": "P2:05a",
+      "v01_row": "P2:05",
+      "film_in_s": 164.132,
+      "film_out_s": 168.812,
+      "dur_s": 4.68,
+      "spoken_under_cut": "That year, George Westinghouse, rich from inventing the railway air brake,",
+      "source_kind": "archive_parallax",
+      "explorer": false,
+      "shot_description": "George Westinghouse portrait photograph, 1880s",
+      "teach_overlays": {
+        "who": [
+          "George Westinghouse (1846–1914) — industrialist & inventor"
+        ]
+      },
+      "generation_authorized": false,
+      "overlay_timing": {
+        "who": {
+          "in_s": 164.132,
+          "out_s": 168.812
+        }
+      },
+      "credits_try1": 0,
+      "backdrop": "P2:05b Lite clip (transformer crates on the dock), defocused and slowed to half speed under the picture",
+      "archive_ref": "WESTINGHOUSE_A",
+      "archive": {
+        "shows": "George Westinghouse portrait photograph, 1880s",
+        "search": "George Westinghouse portrait",
+        "file": null,
+        "url": null,
+        "license": null,
+        "date": null,
+        "verified_utc": null
+      },
+      "vo_in_s": 164.132,
+      "vo_out_s": 168.812,
+      "edit_in_s": 164.932,
+      "edit_out_s": 169.612,
+      "edit_dur_s": 4.68
+    },
+    {
+      "id": "P2:05b",
+      "v01_row": "P2:05",
+      "film_in_s": 168.812,
+      "film_out_s": 172.672,
+      "dur_s": 3.86,
+      "spoken_under_cut": "bought American rights to early European transformers",
+      "source_kind": "flow_still_then_veo_3_1_lite",
+      "explorer": false,
+      "shot_description": "A New York dock in the 1880s: dockhands unload wooden crates of transformers from a steamship onto a horse-drawn wagon, plain unmarked crates; slow pan along the quay.",
+      "teach_overlays": {},
+      "generation_authorized": false,
+      "still_model": "Nano Banana 2.1 (0 cr)",
+      "clip_model": "Veo 3.1 - Lite 8 s (5 cr)",
+      "prompt": "Premium 3D cartoon in the HOS warm period palette. A New York dock in the 1880s: dockhands unload wooden crates of transformers from a steamship onto a horse-drawn wagon, plain unmarked crates; slow pan along the quay. One continuous shot. Stable warm light, zero flicker, zero lava drip or molten bead. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Explorer. No Orbit.",
+      "credits_try1": 5,
+      "vo_in_s": 168.812,
+      "vo_out_s": 172.672,
+      "edit_in_s": 169.612,
+      "edit_out_s": 173.472,
+      "edit_dur_s": 3.86
+    },
+    {
+      "id": "P2:06",
+      "v01_row": "P2:06",
+      "film_in_s": 172.672,
+      "film_out_s": 175.632,
+      "dur_s": 2.96,
+      "spoken_under_cut": "and backed engineer William Stanley.",
+      "source_kind": "archive_parallax",
+      "explorer": false,
+      "shot_description": "William Stanley Jr. portrait photograph",
+      "teach_overlays": {
+        "who": [
+          "William Stanley Jr. (1858–1916) — electrical engineer"
+        ]
+      },
+      "generation_authorized": false,
+      "overlay_timing": {
+        "who": {
+          "in_s": 172.672,
+          "out_s": 175.632
+        }
+      },
+      "credits_try1": 0,
+      "backdrop": "P2:07a Lite clip (snowy Main Street at dusk), defocused and slowed to half speed under the picture",
+      "archive_ref": "STANLEY_A",
+      "archive": {
+        "shows": "William Stanley Jr. portrait photograph",
+        "search": "William Stanley Jr",
+        "file": null,
+        "url": null,
+        "license": null,
+        "date": null,
+        "verified_utc": null
+      },
+      "vo_in_s": 172.672,
+      "vo_out_s": 175.632,
+      "edit_in_s": 173.472,
+      "edit_out_s": 176.432,
+      "edit_dur_s": 2.96
+    },
+    {
+      "id": "P2:07a",
+      "v01_row": "P2:07",
+      "film_in_s": 175.632,
+      "film_out_s": 180.432,
+      "dur_s": 4.8,
+      "spoken_under_cut": "On the twentieth of March, eighteen eighty-six, in Great Barrington, Massachusetts,",
+      "source_kind": "flow_still_then_veo_3_1_lite",
+      "explorer": false,
+      "shot_description": "Snowy dusk in a small 1886 New England town: an old brick rubber mill beside a frozen river, and along Main Street wires fastened to bare elm trees; slow crane down.",
+      "teach_overlays": {
+        "when": [
+          "Great Barrington, 20 March 1886"
+        ]
+      },
+      "generation_authorized": false,
+      "overlay_timing": {
+        "when": {
+          "in_s": 175.632,
+          "out_s": 180.432
+        }
+      },
+      "still_model": "Nano Banana 2.1 (0 cr)",
+      "clip_model": "Veo 3.1 - Lite 8 s (5 cr)",
+      "prompt": "Premium 3D cartoon in the HOS warm period palette. Snowy dusk in a small 1886 New England town: an old brick rubber mill beside a frozen river, and along Main Street wires fastened to bare elm trees; slow crane down. One continuous shot. Stable warm light, zero flicker, zero lava drip or molten bead. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Explorer. No Orbit.",
+      "credits_try1": 5,
+      "vo_in_s": 175.632,
+      "vo_out_s": 180.432,
+      "edit_in_s": 176.432,
+      "edit_out_s": 181.232,
+      "edit_dur_s": 4.8
+    },
+    {
+      "id": "P2:07b",
+      "v01_row": "P2:07",
+      "film_in_s": 180.432,
+      "film_out_s": 184.492,
+      "dur_s": 4.06,
+      "spoken_under_cut": "Stanley flipped the switch inside an old rubber mill.",
+      "source_kind": "flow_still_then_veo_3_1_lite",
+      "explorer": false,
+      "shot_description": "Inside the old rubber mill, a slim young engineer with a neat moustache, in shirtsleeves and a waistcoat throws a brass knife switch on a wooden board; a coil hums and a lamp flickers on warmly; medium shot.",
+      "teach_overlays": {},
+      "generation_authorized": false,
+      "still_model": "Nano Banana 2.1 (0 cr)",
+      "clip_model": "Veo 3.1 - Lite 8 s (5 cr)",
+      "prompt": "Premium 3D cartoon in the HOS warm period palette. Inside the old rubber mill, a slim young engineer with a neat moustache, in shirtsleeves and a waistcoat throws a brass knife switch on a wooden board; a coil hums and a lamp flickers on warmly; medium shot. One continuous shot. Stable warm light, zero flicker, zero lava drip or molten bead. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Explorer. No Orbit.",
+      "credits_try1": 5,
+      "vo_in_s": 180.432,
+      "vo_out_s": 184.492,
+      "edit_in_s": 181.232,
+      "edit_out_s": 185.292,
+      "edit_dur_s": 4.06
+    },
+    {
+      "id": "P2:08a",
+      "v01_row": "P2:08",
+      "film_in_s": 184.492,
+      "film_out_s": 188.892,
+      "dur_s": 4.4,
+      "spoken_under_cut": "First, he proved transformers could raise and lower voltage,",
+      "source_kind": "code_graphic",
+      "explorer": false,
+      "shot_description": "Own house diagram, top track: a 500 V source and a step-up transformer draw on.",
+      "teach_overlays": {},
+      "generation_authorized": false,
+      "credits_try1": 0,
+      "backdrop": "P2:07b Lite clip (inside the rubber mill), defocused and slowed to half speed under the picture",
+      "vo_in_s": 184.492,
+      "vo_out_s": 188.892,
+      "edit_in_s": 185.292,
+      "edit_out_s": 189.692,
+      "edit_dur_s": 4.4
+    },
+    {
+      "id": "P2:08b",
+      "v01_row": "P2:08",
+      "film_in_s": 188.892,
+      "film_out_s": 193.602,
+      "dur_s": 4.71,
+      "spoken_under_cut": "stepping five hundred volts up sixfold to three thousand volts",
+      "source_kind": "code_graphic",
+      "explorer": false,
+      "shot_description": "Same track, next step: 500 V climbs sixfold to 3,000 V along the line.",
+      "teach_overlays": {
+        "data": [
+          "Great Barrington proof — 500 V to 3,000 V to 500 V demo; 500 V street line to 100 V across 20 businesses"
+        ]
+      },
+      "generation_authorized": false,
+      "overlay_timing": {
+        "data": {
+          "in_s": 188.892,
+          "out_s": 193.602
+        }
+      },
+      "credits_try1": 0,
+      "backdrop": "P2:07b Lite clip (inside the rubber mill), defocused and slowed to half speed under the picture",
+      "vo_in_s": 188.892,
+      "vo_out_s": 193.602,
+      "edit_in_s": 189.692,
+      "edit_out_s": 194.402,
+      "edit_dur_s": 4.71
+    },
+    {
+      "id": "P2:08c",
+      "v01_row": "P2:08",
+      "film_in_s": 193.602,
+      "film_out_s": 198.312,
+      "dur_s": 4.71,
+      "spoken_under_cut": "across thirty series lamps, then back to five hundred volts.",
+      "source_kind": "flow_still_then_veo_3_1_lite",
+      "explorer": false,
+      "shot_description": "Inside the mill, a long string of thirty lamps wired in a single series loop glows warmly along the rafters; the camera tracks the length of the string.",
+      "teach_overlays": {},
+      "generation_authorized": false,
+      "still_model": "Nano Banana 2.1 (0 cr)",
+      "clip_model": "Veo 3.1 - Lite 8 s (5 cr)",
+      "prompt": "Premium 3D cartoon in the HOS warm period palette. Inside the mill, a long string of thirty lamps wired in a single series loop glows warmly along the rafters; the camera tracks the length of the string. One continuous shot. Stable warm light, zero flicker, zero lava drip or molten bead. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Explorer. No Orbit.",
+      "credits_try1": 5,
+      "vo_in_s": 193.602,
+      "vo_out_s": 198.312,
+      "edit_in_s": 194.402,
+      "edit_out_s": 199.112,
+      "edit_dur_s": 4.71
+    },
+    {
+      "id": "P2:08d",
+      "v01_row": "P2:08",
+      "film_in_s": 198.312,
+      "film_out_s": 203.292,
+      "dur_s": 4.98,
+      "spoken_under_cut": "Then, along Main Street, wires fastened to elm trees carried",
+      "source_kind": "flow_still_then_veo_3_1_lite",
+      "explorer": false,
+      "shot_description": "Snowy Main Street at dusk: wires fastened to bare elm trees run past shopfronts toward the town; slow dolly along the trees.",
+      "teach_overlays": {},
+      "generation_authorized": false,
+      "still_model": "Nano Banana 2.1 (0 cr)",
+      "clip_model": "Veo 3.1 - Lite 8 s (5 cr)",
+      "prompt": "Premium 3D cartoon in the HOS warm period palette. Snowy Main Street at dusk: wires fastened to bare elm trees run past shopfronts toward the town; slow dolly along the trees. One continuous shot. Stable warm light, zero flicker, zero lava drip or molten bead. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Explorer. No Orbit.",
+      "credits_try1": 5,
+      "vo_in_s": 198.312,
+      "vo_out_s": 203.292,
+      "edit_in_s": 199.112,
+      "edit_out_s": 204.092,
+      "edit_dur_s": 4.98
+    },
+    {
+      "id": "P2:08e",
+      "v01_row": "P2:08",
+      "film_in_s": 203.292,
+      "film_out_s": 208.702,
+      "dur_s": 5.41,
+      "spoken_under_cut": "five hundred volts to six basement transformers, delivering one hundred volts,",
+      "source_kind": "code_graphic",
+      "explorer": false,
+      "shot_description": "Own house diagram, bottom track: the 500 V street line feeds six basement transformers that step it down to 100 V.",
+      "teach_overlays": {},
+      "generation_authorized": false,
+      "credits_try1": 0,
+      "backdrop": "P2:08d Lite clip (elm-tree wires on Main Street), defocused and slowed to half speed under the picture",
+      "vo_in_s": 203.292,
+      "vo_out_s": 208.702,
+      "edit_in_s": 204.092,
+      "edit_out_s": 209.502,
+      "edit_dur_s": 5.41
+    },
+    {
+      "id": "P2:08f",
+      "v01_row": "P2:08",
+      "film_in_s": 208.702,
+      "film_out_s": 213.772,
+      "dur_s": 5.07,
+      "spoken_under_cut": "thirty times lower than that peak, to twenty businesses.",
+      "source_kind": "code_graphic",
+      "explorer": false,
+      "shot_description": "Same track, next step: 100 V lamps light up in twenty shop windows along the track.",
+      "teach_overlays": {
+        "scale": [
+          "sixfold boost up, thirty times lower at the lamp"
+        ]
+      },
+      "generation_authorized": false,
+      "overlay_timing": {
+        "scale": {
+          "in_s": 208.702,
+          "out_s": 213.772
+        }
+      },
+      "credits_try1": 0,
+      "backdrop": "P2:08d Lite clip (elm-tree wires on Main Street), defocused and slowed to half speed under the picture",
+      "vo_in_s": 208.702,
+      "vo_out_s": 213.772,
+      "edit_in_s": 209.502,
+      "edit_out_s": 214.572,
+      "edit_dur_s": 5.07
+    },
+    {
+      "id": "P2:09a",
+      "v01_row": "P2:09",
+      "film_in_s": 213.772,
+      "film_out_s": 215.922,
+      "dur_s": 2.15,
+      "spoken_under_cut": "The transformer principle worked.",
+      "source_kind": "flow_still_then_veo_3_1_lite",
+      "explorer": false,
+      "shot_description": "Shop windows along the snowy Main Street glow steadily with lamplight as townsfolk pause to look in; slow push.",
+      "teach_overlays": {},
+      "generation_authorized": false,
+      "still_model": "Nano Banana 2.1 (0 cr)",
+      "clip_model": "Veo 3.1 - Lite 8 s (5 cr)",
+      "prompt": "Premium 3D cartoon in the HOS warm period palette. Shop windows along the snowy Main Street glow steadily with lamplight as townsfolk pause to look in; slow push. One continuous shot. Stable warm light, zero flicker, zero lava drip or molten bead. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Explorer. No Orbit.",
+      "credits_try1": 5,
+      "vo_in_s": 213.772,
+      "vo_out_s": 215.922,
+      "edit_in_s": 214.572,
+      "edit_out_s": 216.722,
+      "edit_dur_s": 2.15
+    },
+    {
+      "id": "P2:09b",
+      "v01_row": "P2:09",
+      "film_in_s": 215.922,
+      "film_out_s": 219.872,
+      "dur_s": 3.95,
+      "spoken_under_cut": "Scaling it into a wider network was the next challenge.",
+      "source_kind": "flow_still_then_veo_3_1_lite",
+      "explorer": true,
+      "shot_description": "Beside a brick basement wall off Main Street, the Explorer leans close to a humming wooden transformer box, holds his brass compass near the insulated wire as the needle trembles, widens his eyes behind his round gold glasses, and steps back out of frame.",
+      "teach_overlays": {},
+      "generation_authorized": false,
+      "still_model": "Nano Banana 2.1 (0 cr)",
+      "clip_model": "Veo 3.1 - Lite 8 s (5 cr)",
+      "prompt": "Premium 3D cartoon in the HOS warm period palette. Beside a brick basement wall off Main Street, the Explorer leans close to a humming wooden transformer box, holds his brass compass near the insulated wire as the needle trembles, widens his eyes behind his round gold glasses, and steps back out of frame. One continuous shot. Stable warm light, zero flicker, zero lava drip or molten bead. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. The Explorer exactly as the attached character sheet. No Orbit.",
+      "credits_try1": 5,
+      "vo_in_s": 215.922,
+      "vo_out_s": 219.872,
+      "edit_in_s": 216.722,
+      "edit_out_s": 220.672,
+      "edit_dur_s": 3.95
+    },
+    {
+      "id": "P2:09c",
+      "v01_row": "P2:09",
+      "film_in_s": 219.872,
+      "film_out_s": 225.852,
+      "dur_s": 5.98,
+      "spoken_under_cut": "Yet Edison still held one trump card. What couldn't alternating current do yet?",
+      "source_kind": "flow_still_then_veo_3_1_lite",
+      "explorer": false,
+      "shot_description": "A quiet 1880s factory: a long belt-and-lathe shaft stands still and silent, while a lone alternating-current lamp wire glows overhead, lighting but not turning anything; slow push toward the idle belts.",
+      "teach_overlays": {},
+      "generation_authorized": false,
+      "still_model": "Nano Banana 2.1 (0 cr)",
+      "clip_model": "Veo 3.1 - Lite 8 s (5 cr)",
+      "prompt": "Premium 3D cartoon in the HOS warm period palette. A quiet 1880s factory: a long belt-and-lathe shaft stands still and silent, while a lone alternating-current lamp wire glows overhead, lighting but not turning anything; slow push toward the idle belts. One continuous shot. Stable warm light, zero flicker, zero lava drip or molten bead. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Explorer. No Orbit.",
+      "credits_try1": 5,
+      "vo_in_s": 219.872,
+      "vo_out_s": 225.852,
+      "edit_in_s": 220.672,
+      "edit_out_s": 226.652,
+      "edit_dur_s": 5.98
+    }
+  ]
+}

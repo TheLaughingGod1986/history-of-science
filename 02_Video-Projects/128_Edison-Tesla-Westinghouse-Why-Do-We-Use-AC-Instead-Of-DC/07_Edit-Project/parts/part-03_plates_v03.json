@@ -1,0 +1,652 @@
+{
+  "part": "03",
+  "title": "Part 03 — The Motor Without Sparks",
+  "film": "128_Edison-Tesla-Westinghouse-Why-Do-We-Use-AC-Instead-Of-DC",
+  "working_title": "Why Do We Use AC Instead of DC? (Edison vs Tesla)",
+  "version": "v03_j6801_vo_natural_v02",
+  "task": "J6801",
+  "generation_authorized": false,
+  "script_file": "01_Script/edison_tesla_ac_dc_script_master_v03.md",
+  "script_sha256": "c389c3cfbf758f5f261103bc6aa174cdb85dcc6f48c7e546f50ae63c98d3bb8b",
+  "vo_file": "02_Voiceover/hos128_long_natural_v02.wav",
+  "vo_duration_s": 634.734,
+  "vo_timings": "02_Voiceover/delivery_natural_v02/WORD_TIMINGS.json",
+  "part_window_s": [
+    226.552,
+    325.432
+  ],
+  "flow_policy": "Nano Banana 2.1 still (0 cr) as start frame, then Veo 3.1 - Lite 8 s (5 cr) after the three-row pilot passes. Omni 1.2 Flash only by a Chief ruling after a failed pilot. One continuous shot per prompt, no text, no named people.",
+  "plates": [
+    {
+      "id": "P3:01",
+      "v01_row": "P3:01",
+      "film_in_s": 225.852,
+      "film_out_s": 226.552,
+      "dur_s": 0.7,
+      "spoken_under_cut": "",
+      "source_kind": "chapter_or_end_card",
+      "explorer": false,
+      "shot_description": "Chapter card: The Motor Without Sparks (case file desk)",
+      "teach_overlays": {},
+      "generation_authorized": false,
+      "credits_try1": 0,
+      "vo_in_s": 225.852,
+      "vo_out_s": 226.552,
+      "edit_in_s": 226.652,
+      "edit_out_s": 228.152,
+      "edit_dur_s": 1.5
+    },
+    {
+      "id": "P3:02a",
+      "v01_row": "P3:02",
+      "film_in_s": 226.552,
+      "film_out_s": 230.592,
+      "dur_s": 4.04,
+      "spoken_under_cut": "Cities didn't just want parlor lights. Factories needed motors.",
+      "source_kind": "flow_still_then_veo_3_1_lite",
+      "explorer": false,
+      "shot_description": "A bustling 1880s factory floor: leather belts and pulleys overhead, rows of lathes waiting for power, lamps hanging from the beams; slow crane across.",
+      "teach_overlays": {
+        "label": [
+          "LIGHTS WITHOUT MOTORS"
+        ]
+      },
+      "generation_authorized": false,
+      "overlay_timing": {
+        "label": {
+          "in_s": 226.552,
+          "out_s": 230.592
+        }
+      },
+      "still_model": "Nano Banana 2.1 (0 cr)",
+      "clip_model": "Veo 3.1 - Lite 8 s (5 cr)",
+      "prompt": "Premium 3D cartoon in the HOS warm period palette. A bustling 1880s factory floor: leather belts and pulleys overhead, rows of lathes waiting for power, lamps hanging from the beams; slow crane across. One continuous shot. Stable warm light, zero flicker, zero lava drip or molten bead. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Explorer. No Orbit.",
+      "credits_try1": 5,
+      "vo_in_s": 226.552,
+      "vo_out_s": 230.592,
+      "edit_in_s": 228.152,
+      "edit_out_s": 232.192,
+      "edit_dur_s": 4.04
+    },
+    {
+      "id": "P3:02b",
+      "v01_row": "P3:02",
+      "film_in_s": 230.592,
+      "film_out_s": 233.072,
+      "dur_s": 2.48,
+      "spoken_under_cut": "Direct current already ran motors.",
+      "source_kind": "flow_still_then_veo_3_1_lite",
+      "explorer": false,
+      "shot_description": "A humming direct-current motor drives a leather belt to a lathe; tiny amber sparks crackle at its copper brushes; close medium shot.",
+      "teach_overlays": {},
+      "generation_authorized": false,
+      "still_model": "Nano Banana 2.1 (0 cr)",
+      "clip_model": "Veo 3.1 - Lite 8 s (5 cr)",
+      "prompt": "Premium 3D cartoon in the HOS warm period palette. A humming direct-current motor drives a leather belt to a lathe; tiny amber sparks crackle at its copper brushes; close medium shot. One continuous shot. Stable warm light, zero flicker, zero lava drip or molten bead. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Explorer. No Orbit.",
+      "credits_try1": 5,
+      "vo_in_s": 230.592,
+      "vo_out_s": 233.072,
+      "edit_in_s": 232.192,
+      "edit_out_s": 234.672,
+      "edit_dur_s": 2.48
+    },
+    {
+      "id": "P3:02c",
+      "v01_row": "P3:02",
+      "film_in_s": 233.072,
+      "film_out_s": 236.692,
+      "dur_s": 3.62,
+      "spoken_under_cut": "Early alternating current sputtered and stalled.",
+      "source_kind": "flow_still_then_veo_3_1_lite",
+      "explorer": false,
+      "shot_description": "An early alternating-current motor on a test bench shudders, turns a few jerky turns and stalls, while the lamp above it keeps glowing; static camera.",
+      "teach_overlays": {},
+      "generation_authorized": false,
+      "still_model": "Nano Banana 2.1 (0 cr)",
+      "clip_model": "Veo 3.1 - Lite 8 s (5 cr)",
+      "prompt": "Premium 3D cartoon in the HOS warm period palette. An early alternating-current motor on a test bench shudders, turns a few jerky turns and stalls, while the lamp above it keeps glowing; static camera. One continuous shot. Stable warm light, zero flicker, zero lava drip or molten bead. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Explorer. No Orbit.",
+      "credits_try1": 5,
+      "vo_in_s": 233.072,
+      "vo_out_s": 236.692,
+      "edit_in_s": 234.672,
+      "edit_out_s": 238.292,
+      "edit_dur_s": 3.62
+    },
+    {
+      "id": "P3:03a",
+      "v01_row": "P3:03",
+      "film_in_s": 236.692,
+      "film_out_s": 242.542,
+      "dur_s": 5.85,
+      "spoken_under_cut": "In June eighteen eighty-four, twenty-seven-year-old Nikola Tesla, born in what is now Croatia,",
+      "source_kind": "archive_parallax",
+      "explorer": false,
+      "shot_description": "Nikola Tesla portrait photograph by Napoleon Sarony, about 1890",
+      "teach_overlays": {
+        "who": [
+          "Nikola Tesla (1856–1943) — electrical engineer"
+        ]
+      },
+      "generation_authorized": false,
+      "overlay_timing": {
+        "who": {
+          "in_s": 236.692,
+          "out_s": 242.542
+        }
+      },
+      "credits_try1": 0,
+      "backdrop": "P3:03b Lite clip (rainy New York street), defocused and slowed to half speed under the picture",
+      "archive_ref": "TESLA_A",
+      "archive": {
+        "shows": "Nikola Tesla portrait photograph by Napoleon Sarony, about 1890",
+        "search": "Tesla Sarony 1890",
+        "file": null,
+        "url": null,
+        "license": null,
+        "date": null,
+        "verified_utc": null
+      },
+      "vo_in_s": 236.692,
+      "vo_out_s": 242.542,
+      "edit_in_s": 238.292,
+      "edit_out_s": 244.142,
+      "edit_dur_s": 5.85
+    },
+    {
+      "id": "P3:03b",
+      "v01_row": "P3:03",
+      "film_in_s": 242.542,
+      "film_out_s": 246.672,
+      "dur_s": 4.13,
+      "spoken_under_cut": "reached New York and took a job at the Edison Machine Works.",
+      "source_kind": "flow_still_then_veo_3_1_lite",
+      "explorer": false,
+      "shot_description": "A rainy 1884 New York street: a tall lean young engineer with a thin dark moustache and centre-parted dark hair, in a dark tailored three-piece suit carrying a small suitcase walks toward the arched door of a brick machine-works factory; tracking shot.",
+      "teach_overlays": {
+        "when": [
+          "New York, June 1884"
+        ]
+      },
+      "generation_authorized": false,
+      "overlay_timing": {
+        "when": {
+          "in_s": 242.542,
+          "out_s": 246.672
+        }
+      },
+      "still_model": "Nano Banana 2.1 (0 cr)",
+      "clip_model": "Veo 3.1 - Lite 8 s (5 cr)",
+      "prompt": "Premium 3D cartoon in the HOS warm period palette. A rainy 1884 New York street: a tall lean young engineer with a thin dark moustache and centre-parted dark hair, in a dark tailored three-piece suit carrying a small suitcase walks toward the arched door of a brick machine-works factory; tracking shot. One continuous shot. Stable warm light, zero flicker, zero lava drip or molten bead. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Explorer. No Orbit.",
+      "credits_try1": 5,
+      "vo_in_s": 242.542,
+      "vo_out_s": 246.672,
+      "edit_in_s": 244.142,
+      "edit_out_s": 248.272,
+      "edit_dur_s": 4.13
+    },
+    {
+      "id": "P3:04a",
+      "v01_row": "P3:04",
+      "film_in_s": 246.672,
+      "film_out_s": 249.182,
+      "dur_s": 2.51,
+      "spoken_under_cut": "When Edison declined to back his ideas,",
+      "source_kind": "flow_still_then_veo_3_1_lite",
+      "explorer": false,
+      "shot_description": "In a lamplit office, a stout clean-shaven American inventor in his mid-thirties with short dark side-parted hair, dark waistcoat and a loosened bow tie glances at sheets of coil sketches across his desk and slides them back; medium shot.",
+      "teach_overlays": {},
+      "generation_authorized": false,
+      "still_model": "Nano Banana 2.1 (0 cr)",
+      "clip_model": "Veo 3.1 - Lite 8 s (5 cr)",
+      "prompt": "Premium 3D cartoon in the HOS warm period palette. In a lamplit office, a stout clean-shaven American inventor in his mid-thirties with short dark side-parted hair, dark waistcoat and a loosened bow tie glances at sheets of coil sketches across his desk and slides them back; medium shot. One continuous shot. Stable warm light, zero flicker, zero lava drip or molten bead. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Explorer. No Orbit.",
+      "credits_try1": 5,
+      "vo_in_s": 246.672,
+      "vo_out_s": 249.182,
+      "edit_in_s": 248.272,
+      "edit_out_s": 250.782,
+      "edit_dur_s": 2.51
+    },
+    {
+      "id": "P3:04b",
+      "v01_row": "P3:04",
+      "film_in_s": 249.182,
+      "film_out_s": 254.532,
+      "dur_s": 5.35,
+      "spoken_under_cut": "Tesla soon struck out on his own to build an alternating current motor.",
+      "source_kind": "flow_still_then_veo_3_1_lite",
+      "explorer": false,
+      "shot_description": "In a small rented workshop at night, a tall lean young engineer with a thin dark moustache and centre-parted dark hair, in a dark tailored three-piece suit bends over a workbench assembling a ring of copper coils by lamplight; slow push in.",
+      "teach_overlays": {},
+      "generation_authorized": false,
+      "still_model": "Nano Banana 2.1 (0 cr)",
+      "clip_model": "Veo 3.1 - Lite 8 s (5 cr)",
+      "prompt": "Premium 3D cartoon in the HOS warm period palette. In a small rented workshop at night, a tall lean young engineer with a thin dark moustache and centre-parted dark hair, in a dark tailored three-piece suit bends over a workbench assembling a ring of copper coils by lamplight; slow push in. One continuous shot. Stable warm light, zero flicker, zero lava drip or molten bead. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Explorer. No Orbit.",
+      "credits_try1": 5,
+      "vo_in_s": 249.182,
+      "vo_out_s": 254.532,
+      "edit_in_s": 250.782,
+      "edit_out_s": 256.132,
+      "edit_dur_s": 5.35
+    },
+    {
+      "id": "P3:05a",
+      "v01_row": "P3:05",
+      "film_in_s": 254.532,
+      "film_out_s": 259.642,
+      "dur_s": 5.11,
+      "spoken_under_cut": "Tesla's mechanism was pure elegance. Instead of one alternating wave,",
+      "source_kind": "flow_still_then_veo_3_1_lite",
+      "explorer": false,
+      "shot_description": "Close-up of a workshop prototype: a ring of copper coils on an iron frame around a small copper cylinder, on a cluttered bench; slow orbit.",
+      "teach_overlays": {},
+      "generation_authorized": false,
+      "still_model": "Nano Banana 2.1 (0 cr)",
+      "clip_model": "Veo 3.1 - Lite 8 s (5 cr)",
+      "prompt": "Premium 3D cartoon in the HOS warm period palette. Close-up of a workshop prototype: a ring of copper coils on an iron frame around a small copper cylinder, on a cluttered bench; slow orbit. One continuous shot. Stable warm light, zero flicker, zero lava drip or molten bead. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Explorer. No Orbit.",
+      "credits_try1": 5,
+      "vo_in_s": 254.532,
+      "vo_out_s": 259.642,
+      "edit_in_s": 256.132,
+      "edit_out_s": 261.242,
+      "edit_dur_s": 5.11
+    },
+    {
+      "id": "P3:05b",
+      "v01_row": "P3:05",
+      "film_in_s": 259.642,
+      "film_out_s": 262.232,
+      "dur_s": 2.59,
+      "spoken_under_cut": "send two or more waves out of step,",
+      "source_kind": "code_graphic",
+      "explorer": false,
+      "shot_description": "Own house diagram: two waves drawn one above the other, a quarter-cycle out of step.",
+      "teach_overlays": {
+        "label": [
+          "TWO WAVES OUT OF STEP"
+        ]
+      },
+      "generation_authorized": false,
+      "overlay_timing": {
+        "label": {
+          "in_s": 259.642,
+          "out_s": 262.232
+        }
+      },
+      "credits_try1": 0,
+      "backdrop": "P3:05a Lite clip (coil-ring prototype), defocused and slowed to half speed under the picture",
+      "vo_in_s": 259.642,
+      "vo_out_s": 262.232,
+      "edit_in_s": 261.242,
+      "edit_out_s": 263.832,
+      "edit_dur_s": 2.59
+    },
+    {
+      "id": "P3:05c",
+      "v01_row": "P3:05",
+      "film_in_s": 262.232,
+      "film_out_s": 268.192,
+      "dur_s": 5.96,
+      "spoken_under_cut": "like two hands pushing a child's roundabout from opposite sides in steady rhythm.",
+      "source_kind": "flow_still_then_veo_3_1_lite",
+      "explorer": false,
+      "shot_description": "A sunny Victorian park: a child's roundabout turns steadily as two grown-ups on opposite sides give it alternate gentle pushes in rhythm, children laughing on it; static wide shot.",
+      "teach_overlays": {},
+      "generation_authorized": false,
+      "still_model": "Nano Banana 2.1 (0 cr)",
+      "clip_model": "Veo 3.1 - Lite 8 s (5 cr)",
+      "prompt": "Premium 3D cartoon in the HOS warm period palette. A sunny Victorian park: a child's roundabout turns steadily as two grown-ups on opposite sides give it alternate gentle pushes in rhythm, children laughing on it; static wide shot. One continuous shot. Stable warm light, zero flicker, zero lava drip or molten bead. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Explorer. No Orbit.",
+      "credits_try1": 5,
+      "vo_in_s": 262.232,
+      "vo_out_s": 268.192,
+      "edit_in_s": 263.832,
+      "edit_out_s": 269.792,
+      "edit_dur_s": 5.96
+    },
+    {
+      "id": "N3:ROTATINGa",
+      "v01_row": null,
+      "film_in_s": 268.192,
+      "film_out_s": 273.802,
+      "dur_s": 5.61,
+      "spoken_under_cut": "As coils energized in sequence around a ring, they built a smooth, rotating magnetic",
+      "source_kind": "code_graphic",
+      "explorer": false,
+      "shot_description": "Own house diagram: coil pairs on a ring light in sequence and a single field arrow sweeps smoothly round the ring.",
+      "teach_overlays": {
+        "label": [
+          "ROTATING FIELD"
+        ]
+      },
+      "generation_authorized": false,
+      "overlay_timing": {
+        "label": {
+          "in_s": 268.192,
+          "out_s": 273.802
+        }
+      },
+      "credits_try1": 0,
+      "backdrop": "P3:05a Lite clip (coil-ring prototype), defocused and slowed to half speed under the picture",
+      "vo_in_s": 268.192,
+      "vo_out_s": 273.802,
+      "edit_in_s": 269.792,
+      "edit_out_s": 275.402,
+      "edit_dur_s": 5.61
+    },
+    {
+      "id": "N3:ROTATINGb",
+      "v01_row": null,
+      "film_in_s": 273.802,
+      "film_out_s": 279.512,
+      "dur_s": 5.71,
+      "spoken_under_cut": "field that dragged a metal rotor round automatically. No sliding brushes,",
+      "source_kind": "flow_still_then_veo_3_1_lite",
+      "explorer": false,
+      "shot_description": "Inside a ring of copper coils, a solid copper rotor spins smoothly with nothing touching it; slow push in along the axle.",
+      "teach_overlays": {},
+      "generation_authorized": false,
+      "still_model": "Nano Banana 2.1 (0 cr)",
+      "clip_model": "Veo 3.1 - Lite 8 s (5 cr)",
+      "prompt": "Premium 3D cartoon in the HOS warm period palette. Inside a ring of copper coils, a solid copper rotor spins smoothly with nothing touching it; slow push in along the axle. One continuous shot. Stable warm light, zero flicker, zero lava drip or molten bead. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Explorer. No Orbit.",
+      "credits_try1": 5,
+      "vo_in_s": 273.802,
+      "vo_out_s": 279.512,
+      "edit_in_s": 275.402,
+      "edit_out_s": 281.112,
+      "edit_dur_s": 5.71
+    },
+    {
+      "id": "N3:ROTATINGc",
+      "v01_row": null,
+      "film_in_s": 279.512,
+      "film_out_s": 284.372,
+      "dur_s": 4.86,
+      "spoken_under_cut": "no sparks, quiet, relentless torque.",
+      "source_kind": "flow_still_then_veo_3_1_lite",
+      "explorer": false,
+      "shot_description": "The rotor's shaft turns a leather belt that drives a lathe quietly and steadily, with no sparks anywhere; slow pan along the belt.",
+      "teach_overlays": {},
+      "generation_authorized": false,
+      "still_model": "Nano Banana 2.1 (0 cr)",
+      "clip_model": "Veo 3.1 - Lite 8 s (5 cr)",
+      "prompt": "Premium 3D cartoon in the HOS warm period palette. The rotor's shaft turns a leather belt that drives a lathe quietly and steadily, with no sparks anywhere; slow pan along the belt. One continuous shot. Stable warm light, zero flicker, zero lava drip or molten bead. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Explorer. No Orbit.",
+      "credits_try1": 5,
+      "vo_in_s": 279.512,
+      "vo_out_s": 284.372,
+      "edit_in_s": 281.112,
+      "edit_out_s": 285.972,
+      "edit_dur_s": 4.86
+    },
+    {
+      "id": "P3:06",
+      "v01_row": "P3:06",
+      "film_in_s": 284.372,
+      "film_out_s": 288.832,
+      "dur_s": 4.46,
+      "spoken_under_cut": "On the eighteenth of March, eighteen eighty-eight, Italian physics professor",
+      "source_kind": "flow_still_then_veo_3_1_lite",
+      "explorer": false,
+      "shot_description": "An 1888 university lecture hall in Turin: wooden benches, tall windows with spring light, and a brass induction model on the lecture desk turning slowly; slow push toward the model.",
+      "teach_overlays": {
+        "when": [
+          "Turin, 18 March 1888"
+        ]
+      },
+      "generation_authorized": false,
+      "overlay_timing": {
+        "when": {
+          "in_s": 284.372,
+          "out_s": 288.832
+        }
+      },
+      "still_model": "Nano Banana 2.1 (0 cr)",
+      "clip_model": "Veo 3.1 - Lite 8 s (5 cr)",
+      "prompt": "Premium 3D cartoon in the HOS warm period palette. An 1888 university lecture hall in Turin: wooden benches, tall windows with spring light, and a brass induction model on the lecture desk turning slowly; slow push toward the model. One continuous shot. Stable warm light, zero flicker, zero lava drip or molten bead. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Explorer. No Orbit.",
+      "credits_try1": 5,
+      "vo_in_s": 284.372,
+      "vo_out_s": 288.832,
+      "edit_in_s": 285.972,
+      "edit_out_s": 290.432,
+      "edit_dur_s": 4.46
+    },
+    {
+      "id": "P3:07",
+      "v01_row": "P3:07",
+      "film_in_s": 288.832,
+      "film_out_s": 294.192,
+      "dur_s": 5.36,
+      "spoken_under_cut": "Galileo Ferraris presented the same rotating field discovery in Turin,",
+      "source_kind": "archive_parallax",
+      "explorer": false,
+      "shot_description": "Galileo Ferraris portrait photograph, about 1890",
+      "teach_overlays": {
+        "who": [
+          "Galileo Ferraris (1847–1897) — physics professor"
+        ]
+      },
+      "generation_authorized": false,
+      "overlay_timing": {
+        "who": {
+          "in_s": 288.832,
+          "out_s": 294.192
+        }
+      },
+      "credits_try1": 0,
+      "backdrop": "P3:06 Lite clip (Turin lecture hall), defocused and slowed to half speed under the picture",
+      "archive_ref": "FERRARIS_A",
+      "archive": {
+        "shows": "Galileo Ferraris portrait photograph, about 1890",
+        "search": "Galileo Ferraris",
+        "file": null,
+        "url": null,
+        "license": null,
+        "date": null,
+        "verified_utc": null
+      },
+      "vo_in_s": 288.832,
+      "vo_out_s": 294.192,
+      "edit_in_s": 290.432,
+      "edit_out_s": 295.792,
+      "edit_dur_s": 5.36
+    },
+    {
+      "id": "P3:08",
+      "v01_row": "P3:08",
+      "film_in_s": 294.192,
+      "film_out_s": 296.992,
+      "dur_s": 2.8,
+      "spoken_under_cut": "yet never patented his work.",
+      "source_kind": "flow_still_then_veo_3_1_lite",
+      "explorer": false,
+      "shot_description": "A quiet Turin study: stacked notebooks and loose lecture pages beside a brass induction model, a ribbon lying untied on the desk, afternoon light; slow drift.",
+      "teach_overlays": {
+        "fact": [
+          "Never patented his motor"
+        ]
+      },
+      "generation_authorized": false,
+      "overlay_timing": {
+        "fact": {
+          "in_s": 294.192,
+          "out_s": 296.992
+        }
+      },
+      "still_model": "Nano Banana 2.1 (0 cr)",
+      "clip_model": "Veo 3.1 - Lite 8 s (5 cr)",
+      "prompt": "Premium 3D cartoon in the HOS warm period palette. A quiet Turin study: stacked notebooks and loose lecture pages beside a brass induction model, a ribbon lying untied on the desk, afternoon light; slow drift. One continuous shot. Stable warm light, zero flicker, zero lava drip or molten bead. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Explorer. No Orbit.",
+      "credits_try1": 5,
+      "vo_in_s": 294.192,
+      "vo_out_s": 296.992,
+      "edit_in_s": 295.792,
+      "edit_out_s": 298.592,
+      "edit_dur_s": 2.8
+    },
+    {
+      "id": "P3:09a",
+      "v01_row": "P3:09",
+      "film_in_s": 296.992,
+      "film_out_s": 301.542,
+      "dur_s": 4.55,
+      "spoken_under_cut": "Weeks later, on the first of May, eighteen eighty-eight, Tesla won his",
+      "source_kind": "archive_parallax",
+      "explorer": false,
+      "shot_description": "Drawing sheet of Tesla's US patent 381,968 Electro-Magnetic Motor, granted 1 May 1888",
+      "teach_overlays": {
+        "when": [
+          "1 May 1888"
+        ]
+      },
+      "generation_authorized": false,
+      "overlay_timing": {
+        "when": {
+          "in_s": 296.992,
+          "out_s": 301.542
+        }
+      },
+      "credits_try1": 0,
+      "backdrop": "the patent drawing itself, split into two depth layers in the edit with a slow push (no other plate)",
+      "archive_ref": "TESLA_PATENT",
+      "archive": {
+        "shows": "Drawing sheet of Tesla's US patent 381,968 Electro-Magnetic Motor, granted 1 May 1888",
+        "search": "US381968 Tesla motor patent",
+        "file": null,
+        "url": null,
+        "license": null,
+        "date": null,
+        "verified_utc": null
+      },
+      "vo_in_s": 296.992,
+      "vo_out_s": 301.542,
+      "edit_in_s": 298.592,
+      "edit_out_s": 303.142,
+      "edit_dur_s": 4.55
+    },
+    {
+      "id": "P3:09b",
+      "v01_row": "P3:09",
+      "film_in_s": 301.542,
+      "film_out_s": 306.432,
+      "dur_s": 4.89,
+      "spoken_under_cut": "foundational American patents for the polyphase induction motor.",
+      "source_kind": "flow_still_then_veo_3_1_lite",
+      "explorer": false,
+      "shot_description": "On a workbench, a finished brushless induction motor of polished brass and iron spins smoothly and quietly under a lamp; slow orbit.",
+      "teach_overlays": {},
+      "generation_authorized": false,
+      "still_model": "Nano Banana 2.1 (0 cr)",
+      "clip_model": "Veo 3.1 - Lite 8 s (5 cr)",
+      "prompt": "Premium 3D cartoon in the HOS warm period palette. On a workbench, a finished brushless induction motor of polished brass and iron spins smoothly and quietly under a lamp; slow orbit. One continuous shot. Stable warm light, zero flicker, zero lava drip or molten bead. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Explorer. No Orbit.",
+      "credits_try1": 5,
+      "vo_in_s": 301.542,
+      "vo_out_s": 306.432,
+      "edit_in_s": 303.142,
+      "edit_out_s": 308.032,
+      "edit_dur_s": 4.89
+    },
+    {
+      "id": "P3:09c",
+      "v01_row": "P3:09",
+      "film_in_s": 306.432,
+      "film_out_s": 310.652,
+      "dur_s": 4.22,
+      "spoken_under_cut": "In July eighteen eighty-eight, Westinghouse saw the proof,",
+      "source_kind": "archive_parallax",
+      "explorer": false,
+      "shot_description": "A second, different George Westinghouse portrait (not WESTINGHOUSE_A)",
+      "teach_overlays": {
+        "when": [
+          "July 1888"
+        ]
+      },
+      "generation_authorized": false,
+      "overlay_timing": {
+        "when": {
+          "in_s": 306.432,
+          "out_s": 310.652
+        }
+      },
+      "credits_try1": 0,
+      "backdrop": "P3:09b Lite clip (brushless motor on the bench), defocused and slowed to half speed under the picture",
+      "archive_ref": "WESTINGHOUSE_B",
+      "archive": {
+        "shows": "A second, different George Westinghouse portrait (not WESTINGHOUSE_A)",
+        "search": "George Westinghouse",
+        "file": null,
+        "url": null,
+        "license": null,
+        "date": null,
+        "verified_utc": null
+      },
+      "vo_in_s": 306.432,
+      "vo_out_s": 310.652,
+      "edit_in_s": 308.032,
+      "edit_out_s": 312.252,
+      "edit_dur_s": 4.22
+    },
+    {
+      "id": "P3:09d",
+      "v01_row": "P3:09",
+      "film_in_s": 310.652,
+      "film_out_s": 316.112,
+      "dur_s": 5.46,
+      "spoken_under_cut": "licensed Tesla's patents, and took an option on Ferraris's design.",
+      "source_kind": "flow_still_then_veo_3_1_lite",
+      "explorer": false,
+      "shot_description": "In a wood-panelled office, a broad-shouldered American industrialist with a full walrus moustache and side whiskers, in a dark frock coat and a tall lean young engineer with a thin dark moustache and centre-parted dark hair, in a dark tailored three-piece suit shake hands across a desk where a small brass motor model turns beside a signed contract; medium shot.",
+      "teach_overlays": {},
+      "generation_authorized": false,
+      "still_model": "Nano Banana 2.1 (0 cr)",
+      "clip_model": "Veo 3.1 - Lite 8 s (5 cr)",
+      "prompt": "Premium 3D cartoon in the HOS warm period palette. In a wood-panelled office, a broad-shouldered American industrialist with a full walrus moustache and side whiskers, in a dark frock coat and a tall lean young engineer with a thin dark moustache and centre-parted dark hair, in a dark tailored three-piece suit shake hands across a desk where a small brass motor model turns beside a signed contract; medium shot. One continuous shot. Stable warm light, zero flicker, zero lava drip or molten bead. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Explorer. No Orbit.",
+      "credits_try1": 5,
+      "vo_in_s": 310.652,
+      "vo_out_s": 316.112,
+      "edit_in_s": 312.252,
+      "edit_out_s": 317.712,
+      "edit_dur_s": 5.46
+    },
+    {
+      "id": "N3:BOTHa",
+      "v01_row": null,
+      "film_in_s": 316.112,
+      "film_out_s": 321.532,
+      "dur_s": 5.42,
+      "spoken_under_cut": "Now alternating current had both transformers and a rugged factory motor.",
+      "source_kind": "flow_still_then_veo_3_1_lite",
+      "explorer": false,
+      "shot_description": "A period workbench: a brass transformer on an iron ring and a compact brushless motor side by side, the motor turning smoothly while a lamp glows above; slow orbit.",
+      "teach_overlays": {},
+      "generation_authorized": false,
+      "still_model": "Nano Banana 2.1 (0 cr)",
+      "clip_model": "Veo 3.1 - Lite 8 s (5 cr)",
+      "prompt": "Premium 3D cartoon in the HOS warm period palette. A period workbench: a brass transformer on an iron ring and a compact brushless motor side by side, the motor turning smoothly while a lamp glows above; slow orbit. One continuous shot. Stable warm light, zero flicker, zero lava drip or molten bead. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Explorer. No Orbit.",
+      "credits_try1": 5,
+      "vo_in_s": 316.112,
+      "vo_out_s": 321.532,
+      "edit_in_s": 317.712,
+      "edit_out_s": 323.132,
+      "edit_dur_s": 5.42
+    },
+    {
+      "id": "N3:BOTHb",
+      "v01_row": null,
+      "film_in_s": 321.532,
+      "film_out_s": 325.432,
+      "dur_s": 3.9,
+      "spoken_under_cut": "Surely Edison would switch sides. Case closed?",
+      "source_kind": "flow_still_then_veo_3_1_lite",
+      "explorer": false,
+      "shot_description": "In a lamplit office, a stout clean-shaven American inventor of about forty with short greying side-parted hair, dark waistcoat and a loosened bow tie closes a thick case-file folder on his desk and rests his hand on it; slow push in.",
+      "teach_overlays": {},
+      "generation_authorized": false,
+      "still_model": "Nano Banana 2.1 (0 cr)",
+      "clip_model": "Veo 3.1 - Lite 8 s (5 cr)",
+      "prompt": "Premium 3D cartoon in the HOS warm period palette. In a lamplit office, a stout clean-shaven American inventor of about forty with short greying side-parted hair, dark waistcoat and a loosened bow tie closes a thick case-file folder on his desk and rests his hand on it; slow push in. One continuous shot. Stable warm light, zero flicker, zero lava drip or molten bead. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Explorer. No Orbit.",
+      "credits_try1": 5,
+      "vo_in_s": 321.532,
+      "vo_out_s": 325.432,
+      "edit_in_s": 323.132,
+      "edit_out_s": 327.032,
+      "edit_dur_s": 3.9
+    }
+  ]
+}
