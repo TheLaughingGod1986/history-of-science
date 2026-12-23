@@ -62,10 +62,13 @@
       "note": "Claude acting Chief PASS 1 Dec 2026 (J3781): HOS PR #798 merged. S01 hos_136_short_S01_v02_s3splice_tight PASS; S02 hos_136_short_S02_v02_tight KEEP. Prior: J3679 (26 Nov) + J3781 (1 Dec, Claude 09:50Z ruling: S02 KEEP, S01 RETAKE sentence 3 only): bounded 80-char pickup s3_pickup_v01 rejected ('Betha...prove', 37 cr); spliced S01 sentence 3 from v02 ('Bethe and Konopinski') + v02b ('proved radiation...', +1.2 dB) into hos_136_short_S01_v02_s3splice_tight (18.80 s, -20.0 LUFS, atempo 1.00, vo_check PASS 0 diffs, Scribe v2 95.35% PASS, direct audio_inp"
     },
     "picture": {
-      "state": "todo",
-      "due": "2026-12-29",
-      "owner": "Cursor",
-      "waiting": "£0 PICTURE_PLAN_v01.json + parts 01-05 Flow prompt boards pre-built (J3734); re-time to VO & price-pass after Chief VO PASS"
+      "state": "doing",
+      "due": "2027-01-05",
+      "owner": "gemini",
+      "since": "2026-12-23",
+      "underway": false,
+      "waiting": "Stills (97, 0 cr), diagrams (45+5), archive crops (7 files/8 rows) started 23 Dec (CHIEF_RULING_PICTURES_v02.md); 96 Lite clips (600 cr cap) after stills are kept",
+      "note": "Acting Chief (gemini, 23 Dec 2026): merged HOS PR #1264 (550b58ae) and PR #1265 (86daa7d8), accepted PICTURE_PLAN_v02.json with CHIEF_ROW_CHANGES_v02.json (55 rows) + 9 List B edit locks, authorized 97 Flow stills (0 cr) + 96 Veo 3.1 Lite clips (600 cr cap, GBP 0, no Omni), and queued production jobs."
     },
     "edit": {
       "state": "todo",
@@ -74,10 +77,12 @@
       "waiting": "after picture PASS"
     },
     "thumbnails": {
-      "state": "todo",
-      "due": "2027-01-06",
-      "owner": "Codex",
-      "waiting": "08_Thumbnail/THUMBNAIL_BRIEF_v01.md pre-built (J3734); render after Chief VO PASS"
+      "state": "doing",
+      "due": "2027-01-02",
+      "owner": "gemini",
+      "since": "2026-12-23",
+      "underway": false,
+      "waiting": "Three 1280x720 thumbnail options queued from 08_Thumbnail/THUMBNAIL_BRIEF_v01.md (0 cr), then non-maker phone check"
     },
     "ben_ok": {
       "state": "todo",
@@ -89,9 +94,9 @@
       "state": "todo",
       "due": "2027-01-12",
       "owner": "Chief",
-      "waiting": "after Ben's watch OK (target air Thu 17 Dec 18:00 London)"
+      "waiting": "after Ben's watch OK (target air Thu 14 Jan 2027 18:00 London)"
     }
   },
   "claims": [],
-  "next": "Narration v03 PASSED for picture work (J6766 independent blind listen); re-time picture boards & chapters to hos136_long_natural_v03 and proceed to picture stage."
+  "next": "Make the 97 stills, 45 diagrams + 5 cards, 7 archive crops and 3 thumbnail options, then the 96 Lite clips (600 cr cap). Plan v02 accepted 23 Dec."
 }
