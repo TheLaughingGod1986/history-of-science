@@ -1,0 +1,185 @@
+{
+  "schema": 1,
+  "job": "J6620",
+  "commission_job": "J6616",
+  "worker_job": "J6619",
+  "reviewed_pr": 1235,
+  "reviewed_at_utc": "2026-12-23T09:58:00Z",
+  "reviewer_agent": "macbook",
+  "reviewer_model": "Gemini Neon",
+  "independent_non_maker": true,
+  "verdicts_locked_before_reading_maker_files": true,
+  "moving_video_input_demonstrated": true,
+  "moving_video_inspection_method": {
+    "tool": "read_file VideoOptions",
+    "sampling": [
+      "3 FPS full 8s clip (medium resolution) on P2:04.1 and S02:R1",
+      "6 FPS high resolution in 0-4s and 4-8s halves (48 frames each) on P2:04.1 and S02:R1",
+      "12 FPS high resolution on P2:04.1 3.50-5.20s prop-reset window"
+    ],
+    "auxiliary_visuals": [
+      "0.5s contact sheets (fps=2, 16 frames)",
+      "opening (frame 0) and tail (frame 191, 7.96s) pairs",
+      "180x320 phone-size portrait sheet for S02:R1",
+      "ffmpeg decode check, raw-vs-silent video stream MD5 match, per-0.5s frame-diff motion energy"
+    ]
+  },
+  "overall_summary": {
+    "commissioned_rows_total": 5,
+    "revised_pilot_rows": ["P1:04a.1", "P2:04.1", "S02:R1"],
+    "dropped_rows": ["P1:01", "S01:R1"],
+    "keep_count": 0,
+    "fix_count": 5,
+    "production_keep_granted": false,
+    "full_film_generation_authorized": false,
+    "new_spend_credits": 0,
+    "new_spend_gbp": 0
+  },
+  "accounting_audit": {
+    "stills_consumed": 5,
+    "still_credits": 0,
+    "video_attempts_total": 4,
+    "video_attempts_breakdown": {
+      "P1:04a.1:t01": {
+        "charge_id": "HOS:137:J6619:P1:04a.1:t01",
+        "outcome": "no output, provider deleted it, balance unchanged at 9,980",
+        "counted_credits": 5,
+        "live_balance_delta": 0
+      },
+      "P1:04a.1:t02": {
+        "charge_id": "HOS:137:J6619:P1:04a.1:t02",
+        "outcome": "FAILED_POLICY (prominent person block on Wilson Greatbatch); no retry",
+        "counted_credits": 0,
+        "live_balance_delta": 0
+      },
+      "P2:04.1:t01": {
+        "charge_id": "HOS:137:J6619:P2:04.1:t01",
+        "outcome": "HARVESTED",
+        "counted_credits": 5,
+        "live_balance_delta": -5
+      },
+      "S02:R1:t01": {
+        "charge_id": "HOS:137:J6619:S02:R1:t01",
+        "outcome": "HARVESTED",
+        "counted_credits": 5,
+        "live_balance_delta": -5
+      }
+    },
+    "counted_against_pilot_credits": 15,
+    "ai_spend_ledger_net_flow_credits": 15,
+    "revised_ruling_cap_credits": 20,
+    "original_commission_cap_credits": 25,
+    "within_caps": true,
+    "live_balance_start": 9980,
+    "live_balance_end": 9970,
+    "live_balance_delta": -10,
+    "real_money_spent_gbp": 0,
+    "other_reservations_preserved": {
+      "OWB_QUADRANTIDS_J6433": 10,
+      "OWB_QUADRANTIDS_J6480": 5
+    },
+    "pilot_reservations_released": ["HOS137_PILOT_J6619", "HOS137_PILOT_J6619_R2"],
+    "historical_plus_15_discrepancy": "UNEXPLAINED_UNCHANGED",
+    "hashes_verified_100_percent": true,
+    "minor_ledger_note": "ai_spend/ledger.jsonl records left=9975 before S02:R1:t01 (L1454) and spend=5 (L1455) without a trailing left=9970 balance-read line (manifest records live_balance_end=9970)."
+  },
+  "rows": [
+    {
+      "id": "P1:01",
+      "aspect": "16:9",
+      "required_hold_s": 5.92,
+      "required_window_s": 6.42,
+      "scope_status": "DROPPED_BY_CHIEF_2026_12_22_0950Z",
+      "verdict": "FIX",
+      "diagnostic_only": false,
+      "usable_interval_s": null,
+      "still_sha256": "fdf34c07b596112f46798ebaf9164839d7b0858b2c44ec18c8c893ebce32a718",
+      "video_silent_sha256": null,
+      "findings": [
+        "No video clip generated (dropped after start still failed resistor colour-band lock).",
+        "Held resistor bands read brown-yellow-green-red-brown (no black band; matches neither 1 MOhm brown-black-green nor 10 kOhm brown-black-orange) and relies on oversized barrel size.",
+        "Hand texture leans photorealistic vs HOS 3D cartoon reference."
+      ]
+    },
+    {
+      "id": "P1:04a.1",
+      "aspect": "16:9",
+      "required_hold_s": 4.04,
+      "required_window_s": 4.54,
+      "scope_status": "ACTIVE_REVISED_PILOT_NO_VIDEO_OUTPUT",
+      "verdict": "FIX",
+      "diagnostic_only": true,
+      "missing_predecessor": "P1:03.2",
+      "usable_interval_s": null,
+      "still_sha256": "d70d685c61b1810f5933349a464dbafc658c8eeec5fcc81c67dc30230a9c2051",
+      "video_silent_sha256": null,
+      "findings": [
+        "No video output: t01 provider-deleted (5 cr counted), t02 blocked by Flow FAILED_POLICY prominent-person filter on 'Wilson Greatbatch' (0 cr net, no retry).",
+        "Start still matches HOS 3D cartoon style and anatomy well, with faint garbled pseudo-text on right-hand instrument dial/bezel to avoid on rebuild.",
+        "Remains diagnostic-only pending missing predecessor P1:03.2 KEEP frame."
+      ]
+    },
+    {
+      "id": "P2:04.1",
+      "aspect": "16:9",
+      "required_hold_s": 4.56,
+      "required_window_s": 5.06,
+      "scope_status": "ACTIVE_REVISED_PILOT_HARVESTED",
+      "verdict": "FIX",
+      "diagnostic_style_and_explorer_identity": "PASS",
+      "diagnostic_only": true,
+      "missing_predecessor": "P2:03b.2",
+      "usable_interval_s": null,
+      "clean_sub_windows_s": [[1.67, 3.83], [4.83, 7.96]],
+      "still_sha256": "6b75e02ea2347fdbbe0c0c74b6707ee5b629978d5a87bec5406a050176acc0f4",
+      "video_raw_sha256": "95b2c537b1e7864599c4f816a8109713a9d39d9addf75ff2248de0bdfa4432c4",
+      "video_silent_sha256": "2f7b41cadc5166321c57aa20d3612993bc6138868a737de3d6543daf75f2fc97",
+      "video_stream_md5": "a25337dbcd4650a22b25e9528211e6cd",
+      "spec": {"width": 1280, "height": 720, "fps": 24, "duration_s": 8.0, "audio_streams": 0, "decode_ok": true},
+      "findings": [
+        "Positive diagnostic result: Veo 3.1 - Lite held Explorer identity (hair, glasses, teal coat, gold atom pin, waistcoat, bow tie), 5-finger knitted gloves, HOS 3D cartoon workshop style, zero flicker, and continuous push-in for all 8.00 s.",
+        "0.00-1.00 s morphs the short finite rubber strip from the start still into a long belt with two vertical tails extending off-frame.",
+        "Mid-clip prop discontinuity/reset at 4.17-4.67 s (12 FPS verified): left hand opens/releases right side, right vertical tail vanishes below frame in 2 frames, then Explorer re-grips and stretches a second time; no continuous 5.06 s window avoids this break.",
+        "Stretched rubber strip crosses lower mouth/chin around 6.00-6.83 s; delivered at 720p (native_lite_no_selector); diagnostic-only pending P2:03b.2 continuity."
+      ]
+    },
+    {
+      "id": "S01:R1",
+      "aspect": "9:16",
+      "required_hold_s": 4.46,
+      "required_window_s": 5.26,
+      "scope_status": "DROPPED_BY_CHIEF_2026_12_22_0950Z",
+      "verdict": "FIX",
+      "diagnostic_only": false,
+      "usable_interval_s": null,
+      "still_sha256": "2aceea937e836179fc7a6bd55a7e3a713873e68cdef281067f7238d838902d00",
+      "video_silent_sha256": null,
+      "findings": [
+        "No video clip generated (dropped after start still failed resistor colour-band lock).",
+        "Held resistor bands read brown-red-orange-yellow (no black band; neither 1 MOhm nor 10 kOhm) and uses oversized barrel geometry.",
+        "Hand and weathered metal boxes drift photorealistic vs HOS 9:16 3D cartoon reference; faint garbled bezel markings near lower-left oscilloscope knob."
+      ]
+    },
+    {
+      "id": "S02:R1",
+      "aspect": "9:16",
+      "required_hold_s": 3.16,
+      "required_window_s": 3.96,
+      "scope_status": "ACTIVE_REVISED_PILOT_HARVESTED",
+      "verdict": "FIX",
+      "diagnostic_only": false,
+      "usable_interval_s": null,
+      "still_sha256": "69d2c651e86ede647f79451331df9ea36c27c9efcb58c17ddcf04a49b4782e88",
+      "video_raw_sha256": "5495e63b20e789a28c88e2f10691401311d46b1571bf1253fc5712d1f382659d",
+      "video_silent_sha256": "86b0667f5a8d99a0ffd6fc67beb78701864806b891c6b6d189e255a4b22e75ca",
+      "video_stream_md5": "5c12117affb9861fbb48e20bea6fe4b3",
+      "spec": {"width": 720, "height": 1280, "fps": 24, "duration_s": 8.0, "audio_streams": 0, "decode_ok": true},
+      "findings": [
+        "Severe physics/subject fail: yellow note curls back awkwardly (0.00-2.17 s), abruptly crumples/flips at 2.33 s dragging the book page (2.50-3.17 s), levitates rigidly unsupported in mid-air (3.33-4.83 s), and lands back on the same left page rather than sticking cleanly onto the facing right page.",
+        "Severe prop artifact (confirmed at 180x320 phone size): oversized clear water-droplet/glass-pearl blobs sprout around all four perimeter edges and sit on top of the flat note (2.50-8.00 s).",
+        "Dead subject freeze from 5.83-8.00 s (2.17 s motionless note).",
+        "Photorealistic book/desk rendering drifts away from HOS 3D cartoon house style; delivered at 720x1280 (native_lite_no_selector); no usable 3.96 s window."
+      ]
+    }
+  ]
+}
