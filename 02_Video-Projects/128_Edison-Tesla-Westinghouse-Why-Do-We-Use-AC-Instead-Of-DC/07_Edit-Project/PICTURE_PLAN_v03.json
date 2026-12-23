@@ -6,11 +6,8 @@
   "review_answered": "J6792 (HOS PR #1254 head 80c60f92): F1-F11, M1-M3; closure table in PICTURE_PLAN_v03_NOTES.md",
   "status": "V03_NOT_READY_ARCHIVE_REFERENCES_UNVERIFIED",
   "archive_unverified": [
-    "ADAMS_PLANT",
-    "BLIZZARD_1888",
     "NIAGARA_1890S",
     "NIAGARA_LATER",
-    "NYC_WIRES_1880S",
     "STANLEY_A",
     "TESLA_PATENT",
     "WEST_ORANGE_LAB"
@@ -176,11 +173,16 @@
         ],
         "shows": "Photograph of the Adams Power Plant generator hall, Niagara Falls, about 1895-1896",
         "search": "Adams Power Plant Niagara",
-        "file": null,
-        "url": null,
-        "license": null,
-        "date": null,
-        "verified_utc": null
+        "file": "File:Westinghouse Generators at Niagara Falls.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Westinghouse_Generators_at_Niagara_Falls.jpg",
+        "license": "Public domain",
+        "date": "1904",
+        "verified_utc": "2026-12-23T03:03Z",
+        "size_px": [
+          804,
+          538
+        ],
+        "note": "1904 photo of the ten 5,000 HP Westinghouse generators at the Adams plant; only 804 px wide: frame inside the picture, never full-frame"
       },
       "BLIZZARD_1888": {
         "rows": [
@@ -188,11 +190,16 @@
         ],
         "shows": "Photograph of snapped and tangled wires in New York after the March 1888 blizzard",
         "search": "Blizzard of 1888 New York wires",
-        "file": null,
-        "url": null,
-        "license": null,
-        "date": null,
-        "verified_utc": null
+        "file": "File:Blizzard 1888 01.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Blizzard_1888_01.jpg",
+        "license": "Public domain",
+        "date": "Taken in 1888",
+        "verified_utc": "2026-12-23T03:03Z",
+        "size_px": [
+          3208,
+          3911
+        ],
+        "note": "New York City, 1888 (New-York Historical Society); in Commons Category:Great Blizzard of 1888"
       },
       "BROWN_A": {
         "rows": [
@@ -343,11 +350,16 @@
         ],
         "shows": "Photograph of dense overhead telegraph and electric wires on a New York street, 1880s",
         "search": "overhead wires New York 1880s",
-        "file": null,
-        "url": null,
-        "license": null,
-        "date": null,
-        "verified_utc": null
+        "file": "File:Amerikanischer Photograph um 1890 - Rose und Duane Street (Zeno Fotografie).jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Amerikanischer_Photograph_um_1890_-_Rose_und_Duane_Street_(Zeno_Fotografie).jpg",
+        "license": "Public domain",
+        "date": "circa 1890",
+        "verified_utc": "2026-12-23T03:03Z",
+        "size_px": [
+          2024,
+          2577
+        ],
+        "note": "Rose and Duane Street, New York, about 1890; in Commons Category:Utility poles in New York City. Re-check shows the overhead wires before use"
       },
       "NY_CAPITOL": {
         "rows": [

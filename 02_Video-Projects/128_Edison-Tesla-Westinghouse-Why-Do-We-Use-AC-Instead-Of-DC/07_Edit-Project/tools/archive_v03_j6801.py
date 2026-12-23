@@ -42,3 +42,9 @@ VERIFIED = {  # read from the Commons API (imageinfo extmetadata) by J6801 on 20
  'WHITE_CITY_NIGHT': {'file': 'File:Agricultural Building At Night, From North West, William Henry Jackson, 1893.jpg', 'url': 'https://commons.wikimedia.org/wiki/File:Agricultural_Building_At_Night,_From_North_West,_William_Henry_Jackson,_1893.jpg', 'license': 'Public domain', 'date': '1893', 'size_px': [4200, 3254], 'note': '', 'verified_utc': '2026-12-23T03:00Z'},
 }
 for _k, _v in VERIFIED.items(): ARCHIVE[_k].update(_v)
+VERIFIED2 = {  # J6801 second read, 2026-12-23
+ 'BLIZZARD_1888': {'file': 'File:Blizzard 1888 01.jpg', 'url': 'https://commons.wikimedia.org/wiki/File:Blizzard_1888_01.jpg', 'license': 'Public domain', 'date': 'Taken in\xa01888', 'size_px': [3208, 3911], 'note': 'New York City, 1888 (New-York Historical Society); in Commons Category:Great Blizzard of 1888', 'verified_utc': '2026-12-23T03:03Z'},
+ 'ADAMS_PLANT': {'file': 'File:Westinghouse Generators at Niagara Falls.jpg', 'url': 'https://commons.wikimedia.org/wiki/File:Westinghouse_Generators_at_Niagara_Falls.jpg', 'license': 'Public domain', 'date': '1904', 'size_px': [804, 538], 'note': '1904 photo of the ten 5,000 HP Westinghouse generators at the Adams plant; only 804 px wide: frame inside the picture, never full-frame', 'verified_utc': '2026-12-23T03:03Z'},
+ 'NYC_WIRES_1880S': {'file': 'File:Amerikanischer Photograph um 1890 - Rose und Duane Street (Zeno Fotografie).jpg', 'url': 'https://commons.wikimedia.org/wiki/File:Amerikanischer_Photograph_um_1890_-_Rose_und_Duane_Street_(Zeno_Fotografie).jpg', 'license': 'Public domain', 'date': 'circa 1890', 'size_px': [2024, 2577], 'note': 'Rose and Duane Street, New York, about 1890; in Commons Category:Utility poles in New York City. Re-check shows the overhead wires before use', 'verified_utc': '2026-12-23T03:03Z'},
+}
+for _k, _v in VERIFIED2.items(): ARCHIVE[_k].update(_v)
