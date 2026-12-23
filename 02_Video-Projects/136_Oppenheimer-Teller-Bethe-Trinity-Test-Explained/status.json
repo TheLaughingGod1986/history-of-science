@@ -3,13 +3,13 @@
   "title": "Trinity Test Explained: Could It Ignite the Sky?",
   "air": "2027-01-14",
   "ready_by": "2026-12-14",
-  "summary": "Search-led Film 2 (Cluster 2, hos-search-2027-01) slotted Thu 14 Jan 2027 18:00 London (Ben watch Mon 11 Jan; unified J3734 line-up, 25 Nov). Script v02, facts, and Shorts scripts v02 LOCKED (J3677, PR #767). £0 pre-build complete (J3734): PICTURE_PLAN_v01.json + parts 01-05 Flow prompt boards (post-5-Dec Veo 3.1 - Lite / Omni 1.2 Flash, generation_authorized: false), lint-passing PACKAGE_MANIFEST.json + Descriptions + Tags, and 08_Thumbnail/THUMBNAIL_BRIEF_v01.md. Second HOS film in voice order after Mon 30 Nov 10:50Z reset (J3678 long VO, J3679 Shorts VO, behind HOS:128).",
+  "summary": "Search-led Film 2 (Cluster 2, hos-search-2027-01) slotted Thu 14 Jan 2027 18:00 London (Ben watch Mon 11 Jan; unified J3734 line-up, 25 Nov). Script v02, facts, and Shorts scripts v02 LOCKED (J3677, PR #767). \u00a30 pre-build complete (J3734): PICTURE_PLAN_v01.json + parts 01-05 Flow prompt boards (post-5-Dec Veo 3.1 - Lite / Omni 1.2 Flash, generation_authorized: false), lint-passing PACKAGE_MANIFEST.json + Descriptions + Tags, and 08_Thumbnail/THUMBNAIL_BRIEF_v01.md. Second HOS film in voice order after Mon 30 Nov 10:50Z reset (J3678 long VO, J3679 Shorts VO, behind HOS:128).",
   "stages": {
     "topic": {
       "state": "done",
       "due": "2026-11-26",
       "owner": "Claude",
-      "note": "J3502 Rule-E topic go/no-go review GO (96.3/100, 10/10 gates PASS, 2026-11-24); fixed Thumb A/B §2.5/physics copy (AIR ON FIRE? / MEASURED BY PAPER), verified 5 strictly on-topic >=1M edu neighbours and 0 collisions, logged 7 script-stage guardrails, and queued J3507"
+      "note": "J3502 Rule-E topic go/no-go review GO (96.3/100, 10/10 gates PASS, 2026-11-24); fixed Thumb A/B \u00a72.5/physics copy (AIR ON FIRE? / MEASURED BY PAPER), verified 5 strictly on-topic >=1M edu neighbours and 0 collisions, logged 7 script-stage guardrails, and queued J3507"
     },
     "script": {
       "state": "done",
@@ -32,7 +32,7 @@
       "since": "2026-11-25",
       "underway": false,
       "waiting": "",
-      "note": "J3734 £0 pre-build: PACKAGE_MANIFEST.json (Thu 14 Jan 2027), Descriptions/trinity_test_long_description_v01.txt, Tags/trinity_test_long_tags_v01.txt pass lint:package; re-time chapters on VO PASS."
+      "note": "J3734 \u00a30 pre-build: PACKAGE_MANIFEST.json (Thu 14 Jan 2027), Descriptions/trinity_test_long_description_v01.txt, Tags/trinity_test_long_tags_v01.txt pass lint:package; re-time chapters on VO PASS."
     },
     "vo": {
       "state": "done",
@@ -48,7 +48,7 @@
       "due": "2026-12-05",
       "owner": "Chief",
       "since": "2026-11-25",
-      "note": "LOCKED by Acting Chief (gemini, J3677 KEEP, 2026-11-25; HOS PR #767 merged ab25f2de): 10_Shorts/SHORTS_SCRIPTS_v02.md (sha256 e1df5d81..., S01 42w / 44c & S02 42w / 58c = 16.4-16.8s speech inside Ben 19 Nov 16-19s house rule; 0 collisions; S02 overlay '2.5m SHIFT ≈ 10KT' <=4 tokens + §2.6 edit ink)"
+      "note": "LOCKED by Acting Chief (gemini, J3677 KEEP, 2026-11-25; HOS PR #767 merged ab25f2de): 10_Shorts/SHORTS_SCRIPTS_v02.md (sha256 e1df5d81..., S01 42w / 44c & S02 42w / 58c = 16.4-16.8s speech inside Ben 19 Nov 16-19s house rule; 0 collisions; S02 overlay '2.5m SHIFT \u2248 10KT' <=4 tokens + \u00a72.6 edit ink)"
     },
     "shorts_vo": {
       "state": "done",
@@ -64,11 +64,11 @@
     "picture": {
       "state": "doing",
       "due": "2027-01-05",
-      "owner": "gemini",
+      "owner": "codex",
       "since": "2026-12-23",
       "underway": false,
-      "waiting": "Stills (97, 0 cr), diagrams (45+5), archive crops (7 files/8 rows) started 23 Dec (CHIEF_RULING_PICTURES_v02.md); 96 Lite clips (600 cr cap) after stills are kept",
-      "note": "Acting Chief (gemini, 23 Dec 2026): merged HOS PR #1264 (550b58ae) and PR #1265 (86daa7d8), accepted PICTURE_PLAN_v02.json with CHIEF_ROW_CHANGES_v02.json (55 rows) + 9 List B edit locks, authorized 97 Flow stills (0 cr) + 96 Veo 3.1 Lite clips (600 cr cap, GBP 0, no Omni), and queued production jobs."
+      "waiting": "J6881: 96 Veo 3.1 Lite clips (4 test clips P1:01a, P1:07a, P2:28b2, P1:08a first, then Parts 01-05; 600 cr cap)",
+      "note": "J6880 (23 Dec 2026, gemini non-maker check): 97/97 stills KEEP in 07_Edit-Project/STILL_DECISIONS_v02.json (92 from v01 + 5/5 J6877 take-2 stills KEEP: P1:02a, P1:06b2, P2:26a2, P2:28b2, P5:70c). All 4 test-clip rows and Parts 01-05 kept; J6881 clips ready (600 cr cap, GBP 0, no Omni)."
     },
     "edit": {
       "state": "todo",
@@ -98,5 +98,5 @@
     }
   },
   "claims": [],
-  "next": "Make the 97 stills, 45 diagrams + 5 cards, 7 archive crops and 3 thumbnail options, then the 96 Lite clips (600 cr cap). Plan v02 accepted 23 Dec."
+  "next": "97/97 stills KEEP (STILL_DECISIONS_v02.json). Start J6881: 4 test clips (P1:01a, P1:07a, P2:28b2, P1:08a) then remaining 92 Veo 3.1 Lite clips (600 cr cap)."
 }
