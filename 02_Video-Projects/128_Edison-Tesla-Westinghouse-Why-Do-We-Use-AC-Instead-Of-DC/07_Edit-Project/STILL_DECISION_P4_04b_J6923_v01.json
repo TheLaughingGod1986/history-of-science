@@ -1,0 +1,73 @@
+{
+  "job": "J6923",
+  "film": "HOS:128",
+  "row": "P4:04b",
+  "covers": [
+    "P4:04b",
+    "P4:04c"
+  ],
+  "use_s": 6.58,
+  "maker": {
+    "agent": "claudecode",
+    "job": "J6922",
+    "receipt_pr": "TheLaughingGod1986/history-of-science#1281",
+    "receipt_merge": "462168db84446073942728e55c7678cff3c3e9de"
+  },
+  "checker": {
+    "agent": "gemini",
+    "role": "non-maker acting Chief",
+    "checked_at_utc": "2026-12-23T22:02:00Z",
+    "method": "Direct full-size 1376x768 inspection plus 100% detail crops of foreground vehicles, shopfronts and wires, and on-disk SHA256 + Mini Flow receipt verification."
+  },
+  "file": "studio-live/History Of Science/02_Video-Projects/128_Edison-Tesla-Westinghouse-Why-Do-We-Use-AC-Instead-Of-DC/04_Generated-Clips/stills_v03/P4_04b_t2.png",
+  "sha256": "c47cf4a7721e75e84b534d88843f73c3b64127ce84efc2b47f8d1bcf2ea7220d",
+  "bytes": 1346696,
+  "dimensions": [
+    1376,
+    768
+  ],
+  "t1_untouched": {
+    "file": "studio-live/History Of Science/02_Video-Projects/128_Edison-Tesla-Westinghouse-Why-Do-We-Use-AC-Instead-Of-DC/04_Generated-Clips/stills_v03/P4_04b_t1.png",
+    "sha256": "441704831df426b4aa3d0ddd6c43072f34798ee13b4a36503734a0f89a2b1ae1"
+  },
+  "receipt_verification": {
+    "status": "PASS",
+    "mini_receipt": "~/_desk/state/flow/hos128-j6793-stills/P4_04b_t2.receipt.json",
+    "tool": "Flow Nano Banana 2.1, 16:9, x1, High",
+    "balance_before": 9460,
+    "balance_after": 9460,
+    "credits_debited": 0,
+    "gbp": 0,
+    "sha256_match": true
+  },
+  "decision": "FIX",
+  "fallback": "P4_04b_t2.png (kept untouched on disk; take 3 is the final still attempt before choosing the cleaner of t2/t3)",
+  "what_passed": [
+    "Zero motor cars or modern vehicles anywhere in the street.",
+    "Warm HOS 3D cartoon period palette (major upgrade over cold-blue t1).",
+    "1888 New York brick tenements with fire escapes, warm streetlamps, tall wooden cross-arm utility poles, dense sagging overhead wires and visibly snapped wires dangling in the blizzard.",
+    "Left empty wooden sleigh, mid-left horse-drawn carriage and mid-right horse-drawn sleigh read cleanly."
+  ],
+  "defects": [
+    {
+      "severity": "FIX",
+      "area": "Front-right foreground (x ~61%-72%, y ~70%-91%)",
+      "detail": "Mutated carriage-sleigh fusion: a closed black horseless coach with three spoked wheels stacked along its left side is physically fused to an open red wooden sleigh on curved runners at its rear, with two riders sitting inside the sleigh facing directly into the solid black rear wall of the coach. Prominent foreground viewer-doubt defect and Veo morph hazard across a 6.58 s clip covering P4:04b and P4:04c."
+    },
+    {
+      "severity": "FIX_ALONGSIDE",
+      "area": "Front-left shopfront",
+      "detail": "Three conspicuous patches of thick AI pseudo-lettering (tilted overhead fascia signboard plus both arched storefront glass windows), whereas the right shopfront is cleanly blank. Remove in the same 0-credit take-3 remint."
+    }
+  ],
+  "next_step": {
+    "remint_target": "studio-live/History Of Science/02_Video-Projects/128_Edison-Tesla-Westinghouse-Why-Do-We-Use-AC-Instead-Of-DC/04_Generated-Clips/stills_v03/P4_04b_t3.png",
+    "cost": "0 Flow credits, GBP 0 (Flow Nano Banana 2.1, 16:9, x1, High)",
+    "keep_untouched": [
+      "P4_04b_t1.png",
+      "P4_04b_t2.png"
+    ],
+    "prompt_change": "Keep CHIEF_ROW_CHANGES_v03.json P4:04b core verbatim, adding explicit separation of horse-drawn carriages and sleighs (every wheeled carriage has a horse harnessed in front or stands clearly apart on spoked wheels; every sleigh sits on curved runners only; never fuse a coach with a sleigh; zero motor cars) and plain brick shopfronts with completely blank wooden fascia boards and clear frosted glass (no signboards, no lettering or pseudo-text anywhere).",
+    "clips_gate": "J6924 remains gated until P4_04b_t3.png is minted and passes non-maker check (or t2 fallback is selected)."
+  }
+}
