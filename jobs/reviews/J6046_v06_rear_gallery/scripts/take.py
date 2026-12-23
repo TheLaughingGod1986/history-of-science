@@ -11,12 +11,14 @@ from pathlib import Path
 from PIL import Image
 from playwright.sync_api import sync_playwright
 
-HOS = Path("~/YouTube/History Of Science")
-OWB = Path("<OWB>")
+HOS = Path("/Users/benjaminoats/YouTube/History Of Science")
+OWB = Path("/Users/benjaminoats/YouTube/orbit-with-ben")
 JOB = "J6046"; ATTEMPT = "v06_rear_gallery"
 KIT = Path.home() / "_desk/J6046v06"
-PROMPT_FILE = KIT / "PROMPT_v03.txt"
-PROMPT_SHA = "2f014ebf43d03a41e754c7ac41c2605373a6468a74c806a3ee7b3add13aaa2fa"
+PROMPTS = {  # take -> (file, sha). Take 2 = v03 with only the Warren sentence changed for the J6796 FIX faults
+    1: (KIT / "PROMPT_v03.txt", "2f014ebf43d03a41e754c7ac41c2605373a6468a74c806a3ee7b3add13aaa2fa"),
+    2: (KIT / "PROMPT_v04.txt", "5ddb54b4e08f4d7fc349eb9232e40cc3010ab9ef15a46b0674b188f27e3b2d7b"),
+}
 PROJECT_URL = "https://flow.google.com/project/50cd9bba-f890-4aaa-b37d-b7129beda0d3"  # same project as J6046 v05
 REFS_DIR = Path("/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/_style_refs")
 ALLOWED = [  # exact list, exact order; nothing else may be attached
@@ -35,6 +37,7 @@ _s = importlib.util.spec_from_file_location("p1_guard", HOS / "02_Video-Projects
 guard = importlib.util.module_from_spec(_s); sys.modules["p1_guard"] = guard; _s.loader.exec_module(guard)
 
 def sha(p: Path) -> str: return hashlib.sha256(p.read_bytes()).hexdigest()
+sha256_file = sha  # helpers from J6619 call this name (t1 bug)
 def require(c, m):
     if not c: raise RuntimeError(f"GUARD STOP: {m}")
 def write_excl(path: Path, payload: dict):
@@ -52,6 +55,7 @@ def main() -> int:
         require("--fault" in sys.argv, "take 2 needs --fault naming the take-1 fault"); fault = sys.argv[sys.argv.index("--fault") + 1].strip()
         require(len(fault) >= 10, "fault text too short")
         require((STATE / "t1.receipt.json").is_file() or (STATE / "t1.intent.json").is_file(), "take 2 before take 1")
+    PROMPT_FILE, PROMPT_SHA = PROMPTS[take]
     prompt = PROMPT_FILE.read_text(); require(sha(PROMPT_FILE) == PROMPT_SHA, "prompt hash drift")
     require("Image 3" not in prompt and prompt.startswith("TWO ATTACHED IMAGES."), "prompt still mentions image 3")
     tag = f"t{take}"

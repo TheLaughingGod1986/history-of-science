@@ -1,0 +1,64 @@
+{
+  "at_utc": "2026-12-23T04:13:53+00:00",
+  "attachments": [
+    {
+      "sha256": "cdb8b421fa121454bb62d9b6dfc1c782c7c95b1634d80c856bb95555cfdc4b45",
+      "slot": 1,
+      "source": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/_style_refs/04_sunny_window_v01.jpg",
+      "upload_name": "J6046v06t2s041326_ref1_cdb8b421.jpg"
+    },
+    {
+      "sha256": "311fe7b886f391eaabe32aabc0be1b1989e483dd814237c7095e3a118d423720",
+      "slot": 2,
+      "source": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/_style_refs/10_mint_jar_v01.jpg",
+      "upload_name": "J6046v06t2s041326_ref2_311fe7b8.jpg"
+    }
+  ],
+  "attempt": "v06_rear_gallery",
+  "balance_after": 9980,
+  "balance_before": 9980,
+  "chat_url": "https://flow.google.com/project/50cd9bba-f890-4aaa-b37d-b7129beda0d3/chat/485b906c-6af9-443d-897a-ba154d9deb7b",
+  "completed_at_utc": "2026-12-23T04:14:50+00:00",
+  "credits_debited": 0,
+  "elapsed_s": 57.4,
+  "fault_for_take2": "J6796 FIX (PR 2238): Warren cheek/profile edge visible; high white collar does not read",
+  "job": "J6046",
+  "output_bytes": 973351,
+  "output_dimensions": [
+    1376,
+    768
+  ],
+  "output_path": "/Users/benjaminoats/_desk/state/flow/hos011-j6046-v06/P3_08b_start_v06_t2.png",
+  "output_sha256": "cc1f6f7db60ac342f4f1dd25e3e45186cb1cc8f05ca5c14a32b11ee501596496",
+  "project": "https://flow.google.com/project/50cd9bba-f890-4aaa-b37d-b7129beda0d3",
+  "prompt": "TWO ATTACHED IMAGES. Images 1 and 2 establish the premium History of Science 3D cartoon house look only: rounded stylised forms, finished tactile materials and warm cinematic period light. Do not copy their plants, jars, objects or layouts.\nLANDSCAPE 16:9 single opening still. Boston Ether Dome, 16 October 1846, immediately after the public ether operation. Camera behind John Collins Warren at standing shoulder height, pitched gently upward past his upper-right shoulder and over the timber gallery rail towards the packed curved rising wooden benches, tall windows and dome daylight. The operating floor naturally falls below the bottom frame edge. At the extreme left edge stands one man seen squarely from behind: John Collins Warren, only a small cropped part of the back of his head, neck and shoulder visible. His head faces directly away from the camera towards the gallery, so no cheek, jaw, ear-front, nose, eye or profile edge shows: only the back of his thin brushed-back grey-white hair and the nape of his neck. A tall upright starched white collar rises clearly above the dark charcoal 1840s frock coat at the back of his neck, bright white and easy to read against the dark cloth. We never see his face. Keep him peripheral; the gallery fills most of the image. Only the upper shoulder and upper sleeve may enter at the edge; his lower arms and hands are below frame. The patient and entire operating area remain below the bottom frame edge and are not reflected anywhere.\nThe main subject is the packed gallery of mature adult male physicians and medical students in dark 1846 frock coats, waistcoats, white collars and dark cravats. Readable finished faces in the nearest rows look towards Warren, quietly astonished and attentive as they realise the demonstration worked: slightly raised brows, parted lips, subtle leaning forward. Restrained human reactions, no cheering, applause, raised hands or theatrical celebration. Curved timber rails and tiered benches establish the amphitheatre; high period windows and the dome's daylight give warm sunlit depth. Every visible spectator is a mature adult man with period hair and dress; no children or women. No modern suits, white lab coats, stethoscopes, gloves, masks or tubing. No plant jars, bottles, globes or side tables. Clear air without smoke, steam, mist or vapour.\nPremium Animistry-class stylised 3D cartoon reconstruction with painterly cinematic light, rich warm wood, soft finished cloth and distinct readable faces; no photoreal live action or flat illustration. No Explorer, orange robot, text, lettering, numbers, labels, signs, captions, watermark, UI, borders or schematic marks. No blood or gore. Show only this quiet reaction moment; no words painted into the scene.\n",
+  "prompt_sha256": "5ddb54b4e08f4d7fc349eb9232e40cc3010ab9ef15a46b0674b188f27e3b2d7b",
+  "provider_src": "https://flow.google.com/asb/AEOJRHcD1-XphK8ux4mAChwYFLlrPPqxKjyrq32-o5JOCqObOgfob87IrNn40WZndJbzDZIvsySHa__GmJuY3WpXB9A3BEFmi65Nb6gzNTiBDoy1P58S88ZCEIvA2P_Qog6WGb58_dzoGORNBjVWE6laAsHt69U6PVCZQunbMN0V=s1600-rw",
+  "row_id": "P3:08b",
+  "take": 2,
+  "ui": {
+    "account_sha256": "81a01c9d841483f444008cd69e98b26019e032ed75b5e33e17409a76c6525ce9",
+    "aspects": [
+      "16:9"
+    ],
+    "balance_before": 9980,
+    "create_count": 1,
+    "entitlement_read_at": "2026-12-23T04:13:52+00:00",
+    "host": "flow.google.com",
+    "models": [
+      "Nano Banana 2.1"
+    ],
+    "outputs": [
+      "x1"
+    ],
+    "pill": "\ud83c\udf4c Nano Banana 2.1 crop_16_9 x1",
+    "prices": [
+      "Generating will use 0 credits"
+    ],
+    "qualities": [
+      "High"
+    ],
+    "ultra": true
+  },
+  "visual_review": "PENDING non-maker KEEP/FIX"
+}
