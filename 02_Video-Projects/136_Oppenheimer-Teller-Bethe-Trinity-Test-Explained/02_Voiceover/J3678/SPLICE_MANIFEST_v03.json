@@ -1,0 +1,165 @@
+{
+  "job": "J3678",
+  "order": "CHIEF_RULING_v03_LINE (Chief claude, 2026-12-23T01:00Z; HOS #1244 merged)",
+  "producers": {
+    "take_1": "codex (recorded f2_bainbridge_v03_t1 at 2026-12-23T01:03:49Z before run exit 1)",
+    "take_2_and_splice": "gemini (recorded f2_bainbridge_v03_t2 at 2026-12-23T01:08:27Z, spliced v03, verified checks and NAS hashes)"
+  },
+  "script_path": "02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/01_Script/trinity_test_explained_script_master_v03.md",
+  "script_sha256": "0e4702c4186a659b4449a97f9854367e901a84191ac424e8ec920cf3b55ec5cb",
+  "ruling_path": "02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/01_Script/CHIEF_RULING_v03_LINE.md",
+  "ruling_sha256": "b717ea205d8c902adf811b9f25b723b2451db995df17d5cb392cae9e17006013",
+  "credits": {
+    "before_v03_remaining": 21741,
+    "after_v03_remaining": 21631,
+    "limit": 128179,
+    "account_counter_delta": 110,
+    "nominal_chars_sent": 242,
+    "authorized_takes_cap": 2,
+    "takes_recorded": 2,
+    "reserve_required": 10000,
+    "headroom_above_reserve": 11631
+  },
+  "v01_preserved": "22/22 NAS files verified untouched (exact SHA-256 and byte match)",
+  "v02_preserved": "91/91 NAS files verified untouched (exact SHA-256 and byte match)",
+  "v03_master": {
+    "wav": {
+      "path": "hos136_long_natural_v03.wav",
+      "sha256": "efd4c297e84acf5ab80cba004bc79382347a19c2c822f5abcc87f00f2948797e",
+      "bytes": 115884558
+    },
+    "mp3": {
+      "path": "hos136_long_natural_v03.mp3",
+      "sha256": "1ab287ebf82522ac8a7722da083cae464626b4d8e94ed7f935c5a22863bbead7",
+      "bytes": 9658028
+    },
+    "duration_s": 603.565,
+    "gap_s": 0.7,
+    "atempo": 1.0
+  },
+  "chapters_v03": [
+    {
+      "part": 1,
+      "stem": "ch00",
+      "status": "unchanged (byte-identical copy of v02/v01)",
+      "duration_s": 92.96,
+      "wav_sha256": "aaa4ebbc00c9ca042869675528c83d81f4a55b8a129fda39ee0999dab124c69c"
+    },
+    {
+      "part": 2,
+      "stem": "ch01",
+      "status": "unchanged (byte-identical copy of v02/v01)",
+      "duration_s": 142.16,
+      "wav_sha256": "bcb0c51fb0fd53b4c831c9e644e7c057e92f83ffb8c065fc2140f3ec0801d80c"
+    },
+    {
+      "part": 3,
+      "stem": "ch02",
+      "status": "unchanged (byte-identical copy of v02; F1 fixed, endpoint last 10ms -88.80 dB PASS)",
+      "duration_s": 136.73,
+      "wav_sha256": "6b742b56146457d0fe511be8fa8a84d86486dbea2099a7c7c3d459118a15c72d"
+    },
+    {
+      "part": 4,
+      "stem": "ch03",
+      "status": "F2 v03 spliced onto ch03_v02 (prefix [0..38.100] 20ms fade-out in -92.2 dB silence + f2_bainbridge_v03_t2 [0..7.600] -1.0 dB gain match, 15ms fade-in, 25ms qsin fade-out + 0.150s silence pad + suffix [47.450..end] 15ms fade-in in -89.6 dB silence; preserves v02 F3 splice and byte-identical tail [73.875..end])",
+      "duration_s": 146.545,
+      "wav_sha256": "cb0235e0e97600e2ca7a134c4e1d45095a2fac5c830022c4490a02c172826298"
+    },
+    {
+      "part": 5,
+      "stem": "ch04",
+      "status": "unchanged (byte-identical copy of v02; F4 fixed 'BAY-tuh')",
+      "duration_s": 82.37,
+      "wav_sha256": "5855e8bd3256a94b036504a114d20a62b4bfbeccd91a741bf794171ea1d7bea3"
+    }
+  ],
+  "pickups_v03": [
+    {
+      "defect_id": "F2_v03",
+      "stem": "f2_bainbridge_v03_t1",
+      "recorded_by": "codex",
+      "decision": "NOT SELECTED (abrupt -30.8 dB tail at 7.200s EOF on 'guards' sibilance; faster pace 7.2s / -19.0 LUFS)",
+      "text": "Bainbridge was furious \u2014 he knew the math had settled the sky question, and worried Fermi's joke was spooking the guards.",
+      "spoken_chars": 121,
+      "duration_s": 7.2,
+      "lufs_integrated": -19.0,
+      "scribe_match_pct": 100.0,
+      "history_item_id": "KE5xGyiVpdAm0MHntIkA",
+      "request_id": "1PhOUXi3wNUpw6axp4a5",
+      "character_cost_header": "53",
+      "settings_sent": {
+        "stability": 0.5,
+        "similarity_boost": 0.78,
+        "style": 0.3,
+        "speed": 0.98,
+        "use_speaker_boost": true
+      },
+      "settings_applied": {
+        "stability": 0.5
+      },
+      "mp3_sha256": "02e6e8f84b570b3e6a82af325e1bc52f66e4fa961986ce1e72b9b8abe83c5a70",
+      "wav_sha256": "b0a4f47ac422391f1ef0d11973cb00eb2d1c07b6160619043762d9699e33d2b1"
+    },
+    {
+      "defect_id": "F2_v03",
+      "stem": "f2_bainbridge_v03_t2",
+      "recorded_by": "gemini",
+      "decision": "KEEP (spliced into ch03_v03 at -1.0 dB)",
+      "text": "Bainbridge was furious \u2014 he knew the math had settled the sky question, and worried Fermi's joke was spooking the guards.",
+      "spoken_chars": 121,
+      "duration_s": 7.6,
+      "lufs_integrated": -19.5,
+      "scribe_match_pct": 100.0,
+      "history_item_id": "6ZVZwhidGED7OM9KD0Yv",
+      "request_id": "HevuqO1d44Hewwb2amkZ",
+      "character_cost_header": "53",
+      "settings_sent": {
+        "stability": 0.5,
+        "similarity_boost": 0.78,
+        "style": 0.3,
+        "speed": 0.98,
+        "use_speaker_boost": true
+      },
+      "settings_applied": {
+        "stability": 0.5
+      },
+      "mp3_sha256": "3ddec45ef06426f9efada389edb9cb1e767c5d38a7a5f4ae24c21e5546ce7578",
+      "wav_sha256": "59f52fed78446dc9896d28cd2131012af2313494486d3755953c2f0ba1de52ba"
+    }
+  ],
+  "review_clips_nas": [
+    {
+      "path": "review_clips_v03/clip_01_f1_work_and_join3_v03.mp3",
+      "sha256": "c5390823a598d05e7912f85fd1b608f036e4ee49dd51cacc14e70935dcfcdfe1",
+      "bytes": 248876
+    },
+    {
+      "path": "review_clips_v03/clip_02_f2_bainbridge_v03_spliced_in_ch03_v03.mp3",
+      "sha256": "d60969482ea99cfa00e8a0e5ad2ff5ba38e537781c5fa4d5704e4223c30226ab",
+      "bytes": 281132
+    },
+    {
+      "path": "review_clips_v03/clip_03_f3_silent_spliced_in_ch03_v03.mp3",
+      "sha256": "06304abea5db965a99eaa02a8b6496cc8dc3f7eabf4bde6c8ed1604233cc42b1",
+      "bytes": 240812
+    },
+    {
+      "path": "review_clips_v03/clip_04_f4_bethe_spliced_in_ch04_v03.mp3",
+      "sha256": "6ce3986912a88bdfb07ebde8e11c70af201116ac7d9185e76f9955248b913296",
+      "bytes": 240812
+    },
+    {
+      "path": "review_clips_v03/clip_05_part5_1m20s62_ch04_tail_v03.mp3",
+      "sha256": "2f211749b9164c7cb50094fe622f68560512e468af2a9d72df091f952db8bb6f",
+      "bytes": 111020
+    },
+    {
+      "path": "review_clips_v03/clip_06_ch03_1m44s_shockwave_untouched_v03.mp3",
+      "sha256": "d3df60dfaa1a6d860b0045a3ad23d2e6d0a53f9691389b16787f4eab41429d78",
+      "bytes": 185132
+    }
+  ],
+  "vo_pass": false,
+  "next_gate": "J6766 independent non-producer Gemini listen on MacBook (F1, F2 new v03 line, F3, F4, Part 5 at 1:20.62, plus optional clip_06 ch03 untouched 1:44.28 shockwave verification)"
+}

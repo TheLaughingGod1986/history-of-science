@@ -37,11 +37,11 @@
     "vo": {
       "state": "blocked",
       "due": "2026-12-04",
-      "owner": "Chief",
-      "since": "2026-12-22",
+      "owner": "gemini",
+      "since": "2026-12-23",
       "underway": false,
-      "waiting": "Chief ruling on F2 ('Bethe's' 3/3 takes said 'Bets'; v01 preserved in ch03_v02), PR merge, and independent listen of v02 clips before VO PASS",
-      "note": "J3678 v02 pickups & splice (gemini, J6690): F1 (work? -88.8 dB tail), F3 (silent), F4 (BAY-tuh) fixed & spliced into hos136_long_natural_v02 (605.165s); F2 hit 3-take cap (all 3 said 'Bets'), v01 F2 preserved. 7 takes, 589 nominal chars / 271 account delta, 21,741 left. 22/22 v01 untouched, 91/91 v02 NAS-hashed. No VO PASS. Evidence: 02_Voiceover/J3678/VO_STATUS_v02.md."
+      "waiting": "J6766 independent non-producer Gemini listen on MacBook (F1, F2 v03, F3, F4, Part 5 at 1:20.62) — final check before VO PASS",
+      "note": "J3678 v03 F2 pickup & splice complete (codex t1 + gemini t2 KEEP, CHIEF_RULING_v03_LINE; script v03 sha256 0e4702c4...). Spliced f2_bainbridge_v03_t2 (-1.0 dB) into ch03_v03 beside v02; full master hos136_long_natural_v03 (603.565s, atempo 1.00). 242 nominal chars / 110 account delta, 21,631 left (11,631 above 10k reserve). 22/22 v01 & 91/91 v02 untouched, 83/83 v03 NAS-hashed. Short MP3 clips in review_clips_v03/ ready for J6766. Evidence: 02_Voiceover/J3678/VO_STATUS_v03.md."
     },
     "shorts_scripts": {
       "state": "done",
@@ -93,5 +93,5 @@
     }
   },
   "claims": [],
-  "next": "Chief rules on F2 ('Bethe's' 3/3 takes collapsed to 'Bets'; v01 preserved in ch03_v02), merges v02 PR, and confirms independent listen of v02 short clips before VO PASS."
+  "next": "J6766 independent non-producer Gemini listen on MacBook of review_clips_v03/ (F1, F2 v03, F3, F4, Part 5 at 1:20.62); if clean, narration v03 passes for picture work with no further ruling."
 }
