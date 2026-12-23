@@ -1,0 +1,479 @@
+{
+  "account_sha256": "81a01c9d841483f444008cd69e98b26019e032ed75b5e33e17409a76c6525ce9",
+  "chief_ruling": "claude 2026-12-22T09:50Z on J6619 (OWB #2186, HOS #1234)",
+  "commission": "J6616",
+  "credit_summary": {
+    "breakdown": {
+      "P1:04a.1:t01_provider_deleted_counted_per_ruling": 5,
+      "P1:04a.1:t02_failed_policy_refunded": 0,
+      "P2:04.1:t01_lite_8s_16x9": 5,
+      "S02:R1:t01_lite_8s_9x16": 5,
+      "stills_5x_nb21": 0
+    },
+    "counted_against_pilot_credits": 15,
+    "historical_plus_15_status": "UNEXPLAINED_UNCHANGED",
+    "live_balance_delta": 10,
+    "live_balance_end": 9970,
+    "live_balance_start": 9980,
+    "original_commission_cap": 25,
+    "revised_ruling_total_cap": 20
+  },
+  "dropped_rows": [
+    "P1:01",
+    "S01:R1"
+  ],
+  "flow_project_url": "https://flow.google.com/project/2632e682-3b98-428f-b65a-f1f3f681ab0b",
+  "full_film_generation_authorized": false,
+  "generated_at_utc": "2026-12-22T12:01:57+00:00",
+  "harvest_proof_pre_create": {
+    "file_sha256": "d9509e15f86301e8f4b5d8c15b001d408e01412eed6a9712aa9bd83b6d3be3a8",
+    "negative_deleted_chat_rejected": {
+      "error": "HARVEST STOP: provider deleted video in chat https://flow.google.com/project/2632e682-3b98-428f-b65a-f1f3f681ab0b/chat/2ae3e2fd-81df-4105-9168-4ee5f086a1f1",
+      "ok": true,
+      "url": "https://flow.google.com/project/2632e682-3b98-428f-b65a-f1f3f681ab0b/chat/2ae3e2fd-81df-4105-9168-4ee5f086a1f1"
+    },
+    "negative_project_gallery_rejected": {
+      "error": "HARVEST STOP: not an exact chat URL: https://flow.google.com/project/2632e682-3b98-428f-b65a-f1f3f681ab0b",
+      "ok": true
+    },
+    "positive_exact_chat_harvest": {
+      "bytes": 3858563,
+      "chat_url": "https://flow.google.com/project/afe0940d-9bf3-48d6-8fe9-f675bf21bc6c/chat/af247c30-d96e-4b99-a4bc-783651b51124",
+      "method": "context_menu_720p_original",
+      "sha256": "d70e77a515192ae459abbd54eed1c7659043498d0e00e16ca47ed69ce4879120",
+      "suggested_filename": "Meteor_streaks_across_winter_sky_dd4a9965.mp4",
+      "tile_thumb_src": "https://flow.google.com/asb/AEOJRHfjVA0etUxVKroi0dAMqNCBMU7ZtnDgRapnAK3CurM_ww_Z-HVlKDXSjQ7WXm6-CuPgfr871wwsibyBDNzdbl3PUK-AkdGhnv884gOZBnKK8Ayb7asWAX9su_7Cx6zVA-XWE2ifw_I-K1-ijwmFPLOto4rs5-GwrqO70lLOEw",
+      "video_src": "https://flow.google.com/asb/AEOJRHfjVA0etUxVKroi0dAMqNCBMU7ZtnDgRapnAK3CurM_ww_Z-HVlKDXSjQ7WXm6-CuPgfr871wwsibyBDNzdbl3PUK-AkdGhnv884gOZBnKK8Ayb7asWAX9su_7Cx6zVA-XWE2ifw_I-K1-ijwmFPLOto4rs5-GwrqO70lLOEw=mm,22,18,15"
+    }
+  },
+  "independent_motion_qa_job": "J6620",
+  "job": "J6619",
+  "production_keep_granted": false,
+  "qa_handoff_notes": [
+    "J6620 independent non-maker QA must demonstrate moving_video_input and inspect complete usable windows for P2:04.1:t01 (required clean hold 4.56s + 0.5s headroom = 5.06s, pending continuity check vs P2:03b.2) and S02:R1:t01 (required clean hold 3.16s + 0.5s headroom + 0.3s native preroll = 3.96s, visible peel motion in first 1.0s).",
+    "P1:04a.1:t02 returned Flow FAILED_POLICY (\"This result was blocked because it may include a prominent person\") on the verbatim prompt naming \"Wilson Greatbatch\" (0 cr net, reversed under SharedFlowAccounting); no retry taken. Future HOS 137 full-build prompts should replace real historical names with period visual descriptions.",
+    "P1:01 and S01:R1 remain dropped per Claude 22 Dec 09:50Z ruling; resistor colour bands will be conveyed via code graphics rather than generated imagery.",
+    "Neither clip has production KEEP or motion PASS; all media remain in NAS working store (never in git)."
+  ],
+  "real_money_spent_gbp": 0,
+  "schema": 1,
+  "shared_accounting_final": {
+    "active_reservations": {
+      "OWB_QUADRANTIDS_J6433": {
+        "active": true,
+        "cap": 20,
+        "film": "OWB:quadrantids-2027-01-04"
+      },
+      "OWB_QUADRANTIDS_J6480": {
+        "active": true,
+        "cap": 10,
+        "film": "OWB:quadrantids-2027-01-04"
+      }
+    },
+    "attempts_jsonl_sha256": "fa793cde91ba485daa6a8e171478108cf766a4b74a59771cdfdcab9922bb1d6f",
+    "hos137_charges": {
+      "HOS:137:J6619:P1:04a.1:t01": {
+        "amount": 5,
+        "posted": true,
+        "reservation": "HOS137_PILOT_J6619",
+        "status": "CHARGED"
+      },
+      "HOS:137:J6619:P1:04a.1:t02": {
+        "amount": 0,
+        "posted": false,
+        "reservation": "HOS137_PILOT_J6619_R2",
+        "status": "POLICY_REFUSED"
+      },
+      "HOS:137:J6619:P2:04.1:t01": {
+        "amount": 5,
+        "posted": true,
+        "reservation": "HOS137_PILOT_J6619_R2",
+        "status": "CHARGED"
+      },
+      "HOS:137:J6619:S02:R1:t01": {
+        "amount": 5,
+        "posted": true,
+        "reservation": "HOS137_PILOT_J6619_R2",
+        "status": "CHARGED"
+      }
+    },
+    "hos137_reservations": {
+      "HOS137_PILOT_J6619": {
+        "active": false,
+        "cap": 15,
+        "film": "HOS:137"
+      },
+      "HOS137_PILOT_J6619_R2": {
+        "active": false,
+        "cap": 15,
+        "film": "HOS:137"
+      }
+    },
+    "liability": 15,
+    "pending": false,
+    "remaining_reservations": 15,
+    "shared_ledger_sha256": "28b7d6cc9317a0f68b24242fbc02ed24bbb6725541a1ca6ae07f017a0ace487c",
+    "unposted": 0
+  },
+  "stills": {
+    "P1:01": {
+      "credits_debited": 0,
+      "dropped_by_chief_0950z_ruling": true,
+      "output_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/137_Accidental-Inventions-That-Changed-The-World/04_Generated-Clips/pilot_j6619_v01/stills/STILL_P1_01_16x9_t01.png",
+      "output_sha256": "fdf34c07b596112f46798ebaf9164839d7b0858b2c44ec18c8c893ebce32a718",
+      "still_id": "STILL_P1_01_16x9",
+      "visual_outcome": "FAIL_RESISTOR_COLOUR_BANDS"
+    },
+    "P1:04a.1": {
+      "credits_debited": 0,
+      "dropped_by_chief_0950z_ruling": false,
+      "output_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/137_Accidental-Inventions-That-Changed-The-World/04_Generated-Clips/pilot_j6619_v01/stills/STILL_P1_04a_1_16x9_t01.png",
+      "output_sha256": "d70d685c61b1810f5933349a464dbafc658c8eeec5fcc81c67dc30230a9c2051",
+      "still_id": "STILL_P1_04a_1_16x9",
+      "visual_outcome": "PASS_FOR_DIAGNOSTIC_ANIMATION"
+    },
+    "P2:04.1": {
+      "credits_debited": 0,
+      "dropped_by_chief_0950z_ruling": false,
+      "output_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/137_Accidental-Inventions-That-Changed-The-World/04_Generated-Clips/pilot_j6619_v01/stills/STILL_P2_04_1_16x9_t01.png",
+      "output_sha256": "6b75e02ea2347fdbbe0c0c74b6707ee5b629978d5a87bec5406a050176acc0f4",
+      "still_id": "STILL_P2_04_1_16x9",
+      "visual_outcome": "PASS_FOR_DIAGNOSTIC_ANIMATION"
+    },
+    "S01:R1": {
+      "credits_debited": 0,
+      "dropped_by_chief_0950z_ruling": true,
+      "output_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/137_Accidental-Inventions-That-Changed-The-World/04_Generated-Clips/pilot_j6619_v01/stills/STILL_S01_R1_9x16_t01.png",
+      "output_sha256": "2aceea937e836179fc7a6bd55a7e3a713873e68cdef281067f7238d838902d00",
+      "still_id": "STILL_S01_R1_9x16",
+      "visual_outcome": "FAIL_RESISTOR_COLOUR_BANDS"
+    },
+    "S02:R1": {
+      "credits_debited": 0,
+      "dropped_by_chief_0950z_ruling": false,
+      "output_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/137_Accidental-Inventions-That-Changed-The-World/04_Generated-Clips/pilot_j6619_v01/stills/STILL_S02_R1_9x16_t01.png",
+      "output_sha256": "69d2c651e86ede647f79451331df9ea36c27c9efcb58c17ddcf04a49b4782e88",
+      "still_id": "STILL_S02_R1_9x16",
+      "visual_outcome": "PASS_FOR_DIAGNOSTIC_ANIMATION"
+    }
+  },
+  "video_attempts": [
+    {
+      "actual_balance_delta": 0,
+      "attempt": 1,
+      "balance_after": 9980,
+      "balance_before": 9980,
+      "charge_id": "HOS:137:J6619:P1:04a.1:t01",
+      "counted_against_pilot_credits": 5,
+      "deleted_chat_url": "https://flow.google.com/project/2632e682-3b98-428f-b65a-f1f3f681ab0b/chat/2ae3e2fd-81df-4105-9168-4ee5f086a1f1",
+      "old_reservation_released": true,
+      "outcome": "no output, provider deleted it, balance unchanged at 9,980",
+      "production_keep": false,
+      "reservation_id": "HOS137_PILOT_J6619",
+      "row_id": "P1:04a.1",
+      "settlement_sha256": "5555a2f257d67ca2fe6204bae16b06760689c8dff34ff6a8f8853290afa8b91f",
+      "take": "t01"
+    },
+    {
+      "at_utc": "2026-12-22T11:50:23+00:00",
+      "attached_frame": {
+        "approved_sha256": "d70d685c61b1810f5933349a464dbafc658c8eeec5fcc81c67dc30230a9c2051",
+        "attached_size": [
+          1376,
+          768
+        ],
+        "attached_src": "https://flow.google.com/asb/AEOJRHd8HA5aFx1-rHv_377gBHcE-_JUyIbSyy-_A_U7k20Ky6O-bsWu4A7iDFerYV1PmFMyTCHJ5EHE3t_Y8EGUVGZiGnQ4lG_fQYpsnMhtTXRk70tlW8UpJIuOhEt3w_QG9ptZBxEb00ktyhGLrRiQVr0_Ein-KTbzZiAbhkT1NQ=s1600-rw",
+        "end_empty": true,
+        "pixel_distance": 0.3909
+      },
+      "attempt": 2,
+      "balance_after": 9980,
+      "balance_before": 9980,
+      "board": "07_Edit-Project/parts/part-01_plates_v04.json",
+      "board_sha256": "990f3d3b14882e1031e4adb748c2e7cfcd65304d19cb987f3cf24dad4c20c1ad",
+      "charge_id": "HOS:137:J6619:P1:04a.1:t02",
+      "chat_url": "https://flow.google.com/project/2632e682-3b98-428f-b65a-f1f3f681ab0b/chat/c41612b7-dcc1-4b40-a155-fefdcc1e361a",
+      "completed_at_utc": "2026-12-22T11:57:10+00:00",
+      "credits_debited": 0,
+      "dom_sha256": "16214943c3fbaa54a7f54aa789aa3760f7bb54c368c081b514e00ee97aac9ba7",
+      "elapsed_s": null,
+      "error_tile_message": "Failed \u2014 This result was blocked because it may include a prominent person. Send feedback if you think this may be an error. You will be refunded for this generation. It may take several minutes for your refund to appear.",
+      "harvest_method": null,
+      "outcome": "FAILED_POLICY",
+      "pending_continuity_references": [
+        {
+          "exists": false,
+          "path": "04_Generated-Clips/01_Raw/P1_03.2_keep_frame.jpg (pending predecessor KEEP)",
+          "predecessor_row": "P1:03.2",
+          "role": "continuity_set_reference"
+        }
+      ],
+      "production_keep": false,
+      "prompt_sha256": "4a6eabe46fe23d8580a46e679a4ade2879403ce8477aef9562501934da1df7f1",
+      "provider_video_src": null,
+      "raw_bytes": null,
+      "raw_path": null,
+      "raw_sha256": null,
+      "references": [
+        {
+          "exists": true,
+          "path": "00_Brand/Channel-Setup/style/long/001_how_did_we_discover_germs.jpg",
+          "role": "house_style_reference_16x9",
+          "sha256": "4dab1c5420aea0b73db7b4c4c1ba4d363498ec0920b3182b02f6ea3db8734ddc"
+        }
+      ],
+      "reservation_id": "HOS137_PILOT_J6619_R2",
+      "review_status": "FAILED_POLICY_NO_OUTPUT",
+      "row_id": "P1:04a.1",
+      "row_sha256": "a356a4c7e9aaffad1b215274358c155d8ea24f3388eacc165e92761d87fdba00",
+      "screenshot_sha256": "69635bac6b4ab437613069a9218293e76c2f1139cd0bc7fcff5b3df486ea968a",
+      "start_still_id": "STILL_P1_04a_1_16x9",
+      "start_still_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/137_Accidental-Inventions-That-Changed-The-World/04_Generated-Clips/pilot_j6619_v01/stills/STILL_P1_04a_1_16x9_t01.png",
+      "start_still_sha256": "d70d685c61b1810f5933349a464dbafc658c8eeec5fcc81c67dc30230a9c2051",
+      "suggested_filename": null,
+      "take": "t02",
+      "technical": null,
+      "ui": {
+        "account_sha256": "81a01c9d841483f444008cd69e98b26019e032ed75b5e33e17409a76c6525ce9",
+        "aspects": [
+          "16:9"
+        ],
+        "balances": [
+          9980
+        ],
+        "create_count": 1,
+        "durations": [
+          "8s"
+        ],
+        "entitlement_read_at": "2026-12-22T11:50:22+00:00",
+        "host": "flow.google.com",
+        "model_choices": [
+          "Omni 1.2 Flash",
+          "Veo 3.1 - Lite"
+        ],
+        "models": [
+          "Veo 3.1 - Lite"
+        ],
+        "outputs": [
+          "x1"
+        ],
+        "pill": "Veo 3.1 - Lite crop_16_9 8s x1",
+        "prices": [
+          "Generating will use 5 credits"
+        ],
+        "resolution_control": "native_lite_no_selector",
+        "ultra": true
+      }
+    },
+    {
+      "at_utc": "2026-12-22T11:58:19+00:00",
+      "attached_frame": {
+        "approved_sha256": "6b75e02ea2347fdbbe0c0c74b6707ee5b629978d5a87bec5406a050176acc0f4",
+        "attached_size": [
+          1376,
+          768
+        ],
+        "attached_src": "https://flow.google.com/asb/AEOJRHfYojtjYgwU_n6FyUpsIrFy4r_jy4x8YSquDpnLGnwIYuGrgOa1-H9o0jbH5ma1GcDwOOWst0c1itjYRAAW-SGurpHzJFELQ_rAZ6VGg7mfUycajImdunFCiN7kScrrjwA42uv7H_pnEdftQmQfLk8T5-7_t2pFbPthdTpX=s1600-rw",
+        "end_empty": true,
+        "pixel_distance": 0.3843
+      },
+      "attempt": 1,
+      "balance_after": 9975,
+      "balance_before": 9980,
+      "board": "07_Edit-Project/parts/part-02_plates_v04.json",
+      "board_sha256": "e3acddf25628e66dc3898595de11a2fb9d317309ad6827ac99bda742355a4d0f",
+      "charge_id": "HOS:137:J6619:P2:04.1:t01",
+      "chat_url": "https://flow.google.com/project/2632e682-3b98-428f-b65a-f1f3f681ab0b/chat/66af6473-fb27-4498-8031-b79a56b5c131",
+      "completed_at_utc": "2026-12-22T11:59:14+00:00",
+      "credits_debited": 5,
+      "dom_sha256": null,
+      "elapsed_s": 52.0,
+      "error_tile_message": null,
+      "harvest_method": "context_menu_720p_original",
+      "outcome": "HARVESTED_PENDING_QA",
+      "pending_continuity_references": [
+        {
+          "exists": false,
+          "path": "04_Generated-Clips/01_Raw/P2_03b.2_keep_frame.jpg (pending predecessor KEEP)",
+          "predecessor_row": "P2:03b.2",
+          "role": "continuity_set_reference"
+        }
+      ],
+      "production_keep": false,
+      "prompt_sha256": "10a8b682dcd13148636f36bddc185ac013d924e9938f125f3cd76ba8fb65972a",
+      "provider_video_src": "https://flow.google.com/asb/AEOJRHdH3WC6lj1SA0xNJ3kvbpYf1K9t18yi82W-hNVG6pkkJCmyvohYPpvsofQnZz2ieasTcde5uYWZSqLrPZfd3G5iIzPkeml7aAbS429Kb9XFzLleF3qdRLBH3Z9FJBHOAiZQ2vM4X_toiOzpMRzBfN3S84FH_r9bvg",
+      "raw_bytes": 2915532,
+      "raw_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/137_Accidental-Inventions-That-Changed-The-World/04_Generated-Clips/pilot_j6619_v01/clips/P2_04.1_lite8s_t01_raw.mp4",
+      "raw_sha256": "95b2c537b1e7864599c4f816a8109713a9d39d9addf75ff2248de0bdfa4432c4",
+      "references": [
+        {
+          "exists": true,
+          "path": "00_Brand/Channel-Setup/style/long/001_how_did_we_discover_germs.jpg",
+          "role": "house_style_reference_16x9",
+          "sha256": "4dab1c5420aea0b73db7b4c4c1ba4d363498ec0920b3182b02f6ea3db8734ddc"
+        },
+        {
+          "exists": true,
+          "path": "01_Character/05_Generation-References/hos-explorer-reference-v01.jpg",
+          "role": "explorer_character_lock",
+          "sha256": "24659dc1d761e9371de9411ca8b56cd5ad3e2587674a8cbdf66a3b84e451476d"
+        }
+      ],
+      "reservation_id": "HOS137_PILOT_J6619_R2",
+      "review_status": "PENDING_INDEPENDENT_QA_J6620",
+      "row_id": "P2:04.1",
+      "row_sha256": "d7c379523d4f75e0a8c283b5b23848a6261069e1e5123803b883a268299ecbcb",
+      "screenshot_sha256": null,
+      "start_still_id": "STILL_P2_04_1_16x9",
+      "start_still_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/137_Accidental-Inventions-That-Changed-The-World/04_Generated-Clips/pilot_j6619_v01/stills/STILL_P2_04_1_16x9_t01.png",
+      "start_still_sha256": "6b75e02ea2347fdbbe0c0c74b6707ee5b629978d5a87bec5406a050176acc0f4",
+      "suggested_filename": "Explorer_stretching_rubber_strip_85d58cd1.mp4",
+      "take": "t01",
+      "technical": {
+        "aspect_ratio": 1.7778,
+        "codec": "h264",
+        "decode_ok": true,
+        "duration_s": 8.0,
+        "height": 720,
+        "pix_fmt": "yuv420p",
+        "r_frame_rate": "24/1",
+        "raw_audio_streams": 1,
+        "silent_audio_streams": 0,
+        "silent_bytes": 2763208,
+        "silent_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/137_Accidental-Inventions-That-Changed-The-World/04_Generated-Clips/pilot_j6619_v01/clips/P2_04.1_lite8s_t01_silent.mp4",
+        "silent_sha256": "2f7b41cadc5166321c57aa20d3612993bc6138868a737de3d6543daf75f2fc97",
+        "width": 1280
+      },
+      "ui": {
+        "account_sha256": "81a01c9d841483f444008cd69e98b26019e032ed75b5e33e17409a76c6525ce9",
+        "aspects": [
+          "16:9"
+        ],
+        "balances": [
+          9980
+        ],
+        "create_count": 1,
+        "durations": [
+          "8s"
+        ],
+        "entitlement_read_at": "2026-12-22T11:58:18+00:00",
+        "host": "flow.google.com",
+        "model_choices": [
+          "Omni 1.2 Flash",
+          "Veo 3.1 - Lite"
+        ],
+        "models": [
+          "Veo 3.1 - Lite"
+        ],
+        "outputs": [
+          "x1"
+        ],
+        "pill": "Veo 3.1 - Lite crop_16_9 8s x1",
+        "prices": [
+          "Generating will use 5 credits"
+        ],
+        "resolution_control": "native_lite_no_selector",
+        "ultra": true
+      }
+    },
+    {
+      "at_utc": "2026-12-22T11:59:38+00:00",
+      "attached_frame": {
+        "approved_sha256": "69d2c651e86ede647f79451331df9ea36c27c9efcb58c17ddcf04a49b4782e88",
+        "attached_size": [
+          768,
+          1376
+        ],
+        "attached_src": "https://flow.google.com/asb/AEOJRHfNXcSUcUm11UUTOxWqjwduPgrgJUg8fEnNhLq9Igi18qwtd6wo_Kp8GdRlW9UGJN8AajcySYp_27A7BIlv8emF7NtHsb1B7AVnSV1eA-p4U536XDp13m2NYJNYPmn55bM3EykzvxcUT800K0s2tNUfzTaBy9Na3W89dNTj=s512-rw",
+        "end_empty": true,
+        "pixel_distance": 0.3483
+      },
+      "attempt": 1,
+      "balance_after": 9970,
+      "balance_before": 9975,
+      "board": "10_Shorts/S02_plates_v04.json",
+      "board_sha256": "92b00359a1b46c1a1c283b9d62cf5c94e584b4d549cb64cd2c66a0652ec37762",
+      "charge_id": "HOS:137:J6619:S02:R1:t01",
+      "chat_url": "https://flow.google.com/project/2632e682-3b98-428f-b65a-f1f3f681ab0b/chat/5196140d-202f-4fb9-8f60-63124ffb8b6e",
+      "completed_at_utc": "2026-12-22T12:00:36+00:00",
+      "credits_debited": 5,
+      "dom_sha256": null,
+      "elapsed_s": 56.1,
+      "error_tile_message": null,
+      "harvest_method": "context_menu_720p_original",
+      "outcome": "HARVESTED_PENDING_QA",
+      "pending_continuity_references": [],
+      "production_keep": false,
+      "prompt_sha256": "c3d2c1525fbbef332e2e0dc893ffce95a84696f920bc3956f732ca6481528280",
+      "provider_video_src": "https://flow.google.com/asb/AEOJRHdyTTR7R0UgSbH-vQVOueUsJvrFYsMZetCKxy1ma2IK_1LdUawEHs5IwN-3vgqQt5fLsLy6XQNYBDwkASTMxsvREGVWat4LCYGSaZm-mUs4-WxVFEJZyas-JF7OYxSgIV8BoeUF5pujFtyATepEEYKJRPOInqTI26iXtHhe-A",
+      "raw_bytes": 1611638,
+      "raw_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/137_Accidental-Inventions-That-Changed-The-World/04_Generated-Clips/pilot_j6619_v01/clips/S02_R1_lite8s_t01_raw.mp4",
+      "raw_sha256": "5495e63b20e789a28c88e2f10691401311d46b1571bf1253fc5712d1f382659d",
+      "references": [
+        {
+          "exists": true,
+          "path": "00_Brand/Channel-Setup/style/shorts/hos_004_s01_how_small_cover_live_v06.jpg",
+          "role": "house_style_reference_9x16",
+          "sha256": "4073a3b3c00ce8fbc75a823ee6a0f10b379c370118f67533601dbc38d6868e26"
+        }
+      ],
+      "reservation_id": "HOS137_PILOT_J6619_R2",
+      "review_status": "PENDING_INDEPENDENT_QA_J6620",
+      "row_id": "S02:R1",
+      "row_sha256": "ad88813c33336079cf0faaae4746ce3c8cce90e813b222484bcfe4974fbf7c5a",
+      "screenshot_sha256": null,
+      "start_still_id": "STILL_S02_R1_9x16",
+      "start_still_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/137_Accidental-Inventions-That-Changed-The-World/04_Generated-Clips/pilot_j6619_v01/stills/STILL_S02_R1_9x16_t01.png",
+      "start_still_sha256": "69d2c651e86ede647f79451331df9ea36c27c9efcb58c17ddcf04a49b4782e88",
+      "suggested_filename": "Yellow_paper_peeling_from_book_e2a50b49.mp4",
+      "take": "t01",
+      "technical": {
+        "aspect_ratio": 0.5625,
+        "codec": "h264",
+        "decode_ok": true,
+        "duration_s": 8.0,
+        "height": 1280,
+        "pix_fmt": "yuv420p",
+        "r_frame_rate": "24/1",
+        "raw_audio_streams": 1,
+        "silent_audio_streams": 0,
+        "silent_bytes": 1458943,
+        "silent_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/137_Accidental-Inventions-That-Changed-The-World/04_Generated-Clips/pilot_j6619_v01/clips/S02_R1_lite8s_t01_silent.mp4",
+        "silent_sha256": "86b0667f5a8d99a0ffd6fc67beb78701864806b891c6b6d189e255a4b22e75ca",
+        "width": 720
+      },
+      "ui": {
+        "account_sha256": "81a01c9d841483f444008cd69e98b26019e032ed75b5e33e17409a76c6525ce9",
+        "aspects": [
+          "9:16"
+        ],
+        "balances": [
+          9975
+        ],
+        "create_count": 1,
+        "durations": [
+          "8s"
+        ],
+        "entitlement_read_at": "2026-12-22T11:59:36+00:00",
+        "host": "flow.google.com",
+        "model_choices": [
+          "Omni 1.2 Flash",
+          "Veo 3.1 - Lite"
+        ],
+        "models": [
+          "Veo 3.1 - Lite"
+        ],
+        "outputs": [
+          "x1"
+        ],
+        "pill": "Veo 3.1 - Lite crop_9_16 8s x1",
+        "prices": [
+          "Generating will use 5 credits"
+        ],
+        "resolution_control": "native_lite_no_selector",
+        "ultra": true
+      }
+    }
+  ],
+  "worker": "gemini"
+}
