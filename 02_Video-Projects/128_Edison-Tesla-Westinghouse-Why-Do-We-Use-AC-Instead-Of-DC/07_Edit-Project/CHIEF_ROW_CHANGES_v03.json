@@ -1,0 +1,118 @@
+{
+ "film": "128",
+ "for": "PICTURE_PLAN_v03.json and parts/part-01..06_plates_v03.json",
+ "rule": "Where a row is listed here, this wins over the plates.",
+ "at": "2026-12-23",
+ "by": "claude (Chief)",
+ "rows": {
+  "P1:04b": {
+   "prompt": "Premium 3D cartoon in the HOS warm period palette. A Wall Street banking office in 1882: a stout clean-shaven American inventor in his mid-thirties with short dark side-parted hair, dark waistcoat and a loosened bow tie turns a small brass switch, and electric lamps on the wall and desk glow on as two bankers in frock coats look up; the camera eases in. One continuous shot. Stable warm light, zero flicker, zero lava drip or molten bead. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Explorer. No Orbit.",
+   "why": "He was in a Wall Street office, not at the power station, when the current went on."
+  },
+  "N1:LAMPa": {
+   "prompt": "Premium 3D cartoon in the HOS warm period palette. A thick, heavy copper cable with only faint heat shimmer rising off it lies beside a slim, cool wire feeding the same soft lamp; the camera tracks from the thick cable to the thin wire. One continuous shot. Stable warm light, zero flicker, zero lava drip or molten bead. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Explorer. No Orbit.",
+   "why": "The fact check removed the red-hot cable from the film."
+  },
+  "P4:04a": {
+   "source_kind": "archive_parallax",
+   "archive_ref": "BLIZZARD_1888 (the photograph planned for P4:04c)",
+   "why": "The Rose and Duane Street photograph shows adverts and almost no wires. The blizzard photograph shows a street packed with overhead wires.",
+   "note": "Credit it as New York, March 1888. Crop inside the scan border."
+  },
+  "P4:04b": {
+   "prompt": "Premium 3D cartoon in the HOS warm period palette. An 1888 New York street of brick buildings and tall wooden poles carrying dense overhead wires in a howling blizzard: snow lashes sideways, and the overloaded wires sag, snap and fall; static camera. One continuous shot. Stable warm light, zero flicker, zero lava drip or molten bead. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Explorer. No Orbit.",
+   "why": "It named no city or year. The same clip now also covers P4:04c.",
+   "covers": [
+    "P4:04b",
+    "P4:04c"
+   ],
+   "use_s": 6.58
+  },
+  "P4:04c": {
+   "source_kind": "covered by the P4:04b clip",
+   "why": "The photograph shows the wires still up, while the words say they were torn down."
+  },
+  "P5:02d": {
+   "source_kind": "covered by the P5:02c clip",
+   "why": "The prompt said only \"the industrialist\", so Flow would have drawn a different man."
+  },
+  "P5:02c": {
+   "prompt": "Premium 3D cartoon in the HOS warm period palette. An 1892 drafting room: a broad-shouldered American industrialist with a full walrus moustache and side whiskers, in a dark frock coat slides one sealed envelope forward across the table; fair officials in frock coats lean in, and one shakes his hand over unrolled plans of white halls; medium shot, slow push. One continuous shot. Stable warm light, zero flicker, zero lava drip or molten bead. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Explorer. No Orbit.",
+   "why": "One clip covers the bid and the win.",
+   "covers": [
+    "P5:02c",
+    "P5:02d"
+   ],
+   "use_s": 7.54
+  },
+  "P3:05b": {
+   "label": "TWO STAGGERED WAVES",
+   "why": "Four words at most."
+  },
+  "P5:08a": {
+   "draw": "Only the distance bar: Pearl Street under 1 mile, Niagara to Buffalo 22 miles. Labels: UNDER 1 MILE and 22 MILES.",
+   "why": "Seven dates, a bar and a sentence cannot be read in 3.45 seconds.",
+   "timeline": "Drop each date marker where it is spoken instead: P1:04a, P2:03a, P2:07a, P3:09a, P5:04a, P5:06e, P5:07a. It replaces the date stamp there."
+  },
+  "P5:07b": {
+   "prompt": "Premium 3D cartoon in the HOS warm period palette. Buffalo, New York, in 1896, low brick buildings and no modern towers: a glowing line reaches the city and the evening streets light up block by block; slow aerial push toward the city. One continuous shot. Stable warm light, zero flicker, zero lava drip or molten bead. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Explorer. No Orbit.",
+   "why": "No year, so it could come back as a modern skyline."
+  },
+  "P5:08b": {
+   "prompt": "Premium 3D cartoon in the HOS warm period palette. A night aerial over the misty Niagara gorge in 1896 as a glowing line runs from the falls to a small lit city of low brick buildings on the horizon, no modern towers; slow drift along the line. One continuous shot. Stable warm light, zero flicker, zero lava drip or molten bead. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Explorer. No Orbit.",
+   "why": "Same reason."
+  },
+  "P2:08d": {
+   "prompt": "Premium 3D cartoon in the HOS warm period palette. The snowy main street of a small Massachusetts town at dusk in 1886: wires fastened to bare elm trees run past wooden shopfronts toward the town; slow dolly along the trees. One continuous shot. Stable warm light, zero flicker, zero lava drip or molten bead. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Explorer. No Orbit.",
+   "why": "Adds the place and year."
+  },
+  "P2:09a": {
+   "prompt": "Premium 3D cartoon in the HOS warm period palette. Shop windows along the snowy main street of a small Massachusetts town in 1886 glow steadily with lamplight as townsfolk in period coats pause to look in; slow push. One continuous shot. Stable warm light, zero flicker, zero lava drip or molten bead. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Explorer. No Orbit.",
+   "why": "Adds the place and year."
+  },
+  "N6:AC_WAVEd": {
+   "prompt": "Premium 3D cartoon in the HOS warm period palette. A modern kitchen lamp glows steady and calm, with distant power pylons outside the window at dusk; slow push. One continuous shot. Stable warm light, zero flicker, zero lava drip or molten bead. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Explorer. No Orbit.",
+   "why": "A turbine hall seen through a kitchen window does not read."
+  },
+  "P6:04c": {
+   "prompt": "Premium 3D cartoon in the HOS warm period palette. Engineers in hard hats watch tall converter stacks through a control-room window as the modules brighten; wide shot. One continuous shot. Stable warm light, zero flicker, zero lava drip or molten bead. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Explorer. No Orbit.",
+   "why": "Nobody walks in those halls while they run."
+  },
+  "P2:09b": {
+   "prompt": "Premium 3D cartoon in the HOS warm period palette. Beside a brick basement wall off a small-town main street, the Explorer holds his brass compass near the insulated wire of a humming wooden transformer box; the needle trembles, and his eyes widen behind his round gold glasses. One continuous shot. Stable warm light, zero flicker, zero lava drip or molten bead. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. The Explorer exactly as the attached character sheet. No Orbit.",
+   "why": "Two actions fit the time; four do not."
+  },
+  "P1:02a": {
+   "label": "TRANSFORMERS LIFT AC",
+   "why": "The label talked about heat over a line about transformers."
+  }
+ },
+ "make_first": [
+  "P1:03b",
+  "P1:04b",
+  "P2:07b",
+  "P3:03b",
+  "P3:04a",
+  "P3:04b",
+  "P3:09d",
+  "N3:BOTHb",
+  "P4:05b",
+  "P4:07b",
+  "P5:02c",
+  "P5:05"
+ ],
+ "test_clips": [
+  "P1:01a",
+  "P1:03a",
+  "P2:09b",
+  "P1:03b"
+ ],
+ "paper_texture_backdrop_for_diagrams_that_used": [
+  "P1:06",
+  "P2:02b",
+  "P2:07b",
+  "P2:08d",
+  "P3:05a",
+  "N6:AC_WAVEa"
+ ]
+}
