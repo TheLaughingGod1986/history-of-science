@@ -1,0 +1,49 @@
+{
+ "job": "J6922",
+ "by": "claudecode",
+ "film": "HOS:128",
+ "row": "P4:04b",
+ "covers": [
+  "P4:04b",
+  "P4:04c"
+ ],
+ "basis": "CLIP_DECISIONS_v01.json fix_list P4:04b (J6860, PR #1280 e9cf1bdd)",
+ "prompt_change": "CHIEF_ROW_CHANGES_v03.json P4:04b prompt; the v03 prompt named no vehicles, so the phrase 'with horse-drawn carriages and sleighs half-buried in snow; no motor cars or any motor vehicle' was added after the blizzard clause; the rest of the core is verbatim.",
+ "file": "studio-live/History Of Science/02_Video-Projects/128_Edison-Tesla-Westinghouse-Why-Do-We-Use-AC-Instead-Of-DC/04_Generated-Clips/stills_v03/P4_04b_t2.png",
+ "file_name_note": "Brief asked for P4_04b_t02.png; the folder's convention (and the J6793 runner) is _t1/_t2, so the take is P4_04b_t2.png. t1 untouched.",
+ "sha256": "c47cf4a7721e75e84b534d88843f73c3b64127ce84efc2b47f8d1bcf2ea7220d",
+ "bytes": 1346696,
+ "dimensions": [
+  1376,
+  768
+ ],
+ "t1_untouched": {
+  "file": "studio-live/History Of Science/02_Video-Projects/128_Edison-Tesla-Westinghouse-Why-Do-We-Use-AC-Instead-Of-DC/04_Generated-Clips/stills_v03/P4_04b_t1.png",
+  "sha256": "441704831df426b4aa3d0ddd6c43072f34798ee13b4a36503734a0f89a2b1ae1"
+ },
+ "tool": "Flow Nano Banana 2.1, 16:9, x1, 0 credits (J6793 guarded runner run_stills_v03.py retry)",
+ "model_pill": "🍌 Nano Banana 2.1 crop_16_9 x1",
+ "balance_before": 9460,
+ "balance_after": 9460,
+ "credits_debited": 0,
+ "gbp": 0,
+ "created_utc": "2026-12-23T21:23:52Z",
+ "completed_utc": "2026-12-23T21:24:31Z",
+ "prompt_sha256": "b095334fa737a55fc24c3c62226e102f4621e0eaa6c1a5e274a492e82c2a60b1",
+ "prompt": "TWO ATTACHED IMAGES. Images 1 and 2 establish the premium History of Science 3D cartoon house look only: rounded stylised forms, finished tactile materials and warm cinematic period light. Do not copy their plants, jars, objects or layouts.\nLANDSCAPE 16:9 single opening still frame.\nPremium 3D cartoon in the HOS warm period palette. An 1888 New York street of brick buildings and tall wooden poles carrying dense overhead wires in a howling blizzard, with horse-drawn carriages and sleighs half-buried in snow; no motor cars or any motor vehicle; snow lashes sideways, and the overloaded wires sag, snap and fall; static camera. One continuous shot. Stable warm light, zero flicker, zero lava drip or molten bead. No readable words or numbers anywhere. Silent. Continuous motion through the final frame. No Explorer. No Orbit.\nHARD REJECT: photoreal photo, live-action, flat 2D, letterbox bars, watermark, text, readable letters, numbers, captions, signs, UI, logos, Explorer boy, Orbit orange robot, DNA helix, plants or jars from the style refs.",
+ "attachments": [
+  {
+   "slot": 1,
+   "upload_name": "hos128_style1_cdb8b421.jpg",
+   "sha256": "cdb8b421fa121454bb62d9b6dfc1c782c7c95b1634d80c856bb95555cfdc4b45"
+  },
+  {
+   "slot": 2,
+   "upload_name": "hos128_style2_311fe7b8.jpg",
+   "sha256": "311fe7b886f391eaabe32aabc0be1b1989e483dd814237c7095e3a118d423720"
+  }
+ ],
+ "receipt": "~/_desk/state/flow/hos128-j6793-stills/P4_04b_t2.receipt.json (Mini); NAS stills_v03/STILLS_MANIFEST_v03.json",
+ "status": "PENDING_INDEPENDENT_REVIEW",
+ "maker_note": "Maker look only (not a decision): horse-drawn carriages, sleighs and a horse are visible, no motor car shapes; the closed coach front right shows no horse in frame, and shopfront signboards carry garbled non-readable lettering. A non-maker decides KEEP, then the one 5-credit clip follows."
+}
