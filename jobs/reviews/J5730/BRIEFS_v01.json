@@ -1,0 +1,66 @@
+{
+ "job": "J5730",
+ "author": "claudecode (producer)",
+ "ruling": "OWB jobs/reviews/J5717 REVIEW.md + STILL_DECISIONS.json + SIBLINGS_BRIEF.md",
+ "bindings": "~/_desk/J5717/BINDINGS_v03_f6866ed.json",
+ "basis": "Full literal accepted v03 prompt per row, unchanged; one appended continuity clause naming the attached accepted anchor. Image inputs: two house style refs + the accepted anchor (exact hash). No archive pixels attached; v02 windows unchanged.",
+ "rows": [
+  {
+   "row_id": "P3:03b",
+   "anchor_row": "P3:03a",
+   "anchor_file": "/Users/benjaminoats/_desk/J5730/anchors/J5730_anchor_P3_03a_d01e0d65.png",
+   "anchor_sha256": "d01e0d657d2b9deffab851295d2feef4417a703a3affe6210e7b37036fe8d0b0",
+   "v02_source_sha256": "1fd0713c91efa5cf8a5fac0b8dbf02e82e935d7bfdfb47588b4034781768a321",
+   "v02_used_window_s": [
+    0.0,
+    4.58
+   ],
+   "v02_timeline_s": [
+    190.5,
+    195.08
+   ],
+   "prompt_v03_sha256": "495212f18659b9d91cedb516b6c8dd72b68bf955262c6b411ed324ffa08454d3",
+   "continuity_clause": "Continuity image input: the third attached image is the accepted P3:03a start frame; keep the same Hartford office, red plush chair, Wells's exact face, hair, side-whiskers and costume, and Riggs's exact face and costume as in that image. The two attached house-style images set look only.",
+   "brief": "Stylised 3D animated historical scene, Pixar-meets-Arcane painterly lighting, rich period wood, brass and glass textures, no text, no letters, no numbers, no watermark, 16:9. Same Hartford office and red plush chair as P3:03a, Wells opens his eyes and touches his jaw in amazement, smiling at Riggs. Horace Wells reconstruction (J5684 ruling 1; J5667 v02 \u00a71): age 29-30, medium build, medium-length wavy dark-brown hair fuller over the ears, naturally high forehead, trim dark side-whiskers along the upper and mid cheeks, bare clean-shaven upper lip and chin (no moustache, no chin beard), narrow dark-set eyes, straight medium nose; formal 1840s dark frock coat kept ON (never shirtsleeves), dark waistcoat, high white shirt collar, dark cravat. Identical face, hair and costume in P3:03a, P3:03b and P3:04b. Posthumous-portrait basis: reconstruction, not verified likeness. Dr John M. Riggs, consistent fictional period reconstruction (no portrait in the accepted cache; not a claimed likeness): Hartford dentist in his early thirties, visibly distinct from Wells - darker short straight hair combed flat, clean-shaven, slightly heavier build, plain grey-brown frock coat, buff waistcoat, white collar, black stock; holds period dental forceps. Identical in P3:03a and P3:03b; never morphs into Wells. All paper, labels, books, bottles and documents blank and unlettered; any sourced wording is added in edit by J5662. Continuity image input: the third attached image is the accepted P3:03a start frame; keep the same Hartford office, red plush chair, Wells's exact face, hair, side-whiskers and costume, and Riggs's exact face and costume as in that image. The two attached house-style images set look only.",
+   "brief_sha256": "d7568fa4a7831031290b8af6c4df95766feff81d1f8be403f8331142b2f4f85d"
+  },
+  {
+   "row_id": "P3:04b",
+   "anchor_row": "P3:03a",
+   "anchor_file": "/Users/benjaminoats/_desk/J5730/anchors/J5730_anchor_P3_03a_d01e0d65.png",
+   "anchor_sha256": "d01e0d657d2b9deffab851295d2feef4417a703a3affe6210e7b37036fe8d0b0",
+   "v02_source_sha256": "65d624096819c5bdd5420d501bf5489439682b6fc5a52a7161579209691820e2",
+   "v02_used_window_s": [
+    0.0,
+    7.96
+   ],
+   "v02_timeline_s": [
+    202.74,
+    210.7
+   ],
+   "prompt_v03_sha256": "e8bbf3f2078ec0cd752d8c39ff335073f9ab296c8a071ac01707f2de0c539ad0",
+   "continuity_clause": "Continuity image input: the third attached image is the accepted P3:03a start frame; keep Wells's exact face, hair, side-whiskers and costume as in that image. The Boston gallery setting is new; do not copy the Hartford office or Riggs. The two attached house-style images set look only.",
+   "brief": "Stylised 3D animated historical scene, Pixar-meets-Arcane painterly lighting, rich period wood, brass and glass textures, no text, no letters, no numbers, no watermark, 16:9. Steep wooden Boston gallery tiers, students lean over the brass rail jeering and waving blank notebooks; below, Wells lowers his head over his gas bag. Horace Wells reconstruction (J5684 ruling 1; J5667 v02 \u00a71): age 29-30, medium build, medium-length wavy dark-brown hair fuller over the ears, naturally high forehead, trim dark side-whiskers along the upper and mid cheeks, bare clean-shaven upper lip and chin (no moustache, no chin beard), narrow dark-set eyes, straight medium nose; formal 1840s dark frock coat kept ON (never shirtsleeves), dark waistcoat, high white shirt collar, dark cravat. Identical face, hair and costume in P3:03a, P3:03b and P3:04b. Posthumous-portrait basis: reconstruction, not verified likeness. All paper, labels, books, bottles and documents blank and unlettered; any sourced wording is added in edit by J5662. Clear air: no smoke, steam, mist, vapour curls or visible gas anywhere (ether/chloroform depiction rule, J5684). Continuity image input: the third attached image is the accepted P3:03a start frame; keep Wells's exact face, hair, side-whiskers and costume as in that image. The Boston gallery setting is new; do not copy the Hartford office or Riggs. The two attached house-style images set look only.",
+   "brief_sha256": "1a7f5a56189c849d79cd751e91f7ea39e73adfbde3de626355534f29a669c5f1"
+  },
+  {
+   "row_id": "P3:06a",
+   "anchor_row": "P3:05a",
+   "anchor_file": "/Users/benjaminoats/_desk/J5730/anchors/J5730_anchor_P3_05a_2e79dd51.png",
+   "anchor_sha256": "2e79dd519747e9f6679d82b2648226a455a66b3bc68c9af03d481b827670946f",
+   "v02_source_sha256": "69786215cc7f18ad4af4f5387584711c13fbbbace769098e7e20b0c0797fa47d",
+   "v02_used_window_s": [
+    0.0,
+    5.21
+   ],
+   "v02_timeline_s": [
+    226.68,
+    231.89
+   ],
+   "prompt_v03_sha256": "dbcfa72d9afdf7b1d22b76d4703e9802c0162d4e213059555c28e0c997e65a94",
+   "continuity_clause": "Continuity image input: the third attached image is the accepted P3:05a start frame; keep Morton's exact face, hair, chin-strap beard and costume as in that image, two years older. The operating dome setting is new; do not copy the gallery. The two attached house-style images set look only.",
+   "brief": "Stylised 3D animated historical scene, Pixar-meets-Arcane painterly lighting, rich period wood, brass and glass textures, no text, no letters, no numbers, no watermark, 16:9. 16 Oct 1846 morning, Morton (27) hurries through double doors into the hospital operating dome cradling the two-necked glass ether globe in both hands; one continuous room, no table or stand overlapping his body. W.T.G. Morton reconstruction anchored on Wellcome M0010199 (J5684 ruling 2; J5667 v02 \u00a72): age 27 on 16 Oct 1846, same face as the age-25 anchor two years older, full dark wavy hair parted cleanly on his left and curling near the ears, BARE upper lip (no moustache), trim jawline/chin-strap beard framing lower cheeks and chin; formal 1840s dark frock coat, dark waistcoat, high white shirt collar, broad dark cravat/stock tied in a full bow. Costume 100% identical across P3:06a and P3:06b (same day). Exact 1846 facial hair remains FLAG: reconstruction, not verified likeness. Morton's ether inhaler per Wellcome L0018234 geometry (c.1945 replica of the 1846 device; J5667 v02 SRC-26): a small hand-held clear glass globe with exactly TWO necks - an open/stoppered top air-inlet neck and a lateral neck with a dark valve collar and flanged glass mouthpiece - holding natural sea sponges damp with clear colourless liquid; no third neck, no long hose, no ring stand, nothing white or cloudy inside. All paper, labels, books, bottles and documents blank and unlettered; any sourced wording is added in edit by J5662. Clear air: no smoke, steam, mist, vapour curls or visible gas anywhere (ether/chloroform depiction rule, J5684). Continuity image input: the third attached image is the accepted P3:05a start frame; keep Morton's exact face, hair, chin-strap beard and costume as in that image, two years older. The operating dome setting is new; do not copy the gallery. The two attached house-style images set look only.",
+   "brief_sha256": "f0bad60107854b44baac1a12a5bc1ca6652f26eb029c26e8979c0f2dc064729a"
+  }
+ ]
+}
