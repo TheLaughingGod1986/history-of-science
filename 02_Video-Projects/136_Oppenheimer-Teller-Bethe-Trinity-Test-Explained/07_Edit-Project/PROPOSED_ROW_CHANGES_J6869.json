@@ -1,0 +1,447 @@
+{
+  "film": "136",
+  "slug": "136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained",
+  "for": "PICTURE_PLAN_v02.json and parts/part-01..05_plates_v02.json (HOS PR #1264 head 3858b9d5cf66e3d8d5719595afd2c7f06021b52e)",
+  "status": "PROPOSED_BY_GEMINI_J6869_AWAITS_CHIEF_RULING",
+  "generation_authorized": false,
+  "rule": "Advisory List A row changes from independent non-maker review J6869. Chief applies these rows to adopt in one round with no second pass.",
+  "at": "2026-12-23",
+  "by": "gemini (J6869 independent worker review; Chief owns final ruling and spend)",
+  "summary": {
+    "total_plan_rows": 159,
+    "untouched_rows_ready_now": 105,
+    "list_a_rows": 54,
+    "post_list_a_flow_stills_0cr": 97,
+    "post_list_a_lite_clips": 96,
+    "post_list_a_held_stills": 1,
+    "post_list_a_covered_by_adjacent_clip": 4,
+    "post_list_a_code_graphics": 45,
+    "post_list_a_archive_parallax": 8,
+    "post_list_a_cards": 5,
+    "post_list_a_credits_try1": 480,
+    "post_list_a_retries_1_in_4": 24,
+    "post_list_a_retry_credits": 120,
+    "post_list_a_credits_total": 600,
+    "gbp": 0,
+    "omni": "none planned"
+  },
+  "rows": {
+    "P1:04a": {
+      "group": "A1",
+      "prompt": "Premium 3D cartoon in the HOS warm period palette. A 1944 Los Alamos, New Mexico timber laboratory at night: a small dull metal sample sits under a clear glass dome on a wooden bench beside a period brass counter box with an unmarked smooth ivory gauge window, no numbers or tick marks, its single dark needle trembling slightly; slow push in. One continuous shot, one slow camera move, at most one small motion; hands stay still and nothing is handled. Stable warm light. No readable words or numbers anywhere. Silent. No Explorer. No Orbit.",
+      "why": "Suppresses dial markings/numerals on the counter box per the J6620 dial-face rule."
+    },
+    "P1:04b": {
+      "group": "A3",
+      "hold_still": false,
+      "clip_model": "Veo 3.1 - Lite 8 s (5 cr)",
+      "credits_try1": 5,
+      "prompt": "Premium 3D cartoon in the HOS warm period palette. Base Camp in the New Mexico desert at dawn, July 1945: small white paper scraps rest already settled on packed sand beside a low wooden bench as warm sunrise light glows across desert scrub swaying softly in a morning breeze; slow push in. One continuous shot, one slow camera move, at most one small motion; hands stay still and nothing is handled. Stable warm light. No readable words or numbers anywhere. Silent. No Explorer. No Orbit.",
+      "why": "Removes a 4.42 s frozen mid-air paper-scrap still inside the opening 25-second hook; converts to a moving Lite clip with scraps settled on sand."
+    },
+    "P1:05a": {
+      "group": "A1",
+      "prompt": "Premium 3D cartoon in the HOS warm period palette. A sunlit park in New Mexico today: a person in a light jacket stands peacefully beneath tall green trees as clear morning sunlight filters through swaying leaves and a gentle breeze moves their coat collar; slow push in. One continuous shot, one slow camera move, at most one small motion; hands stay still and nothing is handled. Stable warm light. No readable words or numbers anywhere. Silent. No Explorer. No Orbit.",
+      "why": "Replaces 'soft visible air swirling gently around their face' so Flow does not generate smoke-like vapour around a face in a sunny park."
+    },
+    "P1:07a": {
+      "group": "A1",
+      "prompt": "Premium 3D cartoon in the HOS warm period palette. Berkeley, California, July 1942: a heavy-browed Hungarian-born physicist in his mid-thirties with thick dark eyebrows and wavy dark hair, in a tweed jacket stands still beside a green chalkboard showing two faint chalk circles drawn close together, his hands resting calmly at his sides as seated colleagues watch in silence; slow push in. One continuous shot, one slow camera move, at most one small motion; hands stay still and nothing is handled. Stable warm light. No readable words or numbers anywhere. Silent. No Explorer. No Orbit.",
+      "why": "Removes 'chalk hand resting against the slate' to avoid Lite morphing a chalk stick in hand or inventing garbled chalkboard text."
+    },
+    "P1:10a": {
+      "group": "A4",
+      "source_kind": "flow_still_then_veo_3_1_lite",
+      "still_model": "Nano Banana 2.1 (0 cr)",
+      "hold_still": false,
+      "clip_model": "Veo 3.1 - Lite 8 s (5 cr)",
+      "credits_try1": 5,
+      "prompt": "Premium 3D cartoon in the HOS warm period palette. A 1942 physics seminar room in Berkeley, California at dusk: a warm glowing tungsten desk lamp illuminates swirling chalk dust above a green slate covered in faint geometric arcs; slow push in. One continuous shot, one slow camera move, at most one small motion; hands stay still and nothing is handled. Stable warm light. No readable words or numbers anywhere. Silent. No Explorer. No Orbit.",
+      "why": "Breaks the 5-cut / 20.09 s full-frame diagram wall (P1:09a..P1:11b2); keeps the 'tens of millions °C' DATA overlay animating cleanly over this moving plate."
+    },
+    "P1:11b2": {
+      "group": "A4",
+      "source_kind": "flow_still_then_veo_3_1_lite",
+      "still_model": "Nano Banana 2.1 (0 cr)",
+      "hold_still": false,
+      "clip_model": "Veo 3.1 - Lite 8 s (5 cr)",
+      "credits_try1": 5,
+      "prompt": "Premium 3D cartoon in the HOS warm period palette. Dusk over the quiet hills of Berkeley, California in July 1942: deep indigo twilight sky fading to a thin warm amber band along the distant horizon as quiet evening stars appear; slow tilt up. One continuous shot, one slow camera move, at most one small motion; hands stay still and nothing is handled. Stable warm light. No readable words or numbers anywhere. Silent. No Explorer. No Orbit.",
+      "why": "Breaks the tail of P1:09a..P1:11b2 so P1:11a..P1:11b remain a clean 2-cut evolving diagram between moving plates."
+    },
+    "P1:13a": {
+      "group": "A1",
+      "prompt": "Premium 3D cartoon in the HOS warm period palette. A 1942 university office in Chicago, Illinois, at dusk: a tall American physicist in his fifties with a neat grey moustache, in a dark three-piece suit sits calmly at a wooden desk under a green study lamp beside a closed manila folder and a black rotary telephone, his hands resting still on the desk; slow push in. One continuous shot, one slow camera move, at most one small motion; hands stay still and nothing is handled. Stable warm light. No readable words or numbers anywhere. Silent. No Explorer. No Orbit.",
+      "why": "Adds missing city/place (Chicago, Illinois — Metallurgical Lab) and removes 'reading a typed page' to prevent garbled close-up text."
+    },
+    "P2:15a": {
+      "group": "A1",
+      "prompt": "Premium 3D cartoon in the HOS warm period palette. A sunlit 1942 university physics room in Berkeley, California: a broad-faced German-born physicist in his late thirties with a high forehead and swept-back dark hair, in a rumpled cardigan stands still beside a green slate filled with faint curved chalk arcs, his hands resting at his sides, while a young bespectacled American theorist in his early thirties with neat dark hair, in shirtsleeves and a narrow tie sits calmly at a wooden desk beside a closed brass mechanical calculator; slow push in. One continuous shot, one slow camera move, at most one small motion; hands stay still and nothing is handled. Stable warm light. No readable words or numbers anywhere. Silent. No Explorer. No Orbit.",
+      "why": "Fixes missing city/place (Berkeley, California) and removes 'writes slowly with chalk' which directly contradicted 'hands stay still and nothing is handled' (J6620)."
+    },
+    "P2:17a": {
+      "group": "A1",
+      "prompt": "Premium 3D cartoon in the HOS warm period palette. A 1942 university physics room in Berkeley, California: a young bespectacled American theorist in his early thirties with neat dark hair, in shirtsleeves and a narrow tie sits calmly at a wooden desk beside a brass slide rule and a neat stack of blank cream scratch pads under a warm lamp, his hands resting still on the desk; slow push in. One continuous shot, one slow camera move, at most one small motion; hands stay still and nothing is handled. Stable warm light. No readable words or numbers anywhere. Silent. No Explorer. No Orbit.",
+      "why": "Fixes missing city/place (Berkeley, California) and removes 'reads a printed table of numbers' which invited garbled numerals."
+    },
+    "P2:19a": {
+      "group": "A4",
+      "source_kind": "flow_still_then_veo_3_1_lite",
+      "still_model": "Nano Banana 2.1 (0 cr)",
+      "hold_still": false,
+      "clip_model": "Veo 3.1 - Lite 8 s (5 cr)",
+      "credits_try1": 5,
+      "prompt": "Premium 3D cartoon in the HOS warm period palette. Berkeley, California, 1942: a wooden physics desk in warm lamplight with a brass slide rule resting beside a chalk-dusted green tabletop slate showing faint curved deflection arcs, chalk dust drifting softly in the lamp beam; slow push in. One continuous shot, one slow camera move, at most one small motion; hands stay still and nothing is handled. Stable warm light. No readable words or numbers anywhere. Silent. No Explorer. No Orbit.",
+      "why": "Breaks the 9-cut / 37.66 s full-frame diagram wall (P2:18a..P2:22b) between the nitrogen-repulsion diagram (P2:18a..18a2) and the plasma/Bremsstrahlung diagram (P2:20a..20b)."
+    },
+    "P2:20b2": {
+      "group": "A4",
+      "source_kind": "flow_still_then_veo_3_1_lite",
+      "still_model": "Nano Banana 2.1 (0 cr)",
+      "hold_still": false,
+      "clip_model": "Veo 3.1 - Lite 8 s (5 cr)",
+      "credits_try1": 5,
+      "prompt": "Premium 3D cartoon in the HOS warm period palette. Berkeley, California, 1942: high sunlit windows of a wooden physics seminar room casting bright crisp rays of golden daylight through drifting chalk dust across an empty oak bench; slow push in. One continuous shot, one slow camera move, at most one small motion; hands stay still and nothing is handled. Stable warm light. No readable words or numbers anywhere. Silent. No Explorer. No Orbit.",
+      "why": "Breaks the middle of the 9-cut / 37.66 s diagram wall (P2:18a..P2:22b) between plasma/electron braking (P2:20a..20b) and Bremsstrahlung/inverse Compton (P2:21a..22a)."
+    },
+    "P2:22b": {
+      "group": "A4",
+      "source_kind": "flow_still_then_veo_3_1_lite",
+      "still_model": "Nano Banana 2.1 (0 cr)",
+      "hold_still": false,
+      "clip_model": "Veo 3.1 - Lite 8 s (5 cr)",
+      "credits_try1": 5,
+      "prompt": "Premium 3D cartoon in the HOS warm period palette. High desert night sky over New Mexico in 1943: a vast cold star-filled deep indigo sky arching peacefully above dark silent mesa silhouettes; slow tilt up. One continuous shot, one slow camera move, at most one small motion; hands stay still and nothing is handled. Stable warm light. No readable words or numbers anywhere. Silent. No Explorer. No Orbit.",
+      "why": "Breaks the tail of P2:18a..P2:22b so every diagram block in Part 2 is at most 2 consecutive cuts of one evolving diagram."
+    },
+    "P2:24a2": {
+      "group": "A4",
+      "source_kind": "flow_still_then_veo_3_1_lite",
+      "still_model": "Nano Banana 2.1 (0 cr)",
+      "hold_still": false,
+      "clip_model": "Veo 3.1 - Lite 8 s (5 cr)",
+      "credits_try1": 5,
+      "prompt": "Premium 3D cartoon in the HOS warm period palette. Los Alamos, New Mexico, 1943: medium close-up of a green classroom chalkboard under a warm hanging lamp showing one steep rising golden chalk curve above a low flat chalk arc, fine dust motes drifting softly; slow push in. One continuous shot, one slow camera move, at most one small motion; hands stay still and nothing is handled. Stable warm light. No readable words or numbers anywhere. Silent. No Explorer. No Orbit.",
+      "why": "Breaks the 3-cut / 12.34 s full-frame diagram run (P2:24a..P2:24b) so no full-frame diagram run exceeds 2 cuts."
+    },
+    "P2:25b": {
+      "group": "A2",
+      "prompt": "Premium 3D cartoon in the HOS warm period palette. Close-up, New Mexico mountains, winter 1943: a single tiny amber spark drifts gently down onto thick blue lake ice and fades calmly out in soft dawn light; slow push in. One continuous shot, one slow camera move, at most one small motion; hands stay still and nothing is handled. Stable warm light. No readable words or numbers anywhere. Silent. No Explorer. No Orbit.",
+      "why": "Replaces 'winks out at once... the camera holds' on a 5.75 s clip so it does not become a 5-second dead freeze."
+    },
+    "P2:26a2": {
+      "group": "A1",
+      "prompt": "Premium 3D cartoon in the HOS warm period palette. A 1950s American kitchen table at evening: a folded Sunday newspaper magazine rests closed beside a warm ceramic coffee mug under a hanging lamp, soft-focus vintage cover artwork with zero readable letters or numbers; slow push in. One continuous shot, one slow camera move, at most one small motion; hands stay still and nothing is handled. Stable warm light. No readable words or numbers anywhere. Silent. No Explorer. No Orbit.",
+      "why": "Removes 'columns of unreadable print; slow drift across the page' which invites garbled close-up pseudo-text."
+    },
+    "P2:27b": {
+      "group": "A1",
+      "prompt": "Premium 3D cartoon in the HOS warm period palette. A 1959 American library reading table: medium shot of an open glossy magazine spread showing a vintage black-and-white desert photograph surrounded by softly blurred grey column blocks with zero readable letters or numbers, bathed in warm green-shaded lamplight; slow push in. One continuous shot, one slow camera move, at most one small motion; hands stay still and nothing is handled. Stable warm light. No readable words or numbers anywhere. Silent. No Explorer. No Orbit.",
+      "why": "Removes close-up drift across 'columns of unreadable print' to avoid garbled pseudo-text hard fails."
+    },
+    "P2:28a": {
+      "group": "A1",
+      "prompt": "Premium 3D cartoon in the HOS warm period palette. A 1976 university study in Ithaca, New York: a closed cream academic journal and a classic dark typewriter rest on a warm oak desk beside round eyeglasses under soft desk lamplight; slow push in. One continuous shot, one slow camera move, at most one small motion; hands stay still and nothing is handled. Stable warm light. No readable words or numbers anywhere. Silent. No Explorer. No Orbit.",
+      "why": "Fixes factual decade error: Bethe's Bulletin of the Atomic Scientists rebuttal was published in June 1976 (FACT_NOTES_v02 Row 9), not the 1960s; removes unsourced pipe."
+    },
+    "P2:28b2": {
+      "group": "A3",
+      "prompt": "Premium 3D cartoon in the HOS warm period palette. Los Alamos, New Mexico, 1943: inside a warm timber hallway doorway outside a physics chalkboard room, the Explorer looks calmly toward a steeply rising white chalk curve drawn on the green slate inside, his hands resting still at his sides as he gives one small relieved nod; slow push in. One continuous shot, one slow camera move, at most one small motion; hands stay still and nothing is handled. Stable warm light. No readable words or numbers anywhere. Silent. The Explorer exactly as the attached character sheet. No Orbit.",
+      "why": "Restores locked script v03 Explorer Beat 1 (0 Explorer rows in PR #1264 vs 1-3 beats rule; outside first minute at 196.28 s; adapted to J6620 with no notebook tapping or handling; removes near-duplicate of P2:23a)."
+    },
+    "P2:29b2": {
+      "group": "A2",
+      "prompt": "Premium 3D cartoon in the HOS warm period palette. Los Alamos, New Mexico, August 1946: close-up of the warm oak archive desk corner where a brass lamp lights a plain closed cream report folder tied with thin red twine; slow push in. One continuous shot, one slow camera move, at most one small motion; hands stay still and nothing is handled. Stable warm light. No readable words or numbers anywhere. Silent. No Explorer. No Orbit.",
+      "why": "Replaces static start ('the camera holds, then eases in') and differentiates framing from P2:29a (also serves as adjacent moving backdrop for P2:30a; combined 4.85 s <= 8 s)."
+    },
+    "P2:32a": {
+      "group": "A2",
+      "prompt": "Premium 3D cartoon in the HOS warm period palette. A 1944 Los Alamos, New Mexico timber office at night: a closed manila folder lies on a warm wooden desk under a green-shaded lamp with fine dust motes drifting gently in the light beam; slow push in. One continuous shot, one slow camera move, at most one small motion; hands stay still and nothing is handled. Stable warm light. No readable words or numbers anywhere. Silent. No Explorer. No Orbit.",
+      "why": "Fixes static-camera zero-motion clip ('the camera holds' on a closed folder)."
+    },
+    "P3:37a": {
+      "group": "A1",
+      "prompt": "Premium 3D cartoon in the HOS warm period palette. Los Alamos, New Mexico, April 1944: a quiet wooden laboratory shack nestled among tall pines on the sunlit mesa under crisp morning light, pine needles swaying softly; slow push in. One continuous shot, one slow camera move, at most one small motion; hands stay still and nothing is handled. Stable warm light. No readable words or numbers anywhere. Silent. No Explorer. No Orbit.",
+      "why": "Fixes viewer-misleading location mismatch: PR #1264 showed Oak Ridge, Tennessee under the 'Los Alamos, April 1944' overlay and before Oak Ridge is spoken (P3:37b2 already shows Oak Ridge)."
+    },
+    "P3:38a": {
+      "group": "A1",
+      "prompt": "Premium 3D cartoon in the HOS warm period palette. Los Alamos, New Mexico, April 1944: medium close-up of a period brass-and-glass radiation counter box on a wooden workbench with an unmarked smooth ivory gauge window, no numbers or tick marks, its single dark needle trembling slightly beside a glass-domed metal sample; slow push in. One continuous shot, one slow camera move, at most one small motion; hands stay still and nothing is handled. Stable warm light. No readable words or numbers anywhere. Silent. No Explorer. No Orbit.",
+      "why": "Fixes J6620 dial-face ban (unmarked smooth gauge, no numbers/ticks) and static camera ('the camera holds')."
+    },
+    "P3:40a": {
+      "group": "A4",
+      "source_kind": "flow_still_then_veo_3_1_lite",
+      "still_model": "Nano Banana 2.1 (0 cr)",
+      "hold_still": false,
+      "clip_model": "Veo 3.1 - Lite 8 s (5 cr)",
+      "credits_try1": 5,
+      "prompt": "Premium 3D cartoon in the HOS warm period palette. Los Alamos, New Mexico, April 1944: close-up of a tiny dull silver-grey metal pellet resting on dark velvet cloth beneath a clear glass dome on a wooden lab bench in warm tungsten light; slow push in. One continuous shot, one slow camera move, at most one small motion; hands stay still and nothing is handled. Stable warm light. No readable words or numbers anywhere. Silent. No Explorer. No Orbit.",
+      "why": "Breaks the 8-cut / 33.57 s full-frame diagram wall (P3:39a..P3:41c) after P3:39a..39b and restores the locked script's metallic sample visual."
+    },
+    "P3:41a": {
+      "group": "A4",
+      "source_kind": "flow_still_then_veo_3_1_lite",
+      "still_model": "Nano Banana 2.1 (0 cr)",
+      "hold_still": false,
+      "clip_model": "Veo 3.1 - Lite 8 s (5 cr)",
+      "credits_try1": 5,
+      "prompt": "Premium 3D cartoon in the HOS warm period palette. Los Alamos, New Mexico, 1944: a dim timber office chalkboard showing a faint simple chalk outline of a horizontal tube in warm tungsten light beside an unmarked wooden table lamp; slow push in. One continuous shot, one slow camera move, at most one small motion; hands stay still and nothing is handled. Stable warm light. No readable words or numbers anywhere. Silent. No Explorer. No Orbit.",
+      "why": "Breaks the 8-cut / 33.57 s diagram wall (P3:39a..P3:41c) between the Pu-240 diagram (P3:40b..40c) and the gun-fizzle diagram (P3:41b..41c); keeps 'milliseconds to close' DATA overlay over this moving plate."
+    },
+    "P3:42a": {
+      "group": "A2",
+      "covers": [
+        "P3:42a",
+        "P3:43a"
+      ],
+      "use_s": 4.33,
+      "prompt": "Premium 3D cartoon in the HOS warm period palette. Los Alamos, New Mexico, 1944: a quiet timber office at night lit by one warm desk lamp over a green chalkboard showing a simple chalk tube outline struck through with a single diagonal chalk line; slow push in. One continuous shot, one slow camera move, at most one small motion; hands stay still and nothing is handled. Stable warm light. No readable words or numbers anywhere. Silent. No Explorer. No Orbit.",
+      "why": "One 8 s clip cleanly covers adjacent P3:42a (3.07 s) + P3:43a (1.26 s) = 4.33 s in the exact same night office, eliminating a wasted static 1.26 s clip (-5 cr)."
+    },
+    "P3:43a": {
+      "group": "A2",
+      "source_kind": "covered by the P3:42a clip",
+      "credits_try1": 0,
+      "why": "Adjacent 1.26 s cut in the same 1944 Los Alamos night office had a static zero-motion prompt ('the camera holds' on empty desk); covered cleanly by P3:42a (4.33 s <= 8 s, saves 5 cr)."
+    },
+    "P3:44a": {
+      "group": "A4",
+      "source_kind": "flow_still_then_veo_3_1_lite",
+      "still_model": "Nano Banana 2.1 (0 cr)",
+      "hold_still": false,
+      "clip_model": "Veo 3.1 - Lite 8 s (5 cr)",
+      "credits_try1": 5,
+      "prompt": "Premium 3D cartoon in the HOS warm period palette. Los Alamos, New Mexico, 1944: a wooden drafting table under a warm green-shaded desk lamp with brass dividers and rolled blank cream parchment sheets resting neatly; slow push in. One continuous shot, one slow camera move, at most one small motion; hands stay still and nothing is handled. Stable warm light. No readable words or numbers anywhere. Silent. No Explorer. No Orbit.",
+      "why": "Breaks the 3-cut / 13.29 s full-frame diagram run (P3:44a..P3:44c) so P3:44b..44c sit as a 2-cut evolving diagram."
+    },
+    "P3:46a": {
+      "group": "A4",
+      "source_kind": "flow_still_then_veo_3_1_lite",
+      "still_model": "Nano Banana 2.1 (0 cr)",
+      "hold_still": false,
+      "clip_model": "Veo 3.1 - Lite 8 s (5 cr)",
+      "credits_try1": 5,
+      "prompt": "Premium 3D cartoon in the HOS warm period palette. Los Alamos, New Mexico, 1944: a quiet night seminar room chalkboard showing faint concentric chalk circles illuminated by a warm brass desk lamp, dust motes drifting gently; slow push in. One continuous shot, one slow camera move, at most one small motion; hands stay still and nothing is handled. Stable warm light. No readable words or numbers anywhere. Silent. No Explorer. No Orbit.",
+      "why": "Breaks the back-to-back distinct-diagram collision between the football-field speed-of-light graphic (P3:45b) and the outward-to-inward question (P3:46a)."
+    },
+    "P3:48a": {
+      "group": "A4",
+      "source_kind": "flow_still_then_veo_3_1_lite",
+      "still_model": "Nano Banana 2.1 (0 cr)",
+      "hold_still": false,
+      "clip_model": "Veo 3.1 - Lite 8 s (5 cr)",
+      "credits_try1": 5,
+      "prompt": "Premium 3D cartoon in the HOS warm period palette. Los Alamos, New Mexico, 1944: close-up on a wooden optics bench where a thick curved glass lens in dusty warm window light bends parallel golden sunbeams smoothly to a single bright focused spot; slow push in. One continuous shot, one slow camera move, at most one small motion; hands stay still and nothing is handled. Stable warm light. No readable words or numbers anywhere. Silent. No Explorer. No Orbit.",
+      "why": "Breaks the 4-cut / 15.78 s distinct-diagram wall (P3:48a..P3:48c2) between optical glass rays and explosive-lens shockwaves."
+    },
+    "P3:48c2": {
+      "group": "A4",
+      "source_kind": "flow_still_then_veo_3_1_lite",
+      "still_model": "Nano Banana 2.1 (0 cr)",
+      "hold_still": false,
+      "clip_model": "Veo 3.1 - Lite 8 s (5 cr)",
+      "credits_try1": 5,
+      "prompt": "Premium 3D cartoon in the HOS warm period palette. Los Alamos, New Mexico, 1944: a smooth polished bronze sphere resting calmly on dark velvet cloth on a wooden drafting table under warm tungsten light; slow push in. One continuous shot, one slow camera move, at most one small motion; hands stay still and nothing is handled. Stable warm light. No readable words or numbers anywhere. Silent. No Explorer. No Orbit.",
+      "why": "Breaks the tail of P3:48a..P3:48c2 so P3:48b..48c remain a clean 2-cut evolving explosive-lens diagram."
+    },
+    "P4:53a": {
+      "group": "A2",
+      "prompt": "Premium 3D cartoon in the HOS warm period palette. Jornada del Muerto desert, New Mexico, before dawn on 16 July 1945: steady rain streaks across the lone hundred-foot steel tower beneath dark storm clouds, a faint distant flicker of lightning far off on the horizon; slow wide push in. One continuous shot, one slow camera move, at most one small motion; hands stay still and nothing is handled. Stable warm light. No readable words or numbers anywhere. Silent. No Explorer. No Orbit.",
+      "why": "Replaces static 'the camera holds wide' with steady slow wide push in."
+    },
+    "P4:53b": {
+      "group": "A1",
+      "prompt": "Premium 3D cartoon in the HOS warm period palette. Inside the S-10000 timber-and-earth control bunker in the New Mexico desert at night, 16 July 1945: a lean American physicist in his early forties with short fair hair, in a khaki field shirt stands calmly beside a dark wooden console of unmarked brass toggle switches, rain streaking down the small reinforced window behind him, his hands resting at his sides; slow push in. One continuous shot, one slow camera move, at most one small motion; hands stay still and nothing is handled. Stable warm light. No readable words or numbers anywhere. Silent. No Explorer. No Orbit.",
+      "why": "Removes 'wall clock' behind Bainbridge to prevent garbled clock numerals or wrong displayed time (J6620 dial-face ban)."
+    },
+    "P4:53b2": {
+      "group": "A1",
+      "prompt": "Premium 3D cartoon in the HOS warm period palette. Inside the S-10000 timber-and-earth control bunker in the New Mexico desert at night, 16 July 1945: rain runs steadily down the small dark reinforced window beside a clean wooden control console of unmarked brass toggle switches lit by a dim warm bulb; slow push in. One continuous shot, one slow camera move, at most one small motion; hands stay still and nothing is handled. Stable warm light. No readable words or numbers anywhere. Silent. No Explorer. No Orbit.",
+      "why": "Removes hero wall clock (J6620 dial-face ban / wrong time risk) and fixes static 'the camera holds'; edit overlay '~90-MINUTE HOLD' carries the timing."
+    },
+    "P4:54c2": {
+      "group": "A1",
+      "prompt": "Premium 3D cartoon in the HOS warm period palette. Earth's curved horizon seen from high orbit at night in 1945: dark unlit continents beneath a thin calm blue atmospheric limb against quiet starlight, no whole floating globe; slow drift along the limb. One continuous shot, one slow camera move, at most one small motion; hands stay still and nothing is handled. Stable warm light. No readable words or numbers anywhere. Silent. No Explorer. No Orbit.",
+      "why": "Fixes anachronistic 'today' on a July 1945 line (avoids modern city-light grids/satellites) and frames a curved horizon limb."
+    },
+    "P4:55b": {
+      "group": "A2",
+      "prompt": "Premium 3D cartoon in the HOS warm period palette. Base Camp, New Mexico, night of 15 July 1945: two soldiers in 1940s army uniforms stand guard beside a parked jeep under a dark desert sky, exchanging one brief uneasy glance; slow wide push in. One continuous shot, one slow camera move, at most one small motion; hands stay still and nothing is handled. Stable warm light. No readable words or numbers anywhere. Silent. No Explorer. No Orbit.",
+      "why": "Replaces static 'the camera holds' on a 5.60 s clip with slow wide push in."
+    },
+    "P4:56a": {
+      "group": "A1",
+      "prompt": "Premium 3D cartoon in the HOS warm period palette. Inside the S-10000 timber-and-earth control bunker in the New Mexico desert before dawn, 16 July 1945: a warm amber indicator bulb glows steadily above a clean dark wooden console of unmarked brass toggle switches; slow push in. One continuous shot, one slow camera move, at most one small motion; hands stay still and nothing is handled. Stable warm light. No readable words or numbers anywhere. Silent. No Explorer. No Orbit.",
+      "why": "Fixes hard contradiction ('a round wall clock reads 5:29' vs 'No readable words or numbers anywhere' + J6620 dial-face ban) and static start; edit overlay '5:29 a.m.' carries the exact time."
+    },
+    "P4:57a": {
+      "group": "A1",
+      "prompt": "Premium 3D cartoon in the HOS warm period palette. Base Camp, New Mexico, before dawn on 16 July 1945: a row of observers seen from behind lying prone on packed desert sand facing away from the distant tower, flat dark welding-glass plates resting on the sand beside their elbows; slow wide push in. One continuous shot, one slow camera move, at most one small motion; hands stay still and nothing is handled. Stable warm light. No readable words or numbers anywhere. Silent. No Explorer. No Orbit.",
+      "why": "Removes 'dark glass in hand' (J6620 held-object morph risk) and replaces static 'the camera holds wide' with slow wide push in."
+    },
+    "P4:57b2": {
+      "group": "A2",
+      "covers": [
+        "P4:57b2",
+        "P4:58a"
+      ],
+      "use_s": 5.96,
+      "prompt": "Premium 3D cartoon in the HOS warm period palette. The New Mexico desert at dawn on 16 July 1945, seen from ten miles away: the entire empty scrub plain and distant mountain range bathed in bright golden noon-like light under a silent sky, no people; slow wide pan across the sunlit plain. One continuous shot, one slow camera move, at most one small motion; hands stay still and nothing is handled. Stable warm light. No readable words or numbers anywhere. Silent. No Explorer. No Orbit.",
+      "why": "Replaces two back-to-back static empty-desert clips ('the camera holds wide' + 'total stillness; the camera holds') with one smooth 8 s pan covering P4:57b2 (3.51 s) + P4:58a (2.45 s) = 5.96 s (-5 cr)."
+    },
+    "P4:58a": {
+      "group": "A2",
+      "source_kind": "covered by the P4:57b2 clip",
+      "credits_try1": 0,
+      "why": "Back-to-back duplicate empty gold-lit desert shot with 'total stillness; the camera holds'; covered cleanly by P4:57b2 (5.96 s <= 8 s, saves 5 cr)."
+    },
+    "P4:61a": {
+      "group": "A1",
+      "prompt": "Premium 3D cartoon in the HOS warm period palette. Base Camp, New Mexico, dawn on 16 July 1945: a short balding Italian-born physicist in his mid-forties with a long nose, in a khaki field jacket stands calmly on open desert sand in warm golden dawn light looking toward the distant horizon, a closed pocket notebook tucked into his breast pocket and his hands resting still at his sides; slow push in. One continuous shot, one slow camera move, at most one small motion; hands stay still and nothing is handled. Stable warm light. No readable words or numbers anywhere. Silent. No Explorer. No Orbit.",
+      "why": "Removes 'notebook in his other hand' to avoid J6620 held-object morphing/vanishing."
+    },
+    "P4:61b": {
+      "group": "A3",
+      "hold_still": false,
+      "clip_model": "Veo 3.1 - Lite 8 s (5 cr)",
+      "credits_try1": 5,
+      "covers": [
+        "P4:61b",
+        "P4:61b2"
+      ],
+      "use_s": 7.13,
+      "prompt": "Premium 3D cartoon in the HOS warm period palette. Base Camp, New Mexico, dawn on 16 July 1945: close-up of a weathered wooden camp table in golden morning light where small torn white paper scraps rest beside a blank open cloth-bound field notebook, fine dust motes drifting softly in the low sunbeam; slow push in. One continuous shot, one slow camera move, at most one small motion; hands stay still and nothing is handled. Stable warm light. No readable words or numbers anywhere. Silent. No Explorer. No Orbit.",
+      "why": "Eliminates two back-to-back near-identical held stills (7.13 s) inside the 10.02 s three-still freeze wall by covering P4:61b (3.04 s) + P4:61b2 (4.09 s) = 7.13 s with one smooth Lite clip."
+    },
+    "P4:61b2": {
+      "group": "A3",
+      "source_kind": "covered by the P4:61b clip",
+      "credits_try1": 0,
+      "why": "Near-identical consecutive held still of paper scraps on an open notebook; covered cleanly by adjacent P4:61b Lite clip (7.13 s <= 8 s)."
+    },
+    "P4:62a": {
+      "group": "A3",
+      "hold_still": false,
+      "clip_model": "Veo 3.1 - Lite 8 s (5 cr)",
+      "credits_try1": 5,
+      "prompt": "Premium 3D cartoon in the HOS warm period palette. Base Camp, New Mexico, dawn on 16 July 1945: a short balding Italian-born physicist in his mid-forties with a long nose, in a khaki field jacket stands poised in calm open desert sand bathed in golden sunrise light, eyes looking steadily down toward the ground ahead, his hands resting still at his sides; slow push in. One continuous shot, one slow camera move, at most one small motion; hands stay still and nothing is handled. Stable warm light. No readable words or numbers anywhere. Silent. No Explorer. No Orbit.",
+      "why": "Replaces disembodied frozen mid-air paper scraps (third consecutive held still in the 10.02 s freeze wall) with a clean moving Lite clip leading directly into P4:62a2's animated 6-foot drop diagram."
+    },
+    "P4:62b": {
+      "group": "A4",
+      "source_kind": "flow_still_then_veo_3_1_lite",
+      "still_model": "Nano Banana 2.1 (0 cr)",
+      "hold_still": false,
+      "clip_model": "Veo 3.1 - Lite 8 s (5 cr)",
+      "credits_try1": 5,
+      "prompt": "Premium 3D cartoon in the HOS warm period palette. Base Camp, New Mexico, dawn on 16 July 1945: wide shot of flat packed desert gravel beside a low timber shelter parapet in warm golden light as a gentle wind ripples dry desert grass across the ground; slow pan. One continuous shot, one slow camera move, at most one small motion; hands stay still and nothing is handled. Stable warm light. No readable words or numbers anywhere. Silent. No Explorer. No Orbit.",
+      "why": "Breaks the 4-cut / 14.88 s full-frame diagram run (P4:62a2..P4:63b) and removes the duplicate '~6 ft' scale overlay (already on P4:62a2)."
+    },
+    "P4:64a": {
+      "group": "A1",
+      "prompt": "Premium 3D cartoon in the HOS warm period palette. Base Camp, New Mexico, morning of 16 July 1945: a brass slide rule and a sharpened wooden pencil rest beside a closed cloth-bound field notebook on a weathered wooden camp table in warm morning light; slow push in. One continuous shot, one slow camera move, at most one small motion; hands stay still and nothing is handled. Stable warm light. No readable words or numbers anywhere. Silent. No Explorer. No Orbit.",
+      "why": "Removes 'a notebook page with a short hand-written sum' which invited garbled handwritten numerals."
+    },
+    "P4:65b": {
+      "group": "A4",
+      "source_kind": "flow_still_then_veo_3_1_lite",
+      "still_model": "Nano Banana 2.1 (0 cr)",
+      "hold_still": false,
+      "clip_model": "Veo 3.1 - Lite 8 s (5 cr)",
+      "credits_try1": 5,
+      "prompt": "Premium 3D cartoon in the HOS warm period palette. Los Alamos, New Mexico, modern archival laboratory desk in bright daylight: neat cream archive folders and brass calipers rest on a warm wooden worktable beside a sunlit window overlooking mesas; slow push in. One continuous shot, one slow camera move, at most one small motion; hands stay still and nothing is handled. Stable warm light. No readable words or numbers anywhere. Silent. No Explorer. No Orbit.",
+      "why": "Breaks the 5-cut / 24.38 s full-frame diagram wall (P4:64b..P4:65c2) between 10/21 kt bars (P4:64b..65a) and the blast-vs-heat split (P4:65c..65c2); keeps '~25 kilotons (re-analysis)' DATA overlay."
+    },
+    "P4:66a": {
+      "group": "A3",
+      "hold_still": false,
+      "clip_model": "Veo 3.1 - Lite 8 s (5 cr)",
+      "credits_try1": 5,
+      "prompt": "Premium 3D cartoon in the HOS warm period palette. Base Camp, New Mexico, morning of 16 July 1945: beside a low wooden shelter parapet in warm golden dawn light, the Explorer crouches still on the packed sand looking down in quiet wonder at tiny white paper scraps resting beside a flat unmarked brass ruler on the ground, his hands resting calmly on his knees as he smiles warmly; slow push in. One continuous shot, one slow camera move, at most one small motion; hands stay still and nothing is handled. Stable warm light. No readable words or numbers anywhere. Silent. The Explorer exactly as the attached character sheet. No Orbit.",
+      "why": "Restores locked script v03 Explorer Beat 2 (adapted to J6620: crouches still, hands on knees, zero picking up or holding scraps/ruler) and replaces held still P4:66a."
+    },
+    "P5:70b": {
+      "group": "A4",
+      "source_kind": "flow_still_then_veo_3_1_lite",
+      "still_model": "Nano Banana 2.1 (0 cr)",
+      "hold_still": false,
+      "clip_model": "Veo 3.1 - Lite 8 s (5 cr)",
+      "credits_try1": 5,
+      "prompt": "Premium 3D cartoon in the HOS warm period palette. New Mexico high desert morning sky in the 1950s: a vast clear pale-blue sky with thin white cirrus wisps drifting gently above distant silent mesas; slow pan. One continuous shot, one slow camera move, at most one small motion; hands stay still and nothing is handled. Stable warm light. No readable words or numbers anywhere. Silent. No Explorer. No Orbit.",
+      "why": "Breaks the 3-cut / 9.44 s full-frame diagram run (P5:70a..P5:70b) so P5:70a..70a2 sit cleanly as a 2-cut evolving diagram."
+    },
+    "P5:70c": {
+      "group": "A2",
+      "covers": [
+        "P5:70c",
+        "P5:70c2"
+      ],
+      "use_s": 7.07,
+      "prompt": "Premium 3D cartoon in the HOS warm period palette. Earth's curved horizon seen from high orbit at dawn in the 1950s: a thin calm blue band of atmosphere glowing softly above quiet dark oceans and pale clouds, no whole floating globe; slow drift along the horizon. One continuous shot, one slow camera move, at most one small motion; hands stay still and nothing is handled. Stable warm light. No readable words or numbers anywhere. Silent. No Explorer. No Orbit.",
+      "why": "Combines two back-to-back near-identical orbital Earth shots (P5:70c 3.52 s + P5:70c2 3.55 s = 7.07 s <= 8 s) into one clip (-5 cr) and removes anachronistic 'today'."
+    },
+    "P5:70c2": {
+      "group": "A2",
+      "source_kind": "covered by the P5:70c clip",
+      "credits_try1": 0,
+      "why": "Back-to-back near-identical orbital Earth shot; covered cleanly by adjacent P5:70c (7.07 s <= 8 s, saves 5 cr)."
+    },
+    "P5:71d2": {
+      "group": "A4",
+      "source_kind": "flow_still_then_veo_3_1_lite",
+      "still_model": "Nano Banana 2.1 (0 cr)",
+      "hold_still": false,
+      "clip_model": "Veo 3.1 - Lite 8 s (5 cr)",
+      "credits_try1": 5,
+      "prompt": "Premium 3D cartoon in the HOS warm period palette. Los Alamos, New Mexico, 1945: a warm tungsten desk lamp illuminates a brass slide rule and neatly stacked blank cream notebooks on a quiet oak study desk; slow push in. One continuous shot, one slow camera move, at most one small motion; hands stay still and nothing is handled. Stable warm light. No readable words or numbers anywhere. Silent. No Explorer. No Orbit.",
+      "why": "Breaks the 3-cut distinct-diagram wall (P5:71d..P5:72a) between the two-surprises chart (P5:71d) and the 1942-1946 timeline recap (P5:72a)."
+    },
+    "P5:72b": {
+      "group": "A3",
+      "hold_still": false,
+      "clip_model": "Veo 3.1 - Lite 8 s (5 cr)",
+      "credits_try1": 5,
+      "prompt": "Premium 3D cartoon in the HOS warm period palette. Los Alamos, New Mexico, 1944: a curved glass optical lens on a dark wooden laboratory bench bends a steady warm golden light beam cleanly to one bright crisp focus point on a matte cream screen; slow push in. One continuous shot, one slow camera move, at most one small motion; hands stay still and nothing is handled. Stable warm light. No readable words or numbers anywhere. Silent. No Explorer. No Orbit.",
+      "why": "Fixes VO/visual swap: P5:72b speaks 'reshaped shockwaves to the microsecond, and' (not paper scraps). Net 0 clips when paired with P5:72b2 below."
+    },
+    "P5:72b2": {
+      "group": "A3",
+      "hold_still": true,
+      "clip_model": null,
+      "credits_try1": 0,
+      "edit_motion": "single clean static held still (3.65 s, truly rested subject on desert sand; honors Chief J6620 held-still rule with zero mid-air freeze and zero adjacent stills)",
+      "prompt": "Premium 3D cartoon in the HOS warm period palette. Base Camp, New Mexico, dawn on 16 July 1945: a few small white torn paper scraps rest peacefully on packed desert sand beside a closed field notebook in long golden morning light; static balanced framing. One continuous shot, one slow camera move, at most one small motion; hands stay still and nothing is handled. Stable warm light. No readable words or numbers anywhere. Silent. No Explorer. No Orbit.",
+      "why": "Fixes VO/visual swap: P5:72b2 speaks 'checked the answer with falling scraps of paper.' Retains 1 clean rested-subject held still (0 cr) and avoids net clip increase."
+    },
+    "P5:73b": {
+      "group": "A1",
+      "prompt": "Premium 3D cartoon in the HOS warm period palette. Chicago, Illinois, December 1942: close-up of the stacked matte black graphite blocks of the pile in dim tungsten lamplight beside a wooden instrument panel with an unmarked smooth ivory gauge window, no numbers or tick marks, its single needle rising gently; slow push in. One continuous shot, one slow camera move, at most one small motion; hands stay still and nothing is handled. Stable warm light. No readable words or numbers anywhere. Silent. No Explorer. No Orbit.",
+      "why": "Suppresses dial markings/numerals on the CP-1 instrument gauge per the J6620 dial-face rule."
+    }
+  },
+  "make_first": [
+    "P1:05a",
+    "P1:06b",
+    "P1:07a",
+    "P1:13a",
+    "P2:15a",
+    "P2:17a",
+    "P2:28b2",
+    "P3:35b",
+    "P3:37b",
+    "P3:50a",
+    "P4:53b",
+    "P4:54b",
+    "P4:55a",
+    "P4:61a",
+    "P4:62a",
+    "P4:66a"
+  ],
+  "test_clips": [
+    "P1:01a",
+    "P1:07a",
+    "P2:28b2",
+    "P1:08a"
+  ]
+}
