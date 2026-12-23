@@ -57,13 +57,34 @@
     "picture": {
       "state": "doing",
       "due": "2026-12-28",
-      "waiting": "Stills, diagrams and archive crops started 23 Dec (CHIEF_RULING_PICTURES_v03.md); clips after the stills are kept",
-      "owner": "gemini"
+      "waiting": "3 FIX clip retries queued (J6922->J6923->J6924->J6925: P4:04b still + N6:AC_WAVEa, P5:03f, P4:04b clips; 15 cr -> 535/600)",
+      "owner": "gemini",
+      "since": "2026-12-23T21:20Z",
+      "underway": false,
+      "steps": [
+        101,
+        104
+      ],
+      "steps_unit": "clips",
+      "left": "3 retry clips after P4:04b still remint",
+      "eta": "2026-12-24",
+      "note": "PR #1280 merged (e9cf1bdd): 101/104 clips KEEP, 3 FIX (N6:AC_WAVEa, P5:03f, P4:04b); all 28 diagrams/cards and 20 archive crops KEEP. Retry chain J6922->J6925 queued."
     },
     "edit": {
-      "state": "todo",
+      "state": "doing",
       "due": "2026-12-30",
-      "waiting": "after picture plates KEEP"
+      "owner": "gemini",
+      "since": "2026-12-23T21:25Z",
+      "underway": false,
+      "waiting": "J6925 (KEEP on 3 retry clips N6:AC_WAVEa, P5:03f, P4:04b) before full 642.734 s render; music J6861 after 30 Dec renewal",
+      "steps": [
+        2,
+        6
+      ],
+      "steps_unit": "steps",
+      "left": "full 642.734 s render & gates once J6925 lands",
+      "eta": "2026-12-24",
+      "note": "J6862 prep complete: 5/5 diagram lay-ins PASS (P5:08a uses v02 overlay), 642.734 s VO edit stem + house SFX stem PASS (VO -19.5 LUFS, SFX -48.1 LUFS), picture_qa source preflight PASS (0 fail, 0 warn), smoke renders PASS polish_gate. Blocked on 3 FIX retry clips (J6922->J6925)."
     },
     "thumbnails": {
       "state": "doing",
