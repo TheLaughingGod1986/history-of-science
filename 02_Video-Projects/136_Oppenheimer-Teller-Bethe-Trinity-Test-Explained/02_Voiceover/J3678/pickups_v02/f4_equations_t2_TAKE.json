@@ -1,0 +1,100 @@
+{
+  "stem": "f4_equations_t2",
+  "channel": "hos",
+  "voice_preset": "long",
+  "voice": "Ben Orbit Narrator",
+  "voice_id": "kDch6ACCIpqgQ0NsU9kk",
+  "model_id": "eleven_v3",
+  "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.78,
+    "style": 0.3,
+    "speed": 0.98,
+    "use_speaker_boost": true
+  },
+  "settings_sent": {
+    "stability": 0.5,
+    "similarity_boost": 0.78,
+    "style": 0.3,
+    "speed": 0.98,
+    "use_speaker_boost": true
+  },
+  "settings_applied": {
+    "stability": 0.5
+  },
+  "api_calls": [
+    {
+      "settings_sent": {
+        "stability": 0.5,
+        "similarity_boost": 0.78,
+        "style": 0.3,
+        "speed": 0.98,
+        "use_speaker_boost": true
+      },
+      "history_item_id": "pypR5yyW9SUqGdlS2T1e",
+      "request_id": "dYlP1Bsi2f4FfJniuHBS",
+      "character_cost_header": "25",
+      "applied_settings": {
+        "stability": 0.5
+      },
+      "history_char_delta": 25,
+      "history_model_id": "eleven_v3",
+      "history_record": {
+        "history_item_id": "pypR5yyW9SUqGdlS2T1e",
+        "request_id": "dYlP1Bsi2f4FfJniuHBS",
+        "model_id": "eleven_v3",
+        "output_format": "mp3_44100_128",
+        "settings": {
+          "stability": 0.5
+        },
+        "character_count_change": 25
+      },
+      "text_sha256": "5b30323a0522f0d400c1c2ac2b4ee8f9826db2244e092d6da176ac73d921cfb2"
+    }
+  ],
+  "orders": [
+    "J6690"
+  ],
+  "retake_of": null,
+  "chapters": [
+    {
+      "title": "take",
+      "chars": 56,
+      "duration_s": 3.44
+    }
+  ],
+  "gap_s": 0.7,
+  "spoken_chars": 56,
+  "words": 9,
+  "duration_s": 3.44,
+  "loudness": {
+    "lufs_integrated": -19.3,
+    "mean_volume_db": -21.9,
+    "max_volume_db": -4.9
+  },
+  "sha256_mp3": "8f3eb7ffb9076e255d3a64a6d4d992923fac45d1ae590be14a3375b303afd923",
+  "scribe": {
+    "transcript": "The equations of Bethe, Konopinski, and Teller had held",
+    "script_words": 9,
+    "scribe_words": 9,
+    "match_rate_pct": 100.0,
+    "exact_match": true,
+    "mismatches": []
+  },
+  "vo_check": "PASS",
+  "credits": {
+    "before": {
+      "used": 106352,
+      "limit": 128179,
+      "remaining": 21827
+    },
+    "after": {
+      "used": 106352,
+      "limit": 128179,
+      "remaining": 21827
+    },
+    "counter_delta": 0
+  },
+  "text": "The equations of Bethe, Konopinski, and Teller had held.",
+  "made_at": "2026-12-22T21:42:09+0000"
+}

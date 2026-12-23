@@ -1,0 +1,9 @@
+FAIL  ch03.wav  2:28.15  mean -23.6 dB  peak -3.2 dB  125 wpm
+   endpoint (48000Hz 2ch): last_10ms -61.87 dB  complete=True  verdict=PASS
+   FAIL  insert at ~0:50.18: script 'then at 5 29 in the' / heard 'then at 5 point 29 in the' — listen, then regenerate that sentence alone if real
+   warn  pace 125 wpm (< 145); expect a long film — see STUDIO_PLAYBOOK.md §4 speed
+   warn  replace at ~0:10.68: script 'mexico's jornada del muerto desert scheduled for' / heard 'mexico's jornada del muertos desert scheduled for' — sounds alike (likely the transcriber); listen
+   warn  replace at ~0:41.88: script 'furious he knew bethe's math had settled' / heard 'furious he knew better's math had settled' — sounds alike (likely the transcriber); listen
+   warn  replace at ~1:27.08: script 'with the simplest instrument in physics tiny' / heard 'with the simplest instruments in physics tiny' — sounds alike (likely the transcriber); listen
+   warn  replace at ~1:43.32: script 'passed as the shockwave swept past the' / heard 'passed as the shock waves swept past the' — sounds alike (likely the transcriber); listen
+   warn  replace at ~2:09.44: script 'modern los alamos re analysis near 25 kilotons' / heard 'modern los alamos reanalysis near 25 kilotons' — sounds alike (likely the transcriber); listen

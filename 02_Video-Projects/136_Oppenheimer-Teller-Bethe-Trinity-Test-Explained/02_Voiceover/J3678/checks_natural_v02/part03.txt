@@ -1,0 +1,7 @@
+FAIL  ch02.wav  2:16.73  mean -22.8 dB  peak -3.6 dB  115 wpm
+   endpoint (48000Hz 2ch): last_10ms -88.8 dB  complete=True  verdict=PASS
+   FAIL  replace at ~0:40.58: script 'sibling isotope plutonium 2 40 plutonium 2 40' / heard 'sibling isotope plutonium 240 plutonium 240 splits' — number/date value differs — listen, then regenerate that sentence alone if real
+   FAIL  replace at ~0:43.10: script '2 40 plutonium 2 40 splits on its' / heard 'plutonium 240 plutonium 240 splits on its' — number/date value differs — listen, then regenerate that sentence alone if real
+   FAIL  replace at ~0:50.06: script 'rate of plutonium 2 39 flooding the metal' / heard 'rate of plutonium 239 flooding the metal' — number/date value differs — listen, then regenerate that sentence alone if real
+   FAIL  replace at ~1:14.88: script 'to beat plutonium 2 40 los alamos had' / heard 'to beat plutonium 240 los alamos had' — number/date value differs — listen, then regenerate that sentence alone if real
+   warn  pace 115 wpm (< 145); expect a long film — see STUDIO_PLAYBOOK.md §4 speed
