@@ -1733,3 +1733,11 @@ Aggregate check_all failed solely on pre-existing unrelated film 011 schedule.pa
   - **4 `new_still_then_clip` (`0 cr` stills + `20 cr` clips):** `P1:06.3`, `P3:03d.2`, `P4:04d.2`, `P5:05a.3`.
   - **14 `retry_same_still` (`70 cr`):** `P1:04a.1`, `P1:04c.2`, `P1:04d`, `P1:06.2`, `P2:01b`, `P2:04.2`, `P3:03e.1`, `P4:02.1`, `P4:02.2`, `P4:03.3`, `P4:04.1`, `P4:04e.2`, `P5:02c.2`, `P5:05.2`.
 - **Budget & next:** `90 cr` retries -> **`765 / 800`** Flow credits (`35 cr` headroom, 1 retry/row max, GBP 0, zero Omni). Queued **`J6989`** (4 stills) -> **`J6990`** (stills QA) -> **`J6991`** (18 retry clips) -> **`J6992`** (clips QA).
+
+## 24 December 2026 — J6989 4 FIX start stills reminted (0 Flow cr, handed to J6990)
+
+- **Worker:** `gemini` (`J6989`, Google Flow `Nano Banana 2.1`, `16:9`, `x1`, `High`, `"Generating will use 0 credits"`, `8100 -> 8100` on all 4 rows; **0 Flow credits**, **GBP 0 cash**, zero video clips minted).
+- **Outputs verified on NAS (`stills_v02/`):** `P1_06_3_t2.png` (`1a7e36643ffb...`), `P3_03d_2_t2.png` (`091570bdc588...`), `P4_04d_2_t2.png` (`571cd70f5c36...`), `P5_05a_3_t2.png` (`30b61aea6173...`) — all 4 verified `1376x768`, 1 style ref (`001_how_did_we_discover_germs.jpg`), 0 Explorer refs; 4-up contact sheet `stills_v02/sheets/sheet_remint_4rows_j6901.jpg` (`2640x492`, `f31a123774d1...`); `STILLS_MANIFEST_v02.json` (`27ef7320fb31...`) and `SHA256SUMS.txt` (`c838ad23f307...`, **153/153 OK, 0 failed**).
+- **Evidence:** `07_Edit-Project/STILLS_REPORT_J6989_v01.md`, `07_Edit-Project/STILLS_REMINT_J6989_v01.json`.
+- **QA:** No KEEP or `picture` PASS claimed by maker; handed over to independent non-maker QA (`J6990`) to inspect and write `STILL_DECISIONS_v03.json`.
+
