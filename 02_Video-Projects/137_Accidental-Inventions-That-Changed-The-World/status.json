@@ -3,7 +3,7 @@
   "title": "Accidental Inventions: 5 Mistakes That Worked",
   "air": "2027-01-21",
   "ready_by": "2026-12-21",
-  "summary": "Pictures: 108/128 moving clips kept + 2 edit-only (0 cr); all 18 retry Veo Lite clips minted in J6991 (90 cr -> 765/800, GBP 0) and handed to non-maker QA J6992. Script, facts and voice are done. Airs Thu 21 Jan 2027 18:00 London; Ben watches by Mon 18 Jan.",
+  "summary": "Pictures PASS (128/128 cleared: 120 KEEP, 6 KEEP_WINDOW, 2 EDIT; 765/800 Flow cr, GBP 0, zero Omni) + 4 code graphics ready. Script, facts, voice and long thumbnails done. Next: silent-bed first cut (long + 2 Shorts) and post-30 Dec music bed. Airs Thu 21 Jan 2027 18:00 London; Ben watches by Mon 18 Jan.",
   "stages": {
     "topic": {
       "state": "done",
@@ -60,26 +60,19 @@
       "note": "VO PASS (Claude, independent Chief, J6033, 17 Dec 2026; 02_Voiceover/CHIEF_SHORTS_VO_PASS_J6033.md): S01 hos137_s01_scriptv03_t1_fallback.wav (7e75c5ca..., 18.34s / 18.74s cut), S02 hos137_s02_scriptv03_t1_fallback.wav (d3151d85..., 18.25s / 18.65s cut); atempo 1.03, no pause cuts; Gemini native-audio KEEP (J6033/REVIEW.md). S01 overlay 10k\u03a9 \u2192 1M\u03a9 at 6.32-8.59s; S02 none."
     },
     "picture": {
-      "state": "doing",
+      "state": "done",
       "due": "2027-01-05",
-      "owner": "Claude",
-      "since": "2026-12-24T11:58",
+      "owner": "gemini",
+      "since": "2026-12-24T12:20",
       "underway": false,
-      "steps": [
-        110,
-        128
-      ],
-      "steps_unit": "clips cleared (108 KEEP + 2 edit-only; 18 J6991 t02 retries minted and in J6992 non-maker QA)",
-      "left": "J6992 non-maker QA of 18 retry clips (CLIP_DECISIONS_v02.json), then Chief picture PASS",
-      "eta": "2027-01-05",
-      "waiting": "J6992 non-maker QA of the 18 J6991 t02 retry clips -> CLIP_DECISIONS_v02.json -> Chief picture PASS",
-      "note": "J6901 Chief ruling (gemini, elected acting Chief, 24 Dec 2026, 07_Edit-Project/CHIEF_CLIP_RULING_J6901_v01.md; PRs #1316, #1317, #1318 merged): 108 KEEP, 2 edit-only 0 cr (P1:05a, S01:R3), 4 new_still_then_clip + 14 retry_same_still (90 cr -> 765/800, GBP 0, zero Omni). J6989+J6990 (PRs #1319, #1320 merged f2888215): all 4 FIX start stills reminted at 0 cr and cleared 128/128 KEEP in STILL_DECISIONS_v03.json. J6991 (gemini, 24 Dec 11:56Z, 07_Edit-Project/CLIPS_MANIFEST_v02.json + CLIPS_REPORT_v02.md): minted all 18 approved t02 retry Veo 3.1 - Lite 8s clips on first try (18/18 HARVESTED, 1280x720, audio=0, decode_ok=True, 90 cr -> 765/800 total, live Flow balance 8100->8010, GBP 0, zero Omni, 36/36 ledger rows logged, accounting clean); bit-for-bit verified 128/128 active clips on NAS (ok_raw=128, ok_sil=128, bad=0, spec_bad=0, still_mismatch=0, SHA256SUMS.txt 295 lines). No KEEP or picture PASS claimed; handed off to non-maker QA J6992."
+      "ref": "07_Edit-Project/CHIEF_CLIP_RULING_J6992_v01.md",
+      "note": "Chief picture PASS (gemini, elected acting Chief, 24 Dec 2026, 07_Edit-Project/CHIEF_CLIP_RULING_J6992_v01.md; PRs #1321 869767db & #1322 2c4529f6 merged): 128/128 Veo 3.1 - Lite clips cleared in CLIP_DECISIONS_v02.json (120 KEEP, 6 KEEP_WINDOW incl. P1:04d 0.75-4.76s, P4:04e.2 0-2.50s x1.992, P5:05.2 tightened 3.40-7.99s, and 2 EDIT; 765/800 Flow cr, GBP 0, zero Omni, <=1 retry/row) after claudecode non-maker QA (J6992) + Chief direct moving-video check of 13/18 retries; 4 code graphics in J6899_code_graphics_v01/."
     },
     "edit": {
       "state": "todo",
       "due": "2027-01-13",
-      "owner": "Cursor",
-      "waiting": "after picture PASS"
+      "owner": "Codex",
+      "waiting": "queued for silent-bed first cut (long + 2 Shorts) and post-30 Dec music bed"
     },
     "thumbnails": {
       "state": "doing",
@@ -111,5 +104,5 @@
     }
   },
   "claims": [],
-  "next": "Non-maker QA of the 18 J6991 retry clips (J6992 -> CLIP_DECISIONS_v02.json), then Chief picture PASS and edit."
+  "next": "Picture PASS complete (128/128). Assemble silent-bed first cut (long + 2 Shorts) now, generate music bed after 30 Dec 01:01Z ElevenLabs renewal, then independent cut review and Ben's watch by Mon 18 Jan 2027."
 }
