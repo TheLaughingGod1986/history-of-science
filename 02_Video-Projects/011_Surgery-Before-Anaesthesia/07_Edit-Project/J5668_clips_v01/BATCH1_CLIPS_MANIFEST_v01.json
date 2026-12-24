@@ -1,0 +1,739 @@
+{
+  "attempts_count": 8,
+  "credits_spent_total": 40,
+  "film": "011",
+  "flow_project_url": "https://flow.google.com/project/50cd9bba-f890-4aaa-b37d-b7129beda0d3",
+  "job": "J5668",
+  "rows": {
+    "P2:08a": {
+      "at_utc": "2026-12-24T02:10:19+00:00",
+      "attached_frame": {
+        "approved_sha256": "506c71b9f42d159af5eccc6a3d35427851573d20de739ebdc0504914ded62ed7",
+        "attached_size": [
+          1376,
+          768
+        ],
+        "attached_src": "https://flow.google.com/asb/<redacted>=s1600-rw",
+        "end_empty": true,
+        "pixel_distance": 0.3944
+      },
+      "attempt": 1,
+      "balance_after": 8900,
+      "balance_before": 8905,
+      "charge_id": "HOS:011:J5668:P2:08a:t01",
+      "chat_url": "https://flow.google.com/project/50cd9bba-f890-4aaa-b37d-b7129beda0d3/chat/5fe76548-79f1-44f9-b502-aa2017cfc7b2",
+      "completed_at_utc": "2026-12-24T02:11:18+00:00",
+      "credits_debited": 5,
+      "credits_expected": 5,
+      "elapsed_s": 56.4,
+      "film": "011",
+      "harvest_method": "context_menu_720p_original",
+      "job": "J5668",
+      "kind": "video_clip",
+      "outcome": "HARVESTED",
+      "part": "02",
+      "prompt": "Stylised 3D animated historical scene, painterly lighting, rich period wood, brass and glass textures. A sunlit study: a man in a dark coat holds a folded white cloth gently to the face of a seated young man in a waistcoat, whose eyes stay closed; an unlabelled amber bottle stands on the wooden table. Both stay in place; they only blink and breathe slowly; the cloth stays where it is. Every bottle, jar and book is blank and unlabelled. Very slow push in. Preserve the supplied composition and object identities throughout; no new objects or writing. Silent.",
+      "prompt_sha256": "b9374181b15ad7ca77f56875c38fe2ebf3753932a20d269cad10acd720a2b745",
+      "provider_video_src": "https://flow.google.com/asb/<redacted>",
+      "raw_bytes": 1896663,
+      "raw_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_clips_v01/P2_08a_lite8s_t01_raw.mp4",
+      "raw_sha256": "e8585fc9e1370621efabb7c9a3660456269b185eea29b44a655340b379bbfdcd",
+      "reservation_id": "HOS011_J5668_B1_8",
+      "review_status": "PENDING_NON_MAKER_BATCH1_LOOK",
+      "route_ruling": "Chief 22/23/24 Dec J5668 rulings (Lite 5 cr, one take, batch of 8, non-maker look)",
+      "row_id": "P2:08a",
+      "source_inventory": "~/_desk/J5668/KEPT_STILLS_INVENTORY_v01.json",
+      "start_still_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5729_recovered_P2_08a_v02/P2_08a_start_v02.png",
+      "start_still_sha256": "506c71b9f42d159af5eccc6a3d35427851573d20de739ebdc0504914ded62ed7",
+      "state_tag": "t01",
+      "suggested_filename": "Man_treating_seated_man_c1155f8f.mp4",
+      "take": "t01",
+      "technical": {
+        "aspect_ratio": 1.7778,
+        "codec": "h264",
+        "decode_ok": true,
+        "duration_s": 8.0,
+        "height": 720,
+        "pix_fmt": "yuv420p",
+        "r_frame_rate": "24/1",
+        "raw_audio_streams": 1,
+        "silent_audio_streams": 0,
+        "silent_bytes": 1743975,
+        "silent_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_clips_v01/P2_08a_lite8s_t01_silent.mp4",
+        "silent_sha256": "9adf1009db422dd3cbf5b6a09307198d89e3f94724dfc730f54c6d901a73c49b",
+        "width": 1280
+      },
+      "tile_thumb_src": "https://flow.google.com/asb/<redacted>",
+      "ui": {
+        "account_sha256": "81a01c9d841483f444008cd69e98b26019e032ed75b5e33e17409a76c6525ce9",
+        "aspects": [
+          "16:9"
+        ],
+        "balances": [
+          8905
+        ],
+        "create_count": 1,
+        "durations": [
+          "8s"
+        ],
+        "entitlement_read_at": "2026-12-24T02:10:18+00:00",
+        "host": "flow.google.com",
+        "model_choices": [
+          "Omni 1.2 Flash",
+          "Veo 3.1 - Lite"
+        ],
+        "models": [
+          "Veo 3.1 - Lite"
+        ],
+        "outputs": [
+          "x1"
+        ],
+        "pill": "Veo 3.1 - Lite crop_16_9 8s x1",
+        "prices": [
+          "Generating will use 5 credits"
+        ],
+        "ultra": true
+      },
+      "why": "J5729 kept still; old clip had pseudo-writing on a bottle label"
+    },
+    "P2:10a": {
+      "at_utc": "2026-12-24T02:04:47+00:00",
+      "attached_frame": {
+        "approved_sha256": "813b954a3b9f9dc1d7defddccb23c73f92544fbeef9b7631224ebc5cc519c6a1",
+        "attached_size": [
+          1376,
+          768
+        ],
+        "attached_src": "https://flow.google.com/asb/<redacted>=s1600-rw",
+        "end_empty": true,
+        "pixel_distance": 0.3481
+      },
+      "attempt": 1,
+      "balance_after": 8920,
+      "balance_before": 8925,
+      "charge_id": "HOS:011:J5668:P2:10a:t01",
+      "chat_url": "https://flow.google.com/project/50cd9bba-f890-4aaa-b37d-b7129beda0d3/chat/d4b5dde1-6f93-4d8c-96a0-22afe87460c9",
+      "completed_at_utc": "2026-12-24T02:05:42+00:00",
+      "credits_debited": 5,
+      "credits_expected": 5,
+      "elapsed_s": 52.3,
+      "film": "011",
+      "harvest_method": "context_menu_720p_original",
+      "job": "J5668",
+      "kind": "video_clip",
+      "outcome": "HARVESTED",
+      "part": "02",
+      "prompt": "Stylised 3D animated historical scene, painterly lighting, rich period wood, brass and glass textures. Quiet wooden porch of a rural doctor's office, dusty coach road under clear daylight, plain unlabelled amber bottle on the porch rail. Very slow pan right; nothing else moves. Preserve the supplied composition and object identities throughout; no new objects or writing. Silent.",
+      "prompt_sha256": "c50b1b4dd6bcdf7a93787d4644c6ceb7ae5eaccc3b8f58936f222ce94af187e0",
+      "provider_video_src": "https://flow.google.com/asb/<redacted>",
+      "raw_bytes": 2313949,
+      "raw_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_clips_v01/P2_10a_lite8s_t01_raw.mp4",
+      "raw_sha256": "af87d4f82cf0cae533de29110964b8766ea0424d0331f9b56d23008d2c5017c7",
+      "reservation_id": "HOS011_J5668_B1_8",
+      "review_status": "PENDING_NON_MAKER_BATCH1_LOOK",
+      "route_ruling": "Chief 22/23/24 Dec J5668 rulings (Lite 5 cr, one take, batch of 8, non-maker look)",
+      "row_id": "P2:10a",
+      "source_inventory": "~/_desk/J5668/KEPT_STILLS_INVENTORY_v01.json",
+      "start_still_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5711_start_stills_v01/P2_10a_start_v01.png",
+      "start_still_sha256": "813b954a3b9f9dc1d7defddccb23c73f92544fbeef9b7631224ebc5cc519c6a1",
+      "state_tag": "t01",
+      "suggested_filename": "Bottle_on_wooden_porch_rail_16df50a0.mp4",
+      "take": "t01",
+      "technical": {
+        "aspect_ratio": 1.7778,
+        "codec": "h264",
+        "decode_ok": true,
+        "duration_s": 8.0,
+        "height": 720,
+        "pix_fmt": "yuv420p",
+        "r_frame_rate": "24/1",
+        "raw_audio_streams": 1,
+        "silent_audio_streams": 0,
+        "silent_bytes": 2161193,
+        "silent_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_clips_v01/P2_10a_lite8s_t01_silent.mp4",
+        "silent_sha256": "5df274c241216217bfedcda9374b178061a917d77220e6141e39064a2da3fe2f",
+        "width": 1280
+      },
+      "tile_thumb_src": "https://flow.google.com/asb/<redacted>",
+      "ui": {
+        "account_sha256": "81a01c9d841483f444008cd69e98b26019e032ed75b5e33e17409a76c6525ce9",
+        "aspects": [
+          "16:9"
+        ],
+        "balances": [
+          8925
+        ],
+        "create_count": 1,
+        "durations": [
+          "8s"
+        ],
+        "entitlement_read_at": "2026-12-24T02:04:46+00:00",
+        "host": "flow.google.com",
+        "model_choices": [
+          "Omni 1.2 Flash",
+          "Veo 3.1 - Lite"
+        ],
+        "models": [
+          "Veo 3.1 - Lite"
+        ],
+        "outputs": [
+          "x1"
+        ],
+        "pill": "Veo 3.1 - Lite crop_16_9 8s x1",
+        "prices": [
+          "Generating will use 5 credits"
+        ],
+        "ultra": true
+      },
+      "why": "J5725 retake (lantern appeared)"
+    },
+    "P3:10a": {
+      "at_utc": "2026-12-24T02:11:41+00:00",
+      "attached_frame": {
+        "approved_sha256": "c50b5c4d55b88025d2820b05095efc0c8339f46c7d1aad83f92a241b3ec1f904",
+        "attached_size": [
+          1376,
+          768
+        ],
+        "attached_src": "https://flow.google.com/asb/<redacted>=s1600-rw",
+        "end_empty": true,
+        "pixel_distance": 0.3511
+      },
+      "attempt": 1,
+      "balance_after": 8895,
+      "balance_before": 8900,
+      "charge_id": "HOS:011:J5668:P3:10a:t01",
+      "chat_url": "https://flow.google.com/project/50cd9bba-f890-4aaa-b37d-b7129beda0d3/chat/c24ab717-cf69-4053-add0-cf366263726a",
+      "completed_at_utc": "2026-12-24T02:12:41+00:00",
+      "credits_debited": 5,
+      "credits_expected": 5,
+      "elapsed_s": 56.7,
+      "film": "011",
+      "harvest_method": "context_menu_720p_original",
+      "job": "J5668",
+      "kind": "video_clip",
+      "outcome": "HARVESTED",
+      "part": "03",
+      "prompt": "Stylised 3D animated historical scene, painterly lighting, rich period wood, brass and glass textures. Daylight ship's cabin table: a leather mail pouch with a brass buckle lies beside two folded journals with plain leather covers and completely blank cream pages; grey Atlantic waves past a round brass porthole. No rolled charts, no maps, no scrolls, no drawings, diagrams, lines or marks on any paper; every page and cover is plain and empty. The objects stay exactly as they are. Very slow pan right. Preserve the supplied composition and object identities throughout; no new objects or writing. Silent.",
+      "prompt_sha256": "73ac96f34a78e1d82160ab8a921d4c4e2c99013f270b4d4dd89591646f93c16f",
+      "provider_video_src": "https://flow.google.com/asb/<redacted>",
+      "raw_bytes": 1903835,
+      "raw_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_clips_v01/P3_10a_lite8s_t01_raw.mp4",
+      "raw_sha256": "bc3d180eb7b58bfb56d5a901d79650b78c7fb65c9b6fe9c247a1f61c986a0a3a",
+      "reservation_id": "HOS011_J5668_B1_8",
+      "review_status": "PENDING_NON_MAKER_BATCH1_LOOK",
+      "route_ruling": "Chief 22/23/24 Dec J5668 rulings (Lite 5 cr, one take, batch of 8, non-maker look)",
+      "row_id": "P3:10a",
+      "source_inventory": "~/_desk/J5668/KEPT_STILLS_INVENTORY_v01.json",
+      "start_still_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5718_corrected_starts_v02/P3_10a_start_v02.png",
+      "start_still_sha256": "c50b5c4d55b88025d2820b05095efc0c8339f46c7d1aad83f92a241b3ec1f904",
+      "state_tag": "t01",
+      "suggested_filename": "Ship_cabin_table_with_journals_26ff73e6.mp4",
+      "take": "t01",
+      "technical": {
+        "aspect_ratio": 1.7778,
+        "codec": "h264",
+        "decode_ok": true,
+        "duration_s": 8.0,
+        "height": 720,
+        "pix_fmt": "yuv420p",
+        "r_frame_rate": "24/1",
+        "raw_audio_streams": 1,
+        "silent_audio_streams": 0,
+        "silent_bytes": 1751133,
+        "silent_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_clips_v01/P3_10a_lite8s_t01_silent.mp4",
+        "silent_sha256": "5724e08f3405dcd5674dbb3d7f2ddf39ac1aed3a3c70a6024248a9ad7bd7c3c8",
+        "width": 1280
+      },
+      "tile_thumb_src": "https://flow.google.com/asb/<redacted>",
+      "ui": {
+        "account_sha256": "81a01c9d841483f444008cd69e98b26019e032ed75b5e33e17409a76c6525ce9",
+        "aspects": [
+          "16:9"
+        ],
+        "balances": [
+          8900
+        ],
+        "create_count": 1,
+        "durations": [
+          "8s"
+        ],
+        "entitlement_read_at": "2026-12-24T02:11:40+00:00",
+        "host": "flow.google.com",
+        "model_choices": [
+          "Omni 1.2 Flash",
+          "Veo 3.1 - Lite"
+        ],
+        "models": [
+          "Veo 3.1 - Lite"
+        ],
+        "outputs": [
+          "x1"
+        ],
+        "pill": "Veo 3.1 - Lite crop_16_9 8s x1",
+        "prices": [
+          "Generating will use 5 credits"
+        ],
+        "ultra": true
+      },
+      "why": "J5735 accepted prep (prompt trimmed to slow camera only)"
+    },
+    "P4:02b": {
+      "at_utc": "2026-12-24T02:06:05+00:00",
+      "attached_frame": {
+        "approved_sha256": "7fdbc3d1f2bc483aaf6cbf1c70e7a059c587017f53eaf3be614e73d3f8d412bc",
+        "attached_size": [
+          1376,
+          768
+        ],
+        "attached_src": "https://flow.google.com/asb/<redacted>=s1600-rw",
+        "end_empty": true,
+        "pixel_distance": 0.3484
+      },
+      "attempt": 1,
+      "balance_after": 8915,
+      "balance_before": 8920,
+      "charge_id": "HOS:011:J5668:P4:02b:t01",
+      "chat_url": "https://flow.google.com/project/50cd9bba-f890-4aaa-b37d-b7129beda0d3/chat/3e878e1a-eb84-4356-9d35-8ce913c4cba8",
+      "completed_at_utc": "2026-12-24T02:07:05+00:00",
+      "credits_debited": 5,
+      "credits_expected": 5,
+      "elapsed_s": 56.5,
+      "film": "011",
+      "harvest_method": "context_menu_720p_original",
+      "job": "J5668",
+      "kind": "video_clip",
+      "outcome": "HARVESTED",
+      "part": "04",
+      "prompt": "Stylised 3D animated historical scene, painterly lighting, rich period wood, brass and glass textures. Window daylight on a glass apothecary bottle of orange-tinted liquid beside a blank red-wax-sealed parchment on a mahogany desk. Very slow push in; the objects stay exactly as they are. Preserve the supplied composition and object identities throughout; no new objects or writing. Silent.",
+      "prompt_sha256": "a8421f25800256ce3327e974d95ba88a8770a1b38b1f64f85864577035f002d3",
+      "provider_video_src": "https://flow.google.com/asb/<redacted>",
+      "raw_bytes": 1414450,
+      "raw_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_clips_v01/P4_02b_lite8s_t01_raw.mp4",
+      "raw_sha256": "ba975eaf65d70de81001b2615453bf7e2bdb48c11eb31fa860d9b3d38c075a36",
+      "reservation_id": "HOS011_J5668_B1_8",
+      "review_status": "PENDING_NON_MAKER_BATCH1_LOOK",
+      "route_ruling": "Chief 22/23/24 Dec J5668 rulings (Lite 5 cr, one take, batch of 8, non-maker look)",
+      "row_id": "P4:02b",
+      "source_inventory": "~/_desk/J5668/KEPT_STILLS_INVENTORY_v01.json",
+      "start_still_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5711_start_stills_v01/P4_02b_start_v01.png",
+      "start_still_sha256": "7fdbc3d1f2bc483aaf6cbf1c70e7a059c587017f53eaf3be614e73d3f8d412bc",
+      "state_tag": "t01",
+      "suggested_filename": "Apothecary_bottle_on_mahogany_desk_f4b6978e.mp4",
+      "take": "t01",
+      "technical": {
+        "aspect_ratio": 1.7778,
+        "codec": "h264",
+        "decode_ok": true,
+        "duration_s": 8.0,
+        "height": 720,
+        "pix_fmt": "yuv420p",
+        "r_frame_rate": "24/1",
+        "raw_audio_streams": 1,
+        "silent_audio_streams": 0,
+        "silent_bytes": 1261689,
+        "silent_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_clips_v01/P4_02b_lite8s_t01_silent.mp4",
+        "silent_sha256": "e88a2cef506e07f5708b0ca704930e890e15a90467ed19cb05cd6df194e056b3",
+        "width": 1280
+      },
+      "tile_thumb_src": "https://flow.google.com/asb/<redacted>",
+      "ui": {
+        "account_sha256": "81a01c9d841483f444008cd69e98b26019e032ed75b5e33e17409a76c6525ce9",
+        "aspects": [
+          "16:9"
+        ],
+        "balances": [
+          8920
+        ],
+        "create_count": 1,
+        "durations": [
+          "8s"
+        ],
+        "entitlement_read_at": "2026-12-24T02:06:04+00:00",
+        "host": "flow.google.com",
+        "model_choices": [
+          "Omni 1.2 Flash",
+          "Veo 3.1 - Lite"
+        ],
+        "models": [
+          "Veo 3.1 - Lite"
+        ],
+        "outputs": [
+          "x1"
+        ],
+        "pill": "Veo 3.1 - Lite crop_16_9 8s x1",
+        "prices": [
+          "Generating will use 5 credits"
+        ],
+        "ultra": true
+      },
+      "why": "J5725 retake (seal grew out of bottle)"
+    },
+    "P4:03b": {
+      "at_utc": "2026-12-24T02:07:28+00:00",
+      "attached_frame": {
+        "approved_sha256": "6bb74ce90910d46516e44a3c607a5a8da4b5f4e329f03f3b05577a5e602e6805",
+        "attached_size": [
+          1376,
+          768
+        ],
+        "attached_src": "https://flow.google.com/asb/<redacted>=s1600-rw",
+        "end_empty": true,
+        "pixel_distance": 0.3566
+      },
+      "attempt": 1,
+      "balance_after": 8910,
+      "balance_before": 8915,
+      "charge_id": "HOS:011:J5668:P4:03b:t01",
+      "chat_url": "https://flow.google.com/project/50cd9bba-f890-4aaa-b37d-b7129beda0d3/chat/1d63f484-c563-4525-9bb1-5a9e43df5b3e",
+      "completed_at_utc": "2026-12-24T02:08:33+00:00",
+      "credits_debited": 5,
+      "credits_expected": 5,
+      "elapsed_s": 62.2,
+      "film": "011",
+      "harvest_method": "context_menu_720p_original",
+      "job": "J5668",
+      "kind": "video_clip",
+      "outcome": "HARVESTED",
+      "part": "04",
+      "prompt": "Stylised 3D animated historical scene, painterly lighting, rich period wood, brass and glass textures. Two surgeons in a bright ward corridor stand still holding an open orange-tinted bottle and smile; they only blink. Clear still air with no smoke, steam, mist or vapour anywhere. Very slow push in. Preserve the supplied composition and object identities throughout; no new objects or writing. Silent.",
+      "prompt_sha256": "cd1d3387d4f08997be54f8f89f34f9dbf12c2ee1ba9cc3d896e2fd061ab05b65",
+      "provider_video_src": "https://flow.google.com/asb/<redacted>",
+      "raw_bytes": 1813211,
+      "raw_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_clips_v01/P4_03b_lite8s_t01_raw.mp4",
+      "raw_sha256": "aaf467d6f3a5b58db0f458f0012aabb53d4aa5e7b7700e6431b1d26fb55c493f",
+      "reservation_id": "HOS011_J5668_B1_8",
+      "review_status": "PENDING_NON_MAKER_BATCH1_LOOK",
+      "route_ruling": "Chief 22/23/24 Dec J5668 rulings (Lite 5 cr, one take, batch of 8, non-maker look)",
+      "row_id": "P4:03b",
+      "source_inventory": "~/_desk/J5668/KEPT_STILLS_INVENTORY_v01.json",
+      "start_still_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5711_start_stills_v01/P4_03b_start_v01.png",
+      "start_still_sha256": "6bb74ce90910d46516e44a3c607a5a8da4b5f4e329f03f3b05577a5e602e6805",
+      "state_tag": "t01",
+      "suggested_filename": "Two_surgeons_smiling_in_corridor_330bd121.mp4",
+      "take": "t01",
+      "technical": {
+        "aspect_ratio": 1.7778,
+        "codec": "h264",
+        "decode_ok": true,
+        "duration_s": 8.0,
+        "height": 720,
+        "pix_fmt": "yuv420p",
+        "r_frame_rate": "24/1",
+        "raw_audio_streams": 1,
+        "silent_audio_streams": 0,
+        "silent_bytes": 1660506,
+        "silent_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_clips_v01/P4_03b_lite8s_t01_silent.mp4",
+        "silent_sha256": "abe77b8a094a9530a2265456bcdd85ef97b5da71e44c7286d29576b3535b5205",
+        "width": 1280
+      },
+      "tile_thumb_src": "https://flow.google.com/asb/<redacted>",
+      "ui": {
+        "account_sha256": "81a01c9d841483f444008cd69e98b26019e032ed75b5e33e17409a76c6525ce9",
+        "aspects": [
+          "16:9"
+        ],
+        "balances": [
+          8915
+        ],
+        "create_count": 1,
+        "durations": [
+          "8s"
+        ],
+        "entitlement_read_at": "2026-12-24T02:07:27+00:00",
+        "host": "flow.google.com",
+        "model_choices": [
+          "Omni 1.2 Flash",
+          "Veo 3.1 - Lite"
+        ],
+        "models": [
+          "Veo 3.1 - Lite"
+        ],
+        "outputs": [
+          "x1"
+        ],
+        "pill": "Veo 3.1 - Lite crop_16_9 8s x1",
+        "prices": [
+          "Generating will use 5 credits"
+        ],
+        "ultra": true
+      },
+      "why": "J5725 retake (vapour plume, hand/cork drift)"
+    },
+    "P4:04b": {
+      "at_utc": "2026-12-24T02:08:56+00:00",
+      "attached_frame": {
+        "approved_sha256": "87b17526b48e51af42f369f8eba7e3f962dbb9a15aa3fe46816e0c2e451fbe9f",
+        "attached_size": [
+          1376,
+          768
+        ],
+        "attached_src": "https://flow.google.com/asb/<redacted>=s1600-rw",
+        "end_empty": true,
+        "pixel_distance": 0.3608
+      },
+      "attempt": 1,
+      "balance_after": 8905,
+      "balance_before": 8910,
+      "charge_id": "HOS:011:J5668:P4:04b:t01",
+      "chat_url": "https://flow.google.com/project/50cd9bba-f890-4aaa-b37d-b7129beda0d3/chat/441a64ff-1427-447b-8129-6b0ece265be9",
+      "completed_at_utc": "2026-12-24T02:09:56+00:00",
+      "credits_debited": 5,
+      "credits_expected": 5,
+      "elapsed_s": 57.0,
+      "film": "011",
+      "harvest_method": "context_menu_720p_original",
+      "job": "J5668",
+      "kind": "video_clip",
+      "outcome": "HARVESTED",
+      "part": "04",
+      "prompt": "Stylised 3D animated historical scene, painterly lighting, rich period wood, brass and glass textures. A steel nib pen lies still beside a blank cream letter and a brass inkstand in daylight; the pen never moves. Very slow push in. Preserve the supplied composition and object identities throughout; no new objects or writing. Silent.",
+      "prompt_sha256": "c90626b8969b95328a76bd36fe69330bdcf3c9846a1e132034b77a44a347983e",
+      "provider_video_src": "https://flow.google.com/asb/<redacted>",
+      "raw_bytes": 1717642,
+      "raw_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_clips_v01/P4_04b_lite8s_t01_raw.mp4",
+      "raw_sha256": "d89e5c7393f2f29bd8b102b63213c263f728a94c3e83d36b8de808b891941a0a",
+      "reservation_id": "HOS011_J5668_B1_8",
+      "review_status": "PENDING_NON_MAKER_BATCH1_LOOK",
+      "route_ruling": "Chief 22/23/24 Dec J5668 rulings (Lite 5 cr, one take, batch of 8, non-maker look)",
+      "row_id": "P4:04b",
+      "source_inventory": "~/_desk/J5668/KEPT_STILLS_INVENTORY_v01.json",
+      "start_still_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5711_start_stills_v01/P4_04b_start_v01.png",
+      "start_still_sha256": "87b17526b48e51af42f369f8eba7e3f962dbb9a15aa3fe46816e0c2e451fbe9f",
+      "state_tag": "t01",
+      "suggested_filename": "Steel_pen_beside_inkstand_70407b1c.mp4",
+      "take": "t01",
+      "technical": {
+        "aspect_ratio": 1.7778,
+        "codec": "h264",
+        "decode_ok": true,
+        "duration_s": 8.0,
+        "height": 720,
+        "pix_fmt": "yuv420p",
+        "r_frame_rate": "24/1",
+        "raw_audio_streams": 1,
+        "silent_audio_streams": 0,
+        "silent_bytes": 1565302,
+        "silent_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_clips_v01/P4_04b_lite8s_t01_silent.mp4",
+        "silent_sha256": "7f54533a3e830bf51c9f2592d6926770b4428fb82c32e6c8538a28cd12d934e3",
+        "width": 1280
+      },
+      "tile_thumb_src": "https://flow.google.com/asb/<redacted>",
+      "ui": {
+        "account_sha256": "81a01c9d841483f444008cd69e98b26019e032ed75b5e33e17409a76c6525ce9",
+        "aspects": [
+          "16:9"
+        ],
+        "balances": [
+          8910
+        ],
+        "create_count": 1,
+        "durations": [
+          "8s"
+        ],
+        "entitlement_read_at": "2026-12-24T02:08:55+00:00",
+        "host": "flow.google.com",
+        "model_choices": [
+          "Omni 1.2 Flash",
+          "Veo 3.1 - Lite"
+        ],
+        "models": [
+          "Veo 3.1 - Lite"
+        ],
+        "outputs": [
+          "x1"
+        ],
+        "pill": "Veo 3.1 - Lite crop_16_9 8s x1",
+        "prices": [
+          "Generating will use 5 credits"
+        ],
+        "ultra": true
+      },
+      "why": "J5725 retake (pen levitated)"
+    },
+    "P4:07a": {
+      "at_utc": "2026-12-24T02:13:05+00:00",
+      "attached_frame": {
+        "approved_sha256": "2c558b3b6bb732a9e72a89b9915b32ab44632aa81d7a9f625a79377dfcbaacb3",
+        "attached_size": [
+          1376,
+          768
+        ],
+        "attached_src": "https://flow.google.com/asb/<redacted>=s1600-rw",
+        "end_empty": true,
+        "pixel_distance": 0.3426
+      },
+      "attempt": 1,
+      "balance_after": 8890,
+      "balance_before": 8895,
+      "charge_id": "HOS:011:J5668:P4:07a:t01",
+      "chat_url": "https://flow.google.com/project/50cd9bba-f890-4aaa-b37d-b7129beda0d3/chat/bb0c8d07-b8d5-48ee-8784-5b21e992681b",
+      "completed_at_utc": "2026-12-24T02:14:05+00:00",
+      "credits_debited": 5,
+      "credits_expected": 5,
+      "elapsed_s": 55.4,
+      "film": "011",
+      "harvest_method": "context_menu_720p_original",
+      "job": "J5668",
+      "kind": "video_clip",
+      "outcome": "HARVESTED",
+      "part": "04",
+      "prompt": "Stylised 3D animated historical scene, painterly lighting, rich period wood, brass and glass textures. Daylight over stacks of folded blank broadsheet newspapers and a pile of bound testimony on a dark mahogany table: thick leather-bound volumes with raised bands across the spine and plain tooled leather covers, plus a bundle of folded blank papers tied with a cloth ribbon. No spiral binding, no wire coils, no modern notebooks. Every broadsheet and page completely blank: no columns, no headlines, no printed lines. The objects stay exactly as they are. Very slow pan right. Preserve the supplied composition and object identities throughout; no new objects or writing. Silent.",
+      "prompt_sha256": "5aa571bafdf02ba052c446d61a9f0b792377aa80ec8dfb33f502f214205c9c55",
+      "provider_video_src": "https://flow.google.com/asb/<redacted>",
+      "raw_bytes": 2034884,
+      "raw_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_clips_v01/P4_07a_lite8s_t01_raw.mp4",
+      "raw_sha256": "7929e9638c68aecd3d1590a2e8bec4f6220b9ce7b3043e18d7bc29d495859468",
+      "reservation_id": "HOS011_J5668_B1_8",
+      "review_status": "PENDING_NON_MAKER_BATCH1_LOOK",
+      "route_ruling": "Chief 22/23/24 Dec J5668 rulings (Lite 5 cr, one take, batch of 8, non-maker look)",
+      "row_id": "P4:07a",
+      "source_inventory": "~/_desk/J5668/KEPT_STILLS_INVENTORY_v01.json",
+      "start_still_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5718_corrected_starts_v02/P4_07a_start_v02.png",
+      "start_still_sha256": "2c558b3b6bb732a9e72a89b9915b32ab44632aa81d7a9f625a79377dfcbaacb3",
+      "state_tag": "t01",
+      "suggested_filename": "Blank_newspapers_and_testimony_o\u2026_59a33485.mp4",
+      "take": "t01",
+      "technical": {
+        "aspect_ratio": 1.7778,
+        "codec": "h264",
+        "decode_ok": true,
+        "duration_s": 8.0,
+        "height": 720,
+        "pix_fmt": "yuv420p",
+        "r_frame_rate": "24/1",
+        "raw_audio_streams": 1,
+        "silent_audio_streams": 0,
+        "silent_bytes": 1882055,
+        "silent_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_clips_v01/P4_07a_lite8s_t01_silent.mp4",
+        "silent_sha256": "d9642bf1944d86fc637d75d62148fcb442a0479b40dd102f57113b2897246e74",
+        "width": 1280
+      },
+      "tile_thumb_src": "https://flow.google.com/asb/<redacted>",
+      "ui": {
+        "account_sha256": "81a01c9d841483f444008cd69e98b26019e032ed75b5e33e17409a76c6525ce9",
+        "aspects": [
+          "16:9"
+        ],
+        "balances": [
+          8895
+        ],
+        "create_count": 1,
+        "durations": [
+          "8s"
+        ],
+        "entitlement_read_at": "2026-12-24T02:13:04+00:00",
+        "host": "flow.google.com",
+        "model_choices": [
+          "Omni 1.2 Flash",
+          "Veo 3.1 - Lite"
+        ],
+        "models": [
+          "Veo 3.1 - Lite"
+        ],
+        "outputs": [
+          "x1"
+        ],
+        "pill": "Veo 3.1 - Lite crop_16_9 8s x1",
+        "prices": [
+          "Generating will use 5 credits"
+        ],
+        "ultra": true
+      },
+      "why": "J5735 accepted prep (prompt trimmed to slow camera only)"
+    },
+    "P4:07b": {
+      "at_utc": "2026-12-24T02:14:30+00:00",
+      "attached_frame": {
+        "approved_sha256": "d90586a1d980bbceaff47de61234ef67e2bebe0c96960034c7e09a87c1a9b6f4",
+        "attached_size": [
+          1376,
+          768
+        ],
+        "attached_src": "https://flow.google.com/asb/<redacted>=s1600-rw",
+        "end_empty": true,
+        "pixel_distance": 0.3108
+      },
+      "attempt": 1,
+      "balance_after": 8885,
+      "balance_before": 8890,
+      "charge_id": "HOS:011:J5668:P4:07b:t01",
+      "chat_url": "https://flow.google.com/project/50cd9bba-f890-4aaa-b37d-b7129beda0d3/chat/9b01e6a5-54cd-497b-8dc5-6158be40aed5",
+      "completed_at_utc": "2026-12-24T02:15:43+00:00",
+      "credits_debited": 5,
+      "credits_expected": 5,
+      "elapsed_s": 70.3,
+      "film": "011",
+      "harvest_method": "context_menu_720p_original",
+      "job": "J5668",
+      "kind": "video_clip",
+      "outcome": "HARVESTED",
+      "part": "04",
+      "prompt": "Stylised 3D animated historical scene, painterly lighting, rich period wood, brass and glass textures. A wooden gavel resting on its round sounding block beside an empty, flattened, worn leather drawstring purse and a few loose blank bills on a law-office table. Every sheet of paper is completely blank cream paper: no writing, no lines, no signatures, no seals, no marks of any kind. The objects stay exactly as they are. Very slow pull back. Preserve the supplied composition and object identities throughout; no new objects or writing. Silent.",
+      "prompt_sha256": "9a1dbaa0e663db00266afc799b1c895aa5d6b9a4eb50ef6b216c99732db66cc6",
+      "provider_video_src": "https://flow.google.com/asb/<redacted>",
+      "raw_bytes": 2312034,
+      "raw_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_clips_v01/P4_07b_lite8s_t01_raw.mp4",
+      "raw_sha256": "a9767f4f05b02c03769e1a3280fa7346fdc83fa6ff50d09f92b0208d7b267b76",
+      "reservation_id": "HOS011_J5668_B1_8",
+      "review_status": "PENDING_NON_MAKER_BATCH1_LOOK",
+      "route_ruling": "Chief 22/23/24 Dec J5668 rulings (Lite 5 cr, one take, batch of 8, non-maker look)",
+      "row_id": "P4:07b",
+      "source_inventory": "~/_desk/J5668/KEPT_STILLS_INVENTORY_v01.json",
+      "start_still_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5718_corrected_starts_v02/P4_07b_start_v02.png",
+      "start_still_sha256": "d90586a1d980bbceaff47de61234ef67e2bebe0c96960034c7e09a87c1a9b6f4",
+      "state_tag": "t01",
+      "suggested_filename": "Wooden_gavel_on_law_office_e05c68d5.mp4",
+      "take": "t01",
+      "technical": {
+        "aspect_ratio": 1.7778,
+        "codec": "h264",
+        "decode_ok": true,
+        "duration_s": 8.0,
+        "height": 720,
+        "pix_fmt": "yuv420p",
+        "r_frame_rate": "24/1",
+        "raw_audio_streams": 1,
+        "silent_audio_streams": 0,
+        "silent_bytes": 2159347,
+        "silent_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_clips_v01/P4_07b_lite8s_t01_silent.mp4",
+        "silent_sha256": "750175f19e63a4640984c5a60898c007556a22fcc35f687c524f1c61050faf71",
+        "width": 1280
+      },
+      "tile_thumb_src": "https://flow.google.com/asb/<redacted>",
+      "ui": {
+        "account_sha256": "81a01c9d841483f444008cd69e98b26019e032ed75b5e33e17409a76c6525ce9",
+        "aspects": [
+          "16:9"
+        ],
+        "balances": [
+          8890
+        ],
+        "create_count": 1,
+        "durations": [
+          "8s"
+        ],
+        "entitlement_read_at": "2026-12-24T02:14:28+00:00",
+        "host": "flow.google.com",
+        "model_choices": [
+          "Omni 1.2 Flash",
+          "Veo 3.1 - Lite"
+        ],
+        "models": [
+          "Veo 3.1 - Lite"
+        ],
+        "outputs": [
+          "x1"
+        ],
+        "pill": "Veo 3.1 - Lite crop_16_9 8s x1",
+        "prices": [
+          "Generating will use 5 credits"
+        ],
+        "ultra": true
+      },
+      "why": "J5735 accepted prep (prompt trimmed to slow camera only)"
+    }
+  },
+  "rows_with_clips": 8,
+  "updated_at_utc": "2026-12-24T02:15:44+00:00"
+}
