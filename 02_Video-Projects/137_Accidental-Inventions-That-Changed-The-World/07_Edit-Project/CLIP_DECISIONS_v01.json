@@ -1,0 +1,3660 @@
+{
+ "film": "137",
+ "job": "J6901",
+ "reviewer": "claudecode (non-maker: clips minted by gemini under J6900)",
+ "at": "2026-12-24",
+ "method": "Dense frame sheets at 4 fps over each used window (0 to hold_s+0.25 s) beside the spoken line and the CHIEF_ROW_CHANGES_v02 prompt, plus 24 fps frame-difference and luma metrics for frozen frames and flicker. Five sheet reviewers split by part; lead checked every FIX and the two metric-spike rows (full 0-8 s sheets), overturning 5. Still frames only: no moving-video playback was perceived.",
+ "source_manifest": "CLIPS_MANIFEST_v01.json (HOS PR #1316, 443fb8bd, sha256 dfb105c2...)",
+ "metrics_summary": {
+  "frozen_runs": 0,
+  "luma_flicker_rows": [
+   "S02:R1"
+  ],
+  "spike_rows": [
+   "P1:05a",
+   "S02:R1"
+  ]
+ },
+ "required_checks": {
+  "lighting_shift_rows": {
+   "P2:05.2": "KEEP",
+   "P3:03d.2": "FIX",
+   "P4:03.1": "KEEP",
+   "P4:03.3": "FIX",
+   "P4:04d.2": "FIX"
+  },
+  "S02:R1": "Lead check (full 0-8 s 2 fps sheet): whole page lifts with the note 0.75-1.25 s (the metric spike); from 1.5 s to 8.0 s the book is flat and only the note corner trembles. t02 already used its one retry, so trim in at 1.5 s: use 1.5-4.66 s.",
+  "shorts_9x16_full_bleed": {
+   "S01:R1": "KEEP",
+   "S01:R3": "FIX",
+   "S01:R4": "KEEP",
+   "S02:R1": "KEEP",
+   "S02:R3": "KEEP",
+   "S02:R4": "KEEP"
+  }
+ },
+ "counts": {
+  "clips_reviewed": 128,
+  "keep": 106,
+  "fix": 22,
+  "fix_edit_only": 2,
+  "fix_retry_same_still": 17,
+  "fix_new_still": 3,
+  "retry_credits": 100,
+  "credits_spent_before": 675,
+  "credits_after_retries": 775,
+  "cap": 800,
+  "gbp": 0,
+  "generated": 0
+ },
+ "rows": {
+  "P1:01": {
+   "row": "P1:01",
+   "take": "t01",
+   "use_s": 5.92,
+   "verdict": "KEEP",
+   "clean_s": [
+    0,
+    5.92
+   ],
+   "notes": "Hand, circuit and oscilloscope hold still under a slow push-in; golden heartbeat trace pulses on the green screen with steady light. The trace repeats several beats rather than one single pulse, which suits the heart line.",
+   "metrics": {
+    "n": 192,
+    "med_diff": 1.07,
+    "max_diff": 1.322,
+    "frozen_frames": 0,
+    "longest_frozen_run": 0,
+    "spikes_s": [],
+    "max_luma_step": 0.48,
+    "luma_range": [
+     67.3,
+     70.9
+    ]
+   },
+   "use_window_s": [
+    0,
+    5.92
+   ]
+  },
+  "P1:02.1": {
+   "row": "P1:02.1",
+   "take": "t01",
+   "use_s": 4.56,
+   "verdict": "KEEP",
+   "clean_s": [
+    0,
+    4.56
+   ],
+   "notes": "Smooth lateral glide from breadboard to blank notebook with pen staying put; golden pulse repeats on screen, no text, stable light. Pliers entering frame right at 4.0 s are parallax, not a pop.",
+   "metrics": {
+    "n": 192,
+    "med_diff": 1.854,
+    "max_diff": 2.119,
+    "frozen_frames": 0,
+    "longest_frozen_run": 0,
+    "spikes_s": [],
+    "max_luma_step": 0.39,
+    "luma_range": [
+     75.5,
+     77.3
+    ]
+   },
+   "use_window_s": [
+    0,
+    4.56
+   ]
+  },
+  "P1:02.2": {
+   "row": "P1:02.2",
+   "take": "t01",
+   "use_s": 4.63,
+   "verdict": "KEEP",
+   "clean_s": [
+    0,
+    4.63
+   ],
+   "notes": "Engineer leans at the oscilloscope with hand flat on bench throughout; face and bow tie consistent. From ~2.5 s he turns his head toward camera and smiles (more than the single blink asked), but no prop or hand fault.",
+   "metrics": {
+    "n": 192,
+    "med_diff": 0.773,
+    "max_diff": 1.212,
+    "frozen_frames": 0,
+    "longest_frozen_run": 0,
+    "spikes_s": [],
+    "max_luma_step": 0.34,
+    "luma_range": [
+     56.4,
+     58.4
+    ]
+   },
+   "use_window_s": [
+    0,
+    4.63
+   ]
+  },
+  "P1:03.1": {
+   "row": "P1:03.1",
+   "take": "t01",
+   "use_s": 4.71,
+   "verdict": "KEEP",
+   "clean_s": [
+    0,
+    4.71
+   ],
+   "notes": "Circuit, small stove and cracked-but-whole flask stay fixed while steam rises under a slow track; crack pattern consistent, no text, stable light.",
+   "metrics": {
+    "n": 192,
+    "med_diff": 2.056,
+    "max_diff": 3.332,
+    "frozen_frames": 0,
+    "longest_frozen_run": 0,
+    "spikes_s": [],
+    "max_luma_step": 0.5,
+    "luma_range": [
+     80.5,
+     83.9
+    ]
+   },
+   "use_window_s": [
+    0,
+    4.71
+   ]
+  },
+  "P1:03.2": {
+   "row": "P1:03.2",
+   "take": "t01",
+   "use_s": 4.06,
+   "verdict": "KEEP",
+   "clean_s": [
+    0,
+    4.06
+   ],
+   "notes": "Petri dish with blue-green mould and the yellow square on the open book stay put under a slow track right; no text, steady light.",
+   "metrics": {
+    "n": 192,
+    "med_diff": 2.879,
+    "max_diff": 3.13,
+    "frozen_frames": 0,
+    "longest_frozen_run": 0,
+    "spikes_s": [],
+    "max_luma_step": 0.34,
+    "luma_range": [
+     107.2,
+     109.3
+    ]
+   },
+   "use_window_s": [
+    0,
+    4.06
+   ]
+  },
+  "P1:04.1": {
+   "row": "P1:04.1",
+   "take": "t01",
+   "use_s": 5.7,
+   "verdict": "KEEP",
+   "clean_s": [
+    0,
+    5.7
+   ],
+   "notes": "Close on the curved screen: golden spike holds 0-3.0 s, settles to flat by 3.5 s, a small second blip 4.0-4.25 s, then flat baseline to 5.75 s. No props or text, stable luma.",
+   "metrics": {
+    "n": 192,
+    "med_diff": 0.562,
+    "max_diff": 0.854,
+    "frozen_frames": 0,
+    "longest_frozen_run": 0,
+    "spikes_s": [],
+    "max_luma_step": 0.46,
+    "luma_range": [
+     57.8,
+     61.2
+    ]
+   },
+   "use_window_s": [
+    0,
+    5.7
+   ]
+  },
+  "P1:04.2": {
+   "row": "P1:04.2",
+   "take": "t01",
+   "use_s": 4.74,
+   "verdict": "KEEP",
+   "clean_s": [
+    0,
+    4.74
+   ],
+   "notes": "Engineer with glasses and bow tie beside the glowing scope, hands hovering still above the bench; face consistent with glints on glasses, slow push-in, steady light.",
+   "metrics": {
+    "n": 192,
+    "med_diff": 1.89,
+    "max_diff": 2.754,
+    "frozen_frames": 0,
+    "longest_frozen_run": 0,
+    "spikes_s": [],
+    "max_luma_step": 0.49,
+    "luma_range": [
+     58.7,
+     63.2
+    ]
+   },
+   "use_window_s": [
+    0,
+    4.74
+   ]
+  },
+  "P1:04.3": {
+   "row": "P1:04.3",
+   "take": "t01",
+   "use_s": 4.11,
+   "verdict": "KEEP",
+   "clean_s": [
+    0,
+    4.11
+   ],
+   "notes": "Oscilloscope with flat baseline and a crisp spike under a slow side dolly; nothing else moves, stable light.",
+   "metrics": {
+    "n": 192,
+    "med_diff": 3.093,
+    "max_diff": 3.805,
+    "frozen_frames": 0,
+    "longest_frozen_run": 0,
+    "spikes_s": [],
+    "max_luma_step": 0.4,
+    "luma_range": [
+     72.6,
+     75.0
+    ]
+   },
+   "use_window_s": [
+    0,
+    4.11
+   ]
+  },
+  "P1:04a.1": {
+   "row": "P1:04a.1",
+   "take": "t01",
+   "use_s": 4.04,
+   "verdict": "FIX",
+   "clean_s": [
+    0,
+    2.5
+   ],
+   "notes": "Engineer leans over the brass oscillator and glances across the bench; face consistent, but his right hand leaves the oscillator and goes to the stethoscope.",
+   "metrics": {
+    "n": 192,
+    "med_diff": 1.082,
+    "max_diff": 2.118,
+    "frozen_frames": 0,
+    "longest_frozen_run": 0,
+    "spikes_s": [],
+    "max_luma_step": 0.44,
+    "luma_range": [
+     82.7,
+     86.1
+    ]
+   },
+   "fault": "Hand handles a prop against the shot: from ~2.5 s his right hand moves off the oscillator and grips the stethoscope chestpiece 3.0-4.0 s (only a glance was asked).",
+   "fix_type": "retry_same_still",
+   "fix": "Retry from same still, prompt adds: both hands stay resting flat on the bench the whole shot; only his eyes and head turn from the oscillator to the stethoscope; the stethoscope is never touched.",
+   "credits": 5
+  },
+  "P1:04a.2": {
+   "row": "P1:04a.2",
+   "take": "t01",
+   "use_s": 4.04,
+   "verdict": "KEEP",
+   "clean_s": [
+    0,
+    4.04
+   ],
+   "notes": "Hands hold the soldering iron on the circuit board while thin smoke rises; iron and stethoscope stay in place, steady light.",
+   "metrics": {
+    "n": 192,
+    "med_diff": 1.491,
+    "max_diff": 2.539,
+    "frozen_frames": 0,
+    "longest_frozen_run": 0,
+    "spikes_s": [],
+    "max_luma_step": 0.45,
+    "luma_range": [
+     60.7,
+     63.7
+    ]
+   },
+   "use_window_s": [
+    0,
+    4.04
+   ]
+  },
+  "P1:04b.1": {
+   "row": "P1:04b.1",
+   "take": "t01",
+   "use_s": 5.49,
+   "verdict": "KEEP",
+   "clean_s": [
+    0,
+    5.49
+   ],
+   "notes": "Hand rests beside the closed wooden parts tray, lid stays closed, slow push-in; only slight finger settling, dark scope screen, stable light.",
+   "metrics": {
+    "n": 192,
+    "med_diff": 1.47,
+    "max_diff": 2.122,
+    "frozen_frames": 0,
+    "longest_frozen_run": 0,
+    "spikes_s": [],
+    "max_luma_step": 0.51,
+    "luma_range": [
+     67.8,
+     71.2
+    ]
+   },
+   "use_window_s": [
+    0,
+    5.49
+   ]
+  },
+  "P1:04c.1": {
+   "row": "P1:04c.1",
+   "take": "t01",
+   "use_s": 4.03,
+   "verdict": "KEEP",
+   "clean_s": [
+    0,
+    4.03
+   ],
+   "notes": "Hand sits on the black toggle switch (a grip rather than a thumb just above, as in the start frame) and does not flip it; slow push-in, dark scope, steady light.",
+   "metrics": {
+    "n": 192,
+    "med_diff": 1.036,
+    "max_diff": 1.881,
+    "frozen_frames": 0,
+    "longest_frozen_run": 0,
+    "spikes_s": [],
+    "max_luma_step": 0.43,
+    "luma_range": [
+     45.9,
+     47.4
+    ]
+   },
+   "use_window_s": [
+    0,
+    4.03
+   ]
+  },
+  "P1:04c.2": {
+   "row": "P1:04c.2",
+   "take": "t01",
+   "use_s": 4.0,
+   "verdict": "FIX",
+   "clean_s": [
+    0.25,
+    0.75
+   ],
+   "notes": "Switch, transistor casing and dark scope under a slow push-in, but the toggle lever changes angle between frames.",
+   "metrics": {
+    "n": 192,
+    "med_diff": 2.326,
+    "max_diff": 3.144,
+    "frozen_frames": 0,
+    "longest_frozen_run": 0,
+    "spikes_s": [],
+    "max_luma_step": 0.57,
+    "luma_range": [
+     70.3,
+     76.5
+    ]
+   },
+   "fault": "Prop moves/pops: toggle lever is tilted at 0.0 s, upright at 0.25-0.75 s, tilted left at 1.25 s, leans the other way ~2.5 s and back by 3.0 s, despite 'nothing moves'.",
+   "fix_type": "retry_same_still",
+   "fix": "Retry from same still, prompt adds: the toggle switch lever is locked rigid in the down position and never moves or changes angle.",
+   "credits": 5
+  },
+  "P1:04d": {
+   "row": "P1:04d",
+   "take": "t01",
+   "use_s": 4.01,
+   "verdict": "FIX",
+   "clean_s": [
+    0.5,
+    4.25
+   ],
+   "notes": "Scope pulse with floating heart and a starburst contraction at 2.75-3.0 s, but the heart changes form at the start and smoke appears.",
+   "metrics": {
+    "n": 192,
+    "med_diff": 0.845,
+    "max_diff": 1.348,
+    "frozen_frames": 0,
+    "longest_frozen_run": 0,
+    "spikes_s": [],
+    "max_luma_step": 0.62,
+    "luma_range": [
+     68.8,
+     71.9
+    ]
+   },
+   "fault": "Morph and new objects: the heart morphs from a smooth valentine shape at 0.0 s into an anatomical heart by 0.25-0.5 s, and smoke wisps appear on the right from ~0.75 s to the end.",
+   "fix_type": "retry_same_still",
+   "fix": "Retry from same still, prompt adds: the heart keeps exactly the same simple stylised shape from first to last frame (never becomes anatomical); no smoke, steam or wisps anywhere.",
+   "credits": 5
+  },
+  "P1:05": {
+   "row": "P1:05",
+   "take": "t01",
+   "use_s": 5.32,
+   "verdict": "KEEP",
+   "clean_s": [
+    0,
+    5.32
+   ],
+   "notes": "Two surgeons and the engineer in bow ties and white coats lean over the amber pacemaker beside the pulsing green trace; faces and hands stay consistent during the gentle arc.",
+   "metrics": {
+    "n": 192,
+    "med_diff": 0.915,
+    "max_diff": 1.457,
+    "frozen_frames": 0,
+    "longest_frozen_run": 0,
+    "spikes_s": [],
+    "max_luma_step": 0.4,
+    "luma_range": [
+     86.1,
+     88.0
+    ]
+   },
+   "use_window_s": [
+    0,
+    5.32
+   ]
+  },
+  "P1:05a": {
+   "row": "P1:05a",
+   "take": "t01",
+   "use_s": 5.75,
+   "verdict": "FIX",
+   "clean_s": [
+    0,
+    4.75
+   ],
+   "notes": "Low-angle track past the TV-sized cabinet on its trolley is clean to ~4.75 s; metric spikes 4.83-5.21 s line up with a camera lurch.",
+   "metrics": {
+    "n": 192,
+    "med_diff": 2.602,
+    "max_diff": 12.263,
+    "frozen_frames": 0,
+    "longest_frozen_run": 0,
+    "spikes_s": [
+     4.83,
+     4.88,
+     4.92,
+     4.96,
+     5.0,
+     5.04,
+     5.08,
+     5.12,
+     5.17,
+     5.21
+    ],
+    "max_luma_step": 0.94,
+    "luma_range": [
+     93.1,
+     115.0
+    ]
+   },
+   "fault": "Camera lurches 4.8-5.2 s: the move suddenly speeds up, the cabinet swings close and slides out of frame right, and the corridor brightens (luma 93-115).",
+   "fix_type": "edit",
+   "fix": "Edit only, 0 cr: use 0-4.75 s retimed to 5.75 s (setpts 1.21x); the tracking move lurches past the trolley from 4.8 s.",
+   "credits": 0
+  },
+  "P1:05b": {
+   "row": "P1:05b",
+   "take": "t01",
+   "use_s": 5.51,
+   "verdict": "KEEP",
+   "clean_s": [
+    0,
+    5.51
+   ],
+   "notes": "Dog sleeps under the wool blanket, amber prototype stays on the steel tray, gentle push-in past the tray to the dog; steady light.",
+   "metrics": {
+    "n": 192,
+    "med_diff": 3.527,
+    "max_diff": 4.209,
+    "frozen_frames": 0,
+    "longest_frozen_run": 0,
+    "spikes_s": [],
+    "max_luma_step": 0.62,
+    "luma_range": [
+     99.6,
+     106.7
+    ]
+   },
+   "use_window_s": [
+    0,
+    5.51
+   ]
+  },
+  "P1:06.1": {
+   "row": "P1:06.1",
+   "take": "t01",
+   "use_s": 4.67,
+   "verdict": "KEEP",
+   "clean_s": [
+    0,
+    4.67
+   ],
+   "notes": "Engineer and surgeon in caps and masks stand by the draped table looking at the small round pacemaker on the tray; hands rest at the tray edge with only minor settling, slow push-in.",
+   "metrics": {
+    "n": 192,
+    "med_diff": 1.106,
+    "max_diff": 1.405,
+    "frozen_frames": 0,
+    "longest_frozen_run": 0,
+    "spikes_s": [],
+    "max_luma_step": 0.72,
+    "luma_range": [
+     71.5,
+     82.4
+    ]
+   },
+   "use_window_s": [
+    0,
+    4.67
+   ]
+  },
+  "P1:06.2": {
+   "row": "P1:06.2",
+   "take": "t01",
+   "use_s": 4.91,
+   "verdict": "FIX",
+   "clean_s": [
+    0,
+    2.0
+   ],
+   "notes": "Gloved hands hold the flat round pacemaker still under the theatre lamp; the surgeon behind raises a hand to his face.",
+   "metrics": {
+    "n": 192,
+    "med_diff": 1.182,
+    "max_diff": 1.852,
+    "frozen_frames": 0,
+    "longest_frozen_run": 0,
+    "spikes_s": [],
+    "max_luma_step": 0.46,
+    "luma_range": [
+     68.8,
+     72.3
+    ]
+   },
+   "fault": "Hand moves against the shot: surgeon lifts his hand to his masked chin 2.25-4.25 s (only one nod was asked).",
+   "fix_type": "retry_same_still",
+   "fix": "Retry from same still, prompt adds: the surgeon's arms stay down out of frame; his only motion is one slow nod.",
+   "credits": 5
+  },
+  "P1:06.3": {
+   "row": "P1:06.3",
+   "take": "t01",
+   "use_s": 4.06,
+   "verdict": "FIX",
+   "clean_s": [
+    0,
+    0
+   ],
+   "notes": "Pacemaker and copper charging ring on the tray, but the indicator is a clear Edison bulb that pops larger at 0.25 s and then glows brighter.",
+   "metrics": {
+    "n": 192,
+    "med_diff": 0.831,
+    "max_diff": 1.304,
+    "frozen_frames": 0,
+    "longest_frozen_run": 0,
+    "spikes_s": [],
+    "max_luma_step": 0.87,
+    "luma_range": [
+     90.6,
+     98.1
+    ]
+   },
+   "fault": "Contradicts shot and spoken line: the lamp pops from small to large between 0.0 and 0.25 s and then lights up brighter to 4.0 s instead of dimming and going out ('failed after three hours').",
+   "fix_type": "retry_same_still",
+   "fix": "Retry from same still, prompt adds: the small plain indicator lamp starts lit and slowly dims to fully dark by 3 s; its size and shape never change.",
+   "credits": 5
+  },
+  "P1:06a.1": {
+   "row": "P1:06a.1",
+   "take": "t01",
+   "use_s": 4.11,
+   "verdict": "KEEP",
+   "clean_s": [
+    0,
+    4.11
+   ],
+   "notes": "Gloved palm holds the translucent amber pacemaker with silver cells under a slow push-in; slight finger flex only, cell count and casing consistent.",
+   "metrics": {
+    "n": 192,
+    "med_diff": 1.301,
+    "max_diff": 1.997,
+    "frozen_frames": 0,
+    "longest_frozen_run": 0,
+    "spikes_s": [],
+    "max_luma_step": 0.51,
+    "luma_range": [
+     82.6,
+     93.3
+    ]
+   },
+   "use_window_s": [
+    0,
+    4.11
+   ]
+  },
+  "P1:06a.2": {
+   "row": "P1:06a.2",
+   "take": "t01",
+   "use_s": 4.28,
+   "verdict": "KEEP",
+   "clean_s": [
+    0,
+    4.28
+   ],
+   "notes": "Sealed gold pacemaker and coiled leads rest on folded green cloth while the golden pulse beats on the monitor during a slow arc; no props move.",
+   "metrics": {
+    "n": 192,
+    "med_diff": 0.913,
+    "max_diff": 1.177,
+    "frozen_frames": 0,
+    "longest_frozen_run": 0,
+    "spikes_s": [],
+    "max_luma_step": 0.4,
+    "luma_range": [
+     87.3,
+     89.8
+    ]
+   },
+   "use_window_s": [
+    0,
+    4.28
+   ]
+  },
+  "P1:06a.3": {
+   "row": "P1:06a.3",
+   "take": "t01",
+   "use_s": 4.09,
+   "verdict": "KEEP",
+   "clean_s": [
+    0,
+    4.09
+   ],
+   "notes": "Smiling elderly man in armchair holds teacup in lap beside two surgeons in white coats; faces consistent through the gentle dolly, sunlit and stable.",
+   "metrics": {
+    "n": 192,
+    "med_diff": 0.402,
+    "max_diff": 0.603,
+    "frozen_frames": 0,
+    "longest_frozen_run": 0,
+    "spikes_s": [],
+    "max_luma_step": 0.29,
+    "luma_range": [
+     106.1,
+     107.4
+    ]
+   },
+   "use_window_s": [
+    0,
+    4.09
+   ]
+  },
+  "P1:06a.4": {
+   "row": "P1:06a.4",
+   "take": "t01",
+   "use_s": 5.03,
+   "verdict": "FIX",
+   "clean_s": [
+    0,
+    0
+   ],
+   "notes": "Autumn porch with an empty rocking chair, coat and steaming teacup under a slow pull-back; no elderly man appears anywhere in 0-5.0 s.",
+   "metrics": {
+    "n": 192,
+    "med_diff": 3.896,
+    "max_diff": 4.736,
+    "frozen_frames": 0,
+    "longest_frozen_run": 0,
+    "spikes_s": [],
+    "max_luma_step": 0.57,
+    "luma_range": [
+     99.9,
+     104.5
+    ]
+   },
+   "fault": "Contradicts shot: the elderly man walking beside the fence is missing for the whole clip; an empty chair reads as his death, against 'who lived another two years'.",
+   "fix_type": "new_still_then_clip",
+   "fix": "New 0-cr start still first (the kept still has no man: empty porch, chair and coat read as his death, against 'who lived another two years'), showing the elderly man walking beside the fence; non-maker still check; then one 5-cr clip.",
+   "credits": 5
+  },
+  "P1:06b": {
+   "row": "P1:06b",
+   "take": "t01",
+   "use_s": 5.23,
+   "verdict": "KEEP",
+   "clean_s": [
+    0,
+    5.23
+   ],
+   "notes": "Dusk workshop: rubber coat on peg, worn boots, leather purse and twine on the bench under a slow creeping push; nothing moves, steady light.",
+   "metrics": {
+    "n": 192,
+    "med_diff": 1.708,
+    "max_diff": 2.49,
+    "frozen_frames": 0,
+    "longest_frozen_run": 0,
+    "spikes_s": [],
+    "max_luma_step": 0.43,
+    "luma_range": [
+     47.3,
+     52.4
+    ]
+   },
+   "use_window_s": [
+    0,
+    5.23
+   ]
+  },
+  "P2:01a": {
+   "row": "P2:01a",
+   "take": "t01",
+   "use_s": 5.98,
+   "verdict": "KEEP",
+   "clean_s": [
+    0,
+    5.98
+   ],
+   "notes": "Shopfront with rubber coats on forms behind glass holds steady; townsfolk stroll past, and one top-hatted man walks up into the right foreground (about 3.5-5.5 s) and leaves frame. No popping, no readable text, light is steady.",
+   "metrics": {
+    "n": 192,
+    "med_diff": 2.606,
+    "max_diff": 5.566,
+    "frozen_frames": 0,
+    "longest_frozen_run": 0,
+    "spikes_s": [],
+    "max_luma_step": 0.83,
+    "luma_range": [
+     95.4,
+     103.2
+    ]
+   },
+   "use_window_s": [
+    0,
+    5.98
+   ]
+  },
+  "P2:01b": {
+   "row": "P2:01b",
+   "take": "t01",
+   "use_s": 4.0,
+   "verdict": "FIX",
+   "clean_s": [
+    0,
+    2.25
+   ],
+   "notes": "Coat sags by the window while the tilt goes down. One amber drop falls (1.0-1.5 s) and lands on the floorboards, then the spot shrinks and is gone by about 2.5 s while a second drop forms at the hem (2.25-4.0 s).",
+   "metrics": {
+    "n": 192,
+    "med_diff": 4.282,
+    "max_diff": 5.887,
+    "frozen_frames": 0,
+    "longest_frozen_run": 0,
+    "spikes_s": [],
+    "max_luma_step": 0.51,
+    "luma_range": [
+     73.1,
+     75.0
+    ]
+   },
+   "fault": "The amber spot from the drop vanishes from the floorboards at about 2.25-2.5 s (a disappearing prop), and a second drop forms, against 'one slow drop'. The clean window 0-2.25 s is shorter than use_s 4.0.",
+   "fix_type": "retry_same_still",
+   "fix": "Retry from the same still. Prompt adds: 'the single amber drop lands and stays as a small glossy amber spot on the floorboards until the final frame; no second drop forms.'",
+   "credits": 5
+  },
+  "P2:01c": {
+   "row": "P2:01c",
+   "take": "t01",
+   "use_s": 4.08,
+   "verdict": "KEEP",
+   "clean_s": [
+    0,
+    4.08
+   ],
+   "notes": "Frozen cracked sleeve on a peg with a slow push. Cracks stay consistent, frost glitters, light is stable, nothing pops.",
+   "metrics": {
+    "n": 192,
+    "med_diff": 2.036,
+    "max_diff": 2.432,
+    "frozen_frames": 0,
+    "longest_frozen_run": 0,
+    "spikes_s": [],
+    "max_luma_step": 0.61,
+    "luma_range": [
+     97.5,
+     104.2
+    ]
+   },
+   "use_window_s": [
+    0,
+    4.08
+   ]
+  },
+  "P2:02": {
+   "row": "P2:02",
+   "take": "t01",
+   "use_s": 5.78,
+   "verdict": "KEEP",
+   "clean_s": [
+    0,
+    5.78
+   ],
+   "notes": "Inventor rests both hands on a grey rubber lump the whole time; steam rises from the stove. Face is stable, the jars hold their places, no text.",
+   "metrics": {
+    "n": 192,
+    "med_diff": 1.063,
+    "max_diff": 1.265,
+    "frozen_frames": 0,
+    "longest_frozen_run": 0,
+    "spikes_s": [],
+    "max_luma_step": 0.47,
+    "luma_range": [
+     44.5,
+     47.4
+    ]
+   },
+   "use_window_s": [
+    0,
+    5.78
+   ]
+  },
+  "P2:02a.1": {
+   "row": "P2:02a.1",
+   "take": "t01",
+   "use_s": 5.96,
+   "verdict": "KEEP",
+   "clean_s": [
+    0,
+    5.96
+   ],
+   "notes": "Side dolly along jars, bottles and rubber lumps; vapour rises from the flask. Props stay put and light is stable.",
+   "metrics": {
+    "n": 192,
+    "med_diff": 4.587,
+    "max_diff": 5.277,
+    "frozen_frames": 0,
+    "longest_frozen_run": 0,
+    "spikes_s": [],
+    "max_luma_step": 0.6,
+    "luma_range": [
+     81.3,
+     90.8
+    ]
+   },
+   "use_window_s": [
+    0,
+    5.96
+   ]
+  },
+  "P2:02a.2": {
+   "row": "P2:02a.2",
+   "take": "t01",
+   "use_s": 4.87,
+   "verdict": "KEEP",
+   "clean_s": [
+    0,
+    4.87
+   ],
+   "notes": "Inventor on a bench in a stone cell with bars in the foreground as the camera pans; his head stays lowered. Face and pose are steady, no flicker.",
+   "metrics": {
+    "n": 192,
+    "med_diff": 0.763,
+    "max_diff": 1.49,
+    "frozen_frames": 0,
+    "longest_frozen_run": 0,
+    "spikes_s": [],
+    "max_luma_step": 0.56,
+    "luma_range": [
+     36.5,
+     41.2
+    ]
+   },
+   "use_window_s": [
+    0,
+    4.87
+   ]
+  },
+  "P2:02b.1": {
+   "row": "P2:02b.1",
+   "take": "t01",
+   "use_s": 4.59,
+   "verdict": "KEEP",
+   "clean_s": [
+    0,
+    4.59
+   ],
+   "notes": "Snowy clapboard workshop at dusk with lit windows; smoke drifts from the chimney during a slow push. Stable.",
+   "metrics": {
+    "n": 192,
+    "med_diff": 1.473,
+    "max_diff": 1.705,
+    "frozen_frames": 0,
+    "longest_frozen_run": 0,
+    "spikes_s": [],
+    "max_luma_step": 0.49,
+    "luma_range": [
+     86.8,
+     92.1
+    ]
+   },
+   "use_window_s": [
+    0,
+    4.59
+   ]
+  },
+  "P2:02b.2": {
+   "row": "P2:02b.2",
+   "take": "t01",
+   "use_s": 5.25,
+   "verdict": "KEEP",
+   "clean_s": [
+    0,
+    5.25
+   ],
+   "notes": "Inventor holds the strip over the stove while steam builds a lot (fills the left side by 4.5-5.25 s). The strip flexes a little but stays in hand. Face is steady, no text.",
+   "metrics": {
+    "n": 192,
+    "med_diff": 1.277,
+    "max_diff": 2.262,
+    "frozen_frames": 0,
+    "longest_frozen_run": 0,
+    "spikes_s": [],
+    "max_luma_step": 0.56,
+    "luma_range": [
+     60.2,
+     70.0
+    ]
+   },
+   "use_window_s": [
+    0,
+    5.25
+   ]
+  },
+  "P2:03.1": {
+   "row": "P2:03.1",
+   "take": "t01",
+   "use_s": 4.8,
+   "verdict": "KEEP",
+   "clean_s": [
+    0,
+    4.8
+   ],
+   "notes": "Dolly along trays of test strips by a brick oven, with heat shimmer and smoke at the top. Props steady, light stable.",
+   "metrics": {
+    "n": 192,
+    "med_diff": 1.443,
+    "max_diff": 1.818,
+    "frozen_frames": 0,
+    "longest_frozen_run": 0,
+    "spikes_s": [],
+    "max_luma_step": 0.4,
+    "luma_range": [
+     78.6,
+     81.1
+    ]
+   },
+   "use_window_s": [
+    0,
+    4.8
+   ]
+  },
+  "P2:03.2": {
+   "row": "P2:03.2",
+   "take": "t01",
+   "use_s": 5.14,
+   "verdict": "KEEP",
+   "clean_s": [
+    0,
+    5.14
+   ],
+   "notes": "Close push into the oven: strips on the rack, door ajar, glow breathing. A blurred foreground hearth brick slides in at the bottom right from about 2.0 s as parallax from the push (not a popping prop). max_luma_step 1.23 is below 1.5 and frame brightness looks steady.",
+   "metrics": {
+    "n": 192,
+    "med_diff": 3.965,
+    "max_diff": 5.07,
+    "frozen_frames": 0,
+    "longest_frozen_run": 0,
+    "spikes_s": [],
+    "max_luma_step": 1.23,
+    "luma_range": [
+     55.2,
+     63.3
+    ]
+   },
+   "use_window_s": [
+    0,
+    5.14
+   ]
+  },
+  "P2:03.3": {
+   "row": "P2:03.3",
+   "take": "t01",
+   "use_s": 4.88,
+   "verdict": "KEEP",
+   "clean_s": [
+    0,
+    4.88
+   ],
+   "notes": "Copper kettle steams beside the iron chamber during a slow glide. Stable, no text on the chamber.",
+   "metrics": {
+    "n": 192,
+    "med_diff": 3.761,
+    "max_diff": 4.654,
+    "frozen_frames": 0,
+    "longest_frozen_run": 0,
+    "spikes_s": [],
+    "max_luma_step": 0.49,
+    "luma_range": [
+     45.3,
+     49.8
+    ]
+   },
+   "use_window_s": [
+    0,
+    4.88
+   ]
+  },
+  "P2:03.4": {
+   "row": "P2:03.4",
+   "take": "t01",
+   "use_s": 4.6,
+   "verdict": "KEEP",
+   "clean_s": [
+    0,
+    4.6
+   ],
+   "notes": "Top-down view of two plates: the raw strip puddle spreads slightly and the dark strip stays firm. Stable.",
+   "metrics": {
+    "n": 192,
+    "med_diff": 1.254,
+    "max_diff": 1.394,
+    "frozen_frames": 0,
+    "longest_frozen_run": 0,
+    "spikes_s": [],
+    "max_luma_step": 0.45,
+    "luma_range": [
+     61.1,
+     63.0
+    ]
+   },
+   "use_window_s": [
+    0,
+    4.6
+   ]
+  },
+  "P2:03.5": {
+   "row": "P2:03.5",
+   "take": "t01",
+   "use_s": 4.22,
+   "verdict": "KEEP",
+   "clean_s": [
+    0,
+    4.22
+   ],
+   "notes": "Dark rubber strip beside a folded leather apron on the bench, with slow camera drift. Nothing moves or changes.",
+   "metrics": {
+    "n": 192,
+    "med_diff": 2.037,
+    "max_diff": 2.511,
+    "frozen_frames": 0,
+    "longest_frozen_run": 0,
+    "spikes_s": [],
+    "max_luma_step": 0.42,
+    "luma_range": [
+     68.9,
+     71.2
+    ]
+   },
+   "use_window_s": [
+    0,
+    4.22
+   ]
+  },
+  "P2:03.6": {
+   "row": "P2:03.6",
+   "take": "t01",
+   "use_s": 5.91,
+   "verdict": "KEEP",
+   "clean_s": [
+    0,
+    5.91
+   ],
+   "notes": "Rolled parchment, burgundy ribbon and a blank red seal beside a rubber swatch during a slow push. No readable text or numbers, stable.",
+   "metrics": {
+    "n": 192,
+    "med_diff": 1.221,
+    "max_diff": 1.528,
+    "frozen_frames": 0,
+    "longest_frozen_run": 0,
+    "spikes_s": [],
+    "max_luma_step": 0.55,
+    "luma_range": [
+     89.1,
+     93.9
+    ]
+   },
+   "use_window_s": [
+    0,
+    5.91
+   ]
+  },
+  "P2:03a": {
+   "row": "P2:03a",
+   "take": "t01",
+   "use_s": 5.87,
+   "verdict": "KEEP",
+   "clean_s": [
+    0,
+    5.87
+   ],
+   "notes": "Sulfur-dusted rubber ribbon on the hot stove top as smoke wisps curl up. Ribbon shape is stable, no flicker.",
+   "metrics": {
+    "n": 192,
+    "med_diff": 2.292,
+    "max_diff": 3.074,
+    "frozen_frames": 0,
+    "longest_frozen_run": 0,
+    "spikes_s": [],
+    "max_luma_step": 0.51,
+    "luma_range": [
+     76.2,
+     81.0
+    ]
+   },
+   "use_window_s": [
+    0,
+    5.87
+   ]
+  },
+  "P2:03b.1": {
+   "row": "P2:03b.1",
+   "take": "t01",
+   "use_s": 4.14,
+   "verdict": "KEEP",
+   "clean_s": [
+    0,
+    4.14
+   ],
+   "notes": "Charred rubber ring scrap on a red-hot stove lid during a macro push, with faint smoke and a few sparks. Scrap shape holds, nothing melts or pops.",
+   "metrics": {
+    "n": 192,
+    "med_diff": 4.979,
+    "max_diff": 6.198,
+    "frozen_frames": 0,
+    "longest_frozen_run": 0,
+    "spikes_s": [],
+    "max_luma_step": 0.58,
+    "luma_range": [
+     66.9,
+     74.0
+    ]
+   },
+   "use_window_s": [
+    0,
+    4.14
+   ]
+  },
+  "P2:03b.2": {
+   "row": "P2:03b.2",
+   "take": "t01",
+   "use_s": 4.94,
+   "verdict": "KEEP",
+   "clean_s": [
+    0,
+    4.94
+   ],
+   "notes": "Dark strip nailed to a frosted doorframe at night during a slow close push. Frost glitters, strip and nail stay put.",
+   "metrics": {
+    "n": 192,
+    "med_diff": 1.181,
+    "max_diff": 2.211,
+    "frozen_frames": 0,
+    "longest_frozen_run": 0,
+    "spikes_s": [],
+    "max_luma_step": 0.48,
+    "luma_range": [
+     56.4,
+     60.4
+    ]
+   },
+   "use_window_s": [
+    0,
+    4.94
+   ]
+  },
+  "P2:04.1": {
+   "row": "P2:04.1",
+   "take": "t01",
+   "use_s": 4.56,
+   "verdict": "KEEP",
+   "clean_s": [
+    0,
+    4.56
+   ],
+   "notes": "Explorer holds a dark strip at chest height in both gloved hands and smiles. Glasses, teal coat, pin, waistcoat and bow tie stay consistent, the strip stays in hand, no drift.",
+   "metrics": {
+    "n": 192,
+    "med_diff": 0.675,
+    "max_diff": 1.642,
+    "frozen_frames": 0,
+    "longest_frozen_run": 0,
+    "spikes_s": [],
+    "max_luma_step": 0.44,
+    "luma_range": [
+     64.8,
+     68.8
+    ]
+   },
+   "use_window_s": [
+    0,
+    4.56
+   ]
+  },
+  "P2:04.2": {
+   "row": "P2:04.2",
+   "take": "t01",
+   "use_s": 5.3,
+   "verdict": "FIX",
+   "clean_s": [
+    2.0,
+    5.3
+   ],
+   "notes": "Explorer by the rubbish pail with a dark strip on the bench. From 0.5 to 2.0 s he reaches his right hand out toward the pail and bench and pulls it back, then nods and smiles from 2.0 to 5.3 s. He also wears a satchel not named in the shot.",
+   "metrics": {
+    "n": 192,
+    "med_diff": 1.134,
+    "max_diff": 2.951,
+    "frozen_frames": 0,
+    "longest_frozen_run": 0,
+    "spikes_s": [],
+    "max_luma_step": 0.75,
+    "luma_range": [
+     61.9,
+     67.4
+    ]
+   },
+   "fault": "His hand moves against the shot: he reaches toward the pail and bench at about 0.5-2.0 s (the shot allows only one nod). The clean window 2.0-5.3 s is shorter than use_s 5.3.",
+   "fix_type": "retry_same_still",
+   "fix": "Retry from the same still. Prompt adds: 'both hands stay relaxed at his sides for the whole shot; he never reaches toward the pail or the bench; his only movement is one nod.'",
+   "credits": 5
+  },
+  "P2:04a": {
+   "row": "P2:04a",
+   "take": "t01",
+   "use_s": 6.0,
+   "verdict": "KEEP",
+   "clean_s": [
+    0,
+    6.0
+   ],
+   "notes": "Inventor holds the charred scrap against frosted window light with wide eyes, and the push-in closes on his face. Scrap shape and face are stable, the notebook shows sketches only.",
+   "metrics": {
+    "n": 192,
+    "med_diff": 1.107,
+    "max_diff": 1.689,
+    "frozen_frames": 0,
+    "longest_frozen_run": 0,
+    "spikes_s": [],
+    "max_luma_step": 0.48,
+    "luma_range": [
+     73.1,
+     79.3
+    ]
+   },
+   "use_window_s": [
+    0,
+    6.0
+   ]
+  },
+  "P2:05.1": {
+   "row": "P2:05.1",
+   "take": "t01",
+   "use_s": 4.29,
+   "verdict": "KEEP",
+   "clean_s": [
+    0,
+    4.29
+   ],
+   "notes": "Dolly along ribbon-tied legal bundles, inkwell, quill and a tipped brass balance. Nothing moves or changes, warm stable light.",
+   "metrics": {
+    "n": 192,
+    "med_diff": 2.633,
+    "max_diff": 2.88,
+    "frozen_frames": 0,
+    "longest_frozen_run": 0,
+    "spikes_s": [],
+    "max_luma_step": 0.44,
+    "luma_range": [
+     66.3,
+     69.1
+    ]
+   },
+   "use_window_s": [
+    0,
+    4.29
+   ]
+  },
+  "P2:05.2": {
+   "row": "P2:05.2",
+   "take": "t01",
+   "use_s": 4.76,
+   "verdict": "KEEP",
+   "clean_s": [
+    0,
+    4.76
+   ],
+   "notes": "Closed account book, folded spectacles and an empty chair in the twilight study during a gentle pull-back. Steady, no text.",
+   "metrics": {
+    "n": 192,
+    "med_diff": 0.479,
+    "max_diff": 0.848,
+    "frozen_frames": 0,
+    "longest_frozen_run": 0,
+    "spikes_s": [],
+    "max_luma_step": 0.65,
+    "luma_range": [
+     37.9,
+     44.8
+    ]
+   },
+   "use_window_s": [
+    0,
+    4.76
+   ]
+  },
+  "P2:05.3": {
+   "row": "P2:05.3",
+   "take": "t03",
+   "use_s": 4.78,
+   "verdict": "KEEP",
+   "clean_s": [
+    0,
+    4.78
+   ],
+   "notes": "Header shows take t03. Sunlit brick courtyard with leaves drifting during a slow crane rise. Stable, no readable signage.",
+   "metrics": {
+    "n": 192,
+    "med_diff": 2.327,
+    "max_diff": 2.746,
+    "frozen_frames": 0,
+    "longest_frozen_run": 0,
+    "spikes_s": [],
+    "max_luma_step": 0.59,
+    "luma_range": [
+     93.5,
+     100.0
+    ]
+   },
+   "use_window_s": [
+    0,
+    4.78
+   ]
+  },
+  "P2:05.4": {
+   "row": "P2:05.4",
+   "take": "t01",
+   "use_s": 4.05,
+   "verdict": "KEEP",
+   "clean_s": [
+    0,
+    4.05
+   ],
+   "notes": "Tracking shot along a rack of black tyres in morning sun. Steady, no text, no popping.",
+   "metrics": {
+    "n": 192,
+    "med_diff": 2.769,
+    "max_diff": 3.777,
+    "frozen_frames": 0,
+    "longest_frozen_run": 0,
+    "spikes_s": [],
+    "max_luma_step": 0.45,
+    "luma_range": [
+     55.1,
+     60.4
+    ]
+   },
+   "use_window_s": [
+    0,
+    4.05
+   ]
+  },
+  "P2:05a.1": {
+   "row": "P2:05a.1",
+   "take": "t01",
+   "use_s": 5.76,
+   "verdict": "KEEP",
+   "clean_s": [
+    0,
+    5.76
+   ],
+   "notes": "Reverse dolly from the stove toward the sunlit doorway, with a door-frame post entering on the right from 4.5 s as parallax. The kettle gives a faint steam wisp (minor), and the rubber strip on the bench is not obvious.",
+   "metrics": {
+    "n": 192,
+    "med_diff": 2.523,
+    "max_diff": 2.894,
+    "frozen_frames": 0,
+    "longest_frozen_run": 0,
+    "spikes_s": [],
+    "max_luma_step": 0.53,
+    "luma_range": [
+     49.0,
+     55.9
+    ]
+   },
+   "use_window_s": [
+    0,
+    5.76
+   ]
+  },
+  "P2:05a.2": {
+   "row": "P2:05a.2",
+   "take": "t01",
+   "use_s": 5.17,
+   "verdict": "KEEP",
+   "clean_s": [
+    0,
+    5.17
+   ],
+   "notes": "Glide toward the apothecary shelves, round flask near the top beside the ladder. Desk props shift with parallax and none pop; dust motes drift; light is stable.",
+   "metrics": {
+    "n": 192,
+    "med_diff": 5.884,
+    "max_diff": 7.569,
+    "frozen_frames": 0,
+    "longest_frozen_run": 0,
+    "spikes_s": [],
+    "max_luma_step": 0.66,
+    "luma_range": [
+     74.9,
+     81.2
+    ]
+   },
+   "use_window_s": [
+    0,
+    5.17
+   ]
+  },
+  "P3:02.1": {
+   "row": "P3:02.1",
+   "take": "t01",
+   "use_s": 4.4,
+   "verdict": "KEEP",
+   "clean_s": [
+    0,
+    4.4
+   ],
+   "notes": "Studio-lab with easel, ladder and shelves; the chemist turns his head up to the shelves while the camera glides in. Face, props and light steady across the frames.",
+   "metrics": {
+    "n": 192,
+    "med_diff": 3.435,
+    "max_diff": 3.967,
+    "frozen_frames": 0,
+    "longest_frozen_run": 0,
+    "spikes_s": [],
+    "max_luma_step": 0.56,
+    "luma_range": [
+     77.7,
+     86.9
+    ]
+   },
+   "use_window_s": [
+    0,
+    4.4
+   ]
+  },
+  "P3:02.2": {
+   "row": "P3:02.2",
+   "take": "t02",
+   "use_s": 4.06,
+   "verdict": "KEEP",
+   "clean_s": [
+    0,
+    4.06
+   ],
+   "notes": "Chemist stands high on the ladder by a row of round flasks under an arched window. Pose, face and flasks hold steady; light is even.",
+   "metrics": {
+    "n": 192,
+    "med_diff": 1.514,
+    "max_diff": 1.681,
+    "frozen_frames": 0,
+    "longest_frozen_run": 0,
+    "spikes_s": [],
+    "max_luma_step": 0.53,
+    "luma_range": [
+     89.5,
+     98.0
+    ]
+   },
+   "use_window_s": [
+    0,
+    4.06
+   ]
+  },
+  "P3:02.3": {
+   "row": "P3:02.3",
+   "take": "t01",
+   "use_s": 4.02,
+   "verdict": "KEEP",
+   "clean_s": [
+    0,
+    4.02
+   ],
+   "notes": "Shelf of corked round flasks with dusty ring gaps where flasks stood; tilts down past the ladder to the pale flagstones. No popping props, light steady.",
+   "metrics": {
+    "n": 192,
+    "med_diff": 3.599,
+    "max_diff": 8.061,
+    "frozen_frames": 0,
+    "longest_frozen_run": 0,
+    "spikes_s": [],
+    "max_luma_step": 0.51,
+    "luma_range": [
+     92.0,
+     100.5
+    ]
+   },
+   "use_window_s": [
+    0,
+    4.02
+   ]
+  },
+  "P3:03.1": {
+   "row": "P3:03.1",
+   "take": "t01",
+   "use_s": 5.3,
+   "verdict": "KEEP",
+   "clean_s": [
+    0,
+    5.3
+   ],
+   "notes": "Cracked whole round flask on flagstones beside leather boots, no shards. Slow push-in; crack pattern and boots consistent, light steady.",
+   "metrics": {
+    "n": 192,
+    "med_diff": 0.839,
+    "max_diff": 1.188,
+    "frozen_frames": 0,
+    "longest_frozen_run": 0,
+    "spikes_s": [],
+    "max_luma_step": 0.42,
+    "luma_range": [
+     98.0,
+     100.6
+    ]
+   },
+   "use_window_s": [
+    0,
+    5.3
+   ]
+  },
+  "P3:03.2": {
+   "row": "P3:03.2",
+   "take": "t01",
+   "use_s": 4.1,
+   "verdict": "KEEP",
+   "clean_s": [
+    0,
+    4.1
+   ],
+   "notes": "Top-down view of a whole spiderweb-cracked flask on stone, no loose splinters. Slow push with a consistent crack web; small paper scraps nearby stay put.",
+   "metrics": {
+    "n": 192,
+    "med_diff": 2.383,
+    "max_diff": 2.92,
+    "frozen_frames": 0,
+    "longest_frozen_run": 0,
+    "spikes_s": [],
+    "max_luma_step": 0.69,
+    "luma_range": [
+     79.1,
+     92.9
+    ]
+   },
+   "use_window_s": [
+    0,
+    4.1
+   ]
+  },
+  "P3:03a": {
+   "row": "P3:03a",
+   "take": "t01",
+   "use_s": 5.98,
+   "verdict": "KEEP",
+   "clean_s": [
+    0,
+    5.98
+   ],
+   "notes": "Hand holds the cracked round flask against the window; the hand's grip and the crack web stay consistent, only a slow push-in.",
+   "metrics": {
+    "n": 192,
+    "med_diff": 0.996,
+    "max_diff": 1.278,
+    "frozen_frames": 0,
+    "longest_frozen_run": 0,
+    "spikes_s": [],
+    "max_luma_step": 0.37,
+    "luma_range": [
+     105.9,
+     109.8
+    ]
+   },
+   "use_window_s": [
+    0,
+    5.98
+   ]
+  },
+  "P3:03b.1": {
+   "row": "P3:03b.1",
+   "take": "t01",
+   "use_s": 4.34,
+   "verdict": "KEEP",
+   "clean_s": [
+    0,
+    4.34
+   ],
+   "notes": "Lead overturn: the notebook is the subject of the line; the flask sits small at frame right, stable, crack not readable at this scale. Still kept by J6969; a same-still retry cannot change it.",
+   "metrics": {
+    "n": 192,
+    "med_diff": 1.118,
+    "max_diff": 1.636,
+    "frozen_frames": 0,
+    "longest_frozen_run": 0,
+    "spikes_s": [],
+    "max_luma_step": 0.51,
+    "luma_range": [
+     101.1,
+     110.6
+    ]
+   },
+   "lead_overturn": true,
+   "use_window_s": [
+    0,
+    4.34
+   ]
+  },
+  "P3:03b.2": {
+   "row": "P3:03b.2",
+   "take": "t01",
+   "use_s": 5.37,
+   "verdict": "KEEP",
+   "clean_s": [
+    0,
+    5.37
+   ],
+   "notes": "Corked bottle beside an open notebook, slow glide in; props stable, light steady. Notes for Chief: the liquid is deep amber rather than 'clear syrupy', and the notebook pages carry illegible scribbles and diagrams with no readable words.",
+   "metrics": {
+    "n": 192,
+    "med_diff": 2.189,
+    "max_diff": 2.814,
+    "frozen_frames": 0,
+    "longest_frozen_run": 0,
+    "spikes_s": [],
+    "max_luma_step": 0.67,
+    "luma_range": [
+     97.5,
+     115.0
+    ]
+   },
+   "use_window_s": [
+    0,
+    5.37
+   ]
+  },
+  "P3:03c": {
+   "row": "P3:03c",
+   "take": "t01",
+   "use_s": 5.91,
+   "verdict": "KEEP",
+   "clean_s": [
+    0,
+    5.91
+   ],
+   "notes": "Lead overturn: two background gauges with tick marks, no numbers, static the whole clip and present in the J6969-kept still; a same-still retry cannot remove them. Chief may rule otherwise.",
+   "metrics": {
+    "n": 192,
+    "med_diff": 0.538,
+    "max_diff": 0.978,
+    "frozen_frames": 0,
+    "longest_frozen_run": 0,
+    "spikes_s": [],
+    "max_luma_step": 0.42,
+    "luma_range": [
+     79.8,
+     81.4
+    ]
+   },
+   "lead_overturn": true,
+   "use_window_s": [
+    0,
+    5.91
+   ]
+  },
+  "P3:03d.1": {
+   "row": "P3:03d.1",
+   "take": "t01",
+   "use_s": 4.02,
+   "verdict": "KEEP",
+   "clean_s": [
+    0,
+    4.02
+   ],
+   "notes": "Cracked round flask with a blank cream tag on a wooden shelf; slow push-in, tag stays blank, props hold. Small soft-focus gauge faces on a copper apparatus at the far left edge stay blurred and unchanged.",
+   "metrics": {
+    "n": 192,
+    "med_diff": 1.32,
+    "max_diff": 1.523,
+    "frozen_frames": 0,
+    "longest_frozen_run": 0,
+    "spikes_s": [],
+    "max_luma_step": 0.53,
+    "luma_range": [
+     84.1,
+     92.4
+    ]
+   },
+   "use_window_s": [
+    0,
+    4.02
+   ]
+  },
+  "P3:03d.2": {
+   "row": "P3:03d.2",
+   "take": "t01",
+   "use_s": 4.0,
+   "verdict": "FIX",
+   "clean_s": [
+    0,
+    4.0
+   ],
+   "notes": "Tagged flask in cobwebs on a shelf, light dims from warm to cooler as asked; no flicker (max luma step 1.14).",
+   "metrics": {
+    "n": 192,
+    "med_diff": 0.684,
+    "max_diff": 1.338,
+    "frozen_frames": 0,
+    "longest_frozen_run": 0,
+    "spikes_s": [],
+    "max_luma_step": 1.14,
+    "luma_range": [
+     54.9,
+     74.5
+    ]
+   },
+   "fault": "0-4.0 s: the flask is a conical, pear-shaped flask wrapped in cobwebs. It is not the round spiderweb-cracked flask from P3:03d.1 and the earlier shots, so the hero prop visibly changes shape between back-to-back shots.",
+   "fix_type": "new_still_then_clip",
+   "fix": "New 0-cr start still first: same round spiderweb-cracked flask and blank tag as P3:03d.1, thin dust film, no cobwebs (current still has a conical cobwebbed flask); still check; then one 5-cr clip.",
+   "credits": 5
+  },
+  "P3:03e.1": {
+   "row": "P3:03e.1",
+   "take": "t01",
+   "use_s": 5.23,
+   "verdict": "FIX",
+   "clean_s": [
+    0,
+    3.75
+   ],
+   "notes": "Open-top motorcar on a cobbled boulevard with a shattered windscreen and glass bits on the bonnet; clean from 0 to about 3.75 s while the camera arcs to the side.",
+   "metrics": {
+    "n": 192,
+    "med_diff": 4.594,
+    "max_diff": 5.753,
+    "frozen_frames": 0,
+    "longest_frozen_run": 0,
+    "spikes_s": [],
+    "max_luma_step": 0.69,
+    "luma_range": [
+     76.1,
+     84.4
+    ]
+   },
+   "fault": "About 4.0-5.23 s: the warm golden light washes out to hazy grey and the trees and buildings change. The shattered windscreen thins to a bare post around 4.5 s and comes back by 5.25 s, and the car body reshapes as the camera swings to a full side view.",
+   "fix_type": "retry_same_still",
+   "fix": "Retry from the same still, prompt adds: 'camera tracks slowly along the car's front three-quarter only, windscreen frame and shattered glass always in view; warm golden light holds unchanged through the final frame.'",
+   "credits": 5
+  },
+  "P3:03e.2": {
+   "row": "P3:03e.2",
+   "take": "t01",
+   "use_s": 5.83,
+   "verdict": "KEEP",
+   "clean_s": [
+    0,
+    5.83
+   ],
+   "notes": "Seated chemist with a blank folded newspaper looks up; the camera tilts up to reveal the cracked flask high on the shelf at about 1.5 s, a reveal from the camera move rather than a pop. Face is consistent and light steady.",
+   "metrics": {
+    "n": 192,
+    "med_diff": 4.465,
+    "max_diff": 6.294,
+    "frozen_frames": 0,
+    "longest_frozen_run": 0,
+    "spikes_s": [],
+    "max_luma_step": 0.74,
+    "luma_range": [
+     85.8,
+     114.1
+    ]
+   },
+   "use_window_s": [
+    0,
+    5.83
+   ]
+  },
+  "P3:04": {
+   "row": "P3:04",
+   "take": "t02",
+   "use_s": 5.95,
+   "verdict": "KEEP",
+   "clean_s": [
+    0,
+    5.95
+   ],
+   "notes": "Cast-iron screw press clamped on the glass-celluloid sandwich; slow push-in, nothing moves, bottle labels have no readable text.",
+   "metrics": {
+    "n": 192,
+    "med_diff": 0.861,
+    "max_diff": 1.149,
+    "frozen_frames": 0,
+    "longest_frozen_run": 0,
+    "spikes_s": [],
+    "max_luma_step": 0.43,
+    "luma_range": [
+     97.3,
+     99.3
+    ]
+   },
+   "use_window_s": [
+    0,
+    5.95
+   ]
+  },
+  "P3:04a": {
+   "row": "P3:04a",
+   "take": "t01",
+   "use_s": 6.0,
+   "verdict": "KEEP",
+   "clean_s": [
+    0,
+    6.0
+   ],
+   "notes": "Bright workshop with racks of laminated panes; slow glide forward with glints along the glass. Structure and light are consistent.",
+   "metrics": {
+    "n": 192,
+    "med_diff": 2.008,
+    "max_diff": 2.31,
+    "frozen_frames": 0,
+    "longest_frozen_run": 0,
+    "spikes_s": [],
+    "max_luma_step": 0.66,
+    "luma_range": [
+     93.6,
+     103.3
+    ]
+   },
+   "use_window_s": [
+    0,
+    6.0
+   ]
+  },
+  "P3:04b.1": {
+   "row": "P3:04b.1",
+   "take": "t01",
+   "use_s": 5.05,
+   "verdict": "KEEP",
+   "clean_s": [
+    0,
+    5.05
+   ],
+   "notes": "Aproned coachbuilder beside the glass pane on a stand and a brass-radiator car frame, coin stacks on the bench; he shakes his head about 2.5-4.5 s. Face and props hold.",
+   "metrics": {
+    "n": 192,
+    "med_diff": 1.099,
+    "max_diff": 1.994,
+    "frozen_frames": 0,
+    "longest_frozen_run": 0,
+    "spikes_s": [],
+    "max_luma_step": 0.56,
+    "luma_range": [
+     72.3,
+     74.2
+    ]
+   },
+   "use_window_s": [
+    0,
+    5.05
+   ]
+  },
+  "P3:04b.2": {
+   "row": "P3:04b.2",
+   "take": "t01",
+   "use_s": 4.6,
+   "verdict": "KEEP",
+   "clean_s": [
+    0,
+    4.6
+   ],
+   "notes": "Canvas gas masks with round clear eyepieces on a wooden table; slow push-in, masks and hoses stay in place, light steady.",
+   "metrics": {
+    "n": 192,
+    "med_diff": 2.526,
+    "max_diff": 3.271,
+    "frozen_frames": 0,
+    "longest_frozen_run": 0,
+    "spikes_s": [],
+    "max_luma_step": 0.59,
+    "luma_range": [
+     59.9,
+     69.3
+    ]
+   },
+   "use_window_s": [
+    0,
+    4.6
+   ]
+  },
+  "P3:04b.3": {
+   "row": "P3:04b.3",
+   "take": "t01",
+   "use_s": 4.06,
+   "verdict": "KEEP",
+   "clean_s": [
+    0,
+    4.06
+   ],
+   "notes": "Touring car with a flat windscreen glides along a tree-lined avenue, camera tracking alongside. The car, the driver (not asked for in the shot but harmless) and the wheels stay consistent.",
+   "metrics": {
+    "n": 192,
+    "med_diff": 6.75,
+    "max_diff": 8.644,
+    "frozen_frames": 0,
+    "longest_frozen_run": 0,
+    "spikes_s": [],
+    "max_luma_step": 0.47,
+    "luma_range": [
+     64.9,
+     71.4
+    ]
+   },
+   "use_window_s": [
+    0,
+    4.06
+   ]
+  },
+  "P3:04c.1": {
+   "row": "P3:04c.1",
+   "take": "t01",
+   "use_s": 4.05,
+   "verdict": "KEEP",
+   "clean_s": [
+    0,
+    4.05
+   ],
+   "notes": "Showcase table with a coil circuit on a dark base, a rubber strip and the cracked round flask; slow track, props stable, light warm and even.",
+   "metrics": {
+    "n": 192,
+    "med_diff": 3.304,
+    "max_diff": 3.816,
+    "frozen_frames": 0,
+    "longest_frozen_run": 0,
+    "spikes_s": [],
+    "max_luma_step": 0.45,
+    "luma_range": [
+     78.4,
+     80.9
+    ]
+   },
+   "use_window_s": [
+    0,
+    4.05
+   ]
+  },
+  "P3:04c.2": {
+   "row": "P3:04c.2",
+   "take": "t01",
+   "use_s": 4.42,
+   "verdict": "KEEP",
+   "clean_s": [
+    0,
+    4.42
+   ],
+   "notes": "Slides from the showcase table to a shadowed shelf holding a Petri dish, dust motes drifting; no popping, light steady.",
+   "metrics": {
+    "n": 192,
+    "med_diff": 3.511,
+    "max_diff": 4.062,
+    "frozen_frames": 0,
+    "longest_frozen_run": 0,
+    "spikes_s": [],
+    "max_luma_step": 0.6,
+    "luma_range": [
+     50.3,
+     58.1
+    ]
+   },
+   "use_window_s": [
+    0,
+    4.42
+   ]
+  },
+  "P3:04c.3": {
+   "row": "P3:04c.3",
+   "take": "t01",
+   "use_s": 4.03,
+   "verdict": "KEEP",
+   "clean_s": [
+    0,
+    4.03
+   ],
+   "notes": "Petri dish beside a blank burgundy journal on a dim shelf, dust drifting, slow push-in. The thin dark bands at the top and bottom are the shelf above and the shelf front, not letterbox bars.",
+   "metrics": {
+    "n": 192,
+    "med_diff": 1.247,
+    "max_diff": 1.54,
+    "frozen_frames": 0,
+    "longest_frozen_run": 0,
+    "spikes_s": [],
+    "max_luma_step": 0.46,
+    "luma_range": [
+     57.8,
+     68.5
+    ]
+   },
+   "use_window_s": [
+    0,
+    4.03
+   ]
+  },
+  "P4:02.1": {
+   "row": "P4:02.1",
+   "take": "t01",
+   "use_s": 6.0,
+   "verdict": "FIX",
+   "clean_s": [
+    0,
+    4.5
+   ],
+   "notes": "Fleming at the bench by the window, slow push, steady light and a stable face. From about 4.75 s faint curling smoke or vapour swirls appear in mid-air beside the microscope and his face.",
+   "metrics": {
+    "n": 192,
+    "med_diff": 1.802,
+    "max_diff": 2.237,
+    "frozen_frames": 0,
+    "longest_frozen_run": 0,
+    "spikes_s": [],
+    "max_luma_step": 0.51,
+    "luma_range": [
+     83.1,
+     91.5
+    ]
+   },
+   "fault": "4.75-6.0 s: smoke/vapour curls appear in the air beside the microscope (not in the shot; the only motion allowed is sunlight).",
+   "fix_type": "retry_same_still",
+   "fix": "retry from same still, prompt adds: \"clear still air, no smoke, steam, vapour or swirling wisps anywhere; only the sunbeam moves\"",
+   "credits": 5
+  },
+  "P4:02.2": {
+   "row": "P4:02.2",
+   "take": "t01",
+   "use_s": 5.92,
+   "verdict": "FIX",
+   "clean_s": [
+    0,
+    1.75
+   ],
+   "notes": "Satchel and bench stay put and light is stable, but he leans in and puts his fingertips among the culture dishes.",
+   "metrics": {
+    "n": 192,
+    "med_diff": 1.003,
+    "max_diff": 1.742,
+    "frozen_frames": 0,
+    "longest_frozen_run": 0,
+    "spikes_s": [],
+    "max_luma_step": 0.49,
+    "luma_range": [
+     57.1,
+     59.3
+    ]
+   },
+   "fault": "2.0-5.92 s: both hands come down onto the bench and his fingertips rest on and among the glass dishes, as if sorting them. The shot asks for a glance only.",
+   "fix_type": "retry_same_still",
+   "fix": "retry from same still, prompt adds: \"his hands stay clasped behind his back the whole time; he only turns his eyes and head toward the dishes; nothing on the bench is touched\"",
+   "credits": 5
+  },
+  "P4:02a.1": {
+   "row": "P4:02a.1",
+   "take": "t02",
+   "use_s": 5.82,
+   "verdict": "KEEP",
+   "clean_s": [
+    0,
+    5.82
+   ],
+   "notes": "Lead overturn: faint out-of-focus steam wisps by the far window from ~2.75 s are background lab atmosphere, no prop change; t02 already used its retry.",
+   "metrics": {
+    "n": 192,
+    "med_diff": 2.843,
+    "max_diff": 3.625,
+    "frozen_frames": 0,
+    "longest_frozen_run": 0,
+    "spikes_s": [],
+    "max_luma_step": 0.77,
+    "luma_range": [
+     86.0,
+     119.9
+    ]
+   },
+   "lead_overturn": true,
+   "use_window_s": [
+    0,
+    5.82
+   ]
+  },
+  "P4:02a.2": {
+   "row": "P4:02a.2",
+   "take": "t01",
+   "use_s": 5.8,
+   "verdict": "KEEP",
+   "clean_s": [
+    0,
+    5.8
+   ],
+   "notes": "A hand holds the dish while the camera pushes in to the blue-green speck. Fingers and dish hold their positions, the speck only grows with the push, and the light is steady.",
+   "metrics": {
+    "n": 192,
+    "med_diff": 2.44,
+    "max_diff": 4.667,
+    "frozen_frames": 0,
+    "longest_frozen_run": 0,
+    "spikes_s": [],
+    "max_luma_step": 0.52,
+    "luma_range": [
+     90.5,
+     100.8
+    ]
+   },
+   "use_window_s": [
+    0,
+    5.8
+   ]
+  },
+  "P4:02b": {
+   "row": "P4:02b",
+   "take": "t01",
+   "use_s": 6.0,
+   "verdict": "KEEP",
+   "clean_s": [
+    0,
+    6.0
+   ],
+   "notes": "Macro push on the mould colony. The clear halo widens and the golden dots fade as briefed, the lid stays put, and there is no flicker.",
+   "metrics": {
+    "n": 192,
+    "med_diff": 1.478,
+    "max_diff": 1.753,
+    "frozen_frames": 0,
+    "longest_frozen_run": 0,
+    "spikes_s": [],
+    "max_luma_step": 0.63,
+    "luma_range": [
+     88.5,
+     101.4
+    ]
+   },
+   "use_window_s": [
+    0,
+    6.0
+   ]
+  },
+  "P4:02c.1": {
+   "row": "P4:02c.1",
+   "take": "t02",
+   "use_s": 4.86,
+   "verdict": "KEEP",
+   "clean_s": [
+    0,
+    4.86
+   ],
+   "notes": "Glide along the rack of golden broth tubes. The dish and pipette stay where they are, nothing pops in or out, and the light is stable.",
+   "metrics": {
+    "n": 192,
+    "med_diff": 2.82,
+    "max_diff": 3.786,
+    "frozen_frames": 0,
+    "longest_frozen_run": 0,
+    "spikes_s": [],
+    "max_luma_step": 0.59,
+    "luma_range": [
+     88.3,
+     97.8
+    ]
+   },
+   "use_window_s": [
+    0,
+    4.86
+   ]
+  },
+  "P4:02c.2": {
+   "row": "P4:02c.2",
+   "take": "t01",
+   "use_s": 4.29,
+   "verdict": "KEEP",
+   "clean_s": [
+    0,
+    4.29
+   ],
+   "notes": "Push-in on the blank sheets with the pen, flask and dish all static. No text, no flicker.",
+   "metrics": {
+    "n": 192,
+    "med_diff": 1.494,
+    "max_diff": 2.043,
+    "frozen_frames": 0,
+    "longest_frozen_run": 0,
+    "spikes_s": [],
+    "max_luma_step": 0.66,
+    "luma_range": [
+     101.9,
+     120.0
+    ]
+   },
+   "use_window_s": [
+    0,
+    4.29
+   ]
+  },
+  "P4:02c.3": {
+   "row": "P4:02c.3",
+   "take": "t01",
+   "use_s": 4.55,
+   "verdict": "KEEP",
+   "clean_s": [
+    0,
+    4.55
+   ],
+   "notes": "Library table, dark journal and spectacles, slow push with drifting dust motes only. Stable, no text.",
+   "metrics": {
+    "n": 192,
+    "med_diff": 1.042,
+    "max_diff": 1.394,
+    "frozen_frames": 0,
+    "longest_frozen_run": 0,
+    "spikes_s": [],
+    "max_luma_step": 0.43,
+    "luma_range": [
+     72.1,
+     74.3
+    ]
+   },
+   "use_window_s": [
+    0,
+    4.55
+   ]
+  },
+  "P4:03.1": {
+   "row": "P4:03.1",
+   "take": "t01",
+   "use_s": 4.35,
+   "verdict": "KEEP",
+   "clean_s": [
+    0,
+    4.35
+   ],
+   "notes": "Push on the dark journal in a row of leather volumes. Spines are plain and the light is stable.",
+   "metrics": {
+    "n": 192,
+    "med_diff": 1.377,
+    "max_diff": 2.404,
+    "frozen_frames": 0,
+    "longest_frozen_run": 0,
+    "spikes_s": [],
+    "max_luma_step": 0.43,
+    "luma_range": [
+     47.6,
+     52.4
+    ]
+   },
+   "use_window_s": [
+    0,
+    4.35
+   ]
+  },
+  "P4:03.2": {
+   "row": "P4:03.2",
+   "take": "t01",
+   "use_s": 4.71,
+   "verdict": "FIX",
+   "clean_s": [
+    0,
+    1.75
+   ],
+   "notes": "Cool-light bench with a cloudy flask that gets cloudier. But it is a swan-neck flask whose neck stretches across to the microscope stage, and wall clock dials with tick marks sit on the back shelf.",
+   "metrics": {
+    "n": 192,
+    "med_diff": 3.668,
+    "max_diff": 4.293,
+    "frozen_frames": 0,
+    "longest_frozen_run": 0,
+    "spikes_s": [],
+    "max_luma_step": 0.5,
+    "luma_range": [
+     87.1,
+     92.8
+    ]
+   },
+   "fault": "2.0-4.71 s: the flask's swan neck runs across and joins the microscope stage, so the glass reads as fused to the microscope. 0-4.71 s: two round clock dials with tick marks on the back shelf.",
+   "fix_type": "retry_same_still",
+   "fix": "retry from same still, prompt adds: \"a small round-bottomed flask with a short straight neck, standing alone with clear space around it, nothing touching it; no clocks, dials or gauges anywhere\"",
+   "credits": 5
+  },
+  "P4:03.3": {
+   "row": "P4:03.3",
+   "take": "t01",
+   "use_s": 4.01,
+   "verdict": "FIX",
+   "clean_s": [
+    0,
+    2.75
+   ],
+   "notes": "Dim shelf, light shafts sweep. From about 2.25 s glittering magic-like wisps swirl in the light beam, and from 3.0 s a dark volume with gold lettered spine labels enters on the right.",
+   "metrics": {
+    "n": 192,
+    "med_diff": 2.217,
+    "max_diff": 2.56,
+    "frozen_frames": 0,
+    "longest_frozen_run": 0,
+    "spikes_s": [],
+    "max_luma_step": 0.45,
+    "luma_range": [
+     40.0,
+     41.4
+    ]
+   },
+   "fault": "2.25-4.01 s: sparkling swirl wisps in the light shaft. 3.0-4.01 s: a book spine with gold pseudo-text labels comes into frame (text-like marks).",
+   "fix_type": "retry_same_still",
+   "fix": "retry from same still, prompt adds: \"every spine plain and unlettered with no labels; plain dust motes only, no sparkles or swirling wisps\"",
+   "credits": 5
+  },
+  "P4:04.1": {
+   "row": "P4:04.1",
+   "take": "t01",
+   "use_s": 4.49,
+   "verdict": "FIX",
+   "clean_s": [
+    0,
+    0.5
+   ],
+   "notes": "Stone Oxford lab with three scientists. Faces and light are stable, but the grey-haired man raises his hand and works the glass column/pipette.",
+   "metrics": {
+    "n": 192,
+    "med_diff": 2.321,
+    "max_diff": 2.93,
+    "frozen_frames": 0,
+    "longest_frozen_run": 0,
+    "spikes_s": [],
+    "max_luma_step": 0.5,
+    "luma_range": [
+     79.1,
+     83.2
+    ]
+   },
+   "fault": "0.75-4.49 s: the left scientist lifts his right hand from the bench to the glass column and handles the pipette/valve. The shot says nothing moves and nothing is handled.",
+   "fix_type": "retry_same_still",
+   "fix": "retry from same still, prompt adds: \"all three scientists stand perfectly still with their hands resting flat on the bench; nobody touches any glassware\"",
+   "credits": 5
+  },
+  "P4:04.2": {
+   "row": "P4:04.2",
+   "take": "t01",
+   "use_s": 4.22,
+   "verdict": "KEEP",
+   "clean_s": [
+    0,
+    4.22
+   ],
+   "notes": "Florey pointing at the broth flask, Chain at the burette. Hands hold their poses, faces are stable, and there is no flicker.",
+   "metrics": {
+    "n": 192,
+    "med_diff": 1.026,
+    "max_diff": 1.226,
+    "frozen_frames": 0,
+    "longest_frozen_run": 0,
+    "spikes_s": [],
+    "max_luma_step": 0.45,
+    "luma_range": [
+     81.1,
+     84.1
+    ]
+   },
+   "use_window_s": [
+    0,
+    4.22
+   ]
+  },
+  "P4:04.3": {
+   "row": "P4:04.3",
+   "take": "t01",
+   "use_s": 4.04,
+   "verdict": "KEEP",
+   "clean_s": [
+    0,
+    4.04
+   ],
+   "notes": "Lead overturn: background wall clock with tick marks, no numbers, static and present in the kept still; a same-still retry cannot remove it. Chief may rule otherwise.",
+   "metrics": {
+    "n": 192,
+    "med_diff": 3.176,
+    "max_diff": 4.899,
+    "frozen_frames": 0,
+    "longest_frozen_run": 0,
+    "spikes_s": [],
+    "max_luma_step": 0.59,
+    "luma_range": [
+     89.3,
+     93.1
+    ]
+   },
+   "lead_overturn": true,
+   "use_window_s": [
+    0,
+    4.04
+   ]
+  },
+  "P4:04a": {
+   "row": "P4:04a",
+   "take": "t01",
+   "use_s": 5.72,
+   "verdict": "KEEP",
+   "clean_s": [
+    0,
+    5.72
+   ],
+   "notes": "Extraction rig push with amber drops falling into the collection flask. Glassware is stable and nothing morphs.",
+   "metrics": {
+    "n": 192,
+    "med_diff": 3.713,
+    "max_diff": 4.907,
+    "frozen_frames": 0,
+    "longest_frozen_run": 0,
+    "spikes_s": [],
+    "max_luma_step": 0.64,
+    "luma_range": [
+     96.2,
+     108.0
+    ]
+   },
+   "use_window_s": [
+    0,
+    5.72
+   ]
+  },
+  "P4:04b.1": {
+   "row": "P4:04b.1",
+   "take": "t01",
+   "use_s": 4.04,
+   "verdict": "KEEP",
+   "clean_s": [
+    0,
+    4.04
+   ],
+   "notes": "Two wire cages of white mice sniffing about with a clear vial between them. Slow push, stable light.",
+   "metrics": {
+    "n": 192,
+    "med_diff": 1.272,
+    "max_diff": 1.72,
+    "frozen_frames": 0,
+    "longest_frozen_run": 0,
+    "spikes_s": [],
+    "max_luma_step": 0.56,
+    "luma_range": [
+     80.7,
+     89.6
+    ]
+   },
+   "use_window_s": [
+    0,
+    4.04
+   ]
+  },
+  "P4:04b.2": {
+   "row": "P4:04b.2",
+   "take": "t01",
+   "use_s": 5.96,
+   "verdict": "KEEP",
+   "clean_s": [
+    0,
+    5.96
+   ],
+   "notes": "Push on the right-hand cage. The amber vial and syringe lie still beside it, the left cage slides out of frame with the camera move, and the light is stable.",
+   "metrics": {
+    "n": 192,
+    "med_diff": 3.542,
+    "max_diff": 4.601,
+    "frozen_frames": 0,
+    "longest_frozen_run": 0,
+    "spikes_s": [],
+    "max_luma_step": 0.86,
+    "luma_range": [
+     82.5,
+     107.8
+    ]
+   },
+   "use_window_s": [
+    0,
+    5.96
+   ]
+  },
+  "P4:04c.1": {
+   "row": "P4:04c.1",
+   "take": "t01",
+   "use_s": 4.22,
+   "verdict": "KEEP",
+   "clean_s": [
+    0,
+    4.22
+   ],
+   "notes": "Linen-covered cage at dawn, slow push, all props static.",
+   "metrics": {
+    "n": 192,
+    "med_diff": 3.02,
+    "max_diff": 3.829,
+    "frozen_frames": 0,
+    "longest_frozen_run": 0,
+    "spikes_s": [],
+    "max_luma_step": 0.48,
+    "luma_range": [
+     80.5,
+     83.8
+    ]
+   },
+   "use_window_s": [
+    0,
+    4.22
+   ]
+  },
+  "P4:04c.2": {
+   "row": "P4:04c.2",
+   "take": "t02",
+   "use_s": 4.0,
+   "verdict": "KEEP",
+   "clean_s": [
+    0,
+    4.0
+   ],
+   "notes": "Four white mice groom in the right-hand cage with the pathologist soft in the background. Mouse count holds at four, and the light is stable.",
+   "metrics": {
+    "n": 192,
+    "med_diff": 1.849,
+    "max_diff": 2.5,
+    "frozen_frames": 0,
+    "longest_frozen_run": 0,
+    "spikes_s": [],
+    "max_luma_step": 0.5,
+    "luma_range": [
+     78.2,
+     80.1
+    ]
+   },
+   "use_window_s": [
+    0,
+    4.0
+   ]
+  },
+  "P4:04d.1": {
+   "row": "P4:04d.1",
+   "take": "t01",
+   "use_s": 4.1,
+   "verdict": "KEEP",
+   "clean_s": [
+    0,
+    4.1
+   ],
+   "notes": "Open journal with blank pages and a penicillin vial, slow push. No text, stable.",
+   "metrics": {
+    "n": 192,
+    "med_diff": 1.895,
+    "max_diff": 2.042,
+    "frozen_frames": 0,
+    "longest_frozen_run": 0,
+    "spikes_s": [],
+    "max_luma_step": 0.7,
+    "luma_range": [
+     97.5,
+     118.6
+    ]
+   },
+   "use_window_s": [
+    0,
+    4.1
+   ]
+  },
+  "P4:04d.2": {
+   "row": "P4:04d.2",
+   "take": "t01",
+   "use_s": 4.6,
+   "verdict": "FIX",
+   "clean_s": [],
+   "notes": "Ward bed and medicine tray, soft light. But there are two identical police helmets, one on the chair back and one on the seat, throughout.",
+   "metrics": {
+    "n": 192,
+    "med_diff": 1.794,
+    "max_diff": 2.111,
+    "frozen_frames": 0,
+    "longest_frozen_run": 0,
+    "spikes_s": [],
+    "max_luma_step": 0.44,
+    "luma_range": [
+     92.4,
+     95.4
+    ]
+   },
+   "fault": "0-4.6 s: a duplicated prop. Two constable's helmets (chair back and chair seat) where the shot has one.",
+   "fix_type": "new_still_then_clip",
+   "fix": "New 0-cr start still first with a single constable's helmet (current still has two, chair back and seat); still check; then one 5-cr clip.",
+   "credits": 5
+  },
+  "P4:04d.3": {
+   "row": "P4:04d.3",
+   "take": "t02",
+   "use_s": 5.66,
+   "verdict": "KEEP",
+   "clean_s": [
+    0,
+    5.66
+   ],
+   "notes": "Glide along rows of clear vials on a sunlit tray. Vials hold their shapes, nothing pops, stable light.",
+   "metrics": {
+    "n": 192,
+    "med_diff": 3.254,
+    "max_diff": 4.245,
+    "frozen_frames": 0,
+    "longest_frozen_run": 0,
+    "spikes_s": [],
+    "max_luma_step": 0.79,
+    "luma_range": [
+     89.7,
+     105.9
+    ]
+   },
+   "use_window_s": [
+    0,
+    5.66
+   ]
+  },
+  "P4:04d.4": {
+   "row": "P4:04d.4",
+   "take": "t01",
+   "use_s": 5.96,
+   "verdict": "KEEP",
+   "clean_s": [
+    0,
+    5.96
+   ],
+   "notes": "Push on plain gold medals in crimson cases with no lettering. The left case leaves frame with the push. Stable.",
+   "metrics": {
+    "n": 192,
+    "med_diff": 2.787,
+    "max_diff": 4.946,
+    "frozen_frames": 0,
+    "longest_frozen_run": 0,
+    "spikes_s": [],
+    "max_luma_step": 0.47,
+    "luma_range": [
+     71.6,
+     75.8
+    ]
+   },
+   "use_window_s": [
+    0,
+    5.96
+   ]
+  },
+  "P4:04e.1": {
+   "row": "P4:04e.1",
+   "take": "t01",
+   "use_s": 5.7,
+   "verdict": "KEEP",
+   "clean_s": [
+    0,
+    5.7
+   ],
+   "notes": "Glide across the desk with lamp, pencils and a blank open notebook. Props are stable and there is no text.",
+   "metrics": {
+    "n": 192,
+    "med_diff": 2.298,
+    "max_diff": 2.604,
+    "frozen_frames": 0,
+    "longest_frozen_run": 0,
+    "spikes_s": [],
+    "max_luma_step": 0.49,
+    "luma_range": [
+     107.1,
+     121.9
+    ]
+   },
+   "use_window_s": [
+    0,
+    5.7
+   ]
+  },
+  "P4:04e.2": {
+   "row": "P4:04e.2",
+   "take": "t01",
+   "use_s": 4.98,
+   "verdict": "FIX",
+   "clean_s": [
+    0,
+    1.0
+   ],
+   "notes": "A yellow note on the desk edge. Instead of a slight flutter it flips up and curls into a thin sliver, then unfolds again.",
+   "metrics": {
+    "n": 192,
+    "med_diff": 1.268,
+    "max_diff": 1.741,
+    "frozen_frames": 0,
+    "longest_frozen_run": 0,
+    "spikes_s": [],
+    "max_luma_step": 0.85,
+    "luma_range": [
+     80.7,
+     88.8
+    ]
+   },
+   "fault": "1.25-3.5 s: the note folds up into a near-edge-on sliver (2.25-3.25 s) and back. Far beyond a slight flutter; it reads as morphing.",
+   "fix_type": "retry_same_still",
+   "fix": "retry from same still, prompt adds: \"the note stays flat against the desk edge; only its bottom corner lifts a few millimetres and settles\"",
+   "credits": 5
+  },
+  "P5:02": {
+   "row": "P5:02",
+   "take": "t01",
+   "use_s": 5.63,
+   "verdict": "KEEP",
+   "clean_s": [
+    0,
+    5.63
+   ],
+   "notes": "Chemist at bench with beaker and microscope; steady push-in, hands stay on the bench, face consistent, light stable.",
+   "metrics": {
+    "n": 192,
+    "med_diff": 1.926,
+    "max_diff": 2.207,
+    "frozen_frames": 0,
+    "longest_frozen_run": 0,
+    "spikes_s": [],
+    "max_luma_step": 0.47,
+    "luma_range": [
+     85.0,
+     88.7
+    ]
+   },
+   "use_window_s": [
+    0,
+    5.63
+   ]
+  },
+  "P5:02a.1": {
+   "row": "P5:02a.1",
+   "take": "t01",
+   "use_s": 4.01,
+   "verdict": "KEEP",
+   "clean_s": [
+    0,
+    4.01
+   ],
+   "notes": "Glassy spheres in liquid through a microscope ring; small spheres drift in from the left as the prompt allows, no popping or flicker.",
+   "metrics": {
+    "n": 192,
+    "med_diff": 1.058,
+    "max_diff": 1.797,
+    "frozen_frames": 0,
+    "longest_frozen_run": 0,
+    "spikes_s": [],
+    "max_luma_step": 0.37,
+    "luma_range": [
+     89.1,
+     90.3
+    ]
+   },
+   "use_window_s": [
+    0,
+    4.01
+   ]
+  },
+  "P5:02a.2": {
+   "row": "P5:02a.2",
+   "take": "t01",
+   "use_s": 4.06,
+   "verdict": "KEEP",
+   "clean_s": [
+    0,
+    4.06
+   ],
+   "notes": "Translucent spheres on paper fibres; macro glide brings more spheres in on the right through parallax, nothing pops in place.",
+   "metrics": {
+    "n": 192,
+    "med_diff": 8.595,
+    "max_diff": 9.801,
+    "frozen_frames": 0,
+    "longest_frozen_run": 0,
+    "spikes_s": [],
+    "max_luma_step": 0.55,
+    "luma_range": [
+     125.2,
+     128.4
+    ]
+   },
+   "use_window_s": [
+    0,
+    4.06
+   ]
+  },
+  "P5:02b": {
+   "row": "P5:02b",
+   "take": "t01",
+   "use_s": 4.0,
+   "verdict": "KEEP",
+   "clean_s": [
+    0,
+    4.0
+   ],
+   "notes": "Paper slip with lifted corner and a fingertip resting beside it; slow push-in, finger and slip hold position. The faint scribble on the page cannot be read.",
+   "metrics": {
+    "n": 192,
+    "med_diff": 1.235,
+    "max_diff": 1.757,
+    "frozen_frames": 0,
+    "longest_frozen_run": 0,
+    "spikes_s": [],
+    "max_luma_step": 0.48,
+    "luma_range": [
+     107.6,
+     117.6
+    ]
+   },
+   "use_window_s": [
+    0,
+    4.0
+   ]
+  },
+  "P5:02c.1": {
+   "row": "P5:02c.1",
+   "take": "t01",
+   "use_s": 5.46,
+   "verdict": "KEEP",
+   "clean_s": [
+    0,
+    5.46
+   ],
+   "notes": "Side cross-section of round spheres under a fibrous sheet; steady glide, spheres stay round, no flicker.",
+   "metrics": {
+    "n": 192,
+    "med_diff": 4.927,
+    "max_diff": 7.106,
+    "frozen_frames": 0,
+    "longest_frozen_run": 0,
+    "spikes_s": [],
+    "max_luma_step": 0.46,
+    "luma_range": [
+     106.5,
+     109.2
+    ]
+   },
+   "use_window_s": [
+    0,
+    5.46
+   ]
+  },
+  "P5:02c.2": {
+   "row": "P5:02c.2",
+   "take": "t01",
+   "use_s": 4.42,
+   "verdict": "FIX",
+   "clean_s": [
+    0,
+    2.75
+   ],
+   "notes": "From 0 to about 2.75 s the sphere row is clean. After that the spheres grow, roll and merge, and big spheres appear and vanish through to 4.5 s.",
+   "metrics": {
+    "n": 192,
+    "med_diff": 2.036,
+    "max_diff": 5.25,
+    "frozen_frames": 0,
+    "longest_frozen_run": 0,
+    "spikes_s": [],
+    "max_luma_step": 0.62,
+    "luma_range": [
+     110.5,
+     115.7
+    ]
+   },
+   "fault": "3.0-4.42 s: spheres roll, swell, overlap and pop in and out (morphing) in a 'nothing moves' shot.",
+   "fix_type": "retry_same_still",
+   "fix": "Retry from the same still, prompt adds: 'the spheres are fixed in place and keep their size; they do not roll, grow, merge or appear; only the camera pushes in.'",
+   "credits": 5
+  },
+  "P5:02d.1": {
+   "row": "P5:02d.1",
+   "take": "t01",
+   "use_s": 4.0,
+   "verdict": "KEEP",
+   "clean_s": [
+    0,
+    4.0
+   ],
+   "notes": "Corked amber jar, folder with a blank stamp sheet, lamp, rotary phone; slow push-in, nothing changes. The phone dial is the only fine detail and it carries no numbers.",
+   "metrics": {
+    "n": 192,
+    "med_diff": 0.841,
+    "max_diff": 1.264,
+    "frozen_frames": 0,
+    "longest_frozen_run": 0,
+    "spikes_s": [],
+    "max_luma_step": 0.34,
+    "luma_range": [
+     106.5,
+     109.8
+    ]
+   },
+   "use_window_s": [
+    0,
+    4.0
+   ]
+  },
+  "P5:02d.2": {
+   "row": "P5:02d.2",
+   "take": "t01",
+   "use_s": 4.02,
+   "verdict": "KEEP",
+   "clean_s": [
+    0,
+    4.02
+   ],
+   "notes": "Seminar room with the chemist holding a strip and colleagues tilting their heads; figures and light stay consistent.",
+   "metrics": {
+    "n": 192,
+    "med_diff": 1.101,
+    "max_diff": 1.835,
+    "frozen_frames": 0,
+    "longest_frozen_run": 0,
+    "spikes_s": [],
+    "max_luma_step": 0.34,
+    "luma_range": [
+     66.8,
+     68.6
+    ]
+   },
+   "use_window_s": [
+    0,
+    4.02
+   ]
+  },
+  "P5:03.1": {
+   "row": "P5:03.1",
+   "take": "t01",
+   "use_s": 4.46,
+   "verdict": "KEEP",
+   "clean_s": [
+    0,
+    4.46
+   ],
+   "notes": "Shop counter with untouched yellow pads; background shoppers stroll past as the prompt asks, pads stay put.",
+   "metrics": {
+    "n": 192,
+    "med_diff": 2.296,
+    "max_diff": 3.735,
+    "frozen_frames": 0,
+    "longest_frozen_run": 0,
+    "spikes_s": [],
+    "max_luma_step": 0.64,
+    "luma_range": [
+     88.9,
+     98.7
+    ]
+   },
+   "use_window_s": [
+    0,
+    4.46
+   ]
+  },
+  "P5:03.2": {
+   "row": "P5:03.2",
+   "take": "t01",
+   "use_s": 4.0,
+   "verdict": "KEEP",
+   "clean_s": [
+    0,
+    4.0
+   ],
+   "notes": "Office floor with yellow pad stacks on the desks; steady tracking move, background workers barely move, no popping.",
+   "metrics": {
+    "n": 192,
+    "med_diff": 7.011,
+    "max_diff": 7.602,
+    "frozen_frames": 0,
+    "longest_frozen_run": 0,
+    "spikes_s": [],
+    "max_luma_step": 0.57,
+    "luma_range": [
+     96.6,
+     101.7
+    ]
+   },
+   "use_window_s": [
+    0,
+    4.0
+   ]
+  },
+  "P5:03.3": {
+   "row": "P5:03.3",
+   "take": "t01",
+   "use_s": 4.44,
+   "verdict": "KEEP",
+   "clean_s": [
+    0,
+    4.44
+   ],
+   "notes": "Desk with yellow notes on folders, the lamp and the phone; a second rotary phone enters frame right from 2.0 s as the camera glides, a normal reveal rather than a pop.",
+   "metrics": {
+    "n": 192,
+    "med_diff": 4.752,
+    "max_diff": 6.527,
+    "frozen_frames": 0,
+    "longest_frozen_run": 0,
+    "spikes_s": [],
+    "max_luma_step": 0.49,
+    "luma_range": [
+     97.6,
+     100.1
+    ]
+   },
+   "use_window_s": [
+    0,
+    4.44
+   ]
+  },
+  "P5:03a.1": {
+   "row": "P5:03a.1",
+   "take": "t01",
+   "use_s": 4.0,
+   "verdict": "KEEP",
+   "clean_s": [
+    0,
+    4.0
+   ],
+   "notes": "Choir loft, engineer in cardigan with an open hymnal. From about 2.5 s he and the singers mouth as if singing, which goes slightly past the prompt but fits choir practice; no drift or flicker.",
+   "metrics": {
+    "n": 192,
+    "med_diff": 0.916,
+    "max_diff": 1.111,
+    "frozen_frames": 0,
+    "longest_frozen_run": 0,
+    "spikes_s": [],
+    "max_luma_step": 0.45,
+    "luma_range": [
+     69.7,
+     71.3
+    ]
+   },
+   "use_window_s": [
+    0,
+    4.0
+   ]
+  },
+  "P5:03a.2": {
+   "row": "P5:03a.2",
+   "take": "t02",
+   "use_s": 5.61,
+   "verdict": "KEEP",
+   "clean_s": [
+    0,
+    5.61
+   ],
+   "notes": "Engineer holds the hymnal still and frowns, loose bookmarks on the floor; very stable framing and light (the tilt is minimal).",
+   "metrics": {
+    "n": 192,
+    "med_diff": 0.397,
+    "max_diff": 0.71,
+    "frozen_frames": 0,
+    "longest_frozen_run": 0,
+    "spikes_s": [],
+    "max_luma_step": 0.3,
+    "luma_range": [
+     57.9,
+     58.6
+    ]
+   },
+   "use_window_s": [
+    0,
+    5.61
+   ]
+  },
+  "P5:03b.1": {
+   "row": "P5:03b.1",
+   "take": "t01",
+   "use_s": 4.03,
+   "verdict": "KEEP",
+   "clean_s": [
+    0,
+    4.03
+   ],
+   "notes": "Paper strips, jar with brush resting in it, smiling engineer; push-in, props stay put. Background meters are soft and unreadable.",
+   "metrics": {
+    "n": 192,
+    "med_diff": 0.998,
+    "max_diff": 1.217,
+    "frozen_frames": 0,
+    "longest_frozen_run": 0,
+    "spikes_s": [],
+    "max_luma_step": 0.55,
+    "luma_range": [
+     80.8,
+     86.9
+    ]
+   },
+   "use_window_s": [
+    0,
+    4.03
+   ]
+  },
+  "P5:03b.2": {
+   "row": "P5:03b.2",
+   "take": "t01",
+   "use_s": 4.04,
+   "verdict": "KEEP",
+   "clean_s": [
+    0,
+    4.04
+   ],
+   "notes": "Upright open book with a yellow bookmark at the top; slow push-in, the bookmark stays attached. The page lines and the meter dial behind carry no readable figures.",
+   "metrics": {
+    "n": 192,
+    "med_diff": 1.669,
+    "max_diff": 2.238,
+    "frozen_frames": 0,
+    "longest_frozen_run": 0,
+    "spikes_s": [],
+    "max_luma_step": 0.55,
+    "luma_range": [
+     110.4,
+     125.9
+    ]
+   },
+   "use_window_s": [
+    0,
+    4.04
+   ]
+  },
+  "P5:03c": {
+   "row": "P5:03c",
+   "take": "t01",
+   "use_s": 5.86,
+   "verdict": "KEEP",
+   "clean_s": [
+    0,
+    5.86
+   ],
+   "notes": "Row of smiling workers holding yellow pads; the tracking move reveals a moustached man on the right from about 2.75 s. A background figure walks on the left from about 1.25 s, which is minor.",
+   "metrics": {
+    "n": 192,
+    "med_diff": 2.839,
+    "max_diff": 3.498,
+    "frozen_frames": 0,
+    "longest_frozen_run": 0,
+    "spikes_s": [],
+    "max_luma_step": 0.58,
+    "luma_range": [
+     94.3,
+     106.0
+    ]
+   },
+   "use_window_s": [
+    0,
+    5.86
+   ]
+  },
+  "P5:03d.1": {
+   "row": "P5:03d.1",
+   "take": "t01",
+   "use_s": 4.01,
+   "verdict": "KEEP",
+   "clean_s": [
+    0,
+    4.01
+   ],
+   "notes": "Yellow pad pyramids on a wooden shelf, shoppers walking; stable display, no popping.",
+   "metrics": {
+    "n": 192,
+    "med_diff": 2.36,
+    "max_diff": 2.933,
+    "frozen_frames": 0,
+    "longest_frozen_run": 0,
+    "spikes_s": [],
+    "max_luma_step": 0.84,
+    "luma_range": [
+     110.9,
+     120.4
+    ]
+   },
+   "use_window_s": [
+    0,
+    4.01
+   ]
+  },
+  "P5:03d.2": {
+   "row": "P5:03d.2",
+   "take": "t01",
+   "use_s": 4.09,
+   "verdict": "KEEP",
+   "clean_s": [
+    0,
+    4.09
+   ],
+   "notes": "Shopper's hand resting on yellow pads at the shelf; slow glide, the hand does not grip or lift anything.",
+   "metrics": {
+    "n": 192,
+    "med_diff": 1.499,
+    "max_diff": 2.052,
+    "frozen_frames": 0,
+    "longest_frozen_run": 0,
+    "spikes_s": [],
+    "max_luma_step": 0.52,
+    "luma_range": [
+     77.6,
+     89.6
+    ]
+   },
+   "use_window_s": [
+    0,
+    4.09
+   ]
+  },
+  "P5:04": {
+   "row": "P5:04",
+   "take": "t01",
+   "use_s": 6.0,
+   "verdict": "KEEP",
+   "clean_s": [
+    0,
+    6.0
+   ],
+   "notes": "Blank unrolled scroll, dividers and inkwell; tracking move left to right, with a second inkwell and quill entering frame right through parallax. Nothing readable.",
+   "metrics": {
+    "n": 192,
+    "med_diff": 4.14,
+    "max_diff": 4.718,
+    "frozen_frames": 0,
+    "longest_frozen_run": 0,
+    "spikes_s": [],
+    "max_luma_step": 0.47,
+    "luma_range": [
+     91.9,
+     109.8
+    ]
+   },
+   "use_window_s": [
+    0,
+    6.0
+   ]
+  },
+  "P5:04a": {
+   "row": "P5:04a",
+   "take": "t01",
+   "use_s": 4.62,
+   "verdict": "KEEP",
+   "clean_s": [
+    0,
+    4.62
+   ],
+   "notes": "Stove model with rising smoke, cracked flask, mould dish in a row; only the smoke moves and the props are stable.",
+   "metrics": {
+    "n": 192,
+    "med_diff": 2.007,
+    "max_diff": 2.698,
+    "frozen_frames": 0,
+    "longest_frozen_run": 0,
+    "spikes_s": [],
+    "max_luma_step": 0.45,
+    "luma_range": [
+     71.8,
+     74.1
+    ]
+   },
+   "use_window_s": [
+    0,
+    4.62
+   ]
+  },
+  "P5:05.1": {
+   "row": "P5:05.1",
+   "take": "t01",
+   "use_s": 4.01,
+   "verdict": "KEEP",
+   "clean_s": [
+    0,
+    4.01
+   ],
+   "notes": "Explorer at the desk holding a yellow square, with gloves, glasses, bow tie and pin consistent; he smiles and blinks once at about 3.0 s, no face drift.",
+   "metrics": {
+    "n": 192,
+    "med_diff": 1.762,
+    "max_diff": 2.875,
+    "frozen_frames": 0,
+    "longest_frozen_run": 0,
+    "spikes_s": [],
+    "max_luma_step": 0.54,
+    "luma_range": [
+     87.2,
+     94.9
+    ]
+   },
+   "use_window_s": [
+    0,
+    4.01
+   ]
+  },
+  "P5:05.2": {
+   "row": "P5:05.2",
+   "take": "t01",
+   "use_s": 4.59,
+   "verdict": "FIX",
+   "clean_s": [
+    0,
+    0.5
+   ],
+   "notes": "The Explorer leans over the desk and sweeps a gloved hand along the scroll from 0.5 to 3.0 s, then raises his hand in a wave at 4.25 to 4.59 s. The prompt asked only for one nod with a pull-back.",
+   "metrics": {
+    "n": 192,
+    "med_diff": 0.976,
+    "max_diff": 2.97,
+    "frozen_frames": 0,
+    "longest_frozen_run": 0,
+    "spikes_s": [],
+    "max_luma_step": 0.57,
+    "luma_range": [
+     78.3,
+     81.0
+    ]
+   },
+   "fault": "0.5-3.0 s: leans and moves a hand across the scroll; 4.25-4.59 s: raises his right hand in a wave. Hands move against the shot.",
+   "fix_type": "retry_same_still",
+   "fix": "Retry from the same still, prompt adds: 'his gloved hands stay resting at his sides for the whole shot; he does not lean, reach, point or wave; his only motion is one small nod.'",
+   "credits": 5
+  },
+  "P5:05a.1": {
+   "row": "P5:05a.1",
+   "take": "t01",
+   "use_s": 4.07,
+   "verdict": "KEEP",
+   "clean_s": [
+    0,
+    4.07
+   ],
+   "notes": "Engineer in grey overcoat beside the magnetron rig; steady push-in, face stable. The panel meters show soft tick-mark dial faces but no numbers.",
+   "metrics": {
+    "n": 192,
+    "med_diff": 1.493,
+    "max_diff": 1.762,
+    "frozen_frames": 0,
+    "longest_frozen_run": 0,
+    "spikes_s": [],
+    "max_luma_step": 0.38,
+    "luma_range": [
+     37.7,
+     41.3
+    ]
+   },
+   "use_window_s": [
+    0,
+    4.07
+   ]
+  },
+  "P5:05a.2": {
+   "row": "P5:05a.2",
+   "take": "t01",
+   "use_s": 4.39,
+   "verdict": "KEEP",
+   "clean_s": [
+    0,
+    4.39
+   ],
+   "notes": "Close on the overcoat pocket with the sagging paper-wrapped bar; slow push-in, wrapper and pocket stay put.",
+   "metrics": {
+    "n": 192,
+    "med_diff": 1.149,
+    "max_diff": 1.481,
+    "frozen_frames": 0,
+    "longest_frozen_run": 0,
+    "spikes_s": [],
+    "max_luma_step": 0.51,
+    "luma_range": [
+     73.1,
+     79.2
+    ]
+   },
+   "use_window_s": [
+    0,
+    4.39
+   ]
+  },
+  "P5:05a.3": {
+   "row": "P5:05a.3",
+   "take": "t01",
+   "use_s": 4.42,
+   "verdict": "FIX",
+   "clean_s": [
+    0,
+    0.75
+   ],
+   "notes": "The engineer raises an eyebrow as asked, but the chocolate is crisp, intact squares in a foil wrapper rather than a softened, melted bar. His fingers re-grip and turn it between about 0.75 and 3.0 s.",
+   "metrics": {
+    "n": 192,
+    "med_diff": 2.36,
+    "max_diff": 4.331,
+    "frozen_frames": 0,
+    "longest_frozen_run": 0,
+    "spikes_s": [],
+    "max_luma_step": 0.54,
+    "luma_range": [
+     74.6,
+     82.9
+    ]
+   },
+   "fault": "0.75-3.0 s: hand turns the bar and the wrapper reshapes; throughout, the bar reads as solid unmelted squares, which contradicts 'felt a melted chocolate bar'.",
+   "fix_type": "retry_same_still",
+   "fix": "Retry from the same still, prompt adds: 'the chocolate bar is visibly soft and melted, drooping and smeared inside its paper wrapper; his hand holds it perfectly still and never turns or re-grips it.'",
+   "credits": 5
+  },
+  "S01:R1": {
+   "row": "S01:R1",
+   "take": "t01",
+   "use_s": 4.46,
+   "verdict": "KEEP",
+   "clean_s": [
+    0,
+    4.46
+   ],
+   "notes": "9:16 full-bleed. Transistor rig with a resting hand and an oscilloscope heartbeat spike that pulses and dims; the hand holds still and the light is stable.",
+   "metrics": {
+    "n": 192,
+    "med_diff": 1.037,
+    "max_diff": 1.507,
+    "frozen_frames": 0,
+    "longest_frozen_run": 0,
+    "spikes_s": [],
+    "max_luma_step": 0.5,
+    "luma_range": [
+     68.5,
+     76.3
+    ]
+   },
+   "use_window_s": [
+    0,
+    4.46
+   ]
+  },
+  "S01:R3": {
+   "row": "S01:R3",
+   "take": "t01",
+   "use_s": 5.1,
+   "verdict": "FIX",
+   "clean_s": [
+    0,
+    4.5
+   ],
+   "notes": "9:16 full-bleed. Spike from 0 to 2.0 s, flat line 2.25 to 3.75 s, spike again at 4.0 s: matches the line. From 4.75 s the trace turns into a busy multi-spike waveform.",
+   "metrics": {
+    "n": 192,
+    "med_diff": 0.684,
+    "max_diff": 1.87,
+    "frozen_frames": 0,
+    "longest_frozen_run": 0,
+    "spikes_s": [],
+    "max_luma_step": 0.57,
+    "luma_range": [
+     67.5,
+     71.0
+    ]
+   },
+   "fault": "4.75-5.1 s: the trace becomes a run of jagged spikes instead of a single heartbeat spike.",
+   "fix_type": "edit",
+   "fix": "Edit only, 0 cr: use 0-4.5 s retimed to 5.1 s (setpts 1.133x) so the busy multi-spike trace from 4.75 s is never shown.",
+   "credits": 0
+  },
+  "S01:R4": {
+   "row": "S01:R4",
+   "take": "t01",
+   "use_s": 4.78,
+   "verdict": "KEEP",
+   "clean_s": [
+    0,
+    4.78
+   ],
+   "notes": "9:16 full-bleed. Gloved palm holding a rounded amber pacemaker in front of the OR; device and hand stay consistent. A background surgeon steps across behind from about 3.0 s, which is minor.",
+   "metrics": {
+    "n": 192,
+    "med_diff": 1.966,
+    "max_diff": 4.57,
+    "frozen_frames": 0,
+    "longest_frozen_run": 0,
+    "spikes_s": [],
+    "max_luma_step": 0.95,
+    "luma_range": [
+     107.3,
+     123.7
+    ]
+   },
+   "use_window_s": [
+    0,
+    4.78
+   ]
+  },
+  "S02:R1": {
+   "row": "S02:R1",
+   "take": "t02",
+   "use_s": 3.16,
+   "verdict": "KEEP",
+   "clean_s": [
+    1.5,
+    4.66
+   ],
+   "notes": "Lead check (full 0-8 s 2 fps sheet): whole page lifts with the note 0.75-1.25 s (the metric spike); from 1.5 s to 8.0 s the book is flat and only the note corner trembles. t02 already used its one retry, so trim in at 1.5 s: use 1.5-4.66 s.",
+   "metrics": {
+    "n": 192,
+    "med_diff": 0.907,
+    "max_diff": 11.781,
+    "frozen_frames": 0,
+    "longest_frozen_run": 0,
+    "spikes_s": [
+     1.12,
+     1.17,
+     1.21,
+     1.25,
+     1.29,
+     1.33,
+     1.38,
+     1.42,
+     1.46,
+     1.5
+    ],
+    "max_luma_step": 4.94,
+    "luma_range": [
+     104.1,
+     115.7
+    ]
+   },
+   "lead_overturn": true,
+   "use_window_s": [
+    1.5,
+    4.66
+   ]
+  },
+  "S02:R3": {
+   "row": "S02:R3",
+   "take": "t01",
+   "use_s": 5.0,
+   "verdict": "KEEP",
+   "clean_s": [
+    0,
+    5.0
+   ],
+   "notes": "9:16 full-bleed. Engineer in a patterned cardigan holding the upright hymnal with a yellow bookmark at the top; push-in to the bookmark, face and hands consistent.",
+   "metrics": {
+    "n": 192,
+    "med_diff": 2.333,
+    "max_diff": 2.904,
+    "frozen_frames": 0,
+    "longest_frozen_run": 0,
+    "spikes_s": [],
+    "max_luma_step": 0.62,
+    "luma_range": [
+     61.7,
+     70.8
+    ]
+   },
+   "use_window_s": [
+    0,
+    5.0
+   ]
+  },
+  "S02:R4": {
+   "row": "S02:R4",
+   "take": "t01",
+   "use_s": 4.87,
+   "verdict": "KEEP",
+   "clean_s": [
+    0,
+    4.87
+   ],
+   "notes": "9:16 full-bleed. Shopper's hand resting on top of tall yellow pad stacks; slow push-in, the hand never grips and the light is stable.",
+   "metrics": {
+    "n": 192,
+    "med_diff": 1.961,
+    "max_diff": 2.516,
+    "frozen_frames": 0,
+    "longest_frozen_run": 0,
+    "spikes_s": [],
+    "max_luma_step": 0.69,
+    "luma_range": [
+     87.0,
+     100.9
+    ]
+   },
+   "use_window_s": [
+    0,
+    4.87
+   ]
+  }
+ }
+}
