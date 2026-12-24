@@ -1,0 +1,54 @@
+{
+  "job": "J6939",
+  "film": "HOS:136",
+  "row": "P4:53b",
+  "take": 2,
+  "spoken_line": {
+    "text": "forced test director Kenneth Bainbridge to hold the",
+    "dur_s": 3.28,
+    "who_card": "Kenneth Bainbridge / 1904-1996 · Trinity test director"
+  },
+  "maker": {
+    "agent": "gemini",
+    "job": "J6938",
+    "receipt_file": "02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/07_Edit-Project/STILL_REMINT_P4_53b_v01.json",
+    "receipt_pr": "TheLaughingGod1986/history-of-science#1290",
+    "receipt_pr_state_at_check": "OPEN"
+  },
+  "checker": {
+    "agent": "claudecode",
+    "role": "independent non-maker worker (not the maker; not the Chief)",
+    "checked_at_utc": "2026-12-24T00:30:00Z",
+    "method": "Direct full-size 1376x768 view of P4_53b_t2.png beside P4_53b_t1.png, plus three detail crops at 3x (brass toggle console, hands/lower torso, head and glasses); NAS SHA-256 recomputed."
+  },
+  "decision": "KEEP",
+  "file": "studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/04_Generated-Clips/stills_v02/P4_53b_t2.png",
+  "sha256": "dde8defc53f07f8a79e753f7e654f7161d9897f00c5b7c2858a45ebee4e4f5ca",
+  "dimensions": [
+    1376,
+    768
+  ],
+  "sha256_matches_remint_manifest": true,
+  "t1_untouched": {
+    "file": "studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/04_Generated-Clips/stills_v02/P4_53b_t1.png",
+    "sha256": "d2411c779c9be7b7579a753d55c8928537788f7c87bfcfda21464f6cb3b36412",
+    "verified_untouched": true
+  },
+  "checks": {
+    "1_style_and_palette": "PASS: premium HOS 3D cartoon look (rounded stylised figure, tactile cloth and rough timber/adobe), warm tungsten bunker light against a cool dark rain-streaked window; matches the t1 and neighbouring P4 stills. Timber-and-earth shelter reads as 1945 desert control bunker; rain on the window fits the weather hold in the line.",
+    "2_no_famous_likeness": "PASS: three-quarter rear-side view, about two-thirds of the head is back of head and hair; the visible profile is a rounded generic cartoon face with tortoiseshell glasses and tousled sandy hair. I could not match it to any actor or public figure. t1 by contrast was a lean frontal face with an actor-like likeness, which matches the classifier block. Whether Veo's classifier now accepts it can only be shown by the J6940 0-credit attempt.",
+    "3_no_text_and_clean_hands": "PASS: the console is a plain riveted plate with 10 brass toggle switches; zero dials, gauges, clock, numbers, letters or labels anywhere in frame. Nothing is handled. Right hand hangs relaxed at his side by the desk edge (fingers clipped by the bottom frame edge, not malformed); left arm hangs by the hip with the hand hidden behind the torso. No extra or fused fingers visible."
+  },
+  "minor_notes": [
+    "The figure no longer follows the row prompt's 'lean physicist with short fair hair' (CHIEF_ROW_CHANGES_v02); this is the deliberate J6938 change to clear the t1 prominent-person block. The WHO card names Bainbridge, and the stylised stand-in is acceptable under the house no-real-likeness rule.",
+    "Right hand sits on the bottom frame edge; a slow push-in will crop it further. Keep the J6940 motion to a gentle push with hands still, as the row prompt already says."
+  ],
+  "next_step": {
+    "unblock_job": "J6940",
+    "kept_still": "studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/04_Generated-Clips/stills_v02/P4_53b_t2.png",
+    "kept_still_sha256": "dde8defc53f07f8a79e753f7e654f7161d9897f00c5b7c2858a45ebee4e4f5ca",
+    "note": "J6940 animates P4:53b (Veo 3.1 - Lite) from P4_53b_t2.png, not t1. PR #1290 (maker receipt) is still open and needs Chief merge."
+  },
+  "gbp": 0,
+  "credits": 0
+}
