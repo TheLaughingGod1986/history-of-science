@@ -422,9 +422,13 @@ def main() -> int:
     # 8. Verify key corrected numbers appear in COST_MANIFEST_v04.md and status.json
     for token in ("660", "709", "729", "1,062", "1,227", "1,131", "1,296", "25", "64", "79", "714", "1,077", "9,980", "9,965", "3.16", "15s=60"):
         check(token in manifest_md, f"COST_MANIFEST_v04.md missing expected verified figure '{token}'", errors)
-    status_str = status_doc["stages"]["picture"]["waiting"] + " " + status_doc["next"]
-    for token in ("729", "1,227", "79", "714", "1,077", "9,980", "9,965", "584ccd690f"):
-        check(token in status_str, f"status.json missing expected verified token '{token}'", errors)
+    # The status line quotes the plan only while the clips are still to be made. Once the picture stage is done
+    # (J6992, 24 Dec 2026) it moves on to the edit, and reading its old wording here turned every run red.
+    picture = status_doc["stages"]["picture"]
+    if picture.get("state") != "done":
+        status_str = picture.get("waiting", "") + " " + status_doc["next"]
+        for token in ("729", "1,227", "79", "714", "1,077", "9,980", "9,965", "584ccd690f"):
+            check(token in status_str, f"status.json missing expected verified token '{token}'", errors)
 
     if errors:
         print("FAIL — HOS 137 Flow pricing arithmetic check found errors:")
