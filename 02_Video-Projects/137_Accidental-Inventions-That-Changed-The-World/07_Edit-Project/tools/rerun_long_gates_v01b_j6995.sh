@@ -2,7 +2,7 @@
 set -euo pipefail
 OUT="/Volumes/data/studio-live/History Of Science/02_Video-Projects/137_Accidental-Inventions-That-Changed-The-World/07_Edit-Project/cut_v01"
 SCR="/Volumes/data/studio-live/scratch/hos137_cut_v01"
-OWB="/Users/benjaminoats/YouTube/orbit-with-ben/scripts"
+OWB="$HOME/YouTube/orbit-with-ben/scripts"
 ARC="/Volumes/data/mac-mini-archive/YouTube/History Of Science/02_Video-Projects/137_Accidental-Inventions-That-Changed-The-World/07_Edit-Project/cut_v01"
 V=/tmp/hos137_video_only_v01b.mp4; F=/tmp/hos137_cut_v01_silent_bed.mp4
 RV="$OUT/REVIEWED_OK_CUT_J6995_v01.json"
