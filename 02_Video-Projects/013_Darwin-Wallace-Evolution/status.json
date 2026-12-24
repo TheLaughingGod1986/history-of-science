@@ -3,7 +3,7 @@
   "title": "Evolution: The Letter That Forced Darwin to Publish",
   "air": "2026-12-31",
   "ready_by": "2026-12-13",
-  "summary": "Ben approved exact cut v02 on 22 Dec at 17:40:52.829Z (J6319). Existing upload bJkyjRru668 is processed, Private and scheduled for 31 Dec 18:00 UTC. J6769 reload confirms package description/tags, not Made for Kids and AI Yes. Studio finishing remains; no final release PASS.",
+  "summary": "Approved by Ben, uploaded and scheduled for Thu 31 Dec 18:00 London. Studio finishing is done. Only the rival-film check two days before is left.",
   "stages": {
     "topic": {
       "state": "done",
@@ -101,12 +101,13 @@
     "scheduled": {
       "state": "doing",
       "due": "2026-12-29",
-      "waiting": "Chief review of J6769 Studio finishing; pinned question after observed Public; no release PASS yet.",
-      "owner": "codex",
-      "note": "J6719 upload bJkyjRru668; J6769 22:35Z hard reload confirms processed, Private + 31 Dec 18:00 UTC, AI Yes, not Made for Kids, exact description and tag strings. POST_UPLOAD_RECORD_v01.json preserves immutable upload receipt. J6769 runs 2-3 (22 Dec 23:03-23:45Z): end screen, cards 5:10 + 7:00, series playlist, en-GB script SRT serving (ASR kept), Premiere off, Paid No; API private + 31 Dec 18:00Z after each save."
+      "waiting": "rival-film check on 29 December (J6771), then release on 31 December",
+      "owner": "Chief",
+      "note": "J6719 upload bJkyjRru668; J6769 22:35Z hard reload confirms processed, Private + 31 Dec 18:00 UTC, AI Yes, not Made for Kids, exact description and tag strings. POST_UPLOAD_RECORD_v01.json preserves immutable upload receipt. J6769 runs 2-3 (22 Dec 23:03-23:45Z): end screen, cards 5:10 + 7:00, series playlist, en-GB script SRT serving (ASR kept), Premiere off, Paid No; API private + 31 Dec 18:00Z after each save. Chief (claude, 24 Dec 2026): Studio finishing (J6769) is accepted on these read-backs. Rival-film checks J6975 (24 Dec) and J6771 (29 Dec); thumbnail test check J6774 and pinned question J6776 follow the release.",
+      "underway": false
     }
   },
   "claims": [],
-  "next": "",
+  "next": "Rival-film check on 29 December, then release on 31 December and pin the viewer question.",
   "youtubeId": "bJkyjRru668"
 }
