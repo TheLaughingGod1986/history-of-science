@@ -1,0 +1,162 @@
+{
+  "job": "J5678",
+  "version": "v01",
+  "delta_s": -13.92,
+  "old_vo_duration_s": 532.72,
+  "new_vo_duration_s": 518.8,
+  "old_film_extent_s": 535.3,
+  "new_film_extent_s": 521.38,
+  "music_bed_status": "No 05_Music bed file has been generated yet for HOS 011 (confirmed across repo and NAS); J4644 final assembly generates and lays the film's own period score bed and SFX stems after J5669/J4643 picture acceptance. All chapter music transitions and full-runtime bounds are retimed below.",
+  "music_runtime_s": [
+    0.0,
+    521.38
+  ],
+  "music_chapter_crossfades": [
+    {
+      "part": 1,
+      "title": "The Race Against Pain",
+      "mood": "wonder_tension",
+      "old_window_s": [
+        0.0,
+        86.8
+      ],
+      "new_window_s": [
+        0.0,
+        72.88
+      ],
+      "crossfade_at_start_s": null
+    },
+    {
+      "part": 2,
+      "title": "A Gas That Made People Laugh",
+      "mood": "discovery_explain",
+      "old_window_s": [
+        86.8,
+        175.66
+      ],
+      "new_window_s": [
+        72.88,
+        161.74
+      ],
+      "crossfade_at_start_s": [
+        71.88,
+        74.88
+      ]
+    },
+    {
+      "part": 3,
+      "title": "This Is No Humbug",
+      "mood": "wonder_tension",
+      "old_window_s": [
+        175.66,
+        271.88
+      ],
+      "new_window_s": [
+        161.74,
+        257.96
+      ],
+      "crossfade_at_start_s": [
+        160.74,
+        163.74
+      ]
+    },
+    {
+      "part": 4,
+      "title": "The Fight Over Who Was First",
+      "mood": "wonder_tension",
+      "old_window_s": [
+        271.88,
+        366.26
+      ],
+      "new_window_s": [
+        257.96,
+        352.34
+      ],
+      "crossfade_at_start_s": [
+        256.96,
+        259.96
+      ]
+    },
+    {
+      "part": 5,
+      "title": "Across the Ocean",
+      "mood": "discovery_explain",
+      "old_window_s": [
+        366.26,
+        535.3
+      ],
+      "new_window_s": [
+        352.34,
+        521.38
+      ],
+      "crossfade_at_start_s": [
+        351.34,
+        354.34
+      ]
+    }
+  ],
+  "music_fade_out_s": [
+    518.8,
+    521.38
+  ],
+  "end_card": {
+    "row_id": "P5:17_cream_end_card",
+    "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J2563_free_graphics_v03/P5_17_cream_end_card.mp4",
+    "sha256": "f1af1c944b8b21b14932856bef4869d1c59efea2bb652901fda036f879ac839d",
+    "old_window_s": [
+      532.72,
+      535.3
+    ],
+    "new_window_s": [
+      518.8,
+      521.38
+    ],
+    "hold_s": 2.58,
+    "youtube_studio_end_screen_last_20s_window_s": [
+      501.38,
+      521.38
+    ]
+  },
+  "chapters": [
+    {
+      "part": 1,
+      "old_ts": "0:00",
+      "new_ts": "0:00",
+      "new_s": 0.0,
+      "title": "The race against pain"
+    },
+    {
+      "part": 2,
+      "old_ts": "1:27",
+      "new_ts": "1:13",
+      "new_s": 72.88,
+      "title": "A gas that made people laugh"
+    },
+    {
+      "part": 3,
+      "old_ts": "2:56",
+      "new_ts": "2:42",
+      "new_s": 161.74,
+      "title": "\"This is no humbug\""
+    },
+    {
+      "part": 4,
+      "old_ts": "4:32",
+      "new_ts": "4:18",
+      "new_s": 257.96,
+      "title": "The fight over who was first"
+    },
+    {
+      "part": 5,
+      "old_ts": "6:06",
+      "new_ts": "5:52",
+      "new_s": 352.34,
+      "title": "Across the ocean"
+    }
+  ],
+  "description_draft_v04": {
+    "path": "11_Upload-Package/Descriptions/surgery_long_description_v04_j5678.txt",
+    "sha256": "efabb7e1e86bf88c57889990080c4a583bde96ded70f9b74f66e66f18516de77",
+    "note": "Primary title unchanged; v01-v03 and PACKAGE_MANIFEST.json left untouched until J5669/Chief acceptance."
+  }
+}

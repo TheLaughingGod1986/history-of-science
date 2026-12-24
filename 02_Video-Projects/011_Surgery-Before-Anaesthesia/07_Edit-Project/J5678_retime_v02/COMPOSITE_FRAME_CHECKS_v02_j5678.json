@@ -1,0 +1,238 @@
+{
+  "job": "J5678",
+  "version": "v02",
+  "all_pass": true,
+  "count": 9,
+  "sheet_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J5678_composite_checks_v02/J5678_COMPOSITE_SHEET_v02.jpg",
+  "sheet_sha256": "d23b68a60841fd633bae47923fd13e07f7c4b2287a6ce1f201efb0b7a43751f3",
+  "checks": [
+    {
+      "check_id": "01_p1_01_answer_1p50s",
+      "row_id": "P1:01",
+      "abs_s": 1.5,
+      "local_s": 1.5,
+      "purpose": "Answer image <=5s (zero label before 5.00 s)",
+      "active_unified_cues": [],
+      "metrics": {
+        "mean": 72.88,
+        "p95": 175.0,
+        "std": 51.61,
+        "p2_headline_box_max": 239,
+        "credit_box_max": 219,
+        "p1_header_box_max": 218,
+        "near_black_pass": true
+      },
+      "frame_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J5678_composite_checks_v02/01_p1_01_answer_1p50s.jpg",
+      "frame_sha256": "5fe98f7f5a637433cc55071064dca4935da53cfebd95d9a969dd44d77ca805c3",
+      "pass": true
+    },
+    {
+      "check_id": "02_p1_02_promise_5p40s",
+      "row_id": "P1:02_cg_promise",
+      "abs_s": 5.4,
+      "local_s": 1.2,
+      "purpose": "Rebuilt promise graphic cue 1: 'the gas'",
+      "active_unified_cues": [
+        {
+          "row_id": "P1:02_cg_promise",
+          "layer": "baked_cue",
+          "text": "the gas"
+        }
+      ],
+      "metrics": {
+        "mean": 107.86,
+        "p95": 190.0,
+        "std": 69.11,
+        "p2_headline_box_max": 188,
+        "credit_box_max": 119,
+        "p1_header_box_max": 240,
+        "near_black_pass": true
+      },
+      "frame_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J5678_composite_checks_v02/02_p1_02_promise_5p40s.jpg",
+      "frame_sha256": "12d3dca127e73ef3ba58e69d423c55217ef69e2329597abff03e8f7e83a4f304",
+      "pass": true
+    },
+    {
+      "check_id": "03_p1_02_promise_8p50s",
+      "row_id": "P1:02_cg_promise",
+      "abs_s": 8.5,
+      "local_s": 4.3,
+      "purpose": "Rebuilt promise graphic cue 3: 'the demonstration'",
+      "active_unified_cues": [
+        {
+          "row_id": "P1:02_cg_promise",
+          "layer": "baked_cue",
+          "text": "the demonstration"
+        }
+      ],
+      "metrics": {
+        "mean": 106.32,
+        "p95": 190.0,
+        "std": 69.65,
+        "p2_headline_box_max": 189,
+        "credit_box_max": 118,
+        "p1_header_box_max": 239,
+        "near_black_pass": true
+      },
+      "frame_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J5678_composite_checks_v02/03_p1_02_promise_8p50s.jpg",
+      "frame_sha256": "f420b1f7743c3db7933df47f92def0d89b247299606170496ec798ef0aad6126",
+      "pass": true
+    },
+    {
+      "check_id": "04_p1_06_liston_who_24p50s",
+      "row_id": "P1:06",
+      "abs_s": 24.5,
+      "local_s": 2.08,
+      "purpose": "Liston WHO moved to Part 01 first mention",
+      "active_unified_cues": [
+        {
+          "row_id": "P1:06",
+          "layer": "external_overlay",
+          "text": "Robert Liston (1794\u20131847) \u2014 London surgeon"
+        }
+      ],
+      "metrics": {
+        "mean": 81.97,
+        "p95": 193.0,
+        "std": 53.92,
+        "p2_headline_box_max": 247,
+        "credit_box_max": 181,
+        "p1_header_box_max": 251,
+        "near_black_pass": true
+      },
+      "frame_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J5678_composite_checks_v02/04_p1_06_liston_who_24p50s.jpg",
+      "frame_sha256": "55aa424e15c11f70b0b8739b5d31a0a25a1a47c464e216e76b70d8239d67e773",
+      "pass": true
+    },
+    {
+      "check_id": "05_p2_07b_long_clear_135p38s",
+      "row_id": "P2:07b_cg_timeline_42yr",
+      "abs_s": 135.38,
+      "local_s": 1.8,
+      "purpose": "Shifted 149.30->135.38 s: Long WHO active, March 1842 headline dark (<140)",
+      "active_unified_cues": [
+        {
+          "row_id": "P2:07a",
+          "layer": "external_overlay",
+          "text": "Crawford Long (1815\u20131878) \u2014 Georgia physician"
+        }
+      ],
+      "metrics": {
+        "mean": 54.98,
+        "p95": 94.0,
+        "std": 22.69,
+        "p2_headline_box_max": 50,
+        "credit_box_max": 149,
+        "p1_header_box_max": 160,
+        "near_black_pass": true
+      },
+      "frame_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J5678_composite_checks_v02/05_p2_07b_long_clear_135p38s.jpg",
+      "frame_sha256": "ecaecc736df7e2d4d3cf326530957bffa6290ba0e989ca8f3658cfccf3b2d07b",
+      "pass": true
+    },
+    {
+      "check_id": "06_p2_07b_march1842_137p08s",
+      "row_id": "P2:07b_cg_timeline_42yr",
+      "abs_s": 137.08,
+      "local_s": 3.5,
+      "purpose": "Shifted 151.00->137.08 s: March 1842 baked reveal after Long WHO cleared",
+      "active_unified_cues": [
+        {
+          "row_id": "P2:07b_cg_timeline_42yr",
+          "layer": "baked_cue",
+          "text": "March 1842"
+        }
+      ],
+      "metrics": {
+        "mean": 55.07,
+        "p95": 94.0,
+        "std": 23.43,
+        "p2_headline_box_max": 245,
+        "credit_box_max": 120,
+        "p1_header_box_max": 160,
+        "near_black_pass": true
+      },
+      "frame_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J5678_composite_checks_v02/06_p2_07b_march1842_137p08s.jpg",
+      "frame_sha256": "9b26b652b94ff64f882e062fc4a406e563ce8390315c025b296bd9da06b92fec",
+      "pass": true
+    },
+    {
+      "check_id": "07_p3_09a_ether_dome_246p08s",
+      "row_id": "P3:09a_arch_ether_dome_1847",
+      "abs_s": 246.08,
+      "local_s": 1.5,
+      "purpose": "Shifted 260.00->246.08 s: Google Art Project credit baked on screen",
+      "active_unified_cues": [
+        {
+          "row_id": "P3:09a_arch_ether_dome_1847",
+          "layer": "baked_credit",
+          "text": "Southworth & Hawes (1847), Google Art Project / Public domain"
+        }
+      ],
+      "metrics": {
+        "mean": 62.94,
+        "p95": 156.0,
+        "std": 42.66,
+        "p2_headline_box_max": 161,
+        "credit_box_max": 240,
+        "p1_header_box_max": 191,
+        "near_black_pass": true
+      },
+      "frame_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J5678_composite_checks_v02/07_p3_09a_ether_dome_246p08s.jpg",
+      "frame_sha256": "363ab5067fafbc6af710035a5c482ed69f740248d467076f163bde931791f075",
+      "pass": true
+    },
+    {
+      "check_id": "08_p5_07a_snow_credit_422p00s",
+      "row_id": "P5:07a_arch_snow_chloroform_1858",
+      "abs_s": 422.0,
+      "local_s": 6.29,
+      "purpose": "Shifted 435.92->422.00 s: Snow L0058154 Wellcome credit baked on screen",
+      "active_unified_cues": [
+        {
+          "row_id": "P5:07a_arch_snow_chloroform_1858",
+          "layer": "baked_credit",
+          "text": "Snow-type chloroform inhaler (1848-1870), Wellcome L0058154 / CC BY 4.0"
+        }
+      ],
+      "metrics": {
+        "mean": 56.99,
+        "p95": 186.0,
+        "std": 46.91,
+        "p2_headline_box_max": 255,
+        "credit_box_max": 239,
+        "p1_header_box_max": 255,
+        "near_black_pass": true
+      },
+      "frame_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J5678_composite_checks_v02/08_p5_07a_snow_credit_422p00s.jpg",
+      "frame_sha256": "ceb98f61820df2f52e9a9b5e2a2c68394197fcb96ab8e555d64a8c47e2d47fe2",
+      "pass": true
+    },
+    {
+      "check_id": "09_p4_06a_timeline_315p00s",
+      "row_id": "P4:06a_cg_master_timeline",
+      "abs_s": 315.0,
+      "local_s": 1.98,
+      "purpose": "Shifted 328.92->315.00 s: J5842 master timeline (1844 \u2014 Two years earlier)",
+      "active_unified_cues": [
+        {
+          "row_id": "P4:06a_cg_master_timeline",
+          "layer": "baked_cue",
+          "text": "1844 \u2014 Two years earlier"
+        }
+      ],
+      "metrics": {
+        "mean": 62.4,
+        "p95": 101.0,
+        "std": 27.63,
+        "p2_headline_box_max": 174,
+        "credit_box_max": 121,
+        "p1_header_box_max": 242,
+        "near_black_pass": true
+      },
+      "frame_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J5678_composite_checks_v02/09_p4_06a_timeline_315p00s.jpg",
+      "frame_sha256": "0da2b3131c7dfe24fd1556e8e72b97a823130ced2f63cbce6bff4024023d1d27",
+      "pass": true
+    }
+  ]
+}
