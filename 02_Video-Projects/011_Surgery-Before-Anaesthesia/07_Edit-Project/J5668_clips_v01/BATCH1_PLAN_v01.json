@@ -1,0 +1,22 @@
+{
+ "job": "J5668",
+ "film": "HOS:011",
+ "status": "DRAFT for next J5668 run; nothing generated; 0 credits; GBP 0",
+ "batch": 1,
+ "route": "Flow Veo 3.1 - Lite, 16:9, 8 s, x1, 'Generating will use 5 credits' read back, start frame = kept still (KEPT_STILLS_INVENTORY_v01.json), one Flow job at a time under studio-9222.lock + SharedFlowAccounting, balance read before and after every Create, stop on any unexplained change",
+ "kit": "adapt ~/_desk/J6947/run_retries_t02.py (imports ~/_desk/J6881/run_clips.py); swap still verification to KEPT_STILLS_INVENTORY_v01.json; reservation HOS011_J5668_B1_8 cap 40; output NAS 04_Generated-Clips/J5668_clips_v01/<row>_lite8s_t0N_{raw,silent}.mp4, never overwrite J5724 t01",
+ "credits": {"batch": 40, "ruling_cap_total": 450},
+ "review": "batch looked at by a non-maker (not claudecode) before batch 2 starts; >2 of 8 lost = stop and change the shots, not the retries",
+ "required_line": "Preserve the supplied composition and object identities throughout; no new objects or writing.",
+ "rows": [
+  {"row": "P2:10a", "why": "J5725 retake (lantern appeared)", "prompt": "Stylised 3D animated historical scene, painterly lighting, rich period wood, brass and glass textures. Quiet wooden porch of a rural doctor's office, dusty coach road under clear daylight, plain unlabelled amber bottle on the porch rail. Very slow pan right; nothing else moves. Preserve the supplied composition and object identities throughout; no new objects or writing. Silent."},
+  {"row": "P4:02b", "why": "J5725 retake (seal grew out of bottle)", "prompt": "Stylised 3D animated historical scene, painterly lighting. Window daylight on a glass apothecary bottle of orange-tinted liquid beside a blank red-wax-sealed parchment on a mahogany desk. Very slow push in; the objects stay exactly as they are. Preserve the supplied composition and object identities throughout; no new objects or writing. Silent."},
+  {"row": "P4:03b", "why": "J5725 retake (vapour plume, hand/cork drift)", "prompt": "Stylised 3D animated historical scene, painterly lighting. Two surgeons in a bright ward corridor stand still holding an open orange-tinted bottle and smile; they only blink. Clear still air with no smoke, steam, mist or vapour anywhere. Very slow push in. Preserve the supplied composition and object identities throughout; no new objects or writing. Silent."},
+  {"row": "P4:04b", "why": "J5725 retake (pen levitated)", "prompt": "Stylised 3D animated historical scene, painterly lighting. A steel nib pen lies still beside a blank cream letter and a brass inkstand in daylight; the pen never moves. Very slow push in. Preserve the supplied composition and object identities throughout; no new objects or writing. Silent."},
+  {"row": "P2:08a", "why": "kept J5729 still; Lite originally", "prompt": "TO WRITE from J5729 brief: slow camera move and blinking only, name nobody, no-text/clear-air line + required line"},
+  {"row": "P3:10a", "why": "J5735 accepted prep", "prompt_source": "OWB jobs/reviews/J5735/INPUT_CHECKS.json rows[0].prompt_proposed (trim to slow camera only; keep required line)"},
+  {"row": "P4:07a", "why": "J5735 accepted prep", "prompt_source": "OWB jobs/reviews/J5735/INPUT_CHECKS.json rows[1].prompt_proposed"},
+  {"row": "P4:07b", "why": "J5735 accepted prep", "prompt_source": "OWB jobs/reviews/J5735/INPUT_CHECKS.json rows[2].prompt_proposed"}
+ ],
+ "open_question_for_next_run": "14 rows were Omni 1.2 Flash (24 cr) originally; 'about 306 credits for 27 scenes' in the 23 Dec ruling implies they stay Omni. Read the displayed Omni price on the day before batch 2; total at posted prices = 14x24 + 18x5 = 426 <= 450."
+}
