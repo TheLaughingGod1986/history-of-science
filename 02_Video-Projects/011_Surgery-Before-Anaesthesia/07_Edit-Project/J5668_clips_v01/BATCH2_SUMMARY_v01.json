@@ -1,0 +1,97 @@
+[
+ {
+  "row": "P4:08a",
+  "outcome": "HARVESTED",
+  "debit": 5,
+  "bal": "8885->8880",
+  "frames": 192,
+  "fps": "24/1",
+  "dur": 8.0,
+  "silent_sha": "79dd1614ed926e70e105f51be79a8c23f1d4807c9e4db40b96594aec2f7e9de4",
+  "prompt_sha": "3b1cce25647b5826674296bfe81d2fd83c59146a653b4eec442427d9706d9e12",
+  "sha_ok": true
+ },
+ {
+  "row": "P4:09a",
+  "outcome": "HARVESTED",
+  "debit": 5,
+  "bal": "8880->8875",
+  "frames": 192,
+  "fps": "24/1",
+  "dur": 8.0,
+  "silent_sha": "3550a363c934f27879a04cc221bfcf4cd18db63843cf147efe2e843da5ec1033",
+  "prompt_sha": "0ef7c1ddfdac01112c0e7202b08a885a387e3e8b18ee3a35a702e8f5e3b0cedc",
+  "sha_ok": true
+ },
+ {
+  "row": "P5:07b",
+  "outcome": "HARVESTED",
+  "debit": 5,
+  "bal": "8875->8870",
+  "frames": 192,
+  "fps": "24/1",
+  "dur": 8.0,
+  "silent_sha": "a6cfed238989a76797e43d3ea083f1e40bfee83ef7c7e376834724ef90592c6e",
+  "prompt_sha": "9c13104592cd52fa19c61c3c1a01195ac357e1f6a1de47ab975ff897142f5830",
+  "sha_ok": true
+ },
+ {
+  "row": "P5:09a",
+  "outcome": "HARVESTED",
+  "debit": 5,
+  "bal": "8870->8865",
+  "frames": 192,
+  "fps": "24/1",
+  "dur": 8.0,
+  "silent_sha": "2c0cddf1d401bd497697f3e1a9daa2561e03889ce475039ab83cd3d6100d4c4e",
+  "prompt_sha": "50d527697fdf22d49299ca19ef3bb4f1da1ff7656bdbfa3ff04f0aeadc907dd3",
+  "sha_ok": true
+ },
+ {
+  "row": "P5:15a",
+  "outcome": "HARVESTED",
+  "debit": 5,
+  "bal": "8865->8860",
+  "frames": 192,
+  "fps": "24/1",
+  "dur": 8.0,
+  "silent_sha": "7cff5200d0d91cf0a52e24c128dbc99dec5d1b7e16d451bde1fcc968cf627b9a",
+  "prompt_sha": "9903f416692431a75224db70cd67a3e6bb71d153d57e87123f2d7d75d031e752",
+  "sha_ok": true
+ },
+ {
+  "row": "P3:04b",
+  "outcome": "FAILED_POLICY",
+  "debit": 0,
+  "bal": "8860->8860",
+  "frames": null,
+  "fps": null,
+  "dur": null,
+  "silent_sha": null,
+  "prompt_sha": "ebb3bd37dbaa19d4bf9d9e2358bee19903c95e6ff64b498eed9fb10fa26fcd7c"
+ },
+ {
+  "row": "P3:05a",
+  "outcome": "HARVESTED",
+  "debit": 5,
+  "bal": "8860->8855",
+  "frames": 192,
+  "fps": "24/1",
+  "dur": 8.0,
+  "silent_sha": "70abde31eb17f263ba8537fc6d813d019bfa13842235aa7347bcf3b572b68fd2",
+  "prompt_sha": "8ddc47fd8bf94507c834a9205c01b202d9c8a766a70b0d764dcce57277530700",
+  "sha_ok": true
+ },
+ {
+  "row": "P3:08b",
+  "outcome": "HARVESTED",
+  "debit": 5,
+  "bal": "8855->8850",
+  "frames": 192,
+  "fps": "24/1",
+  "dur": 8.0,
+  "silent_sha": "7bafca494ba0959b3207063ff1d5d7df35edcc8f44373af4eaa9f8082c0e4a44",
+  "prompt_sha": "0847816f1457f4696d39f8eb938b898f28ea124b6cfdd5cf7a6139c1f4feac43",
+  "sha_ok": true
+ }
+]
