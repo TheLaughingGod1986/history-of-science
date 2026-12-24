@@ -1,0 +1,80 @@
+{
+  "job": "J7017",
+  "reviews": "J7016",
+  "parent": "J5678",
+  "reviewer": "claudecode",
+  "maker": "gemini",
+  "reviewed_at": "2026-12-24",
+  "scope": "Non-maker KEEP/FIX of 7 Route B Part 01 opening start stills; not picture PASS or assembly release",
+  "receipts": {
+    "sha256sums": "45/45 OK (re-run by reviewer)",
+    "flow_credits_per_row": 0,
+    "balance": "7932 -> 7932 on all 7 receipts",
+    "gbp": 0,
+    "dims": "1376x768 (16:9) all 7",
+    "explorer_in_any_frame": false
+  },
+  "qa_crops": "NAS:studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J7016_opening_stills_v01/_qa_J7017/",
+  "summary": {
+    "KEEP": 5,
+    "FIX": 2
+  },
+  "rows": [
+    {
+      "row": "P1:07a",
+      "file": "P1_07a_start_t1.png",
+      "sha256": "198c133ad4337e5cba93550c5cb90430af60353d2b28363f975d53c50d397dd7",
+      "decision": "KEEP",
+      "fault": null,
+      "notes": "Wide tiered wooden theatre under domed skylight, warm daylight, ~19 spaced seated observers (not packed), all mouths closed on zoom (P1_07a_facegrid.png), empty chair + plain stand, no text/plaques/Explorer. Note only: one front-right observer is a youthful beardless figure with centre-parted hair; the same background extra already appears in the kept reference P3_06b_start_v02, so not raised as a fault. One top-left observer stands at the rail; reads as quiet, not a fault."
+    },
+    {
+      "row": "P1:07b",
+      "file": "P1_07b_start_t1.png",
+      "sha256": "b2a544860520a6adc85ad7e15efb0a825d991f14ab07b2d21015334aa4d1db61",
+      "decision": "KEEP",
+      "fault": null,
+      "notes": "Dentist (matches kept ref P3_06b character) holds globe to seated young man's mouth. Zoom (P1_07b_globe.png): exactly two necks (vertical top neck + side mouthpiece neck with dark valve band and flared mouthpiece), no third neck, amber sponges inside, no vapour, no text. House style matches HOS 011."
+    },
+    {
+      "row": "P1:08",
+      "file": "P1_08_start_t1.png",
+      "sha256": "0859504e93f3a75a0d25e29f9fd61a072a8f66d422fb03df39263de54c8a8fa3",
+      "decision": "KEEP",
+      "fault": null,
+      "notes": "White-haired senior surgeon in dark frock coat, fingertips at the neck of a calm seated adult patient. Zoom (P1_08_neck.png): clean unbroken skin, no blade, wound, blood or gore; no text. Patient sits upright with hands resting, eyes closed and a faint calm expression: reads as calm/not flinching, not a slumped deep sleep."
+    },
+    {
+      "row": "P1:09",
+      "file": "P1_09_start_t1.png",
+      "sha256": "66d063e8d064a1f7110c3547dd3a484605ceae71df74256593043463693cf0a2",
+      "decision": "FIX",
+      "fault": "Observer mouths are not closed: on zoom (P1_09_faces.png) at least four faces show clearly parted/open lips - front row 4th from left (approx x750,y465), middle row centre-left grey-haired observer with an open 'O' mouth (approx x578,y375), middle row far left (approx x130,y315) and middle row right (approx x1065,y345). The brief requires mouths closed.",
+      "notes": "Otherwise passes: tiered wooden benches, daylight windows, ~16 spaced observers (not packed), watching intently, no notebooks/text, no Explorer."
+    },
+    {
+      "row": "P1:10",
+      "file": "P1_10_start_t1.png",
+      "sha256": "1f9accc027f33e7ab915ac59970979fcad777090817747cbc5b4a0cc89d06bb3",
+      "decision": "KEEP",
+      "fault": null,
+      "notes": "Three gilt-framed period portraits side by side on dark wood-panelled wall, faces dim with shadowed eyes, single lit candle on brass stick centred below. Zoom (P1_10_frames.png): no plaques, nameplates, signatures or any text on frames, canvases or wall."
+    },
+    {
+      "row": "P1:11",
+      "file": "P1_11_start_t1.png",
+      "sha256": "1ed78527a05a6142b81b2ccaf5156e142e309538ce8c89bfdd1f56137b4277a0",
+      "decision": "FIX",
+      "fault": "Generated pseudo-writing: the open notebook behind the bag (approx x612-690, y585-605) shows a ruled line of glyph-like script marks across its left page (P1_11_notebook.png, 5x). The blurred wall note behind the shelf (approx x790-850, y215-290) also carries faint line marks that read as writing (P1_11_wall.png). The brief requires no generated writing.",
+      "notes": "Otherwise passes: candlelit period lab table, matte crinkled green oiled-silk bag with wood/brass mouthpiece, glass bell jar over pneumatic trough + small flask, no modern rubber balloon, no vapour. Shelf papers carry sketches only (P1_11_shelf.png); closed book right has no title (P1_11_book.png)."
+    },
+    {
+      "row": "P1:13",
+      "file": "P1_13_start_t1.png",
+      "sha256": "037b7d0ef0f9d0d19696ec4b92e5cd7e6049aeb10a8850446e7aa1e673039746",
+      "decision": "KEEP",
+      "fault": null,
+      "notes": "Goose-quill pen resting diagonally on a closed leather-bound notebook beside brass candlestick and brass inkpot in warm candlelight. Zoom (P1_13_book.png): blind-tooled border only; no letters on cover, spine or page edges; background book spines carry no legible text."
+    }
+  ]
+}
