@@ -1,0 +1,58 @@
+{
+  "job": "J7016",
+  "parent_job": "J5678",
+  "film": "HOS:011",
+  "step": "opening_stills_route_b_t2",
+  "ruling": "orbit-with-ben:jobs/reviews/J7018/CHIEF_RULING.md",
+  "maker_t2": "claudecode",
+  "maker_note": "receipt field 'maker' reads 'gemini' because the J7016 kit hard-codes it; the t2 Creates were run by claudecode on 24 Dec 2026 18:48-18:50Z. Receipts kept unedited.",
+  "maker_t1": "gemini",
+  "built_at_utc": "2026-12-24T18:50:14.265331+00:00",
+  "total_credits_debited": 0,
+  "cash_gbp": 0,
+  "keep_from_t1": [
+    "P1:07a",
+    "P1:07b",
+    "P1:08",
+    "P1:10",
+    "P1:13"
+  ],
+  "rows": [
+    {
+      "row": "P1:09",
+      "file": "P1_09_start_t2.png",
+      "sha256": "e16b9166bdda8fc8aa16a74cf9f040c591f11a087056ab72a068f92782e95436",
+      "dims": [
+        1376,
+        768
+      ],
+      "balance_before": 7932,
+      "balance_after": 7932,
+      "credits_debited": 0,
+      "fault_for_take2": "J7017 FIX: at least four observers show parted or open lips (front row 4th from left, middle row centre-left grey-haired open O mouth, middle row far left, middle row right)",
+      "extra_fix": "Most important: every face shows a calm neutral expression with the mouth fully shut and both lips pressed gently together, like a quiet listener holding a still breath; no open mouths, no parted lips, no visible teeth, no speaking, no gasping, no surprised expressions anywhere in the gallery.",
+      "ref_sha256": "edb4e8337d53e5ab0e2f48449a1f627e1cb488ac60ac0c0a3a39dd3dc87bfaf8",
+      "compare_sheet": "NAS:studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J7016_opening_stills_v01/sheets/compare_P1_09_t1_vs_t2.jpg",
+      "chat_url": "https://flow.google.com/project/50cd9bba-f890-4aaa-b37d-b7129beda0d3/chat/a5c631f3-1693-4a95-bf03-e1c3690139d5",
+      "completed_at_utc": "2026-12-24T18:48:50+00:00"
+    },
+    {
+      "row": "P1:11",
+      "file": "P1_11_start_t2.png",
+      "sha256": "182a1d31be8d960091192e09922cd4bbc3c7279eaa047886bc5088f170ff138c",
+      "dims": [
+        1376,
+        768
+      ],
+      "balance_before": 7932,
+      "balance_after": 7932,
+      "credits_debited": 0,
+      "fault_for_take2": "J7017 FIX: pseudo-writing (glyph-like marks) on the open notebook behind the bag and faint line marks on the blurred wall note",
+      "extra_fix": "Most important: there is no notebook, no open book, no loose paper, no note, no card and no sheet anywhere on the table, shelves or walls; the brick wall behind the objects is completely bare and plain, and every surface is free of any marks, lines or scribbles.",
+      "ref_sha256": "ba0ff869ba97879d5f30c39b095d1fdc2d1a569ffc7610f9bc2a5573b5d00af8",
+      "compare_sheet": "NAS:studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J7016_opening_stills_v01/sheets/compare_P1_11_t1_vs_t2.jpg",
+      "chat_url": "https://flow.google.com/project/50cd9bba-f890-4aaa-b37d-b7129beda0d3/chat/9d0822ab-fc65-4327-a2d2-4a70c2ee9642",
+      "completed_at_utc": "2026-12-24T18:49:48+00:00"
+    }
+  ]
+}
