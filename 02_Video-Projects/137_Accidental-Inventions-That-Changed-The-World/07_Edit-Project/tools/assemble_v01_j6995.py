@@ -176,8 +176,9 @@ def build_long_cutlist(repo_film: pathlib.Path, live_proj: pathlib.Path) -> tupl
                 w0, w1 = float(c["source_window_s"][0]), float(c["source_window_s"][1])
                 rt = c.get("retime_setpts")
                 if rid == "P4:04e.2":
-                    # Strictly inside 0.00..2.50 s (excludes 3.0 s curl); smooth retime across 4.98+0.60=5.58 s
-                    rt = round(edit_dur / (w1 - w0), 6)
+                    # Chief J6992: 0.00..2.50 s x setpts 1.992 = 4.98 s exactly (excludes 3.0 s curl).
+                    # The 0.60 s part-end breath is a held tail (tpad clone), not a stronger retime.
+                    seg["hold_tail_s"] = round(edit_dur - (w1 - w0) * float(rt), 3)
                 elif breath_ext > 0:
                     # Clean 8.0 s clip: extend source window cleanly by +0.60 s (no retime)
                     w1 = round(w1 + breath_ext, 3)
@@ -836,9 +837,10 @@ def render_long_segment(seg: dict, overlays: list[dict], cg_mod, scratch: pathli
             # Smooth retiming via frame-blended framerate interpolation (zero stutter on P4:04e.2 etc.)
             chain = (
                 f"trim=duration={src_len:.3f},setpts=(PTS-STARTPTS)*{float(rt):.6f},"
-                f"framerate=fps={FPS}:interp_start=0:interp_end=255,"
+                f"framerate=fps={FPS}:interp_start=0:interp_end=255,fps={FPS},"
                 f"scale={W_LONG}:{H_LONG}:force_original_aspect_ratio=increase:flags=lanczos,crop={W_LONG}:{H_LONG},"
-                f"tpad=stop_mode=clone:stop_duration=0.4,trim=duration={dur + 0.1:.3f},format=rgba"
+                f"tpad=stop_mode=clone:stop_duration={max(0.4, float(seg.get('hold_tail_s') or 0) + 0.3):.3f},"
+                f"trim=duration={dur + 0.1:.3f},format=rgba"
             )
         else:
             chain = (
