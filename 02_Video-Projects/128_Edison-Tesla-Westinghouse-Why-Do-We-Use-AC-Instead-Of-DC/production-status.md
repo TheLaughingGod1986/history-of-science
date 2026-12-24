@@ -367,3 +367,17 @@ Publication: automatic review rejected the branch push. Finished evidence awaits
 ALL CHECKS PASS
 ```
 - **Next:** Independent non-maker clip QA (**`J6860`**, `claudecode`) to inspect dense frame sheets and issue `CLIP_DECISIONS_v01.json`. No clip KEEP or `picture` PASS claimed here.
+
+## J6862 silent-bed first cut `v03` — 24 Dec 2026 (PASS all non-music gates; awaits `J6861` music on 30 Dec)
+
+- **Acting Chief (`gemini`) rulings:** Merged HOS PR `#1296` (`98841f99`, `claudecode` mux/en-dash/archive-clearance fixes, 5/5 CI green, visually verified on `cut_v02`); rejected waiver for `archive_n6_nexta` (`near-black` mean `10.4` / p95 `48.0`) and fixed `ARCHIVE_BACKDROPS["N6:NEXTa"]` from `P6:04f` (dark seabed) to `P6:02b` (golden-dusk pylons to lit city, 63 s earlier); approved 8 visually verified house-design hits in `07_Edit-Project/REVIEWED_OK_CUT_J6862_v01.json`.
+- **Master:** `hos128_cut_v03_silent_bed.mp4` (`642.734 s`, `1920x1080`, `h264/yuv420p`, `bt709`, `30 fps`, `aac 48 kHz`, `604,378,889 bytes`, SHA-256 `707a3ef4d57bdd010f72a25a980ac410f8fefb89db997edc8d5cd4a883d86337`).
+- **Gates PASS:**
+  - `sfx_kit.py level`: `SFX level PASS: VO -19.5 LUFS, SFX -48.1 LUFS, 13 hits`
+  - `picture_qa.py` source preflight: `picture QA PASS: 0 of 152 cuts fail, 0 to look at`
+  - `picture_qa.py` raw (no waivers): `8 fail` (`archive_n6_nexta` passes raw with no waiver)
+  - `picture_qa.py --reviewed-ok REVIEWED_OK_CUT_J6862_v01.json`: `picture QA PASS: 0 of 152 cuts fail, 11 to look at`
+  - `polish_gate.py --reviewed-ok REVIEWED_OK_CUT_J6862_v01.json`: **PASS** (`0 fail`, `8 reviewed_ok`)
+  - `ebur128`: `I = -19.1 LUFS`, `LRA = 5.0 LU`, `True Peak = -3.3 dBFS`
+- **Storage:** Verified SHA-256 on both `studio-live/.../07_Edit-Project/cut_v03/` and NAS `mac-mini-archive/.../07_Edit-Project/cut_v03/`. Full report: `07_Edit-Project/CUT_v03_J6862_REPORT.md`.
+- **Next:** Not sent to Ben. `J6862` parked on `J6861` (music bed after 30 Dec `01:01Z` ElevenLabs renewal) for music lay-in (`cut_v04`) + `music_gate.py`, then `J6863` independent review & film score.
