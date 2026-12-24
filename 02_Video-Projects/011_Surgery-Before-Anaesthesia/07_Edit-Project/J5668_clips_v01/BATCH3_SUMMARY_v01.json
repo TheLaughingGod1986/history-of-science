@@ -1,0 +1,738 @@
+[
+  {
+    "at_utc": "2026-12-24T03:18:37+00:00",
+    "attached_frame": {
+      "approved_sha256": "d01e0d657d2b9deffab851295d2feef4417a703a3affe6210e7b37036fe8d0b0",
+      "attached_size": [
+        1376,
+        768
+      ],
+      "attached_src": "https://flow.google.com/asb/AEOJRHemZWG15Jv3A5nfrx84CWrlprnb57Fflnh76lA1zFokZXk1MvYvqW00TyAjT-40laUdk80cpVT_5cltoVDPQZ5ezcdaGh-ORcOl0YRQmm2DpGf3UyuUQRar7CMOemODnMngv-Tcn2G8h-CuLDEz-hC0GMJfXP9MXhxxQafgFg=s1600-rw",
+      "end_empty": true,
+      "pixel_distance": 0.3418
+    },
+    "attempt": 1,
+    "balance_after": 8845,
+    "balance_before": 8850,
+    "charge_id": "HOS:011:J5668:P3:03a:t01",
+    "chat_url": "https://flow.google.com/project/50cd9bba-f890-4aaa-b37d-b7129beda0d3/chat/840eaa6b-9fa7-4091-bbd7-e706eb978f88",
+    "completed_at_utc": "2026-12-24T03:19:36+00:00",
+    "credits_debited": 5,
+    "credits_expected": 5,
+    "elapsed_s": 56.2,
+    "film": "011",
+    "harvest_method": "context_menu_720p_original",
+    "job": "J5668",
+    "kind": "video_clip",
+    "outcome": "HARVESTED",
+    "part": "03",
+    "prompt": "Stylised 3D animated historical scene, painterly lighting, rich period wood, brass and glass textures. A calm wallpapered period office with sunlit tall windows and a wooden cabinet of plain unlabelled bottles. A dark-haired man in a black frock coat sits in a red armchair beside a golden silk pouch while a dark-haired man in a grey coat and gold waistcoat stands beside him. Everyone stays in place and only blinks and breathes gently; mouths stay closed; hands and every prop stay motionless in their starting positions. Very slow push in. Preserve the supplied composition and object identities throughout; no new objects or writing. Silent.",
+    "prompt_sha256": "f7de5d33a43e162607a2f8f6921dadb73ef3d4d1e9e5ff82a8183bbe7204ff80",
+    "provider_video_src": "https://flow.google.com/asb/AEOJRHfgpTVod1UqIeCdek6EnWMlqT0jmCDortAs1ab45ridxTNi0Yzt_cd5BY6NbM6GVFzNF1g-s4a3Z_kVWBohc66gtA4-_YKaWp6__AZj4L8hO7ktL68NXZdyKSywN_PeUn2KEtdrRjlAmxZJX7sj2C8xDpulAncTXu8vPNofaQ",
+    "raw_bytes": 1361539,
+    "raw_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_clips_v01/P3_03a_lite8s_t01_raw.mp4",
+    "raw_sha256": "da3d97acdbe23bc3119ead5d891caaa306e8467d3bc81097bd2dc1a8f7b1a6bc",
+    "reservation_id": "HOS011_J5668_B3_8",
+    "review_status": "PENDING_NON_MAKER_BATCH3_LOOK",
+    "route_ruling": "gemini acting Chief 24 Dec Option A (HOS PR #1305 c2fdc7f9): all Lite 5 cr, one take, batch of 8, non-maker look",
+    "row_id": "P3:03a",
+    "source_inventory": "~/_desk/J5668/KEPT_STILLS_INVENTORY_v01.json",
+    "start_still_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5717_anchor_starts_v01/P3_03a_start_v01.png",
+    "start_still_sha256": "d01e0d657d2b9deffab851295d2feef4417a703a3affe6210e7b37036fe8d0b0",
+    "state_tag": "t01",
+    "suggested_filename": "Men_sitting_in_historical_office_be6e243d.mp4",
+    "take": "t01",
+    "technical": {
+      "aspect_ratio": 1.7778,
+      "codec": "h264",
+      "decode_ok": true,
+      "duration_s": 8.0,
+      "height": 720,
+      "nb_frames_counted": 192,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "24/1",
+      "raw_audio_streams": 1,
+      "silent_audio_streams": 0,
+      "silent_bytes": 1209199,
+      "silent_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_clips_v01/P3_03a_lite8s_t01_silent.mp4",
+      "silent_sha256": "c8af8c4172411861d098bce8f97ed16020c0913d00028468256a7a26320244cf",
+      "width": 1280
+    },
+    "tile_thumb_src": "https://flow.google.com/asb/AEOJRHfgpTVod1UqIeCdek6EnWMlqT0jmCDortAs1ab45ridxTNi0Yzt_cd5BY6NbM6GVFzNF1g-s4a3Z_kVWBohc66gtA4-_YKaWp6__AZj4L8hO7ktL68NXZdyKSywN_PeUn2KEtdrRjlAmxZJX7sj2C8xDpulAncTXu8vPNofaQ",
+    "ui": {
+      "account_sha256": "81a01c9d841483f444008cd69e98b26019e032ed75b5e33e17409a76c6525ce9",
+      "aspects": [
+        "16:9"
+      ],
+      "balances": [
+        8850
+      ],
+      "create_count": 1,
+      "durations": [
+        "8s"
+      ],
+      "entitlement_read_at": "2026-12-24T03:18:36+00:00",
+      "host": "flow.google.com",
+      "model_choices": [
+        "Omni 1.2 Flash",
+        "Veo 3.1 - Lite"
+      ],
+      "models": [
+        "Veo 3.1 - Lite"
+      ],
+      "outputs": [
+        "x1"
+      ],
+      "pill": "Veo 3.1 - Lite crop_16_9 8s x1",
+      "prices": [
+        "Generating will use 5 credits"
+      ],
+      "ultra": true
+    },
+    "why": "J5717 kept still; J6956 gemini acting Chief Batch 3 ruling (HOS PR #1307): Rules 1-4 prompts"
+  },
+  {
+    "at_utc": "2026-12-24T03:19:59+00:00",
+    "attached_frame": {
+      "approved_sha256": "2b2509c3db0b8100f0a3cd0baa88e3410d29860464ba250e808fe7de1c584797",
+      "attached_size": [
+        1376,
+        768
+      ],
+      "attached_src": "https://flow.google.com/asb/AEOJRHfRfHGLFp4ALWbtNeiylwxPBnDPdRTn0kMHmFIqxcKsJCfu0eBF_QxzCSJLqQ0aCNh7I09ILyIXXjrCS0dQpFn8dOX2iXOgYTGr3agX0F-gcT6YCUU3GTCY5-53T5c_3JllKktlur7s8QDPozFRre_3x25WFtQmDCvd5cHGRA=s1600-rw",
+      "end_empty": true,
+      "pixel_distance": 0.3505
+    },
+    "attempt": 1,
+    "balance_after": 8840,
+    "balance_before": 8845,
+    "charge_id": "HOS:011:J5668:P3:03b:t01",
+    "chat_url": "https://flow.google.com/project/50cd9bba-f890-4aaa-b37d-b7129beda0d3/chat/23eb83a0-c087-4c54-9b1b-0a29d6715c63",
+    "completed_at_utc": "2026-12-24T03:20:59+00:00",
+    "credits_debited": 5,
+    "credits_expected": 5,
+    "elapsed_s": 57.2,
+    "film": "011",
+    "harvest_method": "context_menu_720p_original",
+    "job": "J5668",
+    "kind": "video_clip",
+    "outcome": "HARVESTED",
+    "part": "03",
+    "prompt": "Stylised 3D animated historical scene, painterly lighting, rich period wood, brass and glass textures. A calm wallpapered period office with sunlit tall windows and a wooden cabinet of plain unlabelled bottles. A dark-haired man in a black frock coat sits in a red armchair, one hand resting at his cheek, beside a golden silk pouch, while a dark-haired man in a grey coat and gold waistcoat stands beside him. Everyone stays in place and only blinks and breathes gently; mouths stay closed; hands and every prop stay motionless in their starting positions. Very slow push in. Preserve the supplied composition and object identities throughout; no new objects or writing. Silent.",
+    "prompt_sha256": "ebe832c065c7ddc3ca2acced260b058868f6658a5397dd182de4b3ebbb54025f",
+    "provider_video_src": "https://flow.google.com/asb/AEOJRHe_Fx3uL3J3SZVeRDt7v0swf0LG95qxbeJGBYx8Hx-7wwdMheCWB9gco0vSdsCXqpgbgOVnKD4T2H4c5cU8__xDaNB9yPA1YEUq5C7Sfvep6aXb4Y6csc1297PCMuE6cPd5AQMI9BxTjLMT_GsVxhBdBHyVthhhgy3oxAK9tQ",
+    "raw_bytes": 2008214,
+    "raw_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_clips_v01/P3_03b_lite8s_t01_raw.mp4",
+    "raw_sha256": "1bdc9f20710f62f1e98a0730d43c3911211b144798f6ea2adfc5d2543f5ec658",
+    "reservation_id": "HOS011_J5668_B3_8",
+    "review_status": "PENDING_NON_MAKER_BATCH3_LOOK",
+    "route_ruling": "gemini acting Chief 24 Dec Option A (HOS PR #1305 c2fdc7f9): all Lite 5 cr, one take, batch of 8, non-maker look",
+    "row_id": "P3:03b",
+    "source_inventory": "~/_desk/J5668/KEPT_STILLS_INVENTORY_v01.json",
+    "start_still_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5730_sibling_starts_v01/P3_03b_start_v01.png",
+    "start_still_sha256": "2b2509c3db0b8100f0a3cd0baa88e3410d29860464ba250e808fe7de1c584797",
+    "state_tag": "t01",
+    "suggested_filename": "Two_men_in_historical_office_feb9c6bf.mp4",
+    "take": "t01",
+    "technical": {
+      "aspect_ratio": 1.7778,
+      "codec": "h264",
+      "decode_ok": true,
+      "duration_s": 8.0,
+      "height": 720,
+      "nb_frames_counted": 192,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "24/1",
+      "raw_audio_streams": 1,
+      "silent_audio_streams": 0,
+      "silent_bytes": 1855478,
+      "silent_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_clips_v01/P3_03b_lite8s_t01_silent.mp4",
+      "silent_sha256": "715d5007b704815b39866c44a09100a19f0d6d20a5c92b84969a9326c15aa329",
+      "width": 1280
+    },
+    "tile_thumb_src": "https://flow.google.com/asb/AEOJRHe_Fx3uL3J3SZVeRDt7v0swf0LG95qxbeJGBYx8Hx-7wwdMheCWB9gco0vSdsCXqpgbgOVnKD4T2H4c5cU8__xDaNB9yPA1YEUq5C7Sfvep6aXb4Y6csc1297PCMuE6cPd5AQMI9BxTjLMT_GsVxhBdBHyVthhhgy3oxAK9tQ",
+    "ui": {
+      "account_sha256": "81a01c9d841483f444008cd69e98b26019e032ed75b5e33e17409a76c6525ce9",
+      "aspects": [
+        "16:9"
+      ],
+      "balances": [
+        8845
+      ],
+      "create_count": 1,
+      "durations": [
+        "8s"
+      ],
+      "entitlement_read_at": "2026-12-24T03:19:58+00:00",
+      "host": "flow.google.com",
+      "model_choices": [
+        "Omni 1.2 Flash",
+        "Veo 3.1 - Lite"
+      ],
+      "models": [
+        "Veo 3.1 - Lite"
+      ],
+      "outputs": [
+        "x1"
+      ],
+      "pill": "Veo 3.1 - Lite crop_16_9 8s x1",
+      "prices": [
+        "Generating will use 5 credits"
+      ],
+      "ultra": true
+    },
+    "why": "J5730 kept still; J6956 gemini acting Chief Batch 3 ruling (HOS PR #1307): Rules 1-4 prompts"
+  },
+  {
+    "at_utc": "2026-12-24T03:21:22+00:00",
+    "attached_frame": {
+      "approved_sha256": "50162dd6b97d67a3d0187291a2d09b061d82304fd1986b94eb738e282812048a",
+      "attached_size": [
+        1376,
+        768
+      ],
+      "attached_src": "https://flow.google.com/asb/AEOJRHe_vGfxgImqovH68BSqfaWXaaOK51w6Rem2fmZ5Jn5hC03WtdbKwaAGBzYnPa1KftFGIthmTkR9_Lt29D64xstCmYx1eh7yj01E2Vk75fqXWbOj3zIwK2M_fMWBflRiaVSs234LR8blzX0SSHa8TawyVq0sSyGAOOzf9U86RQ=s1600-rw",
+      "end_empty": true,
+      "pixel_distance": 0.3248
+    },
+    "attempt": 1,
+    "balance_after": 8835,
+    "balance_before": 8840,
+    "charge_id": "HOS:011:J5668:P3:06a:t01",
+    "chat_url": "https://flow.google.com/project/50cd9bba-f890-4aaa-b37d-b7129beda0d3/chat/218b1d5b-391a-43db-b615-824eea4a75f0",
+    "completed_at_utc": "2026-12-24T03:22:17+00:00",
+    "credits_debited": 5,
+    "credits_expected": 5,
+    "elapsed_s": 52.6,
+    "film": "011",
+    "harvest_method": "context_menu_720p_original",
+    "job": "J5668",
+    "kind": "video_clip",
+    "outcome": "HARVESTED",
+    "part": "03",
+    "prompt": "Stylised 3D animated historical scene, painterly lighting, rich period wood, brass and glass textures. A dark-haired man with a short beard in a black frock coat stands calmly in a wooden doorway at the edge of a lecture theatre, holding a clear glass globe with golden sponges in both hands, wooden stair rails on either side. He keeps a serious face, mouth closed, and only blinks and breathes gently; his hands and the glass globe stay motionless. Very slow push in. Preserve the supplied composition and object identities throughout; no new objects or writing. Silent.",
+    "prompt_sha256": "f8ae46dd2ea9d4755aa128998d46109f88cbb5ab0c217aa401e28b8a5f733ad1",
+    "provider_video_src": "https://flow.google.com/asb/AEOJRHcJt3BekH0rnNc9gSdp8stVZSrWsVMBX3RiRtlI8l4sQ8y6wo_xbbGp81mD0d7CkoPO5nfxCZQkHSnumOfPja8v01_wiF13mtCPHlbsvhRcPpEJdqdZYuMP6wuulr6bq645X5drkFrPlVr1N63UMl5cpV4rpcyhf1j5grQdJw",
+    "raw_bytes": 1369845,
+    "raw_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_clips_v01/P3_06a_lite8s_t01_raw.mp4",
+    "raw_sha256": "c642064543e7c18d831d4b2ac990711b6dd4e65c59ad51587743402067e851be",
+    "reservation_id": "HOS011_J5668_B3_8",
+    "review_status": "PENDING_NON_MAKER_BATCH3_LOOK",
+    "route_ruling": "gemini acting Chief 24 Dec Option A (HOS PR #1305 c2fdc7f9): all Lite 5 cr, one take, batch of 8, non-maker look",
+    "row_id": "P3:06a",
+    "source_inventory": "~/_desk/J5668/KEPT_STILLS_INVENTORY_v01.json",
+    "start_still_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5747_morton_entry_v02/P3_06a_start_v02.png",
+    "start_still_sha256": "50162dd6b97d67a3d0187291a2d09b061d82304fd1986b94eb738e282812048a",
+    "state_tag": "t01",
+    "suggested_filename": "Man_holding_glass_globe_in_d8eca67f.mp4",
+    "take": "t01",
+    "technical": {
+      "aspect_ratio": 1.7778,
+      "codec": "h264",
+      "decode_ok": true,
+      "duration_s": 8.0,
+      "height": 720,
+      "nb_frames_counted": 192,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "24/1",
+      "raw_audio_streams": 1,
+      "silent_audio_streams": 0,
+      "silent_bytes": 1217001,
+      "silent_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_clips_v01/P3_06a_lite8s_t01_silent.mp4",
+      "silent_sha256": "7730ddca3a27cef4759b082dd3911869e8b666ba73f140120224f4927da5813f",
+      "width": 1280
+    },
+    "tile_thumb_src": "https://flow.google.com/asb/AEOJRHcJt3BekH0rnNc9gSdp8stVZSrWsVMBX3RiRtlI8l4sQ8y6wo_xbbGp81mD0d7CkoPO5nfxCZQkHSnumOfPja8v01_wiF13mtCPHlbsvhRcPpEJdqdZYuMP6wuulr6bq645X5drkFrPlVr1N63UMl5cpV4rpcyhf1j5grQdJw",
+    "ui": {
+      "account_sha256": "81a01c9d841483f444008cd69e98b26019e032ed75b5e33e17409a76c6525ce9",
+      "aspects": [
+        "16:9"
+      ],
+      "balances": [
+        8840
+      ],
+      "create_count": 1,
+      "durations": [
+        "8s"
+      ],
+      "entitlement_read_at": "2026-12-24T03:21:21+00:00",
+      "host": "flow.google.com",
+      "model_choices": [
+        "Omni 1.2 Flash",
+        "Veo 3.1 - Lite"
+      ],
+      "models": [
+        "Veo 3.1 - Lite"
+      ],
+      "outputs": [
+        "x1"
+      ],
+      "pill": "Veo 3.1 - Lite crop_16_9 8s x1",
+      "prices": [
+        "Generating will use 5 credits"
+      ],
+      "ultra": true
+    },
+    "why": "J5747 kept still; J6956 gemini acting Chief Batch 3 ruling (HOS PR #1307): Rules 1-4 prompts"
+  },
+  {
+    "at_utc": "2026-12-24T03:22:40+00:00",
+    "attached_frame": {
+      "approved_sha256": "8133e3fb5440b6c8634a801ecca34603c1ea126f2940cf4ddb8edd8d2c71ed97",
+      "attached_size": [
+        1376,
+        768
+      ],
+      "attached_src": "https://flow.google.com/asb/AEOJRHeQJo4-IPBp1jyS_W_iJJGIMvqJJ5gwOt4LvFZGwLpjEtE26PZFunaFO0ogu31-ROq-tVUWMuS4W3c0G8J1OjSAv8SdOqR9D3TYkMOp6A-MZpueYu-cDkh0IuN6iLmopY52Hz4E-nK4cUHQFLeRu0j_6sdSefe_E-icESuv0g=s1600-rw",
+      "end_empty": true,
+      "pixel_distance": 0.3582
+    },
+    "attempt": 1,
+    "balance_after": 8830,
+    "balance_before": 8835,
+    "charge_id": "HOS:011:J5668:P3:06b:t01",
+    "chat_url": "https://flow.google.com/project/50cd9bba-f890-4aaa-b37d-b7129beda0d3/chat/a573357a-fcc5-4398-a73c-e005f47530a5",
+    "completed_at_utc": "2026-12-24T03:23:44+00:00",
+    "credits_debited": 5,
+    "credits_expected": 5,
+    "elapsed_s": 60.8,
+    "film": "011",
+    "harvest_method": "context_menu_720p_original",
+    "job": "J5668",
+    "kind": "video_clip",
+    "outcome": "HARVESTED",
+    "part": "03",
+    "prompt": "Stylised 3D animated historical scene, painterly lighting, rich period wood, brass and glass textures. A calm steep wooden lecture theatre in clean sunlit air. A bearded man in a black frock coat holds a clear glass globe beside a young man in a cream shirt seated in a red chair, rows of seated men in dark coats behind. Everyone stays in place and only blinks and breathes gently; mouths stay closed; hands and every prop stay motionless in their starting positions. Very slow push in. Preserve the supplied composition and object identities throughout; no new objects or writing. Silent.",
+    "prompt_sha256": "20e755130649bcf2fde17ef8e8facd94478ffd4f697574c66c8b78c3e7ec7c1e",
+    "provider_video_src": "https://flow.google.com/asb/AEOJRHcYTyd3BDpcMuNC0D7HibmhpSYdTG0GanfUdYQG0eeIINtiadZDaeHDu-vKwnkhI7u-uqxlVLWZQmpkD859KxTLo5GCt-1xKFjYDWRP8PqBee6CdkxSPZKAx670A-p4Akngue979a5o_EtuSwPBr8dm1AlWgi4e8qAhh2roNw",
+    "raw_bytes": 2241911,
+    "raw_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_clips_v01/P3_06b_lite8s_t01_raw.mp4",
+    "raw_sha256": "ce6fcfc03fe7049d31cf2a731b78218bf8c08b1b7d46b419e0c0f1d1ebda8c78",
+    "reservation_id": "HOS011_J5668_B3_8",
+    "review_status": "PENDING_NON_MAKER_BATCH3_LOOK",
+    "route_ruling": "gemini acting Chief 24 Dec Option A (HOS PR #1305 c2fdc7f9): all Lite 5 cr, one take, batch of 8, non-maker look",
+    "row_id": "P3:06b",
+    "source_inventory": "~/_desk/J5668/KEPT_STILLS_INVENTORY_v01.json",
+    "start_still_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5905_p3_06b_v02/P3_06b_start_v02.png",
+    "start_still_sha256": "8133e3fb5440b6c8634a801ecca34603c1ea126f2940cf4ddb8edd8d2c71ed97",
+    "state_tag": "t01",
+    "suggested_filename": "Men_in_lecture_theatre_4057d907.mp4",
+    "take": "t01",
+    "technical": {
+      "aspect_ratio": 1.7778,
+      "codec": "h264",
+      "decode_ok": true,
+      "duration_s": 8.0,
+      "height": 720,
+      "nb_frames_counted": 192,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "24/1",
+      "raw_audio_streams": 1,
+      "silent_audio_streams": 0,
+      "silent_bytes": 2089007,
+      "silent_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_clips_v01/P3_06b_lite8s_t01_silent.mp4",
+      "silent_sha256": "12eaadfd6b7aa7d066ab561dd6aafc0396f25a9e6e44ef3e803168014899cd83",
+      "width": 1280
+    },
+    "tile_thumb_src": "https://flow.google.com/asb/AEOJRHcYTyd3BDpcMuNC0D7HibmhpSYdTG0GanfUdYQG0eeIINtiadZDaeHDu-vKwnkhI7u-uqxlVLWZQmpkD859KxTLo5GCt-1xKFjYDWRP8PqBee6CdkxSPZKAx670A-p4Akngue979a5o_EtuSwPBr8dm1AlWgi4e8qAhh2roNw",
+    "ui": {
+      "account_sha256": "81a01c9d841483f444008cd69e98b26019e032ed75b5e33e17409a76c6525ce9",
+      "aspects": [
+        "16:9"
+      ],
+      "balances": [
+        8835
+      ],
+      "create_count": 1,
+      "durations": [
+        "8s"
+      ],
+      "entitlement_read_at": "2026-12-24T03:22:39+00:00",
+      "host": "flow.google.com",
+      "model_choices": [
+        "Omni 1.2 Flash",
+        "Veo 3.1 - Lite"
+      ],
+      "models": [
+        "Veo 3.1 - Lite"
+      ],
+      "outputs": [
+        "x1"
+      ],
+      "pill": "Veo 3.1 - Lite crop_16_9 8s x1",
+      "prices": [
+        "Generating will use 5 credits"
+      ],
+      "ultra": true
+    },
+    "why": "J5905 kept still; J6956 gemini acting Chief Batch 3 ruling (HOS PR #1307): Rules 1-4 prompts"
+  },
+  {
+    "at_utc": "2026-12-24T03:24:07+00:00",
+    "attached_frame": {
+      "approved_sha256": "185aa2a7b6fa6e48e03456cc8be8a8bc1c852ba3ea4eed1b021d0286046c0c91",
+      "attached_size": [
+        1376,
+        768
+      ],
+      "attached_src": "https://flow.google.com/asb/AEOJRHd2GrGJ8EesjB-uzRUKh-mtcsSHS61_tEVjSZNkvu1ixc-2dISqbtJcWH41mcY4p72oH_wAuypMIL0wjgLJqLRFdMATbHXzdQ-g17gt7BoIiYAcnCSQo55c_Q_WhxHzWujhLbDJQIM37329qmrxahjYWeOLFduh-peIXoUo2A=s1600-rw",
+      "end_empty": true,
+      "pixel_distance": 0.3405
+    },
+    "attempt": 1,
+    "balance_after": 8825,
+    "balance_before": 8830,
+    "charge_id": "HOS:011:J5668:P3:07a:t01",
+    "chat_url": "https://flow.google.com/project/50cd9bba-f890-4aaa-b37d-b7129beda0d3/chat/3efb71da-77ed-4e83-9e7c-a7c80ec475f4",
+    "completed_at_utc": "2026-12-24T03:25:06+00:00",
+    "credits_debited": 5,
+    "credits_expected": 5,
+    "elapsed_s": 56.9,
+    "film": "011",
+    "harvest_method": "context_menu_720p_original",
+    "job": "J5668",
+    "kind": "video_clip",
+    "outcome": "HARVESTED",
+    "part": "03",
+    "prompt": "Stylised 3D animated historical scene, painterly lighting, rich period wood, brass and glass textures. A calm wooden lecture theatre. A curly-haired boy with round glasses and a blue coat leans on a wooden rail holding a brass pocket watch, while a young man in a cream shirt rests in a red chair with eyes closed, seated men in dark coats behind. Everyone stays in place and only blinks and breathes gently; mouths stay closed; hands and every prop stay motionless in their starting positions. Very slow push in. Preserve the supplied composition and object identities throughout; no new objects or writing. Silent.",
+    "prompt_sha256": "5840decf201f603b10578c9e2ad46cd12b5409ab491ff17fbf13108af8bdb491",
+    "provider_video_src": "https://flow.google.com/asb/AEOJRHckwXAN-k06NPH-aabto4B_Cgyf36UWWgbzNfKKCTCqgn5Xcs1C232-7RpkCcgOoz_e_ph8BVAIpzbDu6NalHB0_AyVhPL2ho5pnQ0x2EQ4LKqG8T0reQgHrD3C31vePCfil9LDiKnQokuZXzpfHtO75I4Toi0Y2T0DNRgTyw",
+    "raw_bytes": 1115104,
+    "raw_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_clips_v01/P3_07a_lite8s_t01_raw.mp4",
+    "raw_sha256": "cb61e810166578cfb4cc388fb64356474d36175698444596ca1af59cf9c540dc",
+    "reservation_id": "HOS011_J5668_B3_8",
+    "review_status": "PENDING_NON_MAKER_BATCH3_LOOK",
+    "route_ruling": "gemini acting Chief 24 Dec Option A (HOS PR #1305 c2fdc7f9): all Lite 5 cr, one take, batch of 8, non-maker look",
+    "row_id": "P3:07a",
+    "source_inventory": "~/_desk/J5668/KEPT_STILLS_INVENTORY_v01.json",
+    "start_still_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5920_abbott_descendants_v02/P3_07a_start_v02.png",
+    "start_still_sha256": "185aa2a7b6fa6e48e03456cc8be8a8bc1c852ba3ea4eed1b021d0286046c0c91",
+    "state_tag": "t01",
+    "suggested_filename": "Boy_holding_pocket_watch_c89c9b01.mp4",
+    "take": "t01",
+    "technical": {
+      "aspect_ratio": 1.7778,
+      "codec": "h264",
+      "decode_ok": true,
+      "duration_s": 8.0,
+      "height": 720,
+      "nb_frames_counted": 192,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "24/1",
+      "raw_audio_streams": 1,
+      "silent_audio_streams": 0,
+      "silent_bytes": 962205,
+      "silent_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_clips_v01/P3_07a_lite8s_t01_silent.mp4",
+      "silent_sha256": "d83d3c00ae184752fbe27cf4bbcdf23f31189f96e52682e2ad053d7e4dba1663",
+      "width": 1280
+    },
+    "tile_thumb_src": "https://flow.google.com/asb/AEOJRHckwXAN-k06NPH-aabto4B_Cgyf36UWWgbzNfKKCTCqgn5Xcs1C232-7RpkCcgOoz_e_ph8BVAIpzbDu6NalHB0_AyVhPL2ho5pnQ0x2EQ4LKqG8T0reQgHrD3C31vePCfil9LDiKnQokuZXzpfHtO75I4Toi0Y2T0DNRgTyw",
+    "ui": {
+      "account_sha256": "81a01c9d841483f444008cd69e98b26019e032ed75b5e33e17409a76c6525ce9",
+      "aspects": [
+        "16:9"
+      ],
+      "balances": [
+        8830
+      ],
+      "create_count": 1,
+      "durations": [
+        "8s"
+      ],
+      "entitlement_read_at": "2026-12-24T03:24:06+00:00",
+      "host": "flow.google.com",
+      "model_choices": [
+        "Omni 1.2 Flash",
+        "Veo 3.1 - Lite"
+      ],
+      "models": [
+        "Veo 3.1 - Lite"
+      ],
+      "outputs": [
+        "x1"
+      ],
+      "pill": "Veo 3.1 - Lite crop_16_9 8s x1",
+      "prices": [
+        "Generating will use 5 credits"
+      ],
+      "ultra": true
+    },
+    "why": "J5920 kept still; J6956 gemini acting Chief Batch 3 ruling (HOS PR #1307): Rules 1-4 prompts"
+  },
+  {
+    "at_utc": "2026-12-24T03:25:28+00:00",
+    "attached_frame": {
+      "approved_sha256": "a2172c31d4973096f92a8b521a6280b9600fb53a1a49df60b7210a30453bf27f",
+      "attached_size": [
+        1376,
+        768
+      ],
+      "attached_src": "https://flow.google.com/asb/AEOJRHfsuKGeSL3kc1hfzrj8WQ28aZW6vFRO_I2zI7qO1KjCqxEzGBcBvc3efMc3L-_3tLAd8XB0S_R3d7-RpMy2eX8eL_VUObwdXGBTubJXfYIknhXq8-pdM0YpSn2kV4cb_i5nB0sDNMl63_vHlO4HGSNoDoVKhJRwYpo4CN2XSw=s1600-rw",
+      "end_empty": true,
+      "pixel_distance": 0.3427
+    },
+    "attempt": 1,
+    "balance_after": 8820,
+    "balance_before": 8825,
+    "charge_id": "HOS:011:J5668:P3:08a:t01",
+    "chat_url": "https://flow.google.com/project/50cd9bba-f890-4aaa-b37d-b7129beda0d3/chat/dcff4b8c-80ea-41ea-9a18-5070f729b599",
+    "completed_at_utc": "2026-12-24T03:26:27+00:00",
+    "credits_debited": 5,
+    "credits_expected": 5,
+    "elapsed_s": 56.3,
+    "film": "011",
+    "harvest_method": "context_menu_720p_original",
+    "job": "J5668",
+    "kind": "video_clip",
+    "outcome": "HARVESTED",
+    "part": "03",
+    "prompt": "Stylised 3D animated historical scene, painterly lighting, rich period wood, brass and glass textures. A calm steep wooden lecture theatre in clean sunlit air. A white-haired man in a black frock coat stands beside a young man in a cream shirt resting in a red chair with eyes closed, rows of seated men in dark coats behind. Everyone stays in place and only blinks and breathes gently; mouths stay closed; hands and every prop stay motionless in their starting positions. Very slow push in. Preserve the supplied composition and object identities throughout; no new objects or writing. Silent.",
+    "prompt_sha256": "b6afbadd39a92b43607c8a602b8397ba153ee517b01c4cd041658fb070405902",
+    "provider_video_src": "https://flow.google.com/asb/AEOJRHe2N60PWzFgiSztXWDvQmqZYOENAYvJ9s6_5JRRTvKy0aaCsRlWqUqjXsog_wlp6c6CA4cijbbUdVRqpLvfkZdjby30VZgf5TkaVes6lD2APQKtyvKq4RAR90cBGh80ipDgfy4NTdhzbVkkVNaF0T-8dBcYsC5HIFZirtruUg",
+    "raw_bytes": 1373288,
+    "raw_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_clips_v01/P3_08a_lite8s_t01_raw.mp4",
+    "raw_sha256": "aafef26522eee7a9f929f6077070742b4c0f29cca0c404fd05c7b68f3f65f2ed",
+    "reservation_id": "HOS011_J5668_B3_8",
+    "review_status": "PENDING_NON_MAKER_BATCH3_LOOK",
+    "route_ruling": "gemini acting Chief 24 Dec Option A (HOS PR #1305 c2fdc7f9): all Lite 5 cr, one take, batch of 8, non-maker look",
+    "row_id": "P3:08a",
+    "source_inventory": "~/_desk/J5668/KEPT_STILLS_INVENTORY_v01.json",
+    "start_still_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5920_abbott_descendants_v02/P3_08a_start_v02.png",
+    "start_still_sha256": "a2172c31d4973096f92a8b521a6280b9600fb53a1a49df60b7210a30453bf27f",
+    "state_tag": "t01",
+    "suggested_filename": "Man_resting_in_lecture_theatre_2fda41cf.mp4",
+    "take": "t01",
+    "technical": {
+      "aspect_ratio": 1.7778,
+      "codec": "h264",
+      "decode_ok": true,
+      "duration_s": 8.0,
+      "height": 720,
+      "nb_frames_counted": 192,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "24/1",
+      "raw_audio_streams": 1,
+      "silent_audio_streams": 0,
+      "silent_bytes": 1220555,
+      "silent_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_clips_v01/P3_08a_lite8s_t01_silent.mp4",
+      "silent_sha256": "0e4da6d4910f694b8bbf5be81dc5dbde8b6c57183e0aadb2ce562d1669519681",
+      "width": 1280
+    },
+    "tile_thumb_src": "https://flow.google.com/asb/AEOJRHe2N60PWzFgiSztXWDvQmqZYOENAYvJ9s6_5JRRTvKy0aaCsRlWqUqjXsog_wlp6c6CA4cijbbUdVRqpLvfkZdjby30VZgf5TkaVes6lD2APQKtyvKq4RAR90cBGh80ipDgfy4NTdhzbVkkVNaF0T-8dBcYsC5HIFZirtruUg",
+    "ui": {
+      "account_sha256": "81a01c9d841483f444008cd69e98b26019e032ed75b5e33e17409a76c6525ce9",
+      "aspects": [
+        "16:9"
+      ],
+      "balances": [
+        8825
+      ],
+      "create_count": 1,
+      "durations": [
+        "8s"
+      ],
+      "entitlement_read_at": "2026-12-24T03:25:27+00:00",
+      "host": "flow.google.com",
+      "model_choices": [
+        "Omni 1.2 Flash",
+        "Veo 3.1 - Lite"
+      ],
+      "models": [
+        "Veo 3.1 - Lite"
+      ],
+      "outputs": [
+        "x1"
+      ],
+      "pill": "Veo 3.1 - Lite crop_16_9 8s x1",
+      "prices": [
+        "Generating will use 5 credits"
+      ],
+      "ultra": true
+    },
+    "why": "J5920 kept still; J6956 gemini acting Chief Batch 3 ruling (HOS PR #1307): Rules 1-4 prompts"
+  },
+  {
+    "at_utc": "2026-12-24T03:26:50+00:00",
+    "attached_frame": {
+      "approved_sha256": "8bb49f897e93c67ecfccd0589fed6191f8b16935a2f479900aeb1a428b7ffa0d",
+      "attached_size": [
+        1376,
+        768
+      ],
+      "attached_src": "https://flow.google.com/asb/AEOJRHekuMFy_aT6elu8o22p920xiwCliLr8_lCjLSofJbHqevSuTPTwKAKTLGt_piTuC8JX4sZz3j07MPtLLiPSmaJPzFjQyQmyT3HeyK0EXZ8CGRIBqVNtxSMIeKmkokivLc88H0vz2eqpDCsSTCKo_p4bJfNW7bEAHQbFI9Ui=s1600-rw",
+      "end_empty": true,
+      "pixel_distance": 0.3531
+    },
+    "attempt": 1,
+    "balance_after": 8815,
+    "balance_before": 8820,
+    "charge_id": "HOS:011:J5668:P4:04a:t01",
+    "chat_url": "https://flow.google.com/project/50cd9bba-f890-4aaa-b37d-b7129beda0d3/chat/a83d3a01-3cff-455c-acd7-9e61d20aa792",
+    "completed_at_utc": "2026-12-24T03:27:50+00:00",
+    "credits_debited": 5,
+    "credits_expected": 5,
+    "elapsed_s": 57.4,
+    "film": "011",
+    "harvest_method": "context_menu_720p_original",
+    "job": "J5668",
+    "kind": "video_clip",
+    "outcome": "HARVESTED",
+    "part": "04",
+    "prompt": "Stylised 3D animated historical scene, painterly lighting, rich period wood, brass and glass textures. A calm study lined with old books in clean sunlit air. A dark-haired man with a short beard in a black frock coat sits at a wooden desk with a quill pen resting on a blank sheet of paper, brass inkwells and a lit candle beside him. He keeps a serious face, mouth closed, and only blinks and breathes gently; his hands, the pen, the papers and every prop stay motionless. Very slow push in. Preserve the supplied composition and object identities throughout; no new objects or writing. Silent.",
+    "prompt_sha256": "f63981711b718f24a4a0d7b0c4652618686495313cd7e5458141e0be857cf857",
+    "provider_video_src": "https://flow.google.com/asb/AEOJRHc9taUGtlljwOnIAJfXveLdyoi4UUy4O-czj9GUYLOzLhW2hsvsJyrqqxcBXTwgljBXQu4087Mxy6nZhcUGEWJRkFoxz6_HLHRMDmDd8frdnlx-TWaQSJzejmczwhrNX408RNDvtMYUUWtvckNJCoXJwl_HFyE203QkMjfJyQ",
+    "raw_bytes": 1731927,
+    "raw_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_clips_v01/P4_04a_lite8s_t01_raw.mp4",
+    "raw_sha256": "0355d987ac34ed3bcd89e91447b5edef43116d3484b84209840e185b2bf4a79e",
+    "reservation_id": "HOS011_J5668_B3_8",
+    "review_status": "PENDING_NON_MAKER_BATCH3_LOOK",
+    "route_ruling": "gemini acting Chief 24 Dec Option A (HOS PR #1305 c2fdc7f9): all Lite 5 cr, one take, batch of 8, non-maker look",
+    "row_id": "P4:04a",
+    "source_inventory": "~/_desk/J5668/KEPT_STILLS_INVENTORY_v01.json",
+    "start_still_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5717_anchor_starts_v01/P4_04a_start_v01.png",
+    "start_still_sha256": "8bb49f897e93c67ecfccd0589fed6191f8b16935a2f479900aeb1a428b7ffa0d",
+    "state_tag": "t01",
+    "suggested_filename": "Man_sitting_at_wooden_desk_8bd94b88.mp4",
+    "take": "t01",
+    "technical": {
+      "aspect_ratio": 1.7778,
+      "codec": "h264",
+      "decode_ok": true,
+      "duration_s": 8.0,
+      "height": 720,
+      "nb_frames_counted": 192,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "24/1",
+      "raw_audio_streams": 1,
+      "silent_audio_streams": 0,
+      "silent_bytes": 1579329,
+      "silent_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_clips_v01/P4_04a_lite8s_t01_silent.mp4",
+      "silent_sha256": "917f1a73ceb85d8cd8c2b4406b4e72699dd2cb12d3e4902f38ce7c949fc465ed",
+      "width": 1280
+    },
+    "tile_thumb_src": "https://flow.google.com/asb/AEOJRHc9taUGtlljwOnIAJfXveLdyoi4UUy4O-czj9GUYLOzLhW2hsvsJyrqqxcBXTwgljBXQu4087Mxy6nZhcUGEWJRkFoxz6_HLHRMDmDd8frdnlx-TWaQSJzejmczwhrNX408RNDvtMYUUWtvckNJCoXJwl_HFyE203QkMjfJyQ",
+    "ui": {
+      "account_sha256": "81a01c9d841483f444008cd69e98b26019e032ed75b5e33e17409a76c6525ce9",
+      "aspects": [
+        "16:9"
+      ],
+      "balances": [
+        8820
+      ],
+      "create_count": 1,
+      "durations": [
+        "8s"
+      ],
+      "entitlement_read_at": "2026-12-24T03:26:48+00:00",
+      "host": "flow.google.com",
+      "model_choices": [
+        "Omni 1.2 Flash",
+        "Veo 3.1 - Lite"
+      ],
+      "models": [
+        "Veo 3.1 - Lite"
+      ],
+      "outputs": [
+        "x1"
+      ],
+      "pill": "Veo 3.1 - Lite crop_16_9 8s x1",
+      "prices": [
+        "Generating will use 5 credits"
+      ],
+      "ultra": true
+    },
+    "why": "J5717 kept still; J6956 gemini acting Chief Batch 3 ruling (HOS PR #1307): Rules 1-4 prompts"
+  },
+  {
+    "at_utc": "2026-12-24T03:28:13+00:00",
+    "attached_frame": {
+      "approved_sha256": "260b811b932fa8c361efa6aa80222b1a63fdccc89d7ec5b1b0ee6ec9d4c684fe",
+      "attached_size": [
+        1376,
+        768
+      ],
+      "attached_src": "https://flow.google.com/asb/AEOJRHeV6DPBPN6ES4d1b92DLLyUA_u6KHp3UkCbiVsmPoWcZsp1FvnL-k-NJO2d6Jzr4lt2YHzO3HWggqVCY5VFo8PqfKKza1clbfZwfV7R_ulJNd-w4sjAczMsanXtb9VIeHVD9diHqdVR2S_CNySekqyXQT0EtlqD2Dq0JTxXEg=s1600-rw",
+      "end_empty": true,
+      "pixel_distance": 0.3398
+    },
+    "attempt": 1,
+    "balance_after": 8810,
+    "balance_before": 8815,
+    "charge_id": "HOS:011:J5668:P4:05a:t01",
+    "chat_url": "https://flow.google.com/project/50cd9bba-f890-4aaa-b37d-b7129beda0d3/chat/f9e1c57a-74c8-455a-9977-6b8f46355a79",
+    "completed_at_utc": "2026-12-24T03:29:14+00:00",
+    "credits_debited": 5,
+    "credits_expected": 5,
+    "elapsed_s": 57.7,
+    "film": "011",
+    "harvest_method": "context_menu_720p_original",
+    "job": "J5668",
+    "kind": "video_clip",
+    "outcome": "HARVESTED",
+    "part": "04",
+    "prompt": "Stylised 3D animated historical scene, painterly lighting, rich period wood, brass and glass textures. A calm close view of a white marble table in clean sunlit air: a gloved hand rests on a stack of blank papers beside a clear glass globe holding golden sponges, an inkwell, rolled letters with a red wax seal and leather books. The hand, the globe and every paper and prop stay motionless in their starting positions. Very slow push in. Preserve the supplied composition and object identities throughout; no new objects or writing. Silent.",
+    "prompt_sha256": "6372789fe09242dfb00880b756b484696fb5c204bed041382b64dd4200665923",
+    "provider_video_src": "https://flow.google.com/asb/AEOJRHfY3-yyHjg_2So3CEnZ7Wa4sYYzVaXKf6ykdAHHVux6WjsHK3aT7sc-24SWDTBLWFVxqXHzqnHzKk6jXHT8B6Nhu4KxsE7TSTg40PKHgZIY2BuJi5BJ7ufD63nDHQysdb3MO4rVqZ9V9RD5LCX5b4kXFTxF5WkJ6L62ZVlI",
+    "raw_bytes": 2383678,
+    "raw_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_clips_v01/P4_05a_lite8s_t01_raw.mp4",
+    "raw_sha256": "61515a2aaa9a8201bb185df675a2879a6057a0e7be63a3986bf5d4d56396944e",
+    "reservation_id": "HOS011_J5668_B3_8",
+    "review_status": "PENDING_NON_MAKER_BATCH3_LOOK",
+    "route_ruling": "gemini acting Chief 24 Dec Option A (HOS PR #1305 c2fdc7f9): all Lite 5 cr, one take, batch of 8, non-maker look",
+    "row_id": "P4:05a",
+    "source_inventory": "~/_desk/J5668/KEPT_STILLS_INVENTORY_v01.json",
+    "start_still_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5898_morton_globe_descendants_v01/P4_05a_start_v01.png",
+    "start_still_sha256": "260b811b932fa8c361efa6aa80222b1a63fdccc89d7ec5b1b0ee6ec9d4c684fe",
+    "state_tag": "t01",
+    "suggested_filename": "Gloved_hand_on_marble_table_611f58b4.mp4",
+    "take": "t01",
+    "technical": {
+      "aspect_ratio": 1.7778,
+      "codec": "h264",
+      "decode_ok": true,
+      "duration_s": 8.0,
+      "height": 720,
+      "nb_frames_counted": 192,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "24/1",
+      "raw_audio_streams": 1,
+      "silent_audio_streams": 0,
+      "silent_bytes": 2230821,
+      "silent_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_clips_v01/P4_05a_lite8s_t01_silent.mp4",
+      "silent_sha256": "56c4c224afb17d90104c6ac04f677fdfc2d25e360265760a215442772bef62f0",
+      "width": 1280
+    },
+    "tile_thumb_src": "https://flow.google.com/asb/AEOJRHfY3-yyHjg_2So3CEnZ7Wa4sYYzVaXKf6ykdAHHVux6WjsHK3aT7sc-24SWDTBLWFVxqXHzqnHzKk6jXHT8B6Nhu4KxsE7TSTg40PKHgZIY2BuJi5BJ7ufD63nDHQysdb3MO4rVqZ9V9RD5LCX5b4kXFTxF5WkJ6L62ZVlI",
+    "ui": {
+      "account_sha256": "81a01c9d841483f444008cd69e98b26019e032ed75b5e33e17409a76c6525ce9",
+      "aspects": [
+        "16:9"
+      ],
+      "balances": [
+        8815
+      ],
+      "create_count": 1,
+      "durations": [
+        "8s"
+      ],
+      "entitlement_read_at": "2026-12-24T03:28:12+00:00",
+      "host": "flow.google.com",
+      "model_choices": [
+        "Omni 1.2 Flash",
+        "Veo 3.1 - Lite"
+      ],
+      "models": [
+        "Veo 3.1 - Lite"
+      ],
+      "outputs": [
+        "x1"
+      ],
+      "pill": "Veo 3.1 - Lite crop_16_9 8s x1",
+      "prices": [
+        "Generating will use 5 credits"
+      ],
+      "ultra": true
+    },
+    "why": "J5898 kept still; J6956 gemini acting Chief Batch 3 ruling (HOS PR #1307): Rules 1-4 prompts"
+  }
+]
