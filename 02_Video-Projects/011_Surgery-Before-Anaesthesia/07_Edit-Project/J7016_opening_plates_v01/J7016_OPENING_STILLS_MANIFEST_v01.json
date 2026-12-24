@@ -1,0 +1,488 @@
+{
+  "job": "J7016",
+  "parent_job": "J5678",
+  "film": "HOS:011",
+  "step": "opening_stills_route_b_v01",
+  "ruling": "orbit-with-ben:jobs/reviews/J5678/CHIEF_RULING.md",
+  "scope": "02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J5678_retime_v02/MISSING_OPENING_FOOTAGE_SCOPE_v01.md",
+  "maker": "gemini",
+  "built_at_utc": "2026-12-24T18:07:05.270599+00:00",
+  "total_credits_debited": 0,
+  "cash_gbp": 0,
+  "overview_sheet": {
+    "path": "NAS:studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J7016_opening_stills_v01/sheets/sheet_j7016_7stills_t1.jpg",
+    "sha256": "3698a7d5d81bd4aed225385db51856aaf5b94fc38e4f43e6340755af33d05a81",
+    "bytes": 396975
+  },
+  "rows": [
+    {
+      "at_utc": "2026-12-24T18:01:21+00:00",
+      "attachments": [
+        {
+          "sha256": "8133e3fb5440b6c8634a801ecca34603c1ea126f2940cf4ddb8edd8d2c71ed97",
+          "slot": 1,
+          "source": "NAS:studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5905_p3_06b_v02/P3_06b_start_v02.png",
+          "upload_name": "J7016_P1_07a_t1_s180102_ref1_8133e3fb.png"
+        }
+      ],
+      "balance_after": 7932,
+      "balance_before": 7932,
+      "chat_url": "https://flow.google.com/project/50cd9bba-f890-4aaa-b37d-b7129beda0d3/chat/6911d8ae-317c-4700-9e9a-f242691db4b4",
+      "completed_at_utc": "2026-12-24T18:01:48+00:00",
+      "credits_debited": 0,
+      "elapsed_s": 25.7,
+      "extra_fix": null,
+      "fault_for_take2": null,
+      "film": "HOS:011",
+      "job": "J7016",
+      "maker": "gemini",
+      "output_bytes": 1078827,
+      "output_dimensions": [
+        1376,
+        768
+      ],
+      "output_sha256": "198c133ad4337e5cba93550c5cb90430af60353d2b28363f975d53c50d397dd7",
+      "parent_job": "J5678",
+      "project": "https://flow.google.com/project/50cd9bba-f890-4aaa-b37d-b7129beda0d3",
+      "prompt": "ONE ATTACHED IMAGE. Image 1 establishes the exact stylised 3D animated house look, warm oak wood grain, and curved tiered 1846 wooden hospital operating theatre architecture. Preserve this exact 3D animated style and warm autumn daylight lighting. LANDSCAPE 16:9 wide architectural establishing view inside this curved tiered wooden 1846 operating theatre beneath a high multi-paned domed overhead skylight streaming warm golden-white daylight downward across the tiered oak gallery. On the wooden floor in the lower foreground stands an empty dark wooden operating chair with a deep-red upholstered seat and back beside a small plain wooden instrument stand (no people standing on the floor). Seated quietly across the curved rising oak gallery benches are about sixteen moderately spaced adult male period doctors and medical observers in dark 1840s frock coats, waistcoats, white collars, and dark cravats, with generous empty wooden bench spaces between them so the room is clearly uncrowded and never packed. Every seated observer sits calmly back on the bench with lips firmly closed together, empty hands resting quietly in their laps, zero notebooks, zero papers, zero pocket watches, and zero children or spectacled characters. Crystal-clear transparent air throughout the room. Smooth unadorned wood walls and rails with strictly zero plaques, zero wall signs, zero letters, zero writing, zero numbers, zero watermark, zero UI, and zero borders.",
+      "prompt_sha256": "a6b7621d7e828543f34139819032d71653f3cdf0dbdfe9aa2cf943322222e447",
+      "provider_src": "https://flow.google.com/asb/AEOJRHejluRRmJYKh8bfyHV6FDXEPCWL4NQ0DiK8U2N_bEtrvLaL8RI52pHuQ6ToD-uczlBvFwEewpS520T1cl4oKccaSqHAnfvDGQPXZ-Dd5qyGPGdOgEVGOZeB6YhjTdJN8uprbyt8oPOsa5NXzOy1WetXe_Jk7xQSa9jiZqBaig=s1600-rw",
+      "row_id": "P1:07a",
+      "status": "OK",
+      "take": 1,
+      "ui": {
+        "account_sha256": "81a01c9d841483f444008cd69e98b26019e032ed75b5e33e17409a76c6525ce9",
+        "aspects": [
+          "16:9"
+        ],
+        "balance_before": 7932,
+        "create_count": 1,
+        "entitlement_read_at": "2026-12-24T18:01:20+00:00",
+        "host": "flow.google.com",
+        "models": [
+          "Nano Banana 2.1"
+        ],
+        "outputs": [
+          "x1"
+        ],
+        "pill": "\ud83c\udf4c Nano Banana 2.1 crop_16_9 x1",
+        "prices": [
+          "Generating will use 0 credits"
+        ],
+        "qualities": [
+          "High"
+        ],
+        "ultra": true
+      },
+      "visual_review": "PENDING_INDEPENDENT_REVIEW",
+      "compare_sheet": {
+        "path": "NAS:studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J7016_opening_stills_v01/sheets/compare_P1_07a_ref_vs_t1.jpg",
+        "sha256": "d782b31225d01517ab3ee0cb1675445e97a695fcaf257d5a0eeb479e9be85b11",
+        "bytes": 229657
+      },
+      "nas_output_path": "NAS:studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J7016_opening_stills_v01/P1_07a_start_t1.png"
+    },
+    {
+      "at_utc": "2026-12-24T18:02:07+00:00",
+      "attachments": [
+        {
+          "sha256": "8133e3fb5440b6c8634a801ecca34603c1ea126f2940cf4ddb8edd8d2c71ed97",
+          "slot": 1,
+          "source": "NAS:studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5905_p3_06b_v02/P3_06b_start_v02.png",
+          "upload_name": "J7016_P1_07b_t1_s180148_ref1_8133e3fb.png"
+        }
+      ],
+      "balance_after": 7932,
+      "balance_before": 7932,
+      "chat_url": "https://flow.google.com/project/50cd9bba-f890-4aaa-b37d-b7129beda0d3/chat/de1f7f33-e3a4-40ef-a911-5e19586ec96d",
+      "completed_at_utc": "2026-12-24T18:02:48+00:00",
+      "credits_debited": 0,
+      "elapsed_s": 40.9,
+      "extra_fix": null,
+      "fault_for_take2": null,
+      "film": "HOS:011",
+      "job": "J7016",
+      "maker": "gemini",
+      "output_bytes": 774492,
+      "output_dimensions": [
+        1376,
+        768
+      ],
+      "output_sha256": "b2a544860520a6adc85ad7e15efb0a825d991f14ab07b2d21015334aa4d1db61",
+      "parent_job": "J5678",
+      "project": "https://flow.google.com/project/50cd9bba-f890-4aaa-b37d-b7129beda0d3",
+      "prompt": "ONE ATTACHED IMAGE. Image 1 establishes the exact stylised 3D animated house look, the exact young dark-haired 1846 dentist, the exact seated young adult male patient, the exact clear two-necked glass globe holding golden-brown natural sea sponges, and the exact warm sunlit tiered wooden operating theatre. Preserve every character face, hairstyle, dark 1840s clothing, and the exact two-necked glass globe design identically. LANDSCAPE 16:9 fresh slightly closer medium three-quarter shot angled softly from the patient's right-front side inside the exact same sunlit domed wooden operating theatre. On the left, the exact same young dentist (neat wavy black hair, dark sideburns, clean-shaven upper lip, dark 1840s frock coat, black bow cravat) leans steadily forward holding the exact clear round two-necked glass globe in his five-fingered hands: golden-brown natural sea sponges sit neatly inside the clear glass sphere, and the glass sphere has strictly two openings in total \u2014 one short open vertical cylindrical neck on top and one single angled flared glass mouthpiece held gently to the seated young man's lips, with completely smooth unbroken curved glass all around the rest of the sphere and crystal-clear transparent air inside and around the glass. On the right, the exact same seated young adult man (wavy light-brown hair, plain open-collar off-white linen shirt) sits calmly in the dark wooden chair with red upholstery, eyes gently closing, peaceful relaxed posture. In soft focus on the curved oak tiers behind them, a few sparsely spaced adult male period doctors in dark coats sit quietly with lips firmly closed and empty hands in their laps, beneath warm daylight from the upper multi-paned windows. Strictly zero plaques, zero labels, zero letters, zero writing, zero numbers, zero watermark, zero UI, zero borders.",
+      "prompt_sha256": "9f88d6e38d7d872604b8d2bc6b9fdb589de97d79245edcd3b880fef3bfdba6ba",
+      "provider_src": "https://flow.google.com/asb/AEOJRHeFKxSFoai6D-s5OAZb5GfL-g-AsqxsAQpUFodXp_CFW3ZS__FX-qPR-Lfj90iJw2lmo55vs8M9cLLWm0V8G58UpRDBcGK4S3cM9nmfERf83AtX8oekDy2Jo2cfozn-LP-eOroEXOSd31iYtYv1t3VwORqNN7zt0GNJGL5Bsg=s1600-rw",
+      "row_id": "P1:07b",
+      "status": "OK",
+      "take": 1,
+      "ui": {
+        "account_sha256": "81a01c9d841483f444008cd69e98b26019e032ed75b5e33e17409a76c6525ce9",
+        "aspects": [
+          "16:9"
+        ],
+        "balance_before": 7932,
+        "create_count": 1,
+        "entitlement_read_at": "2026-12-24T18:02:06+00:00",
+        "host": "flow.google.com",
+        "models": [
+          "Nano Banana 2.1"
+        ],
+        "outputs": [
+          "x1"
+        ],
+        "pill": "\ud83c\udf4c Nano Banana 2.1 crop_16_9 x1",
+        "prices": [
+          "Generating will use 0 credits"
+        ],
+        "qualities": [
+          "High"
+        ],
+        "ultra": true
+      },
+      "visual_review": "PENDING_INDEPENDENT_REVIEW",
+      "compare_sheet": {
+        "path": "NAS:studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J7016_opening_stills_v01/sheets/compare_P1_07b_ref_vs_t1.jpg",
+        "sha256": "0d45d017f01346856c2c78b54c63493477cfe9a3f308ba061743638f5e451da9",
+        "bytes": 187232
+      },
+      "nas_output_path": "NAS:studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J7016_opening_stills_v01/P1_07b_start_t1.png"
+    },
+    {
+      "at_utc": "2026-12-24T18:03:07+00:00",
+      "attachments": [
+        {
+          "sha256": "a2172c31d4973096f92a8b521a6280b9600fb53a1a49df60b7210a30453bf27f",
+          "slot": 1,
+          "source": "NAS:studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5920_abbott_descendants_v02/P3_08a_start_v02.png",
+          "upload_name": "J7016_P1_08_t1_s180249_ref1_a2172c31.png"
+        }
+      ],
+      "balance_after": 7932,
+      "balance_before": 7932,
+      "chat_url": "https://flow.google.com/project/50cd9bba-f890-4aaa-b37d-b7129beda0d3/chat/153f2595-1603-4cc0-8d50-c0148095f98c",
+      "completed_at_utc": "2026-12-24T18:03:47+00:00",
+      "credits_debited": 0,
+      "elapsed_s": 38.8,
+      "extra_fix": null,
+      "fault_for_take2": null,
+      "film": "HOS:011",
+      "job": "J7016",
+      "maker": "gemini",
+      "output_bytes": 790172,
+      "output_dimensions": [
+        1376,
+        768
+      ],
+      "output_sha256": "0859504e93f3a75a0d25e29f9fd61a072a8f66d422fb03df39263de54c8a8fa3",
+      "parent_job": "J5678",
+      "project": "https://flow.google.com/project/50cd9bba-f890-4aaa-b37d-b7129beda0d3",
+      "prompt": "ONE ATTACHED IMAGE. Image 1 establishes the exact stylised 3D animated house look, the exact white-haired senior 1846 surgeon, the exact seated young adult male patient, and the exact warm sunlit tiered wooden operating theatre. Preserve both characters' exact faces, hair, clothing, and the warm oak operating theatre identically. LANDSCAPE 16:9 fresh slightly wider three-quarter medium shot from a gently elevated front-left angle inside this exact sunlit domed wooden operating theatre. Standing calmly beside the wooden operating chair on the left is the exact same white-haired senior surgeon (swept-back silver-white hair, grey sideburns, formal dark 1840s frock coat, crisp high white collar, dark bow cravat), leaning forward with steady, composed concentration as he begins the initial clinical neck procedure beat with his clean five-fingered hands poised gently beside the seated young man's lower jaw and neck collar (completely clean unbroken skin on the neck, zero injury, zero wound, zero red marks, zero sharp cutting edge touching skin). Seated upright and completely calm in the dark wooden chair with red upholstery is the exact same young adult man (wavy light-brown hair, plain off-white linen shirt, dark trousers), relaxed hands resting smoothly along the wooden chair arms, peaceful composed expression with eyes softly closed and zero flinching or tension. In soft focus across the curved rising oak gallery behind them, sparsely seated period male doctors in dark 1840s coats watch quietly with lips firmly closed and empty hands in their laps under warm daylight from the tall upper windows. Crystal-clear transparent air throughout. Strictly zero plaques, zero letters, zero writing, zero numbers, zero watermark, zero UI, and zero borders.",
+      "prompt_sha256": "e86f45483fbb97f12f0207872a847bc76a23117c9b404f202d38f5806f8c302f",
+      "provider_src": "https://flow.google.com/asb/AEOJRHdHJ9Nv732tmk0qqLPQYfE5w8p-1H_5xeOPjge9B4H5TBNWHzk-rNb8Dpv1igbwhjjkvvhWnyLEJUAeIQMsxmhKkYHx4MMQaN7QkntJoA1gDgCPHJBUrB4yvjIJz21HfMjsJzL5tlkFtVxoyt-O8RRz5MSgKoFaQEqihUA2JA=s1600-rw",
+      "row_id": "P1:08",
+      "status": "OK",
+      "take": 1,
+      "ui": {
+        "account_sha256": "81a01c9d841483f444008cd69e98b26019e032ed75b5e33e17409a76c6525ce9",
+        "aspects": [
+          "16:9"
+        ],
+        "balance_before": 7932,
+        "create_count": 1,
+        "entitlement_read_at": "2026-12-24T18:03:06+00:00",
+        "host": "flow.google.com",
+        "models": [
+          "Nano Banana 2.1"
+        ],
+        "outputs": [
+          "x1"
+        ],
+        "pill": "\ud83c\udf4c Nano Banana 2.1 crop_16_9 x1",
+        "prices": [
+          "Generating will use 0 credits"
+        ],
+        "qualities": [
+          "High"
+        ],
+        "ultra": true
+      },
+      "visual_review": "PENDING_INDEPENDENT_REVIEW",
+      "compare_sheet": {
+        "path": "NAS:studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J7016_opening_stills_v01/sheets/compare_P1_08_ref_vs_t1.jpg",
+        "sha256": "311fc3910ebfd6a957ef44ae6e6c92d19b225f817cd9e16c0666406abd5ecec5",
+        "bytes": 187006
+      },
+      "nas_output_path": "NAS:studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J7016_opening_stills_v01/P1_08_start_t1.png"
+    },
+    {
+      "at_utc": "2026-12-24T18:04:05+00:00",
+      "attachments": [
+        {
+          "sha256": "edb4e8337d53e5ab0e2f48449a1f627e1cb488ac60ac0c0a3a39dd3dc87bfaf8",
+          "slot": 1,
+          "source": "NAS:studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J6046_p3_08b_v08_gallery_only/P3_08b_start_v08_t1.png",
+          "upload_name": "J7016_P1_09_t1_s180347_ref1_edb4e833.png"
+        }
+      ],
+      "balance_after": 7932,
+      "balance_before": 7932,
+      "chat_url": "https://flow.google.com/project/50cd9bba-f890-4aaa-b37d-b7129beda0d3/chat/0bbb0e52-1bea-41e7-ad48-cb3b7251d0b5",
+      "completed_at_utc": "2026-12-24T18:04:32+00:00",
+      "credits_debited": 0,
+      "elapsed_s": 25.9,
+      "extra_fix": null,
+      "fault_for_take2": null,
+      "film": "HOS:011",
+      "job": "J7016",
+      "maker": "gemini",
+      "output_bytes": 928640,
+      "output_dimensions": [
+        1376,
+        768
+      ],
+      "output_sha256": "66d063e8d064a1f7110c3547dd3a484605ceae71df74256593043463693cf0a2",
+      "parent_job": "J5678",
+      "project": "https://flow.google.com/project/50cd9bba-f890-4aaa-b37d-b7129beda0d3",
+      "prompt": "ONE ATTACHED IMAGE. Image 1 establishes the exact stylised 3D animated house look, warm oak curved gallery tiers, tall sunlit multi-paned upper windows, and 1840s gentleman character rendering style of the domed wooden operating theatre. Preserve this exact 3D animated style, warm daylight, and dark-oak gallery woodwork. LANDSCAPE 16:9 angled medium-wide shot looking gracefully along three curved rising dark-oak gallery tiers of the 1846 operating theatre bathed in warm golden-white daylight streaming from the tall arched multi-paned windows above. Seated quietly along the curved wooden benches are about sixteen adult male doctors and medical observers in varied dark 1840s frock coats, waistcoats, crisp white collars, and dark cravats \u2014 a natural mix of older silver-haired physicians and younger clean-shaven or sideburned doctors \u2014 arranged in small spaced groups with clear empty wooden bench seats between them so the tiers are clearly uncrowded and never packed shoulder-to-shoulder. Every single observer sits calmly back on the bench facing gently downward toward the unseen operating floor below with intent, hushed concentration, every single mouth firmly closed with lips together, and empty hands resting quietly in their laps or lightly along the bare wooden ledge. Zero notebooks, zero papers, zero pocket watches, zero children, zero spectacled boy characters, and zero people standing or pointing. Crystal-clear transparent air throughout. Strictly zero plaques, zero wall signs, zero letters, zero writing, zero numbers, zero watermark, zero UI, and zero borders.",
+      "prompt_sha256": "dce7e00708bbc17543a1c324df3a4aa58bf3d42a4079e17cfc82762558884019",
+      "provider_src": "https://flow.google.com/asb/AEOJRHcRbxHSx2lNypMaLJUC3K1zvKQMxZ_HOPyt7mZKclCBwZXoBEWrNc-WzyGfKb7oIfKK86x48uOYb5htJr7JnIHLtvG-wOZdfbVvrsHFRH-Fa7KvljeaziKPG7xueoUu4nicYFxHQfe54DrNq-tVomIBfc_AAyDYI1b4ZT9j=s1600-rw",
+      "row_id": "P1:09",
+      "status": "OK",
+      "take": 1,
+      "ui": {
+        "account_sha256": "81a01c9d841483f444008cd69e98b26019e032ed75b5e33e17409a76c6525ce9",
+        "aspects": [
+          "16:9"
+        ],
+        "balance_before": 7932,
+        "create_count": 1,
+        "entitlement_read_at": "2026-12-24T18:04:04+00:00",
+        "host": "flow.google.com",
+        "models": [
+          "Nano Banana 2.1"
+        ],
+        "outputs": [
+          "x1"
+        ],
+        "pill": "\ud83c\udf4c Nano Banana 2.1 crop_16_9 x1",
+        "prices": [
+          "Generating will use 0 credits"
+        ],
+        "qualities": [
+          "High"
+        ],
+        "ultra": true
+      },
+      "visual_review": "PENDING_INDEPENDENT_REVIEW",
+      "compare_sheet": {
+        "path": "NAS:studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J7016_opening_stills_v01/sheets/compare_P1_09_ref_vs_t1.jpg",
+        "sha256": "8b3b8f9fdd8f3379eb5f9c01858cc4ba291126846f355d2998de52b59f060e70",
+        "bytes": 267284
+      },
+      "nas_output_path": "NAS:studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J7016_opening_stills_v01/P1_09_start_t1.png"
+    },
+    {
+      "at_utc": "2026-12-24T18:04:51+00:00",
+      "attachments": [
+        {
+          "sha256": "2c558b3b6bb732a9e72a89b9915b32ab44632aa81d7a9f625a79377dfcbaacb3",
+          "slot": 1,
+          "source": "NAS:studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5718_corrected_starts_v02/P4_07a_start_v02.png",
+          "upload_name": "J7016_P1_10_t1_s180432_ref1_2c558b3b.png"
+        }
+      ],
+      "balance_after": 7932,
+      "balance_before": 7932,
+      "chat_url": "https://flow.google.com/project/50cd9bba-f890-4aaa-b37d-b7129beda0d3/chat/886f2f10-939a-4b91-b826-e3ae2076907e",
+      "completed_at_utc": "2026-12-24T18:05:28+00:00",
+      "credits_debited": 0,
+      "elapsed_s": 36.9,
+      "extra_fix": null,
+      "fault_for_take2": null,
+      "film": "HOS:011",
+      "job": "J7016",
+      "maker": "gemini",
+      "output_bytes": 768652,
+      "output_dimensions": [
+        1376,
+        768
+      ],
+      "output_sha256": "1f9accc027f33e7ab915ac59970979fcad777090817747cbc5b4a0cc89d06bb3",
+      "parent_job": "J5678",
+      "project": "https://flow.google.com/project/50cd9bba-f890-4aaa-b37d-b7129beda0d3",
+      "prompt": "ONE ATTACHED IMAGE. Image 1 establishes the exact stylised 3D animated house look, rich warm dark walnut woodwork, painterly lighting, and tactile antique material finish. Preserve this exact Animistry-class 3D animated style. LANDSCAPE 16:9 atmospheric medium-wide interior shot facing a dark rich walnut wood-panelled 1840s wall lit by warm evening candlelight. Hanging evenly side by side in a clean horizontal row across the upper half of the dark panelled wall are three ornate carved antique gilt-wood rectangular picture frames of matching height; inside each frame is a dark classic oil-painted portrait of a 19th-century gentleman in high collar and dark frock coat, with all three painted faces cast deeply in dramatic shadow so their features stay mysterious and obscured in silhouette. All three carved gilt frames and the dark walnut wall panels around and beneath them are completely smooth and unadorned, with strictly zero nameplates, zero brass plaques, zero labels, and zero markings anywhere. Directly below the centre frame on a polished dark walnut console shelf stands a single turned antique brass candlestick holding one cream tallow candle with a warm golden flame casting soft upward amber candlelight across the lower carved edges of the frames and panelled wood while keeping the three painted faces in deep shadow. Crystal-clear transparent air with no haze. Strictly zero books with spines showing lettering, zero papers, zero plaques, zero letters, zero writing, zero numbers, zero watermark, zero UI, and zero borders.",
+      "prompt_sha256": "93173a5c78050ac18ede2f7a270ef1bef5d28a82e93751ceeb21dbf1dde8959e",
+      "provider_src": "https://flow.google.com/asb/AEOJRHcng8d4dhTBYGbkJlMZfB79cjkaiydv4Qk8tBYk0EMlj-ov4lKRv7fDtOr_el7L755IiFIhpbiunohDHYr_kdy_GcHkhHp8vwMeWDBflH_P9wPF5hjaPxNL6g_5NIRYmb8ZAqbvPkCyte34xJ3lu_mqJWoXwfs5IAtFM8Zm=s1600-rw",
+      "row_id": "P1:10",
+      "status": "OK",
+      "take": 1,
+      "ui": {
+        "account_sha256": "81a01c9d841483f444008cd69e98b26019e032ed75b5e33e17409a76c6525ce9",
+        "aspects": [
+          "16:9"
+        ],
+        "balance_before": 7932,
+        "create_count": 1,
+        "entitlement_read_at": "2026-12-24T18:04:49+00:00",
+        "host": "flow.google.com",
+        "models": [
+          "Nano Banana 2.1"
+        ],
+        "outputs": [
+          "x1"
+        ],
+        "pill": "\ud83c\udf4c Nano Banana 2.1 crop_16_9 x1",
+        "prices": [
+          "Generating will use 0 credits"
+        ],
+        "qualities": [
+          "High"
+        ],
+        "ultra": true
+      },
+      "visual_review": "PENDING_INDEPENDENT_REVIEW",
+      "compare_sheet": {
+        "path": "NAS:studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J7016_opening_stills_v01/sheets/compare_P1_10_ref_vs_t1.jpg",
+        "sha256": "d0e4123972bce6642db951216e8299819f536cafeb2beb91e4199abec2d4ddb7",
+        "bytes": 191484
+      },
+      "nas_output_path": "NAS:studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J7016_opening_stills_v01/P1_10_start_t1.png"
+    },
+    {
+      "at_utc": "2026-12-24T18:05:48+00:00",
+      "attachments": [
+        {
+          "sha256": "ba0ff869ba97879d5f30c39b095d1fdc2d1a569ffc7610f9bc2a5573b5d00af8",
+          "slot": 1,
+          "source": "NAS:studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/_start_frames_remaining_v01/P2_02a_t1.png",
+          "upload_name": "J7016_P1_11_t1_s180529_ref1_ba0ff869.png"
+        }
+      ],
+      "balance_after": 7932,
+      "balance_before": 7932,
+      "chat_url": "https://flow.google.com/project/50cd9bba-f890-4aaa-b37d-b7129beda0d3/chat/7294e229-5365-43f8-8ae8-0e46110d4eb0",
+      "completed_at_utc": "2026-12-24T18:06:14+00:00",
+      "credits_debited": 0,
+      "elapsed_s": 25.7,
+      "extra_fix": null,
+      "fault_for_take2": null,
+      "film": "HOS:011",
+      "job": "J7016",
+      "maker": "gemini",
+      "output_bytes": 919684,
+      "output_dimensions": [
+        1376,
+        768
+      ],
+      "output_sha256": "1ed78527a05a6142b81b2ccaf5156e142e309538ce8c89bfdd1f56137b4277a0",
+      "parent_job": "J5678",
+      "project": "https://flow.google.com/project/50cd9bba-f890-4aaa-b37d-b7129beda0d3",
+      "prompt": "ONE ATTACHED IMAGE. Image 1 establishes the exact stylised 3D animated house look, the exact 1800 period dark-green oiled-silk cloth bladder bag with turned wooden and brass stopcock mouthpiece, and the exact 1800 glass-and-brass pneumatic bell-jar apparatus. Preserve this exact 3D animated style and exact period laboratory object craft. LANDSCAPE 16:9 warm candlelit 1800 chemistry laboratory oak workbench tabletop still life at dusk, with no people in frame. Soft golden amber evening candlelight from a single lit cream tallow candle in a small antique brass candlestick on the far left illuminates the weathered oak table against warmly shadowed 1800 brick walls and wooden shelves holding plain unmarked glass bottles. Resting prominently on the aged oak tabletop at centre-left is the exact period 1800 dark-green oiled-silk cloth bladder bag from Image 1: matte softly creased stitched green woven oiled-silk fabric gathered tightly at the neck around its turned wooden and brass stopcock mouthpiece nozzle (clearly matte folded period silk cloth with fine seams, never shiny smooth rubber). Resting right beside it on the oak tabletop at centre-right stands a clear hand-blown 1800 glass pneumatic bell-jar flask with curved brass valve piping and a clear glass water dish alongside a small plain transparent glass retort flask. All glass is sparkling clear and transparent with crystal-clear air inside and around every object. A plain closed unmarked brown leather volume rests far back on the table edge. Strictly zero bottle labels, zero open pages, zero letters, zero writing, zero numbers, zero watermark, zero UI, and zero borders.",
+      "prompt_sha256": "eed5e2770d4167475d703e698c09f3fa2c74b2b13e00ebca4a483e6add414cec",
+      "provider_src": "https://flow.google.com/asb/AEOJRHdTY7xnFZB7Z-brZ1spVYggALqasdJ5zpDjh19Oc0X5S4TjH54Xhq5ESGUeMpPsmXTY5lEgvVh3EJGB4usQN5p4LjBFXaw31GHA33IGuC9B3tUWjQvv7jZMb4tz0wNL9a6JBhMuK1h1TMKjeIFciuYRw6bHtPovaD4lCd4qYQ=s1600-rw",
+      "row_id": "P1:11",
+      "status": "OK",
+      "take": 1,
+      "ui": {
+        "account_sha256": "81a01c9d841483f444008cd69e98b26019e032ed75b5e33e17409a76c6525ce9",
+        "aspects": [
+          "16:9"
+        ],
+        "balance_before": 7932,
+        "create_count": 1,
+        "entitlement_read_at": "2026-12-24T18:05:47+00:00",
+        "host": "flow.google.com",
+        "models": [
+          "Nano Banana 2.1"
+        ],
+        "outputs": [
+          "x1"
+        ],
+        "pill": "\ud83c\udf4c Nano Banana 2.1 crop_16_9 x1",
+        "prices": [
+          "Generating will use 0 credits"
+        ],
+        "qualities": [
+          "High"
+        ],
+        "ultra": true
+      },
+      "visual_review": "PENDING_INDEPENDENT_REVIEW",
+      "compare_sheet": {
+        "path": "NAS:studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J7016_opening_stills_v01/sheets/compare_P1_11_ref_vs_t1.jpg",
+        "sha256": "1ba2d2d86c4c5bc80907306378a44d93af30e561a1ab7cd93f8bf5855c296acd",
+        "bytes": 230506
+      },
+      "nas_output_path": "NAS:studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J7016_opening_stills_v01/P1_11_start_t1.png"
+    },
+    {
+      "at_utc": "2026-12-24T18:06:33+00:00",
+      "attachments": [
+        {
+          "sha256": "2c558b3b6bb732a9e72a89b9915b32ab44632aa81d7a9f625a79377dfcbaacb3",
+          "slot": 1,
+          "source": "NAS:studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5718_corrected_starts_v02/P4_07a_start_v02.png",
+          "upload_name": "J7016_P1_13_t1_s180614_ref1_2c558b3b.png"
+        }
+      ],
+      "balance_after": 7932,
+      "balance_before": 7932,
+      "chat_url": "https://flow.google.com/project/50cd9bba-f890-4aaa-b37d-b7129beda0d3/chat/c6960d74-c8d5-4bea-8403-2bd1fbcf6525",
+      "completed_at_utc": "2026-12-24T18:06:59+00:00",
+      "credits_debited": 0,
+      "elapsed_s": 25.1,
+      "extra_fix": null,
+      "fault_for_take2": null,
+      "film": "HOS:011",
+      "job": "J7016",
+      "maker": "gemini",
+      "output_bytes": 688431,
+      "output_dimensions": [
+        1376,
+        768
+      ],
+      "output_sha256": "037b7d0ef0f9d0d19696ec4b92e5cd7e6049aeb10a8850446e7aa1e673039746",
+      "parent_job": "J5678",
+      "project": "https://flow.google.com/project/50cd9bba-f890-4aaa-b37d-b7129beda0d3",
+      "prompt": "ONE ATTACHED IMAGE. Image 1 establishes the exact stylised 3D animated house look, warm weathered brown leather bookbinding, natural cream feather quill texture, antique brass deskware, and rich dark oak study woodwork. Preserve this exact Animistry-class 3D animated style and warm painterly texture craft. LANDSCAPE 16:9 intimate warm candlelit close-medium tabletop view of a weathered dark oak 1800 study desk at evening, with no people in frame. Resting prominently at centre on the aged oak desktop is a thick, weathered warm-brown 1800 leather-bound notebook lying completely closed, its plain smooth aged brown leather cover adorned only with simple blind-tooled rectangular border lines and completely blank smooth leather across the middle (strictly closed, zero open pages, zero gold stamping, zero titles). Resting gracefully across the closed smooth brown leather cover is a single natural cream-white goose-quill feather pen with fine textured barbs and a clean tapered nib. Right behind and slightly to the right of the closed notebook stands a turned antique brass candlestick holding a lit cream tallow candle with a warm golden flame, beside a small plain turned brass inkpot with a hinged lid. Warm amber candlelight pools softly across the leather grain, feather barbs, brass sheen, and oak wood against a softly blurred dark candlelit wooden bookcase background with plain unmarked leather book spines in deep shadow. Crystal-clear transparent air. Strictly zero letters, zero writing, zero lines of ink, zero numbers, zero labels, zero watermark, zero UI, and zero borders.",
+      "prompt_sha256": "d016c5fa8e6bf9080af7af5f6e2106603c680af809e17ef8d43359e2c73774d7",
+      "provider_src": "https://flow.google.com/asb/AEOJRHcp-lrOcPfA0uv0-u-eWjbmfY0pYjhesVGkkueS-QSQ3_CAfxjNLgg1z81vjvrpjVtriaCwSvzsBSIzPcgrbr6NmdH6eAh9ajNaoAk9u_3xlcWUwlQ9yrapikitExq53hGItdxgerpvWSjAcfxYpwaGrehQ9F--XiTAloXDzg=s1600-rw",
+      "row_id": "P1:13",
+      "status": "OK",
+      "take": 1,
+      "ui": {
+        "account_sha256": "81a01c9d841483f444008cd69e98b26019e032ed75b5e33e17409a76c6525ce9",
+        "aspects": [
+          "16:9"
+        ],
+        "balance_before": 7932,
+        "create_count": 1,
+        "entitlement_read_at": "2026-12-24T18:06:32+00:00",
+        "host": "flow.google.com",
+        "models": [
+          "Nano Banana 2.1"
+        ],
+        "outputs": [
+          "x1"
+        ],
+        "pill": "\ud83c\udf4c Nano Banana 2.1 crop_16_9 x1",
+        "prices": [
+          "Generating will use 0 credits"
+        ],
+        "qualities": [
+          "High"
+        ],
+        "ultra": true
+      },
+      "visual_review": "PENDING_INDEPENDENT_REVIEW",
+      "compare_sheet": {
+        "path": "NAS:studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J7016_opening_stills_v01/sheets/compare_P1_13_ref_vs_t1.jpg",
+        "sha256": "9122821cf1d09651fef98d4bbfab4031d4e99678eda7e2eac7777811cb6613f0",
+        "bytes": 177686
+      },
+      "nas_output_path": "NAS:studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J7016_opening_stills_v01/P1_13_start_t1.png"
+    }
+  ]
+}
