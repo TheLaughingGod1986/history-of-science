@@ -1,0 +1,68 @@
+{
+  "balance_after": 8925,
+  "balance_before": 8925,
+  "candidate": {
+    "bytes": 726895,
+    "create": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J6855_start_stills_v01/P5_02b_t3.create.json",
+    "dimensions": [
+      1376,
+      768
+    ],
+    "intent": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J6855_start_stills_v01/P5_02b_t3.intent.json",
+    "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J6855_start_stills_v01/P5_02b_start_t3.png",
+    "receipt": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J6855_start_stills_v01/P5_02b_t3.receipt.json",
+    "row_id": "P5:02b",
+    "sha256": "d2ebcf13f634972ef3c9f102df5a1100a659bd0b156e356baf8ac4d3408566ab",
+    "status": "PENDING_NON_MAKER_REVIEW_J6946",
+    "take": 3
+  },
+  "cash_gbp": 0,
+  "completed_at_utc": "2026-12-24T01:36:26+00:00",
+  "contact_sheet": {
+    "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J6855_start_stills_v01/J6945_contact_sheet_v01.jpg",
+    "sha256": "86b5feca19bffadd52be625ef7e6d9777258e4efa626f3235220ba7b20ee4428"
+  },
+  "credits_debited": 0,
+  "film": "HOS:011",
+  "flow_project": "https://flow.google.com/project/50cd9bba-f890-4aaa-b37d-b7129beda0d3",
+  "job": "J6945",
+  "maker": "gemini",
+  "next_review_job": "J6946",
+  "pixel_diff_vs_t2": {
+    "inside_mouthpiece_mean_abs": 5.41,
+    "outside_mouthpiece_gt15_fraction": 0.0022,
+    "outside_mouthpiece_mean_abs": 2.73
+  },
+  "prior_jobs": [
+    "J6855",
+    "J6907",
+    "J6943"
+  ],
+  "references": {
+    "base_take2": {
+      "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J6855_start_stills_v01/P5_02b_start_t2.png",
+      "sha256": "a0ea3e716af9292bba7a7976d26901c363a917c73bf595f794cbd131c0fb3d50"
+    },
+    "mouthpiece_crop_ref": {
+      "crop_box_xyxy": [
+        445,
+        598,
+        615,
+        726
+      ],
+      "derived_from": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5729_corrected_starts_v02/P4_09b_start_v02.png",
+      "derived_from_sha256": "031b750154e5f7e3acfdf1c1b7203823b19bfa3eda6f9f2df0c7d740626e2435",
+      "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J6855_start_stills_v01/P4_09b_mouthpiece_crop_v01.png",
+      "sha256": "f261d922692e72eb2a2fd7d03bf0206506eaacb903770bf9eab48c746f3fa776",
+      "upscaled_size": [
+        680,
+        512
+      ]
+    }
+  },
+  "route": "Flow Nano Banana 2.1 (/image, 16:9, x1, High, 0 credits)",
+  "row_id": "P5:02b",
+  "stopped_at_take_3": true,
+  "take_selected_for_review": 3,
+  "takes_run_in_J6945": 1
+}
