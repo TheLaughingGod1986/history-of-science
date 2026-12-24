@@ -1,0 +1,52 @@
+{
+  "review_job": "J6943",
+  "producer_job": "J6855",
+  "prior_review": "J6907",
+  "film": "HOS:011",
+  "stage": "picture",
+  "reviewer": "claudecode",
+  "producer": "gemini",
+  "independent_non_producer": true,
+  "reviewed_at_utc": "2026-12-24T00:45:00Z",
+  "input_capabilities_used": [
+    "image_input"
+  ],
+  "audio_or_moving_video_claimed": false,
+  "picture_stage_pass": false,
+  "receipts_audit": {
+    "model": "Nano Banana 2.1",
+    "aspect": "16:9",
+    "outputs": "x1",
+    "quality": "High",
+    "credits_debited": 0,
+    "balance_before": 8965,
+    "balance_after": 8965,
+    "gbp": 0,
+    "person_names_in_prompts": false,
+    "sha256sums_check": "all OK"
+  },
+  "decisions": [
+    {
+      "row_id": "P5:02b",
+      "file": "P5_02b_start_t2.png",
+      "sha256": "a0ea3e716af9292bba7a7976d26901c363a917c73bf595f794cbd131c0fb3d50",
+      "decision": "FIX",
+      "takes_used": 2,
+      "fault": "Mouthpiece still a flared funnel/trumpet bell, not the hourglass spool of P4:09b v02; J6907 fault not fixed. All else clean."
+    },
+    {
+      "row_id": "P5:02b",
+      "file": "P5_02b_start_t1.png",
+      "sha256": "fb049403b644ca6f226a0509ae91a7f9e06126b5ab60012937dea17f2abc28a6",
+      "decision": "FIX",
+      "takes_used": 2,
+      "note": "least-bad fallback (slight neck) but still not hourglass"
+    }
+  ],
+  "locked_from_J6907": {
+    "P4:09a": "5384efc3d9a7 KEEP",
+    "P5:02a": "a123d7ffa261 KEEP",
+    "P5:03b": "aba1d53157cc KEEP"
+  },
+  "parked_for_chief": "2/2 takes used; choose: extra 0-credit take/edit with mouthpiece-crop ref, accept t1 fallback, or reframe P5:02b"
+}
