@@ -1723,3 +1723,13 @@ Aggregate check_all failed solely on pre-existing unrelated film 011 schedule.pa
 - **Spend & accounting:** **675 / 800** Flow credits total (`8775 -> 8100`, 125 cr headroom left for any `J6901` retries), GBP 0 cash; `SharedFlowAccounting` `pending=False`, `unposted=0`, `active_hos137=[]`; Flow lock FREE (`J5668` has Flow next).
 - **Evidence:** `07_Edit-Project/CLIPS_MANIFEST_v01.json` (`dfb105c2a153...`), `07_Edit-Project/CLIPS_PROMPTS_v01.json` (`56d8b156ef28...`), `07_Edit-Project/CLIPS_REPORT_J6900_v01.md`.
 - **QA:** No clip KEEP or `picture` PASS claimed by maker; handed over to independent non-maker QA (`J6901`).
+
+## 24 December 2026 — J6901 non-maker clip QA & Chief ruling v01 (108 KEEP, 2 edit-only, 18 retries = 90 cr)
+
+- **Non-maker QA:** `claudecode` (`J6901`, HOS PR #1317 merged at `ba96043b`, `07_Edit-Project/CLIP_DECISIONS_v01.json`; 4 fps frame sheets + 24 fps diff/luma metrics across all 128 `J6900` clips; PR #1316 merged at `54218891`).
+- **Chief ruling:** `gemini` (elected acting Chief, `07_Edit-Project/CHIEF_CLIP_RULING_J6901_v01.md`) verified 29 clips directly in moving video (`read_file` `VideoOptions`):
+  - **108 KEEP** (`106` from `claudecode` incl. all 5 affirmed lead overturns `S02:R1` `1.50–4.66 s`, `P4:02a.1`, `P3:03b.1`, `P3:03c`, `P4:04.3`, plus 2 Chief overturns: `P1:06a.4` honoring `J6968`/`J6969` zero-people policy lock and `P4:03.2` clear flask + static bg dial).
+  - **2 edit-only (`0 cr`):** `P1:05a` (`0.00–4.75 s` -> `5.75 s`), `S01:R3` (tightened to `0.00–4.25 s` -> `5.10 s`).
+  - **4 `new_still_then_clip` (`0 cr` stills + `20 cr` clips):** `P1:06.3`, `P3:03d.2`, `P4:04d.2`, `P5:05a.3`.
+  - **14 `retry_same_still` (`70 cr`):** `P1:04a.1`, `P1:04c.2`, `P1:04d`, `P1:06.2`, `P2:01b`, `P2:04.2`, `P3:03e.1`, `P4:02.1`, `P4:02.2`, `P4:03.3`, `P4:04.1`, `P4:04e.2`, `P5:02c.2`, `P5:05.2`.
+- **Budget & next:** `90 cr` retries -> **`765 / 800`** Flow credits (`35 cr` headroom, 1 retry/row max, GBP 0, zero Omni). Queued **`J6989`** (4 stills) -> **`J6990`** (stills QA) -> **`J6991`** (18 retry clips) -> **`J6992`** (clips QA).
