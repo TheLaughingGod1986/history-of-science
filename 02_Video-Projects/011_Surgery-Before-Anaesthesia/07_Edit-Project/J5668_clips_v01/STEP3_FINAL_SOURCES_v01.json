@@ -1,0 +1,755 @@
+{
+  "author": "gemini",
+  "counts": {
+    "accepted_by_j7009_ruling": 11,
+    "kept_still_2cut_slow_pushes": 10,
+    "newly_built_in_j7011": 1,
+    "omni_1_2_flash_kept": 2,
+    "total_step3_rows": 12
+  },
+  "film": "011",
+  "finalized_at_utc": "2026-12-24T16:00:14.921086Z",
+  "handoff": {
+    "assembly_release": false,
+    "ben_final_watch_stands": true,
+    "j5668_status": "stays open/held (not closed by J7011)",
+    "j5669_status": "already queued (open, for codex, after J5678); not duplicated",
+    "perception_honesty": "All Step-3 clips are silent (0 audio streams). P3:06b still push was verified via framing sheet image inspection, ffprobe, full ffmpeg decode, sha256 checksums, and polish_gate; no moving-video playback or audio hearing is claimed.",
+    "picture_pass": false
+  },
+  "job": "J7011",
+  "nas_checksum_files": {
+    "p3_06b_still_push": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_step3_still_pushes_v01/SHA256SUMS_P3_06b_STILL_PUSH.txt",
+    "step3_final_12_rows_rel_to_04_Generated_Clips": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_step3_still_pushes_v01/SHA256SUMS_STEP3_FINAL_12ROWS.txt",
+    "step3_omni_6": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_clips_v01/SHA256SUMS_STEP3_OMNI.txt",
+    "still_pushes_all_10": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_step3_still_pushes_v01/SHA256SUMS_STEP3_STILL_PUSHES_ALL10.txt",
+    "still_pushes_original_9": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_step3_still_pushes_v01/SHA256SUMS_STEP3_STILL_PUSHES.txt"
+  },
+  "parent_job": "J5668",
+  "prior_record_merges_verified": {
+    "hos_pr_1334": {
+      "action_in_J7011": "already merged at exact head prior to J7011",
+      "actual_head": "fd14ae753ca3857e02804c80a0acd6d827ac5c9b",
+      "expected_head": "fd14ae75",
+      "merge_commit": "0d234920",
+      "state": "MERGED"
+    },
+    "hos_pr_1335": {
+      "action_in_J7011": "already merged at exact head prior to J7011",
+      "actual_head": "39dc11eaf35fa190fa107f8c79b35f598559a88d",
+      "expected_head": "39dc11ea",
+      "merge_commit": "47c1d6d2",
+      "state": "MERGED"
+    }
+  },
+  "rows": {
+    "P3:04b": {
+      "built_by": "gemini",
+      "built_in_job": "J7008",
+      "cash_gbp": 0,
+      "credits_debited": 0,
+      "cut_1": {
+        "center": [
+          0.5,
+          0.5
+        ],
+        "duration_s": 3.9667,
+        "end_s": 3.9667,
+        "frames": 119,
+        "start_s": 0.0,
+        "zoom_end": 1.045,
+        "zoom_start": 1.0
+      },
+      "cut_2": {
+        "center": [
+          0.49,
+          0.58
+        ],
+        "duration_s": 4.0,
+        "end_s": 7.9667,
+        "frames": 120,
+        "start_s": 3.9667,
+        "zoom_end": 1.255,
+        "zoom_start": 1.2
+      },
+      "framing_sheet": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_step3_still_pushes_v01/framing_checks/P3_04b_stillpush_framing.jpg",
+      "framing_sheet_sha256": "81b18caa05b9fdece9c017c3db9a084cf7852322a679b44b0852615026827605",
+      "max_upscale_factor": 1.765,
+      "part": "03",
+      "route": "kept_still_2cut_slow_push",
+      "row_id": "P3:04b",
+      "ruling_basis": "J7009 Chief ruling (commit 52f91f912a): 9 Step-3 kept-still slow pushes accepted on receipts and framing",
+      "ruling_status": "CHIEF_ACCEPTED_J7009",
+      "source_bytes": 3373156,
+      "source_file_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_step3_still_pushes_v01/P3_04b_stillpush_2cut_v01_silent.mp4",
+      "source_filename": "P3_04b_stillpush_2cut_v01_silent.mp4",
+      "source_sha256": "3c67b8371d8bb7347cf41f76dd4f0bf69ec31be388712a2543a11c9728971f36",
+      "still_rel": "04_Generated-Clips/J5668_recovery_step1_stills_v01/P3_04b_start_rec_t2.png",
+      "still_sha256": "0e86d53178741d1b01ad18354da779025f451486dc779d41ea0e40bd0e291057",
+      "still_source": "J7001/J7007 Chief-selected P3_04b_start_rec_t2.png (not original, not take 1)",
+      "technical": {
+        "audio_streams": 0,
+        "codec": "h264",
+        "decode_ok": true,
+        "duration_s": 7.9667,
+        "height": 1080,
+        "nb_frames_counted": 239,
+        "pix_fmt": "yuv420p",
+        "r_frame_rate": "30/1",
+        "width": 1920
+      },
+      "used_window_s": [
+        0.0,
+        7.96
+      ]
+    },
+    "P3:06b": {
+      "built_by": "gemini",
+      "built_in_job": "J7011",
+      "cash_gbp": 0,
+      "credits_debited": 0,
+      "cut_1": {
+        "center": [
+          0.5,
+          0.5
+        ],
+        "duration_s": 3.5667,
+        "end_s": 3.5667,
+        "frames": 107,
+        "start_s": 0.0,
+        "zoom_end": 1.045,
+        "zoom_start": 1.0
+      },
+      "cut_2": {
+        "center": [
+          0.51,
+          0.43
+        ],
+        "duration_s": 3.5667,
+        "end_s": 7.1333,
+        "frames": 107,
+        "start_s": 3.5667,
+        "zoom_end": 1.185,
+        "zoom_start": 1.14
+      },
+      "excluded_assets": [
+        {
+          "filename": "P3_06b_omni12_8s_omni_t01_silent.mp4",
+          "reason": "J7009 Chief ruling FIX: vapour wisp rises from globe neck from ~3.0 s inside used window 0.00-7.08 s (kept on NAS as original; do not use)",
+          "sha256": "dcca50a7f26d7b2b6cb360a1bb968a261ef831633fe9920f041475c231d4f3ba"
+        },
+        {
+          "filename": "P3_06b_omni12_8s_omni_t01_raw.mp4",
+          "reason": "Raw Omni take for P3:06b (kept on NAS as original; do not use)",
+          "sha256": "2af55dc6c5a7446180101c0c555d5b78c4f95e914500c5c0bbb4b3e55b8f93e1"
+        }
+      ],
+      "framing_sheet": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_step3_still_pushes_v01/framing_checks/P3_06b_stillpush_framing.jpg",
+      "framing_sheet_sha256": "8a707b7f8703e1218a5d7464cc20de9b5b3826d0e24b4a8589d626f87caff265",
+      "max_upscale_factor": 1.666,
+      "part": "03",
+      "polish_gate": "PASS (0 of 2 cuts failed; jitter reversals=0, max_off_trend_px=0.004/0.079)",
+      "route": "kept_still_2cut_slow_push",
+      "row_id": "P3:06b",
+      "ruling_basis": "J7009 Chief ruling (commit 52f91f912a): P3:06b Omni take FIX (vapour from ~3.0 s); use kept still P3_06b_start_v02.png 2-cut slow push",
+      "ruling_status": "RULED_FALLBACK_BUILT_J7011_PENDING_J5669_ACCEPTANCE",
+      "source_bytes": 2540065,
+      "source_file_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_step3_still_pushes_v01/P3_06b_stillpush_2cut_v01_silent.mp4",
+      "source_filename": "P3_06b_stillpush_2cut_v01_silent.mp4",
+      "source_sha256": "431fcb037063cd7e231095ddb9df9d4e1f5e2aa712e8d143dd94e1a276fdee7b",
+      "still_rel": "04_Generated-Clips/J5905_p3_06b_v02/P3_06b_start_v02.png",
+      "still_sha256": "8133e3fb5440b6c8634a801ecca34603c1ea126f2940cf4ddb8edd8d2c71ed97",
+      "still_source": "J5905 kept still (P3_06b_start_v02.png)",
+      "technical": {
+        "audio_streams": 0,
+        "codec": "h264",
+        "colorspace": "bt709",
+        "decode_ok": true,
+        "duration_s": 7.1333,
+        "height": 1080,
+        "nb_frames_counted": 214,
+        "pix_fmt": "yuv420p",
+        "r_frame_rate": "30/1",
+        "width": 1920
+      },
+      "used_window_s": [
+        0.0,
+        7.08
+      ]
+    },
+    "P3:07a": {
+      "built_by": "gemini",
+      "built_in_job": "J7008",
+      "cash_gbp": 0,
+      "credits_debited": 0,
+      "cut_1": {
+        "center": [
+          0.5,
+          0.5
+        ],
+        "duration_s": 2.5667,
+        "end_s": 2.5667,
+        "frames": 77,
+        "start_s": 0.0,
+        "zoom_end": 1.035,
+        "zoom_start": 1.0
+      },
+      "cut_2": {
+        "center": [
+          0.51,
+          0.42
+        ],
+        "duration_s": 2.5667,
+        "end_s": 5.1333,
+        "frames": 77,
+        "start_s": 2.5667,
+        "zoom_end": 1.185,
+        "zoom_start": 1.14
+      },
+      "framing_sheet": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_step3_still_pushes_v01/framing_checks/P3_07a_stillpush_framing.jpg",
+      "framing_sheet_sha256": "ee2efd7038d742829acb5688c9a7c19952359dae147af7660d7a845222191918",
+      "max_upscale_factor": 1.666,
+      "part": "03",
+      "route": "kept_still_2cut_slow_push",
+      "row_id": "P3:07a",
+      "ruling_basis": "J7009 Chief ruling (commit 52f91f912a): 9 Step-3 kept-still slow pushes accepted on receipts and framing",
+      "ruling_status": "CHIEF_ACCEPTED_J7009",
+      "source_bytes": 2172482,
+      "source_file_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_step3_still_pushes_v01/P3_07a_stillpush_2cut_v01_silent.mp4",
+      "source_filename": "P3_07a_stillpush_2cut_v01_silent.mp4",
+      "source_sha256": "18b765101d8ced9953fcd2e5a22ece174fa7fcfd3c6871d7424306bb762f1ed4",
+      "still_rel": "04_Generated-Clips/J5920_abbott_descendants_v02/P3_07a_start_v02.png",
+      "still_sha256": "185aa2a7b6fa6e48e03456cc8be8a8bc1c852ba3ea4eed1b021d0286046c0c91",
+      "still_source": "J5920 kept still",
+      "technical": {
+        "audio_streams": 0,
+        "codec": "h264",
+        "decode_ok": true,
+        "duration_s": 5.1333,
+        "height": 1080,
+        "nb_frames_counted": 154,
+        "pix_fmt": "yuv420p",
+        "r_frame_rate": "30/1",
+        "width": 1920
+      },
+      "used_window_s": [
+        0.0,
+        5.11
+      ]
+    },
+    "P4:03b": {
+      "built_by": "gemini",
+      "built_in_job": "J7008",
+      "cash_gbp": 0,
+      "credits_debited": 0,
+      "cut_1": {
+        "center": [
+          0.54,
+          0.5
+        ],
+        "duration_s": 3.4667,
+        "end_s": 3.4667,
+        "frames": 104,
+        "start_s": 0.0,
+        "zoom_end": 1.1,
+        "zoom_start": 1.06
+      },
+      "cut_2": {
+        "center": [
+          0.45,
+          0.44
+        ],
+        "duration_s": 3.4667,
+        "end_s": 6.9333,
+        "frames": 104,
+        "start_s": 3.4667,
+        "zoom_end": 1.27,
+        "zoom_start": 1.22
+      },
+      "framing_sheet": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_step3_still_pushes_v01/framing_checks/P4_03b_stillpush_framing.jpg",
+      "framing_sheet_sha256": "271e9530d0704c61a47746fc3f1fcbef8e9487747c7cfff07e9b4e0bd4b49a6a",
+      "max_upscale_factor": 1.786,
+      "part": "04",
+      "route": "kept_still_2cut_slow_push",
+      "row_id": "P4:03b",
+      "ruling_basis": "J7009 Chief ruling (commit 52f91f912a): 9 Step-3 kept-still slow pushes accepted on receipts and framing",
+      "ruling_status": "CHIEF_ACCEPTED_J7009",
+      "source_bytes": 2427707,
+      "source_file_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_step3_still_pushes_v01/P4_03b_stillpush_2cut_v01_silent.mp4",
+      "source_filename": "P4_03b_stillpush_2cut_v01_silent.mp4",
+      "source_sha256": "4877303ac867d681374f781034c3294fc65e4c02d38345d858d2d3eb9b968aa6",
+      "still_rel": "04_Generated-Clips/J5711_start_stills_v01/P4_03b_start_v01.png",
+      "still_sha256": "6bb74ce90910d46516e44a3c607a5a8da4b5f4e329f03f3b05577a5e602e6805",
+      "still_source": "J5713 kept still",
+      "technical": {
+        "audio_streams": 0,
+        "codec": "h264",
+        "decode_ok": true,
+        "duration_s": 6.9333,
+        "height": 1080,
+        "nb_frames_counted": 208,
+        "pix_fmt": "yuv420p",
+        "r_frame_rate": "30/1",
+        "width": 1920
+      },
+      "used_window_s": [
+        0.0,
+        6.92
+      ]
+    },
+    "P4:05b": {
+      "built_by": "gemini",
+      "built_in_job": "J7008",
+      "cash_gbp": 0,
+      "credits_debited": 0,
+      "cut_1": {
+        "center": [
+          0.5,
+          0.5
+        ],
+        "duration_s": 3.7333,
+        "end_s": 3.7333,
+        "frames": 112,
+        "start_s": 0.0,
+        "zoom_end": 1.045,
+        "zoom_start": 1.0
+      },
+      "cut_2": {
+        "center": [
+          0.56,
+          0.44
+        ],
+        "duration_s": 3.7333,
+        "end_s": 7.4667,
+        "frames": 112,
+        "start_s": 3.7333,
+        "zoom_end": 1.195,
+        "zoom_start": 1.15
+      },
+      "framing_sheet": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_step3_still_pushes_v01/framing_checks/P4_05b_stillpush_framing.jpg",
+      "framing_sheet_sha256": "6271758b3c934cd144f18383f67d85573f35d84deb1f93e54dd5ef44b3d4877c",
+      "max_upscale_factor": 1.68,
+      "part": "04",
+      "route": "kept_still_2cut_slow_push",
+      "row_id": "P4:05b",
+      "ruling_basis": "J7009 Chief ruling (commit 52f91f912a): 9 Step-3 kept-still slow pushes accepted on receipts and framing",
+      "ruling_status": "CHIEF_ACCEPTED_J7009",
+      "source_bytes": 2660436,
+      "source_file_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_step3_still_pushes_v01/P4_05b_stillpush_2cut_v01_silent.mp4",
+      "source_filename": "P4_05b_stillpush_2cut_v01_silent.mp4",
+      "source_sha256": "f8f9dc99edf69455a159f5006c65e3c9498bfb7526a82849babf23dab9f37329",
+      "still_rel": "04_Generated-Clips/J5668_recovery_step1_stills_v01/P4_05b_start_rec_t1.png",
+      "still_sha256": "c256eb29c629b23cf96f3e698bd9bb537ee3b5154e1e5514597bd07b8ff21eb4",
+      "still_source": "J6997 kept Step-1 recovery still (mouth closed)",
+      "technical": {
+        "audio_streams": 0,
+        "codec": "h264",
+        "decode_ok": true,
+        "duration_s": 7.4667,
+        "height": 1080,
+        "nb_frames_counted": 224,
+        "pix_fmt": "yuv420p",
+        "r_frame_rate": "30/1",
+        "width": 1920
+      },
+      "used_window_s": [
+        0.0,
+        7.44
+      ]
+    },
+    "P5:02a": {
+      "built_by": "gemini",
+      "built_in_job": "J7008",
+      "camera": "locked-off",
+      "cash_gbp": 0,
+      "credits_debited": 15,
+      "part": "05",
+      "raw_file_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_clips_v01/P5_02a_omni12_5s_omni_t01_raw.mp4",
+      "raw_sha256": "078b2072192d4fdcb2eb98b44dc7de9f923a92b47d46f556b9f0de5b5771eba6",
+      "route": "flow_omni_1_2_flash_720p_silent",
+      "row_id": "P5:02a",
+      "ruling_basis": "J7009 Chief ruling (commit 52f91f912a): KEEP (sparse faint motes in window light do not count as indoor specks)",
+      "ruling_status": "CHIEF_RULED_KEEP_J7009",
+      "source_bytes": 632505,
+      "source_file_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_clips_v01/P5_02a_omni12_5s_omni_t01_silent.mp4",
+      "source_filename": "P5_02a_omni12_5s_omni_t01_silent.mp4",
+      "source_sha256": "643af5610c572d87eb3294e5fd5872294bd205526a322453ab4a123a7ce2949a",
+      "still_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J6855_start_stills_v01/P5_02a_start_t2.png",
+      "still_sha256": "a123d7ffa261e35b16ab88d65359b216b2e3fe0148ba5825b4c4f41b0659fa89",
+      "still_source": "J6907 kept still",
+      "technical": {
+        "audio_streams": 0,
+        "codec": "h264",
+        "decode_ok": true,
+        "duration_s": 5.0,
+        "height": 720,
+        "nb_frames_counted": 120,
+        "pix_fmt": "yuv420p",
+        "r_frame_rate": "24/1",
+        "width": 1280
+      },
+      "used_window_s": [
+        0.0,
+        3.77
+      ]
+    },
+    "P5:02b": {
+      "built_by": "gemini",
+      "built_in_job": "J7008",
+      "cash_gbp": 0,
+      "credits_debited": 0,
+      "cut_1": {
+        "center": [
+          0.5,
+          0.5
+        ],
+        "duration_s": 2.5333,
+        "end_s": 2.5333,
+        "frames": 76,
+        "start_s": 0.0,
+        "zoom_end": 1.035,
+        "zoom_start": 1.0
+      },
+      "cut_2": {
+        "center": [
+          0.47,
+          0.45
+        ],
+        "duration_s": 2.5333,
+        "end_s": 5.0667,
+        "frames": 76,
+        "start_s": 2.5333,
+        "zoom_end": 1.185,
+        "zoom_start": 1.14
+      },
+      "framing_sheet": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_step3_still_pushes_v01/framing_checks/P5_02b_stillpush_framing.jpg",
+      "framing_sheet_sha256": "a38e375e9a56c7c1994d1a293acd6b5ce9bd1ca843ce848eb110e192c4913bb0",
+      "max_upscale_factor": 1.666,
+      "part": "05",
+      "route": "kept_still_2cut_slow_push",
+      "row_id": "P5:02b",
+      "ruling_basis": "J7009 Chief ruling (commit 52f91f912a): 9 Step-3 kept-still slow pushes accepted on receipts and framing",
+      "ruling_status": "CHIEF_ACCEPTED_J7009",
+      "source_bytes": 1868437,
+      "source_file_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_step3_still_pushes_v01/P5_02b_stillpush_2cut_v01_silent.mp4",
+      "source_filename": "P5_02b_stillpush_2cut_v01_silent.mp4",
+      "source_sha256": "d4650b388cf77e8129472da82813dbf70c5c7c178feb7ad6620ea971e6b1ee3d",
+      "still_rel": "04_Generated-Clips/J6855_start_stills_v01/P5_02b_start_t3.png",
+      "still_sha256": "d2ebcf13f634972ef3c9f102df5a1100a659bd0b156e356baf8ac4d3408566ab",
+      "still_source": "J6946 kept take-3 still (HOS PR #1302)",
+      "technical": {
+        "audio_streams": 0,
+        "codec": "h264",
+        "decode_ok": true,
+        "duration_s": 5.0667,
+        "height": 1080,
+        "nb_frames_counted": 152,
+        "pix_fmt": "yuv420p",
+        "r_frame_rate": "30/1",
+        "width": 1920
+      },
+      "used_window_s": [
+        0.0,
+        5.04
+      ]
+    },
+    "P5:03b": {
+      "built_by": "gemini",
+      "built_in_job": "J7008",
+      "cash_gbp": 0,
+      "credits_debited": 0,
+      "cut_1": {
+        "center": [
+          0.5,
+          0.5
+        ],
+        "duration_s": 3.7333,
+        "end_s": 3.7333,
+        "frames": 112,
+        "start_s": 0.0,
+        "zoom_end": 1.045,
+        "zoom_start": 1.0
+      },
+      "cut_2": {
+        "center": [
+          0.55,
+          0.4
+        ],
+        "duration_s": 3.7333,
+        "end_s": 7.4667,
+        "frames": 112,
+        "start_s": 3.7333,
+        "zoom_end": 1.2,
+        "zoom_start": 1.15
+      },
+      "framing_sheet": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_step3_still_pushes_v01/framing_checks/P5_03b_stillpush_framing.jpg",
+      "framing_sheet_sha256": "4619d11665957eb476eb2dc02f7cdf3dfce13895a5b38b2d8b75adad9c7d347f",
+      "max_upscale_factor": 1.688,
+      "part": "05",
+      "route": "kept_still_2cut_slow_push",
+      "row_id": "P5:03b",
+      "ruling_basis": "J7009 Chief ruling (commit 52f91f912a): 9 Step-3 kept-still slow pushes accepted on receipts and framing",
+      "ruling_status": "CHIEF_ACCEPTED_J7009",
+      "source_bytes": 2661975,
+      "source_file_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_step3_still_pushes_v01/P5_03b_stillpush_2cut_v01_silent.mp4",
+      "source_filename": "P5_03b_stillpush_2cut_v01_silent.mp4",
+      "source_sha256": "27293c402f046708fdab352956acc9c02f35069a15c2400910ce6553d5e7f9ba",
+      "still_rel": "04_Generated-Clips/J6855_start_stills_v01/P5_03b_start_t1.png",
+      "still_sha256": "aba1d53157cc362a9b7b5a2c1dfb93b3718695ad37313dc358d5ee6e527bbf2e",
+      "still_source": "J6907 kept still",
+      "technical": {
+        "audio_streams": 0,
+        "codec": "h264",
+        "decode_ok": true,
+        "duration_s": 7.4667,
+        "height": 1080,
+        "nb_frames_counted": 224,
+        "pix_fmt": "yuv420p",
+        "r_frame_rate": "30/1",
+        "width": 1920
+      },
+      "used_window_s": [
+        0.0,
+        7.4
+      ]
+    },
+    "P5:04b": {
+      "built_by": "gemini",
+      "built_in_job": "J7008",
+      "cash_gbp": 0,
+      "credits_debited": 0,
+      "cut_1": {
+        "center": [
+          0.5,
+          0.5
+        ],
+        "duration_s": 3.8,
+        "end_s": 3.8,
+        "frames": 114,
+        "start_s": 0.0,
+        "zoom_end": 1.045,
+        "zoom_start": 1.0
+      },
+      "cut_2": {
+        "center": [
+          0.56,
+          0.44
+        ],
+        "duration_s": 3.8,
+        "end_s": 7.6,
+        "frames": 114,
+        "start_s": 3.8,
+        "zoom_end": 1.195,
+        "zoom_start": 1.15
+      },
+      "framing_sheet": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_step3_still_pushes_v01/framing_checks/P5_04b_stillpush_framing.jpg",
+      "framing_sheet_sha256": "04ecb2e25355ae63c88375a8abf89d68e78862a416ff3a4b8c334386ca51affe",
+      "max_upscale_factor": 1.68,
+      "part": "05",
+      "route": "kept_still_2cut_slow_push",
+      "row_id": "P5:04b",
+      "ruling_basis": "J7009 Chief ruling (commit 52f91f912a): 9 Step-3 kept-still slow pushes accepted on receipts and framing",
+      "ruling_status": "CHIEF_ACCEPTED_J7009",
+      "source_bytes": 2632498,
+      "source_file_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_step3_still_pushes_v01/P5_04b_stillpush_2cut_v01_silent.mp4",
+      "source_filename": "P5_04b_stillpush_2cut_v01_silent.mp4",
+      "source_sha256": "74ac61706df0133ccd5f3290797db70b529618708e6f58de39047a725024d142",
+      "still_rel": "04_Generated-Clips/J5668_recovery_step1_stills_v01/P5_04b_start_rec_t1.png",
+      "still_sha256": "350389b341d3b7d99ffaa32f6eb96590ee67f9ceede8a15587438c68b9b0651e",
+      "still_source": "J6997 kept Step-1 recovery still (table cleared)",
+      "technical": {
+        "audio_streams": 0,
+        "codec": "h264",
+        "decode_ok": true,
+        "duration_s": 7.6,
+        "height": 1080,
+        "nb_frames_counted": 228,
+        "pix_fmt": "yuv420p",
+        "r_frame_rate": "30/1",
+        "width": 1920
+      },
+      "used_window_s": [
+        0.0,
+        7.54
+      ]
+    },
+    "P5:07b": {
+      "built_by": "gemini",
+      "built_in_job": "J7008",
+      "cash_gbp": 0,
+      "credits_debited": 0,
+      "cut_1": {
+        "center": [
+          0.5,
+          0.5
+        ],
+        "duration_s": 3.3,
+        "end_s": 3.3,
+        "frames": 99,
+        "start_s": 0.0,
+        "zoom_end": 1.035,
+        "zoom_start": 1.0
+      },
+      "cut_2": {
+        "center": [
+          0.5,
+          0.62
+        ],
+        "duration_s": 3.3,
+        "end_s": 6.6,
+        "frames": 99,
+        "start_s": 3.3,
+        "zoom_end": 1.165,
+        "zoom_start": 1.12
+      },
+      "framing_sheet": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_step3_still_pushes_v01/framing_checks/P5_07b_stillpush_framing.jpg",
+      "framing_sheet_sha256": "3fa0430a129db5ca0f98346c2aa5875265b9e2949779ec92f17db67fb88b74e0",
+      "max_upscale_factor": 1.638,
+      "part": "05",
+      "route": "kept_still_2cut_slow_push",
+      "row_id": "P5:07b",
+      "ruling_basis": "J7009 Chief ruling (commit 52f91f912a): 9 Step-3 kept-still slow pushes accepted on receipts and framing",
+      "ruling_status": "CHIEF_ACCEPTED_J7009",
+      "source_bytes": 2195630,
+      "source_file_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_step3_still_pushes_v01/P5_07b_stillpush_2cut_v01_silent.mp4",
+      "source_filename": "P5_07b_stillpush_2cut_v01_silent.mp4",
+      "source_sha256": "4101e67b4c61cb2dfb356e0aab0af7eab51d9a2f9127e43039063f17d109f944",
+      "still_rel": "04_Generated-Clips/J5895_guided_stills_v04/P5_07b_still_v04.png",
+      "still_sha256": "5f9d1ba7ad0c799dfe7765aaa58d64d0a938cd1e782b754e737b9891ab270446",
+      "still_source": "J5895 kept still (3 inhalers, 3 lids, 3 cords)",
+      "technical": {
+        "audio_streams": 0,
+        "codec": "h264",
+        "decode_ok": true,
+        "duration_s": 6.6,
+        "height": 1080,
+        "nb_frames_counted": 198,
+        "pix_fmt": "yuv420p",
+        "r_frame_rate": "30/1",
+        "width": 1920
+      },
+      "used_window_s": [
+        0.0,
+        6.54
+      ]
+    },
+    "P5:09a": {
+      "built_by": "gemini",
+      "built_in_job": "J7008",
+      "camera": "very slow push in",
+      "cash_gbp": 0,
+      "credits_debited": 24,
+      "part": "05",
+      "raw_file_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_clips_v01/P5_09a_omni12_8s_omni_t01_raw.mp4",
+      "raw_sha256": "c7277a6311ca368dc29c2b62a67b5609bd70a39ec99464ec753fd4107275622f",
+      "route": "flow_omni_1_2_flash_720p_silent",
+      "row_id": "P5:09a",
+      "ruling_basis": "J7009 Chief ruling (commit 52f91f912a): KEEP (sparse faint motes in window light do not count as indoor specks)",
+      "ruling_status": "CHIEF_RULED_KEEP_J7009",
+      "source_bytes": 1538537,
+      "source_file_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_clips_v01/P5_09a_omni12_8s_omni_t01_silent.mp4",
+      "source_filename": "P5_09a_omni12_8s_omni_t01_silent.mp4",
+      "source_sha256": "0b1f390ca6f5665b2d2fbfd0621f7ebf30c56bac4c6fb73c67ffd84ffbb83a3b",
+      "still_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5718_corrected_starts_v02/P5_09a_start_v02.png",
+      "still_sha256": "1291d63baf9ba670c6b890e649b3a4dbe321343b8f1d9fb43476fbe192cdd8ce",
+      "still_source": "J5718 kept still",
+      "technical": {
+        "audio_streams": 0,
+        "codec": "h264",
+        "decode_ok": true,
+        "duration_s": 8.0,
+        "height": 720,
+        "nb_frames_counted": 192,
+        "pix_fmt": "yuv420p",
+        "r_frame_rate": "24/1",
+        "width": 1280
+      },
+      "used_window_s": [
+        0.0,
+        6.7
+      ]
+    },
+    "P5:15a": {
+      "built_by": "gemini",
+      "built_in_job": "J7008",
+      "cash_gbp": 0,
+      "credits_debited": 0,
+      "cut_1": {
+        "center": [
+          0.5,
+          0.5
+        ],
+        "duration_s": 3.8667,
+        "end_s": 3.8667,
+        "frames": 116,
+        "start_s": 0.0,
+        "zoom_end": 1.04,
+        "zoom_start": 1.0
+      },
+      "cut_2": {
+        "center": [
+          0.55,
+          0.44
+        ],
+        "duration_s": 3.8667,
+        "end_s": 7.7333,
+        "frames": 116,
+        "start_s": 3.8667,
+        "zoom_end": 1.185,
+        "zoom_start": 1.14
+      },
+      "framing_sheet": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_step3_still_pushes_v01/framing_checks/P5_15a_stillpush_framing.jpg",
+      "framing_sheet_sha256": "55e157bea6a16fc41eb9f4d6597c486ed08e941b5070ca216524df99c7920b09",
+      "max_upscale_factor": 1.666,
+      "part": "05",
+      "route": "kept_still_2cut_slow_push",
+      "row_id": "P5:15a",
+      "ruling_basis": "J7009 Chief ruling (commit 52f91f912a): 9 Step-3 kept-still slow pushes accepted on receipts and framing",
+      "ruling_status": "CHIEF_ACCEPTED_J7009",
+      "source_bytes": 2398628,
+      "source_file_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_step3_still_pushes_v01/P5_15a_stillpush_2cut_v01_silent.mp4",
+      "source_filename": "P5_15a_stillpush_2cut_v01_silent.mp4",
+      "source_sha256": "1414b46bbedebd64dc3dfa2dda3bd1e22d7adeaa743378d9b5bfeee9da5d338b",
+      "still_rel": "04_Generated-Clips/J5668_recovery_step1_stills_v01/P5_15a_start_rec_t1.png",
+      "still_sha256": "a71a5f5ee127759ee24f42d31437fbb2b5b040f6855d5b4ecf42732b572a904d",
+      "still_source": "J6997 kept Step-1 recovery still (idle apparatus, no spray)",
+      "technical": {
+        "audio_streams": 0,
+        "codec": "h264",
+        "decode_ok": true,
+        "duration_s": 7.7333,
+        "height": 1080,
+        "nb_frames_counted": 232,
+        "pix_fmt": "yuv420p",
+        "r_frame_rate": "30/1",
+        "width": 1920
+      },
+      "used_window_s": [
+        0.0,
+        7.7
+      ]
+    }
+  },
+  "ruling": {
+    "commit": "52f91f912a",
+    "date": "2026-12-24",
+    "file": "orbit-with-ben:jobs/reviews/J7009/CHIEF_RULING.md",
+    "summary": "P3:06b FIX (vapour from ~3.0 s) -> kept-still 2-cut slow push; P5:02a KEEP; P5:09a KEEP; 9 kept-still slow pushes accepted; no further takes."
+  },
+  "spend_j7011": {
+    "cash_gbp": 0,
+    "flow_credits": 0,
+    "generation_performed": false,
+    "originals_preserved": true,
+    "upload_or_schedule_change": false
+  },
+  "step": "recovery_step3_final_v01",
+  "step3_cumulative_spend": {
+    "cash_gbp": 0,
+    "j5668_cumulative_credits": 278,
+    "j5668_overall_cap": 450,
+    "j5668_recovery_cap": 400,
+    "step3_omni_credits": 63,
+    "step3_still_push_credits": 0
+  }
+}
