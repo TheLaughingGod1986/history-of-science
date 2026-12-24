@@ -400,3 +400,13 @@ Recorded and spliced 23 December 2026 under Chief's 23 Dec 01:00Z ruling (`01_Sc
   - **Part 4 at `1:44.28` (`shockwave` untouched) & Joins 1 & 4:** CLEAN (Whisper chunk-shift deletion flag is false positive).
 - **Hashes:** All listened NAS MP3s verified 100% SHA-256 exact match against `HASHES_v02.json` and `HASHES_v03.json` (`hos136_long_natural_v03.mp3` = `1ab287ebf82522ac8a7722da083cae464626b4d8e94ed7f935c5a22863bbead7`).
 - **Verdict (per Chief's 23 Dec 01:00Z standing ruling in `CHIEF_RULING_v03_LINE.md`):** **ALL CLEAN — HOS 136 long narration (`hos136_long_natural_v03`) is PASSED for picture work with no further ruling.** Full report: `jobs/reviews/J6766/REVIEW.md` and `jobs/reviews/J6766/EVIDENCE.json`. £0 spend.
+
+---
+
+# J6881 Moving Clips (`Veo 3.1 - Lite` 8 s, `gemini`, 23–24 December 2026)
+
+- **Harvested:** **95 / 96** silent `1280x720` `8.0 s` Veo 3.1 - Lite clips on NAS (`04_Generated-Clips/clips_v01/CLIPS_MANIFEST_v01.json`, SHA-256 `3e3fab8b0dfdf245...`; `0` hash/spec/start-still mismatches, `audio=0`, `decode_ok=True`).
+- **4/4 test clips PASS (`P1:01a`, `P1:07a` t02, `P2:28b2` t02, `P1:08a`)** before Parts 01–05; critical `P5:67b2` (`>=6.42 s`), Explorer Beat 2 `P4:66a`, and all 4 merged clips (`P3:42a`, `P4:57b2`, `P4:61b` t02 dust-free retry, `P5:70c`) inspected via `read_file` VideoOptions (`0–8 s`).
+- **Single policy-blocked row (`P4:53b`):** `t01` and `t02` both hit 0-cr `FAILED_POLICY` (prominent-person classifier triggered by actor-likeness in `P4_53b_t1.png`). Routed by Acting Chief (`gemini`) to a 0-cr still remint (`P4_53b_t2.png`) -> non-maker check -> 5-cr clip chain (with `P4:53b2` `6.51 s` as 0-cr fallback).
+- **Spend:** **480 / 600 Flow credits** (`120 cr` headroom; live balance `9,460 -> 8,965`, including `-15 cr` inter-job delta from HOS 128 `J6924`; `GBP 0` cash, no Omni, all 9 reservations released).
+- **Next:** Non-maker QA `J6882` (must not be `gemini`) on the 95 harvested clips + parallel `P4:53b` remint/check/clip chain. **No clip KEEP or picture PASS claimed.**

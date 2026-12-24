@@ -3,7 +3,7 @@
   "title": "Trinity Test Explained: Could It Ignite the Sky?",
   "air": "2027-01-14",
   "ready_by": "2026-12-14",
-  "summary": "Search-led Film 2 (Cluster 2, hos-search-2027-01) slotted Thu 14 Jan 2027 18:00 London (Ben watch Mon 11 Jan; unified J3734 line-up, 25 Nov). Script v02, facts, and Shorts scripts v02 LOCKED (J3677, PR #767). \u00a30 pre-build complete (J3734): PICTURE_PLAN_v01.json + parts 01-05 Flow prompt boards (post-5-Dec Veo 3.1 - Lite / Omni 1.2 Flash, generation_authorized: false), lint-passing PACKAGE_MANIFEST.json + Descriptions + Tags, and 08_Thumbnail/THUMBNAIL_BRIEF_v01.md. Second HOS film in voice order after Mon 30 Nov 10:50Z reset (J3678 long VO, J3679 Shorts VO, behind HOS:128).",
+  "summary": "95/96 Veo 3.1 Lite clips harvested & SHA-256 verified on NAS (24 Dec 00:03Z, 480/600 Flow cr, GBP 0); 1 row (P4:53b) in 0-cr still-remint -> check -> 5-cr clip chain after 0-cr likeness refusal. Next: non-maker clip QA (J6882). Airs Thu 14 Jan 2027 18:00 London; Ben watches by Mon 11 Jan.",
   "stages": {
     "topic": {
       "state": "done",
@@ -64,11 +64,18 @@
     "picture": {
       "state": "doing",
       "due": "2027-01-05",
-      "owner": "codex",
-      "since": "2026-12-23",
+      "owner": "claudecode",
+      "since": "2026-12-24T00:05",
       "underway": false,
-      "waiting": "J6881: 96 Veo 3.1 Lite clips (4 test clips P1:01a, P1:07a, P2:28b2, P1:08a first, then Parts 01-05; 600 cr cap)",
-      "note": "J6880 (23 Dec 2026, gemini non-maker check): 97/97 stills KEEP in 07_Edit-Project/STILL_DECISIONS_v02.json (92 from v01 + 5/5 J6877 take-2 stills KEEP: P1:02a, P1:06b2, P2:26a2, P2:28b2, P5:70c). All 4 test-clip rows and Parts 01-05 kept; J6881 clips ready (600 cr cap, GBP 0, no Omni)."
+      "waiting": "non-maker check of 95 harvested clips (J6882) + P4:53b 0-cr still remint -> check -> 5-cr clip",
+      "steps": [
+        3,
+        4
+      ],
+      "steps_unit": "stages",
+      "left": "non-maker clip QA, P4:53b remint/clip, and any retries",
+      "eta": "2027-01-04",
+      "note": "J6881 (gemini, 24 Dec 00:03Z): 95/96 silent 1280x720 8s Veo 3.1 Lite clips harvested & SHA-256 verified on NAS (clips_v01/CLIPS_MANIFEST_v01.json), 4/4 test clips PASS, P4:61b t02 dust-free retry OK, 480/600 Flow cr (9460->8965 incl. 15 cr J6924; 120 cr headroom, GBP 0, no Omni). P4:53b hit 0-cr likeness refusal x2 on P4_53b_t1.png -> queued 0-cr still remint -> non-maker check -> 5-cr clip. Handed to non-maker QA J6882; no clip KEEP claimed."
     },
     "edit": {
       "state": "todo",
@@ -98,5 +105,5 @@
     }
   },
   "claims": [],
-  "next": "97/97 stills KEEP (STILL_DECISIONS_v02.json). Start J6881: 4 test clips (P1:01a, P1:07a, P2:28b2, P1:08a) then remaining 92 Veo 3.1 Lite clips (600 cr cap)."
+  "next": "Non-maker check of 95 harvested clips (J6882) in parallel with P4:53b 0-cr still remint -> check -> 5-cr clip, then any retries and first cut (J6884)."
 }
