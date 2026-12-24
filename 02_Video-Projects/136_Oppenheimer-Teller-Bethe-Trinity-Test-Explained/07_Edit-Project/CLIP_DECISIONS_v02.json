@@ -1,0 +1,1641 @@
+{
+ "film": "136",
+ "job": "J6948",
+ "reviewer": "claudecode (non-maker: the 7 t02 clips were minted by gemini under J6947; P4:53b t03 by gemini under J6940, checked by claudecode in J6944)",
+ "at": "2026-12-24",
+ "method": "Same as J6882 for the 7 t02 retries: 4 fps sheets over the full 8 s (spoken window marked), full-res start-still vs frames at 0, 1/3, 2/3 and end of the used window, full-res zoom crops where a fault showed, plus 24 fps frame-difference and luma metrics. Still frames and numbers only: no moving-video playback was perceived.",
+ "source_manifest": "CLIPS_MANIFEST_v01.json (HOS PR #1289, 41fa1f85)",
+ "metrics": {
+  "frozen_runs_over_0_5s": 0,
+  "luma_flicker_spikes": 0,
+  "note": "P4:53a luma step 2.03 = scripted lightning, not flicker"
+ },
+ "required_checks": {
+  "P5:67b2": "KEEP: clean push-in 0-6.5 s >= 6.42 s; backs P5:67b",
+  "P3:42a": "KEEP: clean full 4.33 s",
+  "P4:57b2": "KEEP: clean full 5.96 s",
+  "P4:61b": "KEEP: t02 clean full 7.13 s, no dust swarm",
+  "P5:70c": "KEEP: clean full 7.07 s",
+  "P2:28b2": "KEEP: no Explorer drift",
+  "P4:66a": "KEEP: no Explorer drift"
+ },
+ "counts": {
+  "rows": 96,
+  "keep": 94,
+  "fix": 2,
+  "pending": 0,
+  "keep_from_J6882": 88,
+  "keep_from_J6948": 5,
+  "keep_from_J6944": 1,
+  "fix_with_clean_piece": [
+   "P2:25b",
+   "P3:48a"
+  ],
+  "credits_after_retries": 520,
+  "cap": 600,
+  "new_credits_J6948": 0
+ },
+ "row_count_vs_air_date": "Clip-backed rows kept: 94 of 96 clips, plus the 4 covered rows. The 2 FIX rows are not blockers: each has a clean piece (P2:25b t02 0-1.6 s, P3:48a t01 0-2.25 s) to cut short or hold. No air-date alert.",
+ "edit_notes": [
+  "P4:55b: a blurred foreground bush half-hides the guards from ~3.0 s; KEEP, but 0-3.0 s is cleanest if the edit wants the guards unobstructed.",
+  "P4:62a vs P4:61a: same man, but the jacket shade and face differ slightly between the approved stills; neither clip drifts within itself, and P4:61b sits between them. KEEP.",
+  "Backdrop rows (e.g. P1:10a, P1:11b2, P2:20b2, P2:22b, P2:24a2, P5:70b, P5:71d2) are Chief replacement backdrops; the planned diagram must be laid over them in the edit.",
+  "P4:63b2 t02: stop at 2.65 s (glitch blob from 2.667 s).",
+  "P4:64a t02: no further than ~3.0 s.",
+  "P2:19a t02: motes thicken gently; 0-3.5 s is sparsest."
+ ],
+ "rows": {
+  "P1:01a": {
+   "verdict": "KEEP",
+   "take": "t01",
+   "silent_sha256": "49fe66548f662aab1268f168325d918e8bb38734c21b0bd864a270bd20c9c529",
+   "use_s": 5.29,
+   "use_seconds": [
+    0.0,
+    5.29
+   ],
+   "clean_s": [
+    0,
+    5.29
+   ],
+   "notes": "Lattice tower with cab on flat scrub under pre-dawn blue/amber sky, mountains behind; smooth push-in. Small tower lights, sheds and trucks hold steady across frames with no popping."
+  },
+  "P1:02a": {
+   "verdict": "KEEP",
+   "take": "t01",
+   "silent_sha256": "7aa6479a2cf31e1896cad5eb2b0072d09197b92b7884ae434436ef738698c879",
+   "use_s": 2.75,
+   "use_seconds": [
+    0.0,
+    2.75
+   ],
+   "clean_s": [
+    0,
+    2.75
+   ],
+   "notes": "Warm seminar room, green board with abstract chalk swirls (no readable text), lamp and desks stable, dust motes drift; slow push-in."
+  },
+  "P1:04a": {
+   "verdict": "KEEP",
+   "take": "t01",
+   "silent_sha256": "0b9cb1904e52f6c7130cff2fce2f0c335af5e691e8376b4f5e0ce7ab4b281728",
+   "use_s": 5.26,
+   "use_seconds": [
+    0.0,
+    5.26
+   ],
+   "clean_s": [
+    0,
+    5.26
+   ],
+   "notes": "Night timber lab: small grey sample on a dish under a glass bell, brass dial meter and lamp all stable; slow push-in with no morphing. Needle motion is minimal but nothing pops."
+  },
+  "P1:04b": {
+   "verdict": "KEEP",
+   "take": "t01",
+   "silent_sha256": "b26f96e755a8e4a63260d9fb21c865e34fd732e1681342c51804b790404d745a",
+   "use_s": 4.42,
+   "use_seconds": [
+    0.0,
+    4.42
+   ],
+   "clean_s": [
+    0,
+    4.42
+   ],
+   "notes": "Golden-hour desert base camp with tents, poles and a wooden bench; the paper scraps lie still on the sand rather than hanging in the air, but they stay constant frame to frame. Minor prompt miss only."
+  },
+  "P1:05a": {
+   "verdict": "KEEP",
+   "take": "t01",
+   "silent_sha256": "a2c2d528bc427d731999af0b94bafc13005fa7370f716353c0752eb46bddf0ee",
+   "use_s": 5.05,
+   "use_seconds": [
+    0.0,
+    5.05
+   ],
+   "clean_s": [
+    0,
+    5.05
+   ],
+   "notes": "Modern person in a light jacket in a sunny New Mexico park, adobe walls and mesas behind; looks up, hands go into pockets, face stays consistent as camera pushes in. No visible air swirl (minor miss)."
+  },
+  "P1:06a": {
+   "verdict": "KEEP",
+   "take": "t01",
+   "silent_sha256": "c1a5cea658fde8d70d38256564b1a297813e59a0f69d81d73afd6df8a3d7911e",
+   "use_s": 4.34,
+   "use_seconds": [
+    0.0,
+    4.34
+   ],
+   "clean_s": [
+    0,
+    4.34
+   ],
+   "notes": "Sunlit ivy-covered stone university building with eucalyptus and small period pedestrians; steady drift toward the open upstairs window. Architecture holds, no flicker."
+  },
+  "P1:06b": {
+   "verdict": "KEEP",
+   "take": "t01",
+   "silent_sha256": "b31971ce39f886fb2c04219d48d7af8b90082624459820d0c74746aa5e7155d2",
+   "use_s": 3.76,
+   "use_seconds": [
+    0.0,
+    3.76
+   ],
+   "clean_s": [
+    0,
+    3.76
+   ],
+   "notes": "Long oak table seminar with thin grey-suited man at the head and colleagues either side; push-in crops the side figures out naturally, faces and identities stay consistent. Board scribbles unreadable."
+  },
+  "P1:06b2": {
+   "verdict": "KEEP",
+   "take": "t01",
+   "silent_sha256": "08b4aa73895580f2b3b2363f759ac6aba03b408484ca9b6bc897b233df75914c",
+   "use_s": 3.23,
+   "use_seconds": [
+    0.0,
+    3.23
+   ],
+   "clean_s": [
+    0,
+    3.23
+   ],
+   "notes": "Close angle on green slate with chalk arcs/axes diagrams beside an open window in summer light; stable, no readable text, slow push-in."
+  },
+  "P1:07a": {
+   "verdict": "KEEP",
+   "take": "t02",
+   "silent_sha256": "f55049773611647fbbaf8daf54856024b1163633a985609036cc9d0e9597359c",
+   "use_s": 4.39,
+   "use_seconds": [
+    0.0,
+    4.39
+   ],
+   "clean_s": [
+    0,
+    4.39
+   ],
+   "notes": "Heavy-browed dark-haired man in dark jacket stands by a board with two chalk circles, seated colleagues foreground; face holds identity throughout. Hands hang at his sides rather than resting chalk on the slate (minor miss)."
+  },
+  "P1:08a": {
+   "verdict": "KEEP",
+   "take": "t01",
+   "silent_sha256": "042f32755236c4b584274338f6ea4db7781e0c8488bf6db7b2b66ccdf0f9c882",
+   "use_s": 5.5,
+   "use_seconds": [
+    0.0,
+    5.5
+   ],
+   "clean_s": [
+    0,
+    5.5
+   ],
+   "notes": "Match burning on a dish beside a matchbox on a dark desk; flame grows gradually taller with a smoke wisp as the camera eases in, no popping or morphing. Less 'small steady' than asked but plausible."
+  },
+  "P1:10a": {
+   "verdict": "KEEP",
+   "take": "t01",
+   "silent_sha256": "c6ba346f368f65d548d169f4ac1dedb9ea49244a6a260d0ebf899d3fcc21e49d",
+   "use_s": 5.69,
+   "use_seconds": [
+    0.0,
+    5.69
+   ],
+   "clean_s": [
+    0,
+    5.69
+   ],
+   "notes": "Shot text describes a house diagram but the take is the substitute b-roll prompt: dusk seminar room, green banker's lamp, board of faint arcs and pseudo-formulas (not legible), chalk-dust haze swirling by the lamp. Stable and clean; confirm the edit intends this plate in place of the diagram."
+  },
+  "P1:11b2": {
+   "verdict": "KEEP",
+   "take": "t01",
+   "silent_sha256": "a5dc7f9b00d187ba90757662cd8010f89b4d2560350add177f4306739a27e609",
+   "use_s": 3.21,
+   "use_seconds": [
+    0.0,
+    3.21
+   ],
+   "clean_s": [
+    0,
+    3.21
+   ],
+   "notes": "Shot text describes the globe diagram but the take is the substitute dusk-hills prompt: wooden porch with lantern and brass telescope over twilight hills and town lights; slow move, all objects stable. Confirm the edit intends this plate in place of the diagram."
+  },
+  "P1:12a": {
+   "verdict": "KEEP",
+   "take": "t01",
+   "silent_sha256": "096b46b08a1e8c15cc8d1ef1891d44083571f67e054680adb9fd0e8b4e047ff8",
+   "use_s": 3.12,
+   "use_seconds": [
+    0.0,
+    3.12
+   ],
+   "clean_s": [
+    0,
+    3.12
+   ],
+   "notes": "Eye-level slide along a green board of chalk circles, arrows and wave sketches in a warm light beam, desk with lamp and microscope; chalk marks stay put as the camera moves, no legible words."
+  },
+  "P1:12b": {
+   "verdict": "KEEP",
+   "take": "t01",
+   "silent_sha256": "ac0c603cbf6c7f31a90090234082137dda371a42d90e375e27911aebb4706a1e",
+   "use_s": 4.67,
+   "use_seconds": [
+    0.0,
+    4.67
+   ],
+   "clean_s": [
+    0,
+    4.67
+   ],
+   "notes": "Quiet 1940s town with lit windows and period cars under dark hills; smooth tilt up into a dense still star field. No flicker."
+  },
+  "P1:13a": {
+   "verdict": "KEEP",
+   "take": "t01",
+   "silent_sha256": "aadcb8059eaf3307208d59f584b2d20991a7ad55c61773a21be076e893f57f9f",
+   "use_s": 4.22,
+   "use_seconds": [
+    0.0,
+    4.22
+   ],
+   "clean_s": [
+    0,
+    4.22
+   ],
+   "notes": "Grey-moustached man in dark three-piece suit at a desk with green lamp, rotary phone and papers; face and props consistent, natural blinks. He looks up and smiles rather than reading the page (minor miss)."
+  },
+  "P1:13b": {
+   "verdict": "KEEP",
+   "take": "t01",
+   "silent_sha256": "b42c5a5d42119f966da9d656b1eac401c62b2fe7f16896c6b9428e916dd8d556",
+   "use_s": 3.56,
+   "use_seconds": [
+    0.0,
+    3.56
+   ],
+   "clean_s": [
+    0,
+    3.56
+   ],
+   "notes": "Typed memo (unreadable lines) on a desk with two pencils and a slide rule under a green lamp; slow push-in, all objects stable."
+  },
+  "P1:14a": {
+   "verdict": "KEEP",
+   "take": "t01",
+   "silent_sha256": "b01ada46e83647e10bf3d2ab7d3781b57cbe54fd7e4d9e74322818a78f1a59a5",
+   "use_s": 3.78,
+   "use_seconds": [
+    0.0,
+    3.78
+   ],
+   "clean_s": [
+    0,
+    3.78
+   ],
+   "notes": "Seen from inside a study window: dark California coast with a thin dawn band at the horizon, desk with lamp, telescope and radio; slow lateral move, stable. Interior framing is a minor miss against 'sky' wording."
+  },
+  "P2:15a": {
+   "verdict": "KEEP",
+   "take": "t01",
+   "silent_sha256": "7aa514bbad4d65f2524315ac89b47a13d47615b16b6317a92bcb3924a73c5259",
+   "use_s": 5.07,
+   "use_seconds": [
+    0.0,
+    5.07
+   ],
+   "clean_s": [
+    0,
+    5.07
+   ],
+   "notes": "Both physicists stay stable in face, hair and clothes across all frames; calculator, slate and room hold steady. The cardigan man stands with hands clasped and never writes, but nothing looks wrong."
+  },
+  "P2:17a": {
+   "verdict": "KEEP",
+   "take": "t01",
+   "silent_sha256": "b667292d91fa6f68ee54d8c666621ba2b753f1c68e2f9a24d99dd666afa509d6",
+   "use_s": 3.29,
+   "use_seconds": [
+    0.0,
+    3.29
+   ],
+   "clean_s": [
+    0,
+    3.29
+   ],
+   "notes": "The bespectacled theorist stays consistent and the desk, lamp, slide rule and pads are stable. He looks out instead of reading a table, which is a small prompt miss only."
+  },
+  "P2:19a": {
+   "verdict": "KEEP",
+   "take": "t02",
+   "silent_sha256": "bb50034105f112461778d28afe404d7c124cb494e4a076f6a78331dde90bdb0d",
+   "use_s": 5.74,
+   "t01": {
+    "verdict": "FIX",
+    "silent_sha256": "d7fd4b94ac426ef5ec271a48f72709191836b2bdcb869512e07a47c6880538e0",
+    "clean_s": [
+     0.0,
+     0.5
+    ],
+    "fault": "appearing object: smoke grows from the paper stack from ~0.5 s and reads as a desk fire"
+   },
+   "metrics": {
+    "n": 192,
+    "med_diff": 1.094,
+    "max_diff": 1.356,
+    "frozen_frames": 0,
+    "longest_frozen_run": 0,
+    "spikes_s": [],
+    "max_luma_step": 0.5,
+    "luma_range": [
+     68.5,
+     83.9
+    ]
+   },
+   "use_seconds": [
+    0,
+    5.74
+   ],
+   "notes": "t02: no smoke, the papers stay untouched, slate and slide rule match the still. Fine dust motes thicken gently from ~2 s (the still already shows motes; no swarm, no haze build). Named t01 fault gone. 0-3.5 s is the sparsest if the edit wants fewer motes."
+  },
+  "P2:20b2": {
+   "verdict": "KEEP",
+   "take": "t01",
+   "silent_sha256": "6850d0e136f10e54341a03787ff3e1a059606ad423932dfaf220605bdda6b9eb",
+   "use_s": 3.75,
+   "use_seconds": [
+    0.0,
+    3.75
+   ],
+   "clean_s": [
+    0.0,
+    3.75
+   ],
+   "notes": "Lead override: clean and matches the Chief replacement backdrop prompt (diagram is a code-graphic overlay, not a clip fault). Reviewer note: The picture is clean (an empty sunlit classroom with sunbeams) but has no plasma and no X-ray or light arrows, so it doesn't show the line it plays under."
+  },
+  "P2:22b": {
+   "verdict": "KEEP",
+   "take": "t01",
+   "silent_sha256": "117f625e74c0d7e481f174595a985ae8d3e269fba208a5f752fda8487af0e15a",
+   "use_s": 5.13,
+   "use_seconds": [
+    0.0,
+    5.13
+   ],
+   "clean_s": [
+    0.0,
+    5.13
+   ],
+   "notes": "Lead override: clean and matches the Chief replacement backdrop prompt (diagram is a code-graphic overlay, not a clip fault). Reviewer note: A clean night desert landscape with stars and a lit cabin, but there is no glowing ball, no heat arrows and no dimming."
+  },
+  "P2:23a": {
+   "verdict": "KEEP",
+   "take": "t01",
+   "silent_sha256": "eb32a982402af747672acdb327c4ec5baf2def8fd5d4b0f54c828504ef28c7a3",
+   "use_s": 3.09,
+   "use_seconds": [
+    0.0,
+    3.09
+   ],
+   "clean_s": [
+    0,
+    3.09
+   ],
+   "notes": "Steady night study: slate of curves, a lamp and an empty chair. A moon slides into view at the window edge from about 1.25 s, but it grows smoothly as the camera's angle changes, so it reads as a reveal, not a pop."
+  },
+  "P2:24a2": {
+   "verdict": "KEEP",
+   "take": "t01",
+   "silent_sha256": "348f28266e6b2fb4b40e46f0c4e6b2c91fca9ca0eddee5c6886f52b63bea7050",
+   "use_s": 3.67,
+   "use_seconds": [
+    0.0,
+    3.67
+   ],
+   "clean_s": [
+    0.0,
+    3.67
+   ],
+   "notes": "Lead override: clean and matches the Chief replacement backdrop prompt (diagram is a code-graphic overlay, not a clip fault). Reviewer note: Two thick chalk curves on a lamp-lit slate stay stable with no morphing, but no shaded gap ever opens between them. The curves just sit there with drifting dust, so the beat the line depends on is missing."
+  },
+  "P2:25a": {
+   "verdict": "KEEP",
+   "take": "t01",
+   "silent_sha256": "0b99fd5791f700c45593f31209e1f0b91b711035a7c104e92d51abb7bba072c9",
+   "use_s": 3.06,
+   "use_seconds": [
+    0.0,
+    3.06
+   ],
+   "clean_s": [
+    0,
+    3.06
+   ],
+   "notes": "Stable dawn pan across a frozen mountain lake with snowy pines and a cabin; no popping or morphing."
+  },
+  "P2:25b": {
+   "verdict": "FIX",
+   "take": "t02",
+   "silent_sha256": "9b922579ebc412a571c21bb39304be54e48b3b70932a0aa3a40e770bea10146b",
+   "use_s": 5.75,
+   "t01": {
+    "verdict": "FIX",
+    "silent_sha256": "f3f8459f8b61e27d3a9c192cbfa73ad4d99c4dd4fcccf9208a1030cea7a60076",
+    "clean_s": [
+     0,
+     1.0
+    ],
+    "fault": "wrong action: spark repeatedly re-ignites and flares bigger instead of dying at once"
+   },
+   "metrics": {
+    "n": 192,
+    "med_diff": 0.766,
+    "max_diff": 2.086,
+    "frozen_frames": 0,
+    "longest_frozen_run": 0,
+    "spikes_s": [],
+    "max_luma_step": 1.66,
+    "luma_range": [
+     129.4,
+     137.6
+    ]
+   },
+   "use_seconds": null,
+   "t02_clean_s": [
+    0,
+    1.6
+   ],
+   "fault": "wrong action again: the spark glows ~1.6 s, then bursts into a bigger flare at ~1.7-2.3 s and leaves a dark mark on the ice, instead of going out at once",
+   "cleanest": {
+    "take": "t02",
+    "silent_sha256": "9b922579ebc412a571c21bb39304be54e48b3b70932a0aa3a40e770bea10146b",
+    "clean_s": [
+     0,
+     1.6
+    ]
+   },
+   "edit_action": "Cleanest is t02 0-1.6 s (single small spark, no burst; longer than t01's 0-1.0 s). Use t02 0-1.6 s and hold its frame at 1.6 s, or hold the still, for the rest of the 5.75 s line. No further retry under J6947 rule 4."
+  },
+  "P2:26a": {
+   "verdict": "KEEP",
+   "take": "t01",
+   "silent_sha256": "a9ace66c2b5b036e93256aeab0c38d1b15b30c7aa299c420c8a25a9f404aa08e",
+   "use_s": 3.35,
+   "use_seconds": [
+    0.0,
+    3.35
+   ],
+   "clean_s": [
+    0,
+    3.35
+   ],
+   "notes": "1950s living room with the magazine, glasses and lamp stable through the push. The print is unreadable."
+  },
+  "P2:26a2": {
+   "verdict": "KEEP",
+   "take": "t01",
+   "silent_sha256": "1777e93c02c7e6e832de73b2394877844da602afe0a898fdd373683e8d75e3ac",
+   "use_s": 3.09,
+   "use_seconds": [
+    0.0,
+    3.09
+   ],
+   "clean_s": [
+    0,
+    3.09
+   ],
+   "notes": "Stable kitchen table, mug with steam and hanging lamp. The folded paper is closed and blank rather than open with print columns, which is a small miss only."
+  },
+  "P2:27a": {
+   "verdict": "KEEP",
+   "take": "t01",
+   "silent_sha256": "afdc64feb938d73f6548cff8a439dafaecee832403225c54d71544dd66055486",
+   "use_s": 4.12,
+   "use_seconds": [
+    0.0,
+    4.12
+   ],
+   "clean_s": [
+    0,
+    4.12
+   ],
+   "notes": "Library reading room with a green lamp and an open magazine, stable through the push. The blurred background readers stay consistent."
+  },
+  "P2:27b": {
+   "verdict": "KEEP",
+   "take": "t01",
+   "silent_sha256": "04b1e53cb565b44815d50183433fd20d2df0022456168b32db4e39ffcb27d7d6",
+   "use_s": 5.43,
+   "use_seconds": [
+    0.0,
+    5.43
+   ],
+   "clean_s": [
+    0,
+    5.43
+   ],
+   "notes": "The open magazine's columns of print stay unreadable and the photo blocks are stable. Lamp and glasses hold steady through the drift."
+  },
+  "P2:28a": {
+   "verdict": "KEEP",
+   "take": "t01",
+   "silent_sha256": "66fe54f83547f5e448bb7f65cc9cd0158764241806d6bba0fa868b1aa67bc514",
+   "use_s": 4.48,
+   "use_seconds": [
+    0.0,
+    4.48
+   ],
+   "clean_s": [
+    0,
+    4.48
+   ],
+   "notes": "Study with a typewriter, journal, glasses and a steaming mug, stable through the push. The shot asked for a pipe and none shows, a small miss only."
+  },
+  "P2:28b2": {
+   "verdict": "KEEP",
+   "take": "t02",
+   "silent_sha256": "ef4e6f6a5c246ebc67776d4462442c945143279cce5d3edc3efcbab2cfa53b37",
+   "use_s": 4.73,
+   "use_seconds": [
+    0.0,
+    4.73
+   ],
+   "clean_s": [
+    0,
+    4.73
+   ],
+   "notes": "Explorer holds constant in every frame: same tousled hair, round glasses, teal coat, gold waistcoat, satchel strap and pocket watch, and his face is stable. His arm lifts naturally from 2.75 s and the slate room behind stays steady. No drift seen."
+  },
+  "P2:29a": {
+   "verdict": "KEEP",
+   "take": "t01",
+   "silent_sha256": "187368309a0e5a047efa2c08867cb2ba679516dc1252a0d98d4b6921cceb24d4",
+   "use_s": 4.76,
+   "use_seconds": [
+    0.0,
+    4.76
+   ],
+   "clean_s": [
+    0,
+    4.76
+   ],
+   "notes": "Archive office with the cream folder, rubber stamp and ink pad, lamp and file cabinets stable. The marks on the folder are faint and unreadable."
+  },
+  "P2:29b2": {
+   "verdict": "KEEP",
+   "take": "t01",
+   "silent_sha256": "f61f53350752b47ec7e1113c6f23ee2f064466dd281e23507e58a6ca98885a2d",
+   "use_s": 1.83,
+   "use_seconds": [
+    0.0,
+    1.83
+   ],
+   "clean_s": [
+    0,
+    1.83
+   ],
+   "notes": "Closed cream folder tied with red string under a brass lamp, stable through the short window. The stamp isn't clearly visible, a minor point."
+  },
+  "P2:31a": {
+   "verdict": "KEEP",
+   "take": "t01",
+   "silent_sha256": "a62bae6f1c7342e1c2f7569e0751ccd760d9aa21f9239c696726ce2b0c2daec6",
+   "use_s": 1.75,
+   "use_seconds": [
+    0.0,
+    1.75
+   ],
+   "clean_s": [
+    0,
+    1.75
+   ],
+   "notes": "Clear pale desert sky over scrubland and mesas, with a period field-instrument canopy and an old truck in the foreground. It's stable and fits 1945, though it isn't a pure sky tilt."
+  },
+  "P2:32a": {
+   "verdict": "KEEP",
+   "take": "t01",
+   "silent_sha256": "20fc14deca4d22abed21d54313f3b9dc44ac97caf9a6a6979aa88f7ecf6c3ceb",
+   "use_s": 1.31,
+   "use_seconds": [
+    0.0,
+    1.31
+   ],
+   "clean_s": [
+    0,
+    1.31
+   ],
+   "notes": "Night office with a closed folder, green lamp and rotary phone, all stable."
+  },
+  "P2:33a": {
+   "verdict": "KEEP",
+   "take": "t01",
+   "silent_sha256": "2a865cad87e1764b0bd81e1fa7f4cd1d54d90a236b6e7c4dbf18b37d056462cb",
+   "use_s": 1.29,
+   "use_seconds": [
+    0.0,
+    1.29
+   ],
+   "clean_s": [
+    0,
+    1.29
+   ],
+   "notes": "Single shack with one lit window on a pine mesa at night, stable push."
+  },
+  "P2:34a": {
+   "verdict": "KEEP",
+   "take": "t01",
+   "silent_sha256": "579e72f9bef849c618311fc0f97f3cf29c22e04300922babf789f461a05acb02",
+   "use_s": 4.2,
+   "use_seconds": [
+    0.0,
+    4.2
+   ],
+   "clean_s": [
+    0,
+    4.2
+   ],
+   "notes": "Rows of timber huts with jeeps and small figures under a grey sky. The figures and vehicles stay consistent through the pan and the period looks right."
+  },
+  "P2:34b": {
+   "verdict": "KEEP",
+   "take": "t01",
+   "silent_sha256": "79769e1362ab56d552aaacac506fbd579e2d5b6635fdac7c53ae1bf0e00c477e",
+   "use_s": 3.52,
+   "use_seconds": [
+    0.0,
+    3.52
+   ],
+   "clean_s": [
+    0,
+    3.52
+   ],
+   "notes": "Shack workbench with meters, a bell-jar sample and one bulb, stable with no morphing."
+  },
+  "P2:34b2": {
+   "verdict": "KEEP",
+   "take": "t01",
+   "silent_sha256": "1c9177fbd3ceaa710e56b9830e33c5955cbb388ebe611ea7d13ce821fd8784aa",
+   "use_s": 2.8,
+   "use_seconds": [
+    0.0,
+    2.8
+   ],
+   "clean_s": [
+    0,
+    2.8
+   ],
+   "notes": "Wooden lab shack at dusk under heavy clouds on the pine mesa, stable push."
+  },
+  "P3:35b": {
+   "verdict": "KEEP",
+   "take": "t01",
+   "silent_sha256": "e05996ec3d490f6960e2aa64a110cd8195781b620e4fac68f4d6f531074178d1",
+   "use_s": 4.35,
+   "use_seconds": [
+    0.0,
+    4.35
+   ],
+   "clean_s": [
+    0,
+    4.35
+   ],
+   "notes": "Physicist in cardigan at chalkboard, four seated colleagues; faces, hands and room hold steady with gentle sway. His face reads narrow rather than broad, which is a prompt miss, not a fault."
+  },
+  "P3:37a": {
+   "verdict": "KEEP",
+   "take": "t01",
+   "silent_sha256": "8dfa90ecfa746495f32b90cb379eaa417f4250b02e84de1617fc5b0698b3ef0b",
+   "use_s": 4.72,
+   "use_seconds": [
+    0.0,
+    4.72
+   ],
+   "clean_s": [
+    0,
+    4.72
+   ],
+   "notes": "Judged against the Chief replacement prompt: a wooden lab shack among tall pines on a sunlit mesa, slow push in. The shack, porch instruments, power pole and the pickup (there from frame 0) all hold, with no popping or morphing."
+  },
+  "P3:37b": {
+   "verdict": "KEEP",
+   "take": "t01",
+   "silent_sha256": "8e23a2dc3dc682b5ccc54700c1cf6b4764f9e94bd0c7507f21b6598a367cb209",
+   "use_s": 4.24,
+   "use_seconds": [
+    0.0,
+    4.24
+   ],
+   "clean_s": [
+    0,
+    4.24
+   ],
+   "notes": "Lab-coated physicist leans over a brass-and-glass counter; his face and hands stay consistent as his expression shifts to surprise. The blackboard scribble is not readable."
+  },
+  "P3:37b2": {
+   "verdict": "KEEP",
+   "take": "t01",
+   "silent_sha256": "cdf7e84fb07ec938322afd392b7f8d1e39f63a0450396cafc45df0f57e3252c1",
+   "use_s": 3.46,
+   "use_seconds": [
+    0.0,
+    3.46
+   ],
+   "clean_s": [
+    0,
+    3.46
+   ],
+   "notes": "A smooth pan along the reactor face with its grid of square ports under work lights, and no people. The valve wheels at right slide in naturally with the pan."
+  },
+  "P3:38a": {
+   "verdict": "KEEP",
+   "take": "t01",
+   "silent_sha256": "bf81987dda73580d4c03ba77d3bbb8d35be905b11881edec52c115c80047489a",
+   "use_s": 3.23,
+   "use_seconds": [
+    0.0,
+    3.23
+   ],
+   "clean_s": [
+    0,
+    3.23
+   ],
+   "notes": "Matches the replacement prompt: a brass-and-glass box with an unmarked ivory gauge (no numbers or ticks seen), a single needle moving slightly, and a glass-domed sample beside it. The push in is stable and nothing morphs."
+  },
+  "P3:40a": {
+   "verdict": "KEEP",
+   "take": "t01",
+   "silent_sha256": "67fcd243f61320f55fa732814f8a258f54b62ff59b18fd6f44b07a7b814a7f6d",
+   "use_s": 3.87,
+   "use_seconds": [
+    0.0,
+    3.87
+   ],
+   "clean_s": [
+    0,
+    3.87
+   ],
+   "notes": "Matches the replacement prompt: a small metal pellet on dark velvet under a glass dome on a wooden bench, warm light, slow push. Dust motes only; the dome and pellet hold their shape."
+  },
+  "P3:41a": {
+   "verdict": "KEEP",
+   "take": "t01",
+   "silent_sha256": "05cc9b77ddc2214eaa7da63f401fb7d379c7be9ef274388a2d1bbe51c3e961c8",
+   "use_s": 4.57,
+   "use_seconds": [
+    0.0,
+    4.57
+   ],
+   "clean_s": [
+    0,
+    4.57
+   ],
+   "notes": "Matches the replacement prompt: a faint chalk tube outline on a timber-office chalkboard beside a wooden table lamp, slow push. The chalk lines and objects stay stable."
+  },
+  "P3:42a": {
+   "verdict": "KEEP",
+   "take": "t01",
+   "silent_sha256": "6d0f21daf7e73e93ee4932dacdee8e42bfd64e06d336e8733305317dfb90893e",
+   "use_s": 4.33,
+   "use_seconds": [
+    0.0,
+    4.33
+   ],
+   "clean_s": [
+    0,
+    4.33
+   ],
+   "notes": "Merged row checked across the full 4.33 s against the replacement prompt: the chalk tube with its single diagonal strike-through stays identical, and the lamp, phone and desk hold with a smooth push-in. No pops, morphing or new writing.",
+   "also_covers": "P3:43a"
+  },
+  "P3:44a": {
+   "verdict": "KEEP",
+   "take": "t01",
+   "silent_sha256": "eb92149fa7a5dc9556b94cd3228525d53f5b1fc342b6c804799cd0c791315e23",
+   "use_s": 3.39,
+   "use_seconds": [
+    0.0,
+    3.39
+   ],
+   "clean_s": [
+    0,
+    3.39
+   ],
+   "notes": "Matches the replacement prompt: a drafting table under a green-shaded lamp with brass dividers and rolled blank cream sheets. A stable push with dust motes and no new objects."
+  },
+  "P3:45a": {
+   "verdict": "KEEP",
+   "take": "t01",
+   "silent_sha256": "d09d00cf46a0036847eb651f2c51ab7fdf2a751e86f07e02bacef8955285150b",
+   "use_s": 3.2,
+   "use_seconds": [
+    0.0,
+    3.2
+   ],
+   "clean_s": [
+    0,
+    3.2
+   ],
+   "notes": "Floodlit night field with yard lines, pushing through period H-style goalposts. The geometry stays steady and nothing pops."
+  },
+  "P3:46a": {
+   "verdict": "KEEP",
+   "take": "t02",
+   "silent_sha256": "c81e1d9b30945aecd3c2a86b38cfd41077ece66e6743f49a4acb071dec0b6044",
+   "use_s": 5.51,
+   "t01": {
+    "verdict": "FIX",
+    "silent_sha256": "ab5894a90c57e6647bad82d1bb6064f16d5bc9e4fe6c7004248b05bc800669b2",
+    "clean_s": [
+     0,
+     3.75
+    ],
+    "fault": "objects appearing: floating ghost chalk circles detach from the board from ~4.0 s"
+   },
+   "metrics": {
+    "n": 192,
+    "med_diff": 1.247,
+    "max_diff": 1.57,
+    "frozen_frames": 0,
+    "longest_frozen_run": 0,
+    "spikes_s": [],
+    "max_luma_step": 0.44,
+    "luma_range": [
+     42.4,
+     47.4
+    ]
+   },
+   "use_seconds": [
+    0,
+    5.51
+   ],
+   "notes": "t02: no floating ghost circles; the chalk drawing stays flat on the board and matches the still through the push-in. Only a few faint motes."
+  },
+  "P3:47a": {
+   "verdict": "KEEP",
+   "take": "t01",
+   "silent_sha256": "0bd4ff790285bf234487afdd9f3b619ba756d4694d3970c4f0b4a33a13ea80ad",
+   "use_s": 3.02,
+   "use_seconds": [
+    0.0,
+    3.02
+   ],
+   "clean_s": [
+    0,
+    3.02
+   ],
+   "notes": "Optics bench: the beam passes through the curved lens to one bright point on a white screen; smooth push-in, stable."
+  },
+  "P3:48a": {
+   "verdict": "FIX",
+   "take": "t02",
+   "silent_sha256": "bf485f7b19506124f6f20301c629379ba0ca1b7c75d31f9fb54e2a41d2bf3ee2",
+   "use_s": 5.77,
+   "t01": {
+    "verdict": "FIX",
+    "silent_sha256": "28f8361850a2ef2d4d07343c528a088ccf7981db6e6c86c7ae04e7faf911b799",
+    "clean_s": [
+     0,
+     2.25
+    ],
+    "fault": "morphing: rays sprout curling wispy filaments near the focus from ~2.25 s"
+   },
+   "metrics": {
+    "n": 192,
+    "med_diff": 1.854,
+    "max_diff": 2.201,
+    "frozen_frames": 0,
+    "longest_frozen_run": 0,
+    "spikes_s": [],
+    "max_luma_step": 0.38,
+    "luma_range": [
+     91.6,
+     94.2
+    ]
+   },
+   "use_seconds": null,
+   "t02_clean_s": [
+    0,
+    0.4
+   ],
+   "fault": "phantom smoke: curling smoke wisps appear in the air upper-left behind the rays from ~0.5 s and persist through the window; rays themselves stay straight",
+   "cleanest": {
+    "take": "t01",
+    "silent_sha256": "28f8361850a2ef2d4d07343c528a088ccf7981db6e6c86c7ae04e7faf911b799",
+    "clean_s": [
+     0,
+     2.25
+    ]
+   },
+   "edit_action": "Cleanest is t01 0-2.25 s (t02 is clean only to ~0.4 s). Use t01 0-2.25 s, then hold its frame at 2.25 s or the still for the rest of the 5.77 s line. No further retry under J6947 rule 4."
+  },
+  "P3:48c2": {
+   "verdict": "KEEP",
+   "take": "t01",
+   "silent_sha256": "6bf6fa28d7986fc72545379f5d870cad7c94312d8584aa7afa95018dcc2b4ce9",
+   "use_s": 3.02,
+   "use_seconds": [
+    0.0,
+    3.02
+   ],
+   "clean_s": [
+    0,
+    3.02
+   ],
+   "notes": "Matches the replacement prompt: a polished bronze sphere on dark velvet on a drafting table under tungsten light. It holds its shape through the push-in, with dust motes only."
+  },
+  "P3:49a": {
+   "verdict": "KEEP",
+   "take": "t01",
+   "silent_sha256": "2b36e63300261370aa200a39dce5ef878e5be92ab51cc3f71e4d730b53dd9d89",
+   "use_s": 2.04,
+   "use_seconds": [
+    0.0,
+    2.04
+   ],
+   "clean_s": [
+    0,
+    2.04
+   ],
+   "notes": "Dim office with a crowded blackboard and one lamp; the chalk marks are illegible scribble and stay stable; smooth push."
+  },
+  "P3:49b": {
+   "verdict": "KEEP",
+   "take": "t01",
+   "silent_sha256": "5fa346af579cdf8d65e95b748fdcaeff4aba24096b35deb60db7194a192ae305",
+   "use_s": 5.18,
+   "use_seconds": [
+    0.0,
+    5.18
+   ],
+   "clean_s": [
+    0,
+    5.18
+   ],
+   "notes": "Desk with stacked handwritten sheets, a slide rule and a lamp; objects hold through the push. A faint drifting wisp of smoke with no visible source appears near the lamp from about 2 s. It is minor and reads as haze, so it is acceptable."
+  },
+  "P3:50a": {
+   "verdict": "KEEP",
+   "take": "t01",
+   "silent_sha256": "a97e7cd63194acad6cc45c1e5692c97907b2db8df4562b26bc4b226fc32685ad",
+   "use_s": 3.185,
+   "use_seconds": [
+    0.0,
+    3.185
+   ],
+   "clean_s": [
+    0,
+    3.185
+   ],
+   "notes": "The thin man in a grey suit looks out at the mesa, then two men in coats walk in from the right and he turns to them. The entrance is natural and suits 'and his test directors', and his face stays consistent."
+  },
+  "P3:50b": {
+   "verdict": "KEEP",
+   "take": "t01",
+   "silent_sha256": "4e663f33f58965472bec47730b118ce7b8d18e4f7dce2c298c327943fb8f80b3",
+   "use_s": 4.005,
+   "use_seconds": [
+    0.0,
+    4.005
+   ],
+   "clean_s": [
+    0,
+    4.005
+   ],
+   "notes": "Empty scrub basin, far mountains and clouds; a smooth pan with no popping vegetation."
+  },
+  "P3:51a": {
+   "verdict": "KEEP",
+   "take": "t01",
+   "silent_sha256": "e63bb2891c795b83d6da8f868b42374b4be39aefe59f3b9906a44f2ac36be445",
+   "use_s": 3.16,
+   "use_seconds": [
+    0.0,
+    3.16
+   ],
+   "clean_s": [
+    0,
+    3.16
+   ],
+   "notes": "Steel tower frame against an orange dusk with a period camp and crane below; stable slow push."
+  },
+  "P4:52b": {
+   "verdict": "KEEP",
+   "take": "t01",
+   "silent_sha256": "9bc26b0e59140a9ddb550ea97632e01ecc4ef400fd61ca8da6ec0bbf4b8071ca",
+   "use_s": 3.38,
+   "use_seconds": [
+    0.0,
+    3.38
+   ],
+   "clean_s": [
+    0,
+    3.38
+   ],
+   "notes": "Lone lattice tower with top shed under dark clouds, slow push-in. Tower and scrub stay stable, no popping. The tower reads as brown/wooden rather than steel, a small miss."
+  },
+  "P4:52b2": {
+   "verdict": "KEEP",
+   "take": "t01",
+   "silent_sha256": "bae27651d1531f74923ce8f9ca72c8086a68404ddb36688ead82ffeba410ffce",
+   "use_s": 4.31,
+   "use_seconds": [
+    0.0,
+    4.31
+   ],
+   "clean_s": [
+    0,
+    4.31
+   ],
+   "notes": "Dark basin with mountains and a dusk glow. A foreground bush enters from the right with natural parallax as the camera pans. The far tower is barely visible, a small miss. No morphing."
+  },
+  "P4:53a": {
+   "verdict": "KEEP",
+   "take": "t01",
+   "silent_sha256": "29d9678cb7e44b72fa5d9ac7eaba5ef14e2e131e376a6d57fc1aaa35a7411f9f",
+   "use_s": 4.49,
+   "use_seconds": [
+    0.0,
+    4.49
+   ],
+   "clean_s": [
+    0,
+    4.49
+   ],
+   "notes": "Rain on the lit tower with camp huts and a slow wide push, matching the replacement prompt. There are several clear distant bolts rather than one faint flicker, but they read as natural lightning. Tower and huts stay constant, with no pops."
+  },
+  "P4:53b": {
+   "verdict": "KEEP",
+   "take": "t03",
+   "silent_sha256": "11d88ea8a62b98e07b717ff8b0f067cbb426407ad847de33699abfb01bd1d623",
+   "use_s": 3.28,
+   "use_seconds": [
+    0,
+    3.28
+   ],
+   "notes": "J6944 (CLIP_DECISION_P4_53b_t03_v01.json, PR #1295): clean 0-3.28 s; a lamp and canister enter from ~5 s, do not extend past ~5.0 s. P4:53b2 fallback not needed."
+  },
+  "P4:53b2": {
+   "verdict": "KEEP",
+   "take": "t01",
+   "silent_sha256": "bd9fde1c3e65c71db0857f1bdbff694b10659eacddebddccc89d4a774f0e984a",
+   "use_s": 3.23,
+   "use_seconds": [
+    0.0,
+    3.23
+   ],
+   "clean_s": [
+    0,
+    3.23
+   ],
+   "notes": "Timber bunker console with dials, switches, a warm bulb and a rain-streaked small window, slow push. It has round gauges as well as toggles (a small miss), but there is no readable text and no morphing."
+  },
+  "P4:54b": {
+   "verdict": "KEEP",
+   "take": "t01",
+   "silent_sha256": "55537ba76118d3be4db6cd19c1c09fb66cb7b4ad514c5f97fbc9fbc16e6d2c55",
+   "use_s": 4.24,
+   "use_seconds": [
+    0.0,
+    4.24
+   ],
+   "clean_s": [
+    0,
+    4.24
+   ],
+   "notes": "Balding long-nosed physicist in an olive field jacket at a tent table under a hanging lamp. Identity stays constant; his hands rest on a closed notebook. His mouth moves slightly as if talking, which is acceptable."
+  },
+  "P4:54c": {
+   "verdict": "KEEP",
+   "take": "t01",
+   "silent_sha256": "d8a118ae2da7b1ceb5a44257df0a8f892b92c1fc9e3a0aa67f377e3c6e846ae6",
+   "use_s": 3.5,
+   "use_seconds": [
+    0.0,
+    3.5
+   ],
+   "clean_s": [
+    0,
+    3.5
+   ],
+   "notes": "Night camp with tents, a truck and poles on a dark plain, slow pan; near objects slide out of frame cleanly. The far tower light is not distinct, a small miss."
+  },
+  "P4:54c2": {
+   "verdict": "KEEP",
+   "take": "t01",
+   "silent_sha256": "5d015ea77a0c5e73dfe1f712708472b043e8d1e182d1c941e7d8e5b65453a9bf",
+   "use_s": 3.28,
+   "use_seconds": [
+    0.0,
+    3.28
+   ],
+   "clean_s": [
+    0,
+    3.28
+   ],
+   "notes": "Earth limb with a blue atmosphere band, slow drift, stable and clean. It misses the replacement prompt: the continents are sunlit and visible, not dark night, and the curve reads as a large dome with puffy cartoon clouds. These are prompt misses, not visual faults."
+  },
+  "P4:55a": {
+   "verdict": "KEEP",
+   "take": "t01",
+   "silent_sha256": "1eaf3093dda9779f1102f8799398c4fd2bd0f009f8cae8bf570cd974f769a2ca",
+   "use_s": 2.88,
+   "use_seconds": [
+    0.0,
+    2.88
+   ],
+   "clean_s": [
+    0,
+    2.88
+   ],
+   "notes": "Lean fair-haired man in a khaki shirt with arms folded, frowning in lamplight. Face, hands and props stay constant. Clean."
+  },
+  "P4:55b": {
+   "verdict": "KEEP",
+   "take": "t01",
+   "silent_sha256": "54b04d406eb5aed498683f5c6cf6b47fa009eb1e9b015a99ccd5dbe64b6ebffd",
+   "use_s": 5.6,
+   "use_seconds": [
+    0.0,
+    5.6
+   ],
+   "clean_s": [
+    0,
+    5.6
+   ],
+   "notes": "Two helmeted guards by a jeep at night with a wide push. They stay steady and the lantern light does not flicker. From about 3.0 s the camera moves behind a soft-focus foreground bush that half-covers the guards to the end. Zoom shows it is defocused foliage, not a morph, but use 0-3.0 s if the guards must stay clear."
+  },
+  "P4:56a": {
+   "verdict": "KEEP",
+   "take": "t01",
+   "silent_sha256": "619e4a1217af4ee86203897a7e922b25f69cc7c151053d50f31f1ba3f6d2d068",
+   "use_s": 3.52,
+   "use_seconds": [
+    0.0,
+    3.52
+   ],
+   "clean_s": [
+    0,
+    3.52
+   ],
+   "notes": "Bunker console of brass toggle switches under a steady amber bulb, with a doorway onto the pre-dawn desert, slow push. Matches the replacement prompt. No text, no flicker."
+  },
+  "P4:56b": {
+   "verdict": "KEEP",
+   "take": "t01",
+   "silent_sha256": "64f18f5a3e268e6629e1d62443b74d7ce5c82283ae64a49ef8f5f609e1f125ba",
+   "use_s": 4.04,
+   "use_seconds": [
+    0.0,
+    4.04
+   ],
+   "clean_s": [
+    0,
+    4.04
+   ],
+   "notes": "Storm clouds part to show stars above the tower at a dawn glow, slow tilt. Tower, trucks and shed stay constant. Clean."
+  },
+  "P4:57a": {
+   "verdict": "KEEP",
+   "take": "t01",
+   "silent_sha256": "24c66df1d9b82fa9deafa404b358cde98fc82c074a0afdf26201c231c30b53bc",
+   "use_s": 5.08,
+   "use_seconds": [
+    0.0,
+    5.08
+   ],
+   "clean_s": [
+    0,
+    5.08
+   ],
+   "notes": "Row of prone observers seen from behind on sand, with small flat plates by their elbows, holding still under pre-dawn sky. Very little motion but not frozen, and no flicker. Matches the replacement prompt."
+  },
+  "P4:57b2": {
+   "verdict": "KEEP",
+   "take": "t01",
+   "silent_sha256": "c98439a014ac166fe2ba41ee1c2f2024415db117df00307aafa252dd6482c6db",
+   "use_s": 5.96,
+   "use_seconds": [
+    0.0,
+    5.96
+   ],
+   "clean_s": [
+    0,
+    5.96
+   ],
+   "notes": "Gold-lit empty scrub plain and far mountains, no people. Steady camera drift with yuccas passing by parallax across the full 0-6 s, with no popping or morphing. The branched yuccas look a little Joshua-tree-like, which is acceptable in cartoon style.",
+   "also_covers": "P4:58a"
+  },
+  "P4:59a": {
+   "verdict": "KEEP",
+   "take": "t01",
+   "silent_sha256": "894f7dd8fcc7d3dfceac4184ce8e5f8fc1b5b6acfa2a07ae6ce39b1730727b1a",
+   "use_s": 5.1,
+   "use_seconds": [
+    0.0,
+    5.1
+   ],
+   "clean_s": [
+    0,
+    5.1
+   ],
+   "notes": "Warm gold light in a canvas tent with a wooden table, radio, lantern and a small card, slow push. Nothing moves or changes. Clean."
+  },
+  "P4:61a": {
+   "verdict": "KEEP",
+   "take": "t01",
+   "silent_sha256": "4ee1a38165d60018077576e342b66ee31b9659b71b385aed50c2758aa96a90b5",
+   "use_s": 4.07,
+   "use_seconds": [
+    0.0,
+    4.07
+   ],
+   "clean_s": [
+    0,
+    4.07
+   ],
+   "notes": "The balding man in a khaki field jacket stands on sand in gold light, looking toward the horizon, hands at his sides, slow push. Identity and outfit stay constant. Matches the replacement prompt."
+  },
+  "P4:61b": {
+   "verdict": "KEEP",
+   "take": "t02",
+   "silent_sha256": "471e79fbe948e82e7c1acec259b31b934e7eddbb5de52114d0849353382cedec",
+   "use_s": 7.13,
+   "use_seconds": [
+    0.0,
+    7.13
+   ],
+   "clean_s": [
+    0,
+    7.13
+   ],
+   "notes": "Blank open notebook with four torn scraps on a weathered table, held cleanly across the full 0-7.13 s; the scrap count and shapes stay constant. There is no glowing dust swarm. A few faint, sparse dust specks still drift in the sunbeam (most visible 3.5-6.75 s) despite the 'zero specks' prompt, but they are barely noticeable.",
+   "also_covers": "P4:61b2"
+  },
+  "P4:62a": {
+   "verdict": "KEEP",
+   "take": "t01",
+   "silent_sha256": "5af6e96ce9c6c0043533828caa6312ad32044bd596ef349327e5322e79f41caf",
+   "use_s": 2.89,
+   "use_seconds": [
+    0.0,
+    2.89
+   ],
+   "clean_s": [
+    0,
+    2.89
+   ],
+   "notes": "The balding man stands in profile on sunlit sand looking ahead and down, hands still, stable and with no flicker. He wears a darker olive suit jacket and tie rather than the khaki field jacket of 61a, a slight wardrobe mismatch with the adjacent shot but not a visual fault."
+  },
+  "P4:62b": {
+   "verdict": "KEEP",
+   "take": "t01",
+   "silent_sha256": "9d2bcbf1721751a76ed48f8fd764d0b7ab704fb0cabdebba75a90a4c6d7e58c5",
+   "use_s": 3.4,
+   "use_seconds": [
+    0.0,
+    3.4
+   ],
+   "clean_s": [
+    0,
+    3.4
+   ],
+   "notes": "Timber-and-sandbag parapet beside packed gravel at dawn, with dry grass moving and a slow pan right. Matches the replacement prompt. The sandbag column and distant trucks that enter on the right are parallax reveals, not pops."
+  },
+  "P4:63b2": {
+   "verdict": "KEEP",
+   "take": "t02",
+   "silent_sha256": "678262372e85e55894ff55dae96fe5188e54c92f6ffdbb1376cc48fa73b6fbb3",
+   "use_s": 2.69,
+   "t01": {
+    "verdict": "FIX",
+    "silent_sha256": "6170f345f532ba59f8c2caead812f762f65610a6db33a1ffab7cfcc863c08866",
+    "clean_s": [
+     0,
+     1.0
+    ],
+    "fault": "phantom smoke wisps appear mid-shot (no source)"
+   },
+   "metrics": {
+    "n": 192,
+    "med_diff": 1.648,
+    "max_diff": 2.261,
+    "frozen_frames": 0,
+    "longest_frozen_run": 0,
+    "spikes_s": [],
+    "max_luma_step": 0.59,
+    "luma_range": [
+     77.0,
+     90.8
+    ]
+   },
+   "use_seconds": [
+    0,
+    2.65
+   ],
+   "notes": "t02: clean push-in, no smoke, room matches the still. One fault at the very end: a small pink/brown glitch blob appears on the wall right of the upper picture frame at 2.667 s (frame 64) and stays to ~2.83 s. Use 0-2.65 s and stretch 1.5% (or hold the 2.65 s frame 0.04 s) to fill 2.69 s; do not run to 2.69 s."
+  },
+  "P4:64a": {
+   "verdict": "KEEP",
+   "take": "t02",
+   "silent_sha256": "f6e40c5dcc1213dc5c5fa9e5cd987aff9cdbf11e29f6ffff504344247b1d35f0",
+   "use_s": 2.87,
+   "t01": {
+    "verdict": "FIX",
+    "silent_sha256": "65edad21a2ffc0441908ef0bf34bc116f4eb039801e72b8007e0640c1a849600",
+    "clean_s": [
+     0,
+     1.0
+    ],
+    "fault": "dust-mote swarm builds and a smoke swirl appears (~1.0-2.87 s)"
+   },
+   "metrics": {
+    "n": 192,
+    "med_diff": 0.741,
+    "max_diff": 1.058,
+    "frozen_frames": 0,
+    "longest_frozen_run": 0,
+    "spikes_s": [],
+    "max_luma_step": 0.38,
+    "luma_range": [
+     97.1,
+     100.8
+    ]
+   },
+   "use_seconds": [
+    0,
+    2.87
+   ],
+   "notes": "t02: no smoke swirl, notebook stays closed, only a few sparse motes (no swarm). Edit note: a brass glint appears ~3.5-5 s and bokeh orbs from ~6 s; do not extend past ~3.0 s."
+  },
+  "P4:65b": {
+   "verdict": "KEEP",
+   "take": "t01",
+   "silent_sha256": "ecbb635b59b68fd591ef55ae3a217a48a9ce3f6f8107963cc9cc031288ecabf0",
+   "use_s": 5.46,
+   "use_seconds": [
+    0.0,
+    5.46
+   ],
+   "clean_s": [
+    0,
+    5.46
+   ],
+   "notes": "Desk of cream archive folders, calipers, magnifier and pencils beside a sunlit mesa window, slow push. Matches the replacement prompt. Sheets carry only faint unreadable line drawings and the dust motes stay sparse. Stable."
+  },
+  "P4:66a": {
+   "verdict": "KEEP",
+   "take": "t01",
+   "silent_sha256": "ef3d3a0a5f501182966d71f39bb82dd97786cb246f7f161fcbc26115e6473ba6",
+   "use_s": 2.92,
+   "use_seconds": [
+    0.0,
+    2.92
+   ],
+   "clean_s": [
+    0,
+    2.92
+   ],
+   "notes": "The Explorer (curly brown hair, round glasses, teal coat, waistcoat and cravat, satchel) crouches with hands on knees, smiling down at scraps and a brass ruler. Face, glasses, coat and satchel stay constant across all frames, with normal blinks: no Explorer drift. One scrap carries a tiny unreadable pencil-like squiggle, which is negligible."
+  },
+  "P5:67b2": {
+   "verdict": "KEEP",
+   "take": "t01",
+   "silent_sha256": "0a189e2e8cff5ee9972517072eeab75190931592a8f4fd77915e7d19a52bd7b6",
+   "use_s": 6.42,
+   "use_seconds": [
+    0.0,
+    6.42
+   ],
+   "clean_s": [
+    0,
+    6.5
+   ],
+   "notes": "Steady push in on pale-green glass clusters on sand under blue sky; the big cluster and its neighbours hold shape and position through 6.5 s, and only light dust drifts at right. Gives the full 6.42 s of clean motion needed to back the next row.",
+   "also_covers": "P5:67b (backdrop, darkened 45%)"
+  },
+  "P5:68a": {
+   "verdict": "KEEP",
+   "take": "t02",
+   "silent_sha256": "311aed59fb2da7bd00581a56bd4f66054805649a0c3c83505ff8e8e48c436836",
+   "use_s": 3.59,
+   "t01": {
+    "verdict": "FIX",
+    "silent_sha256": "3b90a3eb62c37ed0b3428d2f5eaa2f1639f593502c765764d39b01e8bd555053",
+    "clean_s": [
+     0,
+     1.5
+    ],
+    "fault": "puffs appearing on ground + flare orb appearing in sky (plus saguaro, wrong place)"
+   },
+   "metrics": {
+    "n": 192,
+    "med_diff": 4.178,
+    "max_diff": 5.238,
+    "frozen_frames": 0,
+    "longest_frozen_run": 0,
+    "spikes_s": [],
+    "max_luma_step": 0.44,
+    "luma_range": [
+     133.6,
+     138.0
+    ]
+   },
+   "use_seconds": [
+    0,
+    3.59
+   ],
+   "notes": "t02: tilt up from desert floor to clear blue sky; no saguaro, no lens flare, no ground puffs. The small prickly-pear/barrel cacti in the foreground are in the approved start still (not new objects) and are native to New Mexico."
+  },
+  "P5:69a": {
+   "verdict": "KEEP",
+   "take": "t01",
+   "silent_sha256": "5c5d4d2fc1f8f0e5a5d16d760fff962c2f89adad7751b73f2792d12f371bb74a",
+   "use_s": 4.24,
+   "use_seconds": [
+    0.0,
+    4.24
+   ],
+   "clean_s": [
+    0,
+    4.25
+   ],
+   "notes": "Slow push in on a green chalkboard of neat curves under a lamp; the room, desk props and chalk drawings stay consistent and no readable text appears."
+  },
+  "P5:70b": {
+   "verdict": "KEEP",
+   "take": "t01",
+   "silent_sha256": "b19fd8fae3709004c8b212f7bf1d9f0bf10732411aa036e4791767bb691f7d9d",
+   "use_s": 3.05,
+   "use_seconds": [
+    0.0,
+    3.05
+   ],
+   "clean_s": [
+    0,
+    3.0
+   ],
+   "notes": "Slow pan from an adobe porch with period instruments over desert scrub, a 1940s pickup and mesas; stable, no morphing. This is the re-prompted desert sky plate (prompt in rows.json), not the diagram in the brief's shot text, so it only works if the diagram is overlaid in the edit."
+  },
+  "P5:70c": {
+   "verdict": "KEEP",
+   "take": "t01",
+   "silent_sha256": "b321709f8ac04a152618dee6ebea992a5d867245e50a1225e49dc50287cfe6f9",
+   "use_s": 7.07,
+   "use_seconds": [
+    0.0,
+    7.07
+   ],
+   "clean_s": [
+    0,
+    7.0
+   ],
+   "notes": "Earth limb at dawn with a thin glowing atmosphere band and clouds; a very slow, even drift with no flicker, popping or cloud morphing across the whole 7.07 s merged window.",
+   "also_covers": "P5:70c2"
+  },
+  "P5:71a": {
+   "verdict": "KEEP",
+   "take": "t01",
+   "silent_sha256": "a1c9028c9b044cb61ce36bd68ac1149929f0f8fadf9faa80c33edeb40f05c06e",
+   "use_s": 4.08,
+   "use_seconds": [
+    0.0,
+    4.08
+   ],
+   "clean_s": [
+    0,
+    4.0
+   ],
+   "notes": "Smooth push down a wooden hallway of closed doors, notice boards and chairs toward one lit lamp; the parts hold together without popping. The end lamp hardly gets closer (a slight treadmill feel), but over 4 s that is not a visible fault."
+  },
+  "P5:71b": {
+   "verdict": "KEEP",
+   "take": "t01",
+   "silent_sha256": "023952503dc27c380622a8b81c3dd31f3b6e7e19e29afb3366cc4871056c28d4",
+   "use_s": 4.13,
+   "use_seconds": [
+    0.0,
+    4.13
+   ],
+   "clean_s": [
+    0,
+    4.25
+   ],
+   "notes": "Quiet, empty lamplit seminar room with a chalkboard of circles and arrows; a very slow, stable push, and the diagram does not change. No legible writing."
+  },
+  "P5:71c": {
+   "verdict": "KEEP",
+   "take": "t01",
+   "silent_sha256": "3b1df0de29b056919c6b90c1186933b117f1ff4480113e05d0f5d998b5d1c6d1",
+   "use_s": 4.38,
+   "use_seconds": [
+    0.0,
+    4.38
+   ],
+   "clean_s": [
+    0,
+    4.5
+   ],
+   "notes": "Slow pan along a wooden lab-shack bench with meters, a bell jar and one hanging bulb; the objects keep their identity and no people or hands appear."
+  },
+  "P5:71d2": {
+   "verdict": "KEEP",
+   "take": "t01",
+   "silent_sha256": "8cf4e761698b2445bf61b8d6cd54effa5f7af20dfe9d9ad9aa6d5f9919dcdc64",
+   "use_s": 1.92,
+   "use_seconds": [
+    0.0,
+    1.92
+   ],
+   "clean_s": [
+    0,
+    2.0
+   ],
+   "notes": "Desk lamp over a slide rule and blank notebooks at a dusk window; slight push with drifting dust motes, stable. This is the re-prompted plate (no diagram or check marks), which is fine if the graphic is overlaid."
+  },
+  "P5:72b": {
+   "verdict": "KEEP",
+   "take": "t01",
+   "silent_sha256": "8e886488025d993ef32728566617c009931f25b78abf2e65a605f5569385ff21",
+   "use_s": 3.35,
+   "use_seconds": [
+    0.0,
+    3.35
+   ],
+   "clean_s": [
+    0,
+    3.5
+   ],
+   "notes": "A glass lens on a bench focuses a steady golden beam to a bright point on a cream screen; slow push, with the lens and screen stable. This is the re-prompted lens plate, not the paper scraps on sand in the brief's shot text."
+  },
+  "P5:73a": {
+   "verdict": "KEEP",
+   "take": "t01",
+   "silent_sha256": "ddcb8bd4bacd40308573137b8ba841b8cd8b47355972ce9c08bae09c8b8cf7d1",
+   "use_s": 4.97,
+   "use_seconds": [
+    0.0,
+    4.97
+   ],
+   "clean_s": [
+    0,
+    5.0
+   ],
+   "notes": "Dim hall under the stands with a tall graphite stack in wooden scaffolding and a few lamps, no people; slow, stable push in, with no flicker or morphing."
+  },
+  "P5:73b": {
+   "verdict": "KEEP",
+   "take": "t01",
+   "silent_sha256": "eb22f1be7a857814dffe0a6461b84e94fa6e7de438ea0e3df6f61785209ad077",
+   "use_s": 5.53,
+   "use_seconds": [
+    0.0,
+    5.53
+   ],
+   "clean_s": [
+    0,
+    5.5
+   ],
+   "notes": "Close-up of a period wooden instrument panel beside stacked graphite blocks; the needle on a blank dial (ticks only, no numbers) sweeps slowly and the panel stays consistent through 5.5 s."
+  },
+  "P5:73c": {
+   "verdict": "KEEP",
+   "take": "t01",
+   "silent_sha256": "afc35433d43c1f8b5274145242e816bc14a08ad6bfc6c189dafec0a851a32c2a",
+   "use_s": 2.96,
+   "use_seconds": [
+    0.0,
+    2.96
+   ],
+   "clean_s": [
+    0,
+    3.0
+   ],
+   "notes": "Snowy stone stadium exterior with one glowing window and 1940s cars; a smooth push with stable structure and cars, and no people."
+  },
+  "P5:73c2": {
+   "verdict": "KEEP",
+   "take": "t01",
+   "silent_sha256": "f8293f420da72eb1134c2af14a4ce8d90e987ac96611e55028397eae3bd66465",
+   "use_s": 5.015,
+   "use_seconds": [
+    0.0,
+    5.015
+   ],
+   "clean_s": [
+    0,
+    5.0
+   ],
+   "notes": "Low-angle slow tilt up a scaffolded graphite stack under hanging lamps in an arched hall, no people; the lamps and stack hold position and shape across 5 s."
+  }
+ },
+ "supersedes": "CLIP_DECISIONS_v01.json (J6882, PR #1291)",
+ "fix_rows": [
+  "P2:25b",
+  "P3:48a"
+ ]
+}
