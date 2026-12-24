@@ -1,0 +1,4066 @@
+{
+ "film": "011",
+ "plan_version": "v06b_j5678",
+ "job": "J5678",
+ "title": "Anesthesia: The Day Surgery Stopped Hurting",
+ "title_b": "What Surgery Was Like Before Anesthesia",
+ "status": "retimed_plan_all_rows_bound_ready_for_j5669_independent_acceptance",
+ "picture_pass": false,
+ "assembly_release": false,
+ "j4643_held": true,
+ "j4644_held": true,
+ "ben_final_watch_stands": true,
+ "spend_gbp": 0,
+ "credits_used": 0,
+ "generation_authorized": false,
+ "delta_s": -13.92,
+ "vo_derivative": {
+  "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/02_Voiceover/J5678/hos_011_vo_v02_j5678.wav",
+  "sha256": "abb6d94bf8ac8755418b96290a7883f84dfb815885046d8297431e6040c7fbad",
+  "duration_s": 518.8,
+  "film_end_s": 521.38,
+  "end_card_hold_s": 2.58,
+  "original_vo_sha256": "d873f1d0c9158087fd61ce0b9f53de985055d778cd58b8df70c67c0701300ae2",
+  "accepted_take02_sha256": "c75ed10af4fd3e480ed797142fb034be160414623c2ad6fcf4587c2f53728204",
+  "downstream_tail_pcm_sha256": "12a4bb119b4f7e4bfea837ea662ebfb01ef81e587a1c1973a7f85bcec78dd5e4"
+ },
+ "input_hashes": {
+  "01_Script/surgery_script_master_v02.md": "f304d0e838145604dd693d47dfbc59cc6509ceefca5eaba91afa09109fc7c2f7",
+  "01_Script/surgery_script_master_v06.md": "22132052397dc2d31388b9bdf7f9b1b02086a2c1708cf3203c76732498191727",
+  "07_Edit-Project/PICTURE_PLAN_v03.json": "df11c9e00116c7a44390535e0fb569f682735d3f8ed7206ed45926f768ee7238",
+  "07_Edit-Project/PICTURE_PLAN_v05.json": "5f17b3676b264acf7ba13d591c376652864a97736cd2daf102552eeaf6d01726",
+  "07_Edit-Project/ASSEMBLY_PRESERVED_SET_v03.json": "7bc01f5f0b4f85abbe5a9d0059f1071a3e6d2f92ad1d68a58404bb427ae15cc2",
+  "07_Edit-Project/OVERLAY_CUE_SCHEDULE_v04.json": "93097866cc8847e80d71ded3f90b76595fefc23ab3ab6e23678ff33ca7dcc421",
+  "07_Edit-Project/J5668_clips_v01/FINAL_38ROW_DELIVERABLES_v01.json": "235fa60d4923ba82589176a28ce6e8545c3f01e60818a33f60568abd1c988d0a",
+  "07_Edit-Project/J5678_retime_v02/OPENING_GRAPHICS_MANIFEST_v06.json": "8250d9fbec808e84472bee8ea662627f7331d1961d1e4fbaf8901d5646ca524b",
+  "07_Edit-Project/J5678_retime_v02/PICTURE_PLAN_v06_j5678.json": "cdef1a7938a61009cfcaa621e67e277edad399654a4273d1dce0346a923ac2af",
+  "07_Edit-Project/J7016_opening_plates_v01/J7016_OPENING_PLATES_MANIFEST_v01.json": "60f38e57d7ed58af40e2b10526b16f2df11daa835750007fb4ff5cf45e2848a8",
+  "07_Edit-Project/J5678_retime_v02/OVERLAY_CUE_SCHEDULE_v05_j5678.json": "c4bfd46a3afa74ebe16f348489b0caa8ed3d870309cce4632e0d98bd602d6418"
+ },
+ "counts": {
+  "total_rows": 89,
+  "opening_rows_total": 14,
+  "opening_rows_bound_verified": 14,
+  "opening_rows_missing_chief_scope": 0,
+  "downstream_rows_total": 75,
+  "downstream_rows_bound_verified": 75,
+  "downstream_preserved_j6252": 23,
+  "downstream_corrected_j5668": 32,
+  "downstream_keep_j4643": 20,
+  "total_bound_verified": 89,
+  "distinct_bound_hashes": 89,
+  "word_splits": 0,
+  "max_row_duration_s": 8.0,
+  "opening_rows_j7016_route_b": 7
+ },
+ "parts": [
+  {
+   "part": 1,
+   "title": "The Race Against Pain",
+   "old_in_s": 0.0,
+   "old_out_s": 86.8,
+   "in_s": 0.0,
+   "out_s": 72.88,
+   "duration_s": 72.88,
+   "rows": 14
+  },
+  {
+   "part": 2,
+   "title": "A Gas That Made People Laugh",
+   "old_in_s": 86.8,
+   "old_out_s": 175.66,
+   "in_s": 72.88,
+   "out_s": 161.74,
+   "duration_s": 88.86,
+   "rows": 15
+  },
+  {
+   "part": 3,
+   "title": "This Is No Humbug",
+   "old_in_s": 175.66,
+   "old_out_s": 271.88,
+   "in_s": 161.74,
+   "out_s": 257.96,
+   "duration_s": 96.22,
+   "rows": 15
+  },
+  {
+   "part": 4,
+   "title": "The Fight Over Who Was First",
+   "old_in_s": 271.88,
+   "old_out_s": 366.26,
+   "in_s": 257.96,
+   "out_s": 352.34,
+   "duration_s": 94.38,
+   "rows": 17
+  },
+  {
+   "part": 5,
+   "title": "Across the Ocean",
+   "old_in_s": 366.26,
+   "old_out_s": 535.3,
+   "in_s": 352.34,
+   "out_s": 521.38,
+   "duration_s": 169.04,
+   "rows": 28
+  }
+ ],
+ "old_to_new_mapping": {
+  "original_row_count": 93,
+  "new_row_count": 89,
+  "part01_mapping": [
+   {
+    "old_row_id": "P1:01a",
+    "old_window_s": [
+     0.0,
+     3.16
+    ],
+    "disposition": "RETIRED_POCKET_WATCH_BANNED_BY_V06",
+    "new_row_id": null
+   },
+   {
+    "old_row_id": "P1:01b",
+    "old_window_s": [
+     3.16,
+     6.34
+    ],
+    "disposition": "REUSED_CLEARED_IN_NEW_OPENING",
+    "new_row_id": "P1:03"
+   },
+   {
+    "old_row_id": "P1:02a",
+    "old_window_s": [
+     6.34,
+     10.98
+    ],
+    "disposition": "RETIRED_POCKET_WATCH_BANNED_BY_V06",
+    "new_row_id": null
+   },
+   {
+    "old_row_id": "P1:02b",
+    "old_window_s": [
+     10.98,
+     14.28
+    ],
+    "disposition": "REUSED_CLEARED_IN_NEW_OPENING",
+    "new_row_id": "P1:05"
+   },
+   {
+    "old_row_id": "P1:03a",
+    "old_window_s": [
+     14.28,
+     18.62
+    ],
+    "disposition": "REUSED_CLEARED_IN_NEW_OPENING",
+    "new_row_id": "P1:06"
+   },
+   {
+    "old_row_id": "P1:03b",
+    "old_window_s": [
+     18.62,
+     22.8
+    ],
+    "disposition": "RETIRED_POCKET_WATCH_BANNED_BY_V06",
+    "new_row_id": null
+   },
+   {
+    "old_row_id": "P1:04a",
+    "old_window_s": [
+     22.8,
+     26.78
+    ],
+    "disposition": "REJECTED_J4643_SUPERSEDED_BY_J5663",
+    "new_row_id": null
+   },
+   {
+    "old_row_id": "P1:04b_cg_stopwatch_scale",
+    "old_window_s": [
+     26.78,
+     29.1
+    ],
+    "disposition": "RETIRED_STOPWATCH_GRAPHIC_REMOVED_IN_V06",
+    "new_row_id": null
+   },
+   {
+    "old_row_id": "P1:05a",
+    "old_window_s": [
+     29.1,
+     35.8
+    ],
+    "disposition": "REUSED_CLEARED_AS_ANSWER_IMAGE_BY_5S",
+    "new_row_id": "P1:01"
+   },
+   {
+    "old_row_id": "P1:05b",
+    "old_window_s": [
+     35.8,
+     40.5
+    ],
+    "disposition": "REJECTED_J4643_SUPERSEDED_BY_J5663",
+    "new_row_id": null
+   },
+   {
+    "old_row_id": "P1:06a",
+    "old_window_s": [
+     40.5,
+     47.4
+    ],
+    "disposition": "REJECTED_J4643_SUPERSEDED_BY_J5663",
+    "new_row_id": null
+   },
+   {
+    "old_row_id": "P1:07a_cg_three_chapters_map",
+    "old_window_s": [
+     47.4,
+     52.89
+    ],
+    "disposition": "REBUILT_AS_P1:02_cg_promise_PROVISIONAL_RETAINED",
+    "new_row_id": "P1:02_cg_promise"
+   },
+   {
+    "old_row_id": "P1:07b",
+    "old_window_s": [
+     52.89,
+     59.5
+    ],
+    "disposition": "CHIEF_CHECK_SUPERSEDED_BY_J5663",
+    "new_row_id": null
+   },
+   {
+    "old_row_id": "P1:08a",
+    "old_window_s": [
+     59.5,
+     66.4
+    ],
+    "disposition": "RETAINED_CLEARED_UNUSED_IN_V06",
+    "new_row_id": null
+   },
+   {
+    "old_row_id": "P1:08b",
+    "old_window_s": [
+     66.4,
+     72.0
+    ],
+    "disposition": "REUSED_CLEARED_IN_NEW_OPENING",
+    "new_row_id": "P1:04"
+   },
+   {
+    "old_row_id": "P1:09a",
+    "old_window_s": [
+     72.0,
+     78.2
+    ],
+    "disposition": "REJECTED_J4643_SUPERSEDED_BY_J5663",
+    "new_row_id": null
+   },
+   {
+    "old_row_id": "P1:09b",
+    "old_window_s": [
+     78.2,
+     81.68
+    ],
+    "disposition": "REUSED_PRESERVED_J2659_OVERRIDE",
+    "new_row_id": "P1:12"
+   },
+   {
+    "old_row_id": "P1:09c",
+    "old_window_s": [
+     81.68,
+     86.8
+    ],
+    "disposition": "REJECTED_J4643_SUPERSEDED_BY_J5663",
+    "new_row_id": null
+   }
+  ],
+  "downstream_mapping": [
+   {
+    "row_id": "P2:01_card_p02",
+    "old_window_s": [
+     86.8,
+     89.77
+    ],
+    "new_window_s": [
+     72.88,
+     75.85
+    ],
+    "delta_s": -13.92,
+    "source_window_preserved": true
+   },
+   {
+    "row_id": "P2:02a",
+    "old_window_s": [
+     89.77,
+     95.2
+    ],
+    "new_window_s": [
+     75.85,
+     81.28
+    ],
+    "delta_s": -13.92,
+    "source_window_preserved": true
+   },
+   {
+    "row_id": "P2:02b",
+    "old_window_s": [
+     95.2,
+     101.8
+    ],
+    "new_window_s": [
+     81.28,
+     87.88
+    ],
+    "delta_s": -13.92,
+    "source_window_preserved": true
+   },
+   {
+    "row_id": "P2:03a",
+    "old_window_s": [
+     101.8,
+     108.5
+    ],
+    "new_window_s": [
+     87.88,
+     94.58
+    ],
+    "delta_s": -13.92,
+    "source_window_preserved": true
+   },
+   {
+    "row_id": "P2:04a_arch_davy_1800",
+    "old_window_s": [
+     108.5,
+     113.5
+    ],
+    "new_window_s": [
+     94.58,
+     99.58
+    ],
+    "delta_s": -13.92,
+    "source_window_preserved": true
+   },
+   {
+    "row_id": "P2:04b",
+    "old_window_s": [
+     113.5,
+     121.2
+    ],
+    "new_window_s": [
+     99.58,
+     107.28
+    ],
+    "delta_s": -13.92,
+    "source_window_preserved": true
+   },
+   {
+    "row_id": "P2:05a_arch_laughing_gas_broadside",
+    "old_window_s": [
+     121.2,
+     125.76
+    ],
+    "new_window_s": [
+     107.28,
+     111.84
+    ],
+    "delta_s": -13.92,
+    "source_window_preserved": true
+   },
+   {
+    "row_id": "P2:05b",
+    "old_window_s": [
+     125.76,
+     133.3
+    ],
+    "new_window_s": [
+     111.84,
+     119.38
+    ],
+    "delta_s": -13.92,
+    "source_window_preserved": true
+   },
+   {
+    "row_id": "P2:06a",
+    "old_window_s": [
+     133.3,
+     139.52
+    ],
+    "new_window_s": [
+     119.38,
+     125.6
+    ],
+    "delta_s": -13.92,
+    "source_window_preserved": true
+   },
+   {
+    "row_id": "P2:07a",
+    "old_window_s": [
+     139.52,
+     147.5
+    ],
+    "new_window_s": [
+     125.6,
+     133.58
+    ],
+    "delta_s": -13.92,
+    "source_window_preserved": true
+   },
+   {
+    "row_id": "P2:07b_cg_timeline_42yr",
+    "old_window_s": [
+     147.5,
+     154.9
+    ],
+    "new_window_s": [
+     133.58,
+     140.98
+    ],
+    "delta_s": -13.92,
+    "source_window_preserved": true
+   },
+   {
+    "row_id": "P2:08a",
+    "old_window_s": [
+     154.9,
+     162.5
+    ],
+    "new_window_s": [
+     140.98,
+     148.58
+    ],
+    "delta_s": -13.92,
+    "source_window_preserved": true
+   },
+   {
+    "row_id": "P2:09a",
+    "old_window_s": [
+     162.5,
+     166.14
+    ],
+    "new_window_s": [
+     148.58,
+     152.22
+    ],
+    "delta_s": -13.92,
+    "source_window_preserved": true
+   },
+   {
+    "row_id": "P2:09b_arch_long_1849",
+    "old_window_s": [
+     166.14,
+     173.13
+    ],
+    "new_window_s": [
+     152.22,
+     159.21
+    ],
+    "delta_s": -13.92,
+    "source_window_preserved": true
+   },
+   {
+    "row_id": "P2:10a",
+    "old_window_s": [
+     173.13,
+     175.66
+    ],
+    "new_window_s": [
+     159.21,
+     161.74
+    ],
+    "delta_s": -13.92,
+    "source_window_preserved": true
+   },
+   {
+    "row_id": "P3:01_card_p03",
+    "old_window_s": [
+     175.66,
+     178.08
+    ],
+    "new_window_s": [
+     161.74,
+     164.16
+    ],
+    "delta_s": -13.92,
+    "source_window_preserved": true
+   },
+   {
+    "row_id": "P3:02a",
+    "old_window_s": [
+     178.08,
+     184.6
+    ],
+    "new_window_s": [
+     164.16,
+     170.68
+    ],
+    "delta_s": -13.92,
+    "source_window_preserved": true
+   },
+   {
+    "row_id": "P3:03a",
+    "old_window_s": [
+     184.6,
+     190.5
+    ],
+    "new_window_s": [
+     170.68,
+     176.58
+    ],
+    "delta_s": -13.92,
+    "source_window_preserved": true
+   },
+   {
+    "row_id": "P3:03b",
+    "old_window_s": [
+     190.5,
+     195.08
+    ],
+    "new_window_s": [
+     176.58,
+     181.16
+    ],
+    "delta_s": -13.92,
+    "source_window_preserved": true
+   },
+   {
+    "row_id": "P3:04a",
+    "old_window_s": [
+     195.08,
+     202.74
+    ],
+    "new_window_s": [
+     181.16,
+     188.82
+    ],
+    "delta_s": -13.92,
+    "source_window_preserved": true
+   },
+   {
+    "row_id": "P3:04b",
+    "old_window_s": [
+     202.74,
+     210.7
+    ],
+    "new_window_s": [
+     188.82,
+     196.78
+    ],
+    "delta_s": -13.92,
+    "source_window_preserved": true
+   },
+   {
+    "row_id": "P3:05a",
+    "old_window_s": [
+     210.7,
+     218.7
+    ],
+    "new_window_s": [
+     196.78,
+     204.78
+    ],
+    "delta_s": -13.92,
+    "source_window_preserved": true
+   },
+   {
+    "row_id": "P3:05b",
+    "old_window_s": [
+     218.7,
+     226.68
+    ],
+    "new_window_s": [
+     204.78,
+     212.76
+    ],
+    "delta_s": -13.92,
+    "source_window_preserved": true
+   },
+   {
+    "row_id": "P3:06a",
+    "old_window_s": [
+     226.68,
+     231.89
+    ],
+    "new_window_s": [
+     212.76,
+     217.97
+    ],
+    "delta_s": -13.92,
+    "source_window_preserved": true
+   },
+   {
+    "row_id": "P3:06b",
+    "old_window_s": [
+     231.89,
+     238.97
+    ],
+    "new_window_s": [
+     217.97,
+     225.05
+    ],
+    "delta_s": -13.92,
+    "source_window_preserved": true
+   },
+   {
+    "row_id": "P3:07a",
+    "old_window_s": [
+     238.97,
+     244.08
+    ],
+    "new_window_s": [
+     225.05,
+     230.16
+    ],
+    "delta_s": -13.92,
+    "source_window_preserved": true
+   },
+   {
+    "row_id": "P3:08a",
+    "old_window_s": [
+     244.08,
+     250.86
+    ],
+    "new_window_s": [
+     230.16,
+     236.94
+    ],
+    "delta_s": -13.92,
+    "source_window_preserved": true
+   },
+   {
+    "row_id": "P3:08b",
+    "old_window_s": [
+     250.86,
+     258.5
+    ],
+    "new_window_s": [
+     236.94,
+     244.58
+    ],
+    "delta_s": -13.92,
+    "source_window_preserved": true
+   },
+   {
+    "row_id": "P3:09a_arch_ether_dome_1847",
+    "old_window_s": [
+     258.5,
+     263.97
+    ],
+    "new_window_s": [
+     244.58,
+     250.05
+    ],
+    "delta_s": -13.92,
+    "source_window_preserved": true
+   },
+   {
+    "row_id": "P3:10a",
+    "old_window_s": [
+     263.97,
+     271.88
+    ],
+    "new_window_s": [
+     250.05,
+     257.96
+    ],
+    "delta_s": -13.92,
+    "source_window_preserved": true
+   },
+   {
+    "row_id": "P4:01_card_p04",
+    "old_window_s": [
+     271.88,
+     275.46
+    ],
+    "new_window_s": [
+     257.96,
+     261.54
+    ],
+    "delta_s": -13.92,
+    "source_window_preserved": true
+   },
+   {
+    "row_id": "P4:02a",
+    "old_window_s": [
+     275.46,
+     281.36
+    ],
+    "new_window_s": [
+     261.54,
+     267.44
+    ],
+    "delta_s": -13.92,
+    "source_window_preserved": true
+   },
+   {
+    "row_id": "P4:02b",
+    "old_window_s": [
+     281.36,
+     285.86
+    ],
+    "new_window_s": [
+     267.44,
+     271.94
+    ],
+    "delta_s": -13.92,
+    "source_window_preserved": true
+   },
+   {
+    "row_id": "P4:03a_arch_letheon_patent",
+    "old_window_s": [
+     285.86,
+     290.58
+    ],
+    "new_window_s": [
+     271.94,
+     276.66
+    ],
+    "delta_s": -13.92,
+    "source_window_preserved": true
+   },
+   {
+    "row_id": "P4:03b",
+    "old_window_s": [
+     290.58,
+     297.5
+    ],
+    "new_window_s": [
+     276.66,
+     283.58
+    ],
+    "delta_s": -13.92,
+    "source_window_preserved": true
+   },
+   {
+    "row_id": "P4:04a",
+    "old_window_s": [
+     297.5,
+     304.8
+    ],
+    "new_window_s": [
+     283.58,
+     290.88
+    ],
+    "delta_s": -13.92,
+    "source_window_preserved": true
+   },
+   {
+    "row_id": "P4:04b",
+    "old_window_s": [
+     304.8,
+     309.2
+    ],
+    "new_window_s": [
+     290.88,
+     295.28
+    ],
+    "delta_s": -13.92,
+    "source_window_preserved": true
+   },
+   {
+    "row_id": "P4:04c_cg_anesthesia_etymology",
+    "old_window_s": [
+     309.2,
+     314.5
+    ],
+    "new_window_s": [
+     295.28,
+     300.58
+    ],
+    "delta_s": -13.92,
+    "source_window_preserved": true
+   },
+   {
+    "row_id": "P4:05a",
+    "old_window_s": [
+     314.5,
+     319.5
+    ],
+    "new_window_s": [
+     300.58,
+     305.58
+    ],
+    "delta_s": -13.92,
+    "source_window_preserved": true
+   },
+   {
+    "row_id": "P4:05b",
+    "old_window_s": [
+     319.5,
+     326.94
+    ],
+    "new_window_s": [
+     305.58,
+     313.02
+    ],
+    "delta_s": -13.92,
+    "source_window_preserved": true
+   },
+   {
+    "row_id": "P4:06a_cg_master_timeline",
+    "old_window_s": [
+     326.94,
+     333.9
+    ],
+    "new_window_s": [
+     313.02,
+     319.98
+    ],
+    "delta_s": -13.92,
+    "source_window_preserved": true
+   },
+   {
+    "row_id": "P4:07a",
+    "old_window_s": [
+     333.9,
+     339.25
+    ],
+    "new_window_s": [
+     319.98,
+     325.33
+    ],
+    "delta_s": -13.92,
+    "source_window_preserved": true
+   },
+   {
+    "row_id": "P4:07b",
+    "old_window_s": [
+     339.25,
+     342.44
+    ],
+    "new_window_s": [
+     325.33,
+     328.52
+    ],
+    "delta_s": -13.92,
+    "source_window_preserved": true
+   },
+   {
+    "row_id": "P4:08a",
+    "old_window_s": [
+     342.44,
+     349.5
+    ],
+    "new_window_s": [
+     328.52,
+     335.58
+    ],
+    "delta_s": -13.92,
+    "source_window_preserved": true
+   },
+   {
+    "row_id": "P4:08b_arch_ether_monument",
+    "old_window_s": [
+     349.5,
+     354.8
+    ],
+    "new_window_s": [
+     335.58,
+     340.88
+    ],
+    "delta_s": -13.92,
+    "source_window_preserved": true
+   },
+   {
+    "row_id": "P4:09a",
+    "old_window_s": [
+     354.8,
+     360.2
+    ],
+    "new_window_s": [
+     340.88,
+     346.28
+    ],
+    "delta_s": -13.92,
+    "source_window_preserved": true
+   },
+   {
+    "row_id": "P4:09b",
+    "old_window_s": [
+     360.2,
+     366.26
+    ],
+    "new_window_s": [
+     346.28,
+     352.34
+    ],
+    "delta_s": -13.92,
+    "source_window_preserved": true
+   },
+   {
+    "row_id": "P5:01_card_p05",
+    "old_window_s": [
+     366.26,
+     371.03
+    ],
+    "new_window_s": [
+     352.34,
+     357.11
+    ],
+    "delta_s": -13.92,
+    "source_window_preserved": true
+   },
+   {
+    "row_id": "P5:02a",
+    "old_window_s": [
+     371.03,
+     374.8
+    ],
+    "new_window_s": [
+     357.11,
+     360.88
+    ],
+    "delta_s": -13.92,
+    "source_window_preserved": true
+   },
+   {
+    "row_id": "P5:02b",
+    "old_window_s": [
+     374.8,
+     379.84
+    ],
+    "new_window_s": [
+     360.88,
+     365.92
+    ],
+    "delta_s": -13.92,
+    "source_window_preserved": true
+   },
+   {
+    "row_id": "P5:03a_arch_squire_inhaler_1846",
+    "old_window_s": [
+     379.84,
+     387.8
+    ],
+    "new_window_s": [
+     365.92,
+     373.88
+    ],
+    "delta_s": -13.92,
+    "source_window_preserved": true
+   },
+   {
+    "row_id": "P5:03b",
+    "old_window_s": [
+     387.8,
+     395.2
+    ],
+    "new_window_s": [
+     373.88,
+     381.28
+    ],
+    "delta_s": -13.92,
+    "source_window_preserved": true
+   },
+   {
+    "row_id": "P5:04a",
+    "old_window_s": [
+     395.2,
+     401.96
+    ],
+    "new_window_s": [
+     381.28,
+     388.04
+    ],
+    "delta_s": -13.92,
+    "source_window_preserved": true
+   },
+   {
+    "row_id": "P5:04b",
+    "old_window_s": [
+     401.96,
+     409.5
+    ],
+    "new_window_s": [
+     388.04,
+     395.58
+    ],
+    "delta_s": -13.92,
+    "source_window_preserved": true
+   },
+   {
+    "row_id": "P5:05a",
+    "old_window_s": [
+     409.5,
+     415.48
+    ],
+    "new_window_s": [
+     395.58,
+     401.56
+    ],
+    "delta_s": -13.92,
+    "source_window_preserved": true
+   },
+   {
+    "row_id": "P5:05b",
+    "old_window_s": [
+     415.48,
+     420.5
+    ],
+    "new_window_s": [
+     401.56,
+     406.58
+    ],
+    "delta_s": -13.92,
+    "source_window_preserved": true
+   },
+   {
+    "row_id": "P5:06a_arch_simpson_1847",
+    "old_window_s": [
+     420.5,
+     426.8
+    ],
+    "new_window_s": [
+     406.58,
+     412.88
+    ],
+    "delta_s": -13.92,
+    "source_window_preserved": true
+   },
+   {
+    "row_id": "P5:06b",
+    "old_window_s": [
+     426.8,
+     429.63
+    ],
+    "new_window_s": [
+     412.88,
+     415.71
+    ],
+    "delta_s": -13.92,
+    "source_window_preserved": true
+   },
+   {
+    "row_id": "P5:07a_arch_snow_chloroform_1858",
+    "old_window_s": [
+     429.63,
+     437.6
+    ],
+    "new_window_s": [
+     415.71,
+     423.68
+    ],
+    "delta_s": -13.92,
+    "source_window_preserved": true
+   },
+   {
+    "row_id": "P5:07b",
+    "old_window_s": [
+     437.6,
+     444.14
+    ],
+    "new_window_s": [
+     423.68,
+     430.22
+    ],
+    "delta_s": -13.92,
+    "source_window_preserved": true
+   },
+   {
+    "row_id": "P5:08a",
+    "old_window_s": [
+     444.14,
+     451.8
+    ],
+    "new_window_s": [
+     430.22,
+     437.88
+    ],
+    "delta_s": -13.92,
+    "source_window_preserved": true
+   },
+   {
+    "row_id": "P5:09a",
+    "old_window_s": [
+     451.8,
+     458.5
+    ],
+    "new_window_s": [
+     437.88,
+     444.58
+    ],
+    "delta_s": -13.92,
+    "source_window_preserved": true
+   },
+   {
+    "row_id": "P5:09b_cg_safety_stadium",
+    "old_window_s": [
+     458.5,
+     465.74
+    ],
+    "new_window_s": [
+     444.58,
+     451.82
+    ],
+    "delta_s": -13.92,
+    "source_window_preserved": true
+   },
+   {
+    "row_id": "P5:10a",
+    "old_window_s": [
+     465.74,
+     473.6
+    ],
+    "new_window_s": [
+     451.82,
+     459.68
+    ],
+    "delta_s": -13.92,
+    "source_window_preserved": true
+   },
+   {
+    "row_id": "P5:11a",
+    "old_window_s": [
+     473.6,
+     481.2
+    ],
+    "new_window_s": [
+     459.68,
+     467.28
+    ],
+    "delta_s": -13.92,
+    "source_window_preserved": true
+   },
+   {
+    "row_id": "P5:11b",
+    "old_window_s": [
+     481.2,
+     486.81
+    ],
+    "new_window_s": [
+     467.28,
+     472.89
+    ],
+    "delta_s": -13.92,
+    "source_window_preserved": true
+   },
+   {
+    "row_id": "P5:12a_cg_anesthetist_monitor",
+    "old_window_s": [
+     486.81,
+     491.2
+    ],
+    "new_window_s": [
+     472.89,
+     477.28
+    ],
+    "delta_s": -13.92,
+    "source_window_preserved": true
+   },
+   {
+    "row_id": "P5:13a",
+    "old_window_s": [
+     491.2,
+     497.05
+    ],
+    "new_window_s": [
+     477.28,
+     483.13
+    ],
+    "delta_s": -13.92,
+    "source_window_preserved": true
+   },
+   {
+    "row_id": "P5:13b",
+    "old_window_s": [
+     497.05,
+     502.55
+    ],
+    "new_window_s": [
+     483.13,
+     488.63
+    ],
+    "delta_s": -13.92,
+    "source_window_preserved": true
+   },
+   {
+    "row_id": "P5:14a",
+    "old_window_s": [
+     502.55,
+     510.34
+    ],
+    "new_window_s": [
+     488.63,
+     496.42
+    ],
+    "delta_s": -13.92,
+    "source_window_preserved": true
+   },
+   {
+    "row_id": "P5:14b",
+    "old_window_s": [
+     510.34,
+     516.5
+    ],
+    "new_window_s": [
+     496.42,
+     502.58
+    ],
+    "delta_s": -13.92,
+    "source_window_preserved": true
+   },
+   {
+    "row_id": "P5:15a",
+    "old_window_s": [
+     516.5,
+     524.2
+    ],
+    "new_window_s": [
+     502.58,
+     510.28
+    ],
+    "delta_s": -13.92,
+    "source_window_preserved": true
+   },
+   {
+    "row_id": "P5:16a",
+    "old_window_s": [
+     524.2,
+     528.2
+    ],
+    "new_window_s": [
+     510.28,
+     514.28
+    ],
+    "delta_s": -13.92,
+    "source_window_preserved": true
+   },
+   {
+    "row_id": "P5:16b_closing_watch_and_globe",
+    "old_window_s": [
+     528.2,
+     532.72
+    ],
+    "new_window_s": [
+     514.28,
+     518.8
+    ],
+    "delta_s": -13.92,
+    "source_window_preserved": true
+   },
+   {
+    "row_id": "P5:17_cream_end_card",
+    "old_window_s": [
+     532.72,
+     535.3
+    ],
+    "new_window_s": [
+     518.8,
+     521.38
+    ],
+    "delta_s": -13.92,
+    "source_window_preserved": true
+   }
+  ]
+ },
+ "rows": [
+  {
+   "row_id": "P1:01",
+   "part": 1,
+   "in_s": 0.0,
+   "out_s": 4.2,
+   "duration_s": 4.2,
+   "old_row_id": "P1:05a",
+   "vo_excerpt": "How did anesthesia change surgery from a race against pain?",
+   "milestone": "ANSWER IMAGE <= 5 s (frame 0) + TITLE QUESTION <= 8 s (ends 3.88 s)",
+   "asset_kind": "j4643_keep_reused_opening",
+   "asset_status": "BOUND_VERIFIED_FOR_J5669",
+   "media": {
+    "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P1_05a_t01.mp4",
+    "sha256": "f26d00bd066741bf766575fd67410e914c31b7d59cbba477c7dd9b794f3d9313",
+    "source_window_s": [
+     0.0,
+     4.2
+    ],
+    "bytes": 904922,
+    "width": 1280,
+    "height": 720,
+    "fps_raw": "24/1",
+    "fps": 24.0,
+    "frames": 192,
+    "duration_s": 8.0,
+    "audio_streams": 0
+   },
+   "j5669_note": "Reuses J4643 KEEP_RECOMMENDED_STILLS_ONLY P1_05a_t01.mp4 (0.00-4.20 s of 8.00 s): two-necked glass ether globe with internal sponge held to young patient's mouth in domed wooden Boston operating theatre, tiered observers behind, eyes closing, zero generated writing, zero visible vapour. Note for J5669/Chief: script VISUAL MUST 0:00 also mentioned a white-haired surgeon standing beside the patient; P1_05a frames Morton, Abbott and the gallery without Warren in frame."
+  },
+  {
+   "row_id": "P1:02_cg_promise",
+   "part": 1,
+   "in_s": 4.2,
+   "out_s": 10.4,
+   "duration_s": 6.2,
+   "old_row_id": "P1:07a_cg_three_chapters_map",
+   "vo_excerpt": "Follow the gas, the country doctor, and the demonstration that made other surgeons take notice.",
+   "milestone": "PROMISE <= 15 s (ends 9.92 s); no label before 5.00 s",
+   "asset_kind": "rebuilt_code_graphic_j5678",
+   "asset_status": "BOUND_VERIFIED_FOR_J5669",
+   "media": {
+    "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J5678_graphics_v06/P1_02_cg_promise_v01.mp4",
+    "sha256": "86287fa3fba6e373fdcd6be1f107dc5d4eeb93c7b62a50eec631f078674089dd",
+    "source_window_s": [
+     0.0,
+     6.2
+    ],
+    "bytes": 474351,
+    "width": 1920,
+    "height": 1080,
+    "fps_raw": "30/1",
+    "fps": 30.0,
+    "frames": 186,
+    "duration_s": 6.2,
+    "audio_streams": 0
+   },
+   "j5669_note": "Rebuilt house code graphic per J5663 DECISION ('Rebuild or omit P1:07a in the new opening according to the accepted script/VO; retain the files'). GBP 0 / 0 credits; J5842 smooth walnut + parchment cartographic style; 3 spoken labels >= 5.00 s, one at a time."
+  },
+  {
+   "row_id": "P1:03",
+   "part": 1,
+   "in_s": 10.4,
+   "out_s": 14.2,
+   "duration_s": 3.8,
+   "old_row_id": "P1:01b",
+   "vo_excerpt": "Before 1846 in Europe and America,",
+   "milestone": "Pre-1846 before-state (Europe & America scope)",
+   "asset_kind": "j4643_keep_reused_opening",
+   "asset_status": "BOUND_VERIFIED_FOR_J5669",
+   "media": {
+    "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P1_01b_t01.mp4",
+    "sha256": "a702ed751f711095200ffae98a2a3410d063da2c0c67a029a477924ae5be2dc3",
+    "source_window_s": [
+     0.0,
+     3.8
+    ],
+    "bytes": 2339880,
+    "width": 1280,
+    "height": 720,
+    "fps_raw": "24/1",
+    "fps": 24.0,
+    "frames": 190,
+    "duration_s": 7.916667,
+    "audio_streams": 0
+   },
+   "j5669_note": "Reuses J4643 KEEP P1_01b_t01.mp4 (empty strapped oak operating chair & surgical case)."
+  },
+  {
+   "row_id": "P1:04",
+   "part": 1,
+   "in_s": 14.2,
+   "out_s": 18.8,
+   "duration_s": 4.6,
+   "old_row_id": "P1:08b",
+   "vo_excerpt": "you'd likely stay awake, held still, feeling the cut.",
+   "milestone": "Lived awake-surgery stakes",
+   "asset_kind": "j4643_keep_reused_opening",
+   "asset_status": "BOUND_VERIFIED_FOR_J5669",
+   "media": {
+    "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P1_08b_t01.mp4",
+    "sha256": "1c3c6e3345094347d3e50b1fb0a5977efc6d42babe88054535238592963181f3",
+    "source_window_s": [
+     0.0,
+     4.6
+    ],
+    "bytes": 1796595,
+    "width": 1280,
+    "height": 720,
+    "fps_raw": "24/1",
+    "fps": 24.0,
+    "frames": 192,
+    "duration_s": 8.0,
+    "audio_streams": 0
+   },
+   "j5669_note": "Reuses J4643 KEEP P1_08b_t01.mp4 (orderlies bracing oak chair arms beside amber spirit glass)."
+  },
+  {
+   "row_id": "P1:05",
+   "part": 1,
+   "in_s": 18.8,
+   "out_s": 22.42,
+   "duration_s": 3.62,
+   "old_row_id": "P1:02b",
+   "vo_excerpt": "What would you want from your surgeon? Speed.",
+   "milestone": "STAKES <= 25 s ('Speed.' ends 22.14 s)",
+   "asset_kind": "j4643_keep_reused_opening",
+   "asset_status": "BOUND_VERIFIED_FOR_J5669",
+   "media": {
+    "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P1_02b_t01.mp4",
+    "sha256": "f1fea78e6c57ddb31f4d86c1ec41599283cddb98282d109bb03e051c174f5433",
+    "source_window_s": [
+     0.0,
+     3.62
+    ],
+    "bytes": 2265507,
+    "width": 1280,
+    "height": 720,
+    "fps_raw": "24/1",
+    "fps": 24.0,
+    "frames": 192,
+    "duration_s": 8.0,
+    "audio_streams": 0
+   },
+   "j5669_note": "Reuses J4643 KEEP P1_02b_t01.mp4 (seated awake patient + assistant bottle/cup/bite-strap)."
+  },
+  {
+   "row_id": "P1:06",
+   "part": 1,
+   "in_s": 22.42,
+   "out_s": 30.28,
+   "duration_s": 7.86,
+   "old_row_id": "P1:03a",
+   "vo_excerpt": "In London, Robert Liston taught students why. Operate as quickly as you can with as little pain as possible.",
+   "milestone": "FIRST CONCRETE FACT < 45 s ('possible.' ends 29.88 s); Liston first mention WHO card",
+   "asset_kind": "j4643_keep_reused_opening",
+   "asset_status": "BOUND_VERIFIED_FOR_J5669",
+   "media": {
+    "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P1_03a_t01.mp4",
+    "sha256": "bf5fbf8a7a1538fd4f49286356fe25b98d48a79e19285364b6cf03f9ac86c1b7",
+    "source_window_s": [
+     0.0,
+     7.86
+    ],
+    "bytes": 1896540,
+    "width": 1280,
+    "height": 720,
+    "fps_raw": "24/1",
+    "fps": 24.0,
+    "frames": 190,
+    "duration_s": 7.916667,
+    "audio_streams": 0
+   },
+   "j5669_note": "Reuses J4643 KEEP P1_03a_t01.mp4 (0.00-7.86 s of 7.917 s = 189/190 frames @ 24 fps): Robert Liston lecturing students in steep wooden London theatre then turning to wooden instrument tray. Flag for J5669/Chief: Liston and foreground carry zero pocket watches; J4643 review noted distant blurred gallery students held small objects/watches. If Chief prefers a strictly watch-free gallery replacement, see optional note in MISSING_OPENING_FOOTAGE_SCOPE_v01.md."
+  },
+  {
+   "row_id": "P1:07a",
+   "part": 1,
+   "in_s": 30.28,
+   "out_s": 34.3,
+   "duration_s": 4.02,
+   "old_row_id": null,
+   "vo_excerpt": "In October 1846, in a Boston hospital,",
+   "milestone": "Boston 1846 operating theatre establish",
+   "asset_kind": "j7016_route_b_kept_still_2cut_push",
+   "asset_status": "BOUND_VERIFIED_FOR_J5669",
+   "media": {
+    "bytes": 2090646,
+    "width": 1920,
+    "height": 1080,
+    "fps_raw": "30/1",
+    "fps": 30.0,
+    "frames": 121,
+    "duration_s": 4.033333,
+    "audio_streams": 0,
+    "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J7016_opening_plates_v01/P1_07a_stillpush_2cut_v01_silent.mp4",
+    "sha256": "a95077aae2b8b85bdb7c18dc5152737ec43baaf1d9078fb45f39bc3740c080c3",
+    "source_window_s": [
+     0.0,
+     4.02
+    ]
+   },
+   "source_still": {
+    "rel": "04_Generated-Clips/J7016_opening_stills_v01/P1_07a_start_t1.png",
+    "sha256": "198c133ad4337e5cba93550c5cb90430af60353d2b28363f975d53c50d397dd7",
+    "keep": "J7016 t1, J7017 non-maker KEEP (HOS PR #1340)"
+   },
+   "cuts": [
+    {
+     "center": [
+      0.5,
+      0.5
+     ],
+     "duration_s": 2.0333,
+     "end_s": 2.0333,
+     "frames": 61,
+     "start_s": 0.0,
+     "zoom_end": 1.035,
+     "zoom_start": 1.0
+    },
+    {
+     "center": [
+      0.5,
+      0.55
+     ],
+     "duration_s": 2.0,
+     "end_s": 4.0333,
+     "frames": 60,
+     "start_s": 2.0333,
+     "zoom_end": 1.2,
+     "zoom_start": 1.16
+    }
+   ],
+   "required_visual_v06": "Wide establishing shot of tiered wooden Boston hospital operating theatre under domed skylight; doctors and observers seated quietly in tiers (not Rice 1859 'packed' crowd); warm daylight; no generated text, no Explorer.",
+   "j5669_note": "J7016 Route B plate (2-cut kept-still slow push, 0 cr), Chief non-maker PASS a8a11d43e4 / HOS PR #1343; uses 0.00-4.02 s of 4.0333 s."
+  },
+  {
+   "row_id": "P1:07b",
+   "part": 1,
+   "in_s": 34.3,
+   "out_s": 38.67,
+   "duration_s": 4.37,
+   "old_row_id": null,
+   "vo_excerpt": "a dentist held a glass ether globe to a young man's mouth.",
+   "milestone": "Boston ether globe administration",
+   "asset_kind": "j7016_route_b_kept_still_2cut_push",
+   "asset_status": "BOUND_VERIFIED_FOR_J5669",
+   "media": {
+    "bytes": 1664273,
+    "width": 1920,
+    "height": 1080,
+    "fps_raw": "30/1",
+    "fps": 30.0,
+    "frames": 132,
+    "duration_s": 4.4,
+    "audio_streams": 0,
+    "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J7016_opening_plates_v01/P1_07b_stillpush_2cut_v01_silent.mp4",
+    "sha256": "93aeae23f2a28f2c35b94b20e9bb1c5864e843f6a85cb0bb83ec9a38e481927e",
+    "source_window_s": [
+     0.0,
+     4.37
+    ]
+   },
+   "source_still": {
+    "rel": "04_Generated-Clips/J7016_opening_stills_v01/P1_07b_start_t1.png",
+    "sha256": "b2a544860520a6adc85ad7e15efb0a825d991f14ab07b2d21015334aa4d1db61",
+    "keep": "J7016 t1, J7017 non-maker KEEP (HOS PR #1340)"
+   },
+   "cuts": [
+    {
+     "center": [
+      0.5,
+      0.5
+     ],
+     "duration_s": 2.2,
+     "end_s": 2.2,
+     "frames": 66,
+     "start_s": 0.0,
+     "zoom_end": 1.035,
+     "zoom_start": 1.0
+    },
+    {
+     "center": [
+      0.52,
+      0.47
+     ],
+     "duration_s": 2.2,
+     "end_s": 4.4,
+     "frames": 66,
+     "start_s": 2.2,
+     "zoom_end": 1.2,
+     "zoom_start": 1.16
+    }
+   ],
+   "required_visual_v06": "Medium shot in Boston domed theatre: young Boston dentist holds J5667-checked period two-necked glass ether globe (amber sponges inside, valved mouthpiece, NO third neck, NO visible vapour, NO generated text) to seated young male patient's mouth.",
+   "j5669_note": "J7016 Route B plate (2-cut kept-still slow push, 0 cr), Chief non-maker PASS a8a11d43e4 / HOS PR #1343; uses 0.00-4.37 s of 4.4000 s."
+  },
+  {
+   "row_id": "P1:08",
+   "part": 1,
+   "in_s": 38.67,
+   "out_s": 43.68,
+   "duration_s": 5.01,
+   "old_row_id": null,
+   "vo_excerpt": "The surgeon began, and afterwards the patient said he felt no pain.",
+   "milestone": "Initial skin-incision beat (patient calm, no flinch)",
+   "asset_kind": "j7016_route_b_kept_still_2cut_push",
+   "asset_status": "BOUND_VERIFIED_FOR_J5669",
+   "media": {
+    "bytes": 1939621,
+    "width": 1920,
+    "height": 1080,
+    "fps_raw": "30/1",
+    "fps": 30.0,
+    "frames": 151,
+    "duration_s": 5.033333,
+    "audio_streams": 0,
+    "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J7016_opening_plates_v01/P1_08_stillpush_2cut_v01_silent.mp4",
+    "sha256": "f900a68f288c518feebd8c58636ec8e4cea2931fb8060bd6b9837397bb0fa786",
+    "source_window_s": [
+     0.0,
+     5.01
+    ]
+   },
+   "source_still": {
+    "rel": "04_Generated-Clips/J7016_opening_stills_v01/P1_08_start_t1.png",
+    "sha256": "0859504e93f3a75a0d25e29f9fd61a072a8f66d422fb03df39263de54c8a8fa3",
+    "keep": "J7016 t1, J7017 non-maker KEEP (HOS PR #1340)"
+   },
+   "cuts": [
+    {
+     "center": [
+      0.5,
+      0.5
+     ],
+     "duration_s": 2.5333,
+     "end_s": 2.5333,
+     "frames": 76,
+     "start_s": 0.0,
+     "zoom_end": 1.035,
+     "zoom_start": 1.0
+    },
+    {
+     "center": [
+      0.56,
+      0.42
+     ],
+     "duration_s": 2.5,
+     "end_s": 5.0333,
+     "frames": 75,
+     "start_s": 2.5333,
+     "zoom_end": 1.2,
+     "zoom_start": 1.16
+    }
+   ],
+   "required_visual_v06": "White-haired senior surgeon in dark 1846 frock coat begins initial neck-procedure beat beside seated adult patient while patient remains calm without flinching (initial beat only, no gore/injury, no implied full-operation deep sleep, no generated text).",
+   "j5669_note": "J7016 Route B plate (2-cut kept-still slow push, 0 cr), Chief non-maker PASS a8a11d43e4 / HOS PR #1343; uses 0.00-5.01 s of 5.0333 s."
+  },
+  {
+   "row_id": "P1:09",
+   "part": 1,
+   "in_s": 43.68,
+   "out_s": 50.36,
+   "duration_s": 6.68,
+   "old_row_id": null,
+   "vo_excerpt": "Ether had been used in surgery before, but this time doctors and observers watched in public.",
+   "milestone": "Public medical observers in Boston tiers",
+   "asset_kind": "j7016_route_b_kept_still_2cut_push",
+   "asset_status": "BOUND_VERIFIED_FOR_J5669",
+   "media": {
+    "bytes": 2842067,
+    "width": 1920,
+    "height": 1080,
+    "fps_raw": "30/1",
+    "fps": 30.0,
+    "frames": 201,
+    "duration_s": 6.7,
+    "audio_streams": 0,
+    "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J7016_opening_plates_v01/P1_09_stillpush_2cut_v01_silent.mp4",
+    "sha256": "41125c638af4e48f02a7a16460ebd0c48922fd13e942ae5c372472b6174aac00",
+    "source_window_s": [
+     0.0,
+     6.68
+    ]
+   },
+   "source_still": {
+    "rel": "04_Generated-Clips/J7016_opening_stills_v01/P1_09_start_t2.png",
+    "sha256": "e16b9166bdda8fc8aa16a74cf9f040c591f11a087056ab72a068f92782e95436",
+    "keep": "J7016 t2, J7020 non-maker KEEP (HOS PR #1342)"
+   },
+   "cuts": [
+    {
+     "center": [
+      0.5,
+      0.5
+     ],
+     "duration_s": 3.3667,
+     "end_s": 3.3667,
+     "frames": 101,
+     "start_s": 0.0,
+     "zoom_end": 1.045,
+     "zoom_start": 1.0
+    },
+    {
+     "center": [
+      0.52,
+      0.48
+     ],
+     "duration_s": 3.3333,
+     "end_s": 6.7,
+     "frames": 100,
+     "start_s": 3.3667,
+     "zoom_end": 1.21,
+     "zoom_start": 1.16
+    }
+   ],
+   "required_visual_v06": "Slow push along tiered wooden benches of Boston operating theatre showing period doctors and medical observers watching intently in daylight (non-packed, mouths closed, no generated writing on notebooks, no Explorer).",
+   "j5669_note": "J7016 Route B plate (2-cut kept-still slow push, 0 cr), Chief non-maker PASS a8a11d43e4 / HOS PR #1343; uses 0.00-6.68 s of 6.7000 s."
+  },
+  {
+   "row_id": "P1:10",
+   "part": 1,
+   "in_s": 50.36,
+   "out_s": 56.81,
+   "duration_s": 6.45,
+   "old_row_id": null,
+   "vo_excerpt": "Who deserved the credit? Rival claimants fought for years over who discovered anesthesia.",
+   "milestone": "Priority dispute foreshadow (VISUAL MUST 0:50)",
+   "asset_kind": "j7016_route_b_kept_still_2cut_push",
+   "asset_status": "BOUND_VERIFIED_FOR_J5669",
+   "media": {
+    "bytes": 2567924,
+    "width": 1920,
+    "height": 1080,
+    "fps_raw": "30/1",
+    "fps": 30.0,
+    "frames": 194,
+    "duration_s": 6.466667,
+    "audio_streams": 0,
+    "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J7016_opening_plates_v01/P1_10_stillpush_2cut_v02_silent.mp4",
+    "sha256": "928e15ed4955aede032afea556e121aa5e3884a8fb936860f277884aaaeb5f31",
+    "source_window_s": [
+     0.0,
+     6.45
+    ]
+   },
+   "source_still": {
+    "rel": "04_Generated-Clips/J7016_opening_stills_v01/P1_10_start_t1.png",
+    "sha256": "1f9accc027f33e7ab915ac59970979fcad777090817747cbc5b4a0cc89d06bb3",
+    "keep": "J7016 t1, J7017 non-maker KEEP (HOS PR #1340)"
+   },
+   "cuts": [
+    {
+     "center": [
+      0.5,
+      0.48
+     ],
+     "duration_s": 3.2333,
+     "end_s": 3.2333,
+     "frames": 97,
+     "start_s": 0.0,
+     "zoom_end": 1.115,
+     "zoom_start": 1.08
+    },
+    {
+     "center": [
+      0.5,
+      0.52
+     ],
+     "duration_s": 3.2333,
+     "end_s": 6.4667,
+     "frames": 97,
+     "start_s": 3.2333,
+     "zoom_end": 1.245,
+     "zoom_start": 1.2
+    }
+   ],
+   "required_visual_v06": "Per script v06 VISUAL MUST 0:50: three framed period portraits hanging side by side on a dark wood-panelled wall, their faces still in shadow, a single candle flickering warmly below; zero generated writing or plaques.",
+   "j5669_note": "J7016 Route B plate (2-cut kept-still slow push, 0 cr), Chief non-maker PASS a8a11d43e4 / HOS PR #1343; uses 0.00-6.45 s of 6.4667 s."
+  },
+  {
+   "row_id": "P1:11",
+   "part": 1,
+   "in_s": 56.81,
+   "out_s": 63.32,
+   "duration_s": 6.51,
+   "old_row_id": null,
+   "vo_excerpt": "Yet in 1846, the idea of nitrous oxide for surgical pain wasn't new.",
+   "milestone": "1846 -> 1800 nitrous oxide setup",
+   "asset_kind": "j7016_route_b_kept_still_2cut_push",
+   "asset_status": "BOUND_VERIFIED_FOR_J5669",
+   "media": {
+    "bytes": 2514132,
+    "width": 1920,
+    "height": 1080,
+    "fps_raw": "30/1",
+    "fps": 30.0,
+    "frames": 196,
+    "duration_s": 6.533333,
+    "audio_streams": 0,
+    "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J7016_opening_plates_v01/P1_11_stillpush_2cut_v01_silent.mp4",
+    "sha256": "510e16229e895bc01f002f735f12deb3862b984e2082b66592dee8dd5239ee79",
+    "source_window_s": [
+     0.0,
+     6.51
+    ]
+   },
+   "source_still": {
+    "rel": "04_Generated-Clips/J7016_opening_stills_v01/P1_11_start_t2.png",
+    "sha256": "182a1d31be8d960091192e09922cd4bbc3c7279eaa047886bc5088f170ff138c",
+    "keep": "J7016 t2, J7020 non-maker KEEP (HOS PR #1342)"
+   },
+   "cuts": [
+    {
+     "center": [
+      0.5,
+      0.5
+     ],
+     "duration_s": 3.2667,
+     "end_s": 3.2667,
+     "frames": 98,
+     "start_s": 0.0,
+     "zoom_end": 1.04,
+     "zoom_start": 1.0
+    },
+    {
+     "center": [
+      0.52,
+      0.6
+     ],
+     "duration_s": 3.2667,
+     "end_s": 6.5333,
+     "frames": 98,
+     "start_s": 3.2667,
+     "zoom_end": 1.205,
+     "zoom_start": 1.16
+    }
+   ],
+   "required_visual_v06": "Candlelit 1800 laboratory table with Davy's period green oiled-silk gas bag and wooden mouthpiece beside a glass pneumatic flask (no modern rubber balloon, no visible vapour, no generated writing).",
+   "j5669_note": "J7016 Route B plate (2-cut kept-still slow push, 0 cr), Chief non-maker PASS a8a11d43e4 / HOS PR #1343; uses 0.00-6.51 s of 6.5333 s."
+  },
+  {
+   "row_id": "P1:12",
+   "part": 1,
+   "in_s": 63.32,
+   "out_s": 66.8,
+   "duration_s": 3.48,
+   "old_row_id": "P1:09b",
+   "vo_excerpt": "Surgeons had wished for something better for centuries.",
+   "milestone": "Centuries-long wish for pain relief (Paré archive)",
+   "asset_kind": "preserved_archive_j2563",
+   "asset_status": "BOUND_VERIFIED_FOR_J5669",
+   "media": {
+    "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J2563_archive_composites_v06/P1_09b.mp4",
+    "sha256": "9ac0c354e9af646c317a1981fa18ab4816e602271ac24a965a89fd56fc2e90f0",
+    "source_window_s": [
+     0.0,
+     3.48
+    ],
+    "bytes": 164089,
+    "width": 1920,
+    "height": 1080,
+    "fps_raw": "30/1",
+    "fps": 30.0,
+    "frames": 104,
+    "duration_s": 3.466667,
+    "audio_streams": 0
+   },
+   "j5669_note": "Preserves exact J2659 override P1:09b (J2563_archive_composites_v06/P1_09b.mp4, Wellcome L0041135 Paré instruments, baked CC BY 4.0 credit, 104 frames @ 30 fps = 3.467 s with 1-frame quantization identical to J4643)."
+  },
+  {
+   "row_id": "P1:13",
+   "part": 1,
+   "in_s": 66.8,
+   "out_s": 72.88,
+   "duration_s": 6.08,
+   "old_row_id": null,
+   "vo_excerpt": "And the strange thing is, the answer had already been written down nearly fifty years earlier.",
+   "milestone": "Retained Davy bridge into Part 02 (ends 72.84 s; splice 72.88 s)",
+   "asset_kind": "j7016_route_b_kept_still_2cut_push",
+   "asset_status": "BOUND_VERIFIED_FOR_J5669",
+   "media": {
+    "bytes": 2221188,
+    "width": 1920,
+    "height": 1080,
+    "fps_raw": "30/1",
+    "fps": 30.0,
+    "frames": 183,
+    "duration_s": 6.1,
+    "audio_streams": 0,
+    "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J7016_opening_plates_v01/P1_13_stillpush_2cut_v01_silent.mp4",
+    "sha256": "c7f30a3b340266d49d24933d15ae8382818fc7f74996324f7b31cae5989893a8",
+    "source_window_s": [
+     0.0,
+     6.08
+    ]
+   },
+   "source_still": {
+    "rel": "04_Generated-Clips/J7016_opening_stills_v01/P1_13_start_t1.png",
+    "sha256": "037b7d0ef0f9d0d19696ec4b92e5cd7e6049aeb10a8850446e7aa1e673039746",
+    "keep": "J7016 t1, J7017 non-maker KEEP (HOS PR #1340)"
+   },
+   "cuts": [
+    {
+     "center": [
+      0.5,
+      0.5
+     ],
+     "duration_s": 3.0667,
+     "end_s": 3.0667,
+     "frames": 92,
+     "start_s": 0.0,
+     "zoom_end": 1.04,
+     "zoom_start": 1.0
+    },
+    {
+     "center": [
+      0.52,
+      0.58
+     ],
+     "duration_s": 3.0333,
+     "end_s": 6.1,
+     "frames": 91,
+     "start_s": 3.0667,
+     "zoom_end": 1.205,
+     "zoom_start": 1.16
+    }
+   ],
+   "required_visual_v06": "Per script v06 VISUAL MUST 1:05: a goose-quill pen resting on a closed or blank-cream-page leather-bound 1800 notebook beside a brass candlestick in warm candlelight; slow push-in; strictly zero generated handwriting or printed letters.",
+   "j5669_note": "J7016 Route B plate (2-cut kept-still slow push, 0 cr), Chief non-maker PASS a8a11d43e4 / HOS PR #1343; uses 0.00-6.08 s of 6.1000 s."
+  },
+  {
+   "row_id": "P2:01_card_p02",
+   "part": 2,
+   "old_in_s": 86.8,
+   "old_out_s": 89.77,
+   "in_s": 72.88,
+   "out_s": 75.85,
+   "duration_s": 2.97,
+   "vo_excerpt": "In 1800 in Bristol,",
+   "asset_status": "BOUND_VERIFIED_FOR_J5669",
+   "source_origin": "J6252_PRESERVED_v03 (repaired_J5662)",
+   "media": {
+    "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J5662_graphics_v05b/P2_01_card_p02.mp4",
+    "sha256": "0cf0e444a8bc5813953382f6f656bd44cd33f36f0843216b02831ccf012a5a07",
+    "source_window_s": [
+     0.0,
+     2.97
+    ],
+    "bytes": 90984,
+    "width": 1920,
+    "height": 1080,
+    "fps_raw": "30/1",
+    "fps": 30.0,
+    "frames": 89,
+    "duration_s": 2.966667,
+    "audio_streams": 0
+   },
+   "j5669_flags": []
+  },
+  {
+   "row_id": "P2:02a",
+   "part": 2,
+   "old_in_s": 89.77,
+   "old_out_s": 95.2,
+   "in_s": 75.85,
+   "out_s": 81.28,
+   "duration_s": 5.43,
+   "vo_excerpt": "a young chemist called Humphry Davy was breathing a gas called nitrous oxide.",
+   "asset_status": "BOUND_VERIFIED_FOR_J5669",
+   "source_origin": "J4643_KEEP_UNCHANGED",
+   "media": {
+    "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P2_02a_t01.mp4",
+    "sha256": "7d7811d0337644211d329b3645b68a3c3764b079fbca6590bd127613de0eab23",
+    "source_window_s": [
+     0.0,
+     5.43
+    ],
+    "bytes": 1694162,
+    "width": 1280,
+    "height": 720,
+    "fps_raw": "24/1",
+    "fps": 24.0,
+    "frames": 190,
+    "duration_s": 7.916667,
+    "audio_streams": 0
+   },
+   "j5669_flags": []
+  },
+  {
+   "row_id": "P2:02b",
+   "part": 2,
+   "old_in_s": 95.2,
+   "old_out_s": 101.8,
+   "in_s": 81.28,
+   "out_s": 87.88,
+   "duration_s": 6.6,
+   "vo_excerpt": "It made him giddy and made him laugh. People soon called it laughing gas.",
+   "asset_status": "BOUND_VERIFIED_FOR_J5669",
+   "source_origin": "J4643_KEEP_UNCHANGED",
+   "media": {
+    "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P2_02b_t01.mp4",
+    "sha256": "08065217bf9aa67fdb034a41f731bc84eb5579b917202dc1d61c49585ceb841c",
+    "source_window_s": [
+     0.0,
+     6.6
+    ],
+    "bytes": 1131206,
+    "width": 1280,
+    "height": 720,
+    "fps_raw": "24/1",
+    "fps": 24.0,
+    "frames": 192,
+    "duration_s": 8.0,
+    "audio_streams": 0
+   },
+   "j5669_flags": []
+  },
+  {
+   "row_id": "P2:03a",
+   "part": 2,
+   "old_in_s": 101.8,
+   "old_out_s": 108.5,
+   "in_s": 87.88,
+   "out_s": 94.58,
+   "duration_s": 6.7,
+   "vo_excerpt": "Davy noticed something else. When he had a sore tooth, the gas seemed to take the pain away,",
+   "asset_status": "BOUND_VERIFIED_FOR_J5669",
+   "source_origin": "J4643_KEEP_UNCHANGED",
+   "media": {
+    "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P2_03a_t01.mp4",
+    "sha256": "c9730b3eaf3cf09ae560845b17979c82dff9bc8d05c48508e1216500c0a834cd",
+    "source_window_s": [
+     0.0,
+     6.7
+    ],
+    "bytes": 1156129,
+    "width": 1280,
+    "height": 720,
+    "fps_raw": "24/1",
+    "fps": 24.0,
+    "frames": 192,
+    "duration_s": 8.0,
+    "audio_streams": 0
+   },
+   "j5669_flags": []
+  },
+  {
+   "row_id": "P2:04a_arch_davy_1800",
+   "part": 2,
+   "old_in_s": 108.5,
+   "old_out_s": 113.5,
+   "in_s": 94.58,
+   "out_s": 99.58,
+   "duration_s": 5.0,
+   "vo_excerpt": "so he wrote that it might be useful during surgical operations.",
+   "asset_status": "BOUND_VERIFIED_FOR_J5669",
+   "source_origin": "J6252_PRESERVED_v03 (preserved_J4643_KEEP)",
+   "media": {
+    "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J2563_archive_composites_v06/P2_04a_arch_davy_1800.mp4",
+    "sha256": "1d169282fd537ea80fde5fe1eab1974ac84688731aef864fe6eff29b8796fabe",
+    "source_window_s": [
+     0.0,
+     5.0
+    ],
+    "bytes": 69475,
+    "width": 1920,
+    "height": 1080,
+    "fps_raw": "30/1",
+    "fps": 30.0,
+    "frames": 150,
+    "duration_s": 5.0,
+    "audio_streams": 0
+   },
+   "j5669_flags": []
+  },
+  {
+   "row_id": "P2:04b",
+   "part": 2,
+   "old_in_s": 113.5,
+   "old_out_s": 121.2,
+   "in_s": 99.58,
+   "out_s": 107.28,
+   "duration_s": 7.7,
+   "vo_excerpt": "Nobody followed it up. Instead, laughing gas and another vapor called ether became party tricks.",
+   "asset_status": "BOUND_VERIFIED_FOR_J5669",
+   "source_origin": "J4643_KEEP_UNCHANGED",
+   "media": {
+    "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P2_04b_t01.mp4",
+    "sha256": "8ba8b2b20e47f6abd3d0da25dd0bdbe77521ad699d40d55283baf7aa5d50208c",
+    "source_window_s": [
+     0.0,
+     7.7
+    ],
+    "bytes": 1298135,
+    "width": 1280,
+    "height": 720,
+    "fps_raw": "24/1",
+    "fps": 24.0,
+    "frames": 192,
+    "duration_s": 8.0,
+    "audio_streams": 0
+   },
+   "j5669_flags": []
+  },
+  {
+   "row_id": "P2:05a_arch_laughing_gas_broadside",
+   "part": 2,
+   "old_in_s": 121.2,
+   "old_out_s": 125.76,
+   "in_s": 107.28,
+   "out_s": 111.84,
+   "duration_s": 4.56,
+   "vo_excerpt": "Traveling showmen let audiences breathe them on stage,",
+   "asset_status": "BOUND_VERIFIED_FOR_J5669",
+   "source_origin": "J6252_PRESERVED_v03 (preserved_J4643_KEEP)",
+   "media": {
+    "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J2563_archive_composites_v07/P2_05a_arch_laughing_gas_broadside.mp4",
+    "sha256": "e7b075d32c24794a81c2230cfbc00a69674ac543db64af6db54b6f1dbe7d6daf",
+    "source_window_s": [
+     0.0,
+     4.56
+    ],
+    "bytes": 329736,
+    "width": 1920,
+    "height": 1080,
+    "fps_raw": "30/1",
+    "fps": 30.0,
+    "frames": 137,
+    "duration_s": 4.566667,
+    "audio_streams": 0
+   },
+   "j5669_flags": []
+  },
+  {
+   "row_id": "P2:05b",
+   "part": 2,
+   "old_in_s": 125.76,
+   "old_out_s": 133.3,
+   "in_s": 111.84,
+   "out_s": 119.38,
+   "duration_s": 7.54,
+   "vo_excerpt": "and young people held ether frolics where guests staggered around laughing. And at those parties,",
+   "asset_status": "BOUND_VERIFIED_FOR_J5669",
+   "source_origin": "J4643_KEEP_UNCHANGED",
+   "media": {
+    "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P2_05b_t01.mp4",
+    "sha256": "656c06af7e586d5f85675325daf0768b9d50731c7a71d4e7fd4e5bd2b6b1fd67",
+    "source_window_s": [
+     0.0,
+     7.54
+    ],
+    "bytes": 1892843,
+    "width": 1280,
+    "height": 720,
+    "fps_raw": "24/1",
+    "fps": 24.0,
+    "frames": 190,
+    "duration_s": 7.916667,
+    "audio_streams": 0
+   },
+   "j5669_flags": []
+  },
+  {
+   "row_id": "P2:06a",
+   "part": 2,
+   "old_in_s": 133.3,
+   "old_out_s": 139.52,
+   "in_s": 119.38,
+   "out_s": 125.6,
+   "duration_s": 6.22,
+   "vo_excerpt": "something odd kept happening. People would fall over, bang their knees and elbows, and",
+   "asset_status": "BOUND_VERIFIED_FOR_J5669",
+   "source_origin": "J4643_KEEP_UNCHANGED",
+   "media": {
+    "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P2_06a_t01.mp4",
+    "sha256": "42ff7542dd739b95b3d3b3ca087b94269406c271077501b7d4ca1a00e3c07456",
+    "source_window_s": [
+     0.0,
+     6.22
+    ],
+    "bytes": 2116275,
+    "width": 1280,
+    "height": 720,
+    "fps_raw": "24/1",
+    "fps": 24.0,
+    "frames": 190,
+    "duration_s": 7.916667,
+    "audio_streams": 0
+   },
+   "j5669_flags": []
+  },
+  {
+   "row_id": "P2:07a",
+   "part": 2,
+   "old_in_s": 139.52,
+   "old_out_s": 147.5,
+   "in_s": 125.6,
+   "out_s": 133.58,
+   "duration_s": 7.98,
+   "vo_excerpt": "not feel a thing until the next morning. In a small town in Georgia, a young doctor called Crawford Long noticed.",
+   "asset_status": "BOUND_VERIFIED_FOR_J5669",
+   "source_origin": "J4643_KEEP_UNCHANGED",
+   "media": {
+    "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P2_07a_t01.mp4",
+    "sha256": "cfbab2a24df9e4f5de48d348172047ebb08650002f29b5787ab748e98589fa02",
+    "source_window_s": [
+     0.0,
+     7.98
+    ],
+    "bytes": 2288496,
+    "width": 1280,
+    "height": 720,
+    "fps_raw": "24/1",
+    "fps": 24.0,
+    "frames": 192,
+    "duration_s": 8.0,
+    "audio_streams": 0
+   },
+   "j5669_flags": []
+  },
+  {
+   "row_id": "P2:07b_cg_timeline_42yr",
+   "part": 2,
+   "old_in_s": 147.5,
+   "old_out_s": 154.9,
+   "in_s": 133.58,
+   "out_s": 140.98,
+   "duration_s": 7.4,
+   "vo_excerpt": "In March 1842, a patient called James Venable needed a lump removed from his neck.",
+   "asset_status": "BOUND_VERIFIED_FOR_J5669",
+   "source_origin": "J6252_PRESERVED_v03 (repaired_J5842)",
+   "media": {
+    "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J5842_graphics_v05c/P2_07b_cg_timeline_42yr.mp4",
+    "sha256": "f624999f2e571fbf77839c3414e9642a88bf77ab84ceebf420b0eca3dec871f1",
+    "source_window_s": [
+     0.0,
+     7.4
+    ],
+    "bytes": 382007,
+    "width": 1920,
+    "height": 1080,
+    "fps_raw": "30/1",
+    "fps": 30.0,
+    "frames": 222,
+    "duration_s": 7.4,
+    "audio_streams": 0
+   },
+   "j5669_flags": []
+  },
+  {
+   "row_id": "P2:08a",
+   "part": 2,
+   "old_in_s": 154.9,
+   "old_out_s": 162.5,
+   "in_s": 140.98,
+   "out_s": 148.58,
+   "duration_s": 7.6,
+   "vo_excerpt": "Long gave him ether on a towel and cut. Venable felt nothing. It worked.",
+   "asset_status": "BOUND_VERIFIED_FOR_J5669",
+   "source_origin": "J5668_CORRECTED (flow_veo_3_1_lite_720p_silent)",
+   "media": {
+    "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_clips_v01/P2_08a_lite8s_t02_silent.mp4",
+    "sha256": "8d30a99890cb0e39cafda885e256cf3b74322767eab7cfa4706339c4c20d01a5",
+    "source_window_s": [
+     0.0,
+     7.6
+    ],
+    "bytes": 941380,
+    "width": 1280,
+    "height": 720,
+    "fps_raw": "24/1",
+    "fps": 24.0,
+    "frames": 192,
+    "duration_s": 8.0,
+    "audio_streams": 0
+   },
+   "j5669_flags": []
+  },
+  {
+   "row_id": "P2:09a",
+   "part": 2,
+   "old_in_s": 162.5,
+   "old_out_s": 166.14,
+   "in_s": 148.58,
+   "out_s": 152.22,
+   "duration_s": 3.64,
+   "vo_excerpt": "But Long didn't tell the wider world.",
+   "asset_status": "BOUND_VERIFIED_FOR_J5669",
+   "source_origin": "J4643_KEEP_UNCHANGED",
+   "media": {
+    "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P2_09a_t01.mp4",
+    "sha256": "4a4e420500ce6b41b2e67dc9a39a987aca8f9808c28c08ccac021bf370b9e22e",
+    "source_window_s": [
+     0.0,
+     3.64
+    ],
+    "bytes": 1678021,
+    "width": 1280,
+    "height": 720,
+    "fps_raw": "24/1",
+    "fps": 24.0,
+    "frames": 190,
+    "duration_s": 7.916667,
+    "audio_streams": 0
+   },
+   "j5669_flags": []
+  },
+  {
+   "row_id": "P2:09b_arch_long_1849",
+   "part": 2,
+   "old_in_s": 166.14,
+   "old_out_s": 173.13,
+   "in_s": 152.22,
+   "out_s": 159.21,
+   "duration_s": 6.99,
+   "vo_excerpt": "He didn't publish what he'd done for another seven years. So if a country doctor had already done it quietly,",
+   "asset_status": "BOUND_VERIFIED_FOR_J5669",
+   "source_origin": "J6252_PRESERVED_v03 (preserved_J4643_KEEP)",
+   "media": {
+    "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J2563_archive_composites_v06/P2_09b_arch_long_1849.mp4",
+    "sha256": "ca1dd1d6bc9a2b30ba7e2844965b30bbcaf7ae35f3f152cc9ede04abe1b413a6",
+    "source_window_s": [
+     0.0,
+     6.99
+    ],
+    "bytes": 139253,
+    "width": 1920,
+    "height": 1080,
+    "fps_raw": "30/1",
+    "fps": 30.0,
+    "frames": 210,
+    "duration_s": 7.0,
+    "audio_streams": 0
+   },
+   "j5669_flags": []
+  },
+  {
+   "row_id": "P2:10a",
+   "part": 2,
+   "old_in_s": 173.13,
+   "old_out_s": 175.66,
+   "in_s": 159.21,
+   "out_s": 161.74,
+   "duration_s": 2.53,
+   "vo_excerpt": "who would be the one to show everyone?",
+   "asset_status": "BOUND_VERIFIED_FOR_J5669",
+   "source_origin": "J5668_CORRECTED (flow_veo_3_1_lite_720p_silent)",
+   "media": {
+    "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_clips_v01/P2_10a_lite8s_t01_silent.mp4",
+    "sha256": "5df274c241216217bfedcda9374b178061a917d77220e6141e39064a2da3fe2f",
+    "source_window_s": [
+     0.0,
+     2.53
+    ],
+    "bytes": 2161193,
+    "width": 1280,
+    "height": 720,
+    "fps_raw": "24/1",
+    "fps": 24.0,
+    "frames": 192,
+    "duration_s": 8.0,
+    "audio_streams": 0
+   },
+   "j5669_flags": []
+  },
+  {
+   "row_id": "P3:01_card_p03",
+   "part": 3,
+   "old_in_s": 175.66,
+   "old_out_s": 178.08,
+   "in_s": 161.74,
+   "out_s": 164.16,
+   "duration_s": 2.42,
+   "vo_excerpt": "In Hartford, Connecticut,",
+   "asset_status": "BOUND_VERIFIED_FOR_J5669",
+   "source_origin": "J6252_PRESERVED_v03 (repaired_J5662)",
+   "media": {
+    "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J5662_graphics_v05b/P3_01_card_p03.mp4",
+    "sha256": "553b0e0efe901d64c4b904b02d9d8f01798bf41dd98c3a14536fb9ff21cf1163",
+    "source_window_s": [
+     0.0,
+     2.42
+    ],
+    "bytes": 79873,
+    "width": 1920,
+    "height": 1080,
+    "fps_raw": "30/1",
+    "fps": 30.0,
+    "frames": 73,
+    "duration_s": 2.433333,
+    "audio_streams": 0
+   },
+   "j5669_flags": []
+  },
+  {
+   "row_id": "P3:02a",
+   "part": 3,
+   "old_in_s": 178.08,
+   "old_out_s": 184.6,
+   "in_s": 164.16,
+   "out_s": 170.68,
+   "duration_s": 6.52,
+   "vo_excerpt": "a dentist called Horace Wells saw a laughing gas show in December 1844.",
+   "asset_status": "BOUND_VERIFIED_FOR_J5669",
+   "source_origin": "J4643_KEEP_UNCHANGED",
+   "media": {
+    "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P3_02a_t01.mp4",
+    "sha256": "44c004b05612e644cd36e2fab86bb9acb62b56bd422dafa585ec9efb5e3f0038",
+    "source_window_s": [
+     0.0,
+     6.52
+    ],
+    "bytes": 1782372,
+    "width": 1280,
+    "height": 720,
+    "fps_raw": "24/1",
+    "fps": 24.0,
+    "frames": 190,
+    "duration_s": 7.916667,
+    "audio_streams": 0
+   },
+   "j5669_flags": []
+  },
+  {
+   "row_id": "P3:03a",
+   "part": 3,
+   "old_in_s": 184.6,
+   "old_out_s": 190.5,
+   "in_s": 170.68,
+   "out_s": 176.58,
+   "duration_s": 5.9,
+   "vo_excerpt": "The next day, he breathed the gas himself and had a colleague pull out one of his own teeth.",
+   "asset_status": "BOUND_VERIFIED_FOR_J5669",
+   "source_origin": "J5668_CORRECTED (flow_veo_3_1_lite_720p_silent)",
+   "media": {
+    "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_clips_v01/P3_03a_lite8s_t01_silent.mp4",
+    "sha256": "c8af8c4172411861d098bce8f97ed16020c0913d00028468256a7a26320244cf",
+    "source_window_s": [
+     0.0,
+     5.9
+    ],
+    "bytes": 1209199,
+    "width": 1280,
+    "height": 720,
+    "fps_raw": "24/1",
+    "fps": 24.0,
+    "frames": 192,
+    "duration_s": 8.0,
+    "audio_streams": 0
+   },
+   "j5669_flags": []
+  },
+  {
+   "row_id": "P3:03b",
+   "part": 3,
+   "old_in_s": 190.5,
+   "old_out_s": 195.08,
+   "in_s": 176.58,
+   "out_s": 181.16,
+   "duration_s": 4.58,
+   "vo_excerpt": "He felt nothing. Wells was thrilled.",
+   "asset_status": "BOUND_VERIFIED_FOR_J5669",
+   "source_origin": "J5668_CORRECTED (flow_veo_3_1_lite_720p_silent)",
+   "media": {
+    "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_clips_v01/P3_03b_lite8s_t02_silent.mp4",
+    "sha256": "3fa565c748259adecff924a6ce6e569a23fcb7e84324d1c581379047695bbc4c",
+    "source_window_s": [
+     0.0,
+     4.58
+    ],
+    "bytes": 1222384,
+    "width": 1280,
+    "height": 720,
+    "fps_raw": "24/1",
+    "fps": 24.0,
+    "frames": 192,
+    "duration_s": 8.0,
+    "audio_streams": 0
+   },
+   "j5669_flags": []
+  },
+  {
+   "row_id": "P3:04a",
+   "part": 3,
+   "old_in_s": 195.08,
+   "old_out_s": 202.74,
+   "in_s": 181.16,
+   "out_s": 188.82,
+   "duration_s": 7.66,
+   "vo_excerpt": "A few weeks later, he went to a famous hospital in Boston to show the doctors there. It went wrong. The gas wasn't",
+   "asset_status": "BOUND_VERIFIED_FOR_J5669",
+   "source_origin": "J4643_KEEP_UNCHANGED",
+   "media": {
+    "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P3_04a_t01.mp4",
+    "sha256": "cdfcee4d896dc6f8a0fa549a825c3dcaebf17f821e22d7424f3a693e145288d0",
+    "source_window_s": [
+     0.0,
+     7.66
+    ],
+    "bytes": 2455253,
+    "width": 1280,
+    "height": 720,
+    "fps_raw": "24/1",
+    "fps": 24.0,
+    "frames": 190,
+    "duration_s": 7.916667,
+    "audio_streams": 0
+   },
+   "j5669_flags": []
+  },
+  {
+   "row_id": "P3:04b",
+   "part": 3,
+   "old_in_s": 202.74,
+   "old_out_s": 210.7,
+   "in_s": 188.82,
+   "out_s": 196.78,
+   "duration_s": 7.96,
+   "vo_excerpt": "enough, and the patient said it hurt. The students in the room called it a humbug, a fake.",
+   "asset_status": "BOUND_VERIFIED_FOR_J5669",
+   "source_origin": "J5668_CORRECTED (kept_still_2cut_slow_push)",
+   "media": {
+    "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_step3_still_pushes_v01/P3_04b_stillpush_2cut_v01_silent.mp4",
+    "sha256": "3c67b8371d8bb7347cf41f76dd4f0bf69ec31be388712a2543a11c9728971f36",
+    "source_window_s": [
+     0.0,
+     7.96
+    ],
+    "bytes": 3373156,
+    "width": 1920,
+    "height": 1080,
+    "fps_raw": "30/1",
+    "fps": 30.0,
+    "frames": 239,
+    "duration_s": 7.966667,
+    "audio_streams": 0
+   },
+   "j5669_flags": []
+  },
+  {
+   "row_id": "P3:05a",
+   "part": 3,
+   "old_in_s": 210.7,
+   "old_out_s": 218.7,
+   "in_s": 196.78,
+   "out_s": 204.78,
+   "duration_s": 8.0,
+   "vo_excerpt": "But Wells' old business partner was in that room, a young dentist called William Morton, and he didn't give up on the idea.",
+   "asset_status": "BOUND_VERIFIED_FOR_J5669",
+   "source_origin": "J5668_CORRECTED (flow_veo_3_1_lite_720p_silent)",
+   "media": {
+    "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_clips_v01/P3_05a_lite8s_t01_silent.mp4",
+    "sha256": "70abde31eb17f263ba8537fc6d813d019bfa13842235aa7347bcf3b572b68fd2",
+    "source_window_s": [
+     0.0,
+     8.0
+    ],
+    "bytes": 1060611,
+    "width": 1280,
+    "height": 720,
+    "fps_raw": "24/1",
+    "fps": 24.0,
+    "frames": 192,
+    "duration_s": 8.0,
+    "audio_streams": 0
+   },
+   "j5669_flags": []
+  },
+  {
+   "row_id": "P3:05b",
+   "part": 3,
+   "old_in_s": 218.7,
+   "old_out_s": 226.68,
+   "in_s": 204.78,
+   "out_s": 212.76,
+   "duration_s": 7.98,
+   "vo_excerpt": "He tried a different vapor instead, ether. On the sixteenth of October, 1846,",
+   "asset_status": "BOUND_VERIFIED_FOR_J5669",
+   "source_origin": "J6252_PRESERVED_v03 (preserved_J4643_KEEP)",
+   "media": {
+    "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J2563_archive_composites_v07/P3_05b.mp4",
+    "sha256": "8e7d00fd31de74424e0d60ae77664cba68e6d8cc3e72437fe681c2ecda4cfb37",
+    "source_window_s": [
+     0.0,
+     7.98
+    ],
+    "bytes": 318311,
+    "width": 1920,
+    "height": 1080,
+    "fps_raw": "30/1",
+    "fps": 30.0,
+    "frames": 239,
+    "duration_s": 7.966016,
+    "audio_streams": 0
+   },
+   "j5669_flags": []
+  },
+  {
+   "row_id": "P3:06a",
+   "part": 3,
+   "old_in_s": 226.68,
+   "old_out_s": 231.89,
+   "in_s": 212.76,
+   "out_s": 217.97,
+   "duration_s": 5.21,
+   "vo_excerpt": "Morton walked into the same Boston hospital carrying a glass globe.",
+   "asset_status": "BOUND_VERIFIED_FOR_J5669",
+   "source_origin": "J5668_CORRECTED (flow_veo_3_1_lite_720p_silent)",
+   "media": {
+    "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_clips_v01/P3_06a_lite8s_t01_silent.mp4",
+    "sha256": "7730ddca3a27cef4759b082dd3911869e8b666ba73f140120224f4927da5813f",
+    "source_window_s": [
+     0.0,
+     5.21
+    ],
+    "bytes": 1217001,
+    "width": 1280,
+    "height": 720,
+    "fps_raw": "24/1",
+    "fps": 24.0,
+    "frames": 192,
+    "duration_s": 8.0,
+    "audio_streams": 0
+   },
+   "j5669_flags": []
+  },
+  {
+   "row_id": "P3:06b",
+   "part": 3,
+   "old_in_s": 231.89,
+   "old_out_s": 238.97,
+   "in_s": 217.97,
+   "out_s": 225.05,
+   "duration_s": 7.08,
+   "vo_excerpt": "A young man called Edward Abbott had a lump on his neck. Morton held the globe to his mouth,",
+   "asset_status": "BOUND_VERIFIED_FOR_J5669",
+   "source_origin": "J5668_CORRECTED (kept_still_2cut_slow_push)",
+   "media": {
+    "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_step3_still_pushes_v01/P3_06b_stillpush_2cut_v01_silent.mp4",
+    "sha256": "431fcb037063cd7e231095ddb9df9d4e1f5e2aa712e8d143dd94e1a276fdee7b",
+    "source_window_s": [
+     0.0,
+     7.08
+    ],
+    "bytes": 2540065,
+    "width": 1920,
+    "height": 1080,
+    "fps_raw": "30/1",
+    "fps": 30.0,
+    "frames": 214,
+    "duration_s": 7.133333,
+    "audio_streams": 0
+   },
+   "j5669_flags": []
+  },
+  {
+   "row_id": "P3:07a",
+   "part": 3,
+   "old_in_s": 238.97,
+   "old_out_s": 244.08,
+   "in_s": 225.05,
+   "out_s": 230.16,
+   "duration_s": 5.11,
+   "vo_excerpt": "and Abbott breathed the ether in and slowly fell asleep.",
+   "asset_status": "BOUND_VERIFIED_FOR_J5669",
+   "source_origin": "J5668_CORRECTED (kept_still_2cut_slow_push)",
+   "media": {
+    "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_step3_still_pushes_v01/P3_07a_stillpush_2cut_v01_silent.mp4",
+    "sha256": "18b765101d8ced9953fcd2e5a22ece174fa7fcfd3c6871d7424306bb762f1ed4",
+    "source_window_s": [
+     0.0,
+     5.11
+    ],
+    "bytes": 2172482,
+    "width": 1920,
+    "height": 1080,
+    "fps_raw": "30/1",
+    "fps": 30.0,
+    "frames": 154,
+    "duration_s": 5.133333,
+    "audio_streams": 0
+   },
+   "j5669_flags": []
+  },
+  {
+   "row_id": "P3:08a",
+   "part": 3,
+   "old_in_s": 244.08,
+   "old_out_s": 250.86,
+   "in_s": 230.16,
+   "out_s": 236.94,
+   "duration_s": 6.78,
+   "vo_excerpt": "The surgeon, John Collins Warren, began. Abbott didn't scream. He didn't move.",
+   "asset_status": "BOUND_VERIFIED_FOR_J5669",
+   "source_origin": "J5668_CORRECTED (flow_veo_3_1_lite_720p_silent)",
+   "media": {
+    "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_clips_v01/P3_08a_lite8s_t01_silent.mp4",
+    "sha256": "0e4da6d4910f694b8bbf5be81dc5dbde8b6c57183e0aadb2ce562d1669519681",
+    "source_window_s": [
+     0.0,
+     6.78
+    ],
+    "bytes": 1220555,
+    "width": 1280,
+    "height": 720,
+    "fps_raw": "24/1",
+    "fps": 24.0,
+    "frames": 192,
+    "duration_s": 8.0,
+    "audio_streams": 0
+   },
+   "j5669_flags": []
+  },
+  {
+   "row_id": "P3:08b",
+   "part": 3,
+   "old_in_s": 250.86,
+   "old_out_s": 258.5,
+   "in_s": 236.94,
+   "out_s": 244.58,
+   "duration_s": 7.64,
+   "vo_excerpt": "When it was over, Warren is said to have turned to the packed room and told them, \"Gentlemen, this is no humbug.\"",
+   "asset_status": "BOUND_VERIFIED_FOR_J5669",
+   "source_origin": "J5668_CORRECTED (flow_veo_3_1_lite_720p_silent)",
+   "media": {
+    "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_clips_v01/P3_08b_lite8s_t01_silent.mp4",
+    "sha256": "7bafca494ba0959b3207063ff1d5d7df35edcc8f44373af4eaa9f8082c0e4a44",
+    "source_window_s": [
+     0.0,
+     7.64
+    ],
+    "bytes": 2489821,
+    "width": 1280,
+    "height": 720,
+    "fps_raw": "24/1",
+    "fps": 24.0,
+    "frames": 192,
+    "duration_s": 8.0,
+    "audio_streams": 0
+   },
+   "j5669_flags": []
+  },
+  {
+   "row_id": "P3:09a_arch_ether_dome_1847",
+   "part": 3,
+   "old_in_s": 258.5,
+   "old_out_s": 263.97,
+   "in_s": 244.58,
+   "out_s": 250.05,
+   "duration_s": 5.47,
+   "vo_excerpt": "The room where it happened is still there. It's called the Ether Dome,",
+   "asset_status": "BOUND_VERIFIED_FOR_J5669",
+   "source_origin": "J6252_PRESERVED_v03 (repaired_J5842)",
+   "media": {
+    "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J5842_archive_composites_v10c/P3_09a_arch_ether_dome_1847.mp4",
+    "sha256": "036d9eab0169f1422349f3ee2b94b4f53a51461f4afc4930d2d2a1220ba0f98b",
+    "source_window_s": [
+     0.0,
+     5.47
+    ],
+    "bytes": 2616739,
+    "width": 1920,
+    "height": 1080,
+    "fps_raw": "30/1",
+    "fps": 30.0,
+    "frames": 164,
+    "duration_s": 5.466667,
+    "audio_streams": 0
+   },
+   "j5669_flags": []
+  },
+  {
+   "row_id": "P3:10a",
+   "part": 3,
+   "old_in_s": 263.97,
+   "old_out_s": 271.88,
+   "in_s": 250.05,
+   "out_s": 257.96,
+   "duration_s": 7.91,
+   "vo_excerpt": "and within weeks the news was crossing the Atlantic. A happy ending then? Case closed? Wrong.",
+   "asset_status": "BOUND_VERIFIED_FOR_J5669",
+   "source_origin": "J5668_CORRECTED (flow_veo_3_1_lite_720p_silent)",
+   "media": {
+    "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_clips_v01/P3_10a_lite8s_t01_silent.mp4",
+    "sha256": "5724e08f3405dcd5674dbb3d7f2ddf39ac1aed3a3c70a6024248a9ad7bd7c3c8",
+    "source_window_s": [
+     0.0,
+     7.91
+    ],
+    "bytes": 1751133,
+    "width": 1280,
+    "height": 720,
+    "fps_raw": "24/1",
+    "fps": 24.0,
+    "frames": 192,
+    "duration_s": 8.0,
+    "audio_streams": 0
+   },
+   "j5669_flags": []
+  },
+  {
+   "row_id": "P4:01_card_p04",
+   "part": 4,
+   "old_in_s": 271.88,
+   "old_out_s": 275.46,
+   "in_s": 257.96,
+   "out_s": 261.54,
+   "duration_s": 3.58,
+   "vo_excerpt": "Morton didn't want to give his discovery away.",
+   "asset_status": "BOUND_VERIFIED_FOR_J5669",
+   "source_origin": "J6252_PRESERVED_v03 (repaired_J5662)",
+   "media": {
+    "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J5662_graphics_v05b/P4_01_card_p04.mp4",
+    "sha256": "500ccbd60b7dc122bf9bf646ad91f06764e87b88a84e60528e92309df314e24c",
+    "source_window_s": [
+     0.0,
+     3.58
+    ],
+    "bytes": 101426,
+    "width": 1920,
+    "height": 1080,
+    "fps_raw": "30/1",
+    "fps": 30.0,
+    "frames": 107,
+    "duration_s": 3.566667,
+    "audio_streams": 0
+   },
+   "j5669_flags": []
+  },
+  {
+   "row_id": "P4:02a",
+   "part": 4,
+   "old_in_s": 275.46,
+   "old_out_s": 281.36,
+   "in_s": 261.54,
+   "out_s": 267.44,
+   "duration_s": 5.9,
+   "vo_excerpt": "He colored the ether and hid its smell so nobody could tell what it was.",
+   "asset_status": "BOUND_VERIFIED_FOR_J5669",
+   "source_origin": "J4643_KEEP_UNCHANGED",
+   "media": {
+    "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P4_02a_t01.mp4",
+    "sha256": "614b25c18cd7c279b6c9cef54d7c433098a2778ebfa9de0914fb0153539da1e2",
+    "source_window_s": [
+     0.0,
+     5.9
+    ],
+    "bytes": 1487883,
+    "width": 1280,
+    "height": 720,
+    "fps_raw": "24/1",
+    "fps": 24.0,
+    "frames": 190,
+    "duration_s": 7.916667,
+    "audio_streams": 0
+   },
+   "j5669_flags": []
+  },
+  {
+   "row_id": "P4:02b",
+   "part": 4,
+   "old_in_s": 281.36,
+   "old_out_s": 285.86,
+   "in_s": 267.44,
+   "out_s": 271.94,
+   "duration_s": 4.5,
+   "vo_excerpt": "He called it Letheon after a river in the old Greek stories",
+   "asset_status": "BOUND_VERIFIED_FOR_J5669",
+   "source_origin": "J5668_CORRECTED (flow_veo_3_1_lite_720p_silent)",
+   "media": {
+    "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_clips_v01/P4_02b_lite8s_t01_silent.mp4",
+    "sha256": "e88a2cef506e07f5708b0ca704930e890e15a90467ed19cb05cd6df194e056b3",
+    "source_window_s": [
+     0.0,
+     4.5
+    ],
+    "bytes": 1261689,
+    "width": 1280,
+    "height": 720,
+    "fps_raw": "24/1",
+    "fps": 24.0,
+    "frames": 192,
+    "duration_s": 8.0,
+    "audio_streams": 0
+   },
+   "j5669_flags": []
+  },
+  {
+   "row_id": "P4:03a_arch_letheon_patent",
+   "part": 4,
+   "old_in_s": 285.86,
+   "old_out_s": 290.58,
+   "in_s": 271.94,
+   "out_s": 276.66,
+   "duration_s": 4.72,
+   "vo_excerpt": "that made people forget, and he took out a patent on it.",
+   "asset_status": "BOUND_VERIFIED_FOR_J5669",
+   "source_origin": "J6252_PRESERVED_v03 (preserved_J4643_KEEP)",
+   "media": {
+    "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J2563_archive_composites_v08/P4_03a_arch_letheon_patent.mp4",
+    "sha256": "30e9e09adc10dfb014b525916a768c416082a72f0638fbaf2622990575f7855d",
+    "source_window_s": [
+     0.0,
+     4.72
+    ],
+    "bytes": 1082477,
+    "width": 1920,
+    "height": 1080,
+    "fps_raw": "30/1",
+    "fps": 30.0,
+    "frames": 142,
+    "duration_s": 4.733333,
+    "audio_streams": 0
+   },
+   "j5669_flags": []
+  },
+  {
+   "row_id": "P4:03b",
+   "part": 4,
+   "old_in_s": 290.58,
+   "old_out_s": 297.5,
+   "in_s": 276.66,
+   "out_s": 283.58,
+   "duration_s": 6.92,
+   "vo_excerpt": "But doctors soon worked out it was ether. You can't keep a secret like that in a busy hospital.",
+   "asset_status": "BOUND_VERIFIED_FOR_J5669",
+   "source_origin": "J5668_CORRECTED (kept_still_2cut_slow_push)",
+   "media": {
+    "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_step3_still_pushes_v01/P4_03b_stillpush_2cut_v01_silent.mp4",
+    "sha256": "4877303ac867d681374f781034c3294fc65e4c02d38345d858d2d3eb9b968aa6",
+    "source_window_s": [
+     0.0,
+     6.92
+    ],
+    "bytes": 2427707,
+    "width": 1920,
+    "height": 1080,
+    "fps_raw": "30/1",
+    "fps": 30.0,
+    "frames": 208,
+    "duration_s": 6.933333,
+    "audio_streams": 0
+   },
+   "j5669_flags": []
+  },
+  {
+   "row_id": "P4:04a",
+   "part": 4,
+   "old_in_s": 297.5,
+   "old_out_s": 304.8,
+   "in_s": 283.58,
+   "out_s": 290.88,
+   "duration_s": 7.3,
+   "vo_excerpt": "A month after the operation, a doctor and poet called Oliver Wendell Holmes wrote Morton a letter.",
+   "asset_status": "BOUND_VERIFIED_FOR_J5669",
+   "source_origin": "J5668_CORRECTED (flow_veo_3_1_lite_720p_silent)",
+   "media": {
+    "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_clips_v01/P4_04a_lite8s_t01_silent.mp4",
+    "sha256": "917f1a73ceb85d8cd8c2b4406b4e72699dd2cb12d3e4902f38ce7c949fc465ed",
+    "source_window_s": [
+     0.0,
+     7.3
+    ],
+    "bytes": 1579329,
+    "width": 1280,
+    "height": 720,
+    "fps_raw": "24/1",
+    "fps": 24.0,
+    "frames": 192,
+    "duration_s": 8.0,
+    "audio_streams": 0
+   },
+   "j5669_flags": []
+  },
+  {
+   "row_id": "P4:04b",
+   "part": 4,
+   "old_in_s": 304.8,
+   "old_out_s": 309.2,
+   "in_s": 290.88,
+   "out_s": 295.28,
+   "duration_s": 4.4,
+   "vo_excerpt": "He suggested a new word for this sleep without pain,",
+   "asset_status": "BOUND_VERIFIED_FOR_J5669",
+   "source_origin": "J5668_CORRECTED (flow_veo_3_1_lite_720p_silent)",
+   "media": {
+    "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_clips_v01/P4_04b_lite8s_t01_silent.mp4",
+    "sha256": "7f54533a3e830bf51c9f2592d6926770b4428fb82c32e6c8538a28cd12d934e3",
+    "source_window_s": [
+     0.0,
+     4.4
+    ],
+    "bytes": 1565302,
+    "width": 1280,
+    "height": 720,
+    "fps_raw": "24/1",
+    "fps": 24.0,
+    "frames": 192,
+    "duration_s": 8.0,
+    "audio_streams": 0
+   },
+   "j5669_flags": []
+  },
+  {
+   "row_id": "P4:04c_cg_anesthesia_etymology",
+   "part": 4,
+   "old_in_s": 309.2,
+   "old_out_s": 314.5,
+   "in_s": 295.28,
+   "out_s": 300.58,
+   "duration_s": 5.3,
+   "vo_excerpt": "anesthesia, from the Greek for without feeling.",
+   "asset_status": "BOUND_VERIFIED_FOR_J5669",
+   "source_origin": "J6252_PRESERVED_v03 (preserved_J4643_KEEP)",
+   "media": {
+    "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J2563_free_graphics_v03/P4_04c_cg_anesthesia_etymology.mp4",
+    "sha256": "9a5131e408fbbe56884dc9f860395bb893f1e2eeaa84b0cdb01d4cffd1d07d66",
+    "source_window_s": [
+     0.0,
+     5.3
+    ],
+    "bytes": 61047,
+    "width": 1920,
+    "height": 1080,
+    "fps_raw": "30/1",
+    "fps": 30.0,
+    "frames": 159,
+    "duration_s": 5.3,
+    "audio_streams": 0
+   },
+   "j5669_flags": []
+  },
+  {
+   "row_id": "P4:05a",
+   "part": 4,
+   "old_in_s": 314.5,
+   "old_out_s": 319.5,
+   "in_s": 300.58,
+   "out_s": 305.58,
+   "duration_s": 5.0,
+   "vo_excerpt": "Then the arguing started. Morton said he was first.",
+   "asset_status": "BOUND_VERIFIED_FOR_J5669",
+   "source_origin": "J5668_CORRECTED (flow_veo_3_1_lite_720p_silent)",
+   "media": {
+    "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_clips_v01/P4_05a_lite8s_t01_silent.mp4",
+    "sha256": "56c4c224afb17d90104c6ac04f677fdfc2d25e360265760a215442772bef62f0",
+    "source_window_s": [
+     0.0,
+     5.0
+    ],
+    "bytes": 2230821,
+    "width": 1280,
+    "height": 720,
+    "fps_raw": "24/1",
+    "fps": 24.0,
+    "frames": 192,
+    "duration_s": 8.0,
+    "audio_streams": 0
+   },
+   "j5669_flags": []
+  },
+  {
+   "row_id": "P4:05b",
+   "part": 4,
+   "old_in_s": 319.5,
+   "old_out_s": 326.94,
+   "in_s": 305.58,
+   "out_s": 313.02,
+   "duration_s": 7.44,
+   "vo_excerpt": "His old teacher, a chemist called Charles Jackson, said the idea had been his. Horace Wells",
+   "asset_status": "BOUND_VERIFIED_FOR_J5669",
+   "source_origin": "J5668_CORRECTED (kept_still_2cut_slow_push)",
+   "media": {
+    "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_step3_still_pushes_v01/P4_05b_stillpush_2cut_v01_silent.mp4",
+    "sha256": "f8f9dc99edf69455a159f5006c65e3c9498bfb7526a82849babf23dab9f37329",
+    "source_window_s": [
+     0.0,
+     7.44
+    ],
+    "bytes": 2660436,
+    "width": 1920,
+    "height": 1080,
+    "fps_raw": "30/1",
+    "fps": 30.0,
+    "frames": 224,
+    "duration_s": 7.466667,
+    "audio_streams": 0
+   },
+   "j5669_flags": []
+  },
+  {
+   "row_id": "P4:06a_cg_master_timeline",
+   "part": 4,
+   "old_in_s": 326.94,
+   "old_out_s": 333.9,
+   "in_s": 313.02,
+   "out_s": 319.98,
+   "duration_s": 6.96,
+   "vo_excerpt": "said he'd done it two years earlier. And from Georgia, Crawford Long said he'd done it before any of them.",
+   "asset_status": "BOUND_VERIFIED_FOR_J5669",
+   "source_origin": "J6252_PRESERVED_v03 (repaired_J5842)",
+   "media": {
+    "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J5842_graphics_v05c/P4_06a_cg_master_timeline.mp4",
+    "sha256": "d9e406f0cbc98ddb7dc99a6187533e7d3ae1997ffa76ff209a5297b40ba3ac87",
+    "source_window_s": [
+     0.0,
+     6.96
+    ],
+    "bytes": 384834,
+    "width": 1920,
+    "height": 1080,
+    "fps_raw": "30/1",
+    "fps": 30.0,
+    "frames": 209,
+    "duration_s": 6.966667,
+    "audio_streams": 0
+   },
+   "j5669_flags": []
+  },
+  {
+   "row_id": "P4:07a",
+   "part": 4,
+   "old_in_s": 333.9,
+   "old_out_s": 339.25,
+   "in_s": 319.98,
+   "out_s": 325.33,
+   "duration_s": 5.35,
+   "vo_excerpt": "The fight dragged on for years in newspapers and in courtrooms,",
+   "asset_status": "BOUND_VERIFIED_FOR_J5669",
+   "source_origin": "J5668_CORRECTED (flow_veo_3_1_lite_720p_silent)",
+   "media": {
+    "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_clips_v01/P4_07a_lite8s_t01_silent.mp4",
+    "sha256": "d9642bf1944d86fc637d75d62148fcb442a0479b40dd102f57113b2897246e74",
+    "source_window_s": [
+     0.0,
+     5.35
+    ],
+    "bytes": 1882055,
+    "width": 1280,
+    "height": 720,
+    "fps_raw": "24/1",
+    "fps": 24.0,
+    "frames": 192,
+    "duration_s": 8.0,
+    "audio_streams": 0
+   },
+   "j5669_flags": [
+    "J5668 flag carried to J5669: tiny ~10x6 px magenta speck on frames f128-f129 (5.333-5.375 s; clean span 0.00-5.29 s, used window 0.00-5.35 s, f128 is last frame)."
+   ]
+  },
+  {
+   "row_id": "P4:07b",
+   "part": 4,
+   "old_in_s": 339.25,
+   "old_out_s": 342.44,
+   "in_s": 325.33,
+   "out_s": 328.52,
+   "duration_s": 3.19,
+   "vo_excerpt": "and none of the four men ended it rich or happy.",
+   "asset_status": "BOUND_VERIFIED_FOR_J5669",
+   "source_origin": "J5668_CORRECTED (flow_veo_3_1_lite_720p_silent)",
+   "media": {
+    "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_clips_v01/P4_07b_lite8s_t01_silent.mp4",
+    "sha256": "750175f19e63a4640984c5a60898c007556a22fcc35f687c524f1c61050faf71",
+    "source_window_s": [
+     0.0,
+     3.19
+    ],
+    "bytes": 2159347,
+    "width": 1280,
+    "height": 720,
+    "fps_raw": "24/1",
+    "fps": 24.0,
+    "frames": 192,
+    "duration_s": 8.0,
+    "audio_streams": 0
+   },
+   "j5669_flags": []
+  },
+  {
+   "row_id": "P4:08a",
+   "part": 4,
+   "old_in_s": 342.44,
+   "old_out_s": 349.5,
+   "in_s": 328.52,
+   "out_s": 335.58,
+   "duration_s": 7.06,
+   "vo_excerpt": "So who really was first? In a way, Boston gave its answer.",
+   "asset_status": "BOUND_VERIFIED_FOR_J5669",
+   "source_origin": "J5668_CORRECTED (flow_veo_3_1_lite_720p_silent)",
+   "media": {
+    "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_clips_v01/P4_08a_lite8s_t01_silent.mp4",
+    "sha256": "79dd1614ed926e70e105f51be79a8c23f1d4807c9e4db40b96594aec2f7e9de4",
+    "source_window_s": [
+     0.0,
+     7.06
+    ],
+    "bytes": 4535253,
+    "width": 1280,
+    "height": 720,
+    "fps_raw": "24/1",
+    "fps": 24.0,
+    "frames": 192,
+    "duration_s": 8.0,
+    "audio_streams": 0
+   },
+   "j5669_flags": []
+  },
+  {
+   "row_id": "P4:08b_arch_ether_monument",
+   "part": 4,
+   "old_in_s": 349.5,
+   "old_out_s": 354.8,
+   "in_s": 335.58,
+   "out_s": 340.88,
+   "duration_s": 5.3,
+   "vo_excerpt": "In the city's public garden, there's a tall stone monument to ether.",
+   "asset_status": "BOUND_VERIFIED_FOR_J5669",
+   "source_origin": "J6252_PRESERVED_v03 (preserved_J4643_KEEP)",
+   "media": {
+    "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J2563_archive_composites_v08/P4_08b_arch_ether_monument.mp4",
+    "sha256": "5961c8170228c21a1149ce16714209f44718cd05a9bbfa5ed5feb617c6c5c5ad",
+    "source_window_s": [
+     0.0,
+     5.3
+    ],
+    "bytes": 3404071,
+    "width": 1920,
+    "height": 1080,
+    "fps_raw": "30/1",
+    "fps": 30.0,
+    "frames": 159,
+    "duration_s": 5.3,
+    "audio_streams": 0
+   },
+   "j5669_flags": []
+  },
+  {
+   "row_id": "P4:09a",
+   "part": 4,
+   "old_in_s": 354.8,
+   "old_out_s": 360.2,
+   "in_s": 340.88,
+   "out_s": 346.28,
+   "duration_s": 5.4,
+   "vo_excerpt": "It celebrates the discovery, and it doesn't name a single one of them.",
+   "asset_status": "BOUND_VERIFIED_FOR_J5669",
+   "source_origin": "J5668_CORRECTED (flow_veo_3_1_lite_720p_silent)",
+   "media": {
+    "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_clips_v01/P4_09a_lite8s_t01_silent.mp4",
+    "sha256": "3550a363c934f27879a04cc221bfcf4cd18db63843cf147efe2e843da5ec1033",
+    "source_window_s": [
+     0.0,
+     5.4
+    ],
+    "bytes": 2331293,
+    "width": 1280,
+    "height": 720,
+    "fps_raw": "24/1",
+    "fps": 24.0,
+    "frames": 192,
+    "duration_s": 8.0,
+    "audio_streams": 0
+   },
+   "j5669_flags": []
+  },
+  {
+   "row_id": "P4:09b",
+   "part": 4,
+   "old_in_s": 360.2,
+   "old_out_s": 366.26,
+   "in_s": 346.28,
+   "out_s": 352.34,
+   "duration_s": 6.06,
+   "vo_excerpt": "Meanwhile, across the ocean, the fastest surgeon in London was about to try it for himself.",
+   "asset_status": "BOUND_VERIFIED_FOR_J5669",
+   "source_origin": "J5668_CORRECTED (flow_veo_3_1_lite_720p_silent)",
+   "media": {
+    "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_clips_v01/P4_09b_lite8s_t01_silent.mp4",
+    "sha256": "7986132ebdb5fefebfdcc105a76e75f16a00ba69bc393236aac5a2a606ef185e",
+    "source_window_s": [
+     0.0,
+     6.06
+    ],
+    "bytes": 964887,
+    "width": 1280,
+    "height": 720,
+    "fps_raw": "24/1",
+    "fps": 24.0,
+    "frames": 192,
+    "duration_s": 8.0,
+    "audio_streams": 0
+   },
+   "j5669_flags": []
+  },
+  {
+   "row_id": "P5:01_card_p05",
+   "part": 5,
+   "old_in_s": 366.26,
+   "old_out_s": 371.03,
+   "in_s": 352.34,
+   "out_s": 357.11,
+   "duration_s": 4.77,
+   "vo_excerpt": "On the 21st of December 1846 in London,",
+   "asset_status": "BOUND_VERIFIED_FOR_J5669",
+   "source_origin": "J6252_PRESERVED_v03 (repaired_J5662)",
+   "media": {
+    "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J5662_graphics_v05b/P5_01_card_p05.mp4",
+    "sha256": "e809f5cfe800ef1095ba7b70b74c77b0a49fb115f8d5df1458b5ac6ae4926eac",
+    "source_window_s": [
+     0.0,
+     4.77
+    ],
+    "bytes": 105658,
+    "width": 1920,
+    "height": 1080,
+    "fps_raw": "30/1",
+    "fps": 30.0,
+    "frames": 143,
+    "duration_s": 4.766667,
+    "audio_streams": 0
+   },
+   "j5669_flags": []
+  },
+  {
+   "row_id": "P5:02a",
+   "part": 5,
+   "old_in_s": 371.03,
+   "old_out_s": 374.8,
+   "in_s": 357.11,
+   "out_s": 360.88,
+   "duration_s": 3.77,
+   "vo_excerpt": "Robert Liston tried ether for himself.",
+   "asset_status": "BOUND_VERIFIED_FOR_J5669",
+   "source_origin": "J5668_CORRECTED (flow_omni_1_2_flash_720p_silent)",
+   "media": {
+    "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_clips_v01/P5_02a_omni12_5s_omni_t01_silent.mp4",
+    "sha256": "643af5610c572d87eb3294e5fd5872294bd205526a322453ab4a123a7ce2949a",
+    "source_window_s": [
+     0.0,
+     3.77
+    ],
+    "bytes": 632505,
+    "width": 1280,
+    "height": 720,
+    "fps_raw": "24/1",
+    "fps": 24.0,
+    "frames": 120,
+    "duration_s": 5.0,
+    "audio_streams": 0
+   },
+   "j5669_flags": []
+  },
+  {
+   "row_id": "P5:02b",
+   "part": 5,
+   "old_in_s": 374.8,
+   "old_out_s": 379.84,
+   "in_s": 360.88,
+   "out_s": 365.92,
+   "duration_s": 5.04,
+   "vo_excerpt": "His patient slept through the whole operation. When he woke,",
+   "asset_status": "BOUND_VERIFIED_FOR_J5669",
+   "source_origin": "J5668_CORRECTED (kept_still_2cut_slow_push)",
+   "media": {
+    "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_step3_still_pushes_v01/P5_02b_stillpush_2cut_v01_silent.mp4",
+    "sha256": "d4650b388cf77e8129472da82813dbf70c5c7c178feb7ad6620ea971e6b1ee3d",
+    "source_window_s": [
+     0.0,
+     5.04
+    ],
+    "bytes": 1868437,
+    "width": 1920,
+    "height": 1080,
+    "fps_raw": "30/1",
+    "fps": 30.0,
+    "frames": 152,
+    "duration_s": 5.066667,
+    "audio_streams": 0
+   },
+   "j5669_flags": []
+  },
+  {
+   "row_id": "P5:03a_arch_squire_inhaler_1846",
+   "part": 5,
+   "old_in_s": 379.84,
+   "old_out_s": 387.8,
+   "in_s": 365.92,
+   "out_s": 373.88,
+   "duration_s": 7.96,
+   "vo_excerpt": "he is said to have asked when it would begin. It was already over. Liston was delighted.",
+   "asset_status": "BOUND_VERIFIED_FOR_J5669",
+   "source_origin": "J6252_PRESERVED_v03 (preserved_J4643_KEEP)",
+   "media": {
+    "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J2563_archive_composites_v09/P5_03a_arch_squire_inhaler_1846.mp4",
+    "sha256": "a619d21615b9998f36a9149c99acb1f5369e84c5db9569092554fdc8f16e53e0",
+    "source_window_s": [
+     0.0,
+     7.96
+    ],
+    "bytes": 500140,
+    "width": 1920,
+    "height": 1080,
+    "fps_raw": "30/1",
+    "fps": 30.0,
+    "frames": 239,
+    "duration_s": 7.966016,
+    "audio_streams": 0
+   },
+   "j5669_flags": []
+  },
+  {
+   "row_id": "P5:03b",
+   "part": 5,
+   "old_in_s": 387.8,
+   "old_out_s": 395.2,
+   "in_s": 373.88,
+   "out_s": 381.28,
+   "duration_s": 7.4,
+   "vo_excerpt": "He is said to have told the room, \"This Yankee dodge, gentlemen, beats mesmerism hollow.\"",
+   "asset_status": "BOUND_VERIFIED_FOR_J5669",
+   "source_origin": "J5668_CORRECTED (kept_still_2cut_slow_push)",
+   "media": {
+    "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_step3_still_pushes_v01/P5_03b_stillpush_2cut_v01_silent.mp4",
+    "sha256": "27293c402f046708fdab352956acc9c02f35069a15c2400910ce6553d5e7f9ba",
+    "source_window_s": [
+     0.0,
+     7.4
+    ],
+    "bytes": 2661975,
+    "width": 1920,
+    "height": 1080,
+    "fps_raw": "30/1",
+    "fps": 30.0,
+    "frames": 224,
+    "duration_s": 7.466667,
+    "audio_streams": 0
+   },
+   "j5669_flags": []
+  },
+  {
+   "row_id": "P5:04a",
+   "part": 5,
+   "old_in_s": 395.2,
+   "old_out_s": 401.96,
+   "in_s": 381.28,
+   "out_s": 388.04,
+   "duration_s": 6.76,
+   "vo_excerpt": "The fastest knife in London no longer needed to be fast.",
+   "asset_status": "BOUND_VERIFIED_FOR_J5669",
+   "source_origin": "J6252_PRESERVED_v03 (preserved_J4643_KEEP)",
+   "media": {
+    "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J2563_archive_composites_v09/P5_04a.mp4",
+    "sha256": "c7d6916b0906d026c7844bc9b6ec880c338572864aa873eb16fe7ee698f37c57",
+    "source_window_s": [
+     0.0,
+     6.76
+    ],
+    "bytes": 4071086,
+    "width": 1920,
+    "height": 1080,
+    "fps_raw": "30/1",
+    "fps": 30.0,
+    "frames": 203,
+    "duration_s": 6.766667,
+    "audio_streams": 0
+   },
+   "j5669_flags": []
+  },
+  {
+   "row_id": "P5:04b",
+   "part": 5,
+   "old_in_s": 401.96,
+   "old_out_s": 409.5,
+   "in_s": 388.04,
+   "out_s": 395.58,
+   "duration_s": 7.54,
+   "vo_excerpt": "The next year in Edinburgh, a doctor called James Young Simpson went looking for something even better.",
+   "asset_status": "BOUND_VERIFIED_FOR_J5669",
+   "source_origin": "J5668_CORRECTED (kept_still_2cut_slow_push)",
+   "media": {
+    "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_step3_still_pushes_v01/P5_04b_stillpush_2cut_v01_silent.mp4",
+    "sha256": "74ac61706df0133ccd5f3290797db70b529618708e6f58de39047a725024d142",
+    "source_window_s": [
+     0.0,
+     7.54
+    ],
+    "bytes": 2632498,
+    "width": 1920,
+    "height": 1080,
+    "fps_raw": "30/1",
+    "fps": 30.0,
+    "frames": 228,
+    "duration_s": 7.6,
+    "audio_streams": 0
+   },
+   "j5669_flags": []
+  },
+  {
+   "row_id": "P5:05a",
+   "part": 5,
+   "old_in_s": 409.5,
+   "old_out_s": 415.48,
+   "in_s": 395.58,
+   "out_s": 401.56,
+   "duration_s": 5.98,
+   "vo_excerpt": "One evening, he and two friends sniffed a liquid called chloroform at his dinner table,",
+   "asset_status": "BOUND_VERIFIED_FOR_J5669",
+   "source_origin": "J5668_CORRECTED (flow_veo_3_1_lite_720p_silent)",
+   "media": {
+    "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_clips_v01/P5_05a_lite8s_t01_silent.mp4",
+    "sha256": "033dd381c5f79566b91a8200a89ad6ab96491a1c27f63c1b62daab07902146eb",
+    "source_window_s": [
+     0.0,
+     5.98
+    ],
+    "bytes": 1551503,
+    "width": 1280,
+    "height": 720,
+    "fps_raw": "24/1",
+    "fps": 24.0,
+    "frames": 192,
+    "duration_s": 8.0,
+    "audio_streams": 0
+   },
+   "j5669_flags": []
+  },
+  {
+   "row_id": "P5:05b",
+   "part": 5,
+   "old_in_s": 415.48,
+   "old_out_s": 420.5,
+   "in_s": 401.56,
+   "out_s": 406.58,
+   "duration_s": 5.02,
+   "vo_excerpt": "and moments later, all three were out cold on the floor.",
+   "asset_status": "BOUND_VERIFIED_FOR_J5669",
+   "source_origin": "J5668_CORRECTED (flow_veo_3_1_lite_720p_silent)",
+   "media": {
+    "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_clips_v01/P5_05b_lite8s_t01_silent.mp4",
+    "sha256": "e933016e47191b5f95dc272e3ff76ef76f4c734b22cbbf739d668ad0bc94620d",
+    "source_window_s": [
+     0.0,
+     5.02
+    ],
+    "bytes": 1663662,
+    "width": 1280,
+    "height": 720,
+    "fps_raw": "24/1",
+    "fps": 24.0,
+    "frames": 192,
+    "duration_s": 8.0,
+    "audio_streams": 0
+   },
+   "j5669_flags": []
+  },
+  {
+   "row_id": "P5:06a_arch_simpson_1847",
+   "part": 5,
+   "old_in_s": 420.5,
+   "old_out_s": 426.8,
+   "in_s": 406.58,
+   "out_s": 412.88,
+   "duration_s": 6.3,
+   "vo_excerpt": "When they woke, Simpson knew he'd found it. Not everyone trusted it.",
+   "asset_status": "BOUND_VERIFIED_FOR_J5669",
+   "source_origin": "J6252_PRESERVED_v03 (preserved_J4643_KEEP)",
+   "media": {
+    "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J2563_archive_composites_v09/P5_06a_arch_simpson_1847.mp4",
+    "sha256": "8b558db9e4279ecba5b734f487d77e7c8d3b27a676ca2371f692ac3b29766fac",
+    "source_window_s": [
+     0.0,
+     6.3
+    ],
+    "bytes": 795553,
+    "width": 1920,
+    "height": 1080,
+    "fps_raw": "30/1",
+    "fps": 30.0,
+    "frames": 189,
+    "duration_s": 6.3,
+    "audio_streams": 0
+   },
+   "j5669_flags": []
+  },
+  {
+   "row_id": "P5:06b",
+   "part": 5,
+   "old_in_s": 426.8,
+   "old_out_s": 429.63,
+   "in_s": 412.88,
+   "out_s": 415.71,
+   "duration_s": 2.83,
+   "vo_excerpt": "Then in 1853,",
+   "asset_status": "BOUND_VERIFIED_FOR_J5669",
+   "source_origin": "J4643_KEEP_UNCHANGED",
+   "media": {
+    "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P5_06b_t01.mp4",
+    "sha256": "846d1420db729bed5ea6b5b251120c73930dbb5284a26bde7c27abf8eb9b3539",
+    "source_window_s": [
+     0.0,
+     2.83
+    ],
+    "bytes": 1241810,
+    "width": 1280,
+    "height": 720,
+    "fps_raw": "24/1",
+    "fps": 24.0,
+    "frames": 192,
+    "duration_s": 8.0,
+    "audio_streams": 0
+   },
+   "j5669_flags": []
+  },
+  {
+   "row_id": "P5:07a_arch_snow_chloroform_1858",
+   "part": 5,
+   "old_in_s": 429.63,
+   "old_out_s": 437.6,
+   "in_s": 415.71,
+   "out_s": 423.68,
+   "duration_s": 7.97,
+   "vo_excerpt": "a London doctor called John Snow gave chloroform to Queen Victoria for the birth of her son, Prince Leopold.",
+   "asset_status": "BOUND_VERIFIED_FOR_J5669",
+   "source_origin": "J6252_PRESERVED_v03 (repaired_J5662)",
+   "media": {
+    "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J5662_archive_composites_v10b/P5_07a_arch_snow_chloroform_1858.mp4",
+    "sha256": "9420f41f9a2f0682c8d67542b1d4b3f8212a349603936a7627f349c7fbf568e2",
+    "source_window_s": [
+     0.0,
+     7.97
+    ],
+    "bytes": 854584,
+    "width": 1920,
+    "height": 1080,
+    "fps_raw": "30/1",
+    "fps": 30.0,
+    "frames": 239,
+    "duration_s": 7.966667,
+    "audio_streams": 0
+   },
+   "j5669_flags": []
+  },
+  {
+   "row_id": "P5:07b",
+   "part": 5,
+   "old_in_s": 437.6,
+   "old_out_s": 444.14,
+   "in_s": 423.68,
+   "out_s": 430.22,
+   "duration_s": 6.54,
+   "vo_excerpt": "If it was good enough for the Queen, people decided, it was good enough for them.",
+   "asset_status": "BOUND_VERIFIED_FOR_J5669",
+   "source_origin": "J5668_CORRECTED (kept_still_2cut_slow_push)",
+   "media": {
+    "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_step3_still_pushes_v01/P5_07b_stillpush_2cut_v01_silent.mp4",
+    "sha256": "4101e67b4c61cb2dfb356e0aab0af7eab51d9a2f9127e43039063f17d109f944",
+    "source_window_s": [
+     0.0,
+     6.54
+    ],
+    "bytes": 2195630,
+    "width": 1920,
+    "height": 1080,
+    "fps_raw": "30/1",
+    "fps": 30.0,
+    "frames": 198,
+    "duration_s": 6.6,
+    "audio_streams": 0
+   },
+   "j5669_flags": []
+  },
+  {
+   "row_id": "P5:08a",
+   "part": 5,
+   "old_in_s": 444.14,
+   "old_out_s": 451.8,
+   "in_s": 430.22,
+   "out_s": 437.88,
+   "duration_s": 7.66,
+   "vo_excerpt": "But here's the frightening question: Is it safe to be put to sleep like that? Doesn't it sometimes go wrong?",
+   "asset_status": "BOUND_VERIFIED_FOR_J5669",
+   "source_origin": "J4643_KEEP_UNCHANGED",
+   "media": {
+    "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P5_08a_t01.mp4",
+    "sha256": "bf8ce8a3918cc6fad07081c39bc4ef2733ab856e6a5f07c256ba416bdbcb6976",
+    "source_window_s": [
+     0.0,
+     7.66
+    ],
+    "bytes": 754696,
+    "width": 1280,
+    "height": 720,
+    "fps_raw": "24/1",
+    "fps": 24.0,
+    "frames": 192,
+    "duration_s": 8.0,
+    "audio_streams": 0
+   },
+   "j5669_flags": []
+  },
+  {
+   "row_id": "P5:09a",
+   "part": 5,
+   "old_in_s": 451.8,
+   "old_out_s": 458.5,
+   "in_s": 437.88,
+   "out_s": 444.58,
+   "duration_s": 6.7,
+   "vo_excerpt": "Today, for a healthy adult, deaths caused by an anesthetic are very rare,",
+   "asset_status": "BOUND_VERIFIED_FOR_J5669",
+   "source_origin": "J5668_CORRECTED (flow_omni_1_2_flash_720p_silent)",
+   "media": {
+    "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_clips_v01/P5_09a_omni12_8s_omni_t01_silent.mp4",
+    "sha256": "0b1f390ca6f5665b2d2fbfd0621f7ebf30c56bac4c6fb73c67ffd84ffbb83a3b",
+    "source_window_s": [
+     0.0,
+     6.7
+    ],
+    "bytes": 1538537,
+    "width": 1280,
+    "height": 720,
+    "fps_raw": "24/1",
+    "fps": 24.0,
+    "frames": 192,
+    "duration_s": 8.0,
+    "audio_streams": 0
+   },
+   "j5669_flags": []
+  },
+  {
+   "row_id": "P5:09b_cg_safety_stadium",
+   "part": 5,
+   "old_in_s": 458.5,
+   "old_out_s": 465.74,
+   "in_s": 444.58,
+   "out_s": 451.82,
+   "duration_s": 7.24,
+   "vo_excerpt": "about one in every hundred thousand. Imagine a stadium full of 90,000 people",
+   "asset_status": "BOUND_VERIFIED_FOR_J5669",
+   "source_origin": "J6252_PRESERVED_v03 (preserved_J4643_KEEP)",
+   "media": {
+    "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J2563_free_graphics_v03/P5_09b_cg_safety_stadium.mp4",
+    "sha256": "cbc5c24f54a042005d9257eb4bd803cc7c6952c905c54887e624e16c7572f82f",
+    "source_window_s": [
+     0.0,
+     7.24
+    ],
+    "bytes": 201403,
+    "width": 1920,
+    "height": 1080,
+    "fps_raw": "30/1",
+    "fps": 30.0,
+    "frames": 217,
+    "duration_s": 7.233333,
+    "audio_streams": 0
+   },
+   "j5669_flags": []
+  },
+  {
+   "row_id": "P5:10a",
+   "part": 5,
+   "old_in_s": 465.74,
+   "old_out_s": 473.6,
+   "in_s": 451.82,
+   "out_s": 459.68,
+   "duration_s": 7.86,
+   "vo_excerpt": "all going to sleep for an operation. On average, fewer than one of them would die because of the anesthetic.",
+   "asset_status": "BOUND_VERIFIED_FOR_J5669",
+   "source_origin": "J4643_KEEP_UNCHANGED",
+   "media": {
+    "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P5_10a_t01.mp4",
+    "sha256": "6e15dbfde6abc2780655fc26ab63c6667eb4074ac2525b093abae02c905822e4",
+    "source_window_s": [
+     0.0,
+     7.86
+    ],
+    "bytes": 3012473,
+    "width": 1280,
+    "height": 720,
+    "fps_raw": "24/1",
+    "fps": 24.0,
+    "frames": 190,
+    "duration_s": 7.916667,
+    "audio_streams": 0
+   },
+   "j5669_flags": []
+  },
+  {
+   "row_id": "P5:11a",
+   "part": 5,
+   "old_in_s": 473.6,
+   "old_out_s": 481.2,
+   "in_s": 459.68,
+   "out_s": 467.28,
+   "duration_s": 7.6,
+   "vo_excerpt": "That's because a specially trained doctor, an anesthetist, stays beside you the whole time.",
+   "asset_status": "BOUND_VERIFIED_FOR_J5669",
+   "source_origin": "J4643_KEEP_UNCHANGED",
+   "media": {
+    "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P5_11a_t01.mp4",
+    "sha256": "ec3159748476682aceae589a03331befb2ff238af981d5778488eed7367c5156",
+    "source_window_s": [
+     0.0,
+     7.6
+    ],
+    "bytes": 1734867,
+    "width": 1280,
+    "height": 720,
+    "fps_raw": "24/1",
+    "fps": 24.0,
+    "frames": 190,
+    "duration_s": 7.916667,
+    "audio_streams": 0
+   },
+   "j5669_flags": []
+  },
+  {
+   "row_id": "P5:11b",
+   "part": 5,
+   "old_in_s": 481.2,
+   "old_out_s": 486.81,
+   "in_s": 467.28,
+   "out_s": 472.89,
+   "duration_s": 5.61,
+   "vo_excerpt": "They watch every heartbeat and every breath, and they keep adjusting the medicine",
+   "asset_status": "BOUND_VERIFIED_FOR_J5669",
+   "source_origin": "J4643_KEEP_UNCHANGED",
+   "media": {
+    "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P5_11b_t01.mp4",
+    "sha256": "bc1ba70821b1ef96c1f56556abcd4a40902eed3b9a907e8b5cd2d71944b0e612",
+    "source_window_s": [
+     0.0,
+     5.61
+    ],
+    "bytes": 1801072,
+    "width": 1280,
+    "height": 720,
+    "fps_raw": "24/1",
+    "fps": 24.0,
+    "frames": 190,
+    "duration_s": 7.916667,
+    "audio_streams": 0
+   },
+   "j5669_flags": []
+  },
+  {
+   "row_id": "P5:12a_cg_anesthetist_monitor",
+   "part": 5,
+   "old_in_s": 486.81,
+   "old_out_s": 491.2,
+   "in_s": 472.89,
+   "out_s": 477.28,
+   "duration_s": 4.39,
+   "vo_excerpt": "so you stay just asleep enough and no more.",
+   "asset_status": "BOUND_VERIFIED_FOR_J5669",
+   "source_origin": "J6252_PRESERVED_v03 (preserved_J4643_KEEP)",
+   "media": {
+    "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J2563_free_graphics_v03/P5_12a_cg_anesthetist_monitor.mp4",
+    "sha256": "c3eef98df3c53233c5199b50691ee945e8e50c293ed166b8ac2b9309e8842cb7",
+    "source_window_s": [
+     0.0,
+     4.39
+    ],
+    "bytes": 63045,
+    "width": 1920,
+    "height": 1080,
+    "fps_raw": "30/1",
+    "fps": 30.0,
+    "frames": 132,
+    "duration_s": 4.4,
+    "audio_streams": 0
+   },
+   "j5669_flags": []
+  },
+  {
+   "row_id": "P5:13a",
+   "part": 5,
+   "old_in_s": 491.2,
+   "old_out_s": 497.05,
+   "in_s": 477.28,
+   "out_s": 483.13,
+   "duration_s": 5.85,
+   "vo_excerpt": "Why was this so groundbreaking? Because it changed what surgery could be.",
+   "asset_status": "BOUND_VERIFIED_FOR_J5669",
+   "source_origin": "J4643_KEEP_UNCHANGED",
+   "media": {
+    "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P5_13a_t01.mp4",
+    "sha256": "8cc29ef7492088d9d0c7606d5b467717f966a35a600ad763043a0275e6cbf8e6",
+    "source_window_s": [
+     0.0,
+     5.85
+    ],
+    "bytes": 1577658,
+    "width": 1280,
+    "height": 720,
+    "fps_raw": "24/1",
+    "fps": 24.0,
+    "frames": 190,
+    "duration_s": 7.916667,
+    "audio_streams": 0
+   },
+   "j5669_flags": []
+  },
+  {
+   "row_id": "P5:13b",
+   "part": 5,
+   "old_in_s": 497.05,
+   "old_out_s": 502.55,
+   "in_s": 483.13,
+   "out_s": 488.63,
+   "duration_s": 5.5,
+   "vo_excerpt": "Once the patient slept, surgeons could slow down, take care,",
+   "asset_status": "BOUND_VERIFIED_FOR_J5669",
+   "source_origin": "J4643_KEEP_UNCHANGED",
+   "media": {
+    "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P5_13b_t01.mp4",
+    "sha256": "73c5ec166b3182a074cef64a30bb60ca19e2bcbca7144ce680cf1ea5ddb7ce87",
+    "source_window_s": [
+     0.0,
+     5.5
+    ],
+    "bytes": 2031410,
+    "width": 1280,
+    "height": 720,
+    "fps_raw": "24/1",
+    "fps": 24.0,
+    "frames": 190,
+    "duration_s": 7.916667,
+    "audio_streams": 0
+   },
+   "j5669_flags": []
+  },
+  {
+   "row_id": "P5:14a",
+   "part": 5,
+   "old_in_s": 502.55,
+   "old_out_s": 510.34,
+   "in_s": 488.63,
+   "out_s": 496.42,
+   "duration_s": 7.79,
+   "vo_excerpt": "and try operations that nobody would ever have dared before. But there was still one problem.",
+   "asset_status": "BOUND_VERIFIED_FOR_J5669",
+   "source_origin": "J6252_PRESERVED_v03 (preserved_J4643_KEEP)",
+   "media": {
+    "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J2563_archive_composites_v09/P5_14a.mp4",
+    "sha256": "31807644f490c6e932b085a2f6e8f3a2f8cf2f95b655018b2ff5f6ea23a660cd",
+    "source_window_s": [
+     0.0,
+     7.79
+    ],
+    "bytes": 21385786,
+    "width": 1920,
+    "height": 1080,
+    "fps_raw": "30/1",
+    "fps": 30.0,
+    "frames": 234,
+    "duration_s": 7.8,
+    "audio_streams": 0
+   },
+   "j5669_flags": []
+  },
+  {
+   "row_id": "P5:14b",
+   "part": 5,
+   "old_in_s": 510.34,
+   "old_out_s": 516.5,
+   "in_s": 496.42,
+   "out_s": 502.58,
+   "duration_s": 6.16,
+   "vo_excerpt": "Many patients slept peacefully through their operations and then fell ill a few days later.",
+   "asset_status": "BOUND_VERIFIED_FOR_J5669",
+   "source_origin": "J4643_KEEP_UNCHANGED",
+   "media": {
+    "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P5_14b_t01.mp4",
+    "sha256": "44bf194d81a18bb2bab5db7a0690f80ddce24086d115568b97f38818037cc108",
+    "source_window_s": [
+     0.0,
+     6.16
+    ],
+    "bytes": 2203271,
+    "width": 1280,
+    "height": 720,
+    "fps_raw": "24/1",
+    "fps": 24.0,
+    "frames": 190,
+    "duration_s": 7.916667,
+    "audio_streams": 0
+   },
+   "j5669_flags": []
+  },
+  {
+   "row_id": "P5:15a",
+   "part": 5,
+   "old_in_s": 516.5,
+   "old_out_s": 524.2,
+   "in_s": 502.58,
+   "out_s": 510.28,
+   "duration_s": 7.7,
+   "vo_excerpt": "The answer to that would need a microscope, a spray, and a surgeon called Joseph Lister.",
+   "asset_status": "BOUND_VERIFIED_FOR_J5669",
+   "source_origin": "J5668_CORRECTED (kept_still_2cut_slow_push)",
+   "media": {
+    "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_step3_still_pushes_v01/P5_15a_stillpush_2cut_v01_silent.mp4",
+    "sha256": "1414b46bbedebd64dc3dfa2dda3bd1e22d7adeaa743378d9b5bfeee9da5d338b",
+    "source_window_s": [
+     0.0,
+     7.7
+    ],
+    "bytes": 2398628,
+    "width": 1920,
+    "height": 1080,
+    "fps_raw": "30/1",
+    "fps": 30.0,
+    "frames": 232,
+    "duration_s": 7.733333,
+    "audio_streams": 0
+   },
+   "j5669_flags": []
+  },
+  {
+   "row_id": "P5:16a",
+   "part": 5,
+   "old_in_s": 524.2,
+   "old_out_s": 528.2,
+   "in_s": 510.28,
+   "out_s": 514.28,
+   "duration_s": 4.0,
+   "vo_excerpt": "A gas, a bag, and a globe.",
+   "asset_status": "BOUND_VERIFIED_FOR_J5669",
+   "source_origin": "J6252_PRESERVED_v03 (preserved_J4643_KEEP)",
+   "media": {
+    "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J2563_free_graphics_v03/P5_16a.mp4",
+    "sha256": "9da2e51cada90dac04d11d46f2f26aab34f1d756d28a65ed104cb7200779d385",
+    "source_window_s": [
+     0.0,
+     4.0
+    ],
+    "bytes": 64021,
+    "width": 1920,
+    "height": 1080,
+    "fps_raw": "30/1",
+    "fps": 30.0,
+    "frames": 120,
+    "duration_s": 4.0,
+    "audio_streams": 0
+   },
+   "j5669_flags": []
+  },
+  {
+   "row_id": "P5:16b_closing_watch_and_globe",
+   "part": 5,
+   "old_in_s": 528.2,
+   "old_out_s": 532.72,
+   "in_s": 514.28,
+   "out_s": 518.8,
+   "duration_s": 4.52,
+   "vo_excerpt": "Together, they turned surgery from a race into a sleep.",
+   "asset_status": "BOUND_VERIFIED_FOR_J5669",
+   "source_origin": "J4643_KEEP_UNCHANGED",
+   "media": {
+    "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P5_16b_closing_watch_and_globe_t01.mp4",
+    "sha256": "ac7289d60c26c880201853c99b20c9acf069ac2b5d3e88554751d6fe5e2775d9",
+    "source_window_s": [
+     0.0,
+     4.52
+    ],
+    "bytes": 963409,
+    "width": 1280,
+    "height": 720,
+    "fps_raw": "24/1",
+    "fps": 24.0,
+    "frames": 192,
+    "duration_s": 8.0,
+    "audio_streams": 0
+   },
+   "j5669_flags": []
+  },
+  {
+   "row_id": "P5:17_cream_end_card",
+   "part": 5,
+   "old_in_s": 532.72,
+   "old_out_s": 535.3,
+   "in_s": 518.8,
+   "out_s": 521.38,
+   "duration_s": 2.58,
+   "vo_excerpt": "",
+   "asset_status": "BOUND_VERIFIED_FOR_J5669",
+   "source_origin": "J6252_PRESERVED_v03 (preserved_J4643_KEEP)",
+   "media": {
+    "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J2563_free_graphics_v03/P5_17_cream_end_card.mp4",
+    "sha256": "f1af1c944b8b21b14932856bef4869d1c59efea2bb652901fda036f879ac839d",
+    "source_window_s": [
+     0.0,
+     2.58
+    ],
+    "bytes": 46573,
+    "width": 1920,
+    "height": 1080,
+    "fps_raw": "30/1",
+    "fps": 30.0,
+    "frames": 77,
+    "duration_s": 2.566016,
+    "audio_streams": 0
+   },
+   "j5669_flags": []
+  }
+ ],
+ "supersedes": {
+  "PICTURE_PLAN_v06_j5678.json": "cdef1a7938a61009cfcaa621e67e277edad399654a4273d1dce0346a923ac2af"
+ },
+ "opening_plates_ruling": "J7016 Chief PASS a8a11d43e4 (OWB), HOS PR #1343 merge 720398f343704c638314fc1bfd1ca0672fcb9a36; P1:10 v02 bound, v01 14fde8daf689 superseded"
+}
