@@ -1,0 +1,317 @@
+[
+  {
+    "at_utc": "2026-12-24T15:15:55+00:00",
+    "attached_frame": {
+      "approved_sha256": "8133e3fb5440b6c8634a801ecca34603c1ea126f2940cf4ddb8edd8d2c71ed97",
+      "attached_size": [
+        1376,
+        768
+      ],
+      "attached_src": "https://flow.google.com/asb/AEOJRHeMEFm6A4lVwudGWUmA0LHDhaeCdLbgMAepRHy0_cwbrtOUx5gdWLmVhKLjhJuldbTNoS78_d4A-fpQKhqUe2I2mMexdlQb3PzzTpetAa4gYW3cgc9dBJ4TpdaU6M9k3MBuK26Q5sPgSdQ1j6XC2dkMQaSOWinsSlMpw9oa=s1600-rw",
+      "end_empty": true,
+      "pixel_distance": 0.3582
+    },
+    "attempt": 3,
+    "balance_after": 7921,
+    "balance_before": 7945,
+    "batch": "Step 3 Omni 1.2 Flash",
+    "camera": "locked-off",
+    "charge_id": "HOS:011:J5668:P3:06b:omni_t01",
+    "chat_url": "https://flow.google.com/project/50cd9bba-f890-4aaa-b37d-b7129beda0d3/chat/5c176e20-93ea-4b43-8ebc-ad3fd7186dc1",
+    "completed_at_utc": "2026-12-24T15:16:45+00:00",
+    "credits_debited": 24,
+    "credits_expected": 24,
+    "elapsed_s": 46.3,
+    "film": "011",
+    "harvest_method": "context_menu_720p_original",
+    "job": "J7008",
+    "kind": "video_clip",
+    "maker": "gemini",
+    "outcome": "HARVESTED",
+    "parent_job": "J5668",
+    "part": "03",
+    "prompt": "Stylised 3D animated historical scene, painterly lighting, rich period wood, brass and glass textures. A calm tiered wooden lecture hall with warm even indoor lighting on the wooden benches and rows of seated men in dark coats. On the left, a bearded dark-haired man in a black frock coat stands completely steady holding a one-piece clear glass globe containing golden-brown organic clusters; the short clear glass tube fused to the right side of the globe stays rigidly joined to the globe and steady in one exact position at the seated young man's closed lips. On the right, the young man in a cream shirt sits calmly in the red wooden chair with his hand resting still on the wooden armrest. Every person, hand, and the one-piece glass globe with its fused side tube stays completely solid, unbroken, and motionless in its starting position. Locked-off camera. Preserve the supplied composition and object identities throughout; no new objects or writing. Silent.",
+    "prompt_sha256": "5e373dd38df5fe2c8b387a1697c8f655c792cdba4a87733b80e9ac424ccb2abf",
+    "provider_video_src": "https://flow.google.com/asb/AEOJRHfuLz17a6kp1fA4Zqzj6mGLmYTUEoBfigQhyAU2JzhV3ISJndjxmNTgGlS3oJ7NywrCSp7cyfnzG2l03Bx-5Qqbbt4GrO72w7TuwKtp9A0ZQiQcdz6CYUpanflGNq-6sV-T1kbe8igRH16pnO7qdZXPDWoecXcq7JSEyozM",
+    "raw_bytes": 2221552,
+    "raw_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_clips_v01/P3_06b_omni12_8s_omni_t01_raw.mp4",
+    "raw_sha256": "2af55dc6c5a7446180101c0c555d5b78c4f95e914500c5c0bbb4b3e55b8f93e1",
+    "requested_duration_s": 8,
+    "reservation_id": "HOS011_J7008_STEP3_OMNI_3",
+    "review_status": "PENDING_NON_MAKER_STEP3_OMNI_CHECK",
+    "route_ruling": "J7007 Chief ruling (24 Dec 2026) + CHIEF_RULING_RECOVERY_v01.md Step 3 Omni 1.2 Flash",
+    "row_id": "P3:06b",
+    "start_still_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5905_p3_06b_v02/P3_06b_start_v02.png",
+    "start_still_sha256": "8133e3fb5440b6c8634a801ecca34603c1ea126f2940cf4ddb8edd8d2c71ed97",
+    "state_tag": "omni_t01",
+    "step": "recovery_step3_omni12",
+    "still_source": "J5905 kept still",
+    "suggested_filename": "Men_in_lecture_hall_e15361db.mp4",
+    "take": "omni_t01",
+    "technical": {
+      "aspect_ratio": 1.7778,
+      "codec": "h264",
+      "decode_ok": true,
+      "duration_s": 8.0,
+      "height": 720,
+      "nb_frames_counted": 192,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "24/1",
+      "raw_audio_streams": 1,
+      "silent_audio_streams": 0,
+      "silent_bytes": 1087828,
+      "silent_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_clips_v01/P3_06b_omni12_8s_omni_t01_silent.mp4",
+      "silent_sha256": "dcca50a7f26d7b2b6cb360a1bb968a261ef831633fe9920f041475c231d4f3ba",
+      "width": 1280
+    },
+    "tile_thumb_src": "https://flow.google.com/asb/AEOJRHfuLz17a6kp1fA4Zqzj6mGLmYTUEoBfigQhyAU2JzhV3ISJndjxmNTgGlS3oJ7NywrCSp7cyfnzG2l03Bx-5Qqbbt4GrO72w7TuwKtp9A0ZQiQcdz6CYUpanflGNq-6sV-T1kbe8igRH16pnO7qdZXPDWoecXcq7JSEyozM",
+    "ui": {
+      "account_sha256": "81a01c9d841483f444008cd69e98b26019e032ed75b5e33e17409a76c6525ce9",
+      "aspects": [
+        "16:9"
+      ],
+      "balances": [
+        7945
+      ],
+      "create_count": 1,
+      "durations": [
+        "8s"
+      ],
+      "entitlement_read_at": "2026-12-24T15:15:54+00:00",
+      "host": "flow.google.com",
+      "model_choices": [
+        "Omni 1.2 Flash",
+        "Veo 3.1 - Lite"
+      ],
+      "models": [
+        "Omni 1.2 Flash"
+      ],
+      "outputs": [
+        "x1"
+      ],
+      "pill": "Omni 1.2 Flash crop_16_9 8s x1",
+      "prices": [
+        "Generating will use 24 credits"
+      ],
+      "resolutions": [
+        "720p"
+      ],
+      "ultra": true
+    },
+    "used_window_s": [
+      0.0,
+      7.08
+    ],
+    "why": "Step-3 Omni 1.2 Flash apparatus slot after Step-2 Veo Lite FIX (glass mouthpiece detached from sphere ~3.5 s); J7007 Chief ruling (24 Dec 2026) + CHIEF_RULING_RECOVERY_v01.md Step 3 Omni 1.2 Flash"
+  },
+  {
+    "at_utc": "2026-12-24T15:17:03+00:00",
+    "attached_frame": {
+      "approved_sha256": "a123d7ffa261e35b16ab88d65359b216b2e3fe0148ba5825b4c4f41b0659fa89",
+      "attached_size": [
+        1376,
+        768
+      ],
+      "attached_src": "https://flow.google.com/asb/AEOJRHcFG1oWpBaEUE1pMH6ZxgwRWKRSMQ28eIUEWB_EbZSV48vdeg8cxscwxOHHHf9r1Jq8v5_pMQphR_YvpIOEicn5-LchKMBwOVBkhlgpVkrttrVUjffdr9wA_yC3qujmPQD7SNusOmbde7ns9VN5StrPCzhntk09Otg0ZE4UYA=s1600-rw",
+      "end_empty": true,
+      "pixel_distance": 0.3309
+    },
+    "attempt": 3,
+    "balance_after": 7906,
+    "balance_before": 7921,
+    "batch": "Step 3 Omni 1.2 Flash",
+    "camera": "locked-off",
+    "charge_id": "HOS:011:J5668:P5:02a:omni_t01",
+    "chat_url": "https://flow.google.com/project/50cd9bba-f890-4aaa-b37d-b7129beda0d3/chat/85d62695-bc9a-4865-8f8f-8b5f902a1aec",
+    "completed_at_utc": "2026-12-24T15:17:45+00:00",
+    "credits_debited": 15,
+    "credits_expected": 15,
+    "elapsed_s": 40.1,
+    "film": "011",
+    "harvest_method": "context_menu_720p_original",
+    "job": "J7008",
+    "kind": "video_clip",
+    "maker": "gemini",
+    "outcome": "HARVESTED",
+    "parent_job": "J5668",
+    "part": "05",
+    "prompt": "Stylised 3D animated historical scene, painterly lighting, rich period wood, brass and glass textures. A calm tiered wooden lecture hall with warm even indoor lighting on the wooden benches and rows of seated men in dark coats. A man in a cream shirt lies under a cream sheet on a wooden table, head resting on two pillows, staying deeply asleep with eyes tightly shut and head completely still; he does not wake. A young dark-haired man in a dark coat leans calmly beside him holding the dark wooden hourglass cup steady, and a tall balding man with grey side-whiskers in a black frock coat stands motionless watching; both keep closed mouths and fixed hands. On the small wooden table at left, the two-tier clear glass vessel with its dark wooden finial top, the single continuous dark curved tube, and the single textured golden-amber organic mass inside the upper glass bulb stay completely solid, rigid, and unchanging in shape and texture. Locked-off camera. Preserve the supplied composition and object identities throughout; no new objects or writing. Silent.",
+    "prompt_sha256": "345c5256dea37faa0a6ff8f6b15209d8547a1dd5c279b50a5bed62e8683b1c2f",
+    "provider_video_src": "https://flow.google.com/asb/AEOJRHcaNXVuJ86HXaIvM7maPczRWIMjqngOdthyOTsJZTqTxr2EiwpHCV7oZyRZPZwo6Q0Zj1BBZxUiWZD7rBqNT5oEpyQvANZ9OLtVLpbTWxqLWt2r5DlFsDoNvd0l7DlgdKOjlRduRSmZ1PHhgfzVOaB_AKpVu67makGllwHpFA",
+    "raw_bytes": 1719432,
+    "raw_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_clips_v01/P5_02a_omni12_5s_omni_t01_raw.mp4",
+    "raw_sha256": "078b2072192d4fdcb2eb98b44dc7de9f923a92b47d46f556b9f0de5b5771eba6",
+    "requested_duration_s": 5,
+    "reservation_id": "HOS011_J7008_STEP3_OMNI_3",
+    "review_status": "PENDING_NON_MAKER_STEP3_OMNI_CHECK",
+    "route_ruling": "J7007 Chief ruling (24 Dec 2026) + CHIEF_RULING_RECOVERY_v01.md Step 3 Omni 1.2 Flash",
+    "row_id": "P5:02a",
+    "start_still_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J6855_start_stills_v01/P5_02a_start_t2.png",
+    "start_still_sha256": "a123d7ffa261e35b16ab88d65359b216b2e3fe0148ba5825b4c4f41b0659fa89",
+    "state_tag": "omni_t01",
+    "step": "recovery_step3_omni12",
+    "still_source": "J6907 kept still",
+    "suggested_filename": "Men_in_lecture_hall_watching_2c4ba173.mp4",
+    "take": "omni_t01",
+    "technical": {
+      "aspect_ratio": 1.7778,
+      "codec": "h264",
+      "decode_ok": true,
+      "duration_s": 5.0,
+      "height": 720,
+      "nb_frames_counted": 120,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "24/1",
+      "raw_audio_streams": 1,
+      "silent_audio_streams": 0,
+      "silent_bytes": 632505,
+      "silent_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_clips_v01/P5_02a_omni12_5s_omni_t01_silent.mp4",
+      "silent_sha256": "643af5610c572d87eb3294e5fd5872294bd205526a322453ab4a123a7ce2949a",
+      "width": 1280
+    },
+    "tile_thumb_src": "https://flow.google.com/asb/AEOJRHcaNXVuJ86HXaIvM7maPczRWIMjqngOdthyOTsJZTqTxr2EiwpHCV7oZyRZPZwo6Q0Zj1BBZxUiWZD7rBqNT5oEpyQvANZ9OLtVLpbTWxqLWt2r5DlFsDoNvd0l7DlgdKOjlRduRSmZ1PHhgfzVOaB_AKpVu67makGllwHpFA",
+    "ui": {
+      "account_sha256": "81a01c9d841483f444008cd69e98b26019e032ed75b5e33e17409a76c6525ce9",
+      "aspects": [
+        "16:9"
+      ],
+      "balances": [
+        7921
+      ],
+      "create_count": 1,
+      "durations": [
+        "5s"
+      ],
+      "entitlement_read_at": "2026-12-24T15:17:01+00:00",
+      "host": "flow.google.com",
+      "model_choices": [
+        "Omni 1.2 Flash",
+        "Veo 3.1 - Lite"
+      ],
+      "models": [
+        "Omni 1.2 Flash"
+      ],
+      "outputs": [
+        "x1"
+      ],
+      "pill": "Omni 1.2 Flash crop_16_9 5s x1",
+      "prices": [
+        "Generating will use 15 credits"
+      ],
+      "resolutions": [
+        "720p"
+      ],
+      "ultra": true
+    },
+    "used_window_s": [
+      0.0,
+      3.77
+    ],
+    "why": "Step-3 Omni 1.2 Flash apparatus slot after Step-2 Veo Lite FIX (upper chamber golden mass morphed into wooden disc stack from 0.5 s); J7007 Chief ruling (24 Dec 2026) + CHIEF_RULING_RECOVERY_v01.md Step 3 Omni 1.2 Flash"
+  },
+  {
+    "at_utc": "2026-12-24T15:18:02+00:00",
+    "attached_frame": {
+      "approved_sha256": "1291d63baf9ba670c6b890e649b3a4dbe321343b8f1d9fb43476fbe192cdd8ce",
+      "attached_size": [
+        1376,
+        768
+      ],
+      "attached_src": "https://flow.google.com/asb/AEOJRHfnSO58b-6IMuRpGumym2qAVCPK310_8Vl0e16TTEVOft2ZW5psjbMSa56oNdWjJ77rfk2gx9XkhdXwIAlGgVKejh_cSulRKLxpXVb1oF5eElu_qedvf98VJW1zrOssSOQqBblMdmMqHKwhsNKr5nGiBuMNQspg9zGoLnNPlQ=s1600-rw",
+      "end_empty": true,
+      "pixel_distance": 0.3389
+    },
+    "attempt": 3,
+    "balance_after": 7882,
+    "balance_before": 7906,
+    "batch": "Step 3 Omni 1.2 Flash",
+    "camera": "very slow push in",
+    "charge_id": "HOS:011:J5668:P5:09a:omni_t01",
+    "chat_url": "https://flow.google.com/project/50cd9bba-f890-4aaa-b37d-b7129beda0d3/chat/5f252807-4e90-4653-b652-b1369f0d8299",
+    "completed_at_utc": "2026-12-24T15:18:49+00:00",
+    "credits_debited": 24,
+    "credits_expected": 24,
+    "elapsed_s": 44.8,
+    "film": "011",
+    "harvest_method": "context_menu_720p_original",
+    "job": "J7008",
+    "kind": "video_clip",
+    "maker": "gemini",
+    "outcome": "HARVESTED",
+    "parent_job": "J5668",
+    "part": "05",
+    "prompt": "Stylised 3D animated historical scene, painterly lighting, rich period wood, brass and glass textures. A clean modern cream-and-grey hospital equipment console in a quiet evenly lit hospital room. The idle console holds two white canisters with purple and yellow bands and grey knobs, a recessed vertical glass panel with three vertical clear tubes each containing one stationary sphere (green in the left tube, blue in the middle tube, silver in the right tube) above green, blue and white buttons, two small round gauges, a blank pad, a flat metal tray, and still blue and white ribbed hoses draped neatly on the left side. Every sphere inside the three glass tubes, every dial, button, canister, hose, pad and tray stays completely locked in place and motionless as a solid idle machine. Very slow push in. Preserve the supplied composition and object identities throughout; no new objects or writing. Silent.",
+    "prompt_sha256": "17373138350581ec8f9341678a009b3d771b207b10502116016d1a15d4c1ad67",
+    "provider_video_src": "https://flow.google.com/asb/AEOJRHfQ2mDQevuNE_Pjuvk8dZVNkvyXgCR_4CAG0P7Ljsl5ZDYD_NWeqlXQy6i4ZXT9tofCRFoOEYvhTfCkrA-qQT8MLG0lBDmHcFrnf_B9CE6_kSQPZ6iiqogyzJSE4U_Y7rnXXp4L1Cc1CwjamsDIJya7_iPMhX-TdCUp3E6n",
+    "raw_bytes": 2672655,
+    "raw_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_clips_v01/P5_09a_omni12_8s_omni_t01_raw.mp4",
+    "raw_sha256": "c7277a6311ca368dc29c2b62a67b5609bd70a39ec99464ec753fd4107275622f",
+    "requested_duration_s": 8,
+    "reservation_id": "HOS011_J7008_STEP3_OMNI_3",
+    "review_status": "PENDING_NON_MAKER_STEP3_OMNI_CHECK",
+    "route_ruling": "J7007 Chief ruling (24 Dec 2026) + CHIEF_RULING_RECOVERY_v01.md Step 3 Omni 1.2 Flash",
+    "row_id": "P5:09a",
+    "start_still_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5718_corrected_starts_v02/P5_09a_start_v02.png",
+    "start_still_sha256": "1291d63baf9ba670c6b890e649b3a4dbe321343b8f1d9fb43476fbe192cdd8ce",
+    "state_tag": "omni_t01",
+    "step": "recovery_step3_omni12",
+    "still_source": "J5718 kept still",
+    "suggested_filename": "Hospital_equipment_console_in_room_3f3922c2.mp4",
+    "take": "omni_t01",
+    "technical": {
+      "aspect_ratio": 1.7778,
+      "codec": "h264",
+      "decode_ok": true,
+      "duration_s": 8.0,
+      "height": 720,
+      "nb_frames_counted": 192,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "24/1",
+      "raw_audio_streams": 1,
+      "silent_audio_streams": 0,
+      "silent_bytes": 1538537,
+      "silent_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_clips_v01/P5_09a_omni12_8s_omni_t01_silent.mp4",
+      "silent_sha256": "0b1f390ca6f5665b2d2fbfd0621f7ebf30c56bac4c6fb73c67ffd84ffbb83a3b",
+      "width": 1280
+    },
+    "tile_thumb_src": "https://flow.google.com/asb/AEOJRHfQ2mDQevuNE_Pjuvk8dZVNkvyXgCR_4CAG0P7Ljsl5ZDYD_NWeqlXQy6i4ZXT9tofCRFoOEYvhTfCkrA-qQT8MLG0lBDmHcFrnf_B9CE6_kSQPZ6iiqogyzJSE4U_Y7rnXXp4L1Cc1CwjamsDIJya7_iPMhX-TdCUp3E6n",
+    "ui": {
+      "account_sha256": "81a01c9d841483f444008cd69e98b26019e032ed75b5e33e17409a76c6525ce9",
+      "aspects": [
+        "16:9"
+      ],
+      "balances": [
+        7906
+      ],
+      "create_count": 1,
+      "durations": [
+        "8s"
+      ],
+      "entitlement_read_at": "2026-12-24T15:18:01+00:00",
+      "host": "flow.google.com",
+      "model_choices": [
+        "Omni 1.2 Flash",
+        "Veo 3.1 - Lite"
+      ],
+      "models": [
+        "Omni 1.2 Flash"
+      ],
+      "outputs": [
+        "x1"
+      ],
+      "pill": "Omni 1.2 Flash crop_16_9 8s x1",
+      "prices": [
+        "Generating will use 24 credits"
+      ],
+      "resolutions": [
+        "720p"
+      ],
+      "ultra": true
+    },
+    "used_window_s": [
+      0.0,
+      6.7
+    ],
+    "why": "Step-3 Omni 1.2 Flash apparatus slot after Step-2 Veo Lite FIX (specks from 0.5 s and jumping gauge beads); J7007 Chief ruling (24 Dec 2026) + CHIEF_RULING_RECOVERY_v01.md Step 3 Omni 1.2 Flash"
+  }
+]

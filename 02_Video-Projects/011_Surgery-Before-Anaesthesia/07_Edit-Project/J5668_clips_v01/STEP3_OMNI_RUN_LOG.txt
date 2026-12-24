@@ -1,0 +1,31 @@
+PRECHECK OK: 3 Omni 1.2 Flash rows verified, spent_011=215/400, spent_step3=0/180
+
+=== OMNI 1.2 FLASH P3:06b omni_t01 (16:9, 720p, 8s, used=7.08s; spent_011=215/400, step3=0/180) ===
+  dismissed banner via 'Agree'
+  Live price read: Generating will use 24 credits (24 cr; cap <= 60)
+  attached Start frame P3_06b_start_v02.png
+  Start frame verified pixel_dist=0.3582
+  clicked Create for HOS:011:J5668:P3:06b:omni_t01 (price=24 cr, balance_before=7945)
+  SAVED RAW FIRST (context_menu_720p_original): P3_06b_omni12_8s_omni_t01_raw.mp4 (2221552 B, sha=2af55dc6c5a74461)
+  OMNI OK P3:06b omni_t01: 1280x720 8.0s fps=24/1 frames=192 audio=0 decode=True debit=24 cr (7945->7921) (46.3s)
+
+=== OMNI 1.2 FLASH P5:02a omni_t01 (16:9, 720p, 5s, used=3.77s; spent_011=239/400, step3=24/180) ===
+  dismissed banner via 'Agree'
+  Live price read: Generating will use 15 credits (15 cr; cap <= 60)
+  attached Start frame P5_02a_start_t2.png
+  Start frame verified pixel_dist=0.3309
+  clicked Create for HOS:011:J5668:P5:02a:omni_t01 (price=15 cr, balance_before=7921)
+  SAVED RAW FIRST (context_menu_720p_original): P5_02a_omni12_5s_omni_t01_raw.mp4 (1719432 B, sha=078b2072192d4fdc)
+  OMNI OK P5:02a omni_t01: 1280x720 5.0s fps=24/1 frames=120 audio=0 decode=True debit=15 cr (7921->7906) (40.1s)
+
+=== OMNI 1.2 FLASH P5:09a omni_t01 (16:9, 720p, 8s, used=6.7s; spent_011=254/400, step3=39/180) ===
+  dismissed banner via 'Agree'
+  Live price read: Generating will use 24 credits (24 cr; cap <= 60)
+  attached Start frame P5_09a_start_v02.png
+  Start frame verified pixel_dist=0.3389
+  clicked Create for HOS:011:J5668:P5:09a:omni_t01 (price=24 cr, balance_before=7906)
+  SAVED RAW FIRST (context_menu_720p_original): P5_09a_omni12_8s_omni_t01_raw.mp4 (2672655 B, sha=c7277a6311ca368d)
+  OMNI OK P5:09a omni_t01: 1280x720 8.0s fps=24/1 frames=192 audio=0 decode=True debit=24 cr (7906->7882) (44.8s)
+RELEASED reservation HOS011_J7008_STEP3_OMNI_3
+
+DONE J7008 Step-3 Omni 1.2 Flash: harvested=3/3, step3_credits=63/180, spent_011=278/400
