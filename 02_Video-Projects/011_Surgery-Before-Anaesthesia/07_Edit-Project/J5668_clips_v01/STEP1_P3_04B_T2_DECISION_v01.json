@@ -1,0 +1,58 @@
+{
+  "film": "011",
+  "job": "J7002",
+  "ref": "J5668",
+  "maker_job": "J7001",
+  "step": "recovery_step1_stills_p3_04b_t2_v01",
+  "reviewer": "claudecode (non-maker; take 2 made by gemini)",
+  "maker": "gemini",
+  "at_utc": "2026-12-24T14:00:00Z",
+  "method": "Full-resolution take-2 PNG and the 3-up NAS comparison sheet (original | take 1 | take 2) viewed as images; 2x LANCZOS crops of top-left tier, top-right tier, middle-left tier, middle-right/front-right tier and foreground man. Stills only; no moving video or audio involved.",
+  "qa_artifacts_nas": "studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_recovery_step1_stills_v01/_qa_J7002/ (crop_tl, crop_tr, crop_ml, crop_mr, crop_man; 2x, coords below are in the 1376x768 frame)",
+  "receipts_verified": {
+    "sha256sums_txt": "14/14 OK (shasum -a 256 -c)",
+    "take2_sha256": "0e86d53178741d1b01ad18354da779025f451486dc779d41ea0e40bd0e291057",
+    "take2_sha_match": true,
+    "take2_bytes": 1075220,
+    "take2_dimensions": [
+      1376,
+      768
+    ],
+    "original_sha_match": true,
+    "take1_sha_match": true,
+    "sheet_orig_vs_t2_sha_match": true,
+    "sheet_orig_vs_t1_vs_t2_sha_match": true,
+    "credits_debited": 0,
+    "balance_before": 8010,
+    "balance_after": 8010,
+    "cash_gbp": 0,
+    "source": "NAS STEP1_P3_04B_T2_MANIFEST_v01.json (also HOS PR #1328, open)"
+  },
+  "row": {
+    "row": "P3:04b",
+    "file": "P3_04b_start_rec_t2.png",
+    "take": 2,
+    "takes_allowed": 2,
+    "decision": "FIX",
+    "passes": [
+      "same foreground man (face, hair, sideburns, dark frock coat), looking down at the bundle",
+      "five-fingered hands holding the small golden bundle at waist height",
+      "wooden demonstration table, instruments, brass jar, chair, central stairs, tall sunlit windows and brass rails match the original",
+      "no writing, no papers or notebooks, no pointing, no new objects",
+      "most hands rest in laps; nobody grips or leans on a rail in the front and middle tiers",
+      "big improvement over the original and take 1 (no waving papers, no leaning over rails)"
+    ],
+    "faults": [
+      {
+        "check": "audience posture",
+        "detail": "Top tiers still show spectators standing behind the rail with their whole torso above the rail top: top-left about (235,45) and (325,70); top-right about (1096,70) and (1221,45), plus the back row along the right window. The brief requires every spectator seated low, crowd below the rail tops, nobody standing."
+      },
+      {
+        "check": "faces and mouths",
+        "detail": "Several spectators have open mouths or parted lips showing teeth: top-right tier moustached man about (941,195); front-right tier about (931,440) and (833,435); middle-right about (811,250); middle-left about (552,252) and (300,210). In Veo these would turn into talking."
+      }
+    ]
+  },
+  "outcome": "FIX. Take 2 was the last allowed take, so per the Chief ruling on J6997 and CHIEF_RULING_RECOVERY_v01.md Step 3: no Step-2 (Veo 3.1 - Lite) video take for P3:04b; use its kept still with our own slow push. Which still is kept for the push (original, take 1 or take 2) is not chosen here; that is for the Chief/Step 3 maker. As a fact only: take 2 is the cleanest of the three on papers, pointing and rail leaning.",
+  "not_granted": "Not picture PASS, not assembly release. J5668 stays open. GBP 0, nothing generated."
+}
