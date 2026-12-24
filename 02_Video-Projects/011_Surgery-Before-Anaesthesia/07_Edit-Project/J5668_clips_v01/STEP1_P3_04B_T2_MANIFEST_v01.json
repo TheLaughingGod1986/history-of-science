@@ -1,0 +1,100 @@
+{
+  "job": "J7001",
+  "parent_job": "J5668",
+  "step": "recovery_step1_stills_p3_04b_t2_v01",
+  "ruling": "orbit-with-ben:jobs/reviews/J6997/CHIEF_RULING.md",
+  "recovery_ruling": "02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J5668_clips_v01/CHIEF_RULING_RECOVERY_v01.md",
+  "merged_record_prs": {
+    "pr_1325": {
+      "head_sha": "d950862e3002140757c4d241e53d6f687d2e4fec",
+      "merge_sha": "f0960bd13de526622db4e3a2a8cea80ceb1c3a7a"
+    },
+    "pr_1326": {
+      "head_sha": "bd59829a7fce0416b316cd9fa0b16052ed29ded9",
+      "merge_sha": "9382b10d1dcecb392078a3c45a0a30f167e0b96b"
+    }
+  },
+  "maker": "gemini",
+  "built_at_utc": "2026-12-24T13:51:24+00:00",
+  "total_credits_debited": 0,
+  "cash_gbp": 0,
+  "row": {
+    "at_utc": "2026-12-24T13:50:56+00:00",
+    "attachments": [
+      {
+        "sha256": "b6e2c84801ce3d1b9ef0a116eefbdc6658188583d698916d98425607c395baa0",
+        "slot": 1,
+        "source": "NAS:studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5730_sibling_starts_v01/P3_04b_start_v01.png",
+        "upload_name": "J7001s1_P3_04b_t2_s135038_ref1_b6e2c848.png"
+      }
+    ],
+    "balance_after": 8010,
+    "balance_before": 8010,
+    "chat_url": "https://flow.google.com/project/50cd9bba-f890-4aaa-b37d-b7129beda0d3/chat/b4dbea50-eff5-46e7-a6d3-f66b21ef31da",
+    "completed_at_utc": "2026-12-24T13:51:23+00:00",
+    "credits_debited": 0,
+    "elapsed_s": 26.8,
+    "job": "J7001",
+    "parent_job": "J5668",
+    "kind": "new start still take 2 (last allowed take after J6997 FIX on take 1)",
+    "maker": "gemini",
+    "max_takes": 2,
+    "nas_output_path": "NAS:studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_recovery_step1_stills_v01/P3_04b_start_rec_t2.png",
+    "output_bytes": 1075220,
+    "output_dimensions": [
+      1376,
+      768
+    ],
+    "output_sha256": "0e86d53178741d1b01ad18354da779025f451486dc779d41ea0e40bd0e291057",
+    "project": "https://flow.google.com/project/50cd9bba-f890-4aaa-b37d-b7129beda0d3",
+    "prompt": "Same 3D animated style, same foreground man, same wooden demonstration table and instruments, and same tiered wooden lecture hall with brass rails and tall sunlit windows as the attached picture, 16:9. Keep the foreground man in the dark frock coat standing calmly beside the wooden table, holding the small golden cloth bundle in both five-fingered hands at waist height and looking down at it, and keep the table, instruments, chair, stairs, windows, and warm daylight identical to the attached picture. Redraw the entire audience across every tier (front, middle, and top rows) so every spectator sits deeply and low back on their wooden bench, well below the tops of the brass rails. Every brass rail on every tier is completely bare and untouched, with clear empty space between the bare brass rails and the seated crowd behind them. Every spectator leans slightly back on the bench with shoulders low, empty hands folded down in their laps behind the wooden tier fronts, and zero hands touching or resting on any rail. Every spectator face across all rows is calm and silent with lips firmly closed together and no open mouths. Nobody stands, leans forward, points, raises an arm, or holds any papers or notebooks. No papers, notebooks, writing, or new objects anywhere.",
+    "prompt_sha256": "6117b713f7ab023a2fae12b3eb62bf39098fe24bf3e1914b7e13a46633386b72",
+    "provider_src": "https://flow.google.com/asb/AEOJRHfk2CrLAHew3KiBeW4ic38OUJkdmVZSk3n6uQ-JeDYe58vut_2S5xeE4otjDJc30-XGUv3RCaut04cUl81qoywsUXxDzWOSHCcsd3BoK_VmP6Eb0L6OYfT9lNVYpeCNGLmMugvzhLypmJ7EWjEBj8nmmuAoU4yGLRMAl8AF=s1600-rw",
+    "row_id": "P3:04b",
+    "status": "OK",
+    "step": "recovery_step1_stills_p3_04b_t2_v01",
+    "take": 2,
+    "ui": {
+      "account_sha256": "81a01c9d841483f444008cd69e98b26019e032ed75b5e33e17409a76c6525ce9",
+      "aspects": [
+        "16:9"
+      ],
+      "balance_before": 8010,
+      "create_count": 1,
+      "entitlement_read_at": "2026-12-24T13:50:55+00:00",
+      "host": "flow.google.com",
+      "models": [
+        "Nano Banana 2.1"
+      ],
+      "outputs": [
+        "x1"
+      ],
+      "pill": "\ud83c\udf4c Nano Banana 2.1 crop_16_9 x1",
+      "prices": [
+        "Generating will use 0 credits"
+      ],
+      "qualities": [
+        "High"
+      ],
+      "ultra": true
+    },
+    "visual_review": "PENDING_INDEPENDENT_REVIEW",
+    "take1_reference": {
+      "path": "NAS:studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_recovery_step1_stills_v01/P3_04b_start_rec_t1.png",
+      "sha256": "70278ff93c38fd4a26ca3f05c691b31d40e9b3aed455e606f8ef23ad991e8fda",
+      "verdict": "FIX (J6997)"
+    },
+    "compare_sheets": {
+      "orig_vs_t2": {
+        "path": "NAS:studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_recovery_step1_stills_v01/sheets/compare_P3_04b_orig_vs_t2.jpg",
+        "sha256": "c0a693eaef191b4721aba0fb496a4d3d171c1d9520650fd224b805b28b1c357b",
+        "bytes": 420244
+      },
+      "orig_vs_t1_vs_t2": {
+        "path": "NAS:studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_recovery_step1_stills_v01/sheets/compare_P3_04b_orig_vs_t1_vs_t2.jpg",
+        "sha256": "620d44cac361e2b40ef490afb64baf754d2d814aceb5e7a977a5150149b689e1",
+        "bytes": 414504
+      }
+    }
+  }
+}
