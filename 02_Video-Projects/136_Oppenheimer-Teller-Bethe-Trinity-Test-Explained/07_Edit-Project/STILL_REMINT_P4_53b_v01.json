@@ -1,0 +1,48 @@
+{
+  "job": "J6938",
+  "by": "gemini",
+  "film": "HOS:136",
+  "row": "P4:53b",
+  "take": 2,
+  "basis": "Both Veo 3.1 - Lite attempts on P4:53b from P4_53b_t1.png (t01 and reworded generic motion-only t02) hit 0-cr FAILED_POLICY ('may include a prominent person') due to stylized actor resemblance.",
+  "prompt_change": "Replaced lean fair-haired frontal physicist and dial console with broad-shouldered, rounder-faced mid-forties animated engineer with tousled sandy-brown hair and tortoiseshell glasses in three-quarter rear-side view looking toward a small dark rain-streaked window beside a plain wooden desk of unmarked brass toggle switches (zero dials, zero gauges, zero clock, zero writing or numbers), hands resting calmly at sides.",
+  "file": "studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/04_Generated-Clips/stills_v02/P4_53b_t2.png",
+  "sha256": "dde8defc53f07f8a79e753f7e654f7161d9897f00c5b7c2858a45ebee4e4f5ca",
+  "bytes": 858575,
+  "dimensions": [
+    1376,
+    768
+  ],
+  "t1_untouched": {
+    "file": "studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/04_Generated-Clips/stills_v02/P4_53b_t1.png",
+    "sha256": "d2411c779c9be7b7579a753d55c8928537788f7c87bfcfda21464f6cb3b36412"
+  },
+  "tool": "Flow Nano Banana 2.1, 16:9, x1, High, 0 credits (J6877 guarded runner via ~/_desk/J6938/run_p4_53b_t2.py under studio-9222.lock + SharedFlowAccounting)",
+  "model_pill": "🍌 Nano Banana 2.1 crop_16_9 x1",
+  "price_readback": [
+    "Generating will use 0 credits"
+  ],
+  "balance_before": 8965,
+  "balance_after": 8965,
+  "credits_debited": 0,
+  "gbp": 0,
+  "created_utc": "2026-12-24T00:11:35Z",
+  "completed_utc": "2026-12-24T00:12:10Z",
+  "prompt_sha256": "20a691b650866e4cb9f6c784d61905f7a6f6802b6990d5a0622f13c082e0a4f2",
+  "prompt": "TWO ATTACHED IMAGES. Images 1 and 2 establish the premium History of Science 3D cartoon house look only: rounded stylised forms, finished tactile materials and warm cinematic period light. Do not copy their plants, jars, objects or layouts.\nLANDSCAPE 16:9 single opening still frame.\nPremium 3D cartoon in the HOS warm period palette. Inside a 1945 timber-and-earth desert control shelter at night: a broad-shouldered, rounder-faced animated engineer in his mid-forties with tousled sandy-brown hair and tortoiseshell glasses, in a khaki field shirt, seen in a three-quarter rear-side view looking toward a small dark rain-streaked window beside a plain wooden desk of unmarked brass toggle switches (zero dials, zero gauges, zero clock, zero writing or numbers), hands resting calmly at his sides. Stable warm tungsten light. No Explorer. No Orbit.\nHARD REJECT: photoreal photo, live-action, flat 2D, letterbox bars, watermark, text, readable letters, numbers, captions, signs, UI, logos, Explorer boy, Orbit orange robot, DNA helix, plants or jars from the style refs.",
+  "attachments": [
+    {
+      "slot": 1,
+      "upload_name": "hos136_style1_cdb8b421.jpg",
+      "sha256": "cdb8b421fa121454bb62d9b6dfc1c782c7c95b1634d80c856bb95555cfdc4b45"
+    },
+    {
+      "slot": 2,
+      "upload_name": "hos136_style2_311fe7b8.jpg",
+      "sha256": "311fe7b886f391eaabe32aabc0be1b1989e483dd814237c7095e3a118d423720"
+    }
+  ],
+  "receipt": "~/_desk/state/flow/hos136-j6877-stills/P4_53b_t2.receipt.json (Mini); NAS stills_v02/evidence + STILLS_MANIFEST_v02.json (t1 entry preserved under take1_records)",
+  "status": "PENDING_INDEPENDENT_REVIEW",
+  "maker_note": "Single take clean (unmarked brass toggle switches, zero dials/clocks/text, non-actor rear-side angle); maker did not issue KEEP/FIX ruling (non-maker QA follows in J6939). No Veo clip generated in this job."
+}
