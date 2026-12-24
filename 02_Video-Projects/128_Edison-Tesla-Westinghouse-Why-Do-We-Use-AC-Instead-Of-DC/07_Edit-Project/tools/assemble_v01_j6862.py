@@ -715,12 +715,12 @@ def main():
     if A.music:
         a_cmd = [
             "-i", vo_info["edit_wav"], "-i", sfx_info["sfx_wav"], "-i", A.music,
-            "-filter_complex", "[1:a][2:a]amix=inputs=2:duration=first:normalize=0[bg];[0:a][bg]amix=inputs=2:duration=first:normalize=0,alimiter=limit=0.95[aout]",
+            "-filter_complex", "[2:a][3:a]amix=inputs=2:duration=first:normalize=0[bg];[1:a][bg]amix=inputs=2:duration=first:normalize=0,alimiter=limit=0.95[aout]",
         ]
     else:
         a_cmd = [
             "-i", vo_info["edit_wav"], "-i", sfx_info["sfx_wav"],
-            "-filter_complex", "[0:a][1:a]amix=inputs=2:duration=first:normalize=0,alimiter=limit=0.95[aout]",
+            "-filter_complex", "[1:a][2:a]amix=inputs=2:duration=first:normalize=0,alimiter=limit=0.95[aout]",
         ]
 
     subprocess.check_call([
