@@ -1,0 +1,315 @@
+{
+  "job": "J6924",
+  "worker": "gemini",
+  "film": "HOS:128",
+  "slug": "128_Edison-Tesla-Westinghouse-Why-Do-We-Use-AC-Instead-Of-DC",
+  "basis": {
+    "clip_decisions_v01": "07_Edit-Project/CLIP_DECISIONS_v01.json (J6860, PR #1280 merged e9cf1bdd)",
+    "still_decisions_v01": "07_Edit-Project/STILL_DECISIONS_v01.json (J6858, PR #1268)",
+    "p4_04b_t3_still_decision": "07_Edit-Project/STILL_DECISION_P4_04b_t3_v01.json (J6930, PR #1286 merged a1f2fff2; supersedes t2 fallback)"
+  },
+  "completed_at_utc": "2026-12-23T22:43:48+00:00",
+  "flow_accounting": {
+    "model": "Veo 3.1 - Lite",
+    "aspect": "16:9",
+    "duration_s": 8,
+    "outputs": "x1",
+    "reservation_id": "HOS128_J6924_RETRY3",
+    "reservation_released": true,
+    "balance_before": 9260,
+    "balance_after": 9245,
+    "credits_spent_j6924": 15,
+    "credits_spent_j6859": 520,
+    "credits_spent_hos128_total": 535,
+    "credit_limit": 600,
+    "gbp_cash": 0
+  },
+  "nas_manifest": {
+    "path": "studio-live/History Of Science/02_Video-Projects/128_Edison-Tesla-Westinghouse-Why-Do-We-Use-AC-Instead-Of-DC/04_Generated-Clips/clips_v01/CLIPS_MANIFEST_v01.json",
+    "sha256": "efa2285490a14baab8bb017fc4c6d6d741a2d342fd252ddba1e29a2b9b906897",
+    "prior_takes_preserved": true
+  },
+  "review_status": "PENDING_NON_MAKER_QA_J6925",
+  "maker_note": "Maker did not review or claim KEEP on these 3 retry clips; handed to non-maker QA J6925.",
+  "receipts": [
+    {
+      "at_utc": "2026-12-23T22:40:03+00:00",
+      "attached_frame": {
+        "approved_sha256": "cfc2080d7bcd476a3c8473527d69dd1e7275649bbff9ecf2db12e31a274f0d6b",
+        "attached_size": [
+          1376,
+          768
+        ],
+        "attached_src": "https://flow.google.com/asb/AEOJRHcvyQHJ6tS5uHtSOmf-DiZO1K5wNHCn1jK8Nz80uxbd9AgnudV1yRw_LlbGqA0hwgVi3hxgVGoQJyvRdrsJ3M_4K7v3IAgQJZ_y6Dz89V4DpLVSG2P11XOZjqIjOAqF47zL49JKZd9O-afByHxVkgmV_R39IKmYOiLW28w6=s1600-rw",
+        "end_empty": true,
+        "pixel_distance": 0.3288
+      },
+      "attempt": 2,
+      "balance_after": 9255,
+      "balance_before": 9260,
+      "charge_id": "HOS:128:J6924:N6:AC_WAVEa:t02",
+      "chat_url": "https://flow.google.com/project/e8dd3bf1-2255-47e5-8b4e-f17f04fc20c1/chat/2697679a-a795-484f-a094-669fc98797b2",
+      "completed_at_utc": "2026-12-23T22:41:02+00:00",
+      "credits_debited": 5,
+      "credits_expected": 5,
+      "elapsed_s": 56.3,
+      "fault_for_take2": "Glowing dust motes appear from about 2.0 s and pile up over the wall and the armchair until the scene looks speckled.",
+      "film": "128",
+      "harvest_method": "context_menu_720p_original",
+      "job": "J6924",
+      "kind": "video_clip",
+      "outcome": "HARVESTED",
+      "part": "06",
+      "prompt": "Slow, gentle push-in toward the cream double wall socket beside the textured armchair and warm glowing background floor lamp in a cosy evening living room. Steady warm lamplight glows with zero flicker while the wall socket, baseboard, rug, and armchair remain completely still. No dust motes, specks or floating particles; the air stays clear. Preserve the supplied composition and object identities throughout; no new objects or writing. Silent.",
+      "prompt_note": "J6924 retry t02 from kept N6_AC_WAVEa_t1.png: removed t01 dust-mote clause and added CLIP_DECISIONS_v01.json verbatim no-dust-motes sentence.",
+      "prompt_sha256": "96242c6d42661811e3985c16b1d5fbe6d0c679d0daf890a71ebba80402d25efb",
+      "provider_video_src": "https://flow.google.com/asb/AEOJRHd6ADvY1q-OAaaDenq3xtHChTvnYx0u_3erj08dA9igy5g7hGfj0UKN7gJBMYjUQhjH0upFU4c78CSjqCK1y_trK5eh7sAcCTLrxfAJZE4qwFQhTzVD8nDK6gMi_88HdzxQbbDIGsug33KQGFZVNuiwDHn7boi3bBeCe6XEHg",
+      "raw_bytes": 1565145,
+      "raw_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/128_Edison-Tesla-Westinghouse-Why-Do-We-Use-AC-Instead-Of-DC/04_Generated-Clips/clips_v01/N6_AC_WAVEa_lite8s_t02_raw.mp4",
+      "raw_sha256": "031a26ac79afb9c9519e0b01e31824af5ede9441c6239f575836f2e1360e4734",
+      "reservation_id": "HOS128_J6924_RETRY3",
+      "review_status": "PENDING_NON_MAKER_QA_J6925",
+      "row_id": "N6:AC_WAVEa",
+      "start_still_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/128_Edison-Tesla-Westinghouse-Why-Do-We-Use-AC-Instead-Of-DC/04_Generated-Clips/stills_v03/N6_AC_WAVEa_t1.png",
+      "start_still_sha256": "cfc2080d7bcd476a3c8473527d69dd1e7275649bbff9ecf2db12e31a274f0d6b",
+      "suggested_filename": "Camera_pushing_toward_wall_socket_f5991a45.mp4",
+      "t01_verified_untouched": {
+        "raw_sha256": "1f9dbdc305aec9ab57c9d109c8681a221065dafd3a12cf718a5d74724e6623fe",
+        "silent_sha256": "706714a4e2684aca3ba46d76241933e4940624c5351f9c84dde5e13cecb71e33"
+      },
+      "take": "t02",
+      "technical": {
+        "aspect_ratio": 1.7778,
+        "codec": "h264",
+        "decode_ok": true,
+        "duration_s": 8.0,
+        "height": 720,
+        "pix_fmt": "yuv420p",
+        "r_frame_rate": "24/1",
+        "raw_audio_streams": 1,
+        "silent_audio_streams": 0,
+        "silent_bytes": 1412370,
+        "silent_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/128_Edison-Tesla-Westinghouse-Why-Do-We-Use-AC-Instead-Of-DC/04_Generated-Clips/clips_v01/N6_AC_WAVEa_lite8s_t02_silent.mp4",
+        "silent_sha256": "b07cb915266bfe089d842828d575edcd8b11aec43be542192b5a3061785ef157",
+        "width": 1280
+      },
+      "tile_thumb_src": "https://flow.google.com/asb/AEOJRHd6ADvY1q-OAaaDenq3xtHChTvnYx0u_3erj08dA9igy5g7hGfj0UKN7gJBMYjUQhjH0upFU4c78CSjqCK1y_trK5eh7sAcCTLrxfAJZE4qwFQhTzVD8nDK6gMi_88HdzxQbbDIGsug33KQGFZVNuiwDHn7boi3bBeCe6XEHg",
+      "ui": {
+        "account_sha256": "81a01c9d841483f444008cd69e98b26019e032ed75b5e33e17409a76c6525ce9",
+        "aspects": [
+          "16:9"
+        ],
+        "balances": [
+          9260
+        ],
+        "create_count": 1,
+        "durations": [
+          "8s"
+        ],
+        "entitlement_read_at": "2026-12-23T22:40:02+00:00",
+        "host": "flow.google.com",
+        "model_choices": [
+          "Omni 1.2 Flash",
+          "Veo 3.1 - Lite"
+        ],
+        "models": [
+          "Veo 3.1 - Lite"
+        ],
+        "outputs": [
+          "x1"
+        ],
+        "pill": "Veo 3.1 - Lite crop_16_9 8s x1",
+        "prices": [
+          "Generating will use 5 credits"
+        ],
+        "ultra": true
+      }
+    },
+    {
+      "at_utc": "2026-12-23T22:41:25+00:00",
+      "attached_frame": {
+        "approved_sha256": "670970483cb0ec2380cf6c7b39e7578c1d07474bf1b46329a8716348aff5ab9c",
+        "attached_size": [
+          1376,
+          768
+        ],
+        "attached_src": "https://flow.google.com/asb/AEOJRHdX3ckfdhP-P675cC4Y2AhgdlsFqiTXquT9caLuk6GhaPSaJ6yal9s4DEkXo6EreRedIXH6l8Eg4I4DJ_qyVZgdp_m0ov3RwHTWJrdSyomlww2KLMXo9bG1ddLoTh6SXXqE15cG82Ny8qfTzZiZOpIYQCdytnwDWrReB6Lb0w=s1600-rw",
+        "end_empty": true,
+        "pixel_distance": 0.3522
+      },
+      "attempt": 2,
+      "balance_after": 9250,
+      "balance_before": 9255,
+      "charge_id": "HOS:128:J6924:P5:03f:t02",
+      "chat_url": "https://flow.google.com/project/e8dd3bf1-2255-47e5-8b4e-f17f04fc20c1/chat/56ac4368-298b-4e8f-be34-122304d602ad",
+      "completed_at_utc": "2026-12-23T22:42:20+00:00",
+      "credits_debited": 5,
+      "credits_expected": 5,
+      "elapsed_s": 52.3,
+      "fault_for_take2": "A cloud of sawdust bursts from the wooden mould at about 1.0 s and drifts across the glass globe for the rest of the used span, by itself.",
+      "film": "128",
+      "harvest_method": "context_menu_720p_original",
+      "job": "J6924",
+      "kind": "video_clip",
+      "outcome": "HARVESTED",
+      "part": "05",
+      "prompt": "Slow, gentle close push-in on the two hands holding a clear two-piece stoppered glass globe with its frosted glass plug already seated in the neck above an open carved wooden mould on the sunlit workbench. Warm window light stays completely steady with zero flicker while both hands, the stoppered glass globe, and the carved wooden mould remain completely steady; nobody pulls or twists the stopper. No dust, sawdust or particles; the mould and bench stay completely still. Preserve the supplied composition and object identities throughout; no new objects or writing. Silent.",
+      "prompt_note": "J6924 retry t02 from kept P5_03f_t1.png: removed t01 dust-mote clause and added CLIP_DECISIONS_v01.json verbatim no-dust/sawdust sentence.",
+      "prompt_sha256": "f460ad3aed43b4e6c74f3f4c6092d0a2d192b70425765fbb20eecf544f11ede7",
+      "provider_video_src": "https://flow.google.com/asb/AEOJRHciEBh6I-PLx2CkKfMGvYVOMeBFBZ1FPXS-EHY07lPKL9TA_57ByY1l4DkekkQKbExPnkOOaVB1fWAryUahlBu_0vvIOji9mggO-A-9URjzdaMqCC_8rPbWQcyNZbNVi7j2jCuF9Zp1WYZRSSNk2BoyB9wc388teAHN2qQQtQ",
+      "raw_bytes": 1963246,
+      "raw_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/128_Edison-Tesla-Westinghouse-Why-Do-We-Use-AC-Instead-Of-DC/04_Generated-Clips/clips_v01/P5_03f_lite8s_t02_raw.mp4",
+      "raw_sha256": "1625243f8e467a50d297673c8aa188aac6978d6c86c513d144dd0a81e9a1ea26",
+      "reservation_id": "HOS128_J6924_RETRY3",
+      "review_status": "PENDING_NON_MAKER_QA_J6925",
+      "row_id": "P5:03f",
+      "start_still_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/128_Edison-Tesla-Westinghouse-Why-Do-We-Use-AC-Instead-Of-DC/04_Generated-Clips/stills_v03/P5_03f_t1.png",
+      "start_still_sha256": "670970483cb0ec2380cf6c7b39e7578c1d07474bf1b46329a8716348aff5ab9c",
+      "suggested_filename": "Hands_holding_glass_globe_mould_c3c6585e.mp4",
+      "t01_verified_untouched": {
+        "raw_sha256": "254288b015e8d2e5471bdbef93d4491e987cbf225834c1c109b1e86d1fdd5ca0",
+        "silent_sha256": "f3421fe3f1d333e37e11ddd1346bf87787caf7e206c71805203dd164cc7bb37c"
+      },
+      "take": "t02",
+      "technical": {
+        "aspect_ratio": 1.7778,
+        "codec": "h264",
+        "decode_ok": true,
+        "duration_s": 8.0,
+        "height": 720,
+        "pix_fmt": "yuv420p",
+        "r_frame_rate": "24/1",
+        "raw_audio_streams": 1,
+        "silent_audio_streams": 0,
+        "silent_bytes": 1810602,
+        "silent_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/128_Edison-Tesla-Westinghouse-Why-Do-We-Use-AC-Instead-Of-DC/04_Generated-Clips/clips_v01/P5_03f_lite8s_t02_silent.mp4",
+        "silent_sha256": "ec52e66e9d8f9cbe49b07c3e1d123b3fb190d058befb2be3a43b4afc6b8abbf3",
+        "width": 1280
+      },
+      "tile_thumb_src": "https://flow.google.com/asb/AEOJRHciEBh6I-PLx2CkKfMGvYVOMeBFBZ1FPXS-EHY07lPKL9TA_57ByY1l4DkekkQKbExPnkOOaVB1fWAryUahlBu_0vvIOji9mggO-A-9URjzdaMqCC_8rPbWQcyNZbNVi7j2jCuF9Zp1WYZRSSNk2BoyB9wc388teAHN2qQQtQ",
+      "ui": {
+        "account_sha256": "81a01c9d841483f444008cd69e98b26019e032ed75b5e33e17409a76c6525ce9",
+        "aspects": [
+          "16:9"
+        ],
+        "balances": [
+          9255
+        ],
+        "create_count": 1,
+        "durations": [
+          "8s"
+        ],
+        "entitlement_read_at": "2026-12-23T22:41:24+00:00",
+        "host": "flow.google.com",
+        "model_choices": [
+          "Omni 1.2 Flash",
+          "Veo 3.1 - Lite"
+        ],
+        "models": [
+          "Veo 3.1 - Lite"
+        ],
+        "outputs": [
+          "x1"
+        ],
+        "pill": "Veo 3.1 - Lite crop_16_9 8s x1",
+        "prices": [
+          "Generating will use 5 credits"
+        ],
+        "ultra": true
+      }
+    },
+    {
+      "at_utc": "2026-12-23T22:42:43+00:00",
+      "attached_frame": {
+        "approved_sha256": "704a1ccf071dc0f559771c864d87fd1abe3f89da566ce787ad2d83f76e403ee5",
+        "attached_size": [
+          1376,
+          768
+        ],
+        "attached_src": "https://flow.google.com/asb/AEOJRHdYkIgnZYp2w-U0BIi6IneL1apkGgBFw8kSwOh0TUT8u8TBX9094mphCV8xLBdvqA1EmxyzYudrE0CtNJ1FcJ-TufHQrQPQn8FlPBDo7omYd9bwn71Ma_mfQQvqHcbdxbhX2ELF3RAaz9WUse1uFRIX3Gk2vC-9G8eEOI6L_g=s1600-rw",
+        "end_empty": true,
+        "pixel_distance": 0.3672
+      },
+      "attempt": 2,
+      "balance_after": 9245,
+      "balance_before": 9250,
+      "charge_id": "HOS:128:J6924:P4:04b:t02",
+      "chat_url": "https://flow.google.com/project/e8dd3bf1-2255-47e5-8b4e-f17f04fc20c1/chat/276ee400-bd5d-4bdf-a0db-b5e9d6b16b0f",
+      "completed_at_utc": "2026-12-23T22:43:47+00:00",
+      "credits_debited": 5,
+      "credits_expected": 5,
+      "elapsed_s": 60.9,
+      "fault_for_take2": "Take 1 used P4_04b_t1.png which showed 1900s motor cars in 1888 New York; reminted still P4_04b_t3.png passed KEEP in J6930 (PR #1286) with separate horse-drawn carriage and sleigh and blank shopfronts.",
+      "film": "128",
+      "harvest_method": "context_menu_720p_original",
+      "job": "J6924",
+      "kind": "video_clip",
+      "outcome": "HARVESTED",
+      "part": "04",
+      "prompt": "Slow, subtle push-in down the snow-choked 1888 New York brick street lined with ice-laden overhead utility wires and wooden poles during a heavy blizzard. Heavy snow lashes sideways across the street and the sagging frosted wires sway gently in the wind while warm streetlamps glow steadily with zero flicker; carriages stay calm in the snow. Preserve the supplied composition and object identities throughout; no new objects or writing. Silent.",
+      "prompt_note": "J6924 retry t02 from J6930-KEEP P4_04b_t3.png (covers P4:04b and P4:04c, use_s 6.58 s) using the exact same camera prompt as t01.",
+      "prompt_sha256": "dcf506180feed5cc87a4cf050d7223a71e06aea6c02bed6f286e6ea95670c06f",
+      "provider_video_src": "https://flow.google.com/asb/AEOJRHd4boJoJFc7-eSuWqPI5dgf_bnaqd27qJoFsMEBwgRuyyJvDlS1jilr11HctL8_WIDLbnSRwBNRnb6cBAWyIwSCHt2cC5pHtURSxkPolzDAeSNh4rXHVA_AnONovNmQXF6ymvwNywckHeZx_ezK24gbc0MHF1NhW3JtHq7h",
+      "raw_bytes": 3379922,
+      "raw_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/128_Edison-Tesla-Westinghouse-Why-Do-We-Use-AC-Instead-Of-DC/04_Generated-Clips/clips_v01/P4_04b_lite8s_t02_raw.mp4",
+      "raw_sha256": "f62e1f01f594f4c1a6a03ed0c0c9dac9eeaf0014fdb21762aa4696f36e7bc719",
+      "reservation_id": "HOS128_J6924_RETRY3",
+      "review_status": "PENDING_NON_MAKER_QA_J6925",
+      "row_id": "P4:04b",
+      "start_still_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/128_Edison-Tesla-Westinghouse-Why-Do-We-Use-AC-Instead-Of-DC/04_Generated-Clips/stills_v03/P4_04b_t3.png",
+      "start_still_sha256": "704a1ccf071dc0f559771c864d87fd1abe3f89da566ce787ad2d83f76e403ee5",
+      "suggested_filename": "Blizzard_in_New_York_street_a774a241.mp4",
+      "t01_verified_untouched": {
+        "raw_sha256": "d397b32bfceee9341817f95e86d6aac1a4b0dc3c2d2170d55de23ae0d38b28f3",
+        "silent_sha256": "930750cc8d7d335d3434875f7c39addc0e2cefd9e4f51c1c7cfd10ff7ce7019c"
+      },
+      "take": "t02",
+      "technical": {
+        "aspect_ratio": 1.7778,
+        "codec": "h264",
+        "decode_ok": true,
+        "duration_s": 8.0,
+        "height": 720,
+        "pix_fmt": "yuv420p",
+        "r_frame_rate": "24/1",
+        "raw_audio_streams": 1,
+        "silent_audio_streams": 0,
+        "silent_bytes": 3227139,
+        "silent_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/128_Edison-Tesla-Westinghouse-Why-Do-We-Use-AC-Instead-Of-DC/04_Generated-Clips/clips_v01/P4_04b_lite8s_t02_silent.mp4",
+        "silent_sha256": "2f42e1438df877451d444c3faa064c6d4795cdcf036342f2e7c6b28bf96c07d5",
+        "width": 1280
+      },
+      "tile_thumb_src": "https://flow.google.com/asb/AEOJRHd4boJoJFc7-eSuWqPI5dgf_bnaqd27qJoFsMEBwgRuyyJvDlS1jilr11HctL8_WIDLbnSRwBNRnb6cBAWyIwSCHt2cC5pHtURSxkPolzDAeSNh4rXHVA_AnONovNmQXF6ymvwNywckHeZx_ezK24gbc0MHF1NhW3JtHq7h",
+      "ui": {
+        "account_sha256": "81a01c9d841483f444008cd69e98b26019e032ed75b5e33e17409a76c6525ce9",
+        "aspects": [
+          "16:9"
+        ],
+        "balances": [
+          9250
+        ],
+        "create_count": 1,
+        "durations": [
+          "8s"
+        ],
+        "entitlement_read_at": "2026-12-23T22:42:42+00:00",
+        "host": "flow.google.com",
+        "model_choices": [
+          "Omni 1.2 Flash",
+          "Veo 3.1 - Lite"
+        ],
+        "models": [
+          "Veo 3.1 - Lite"
+        ],
+        "outputs": [
+          "x1"
+        ],
+        "pill": "Veo 3.1 - Lite crop_16_9 8s x1",
+        "prices": [
+          "Generating will use 5 credits"
+        ],
+        "ultra": true
+      }
+    }
+  ]
+}

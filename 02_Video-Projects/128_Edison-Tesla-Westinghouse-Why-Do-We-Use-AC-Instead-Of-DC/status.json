@@ -3,7 +3,7 @@
   "title": "Why Do We Use AC Instead of DC? (Edison vs Tesla)",
   "air": "2027-01-07",
   "ready_by": "2026-12-07",
-  "summary": "All 104 moving clips harvested on NAS (23 Dec 21:01Z, 520/600 Flow cr, GBP 0); diagrams, archive crops and stills done. Next: non-maker clip QA (J6860). Airs Thu 7 Jan 2027 18:00 London; Ben watches by Mon 4 Jan.",
+  "summary": "All 104 moving clips kept (non-maker check, 23 Dec; 535 of 600 Flow credits, GBP 0); diagrams, archive crops and stills kept. Next: the first full cut, then music from 30 Dec. Airs Thu 7 Jan 2027 18:00 London; Ben watches by Mon 4 Jan.",
   "stages": {
     "topic": {
       "state": "done",
@@ -24,7 +24,7 @@
       "since": "2026-11-25",
       "underway": false,
       "waiting": "",
-      "note": "J3734 \u00a30 pre-build: PACKAGE_MANIFEST.json (Thu 7 Jan 2027), Descriptions/edison_tesla_long_description_v01.txt, Tags/edison_tesla_long_tags_v01.txt pass lint:package; re-time chapters on VO PASS."
+      "note": "J3734 £0 pre-build: PACKAGE_MANIFEST.json (Thu 7 Jan 2027), Descriptions/edison_tesla_long_description_v01.txt, Tags/edison_tesla_long_tags_v01.txt pass lint:package; re-time chapters on VO PASS."
     },
     "vo": {
       "state": "done",
@@ -55,20 +55,18 @@
       "note": "Claude acting Chief PASS 1 Dec 2026 (J3780): HOS PR #797 merged. S01 hos_128_short_S01_v03_tight KEEP; S02 hos_128_short_S02_v03c_tight PASS. Prior: J3671/J3780 (1 Dec): S01 hos_128_short_S01_v03_tight (18.54 s, atempo 1.00) KEEP by Claude Acting Chief (09:50Z); S02 bounded 59-char sentence-1 pickup (hos_128_short_S02_v03c_pickup_s1, 27 credits settled) spliced into S02_v03b sentences 2-3 -> hos_128_short_S02_v03c_tight (18.55 s, -20.6 LUFS, atempo 1.00, Scribe 0 real diffs, vo_check PASS 0 word diffs, direct WAV + 0.75x listen verified crisp "
     },
     "picture": {
-      "state": "doing",
+      "state": "done",
       "due": "2026-12-28",
       "owner": "claudecode",
-      "since": "2026-12-23T21:05",
+      "since": "2026-12-23T22:44Z",
       "underway": false,
-      "waiting": "non-maker check of all 104 clips (J6860)",
+      "waiting": "",
       "steps": [
-        3,
-        4
+        104,
+        104
       ],
-      "steps_unit": "stages",
-      "left": "non-maker clip QA and any retries",
-      "eta": "2026-12-26",
-      "note": "J6859 (gemini, 23 Dec 21:01Z): all 104/104 silent 1280x720 8s Veo 3.1 Lite clips harvested on NAS (clips_v01/CLIPS_MANIFEST_v01.json), 4/4 test clips PASS, 520/600 Flow cr (9980->9460, 80 cr headroom, GBP 0). Handed to non-maker QA J6860; no clip KEEP claimed."
+      "steps_unit": "clips",
+      "note": "104 of 104 clips KEEP by a non-maker (CLIP_DECISIONS_v02.json: 101 in J6860, 3 retries in J6925); 28 diagrams and cards and 20 archive crops KEEP (PR #1280). Merged by Chief (claude) 24 Dec 2026: PRs #1279, #1282, #1287, #1288."
     },
     "edit": {
       "state": "todo",
@@ -103,5 +101,5 @@
     }
   },
   "claims": [],
-  "next": "Non-maker check of all 104 clips (J6860), then any retries and first cut (J6862)."
+  "next": "Full first cut (J6862), music on 30 Dec (J6861), then the independent check and score (J6863)."
 }
