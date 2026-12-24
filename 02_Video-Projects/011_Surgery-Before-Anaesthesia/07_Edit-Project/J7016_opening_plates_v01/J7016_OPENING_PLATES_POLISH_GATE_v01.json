@@ -1,0 +1,163 @@
+{
+ "P1:07a": {
+  "verdict": "PASS",
+  "failed": [],
+  "jitter": [
+   {
+    "trend_x": -0.005,
+    "trend_y": 0.006,
+    "max_off_trend_px": 0.003,
+    "reversals": 0,
+    "frames": 33,
+    "fail": false
+   },
+   {
+    "trend_x": -0.003,
+    "trend_y": 0.002,
+    "max_off_trend_px": 0.005,
+    "reversals": 0,
+    "frames": 32,
+    "fail": false
+   }
+  ],
+  "rc": 0
+ },
+ "P1:07b": {
+  "verdict": "PASS",
+  "failed": [],
+  "jitter": [
+   {
+    "trend_x": 0.002,
+    "trend_y": 0.003,
+    "max_off_trend_px": 0.003,
+    "reversals": 0,
+    "frames": 38,
+    "fail": false
+   },
+   {
+    "trend_x": 0.002,
+    "trend_y": 0.005,
+    "max_off_trend_px": 0.004,
+    "reversals": 0,
+    "frames": 38,
+    "fail": false
+   }
+  ],
+  "rc": 0
+ },
+ "P1:08": {
+  "verdict": "PASS",
+  "failed": [],
+  "jitter": [
+   {
+    "trend_x": 0.002,
+    "trend_y": -0.002,
+    "max_off_trend_px": 0.004,
+    "reversals": 0,
+    "frames": 48,
+    "fail": false
+   },
+   {
+    "trend_x": 0.007,
+    "trend_y": 0.134,
+    "max_off_trend_px": 0.128,
+    "reversals": 0,
+    "frames": 47,
+    "fail": false
+   }
+  ],
+  "rc": 0
+ },
+ "P1:09": {
+  "verdict": "PASS",
+  "failed": [],
+  "jitter": [
+   {
+    "trend_x": 0.003,
+    "trend_y": -0.006,
+    "max_off_trend_px": 0.004,
+    "reversals": 0,
+    "frames": 74,
+    "fail": false
+   },
+   {
+    "trend_x": 0.002,
+    "trend_y": -0.006,
+    "max_off_trend_px": 0.004,
+    "reversals": 0,
+    "frames": 73,
+    "fail": false
+   }
+  ],
+  "rc": 0
+ },
+ "P1:10": {
+  "verdict": "PASS",
+  "failed": [],
+  "jitter": [
+   {
+    "trend_x": -0.0,
+    "trend_y": 0.006,
+    "max_off_trend_px": 0.003,
+    "reversals": 0,
+    "frames": 69,
+    "fail": false
+   },
+   {
+    "trend_x": -0.0,
+    "trend_y": 0.007,
+    "max_off_trend_px": 0.003,
+    "reversals": 0,
+    "frames": 69,
+    "fail": false
+   }
+  ],
+  "rc": 0
+ },
+ "P1:11": {
+  "verdict": "PASS",
+  "failed": [],
+  "jitter": [
+   {
+    "trend_x": -0.002,
+    "trend_y": 0.006,
+    "max_off_trend_px": 0.005,
+    "reversals": 0,
+    "frames": 71,
+    "fail": false
+   },
+   {
+    "trend_x": 0.001,
+    "trend_y": -0.067,
+    "max_off_trend_px": 0.021,
+    "reversals": 0,
+    "frames": 72,
+    "fail": false
+   }
+  ],
+  "rc": 0
+ },
+ "P1:13": {
+  "verdict": "PASS",
+  "failed": [],
+  "jitter": [
+   {
+    "trend_x": 0.005,
+    "trend_y": 0.011,
+    "max_off_trend_px": 0.008,
+    "reversals": 0,
+    "frames": 65,
+    "fail": false
+   },
+   {
+    "trend_x": 0.0,
+    "trend_y": -0.108,
+    "max_off_trend_px": 0.113,
+    "reversals": 0,
+    "frames": 64,
+    "fail": false
+   }
+  ],
+  "rc": 0
+ }
+}
