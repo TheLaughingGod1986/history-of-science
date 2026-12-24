@@ -1,0 +1,305 @@
+{
+  "contact_sheet": {
+    "built_at_utc": "2026-12-24T10:57:19Z",
+    "group": "remint_4_j6901",
+    "job": "J6989",
+    "missing": [],
+    "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/137_Accidental-Inventions-That-Changed-The-World/04_Generated-Clips/stills_v02/sheets/sheet_remint_4rows_j6901.jpg",
+    "ready": 4,
+    "rows": [
+      "P1:06.3",
+      "P3:03d.2",
+      "P4:04d.2",
+      "P5:05a.3"
+    ],
+    "sha256": "f31a123774d1f70a6fcaee77d92a5f2f597e9dc65e079f17651bead638627c56",
+    "size": [
+      2640,
+      492
+    ],
+    "total": 4
+  },
+  "credits_debited_total": 0,
+  "film": "HOS:137",
+  "gbp_cash": 0,
+  "handoff_qa_job": "J6990",
+  "job": "J6989",
+  "maker": "gemini",
+  "model": "Flow Image Nano Banana 2.1",
+  "nas_dir": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/137_Accidental-Inventions-That-Changed-The-World/04_Generated-Clips/stills_v02",
+  "nas_manifest_sha256": "27ef7320fb31e7f321719e59451c7b10edad836bbe4a0a9a86ceb0ed64377a8b",
+  "nas_sha256sums_entries": 153,
+  "nas_sha256sums_sha256": "c838ad23f3076c9b0cdf9f7db3aec2395deeb348a85ff47e3e588d4c47b1d267",
+  "remint_spec_version": "remint_4_j6901_v01",
+  "rows": {
+    "P1:06.3": {
+      "aspect": "16:9",
+      "at_utc": "2026-12-24T10:53:48Z",
+      "attachments": [
+        {
+          "sha256": "4dab1c5420aea0b73db7b4c4c1ba4d363498ec0920b3182b02f6ea3db8734ddc",
+          "slot": 1,
+          "source": "/Users/benjaminoats/YouTube/History Of Science/00_Brand/Channel-Setup/style/long/001_how_did_we_discover_germs.jpg",
+          "upload_name": "hos137_style_long_4dab1c54.jpg"
+        }
+      ],
+      "balance_after": 8100,
+      "balance_before": 8100,
+      "chat_url": "https://flow.google.com/project/addcc3c9-b94f-4535-b2db-7ee076bb7ff7/chat/f3c25ae7-0e79-42f1-a966-2a325ace95dd",
+      "completed_at_utc": "2026-12-24T10:54:30Z",
+      "credits_debited": 0,
+      "elapsed_s": 42.3,
+      "explorer": false,
+      "extra_fix": null,
+      "fault_for_take2": "FIX (J6901 Chief ruling): t1 started with an unlit/dark indicator bulb on frame 0 so Veo brightened it instead of dimming; remint with bulb warmly LIT on frame 0.",
+      "film": "HOS:137",
+      "full_prompt_override": "Premium 3D cartoon in the HOS warm period palette. October 1958, a Swedish hospital operating theatre in warm period light: close-up of a brushed steel surgical instrument tray holding a compact round smooth amber-epoxy pacemaker beside a flat spiral copper induction coil and a small plain clear-glass indicator bulb in a simple dark holder. The small plain glass indicator bulb is warmly LIT with a bright glowing golden-amber filament and a soft warm golden halo illuminating the steel tray around it. Softly blurred vintage operating theatre background with tiled wall, warm overhead lamp glow, and plain clean surfaces with zero wall clocks, zero dials, zero gauges, zero meters, and zero screens. Stable warm period lighting, clean glass, no readable words, letters, or numbers anywhere. No Explorer. No Orbit.",
+      "hold_still": false,
+      "is_make_first": false,
+      "job": "J6989",
+      "output_bytes": 867577,
+      "output_dimensions": [
+        1376,
+        768
+      ],
+      "output_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/137_Accidental-Inventions-That-Changed-The-World/04_Generated-Clips/stills_v02/P1_06_3_t2.png",
+      "output_sha256": "1a7e36643ffb8ad294121132f4c895600534c41555e94bfc0464f2bf9ee99ef9",
+      "part": "01",
+      "project": "https://flow.google.com/project/addcc3c9-b94f-4535-b2db-7ee076bb7ff7",
+      "prompt": "ONE ATTACHED IMAGE. Image 1 establishes the premium History of Science 3D cartoon house look only: rounded stylised forms, finished tactile materials and warm cinematic period light. Do not copy its objects, people, text or layout.\nLANDSCAPE 16:9 single opening still frame.\nPremium 3D cartoon in the HOS warm period palette. October 1958, a Swedish hospital operating theatre in warm period light: close-up of a brushed steel surgical instrument tray holding a compact round smooth amber-epoxy pacemaker beside a flat spiral copper induction coil and a small plain clear-glass indicator bulb in a simple dark holder. The small plain glass indicator bulb is warmly LIT with a bright glowing golden-amber filament and a soft warm golden halo illuminating the steel tray around it. Softly blurred vintage operating theatre background with tiled wall, warm overhead lamp glow, and plain clean surfaces with zero wall clocks, zero dials, zero gauges, zero meters, and zero screens. Stable warm period lighting, clean glass, no readable words, letters, or numbers anywhere. No Explorer. No Orbit.\nHARD REJECT: photoreal photo, live-action, flat 2D, letterbox bars, watermark, text, readable letters, numbers, captions, signs, UI, logos, Explorer boy, Orbit orange robot, resistors, colour bands, any marks, numerals, ticks or pseudo-text on dials, meters, gauges, clocks or screens (keep instrument faces plain and clean), real people's faces, brand or institution names.",
+      "prompt_sha256": "72bc2c37f65bff93653e47d1dbfb34aaf1587ee73dc6a2e0a92f4d44f0239c24",
+      "remint_spec": "remint_4_j6901_v01",
+      "row_id": "P1:06.3",
+      "status": "PENDING_INDEPENDENT_REVIEW",
+      "take": 2,
+      "ui": {
+        "account_sha256": "81a01c9d841483f444008cd69e98b26019e032ed75b5e33e17409a76c6525ce9",
+        "aspects": [
+          "16:9"
+        ],
+        "balance_before": 8100,
+        "create_count": 1,
+        "entitlement_read_at": "2026-12-24T10:53:47+00:00",
+        "host": "flow.google.com",
+        "models": [
+          "Nano Banana 2.1"
+        ],
+        "outputs": [
+          "x1"
+        ],
+        "pill": "\ud83c\udf4c Nano Banana 2.1 crop_16_9 x1",
+        "prices": [
+          "Generating will use 0 credits"
+        ],
+        "qualities": [
+          "High"
+        ],
+        "ultra": true
+      }
+    },
+    "P3:03d.2": {
+      "aspect": "16:9",
+      "at_utc": "2026-12-24T10:54:42Z",
+      "attachments": [
+        {
+          "sha256": "4dab1c5420aea0b73db7b4c4c1ba4d363498ec0920b3182b02f6ea3db8734ddc",
+          "slot": 1,
+          "source": "/Users/benjaminoats/YouTube/History Of Science/00_Brand/Channel-Setup/style/long/001_how_did_we_discover_germs.jpg",
+          "upload_name": "hos137_style_long_4dab1c54.jpg"
+        }
+      ],
+      "balance_after": 8100,
+      "balance_before": 8100,
+      "chat_url": "https://flow.google.com/project/addcc3c9-b94f-4535-b2db-7ee076bb7ff7/chat/61413ae2-be27-4521-b66c-76c9a1e332e4",
+      "completed_at_utc": "2026-12-24T10:55:25Z",
+      "credits_debited": 0,
+      "elapsed_s": 42.0,
+      "explorer": false,
+      "extra_fix": null,
+      "fault_for_take2": "FIX (J6901 Chief ruling): t1 swapped to a conical cobwebbed Erlenmeyer flask; remint exact round globe cracked flask with blank paper tag matching P3:03d.1, thin dust only, zero cobwebs.",
+      "film": "HOS:137",
+      "full_prompt_override": "Premium 3D cartoon in the HOS warm period palette. 1903 to 1909, a high thick weathered wooden shelf in a Paris laboratory: sitting centre-right on the wooden shelf is a perfectly round spherical globe glass flask with a short narrow cylindrical neck and flared lip, its round clear glass body covered in crisp branching fracture cracks holding together intact, with coarse twisted twine tied around its neck holding a small plain blank cream paper tag hanging down its right side. A thin delicate layer of settled fine dust rests on the upper wooden shelf and the top curve of the round globe flask, with warm golden afternoon sunlight from tall arched laboratory windows at left beginning to give way to cool soft afternoon shadows at right. Strictly ZERO cobwebs, ZERO spider webs, ZERO hanging silk strands anywhere, and strictly a round spherical globe flask (NOT conical, NOT pear-shaped, NOT Erlenmeyer). Softly blurred Paris laboratory bottles and books in the background with plain clean glass and unlettered spines, zero dials, zero gauges, zero readable words, letters, or numbers anywhere. No Explorer. No Orbit.",
+      "hold_still": false,
+      "is_make_first": false,
+      "job": "J6989",
+      "output_bytes": 965502,
+      "output_dimensions": [
+        1376,
+        768
+      ],
+      "output_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/137_Accidental-Inventions-That-Changed-The-World/04_Generated-Clips/stills_v02/P3_03d_2_t2.png",
+      "output_sha256": "091570bdc58805d409d8d5c7b4f428742d0faa2bc2b1cb5c567ed0e96ed589ad",
+      "part": "03",
+      "project": "https://flow.google.com/project/addcc3c9-b94f-4535-b2db-7ee076bb7ff7",
+      "prompt": "ONE ATTACHED IMAGE. Image 1 establishes the premium History of Science 3D cartoon house look only: rounded stylised forms, finished tactile materials and warm cinematic period light. Do not copy its objects, people, text or layout.\nLANDSCAPE 16:9 single opening still frame.\nPremium 3D cartoon in the HOS warm period palette. 1903 to 1909, a high thick weathered wooden shelf in a Paris laboratory: sitting centre-right on the wooden shelf is a perfectly round spherical globe glass flask with a short narrow cylindrical neck and flared lip, its round clear glass body covered in crisp branching fracture cracks holding together intact, with coarse twisted twine tied around its neck holding a small plain blank cream paper tag hanging down its right side. A thin delicate layer of settled fine dust rests on the upper wooden shelf and the top curve of the round globe flask, with warm golden afternoon sunlight from tall arched laboratory windows at left beginning to give way to cool soft afternoon shadows at right. Strictly ZERO cobwebs, ZERO spider webs, ZERO hanging silk strands anywhere, and strictly a round spherical globe flask (NOT conical, NOT pear-shaped, NOT Erlenmeyer). Softly blurred Paris laboratory bottles and books in the background with plain clean glass and unlettered spines, zero dials, zero gauges, zero readable words, letters, or numbers anywhere. No Explorer. No Orbit.\nHARD REJECT: photoreal photo, live-action, flat 2D, letterbox bars, watermark, text, readable letters, numbers, captions, signs, UI, logos, Explorer boy, Orbit orange robot, resistors, colour bands, any marks, numerals, ticks or pseudo-text on dials, meters, gauges, clocks or screens (keep instrument faces plain and clean), real people's faces, brand or institution names.",
+      "prompt_sha256": "08894e7c4f76005a22f7fef85d95cbdc487844715b9e7ec8f3c3f9d7d186a83a",
+      "remint_spec": "remint_4_j6901_v01",
+      "row_id": "P3:03d.2",
+      "status": "PENDING_INDEPENDENT_REVIEW",
+      "take": 2,
+      "ui": {
+        "account_sha256": "81a01c9d841483f444008cd69e98b26019e032ed75b5e33e17409a76c6525ce9",
+        "aspects": [
+          "16:9"
+        ],
+        "balance_before": 8100,
+        "create_count": 1,
+        "entitlement_read_at": "2026-12-24T10:54:42+00:00",
+        "host": "flow.google.com",
+        "models": [
+          "Nano Banana 2.1"
+        ],
+        "outputs": [
+          "x1"
+        ],
+        "pill": "\ud83c\udf4c Nano Banana 2.1 crop_16_9 x1",
+        "prices": [
+          "Generating will use 0 credits"
+        ],
+        "qualities": [
+          "High"
+        ],
+        "ultra": true
+      }
+    },
+    "P4:04d.2": {
+      "aspect": "16:9",
+      "at_utc": "2026-12-24T10:55:37Z",
+      "attachments": [
+        {
+          "sha256": "4dab1c5420aea0b73db7b4c4c1ba4d363498ec0920b3182b02f6ea3db8734ddc",
+          "slot": 1,
+          "source": "/Users/benjaminoats/YouTube/History Of Science/00_Brand/Channel-Setup/style/long/001_how_did_we_discover_germs.jpg",
+          "upload_name": "hos137_style_long_4dab1c54.jpg"
+        }
+      ],
+      "balance_after": 8100,
+      "balance_before": 8100,
+      "chat_url": "https://flow.google.com/project/addcc3c9-b94f-4535-b2db-7ee076bb7ff7/chat/b6d58865-3156-44ca-9f6e-6f4d7424320e",
+      "completed_at_utc": "2026-12-24T10:56:20Z",
+      "credits_debited": 0,
+      "elapsed_s": 43.0,
+      "explorer": false,
+      "extra_fix": null,
+      "fault_for_take2": "FIX (J6901 Chief ruling): t1 duplicated two British police constable helmets (chair back and chair seat); remint with strictly ONE single helmet on the chair seat.",
+      "film": "HOS:137",
+      "full_prompt_override": "Premium 3D cartoon in the HOS warm period palette. February 1941, a quiet British hospital ward in Oxford bathed in soft golden morning window light: beside a metal-framed hospital bed made with crisp white linen and plump pillows stands a simple turned-wood chair with its wooden backrest completely bare and empty, and ONE single dark navy British police constable's custodian helmet resting flat on the flat wooden seat of the chair. Strictly ONE single helmet in the entire scene and nothing resting on the chair back. Beside the chair sits a wooden bedside cabinet holding a plain clear-glass medicine tray with small unlabelled amber and clear glass medicine bottles. Warm arched Oxford ward windows letting in soft morning sunbeams, plain unlettered labels, zero readable words, letters, or numbers anywhere, zero wall clocks or dials. No Explorer. No Orbit.",
+      "hold_still": false,
+      "is_make_first": false,
+      "job": "J6989",
+      "output_bytes": 960406,
+      "output_dimensions": [
+        1376,
+        768
+      ],
+      "output_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/137_Accidental-Inventions-That-Changed-The-World/04_Generated-Clips/stills_v02/P4_04d_2_t2.png",
+      "output_sha256": "571cd70f5c36a6574236705e994f804f444a4976c75e80a18c6c8048c66c71eb",
+      "part": "04",
+      "project": "https://flow.google.com/project/addcc3c9-b94f-4535-b2db-7ee076bb7ff7",
+      "prompt": "ONE ATTACHED IMAGE. Image 1 establishes the premium History of Science 3D cartoon house look only: rounded stylised forms, finished tactile materials and warm cinematic period light. Do not copy its objects, people, text or layout.\nLANDSCAPE 16:9 single opening still frame.\nPremium 3D cartoon in the HOS warm period palette. February 1941, a quiet British hospital ward in Oxford bathed in soft golden morning window light: beside a metal-framed hospital bed made with crisp white linen and plump pillows stands a simple turned-wood chair with its wooden backrest completely bare and empty, and ONE single dark navy British police constable's custodian helmet resting flat on the flat wooden seat of the chair. Strictly ONE single helmet in the entire scene and nothing resting on the chair back. Beside the chair sits a wooden bedside cabinet holding a plain clear-glass medicine tray with small unlabelled amber and clear glass medicine bottles. Warm arched Oxford ward windows letting in soft morning sunbeams, plain unlettered labels, zero readable words, letters, or numbers anywhere, zero wall clocks or dials. No Explorer. No Orbit.\nHARD REJECT: photoreal photo, live-action, flat 2D, letterbox bars, watermark, text, readable letters, numbers, captions, signs, UI, logos, Explorer boy, Orbit orange robot, resistors, colour bands, any marks, numerals, ticks or pseudo-text on dials, meters, gauges, clocks or screens (keep instrument faces plain and clean), real people's faces, brand or institution names.",
+      "prompt_sha256": "73fdbf4692e2a78107f9740785fe2a4735a6a348fb7e95db1f069c2f1c4276d5",
+      "remint_spec": "remint_4_j6901_v01",
+      "row_id": "P4:04d.2",
+      "status": "PENDING_INDEPENDENT_REVIEW",
+      "take": 2,
+      "ui": {
+        "account_sha256": "81a01c9d841483f444008cd69e98b26019e032ed75b5e33e17409a76c6525ce9",
+        "aspects": [
+          "16:9"
+        ],
+        "balance_before": 8100,
+        "create_count": 1,
+        "entitlement_read_at": "2026-12-24T10:55:36+00:00",
+        "host": "flow.google.com",
+        "models": [
+          "Nano Banana 2.1"
+        ],
+        "outputs": [
+          "x1"
+        ],
+        "pill": "\ud83c\udf4c Nano Banana 2.1 crop_16_9 x1",
+        "prices": [
+          "Generating will use 0 credits"
+        ],
+        "qualities": [
+          "High"
+        ],
+        "ultra": true
+      }
+    },
+    "P5:05a.3": {
+      "aspect": "16:9",
+      "at_utc": "2026-12-24T10:56:33Z",
+      "attachments": [
+        {
+          "sha256": "4dab1c5420aea0b73db7b4c4c1ba4d363498ec0920b3182b02f6ea3db8734ddc",
+          "slot": 1,
+          "source": "/Users/benjaminoats/YouTube/History Of Science/00_Brand/Channel-Setup/style/long/001_how_did_we_discover_germs.jpg",
+          "upload_name": "hos137_style_long_4dab1c54.jpg"
+        }
+      ],
+      "balance_after": 8100,
+      "balance_before": 8100,
+      "chat_url": "https://flow.google.com/project/addcc3c9-b94f-4535-b2db-7ee076bb7ff7/chat/34050cd4-45db-43f9-885b-cbe302872b34",
+      "completed_at_utc": "2026-12-24T10:57:18Z",
+      "credits_debited": 0,
+      "elapsed_s": 44.5,
+      "explorer": false,
+      "extra_fix": null,
+      "fault_for_take2": "FIX (J6901 Chief ruling): t1 showed rigid crisp unmelted chocolate squares; remint with visibly soft, melted, drooping chocolate bar smeared inside peeled-back plain foil/paper wrapper.",
+      "film": "HOS:137",
+      "full_prompt_override": "Premium 3D cartoon in the HOS warm period palette. 1945, an American radar laboratory in warm workshop light: medium shot of a friendly stylised 3D cartoon male engineer in a grey wool overcoat, crisp shirt, and dark tie looking down in mild surprise at what he holds steady in his hand, a visibly soft, heavily melted, slumped, gooey dark-brown chocolate bar drooping limply and smeared thickly inside its peeled-back plain crinkly silver-foil and blank cream paper wrapper, with glossy melted chocolate softening and sagging heavily out of shape (strictly NO crisp rigid squares, NO intact solid bar, zero logos, zero brand marks, zero printing on the wrapper). Beside him on the workbench sits a vintage brass-and-copper vacuum-tube radar assembly with warmly glowing glass tubes and clean smooth blank metal plates (zero dials, zero gauges, zero meters, zero readable words, letters, or numbers anywhere). Softly blurred sunlit industrial workshop windows in the background. No Explorer. No Orbit.",
+      "hold_still": false,
+      "is_make_first": false,
+      "job": "J6989",
+      "output_bytes": 1141872,
+      "output_dimensions": [
+        1376,
+        768
+      ],
+      "output_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/137_Accidental-Inventions-That-Changed-The-World/04_Generated-Clips/stills_v02/P5_05a_3_t2.png",
+      "output_sha256": "30b61aea6173fe06c1a12583545f58da358601adfd7fbe8de81c08ea7f985871",
+      "part": "05",
+      "project": "https://flow.google.com/project/addcc3c9-b94f-4535-b2db-7ee076bb7ff7",
+      "prompt": "ONE ATTACHED IMAGE. Image 1 establishes the premium History of Science 3D cartoon house look only: rounded stylised forms, finished tactile materials and warm cinematic period light. Do not copy its objects, people, text or layout.\nLANDSCAPE 16:9 single opening still frame.\nPremium 3D cartoon in the HOS warm period palette. 1945, an American radar laboratory in warm workshop light: medium shot of a friendly stylised 3D cartoon male engineer in a grey wool overcoat, crisp shirt, and dark tie looking down in mild surprise at what he holds steady in his hand, a visibly soft, heavily melted, slumped, gooey dark-brown chocolate bar drooping limply and smeared thickly inside its peeled-back plain crinkly silver-foil and blank cream paper wrapper, with glossy melted chocolate softening and sagging heavily out of shape (strictly NO crisp rigid squares, NO intact solid bar, zero logos, zero brand marks, zero printing on the wrapper). Beside him on the workbench sits a vintage brass-and-copper vacuum-tube radar assembly with warmly glowing glass tubes and clean smooth blank metal plates (zero dials, zero gauges, zero meters, zero readable words, letters, or numbers anywhere). Softly blurred sunlit industrial workshop windows in the background. No Explorer. No Orbit.\nHARD REJECT: photoreal photo, live-action, flat 2D, letterbox bars, watermark, text, readable letters, numbers, captions, signs, UI, logos, Explorer boy, Orbit orange robot, resistors, colour bands, any marks, numerals, ticks or pseudo-text on dials, meters, gauges, clocks or screens (keep instrument faces plain and clean), real people's faces, brand or institution names.",
+      "prompt_sha256": "a09ead5172f1fee226b3d7f022be6da5bd6660a446fc380724b0350a3d8d2a8e",
+      "remint_spec": "remint_4_j6901_v01",
+      "row_id": "P5:05a.3",
+      "status": "PENDING_INDEPENDENT_REVIEW",
+      "take": 2,
+      "ui": {
+        "account_sha256": "81a01c9d841483f444008cd69e98b26019e032ed75b5e33e17409a76c6525ce9",
+        "aspects": [
+          "16:9"
+        ],
+        "balance_before": 8100,
+        "create_count": 1,
+        "entitlement_read_at": "2026-12-24T10:56:32+00:00",
+        "host": "flow.google.com",
+        "models": [
+          "Nano Banana 2.1"
+        ],
+        "outputs": [
+          "x1"
+        ],
+        "pill": "\ud83c\udf4c Nano Banana 2.1 crop_16_9 x1",
+        "prices": [
+          "Generating will use 0 credits"
+        ],
+        "qualities": [
+          "High"
+        ],
+        "ultra": true
+      }
+    }
+  },
+  "settings": {
+    "expected_credits": 0,
+    "gbp_cash": 0,
+    "outputs": "x1",
+    "quality": "High"
+  },
+  "slug": "137_Accidental-Inventions-That-Changed-The-World",
+  "source_ruling": "07_Edit-Project/CHIEF_CLIP_RULING_J6901_v01.md",
+  "status": "PENDING_INDEPENDENT_REVIEW"
+}
