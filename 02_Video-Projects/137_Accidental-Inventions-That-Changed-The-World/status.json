@@ -63,17 +63,17 @@
       "state": "doing",
       "due": "2027-01-05",
       "owner": "Claude",
-      "since": "2026-12-22T12:01",
+      "since": "2026-12-24T05:44",
       "underway": false,
       "steps": [
         1,
-        2
+        4
       ],
-      "steps_unit": "pilot executed; awaiting J6620 independent QA and Chief production decision",
-      "left": "J6620 independent moving-video QA and Chief ruling",
+      "steps_unit": "stills minted (127/128 + P1:06a.4 FAILED_POLICY); awaiting J6898 non-maker stills QA and P1:06a.4 Chief reword",
+      "left": "J6898 non-maker stills QA, P1:06a.4 Chief reword, then J6900 Veo Lite clips & J6901 QA",
       "eta": "2027-01-05",
-      "waiting": "J6620 independent non-maker moving-video QA on J6619 pilot outputs (P2:04.1 t01, S02:R1 t01) and Chief ruling after P1:04a.1:t02 FAILED_POLICY (prominent person). Accepted historical pricing evidence (J6232/J6601; append-only ledger 584ccd690f): 9,980 cr observed, 9,965 cr unreserved after 15 cr open reservations; unexplained +15 preserved. Alternative/cumulative scenarios remain estimates, not ceilings: 729 / 1,227; cumulative pilot 79; pilot-first builds 714 / 1,077 credits. See unchanged COST_MANIFEST_v04.md for full accounting.",
-      "note": "J6619 revised three-row Lite diagnostic pilot completed under Claude 22 Dec 09:50Z ruling (07_Edit-Project/PILOT_MANIFEST_J6619.json, PILOT_REPORT_J6619.md). P1:04a.1:t01 settled as provider-deleted (5 cr counted, old reservation released); P1:04a.1:t02 FAILED_POLICY (prominent person / Wilson Greatbatch, 0 cr net, reversed, no retry); P2:04.1:t01 (1280x720 8.0s silent, 5 cr, 9980->9975) and S02:R1:t01 (720x1280 8.0s silent, 5 cr, 9975->9970) harvested via proven exact-chat 720p Original size and verified on NAS; HOS137_PILOT_J6619_R2 released (15 cr counted / 10 cr live debit / £0 cash). P1:01 and S01:R1 dropped. No production KEEP or motion PASS; full-film generation remains unauthorized pending J6620 QA and Chief decision."
+      "waiting": "J6898 independent non-maker stills QA on 127/128 J6897 Flow Nano Banana 2.1 start stills and 8 contact sheets (studio-live 04_Generated-Clips/stills_v02/, STILLS_MANIFEST_v02.json sha256 7c81f0e57aab, 0 Flow credits, GBP 0) plus Chief prompt reword for P1:06a.4 (t2 FAILED_POLICY 'third-party content providers', 2 tries used). Accepted historical pricing evidence (J6232/J6601; append-only ledger 584ccd690f): 9,980 cr observed, 9,965 cr unreserved after 15 cr open reservations; unexplained +15 preserved. Alternative/cumulative scenarios remain estimates, not ceilings: 729 / 1,227; cumulative pilot 79; pilot-first builds 714 / 1,077 credits. See unchanged COST_MANIFEST_v04.md for full accounting.",
+      "note": "J6897 stills pass complete (gemini, 24 Dec 2026 05:44Z, 07_Edit-Project/STILLS_REPORT_J6897_v02.md): 127/128 Flow Nano Banana 2.1 start stills minted and bit-for-bit SHA-256 verified on studio-live 04_Generated-Clips/stills_v02/ (121x 16:9 1376x768 + 6x 9:16 768x1376; Explorer ref attached strictly on P2:04.1/P2:04.2/P5:05.1/P5:05.2; house style refs verified on every row; bad=0, missing=0; STILLS_MANIFEST_v02.json sha256 7c81f0e57aab; 0 Flow credits spent, bal 9955->9955 / 8775->8775, GBP 0). 1 row FAILED_POLICY after 2 tries: P1:06a.4 t2 ('third-party content providers', 0 cr, needs Chief reword). All 8 contact sheets ready on studio-live stills_v02/sheets/: make_first (01d533390dd5), part01 (75fa84ae8bcb), part02 (064f3cf8ef10), part03 (8f19d1501af9), part04 (8bcca32470db), part05 (09156fc5b451), S01 (9775cd99adba), S02 (7b0980168106). 4 rows (P1:04b.2, P5:02c.3, S01:R2, S02:R2) are J6899 code graphics. No video clips generated. Prior diagnostic pilot J6619/J6620 and prompt rewrite J6867 (PR #1263) preserved."
     },
     "edit": {
       "state": "todo",
@@ -111,5 +111,5 @@
     }
   },
   "claims": [],
-  "next": "J6620 independently reviews J6619 pilot clips (P2:04.1 t01, S02:R1 t01) and P1:04a.1:t02 FAILED_POLICY finding, then queues Chief production decision. Full-film build remains unauthorized."
+  "next": "J6898 independent non-maker stills QA on 127/128 J6897 start stills + 8 contact sheets (studio-live stills_v02/, 0 cr, GBP 0) and Chief prompt reword for P1:06a.4 FAILED_POLICY; video clips (J6900) wait on J6898 KEEP + Chief commission."
 }
