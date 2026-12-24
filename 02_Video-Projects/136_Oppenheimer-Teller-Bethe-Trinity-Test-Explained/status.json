@@ -9,7 +9,7 @@
       "state": "done",
       "due": "2026-11-26",
       "owner": "Claude",
-      "note": "J3502 Rule-E topic go/no-go review GO (96.3/100, 10/10 gates PASS, 2026-11-24); fixed Thumb A/B §2.5/physics copy (AIR ON FIRE? / MEASURED BY PAPER), verified 5 strictly on-topic >=1M edu neighbours and 0 collisions, logged 7 script-stage guardrails, and queued J3507"
+      "note": "J3502 Rule-E topic go/no-go review GO (96.3/100, 10/10 gates PASS, 2026-11-24); fixed Thumb A/B \u00a72.5/physics copy (AIR ON FIRE? / MEASURED BY PAPER), verified 5 strictly on-topic >=1M edu neighbours and 0 collisions, logged 7 script-stage guardrails, and queued J3507"
     },
     "script": {
       "state": "done",
@@ -32,7 +32,7 @@
       "since": "2026-11-25",
       "underway": false,
       "waiting": "",
-      "note": "J3734 £0 pre-build: PACKAGE_MANIFEST.json (Thu 14 Jan 2027), Descriptions/trinity_test_long_description_v01.txt, Tags/trinity_test_long_tags_v01.txt pass lint:package; re-time chapters on VO PASS."
+      "note": "J3734 \u00a30 pre-build: PACKAGE_MANIFEST.json (Thu 14 Jan 2027), Descriptions/trinity_test_long_description_v01.txt, Tags/trinity_test_long_tags_v01.txt pass lint:package; re-time chapters on VO PASS."
     },
     "vo": {
       "state": "done",
@@ -48,7 +48,7 @@
       "due": "2026-12-05",
       "owner": "Chief",
       "since": "2026-11-25",
-      "note": "LOCKED by Acting Chief (gemini, J3677 KEEP, 2026-11-25; HOS PR #767 merged ab25f2de): 10_Shorts/SHORTS_SCRIPTS_v02.md (sha256 e1df5d81..., S01 42w / 44c & S02 42w / 58c = 16.4-16.8s speech inside Ben 19 Nov 16-19s house rule; 0 collisions; S02 overlay '2.5m SHIFT ≈ 10KT' <=4 tokens + §2.6 edit ink)"
+      "note": "LOCKED by Acting Chief (gemini, J3677 KEEP, 2026-11-25; HOS PR #767 merged ab25f2de): 10_Shorts/SHORTS_SCRIPTS_v02.md (sha256 e1df5d81..., S01 42w / 44c & S02 42w / 58c = 16.4-16.8s speech inside Ben 19 Nov 16-19s house rule; 0 collisions; S02 overlay '2.5m SHIFT \u2248 10KT' <=4 tokens + \u00a72.6 edit ink)"
     },
     "shorts_vo": {
       "state": "done",
@@ -78,10 +78,20 @@
       "note": "96 of 96 clips made (485 of 600 Flow credits, GBP 0). Non-maker check J6882: 88 KEEP, 7 FIX with one exact change each (P2:19a, P2:25b, P3:46a, P3:48a, P4:63b2, P4:64a, P5:68a); P4:53b (J6940) is being checked in J6944. Merged by Chief (claude) 24 Dec 2026: PRs #1289-#1292, #1294."
     },
     "edit": {
-      "state": "todo",
+      "state": "doing",
       "due": "2027-01-06",
-      "owner": "Cursor",
-      "waiting": "after picture PASS"
+      "owner": "Chief",
+      "since": "2026-12-24T02:20Z",
+      "underway": false,
+      "waiting": "Chief sign-off on REVIEWED_OK_CUT_J6884_v01_PROPOSAL.json (8 verified house-design hits) + J6883 music bed after 30 Dec 01:01Z for cut_v03 music lay-in",
+      "steps": [
+        5,
+        6
+      ],
+      "steps_unit": "stages",
+      "left": "Chief reviewed_ok sign-off + post-30 Dec music lay-in (cut_v03) and music_gate",
+      "eta": "2026-12-30",
+      "note": "J6884 silent-bed cut_v02 rendered (610.765 s, 1080p30 bt709, sha256 66a788a7..., archived on studio-live and NAS mac-mini-archive): all 9 List B locks applied, P5:67a->67b ear-sync fixed to 527.310 s, all 4 near-black clips lifted to pass raw QA, framed archive clearances fixed, sfx_kit level PASS (VO -19.7 / SFX -48.4 LUFS), ebur128 -19.3 LUFS / -2.8 dBFS. Only 8 verified house-design hits remain in REVIEWED_OK_CUT_J6884_v01_PROPOSAL.json (parked for elected Chief). Music bed J6883 awaits 30 Dec reset."
     },
     "thumbnails": {
       "state": "doing",
@@ -105,5 +115,5 @@
     }
   },
   "claims": [],
-  "next": "Seven retry clips and their check, then the first cut (J6884)."
+  "next": "Chief merge PRs #1297/#1298 + approve REVIEWED_OK_CUT_J6884_v01 (8 house-design hits); then lay in J6883 music bed after 30 Dec 01:01Z."
 }

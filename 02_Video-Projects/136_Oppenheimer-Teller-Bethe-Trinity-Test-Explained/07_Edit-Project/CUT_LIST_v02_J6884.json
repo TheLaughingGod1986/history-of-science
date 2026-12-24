@@ -1,0 +1,3567 @@
+{
+ "job": "J6884",
+ "film": "136",
+ "step": "cut list v01 (no render)",
+ "total_s": 610.765,
+ "segments": [
+  {
+   "row": "P1:01a",
+   "kind": "flow_still_then_veo_3_1_lite",
+   "edit_in_s": 0.0,
+   "edit_dur_s": 5.29,
+   "edit_out_s": 5.29,
+   "spoken": "Could the first atomic test in nineteen forty-five have ignited Earth's entire sky?",
+   "overlays": {
+    "label": [
+     "COULD IT IGNITE?"
+    ]
+   },
+   "hold_still": false,
+   "covers": null,
+   "chief_use_s": null,
+   "edit_motion": null,
+   "clip": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/04_Generated-Clips/clips_v01/P1_01a_lite8s_t01_silent.mp4",
+   "clip_sha256": "49fe66548f662aab1268f168325d918e8bb38734c21b0bd864a270bd20c9c529",
+   "verdict": "KEEP",
+   "use_s": [
+    0.0,
+    5.29
+   ]
+  },
+  {
+   "row": "P1:02a",
+   "kind": "flow_still_then_veo_3_1_lite",
+   "edit_in_s": 5.29,
+   "edit_dur_s": 2.75,
+   "edit_out_s": 8.04,
+   "spoken": "No and not by luck.",
+   "overlays": {},
+   "hold_still": false,
+   "covers": null,
+   "chief_use_s": null,
+   "edit_motion": null,
+   "clip": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/04_Generated-Clips/clips_v01/P1_02a_lite8s_t01_silent.mp4",
+   "clip_sha256": "7aa6479a2cf31e1896cad5eb2b0072d09197b92b7884ae434436ef738698c879",
+   "verdict": "KEEP",
+   "use_s": [
+    0.0,
+    2.75
+   ]
+  },
+  {
+   "row": "P1:03a",
+   "kind": "code_graphic",
+   "edit_in_s": 8.04,
+   "edit_dur_s": 1.63,
+   "edit_out_s": 9.67,
+   "spoken": "Three years earlier,",
+   "overlays": {
+    "label": [
+     "AIR COOLS FASTER"
+    ]
+   },
+   "hold_still": false,
+   "covers": null,
+   "chief_use_s": null,
+   "edit_motion": null,
+   "asset": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/07_Edit-Project/J6878_diagrams_v01/hos136_p1_03a_v01.mp4",
+   "asset_sha256": "05dfe699113a5f62ebd5f7f9c65f49e2bc1707a8ef7473ee5ef63152883b036f",
+   "diag_backdrop": "paper texture",
+   "diag_final": true
+  },
+  {
+   "row": "P1:03a2",
+   "kind": "code_graphic",
+   "edit_in_s": 9.67,
+   "edit_dur_s": 4.99,
+   "edit_out_s": 14.66,
+   "spoken": "physicists proved Earth's air cools far too fast to catch nuclear fire.",
+   "overlays": {},
+   "hold_still": false,
+   "covers": null,
+   "chief_use_s": null,
+   "edit_motion": null,
+   "asset": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/07_Edit-Project/J6878_diagrams_v01/hos136_p1_03a2_v01.mp4",
+   "asset_sha256": "e5233116f6284c0e842ccc6cfa9439c3f39da8be4c97f1fff960e24d2d5dea04",
+   "diag_backdrop": "paper texture",
+   "diag_final": true
+  },
+  {
+   "row": "P1:04a",
+   "kind": "flow_still_then_veo_3_1_lite",
+   "edit_in_s": 14.66,
+   "edit_dur_s": 5.26,
+   "edit_out_s": 19.92,
+   "spoken": "Yet before dawn, a secret plutonium flaw put the test at risk",
+   "overlays": {},
+   "hold_still": false,
+   "covers": null,
+   "chief_use_s": null,
+   "edit_motion": null,
+   "clip": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/04_Generated-Clips/clips_v01/P1_04a_lite8s_t01_silent.mp4",
+   "clip_sha256": "0b9cb1904e52f6c7130cff2fce2f0c335af5e691e8376b4f5e0ce7ab4b281728",
+   "verdict": "KEEP",
+   "use_s": [
+    0.0,
+    5.26
+   ]
+  },
+  {
+   "row": "P1:04b",
+   "kind": "flow_still_then_veo_3_1_lite",
+   "edit_in_s": 19.92,
+   "edit_dur_s": 4.42,
+   "edit_out_s": 24.34,
+   "spoken": "forcing a microsecond redesign measured with torn paper.",
+   "overlays": {},
+   "hold_still": false,
+   "covers": null,
+   "chief_use_s": null,
+   "edit_motion": "still frame with a slow push in the edit; the still already shows the action (J6620 rule)",
+   "clip": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/04_Generated-Clips/clips_v01/P1_04b_lite8s_t01_silent.mp4",
+   "clip_sha256": "b26f96e755a8e4a63260d9fb21c865e34fd732e1681342c51804b790404d745a",
+   "verdict": "KEEP",
+   "use_s": [
+    0.0,
+    4.42
+   ]
+  },
+  {
+   "row": "P1:05a",
+   "kind": "flow_still_then_veo_3_1_lite",
+   "edit_in_s": 24.34,
+   "edit_dur_s": 5.05,
+   "edit_out_s": 29.39,
+   "spoken": "Nearly four-fifths of the air you are breathing right now is nitrogen",
+   "overlays": {},
+   "hold_still": false,
+   "covers": null,
+   "chief_use_s": null,
+   "edit_motion": null,
+   "clip": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/04_Generated-Clips/clips_v01/P1_05a_lite8s_t01_silent.mp4",
+   "clip_sha256": "a2c2d528bc427d731999af0b94bafc13005fa7370f716353c0752eb46bddf0ee",
+   "verdict": "KEEP",
+   "use_s": [
+    0.0,
+    5.05
+   ]
+  },
+  {
+   "row": "P1:05b",
+   "kind": "code_graphic",
+   "edit_in_s": 29.39,
+   "edit_dur_s": 2.91,
+   "edit_out_s": 32.3,
+   "spoken": "seventy-eight percent of Earth's atmosphere.",
+   "overlays": {
+    "data": [
+     "78% nitrogen"
+    ]
+   },
+   "hold_still": false,
+   "covers": null,
+   "chief_use_s": null,
+   "edit_motion": null,
+   "asset": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/07_Edit-Project/J6878_diagrams_v01/hos136_p1_05b_v01.mp4",
+   "asset_sha256": "c6501cef7294dc832d44c1a6a8c653b5fce78d60d61934add65efe3d1daa1735",
+   "diag_backdrop": "paper texture",
+   "diag_final": true
+  },
+  {
+   "row": "P1:06a",
+   "kind": "flow_still_then_veo_3_1_lite",
+   "edit_in_s": 32.3,
+   "edit_dur_s": 4.34,
+   "edit_out_s": 36.64,
+   "spoken": "In July nineteen forty-two, J. Robert Oppenheimer gathered",
+   "overlays": {
+    "when": [
+     "Berkeley, July 1942"
+    ]
+   },
+   "hold_still": false,
+   "covers": null,
+   "chief_use_s": null,
+   "edit_motion": null,
+   "clip": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/04_Generated-Clips/clips_v01/P1_06a_lite8s_t01_silent.mp4",
+   "clip_sha256": "c1a5cea658fde8d70d38256564b1a297813e59a0f69d81d73afd6df8a3d7911e",
+   "verdict": "KEEP",
+   "use_s": [
+    0.0,
+    4.34
+   ],
+   "list_b_overlays": [
+    {
+     "kind": "timeline",
+     "text": "Berkeley, July 1942",
+     "windows_s": [
+      [
+       0.25,
+       3.65
+      ]
+     ],
+     "file": "hos136_p1_06a_overlay_v01.mov",
+     "sha256": "e5b0a679b0f7e87cfbf9ca081ae4a82b183c9ed62bcb94cf59c6459b7bb7fbab"
+    }
+   ]
+  },
+  {
+   "row": "P1:06b",
+   "kind": "flow_still_then_veo_3_1_lite",
+   "edit_in_s": 36.64,
+   "edit_dur_s": 3.76,
+   "edit_out_s": 40.4,
+   "spoken": "leading theorists at the University of California, Berkeley, to",
+   "overlays": {
+    "who": [
+     "J. Robert Oppenheimer (1904\u20131967)"
+    ]
+   },
+   "hold_still": false,
+   "covers": null,
+   "chief_use_s": null,
+   "edit_motion": null,
+   "clip": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/04_Generated-Clips/clips_v01/P1_06b_lite8s_t01_silent.mp4",
+   "clip_sha256": "b31971ce39f886fb2c04219d48d7af8b90082624459820d0c74746aa5e7155d2",
+   "verdict": "KEEP",
+   "use_s": [
+    0.0,
+    3.76
+   ],
+   "list_b_overlays": [
+    {
+     "kind": "who",
+     "text": "J. Robert Oppenheimer | 1904-1967 \u00b7 Berkeley study leader",
+     "windows_s": [
+      [
+       0.2,
+       2.65
+      ]
+     ],
+     "file": "hos136_p1_06b_overlay_v01.mov",
+     "sha256": "efaa80864ba10c000e78aaf00e9724330c9c42c84ef7a9e1a73d7a5136881b72"
+    }
+   ]
+  },
+  {
+   "row": "P1:06b2",
+   "kind": "flow_still_then_veo_3_1_lite",
+   "edit_in_s": 40.4,
+   "edit_dur_s": 3.23,
+   "edit_out_s": 43.63,
+   "spoken": "test whether a fission device was even possible.",
+   "overlays": {},
+   "hold_still": false,
+   "covers": null,
+   "chief_use_s": null,
+   "edit_motion": null,
+   "clip": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/04_Generated-Clips/clips_v01/P1_06b2_lite8s_t01_silent.mp4",
+   "clip_sha256": "08b4aa73895580f2b3b2363f759ac6aba03b408484ca9b6bc897b233df75914c",
+   "verdict": "KEEP",
+   "use_s": [
+    0.0,
+    3.23
+   ]
+  },
+  {
+   "row": "P1:07a",
+   "kind": "flow_still_then_veo_3_1_lite",
+   "edit_in_s": 43.63,
+   "edit_dur_s": 4.39,
+   "edit_out_s": 48.02,
+   "spoken": "Then Edward Teller asked a question that turned the room cold.",
+   "overlays": {
+    "who": [
+     "Edward Teller (1908\u20132003)"
+    ]
+   },
+   "hold_still": false,
+   "covers": null,
+   "chief_use_s": null,
+   "edit_motion": null,
+   "clip": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/04_Generated-Clips/clips_v01/P1_07a_lite8s_t02_silent.mp4",
+   "clip_sha256": "f55049773611647fbbaf8daf54856024b1163633a985609036cc9d0e9597359c",
+   "verdict": "KEEP",
+   "use_s": [
+    0.0,
+    4.39
+   ],
+   "list_b_overlays": [
+    {
+     "kind": "who",
+     "text": "Edward Teller | 1908-2003 \u00b7 Theoretical physicist",
+     "windows_s": [
+      [
+       0.25,
+       3.85
+      ]
+     ],
+     "file": "hos136_p1_07a_overlay_v01.mov",
+     "sha256": "1829329eebd2da3042e4d85072824f442f7da02fe7bd87313dd836483751cf33"
+    }
+   ]
+  },
+  {
+   "row": "P1:08a",
+   "kind": "flow_still_then_veo_3_1_lite",
+   "edit_in_s": 48.02,
+   "edit_dur_s": 5.5,
+   "edit_out_s": 53.52,
+   "spoken": "Nobody feared ordinary chemical fire oxygen burning like a match.",
+   "overlays": {
+    "label": [
+     "NOT ORDINARY FIRE"
+    ]
+   },
+   "hold_still": false,
+   "covers": null,
+   "chief_use_s": null,
+   "edit_motion": null,
+   "clip": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/04_Generated-Clips/clips_v01/P1_08a_lite8s_t01_silent.mp4",
+   "clip_sha256": "042f32755236c4b584274338f6ea4db7781e0c8488bf6db7b2b66ccdf0f9c882",
+   "verdict": "KEEP",
+   "use_s": [
+    0.0,
+    5.5
+   ]
+  },
+  {
+   "row": "P1:09a",
+   "kind": "code_graphic",
+   "edit_in_s": 53.52,
+   "edit_dur_s": 2.79,
+   "edit_out_s": 56.31,
+   "spoken": "Teller's mystery was nuclear fusion.",
+   "overlays": {
+    "label": [
+     "NUCLEAR FUSION"
+    ]
+   },
+   "hold_still": false,
+   "covers": null,
+   "chief_use_s": null,
+   "edit_motion": null,
+   "asset": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/07_Edit-Project/J6878_diagrams_v01/hos136_p1_09a_v01.mp4",
+   "asset_sha256": "6658e965679e2d1c150bc25b53ccd6e2676129beeccf04cf27ecb47af260849c",
+   "diag_backdrop": "paper texture",
+   "diag_final": true
+  },
+  {
+   "row": "P1:10a",
+   "kind": "flow_still_then_veo_3_1_lite",
+   "edit_in_s": 56.31,
+   "edit_dur_s": 5.69,
+   "edit_out_s": 62.0,
+   "spoken": "What if a fission core heated surrounding air to tens of millions of degrees?",
+   "overlays": {
+    "data": [
+     "tens of millions \u00b0C"
+    ]
+   },
+   "hold_still": false,
+   "covers": null,
+   "chief_use_s": null,
+   "edit_motion": null,
+   "clip": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/04_Generated-Clips/clips_v01/P1_10a_lite8s_t01_silent.mp4",
+   "clip_sha256": "c6ba346f368f65d548d169f4ac1dedb9ea49244a6a260d0ebf899d3fcc21e49d",
+   "verdict": "KEEP",
+   "use_s": [
+    0.0,
+    5.69
+   ]
+  },
+  {
+   "row": "P1:11a",
+   "kind": "code_graphic",
+   "edit_in_s": 62.0,
+   "edit_dur_s": 5.27,
+   "edit_out_s": 67.27,
+   "spoken": "Could two nitrogen-fourteen nuclei slam together, fuse,",
+   "overlays": {
+    "label": [
+     "NITROGEN FUSION?"
+    ]
+   },
+   "hold_still": false,
+   "covers": null,
+   "chief_use_s": null,
+   "edit_motion": null,
+   "asset": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/07_Edit-Project/J6878_diagrams_v01/hos136_p1_11a_v01.mp4",
+   "asset_sha256": "312d6de6fc78bd81b511c7a4eedc2cab008dff4639d32e6c3e1fa556c3641e54",
+   "diag_backdrop": "paper texture",
+   "diag_final": true
+  },
+  {
+   "row": "P1:11b",
+   "kind": "code_graphic",
+   "edit_in_s": 67.27,
+   "edit_dur_s": 3.13,
+   "edit_out_s": 70.4,
+   "spoken": "release fresh energy, and heat the next layer of",
+   "overlays": {
+    "label": [
+     "A RUNAWAY CHAIN?"
+    ]
+   },
+   "hold_still": false,
+   "covers": null,
+   "chief_use_s": null,
+   "edit_motion": null,
+   "asset": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/07_Edit-Project/J6878_diagrams_v01/hos136_p1_11b_v01.mp4",
+   "asset_sha256": "0dcd6d0f8dafbb50870a9ba056808b74248bc8693d96759a3573e4c0d386fb9f",
+   "diag_backdrop": "paper texture",
+   "diag_final": true
+  },
+  {
+   "row": "P1:11b2",
+   "kind": "flow_still_then_veo_3_1_lite",
+   "edit_in_s": 70.4,
+   "edit_dur_s": 3.21,
+   "edit_out_s": 73.61,
+   "spoken": "air in an unknown runaway chain reaction?",
+   "overlays": {},
+   "hold_still": false,
+   "covers": null,
+   "chief_use_s": null,
+   "edit_motion": null,
+   "clip": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/04_Generated-Clips/clips_v01/P1_11b2_lite8s_t01_silent.mp4",
+   "clip_sha256": "a5dc7f9b00d187ba90757662cd8010f89b4d2560350add177f4306739a27e609",
+   "verdict": "KEEP",
+   "use_s": [
+    0.0,
+    3.21
+   ]
+  },
+  {
+   "row": "P1:12a",
+   "kind": "flow_still_then_veo_3_1_lite",
+   "edit_in_s": 73.61,
+   "edit_dur_s": 3.12,
+   "edit_out_s": 76.73,
+   "spoken": "Imagine standing beside that chalkboard,",
+   "overlays": {},
+   "hold_still": false,
+   "covers": null,
+   "chief_use_s": null,
+   "edit_motion": null,
+   "clip": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/04_Generated-Clips/clips_v01/P1_12a_lite8s_t01_silent.mp4",
+   "clip_sha256": "096b46b08a1e8c15cc8d1ef1891d44083571f67e054680adb9fd0e8b4e047ff8",
+   "verdict": "KEEP",
+   "use_s": [
+    0.0,
+    3.12
+   ]
+  },
+  {
+   "row": "P1:12b",
+   "kind": "flow_still_then_veo_3_1_lite",
+   "edit_in_s": 76.73,
+   "edit_dur_s": 4.67,
+   "edit_out_s": 81.4,
+   "spoken": "realizing one mistake could turn the sky itself into a star.",
+   "overlays": {},
+   "hold_still": false,
+   "covers": null,
+   "chief_use_s": null,
+   "edit_motion": null,
+   "clip": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/04_Generated-Clips/clips_v01/P1_12b_lite8s_t01_silent.mp4",
+   "clip_sha256": "ac0c603cbf6c7f31a90090234082137dda371a42d90e375e27911aebb4706a1e",
+   "verdict": "KEEP",
+   "use_s": [
+    0.0,
+    4.67
+   ]
+  },
+  {
+   "row": "P1:13a",
+   "kind": "flow_still_then_veo_3_1_lite",
+   "edit_in_s": 81.4,
+   "edit_dur_s": 4.22,
+   "edit_out_s": 85.62,
+   "spoken": "Oppenheimer paused to consult project leader Arthur Compton,",
+   "overlays": {
+    "who": [
+     "Arthur Compton (1892\u20131962)"
+    ]
+   },
+   "hold_still": false,
+   "covers": null,
+   "chief_use_s": null,
+   "edit_motion": null,
+   "clip": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/04_Generated-Clips/clips_v01/P1_13a_lite8s_t01_silent.mp4",
+   "clip_sha256": "aadcb8059eaf3307208d59f584b2d20991a7ad55c61773a21be076e893f57f9f",
+   "verdict": "KEEP",
+   "use_s": [
+    0.0,
+    4.22
+   ],
+   "list_b_overlays": [
+    {
+     "kind": "who",
+     "text": "Arthur Compton | 1892-1962 \u00b7 Metallurgical Lab director",
+     "windows_s": [
+      [
+       0.25,
+       3.75
+      ]
+     ],
+     "file": "hos136_p1_13a_overlay_v01.mov",
+     "sha256": "bfb5093e5f900603ecbc99efffe00842e15d2c6c509a81a4e65835e0faf2f066"
+    }
+   ]
+  },
+  {
+   "row": "P1:13b",
+   "kind": "flow_still_then_veo_3_1_lite",
+   "edit_in_s": 85.62,
+   "edit_dur_s": 3.56,
+   "edit_out_s": 89.18,
+   "spoken": "then handed the mystery to his sharpest theorists.",
+   "overlays": {},
+   "hold_still": false,
+   "covers": null,
+   "chief_use_s": null,
+   "edit_motion": null,
+   "clip": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/04_Generated-Clips/clips_v01/P1_13b_lite8s_t01_silent.mp4",
+   "clip_sha256": "b42c5a5d42119f966da9d656b1eac401c62b2fe7f16896c6b9428e916dd8d556",
+   "verdict": "KEEP",
+   "use_s": [
+    0.0,
+    3.56
+   ]
+  },
+  {
+   "row": "P1:14a",
+   "kind": "flow_still_then_veo_3_1_lite",
+   "edit_in_s": 89.18,
+   "edit_dur_s": 3.78,
+   "edit_out_s": 92.96,
+   "spoken": "Why did the equations rule out an ignited sky?",
+   "overlays": {},
+   "hold_still": false,
+   "covers": null,
+   "chief_use_s": null,
+   "edit_motion": null,
+   "clip": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/04_Generated-Clips/clips_v01/P1_14a_lite8s_t01_silent.mp4",
+   "clip_sha256": "b01ada46e83647e10bf3d2ab7d3781b57cbe54fd7e4d9e74322818a78f1a59a5",
+   "verdict": "KEEP",
+   "use_s": [
+    0.0,
+    3.78
+   ]
+  },
+  {
+   "row": "P2:K",
+   "kind": "chapter_or_end_card",
+   "edit_in_s": 92.96,
+   "edit_dur_s": 1.5,
+   "edit_out_s": 94.46,
+   "spoken": "",
+   "overlays": {},
+   "hold_still": false,
+   "covers": null,
+   "chief_use_s": null,
+   "edit_motion": null,
+   "asset": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/07_Edit-Project/J6878_diagrams_v01/hos136_p2_k_v01.mp4",
+   "asset_sha256": "922018fc0d1118ada10e3b35f51a3b34c0bc880c222d37cfe06ac24461f461cc",
+   "diag_backdrop": "case-file desk (paper texture)",
+   "diag_final": true
+  },
+  {
+   "row": "P2:15a",
+   "kind": "flow_still_then_veo_3_1_lite",
+   "edit_in_s": 94.46,
+   "edit_dur_s": 5.07,
+   "edit_out_s": 99.53,
+   "spoken": "Hans Bethe and Emil Konopinski attacked the problem from first principles.",
+   "overlays": {
+    "who": [
+     "Hans Bethe (1906\u20132005)"
+    ]
+   },
+   "hold_still": false,
+   "covers": null,
+   "chief_use_s": null,
+   "edit_motion": null,
+   "clip": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/04_Generated-Clips/clips_v01/P2_15a_lite8s_t01_silent.mp4",
+   "clip_sha256": "7aa514bbad4d65f2524315ac89b47a13d47615b16b6317a92bcb3924a73c5259",
+   "verdict": "KEEP",
+   "use_s": [
+    0.0,
+    5.07
+   ],
+   "list_b_overlays": [
+    {
+     "kind": "who+timeline",
+     "text": "Hans Bethe | 1906-2005 \u00b7 Theoretical physics chief -> 1942-1943",
+     "windows_s": [
+      [
+       0.15,
+       2.85
+      ],
+      [
+       3.15,
+       4.95
+      ]
+     ],
+     "file": "hos136_p2_15a_overlay_v01.mov",
+     "sha256": "d858126ad7c5edbe93ed7c8c45c5f97bbb13c4f942f1d3986e87167b3afc3664"
+    }
+   ]
+  },
+  {
+   "row": "P2:16a",
+   "kind": "code_graphic",
+   "edit_in_s": 99.53,
+   "edit_dur_s": 3.13,
+   "edit_out_s": 102.66,
+   "spoken": "For the sky to ignite, nuclear fusion",
+   "overlays": {
+    "label": [
+     "HEAT IN, HEAT OUT"
+    ]
+   },
+   "hold_still": false,
+   "covers": null,
+   "chief_use_s": null,
+   "edit_motion": null,
+   "asset": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/07_Edit-Project/J6878_diagrams_v01/hos136_p2_16a_v01.mp4",
+   "asset_sha256": "37c4053f1bc534bfa8b6b05f42bd1063bc1fcf20f411b61d9e059cde50942d68",
+   "diag_backdrop": "paper texture",
+   "diag_final": true
+  },
+  {
+   "row": "P2:16b",
+   "kind": "code_graphic",
+   "edit_in_s": 102.66,
+   "edit_dur_s": 5.8,
+   "edit_out_s": 108.46,
+   "spoken": "in hot air had to generate energy faster than that hot patch could cool down.",
+   "overlays": {},
+   "hold_still": false,
+   "covers": null,
+   "chief_use_s": null,
+   "edit_motion": null,
+   "asset": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/07_Edit-Project/J6878_diagrams_v01/hos136_p2_16b_v01.mp4",
+   "asset_sha256": "5fef4bb705117d9d27978b452a1e177295fd59cf556e6e303644eab9ba9bd722",
+   "diag_backdrop": "paper texture",
+   "diag_final": true
+  },
+  {
+   "row": "P2:17a",
+   "kind": "flow_still_then_veo_3_1_lite",
+   "edit_in_s": 108.46,
+   "edit_dur_s": 3.29,
+   "edit_out_s": 111.75,
+   "spoken": "So they measured both sides of the ledger.",
+   "overlays": {
+    "who": [
+     "Emil Konopinski (1911\u20131990)"
+    ]
+   },
+   "hold_still": false,
+   "covers": null,
+   "chief_use_s": null,
+   "edit_motion": null,
+   "clip": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/04_Generated-Clips/clips_v01/P2_17a_lite8s_t01_silent.mp4",
+   "clip_sha256": "b667292d91fa6f68ee54d8c666621ba2b753f1c68e2f9a24d99dd666afa509d6",
+   "verdict": "KEEP",
+   "use_s": [
+    0.0,
+    3.29
+   ],
+   "list_b_overlays": [
+    {
+     "kind": "who",
+     "text": "Emil Konopinski | 1911-1990 \u00b7 Nuclear theorist",
+     "windows_s": [
+      [
+       0.2,
+       2.65
+      ]
+     ],
+     "file": "hos136_p2_17a_overlay_v01.mov",
+     "sha256": "7eb3ab9503b7c2ec6021390d28765f7c592b19fccb1d556d64fd99afe2710335"
+    }
+   ]
+  },
+  {
+   "row": "P2:18a",
+   "kind": "code_graphic",
+   "edit_in_s": 111.75,
+   "edit_dur_s": 3.87,
+   "edit_out_s": 115.62,
+   "spoken": "Nitrogen nuclei carry seven positive protons each,",
+   "overlays": {
+    "label": [
+     "7 PROTONS EACH"
+    ]
+   },
+   "hold_still": false,
+   "covers": null,
+   "chief_use_s": null,
+   "edit_motion": null,
+   "asset": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/07_Edit-Project/J6878_diagrams_v01/hos136_p2_18a_v01.mp4",
+   "asset_sha256": "ae50f2d77cee783d8477fa405f790d1c0cf9d1b79298100e597cf919c5c1c9cb",
+   "diag_backdrop": "paper texture",
+   "diag_final": true
+  },
+  {
+   "row": "P2:18a2",
+   "kind": "code_graphic",
+   "edit_in_s": 115.62,
+   "edit_dur_s": 2.63,
+   "edit_out_s": 118.25,
+   "spoken": "so they repel one another fiercely.",
+   "overlays": {
+    "label": [
+     "THEY REPEL"
+    ]
+   },
+   "hold_still": false,
+   "covers": null,
+   "chief_use_s": null,
+   "edit_motion": null,
+   "asset": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/07_Edit-Project/J6878_diagrams_v01/hos136_p2_18a2_v01.mp4",
+   "asset_sha256": "6043ebe4db37655395b5e53f1fb95f0b715a74281a3220ef59a72db32dbaa5be",
+   "diag_backdrop": "paper texture",
+   "diag_final": true
+  },
+  {
+   "row": "P2:19a",
+   "kind": "flow_still_then_veo_3_1_lite",
+   "edit_in_s": 118.25,
+   "edit_dur_s": 5.74,
+   "edit_out_s": 123.99,
+   "spoken": "Only a tiny fraction of collisions fuse, even at extreme temperatures.",
+   "overlays": {
+    "label": [
+     "FEW COLLISIONS FUSE"
+    ]
+   },
+   "hold_still": false,
+   "covers": null,
+   "chief_use_s": null,
+   "edit_motion": null,
+   "clip": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/04_Generated-Clips/clips_v01/P2_19a_lite8s_t02_silent.mp4",
+   "clip_sha256": "bb50034105f112461778d28afe404d7c124cb494e4a076f6a78331dde90bdb0d",
+   "verdict": "KEEP",
+   "use_s": [
+    0,
+    5.74
+   ]
+  },
+  {
+   "row": "P2:20a",
+   "kind": "code_graphic",
+   "edit_in_s": 123.99,
+   "edit_dur_s": 4.85,
+   "edit_out_s": 128.84,
+   "spoken": "Meanwhile, as air turns into superheated plasma, free",
+   "overlays": {
+    "label": [
+     "HOT PLASMA"
+    ]
+   },
+   "hold_still": false,
+   "covers": null,
+   "chief_use_s": null,
+   "edit_motion": null,
+   "asset": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/07_Edit-Project/J6878_diagrams_v01/hos136_p2_20a_v01.mp4",
+   "asset_sha256": "b91a79c3a210c80ef53e0179a58a47af630642ece998c624687e8c5f67e5e81b",
+   "diag_backdrop": "paper texture",
+   "diag_final": true
+  },
+  {
+   "row": "P2:20b",
+   "kind": "code_graphic",
+   "edit_in_s": 128.84,
+   "edit_dur_s": 3.8,
+   "edit_out_s": 132.64,
+   "spoken": "electrons whip past charged nuclei and violently",
+   "overlays": {},
+   "hold_still": false,
+   "covers": null,
+   "chief_use_s": null,
+   "edit_motion": null,
+   "asset": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/07_Edit-Project/J6878_diagrams_v01/hos136_p2_20b_v01.mp4",
+   "asset_sha256": "8c3f689bf098afb4a41310c2b6635a3ebb55de43d844dc7d16f53e0d2b66c032",
+   "diag_backdrop": "paper texture",
+   "diag_final": true
+  },
+  {
+   "row": "P2:20b2",
+   "kind": "flow_still_then_veo_3_1_lite",
+   "edit_in_s": 132.64,
+   "edit_dur_s": 3.75,
+   "edit_out_s": 136.39,
+   "spoken": "brake, pouring out X-rays and light.",
+   "overlays": {
+    "label": [
+     "X-RAYS AND LIGHT"
+    ]
+   },
+   "hold_still": false,
+   "covers": null,
+   "chief_use_s": null,
+   "edit_motion": null,
+   "clip": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/04_Generated-Clips/clips_v01/P2_20b2_lite8s_t01_silent.mp4",
+   "clip_sha256": "6850d0e136f10e54341a03787ff3e1a059606ad423932dfaf220605bdda6b9eb",
+   "verdict": "KEEP",
+   "use_s": [
+    0.0,
+    3.75
+   ]
+  },
+  {
+   "row": "P2:21a",
+   "kind": "code_graphic",
+   "edit_in_s": 136.39,
+   "edit_dur_s": 4.61,
+   "edit_out_s": 141.0,
+   "spoken": "Physicists call this braking radiation Bremsstrahlung.",
+   "overlays": {
+    "label": [
+     "BREMSSTRAHLUNG"
+    ]
+   },
+   "hold_still": false,
+   "covers": null,
+   "chief_use_s": null,
+   "edit_motion": null,
+   "asset": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/07_Edit-Project/J6878_diagrams_v01/hos136_p2_21a_v01.mp4",
+   "asset_sha256": "63618824dfc8f1c74e22c49c70c437082b76425b04b57f0b6bc5e27c0b814b5e",
+   "diag_backdrop": "paper texture",
+   "diag_final": true
+  },
+  {
+   "row": "P2:22a",
+   "kind": "code_graphic",
+   "edit_in_s": 141.0,
+   "edit_dur_s": 3.28,
+   "edit_out_s": 144.28,
+   "spoken": "Along with inverse Compton scattering, it",
+   "overlays": {
+    "label": [
+     "INVERSE COMPTON"
+    ]
+   },
+   "hold_still": false,
+   "covers": null,
+   "chief_use_s": null,
+   "edit_motion": null,
+   "asset": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/07_Edit-Project/J6878_diagrams_v01/hos136_p2_22a_v01.mp4",
+   "asset_sha256": "72525db1325b88f3556c5aea76ff13e4536ccabe959b0d1e6ec892dde83c271b",
+   "diag_backdrop": "paper texture",
+   "diag_final": true
+  },
+  {
+   "row": "P2:22b",
+   "kind": "flow_still_then_veo_3_1_lite",
+   "edit_in_s": 144.28,
+   "edit_dur_s": 5.13,
+   "edit_out_s": 149.41,
+   "spoken": "bleeds heat straight out of the fireball into the cold sky around it.",
+   "overlays": {},
+   "hold_still": false,
+   "covers": null,
+   "chief_use_s": null,
+   "edit_motion": null,
+   "clip": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/04_Generated-Clips/clips_v01/P2_22b_lite8s_t01_silent.mp4",
+   "clip_sha256": "117f625e74c0d7e481f174595a985ae8d3e269fba208a5f752fda8487af0e15a",
+   "verdict": "KEEP",
+   "use_s": [
+    0.0,
+    5.13
+   ]
+  },
+  {
+   "row": "P2:23a",
+   "kind": "flow_still_then_veo_3_1_lite",
+   "edit_in_s": 149.41,
+   "edit_dur_s": 3.09,
+   "edit_out_s": 152.5,
+   "spoken": "Here was the paradox at the heart of the physics.",
+   "overlays": {},
+   "hold_still": false,
+   "covers": null,
+   "chief_use_s": null,
+   "edit_motion": null,
+   "clip": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/04_Generated-Clips/clips_v01/P2_23a_lite8s_t01_silent.mp4",
+   "clip_sha256": "eb32a982402af747672acdb327c4ec5baf2def8fd5d4b0f54c828504ef28c7a3",
+   "verdict": "KEEP",
+   "use_s": [
+    0.0,
+    3.09
+   ]
+  },
+  {
+   "row": "P2:24a",
+   "kind": "code_graphic",
+   "edit_in_s": 152.5,
+   "edit_dur_s": 3.94,
+   "edit_out_s": 156.44,
+   "spoken": "At every reachable temperature, radiation drained",
+   "overlays": {
+    "label": [
+     "LOSSES ALWAYS WIN"
+    ]
+   },
+   "hold_still": false,
+   "covers": null,
+   "chief_use_s": null,
+   "edit_motion": null,
+   "asset": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/07_Edit-Project/J6878_diagrams_v01/hos136_p2_24a_v01.mp4",
+   "asset_sha256": "c24e0fc1478e5406cf7f7303c240e953fc1b067dbe0971729e9c04e2d0a72297",
+   "diag_backdrop": "paper texture",
+   "diag_final": true
+  },
+  {
+   "row": "P2:24a2",
+   "kind": "flow_still_then_veo_3_1_lite",
+   "edit_in_s": 156.44,
+   "edit_dur_s": 3.67,
+   "edit_out_s": 160.11,
+   "spoken": "energy faster than nitrogen fusion could replace it,",
+   "overlays": {},
+   "hold_still": false,
+   "covers": null,
+   "chief_use_s": null,
+   "edit_motion": null,
+   "clip": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/04_Generated-Clips/clips_v01/P2_24a2_lite8s_t01_silent.mp4",
+   "clip_sha256": "348f28266e6b2fb4b40e46f0c4e6b2c91fca9ca0eddee5c6886f52b63bea7050",
+   "verdict": "KEEP",
+   "use_s": [
+    0.0,
+    3.67
+   ]
+  },
+  {
+   "row": "P2:24b",
+   "kind": "code_graphic",
+   "edit_in_s": 160.11,
+   "edit_dur_s": 4.73,
+   "edit_out_s": 164.84,
+   "spoken": "keeping a safety factor above one even under the worst assumptions.",
+   "overlays": {
+    "data": [
+     "safety factor > 1"
+    ]
+   },
+   "hold_still": false,
+   "covers": null,
+   "chief_use_s": null,
+   "edit_motion": null,
+   "asset": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/07_Edit-Project/J6878_diagrams_v01/hos136_p2_24b_v01.mp4",
+   "asset_sha256": "4afc951321553b16413c98962ed999fb899dcc2efaac8a9076337c898823dfe9",
+   "diag_backdrop": "paper texture",
+   "diag_final": true
+  },
+  {
+   "row": "P2:25a",
+   "kind": "flow_still_then_veo_3_1_lite",
+   "edit_in_s": 164.84,
+   "edit_dur_s": 3.06,
+   "edit_out_s": 167.9,
+   "spoken": "Trying to ignite the atmosphere was like trying",
+   "overlays": {},
+   "hold_still": false,
+   "covers": null,
+   "chief_use_s": null,
+   "edit_motion": null,
+   "clip": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/04_Generated-Clips/clips_v01/P2_25a_lite8s_t01_silent.mp4",
+   "clip_sha256": "0b99fd5791f700c45593f31209e1f0b91b711035a7c104e92d51abb7bba072c9",
+   "verdict": "KEEP",
+   "use_s": [
+    0.0,
+    3.06
+   ]
+  },
+  {
+   "row": "P2:25b",
+   "kind": "flow_still_then_veo_3_1_lite",
+   "edit_in_s": 167.9,
+   "edit_dur_s": 5.75,
+   "edit_out_s": 173.65,
+   "spoken": "to boil a frozen lake with a spark that loses heat faster than it can ever burn.",
+   "overlays": {},
+   "hold_still": false,
+   "covers": null,
+   "chief_use_s": null,
+   "edit_motion": null,
+   "clip": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/04_Generated-Clips/clips_v01/P2_25b_lite8s_t02_silent.mp4",
+   "clip_sha256": "9b922579ebc412a571c21bb39304be54e48b3b70932a0aa3a40e770bea10146b",
+   "verdict": "FIX",
+   "use_s": [
+    0,
+    1.6
+   ],
+   "freeze_after_s": 1.6
+  },
+  {
+   "row": "P2:26a",
+   "kind": "flow_still_then_veo_3_1_lite",
+   "edit_in_s": 173.65,
+   "edit_dur_s": 3.35,
+   "edit_out_s": 177.0,
+   "spoken": "Wait then why do so many people still repeat",
+   "overlays": {
+    "label": [
+     "\"THREE IN A MILLION\"?"
+    ]
+   },
+   "hold_still": false,
+   "covers": null,
+   "chief_use_s": null,
+   "edit_motion": null,
+   "clip": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/04_Generated-Clips/clips_v01/P2_26a_lite8s_t01_silent.mp4",
+   "clip_sha256": "a9ace66c2b5b036e93256aeab0c38d1b15b30c7aa299c420c8a25a9f404aa08e",
+   "verdict": "KEEP",
+   "use_s": [
+    0.0,
+    3.35
+   ]
+  },
+  {
+   "row": "P2:26a2",
+   "kind": "flow_still_then_veo_3_1_lite",
+   "edit_in_s": 177.0,
+   "edit_dur_s": 3.09,
+   "edit_out_s": 180.09,
+   "spoken": "the story of \"three chances in a million\"?",
+   "overlays": {},
+   "hold_still": false,
+   "covers": null,
+   "chief_use_s": null,
+   "edit_motion": null,
+   "clip": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/04_Generated-Clips/clips_v01/P2_26a2_lite8s_t01_silent.mp4",
+   "clip_sha256": "1777e93c02c7e6e832de73b2394877844da602afe0a898fdd373683e8d75e3ac",
+   "verdict": "KEEP",
+   "use_s": [
+    0.0,
+    3.09
+   ]
+  },
+  {
+   "row": "P2:27a",
+   "kind": "flow_still_then_veo_3_1_lite",
+   "edit_in_s": 180.09,
+   "edit_dur_s": 4.12,
+   "edit_out_s": 184.21,
+   "spoken": "Fourteen years after the test, in nineteen fifty-nine,",
+   "overlays": {
+    "when": [
+     "1959"
+    ]
+   },
+   "hold_still": false,
+   "covers": null,
+   "chief_use_s": null,
+   "edit_motion": null,
+   "clip": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/04_Generated-Clips/clips_v01/P2_27a_lite8s_t01_silent.mp4",
+   "clip_sha256": "afdc64feb938d73f6548cff8a439dafaecee832403225c54d71544dd66055486",
+   "verdict": "KEEP",
+   "use_s": [
+    0.0,
+    4.12
+   ]
+  },
+  {
+   "row": "P2:27b",
+   "kind": "flow_still_then_veo_3_1_lite",
+   "edit_in_s": 184.21,
+   "edit_dur_s": 5.43,
+   "edit_out_s": 189.64,
+   "spoken": "a magazine interview with Arthur Compton quoted that figure as a safety cutoff.",
+   "overlays": {},
+   "hold_still": false,
+   "covers": null,
+   "chief_use_s": null,
+   "edit_motion": null,
+   "clip": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/04_Generated-Clips/clips_v01/P2_27b_lite8s_t01_silent.mp4",
+   "clip_sha256": "04b1e53cb565b44815d50183433fd20d2df0022456168b32db4e39ffcb27d7d6",
+   "verdict": "KEEP",
+   "use_s": [
+    0.0,
+    5.43
+   ],
+   "list_b_overlays": [
+    {
+     "kind": "fact",
+     "text": "Myth came in 1959",
+     "windows_s": [
+      [
+       0.45,
+       3.95
+      ]
+     ],
+     "file": "hos136_p2_27b_overlay_v01.mov",
+     "sha256": "9809b0ff113c7ecfe10acf2ce537fa39bb65e5618fcf3946ec8ebf0b9c5f483c"
+    }
+   ]
+  },
+  {
+   "row": "P2:28a",
+   "kind": "flow_still_then_veo_3_1_lite",
+   "edit_in_s": 189.64,
+   "edit_dur_s": 4.48,
+   "edit_out_s": 194.12,
+   "spoken": "Hans Bethe later rejected the claim outright, calling",
+   "overlays": {},
+   "hold_still": false,
+   "covers": null,
+   "chief_use_s": null,
+   "edit_motion": null,
+   "clip": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/04_Generated-Clips/clips_v01/P2_28a_lite8s_t01_silent.mp4",
+   "clip_sha256": "66fe54f83547f5e448bb7f65cc9cd0158764241806d6bba0fa868b1aa67bc514",
+   "verdict": "KEEP",
+   "use_s": [
+    0.0,
+    4.48
+   ]
+  },
+  {
+   "row": "P2:28b",
+   "kind": "code_graphic",
+   "edit_in_s": 194.12,
+   "edit_dur_s": 2.96,
+   "edit_out_s": 197.08,
+   "spoken": "atmospheric ignition simply impossible:",
+   "overlays": {
+    "label": [
+     "IGNITION: IMPOSSIBLE"
+    ]
+   },
+   "hold_still": false,
+   "covers": null,
+   "chief_use_s": null,
+   "edit_motion": null,
+   "asset": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/07_Edit-Project/J6878_diagrams_v01/hos136_p2_28b_v01.mp4",
+   "asset_sha256": "868f1a8ac4ca0959bc30e92d3deb2e14f844e239e3ec6ff7d270329f43c09f74",
+   "diag_backdrop": "paper texture",
+   "diag_final": true
+  },
+  {
+   "row": "P2:28b2",
+   "kind": "flow_still_then_veo_3_1_lite",
+   "edit_in_s": 197.08,
+   "edit_dur_s": 4.73,
+   "edit_out_s": 201.81,
+   "spoken": "their wartime math had left no chance of setting the sky ablaze.",
+   "overlays": {},
+   "hold_still": false,
+   "covers": null,
+   "chief_use_s": null,
+   "edit_motion": null,
+   "clip": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/04_Generated-Clips/clips_v01/P2_28b2_lite8s_t02_silent.mp4",
+   "clip_sha256": "ef4e6f6a5c246ebc67776d4462442c945143279cce5d3edc3efcbab2cfa53b37",
+   "verdict": "KEEP",
+   "use_s": [
+    0.0,
+    4.73
+   ]
+  },
+  {
+   "row": "P2:29a",
+   "kind": "flow_still_then_veo_3_1_lite",
+   "edit_in_s": 201.81,
+   "edit_dur_s": 4.76,
+   "edit_out_s": 206.57,
+   "spoken": "After the war, in August nineteen forty-six, Konopinski,",
+   "overlays": {
+    "when": [
+     "Los Alamos, August 1946"
+    ]
+   },
+   "hold_still": false,
+   "covers": null,
+   "chief_use_s": null,
+   "edit_motion": null,
+   "clip": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/04_Generated-Clips/clips_v01/P2_29a_lite8s_t01_silent.mp4",
+   "clip_sha256": "187368309a0e5a047efa2c08867cb2ba679516dc1252a0d98d4b6921cceb24d4",
+   "verdict": "KEEP",
+   "use_s": [
+    0.0,
+    4.76
+   ],
+   "list_b_overlays": [
+    {
+     "kind": "timeline",
+     "text": "Los Alamos, August 1946",
+     "windows_s": [
+      [
+       0.3,
+       3.8
+      ]
+     ],
+     "file": "hos136_p2_29a_overlay_v01.mov",
+     "sha256": "b3c0136868386c2d49291e806bb735315ed21aaf0b466f53c1a2f730e2bb9b18"
+    }
+   ]
+  },
+  {
+   "row": "P2:29b",
+   "kind": "archive_parallax",
+   "edit_in_s": 206.57,
+   "edit_dur_s": 4.98,
+   "edit_out_s": 211.55,
+   "spoken": "Teller, and a colleague wrote up the complete proof in Los Alamos report",
+   "overlays": {
+    "fact": [
+     "Report LA-602"
+    ]
+   },
+   "hold_still": false,
+   "covers": null,
+   "chief_use_s": null,
+   "edit_motion": null,
+   "archive": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/07_Edit-Project/J6879_archive_v01/prepared/HOS136_P2-29b_LA602_COVER_page2_v01.png",
+   "archive_sha256": "2487d64167986476a73750be8c4440ca5a36014a61c2fb7f1cd2d935322ba5c2",
+   "backdrop": "P2:29a Lite clip (report folder on desk) at normal speed, darkened 45% under the diagram (no blur, no slow motion)"
+  },
+  {
+   "row": "P2:29b2",
+   "kind": "flow_still_then_veo_3_1_lite",
+   "edit_in_s": 211.55,
+   "edit_dur_s": 1.83,
+   "edit_out_s": 213.38,
+   "spoken": "LA-six-oh-two.",
+   "overlays": {},
+   "hold_still": false,
+   "covers": null,
+   "chief_use_s": null,
+   "edit_motion": null,
+   "clip": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/04_Generated-Clips/clips_v01/P2_29b2_lite8s_t01_silent.mp4",
+   "clip_sha256": "f61f53350752b47ec7e1113c6f23ee2f064466dd281e23507e58a6ca98885a2d",
+   "verdict": "KEEP",
+   "use_s": [
+    0.0,
+    1.83
+   ]
+  },
+  {
+   "row": "P2:30a",
+   "kind": "archive_parallax",
+   "edit_in_s": 213.38,
+   "edit_dur_s": 3.02,
+   "edit_out_s": 216.4,
+   "spoken": "Its verdict was plain: energy losses",
+   "overlays": {},
+   "hold_still": false,
+   "covers": null,
+   "chief_use_s": null,
+   "edit_motion": null,
+   "archive": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/07_Edit-Project/J6879_archive_v01/prepared/HOS136_P2-30a_LA602_TITLE_v01.png",
+   "archive_sha256": "c4bc9da6cf415498ced6762ea22f690f324af79a32d2d5355c819389ae5c23cf",
+   "backdrop": "P2:29b2 Lite clip (closed report folder on desk) at normal speed, darkened 45% under the diagram (no blur, no slow motion)"
+  },
+  {
+   "row": "P2:30b",
+   "kind": "code_graphic",
+   "edit_in_s": 216.4,
+   "edit_dur_s": 5.35,
+   "edit_out_s": 221.75,
+   "spoken": "to radiation always overcompensate the gains from nuclear reactions.",
+   "overlays": {
+    "label": [
+     "LOSSES OVERCOMPENSATE"
+    ]
+   },
+   "hold_still": false,
+   "covers": null,
+   "chief_use_s": null,
+   "edit_motion": null,
+   "asset": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/07_Edit-Project/J6878_diagrams_v01/hos136_p2_30b_v01.mp4",
+   "asset_sha256": "0226c54fc6274d7237cdc3a02597f5acfdd818c5baef36094daaa804802dd06d",
+   "diag_backdrop": "paper texture",
+   "diag_final": true
+  },
+  {
+   "row": "P2:31a",
+   "kind": "flow_still_then_veo_3_1_lite",
+   "edit_in_s": 221.75,
+   "edit_dur_s": 1.75,
+   "edit_out_s": 223.5,
+   "spoken": "The sky was safe.",
+   "overlays": {},
+   "hold_still": false,
+   "covers": null,
+   "chief_use_s": null,
+   "edit_motion": null,
+   "clip": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/04_Generated-Clips/clips_v01/P2_31a_lite8s_t01_silent.mp4",
+   "clip_sha256": "a62bae6f1c7342e1c2f7569e0751ccd760d9aa21f9239c696726ce2b0c2daec6",
+   "verdict": "KEEP",
+   "use_s": [
+    0.0,
+    1.75
+   ]
+  },
+  {
+   "row": "P2:32a",
+   "kind": "flow_still_then_veo_3_1_lite",
+   "edit_in_s": 223.5,
+   "edit_dur_s": 1.31,
+   "edit_out_s": 224.81,
+   "spoken": "Case closed?",
+   "overlays": {},
+   "hold_still": false,
+   "covers": null,
+   "chief_use_s": null,
+   "edit_motion": null,
+   "clip": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/04_Generated-Clips/clips_v01/P2_32a_lite8s_t01_silent.mp4",
+   "clip_sha256": "20fc14deca4d22abed21d54313f3b9dc44ac97caf9a6a6979aa88f7ecf6c3ceb",
+   "verdict": "KEEP",
+   "use_s": [
+    0.0,
+    1.31
+   ]
+  },
+  {
+   "row": "P2:33a",
+   "kind": "flow_still_then_veo_3_1_lite",
+   "edit_in_s": 224.81,
+   "edit_dur_s": 1.29,
+   "edit_out_s": 226.1,
+   "spoken": "Not yet.",
+   "overlays": {},
+   "hold_still": false,
+   "covers": null,
+   "chief_use_s": null,
+   "edit_motion": null,
+   "clip": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/04_Generated-Clips/clips_v01/P2_33a_lite8s_t01_silent.mp4",
+   "clip_sha256": "2a865cad87e1764b0bd81e1fa7f4cd1d54d90a236b6e7c4dbf18b37d056462cb",
+   "verdict": "KEEP",
+   "use_s": [
+    0.0,
+    1.29
+   ]
+  },
+  {
+   "row": "P2:34a",
+   "kind": "flow_still_then_veo_3_1_lite",
+   "edit_in_s": 226.1,
+   "edit_dur_s": 4.2,
+   "edit_out_s": 230.3,
+   "spoken": "Because in April nineteen forty-four, an unexpected mystery",
+   "overlays": {},
+   "hold_still": false,
+   "covers": null,
+   "chief_use_s": null,
+   "edit_motion": null,
+   "clip": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/04_Generated-Clips/clips_v01/P2_34a_lite8s_t01_silent.mp4",
+   "clip_sha256": "579e72f9bef849c618311fc0f97f3cf29c22e04300922babf789f461a05acb02",
+   "verdict": "KEEP",
+   "use_s": [
+    0.0,
+    4.2
+   ]
+  },
+  {
+   "row": "P2:34b",
+   "kind": "flow_still_then_veo_3_1_lite",
+   "edit_in_s": 230.3,
+   "edit_dur_s": 3.52,
+   "edit_out_s": 233.82,
+   "spoken": "inside a quiet wooden shack at Los Alamos suddenly",
+   "overlays": {},
+   "hold_still": false,
+   "covers": null,
+   "chief_use_s": null,
+   "edit_motion": null,
+   "clip": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/04_Generated-Clips/clips_v01/P2_34b_lite8s_t01_silent.mp4",
+   "clip_sha256": "79769e1362ab56d552aaacac506fbd579e2d5b6635fdac7c53ae1bf0e00c477e",
+   "verdict": "KEEP",
+   "use_s": [
+    0.0,
+    3.52
+   ]
+  },
+  {
+   "row": "P2:34b2",
+   "kind": "flow_still_then_veo_3_1_lite",
+   "edit_in_s": 233.82,
+   "edit_dur_s": 2.8,
+   "edit_out_s": 236.62,
+   "spoken": "threatened to wreck the entire project.",
+   "overlays": {},
+   "hold_still": false,
+   "covers": null,
+   "chief_use_s": null,
+   "edit_motion": null,
+   "clip": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/04_Generated-Clips/clips_v01/P2_34b2_lite8s_t01_silent.mp4",
+   "clip_sha256": "1c9177fbd3ceaa710e56b9830e33c5955cbb388ebe611ea7d13ce821fd8784aa",
+   "verdict": "KEEP",
+   "use_s": [
+    0.0,
+    2.8
+   ]
+  },
+  {
+   "row": "P3:K",
+   "kind": "chapter_or_end_card",
+   "edit_in_s": 236.62,
+   "edit_dur_s": 1.49,
+   "edit_out_s": 238.11,
+   "spoken": "",
+   "overlays": {},
+   "hold_still": false,
+   "covers": null,
+   "chief_use_s": null,
+   "edit_motion": null,
+   "asset": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/07_Edit-Project/J6878_diagrams_v01/hos136_p3_k_v01.mp4",
+   "asset_sha256": "9f4f8955ac0fc608d5363af11b094bc87a18db2d2102c9c1627ee2fec69b5bf7",
+   "diag_backdrop": "case-file desk (paper texture)",
+   "diag_final": true
+  },
+  {
+   "row": "P3:35a",
+   "kind": "archive_parallax",
+   "edit_in_s": 238.11,
+   "edit_dur_s": 5.83,
+   "edit_out_s": 243.94,
+   "spoken": "In early nineteen forty-three, Oppenheimer built the secret laboratory at Los Alamos,",
+   "overlays": {
+    "when": [
+     "Los Alamos, New Mexico"
+    ]
+   },
+   "hold_still": false,
+   "covers": null,
+   "chief_use_s": null,
+   "edit_motion": null,
+   "archive": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/07_Edit-Project/J6879_archive_v01/prepared/HOS136_P3-35a_LOS_ALAMOS_1940S_v01.jpg",
+   "archive_sha256": "69a471581b65a3bc236f4456689e005bcda00b67efccd39462fe5941f096c899",
+   "backdrop": "framed print on a dark paper backdrop with a slow push (photo is 635 px; c. 1944, so no 1943 date on screen)",
+   "list_b_overlays": [
+    {
+     "kind": "timeline",
+     "text": "Los Alamos, 1943",
+     "windows_s": [
+      [
+       0.3,
+       3.8
+      ]
+     ],
+     "file": "hos136_p3_35a_overlay_v01.mov",
+     "sha256": "f82830d1ab0baed3712d3a6a92a6e580ce66d0357fcd0e3f8ca15c2176b5abb9"
+    }
+   ]
+  },
+  {
+   "row": "P3:35b",
+   "kind": "flow_still_then_veo_3_1_lite",
+   "edit_in_s": 243.94,
+   "edit_dur_s": 4.35,
+   "edit_out_s": 248.29,
+   "spoken": "New Mexico, with Bethe leading theoretical physics.",
+   "overlays": {},
+   "hold_still": false,
+   "covers": null,
+   "chief_use_s": null,
+   "edit_motion": null,
+   "clip": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/04_Generated-Clips/clips_v01/P3_35b_lite8s_t01_silent.mp4",
+   "clip_sha256": "e05996ec3d490f6960e2aa64a110cd8195781b620e4fac68f4d6f531074178d1",
+   "verdict": "KEEP",
+   "use_s": [
+    0.0,
+    4.35
+   ]
+  },
+  {
+   "row": "P3:36a",
+   "kind": "code_graphic",
+   "edit_in_s": 248.29,
+   "edit_dur_s": 4.67,
+   "edit_out_s": 252.96,
+   "spoken": "Their simplest plan for plutonium was a gun-type device,",
+   "overlays": {
+    "label": [
+     "THE GUN PLAN"
+    ]
+   },
+   "hold_still": false,
+   "covers": null,
+   "chief_use_s": null,
+   "edit_motion": null,
+   "asset": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/07_Edit-Project/J6878_diagrams_v01/hos136_p3_36a_v01.mp4",
+   "asset_sha256": "478536dda887268a4ee88bb401e0c8d93132b3ed6e5d02b90d531e1d87ea1685",
+   "diag_backdrop": "paper texture",
+   "diag_final": true
+  },
+  {
+   "row": "P3:36b",
+   "kind": "code_graphic",
+   "edit_in_s": 252.96,
+   "edit_dur_s": 4.7,
+   "edit_out_s": 257.66,
+   "spoken": "firing one subcritical piece into another down a barrel.",
+   "overlays": {},
+   "hold_still": false,
+   "covers": null,
+   "chief_use_s": null,
+   "edit_motion": null,
+   "asset": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/07_Edit-Project/J6878_diagrams_v01/hos136_p3_36b_v01.mp4",
+   "asset_sha256": "96b1dace720e6fd7974f27eccf79eae54d5235f1405b3eb7579de1f7f1af6586",
+   "diag_backdrop": "paper texture",
+   "diag_final": true
+  },
+  {
+   "row": "P3:37a",
+   "kind": "flow_still_then_veo_3_1_lite",
+   "edit_in_s": 257.66,
+   "edit_dur_s": 4.72,
+   "edit_out_s": 262.38,
+   "spoken": "Then, in April nineteen forty-four, physicist Emilio",
+   "overlays": {
+    "when": [
+     "Los Alamos, April 1944"
+    ]
+   },
+   "hold_still": false,
+   "covers": null,
+   "chief_use_s": null,
+   "edit_motion": null,
+   "clip": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/04_Generated-Clips/clips_v01/P3_37a_lite8s_t01_silent.mp4",
+   "clip_sha256": "8dfa90ecfa746495f32b90cb379eaa417f4250b02e84de1617fc5b0698b3ef0b",
+   "verdict": "KEEP",
+   "use_s": [
+    0.0,
+    4.72
+   ],
+   "list_b_overlays": [
+    {
+     "kind": "timeline",
+     "text": "Los Alamos, April 1944",
+     "windows_s": [
+      [
+       0.3,
+       3.8
+      ]
+     ],
+     "file": "hos136_p3_37a_overlay_v01.mov",
+     "sha256": "548ab67d9be62155c1733c51631effd6e1ee70e24bf7ea498fdae8eb439cc116"
+    }
+   ]
+  },
+  {
+   "row": "P3:37b",
+   "kind": "flow_still_then_veo_3_1_lite",
+   "edit_in_s": 262.38,
+   "edit_dur_s": 4.24,
+   "edit_out_s": 266.62,
+   "spoken": "Segr\u00e8 tested the first tiny samples of plutonium",
+   "overlays": {
+    "who": [
+     "Emilio Segr\u00e8 (1905\u20131989)"
+    ]
+   },
+   "hold_still": false,
+   "covers": null,
+   "chief_use_s": null,
+   "edit_motion": null,
+   "clip": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/04_Generated-Clips/clips_v01/P3_37b_lite8s_t01_silent.mp4",
+   "clip_sha256": "8e23a2dc3dc682b5ccc54700c1cf6b4764f9e94bd0c7507f21b6598a367cb209",
+   "verdict": "KEEP",
+   "use_s": [
+    0.0,
+    4.24
+   ],
+   "list_b_overlays": [
+    {
+     "kind": "who",
+     "text": "Emilio Segr\u00e8 | 1905-1989 \u00b7 Experimental physicist",
+     "windows_s": [
+      [
+       0.25,
+       3.75
+      ]
+     ],
+     "file": "hos136_p3_37b_overlay_v01.mov",
+     "sha256": "12971156cb66f19cd39e2c1f08a2a85c96ee09e404bd55a1ce8de33bd736152f"
+    }
+   ]
+  },
+  {
+   "row": "P3:37b2",
+   "kind": "flow_still_then_veo_3_1_lite",
+   "edit_in_s": 266.62,
+   "edit_dur_s": 3.46,
+   "edit_out_s": 270.08,
+   "spoken": "bred inside a nuclear reactor at Oak Ridge.",
+   "overlays": {},
+   "hold_still": false,
+   "covers": null,
+   "chief_use_s": null,
+   "edit_motion": null,
+   "clip": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/04_Generated-Clips/clips_v01/P3_37b2_lite8s_t01_silent.mp4",
+   "clip_sha256": "cdf7e84fb07ec938322afd392b7f8d1e39f63a0450396cafc45df0f57e3252c1",
+   "verdict": "KEEP",
+   "use_s": [
+    0.0,
+    3.46
+   ]
+  },
+  {
+   "row": "P3:38a",
+   "kind": "flow_still_then_veo_3_1_lite",
+   "edit_in_s": 270.08,
+   "edit_dur_s": 3.23,
+   "edit_out_s": 273.31,
+   "spoken": "His detectors clicked far too fast.",
+   "overlays": {
+    "label": [
+     "FAR TOO FAST"
+    ]
+   },
+   "hold_still": false,
+   "covers": null,
+   "chief_use_s": null,
+   "edit_motion": null,
+   "clip": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/04_Generated-Clips/clips_v01/P3_38a_lite8s_t01_silent.mp4",
+   "clip_sha256": "bf81987dda73580d4c03ba77d3bbb8d35be905b11881edec52c115c80047489a",
+   "verdict": "KEEP",
+   "use_s": [
+    0.0,
+    3.23
+   ]
+  },
+  {
+   "row": "P3:39a",
+   "kind": "code_graphic",
+   "edit_in_s": 273.31,
+   "edit_dur_s": 4.78,
+   "edit_out_s": 278.09,
+   "spoken": "Reactor plutonium carried an unwanted sibling isotope:",
+   "overlays": {},
+   "hold_still": false,
+   "covers": null,
+   "chief_use_s": null,
+   "edit_motion": null,
+   "asset": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/07_Edit-Project/J6878_diagrams_v01/hos136_p3_39a_v01.mp4",
+   "asset_sha256": "c62b1707f44123c7699e62dbfd42f3106e32b8c026f382098be6ba951668ff9f",
+   "diag_backdrop": "paper texture",
+   "diag_final": true
+  },
+  {
+   "row": "P3:39b",
+   "kind": "code_graphic",
+   "edit_in_s": 278.09,
+   "edit_dur_s": 2.02,
+   "edit_out_s": 280.11,
+   "spoken": "plutonium-two-forty.",
+   "overlays": {
+    "label": [
+     "PLUTONIUM-240"
+    ]
+   },
+   "hold_still": false,
+   "covers": null,
+   "chief_use_s": null,
+   "edit_motion": null,
+   "asset": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/07_Edit-Project/J6878_diagrams_v01/hos136_p3_39b_v01.mp4",
+   "asset_sha256": "ee927a187442c90fc4d6db0820d0ec766accb3f9bc6de4f1fe60dbd9138d4695",
+   "diag_backdrop": "paper texture",
+   "diag_final": true
+  },
+  {
+   "row": "P3:40a",
+   "kind": "flow_still_then_veo_3_1_lite",
+   "edit_in_s": 280.11,
+   "edit_dur_s": 3.87,
+   "edit_out_s": 283.98,
+   "spoken": "Plutonium-two-forty splits on its own",
+   "overlays": {
+    "label": [
+     "SPLITS ON ITS OWN"
+    ]
+   },
+   "hold_still": false,
+   "covers": null,
+   "chief_use_s": null,
+   "edit_motion": null,
+   "clip": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/04_Generated-Clips/clips_v01/P3_40a_lite8s_t01_silent.mp4",
+   "clip_sha256": "67fcd243f61320f55fa732814f8a258f54b62ff59b18fd6f44b07a7b814a7f6d",
+   "verdict": "KEEP",
+   "use_s": [
+    0.0,
+    3.87
+   ]
+  },
+  {
+   "row": "P3:40b",
+   "kind": "code_graphic",
+   "edit_in_s": 283.98,
+   "edit_dur_s": 2.88,
+   "edit_out_s": 286.86,
+   "spoken": "spontaneous fission at thousands of times",
+   "overlays": {
+    "data": [
+     "thousands of times faster"
+    ]
+   },
+   "hold_still": false,
+   "covers": null,
+   "chief_use_s": null,
+   "edit_motion": null,
+   "asset": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/07_Edit-Project/J6878_diagrams_v01/hos136_p3_40b_v01.mp4",
+   "asset_sha256": "952290081fd9fe238de9edffdc29556e6b5e65932ed72bd5f2ed2e6423fb024f",
+   "diag_backdrop": "paper texture",
+   "diag_final": true
+  },
+  {
+   "row": "P3:40c",
+   "kind": "code_graphic",
+   "edit_in_s": 286.86,
+   "edit_dur_s": 5.9,
+   "edit_out_s": 292.76,
+   "spoken": "the rate of plutonium-two-thirty-nine, flooding the metal with stray neutrons.",
+   "overlays": {
+    "label": [
+     "STRAY NEUTRONS"
+    ]
+   },
+   "hold_still": false,
+   "covers": null,
+   "chief_use_s": null,
+   "edit_motion": null,
+   "asset": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/07_Edit-Project/J6878_diagrams_v01/hos136_p3_40c_v01.mp4",
+   "asset_sha256": "7b6e604b093d70867a4ada41647ca004276be4accedbee1264795f574754cea7",
+   "diag_backdrop": "paper texture",
+   "diag_final": true
+  },
+  {
+   "row": "P3:41a",
+   "kind": "flow_still_then_veo_3_1_lite",
+   "edit_in_s": 292.76,
+   "edit_dur_s": 4.57,
+   "edit_out_s": 297.33,
+   "spoken": "In a slow gun barrel taking milliseconds to close,",
+   "overlays": {
+    "data": [
+     "milliseconds to close"
+    ]
+   },
+   "hold_still": false,
+   "covers": null,
+   "chief_use_s": null,
+   "edit_motion": null,
+   "clip": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/04_Generated-Clips/clips_v01/P3_41a_lite8s_t01_silent.mp4",
+   "clip_sha256": "05cc9b77ddc2214eaa7da63f401fb7d379c7be9ef274388a2d1bbe51c3e961c8",
+   "verdict": "KEEP",
+   "use_s": [
+    0.0,
+    4.57
+   ]
+  },
+  {
+   "row": "P3:41b",
+   "kind": "code_graphic",
+   "edit_in_s": 297.33,
+   "edit_dur_s": 4.68,
+   "edit_out_s": 302.01,
+   "spoken": "a stray neutron would spark the chain reaction too early,",
+   "overlays": {},
+   "hold_still": false,
+   "covers": null,
+   "chief_use_s": null,
+   "edit_motion": null,
+   "asset": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/07_Edit-Project/J6878_diagrams_v01/hos136_p3_41b_v01.mp4",
+   "asset_sha256": "5b019f84ef3275028b93c840343892ab188b0564ffac3028cfd5883de67e916e",
+   "diag_backdrop": "paper texture",
+   "diag_final": true
+  },
+  {
+   "row": "P3:41c",
+   "kind": "code_graphic",
+   "edit_in_s": 302.01,
+   "edit_dur_s": 4.87,
+   "edit_out_s": 306.88,
+   "spoken": "blowing the core apart in a weak fizzle before it could assemble.",
+   "overlays": {
+    "label": [
+     "A FIZZLE"
+    ]
+   },
+   "hold_still": false,
+   "covers": null,
+   "chief_use_s": null,
+   "edit_motion": null,
+   "asset": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/07_Edit-Project/J6878_diagrams_v01/hos136_p3_41c_v01.mp4",
+   "asset_sha256": "5ea705725b3ebf18f9d3479a34e1e377864eb1581d416bace5128edc7efeffc1",
+   "diag_backdrop": "paper texture",
+   "diag_final": true
+  },
+  {
+   "row": "P3:42a",
+   "kind": "flow_still_then_veo_3_1_lite",
+   "edit_in_s": 306.88,
+   "edit_dur_s": 3.07,
+   "edit_out_s": 309.95,
+   "spoken": "The gun plan was dead overnight.",
+   "overlays": {},
+   "hold_still": false,
+   "covers": [
+    "P3:42a",
+    "P3:43a"
+   ],
+   "chief_use_s": 4.33,
+   "edit_motion": null,
+   "clip": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/04_Generated-Clips/clips_v01/P3_42a_lite8s_t01_silent.mp4",
+   "clip_sha256": "6d0f21daf7e73e93ee4932dacdee8e42bfd64e06d336e8733305317dfb90893e",
+   "verdict": "KEEP",
+   "use_s": [
+    0.0,
+    4.33
+   ]
+  },
+  {
+   "row": "P3:43a",
+   "kind": "covered by the P3:42a clip",
+   "edit_in_s": 309.95,
+   "edit_dur_s": 1.26,
+   "edit_out_s": 311.21,
+   "spoken": "Why?",
+   "overlays": {},
+   "hold_still": false,
+   "covers": null,
+   "chief_use_s": null,
+   "edit_motion": null
+  },
+  {
+   "row": "P3:44a",
+   "kind": "flow_still_then_veo_3_1_lite",
+   "edit_in_s": 311.21,
+   "edit_dur_s": 3.39,
+   "edit_out_s": 314.6,
+   "spoken": "Because to beat plutonium-two-forty, Los",
+   "overlays": {
+    "label": [
+     "SQUEEZE FROM EVERYWHERE"
+    ]
+   },
+   "hold_still": false,
+   "covers": null,
+   "chief_use_s": null,
+   "edit_motion": null,
+   "clip": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/04_Generated-Clips/clips_v01/P3_44a_lite8s_t01_silent.mp4",
+   "clip_sha256": "eb92149fa7a5dc9556b94cd3228525d53f5b1fc342b6c804799cd0c791315e23",
+   "verdict": "KEEP",
+   "use_s": [
+    0.0,
+    3.39
+   ]
+  },
+  {
+   "row": "P3:44b",
+   "kind": "code_graphic",
+   "edit_in_s": 314.6,
+   "edit_dur_s": 4.18,
+   "edit_out_s": 318.78,
+   "spoken": "Alamos had to compress a solid sphere symmetrically",
+   "overlays": {},
+   "hold_still": false,
+   "covers": null,
+   "chief_use_s": null,
+   "edit_motion": null,
+   "asset": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/07_Edit-Project/J6878_diagrams_v01/hos136_p3_44b_v01.mp4",
+   "asset_sha256": "b4152c133879e6e38f391f553e85fce6babe918654359139f6457b9aea4c06a7",
+   "diag_backdrop": "paper texture",
+   "diag_final": true
+  },
+  {
+   "row": "P3:44c",
+   "kind": "code_graphic",
+   "edit_in_s": 318.78,
+   "edit_dur_s": 5.72,
+   "edit_out_s": 324.5,
+   "spoken": "from every direction in mere microseconds millionths of a second.",
+   "overlays": {
+    "data": [
+     "millionths of a second"
+    ]
+   },
+   "hold_still": false,
+   "covers": null,
+   "chief_use_s": null,
+   "edit_motion": null,
+   "asset": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/07_Edit-Project/J6878_diagrams_v01/hos136_p3_44c_v01.mp4",
+   "asset_sha256": "7c56596b11378bfc8289a9b16137ab606b1d4f028efdd942e5c7b8940b1a1ef9",
+   "diag_backdrop": "paper texture",
+   "diag_final": true
+  },
+  {
+   "row": "P3:45a",
+   "kind": "flow_still_then_veo_3_1_lite",
+   "edit_in_s": 324.5,
+   "edit_dur_s": 3.2,
+   "edit_out_s": 327.7,
+   "spoken": "In one microsecond, light itself",
+   "overlays": {},
+   "hold_still": false,
+   "covers": null,
+   "chief_use_s": null,
+   "edit_motion": null,
+   "clip": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/04_Generated-Clips/clips_v01/P3_45a_lite8s_t01_silent.mp4",
+   "clip_sha256": "d09d00cf46a0036847eb651f2c51ab7fdf2a751e86f07e02bacef8955285150b",
+   "verdict": "KEEP",
+   "use_s": [
+    0.0,
+    3.2
+   ]
+  },
+  {
+   "row": "P3:45b",
+   "kind": "code_graphic",
+   "edit_in_s": 327.7,
+   "edit_dur_s": 5.27,
+   "edit_out_s": 332.97,
+   "spoken": "travels barely three hundred metres, about three football fields.",
+   "overlays": {
+    "scale": [
+     "~300 m in 1 \u00b5s"
+    ]
+   },
+   "hold_still": false,
+   "covers": null,
+   "chief_use_s": null,
+   "edit_motion": null,
+   "asset": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/07_Edit-Project/J6878_diagrams_v01/hos136_p3_45b_v01.mp4",
+   "asset_sha256": "1973b2a57ba87fd0125a048c7642a67d2d709a420da0c56804f9dcf0a8bcc414",
+   "diag_backdrop": "paper texture",
+   "diag_final": true
+  },
+  {
+   "row": "P3:46a",
+   "kind": "flow_still_then_veo_3_1_lite",
+   "edit_in_s": 332.97,
+   "edit_dur_s": 5.51,
+   "edit_out_s": 338.48,
+   "spoken": "How do you turn an outward blast into a perfectly round inward squeeze?",
+   "overlays": {
+    "label": [
+     "OUTWARD TO INWARD?"
+    ]
+   },
+   "hold_still": false,
+   "covers": null,
+   "chief_use_s": null,
+   "edit_motion": null,
+   "clip": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/04_Generated-Clips/clips_v01/P3_46a_lite8s_t02_silent.mp4",
+   "clip_sha256": "c81e1d9b30945aecd3c2a86b38cfd41077ece66e6743f49a4acb071dec0b6044",
+   "verdict": "KEEP",
+   "use_s": [
+    0,
+    5.51
+   ]
+  },
+  {
+   "row": "P3:47a",
+   "kind": "flow_still_then_veo_3_1_lite",
+   "edit_in_s": 338.48,
+   "edit_dur_s": 3.02,
+   "edit_out_s": 341.5,
+   "spoken": "With explosive lenses.",
+   "overlays": {
+    "label": [
+     "EXPLOSIVE LENSES"
+    ]
+   },
+   "hold_still": false,
+   "covers": null,
+   "chief_use_s": null,
+   "edit_motion": null,
+   "clip": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/04_Generated-Clips/clips_v01/P3_47a_lite8s_t01_silent.mp4",
+   "clip_sha256": "0bd4ff790285bf234487afdd9f3b619ba756d4694d3970c4f0b4a33a13ea80ad",
+   "verdict": "KEEP",
+   "use_s": [
+    0.0,
+    3.02
+   ]
+  },
+  {
+   "row": "P3:48a",
+   "kind": "flow_still_then_veo_3_1_lite",
+   "edit_in_s": 341.5,
+   "edit_dur_s": 5.77,
+   "edit_out_s": 347.27,
+   "spoken": "Just as curved glass lenses bend scattered light rays to a single focus,",
+   "overlays": {},
+   "hold_still": false,
+   "covers": null,
+   "chief_use_s": null,
+   "edit_motion": null,
+   "clip": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/04_Generated-Clips/clips_v01/P3_48a_lite8s_t01_silent.mp4",
+   "clip_sha256": "28f8361850a2ef2d4d07343c528a088ccf7981db6e6c86c7ae04e7faf911b799",
+   "verdict": "FIX",
+   "use_s": [
+    0,
+    2.25
+   ],
+   "freeze_after_s": 2.25
+  },
+  {
+   "row": "P3:48b",
+   "kind": "code_graphic",
+   "edit_in_s": 347.27,
+   "edit_dur_s": 3.75,
+   "edit_out_s": 351.02,
+   "spoken": "paired blocks of fast and slow chemical explosives",
+   "overlays": {
+    "label": [
+     "FAST AND SLOW"
+    ]
+   },
+   "hold_still": false,
+   "covers": null,
+   "chief_use_s": null,
+   "edit_motion": null,
+   "asset": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/07_Edit-Project/J6878_diagrams_v01/hos136_p3_48b_v01.mp4",
+   "asset_sha256": "13f8da92b423557473785f8b9f1301c26d16ffe36b142c10ec6371d9a08526c5",
+   "diag_backdrop": "paper texture",
+   "diag_final": true
+  },
+  {
+   "row": "P3:48c",
+   "kind": "code_graphic",
+   "edit_in_s": 351.02,
+   "edit_dur_s": 3.24,
+   "edit_out_s": 354.26,
+   "spoken": "shaped diverging shockwaves into",
+   "overlays": {
+    "label": [
+     "ONE ROUND SQUEEZE"
+    ]
+   },
+   "hold_still": false,
+   "covers": null,
+   "chief_use_s": null,
+   "edit_motion": null,
+   "asset": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/07_Edit-Project/J6878_diagrams_v01/hos136_p3_48c_v01.mp4",
+   "asset_sha256": "90e72385978171da78851f94cbb3b9c9dd22aff80ce13720a6848deca1fad3f9",
+   "diag_backdrop": "paper texture",
+   "diag_final": true
+  },
+  {
+   "row": "P3:48c2",
+   "kind": "flow_still_then_veo_3_1_lite",
+   "edit_in_s": 354.26,
+   "edit_dur_s": 3.02,
+   "edit_out_s": 357.28,
+   "spoken": "one smooth, converging sphere.",
+   "overlays": {},
+   "hold_still": false,
+   "covers": null,
+   "chief_use_s": null,
+   "edit_motion": null,
+   "clip": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/04_Generated-Clips/clips_v01/P3_48c2_lite8s_t01_silent.mp4",
+   "clip_sha256": "6bf6fa28d7986fc72545379f5d870cad7c94312d8584aa7afa95018dcc2b4ce9",
+   "verdict": "KEEP",
+   "use_s": [
+    0.0,
+    3.02
+   ]
+  },
+  {
+   "row": "P3:49a",
+   "kind": "flow_still_then_veo_3_1_lite",
+   "edit_in_s": 357.28,
+   "edit_dur_s": 2.04,
+   "edit_out_s": 359.32,
+   "spoken": "Nobody had ever tested anything",
+   "overlays": {},
+   "hold_still": false,
+   "covers": null,
+   "chief_use_s": null,
+   "edit_motion": null,
+   "clip": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/04_Generated-Clips/clips_v01/P3_49a_lite8s_t01_silent.mp4",
+   "clip_sha256": "2b36e63300261370aa200a39dce5ef878e5be92ab51cc3f71e4d730b53dd9d89",
+   "verdict": "KEEP",
+   "use_s": [
+    0.0,
+    2.04
+   ]
+  },
+  {
+   "row": "P3:49b",
+   "kind": "flow_still_then_veo_3_1_lite",
+   "edit_in_s": 359.32,
+   "edit_dur_s": 5.18,
+   "edit_out_s": 364.5,
+   "spoken": "like it, and the secret math left almost no room for error.",
+   "overlays": {},
+   "hold_still": false,
+   "covers": null,
+   "chief_use_s": null,
+   "edit_motion": null,
+   "clip": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/04_Generated-Clips/clips_v01/P3_49b_lite8s_t01_silent.mp4",
+   "clip_sha256": "5fa346af579cdf8d65e95b748fdcaeff4aba24096b35deb60db7194a192ae305",
+   "verdict": "KEEP",
+   "use_s": [
+    0.0,
+    5.18
+   ]
+  },
+  {
+   "row": "P3:50a",
+   "kind": "flow_still_then_veo_3_1_lite",
+   "edit_in_s": 364.5,
+   "edit_dur_s": 3.185,
+   "edit_out_s": 367.685,
+   "spoken": "So Oppenheimer and his test directors",
+   "overlays": {},
+   "hold_still": false,
+   "covers": null,
+   "chief_use_s": null,
+   "edit_motion": null,
+   "clip": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/04_Generated-Clips/clips_v01/P3_50a_lite8s_t01_silent.mp4",
+   "clip_sha256": "a97e7cd63194acad6cc45c1e5692c97907b2db8df4562b26bc4b226fc32685ad",
+   "verdict": "KEEP",
+   "use_s": [
+    0.0,
+    3.185
+   ]
+  },
+  {
+   "row": "P3:50b",
+   "kind": "flow_still_then_veo_3_1_lite",
+   "edit_in_s": 367.685,
+   "edit_dur_s": 4.005,
+   "edit_out_s": 371.69,
+   "spoken": "insisted on one full desert experiment first.",
+   "overlays": {
+    "label": [
+     "ONE FULL TEST"
+    ]
+   },
+   "hold_still": false,
+   "covers": null,
+   "chief_use_s": null,
+   "edit_motion": null,
+   "clip": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/04_Generated-Clips/clips_v01/P3_50b_lite8s_t01_silent.mp4",
+   "clip_sha256": "4e663f33f58965472bec47730b118ce7b8d18e4f7dce2c298c327943fb8f80b3",
+   "verdict": "KEEP",
+   "use_s": [
+    0.0,
+    4.005
+   ]
+  },
+  {
+   "row": "P3:51a",
+   "kind": "flow_still_then_veo_3_1_lite",
+   "edit_in_s": 371.69,
+   "edit_dur_s": 3.16,
+   "edit_out_s": 374.85,
+   "spoken": "Would the microsecond squeeze actually work?",
+   "overlays": {},
+   "hold_still": false,
+   "covers": null,
+   "chief_use_s": null,
+   "edit_motion": null,
+   "clip": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/04_Generated-Clips/clips_v01/P3_51a_lite8s_t01_silent.mp4",
+   "clip_sha256": "e63bb2891c795b83d6da8f868b42374b4be39aefe59f3b9906a44f2ac36be445",
+   "verdict": "KEEP",
+   "use_s": [
+    0.0,
+    3.16
+   ]
+  },
+  {
+   "row": "P4:K",
+   "kind": "chapter_or_end_card",
+   "edit_in_s": 374.85,
+   "edit_dur_s": 1.42,
+   "edit_out_s": 376.27,
+   "spoken": "",
+   "overlays": {},
+   "hold_still": false,
+   "covers": null,
+   "chief_use_s": null,
+   "edit_motion": null,
+   "asset": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/07_Edit-Project/J6878_diagrams_v01/hos136_p4_k_v01.mp4",
+   "asset_sha256": "0ddd5890187c8b5c336c9d7f560a1088e8c018d0d0df2550c47bbaa25662cefa",
+   "diag_backdrop": "case-file desk (paper texture)",
+   "diag_final": true
+  },
+  {
+   "row": "P4:52a",
+   "kind": "archive_parallax",
+   "edit_in_s": 376.27,
+   "edit_dur_s": 4.19,
+   "edit_out_s": 380.46,
+   "spoken": "On the morning of the sixteenth of July, nineteen forty-five, the",
+   "overlays": {
+    "when": [
+     "New Mexico, 16 July 1945"
+    ]
+   },
+   "hold_still": false,
+   "covers": null,
+   "chief_use_s": null,
+   "edit_motion": null,
+   "archive": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/07_Edit-Project/J6879_archive_v01/prepared/HOS136_P4-52a_TRINITY_TOWER_v01.png",
+   "archive_sha256": "97eaab3642213432e765e998ab17e74cbf3fc0a5a19a2085e7e6568e0318f8dc",
+   "backdrop": "framed print on a dark paper backdrop with a slow push (photo is 800 px, portrait)",
+   "list_b_overlays": [
+    {
+     "kind": "timeline+tightened",
+     "text": "16 July 1945 \u00b7 NM",
+     "windows_s": [
+      [
+       0.25,
+       2.75
+      ]
+     ],
+     "file": "hos136_p4_52a_overlay_v01.mov",
+     "sha256": "1d09c08b7baafbeca7bceedff9718ff35cce1a22e2ed538c342aa364556f45a8"
+    }
+   ]
+  },
+  {
+   "row": "P4:52b",
+   "kind": "flow_still_then_veo_3_1_lite",
+   "edit_in_s": 380.46,
+   "edit_dur_s": 3.38,
+   "edit_out_s": 383.84,
+   "spoken": "test device sat atop a hundred-foot steel tower",
+   "overlays": {
+    "label": [
+     "100-FOOT TOWER"
+    ]
+   },
+   "hold_still": false,
+   "covers": null,
+   "chief_use_s": null,
+   "edit_motion": null,
+   "clip": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/04_Generated-Clips/clips_v01/P4_52b_lite8s_t01_silent.mp4",
+   "clip_sha256": "9bc26b0e59140a9ddb550ea97632e01ecc4ef400fd61ca8da6ec0bbf4b8071ca",
+   "verdict": "KEEP",
+   "use_s": [
+    0.0,
+    3.38
+   ]
+  },
+  {
+   "row": "P4:52b2",
+   "kind": "flow_still_then_veo_3_1_lite",
+   "edit_in_s": 383.84,
+   "edit_dur_s": 4.31,
+   "edit_out_s": 388.15,
+   "spoken": "in New Mexico's Jornada del Muerto desert.",
+   "overlays": {
+    "when": [
+     "Jornada del Muerto"
+    ]
+   },
+   "hold_still": false,
+   "covers": null,
+   "chief_use_s": null,
+   "edit_motion": null,
+   "clip": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/04_Generated-Clips/clips_v01/P4_52b2_lite8s_t01_silent.mp4",
+   "clip_sha256": "bae27651d1531f74923ce8f9ca72c8086a68404ddb36688ead82ffeba410ffce",
+   "verdict": "KEEP",
+   "use_s": [
+    0.0,
+    4.31
+   ]
+  },
+  {
+   "row": "P4:53a",
+   "kind": "flow_still_then_veo_3_1_lite",
+   "edit_in_s": 388.15,
+   "edit_dur_s": 4.49,
+   "edit_out_s": 392.64,
+   "spoken": "Scheduled for four in the morning, a fierce desert rainstorm",
+   "overlays": {
+    "label": [
+     "STORM DELAY"
+    ]
+   },
+   "hold_still": false,
+   "covers": null,
+   "chief_use_s": null,
+   "edit_motion": null,
+   "clip": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/04_Generated-Clips/clips_v01/P4_53a_lite8s_t01_silent.mp4",
+   "clip_sha256": "29d9678cb7e44b72fa5d9ac7eaba5ef14e2e131e376a6d57fc1aaa35a7411f9f",
+   "verdict": "KEEP",
+   "use_s": [
+    0.0,
+    4.49
+   ]
+  },
+  {
+   "row": "P4:53b",
+   "kind": "flow_still_then_veo_3_1_lite",
+   "edit_in_s": 392.64,
+   "edit_dur_s": 3.28,
+   "edit_out_s": 395.92,
+   "spoken": "forced test director Kenneth Bainbridge to hold the",
+   "overlays": {
+    "who": [
+     "Kenneth Bainbridge (1904\u20131996)"
+    ]
+   },
+   "hold_still": false,
+   "covers": null,
+   "chief_use_s": null,
+   "edit_motion": null,
+   "clip": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/04_Generated-Clips/clips_v01/P4_53b_lite8s_t03_silent.mp4",
+   "clip_sha256": "11d88ea8a62b98e07b717ff8b0f067cbb426407ad847de33699abfb01bd1d623",
+   "verdict": "KEEP",
+   "use_s": [
+    0,
+    3.28
+   ],
+   "list_b_overlays": [
+    {
+     "kind": "who",
+     "text": "Kenneth Bainbridge | 1904-1996 \u00b7 Trinity test director",
+     "windows_s": [
+      [
+       0.2,
+       2.65
+      ]
+     ],
+     "file": "hos136_p4_53b_overlay_v01.mov",
+     "sha256": "06a22470eac37a4e13263c4c92507c2f549defac8504b64374d13ac7fc43765c"
+    }
+   ]
+  },
+  {
+   "row": "P4:53b2",
+   "kind": "flow_still_then_veo_3_1_lite",
+   "edit_in_s": 395.92,
+   "edit_dur_s": 3.23,
+   "edit_out_s": 399.15,
+   "spoken": "countdown for nearly ninety tense minutes.",
+   "overlays": {
+    "label": [
+     "~90-MINUTE HOLD"
+    ]
+   },
+   "hold_still": false,
+   "covers": null,
+   "chief_use_s": null,
+   "edit_motion": null,
+   "clip": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/04_Generated-Clips/clips_v01/P4_53b2_lite8s_t01_silent.mp4",
+   "clip_sha256": "bd9fde1c3e65c71db0857f1bdbff694b10659eacddebddccc89d4a774f0e984a",
+   "verdict": "KEEP",
+   "use_s": [
+    0.0,
+    3.23
+   ]
+  },
+  {
+   "row": "P4:54a",
+   "kind": "archive_parallax",
+   "edit_in_s": 399.15,
+   "edit_dur_s": 3.75,
+   "edit_out_s": 402.9,
+   "spoken": "Earlier, before zero hour, Enrico",
+   "overlays": {
+    "when": [
+     "Base Camp, 10 miles out"
+    ]
+   },
+   "hold_still": false,
+   "covers": null,
+   "chief_use_s": null,
+   "edit_motion": null,
+   "archive": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/07_Edit-Project/J6879_archive_v01/prepared/HOS136_P4-54a_BASE_CAMP_1945_v01.png",
+   "archive_sha256": "e5561870413b9ced5911849a9d1dff2c1e8a3b149f17819d955684acc5d58f0e",
+   "backdrop": "the photograph itself, split into two depth layers in the edit with a slow push (no other plate)",
+   "list_b_overlays": [
+    {
+     "kind": "tightened",
+     "text": "Base Camp, 10 miles",
+     "windows_s": [
+      [
+       0.2,
+       2.6
+      ]
+     ],
+     "file": "hos136_p4_54a_overlay_v01.mov",
+     "sha256": "31ca778240eb72cf3b8188189620320c66ab82fb6b920f99256f991bd997e188"
+    }
+   ]
+  },
+  {
+   "row": "P4:54b",
+   "kind": "flow_still_then_veo_3_1_lite",
+   "edit_in_s": 402.9,
+   "edit_dur_s": 4.24,
+   "edit_out_s": 407.14,
+   "spoken": "Fermi famously offered a dark-humour side bet at Base Camp",
+   "overlays": {
+    "who": [
+     "Enrico Fermi (1901\u20131954)"
+    ]
+   },
+   "hold_still": false,
+   "covers": null,
+   "chief_use_s": null,
+   "edit_motion": null,
+   "clip": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/04_Generated-Clips/clips_v01/P4_54b_lite8s_t01_silent.mp4",
+   "clip_sha256": "55537ba76118d3be4db6cd19c1c09fb66cb7b4ad514c5f97fbc9fbc16e6d2c55",
+   "verdict": "KEEP",
+   "use_s": [
+    0.0,
+    4.24
+   ],
+   "list_b_overlays": [
+    {
+     "kind": "who",
+     "text": "Enrico Fermi | 1901-1954 \u00b7 Nuclear physicist",
+     "windows_s": [
+      [
+       0.25,
+       3.75
+      ]
+     ],
+     "file": "hos136_p4_54b_overlay_v01.mov",
+     "sha256": "29a5afc009ce815e806961cfa08d2bc1f54bb685153e39f316051ee1346fa9e4"
+    }
+   ]
+  },
+  {
+   "row": "P4:54c",
+   "kind": "flow_still_then_veo_3_1_lite",
+   "edit_in_s": 407.14,
+   "edit_dur_s": 3.5,
+   "edit_out_s": 410.64,
+   "spoken": "ten miles away on whether the test would ignite New",
+   "overlays": {
+    "label": [
+     "FERMI'S SIDE BET"
+    ]
+   },
+   "hold_still": false,
+   "covers": null,
+   "chief_use_s": null,
+   "edit_motion": null,
+   "clip": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/04_Generated-Clips/clips_v01/P4_54c_lite8s_t01_silent.mp4",
+   "clip_sha256": "d8a118ae2da7b1ceb5a44257df0a8f892b92c1fc9e3a0aa67f377e3c6e846ae6",
+   "verdict": "KEEP",
+   "use_s": [
+    0.0,
+    3.5
+   ]
+  },
+  {
+   "row": "P4:54c2",
+   "kind": "flow_still_then_veo_3_1_lite",
+   "edit_in_s": 410.64,
+   "edit_dur_s": 3.28,
+   "edit_out_s": 413.92,
+   "spoken": "Mexico or the entire planet.",
+   "overlays": {},
+   "hold_still": false,
+   "covers": null,
+   "chief_use_s": null,
+   "edit_motion": null,
+   "clip": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/04_Generated-Clips/clips_v01/P4_54c2_lite8s_t01_silent.mp4",
+   "clip_sha256": "5d015ea77a0c5e73dfe1f712708472b043e8d1e182d1c941e7d8e5b65453a9bf",
+   "verdict": "KEEP",
+   "use_s": [
+    0.0,
+    3.28
+   ]
+  },
+  {
+   "row": "P4:55a",
+   "kind": "flow_still_then_veo_3_1_lite",
+   "edit_in_s": 413.92,
+   "edit_dur_s": 2.88,
+   "edit_out_s": 416.8,
+   "spoken": "Bainbridge was furious he knew",
+   "overlays": {},
+   "hold_still": false,
+   "covers": null,
+   "chief_use_s": null,
+   "edit_motion": null,
+   "clip": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/04_Generated-Clips/clips_v01/P4_55a_lite8s_t01_silent.mp4",
+   "clip_sha256": "1eaf3093dda9779f1102f8799398c4fd2bd0f009f8cae8bf570cd974f769a2ca",
+   "verdict": "KEEP",
+   "use_s": [
+    0.0,
+    2.88
+   ]
+  },
+  {
+   "row": "P4:55b",
+   "kind": "flow_still_then_veo_3_1_lite",
+   "edit_in_s": 416.8,
+   "edit_dur_s": 5.6,
+   "edit_out_s": 422.4,
+   "spoken": "the math had settled the sky question, and worried Fermi's joke was spooking the guards.",
+   "overlays": {},
+   "hold_still": false,
+   "covers": null,
+   "chief_use_s": null,
+   "edit_motion": null,
+   "clip": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/04_Generated-Clips/clips_v01/P4_55b_lite8s_t01_silent.mp4",
+   "clip_sha256": "54b04d406eb5aed498683f5c6cf6b47fa009eb1e9b015a99ccd5dbe64b6ebffd",
+   "verdict": "KEEP",
+   "use_s": [
+    0.0,
+    5.6
+   ]
+  },
+  {
+   "row": "P4:56a",
+   "kind": "flow_still_then_veo_3_1_lite",
+   "edit_in_s": 422.4,
+   "edit_dur_s": 3.52,
+   "edit_out_s": 425.92,
+   "spoken": "Then, at five twenty-nine in the morning,",
+   "overlays": {
+    "when": [
+     "5:29 a.m."
+    ]
+   },
+   "hold_still": false,
+   "covers": null,
+   "chief_use_s": null,
+   "edit_motion": null,
+   "clip": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/04_Generated-Clips/clips_v01/P4_56a_lite8s_t01_silent.mp4",
+   "clip_sha256": "619e4a1217af4ee86203897a7e922b25f69cc7c151053d50f31f1ba3f6d2d068",
+   "verdict": "KEEP",
+   "use_s": [
+    0.0,
+    3.52
+   ]
+  },
+  {
+   "row": "P4:56b",
+   "kind": "flow_still_then_veo_3_1_lite",
+   "edit_in_s": 425.92,
+   "edit_dur_s": 4.04,
+   "edit_out_s": 429.96,
+   "spoken": "the rain cleared and the countdown reached zero.",
+   "overlays": {},
+   "hold_still": false,
+   "covers": null,
+   "chief_use_s": null,
+   "edit_motion": null,
+   "clip": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/04_Generated-Clips/clips_v01/P4_56b_lite8s_t01_silent.mp4",
+   "clip_sha256": "64f18f5a3e268e6629e1d62443b74d7ce5c82283ae64a49ef8f5f609e1f125ba",
+   "verdict": "KEEP",
+   "use_s": [
+    0.0,
+    4.04
+   ]
+  },
+  {
+   "row": "P4:57a",
+   "kind": "flow_still_then_veo_3_1_lite",
+   "edit_in_s": 429.96,
+   "edit_dur_s": 5.08,
+   "edit_out_s": 435.04,
+   "spoken": "Imagine holding dark welding glass up to your face ten",
+   "overlays": {},
+   "hold_still": false,
+   "covers": null,
+   "chief_use_s": null,
+   "edit_motion": null,
+   "clip": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/04_Generated-Clips/clips_v01/P4_57a_lite8s_t01_silent.mp4",
+   "clip_sha256": "24c66df1d9b82fa9deafa404b358cde98fc82c074a0afdf26201c231c30b53bc",
+   "verdict": "KEEP",
+   "use_s": [
+    0.0,
+    5.08
+   ]
+  },
+  {
+   "row": "P4:57b",
+   "kind": "archive_parallax",
+   "edit_in_s": 435.04,
+   "edit_dur_s": 3.26,
+   "edit_out_s": 438.3,
+   "spoken": "miles away in pitch blackness, when the",
+   "overlays": {
+    "fact": [
+     "Brighter than noon"
+    ]
+   },
+   "hold_still": false,
+   "covers": null,
+   "chief_use_s": null,
+   "edit_motion": null,
+   "archive": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/07_Edit-Project/J6879_archive_v01/prepared/HOS136_P4-57b_TRINITY_FIREBALL_016S_v01.jpg",
+   "archive_sha256": "4051fb602835982a83618266dedb87a773a9033e598870dfc0c7f2fb08d4d3e6",
+   "backdrop": "the photograph itself, split into two depth layers in the edit with a slow push (no other plate)"
+  },
+  {
+   "row": "P4:57b2",
+   "kind": "flow_still_then_veo_3_1_lite",
+   "edit_in_s": 438.3,
+   "edit_dur_s": 3.51,
+   "edit_out_s": 441.81,
+   "spoken": "whole desert suddenly turns brighter than noon.",
+   "overlays": {},
+   "hold_still": false,
+   "covers": [
+    "P4:57b2",
+    "P4:58a"
+   ],
+   "chief_use_s": 5.96,
+   "edit_motion": null,
+   "clip": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/04_Generated-Clips/clips_v01/P4_57b2_lite8s_t01_silent.mp4",
+   "clip_sha256": "c98439a014ac166fe2ba41ee1c2f2024415db117df00307aafa252dd6482c6db",
+   "verdict": "KEEP",
+   "use_s": [
+    0.0,
+    5.96
+   ]
+  },
+  {
+   "row": "P4:58a",
+   "kind": "covered by the P4:57b2 clip",
+   "edit_in_s": 441.81,
+   "edit_dur_s": 2.45,
+   "edit_out_s": 444.26,
+   "spoken": "What would you hear first?",
+   "overlays": {},
+   "hold_still": false,
+   "covers": null,
+   "chief_use_s": null,
+   "edit_motion": null
+  },
+  {
+   "row": "P4:59a",
+   "kind": "flow_still_then_veo_3_1_lite",
+   "edit_in_s": 444.26,
+   "edit_dur_s": 5.1,
+   "edit_out_s": 449.36,
+   "spoken": "Nothing at all just silent, radiant heat on your cheeks.",
+   "overlays": {
+    "label": [
+     "SILENT HEAT FIRST"
+    ]
+   },
+   "hold_still": false,
+   "covers": null,
+   "chief_use_s": null,
+   "edit_motion": null,
+   "clip": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/04_Generated-Clips/clips_v01/P4_59a_lite8s_t01_silent.mp4",
+   "clip_sha256": "894f7dd8fcc7d3dfceac4184ce8e5f8fc1b5b6acfa2a07ae6ce39b1730727b1a",
+   "verdict": "KEEP",
+   "use_s": [
+    0.0,
+    5.1
+   ]
+  },
+  {
+   "row": "P4:60a",
+   "kind": "code_graphic",
+   "edit_in_s": 449.36,
+   "edit_dur_s": 3.52,
+   "edit_out_s": 452.88,
+   "spoken": "Forty seconds later, the air blast finally",
+   "overlays": {
+    "data": [
+     "~40 s to cross 10 miles"
+    ]
+   },
+   "hold_still": false,
+   "covers": null,
+   "chief_use_s": null,
+   "edit_motion": null,
+   "asset": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/07_Edit-Project/J6878_diagrams_v01/hos136_p4_60a_v01.mp4",
+   "asset_sha256": "278498f24ae5622b9a257c71abab4d54026b366415f58c711d92150d5f393bdd",
+   "diag_backdrop": "paper texture",
+   "diag_final": true
+  },
+  {
+   "row": "P4:60a2",
+   "kind": "code_graphic",
+   "edit_in_s": 452.88,
+   "edit_dur_s": 2.99,
+   "edit_out_s": 455.87,
+   "spoken": "crossed those ten miles to Base Camp.",
+   "overlays": {},
+   "hold_still": false,
+   "covers": null,
+   "chief_use_s": null,
+   "edit_motion": null,
+   "asset": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/07_Edit-Project/J6878_diagrams_v01/hos136_p4_60a2_v01.mp4",
+   "asset_sha256": "c0b42b8e9a68df7f40797b5c2bc9dd779521645e99a38fc32cc4d098f53a572e",
+   "diag_backdrop": "paper texture",
+   "diag_final": true
+  },
+  {
+   "row": "P4:61a",
+   "kind": "flow_still_then_veo_3_1_lite",
+   "edit_in_s": 455.87,
+   "edit_dur_s": 4.07,
+   "edit_out_s": 459.94,
+   "spoken": "Separately from his pre-shot joke, Fermi was ready",
+   "overlays": {},
+   "hold_still": false,
+   "covers": null,
+   "chief_use_s": null,
+   "edit_motion": null,
+   "clip": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/04_Generated-Clips/clips_v01/P4_61a_lite8s_t01_silent.mp4",
+   "clip_sha256": "4ee1a38165d60018077576e342b66ee31b9659b71b385aed50c2758aa96a90b5",
+   "verdict": "KEEP",
+   "use_s": [
+    0.0,
+    4.07
+   ]
+  },
+  {
+   "row": "P4:61b",
+   "kind": "flow_still_then_veo_3_1_lite",
+   "edit_in_s": 459.94,
+   "edit_dur_s": 3.04,
+   "edit_out_s": 462.98,
+   "spoken": "with the simplest instrument in physics:",
+   "overlays": {
+    "label": [
+     "PAPER SCRAPS"
+    ]
+   },
+   "hold_still": false,
+   "covers": [
+    "P4:61b",
+    "P4:61b2"
+   ],
+   "chief_use_s": 7.13,
+   "edit_motion": "still frame with a slow push in the edit; the still already shows the action (J6620 rule)",
+   "clip": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/04_Generated-Clips/clips_v01/P4_61b_lite8s_t02_silent.mp4",
+   "clip_sha256": "471e79fbe948e82e7c1acec259b31b934e7eddbb5de52114d0849353382cedec",
+   "verdict": "KEEP",
+   "use_s": [
+    0.0,
+    7.13
+   ],
+   "list_b_overlays": [
+    {
+     "kind": "label+fact",
+     "text": "PAPER SCRAPS (0.2-2.4s) -> Measured blast with paper (3.2-6.6s, clear)",
+     "windows_s": [
+      [
+       0.2,
+       2.4
+      ],
+      [
+       3.2,
+       6.6
+      ]
+     ],
+     "file": "hos136_p4_61b_overlay_v01.mov",
+     "sha256": "ef4c2b2bfffecab9bc94e25eff46b1dbb6702e146a3252a441e1a8a7eb26f92b"
+    }
+   ]
+  },
+  {
+   "row": "P4:61b2",
+   "kind": "covered by the P4:61b clip",
+   "edit_in_s": 462.98,
+   "edit_dur_s": 4.09,
+   "edit_out_s": 467.07,
+   "spoken": "tiny scraps of paper torn from his notebook.",
+   "overlays": {},
+   "hold_still": true,
+   "covers": null,
+   "chief_use_s": null,
+   "edit_motion": "still frame with a slow push in the edit; the still already shows the action (J6620 rule)"
+  },
+  {
+   "row": "P4:62a",
+   "kind": "flow_still_then_veo_3_1_lite",
+   "edit_in_s": 467.07,
+   "edit_dur_s": 2.89,
+   "edit_out_s": 469.96,
+   "spoken": "Standing in still air, he dropped",
+   "overlays": {},
+   "hold_still": false,
+   "covers": null,
+   "chief_use_s": null,
+   "edit_motion": "still frame with a slow push in the edit; the still already shows the action (J6620 rule)",
+   "clip": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/04_Generated-Clips/clips_v01/P4_62a_lite8s_t01_silent.mp4",
+   "clip_sha256": "5af6e96ce9c6c0043533828caa6312ad32044bd596ef349327e5322e79f41caf",
+   "verdict": "KEEP",
+   "use_s": [
+    0.0,
+    2.89
+   ]
+  },
+  {
+   "row": "P4:62a2",
+   "kind": "code_graphic",
+   "edit_in_s": 469.96,
+   "edit_dur_s": 3.15,
+   "edit_out_s": 473.11,
+   "spoken": "them from about six feet high before,",
+   "overlays": {
+    "scale": [
+     "~6 ft drop"
+    ]
+   },
+   "hold_still": false,
+   "covers": null,
+   "chief_use_s": null,
+   "edit_motion": null,
+   "asset": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/07_Edit-Project/J6878_diagrams_v01/hos136_p4_62a2_v01.mp4",
+   "asset_sha256": "1d07c38d4a44124f9182060bd75f07518b16700075e89342389af3f168779cd7",
+   "diag_backdrop": "paper texture",
+   "diag_final": true
+  },
+  {
+   "row": "P4:62b",
+   "kind": "flow_still_then_veo_3_1_lite",
+   "edit_in_s": 473.11,
+   "edit_dur_s": 3.4,
+   "edit_out_s": 476.51,
+   "spoken": "during, and after the wave passed.",
+   "overlays": {
+    "scale": [
+     "dropped from ~6 ft"
+    ]
+   },
+   "hold_still": false,
+   "covers": null,
+   "chief_use_s": null,
+   "edit_motion": null,
+   "clip": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/04_Generated-Clips/clips_v01/P4_62b_lite8s_t01_silent.mp4",
+   "clip_sha256": "9d2bcbf1721751a76ed48f8fd764d0b7ab704fb0cabdebba75a90a4c6d7e58c5",
+   "verdict": "KEEP",
+   "use_s": [
+    0.0,
+    3.4
+   ]
+  },
+  {
+   "row": "P4:63a",
+   "kind": "code_graphic",
+   "edit_in_s": 476.51,
+   "edit_dur_s": 4.11,
+   "edit_out_s": 480.62,
+   "spoken": "As the shockwave swept past, the falling scraps",
+   "overlays": {},
+   "hold_still": false,
+   "covers": null,
+   "chief_use_s": null,
+   "edit_motion": null,
+   "asset": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/07_Edit-Project/J6878_diagrams_v01/hos136_p4_63a_v01.mp4",
+   "asset_sha256": "897bb68cd2a230753035947d3bdd15e8640d49eed73ad48ad45ea73f2df39d5c",
+   "diag_backdrop": "paper texture",
+   "diag_final": true
+  },
+  {
+   "row": "P4:63b",
+   "kind": "code_graphic",
+   "edit_in_s": 480.62,
+   "edit_dur_s": 4.22,
+   "edit_out_s": 484.84,
+   "spoken": "jumped horizontally by roughly two and a half metres",
+   "overlays": {
+    "data": [
+     "~2.5 m sideways"
+    ]
+   },
+   "hold_still": false,
+   "covers": null,
+   "chief_use_s": null,
+   "edit_motion": null,
+   "asset": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/07_Edit-Project/J6878_diagrams_v01/hos136_p4_63b_v01.mp4",
+   "asset_sha256": "d265a186f37223db394a6f003885ecf1331ef69a7e86d5be9617ccef09ad6515",
+   "diag_backdrop": "paper texture",
+   "diag_final": true
+  },
+  {
+   "row": "P4:63b2",
+   "kind": "flow_still_then_veo_3_1_lite",
+   "edit_in_s": 484.84,
+   "edit_dur_s": 2.69,
+   "edit_out_s": 487.53,
+   "spoken": "about the length of a small sofa.",
+   "overlays": {
+    "scale": [
+     "about a small sofa"
+    ]
+   },
+   "hold_still": false,
+   "covers": null,
+   "chief_use_s": null,
+   "edit_motion": null,
+   "clip": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/04_Generated-Clips/clips_v01/P4_63b2_lite8s_t02_silent.mp4",
+   "clip_sha256": "678262372e85e55894ff55dae96fe5188e54c92f6ffdbb1376cc48fa73b6fbb3",
+   "verdict": "KEEP",
+   "use_s": [
+    0,
+    2.65
+   ]
+  },
+  {
+   "row": "P4:64a",
+   "kind": "flow_still_then_veo_3_1_lite",
+   "edit_in_s": 487.53,
+   "edit_dur_s": 2.87,
+   "edit_out_s": 490.4,
+   "spoken": "From that single number, Fermi",
+   "overlays": {},
+   "hold_still": false,
+   "covers": null,
+   "chief_use_s": null,
+   "edit_motion": null,
+   "clip": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/04_Generated-Clips/clips_v01/P4_64a_lite8s_t02_silent.mp4",
+   "clip_sha256": "f6e40c5dcc1213dc5c5fa9e5cd987aff9cdbf11e29f6ffff504344247b1d35f0",
+   "verdict": "KEEP",
+   "use_s": [
+    0,
+    2.87
+   ]
+  },
+  {
+   "row": "P4:64b",
+   "kind": "code_graphic",
+   "edit_in_s": 490.4,
+   "edit_dur_s": 5.97,
+   "edit_out_s": 496.37,
+   "spoken": "immediately estimated a blast equal to ten thousand tons of TNT.",
+   "overlays": {
+    "data": [
+     "~10 kilotons (Fermi)"
+    ]
+   },
+   "hold_still": false,
+   "covers": null,
+   "chief_use_s": null,
+   "edit_motion": null,
+   "asset": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/07_Edit-Project/J6878_diagrams_v01/hos136_p4_64b_v01.mp4",
+   "asset_sha256": "5a5b7533939bf00b3d3f915142fa7825d52eb613b22c25ca6820c1e913e153e0",
+   "diag_backdrop": "paper texture",
+   "diag_final": true
+  },
+  {
+   "row": "P4:65a",
+   "kind": "code_graphic",
+   "edit_in_s": 496.37,
+   "edit_dur_s": 5.11,
+   "edit_out_s": 501.48,
+   "spoken": "Later measurements put the full yield near twenty-one kilotons",
+   "overlays": {
+    "data": [
+     "~21 kilotons (later)"
+    ]
+   },
+   "hold_still": false,
+   "covers": null,
+   "chief_use_s": null,
+   "edit_motion": null,
+   "asset": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/07_Edit-Project/J6878_diagrams_v01/hos136_p4_65a_v01.mp4",
+   "asset_sha256": "6c72c420da09327816d9ce9ef197f5a9fcdc846cf7758121aa3cc705f74a2b92",
+   "diag_backdrop": "paper texture",
+   "diag_final": true
+  },
+  {
+   "row": "P4:65b",
+   "kind": "flow_still_then_veo_3_1_lite",
+   "edit_in_s": 501.48,
+   "edit_dur_s": 5.46,
+   "edit_out_s": 506.94,
+   "spoken": "and a modern Los Alamos re-analysis near twenty-five kilotons",
+   "overlays": {
+    "data": [
+     "~25 kilotons (re-analysis)"
+    ]
+   },
+   "hold_still": false,
+   "covers": null,
+   "chief_use_s": null,
+   "edit_motion": null,
+   "clip": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/04_Generated-Clips/clips_v01/P4_65b_lite8s_t01_silent.mp4",
+   "clip_sha256": "ecbb635b59b68fd591ef55ae3a217a48a9ce3f6f8107963cc9cc031288ecabf0",
+   "verdict": "KEEP",
+   "use_s": [
+    0.0,
+    5.46
+   ]
+  },
+  {
+   "row": "P4:65c",
+   "kind": "code_graphic",
+   "edit_in_s": 506.94,
+   "edit_dur_s": 3.68,
+   "edit_out_s": 510.62,
+   "spoken": "because Fermi's scraps measured only the air blast,",
+   "overlays": {
+    "label": [
+     "ONLY THE BLAST"
+    ]
+   },
+   "hold_still": false,
+   "covers": null,
+   "chief_use_s": null,
+   "edit_motion": null,
+   "asset": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/07_Edit-Project/J6878_diagrams_v01/hos136_p4_65c_v01.mp4",
+   "asset_sha256": "6b659eb0e831d579c326694e04408488b3e1e79bd38a8dda71fb6e9ff97d37f3",
+   "diag_backdrop": "paper texture",
+   "diag_final": true
+  },
+  {
+   "row": "P4:65c2",
+   "kind": "code_graphic",
+   "edit_in_s": 510.62,
+   "edit_dur_s": 4.16,
+   "edit_out_s": 514.78,
+   "spoken": "not the energy carried away as light and heat.",
+   "overlays": {},
+   "hold_still": false,
+   "covers": null,
+   "chief_use_s": null,
+   "edit_motion": null,
+   "asset": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/07_Edit-Project/J6878_diagrams_v01/hos136_p4_65c2_v01.mp4",
+   "asset_sha256": "26d33b269a9f59ae5f0527782220d671adcbcb252d3814be3de8bddf29cf4ff1",
+   "diag_backdrop": "paper texture",
+   "diag_final": true
+  },
+  {
+   "row": "P4:66a",
+   "kind": "flow_still_then_veo_3_1_lite",
+   "edit_in_s": 514.78,
+   "edit_dur_s": 2.92,
+   "edit_out_s": 517.7,
+   "spoken": "Even so, with nothing but",
+   "overlays": {},
+   "hold_still": false,
+   "covers": null,
+   "chief_use_s": null,
+   "edit_motion": "still frame with a slow push in the edit; the still already shows the action (J6620 rule)",
+   "clip": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/04_Generated-Clips/clips_v01/P4_66a_lite8s_t01_silent.mp4",
+   "clip_sha256": "ef3d3a0a5f501182966d71f39bb82dd97786cb246f7f161fcbc26115e6473ba6",
+   "verdict": "KEEP",
+   "use_s": [
+    0.0,
+    2.92
+   ]
+  },
+  {
+   "row": "P4:66b",
+   "kind": "code_graphic",
+   "edit_in_s": 517.7,
+   "edit_dur_s": 5.195,
+   "edit_out_s": 522.895,
+   "spoken": "torn paper, he nailed the right order of magnitude in seconds.",
+   "overlays": {
+    "label": [
+     "RIGHT ORDER OF MAGNITUDE"
+    ]
+   },
+   "hold_still": false,
+   "covers": null,
+   "chief_use_s": null,
+   "edit_motion": null,
+   "asset": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/07_Edit-Project/J6878_diagrams_v01/hos136_p4_66b_v01.mp4",
+   "asset_sha256": "ba30147fdee0da949605db48cf5ba31d26d6718022bddf30b82f52875d044334",
+   "diag_backdrop": "paper texture",
+   "diag_final": true
+  },
+  {
+   "row": "P5:K",
+   "kind": "chapter_or_end_card",
+   "edit_in_s": 522.895,
+   "edit_dur_s": 1.435,
+   "edit_out_s": 524.33,
+   "spoken": "",
+   "overlays": {},
+   "hold_still": false,
+   "covers": null,
+   "chief_use_s": null,
+   "edit_motion": null,
+   "asset": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/07_Edit-Project/J6878_diagrams_v01/hos136_p5_k_v01.mp4",
+   "asset_sha256": "9606959063c5e4367975a1d5d3688fa17058ab1761ac56202e9d9350783dd04a",
+   "diag_backdrop": "case-file desk (paper texture)",
+   "diag_final": true
+  },
+  {
+   "row": "P5:67a",
+   "kind": "archive_parallax",
+   "edit_in_s": 524.33,
+   "edit_dur_s": 2.98,
+   "edit_out_s": 527.31,
+   "spoken": "When the dust settled, the desert sand beneath the",
+   "overlays": {},
+   "hold_still": false,
+   "covers": null,
+   "chief_use_s": null,
+   "edit_motion": null,
+   "archive": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/07_Edit-Project/J6879_archive_v01/prepared/HOS136_P5-67a_TRINITY_CLOUD_v01.jpg",
+   "archive_sha256": "d6668f4da5e221b3606b43d91f4a38a27f022814865eb2317e029cf3d08f7464",
+   "backdrop": "the photograph itself, split into two depth layers in the edit with a slow push (no other plate)"
+  },
+  {
+   "row": "P5:67b",
+   "kind": "archive_parallax",
+   "edit_in_s": 527.31,
+   "edit_dur_s": 3.01,
+   "edit_out_s": 530.32,
+   "spoken": "vaporised tower had fused into pale green",
+   "overlays": {
+    "label": [
+     "TRINITITE"
+    ]
+   },
+   "hold_still": false,
+   "covers": null,
+   "chief_use_s": null,
+   "edit_motion": null,
+   "archive": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/07_Edit-Project/J6879_archive_v01/prepared/HOS136_P5-67b_TRINITITE_v01.jpg",
+   "archive_sha256": "11c43c6afcaf477ac440bb367588dc958950766ec95a6307249464a6ce0c1bd6",
+   "backdrop": "P5:68a Lite clip (clear blue desert sky) at normal speed, darkened 45% under the diagram (no blur, no slow motion)"
+  },
+  {
+   "row": "P5:67b2",
+   "kind": "flow_still_then_veo_3_1_lite",
+   "edit_in_s": 530.32,
+   "edit_dur_s": 3.25,
+   "edit_out_s": 533.57,
+   "spoken": "glass that scientists named trinitite.",
+   "overlays": {},
+   "hold_still": false,
+   "covers": null,
+   "chief_use_s": null,
+   "edit_motion": null,
+   "clip": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/04_Generated-Clips/clips_v01/P5_67b2_lite8s_t01_silent.mp4",
+   "clip_sha256": "0a189e2e8cff5ee9972517072eeab75190931592a8f4fd77915e7d19a52bd7b6",
+   "verdict": "KEEP",
+   "use_s": [
+    0.0,
+    6.26
+   ]
+  },
+  {
+   "row": "P5:68a",
+   "kind": "flow_still_then_veo_3_1_lite",
+   "edit_in_s": 533.57,
+   "edit_dur_s": 3.59,
+   "edit_out_s": 537.16,
+   "spoken": "Overhead, the sky remained clear blue.",
+   "overlays": {
+    "label": [
+     "CLEAR BLUE SKY"
+    ]
+   },
+   "hold_still": false,
+   "covers": null,
+   "chief_use_s": null,
+   "edit_motion": null,
+   "clip": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/04_Generated-Clips/clips_v01/P5_68a_lite8s_t02_silent.mp4",
+   "clip_sha256": "311aed59fb2da7bd00581a56bd4f66054805649a0c3c83505ff8e8e48c436836",
+   "verdict": "KEEP",
+   "use_s": [
+    0,
+    3.59
+   ]
+  },
+  {
+   "row": "P5:69a",
+   "kind": "flow_still_then_veo_3_1_lite",
+   "edit_in_s": 537.16,
+   "edit_dur_s": 4.24,
+   "edit_out_s": 541.4,
+   "spoken": "The equations of Bethe, Konopinski, and Teller had held.",
+   "overlays": {},
+   "hold_still": false,
+   "covers": null,
+   "chief_use_s": null,
+   "edit_motion": null,
+   "clip": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/04_Generated-Clips/clips_v01/P5_69a_lite8s_t01_silent.mp4",
+   "clip_sha256": "5c5d4d2fc1f8f0e5a5d16d760fff962c2f89adad7751b73f2792d12f371bb74a",
+   "verdict": "KEEP",
+   "use_s": [
+    0.0,
+    4.24
+   ]
+  },
+  {
+   "row": "P5:70a",
+   "kind": "code_graphic",
+   "edit_in_s": 541.4,
+   "edit_dur_s": 3.3,
+   "edit_out_s": 544.7,
+   "spoken": "Because radiative cooling strips energy from hot",
+   "overlays": {
+    "label": [
+     "COOLING ALWAYS WINS"
+    ]
+   },
+   "hold_still": false,
+   "covers": null,
+   "chief_use_s": null,
+   "edit_motion": null,
+   "asset": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/07_Edit-Project/J6878_diagrams_v01/hos136_p5_70a_v01.mp4",
+   "asset_sha256": "b3ca1b2e6dc6a608230d25903dd6ec487fd208e2703a13a2ac00067db6b36bf2",
+   "diag_backdrop": "paper texture",
+   "diag_final": true
+  },
+  {
+   "row": "P5:70a2",
+   "kind": "code_graphic",
+   "edit_in_s": 544.7,
+   "edit_dur_s": 3.09,
+   "edit_out_s": 547.79,
+   "spoken": "plasma faster than nitrogen can fuse,",
+   "overlays": {},
+   "hold_still": false,
+   "covers": null,
+   "chief_use_s": null,
+   "edit_motion": null,
+   "asset": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/07_Edit-Project/J6878_diagrams_v01/hos136_p5_70a2_v01.mp4",
+   "asset_sha256": "219d42cddc24b12ef01521f4af73c18694c01bbf7c84f953b419ad52745e348d",
+   "diag_backdrop": "paper texture",
+   "diag_final": true
+  },
+  {
+   "row": "P5:70b",
+   "kind": "flow_still_then_veo_3_1_lite",
+   "edit_in_s": 547.79,
+   "edit_dur_s": 3.05,
+   "edit_out_s": 550.84,
+   "spoken": "no fission explosion and not even far",
+   "overlays": {},
+   "hold_still": false,
+   "covers": null,
+   "chief_use_s": null,
+   "edit_motion": null,
+   "clip": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/04_Generated-Clips/clips_v01/P5_70b_lite8s_t01_silent.mp4",
+   "clip_sha256": "b19fd8fae3709004c8b212f7bf1d9f0bf10732411aa036e4791767bb691f7d9d",
+   "verdict": "KEEP",
+   "use_s": [
+    0.0,
+    3.05
+   ]
+  },
+  {
+   "row": "P5:70c",
+   "kind": "flow_still_then_veo_3_1_lite",
+   "edit_in_s": 550.84,
+   "edit_dur_s": 3.52,
+   "edit_out_s": 554.36,
+   "spoken": "larger fusion tests years later could ever turn",
+   "overlays": {},
+   "hold_still": false,
+   "covers": [
+    "P5:70c",
+    "P5:70c2"
+   ],
+   "chief_use_s": 7.07,
+   "edit_motion": null,
+   "clip": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/04_Generated-Clips/clips_v01/P5_70c_lite8s_t01_silent.mp4",
+   "clip_sha256": "b321709f8ac04a152618dee6ebea992a5d867245e50a1225e49dc50287cfe6f9",
+   "verdict": "KEEP",
+   "use_s": [
+    0.0,
+    7.07
+   ]
+  },
+  {
+   "row": "P5:70c2",
+   "kind": "covered by the P5:70c clip",
+   "edit_in_s": 554.36,
+   "edit_dur_s": 3.55,
+   "edit_out_s": 557.91,
+   "spoken": "Earth's atmosphere into a self-sustaining fireball.",
+   "overlays": {},
+   "hold_still": false,
+   "covers": null,
+   "chief_use_s": null,
+   "edit_motion": null
+  },
+  {
+   "row": "P5:71a",
+   "kind": "flow_still_then_veo_3_1_lite",
+   "edit_in_s": 557.91,
+   "edit_dur_s": 4.08,
+   "edit_out_s": 561.99,
+   "spoken": "And look at the deeper lesson that links every scene in this story:",
+   "overlays": {},
+   "hold_still": false,
+   "covers": null,
+   "chief_use_s": null,
+   "edit_motion": null,
+   "clip": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/04_Generated-Clips/clips_v01/P5_71a_lite8s_t01_silent.mp4",
+   "clip_sha256": "a1c9028c9b044cb61ce36bd68ac1149929f0f8fadf9faa80c33edeb40f05c06e",
+   "verdict": "KEEP",
+   "use_s": [
+    0.0,
+    4.08
+   ]
+  },
+  {
+   "row": "P5:71b",
+   "kind": "flow_still_then_veo_3_1_lite",
+   "edit_in_s": 561.99,
+   "edit_dur_s": 4.13,
+   "edit_out_s": 566.12,
+   "spoken": "when nature threw physicists two terrifying surprises",
+   "overlays": {},
+   "hold_still": false,
+   "covers": null,
+   "chief_use_s": null,
+   "edit_motion": null,
+   "clip": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/04_Generated-Clips/clips_v01/P5_71b_lite8s_t01_silent.mp4",
+   "clip_sha256": "023952503dc27c380622a8b81c3dd31f3b6e7e19e29afb3366cc4871056c28d4",
+   "verdict": "KEEP",
+   "use_s": [
+    0.0,
+    4.13
+   ]
+  },
+  {
+   "row": "P5:71c",
+   "kind": "flow_still_then_veo_3_1_lite",
+   "edit_in_s": 566.12,
+   "edit_dur_s": 4.38,
+   "edit_out_s": 570.5,
+   "spoken": "a potential atmospheric chain reaction in nineteen forty-two, and",
+   "overlays": {},
+   "hold_still": false,
+   "covers": null,
+   "chief_use_s": null,
+   "edit_motion": null,
+   "clip": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/04_Generated-Clips/clips_v01/P5_71c_lite8s_t01_silent.mp4",
+   "clip_sha256": "3b1df0de29b056919c6b90c1186933b117f1ff4480113e05d0f5d998b5d1c6d1",
+   "verdict": "KEEP",
+   "use_s": [
+    0.0,
+    4.38
+   ]
+  },
+  {
+   "row": "P5:71d",
+   "kind": "code_graphic",
+   "edit_in_s": 570.5,
+   "edit_dur_s": 4.59,
+   "edit_out_s": 575.09,
+   "spoken": "stray neutrons from plutonium-two-forty in nineteen forty-four",
+   "overlays": {
+    "label": [
+     "TWO SURPRISES, TWO ANSWERS"
+    ]
+   },
+   "hold_still": false,
+   "covers": null,
+   "chief_use_s": null,
+   "edit_motion": null,
+   "asset": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/07_Edit-Project/J6878_diagrams_v01/hos136_p5_71d_v01.mp4",
+   "asset_sha256": "b920a46cb012302e1311e5e7a640cb42affe51a54bbeba594db17bbf7c638a4f",
+   "diag_backdrop": "paper texture",
+   "diag_final": true
+  },
+  {
+   "row": "P5:71d2",
+   "kind": "flow_still_then_veo_3_1_lite",
+   "edit_in_s": 575.09,
+   "edit_dur_s": 1.92,
+   "edit_out_s": 577.01,
+   "spoken": "they did not guess.",
+   "overlays": {
+    "label": [
+     "CALCULATED, NOT GUESSED"
+    ]
+   },
+   "hold_still": false,
+   "covers": null,
+   "chief_use_s": null,
+   "edit_motion": null,
+   "clip": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/04_Generated-Clips/clips_v01/P5_71d2_lite8s_t01_silent.mp4",
+   "clip_sha256": "8cf4e761698b2445bf61b8d6cd54effa5f7af20dfe9d9ad9aa6d5f9919dcdc64",
+   "verdict": "KEEP",
+   "use_s": [
+    0.0,
+    1.92
+   ]
+  },
+  {
+   "row": "P5:72a",
+   "kind": "code_graphic",
+   "edit_in_s": 577.01,
+   "edit_dur_s": 4.28,
+   "edit_out_s": 581.29,
+   "spoken": "They calculated the cooling rates, measured the isotopes,",
+   "overlays": {
+    "label": [
+     "CALCULATE, MEASURE, CHECK"
+    ]
+   },
+   "hold_still": false,
+   "covers": null,
+   "chief_use_s": null,
+   "edit_motion": null,
+   "asset": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/07_Edit-Project/J6878_diagrams_v01/hos136_p5_72a_v01.mp4",
+   "asset_sha256": "648a68d8903aa36ddf65884df7144dcee659226f101ffeb50d56e3e321872c44",
+   "diag_backdrop": "paper texture",
+   "diag_final": true
+  },
+  {
+   "row": "P5:72b",
+   "kind": "flow_still_then_veo_3_1_lite",
+   "edit_in_s": 581.29,
+   "edit_dur_s": 3.35,
+   "edit_out_s": 584.64,
+   "spoken": "reshaped shockwaves to the microsecond, and",
+   "overlays": {},
+   "hold_still": false,
+   "covers": null,
+   "chief_use_s": null,
+   "edit_motion": "still frame with a slow push in the edit; the still already shows the action (J6620 rule)",
+   "clip": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/04_Generated-Clips/clips_v01/P5_72b_lite8s_t01_silent.mp4",
+   "clip_sha256": "8e886488025d993ef32728566617c009931f25b78abf2e65a605f5569385ff21",
+   "verdict": "KEEP",
+   "use_s": [
+    0.0,
+    3.35
+   ]
+  },
+  {
+   "row": "P5:72b2",
+   "kind": "flow_still_then_veo_3_1_lite",
+   "edit_in_s": 584.64,
+   "edit_dur_s": 3.65,
+   "edit_out_s": 588.29,
+   "spoken": "checked the answer with falling scraps of paper.",
+   "overlays": {},
+   "hold_still": true,
+   "covers": null,
+   "chief_use_s": null,
+   "edit_motion": "single clean static held still (3.65 s, truly rested subject on desert sand; honors Chief J6620 held-still rule with zero mid-air freeze and zero adjacent stills)",
+   "verdict": "NO_CLIP",
+   "note": "covered by neighbour clip or held still"
+  },
+  {
+   "row": "P5:73a",
+   "kind": "flow_still_then_veo_3_1_lite",
+   "edit_in_s": 588.29,
+   "edit_dur_s": 4.97,
+   "edit_out_s": 593.26,
+   "spoken": "Nearly three years before that desert dawn, however, Enrico Fermi had",
+   "overlays": {
+    "when": [
+     "Chicago, 2 December 1942"
+    ]
+   },
+   "hold_still": false,
+   "covers": null,
+   "chief_use_s": null,
+   "edit_motion": null,
+   "clip": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/04_Generated-Clips/clips_v01/P5_73a_lite8s_t01_silent.mp4",
+   "clip_sha256": "ddcb8bd4bacd40308573137b8ba841b8cd8b47355972ce9c08bae09c8b8cf7d1",
+   "verdict": "KEEP",
+   "use_s": [
+    0.0,
+    4.97
+   ]
+  },
+  {
+   "row": "P5:73b",
+   "kind": "flow_still_then_veo_3_1_lite",
+   "edit_in_s": 593.26,
+   "edit_dur_s": 5.53,
+   "edit_out_s": 598.79,
+   "spoken": "already lit the very first self-sustaining nuclear chain reaction in human history",
+   "overlays": {},
+   "hold_still": false,
+   "covers": null,
+   "chief_use_s": null,
+   "edit_motion": null,
+   "clip": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/04_Generated-Clips/clips_v01/P5_73b_lite8s_t01_silent.mp4",
+   "clip_sha256": "eb22f1be7a857814dffe0a6461b84e94fa6e7de438ea0e3df6f61785209ad077",
+   "verdict": "KEEP",
+   "use_s": [
+    0.0,
+    5.53
+   ]
+  },
+  {
+   "row": "P5:73c",
+   "kind": "flow_still_then_veo_3_1_lite",
+   "edit_in_s": 598.79,
+   "edit_dur_s": 2.96,
+   "edit_out_s": 601.75,
+   "spoken": "quietly, with zero explosion,",
+   "overlays": {},
+   "hold_still": false,
+   "covers": null,
+   "chief_use_s": null,
+   "edit_motion": null,
+   "clip": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/04_Generated-Clips/clips_v01/P5_73c_lite8s_t01_silent.mp4",
+   "clip_sha256": "afc35433d43c1f8b5274145242e816bc14a08ad6bfc6c189dafec0a851a32c2a",
+   "verdict": "KEEP",
+   "use_s": [
+    0.0,
+    2.96
+   ]
+  },
+  {
+   "row": "P5:73c2",
+   "kind": "flow_still_then_veo_3_1_lite",
+   "edit_in_s": 601.75,
+   "edit_dur_s": 5.015,
+   "edit_out_s": 606.765,
+   "spoken": "inside a pile of black graphite bricks beneath a Chicago squash court.",
+   "overlays": {},
+   "hold_still": false,
+   "covers": null,
+   "chief_use_s": null,
+   "edit_motion": null,
+   "clip": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/04_Generated-Clips/clips_v01/P5_73c2_lite8s_t01_silent.mp4",
+   "clip_sha256": "f8293f420da72eb1134c2af14a4ce8d90e987ac96611e55028397eae3bd66465",
+   "verdict": "KEEP",
+   "use_s": [
+    0.0,
+    5.015
+   ]
+  },
+  {
+   "row": "P5:END",
+   "kind": "chapter_or_end_card",
+   "edit_in_s": 606.765,
+   "edit_dur_s": 4.0,
+   "edit_out_s": 610.765,
+   "spoken": "",
+   "overlays": {},
+   "hold_still": false,
+   "covers": null,
+   "chief_use_s": null,
+   "edit_motion": null,
+   "asset": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/07_Edit-Project/J6878_diagrams_v01/hos136_p5_end_v01.mp4",
+   "asset_sha256": "fee3f8b99dd24b8df96b411ef7399b90fd3c7a4602fc29b77588b19d19c17ca7",
+   "diag_backdrop": "case-file desk (paper texture)",
+   "diag_final": true
+  }
+ ],
+ "clip_rows_not_on_timeline": [],
+ "problems": [],
+ "hash_check": {
+  "files": 154,
+  "mismatches": []
+ },
+ "short_use_windows": [
+  [
+   "P4:63b2",
+   2.69,
+   [
+    0,
+    2.65
+   ]
+  ]
+ ],
+ "ear_sync_edits": [
+  {
+   "boundary": "P5:67a -> P5:67b",
+   "old_edit_s": 527.15,
+   "new_edit_s": 527.31,
+   "delta_s": 0.16,
+   "why": "Audio ear-sync on rms_scan words #1059 'the' / #1060 'vaporised': 527.150s clipped 'beneath' mid-word ('benea- | -th the vaporised'); 527.310s ends P5:67a cleanly after 'beneath the' and opens P5:67b cleanly on 'vaporised' (P5:67b 3.01s + P5:67b2 3.25s = 6.26s <= 6.50s clean clip window)."
+  },
+  {
+   "boundary": "P3:50a (words #732-#737 'So Oppenheimer and his test directors')",
+   "old_edit_s": 364.5,
+   "new_edit_s": 364.5,
+   "delta_s": 0.0,
+   "why": "Verified clean by ear: leading edge 364.500s sits in -180 dB pause before 'So' (364.98s); trailing edge 367.685s sits in -67.6/-83.5 dB gap between 'directors' and 'insisted'."
+  }
+ ]
+}
