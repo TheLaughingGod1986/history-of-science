@@ -81,7 +81,7 @@ ARCHIVE_BACKDROPS = {
     "P5:04c": "P5:05",
     "P5:06b": "P5:06a",
     "P5:06e": "P5:06f",
-    "N6:NEXTa": "P6:04f",
+    "N6:NEXTa": "P6:02b",  # v03: was P6:04f (dark seabed -> near-black mean 10.4); P6:02b is golden-dusk pylons to lit city (63 s earlier)
 }
 
 # Rows merged into a single clip per CHIEF_ROW_CHANGES_v03.json
@@ -632,6 +632,9 @@ def main():
     ap.add_argument("--sample-rows", default="", help="Comma-separated KEEP row IDs to smoke-render in prep mode")
     ap.add_argument("--workers", type=int, default=4)
     ap.add_argument("--tag", default="v01", help="output version: cut_<tag>/ and hos128_cut_<tag>_*.mp4 (never overwrite an earlier cut)")
+    ap.add_argument("--reviewed-ok", default="", help="Optional Chief-ruled reviewed_ok JSON passed to picture_qa and polish_gate")
+    ap.add_argument("--reuse-segs", default="", help="Optional existing segs/ dir to reuse byte-identical segments from")
+    ap.add_argument("--rerender-rows", default="", help="Comma-separated row IDs to force re-render when using --reuse-segs")
     A = ap.parse_args()
 
     repo_edit = pathlib.Path(A.repo_edit)
@@ -708,9 +711,22 @@ def main():
 
     scratch = pathlib.Path(A.scratch)
     scratch.mkdir(parents=True, exist_ok=True)
+    reuse_dir = pathlib.Path(A.reuse_segs) if A.reuse_segs else None
+    rerender_set = {x.strip() for x in A.rerender_rows.split(",") if x.strip()}
     rendered = {}
+    to_render = []
+    for seg in segments:
+        rid = seg["row"]
+        safe = rid.replace(":", "_")
+        cand = (reuse_dir / f"{safe}.mp4") if (reuse_dir and rid not in rerender_set) else None
+        if cand and cand.exists() and cand.stat().st_size > 0:
+            rendered[rid] = cand
+        else:
+            to_render.append(seg)
+    if reuse_dir:
+        print(f"Reusing {len(rendered)} unchanged segments from {reuse_dir}; rendering {len(to_render)} segment(s)")
     with ThreadPoolExecutor(max_workers=A.workers) as ex:
-        futs = {ex.submit(render_segment, seg, scratch): seg["row"] for seg in segments}
+        futs = {ex.submit(render_segment, seg, scratch): seg["row"] for seg in to_render}
         for f in as_completed(futs):
             rid = futs[f]
             rendered[rid] = f.result()
@@ -732,6 +748,7 @@ def main():
 
     tag = "with_music" if A.music else "silent_bed"
     final_mp4 = out_dir / f"hos128_cut_{A.tag}_{tag}.mp4"
+    local_final = scratch / final_mp4.name
     if A.music:
         a_cmd = [
             "-i", vo_info["edit_wav"], "-i", sfx_info["sfx_wav"], "-i", A.music,
@@ -750,19 +767,24 @@ def main():
         "-map", "0:v:0", "-map", "[aout]",
         "-c:v", "copy", "-c:a", "aac", "-b:a", "256k", "-ar", str(SR),
         "-movflags", "+faststart",
-        str(final_mp4),
+        str(local_final),
     ])
+    import shutil
+    shutil.copy2(local_final, final_mp4)
 
     # Run full picture_qa + polish_gate + ebur128
+    rev_flag = ["--reviewed-ok", A.reviewed_ok] if A.reviewed_ok else []
     subprocess.check_call([
         sys.executable, str(owb_scripts / "picture_qa.py"),
         str(final_mp4), "--cuts", str(cuts_p), "--pool", str(pool_p),
         "--out-dir", str(out_dir / "qa_full_v01"),
+        *rev_flag,
     ])
     subprocess.check_call([
         sys.executable, str(owb_scripts / "polish_gate.py"),
         str(final_mp4), "--cuts", str(cuts_p),
         "--out", str(out_dir / "polish_gate_v01.json"),
+        *rev_flag,
     ])
 
     # Write SHA256SUMS.txt

@@ -3,7 +3,7 @@
   "title": "Why Do We Use AC Instead of DC? (Edison vs Tesla)",
   "air": "2027-01-07",
   "ready_by": "2026-12-07",
-  "summary": "All 104 moving clips kept (non-maker check, 23 Dec; 535 of 600 Flow credits, GBP 0); diagrams, archive crops and stills kept. Next: the first full cut, then music from 30 Dec. Airs Thu 7 Jan 2027 18:00 London; Ben watches by Mon 4 Jan.",
+  "summary": "Silent-bed first cut v03 (642.734 s) passed picture_qa, polish_gate, SFX level and loudness checks and is archived on studio-live and NAS. Next: lay in J6861 music bed after 30 Dec renewal, then J6863 independent review and score. Airs Thu 7 Jan 2027 18:00 London; Ben watches by Mon 4 Jan.",
   "stages": {
     "topic": {
       "state": "done",
@@ -71,18 +71,18 @@
     "edit": {
       "state": "doing",
       "due": "2026-12-30",
-      "waiting": "",
+      "waiting": "J6861 music bed after 30 Dec 01:01Z ElevenLabs renewal, then music lay-in (cut_v04) and music_gate.py",
       "owner": "gemini",
-      "since": "2026-12-23T21:25Z",
+      "since": "2026-12-24T01:55Z",
       "underway": false,
       "steps": [
-        2,
-        6
+        4,
+        5
       ],
       "steps_unit": "steps",
-      "left": "full 642.734 s render and gates; music (J6861) laid in after the 30 Dec renewal",
-      "eta": "2026-12-26",
-      "note": "J6862 prep complete: 5/5 diagram lay-ins PASS (P5:08a uses the v02 overlay), 642.734 s voice stem and house SFX stem PASS (voice -19.5 LUFS, SFX -48.1 LUFS), picture_qa source preflight PASS (0 fail, 0 warn), smoke renders PASS polish_gate. The 3 retry clips are kept, so the full render can start."
+      "left": "lay in J6861 music bed and run music_gate.py after 30 Dec renewal",
+      "eta": "2026-12-30",
+      "note": "J6862 silent-bed cut v03 (hos128_cut_v03_silent_bed.mp4, 642.734 s, sha256 707a3ef4d57b...) PASSES picture_qa (0/152 fail with Chief REVIEWED_OK_CUT_J6862_v01.json; N6:NEXTa fixed P6:04f->P6:02b and passes raw), polish_gate (0 fail), sfx_kit level (VO -19.5 / SFX -48.1 LUFS) and ebur128 (-19.1 LUFS, TP -3.3 dBFS); verified on studio-live and NAS archive. PR #1296 merged (98841f99). Held for J6861 music bed on 30 Dec; not sent to Ben."
     },
     "thumbnails": {
       "state": "doing",
@@ -112,5 +112,5 @@
     }
   },
   "claims": [],
-  "next": "Full first cut (J6862), music on 30 Dec (J6861), then the independent check and score (J6863)."
+  "next": "J6861 music bed on 30 Dec, lay into cut_v04 + music_gate.py (J6862 step 5/5), then independent review and score (J6863)."
 }
