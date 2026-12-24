@@ -1,0 +1,108 @@
+{
+  "film": "011",
+  "job": "J6997",
+  "ref": "J5668",
+  "step": "recovery_step1_stills_v01",
+  "reviewer": "claudecode (non-maker; all 4 stills made by gemini)",
+  "maker": "gemini",
+  "at_utc": "2026-12-24T12:40:33Z",
+  "method": "Full-resolution PNGs and the 5 NAS comparison sheets viewed as images; 2-3x crops of crowd tiers, faces, hands, book, tabletop and nozzle gap; mean-luma reads with ffmpeg signalstats. Stills only; no moving video or audio involved.",
+  "qa_artifacts_nas": "studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_recovery_step1_stills_v01/_qa_J6997/",
+  "receipts_verified": {
+    "sha256sums_txt": "10/10 OK (shasum -a 256 -c)",
+    "all_4_output_sha_match_brief_and_manifest": true,
+    "all_4_1376x768": true,
+    "all_4_credits_debited": 0,
+    "balance_before": 8010,
+    "balance_after": 8010,
+    "ui_price_text": "Generating will use 0 credits (all 4)",
+    "cash_gbp": 0,
+    "spend_in_j6997": "0 credits, GBP 0"
+  },
+  "counts": {
+    "keep": 3,
+    "fix": 1
+  },
+  "rows": [
+    {
+      "row": "P3:04b",
+      "file": "P3_04b_start_rec_t1.png",
+      "sha256": "70278ff93c38fd4a26ca3f05c691b31d40e9b3aed455e606f8ef23ad991e8fda",
+      "original_sha12": "b6e2c84801ce",
+      "take": 1,
+      "takes_allowed": 2,
+      "decision": "FIX",
+      "passes": [
+        "same man (hair, sideburns, dark frock coat, face)",
+        "golden cloth bundle held in both hands, 5-finger hands",
+        "demonstration table, brass stand, jar of rods, chair unchanged",
+        "tiered wooden lecture hall, brass rails, tall windows unchanged",
+        "no raised papers/notebooks, no writing, no pointing, no arms raised",
+        "1376x768 16:9"
+      ],
+      "faults": [
+        "several spectators have lips parted / mouths open (front-right tier man beside the brass stand; mid-left tier man above the front rail; front-left tier man; a few in the upper tiers) - the ruling's own lesson: lips already parted become talking",
+        "upper-tier spectators read as standing behind the rails (torsos upright to the waist, hands gripping the rail) rather than seated",
+        "most spectators grip the brass rails and lean forward instead of resting empty hands in their laps as the prompt asked"
+      ],
+      "next": "take 2 (the last allowed) - same reference and prompt plus: every spectator seated low on the bench with lips together and hands in laps; keep the crowd shorter than the rails"
+    },
+    {
+      "row": "P4:05b",
+      "file": "P4_05b_start_rec_t1.png",
+      "sha256": "c256eb29c629b23cf96f3e698bd9bb537ee3b5154e1e5514597bd07b8ff21eb4",
+      "original_sha12": "d1f315568e5e",
+      "take": 1,
+      "takes_allowed": 1,
+      "decision": "KEEP",
+      "passes": [
+        "mouth fully closed, lips together, no teeth",
+        "calm serious concentrating expression, eyes down at book",
+        "book stays blank both pages",
+        "spectacles, hair, coat, cravat, pointing hand (5 fingers), bottle, quill, ink pots, mineral trays, shelves, scales, window and framing match the original side by side"
+      ],
+      "faults": [],
+      "notes": [
+        "very slightly cooler/dimmer grade on the man (whole-frame mean luma 79.4 -> 77.9); not a continuity break"
+      ]
+    },
+    {
+      "row": "P5:04b",
+      "file": "P5_04b_start_rec_t1.png",
+      "sha256": "350389b341d3b7d99ffaa32f6eb96590ee67f9ceede8a15587438c68b9b0651e",
+      "original_sha12": "7a2d6cd8a62d",
+      "take": 1,
+      "takes_allowed": 1,
+      "decision": "KEEP",
+      "passes": [
+        "bottom third is bare polished dark wood plus the lit brass oil lamp only: all plates, cutlery, glasses and decanters gone",
+        "man, face, hair, cut-glass bottle held up, hand on table unchanged",
+        "lamp and flame unchanged",
+        "window, wallpaper, portrait, wainscot, left chair unchanged; no new objects"
+      ],
+      "faults": [],
+      "notes": [
+        "frame looks darker side by side only because the white plates are gone; top 500 px mean luma 46.8 -> 45.7 (room lighting unchanged)"
+      ]
+    },
+    {
+      "row": "P5:15a",
+      "file": "P5_15a_start_rec_t1.png",
+      "sha256": "a71a5f5ee127759ee24f42d31437fbb2b5b040f6855d5b4ecf42732b572a904d",
+      "original_sha12": "a7c33f143065",
+      "take": 1,
+      "takes_allowed": 1,
+      "decision": "KEEP",
+      "passes": [
+        "spray cone fully removed: no cone, jet or haze from the nozzle; tray to nozzle gap shows plain wall and shelf",
+        "brass cylinder, wooden handle, nozzle, glass bottle and tube, white tray of instruments, brass microscope, shelf bottles, window light and framing unchanged",
+        "no new objects or writing"
+      ],
+      "faults": [],
+      "notes": [
+        "about 8 tiny (2-3 px) ambient sunbeam dust specks remain across the gap, the same specks the original has elsewhere in the frame; not a nozzle stream. Same class as the 'sparse faint dust specks' minor caveat accepted on P5:05a in J6960. Step-2 prompt must not name dust, particles or any spray word (CHIEF_RULING_RECOVERY rule)."
+      ]
+    }
+  ],
+  "outcome": "P4:05b, P5:04b, P5:15a KEEP as Step-2 start stills. P3:04b FIX: one take left (ruling allows two). Step-2 Batch A can go once Chief merges PR #1325 + this PR; P3:04b either waits for its take 2 + check or moves to the second batch."
+}
