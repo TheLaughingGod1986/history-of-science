@@ -352,7 +352,7 @@ def write_qa_inputs(segments: list[dict], out_dir: pathlib.Path) -> tuple[pathli
         if seg["source_kind"] == "archive_parallax":
             pw, ph = seg["archive_px"]
             # Framed floating inside 1920x1080 with max scale <= 1.8x so sharpness always PASSes
-            scale = min(1320.0 / pw, 760.0 / ph, 1.8)
+            scale = min(1320.0 / pw, 680.0 / ph, 1.8)  # v02: was 760; plate ran under the name/timeline pill
             upscale = round(max(1.0, scale), 3)
             framing["scale"] = upscale
             framing["src_w"] = pw
@@ -388,10 +388,29 @@ def fnt(size: int, italic: bool = True) -> ImageFont.FreeTypeFont:
     return ImageFont.truetype(FONT, size, index=1 if italic else 0)
 
 
+DASH_FONT = "/System/Library/Fonts/Supplemental/Bodoni 72.ttc"  # Didot.ttc has no en/em dash glyph (J6862 v02)
+
+
+def _draw_runs(d, x, y, text, font, fill, anchor):
+    """Draw text; en/em dashes come from Bodoni 72 because Didot leaves a blank gap for them."""
+    if not re.search("[\u2013\u2014]", text):
+        d.text((x, y), text, font=font, fill=fill, anchor=anchor)
+        return
+    dash_font = ImageFont.truetype(DASH_FONT, font.size, index=0)
+    runs = [(r, dash_font if r in "\u2013\u2014" else font) for r in re.split("([\u2013\u2014])", text) if r]
+    widths = [d.textlength(r, font=f) for r, f in runs]
+    total = sum(widths)
+    h, v = anchor[0], anchor[1]
+    left = x if h == "l" else (x - total / 2 if h == "m" else x - total)
+    for (r, f), w in zip(runs, widths):
+        d.text((left, y), r, font=f, fill=fill, anchor="l" + v)
+        left += w
+
+
 def draw_shadow_text(d: ImageDraw.ImageDraw, xy, text: str, font, fill, anchor="mm"):
     x, y = xy
-    d.text((x + 3, y + 3), text, font=font, fill=(*SHADOW, 220), anchor=anchor)
-    d.text((x, y), text, font=font, fill=(*fill, 255), anchor=anchor)
+    _draw_runs(d, x + 3, y + 3, text, font, (*SHADOW, 220), anchor)
+    _draw_runs(d, x, y, text, font, (*fill, 255), anchor)
 
 
 def render_overlay_png(kind: str, text: str, out_png: pathlib.Path, extra=None) -> pathlib.Path:
@@ -468,7 +487,7 @@ def render_archive_card_png(arch_path: pathlib.Path, out_png: pathlib.Path) -> t
     """Frames a cropped archive image inside a rounded walnut/gold floating plate (max 1.8x scale, no full-frame seams)."""
     src = Image.open(arch_path).convert("RGBA")
     pw, ph = src.size
-    scale = min(1320.0 / pw, 760.0 / ph, 1.8)
+    scale = min(1320.0 / pw, 680.0 / ph, 1.8)  # v02: was 760; plate ran under the name/timeline pill
     nw, nh = max(2, int(round(pw * scale))), max(2, int(round(ph * scale)))
     resized = src.resize((nw, nh), Image.LANCZOS)
 
@@ -476,7 +495,7 @@ def render_archive_card_png(arch_path: pathlib.Path, out_png: pathlib.Path) -> t
     canvas = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     d = ImageDraw.Draw(canvas)
     x0 = (W - nw) // 2
-    y0 = (H - nh) // 2 - 22
+    y0 = (H - nh) // 2 - 40  # v02: was -22; plate bottom <= 858 clears pills at y 865+
     d.rounded_rectangle([x0 - pad + 10, y0 - pad + 14, x0 + nw + pad + 10, y0 + nh + pad + 14], 16, fill=(*SHADOW, 185))
     d.rounded_rectangle([x0 - pad, y0 - pad, x0 + nw + pad, y0 + nh + pad], 14, fill=(*WALNUT, 240), outline=(*GOLD, 235), width=4)
     canvas.paste(resized, (x0, y0), resized)
@@ -612,12 +631,13 @@ def main():
     ap.add_argument("--music", default="", help="Optional passed music bed WAV/MP3 when J6861 is ready")
     ap.add_argument("--sample-rows", default="", help="Comma-separated KEEP row IDs to smoke-render in prep mode")
     ap.add_argument("--workers", type=int, default=4)
+    ap.add_argument("--tag", default="v01", help="output version: cut_<tag>/ and hos128_cut_<tag>_*.mp4 (never overwrite an earlier cut)")
     A = ap.parse_args()
 
     repo_edit = pathlib.Path(A.repo_edit)
     live_proj = pathlib.Path(A.live_proj)
     owb_scripts = pathlib.Path(A.owb_scripts)
-    out_dir = live_proj / "07_Edit-Project/cut_v01"
+    out_dir = live_proj / f"07_Edit-Project/cut_{A.tag}"
     out_dir.mkdir(parents=True, exist_ok=True)
 
     segments, meta, unkept = load_segments(repo_edit, live_proj)
@@ -711,7 +731,7 @@ def main():
     ])
 
     tag = "with_music" if A.music else "silent_bed"
-    final_mp4 = out_dir / f"hos128_cut_v01_{tag}.mp4"
+    final_mp4 = out_dir / f"hos128_cut_{A.tag}_{tag}.mp4"
     if A.music:
         a_cmd = [
             "-i", vo_info["edit_wav"], "-i", sfx_info["sfx_wav"], "-i", A.music,
