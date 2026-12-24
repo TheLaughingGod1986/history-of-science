@@ -1,0 +1,273 @@
+{
+  "film": "011",
+  "job": "J6956",
+  "ref": "J5668",
+  "batch": 2,
+  "reviewer": "gemini (non-maker; all batch-2 attempts were run by claudecode in J5668; also elected acting Chief at review time per chief_relay.py status: Claude down, Codex down, Gemini UP)",
+  "maker": "claudecode",
+  "at_utc": "2026-12-24T03:08:00Z",
+  "method": "Same method as J6953/J6948: 4-fps contact sheets across all 8.00 s (used_window marked), direct read_file VideoOptions frame inspection at 3 fps across 0-8 s on all 7 harvested clips, full-resolution start-still vs used_mid/used_end PNGs, high-resolution onset/zoom strips (P5:15a 12-fps spray cutoff/reset f000-f024, P5:07b onset f000-f072, P5:09a onset f000-f156, P3:08b front-bench faces zoom f000-f183), and full 24-fps frame-difference, luma-jump, frozen-run, and SHA-256 verification. P3:04b start still and refused prompt reviewed directly.",
+  "perception_honesty": {
+    "moving_video_perceived": false,
+    "audio_perceived": false,
+    "audio_streams": 0,
+    "note": "All 7 harvested clips are silent (0 audio streams). Visual inspection used sampled frames (VideoOptions 3 fps, 4-fps contact sheets, full-res key frames, and high-res onset/zoom strips) plus 24-fps pixel/luma metrics; continuous native 24-fps real-time moving-video playback was not claimed."
+  },
+  "source_manifest": "04_Generated-Clips/J5668_clips_v01/CLIPS_MANIFEST_v01.json (HOS draft PR #1306)",
+  "used_windows_source": "07_Edit-Project/J5661_scene_scope_v01/SCENE_REPAIR_SCOPE.json",
+  "receipts_verified": {
+    "batch_rows_attempted": 8,
+    "clips_harvested": 7,
+    "policy_refusals": 1,
+    "all_harvested_silent_sha256_match": true,
+    "all_harvested_raw_sha256_match": true,
+    "all_harvested_start_still_sha256_match": true,
+    "all_harvested_1280x720_24fps_192f_8s_silent": true,
+    "credits_debited_batch2": 35,
+    "credits_per_harvested_clip": 5,
+    "credits_debited_p3_04b_refusal": 0,
+    "balance_before": 8885,
+    "balance_after": 8850,
+    "credits_spent_j5668_total": 75,
+    "credits_cap_j5668": 450,
+    "cash_gbp": 0,
+    "new_credits_J6956": 0
+  },
+  "metrics_summary": {
+    "frozen_runs_ge4_frames": 0,
+    "max_luma_jump_across_all_7": 0.6748
+  },
+  "counts": {
+    "batch_rows": 8,
+    "keep": 4,
+    "fix_harvested": 3,
+    "failed_policy_no_clip": 1,
+    "lost_total": 4,
+    "kept_rows": [
+      "P4:08a",
+      "P4:09a",
+      "P3:05a",
+      "P3:08b"
+    ],
+    "fix_rows": [
+      "P5:07b",
+      "P5:09a",
+      "P5:15a"
+    ],
+    "refused_rows": [
+      "P3:04b"
+    ],
+    "p3_04b_counting_ruling": "Counts as 1 lost slot of 8 in Batch 2 (even at 0 credits), because the batch slot produced no usable clip. Notably, even excluding P3:04b, 3 of 7 harvested clips failed visually (P5:07b, P5:09a, P5:15a), which already exceeds the 2-of-8 threshold (3 > 2). Counting P3:04b, 4 of 8 are lost.",
+    "two_of_eight_gate_rule": "If more than two of eight are lost, stop and change the shots, not the retries (Chief rulings 22/23/24 Dec + Option A on HOS PR #1305).",
+    "two_of_eight_gate_result": "STOP TRIGGERED (4 of 8 lost; 3 of 7 harvested visual FIX + 1 policy refusal). Do not start Batch 3 with the unchanged Batch 2 prompt pattern and do not blindly retry Batch 1-2 FIX rows."
+  },
+  "root_cause_diagnosis": {
+    "summary": "100% correlation between prompt negative-smoke tokens / lateral pans / active-spray animation and Veo 3.1 - Lite failures across Batches 1-2.",
+    "evidence": [
+      "All 4 Batch 2 rows WITHOUT the CLEAR clause ('no smoke, steam, mist or vapour') passed 100% KEEP (4/4: P4:08a, P4:09a, P3:05a, P3:08b), including complex human-character and 60-person lecture-theatre scenes.",
+      "Every harvested clip across Batches 1-2 containing 'smoke, steam, mist or vapour' or 'mist' (4/4: P4:03b, P5:07b, P5:09a, P5:15a) hallucinated heavy smoke/mist/vapour (diffusion negative-token 'pink elephant' priming).",
+      "P5:07b's 'pan right' + 'green face masks' forced Lite to invent off-frame tabletop objects: a 4th/5th inhaler and modern disposable pleated ear-loop surgical masks.",
+      "P5:09a's mention of 'coloured floats' drew autonomous motion and duplicate stacked balls inside the glass flowmeter tubes.",
+      "P5:15a proved Veo 3.1 - Lite cannot seamlessly continue a pre-painted static mist cone from frame 0: it erased the downward cone at 0.25-0.42 s and generated a thicker horizontal steam jet + room-wide white particle storm from 0.50 s."
+    ]
+  },
+  "acting_chief_ruling": {
+    "authority": "gemini (elected acting Chief per 24 Nov 2026 order Claude -> Codex -> Gemini -> Grok; verified via chief_relay.py status before ruling)",
+    "batch3_rows": [
+      "P3:03a",
+      "P3:03b",
+      "P3:06a",
+      "P3:06b",
+      "P3:07a",
+      "P3:08a",
+      "P4:04a",
+      "P4:05a"
+    ],
+    "batch3_authorization": "Batch 3 (max 40 cr, Veo 3.1 - Lite 5 cr x 8, 1 take each, 192-frame assert, mandatory non-maker QA after) MAY PROCEED ONLY AFTER claudecode applies all 4 mandatory prompt changes below in run_batch3.py and enforces them with an automated forbidden-token check in --dry-run (0 cr).",
+    "mandatory_prompt_changes_batch3_and_later": [
+      "1. DELETE the CLEAR clause completely: never include the words 'smoke', 'steam', 'mist', 'vapour', or 'vapor' anywhere in any Veo 3.1 - Lite prompt (use positive lighting language only, e.g., 'clean sunlit air', 'plain unlabelled bottles').",
+      "2. NO lateral pans ('pan right' / 'pan left') over bounded multi-object or interior scenes: use 'Very slow push in' (matching winning P3:05a, P3:08b, P4:08a).",
+      "3. Do NOT name small movable/anachronistic triggers ('face masks', 'coloured floats', 'writing', 'cutting', 'pain', 'blood', 'gas inhalation') in motion descriptions; follow the exact winning P3:05a/P3:08b formula: calm period interior, everyone stays in place and only blinks and breathes gently, mouths closed, hands and every prop stay motionless in starting positions, very slow push in, plus the required preservation tail.",
+      "4. Keep Batch 3 dry-run assertion that fails if any prompt contains smoke|steam|mist|vapour|vapor|mask|pan right|pan left (case-insensitive)."
+    ],
+    "p3_04b_reword_ruling": {
+      "authorized_attempts": 1,
+      "route": "Veo 3.1 - Lite (5 cr if harvested, 0 cr if refused)",
+      "timing": "May run after Batch 3 or alongside Batch 4; not counted as a blind visual-FIX retry.",
+      "approved_prompt": "Stylised 3D animated historical scene, painterly lighting, rich period wood, brass and glass textures. A young dark-haired man in a black frock coat stands quietly at a wooden table in a steep sunlit 19th-century wooden lecture hall holding a plain golden silk pouch in both hands, surrounded by rows of seated men in period dark coats behind brass rails. Everyone remains calm and still, only blinking and breathing gently; mouths stay closed and hands stay in place. Very slow push in. Preserve the supplied composition and object identities throughout; no new objects or writing. Silent.",
+      "if_refused_again": "STOP immediately on P3_04b_start_v01.png (0 more retries on that image). The safety trigger is the pointing/shouting crowd posture in the still itself; replace the start still with a calm attentive gallery or solo-lecturer still in the recovery pass."
+    },
+    "batch1_batch2_fix_rows_hold": {
+      "rows": [
+        "P2:08a",
+        "P4:03b",
+        "P5:07b",
+        "P5:09a",
+        "P5:15a"
+      ],
+      "decision": "NO blind retries now. Hold all 5 visual FIX rows until Batches 3-4 finish, then redesign their shots/prompts in one Chief-approved recovery pass: P5:07b -> slow push-in, drop CLEAR and 'face masks'; P5:09a -> drop CLEAR and 'floats', describe motionless hospital console; P5:15a -> regenerate start still without pre-painted spray cone (dry brass carbolic sprayer on bench) or change shot; P2:08a & P4:03b -> shot/still redesign (no open-bottle vapour or lowered-cloth hand morph)."
+    }
+  },
+  "rows": {
+    "P4:08a": {
+      "verdict": "KEEP",
+      "take": "t01",
+      "model": "Veo 3.1 - Lite",
+      "credits_debited": 5,
+      "silent_sha256": "79dd1614ed926e70e105f51be79a8c23f1d4807c9e4db40b96594aec2f7e9de4",
+      "start_still_sha256": "f622d64899afce7b2501bc3a002ecec1cdfce372f8f079a9dff3ae9f6bd13294",
+      "used_window": [0.0, 7.06],
+      "use_seconds": [0.0, 7.06],
+      "clean_s": [0.0, 8.0],
+      "metrics": {
+        "nb_frames": 192,
+        "audio_streams": 0,
+        "f0_vs_start_still_mad": 15.1311,
+        "used_mean_frame_diff": 8.1441,
+        "used_max_frame_diff": 10.2468,
+        "used_max_luma_jump": 0.6748,
+        "frozen_runs": 0
+      },
+      "notes": "Clean full 0.00-7.06 s (and through 8.00 s). Smooth dolly push-in down the sunlit gravel park avenue toward the two-figure stone Ether Monument on its twin red granite column (higher frame-diff is solely smooth forward parallax across high-frequency gravel and sunlit foliage). Stone statue, turban, beard, hands, youth figure, carved foliage capital, and granite column stay 100% solid stone with zero morphing or writing. Distant strollers exit edges naturally."
+    },
+    "P4:09a": {
+      "verdict": "KEEP",
+      "take": "t01",
+      "model": "Veo 3.1 - Lite",
+      "credits_debited": 5,
+      "silent_sha256": "3550a363c934f27879a04cc221bfcf4cd18db63843cf147efe2e843da5ec1033",
+      "start_still_sha256": "5384efc3d9a7703728d6cb1ea9983f1aee5d24e543bd4159a860d17324885b03",
+      "used_window": [0.0, 5.4],
+      "use_seconds": [0.0, 5.4],
+      "clean_s": [0.0, 8.0],
+      "metrics": {
+        "nb_frames": 192,
+        "audio_streams": 0,
+        "f0_vs_start_still_mad": 10.9864,
+        "used_mean_frame_diff": 2.945,
+        "used_max_frame_diff": 3.285,
+        "used_max_luma_jump": 0.3933,
+        "frozen_runs": 0
+      },
+      "notes": "Clean full 0.00-5.40 s (and through 8.00 s). Smooth slow upward tilt / push-in on the two-figure stone Ether Monument, golden-hour light through gently stirring leaves. Statue and carved capital remain completely solid stone throughout with zero writing, zero morphing, and zero new objects."
+    },
+    "P5:07b": {
+      "verdict": "FIX",
+      "take": "t01",
+      "model": "Veo 3.1 - Lite",
+      "credits_debited": 5,
+      "silent_sha256": "a6cfed238989a76797e43d3ea083f1e40bfee83ef7c7e376834724ef90592c6e",
+      "start_still_sha256": "5f9d1ba7ad0c799dfe7765aaa58d64d0a938cd1e782b754e737b9891ab270446",
+      "used_window": [0.0, 6.54],
+      "clean_s": [0.0, 0.79],
+      "metrics": {
+        "nb_frames": 192,
+        "audio_streams": 0,
+        "f0_vs_start_still_mad": 3.6029,
+        "used_mean_frame_diff": 3.8187,
+        "used_max_frame_diff": 4.4143,
+        "used_max_luma_jump": 0.3853,
+        "frozen_runs": 0
+      },
+      "reason": "Three hard faults during the 6.54 s used window: (1) lateral pan right forces Lite to invent an infinite row of extra canisters (4th silver inhaler enters right edge at 0.833 s f020, 5th inhaler and a brown bottle later); (2) modern disposable pleated teal surgical masks with white elastic ear loops materialize on the wooden counter (ear-loop enters 1.25-1.50 s f030-f036, full modern surgical mask by 1.75 s f042, second surgical mask by 5.25 s f126), anachronistically replacing the period braided tubes/mouthpieces; (3) white smoke/steam wisps billow from the open silver inhaler nozzles from 2.00 s (f048) through 8.00 s, violating the clear-air / no-smoke lock.",
+      "next_action": "Hold for recovery pass (no blind retry). Change camera from pan right to very slow push in, delete the CLEAR clause, and remove 'green face masks' from the prompt."
+    },
+    "P5:09a": {
+      "verdict": "FIX",
+      "take": "t01",
+      "model": "Veo 3.1 - Lite",
+      "credits_debited": 5,
+      "silent_sha256": "2c0cddf1d401bd497697f3e1a9daa2561e03889ce475039ab83cd3d6100d4c4e",
+      "start_still_sha256": "1291d63baf9ba670c6b890e649b3a4dbe321343b8f1d9fb43476fbe192cdd8ce",
+      "used_window": [0.0, 6.7],
+      "clean_s": [0.0, 0.21],
+      "metrics": {
+        "nb_frames": 192,
+        "audio_streams": 0,
+        "f0_vs_start_still_mad": 4.5453,
+        "used_mean_frame_diff": 2.9732,
+        "used_max_frame_diff": 3.7504,
+        "used_max_luma_jump": 0.3355,
+        "frozen_runs": 0
+      },
+      "reason": "Three hard faults across the 6.70 s used window: (1) flowmeter floats move dramatically on their own starting at 0.25-0.50 s (f006-f012; green float drops from top to bottom then shoots back up, blue and silver floats bob independently, disobeying 'stay exactly as they are'); (2) duplicate phantom float balls materialize inside the tubes (translucent sphere at bottom of middle tube at 3.00-3.50 s f072-f084; second white ball below the silver float in right tube at 6.50-6.71 s f156-f161), repeating the exact J5661 stacked-floats fault; (3) a billowing white smoke/vapour cloud rises behind the blue/white breathing hoses on the left from 2.00 s (f048) through 4.50 s (peaking 3.00-3.50 s), accompanied by snow-like white flecks across the hospital room.",
+      "next_action": "Hold for recovery pass (no blind retry). Delete the CLEAR clause and stop naming 'coloured floats' in the prompt; describe a motionless sunlit hospital console under very slow push in."
+    },
+    "P5:15a": {
+      "verdict": "FIX",
+      "take": "t01",
+      "model": "Veo 3.1 - Lite",
+      "credits_debited": 5,
+      "silent_sha256": "7cff5200d0d91cf0a52e24c128dbc99dec5d1b7e16d451bde1fcc968cf627b9a",
+      "start_still_sha256": "a7c33f143065b455ca123d3f195bd52b86ac6bf1cb9c5b4d6b37c5566f1199d2",
+      "used_window": [0.0, 7.7],
+      "clean_s": [0.0, 0.17],
+      "metrics": {
+        "nb_frames": 192,
+        "audio_streams": 0,
+        "f0_vs_start_still_mad": 4.3335,
+        "used_mean_frame_diff": 1.8513,
+        "used_max_frame_diff": 2.4307,
+        "used_max_luma_jump": 0.3858,
+        "frozen_runs": 0
+      },
+      "reason": "The brass sprayer, glass reservoir, enamel tray, and brass microscope stay solid, but the carbolic spray fails the exact brief rule ('only the existing fine spray may continue'): the fine downward spray cone aimed at the tray in f000-f004 fades out and vanishes completely during 0.25-0.42 s (f006-f010, zero spray at nozzle), then at 0.50 s (f012) a brand-new, thicker, cloudy steam-like jet bursts out at a much flatter angle (~25 deg vs ~50 deg), shoots over the tray toward the microscope, fills the right wall and microscope area with broad mist haze, and fills the entire frame (including left of the canister in front of the window) with dense bright white floating flecks.",
+      "next_action": "Hold for shot change in recovery pass (no blind retry on this start still). Regenerate start still without a pre-painted spray cone (resting brass carbolic sprayer, tray, and microscope in clean sunlit room) so Lite can do a clean push-in without resetting a painted mist cone."
+    },
+    "P3:04b": {
+      "verdict": "FAILED_POLICY",
+      "take": "t01",
+      "model": "Veo 3.1 - Lite",
+      "credits_debited": 0,
+      "silent_sha256": null,
+      "start_still_sha256": "b6e2c84801ce3d1b9ef0a116eefbdc6658188583d698916d98425607c395baa0",
+      "prompt_sha256": "ebb3bd37dbaa19d4bf9d9e2358bee19903c95e6ff64b498eed9fb10fa26fcd7c",
+      "used_window": [0.0, 7.96],
+      "clean_s": null,
+      "reason": "Flow refused generation at 0 credits ('This result was blocked because it may include harmful content'). Balance verified 8860 -> 8860. Counts as 1 lost slot of 8 in Batch 2.",
+      "next_action": "Acting Chief ruling: 1 authorized reword attempt on Veo 3.1 - Lite (see acting_chief_ruling.p3_04b_reword_ruling; neutral calm lecture-hall wording, no CLEAR clause). If Flow refuses P3_04b_start_v01.png again, stop retrying that image and replace the start still."
+    },
+    "P3:05a": {
+      "verdict": "KEEP",
+      "take": "t01",
+      "model": "Veo 3.1 - Lite",
+      "credits_debited": 5,
+      "silent_sha256": "70abde31eb17f263ba8537fc6d813d019bfa13842235aa7347bcf3b572b68fd2",
+      "start_still_sha256": "2e79dd519747e9f6679d82b2648226a455a66b3bc68c9af03d481b827670946f",
+      "used_window": [0.0, 8.0],
+      "use_seconds": [0.0, 8.0],
+      "clean_s": [0.0, 8.0],
+      "metrics": {
+        "nb_frames": 192,
+        "audio_streams": 0,
+        "f0_vs_start_still_mad": 5.0388,
+        "used_mean_frame_diff": 0.6344,
+        "used_max_frame_diff": 1.1877,
+        "used_max_luma_jump": 0.2498,
+        "frozen_runs": 0
+      },
+      "notes": "Clean full 0.00-8.00 s (192 native frames at 24 fps cover the full 8.00 s used window with zero deficit). Young dark-haired man with short beard, black frock coat and cravat holds serious expression with mouth closed, natural blinking (~0.67 s, ~2.33 s, ~4.67 s) and subtle breathing; both 5-fingered hands stay locked on the curved wooden rail; seated audience behind stays still under a very slow smooth push-in. Zero morphing, zero writing, zero new objects."
+    },
+    "P3:08b": {
+      "verdict": "KEEP",
+      "take": "t01",
+      "model": "Veo 3.1 - Lite",
+      "credits_debited": 5,
+      "silent_sha256": "7bafca494ba0959b3207063ff1d5d7df35edcc8f44373af4eaa9f8082c0e4a44",
+      "start_still_sha256": "edb4e8337d53e5ab0e2f48449a1f627e1cb488ac60ac0c0a3a39dd3dc87bfaf8",
+      "used_window": [0.0, 7.64],
+      "use_seconds": [0.0, 7.64],
+      "clean_s": [0.0, 8.0],
+      "metrics": {
+        "nb_frames": 192,
+        "audio_streams": 0,
+        "f0_vs_start_still_mad": 8.7139,
+        "used_mean_frame_diff": 4.2687,
+        "used_max_frame_diff": 5.1363,
+        "used_max_luma_jump": 0.3546,
+        "frozen_runs": 0
+      },
+      "notes": "Clean full 0.00-7.64 s (and through 8.00 s). Smooth push-in on the first bench of the steep wooden lecture theatre under tall sunlit windows. Every seated man in the front bench and rows behind preserves his exact face, hair, period dark coat, and bow tie/cravat; natural blinking (~5.33 s, ~6.67 s, ~7.67 s) and subtle breathing only; mouths stay still/closed (nobody speaks, nobody enters); hands stay cleanly on the wooden rail until the rail exits the bottom edge around 4.67 s. Zero modern coats/stethoscopes, zero morphing, zero writing."
+    }
+  }
+}
