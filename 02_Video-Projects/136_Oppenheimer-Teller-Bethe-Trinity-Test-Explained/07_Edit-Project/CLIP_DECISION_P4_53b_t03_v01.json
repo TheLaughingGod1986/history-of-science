@@ -1,0 +1,105 @@
+{
+ "film": "136",
+ "job": "J6944",
+ "row_id": "P4:53b",
+ "take": "t03",
+ "decision": "KEEP",
+ "reviewer": "claudecode (non-maker: clip minted by gemini under J6940, HOS PR #1294)",
+ "at": "2026-12-24",
+ "method": "SHA-256 recomputed on the NAS files. Dense frame sheets at 4 fps over the spoken window 0.00-3.28 s and the tail 3.25-8.00 s (480x270 tiles), full-res start-still vs first/last frame comparison, full-res console/hands crops at 0, 1.6 and 3.28 s, plus 24 fps frame-difference and luma metrics (160x90 grey). Still frames and numbers only: no moving-video playback was perceived.",
+ "verified": {
+  "silent_clip": {
+   "path": "studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/04_Generated-Clips/clips_v01/P4_53b_lite8s_t03_silent.mp4",
+   "bytes": 2015708,
+   "sha256": "11d88ea8a62b98e07b717ff8b0f067cbb426407ad847de33699abfb01bd1d623",
+   "match": true,
+   "width": 1280,
+   "height": 720,
+   "fps": "24/1",
+   "frames": 192,
+   "duration_s": 8.0,
+   "audio_streams": 0
+  },
+  "start_still": {
+   "path": "studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/04_Generated-Clips/stills_v02/P4_53b_t2.png",
+   "sha256": "dde8defc53f07f8a79e753f7e654f7161d9897f00c5b7c2858a45ebee4e4f5ca",
+   "match": true,
+   "decision": "J6939 KEEP, PR #1292"
+  },
+  "nas_clips_manifest": {
+   "sha256": "42b76acbc1c1b011e952053a69404ac5a89aa84017bedf1a0ea0789c83188b5d",
+   "match": true,
+   "lists_silent_sha256": true
+  },
+  "maker_manifest": "07_Edit-Project/CLIP_P4_53b_t03_MANIFEST_J6940_v01.json (PR #1294): silent_sha256, bytes and start_still_sha256 agree"
+ },
+ "spoken_line": {
+  "text": "forced test director Kenneth Bainbridge to hold the",
+  "dur_s": 3.28,
+  "who_card": "Kenneth Bainbridge / 1904-1996 · Trinity test director"
+ },
+ "use_s": 3.28,
+ "use_seconds": [
+  0.0,
+  3.28
+ ],
+ "clean_s": [
+  0.0,
+  5.0
+ ],
+ "metrics": {
+  "frozen_runs_over_0_5s": 0,
+  "luma_flicker_spikes": 0,
+  "windows": {
+   "n_frames": 192,
+   "luma_range": [
+    39.3,
+    52.1
+   ],
+   "spoken_0_3_28": {
+    "frames": 78,
+    "med_diff": 1.044,
+    "min_diff": 0.394,
+    "max_diff": 1.428,
+    "longest_frozen_run_frames": 0,
+    "spikes_s": [],
+    "max_luma_step": 0.415
+   },
+   "tail_3_28_8": {
+    "frames": 113,
+    "med_diff": 1.741,
+    "min_diff": 1.334,
+    "max_diff": 1.892,
+    "longest_frozen_run_frames": 0,
+    "spikes_s": [],
+    "max_luma_step": 0.466
+   },
+   "full": {
+    "frames": 191,
+    "med_diff": 1.526,
+    "min_diff": 0.394,
+    "max_diff": 1.892,
+    "longest_frozen_run_frames": 0,
+    "spikes_s": [],
+    "max_luma_step": 0.466
+   }
+  }
+ },
+ "checks": {
+  "1_motion": "PASS: steady slow push-in with slight leftward drift; frame difference never near zero (min 0.394 in 0-3.28 s, 1.334 in tail), longest frozen run 0 frames, no spikes, max frame-to-frame luma step 0.47 of 255. Rain streaks run down the window glass in every tile. Overall luma rises gradually 39.3 -> 52.1 as the push-in brings the lit wall and lamp into frame; no step.",
+  "2_consistency": "PASS in 0-3.28 s: framing, rear-side stylized figure, khaki shirt with rolled sleeves, tortoiseshell glasses, blond hair, window, desk, cables and the unmarked 10-switch brass toggle console (5 over 5, count unchanged at 0, 1.6 and 3.28 s) match P4_53b_t2.png. No text, dials or clocks appear. The one hand visible (resting at the desk edge at 0 s) is normal and leaves frame as the camera pushes in; no malformed hands.",
+  "3_disclosure": "Judged from still frame sheets, crops and metrics only; no live 24 fps playback was perceived."
+ },
+ "edit_notes": [
+  "Use 0-3.28 s only. From about 5.0 s the push-in reveals a caged bulb lamp and a small brass canister by the console that are not in the start still, and the head turns slightly further into profile from about 6 s. Neither matters inside the used window; do not extend past ~5.0 s.",
+  "Faint floating dust specks show indoors in some frames (e.g. 2.0-3.0 s). They are small, soft and read as room dust, not artefacts. KEEP."
+ ],
+ "fallback": "P4:53b2 0-cr adjacent fallback not needed: t03 KEEP.",
+ "counts_after": {
+  "hos136_clip_rows": 96,
+  "clips_harvested": 96,
+  "flow_credits_used": 485,
+  "cap": 600
+ },
+ "gbp": 0
+}
