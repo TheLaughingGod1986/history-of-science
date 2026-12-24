@@ -1,0 +1,36 @@
+{
+  "job": "J5678",
+  "method": "take02 frames 0..end with 50 ms (2400-frame) qsin fade-out on its last frames (Chief J5705 disposition); then source frames [4166400, 25570560) byte-identical",
+  "source_sha256": "d873f1d0c9158087fd61ce0b9f53de985055d778cd58b8df70c67c0701300ae2",
+  "take02_sha256": "c75ed10af4fd3e480ed797142fb034be160414623c2ad6fcf4587c2f53728204",
+  "source_frames": 25570560,
+  "source_boundary_frame": 4166400,
+  "source_boundary_s": 86.8,
+  "source_end_s": 532.72,
+  "source_preboundary_50ms_dbfs": -31.24,
+  "source_postboundary_50ms_dbfs": -180.0,
+  "opening_frames": 3498240,
+  "D_s": 72.88,
+  "delta_s": -13.92,
+  "take02_last50ms_dbfs_before_fade": -35.61,
+  "take02_last10ms_dbfs_before_fade": -37.08,
+  "take02_last50ms_dbfs_after_fade": -38.47,
+  "join_last_opening_sample": [
+    0,
+    0
+  ],
+  "join_first_tail_sample": [
+    0,
+    0
+  ],
+  "tail_frames": 21404160,
+  "tail_pcm_sha256": "12a4bb119b4f7e4bfea837ea662ebfb01ef81e587a1c1973a7f85bcec78dd5e4",
+  "downstream_sample_equality": true,
+  "derivative_path": "/Volumes/MiniWork/scratch/j5678-retime/hos_011_vo_v02_j5678.wav",
+  "derivative_sha256": "abb6d94bf8ac8755418b96290a7883f84dfb815885046d8297431e6040c7fbad",
+  "derivative_bytes": 99609644,
+  "derivative_duration_s": 518.8,
+  "expected_duration_s": 518.8,
+  "originals_unchanged": true,
+  "note": "No gain, pace or other edit. Micro-fade covers only the last 50 ms of take02, at the join into the original tail silence. Tools only; no listening claimed."
+}
