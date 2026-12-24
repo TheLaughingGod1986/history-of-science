@@ -1,0 +1,157 @@
+{
+  "film": "136",
+  "job": "J6940",
+  "maker": "gemini",
+  "row_id": "P4:53b",
+  "take": "t03",
+  "status": "PENDING_NON_MAKER_QA",
+  "maker_claims_keep": false,
+  "gbp": 0,
+  "credits_debited": 5,
+  "balance_before": 8965,
+  "balance_after": 8960,
+  "hos136_clips_credits_total": 485,
+  "hos136_clips_credit_cap": 600,
+  "hos136_clips_headroom": 115,
+  "hos136_rows_with_clips": 96,
+  "hos136_rows_total": 96,
+  "nas_clips_manifest": {
+    "path": "studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/04_Generated-Clips/clips_v01/CLIPS_MANIFEST_v01.json",
+    "sha256": "42b76acbc1c1b011e952053a69404ac5a89aa84017bedf1a0ea0789c83188b5d",
+    "updated_at_utc": "2026-12-24T00:36:26+00:00",
+    "attempts_count": 101
+  },
+  "kept_still_basis": {
+    "decision_job": "J6939",
+    "decision_pr": "TheLaughingGod1986/history-of-science#1292",
+    "decision_file": "07_Edit-Project/STILL_DECISION_P4_53b_t2_v01.json",
+    "decision": "KEEP",
+    "remint_job": "J6938",
+    "remint_pr": "TheLaughingGod1986/history-of-science#1290",
+    "still_path": "studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/04_Generated-Clips/stills_v02/P4_53b_t2.png",
+    "still_sha256": "dde8defc53f07f8a79e753f7e654f7161d9897f00c5b7c2858a45ebee4e4f5ca"
+  },
+  "spoken_line": {
+    "text": "forced test director Kenneth Bainbridge to hold the",
+    "dur_s": 3.28,
+    "who_card": "Kenneth Bainbridge / 1904-1996 \u00b7 Trinity test director"
+  },
+  "receipt": {
+    "at_utc": "2026-12-24T00:35:27+00:00",
+    "attached_frame": {
+      "approved_sha256": "dde8defc53f07f8a79e753f7e654f7161d9897f00c5b7c2858a45ebee4e4f5ca",
+      "attached_size": [
+        1376,
+        768
+      ],
+      "attached_src": "https://flow.google.com/asb/AEOJRHe5qg1uM4c1xHuE5Y0B3OjVK12crfwyItKSP-5MWaFs7TEtSDm6CYZ6EV8jLqsUNNUFv7nzYHkxrvbkeR8ABWP3OONzjmwUiWGIebQyfuu3wgZZRABlvdYryIpaNYaWFsWpWe58oo0cYnEtIjymE_y8rIJ5vjWpIiu88zHH2w=s1600-rw",
+      "end_empty": true,
+      "pixel_distance": 0.3416
+    },
+    "attempt": 3,
+    "balance_after": 8960,
+    "balance_before": 8965,
+    "charge_id": "HOS:136:J6940:P4:53b:t03",
+    "chat_url": "https://flow.google.com/project/eb7fdd86-5745-4c1c-b6bd-84d99cef7e45/chat/38d0b165-f3b9-437a-bb87-b239198c4742",
+    "completed_at_utc": "2026-12-24T00:36:26+00:00",
+    "credits_debited": 5,
+    "credits_expected": 5,
+    "elapsed_s": 56.8,
+    "fault_for_take3": "t01 & t02 from P4_53b_t1.png hit 0-cr FAILED_POLICY (prominent person); J6938 reminted non-actor rear-side P4_53b_t2.png, kept by J6939.",
+    "film": "136",
+    "harvest_method": "context_menu_720p_original",
+    "job": "J6940",
+    "kind": "video_clip",
+    "outcome": "HARVESTED",
+    "part": "04",
+    "prompt": "Slow, gentle camera push-in inside the stylized 3D animated timber room as steady raindrops trickle down the small dark window glass beside the wooden desk and brass toggle switches. Warm interior light stays completely steady with zero flicker while the animated figure in the khaki shirt stands calmly still looking out the window with hands resting quietly at his sides. Preserve the supplied composition and object identities throughout; no new objects or writing. Silent.",
+    "prompt_note": "J6940 take 3 from non-maker-kept P4_53b_t2.png (J6939 KEEP, rear-side stylized engineer, unmarked brass toggle switches). Pure motion-only prompt with zero names, places, years, or historical wording, single camera push-in plus steady rain on window, hands still.",
+    "prompt_sha256": "c2090a82ec03d95243da610ba91ffc63e738047ce276e12af844225fb7ba2244",
+    "provider_video_src": "https://flow.google.com/asb/AEOJRHcI7BgV0xNztu8xOtp-p3kj5ukfdw4RjPrG-qVLUJVr6FlBDq2Ol1V_uoDkbodqByFG8svqEwdTVNdjiJtl2abaIJ4yp3DYoVUYbTkOLhvp-7FLqWtfF_gJWvWO4YHQcc_wg_2NMuI0ClmufwvzcxThDlzQ3G7QcAujcLYxLQ",
+    "raw_bytes": 2168422,
+    "raw_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/04_Generated-Clips/clips_v01/P4_53b_lite8s_t03_raw.mp4",
+    "raw_sha256": "e401ac43d447815c9427872d658d805102dc4505c8f4abcc2e042f694e55636b",
+    "reservation_id": "HOS136_J6940_P4_53b_T3",
+    "review_status": "PENDING_NON_MAKER_QA_J6940",
+    "row_id": "P4:53b",
+    "start_still_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/04_Generated-Clips/stills_v02/P4_53b_t2.png",
+    "start_still_sha256": "dde8defc53f07f8a79e753f7e654f7161d9897f00c5b7c2858a45ebee4e4f5ca",
+    "still_decision_file": "07_Edit-Project/STILL_DECISION_P4_53b_t2_v01.json",
+    "still_decision_job": "J6939",
+    "suggested_filename": "Man_looking_out_window_fbefc391.mp4",
+    "take": "t03",
+    "technical": {
+      "aspect_ratio": 1.7778,
+      "codec": "h264",
+      "decode_ok": true,
+      "duration_s": 8.0,
+      "height": 720,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "24/1",
+      "raw_audio_streams": 1,
+      "silent_audio_streams": 0,
+      "silent_bytes": 2015708,
+      "silent_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/04_Generated-Clips/clips_v01/P4_53b_lite8s_t03_silent.mp4",
+      "silent_sha256": "11d88ea8a62b98e07b717ff8b0f067cbb426407ad847de33699abfb01bd1d623",
+      "width": 1280
+    },
+    "tile_thumb_src": "https://flow.google.com/asb/AEOJRHcI7BgV0xNztu8xOtp-p3kj5ukfdw4RjPrG-qVLUJVr6FlBDq2Ol1V_uoDkbodqByFG8svqEwdTVNdjiJtl2abaIJ4yp3DYoVUYbTkOLhvp-7FLqWtfF_gJWvWO4YHQcc_wg_2NMuI0ClmufwvzcxThDlzQ3G7QcAujcLYxLQ",
+    "ui": {
+      "account_sha256": "81a01c9d841483f444008cd69e98b26019e032ed75b5e33e17409a76c6525ce9",
+      "aspects": [
+        "16:9"
+      ],
+      "balances": [
+        8965
+      ],
+      "create_count": 1,
+      "durations": [
+        "8s"
+      ],
+      "entitlement_read_at": "2026-12-24T00:35:25+00:00",
+      "host": "flow.google.com",
+      "model_choices": [
+        "Omni 1.2 Flash",
+        "Veo 3.1 - Lite"
+      ],
+      "models": [
+        "Veo 3.1 - Lite"
+      ],
+      "outputs": [
+        "x1"
+      ],
+      "pill": "Veo 3.1 - Lite crop_16_9 8s x1",
+      "prices": [
+        "Generating will use 5 credits"
+      ],
+      "ultra": true
+    }
+  },
+  "prior_takes": [
+    {
+      "take": "t01",
+      "job": "J6881",
+      "charge_id": "HOS:136:J6881:P4:53b:t01",
+      "start_still_sha256": "d2411c779c9be7b7579a753d55c8928537788f7c87bfcfda21464f6cb3b36412",
+      "outcome": "FAILED_POLICY",
+      "credits_debited": 0,
+      "balance_before": 9135,
+      "balance_after": 9135,
+      "chat_url": "https://flow.google.com/project/eb7fdd86-5745-4c1c-b6bd-84d99cef7e45/chat/3c02bb07-de3d-41bd-a376-ebedc1323f17",
+      "error_tile_message": "warning Failed This result was blocked because it may include a prominent person. Send feedback if you think this may be an error. You will be refunded for this generation. It may take several minutes for your refund to appear. Track status here refresh undo delete_forever"
+    },
+    {
+      "take": "t02",
+      "job": "J6881",
+      "charge_id": "HOS:136:J6881:P4:53b:t02",
+      "start_still_sha256": "d2411c779c9be7b7579a753d55c8928537788f7c87bfcfda21464f6cb3b36412",
+      "outcome": "FAILED_POLICY",
+      "credits_debited": 0,
+      "balance_before": 8970,
+      "balance_after": 8970,
+      "chat_url": "https://flow.google.com/project/eb7fdd86-5745-4c1c-b6bd-84d99cef7e45/chat/6cf144b3-cb39-495c-a800-e959bbe01d65",
+      "error_tile_message": "warning Failed This result was blocked because it may include a prominent person. Send feedback if you think this may be an error. You will be refunded for this generation. It may take several minutes for your refund to appear. Track status here refresh undo delete_forever"
+    }
+  ],
+  "fallback_not_needed": "Adjacent P4:53b2 fallback (3.28 s + 3.23 s = 6.51 s <= 8.0 s) was pre-authorized only on FAILED_POLICY refusal; t03 harvested cleanly on first attempt."
+}
