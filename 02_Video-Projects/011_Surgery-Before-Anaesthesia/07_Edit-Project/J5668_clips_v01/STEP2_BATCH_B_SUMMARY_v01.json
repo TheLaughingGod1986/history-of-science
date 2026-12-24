@@ -1,0 +1,681 @@
+[
+  {
+    "at_utc": "2026-12-24T14:45:57+00:00",
+    "attached_frame": {
+      "approved_sha256": "a123d7ffa261e35b16ab88d65359b216b2e3fe0148ba5825b4c4f41b0659fa89",
+      "attached_size": [
+        1376,
+        768
+      ],
+      "attached_src": "https://flow.google.com/asb/AEOJRHfQVlU4pXTqI_08DSStT0sjXKLI0wJn67xdX4M0dJ0Po95xMDegEhCCYGiWvCf0P7GvwZtOyTW_t8MZj9tp3iToB6Wsa6U95gYGIRaFimebR-8iKsTWzWxWj-LsJG6ne1LoD6V-NrfqfaOOfhBgY4hvhZorKvZHJLfvpQVFuw=s1600-rw",
+      "end_empty": true,
+      "pixel_distance": 0.3309
+    },
+    "attempt": 2,
+    "balance_after": 7975,
+    "balance_before": 7980,
+    "batch": "Batch B",
+    "camera": "locked-off",
+    "charge_id": "HOS:011:J5668:P5:02a:t02",
+    "chat_url": "https://flow.google.com/project/50cd9bba-f890-4aaa-b37d-b7129beda0d3/chat/48a3d037-9fc0-484d-a5f3-50f3fcca7638",
+    "completed_at_utc": "2026-12-24T14:46:56+00:00",
+    "credits_debited": 5,
+    "credits_expected": 5,
+    "elapsed_s": 56.5,
+    "film": "011",
+    "harvest_method": "context_menu_720p_original",
+    "job": "J7005",
+    "kind": "video_clip",
+    "maker": "gemini",
+    "outcome": "HARVESTED",
+    "parent_job": "J5668",
+    "part": "05",
+    "prompt": "Stylised 3D animated historical scene, painterly lighting, rich period wood, brass and glass textures. A calm tiered wooden lecture hall with warm even indoor lighting on the wooden benches and rows of seated men in dark coats. A man in a cream shirt lies under a cream sheet on a wooden table, head resting on two pillows, staying deeply asleep with eyes tightly shut and head completely still; he does not open his eyes or wake. A young dark-haired man in a dark coat bends beside him holding the dark wooden spool steady, and a tall balding man with grey side-whiskers in a black frock coat stands motionless watching; both keep closed mouths and fixed hands. On the small wooden table at left, the solid closed glass vessel with its dark wooden top and dark coiled tube stays completely rigid and unchanging inside and out. Locked-off camera. Preserve the supplied composition and object identities throughout; no new objects or writing. Silent.",
+    "prompt_sha256": "c9b8170a44f2dbccb79c69115fb083777ddfd8eb674ac9ccc456662dbffdef0c",
+    "provider_video_src": "https://flow.google.com/asb/AEOJRHfmuaoNHJ-BtGRvF9HTMs01zxD2yrcHU6bsP-_6rWXHh2eNsZLwkzl7KAwD3N4Hq61CkT4b5VS8-57Y-DkNRUAMGGkF2yHWiGGxjzw65pm1IE4rJGkWJshTuV6nsdew7dSgd7Tt88r3JosL_G0YTmCD511KYeRYsyFqHDbqaA",
+    "raw_bytes": 1423876,
+    "raw_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_clips_v01/P5_02a_lite8s_t02_raw.mp4",
+    "raw_sha256": "0be8d29e94be13df9840b1f947cdcddd8228efe7b70dc5599301d8c8d240b031",
+    "reservation_id": "HOS011_J7005_STEP2_BB_7",
+    "review_status": "PENDING_NON_MAKER_STEP2_BATCH_B_CHECK",
+    "route_ruling": "J7004 Chief ruling (24 Dec 2026) + CHIEF_RULING_RECOVERY_v01.md Step 2 Batch B",
+    "row_id": "P5:02a",
+    "start_still_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J6855_start_stills_v01/P5_02a_start_t2.png",
+    "start_still_sha256": "a123d7ffa261e35b16ab88d65359b216b2e3fe0148ba5825b4c4f41b0659fa89",
+    "state_tag": "t02",
+    "step": "recovery_step2_veo_lite",
+    "still_source": "J6907 kept still",
+    "suggested_filename": "Men_in_lecture_hall_watching_3252fc15.mp4",
+    "take": "t02",
+    "technical": {
+      "aspect_ratio": 1.7778,
+      "codec": "h264",
+      "decode_ok": true,
+      "duration_s": 8.0,
+      "height": 720,
+      "nb_frames_counted": 192,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "24/1",
+      "raw_audio_streams": 1,
+      "silent_audio_streams": 0,
+      "silent_bytes": 1270930,
+      "silent_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_clips_v01/P5_02a_lite8s_t02_silent.mp4",
+      "silent_sha256": "4b3c382d5fde46d2a04dbe0e7ea59f7257502caec01c48b562cbca81e54a1d42",
+      "width": 1280
+    },
+    "tile_thumb_src": "https://flow.google.com/asb/AEOJRHfmuaoNHJ-BtGRvF9HTMs01zxD2yrcHU6bsP-_6rWXHh2eNsZLwkzl7KAwD3N4Hq61CkT4b5VS8-57Y-DkNRUAMGGkF2yHWiGGxjzw65pm1IE4rJGkWJshTuV6nsdew7dSgd7Tt88r3JosL_G0YTmCD511KYeRYsyFqHDbqaA",
+    "ui": {
+      "account_sha256": "81a01c9d841483f444008cd69e98b26019e032ed75b5e33e17409a76c6525ce9",
+      "aspects": [
+        "16:9"
+      ],
+      "balances": [
+        7980
+      ],
+      "create_count": 1,
+      "durations": [
+        "8s"
+      ],
+      "entitlement_read_at": "2026-12-24T14:45:56+00:00",
+      "host": "flow.google.com",
+      "model_choices": [
+        "Omni 1.2 Flash",
+        "Veo 3.1 - Lite"
+      ],
+      "models": [
+        "Veo 3.1 - Lite"
+      ],
+      "outputs": [
+        "x1"
+      ],
+      "pill": "Veo 3.1 - Lite crop_16_9 8s x1",
+      "prices": [
+        "Generating will use 5 credits"
+      ],
+      "ultra": true
+    },
+    "why": "Step-2 recovery after Batch 4 FIX (interior glass vessel morph under push-in); J7004 Chief ruling (24 Dec 2026) + CHIEF_RULING_RECOVERY_v01.md Step 2 Batch B"
+  },
+  {
+    "at_utc": "2026-12-24T14:47:19+00:00",
+    "attached_frame": {
+      "approved_sha256": "d2ebcf13f634972ef3c9f102df5a1100a659bd0b156e356baf8ac4d3408566ab",
+      "attached_size": [
+        1376,
+        768
+      ],
+      "attached_src": "https://flow.google.com/asb/AEOJRHc0SEN9u49pPm63hWXhHS7TRVZTKLX3MSeWmJQ6qSMHwTiicyE0Z7lhAmsMbQRCcjJ-is1HHIfsFtkomnz21s4Ujg82-hrRPQNVh7IYXeI1vF-0FBOSRjgdkXq41lNxZ1QHdkbz_DMcZrfnP4-D-JeFZMgCgXVp_yHeubaMYQ=s1600-rw",
+      "end_empty": true,
+      "pixel_distance": 0.322
+    },
+    "attempt": 1,
+    "balance_after": 7970,
+    "balance_before": 7975,
+    "batch": "Batch B",
+    "camera": "locked-off",
+    "charge_id": "HOS:011:J5668:P5:02b:t01",
+    "chat_url": "https://flow.google.com/project/50cd9bba-f890-4aaa-b37d-b7129beda0d3/chat/281a9ba0-f0f5-4195-a68b-bb7ead89dc15",
+    "completed_at_utc": "2026-12-24T14:48:22+00:00",
+    "credits_debited": 5,
+    "credits_expected": 5,
+    "elapsed_s": 60.6,
+    "film": "011",
+    "harvest_method": "context_menu_720p_original",
+    "job": "J7005",
+    "kind": "video_clip",
+    "maker": "gemini",
+    "outcome": "HARVESTED",
+    "parent_job": "J5668",
+    "part": "05",
+    "prompt": "Stylised 3D animated historical scene, painterly lighting, rich period wood, brass and glass textures. A calm tiered wooden lecture hall with warm even indoor lighting on the wooden benches and rows of seated men in dark coats. A man in a cream shirt lies quietly awake under a cream sheet on a wooden table, head resting on two pillows, eyes open looking calmly up with a gentle closed-mouth smile. Beside him, a young dark-haired man in a dark coat holds the small dark wooden spool steady in his hand, and a tall balding man with grey side-whiskers in a black frock coat leans gently forward looking warmly down at the man on the table; everyone keeps closed mouths and fixed hands. On the small wooden table at left, the solid closed glass vessel with its dark wooden top and dark coiled tube stays completely rigid and unchanging inside and out; the seated men behind stay motionless. Locked-off camera. Preserve the supplied composition and object identities throughout; no new objects or writing. Silent.",
+    "prompt_sha256": "8534df035b1d2844511d78ca85b3582b27393b5b16fa27bdd62099eb03d72fac",
+    "provider_video_src": "https://flow.google.com/asb/AEOJRHcSEOrmkRKEvMjgtjb2ldu3R4oZ3FzufVd8V9tfFh0TO2SDSrCn4gU2LI1nzqRuc7Ufq3mB8XxmzXPkdUPaPy26a56lOKsVyKpYmL09jv8Xb53yuXRqBWvIi9fd8Z4PRFO7ApAqXzPkJZFV-7amV5zmbpF4r-rclVvVL_Yj",
+    "raw_bytes": 1190526,
+    "raw_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_clips_v01/P5_02b_lite8s_t01_raw.mp4",
+    "raw_sha256": "8d5c3a9877216deb1bd1c629269d1fe7a1a4a91c5deaba6215a0117c98d3880a",
+    "reservation_id": "HOS011_J7005_STEP2_BB_7",
+    "review_status": "PENDING_NON_MAKER_STEP2_BATCH_B_CHECK",
+    "route_ruling": "J7004 Chief ruling (24 Dec 2026) + CHIEF_RULING_RECOVERY_v01.md Step 2 Batch B",
+    "row_id": "P5:02b",
+    "start_still_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J6855_start_stills_v01/P5_02b_start_t3.png",
+    "start_still_sha256": "d2ebcf13f634972ef3c9f102df5a1100a659bd0b156e356baf8ac4d3408566ab",
+    "state_tag": "t01",
+    "step": "recovery_step2_veo_lite",
+    "still_source": "J6946 kept take-3 still (HOS PR #1302)",
+    "suggested_filename": "Men_observing_historical_medical\u2026_c1729303.mp4",
+    "take": "t01",
+    "technical": {
+      "aspect_ratio": 1.7778,
+      "codec": "h264",
+      "decode_ok": true,
+      "duration_s": 8.0,
+      "height": 720,
+      "nb_frames_counted": 192,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "24/1",
+      "raw_audio_streams": 1,
+      "silent_audio_streams": 0,
+      "silent_bytes": 1037499,
+      "silent_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_clips_v01/P5_02b_lite8s_t01_silent.mp4",
+      "silent_sha256": "ee19518b7a6a83aa48b24546e4be64d993de4704d32446d551b563f98420e82c",
+      "width": 1280
+    },
+    "tile_thumb_src": "https://flow.google.com/asb/AEOJRHcSEOrmkRKEvMjgtjb2ldu3R4oZ3FzufVd8V9tfFh0TO2SDSrCn4gU2LI1nzqRuc7Ufq3mB8XxmzXPkdUPaPy26a56lOKsVyKpYmL09jv8Xb53yuXRqBWvIi9fd8Z4PRFO7ApAqXzPkJZFV-7amV5zmbpF4r-rclVvVL_Yj",
+    "ui": {
+      "account_sha256": "81a01c9d841483f444008cd69e98b26019e032ed75b5e33e17409a76c6525ce9",
+      "aspects": [
+        "16:9"
+      ],
+      "balances": [
+        7975
+      ],
+      "create_count": 1,
+      "durations": [
+        "8s"
+      ],
+      "entitlement_read_at": "2026-12-24T14:47:18+00:00",
+      "host": "flow.google.com",
+      "model_choices": [
+        "Omni 1.2 Flash",
+        "Veo 3.1 - Lite"
+      ],
+      "models": [
+        "Veo 3.1 - Lite"
+      ],
+      "outputs": [
+        "x1"
+      ],
+      "pill": "Veo 3.1 - Lite crop_16_9 8s x1",
+      "prices": [
+        "Generating will use 5 credits"
+      ],
+      "ultra": true
+    },
+    "why": "Step-2 Batch B first Lite take after J6946 still KEEP; J7004 Chief ruling (24 Dec 2026) + CHIEF_RULING_RECOVERY_v01.md Step 2 Batch B"
+  },
+  {
+    "at_utc": "2026-12-24T14:48:45+00:00",
+    "attached_frame": {
+      "approved_sha256": "aba1d53157cc362a9b7b5a2c1dfb93b3718695ad37313dc358d5ee6e527bbf2e",
+      "attached_size": [
+        1376,
+        768
+      ],
+      "attached_src": "https://flow.google.com/asb/AEOJRHd4cptc6Ws36Q1TtdEYITWbvGRGkb8suV3oVKzGMpMjI_qELgpR3U5am2Kn8Cnj1hLjSJsWZD1ydPs3JKWXNGsdZgMAhAWrC5lUeoID6fY8Ug43miI2dl9Qo3FmfxUZBCbCdc2RimHbP06P3KC9Z2j_4ZfA6L_TKUWLzTw7=s1600-rw",
+      "end_empty": true,
+      "pixel_distance": 0.3572
+    },
+    "attempt": 2,
+    "balance_after": 7965,
+    "balance_before": 7970,
+    "batch": "Batch B",
+    "camera": "locked-off",
+    "charge_id": "HOS:011:J5668:P5:03b:t02",
+    "chat_url": "https://flow.google.com/project/50cd9bba-f890-4aaa-b37d-b7129beda0d3/chat/25d92ed8-54d0-4dae-b510-7d054e87e812",
+    "completed_at_utc": "2026-12-24T14:49:53+00:00",
+    "credits_debited": 5,
+    "credits_expected": 5,
+    "elapsed_s": 65.1,
+    "film": "011",
+    "harvest_method": "context_menu_720p_original",
+    "job": "J7005",
+    "kind": "video_clip",
+    "maker": "gemini",
+    "outcome": "HARVESTED",
+    "parent_job": "J5668",
+    "part": "05",
+    "prompt": "Stylised 3D animated historical scene, painterly lighting, rich period wood, brass and glass textures. A calm tiered wooden lecture hall with warm even indoor lighting on the wooden benches and rows of seated men in dark coats. A tall balding man with grey side-whiskers in a black frock coat stands completely still with one hand held out motionless toward a small wooden table, holding his calm confident expression steady without speaking or moving his jaw or wrist. On the small wooden table stands a solid closed glass vessel with its dark wooden top, dark coiled tube and dark wooden spool, completely rigid and unchanging inside and out; the brass tools and folded cloths on the wooden table behind stay motionless, and the seated men behind stay still in place. Locked-off camera. Preserve the supplied composition and object identities throughout; no new objects or writing. Silent.",
+    "prompt_sha256": "4c1802a4d72f1e7ff25d2a151d106c76090f8dfdb475fd8e0ef9c604e9126c2f",
+    "provider_video_src": "https://flow.google.com/asb/AEOJRHdPQp_JthkEnk4cF7_EaVz0OxJa6VE86XkJAeeTIDY8eoj-BblOhGZY9qUOTPIxuDCfoKZyrVVfz80ngeB2vvK_rnd6Krci5db0XbpBMXiK9otpwRpHxcVeVIG72adeyOqNiltPjNBJXvzrAR9tV20zOo46iJEaC0AFJiLB",
+    "raw_bytes": 1218914,
+    "raw_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_clips_v01/P5_03b_lite8s_t02_raw.mp4",
+    "raw_sha256": "d60077b66227b39d779f40d329a385803a8122939f058c6d6a2a3ef9fb205054",
+    "reservation_id": "HOS011_J7005_STEP2_BB_7",
+    "review_status": "PENDING_NON_MAKER_STEP2_BATCH_B_CHECK",
+    "route_ruling": "J7004 Chief ruling (24 Dec 2026) + CHIEF_RULING_RECOVERY_v01.md Step 2 Batch B",
+    "row_id": "P5:03b",
+    "start_still_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J6855_start_stills_v01/P5_03b_start_t1.png",
+    "start_still_sha256": "aba1d53157cc362a9b7b5a2c1dfb93b3718695ad37313dc358d5ee6e527bbf2e",
+    "state_tag": "t02",
+    "step": "recovery_step2_veo_lite",
+    "still_source": "J6907 kept still",
+    "suggested_filename": "Man_lecturing_in_wooden_hall_18dddc43.mp4",
+    "take": "t02",
+    "technical": {
+      "aspect_ratio": 1.7778,
+      "codec": "h264",
+      "decode_ok": true,
+      "duration_s": 8.0,
+      "height": 720,
+      "nb_frames_counted": 192,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "24/1",
+      "raw_audio_streams": 0,
+      "silent_audio_streams": 0,
+      "silent_bytes": 1210749,
+      "silent_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_clips_v01/P5_03b_lite8s_t02_silent.mp4",
+      "silent_sha256": "ea94fba1ad84b58785f6019d3c7900f516e20792745b6b9723f2fa9850b77246",
+      "width": 1280
+    },
+    "tile_thumb_src": "https://flow.google.com/asb/AEOJRHdPQp_JthkEnk4cF7_EaVz0OxJa6VE86XkJAeeTIDY8eoj-BblOhGZY9qUOTPIxuDCfoKZyrVVfz80ngeB2vvK_rnd6Krci5db0XbpBMXiK9otpwRpHxcVeVIG72adeyOqNiltPjNBJXvzrAR9tV20zOo46iJEaC0AFJiLB",
+    "ui": {
+      "account_sha256": "81a01c9d841483f444008cd69e98b26019e032ed75b5e33e17409a76c6525ce9",
+      "aspects": [
+        "16:9"
+      ],
+      "balances": [
+        7970
+      ],
+      "create_count": 1,
+      "durations": [
+        "8s"
+      ],
+      "entitlement_read_at": "2026-12-24T14:48:44+00:00",
+      "host": "flow.google.com",
+      "model_choices": [
+        "Omni 1.2 Flash",
+        "Veo 3.1 - Lite"
+      ],
+      "models": [
+        "Veo 3.1 - Lite"
+      ],
+      "outputs": [
+        "x1"
+      ],
+      "pill": "Veo 3.1 - Lite crop_16_9 8s x1",
+      "prices": [
+        "Generating will use 5 credits"
+      ],
+      "ultra": true
+    },
+    "why": "Step-2 recovery after Batch 4 FIX (snow, wisps, mouth-close contradiction, wrist rotation); J7004 Chief ruling (24 Dec 2026) + CHIEF_RULING_RECOVERY_v01.md Step 2 Batch B"
+  },
+  {
+    "at_utc": "2026-12-24T14:50:15+00:00",
+    "attached_frame": {
+      "approved_sha256": "350389b341d3b7d99ffaa32f6eb96590ee67f9ceede8a15587438c68b9b0651e",
+      "attached_size": [
+        1376,
+        768
+      ],
+      "attached_src": "https://flow.google.com/asb/AEOJRHfFFb4lquZtWvepFnk0Z0c9qJzbmf04vfCxHLZNibdPoudxjE7uRshAunsS3Fup-WVLSXe1E3peKg28OgwlXyX5LAkCniKiAra1qeA9f-OxIIkc5gpsd9YWNE8-SfK8sG8QrCUDILR6oCfatgpvoj90QfOTj8O_T3uf-A3qUw=s1600-rw",
+      "end_empty": true,
+      "pixel_distance": 0.329
+    },
+    "attempt": 2,
+    "balance_after": 7960,
+    "balance_before": 7965,
+    "batch": "Batch B",
+    "camera": "locked-off",
+    "charge_id": "HOS:011:J5668:P5:04b:t02",
+    "chat_url": "https://flow.google.com/project/50cd9bba-f890-4aaa-b37d-b7129beda0d3/chat/3db656ce-4f9a-46a1-9277-7bb3dbdad852",
+    "completed_at_utc": "2026-12-24T14:51:10+00:00",
+    "credits_debited": 5,
+    "credits_expected": 5,
+    "elapsed_s": 52.2,
+    "film": "011",
+    "harvest_method": "context_menu_720p_original",
+    "job": "J7005",
+    "kind": "video_clip",
+    "maker": "gemini",
+    "outcome": "HARVESTED",
+    "parent_job": "J5668",
+    "part": "05",
+    "prompt": "Stylised 3D animated historical scene, painterly lighting, rich period wood, brass and glass textures. A quiet dim period dining room in the evening with patterned wallpaper, a framed dark portrait, warm wood panelling and a bare polished dark wooden tabletop holding only a single lit brass oil lamp with a steady calm flame. A dark-haired bearded man in a black evening coat and dark bow tie stands completely still behind the bare wooden table, holding up a small solid patterned glass bottle in his right hand and resting his left hand motionless on the bare dark wood. He keeps his gaze steady on the small glass bottle with a calm serious closed-mouth expression; his hands, the small glass bottle, the bare dark tabletop and the brass lamp stay completely motionless in their starting positions. Locked-off camera. Preserve the supplied composition and object identities throughout; no new objects or writing. Silent.",
+    "prompt_sha256": "58800fd329960eaf419577944881cc5a8ecff0b02916b903a0b378f3b1c7088f",
+    "provider_video_src": "https://flow.google.com/asb/AEOJRHf78FGPj-rAik-G-R1PA01PMrsgFLMmrV870ykZvraO0361d6IrJ0dtfF-XgFLU3hmuq2F6tzTLEoRZziv1PsJOHDgRHcpMOS_IVJgiDy3cJDE3O_hZpYF86KNf_YhMn9BIvjsf8Q8V0ArEVFjoLeysqLlMY_9scCMVFg5-",
+    "raw_bytes": 959779,
+    "raw_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_clips_v01/P5_04b_lite8s_t02_raw.mp4",
+    "raw_sha256": "6ae97613c4c5658fb4c584e939250194885f33eeb2bd87386bf434b8ccbd3fa8",
+    "reservation_id": "HOS011_J7005_STEP2_BB_7",
+    "review_status": "PENDING_NON_MAKER_STEP2_BATCH_B_CHECK",
+    "route_ruling": "J7004 Chief ruling (24 Dec 2026) + CHIEF_RULING_RECOVERY_v01.md Step 2 Batch B",
+    "row_id": "P5:04b",
+    "start_still_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_recovery_step1_stills_v01/P5_04b_start_rec_t1.png",
+    "start_still_sha256": "350389b341d3b7d99ffaa32f6eb96590ee67f9ceede8a15587438c68b9b0651e",
+    "state_tag": "t02",
+    "step": "recovery_step2_veo_lite",
+    "still_source": "J6997 kept Step-1 recovery still (table cleared)",
+    "suggested_filename": "Man_holding_glass_bottle_at_b11bcba6.mp4",
+    "take": "t02",
+    "technical": {
+      "aspect_ratio": 1.7778,
+      "codec": "h264",
+      "decode_ok": true,
+      "duration_s": 8.0,
+      "height": 720,
+      "nb_frames_counted": 192,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "24/1",
+      "raw_audio_streams": 0,
+      "silent_audio_streams": 0,
+      "silent_bytes": 951614,
+      "silent_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_clips_v01/P5_04b_lite8s_t02_silent.mp4",
+      "silent_sha256": "a9d9b312f415006bbb053bd6e95a5cabacca65fbff72b5defb3f4a737b6572bd",
+      "width": 1280
+    },
+    "tile_thumb_src": "https://flow.google.com/asb/AEOJRHf78FGPj-rAik-G-R1PA01PMrsgFLMmrV870ykZvraO0361d6IrJ0dtfF-XgFLU3hmuq2F6tzTLEoRZziv1PsJOHDgRHcpMOS_IVJgiDy3cJDE3O_hZpYF86KNf_YhMn9BIvjsf8Q8V0ArEVFjoLeysqLlMY_9scCMVFg5-",
+    "ui": {
+      "account_sha256": "81a01c9d841483f444008cd69e98b26019e032ed75b5e33e17409a76c6525ce9",
+      "aspects": [
+        "16:9"
+      ],
+      "balances": [
+        7965
+      ],
+      "create_count": 1,
+      "durations": [
+        "8s"
+      ],
+      "entitlement_read_at": "2026-12-24T14:50:14+00:00",
+      "host": "flow.google.com",
+      "model_choices": [
+        "Omni 1.2 Flash",
+        "Veo 3.1 - Lite"
+      ],
+      "models": [
+        "Veo 3.1 - Lite"
+      ],
+      "outputs": [
+        "x1"
+      ],
+      "pill": "Veo 3.1 - Lite crop_16_9 8s x1",
+      "prices": [
+        "Generating will use 5 credits"
+      ],
+      "ultra": true
+    },
+    "why": "Step-2 recovery with J6997 bare-table still after Batch 4 FIX (foreground glassware bokeh/morph); J7004 Chief ruling (24 Dec 2026) + CHIEF_RULING_RECOVERY_v01.md Step 2 Batch B"
+  },
+  {
+    "at_utc": "2026-12-24T14:51:33+00:00",
+    "attached_frame": {
+      "approved_sha256": "5f9d1ba7ad0c799dfe7765aaa58d64d0a938cd1e782b754e737b9891ab270446",
+      "attached_size": [
+        1376,
+        768
+      ],
+      "attached_src": "https://flow.google.com/asb/AEOJRHfsFCXJ9dtCkl7h9DEB-C99CfvEqBdiqWkCWFesYPvvQQDBNLvtlaMHHMjc19Wb9WuY6yXoFitBzQeG5wCiFwHheYFcMiJVjStaybX6A80FW51UVanaSesPNMbT8zRBtCKgLvzgq4MXZkVoIiN9fe89QRVTqZyKGNEUuCzOug=s1600-rw",
+      "end_empty": true,
+      "pixel_distance": 0.3576
+    },
+    "attempt": 2,
+    "balance_after": 7955,
+    "balance_before": 7960,
+    "batch": "Batch B",
+    "camera": "very slow push in",
+    "charge_id": "HOS:011:J5668:P5:07b:t02",
+    "chat_url": "https://flow.google.com/project/50cd9bba-f890-4aaa-b37d-b7129beda0d3/chat/50fd8df2-7f69-493e-b401-501479f8e9f8",
+    "completed_at_utc": "2026-12-24T14:52:32+00:00",
+    "credits_debited": 5,
+    "credits_expected": 5,
+    "elapsed_s": 56.3,
+    "film": "011",
+    "harvest_method": "context_menu_720p_original",
+    "job": "J7005",
+    "kind": "video_clip",
+    "maker": "gemini",
+    "outcome": "HARVESTED",
+    "parent_job": "J5668",
+    "part": "05",
+    "prompt": "Stylised 3D animated historical scene, painterly lighting, rich period wood, brass and glass textures. A quiet warm wooden apothecary counter in even indoor daylight with wooden shelves of plain blank glass bottles behind. Three brushed-silver metal cylinders with gold bands stand evenly spaced on the polished wood, each beside its small round silver lid and a curved green braided cord ending in a small brass-and-green cone resting flat on the tabletop. The three metal cylinders, three lids, three green braided cords and every plain blank bottle on the rear shelves stay completely rigid and motionless in their exact starting positions. Very slow push in. Preserve the supplied composition and object identities throughout; no new objects or writing. Silent.",
+    "prompt_sha256": "d8796fef54719c1f57f5cd5931679683021853208b782b14ba574c0cd582f58e",
+    "provider_video_src": "https://flow.google.com/asb/AEOJRHfNPCJSiyrxA_EQXoerLg4xS2rlha27igVOh0TYCdcuz3CAY-tgvbIzAbDvo6iYY9Jm16BfGBCEhJiNR6nb6Wdw9BQtnWniLhpAlwUKDrkWUsS8m3lCLkseBldoVk6dz-xh0YrAmDHlyIKbZSz_pQkoY99P5jfbZuvZfdwYzA",
+    "raw_bytes": 1693531,
+    "raw_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_clips_v01/P5_07b_lite8s_t02_raw.mp4",
+    "raw_sha256": "ca7b149b09f0692732d1bf332d92dfb880f369a0d1e9f24ca869537df87546e7",
+    "reservation_id": "HOS011_J7005_STEP2_BB_7",
+    "review_status": "PENDING_NON_MAKER_STEP2_BATCH_B_CHECK",
+    "route_ruling": "J7004 Chief ruling (24 Dec 2026) + CHIEF_RULING_RECOVERY_v01.md Step 2 Batch B",
+    "row_id": "P5:07b",
+    "start_still_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5895_guided_stills_v04/P5_07b_still_v04.png",
+    "start_still_sha256": "5f9d1ba7ad0c799dfe7765aaa58d64d0a938cd1e782b754e737b9891ab270446",
+    "state_tag": "t02",
+    "step": "recovery_step2_veo_lite",
+    "still_source": "J5895 kept still",
+    "suggested_filename": "Apothecary_counter_with_metal_cy\u2026_e9903bda.mp4",
+    "take": "t02",
+    "technical": {
+      "aspect_ratio": 1.7778,
+      "codec": "h264",
+      "decode_ok": true,
+      "duration_s": 8.0,
+      "height": 720,
+      "nb_frames_counted": 192,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "24/1",
+      "raw_audio_streams": 1,
+      "silent_audio_streams": 0,
+      "silent_bytes": 1540718,
+      "silent_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_clips_v01/P5_07b_lite8s_t02_silent.mp4",
+      "silent_sha256": "843d6352ac26c3a756d36d23c41cae35ef40c5a5098ddccf14517e5aeadcd240",
+      "width": 1280
+    },
+    "tile_thumb_src": "https://flow.google.com/asb/AEOJRHfNPCJSiyrxA_EQXoerLg4xS2rlha27igVOh0TYCdcuz3CAY-tgvbIzAbDvo6iYY9Jm16BfGBCEhJiNR6nb6Wdw9BQtnWniLhpAlwUKDrkWUsS8m3lCLkseBldoVk6dz-xh0YrAmDHlyIKbZSz_pQkoY99P5jfbZuvZfdwYzA",
+    "ui": {
+      "account_sha256": "81a01c9d841483f444008cd69e98b26019e032ed75b5e33e17409a76c6525ce9",
+      "aspects": [
+        "16:9"
+      ],
+      "balances": [
+        7960
+      ],
+      "create_count": 1,
+      "durations": [
+        "8s"
+      ],
+      "entitlement_read_at": "2026-12-24T14:51:32+00:00",
+      "host": "flow.google.com",
+      "model_choices": [
+        "Omni 1.2 Flash",
+        "Veo 3.1 - Lite"
+      ],
+      "models": [
+        "Veo 3.1 - Lite"
+      ],
+      "outputs": [
+        "x1"
+      ],
+      "pill": "Veo 3.1 - Lite crop_16_9 8s x1",
+      "prices": [
+        "Generating will use 5 credits"
+      ],
+      "ultra": true
+    },
+    "why": "Step-2 recovery after Batch 2 FIX (pan-right invented canisters, mask/CLEAR priming); J7004 Chief ruling (24 Dec 2026) + CHIEF_RULING_RECOVERY_v01.md Step 2 Batch B"
+  },
+  {
+    "at_utc": "2026-12-24T14:52:55+00:00",
+    "attached_frame": {
+      "approved_sha256": "1291d63baf9ba670c6b890e649b3a4dbe321343b8f1d9fb43476fbe192cdd8ce",
+      "attached_size": [
+        1376,
+        768
+      ],
+      "attached_src": "https://flow.google.com/asb/AEOJRHfnSO58b-6IMuRpGumym2qAVCPK310_8Vl0e16TTEVOft2ZW5psjbMSa56oNdWjJ77rfk2gx9XkhdXwIAlGgVKejh_cSulRKLxpXVb1oF5eElu_qedvf98VJW1zrOssSOQqBblMdmMqHKwhsNKr5nGiBuMNQspg9zGoLnNPlQ=s1600-rw",
+      "end_empty": true,
+      "pixel_distance": 0.3389
+    },
+    "attempt": 2,
+    "balance_after": 7950,
+    "balance_before": 7955,
+    "batch": "Batch B",
+    "camera": "very slow push in",
+    "charge_id": "HOS:011:J5668:P5:09a:t02",
+    "chat_url": "https://flow.google.com/project/50cd9bba-f890-4aaa-b37d-b7129beda0d3/chat/7b911707-b5c7-4c04-b81b-475b1b990d48",
+    "completed_at_utc": "2026-12-24T14:53:53+00:00",
+    "credits_debited": 5,
+    "credits_expected": 5,
+    "elapsed_s": 55.6,
+    "film": "011",
+    "harvest_method": "context_menu_720p_original",
+    "job": "J7005",
+    "kind": "video_clip",
+    "maker": "gemini",
+    "outcome": "HARVESTED",
+    "parent_job": "J5668",
+    "part": "05",
+    "prompt": "Stylised 3D animated historical scene, painterly lighting, rich period wood, brass and glass textures. A clean modern cream-and-grey hospital equipment console in a quiet evenly lit hospital room. The idle console features two white banded units with rotary knobs, a sealed vertical glass gauge panel with three coloured dials below, two small round gauges, a blank notepad, a flat metal tray, and still blue and white corrugated hoses draped neatly along the left side. Every part of the machine, every gauge indicator, dial, hose, notepad and tray stays completely fixed and motionless as a solid idle unit. Very slow push in. Preserve the supplied composition and object identities throughout; no new objects or writing. Silent.",
+    "prompt_sha256": "f9ee30c015924f403dcf465110138e93f8a383416d87a316b5f0749288117037",
+    "provider_video_src": "https://flow.google.com/asb/AEOJRHfiAu5A6zVZJ3DQv6qEwPXIJuap4gjblv7MtzSUja9sdMdgMrWRLE4DHdgX_YTCAy1Fn59KRS-KqwKdlxbGeEeOCO9s1-WviLO0ZFRXXspDKtM9tynMzygu9OqLOzeyt5jltStrcRV7GsJH-HwZl_xet7mNeOs8oHxQEmjA",
+    "raw_bytes": 1833619,
+    "raw_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_clips_v01/P5_09a_lite8s_t02_raw.mp4",
+    "raw_sha256": "43845e001e5df6a5cda83a574a849cc918a546f32b69672bbbb8c0b47513fb32",
+    "reservation_id": "HOS011_J7005_STEP2_BB_7",
+    "review_status": "PENDING_NON_MAKER_STEP2_BATCH_B_CHECK",
+    "route_ruling": "J7004 Chief ruling (24 Dec 2026) + CHIEF_RULING_RECOVERY_v01.md Step 2 Batch B",
+    "row_id": "P5:09a",
+    "start_still_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5718_corrected_starts_v02/P5_09a_start_v02.png",
+    "start_still_sha256": "1291d63baf9ba670c6b890e649b3a4dbe321343b8f1d9fb43476fbe192cdd8ce",
+    "state_tag": "t02",
+    "step": "recovery_step2_veo_lite",
+    "still_source": "J5718 kept still",
+    "suggested_filename": "Hospital_equipment_console_in_room_17058d73.mp4",
+    "take": "t02",
+    "technical": {
+      "aspect_ratio": 1.7778,
+      "codec": "h264",
+      "decode_ok": true,
+      "duration_s": 8.0,
+      "height": 720,
+      "nb_frames_counted": 192,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "24/1",
+      "raw_audio_streams": 1,
+      "silent_audio_streams": 0,
+      "silent_bytes": 1680910,
+      "silent_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_clips_v01/P5_09a_lite8s_t02_silent.mp4",
+      "silent_sha256": "a6d1ee9047b238b698e82eeee4fb9fa7879ff17ca5e1d7f7b781e8d20b2a7ae9",
+      "width": 1280
+    },
+    "tile_thumb_src": "https://flow.google.com/asb/AEOJRHfiAu5A6zVZJ3DQv6qEwPXIJuap4gjblv7MtzSUja9sdMdgMrWRLE4DHdgX_YTCAy1Fn59KRS-KqwKdlxbGeEeOCO9s1-WviLO0ZFRXXspDKtM9tynMzygu9OqLOzeyt5jltStrcRV7GsJH-HwZl_xet7mNeOs8oHxQEmjA",
+    "ui": {
+      "account_sha256": "81a01c9d841483f444008cd69e98b26019e032ed75b5e33e17409a76c6525ce9",
+      "aspects": [
+        "16:9"
+      ],
+      "balances": [
+        7955
+      ],
+      "create_count": 1,
+      "durations": [
+        "8s"
+      ],
+      "entitlement_read_at": "2026-12-24T14:52:54+00:00",
+      "host": "flow.google.com",
+      "model_choices": [
+        "Omni 1.2 Flash",
+        "Veo 3.1 - Lite"
+      ],
+      "models": [
+        "Veo 3.1 - Lite"
+      ],
+      "outputs": [
+        "x1"
+      ],
+      "pill": "Veo 3.1 - Lite crop_16_9 8s x1",
+      "prices": [
+        "Generating will use 5 credits"
+      ],
+      "ultra": true
+    },
+    "why": "Step-2 recovery after Batch 2 FIX (CLEAR/vaporiser/floats priming); J7004 Chief ruling (24 Dec 2026) + CHIEF_RULING_RECOVERY_v01.md Step 2 Batch B"
+  },
+  {
+    "at_utc": "2026-12-24T14:54:16+00:00",
+    "attached_frame": {
+      "approved_sha256": "a71a5f5ee127759ee24f42d31437fbb2b5b040f6855d5b4ecf42732b572a904d",
+      "attached_size": [
+        1376,
+        768
+      ],
+      "attached_src": "https://flow.google.com/asb/AEOJRHfPAJL1RUfswr_0HapLBTiFVOBk6Z1zLwScR8i7P1UiM_VHQ5FlqUM34mqPt2Sv8wTY3HKCLtafmU6z8ABoJ4nyohJgMKgzX1dsr5XvmIx8SdboyluBP44RQvnHZF1PhjZk5IfFrJiKyqZFbe79n59YRzGChvKIJDsrlC0ZDw=s1600-rw",
+      "end_empty": true,
+      "pixel_distance": 0.3518
+    },
+    "attempt": 2,
+    "balance_after": 7945,
+    "balance_before": 7950,
+    "batch": "Batch B",
+    "camera": "very slow push in",
+    "charge_id": "HOS:011:J5668:P5:15a:t02",
+    "chat_url": "https://flow.google.com/project/50cd9bba-f890-4aaa-b37d-b7129beda0d3/chat/289ee946-f593-469c-a83c-18b96566fa97",
+    "completed_at_utc": "2026-12-24T14:55:15+00:00",
+    "credits_debited": 5,
+    "credits_expected": 5,
+    "elapsed_s": 56.7,
+    "film": "011",
+    "harvest_method": "context_menu_720p_original",
+    "job": "J7005",
+    "kind": "video_clip",
+    "maker": "gemini",
+    "outcome": "HARVESTED",
+    "parent_job": "J5668",
+    "part": "05",
+    "prompt": "Stylised 3D animated historical scene, painterly lighting, rich period wood, brass and glass textures. A quiet wooden laboratory workbench in warm even indoor lighting with a rear shelf holding three plain blank glass bottles against a plastered wall. On the left stands a solid idle brass cylinder with a wooden handle beside a clear glass bottle of still liquid; in the centre rests a white enamel tray holding small steel instruments; on the right stands a tall brass microscope. Every brass, glass, steel and enamel object stays completely solid, idle and motionless on the wooden bench in its exact starting position. Very slow push in. Preserve the supplied composition and object identities throughout; no new objects or writing. Silent.",
+    "prompt_sha256": "4b4a1e14d705d226c909ed259bc197ae0d7f223c308f6af0aae70a1997788645",
+    "provider_video_src": "https://flow.google.com/asb/AEOJRHf0vuwy5OpbpcdqXqepJ8RwBXlcyrReocqfVFMtwmvOdIzG7idBbL-zlprmLxjZvu0cnqQcqq02-a3XplZZDg_mcFEov0IpsQ1EPrfYS84sEPZbT65zljap7vqlE5fcNekIMS9s0XAix6lRPdvCL6SQPbFIwulClCD3PEFJ",
+    "raw_bytes": 2020594,
+    "raw_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_clips_v01/P5_15a_lite8s_t02_raw.mp4",
+    "raw_sha256": "5e9107d69b930a80b7d276b13bf019920026670713b025e0af986e322fb78042",
+    "reservation_id": "HOS011_J7005_STEP2_BB_7",
+    "review_status": "PENDING_NON_MAKER_STEP2_BATCH_B_CHECK",
+    "route_ruling": "J7004 Chief ruling (24 Dec 2026) + CHIEF_RULING_RECOVERY_v01.md Step 2 Batch B",
+    "row_id": "P5:15a",
+    "start_still_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_recovery_step1_stills_v01/P5_15a_start_rec_t1.png",
+    "start_still_sha256": "a71a5f5ee127759ee24f42d31437fbb2b5b040f6855d5b4ecf42732b572a904d",
+    "state_tag": "t02",
+    "step": "recovery_step2_veo_lite",
+    "still_source": "J6997 kept Step-1 recovery still (idle apparatus, no cone)",
+    "suggested_filename": "Laboratory_workbench_with_scient\u2026_64a96661.mp4",
+    "take": "t02",
+    "technical": {
+      "aspect_ratio": 1.7778,
+      "codec": "h264",
+      "decode_ok": true,
+      "duration_s": 8.0,
+      "height": 720,
+      "nb_frames_counted": 192,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "24/1",
+      "raw_audio_streams": 1,
+      "silent_audio_streams": 0,
+      "silent_bytes": 1867665,
+      "silent_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_clips_v01/P5_15a_lite8s_t02_silent.mp4",
+      "silent_sha256": "3a496a0486a28c23c0d21715553237928b35e63e4522eee919e4de2ea56a7979",
+      "width": 1280
+    },
+    "tile_thumb_src": "https://flow.google.com/asb/AEOJRHf0vuwy5OpbpcdqXqepJ8RwBXlcyrReocqfVFMtwmvOdIzG7idBbL-zlprmLxjZvu0cnqQcqq02-a3XplZZDg_mcFEov0IpsQ1EPrfYS84sEPZbT65zljap7vqlE5fcNekIMS9s0XAix6lRPdvCL6SQPbFIwulClCD3PEFJ",
+    "ui": {
+      "account_sha256": "81a01c9d841483f444008cd69e98b26019e032ed75b5e33e17409a76c6525ce9",
+      "aspects": [
+        "16:9"
+      ],
+      "balances": [
+        7950
+      ],
+      "create_count": 1,
+      "durations": [
+        "8s"
+      ],
+      "entitlement_read_at": "2026-12-24T14:54:14+00:00",
+      "host": "flow.google.com",
+      "model_choices": [
+        "Omni 1.2 Flash",
+        "Veo 3.1 - Lite"
+      ],
+      "models": [
+        "Veo 3.1 - Lite"
+      ],
+      "outputs": [
+        "x1"
+      ],
+      "pill": "Veo 3.1 - Lite crop_16_9 8s x1",
+      "prices": [
+        "Generating will use 5 credits"
+      ],
+      "ultra": true
+    },
+    "why": "Step-2 recovery with J6997 idle-apparatus still after Batch 2 FIX (pre-painted cone reset + jet); J7004 Chief ruling (24 Dec 2026) + CHIEF_RULING_RECOVERY_v01.md Step 2 Batch B"
+  }
+]
