@@ -1,0 +1,100 @@
+{
+  "job": "J5678",
+  "film": "011",
+  "version": "v01",
+  "status": "dependency_hold_bounded_chief_scope_required",
+  "spend_authorized_here_gbp": 0,
+  "credits_authorized_here": 0,
+  "generation_authorized_here": false,
+  "missing_count": 7,
+  "optional_review_notes": [
+    "P1:01 (0.00-4.20 s) reuses J4643 KEEP P1_05a_t01.mp4 (Morton + two-necked glass globe w/ sponge + Abbott + Boston gallery). White-haired surgeon Warren is not visible beside Abbott in this clip; J5669/Chief may confirm whether P1_05a satisfies the <=5 s answer-image gate.",
+    "P1:06 (22.42-30.28 s) reuses J4643 KEEP P1_03a_t01.mp4 (Liston lecturing students + wooden tray, 0.00-7.86 s). Foreground has zero pocket watches; J4643 noted distant blurred gallery students held small objects/watches. Chief may optionally scope a replacement if strict zero-watch background is required."
+  ],
+  "missing_rows": [
+    {
+      "row_id": "P1:07a",
+      "in_s": 30.28,
+      "out_s": 34.3,
+      "duration_s": 4.02,
+      "vo_excerpt": "In October 1846, in a Boston hospital,",
+      "milestone": "Boston 1846 operating theatre establish",
+      "why_no_existing_cleared_asset": "Original P1:04a (Boston dome wide) is FIX_RECOMMENDED in J4643 (abrupt reframing jump at 2.00 s, luma jump 21.61) and superseded in J5668. No other cleared unused Boston operating-theatre wide shot exists on NAS.",
+      "required_visual_per_v06_and_j5667": "Wide establishing shot of tiered wooden Boston hospital operating theatre under domed skylight; doctors and observers seated quietly in tiers (not Rice 1859 'packed' crowd); warm daylight; no generated text, no Explorer."
+    },
+    {
+      "row_id": "P1:07b",
+      "in_s": 34.3,
+      "out_s": 38.67,
+      "duration_s": 4.37,
+      "vo_excerpt": "a dentist held a glass ether globe to a young man's mouth.",
+      "milestone": "Boston ether globe administration",
+      "why_no_existing_cleared_asset": "P1:05a is committed to P1:01 Answer Image (0.00-4.20 s); its remaining tail (4.20-8.00 s) is only 3.80 s < 4.37 s and shows the dentist lowering the globe away. Original P1:05b is FIX_RECOMMENDED (bottle pseudo-writing + visible white vapour) and superseded in J5668.",
+      "required_visual_per_v06_and_j5667": "Medium shot in Boston domed theatre: young Boston dentist holds J5667-checked period two-necked glass ether globe (amber sponges inside, valved mouthpiece, NO third neck, NO visible vapour, NO generated text) to seated young male patient's mouth."
+    },
+    {
+      "row_id": "P1:08",
+      "in_s": 38.67,
+      "out_s": 43.68,
+      "duration_s": 5.01,
+      "vo_excerpt": "The surgeon began, and afterwards the patient said he felt no pain.",
+      "milestone": "Initial skin-incision beat (patient calm, no flinch)",
+      "why_no_existing_cleared_asset": "Original P1:05b is FIX_RECOMMENDED (bottle writing + visible vapour) and superseded in J5668. Downstream P3:08a (neck procedure) is already committed to Part 03 (0.00-6.78 s of 8.00 s, only 1.22 s unused).",
+      "required_visual_per_v06_and_j5667": "White-haired senior surgeon in dark 1846 frock coat begins initial neck-procedure beat beside seated adult patient while patient remains calm without flinching (initial beat only, no gore/injury, no implied full-operation deep sleep, no generated text)."
+    },
+    {
+      "row_id": "P1:09",
+      "in_s": 43.68,
+      "out_s": 50.36,
+      "duration_s": 6.68,
+      "vo_excerpt": "Ether had been used in surgery before, but this time doctors and observers watched in public.",
+      "milestone": "Public medical observers in Boston tiers",
+      "why_no_existing_cleared_asset": "Original P1:04a is FIX (2.00 s jump), P1:07b is CHIEF_CHECK_REQUIRED (extra third neck on globe), and downstream P3:08b is committed to Part 03 (0.00-7.64 s of 8.00 s, only 0.36 s unused).",
+      "required_visual_per_v06_and_j5667": "Slow push along tiered wooden benches of Boston operating theatre showing period doctors and medical observers watching intently in daylight (non-packed, mouths closed, no generated writing on notebooks, no Explorer)."
+    },
+    {
+      "row_id": "P1:10",
+      "in_s": 50.36,
+      "out_s": 56.81,
+      "duration_s": 6.45,
+      "vo_excerpt": "Who deserved the credit? Rival claimants fought for years over who discovered anesthesia.",
+      "milestone": "Priority dispute foreshadow (VISUAL MUST 0:50)",
+      "why_no_existing_cleared_asset": "Original P1:06a is FIX_RECOMMENDED in J4643 (dense generated pseudo-writing on wax-sealed petitions and scroll) and superseded in J5668.",
+      "required_visual_per_v06_and_j5667": "Per script v06 VISUAL MUST 0:50: three framed period portraits hanging side by side on a dark wood-panelled wall, their faces still in shadow, a single candle flickering warmly below; zero generated writing or plaques."
+    },
+    {
+      "row_id": "P1:11",
+      "in_s": 56.81,
+      "out_s": 63.32,
+      "duration_s": 6.51,
+      "vo_excerpt": "Yet in 1846, the idea of nitrous oxide for surgical pain wasn't new.",
+      "milestone": "1846 -> 1800 nitrous oxide setup",
+      "why_no_existing_cleared_asset": "Original P1:07b (extra third neck, CHIEF_CHECK_REQUIRED) and P1:09a (notebook handwriting, FIX_RECOMMENDED) are unaccepted and superseded in J5668. No cleared unused 1800 oiled-silk gas-bag establishing shot exists on NAS.",
+      "required_visual_per_v06_and_j5667": "Candlelit 1800 laboratory table with Davy's period green oiled-silk gas bag and wooden mouthpiece beside a glass pneumatic flask (no modern rubber balloon, no visible vapour, no generated writing)."
+    },
+    {
+      "row_id": "P1:13",
+      "in_s": 66.8,
+      "out_s": 72.88,
+      "duration_s": 6.08,
+      "vo_excerpt": "And the strange thing is, the answer had already been written down nearly fifty years earlier.",
+      "milestone": "Retained Davy bridge into Part 02 (ends 72.84 s; splice 72.88 s)",
+      "why_no_existing_cleared_asset": "Original P1:09c is FIX_RECOMMENDED in J4643 (open chemistry book has dense generated diagram annotations/pseudo-writing) and superseded in J5668.",
+      "required_visual_per_v06_and_j5667": "Per script v06 VISUAL MUST 1:05: a goose-quill pen resting on a closed or blank-cream-page leather-bound 1800 notebook beside a brass candlestick in warm candlelight; slow push-in; strictly zero generated handwriting or printed letters."
+    }
+  ],
+  "candidate_chief_routes_zero_authorized_here": [
+    {
+      "route": "A_flow_veo_lite_7_rows",
+      "description": "Generate 7 new start stills (0 cr Nano Banana 2) + 7 Veo 3.1 - Lite 8s takes (35 cr total at 5 cr/take, or 0 cr on Veo 3.1 - Lite [Lower Priority]), with non-maker visual QA.",
+      "estimated_credits": 35,
+      "gbp": 0
+    },
+    {
+      "route": "B_kept_still_2cut_slow_push_7_rows",
+      "description": "Generate 7 new start stills (0 cr Nano Banana 2), non-maker KEEP review, then build 2-cut 1920x1080 30 fps slow-push plates (matching J5668 Step 3 ruling, 0 Flow video credits).",
+      "estimated_credits": 0,
+      "gbp": 0
+    }
+  ]
+}

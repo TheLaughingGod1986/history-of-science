@@ -1,0 +1,73 @@
+{
+  "job": "J5678",
+  "version": "v02",
+  "status": "verified_derivative_vo_tools_only",
+  "perception_note": "Tools/PCM/ffprobe/ffmpeg verification only; no listening claim. Ben retains final sound watch (notably 'earlier' at ~72.88 s / 1:13).",
+  "inputs": {
+    "original_vo_wav": {
+      "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/02_Voiceover/hos_011_vo_v01.wav",
+      "bytes": 102282318,
+      "sha256": "d873f1d0c9158087fd61ce0b9f53de985055d778cd58b8df70c67c0701300ae2",
+      "frames": 25570560,
+      "duration_s": 532.72,
+      "immutable_verified": true,
+      "loudness": {
+        "integrated_lufs": -19.6,
+        "lra_lu": 4.7
+      }
+    },
+    "accepted_take02_wav": {
+      "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/02_Voiceover/J5702/hos_011_opening_j5702_take02.wav",
+      "bytes": 13993038,
+      "sha256": "c75ed10af4fd3e480ed797142fb034be160414623c2ad6fcf4587c2f53728204",
+      "frames": 3498240,
+      "duration_s": 72.88,
+      "acceptance_ref": "Chief (claude, 13 Dec 04:55Z) jobs/reviews/J5705/CHIEF_DISPOSITION.md (J5677 done)"
+    }
+  },
+  "derivative_vo_wav": {
+    "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/02_Voiceover/J5678/hos_011_vo_v02_j5678.wav",
+    "bytes": 99609644,
+    "sha256": "abb6d94bf8ac8755418b96290a7883f84dfb815885046d8297431e6040c7fbad",
+    "sample_rate_hz": 48000,
+    "channels": 2,
+    "sample_width_bytes": 2,
+    "frames": 24902400,
+    "duration_s": 518.8,
+    "loudness": {
+      "integrated_lufs": -19.5,
+      "lra_lu": 4.8
+    }
+  },
+  "boundary_verification": {
+    "original_part01_end_s": 86.8,
+    "original_part01_end_frame": 4166400,
+    "new_part01_duration_s": 72.88,
+    "new_part01_frames": 3498240,
+    "delta_s": -13.92,
+    "head_unchanged_frames": 3495840,
+    "qsin_micro_fade_frames": 2400,
+    "qsin_micro_fade_ms": 50.0,
+    "take02_last_50ms_before_dbfs": -35.61,
+    "deriv_last_50ms_after_dbfs": -38.47,
+    "join_last_sample_lr": [
+      0,
+      0
+    ],
+    "downstream_tail_frames": 21404160,
+    "downstream_tail_duration_s": 445.92,
+    "downstream_tail_pcm_sha256": "12a4bb119b4f7e4bfea837ea662ebfb01ef81e587a1c1973a7f85bcec78dd5e4",
+    "downstream_tail_byte_identical": true,
+    "original_inter_chapter_digital_zero_frames": 33600,
+    "original_inter_chapter_digital_zero_s": 0.7,
+    "inter_chapter_gap_preserved": true
+  },
+  "milestones_take02_scribe": {
+    "question_pain_end_s": 3.88,
+    "promise_notice_end_s": 9.92,
+    "stakes_speed_end_s": 22.14,
+    "first_fact_possible_end_s": 29.88,
+    "last_word_earlier_end_s": 72.84
+  },
+  "all_checks_pass": true
+}

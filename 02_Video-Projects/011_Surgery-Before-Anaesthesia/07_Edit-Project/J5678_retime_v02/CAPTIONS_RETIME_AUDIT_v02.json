@@ -1,0 +1,28 @@
+{
+  "job": "J5678",
+  "file": "07_Edit-Project/J5678_retime_v02/captions_v02_j5678.srt",
+  "sha256": "c5100f27e31429fbf3d5864499d1d5c71b44e9d04c7a4be89914b718adcf3104",
+  "opening_cues_take02": 27,
+  "boundary_straddling_cue_resolved": {
+    "original_window_s": [
+      85.4,
+      88.9
+    ],
+    "original_text": "nearly fifty years earlier. In 1800 in",
+    "part02_first_word_orig_s": 87.6,
+    "retimed_part02_cue": {
+      "start_s": 73.68,
+      "end_s": 74.98,
+      "text": "In 1800 in"
+    }
+  },
+  "downstream_cues_shifted": 159,
+  "original_cues_total": 193,
+  "original_opening_cues_replaced": 35,
+  "combined_cues_total": 186,
+  "unresolved_straddling_cues": 0,
+  "overlaps": 0,
+  "last_opening_end_s": 72.84,
+  "first_downstream_start_s": 73.68,
+  "last_cue_end_s": 518.76
+}

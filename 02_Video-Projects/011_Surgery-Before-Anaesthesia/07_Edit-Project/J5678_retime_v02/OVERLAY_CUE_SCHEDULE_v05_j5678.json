@@ -1,0 +1,3366 @@
+{
+  "job": "J5678",
+  "version": "v05_j5678",
+  "supersedes": "OVERLAY_CUE_SCHEDULE_v04.json",
+  "timing_status": "retimed_to_accepted_take02_delta_-13.92s_requires_j5669_acceptance",
+  "delta_s": -13.92,
+  "film_end_s": 521.38,
+  "spend_gbp": 0,
+  "credits_used": 0,
+  "reveal_rule": "in_s >= start of last anchor word and >= 5.00 s; strictly one label/credit at a time",
+  "checks": {
+    "unified_overlaps": 0,
+    "external_overlaps": 0,
+    "baked_overlaps": 0,
+    "duplicate_external_render_paths": 0,
+    "no_card_before_its_last_word": true,
+    "no_label_before_5s": true,
+    "max_external_card_s": 3.2,
+    "wellcome_archive_credits_on_screen_count": 6,
+    "held_unlicensed_portraits_count": 7,
+    "long_who_vs_march_1842_gap_s": 0.1,
+    "snow_l0058154_credit_on_screen": true,
+    "ether_dome_google_art_project_reconciled": true,
+    "liston_who_moved_to_first_mention_p1_06": true
+  },
+  "external_overlays": [
+    {
+      "layer": "external_overlay",
+      "render_path": "external_overlay",
+      "row_id": "P1:03",
+      "actual_row_id": "P1:03",
+      "kind": "when",
+      "text": "Before 1846",
+      "anchor_text": "Before 1846",
+      "spoken_in_s": 11.3,
+      "in_s": 11.3,
+      "out_s": 13.3,
+      "status": "scheduled"
+    },
+    {
+      "layer": "external_overlay",
+      "render_path": "external_overlay",
+      "row_id": "P1:04",
+      "actual_row_id": "P1:04",
+      "kind": "label",
+      "text": "AWAKE",
+      "anchor_text": "awake,",
+      "spoken_in_s": 15.26,
+      "in_s": 15.26,
+      "out_s": 17.26,
+      "status": "scheduled"
+    },
+    {
+      "layer": "external_overlay",
+      "render_path": "external_overlay",
+      "row_id": "P1:05",
+      "actual_row_id": "P1:05",
+      "kind": "label",
+      "text": "SPEED",
+      "anchor_text": "Speed.",
+      "spoken_in_s": 21.66,
+      "in_s": 21.66,
+      "out_s": 23.26,
+      "status": "scheduled",
+      "note": "Trimmed to 1.60 s so Robert Liston WHO at 23.88 s clears with 0.62 s margin."
+    },
+    {
+      "layer": "external_overlay",
+      "render_path": "external_overlay",
+      "row_id": "P1:06",
+      "actual_row_id": "P1:06",
+      "kind": "who",
+      "text": "Robert Liston (1794\u20131847) \u2014 London surgeon",
+      "anchor_text": "Robert Liston",
+      "spoken_in_s": 23.88,
+      "in_s": 23.88,
+      "out_s": 27.08,
+      "status": "scheduled",
+      "reconciliation": "Moved from P5:02a (old 371.80 s) to P1:06 (23.88 s) because v06 names Robert Liston at first mention in Part 01; later Part 05 mention carries no duplicate WHO card."
+    },
+    {
+      "layer": "external_overlay",
+      "render_path": "external_overlay",
+      "row_id": "P1:07a",
+      "actual_row_id": "P1:07a",
+      "kind": "when",
+      "text": "October 1846",
+      "anchor_text": "October 1846,",
+      "spoken_in_s": 31.62,
+      "in_s": 31.62,
+      "out_s": 33.62,
+      "status": "scheduled",
+      "note": "Day '16' is not spoken in Part 01; '16 October 1846' stays scheduled in Part 03 where spoken."
+    },
+    {
+      "layer": "external_overlay",
+      "render_path": "external_overlay",
+      "row_id": "P1:07b",
+      "actual_row_id": "P1:07b",
+      "kind": "label",
+      "text": "GLASS ETHER GLOBE",
+      "anchor_text": "glass ether globe",
+      "spoken_in_s": 36.54,
+      "in_s": 36.54,
+      "out_s": 38.54,
+      "status": "scheduled"
+    },
+    {
+      "layer": "external_overlay",
+      "render_path": "external_overlay",
+      "row_id": "P1:09",
+      "actual_row_id": "P1:09",
+      "kind": "label",
+      "text": "ETHER",
+      "anchor_text": "Ether",
+      "spoken_in_s": 44.18,
+      "in_s": 44.18,
+      "out_s": 46.18,
+      "status": "scheduled"
+    },
+    {
+      "layer": "external_overlay",
+      "render_path": "external_overlay",
+      "row_id": "P1:10",
+      "actual_row_id": "P1:10",
+      "kind": "label",
+      "text": "RIVAL CLAIMANTS",
+      "anchor_text": "Rival claimants",
+      "spoken_in_s": 53.0,
+      "in_s": 53.0,
+      "out_s": 55.0,
+      "status": "scheduled"
+    },
+    {
+      "layer": "external_overlay",
+      "render_path": "external_overlay",
+      "row_id": "P1:11",
+      "actual_row_id": "P1:11",
+      "kind": "label",
+      "text": "NITROUS OXIDE",
+      "anchor_text": "nitrous oxide",
+      "spoken_in_s": 60.48,
+      "in_s": 60.48,
+      "out_s": 62.48,
+      "status": "scheduled"
+    },
+    {
+      "layer": "external_overlay",
+      "render_path": "external_overlay",
+      "row_id": "P2:02a",
+      "kind": "when",
+      "planned_text": "Bristol, 1800",
+      "text": "Bristol, 1800",
+      "anchor_text": "1800 in Bristol,",
+      "word_indices": [
+        235,
+        236,
+        237
+      ],
+      "raw_stt_indices": [
+        470,
+        472,
+        474
+      ],
+      "spoken_in_s": 75.02,
+      "in_s": 75.02,
+      "evidence_end_s": 75.52,
+      "row_window_s": [
+        75.85,
+        81.28
+      ],
+      "status": "scheduled",
+      "note": "Spoken phrase. Card starts on its last anchor word.",
+      "actual_row_id": "P2:01_card_p02",
+      "reconciliation": "Follows spoken word timing without changing J2659 row boundaries.",
+      "out_s": 77.02,
+      "old_in_s": 88.94,
+      "old_out_s": 90.94
+    },
+    {
+      "layer": "external_overlay",
+      "render_path": "external_overlay",
+      "row_id": "P2:02a",
+      "kind": "who",
+      "planned_text": "Humphry Davy (1778\u20131829) \u2014 Bristol chemist",
+      "text": "Humphry Davy (1778\u20131829) \u2014 Bristol chemist",
+      "anchor_text": "Humphry Davy",
+      "word_indices": [
+        242,
+        243
+      ],
+      "raw_stt_indices": [
+        484,
+        486
+      ],
+      "spoken_in_s": 77.66,
+      "in_s": 77.66,
+      "evidence_end_s": 78.14,
+      "row_window_s": [
+        75.85,
+        81.28
+      ],
+      "status": "scheduled",
+      "note": "Spoken phrase. Card starts on its last anchor word.",
+      "actual_row_id": "P2:02a",
+      "out_s": 80.86,
+      "old_in_s": 91.58,
+      "old_out_s": 94.78
+    },
+    {
+      "layer": "external_overlay",
+      "render_path": "external_overlay",
+      "row_id": "P2:06a",
+      "kind": "when",
+      "planned_text": "The next morning",
+      "text": "The next morning",
+      "anchor_text": "next morning.",
+      "word_indices": [
+        352,
+        353
+      ],
+      "raw_stt_indices": [
+        704,
+        706
+      ],
+      "spoken_in_s": 127.32,
+      "in_s": 127.32,
+      "evidence_end_s": 127.78,
+      "row_window_s": [
+        119.38,
+        125.6
+      ],
+      "status": "scheduled",
+      "note": "Spoken phrase. Card starts on its last anchor word.",
+      "actual_row_id": "P2:07a",
+      "reconciliation": "Follows spoken word timing without changing J2659 row boundaries.",
+      "out_s": 129.32,
+      "old_in_s": 141.24,
+      "old_out_s": 143.24
+    },
+    {
+      "layer": "external_overlay",
+      "render_path": "external_overlay",
+      "row_id": "P2:07a",
+      "kind": "who",
+      "planned_text": "Crawford Long (1815\u20131878) \u2014 Georgia physician",
+      "text": "Crawford Long (1815\u20131878) \u2014 Georgia physician",
+      "anchor_text": "Crawford Long",
+      "word_indices": [
+        364,
+        365
+      ],
+      "raw_stt_indices": [
+        728,
+        730
+      ],
+      "spoken_in_s": 132.48,
+      "in_s": 132.48,
+      "evidence_end_s": 132.78,
+      "row_window_s": [
+        125.6,
+        133.58
+      ],
+      "status": "scheduled",
+      "note": "Spoken phrase. Card starts on its last anchor word.",
+      "actual_row_id": "P2:07a",
+      "out_s": 135.68,
+      "old_in_s": 146.4,
+      "old_out_s": 149.6
+    },
+    {
+      "layer": "external_overlay",
+      "render_path": "external_overlay",
+      "row_id": "P3:02a",
+      "kind": "who",
+      "planned_text": "Horace Wells (1815\u20131848) \u2014 Connecticut dentist",
+      "text": "Horace Wells (1815\u20131848) \u2014 Connecticut dentist",
+      "anchor_text": "Horace Wells",
+      "word_indices": [
+        437,
+        438
+      ],
+      "raw_stt_indices": [
+        874,
+        876
+      ],
+      "spoken_in_s": 165.72,
+      "in_s": 165.72,
+      "evidence_end_s": 166.26,
+      "row_window_s": [
+        164.16,
+        170.68
+      ],
+      "status": "scheduled",
+      "note": "Spoken phrase. Card starts on its last anchor word.",
+      "actual_row_id": "P3:02a",
+      "out_s": 168.92,
+      "old_in_s": 179.64,
+      "old_out_s": 182.84
+    },
+    {
+      "layer": "external_overlay",
+      "render_path": "external_overlay",
+      "row_id": "P3:03a",
+      "kind": "when",
+      "planned_text": "11 December 1844 (the next day)",
+      "text": "The next day",
+      "anchor_text": "The next day,",
+      "word_indices": [
+        447,
+        448,
+        449
+      ],
+      "raw_stt_indices": [
+        894,
+        896,
+        898
+      ],
+      "spoken_in_s": 171.08,
+      "in_s": 171.08,
+      "evidence_end_s": 171.3,
+      "row_window_s": [
+        170.68,
+        176.58
+      ],
+      "status": "scheduled",
+      "note": "Spoken phrase. Card starts on its last anchor word.",
+      "actual_row_id": "P3:03a",
+      "out_s": 173.08,
+      "old_in_s": 185.0,
+      "old_out_s": 187.0
+    },
+    {
+      "layer": "external_overlay",
+      "render_path": "external_overlay",
+      "row_id": "P3:05a",
+      "kind": "who",
+      "planned_text": "William T. G. Morton (1819\u20131868) \u2014 Boston dentist",
+      "text": "William T. G. Morton (1819\u20131868) \u2014 Boston dentist",
+      "anchor_text": "William Morton,",
+      "word_indices": [
+        526,
+        527
+      ],
+      "raw_stt_indices": [
+        1052,
+        1054
+      ],
+      "spoken_in_s": 201.7,
+      "in_s": 201.7,
+      "evidence_end_s": 202.26,
+      "row_window_s": [
+        196.78,
+        204.78
+      ],
+      "status": "scheduled",
+      "note": "Spoken phrase. Card starts on its last anchor word. Ends cleanly at 218.70 s (3.08 s visible) so P3:05b baked Wellcome credit has zero overlap.",
+      "actual_row_id": "P3:05a",
+      "out_s": 204.78,
+      "old_in_s": 215.62,
+      "old_out_s": 218.7
+    },
+    {
+      "layer": "external_overlay",
+      "render_path": "external_overlay",
+      "row_id": "P3:06a",
+      "kind": "when",
+      "planned_text": "Boston, 16 October 1846",
+      "text": "16 October 1846",
+      "anchor_text": "sixteenth of October, 1846,",
+      "word_indices": [
+        545,
+        546,
+        547,
+        548
+      ],
+      "raw_stt_indices": [
+        1090,
+        1092,
+        1094,
+        1096
+      ],
+      "spoken_in_s": 211.22,
+      "in_s": 212.76,
+      "evidence_end_s": 212.5,
+      "row_window_s": [
+        212.76,
+        217.97
+      ],
+      "status": "scheduled",
+      "note": "16 October 1846 is spoken at 225.14-226.42 s during P3:05b, whose baked Wellcome credit runs to 226.68 s. Card starts cleanly at 226.68 s (P3:06a start) to preserve one-label-at-a-time with zero premature reveal.",
+      "actual_row_id": "P3:06a",
+      "out_s": 214.76,
+      "old_in_s": 226.68,
+      "old_out_s": 228.68
+    },
+    {
+      "layer": "external_overlay",
+      "render_path": "external_overlay",
+      "row_id": "P3:08a",
+      "kind": "who",
+      "planned_text": "John Collins Warren (1778\u20131856) \u2014 Boston surgeon",
+      "text": "John Collins Warren (1778\u20131856) \u2014 Boston surgeon",
+      "anchor_text": "John Collins Warren,",
+      "word_indices": [
+        591,
+        592,
+        593
+      ],
+      "raw_stt_indices": [
+        1182,
+        1184,
+        1186
+      ],
+      "spoken_in_s": 231.66,
+      "in_s": 231.66,
+      "evidence_end_s": 232.02,
+      "row_window_s": [
+        230.16,
+        236.94
+      ],
+      "status": "scheduled",
+      "note": "Spoken phrase. Card starts on its last anchor word.",
+      "actual_row_id": "P3:08a",
+      "out_s": 234.86,
+      "old_in_s": 245.58,
+      "old_out_s": 248.78
+    },
+    {
+      "layer": "external_overlay",
+      "render_path": "external_overlay",
+      "row_id": "P4:04a",
+      "kind": "when",
+      "planned_text": "Boston, 21 November 1846",
+      "text": "A month after",
+      "anchor_text": "A month after",
+      "word_indices": [
+        718,
+        719,
+        720
+      ],
+      "raw_stt_indices": [
+        1436,
+        1438,
+        1440
+      ],
+      "spoken_in_s": 284.68,
+      "in_s": 284.68,
+      "evidence_end_s": 284.88,
+      "row_window_s": [
+        283.58,
+        290.88
+      ],
+      "status": "scheduled",
+      "note": "The narration says a month after the operation. 21 November 1846 is not spoken.",
+      "actual_row_id": "P4:04a",
+      "out_s": 286.68,
+      "old_in_s": 298.6,
+      "old_out_s": 300.6
+    },
+    {
+      "layer": "external_overlay",
+      "render_path": "external_overlay",
+      "row_id": "P4:04a",
+      "kind": "who",
+      "planned_text": "Oliver Wendell Holmes (1809\u20131894) \u2014 physician and poet",
+      "text": "Oliver Wendell Holmes (1809\u20131894) \u2014 physician and poet",
+      "anchor_text": "Oliver Wendell Holmes",
+      "word_indices": [
+        728,
+        729,
+        730
+      ],
+      "raw_stt_indices": [
+        1456,
+        1458,
+        1460
+      ],
+      "spoken_in_s": 288.64,
+      "in_s": 288.64,
+      "evidence_end_s": 289.18,
+      "row_window_s": [
+        283.58,
+        290.88
+      ],
+      "status": "scheduled",
+      "note": "Spoken phrase. Card starts on its last anchor word.",
+      "actual_row_id": "P4:04a",
+      "out_s": 291.84,
+      "old_in_s": 302.56,
+      "old_out_s": 305.76
+    },
+    {
+      "layer": "external_overlay",
+      "render_path": "external_overlay",
+      "row_id": "P4:05b",
+      "kind": "who",
+      "planned_text": "Charles T. Jackson (1805\u20131880) \u2014 Boston chemist",
+      "text": "Charles T. Jackson (1805\u20131880) \u2014 Boston chemist",
+      "anchor_text": "Charles Jackson,",
+      "word_indices": [
+        767,
+        768
+      ],
+      "raw_stt_indices": [
+        1534,
+        1536
+      ],
+      "spoken_in_s": 308.74,
+      "in_s": 308.74,
+      "evidence_end_s": 309.26,
+      "row_window_s": [
+        305.58,
+        313.02
+      ],
+      "status": "scheduled",
+      "note": "Spoken phrase. Card starts on its last anchor word.",
+      "actual_row_id": "P4:05b",
+      "out_s": 311.94,
+      "old_in_s": 322.66,
+      "old_out_s": 325.86
+    },
+    {
+      "layer": "external_overlay",
+      "render_path": "external_overlay",
+      "row_id": "P4:09a",
+      "kind": "fact",
+      "planned_text": "No claimant named",
+      "text": "No claimant named",
+      "anchor_text": "doesn't name a single one of them.",
+      "word_indices": [
+        849,
+        850,
+        851,
+        852,
+        853,
+        854,
+        855
+      ],
+      "raw_stt_indices": [
+        1698,
+        1700,
+        1702,
+        1704,
+        1706,
+        1708,
+        1710
+      ],
+      "spoken_in_s": 345.1,
+      "in_s": 345.1,
+      "evidence_end_s": 345.3,
+      "row_window_s": [
+        340.88,
+        346.28
+      ],
+      "status": "scheduled",
+      "note": "Spoken phrase. Card starts on its last anchor word.",
+      "actual_row_id": "P4:09a",
+      "out_s": 347.1,
+      "old_in_s": 359.02,
+      "old_out_s": 361.02
+    },
+    {
+      "layer": "external_overlay",
+      "render_path": "external_overlay",
+      "row_id": "P5:02a",
+      "kind": "when",
+      "planned_text": "London, 21 December 1846",
+      "text": "London, 21 December 1846",
+      "anchor_text": "21st of December 1846 in London,",
+      "word_indices": [
+        874,
+        875,
+        876,
+        877,
+        878,
+        879
+      ],
+      "raw_stt_indices": [
+        1748,
+        1750,
+        1752,
+        1754,
+        1756,
+        1758
+      ],
+      "spoken_in_s": 356.54,
+      "in_s": 356.54,
+      "evidence_end_s": 357.04,
+      "row_window_s": [
+        357.11,
+        360.88
+      ],
+      "status": "scheduled",
+      "note": "Spoken phrase. Card starts on its last anchor word. Ends when the name card starts.",
+      "actual_row_id": "P5:01_card_p05",
+      "reconciliation": "Follows spoken word timing without changing J2659 row boundaries.",
+      "out_s": 357.88,
+      "old_in_s": 370.46,
+      "old_out_s": 371.8
+    },
+    {
+      "layer": "external_overlay",
+      "render_path": "external_overlay",
+      "row_id": "P5:04b",
+      "kind": "when",
+      "planned_text": "Edinburgh, 4 November 1847",
+      "text": "Next year, Edinburgh",
+      "anchor_text": "next year in Edinburgh,",
+      "word_indices": [
+        940,
+        941,
+        942,
+        943
+      ],
+      "raw_stt_indices": [
+        1880,
+        1882,
+        1884,
+        1886
+      ],
+      "spoken_in_s": 389.12,
+      "in_s": 389.12,
+      "evidence_end_s": 389.68,
+      "row_window_s": [
+        388.04,
+        395.58
+      ],
+      "status": "scheduled",
+      "note": "4 November 1847 is not spoken.",
+      "actual_row_id": "P5:04b",
+      "out_s": 391.12,
+      "old_in_s": 403.04,
+      "old_out_s": 405.04
+    },
+    {
+      "layer": "external_overlay",
+      "render_path": "external_overlay",
+      "row_id": "P5:04b",
+      "kind": "who",
+      "planned_text": "James Young Simpson (1811\u20131870) \u2014 Edinburgh obstetrician",
+      "text": "James Young Simpson (1811\u20131870) \u2014 Edinburgh obstetrician",
+      "anchor_text": "James Young Simpson",
+      "word_indices": [
+        947,
+        948,
+        949
+      ],
+      "raw_stt_indices": [
+        1894,
+        1896,
+        1898
+      ],
+      "spoken_in_s": 391.86,
+      "in_s": 391.86,
+      "evidence_end_s": 392.4,
+      "row_window_s": [
+        388.04,
+        395.58
+      ],
+      "status": "scheduled",
+      "note": "Spoken phrase. Card starts on its last anchor word.",
+      "actual_row_id": "P5:04b",
+      "out_s": 395.06,
+      "old_in_s": 405.78,
+      "old_out_s": 408.98
+    },
+    {
+      "layer": "external_overlay",
+      "render_path": "external_overlay",
+      "row_id": "P5:05a",
+      "kind": "label",
+      "planned_text": "CHLOROFORM",
+      "text": "CHLOROFORM",
+      "anchor_text": "chloroform",
+      "word_indices": [
+        966
+      ],
+      "raw_stt_indices": [
+        1932
+      ],
+      "spoken_in_s": 399.32,
+      "in_s": 399.32,
+      "evidence_end_s": 400.1,
+      "row_window_s": [
+        395.58,
+        401.56
+      ],
+      "status": "scheduled",
+      "note": "Spoken phrase. Card starts on its last anchor word.",
+      "actual_row_id": "P5:05a",
+      "out_s": 401.32,
+      "old_in_s": 413.24,
+      "old_out_s": 415.24
+    },
+    {
+      "layer": "external_overlay",
+      "render_path": "external_overlay",
+      "row_id": "P5:06b",
+      "kind": "when",
+      "planned_text": "London, 7 April 1853",
+      "text": "1853",
+      "anchor_text": "1853,",
+      "word_indices": [
+        996
+      ],
+      "raw_stt_indices": [
+        1992
+      ],
+      "spoken_in_s": 413.98,
+      "in_s": 413.98,
+      "evidence_end_s": 415.24,
+      "row_window_s": [
+        412.88,
+        415.71
+      ],
+      "status": "scheduled",
+      "note": "7 April is not spoken. Ends cleanly at 429.63 s (P5:06b boundary) before P5:07a Snow inhaler archive plate.",
+      "actual_row_id": "P5:06b",
+      "out_s": 415.71,
+      "old_in_s": 427.9,
+      "old_out_s": 429.63
+    },
+    {
+      "layer": "external_overlay",
+      "render_path": "external_overlay",
+      "row_id": "P5:06b",
+      "kind": "who",
+      "planned_text": "John Snow (1813\u20131858) \u2014 London physician",
+      "text": "John Snow (1813\u20131858) \u2014 London physician",
+      "anchor_text": "John Snow",
+      "word_indices": [
+        1001,
+        1002
+      ],
+      "raw_stt_indices": [
+        2002,
+        2004
+      ],
+      "spoken_in_s": 417.62,
+      "in_s": 417.62,
+      "evidence_end_s": 418.039,
+      "row_window_s": [
+        412.88,
+        415.71
+      ],
+      "status": "scheduled",
+      "note": "Spoken phrase. Card starts on its last anchor word.",
+      "actual_row_id": "P5:07a_arch_snow_chloroform_1858",
+      "reconciliation": "Follows spoken word timing without changing J2659 row boundaries.",
+      "out_s": 420.82,
+      "old_in_s": 431.54,
+      "old_out_s": 434.74
+    },
+    {
+      "layer": "external_overlay",
+      "render_path": "external_overlay",
+      "row_id": "P5:09a",
+      "kind": "when",
+      "planned_text": "Today",
+      "text": "Today",
+      "anchor_text": "Today,",
+      "word_indices": [
+        1052
+      ],
+      "raw_stt_indices": [
+        2104
+      ],
+      "spoken_in_s": 438.8,
+      "in_s": 438.8,
+      "evidence_end_s": 439.3,
+      "row_window_s": [
+        437.88,
+        444.58
+      ],
+      "status": "scheduled",
+      "note": "Spoken phrase. Card starts on its last anchor word.",
+      "actual_row_id": "P5:09a",
+      "out_s": 440.8,
+      "old_in_s": 452.72,
+      "old_out_s": 454.72
+    },
+    {
+      "layer": "external_overlay",
+      "render_path": "external_overlay",
+      "row_id": "P5:11a",
+      "kind": "label",
+      "planned_text": "ANAESTHETIST",
+      "text": "ANAESTHETIST",
+      "anchor_text": "anesthetist,",
+      "word_indices": [
+        1105
+      ],
+      "raw_stt_indices": [
+        2210
+      ],
+      "spoken_in_s": 463.56,
+      "in_s": 463.56,
+      "evidence_end_s": 464.48,
+      "row_window_s": [
+        459.68,
+        467.28
+      ],
+      "status": "scheduled",
+      "note": "Spoken phrase. Card starts on its last anchor word.",
+      "actual_row_id": "P5:11a",
+      "out_s": 465.56,
+      "old_in_s": 477.48,
+      "old_out_s": 479.48
+    }
+  ],
+  "baked_intervals": [
+    {
+      "layer": "baked_cue",
+      "render_path": "burned_in_media",
+      "row_id": "P1:02_cg_promise",
+      "actual_row_id": "P1:02_cg_promise",
+      "kind": "spoken_label",
+      "text": "the gas",
+      "in_s": 5.0,
+      "out_s": 5.98,
+      "source_manifest": "J5678_retime_v02/OPENING_GRAPHICS_MANIFEST_v06.json",
+      "media_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J5678_graphics_v06/P1_02_cg_promise_v01.mp4",
+      "media_sha256": "86287fa3fba6e373fdcd6be1f107dc5d4eeb93c7b62a50eec631f078674089dd"
+    },
+    {
+      "layer": "baked_cue",
+      "render_path": "burned_in_media",
+      "row_id": "P1:02_cg_promise",
+      "actual_row_id": "P1:02_cg_promise",
+      "kind": "spoken_label",
+      "text": "country doctor",
+      "in_s": 6.04,
+      "out_s": 7.12,
+      "source_manifest": "J5678_retime_v02/OPENING_GRAPHICS_MANIFEST_v06.json",
+      "media_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J5678_graphics_v06/P1_02_cg_promise_v01.mp4",
+      "media_sha256": "86287fa3fba6e373fdcd6be1f107dc5d4eeb93c7b62a50eec631f078674089dd"
+    },
+    {
+      "layer": "baked_cue",
+      "render_path": "burned_in_media",
+      "row_id": "P1:02_cg_promise",
+      "actual_row_id": "P1:02_cg_promise",
+      "kind": "spoken_label",
+      "text": "the demonstration",
+      "in_s": 7.16,
+      "out_s": 9.92,
+      "source_manifest": "J5678_retime_v02/OPENING_GRAPHICS_MANIFEST_v06.json",
+      "media_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J5678_graphics_v06/P1_02_cg_promise_v01.mp4",
+      "media_sha256": "86287fa3fba6e373fdcd6be1f107dc5d4eeb93c7b62a50eec631f078674089dd"
+    },
+    {
+      "layer": "baked_credit",
+      "render_path": "burned_in_media",
+      "row_id": "P1:12",
+      "actual_row_id": "P1:12",
+      "old_row_id": "P1:09b",
+      "kind": "archive_credit",
+      "text": "Par\u00e9 instruments, Wellcome / CC BY 4.0",
+      "in_s": 63.32,
+      "out_s": 66.8,
+      "source_manifest": "ARCHIVE_COMPOSITES_v06.json",
+      "media_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J2563_archive_composites_v06/P1_09b.mp4",
+      "media_sha256": "9ac0c354e9af646c317a1981fa18ab4816e602271ac24a965a89fd56fc2e90f0"
+    },
+    {
+      "layer": "baked_cue",
+      "render_path": "burned_in_media",
+      "row_id": "P2:01_card_p02",
+      "actual_row_id": "P2:01_card_p02",
+      "kind": "chapter_heading",
+      "text": "A Gas That Made People Laugh",
+      "in_s": 72.88,
+      "out_s": 74.98,
+      "source_manifest": "GRAPHICS_REPAIRS_MANIFEST_v05c.json",
+      "media_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J5662_graphics_v05b/P2_01_card_p02.mp4",
+      "media_sha256": "0cf0e444a8bc5813953382f6f656bd44cd33f36f0843216b02831ccf012a5a07",
+      "old_in_s": 86.8,
+      "old_out_s": 88.9
+    },
+    {
+      "layer": "baked_credit",
+      "render_path": "burned_in_media",
+      "row_id": "P2:04a_arch_davy_1800",
+      "actual_row_id": "P2:04a_arch_davy_1800",
+      "kind": "archive_credit",
+      "text": "Davy, Researches (1800), p. 556",
+      "in_s": 94.58,
+      "out_s": 99.58,
+      "source_manifest": "ARCHIVE_COMPOSITES_v06.json",
+      "media_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J2563_archive_composites_v06/P2_04a_arch_davy_1800.mp4",
+      "media_sha256": "1d169282fd537ea80fde5fe1eab1974ac84688731aef864fe6eff29b8796fabe",
+      "old_in_s": 108.5,
+      "old_out_s": 113.5
+    },
+    {
+      "layer": "baked_credit",
+      "render_path": "burned_in_media",
+      "row_id": "P2:05a_arch_laughing_gas_broadside",
+      "actual_row_id": "P2:05a_arch_laughing_gas_broadside",
+      "kind": "archive_credit",
+      "text": "Gillray (1802), Library of Congress / Commons; broadside: own drawing",
+      "in_s": 107.28,
+      "out_s": 111.84,
+      "source_manifest": "ARCHIVE_COMPOSITES_v07.json",
+      "media_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J2563_archive_composites_v07/P2_05a_arch_laughing_gas_broadside.mp4",
+      "media_sha256": "e7b075d32c24794a81c2230cfbc00a69674ac543db64af6db54b6f1dbe7d6daf",
+      "old_in_s": 121.2,
+      "old_out_s": 125.76
+    },
+    {
+      "layer": "baked_cue",
+      "render_path": "burned_in_media",
+      "row_id": "P2:07b_cg_timeline_42yr",
+      "actual_row_id": "P2:07b_cg_timeline_42yr",
+      "kind": "data_timeline_label",
+      "text": "March 1842",
+      "in_s": 135.78,
+      "out_s": 139.28,
+      "source_manifest": "GRAPHICS_REPAIRS_MANIFEST_v05c.json",
+      "media_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J5842_graphics_v05c/P2_07b_cg_timeline_42yr.mp4",
+      "media_sha256": "f624999f2e571fbf77839c3414e9642a88bf77ab84ceebf420b0eca3dec871f1",
+      "old_in_s": 149.7,
+      "old_out_s": 153.2
+    },
+    {
+      "layer": "baked_credit",
+      "render_path": "burned_in_media",
+      "row_id": "P2:09b_arch_long_1849",
+      "actual_row_id": "P2:09b_arch_long_1849",
+      "kind": "archive_credit",
+      "text": "Long, Southern Med. & Surg. J. (Dec 1849)",
+      "in_s": 152.22,
+      "out_s": 154.76,
+      "source_manifest": "ARCHIVE_COMPOSITES_v06.json",
+      "media_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J2563_archive_composites_v06/P2_09b_arch_long_1849.mp4",
+      "media_sha256": "ca1dd1d6bc9a2b30ba7e2844965b30bbcaf7ae35f3f152cc9ede04abe1b413a6",
+      "old_in_s": 166.14,
+      "old_out_s": 168.68
+    },
+    {
+      "layer": "baked_cue",
+      "render_path": "burned_in_media",
+      "row_id": "P2:09b_arch_long_1849",
+      "actual_row_id": "P2:09b_arch_long_1849",
+      "kind": "when",
+      "text": "7 years later",
+      "in_s": 154.76,
+      "out_s": 156.76,
+      "source_manifest": "ARCHIVE_COMPOSITES_v06.json",
+      "media_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J2563_archive_composites_v06/P2_09b_arch_long_1849.mp4",
+      "media_sha256": "ca1dd1d6bc9a2b30ba7e2844965b30bbcaf7ae35f3f152cc9ede04abe1b413a6",
+      "old_in_s": 168.68,
+      "old_out_s": 170.68
+    },
+    {
+      "layer": "baked_credit",
+      "render_path": "burned_in_media",
+      "row_id": "P2:09b_arch_long_1849",
+      "actual_row_id": "P2:09b_arch_long_1849",
+      "kind": "archive_credit",
+      "text": "Long, Southern Med. & Surg. J. (Dec 1849)",
+      "in_s": 156.76,
+      "out_s": 159.21,
+      "source_manifest": "ARCHIVE_COMPOSITES_v06.json",
+      "media_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J2563_archive_composites_v06/P2_09b_arch_long_1849.mp4",
+      "media_sha256": "ca1dd1d6bc9a2b30ba7e2844965b30bbcaf7ae35f3f152cc9ede04abe1b413a6",
+      "old_in_s": 170.68,
+      "old_out_s": 173.13
+    },
+    {
+      "layer": "baked_cue",
+      "render_path": "burned_in_media",
+      "row_id": "P3:01_card_p03",
+      "actual_row_id": "P3:01_card_p03",
+      "kind": "chapter_heading",
+      "text": "\"This Is No Humbug\"",
+      "in_s": 161.74,
+      "out_s": 164.16,
+      "source_manifest": "GRAPHICS_REPAIRS_MANIFEST_v05c.json",
+      "media_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J5662_graphics_v05b/P3_01_card_p03.mp4",
+      "media_sha256": "553b0e0efe901d64c4b904b02d9d8f01798bf41dd98c3a14536fb9ff21cf1163",
+      "old_in_s": 175.66,
+      "old_out_s": 178.08
+    },
+    {
+      "layer": "baked_credit",
+      "render_path": "burned_in_media",
+      "row_id": "P3:05b",
+      "actual_row_id": "P3:05b",
+      "kind": "archive_credit",
+      "text": "Morton inhaler replica, Wellcome / CC BY 4.0",
+      "in_s": 204.78,
+      "out_s": 208.52,
+      "source_manifest": "ARCHIVE_COMPOSITES_v07.json",
+      "media_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J2563_archive_composites_v07/P3_05b.mp4",
+      "media_sha256": "8e7d00fd31de74424e0d60ae77664cba68e6d8cc3e72437fe681c2ecda4cfb37",
+      "old_in_s": 218.7,
+      "old_out_s": 222.44
+    },
+    {
+      "layer": "baked_cue",
+      "render_path": "burned_in_media",
+      "row_id": "P3:05b",
+      "actual_row_id": "P3:05b",
+      "kind": "label",
+      "text": "ETHER",
+      "in_s": 208.52,
+      "out_s": 210.02,
+      "source_manifest": "ARCHIVE_COMPOSITES_v07.json",
+      "media_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J2563_archive_composites_v07/P3_05b.mp4",
+      "media_sha256": "8e7d00fd31de74424e0d60ae77664cba68e6d8cc3e72437fe681c2ecda4cfb37",
+      "old_in_s": 222.44,
+      "old_out_s": 223.94
+    },
+    {
+      "layer": "baked_credit",
+      "render_path": "burned_in_media",
+      "row_id": "P3:05b",
+      "actual_row_id": "P3:05b",
+      "kind": "archive_credit",
+      "text": "Morton inhaler replica, Wellcome / CC BY 4.0",
+      "in_s": 210.02,
+      "out_s": 212.76,
+      "source_manifest": "ARCHIVE_COMPOSITES_v07.json",
+      "media_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J2563_archive_composites_v07/P3_05b.mp4",
+      "media_sha256": "8e7d00fd31de74424e0d60ae77664cba68e6d8cc3e72437fe681c2ecda4cfb37",
+      "old_in_s": 223.94,
+      "old_out_s": 226.68
+    },
+    {
+      "layer": "baked_credit",
+      "render_path": "burned_in_media",
+      "row_id": "P3:09a_arch_ether_dome_1847",
+      "actual_row_id": "P3:09a_arch_ether_dome_1847",
+      "kind": "archive_credit",
+      "text": "Southworth & Hawes (1847), Google Art Project / Public domain",
+      "in_s": 244.58,
+      "out_s": 248.08,
+      "source_manifest": "ARCHIVE_COMPOSITES_v10c.json",
+      "media_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J5842_archive_composites_v10c/P3_09a_arch_ether_dome_1847.mp4",
+      "media_sha256": "036d9eab0169f1422349f3ee2b94b4f53a51461f4afc4930d2d2a1220ba0f98b",
+      "old_in_s": 258.5,
+      "old_out_s": 262.0
+    },
+    {
+      "layer": "baked_cue",
+      "render_path": "burned_in_media",
+      "row_id": "P4:01_card_p04",
+      "actual_row_id": "P4:01_card_p04",
+      "kind": "chapter_heading",
+      "text": "The Fight Over Who Was First",
+      "in_s": 257.96,
+      "out_s": 261.54,
+      "source_manifest": "GRAPHICS_REPAIRS_MANIFEST_v05c.json",
+      "media_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J5662_graphics_v05b/P4_01_card_p04.mp4",
+      "media_sha256": "500ccbd60b7dc122bf9bf646ad91f06764e87b88a84e60528e92309df314e24c",
+      "old_in_s": 271.88,
+      "old_out_s": 275.46
+    },
+    {
+      "layer": "baked_credit",
+      "render_path": "burned_in_media",
+      "row_id": "P4:03a_arch_letheon_patent",
+      "actual_row_id": "P4:03a_arch_letheon_patent",
+      "kind": "archive_credit",
+      "text": "US Patent No. 4,848 (12 Nov 1846), NLM / USPTO",
+      "in_s": 271.94,
+      "out_s": 274.88,
+      "source_manifest": "ARCHIVE_COMPOSITES_v08.json",
+      "media_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J2563_archive_composites_v08/P4_03a_arch_letheon_patent.mp4",
+      "media_sha256": "30e9e09adc10dfb014b525916a768c416082a72f0638fbaf2622990575f7855d",
+      "old_in_s": 285.86,
+      "old_out_s": 288.8
+    },
+    {
+      "layer": "baked_cue",
+      "render_path": "burned_in_media",
+      "row_id": "P4:03a_arch_letheon_patent",
+      "actual_row_id": "P4:03a_arch_letheon_patent",
+      "kind": "label",
+      "text": "PATENT",
+      "in_s": 274.88,
+      "out_s": 276.38,
+      "source_manifest": "ARCHIVE_COMPOSITES_v08.json",
+      "media_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J2563_archive_composites_v08/P4_03a_arch_letheon_patent.mp4",
+      "media_sha256": "30e9e09adc10dfb014b525916a768c416082a72f0638fbaf2622990575f7855d",
+      "old_in_s": 288.8,
+      "old_out_s": 290.3
+    },
+    {
+      "layer": "baked_credit",
+      "render_path": "burned_in_media",
+      "row_id": "P4:03a_arch_letheon_patent",
+      "actual_row_id": "P4:03a_arch_letheon_patent",
+      "kind": "archive_credit",
+      "text": "US Patent No. 4,848 (12 Nov 1846), NLM / USPTO",
+      "in_s": 276.38,
+      "out_s": 276.66,
+      "source_manifest": "ARCHIVE_COMPOSITES_v08.json",
+      "media_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J2563_archive_composites_v08/P4_03a_arch_letheon_patent.mp4",
+      "media_sha256": "30e9e09adc10dfb014b525916a768c416082a72f0638fbaf2622990575f7855d",
+      "old_in_s": 290.3,
+      "old_out_s": 290.58
+    },
+    {
+      "layer": "baked_cue",
+      "render_path": "burned_in_media",
+      "row_id": "P4:04c_cg_anesthesia_etymology",
+      "actual_row_id": "P4:04c_cg_anesthesia_etymology",
+      "kind": "baked_label",
+      "text": "ANAESTHESIA",
+      "in_s": 296.08,
+      "out_s": 299.18,
+      "source_manifest": "FREE_GRAPHICS_MANIFEST_v03.json",
+      "media_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J2563_free_graphics_v03/P4_04c_cg_anesthesia_etymology.mp4",
+      "media_sha256": "9a5131e408fbbe56884dc9f860395bb893f1e2eeaa84b0cdb01d4cffd1d07d66",
+      "old_in_s": 310.0,
+      "old_out_s": 313.1
+    },
+    {
+      "layer": "baked_cue",
+      "render_path": "burned_in_media",
+      "row_id": "P4:04c_cg_anesthesia_etymology",
+      "actual_row_id": "P4:04c_cg_anesthesia_etymology",
+      "kind": "baked_label",
+      "text": "Without feeling",
+      "in_s": 299.76,
+      "out_s": 300.58,
+      "source_manifest": "FREE_GRAPHICS_MANIFEST_v03.json",
+      "media_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J2563_free_graphics_v03/P4_04c_cg_anesthesia_etymology.mp4",
+      "media_sha256": "9a5131e408fbbe56884dc9f860395bb893f1e2eeaa84b0cdb01d4cffd1d07d66",
+      "old_in_s": 313.68,
+      "old_out_s": 314.5
+    },
+    {
+      "layer": "baked_cue",
+      "render_path": "burned_in_media",
+      "row_id": "P4:06a_cg_master_timeline",
+      "actual_row_id": "P4:06a_cg_master_timeline",
+      "kind": "data_timeline_label",
+      "text": "1844 \u2014 Two years earlier",
+      "in_s": 314.5,
+      "out_s": 316.78,
+      "source_manifest": "GRAPHICS_REPAIRS_MANIFEST_v05c.json",
+      "media_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J5842_graphics_v05c/P4_06a_cg_master_timeline.mp4",
+      "media_sha256": "d9e406f0cbc98ddb7dc99a6187533e7d3ae1997ffa76ff209a5297b40ba3ac87",
+      "old_in_s": 328.42,
+      "old_out_s": 330.7
+    },
+    {
+      "layer": "baked_cue",
+      "render_path": "burned_in_media",
+      "row_id": "P4:06a_cg_master_timeline",
+      "actual_row_id": "P4:06a_cg_master_timeline",
+      "kind": "data_timeline_label",
+      "text": "1842 \u2014 Crawford Long",
+      "in_s": 317.38,
+      "out_s": 319.98,
+      "source_manifest": "GRAPHICS_REPAIRS_MANIFEST_v05c.json",
+      "media_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J5842_graphics_v05c/P4_06a_cg_master_timeline.mp4",
+      "media_sha256": "d9e406f0cbc98ddb7dc99a6187533e7d3ae1997ffa76ff209a5297b40ba3ac87",
+      "old_in_s": 331.3,
+      "old_out_s": 333.9
+    },
+    {
+      "layer": "baked_credit",
+      "render_path": "burned_in_media",
+      "row_id": "P4:08b_arch_ether_monument",
+      "actual_row_id": "P4:08b_arch_ether_monument",
+      "kind": "archive_credit",
+      "text": "Ether Monument (1868), Boston Public Garden / CC0",
+      "in_s": 335.58,
+      "out_s": 338.94,
+      "source_manifest": "ARCHIVE_COMPOSITES_v08.json",
+      "media_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J2563_archive_composites_v08/P4_08b_arch_ether_monument.mp4",
+      "media_sha256": "5961c8170228c21a1149ce16714209f44718cd05a9bbfa5ed5feb617c6c5c5ad",
+      "old_in_s": 349.5,
+      "old_out_s": 352.86
+    },
+    {
+      "layer": "baked_cue",
+      "render_path": "burned_in_media",
+      "row_id": "P4:08b_arch_ether_monument",
+      "actual_row_id": "P4:08b_arch_ether_monument",
+      "kind": "label",
+      "text": "MONUMENT",
+      "in_s": 338.94,
+      "out_s": 340.44,
+      "source_manifest": "ARCHIVE_COMPOSITES_v08.json",
+      "media_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J2563_archive_composites_v08/P4_08b_arch_ether_monument.mp4",
+      "media_sha256": "5961c8170228c21a1149ce16714209f44718cd05a9bbfa5ed5feb617c6c5c5ad",
+      "old_in_s": 352.86,
+      "old_out_s": 354.36
+    },
+    {
+      "layer": "baked_credit",
+      "render_path": "burned_in_media",
+      "row_id": "P4:08b_arch_ether_monument",
+      "actual_row_id": "P4:08b_arch_ether_monument",
+      "kind": "archive_credit",
+      "text": "Ether Monument (1868), Boston Public Garden / CC0",
+      "in_s": 340.44,
+      "out_s": 340.88,
+      "source_manifest": "ARCHIVE_COMPOSITES_v08.json",
+      "media_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J2563_archive_composites_v08/P4_08b_arch_ether_monument.mp4",
+      "media_sha256": "5961c8170228c21a1149ce16714209f44718cd05a9bbfa5ed5feb617c6c5c5ad",
+      "old_in_s": 354.36,
+      "old_out_s": 354.8
+    },
+    {
+      "layer": "baked_cue",
+      "render_path": "burned_in_media",
+      "row_id": "P5:01_card_p05",
+      "actual_row_id": "P5:01_card_p05",
+      "kind": "chapter_heading",
+      "text": "Across the Ocean",
+      "in_s": 352.34,
+      "out_s": 355.94,
+      "source_manifest": "GRAPHICS_REPAIRS_MANIFEST_v05c.json",
+      "media_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J5662_graphics_v05b/P5_01_card_p05.mp4",
+      "media_sha256": "e809f5cfe800ef1095ba7b70b74c77b0a49fb115f8d5df1458b5ac6ae4926eac",
+      "old_in_s": 366.26,
+      "old_out_s": 369.86
+    },
+    {
+      "layer": "baked_credit",
+      "render_path": "burned_in_media",
+      "row_id": "P5:03a_arch_squire_inhaler_1846",
+      "actual_row_id": "P5:03a_arch_squire_inhaler_1846",
+      "kind": "archive_credit",
+      "text": "Squire Ether Inhaler (1846), Wellcome / CC BY 4.0",
+      "in_s": 365.92,
+      "out_s": 369.42,
+      "source_manifest": "ARCHIVE_COMPOSITES_v09.json",
+      "media_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J2563_archive_composites_v09/P5_03a_arch_squire_inhaler_1846.mp4",
+      "media_sha256": "a619d21615b9998f36a9149c99acb1f5369e84c5db9569092554fdc8f16e53e0",
+      "old_in_s": 379.84,
+      "old_out_s": 383.34
+    },
+    {
+      "layer": "baked_credit",
+      "render_path": "burned_in_media",
+      "row_id": "P5:04a",
+      "actual_row_id": "P5:04a",
+      "kind": "archive_credit",
+      "text": "E. Board, Liston Operating (1846), Wellcome / CC BY 4.0",
+      "in_s": 381.28,
+      "out_s": 384.78,
+      "source_manifest": "ARCHIVE_COMPOSITES_v09.json",
+      "media_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J2563_archive_composites_v09/P5_04a.mp4",
+      "media_sha256": "c7d6916b0906d026c7844bc9b6ec880c338572864aa873eb16fe7ee698f37c57",
+      "old_in_s": 395.2,
+      "old_out_s": 398.7
+    },
+    {
+      "layer": "baked_credit",
+      "render_path": "burned_in_media",
+      "row_id": "P5:06a_arch_simpson_1847",
+      "actual_row_id": "P5:06a_arch_simpson_1847",
+      "kind": "archive_credit",
+      "text": "Simpson, Account of a New Anaesthetic Agent (1847)",
+      "in_s": 406.58,
+      "out_s": 410.08,
+      "source_manifest": "ARCHIVE_COMPOSITES_v09.json",
+      "media_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J2563_archive_composites_v09/P5_06a_arch_simpson_1847.mp4",
+      "media_sha256": "8b558db9e4279ecba5b734f487d77e7c8d3b27a676ca2371f692ac3b29766fac",
+      "old_in_s": 420.5,
+      "old_out_s": 424.0
+    },
+    {
+      "layer": "baked_credit",
+      "render_path": "burned_in_media",
+      "row_id": "P5:07a_arch_snow_chloroform_1858",
+      "actual_row_id": "P5:07a_arch_snow_chloroform_1858",
+      "kind": "archive_credit",
+      "text": "Snow-type chloroform inhaler (1848-1870), Wellcome L0058154 / CC BY 4.0",
+      "in_s": 420.88,
+      "out_s": 423.68,
+      "source_manifest": "ARCHIVE_COMPOSITES_v10c.json",
+      "media_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J5662_archive_composites_v10b/P5_07a_arch_snow_chloroform_1858.mp4",
+      "media_sha256": "9420f41f9a2f0682c8d67542b1d4b3f8212a349603936a7627f349c7fbf568e2",
+      "old_in_s": 434.8,
+      "old_out_s": 437.6
+    },
+    {
+      "layer": "baked_cue",
+      "render_path": "burned_in_media",
+      "row_id": "P5:09b_cg_safety_stadium",
+      "actual_row_id": "P5:09b_cg_safety_stadium",
+      "kind": "baked_label",
+      "text": "1 in 100,000",
+      "in_s": 446.66,
+      "out_s": 448.28,
+      "source_manifest": "FREE_GRAPHICS_MANIFEST_v03.json",
+      "media_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J2563_free_graphics_v03/P5_09b_cg_safety_stadium.mp4",
+      "media_sha256": "cbc5c24f54a042005d9257eb4bd803cc7c6952c905c54887e624e16c7572f82f",
+      "old_in_s": 460.58,
+      "old_out_s": 462.2
+    },
+    {
+      "layer": "baked_cue",
+      "render_path": "burned_in_media",
+      "row_id": "P5:09b_cg_safety_stadium",
+      "actual_row_id": "P5:09b_cg_safety_stadium",
+      "kind": "baked_label",
+      "text": "90,000 people",
+      "in_s": 450.24,
+      "out_s": 451.82,
+      "source_manifest": "FREE_GRAPHICS_MANIFEST_v03.json",
+      "media_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J2563_free_graphics_v03/P5_09b_cg_safety_stadium.mp4",
+      "media_sha256": "cbc5c24f54a042005d9257eb4bd803cc7c6952c905c54887e624e16c7572f82f",
+      "old_in_s": 464.16,
+      "old_out_s": 465.74
+    },
+    {
+      "layer": "baked_cue",
+      "render_path": "burned_in_media",
+      "row_id": "P5:12a_cg_anesthetist_monitor",
+      "actual_row_id": "P5:12a_cg_anesthetist_monitor",
+      "kind": "baked_label",
+      "text": "Just asleep enough",
+      "in_s": 474.6,
+      "out_s": 477.28,
+      "source_manifest": "FREE_GRAPHICS_MANIFEST_v03.json",
+      "media_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J2563_free_graphics_v03/P5_12a_cg_anesthetist_monitor.mp4",
+      "media_sha256": "c3eef98df3c53233c5199b50691ee945e8e50c293ed166b8ac2b9309e8842cb7",
+      "old_in_s": 488.52,
+      "old_out_s": 491.2
+    },
+    {
+      "layer": "baked_credit",
+      "render_path": "burned_in_media",
+      "row_id": "P5:14a",
+      "actual_row_id": "P5:14a",
+      "kind": "archive_credit",
+      "text": "Cheyne, Antiseptic Surgery (1882), Wellcome / CC BY 4.0",
+      "in_s": 488.63,
+      "out_s": 492.13,
+      "source_manifest": "ARCHIVE_COMPOSITES_v09.json",
+      "media_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J2563_archive_composites_v09/P5_14a.mp4",
+      "media_sha256": "31807644f490c6e932b085a2f6e8f3a2f8cf2f95b655018b2ff5f6ea23a660cd",
+      "old_in_s": 502.55,
+      "old_out_s": 506.05
+    },
+    {
+      "layer": "baked_cue",
+      "render_path": "burned_in_media",
+      "row_id": "P5:16a",
+      "actual_row_id": "P5:16a",
+      "kind": "baked_label",
+      "text": "A gas",
+      "in_s": 510.92,
+      "out_s": 511.82,
+      "source_manifest": "FREE_GRAPHICS_MANIFEST_v03.json",
+      "media_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J2563_free_graphics_v03/P5_16a.mp4",
+      "media_sha256": "9da2e51cada90dac04d11d46f2f26aab34f1d756d28a65ed104cb7200779d385",
+      "old_in_s": 524.84,
+      "old_out_s": 525.74
+    },
+    {
+      "layer": "baked_cue",
+      "render_path": "burned_in_media",
+      "row_id": "P5:16a",
+      "actual_row_id": "P5:16a",
+      "kind": "baked_label",
+      "text": "A bag",
+      "in_s": 512.02,
+      "out_s": 512.84,
+      "source_manifest": "FREE_GRAPHICS_MANIFEST_v03.json",
+      "media_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J2563_free_graphics_v03/P5_16a.mp4",
+      "media_sha256": "9da2e51cada90dac04d11d46f2f26aab34f1d756d28a65ed104cb7200779d385",
+      "old_in_s": 525.94,
+      "old_out_s": 526.76
+    },
+    {
+      "layer": "baked_cue",
+      "render_path": "burned_in_media",
+      "row_id": "P5:16a",
+      "actual_row_id": "P5:16a",
+      "kind": "baked_label",
+      "text": "A globe",
+      "in_s": 513.12,
+      "out_s": 514.28,
+      "source_manifest": "FREE_GRAPHICS_MANIFEST_v03.json",
+      "media_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J2563_free_graphics_v03/P5_16a.mp4",
+      "media_sha256": "9da2e51cada90dac04d11d46f2f26aab34f1d756d28a65ed104cb7200779d385",
+      "old_in_s": 527.04,
+      "old_out_s": 528.2
+    },
+    {
+      "layer": "baked_cue",
+      "render_path": "burned_in_media",
+      "row_id": "P5:17_cream_end_card",
+      "actual_row_id": "P5:17_cream_end_card",
+      "kind": "baked_label",
+      "text": "History of Science",
+      "in_s": 518.8,
+      "out_s": 521.38,
+      "source_manifest": "FREE_GRAPHICS_MANIFEST_v03.json",
+      "media_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J2563_free_graphics_v03/P5_17_cream_end_card.mp4",
+      "media_sha256": "f1af1c944b8b21b14932856bef4869d1c59efea2bb652901fda036f879ac839d",
+      "old_in_s": 532.72,
+      "old_out_s": 535.3
+    }
+  ],
+  "unified_timeline": [
+    {
+      "layer": "baked_cue",
+      "render_path": "burned_in_media",
+      "row_id": "P1:02_cg_promise",
+      "actual_row_id": "P1:02_cg_promise",
+      "kind": "spoken_label",
+      "text": "the gas",
+      "in_s": 5.0,
+      "out_s": 5.98,
+      "source_manifest": "J5678_retime_v02/OPENING_GRAPHICS_MANIFEST_v06.json",
+      "media_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J5678_graphics_v06/P1_02_cg_promise_v01.mp4",
+      "media_sha256": "86287fa3fba6e373fdcd6be1f107dc5d4eeb93c7b62a50eec631f078674089dd"
+    },
+    {
+      "layer": "baked_cue",
+      "render_path": "burned_in_media",
+      "row_id": "P1:02_cg_promise",
+      "actual_row_id": "P1:02_cg_promise",
+      "kind": "spoken_label",
+      "text": "country doctor",
+      "in_s": 6.04,
+      "out_s": 7.12,
+      "source_manifest": "J5678_retime_v02/OPENING_GRAPHICS_MANIFEST_v06.json",
+      "media_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J5678_graphics_v06/P1_02_cg_promise_v01.mp4",
+      "media_sha256": "86287fa3fba6e373fdcd6be1f107dc5d4eeb93c7b62a50eec631f078674089dd"
+    },
+    {
+      "layer": "baked_cue",
+      "render_path": "burned_in_media",
+      "row_id": "P1:02_cg_promise",
+      "actual_row_id": "P1:02_cg_promise",
+      "kind": "spoken_label",
+      "text": "the demonstration",
+      "in_s": 7.16,
+      "out_s": 9.92,
+      "source_manifest": "J5678_retime_v02/OPENING_GRAPHICS_MANIFEST_v06.json",
+      "media_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J5678_graphics_v06/P1_02_cg_promise_v01.mp4",
+      "media_sha256": "86287fa3fba6e373fdcd6be1f107dc5d4eeb93c7b62a50eec631f078674089dd"
+    },
+    {
+      "layer": "external_overlay",
+      "render_path": "external_overlay",
+      "row_id": "P1:03",
+      "actual_row_id": "P1:03",
+      "kind": "when",
+      "text": "Before 1846",
+      "anchor_text": "Before 1846",
+      "spoken_in_s": 11.3,
+      "in_s": 11.3,
+      "out_s": 13.3,
+      "status": "scheduled"
+    },
+    {
+      "layer": "external_overlay",
+      "render_path": "external_overlay",
+      "row_id": "P1:04",
+      "actual_row_id": "P1:04",
+      "kind": "label",
+      "text": "AWAKE",
+      "anchor_text": "awake,",
+      "spoken_in_s": 15.26,
+      "in_s": 15.26,
+      "out_s": 17.26,
+      "status": "scheduled"
+    },
+    {
+      "layer": "external_overlay",
+      "render_path": "external_overlay",
+      "row_id": "P1:05",
+      "actual_row_id": "P1:05",
+      "kind": "label",
+      "text": "SPEED",
+      "anchor_text": "Speed.",
+      "spoken_in_s": 21.66,
+      "in_s": 21.66,
+      "out_s": 23.26,
+      "status": "scheduled",
+      "note": "Trimmed to 1.60 s so Robert Liston WHO at 23.88 s clears with 0.62 s margin."
+    },
+    {
+      "layer": "external_overlay",
+      "render_path": "external_overlay",
+      "row_id": "P1:06",
+      "actual_row_id": "P1:06",
+      "kind": "who",
+      "text": "Robert Liston (1794\u20131847) \u2014 London surgeon",
+      "anchor_text": "Robert Liston",
+      "spoken_in_s": 23.88,
+      "in_s": 23.88,
+      "out_s": 27.08,
+      "status": "scheduled",
+      "reconciliation": "Moved from P5:02a (old 371.80 s) to P1:06 (23.88 s) because v06 names Robert Liston at first mention in Part 01; later Part 05 mention carries no duplicate WHO card."
+    },
+    {
+      "layer": "external_overlay",
+      "render_path": "external_overlay",
+      "row_id": "P1:07a",
+      "actual_row_id": "P1:07a",
+      "kind": "when",
+      "text": "October 1846",
+      "anchor_text": "October 1846,",
+      "spoken_in_s": 31.62,
+      "in_s": 31.62,
+      "out_s": 33.62,
+      "status": "scheduled",
+      "note": "Day '16' is not spoken in Part 01; '16 October 1846' stays scheduled in Part 03 where spoken."
+    },
+    {
+      "layer": "external_overlay",
+      "render_path": "external_overlay",
+      "row_id": "P1:07b",
+      "actual_row_id": "P1:07b",
+      "kind": "label",
+      "text": "GLASS ETHER GLOBE",
+      "anchor_text": "glass ether globe",
+      "spoken_in_s": 36.54,
+      "in_s": 36.54,
+      "out_s": 38.54,
+      "status": "scheduled"
+    },
+    {
+      "layer": "external_overlay",
+      "render_path": "external_overlay",
+      "row_id": "P1:09",
+      "actual_row_id": "P1:09",
+      "kind": "label",
+      "text": "ETHER",
+      "anchor_text": "Ether",
+      "spoken_in_s": 44.18,
+      "in_s": 44.18,
+      "out_s": 46.18,
+      "status": "scheduled"
+    },
+    {
+      "layer": "external_overlay",
+      "render_path": "external_overlay",
+      "row_id": "P1:10",
+      "actual_row_id": "P1:10",
+      "kind": "label",
+      "text": "RIVAL CLAIMANTS",
+      "anchor_text": "Rival claimants",
+      "spoken_in_s": 53.0,
+      "in_s": 53.0,
+      "out_s": 55.0,
+      "status": "scheduled"
+    },
+    {
+      "layer": "external_overlay",
+      "render_path": "external_overlay",
+      "row_id": "P1:11",
+      "actual_row_id": "P1:11",
+      "kind": "label",
+      "text": "NITROUS OXIDE",
+      "anchor_text": "nitrous oxide",
+      "spoken_in_s": 60.48,
+      "in_s": 60.48,
+      "out_s": 62.48,
+      "status": "scheduled"
+    },
+    {
+      "layer": "baked_credit",
+      "render_path": "burned_in_media",
+      "row_id": "P1:12",
+      "actual_row_id": "P1:12",
+      "old_row_id": "P1:09b",
+      "kind": "archive_credit",
+      "text": "Par\u00e9 instruments, Wellcome / CC BY 4.0",
+      "in_s": 63.32,
+      "out_s": 66.8,
+      "source_manifest": "ARCHIVE_COMPOSITES_v06.json",
+      "media_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J2563_archive_composites_v06/P1_09b.mp4",
+      "media_sha256": "9ac0c354e9af646c317a1981fa18ab4816e602271ac24a965a89fd56fc2e90f0"
+    },
+    {
+      "layer": "baked_cue",
+      "render_path": "burned_in_media",
+      "row_id": "P2:01_card_p02",
+      "actual_row_id": "P2:01_card_p02",
+      "kind": "chapter_heading",
+      "text": "A Gas That Made People Laugh",
+      "in_s": 72.88,
+      "out_s": 74.98,
+      "source_manifest": "GRAPHICS_REPAIRS_MANIFEST_v05c.json",
+      "media_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J5662_graphics_v05b/P2_01_card_p02.mp4",
+      "media_sha256": "0cf0e444a8bc5813953382f6f656bd44cd33f36f0843216b02831ccf012a5a07",
+      "old_in_s": 86.8,
+      "old_out_s": 88.9
+    },
+    {
+      "layer": "external_overlay",
+      "render_path": "external_overlay",
+      "row_id": "P2:02a",
+      "kind": "when",
+      "planned_text": "Bristol, 1800",
+      "text": "Bristol, 1800",
+      "anchor_text": "1800 in Bristol,",
+      "word_indices": [
+        235,
+        236,
+        237
+      ],
+      "raw_stt_indices": [
+        470,
+        472,
+        474
+      ],
+      "spoken_in_s": 75.02,
+      "in_s": 75.02,
+      "evidence_end_s": 75.52,
+      "row_window_s": [
+        75.85,
+        81.28
+      ],
+      "status": "scheduled",
+      "note": "Spoken phrase. Card starts on its last anchor word.",
+      "actual_row_id": "P2:01_card_p02",
+      "reconciliation": "Follows spoken word timing without changing J2659 row boundaries.",
+      "out_s": 77.02,
+      "old_in_s": 88.94,
+      "old_out_s": 90.94
+    },
+    {
+      "layer": "external_overlay",
+      "render_path": "external_overlay",
+      "row_id": "P2:02a",
+      "kind": "who",
+      "planned_text": "Humphry Davy (1778\u20131829) \u2014 Bristol chemist",
+      "text": "Humphry Davy (1778\u20131829) \u2014 Bristol chemist",
+      "anchor_text": "Humphry Davy",
+      "word_indices": [
+        242,
+        243
+      ],
+      "raw_stt_indices": [
+        484,
+        486
+      ],
+      "spoken_in_s": 77.66,
+      "in_s": 77.66,
+      "evidence_end_s": 78.14,
+      "row_window_s": [
+        75.85,
+        81.28
+      ],
+      "status": "scheduled",
+      "note": "Spoken phrase. Card starts on its last anchor word.",
+      "actual_row_id": "P2:02a",
+      "out_s": 80.86,
+      "old_in_s": 91.58,
+      "old_out_s": 94.78
+    },
+    {
+      "layer": "baked_credit",
+      "render_path": "burned_in_media",
+      "row_id": "P2:04a_arch_davy_1800",
+      "actual_row_id": "P2:04a_arch_davy_1800",
+      "kind": "archive_credit",
+      "text": "Davy, Researches (1800), p. 556",
+      "in_s": 94.58,
+      "out_s": 99.58,
+      "source_manifest": "ARCHIVE_COMPOSITES_v06.json",
+      "media_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J2563_archive_composites_v06/P2_04a_arch_davy_1800.mp4",
+      "media_sha256": "1d169282fd537ea80fde5fe1eab1974ac84688731aef864fe6eff29b8796fabe",
+      "old_in_s": 108.5,
+      "old_out_s": 113.5
+    },
+    {
+      "layer": "baked_credit",
+      "render_path": "burned_in_media",
+      "row_id": "P2:05a_arch_laughing_gas_broadside",
+      "actual_row_id": "P2:05a_arch_laughing_gas_broadside",
+      "kind": "archive_credit",
+      "text": "Gillray (1802), Library of Congress / Commons; broadside: own drawing",
+      "in_s": 107.28,
+      "out_s": 111.84,
+      "source_manifest": "ARCHIVE_COMPOSITES_v07.json",
+      "media_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J2563_archive_composites_v07/P2_05a_arch_laughing_gas_broadside.mp4",
+      "media_sha256": "e7b075d32c24794a81c2230cfbc00a69674ac543db64af6db54b6f1dbe7d6daf",
+      "old_in_s": 121.2,
+      "old_out_s": 125.76
+    },
+    {
+      "layer": "external_overlay",
+      "render_path": "external_overlay",
+      "row_id": "P2:06a",
+      "kind": "when",
+      "planned_text": "The next morning",
+      "text": "The next morning",
+      "anchor_text": "next morning.",
+      "word_indices": [
+        352,
+        353
+      ],
+      "raw_stt_indices": [
+        704,
+        706
+      ],
+      "spoken_in_s": 127.32,
+      "in_s": 127.32,
+      "evidence_end_s": 127.78,
+      "row_window_s": [
+        119.38,
+        125.6
+      ],
+      "status": "scheduled",
+      "note": "Spoken phrase. Card starts on its last anchor word.",
+      "actual_row_id": "P2:07a",
+      "reconciliation": "Follows spoken word timing without changing J2659 row boundaries.",
+      "out_s": 129.32,
+      "old_in_s": 141.24,
+      "old_out_s": 143.24
+    },
+    {
+      "layer": "external_overlay",
+      "render_path": "external_overlay",
+      "row_id": "P2:07a",
+      "kind": "who",
+      "planned_text": "Crawford Long (1815\u20131878) \u2014 Georgia physician",
+      "text": "Crawford Long (1815\u20131878) \u2014 Georgia physician",
+      "anchor_text": "Crawford Long",
+      "word_indices": [
+        364,
+        365
+      ],
+      "raw_stt_indices": [
+        728,
+        730
+      ],
+      "spoken_in_s": 132.48,
+      "in_s": 132.48,
+      "evidence_end_s": 132.78,
+      "row_window_s": [
+        125.6,
+        133.58
+      ],
+      "status": "scheduled",
+      "note": "Spoken phrase. Card starts on its last anchor word.",
+      "actual_row_id": "P2:07a",
+      "out_s": 135.68,
+      "old_in_s": 146.4,
+      "old_out_s": 149.6
+    },
+    {
+      "layer": "baked_cue",
+      "render_path": "burned_in_media",
+      "row_id": "P2:07b_cg_timeline_42yr",
+      "actual_row_id": "P2:07b_cg_timeline_42yr",
+      "kind": "data_timeline_label",
+      "text": "March 1842",
+      "in_s": 135.78,
+      "out_s": 139.28,
+      "source_manifest": "GRAPHICS_REPAIRS_MANIFEST_v05c.json",
+      "media_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J5842_graphics_v05c/P2_07b_cg_timeline_42yr.mp4",
+      "media_sha256": "f624999f2e571fbf77839c3414e9642a88bf77ab84ceebf420b0eca3dec871f1",
+      "old_in_s": 149.7,
+      "old_out_s": 153.2
+    },
+    {
+      "layer": "baked_credit",
+      "render_path": "burned_in_media",
+      "row_id": "P2:09b_arch_long_1849",
+      "actual_row_id": "P2:09b_arch_long_1849",
+      "kind": "archive_credit",
+      "text": "Long, Southern Med. & Surg. J. (Dec 1849)",
+      "in_s": 152.22,
+      "out_s": 154.76,
+      "source_manifest": "ARCHIVE_COMPOSITES_v06.json",
+      "media_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J2563_archive_composites_v06/P2_09b_arch_long_1849.mp4",
+      "media_sha256": "ca1dd1d6bc9a2b30ba7e2844965b30bbcaf7ae35f3f152cc9ede04abe1b413a6",
+      "old_in_s": 166.14,
+      "old_out_s": 168.68
+    },
+    {
+      "layer": "baked_cue",
+      "render_path": "burned_in_media",
+      "row_id": "P2:09b_arch_long_1849",
+      "actual_row_id": "P2:09b_arch_long_1849",
+      "kind": "when",
+      "text": "7 years later",
+      "in_s": 154.76,
+      "out_s": 156.76,
+      "source_manifest": "ARCHIVE_COMPOSITES_v06.json",
+      "media_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J2563_archive_composites_v06/P2_09b_arch_long_1849.mp4",
+      "media_sha256": "ca1dd1d6bc9a2b30ba7e2844965b30bbcaf7ae35f3f152cc9ede04abe1b413a6",
+      "old_in_s": 168.68,
+      "old_out_s": 170.68
+    },
+    {
+      "layer": "baked_credit",
+      "render_path": "burned_in_media",
+      "row_id": "P2:09b_arch_long_1849",
+      "actual_row_id": "P2:09b_arch_long_1849",
+      "kind": "archive_credit",
+      "text": "Long, Southern Med. & Surg. J. (Dec 1849)",
+      "in_s": 156.76,
+      "out_s": 159.21,
+      "source_manifest": "ARCHIVE_COMPOSITES_v06.json",
+      "media_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J2563_archive_composites_v06/P2_09b_arch_long_1849.mp4",
+      "media_sha256": "ca1dd1d6bc9a2b30ba7e2844965b30bbcaf7ae35f3f152cc9ede04abe1b413a6",
+      "old_in_s": 170.68,
+      "old_out_s": 173.13
+    },
+    {
+      "layer": "baked_cue",
+      "render_path": "burned_in_media",
+      "row_id": "P3:01_card_p03",
+      "actual_row_id": "P3:01_card_p03",
+      "kind": "chapter_heading",
+      "text": "\"This Is No Humbug\"",
+      "in_s": 161.74,
+      "out_s": 164.16,
+      "source_manifest": "GRAPHICS_REPAIRS_MANIFEST_v05c.json",
+      "media_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J5662_graphics_v05b/P3_01_card_p03.mp4",
+      "media_sha256": "553b0e0efe901d64c4b904b02d9d8f01798bf41dd98c3a14536fb9ff21cf1163",
+      "old_in_s": 175.66,
+      "old_out_s": 178.08
+    },
+    {
+      "layer": "external_overlay",
+      "render_path": "external_overlay",
+      "row_id": "P3:02a",
+      "kind": "who",
+      "planned_text": "Horace Wells (1815\u20131848) \u2014 Connecticut dentist",
+      "text": "Horace Wells (1815\u20131848) \u2014 Connecticut dentist",
+      "anchor_text": "Horace Wells",
+      "word_indices": [
+        437,
+        438
+      ],
+      "raw_stt_indices": [
+        874,
+        876
+      ],
+      "spoken_in_s": 165.72,
+      "in_s": 165.72,
+      "evidence_end_s": 166.26,
+      "row_window_s": [
+        164.16,
+        170.68
+      ],
+      "status": "scheduled",
+      "note": "Spoken phrase. Card starts on its last anchor word.",
+      "actual_row_id": "P3:02a",
+      "out_s": 168.92,
+      "old_in_s": 179.64,
+      "old_out_s": 182.84
+    },
+    {
+      "layer": "external_overlay",
+      "render_path": "external_overlay",
+      "row_id": "P3:03a",
+      "kind": "when",
+      "planned_text": "11 December 1844 (the next day)",
+      "text": "The next day",
+      "anchor_text": "The next day,",
+      "word_indices": [
+        447,
+        448,
+        449
+      ],
+      "raw_stt_indices": [
+        894,
+        896,
+        898
+      ],
+      "spoken_in_s": 171.08,
+      "in_s": 171.08,
+      "evidence_end_s": 171.3,
+      "row_window_s": [
+        170.68,
+        176.58
+      ],
+      "status": "scheduled",
+      "note": "Spoken phrase. Card starts on its last anchor word.",
+      "actual_row_id": "P3:03a",
+      "out_s": 173.08,
+      "old_in_s": 185.0,
+      "old_out_s": 187.0
+    },
+    {
+      "layer": "external_overlay",
+      "render_path": "external_overlay",
+      "row_id": "P3:05a",
+      "kind": "who",
+      "planned_text": "William T. G. Morton (1819\u20131868) \u2014 Boston dentist",
+      "text": "William T. G. Morton (1819\u20131868) \u2014 Boston dentist",
+      "anchor_text": "William Morton,",
+      "word_indices": [
+        526,
+        527
+      ],
+      "raw_stt_indices": [
+        1052,
+        1054
+      ],
+      "spoken_in_s": 201.7,
+      "in_s": 201.7,
+      "evidence_end_s": 202.26,
+      "row_window_s": [
+        196.78,
+        204.78
+      ],
+      "status": "scheduled",
+      "note": "Spoken phrase. Card starts on its last anchor word. Ends cleanly at 218.70 s (3.08 s visible) so P3:05b baked Wellcome credit has zero overlap.",
+      "actual_row_id": "P3:05a",
+      "out_s": 204.78,
+      "old_in_s": 215.62,
+      "old_out_s": 218.7
+    },
+    {
+      "layer": "baked_credit",
+      "render_path": "burned_in_media",
+      "row_id": "P3:05b",
+      "actual_row_id": "P3:05b",
+      "kind": "archive_credit",
+      "text": "Morton inhaler replica, Wellcome / CC BY 4.0",
+      "in_s": 204.78,
+      "out_s": 208.52,
+      "source_manifest": "ARCHIVE_COMPOSITES_v07.json",
+      "media_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J2563_archive_composites_v07/P3_05b.mp4",
+      "media_sha256": "8e7d00fd31de74424e0d60ae77664cba68e6d8cc3e72437fe681c2ecda4cfb37",
+      "old_in_s": 218.7,
+      "old_out_s": 222.44
+    },
+    {
+      "layer": "baked_cue",
+      "render_path": "burned_in_media",
+      "row_id": "P3:05b",
+      "actual_row_id": "P3:05b",
+      "kind": "label",
+      "text": "ETHER",
+      "in_s": 208.52,
+      "out_s": 210.02,
+      "source_manifest": "ARCHIVE_COMPOSITES_v07.json",
+      "media_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J2563_archive_composites_v07/P3_05b.mp4",
+      "media_sha256": "8e7d00fd31de74424e0d60ae77664cba68e6d8cc3e72437fe681c2ecda4cfb37",
+      "old_in_s": 222.44,
+      "old_out_s": 223.94
+    },
+    {
+      "layer": "baked_credit",
+      "render_path": "burned_in_media",
+      "row_id": "P3:05b",
+      "actual_row_id": "P3:05b",
+      "kind": "archive_credit",
+      "text": "Morton inhaler replica, Wellcome / CC BY 4.0",
+      "in_s": 210.02,
+      "out_s": 212.76,
+      "source_manifest": "ARCHIVE_COMPOSITES_v07.json",
+      "media_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J2563_archive_composites_v07/P3_05b.mp4",
+      "media_sha256": "8e7d00fd31de74424e0d60ae77664cba68e6d8cc3e72437fe681c2ecda4cfb37",
+      "old_in_s": 223.94,
+      "old_out_s": 226.68
+    },
+    {
+      "layer": "external_overlay",
+      "render_path": "external_overlay",
+      "row_id": "P3:06a",
+      "kind": "when",
+      "planned_text": "Boston, 16 October 1846",
+      "text": "16 October 1846",
+      "anchor_text": "sixteenth of October, 1846,",
+      "word_indices": [
+        545,
+        546,
+        547,
+        548
+      ],
+      "raw_stt_indices": [
+        1090,
+        1092,
+        1094,
+        1096
+      ],
+      "spoken_in_s": 211.22,
+      "in_s": 212.76,
+      "evidence_end_s": 212.5,
+      "row_window_s": [
+        212.76,
+        217.97
+      ],
+      "status": "scheduled",
+      "note": "16 October 1846 is spoken at 225.14-226.42 s during P3:05b, whose baked Wellcome credit runs to 226.68 s. Card starts cleanly at 226.68 s (P3:06a start) to preserve one-label-at-a-time with zero premature reveal.",
+      "actual_row_id": "P3:06a",
+      "out_s": 214.76,
+      "old_in_s": 226.68,
+      "old_out_s": 228.68
+    },
+    {
+      "layer": "external_overlay",
+      "render_path": "external_overlay",
+      "row_id": "P3:08a",
+      "kind": "who",
+      "planned_text": "John Collins Warren (1778\u20131856) \u2014 Boston surgeon",
+      "text": "John Collins Warren (1778\u20131856) \u2014 Boston surgeon",
+      "anchor_text": "John Collins Warren,",
+      "word_indices": [
+        591,
+        592,
+        593
+      ],
+      "raw_stt_indices": [
+        1182,
+        1184,
+        1186
+      ],
+      "spoken_in_s": 231.66,
+      "in_s": 231.66,
+      "evidence_end_s": 232.02,
+      "row_window_s": [
+        230.16,
+        236.94
+      ],
+      "status": "scheduled",
+      "note": "Spoken phrase. Card starts on its last anchor word.",
+      "actual_row_id": "P3:08a",
+      "out_s": 234.86,
+      "old_in_s": 245.58,
+      "old_out_s": 248.78
+    },
+    {
+      "layer": "baked_credit",
+      "render_path": "burned_in_media",
+      "row_id": "P3:09a_arch_ether_dome_1847",
+      "actual_row_id": "P3:09a_arch_ether_dome_1847",
+      "kind": "archive_credit",
+      "text": "Southworth & Hawes (1847), Google Art Project / Public domain",
+      "in_s": 244.58,
+      "out_s": 248.08,
+      "source_manifest": "ARCHIVE_COMPOSITES_v10c.json",
+      "media_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J5842_archive_composites_v10c/P3_09a_arch_ether_dome_1847.mp4",
+      "media_sha256": "036d9eab0169f1422349f3ee2b94b4f53a51461f4afc4930d2d2a1220ba0f98b",
+      "old_in_s": 258.5,
+      "old_out_s": 262.0
+    },
+    {
+      "layer": "baked_cue",
+      "render_path": "burned_in_media",
+      "row_id": "P4:01_card_p04",
+      "actual_row_id": "P4:01_card_p04",
+      "kind": "chapter_heading",
+      "text": "The Fight Over Who Was First",
+      "in_s": 257.96,
+      "out_s": 261.54,
+      "source_manifest": "GRAPHICS_REPAIRS_MANIFEST_v05c.json",
+      "media_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J5662_graphics_v05b/P4_01_card_p04.mp4",
+      "media_sha256": "500ccbd60b7dc122bf9bf646ad91f06764e87b88a84e60528e92309df314e24c",
+      "old_in_s": 271.88,
+      "old_out_s": 275.46
+    },
+    {
+      "layer": "baked_credit",
+      "render_path": "burned_in_media",
+      "row_id": "P4:03a_arch_letheon_patent",
+      "actual_row_id": "P4:03a_arch_letheon_patent",
+      "kind": "archive_credit",
+      "text": "US Patent No. 4,848 (12 Nov 1846), NLM / USPTO",
+      "in_s": 271.94,
+      "out_s": 274.88,
+      "source_manifest": "ARCHIVE_COMPOSITES_v08.json",
+      "media_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J2563_archive_composites_v08/P4_03a_arch_letheon_patent.mp4",
+      "media_sha256": "30e9e09adc10dfb014b525916a768c416082a72f0638fbaf2622990575f7855d",
+      "old_in_s": 285.86,
+      "old_out_s": 288.8
+    },
+    {
+      "layer": "baked_cue",
+      "render_path": "burned_in_media",
+      "row_id": "P4:03a_arch_letheon_patent",
+      "actual_row_id": "P4:03a_arch_letheon_patent",
+      "kind": "label",
+      "text": "PATENT",
+      "in_s": 274.88,
+      "out_s": 276.38,
+      "source_manifest": "ARCHIVE_COMPOSITES_v08.json",
+      "media_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J2563_archive_composites_v08/P4_03a_arch_letheon_patent.mp4",
+      "media_sha256": "30e9e09adc10dfb014b525916a768c416082a72f0638fbaf2622990575f7855d",
+      "old_in_s": 288.8,
+      "old_out_s": 290.3
+    },
+    {
+      "layer": "baked_credit",
+      "render_path": "burned_in_media",
+      "row_id": "P4:03a_arch_letheon_patent",
+      "actual_row_id": "P4:03a_arch_letheon_patent",
+      "kind": "archive_credit",
+      "text": "US Patent No. 4,848 (12 Nov 1846), NLM / USPTO",
+      "in_s": 276.38,
+      "out_s": 276.66,
+      "source_manifest": "ARCHIVE_COMPOSITES_v08.json",
+      "media_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J2563_archive_composites_v08/P4_03a_arch_letheon_patent.mp4",
+      "media_sha256": "30e9e09adc10dfb014b525916a768c416082a72f0638fbaf2622990575f7855d",
+      "old_in_s": 290.3,
+      "old_out_s": 290.58
+    },
+    {
+      "layer": "external_overlay",
+      "render_path": "external_overlay",
+      "row_id": "P4:04a",
+      "kind": "when",
+      "planned_text": "Boston, 21 November 1846",
+      "text": "A month after",
+      "anchor_text": "A month after",
+      "word_indices": [
+        718,
+        719,
+        720
+      ],
+      "raw_stt_indices": [
+        1436,
+        1438,
+        1440
+      ],
+      "spoken_in_s": 284.68,
+      "in_s": 284.68,
+      "evidence_end_s": 284.88,
+      "row_window_s": [
+        283.58,
+        290.88
+      ],
+      "status": "scheduled",
+      "note": "The narration says a month after the operation. 21 November 1846 is not spoken.",
+      "actual_row_id": "P4:04a",
+      "out_s": 286.68,
+      "old_in_s": 298.6,
+      "old_out_s": 300.6
+    },
+    {
+      "layer": "external_overlay",
+      "render_path": "external_overlay",
+      "row_id": "P4:04a",
+      "kind": "who",
+      "planned_text": "Oliver Wendell Holmes (1809\u20131894) \u2014 physician and poet",
+      "text": "Oliver Wendell Holmes (1809\u20131894) \u2014 physician and poet",
+      "anchor_text": "Oliver Wendell Holmes",
+      "word_indices": [
+        728,
+        729,
+        730
+      ],
+      "raw_stt_indices": [
+        1456,
+        1458,
+        1460
+      ],
+      "spoken_in_s": 288.64,
+      "in_s": 288.64,
+      "evidence_end_s": 289.18,
+      "row_window_s": [
+        283.58,
+        290.88
+      ],
+      "status": "scheduled",
+      "note": "Spoken phrase. Card starts on its last anchor word.",
+      "actual_row_id": "P4:04a",
+      "out_s": 291.84,
+      "old_in_s": 302.56,
+      "old_out_s": 305.76
+    },
+    {
+      "layer": "baked_cue",
+      "render_path": "burned_in_media",
+      "row_id": "P4:04c_cg_anesthesia_etymology",
+      "actual_row_id": "P4:04c_cg_anesthesia_etymology",
+      "kind": "baked_label",
+      "text": "ANAESTHESIA",
+      "in_s": 296.08,
+      "out_s": 299.18,
+      "source_manifest": "FREE_GRAPHICS_MANIFEST_v03.json",
+      "media_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J2563_free_graphics_v03/P4_04c_cg_anesthesia_etymology.mp4",
+      "media_sha256": "9a5131e408fbbe56884dc9f860395bb893f1e2eeaa84b0cdb01d4cffd1d07d66",
+      "old_in_s": 310.0,
+      "old_out_s": 313.1
+    },
+    {
+      "layer": "baked_cue",
+      "render_path": "burned_in_media",
+      "row_id": "P4:04c_cg_anesthesia_etymology",
+      "actual_row_id": "P4:04c_cg_anesthesia_etymology",
+      "kind": "baked_label",
+      "text": "Without feeling",
+      "in_s": 299.76,
+      "out_s": 300.58,
+      "source_manifest": "FREE_GRAPHICS_MANIFEST_v03.json",
+      "media_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J2563_free_graphics_v03/P4_04c_cg_anesthesia_etymology.mp4",
+      "media_sha256": "9a5131e408fbbe56884dc9f860395bb893f1e2eeaa84b0cdb01d4cffd1d07d66",
+      "old_in_s": 313.68,
+      "old_out_s": 314.5
+    },
+    {
+      "layer": "external_overlay",
+      "render_path": "external_overlay",
+      "row_id": "P4:05b",
+      "kind": "who",
+      "planned_text": "Charles T. Jackson (1805\u20131880) \u2014 Boston chemist",
+      "text": "Charles T. Jackson (1805\u20131880) \u2014 Boston chemist",
+      "anchor_text": "Charles Jackson,",
+      "word_indices": [
+        767,
+        768
+      ],
+      "raw_stt_indices": [
+        1534,
+        1536
+      ],
+      "spoken_in_s": 308.74,
+      "in_s": 308.74,
+      "evidence_end_s": 309.26,
+      "row_window_s": [
+        305.58,
+        313.02
+      ],
+      "status": "scheduled",
+      "note": "Spoken phrase. Card starts on its last anchor word.",
+      "actual_row_id": "P4:05b",
+      "out_s": 311.94,
+      "old_in_s": 322.66,
+      "old_out_s": 325.86
+    },
+    {
+      "layer": "baked_cue",
+      "render_path": "burned_in_media",
+      "row_id": "P4:06a_cg_master_timeline",
+      "actual_row_id": "P4:06a_cg_master_timeline",
+      "kind": "data_timeline_label",
+      "text": "1844 \u2014 Two years earlier",
+      "in_s": 314.5,
+      "out_s": 316.78,
+      "source_manifest": "GRAPHICS_REPAIRS_MANIFEST_v05c.json",
+      "media_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J5842_graphics_v05c/P4_06a_cg_master_timeline.mp4",
+      "media_sha256": "d9e406f0cbc98ddb7dc99a6187533e7d3ae1997ffa76ff209a5297b40ba3ac87",
+      "old_in_s": 328.42,
+      "old_out_s": 330.7
+    },
+    {
+      "layer": "baked_cue",
+      "render_path": "burned_in_media",
+      "row_id": "P4:06a_cg_master_timeline",
+      "actual_row_id": "P4:06a_cg_master_timeline",
+      "kind": "data_timeline_label",
+      "text": "1842 \u2014 Crawford Long",
+      "in_s": 317.38,
+      "out_s": 319.98,
+      "source_manifest": "GRAPHICS_REPAIRS_MANIFEST_v05c.json",
+      "media_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J5842_graphics_v05c/P4_06a_cg_master_timeline.mp4",
+      "media_sha256": "d9e406f0cbc98ddb7dc99a6187533e7d3ae1997ffa76ff209a5297b40ba3ac87",
+      "old_in_s": 331.3,
+      "old_out_s": 333.9
+    },
+    {
+      "layer": "baked_credit",
+      "render_path": "burned_in_media",
+      "row_id": "P4:08b_arch_ether_monument",
+      "actual_row_id": "P4:08b_arch_ether_monument",
+      "kind": "archive_credit",
+      "text": "Ether Monument (1868), Boston Public Garden / CC0",
+      "in_s": 335.58,
+      "out_s": 338.94,
+      "source_manifest": "ARCHIVE_COMPOSITES_v08.json",
+      "media_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J2563_archive_composites_v08/P4_08b_arch_ether_monument.mp4",
+      "media_sha256": "5961c8170228c21a1149ce16714209f44718cd05a9bbfa5ed5feb617c6c5c5ad",
+      "old_in_s": 349.5,
+      "old_out_s": 352.86
+    },
+    {
+      "layer": "baked_cue",
+      "render_path": "burned_in_media",
+      "row_id": "P4:08b_arch_ether_monument",
+      "actual_row_id": "P4:08b_arch_ether_monument",
+      "kind": "label",
+      "text": "MONUMENT",
+      "in_s": 338.94,
+      "out_s": 340.44,
+      "source_manifest": "ARCHIVE_COMPOSITES_v08.json",
+      "media_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J2563_archive_composites_v08/P4_08b_arch_ether_monument.mp4",
+      "media_sha256": "5961c8170228c21a1149ce16714209f44718cd05a9bbfa5ed5feb617c6c5c5ad",
+      "old_in_s": 352.86,
+      "old_out_s": 354.36
+    },
+    {
+      "layer": "baked_credit",
+      "render_path": "burned_in_media",
+      "row_id": "P4:08b_arch_ether_monument",
+      "actual_row_id": "P4:08b_arch_ether_monument",
+      "kind": "archive_credit",
+      "text": "Ether Monument (1868), Boston Public Garden / CC0",
+      "in_s": 340.44,
+      "out_s": 340.88,
+      "source_manifest": "ARCHIVE_COMPOSITES_v08.json",
+      "media_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J2563_archive_composites_v08/P4_08b_arch_ether_monument.mp4",
+      "media_sha256": "5961c8170228c21a1149ce16714209f44718cd05a9bbfa5ed5feb617c6c5c5ad",
+      "old_in_s": 354.36,
+      "old_out_s": 354.8
+    },
+    {
+      "layer": "external_overlay",
+      "render_path": "external_overlay",
+      "row_id": "P4:09a",
+      "kind": "fact",
+      "planned_text": "No claimant named",
+      "text": "No claimant named",
+      "anchor_text": "doesn't name a single one of them.",
+      "word_indices": [
+        849,
+        850,
+        851,
+        852,
+        853,
+        854,
+        855
+      ],
+      "raw_stt_indices": [
+        1698,
+        1700,
+        1702,
+        1704,
+        1706,
+        1708,
+        1710
+      ],
+      "spoken_in_s": 345.1,
+      "in_s": 345.1,
+      "evidence_end_s": 345.3,
+      "row_window_s": [
+        340.88,
+        346.28
+      ],
+      "status": "scheduled",
+      "note": "Spoken phrase. Card starts on its last anchor word.",
+      "actual_row_id": "P4:09a",
+      "out_s": 347.1,
+      "old_in_s": 359.02,
+      "old_out_s": 361.02
+    },
+    {
+      "layer": "baked_cue",
+      "render_path": "burned_in_media",
+      "row_id": "P5:01_card_p05",
+      "actual_row_id": "P5:01_card_p05",
+      "kind": "chapter_heading",
+      "text": "Across the Ocean",
+      "in_s": 352.34,
+      "out_s": 355.94,
+      "source_manifest": "GRAPHICS_REPAIRS_MANIFEST_v05c.json",
+      "media_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J5662_graphics_v05b/P5_01_card_p05.mp4",
+      "media_sha256": "e809f5cfe800ef1095ba7b70b74c77b0a49fb115f8d5df1458b5ac6ae4926eac",
+      "old_in_s": 366.26,
+      "old_out_s": 369.86
+    },
+    {
+      "layer": "external_overlay",
+      "render_path": "external_overlay",
+      "row_id": "P5:02a",
+      "kind": "when",
+      "planned_text": "London, 21 December 1846",
+      "text": "London, 21 December 1846",
+      "anchor_text": "21st of December 1846 in London,",
+      "word_indices": [
+        874,
+        875,
+        876,
+        877,
+        878,
+        879
+      ],
+      "raw_stt_indices": [
+        1748,
+        1750,
+        1752,
+        1754,
+        1756,
+        1758
+      ],
+      "spoken_in_s": 356.54,
+      "in_s": 356.54,
+      "evidence_end_s": 357.04,
+      "row_window_s": [
+        357.11,
+        360.88
+      ],
+      "status": "scheduled",
+      "note": "Spoken phrase. Card starts on its last anchor word. Ends when the name card starts.",
+      "actual_row_id": "P5:01_card_p05",
+      "reconciliation": "Follows spoken word timing without changing J2659 row boundaries.",
+      "out_s": 357.88,
+      "old_in_s": 370.46,
+      "old_out_s": 371.8
+    },
+    {
+      "layer": "baked_credit",
+      "render_path": "burned_in_media",
+      "row_id": "P5:03a_arch_squire_inhaler_1846",
+      "actual_row_id": "P5:03a_arch_squire_inhaler_1846",
+      "kind": "archive_credit",
+      "text": "Squire Ether Inhaler (1846), Wellcome / CC BY 4.0",
+      "in_s": 365.92,
+      "out_s": 369.42,
+      "source_manifest": "ARCHIVE_COMPOSITES_v09.json",
+      "media_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J2563_archive_composites_v09/P5_03a_arch_squire_inhaler_1846.mp4",
+      "media_sha256": "a619d21615b9998f36a9149c99acb1f5369e84c5db9569092554fdc8f16e53e0",
+      "old_in_s": 379.84,
+      "old_out_s": 383.34
+    },
+    {
+      "layer": "baked_credit",
+      "render_path": "burned_in_media",
+      "row_id": "P5:04a",
+      "actual_row_id": "P5:04a",
+      "kind": "archive_credit",
+      "text": "E. Board, Liston Operating (1846), Wellcome / CC BY 4.0",
+      "in_s": 381.28,
+      "out_s": 384.78,
+      "source_manifest": "ARCHIVE_COMPOSITES_v09.json",
+      "media_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J2563_archive_composites_v09/P5_04a.mp4",
+      "media_sha256": "c7d6916b0906d026c7844bc9b6ec880c338572864aa873eb16fe7ee698f37c57",
+      "old_in_s": 395.2,
+      "old_out_s": 398.7
+    },
+    {
+      "layer": "external_overlay",
+      "render_path": "external_overlay",
+      "row_id": "P5:04b",
+      "kind": "when",
+      "planned_text": "Edinburgh, 4 November 1847",
+      "text": "Next year, Edinburgh",
+      "anchor_text": "next year in Edinburgh,",
+      "word_indices": [
+        940,
+        941,
+        942,
+        943
+      ],
+      "raw_stt_indices": [
+        1880,
+        1882,
+        1884,
+        1886
+      ],
+      "spoken_in_s": 389.12,
+      "in_s": 389.12,
+      "evidence_end_s": 389.68,
+      "row_window_s": [
+        388.04,
+        395.58
+      ],
+      "status": "scheduled",
+      "note": "4 November 1847 is not spoken.",
+      "actual_row_id": "P5:04b",
+      "out_s": 391.12,
+      "old_in_s": 403.04,
+      "old_out_s": 405.04
+    },
+    {
+      "layer": "external_overlay",
+      "render_path": "external_overlay",
+      "row_id": "P5:04b",
+      "kind": "who",
+      "planned_text": "James Young Simpson (1811\u20131870) \u2014 Edinburgh obstetrician",
+      "text": "James Young Simpson (1811\u20131870) \u2014 Edinburgh obstetrician",
+      "anchor_text": "James Young Simpson",
+      "word_indices": [
+        947,
+        948,
+        949
+      ],
+      "raw_stt_indices": [
+        1894,
+        1896,
+        1898
+      ],
+      "spoken_in_s": 391.86,
+      "in_s": 391.86,
+      "evidence_end_s": 392.4,
+      "row_window_s": [
+        388.04,
+        395.58
+      ],
+      "status": "scheduled",
+      "note": "Spoken phrase. Card starts on its last anchor word.",
+      "actual_row_id": "P5:04b",
+      "out_s": 395.06,
+      "old_in_s": 405.78,
+      "old_out_s": 408.98
+    },
+    {
+      "layer": "external_overlay",
+      "render_path": "external_overlay",
+      "row_id": "P5:05a",
+      "kind": "label",
+      "planned_text": "CHLOROFORM",
+      "text": "CHLOROFORM",
+      "anchor_text": "chloroform",
+      "word_indices": [
+        966
+      ],
+      "raw_stt_indices": [
+        1932
+      ],
+      "spoken_in_s": 399.32,
+      "in_s": 399.32,
+      "evidence_end_s": 400.1,
+      "row_window_s": [
+        395.58,
+        401.56
+      ],
+      "status": "scheduled",
+      "note": "Spoken phrase. Card starts on its last anchor word.",
+      "actual_row_id": "P5:05a",
+      "out_s": 401.32,
+      "old_in_s": 413.24,
+      "old_out_s": 415.24
+    },
+    {
+      "layer": "baked_credit",
+      "render_path": "burned_in_media",
+      "row_id": "P5:06a_arch_simpson_1847",
+      "actual_row_id": "P5:06a_arch_simpson_1847",
+      "kind": "archive_credit",
+      "text": "Simpson, Account of a New Anaesthetic Agent (1847)",
+      "in_s": 406.58,
+      "out_s": 410.08,
+      "source_manifest": "ARCHIVE_COMPOSITES_v09.json",
+      "media_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J2563_archive_composites_v09/P5_06a_arch_simpson_1847.mp4",
+      "media_sha256": "8b558db9e4279ecba5b734f487d77e7c8d3b27a676ca2371f692ac3b29766fac",
+      "old_in_s": 420.5,
+      "old_out_s": 424.0
+    },
+    {
+      "layer": "external_overlay",
+      "render_path": "external_overlay",
+      "row_id": "P5:06b",
+      "kind": "when",
+      "planned_text": "London, 7 April 1853",
+      "text": "1853",
+      "anchor_text": "1853,",
+      "word_indices": [
+        996
+      ],
+      "raw_stt_indices": [
+        1992
+      ],
+      "spoken_in_s": 413.98,
+      "in_s": 413.98,
+      "evidence_end_s": 415.24,
+      "row_window_s": [
+        412.88,
+        415.71
+      ],
+      "status": "scheduled",
+      "note": "7 April is not spoken. Ends cleanly at 429.63 s (P5:06b boundary) before P5:07a Snow inhaler archive plate.",
+      "actual_row_id": "P5:06b",
+      "out_s": 415.71,
+      "old_in_s": 427.9,
+      "old_out_s": 429.63
+    },
+    {
+      "layer": "external_overlay",
+      "render_path": "external_overlay",
+      "row_id": "P5:06b",
+      "kind": "who",
+      "planned_text": "John Snow (1813\u20131858) \u2014 London physician",
+      "text": "John Snow (1813\u20131858) \u2014 London physician",
+      "anchor_text": "John Snow",
+      "word_indices": [
+        1001,
+        1002
+      ],
+      "raw_stt_indices": [
+        2002,
+        2004
+      ],
+      "spoken_in_s": 417.62,
+      "in_s": 417.62,
+      "evidence_end_s": 418.039,
+      "row_window_s": [
+        412.88,
+        415.71
+      ],
+      "status": "scheduled",
+      "note": "Spoken phrase. Card starts on its last anchor word.",
+      "actual_row_id": "P5:07a_arch_snow_chloroform_1858",
+      "reconciliation": "Follows spoken word timing without changing J2659 row boundaries.",
+      "out_s": 420.82,
+      "old_in_s": 431.54,
+      "old_out_s": 434.74
+    },
+    {
+      "layer": "baked_credit",
+      "render_path": "burned_in_media",
+      "row_id": "P5:07a_arch_snow_chloroform_1858",
+      "actual_row_id": "P5:07a_arch_snow_chloroform_1858",
+      "kind": "archive_credit",
+      "text": "Snow-type chloroform inhaler (1848-1870), Wellcome L0058154 / CC BY 4.0",
+      "in_s": 420.88,
+      "out_s": 423.68,
+      "source_manifest": "ARCHIVE_COMPOSITES_v10c.json",
+      "media_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J5662_archive_composites_v10b/P5_07a_arch_snow_chloroform_1858.mp4",
+      "media_sha256": "9420f41f9a2f0682c8d67542b1d4b3f8212a349603936a7627f349c7fbf568e2",
+      "old_in_s": 434.8,
+      "old_out_s": 437.6
+    },
+    {
+      "layer": "external_overlay",
+      "render_path": "external_overlay",
+      "row_id": "P5:09a",
+      "kind": "when",
+      "planned_text": "Today",
+      "text": "Today",
+      "anchor_text": "Today,",
+      "word_indices": [
+        1052
+      ],
+      "raw_stt_indices": [
+        2104
+      ],
+      "spoken_in_s": 438.8,
+      "in_s": 438.8,
+      "evidence_end_s": 439.3,
+      "row_window_s": [
+        437.88,
+        444.58
+      ],
+      "status": "scheduled",
+      "note": "Spoken phrase. Card starts on its last anchor word.",
+      "actual_row_id": "P5:09a",
+      "out_s": 440.8,
+      "old_in_s": 452.72,
+      "old_out_s": 454.72
+    },
+    {
+      "layer": "baked_cue",
+      "render_path": "burned_in_media",
+      "row_id": "P5:09b_cg_safety_stadium",
+      "actual_row_id": "P5:09b_cg_safety_stadium",
+      "kind": "baked_label",
+      "text": "1 in 100,000",
+      "in_s": 446.66,
+      "out_s": 448.28,
+      "source_manifest": "FREE_GRAPHICS_MANIFEST_v03.json",
+      "media_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J2563_free_graphics_v03/P5_09b_cg_safety_stadium.mp4",
+      "media_sha256": "cbc5c24f54a042005d9257eb4bd803cc7c6952c905c54887e624e16c7572f82f",
+      "old_in_s": 460.58,
+      "old_out_s": 462.2
+    },
+    {
+      "layer": "baked_cue",
+      "render_path": "burned_in_media",
+      "row_id": "P5:09b_cg_safety_stadium",
+      "actual_row_id": "P5:09b_cg_safety_stadium",
+      "kind": "baked_label",
+      "text": "90,000 people",
+      "in_s": 450.24,
+      "out_s": 451.82,
+      "source_manifest": "FREE_GRAPHICS_MANIFEST_v03.json",
+      "media_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J2563_free_graphics_v03/P5_09b_cg_safety_stadium.mp4",
+      "media_sha256": "cbc5c24f54a042005d9257eb4bd803cc7c6952c905c54887e624e16c7572f82f",
+      "old_in_s": 464.16,
+      "old_out_s": 465.74
+    },
+    {
+      "layer": "external_overlay",
+      "render_path": "external_overlay",
+      "row_id": "P5:11a",
+      "kind": "label",
+      "planned_text": "ANAESTHETIST",
+      "text": "ANAESTHETIST",
+      "anchor_text": "anesthetist,",
+      "word_indices": [
+        1105
+      ],
+      "raw_stt_indices": [
+        2210
+      ],
+      "spoken_in_s": 463.56,
+      "in_s": 463.56,
+      "evidence_end_s": 464.48,
+      "row_window_s": [
+        459.68,
+        467.28
+      ],
+      "status": "scheduled",
+      "note": "Spoken phrase. Card starts on its last anchor word.",
+      "actual_row_id": "P5:11a",
+      "out_s": 465.56,
+      "old_in_s": 477.48,
+      "old_out_s": 479.48
+    },
+    {
+      "layer": "baked_cue",
+      "render_path": "burned_in_media",
+      "row_id": "P5:12a_cg_anesthetist_monitor",
+      "actual_row_id": "P5:12a_cg_anesthetist_monitor",
+      "kind": "baked_label",
+      "text": "Just asleep enough",
+      "in_s": 474.6,
+      "out_s": 477.28,
+      "source_manifest": "FREE_GRAPHICS_MANIFEST_v03.json",
+      "media_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J2563_free_graphics_v03/P5_12a_cg_anesthetist_monitor.mp4",
+      "media_sha256": "c3eef98df3c53233c5199b50691ee945e8e50c293ed166b8ac2b9309e8842cb7",
+      "old_in_s": 488.52,
+      "old_out_s": 491.2
+    },
+    {
+      "layer": "baked_credit",
+      "render_path": "burned_in_media",
+      "row_id": "P5:14a",
+      "actual_row_id": "P5:14a",
+      "kind": "archive_credit",
+      "text": "Cheyne, Antiseptic Surgery (1882), Wellcome / CC BY 4.0",
+      "in_s": 488.63,
+      "out_s": 492.13,
+      "source_manifest": "ARCHIVE_COMPOSITES_v09.json",
+      "media_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J2563_archive_composites_v09/P5_14a.mp4",
+      "media_sha256": "31807644f490c6e932b085a2f6e8f3a2f8cf2f95b655018b2ff5f6ea23a660cd",
+      "old_in_s": 502.55,
+      "old_out_s": 506.05
+    },
+    {
+      "layer": "baked_cue",
+      "render_path": "burned_in_media",
+      "row_id": "P5:16a",
+      "actual_row_id": "P5:16a",
+      "kind": "baked_label",
+      "text": "A gas",
+      "in_s": 510.92,
+      "out_s": 511.82,
+      "source_manifest": "FREE_GRAPHICS_MANIFEST_v03.json",
+      "media_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J2563_free_graphics_v03/P5_16a.mp4",
+      "media_sha256": "9da2e51cada90dac04d11d46f2f26aab34f1d756d28a65ed104cb7200779d385",
+      "old_in_s": 524.84,
+      "old_out_s": 525.74
+    },
+    {
+      "layer": "baked_cue",
+      "render_path": "burned_in_media",
+      "row_id": "P5:16a",
+      "actual_row_id": "P5:16a",
+      "kind": "baked_label",
+      "text": "A bag",
+      "in_s": 512.02,
+      "out_s": 512.84,
+      "source_manifest": "FREE_GRAPHICS_MANIFEST_v03.json",
+      "media_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J2563_free_graphics_v03/P5_16a.mp4",
+      "media_sha256": "9da2e51cada90dac04d11d46f2f26aab34f1d756d28a65ed104cb7200779d385",
+      "old_in_s": 525.94,
+      "old_out_s": 526.76
+    },
+    {
+      "layer": "baked_cue",
+      "render_path": "burned_in_media",
+      "row_id": "P5:16a",
+      "actual_row_id": "P5:16a",
+      "kind": "baked_label",
+      "text": "A globe",
+      "in_s": 513.12,
+      "out_s": 514.28,
+      "source_manifest": "FREE_GRAPHICS_MANIFEST_v03.json",
+      "media_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J2563_free_graphics_v03/P5_16a.mp4",
+      "media_sha256": "9da2e51cada90dac04d11d46f2f26aab34f1d756d28a65ed104cb7200779d385",
+      "old_in_s": 527.04,
+      "old_out_s": 528.2
+    },
+    {
+      "layer": "baked_cue",
+      "render_path": "burned_in_media",
+      "row_id": "P5:17_cream_end_card",
+      "actual_row_id": "P5:17_cream_end_card",
+      "kind": "baked_label",
+      "text": "History of Science",
+      "in_s": 518.8,
+      "out_s": 521.38,
+      "source_manifest": "FREE_GRAPHICS_MANIFEST_v03.json",
+      "media_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J2563_free_graphics_v03/P5_17_cream_end_card.mp4",
+      "media_sha256": "f1af1c944b8b21b14932856bef4869d1c59efea2bb652901fda036f879ac839d",
+      "old_in_s": 532.72,
+      "old_out_s": 535.3
+    }
+  ],
+  "superseded_by_baked": [
+    {
+      "row_id": "P2:07b_cg_timeline_42yr",
+      "kind": "when",
+      "planned_text": "Jefferson, Georgia, 30 March 1842",
+      "baked_row_id": "P2:07b_cg_timeline_42yr",
+      "baked_text": "March 1842",
+      "status": "rendered_in_baked_media",
+      "reason": "Baked into J5842_graphics_v05c/P2_07b_cg_timeline_42yr.mp4 at 149.70-153.20 s (after Crawford Long WHO ends at 149.60 s). Unspoken 'Jefferson, Georgia, 30 March' stays held."
+    },
+    {
+      "row_id": "P2:09b_arch_long_1849",
+      "kind": "when",
+      "planned_text": "Published 1849 (7 years later)",
+      "baked_row_id": "P2:09b_arch_long_1849",
+      "baked_text": "7 years later",
+      "status": "rendered_in_baked_media",
+      "reason": "Already baked into J2563_archive_composites_v06/P2_09b_arch_long_1849.mp4 at 168.68-170.68 s; external duplicate removed."
+    },
+    {
+      "row_id": "P3:05b",
+      "kind": "label",
+      "planned_text": "ETHER",
+      "baked_row_id": "P3:05b",
+      "baked_text": "ETHER",
+      "status": "rendered_in_baked_media",
+      "reason": "Already baked into J2563_archive_composites_v07/P3_05b.mp4 at 222.44-223.94 s; external duplicate ETHER render path removed."
+    },
+    {
+      "row_id": "P4:02b",
+      "kind": "fact",
+      "planned_text": "Patent No. 4,848",
+      "baked_row_id": "P4:03a_arch_letheon_patent",
+      "baked_text": "PATENT",
+      "status": "rendered_in_baked_media",
+      "reason": "Already baked into J2563_archive_composites_v08/P4_03a_arch_letheon_patent.mp4 at 288.80-290.30 s; external duplicate PATENT render path removed. Unspoken 'No. 4,848' stays held."
+    },
+    {
+      "row_id": "P4:04c_cg_anesthesia_etymology",
+      "kind": "label",
+      "planned_text": "ANAESTHESIA",
+      "baked_row_id": "P4:04c_cg_anesthesia_etymology",
+      "baked_text": "ANAESTHESIA",
+      "status": "rendered_in_baked_media",
+      "reason": "Already baked into J2563_free_graphics_v03/P4_04c_cg_anesthesia_etymology.mp4 at 310.00-313.10 s (and 'Without feeling' 313.68-314.50 s); external duplicate ANAESTHESIA render path removed."
+    },
+    {
+      "row_id": "P4:06a_cg_master_timeline",
+      "kind": "data",
+      "planned_text": "master timeline of the four claimants (1800 Davy, 1842 Long, 1844 Wells, 1846 Morton & Jackson)",
+      "baked_row_id": "P4:06a_cg_master_timeline",
+      "baked_text": "1844 \u2014 Two years earlier / 1842 \u2014 Crawford Long",
+      "status": "rendered_in_baked_media",
+      "reason": "Baked into J5842_graphics_v05c/P4_06a_cg_master_timeline.mp4 (dated master timeline: 328.42-330.70 s and 331.30-333.90 s); external duplicate render path removed."
+    },
+    {
+      "row_id": "P5:09b_cg_safety_stadium",
+      "kind": "data",
+      "planned_text": "a counter that ticks to 1 in 100,000 beside a stadium diagram of 90,000 seats with a single lit dot",
+      "baked_row_id": "P5:09b_cg_safety_stadium",
+      "baked_text": "1 in 100,000 / 90,000 people",
+      "status": "rendered_in_baked_media",
+      "reason": "Already baked into J2563_free_graphics_v03/P5_09b_cg_safety_stadium.mp4 (460.58-462.20 s and 464.16-465.74 s); external duplicate render path removed."
+    }
+  ],
+  "credits": [
+    {
+      "row_id": "P1:12",
+      "kind": "archive_credit",
+      "text": "Par\u00e9 instruments, Wellcome / CC BY 4.0",
+      "intervals_s": [
+        [
+          63.32,
+          66.8
+        ]
+      ],
+      "in_s": 63.32,
+      "out_s": 66.8,
+      "source_asset": "archive_P1_09b",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Hand_coloured_illustration_of_surgical_instruments_Wellcome_L0041135.jpg",
+      "status": "baked_on_screen",
+      "render_path": "burned_in_media",
+      "source_manifest": "ARCHIVE_COMPOSITES_v06.json",
+      "media_sha256": "9ac0c354e9af646c317a1981fa18ab4816e602271ac24a965a89fd56fc2e90f0",
+      "old_row_id": "P1:09b"
+    },
+    {
+      "row_id": "P2:04a_arch_davy_1800",
+      "kind": "archive_credit",
+      "text": "Davy, Researches (1800), p. 556",
+      "intervals_s": [
+        [
+          94.58,
+          99.58
+        ]
+      ],
+      "in_s": 94.58,
+      "out_s": 99.58,
+      "source_asset": "archive_P2_04a_arch_davy_1800",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Researches,_chemical_and_philosophical_-_chiefly_concerning_nitrous_oxide,_or_diphlogisticated_nitrous_air,_and_its_respiration_(IA_researcheschemic00davy).pdf",
+      "status": "baked_on_screen",
+      "render_path": "burned_in_media",
+      "source_manifest": "ARCHIVE_COMPOSITES_v06.json",
+      "media_sha256": "1d169282fd537ea80fde5fe1eab1974ac84688731aef864fe6eff29b8796fabe",
+      "old_in_s": 108.5,
+      "old_out_s": 113.5
+    },
+    {
+      "row_id": "P2:05a_arch_laughing_gas_broadside",
+      "kind": "archive_credit",
+      "text": "Gillray (1802), Library of Congress / Commons; broadside: own drawing",
+      "intervals_s": [
+        [
+          107.28,
+          111.84
+        ]
+      ],
+      "in_s": 107.28,
+      "out_s": 111.84,
+      "source_asset": "archive_P2_05a_arch_laughing_gas_broadside",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Scientific_researches!_-_New_discoveries_in_pneumaticks!_-_or_-_An_experimental_lecture_on_the_powers_of_air_-_-Js._Gillray_inv._%26_fect._LCCN94509819.jpg",
+      "status": "baked_on_screen",
+      "render_path": "burned_in_media",
+      "source_manifest": "ARCHIVE_COMPOSITES_v07.json",
+      "media_sha256": "e7b075d32c24794a81c2230cfbc00a69674ac543db64af6db54b6f1dbe7d6daf",
+      "old_in_s": 121.2,
+      "old_out_s": 125.76
+    },
+    {
+      "row_id": "P2:09b_arch_long_1849",
+      "kind": "archive_credit",
+      "text": "Long, Southern Med. & Surg. J. (Dec 1849)",
+      "intervals_s": [
+        [
+          152.22,
+          154.76
+        ],
+        [
+          156.76,
+          159.21
+        ]
+      ],
+      "in_s": 152.22,
+      "out_s": 159.21,
+      "source_asset": "archive_P2_09b_arch_long_1849",
+      "page_url": "https://commons.wikimedia.org/wiki/File:The_Southern_medical_and_surgical_journal_(serial)_(IA_southernmedicals05medi).pdf",
+      "status": "baked_on_screen",
+      "render_path": "burned_in_media",
+      "source_manifest": "ARCHIVE_COMPOSITES_v06.json",
+      "media_sha256": "ca1dd1d6bc9a2b30ba7e2844965b30bbcaf7ae35f3f152cc9ede04abe1b413a6",
+      "old_in_s": 166.14,
+      "old_out_s": 173.13
+    },
+    {
+      "row_id": "P3:05b",
+      "kind": "archive_credit",
+      "text": "Morton inhaler replica, Wellcome / CC BY 4.0",
+      "intervals_s": [
+        [
+          204.78,
+          208.52
+        ],
+        [
+          210.02,
+          212.76
+        ]
+      ],
+      "in_s": 204.78,
+      "out_s": 212.76,
+      "source_asset": "archive_P3_05b",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Anaesthetics;_Morton%27s_Ether_Inhaler_Wellcome_L0018234.jpg",
+      "status": "baked_on_screen",
+      "render_path": "burned_in_media",
+      "source_manifest": "ARCHIVE_COMPOSITES_v07.json",
+      "media_sha256": "8e7d00fd31de74424e0d60ae77664cba68e6d8cc3e72437fe681c2ecda4cfb37",
+      "old_in_s": 218.7,
+      "old_out_s": 226.68
+    },
+    {
+      "row_id": "P3:09a_arch_ether_dome_1847",
+      "kind": "archive_credit",
+      "text": "Southworth & Hawes (1847), Google Art Project / Public domain",
+      "intervals_s": [
+        [
+          244.58,
+          248.08
+        ]
+      ],
+      "in_s": 244.58,
+      "out_s": 248.08,
+      "source_asset": "archive_P3_09a_arch_ether_dome_1847",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Southworth_%26_Hawes_(American,_active_1844_-_1862)_-_Use_of_Ether_for_Anesthesia_-_Google_Art_Project.jpg",
+      "status": "baked_on_screen",
+      "render_path": "burned_in_media",
+      "source_manifest": "ARCHIVE_COMPOSITES_v10c.json",
+      "media_sha256": "036d9eab0169f1422349f3ee2b94b4f53a51461f4afc4930d2d2a1220ba0f98b",
+      "reconciliation": "Reconciled from stale 'Getty / Commons' wording to approved Google Art Project file required by J2659.",
+      "old_in_s": 258.5,
+      "old_out_s": 262.0
+    },
+    {
+      "row_id": "P4:03a_arch_letheon_patent",
+      "kind": "archive_credit",
+      "text": "US Patent No. 4,848 (12 Nov 1846), NLM / USPTO",
+      "intervals_s": [
+        [
+          271.94,
+          274.88
+        ],
+        [
+          276.38,
+          276.66
+        ]
+      ],
+      "in_s": 271.94,
+      "out_s": 276.66,
+      "source_asset": "archive_P4_03a_arch_letheon_patent",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Copy_of_letters_patent_granted_to_W.T.G._Morton,_M.D._-_for_the_discovery_of_etherization,_together_with_the_specification_on_which_the_patent_issued_(IA_0313207.nlm.nih.gov).pdf",
+      "status": "baked_on_screen",
+      "render_path": "burned_in_media",
+      "source_manifest": "ARCHIVE_COMPOSITES_v08.json",
+      "media_sha256": "30e9e09adc10dfb014b525916a768c416082a72f0638fbaf2622990575f7855d",
+      "old_in_s": 285.86,
+      "old_out_s": 290.58
+    },
+    {
+      "row_id": "P4:08b_arch_ether_monument",
+      "kind": "archive_credit",
+      "text": "Ether Monument (1868), Boston Public Garden / CC0",
+      "intervals_s": [
+        [
+          335.58,
+          338.94
+        ],
+        [
+          340.44,
+          340.88
+        ]
+      ],
+      "in_s": 335.58,
+      "out_s": 340.88,
+      "source_asset": "archive_P4_08b_arch_ether_monument",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Ether_Monument_-_Boston_Public_Garden_-_Boston,_MA_-_DSC04197.jpg",
+      "status": "baked_on_screen",
+      "render_path": "burned_in_media",
+      "source_manifest": "ARCHIVE_COMPOSITES_v08.json",
+      "media_sha256": "5961c8170228c21a1149ce16714209f44718cd05a9bbfa5ed5feb617c6c5c5ad",
+      "old_in_s": 349.5,
+      "old_out_s": 354.8
+    },
+    {
+      "row_id": "P5:03a_arch_squire_inhaler_1846",
+      "kind": "archive_credit",
+      "text": "Squire Ether Inhaler (1846), Wellcome / CC BY 4.0",
+      "intervals_s": [
+        [
+          365.92,
+          369.42
+        ]
+      ],
+      "in_s": 365.92,
+      "out_s": 369.42,
+      "source_asset": "archive_P5_03a_arch_squire_inhaler_1846",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Copy_of_the_Squire-type_ether_inhaler_first_used_in_1846_Wellcome_L0057829.jpg",
+      "status": "baked_on_screen",
+      "render_path": "burned_in_media",
+      "source_manifest": "ARCHIVE_COMPOSITES_v09.json",
+      "media_sha256": "a619d21615b9998f36a9149c99acb1f5369e84c5db9569092554fdc8f16e53e0",
+      "old_in_s": 379.84,
+      "old_out_s": 383.34
+    },
+    {
+      "row_id": "P5:04a",
+      "kind": "archive_credit",
+      "text": "E. Board, Liston Operating (1846), Wellcome / CC BY 4.0",
+      "intervals_s": [
+        [
+          381.28,
+          384.78
+        ]
+      ],
+      "in_s": 381.28,
+      "out_s": 384.78,
+      "source_asset": "archive_P5_04a",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Robert_Liston_operating._Wellcome_M0005603.jpg",
+      "status": "baked_on_screen",
+      "render_path": "burned_in_media",
+      "source_manifest": "ARCHIVE_COMPOSITES_v09.json",
+      "media_sha256": "c7d6916b0906d026c7844bc9b6ec880c338572864aa873eb16fe7ee698f37c57",
+      "old_in_s": 395.2,
+      "old_out_s": 398.7
+    },
+    {
+      "row_id": "P5:06a_arch_simpson_1847",
+      "kind": "archive_credit",
+      "text": "Simpson, Account of a New Anaesthetic Agent (1847)",
+      "intervals_s": [
+        [
+          406.58,
+          410.08
+        ]
+      ],
+      "in_s": 406.58,
+      "out_s": 410.08,
+      "source_asset": "archive_P5_06a_arch_simpson_1847",
+      "page_url": "https://commons.wikimedia.org/wiki/File:An_account_of_a_new_anaesthetic_agent_as_a_substitute_for_sulphuric_ether_in_surgery_and_midwifery_(IA_66950610R.nlm.nih.gov).pdf",
+      "status": "baked_on_screen",
+      "render_path": "burned_in_media",
+      "source_manifest": "ARCHIVE_COMPOSITES_v09.json",
+      "media_sha256": "8b558db9e4279ecba5b734f487d77e7c8d3b27a676ca2371f692ac3b29766fac",
+      "old_in_s": 420.5,
+      "old_out_s": 424.0
+    },
+    {
+      "row_id": "P5:07a_arch_snow_chloroform_1858",
+      "kind": "archive_credit",
+      "text": "Snow-type chloroform inhaler (1848-1870), Wellcome L0058154 / CC BY 4.0",
+      "intervals_s": [
+        [
+          420.88,
+          423.68
+        ]
+      ],
+      "in_s": 420.88,
+      "out_s": 423.68,
+      "source_asset": "archive_P5_07a_arch_snow_chloroform_1858",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Snow-type_chloroform_inhaler,_London,_England,_1848-1870_Wellcome_L0058154.jpg",
+      "status": "baked_on_screen",
+      "render_path": "burned_in_media",
+      "source_manifest": "ARCHIVE_COMPOSITES_v10c.json",
+      "media_sha256": "9420f41f9a2f0682c8d67542b1d4b3f8212a349603936a7627f349c7fbf568e2",
+      "reconciliation": "Replaced stale Snow 1858 book (Countway) source with approved JSON alternate Wellcome L0058154 inhaler photograph; restored on-screen credit at 434.80-437.60 s (after John Snow WHO ends at 434.74 s).",
+      "old_in_s": 434.8,
+      "old_out_s": 437.6
+    },
+    {
+      "row_id": "P5:14a",
+      "kind": "archive_credit",
+      "text": "Cheyne, Antiseptic Surgery (1882), Wellcome / CC BY 4.0",
+      "intervals_s": [
+        [
+          488.63,
+          492.13
+        ]
+      ],
+      "in_s": 488.63,
+      "out_s": 492.13,
+      "source_asset": "archive_P5_14a",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Use_of_the_Lister_carbolic_spray,_Antiseptic_surgery,_1882._Wellcome_M0003436.jpg",
+      "status": "baked_on_screen",
+      "render_path": "burned_in_media",
+      "source_manifest": "ARCHIVE_COMPOSITES_v09.json",
+      "media_sha256": "31807644f490c6e932b085a2f6e8f3a2f8cf2f95b655018b2ff5f6ea23a660cd",
+      "old_in_s": 502.55,
+      "old_out_s": 506.05
+    },
+    {
+      "row_id": "P1:06",
+      "actual_row_id": "P1:06",
+      "kind": "portrait_credit",
+      "text": "Portrait: C. Turner (1840), Wellcome / CC BY 4.0",
+      "in_s": 23.88,
+      "out_s": 27.08,
+      "source_asset": "portrait_P1_03a",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Portrait_of_Robert_Liston,_by_C._Turner,_1840._Wellcome_L0012831.jpg",
+      "status": "scheduled_with_name_card",
+      "render_path": "attached_to_who_card_when_portrait_used",
+      "parent_who_row_id": "P1:06",
+      "word_indices": [
+        880,
+        881
+      ],
+      "old_in_s": 371.8,
+      "old_out_s": 375.0,
+      "reconciliation": "Moved with Robert Liston WHO card to first spoken mention in Part 01 (v06)."
+    },
+    {
+      "row_id": "P2:02a",
+      "actual_row_id": "P2:02a",
+      "kind": "portrait_credit",
+      "text": "H. Davy, engr. W. Walker (1830), Wellcome / CC BY 4.0",
+      "in_s": 77.66,
+      "out_s": 80.86,
+      "source_asset": "portrait_P2_02a",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Sir_Humphry_Davy._Stipple_engraving_by_W._Walker,_1830,_afte_Wellcome_V0006497.jpg",
+      "status": "scheduled_with_name_card",
+      "render_path": "attached_to_who_card_when_portrait_used",
+      "parent_who_row_id": "P2:02a",
+      "word_indices": [
+        242,
+        243
+      ],
+      "old_in_s": 91.58,
+      "old_out_s": 94.78
+    },
+    {
+      "row_id": "P2:07a",
+      "actual_row_id": "P2:07a",
+      "kind": "portrait_credit",
+      "text": "C. W. Long, Wellcome / CC BY 4.0",
+      "in_s": 132.48,
+      "out_s": 135.68,
+      "source_asset": "portrait_P2_07a",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Portrait_of_Crawford_Williamson_Long._Wellcome_M0003193.jpg",
+      "status": "scheduled_with_name_card",
+      "render_path": "attached_to_who_card_when_portrait_used",
+      "parent_who_row_id": "P2:07a",
+      "word_indices": [
+        364,
+        365
+      ],
+      "old_in_s": 146.4,
+      "old_out_s": 149.6
+    },
+    {
+      "row_id": "P3:02a",
+      "kind": "portrait_credit",
+      "source_asset": "portrait_P3_02a",
+      "status": "held",
+      "render_path": "none_held",
+      "reason": "Held/unlicensed portrait \u2014 no approved credit/licence metadata; do not add."
+    },
+    {
+      "row_id": "P3:05a",
+      "kind": "portrait_credit",
+      "source_asset": "portrait_P3_05a",
+      "status": "held",
+      "render_path": "none_held",
+      "reason": "Held/unlicensed portrait \u2014 no approved credit/licence metadata; do not add."
+    },
+    {
+      "row_id": "P3:08a",
+      "kind": "portrait_credit",
+      "source_asset": "portrait_P3_08a",
+      "status": "held",
+      "render_path": "none_held",
+      "reason": "Held/unlicensed portrait \u2014 no approved credit/licence metadata; do not add."
+    },
+    {
+      "row_id": "P4:04a",
+      "kind": "portrait_credit",
+      "source_asset": "portrait_P4_04a",
+      "status": "held",
+      "render_path": "none_held",
+      "reason": "Held/unlicensed portrait \u2014 no approved credit/licence metadata; do not add."
+    },
+    {
+      "row_id": "P4:05b",
+      "kind": "portrait_credit",
+      "source_asset": "portrait_P4_05b",
+      "status": "held",
+      "render_path": "none_held",
+      "reason": "Held/unlicensed portrait \u2014 no approved credit/licence metadata; do not add."
+    },
+    {
+      "row_id": "P5:04b",
+      "kind": "portrait_credit",
+      "source_asset": "portrait_P5_04b",
+      "status": "held",
+      "render_path": "none_held",
+      "reason": "Held/unlicensed portrait \u2014 no approved credit/licence metadata; do not add."
+    },
+    {
+      "row_id": "P5:06b",
+      "kind": "portrait_credit",
+      "source_asset": "portrait_P5_06b",
+      "status": "held",
+      "render_path": "none_held",
+      "reason": "Held/unlicensed portrait \u2014 no approved credit/licence metadata; do not add."
+    }
+  ],
+  "held": [
+    {
+      "row_id": "P1:06",
+      "kind": "when",
+      "planned_text": "London, 1840s",
+      "status": "held",
+      "reason": "'1840s' is not spoken in Part 01; 'London' occurs 1.0 s before Liston WHO."
+    },
+    {
+      "row_id": "P1:06",
+      "kind": "label",
+      "planned_text": "SPEED MEANT MERCY",
+      "status": "held",
+      "reason": "Not verbatim spoken words (HOS WORDS gate requires verbatim match to VO)."
+    },
+    {
+      "row_id": "P1:07a",
+      "kind": "when",
+      "planned_text": "Boston, 16 October 1846",
+      "status": "held",
+      "reason": "Day '16' is not spoken in Part 01; 'October 1846' scheduled here and '16 October 1846' stays scheduled in Part 03 where spoken."
+    },
+    {
+      "row_id": "P1:13",
+      "kind": "when",
+      "planned_text": "Nearly 50 years earlier",
+      "status": "held",
+      "reason": "'nearly fifty years earlier' lands at 72.46 s, leaving only 0.42 s before Chapter II card at 72.88 s (< 0.8 s floor)."
+    },
+    {
+      "row_id": "P2:05a_arch_laughing_gas_broadside",
+      "kind": "when",
+      "planned_text": "Early 1800s",
+      "status": "held",
+      "reason": "Early 1800s is not spoken in this row."
+    },
+    {
+      "row_id": "P2:07b_cg_timeline_42yr",
+      "kind": "data",
+      "planned_text": "a timeline bar stretching from 1800 (Bristol) to 1842 (Jefferson, Georgia), spanning 42 years",
+      "status": "held",
+      "reason": "The 42-year span and the working-lifetime comparison are not spoken."
+    },
+    {
+      "row_id": "P2:08a",
+      "kind": "fact",
+      "planned_text": "$2.00 ether operation",
+      "status": "held",
+      "reason": "The two-dollar price is not spoken."
+    },
+    {
+      "row_id": "P3:02a",
+      "kind": "when",
+      "planned_text": "Hartford, December 1844",
+      "status": "held",
+      "reason": "One card at a time: 'Hartford' is spoken at 176.66 s inside the 2.42 s Chapter III card (P3:01_card_p03, 175.66-178.08 s), and 'December 1844' is spoken during the Horace Wells WHO card (179.64-182.84 s)."
+    },
+    {
+      "row_id": "P3:04a",
+      "kind": "when",
+      "planned_text": "Boston, January 1845",
+      "status": "held",
+      "reason": "January 1845 is not spoken. Boston alone is not this date."
+    },
+    {
+      "row_id": "P4:02b",
+      "kind": "when",
+      "planned_text": "12 November 1846",
+      "status": "held",
+      "reason": "12 November 1846 is not spoken. 'PATENT' is baked into P4:03a."
+    },
+    {
+      "row_id": "P4:08a",
+      "kind": "when",
+      "planned_text": "Boston Public Garden, 1868",
+      "status": "held",
+      "reason": "One card at a time: 1868 is not spoken, and 'public garden' lands at 350.72 s during P4:08b_arch_ether_monument (349.50-354.80 s), which already carries baked Ether Monument credit and MONUMENT label across the full row."
+    },
+    {
+      "layer": "external_overlay",
+      "render_path": "external_overlay",
+      "row_id": "P2:02b",
+      "kind": "label",
+      "planned_text": "NITROUS OXIDE",
+      "text": "NITROUS OXIDE",
+      "anchor_text": "nitrous oxide.",
+      "word_indices": [
+        249,
+        250
+      ],
+      "raw_stt_indices": [
+        498,
+        500
+      ],
+      "spoken_in_s": 94.38,
+      "in_s": 94.38,
+      "evidence_end_s": 94.96,
+      "row_window_s": [
+        95.2,
+        101.8
+      ],
+      "status": "held",
+      "note": "Spoken phrase. Card starts on its last anchor word.",
+      "actual_row_id": "P2:02a",
+      "reconciliation": "Follows spoken word timing without changing J2659 row boundaries.",
+      "out_s": 96.38,
+      "reason": "One card at a time. Overlaps external P2:02a/who (Humphry Davy (1778\u20131829) \u2014 Bristol chemist)."
+    }
+  ]
+}

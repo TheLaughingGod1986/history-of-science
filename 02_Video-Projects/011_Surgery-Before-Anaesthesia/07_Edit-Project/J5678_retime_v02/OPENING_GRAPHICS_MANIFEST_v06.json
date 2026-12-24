@@ -1,0 +1,91 @@
+{
+  "job": "J5678",
+  "version": "v06",
+  "spend_gbp": 0,
+  "credits_used": 0,
+  "status": "rebuilt_opening_promise_graphic_requires_j5669_acceptance",
+  "supersedes_provisional": "J5842_graphics_v05c/P1_07a_cg_three_chapters_map.mp4 (retained untouched)",
+  "rows": [
+    {
+      "row_id": "P1:02_cg_promise",
+      "replaces_old_row": "P1:07a_cg_three_chapters_map",
+      "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J5678_graphics_v06/P1_02_cg_promise_v01.mp4",
+      "bytes": 474351,
+      "sha256": "86287fa3fba6e373fdcd6be1f107dc5d4eeb93c7b62a50eec631f078674089dd",
+      "check_sheet_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J5678_graphics_v06/P1_02_cg_promise_v01_checks.jpg",
+      "check_sheet_sha256": "6beb678ee41eb3f1d2983c67f13b27a42cbb98d9fa08fd63038f8d4d60a9b886",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30,
+      "frames": 186,
+      "duration_s": 6.2,
+      "audio_streams": 0,
+      "in_s": 4.2,
+      "out_s": 10.4,
+      "plan_duration_s": 6.2,
+      "cues": [
+        {
+          "kind": "spoken_label",
+          "text": "the gas",
+          "anchor_text": "gas,",
+          "spoken_in_s": 4.98,
+          "in_s": 5.0,
+          "out_s": 5.98,
+          "duration_s": 0.98
+        },
+        {
+          "kind": "spoken_label",
+          "text": "country doctor",
+          "anchor_text": "country doctor,",
+          "spoken_in_s": 6.04,
+          "in_s": 6.04,
+          "out_s": 7.12,
+          "duration_s": 1.08
+        },
+        {
+          "kind": "spoken_label",
+          "text": "the demonstration",
+          "anchor_text": "demonstration",
+          "spoken_in_s": 7.16,
+          "in_s": 7.16,
+          "out_s": 9.92,
+          "duration_s": 2.76
+        }
+      ],
+      "luma_checks": [
+        {
+          "local_s": 0.3,
+          "abs_s": 4.5,
+          "mean": 109.4,
+          "p95": 192.0,
+          "std": 69.87,
+          "luma_ok": true
+        },
+        {
+          "local_s": 1.2,
+          "abs_s": 5.4,
+          "mean": 109.22,
+          "p95": 192.0,
+          "std": 69.38,
+          "luma_ok": true
+        },
+        {
+          "local_s": 2.3,
+          "abs_s": 6.5,
+          "mean": 108.64,
+          "p95": 192.0,
+          "std": 69.23,
+          "luma_ok": true
+        },
+        {
+          "local_s": 4.3,
+          "abs_s": 8.5,
+          "mean": 107.63,
+          "p95": 192.0,
+          "std": 69.95,
+          "luma_ok": true
+        }
+      ]
+    }
+  ]
+}
