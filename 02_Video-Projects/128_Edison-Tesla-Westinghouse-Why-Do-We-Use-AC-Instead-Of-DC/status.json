@@ -69,9 +69,20 @@
       "note": "104 of 104 clips KEEP by a non-maker (CLIP_DECISIONS_v02.json: 101 in J6860, 3 retries in J6925); 28 diagrams and cards and 20 archive crops KEEP (PR #1280). Merged by Chief (claude) 24 Dec 2026: PRs #1279, #1282, #1287, #1288."
     },
     "edit": {
-      "state": "todo",
+      "state": "doing",
       "due": "2026-12-30",
-      "waiting": "after picture plates KEEP"
+      "waiting": "",
+      "owner": "gemini",
+      "since": "2026-12-23T21:25Z",
+      "underway": false,
+      "steps": [
+        2,
+        6
+      ],
+      "steps_unit": "steps",
+      "left": "full 642.734 s render and gates; music (J6861) laid in after the 30 Dec renewal",
+      "eta": "2026-12-26",
+      "note": "J6862 prep complete: 5/5 diagram lay-ins PASS (P5:08a uses the v02 overlay), 642.734 s voice stem and house SFX stem PASS (voice -19.5 LUFS, SFX -48.1 LUFS), picture_qa source preflight PASS (0 fail, 0 warn), smoke renders PASS polish_gate. The 3 retry clips are kept, so the full render can start."
     },
     "thumbnails": {
       "state": "doing",
