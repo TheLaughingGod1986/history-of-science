@@ -1,0 +1,66 @@
+PRECHECK OK: 8 rows verified, spent_start=115/450
+
+=== VIDEO P4:05b t01 (16:9, 8s, Veo 3.1 - Lite, 5 cr; spent=115/450) ===
+  dismissed banner via 'Agree'
+  attached Start frame P4_05b_start_v01.png
+  Start frame verified pixel_dist=0.3596
+  clicked Create for HOS:011:J5668:P4:05b:t01 (balance_before=8810)
+  SAVED RAW FIRST (context_menu_720p_original): P4_05b_lite8s_t01_raw.mp4 (1214620 B, sha=6dafe246a6a37654)
+  VIDEO OK P4:05b t01: 1280x720 8.0s audio=0 decode=True debit=5 cr (8810->8805) (49.1s)
+
+=== VIDEO P4:09b t01 (16:9, 8s, Veo 3.1 - Lite, 5 cr; spent=120/450) ===
+  dismissed banner via 'Agree'
+  attached Start frame P4_09b_start_v02.png
+  Start frame verified pixel_dist=0.3585
+  clicked Create for HOS:011:J5668:P4:09b:t01 (balance_before=8805)
+  SAVED RAW FIRST (context_menu_720p_original): P4_09b_lite8s_t01_raw.mp4 (973052 B, sha=a6de091093da51e2)
+  VIDEO OK P4:09b t01: 1280x720 8.0s audio=0 decode=True debit=5 cr (8805->8800) (49.0s)
+
+=== VIDEO P5:02a t01 (16:9, 8s, Veo 3.1 - Lite, 5 cr; spent=125/450) ===
+  dismissed banner via 'Agree'
+  attached Start frame P5_02a_start_t2.png
+  Start frame verified pixel_dist=0.3309
+  clicked Create for HOS:011:J5668:P5:02a:t01 (balance_before=8800)
+  SAVED RAW FIRST (context_menu_720p_original): P5_02a_lite8s_t01_raw.mp4 (1295793 B, sha=7cb7bc7614748f6b)
+  VIDEO OK P5:02a t01: 1280x720 8.0s audio=0 decode=True debit=5 cr (8800->8795) (57.5s)
+
+=== VIDEO P5:03b t01 (16:9, 8s, Veo 3.1 - Lite, 5 cr; spent=130/450) ===
+  dismissed banner via 'Agree'
+  attached Start frame P5_03b_start_t1.png
+  Start frame verified pixel_dist=0.3572
+  clicked Create for HOS:011:J5668:P5:03b:t01 (balance_before=8795)
+  SAVED RAW FIRST (context_menu_720p_original): P5_03b_lite8s_t01_raw.mp4 (1756661 B, sha=de2e77045c0543d6)
+  VIDEO OK P5:03b t01: 1280x720 8.0s audio=0 decode=True debit=5 cr (8795->8790) (61.5s)
+
+=== VIDEO P5:04b t01 (16:9, 8s, Veo 3.1 - Lite, 5 cr; spent=135/450) ===
+  dismissed banner via 'Agree'
+  attached Start frame P5_04b_start_v02.png
+  Start frame verified pixel_dist=0.3586
+  clicked Create for HOS:011:J5668:P5:04b:t01 (balance_before=8790)
+  SAVED RAW FIRST (context_menu_720p_original): P5_04b_lite8s_t01_raw.mp4 (1693586 B, sha=d8d75143b8b7f997)
+  VIDEO OK P5:04b t01: 1280x720 8.0s audio=0 decode=True debit=5 cr (8790->8785) (48.5s)
+
+=== VIDEO P5:05a t01 (16:9, 8s, Veo 3.1 - Lite, 5 cr; spent=140/450) ===
+  dismissed banner via 'Agree'
+  attached Start frame P5_05a_start_v01.png
+  Start frame verified pixel_dist=0.341
+  clicked Create for HOS:011:J5668:P5:05a:t01 (balance_before=8785)
+  SAVED RAW FIRST (context_menu_720p_original): P5_05a_lite8s_t01_raw.mp4 (1704372 B, sha=ad7b5c8fa209af4f)
+  VIDEO OK P5:05a t01: 1280x720 8.0s audio=0 decode=True debit=5 cr (8785->8780) (57.1s)
+
+=== VIDEO P5:05b t01 (16:9, 8s, Veo 3.1 - Lite, 5 cr; spent=145/450) ===
+  dismissed banner via 'Agree'
+  attached Start frame P5_05b_start_v01.png
+  Start frame verified pixel_dist=0.3432
+  clicked Create for HOS:011:J5668:P5:05b:t01 (balance_before=8780)
+  SAVED RAW FIRST (context_menu_720p_original): P5_05b_lite8s_t01_raw.mp4 (1816505 B, sha=6bacaef11247df29)
+  VIDEO OK P5:05b t01: 1280x720 8.0s audio=0 decode=True debit=5 cr (8780->8775) (60.9s)
+
+=== VIDEO P3:04b t02 (16:9, 8s, Veo 3.1 - Lite, 5 cr; spent=150/450) ===
+  dismissed banner via 'Agree'
+  attached Start frame P3_04b_start_v01.png
+  Start frame verified pixel_dist=0.3738
+  clicked Create for HOS:011:J5668:P3:04b:t02 (balance_before=8775)
+  FAILED_POLICY P3:04b t02: warning Failed This result was blocked because it may include harmful content. Send feedback if you think this may be an error. You will be refunded for this generation. It may take several minutes for your refund to appear. Track status here refresh undo delete_forever (balance 8775->8775)
+RELEASED reservation HOS011_J5668_B4_8
+STOP: P3:04b FAILED_POLICY (no reword authorised)
