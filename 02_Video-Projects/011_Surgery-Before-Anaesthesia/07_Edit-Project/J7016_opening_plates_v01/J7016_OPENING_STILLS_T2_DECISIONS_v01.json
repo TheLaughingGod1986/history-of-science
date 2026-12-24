@@ -1,0 +1,51 @@
+{
+  "job": "J7020",
+  "reviews": "J7016",
+  "parent": "J5678",
+  "ruling": "orbit-with-ben:jobs/reviews/J7018/CHIEF_RULING.md",
+  "prior_review": "J7017 (HOS PR #1340)",
+  "maker_pr": "HOS PR #1341",
+  "reviewer": "gemini",
+  "maker": "claudecode",
+  "reviewed_at": "2026-12-24",
+  "scope": "Non-maker KEEP/FIX of 2 Route B Part 01 opening t2 corrected start stills (P1:09, P1:11); not picture PASS or assembly release",
+  "receipts": {
+    "sha256sums_t2": "16/16 OK (re-run by reviewer)",
+    "flow_credits_per_row": 0,
+    "balance": "7932 -> 7932 on both t2 receipts",
+    "gbp": 0,
+    "dims": "1376x768 (16:9) both",
+    "explorer_in_any_frame": false,
+    "gore_in_any_frame": false
+  },
+  "qa_crops": "NAS:studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J7016_opening_stills_v01/_qa_J7016t2/",
+  "qa_crops_sha256sums": "17/17 OK",
+  "summary": {
+    "KEEP": 2,
+    "FIX": 0,
+    "combined_7_rows_keep": 7,
+    "combined_7_rows_fix": 0
+  },
+  "rows": [
+    {
+      "row": "P1:09",
+      "take": 2,
+      "file": "P1_09_start_t2.png",
+      "sha256": "e16b9166bdda8fc8aa16a74cf9f040c591f11a087056ab72a068f92782e95436",
+      "decision": "KEEP",
+      "fault": null,
+      "t1_fault_resolved": "All 25 observer faces inspected individually at high zoom (P1_09_t2_facegrid_all25.png, P1_09_t2_faces_part1.png, P1_09_t2_faces_part2.png) plus pixel-exact 8x mouth close-ups on the six tightest faces (P1_09_t2_mouths_closeup_8x.png: 14_midC3, 15_midR1, 19_lowR1, 20_lowR2, 24_bot3, 25_bot4). Every observer mouth is closed with lips together; zero open mouths, zero parted lips, zero visible teeth.",
+      "notes": "Curved dark-oak tiered Boston operating theatre under tall sunlit multi-paned windows in warm daylight. 25 adult male observers spaced across five tiers with clear empty bench gaps between them (uncrowded, not packed); all seated quietly facing downward toward the unseen operating floor. Zoom on benches, hands, ledges and upper walls (P1_09_t2_benches_left.png, P1_09_t2_benches_right.png, P1_09_t2_upper_windows.png): all visible hands empty on laps or bare wooden rails; zero notebooks, papers, pocket watches, text, letters, plaques, gore or Explorer. Matches HOS 011 house style."
+    },
+    {
+      "row": "P1:11",
+      "take": 2,
+      "file": "P1_11_start_t2.png",
+      "sha256": "182a1d31be8d960091192e09922cd4bbc3c7279eaa047886bc5088f170ff138c",
+      "decision": "KEEP",
+      "fault": null,
+      "t1_fault_resolved": "Open notebook behind the bag is completely removed and replaced with a plain closed unmarked brown leather book on the rear table (P1_11_t2_candle_book_left_3x.png, P1_11_t2_silk_bag_3x.png). Wall patch left of the small window (P1_11_t2_wall_patch_5x.png) is a blank, out-of-focus cream rectangle with zero writing, lines or glyph marks.",
+      "notes": "Candlelit 1800 laboratory oak workbench still life, no people. Matte crinkled stitched dark-green woven oiled-silk bladder bag with turned wooden and brass stopcock mouthpiece (P1_11_t2_silk_bag_3x.png: clearly matte cloth with stitched seams, not a shiny modern balloon). Hand-blown glass pneumatic bell jar over clear glass water trough with brass valve piping, counterweight pulley and clear glass retort flask (P1_11_t2_glass_apparatus_2x.png, P1_11_t2_windowsill_bottles_4x.png): all glass sparkling clear with zero visible vapour. Bottles, jars, book spines and walls checked at 3x-6x (P1_11_t2_bookshelf_left_3x.png, P1_11_t2_centre_wall_shelf_4x.png, P1_11_t2_right_bottles_4x.png, P1_11_t2_mid_shelf_6x.png, P1_11_t2_top_jars_6x.png): zero bottle labels, zero text, letters, plaques, generated writing, gore or Explorer. Note only: the heavily shadowed middle-shelf sheet shows only a faint non-textual curved sketch outline (dimmer than J7017-passed t1), and the extreme top-left shadowed stoneware jars on top of the bookcase inherit faint out-of-focus glaze smudges from the cleared reference P2_02a_t1.png, unreadable and non-textual at 1x and 6x."
+    }
+  ]
+}
