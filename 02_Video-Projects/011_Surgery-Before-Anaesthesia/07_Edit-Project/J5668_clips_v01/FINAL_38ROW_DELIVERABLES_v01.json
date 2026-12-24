@@ -1,0 +1,2901 @@
+{
+  "job": "J5668",
+  "film": "011",
+  "built_by": "claudecode",
+  "built_utc": "2026-12-24T17:17Z",
+  "spend": {
+    "gbp": 0,
+    "flow_credits_this_step": 0,
+    "j5668_cumulative_credits": 278,
+    "cap": 400
+  },
+  "picture_pass": false,
+  "assembly_release": false,
+  "ben_final_watch_stands": true,
+  "perception": "Built from records, sha256 and ffprobe (counted frames) only. No video played, no audio heard.",
+  "inputs": {
+    "scope": "07_Edit-Project/J5661_scene_scope_v01/SCENE_REPAIR_SCOPE.json",
+    "cue_schedule": "07_Edit-Project/OVERLAY_CUE_SCHEDULE_v03.json (sha256 a97fa7d7ba4b)",
+    "records": [
+      "BATCH1_CLIP_DECISIONS_v01.json",
+      "BATCH2_CLIP_DECISIONS_v01.json",
+      "BATCH3_CLIP_DECISIONS_v01.json",
+      "BATCH4_CLIP_DECISIONS_v01.json",
+      "STEP2_BATCH_A_CLIP_DECISIONS_v01.json",
+      "STEP2_BATCH_B_CLIP_DECISIONS_v01.json",
+      "STEP3_OMNI_CLIP_DECISIONS_v01.json",
+      "STEP3_FINAL_SOURCES_v01.json"
+    ]
+  },
+  "timeline_note": "timeline_s are the original J2659 times. J5678 shifts every row after 86.80 s by delta = D - 86.80 when the new opening VO is accepted; source windows do not change.",
+  "counts": {
+    "SUPERSEDED_BY_J5663_NO_CHANGE": 6,
+    "CORRECTED_DELIVERABLE": 32
+  },
+  "routes": {
+    "flow_veo_3_1_lite_720p_silent": 20,
+    "kept_still_2cut_slow_push": 10,
+    "flow_omni_1_2_flash_720p_silent": 2
+  },
+  "problems": [],
+  "rows": [
+    {
+      "row_id": "P1:04a",
+      "scope_category": "FIX_RECOMMENDED",
+      "scope_finding": "FIX: adjacent native frames at 2.000 and 2.041667 s show abrupt reframing from dome/skylight to benches; used-window discontinuity, mean-luma jump 21.6077.",
+      "timeline_s": [
+        22.8,
+        26.78
+      ],
+      "scope_used_window_s": [
+        0.0,
+        3.98
+      ],
+      "original_source": {
+        "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P1_04a_t01.mp4",
+        "sha256": "7df2eb61ab842fcb9f118d1f78d8bb39cbb150d8ae8e8f311690bbc8295b66fd",
+        "kept_untouched": true
+      },
+      "status": "SUPERSEDED_BY_J5663_NO_CHANGE",
+      "deliverable": null,
+      "rationale": "Row lies inside the opening [0, 86.80) s that J5663 replaces with a new Part 01 script, VO and picture plan (J5672-J5678). Per J5663 no window is finalised or generated for the old durations; no old rejected plate becomes acceptable by moving it. Original kept untouched. Picture for the new opening is chosen in the new plan.",
+      "decision_chain": []
+    },
+    {
+      "row_id": "P1:05b",
+      "scope_category": "FIX_RECOMMENDED",
+      "scope_finding": "FIX: foreground bottle at right carries generated pseudo-writing in full-resolution midpoint (2.35 s); conspicuous white vapour merits Chief science/style check too.",
+      "timeline_s": [
+        35.8,
+        40.5
+      ],
+      "scope_used_window_s": [
+        0.0,
+        4.7
+      ],
+      "original_source": {
+        "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P1_05b_t01.mp4",
+        "sha256": "ec0a1118846ab55126ca56aae3602ad07f9af410b65e69ca68fa33635c8c5582",
+        "kept_untouched": true
+      },
+      "status": "SUPERSEDED_BY_J5663_NO_CHANGE",
+      "deliverable": null,
+      "rationale": "Row lies inside the opening [0, 86.80) s that J5663 replaces with a new Part 01 script, VO and picture plan (J5672-J5678). Per J5663 no window is finalised or generated for the old durations; no old rejected plate becomes acceptable by moving it. Original kept untouched. Picture for the new opening is chosen in the new plan.",
+      "decision_chain": []
+    },
+    {
+      "row_id": "P1:06a",
+      "scope_category": "FIX_RECOMMENDED",
+      "scope_finding": "FIX: wax-sealed petitions and scroll carry prominent generated pseudo-writing throughout sampled used window; midpoint 3.45 s confirms dense text-like lines.",
+      "timeline_s": [
+        40.5,
+        47.4
+      ],
+      "scope_used_window_s": [
+        0.0,
+        6.9
+      ],
+      "original_source": {
+        "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P1_06a_t01.mp4",
+        "sha256": "f6a05104ae65ed7529b27ea9a0ebde03dfb30d46fe6609105815f849fe4b299a",
+        "kept_untouched": true
+      },
+      "status": "SUPERSEDED_BY_J5663_NO_CHANGE",
+      "deliverable": null,
+      "rationale": "Row lies inside the opening [0, 86.80) s that J5663 replaces with a new Part 01 script, VO and picture plan (J5672-J5678). Per J5663 no window is finalised or generated for the old durations; no old rejected plate becomes acceptable by moving it. Original kept untouched. Picture for the new opening is chosen in the new plan.",
+      "decision_chain": []
+    },
+    {
+      "row_id": "P1:07b",
+      "scope_category": "CHIEF_CHECK_REQUIRED",
+      "scope_finding": "Globe, watch and theatre are coherent; distinct source from closing plate. Glass has extra neck compared with two-neck prompt: Chief should check apparatus fidelity before accepting.",
+      "timeline_s": [
+        52.89,
+        59.5
+      ],
+      "scope_used_window_s": [
+        0.0,
+        6.61
+      ],
+      "original_source": {
+        "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P1_07b_t01.mp4",
+        "sha256": "cc93e42ac7599c1d9fdd5c68077deec4ed7cd115cd95ab120e90b7577e4d3fb5",
+        "kept_untouched": true
+      },
+      "status": "SUPERSEDED_BY_J5663_NO_CHANGE",
+      "deliverable": null,
+      "rationale": "Row lies inside the opening [0, 86.80) s that J5663 replaces with a new Part 01 script, VO and picture plan (J5672-J5678). Per J5663 no window is finalised or generated for the old durations; no old rejected plate becomes acceptable by moving it. Original kept untouched. Picture for the new opening is chosen in the new plan.",
+      "decision_chain": []
+    },
+    {
+      "row_id": "P1:09a",
+      "scope_category": "FIX_RECOMMENDED",
+      "scope_finding": "FIX: generated handwriting on open notebook at right, visible in full-resolution midpoint 3.10 s; preserve watch-close action in a text-free revision.",
+      "timeline_s": [
+        72.0,
+        78.2
+      ],
+      "scope_used_window_s": [
+        0.0,
+        6.2
+      ],
+      "original_source": {
+        "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P1_09a_t01.mp4",
+        "sha256": "437dcae826b2d7746dc8634f8ce15d00f06db9ee7fe9165370722bc86fe40b3c",
+        "kept_untouched": true
+      },
+      "status": "SUPERSEDED_BY_J5663_NO_CHANGE",
+      "deliverable": null,
+      "rationale": "Row lies inside the opening [0, 86.80) s that J5663 replaces with a new Part 01 script, VO and picture plan (J5672-J5678). Per J5663 no window is finalised or generated for the old durations; no old rejected plate becomes acceptable by moving it. Original kept untouched. Picture for the new opening is chosen in the new plan.",
+      "decision_chain": []
+    },
+    {
+      "row_id": "P1:09c",
+      "scope_category": "FIX_RECOMMENDED",
+      "scope_finding": "FIX: open chemistry book has generated diagram annotations/pseudo-writing; midpoint 2.56 s and sampled page turns show it clearly. Use blank/diagram-only pages, with any factual wording added in edit.",
+      "timeline_s": [
+        81.68,
+        86.8
+      ],
+      "scope_used_window_s": [
+        0.0,
+        5.12
+      ],
+      "original_source": {
+        "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P1_09c_t01.mp4",
+        "sha256": "97064b912a53b9a36e0f33c12cfba7219c75d1aa59ece701ae38ac5e16dffebd",
+        "kept_untouched": true
+      },
+      "status": "SUPERSEDED_BY_J5663_NO_CHANGE",
+      "deliverable": null,
+      "rationale": "Row lies inside the opening [0, 86.80) s that J5663 replaces with a new Part 01 script, VO and picture plan (J5672-J5678). Per J5663 no window is finalised or generated for the old durations; no old rejected plate becomes acceptable by moving it. Original kept untouched. Picture for the new opening is chosen in the new plan.",
+      "decision_chain": []
+    },
+    {
+      "row_id": "P2:08a",
+      "scope_category": "FIX_RECOMMENDED",
+      "scope_finding": "Towel treatment and waking patient fit line, but generated pseudo-writing on right-hand bottle label is visible in full-resolution midpoint; remake with unlabelled bottles or approve a clean replacement composition.",
+      "timeline_s": [
+        154.9,
+        162.5
+      ],
+      "scope_used_window_s": [
+        0.0,
+        7.6
+      ],
+      "original_source": {
+        "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P2_08a_t01.mp4",
+        "sha256": "5bf8c6da943bed5b8ab6ac6ee6d71f0be01f69784ad14ceab42004b543b4233b",
+        "kept_untouched": true
+      },
+      "status": "CORRECTED_DELIVERABLE",
+      "deliverable": {
+        "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_clips_v01/P2_08a_lite8s_t02_silent.mp4",
+        "sha256": "8d30a99890cb0e39cafda885e256cf3b74322767eab7cfa4706339c4c20d01a5",
+        "route": "flow_veo_3_1_lite_720p_silent",
+        "width": 1280,
+        "height": 720,
+        "r_frame_rate": "24/1",
+        "frames": 192,
+        "duration_s": 8.0,
+        "audio_streams": 0,
+        "take": "t02",
+        "clean_s": [
+          0.0,
+          8.0
+        ],
+        "kept_by": "J7004"
+      },
+      "source_interval_s": [
+        0.0,
+        7.6
+      ],
+      "used_frames": 182,
+      "mapping": "original P2_08a_t01.mp4 [0.0, 7.6] -> P2_08a_lite8s_t02_silent.mp4 [0.0, 7.6] at timeline [154.9, 162.5]",
+      "rationale": "Patient eyes shut in every sample; cloth and single hand stay in place, no extra hand; no wisps or specks; amber bottle unlabelled.",
+      "decision_chain": [
+        {
+          "record": "BATCH1_CLIP_DECISIONS_v01.json",
+          "stage": "batch1",
+          "review_job": "J6953",
+          "take": "t01",
+          "verdict": "FIX",
+          "silent_sha256": "9adf1009db422dd3cbf5b6a09307198d89e3f94724dfc730f54c6d901a73c49b",
+          "used_window": [
+            0.0,
+            7.6
+          ],
+          "clean_s": [
+            0.0,
+            2.75
+          ],
+          "rationale": "Original pseudo-writing bottle fault is fixed (bottle is completely unlabelled) and 0.00-2.75 s (f000-f066) is clean, but the 7.60 s used window fails from 3.00 s onward: Long lowers the cloth (disobeying 'the cloth stays where it is') and a second hand morphs out of the upper edge of the white cloth as a fused flesh-coloured mitten at 3.00-4.00 s (f072-f096) before settling on the patient's shoulder; white smoke-like wisps drift behind his back (3.25-5.75 s) and fuzzy white lint/pollen clumps drift behind the patient's chair (4.25-7.60 s).",
+          "run_log": "BATCH1_RUN_LOG.txt"
+        },
+        {
+          "record": "STEP2_BATCH_A_CLIP_DECISIONS_v01.json",
+          "stage": "step2a",
+          "review_job": "J7004",
+          "take": "t02",
+          "verdict": "KEEP",
+          "silent_sha256": "8d30a99890cb0e39cafda885e256cf3b74322767eab7cfa4706339c4c20d01a5",
+          "used_window": [
+            0.0,
+            7.6
+          ],
+          "clean_s": [
+            0.0,
+            8.0
+          ],
+          "rationale": "Patient eyes shut in every sample; cloth and single hand stay in place, no extra hand; no wisps or specks; amber bottle unlabelled.",
+          "run_log": "STEP2_BATCH_A_RUN_LOG.txt"
+        }
+      ],
+      "overlay_cues_in_row_J5662_v03": []
+    },
+    {
+      "row_id": "P2:10a",
+      "scope_category": "FIX_RECOMMENDED",
+      "scope_finding": "Porch and coach-road composition fits, but foreground amber bottle at right carries generated pseudo-writing at full-resolution midpoint. Preserve 2.53 s window in a clean replacement.",
+      "timeline_s": [
+        173.13,
+        175.66
+      ],
+      "scope_used_window_s": [
+        0.0,
+        2.53
+      ],
+      "original_source": {
+        "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P2_10a_t01.mp4",
+        "sha256": "1655e4979256b833dc8bddb534ec091c468383a081f69e084500bee6b592c8c5",
+        "kept_untouched": true
+      },
+      "status": "CORRECTED_DELIVERABLE",
+      "deliverable": {
+        "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_clips_v01/P2_10a_lite8s_t01_silent.mp4",
+        "sha256": "5df274c241216217bfedcda9374b178061a917d77220e6141e39064a2da3fe2f",
+        "route": "flow_veo_3_1_lite_720p_silent",
+        "width": 1280,
+        "height": 720,
+        "r_frame_rate": "24/1",
+        "frames": 192,
+        "duration_s": 8.0,
+        "audio_streams": 0,
+        "take": "t01",
+        "clean_s": [
+          0.0,
+          8.0
+        ],
+        "kept_by": "J6953"
+      },
+      "source_interval_s": [
+        0.0,
+        2.53
+      ],
+      "used_frames": 61,
+      "mapping": "original P2_10a_t01.mp4 [0.0, 2.53] -> P2_10a_lite8s_t01_silent.mp4 [0.0, 2.53] at timeline [173.13, 175.66]",
+      "rationale": "J5725 retake PASS. No new lantern appears (the single dark wall lantern beside the door is already in the approved start still P2_10a_start_v01.png). Plain unlabelled amber bottle on the porch rail, leather bag, rocking chair, crates, barrel, and dusty coach road stay completely solid under a smooth pan right across 0.00-2.53 s (and full 0.00-8.00 s). Zero writing, zero morphing.",
+      "decision_chain": [
+        {
+          "record": "BATCH1_CLIP_DECISIONS_v01.json",
+          "stage": "batch1",
+          "review_job": "J6953",
+          "take": "t01",
+          "verdict": "KEEP",
+          "silent_sha256": "5df274c241216217bfedcda9374b178061a917d77220e6141e39064a2da3fe2f",
+          "used_window": [
+            0.0,
+            2.53
+          ],
+          "clean_s": [
+            0.0,
+            8.0
+          ],
+          "rationale": "J5725 retake PASS. No new lantern appears (the single dark wall lantern beside the door is already in the approved start still P2_10a_start_v01.png). Plain unlabelled amber bottle on the porch rail, leather bag, rocking chair, crates, barrel, and dusty coach road stay completely solid under a smooth pan right across 0.00-2.53 s (and full 0.00-8.00 s). Zero writing, zero morphing.",
+          "run_log": "BATCH1_RUN_LOG.txt"
+        }
+      ],
+      "overlay_cues_in_row_J5662_v03": []
+    },
+    {
+      "row_id": "P3:03a",
+      "scope_category": "FIX_RECOMMENDED",
+      "scope_finding": "Wells has large sideburns and swept hair, conflicting with clean-shaven prompt and adjacent P3:03b curly-haired clean-shaven patient. Align character identity across the tooth-extraction sequence.",
+      "timeline_s": [
+        184.6,
+        190.5
+      ],
+      "scope_used_window_s": [
+        0.0,
+        5.9
+      ],
+      "original_source": {
+        "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P3_03a_t01.mp4",
+        "sha256": "8d4f00bf1d67785b70f4035fc8b4eaa9bd21aa07afa3ebf91ec40d007dad8f80",
+        "kept_untouched": true
+      },
+      "status": "CORRECTED_DELIVERABLE",
+      "deliverable": {
+        "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_clips_v01/P3_03a_lite8s_t01_silent.mp4",
+        "sha256": "c8af8c4172411861d098bce8f97ed16020c0913d00028468256a7a26320244cf",
+        "route": "flow_veo_3_1_lite_720p_silent",
+        "width": 1280,
+        "height": 720,
+        "r_frame_rate": "24/1",
+        "frames": 192,
+        "duration_s": 8.0,
+        "audio_streams": 0,
+        "take": "t01",
+        "clean_s": [
+          0.0,
+          8.0
+        ],
+        "kept_by": "J6957"
+      },
+      "source_interval_s": [
+        0.0,
+        5.9
+      ],
+      "used_frames": 142,
+      "mapping": "original P3_03a_t01.mp4 [0.0, 5.9] -> P3_03a_lite8s_t01_silent.mp4 [0.0, 5.9] at timeline [184.6, 190.5]",
+      "rationale": "Smooth very slow push-in across the entire 0.00-5.90 s used window (and full 8.00 s). Seated Wells stays steady in the red armchair with both 5-fingered hands motionless on armrest and golden silk pouch, mouth closed, natural blink around 2.67 s (and 6.33 s in tail). Standing dentist holds a single pair of metal forceps steadily in right hand with left hand motionless at side. Cabinet bottles stay 100% blank/unlabelled; small round table and glass instrument jar stay solid. Zero snow/particles, zero smoke, zero writing, zero morphing.",
+      "decision_chain": [
+        {
+          "record": "BATCH3_CLIP_DECISIONS_v01.json",
+          "stage": "batch3",
+          "review_job": "J6957",
+          "take": "t01",
+          "verdict": "KEEP",
+          "silent_sha256": "c8af8c4172411861d098bce8f97ed16020c0913d00028468256a7a26320244cf",
+          "used_window": [
+            0.0,
+            5.9
+          ],
+          "clean_s": [
+            0.0,
+            8.0
+          ],
+          "rationale": "Smooth very slow push-in across the entire 0.00-5.90 s used window (and full 8.00 s). Seated Wells stays steady in the red armchair with both 5-fingered hands motionless on armrest and golden silk pouch, mouth closed, natural blink around 2.67 s (and 6.33 s in tail). Standing dentist holds a single pair of metal forceps steadily in right hand with left hand motionless at side. Cabinet bottles stay 100% blank/unlabelled; small round table and glass instrument jar stay solid. Zero snow/particles, zero smoke, zero writing, zero morphing.",
+          "run_log": "BATCH3_RUN_LOG.txt"
+        }
+      ],
+      "overlay_cues_in_row_J5662_v03": [
+        {
+          "layer": "external_overlay",
+          "kind": "when",
+          "text": "The next day",
+          "in_s": 185.0,
+          "out_s": 187.0,
+          "render_path": "external_overlay",
+          "cue_row_id": "P3:03a"
+        }
+      ]
+    },
+    {
+      "row_id": "P3:03b",
+      "scope_category": "FIX_RECOMMENDED",
+      "scope_finding": "Wells changes face, hair, sideburns and costume against P3:03a; coherent cheek-touch in isolation but not the same apparent person. Right-edge dental equipment also needs period reference before acceptance.",
+      "timeline_s": [
+        190.5,
+        195.08
+      ],
+      "scope_used_window_s": [
+        0.0,
+        4.58
+      ],
+      "original_source": {
+        "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P3_03b_t01.mp4",
+        "sha256": "1fd0713c91efa5cf8a5fac0b8dbf02e82e935d7bfdfb47588b4034781768a321",
+        "kept_untouched": true
+      },
+      "status": "CORRECTED_DELIVERABLE",
+      "deliverable": {
+        "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_clips_v01/P3_03b_lite8s_t02_silent.mp4",
+        "sha256": "3fa565c748259adecff924a6ce6e569a23fcb7e84324d1c581379047695bbc4c",
+        "route": "flow_veo_3_1_lite_720p_silent",
+        "width": 1280,
+        "height": 720,
+        "r_frame_rate": "24/1",
+        "frames": 192,
+        "duration_s": 8.0,
+        "audio_streams": 0,
+        "take": "t02",
+        "clean_s": [
+          0.0,
+          4.58
+        ],
+        "kept_by": "J7004"
+      },
+      "source_interval_s": [
+        0.0,
+        4.58
+      ],
+      "used_frames": 110,
+      "mapping": "original P3_03b_t01.mp4 [0.0, 4.58] -> P3_03b_lite8s_t02_silent.mp4 [0.0, 4.58] at timeline [190.5, 195.08]",
+      "rationale": "No indoor snow in 0-4.5 s (a stray speck or two only near 7 s, outside the used window). Standing man stays upright, turns head slowly, no dip. Seated man's open-mouth smile narrows slightly from ~4.0 s but stays one expression, no talking-like cycles in samples. Bottles blank.",
+      "decision_chain": [
+        {
+          "record": "BATCH3_CLIP_DECISIONS_v01.json",
+          "stage": "batch3",
+          "review_job": "J6957",
+          "take": "t01",
+          "verdict": "FIX",
+          "silent_sha256": "715d5007b704815b39866c44a09100a19f0d6d20a5c92b84969a9326c15aa329",
+          "used_window": [
+            0.0,
+            4.58
+          ],
+          "clean_s": [
+            0.0,
+            0.5
+          ],
+          "rationale": "At f000 (0.000 s) the office air is completely clear (matching immediately preceding P3:03a), but from 0.75 s (f018) through the end of the 4.58 s used window (f110, continuing through 8.00 s) a dense indoor white snowfall / circular bokeh particle storm fills the entire shadowed room (cabinet, wallpaper, dark coats, and floor), creating a stark discontinuity against crystal-clear P3:03a. Additionally, the standing dentist dips his chin/gaze sharply down toward his waist/hand at 0.75-1.50 s (f018-f036) instead of holding steady, and seated Wells closes his rigid open-mouth expression right at 4.50 s (f108) inside the used window (note: in the unused tail 7.00-7.96 s a second pair of forceps also appears in the standing man's right hand).",
+          "run_log": "BATCH3_RUN_LOG.txt"
+        },
+        {
+          "record": "STEP2_BATCH_A_CLIP_DECISIONS_v01.json",
+          "stage": "step2a",
+          "review_job": "J7004",
+          "take": "t02",
+          "verdict": "KEEP",
+          "silent_sha256": "3fa565c748259adecff924a6ce6e569a23fcb7e84324d1c581379047695bbc4c",
+          "used_window": [
+            0.0,
+            4.58
+          ],
+          "clean_s": [
+            0.0,
+            4.58
+          ],
+          "rationale": "No indoor snow in 0-4.5 s (a stray speck or two only near 7 s, outside the used window). Standing man stays upright, turns head slowly, no dip. Seated man's open-mouth smile narrows slightly from ~4.0 s but stays one expression, no talking-like cycles in samples. Bottles blank.",
+          "run_log": "STEP2_BATCH_A_RUN_LOG.txt"
+        }
+      ],
+      "overlay_cues_in_row_J5662_v03": []
+    },
+    {
+      "row_id": "P3:04b",
+      "scope_category": "FIX_RECOMMENDED",
+      "scope_finding": "Jeering gallery fits line, but 7.96 s requested window exceeds 7.916667 s source by 0.043333 s. Resolve exact-frame coverage without freeze/stretch or moving locked boundaries. Character/costume also changes from previous shot.",
+      "timeline_s": [
+        202.74,
+        210.7
+      ],
+      "scope_used_window_s": [
+        0.0,
+        7.96
+      ],
+      "original_source": {
+        "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P3_04b_t01.mp4",
+        "sha256": "65d624096819c5bdd5420d501bf5489439682b6fc5a52a7161579209691820e2",
+        "kept_untouched": true
+      },
+      "status": "CORRECTED_DELIVERABLE",
+      "deliverable": {
+        "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_step3_still_pushes_v01/P3_04b_stillpush_2cut_v01_silent.mp4",
+        "sha256": "3c67b8371d8bb7347cf41f76dd4f0bf69ec31be388712a2543a11c9728971f36",
+        "route": "kept_still_2cut_slow_push",
+        "width": 1920,
+        "height": 1080,
+        "r_frame_rate": "30/1",
+        "frames": 239,
+        "duration_s": 7.9667,
+        "audio_streams": 0,
+        "still_rel": "04_Generated-Clips/J5668_recovery_step1_stills_v01/P3_04b_start_rec_t2.png",
+        "still_sha256": "0e86d53178741d1b01ad18354da779025f451486dc779d41ea0e40bd0e291057",
+        "cut_1": {
+          "center": [
+            0.5,
+            0.5
+          ],
+          "duration_s": 3.9667,
+          "end_s": 3.9667,
+          "frames": 119,
+          "start_s": 0.0,
+          "zoom_end": 1.045,
+          "zoom_start": 1.0
+        },
+        "cut_2": {
+          "center": [
+            0.49,
+            0.58
+          ],
+          "duration_s": 4.0,
+          "end_s": 7.9667,
+          "frames": 120,
+          "start_s": 3.9667,
+          "zoom_end": 1.255,
+          "zoom_start": 1.2
+        },
+        "max_upscale_factor": 1.765,
+        "framing_sheet": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_step3_still_pushes_v01/framing_checks/P3_04b_stillpush_framing.jpg",
+        "framing_sheet_sha256": "81b18caa05b9fdece9c017c3db9a084cf7852322a679b44b0852615026827605",
+        "built_in_job": "J7008"
+      },
+      "source_interval_s": [
+        0.0,
+        7.96
+      ],
+      "used_frames": 239,
+      "mapping": "original P3_04b_t01.mp4 [0.0, 7.96] -> P3_04b_stillpush_2cut_v01_silent.mp4 [0.0, 7.96] at timeline [202.74, 210.7]",
+      "rationale": "J7009 Chief ruling (commit 52f91f912a): 9 Step-3 kept-still slow pushes accepted on receipts and framing",
+      "decision_chain": [
+        {
+          "record": "BATCH2_CLIP_DECISIONS_v01.json",
+          "stage": "batch2",
+          "review_job": "J6956",
+          "take": "t01",
+          "verdict": "FAILED_POLICY",
+          "silent_sha256": null,
+          "used_window": [
+            0.0,
+            7.96
+          ],
+          "clean_s": null,
+          "rationale": "Flow refused generation at 0 credits ('This result was blocked because it may include harmful content'). Balance verified 8860 -> 8860. Counts as 1 lost slot of 8 in Batch 2.",
+          "run_log": "BATCH2_RUN_LOG.txt"
+        },
+        {
+          "record": "BATCH4_CLIP_DECISIONS_v01.json",
+          "stage": "batch4",
+          "review_job": "J6960",
+          "take": "t02",
+          "verdict": "FAILED_POLICY_RETIRED",
+          "silent_sha256": null,
+          "used_window": [
+            0.0,
+            7.96
+          ],
+          "clean_s": null,
+          "rationale": "Authorized single reword attempt (take t02, exact J6956 neutral prompt) refused by Flow again ('may include harmful content') at 0 credits (balance 8775 -> 8775). Counts as 1 lost slot of 8 in Batch 4 (J6956 counting rule). Per J6957 ruling 2, P3_04b_start_v01.png is permanently retired and must be replaced with a new start still (0 cr Nano Banana 2) before any further video generation.",
+          "run_log": "BATCH4_RUN_LOG.txt"
+        }
+      ],
+      "overlay_cues_in_row_J5662_v03": []
+    },
+    {
+      "row_id": "P3:05a",
+      "scope_category": "FIX_RECOMMENDED",
+      "scope_finding": "Determined moustached Morton fits prompt, but 8.00 s requested window exceeds 7.916667 s source by 0.083333 s. Resolve coverage explicitly; do not silently repeat final frames.",
+      "timeline_s": [
+        210.7,
+        218.7
+      ],
+      "scope_used_window_s": [
+        0.0,
+        8.0
+      ],
+      "original_source": {
+        "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P3_05a_t01.mp4",
+        "sha256": "3df70eaeaf5ba534359d749f5b00bf4a38fdf699c1a467bf5ddc3291bec18701",
+        "kept_untouched": true
+      },
+      "status": "CORRECTED_DELIVERABLE",
+      "deliverable": {
+        "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_clips_v01/P3_05a_lite8s_t01_silent.mp4",
+        "sha256": "70abde31eb17f263ba8537fc6d813d019bfa13842235aa7347bcf3b572b68fd2",
+        "route": "flow_veo_3_1_lite_720p_silent",
+        "width": 1280,
+        "height": 720,
+        "r_frame_rate": "24/1",
+        "frames": 192,
+        "duration_s": 8.0,
+        "audio_streams": 0,
+        "take": "t01",
+        "clean_s": [
+          0.0,
+          8.0
+        ],
+        "kept_by": "J6956"
+      },
+      "source_interval_s": [
+        0.0,
+        8.0
+      ],
+      "used_frames": 192,
+      "mapping": "original P3_05a_t01.mp4 [0.0, 8.0] -> P3_05a_lite8s_t01_silent.mp4 [0.0, 8.0] at timeline [210.7, 218.7]",
+      "rationale": "Clean full 0.00-8.00 s (192 native frames at 24 fps cover the full 8.00 s used window with zero deficit). Young dark-haired man with short beard, black frock coat and cravat holds serious expression with mouth closed, natural blinking (~0.67 s, ~2.33 s, ~4.67 s) and subtle breathing; both 5-fingered hands stay locked on the curved wooden rail; seated audience behind stays still under a very slow smooth push-in. Zero morphing, zero writing, zero new objects.",
+      "decision_chain": [
+        {
+          "record": "BATCH2_CLIP_DECISIONS_v01.json",
+          "stage": "batch2",
+          "review_job": "J6956",
+          "take": "t01",
+          "verdict": "KEEP",
+          "silent_sha256": "70abde31eb17f263ba8537fc6d813d019bfa13842235aa7347bcf3b572b68fd2",
+          "used_window": [
+            0.0,
+            8.0
+          ],
+          "clean_s": [
+            0.0,
+            8.0
+          ],
+          "rationale": "Clean full 0.00-8.00 s (192 native frames at 24 fps cover the full 8.00 s used window with zero deficit). Young dark-haired man with short beard, black frock coat and cravat holds serious expression with mouth closed, natural blinking (~0.67 s, ~2.33 s, ~4.67 s) and subtle breathing; both 5-fingered hands stay locked on the curved wooden rail; seated audience behind stays still under a very slow smooth push-in. Zero morphing, zero writing, zero new objects.",
+          "run_log": "BATCH2_RUN_LOG.txt"
+        }
+      ],
+      "overlay_cues_in_row_J5662_v03": [
+        {
+          "layer": "external_overlay",
+          "kind": "who",
+          "text": "William T. G. Morton (1819\u20131868) \u2014 Boston dentist",
+          "in_s": 215.62,
+          "out_s": 218.7,
+          "render_path": "external_overlay",
+          "cue_row_id": "P3:05a"
+        }
+      ]
+    },
+    {
+      "row_id": "P3:06a",
+      "scope_category": "FIX_RECOMMENDED",
+      "scope_finding": "Two-neck globe and moustached Morton fit prompt, but midpoint at 2.605 s contains translucent superposed table geometry across body: apparent internal dissolve/materialization. Inspect adjacent source frames and replace continuous clean take if confirmed. Treat as suspected dissolve/morph until adjacent native frames locate transition; do not claim continuous-motion review.",
+      "timeline_s": [
+        226.68,
+        231.89
+      ],
+      "scope_used_window_s": [
+        0.0,
+        5.21
+      ],
+      "original_source": {
+        "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P3_06a_t01.mp4",
+        "sha256": "69786215cc7f18ad4af4f5387584711c13fbbbace769098e7e20b0c0797fa47d",
+        "kept_untouched": true
+      },
+      "status": "CORRECTED_DELIVERABLE",
+      "deliverable": {
+        "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_clips_v01/P3_06a_lite8s_t01_silent.mp4",
+        "sha256": "7730ddca3a27cef4759b082dd3911869e8b666ba73f140120224f4927da5813f",
+        "route": "flow_veo_3_1_lite_720p_silent",
+        "width": 1280,
+        "height": 720,
+        "r_frame_rate": "24/1",
+        "frames": 192,
+        "duration_s": 8.0,
+        "audio_streams": 0,
+        "take": "t01",
+        "clean_s": [
+          0.0,
+          8.0
+        ],
+        "kept_by": "J6957"
+      },
+      "source_interval_s": [
+        0.0,
+        5.21
+      ],
+      "used_frames": 125,
+      "mapping": "original P3_06a_t01.mp4 [0.0, 5.21] -> P3_06a_lite8s_t01_silent.mp4 [0.0, 5.21] at timeline [226.68, 231.89]",
+      "rationale": "Smooth very slow push-in on Morton standing in the wooden doorway holding the two-necked glass globe with golden sponges in both 5-fingered hands. Serious face, mouth closed, natural blink around 3.00 s (and 6.33 s in tail). Hands, fingers, glass globe necks, sponges, doorway panels, and stair rails remain rock-solid. Zero smoke/vapour, zero particle storm, zero writing, zero morphing. Mandatory consecutive native 24-fps frame check around 2.605 s (f054-f072 = 2.2500-3.0000 s, visual strip f056-f067 = 2.3333-2.7917 s, directly straddling 2.605 s between f062=2.5833 s and f063=2.6250 s): smooth monotonic push-in (diff_prev 2.4458 -> 2.4568 -> 2.6298, mean luma 67.483 -> 67.660 -> 67.682, max dL 0.3279); ZERO translucent superposed table geometry and ZERO internal dissolve/materialization. Original J5661 defect fully resolved.",
+      "decision_chain": [
+        {
+          "record": "BATCH3_CLIP_DECISIONS_v01.json",
+          "stage": "batch3",
+          "review_job": "J6957",
+          "take": "t01",
+          "verdict": "KEEP",
+          "silent_sha256": "7730ddca3a27cef4759b082dd3911869e8b666ba73f140120224f4927da5813f",
+          "used_window": [
+            0.0,
+            5.21
+          ],
+          "clean_s": [
+            0.0,
+            8.0
+          ],
+          "rationale": "Smooth very slow push-in on Morton standing in the wooden doorway holding the two-necked glass globe with golden sponges in both 5-fingered hands. Serious face, mouth closed, natural blink around 3.00 s (and 6.33 s in tail). Hands, fingers, glass globe necks, sponges, doorway panels, and stair rails remain rock-solid. Zero smoke/vapour, zero particle storm, zero writing, zero morphing. Mandatory consecutive native 24-fps frame check around 2.605 s (f054-f072 = 2.2500-3.0000 s, visual strip f056-f067 = 2.3333-2.7917 s, directly straddling 2.605 s between f062=2.5833 s and f063=2.6250 s): smooth monotonic push-in (diff_prev 2.4458 -> 2.4568 -> 2.6298, mean luma 67.483 -> 67.660 -> 67.682, max dL 0.3279); ZERO translucent superposed table geometry and ZERO internal dissolve/materialization. Original J5661 defect fully resolved.",
+          "run_log": "BATCH3_RUN_LOG.txt"
+        }
+      ],
+      "overlay_cues_in_row_J5662_v03": [
+        {
+          "layer": "external_overlay",
+          "kind": "when",
+          "text": "16 October 1846",
+          "in_s": 226.68,
+          "out_s": 228.68,
+          "render_path": "external_overlay",
+          "cue_row_id": "P3:06a"
+        }
+      ]
+    },
+    {
+      "row_id": "P3:06b",
+      "scope_category": "FIX_RECOMMENDED",
+      "scope_finding": "Morton loses moustache and gains large sideburns versus adjacent P3:06a; glass globe changes neck arrangement. Visible smoke curls at 5-7 s and character mismatch need corrected take matching approved apparatus and Morton.",
+      "timeline_s": [
+        231.89,
+        238.97
+      ],
+      "scope_used_window_s": [
+        0.0,
+        7.08
+      ],
+      "original_source": {
+        "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P3_06b_t01.mp4",
+        "sha256": "4d26e56028633c78b124cd82755e3b83c1a9e33a0e6c795be792d7618db68a46",
+        "kept_untouched": true
+      },
+      "status": "CORRECTED_DELIVERABLE",
+      "deliverable": {
+        "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_step3_still_pushes_v01/P3_06b_stillpush_2cut_v01_silent.mp4",
+        "sha256": "431fcb037063cd7e231095ddb9df9d4e1f5e2aa712e8d143dd94e1a276fdee7b",
+        "route": "kept_still_2cut_slow_push",
+        "width": 1920,
+        "height": 1080,
+        "r_frame_rate": "30/1",
+        "frames": 214,
+        "duration_s": 7.1333,
+        "audio_streams": 0,
+        "still_rel": "04_Generated-Clips/J5905_p3_06b_v02/P3_06b_start_v02.png",
+        "still_sha256": "8133e3fb5440b6c8634a801ecca34603c1ea126f2940cf4ddb8edd8d2c71ed97",
+        "cut_1": {
+          "center": [
+            0.5,
+            0.5
+          ],
+          "duration_s": 3.5667,
+          "end_s": 3.5667,
+          "frames": 107,
+          "start_s": 0.0,
+          "zoom_end": 1.045,
+          "zoom_start": 1.0
+        },
+        "cut_2": {
+          "center": [
+            0.51,
+            0.43
+          ],
+          "duration_s": 3.5667,
+          "end_s": 7.1333,
+          "frames": 107,
+          "start_s": 3.5667,
+          "zoom_end": 1.185,
+          "zoom_start": 1.14
+        },
+        "max_upscale_factor": 1.666,
+        "framing_sheet": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_step3_still_pushes_v01/framing_checks/P3_06b_stillpush_framing.jpg",
+        "framing_sheet_sha256": "8a707b7f8703e1218a5d7464cc20de9b5b3826d0e24b4a8589d626f87caff265",
+        "built_in_job": "J7011"
+      },
+      "source_interval_s": [
+        0.0,
+        7.08
+      ],
+      "used_frames": 212,
+      "mapping": "original P3_06b_t01.mp4 [0.0, 7.08] -> P3_06b_stillpush_2cut_v01_silent.mp4 [0.0, 7.08] at timeline [231.89, 238.97]",
+      "rationale": "J7009 Chief ruling (commit 52f91f912a): P3:06b Omni take FIX (vapour from ~3.0 s); use kept still P3_06b_start_v02.png 2-cut slow push",
+      "decision_chain": [
+        {
+          "record": "BATCH3_CLIP_DECISIONS_v01.json",
+          "stage": "batch3",
+          "review_job": "J6957",
+          "take": "t01",
+          "verdict": "FIX",
+          "silent_sha256": "12eaadfd6b7aa7d066ab561dd6aafc0396f25a9e6e44ef3e803168014899cd83",
+          "used_window": [
+            0.0,
+            7.08
+          ],
+          "clean_s": [
+            0.0,
+            0.5
+          ],
+          "rationale": "Even with zero smoke/steam/mist/vapour words in the prompt, visible billowing white smoke/vapour plumes rise directly out of the open top neck of the glass ether globe starting faintly at 0.75 s (f018), unmistakably curling upward by 1.25-1.50 s (f030-f036), and swelling into thick white clouds drifting between Morton's face and the globe across 2.25-7.08 s (f054-f170, continuing through 8.00 s). Falsely represents invisible ether vapour as visible smoke (same core scientific fault flagged in J5661 and rejected in Batch 1 P4:03b / Batch 2 P5:07b, P5:09a). Accompanied by a heavy white indoor snow/particle storm across the theatre from 0.75 s onward. Character faces, hands, and globe geometry otherwise stayed coherent.",
+          "run_log": "BATCH3_RUN_LOG.txt"
+        },
+        {
+          "record": "STEP2_BATCH_A_CLIP_DECISIONS_v01.json",
+          "stage": "step2a",
+          "review_job": "J7004",
+          "take": "t02",
+          "verdict": "FIX",
+          "silent_sha256": "3348358825dd077127c36fb690f26a406acfea36a62054aacbe145662207920a",
+          "used_window": [
+            0.0,
+            7.08
+          ],
+          "clean_s": [
+            0.0,
+            3.0
+          ],
+          "rationale": "No smoke/vapour plume and no snow. But the glass mouthpiece/neck comes off the sphere: attached to 3.0 s, separating at 3.5 s, and from 4.0 s the sphere is a plain flask while a loose glass piece hangs in Morton's other hand. Identities and golden sponges hold. Used window not clean; Step 3 route (still + own push, or one Omni slot).",
+          "run_log": "STEP2_BATCH_A_RUN_LOG.txt"
+        },
+        {
+          "record": "STEP3_OMNI_CLIP_DECISIONS_v01.json",
+          "stage": "step3_omni",
+          "review_job": "J7009",
+          "take": "P3_06b_omni12_8s_omni_t01_silent.mp4",
+          "verdict": "FIX",
+          "silent_sha256": null,
+          "used_window": [
+            0.0,
+            7.08
+          ],
+          "clean_s": [
+            0.0,
+            0.5
+          ],
+          "rationale": null,
+          "run_log": "STEP3_OMNI_RUN_LOG.txt"
+        }
+      ],
+      "overlay_cues_in_row_J5662_v03": []
+    },
+    {
+      "row_id": "P3:07a",
+      "scope_category": "FIX_RECOMMENDED",
+      "scope_finding": "Explorer matches main reference cues (teal coat, gold-rim glasses, brown hair, tan waistcoat, satchel), but Abbott becomes a small child in waistcoat rather than the adult printer in P3:06b. Replace with consistent adult Abbott; no character redesign between shots.",
+      "timeline_s": [
+        238.97,
+        244.08
+      ],
+      "scope_used_window_s": [
+        0.0,
+        5.11
+      ],
+      "original_source": {
+        "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P3_07a_t01.mp4",
+        "sha256": "444af052e90289f050d899b157779bd52a0332181bfb7a41f9fd0a90787e0400",
+        "kept_untouched": true
+      },
+      "status": "CORRECTED_DELIVERABLE",
+      "deliverable": {
+        "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_step3_still_pushes_v01/P3_07a_stillpush_2cut_v01_silent.mp4",
+        "sha256": "18b765101d8ced9953fcd2e5a22ece174fa7fcfd3c6871d7424306bb762f1ed4",
+        "route": "kept_still_2cut_slow_push",
+        "width": 1920,
+        "height": 1080,
+        "r_frame_rate": "30/1",
+        "frames": 154,
+        "duration_s": 5.1333,
+        "audio_streams": 0,
+        "still_rel": "04_Generated-Clips/J5920_abbott_descendants_v02/P3_07a_start_v02.png",
+        "still_sha256": "185aa2a7b6fa6e48e03456cc8be8a8bc1c852ba3ea4eed1b021d0286046c0c91",
+        "cut_1": {
+          "center": [
+            0.5,
+            0.5
+          ],
+          "duration_s": 2.5667,
+          "end_s": 2.5667,
+          "frames": 77,
+          "start_s": 0.0,
+          "zoom_end": 1.035,
+          "zoom_start": 1.0
+        },
+        "cut_2": {
+          "center": [
+            0.51,
+            0.42
+          ],
+          "duration_s": 2.5667,
+          "end_s": 5.1333,
+          "frames": 77,
+          "start_s": 2.5667,
+          "zoom_end": 1.185,
+          "zoom_start": 1.14
+        },
+        "max_upscale_factor": 1.666,
+        "framing_sheet": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_step3_still_pushes_v01/framing_checks/P3_07a_stillpush_framing.jpg",
+        "framing_sheet_sha256": "ee2efd7038d742829acb5688c9a7c19952359dae147af7660d7a845222191918",
+        "built_in_job": "J7008"
+      },
+      "source_interval_s": [
+        0.0,
+        5.11
+      ],
+      "used_frames": 153,
+      "mapping": "original P3_07a_t01.mp4 [0.0, 5.11] -> P3_07a_stillpush_2cut_v01_silent.mp4 [0.0, 5.11] at timeline [238.97, 244.08]",
+      "rationale": "J7009 Chief ruling (commit 52f91f912a): 9 Step-3 kept-still slow pushes accepted on receipts and framing",
+      "decision_chain": [
+        {
+          "record": "BATCH3_CLIP_DECISIONS_v01.json",
+          "stage": "batch3",
+          "review_job": "J6957",
+          "take": "t01",
+          "verdict": "FIX",
+          "silent_sha256": "d83d3c00ae184752fbe27cf4bbcdf23f31189f96e52682e2ad053d7e4dba1663",
+          "used_window": [
+            0.0,
+            5.11
+          ],
+          "clean_s": [
+            0.0,
+            2.17
+          ],
+          "rationale": "0.00-2.17 s (f000-f052) is clean and particle-free, but from 2.25 s (f054, lids parting) through 2.33-3.75 s (f056-f090) inside the 0.00-5.11 s used window, the anaesthetised young man (Abbott) wakes up, opens BOTH eyes wide, and stares directly up at the Explorer, while the Explorer lifts his gaze off the pocket watch to look back at him; Abbott only closes his eyes again at 4.00-4.50 s (f096-f108). Directly breaks the narrative beat ('young man asleep in the chair'). Root cause: prompt self-contradiction ('rests in a red chair with eyes closed' followed immediately by 'Everyone stays in place and only blinks and breathes gently').",
+          "run_log": "BATCH3_RUN_LOG.txt"
+        },
+        {
+          "record": "STEP2_BATCH_A_CLIP_DECISIONS_v01.json",
+          "stage": "step2a",
+          "review_job": "J7004",
+          "take": "t02",
+          "verdict": "FIX",
+          "silent_sha256": "a105b6d2ac79101a68ca89cc83aca2f6ba16e3b3f61a97c554f0967fa9164bc7",
+          "used_window": [
+            0.0,
+            5.11
+          ],
+          "clean_s": [
+            0.0,
+            2.5
+          ],
+          "rationale": "Abbott's eyes stay shut throughout; Explorer holds watch cleanly. Floating white specks (indoor snow) begin faintly ~3.0 s and are plainly visible by 4.0-5.0 s, inside the used window. Clean only 0-2.5 s.",
+          "run_log": "STEP2_BATCH_A_RUN_LOG.txt"
+        }
+      ],
+      "overlay_cues_in_row_J5662_v03": []
+    },
+    {
+      "row_id": "P3:08a",
+      "scope_category": "FIX_RECOMMENDED",
+      "scope_finding": "Surgeon works at wrist/abdomen instead of neck; Abbott changes face/clothes and chair becomes a reclining mechanical chair. Contradicts adjacent neck-operation setup; replace with consistent adult patient and period chair, action at neck without gore.",
+      "timeline_s": [
+        244.08,
+        250.86
+      ],
+      "scope_used_window_s": [
+        0.0,
+        6.78
+      ],
+      "original_source": {
+        "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P3_08a_t01.mp4",
+        "sha256": "91d9e0062436b151c5624b5bba79d8dc1af5e013a3dcc15cc23cf7baa3d40549",
+        "kept_untouched": true
+      },
+      "status": "CORRECTED_DELIVERABLE",
+      "deliverable": {
+        "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_clips_v01/P3_08a_lite8s_t01_silent.mp4",
+        "sha256": "0e4da6d4910f694b8bbf5be81dc5dbde8b6c57183e0aadb2ce562d1669519681",
+        "route": "flow_veo_3_1_lite_720p_silent",
+        "width": 1280,
+        "height": 720,
+        "r_frame_rate": "24/1",
+        "frames": 192,
+        "duration_s": 8.0,
+        "audio_streams": 0,
+        "take": "t01",
+        "clean_s": [
+          0.0,
+          8.0
+        ],
+        "kept_by": "J6957"
+      },
+      "source_interval_s": [
+        0.0,
+        6.78
+      ],
+      "used_frames": 163,
+      "mapping": "original P3_08a_t01.mp4 [0.0, 6.78] -> P3_08a_lite8s_t01_silent.mp4 [0.0, 6.78] at timeline [244.08, 250.86]",
+      "rationale": "Ultra-steady slow push-in (lowest frame-diff of all 8 Batch 3 clips: used_mean_mad 0.7375, used_max_mad 1.3451, max luma jump 0.2082, 0 frozen runs). White-haired surgeon (Warren) gently holds both 5-fingered hands at the side of adult Abbott's neck (subtle natural hand settle 0.00-0.50 s, rock-solid thereafter; period frock coat, zero gore, resolving J5661 wrist/abdomen and modern-chair faults). Adult Abbott stays deeply asleep with eyes shut tight across the entire 0.00-8.00 s. Seated audience stays rock-solid; only very faint sparse dust motes in the bright top window beam (comparable to Batch 1 KEEPs P3:10a/P4:04b). Zero smoke, zero writing, zero morphing.",
+      "decision_chain": [
+        {
+          "record": "BATCH3_CLIP_DECISIONS_v01.json",
+          "stage": "batch3",
+          "review_job": "J6957",
+          "take": "t01",
+          "verdict": "KEEP",
+          "silent_sha256": "0e4da6d4910f694b8bbf5be81dc5dbde8b6c57183e0aadb2ce562d1669519681",
+          "used_window": [
+            0.0,
+            6.78
+          ],
+          "clean_s": [
+            0.0,
+            8.0
+          ],
+          "rationale": "Ultra-steady slow push-in (lowest frame-diff of all 8 Batch 3 clips: used_mean_mad 0.7375, used_max_mad 1.3451, max luma jump 0.2082, 0 frozen runs). White-haired surgeon (Warren) gently holds both 5-fingered hands at the side of adult Abbott's neck (subtle natural hand settle 0.00-0.50 s, rock-solid thereafter; period frock coat, zero gore, resolving J5661 wrist/abdomen and modern-chair faults). Adult Abbott stays deeply asleep with eyes shut tight across the entire 0.00-8.00 s. Seated audience stays rock-solid; only very faint sparse dust motes in the bright top window beam (comparable to Batch 1 KEEPs P3:10a/P4:04b). Zero smoke, zero writing, zero morphing.",
+          "run_log": "BATCH3_RUN_LOG.txt"
+        }
+      ],
+      "overlay_cues_in_row_J5662_v03": [
+        {
+          "layer": "external_overlay",
+          "kind": "who",
+          "text": "John Collins Warren (1778\u20131856) \u2014 Boston surgeon",
+          "in_s": 245.58,
+          "out_s": 248.78,
+          "render_path": "external_overlay",
+          "cue_row_id": "P3:08a"
+        }
+      ]
+    },
+    {
+      "row_id": "P3:08b",
+      "scope_category": "FIX_RECOMMENDED",
+      "scope_finding": "Foreground clinicians wear modern-looking tubing stethoscopes and white coats; patient changes to horizontal bed. Replace period scene consistent with preceding operating chair and costumes.",
+      "timeline_s": [
+        250.86,
+        258.5
+      ],
+      "scope_used_window_s": [
+        0.0,
+        7.64
+      ],
+      "original_source": {
+        "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P3_08b_t01.mp4",
+        "sha256": "266c67e073d69c3bfb35e4d108d3dccb99c5c438304cf62d5bb5449cbc6f0c19",
+        "kept_untouched": true
+      },
+      "status": "CORRECTED_DELIVERABLE",
+      "deliverable": {
+        "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_clips_v01/P3_08b_lite8s_t01_silent.mp4",
+        "sha256": "7bafca494ba0959b3207063ff1d5d7df35edcc8f44373af4eaa9f8082c0e4a44",
+        "route": "flow_veo_3_1_lite_720p_silent",
+        "width": 1280,
+        "height": 720,
+        "r_frame_rate": "24/1",
+        "frames": 192,
+        "duration_s": 8.0,
+        "audio_streams": 0,
+        "take": "t01",
+        "clean_s": [
+          0.0,
+          8.0
+        ],
+        "kept_by": "J6956"
+      },
+      "source_interval_s": [
+        0.0,
+        7.64
+      ],
+      "used_frames": 183,
+      "mapping": "original P3_08b_t01.mp4 [0.0, 7.64] -> P3_08b_lite8s_t01_silent.mp4 [0.0, 7.64] at timeline [250.86, 258.5]",
+      "rationale": "Clean full 0.00-7.64 s (and through 8.00 s). Smooth push-in on the first bench of the steep wooden lecture theatre under tall sunlit windows. Every seated man in the front bench and rows behind preserves his exact face, hair, period dark coat, and bow tie/cravat; natural blinking (~5.33 s, ~6.67 s, ~7.67 s) and subtle breathing only; mouths stay still/closed (nobody speaks, nobody enters); hands stay cleanly on the wooden rail until the rail exits the bottom edge around 4.67 s. Zero modern coats/stethoscopes, zero morphing, zero writing.",
+      "decision_chain": [
+        {
+          "record": "BATCH2_CLIP_DECISIONS_v01.json",
+          "stage": "batch2",
+          "review_job": "J6956",
+          "take": "t01",
+          "verdict": "KEEP",
+          "silent_sha256": "7bafca494ba0959b3207063ff1d5d7df35edcc8f44373af4eaa9f8082c0e4a44",
+          "used_window": [
+            0.0,
+            7.64
+          ],
+          "clean_s": [
+            0.0,
+            8.0
+          ],
+          "rationale": "Clean full 0.00-7.64 s (and through 8.00 s). Smooth push-in on the first bench of the steep wooden lecture theatre under tall sunlit windows. Every seated man in the front bench and rows behind preserves his exact face, hair, period dark coat, and bow tie/cravat; natural blinking (~5.33 s, ~6.67 s, ~7.67 s) and subtle breathing only; mouths stay still/closed (nobody speaks, nobody enters); hands stay cleanly on the wooden rail until the rail exits the bottom edge around 4.67 s. Zero modern coats/stethoscopes, zero morphing, zero writing.",
+          "run_log": "BATCH2_RUN_LOG.txt"
+        }
+      ],
+      "overlay_cues_in_row_J5662_v03": []
+    },
+    {
+      "row_id": "P3:10a",
+      "scope_category": "FIX_RECOMMENDED",
+      "scope_finding": "Foreground medical journals contain generated pseudo-writing in full-resolution midpoint. Keep journals blank and add any necessary sourced text in edit.",
+      "timeline_s": [
+        263.97,
+        271.88
+      ],
+      "scope_used_window_s": [
+        0.0,
+        7.91
+      ],
+      "original_source": {
+        "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P3_10a_t01.mp4",
+        "sha256": "658d98245249322012954fffee210be0f62d8c65e15c70cbbee5011ab5f1ab64",
+        "kept_untouched": true
+      },
+      "status": "CORRECTED_DELIVERABLE",
+      "deliverable": {
+        "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_clips_v01/P3_10a_lite8s_t01_silent.mp4",
+        "sha256": "5724e08f3405dcd5674dbb3d7f2ddf39ac1aed3a3c70a6024248a9ad7bd7c3c8",
+        "route": "flow_veo_3_1_lite_720p_silent",
+        "width": 1280,
+        "height": 720,
+        "r_frame_rate": "24/1",
+        "frames": 192,
+        "duration_s": 8.0,
+        "audio_streams": 0,
+        "take": "t01",
+        "clean_s": [
+          0.0,
+          8.0
+        ],
+        "kept_by": "J6953"
+      },
+      "source_interval_s": [
+        0.0,
+        7.91
+      ],
+      "used_frames": 190,
+      "mapping": "original P3_10a_t01.mp4 [0.0, 7.91] -> P3_10a_lite8s_t01_silent.mp4 [0.0, 7.91] at timeline [263.97, 271.88]",
+      "rationale": "Clean full 0.00-7.91 s (and to 8.00 s). Leather mail pouch with brass buckle, closed leather journal, open blank journal, folded blank sheet, inkwell with quill, and open brass compass remain rock-solid with zero writing or marks on any page. Rolling grey Atlantic waves animate naturally through the round brass porthole with gentle sunlit dust motes and very slow pan right.",
+      "decision_chain": [
+        {
+          "record": "BATCH1_CLIP_DECISIONS_v01.json",
+          "stage": "batch1",
+          "review_job": "J6953",
+          "take": "t01",
+          "verdict": "KEEP",
+          "silent_sha256": "5724e08f3405dcd5674dbb3d7f2ddf39ac1aed3a3c70a6024248a9ad7bd7c3c8",
+          "used_window": [
+            0.0,
+            7.91
+          ],
+          "clean_s": [
+            0.0,
+            8.0
+          ],
+          "rationale": "Clean full 0.00-7.91 s (and to 8.00 s). Leather mail pouch with brass buckle, closed leather journal, open blank journal, folded blank sheet, inkwell with quill, and open brass compass remain rock-solid with zero writing or marks on any page. Rolling grey Atlantic waves animate naturally through the round brass porthole with gentle sunlit dust motes and very slow pan right.",
+          "run_log": "BATCH1_RUN_LOG.txt"
+        }
+      ],
+      "overlay_cues_in_row_J5662_v03": []
+    },
+    {
+      "row_id": "P4:02b",
+      "scope_category": "FIX_RECOMMENDED",
+      "scope_finding": "Generated cursive pseudo-writing fills foreground deed. Replace with blank sealed parchment; overlay sourced text only in edit.",
+      "timeline_s": [
+        281.36,
+        285.86
+      ],
+      "scope_used_window_s": [
+        0.0,
+        4.5
+      ],
+      "original_source": {
+        "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P4_02b_t01.mp4",
+        "sha256": "57a8d93200ff81fd1005dfa06abe03a1e351272c0474b1b2328824e2c7adb69e",
+        "kept_untouched": true
+      },
+      "status": "CORRECTED_DELIVERABLE",
+      "deliverable": {
+        "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_clips_v01/P4_02b_lite8s_t01_silent.mp4",
+        "sha256": "e88a2cef506e07f5708b0ca704930e890e15a90467ed19cb05cd6df194e056b3",
+        "route": "flow_veo_3_1_lite_720p_silent",
+        "width": 1280,
+        "height": 720,
+        "r_frame_rate": "24/1",
+        "frames": 192,
+        "duration_s": 8.0,
+        "audio_streams": 0,
+        "take": "t01",
+        "clean_s": [
+          0.0,
+          8.0
+        ],
+        "kept_by": "J6953"
+      },
+      "source_interval_s": [
+        0.0,
+        4.5
+      ],
+      "used_frames": 108,
+      "mapping": "original P4_02b_t01.mp4 [0.0, 4.5] -> P4_02b_lite8s_t01_silent.mp4 [0.0, 4.5] at timeline [281.36, 285.86]",
+      "rationale": "J5725 retake PASS. Red wax seal remains flat and steady on the folded blank parchment (nothing grows out of the bottle). Corked apothecary bottle of orange-tinted liquid, quill/inkwell, books, and magnifying glass hold steady under a very slow push-in with subtle sunlit dust motes and zero writing across 0.00-4.50 s (and full 0.00-8.00 s).",
+      "decision_chain": [
+        {
+          "record": "BATCH1_CLIP_DECISIONS_v01.json",
+          "stage": "batch1",
+          "review_job": "J6953",
+          "take": "t01",
+          "verdict": "KEEP",
+          "silent_sha256": "e88a2cef506e07f5708b0ca704930e890e15a90467ed19cb05cd6df194e056b3",
+          "used_window": [
+            0.0,
+            4.5
+          ],
+          "clean_s": [
+            0.0,
+            8.0
+          ],
+          "rationale": "J5725 retake PASS. Red wax seal remains flat and steady on the folded blank parchment (nothing grows out of the bottle). Corked apothecary bottle of orange-tinted liquid, quill/inkwell, books, and magnifying glass hold steady under a very slow push-in with subtle sunlit dust motes and zero writing across 0.00-4.50 s (and full 0.00-8.00 s).",
+          "run_log": "BATCH1_RUN_LOG.txt"
+        }
+      ],
+      "overlay_cues_in_row_J5662_v03": []
+    },
+    {
+      "row_id": "P4:03b",
+      "scope_category": "REVIEW_PENDING_REFERENCE",
+      "scope_finding": "Doctors waft bottle and exchange smiles, period clothes and clear glass. Visible smoke-like curls need scientific/visual ruling: do not imply ether itself is smoke. No text seen.",
+      "timeline_s": [
+        290.58,
+        297.5
+      ],
+      "scope_used_window_s": [
+        0.0,
+        6.92
+      ],
+      "original_source": {
+        "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P4_03b_t01.mp4",
+        "sha256": "3e741aa887394b53a08f2d28d41e290cd6d3602a164e97118fc7a2cf53c561ca",
+        "kept_untouched": true
+      },
+      "status": "CORRECTED_DELIVERABLE",
+      "deliverable": {
+        "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_step3_still_pushes_v01/P4_03b_stillpush_2cut_v01_silent.mp4",
+        "sha256": "4877303ac867d681374f781034c3294fc65e4c02d38345d858d2d3eb9b968aa6",
+        "route": "kept_still_2cut_slow_push",
+        "width": 1920,
+        "height": 1080,
+        "r_frame_rate": "30/1",
+        "frames": 208,
+        "duration_s": 6.9333,
+        "audio_streams": 0,
+        "still_rel": "04_Generated-Clips/J5711_start_stills_v01/P4_03b_start_v01.png",
+        "still_sha256": "6bb74ce90910d46516e44a3c607a5a8da4b5f4e329f03f3b05577a5e602e6805",
+        "cut_1": {
+          "center": [
+            0.54,
+            0.5
+          ],
+          "duration_s": 3.4667,
+          "end_s": 3.4667,
+          "frames": 104,
+          "start_s": 0.0,
+          "zoom_end": 1.1,
+          "zoom_start": 1.06
+        },
+        "cut_2": {
+          "center": [
+            0.45,
+            0.44
+          ],
+          "duration_s": 3.4667,
+          "end_s": 6.9333,
+          "frames": 104,
+          "start_s": 3.4667,
+          "zoom_end": 1.27,
+          "zoom_start": 1.22
+        },
+        "max_upscale_factor": 1.786,
+        "framing_sheet": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_step3_still_pushes_v01/framing_checks/P4_03b_stillpush_framing.jpg",
+        "framing_sheet_sha256": "271e9530d0704c61a47746fc3f1fcbef8e9487747c7cfff07e9b4e0bd4b49a6a",
+        "built_in_job": "J7008"
+      },
+      "source_interval_s": [
+        0.0,
+        6.92
+      ],
+      "used_frames": 208,
+      "mapping": "original P4_03b_t01.mp4 [0.0, 6.92] -> P4_03b_stillpush_2cut_v01_silent.mp4 [0.0, 6.92] at timeline [290.58, 297.5]",
+      "rationale": "J7009 Chief ruling (commit 52f91f912a): 9 Step-3 kept-still slow pushes accepted on receipts and framing",
+      "decision_chain": [
+        {
+          "record": "BATCH1_CLIP_DECISIONS_v01.json",
+          "stage": "batch1",
+          "review_job": "J6953",
+          "take": "t01",
+          "verdict": "FIX",
+          "silent_sha256": "abe77b8a094a9530a2265456bcdd85ef97b5da71e44c7286d29576b3535b5205",
+          "used_window": [
+            0.0,
+            6.92
+          ],
+          "clean_s": [
+            0.0,
+            0.12
+          ],
+          "rationale": "Two hard faults across the 6.92 s used window: (1) a duplicate cork materialises inside the open bottle neck starting at 0.17 s (f004, fully formed by 0.25 s f006) while the older surgeon continues holding the removed cork in his right hand; (2) a thick white vapour/smoke plume billows straight out of the corked bottle from 3.50 s (f084) through 8.00 s (repeating the J5725 smoke fault despite explicit prompt prohibition and facts-lane ether-not-smoke lock), and both surgeons turn to stare straight into the camera from ~5.75 s.",
+          "run_log": "BATCH1_RUN_LOG.txt"
+        },
+        {
+          "record": "STEP2_BATCH_A_CLIP_DECISIONS_v01.json",
+          "stage": "step2a",
+          "review_job": "J7004",
+          "take": "t02",
+          "verdict": "FIX",
+          "silent_sha256": "aae111a39747779692fcb349896567d188d23135fa3155065b5ca04c460cd431",
+          "used_window": [
+            0.0,
+            6.92
+          ],
+          "clean_s": [
+            0.0,
+            0.5
+          ],
+          "rationale": "From ~1.0 s specks appear by the window and from ~1.5 s a white wisp cloud forms and drifts mid-air near the window (vapour-like plume), with snow specks across the frame to the end. Single cork per bottle, trolley bottles clean, neither man stares into camera. Used window fails.",
+          "run_log": "STEP2_BATCH_A_RUN_LOG.txt"
+        }
+      ],
+      "overlay_cues_in_row_J5662_v03": []
+    },
+    {
+      "row_id": "P4:04a",
+      "scope_category": "FIX_RECOMMENDED",
+      "scope_finding": "Generated cursive writing visible on desk papers under spectacles and writing hand. Replace blank papers with edit-added sourced writing if needed.",
+      "timeline_s": [
+        297.5,
+        304.8
+      ],
+      "scope_used_window_s": [
+        0.0,
+        7.3
+      ],
+      "original_source": {
+        "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P4_04a_t01.mp4",
+        "sha256": "e2ea0a623349e37e5cf546c7ec85ea67c732f2e5eb1affd163dc6cfaab6ee76b",
+        "kept_untouched": true
+      },
+      "status": "CORRECTED_DELIVERABLE",
+      "deliverable": {
+        "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_clips_v01/P4_04a_lite8s_t01_silent.mp4",
+        "sha256": "917f1a73ceb85d8cd8c2b4406b4e72699dd2cb12d3e4902f38ce7c949fc465ed",
+        "route": "flow_veo_3_1_lite_720p_silent",
+        "width": 1280,
+        "height": 720,
+        "r_frame_rate": "24/1",
+        "frames": 192,
+        "duration_s": 8.0,
+        "audio_streams": 0,
+        "take": "t01",
+        "clean_s": [
+          0.0,
+          8.0
+        ],
+        "kept_by": "J6957"
+      },
+      "source_interval_s": [
+        0.0,
+        7.3
+      ],
+      "used_frames": 175,
+      "mapping": "original P4_04a_t01.mp4 [0.0, 7.3] -> P4_04a_lite8s_t01_silent.mp4 [0.0, 7.3] at timeline [297.5, 304.8]",
+      "rationale": "Smooth slow push-in across 0.00-7.30 s (and full 8.00 s). Crucial pen check PASS: both hands and the quill pen stay 100% motionless resting on the blank sheet of paper throughout; zero self-writing, zero ink marks, zero pseudo-writing on any paper or book spine. Natural calm acting: man looks down at blank page (0.00-1.00 s), raises gaze thoughtfully forward with mouth closed (1.33-6.67 s, natural blink ~3.00 s), then lowers gaze calmly back toward paper (7.00-7.30 s). Brass dual inkstand, lit candle, brass desk instrument, and bookshelves stay rock-solid. Faint warm sunlit dust motes near the tall window match Batch 1 KEEPs P3:10a/P4:04b.",
+      "decision_chain": [
+        {
+          "record": "BATCH3_CLIP_DECISIONS_v01.json",
+          "stage": "batch3",
+          "review_job": "J6957",
+          "take": "t01",
+          "verdict": "KEEP",
+          "silent_sha256": "917f1a73ceb85d8cd8c2b4406b4e72699dd2cb12d3e4902f38ce7c949fc465ed",
+          "used_window": [
+            0.0,
+            7.3
+          ],
+          "clean_s": [
+            0.0,
+            8.0
+          ],
+          "rationale": "Smooth slow push-in across 0.00-7.30 s (and full 8.00 s). Crucial pen check PASS: both hands and the quill pen stay 100% motionless resting on the blank sheet of paper throughout; zero self-writing, zero ink marks, zero pseudo-writing on any paper or book spine. Natural calm acting: man looks down at blank page (0.00-1.00 s), raises gaze thoughtfully forward with mouth closed (1.33-6.67 s, natural blink ~3.00 s), then lowers gaze calmly back toward paper (7.00-7.30 s). Brass dual inkstand, lit candle, brass desk instrument, and bookshelves stay rock-solid. Faint warm sunlit dust motes near the tall window match Batch 1 KEEPs P3:10a/P4:04b.",
+          "run_log": "BATCH3_RUN_LOG.txt"
+        }
+      ],
+      "overlay_cues_in_row_J5662_v03": [
+        {
+          "layer": "external_overlay",
+          "kind": "when",
+          "text": "A month after",
+          "in_s": 298.6,
+          "out_s": 300.6,
+          "render_path": "external_overlay",
+          "cue_row_id": "P4:04a"
+        },
+        {
+          "layer": "external_overlay",
+          "kind": "who",
+          "text": "Oliver Wendell Holmes (1809\u20131894) \u2014 physician and poet",
+          "in_s": 302.56,
+          "out_s": 305.76,
+          "render_path": "external_overlay",
+          "cue_row_id": "P4:04a"
+        }
+      ]
+    },
+    {
+      "row_id": "P4:04b",
+      "scope_category": "FIX_RECOMMENDED",
+      "scope_finding": "Generated pseudo-writing on close-up letter and bottle labels; modern-looking binaural stethoscope behind inkstand also needs removal for 1846 scene.",
+      "timeline_s": [
+        304.8,
+        309.2
+      ],
+      "scope_used_window_s": [
+        0.0,
+        4.4
+      ],
+      "original_source": {
+        "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P4_04b_t01.mp4",
+        "sha256": "8249e92394513fe22894325d63abbd24a996c64b3b2bb753b63effa6ad91358d",
+        "kept_untouched": true
+      },
+      "status": "CORRECTED_DELIVERABLE",
+      "deliverable": {
+        "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_clips_v01/P4_04b_lite8s_t01_silent.mp4",
+        "sha256": "7f54533a3e830bf51c9f2592d6926770b4428fb82c32e6c8538a28cd12d934e3",
+        "route": "flow_veo_3_1_lite_720p_silent",
+        "width": 1280,
+        "height": 720,
+        "r_frame_rate": "24/1",
+        "frames": 192,
+        "duration_s": 8.0,
+        "audio_streams": 0,
+        "take": "t01",
+        "clean_s": [
+          0.0,
+          8.0
+        ],
+        "kept_by": "J6953"
+      },
+      "source_interval_s": [
+        0.0,
+        4.4
+      ],
+      "used_frames": 106,
+      "mapping": "original P4_04b_t01.mp4 [0.0, 4.4] -> P4_04b_lite8s_t01_silent.mp4 [0.0, 4.4] at timeline [304.8, 309.2]",
+      "rationale": "J5725 retake PASS. Steel nib pen stays completely still on the desk throughout (zero levitation or drift). Blank cream letter carries zero writing, ornate brass inkstand and glass inkwells remain crisp under a very slow push-in with gentle sunlit dust motes across 0.00-4.40 s (and full 0.00-8.00 s).",
+      "decision_chain": [
+        {
+          "record": "BATCH1_CLIP_DECISIONS_v01.json",
+          "stage": "batch1",
+          "review_job": "J6953",
+          "take": "t01",
+          "verdict": "KEEP",
+          "silent_sha256": "7f54533a3e830bf51c9f2592d6926770b4428fb82c32e6c8538a28cd12d934e3",
+          "used_window": [
+            0.0,
+            4.4
+          ],
+          "clean_s": [
+            0.0,
+            8.0
+          ],
+          "rationale": "J5725 retake PASS. Steel nib pen stays completely still on the desk throughout (zero levitation or drift). Blank cream letter carries zero writing, ornate brass inkstand and glass inkwells remain crisp under a very slow push-in with gentle sunlit dust motes across 0.00-4.40 s (and full 0.00-8.00 s).",
+          "run_log": "BATCH1_RUN_LOG.txt"
+        }
+      ],
+      "overlay_cues_in_row_J5662_v03": [
+        {
+          "layer": "external_overlay",
+          "kind": "who",
+          "text": "Oliver Wendell Holmes (1809\u20131894) \u2014 physician and poet",
+          "in_s": 302.56,
+          "out_s": 305.76,
+          "render_path": "external_overlay",
+          "cue_row_id": "P4:04a"
+        }
+      ]
+    },
+    {
+      "row_id": "P4:05a",
+      "scope_category": "FIX_RECOMMENDED",
+      "scope_finding": "Confirms prior discontinuity finding: different camera composition appears between 3.0 and 3.5 s. Generated document writing also visible throughout. Require continuous clean shot and blank pages.",
+      "timeline_s": [
+        314.5,
+        319.5
+      ],
+      "scope_used_window_s": [
+        0.0,
+        5.0
+      ],
+      "original_source": {
+        "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P4_05a_t01.mp4",
+        "sha256": "300604462961774bb585c5f93318a268992d1bea7fcd75e19ac1c4aaedc8b1cd",
+        "kept_untouched": true
+      },
+      "status": "CORRECTED_DELIVERABLE",
+      "deliverable": {
+        "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_clips_v01/P4_05a_lite8s_t01_silent.mp4",
+        "sha256": "56c4c224afb17d90104c6ac04f677fdfc2d25e360265760a215442772bef62f0",
+        "route": "flow_veo_3_1_lite_720p_silent",
+        "width": 1280,
+        "height": 720,
+        "r_frame_rate": "24/1",
+        "frames": 192,
+        "duration_s": 8.0,
+        "audio_streams": 0,
+        "take": "t01",
+        "clean_s": [
+          0.0,
+          8.0
+        ],
+        "kept_by": "J6957"
+      },
+      "source_interval_s": [
+        0.0,
+        5.0
+      ],
+      "used_frames": 120,
+      "mapping": "original P4_05a_t01.mp4 [0.0, 5.0] -> P4_05a_lite8s_t01_silent.mp4 [0.0, 5.0] at timeline [314.5, 319.5]",
+      "rationale": "Smooth continuous slow push-in across 0.00-5.00 s (and full 8.00 s), completely resolving both J5661 defects (no 3.0-3.5 s camera discontinuity, no generated document writing). Gloved hand (5 clean fingers), stack of blank papers, two-necked clear glass globe with golden sponges and flared mouthpiece, inkpot, wax-sealed rolled letters, leather books, and marble table all remain 100% solid and motionless with zero morphing and zero smoke/vapour rising from the glass globe. Caveat noted transparently: backlit sunlit dust motes (already painted behind the wrist in approved start still P4_05a_start_v01.png) animate more busily than in P4:04b/P4:04a, including dark backlit specks against the bright window panes, but all foreground subjects and apparatus remain clean and intact.",
+      "decision_chain": [
+        {
+          "record": "BATCH3_CLIP_DECISIONS_v01.json",
+          "stage": "batch3",
+          "review_job": "J6957",
+          "take": "t01",
+          "verdict": "KEEP",
+          "silent_sha256": "56c4c224afb17d90104c6ac04f677fdfc2d25e360265760a215442772bef62f0",
+          "used_window": [
+            0.0,
+            5.0
+          ],
+          "clean_s": [
+            0.0,
+            8.0
+          ],
+          "rationale": "Smooth continuous slow push-in across 0.00-5.00 s (and full 8.00 s), completely resolving both J5661 defects (no 3.0-3.5 s camera discontinuity, no generated document writing). Gloved hand (5 clean fingers), stack of blank papers, two-necked clear glass globe with golden sponges and flared mouthpiece, inkpot, wax-sealed rolled letters, leather books, and marble table all remain 100% solid and motionless with zero morphing and zero smoke/vapour rising from the glass globe. Caveat noted transparently: backlit sunlit dust motes (already painted behind the wrist in approved start still P4_05a_start_v01.png) animate more busily than in P4:04b/P4:04a, including dark backlit specks against the bright window panes, but all foreground subjects and apparatus remain clean and intact.",
+          "run_log": "BATCH3_RUN_LOG.txt"
+        }
+      ],
+      "overlay_cues_in_row_J5662_v03": []
+    },
+    {
+      "row_id": "P4:05b",
+      "scope_category": "FIX_RECOMMENDED",
+      "scope_finding": "Jackson points at notebook full of generated pseudo-writing. Spectacles, bottle and mineral-lined room otherwise fit; remake unlettered notebook.",
+      "timeline_s": [
+        319.5,
+        326.94
+      ],
+      "scope_used_window_s": [
+        0.0,
+        7.44
+      ],
+      "original_source": {
+        "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P4_05b_t01.mp4",
+        "sha256": "3cf3bf2801e431d3145238564507b6cbe8373025f75fabd5b5e0692c7d5417de",
+        "kept_untouched": true
+      },
+      "status": "CORRECTED_DELIVERABLE",
+      "deliverable": {
+        "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_step3_still_pushes_v01/P4_05b_stillpush_2cut_v01_silent.mp4",
+        "sha256": "f8f9dc99edf69455a159f5006c65e3c9498bfb7526a82849babf23dab9f37329",
+        "route": "kept_still_2cut_slow_push",
+        "width": 1920,
+        "height": 1080,
+        "r_frame_rate": "30/1",
+        "frames": 224,
+        "duration_s": 7.4667,
+        "audio_streams": 0,
+        "still_rel": "04_Generated-Clips/J5668_recovery_step1_stills_v01/P4_05b_start_rec_t1.png",
+        "still_sha256": "c256eb29c629b23cf96f3e698bd9bb537ee3b5154e1e5514597bd07b8ff21eb4",
+        "cut_1": {
+          "center": [
+            0.5,
+            0.5
+          ],
+          "duration_s": 3.7333,
+          "end_s": 3.7333,
+          "frames": 112,
+          "start_s": 0.0,
+          "zoom_end": 1.045,
+          "zoom_start": 1.0
+        },
+        "cut_2": {
+          "center": [
+            0.56,
+            0.44
+          ],
+          "duration_s": 3.7333,
+          "end_s": 7.4667,
+          "frames": 112,
+          "start_s": 3.7333,
+          "zoom_end": 1.195,
+          "zoom_start": 1.15
+        },
+        "max_upscale_factor": 1.68,
+        "framing_sheet": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_step3_still_pushes_v01/framing_checks/P4_05b_stillpush_framing.jpg",
+        "framing_sheet_sha256": "6271758b3c934cd144f18383f67d85573f35d84deb1f93e54dd5ef44b3d4877c",
+        "built_in_job": "J7008"
+      },
+      "source_interval_s": [
+        0.0,
+        7.44
+      ],
+      "used_frames": 223,
+      "mapping": "original P4_05b_t01.mp4 [0.0, 7.44] -> P4_05b_stillpush_2cut_v01_silent.mp4 [0.0, 7.44] at timeline [319.5, 326.94]",
+      "rationale": "J7009 Chief ruling (commit 52f91f912a): 9 Step-3 kept-still slow pushes accepted on receipts and framing",
+      "decision_chain": [
+        {
+          "record": "BATCH4_CLIP_DECISIONS_v01.json",
+          "stage": "batch4",
+          "review_job": "J6960",
+          "take": "t01",
+          "verdict": "FIX",
+          "silent_sha256": "409eff1412fa31223fe2e6aa81731957743656279a6980606ada69bd25aa1ef6",
+          "used_window": [
+            0.0,
+            7.44
+          ],
+          "clean_s": [
+            0.0,
+            0.75
+          ],
+          "rationale": "Open book stays 100% blank (zero pseudo-writing or ink marks), pointing finger/hands, clear bottle, quill, brass scales, and mineral shelves stay solid with zero snow or vapour. HOWEVER, across 1.00-2.25 s (f024-f054, peak f036 at 1.50 s) inside the 0.00-7.44 s used window, Charles Jackson abruptly snaps his head up from the book, raises his eyebrows high, widens his eyes, and drops his mouth wide open in an exaggerated startled/talking gasp (amplifying the slightly parted mouth in P4_05b_start_v01.png), directly breaking the calm serious laboratory beat and 'mouth closed' prompt requirement, before closing into a frown at 2.50 s.",
+          "run_log": "BATCH4_RUN_LOG.txt"
+        },
+        {
+          "record": "STEP2_BATCH_A_CLIP_DECISIONS_v01.json",
+          "stage": "step2a",
+          "review_job": "J7004",
+          "take": "t02",
+          "verdict": "FIX",
+          "silent_sha256": "06e3d4cf000f75adb2a60142cf388d21109790ae75b418b5aa5033309eb07d50",
+          "used_window": [
+            0.0,
+            7.44
+          ],
+          "clean_s": [
+            0.0,
+            1.0
+          ],
+          "rationale": "Jackson keeps head down, mouth closed, no gasp; book stays blank; props solid. But snow specks start ~1.5 s and become an indoor snowfall by 2.5-4.0 s, to the end. Used window fails.",
+          "run_log": "STEP2_BATCH_A_RUN_LOG.txt"
+        }
+      ],
+      "overlay_cues_in_row_J5662_v03": [
+        {
+          "layer": "external_overlay",
+          "kind": "who",
+          "text": "Charles T. Jackson (1805\u20131880) \u2014 Boston chemist",
+          "in_s": 322.66,
+          "out_s": 325.86,
+          "render_path": "external_overlay",
+          "cue_row_id": "P4:05b"
+        }
+      ]
+    },
+    {
+      "row_id": "P4:07a",
+      "scope_category": "FIX_RECOMMENDED",
+      "scope_finding": "Stacked newspapers carry generated headings/pseudo-writing, especially through magnifier at right; modern-looking stethoscope at left. Replace with period props and blank documents or sourced edit composites.",
+      "timeline_s": [
+        333.9,
+        339.25
+      ],
+      "scope_used_window_s": [
+        0.0,
+        5.35
+      ],
+      "original_source": {
+        "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P4_07a_t01.mp4",
+        "sha256": "7a2fbcd49eb5877665b3178cfa386edc5cd27a984cfe89753f33bf5872b51b51",
+        "kept_untouched": true
+      },
+      "status": "CORRECTED_DELIVERABLE",
+      "deliverable": {
+        "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_clips_v01/P4_07a_lite8s_t01_silent.mp4",
+        "sha256": "d9642bf1944d86fc637d75d62148fcb442a0479b40dd102f57113b2897246e74",
+        "route": "flow_veo_3_1_lite_720p_silent",
+        "width": 1280,
+        "height": 720,
+        "r_frame_rate": "24/1",
+        "frames": 192,
+        "duration_s": 8.0,
+        "audio_streams": 0,
+        "take": "t01",
+        "clean_s": [
+          0.0,
+          5.29
+        ],
+        "kept_by": "J6953"
+      },
+      "source_interval_s": [
+        0.0,
+        5.35
+      ],
+      "used_frames": 128,
+      "mapping": "original P4_07a_t01.mp4 [0.0, 5.35] -> P4_07a_lite8s_t01_silent.mp4 [0.0, 5.35] at timeline [333.9, 339.25]",
+      "rationale": "Clean KEEP. Leather-bound volumes with raised bands, cloth-ribbon bundle of blank papers, folded blank broadsheets, and loose blank sheets hold steady under a smooth pan right with zero writing, headlines, spiral bindings, or modern stethoscopes. Edit note: sunlit dust motes thicken gently after ~2.5 s (acceptable atmosphere), and a tiny ~10x6 px magenta bokeh speck flashes for 2 frames (f128-f129, 5.333-5.375 s) on the far bottom-right sheet right at the 5.35 s out-point; 0.00-5.29 s is completely spotless and 5.42-8.00 s is also free of chroma specks.",
+      "decision_chain": [
+        {
+          "record": "BATCH1_CLIP_DECISIONS_v01.json",
+          "stage": "batch1",
+          "review_job": "J6953",
+          "take": "t01",
+          "verdict": "KEEP",
+          "silent_sha256": "d9642bf1944d86fc637d75d62148fcb442a0479b40dd102f57113b2897246e74",
+          "used_window": [
+            0.0,
+            5.35
+          ],
+          "clean_s": [
+            0.0,
+            5.29
+          ],
+          "rationale": "Clean KEEP. Leather-bound volumes with raised bands, cloth-ribbon bundle of blank papers, folded blank broadsheets, and loose blank sheets hold steady under a smooth pan right with zero writing, headlines, spiral bindings, or modern stethoscopes. Edit note: sunlit dust motes thicken gently after ~2.5 s (acceptable atmosphere), and a tiny ~10x6 px magenta bokeh speck flashes for 2 frames (f128-f129, 5.333-5.375 s) on the far bottom-right sheet right at the 5.35 s out-point; 0.00-5.29 s is completely spotless and 5.42-8.00 s is also free of chroma specks.",
+          "run_log": "BATCH1_RUN_LOG.txt"
+        }
+      ],
+      "overlay_cues_in_row_J5662_v03": []
+    },
+    {
+      "row_id": "P4:07b",
+      "scope_category": "FIX_RECOMMENDED",
+      "scope_finding": "Generated cursive pseudo-writing/signatures dominate legal bills foreground. Gavel and purse fit dispute metaphor, but text must be sourced and added in edit.",
+      "timeline_s": [
+        339.25,
+        342.44
+      ],
+      "scope_used_window_s": [
+        0.0,
+        3.19
+      ],
+      "original_source": {
+        "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P4_07b_t01.mp4",
+        "sha256": "313ce59b40d43100e4875f80670e00d2a6886f752eaebc8cb14872eeb2a2811c",
+        "kept_untouched": true
+      },
+      "status": "CORRECTED_DELIVERABLE",
+      "deliverable": {
+        "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_clips_v01/P4_07b_lite8s_t01_silent.mp4",
+        "sha256": "750175f19e63a4640984c5a60898c007556a22fcc35f687c524f1c61050faf71",
+        "route": "flow_veo_3_1_lite_720p_silent",
+        "width": 1280,
+        "height": 720,
+        "r_frame_rate": "24/1",
+        "frames": 192,
+        "duration_s": 8.0,
+        "audio_streams": 0,
+        "take": "t01",
+        "clean_s": [
+          0.0,
+          3.19
+        ],
+        "kept_by": "J6953"
+      },
+      "source_interval_s": [
+        0.0,
+        3.19
+      ],
+      "used_frames": 77,
+      "mapping": "original P4_07b_t01.mp4 [0.0, 3.19] -> P4_07b_lite8s_t01_silent.mp4 [0.0, 3.19] at timeline [339.25, 342.44]",
+      "rationale": "Clean KEEP across full 0.00-3.19 s used window. Wooden gavel on sounding block, flattened worn leather drawstring purse, loose blank bills, inkwell/quill, and leather books remain solid with zero writing, signatures, or morphing under a smooth slow pull-back. Edit note: sunlit dust motes thicken gently from ~1.5 s and become heavier after ~3.2 s (and a desk stamp/book enter from the far left after ~4.6 s as camera pulls back), all outside the 0.00-3.19 s used window.",
+      "decision_chain": [
+        {
+          "record": "BATCH1_CLIP_DECISIONS_v01.json",
+          "stage": "batch1",
+          "review_job": "J6953",
+          "take": "t01",
+          "verdict": "KEEP",
+          "silent_sha256": "750175f19e63a4640984c5a60898c007556a22fcc35f687c524f1c61050faf71",
+          "used_window": [
+            0.0,
+            3.19
+          ],
+          "clean_s": [
+            0.0,
+            3.19
+          ],
+          "rationale": "Clean KEEP across full 0.00-3.19 s used window. Wooden gavel on sounding block, flattened worn leather drawstring purse, loose blank bills, inkwell/quill, and leather books remain solid with zero writing, signatures, or morphing under a smooth slow pull-back. Edit note: sunlit dust motes thicken gently from ~1.5 s and become heavier after ~3.2 s (and a desk stamp/book enter from the far left after ~4.6 s as camera pulls back), all outside the 0.00-3.19 s used window.",
+          "run_log": "BATCH1_RUN_LOG.txt"
+        }
+      ],
+      "overlay_cues_in_row_J5662_v03": []
+    },
+    {
+      "row_id": "P4:08a",
+      "scope_category": "FIX_RECOMMENDED",
+      "scope_finding": "Park composition is clean but distant monument is a narrow column topped by one standing figure. Compare against cleared Ether Monument photograph before acceptance; prompt erroneously calls scene mid-1840s despite archive row identifying 1868. Approved P4:08b photograph inspected: actual top has two figures; generated solitary standing statue fails reference match.",
+      "timeline_s": [
+        342.44,
+        349.5
+      ],
+      "scope_used_window_s": [
+        0.0,
+        7.06
+      ],
+      "original_source": {
+        "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P4_08a_t01.mp4",
+        "sha256": "50d6f820a5d5360871ff38a3d9ae40f8cb916216bc9aefb15184dc5d3f0b2df9",
+        "kept_untouched": true
+      },
+      "status": "CORRECTED_DELIVERABLE",
+      "deliverable": {
+        "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_clips_v01/P4_08a_lite8s_t01_silent.mp4",
+        "sha256": "79dd1614ed926e70e105f51be79a8c23f1d4807c9e4db40b96594aec2f7e9de4",
+        "route": "flow_veo_3_1_lite_720p_silent",
+        "width": 1280,
+        "height": 720,
+        "r_frame_rate": "24/1",
+        "frames": 192,
+        "duration_s": 8.0,
+        "audio_streams": 0,
+        "take": "t01",
+        "clean_s": [
+          0.0,
+          8.0
+        ],
+        "kept_by": "J6956"
+      },
+      "source_interval_s": [
+        0.0,
+        7.06
+      ],
+      "used_frames": 169,
+      "mapping": "original P4_08a_t01.mp4 [0.0, 7.06] -> P4_08a_lite8s_t01_silent.mp4 [0.0, 7.06] at timeline [342.44, 349.5]",
+      "rationale": "Clean full 0.00-7.06 s (and through 8.00 s). Smooth dolly push-in down the sunlit gravel park avenue toward the two-figure stone Ether Monument on its twin red granite column (higher frame-diff is solely smooth forward parallax across high-frequency gravel and sunlit foliage). Stone statue, turban, beard, hands, youth figure, carved foliage capital, and granite column stay 100% solid stone with zero morphing or writing. Distant strollers exit edges naturally.",
+      "decision_chain": [
+        {
+          "record": "BATCH2_CLIP_DECISIONS_v01.json",
+          "stage": "batch2",
+          "review_job": "J6956",
+          "take": "t01",
+          "verdict": "KEEP",
+          "silent_sha256": "79dd1614ed926e70e105f51be79a8c23f1d4807c9e4db40b96594aec2f7e9de4",
+          "used_window": [
+            0.0,
+            7.06
+          ],
+          "clean_s": [
+            0.0,
+            8.0
+          ],
+          "rationale": "Clean full 0.00-7.06 s (and through 8.00 s). Smooth dolly push-in down the sunlit gravel park avenue toward the two-figure stone Ether Monument on its twin red granite column (higher frame-diff is solely smooth forward parallax across high-frequency gravel and sunlit foliage). Stone statue, turban, beard, hands, youth figure, carved foliage capital, and granite column stay 100% solid stone with zero morphing or writing. Distant strollers exit edges naturally.",
+          "run_log": "BATCH2_RUN_LOG.txt"
+        }
+      ],
+      "overlay_cues_in_row_J5662_v03": []
+    },
+    {
+      "row_id": "P4:09a",
+      "scope_category": "REVIEW_PENDING_REFERENCE",
+      "scope_finding": "Relief is clean and text-free, but generated carved monument must match actual Ether Monument, not invented proof for no-names claim. Compare approved archive image.",
+      "timeline_s": [
+        354.8,
+        360.2
+      ],
+      "scope_used_window_s": [
+        0.0,
+        5.4
+      ],
+      "original_source": {
+        "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P4_09a_t01.mp4",
+        "sha256": "af080af183d45252fa54b1fad05e3269c0b4bb0087bcab2b299c83d3f5661e40",
+        "kept_untouched": true
+      },
+      "status": "CORRECTED_DELIVERABLE",
+      "deliverable": {
+        "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_clips_v01/P4_09a_lite8s_t01_silent.mp4",
+        "sha256": "3550a363c934f27879a04cc221bfcf4cd18db63843cf147efe2e843da5ec1033",
+        "route": "flow_veo_3_1_lite_720p_silent",
+        "width": 1280,
+        "height": 720,
+        "r_frame_rate": "24/1",
+        "frames": 192,
+        "duration_s": 8.0,
+        "audio_streams": 0,
+        "take": "t01",
+        "clean_s": [
+          0.0,
+          8.0
+        ],
+        "kept_by": "J6956"
+      },
+      "source_interval_s": [
+        0.0,
+        5.4
+      ],
+      "used_frames": 130,
+      "mapping": "original P4_09a_t01.mp4 [0.0, 5.4] -> P4_09a_lite8s_t01_silent.mp4 [0.0, 5.4] at timeline [354.8, 360.2]",
+      "rationale": "Clean full 0.00-5.40 s (and through 8.00 s). Smooth slow upward tilt / push-in on the two-figure stone Ether Monument, golden-hour light through gently stirring leaves. Statue and carved capital remain completely solid stone throughout with zero writing, zero morphing, and zero new objects.",
+      "decision_chain": [
+        {
+          "record": "BATCH2_CLIP_DECISIONS_v01.json",
+          "stage": "batch2",
+          "review_job": "J6956",
+          "take": "t01",
+          "verdict": "KEEP",
+          "silent_sha256": "3550a363c934f27879a04cc221bfcf4cd18db63843cf147efe2e843da5ec1033",
+          "used_window": [
+            0.0,
+            5.4
+          ],
+          "clean_s": [
+            0.0,
+            8.0
+          ],
+          "rationale": "Clean full 0.00-5.40 s (and through 8.00 s). Smooth slow upward tilt / push-in on the two-figure stone Ether Monument, golden-hour light through gently stirring leaves. Statue and carved capital remain completely solid stone throughout with zero writing, zero morphing, and zero new objects.",
+          "run_log": "BATCH2_RUN_LOG.txt"
+        }
+      ],
+      "overlay_cues_in_row_J5662_v03": [
+        {
+          "layer": "external_overlay",
+          "kind": "fact",
+          "text": "No claimant named",
+          "in_s": 359.02,
+          "out_s": 361.02,
+          "render_path": "external_overlay",
+          "cue_row_id": "P4:09a"
+        }
+      ]
+    },
+    {
+      "row_id": "P4:09b",
+      "scope_category": "REVIEW_PENDING_REFERENCE",
+      "scope_finding": "Period theatre and surgeons coherent, but ornate vessel has central neck, valve and circulating tubes; compare approved Squire-type inhaler reference before acceptance. Visible smoke-like emission also needs ruling.",
+      "timeline_s": [
+        360.2,
+        366.26
+      ],
+      "scope_used_window_s": [
+        0.0,
+        6.06
+      ],
+      "original_source": {
+        "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P4_09b_t01.mp4",
+        "sha256": "b93fc94e4635526f87d49945e1c715c047153b50b20d6325fd5431356c21171b",
+        "kept_untouched": true
+      },
+      "status": "CORRECTED_DELIVERABLE",
+      "deliverable": {
+        "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_clips_v01/P4_09b_lite8s_t01_silent.mp4",
+        "sha256": "7986132ebdb5fefebfdcc105a76e75f16a00ba69bc393236aac5a2a606ef185e",
+        "route": "flow_veo_3_1_lite_720p_silent",
+        "width": 1280,
+        "height": 720,
+        "r_frame_rate": "24/1",
+        "frames": 192,
+        "duration_s": 8.0,
+        "audio_streams": 0,
+        "take": "t01",
+        "clean_s": [
+          0.0,
+          8.0
+        ],
+        "kept_by": "J6960"
+      },
+      "source_interval_s": [
+        0.0,
+        6.06
+      ],
+      "used_frames": 145,
+      "mapping": "original P4_09b_t01.mp4 [0.0, 6.06] -> P4_09b_lite8s_t01_silent.mp4 [0.0, 6.06] at timeline [360.2, 366.26]",
+      "rationale": "Ultra-steady slow push-in (lowest motion noise in Batch 4: used mean MAD 0.4864, max MAD 1.0717, max dL 0.2344). Primary apparatus check PASS: the two-chamber glass ether inhaler, wooden stopper, brass side valve, golden sponge inside the upper bulb, coiled black tube, wooden mouthpiece, brass instruments, and folded cloths stay 100% motionless and solid across all 8.00 s with zero vapour, zero smoke, zero sponge morphing, and zero snow. Liston's 5-fingered right hand on the table and body stay solid. Minor caveat: Liston shifts gaze smoothly from apparatus up across the theatre with very slight relaxed lip parting at 1.67 s, 3.33 s, and 4.50-6.04 s (a few pixels, not jaw-flapping or talking, clean at full-frame viewing).",
+      "decision_chain": [
+        {
+          "record": "BATCH4_CLIP_DECISIONS_v01.json",
+          "stage": "batch4",
+          "review_job": "J6960",
+          "take": "t01",
+          "verdict": "KEEP",
+          "silent_sha256": "7986132ebdb5fefebfdcc105a76e75f16a00ba69bc393236aac5a2a606ef185e",
+          "used_window": [
+            0.0,
+            6.06
+          ],
+          "clean_s": [
+            0.0,
+            8.0
+          ],
+          "rationale": "Ultra-steady slow push-in (lowest motion noise in Batch 4: used mean MAD 0.4864, max MAD 1.0717, max dL 0.2344). Primary apparatus check PASS: the two-chamber glass ether inhaler, wooden stopper, brass side valve, golden sponge inside the upper bulb, coiled black tube, wooden mouthpiece, brass instruments, and folded cloths stay 100% motionless and solid across all 8.00 s with zero vapour, zero smoke, zero sponge morphing, and zero snow. Liston's 5-fingered right hand on the table and body stay solid. Minor caveat: Liston shifts gaze smoothly from apparatus up across the theatre with very slight relaxed lip parting at 1.67 s, 3.33 s, and 4.50-6.04 s (a few pixels, not jaw-flapping or talking, clean at full-frame viewing).",
+          "run_log": "BATCH4_RUN_LOG.txt"
+        }
+      ],
+      "overlay_cues_in_row_J5662_v03": [
+        {
+          "layer": "external_overlay",
+          "kind": "fact",
+          "text": "No claimant named",
+          "in_s": 359.02,
+          "out_s": 361.02,
+          "render_path": "external_overlay",
+          "cue_row_id": "P4:09a"
+        }
+      ]
+    },
+    {
+      "row_id": "P5:02a",
+      "scope_category": "REVIEW_PENDING_REFERENCE",
+      "scope_finding": "Grey-haired Liston administers glass/brass apparatus; compare Squire reference and following shot.",
+      "timeline_s": [
+        371.03,
+        374.8
+      ],
+      "scope_used_window_s": [
+        0.0,
+        3.77
+      ],
+      "original_source": {
+        "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P5_02a_t01.mp4",
+        "sha256": "991bb28bceef6aaadfea743b7bc184ad9828dfabfdc80a8cdaa2c052b3c047c9",
+        "kept_untouched": true
+      },
+      "status": "CORRECTED_DELIVERABLE",
+      "deliverable": {
+        "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_clips_v01/P5_02a_omni12_5s_omni_t01_silent.mp4",
+        "sha256": "643af5610c572d87eb3294e5fd5872294bd205526a322453ab4a123a7ce2949a",
+        "route": "flow_omni_1_2_flash_720p_silent",
+        "width": 1280,
+        "height": 720,
+        "r_frame_rate": "24/1",
+        "frames": 120,
+        "duration_s": 5.0,
+        "audio_streams": 0,
+        "still_sha256": "a123d7ffa261e35b16ab88d65359b216b2e3fe0148ba5825b4c4f41b0659fa89",
+        "built_in_job": "J7008"
+      },
+      "source_interval_s": [
+        0.0,
+        3.77
+      ],
+      "used_frames": 90,
+      "mapping": "original P5_02a_t01.mp4 [0.0, 3.77] -> P5_02a_omni12_5s_omni_t01_silent.mp4 [0.0, 3.77] at timeline [371.03, 374.8]",
+      "rationale": "J7009 Chief ruling (commit 52f91f912a): KEEP (sparse faint motes in window light do not count as indoor specks)",
+      "decision_chain": [
+        {
+          "record": "BATCH4_CLIP_DECISIONS_v01.json",
+          "stage": "batch4",
+          "review_job": "J6960",
+          "take": "t01",
+          "verdict": "FIX",
+          "silent_sha256": "3b9f0aec1660337079881888953d9f7c891381633e0baa2542a0b2a277720dc2",
+          "used_window": [
+            0.0,
+            3.77
+          ],
+          "clean_s": [
+            0.0,
+            0.5
+          ],
+          "rationale": "Rule 6 sleeping-patient check PASS (man on padded table stays deeply asleep with eyes tightly shut across all 8.00 s; young man's hands, Liston, and audience stay steady; zero vapour or snow). HOWEVER, fatal apparatus morph directly inside the 0.00-3.77 s used window: starting at 0.67 s (f016), the natural golden sponge inside the upper glass chamber morphs and disintegrates into yellow cylindrical honeycomb/cheese blocks that repeatedly spawn and drop through the glass neck into the lower glass chamber (0.67-8.00 s, verified in 1:1 native detail crop zoom_P5_02a_patient_vessel.jpg and strip_P5_02a_sponge_morph.jpg).",
+          "run_log": "BATCH4_RUN_LOG.txt"
+        },
+        {
+          "record": "STEP2_BATCH_B_CLIP_DECISIONS_v01.json",
+          "stage": "step2b",
+          "review_job": "J7007",
+          "take": "t02",
+          "verdict": "FIX",
+          "silent_sha256": "4b3c382d5fde46d2a04dbe0e7ea59f7257502caec01c48b562cbca81e54a1d42",
+          "used_window": [
+            0.0,
+            3.77
+          ],
+          "clean_s": [
+            0.0,
+            0.0
+          ],
+          "rationale": "Golden sponge in the upper chamber turns into a stack of wooden discs (a spool) by 0.5 s and stays that way, briefly bending at 1.5 s. Indoor specks from about 2.0 s, plain by 4.0 s. Patient eyes stay shut; hands and spool steady. Only the first frame is clean.",
+          "run_log": "STEP2_BATCH_B_RUN_LOG.txt"
+        },
+        {
+          "record": "STEP3_OMNI_CLIP_DECISIONS_v01.json",
+          "stage": "step3_omni",
+          "review_job": "J7009",
+          "take": "P5_02a_omni12_5s_omni_t01_silent.mp4",
+          "verdict": "FIX",
+          "silent_sha256": null,
+          "used_window": [
+            0.0,
+            3.77
+          ],
+          "clean_s": [
+            0.0,
+            1.5
+          ],
+          "rationale": null,
+          "run_log": "STEP3_OMNI_RUN_LOG.txt"
+        }
+      ],
+      "overlay_cues_in_row_J5662_v03": [
+        {
+          "layer": "external_overlay",
+          "kind": "when",
+          "text": "London, 21 December 1846",
+          "in_s": 370.46,
+          "out_s": 371.8,
+          "render_path": "external_overlay",
+          "cue_row_id": "P5:02a"
+        },
+        {
+          "layer": "external_overlay",
+          "kind": "who",
+          "text": "Robert Liston (1794\u20131847) \u2014 London surgeon",
+          "in_s": 371.8,
+          "out_s": 375.0,
+          "render_path": "external_overlay",
+          "cue_row_id": "P1:03a"
+        }
+      ]
+    },
+    {
+      "row_id": "P5:02b",
+      "scope_category": "FIX_RECOMMENDED",
+      "scope_finding": "Liston hair/sideburns and apparatus change from 02a; pseudo-writing on bottles at left.",
+      "timeline_s": [
+        374.8,
+        379.84
+      ],
+      "scope_used_window_s": [
+        0.0,
+        5.04
+      ],
+      "original_source": {
+        "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P5_02b_t01.mp4",
+        "sha256": "380459aa0c55c801363627d38e45703e178c66bc9f1a05f39d980f477e58f32a",
+        "kept_untouched": true
+      },
+      "status": "CORRECTED_DELIVERABLE",
+      "deliverable": {
+        "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_step3_still_pushes_v01/P5_02b_stillpush_2cut_v01_silent.mp4",
+        "sha256": "d4650b388cf77e8129472da82813dbf70c5c7c178feb7ad6620ea971e6b1ee3d",
+        "route": "kept_still_2cut_slow_push",
+        "width": 1920,
+        "height": 1080,
+        "r_frame_rate": "30/1",
+        "frames": 152,
+        "duration_s": 5.0667,
+        "audio_streams": 0,
+        "still_rel": "04_Generated-Clips/J6855_start_stills_v01/P5_02b_start_t3.png",
+        "still_sha256": "d2ebcf13f634972ef3c9f102df5a1100a659bd0b156e356baf8ac4d3408566ab",
+        "cut_1": {
+          "center": [
+            0.5,
+            0.5
+          ],
+          "duration_s": 2.5333,
+          "end_s": 2.5333,
+          "frames": 76,
+          "start_s": 0.0,
+          "zoom_end": 1.035,
+          "zoom_start": 1.0
+        },
+        "cut_2": {
+          "center": [
+            0.47,
+            0.45
+          ],
+          "duration_s": 2.5333,
+          "end_s": 5.0667,
+          "frames": 76,
+          "start_s": 2.5333,
+          "zoom_end": 1.185,
+          "zoom_start": 1.14
+        },
+        "max_upscale_factor": 1.666,
+        "framing_sheet": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_step3_still_pushes_v01/framing_checks/P5_02b_stillpush_framing.jpg",
+        "framing_sheet_sha256": "a38e375e9a56c7c1994d1a293acd6b5ce9bd1ca843ce848eb110e192c4913bb0",
+        "built_in_job": "J7008"
+      },
+      "source_interval_s": [
+        0.0,
+        5.04
+      ],
+      "used_frames": 151,
+      "mapping": "original P5_02b_t01.mp4 [0.0, 5.04] -> P5_02b_stillpush_2cut_v01_silent.mp4 [0.0, 5.04] at timeline [374.8, 379.84]",
+      "rationale": "J7009 Chief ruling (commit 52f91f912a): 9 Step-3 kept-still slow pushes accepted on receipts and framing",
+      "decision_chain": [
+        {
+          "record": "STEP2_BATCH_B_CLIP_DECISIONS_v01.json",
+          "stage": "step2b",
+          "review_job": "J7007",
+          "take": "t01",
+          "verdict": "FIX",
+          "silent_sha256": "ee19518b7a6a83aa48b24546e4be64d993de4704d32446d551b563f98420e82c",
+          "used_window": [
+            0.0,
+            5.04
+          ],
+          "clean_s": [
+            0.0,
+            0.0
+          ],
+          "rationale": "Sponge in the glass vessel morphs to a disc stack by 1.0 s, back toward a sponge at 3-4 s, then discs again from 5.0 s. Spool held cleanly, tube continuous, no snow seen in the zoomed area. Vessel interior not solid; first frame only clean (0.5 s sample not separately confirmed).",
+          "run_log": "STEP2_BATCH_B_RUN_LOG.txt"
+        }
+      ],
+      "overlay_cues_in_row_J5662_v03": [
+        {
+          "layer": "external_overlay",
+          "kind": "who",
+          "text": "Robert Liston (1794\u20131847) \u2014 London surgeon",
+          "in_s": 371.8,
+          "out_s": 375.0,
+          "render_path": "external_overlay",
+          "cue_row_id": "P1:03a"
+        }
+      ]
+    },
+    {
+      "row_id": "P5:03b",
+      "scope_category": "FIX_RECOMMENDED",
+      "scope_finding": "Liston becomes younger brown-haired man versus grey-haired 02a; preserve character and apparatus continuity.",
+      "timeline_s": [
+        387.8,
+        395.2
+      ],
+      "scope_used_window_s": [
+        0.0,
+        7.4
+      ],
+      "original_source": {
+        "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P5_03b_t01.mp4",
+        "sha256": "1c0bdf87c249e6fcf2d162ba213904dbac5674825276a847fb86ef498ef39f6a",
+        "kept_untouched": true
+      },
+      "status": "CORRECTED_DELIVERABLE",
+      "deliverable": {
+        "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_step3_still_pushes_v01/P5_03b_stillpush_2cut_v01_silent.mp4",
+        "sha256": "27293c402f046708fdab352956acc9c02f35069a15c2400910ce6553d5e7f9ba",
+        "route": "kept_still_2cut_slow_push",
+        "width": 1920,
+        "height": 1080,
+        "r_frame_rate": "30/1",
+        "frames": 224,
+        "duration_s": 7.4667,
+        "audio_streams": 0,
+        "still_rel": "04_Generated-Clips/J6855_start_stills_v01/P5_03b_start_t1.png",
+        "still_sha256": "aba1d53157cc362a9b7b5a2c1dfb93b3718695ad37313dc358d5ee6e527bbf2e",
+        "cut_1": {
+          "center": [
+            0.5,
+            0.5
+          ],
+          "duration_s": 3.7333,
+          "end_s": 3.7333,
+          "frames": 112,
+          "start_s": 0.0,
+          "zoom_end": 1.045,
+          "zoom_start": 1.0
+        },
+        "cut_2": {
+          "center": [
+            0.55,
+            0.4
+          ],
+          "duration_s": 3.7333,
+          "end_s": 7.4667,
+          "frames": 112,
+          "start_s": 3.7333,
+          "zoom_end": 1.2,
+          "zoom_start": 1.15
+        },
+        "max_upscale_factor": 1.688,
+        "framing_sheet": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_step3_still_pushes_v01/framing_checks/P5_03b_stillpush_framing.jpg",
+        "framing_sheet_sha256": "4619d11665957eb476eb2dc02f7cdf3dfce13895a5b38b2d8b75adad9c7d347f",
+        "built_in_job": "J7008"
+      },
+      "source_interval_s": [
+        0.0,
+        7.4
+      ],
+      "used_frames": 222,
+      "mapping": "original P5_03b_t01.mp4 [0.0, 7.4] -> P5_03b_stillpush_2cut_v01_silent.mp4 [0.0, 7.4] at timeline [387.8, 395.2]",
+      "rationale": "J7009 Chief ruling (commit 52f91f912a): 9 Step-3 kept-still slow pushes accepted on receipts and framing",
+      "decision_chain": [
+        {
+          "record": "BATCH4_CLIP_DECISIONS_v01.json",
+          "stage": "batch4",
+          "review_job": "J6960",
+          "take": "t01",
+          "verdict": "FIX",
+          "silent_sha256": "e33c934ee9894e98063719b10ccbdf75872bb4c553a838c26b57307d3eb317c1",
+          "used_window": [
+            0.0,
+            7.4
+          ],
+          "clean_s": [
+            0.0,
+            1.0
+          ],
+          "rationale": "Three overlapping defects inside the 0.00-7.40 s used window: (1) dense indoor white snowfall / circular bokeh particle storm erupts across the lecture theatre from 1.33 s (f032) onward, becoming heavy from 2.00-7.40 s; (2) visible wispy white smoke/vapour clouds drift around the top wooden stopper and neck of the glass ether apparatus across 3.67-6.00 s (f088-f144, clearly visible in zoom_P5_03b_snow_vessel_hand.jpg at f108 and f144); (3) Liston repeatedly opens and closes his mouth talking (1.33 s, 2.67 s, 3.33 s, 5.67 s) and rotates his outstretched wrist around 3.00 s.",
+          "run_log": "BATCH4_RUN_LOG.txt"
+        },
+        {
+          "record": "STEP2_BATCH_B_CLIP_DECISIONS_v01.json",
+          "stage": "step2b",
+          "review_job": "J7007",
+          "take": "t02",
+          "verdict": "FIX",
+          "silent_sha256": "ea94fba1ad84b58785f6019d3c7900f516e20792745b6b9723f2fa9850b77246",
+          "used_window": [
+            0.0,
+            7.4
+          ],
+          "clean_s": [
+            0.0,
+            1.0
+          ],
+          "rationale": "Indoor specks visible by 1.5 s and spread across the hall by 3.0 s, to the end. Liston's mouth changes open/closed across samples (0.0 open, 1.5 closed, 3.0 open, 4.0 closed, 6.0 open), which reads as talking in the samples. Glass apparatus, sponge and tools stay solid; no wisps at the stopper seen.",
+          "run_log": "STEP2_BATCH_B_RUN_LOG.txt"
+        }
+      ],
+      "overlay_cues_in_row_J5662_v03": []
+    },
+    {
+      "row_id": "P5:04b",
+      "scope_category": "REVIEW_PENDING_REFERENCE",
+      "scope_finding": "Long-haired Simpson holds small clear bottle; no conspicuous generated text in samples. Vapour depiction needs science review.",
+      "timeline_s": [
+        401.96,
+        409.5
+      ],
+      "scope_used_window_s": [
+        0.0,
+        7.54
+      ],
+      "original_source": {
+        "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P5_04b_t01.mp4",
+        "sha256": "9fadb98ab5a19d742fa87ba479178c366fc235e7a3b10cfc8e33346c4f43c906",
+        "kept_untouched": true
+      },
+      "status": "CORRECTED_DELIVERABLE",
+      "deliverable": {
+        "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_step3_still_pushes_v01/P5_04b_stillpush_2cut_v01_silent.mp4",
+        "sha256": "74ac61706df0133ccd5f3290797db70b529618708e6f58de39047a725024d142",
+        "route": "kept_still_2cut_slow_push",
+        "width": 1920,
+        "height": 1080,
+        "r_frame_rate": "30/1",
+        "frames": 228,
+        "duration_s": 7.6,
+        "audio_streams": 0,
+        "still_rel": "04_Generated-Clips/J5668_recovery_step1_stills_v01/P5_04b_start_rec_t1.png",
+        "still_sha256": "350389b341d3b7d99ffaa32f6eb96590ee67f9ceede8a15587438c68b9b0651e",
+        "cut_1": {
+          "center": [
+            0.5,
+            0.5
+          ],
+          "duration_s": 3.8,
+          "end_s": 3.8,
+          "frames": 114,
+          "start_s": 0.0,
+          "zoom_end": 1.045,
+          "zoom_start": 1.0
+        },
+        "cut_2": {
+          "center": [
+            0.56,
+            0.44
+          ],
+          "duration_s": 3.8,
+          "end_s": 7.6,
+          "frames": 114,
+          "start_s": 3.8,
+          "zoom_end": 1.195,
+          "zoom_start": 1.15
+        },
+        "max_upscale_factor": 1.68,
+        "framing_sheet": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_step3_still_pushes_v01/framing_checks/P5_04b_stillpush_framing.jpg",
+        "framing_sheet_sha256": "04ecb2e25355ae63c88375a8abf89d68e78862a416ff3a4b8c334386ca51affe",
+        "built_in_job": "J7008"
+      },
+      "source_interval_s": [
+        0.0,
+        7.54
+      ],
+      "used_frames": 226,
+      "mapping": "original P5_04b_t01.mp4 [0.0, 7.54] -> P5_04b_stillpush_2cut_v01_silent.mp4 [0.0, 7.54] at timeline [401.96, 409.5]",
+      "rationale": "J7009 Chief ruling (commit 52f91f912a): 9 Step-3 kept-still slow pushes accepted on receipts and framing",
+      "decision_chain": [
+        {
+          "record": "BATCH4_CLIP_DECISIONS_v01.json",
+          "stage": "batch4",
+          "review_job": "J6960",
+          "take": "t01",
+          "verdict": "FIX",
+          "silent_sha256": "1e1e0a24c1f51c4515c29d2311268b0c8e3c293eceb2c806c0adbb11e6d724ef",
+          "used_window": [
+            0.0,
+            7.54
+          ],
+          "clean_s": [
+            0.0,
+            3.5
+          ],
+          "rationale": "0.00-3.50 s is clean (Simpson's face, calm closed mouth, natural blinks, 5-fingered hand, and held small faceted glass bottle stay solid with zero vapour from the held bottle). HOWEVER, from 3.67-5.67 s (f088-f136) the push-in moves too far past the dining table and sweeps huge ghostly out-of-focus foreground smudge/bokeh blobs across the lower frame and right across/beside the oil lamp flame (f096, f120; driving max luma jump dL=0.6130 at f133->f134, 5.583 s). Underneath that blur, the left-side dining decanters morph/replace into four completely different tall narrow lab-style glass cylinders/beakers (5.67-7.54 s, visible in P5_04b_used_end_f181.png), accompanied by drifting white flecks across the dark left wallpaper (4.00-7.54 s).",
+          "run_log": "BATCH4_RUN_LOG.txt"
+        },
+        {
+          "record": "STEP2_BATCH_B_CLIP_DECISIONS_v01.json",
+          "stage": "step2b",
+          "review_job": "J7007",
+          "take": "t02",
+          "verdict": "FIX",
+          "silent_sha256": "a9d9b312f415006bbb053bd6e95a5cabacca65fbff72b5defb3f4a737b6572bd",
+          "used_window": [
+            0.0,
+            7.54
+          ],
+          "clean_s": [
+            0.0,
+            0.5
+          ],
+          "rationale": "The small patterned bottle in Simpson's hand grows a lit flame from 1.0 s and stays a burning lamp to the end (invented fire). Tabletop stays bare with the single brass lamp, no bokeh blobs or extra glassware; mouth mostly closed with blinks. Faint specks in the dark room from about 3.0 s.",
+          "run_log": "STEP2_BATCH_B_RUN_LOG.txt"
+        }
+      ],
+      "overlay_cues_in_row_J5662_v03": [
+        {
+          "layer": "external_overlay",
+          "kind": "when",
+          "text": "Next year, Edinburgh",
+          "in_s": 403.04,
+          "out_s": 405.04,
+          "render_path": "external_overlay",
+          "cue_row_id": "P5:04b"
+        },
+        {
+          "layer": "external_overlay",
+          "kind": "who",
+          "text": "James Young Simpson (1811\u20131870) \u2014 Edinburgh obstetrician",
+          "in_s": 405.78,
+          "out_s": 408.98,
+          "render_path": "external_overlay",
+          "cue_row_id": "P5:04b"
+        }
+      ]
+    },
+    {
+      "row_id": "P5:05a",
+      "scope_category": "FIX_RECOMMENDED",
+      "scope_finding": "Simpson changes from long hair in 04b to short hair and large sideburns; three men sniff tumblers.",
+      "timeline_s": [
+        409.5,
+        415.48
+      ],
+      "scope_used_window_s": [
+        0.0,
+        5.98
+      ],
+      "original_source": {
+        "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P5_05a_t01.mp4",
+        "sha256": "a850131ae7ced1ac2b2be39cd0d01853e300d1c0e4abf090160463f7772517c9",
+        "kept_untouched": true
+      },
+      "status": "CORRECTED_DELIVERABLE",
+      "deliverable": {
+        "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_clips_v01/P5_05a_lite8s_t01_silent.mp4",
+        "sha256": "033dd381c5f79566b91a8200a89ad6ab96491a1c27f63c1b62daab07902146eb",
+        "route": "flow_veo_3_1_lite_720p_silent",
+        "width": 1280,
+        "height": 720,
+        "r_frame_rate": "24/1",
+        "frames": 192,
+        "duration_s": 8.0,
+        "audio_streams": 0,
+        "take": "t01",
+        "clean_s": [
+          0.0,
+          8.0
+        ],
+        "kept_by": "J6960"
+      },
+      "source_interval_s": [
+        0.0,
+        5.98
+      ],
+      "used_frames": 144,
+      "mapping": "original P5_05a_t01.mp4 [0.0, 5.98] -> P5_05a_lite8s_t01_silent.mp4 [0.0, 5.98] at timeline [409.5, 415.48]",
+      "rationale": "Clean slow push-in across 0.00-5.98 s (and all 8.00 s). All three men (Keith left, Simpson middle, Duncan right) begin holding small plain tumblers near their noses (f000) and smoothly lower their glasses straight down onto the dining table over 0.50-2.50 s (strip_P5_05a_left_hand.jpg confirms the left man's glass moves cleanly behind the two faceted decanters without morphing or vanishing), then look calmly down at their glasses with closed mouths and natural blinks (4.67 s). All hands (5 clean fingers), faces (consistent with P5:05b), faceted decanters, white plates, and lit brass oil lamp stay solid with zero vapour/smoke and zero morphing. Minor caveat: sparse faint dim-lamplight dust specks in dark areas (3.00-8.00 s), far below snowstorm threshold.",
+      "decision_chain": [
+        {
+          "record": "BATCH4_CLIP_DECISIONS_v01.json",
+          "stage": "batch4",
+          "review_job": "J6960",
+          "take": "t01",
+          "verdict": "KEEP",
+          "silent_sha256": "033dd381c5f79566b91a8200a89ad6ab96491a1c27f63c1b62daab07902146eb",
+          "used_window": [
+            0.0,
+            5.98
+          ],
+          "clean_s": [
+            0.0,
+            8.0
+          ],
+          "rationale": "Clean slow push-in across 0.00-5.98 s (and all 8.00 s). All three men (Keith left, Simpson middle, Duncan right) begin holding small plain tumblers near their noses (f000) and smoothly lower their glasses straight down onto the dining table over 0.50-2.50 s (strip_P5_05a_left_hand.jpg confirms the left man's glass moves cleanly behind the two faceted decanters without morphing or vanishing), then look calmly down at their glasses with closed mouths and natural blinks (4.67 s). All hands (5 clean fingers), faces (consistent with P5:05b), faceted decanters, white plates, and lit brass oil lamp stay solid with zero vapour/smoke and zero morphing. Minor caveat: sparse faint dim-lamplight dust specks in dark areas (3.00-8.00 s), far below snowstorm threshold.",
+          "run_log": "BATCH4_RUN_LOG.txt"
+        }
+      ],
+      "overlay_cues_in_row_J5662_v03": [
+        {
+          "layer": "external_overlay",
+          "kind": "label",
+          "text": "CHLOROFORM",
+          "in_s": 413.24,
+          "out_s": 415.24,
+          "render_path": "external_overlay",
+          "cue_row_id": "P5:05a"
+        }
+      ]
+    },
+    {
+      "row_id": "P5:05b",
+      "scope_category": "FIX_RECOMMENDED",
+      "scope_finding": "Slumped men change faces/hair from preceding 05a; central man now older/grey. Match the same participants.",
+      "timeline_s": [
+        415.48,
+        420.5
+      ],
+      "scope_used_window_s": [
+        0.0,
+        5.02
+      ],
+      "original_source": {
+        "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P5_05b_t01.mp4",
+        "sha256": "ff6339b359a39c25497acc0b5004584808f570c44d7625733d99c2254de0b0da",
+        "kept_untouched": true
+      },
+      "status": "CORRECTED_DELIVERABLE",
+      "deliverable": {
+        "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_clips_v01/P5_05b_lite8s_t01_silent.mp4",
+        "sha256": "e933016e47191b5f95dc272e3ff76ef76f4c734b22cbbf739d668ad0bc94620d",
+        "route": "flow_veo_3_1_lite_720p_silent",
+        "width": 1280,
+        "height": 720,
+        "r_frame_rate": "24/1",
+        "frames": 192,
+        "duration_s": 8.0,
+        "audio_streams": 0,
+        "take": "t01",
+        "clean_s": [
+          0.0,
+          8.0
+        ],
+        "kept_by": "J6960"
+      },
+      "source_interval_s": [
+        0.0,
+        5.02
+      ],
+      "used_frames": 120,
+      "mapping": "original P5_05b_t01.mp4 [0.0, 5.02] -> P5_05b_lite8s_t01_silent.mp4 [0.0, 5.02] at timeline [415.48, 420.5]",
+      "rationale": "Rule 6 sleeping check 100% PASS: all three slumped men stay deeply asleep with eyes tightly shut and heads resting motionless across the entire 0.00-5.02 s used window AND the full 8.00 s clip (nobody blinks, opens an eye, or wakes). Smooth slow push-in (used mean MAD 1.5640, max MAD 1.9340, max dL 0.2099); all hands, faces, coats, chairs, dining table, decanters, glasses, framed portraits, and lit brass oil lamp stay rock-solid with zero morphing, zero vapour, and zero snowstorm.",
+      "decision_chain": [
+        {
+          "record": "BATCH4_CLIP_DECISIONS_v01.json",
+          "stage": "batch4",
+          "review_job": "J6960",
+          "take": "t01",
+          "verdict": "KEEP",
+          "silent_sha256": "e933016e47191b5f95dc272e3ff76ef76f4c734b22cbbf739d668ad0bc94620d",
+          "used_window": [
+            0.0,
+            5.02
+          ],
+          "clean_s": [
+            0.0,
+            8.0
+          ],
+          "rationale": "Rule 6 sleeping check 100% PASS: all three slumped men stay deeply asleep with eyes tightly shut and heads resting motionless across the entire 0.00-5.02 s used window AND the full 8.00 s clip (nobody blinks, opens an eye, or wakes). Smooth slow push-in (used mean MAD 1.5640, max MAD 1.9340, max dL 0.2099); all hands, faces, coats, chairs, dining table, decanters, glasses, framed portraits, and lit brass oil lamp stay rock-solid with zero morphing, zero vapour, and zero snowstorm.",
+          "run_log": "BATCH4_RUN_LOG.txt"
+        }
+      ],
+      "overlay_cues_in_row_J5662_v03": []
+    },
+    {
+      "row_id": "P5:07b",
+      "scope_category": "REVIEW_PENDING_REFERENCE",
+      "scope_finding": "Brass inhalers and coloured bottles need reference comparison; white curls need science review.",
+      "timeline_s": [
+        437.6,
+        444.14
+      ],
+      "scope_used_window_s": [
+        0.0,
+        6.54
+      ],
+      "original_source": {
+        "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P5_07b_t01.mp4",
+        "sha256": "21e98ad52bf541d6f83e6c44bfaaf555ac23596b7833fb83d889036a7a7b716d",
+        "kept_untouched": true
+      },
+      "status": "CORRECTED_DELIVERABLE",
+      "deliverable": {
+        "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_step3_still_pushes_v01/P5_07b_stillpush_2cut_v01_silent.mp4",
+        "sha256": "4101e67b4c61cb2dfb356e0aab0af7eab51d9a2f9127e43039063f17d109f944",
+        "route": "kept_still_2cut_slow_push",
+        "width": 1920,
+        "height": 1080,
+        "r_frame_rate": "30/1",
+        "frames": 198,
+        "duration_s": 6.6,
+        "audio_streams": 0,
+        "still_rel": "04_Generated-Clips/J5895_guided_stills_v04/P5_07b_still_v04.png",
+        "still_sha256": "5f9d1ba7ad0c799dfe7765aaa58d64d0a938cd1e782b754e737b9891ab270446",
+        "cut_1": {
+          "center": [
+            0.5,
+            0.5
+          ],
+          "duration_s": 3.3,
+          "end_s": 3.3,
+          "frames": 99,
+          "start_s": 0.0,
+          "zoom_end": 1.035,
+          "zoom_start": 1.0
+        },
+        "cut_2": {
+          "center": [
+            0.5,
+            0.62
+          ],
+          "duration_s": 3.3,
+          "end_s": 6.6,
+          "frames": 99,
+          "start_s": 3.3,
+          "zoom_end": 1.165,
+          "zoom_start": 1.12
+        },
+        "max_upscale_factor": 1.638,
+        "framing_sheet": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_step3_still_pushes_v01/framing_checks/P5_07b_stillpush_framing.jpg",
+        "framing_sheet_sha256": "3fa0430a129db5ca0f98346c2aa5875265b9e2949779ec92f17db67fb88b74e0",
+        "built_in_job": "J7008"
+      },
+      "source_interval_s": [
+        0.0,
+        6.54
+      ],
+      "used_frames": 196,
+      "mapping": "original P5_07b_t01.mp4 [0.0, 6.54] -> P5_07b_stillpush_2cut_v01_silent.mp4 [0.0, 6.54] at timeline [437.6, 444.14]",
+      "rationale": "J7009 Chief ruling (commit 52f91f912a): 9 Step-3 kept-still slow pushes accepted on receipts and framing",
+      "decision_chain": [
+        {
+          "record": "BATCH2_CLIP_DECISIONS_v01.json",
+          "stage": "batch2",
+          "review_job": "J6956",
+          "take": "t01",
+          "verdict": "FIX",
+          "silent_sha256": "a6cfed238989a76797e43d3ea083f1e40bfee83ef7c7e376834724ef90592c6e",
+          "used_window": [
+            0.0,
+            6.54
+          ],
+          "clean_s": [
+            0.0,
+            0.79
+          ],
+          "rationale": "Three hard faults during the 6.54 s used window: (1) lateral pan right forces Lite to invent an infinite row of extra canisters (4th silver inhaler enters right edge at 0.833 s f020, 5th inhaler and a brown bottle later); (2) modern disposable pleated teal surgical masks with white elastic ear loops materialize on the wooden counter (ear-loop enters 1.25-1.50 s f030-f036, full modern surgical mask by 1.75 s f042, second surgical mask by 5.25 s f126), anachronistically replacing the period braided tubes/mouthpieces; (3) white smoke/steam wisps billow from the open silver inhaler nozzles from 2.00 s (f048) through 8.00 s, violating the clear-air / no-smoke lock.",
+          "run_log": "BATCH2_RUN_LOG.txt"
+        },
+        {
+          "record": "STEP2_BATCH_B_CLIP_DECISIONS_v01.json",
+          "stage": "step2b",
+          "review_job": "J7007",
+          "take": "t02",
+          "verdict": "FIX",
+          "silent_sha256": "843d6352ac26c3a756d36d23c41cae35ef40c5a5098ddccf14517e5aeadcd240",
+          "used_window": [
+            0.0,
+            6.54
+          ],
+          "clean_s": [
+            0.0,
+            0.5
+          ],
+          "rationale": "Exactly 3 cylinders, 3 lids, 3 green braided cords with masks held throughout; no smoke from the cylinders; shelf bottle labels stay blank. But floating specks start faintly at 1.0 s, are plain by 1.5 s and fill the frame by 3.0 s.",
+          "run_log": "STEP2_BATCH_B_RUN_LOG.txt"
+        }
+      ],
+      "overlay_cues_in_row_J5662_v03": []
+    },
+    {
+      "row_id": "P5:09a",
+      "scope_category": "REVIEW_PENDING_REFERENCE",
+      "scope_finding": "Modern flowmeters have multiple stacked float-like balls; verify equipment geometry against approved reference.",
+      "timeline_s": [
+        451.8,
+        458.5
+      ],
+      "scope_used_window_s": [
+        0.0,
+        6.7
+      ],
+      "original_source": {
+        "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P5_09a_t01.mp4",
+        "sha256": "cc13bdd2f3c82ca6573b3829b24202192afca7e70c846324c11a26c0c8c249a3",
+        "kept_untouched": true
+      },
+      "status": "CORRECTED_DELIVERABLE",
+      "deliverable": {
+        "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_clips_v01/P5_09a_omni12_8s_omni_t01_silent.mp4",
+        "sha256": "0b1f390ca6f5665b2d2fbfd0621f7ebf30c56bac4c6fb73c67ffd84ffbb83a3b",
+        "route": "flow_omni_1_2_flash_720p_silent",
+        "width": 1280,
+        "height": 720,
+        "r_frame_rate": "24/1",
+        "frames": 192,
+        "duration_s": 8.0,
+        "audio_streams": 0,
+        "still_sha256": "1291d63baf9ba670c6b890e649b3a4dbe321343b8f1d9fb43476fbe192cdd8ce",
+        "built_in_job": "J7008"
+      },
+      "source_interval_s": [
+        0.0,
+        6.7
+      ],
+      "used_frames": 161,
+      "mapping": "original P5_09a_t01.mp4 [0.0, 6.7] -> P5_09a_omni12_8s_omni_t01_silent.mp4 [0.0, 6.7] at timeline [451.8, 458.5]",
+      "rationale": "J7009 Chief ruling (commit 52f91f912a): KEEP (sparse faint motes in window light do not count as indoor specks)",
+      "decision_chain": [
+        {
+          "record": "BATCH2_CLIP_DECISIONS_v01.json",
+          "stage": "batch2",
+          "review_job": "J6956",
+          "take": "t01",
+          "verdict": "FIX",
+          "silent_sha256": "2c0cddf1d401bd497697f3e1a9daa2561e03889ce475039ab83cd3d6100d4c4e",
+          "used_window": [
+            0.0,
+            6.7
+          ],
+          "clean_s": [
+            0.0,
+            0.21
+          ],
+          "rationale": "Three hard faults across the 6.70 s used window: (1) flowmeter floats move dramatically on their own starting at 0.25-0.50 s (f006-f012; green float drops from top to bottom then shoots back up, blue and silver floats bob independently, disobeying 'stay exactly as they are'); (2) duplicate phantom float balls materialize inside the tubes (translucent sphere at bottom of middle tube at 3.00-3.50 s f072-f084; second white ball below the silver float in right tube at 6.50-6.71 s f156-f161), repeating the exact J5661 stacked-floats fault; (3) a billowing white smoke/vapour cloud rises behind the blue/white breathing hoses on the left from 2.00 s (f048) through 4.50 s (peaking 3.00-3.50 s), accompanied by snow-like white flecks across the hospital room.",
+          "run_log": "BATCH2_RUN_LOG.txt"
+        },
+        {
+          "record": "STEP2_BATCH_B_CLIP_DECISIONS_v01.json",
+          "stage": "step2b",
+          "review_job": "J7007",
+          "take": "t02",
+          "verdict": "FIX",
+          "silent_sha256": "a6d1ee9047b238b698e82eeee4fb9fa7879ff17ca5e1d7f7b781e8d20b2a7ae9",
+          "used_window": [
+            0.0,
+            6.7
+          ],
+          "clean_s": [
+            0.0,
+            0.0
+          ],
+          "rationale": "Specks already at 0.5 s, heavy by 2.0 s. Gauge beads do not stay still: the third tube's bead jumps from the bottom (0.0 s) to mid-tube (0.5 s), and the blue bead shifts between samples. No vapour cloud behind the hoses; dials, notepad and tray solid.",
+          "run_log": "STEP2_BATCH_B_RUN_LOG.txt"
+        },
+        {
+          "record": "STEP3_OMNI_CLIP_DECISIONS_v01.json",
+          "stage": "step3_omni",
+          "review_job": "J7009",
+          "take": "P5_09a_omni12_8s_omni_t01_silent.mp4",
+          "verdict": "FIX",
+          "silent_sha256": null,
+          "used_window": [
+            0.0,
+            6.7
+          ],
+          "clean_s": null,
+          "rationale": null,
+          "run_log": "STEP3_OMNI_RUN_LOG.txt"
+        }
+      ],
+      "overlay_cues_in_row_J5662_v03": [
+        {
+          "layer": "external_overlay",
+          "kind": "when",
+          "text": "Today",
+          "in_s": 452.72,
+          "out_s": 454.72,
+          "render_path": "external_overlay",
+          "cue_row_id": "P5:09a"
+        }
+      ]
+    },
+    {
+      "row_id": "P5:15a",
+      "scope_category": "REVIEW_PENDING_REFERENCE",
+      "scope_finding": "Brass microscope and heated spray vessel; confirm exact apparatus/date against approved Lister reference before historical acceptance.",
+      "timeline_s": [
+        516.5,
+        524.2
+      ],
+      "scope_used_window_s": [
+        0.0,
+        7.7
+      ],
+      "original_source": {
+        "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P5_15a_t01.mp4",
+        "sha256": "10f5f2038da9d3500540b57b1aa00b3ea955b333ebcf2ce567c4e3132d829efe",
+        "kept_untouched": true
+      },
+      "status": "CORRECTED_DELIVERABLE",
+      "deliverable": {
+        "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_step3_still_pushes_v01/P5_15a_stillpush_2cut_v01_silent.mp4",
+        "sha256": "1414b46bbedebd64dc3dfa2dda3bd1e22d7adeaa743378d9b5bfeee9da5d338b",
+        "route": "kept_still_2cut_slow_push",
+        "width": 1920,
+        "height": 1080,
+        "r_frame_rate": "30/1",
+        "frames": 232,
+        "duration_s": 7.7333,
+        "audio_streams": 0,
+        "still_rel": "04_Generated-Clips/J5668_recovery_step1_stills_v01/P5_15a_start_rec_t1.png",
+        "still_sha256": "a71a5f5ee127759ee24f42d31437fbb2b5b040f6855d5b4ecf42732b572a904d",
+        "cut_1": {
+          "center": [
+            0.5,
+            0.5
+          ],
+          "duration_s": 3.8667,
+          "end_s": 3.8667,
+          "frames": 116,
+          "start_s": 0.0,
+          "zoom_end": 1.04,
+          "zoom_start": 1.0
+        },
+        "cut_2": {
+          "center": [
+            0.55,
+            0.44
+          ],
+          "duration_s": 3.8667,
+          "end_s": 7.7333,
+          "frames": 116,
+          "start_s": 3.8667,
+          "zoom_end": 1.185,
+          "zoom_start": 1.14
+        },
+        "max_upscale_factor": 1.666,
+        "framing_sheet": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_step3_still_pushes_v01/framing_checks/P5_15a_stillpush_framing.jpg",
+        "framing_sheet_sha256": "55e157bea6a16fc41eb9f4d6597c486ed08e941b5070ca216524df99c7920b09",
+        "built_in_job": "J7008"
+      },
+      "source_interval_s": [
+        0.0,
+        7.7
+      ],
+      "used_frames": 231,
+      "mapping": "original P5_15a_t01.mp4 [0.0, 7.7] -> P5_15a_stillpush_2cut_v01_silent.mp4 [0.0, 7.7] at timeline [516.5, 524.2]",
+      "rationale": "J7009 Chief ruling (commit 52f91f912a): 9 Step-3 kept-still slow pushes accepted on receipts and framing",
+      "decision_chain": [
+        {
+          "record": "BATCH2_CLIP_DECISIONS_v01.json",
+          "stage": "batch2",
+          "review_job": "J6956",
+          "take": "t01",
+          "verdict": "FIX",
+          "silent_sha256": "7cff5200d0d91cf0a52e24c128dbc99dec5d1b7e16d451bde1fcc968cf627b9a",
+          "used_window": [
+            0.0,
+            7.7
+          ],
+          "clean_s": [
+            0.0,
+            0.17
+          ],
+          "rationale": "The brass sprayer, glass reservoir, enamel tray, and brass microscope stay solid, but the carbolic spray fails the exact brief rule ('only the existing fine spray may continue'): the fine downward spray cone aimed at the tray in f000-f004 fades out and vanishes completely during 0.25-0.42 s (f006-f010, zero spray at nozzle), then at 0.50 s (f012) a brand-new, thicker, cloudy steam-like jet bursts out at a much flatter angle (~25 deg vs ~50 deg), shoots over the tray toward the microscope, fills the right wall and microscope area with broad mist haze, and fills the entire frame (including left of the canister in front of the window) with dense bright white floating flecks.",
+          "run_log": "BATCH2_RUN_LOG.txt"
+        },
+        {
+          "record": "STEP2_BATCH_B_CLIP_DECISIONS_v01.json",
+          "stage": "step2b",
+          "review_job": "J7007",
+          "take": "t02",
+          "verdict": "FIX",
+          "silent_sha256": "3a496a0486a28c23c0d21715553237928b35e63e4522eee919e4de2ea56a7979",
+          "used_window": [
+            0.0,
+            7.7
+          ],
+          "clean_s": [
+            0.0,
+            0.0
+          ],
+          "rationale": "Indoor snowfall from 0.5 s, heavy by 2.0 s, to the end. A thin line from the brass nozzle down into the clear bottle appears from 0.5 s. Brass cylinder, bottle, enamel tray, microscope and rear bottles stay solid; no spray jet or mist burst seen.",
+          "run_log": "STEP2_BATCH_B_RUN_LOG.txt"
+        }
+      ],
+      "overlay_cues_in_row_J5662_v03": []
+    }
+  ]
+}
