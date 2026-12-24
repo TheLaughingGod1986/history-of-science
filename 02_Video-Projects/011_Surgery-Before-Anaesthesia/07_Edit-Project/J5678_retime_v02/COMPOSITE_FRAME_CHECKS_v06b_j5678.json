@@ -1,0 +1,292 @@
+{
+ "job": "J5678",
+ "version": "v06b",
+ "plan": "PICTURE_PLAN_v06b_j5678.json",
+ "all_pass": true,
+ "count": 12,
+ "checks": [
+  {
+   "check_id": "01_p1_07a_32p12s",
+   "row_id": "P1:07a",
+   "abs_s": 32.12,
+   "local_s": 1.84,
+   "purpose": "cue 'October 1846' composite",
+   "active_unified_cues": [
+    {
+     "row_id": "P1:07a",
+     "layer": "external_overlay",
+     "text": "October 1846"
+    }
+   ],
+   "metrics": {
+    "mean": 78.78,
+    "p95": 186.0,
+    "std": 52.96,
+    "p2_headline_box_max": 116,
+    "credit_box_max": 202,
+    "p1_header_box_max": 253,
+    "near_black_pass": true
+   },
+   "frame_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J5678_composite_checks_v06b/01_p1_07a_32p12s.jpg",
+   "frame_sha256": "294fcbb2ba780c93e1d51231d2127da103b80cd68d23a9b2b7e0da2ebfb6d166",
+   "pass": true
+  },
+  {
+   "check_id": "02_p1_07a_32p29s",
+   "row_id": "P1:07a",
+   "abs_s": 32.29,
+   "local_s": 2.01,
+   "purpose": "mid-row plate frame",
+   "active_unified_cues": [
+    {
+     "row_id": "P1:07a",
+     "layer": "external_overlay",
+     "text": "October 1846"
+    }
+   ],
+   "metrics": {
+    "mean": 76.08,
+    "p95": 159.0,
+    "std": 42.53,
+    "p2_headline_box_max": 169,
+    "credit_box_max": 195,
+    "p1_header_box_max": 173,
+    "near_black_pass": true
+   },
+   "frame_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J5678_composite_checks_v06b/02_p1_07a_32p29s.jpg",
+   "frame_sha256": "ab308e9591310c21eff52e96c1b848a494ae339361e65aeed800733adbf6ee25",
+   "pass": true
+  },
+  {
+   "check_id": "03_p1_07b_36p48s",
+   "row_id": "P1:07b",
+   "abs_s": 36.48,
+   "local_s": 2.18,
+   "purpose": "mid-row plate frame",
+   "active_unified_cues": [],
+   "metrics": {
+    "mean": 75.72,
+    "p95": 157.0,
+    "std": 46.05,
+    "p2_headline_box_max": 201,
+    "credit_box_max": 233,
+    "p1_header_box_max": 217,
+    "near_black_pass": true
+   },
+   "frame_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J5678_composite_checks_v06b/03_p1_07b_36p48s.jpg",
+   "frame_sha256": "48aade9f0a295f5416bddd2dbefe00492401942c194a3a36455cc3e0ab72f0e7",
+   "pass": true
+  },
+  {
+   "check_id": "04_p1_07b_37p04s",
+   "row_id": "P1:07b",
+   "abs_s": 37.04,
+   "local_s": 2.74,
+   "purpose": "cue 'GLASS ETHER GLOBE' composite",
+   "active_unified_cues": [
+    {
+     "row_id": "P1:07b",
+     "layer": "external_overlay",
+     "text": "GLASS ETHER GLOBE"
+    }
+   ],
+   "metrics": {
+    "mean": 75.89,
+    "p95": 157.0,
+    "std": 45.99,
+    "p2_headline_box_max": 203,
+    "credit_box_max": 233,
+    "p1_header_box_max": 234,
+    "near_black_pass": true
+   },
+   "frame_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J5678_composite_checks_v06b/04_p1_07b_37p04s.jpg",
+   "frame_sha256": "9cfd6cf0879b1884180e4f7883162e165baba28fc3488e2604b0370a98c1bc2d",
+   "pass": true
+  },
+  {
+   "check_id": "05_p1_08_41p17s",
+   "row_id": "P1:08",
+   "abs_s": 41.17,
+   "local_s": 2.5,
+   "purpose": "mid-row plate frame",
+   "active_unified_cues": [],
+   "metrics": {
+    "mean": 67.07,
+    "p95": 148.0,
+    "std": 44.44,
+    "p2_headline_box_max": 227,
+    "credit_box_max": 166,
+    "p1_header_box_max": 231,
+    "near_black_pass": true
+   },
+   "frame_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J5678_composite_checks_v06b/05_p1_08_41p17s.jpg",
+   "frame_sha256": "11375a1e91d2884eb8aa993208db3edbcfb75ec1c4208c35acbed374eee8fbc6",
+   "pass": true
+  },
+  {
+   "check_id": "06_p1_09_44p68s",
+   "row_id": "P1:09",
+   "abs_s": 44.68,
+   "local_s": 1.0,
+   "purpose": "cue 'ETHER' composite",
+   "active_unified_cues": [
+    {
+     "row_id": "P1:09",
+     "layer": "external_overlay",
+     "text": "ETHER"
+    }
+   ],
+   "metrics": {
+    "mean": 59.25,
+    "p95": 171.0,
+    "std": 50.92,
+    "p2_headline_box_max": 218,
+    "credit_box_max": 180,
+    "p1_header_box_max": 250,
+    "near_black_pass": true
+   },
+   "frame_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J5678_composite_checks_v06b/06_p1_09_44p68s.jpg",
+   "frame_sha256": "8ab06d02e1022f08d24cabd531a37a40df5be0a01c615afbaf71c1533574a863",
+   "pass": true
+  },
+  {
+   "check_id": "07_p1_09_47p02s",
+   "row_id": "P1:09",
+   "abs_s": 47.02,
+   "local_s": 3.34,
+   "purpose": "mid-row plate frame",
+   "active_unified_cues": [],
+   "metrics": {
+    "mean": 60.01,
+    "p95": 168.0,
+    "std": 48.79,
+    "p2_headline_box_max": 210,
+    "credit_box_max": 194,
+    "p1_header_box_max": 251,
+    "near_black_pass": true
+   },
+   "frame_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J5678_composite_checks_v06b/07_p1_09_47p02s.jpg",
+   "frame_sha256": "a66fabfa1fb8ea6804b87b1bbbfe0c61e71c06754400c399f130c19f8cca0dab",
+   "pass": true
+  },
+  {
+   "check_id": "08_p1_10_53p5s",
+   "row_id": "P1:10",
+   "abs_s": 53.5,
+   "local_s": 3.14,
+   "purpose": "cue 'RIVAL CLAIMANTS' composite",
+   "active_unified_cues": [
+    {
+     "row_id": "P1:10",
+     "layer": "external_overlay",
+     "text": "RIVAL CLAIMANTS"
+    }
+   ],
+   "metrics": {
+    "mean": 32.27,
+    "p95": 98.0,
+    "std": 33.21,
+    "p2_headline_box_max": 138,
+    "credit_box_max": 140,
+    "p1_header_box_max": 234,
+    "near_black_pass": true
+   },
+   "frame_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J5678_composite_checks_v06b/08_p1_10_53p5s.jpg",
+   "frame_sha256": "6bc8c4bc7c24ca9ff1efbfbf5cd45df3476204869e2078b8ef23ce8df6270d37",
+   "pass": true
+  },
+  {
+   "check_id": "09_p1_10_53p59s",
+   "row_id": "P1:10",
+   "abs_s": 53.59,
+   "local_s": 3.23,
+   "purpose": "mid-row plate frame",
+   "active_unified_cues": [
+    {
+     "row_id": "P1:10",
+     "layer": "external_overlay",
+     "text": "RIVAL CLAIMANTS"
+    }
+   ],
+   "metrics": {
+    "mean": 33.43,
+    "p95": 100.0,
+    "std": 33.34,
+    "p2_headline_box_max": 176,
+    "credit_box_max": 138,
+    "p1_header_box_max": 141,
+    "near_black_pass": true
+   },
+   "frame_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J5678_composite_checks_v06b/09_p1_10_53p59s.jpg",
+   "frame_sha256": "b11c090c5a9598027b6f170f42eab8a8862f8e6d58cd1c7493c38b8d90f8d72e",
+   "pass": true
+  },
+  {
+   "check_id": "10_p1_11_60p06s",
+   "row_id": "P1:11",
+   "abs_s": 60.06,
+   "local_s": 3.25,
+   "purpose": "mid-row plate frame",
+   "active_unified_cues": [],
+   "metrics": {
+    "mean": 53.01,
+    "p95": 128.0,
+    "std": 37.69,
+    "p2_headline_box_max": 197,
+    "credit_box_max": 195,
+    "p1_header_box_max": 238,
+    "near_black_pass": true
+   },
+   "frame_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J5678_composite_checks_v06b/10_p1_11_60p06s.jpg",
+   "frame_sha256": "9f5c6c09199fa171d517e85cc168b1c8b3623b59732eab00bf7053adfb52f42d",
+   "pass": true
+  },
+  {
+   "check_id": "11_p1_11_60p98s",
+   "row_id": "P1:11",
+   "abs_s": 60.98,
+   "local_s": 4.17,
+   "purpose": "cue 'NITROUS OXIDE' composite",
+   "active_unified_cues": [
+    {
+     "row_id": "P1:11",
+     "layer": "external_overlay",
+     "text": "NITROUS OXIDE"
+    }
+   ],
+   "metrics": {
+    "mean": 53.41,
+    "p95": 128.0,
+    "std": 37.94,
+    "p2_headline_box_max": 197,
+    "credit_box_max": 183,
+    "p1_header_box_max": 240,
+    "near_black_pass": true
+   },
+   "frame_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J5678_composite_checks_v06b/11_p1_11_60p98s.jpg",
+   "frame_sha256": "0f12b29b4ad7cede99f36e0c59db5ffd07d769322567d462c4086a7dec3be832",
+   "pass": true
+  },
+  {
+   "check_id": "12_p1_13_69p84s",
+   "row_id": "P1:13",
+   "abs_s": 69.84,
+   "local_s": 3.04,
+   "purpose": "mid-row plate frame",
+   "active_unified_cues": [],
+   "metrics": {
+    "mean": 48.97,
+    "p95": 122.0,
+    "std": 33.17,
+    "p2_headline_box_max": 215,
+    "credit_box_max": 53,
+    "p1_header_box_max": 213,
+    "near_black_pass": true
+   },
+   "frame_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J5678_composite_checks_v06b/12_p1_13_69p84s.jpg",
+   "frame_sha256": "feebf36ef12d9c64c1c18f955ccada90a323452040ed768f7e205fd8ffe69247",
+   "pass": true
+  }
+ ],
+ "perception": "frame metrics + stills only; no motion playback or audio judged"
+}
