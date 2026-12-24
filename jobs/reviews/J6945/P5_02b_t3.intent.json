@@ -1,0 +1,65 @@
+{
+  "at_utc": "2026-12-24T01:35:46+00:00",
+  "attachments": [
+    {
+      "sha256": "a0ea3e716af9292bba7a7976d26901c363a917c73bf595f794cbd131c0fb3d50",
+      "slot": 1,
+      "source": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J6855_start_stills_v01/P5_02b_start_t2.png",
+      "upload_name": "J6945_P5_02b_t3_s013321_ref1_a0ea3e71.png"
+    },
+    {
+      "sha256": "f261d922692e72eb2a2fd7d03bf0206506eaacb903770bf9eab48c746f3fa776",
+      "slot": 2,
+      "source": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J6855_start_stills_v01/P4_09b_mouthpiece_crop_v01.png",
+      "upload_name": "J6945_P5_02b_t3_s013321_ref2_f261d922.png"
+    }
+  ],
+  "extra_fix": null,
+  "film": "HOS:011",
+  "job": "J6945",
+  "mode": "mouthpiece_crop_edit",
+  "mouthpiece_crop_source": {
+    "crop_box_xyxy": [
+      445,
+      598,
+      615,
+      726
+    ],
+    "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5729_corrected_starts_v02/P4_09b_start_v02.png",
+    "sha256": "031b750154e5f7e3acfdf1c1b7203823b19bfa3eda6f9f2df0c7d740626e2435",
+    "upscaled_size": [
+      680,
+      512
+    ]
+  },
+  "prior_fault": null,
+  "project": "https://flow.google.com/project/50cd9bba-f890-4aaa-b37d-b7129beda0d3",
+  "prompt": "TWO ATTACHED IMAGES. Edit Image 1 with ONE change only: replace ONLY the wooden mouthpiece held in the young assistant's raised right hand so that it matches the exact wooden object shown close-up in Image 2. Keep every other part of Image 1 completely identical and unchanged: exact same 16:9 framing, lighting, 3D cartoon style, wooden operating theatre, gallery audience, tall older surgeon with grey-brown sideburns, awake supine patient on folded pillows under the cream blanket, young assistant's face, hair, frock coat, arm and hand, and the two-tier glass sponge-filled ether inhaler on the wooden stand with its single continuous black rubber tube. Change ONLY the mouthpiece in the assistant's right hand to match Image 2 exactly: a chunky, solid dark walnut spool with a rounded front lobe, a deep pinched waist in the middle, and a rounded back bulb, with the single black rubber tube entering straight into the centre of the back bulb through a short dark collar. Hold the dark walnut spool slightly sideways/angled in the assistant's hand by its pinched waist or lower bulb so the full double-lobed spool silhouette (rounded front lobe, deep pinched waist, rounded back bulb) is unmistakably visible above and beside his fingers, matching Image 2's chunky walnut proportions and shape. What it is NOT: no cup, no funnel, no bell, no flared rim, no trumpet, no chalice, no cone, no hollow open rim. Completely clear smoke-free air, zero smoke or vapour, no text, no letters, no labels, no watermark, no UI, no borders.",
+  "prompt_sha256": "a47f9361a7a60da29974d4b447e70be518fea98034bcd19b2ac7733672fbbe80",
+  "row_id": "P5:02b",
+  "take": 3,
+  "ui": {
+    "account_sha256": "81a01c9d841483f444008cd69e98b26019e032ed75b5e33e17409a76c6525ce9",
+    "aspects": [
+      "16:9"
+    ],
+    "balance_before": 8925,
+    "create_count": 1,
+    "entitlement_read_at": "2026-12-24T01:35:42+00:00",
+    "host": "flow.google.com",
+    "models": [
+      "Nano Banana 2.1"
+    ],
+    "outputs": [
+      "x1"
+    ],
+    "pill": "\ud83c\udf4c Nano Banana 2.1 crop_16_9 x1",
+    "prices": [
+      "Generating will use 0 credits"
+    ],
+    "qualities": [
+      "High"
+    ],
+    "ultra": true
+  }
+}
