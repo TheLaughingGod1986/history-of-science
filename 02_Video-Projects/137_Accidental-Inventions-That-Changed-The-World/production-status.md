@@ -1714,3 +1714,12 @@ Script score: **91.8/100** · PASS
 SOME CHECKS FAILED
 ```
 Aggregate check_all failed solely on pre-existing unrelated film 011 schedule.past. No aggregate PASS or film-stage PASS claimed. Independent motion review and separate Chief production decision follow the pilot.
+
+
+## 24 December 2026 — J6900 moving clips complete (128/128 harvested, handed to J6901)
+
+- **Worker:** `gemini` (`J6900`, guarded Flow `Veo 3.1 - Lite`, `8 s`, `x1`, `5 cr`/clip; zero Omni, GBP 0 cash).
+- **Result:** All **128/128** unique Flow clip rows harvested and bit-for-bit SHA-256 verified on NAS `/Volumes/data/studio-live/History Of Science/02_Video-Projects/137_Accidental-Inventions-That-Changed-The-World/04_Generated-Clips/clips_v01/` (`122x 1280x720` long + `6x 720x1280` Shorts, `audio=0`, `decode=True`, `still_mismatch=0` against `STILL_DECISIONS_v02.json`). Final 11 clips harvested 11/11 on first try (`55 cr`, `8155 -> 8100`).
+- **Spend & accounting:** **675 / 800** Flow credits total (`8775 -> 8100`, 125 cr headroom left for any `J6901` retries), GBP 0 cash; `SharedFlowAccounting` `pending=False`, `unposted=0`, `active_hos137=[]`; Flow lock FREE (`J5668` has Flow next).
+- **Evidence:** `07_Edit-Project/CLIPS_MANIFEST_v01.json` (`dfb105c2a153...`), `07_Edit-Project/CLIPS_PROMPTS_v01.json` (`56d8b156ef28...`), `07_Edit-Project/CLIPS_REPORT_J6900_v01.md`.
+- **QA:** No clip KEEP or `picture` PASS claimed by maker; handed over to independent non-maker QA (`J6901`).
