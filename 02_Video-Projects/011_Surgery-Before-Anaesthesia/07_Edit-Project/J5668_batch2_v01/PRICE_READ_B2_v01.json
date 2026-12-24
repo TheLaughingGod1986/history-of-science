@@ -1,0 +1,58 @@
+{
+  "job": "J5668",
+  "kind": "read-only price probe",
+  "at_utc": "2026-12-24T02:35:14+00:00",
+  "reads": [
+    {
+      "model": "Omni 1.2 Flash",
+      "radios": {
+        "16:9": "true",
+        "8s": "count=0",
+        "x1": "true"
+      },
+      "radio_labels": [
+        "crop_16_916:9",
+        "crop_9_169:16",
+        "360pinfo",
+        "720p",
+        "x1",
+        "x2",
+        "x3",
+        "x4"
+      ],
+      "prices": [
+        "Generating will use 60 credits"
+      ]
+    },
+    {
+      "model": "Veo 3.1 - Lite",
+      "radios": {
+        "16:9": "true",
+        "8s": "true",
+        "x1": "true"
+      },
+      "radio_labels": [
+        "crop_16_916:9",
+        "crop_9_169:16",
+        "4s",
+        "6s",
+        "8s",
+        "x1",
+        "x2",
+        "x3",
+        "x4"
+      ],
+      "prices": [
+        "Generating will use 5 credits"
+      ]
+    }
+  ],
+  "ultra": true,
+  "balance_before": 8885,
+  "model_choices": [
+    "Omni 1.2 Flash",
+    "Veo 3.1 - Lite"
+  ],
+  "balance_after": 8885,
+  "balance_unchanged": true
+}
