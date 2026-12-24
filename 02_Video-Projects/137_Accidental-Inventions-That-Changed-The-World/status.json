@@ -3,13 +3,13 @@
   "title": "Accidental Inventions: 5 Mistakes That Worked",
   "air": "2027-01-21",
   "ready_by": "2026-12-21",
-  "summary": "Pictures: all 128 start stills kept, and all 128 moving clips made (675 of 800 Flow credits, GBP 0); handed over to non-maker QA (J6901). Script, facts and voice are done. Airs Thu 21 Jan 2027 18:00 London; Ben watches by Mon 18 Jan.",
+  "summary": "Pictures: 108/128 moving clips kept + 2 edit-only (0 cr); 18 retries ordered (4 fresh 0-cr stills + 18 Lite clips = 90 cr -> 765/800, GBP 0) via J6989->J6990->J6991->J6992. Script, facts and voice are done. Airs Thu 21 Jan 2027 18:00 London; Ben watches by Mon 18 Jan.",
   "stages": {
     "topic": {
       "state": "done",
       "due": "2026-11-26",
       "owner": "Claude",
-      "note": "J3503 Rule-E topic go/no-go review GO (95.8/100, 10/10 gates PASS after fixes, 2026-11-24); retired colliding Title A (5 live collisions) for 'Accidental Inventions: 5 Mistakes That Worked' (45c, 0 collisions), fixed Thumb A/B §2.2/§2.5/§2.B copy (NEARLY TRASHED / WRONG RESISTOR), locked Safety Glass over Microwave (zero overlap with HOS:129), verified 0 Short collisions & strict neighbours (3 >=1M in neighbours.json + SciShow 1.48M), logged 6 script guardrails, and queued script job J3513"
+      "note": "J3503 Rule-E topic go/no-go review GO (95.8/100, 10/10 gates PASS after fixes, 2026-11-24); retired colliding Title A (5 live collisions) for 'Accidental Inventions: 5 Mistakes That Worked' (45c, 0 collisions), fixed Thumb A/B \u00a72.2/\u00a72.5/\u00a72.B copy (NEARLY TRASHED / WRONG RESISTOR), locked Safety Glass over Microwave (zero overlap with HOS:129), verified 0 Short collisions & strict neighbours (3 >=1M in neighbours.json + SciShow 1.48M), logged 6 script guardrails, and queued script job J3513"
     },
     "script": {
       "state": "done",
@@ -32,7 +32,7 @@
       "since": "2026-11-25",
       "underway": false,
       "waiting": "",
-      "note": "J3734 £0 pre-build: PACKAGE_MANIFEST.json (Thu 21 Jan 2027), Descriptions/accidental_inventions_long_description_v01.txt, Tags/accidental_inventions_long_tags_v01.txt pass lint:package; re-time chapters on VO PASS."
+      "note": "J3734 \u00a30 pre-build: PACKAGE_MANIFEST.json (Thu 21 Jan 2027), Descriptions/accidental_inventions_long_description_v01.txt, Tags/accidental_inventions_long_tags_v01.txt pass lint:package; re-time chapters on VO PASS."
     },
     "vo": {
       "state": "done",
@@ -40,7 +40,7 @@
       "owner": "Codex",
       "since": "2026-12-22T00:47",
       "underway": false,
-      "note": "Chief VO PASS 22 Dec 2026 (claude): long Parts 01-05 v01. Accepted as spoken: Åke rendering, and \"the\" for \"a\" at 0:34.9 of Part 01; captions follow the spoken words.",
+      "note": "Chief VO PASS 22 Dec 2026 (claude): long Parts 01-05 v01. Accepted as spoken: \u00c5ke rendering, and \"the\" for \"a\" at 0:34.9 of Part 01; captions follow the spoken words.",
       "ref": "02_Voiceover/CHIEF_VO_RULING_2026-12-22.md"
     },
     "shorts_scripts": {
@@ -57,23 +57,23 @@
       "waiting": "",
       "since": "2026-12-17T04:55",
       "underway": false,
-      "note": "VO PASS (Claude, independent Chief, J6033, 17 Dec 2026; 02_Voiceover/CHIEF_SHORTS_VO_PASS_J6033.md): S01 hos137_s01_scriptv03_t1_fallback.wav (7e75c5ca..., 18.34s / 18.74s cut), S02 hos137_s02_scriptv03_t1_fallback.wav (d3151d85..., 18.25s / 18.65s cut); atempo 1.03, no pause cuts; Gemini native-audio KEEP (J6033/REVIEW.md). S01 overlay 10kΩ → 1MΩ at 6.32-8.59s; S02 none."
+      "note": "VO PASS (Claude, independent Chief, J6033, 17 Dec 2026; 02_Voiceover/CHIEF_SHORTS_VO_PASS_J6033.md): S01 hos137_s01_scriptv03_t1_fallback.wav (7e75c5ca..., 18.34s / 18.74s cut), S02 hos137_s02_scriptv03_t1_fallback.wav (d3151d85..., 18.25s / 18.65s cut); atempo 1.03, no pause cuts; Gemini native-audio KEEP (J6033/REVIEW.md). S01 overlay 10k\u03a9 \u2192 1M\u03a9 at 6.32-8.59s; S02 none."
     },
     "picture": {
       "state": "doing",
       "due": "2027-01-05",
-      "owner": "Claude",
-      "since": "2026-12-24T10:07",
+      "owner": "gemini",
+      "since": "2026-12-24T10:45",
       "underway": false,
       "steps": [
-        128,
+        110,
         128
       ],
-      "steps_unit": "clips made",
-      "left": "independent non-maker check of all 128 clips (J6901), then Chief picture PASS",
+      "steps_unit": "clips cleared (108 KEEP + 2 edit-only; 18 retries queued)",
+      "left": "4 reminted stills (J6989/J6990), 18 retry clips (J6991/J6992), then Chief picture PASS",
       "eta": "2027-01-05",
-      "waiting": "independent non-maker clip QA (J6901) and Chief picture PASS",
-      "note": "J6900 clips complete (gemini, 24 Dec 2026 10:07Z, 07_Edit-Project/CLIPS_REPORT_J6900_v01.md): all 128/128 Veo 3.1 - Lite 8 s clips harvested and bit-for-bit SHA-256 verified on studio-live 04_Generated-Clips/clips_v01/ (122x 1280x720 + 6x 720x1280, audio=0, decode=True, still_mismatch=0 vs STILL_DECISIONS_v02.json; CLIPS_MANIFEST_v01.json sha256 dfb105c2a153, CLIPS_PROMPTS_v01.json sha256 56d8b156ef28; 675/800 Flow credits spent, bal 8775->8100, 125 cr headroom, GBP 0, zero Omni; SharedFlowAccounting pending=false unposted=0, Flow lock FREE). No clip KEEP or picture PASS claimed by maker; handed over to independent non-maker QA (J6901). | All 128 start stills kept (STILL_DECISIONS_v02.json, J6969, PR #1315). 4 rows (P1:04b.2, P5:02c.3, S01:R2, S02:R2) are J6899 code graphics."
+      "waiting": "J6989 (4 stills, 0 cr) -> J6990 (stills QA) -> J6991 (18 retry clips, 90 cr) -> J6992 (clips QA)",
+      "note": "J6901 Chief ruling (gemini, elected acting Chief, 24 Dec 2026, 07_Edit-Project/CHIEF_CLIP_RULING_J6901_v01.md; PRs #1316 and #1317 merged): direct moving-video audit of 29 clips on top of claudecode non-maker QA (CLIP_DECISIONS_v01.json). 108 KEEP (affirmed 5 lead overturns S02:R1 1.50-4.66s, P4:02a.1, P3:03b.1, P3:03c, P4:04.3; Chief-overturned P1:06a.4 honoring J6968/J6969 zero-people policy lock and P4:03.2 flask clear of microscope + static bg dial), 2 edit-only 0 cr (P1:05a 0.00-4.75s->5.75s; S01:R3 tightened 0.00-4.25s->5.10s), 4 new_still_then_clip (P1:06.3 lit bulb, P3:03d.2 round flask no cobwebs, P4:04d.2 single helmet, P5:05a.3 melted chocolate; 0 cr stills + 20 cr clips), 14 retry_same_still (70 cr). Total 90 cr retries -> 765/800 Flow credits (35 cr headroom, 1 retry/row max, GBP 0, zero Omni). Queued J6989 -> J6990 -> J6991 -> J6992. 4 rows (P1:04b.2, P5:02c.3, S01:R2, S02:R2) are J6899 code graphics."
     },
     "edit": {
       "state": "todo",
@@ -95,7 +95,7 @@
       "left": "Shorts custom covers and final-cut duration badge re-check after edit lock",
       "eta": "2027-01-13",
       "waiting": "All 3 long T&C arms Chief-PASSed (B v01 launch, A v02 test B, C v03 SAVED BY / MOULD test C per J6257/J6362); waiting on final edit/Shorts for final-cut badge check and Shorts covers",
-      "note": "J6234 (gemini worker, 17 Dec 2026, Chief FIX on J6233): replaced A hook with CRACKED (cream) / GLASS (gold) on approved Plate A art (A v02 sha256 0c0158e4b37a4987...), preserved A v01 (46d53310...) and provisionally preferred B v01 WRONG / RESISTOR (2bc9326b...) untouched, and built third T&C arm C v01 100x / TOO BIG (3bcf6273...) from newly minted 0-cr Flow Nano Banana 2.1 plate02 (exact 4-band Brown-Black-Green-Gold 1 MOhm resistor + compact amber epoxy pacemaker + golden heartbeat spike; 0 Flow credits, 9980->9980, £0 cash; plate01 preserved as provenance). Verified all visual claims against locked FACT_NOTES_v02.md, 168x94 thumb_preview, style_sheet family vs live 001-004, and 8:30 badge clearance; all 19 NAS SHA-256 hashes verified. Packaging panel dispatched; J6233 held for Chief pick after panel (no upload/test/PASS). J6257 Chief ruling (Codex, 17 Dec): B v01 KEEP for launch, A v02 KEEP as test B; C v01 FIX (unnamed hook, physical-size ambiguity, merged hero at phone size). J6258 owns zero-spend third-arm correction. PICK_J6257.md records the ruling; three compliant variants still required. J6361 (claudecode worker, 18 Dec 2026, after J6262 Chief FIX on C v02): built third T&C arm C v03 SAVED BY (cream) / MOULD (gold) cec6a9b595023cdc... on a new 0-credit Flow Nano Banana 2.1 Petri-dish plate05 (Fleming 1928 dish, blue-green Penicillium, clear halo, golden colonies; Explorer and dish fully in frame; badge corner clear; 0 Flow credits 9980->9980, £0). plate03/04 rejected for clipping (§2.7). THUMBS_INDEX_v03.json; all 52 prior NAS files hash-verified unchanged. J6362 Chief ruling (Gemini elected acting Chief, 18 Dec 2026, non-maker): PASS / ACCEPT C v03 SAVED BY / MOULD (cec6a9b5...) as third T&C arm alongside B v01 (launch) and A v02 (test B). Merged HOS PR #1216 (4666f414) and OWB review PR #2095 (9ac96c2c); recorded in ACCEPT_C_V03_J6362.md. Shorts covers and final-cut badge duration check wait on final edit."
+      "note": "J6234 (gemini worker, 17 Dec 2026, Chief FIX on J6233): replaced A hook with CRACKED (cream) / GLASS (gold) on approved Plate A art (A v02 sha256 0c0158e4b37a4987...), preserved A v01 (46d53310...) and provisionally preferred B v01 WRONG / RESISTOR (2bc9326b...) untouched, and built third T&C arm C v01 100x / TOO BIG (3bcf6273...) from newly minted 0-cr Flow Nano Banana 2.1 plate02 (exact 4-band Brown-Black-Green-Gold 1 MOhm resistor + compact amber epoxy pacemaker + golden heartbeat spike; 0 Flow credits, 9980->9980, \u00a30 cash; plate01 preserved as provenance). Verified all visual claims against locked FACT_NOTES_v02.md, 168x94 thumb_preview, style_sheet family vs live 001-004, and 8:30 badge clearance; all 19 NAS SHA-256 hashes verified. Packaging panel dispatched; J6233 held for Chief pick after panel (no upload/test/PASS). J6257 Chief ruling (Codex, 17 Dec): B v01 KEEP for launch, A v02 KEEP as test B; C v01 FIX (unnamed hook, physical-size ambiguity, merged hero at phone size). J6258 owns zero-spend third-arm correction. PICK_J6257.md records the ruling; three compliant variants still required. J6361 (claudecode worker, 18 Dec 2026, after J6262 Chief FIX on C v02): built third T&C arm C v03 SAVED BY (cream) / MOULD (gold) cec6a9b595023cdc... on a new 0-credit Flow Nano Banana 2.1 Petri-dish plate05 (Fleming 1928 dish, blue-green Penicillium, clear halo, golden colonies; Explorer and dish fully in frame; badge corner clear; 0 Flow credits 9980->9980, \u00a30). plate03/04 rejected for clipping (\u00a72.7). THUMBS_INDEX_v03.json; all 52 prior NAS files hash-verified unchanged. J6362 Chief ruling (Gemini elected acting Chief, 18 Dec 2026, non-maker): PASS / ACCEPT C v03 SAVED BY / MOULD (cec6a9b5...) as third T&C arm alongside B v01 (launch) and A v02 (test B). Merged HOS PR #1216 (4666f414) and OWB review PR #2095 (9ac96c2c); recorded in ACCEPT_C_V03_J6362.md. Shorts covers and final-cut badge duration check wait on final edit."
     },
     "ben_ok": {
       "state": "todo",
@@ -111,5 +111,5 @@
     }
   },
   "claims": [],
-  "next": "Independent non-maker check of all 128 clips (J6901), then Chief picture PASS and the edit."
+  "next": "Remint 4 FIX stills (J6989) + QA (J6990), then 18 retry Veo Lite clips (J6991, 90 cr -> 765/800) + QA (J6992), then Chief picture PASS and edit."
 }
