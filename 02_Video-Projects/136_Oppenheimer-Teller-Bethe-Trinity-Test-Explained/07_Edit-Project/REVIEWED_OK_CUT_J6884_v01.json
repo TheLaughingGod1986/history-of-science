@@ -1,0 +1,52 @@
+{
+ "_ruling": "Chief (claude, 24 Dec 2026, J6884): approved on the recorded full-size inspection of all eight hits by gemini on cut_v02; the same kinds were approved on the Edison film (REVIEWED_OK_CUT_J6862_v01.json). The Chief has not seen the frames, because no media is in git, so the independent check of the finished cut (J6885) looks at these eight full size. No near-black waiver.",
+ "code_p1_03a2": {
+  "note": "Verified full-res (fail_P1_03a2_12.16s.jpg): house brown-parchment animated diagram ('SPARK' -> central orange sphere -> wavy blue 'HEAT OUT' arrows inside ruled parchment box), sharp and legible",
+  "kinds": [
+   "low detail"
+  ]
+ },
+ "code_p1_09a": {
+  "note": "Verified full-res (fail_P1_09a_54.92s.jpg): house brown-parchment animated diagram (two blue nuclei approaching with gold arrows, sampled as 'NUCLEAR FUSION' fades in), sharp and legible",
+  "kinds": [
+   "low detail"
+  ]
+ },
+ "code_p2_20b": {
+  "note": "Verified full-res (fail_P2_20b_130.74s.jpg): house brown-parchment animated diagram ('X-RAY LIGHT', curved blue electron track past orange nucleus emitting gold wave), sharp and legible",
+  "kinds": [
+   "low detail"
+  ]
+ },
+ "code_p2_22a": {
+  "note": "Verified full-res (fail_P2_22a_142.64s.jpg): house brown-parchment animated diagram ('INVERSE COMPTON', photon wave scattering off electron along dashed path, sampled mid-build over paper texture), sharp and legible",
+  "kinds": [
+   "low detail",
+   "noise"
+  ]
+ },
+ "code_p3_41c": {
+  "note": "Verified full-res (fail_P3_41c_304.44s.jpg): house brown-parchment animated diagram ('A FIZZLE', two copper blocks pushed apart from dashed radial burst), sharp and legible",
+  "kinds": [
+   "low detail"
+  ]
+ },
+ "flow_p2_28b2": {
+  "note": "Verified full-res (fail_P2_28b2_199.44s.jpg): single continuous 3D cartoon shot of the Explorer in doorway/hallway; vertical seams at 0.408/0.427/0.441 are the wooden doorframe mouldings",
+  "kinds": [
+   "split panel"
+  ]
+ },
+ "flow_p2_34b": {
+  "note": "Verified full-res (fail_P2_34b_232.06s.jpg): single continuous 3D cartoon shot of laboratory workbench with glass bell jar and brass instruments; horizontal seam at 0.928 is the straight front lip of the workbench",
+  "kinds": [
+   "split panel"
+  ]
+ },
+ "flow_p3_45a": {
+  "note": "Verified full-res (fail_P3_45a_326.10s.jpg): single continuous 3D cartoon shot of floodlit football field through goalposts; horizontal seams at 0.765/0.826 are painted white yard lines across the grass",
+  "kinds": [
+   "split panel"
+  ]
+ }
+}
