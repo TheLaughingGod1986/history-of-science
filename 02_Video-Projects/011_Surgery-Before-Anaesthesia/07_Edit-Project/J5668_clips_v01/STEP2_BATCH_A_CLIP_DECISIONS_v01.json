@@ -1,0 +1,21 @@
+{
+  "job": "J7004",
+  "checker": "claudecode (non-maker; maker of all 6 clips = gemini, J7003)",
+  "date": "2026-12-24",
+  "status": "non-maker check; final ruling stays with Chief",
+  "rule": "CHIEF_RULING_RECOVERY_v01.md Step 3: a row whose used seconds are clean is finished (KEEP)",
+  "receipts": {"sha256sums": "12/12 OK (shasum -a 256 -c SHA256SUMS_STEP2_BATCH_A.txt)", "probe": "6/6 1280x720, 24/1 fps, 192 frames, video stream only"},
+  "spend": {"gbp": 0, "flow_credits": 0},
+  "perception": "sampled frames every 0.5 s, contact sheets and full-res zoom crops; no moving-video playback",
+  "qa_dir": "04_Generated-Clips/J5668_clips_v01/_qa_J7004/",
+  "rows": [
+    {"row": "P2:08a", "take": "t02", "silent_sha256": "8d30a99890cb0e39cafda885e256cf3b74322767eab7cfa4706339c4c20d01a5", "used_window_s": [0.0, 7.60], "clean_s": [0.0, 8.0], "verdict": "KEEP", "notes": "Patient eyes shut in every sample; cloth and single hand stay in place, no extra hand; no wisps or specks; amber bottle unlabelled."},
+    {"row": "P3:03b", "take": "t02", "silent_sha256": "3fa565c748259adecff924a6ce6e569a23fcb7e84324d1c581379047695bbc4c", "used_window_s": [0.0, 4.58], "clean_s": [0.0, 4.58], "verdict": "KEEP", "notes": "No indoor snow in 0-4.5 s (a stray speck or two only near 7 s, outside the used window). Standing man stays upright, turns head slowly, no dip. Seated man's open-mouth smile narrows slightly from ~4.0 s but stays one expression, no talking-like cycles in samples. Bottles blank."},
+    {"row": "P3:06b", "take": "t02", "silent_sha256": "3348358825dd077127c36fb690f26a406acfea36a62054aacbe145662207920a", "used_window_s": [0.0, 7.08], "clean_s": [0.0, 3.0], "verdict": "FIX", "notes": "No smoke/vapour plume and no snow. But the glass mouthpiece/neck comes off the sphere: attached to 3.0 s, separating at 3.5 s, and from 4.0 s the sphere is a plain flask while a loose glass piece hangs in Morton's other hand. Identities and golden sponges hold. Used window not clean; Step 3 route (still + own push, or one Omni slot)."},
+    {"row": "P3:07a", "take": "t02", "silent_sha256": "a105b6d2ac79101a68ca89cc83aca2f6ba16e3b3f61a97c554f0967fa9164bc7", "used_window_s": [0.0, 5.11], "clean_s": [0.0, 2.5], "verdict": "FIX", "notes": "Abbott's eyes stay shut throughout; Explorer holds watch cleanly. Floating white specks (indoor snow) begin faintly ~3.0 s and are plainly visible by 4.0-5.0 s, inside the used window. Clean only 0-2.5 s."},
+    {"row": "P4:03b", "take": "t02", "silent_sha256": "aae111a39747779692fcb349896567d188d23135fa3155065b5ca04c460cd431", "used_window_s": [0.0, 6.92], "clean_s": [0.0, 0.5], "verdict": "FIX", "notes": "From ~1.0 s specks appear by the window and from ~1.5 s a white wisp cloud forms and drifts mid-air near the window (vapour-like plume), with snow specks across the frame to the end. Single cork per bottle, trolley bottles clean, neither man stares into camera. Used window fails."},
+    {"row": "P4:05b", "take": "t02", "silent_sha256": "06e3d4cf000f75adb2a60142cf388d21109790ae75b418b5aa5033309eb07d50", "used_window_s": [0.0, 7.44], "clean_s": [0.0, 1.0], "verdict": "FIX", "notes": "Jackson keeps head down, mouth closed, no gasp; book stays blank; props solid. But snow specks start ~1.5 s and become an indoor snowfall by 2.5-4.0 s, to the end. Used window fails."}
+  ],
+  "summary": {"keep": ["P2:08a", "P3:03b"], "fix": ["P3:06b", "P3:07a", "P4:03b", "P4:05b"]},
+  "next": "Chief: rule on this check, then clear Step-2 Batch B (7 rows, max 35 cr). FIX rows go to Step 3."
+}
