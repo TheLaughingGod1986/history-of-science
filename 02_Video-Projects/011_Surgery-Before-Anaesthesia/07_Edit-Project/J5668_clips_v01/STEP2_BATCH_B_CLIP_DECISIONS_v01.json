@@ -1,0 +1,22 @@
+{
+  "job": "J7007",
+  "checker": "claudecode (non-maker; maker of all 7 clips = gemini, J7005)",
+  "date": "2026-12-24",
+  "status": "non-maker check; final ruling stays with Chief",
+  "rule": "CHIEF_RULING_RECOVERY_v01.md Step 3: a row whose used seconds are clean is finished (KEEP)",
+  "receipts": {"sha256sums": "14/14 OK (shasum -a 256 -c SHA256SUMS_STEP2_BATCH_B.txt)", "probe": "7/7 1280x720, 24/1 fps, 192 frames, video stream only (0 audio)", "silent_sha256_match_brief": "7/7", "spend_log": "PR #1332 run log: balance_before 7980,7975,...,7950 per Create; 35 cr, 7980 -> 7945, GBP 0"},
+  "spend": {"gbp": 0, "flow_credits": 0},
+  "perception": "frames sampled every 0.5 s (16 per clip), contact sheets, full-res zoom crops, luma difference vs frame 0; no moving-video playback; clips are silent",
+  "qa_dir": "04_Generated-Clips/J5668_clips_v01/_qa_J7007/",
+  "rows": [
+    {"row": "P5:02a", "take": "t02", "silent_sha256": "4b3c382d5fde46d2a04dbe0e7ea59f7257502caec01c48b562cbca81e54a1d42", "used_window_s": [0.0, 3.77], "clean_s": [0.0, 0.0], "verdict": "FIX", "notes": "Golden sponge in the upper chamber turns into a stack of wooden discs (a spool) by 0.5 s and stays that way, briefly bending at 1.5 s. Indoor specks from about 2.0 s, plain by 4.0 s. Patient eyes stay shut; hands and spool steady. Only the first frame is clean."},
+    {"row": "P5:02b", "take": "t01", "silent_sha256": "ee19518b7a6a83aa48b24546e4be64d993de4704d32446d551b563f98420e82c", "used_window_s": [0.0, 5.04], "clean_s": [0.0, 0.0], "verdict": "FIX", "notes": "Sponge in the glass vessel morphs to a disc stack by 1.0 s, back toward a sponge at 3-4 s, then discs again from 5.0 s. Spool held cleanly, tube continuous, no snow seen in the zoomed area. Vessel interior not solid; first frame only clean (0.5 s sample not separately confirmed)."},
+    {"row": "P5:03b", "take": "t02", "silent_sha256": "ea94fba1ad84b58785f6019d3c7900f516e20792745b6b9723f2fa9850b77246", "used_window_s": [0.0, 7.40], "clean_s": [0.0, 1.0], "verdict": "FIX", "notes": "Indoor specks visible by 1.5 s and spread across the hall by 3.0 s, to the end. Liston's mouth changes open/closed across samples (0.0 open, 1.5 closed, 3.0 open, 4.0 closed, 6.0 open), which reads as talking in the samples. Glass apparatus, sponge and tools stay solid; no wisps at the stopper seen."},
+    {"row": "P5:04b", "take": "t02", "silent_sha256": "a9d9b312f415006bbb053bd6e95a5cabacca65fbff72b5defb3f4a737b6572bd", "used_window_s": [0.0, 7.54], "clean_s": [0.0, 0.5], "verdict": "FIX", "notes": "The small patterned bottle in Simpson's hand grows a lit flame from 1.0 s and stays a burning lamp to the end (invented fire). Tabletop stays bare with the single brass lamp, no bokeh blobs or extra glassware; mouth mostly closed with blinks. Faint specks in the dark room from about 3.0 s."},
+    {"row": "P5:07b", "take": "t02", "silent_sha256": "843d6352ac26c3a756d36d23c41cae35ef40c5a5098ddccf14517e5aeadcd240", "used_window_s": [0.0, 6.54], "clean_s": [0.0, 0.5], "verdict": "FIX", "notes": "Exactly 3 cylinders, 3 lids, 3 green braided cords with masks held throughout; no smoke from the cylinders; shelf bottle labels stay blank. But floating specks start faintly at 1.0 s, are plain by 1.5 s and fill the frame by 3.0 s."},
+    {"row": "P5:09a", "take": "t02", "silent_sha256": "a6d1ee9047b238b698e82eeee4fb9fa7879ff17ca5e1d7f7b781e8d20b2a7ae9", "used_window_s": [0.0, 6.70], "clean_s": [0.0, 0.0], "verdict": "FIX", "notes": "Specks already at 0.5 s, heavy by 2.0 s. Gauge beads do not stay still: the third tube's bead jumps from the bottom (0.0 s) to mid-tube (0.5 s), and the blue bead shifts between samples. No vapour cloud behind the hoses; dials, notepad and tray solid."},
+    {"row": "P5:15a", "take": "t02", "silent_sha256": "3a496a0486a28c23c0d21715553237928b35e63e4522eee919e4de2ea56a7979", "used_window_s": [0.0, 7.70], "clean_s": [0.0, 0.0], "verdict": "FIX", "notes": "Indoor snowfall from 0.5 s, heavy by 2.0 s, to the end. A thin line from the brass nozzle down into the clear bottle appears from 0.5 s. Brass cylinder, bottle, enamel tray, microscope and rear bottles stay solid; no spray jet or mist burst seen."}
+  ],
+  "summary": {"keep": [], "fix": ["P5:02a", "P5:02b", "P5:03b", "P5:04b", "P5:07b", "P5:09a", "P5:15a"]},
+  "next": "Chief: rule on this check and the Step 3 plan. Batch B gives no clean used window; all 7 rows join the 4 Batch A FIX rows and P3:04b in Step 3 (stills + own slow push, max 3 Omni 1.2 Flash takes)."
+}
