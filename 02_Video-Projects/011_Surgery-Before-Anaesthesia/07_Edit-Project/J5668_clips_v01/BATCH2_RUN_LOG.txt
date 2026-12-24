@@ -1,0 +1,70 @@
+PRECHECK OK: 8 rows verified, spent_start=40/450
+
+=== VIDEO P4:08a t01 (16:9, 8s, Veo 3.1 - Lite, 5 cr; spent=40/450) ===
+  dismissed banner via 'Agree'
+  attached Start frame P4_08a_still_v05.png
+  Start frame verified pixel_dist=0.4004
+  clicked Create for HOS:011:J5668:P4:08a:t01 (balance_before=8885)
+  SAVED RAW FIRST (context_menu_720p_original): P4_08a_lite8s_t01_raw.mp4 (4687950 B, sha=658cbbef890eef85)
+  VIDEO OK P4:08a t01: 1280x720 8.0s audio=0 decode=True debit=5 cr (8885->8880) (53.2s)
+
+=== VIDEO P4:09a t01 (16:9, 8s, Veo 3.1 - Lite, 5 cr; spent=45/450) ===
+  dismissed banner via 'Agree'
+  attached Start frame P4_09a_start_t2.png
+  Start frame verified pixel_dist=0.3704
+  clicked Create for HOS:011:J5668:P4:09a:t01 (balance_before=8880)
+  SAVED RAW FIRST (context_menu_720p_original): P4_09a_lite8s_t01_raw.mp4 (2483967 B, sha=ea354bdf6e6db9b3)
+  VIDEO OK P4:09a t01: 1280x720 8.0s audio=0 decode=True debit=5 cr (8880->8875) (57.3s)
+
+=== VIDEO P5:07b t01 (16:9, 8s, Veo 3.1 - Lite, 5 cr; spent=50/450) ===
+  dismissed banner via 'Agree'
+  attached Start frame P5_07b_still_v04.png
+  Start frame verified pixel_dist=0.3576
+  clicked Create for HOS:011:J5668:P5:07b:t01 (balance_before=8875)
+  SAVED RAW FIRST (context_menu_720p_original): P5_07b_lite8s_t01_raw.mp4 (1947122 B, sha=b0dfa6443f008299)
+  VIDEO OK P5:07b t01: 1280x720 8.0s audio=0 decode=True debit=5 cr (8875->8870) (56.9s)
+
+=== VIDEO P5:09a t01 (16:9, 8s, Veo 3.1 - Lite, 5 cr; spent=55/450) ===
+  dismissed banner via 'Agree'
+  attached Start frame P5_09a_start_v02.png
+  Start frame verified pixel_dist=0.3389
+  clicked Create for HOS:011:J5668:P5:09a:t01 (balance_before=8870)
+  SAVED RAW FIRST (context_menu_720p_original): P5_09a_lite8s_t01_raw.mp4 (1922206 B, sha=03fcc51f5c10da54)
+  VIDEO OK P5:09a t01: 1280x720 8.0s audio=0 decode=True debit=5 cr (8870->8865) (52.6s)
+
+=== VIDEO P5:15a t01 (16:9, 8s, Veo 3.1 - Lite, 5 cr; spent=60/450) ===
+  dismissed banner via 'Agree'
+  attached Start frame P5_15a_still_v05.png
+  Start frame verified pixel_dist=0.3622
+  clicked Create for HOS:011:J5668:P5:15a:t01 (balance_before=8865)
+  SAVED RAW FIRST (context_menu_720p_original): P5_15a_lite8s_t01_raw.mp4 (2081219 B, sha=57d683130291eec2)
+  VIDEO OK P5:15a t01: 1280x720 8.0s audio=0 decode=True debit=5 cr (8865->8860) (52.8s)
+
+=== VIDEO P3:04b t01 (16:9, 8s, Veo 3.1 - Lite, 5 cr; spent=65/450) ===
+  dismissed banner via 'Agree'
+  attached Start frame P3_04b_start_v01.png
+  Start frame verified pixel_dist=0.3738
+  clicked Create for HOS:011:J5668:P3:04b:t01 (balance_before=8860)
+  FAILED_POLICY P3:04b t01: warning Failed This result was blocked because it may include harmful content. Send feedback if you think this may be an error. You will be refunded for this generation. It may take several minutes for your refund to appear. Track status here refresh undo delete_forever (balance 8860->8860)
+RELEASED reservation HOS011_J5668_B2_8
+STOP: P3:04b FAILED_POLICY (no reword authorised)
+PRECHECK OK: 2 rows verified, spent_start=65/450
+
+=== VIDEO P3:05a t01 (16:9, 8s, Veo 3.1 - Lite, 5 cr; spent=65/450) ===
+  dismissed banner via 'Agree'
+  attached Start frame P3_05a_start_v01.png
+  Start frame verified pixel_dist=0.365
+  clicked Create for HOS:011:J5668:P3:05a:t01 (balance_before=8860)
+  SAVED RAW FIRST (context_menu_720p_original): P3_05a_lite8s_t01_raw.mp4 (1213237 B, sha=dac1e696ed833cb0)
+  VIDEO OK P3:05a t01: 1280x720 8.0s audio=0 decode=True debit=5 cr (8860->8855) (49.5s)
+
+=== VIDEO P3:08b t01 (16:9, 8s, Veo 3.1 - Lite, 5 cr; spent=70/450) ===
+  dismissed banner via 'Agree'
+  attached Start frame P3_08b_start_v08_t1.png
+  Start frame verified pixel_dist=0.3745
+  clicked Create for HOS:011:J5668:P3:08b:t01 (balance_before=8855)
+  SAVED RAW FIRST (context_menu_720p_original): P3_08b_lite8s_t01_raw.mp4 (2642665 B, sha=b94aaaeae0e6a5b6)
+  VIDEO OK P3:08b t01: 1280x720 8.0s audio=0 decode=True debit=5 cr (8855->8850) (57.8s)
+RELEASED reservation HOS011_J5668_B2_8b
+
+DONE J5668 batch2: harvested=2/2, total_attempts=2, spent_total=75/450
