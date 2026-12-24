@@ -1,0 +1,294 @@
+{
+  "reviewed_pr_head": "e6affff01701254037b3edfb20633c846f8c4e63",
+  "expected_pr_head": "e6affff01701254037b3edfb20633c846f8c4e63",
+  "repo_origin_main": "69db304c316bb4b2e3d7486718a1f33a5c8bea5f",
+  "hashes": {
+    "jobs/reviews/J4981/r2_preflight.py": {
+      "expected": "05b09e11a87c4feb67dd5c0db9bd20f13db214f1c7b8d7fb44140f8155b6923f",
+      "actual": "05b09e11a87c4feb67dd5c0db9bd20f13db214f1c7b8d7fb44140f8155b6923f",
+      "match": true
+    },
+    "jobs/reviews/J5983/sweep_v02.py": {
+      "expected": "8e6d765c7af9ce4b18f7f8fafb98f8a3ff21b81e1047fe37b1a27db7fd3ff200",
+      "actual": "8e6d765c7af9ce4b18f7f8fafb98f8a3ff21b81e1047fe37b1a27db7fd3ff200",
+      "match": true
+    },
+    "jobs/reviews/J5991/appledouble_v01.py": {
+      "expected": "11585a71d77309a40e7c86a61159e00ee799fedf17b112b5f2ff661753172329",
+      "actual": "11585a71d77309a40e7c86a61159e00ee799fedf17b112b5f2ff661753172329",
+      "match": true
+    },
+    "jobs/reviews/J5991/sweep_v03.py": {
+      "expected": "7ad30d4e0d656dad460f1e1e36a277955f044704aa899ac72d4eb42513dba878",
+      "actual": "7ad30d4e0d656dad460f1e1e36a277955f044704aa899ac72d4eb42513dba878",
+      "match": true
+    },
+    "jobs/reviews/J5991/test_appledouble_v01.py": {
+      "expected": "4042ab313c0a6d73f064aeaaf3edf9ec8f4536d4536474a4491c4c6f4001c203",
+      "actual": "4042ab313c0a6d73f064aeaaf3edf9ec8f4536d4536474a4491c4c6f4001c203",
+      "match": true
+    },
+    "jobs/reviews/J5991/test_sweep_v03.py": {
+      "expected": "2c77af79bd372bf1790a122dbfba5963724bb65c286bf9e59e5fb0f5ef41ed93",
+      "actual": "2c77af79bd372bf1790a122dbfba5963724bb65c286bf9e59e5fb0f5ef41ed93",
+      "match": true
+    },
+    "~/_desk/J5926/sweep.py": {
+      "expected": "c1ae1296b2588249cd1ef51da0af79f05b0b43075f7d36ade378b3ce18b67926",
+      "actual": "c1ae1296b2588249cd1ef51da0af79f05b0b43075f7d36ade378b3ce18b67926",
+      "match": true
+    },
+    "jobs/reviews/J5991/HASHES.txt": {
+      "actual": "cb4376f277dcc75293242f361d8701c077f206601d8d59e843c232dbbf7ced13",
+      "bytes": 702
+    },
+    "jobs/reviews/J5991/REVIEW.md": {
+      "actual": "5a8883a923305755f542432b97d237702731680a0c0a0fa8f0d784e6ada5f7c2",
+      "bytes": 10234
+    },
+    "jobs/reviews/J5991/TEST_RESULTS.txt": {
+      "actual": "84e54d7fc7a1b16fc569f6805c33df1406d91444dbc74bff12d05e030075d10b",
+      "bytes": 4044
+    }
+  },
+  "diff_scope": {
+    "files_changed": [
+      "jobs/reviews/J5991/HASHES.txt",
+      "jobs/reviews/J5991/REVIEW.md",
+      "jobs/reviews/J5991/TEST_RESULTS.txt",
+      "jobs/reviews/J5991/appledouble_v01.py",
+      "jobs/reviews/J5991/sweep_v03.py",
+      "jobs/reviews/J5991/test_appledouble_v01.py",
+      "jobs/reviews/J5991/test_sweep_v03.py"
+    ],
+    "only_j5991_dir": true,
+    "standing_rules_untouched": true
+  },
+  "producer_reruns": {
+    "unittest_exit": 0,
+    "unittest_summary": [
+      "Ran 37 tests in 0.289s",
+      "",
+      "OK"
+    ],
+    "pytest_exit": 0,
+    "pytest_summary": "==================== 37 passed, 54 subtests passed in 0.25s ====================",
+    "j4981_selftest_exit": 0,
+    "j4981_selftest_json": {
+      "checks": 67,
+      "failed": []
+    },
+    "sweep_v03_imports_appledouble": false
+  },
+  "sweep_v03_checks": {
+    "sums_deleted_before_verify": {
+      "stopped": true,
+      "matched_substr": true,
+      "error": "SHA256SUMS.txt missing at final verification"
+    },
+    "sums_corrupted_before_verify": {
+      "stopped": true,
+      "matched_substr": true,
+      "error": "sums mismatch"
+    },
+    "verify_sums_reread_follows_symlink_toctou": {
+      "followed_symlink": true
+    },
+    "preexisting_valid_sums_partial_resume": {
+      "status": "copy_verified_only",
+      "same_sums_inode": true
+    },
+    "file_only_row": {
+      "status": "copy_verified_only",
+      "copied_names": [
+        "SHA256SUMS.txt",
+        "keep_a.py"
+      ],
+      "sibling_excluded": true,
+      "sibling_in_dest_stops": true
+    },
+    "verify_standalone_bypasses_destination_id": {
+      "bypassed": true
+    },
+    "check_ancestors_infinite_loop": {
+      "dest_outside_archive": {
+        "timed_out": true,
+        "returncode": null,
+        "stdout": "",
+        "stderr": "TimeoutExpired (non-terminating loop)"
+      },
+      "dest_equals_archive": {
+        "timed_out": true,
+        "returncode": null,
+        "stdout": "",
+        "stderr": "TimeoutExpired (non-terminating loop)"
+      }
+    },
+    "ancestor_swapped_right_after_makedirs": {
+      "stopped": true,
+      "matched_substr": true,
+      "error": "unsafe destination ancestor (symlink): <tmp>/archive/2026-12-16",
+      "elsewhere_empty": true
+    },
+    "source_root_is_symlink": {
+      "stopped": true,
+      "matched_substr": true,
+      "error": "source validation failed: ['source scan root is symlink, not a real directory: <tmp>/source', 'manifest file not a regular file in the source: file']"
+    },
+    "time_and_exit_checks": {
+      "00_59_59_999999_stops": true,
+      "01_00_00_000000_passes": true,
+      "05_59_59_999999_window_passes": true,
+      "06_00_00_000000_stops": true,
+      "tz_zero_offset_passes": true,
+      "tz_neg5_stops": true,
+      "latest_start_299_stops": true,
+      "latest_start_bool_stops": true,
+      "latest_start_300_at_0555_stops": true,
+      "latest_start_300_at_0554_budget60": true,
+      "latest_start_1800_at_0530_budget1500": true,
+      "latest_start_1800_at_0530_00_000001_stops": true,
+      "window_closes_during_final_verify_returned_ok": true,
+      "bool_exit_false_accepted_as_zero": true
+    },
+    "interrupted_and_diagnostics": {
+      "nonzero_exit_single_attempt_terminal": {
+        "stopped": true,
+        "copy_calls": 1,
+        "has_exit_23": true,
+        "has_stderr": true
+      },
+      "matching_subset_retry_succeeds": {
+        "run1_stopped": true,
+        "run2_status": "copy_verified_only"
+      },
+      "rsync_temp_blocks_retry_and_preserved": {
+        "run1_stopped": true,
+        "run2_stopped": true,
+        "temp_untouched": true
+      },
+      "corrupt_partials_stop_and_untouched": {
+        "truncated_file": true,
+        "wrong_symlink_target": true,
+        "truncated_sums": true
+      },
+      "real_timeout_expired_in_rsync_once": {
+        "exit": null,
+        "timed_out": true,
+        "stderr": "slow transfer stderr\n"
+      },
+      "sanitize_checks": {
+        "escapes_bell": true,
+        "retains_ip_or_local_hostname": true
+      }
+    }
+  },
+  "appledouble_v01_checks": {
+    "builder_4096_sha256": "ed495ce473697c3f7e9dc4559ac0e31d857730418767a52acb1c721b8bd15733",
+    "builder_4096_matches_observed_nas": true,
+    "all_16_historical_truncated": {
+      "count": 16,
+      "all_16_sha_match_j5984": true,
+      "all_16_rejected": true,
+      "sizes": [
+        214,
+        308,
+        468,
+        506,
+        509,
+        707,
+        711,
+        1181,
+        1185,
+        2559,
+        2645,
+        2885,
+        3064,
+        3624,
+        3969,
+        4085
+      ]
+    },
+    "adversarial_parse_rejections": {
+      "total": 33,
+      "all_rejected": true,
+      "failures": []
+    },
+    "valid_value_boundaries": {
+      "len_1_accepted": true,
+      "len_128_accepted": true
+    },
+    "producer_entry_pad_test_0x95": {
+      "byte_at_0x95_in_good4096": "c",
+      "actual_rejection_reason": "xattr other than com.apple.provenance",
+      "end_ent_mod_4": 0
+    },
+    "parser_accepts_noncanonical_zero_padded_sizes": {
+      "4096B_rsrc0_accepted": "4096B/rsrc0",
+      "449B_rsrc286_accepted": "449B/rsrc286"
+    },
+    "classify_orphan_partner_defect_F1": {
+      "sums_twin_without_sums_accepted": true,
+      "payload_twin_without_payload_accepted": true,
+      "payload_twin_with_mismatched_payload_accepted": true
+    },
+    "classify_edge_cases": {
+      "symlink_partner_twin_accepted": true,
+      "payload_owned_dot_underscore_kept_as_payload": true,
+      "rejected_count": 4,
+      "rejected": [
+        "orphan twin (no verified partner): ._.",
+        "orphan twin (no verified partner): ._..",
+        "twin is other: ._f",
+        "orphan twin (no verified partner): sub/._."
+      ]
+    },
+    "parent_twins_checks": {
+      "valid_parent_twin_has_partner_key": false,
+      "symlink_and_dir_parent_twins_rejected": true,
+      "rejects": [
+        "invalid parent twin (not a regular file): <tmp>/archive/ns/._dest",
+        "invalid parent twin (not a regular file): <tmp>/archive/._ns"
+      ]
+    },
+    "parent_twins_infinite_loop_outside_archive": {
+      "timed_out": true,
+      "returncode": null,
+      "stdout": "",
+      "stderr": "TimeoutExpired (non-terminating loop)"
+    }
+  },
+  "xattr_and_ditto_checks": {
+    "src_xattrs": [
+      "com.apple.provenance",
+      "com.example.j5992"
+    ],
+    "rsync_dst_xattrs": [
+      "com.apple.provenance"
+    ],
+    "python_open_sums_xattrs": [
+      "com.apple.provenance"
+    ],
+    "apfs_dot_underscore_files_created": [],
+    "ditto_injected_xattr_twin_rejected": true,
+    "ditto_injected_why": "2 xattrs",
+    "ditto_clean_provenance_twin": {
+      "bytes": 163,
+      "layout": "163B/rsrc0",
+      "value_len": 11,
+      "parsed_ok": true
+    }
+  },
+  "reproduced_defects": [
+    "F2a: sweep_v03.verify() calls check_ancestors() instead of checked_paths(), bypassing archive_destination_id binding on standalone verify().",
+    "F2b: sweep_v03.check_ancestors() (reachable via verify()) enters an unbounded infinite loop when dest is outside archive or dest == archive.",
+    "F3a: sweep_v03.prepare_copy() does not recheck window_end(now)/window() after final verify(), so a verification finishing past 06:00 UTC still returns copy_verified_only.",
+    "F3b: sweep_v03.prepare_copy() checks diag.get('exit') == 0 without type(exit) is int, accepting bool False as exit code 0.",
+    "F3e: test_appledouble_v01.py:86 ('entry pad': at(0x95, b'\\x01')) mutates byte 'c' of com.apple.provenance\\x00 rather than entry padding; end_ent=152 is already 4-byte aligned so appledouble_v01.py:75 is unreachable.",
+    "F3c: appledouble_v01.parse() accepts arbitrary zero-padded sizes (4096B/rsrc0, 449B/rsrc286), looser than docstring/item 6 naming the 163-byte and 4096-byte forms.",
+    "F1: appledouble_v01.classify() checks partner against expected|{SHA256SUMS.txt} instead of verifying partner is present (and matching) in `have`, accepting orphan ._SHA256SUMS.txt when SHA256SUMS.txt is absent and orphan ._f on partial/mismatched destinations.",
+    "F3d: appledouble_v01.check_parent_twins() omits the 'partner' key required by proposed rule item 8.",
+    "F2c: appledouble_v01.parent_twins() / check_parent_twins() enters an unbounded infinite loop when dest is outside archive."
+  ],
+  "hashes_txt_consistent": true
+}
