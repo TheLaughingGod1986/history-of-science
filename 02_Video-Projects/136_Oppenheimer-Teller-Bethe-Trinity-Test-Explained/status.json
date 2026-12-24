@@ -3,13 +3,13 @@
   "title": "Trinity Test Explained: Could It Ignite the Sky?",
   "air": "2027-01-14",
   "ready_by": "2026-12-14",
-  "summary": "95/96 Veo 3.1 Lite clips harvested & SHA-256 verified on NAS (24 Dec 00:03Z, 480/600 Flow cr, GBP 0); 1 row (P4:53b) in 0-cr still-remint -> check -> 5-cr clip chain after 0-cr likeness refusal. Next: non-maker clip QA (J6882). Airs Thu 14 Jan 2027 18:00 London; Ben watches by Mon 11 Jan.",
+  "summary": "All 96 moving clips made (485 of 600 Flow credits, GBP 0): 88 kept, 7 to retry, 1 being checked. Airs Thu 14 Jan 2027 18:00 London; Ben watches by Mon 11 Jan.",
   "stages": {
     "topic": {
       "state": "done",
       "due": "2026-11-26",
       "owner": "Claude",
-      "note": "J3502 Rule-E topic go/no-go review GO (96.3/100, 10/10 gates PASS, 2026-11-24); fixed Thumb A/B \u00a72.5/physics copy (AIR ON FIRE? / MEASURED BY PAPER), verified 5 strictly on-topic >=1M edu neighbours and 0 collisions, logged 7 script-stage guardrails, and queued J3507"
+      "note": "J3502 Rule-E topic go/no-go review GO (96.3/100, 10/10 gates PASS, 2026-11-24); fixed Thumb A/B §2.5/physics copy (AIR ON FIRE? / MEASURED BY PAPER), verified 5 strictly on-topic >=1M edu neighbours and 0 collisions, logged 7 script-stage guardrails, and queued J3507"
     },
     "script": {
       "state": "done",
@@ -32,7 +32,7 @@
       "since": "2026-11-25",
       "underway": false,
       "waiting": "",
-      "note": "J3734 \u00a30 pre-build: PACKAGE_MANIFEST.json (Thu 14 Jan 2027), Descriptions/trinity_test_long_description_v01.txt, Tags/trinity_test_long_tags_v01.txt pass lint:package; re-time chapters on VO PASS."
+      "note": "J3734 £0 pre-build: PACKAGE_MANIFEST.json (Thu 14 Jan 2027), Descriptions/trinity_test_long_description_v01.txt, Tags/trinity_test_long_tags_v01.txt pass lint:package; re-time chapters on VO PASS."
     },
     "vo": {
       "state": "done",
@@ -48,7 +48,7 @@
       "due": "2026-12-05",
       "owner": "Chief",
       "since": "2026-11-25",
-      "note": "LOCKED by Acting Chief (gemini, J3677 KEEP, 2026-11-25; HOS PR #767 merged ab25f2de): 10_Shorts/SHORTS_SCRIPTS_v02.md (sha256 e1df5d81..., S01 42w / 44c & S02 42w / 58c = 16.4-16.8s speech inside Ben 19 Nov 16-19s house rule; 0 collisions; S02 overlay '2.5m SHIFT \u2248 10KT' <=4 tokens + \u00a72.6 edit ink)"
+      "note": "LOCKED by Acting Chief (gemini, J3677 KEEP, 2026-11-25; HOS PR #767 merged ab25f2de): 10_Shorts/SHORTS_SCRIPTS_v02.md (sha256 e1df5d81..., S01 42w / 44c & S02 42w / 58c = 16.4-16.8s speech inside Ben 19 Nov 16-19s house rule; 0 collisions; S02 overlay '2.5m SHIFT ≈ 10KT' <=4 tokens + §2.6 edit ink)"
     },
     "shorts_vo": {
       "state": "done",
@@ -64,18 +64,18 @@
     "picture": {
       "state": "doing",
       "due": "2027-01-05",
-      "owner": "claudecode",
-      "since": "2026-12-24T00:05",
+      "owner": "gemini",
+      "since": "2026-12-24T00:50Z",
       "underway": false,
-      "waiting": "non-maker check of 95 harvested clips (J6882) + P4:53b 0-cr still remint -> check -> 5-cr clip",
+      "waiting": "7 retry clips (one take each) and the check of the last clip (P4:53b)",
       "steps": [
-        3,
-        4
+        88,
+        96
       ],
-      "steps_unit": "stages",
-      "left": "non-maker clip QA, P4:53b remint/clip, and any retries",
-      "eta": "2027-01-04",
-      "note": "J6881 (gemini, 24 Dec 00:03Z): 95/96 silent 1280x720 8s Veo 3.1 Lite clips harvested & SHA-256 verified on NAS (clips_v01/CLIPS_MANIFEST_v01.json), 4/4 test clips PASS, P4:61b t02 dust-free retry OK, 480/600 Flow cr (9460->8965 incl. 15 cr J6924; 120 cr headroom, GBP 0, no Omni). P4:53b hit 0-cr likeness refusal x2 on P4_53b_t1.png -> queued 0-cr still remint -> non-maker check -> 5-cr clip. Handed to non-maker QA J6882; no clip KEEP claimed."
+      "steps_unit": "clips",
+      "left": "7 retry clips, then a non-maker check",
+      "eta": "2026-12-26",
+      "note": "96 of 96 clips made (485 of 600 Flow credits, GBP 0). Non-maker check J6882: 88 KEEP, 7 FIX with one exact change each (P2:19a, P2:25b, P3:46a, P3:48a, P4:63b2, P4:64a, P5:68a); P4:53b (J6940) is being checked in J6944. Merged by Chief (claude) 24 Dec 2026: PRs #1289-#1292, #1294."
     },
     "edit": {
       "state": "todo",
@@ -105,5 +105,5 @@
     }
   },
   "claims": [],
-  "next": "Non-maker check of 95 harvested clips (J6882) in parallel with P4:53b 0-cr still remint -> check -> 5-cr clip, then any retries and first cut (J6884)."
+  "next": "Seven retry clips and their check, then the first cut (J6884)."
 }
