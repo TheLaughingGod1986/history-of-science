@@ -1,18 +1,21 @@
 {
   "format": "longform",
   "video": null,
+  "masterSha256": "PENDING_cut_v04",
   "youtubeId": null,
   "title": "Why Do We Use AC Instead of DC? (Edison vs Tesla)",
   "titleVariant": "A",
-  "descriptionFile": "Descriptions/edison_tesla_long_description_v01.txt",
+  "descriptionFile": "Descriptions/edison_tesla_long_description_v02.txt",
   "tagsFile": "Tags/edison_tesla_long_tags_v01.txt",
   "chaptersFile": null,
-  "pinnedCommentFile": null,
-  "thumbnail": null,
-  "thumbnailAbc": [],
+  "pinnedCommentFile": "Comments/edison_tesla_pinned_comment_v01.txt",
+  "thumbnail": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/128_Edison-Tesla-Westinghouse-Why-Do-We-Use-AC-Instead-Of-DC/08_Thumbnail/Selected/hos_128_thumb_A_wasted_as_heat_v01.jpg",
+  "thumbnailAbc": [
+    "/Volumes/data/studio-live/History Of Science/02_Video-Projects/128_Edison-Tesla-Westinghouse-Why-Do-We-Use-AC-Instead-Of-DC/08_Thumbnail/Selected/hos_128_thumb_A_wasted_as_heat_v01.jpg",
+    "/Volumes/data/studio-live/History Of Science/02_Video-Projects/128_Edison-Tesla-Westinghouse-Why-Do-We-Use-AC-Instead-Of-DC/08_Thumbnail/Selected/hos_128_thumb_C_high_voltage_v01.jpg"
+  ],
   "titleAbc": [
-    "Why Do We Use AC Instead of DC? (Edison vs Tesla)",
-    "Edison vs Tesla: Why Alternating Current Beat DC"
+    "Why Do We Use AC Instead of DC? (Edison vs Tesla)"
   ],
   "schedule": "2027-01-07T18:00:00.000Z",
   "playlistId": "PLEbpfUzWzcXU",
@@ -25,7 +28,7 @@
   "affiliate": null,
   "channel": "@HistoryOfScienceYT",
   "premiere": false,
-  "note": "J3734 £0 pre-build (25 Nov 2026). Search-led Cluster 1 Film 1 slotted Thu 7 Jan 2027 18:00 London (watch Mon 4 Jan). Script v03, facts & Shorts scripts v03 locked (J3660, PR #762). Chapters are nominal pre-VO estimates — re-time to exact VO WAV after J3670 PASS and attach rendered A/B thumbnails after VO PASS.",
+  "note": "J7068 listing refresh (25 Dec 2026, claudecode, parked for Chief). Description v02 in the 11 Dec 2026 channel order (scene opening with 'why do we use AC instead of DC', Watch next: Franklin kite, chapters as placeholders until cut_v04, question = pinned comment, six sources, image credits, how-it-is-made line, hashtags); fact check in FACT_CHECK_J7068_v01.md. Title is the status.json title; no TITLE_FORMULA_J6211.md exists for HOS 128 (J6211 ruled FOH titles only). The old B title 'Edison vs Tesla: Why Alternating Current Beat DC' is dropped from titleAbc so the one Private test is thumbnails only: A WASTED AS HEAT launches, C HIGH VOLTAGE tests against it (08_Thumbnail/CHIEF_PICK_v01.md); B 22 MILES AWAY not used. Not uploadable until stillNeeded is empty. Earlier: J3734 £0 pre-build (25 Nov 2026). Search-led Cluster 1 Film 1 slotted Thu 7 Jan 2027 18:00 London (watch Mon 4 Jan). Script v03, facts & Shorts scripts v03 locked (J3660, PR #762). Chapters are nominal pre-VO estimates — re-time to exact VO WAV after J3670 PASS and attach rendered A/B thumbnails after VO PASS.",
   "neighbours": {
     "phrases": [
       "edison",
@@ -73,5 +76,11 @@
       }
     ],
     "note": "From evidence_2026-11-22_neighbours.json (gate PASS; >=3 education neighbours >=1M incl. TED-Ed/TED)."
-  }
+  },
+  "stillNeeded": [
+    "video: final cut file (cut_v04 or later, after the J6861 music lay-in and the cut passes)",
+    "masterSha256: sha256 of that file (the placeholder PENDING_cut_v04 makes the uploader refuse on purpose)",
+    "chapter times: the five [M:SS] placeholders in Descriptions/edison_tesla_long_description_v02.txt, timed on the final cut",
+    "captions: English (UK) caption file from the final cut"
+  ]
 }
