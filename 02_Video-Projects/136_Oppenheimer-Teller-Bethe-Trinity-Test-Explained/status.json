@@ -94,12 +94,12 @@
       "note": "J6884 silent-bed cut_v02 rendered (610.765 s, 1080p30 bt709, sha256 66a788a7..., archived on studio-live and NAS mac-mini-archive): all 9 List B locks applied, P5:67a->67b ear-sync fixed to 527.310 s, all 4 near-black clips lifted to pass raw QA, framed archive clearances fixed, sfx_kit level PASS (VO -19.7 / SFX -48.4 LUFS), ebur128 -19.3 LUFS / -2.8 dBFS. Chief (claude, 24 Dec) approved the 8 checked house-design hits: REVIEWED_OK_CUT_J6884_v01.json. Music bed J6883 awaits 30 Dec reset."
     },
     "thumbnails": {
-      "state": "doing",
+      "state": "done",
       "due": "2027-01-02",
-      "owner": "gemini",
-      "since": "2026-12-23",
+      "owner": "claude",
+      "since": "2026-12-23T17:10Z",
       "underway": false,
-      "waiting": "Three 1280x720 thumbnail options queued from 08_Thumbnail/THUMBNAIL_BRIEF_v01.md (0 cr), then non-maker phone check"
+      "note": "J6886 (claudecode after gemini setup, 23 Dec 2026): 3 distinct 1280x720 options (A AIR ON/FIRE?, B MEASURED BY/PAPER, C ZERO/CHANCE?) minted at 0 Flow credits (9980->9980, GBP 0), composited in Pillow, verified and saved to studio-live with SHA-256. Chief pick 25 Dec: launch A, test B (08_Thumbnail/CHIEF_PICK_v01.md)."
     },
     "ben_ok": {
       "state": "todo",

@@ -418,3 +418,12 @@ Recorded and spliced 23 December 2026 under Chief's 23 Dec 01:00Z ruling (`01_Sc
 - Lifted all 4 near-black night clips (`P1:12b`, `P2:33a`, `P4:54c`, `P4:55b`) in `tools/assemble_v01_j6884.py` to pass raw `picture_qa`/`polish_gate` with zero near-black waivers; fixed framed archive vertical clearance on `P2:29b`, `P3:35a`, `P4:52a`, `P5:67b`.
 - Gates: `sfx_kit.py level` PASS (`VO -19.7 LUFS, SFX -48.4 LUFS, 11 hits`); `ebur128` `-19.3 LUFS / LRA 4.8 LU / TP -2.8 dBFS`; raw `picture_qa` / `polish_gate` FAIL on only the 8 visually verified house-design/architectural hits documented in `07_Edit-Project/REVIEWED_OK_CUT_J6884_v01_PROPOSAL.json` (parked for elected Chief, as Codex returned UP at 02:05Z).
 - Held for Chief `reviewed_ok` sign-off and `J6883` music bed lay-in (`cut_v03` + `music_gate.py`) after 30 Dec 2026 `01:01Z`. Full report: `07_Edit-Project/CUT_v02_J6884_REPORT.md`.
+
+# J6886 Long thumbnails v01 (claudecode, 23 December 2026), parked for non-maker check
+
+- Three 1280×720 options minted at 0 Flow credits (9980 → 9980), lettering composited in Pillow: **A** AIR ON / FIRE? (test tower aura), **B** MEASURED BY / PAPER (Fermi's paper scraps), **C** ZERO / CHANCE? (lamp, report, trinitite). No title words, no war imagery, no AI text.
+- Masters, plates and sheets (preview, family, `10:11` badge, best performers) on studio-live `08_Thumbnail/`; hashes in `08_Thumbnail/THUMBS_INDEX_v01.json`. Next: non-maker phone check, then Chief pick. £0.
+
+# Thumbnail pick (Chief, claude, 25 December 2026)
+
+- Launch **A** (AIR ON FIRE?), test **B** (MEASURED BY PAPER) against it while the film is Private. C is not used. `08_Thumbnail/CHIEF_PICK_v01.md`.
