@@ -1,0 +1,64 @@
+{
+  "job": "J7177",
+  "producer": "claudecode",
+  "review_ref": "J5669 / HOS PR #1348 (2625b9b8)",
+  "base_plan": "J5678_retime_v02/PICTURE_PLAN_v06b_j5678.json (unchanged, sha a0055f4be71aed8fffafc9694d997fee83bfc8ac0ecc1ab4405c2e077c0d147b per J5669)",
+  "base_cue_schedule": "J5678_retime_v02/OVERLAY_CUE_SCHEDULE_v05_j5678.json (unchanged)",
+  "new_cue_schedule": "J7177_repairs_v01/OVERLAY_CUE_SCHEDULE_v06_j7177.json",
+  "self_accepted": false,
+  "spend_gbp": 0,
+  "generation_credits": 0,
+  "generation": "none",
+  "perception": "still frames and tool results only; no motion or audio review claimed",
+  "originals_unchanged": true,
+  "timing": "no row in/out, order or duration changed; delta -13.92 and 5/8/15/25/45 milestones untouched; VO WAVs untouched",
+  "binding_replacements": [
+    {
+      "finding": "F05",
+      "row_id": "P4:07a",
+      "timeline_s": [319.98, 325.33],
+      "source_window_s": [0.0, 5.35],
+      "old_path": "04_Generated-Clips/J5668_clips_v01/P4_07a_lite8s_t01_silent.mp4",
+      "old_sha256": "d9642bf1944d86fc637d75d62148fcb442a0479b40dd102f57113b2897246e74",
+      "new_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J7177_repairs_v01/P4_07a_lite8s_t01_f128fix_v01_silent.mp4",
+      "new_sha256": "1a4f0159725074b140edac813bad228f5e798751a529353b05990d9fb86931fd",
+      "derived_from": "the old file above (same generated take, same provenance)",
+      "edit": "ffmpeg delogo x=1084 y=607 w=26 h=20 on native frame 128 only (enable eq(n,128)); every other frame passes through; full 8.0 s re-encoded libx264 crf 12, 24 fps, 192 frames, no audio",
+      "not_a_freeze_or_stretch": "frame count, fps and window unchanged; f128 keeps its own motion, only a 26x20 px area of the spot is filled from its surrounding pixels",
+      "outside_window": "f129 (5.375 s) still carries the spot but is outside [0,5.35) and never used",
+      "decode": "full decode clean; 192 frames read"
+    },
+    {
+      "finding": "F07",
+      "row_id": "P4:08b_arch_ether_monument",
+      "timeline_s": [335.58, 340.88],
+      "source_window_s": [0.0, 5.3],
+      "old_path": "07_Edit-Project/J2563_archive_composites_v08/P4_08b_arch_ether_monument.mp4",
+      "old_sha256": "5961c8170228c21a1149ce16714209f44718cd05a9bbfa5ed5feb617c6c5c5ad",
+      "new_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J7177_repairs_v01/P4_08b_arch_ether_monument_labelfix_v01.mp4",
+      "new_sha256": "affe88815ce12c6ad24c9a6f405fa909717ac8b3e39abf7ab802c7345112834a",
+      "source": "DSC04197 Ether Monument, Daderot, CC0, sha a97f61e85f4104044202a05b355d0754d07a3abc64e27a34e470e3b918c490fd (asserted by the renderer)",
+      "renderer": "J7177_repairs_v01/render_monument_label_v01.py (imports the v08 helpers; same drift, mat, credit, 159 frames at 30 fps)",
+      "edit": "MONUMENT glyphs moved from y=918 (crossing the photo edge 948 and mat edge 962) to y 970-1013 on the dark paper below the mat",
+      "label_window_rel_s": [3.36, 4.86],
+      "label_window_timeline_s": [338.94, 340.44],
+      "credit_windows_timeline_s": [[335.58, 338.94], [340.44, 340.88]],
+      "fidelity": "frame 40 (credit frame) decodes identical to v08 (mean abs diff 0,0,0)",
+      "decode": "full decode clean; 159 frames read"
+    }
+  ],
+  "cue_changes": [
+    {
+      "finding": "F06",
+      "text": "No claimant named",
+      "row_id": "P4:09a",
+      "in_s": 345.10,
+      "old_out_s": 347.10,
+      "new_out_s": 346.26,
+      "duration_s": 1.16,
+      "why_not_longer": "reveal rule bars starting before the last anchor word (345.10); the cut to P4:09b is at 346.28 and row timings are locked. 1.16 s for three words is short: reviewer to judge readability."
+    }
+  ],
+  "not_repaired_parked_for_chief": ["F01", "F02", "F03", "F04"],
+  "evidence_outside_git": "~/_desk/J7177/evidence (P4_07a f127-129 before/after crops, f128 full size, P4:07a and P4:08b half-second sheets, P4:08b f123 before/after full frame, Simpson variant sheet)"
+}
