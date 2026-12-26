@@ -1,0 +1,651 @@
+{
+  "reviewer": "codex",
+  "independent_of_media_production": true,
+  "overall": "FIX",
+  "rows": [
+    {
+      "original_row_id": "P1:04a",
+      "verdict": "KEEP_SUPERSESSION_ONLY",
+      "original_sha256": "7df2eb61ab842fcb9f118d1f78d8bb39cbb150d8ae8e8f311690bbc8295b66fd",
+      "note": "Old row retired under J5663; original untouched. This does not accept the new opening, which has F01/F02. Old P1:07b is not the new same-named row."
+    },
+    {
+      "original_row_id": "P1:05b",
+      "verdict": "KEEP_SUPERSESSION_ONLY",
+      "original_sha256": "ec0a1118846ab55126ca56aae3602ad07f9af410b65e69ca68fa33635c8c5582",
+      "note": "Old row retired under J5663; original untouched. This does not accept the new opening, which has F01/F02. Old P1:07b is not the new same-named row."
+    },
+    {
+      "original_row_id": "P1:06a",
+      "verdict": "KEEP_SUPERSESSION_ONLY",
+      "original_sha256": "f6a05104ae65ed7529b27ea9a0ebde03dfb30d46fe6609105815f849fe4b299a",
+      "note": "Old row retired under J5663; original untouched. This does not accept the new opening, which has F01/F02. Old P1:07b is not the new same-named row."
+    },
+    {
+      "original_row_id": "P1:07b",
+      "verdict": "KEEP_SUPERSESSION_ONLY",
+      "original_sha256": "cc93e42ac7599c1d9fdd5c68077deec4ed7cd115cd95ab120e90b7577e4d3fb5",
+      "note": "Old row retired under J5663; original untouched. This does not accept the new opening, which has F01/F02. Old P1:07b is not the new same-named row."
+    },
+    {
+      "original_row_id": "P1:09a",
+      "verdict": "KEEP_SUPERSESSION_ONLY",
+      "original_sha256": "437dcae826b2d7746dc8634f8ce15d00f06db9ee7fe9165370722bc86fe40b3c",
+      "note": "Old row retired under J5663; original untouched. This does not accept the new opening, which has F01/F02. Old P1:07b is not the new same-named row."
+    },
+    {
+      "original_row_id": "P1:09c",
+      "verdict": "KEEP_SUPERSESSION_ONLY",
+      "original_sha256": "97064b912a53b9a36e0f33c12cfba7219c75d1aa59ece701ae38ac5e16dffebd",
+      "note": "Old row retired under J5663; original untouched. This does not accept the new opening, which has F01/F02. Old P1:07b is not the new same-named row."
+    },
+    {
+      "row_id": "P2:08a",
+      "verdict": "KEEP",
+      "fix_ids": [],
+      "sha256": "8d30a99890cb0e39cafda885e256cf3b74322767eab7cfa4706339c4c20d01a5",
+      "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_clips_v01/P2_08a_lite8s_t02_silent.mp4",
+      "source_window_s": [
+        0.0,
+        7.6
+      ],
+      "timeline_s": [
+        140.98,
+        148.58
+      ],
+      "note": "Unlabelled bottle; stable cloth/patient arrangement in samples.",
+      "basis": "Half-second sheet, full-resolution midpoint, file/decode/frame checks; stills/tools only. No film-stage approval."
+    },
+    {
+      "row_id": "P2:10a",
+      "verdict": "KEEP",
+      "fix_ids": [],
+      "sha256": "5df274c241216217bfedcda9374b178061a917d77220e6141e39064a2da3fe2f",
+      "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_clips_v01/P2_10a_lite8s_t01_silent.mp4",
+      "source_window_s": [
+        0.0,
+        2.53
+      ],
+      "timeline_s": [
+        159.21,
+        161.74
+      ],
+      "note": "No pseudo-writing observed in sampled books/desk.",
+      "basis": "Half-second sheet, full-resolution midpoint, file/decode/frame checks; stills/tools only. No film-stage approval."
+    },
+    {
+      "row_id": "P3:03a",
+      "verdict": "KEEP",
+      "fix_ids": [],
+      "sha256": "c8af8c4172411861d098bce8f97ed16020c0913d00028468256a7a26320244cf",
+      "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_clips_v01/P3_03a_lite8s_t01_silent.mp4",
+      "source_window_s": [
+        0.0,
+        5.9
+      ],
+      "timeline_s": [
+        170.68,
+        176.58
+      ],
+      "note": "Wells and Riggs distinguishable; period coat and bag.",
+      "basis": "Half-second sheet, full-resolution midpoint, file/decode/frame checks; stills/tools only. No film-stage approval."
+    },
+    {
+      "row_id": "P3:03b",
+      "verdict": "KEEP",
+      "fix_ids": [],
+      "sha256": "3fa565c748259adecff924a6ce6e569a23fcb7e84324d1c581379047695bbc4c",
+      "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_clips_v01/P3_03b_lite8s_t02_silent.mp4",
+      "source_window_s": [
+        0.0,
+        4.58
+      ],
+      "timeline_s": [
+        176.58,
+        181.16
+      ],
+      "note": "Consistent Wells; no visible lettering or morph in samples.",
+      "basis": "Half-second sheet, full-resolution midpoint, file/decode/frame checks; stills/tools only. No film-stage approval."
+    },
+    {
+      "row_id": "P3:04b",
+      "verdict": "KEEP",
+      "fix_ids": [],
+      "sha256": "3c67b8371d8bb7347cf41f76dd4f0bf69ec31be388712a2543a11c9728971f36",
+      "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_step3_still_pushes_v01/P3_04b_stillpush_2cut_v01_silent.mp4",
+      "source_window_s": [
+        0.0,
+        7.96
+      ],
+      "timeline_s": [
+        188.82,
+        196.78
+      ],
+      "note": "239 frames at 30 fps cover 7.96 s; Wells/bag and audience cutaway. Empty chair is not evidence of patient reaction; use only as illustrative audience response.",
+      "basis": "Half-second sheet, full-resolution midpoint, file/decode/frame checks; stills/tools only. No film-stage approval."
+    },
+    {
+      "row_id": "P3:05a",
+      "verdict": "KEEP",
+      "fix_ids": [],
+      "sha256": "70abde31eb17f263ba8537fc6d813d019bfa13842235aa7347bcf3b572b68fd2",
+      "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_clips_v01/P3_05a_lite8s_t01_silent.mp4",
+      "source_window_s": [
+        0.0,
+        8.0
+      ],
+      "timeline_s": [
+        196.78,
+        204.78
+      ],
+      "note": "192 frames at 24 fps cover full 8 s; chinstrap Morton reference consistent.",
+      "basis": "Half-second sheet, full-resolution midpoint, file/decode/frame checks; stills/tools only. No film-stage approval."
+    },
+    {
+      "row_id": "P3:06a",
+      "verdict": "KEEP",
+      "fix_ids": [],
+      "sha256": "7730ddca3a27cef4759b082dd3911869e8b666ba73f140120224f4927da5813f",
+      "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_clips_v01/P3_06a_lite8s_t01_silent.mp4",
+      "source_window_s": [
+        0.0,
+        5.21
+      ],
+      "timeline_s": [
+        212.76,
+        217.97
+      ],
+      "note": "Consecutive native frames 54-72 (2.25-3.00 s), including f62/f63 around former 2.605 s issue, show no abrupt identity/composition switch. No native-motion claim.",
+      "basis": "Half-second sheet, full-resolution midpoint, file/decode/frame checks; stills/tools only. No film-stage approval."
+    },
+    {
+      "row_id": "P3:06b",
+      "verdict": "KEEP",
+      "fix_ids": [],
+      "sha256": "431fcb037063cd7e231095ddb9df9d4e1f5e2aa712e8d143dd94e1a276fdee7b",
+      "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_step3_still_pushes_v01/P3_06b_stillpush_2cut_v01_silent.mp4",
+      "source_window_s": [
+        0.0,
+        7.08
+      ],
+      "timeline_s": [
+        217.97,
+        225.05
+      ],
+      "note": "Adult Abbott/open pale shirt/upright red chair and correct Morton; illustrative still-push route.",
+      "basis": "Half-second sheet, full-resolution midpoint, file/decode/frame checks; stills/tools only. No film-stage approval."
+    },
+    {
+      "row_id": "P3:07a",
+      "verdict": "KEEP",
+      "fix_ids": [],
+      "sha256": "18b765101d8ced9953fcd2e5a22ece174fa7fcfd3c6871d7424306bb762f1ed4",
+      "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_step3_still_pushes_v01/P3_07a_stillpush_2cut_v01_silent.mp4",
+      "source_window_s": [
+        0.0,
+        5.11
+      ],
+      "timeline_s": [
+        225.05,
+        230.16
+      ],
+      "note": "Adult Abbott remains consistent; no child replacement.",
+      "basis": "Half-second sheet, full-resolution midpoint, file/decode/frame checks; stills/tools only. No film-stage approval."
+    },
+    {
+      "row_id": "P3:08a",
+      "verdict": "KEEP",
+      "fix_ids": [],
+      "sha256": "0e4da6d4910f694b8bbf5be81dc5dbde8b6c57183e0aadb2ce562d1669519681",
+      "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_clips_v01/P3_08a_lite8s_t01_silent.mp4",
+      "source_window_s": [
+        0.0,
+        6.78
+      ],
+      "timeline_s": [
+        230.16,
+        236.94
+      ],
+      "note": "Neck procedure and upright red chair consistent; no bed substitution.",
+      "basis": "Half-second sheet, full-resolution midpoint, file/decode/frame checks; stills/tools only. No film-stage approval."
+    },
+    {
+      "row_id": "P3:08b",
+      "verdict": "KEEP",
+      "fix_ids": [],
+      "sha256": "7bafca494ba0959b3207063ff1d5d7df35edcc8f44373af4eaa9f8082c0e4a44",
+      "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_clips_v01/P3_08b_lite8s_t01_silent.mp4",
+      "source_window_s": [
+        0.0,
+        7.64
+      ],
+      "timeline_s": [
+        236.94,
+        244.58
+      ],
+      "note": "Audience cutaway; no fabricated bed/patient continuity in this view.",
+      "basis": "Half-second sheet, full-resolution midpoint, file/decode/frame checks; stills/tools only. No film-stage approval."
+    },
+    {
+      "row_id": "P3:10a",
+      "verdict": "KEEP",
+      "fix_ids": [],
+      "sha256": "5724e08f3405dcd5674dbb3d7f2ddf39ac1aed3a3c70a6024248a9ad7bd7c3c8",
+      "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_clips_v01/P3_10a_lite8s_t01_silent.mp4",
+      "source_window_s": [
+        0.0,
+        7.91
+      ],
+      "timeline_s": [
+        250.05,
+        257.96
+      ],
+      "note": "Exterior remains stable in half-second samples.",
+      "basis": "Half-second sheet, full-resolution midpoint, file/decode/frame checks; stills/tools only. No film-stage approval."
+    },
+    {
+      "row_id": "P4:02b",
+      "verdict": "KEEP",
+      "fix_ids": [],
+      "sha256": "e88a2cef506e07f5708b0ca704930e890e15a90467ed19cb05cd6df194e056b3",
+      "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_clips_v01/P4_02b_lite8s_t01_silent.mp4",
+      "source_window_s": [
+        0.0,
+        4.5
+      ],
+      "timeline_s": [
+        267.44,
+        271.94
+      ],
+      "note": "No generated writing observed on the inspected paperwork.",
+      "basis": "Half-second sheet, full-resolution midpoint, file/decode/frame checks; stills/tools only. No film-stage approval."
+    },
+    {
+      "row_id": "P4:03b",
+      "verdict": "KEEP",
+      "fix_ids": [],
+      "sha256": "4877303ac867d681374f781034c3294fc65e4c02d38345d858d2d3eb9b968aa6",
+      "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_step3_still_pushes_v01/P4_03b_stillpush_2cut_v01_silent.mp4",
+      "source_window_s": [
+        0.0,
+        6.92
+      ],
+      "timeline_s": [
+        276.66,
+        283.58
+      ],
+      "note": "Bottle/clear-air still-push; no visible smoke in samples.",
+      "basis": "Half-second sheet, full-resolution midpoint, file/decode/frame checks; stills/tools only. No film-stage approval."
+    },
+    {
+      "row_id": "P4:04a",
+      "verdict": "KEEP",
+      "fix_ids": [],
+      "sha256": "917f1a73ceb85d8cd8c2b4406b4e72699dd2cb12d3e4902f38ce7c949fc465ed",
+      "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_clips_v01/P4_04a_lite8s_t01_silent.mp4",
+      "source_window_s": [
+        0.0,
+        7.3
+      ],
+      "timeline_s": [
+        283.58,
+        290.88
+      ],
+      "note": "Holmes at desk; no generated lettering observed.",
+      "basis": "Half-second sheet, full-resolution midpoint, file/decode/frame checks; stills/tools only. No film-stage approval."
+    },
+    {
+      "row_id": "P4:04b",
+      "verdict": "KEEP",
+      "fix_ids": [],
+      "sha256": "7f54533a3e830bf51c9f2592d6926770b4428fb82c32e6c8538a28cd12d934e3",
+      "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_clips_v01/P4_04b_lite8s_t01_silent.mp4",
+      "source_window_s": [
+        0.0,
+        4.4
+      ],
+      "timeline_s": [
+        290.88,
+        295.28
+      ],
+      "note": "Blank paper and quill; no invented readable letter.",
+      "basis": "Half-second sheet, full-resolution midpoint, file/decode/frame checks; stills/tools only. No film-stage approval."
+    },
+    {
+      "row_id": "P4:05a",
+      "verdict": "KEEP",
+      "fix_ids": [],
+      "sha256": "56c4c224afb17d90104c6ac04f677fdfc2d25e360265760a215442772bef62f0",
+      "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_clips_v01/P4_05a_lite8s_t01_silent.mp4",
+      "source_window_s": [
+        0.0,
+        5.0
+      ],
+      "timeline_s": [
+        300.58,
+        305.58
+      ],
+      "note": "Generated paperwork remains blank.",
+      "basis": "Half-second sheet, full-resolution midpoint, file/decode/frame checks; stills/tools only. No film-stage approval."
+    },
+    {
+      "row_id": "P4:05b",
+      "verdict": "KEEP",
+      "fix_ids": [],
+      "sha256": "f8f9dc99edf69455a159f5006c65e3c9498bfb7526a82849babf23dab9f37329",
+      "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_step3_still_pushes_v01/P4_05b_stillpush_2cut_v01_silent.mp4",
+      "source_window_s": [
+        0.0,
+        7.44
+      ],
+      "timeline_s": [
+        305.58,
+        313.02
+      ],
+      "note": "Jackson consistent with referenced reconstruction.",
+      "basis": "Half-second sheet, full-resolution midpoint, file/decode/frame checks; stills/tools only. No film-stage approval."
+    },
+    {
+      "row_id": "P4:07a",
+      "verdict": "FIX",
+      "fix_ids": [
+        "F05"
+      ],
+      "sha256": "d9642bf1944d86fc637d75d62148fcb442a0479b40dd102f57113b2897246e74",
+      "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_clips_v01/P4_07a_lite8s_t01_silent.mp4",
+      "source_window_s": [
+        0.0,
+        5.35
+      ],
+      "timeline_s": [
+        319.98,
+        325.33
+      ],
+      "note": "See identified FIX; original fault and integrated continuity both considered.",
+      "basis": "Half-second sheet, full-resolution midpoint, file/decode/frame checks; stills/tools only. No film-stage approval."
+    },
+    {
+      "row_id": "P4:07b",
+      "verdict": "KEEP",
+      "fix_ids": [],
+      "sha256": "750175f19e63a4640984c5a60898c007556a22fcc35f687c524f1c61050faf71",
+      "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_clips_v01/P4_07b_lite8s_t01_silent.mp4",
+      "source_window_s": [
+        0.0,
+        3.19
+      ],
+      "timeline_s": [
+        325.33,
+        328.52
+      ],
+      "note": "Books/desk stable in sampled window.",
+      "basis": "Half-second sheet, full-resolution midpoint, file/decode/frame checks; stills/tools only. No film-stage approval."
+    },
+    {
+      "row_id": "P4:08a",
+      "verdict": "FIX",
+      "fix_ids": [
+        "F04"
+      ],
+      "sha256": "79dd1614ed926e70e105f51be79a8c23f1d4807c9e4db40b96594aec2f7e9de4",
+      "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_clips_v01/P4_08a_lite8s_t01_silent.mp4",
+      "source_window_s": [
+        0.0,
+        7.06
+      ],
+      "timeline_s": [
+        328.52,
+        335.58
+      ],
+      "note": "See identified FIX; original fault and integrated continuity both considered.",
+      "basis": "Half-second sheet, full-resolution midpoint, file/decode/frame checks; stills/tools only. No film-stage approval."
+    },
+    {
+      "row_id": "P4:09a",
+      "verdict": "KEEP",
+      "fix_ids": [],
+      "sha256": "3550a363c934f27879a04cc221bfcf4cd18db63843cf147efe2e843da5ec1033",
+      "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_clips_v01/P4_09a_lite8s_t01_silent.mp4",
+      "source_window_s": [
+        0.0,
+        5.4
+      ],
+      "timeline_s": [
+        340.88,
+        346.28
+      ],
+      "note": "Top sculpture cutaway avoids the old invented relief. Accepted only as illustration, not visual proof of the monument inscriptions; F06 still fixes its cue. Wide architecture remains F04.",
+      "basis": "Half-second sheet, full-resolution midpoint, file/decode/frame checks; stills/tools only. No film-stage approval."
+    },
+    {
+      "row_id": "P4:09b",
+      "verdict": "KEEP",
+      "fix_ids": [],
+      "sha256": "7986132ebdb5fefebfdcc105a76e75f16a00ba69bc393236aac5a2a606ef185e",
+      "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_clips_v01/P4_09b_lite8s_t01_silent.mp4",
+      "source_window_s": [
+        0.0,
+        6.06
+      ],
+      "timeline_s": [
+        346.28,
+        352.34
+      ],
+      "note": "Later Liston and Squire apparatus consistent; cue spill is F06.",
+      "basis": "Half-second sheet, full-resolution midpoint, file/decode/frame checks; stills/tools only. No film-stage approval."
+    },
+    {
+      "row_id": "P5:02a",
+      "verdict": "KEEP",
+      "fix_ids": [],
+      "sha256": "643af5610c572d87eb3294e5fd5872294bd205526a322453ab4a123a7ce2949a",
+      "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_clips_v01/P5_02a_omni12_5s_omni_t01_silent.mp4",
+      "source_window_s": [
+        0.0,
+        3.77
+      ],
+      "timeline_s": [
+        357.11,
+        360.88
+      ],
+      "note": "Liston/Squire/adult patient remain identifiable.",
+      "basis": "Half-second sheet, full-resolution midpoint, file/decode/frame checks; stills/tools only. No film-stage approval."
+    },
+    {
+      "row_id": "P5:02b",
+      "verdict": "KEEP",
+      "fix_ids": [],
+      "sha256": "d4650b388cf77e8129472da82813dbf70c5c7c178feb7ad6620ea971e6b1ee3d",
+      "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_step3_still_pushes_v01/P5_02b_stillpush_2cut_v01_silent.mp4",
+      "source_window_s": [
+        0.0,
+        5.04
+      ],
+      "timeline_s": [
+        360.88,
+        365.92
+      ],
+      "note": "Period coats and stable surgery composition in samples.",
+      "basis": "Half-second sheet, full-resolution midpoint, file/decode/frame checks; stills/tools only. No film-stage approval."
+    },
+    {
+      "row_id": "P5:03b",
+      "verdict": "KEEP",
+      "fix_ids": [],
+      "sha256": "27293c402f046708fdab352956acc9c02f35069a15c2400910ce6553d5e7f9ba",
+      "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_step3_still_pushes_v01/P5_03b_stillpush_2cut_v01_silent.mp4",
+      "source_window_s": [
+        0.0,
+        7.4
+      ],
+      "timeline_s": [
+        373.88,
+        381.28
+      ],
+      "note": "Later Liston consistent with approved high forehead/dark cravat.",
+      "basis": "Half-second sheet, full-resolution midpoint, file/decode/frame checks; stills/tools only. No film-stage approval."
+    },
+    {
+      "row_id": "P5:04b",
+      "verdict": "FIX",
+      "fix_ids": [
+        "F03"
+      ],
+      "sha256": "74ac61706df0133ccd5f3290797db70b529618708e6f58de39047a725024d142",
+      "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_step3_still_pushes_v01/P5_04b_stillpush_2cut_v01_silent.mp4",
+      "source_window_s": [
+        0.0,
+        7.54
+      ],
+      "timeline_s": [
+        388.04,
+        395.58
+      ],
+      "note": "See identified FIX; original fault and integrated continuity both considered.",
+      "basis": "Half-second sheet, full-resolution midpoint, file/decode/frame checks; stills/tools only. No film-stage approval."
+    },
+    {
+      "row_id": "P5:05a",
+      "verdict": "FIX",
+      "fix_ids": [
+        "F03"
+      ],
+      "sha256": "033dd381c5f79566b91a8200a89ad6ab96491a1c27f63c1b62daab07902146eb",
+      "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_clips_v01/P5_05a_lite8s_t01_silent.mp4",
+      "source_window_s": [
+        0.0,
+        5.98
+      ],
+      "timeline_s": [
+        395.58,
+        401.56
+      ],
+      "note": "See identified FIX; original fault and integrated continuity both considered.",
+      "basis": "Half-second sheet, full-resolution midpoint, file/decode/frame checks; stills/tools only. No film-stage approval."
+    },
+    {
+      "row_id": "P5:05b",
+      "verdict": "FIX",
+      "fix_ids": [
+        "F03"
+      ],
+      "sha256": "e933016e47191b5f95dc272e3ff76ef76f4c734b22cbbf739d668ad0bc94620d",
+      "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_clips_v01/P5_05b_lite8s_t01_silent.mp4",
+      "source_window_s": [
+        0.0,
+        5.02
+      ],
+      "timeline_s": [
+        401.56,
+        406.58
+      ],
+      "note": "See identified FIX; original fault and integrated continuity both considered.",
+      "basis": "Half-second sheet, full-resolution midpoint, file/decode/frame checks; stills/tools only. No film-stage approval."
+    },
+    {
+      "row_id": "P5:07b",
+      "verdict": "KEEP",
+      "fix_ids": [],
+      "sha256": "4101e67b4c61cb2dfb356e0aab0af7eab51d9a2f9127e43039063f17d109f944",
+      "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_step3_still_pushes_v01/P5_07b_stillpush_2cut_v01_silent.mp4",
+      "source_window_s": [
+        0.0,
+        6.54
+      ],
+      "timeline_s": [
+        423.68,
+        430.22
+      ],
+      "note": "Cylindrical inhaler/tube/mask arrangement, no smoke seen.",
+      "basis": "Half-second sheet, full-resolution midpoint, file/decode/frame checks; stills/tools only. No film-stage approval."
+    },
+    {
+      "row_id": "P5:09a",
+      "verdict": "KEEP",
+      "fix_ids": [],
+      "sha256": "0b1f390ca6f5665b2d2fbfd0621f7ebf30c56bac4c6fb73c67ffd84ffbb83a3b",
+      "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_clips_v01/P5_09a_omni12_8s_omni_t01_silent.mp4",
+      "source_window_s": [
+        0.0,
+        6.7
+      ],
+      "timeline_s": [
+        437.88,
+        444.58
+      ],
+      "note": "One float per tube; no stacked balls in inspected full-size frame.",
+      "basis": "Half-second sheet, full-resolution midpoint, file/decode/frame checks; stills/tools only. No film-stage approval."
+    },
+    {
+      "row_id": "P5:15a",
+      "verdict": "KEEP",
+      "fix_ids": [],
+      "sha256": "1414b46bbedebd64dc3dfa2dda3bd1e22d7adeaa743378d9b5bfeee9da5d338b",
+      "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_step3_still_pushes_v01/P5_15a_stillpush_2cut_v01_silent.mp4",
+      "source_window_s": [
+        0.0,
+        7.7
+      ],
+      "timeline_s": [
+        502.58,
+        510.28
+      ],
+      "note": "Carbolic apparatus and microscope stable; no visible invented lettering or smoke.",
+      "basis": "Half-second sheet, full-resolution midpoint, file/decode/frame checks; stills/tools only. No film-stage approval."
+    }
+  ],
+  "fixes": {
+    "F01": {
+      "rows": [
+        "P1:01"
+      ],
+      "finding": "Opening Morton has a moustache and short slick hair; Abbott wears a jacket and rests against a brown headrest. P1:07b and P3:06b show the chosen chinstrap/bare-upper-lip Morton and pale open-shirt Abbott in the red upright chair. Historical per-row KEEP does not resolve this integrated continuity failure.",
+      "repair": "Select an already cleared consistent answer-image source covering the entire 4.20 s without stretching; preserve recognisable apparatus/patient by 5 s. No generation authorized."
+    },
+    "F02": {
+      "rows": [
+        "P1:06"
+      ],
+      "finding": "Opening Liston has a full grey swept-back hairline and white cravat; the approved later Liston has a high balding forehead and dark cravat. The WHO card explicitly identifies the opening man as Liston.",
+      "repair": "Use a consistent cleared depiction for this exact window, retaining the spoken speed/Liston explanation. Preserve the approved later character."
+    },
+    "F03": {
+      "rows": [
+        "P5:04b",
+        "P5:05a",
+        "P5:05b"
+      ],
+      "finding": "Simpson changes from black bow tie and bare chin centre in P5:04b to white cravat and a continuous chin beard in P5:05a/b. These are the same evening; the facts specification requires identical character/costume and bare chin centre.",
+      "repair": "Reconcile all three exact windows to one previously approved reference and return for independent stills/tools review. Do not silently promote the chin-bearded variant or authorize new generation."
+    },
+    "F04": {
+      "rows": [
+        "P4:08a"
+      ],
+      "finding": "The wide reconstruction shows the two-figure group on a short plain column/plinth; the actual Gothic fountain die, pointed arches and basin are absent. This contradicts the final facts specification even though the solitary-statue error was fixed.",
+      "repair": "Use a faithful cleared view, or an explicitly approved tighter composition that does not invent the base. No new source spending or generation authorized."
+    },
+    "F05": {
+      "rows": [
+        "P4:07a"
+      ],
+      "finding": "Native frame 128 at 5.333333 s contains a conspicuous magenta spot on the lower-right paper (around x1096,y618 in 1280x720). It is inside source [0,5.35); f129 is outside, but f128 is not. Consecutive f125-130 inspected.",
+      "repair": "Remove the defective final used frame with a newly reviewed exact-window edit that preserves duration, source provenance and word-safe boundaries; no unrecorded freeze or stretch."
+    },
+    "F06": {
+      "rows": [
+        "P4:09a",
+        "P4:09b"
+      ],
+      "finding": "No claimant named runs 345.10-347.10, across the 346.28 cut to Liston and his apparatus. The last 0.82 s incorrectly labels the unrelated London setup.",
+      "repair": "Keep the label on the monument shot only and preserve a readable duration aligned with the spoken line; recheck adjacent credit/label events."
+    },
+    "F07": {
+      "rows": [
+        "P4:08b_arch_ether_monument"
+      ],
+      "finding": "MONUMENT at 338.94-340.44 straddles the cream photograph border, reducing readability. Full-size composite at 339.69 confirms it.",
+      "repair": "Place the single label wholly in a clear margin or provide appropriate backing; retain nonoverlapping archive credit events."
+    }
+  }
+}
