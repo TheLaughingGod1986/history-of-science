@@ -3,7 +3,7 @@
   "title": "Anesthesia: The Day Surgery Stopped Hurting",
   "air": "2027-02-11",
   "ready_by": "2026-12-06",
-  "summary": "17 December planned air remains gated by Ben and all checks. J4643 published FIX review covers all 93 rows; no complete picture acceptance. J5661 scopes 38 generated-scene corrections including P5:04b; J5662 repairs graphics/credits; J5663 resolves opening milestones. Locked narration and J2659 timing/source overrides preserved. No new generation authorized by J5661. J5675 replacement opening script v06 locked; J5676 bounded recording and J5677 acceptance still pending.",
+  "summary": "J5669 independent stills/tools review of published v06b returns FIX: opening and Simpson continuity, monument architecture, one used-frame artifact and two caption placements. File hashes, retime and unchanged narration tail verified. J4643/J4644 remain held; no picture PASS.",
   "stages": {
     "topic": {
       "state": "done",
@@ -53,11 +53,11 @@
       "ruling": "VO PASS J4170 (Gemini audio_input listening); evidence HOS PR #842 merged 3 Dec."
     },
     "picture": {
-      "state": "doing",
+      "state": "blocked",
       "due": "2026-12-08",
-      "owner": "Claude",
-      "note": "J4642 63/63 remaining plates complete (10 Dec 00:49-02:50Z, detached tmux J4642-flow started by claudecode, monitored/archived by gemini, 13/13 batches exit=0, 828/828 remaining cr, bal 22442->21614, 886/886 whole-film total, SharedFlowAccounting settled: unposted=0, remaining_reservations=0, liability=0, pending=False, OWB ledger HOS:011=886.0; manifest J4642_REMAINING_COMPLETE_v01.json sha256 32b5fc5c): 36 Veo 3.1 - Lite (180 cr) + 27 Omni 1.2 Flash 720p (648 cr), all 63 MP4s (1280x720, 0 audio, decode_ok=true), receipts, and 0.5s sheets archived on studio-live under hybrid_v01/ strictly PENDING_REVIEW (keep=false). 4 pilot plates KEEP (J5262) and 26 free rows preserved. J4643 published FIX audit (PR1032) does not accept the combined set: J5661 scopes 38 scene rows, including P5:04b vapour; J5662 owns graphics/credits and J5663 opening. Original pilot approvals remain historical; no repair or combined-set PASS.",
-      "waiting": "Facts, bounded scene corrections, graphics/credit reconciliation and opening decision, then independent exact-window acceptance before J4643 closes. J4644 remains dependency-held.",
+      "owner": "codex",
+      "note": "J5669_review_v01 records all 38 scope dispositions, 89 source checks and 76 combined cue samples. Seven integrated fixes remain; row KEEP is bounded stills/tools advice, not stage acceptance.",
+      "waiting": "Publish the independent FIX report, scope correction work from F01-F07, then repeat independent exact-window and combined-cue acceptance before J4643/J4644.",
       "since": "2026-12-10",
       "underway": false,
       "steps": [
@@ -72,7 +72,7 @@
       "note": "J4636 retains J2659 timing, locked VO and source overrides; dedicated closing plate; final render must contain no slates.",
       "owner": "codex",
       "underway": false,
-      "waiting": "J4643 remains blocked until corrected exact windows and final combined text/credit cues are independently accepted; scope/publication completion alone never releases J4644."
+      "waiting": "J5669 v01 returns FIX. J4643 and J4644 remain held until a repaired set receives independent acceptance and Chief release."
     },
     "thumbnails": {
       "state": "todo",
