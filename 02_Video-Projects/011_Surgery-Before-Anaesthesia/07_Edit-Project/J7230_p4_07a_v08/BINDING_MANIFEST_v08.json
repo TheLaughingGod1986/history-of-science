@@ -1,0 +1,72 @@
+{
+  "job": "J7230",
+  "version": "v08",
+  "producer": "claudecode",
+  "self_accepted": false,
+  "ruling": "Chief (claude, 27 Dec 2026) on J7189 F05 FIX (HOS PR #1360): source 0-4.95 s of the same cropped clip, slowed ~8% to 5.35 s with motion-compensated in-between frames; no paint patch, freeze or new generation",
+  "supersedes": "J7177_repairs_v07/BINDING_MANIFEST_v07.json F05 entry for P4:07a (sha 019d04e9...3eae2) only; every other row binding unchanged, including J7243 v02 (HOS PR #1369) for P1:06, P5:05a, P5:05b",
+  "base_plan": {
+    "path": "J5678_retime_v02/PICTURE_PLAN_v06b_j5678.json",
+    "sha256": "a0055f4be71aed8fffafc9694d997fee83bfc8ac0ecc1ab4405c2e077c0d147b",
+    "changed": false
+  },
+  "bindings": [
+    {
+      "finding": "F05",
+      "row_id": "P4:07a",
+      "timeline_s": [
+        319.98,
+        325.33
+      ],
+      "duration_s": 5.35,
+      "cfr_grid": {
+        "fps": 30,
+        "in_frame": 9599,
+        "out_frame_exclusive": 9760,
+        "frames_on_grid": 161,
+        "note": "319.98*30=9599.4 -> 9599; 325.33*30=9759.9 -> 9760"
+      },
+      "old_path": "02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J7177_repairs_v07/P4_07a_lite8s_t01_crop1080x608_v07_silent.mp4",
+      "old_sha256": "019d04e9655d6df3adbb663860346aafe54d9dccc604c9e1ad9256165943eae2",
+      "new_path": "02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J7177_repairs_v07/P4_07a_slow0p925_mci_v08_silent.mp4",
+      "new_sha256": "e13d5503843ab5cf3f5745d40c139f605cc8728a23ab55522a3c35962527b579",
+      "probe": {
+        "width": 1920,
+        "height": 1080,
+        "fps_raw": "30/1",
+        "frames": 161,
+        "duration_s": 5.3667,
+        "audio_streams": 0,
+        "bytes": 7623614
+      },
+      "decode_ok": true,
+      "source_used": "old_path native 24 fps frames f0-f119 (0-4.958 s, the clean span per J7189); f120 onward (the 5.000-5.250 s blue/red flicker) never enters the filter",
+      "time_map": "output t (s) = source t x 5.35/4.95 (x1.0808, 7.5% slower); last kept output frame 160 at 5.3333 s maps to source 4.935 s, inside 0-4.95 s",
+      "edit": "render_v08.sh: ffmpeg trim f0-119, tpad 3 clone (filter tail only, never reached by kept frames), setpts x5.35/4.95, minterpolate fps=30 mi_mode=mci mc_mode=aobmc me_mode=bidir vsbmc=1 scd=none, first 161 frames, libx264 crf 12, no audio; colour tags carried from v07; no paint, crop change, freeze, blur or generation",
+      "frame_check": {
+        "script": "check_v08.py",
+        "result": "evidence/CHECKS_v08.json",
+        "identical_consecutive_pairs": 0,
+        "consecutive_mad_min_median_max": [
+          2.1666,
+          2.9764,
+          3.7696
+        ],
+        "max_mean_rgb_step": 0.7776,
+        "glitch_box_x1380_1410_y745_765": {
+          "max_mag_range": [
+            1.5,
+            15.5
+          ],
+          "max_mag_frame_jump": 5.0,
+          "max_r_g_frame_jump": 5
+        },
+        "control_v07_f0_128": "evidence/CONTROL_v07_f0_128.json: same script catches the old flicker (box mag jump 29, r-g jump 52 at f120-f121)"
+      },
+      "review_status": "PENDING_NON_MAKER_J7231"
+    }
+  ],
+  "credits_spent": 0,
+  "spend_gbp": 0,
+  "perception": "producer used still frames and tool measurements only; no motion review claimed"
+}
