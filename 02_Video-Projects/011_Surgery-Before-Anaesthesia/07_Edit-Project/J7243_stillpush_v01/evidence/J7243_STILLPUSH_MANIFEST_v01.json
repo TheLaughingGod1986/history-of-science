@@ -1,5 +1,5 @@
 {
-  "built_at_utc": "2026-12-27T20:13:43.748228Z",
+  "built_at_utc": "2026-12-27T20:49:00.930407Z",
   "cash_gbp": 0,
   "credits_debited": 0,
   "film": "011",
@@ -66,6 +66,68 @@
         0.0,
         7.86
       ]
+    },
+    "P5:05a": {
+      "cash_gbp": 0,
+      "credits_debited": 0,
+      "cut_1": {
+        "center": [
+          0.5,
+          0.5
+        ],
+        "duration_s": 3.0,
+        "end_s": 3.0,
+        "frames": 90,
+        "start_s": 0.0,
+        "zoom_end": 1.045,
+        "zoom_start": 1.0
+      },
+      "cut_2": {
+        "center": [
+          0.5,
+          0.45
+        ],
+        "duration_s": 3.0,
+        "end_s": 6.0,
+        "frames": 90,
+        "start_s": 3.0,
+        "zoom_end": 1.185,
+        "zoom_start": 1.14
+      },
+      "framing_sheet": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J7243_stillpush_v01/framing_checks/P5_05a_stillpush_framing.jpg",
+      "framing_sheet_sha256": "68479770b9366391d9ecdcbfad26657d15b018862f5e16ac106221a06ab1a890",
+      "max_upscale_factor": 1.666,
+      "output_bytes": 2159228,
+      "output_filename": "P5_05a_stillpush_2cut_v01_silent.mp4",
+      "output_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J7243_stillpush_v01/P5_05a_stillpush_2cut_v01_silent.mp4",
+      "output_sha256": "f443b1ecbe52fe3045ab0eaef51e806373348e9949fd60b0b922f0c8c171a8e9",
+      "part": "05",
+      "route": "kept_still_2cut_slow_push",
+      "row_id": "P5:05a",
+      "still_appearances_in_film": 2,
+      "still_dimensions": [
+        1376,
+        768
+      ],
+      "still_rel": "04_Generated-Clips/J7225_f01_f03_stills_v01/P5_05a_start_J7225_t1.png",
+      "still_sha256": "693f99fca7453ffd0884b168a06bc8a735c0ffe355a8019b3cb293d5600a556d",
+      "still_source": "J7225 kept still t1 (Gemini r1 + J7243 r4 KEEP); J7243 final scope step 3 fallback only",
+      "technical": {
+        "audio_streams": 0,
+        "codec": "h264",
+        "decode_ok": true,
+        "duration_s": 6.0,
+        "height": 1080,
+        "nb_frames_counted": 180,
+        "pix_fmt": "yuv420p",
+        "r_frame_rate": "30/1",
+        "width": 1920
+      },
+      "used_window_s": [
+        0.0,
+        5.98
+      ],
+      "version": "v01"
     },
     "P5:05b": {
       "cash_gbp": 0,

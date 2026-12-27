@@ -26,7 +26,7 @@ PD = f"{FILM}/04_Generated-Clips/J7243_stillpush_v01"
 NEW = {
   "P1:06": (f"{PD}/P1_06_stillpush_2cut_v01_silent.mp4", "kept_still_2cut_slow_push",
             "054f91a2f1f2857af4064ebc79a3b2d9c7cca4e7f117794e31db61e0ab405ee3"),
-  "P5:05a": (None, "PENDING: one Omni 1.2 Flash take (final scope step 3) or fallback push from 693f99fc",
+  "P5:05a": (f"{PD}/P5_05a_stillpush_2cut_v01_silent.mp4", "kept_still_2cut_slow_push (final scope step 3 fallback: both free new-scene stills got Gemini FIX, no Omni Create)",
              "693f99fca7453ffd0884b168a06bc8a735c0ffe355a8019b3cb293d5600a556d"),
   "P5:05b": (f"{PD}/P5_05b_v02/P5_05b_stillpush_2cut_v01_silent.mp4", "kept_still_2cut_slow_push",
              "e2939dbcad256d6bf8d34c83bfd08b7526f4b620793d24127809fbb07a85a143"),
@@ -68,7 +68,8 @@ out = {"job":"J7243","version":"v02","producer":"claudecode","self_accepted":Fal
   "base_plan":{"path":"J5678_retime_v02/PICTURE_PLAN_v06b_j5678.json","sha256":PLAN_SHA,"changed":False},
   "unchanged":"row order, in/out, durations, delta -13.92, both WAVs, 5/8/15/25/45 milestones, every other row binding, cue schedule v07 (WHO 23.88-27.08, CHLOROFORM 399.32-401.32), originals on the NAS",
   "tool":"J5668_clips_v01/build_step3_still_pushes.py render_row (J7009 accepted), via J7243_stillpush_v01/build_j7243_still_pushes.py",
-  "credits_spent_this_scope":0,"spend_gbp":0,
+  "credits_spent_this_scope":0,
+  "p5_05a_step3":{"free_stills":[{"take":"t2","sha256":"84447221da3a5cbc1222b005326dcc6393a38562239f814c647c04fbb7c2e1b6","gemini":"r7 FIX start + FIX prompt (hands touch glasses; right glass wedged at lamp)"},{"take":"t3","sha256":"7ee9b4ea4e666f63cb01a8251c69df635c022fc3b664964282cbae3bd0546597","gemini":"r8 FIX start + FIX prompt (doctor thumb touches left glass rim; lamp at frame edge vs push-in)"}],"omni_creates":0,"omni_credits":0,"outcome":"fallback two-cut push from kept still 693f99fc, 180 f = 6.000 s, no retry"},"spend_gbp":0,
   "p5_05b_endpoint_120_vs_121":"Resolved on the 30 fps assembly grid: 401.56 s -> frame 12047, 406.58 s -> frame 12197 (exclusive), 150 grid frames; the new 30 fps source has 152 frames, so every grid frame maps to a distinct native frame with no stretch, freeze or reuse. The 120/121 figures were 24 fps counts for the retired 24 fps clip (5.02*24=120.48) and no longer apply.",
   "perception":"producer used still frames and tool measurements only; no motion or audio review claimed",
   "bindings":b}

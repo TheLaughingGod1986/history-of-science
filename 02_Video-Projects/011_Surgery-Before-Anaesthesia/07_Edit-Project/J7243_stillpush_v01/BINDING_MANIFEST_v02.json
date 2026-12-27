@@ -13,6 +13,23 @@
   "unchanged": "row order, in/out, durations, delta -13.92, both WAVs, 5/8/15/25/45 milestones, every other row binding, cue schedule v07 (WHO 23.88-27.08, CHLOROFORM 399.32-401.32), originals on the NAS",
   "tool": "J5668_clips_v01/build_step3_still_pushes.py render_row (J7009 accepted), via J7243_stillpush_v01/build_j7243_still_pushes.py",
   "credits_spent_this_scope": 0,
+  "p5_05a_step3": {
+    "free_stills": [
+      {
+        "take": "t2",
+        "sha256": "84447221da3a5cbc1222b005326dcc6393a38562239f814c647c04fbb7c2e1b6",
+        "gemini": "r7 FIX start + FIX prompt (hands touch glasses; right glass wedged at lamp)"
+      },
+      {
+        "take": "t3",
+        "sha256": "7ee9b4ea4e666f63cb01a8251c69df635c022fc3b664964282cbae3bd0546597",
+        "gemini": "r8 FIX start + FIX prompt (doctor thumb touches left glass rim; lamp at frame edge vs push-in)"
+      }
+    ],
+    "omni_creates": 0,
+    "omni_credits": 0,
+    "outcome": "fallback two-cut push from kept still 693f99fc, 180 f = 6.000 s, no retry"
+  },
   "spend_gbp": 0,
   "p5_05b_endpoint_120_vs_121": "Resolved on the 30 fps assembly grid: 401.56 s -> frame 12047, 406.58 s -> frame 12197 (exclusive), 150 grid frames; the new 30 fps source has 152 frames, so every grid frame maps to a distinct native frame with no stretch, freeze or reuse. The 120/121 figures were 24 fps counts for the retired 24 fps clip (5.02*24=120.48) and no longer apply.",
   "perception": "producer used still frames and tool measurements only; no motion or audio review claimed",
@@ -69,7 +86,7 @@
       ],
       "old_path": "02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_clips_v01/P5_05a_lite8s_t01_silent.mp4",
       "old_sha256": "033dd381c5f79566b91a8200a89ad6ab96491a1c27f63c1b62daab07902146eb",
-      "route": "PENDING: one Omni 1.2 Flash take (final scope step 3) or fallback push from 693f99fc",
+      "route": "kept_still_2cut_slow_push (final scope step 3 fallback: both free new-scene stills got Gemini FIX, no Omni Create)",
       "start_still_sha256": "693f99fca7453ffd0884b168a06bc8a735c0ffe355a8019b3cb293d5600a556d",
       "cfr_grid": {
         "fps": 30,
@@ -79,8 +96,21 @@
         "note": "395.58*30=11867.4 -> 11867; 401.56*30=12046.8 -> 12047"
       },
       "duration_unchanged": true,
-      "new_path": null,
-      "review_status": "PENDING_P5_05a_STEP3"
+      "new_path": "02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J7243_stillpush_v01/P5_05a_stillpush_2cut_v01_silent.mp4",
+      "new_sha256": "f443b1ecbe52fe3045ab0eaef51e806373348e9949fd60b0b922f0c8c171a8e9",
+      "probe": {
+        "width": 1920,
+        "height": 1080,
+        "fps_raw": "30/1",
+        "frames": 180,
+        "duration_s": 6.0,
+        "audio_streams": 0,
+        "bytes": 2159228
+      },
+      "decode_ok": true,
+      "frames_unused_after_window": 0,
+      "stretch_or_freeze": false,
+      "review_status": "PENDING_NON_MAKER_J7231"
     },
     {
       "row_id": "P5:05b",
