@@ -1,0 +1,64 @@
+{
+  "at_utc": "2026-12-27T09:13:51+00:00",
+  "attachments": [
+    {
+      "sha256": "8133e3fb5440b6c8634a801ecca34603c1ea126f2940cf4ddb8edd8d2c71ed97",
+      "slot": 1,
+      "source": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5905_p3_06b_v02/P3_06b_start_v02.png",
+      "upload_name": "J7225P1_01t1s091323_ref1_8133e3fb.png"
+    },
+    {
+      "sha256": "b2a544860520a6adc85ad7e15efb0a825d991f14ab07b2d21015334aa4d1db61",
+      "slot": 2,
+      "source": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J7016_opening_stills_v01/P1_07b_start_t1.png",
+      "upload_name": "J7225P1_01t1s091323_ref2_b2a54486.png"
+    }
+  ],
+  "attempt": "v01_f01_f03_stills",
+  "balance_after": 7932,
+  "balance_before": 7932,
+  "chat_url": "https://flow.google.com/project/50cd9bba-f890-4aaa-b37d-b7129beda0d3/chat/c7f86c68-072d-4db9-95d3-975236a04d15",
+  "completed_at_utc": "2026-12-27T09:14:24+00:00",
+  "credits_debited": 0,
+  "elapsed_s": 32.8,
+  "fault_for_take2": null,
+  "job": "J7225",
+  "output_bytes": 954860,
+  "output_dimensions": [
+    1376,
+    768
+  ],
+  "output_path": "~/_desk/state/flow/hos011-j7225/P1_01/P1_01_start_J7225_t1.png",
+  "output_sha256": "21025d5b69cd00d1a99520c248c68d927a4d324de295fe183bb4da8321937120",
+  "project": "https://flow.google.com/project/50cd9bba-f890-4aaa-b37d-b7129beda0d3",
+  "prompt": "TWO ATTACHED IMAGES. They establish the exact house look, the exact young dark-haired 1846 dentist (neat wavy black hair, chinstrap beard, clean-shaven upper lip, dark frock coat, black bow cravat), the exact young patient (wavy light-brown hair, open-collar off-white linen shirt) in the dark wooden chair with red upholstery, the exact clear two-necked glass globe with golden-brown sponges, and the exact sunlit tiered wooden operating theatre. LANDSCAPE 16:9 NEW wide establishing shot from high on the left gallery tier looking down across the theatre floor: the dentist stands holding the globe's single angled mouthpiece to the seated patient's lips, both clearly recognisable in the lower-middle third; a few seated doctors in dark coats in soft-focus foreground tiers. Different camera position from both attached images. Preserve every character face, hairstyle and costume from the attached images identically. Strictly zero plaques, zero labels, zero letters, zero writing, zero numbers, zero watermark, zero UI, zero borders.",
+  "prompt_sha256": "fdf5820574d4ebb88a39378c888e908719d1c27343fc032e789244a45c21dfa5",
+  "provider_src": "https://flow.google.com/asb/AEOJRHeh1llcKqcp9uOwRGHKpaXNNgurf5u2XdcU86TZ5EDz_UyCELeuwQzI36xGq1crPsqAfivN8T9dr41IZJeIhrphlCESwuxRlH3S5JXgOS0gohHHjiBn8eCGsGbTrUQoLJ7hdg4ykoGCUjpL-HeIsuyzkI1ZCJtpy91i7NbdxA=s1600-rw",
+  "row_id": "P1:01",
+  "take": 1,
+  "ui": {
+    "account_sha256": "81a01c9d841483f444008cd69e98b26019e032ed75b5e33e17409a76c6525ce9",
+    "aspects": [
+      "16:9"
+    ],
+    "balance_before": 7932,
+    "create_count": 1,
+    "entitlement_read_at": "2026-12-27T09:13:50+00:00",
+    "host": "flow.google.com",
+    "models": [
+      "Nano Banana 2.1"
+    ],
+    "outputs": [
+      "x1"
+    ],
+    "pill": "\ud83c\udf4c Nano Banana 2.1 crop_16_9 x1",
+    "prices": [
+      "Generating will use 0 credits"
+    ],
+    "qualities": [
+      "High"
+    ],
+    "ultra": true
+  },
+  "visual_review": "PENDING non-maker KEEP/FIX"
+}

@@ -1,0 +1,58 @@
+{
+  "at_utc": "2026-12-27T09:14:42+00:00",
+  "attachments": [
+    {
+      "sha256": "031b750154e5f7e3acfdf1c1b7203823b19bfa3eda6f9f2df0c7d740626e2435",
+      "slot": 1,
+      "source": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5729_corrected_starts_v02/P4_09b_start_v02.png",
+      "upload_name": "J7225P1_06t1s091424_ref1_031b7501.png"
+    }
+  ],
+  "attempt": "v01_f01_f03_stills",
+  "balance_after": 7932,
+  "balance_before": 7932,
+  "chat_url": "https://flow.google.com/project/50cd9bba-f890-4aaa-b37d-b7129beda0d3/chat/63e040c5-b626-4aa8-8389-f854932c49ae",
+  "completed_at_utc": "2026-12-27T09:15:08+00:00",
+  "credits_debited": 0,
+  "elapsed_s": 26.6,
+  "fault_for_take2": null,
+  "job": "J7225",
+  "output_bytes": 671350,
+  "output_dimensions": [
+    1376,
+    768
+  ],
+  "output_path": "~/_desk/state/flow/hos011-j7225/P1_06/P1_06_start_J7225_t1.png",
+  "output_sha256": "b61f5c19d9064bdb44f41f5d086f32181fc33fb6a8ef05c32d7569050f1399d8",
+  "project": "https://flow.google.com/project/50cd9bba-f890-4aaa-b37d-b7129beda0d3",
+  "prompt": "ONE ATTACHED IMAGE. It establishes the exact house look and the exact surgeon (balding high forehead, grey side-whiskers, black frock coat, dark cravat) and the steep wooden London lecture theatre. LANDSCAPE 16:9 medium-wide shot: the same surgeon stands in the well of the steep wooden theatre, half-turned toward rows of young male students in dark coats on the benches, one hand gesturing as he lectures; beside him a wooden table with a wooden instrument tray and folded cloths. New camera angle, students visible behind. Preserve every character face, hairstyle and costume from the attached images identically. Strictly zero plaques, zero labels, zero letters, zero writing, zero numbers, zero watermark, zero UI, zero borders.",
+  "prompt_sha256": "23b0c60240a3958e454c677bac2ee37a0aafea7f8b5b1189c101d0c099f8f254",
+  "provider_src": "https://flow.google.com/asb/AEOJRHeujaQMoFCbJiIrtb4hZHcIIgjk98em8XWIS4dqLDtymt74PZN1-zh7dPxJ60WP7IMzFT2r6N5C-UXRafqM8Jn5wAXieEQ4_d5m7qb7kJMCnWoFocF6vAdAZnjHB6nvdXCvhEbOUuCOmGY1XcoxEM7wCZIkw8NcaQdXnUI0CA=s1600-rw",
+  "row_id": "P1:06",
+  "take": 1,
+  "ui": {
+    "account_sha256": "81a01c9d841483f444008cd69e98b26019e032ed75b5e33e17409a76c6525ce9",
+    "aspects": [
+      "16:9"
+    ],
+    "balance_before": 7932,
+    "create_count": 1,
+    "entitlement_read_at": "2026-12-27T09:14:41+00:00",
+    "host": "flow.google.com",
+    "models": [
+      "Nano Banana 2.1"
+    ],
+    "outputs": [
+      "x1"
+    ],
+    "pill": "\ud83c\udf4c Nano Banana 2.1 crop_16_9 x1",
+    "prices": [
+      "Generating will use 0 credits"
+    ],
+    "qualities": [
+      "High"
+    ],
+    "ultra": true
+  },
+  "visual_review": "PENDING non-maker KEEP/FIX"
+}

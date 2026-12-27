@@ -1,0 +1,58 @@
+{
+  "at_utc": "2026-12-27T09:15:28+00:00",
+  "attachments": [
+    {
+      "sha256": "350389b341d3b7d99ffaa32f6eb96590ee67f9ceede8a15587438c68b9b0651e",
+      "slot": 1,
+      "source": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_recovery_step1_stills_v01/P5_04b_start_rec_t1.png",
+      "upload_name": "J7225P5_05at1s091509_ref1_350389b3.png"
+    }
+  ],
+  "attempt": "v01_f01_f03_stills",
+  "balance_after": 7932,
+  "balance_before": 7932,
+  "chat_url": "https://flow.google.com/project/50cd9bba-f890-4aaa-b37d-b7129beda0d3/chat/5615c906-ed90-4eba-926f-6a431af58e0f",
+  "completed_at_utc": "2026-12-27T09:15:51+00:00",
+  "credits_debited": 0,
+  "elapsed_s": 23.8,
+  "fault_for_take2": null,
+  "job": "J7225",
+  "output_bytes": 617165,
+  "output_dimensions": [
+    1376,
+    768
+  ],
+  "output_path": "~/_desk/state/flow/hos011-j7225/P5_05a/P5_05a_start_J7225_t1.png",
+  "output_sha256": "693f99fca7453ffd0884b168a06bc8a735c0ffe355a8019b3cb293d5600a556d",
+  "project": "https://flow.google.com/project/50cd9bba-f890-4aaa-b37d-b7129beda0d3",
+  "prompt": "ONE ATTACHED IMAGE. It establishes the exact house look, the exact doctor (dark wavy hair, side-whiskers, BARE CHIN, white shirt, BLACK BOW TIE, black frock coat), the exact patterned-wallpaper evening room, window and brass oil lamp. LANDSCAPE 16:9 same room, same evening light: the same doctor sits at the long wooden dining table between two other men in dark 1840s coats (one fair and clean-shaven, one older with grey whiskers), each holding a small plain glass of clear liquid under his nose; brass oil lamp lit on the table. Preserve every character face, hairstyle and costume from the attached images identically. Strictly zero plaques, zero labels, zero letters, zero writing, zero numbers, zero watermark, zero UI, zero borders.",
+  "prompt_sha256": "8ff713cc06a4814cc1446cc1334d8c77a18734478f366e36404267b1eb7bcdab",
+  "provider_src": "https://flow.google.com/asb/AEOJRHcRqby8OlXydWPpWpvW2o8KNMDtTgf9OTT15kzuDKpqbZXKHL9ZGlQxVDEJcOjFxUa8cgUleR2cnJnxEjwU6zRPukGvW6u9ZbQRUwgyuzEmzq45xHVP1YJh0w3DfO9xO5R8A8to54-1NMFBrZCubpcLulJsXophGimF8FCK9w=s1600-rw",
+  "row_id": "P5:05a",
+  "take": 1,
+  "ui": {
+    "account_sha256": "81a01c9d841483f444008cd69e98b26019e032ed75b5e33e17409a76c6525ce9",
+    "aspects": [
+      "16:9"
+    ],
+    "balance_before": 7932,
+    "create_count": 1,
+    "entitlement_read_at": "2026-12-27T09:15:27+00:00",
+    "host": "flow.google.com",
+    "models": [
+      "Nano Banana 2.1"
+    ],
+    "outputs": [
+      "x1"
+    ],
+    "pill": "\ud83c\udf4c Nano Banana 2.1 crop_16_9 x1",
+    "prices": [
+      "Generating will use 0 credits"
+    ],
+    "qualities": [
+      "High"
+    ],
+    "ultra": true
+  },
+  "visual_review": "PENDING non-maker KEEP/FIX"
+}

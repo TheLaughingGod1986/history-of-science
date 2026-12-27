@@ -1,0 +1,64 @@
+{
+  "at_utc": "2026-12-27T09:20:35+00:00",
+  "attachments": [
+    {
+      "sha256": "350389b341d3b7d99ffaa32f6eb96590ee67f9ceede8a15587438c68b9b0651e",
+      "slot": 1,
+      "source": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_recovery_step1_stills_v01/P5_04b_start_rec_t1.png",
+      "upload_name": "J7225P5_05bt1s092008_ref1_350389b3.png"
+    },
+    {
+      "sha256": "693f99fca7453ffd0884b168a06bc8a735c0ffe355a8019b3cb293d5600a556d",
+      "slot": 2,
+      "source": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J7225_f01_f03_stills_v01/P5_05a_start_J7225_t1.png",
+      "upload_name": "J7225P5_05bt1s092008_ref2_693f99fc.png"
+    }
+  ],
+  "attempt": "v01_f01_f03_stills",
+  "balance_after": 7932,
+  "balance_before": 7932,
+  "chat_url": "https://flow.google.com/project/50cd9bba-f890-4aaa-b37d-b7129beda0d3/chat/c0f4a496-67d3-43b1-b72c-4839732688e2",
+  "completed_at_utc": "2026-12-27T09:21:11+00:00",
+  "credits_debited": 0,
+  "elapsed_s": 36.0,
+  "fault_for_take2": null,
+  "job": "J7225",
+  "output_bytes": 569619,
+  "output_dimensions": [
+    1376,
+    768
+  ],
+  "output_path": "~/_desk/state/flow/hos011-j7225/P5_05b/P5_05b_start_J7225_t1.png",
+  "output_sha256": "e2939dbcad256d6bf8d34c83bfd08b7526f4b620793d24127809fbb07a85a143",
+  "project": "https://flow.google.com/project/50cd9bba-f890-4aaa-b37d-b7129beda0d3",
+  "prompt": "TWO ATTACHED IMAGES. They establish the exact house look, room, lamp and the exact three men (doctor with bare chin and black bow tie, and his two friends). LANDSCAPE 16:9 same room, same evening: the three men are collapsing, the doctor slumped sideways off his chair toward the floor, one friend face-down on the table, the other sliding to the rug; small glasses tipped on the table. Preserve every character face, hairstyle and costume from the attached images identically. Strictly zero plaques, zero labels, zero letters, zero writing, zero numbers, zero watermark, zero UI, zero borders.",
+  "prompt_sha256": "b7b6a5696b95097affa2a6d1ade58726d72fd7bccefe6390f31f0b5f9a81c733",
+  "provider_src": "https://flow.google.com/asb/AEOJRHeKihv7g63Hc0PAb2I52EQ2eBh92Tow5VyldBQARXvEBzgPHEqcf91nmkryZDAzYb0OPn2lOnRy9WB7QrqkcBFSsBWvpP_4CkxJk_fdiQp_ngjE3EeM48p2cgO7Sx_mbg0B0GI_D_GdtllQSkvWv3bClR23jtOTkd4lG6ZW=s1600-rw",
+  "row_id": "P5:05b",
+  "take": 1,
+  "ui": {
+    "account_sha256": "81a01c9d841483f444008cd69e98b26019e032ed75b5e33e17409a76c6525ce9",
+    "aspects": [
+      "16:9"
+    ],
+    "balance_before": 7932,
+    "create_count": 1,
+    "entitlement_read_at": "2026-12-27T09:20:34+00:00",
+    "host": "flow.google.com",
+    "models": [
+      "Nano Banana 2.1"
+    ],
+    "outputs": [
+      "x1"
+    ],
+    "pill": "\ud83c\udf4c Nano Banana 2.1 crop_16_9 x1",
+    "prices": [
+      "Generating will use 0 credits"
+    ],
+    "qualities": [
+      "High"
+    ],
+    "ultra": true
+  },
+  "visual_review": "PENDING non-maker KEEP/FIX"
+}
