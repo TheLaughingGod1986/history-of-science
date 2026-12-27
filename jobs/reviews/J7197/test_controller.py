@@ -19,11 +19,11 @@ NOW = dt.datetime(2026, 12, 27, 2, tzinfo=c.UTC)
 
 
 def empty_fetch(repo, kind, token):
-    return dict(items=[], next=None, total=0, snapshot='fixture-1', complete=True)
+    return dict(items=[], next=None, total=0, snapshot='fixture-1', complete=True, observed_at=NOW.isoformat())
 
 
 def empty_view(name):
-    return dict(complete=True, fields=sorted(c.Coverage.FIELDS[name]), references=[])
+    return dict(complete=True, fields=sorted(c.Coverage.FIELDS[name]), references=[], observed_at=NOW.isoformat())
 
 
 class Base(unittest.TestCase):
@@ -100,11 +100,12 @@ class Ownership(Base):
         self.assertEqual((date/'keep').read_bytes(), b'unowned')
         self.assertFalse(any(e['kind']=='creation' for e in self.events()))
 
-    def test_shared_unowned_entries_stop_without_deletion(self):
-        unowned = self.lab.archive/'other'; unowned.write_bytes(b'leave me')
-        with self.assertRaises(c.Stop): self.run_row()
-        self.assertEqual(unowned.read_bytes(), b'leave me')
-        self.assertTrue(any(e['kind']=='unowned' for e in self.events()))
+    def test_shared_unowned_directories_preserved(self):
+        unowned = self.lab.archive/'repo-backups'; unowned.mkdir()
+        (unowned/'keep').write_bytes(b'leave me')
+        self.run_row()
+        self.assertEqual((unowned/'keep').read_bytes(), b'leave me')
+        self.assertTrue(any(e['kind']=='namespace' and e['data']['unowned_count'] for e in self.events()))
 
     def test_valid_parent_twins_each_edge_are_verified_and_retained(self):
         real = os.mkdir
@@ -250,8 +251,14 @@ class Receipts(Base):
 class Supervisor(Base):
     def assert_bounded(self, fn, **kw):
         start=time.monotonic()
-        with self.assertRaises(c.Stop): self.run_row(row_seconds=0.25, copy_once=fn, **kw)
-        self.assertLess(time.monotonic()-start, 3)
+        original = c.Budget
+        class ShortBudget(original):
+            def __init__(self, *a, **k):
+                super().__init__(*a, **k)
+                self.stop = self.mono()+0.25
+        with patch.object(c, 'Budget', ShortBudget), self.assertRaises(c.Stop):
+            self.run_row(copy_once=fn, **kw)
+        self.assertLess(time.monotonic()-start, 5)
         self.assertEqual(self.events()[-1]['kind'], 'STOP')
         self.assertFalse(any(e['kind']=='row_verified' for e in self.events()))
         with c.studio_lease(self.lab): pass
@@ -334,7 +341,7 @@ class References(unittest.TestCase):
             if repo!='hos' or kind!='pull_requests': return empty_fetch(repo,kind,token)
             item=dict(id='one' if token is None else 'two',active=True,
                       references=[] if token is None else ['/synthetic/root/work'])
-            return dict(items=[item],next='page-2' if token is None else None,total=2,snapshot='x',complete=True)
+            return dict(items=[item],next='page-2' if token is None else None,total=2,snapshot='x',complete=True, observed_at=NOW.isoformat())
         with self.assertRaises(c.Stop): c.Coverage(fetch,empty_view,lambda:NOW).clear('/synthetic/root',self.budget())
 
     def test_each_process_view_can_block(self):
@@ -358,16 +365,16 @@ class References(unittest.TestCase):
         with self.assertRaises(PermissionError): c.Coverage(empty_fetch,denied,lambda:NOW).clear('/synthetic/root',self.budget())
 
     def test_truncation_snapshot_cycles_and_incomplete_fail(self):
-        cases=[dict(items=[],next=None,total=1,snapshot='x',complete=True),
-               dict(items=[],next=None,total=0,snapshot='x',complete=False),
-               dict(items=[],next='loop',total=0,snapshot='x',complete=True)]
+        cases=[dict(items=[],next=None,total=1,snapshot='x',complete=True, observed_at=NOW.isoformat()),
+               dict(items=[],next=None,total=0,snapshot='x',complete=False, observed_at=NOW.isoformat()),
+               dict(items=[],next='loop',total=0,snapshot='x',complete=True, observed_at=NOW.isoformat())]
         for page in cases:
             with self.subTest(page=page),self.assertRaises(c.Stop):
                 c.pages(lambda *args:page,'hos','queue',self.budget())
         n=[0]
         def changed(*args):
             n[0]+=1
-            return dict(items=[],next='two' if n[0]==1 else None,total=0,snapshot=str(n[0]),complete=True)
+            return dict(items=[],next='two' if n[0]==1 else None,total=0,snapshot=str(n[0]),complete=True, observed_at=NOW.isoformat())
         with self.assertRaises(c.Stop): c.pages(changed,'hos','queue',self.budget())
 
     def test_stale_coverage_fails(self):

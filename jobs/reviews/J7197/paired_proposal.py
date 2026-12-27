@@ -128,7 +128,7 @@ def lease(anchor, name='proposal.lock'):
     finally:
         os.close(fd)  # lock inode retained; never unlink a lease another waiter may hold
 
-def scan(anchor, deadline, payload_paths=frozenset()):
+def scan(anchor, deadline, payload_paths=frozenset(), *, literal_payload=False):
     """Full typed inventory plus identity evidence; all file opens relative to held directory fds."""
     out, identities, sidecar_bytes = {}, {}, {}
     anchor.revalidate()
@@ -154,7 +154,7 @@ def scan(anchor, deadline, payload_paths=frozenset()):
                 out[rel] = ('symlink', digest(os.fsencode(os.readlink(name, dir_fd=fd))))
             elif stat.S_ISREG(st.st_mode):
                 need(st.st_nlink == 1, 'hardlinked file is ambiguous')
-                is_meta = name.startswith('._') and rel not in payload_paths
+                is_meta = name.startswith('._') and rel not in payload_paths and not literal_payload
                 if is_meta:
                     need(st.st_size <= ad.MAX_SIDECAR, 'sidecar size bound')
                     need(len(sidecar_bytes) < MAX_SIDECARS, 'sidecar count bound')

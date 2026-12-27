@@ -41,10 +41,13 @@ def sha(value):
 
 
 def directory_identity(path):
-    with pp.Anchor(str(path)) as a:
-        st = os.fstat(a.fd)
-        fs = os.fstatvfs(a.fd)
-        return [st.st_dev, st.st_ino, fs.f_fsid]
+    try:
+        with pp.Anchor(str(path)) as a:
+            st = os.fstat(a.fd)
+            fs = os.fstatvfs(a.fd)
+            return [st.st_dev, st.st_ino, fs.f_fsid]
+    except OSError as exc:
+        raise Stop('directory identity unavailable') from exc
 
 
 class Lab:
@@ -114,7 +117,7 @@ class Journal:
                     os.close(fd)
                 try: event = json.loads(data)
                 except (ValueError, UnicodeError): raise Stop('interrupted receipt')
-                need(set(event) == {'seq', 'previous', 'kind', 'data'} and event['seq'] == i
+                need(isinstance(event, dict) and set(event) == {'seq', 'previous', 'kind', 'data'} and event['seq'] == i
                      and event['previous'] == previous and encoded(event) == data,
                      'receipt chain invalid')
                 previous = hashlib.sha256(data).hexdigest()
@@ -126,8 +129,10 @@ class Journal:
         events = self.read()
         previous = hashlib.sha256(encoded(events[-1])).hexdigest() if events else '0'*64
         event = dict(seq=len(events), previous=previous, kind=kind, data=data)
+        blob = encoded(event)
+        need(len(blob) <= 4_000_000, 'receipt size bound')
         with pp.Anchor(str(self.lab.receipts)) as a:
-            a.create_exclusive(f'{len(events):08d}.json', encoded(event))
+            a.create_exclusive(f'{len(events):08d}.json', blob)
         return event
 
 
@@ -151,7 +156,8 @@ class Budget:
         self.wall_stop = sweep.window_end(current) - dt.timedelta(seconds=300)
         self.start = current.replace(hour=1, minute=0, second=0, microsecond=0)
         remaining = (self.wall_stop-current).total_seconds()
-        need(remaining >= row_seconds, 'row admission cutoff')
+        need(row_seconds >= sweep.MIN_TIMEOUT_S and remaining >= max(row_seconds, sweep.MIN_TIMEOUT_S),
+             'row admission cutoff')
         self.now, self.mono = now, mono
         self.stop = mono() + min(remaining, row_seconds)
 
@@ -161,17 +167,37 @@ class Budget:
              and self.start <= current < self.wall_stop and self.mono() < self.stop, 'deadline STOP')
 
 
-def pages(fetch, repo, kind, budget):
+def fresh(observed, now):
+    try:
+        stamp = dt.datetime.fromisoformat(observed)
+        age = (now() - stamp).total_seconds()
+    except (TypeError, ValueError):
+        raise Stop('invalid observation timestamp')
+    need(stamp.tzinfo is not None and stamp.utcoffset() == dt.timedelta(0)
+         and 0 <= age <= 10, 'stale or non-UTC observation')
+
+
+def references_path(root, reference):
+    # References are explicit canonical absolute paths, not substring matches.
+    need(os.path.isabs(reference) and not reference.startswith('//')
+         and os.path.normpath(reference) == reference, 'unresolved reference path')
+    ref = reference
+    common = os.path.commonpath([root, ref])
+    return common in (root, ref)
+
+
+def pages(fetch, repo, kind, budget, now=None):
     """No first-page shortcut. Explicit terminal cursor, total count and stable snapshot required."""
     token, seen, items, snapshot, total = None, set(), [], None, None
     tokens = set()
     for _ in range(10000):
         budget.check()
         page = fetch(repo, kind, token)
-        need(type(page) is dict and set(page) == {'items', 'next', 'total', 'snapshot', 'complete'}
+        need(type(page) is dict and set(page) == {'items', 'next', 'total', 'snapshot', 'complete', 'observed_at'}
              and page['complete'] is True and type(page['items']) is list
              and type(page['total']) is int and page['total'] >= 0
              and isinstance(page['snapshot'], str) and bool(page['snapshot']), 'incomplete reference page')
+        fresh(page['observed_at'], now or budget.now)
         if snapshot is None: snapshot, total = page['snapshot'], page['total']
         need((snapshot, total) == (page['snapshot'], page['total']), 'reference snapshot changed')
         for item in page['items']:
@@ -211,19 +237,20 @@ class Coverage:
         summaries = {}
         for repo in REPOS:
             for kind in ('pull_requests', 'queue'):
-                entries = pages(self.fetch, repo, kind, budget)
-                need(not any(x['active'] and any(root in r for r in x['references']) for x in entries),
+                entries = pages(self.fetch, repo, kind, budget, self.now)
+                need(not any(x['active'] and any(references_path(root, r) for r in x['references']) for x in entries),
                      'active PR or queue reference')
                 summaries[repo+':'+kind] = dict(count=len(entries), sha256=sha(entries))
         for name in USAGE:
             budget.check()
             view = self.view(name)
-            need(type(view) is dict and set(view) == {'complete', 'fields', 'references'}
+            need(type(view) is dict and set(view) == {'complete', 'fields', 'references', 'observed_at'}
                  and view['complete'] is True and type(view['fields']) is list
                  and set(view['fields']) == self.FIELDS[name]
                  and type(view['references']) is list
                  and all(isinstance(x, str) for x in view['references']), 'incomplete process coverage')
-            need(not any(root in ref for ref in view['references']), 'active process or service reference')
+            fresh(view['observed_at'], self.now)
+            need(not any(references_path(root, ref) for ref in view['references']), 'active process or service reference')
             summaries[name] = dict(count=len(view['references']), sha256=sha(view))
         budget.check()
         age = (self.now()-start).total_seconds()
@@ -237,8 +264,8 @@ def independent_inventory(row, budget):
     with pp.Anchor(root) as anchor:
         if not row.get('file_only'):
             # Treat every observed filename as payload here; metadata is not exempt in source.
-            # scan's metadata byte bound remains conservative on large literal ._ names.
-            result, identities, _ = pp.scan(anchor, budget)
+            # Literal payload mode applies no sidecar size exemptions to source files.
+            result, identities, _ = pp.scan(anchor, budget, literal_payload=True)
             return result, identities
         result, identities = {}, {}
         for path in row['move_only']:
@@ -308,20 +335,73 @@ class Controller:
             if owned: namespace_check()
             return first
 
-        def namespace_check():
-            for parent, name, identity in owned:
+        def parent_check(parent, expected_identity=None):
+            """Two anchored observations; only committed edges confer ownership.
+
+            Shared archive-root directories are preserved, excluded from twin ownership.
+            The dedicated date/sweep parents admit committed sibling rows only.
+            """
+            def observe():
                 budget.check()
-                st = os.lstat(parent/name)
-                need([st.st_dev, st.st_ino, st.st_mode] == identity, 'owned namespace replaced')
-                names = set(os.listdir(parent))
-                unknown = names - {name, '._'+name}
-                # Never adopt, hide or delete shared/unowned entries. Conservatively STOP.
-                if unknown:
-                    journal.append('unowned', dict(attempt=attempt, count=len(unknown), names_sha256=sha(sorted(unknown))))
-                    raise Stop('unowned namespace entries preserved')
-                twins = sweep.parent_twins(str(parent), {name}, budget)
+                try:
+                    with pp.Anchor(str(parent)) as a:
+                        st = os.fstat(a.fd)
+                        parent_id = [st.st_dev, st.st_ino, st.st_mode]
+                        need(expected_identity is None or parent_id == expected_identity,
+                             'namespace parent replaced')
+                        names = set(os.listdir(a.fd))
+                        own, unknown, twins = {}, {}, {}
+                        for name in sorted(names):
+                            budget.check()
+                            st = os.stat(name, dir_fd=a.fd, follow_symlinks=False)
+                            ident = [st.st_dev, st.st_ino, st.st_mode]
+                            evidence = committed.get(sha([str(parent), name]))
+                            if evidence:
+                                need(evidence['parent_identity'] == parent_id and evidence['identity'] == ident
+                                     and stat.S_ISDIR(st.st_mode), 'owned namespace replaced')
+                                own[name] = ident
+                            elif not name.startswith('._'):
+                                need(parent == lab.archive and stat.S_ISDIR(st.st_mode),
+                                     'unowned namespace entries preserved')
+                                unknown[name] = ident
+                        for name in sorted(names):
+                            if not name.startswith('._'): continue
+                            partner = name[2:]
+                            if partner in unknown:
+                                # Shared siblings and their metadata never become ours.
+                                continue
+                            need(partner in own, 'unowned namespace twin')
+                            fd = os.open(name, os.O_RDONLY | os.O_NOFOLLOW | os.O_NONBLOCK, dir_fd=a.fd)
+                            try:
+                                before = os.fstat(fd)
+                                need(stat.S_ISREG(before.st_mode) and before.st_nlink == 1
+                                     and before.st_size == 4096, 'invalid parent twin')
+                                blob = os.read(fd, 4097)
+                                try: parsed = pp.ad.parse(blob)
+                                except (pp.ad.Reject, ValueError) as exc: raise Stop('unsupported parent twin') from exc
+                                need(len(parsed['value']) == 11, 'parent provenance length')
+                                need(pp.identity(os.fstat(fd)) == pp.identity(before)
+                                     == pp.identity(os.stat(name, dir_fd=a.fd, follow_symlinks=False)),
+                                     'parent twin replaced')
+                                twins[name] = dict(partner=partner, sha256=pp.digest(blob),
+                                                   identity=pp.identity(before))
+                            finally: os.close(fd)
+                        need(set(os.listdir(a.fd)) == names, 'namespace changed')
+                        a.revalidate()
+                        return parent_id, own, unknown, twins
+                except OSError as exc:
+                    raise Stop('namespace component unavailable') from exc
+            first = observe()
+            need(first == observe(), 'parent namespace changed')
+            return first
+
+        def namespace_check():
+            for parent, name, identity, parent_identity in owned:
+                parent_id, siblings, unknown, twins = parent_check(parent, parent_identity)
+                need(siblings.get(name) == identity, 'owned namespace missing')
                 journal.append('namespace', dict(attempt=attempt, edge=sha([str(parent), name]),
-                                                 identity=identity, twins=twins))
+                    identity=identity, parent_identity=parent_id, twins=twins,
+                    unowned_count=len(unknown), unowned_names_sha256=sha(sorted(unknown))))
 
         try:
             guard()
@@ -337,11 +417,13 @@ class Controller:
                                  (lab.archive/row['date'], row['namespace']),
                                  (dest.parent, dest.name)):
                 budget.check(); need(self.mount() == pinned, 'mount identity changed')
+                sweep.copy_budget(self.now(), min(sweep.MAX_TIMEOUT_S, math.floor(row_seconds)), 300)
                 edge = sha([str(parent), name])
+                parent_check(parent)
                 with pp.Anchor(str(parent)) as a:
                     parent_st = os.fstat(a.fd)
                     parent_identity = [parent_st.st_dev, parent_st.st_ino, parent_st.st_mode]
-                    if os.path.lexists(parent/name):
+                    if name in os.listdir(a.fd):
                         st = os.stat(name, dir_fd=a.fd, follow_symlinks=False)
                         identity = [st.st_dev, st.st_ino, st.st_mode]
                         evidence = committed.get(edge)
@@ -358,9 +440,10 @@ class Controller:
                         os.fsync(a.fd)
                         st = os.stat(name, dir_fd=a.fd, follow_symlinks=False)
                         identity = [st.st_dev, st.st_ino, st.st_mode]
-                        journal.append('creation', dict(attempt=attempt, edge=edge, identity=identity,
-                                                        parent_identity=parent_identity))
-                    owned.append((parent, name, identity))
+                        evidence = dict(attempt=attempt, edge=edge, identity=identity, parent_identity=parent_identity)
+                        journal.append('creation', evidence)
+                        committed[edge] = evidence
+                    owned.append((parent, name, identity, parent_identity))
                     a.revalidate()
                 namespace_check()
             guard(); namespace_check()
@@ -368,17 +451,20 @@ class Controller:
             def guarded_copy(r, d, timeout):
                 guard(); namespace_check()
                 journal.append('copy_started', dict(attempt=attempt))
-                result = copy_once(r, d, min(timeout, max(1, int(budget.stop-time.monotonic()))))
+                remaining = min(timeout, budget.stop-budget.mono(),
+                                (budget.wall_stop-self.now()).total_seconds())
+                need(remaining > 0, 'copy budget expired')
+                result = copy_once(r, d, remaining)
                 budget.check(); guard(); namespace_check()
                 journal.append('copy_finished', dict(attempt=attempt, diagnostic=result))
                 return result
 
             probes = dict(window=lambda: True, mounted=lambda: self.mount() == pinned, now=self.now,
-                          usage=lambda *a: (guard(), [])[1], preservation=lambda *a: [] if self.preservation(row) is True else ['excluded'])
-            receipt = sweep.prepare_copy(row, str(dest), str(lab.archive), probes, timeout=60,
+                          monotonic=budget.mono, usage=lambda *a: (guard(), [])[1], preservation=lambda *a: [] if self.preservation(row) is True else ['excluded'])
+            receipt = sweep.prepare_copy(row, str(dest), str(lab.archive), probes, timeout=min(sweep.MAX_TIMEOUT_S, math.floor(row_seconds)),
                                          latest_start_s=300, row_budget=row_seconds, copy_once=guarded_copy)
             guard(); namespace_check(); budget.check()
-            journal.append('row_verified', dict(attempt=attempt, receipt=receipt, inventory_sha256=sha(baseline),
+            journal.append('row_candidate', dict(attempt=attempt, receipt=receipt, inventory_sha256=sha(baseline),
                                                production_authorized=False, cleanup_authorized=False))
             return 0
         except BaseException as exc:
@@ -387,64 +473,126 @@ class Controller:
             raise
 
 
-def supervise(controller, row, *, row_seconds=60, copy_once=sweep.rsync_once):
-    """Separate parent enforces BOTH 05:55 UTC and finite row time, including blocked syscalls.
+def record_stop(lab, journal, attempt, row, reason, exitcode):
+    data = dict(attempt=attempt, row=sha(row), reason=reason, exitcode=exitcode, cleanup=False)
+    try:
+        journal.append('STOP', data)
+    except (Stop, OSError):
+        emergency_stop(lab, data)
+    else:
+        if reason == 'worker_drain_lock_fault': emergency_stop(lab, data)
 
-    Worker owns a new process group inherited by rsync. On deadline/exception/exit, kill all
-    surviving group members without cleanup. Parent writes STOP only after worker reaping.
-    The monotonic cutoff also survives a backwards wall-clock change.
+
+def emergency_stop(lab, data):
+    with pp.Anchor(str(lab.state)) as a:
+        a.create_exclusive('STOP-'+uuid.uuid4().hex+'.json', encoded(data))
+
+
+def no_emergency_stop(lab):
+    with pp.Anchor(str(lab.state)) as a:
+        need(not any(n.startswith('STOP-') and n.endswith('.json') for n in os.listdir(a.fd)),
+             'sticky emergency STOP requires independent recovery')
+
+
+def drain_worker(p, pgid, mono=time.monotonic):
+    """Signal before reaping: the unreaped leader pins its PID/PGID against reuse.
+
+    No signal is sent after join. A remaining group becomes a durable lock fault.
+    """
+    try: os.killpg(pgid or p.pid, signal.SIGKILL)
+    except ProcessLookupError: pass
+    # Before handshake setsid may not have run. Kill the unreaped leader explicitly.
+    if pgid is None:
+        try: os.kill(p.pid, signal.SIGKILL)
+        except ProcessLookupError: pass
+    p.join(2)
+    need(p.exitcode is not None, 'worker cannot be reaped; lock fault')
+    stop = mono()+2
+    while True:
+        try: os.killpg(pgid or p.pid, 0)
+        except ProcessLookupError: return
+        need(mono() < stop, 'worker group did not drain; lock fault')
+        time.sleep(0.01)
+
+
+def supervise(controller, row, *, row_seconds=60, copy_once=sweep.rsync_once):
+    """Parent alone promotes a candidate after deadline, group-drain and lease checks.
+
+    Worker sends its result then waits alive; neither is_alive(), exitcode nor join()
+    may reap it before the single process-group kill. STOP always precedes failure.
     """
     lab = controller.lab
     budget = Budget(controller.now, row_seconds)
     with studio_lease(lab):
-        journal = Journal(lab)
+        no_emergency_stop(lab)
+        with pp.Anchor(str(lab.state)) as a:
+            lease_identity = pp.identity(os.stat(LEASE_NAME, dir_fd=a.fd, follow_symlinks=False))
         attempt = uuid.uuid4().hex
-        journal.append('supervisor_attempt', dict(attempt=attempt, row=sha(row),
-                                                 wall_stop=budget.wall_stop.isoformat(),
-                                                 row_seconds=row_seconds, cleanup=False))
+        try: journal = Journal(lab)
+        except (Stop, OSError):
+            # Even admission journal corruption has a durable external STOP.
+            broken = Journal.__new__(Journal); broken.lab = lab
+            record_stop(lab, broken, attempt, row, 'journal_unavailable', None)
+            raise
+        try:
+            journal.append('supervisor_attempt', dict(attempt=attempt, row=sha(row),
+                wall_stop=budget.wall_stop.isoformat(), row_seconds=row_seconds, cleanup=False))
+        except (Stop, OSError):
+            record_stop(lab, journal, attempt, row, 'admission_journal_STOP', None)
+            raise
         ctx = mp.get_context('fork')
         ready_r, ready_w = ctx.Pipe(duplex=False)
         def worker():
             ready_r.close()
             os.setsid()
-            ready_w.send(os.getpid()); ready_w.close()
+            ready_w.send(('group', os.getpid()))
             try:
                 controller._run_locked(row, row_seconds=row_seconds, copy_once=copy_once, attempt=attempt)
+                ready_w.send(('candidate', None))
             except BaseException:
-                os._exit(2)
-            os._exit(0)
+                ready_w.send(('failed', None))
+            finally:
+                ready_w.close()
+            # Keep the group leader alive and its identity reserved until parent kills it.
+            while True: signal.pause()
         p = ctx.Process(target=worker)
-        p.start(); ready_w.close()
+        try: p.start()
+        except BaseException:
+            ready_r.close(); ready_w.close()
+            record_stop(lab, journal, attempt, row, 'worker_start_STOP', None)
+            raise
+        ready_w.close()
         pgid, reason = None, None
         try:
-            # Never proceed without the child's setsid handshake.
-            while not ready_r.poll(0.01):
-                budget.check()
-                need(p.is_alive(), 'worker failed before group handshake')
-            pgid = ready_r.recv()
-            need(pgid == p.pid, 'invalid worker group')
-            while p.is_alive():
-                budget.check()
-                p.join(0.01)
+            while not ready_r.poll(0.01): budget.check()
+            tag, reported_pgid = ready_r.recv()
+            need(tag == 'group' and reported_pgid == p.pid, 'invalid worker group')
+            pgid = reported_pgid
+            while not ready_r.poll(0.01): budget.check()
+            tag, _ = ready_r.recv()
+            need(tag == 'candidate', 'worker STOP')
             budget.check()
-            if p.exitcode != 0: reason = 'worker_STOP'
         except BaseException:
             reason = 'supervisor_STOP'
         finally:
             ready_r.close()
-            # Kill even after normal worker exit: a descendant must never outlive its lease.
-            try: os.killpg(pgid or p.pid, signal.SIGKILL)
-            except ProcessLookupError: pass
-            if p.is_alive(): p.kill()
-            p.join(2)
-            need(not p.is_alive(), 'worker cannot be reaped; lease retained by inherited descriptor')
+            try: drain_worker(p, pgid)
+            except BaseException: reason = 'worker_drain_lock_fault'
             if reason:
-                try: journal.append('STOP', dict(attempt=attempt, row=sha(row), reason=reason, exitcode=p.exitcode, cleanup=False))
-                except Stop:
-                    # Preserve an interrupted journal. Independent immutable emergency file outside it.
-                    with pp.Anchor(str(lab.state)) as a:
-                        a.create_exclusive('STOP-'+uuid.uuid4().hex+'.json', encoded(dict(reason=reason, cleanup=False)))
+                record_stop(lab, journal, attempt, row, reason, p.exitcode)
         if reason: raise Stop(reason)
+        try:
+            budget.check(); lab.check(lab.state); no_emergency_stop(lab)
+            with pp.Anchor(str(lab.state)) as a:
+                need(pp.identity(os.stat(LEASE_NAME, dir_fd=a.fd, follow_symlinks=False)) == lease_identity,
+                     'studio lease replaced')
+            candidates = [e['data'] for e in journal.read()
+                          if e['kind'] == 'row_candidate' and e['data']['attempt'] == attempt]
+            need(len(candidates) == 1, 'missing unique row candidate')
+            journal.append('row_verified', candidates[0])
+        except (Stop, OSError):
+            record_stop(lab, journal, attempt, row, 'post_exit_STOP', p.exitcode)
+            raise
         return journal.read()
 
 

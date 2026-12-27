@@ -1,4 +1,4 @@
-"""Run original 111 regressions with only the disclosed two-line integration kernel overlay."""
+"""Run original 111 regressions with the disclosed preparation integration overlay."""
 from pathlib import Path
 import sys
 import unittest
