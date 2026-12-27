@@ -1,0 +1,351 @@
+{
+  "adversarial_probes": {
+    "R01_F1a_unreapable_and_nondraining_durable_sticky_stop": {
+      "combo_journal_oserror_emergency_reason": "worker_drain_lock_fault",
+      "err": "worker_drain_lock_fault",
+      "journal_last_kind": "STOP",
+      "lease_locked_during_drain": [
+        true
+      ],
+      "nondrain_err": "worker group did not drain; lock fault",
+      "pass": true,
+      "sticky_blocked_reentry": true,
+      "sticky_marker_keys": [
+        "attempt",
+        "cleanup",
+        "exitcode",
+        "reason",
+        "row"
+      ]
+    },
+    "R02_F1b_nondict_corrupt_oserror_and_sticky_stop": {
+      "nondict_exception_types": {
+        "\"s\"": "Stop",
+        "42": "Stop",
+        "[\"x\"]": "Stop",
+        "null": "Stop",
+        "true": "Stop"
+      },
+      "oserror_exc": "Stop",
+      "oserror_keys": [
+        "attempt",
+        "cleanup",
+        "exitcode",
+        "reason",
+        "row"
+      ],
+      "pass": true,
+      "sticky_blocked_clean_journal": true,
+      "torn_null_exc": "Stop",
+      "torn_null_keys": [
+        "attempt",
+        "cleanup",
+        "exitcode",
+        "reason",
+        "row"
+      ]
+    },
+    "R03_F1c_no_post_reap_sigkill_and_drain_before_lease_release": {
+      "abrupt_worker_exit_handled": true,
+      "lease_locked_throughout_drain": true,
+      "lease_released_after_return": true,
+      "pass": true,
+      "post_reap_killpg_signals": [
+        0
+      ],
+      "sigkill_before_reap": true
+    },
+    "R04_F1d_no_contradictory_row_verified_and_stop": {
+      "last_event": "STOP",
+      "last_reason": "post_exit_STOP",
+      "lease_swap_no_promotion": true,
+      "pass": true,
+      "row_candidate_present": true,
+      "row_verified_absent": true,
+      "stopped": true
+    },
+    "R05_F2a_no_archive_mutation_before_sibling_validation": {
+      "cases": {
+        "dedicated_parent_unowned_dir": true,
+        "root_literal_dotunderscore": true,
+        "root_orphan_dotunderscore": true,
+        "root_regular_file": true,
+        "root_symlink": true
+      },
+      "pass": true
+    },
+    "R06_F2b_multi_row_sweep_and_unowned_root_siblings": {
+      "creation_count": 4,
+      "no_unowned_twins_adopted": true,
+      "pass": true,
+      "root_unowned_count_2_events": 28,
+      "row_verified_count": 2,
+      "unowned_siblings_intact": true,
+      "unowned_target_date_blocked": true
+    },
+    "R07_F2c_dirfd_parent_identity_and_stop_wrapping": {
+      "cases": {
+        "parent_identity_swap_blocked": true,
+        "rm_dest_parent_wrapped_as_Stop": true,
+        "rm_dest_wrapped_as_Stop": true
+      },
+      "pass": true
+    },
+    "R08_F3a_admission_cutoff_aligned": {
+      "cases": {
+        "055400_row60_admitted": true,
+        "055401_row60": true,
+        "055415_row30": true,
+        "055459_row60": true,
+        "tick_past_055400_stops_before_mkdir": true
+      },
+      "pass": true
+    },
+    "R09_F3b_row_seconds_above_60_not_capped": {
+      "budget_15000_capped_at_max": 14400,
+      "budget_180": 180,
+      "copy_once_observed_180": 179.957,
+      "pass": true
+    },
+    "R10_F3c_monotonic_propagation_and_subsecond_precision": {
+      "expired_stopped_before_copy": true,
+      "pass": true,
+      "subsecond_observed": 0.25,
+      "subsecond_preserved_no_roundup": true
+    },
+    "R11_F4a_explicit_aware_utc_observation_freshness": {
+      "bad_rejected_count": 16,
+      "bad_total": 16,
+      "pass": true,
+      "valid_utc_accepted": {
+        "utc_10s_edge": true,
+        "z_suffix": true
+      }
+    },
+    "R12_F4b_ancestor_directory_reference_blocking": {
+      "blocked_cases": 20,
+      "pass": true,
+      "sibling_prefix_not_false_blocked": true,
+      "total_cases": 20,
+      "unresolved_strings_rejected": true
+    },
+    "R13_H1_journal_append_4mb_boundary": {
+      "4000000B_written_and_read_back": true,
+      "4000001B_rejected_before_write": true,
+      "pass": true
+    },
+    "R14_H2_hashes_bind_all_siblings_including_test_results": {
+      "mismatched_digests": [],
+      "missing_siblings": [],
+      "pass": true,
+      "test_results_bound": true,
+      "total_bound": 12
+    },
+    "R15_H3_large_literal_payload_and_strict_dest_sidecar": {
+      "8193B_literal_sub_dotunderscore_verified": true,
+      "dest_4097B_unexpected_sidecar_rejected": true,
+      "pass": true
+    },
+    "R16_H4_review_md_cross_references": {
+      "checks": {
+        "J6476_J6497_baseline": true,
+        "J7195_PR1355_sha": true,
+        "J7196_PR1356_sha": true,
+        "J7196_launchagent_hazard": true,
+        "J7196_tar_dates": true,
+        "disclosed_literal_payload_flag": true
+      },
+      "pass": true
+    },
+    "R17_positive_real_subprocess_hung_copy_group_killed": {
+      "bounded_elapsed_s": 0.312,
+      "grandchild_write_prevented": true,
+      "last_event": "STOP",
+      "lease_released": true,
+      "partial_retained": true,
+      "pass": true,
+      "stopped": true,
+      "subprocess_dead": true,
+      "sums_absent": true
+    },
+    "R18_positive_real_subprocess_hung_verify_group_killed": {
+      "bounded_elapsed_s": 0.364,
+      "last_event": "STOP",
+      "lease_released": true,
+      "pass": true,
+      "payload_retained": true,
+      "stopped": true,
+      "subprocess_dead": true,
+      "sums_retained": true
+    },
+    "R19_positive_real_subprocess_hung_copy_0555_wall_kill": {
+      "bounded_elapsed_s": 0.054,
+      "last_event": "STOP",
+      "last_reason": "supervisor_STOP",
+      "pass": true,
+      "stopped": true,
+      "subprocess_dead": true
+    }
+  },
+  "expected_parent": "168fa5307f91722d1ac110df5efb148b4622b4d4",
+  "git_hashes_and_privacy": {
+    "base_matches": true,
+    "expected_base": "96f52c50e8addd90f1fdb8938b5f56b0dc3ad357",
+    "expected_parent": "168fa5307f91722d1ac110df5efb148b4622b4d4",
+    "file_count": 9,
+    "files": [
+      "jobs/reviews/J7197/HASHES.json",
+      "jobs/reviews/J7197/REVIEW.md",
+      "jobs/reviews/J7197/TEST_RESULTS.txt",
+      "jobs/reviews/J7197/controller.py",
+      "jobs/reviews/J7197/paired_proposal.py",
+      "jobs/reviews/J7197/run_kernel_regressions.py",
+      "jobs/reviews/J7197/sweep_unified.py",
+      "jobs/reviews/J7197/test_controller.py",
+      "jobs/reviews/J7197/test_corrections.py"
+    ],
+    "git_diff_check_rc": 0,
+    "hash_mismatches": [],
+    "hash_results": {
+      "J4981/r2_preflight.py": {
+        "actual": "05b09e11a87c4feb67dd5c0db9bd20f13db214f1c7b8d7fb44140f8155b6923f",
+        "expected": "05b09e11a87c4feb67dd5c0db9bd20f13db214f1c7b8d7fb44140f8155b6923f",
+        "match": true
+      },
+      "J5989/appledouble.py": {
+        "actual": "64a26ed34df9bb6a477de2d297ced55d624254fa10d87ae44cecf3353ba14cd9",
+        "expected": "64a26ed34df9bb6a477de2d297ced55d624254fa10d87ae44cecf3353ba14cd9",
+        "match": true
+      },
+      "J5989/paired_proposal.py": {
+        "actual": "f191776ded43c56b9556e708c571dc431f3e574f1b94b199a5cbc791cf68083a",
+        "expected": "f191776ded43c56b9556e708c571dc431f3e574f1b94b199a5cbc791cf68083a",
+        "match": true
+      },
+      "J5989/sweep_unified.py": {
+        "actual": "d68003e43d22a75a03c2e388919075d0afffd69a933216ce6d5623795adff497",
+        "expected": "d68003e43d22a75a03c2e388919075d0afffd69a933216ce6d5623795adff497",
+        "match": true
+      },
+      "J7197/REVIEW.md": {
+        "actual": "aa78d0da7da0063a81bfb93a1353d2a6af4ee4258a8920bd5552068141d29116",
+        "expected": "aa78d0da7da0063a81bfb93a1353d2a6af4ee4258a8920bd5552068141d29116",
+        "match": true
+      },
+      "J7197/TEST_RESULTS.txt": {
+        "actual": "8ce8a2456b8bdf1bbe567139f308bc48133e3f245e8e74e307aab99d7e117cd2",
+        "expected": "8ce8a2456b8bdf1bbe567139f308bc48133e3f245e8e74e307aab99d7e117cd2",
+        "match": true
+      },
+      "J7197/controller.py": {
+        "actual": "b8996782b7d9bee3ad594f46be28e981b968b53b8bdbb494827ee269e933a9ce",
+        "expected": "b8996782b7d9bee3ad594f46be28e981b968b53b8bdbb494827ee269e933a9ce",
+        "match": true
+      },
+      "J7197/paired_proposal.py": {
+        "actual": "69081bb0fb11ae824b04f14e518bb8f634e8800b3994200dd7eb24a8fe6d2561",
+        "expected": "69081bb0fb11ae824b04f14e518bb8f634e8800b3994200dd7eb24a8fe6d2561",
+        "match": true
+      },
+      "J7197/run_kernel_regressions.py": {
+        "actual": "e1538e6aa1f6385ab28c1521f4accca1cc09449cca1f8d78cfc84e08ab52e08e",
+        "expected": "e1538e6aa1f6385ab28c1521f4accca1cc09449cca1f8d78cfc84e08ab52e08e",
+        "match": true
+      },
+      "J7197/sweep_unified.py": {
+        "actual": "0199ef498898525df8c10888d56c69c2e9cfeb75937dd7e7ac8ae91bc867ee49",
+        "expected": "0199ef498898525df8c10888d56c69c2e9cfeb75937dd7e7ac8ae91bc867ee49",
+        "match": true
+      },
+      "J7197/test_controller.py": {
+        "actual": "11c97d2d18cd6f921c42d3815d913931f4515b8486f554f8e5b1f847bda6d56e",
+        "expected": "11c97d2d18cd6f921c42d3815d913931f4515b8486f554f8e5b1f847bda6d56e",
+        "match": true
+      },
+      "J7197/test_corrections.py": {
+        "actual": "7d87210fa52f3e0e5c9735af40328ad0ad9e62dee6ee84c8135efa6a1cd02599",
+        "expected": "7d87210fa52f3e0e5c9735af40328ad0ad9e62dee6ee84c8135efa6a1cd02599",
+        "match": true
+      }
+    },
+    "hashes_checked": 12,
+    "merge_base": "96f52c50e8addd90f1fdb8938b5f56b0dc3ad357",
+    "missing_siblings_in_hashes_json": {},
+    "originals_unchanged_vs_base": {
+      "jobs/reviews/J4981/r2_preflight.py": true,
+      "jobs/reviews/J5989/appledouble.py": true,
+      "jobs/reviews/J5989/paired_proposal.py": true,
+      "jobs/reviews/J5989/sweep_unified.py": true
+    },
+    "outside_j7197_scope": [],
+    "overlay_diffs_vs_j5989": {
+      "paired_proposal.py": [
+        "-def scan(anchor, deadline, payload_paths=frozenset()):",
+        "+def scan(anchor, deadline, payload_paths=frozenset(), *, literal_payload=False):",
+        "-                is_meta = name.startswith('._') and rel not in payload_paths",
+        "+                is_meta = name.startswith('._') and rel not in payload_paths and not literal_payload",
+        "-        if base.startswith('._'):",
+        "+        if base.startswith('._') and len(base) > 2:"
+      ],
+      "sweep_unified.py": [
+        "-        if parts[-1].startswith('._'):",
+        "+        if parts[-1].startswith('._') and len(parts[-1]) > 2:"
+      ]
+    },
+    "parent_matches": true,
+    "parents": [
+      "168fa5307f91722d1ac110df5efb148b4622b4d4"
+    ],
+    "privacy_hits": {
+      "currency_amount": 0,
+      "dot_local": 0,
+      "email": 0,
+      "home_path": 0,
+      "local_or_nas_volume": 0,
+      "private_ipv4": 0,
+      "secret_token": 0,
+      "smb_url": 0
+    },
+    "privacy_total_hits": 0,
+    "required_ancestors": {
+      "38b00200": true,
+      "6492b505": true,
+      "941c3978": true,
+      "ff0e08fe": true
+    },
+    "reviewed_sha": "b649b8c01266d9f78e100e2b5a3f6cbe96394e88",
+    "test_results_in_hashes": true
+  },
+  "job": "J7202",
+  "producer_suites": {
+    "j4981_preflight_selftest": {
+      "exit_code": 0,
+      "last_line": "{\"checks\": 67, \"failed\": []}"
+    },
+    "j5989_original_suite": {
+      "exit_code": 0,
+      "ok": true,
+      "tests_run": 111
+    },
+    "j7197_controller_and_corrections_suite": {
+      "exit_code": 0,
+      "ok": true,
+      "tests_run": 62
+    },
+    "j7197_overlay_regressions": {
+      "exit_code": 0,
+      "ok": true,
+      "tests_run": 111
+    }
+  },
+  "recommendation": "ACCEPT",
+  "reviewed_pr": 1357,
+  "reviewed_sha": "b649b8c01266d9f78e100e2b5a3f6cbe96394e88",
+  "reviewer": "gemini",
+  "summary": {
+    "all_suites_pass": true,
+    "git_ok": true,
+    "probes_passed": 19,
+    "probes_total": 19
+  }
+}
