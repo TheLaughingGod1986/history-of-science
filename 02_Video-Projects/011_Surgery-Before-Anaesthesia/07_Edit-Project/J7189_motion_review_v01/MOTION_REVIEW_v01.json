@@ -1,0 +1,135 @@
+{
+  "job": "J7189",
+  "ref": "J7177 / HOS PR #1352 (96f52c50, head 2f4db7a51da2adc4b423d343fe4aaca03be0dd05)",
+  "film": "HOS:011",
+  "reviewer": "gemini",
+  "independent_of_producer": true,
+  "producer": "claudecode",
+  "reviewed_utc": "2026-12-27T04:55:00Z",
+  "spend_gbp": 0,
+  "generation_credits": 0,
+  "stage_pass": false,
+  "full_set_acceptance_job": "J5669",
+  "capabilities_demonstrated": [
+    "moving_video_input"
+  ],
+  "capabilities_not_claimed": [
+    "audio_input"
+  ],
+  "capability_evidence": "Native MP4 video decoding via read_file VideoOptions (ContentLayers=['frames']) at 4-24 fps across F04, F05, F07 and a scratch concat preview of P4:08a->P4:08b; all three clips have 0 audio streams.",
+  "findings": [
+    {
+      "finding": "F04",
+      "row_id": "P4:08a",
+      "verdict": "KEEP",
+      "timeline_s": [328.52, 335.58],
+      "source_window_s": [0.0, 7.06],
+      "media_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J7177_repairs_v07/P4_08a_arch_ether_monument_moulton_v07.mp4",
+      "sha256": "9abd20d1bfba2ab5ad9d428d10ff902efc1d460b07a590e70652942b4f3f9269",
+      "sha256_verified": true,
+      "probe": {
+        "width": 1920,
+        "height": 1080,
+        "fps": "30/1",
+        "frames": 212,
+        "duration_s": 7.066667,
+        "audio_streams": 0,
+        "bytes": 872568
+      },
+      "watched_windows": [
+        {"clip": "P4_08a", "ms": [0, 7067], "fps": 6, "resolution": "medium"},
+        {"clip": "P4_08a", "ms": [0, 1000], "fps": 4, "resolution": "high"},
+        {"clip": "concat_P4_08a_to_08b", "ms": [6000, 8200], "fps": 12, "resolution": "medium"},
+        {"clip": "concat_P4_08a_to_08b", "ms": [6850, 7300], "fps": 24, "resolution": "high"}
+      ],
+      "motion_metrics": {
+        "interframe_interior_mad_min": 1.463,
+        "interframe_interior_mad_median": 1.766,
+        "interframe_interior_mad_max": 2.001,
+        "zero_diff_steps": 0
+      },
+      "notes": "Smooth continuous sub-pixel downward tilt across all 212 frames; entire Ether Monument framed cleanly inside mat; hyphenated credit legible with no overlap; clean hard cut into P4:08b at 7.06 s (timeline 335.58 s) matching downward tilt direction and credit baseline."
+    },
+    {
+      "finding": "F05",
+      "row_id": "P4:07a",
+      "verdict": "FIX",
+      "timeline_s": [319.98, 325.33],
+      "source_window_s": [0.0, 5.35],
+      "media_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J7177_repairs_v07/P4_07a_lite8s_t01_crop1080x608_v07_silent.mp4",
+      "sha256": "019d04e9655d6df3adbb663860346aafe54d9dccc604c9e1ad9256165943eae2",
+      "sha256_verified": true,
+      "probe": {
+        "width": 1920,
+        "height": 1080,
+        "fps": "24/1",
+        "frames": 192,
+        "duration_s": 8.0,
+        "audio_streams": 0,
+        "bytes": 10980512
+      },
+      "watched_windows": [
+        {"clip": "P4_07a", "ms": [0, 5350], "fps": 8, "resolution": "medium"},
+        {"clip": "P4_07a", "ms": [4700, 5375], "fps": 24, "resolution": "high"}
+      ],
+      "defect": {
+        "source_frames": [120, 126],
+        "source_s": [5.0, 5.25],
+        "timeline_s": [324.98, 325.23],
+        "fades_by_frame": 128,
+        "bbox_1920x1080": [1392, 754, 1399, 757],
+        "f120_blue_peak_xy": [1394, 756],
+        "f120_blue_peak_rgb": [46, 35, 64],
+        "f120_local_median_rgb": [63, 35, 25],
+        "f121_red_peak_xy": [1398, 754],
+        "f121_red_peak_rgb": [108, 13, 4],
+        "f121_local_median_rgb": [62, 34, 23],
+        "f121_mag40_px": 18,
+        "f121_bright_red_px": 14,
+        "orig_f120_max_b_minus_g": 26,
+        "orig_f121_max_r_minus_g": 91,
+        "orig_f121_max_mag": 50.5,
+        "clean_span_s": [0.0, 4.9583],
+        "evidence_image_outside_git": "/Volumes/MiniWork/scratch/j7189-evidence/f05_v07_f119_f128_zoom.jpg"
+      },
+      "notes": "Old f128 lower-right paper spot is cropped out, and 0.000-4.958 s is clean. At 5.000 s (f120, timeline 324.98 s) a foreground dust mote on the dark desk abruptly glitches blue-and-red, flashes bright crimson at 5.042 s (f121), and leaves a dark maroon blotch through f126 (5.250 s) before fading out on f127-f128. Missed by the single-threshold (r+b)/2 - g > 60 check."
+    },
+    {
+      "finding": "F07",
+      "row_id": "P4:08b_arch_ether_monument",
+      "verdict": "KEEP",
+      "timeline_s": [335.58, 340.88],
+      "source_window_s": [0.0, 5.3],
+      "media_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J7177_repairs_v01/P4_08b_arch_ether_monument_labelfix_v01.mp4",
+      "sha256": "affe88815ce12c6ad24c9a6f405fa909717ac8b3e39abf7ab802c7345112834a",
+      "sha256_verified": true,
+      "probe": {
+        "width": 1920,
+        "height": 1080,
+        "fps": "30/1",
+        "frames": 159,
+        "duration_s": 5.3,
+        "audio_streams": 0,
+        "bytes": 3882330
+      },
+      "watched_windows": [
+        {"clip": "P4_08b", "ms": [0, 5300], "fps": 8, "resolution": "medium"},
+        {"clip": "P4_08b", "ms": [0, 1200], "fps": 12, "resolution": "high"},
+        {"clip": "P4_08b", "ms": [3150, 3650], "fps": 24, "resolution": "high"},
+        {"clip": "P4_08b", "ms": [4650, 5300], "fps": 24, "resolution": "high"}
+      ],
+      "motion_metrics": {
+        "interframe_interior_mad_min": 18.252,
+        "interframe_interior_mad_median": 20.201,
+        "interframe_interior_mad_max": 29.464,
+        "zero_diff_steps": 0
+      },
+      "cue_intervals_verified_rel_s": {
+        "credit_before": [0.0, 3.36],
+        "label_monument": [3.36, 4.86],
+        "credit_after": [4.86, 5.3]
+      },
+      "notes": "MONUMENT sits cleanly in dark paper below cream mat (zero border collision); strict mutual exclusion with bottom-left credit at both 3.36 s and 4.86 s; smooth continuous 30 fps downward drift across all 159 frames. Inherited 0.44 s tail credit return (4.86-5.30 s) from v08 noted as non-blocking."
+    }
+  ]
+}
