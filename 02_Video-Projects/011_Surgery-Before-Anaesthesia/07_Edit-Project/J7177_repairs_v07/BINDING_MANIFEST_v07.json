@@ -1,0 +1,121 @@
+{
+  "job": "J7177",
+  "version": "v07",
+  "producer": "claudecode",
+  "self_accepted": false,
+  "ruling": "Chief (claude) on J7179, HOS PR #1350, 27 Dec 2026 00:44Z: F04 Moulton, F05 fixed crop, F06 drop card, F07 no change. F01-F03 not authorised here.",
+  "review_ref": "J5669 / HOS PR #1348 (2625b9b8)",
+  "spend_gbp": 0,
+  "generation_credits": 0,
+  "generation": "none",
+  "perception": "still frames and tool measurements only; no motion or audio review claimed",
+  "base_plan": {
+    "path": "J5678_retime_v02/PICTURE_PLAN_v06b_j5678.json",
+    "sha256": "a0055f4be71aed8fffafc9694d997fee83bfc8ac0ecc1ab4405c2e077c0d147b",
+    "changed": false
+  },
+  "unchanged": "row order, in/out, durations, delta -13.92, both WAVs (original + derivative), 5/8/15/25/45 milestones, every other row binding, originals on the NAS",
+  "cue_schedule": {
+    "path": "J7177_repairs_v07/OVERLAY_CUE_SCHEDULE_v07_j7177.json",
+    "supersedes": "J7177_repairs_v01/OVERLAY_CUE_SCHEDULE_v06_j7177.json"
+  },
+  "bindings": [
+    {
+      "finding": "F04",
+      "row_id": "P4:08a",
+      "timeline_s": [
+        328.52,
+        335.58
+      ],
+      "source_window_s": [
+        0.0,
+        7.06
+      ],
+      "old_path": "02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_clips_v01/P4_08a_lite8s_t01_silent.mp4",
+      "old_sha256": "79dd1614ed926e70e105f51be79a8c23f1d4807c9e4db40b96594aec2f7e9de4",
+      "new_path": "02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J7177_repairs_v07/P4_08a_arch_ether_monument_moulton_v07.mp4",
+      "new_sha256": "9abd20d1bfba2ab5ad9d428d10ff902efc1d460b07a590e70652942b4f3f9269",
+      "probe": {
+        "width": 1920,
+        "height": 1080,
+        "fps_raw": "30/1",
+        "frames": 212,
+        "duration_s": 7.067,
+        "audio_streams": 0,
+        "bytes": 872568
+      },
+      "source": {
+        "path": "02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J7179_repair_proposal_v01/sources/Ether_Monument_Moulton_NYPL_G90F337_135F.jpg",
+        "sha256": "e23821ab076c2e136ee8a4f8b22d0e7b63f3c55edd510bf252609a9e98acb926",
+        "commons_sha1": "3a8bf400342a7cdc1a8355312e24b4f8ddb0b3e3",
+        "title": "File:Ether_Monument,_Boston_Public_Garden,_by_Moulton,_John_S.,_b._1820_or_1.jpg",
+        "creator": "John S. Moulton (b. 1820 or 1821), c.1865-1890",
+        "holder": "NYPL, Robert N. Dennis collection, G90F337_135F, b11707576",
+        "licence": "PD-Scan / PD-US; attribution not required, credited anyway",
+        "api_record": "J7179_repair_proposal_v01/F04_moulton_commons_api_2026-12-26.json"
+      },
+      "renderer": "J7177_repairs_v07/render_f04_moulton_v07.py",
+      "recipe": "left stereo panel crop=1063:1143:262:92; float view window 1063x1052 (92% of panel height) tilting top 0 -> 90.66 px over 7.06 s, scaled 0.8555 (downscale) to 909x900 on the v08 mat at (505,48); whole monument (group top to granite basin) inside the window on every frame; credit baked bottom-left for the whole row; no label (MONUMENT stays in P4:08b)",
+      "no_freeze_stretch": "212 distinct frames at 30 fps = 7.0667 s; window used [0, 7.06)"
+    },
+    {
+      "finding": "F05",
+      "row_id": "P4:07a",
+      "timeline_s": [
+        319.98,
+        325.33
+      ],
+      "source_window_s": [
+        0.0,
+        5.35
+      ],
+      "old_path": "02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_clips_v01/P4_07a_lite8s_t01_silent.mp4",
+      "old_sha256": "d9642bf1944d86fc637d75d62148fcb442a0479b40dd102f57113b2897246e74",
+      "new_path": "02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J7177_repairs_v07/P4_07a_lite8s_t01_crop1080x608_v07_silent.mp4",
+      "new_sha256": "019d04e9655d6df3adbb663860346aafe54d9dccc604c9e1ad9256165943eae2",
+      "probe": {
+        "width": 1920,
+        "height": 1080,
+        "fps_raw": "24/1",
+        "frames": 192,
+        "duration_s": 8.0,
+        "audio_streams": 0,
+        "bytes": 10980512
+      },
+      "derived_from": "the unpatched original above (same take, same provenance); delogo binding 1a4f0159...31fd is REJECTED and not used",
+      "edit": "ffmpeg crop=1080:608:4:112, scale=1920:1080 lanczos (x1.778 from source pixels; x1.185 more than the plain 1280->1920 upscale, under the 1.68 limit), libx264 crf 12, all 192 frames, no audio; no temporal edit, fill, freeze, stretch, blur or inpaint",
+      "crop_right_edge_x": 1084,
+      "spot_native_xy": "x 1090-1104, y 611-623 on f128 (outside the crop)"
+    },
+    {
+      "finding": "F07",
+      "row_id": "P4:08b_arch_ether_monument",
+      "change": "none",
+      "binding_sha256": "affe88815ce12c6ad24c9a6f405fa909717ac8b3e39abf7ab802c7345112834a",
+      "status": "candidate for J5669 (unchanged from PR #1349)"
+    }
+  ],
+  "cue_changes": [
+    {
+      "finding": "F06",
+      "text": "No claimant named",
+      "row_id": "P4:09a",
+      "action": "dropped (external overlay removed, added to held with reason)"
+    },
+    {
+      "finding": "F04",
+      "text": "Ether Monument, Boston Public Garden. John S. Moulton, c.1865-90. NYPL / Public domain",
+      "row_id": "P4:08a",
+      "action": "baked archive credit added 328.52-335.58"
+    },
+    {
+      "finding": "F07",
+      "action": "credits[] entry for P4:08b media_sha256 corrected 5961c817 -> affe8881 to match the PR #1349 binding (times unchanged)"
+    }
+  ],
+  "still_open": {
+    "F01": "parked: needs Flow remint, Chief rules separately",
+    "F02": "parked: same",
+    "F03": "parked: same"
+  }
+}
