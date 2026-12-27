@@ -1,0 +1,336 @@
+{
+  "schema": "hos_011_j7244_redesign_scope_v01",
+  "job": "J7244",
+  "film": "011_Surgery-Before-Anaesthesia",
+  "author": "macbook-2 (Gemini Neon High)",
+  "created_at_utc": "2026-12-27T15:30:00Z",
+  "authorised": false,
+  "executed": false,
+  "spend_gbp": 0,
+  "generation_credits": 0,
+  "picture_pass": false,
+  "assembly_release": false,
+  "locked_invariants": {
+    "plan": "07_Edit-Project/J5678_retime_v02/PICTURE_PLAN_v06b_j5678.json",
+    "plan_sha256": "a0055f4be71aed8fffafc9694d997fee83bfc8ac0ecc1ab4405c2e077c0d147b",
+    "cue_schedule": "07_Edit-Project/J7177_repairs_v07/OVERLAY_CUE_SCHEDULE_v07_j7177.json",
+    "delta_s": -13.92,
+    "row_count": 89,
+    "film_end_s": 521.38,
+    "narration_end_s": 518.80,
+    "vo_changed": false,
+    "opening_milestones_s": {
+      "answer_image_by": 5,
+      "title_question_ends": 3.88,
+      "promise_ends": 9.92,
+      "stakes_speed_ends": 22.14,
+      "first_concrete_fact_possible_ends": 29.88
+    }
+  },
+  "bounded_investigation": {
+    "active_investigation_limit_min": 20,
+    "active_investigation_actual_min": 10,
+    "max_candidate_assets_in_depth": 3,
+    "candidate_assets_examined_in_depth": 3,
+    "inspection_method": "Native MP4 frame decoding via read_file VideoOptions (2 fps across full clip duration at medium resolution), ffprobe technical probe, and SHA-256 verification on NAS; zero failed takes retested; zero f142 reuse.",
+    "candidates": [
+      {
+        "rank": 1,
+        "target_row": "P1:06",
+        "rel_path": "04_Generated-Clips/J5668_clips_v01/P4_09b_lite8s_t01_silent.mp4",
+        "sha256": "7986132ebdb5fefebfdcc105a76e75f16a00ba69bc393236aac5a2a606ef185e",
+        "bytes": 964887,
+        "spec": "1280x720, 24/1 fps, 192 frames, 8.000 s, 0 audio streams",
+        "existing_use": "P4:09b [346.28, 352.34) uses source [0.00, 6.06); J6960 KEEP, J5669 KEEP",
+        "unused_interval_s": [6.06, 8.00],
+        "unused_duration_s": 1.94,
+        "inspected_interval_s": [0.0, 8.0],
+        "verdict": "UNSUITABLE",
+        "findings": [
+          "Only existing approved native-motion clip depicting canon Robert Liston (balding high forehead, grey side-whiskers, black frock coat, dark cravat) in the London lecture theatre.",
+          "Factual anachronism blocker: Peter Squire's Dec 1846 two-chamber glass ether inhaler with sponge, brass valve and coiled breathing tube dominates the entire left half of the frame (x ~12-46%) across 0.00-8.00 s. P1:06 (22.42-30.28 s) narrates pre-1846 awake surgical speed before ether is introduced at 30.28 s.",
+          "Cropping out the inhaler (right half only) would require ~3.0x upscale from 720p to 1080p, violating upscale limits and cutting off body/table.",
+          "Disjoint unused tail [6.06, 8.00) is only 1.94 s (< 7.86 s) and still displays the inhaler."
+        ]
+      },
+      {
+        "rank": 2,
+        "target_row": "P1:06",
+        "rel_path": "04_Generated-Clips/hybrid_v01/P1_01b_t01.mp4",
+        "sha256": "a702ed751f711095200ffae98a2a3410d063da2c0c67a029a477924ae5be2dc3",
+        "bytes": 2339880,
+        "spec": "1280x720, 24/1 fps, 190 frames, 7.916667 s, 0 audio streams",
+        "existing_use": "P1:03 [10.40, 14.20) uses source [0.00, 3.80); J4643 KEEP",
+        "unused_interval_s": [3.80, 7.916667],
+        "unused_duration_s": 4.116667,
+        "inspected_interval_s": [0.0, 7.916],
+        "verdict": "UNSUITABLE",
+        "findings": [
+          "Unused tail [3.80, 7.917) continues pushing toward the mahogany surgical knife case beside the strapped oak chair (zero ether apparatus, zero pocket watches).",
+          "Visual defect blocker: visible indoor white dust/snowstorm specks intensify heavily from ~3.50 s through 7.91 s across dark wood and window light.",
+          "Editorial & coverage blockers: contains neither Robert Liston nor medical students, falls 0.14 s short of the 26.02-30.28 s second clause (4.26 s), repeats P1:03 just 8-12 s earlier, and still leaves 22.42-26.02 s (Liston WHO card 23.88-27.08 s) with zero approved pre-ether Liston footage."
+        ]
+      },
+      {
+        "rank": 3,
+        "target_row": "P5:05a / P5:05b",
+        "rel_path": "04_Generated-Clips/J5668_step3_still_pushes_v01/P5_04b_stillpush_2cut_v01_silent.mp4",
+        "sha256": "74ac61706df0133ccd5f3290797db70b529618708e6f58de39047a725024d142",
+        "bytes": 2632498,
+        "spec": "1920x1080, 30/1 fps, 228 frames, 7.600 s, 0 audio streams",
+        "existing_use": "P5:04b [388.04, 395.58) uses source [0.00, 7.54); J7009 Chief accepted; flagged F03 in J5669 solely due to downstream P5:05a/05b mismatch",
+        "unused_interval_s": [7.54, 7.60],
+        "unused_duration_s": 0.06,
+        "inspected_interval_s": [0.0, 7.6],
+        "verdict": "CONTINUITY_ANCHOR_ONLY_UNSUITABLE_FOR_05A_05B",
+        "findings": [
+          "Only approved moving clip depicting canon James Young Simpson (dark wavy hair, side-whiskers, bare chin, black bow tie, black frock coat) in the lamplit panelled Edinburgh evening room.",
+          "Unused tail is only 0.06 s (cannot supply 5.98 s or 5.02 s without duplicate playback).",
+          "Depicts Simpson alone inspecting a small cut-glass bottle; contains zero companions (Drs. Keith and Duncan), zero dinner-table sniffing from tumblers, and zero collapse onto the floor."
+        ]
+      }
+    ],
+    "other_existing_approved_assets_ruled_out_by_metadata": [
+      {
+        "rel_path": "04_Generated-Clips/J5668_clips_v01/P5_02a_omni12_5s_omni_t01_silent.mp4",
+        "sha256": "643af5610c572d87eb3294e5fd5872294bd205526a322453ab4a123a7ce2949a",
+        "reason": "Dec 1846 ether operation with Squire inhaler and sleeping patient (anachronistic for P1:06); 5.00 s total, 3.77 s used."
+      },
+      {
+        "rel_path": "04_Generated-Clips/J5668_step3_still_pushes_v01/P5_03b_stillpush_2cut_v01_silent.mp4",
+        "sha256": "27293c402f046708fdab352956acc9c02f35069a15c2400910ce6553d5e7f9ba",
+        "reason": "Liston gesturing to Dec 1846 ether apparatus (anachronistic for P1:06); 7.467 s < 7.86 s and already used 7.40 s in P5:03b."
+      },
+      {
+        "rel_path": "07_Edit-Project/J2563_archive_composites_v09/P5_04a.mp4",
+        "sha256": "c7d6916b0906d026c7844bc9b6ec880c338572864aa873eb16fe7ee698f37c57",
+        "reason": "E. Board painting of 21 Dec 1846 ether operation (anachronistic for P1:06); 6.767 s < 7.86 s; baked archive credit 0.00-3.50 s."
+      },
+      {
+        "rel_path": "07_Edit-Project/J2563_archive_composites_v09/P5_06a_arch_simpson_1847.mp4",
+        "sha256": "8b558db9e4279ecba5b734f487d77e7c8d3b27a676ca2371f692ac3b29766fac",
+        "reason": "Simpson Nov 1847 pamphlet title page; 6.30 s already used 100% in P5:06a immediately following P5:05b, with baked credit 0.00-3.50 s."
+      },
+      {
+        "rel_path": "04_Generated-Clips/hybrid_v01/P5_06b_t01.mp4",
+        "sha256": "846d1420db729bed5ea6b5b251120c73930dbb5284a26bde7c27abf8eb9b3539",
+        "reason": "John Snow in 1853 London royal bedchamber (wrong person, place, year and scene for Simpson 1847 Edinburgh)."
+      }
+    ]
+  },
+  "feasibility_decision": {
+    "status": "INFEASIBLE_USING_EXISTING_APPROVED_MOVING_MATERIAL_ALONE",
+    "per_row": {
+      "P1:06": "INFEASIBLE — zero approved pre-1846 moving footage of canon Robert Liston exists; all approved canon Liston moving clips contain the anachronistic Dec 1846 ether inhaler, and the P1:01b surgical-case tail has heavy indoor snow specks and no Liston.",
+      "P5:05a": "INFEASIBLE — zero approved moving footage of canon bare-chin/black-bow Simpson with his two dining companions sniffing chloroform exists; all prior 05a clips are rejected, and P5:04b has only 0.06 s unused and depicts Simpson alone.",
+      "P5:05b": "INFEASIBLE — zero approved moving footage of the same three men collapsed/out cold on the Edinburgh dining-room floor exists; all prior 05b clips are rejected."
+    }
+  },
+  "old_to_proposed_row_mapping": [
+    {
+      "row_id": "P1:06",
+      "old_v06b_binding": {
+        "rel_path": "04_Generated-Clips/hybrid_v01/P1_03a_t01.mp4",
+        "sha256": "bf5fbf8a7a1538fd4f49286356fe25b98d48a79e19285364b6cf03f9ac86c1b7",
+        "status": "REJECTED (J5669 F02)"
+      },
+      "failed_j7225_j7243_takes": [
+        "J7225_f01_f03_clips_v01/P1_06_lite8s_t02_silent.mp4 (225802bc... FIX)",
+        "J7243 P1:06 t03 (FAILED_POLICY, 0 cr, start 054f91a2...)"
+      ],
+      "final_window_s": [22.42, 30.28],
+      "duration_s": 7.86,
+      "proposed_source_window_s": [0.0, 7.86],
+      "min_required_source_duration_s": 7.90,
+      "cfr_grid_note": "At 30 fps CFR assembly grid: 7.86 s = 235.8 frames -> deliver >= 237 frames (7.900 s) at 30 fps or 192 frames (8.000 s) at 24 fps so used window [0.00, 7.86) has >= 1-frame safety margin with zero stretch/freeze.",
+      "locked_spoken_line": "In London, Robert Liston taught students why. Operate as quickly as you can with as little pain as possible.",
+      "word_anchors_s": {
+        "In_London": [22.70, 23.28],
+        "Robert_Liston": [23.62, 24.28],
+        "taught_students_why": [24.40, 25.50],
+        "sentence_pause": [25.50, 26.02],
+        "Operate_to_possible": [26.02, 29.88]
+      },
+      "joins": {
+        "incoming": "Hard cut at 22.42 s from P1:05 (P1_02b_t01.mp4 [0.00, 3.62), awake patient & assistant tray, 'Speed.' ends 22.14 s).",
+        "outgoing": "Hard cut at 30.28 s to P1:07a (P1_07a_stillpush_2cut_v01_silent.mp4 [0.00, 4.02), Boston theatre establish, 'In October 1846...')."
+      },
+      "cues_in_or_crossing_row": [
+        {
+          "kind": "label",
+          "text": "SPEED",
+          "in_s": 21.66,
+          "out_s": 23.26,
+          "note": "0.84 s tail from P1:05; clears Liston WHO card by 0.62 s."
+        },
+        {
+          "kind": "who",
+          "text": "Robert Liston (1794–1847) — London surgeon",
+          "in_s": 23.88,
+          "out_s": 27.08,
+          "note": "Lower-third; must stay legible over dark coat/wooden lectern with zero collision with Liston's face or hero action."
+        },
+        {
+          "kind": "portrait_credit",
+          "text": "Portrait: C. Turner (1840), Wellcome / CC BY 4.0",
+          "in_s": 23.88,
+          "out_s": 27.08,
+          "status": "scheduled_with_name_card (only when Turner portrait is displayed with WHO card)"
+        }
+      ],
+      "missing_input": "Clean pre-1846 London lecture-theatre plate (>= 7.90 s) of canon Robert Liston facing camera through 29.88 s, zero ether inhaler, zero pocket watches, zero text."
+    },
+    {
+      "row_id": "P5:05a",
+      "old_v06b_binding": {
+        "rel_path": "04_Generated-Clips/J5668_clips_v01/P5_05a_lite8s_t01_silent.mp4",
+        "sha256": "033dd381c5f79566b91a8200a89ad6ab96491a1c27f63c1b62daab07902146eb",
+        "status": "REJECTED (J5669 F03)"
+      },
+      "failed_j7225_j7243_takes": [
+        "J7225_f01_f03_clips_v01/P5_05a_lite8s_t01_silent.mp4 (76fcbd22... FIX)",
+        "J7243_repair_clips_v02/P5_05a_lite8s_t02_silent.mp4 (10bae13d... FIX; f142 forbidden)"
+      ],
+      "final_window_s": [395.58, 401.56],
+      "duration_s": 5.98,
+      "proposed_source_window_s": [0.0, 5.98],
+      "min_required_source_duration_s": 6.00,
+      "cfr_grid_note": "At 30 fps CFR assembly grid: 5.98 s = 179.4 frames -> deliver >= 180 frames (6.000 s) at 30 fps or >= 144 frames (6.000 s) at 24 fps.",
+      "locked_spoken_line": "One evening, he and two friends sniffed a liquid called chloroform at his dinner table,",
+      "word_anchors_s": {
+        "One_evening": [396.02, 396.66],
+        "he_and_two_friends": [396.80, 397.84],
+        "sniffed_a_liquid_called": [397.92, 399.26],
+        "chloroform": [399.32, 400.10],
+        "at_his_dinner_table": [400.14, 401.24]
+      },
+      "joins": {
+        "incoming": "Hard cut at 395.58 s from P5:04b (P5_04b_stillpush_2cut_v01_silent.mp4 [0.00, 7.54), bare-chin black-bow Simpson holding cut-glass bottle beside brass oil lamp in panelled Edinburgh evening room).",
+        "outgoing": "Hard cut at 401.56 s to P5:05b (aftermath on floor, 'and moments later...' starts 401.88 s — explicit temporal ellipsis in narration)."
+      },
+      "cues_in_or_crossing_row": [
+        {
+          "kind": "label",
+          "text": "CHLOROFORM",
+          "in_s": 399.32,
+          "out_s": 401.32,
+          "note": "Clears Simpson WHO card (ends 395.06 s in P5:04b) by 4.26 s and ends 0.24 s before the 401.56 s cut to P5:05b."
+        }
+      ],
+      "missing_input": "Clean moving plate (>= 6.00 s) matching P5:04b bare-chin/black-bow Simpson, two companions (Keith & Duncan), same evening dining room and oil lamp, with rigid non-deforming clear tumblers and zero glass-to-face contact or facial-hair drift."
+    },
+    {
+      "row_id": "P5:05b",
+      "old_v06b_binding": {
+        "rel_path": "04_Generated-Clips/J5668_clips_v01/P5_05b_lite8s_t01_silent.mp4",
+        "sha256": "e933016e47191b5f95dc272e3ff76ef76f4c734b22cbbf739d668ad0bc94620d",
+        "status": "REJECTED (J5669 F03)"
+      },
+      "failed_j7225_j7243_takes": [
+        "J7225_f01_f03_clips_v01/P5_05b_lite8s_t01_silent.mp4 (6bdf74a6... FIX)",
+        "J7243 P5:05b UNSTARTED"
+      ],
+      "final_window_s": [401.56, 406.58],
+      "duration_s": 5.02,
+      "proposed_source_window_s": [0.0, 5.02],
+      "min_required_source_duration_s": 5.066667,
+      "cfr_grid_note": "Resolves the J7225 120-vs-121 frame discrepancy: at 24 fps, 5.02 s * 24 = 120.48 frames (frame 120 ends at 5.0417 s, frame index 0..120 = 121 frames); at 30 fps CFR assembly grid, 5.02 s * 30 = 150.6 frames -> deliver >= 152 frames (5.067 s) at 30 fps or 144/192 frames (6.0/8.0 s) at 24 fps so the 30 fps CFR assembler samples cleanly past 5.02 s without endpoint truncation or stretch.",
+      "locked_spoken_line": "and moments later, all three were out cold on the floor.",
+      "word_anchors_s": {
+        "and_moments_later": [401.88, 402.98],
+        "all_three_were_out_cold_on_the_floor": [403.54, 405.64]
+      },
+      "joins": {
+        "incoming": "Hard cut at 401.56 s from P5:05a (honours spoken temporal ellipsis 'and moments later' rather than requiring a single-take chair-to-floor fall).",
+        "outgoing": "Hard cut at 406.58 s to P5:06a_arch_simpson_1847 (P5_06a_arch_simpson_1847.mp4 [0.00, 6.30), Simpson 1847 pamphlet title page with baked archive credit 406.58-410.08 s)."
+      },
+      "cues_in_or_crossing_row": [],
+      "missing_input": "Clean moving aftermath plate (>= 5.07 s) showing the exact same three men (bare-chin/black-bow Simpson + same two companions) peacefully unconscious on the dining-room floor/beside chairs in the same lamplit room, staying strictly asleep/motionless with zero rising, waking, or re-collapsing."
+    }
+  ],
+  "concrete_alternative_shot_designs_unexecuted": {
+    "route_1_zero_credit_stillpush_on_kept_stills": {
+      "label": "Route 1 — Zero-Credit Kept-Still 2-Cut Slow-Push (0 new stills, 0 Flow credits, GBP 0)",
+      "precedent": "Identical PIL Lanczos subpixel 2-cut slow-push pipeline Chief-accepted on 17 rows of HOS 011 (J7009 P3:04b/P3:06b/P5:04b/etc. and J7016 P1:07a–P1:13), specifically used when Veo 3.1 Lite hit policy refusals (P3:04b) or glass/flame morphing (P5:04b).",
+      "rows": {
+        "P1:06": {
+          "source_still_rel": "04_Generated-Clips/J7243_p1_06_stills_v02/P1_06_start_J7243_t4.png",
+          "source_still_sha256": "054f91a2f1f2857af4064ebc79a3b2d9c7cca4e7f117794e31db61e0ab405ee3",
+          "output_spec": "1920x1080, 30 fps, 237 frames (7.900 s >= 7.86 s), silent, max_upscale <= 1.68x",
+          "cuts": [
+            {"cut": 1, "source_s": [0.0, 3.9333], "timeline_s": [22.42, 26.35], "zoom": [1.0, 1.045], "framing": "Wide theatre + canon Liston + students; clean lower-third for WHO card onset at 23.88 s."},
+            {"cut": 2, "source_s": [3.9333, 7.90], "timeline_s": [26.35, 30.28], "zoom": [1.15, 1.195], "framing": "Medium-closer on canon Liston front-facing + hands/tray through 29.88 s fact."}
+          ]
+        },
+        "P5:05a": {
+          "source_still_rel": "04_Generated-Clips/J7225_f01_f03_stills_v01/P5_05a_start_J7225_t1.png",
+          "source_still_sha256": "693f99fca7453ffd0884b168a06bc8a735c0ffe355a8019b3cb293d5600a556d",
+          "output_spec": "1920x1080, 30 fps, 180 frames (6.000 s >= 5.98 s), silent, max_upscale <= 1.68x",
+          "cuts": [
+            {"cut": 1, "source_s": [0.0, 3.00], "timeline_s": [395.58, 398.58], "zoom": [1.0, 1.045], "framing": "Wide dining table: all three matching men holding rigid clear tumblers beside brass oil lamp."},
+            {"cut": 2, "source_s": [3.00, 6.00], "timeline_s": [398.58, 401.56], "zoom": [1.14, 1.185], "framing": "Closer on bare-chin black-bow Simpson + tumbler + lamp, clean lower-third for CHLOROFORM 399.32-401.32 s."}
+          ]
+        },
+        "P5:05b": {
+          "source_still_rel": "04_Generated-Clips/J7225_f01_f03_stills_v01/P5_05b_start_J7225_t1.png",
+          "source_still_sha256": "e2939dbcad256d6bf8d34c83bfd08b7526f4b620793d24127809fbb07a85a143",
+          "output_spec": "1920x1080, 30 fps, 152 frames (5.067 s >= 5.02 s), silent, max_upscale <= 1.68x",
+          "cuts": [
+            {"cut": 1, "source_s": [0.0, 2.5333], "timeline_s": [401.56, 404.09], "zoom": [1.0, 1.045], "framing": "Wide dining room aftermath matching spoken 'and moments later': all three men slumped on carpet/chairs."},
+            {"cut": 2, "source_s": [2.5333, 5.0667], "timeline_s": [404.09, 406.58], "zoom": [1.14, 1.185], "framing": "Closer drift onto slumped trio and lamplit table through 406.58 s cut to Simpson 1847 pamphlet."}
+          ]
+        }
+      },
+      "tradeoffs": [
+        "Zero credits, zero policy-refusal risk, zero glass deformation, zero facial-hair drift, zero rise-and-recollapse defect.",
+        "Cadence trade-off (flagged candidly for Chief): creates consecutive still-push runs (P1:06–P1:11 + P1:13 in Part 01, and P5:04b–P5:05b = 3 consecutive rows / 18.54 s in Part 05) while Flow is not capped."
+      ]
+    },
+    "route_2_hybrid_generated_motion_redesign": {
+      "label": "Route 2 (Recommended if Chief prefers generated motion & breaking consecutive still-push runs) — Separately Bounded Root-Cause Redesign (23-48 Flow credits, GBP 0)",
+      "rows": {
+        "P1:06": {
+          "shot_redesign": "Non-blade 1844 UCL surgical lecture scene: canon Robert Liston (referenced strictly from P4_09b_start_v02.png 031b7501...) stands front-three-quarter behind a plain oak lecture lectern with an open blank leather lecture notebook in the steep wooden London medical amphitheatre, gesturing emphatically with open empty hands to seated students in dark coats. Strictly zero blades, zero surgical instruments, zero patients, zero pocket watches, zero ether inhaler, zero text.",
+          "why_not_disguise": "Genuinely reflects the exact primary source behind the locked spoken line — Robert Liston's 1844 UCL surgical lecture ('You must study to perform the operation with as little pain to the patient as possible', Alan J. Hawk, CORR 2021 / PMC8083913) — rather than disguising a surgical-blade prompt.",
+          "proposed_route": "1 free Nano Banana 2.1 High 16:9 start still (0 cr, non-maker KEEP gate) + 1 bounded Flow Veo 3.1 Lite 8s 720p take (5 cr) OR Flow Omni 1.2 Flash 8s 720p take (24 cr, --allow-omni).",
+          "credits_expected": "5 (Lite) or 24 (Omni 1.2 Flash)"
+        },
+        "P5:05a": {
+          "shot_redesign": "Stationary-glass dinner-table cutaway: same evening dining room, patterned wallpaper, lit brass oil lamp, and bare-chin black-bow Simpson + Keith + Duncan (referenced from P5_04b_start_rec_t1.png 350389b3... and P5_05a_start_J7225_t1.png 693f99fc...). All three small rigid clear tumblers REST STATIONARY on the mahogany table while the three men lean slightly forward over them to sniff — eliminating moving glassware near noses/lips altogether. Zero smoke/vapour, zero moustache drift.",
+          "proposed_route": "1 free Nano Banana 2.1 High 16:9 start still (0 cr, non-maker KEEP gate) + 1 bounded Flow Omni 1.2 Flash 6s or 8s 720p take (18-24 cr, --allow-omni; matches studio/RULES.md rule using Omni 1.2 Flash after Veo 3.1 Lite UAT fails on fragile glass/character consistency).",
+          "credits_expected": "18 (6s Omni) or 24 (8s Omni)"
+        },
+        "P5:05b": {
+          "shot_redesign": "Honours spoken time-jump ('and moments later, all three were out cold on the floor') using already-kept aftermath still P5_05b_start_J7225_t1.png (e2939dbc...). Two sub-options: (a) 0-credit kept_still_2cut_slow_push (breaks consecutive still-push because P5:05a above is true Omni motion, with zero risk of rising/waking); OR (b) 1 bounded Flow Veo 3.1 Lite 8s (5 cr) or Omni 1.2 Flash 6s (18 cr) take with strict J6957 Rule-6 sleeping lock (zero rising, zero blinking, lamp flicker + subtle drift only).",
+          "credits_expected": "0 (stillpush hybrid) or 5 (Lite Rule-6) or 18 (6s Omni)"
+        }
+      },
+      "total_expected_credits": "23-48 Flow credits (GBP 0), requiring separate explicit Chief authorisation; existing J7225/J7243 budgets do not roll forward."
+    }
+  },
+  "gemini_factual_depiction_check": {
+    "checked_by": "macbook-2 (Gemini Neon High)",
+    "checked_at_utc": "2026-12-27T15:30:00Z",
+    "verdict": "PASS",
+    "checks": [
+      {
+        "row_id": "P1:06",
+        "proposed_depiction": "Robert Liston (1794-1847) lecturing London medical students in a steep wooden 1840s theatre from a lectern/table (no ether inhaler, no pocket watches, no blades required).",
+        "primary_source": "OPENING_v03_FACTS_J5674.md (C1/C4/VISUAL MUST 0:23) citing Robert Liston's 1844 UCL surgical lecture via Alan J. Hawk, Clin Orthop Relat Res 2021 (PMC8083913): 'You must study to perform the operation with as little pain to the patient as possible, for that is of the greatest consequence'; FACT_NOTES_v01.md Row 14/20.",
+        "result": "OK — historically accurate, non-anachronistic (no Dec 1846 ether inhaler), respects v06 pocket-watch retirement."
+      },
+      {
+        "row_id": "P5:05a",
+        "proposed_depiction": "James Young Simpson (1811-1870, bare-chin black-bow canon) with two colleagues (Drs. George Keith and Matthews Duncan) seated at Simpson's lamplit Edinburgh dining table on the evening of 4 November 1847 leaning over / sniffing clear liquid chloroform in small glass tumblers (no visible smoke/vapour).",
+        "primary_source": "FACT_NOTES_v01.md Rows 17 & 34 citing H. Laing Gordon, Sir James Young Simpson and Chloroform (1897), pp. 106-108 (quoting Prof. Miller 1848) and RCSEd archive (4 Nov 1847); chloroform is a clear, colourless volatile liquid with no visible smoke cloud.",
+        "result": "OK — historically accurate, physically honest (clear liquid, no invented visible smoke/vapour), matches P5:04b canon Simpson identity and room."
+      },
+      {
+        "row_id": "P5:05b",
+        "proposed_depiction": "Moments later in the same lamplit Edinburgh dining room, all three men (Simpson, Keith, Duncan) unconscious on the floor/slumped beside their dining chairs.",
+        "primary_source": "FACT_NOTES_v01.md Row 34 (Gordon 1897 pp. 106-108 / Prof. Miller 1848) and locked VO 'and moments later, all three were out cold on the floor.'",
+        "result": "OK — aftermath depiction faithfully matches the spoken temporal ellipsis ('moments later') and primary account without inventing a second collapse."
+      }
+    ]
+  }
+}

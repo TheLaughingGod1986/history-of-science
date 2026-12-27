@@ -1,0 +1,220 @@
+{
+  "schema": "hos_011_j7243_failure_evidence_sanitized_v01",
+  "job": "J7244",
+  "parent_failure_job": "J7243",
+  "prior_job": "J7225",
+  "film": "011_Surgery-Before-Anaesthesia",
+  "compiled_by": "macbook-2 (Gemini Neon High)",
+  "compiled_at_utc": "2026-12-27T15:30:00Z",
+  "spend_gbp": 0,
+  "new_credits_spent": 0,
+  "sanitization_note": "All provider account identifiers, account hashes, signed/private provider asset URLs, Flow project/chat URLs, and private network/hostname strings are omitted. Paths are project-relative under the shared working-film store (NAS).",
+  "source_availability_note": "Verified directly against NAS media files, NAS CLIPS_MANIFEST_v02.json, Orbit jobs/queue.json J7243 record, and studio thread #8123389474. Orbit jobs/reviews/J7243/REVIEW.md is held on the Mini pending J7245 privacy review and publication; Mini-local ~/_desk/J7243/{HANDOFF_v01.md,reviews} are not mounted on the MacBook worker. No unseen text from those Mini-local files is fabricated or quoted.",
+  "locked_baseline": {
+    "plan": "07_Edit-Project/J5678_retime_v02/PICTURE_PLAN_v06b_j5678.json",
+    "plan_sha256": "a0055f4be71aed8fffafc9694d997fee83bfc8ac0ecc1ab4405c2e077c0d147b",
+    "delta_s": -13.92,
+    "film_end_s": 521.38,
+    "narration_end_s": 518.80,
+    "original_vo_wav_sha256": "d873f1d0c9158087fd61ce0b9f53de985055d778cd58b8df70c67c0701300ae2",
+    "derivative_vo_wav_sha256": "abb6d94bf8ac8755418b96290a7883f84dfb815885046d8297431e6040c7fbad",
+    "opening_milestones_s": [5, 8, 15, 25, 45]
+  },
+  "j7243_spend_and_budget_status": {
+    "j7243_followup_credits_spent": 5,
+    "j7243_followup_cap_credits": 15,
+    "combined_j7225_j7243_credits_spent": 25,
+    "combined_cap_credits": 35,
+    "flow_balance_before_j7243": 7912,
+    "flow_balance_after_j7243": 7907,
+    "real_money_gbp": 0,
+    "budget_rollover_allowed": false,
+    "ruling": "J7243 Chief ruling (Codex, 27 Dec 2026): no more Creates under J7225/J7243; existing budgets do not roll forward."
+  },
+  "manifest_verified_on_nas": {
+    "rel_path": "04_Generated-Clips/J7243_repair_clips_v02/CLIPS_MANIFEST_v02.json",
+    "bytes": 20228,
+    "sha256": "1625dfcfbf6dcf84606f46f23443697471ffd116aaddabe6ff0b929219f72609",
+    "updated_at_utc": "2026-12-27T15:05:19+00:00"
+  },
+  "rows": {
+    "P1:06": {
+      "final_window_s": [22.42, 30.28],
+      "duration_s": 7.86,
+      "source_window_s": [0.0, 7.86],
+      "j7243_status": "REFUSED_STOP_TRIGGERED",
+      "j7243_free_stills": [
+        {
+          "take": "t3",
+          "rel_path": "04_Generated-Clips/J7243_p1_06_stills_v02/P1_06_start_J7243_t3.png",
+          "bytes": 584973,
+          "sha256": "007d1710000f77b4bdd1c93215e0624760c3a99edd429d17888ee905a88a8f94",
+          "credits": 0,
+          "gemini_verdict": "FIX",
+          "reason": "Repeated reference framing; Liston gaze away from camera."
+        },
+        {
+          "take": "t4",
+          "rel_path": "04_Generated-Clips/J7243_p1_06_stills_v02/P1_06_start_J7243_t4.png",
+          "bytes": 668003,
+          "sha256": "054f91a2f1f2857af4064ebc79a3b2d9c7cca4e7f117794e31db61e0ab405ee3",
+          "credits": 0,
+          "gemini_verdict": "KEEP",
+          "reason": "Front-facing canon Liston with open wooden instrument tray visible in front of him (Gemini r4 start KEEP, r6 start+prompt KEEP)."
+        }
+      ],
+      "j7243_video_attempt": {
+        "take": "t03",
+        "charge_id": "HOS:011:J7225:P1:06:t03",
+        "model": "Veo 3.1 - Lite (8s, 720p, x1)",
+        "start_still_sha256": "054f91a2f1f2857af4064ebc79a3b2d9c7cca4e7f117794e31db61e0ab405ee3",
+        "prompt_sha256": "f594fc203da1a5d7378928d38069100dc719a8cf10a113766f80843b934dee29",
+        "at_utc": "2026-12-27T15:04:35+00:00",
+        "completed_at_utc": "2026-12-27T15:05:19+00:00",
+        "outcome": "FAILED_POLICY",
+        "provider_message_summary": "Result blocked because it may include harmful content; generation refunded.",
+        "credits_debited": 0,
+        "disposition": "Remains refused; no retry; no disguising of refused scene to bypass provider."
+      },
+      "prior_rejected_video_takes": [
+        {
+          "stage": "J5669 F02",
+          "rel_path": "04_Generated-Clips/hybrid_v01/P1_03a_t01.mp4",
+          "bytes": 1896540,
+          "sha256": "bf5fbf8a7a1538fd4f49286356fe25b98d48a79e19285364b6cf03f9ac86c1b7",
+          "reason": "Wrong Liston identity (dark hair/different cravat vs canon high-foreheaded grey side-whiskered Liston) plus distant blurred gallery pocket watches."
+        },
+        {
+          "stage": "J5675 v06 retired",
+          "rel_path": "04_Generated-Clips/hybrid_v01/P1_03b_t01.mp4",
+          "bytes": 1724972,
+          "sha256": "933cb9a576c4de2b5692b10658d01a05c160bdd42dd98ca086a83af9d29f875c",
+          "reason": "Pocket-watch timing visual retired by locked script v06."
+        },
+        {
+          "stage": "J7225 Chief FIX",
+          "rel_path": "04_Generated-Clips/J7225_f01_f03_clips_v01/P1_06_lite8s_t02_silent.mp4",
+          "bytes": 1597216,
+          "sha256": "225802bcc5e7bc863d874908e40506c6130a4bdbd111903d371955c53c35afc1",
+          "reason": "Face turns away before source 7.46 s (timeline 29.88 s fact), cravat obscured, instrument pop-in."
+        }
+      ]
+    },
+    "P5:05a": {
+      "final_window_s": [395.58, 401.56],
+      "duration_s": 5.98,
+      "source_window_s": [0.0, 5.98],
+      "j7243_status": "REJECTED_FIX",
+      "retained_start_still": {
+        "rel_path": "04_Generated-Clips/J7225_f01_f03_stills_v01/P5_05a_start_J7225_t1.png",
+        "bytes": 617165,
+        "sha256": "693f99fca7453ffd0884b168a06bc8a735c0ffe355a8019b3cb293d5600a556d",
+        "gemini_verdict": "KEEP (J7225 r1; rechecked J7243 r4 against prompt v03)"
+      },
+      "j7243_video_attempt": {
+        "take": "t02",
+        "charge_id": "HOS:011:J7225:P5:05a:t02",
+        "model": "Veo 3.1 - Lite (8s, 720p, x1)",
+        "prompt_sha256": "154ba6d5b98e91c08171c0204f3cd11117e6fc6707d2724898e735f430641ef9",
+        "at_utc": "2026-12-27T14:59:04+00:00",
+        "completed_at_utc": "2026-12-27T14:59:59+00:00",
+        "outcome": "HARVESTED_THEN_REJECTED_FIX",
+        "credits_debited": 5,
+        "raw_rel_path": "04_Generated-Clips/J7243_repair_clips_v02/P5_05a_lite8s_t02_raw.mp4",
+        "raw_bytes": 1285598,
+        "raw_sha256": "add6b64e5411e49cc981a8a5511233ec8f3ad9674482b3da72fbc62f34b36fd9",
+        "silent_rel_path": "04_Generated-Clips/J7243_repair_clips_v02/P5_05a_lite8s_t02_silent.mp4",
+        "silent_bytes": 1132712,
+        "silent_sha256": "10bae13d6d751a4bae2a7e5e1b9b4a47b11c6bf18599703b1f1393ab0c561881",
+        "technical": {
+          "width": 1280,
+          "height": 720,
+          "r_frame_rate": "24/1",
+          "frames": 192,
+          "duration_s": 8.0,
+          "silent_audio_streams": 0
+        },
+        "gemini_motion_verdict": "FIX",
+        "faults": [
+          "All three glasses make contact with the men's noses and lips.",
+          "Centre glass deforms in shape across ~0.75-2.9 s real time.",
+          "Last used frame f143 carries minor artefacts (f142 reported clean, but Chief J7243 ruling explicitly forbids choosing f142 as a fix for the earlier glass defects)."
+        ],
+        "disposition": "Remains rejected; must not be bound or patched via f142."
+      },
+      "prior_rejected_video_takes": [
+        {
+          "stage": "J4643 FIX_RECOMMENDED",
+          "rel_path": "04_Generated-Clips/hybrid_v01/P5_05a_t01.mp4",
+          "bytes": 1177342,
+          "sha256": "a850131ae7ced1ac2b2be39cd0d01853e300d1c0e4abf090160463f7772517c9",
+          "reason": "Simpson identity mismatch (short hair and large sideburns vs P5:04b)."
+        },
+        {
+          "stage": "J5669 F03 FIX",
+          "rel_path": "04_Generated-Clips/J5668_clips_v01/P5_05a_lite8s_t01_silent.mp4",
+          "sha256": "033dd381c5f79566b91a8200a89ad6ab96491a1c27f63c1b62daab07902146eb",
+          "reason": "White cravat and chin-bearded Simpson contradicts P5:04b bare-chin black-bow Simpson on the same evening."
+        },
+        {
+          "stage": "J7225 Chief FIX",
+          "rel_path": "04_Generated-Clips/J7225_f01_f03_clips_v01/P5_05a_lite8s_t01_silent.mp4",
+          "bytes": 1633838,
+          "sha256": "76fcbd229a01aef7cb345b82d74cdac07c8e5ca099d37557281f208fca06ca93",
+          "reason": "Moustache appears on Simpson; glass deformation/disappearance."
+        }
+      ]
+    },
+    "P5:05b": {
+      "final_window_s": [401.56, 406.58],
+      "duration_s": 5.02,
+      "source_window_s": [0.0, 5.02],
+      "j7243_status": "UNSTARTED",
+      "j7243_credits_debited": 0,
+      "reason_unstarted": "Blocked by J7225 Step 4 dependency requiring an independently KEPT P5:05a take whose actual last used frame anchors P5:05b. Its 5-credit allowance remained unspent and does not roll forward.",
+      "prior_start_still": {
+        "rel_path": "04_Generated-Clips/J7225_f01_f03_stills_v01/P5_05b_start_J7225_t1.png",
+        "bytes": 569619,
+        "sha256": "e2939dbcad256d6bf8d34c83bfd08b7526f4b620793d24127809fbb07a85a143",
+        "gemini_verdict": "KEEP (J7225 r2; depicts all three matching men already slumped on carpet/chairs in same evening dining room)"
+      },
+      "prior_rejected_video_takes": [
+        {
+          "stage": "J4643 FIX_RECOMMENDED",
+          "rel_path": "04_Generated-Clips/hybrid_v01/P5_05b_t01.mp4",
+          "bytes": 1490136,
+          "sha256": "ff6339b359a39c25497acc0b5004584808f570c44d7625733d99c2254de0b0da",
+          "reason": "Slumped men change faces/hair from 05a; central man older/grey."
+        },
+        {
+          "stage": "J5669 F03 FIX",
+          "rel_path": "04_Generated-Clips/J5668_clips_v01/P5_05b_lite8s_t01_silent.mp4",
+          "sha256": "e933016e47191b5f95dc272e3ff76ef76f4c734b22cbbf739d668ad0bc94620d",
+          "reason": "White cravat and chin-bearded Simpson contradicts P5:04b bare-chin black-bow Simpson on the same evening."
+        },
+        {
+          "stage": "J7225 Chief FIX",
+          "rel_path": "04_Generated-Clips/J7225_f01_f03_clips_v01/P5_05b_lite8s_t01_silent.mp4",
+          "bytes": 974408,
+          "sha256": "6bdf74a62554559a7c03a48832d87b7f02706ac18bbb1ef60a1f7ab5039ec8ce",
+          "reason": "Starts already collapsed, then men rise and collapse a second time."
+        }
+      ]
+    },
+    "P1:01_context_unchanged": {
+      "rel_path": "04_Generated-Clips/J7225_f01_f03_clips_v01/P1_01_lite8s_t01_silent.mp4",
+      "bytes": 2628872,
+      "sha256": "dea32f7ec8697cbdf89e993532f539cf96d12e50a307bcfb52523c3e60c8b190",
+      "status": "Out of J7244 scope; remains candidate only pending J5669 apparatus/motes adjudication per J7225 Chief ruling."
+    }
+  },
+  "holds_and_dependencies": {
+    "J7243": "HELD",
+    "J7225": "HELD",
+    "J7230": "Retains existing dependency order (must bind eventual approved versioned assets, never failed take names)",
+    "J7231": "Retains existing dependency order (full watch after J7230)",
+    "J5669": "Retains independent full-set acceptance authority (also includes unresolved F05 J7189 FIX and P1:01 caveat)",
+    "picture_pass": false,
+    "uat_released": false
+  }
+}
