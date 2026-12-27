@@ -1,0 +1,216 @@
+{
+  "job": "J7231",
+  "refs": {
+    "j7225_pr": "HOS PR #1364 (15725a7c3145341185b9b12847a6deaa8cd45a7f)",
+    "j7243_pr": "HOS PR #1369 (42933b0be1efb9091621425b769c0b9f23626205)",
+    "j7230_pr": "HOS PR #1370 (bb1b9746996c2fbc695ef219f7fc9c63034d185e)"
+  },
+  "film": "HOS:011",
+  "reviewer": "gemini",
+  "independent_of_producer": true,
+  "producer": "claudecode",
+  "reviewed_utc": "2026-12-27T21:14:00Z",
+  "spend_gbp": 0,
+  "generation_credits": 0,
+  "stage_pass": false,
+  "parked_for_chief": true,
+  "full_set_acceptance_job": "J5669",
+  "capabilities_demonstrated": [
+    "moving_video_input"
+  ],
+  "capabilities_not_claimed": [
+    "audio_input"
+  ],
+  "capability_evidence": "Native MP4 video decoding via read_file VideoOptions (ContentLayers=['frames']) at 3-24 fps medium/high across all five bound NAS clips plus a scratch concat of P5:04b->P5:05a->P5:05b->P5:06a; all five clips have 0 audio streams.",
+  "findings": [
+    {
+      "finding": "F01",
+      "row_id": "P1:01",
+      "source_job": "J7225",
+      "verdict": "KEEP",
+      "verdict_caveat": "Motion clean; smoke/vapour wisps (~1.0-4.2 s) and floating dust flecks (~0.5-4.2 s) confirmed in motion and explicitly reserved for J5669 per Chief (claude, 27 Dec 14:46Z & 19:44Z).",
+      "timeline_s": [0.0, 4.2],
+      "source_window_s": [0.0, 4.2],
+      "media_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J7225_f01_f03_clips_v01/P1_01_lite8s_t01_silent.mp4",
+      "sha256": "dea32f7ec8697cbdf89e993532f539cf96d12e50a307bcfb52523c3e60c8b190",
+      "sha256_verified": true,
+      "probe": {
+        "width": 1280,
+        "height": 720,
+        "fps": "24/1",
+        "frames": 192,
+        "duration_s": 8.0,
+        "audio_streams": 0,
+        "bytes": 2628872
+      },
+      "watched_windows": [
+        {"clip": "P1:01", "ms": [0, 4200], "fps": 10, "resolution": "medium"},
+        {"clip": "P1:01", "ms": [0, 4200], "fps": 3, "resolution": "high"}
+      ],
+      "motion_metrics_320x180": {
+        "used_frames": 101,
+        "zero_diff_steps": 0,
+        "mad_min": 1.818,
+        "mad_median": 2.385,
+        "mad_p95": 2.692,
+        "mad_max": 2.832
+      },
+      "notes": "Smooth steady push-in over domed Boston theatre; Morton, Abbott, red chair, ether globe and tiered observers stay coherent with restrained natural motion and zero wobble, flicker or limb morphing. Floating motes (~0.5-4.2 s) and rising white vapour plume from globe (~1.0-4.2 s) confirmed in motion and left for J5669 to decide."
+    },
+    {
+      "finding": "F02",
+      "row_id": "P1:06",
+      "source_job": "J7243",
+      "verdict": "KEEP",
+      "timeline_s": [22.42, 30.28],
+      "source_window_s": [0.0, 7.86],
+      "media_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J7243_stillpush_v01/P1_06_stillpush_2cut_v01_silent.mp4",
+      "sha256": "ea1e69dcaea1ee443b2e5822260f9bc49c036b04e42b5519d89a8a80060ef6f7",
+      "sha256_verified": true,
+      "probe": {
+        "width": 1920,
+        "height": 1080,
+        "fps": "30/1",
+        "frames": 237,
+        "duration_s": 7.9,
+        "audio_streams": 0,
+        "bytes": 2649437
+      },
+      "watched_windows": [
+        {"clip": "P1:06", "ms": [0, 7860], "fps": 6, "resolution": "medium"},
+        {"clip": "P1:06", "ms": [3500, 4500], "fps": 12, "resolution": "high"},
+        {"clip": "P1:06", "ms": [7000, 7860], "fps": 5, "resolution": "high"},
+        {"clip": "P1_03a_t01_identity_ref", "ms": [0, 1000], "fps": 2, "resolution": "high"}
+      ],
+      "motion_metrics_320x180": {
+        "used_frames": 236,
+        "zero_diff_steps": 0,
+        "mad_min": 0.162,
+        "mad_median": 0.306,
+        "mad_p95": 0.374,
+        "mad_max": 25.368,
+        "intentional_cut_s": 3.933
+      },
+      "notes": "Smooth wobble-free two-cut slow push from kept still t4 (054f91a2); crisp punch-in cut at 3.933 s (f118, timeline 26.35 s). Right person (Liston identity matches P1_03a_t01, zero pocket watches), front-facing across entire 0.00-7.86 s including 7.46 s (29.88 s) fact. Cut 2 crops lower half of instrument tray cleanly into medium close-up; WHO card (clip 1.46-4.66 s) clears Liston's face in both cuts."
+    },
+    {
+      "finding": "F03a",
+      "row_id": "P5:05a",
+      "source_job": "J7243",
+      "verdict": "KEEP",
+      "timeline_s": [395.58, 401.56],
+      "source_window_s": [0.0, 5.98],
+      "media_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J7243_stillpush_v01/P5_05a_stillpush_2cut_v01_silent.mp4",
+      "sha256": "f443b1ecbe52fe3045ab0eaef51e806373348e9949fd60b0b922f0c8c171a8e9",
+      "sha256_verified": true,
+      "probe": {
+        "width": 1920,
+        "height": 1080,
+        "fps": "30/1",
+        "frames": 180,
+        "duration_s": 6.0,
+        "audio_streams": 0,
+        "bytes": 2159228
+      },
+      "watched_windows": [
+        {"clip": "P5:05a", "ms": [0, 5980], "fps": 6, "resolution": "medium"},
+        {"clip": "P5:05a", "ms": [2500, 3500], "fps": 12, "resolution": "high"},
+        {"clip": "P5:05a", "ms": [5200, 5980], "fps": 5, "resolution": "high"},
+        {"clip": "concat_P5_04b_05a_05b_06a", "ms": [1200, 3000], "fps": 6, "resolution": "medium"},
+        {"clip": "concat_P5_04b_05a_05b_06a", "ms": [7200, 9000], "fps": 6, "resolution": "medium"}
+      ],
+      "motion_metrics_320x180": {
+        "used_frames": 180,
+        "zero_diff_steps": 0,
+        "mad_min": 0.217,
+        "mad_median": 0.301,
+        "mad_p95": 0.325,
+        "mad_max": 19.431,
+        "intentional_cut_s": 3.0
+      },
+      "notes": "Smooth wobble-free two-cut slow push from kept still t1 (693f99fc); crisp punch-in cut at 3.000 s (f90, timeline 398.58 s). All three men stay cleanly framed in both cuts; Simpson keeps bare upper lip and bare chin throughout (old J7225 moustache drift eliminated). Join from P5:04b holds cleanly. Noted for J5669 awareness: P5:04b+05a+05b form 18.54 s of Chief-authorised consecutive still-push sub-cuts."
+    },
+    {
+      "finding": "F03b",
+      "row_id": "P5:05b",
+      "source_job": "J7243",
+      "verdict": "KEEP",
+      "timeline_s": [401.56, 406.58],
+      "source_window_s": [0.0, 5.02],
+      "media_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J7243_stillpush_v01/P5_05b_v02/P5_05b_stillpush_2cut_v01_silent.mp4",
+      "sha256": "d16e301681aed6f7c52037200cd366bce5c871d2d83ff47a163fd2a2981af1b2",
+      "sha256_verified": true,
+      "probe": {
+        "width": 1920,
+        "height": 1080,
+        "fps": "30/1",
+        "frames": 152,
+        "duration_s": 5.066667,
+        "audio_streams": 0,
+        "bytes": 1846588
+      },
+      "watched_windows": [
+        {"clip": "P5:05b", "ms": [0, 5020], "fps": 6, "resolution": "medium"},
+        {"clip": "P5:05b", "ms": [2100, 3000], "fps": 12, "resolution": "high"},
+        {"clip": "P5:05b", "ms": [4200, 5020], "fps": 5, "resolution": "high"},
+        {"clip": "concat_P5_04b_05a_05b_06a", "ms": [7200, 9000], "fps": 6, "resolution": "medium"},
+        {"clip": "concat_P5_04b_05a_05b_06a", "ms": [12200, 14000], "fps": 6, "resolution": "medium"}
+      ],
+      "motion_metrics_320x180": {
+        "used_frames": 151,
+        "zero_diff_steps": 0,
+        "mad_min": 0.211,
+        "mad_median": 0.364,
+        "mad_p95": 0.460,
+        "mad_max": 20.037,
+        "intentional_cut_s": 2.533
+      },
+      "notes": "Smooth wobble-free two-cut slow push v02 from kept still t1 (e2939dbc); crisp punch-in cut at 2.533 s (f76, timeline 404.09 s). All three slumped men remain fully framed through 5.02 s (v01 face crop fixed; old J7225 sit-up/re-slump eliminated). Join from P5:05a holds cleanly (same three men, wardrobe, table, oil lamp, bottle, room and lighting); cut into P5:06a archival portrait is clean."
+    },
+    {
+      "finding": "F05",
+      "row_id": "P4:07a",
+      "source_job": "J7230",
+      "verdict": "KEEP",
+      "timeline_s": [319.98, 325.33],
+      "source_window_s": [0.0, 5.35],
+      "media_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J7177_repairs_v07/P4_07a_slow0p925_mci_v08_silent.mp4",
+      "sha256": "e13d5503843ab5cf3f5745d40c139f605cc8728a23ab55522a3c35962527b579",
+      "sha256_verified": true,
+      "probe": {
+        "width": 1920,
+        "height": 1080,
+        "fps": "30/1",
+        "frames": 161,
+        "duration_s": 5.366667,
+        "audio_streams": 0,
+        "bytes": 7623614
+      },
+      "watched_windows": [
+        {"clip": "P4:07a_v08", "ms": [0, 5350], "fps": 8, "resolution": "medium"},
+        {"clip": "P4:07a_v08", "ms": [0, 1500], "fps": 6, "resolution": "high"},
+        {"clip": "P4:07a_v08", "ms": [1000, 1500], "fps": 24, "resolution": "high"},
+        {"clip": "P4:07a_v08", "ms": [1500, 3200], "fps": 6, "resolution": "high"},
+        {"clip": "P4:07a_v08", "ms": [3200, 4500], "fps": 6, "resolution": "high"},
+        {"clip": "P4:07a_v08", "ms": [3950, 4350], "fps": 24, "resolution": "high"},
+        {"clip": "P4:07a_v08", "ms": [4500, 5367], "fps": 15, "resolution": "high"},
+        {"clip": "P4:07a_v08", "ms": [4600, 5367], "fps": 12, "resolution": "high"},
+        {"clip": "P4:07a_v07_provenance_check", "ms": [1000, 1400], "fps": 12, "resolution": "high"},
+        {"clip": "P4:07a_v07_provenance_check", "ms": [3650, 4050], "fps": 24, "resolution": "high"}
+      ],
+      "motion_metrics_320x180": {
+        "used_frames": 161,
+        "zero_diff_steps": 0,
+        "mad_min": 1.674,
+        "mad_median": 2.403,
+        "mad_p95": 3.064,
+        "mad_max": 3.160
+      },
+      "non_blocking_notes": [
+        "Faint dark desk-edge mote (f150-f160, 5.00-5.33 s, x~1450) from clean v07 f113-f119 is unnoticeable with zero colour flash.",
+        "Pre-existing tiny ~8x10 px pink backlit dust glint at 1.17-1.42 s (from v07 1.08-1.25 s) and tiny ~10 px reddish glint on fourth leather book spine at 3.96-4.00 s and 4.17-4.25 s (from v07 3.67-3.71 s and 3.83-3.96 s) were already in the v07 clean span, not introduced by minterpolate, and are not noticeable at normal playback."
+      ],
+      "notes": "Old J7189 5.000-5.250 s blue-red desk colour glitch completely eliminated. 0.925x minterpolate slow push is smooth and crisp across all 161 frames with zero duplicate frames and zero warping, ghosting or edge swimming on book spines, ribbon, newspapers or loose sheets."
+    }
+  ]
+}
