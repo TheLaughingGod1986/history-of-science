@@ -1,4 +1,14 @@
-"""Read-only source/eligibility recheck. No archive or removal operations."""
+"""Read-only source/eligibility recheck. No archive or removal operations.
+
+Gate text corrected 27 Dec 2026 (J7193, Chief FIX from J7188) WITHOUT re-running
+this script. recheck_2026-12-27.json is the historical output of the earlier
+text: its measurements stand, but its file-only execution_reason ("metadata
+repair proposals have independent FIX reviews, no accepted restart") is an
+obsolete interpretation. Claude accepted the repaired preparation-only proposal
+on 20 Dec (HOS PR #1131 at 7c7677d4 merged 38b00200; J6472 PR #1221 merged
+941c3978). Restart is barred because the separately reviewed integration
+controller and the other gates in RESUME_2026-12-27.md do not exist yet.
+"""
 import datetime
 import importlib.util
 import json
@@ -45,7 +55,8 @@ for row in rows:
         rec['preservation'] = 'EXCLUDED: approved metadata and commit-map missing; see preservation_2026-12-27.json'
     rec['execution_reason'] = ('source validation STOP' if verdict == 'STOP' else
                                'preservation EXCLUDED' if not row.get('file_only') else
-                               'J5926 restart remains barred: metadata repair proposals have independent FIX reviews, no accepted restart')
+                               'J5926 restart remains barred: preparation-only helper accepted 20 Dec (PR #1131/#1221), '
+                               'but no independently reviewed integration controller or bounded proof exists')
     results.append(rec)
 out = dict(checked_at=datetime.datetime.now(datetime.timezone.utc).isoformat(),
            mode='read only; original helper unchanged; no NAS writes or removals',
