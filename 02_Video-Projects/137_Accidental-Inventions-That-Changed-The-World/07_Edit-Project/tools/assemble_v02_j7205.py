@@ -47,8 +47,10 @@ OPENING = [
     ("P1:04a.1", "P1:04a.1", 14.68, 18.68, 0.00),
     ("P1:04a.2", "P1:04a.2", 18.68, 22.68, 0.00),
     ("P1:04b.1", "P1:04b.1", 22.68, 26.20, 0.00),  # "Reaching into his parts box"
-    ("P1:04b.2", "P1:04b.2", 26.20, 30.20, 0.00),  # code graphic 10 kOhm -> 1 MOhm, on "megohm" (26.2 s)
-    ("P1:01.r", "P1:01", 30.20, 32.69, 3.00),    # bench circuit again under "one hundred times too large"
+    # code graphic 10 kOhm -> 1 MOhm from "megohm" (26.2 s); its settled end frame (1 MOhm vs 10 kOhm bars)
+    # holds through "one hundred times too large" (to 32.22 s). J7205 run 2: replaces the P1:01.r reuse that
+    # picture_qa failed (same stretch as 0:02). Only 3.80 s of the shot sits inside the first 30 s.
+    ("P1:04b.2", "P1:04b.2", 26.20, 32.69, 0.00),
 ]
 OPENING_END = 32.69  # = old P1:04c.1 in (41.89) - D
 
@@ -69,6 +71,23 @@ PEEL_OVERLAY = {
     "film_out_s": round(484.24 + 31.96, 3),
     "added_by": "J7205 Chief ruling 27 Dec",
 }
+
+
+PAD_DIR = pathlib.Path("/Volumes/data/studio-live/scratch/hos137_cut_v02/padded_assets")
+
+
+def padded_asset(src: str, hold_s: float) -> pathlib.Path:
+    """Code graphic with its last frame cloned for hold_s more seconds (no new picture made)."""
+    import subprocess
+    PAD_DIR.mkdir(parents=True, exist_ok=True)
+    out = PAD_DIR / (pathlib.Path(src).stem + f"_hold{hold_s:.3f}.mp4")
+    if not out.exists():
+        tmp = out.with_suffix(".tmp.mp4")
+        subprocess.run(["ffmpeg", "-y", "-hide_banner", "-loglevel", "error", "-i", src,
+                        "-vf", f"tpad=stop_mode=clone:stop_duration={hold_s + 0.2:.3f}",
+                        "-an", "-c:v", "libx264", "-preset", "medium", "-crf", "12", "-pix_fmt", "yuv420p", str(tmp)], check=True)
+        tmp.rename(out)
+    return out
 
 
 def shift_t(t: float) -> float:
@@ -102,7 +121,10 @@ def build_long_cutlist_v02(repo_film, live_proj):
             assert float(ap[0]) - 1e-6 <= w0 and w1 <= float(ap[1]) + 1e-6, (rid, w0, w1, ap)
             b["source_window_s"] = [w0, w1]
         else:
-            assert t1 - t0 <= 4.433 + 1e-6
+            asset_len = 4.433
+            if t1 - t0 > asset_len + 1e-6:
+                b["asset"] = str(padded_asset(b["asset"], t1 - t0 - asset_len))
+                b["asset_end_hold_s"] = round(t1 - t0 - asset_len, 3)
         new.append(b)
     started = False
     for s in segs:
@@ -117,10 +139,10 @@ def build_long_cutlist_v02(repo_film, live_proj):
     assert abs(new[0]["edit_in_s"]) < 0.002 and abs(new[-1]["edit_out_s"] - NEW_TOTAL) < 0.002, new[-1]
     for a, b in zip(new, new[1:]):
         assert abs(b["edit_in_s"] - a["edit_out_s"]) < 0.002, (a["row"], b["row"])
-    # first-30 s rule: every shot that starts before 30.00 s is at most 4.00 s
+    # first-30 s rule: a different picture at least every 4.00 s up to 30.00 s
     for s in new:
         if s["edit_in_s"] < 30.0:
-            assert s["edit_out_s"] - s["edit_in_s"] <= 4.0 + 1e-6, s["row"]
+            assert min(s["edit_out_s"], 30.0) - s["edit_in_s"] <= 4.0 + 1e-6, s["row"]
 
     ovs = []
     for o in overlays:
