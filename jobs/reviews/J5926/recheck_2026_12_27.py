@@ -8,7 +8,7 @@ import subprocess
 
 HERE = Path(__file__).resolve().parent
 HOS = HERE.parents[2]
-OWB = Path('/Users/benjaminoats/YouTube/orbit-with-ben')
+OWB = Path.home() / 'YouTube/orbit-with-ben'
 spec = importlib.util.spec_from_file_location('approved_preflight', HOS / 'jobs/reviews/J4981/r2_preflight.py')
 p = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(p)
