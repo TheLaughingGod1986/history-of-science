@@ -1,0 +1,98 @@
+{
+  "at_utc": "2026-12-27T09:36:43+00:00",
+  "attached_frame": {
+    "approved_sha256": "e2939dbcad256d6bf8d34c83bfd08b7526f4b620793d24127809fbb07a85a143",
+    "attached_size": [
+      1376,
+      768
+    ],
+    "attached_src": "https://flow.google.com/asb/AEOJRHc3FWsYK6NZMd2sUiADe0hDqN9fAPymyb4to6zhjL5OafjLXJR2893nUuLWbqRXS822jLaNmoLVmWTr4DV87fFAMCj_OxUwURQ-Wq1wg9u_4iBQvCdvbOluNReQ17VtMnx2xEyrofZLOEMaReQzixnJbc_qoSok1TvUSGkW=s1600-rw",
+    "end_empty": true,
+    "pixel_distance": 0.3545
+  },
+  "attempt": 1,
+  "balance_after": 7917,
+  "balance_before": 7922,
+  "batch": "F01-F03 t01",
+  "camera": "slow gentle camera drift",
+  "charge_id": "HOS:011:J7225:P5:05b:t01",
+  "chat_url": "https://flow.google.com/project/50cd9bba-f890-4aaa-b37d-b7129beda0d3/chat/cdeacbad-03da-4e6d-a0d7-91a714e6b395",
+  "completed_at_utc": "2026-12-27T09:37:43+00:00",
+  "credits_debited": 5,
+  "credits_expected": 5,
+  "elapsed_s": 56.7,
+  "film": "011",
+  "harvest_method": "context_menu_720p_original",
+  "job": "J7225",
+  "kind": "video_clip",
+  "maker": "claudecode",
+  "outcome": "HARVESTED",
+  "parent_job": "J7225",
+  "part": "05",
+  "prompt": "Stylised 3D animated historical scene, painterly lighting, rich period wood, brass and glass textures. The same evening dining room. The three unconscious men finish slumping slowly to the floor and table and lie still; the lamp flame flickers softly. Slow gentle camera drift. Preserve the supplied composition, faces and object identities throughout; no new objects or writing. Silent.",
+  "prompt_sha256": "f6293e5c69840745ccd126eef070ff9da5cee4f6bc7b2ca0d144186fca97ddbd",
+  "provider_video_src": "https://flow.google.com/asb/AEOJRHdt-QtNwphpvbwmWWDTWkrorCikhetFEAAMscfCGbSs6ifCaKVxiBB4Vhj9G8Rr-zZQPihMNtmKUbVzjg0jpFT6NfeWy6eZYz4zUWOLV1z_0F7INWp_61HCBsw3OQFJuRfyp5tew9mtsswabU7ADE55CmneLArbehjAQzkhUw",
+  "raw_bytes": 1127305,
+  "raw_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J7225_f01_f03_clips_v01/P5_05b_lite8s_t01_raw.mp4",
+  "raw_sha256": "c69475c554c1c84dd472826608be4b1021e985dd4a1fb0e6ceceee10580bbf13",
+  "reservation_id": "HOS011_J7225_F01F03_VIDEO_T01_4",
+  "review_status": "PENDING_NON_MAKER_J5669_CHECK",
+  "route_ruling": "J7185 Chief ruling (27 Dec 2026), J7179 proposal v01 sha 4cc68f30, gate 3 video route",
+  "row_id": "P5:05b",
+  "start_still_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J7225_f01_f03_stills_v01/P5_05b_start_J7225_t1.png",
+  "start_still_sha256": "e2939dbcad256d6bf8d34c83bfd08b7526f4b620793d24127809fbb07a85a143",
+  "state_tag": "t01",
+  "step": "j7225_gate3_veo_lite",
+  "still_source": "J7225 still t1 (refs P5_04b + kept P5_05a 693f99fc), Gemini r2 KEEP",
+  "suggested_filename": "Men_slumping_in_dining_room_49dfb8f2.mp4",
+  "take": "t01",
+  "technical": {
+    "aspect_ratio": 1.7778,
+    "codec": "h264",
+    "decode_ok": true,
+    "duration_s": 8.0,
+    "height": 720,
+    "nb_frames_counted": 192,
+    "pix_fmt": "yuv420p",
+    "r_frame_rate": "24/1",
+    "raw_audio_streams": 1,
+    "silent_audio_streams": 0,
+    "silent_bytes": 974408,
+    "silent_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J7225_f01_f03_clips_v01/P5_05b_lite8s_t01_silent.mp4",
+    "silent_sha256": "6bdf74a62554559a7c03a48832d87b7f02706ac18bbb1ef60a1f7ab5039ec8ce",
+    "width": 1280
+  },
+  "tile_thumb_src": "https://flow.google.com/asb/AEOJRHdt-QtNwphpvbwmWWDTWkrorCikhetFEAAMscfCGbSs6ifCaKVxiBB4Vhj9G8Rr-zZQPihMNtmKUbVzjg0jpFT6NfeWy6eZYz4zUWOLV1z_0F7INWp_61HCBsw3OQFJuRfyp5tew9mtsswabU7ADE55CmneLArbehjAQzkhUw",
+  "ui": {
+    "account_sha256": "81a01c9d841483f444008cd69e98b26019e032ed75b5e33e17409a76c6525ce9",
+    "aspects": [
+      "16:9"
+    ],
+    "balances": [
+      7922
+    ],
+    "create_count": 1,
+    "durations": [
+      "8s"
+    ],
+    "entitlement_read_at": "2026-12-27T09:36:42+00:00",
+    "host": "flow.google.com",
+    "model_choices": [
+      "Omni 1.2 Flash",
+      "Veo 3.1 - Lite"
+    ],
+    "models": [
+      "Veo 3.1 - Lite"
+    ],
+    "outputs": [
+      "x1"
+    ],
+    "pill": "Veo 3.1 - Lite crop_16_9 8s x1",
+    "prices": [
+      "Generating will use 5 credits"
+    ],
+    "ultra": true
+  },
+  "why": "First Lite take for P5:05b (final 401.56-406.58, source [0,5.02)); J7185 Chief ruling (27 Dec 2026), J7179 proposal v01 sha 4cc68f30, gate 3 video route",
+  "window": "final 401.56-406.58, source [0,5.02)"
+}

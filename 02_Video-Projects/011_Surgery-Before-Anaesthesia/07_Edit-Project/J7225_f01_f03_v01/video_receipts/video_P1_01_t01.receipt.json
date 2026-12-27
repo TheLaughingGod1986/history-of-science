@@ -1,0 +1,98 @@
+{
+  "at_utc": "2026-12-27T09:32:50+00:00",
+  "attached_frame": {
+    "approved_sha256": "21025d5b69cd00d1a99520c248c68d927a4d324de295fe183bb4da8321937120",
+    "attached_size": [
+      1376,
+      768
+    ],
+    "attached_src": "https://flow.google.com/asb/AEOJRHdmqAqZzwg8pmoux6IYHnCNsh_OMQG3sTPoZKqRvrJVOxJRrS7iR3Lm97tUiiJvxdGqhjNlguWCbEd5q2h4iaMLjLF_6m7Yr3CCHsSHNfd-HskUrpbJRZUeSqyEjHBIcC-xshq6ntAWnXck5WgBqoKHmPhN_olNRYOIP1Ae=s1600-rw",
+    "end_empty": true,
+    "pixel_distance": 0.3502
+  },
+  "attempt": 1,
+  "balance_after": 7927,
+  "balance_before": 7932,
+  "batch": "F01-F03 t01",
+  "camera": "very slow push in",
+  "charge_id": "HOS:011:J7225:P1:01:t01",
+  "chat_url": "https://flow.google.com/project/50cd9bba-f890-4aaa-b37d-b7129beda0d3/chat/041fe7ad-bc01-4e69-bab7-17513ac33865",
+  "completed_at_utc": "2026-12-27T09:33:51+00:00",
+  "credits_debited": 5,
+  "credits_expected": 5,
+  "elapsed_s": 56.7,
+  "film": "011",
+  "harvest_method": "context_menu_720p_original",
+  "job": "J7225",
+  "kind": "video_clip",
+  "maker": "claudecode",
+  "outcome": "HARVESTED",
+  "parent_job": "J7225",
+  "part": "01",
+  "prompt": "Stylised 3D animated historical scene, painterly lighting, rich period wood, brass and glass textures. The sunlit tiered wooden operating theatre seen from the gallery. The dentist keeps the glass globe steady at the seated patient's lips; the patient's eyes slowly close; the watching doctors stay still with closed mouths. Very slow push in. Preserve the supplied composition, faces and object identities throughout; no new objects or writing. Silent.",
+  "prompt_sha256": "d0c0ad23bcf02b80a43980d6c561e28bc6743c5d7571c4d6d410c6157366bc5a",
+  "provider_video_src": "https://flow.google.com/asb/AEOJRHeLdhN2CuTeu1rh9nhW0W5HkaK9UBD1bHOz1nj0sOpTIqDxGVPPzR1F0wV3gsu3kQ0DQGj9UHhexATt7hnTwZA0MBlOtY2u-qOx_RAEleial-o8zP_CPTzW9R79rAKBJHw_TyD9MN94Hbctv8ijPX62mSqHSB8ZxhqLsjJt9A",
+  "raw_bytes": 2781668,
+  "raw_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J7225_f01_f03_clips_v01/P1_01_lite8s_t01_raw.mp4",
+  "raw_sha256": "e9b9890d99bd3512bcd945136558fdf91827396a75c920d955a7dc58a84d00d8",
+  "reservation_id": "HOS011_J7225_F01F03_VIDEO_T01_4",
+  "review_status": "PENDING_NON_MAKER_J5669_CHECK",
+  "route_ruling": "J7185 Chief ruling (27 Dec 2026), J7179 proposal v01 sha 4cc68f30, gate 3 video route",
+  "row_id": "P1:01",
+  "start_still_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J7225_f01_f03_stills_v01/P1_01_start_J7225_t1.png",
+  "start_still_sha256": "21025d5b69cd00d1a99520c248c68d927a4d324de295fe183bb4da8321937120",
+  "state_tag": "t01",
+  "step": "j7225_gate3_veo_lite",
+  "still_source": "J7225 still t1, Gemini r1 KEEP",
+  "suggested_filename": "Dentist_treating_seated_patient_8440ccb4.mp4",
+  "take": "t01",
+  "technical": {
+    "aspect_ratio": 1.7778,
+    "codec": "h264",
+    "decode_ok": true,
+    "duration_s": 8.0,
+    "height": 720,
+    "nb_frames_counted": 192,
+    "pix_fmt": "yuv420p",
+    "r_frame_rate": "24/1",
+    "raw_audio_streams": 1,
+    "silent_audio_streams": 0,
+    "silent_bytes": 2628872,
+    "silent_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J7225_f01_f03_clips_v01/P1_01_lite8s_t01_silent.mp4",
+    "silent_sha256": "dea32f7ec8697cbdf89e993532f539cf96d12e50a307bcfb52523c3e60c8b190",
+    "width": 1280
+  },
+  "tile_thumb_src": "https://flow.google.com/asb/AEOJRHeLdhN2CuTeu1rh9nhW0W5HkaK9UBD1bHOz1nj0sOpTIqDxGVPPzR1F0wV3gsu3kQ0DQGj9UHhexATt7hnTwZA0MBlOtY2u-qOx_RAEleial-o8zP_CPTzW9R79rAKBJHw_TyD9MN94Hbctv8ijPX62mSqHSB8ZxhqLsjJt9A",
+  "ui": {
+    "account_sha256": "81a01c9d841483f444008cd69e98b26019e032ed75b5e33e17409a76c6525ce9",
+    "aspects": [
+      "16:9"
+    ],
+    "balances": [
+      7932
+    ],
+    "create_count": 1,
+    "durations": [
+      "8s"
+    ],
+    "entitlement_read_at": "2026-12-27T09:32:49+00:00",
+    "host": "flow.google.com",
+    "model_choices": [
+      "Omni 1.2 Flash",
+      "Veo 3.1 - Lite"
+    ],
+    "models": [
+      "Veo 3.1 - Lite"
+    ],
+    "outputs": [
+      "x1"
+    ],
+    "pill": "Veo 3.1 - Lite crop_16_9 8s x1",
+    "prices": [
+      "Generating will use 5 credits"
+    ],
+    "ultra": true
+  },
+  "why": "First Lite take for P1:01 (final 0.00-4.20, source [0,4.20)); J7185 Chief ruling (27 Dec 2026), J7179 proposal v01 sha 4cc68f30, gate 3 video route",
+  "window": "final 0.00-4.20, source [0,4.20)"
+}

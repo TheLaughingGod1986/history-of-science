@@ -1,0 +1,99 @@
+{
+  "at_utc": "2026-12-27T09:38:25+00:00",
+  "attached_frame": {
+    "approved_sha256": "f31dc0c16061de004e09ece8a593591a87986257539c5c29f3745303c08b6598",
+    "attached_size": [
+      1376,
+      768
+    ],
+    "attached_src": "https://flow.google.com/asb/AEOJRHfnGtwYlxMC8e7OZVR-hu4s2oHXWLAQRKEOyiao-PqF6dWJfafp4Vmjpj_Xyk3l7yrbZifoh1lz42fHYzjCZxKsa8Xu6lf8OVGdAMQ4LWPFLNi-iMDI-j18hvPl_CTzr6o9u2qdpWnmAcXZ_a_Uw8EO1sYKWhEmbeCLgQ5vHw=s1600-rw",
+    "end_empty": true,
+    "pixel_distance": 0.335
+  },
+  "attempt": 2,
+  "balance_after": 7912,
+  "balance_before": 7917,
+  "batch": "F01-F03 t01",
+  "camera": "slow gentle camera drift",
+  "charge_id": "HOS:011:J7225:P1:06:t02",
+  "chat_url": "https://flow.google.com/project/50cd9bba-f890-4aaa-b37d-b7129beda0d3/chat/1e5ce3e5-50fc-4c8e-adac-2cd7e5c277d8",
+  "completed_at_utc": "2026-12-27T09:39:24+00:00",
+  "credits_debited": 5,
+  "credits_expected": 5,
+  "elapsed_s": 56.5,
+  "fault_for_take2": "t01 FAILED_POLICY: Flow blocked the result as possibly harmful content, 0 credits debited (7927->7927)",
+  "film": "011",
+  "harvest_method": "context_menu_720p_original",
+  "job": "J7225",
+  "kind": "video_clip",
+  "maker": "claudecode",
+  "outcome": "HARVESTED",
+  "parent_job": "J7225",
+  "part": "01",
+  "prompt": "Stylised 3D animated historical scene, painterly lighting, rich period wood, brass and glass textures. A steep wooden London lecture theatre full of seated students in dark coats. The balding surgeon with grey side-whiskers speaks calmly to the students, then turns slowly toward the wooden instrument tray on the table beside him. Students stay seated and still. Slow gentle camera drift. Preserve the supplied composition, faces and object identities throughout; no new objects or writing. Silent.",
+  "prompt_sha256": "68e4e5e1575826bd70491acd831498a14688f94ab70d8edba5a9f5afb14bc7fa",
+  "provider_video_src": "https://flow.google.com/asb/AEOJRHdITND85R2p645nt2vOAA6S2t1OzcJkBJW2D3uHKIxbgGajxp5SxiSDzqOfCZIxsIPskwy6DQFupnQj1pGk6cRzZ0v7R9iD_8ICsCQkAwn4lSI2Svw9kgBSK0lt5AkValvkuQyrGheoyfPewqQe2Un_0uxpAQp6hNckQ3KUkQ",
+  "raw_bytes": 1750033,
+  "raw_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J7225_f01_f03_clips_v01/P1_06_lite8s_t02_raw.mp4",
+  "raw_sha256": "33e97a49cf6e50f2c5b1d23975972bc687575f30bbe20a429ec5ea869b5857f9",
+  "reservation_id": "HOS011_J7225_F01F03_VIDEO_T01_4_T02",
+  "review_status": "PENDING_NON_MAKER_J5669_CHECK",
+  "route_ruling": "J7185 Chief ruling (27 Dec 2026), J7179 proposal v01 sha 4cc68f30, gate 3 video route",
+  "row_id": "P1:06",
+  "start_still_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J7225_f01_f03_stills_v01/P1_06_start_J7225_t2.png",
+  "start_still_sha256": "f31dc0c16061de004e09ece8a593591a87986257539c5c29f3745303c08b6598",
+  "state_tag": "t02",
+  "step": "j7225_gate3_veo_lite",
+  "still_source": "J7225 still t2, Gemini r2 KEEP (t1 FIX)",
+  "suggested_filename": "Surgeon_speaking_to_seated_students_c22c5a14.mp4",
+  "take": "t02",
+  "technical": {
+    "aspect_ratio": 1.7778,
+    "codec": "h264",
+    "decode_ok": true,
+    "duration_s": 8.0,
+    "height": 720,
+    "nb_frames_counted": 192,
+    "pix_fmt": "yuv420p",
+    "r_frame_rate": "24/1",
+    "raw_audio_streams": 1,
+    "silent_audio_streams": 0,
+    "silent_bytes": 1597216,
+    "silent_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J7225_f01_f03_clips_v01/P1_06_lite8s_t02_silent.mp4",
+    "silent_sha256": "225802bcc5e7bc863d874908e40506c6130a4bdbd111903d371955c53c35afc1",
+    "width": 1280
+  },
+  "tile_thumb_src": "https://flow.google.com/asb/AEOJRHdITND85R2p645nt2vOAA6S2t1OzcJkBJW2D3uHKIxbgGajxp5SxiSDzqOfCZIxsIPskwy6DQFupnQj1pGk6cRzZ0v7R9iD_8ICsCQkAwn4lSI2Svw9kgBSK0lt5AkValvkuQyrGheoyfPewqQe2Un_0uxpAQp6hNckQ3KUkQ",
+  "ui": {
+    "account_sha256": "81a01c9d841483f444008cd69e98b26019e032ed75b5e33e17409a76c6525ce9",
+    "aspects": [
+      "16:9"
+    ],
+    "balances": [
+      7917
+    ],
+    "create_count": 1,
+    "durations": [
+      "8s"
+    ],
+    "entitlement_read_at": "2026-12-27T09:38:24+00:00",
+    "host": "flow.google.com",
+    "model_choices": [
+      "Omni 1.2 Flash",
+      "Veo 3.1 - Lite"
+    ],
+    "models": [
+      "Veo 3.1 - Lite"
+    ],
+    "outputs": [
+      "x1"
+    ],
+    "pill": "Veo 3.1 - Lite crop_16_9 8s x1",
+    "prices": [
+      "Generating will use 5 credits"
+    ],
+    "ultra": true
+  },
+  "why": "Second (final) Lite take for P1:06 after named t01 fault: t01 FAILED_POLICY: Flow blocked the result as possibly harmful content, 0 credits debited (7927->7927); J7185 Chief ruling (27 Dec 2026), J7179 proposal v01 sha 4cc68f30, gate 3 video route",
+  "window": "final 22.42-30.28, source [0,7.86)"
+}
