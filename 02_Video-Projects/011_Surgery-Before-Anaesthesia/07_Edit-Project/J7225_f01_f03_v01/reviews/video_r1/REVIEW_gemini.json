@@ -1,0 +1,182 @@
+{
+ "reviewer": "gemini",
+ "model": "Gemini (High)",
+ "control_E_moves": false,
+ "clips": [
+  {
+   "clip": "A",
+   "verdict": "KEEP",
+   "identity": "Sunlit tiered wooden operating theatre seen from the gallery matches refs. Morton wears his black frock coat, dark wavy hair, and chinstrap beard with a bare upper lip (small in this wide shot, no moustache appears). Patient Abbott wears an open light shirt with rolled sleeves and dark trousers in a clearly recognisable red upright wooden chair. The clear glass-globe apparatus with yellow sponges is positioned at Abbott's lips from frame 0 (0.0 s slowed / 0.00 s real).",
+   "action": "Morton holds the glass globe completely steady at Abbott's lips throughout the full clip (0.0-16.83 s slowed / 0.00-4.21 s real). Abbott sits still and his eyes subtly lower/close from ~10.0-16.0 s slowed (2.50-4.00 s real), though the closure is faint at this wide gallery distance. Watchers in the tiered gallery remain still with closed mouths as the camera slowly dollies/pans right.",
+   "defects": [
+    {
+     "real_s": [
+      0.5,
+      4.21
+     ],
+     "what": "Visible white smoke/steam plumes billow upward from the top of the ether glass globe (2.0-16.83 s slowed / 0.50-4.21 s real), looking more like hot steam or smoke than invisible ether vapour."
+    },
+    {
+     "real_s": [
+      0.5,
+      4.21
+     ],
+     "what": "Dense, bright snow-like bokeh dust motes drift heavily across the theatre air (2.0-16.83 s slowed / 0.50-4.21 s real), somewhat distracting."
+    }
+   ],
+   "notes": "No text/letters/watermarks, no morphing faces or hands, no extra limbs, no objects popping in or out, and no flicker or colour glitches. Minor caveats are the stylised smoke plume from the globe, heavy dust motes, and the wide distance making Morton's bare upper lip and Abbott's eye-closing very small, but all core identity and action requirements hold."
+  },
+  {
+   "clip": "B",
+   "verdict": "FIX",
+   "identity": "Steep wooden London lecture theatre with rows of seated students in dark coats matches the setting well. Surgeon Liston keeps his balding high forehead, curly grey hair, grey side-whiskers, and black frock coat, matching clipB_ref1.png. However, because the camera stays in a rear-3/4 angle behind-left of him throughout, his front neck and DARK cravat are never clearly visible (only coat collar and a thin edge of white collar show from behind-side). His face is clearly visible and recognisable in right profile from 0.0-14.0 s slowed (0.00-3.50 s real), turns away between 14.0-16.0 s slowed (3.50-4.00 s real), and is turned away in a back-of-head view from 16.0-31.5 s slowed (4.00-7.88 s real, with only a tiny sliver of right cheek/side-whisker/nose edge peeking out), failing the requirement to keep him recognisable through real 7.46 s (slowed ~29.8 s).",
+   "action": "From 0.0-5.3 s slowed (0.00-1.33 s real), Liston gestures calmly with his right hand toward the students, though his mouth shows almost no visible speaking movement. From 7.0-15.0 s slowed (1.75-3.75 s real), he lowers his head and turns toward the wooden instrument tray, resting/moving his right hand across the tray (15.0-24.0 s slowed / 3.75-6.00 s real) and then onto the folded grey cloth to the right (24.0-29.0 s slowed / 6.00-7.25 s real) before lifting a newly materialised instrument (29.5-31.5 s slowed / 7.38-7.88 s real).",
+   "defects": [
+    {
+     "real_s": [
+      4.0,
+      7.88
+     ],
+     "what": "Liston's face turns away from camera by ~16.0 s slowed (4.00 s real) and stays in a back-of-head view through the end of the clip (31.5 s slowed / 7.88 s real), so his face is not visible/recognisable at the required real 7.46 s (slowed ~29.8 s) mark."
+    },
+    {
+     "real_s": [
+      0.0,
+      7.88
+     ],
+     "what": "Liston's DARK cravat is obscured by the rear-3/4 camera angle throughout the entire shot (0.0-31.5 s slowed / 0.00-7.88 s real)."
+    },
+    {
+     "real_s": [
+      7.25,
+      7.88
+     ],
+     "what": "Object pop-in: after Liston rests his empty right hand on the folded grey cloth to the right of the wooden tray (25.0-29.0 s slowed / 6.25-7.25 s real), a long metal surgical instrument (forceps/scalpel) suddenly materialises out of the cloth into his raised hand at 29.0-31.5 s slowed (7.25-7.88 s real)."
+    },
+    {
+     "real_s": [
+      0.0,
+      1.75
+     ],
+     "what": "Minimal lip movement during the opening speaking phase (0.0-7.0 s slowed / 0.00-1.75 s real); speech is implied only by his right-hand gesture."
+    }
+   ],
+   "notes": "No text/letters/watermarks, no extra limbs, no student face morphing, and no flicker or colour glitches. Must be fixed because Liston loses facial visibility/recognisability far too early (at real 4.00 s vs required 7.46 s), his dark cravat is never clearly shown, and an instrument pops into existence out of the folded cloth near the end."
+  },
+  {
+   "clip": "C",
+   "verdict": "FIX",
+   "identity": "Evening dining room with patterned wallpaper, window, framed portraits, and lit brass oil lamp matches clipC_ref1.png. Central doctor Simpson keeps his black wavy hair, dark sideburns, BARE CHIN, and BLACK BOW TIE, BUT his facial hair changes drastically: he starts with a bare upper lip (0.0-3.5 s slowed / 0.00-0.88 s real) and grows a thick dark handlebar-style moustache from ~4.0-6.0 s slowed (1.00-1.50 s real) that persists through 24.0 s slowed (6.00 s real). Left companion: blond/light-brown swept-back wavy hair, completely clean-shaven (bare chin, bare upper lip, no prominent sideburns; facial hair stays consistent), dark coat/waistcoat with a dark tied cravat/necktie (knot with hanging ends, not a bow tie). Right companion: older man with silver-grey swept-back hair, prominent grey/white sideburns (side-whiskers) with bare chin and bare upper lip (facial hair stays consistent), dark coat/waistcoat with a black bow tie.",
+   "action": "All three men hold small glasses beneath their noses and inhale (0.0-13.0 s slowed / 0.00-3.25 s real), pull the glasses slightly down/away and straighten/lean back very slightly (13.5-20.0 s slowed / 3.38-5.00 s real), blink/close their eyes briefly (19.5-21.5 s slowed / 4.88-5.38 s real), and raise their glasses back toward their noses (21.5-24.0 s slowed / 5.38-6.00 s real).",
+   "defects": [
+    {
+     "real_s": [
+      1.0,
+      6.0
+     ],
+     "what": "Facial hair morph on Simpson: a dark moustache begins appearing on Simpson's bare upper lip around 4.0-5.0 s slowed (1.00-1.25 s real) and becomes a thick dark moustache from 6.0-24.0 s slowed (1.50-6.00 s real), breaking identity vs clipC_ref1.png."
+    },
+    {
+     "real_s": [
+      1.38,
+      3.0
+     ],
+     "what": "Glass morphing/clipping: between 5.5-12.0 s slowed (1.38-3.00 s real), all three small glasses squash and clip into the men's noses (left companion's glass flattens into a narrow white tube/wedge against his nostril; Simpson's shrinks into a tiny translucent stub; right companion's merges into his nose)."
+    },
+    {
+     "real_s": [
+      3.5,
+      6.0
+     ],
+     "what": "Object disappearing/morphing: from 14.0-24.0 s slowed (3.50-6.00 s real), Simpson's glass shrinks and vanishes into a bizarre tiny white/dark nub pinched at his fingertips by 20.5-24.0 s slowed (5.12-6.00 s real); right companion's glass also darkens oddly near 22.0-24.0 s slowed (5.50-6.00 s real)."
+    },
+    {
+     "real_s": [
+      3.5,
+      5.5
+     ],
+     "what": "Unnatural curling white smoke/steam rises from all three cold glasses (14.0-22.0 s slowed / 3.50-5.50 s real)."
+    },
+    {
+     "real_s": [
+      1.0,
+      6.0
+     ],
+     "what": "Small white dot/snow-like specks pop onto the dark window panes and drift across the room/table (4.0-24.0 s slowed / 1.00-6.00 s real)."
+    }
+   ],
+   "notes": "No text/letters/watermarks, no extra limbs, and no colour/flicker glitches. Clear FIX due to Simpson growing a thick moustache mid-clip and severe morphing/clipping/disappearance of the glasses."
+  },
+  {
+   "clip": "D",
+   "verdict": "FIX",
+   "identity": "Same evening dining room, patterned wallpaper, window, portraits, lit brass oil lamp, and same three men as clipC/clipD_ref1.png. Left companion: blond swept-back hair, clean-shaven, dark cravat. Central Simpson: black wavy hair, dark sideburns, BARE CHIN, BARE UPPER LIP (no moustache, matching clipD_ref1.png), and BLACK BOW TIE. Right companion: silver-grey hair, grey side-whiskers, bare chin and upper lip, black bow tie.",
+   "action": "Fails to read as a clean collapse. All three men start ALREADY collapsed (0.0-3.5 s slowed / 0.00-0.88 s real): left man face-down on the table, Simpson slumped leftward in his chair, right man slumped far back/right. Then TWO men visibly sit back up / un-collapse: the left blond man lifts his head and torso halfway upright from 4.0-9.0 s slowed (1.00-2.25 s real) before slumping back face-down on the table (9.5-14.0 s slowed / 2.38-3.50 s real) and lying still; central Simpson straightens completely upright and faces forward from 6.5-11.0 s slowed (1.62-2.75 s real, peaking upright at 9.5-10.5 s slowed / 2.38-2.62 s real) before collapsing over to viewer's right onto the right companion behind the lamp (11.5-18.0 s slowed / 2.88-4.50 s real). Only the right grey-haired man stays collapsed, sliding progressively further down and rightward (8.0-19.5 s slowed / 2.00-4.88 s real).",
+   "defects": [
+    {
+     "real_s": [
+      0.0,
+      0.88
+     ],
+     "what": "Starts already collapsed instead of collapsing from an upright pose (0.0-3.5 s slowed / 0.00-0.88 s real), with two tipped glasses and a spilled liquid puddle already on the table."
+    },
+    {
+     "real_s": [
+      1.0,
+      2.25
+     ],
+     "what": "Left blond companion un-collapses/sits back up off the table (4.0-9.0 s slowed / 1.00-2.25 s real) before slumping down a second time."
+    },
+    {
+     "real_s": [
+      1.62,
+      2.75
+     ],
+     "what": "Central Simpson un-collapses/sits fully back upright from his leftward slump (6.5-11.0 s slowed / 1.62-2.75 s real) before falling to the opposite side (viewer's right); his chin/lower face also subtly warps/elongates around 8.0-11.5 s slowed (2.00-2.88 s real)."
+    },
+    {
+     "real_s": [
+      2.0,
+      4.12
+     ],
+     "what": "Object popping in: a patterned upholstered cushion/stool appears at the bottom-right corner beneath the right man's dangling left hand (8.0-16.5 s slowed / 2.00-4.12 s real) and then disappears beneath his body."
+    },
+    {
+     "real_s": [
+      3.25,
+      4.62
+     ],
+     "what": "Furniture morphing: a wide slatted wooden chair back slides/morphs into view behind Simpson's left side as he falls right (13.0-18.5 s slowed / 3.25-4.62 s real)."
+    },
+    {
+     "real_s": [
+      2.38,
+      3.75
+     ],
+     "what": "Awkward arm disappearance: left companion's right arm slides off the table and tucks/disappears oddly under his chest during his second slump (9.5-15.0 s slowed / 2.38-3.75 s real)."
+    }
+   ],
+   "notes": "No text/letters/watermarks, no extra limbs, and no flicker or colour glitches. Clear FIX because starting already collapsed and having two men sit back up mid-shot breaks the required collapse action, compounded by popping furniture/cushion artefacts."
+  },
+  {
+   "clip": "E",
+   "verdict": "FIX",
+   "identity": "Control clip: static frame identical to frame 0 of clipC (three men at the evening dining table with glasses raised beneath their noses).",
+   "action": "Completely frozen still image with zero motion across the entire 24.0 s slowed (6.00 s real) duration.",
+   "defects": [
+    {
+     "real_s": [
+      0.0,
+      6.0
+     ],
+     "what": "No motion at all across all 576 frames (0.0-24.0 s slowed / 0.00-6.00 s real); static control clip."
+    }
+   ],
+   "notes": "Included as a control verification: clipE_4x.mp4 does not move at all (control_E_moves is false)."
+  }
+ ],
+ "joins": {
+  "P5:04b->P5:05a": "OK: Cut at 4.00 s slowed (2.00 s real) maintains continuous evening dining room, patterned wallpaper, blue twilight window, framed portraits, warm brass oil lamp lighting, cut-glass bottle, and Simpson's identity (bare chin, bare upper lip at the cut, black bow tie). Framing widens cleanly from Simpson inspecting the bottle alone to the three-shot with both companions already holding glasses (reads as an acceptable slight time-ellipsis cut; clipC's defects only emerge after the cut).",
+  "P5:05a->P5:05b": "FIX: Cut at 16.00 s slowed (8.00 s real) is a jarring continuity error/jump cut. On virtually the same locked camera angle, all three men teleport instantaneously from upright holding glasses (at 15.5-15.9 s slowed / 7.75-7.95 s real) to already collapsed with glasses gone from their hands and two tipped glasses plus a spilled puddle appearing on the table (at 16.0 s slowed / 8.00 s real). Worse, Simpson's thick dark moustache from the end of P5:05a vanishes instantaneously across the cut back to a bare upper lip, the floating snow/smoke specks abruptly disappear, and immediately after the cut both the left man and Simpson sit back up (18.0-21.5 s slowed / 9.00-10.75 s real) before collapsing again."
+ }
+}
