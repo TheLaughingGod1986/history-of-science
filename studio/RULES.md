@@ -209,7 +209,7 @@ Chief studied two more reference channels on 11 Oct 2026. *History of the Univer
 - **Banned (weak spots):**
   - **The same photo or plate used 5 or more times** in a film (a Chief FAIL);
   - **generic glowing-dot or particle filler** standing in for a real subject;
-  - **holding back the answer.**
+  - **holding back the answer.** For longs this now means never padding or teasing. Since Ben's 8 out of 10 on both scores (23 Dec 2026), a long is marked on not giving away the title's own answer in its first minute, so a long cut after 27 Dec 2026 does not say or show that answer before 1:00: open on the question and its stakes, then give the proof step by step (Chief, 27 Dec 2026; HOS 136 and 137 both lost the opening's two points this way, HOS PRs #1351 and #1353). The other first-minute timings stay. Shorts are unchanged.
 
 **2. Packaging rules.**
 - **Cover text never repeats the title**, from new thumbs on (those not yet made from 006 on). The main thumb no longer paints the title in: it carries 2–3 words that add to it, in the same serif lettering with one gold word (`THUMBNAIL_AND_TITLE_RULES.md` §2.5). The lettering style is unchanged; only the words change.
