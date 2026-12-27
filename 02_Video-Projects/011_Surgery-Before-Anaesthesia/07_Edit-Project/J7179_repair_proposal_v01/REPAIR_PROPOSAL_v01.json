@@ -1,0 +1,263 @@
+{
+  "job": "J7179",
+  "for_job": "J7177",
+  "version": "v01",
+  "producer": "claudecode",
+  "self_accepted": false,
+  "spend_gbp": 0,
+  "generation_credits": 0,
+  "generation": "none",
+  "ruling": "OWB 587b2764a5 / c1110becfe (codex acting Chief, 26 Dec 2026)",
+  "evidence_pr_read": "HOS PR #1349 head 6408e3dfa60ed5ea8612a238d505f6ce386a6bd0 (not merged)",
+  "locked": {
+    "plan": "J5678_retime_v02/PICTURE_PLAN_v06b_j5678.json sha a0055f4be71aed8fffafc9694d997fee83bfc8ac0ecc1ab4405c2e077c0d147b",
+    "delta_s": -13.92,
+    "milestones": [
+      5,
+      8,
+      15,
+      25,
+      45
+    ]
+  },
+  "remint_route": {
+    "still": {
+      "host": "flow.google.com",
+      "model": "Nano Banana 2.1",
+      "quality": "High",
+      "aspect": "16:9",
+      "outputs": "x1",
+      "price": "0 credits"
+    },
+    "video": {
+      "model": "Veo 3.1 Lite",
+      "duration": "8s",
+      "res": "720p",
+      "credits_per_take": 5,
+      "harvest": "context_menu_720p_original, audio stripped"
+    },
+    "project": "https://flow.google.com/project/50cd9bba-f890-4aaa-b37d-b7129beda0d3",
+    "takes_per_row": {
+      "stills_max": 2,
+      "lite_max": 2,
+      "second_lite_only_on_named_fault": true
+    },
+    "credit_cap": 40,
+    "expected_credits": 20,
+    "authorised": false
+  },
+  "remints": [
+    {
+      "finding": "F01",
+      "row_id": "P1:01",
+      "final_window_s": [
+        0.0,
+        4.2
+      ],
+      "source_window_s": [
+        0.0,
+        4.2
+      ],
+      "replaces": {
+        "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P1_05a_t01.mp4",
+        "sha256": "f26d00bd066741bf766575fd67410e914c31b7d59cbba477c7dd9b794f3d9313"
+      },
+      "references": [
+        {
+          "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5905_p3_06b_v02/P3_06b_start_v02.png",
+          "sha256": "8133e3fb5440b6c8634a801ecca34603c1ea126f2940cf4ddb8edd8d2c71ed97"
+        },
+        {
+          "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J7016_opening_stills_v01/P1_07b_start_t1.png",
+          "sha256": "b2a544860520a6adc85ad7e15efb0a825d991f14ab07b2d21015334aa4d1db61"
+        }
+      ],
+      "still_prompt": "TWO ATTACHED IMAGES. They establish the exact house look, the exact young dark-haired 1846 dentist (neat wavy black hair, chinstrap beard, clean-shaven upper lip, dark frock coat, black bow cravat), the exact young patient (wavy light-brown hair, open-collar off-white linen shirt) in the dark wooden chair with red upholstery, the exact clear two-necked glass globe with golden-brown sponges, and the exact sunlit tiered wooden operating theatre. LANDSCAPE 16:9 NEW wide establishing shot from high on the left gallery tier looking down across the theatre floor: the dentist stands holding the globe's single angled mouthpiece to the seated patient's lips, both clearly recognisable in the lower-middle third; a few seated doctors in dark coats in soft-focus foreground tiers. Different camera position from both attached images. Preserve every character face, hairstyle and costume from the attached images identically. Strictly zero plaques, zero labels, zero letters, zero writing, zero numbers, zero watermark, zero UI, zero borders.",
+      "video_prompt": "Stylised 3D animated historical scene, painterly lighting, rich period wood, brass and glass textures. The sunlit tiered wooden operating theatre seen from the gallery. The dentist keeps the glass globe steady at the seated patient's lips; the patient's eyes slowly close; the watching doctors stay still with closed mouths. Very slow push in. Preserve the supplied composition, faces and object identities throughout; no new objects or writing. Silent.",
+      "checks": [
+        "apparatus + patient recognisable at frame 0 (answer image <=5 s)",
+        "title question still ends 3.88 s",
+        "not the P1:07b/P3:06b composition",
+        "Morton/Abbott identity vs refs_sheet"
+      ]
+    },
+    {
+      "finding": "F02",
+      "row_id": "P1:06",
+      "final_window_s": [
+        22.42,
+        30.28
+      ],
+      "source_window_s": [
+        0.0,
+        7.86
+      ],
+      "replaces": {
+        "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P1_03a_t01.mp4",
+        "sha256": "bf5fbf8a7a1538fd4f49286356fe25b98d48a79e19285364b6cf03f9ac86c1b7"
+      },
+      "references": [
+        {
+          "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5729_corrected_starts_v02/P4_09b_start_v02.png",
+          "sha256": "031b750154e5f7e3acfdf1c1b7203823b19bfa3eda6f9f2df0c7d740626e2435"
+        }
+      ],
+      "still_prompt": "ONE ATTACHED IMAGE. It establishes the exact house look and the exact surgeon (balding high forehead, grey side-whiskers, black frock coat, dark cravat) and the steep wooden London lecture theatre. LANDSCAPE 16:9 medium-wide shot: the same surgeon stands in the well of the steep wooden theatre, half-turned toward rows of young male students in dark coats on the benches, one hand gesturing as he lectures; beside him a wooden table with a wooden instrument tray and folded cloths. New camera angle, students visible behind. Preserve every character face, hairstyle and costume from the attached images identically. Strictly zero plaques, zero labels, zero letters, zero writing, zero numbers, zero watermark, zero UI, zero borders.",
+      "video_prompt": "Stylised 3D animated historical scene, painterly lighting, rich period wood, brass and glass textures. A steep wooden London lecture theatre full of seated students in dark coats. The balding surgeon with grey side-whiskers speaks calmly to the students, then turns slowly toward the wooden instrument tray on the table beside him. Students stay seated and still. Slow gentle camera drift. Preserve the supplied composition, faces and object identities throughout; no new objects or writing. Silent.",
+      "checks": [
+        "Liston identity vs refs_sheet (P4_09b_start_v02)",
+        "Liston on screen through 29.88 fact",
+        "WHO card legibility unchanged",
+        "189 frames used of 192"
+      ]
+    },
+    {
+      "finding": "F03",
+      "row_id": "P5:05a",
+      "final_window_s": [
+        395.58,
+        401.56
+      ],
+      "source_window_s": [
+        0.0,
+        5.98
+      ],
+      "replaces": {
+        "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_clips_v01/P5_05a_lite8s_t01_silent.mp4",
+        "sha256": "033dd381c5f79566b91a8200a89ad6ab96491a1c27f63c1b62daab07902146eb"
+      },
+      "references": [
+        {
+          "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_recovery_step1_stills_v01/P5_04b_start_rec_t1.png",
+          "sha256": "350389b341d3b7d99ffaa32f6eb96590ee67f9ceede8a15587438c68b9b0651e"
+        }
+      ],
+      "still_prompt": "ONE ATTACHED IMAGE. It establishes the exact house look, the exact doctor (dark wavy hair, side-whiskers, BARE CHIN, white shirt, BLACK BOW TIE, black frock coat), the exact patterned-wallpaper evening room, window and brass oil lamp. LANDSCAPE 16:9 same room, same evening light: the same doctor sits at the long wooden dining table between two other men in dark 1840s coats (one fair and clean-shaven, one older with grey whiskers), each holding a small plain glass of clear liquid under his nose; brass oil lamp lit on the table. Preserve every character face, hairstyle and costume from the attached images identically. Strictly zero plaques, zero labels, zero letters, zero writing, zero numbers, zero watermark, zero UI, zero borders.",
+      "video_prompt": "Stylised 3D animated historical scene, painterly lighting, rich period wood, brass and glass textures. An evening dining room with patterned wallpaper and a lit brass oil lamp. Three men sit at the table, each holding a small glass beneath his nose and slowly breathing in; they blink and lean back slightly. Very slow push in. Preserve the supplied composition, faces and object identities throughout; no new objects or writing. Silent.",
+      "checks": [
+        "Simpson bare chin + black bow vs P5:04b",
+        "same room/lamp/lighting as P5:04b",
+        "two friends' identities fixed for P5:05b"
+      ]
+    },
+    {
+      "finding": "F03",
+      "row_id": "P5:05b",
+      "final_window_s": [
+        401.56,
+        406.58
+      ],
+      "source_window_s": [
+        0.0,
+        5.02
+      ],
+      "replaces": {
+        "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_clips_v01/P5_05b_lite8s_t01_silent.mp4",
+        "sha256": "e933016e47191b5f95dc272e3ff76ef76f4c734b22cbbf739d668ad0bc94620d"
+      },
+      "references": [
+        {
+          "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_recovery_step1_stills_v01/P5_04b_start_rec_t1.png",
+          "sha256": "350389b341d3b7d99ffaa32f6eb96590ee67f9ceede8a15587438c68b9b0651e"
+        },
+        {
+          "path": "accepted new P5:05a start still (hash recorded at acceptance)",
+          "sha256": null
+        }
+      ],
+      "still_prompt": "TWO ATTACHED IMAGES. They establish the exact house look, room, lamp and the exact three men (doctor with bare chin and black bow tie, and his two friends). LANDSCAPE 16:9 same room, same evening: the three men are collapsing, the doctor slumped sideways off his chair toward the floor, one friend face-down on the table, the other sliding to the rug; small glasses tipped on the table. Preserve every character face, hairstyle and costume from the attached images identically. Strictly zero plaques, zero labels, zero letters, zero writing, zero numbers, zero watermark, zero UI, zero borders.",
+      "video_prompt": "Stylised 3D animated historical scene, painterly lighting, rich period wood, brass and glass textures. The same evening dining room. The three unconscious men finish slumping slowly to the floor and table and lie still; the lamp flame flickers softly. Slow gentle camera drift. Preserve the supplied composition, faces and object identities throughout; no new objects or writing. Silent.",
+      "checks": [
+        "collapse action visible (not a standing close-up)",
+        "all three identities/costumes match P5:05a and P5:04b",
+        "same-evening continuity"
+      ]
+    }
+  ],
+  "F04": {
+    "candidates_checked": [
+      {
+        "title": "File:Ether_Monument,_Boston_Public_Garden_-_DSC09052.JPG",
+        "result": "does not exist (Commons API missing; 404 in ARCHIVE_SOURCES_BRIEF_v01)"
+      },
+      {
+        "title": "File:Ether_Monument,_Boston_Public_Garden,_by_Moulton,_John_S.,_b._1820_or_1.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Ether_Monument,_Boston_Public_Garden,_by_Moulton,_John_S.,_b._1820_or_1.jpg",
+        "author": "John S. Moulton (b. 1820 or 1821), photographer, c.1865-1890",
+        "source": "NYPL Robert N. Dennis collection, digital ID G90F337_135F, catalog b11707576",
+        "licence": "{{PD-Scan|PD-US}} public domain, attribution not required",
+        "width": 2654,
+        "height": 1354,
+        "commons_sha1": "3a8bf400342a7cdc1a8355312e24b4f8ddb0b3e3",
+        "sha256": "e23821ab076c2e136ee8a4f8b22d0e7b63f3c55edd510bf252609a9e98acb926",
+        "saved": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J7179_repair_proposal_v01/sources/Ether_Monument_Moulton_NYPL_G90F337_135F.jpg",
+        "result": "usable"
+      }
+    ],
+    "row_id": "P4:08a",
+    "final_window_s": [
+      328.52,
+      335.58
+    ],
+    "replaces": {
+      "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_clips_v01/P4_08a_lite8s_t01_silent.mp4",
+      "sha256": "79dd1614ed926e70e105f51be79a8c23f1d4807c9e4db40b96594aec2f7e9de4"
+    },
+    "crop": "crop=1063:1143:262:92 (left stereo panel, no card border or seam)",
+    "composite": "v08 archive-composite house mat/paper/drift; photo 900 px tall (scale 0.787); 7.06 s @30 fps = 212 frames; slow tilt group -> Gothic fountain base, whole architecture visible from frame 0; no label",
+    "credit": "Ether Monument, Boston Public Garden. John S. Moulton, c.1865-90. NYPL / Public domain",
+    "render_status": "recipe only, for review before rendering"
+  },
+  "F05": {
+    "rejected_binding": {
+      "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J7177_repairs_v01/P4_07a_lite8s_t01_f128fix_v01_silent.mp4",
+      "sha256": "1a4f0159725074b140edac813bad228f5e798751a529353b05990d9fb86931fd",
+      "status": "SUPERSEDED_REJECTED (paint-patch; evidence only)"
+    },
+    "source": {
+      "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_clips_v01/P4_07a_lite8s_t01_silent.mp4",
+      "sha256": "d9642bf1944d86fc637d75d62148fcb442a0479b40dd102f57113b2897246e74"
+    },
+    "row_id": "P4:07a",
+    "final_window_s": [
+      319.98,
+      325.33
+    ],
+    "source_window_s": [
+      0.0,
+      5.35
+    ],
+    "crop": "crop=1080:608:4:112,scale=1920:1080:flags=lanczos (whole window, fixed)",
+    "upscale": 1.185,
+    "spot_native_px": "x 1090-1104, y 611-623 on f128",
+    "magenta_detector": {
+      "original_f0_128": "12 px on f128 only",
+      "cropped_f0_128": "0 px all frames"
+    },
+    "lost": "inkwell/quill far left, right tip of loose sheet",
+    "evidence": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J7179_repair_proposal_v01/evidence/"
+  },
+  "F06": {
+    "text": "No claimant named",
+    "current": [
+      345.1,
+      346.26
+    ],
+    "fully_readable_with_0.3s_fades": [
+      345.4,
+      345.96
+    ],
+    "readable_s": 0.56,
+    "proposal": "drop the card (VO carries the fact); alternative keep at 0.56 s readable, not recommended",
+    "phone_composite": "not produced"
+  },
+  "F07": {
+    "binding": "affe88815ce12c6ad24c9a6f405fa909717ac8b3e39abf7ab802c7345112834a",
+    "window": [
+      338.94,
+      340.44
+    ],
+    "status": "review candidate, no further change"
+  },
+  "next": "elected Chief authorises bounded generation separately and reopens J7177; then independent J5669; J4643/J4644 held"
+}
