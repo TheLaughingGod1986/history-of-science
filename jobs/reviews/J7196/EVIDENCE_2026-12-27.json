@@ -1,0 +1,1153 @@
+{
+  "job": "J7196",
+  "reviewer": "gemini",
+  "checked_at_utc": "2026-12-27T02:13:11.869702+00:00",
+  "nas_window_utc": "01:00-06:00",
+  "mode": "read_only_bounded_verification; zero NAS writes/copies/deletions/bulk_scans; zero rule edits; zero spend",
+  "checked_commits": {
+    "hos_origin_main": "96f52c50e8addd90f1fdb8938b5f56b0dc3ad357",
+    "hos_pr1354_j7193_head": "4cbd13d82e684d64d1699d0098113dbb55e3550a",
+    "hos_pr1355_j7195_head": "0dee3fbbfeda3eda28b9bc45da822165a9d5243a",
+    "hos_j5989_accepted_merge": "38b00200",
+    "hos_j6472_accepted_merge": "941c3978",
+    "hos_j6476_controller_baseline_merge": "ff0e08fe",
+    "hos_j6497_controller_recheck_merge": "6492b505",
+    "hos_j5984_four_moves_merge": "d5c65ad4"
+  },
+  "counts": {
+    "total_manifest_rows": 17,
+    "prior_j5926_removed_15dec": 4,
+    "retained_on_15dec": 13,
+    "absent_at_27dec_check": 14,
+    "surviving_at_27dec_check": 3,
+    "cohort_A_prior_j5926_removed": 4,
+    "cohort_B1_offload_plus_stub_tar": 3,
+    "cohort_B2_staging_tar_only": 6,
+    "cohort_B3_file_only_15dec_nas_plus_tar": 1,
+    "cohort_C_surviving_local": 3
+  },
+  "related_non_manifest_archives_found": {
+    "j3532_candidate_tar": {
+      "path": "/Volumes/nas-staging/mac-mini-archive/desk-jobs/2026-12-19/J3532.tar",
+      "size_bytes": 2320351232,
+      "mtime_utc": "2026-12-19T03:37:02.872682+00:00",
+      "inspected_contents": false,
+      "note": "Unverified candidate archive created by archive_miniwork_scratch.py (7-day ~/_desk/J####* rule). Not extracted or substituted here; requires separate Chief-scoped read-only verification against J3532 EVIDENCE.json hashes before any preservation recovery."
+    },
+    "j5926_stopped_controller_tar": {
+      "path": "/Volumes/nas-staging/mac-mini-archive/desk-jobs/2026-12-22/J5926.tar",
+      "size_bytes": 67072,
+      "mtime_utc": "2026-12-22T03:32:13.871115+00:00",
+      "sweep_py_sha256": "c1ae1296b2588249cd1ef51da0af79f05b0b43075f7d36ade378b3ce18b67926",
+      "sweep_py_matches_runner_sha256_txt": true,
+      "state_json_sha256": "73b8f7d4ebac1dc74b3d60ac2191bea0fba072dfcf8e3245d29f9eabd04628f4",
+      "note": "Confirms ~/_desk/J5926 (stopped controller sweep.py and local state files) was archived intact on 22 Dec (7 days after 15 Dec stop) by archive_miniwork_scratch.py."
+    }
+  },
+  "rows": [
+    {
+      "row_index": 1,
+      "root": "~/_desk/J5133/wt",
+      "job_or_jobs": [
+        "J5133"
+      ],
+      "file_only": false,
+      "archive_destination_id": "J5133__home-desk-J5133-wt__69f0e3f8f4",
+      "cohort": "B2_retained_15dec_removed_by_archive_miniwork_scratch_tar",
+      "orig_15dec_group": "13_retained_on_15dec",
+      "absent_at_27dec_check": true,
+      "manifest_summary": {
+        "listed_files": 2,
+        "pinned_sha256_count": 2,
+        "metadata_collision": true,
+        "old_worktree_metadata": "wt1",
+        "old_commit": "071f192005a93873c269131b5f63691314ef9329",
+        "new_commit": "9e75879fbb416f3ae3b551a702064a4eb7f5b430",
+        "tracked_13dec": 11091,
+        "cache_entries_13dec": 56,
+        "untracked_local_13dec": 0
+      },
+      "state_15dec": {
+        "j5926_worker_status": "parked",
+        "local_marker_15dec": false,
+        "local_git_pointer_15dec": true,
+        "preservation_15dec_verdict": "eligible",
+        "worker_sums_sha256": null
+      },
+      "state_27dec_pr1354": {
+        "source_exists": false,
+        "marker_exists": false,
+        "dest_27dec_verdict": "STOP",
+        "execution": "SKIPPED"
+      },
+      "nas_2026_12_15_check": {
+        "path": "/Volumes/data/mac-mini-archive/mini-tmp-scratch/2026-12-15/J5296-stale-readers-r2/J5133__home-desk-J5133-wt__69f0e3f8f4",
+        "exists": true,
+        "parent_twin_exists": true,
+        "sums": null,
+        "file_only_verify": null
+      },
+      "nas_2026_12_13_offload_check": null,
+      "staging_tar_check": {
+        "tar_path": "/Volumes/nas-staging/mac-mini-archive/desk-jobs/2026-12-19/J5133.tar",
+        "size_bytes": 458013696,
+        "mtime_utc": "2026-12-19T15:52:18.939688+00:00",
+        "creator": "~/bin/archive_miniwork_scratch.py (com.local.archive-miniwork-scratch)",
+        "creator_verification": "tar -tf line count >= entry count ONLY (NO SHA-256 verification)"
+      },
+      "surviving_local_check": null,
+      "independent_verification": "UNVERIFIED (only unhashed .tar on /Volumes/nas-staging/desk-jobs/2026-12-19/ created by archive_miniwork_scratch.py; 5 of 6 also have incomplete 15 Dec NAS partials with NO SHA256SUMS.txt)",
+      "proposed_disposition": "KEEP_EXCLUDED_UNVERIFIED (preserve 19 Dec .tar on staging and 15 Dec partials untouched; absence proves no archive; Chief decides whether to commission bounded read-only tar verification against git history or keep permanently excluded)"
+    },
+    {
+      "row_index": 2,
+      "root": "~/_desk/J5154/wt",
+      "job_or_jobs": [
+        "J5154"
+      ],
+      "file_only": false,
+      "archive_destination_id": "J5154__home-desk-J5154-wt__652ca5dfc7",
+      "cohort": "A_prior_j5926_removed_15dec",
+      "orig_15dec_group": "4_previously_removed_by_j5926",
+      "absent_at_27dec_check": true,
+      "manifest_summary": {
+        "listed_files": 8,
+        "pinned_sha256_count": 0,
+        "metadata_collision": true,
+        "old_worktree_metadata": "wt2",
+        "old_commit": "295e0630dff81cbf72890ea65c726a6c30e6aca2",
+        "new_commit": "bd33ec1d24c0893afab7d7fb408cc931f10909ce",
+        "tracked_13dec": 11125,
+        "cache_entries_13dec": 0,
+        "untracked_local_13dec": 0
+      },
+      "state_15dec": {
+        "j5926_worker_status": "moved",
+        "local_marker_15dec": true,
+        "local_git_pointer_15dec": false,
+        "preservation_15dec_verdict": "EXCLUDED pending evidence",
+        "worker_sums_sha256": "045585b0faa70a4c5cc5f7c65a90007f81d925af0e06d7c92925c3edfe51e4e1"
+      },
+      "state_27dec_pr1354": {
+        "source_exists": false,
+        "marker_exists": false,
+        "dest_27dec_verdict": "STOP",
+        "execution": "SKIPPED"
+      },
+      "nas_2026_12_15_check": {
+        "path": "/Volumes/data/mac-mini-archive/mini-tmp-scratch/2026-12-15/J5296-stale-readers-r2/J5154__home-desk-J5154-wt__652ca5dfc7",
+        "exists": true,
+        "parent_twin_exists": true,
+        "sums": {
+          "exists": true,
+          "size_bytes": 1819768,
+          "lines": 11124,
+          "sha256": "045585b0faa70a4c5cc5f7c65a90007f81d925af0e06d7c92925c3edfe51e4e1",
+          "matches_worker_receipt": true
+        },
+        "file_only_verify": null
+      },
+      "nas_2026_12_13_offload_check": null,
+      "staging_tar_check": {
+        "tar_path": "/Volumes/nas-staging/mac-mini-archive/desk-jobs/2026-12-22/J5154.tar",
+        "size_bytes": 2130432,
+        "mtime_utc": "2026-12-22T03:32:03.765003+00:00",
+        "creator": "~/bin/archive_miniwork_scratch.py (com.local.archive-miniwork-scratch)",
+        "creator_verification": "tar -tf line count >= entry count ONLY (NO SHA-256 verification)",
+        "member_count": 22,
+        "contains_moved_to_nas_marker": true
+      },
+      "surviving_local_check": null,
+      "independent_verification": "VERIFIED_PAYLOAD_ONLY_J5984 (15 Dec 4/4 full NAS rehash + 27 Dec SHA256SUMS.txt digest match; strict J4981/J5782 rule FAIL/STOP on AppleDouble twins)",
+      "proposed_disposition": "KEEP_EXCLUDED_ARCHIVE_VERIFIED_WITH_DEVIATION (preserve 15 Dec NAS archive untouched; note 22 Dec local marker-stub removal by archive_miniwork_scratch.py; no copy/cleanup; no retroactive rule waiver)"
+    },
+    {
+      "row_index": 3,
+      "root": "~/_desk/J5158/hos",
+      "job_or_jobs": [
+        "J5158"
+      ],
+      "file_only": false,
+      "archive_destination_id": "J5158__home-desk-J5158-hos__0595106d01",
+      "cohort": "A_prior_j5926_removed_15dec",
+      "orig_15dec_group": "4_previously_removed_by_j5926",
+      "absent_at_27dec_check": true,
+      "manifest_summary": {
+        "listed_files": 11,
+        "pinned_sha256_count": 0,
+        "metadata_collision": true,
+        "old_worktree_metadata": "hos1",
+        "old_commit": "4e96cdf87ec319b8ed2915a7300e4fe41f8c9403",
+        "new_commit": "f256f2f1ed7e84a7897e1751a44a7eff9dc776ca",
+        "tracked_13dec": 11134,
+        "cache_entries_13dec": 27,
+        "untracked_local_13dec": 0
+      },
+      "state_15dec": {
+        "j5926_worker_status": "moved",
+        "local_marker_15dec": true,
+        "local_git_pointer_15dec": false,
+        "preservation_15dec_verdict": "EXCLUDED pending evidence",
+        "worker_sums_sha256": "8394e025b782d3c2eb108343b0b8d2f32b91ad555e7af5334f69c41eee268b9b"
+      },
+      "state_27dec_pr1354": {
+        "source_exists": false,
+        "marker_exists": false,
+        "dest_27dec_verdict": "STOP",
+        "execution": "SKIPPED"
+      },
+      "nas_2026_12_15_check": {
+        "path": "/Volumes/data/mac-mini-archive/mini-tmp-scratch/2026-12-15/J5296-stale-readers-r2/J5158__home-desk-J5158-hos__0595106d01",
+        "exists": true,
+        "parent_twin_exists": true,
+        "sums": {
+          "exists": true,
+          "size_bytes": 1824205,
+          "lines": 11154,
+          "sha256": "8394e025b782d3c2eb108343b0b8d2f32b91ad555e7af5334f69c41eee268b9b",
+          "matches_worker_receipt": true
+        },
+        "file_only_verify": null
+      },
+      "nas_2026_12_13_offload_check": null,
+      "staging_tar_check": {
+        "tar_path": "/Volumes/nas-staging/mac-mini-archive/desk-jobs/2026-12-22/J5158.tar",
+        "size_bytes": 38912,
+        "mtime_utc": "2026-12-22T03:32:04.023006+00:00",
+        "creator": "~/bin/archive_miniwork_scratch.py (com.local.archive-miniwork-scratch)",
+        "creator_verification": "tar -tf line count >= entry count ONLY (NO SHA-256 verification)",
+        "member_count": 14,
+        "contains_moved_to_nas_marker": true
+      },
+      "surviving_local_check": null,
+      "independent_verification": "VERIFIED_PAYLOAD_ONLY_J5984 (15 Dec 4/4 full NAS rehash + 27 Dec SHA256SUMS.txt digest match; strict J4981/J5782 rule FAIL/STOP on AppleDouble twins)",
+      "proposed_disposition": "KEEP_EXCLUDED_ARCHIVE_VERIFIED_WITH_DEVIATION (preserve 15 Dec NAS archive untouched; note 22 Dec local marker-stub removal by archive_miniwork_scratch.py; no copy/cleanup; no retroactive rule waiver)"
+    },
+    {
+      "row_index": 4,
+      "root": "~/_desk/J5171/wt",
+      "job_or_jobs": [
+        "J5171"
+      ],
+      "file_only": false,
+      "archive_destination_id": "J5171__home-desk-J5171-wt__3cff5dbb5c",
+      "cohort": "B2_retained_15dec_removed_by_archive_miniwork_scratch_tar",
+      "orig_15dec_group": "13_retained_on_15dec",
+      "absent_at_27dec_check": true,
+      "manifest_summary": {
+        "listed_files": 12,
+        "pinned_sha256_count": 0,
+        "metadata_collision": false,
+        "old_worktree_metadata": "wt3",
+        "old_commit": "404d298b74d6a225cd676ed227bc0fc82cc7afc8",
+        "new_commit": "042e07c345b7f344987009d9ce8e201c30ba0e68",
+        "tracked_13dec": 11147,
+        "cache_entries_13dec": 0,
+        "untracked_local_13dec": 0
+      },
+      "state_15dec": {
+        "j5926_worker_status": "error",
+        "local_marker_15dec": false,
+        "local_git_pointer_15dec": true,
+        "preservation_15dec_verdict": "eligible",
+        "worker_sums_sha256": null
+      },
+      "state_27dec_pr1354": {
+        "source_exists": false,
+        "marker_exists": false,
+        "dest_27dec_verdict": "STOP",
+        "execution": "SKIPPED"
+      },
+      "nas_2026_12_15_check": {
+        "path": "/Volumes/data/mac-mini-archive/mini-tmp-scratch/2026-12-15/J5296-stale-readers-r2/J5171__home-desk-J5171-wt__3cff5dbb5c",
+        "exists": true,
+        "parent_twin_exists": true,
+        "sums": null,
+        "file_only_verify": null
+      },
+      "nas_2026_12_13_offload_check": null,
+      "staging_tar_check": {
+        "tar_path": "/Volumes/nas-staging/mac-mini-archive/desk-jobs/2026-12-19/J5171.tar",
+        "size_bytes": 459847680,
+        "mtime_utc": "2026-12-19T03:40:54.643184+00:00",
+        "creator": "~/bin/archive_miniwork_scratch.py (com.local.archive-miniwork-scratch)",
+        "creator_verification": "tar -tf line count >= entry count ONLY (NO SHA-256 verification)"
+      },
+      "surviving_local_check": null,
+      "independent_verification": "UNVERIFIED (only unhashed .tar on /Volumes/nas-staging/desk-jobs/2026-12-19/ created by archive_miniwork_scratch.py; 5 of 6 also have incomplete 15 Dec NAS partials with NO SHA256SUMS.txt)",
+      "proposed_disposition": "KEEP_EXCLUDED_UNVERIFIED (preserve 19 Dec .tar on staging and 15 Dec partials untouched; absence proves no archive; Chief decides whether to commission bounded read-only tar verification against git history or keep permanently excluded)"
+    },
+    {
+      "row_index": 5,
+      "root": "~/_desk/J5183_wt",
+      "job_or_jobs": [
+        "J5183"
+      ],
+      "file_only": false,
+      "archive_destination_id": "J5183__home-desk-J5183-wt__41920d9dda",
+      "cohort": "A_prior_j5926_removed_15dec",
+      "orig_15dec_group": "4_previously_removed_by_j5926",
+      "absent_at_27dec_check": true,
+      "manifest_summary": {
+        "listed_files": 14,
+        "pinned_sha256_count": 0,
+        "metadata_collision": false,
+        "old_worktree_metadata": "J5183_wt",
+        "old_commit": "1ca317fedf0ee2147fc14e0254f2d0e764422ff5",
+        "new_commit": "9e725e9358d0704222ac5ccb30ca01b7b9721d80",
+        "tracked_13dec": 11160,
+        "cache_entries_13dec": 23,
+        "untracked_local_13dec": 0
+      },
+      "state_15dec": {
+        "j5926_worker_status": "moved",
+        "local_marker_15dec": true,
+        "local_git_pointer_15dec": false,
+        "preservation_15dec_verdict": "EXCLUDED pending evidence",
+        "worker_sums_sha256": "574a28e2ecf7e6bd0f6bf9fe7e41059bae90e1dd766ede15bb8791c2d8b7b4b1"
+      },
+      "state_27dec_pr1354": {
+        "source_exists": false,
+        "marker_exists": false,
+        "dest_27dec_verdict": "STOP",
+        "execution": "SKIPPED"
+      },
+      "nas_2026_12_15_check": {
+        "path": "/Volumes/data/mac-mini-archive/mini-tmp-scratch/2026-12-15/J5296-stale-readers-r2/J5183__home-desk-J5183-wt__41920d9dda",
+        "exists": true,
+        "parent_twin_exists": true,
+        "sums": {
+          "exists": true,
+          "size_bytes": 1826251,
+          "lines": 11175,
+          "sha256": "574a28e2ecf7e6bd0f6bf9fe7e41059bae90e1dd766ede15bb8791c2d8b7b4b1",
+          "matches_worker_receipt": true
+        },
+        "file_only_verify": null
+      },
+      "nas_2026_12_13_offload_check": null,
+      "staging_tar_check": {
+        "tar_path": "/Volumes/nas-staging/mac-mini-archive/desk-jobs/2026-12-22/J5183_wt.tar",
+        "size_bytes": 6656,
+        "mtime_utc": "2026-12-22T03:32:04.094007+00:00",
+        "creator": "~/bin/archive_miniwork_scratch.py (com.local.archive-miniwork-scratch)",
+        "creator_verification": "tar -tf line count >= entry count ONLY (NO SHA-256 verification)",
+        "member_count": 4,
+        "contains_moved_to_nas_marker": true
+      },
+      "surviving_local_check": null,
+      "independent_verification": "VERIFIED_PAYLOAD_ONLY_J5984 (15 Dec 4/4 full NAS rehash + 27 Dec SHA256SUMS.txt digest match; strict J4981/J5782 rule FAIL/STOP on AppleDouble twins)",
+      "proposed_disposition": "KEEP_EXCLUDED_ARCHIVE_VERIFIED_WITH_DEVIATION (preserve 15 Dec NAS archive untouched; note 22 Dec local marker-stub removal by archive_miniwork_scratch.py; no copy/cleanup; no retroactive rule waiver)"
+    },
+    {
+      "row_index": 6,
+      "root": "~/_desk/J5207/hos",
+      "job_or_jobs": [
+        "J5207"
+      ],
+      "file_only": false,
+      "archive_destination_id": "J5207__home-desk-J5207-hos__18354edcf0",
+      "cohort": "B2_retained_15dec_removed_by_archive_miniwork_scratch_tar",
+      "orig_15dec_group": "13_retained_on_15dec",
+      "absent_at_27dec_check": true,
+      "manifest_summary": {
+        "listed_files": 17,
+        "pinned_sha256_count": 0,
+        "metadata_collision": true,
+        "old_worktree_metadata": "hos2",
+        "old_commit": "67d0dce3c519ca55a156dd1e9a7ef3318a51833e",
+        "new_commit": "f1099fdeeb5b1e8bcfa9fe528ec2dcc8e4a87a13",
+        "tracked_13dec": 11178,
+        "cache_entries_13dec": 25,
+        "untracked_local_13dec": 0
+      },
+      "state_15dec": {
+        "j5926_worker_status": "not yet recorded",
+        "local_marker_15dec": false,
+        "local_git_pointer_15dec": true,
+        "preservation_15dec_verdict": "eligible",
+        "worker_sums_sha256": null
+      },
+      "state_27dec_pr1354": {
+        "source_exists": false,
+        "marker_exists": false,
+        "dest_27dec_verdict": "STOP",
+        "execution": "SKIPPED"
+      },
+      "nas_2026_12_15_check": {
+        "path": "/Volumes/data/mac-mini-archive/mini-tmp-scratch/2026-12-15/J5296-stale-readers-r2/J5207__home-desk-J5207-hos__18354edcf0",
+        "exists": true,
+        "parent_twin_exists": true,
+        "sums": null,
+        "file_only_verify": null
+      },
+      "nas_2026_12_13_offload_check": null,
+      "staging_tar_check": {
+        "tar_path": "/Volumes/nas-staging/mac-mini-archive/desk-jobs/2026-12-19/J5207.tar",
+        "size_bytes": 458925056,
+        "mtime_utc": "2026-12-19T03:41:39.140664+00:00",
+        "creator": "~/bin/archive_miniwork_scratch.py (com.local.archive-miniwork-scratch)",
+        "creator_verification": "tar -tf line count >= entry count ONLY (NO SHA-256 verification)"
+      },
+      "surviving_local_check": null,
+      "independent_verification": "UNVERIFIED (only unhashed .tar on /Volumes/nas-staging/desk-jobs/2026-12-19/ created by archive_miniwork_scratch.py; 5 of 6 also have incomplete 15 Dec NAS partials with NO SHA256SUMS.txt)",
+      "proposed_disposition": "KEEP_EXCLUDED_UNVERIFIED (preserve 19 Dec .tar on staging and 15 Dec partials untouched; absence proves no archive; Chief decides whether to commission bounded read-only tar verification against git history or keep permanently excluded)"
+    },
+    {
+      "row_index": 7,
+      "root": "~/_desk/J5249/hos",
+      "job_or_jobs": [
+        "J5249"
+      ],
+      "file_only": false,
+      "archive_destination_id": "J5249__home-desk-J5249-hos__b564550784",
+      "cohort": "B2_retained_15dec_removed_by_archive_miniwork_scratch_tar",
+      "orig_15dec_group": "13_retained_on_15dec",
+      "absent_at_27dec_check": true,
+      "manifest_summary": {
+        "listed_files": 18,
+        "pinned_sha256_count": 0,
+        "metadata_collision": false,
+        "old_worktree_metadata": "hos3",
+        "old_commit": "deb580610a54effdced87f62918b990b01d24b48",
+        "new_commit": "4a08dc398ed35d91b68355e9f7a12e1e9ec7c672",
+        "tracked_13dec": 11188,
+        "cache_entries_13dec": 6,
+        "untracked_local_13dec": 0
+      },
+      "state_15dec": {
+        "j5926_worker_status": "not yet recorded",
+        "local_marker_15dec": false,
+        "local_git_pointer_15dec": true,
+        "preservation_15dec_verdict": "eligible",
+        "worker_sums_sha256": null
+      },
+      "state_27dec_pr1354": {
+        "source_exists": false,
+        "marker_exists": false,
+        "dest_27dec_verdict": "STOP",
+        "execution": "SKIPPED"
+      },
+      "nas_2026_12_15_check": {
+        "path": "/Volumes/data/mac-mini-archive/mini-tmp-scratch/2026-12-15/J5296-stale-readers-r2/J5249__home-desk-J5249-hos__b564550784",
+        "exists": true,
+        "parent_twin_exists": true,
+        "sums": null,
+        "file_only_verify": null
+      },
+      "nas_2026_12_13_offload_check": null,
+      "staging_tar_check": {
+        "tar_path": "/Volumes/nas-staging/mac-mini-archive/desk-jobs/2026-12-19/J5249.tar",
+        "size_bytes": 458470400,
+        "mtime_utc": "2026-12-19T03:42:26.492175+00:00",
+        "creator": "~/bin/archive_miniwork_scratch.py (com.local.archive-miniwork-scratch)",
+        "creator_verification": "tar -tf line count >= entry count ONLY (NO SHA-256 verification)"
+      },
+      "surviving_local_check": null,
+      "independent_verification": "UNVERIFIED (only unhashed .tar on /Volumes/nas-staging/desk-jobs/2026-12-19/ created by archive_miniwork_scratch.py; 5 of 6 also have incomplete 15 Dec NAS partials with NO SHA256SUMS.txt)",
+      "proposed_disposition": "KEEP_EXCLUDED_UNVERIFIED (preserve 19 Dec .tar on staging and 15 Dec partials untouched; absence proves no archive; Chief decides whether to commission bounded read-only tar verification against git history or keep permanently excluded)"
+    },
+    {
+      "row_index": 8,
+      "root": "~/_desk/J5267-hos",
+      "job_or_jobs": [
+        "J5267"
+      ],
+      "file_only": false,
+      "archive_destination_id": "J5267__home-desk-J5267-hos__456384b476",
+      "cohort": "A_prior_j5926_removed_15dec",
+      "orig_15dec_group": "4_previously_removed_by_j5926",
+      "absent_at_27dec_check": true,
+      "manifest_summary": {
+        "listed_files": 18,
+        "pinned_sha256_count": 0,
+        "metadata_collision": false,
+        "old_worktree_metadata": "J5267-hos",
+        "old_commit": "6f6a21ea562079b0bc89794f2d83b42ba399afd4",
+        "new_commit": "a4010ea787620df6b8015b58e4059b011510026c",
+        "tracked_13dec": 11209,
+        "cache_entries_13dec": 28,
+        "untracked_local_13dec": 0
+      },
+      "state_15dec": {
+        "j5926_worker_status": "moved",
+        "local_marker_15dec": true,
+        "local_git_pointer_15dec": false,
+        "preservation_15dec_verdict": "EXCLUDED pending evidence",
+        "worker_sums_sha256": "2319c82ddae4ad2778862830d2e4108f0303348a68e088e2b4b0f736d4e185d7"
+      },
+      "state_27dec_pr1354": {
+        "source_exists": false,
+        "marker_exists": false,
+        "dest_27dec_verdict": "STOP",
+        "execution": "SKIPPED"
+      },
+      "nas_2026_12_15_check": {
+        "path": "/Volumes/data/mac-mini-archive/mini-tmp-scratch/2026-12-15/J5296-stale-readers-r2/J5267__home-desk-J5267-hos__456384b476",
+        "exists": true,
+        "parent_twin_exists": true,
+        "sums": {
+          "exists": true,
+          "size_bytes": 1833551,
+          "lines": 11230,
+          "sha256": "2319c82ddae4ad2778862830d2e4108f0303348a68e088e2b4b0f736d4e185d7",
+          "matches_worker_receipt": true
+        },
+        "file_only_verify": null
+      },
+      "nas_2026_12_13_offload_check": null,
+      "staging_tar_check": {
+        "tar_path": "/Volumes/nas-staging/mac-mini-archive/desk-jobs/2026-12-22/J5267-hos.tar",
+        "size_bytes": 6656,
+        "mtime_utc": "2026-12-22T03:32:04.338009+00:00",
+        "creator": "~/bin/archive_miniwork_scratch.py (com.local.archive-miniwork-scratch)",
+        "creator_verification": "tar -tf line count >= entry count ONLY (NO SHA-256 verification)",
+        "member_count": 4,
+        "contains_moved_to_nas_marker": true
+      },
+      "surviving_local_check": null,
+      "independent_verification": "VERIFIED_PAYLOAD_ONLY_J5984 (15 Dec 4/4 full NAS rehash + 27 Dec SHA256SUMS.txt digest match; strict J4981/J5782 rule FAIL/STOP on AppleDouble twins)",
+      "proposed_disposition": "KEEP_EXCLUDED_ARCHIVE_VERIFIED_WITH_DEVIATION (preserve 15 Dec NAS archive untouched; note 22 Dec local marker-stub removal by archive_miniwork_scratch.py; no copy/cleanup; no retroactive rule waiver)"
+    },
+    {
+      "row_index": 9,
+      "root": "~/_desk/J5269/wt",
+      "job_or_jobs": [
+        "J5269"
+      ],
+      "file_only": false,
+      "archive_destination_id": "J5269__home-desk-J5269-wt__2d4c8d39c0",
+      "cohort": "B2_retained_15dec_removed_by_archive_miniwork_scratch_tar",
+      "orig_15dec_group": "13_retained_on_15dec",
+      "absent_at_27dec_check": true,
+      "manifest_summary": {
+        "listed_files": 19,
+        "pinned_sha256_count": 1,
+        "metadata_collision": false,
+        "old_worktree_metadata": "wt6",
+        "old_commit": "96f4a706ab572074d9c2244ab5ca85b18ecba0e9",
+        "new_commit": "8b1b1d1964fc2700313fdc5df3e38ef038ed7aed",
+        "tracked_13dec": 11205,
+        "cache_entries_13dec": 18,
+        "untracked_local_13dec": 0
+      },
+      "state_15dec": {
+        "j5926_worker_status": "not yet recorded",
+        "local_marker_15dec": false,
+        "local_git_pointer_15dec": true,
+        "preservation_15dec_verdict": "eligible",
+        "worker_sums_sha256": null
+      },
+      "state_27dec_pr1354": {
+        "source_exists": false,
+        "marker_exists": false,
+        "dest_27dec_verdict": "STOP",
+        "execution": "SKIPPED"
+      },
+      "nas_2026_12_15_check": {
+        "path": "/Volumes/data/mac-mini-archive/mini-tmp-scratch/2026-12-15/J5296-stale-readers-r2/J5269__home-desk-J5269-wt__2d4c8d39c0",
+        "exists": true,
+        "parent_twin_exists": true,
+        "sums": null,
+        "file_only_verify": null
+      },
+      "nas_2026_12_13_offload_check": null,
+      "staging_tar_check": {
+        "tar_path": "/Volumes/nas-staging/mac-mini-archive/desk-jobs/2026-12-19/J5269.tar",
+        "size_bytes": 468941312,
+        "mtime_utc": "2026-12-19T03:42:54.499477+00:00",
+        "creator": "~/bin/archive_miniwork_scratch.py (com.local.archive-miniwork-scratch)",
+        "creator_verification": "tar -tf line count >= entry count ONLY (NO SHA-256 verification)"
+      },
+      "surviving_local_check": null,
+      "independent_verification": "UNVERIFIED (only unhashed .tar on /Volumes/nas-staging/desk-jobs/2026-12-19/ created by archive_miniwork_scratch.py; 5 of 6 also have incomplete 15 Dec NAS partials with NO SHA256SUMS.txt)",
+      "proposed_disposition": "KEEP_EXCLUDED_UNVERIFIED (preserve 19 Dec .tar on staging and 15 Dec partials untouched; absence proves no archive; Chief decides whether to commission bounded read-only tar verification against git history or keep permanently excluded)"
+    },
+    {
+      "row_index": 10,
+      "root": "~/_desk/J5275/wt",
+      "job_or_jobs": [
+        "J5275"
+      ],
+      "file_only": false,
+      "archive_destination_id": "J5275__home-desk-J5275-wt__5d3a98746e",
+      "cohort": "B2_retained_15dec_removed_by_archive_miniwork_scratch_tar",
+      "orig_15dec_group": "13_retained_on_15dec",
+      "absent_at_27dec_check": true,
+      "manifest_summary": {
+        "listed_files": 19,
+        "pinned_sha256_count": 1,
+        "metadata_collision": false,
+        "old_worktree_metadata": "wt7",
+        "old_commit": "b788be56af01552f45725830e8c3509a492c5763",
+        "new_commit": "edf1961fbaef21e6a886e74d3ce126e9b4e85ea9",
+        "tracked_13dec": 11205,
+        "cache_entries_13dec": 16,
+        "untracked_local_13dec": 0
+      },
+      "state_15dec": {
+        "j5926_worker_status": "not yet recorded",
+        "local_marker_15dec": false,
+        "local_git_pointer_15dec": true,
+        "preservation_15dec_verdict": "eligible",
+        "worker_sums_sha256": null
+      },
+      "state_27dec_pr1354": {
+        "source_exists": false,
+        "marker_exists": false,
+        "dest_27dec_verdict": "STOP",
+        "execution": "SKIPPED"
+      },
+      "nas_2026_12_15_check": {
+        "path": "/Volumes/data/mac-mini-archive/mini-tmp-scratch/2026-12-15/J5296-stale-readers-r2/J5275__home-desk-J5275-wt__5d3a98746e",
+        "exists": false,
+        "parent_twin_exists": false,
+        "sums": null,
+        "file_only_verify": null
+      },
+      "nas_2026_12_13_offload_check": null,
+      "staging_tar_check": {
+        "tar_path": "/Volumes/nas-staging/mac-mini-archive/desk-jobs/2026-12-19/J5275.tar",
+        "size_bytes": 461545984,
+        "mtime_utc": "2026-12-19T03:43:29.106851+00:00",
+        "creator": "~/bin/archive_miniwork_scratch.py (com.local.archive-miniwork-scratch)",
+        "creator_verification": "tar -tf line count >= entry count ONLY (NO SHA-256 verification)"
+      },
+      "surviving_local_check": null,
+      "independent_verification": "UNVERIFIED (only unhashed .tar on /Volumes/nas-staging/desk-jobs/2026-12-19/ created by archive_miniwork_scratch.py; 5 of 6 also have incomplete 15 Dec NAS partials with NO SHA256SUMS.txt)",
+      "proposed_disposition": "KEEP_EXCLUDED_UNVERIFIED (preserve 19 Dec .tar on staging and 15 Dec partials untouched; absence proves no archive; Chief decides whether to commission bounded read-only tar verification against git history or keep permanently excluded)"
+    },
+    {
+      "row_index": 11,
+      "root": "/Volumes/MiniWork/desk/wt/J5151",
+      "job_or_jobs": [
+        "J5151"
+      ],
+      "file_only": false,
+      "archive_destination_id": "J5151__vol-MiniWork-desk-wt-J5151__673fe1e59b",
+      "cohort": "C_retained_15dec_surviving_27dec",
+      "orig_15dec_group": "13_retained_on_15dec",
+      "absent_at_27dec_check": false,
+      "manifest_summary": {
+        "listed_files": 8,
+        "pinned_sha256_count": 0,
+        "metadata_collision": false,
+        "old_worktree_metadata": "J5151",
+        "old_commit": "caf39622a2bb714a645dd19817931dfe7663b12d",
+        "new_commit": "c2ec6b1e28a69ce769a9c66388fda851a0b6bc95",
+        "tracked_13dec": 11121,
+        "cache_entries_13dec": 35,
+        "untracked_local_13dec": 0
+      },
+      "state_15dec": {
+        "j5926_worker_status": "not yet recorded",
+        "local_marker_15dec": false,
+        "local_git_pointer_15dec": true,
+        "preservation_15dec_verdict": "eligible",
+        "worker_sums_sha256": null
+      },
+      "state_27dec_pr1354": {
+        "source_exists": true,
+        "marker_exists": false,
+        "dest_27dec_verdict": "fresh",
+        "execution": "SKIPPED"
+      },
+      "nas_2026_12_15_check": {
+        "path": "/Volumes/data/mac-mini-archive/mini-tmp-scratch/2026-12-15/J5296-stale-readers-r2/J5151__vol-MiniWork-desk-wt-J5151__673fe1e59b",
+        "exists": false,
+        "parent_twin_exists": false,
+        "sums": null,
+        "file_only_verify": null
+      },
+      "nas_2026_12_13_offload_check": null,
+      "staging_tar_check": null,
+      "surviving_local_check": {
+        "local_exists": true,
+        "git_pointer_basename": "J5151",
+        "manifest_files_present": 8,
+        "manifest_files_missing": 0,
+        "preservation_27dec_verdict": "EXCLUDED pending evidence",
+        "preservation_required": true,
+        "eligible_for_future_bounded_proof_after_gates": false,
+        "fresh_27dec_dest_proves_archive": false
+      },
+      "independent_verification": "SURVIVING_LOCAL_EXCLUDED_PENDING_PRESERVATION (no 15 Dec NAS copy; 27 Dec fresh dest proves NO archive; local counts & .git pointer intact, but ~/_desk/J3532 preservation inputs absent locally)",
+      "proposed_disposition": "KEEP_EXCLUDED_PENDING_PRESERVATION_RECOVERY (preserve local root untouched; stays EXCLUDED under unchanged J4981 r2_preflight.py unless original J3532 commit-map + J5311 mini-old-git are recovered/verified from candidate J3532.tar under a separate Chief-scoped job)"
+    },
+    {
+      "row_index": 12,
+      "root": "/Volumes/MiniWork/desk/wt/J5168",
+      "job_or_jobs": [
+        "J5168"
+      ],
+      "file_only": false,
+      "archive_destination_id": "J5168__vol-MiniWork-desk-wt-J5168__13f0ef02c8",
+      "cohort": "C_retained_15dec_surviving_27dec",
+      "orig_15dec_group": "13_retained_on_15dec",
+      "absent_at_27dec_check": false,
+      "manifest_summary": {
+        "listed_files": 12,
+        "pinned_sha256_count": 0,
+        "metadata_collision": false,
+        "old_worktree_metadata": "J5168",
+        "old_commit": "b4c6f4d07c012ab8481c55884d5e28f810a3e38e",
+        "new_commit": "0c0ad679899d6480d78ab71679edf6f7bc71bd60",
+        "tracked_13dec": 11143,
+        "cache_entries_13dec": 11,
+        "untracked_local_13dec": 0
+      },
+      "state_15dec": {
+        "j5926_worker_status": "not yet recorded",
+        "local_marker_15dec": false,
+        "local_git_pointer_15dec": true,
+        "preservation_15dec_verdict": "eligible",
+        "worker_sums_sha256": null
+      },
+      "state_27dec_pr1354": {
+        "source_exists": true,
+        "marker_exists": false,
+        "dest_27dec_verdict": "fresh",
+        "execution": "SKIPPED"
+      },
+      "nas_2026_12_15_check": {
+        "path": "/Volumes/data/mac-mini-archive/mini-tmp-scratch/2026-12-15/J5296-stale-readers-r2/J5168__vol-MiniWork-desk-wt-J5168__13f0ef02c8",
+        "exists": false,
+        "parent_twin_exists": false,
+        "sums": null,
+        "file_only_verify": null
+      },
+      "nas_2026_12_13_offload_check": null,
+      "staging_tar_check": null,
+      "surviving_local_check": {
+        "local_exists": true,
+        "git_pointer_basename": "J5168",
+        "manifest_files_present": 12,
+        "manifest_files_missing": 0,
+        "preservation_27dec_verdict": "EXCLUDED pending evidence",
+        "preservation_required": true,
+        "eligible_for_future_bounded_proof_after_gates": false,
+        "fresh_27dec_dest_proves_archive": false
+      },
+      "independent_verification": "SURVIVING_LOCAL_EXCLUDED_PENDING_PRESERVATION (no 15 Dec NAS copy; 27 Dec fresh dest proves NO archive; local counts & .git pointer intact, but ~/_desk/J3532 preservation inputs absent locally)",
+      "proposed_disposition": "KEEP_EXCLUDED_PENDING_PRESERVATION_RECOVERY (preserve local root untouched; stays EXCLUDED under unchanged J4981 r2_preflight.py unless original J3532 commit-map + J5311 mini-old-git are recovered/verified from candidate J3532.tar under a separate Chief-scoped job)"
+    },
+    {
+      "row_index": 13,
+      "root": "/Volumes/MiniWork/scratch/J4642-hos-wt",
+      "job_or_jobs": [
+        "J4642"
+      ],
+      "file_only": false,
+      "archive_destination_id": "J4642__vol-MiniWork-scratch-J4642-hos-wt__c066437d9c",
+      "cohort": "B1_retained_15dec_removed_by_nas_offload_and_tar",
+      "orig_15dec_group": "13_retained_on_15dec",
+      "absent_at_27dec_check": true,
+      "manifest_summary": {
+        "listed_files": 18,
+        "pinned_sha256_count": 0,
+        "metadata_collision": false,
+        "old_worktree_metadata": "J4642-hos-wt",
+        "old_commit": "9b48355b5569cbe06a08c221843f2374b7de3ca8",
+        "new_commit": "ef094d428079b2d9d5e728b3969475f730e6ddd4",
+        "tracked_13dec": 11215,
+        "cache_entries_13dec": 9,
+        "untracked_local_13dec": 0
+      },
+      "state_15dec": {
+        "j5926_worker_status": "not yet recorded",
+        "local_marker_15dec": false,
+        "local_git_pointer_15dec": true,
+        "preservation_15dec_verdict": "eligible",
+        "worker_sums_sha256": null
+      },
+      "state_27dec_pr1354": {
+        "source_exists": false,
+        "marker_exists": false,
+        "dest_27dec_verdict": "STOP",
+        "execution": "SKIPPED"
+      },
+      "nas_2026_12_15_check": {
+        "path": "/Volumes/data/mac-mini-archive/mini-tmp-scratch/2026-12-15/J5296-stale-readers-r2/J4642__vol-MiniWork-scratch-J4642-hos-wt__c066437d9c",
+        "exists": true,
+        "parent_twin_exists": true,
+        "sums": null,
+        "file_only_verify": null
+      },
+      "nas_2026_12_13_offload_check": {
+        "nas_path": "/Volumes/data/mac-mini-archive/mini-tmp-scratch/2026-12-13/J4642-hos-wt",
+        "offload_run_receipt": "~/_desk/logs/mini-cleanup-archive.out obj#6 (started 2026-12-15T10:10:24Z; reused 2026-12-13 slot after obj#5 failure)",
+        "sums_exists": true,
+        "sums_size_bytes": 1807489,
+        "sums_lines": 11205,
+        "sums_sha256": "3d6c12424384ec8ac489376d3335e104cc6d48c25f9df0b9555b1ccba7b33785",
+        "omits_15_nested_tracked_SHA256SUMS_and_2_symlinks": true,
+        "pinned_non_main_checks": {},
+        "independent_full_payload_rehash": false
+      },
+      "staging_tar_check": {
+        "tar_path": "/Volumes/nas-staging/mac-mini-archive/miniwork-scratch/2026-12-19/J4642-hos-wt.tar",
+        "size_bytes": 6656,
+        "mtime_utc": "2026-12-19T03:30:05.606954+00:00",
+        "creator": "~/bin/archive_miniwork_scratch.py (com.local.archive-miniwork-scratch)",
+        "creator_verification": "tar -tf line count >= entry count ONLY (NO SHA-256 verification)",
+        "member_count": 4,
+        "contains_moved_to_nas_marker": true
+      },
+      "surviving_local_check": null,
+      "independent_verification": "UNVERIFIED (non-compliant nas_offload.py copy at 2026-12-13/<name> omits 15 nested SHA256SUMS.txt & 2 symlinks; no full independent NAS payload rehash; J4642 also has incomplete 15 Dec partial)",
+      "proposed_disposition": "KEEP_EXCLUDED_PENDING_CHIEF_DISPOSITION (preserve both 2026-12-13 NAS copy, 19 Dec stub tar, and J4642 15 Dec partial untouched; Chief decides whether to commission bounded independent verification against reconstructed git tree or close as unverifiable/excluded)"
+    },
+    {
+      "row_index": 14,
+      "root": "/Volumes/MiniWork/scratch/J4989-hos",
+      "job_or_jobs": [
+        "J4989"
+      ],
+      "file_only": false,
+      "archive_destination_id": "J4989__vol-MiniWork-scratch-J4989-hos__54dbb27d82",
+      "cohort": "B1_retained_15dec_removed_by_nas_offload_and_tar",
+      "orig_15dec_group": "13_retained_on_15dec",
+      "absent_at_27dec_check": true,
+      "manifest_summary": {
+        "listed_files": 2,
+        "pinned_sha256_count": 2,
+        "metadata_collision": false,
+        "old_worktree_metadata": "J4989-hos",
+        "old_commit": "84407ce2a5914882028eab9d021bfd1107970f57",
+        "new_commit": "d0d2fa105b14686eee6cbe738e05b786bcfc258f",
+        "tracked_13dec": 11062,
+        "cache_entries_13dec": 0,
+        "untracked_local_13dec": 0
+      },
+      "state_15dec": {
+        "j5926_worker_status": "not yet recorded",
+        "local_marker_15dec": false,
+        "local_git_pointer_15dec": true,
+        "preservation_15dec_verdict": "eligible",
+        "worker_sums_sha256": null
+      },
+      "state_27dec_pr1354": {
+        "source_exists": false,
+        "marker_exists": false,
+        "dest_27dec_verdict": "STOP",
+        "execution": "SKIPPED"
+      },
+      "nas_2026_12_15_check": {
+        "path": "/Volumes/data/mac-mini-archive/mini-tmp-scratch/2026-12-15/J5296-stale-readers-r2/J4989__vol-MiniWork-scratch-J4989-hos__54dbb27d82",
+        "exists": false,
+        "parent_twin_exists": false,
+        "sums": null,
+        "file_only_verify": null
+      },
+      "nas_2026_12_13_offload_check": {
+        "nas_path": "/Volumes/data/mac-mini-archive/mini-tmp-scratch/2026-12-13/J4989-hos",
+        "offload_run_receipt": "~/_desk/logs/mini-cleanup-archive.out obj#6 (started 2026-12-15T10:10:24Z; reused 2026-12-13 slot after obj#5 failure)",
+        "sums_exists": true,
+        "sums_size_bytes": 1787078,
+        "sums_lines": 11046,
+        "sums_sha256": "f540ed511e92f1ca06b651d9774ad200cfc4abae5a8ad7071c12953862f1314e",
+        "omits_15_nested_tracked_SHA256SUMS_and_2_symlinks": true,
+        "pinned_non_main_checks": {
+          "02_Video-Projects/008_Lightning-Franklin/07_Edit-Project/J2598/runner.py": {
+            "expected_sha256": "9f9ed98a394647ba149b7d2fe091b98ccfd55020d83914bfc1ef0fb18f161fa3",
+            "in_sums_sha256": "9f9ed98a394647ba149b7d2fe091b98ccfd55020d83914bfc1ef0fb18f161fa3",
+            "nas_sha256": "9f9ed98a394647ba149b7d2fe091b98ccfd55020d83914bfc1ef0fb18f161fa3",
+            "match": true
+          },
+          "tests/test_j4682_flow_compatibility.py": {
+            "expected_sha256": "f41bc99dae8023850b136397bd0d6d648135190eaf5014850f9124077c6e0937",
+            "in_sums_sha256": "f41bc99dae8023850b136397bd0d6d648135190eaf5014850f9124077c6e0937",
+            "nas_sha256": "f41bc99dae8023850b136397bd0d6d648135190eaf5014850f9124077c6e0937",
+            "match": true
+          }
+        },
+        "independent_full_payload_rehash": false
+      },
+      "staging_tar_check": {
+        "tar_path": "/Volumes/nas-staging/mac-mini-archive/miniwork-scratch/2026-12-19/J4989-hos.tar",
+        "size_bytes": 6656,
+        "mtime_utc": "2026-12-19T03:30:10.365008+00:00",
+        "creator": "~/bin/archive_miniwork_scratch.py (com.local.archive-miniwork-scratch)",
+        "creator_verification": "tar -tf line count >= entry count ONLY (NO SHA-256 verification)",
+        "member_count": 4,
+        "contains_moved_to_nas_marker": true
+      },
+      "surviving_local_check": null,
+      "independent_verification": "UNVERIFIED (non-compliant nas_offload.py copy at 2026-12-13/<name> omits 15 nested SHA256SUMS.txt & 2 symlinks; no full independent NAS payload rehash; J4642 also has incomplete 15 Dec partial)",
+      "proposed_disposition": "KEEP_EXCLUDED_PENDING_CHIEF_DISPOSITION (preserve both 2026-12-13 NAS copy, 19 Dec stub tar, and J4642 15 Dec partial untouched; Chief decides whether to commission bounded independent verification against reconstructed git tree or close as unverifiable/excluded)"
+    },
+    {
+      "row_index": 15,
+      "root": "/Volumes/MiniWork/scratch/J4997-review",
+      "job_or_jobs": [
+        "J4997"
+      ],
+      "file_only": false,
+      "archive_destination_id": "J4997__vol-MiniWork-scratch-J4997-review__b54f6bc017",
+      "cohort": "B1_retained_15dec_removed_by_nas_offload_and_tar",
+      "orig_15dec_group": "13_retained_on_15dec",
+      "absent_at_27dec_check": true,
+      "manifest_summary": {
+        "listed_files": 2,
+        "pinned_sha256_count": 2,
+        "metadata_collision": false,
+        "old_worktree_metadata": "J4997-review",
+        "old_commit": "84407ce2a5914882028eab9d021bfd1107970f57",
+        "new_commit": "d0d2fa105b14686eee6cbe738e05b786bcfc258f",
+        "tracked_13dec": 11062,
+        "cache_entries_13dec": 0,
+        "untracked_local_13dec": 0
+      },
+      "state_15dec": {
+        "j5926_worker_status": "not yet recorded",
+        "local_marker_15dec": false,
+        "local_git_pointer_15dec": true,
+        "preservation_15dec_verdict": "eligible",
+        "worker_sums_sha256": null
+      },
+      "state_27dec_pr1354": {
+        "source_exists": false,
+        "marker_exists": false,
+        "dest_27dec_verdict": "STOP",
+        "execution": "SKIPPED"
+      },
+      "nas_2026_12_15_check": {
+        "path": "/Volumes/data/mac-mini-archive/mini-tmp-scratch/2026-12-15/J5296-stale-readers-r2/J4997__vol-MiniWork-scratch-J4997-review__b54f6bc017",
+        "exists": false,
+        "parent_twin_exists": false,
+        "sums": null,
+        "file_only_verify": null
+      },
+      "nas_2026_12_13_offload_check": {
+        "nas_path": "/Volumes/data/mac-mini-archive/mini-tmp-scratch/2026-12-13/J4997-review",
+        "offload_run_receipt": "~/_desk/logs/mini-cleanup-archive.out obj#6 (started 2026-12-15T10:10:24Z; reused 2026-12-13 slot after obj#5 failure)",
+        "sums_exists": true,
+        "sums_size_bytes": 1787078,
+        "sums_lines": 11046,
+        "sums_sha256": "53bae7c0c019a7d7ea6aaea8162f7f78f2d424751ed0245b7bf7dc6aa21c3160",
+        "omits_15_nested_tracked_SHA256SUMS_and_2_symlinks": true,
+        "pinned_non_main_checks": {
+          "02_Video-Projects/008_Lightning-Franklin/07_Edit-Project/J2598/runner.py": {
+            "expected_sha256": "9f9ed98a394647ba149b7d2fe091b98ccfd55020d83914bfc1ef0fb18f161fa3",
+            "in_sums_sha256": "9f9ed98a394647ba149b7d2fe091b98ccfd55020d83914bfc1ef0fb18f161fa3",
+            "nas_sha256": "9f9ed98a394647ba149b7d2fe091b98ccfd55020d83914bfc1ef0fb18f161fa3",
+            "match": true
+          },
+          "tests/test_j4682_flow_compatibility.py": {
+            "expected_sha256": "f41bc99dae8023850b136397bd0d6d648135190eaf5014850f9124077c6e0937",
+            "in_sums_sha256": "f41bc99dae8023850b136397bd0d6d648135190eaf5014850f9124077c6e0937",
+            "nas_sha256": "f41bc99dae8023850b136397bd0d6d648135190eaf5014850f9124077c6e0937",
+            "match": true
+          }
+        },
+        "independent_full_payload_rehash": false
+      },
+      "staging_tar_check": {
+        "tar_path": "/Volumes/nas-staging/mac-mini-archive/miniwork-scratch/2026-12-19/J4997-review.tar",
+        "size_bytes": 6656,
+        "mtime_utc": "2026-12-19T03:30:10.515010+00:00",
+        "creator": "~/bin/archive_miniwork_scratch.py (com.local.archive-miniwork-scratch)",
+        "creator_verification": "tar -tf line count >= entry count ONLY (NO SHA-256 verification)",
+        "member_count": 4,
+        "contains_moved_to_nas_marker": true
+      },
+      "surviving_local_check": null,
+      "independent_verification": "UNVERIFIED (non-compliant nas_offload.py copy at 2026-12-13/<name> omits 15 nested SHA256SUMS.txt & 2 symlinks; no full independent NAS payload rehash; J4642 also has incomplete 15 Dec partial)",
+      "proposed_disposition": "KEEP_EXCLUDED_PENDING_CHIEF_DISPOSITION (preserve both 2026-12-13 NAS copy, 19 Dec stub tar, and J4642 15 Dec partial untouched; Chief decides whether to commission bounded independent verification against reconstructed git tree or close as unverifiable/excluded)"
+    },
+    {
+      "row_index": 16,
+      "root": "~/_desk/J5151",
+      "job_or_jobs": [
+        "J5151"
+      ],
+      "file_only": true,
+      "archive_destination_id": "J5151__home-desk-J5151__b73fe8f41a",
+      "cohort": "B3_retained_15dec_file_only_removed_by_tar_with_15dec_nas_copy",
+      "orig_15dec_group": "13_retained_on_15dec",
+      "absent_at_27dec_check": true,
+      "manifest_summary": {
+        "listed_files": 1,
+        "pinned_sha256_count": 1,
+        "metadata_collision": false,
+        "old_worktree_metadata": null,
+        "old_commit": null,
+        "new_commit": null,
+        "tracked_13dec": null,
+        "cache_entries_13dec": null,
+        "untracked_local_13dec": null
+      },
+      "state_15dec": {
+        "j5926_worker_status": "parked",
+        "local_marker_15dec": false,
+        "local_git_pointer_15dec": false,
+        "preservation_15dec_verdict": null,
+        "worker_sums_sha256": null
+      },
+      "state_27dec_pr1354": {
+        "source_exists": false,
+        "marker_exists": false,
+        "dest_27dec_verdict": "STOP",
+        "execution": "SKIPPED"
+      },
+      "nas_2026_12_15_check": {
+        "path": "/Volumes/data/mac-mini-archive/mini-tmp-scratch/2026-12-15/J5296-stale-readers-r2/J5151__home-desk-J5151__b73fe8f41a",
+        "exists": true,
+        "parent_twin_exists": true,
+        "sums": {
+          "exists": true,
+          "size_bytes": 83,
+          "lines": 1,
+          "sha256": "0b37a4dec7f0d21d18832bc113c0562e0fe21761830f5530a10b9b2c45b8b0b9"
+        },
+        "file_only_verify": {
+          "payload_files": {
+            "take6_class.py": {
+              "expected_sha256": "67b439c83df8f0c283feb99161512bdb551c4d0b06fdbf115f697e5a473efe42",
+              "nas_sha256": "67b439c83df8f0c283feb99161512bdb551c4d0b06fdbf115f697e5a473efe42",
+              "match": true
+            }
+          },
+          "appledouble_sidecars": {
+            "._SHA256SUMS.txt": {
+              "size_bytes": 4096,
+              "sha256": "ed495ce473697c3f7e9dc4559ac0e31d857730418767a52acb1c721b8bd15733"
+            },
+            "._take6_class.py": {
+              "size_bytes": 4096,
+              "sha256": "ed495ce473697c3f7e9dc4559ac0e31d857730418767a52acb1c721b8bd15733"
+            }
+          }
+        }
+      },
+      "nas_2026_12_13_offload_check": null,
+      "staging_tar_check": {
+        "tar_path": "/Volumes/nas-staging/mac-mini-archive/desk-jobs/2026-12-19/J5151.tar",
+        "size_bytes": 62464,
+        "mtime_utc": "2026-12-19T03:40:35.638978+00:00",
+        "creator": "~/bin/archive_miniwork_scratch.py (com.local.archive-miniwork-scratch)",
+        "creator_verification": "tar -tf line count >= entry count ONLY (NO SHA-256 verification)",
+        "member_count": 14,
+        "contains_moved_to_nas_marker": false,
+        "take6_class_py_sha256": "67b439c83df8f0c283feb99161512bdb551c4d0b06fdbf115f697e5a473efe42",
+        "take6_class_py_matches_manifest": true
+      },
+      "surviving_local_check": null,
+      "independent_verification": "VERIFIED_PAYLOAD_ONLY_J7196 (27 Dec independent SHA-256 match of take6_class.py in BOTH 15 Dec NAS copy and 19 Dec J5151.tar against manifest pin 67b439c8...; 2 canonical 4096B AppleDouble twins + 1 parent twin -> strict J4981/J5782 rule FAIL/STOP)",
+      "proposed_disposition": "KEEP_EXCLUDED_ARCHIVE_VERIFIED_WITH_DEVIATION (preserve 15 Dec NAS copy and 19 Dec J5151.tar untouched; record unauthorized 19 Dec local removal by archive_miniwork_scratch.py; no copy/cleanup; no retroactive rule waiver)"
+    },
+    {
+      "row_index": 17,
+      "root": "/Volumes/MiniWork/desk/scratch",
+      "job_or_jobs": [
+        "J5268",
+        "J5273"
+      ],
+      "file_only": true,
+      "archive_destination_id": "J5268+J5273__vol-MiniWork-desk-scratch__113f4b3ec4",
+      "cohort": "C_retained_15dec_surviving_27dec",
+      "orig_15dec_group": "13_retained_on_15dec",
+      "absent_at_27dec_check": false,
+      "manifest_summary": {
+        "listed_files": 3,
+        "pinned_sha256_count": 3,
+        "metadata_collision": false,
+        "old_worktree_metadata": null,
+        "old_commit": null,
+        "new_commit": null,
+        "tracked_13dec": null,
+        "cache_entries_13dec": null,
+        "untracked_local_13dec": null
+      },
+      "state_15dec": {
+        "j5926_worker_status": "parked",
+        "local_marker_15dec": false,
+        "local_git_pointer_15dec": false,
+        "preservation_15dec_verdict": null,
+        "worker_sums_sha256": null
+      },
+      "state_27dec_pr1354": {
+        "source_exists": true,
+        "marker_exists": false,
+        "dest_27dec_verdict": "fresh",
+        "execution": "SKIPPED"
+      },
+      "nas_2026_12_15_check": {
+        "path": "/Volumes/data/mac-mini-archive/mini-tmp-scratch/2026-12-15/J5296-stale-readers-r2/J5268+J5273__vol-MiniWork-desk-scratch__113f4b3ec4",
+        "exists": true,
+        "parent_twin_exists": true,
+        "sums": {
+          "exists": true,
+          "size_bytes": 285,
+          "lines": 3,
+          "sha256": "d6598232b24960f000549bb4f61fc1e8e11e31cc97008ac8c129453fe03cb5e7"
+        },
+        "file_only_verify": {
+          "payload_files": {
+            "j5268_mint_remaining_stills.py": {
+              "expected_sha256": "84c4202e1a32467507407d0b5dc7841e1a12681b5ffca219a1a4d87daebb2abf",
+              "nas_sha256": "84c4202e1a32467507407d0b5dc7841e1a12681b5ffca219a1a4d87daebb2abf",
+              "match": true
+            },
+            "j5273_mint_fix01_stills.py": {
+              "expected_sha256": "d42a9d8e4da01aef2fe33c05595e6b1a96dc8b259959d90f48d09b6911a2e8ad",
+              "nas_sha256": "d42a9d8e4da01aef2fe33c05595e6b1a96dc8b259959d90f48d09b6911a2e8ad",
+              "match": true
+            },
+            "j5273_package_fix01.py": {
+              "expected_sha256": "5cdb650620f48ba39a0fe3321c597651cfad2b56990c5ed6573125fb3e2e3b5e",
+              "nas_sha256": "5cdb650620f48ba39a0fe3321c597651cfad2b56990c5ed6573125fb3e2e3b5e",
+              "match": true
+            }
+          },
+          "appledouble_sidecars": {
+            "._SHA256SUMS.txt": {
+              "size_bytes": 4096,
+              "sha256": "ed495ce473697c3f7e9dc4559ac0e31d857730418767a52acb1c721b8bd15733"
+            },
+            "._j5268_mint_remaining_stills.py": {
+              "size_bytes": 4096,
+              "sha256": "ed495ce473697c3f7e9dc4559ac0e31d857730418767a52acb1c721b8bd15733"
+            },
+            "._j5273_mint_fix01_stills.py": {
+              "size_bytes": 4096,
+              "sha256": "ed495ce473697c3f7e9dc4559ac0e31d857730418767a52acb1c721b8bd15733"
+            },
+            "._j5273_package_fix01.py": {
+              "size_bytes": 4096,
+              "sha256": "ed495ce473697c3f7e9dc4559ac0e31d857730418767a52acb1c721b8bd15733"
+            }
+          }
+        }
+      },
+      "nas_2026_12_13_offload_check": null,
+      "staging_tar_check": null,
+      "surviving_local_check": {
+        "local_exists": true,
+        "pinned_files_match": true,
+        "pinned_files": {
+          "j5268_mint_remaining_stills.py": {
+            "expected_sha256": "84c4202e1a32467507407d0b5dc7841e1a12681b5ffca219a1a4d87daebb2abf",
+            "local_sha256": "84c4202e1a32467507407d0b5dc7841e1a12681b5ffca219a1a4d87daebb2abf",
+            "match": true
+          },
+          "j5273_mint_fix01_stills.py": {
+            "expected_sha256": "d42a9d8e4da01aef2fe33c05595e6b1a96dc8b259959d90f48d09b6911a2e8ad",
+            "local_sha256": "d42a9d8e4da01aef2fe33c05595e6b1a96dc8b259959d90f48d09b6911a2e8ad",
+            "match": true
+          },
+          "j5273_package_fix01.py": {
+            "expected_sha256": "5cdb650620f48ba39a0fe3321c597651cfad2b56990c5ed6573125fb3e2e3b5e",
+            "local_sha256": "5cdb650620f48ba39a0fe3321c597651cfad2b56990c5ed6573125fb3e2e3b5e",
+            "match": true
+          }
+        },
+        "preservation_required": false,
+        "eligible_for_future_bounded_proof_after_gates": true,
+        "fresh_27dec_dest_proves_archive": false
+      },
+      "independent_verification": "SURVIVING_LOCAL_PIN_VERIFIED_AND_15DEC_NAS_PAYLOAD_MATCHED (27 Dec: 3/3 local files + 3/3 15 Dec NAS files match manifest pins; 4 canonical 4096B AppleDouble twins + 1 parent twin on 15 Dec NAS -> strict rule FAIL/STOP; 27 Dec fresh dest proves NO 27 Dec archive)",
+      "proposed_disposition": "HOLD_AS_SOLE_BOUNDED_PROOF_CANDIDATE (preserve 15 Dec NAS copy and local files untouched; sole row eligible for future single-row copy-only bounded proof in 01:00-06:00 UTC ONLY after reviewed production controller adapters, fresh admission probes, and separate Chief authorization; OR Chief may evaluate 15 Dec verified copy under J5989 contract)"
+    }
+  ]
+}
