@@ -1,0 +1,241 @@
+{
+  "adversarial_probes": {
+    "P01_F2a_unowned_sibling_mutates_archive_before_stop": {
+      "creation_events_committed": 1,
+      "date_dir_created_on_archive_before_stop": true,
+      "stopped": true,
+      "unowned_events": 1
+    },
+    "P02_F2b_second_row_in_same_sweep_stops_and_mutates": {
+      "row1_verified": true,
+      "row2_dest_dir_created_before_stop": true,
+      "row2_stopped": true,
+      "unowned_events_for_own_row1": 1
+    },
+    "P03_F2c_missing_owned_dir_raises_raw_filenotfound": {
+      "raw_non_stop_exception": true,
+      "stopped": true,
+      "worker_stop_error_types": [
+        "FileNotFoundError"
+      ]
+    },
+    "P04_F3a_055415_row30_creates_3_dirs_then_crashes_prepare_copy": {
+      "all_3_archive_dirs_created": true,
+      "copy_started_events": 0,
+      "creation_events": 3,
+      "last_event": "STOP",
+      "stopped": true
+    },
+    "P05_F3b_row_seconds_180_silently_capped_to_60": {
+      "copy_once_observed_timeout_s": 60,
+      "prepare_copy_receipt_budget_s": 60,
+      "requested_row_seconds": 180
+    },
+    "P06_F1a_unreapable_worker_writes_zero_stop_receipts": {
+      "emergency_stop_files": 0,
+      "exception": "worker cannot be reaped; lease retained by inherited descriptor",
+      "journal_has_stop": false,
+      "journal_last_event": "copy_started"
+    },
+    "P07_F1b_nondict_corrupt_receipt_bypasses_emergency_stop": {
+      "emergency_stop_files": 0,
+      "raised_exception_type": "TypeError"
+    },
+    "P08_F1b_journal_oserror_on_stop_bypasses_emergency_stop": {
+      "emergency_stop_files": 0,
+      "raised_exception_type": "OSError"
+    },
+    "P09_F1b_emergency_stop_schema_and_sticky_halt": {
+      "emergency_stop_keys": [
+        "cleanup",
+        "reason"
+      ],
+      "missing_attempt_row_exitcode": true,
+      "subsequent_run_ignored_prior_emergency_stop_file": true
+    },
+    "P10_F1c_killpg_after_reap_on_normal_exit": {
+      "calls": [
+        {
+          "pgid_existed_at_call": false,
+          "sig": 9
+        }
+      ],
+      "killpg_call_count": 1
+    },
+    "P11_F1d_post_exit_0555_writes_both_row_verified_and_stop": {
+      "same_attempt_has_row_verified_and_STOP": true,
+      "stopped": true,
+      "tail_kinds": [
+        "namespace",
+        "row_verified",
+        "STOP"
+      ]
+    },
+    "P12_F4_coverage_ancestor_launchd_and_no_observed_at": {
+      "launchd_ref_count_seen": 1,
+      "passed_with_launchd_targeting_parent_dir": true,
+      "view_contract_requires_observed_at": false
+    },
+    "P13_H1_journal_append_over_4mb_bricks_journal": {
+      "append_wrote_file_then_read_failed": "invalid receipt type or size"
+    },
+    "P14_H3_large_literal_sub_dotunderscore_rejected_by_independent_inventory": {
+      "independent_inventory_error": "sidecar size bound",
+      "sweep_payload_accepts_5000B_literal": true
+    },
+    "P15_positive_real_subprocess_hung_copy_group_killed": {
+      "bounded_elapsed_s": 0.319,
+      "last_event": "STOP",
+      "partial_retained": true,
+      "row_verified_absent": true,
+      "stopped": true,
+      "subprocess_dead_after_stop": true,
+      "sums_absent": true
+    },
+    "P16_positive_real_subprocess_hung_verify_group_killed": {
+      "bounded_elapsed_s": 0.4,
+      "last_event": "STOP",
+      "payload_retained": true,
+      "row_verified_absent": true,
+      "stopped": true,
+      "subprocess_dead_after_stop": true,
+      "sums_retained": true
+    }
+  },
+  "git_hashes_and_privacy": {
+    "expected_base": "96f52c50e8addd90f1fdb8938b5f56b0dc3ad357",
+    "file_count": 8,
+    "files": [
+      "jobs/reviews/J7197/HASHES.json",
+      "jobs/reviews/J7197/REVIEW.md",
+      "jobs/reviews/J7197/TEST_RESULTS.txt",
+      "jobs/reviews/J7197/controller.py",
+      "jobs/reviews/J7197/paired_proposal.py",
+      "jobs/reviews/J7197/run_kernel_regressions.py",
+      "jobs/reviews/J7197/sweep_unified.py",
+      "jobs/reviews/J7197/test_controller.py"
+    ],
+    "git_diff_check_rc": 0,
+    "hash_mismatches": [],
+    "hash_results": {
+      "J4981/r2_preflight.py": {
+        "actual": "05b09e11a87c4feb67dd5c0db9bd20f13db214f1c7b8d7fb44140f8155b6923f",
+        "expected": "05b09e11a87c4feb67dd5c0db9bd20f13db214f1c7b8d7fb44140f8155b6923f",
+        "match": true
+      },
+      "J5989/appledouble.py": {
+        "actual": "64a26ed34df9bb6a477de2d297ced55d624254fa10d87ae44cecf3353ba14cd9",
+        "expected": "64a26ed34df9bb6a477de2d297ced55d624254fa10d87ae44cecf3353ba14cd9",
+        "match": true
+      },
+      "J5989/paired_proposal.py": {
+        "actual": "f191776ded43c56b9556e708c571dc431f3e574f1b94b199a5cbc791cf68083a",
+        "expected": "f191776ded43c56b9556e708c571dc431f3e574f1b94b199a5cbc791cf68083a",
+        "match": true
+      },
+      "J5989/sweep_unified.py": {
+        "actual": "d68003e43d22a75a03c2e388919075d0afffd69a933216ce6d5623795adff497",
+        "expected": "d68003e43d22a75a03c2e388919075d0afffd69a933216ce6d5623795adff497",
+        "match": true
+      },
+      "J7197/REVIEW.md": {
+        "actual": "b99136407ae0b39014c6a31221b0b6adb130c61b23b75f5e2a27ca6ab914f2fd",
+        "expected": "b99136407ae0b39014c6a31221b0b6adb130c61b23b75f5e2a27ca6ab914f2fd",
+        "match": true
+      },
+      "J7197/controller.py": {
+        "actual": "6c413e124ffb22604deb57b790630f5041de56a64cba9e5756e2835417ae78a6",
+        "expected": "6c413e124ffb22604deb57b790630f5041de56a64cba9e5756e2835417ae78a6",
+        "match": true
+      },
+      "J7197/paired_proposal.py": {
+        "actual": "eac4f50ec9912a2e8b9fc617b0055c7cac57a3d8f08bb8fabc3a3e008df2bb65",
+        "expected": "eac4f50ec9912a2e8b9fc617b0055c7cac57a3d8f08bb8fabc3a3e008df2bb65",
+        "match": true
+      },
+      "J7197/run_kernel_regressions.py": {
+        "actual": "0597cb0be97328607c00bd5d02dd6f5af28e1f4f37f3d554cdb18d9bd5853301",
+        "expected": "0597cb0be97328607c00bd5d02dd6f5af28e1f4f37f3d554cdb18d9bd5853301",
+        "match": true
+      },
+      "J7197/sweep_unified.py": {
+        "actual": "0199ef498898525df8c10888d56c69c2e9cfeb75937dd7e7ac8ae91bc867ee49",
+        "expected": "0199ef498898525df8c10888d56c69c2e9cfeb75937dd7e7ac8ae91bc867ee49",
+        "match": true
+      },
+      "J7197/test_controller.py": {
+        "actual": "d3a7dd8694c3ef580ac8710f2551c1d4611c57494271596115f86986350e8523",
+        "expected": "d3a7dd8694c3ef580ac8710f2551c1d4611c57494271596115f86986350e8523",
+        "match": true
+      }
+    },
+    "hashes_checked": 10,
+    "merge_base": "96f52c50e8addd90f1fdb8938b5f56b0dc3ad357",
+    "missing_siblings_in_hashes_json": {
+      "J7197/TEST_RESULTS.txt": "639a32ee6753b14d81540ebdfa47f7813d038667f9205bfe7b99bc9c7d5185fe"
+    },
+    "originals_unchanged_vs_base": {
+      "jobs/reviews/J4981/r2_preflight.py": true,
+      "jobs/reviews/J5989/appledouble.py": true,
+      "jobs/reviews/J5989/paired_proposal.py": true,
+      "jobs/reviews/J5989/sweep_unified.py": true
+    },
+    "outside_j7197_scope": [],
+    "overlay_diffs_vs_j5989": {
+      "paired_proposal.py": [
+        "-        if base.startswith('._'):",
+        "+        if base.startswith('._') and len(base) > 2:"
+      ],
+      "sweep_unified.py": [
+        "-        if parts[-1].startswith('._'):",
+        "+        if parts[-1].startswith('._') and len(parts[-1]) > 2:"
+      ]
+    },
+    "parents": [
+      "96f52c50e8addd90f1fdb8938b5f56b0dc3ad357"
+    ],
+    "privacy_hits": {
+      "currency_amount": 0,
+      "dot_local": 0,
+      "email": 0,
+      "home_path": 0,
+      "local_or_nas_volume": 0,
+      "private_ipv4": 0,
+      "secret_token": 0,
+      "smb_url": 0
+    },
+    "required_ancestors": {
+      "38b00200": true,
+      "6492b505": true,
+      "941c3978": true,
+      "ff0e08fe": true
+    },
+    "reviewed_sha": "168fa5307f91722d1ac110df5efb148b4622b4d4"
+  },
+  "job": "J7198",
+  "producer_suites": {
+    "j4981_preflight_selftest": {
+      "exit_code": 0,
+      "last_line": "{\"checks\": 67, \"failed\": []}"
+    },
+    "j5989_original_suite": {
+      "exit_code": 0,
+      "ok": true,
+      "tests_run": 111
+    },
+    "j7197_controller_suite": {
+      "exit_code": 0,
+      "ok": true,
+      "tests_run": 38
+    },
+    "j7197_overlay_regressions": {
+      "exit_code": 0,
+      "ok": true,
+      "tests_run": 111
+    }
+  },
+  "recommendation": "FIX",
+  "reviewed_pr": 1357,
+  "reviewed_sha": "168fa5307f91722d1ac110df5efb148b4622b4d4",
+  "reviewer": "gemini"
+}
