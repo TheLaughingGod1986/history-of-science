@@ -1,0 +1,21 @@
+{
+  "base_sha256": "a0055f4be71aed8fffafc9694d997fee83bfc8ac0ecc1ab4405c2e077c0d147b",
+  "manifest_hashes": {
+    "J7177_repairs_v01/REPAIR_MANIFEST_v01.json": "8e487740edb5761f96fb6d7925fd97cada61e1fc06797ac724b398799907144a",
+    "J7177_repairs_v07/BINDING_MANIFEST_v07.json": "6df36a79e61e6f9552f8357c5b4672fbb7d641390d1effb742a4cc701bde6780",
+    "J7225_f01_f03_v01/BINDING_MANIFEST_v01.json": "18ecbc602df40a0cdb8e43efc0af1d5507c3fcea29c5767b307d45898c8c4d94",
+    "J7243_stillpush_v01/BINDING_MANIFEST_v02.json": "4e4d61f5dea4875ff321ad5d80387d4e5aa0b8785d1d2b628b2a6919dbe30853",
+    "J7230_p4_07a_v08/BINDING_MANIFEST_v08.json": "0bef97e873213d0a17577348bf0b2771e1fa0519e9a0a0fb8973e68b68f4191e"
+  },
+  "changed_rows": {
+    "P4:07a": "J7230_p4_07a_v08/BINDING_MANIFEST_v08.json",
+    "P4:08b_arch_ether_monument": "J7177_repairs_v01/REPAIR_MANIFEST_v01.json",
+    "P4:08a": "J7177_repairs_v07/BINDING_MANIFEST_v07.json",
+    "P1:01": "J7225_f01_f03_v01/BINDING_MANIFEST_v01.json",
+    "P1:06": "J7243_stillpush_v01/BINDING_MANIFEST_v02.json",
+    "P5:05a": "J7243_stillpush_v01/BINDING_MANIFEST_v02.json",
+    "P5:05b": "J7243_stillpush_v01/BINDING_MANIFEST_v02.json"
+  },
+  "unchanged_rows": 82,
+  "row_timing_metadata_unchanged": true
+}
