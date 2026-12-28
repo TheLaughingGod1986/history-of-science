@@ -1,0 +1,448 @@
+[
+ {
+  "text": "SPEED",
+  "cue_s": [
+   21.66,
+   23.26
+  ],
+  "placement": {
+   "align": "r",
+   "x": 1800,
+   "y": 930
+  },
+  "samples": [
+   {
+    "sample": "start",
+    "time_s": 21.676667,
+    "row_id": "P1:05",
+    "source_sha256": "f1fea78e6c57ddb31f4d86c1ec41599283cddb98282d109bb03e051c174f5433",
+    "label_on": true,
+    "label_box_xyxy": [
+     1579,
+     945,
+     1800,
+     992
+    ],
+    "path": "/Volumes/MiniWork/scratch/j7286-evidence/SPEED_start_21p677.png",
+    "png_sha256": "76a79333bd1ae75b88114db10e4f9bb2fbd896b43caacbefe6e6670cf979c212"
+   },
+   {
+    "sample": "cut_before",
+    "time_s": 22.37,
+    "row_id": "P1:05",
+    "source_sha256": "f1fea78e6c57ddb31f4d86c1ec41599283cddb98282d109bb03e051c174f5433",
+    "label_on": true,
+    "label_box_xyxy": [
+     1579,
+     945,
+     1800,
+     992
+    ],
+    "path": "/Volumes/MiniWork/scratch/j7286-evidence/SPEED_cut_before_22p370.png",
+    "png_sha256": "58de0b8f49ea4962d12ebbabc0dab1692560bed744c0be214a5a8eff0ff27e52"
+   },
+   {
+    "sample": "cut_after",
+    "time_s": 22.436667,
+    "row_id": "P1:06",
+    "source_sha256": "ea1e69dcaea1ee443b2e5822260f9bc49c036b04e42b5519d89a8a80060ef6f7",
+    "label_on": true,
+    "label_box_xyxy": [
+     1579,
+     945,
+     1800,
+     992
+    ],
+    "path": "/Volumes/MiniWork/scratch/j7286-evidence/SPEED_cut_after_22p437.png",
+    "png_sha256": "d03f4fcebe1f44bd23a66659287144d9912eeb063012a8358ff60b64b2c9eb34"
+   },
+   {
+    "sample": "mid",
+    "time_s": 22.46,
+    "row_id": "P1:06",
+    "source_sha256": "ea1e69dcaea1ee443b2e5822260f9bc49c036b04e42b5519d89a8a80060ef6f7",
+    "label_on": true,
+    "label_box_xyxy": [
+     1579,
+     945,
+     1800,
+     992
+    ],
+    "path": "/Volumes/MiniWork/scratch/j7286-evidence/SPEED_mid_22p460.png",
+    "png_sha256": "6946f2233f3520daaab7e85e34ced9f69c4de37fe4ff277ea6b6f8af041caa22"
+   },
+   {
+    "sample": "end",
+    "time_s": 23.226667,
+    "row_id": "P1:06",
+    "source_sha256": "ea1e69dcaea1ee443b2e5822260f9bc49c036b04e42b5519d89a8a80060ef6f7",
+    "label_on": true,
+    "label_box_xyxy": [
+     1579,
+     945,
+     1800,
+     992
+    ],
+    "path": "/Volumes/MiniWork/scratch/j7286-evidence/SPEED_end_23p227.png",
+    "png_sha256": "4062bcb2d5e339eab07b6399001782f9e9b558da031528ce087170d2d3ded96c"
+   }
+  ],
+  "combined_sheet": "/Volumes/MiniWork/scratch/j7286-evidence/SPEED_composite.jpg",
+  "sheet_sha256": "a05a09b7cc73e24c9736d4a4b6fa41b935afd0a9eaa3a227de2774975f61e612"
+ },
+ {
+  "text": "16 October 1846",
+  "cue_s": [
+   212.76,
+   214.76
+  ],
+  "placement": {
+   "align": "l",
+   "x": 90,
+   "y": 104
+  },
+  "samples": [
+   {
+    "sample": "cut_before",
+    "time_s": 212.71,
+    "row_id": "P3:05b",
+    "source_sha256": "8e7d00fd31de74424e0d60ae77664cba68e6d8cc3e72437fe681c2ecda4cfb37",
+    "label_on": false,
+    "label_box_xyxy": null,
+    "path": "/Volumes/MiniWork/scratch/j7286-evidence/16Oct_cut_before_212p710.png",
+    "png_sha256": "7722a85b0665a676a93b69f6938efbfeb741a4deebf85903ff04f0250b36dcf0"
+   },
+   {
+    "sample": "cut_after",
+    "time_s": 212.776667,
+    "row_id": "P3:06a",
+    "source_sha256": "7730ddca3a27cef4759b082dd3911869e8b666ba73f140120224f4927da5813f",
+    "label_on": true,
+    "label_box_xyxy": [
+     90,
+     116,
+     519,
+     166
+    ],
+    "path": "/Volumes/MiniWork/scratch/j7286-evidence/16Oct_cut_after_212p777.png",
+    "png_sha256": "9809bd37a4d53f9fff8f59d2905089ef852f78914ca535254197b0c0fa3c7283"
+   },
+   {
+    "sample": "start",
+    "time_s": 212.776667,
+    "row_id": "P3:06a",
+    "source_sha256": "7730ddca3a27cef4759b082dd3911869e8b666ba73f140120224f4927da5813f",
+    "label_on": true,
+    "label_box_xyxy": [
+     90,
+     116,
+     519,
+     166
+    ],
+    "path": "/Volumes/MiniWork/scratch/j7286-evidence/16Oct_start_212p777.png",
+    "png_sha256": "9809bd37a4d53f9fff8f59d2905089ef852f78914ca535254197b0c0fa3c7283"
+   },
+   {
+    "sample": "mid",
+    "time_s": 213.76,
+    "row_id": "P3:06a",
+    "source_sha256": "7730ddca3a27cef4759b082dd3911869e8b666ba73f140120224f4927da5813f",
+    "label_on": true,
+    "label_box_xyxy": [
+     90,
+     116,
+     519,
+     166
+    ],
+    "path": "/Volumes/MiniWork/scratch/j7286-evidence/16Oct_mid_213p760.png",
+    "png_sha256": "c69d6cce3011aa69bc720244f8a41b6c5efe569067919dd38dd07b2af590fc6a"
+   },
+   {
+    "sample": "end",
+    "time_s": 214.726667,
+    "row_id": "P3:06a",
+    "source_sha256": "7730ddca3a27cef4759b082dd3911869e8b666ba73f140120224f4927da5813f",
+    "label_on": true,
+    "label_box_xyxy": [
+     90,
+     116,
+     519,
+     166
+    ],
+    "path": "/Volumes/MiniWork/scratch/j7286-evidence/16Oct_end_214p727.png",
+    "png_sha256": "12fcc7beb3f593cea11f74fb0861d0bf3e00f67f986371480cf593c39eaa567b"
+   }
+  ],
+  "combined_sheet": "/Volumes/MiniWork/scratch/j7286-evidence/16Oct_composite.jpg",
+  "sheet_sha256": "6804a92bcba152cd60754eebd7be6f61085418e4a60d4ded46f0e8cf49d44968"
+ },
+ {
+  "text": "A month after",
+  "cue_s": [
+   284.68,
+   286.68
+  ],
+  "placement": {
+   "align": "r",
+   "x": 1870,
+   "y": 104
+  },
+  "samples": [
+   {
+    "sample": "start",
+    "time_s": 284.696667,
+    "row_id": "P4:04a",
+    "source_sha256": "917f1a73ceb85d8cd8c2b4406b4e72699dd2cb12d3e4902f38ce7c949fc465ed",
+    "label_on": true,
+    "label_box_xyxy": [
+     1491,
+     116,
+     1870,
+     181
+    ],
+    "path": "/Volumes/MiniWork/scratch/j7286-evidence/Amonth_start_284p697.png",
+    "png_sha256": "0153a5b07a5cd848cbd6ba5d499b1787c9ee287aee865917760d1d4ddca5ebcc"
+   },
+   {
+    "sample": "mid",
+    "time_s": 285.68,
+    "row_id": "P4:04a",
+    "source_sha256": "917f1a73ceb85d8cd8c2b4406b4e72699dd2cb12d3e4902f38ce7c949fc465ed",
+    "label_on": true,
+    "label_box_xyxy": [
+     1491,
+     116,
+     1870,
+     181
+    ],
+    "path": "/Volumes/MiniWork/scratch/j7286-evidence/Amonth_mid_285p680.png",
+    "png_sha256": "b97db54365caa2343063635d780f0f55579def457b7ce2fdcee86f4d13f00206"
+   },
+   {
+    "sample": "end",
+    "time_s": 286.646667,
+    "row_id": "P4:04a",
+    "source_sha256": "917f1a73ceb85d8cd8c2b4406b4e72699dd2cb12d3e4902f38ce7c949fc465ed",
+    "label_on": true,
+    "label_box_xyxy": [
+     1491,
+     116,
+     1870,
+     181
+    ],
+    "path": "/Volumes/MiniWork/scratch/j7286-evidence/Amonth_end_286p647.png",
+    "png_sha256": "4e74aaf4f398ee739acfc80ee5e6ebdd9a24e38f814c08c956931654e246df78"
+   }
+  ],
+  "combined_sheet": "/Volumes/MiniWork/scratch/j7286-evidence/Amonth_composite.jpg",
+  "sheet_sha256": "6a812c0fd835c2bebdf1074ef03f856d367a24c4c9688ad7f7a577f5cc483536"
+ },
+ {
+  "text": "Next year, Edinburgh",
+  "cue_s": [
+   389.12,
+   391.12
+  ],
+  "placement": {
+   "align": "l",
+   "x": 90,
+   "y": 900
+  },
+  "samples": [
+   {
+    "sample": "start",
+    "time_s": 389.136667,
+    "row_id": "P5:04b",
+    "source_sha256": "74ac61706df0133ccd5f3290797db70b529618708e6f58de39047a725024d142",
+    "label_on": true,
+    "label_box_xyxy": [
+     90,
+     912,
+     668,
+     980
+    ],
+    "path": "/Volumes/MiniWork/scratch/j7286-evidence/Edin_start_389p137.png",
+    "png_sha256": "5c1b54dceebba6741bd18520fd71638f805c70fb4e8e097e98038635b8830221"
+   },
+   {
+    "sample": "mid",
+    "time_s": 390.12,
+    "row_id": "P5:04b",
+    "source_sha256": "74ac61706df0133ccd5f3290797db70b529618708e6f58de39047a725024d142",
+    "label_on": true,
+    "label_box_xyxy": [
+     90,
+     912,
+     668,
+     980
+    ],
+    "path": "/Volumes/MiniWork/scratch/j7286-evidence/Edin_mid_390p120.png",
+    "png_sha256": "66cf7fc8cd8f60dcd764770c0ab3c6edc7860a39b01f64fbf84c5bbd530a3e4f"
+   },
+   {
+    "sample": "end",
+    "time_s": 391.086667,
+    "row_id": "P5:04b",
+    "source_sha256": "74ac61706df0133ccd5f3290797db70b529618708e6f58de39047a725024d142",
+    "label_on": true,
+    "label_box_xyxy": [
+     90,
+     912,
+     668,
+     980
+    ],
+    "path": "/Volumes/MiniWork/scratch/j7286-evidence/Edin_end_391p087.png",
+    "png_sha256": "316dfb87302c40966697519245ad794ab5c58a964fc8210eaccd2f9f7508af9f"
+   }
+  ],
+  "combined_sheet": "/Volumes/MiniWork/scratch/j7286-evidence/Edin_composite.jpg",
+  "sheet_sha256": "3d6328ed6a505c96f92c7c562849539625a76d2361a01f211177fef367189573"
+ },
+ {
+  "text": "1853",
+  "cue_s": [
+   413.98,
+   415.71
+  ],
+  "placement": {
+   "align": "l",
+   "x": 100,
+   "y": 930
+  },
+  "samples": [
+   {
+    "sample": "start",
+    "time_s": 413.996667,
+    "row_id": "P5:06b",
+    "source_sha256": "846d1420db729bed5ea6b5b251120c73930dbb5284a26bde7c27abf8eb9b3539",
+    "label_on": true,
+    "label_box_xyxy": [
+     100,
+     945,
+     223,
+     993
+    ],
+    "path": "/Volumes/MiniWork/scratch/j7286-evidence/1853_start_413p997.png",
+    "png_sha256": "e5a7dd22cbef27c13b444cec9b515ae11bb65965ede4258d068ea0b8d81cad92"
+   },
+   {
+    "sample": "mid",
+    "time_s": 414.845,
+    "row_id": "P5:06b",
+    "source_sha256": "846d1420db729bed5ea6b5b251120c73930dbb5284a26bde7c27abf8eb9b3539",
+    "label_on": true,
+    "label_box_xyxy": [
+     100,
+     945,
+     223,
+     993
+    ],
+    "path": "/Volumes/MiniWork/scratch/j7286-evidence/1853_mid_414p845.png",
+    "png_sha256": "ff955353f537c007f63f8c2edac90a7ec476701209144541b52ed5d34dcc1b4a"
+   },
+   {
+    "sample": "cut_before",
+    "time_s": 415.66,
+    "row_id": "P5:06b",
+    "source_sha256": "846d1420db729bed5ea6b5b251120c73930dbb5284a26bde7c27abf8eb9b3539",
+    "label_on": true,
+    "label_box_xyxy": [
+     100,
+     945,
+     223,
+     993
+    ],
+    "path": "/Volumes/MiniWork/scratch/j7286-evidence/1853_cut_before_415p660.png",
+    "png_sha256": "23ec3c324b348525f574e225c6c58abc13b41b861fdb1aade676a32437d3b8ea"
+   },
+   {
+    "sample": "end",
+    "time_s": 415.676667,
+    "row_id": "P5:06b",
+    "source_sha256": "846d1420db729bed5ea6b5b251120c73930dbb5284a26bde7c27abf8eb9b3539",
+    "label_on": true,
+    "label_box_xyxy": [
+     100,
+     945,
+     223,
+     993
+    ],
+    "path": "/Volumes/MiniWork/scratch/j7286-evidence/1853_end_415p677.png",
+    "png_sha256": "eeb4a153c71e24729e8c00f3638029a005d7e2ef129be57a0e59eb02124276c9"
+   },
+   {
+    "sample": "cut_after",
+    "time_s": 415.726667,
+    "row_id": "P5:07a_arch_snow_chloroform_1858",
+    "source_sha256": "9420f41f9a2f0682c8d67542b1d4b3f8212a349603936a7627f349c7fbf568e2",
+    "label_on": false,
+    "label_box_xyxy": null,
+    "path": "/Volumes/MiniWork/scratch/j7286-evidence/1853_cut_after_415p727.png",
+    "png_sha256": "2cea3b3297c1d1dbcf1c5a0af79880d77bd1945ac132f88366cf1edfe926b86e"
+   }
+  ],
+  "combined_sheet": "/Volumes/MiniWork/scratch/j7286-evidence/1853_composite.jpg",
+  "sheet_sha256": "1e04121e34ee77373626ddeb51308f82ec4994a1653e9942b8430abff84579dc"
+ },
+ {
+  "text": "ANAESTHETIST",
+  "cue_s": [
+   463.56,
+   465.56
+  ],
+  "placement": {
+   "align": "r",
+   "x": 985,
+   "y": 112
+  },
+  "samples": [
+   {
+    "sample": "start",
+    "time_s": 463.576667,
+    "row_id": "P5:11a",
+    "source_sha256": "ec3159748476682aceae589a03331befb2ff238af981d5778488eed7367c5156",
+    "label_on": true,
+    "label_box_xyxy": [
+     468,
+     126,
+     985,
+     174
+    ],
+    "path": "/Volumes/MiniWork/scratch/j7286-evidence/ANAES_start_463p577.png",
+    "png_sha256": "f6e4c8d081eb4e257d77cd7755d56b4e7a391f0a6ba7d2aab39fec7d16c5e436"
+   },
+   {
+    "sample": "mid",
+    "time_s": 464.56,
+    "row_id": "P5:11a",
+    "source_sha256": "ec3159748476682aceae589a03331befb2ff238af981d5778488eed7367c5156",
+    "label_on": true,
+    "label_box_xyxy": [
+     468,
+     126,
+     985,
+     174
+    ],
+    "path": "/Volumes/MiniWork/scratch/j7286-evidence/ANAES_mid_464p560.png",
+    "png_sha256": "70869545378617e5e0b36bbeaa1ca73f9dd69273b979df5244f409b9356e03a6"
+   },
+   {
+    "sample": "end",
+    "time_s": 465.526667,
+    "row_id": "P5:11a",
+    "source_sha256": "ec3159748476682aceae589a03331befb2ff238af981d5778488eed7367c5156",
+    "label_on": true,
+    "label_box_xyxy": [
+     468,
+     126,
+     985,
+     174
+    ],
+    "path": "/Volumes/MiniWork/scratch/j7286-evidence/ANAES_end_465p527.png",
+    "png_sha256": "347e2179a5d2b8b98331bc1d924f52238aa9f29cf87313c4d49c11a3301ba9c4"
+   }
+  ],
+  "combined_sheet": "/Volumes/MiniWork/scratch/j7286-evidence/ANAES_composite.jpg",
+  "sheet_sha256": "7beddb892a0b00b488cfd5799882a1f3a69378e3d5e996636c2069d3f1efbdeb"
+ }
+]

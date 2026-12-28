@@ -1,0 +1,132 @@
+{
+  "overall": "FIX",
+  "reviewer": "codex",
+  "independent_non_producer": true,
+  "findings": [
+    {
+      "id": "F01",
+      "verdict": "FIX",
+      "row_id": "P1:01",
+      "sha256": "dea32f7ec8697cbdf89e993532f539cf96d12e50a307bcfb52523c3e60c8b190",
+      "source_window_s": [
+        0,
+        4.2
+      ],
+      "timeline_s": [
+        0,
+        4.2
+      ],
+      "continuity_subfinding": "KEEP: chosen bare-upper-lip Morton and pale-shirt adult Abbott in upright red chair now match later scene.",
+      "finding": "White smoke-like curl above globe visible at native f24 and f48; a distinct plume at f72, f96 and f100. This violates the approved clear-air editorial constraint. Sunlit room dust is not the blocking finding.",
+      "repair": "Return a clear-air exact-window source preserving character, apparatus, 4.20 seconds and first-image milestone. No paint patch, unapproved freeze/stretch, generation or credit authorized by this review. Chief scopes the repair.",
+      "evidence": "/Volumes/MiniWork/scratch/j5669-evidence-v02/P1_01_native_detail.jpg"
+    },
+    {
+      "id": "F08",
+      "verdict": "FIX",
+      "finding": "External labels overlap subject heads/hair/cap in six full-size combined samples. SPEED is new collateral from replacement P1:06; five other placements were missed by v01 and are explicitly corrected here.",
+      "rule": "studio/RULES.md Teach on screen: text stays off the hero object; cards never cover picture explaining the line.",
+      "repair": "Move these six overlays to clear negative space, retaining exact text, timing, readability and one-label rule. Recheck beginning/middle/end and adjacent cut frames, including both sides of SPEED across P1:05/P1:06. No plate remint required for this layout repair.",
+      "samples": [
+        {
+          "row_id": "P1:06",
+          "text": "SPEED",
+          "cue_s": [
+            21.66,
+            23.26
+          ],
+          "review_time_s": 22.840000000000003,
+          "affected_row_overlap_s": [
+            22.42,
+            23.26
+          ],
+          "sha256": "ea1e69dcaea1ee443b2e5822260f9bc49c036b04e42b5519d89a8a80060ef6f7",
+          "evidence": "/Volumes/MiniWork/scratch/j5669-evidence-v02/P1_06_cue_005.jpg"
+        },
+        {
+          "row_id": "P3:06a",
+          "text": "16 October 1846",
+          "cue_s": [
+            212.76,
+            214.76
+          ],
+          "review_time_s": 213.76,
+          "affected_row_overlap_s": [
+            212.76,
+            214.76
+          ],
+          "sha256": "7730ddca3a27cef4759b082dd3911869e8b666ba73f140120224f4927da5813f",
+          "evidence": "/Volumes/MiniWork/scratch/j5669-evidence-v02/P3_06a_cue_031.jpg"
+        },
+        {
+          "row_id": "P4:04a",
+          "text": "A month after",
+          "cue_s": [
+            284.68,
+            286.68
+          ],
+          "review_time_s": 285.68,
+          "affected_row_overlap_s": [
+            284.68,
+            286.68
+          ],
+          "sha256": "917f1a73ceb85d8cd8c2b4406b4e72699dd2cb12d3e4902f38ce7c949fc465ed",
+          "evidence": "/Volumes/MiniWork/scratch/j5669-evidence-v02/P4_04a_cue_038.jpg"
+        },
+        {
+          "row_id": "P5:04b",
+          "text": "Next year, Edinburgh",
+          "cue_s": [
+            389.12,
+            391.12
+          ],
+          "review_time_s": 390.12,
+          "affected_row_overlap_s": [
+            389.12,
+            391.12
+          ],
+          "sha256": "74ac61706df0133ccd5f3290797db70b529618708e6f58de39047a725024d142",
+          "evidence": "/Volumes/MiniWork/scratch/j5669-evidence-v02/P5_04b_cue_053.jpg"
+        },
+        {
+          "row_id": "P5:06b",
+          "text": "1853",
+          "cue_s": [
+            413.98,
+            415.71
+          ],
+          "review_time_s": 414.845,
+          "affected_row_overlap_s": [
+            413.98,
+            415.71
+          ],
+          "sha256": "846d1420db729bed5ea6b5b251120c73930dbb5284a26bde7c27abf8eb9b3539",
+          "evidence": "/Volumes/MiniWork/scratch/j5669-evidence-v02/P5_06b_cue_057.jpg"
+        },
+        {
+          "row_id": "P5:11a",
+          "text": "ANAESTHETIST",
+          "cue_s": [
+            463.56,
+            465.56
+          ],
+          "review_time_s": 464.56,
+          "affected_row_overlap_s": [
+            463.56,
+            465.56
+          ],
+          "sha256": "ec3159748476682aceae589a03331befb2ff238af981d5778488eed7367c5156",
+          "evidence": "/Volumes/MiniWork/scratch/j5669-evidence-v02/P5_11a_cue_063.jpg"
+        }
+      ]
+    }
+  ],
+  "original_findings_closed_in_scope": {
+    "F02": "Character identity KEEP; F08 still affects combined SPEED cue.",
+    "F03": "KEEP continuity across corrected trio.",
+    "F04": "KEEP archive replacement.",
+    "F05": "KEEP bounded stills/tools, approved slow retime, native motion conclusion attributed to J7231.",
+    "F06": "KEEP dropped card; no active No claimant named cue.",
+    "F07": "KEEP MONUMENT below mat, readable and separate from credits."
+  }
+}

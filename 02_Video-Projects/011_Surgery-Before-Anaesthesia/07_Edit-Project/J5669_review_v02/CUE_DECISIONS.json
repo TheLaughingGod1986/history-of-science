@@ -1,0 +1,2183 @@
+{
+  "basis": "75 newly extracted combined cue samples inspected in nine 640px-per-tile overview sheets; six head-clearance findings and monument checked full-size. All events independently checked for interval overlap.",
+  "samples": [
+    {
+      "row_id": "P1:02_cg_promise",
+      "time": 5.49,
+      "cue": {
+        "layer": "baked_cue",
+        "render_path": "burned_in_media",
+        "row_id": "P1:02_cg_promise",
+        "actual_row_id": "P1:02_cg_promise",
+        "kind": "spoken_label",
+        "text": "the gas",
+        "in_s": 5.0,
+        "out_s": 5.98,
+        "source_manifest": "J5678_retime_v02/OPENING_GRAPHICS_MANIFEST_v06.json",
+        "media_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J5678_graphics_v06/P1_02_cg_promise_v01.mp4",
+        "media_sha256": "86287fa3fba6e373fdcd6be1f107dc5d4eeb93c7b62a50eec631f078674089dd"
+      },
+      "path": "/Volumes/MiniWork/scratch/j5669-evidence-v02/P1_02_cg_promise_cue_000.jpg",
+      "media_sha256": "86287fa3fba6e373fdcd6be1f107dc5d4eeb93c7b62a50eec631f078674089dd",
+      "verdict": "KEEP",
+      "finding_id": null,
+      "note": "Combined sample inspected; no new blocking label/credit collision at this sampled instant. Does not assess unsampled transitions or accept underlying scene."
+    },
+    {
+      "row_id": "P1:02_cg_promise",
+      "time": 6.58,
+      "cue": {
+        "layer": "baked_cue",
+        "render_path": "burned_in_media",
+        "row_id": "P1:02_cg_promise",
+        "actual_row_id": "P1:02_cg_promise",
+        "kind": "spoken_label",
+        "text": "country doctor",
+        "in_s": 6.04,
+        "out_s": 7.12,
+        "source_manifest": "J5678_retime_v02/OPENING_GRAPHICS_MANIFEST_v06.json",
+        "media_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J5678_graphics_v06/P1_02_cg_promise_v01.mp4",
+        "media_sha256": "86287fa3fba6e373fdcd6be1f107dc5d4eeb93c7b62a50eec631f078674089dd"
+      },
+      "path": "/Volumes/MiniWork/scratch/j5669-evidence-v02/P1_02_cg_promise_cue_001.jpg",
+      "media_sha256": "86287fa3fba6e373fdcd6be1f107dc5d4eeb93c7b62a50eec631f078674089dd",
+      "verdict": "KEEP",
+      "finding_id": null,
+      "note": "Combined sample inspected; no new blocking label/credit collision at this sampled instant. Does not assess unsampled transitions or accept underlying scene."
+    },
+    {
+      "row_id": "P1:02_cg_promise",
+      "time": 8.54,
+      "cue": {
+        "layer": "baked_cue",
+        "render_path": "burned_in_media",
+        "row_id": "P1:02_cg_promise",
+        "actual_row_id": "P1:02_cg_promise",
+        "kind": "spoken_label",
+        "text": "the demonstration",
+        "in_s": 7.16,
+        "out_s": 9.92,
+        "source_manifest": "J5678_retime_v02/OPENING_GRAPHICS_MANIFEST_v06.json",
+        "media_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J5678_graphics_v06/P1_02_cg_promise_v01.mp4",
+        "media_sha256": "86287fa3fba6e373fdcd6be1f107dc5d4eeb93c7b62a50eec631f078674089dd"
+      },
+      "path": "/Volumes/MiniWork/scratch/j5669-evidence-v02/P1_02_cg_promise_cue_002.jpg",
+      "media_sha256": "86287fa3fba6e373fdcd6be1f107dc5d4eeb93c7b62a50eec631f078674089dd",
+      "verdict": "KEEP",
+      "finding_id": null,
+      "note": "Combined sample inspected; no new blocking label/credit collision at this sampled instant. Does not assess unsampled transitions or accept underlying scene."
+    },
+    {
+      "row_id": "P1:03",
+      "time": 12.3,
+      "cue": {
+        "layer": "external_overlay",
+        "render_path": "external_overlay",
+        "row_id": "P1:03",
+        "actual_row_id": "P1:03",
+        "kind": "when",
+        "text": "Before 1846",
+        "anchor_text": "Before 1846",
+        "spoken_in_s": 11.3,
+        "in_s": 11.3,
+        "out_s": 13.3,
+        "status": "scheduled"
+      },
+      "path": "/Volumes/MiniWork/scratch/j5669-evidence-v02/P1_03_cue_003.jpg",
+      "media_sha256": "a702ed751f711095200ffae98a2a3410d063da2c0c67a029a477924ae5be2dc3",
+      "verdict": "KEEP",
+      "finding_id": null,
+      "note": "Combined sample inspected; no new blocking label/credit collision at this sampled instant. Does not assess unsampled transitions or accept underlying scene."
+    },
+    {
+      "row_id": "P1:04",
+      "time": 16.26,
+      "cue": {
+        "layer": "external_overlay",
+        "render_path": "external_overlay",
+        "row_id": "P1:04",
+        "actual_row_id": "P1:04",
+        "kind": "label",
+        "text": "AWAKE",
+        "anchor_text": "awake,",
+        "spoken_in_s": 15.26,
+        "in_s": 15.26,
+        "out_s": 17.26,
+        "status": "scheduled"
+      },
+      "path": "/Volumes/MiniWork/scratch/j5669-evidence-v02/P1_04_cue_004.jpg",
+      "media_sha256": "1c3c6e3345094347d3e50b1fb0a5977efc6d42babe88054535238592963181f3",
+      "verdict": "KEEP",
+      "finding_id": null,
+      "note": "Combined sample inspected; no new blocking label/credit collision at this sampled instant. Does not assess unsampled transitions or accept underlying scene."
+    },
+    {
+      "row_id": "P1:05",
+      "time": 22.04,
+      "cue": {
+        "layer": "external_overlay",
+        "render_path": "external_overlay",
+        "row_id": "P1:05",
+        "actual_row_id": "P1:05",
+        "kind": "label",
+        "text": "SPEED",
+        "anchor_text": "Speed.",
+        "spoken_in_s": 21.66,
+        "in_s": 21.66,
+        "out_s": 23.26,
+        "status": "scheduled",
+        "note": "Trimmed to 1.60 s so Robert Liston WHO at 23.88 s clears with 0.62 s margin."
+      },
+      "path": "/Volumes/MiniWork/scratch/j5669-evidence-v02/P1_05_cue_005.jpg",
+      "media_sha256": "f1fea78e6c57ddb31f4d86c1ec41599283cddb98282d109bb03e051c174f5433",
+      "verdict": "KEEP",
+      "finding_id": null,
+      "note": "Combined sample inspected; no new blocking label/credit collision at this sampled instant. Does not assess unsampled transitions or accept underlying scene."
+    },
+    {
+      "row_id": "P1:06",
+      "time": 22.840000000000003,
+      "cue": {
+        "layer": "external_overlay",
+        "render_path": "external_overlay",
+        "row_id": "P1:05",
+        "actual_row_id": "P1:05",
+        "kind": "label",
+        "text": "SPEED",
+        "anchor_text": "Speed.",
+        "spoken_in_s": 21.66,
+        "in_s": 21.66,
+        "out_s": 23.26,
+        "status": "scheduled",
+        "note": "Trimmed to 1.60 s so Robert Liston WHO at 23.88 s clears with 0.62 s margin."
+      },
+      "path": "/Volumes/MiniWork/scratch/j5669-evidence-v02/P1_06_cue_005.jpg",
+      "media_sha256": "ea1e69dcaea1ee443b2e5822260f9bc49c036b04e42b5519d89a8a80060ef6f7",
+      "verdict": "FIX",
+      "finding_id": "F08",
+      "note": "Glyphs overlap the subject head/hair/cap in this full-size combined sample; reposition the overlay without changing words/timing."
+    },
+    {
+      "row_id": "P1:06",
+      "time": 25.479999999999997,
+      "cue": {
+        "layer": "external_overlay",
+        "render_path": "external_overlay",
+        "row_id": "P1:06",
+        "actual_row_id": "P1:06",
+        "kind": "who",
+        "text": "Robert Liston (1794\u20131847) \u2014 London surgeon",
+        "anchor_text": "Robert Liston",
+        "spoken_in_s": 23.88,
+        "in_s": 23.88,
+        "out_s": 27.08,
+        "status": "scheduled",
+        "reconciliation": "Moved from P5:02a (old 371.80 s) to P1:06 (23.88 s) because v06 names Robert Liston at first mention in Part 01; later Part 05 mention carries no duplicate WHO card."
+      },
+      "path": "/Volumes/MiniWork/scratch/j5669-evidence-v02/P1_06_cue_006.jpg",
+      "media_sha256": "ea1e69dcaea1ee443b2e5822260f9bc49c036b04e42b5519d89a8a80060ef6f7",
+      "verdict": "KEEP",
+      "finding_id": null,
+      "note": "Combined sample inspected; no new blocking label/credit collision at this sampled instant. Does not assess unsampled transitions or accept underlying scene."
+    },
+    {
+      "row_id": "P1:07a",
+      "time": 32.62,
+      "cue": {
+        "layer": "external_overlay",
+        "render_path": "external_overlay",
+        "row_id": "P1:07a",
+        "actual_row_id": "P1:07a",
+        "kind": "when",
+        "text": "October 1846",
+        "anchor_text": "October 1846,",
+        "spoken_in_s": 31.62,
+        "in_s": 31.62,
+        "out_s": 33.62,
+        "status": "scheduled",
+        "note": "Day '16' is not spoken in Part 01; '16 October 1846' stays scheduled in Part 03 where spoken."
+      },
+      "path": "/Volumes/MiniWork/scratch/j5669-evidence-v02/P1_07a_cue_007.jpg",
+      "media_sha256": "a95077aae2b8b85bdb7c18dc5152737ec43baaf1d9078fb45f39bc3740c080c3",
+      "verdict": "KEEP",
+      "finding_id": null,
+      "note": "Combined sample inspected; no new blocking label/credit collision at this sampled instant. Does not assess unsampled transitions or accept underlying scene."
+    },
+    {
+      "row_id": "P1:07b",
+      "time": 37.54,
+      "cue": {
+        "layer": "external_overlay",
+        "render_path": "external_overlay",
+        "row_id": "P1:07b",
+        "actual_row_id": "P1:07b",
+        "kind": "label",
+        "text": "GLASS ETHER GLOBE",
+        "anchor_text": "glass ether globe",
+        "spoken_in_s": 36.54,
+        "in_s": 36.54,
+        "out_s": 38.54,
+        "status": "scheduled"
+      },
+      "path": "/Volumes/MiniWork/scratch/j5669-evidence-v02/P1_07b_cue_008.jpg",
+      "media_sha256": "93aeae23f2a28f2c35b94b20e9bb1c5864e843f6a85cb0bb83ec9a38e481927e",
+      "verdict": "KEEP",
+      "finding_id": null,
+      "note": "Combined sample inspected; no new blocking label/credit collision at this sampled instant. Does not assess unsampled transitions or accept underlying scene."
+    },
+    {
+      "row_id": "P1:09",
+      "time": 45.18,
+      "cue": {
+        "layer": "external_overlay",
+        "render_path": "external_overlay",
+        "row_id": "P1:09",
+        "actual_row_id": "P1:09",
+        "kind": "label",
+        "text": "ETHER",
+        "anchor_text": "Ether",
+        "spoken_in_s": 44.18,
+        "in_s": 44.18,
+        "out_s": 46.18,
+        "status": "scheduled"
+      },
+      "path": "/Volumes/MiniWork/scratch/j5669-evidence-v02/P1_09_cue_009.jpg",
+      "media_sha256": "41125c638af4e48f02a7a16460ebd0c48922fd13e942ae5c372472b6174aac00",
+      "verdict": "KEEP",
+      "finding_id": null,
+      "note": "Combined sample inspected; no new blocking label/credit collision at this sampled instant. Does not assess unsampled transitions or accept underlying scene."
+    },
+    {
+      "row_id": "P1:10",
+      "time": 54.0,
+      "cue": {
+        "layer": "external_overlay",
+        "render_path": "external_overlay",
+        "row_id": "P1:10",
+        "actual_row_id": "P1:10",
+        "kind": "label",
+        "text": "RIVAL CLAIMANTS",
+        "anchor_text": "Rival claimants",
+        "spoken_in_s": 53.0,
+        "in_s": 53.0,
+        "out_s": 55.0,
+        "status": "scheduled"
+      },
+      "path": "/Volumes/MiniWork/scratch/j5669-evidence-v02/P1_10_cue_010.jpg",
+      "media_sha256": "928e15ed4955aede032afea556e121aa5e3884a8fb936860f277884aaaeb5f31",
+      "verdict": "KEEP",
+      "finding_id": null,
+      "note": "Combined sample inspected; no new blocking label/credit collision at this sampled instant. Does not assess unsampled transitions or accept underlying scene."
+    },
+    {
+      "row_id": "P1:11",
+      "time": 61.48,
+      "cue": {
+        "layer": "external_overlay",
+        "render_path": "external_overlay",
+        "row_id": "P1:11",
+        "actual_row_id": "P1:11",
+        "kind": "label",
+        "text": "NITROUS OXIDE",
+        "anchor_text": "nitrous oxide",
+        "spoken_in_s": 60.48,
+        "in_s": 60.48,
+        "out_s": 62.48,
+        "status": "scheduled"
+      },
+      "path": "/Volumes/MiniWork/scratch/j5669-evidence-v02/P1_11_cue_011.jpg",
+      "media_sha256": "510e16229e895bc01f002f735f12deb3862b984e2082b66592dee8dd5239ee79",
+      "verdict": "KEEP",
+      "finding_id": null,
+      "note": "Combined sample inspected; no new blocking label/credit collision at this sampled instant. Does not assess unsampled transitions or accept underlying scene."
+    },
+    {
+      "row_id": "P1:12",
+      "time": 65.06,
+      "cue": {
+        "layer": "baked_credit",
+        "render_path": "burned_in_media",
+        "row_id": "P1:12",
+        "actual_row_id": "P1:12",
+        "old_row_id": "P1:09b",
+        "kind": "archive_credit",
+        "text": "Par\u00e9 instruments, Wellcome / CC BY 4.0",
+        "in_s": 63.32,
+        "out_s": 66.8,
+        "source_manifest": "ARCHIVE_COMPOSITES_v06.json",
+        "media_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J2563_archive_composites_v06/P1_09b.mp4",
+        "media_sha256": "9ac0c354e9af646c317a1981fa18ab4816e602271ac24a965a89fd56fc2e90f0"
+      },
+      "path": "/Volumes/MiniWork/scratch/j5669-evidence-v02/P1_12_cue_012.jpg",
+      "media_sha256": "9ac0c354e9af646c317a1981fa18ab4816e602271ac24a965a89fd56fc2e90f0",
+      "verdict": "KEEP",
+      "finding_id": null,
+      "note": "Combined sample inspected; no new blocking label/credit collision at this sampled instant. Does not assess unsampled transitions or accept underlying scene."
+    },
+    {
+      "row_id": "P2:01_card_p02",
+      "time": 73.93,
+      "cue": {
+        "layer": "baked_cue",
+        "render_path": "burned_in_media",
+        "row_id": "P2:01_card_p02",
+        "actual_row_id": "P2:01_card_p02",
+        "kind": "chapter_heading",
+        "text": "A Gas That Made People Laugh",
+        "in_s": 72.88,
+        "out_s": 74.98,
+        "source_manifest": "GRAPHICS_REPAIRS_MANIFEST_v05c.json",
+        "media_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J5662_graphics_v05b/P2_01_card_p02.mp4",
+        "media_sha256": "0cf0e444a8bc5813953382f6f656bd44cd33f36f0843216b02831ccf012a5a07",
+        "old_in_s": 86.8,
+        "old_out_s": 88.9
+      },
+      "path": "/Volumes/MiniWork/scratch/j5669-evidence-v02/P2_01_card_p02_cue_013.jpg",
+      "media_sha256": "0cf0e444a8bc5813953382f6f656bd44cd33f36f0843216b02831ccf012a5a07",
+      "verdict": "KEEP",
+      "finding_id": null,
+      "note": "Combined sample inspected; no new blocking label/credit collision at this sampled instant. Does not assess unsampled transitions or accept underlying scene."
+    },
+    {
+      "row_id": "P2:01_card_p02",
+      "time": 75.435,
+      "cue": {
+        "layer": "external_overlay",
+        "render_path": "external_overlay",
+        "row_id": "P2:02a",
+        "kind": "when",
+        "planned_text": "Bristol, 1800",
+        "text": "Bristol, 1800",
+        "anchor_text": "1800 in Bristol,",
+        "word_indices": [
+          235,
+          236,
+          237
+        ],
+        "raw_stt_indices": [
+          470,
+          472,
+          474
+        ],
+        "spoken_in_s": 75.02,
+        "in_s": 75.02,
+        "evidence_end_s": 75.52,
+        "row_window_s": [
+          75.85,
+          81.28
+        ],
+        "status": "scheduled",
+        "note": "Spoken phrase. Card starts on its last anchor word.",
+        "actual_row_id": "P2:01_card_p02",
+        "reconciliation": "Follows spoken word timing without changing J2659 row boundaries.",
+        "out_s": 77.02,
+        "old_in_s": 88.94,
+        "old_out_s": 90.94
+      },
+      "path": "/Volumes/MiniWork/scratch/j5669-evidence-v02/P2_01_card_p02_cue_014.jpg",
+      "media_sha256": "0cf0e444a8bc5813953382f6f656bd44cd33f36f0843216b02831ccf012a5a07",
+      "verdict": "KEEP",
+      "finding_id": null,
+      "note": "Combined sample inspected; no new blocking label/credit collision at this sampled instant. Does not assess unsampled transitions or accept underlying scene."
+    },
+    {
+      "row_id": "P2:02a",
+      "time": 76.435,
+      "cue": {
+        "layer": "external_overlay",
+        "render_path": "external_overlay",
+        "row_id": "P2:02a",
+        "kind": "when",
+        "planned_text": "Bristol, 1800",
+        "text": "Bristol, 1800",
+        "anchor_text": "1800 in Bristol,",
+        "word_indices": [
+          235,
+          236,
+          237
+        ],
+        "raw_stt_indices": [
+          470,
+          472,
+          474
+        ],
+        "spoken_in_s": 75.02,
+        "in_s": 75.02,
+        "evidence_end_s": 75.52,
+        "row_window_s": [
+          75.85,
+          81.28
+        ],
+        "status": "scheduled",
+        "note": "Spoken phrase. Card starts on its last anchor word.",
+        "actual_row_id": "P2:01_card_p02",
+        "reconciliation": "Follows spoken word timing without changing J2659 row boundaries.",
+        "out_s": 77.02,
+        "old_in_s": 88.94,
+        "old_out_s": 90.94
+      },
+      "path": "/Volumes/MiniWork/scratch/j5669-evidence-v02/P2_02a_cue_014.jpg",
+      "media_sha256": "7d7811d0337644211d329b3645b68a3c3764b079fbca6590bd127613de0eab23",
+      "verdict": "KEEP",
+      "finding_id": null,
+      "note": "Combined sample inspected; no new blocking label/credit collision at this sampled instant. Does not assess unsampled transitions or accept underlying scene."
+    },
+    {
+      "row_id": "P2:02a",
+      "time": 79.25999999999999,
+      "cue": {
+        "layer": "external_overlay",
+        "render_path": "external_overlay",
+        "row_id": "P2:02a",
+        "kind": "who",
+        "planned_text": "Humphry Davy (1778\u20131829) \u2014 Bristol chemist",
+        "text": "Humphry Davy (1778\u20131829) \u2014 Bristol chemist",
+        "anchor_text": "Humphry Davy",
+        "word_indices": [
+          242,
+          243
+        ],
+        "raw_stt_indices": [
+          484,
+          486
+        ],
+        "spoken_in_s": 77.66,
+        "in_s": 77.66,
+        "evidence_end_s": 78.14,
+        "row_window_s": [
+          75.85,
+          81.28
+        ],
+        "status": "scheduled",
+        "note": "Spoken phrase. Card starts on its last anchor word.",
+        "actual_row_id": "P2:02a",
+        "out_s": 80.86,
+        "old_in_s": 91.58,
+        "old_out_s": 94.78
+      },
+      "path": "/Volumes/MiniWork/scratch/j5669-evidence-v02/P2_02a_cue_015.jpg",
+      "media_sha256": "7d7811d0337644211d329b3645b68a3c3764b079fbca6590bd127613de0eab23",
+      "verdict": "KEEP",
+      "finding_id": null,
+      "note": "Combined sample inspected; no new blocking label/credit collision at this sampled instant. Does not assess unsampled transitions or accept underlying scene."
+    },
+    {
+      "row_id": "P2:04a_arch_davy_1800",
+      "time": 97.08,
+      "cue": {
+        "layer": "baked_credit",
+        "render_path": "burned_in_media",
+        "row_id": "P2:04a_arch_davy_1800",
+        "actual_row_id": "P2:04a_arch_davy_1800",
+        "kind": "archive_credit",
+        "text": "Davy, Researches (1800), p. 556",
+        "in_s": 94.58,
+        "out_s": 99.58,
+        "source_manifest": "ARCHIVE_COMPOSITES_v06.json",
+        "media_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J2563_archive_composites_v06/P2_04a_arch_davy_1800.mp4",
+        "media_sha256": "1d169282fd537ea80fde5fe1eab1974ac84688731aef864fe6eff29b8796fabe",
+        "old_in_s": 108.5,
+        "old_out_s": 113.5
+      },
+      "path": "/Volumes/MiniWork/scratch/j5669-evidence-v02/P2_04a_arch_davy_1800_cue_016.jpg",
+      "media_sha256": "1d169282fd537ea80fde5fe1eab1974ac84688731aef864fe6eff29b8796fabe",
+      "verdict": "KEEP",
+      "finding_id": null,
+      "note": "Combined sample inspected; no new blocking label/credit collision at this sampled instant. Does not assess unsampled transitions or accept underlying scene."
+    },
+    {
+      "row_id": "P2:05a_arch_laughing_gas_broadside",
+      "time": 109.56,
+      "cue": {
+        "layer": "baked_credit",
+        "render_path": "burned_in_media",
+        "row_id": "P2:05a_arch_laughing_gas_broadside",
+        "actual_row_id": "P2:05a_arch_laughing_gas_broadside",
+        "kind": "archive_credit",
+        "text": "Gillray (1802), Library of Congress / Commons; broadside: own drawing",
+        "in_s": 107.28,
+        "out_s": 111.84,
+        "source_manifest": "ARCHIVE_COMPOSITES_v07.json",
+        "media_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J2563_archive_composites_v07/P2_05a_arch_laughing_gas_broadside.mp4",
+        "media_sha256": "e7b075d32c24794a81c2230cfbc00a69674ac543db64af6db54b6f1dbe7d6daf",
+        "old_in_s": 121.2,
+        "old_out_s": 125.76
+      },
+      "path": "/Volumes/MiniWork/scratch/j5669-evidence-v02/P2_05a_arch_laughing_gas_broadside_cue_017.jpg",
+      "media_sha256": "e7b075d32c24794a81c2230cfbc00a69674ac543db64af6db54b6f1dbe7d6daf",
+      "verdict": "KEEP",
+      "finding_id": null,
+      "note": "Combined sample inspected; no new blocking label/credit collision at this sampled instant. Does not assess unsampled transitions or accept underlying scene."
+    },
+    {
+      "row_id": "P2:07a",
+      "time": 128.32,
+      "cue": {
+        "layer": "external_overlay",
+        "render_path": "external_overlay",
+        "row_id": "P2:06a",
+        "kind": "when",
+        "planned_text": "The next morning",
+        "text": "The next morning",
+        "anchor_text": "next morning.",
+        "word_indices": [
+          352,
+          353
+        ],
+        "raw_stt_indices": [
+          704,
+          706
+        ],
+        "spoken_in_s": 127.32,
+        "in_s": 127.32,
+        "evidence_end_s": 127.78,
+        "row_window_s": [
+          119.38,
+          125.6
+        ],
+        "status": "scheduled",
+        "note": "Spoken phrase. Card starts on its last anchor word.",
+        "actual_row_id": "P2:07a",
+        "reconciliation": "Follows spoken word timing without changing J2659 row boundaries.",
+        "out_s": 129.32,
+        "old_in_s": 141.24,
+        "old_out_s": 143.24
+      },
+      "path": "/Volumes/MiniWork/scratch/j5669-evidence-v02/P2_07a_cue_018.jpg",
+      "media_sha256": "cfbab2a24df9e4f5de48d348172047ebb08650002f29b5787ab748e98589fa02",
+      "verdict": "KEEP",
+      "finding_id": null,
+      "note": "Combined sample inspected; no new blocking label/credit collision at this sampled instant. Does not assess unsampled transitions or accept underlying scene."
+    },
+    {
+      "row_id": "P2:07a",
+      "time": 133.03,
+      "cue": {
+        "layer": "external_overlay",
+        "render_path": "external_overlay",
+        "row_id": "P2:07a",
+        "kind": "who",
+        "planned_text": "Crawford Long (1815\u20131878) \u2014 Georgia physician",
+        "text": "Crawford Long (1815\u20131878) \u2014 Georgia physician",
+        "anchor_text": "Crawford Long",
+        "word_indices": [
+          364,
+          365
+        ],
+        "raw_stt_indices": [
+          728,
+          730
+        ],
+        "spoken_in_s": 132.48,
+        "in_s": 132.48,
+        "evidence_end_s": 132.78,
+        "row_window_s": [
+          125.6,
+          133.58
+        ],
+        "status": "scheduled",
+        "note": "Spoken phrase. Card starts on its last anchor word.",
+        "actual_row_id": "P2:07a",
+        "out_s": 135.68,
+        "old_in_s": 146.4,
+        "old_out_s": 149.6
+      },
+      "path": "/Volumes/MiniWork/scratch/j5669-evidence-v02/P2_07a_cue_019.jpg",
+      "media_sha256": "cfbab2a24df9e4f5de48d348172047ebb08650002f29b5787ab748e98589fa02",
+      "verdict": "KEEP",
+      "finding_id": null,
+      "note": "Combined sample inspected; no new blocking label/credit collision at this sampled instant. Does not assess unsampled transitions or accept underlying scene."
+    },
+    {
+      "row_id": "P2:07b_cg_timeline_42yr",
+      "time": 134.63,
+      "cue": {
+        "layer": "external_overlay",
+        "render_path": "external_overlay",
+        "row_id": "P2:07a",
+        "kind": "who",
+        "planned_text": "Crawford Long (1815\u20131878) \u2014 Georgia physician",
+        "text": "Crawford Long (1815\u20131878) \u2014 Georgia physician",
+        "anchor_text": "Crawford Long",
+        "word_indices": [
+          364,
+          365
+        ],
+        "raw_stt_indices": [
+          728,
+          730
+        ],
+        "spoken_in_s": 132.48,
+        "in_s": 132.48,
+        "evidence_end_s": 132.78,
+        "row_window_s": [
+          125.6,
+          133.58
+        ],
+        "status": "scheduled",
+        "note": "Spoken phrase. Card starts on its last anchor word.",
+        "actual_row_id": "P2:07a",
+        "out_s": 135.68,
+        "old_in_s": 146.4,
+        "old_out_s": 149.6
+      },
+      "path": "/Volumes/MiniWork/scratch/j5669-evidence-v02/P2_07b_cg_timeline_42yr_cue_019.jpg",
+      "media_sha256": "f624999f2e571fbf77839c3414e9642a88bf77ab84ceebf420b0eca3dec871f1",
+      "verdict": "KEEP",
+      "finding_id": null,
+      "note": "Combined sample inspected; no new blocking label/credit collision at this sampled instant. Does not assess unsampled transitions or accept underlying scene."
+    },
+    {
+      "row_id": "P2:07b_cg_timeline_42yr",
+      "time": 137.53,
+      "cue": {
+        "layer": "baked_cue",
+        "render_path": "burned_in_media",
+        "row_id": "P2:07b_cg_timeline_42yr",
+        "actual_row_id": "P2:07b_cg_timeline_42yr",
+        "kind": "data_timeline_label",
+        "text": "March 1842",
+        "in_s": 135.78,
+        "out_s": 139.28,
+        "source_manifest": "GRAPHICS_REPAIRS_MANIFEST_v05c.json",
+        "media_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J5842_graphics_v05c/P2_07b_cg_timeline_42yr.mp4",
+        "media_sha256": "f624999f2e571fbf77839c3414e9642a88bf77ab84ceebf420b0eca3dec871f1",
+        "old_in_s": 149.7,
+        "old_out_s": 153.2
+      },
+      "path": "/Volumes/MiniWork/scratch/j5669-evidence-v02/P2_07b_cg_timeline_42yr_cue_020.jpg",
+      "media_sha256": "f624999f2e571fbf77839c3414e9642a88bf77ab84ceebf420b0eca3dec871f1",
+      "verdict": "KEEP",
+      "finding_id": null,
+      "note": "Combined sample inspected; no new blocking label/credit collision at this sampled instant. Does not assess unsampled transitions or accept underlying scene."
+    },
+    {
+      "row_id": "P2:09b_arch_long_1849",
+      "time": 153.49,
+      "cue": {
+        "layer": "baked_credit",
+        "render_path": "burned_in_media",
+        "row_id": "P2:09b_arch_long_1849",
+        "actual_row_id": "P2:09b_arch_long_1849",
+        "kind": "archive_credit",
+        "text": "Long, Southern Med. & Surg. J. (Dec 1849)",
+        "in_s": 152.22,
+        "out_s": 154.76,
+        "source_manifest": "ARCHIVE_COMPOSITES_v06.json",
+        "media_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J2563_archive_composites_v06/P2_09b_arch_long_1849.mp4",
+        "media_sha256": "ca1dd1d6bc9a2b30ba7e2844965b30bbcaf7ae35f3f152cc9ede04abe1b413a6",
+        "old_in_s": 166.14,
+        "old_out_s": 168.68
+      },
+      "path": "/Volumes/MiniWork/scratch/j5669-evidence-v02/P2_09b_arch_long_1849_cue_021.jpg",
+      "media_sha256": "ca1dd1d6bc9a2b30ba7e2844965b30bbcaf7ae35f3f152cc9ede04abe1b413a6",
+      "verdict": "KEEP",
+      "finding_id": null,
+      "note": "Combined sample inspected; no new blocking label/credit collision at this sampled instant. Does not assess unsampled transitions or accept underlying scene."
+    },
+    {
+      "row_id": "P2:09b_arch_long_1849",
+      "time": 155.76,
+      "cue": {
+        "layer": "baked_cue",
+        "render_path": "burned_in_media",
+        "row_id": "P2:09b_arch_long_1849",
+        "actual_row_id": "P2:09b_arch_long_1849",
+        "kind": "when",
+        "text": "7 years later",
+        "in_s": 154.76,
+        "out_s": 156.76,
+        "source_manifest": "ARCHIVE_COMPOSITES_v06.json",
+        "media_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J2563_archive_composites_v06/P2_09b_arch_long_1849.mp4",
+        "media_sha256": "ca1dd1d6bc9a2b30ba7e2844965b30bbcaf7ae35f3f152cc9ede04abe1b413a6",
+        "old_in_s": 168.68,
+        "old_out_s": 170.68
+      },
+      "path": "/Volumes/MiniWork/scratch/j5669-evidence-v02/P2_09b_arch_long_1849_cue_022.jpg",
+      "media_sha256": "ca1dd1d6bc9a2b30ba7e2844965b30bbcaf7ae35f3f152cc9ede04abe1b413a6",
+      "verdict": "KEEP",
+      "finding_id": null,
+      "note": "Combined sample inspected; no new blocking label/credit collision at this sampled instant. Does not assess unsampled transitions or accept underlying scene."
+    },
+    {
+      "row_id": "P2:09b_arch_long_1849",
+      "time": 157.985,
+      "cue": {
+        "layer": "baked_credit",
+        "render_path": "burned_in_media",
+        "row_id": "P2:09b_arch_long_1849",
+        "actual_row_id": "P2:09b_arch_long_1849",
+        "kind": "archive_credit",
+        "text": "Long, Southern Med. & Surg. J. (Dec 1849)",
+        "in_s": 156.76,
+        "out_s": 159.21,
+        "source_manifest": "ARCHIVE_COMPOSITES_v06.json",
+        "media_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J2563_archive_composites_v06/P2_09b_arch_long_1849.mp4",
+        "media_sha256": "ca1dd1d6bc9a2b30ba7e2844965b30bbcaf7ae35f3f152cc9ede04abe1b413a6",
+        "old_in_s": 170.68,
+        "old_out_s": 173.13
+      },
+      "path": "/Volumes/MiniWork/scratch/j5669-evidence-v02/P2_09b_arch_long_1849_cue_023.jpg",
+      "media_sha256": "ca1dd1d6bc9a2b30ba7e2844965b30bbcaf7ae35f3f152cc9ede04abe1b413a6",
+      "verdict": "KEEP",
+      "finding_id": null,
+      "note": "Combined sample inspected; no new blocking label/credit collision at this sampled instant. Does not assess unsampled transitions or accept underlying scene."
+    },
+    {
+      "row_id": "P3:01_card_p03",
+      "time": 162.95,
+      "cue": {
+        "layer": "baked_cue",
+        "render_path": "burned_in_media",
+        "row_id": "P3:01_card_p03",
+        "actual_row_id": "P3:01_card_p03",
+        "kind": "chapter_heading",
+        "text": "\"This Is No Humbug\"",
+        "in_s": 161.74,
+        "out_s": 164.16,
+        "source_manifest": "GRAPHICS_REPAIRS_MANIFEST_v05c.json",
+        "media_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J5662_graphics_v05b/P3_01_card_p03.mp4",
+        "media_sha256": "553b0e0efe901d64c4b904b02d9d8f01798bf41dd98c3a14536fb9ff21cf1163",
+        "old_in_s": 175.66,
+        "old_out_s": 178.08
+      },
+      "path": "/Volumes/MiniWork/scratch/j5669-evidence-v02/P3_01_card_p03_cue_024.jpg",
+      "media_sha256": "553b0e0efe901d64c4b904b02d9d8f01798bf41dd98c3a14536fb9ff21cf1163",
+      "verdict": "KEEP",
+      "finding_id": null,
+      "note": "Combined sample inspected; no new blocking label/credit collision at this sampled instant. Does not assess unsampled transitions or accept underlying scene."
+    },
+    {
+      "row_id": "P3:02a",
+      "time": 167.32,
+      "cue": {
+        "layer": "external_overlay",
+        "render_path": "external_overlay",
+        "row_id": "P3:02a",
+        "kind": "who",
+        "planned_text": "Horace Wells (1815\u20131848) \u2014 Connecticut dentist",
+        "text": "Horace Wells (1815\u20131848) \u2014 Connecticut dentist",
+        "anchor_text": "Horace Wells",
+        "word_indices": [
+          437,
+          438
+        ],
+        "raw_stt_indices": [
+          874,
+          876
+        ],
+        "spoken_in_s": 165.72,
+        "in_s": 165.72,
+        "evidence_end_s": 166.26,
+        "row_window_s": [
+          164.16,
+          170.68
+        ],
+        "status": "scheduled",
+        "note": "Spoken phrase. Card starts on its last anchor word.",
+        "actual_row_id": "P3:02a",
+        "out_s": 168.92,
+        "old_in_s": 179.64,
+        "old_out_s": 182.84
+      },
+      "path": "/Volumes/MiniWork/scratch/j5669-evidence-v02/P3_02a_cue_025.jpg",
+      "media_sha256": "44c004b05612e644cd36e2fab86bb9acb62b56bd422dafa585ec9efb5e3f0038",
+      "verdict": "KEEP",
+      "finding_id": null,
+      "note": "Combined sample inspected; no new blocking label/credit collision at this sampled instant. Does not assess unsampled transitions or accept underlying scene."
+    },
+    {
+      "row_id": "P3:03a",
+      "time": 172.08,
+      "cue": {
+        "layer": "external_overlay",
+        "render_path": "external_overlay",
+        "row_id": "P3:03a",
+        "kind": "when",
+        "planned_text": "11 December 1844 (the next day)",
+        "text": "The next day",
+        "anchor_text": "The next day,",
+        "word_indices": [
+          447,
+          448,
+          449
+        ],
+        "raw_stt_indices": [
+          894,
+          896,
+          898
+        ],
+        "spoken_in_s": 171.08,
+        "in_s": 171.08,
+        "evidence_end_s": 171.3,
+        "row_window_s": [
+          170.68,
+          176.58
+        ],
+        "status": "scheduled",
+        "note": "Spoken phrase. Card starts on its last anchor word.",
+        "actual_row_id": "P3:03a",
+        "out_s": 173.08,
+        "old_in_s": 185.0,
+        "old_out_s": 187.0
+      },
+      "path": "/Volumes/MiniWork/scratch/j5669-evidence-v02/P3_03a_cue_026.jpg",
+      "media_sha256": "c8af8c4172411861d098bce8f97ed16020c0913d00028468256a7a26320244cf",
+      "verdict": "KEEP",
+      "finding_id": null,
+      "note": "Combined sample inspected; no new blocking label/credit collision at this sampled instant. Does not assess unsampled transitions or accept underlying scene."
+    },
+    {
+      "row_id": "P3:05a",
+      "time": 203.24,
+      "cue": {
+        "layer": "external_overlay",
+        "render_path": "external_overlay",
+        "row_id": "P3:05a",
+        "kind": "who",
+        "planned_text": "William T. G. Morton (1819\u20131868) \u2014 Boston dentist",
+        "text": "William T. G. Morton (1819\u20131868) \u2014 Boston dentist",
+        "anchor_text": "William Morton,",
+        "word_indices": [
+          526,
+          527
+        ],
+        "raw_stt_indices": [
+          1052,
+          1054
+        ],
+        "spoken_in_s": 201.7,
+        "in_s": 201.7,
+        "evidence_end_s": 202.26,
+        "row_window_s": [
+          196.78,
+          204.78
+        ],
+        "status": "scheduled",
+        "note": "Spoken phrase. Card starts on its last anchor word. Ends cleanly at 218.70 s (3.08 s visible) so P3:05b baked Wellcome credit has zero overlap.",
+        "actual_row_id": "P3:05a",
+        "out_s": 204.78,
+        "old_in_s": 215.62,
+        "old_out_s": 218.7
+      },
+      "path": "/Volumes/MiniWork/scratch/j5669-evidence-v02/P3_05a_cue_027.jpg",
+      "media_sha256": "70abde31eb17f263ba8537fc6d813d019bfa13842235aa7347bcf3b572b68fd2",
+      "verdict": "KEEP",
+      "finding_id": null,
+      "note": "Combined sample inspected; no new blocking label/credit collision at this sampled instant. Does not assess unsampled transitions or accept underlying scene."
+    },
+    {
+      "row_id": "P3:05b",
+      "time": 206.65,
+      "cue": {
+        "layer": "baked_credit",
+        "render_path": "burned_in_media",
+        "row_id": "P3:05b",
+        "actual_row_id": "P3:05b",
+        "kind": "archive_credit",
+        "text": "Morton inhaler replica, Wellcome / CC BY 4.0",
+        "in_s": 204.78,
+        "out_s": 208.52,
+        "source_manifest": "ARCHIVE_COMPOSITES_v07.json",
+        "media_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J2563_archive_composites_v07/P3_05b.mp4",
+        "media_sha256": "8e7d00fd31de74424e0d60ae77664cba68e6d8cc3e72437fe681c2ecda4cfb37",
+        "old_in_s": 218.7,
+        "old_out_s": 222.44
+      },
+      "path": "/Volumes/MiniWork/scratch/j5669-evidence-v02/P3_05b_cue_028.jpg",
+      "media_sha256": "8e7d00fd31de74424e0d60ae77664cba68e6d8cc3e72437fe681c2ecda4cfb37",
+      "verdict": "KEEP",
+      "finding_id": null,
+      "note": "Combined sample inspected; no new blocking label/credit collision at this sampled instant. Does not assess unsampled transitions or accept underlying scene."
+    },
+    {
+      "row_id": "P3:05b",
+      "time": 209.27,
+      "cue": {
+        "layer": "baked_cue",
+        "render_path": "burned_in_media",
+        "row_id": "P3:05b",
+        "actual_row_id": "P3:05b",
+        "kind": "label",
+        "text": "ETHER",
+        "in_s": 208.52,
+        "out_s": 210.02,
+        "source_manifest": "ARCHIVE_COMPOSITES_v07.json",
+        "media_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J2563_archive_composites_v07/P3_05b.mp4",
+        "media_sha256": "8e7d00fd31de74424e0d60ae77664cba68e6d8cc3e72437fe681c2ecda4cfb37",
+        "old_in_s": 222.44,
+        "old_out_s": 223.94
+      },
+      "path": "/Volumes/MiniWork/scratch/j5669-evidence-v02/P3_05b_cue_029.jpg",
+      "media_sha256": "8e7d00fd31de74424e0d60ae77664cba68e6d8cc3e72437fe681c2ecda4cfb37",
+      "verdict": "KEEP",
+      "finding_id": null,
+      "note": "Combined sample inspected; no new blocking label/credit collision at this sampled instant. Does not assess unsampled transitions or accept underlying scene."
+    },
+    {
+      "row_id": "P3:05b",
+      "time": 211.39,
+      "cue": {
+        "layer": "baked_credit",
+        "render_path": "burned_in_media",
+        "row_id": "P3:05b",
+        "actual_row_id": "P3:05b",
+        "kind": "archive_credit",
+        "text": "Morton inhaler replica, Wellcome / CC BY 4.0",
+        "in_s": 210.02,
+        "out_s": 212.76,
+        "source_manifest": "ARCHIVE_COMPOSITES_v07.json",
+        "media_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J2563_archive_composites_v07/P3_05b.mp4",
+        "media_sha256": "8e7d00fd31de74424e0d60ae77664cba68e6d8cc3e72437fe681c2ecda4cfb37",
+        "old_in_s": 223.94,
+        "old_out_s": 226.68
+      },
+      "path": "/Volumes/MiniWork/scratch/j5669-evidence-v02/P3_05b_cue_030.jpg",
+      "media_sha256": "8e7d00fd31de74424e0d60ae77664cba68e6d8cc3e72437fe681c2ecda4cfb37",
+      "verdict": "KEEP",
+      "finding_id": null,
+      "note": "Combined sample inspected; no new blocking label/credit collision at this sampled instant. Does not assess unsampled transitions or accept underlying scene."
+    },
+    {
+      "row_id": "P3:06a",
+      "time": 213.76,
+      "cue": {
+        "layer": "external_overlay",
+        "render_path": "external_overlay",
+        "row_id": "P3:06a",
+        "kind": "when",
+        "planned_text": "Boston, 16 October 1846",
+        "text": "16 October 1846",
+        "anchor_text": "sixteenth of October, 1846,",
+        "word_indices": [
+          545,
+          546,
+          547,
+          548
+        ],
+        "raw_stt_indices": [
+          1090,
+          1092,
+          1094,
+          1096
+        ],
+        "spoken_in_s": 211.22,
+        "in_s": 212.76,
+        "evidence_end_s": 212.5,
+        "row_window_s": [
+          212.76,
+          217.97
+        ],
+        "status": "scheduled",
+        "note": "16 October 1846 is spoken at 225.14-226.42 s during P3:05b, whose baked Wellcome credit runs to 226.68 s. Card starts cleanly at 226.68 s (P3:06a start) to preserve one-label-at-a-time with zero premature reveal.",
+        "actual_row_id": "P3:06a",
+        "out_s": 214.76,
+        "old_in_s": 226.68,
+        "old_out_s": 228.68
+      },
+      "path": "/Volumes/MiniWork/scratch/j5669-evidence-v02/P3_06a_cue_031.jpg",
+      "media_sha256": "7730ddca3a27cef4759b082dd3911869e8b666ba73f140120224f4927da5813f",
+      "verdict": "FIX",
+      "finding_id": "F08",
+      "note": "Glyphs overlap the subject head/hair/cap in this full-size combined sample; reposition the overlay without changing words/timing."
+    },
+    {
+      "row_id": "P3:08a",
+      "time": 233.26,
+      "cue": {
+        "layer": "external_overlay",
+        "render_path": "external_overlay",
+        "row_id": "P3:08a",
+        "kind": "who",
+        "planned_text": "John Collins Warren (1778\u20131856) \u2014 Boston surgeon",
+        "text": "John Collins Warren (1778\u20131856) \u2014 Boston surgeon",
+        "anchor_text": "John Collins Warren,",
+        "word_indices": [
+          591,
+          592,
+          593
+        ],
+        "raw_stt_indices": [
+          1182,
+          1184,
+          1186
+        ],
+        "spoken_in_s": 231.66,
+        "in_s": 231.66,
+        "evidence_end_s": 232.02,
+        "row_window_s": [
+          230.16,
+          236.94
+        ],
+        "status": "scheduled",
+        "note": "Spoken phrase. Card starts on its last anchor word.",
+        "actual_row_id": "P3:08a",
+        "out_s": 234.86,
+        "old_in_s": 245.58,
+        "old_out_s": 248.78
+      },
+      "path": "/Volumes/MiniWork/scratch/j5669-evidence-v02/P3_08a_cue_032.jpg",
+      "media_sha256": "0e4da6d4910f694b8bbf5be81dc5dbde8b6c57183e0aadb2ce562d1669519681",
+      "verdict": "KEEP",
+      "finding_id": null,
+      "note": "Combined sample inspected; no new blocking label/credit collision at this sampled instant. Does not assess unsampled transitions or accept underlying scene."
+    },
+    {
+      "row_id": "P3:09a_arch_ether_dome_1847",
+      "time": 246.33,
+      "cue": {
+        "layer": "baked_credit",
+        "render_path": "burned_in_media",
+        "row_id": "P3:09a_arch_ether_dome_1847",
+        "actual_row_id": "P3:09a_arch_ether_dome_1847",
+        "kind": "archive_credit",
+        "text": "Southworth & Hawes (1847), Google Art Project / Public domain",
+        "in_s": 244.58,
+        "out_s": 248.08,
+        "source_manifest": "ARCHIVE_COMPOSITES_v10c.json",
+        "media_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J5842_archive_composites_v10c/P3_09a_arch_ether_dome_1847.mp4",
+        "media_sha256": "036d9eab0169f1422349f3ee2b94b4f53a51461f4afc4930d2d2a1220ba0f98b",
+        "old_in_s": 258.5,
+        "old_out_s": 262.0
+      },
+      "path": "/Volumes/MiniWork/scratch/j5669-evidence-v02/P3_09a_arch_ether_dome_1847_cue_033.jpg",
+      "media_sha256": "036d9eab0169f1422349f3ee2b94b4f53a51461f4afc4930d2d2a1220ba0f98b",
+      "verdict": "KEEP",
+      "finding_id": null,
+      "note": "Combined sample inspected; no new blocking label/credit collision at this sampled instant. Does not assess unsampled transitions or accept underlying scene."
+    },
+    {
+      "row_id": "P4:01_card_p04",
+      "time": 259.75,
+      "cue": {
+        "layer": "baked_cue",
+        "render_path": "burned_in_media",
+        "row_id": "P4:01_card_p04",
+        "actual_row_id": "P4:01_card_p04",
+        "kind": "chapter_heading",
+        "text": "The Fight Over Who Was First",
+        "in_s": 257.96,
+        "out_s": 261.54,
+        "source_manifest": "GRAPHICS_REPAIRS_MANIFEST_v05c.json",
+        "media_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J5662_graphics_v05b/P4_01_card_p04.mp4",
+        "media_sha256": "500ccbd60b7dc122bf9bf646ad91f06764e87b88a84e60528e92309df314e24c",
+        "old_in_s": 271.88,
+        "old_out_s": 275.46
+      },
+      "path": "/Volumes/MiniWork/scratch/j5669-evidence-v02/P4_01_card_p04_cue_034.jpg",
+      "media_sha256": "500ccbd60b7dc122bf9bf646ad91f06764e87b88a84e60528e92309df314e24c",
+      "verdict": "KEEP",
+      "finding_id": null,
+      "note": "Combined sample inspected; no new blocking label/credit collision at this sampled instant. Does not assess unsampled transitions or accept underlying scene."
+    },
+    {
+      "row_id": "P4:03a_arch_letheon_patent",
+      "time": 273.40999999999997,
+      "cue": {
+        "layer": "baked_credit",
+        "render_path": "burned_in_media",
+        "row_id": "P4:03a_arch_letheon_patent",
+        "actual_row_id": "P4:03a_arch_letheon_patent",
+        "kind": "archive_credit",
+        "text": "US Patent No. 4,848 (12 Nov 1846), NLM / USPTO",
+        "in_s": 271.94,
+        "out_s": 274.88,
+        "source_manifest": "ARCHIVE_COMPOSITES_v08.json",
+        "media_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J2563_archive_composites_v08/P4_03a_arch_letheon_patent.mp4",
+        "media_sha256": "30e9e09adc10dfb014b525916a768c416082a72f0638fbaf2622990575f7855d",
+        "old_in_s": 285.86,
+        "old_out_s": 288.8
+      },
+      "path": "/Volumes/MiniWork/scratch/j5669-evidence-v02/P4_03a_arch_letheon_patent_cue_035.jpg",
+      "media_sha256": "30e9e09adc10dfb014b525916a768c416082a72f0638fbaf2622990575f7855d",
+      "verdict": "KEEP",
+      "finding_id": null,
+      "note": "Combined sample inspected; no new blocking label/credit collision at this sampled instant. Does not assess unsampled transitions or accept underlying scene."
+    },
+    {
+      "row_id": "P4:03a_arch_letheon_patent",
+      "time": 275.63,
+      "cue": {
+        "layer": "baked_cue",
+        "render_path": "burned_in_media",
+        "row_id": "P4:03a_arch_letheon_patent",
+        "actual_row_id": "P4:03a_arch_letheon_patent",
+        "kind": "label",
+        "text": "PATENT",
+        "in_s": 274.88,
+        "out_s": 276.38,
+        "source_manifest": "ARCHIVE_COMPOSITES_v08.json",
+        "media_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J2563_archive_composites_v08/P4_03a_arch_letheon_patent.mp4",
+        "media_sha256": "30e9e09adc10dfb014b525916a768c416082a72f0638fbaf2622990575f7855d",
+        "old_in_s": 288.8,
+        "old_out_s": 290.3
+      },
+      "path": "/Volumes/MiniWork/scratch/j5669-evidence-v02/P4_03a_arch_letheon_patent_cue_036.jpg",
+      "media_sha256": "30e9e09adc10dfb014b525916a768c416082a72f0638fbaf2622990575f7855d",
+      "verdict": "KEEP",
+      "finding_id": null,
+      "note": "Combined sample inspected; no new blocking label/credit collision at this sampled instant. Does not assess unsampled transitions or accept underlying scene."
+    },
+    {
+      "row_id": "P4:03a_arch_letheon_patent",
+      "time": 276.52,
+      "cue": {
+        "layer": "baked_credit",
+        "render_path": "burned_in_media",
+        "row_id": "P4:03a_arch_letheon_patent",
+        "actual_row_id": "P4:03a_arch_letheon_patent",
+        "kind": "archive_credit",
+        "text": "US Patent No. 4,848 (12 Nov 1846), NLM / USPTO",
+        "in_s": 276.38,
+        "out_s": 276.66,
+        "source_manifest": "ARCHIVE_COMPOSITES_v08.json",
+        "media_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J2563_archive_composites_v08/P4_03a_arch_letheon_patent.mp4",
+        "media_sha256": "30e9e09adc10dfb014b525916a768c416082a72f0638fbaf2622990575f7855d",
+        "old_in_s": 290.3,
+        "old_out_s": 290.58
+      },
+      "path": "/Volumes/MiniWork/scratch/j5669-evidence-v02/P4_03a_arch_letheon_patent_cue_037.jpg",
+      "media_sha256": "30e9e09adc10dfb014b525916a768c416082a72f0638fbaf2622990575f7855d",
+      "verdict": "KEEP",
+      "finding_id": null,
+      "note": "Combined sample inspected; no new blocking label/credit collision at this sampled instant. Does not assess unsampled transitions or accept underlying scene."
+    },
+    {
+      "row_id": "P4:04a",
+      "time": 285.68,
+      "cue": {
+        "layer": "external_overlay",
+        "render_path": "external_overlay",
+        "row_id": "P4:04a",
+        "kind": "when",
+        "planned_text": "Boston, 21 November 1846",
+        "text": "A month after",
+        "anchor_text": "A month after",
+        "word_indices": [
+          718,
+          719,
+          720
+        ],
+        "raw_stt_indices": [
+          1436,
+          1438,
+          1440
+        ],
+        "spoken_in_s": 284.68,
+        "in_s": 284.68,
+        "evidence_end_s": 284.88,
+        "row_window_s": [
+          283.58,
+          290.88
+        ],
+        "status": "scheduled",
+        "note": "The narration says a month after the operation. 21 November 1846 is not spoken.",
+        "actual_row_id": "P4:04a",
+        "out_s": 286.68,
+        "old_in_s": 298.6,
+        "old_out_s": 300.6
+      },
+      "path": "/Volumes/MiniWork/scratch/j5669-evidence-v02/P4_04a_cue_038.jpg",
+      "media_sha256": "917f1a73ceb85d8cd8c2b4406b4e72699dd2cb12d3e4902f38ce7c949fc465ed",
+      "verdict": "FIX",
+      "finding_id": "F08",
+      "note": "Glyphs overlap the subject head/hair/cap in this full-size combined sample; reposition the overlay without changing words/timing."
+    },
+    {
+      "row_id": "P4:04a",
+      "time": 289.76,
+      "cue": {
+        "layer": "external_overlay",
+        "render_path": "external_overlay",
+        "row_id": "P4:04a",
+        "kind": "who",
+        "planned_text": "Oliver Wendell Holmes (1809\u20131894) \u2014 physician and poet",
+        "text": "Oliver Wendell Holmes (1809\u20131894) \u2014 physician and poet",
+        "anchor_text": "Oliver Wendell Holmes",
+        "word_indices": [
+          728,
+          729,
+          730
+        ],
+        "raw_stt_indices": [
+          1456,
+          1458,
+          1460
+        ],
+        "spoken_in_s": 288.64,
+        "in_s": 288.64,
+        "evidence_end_s": 289.18,
+        "row_window_s": [
+          283.58,
+          290.88
+        ],
+        "status": "scheduled",
+        "note": "Spoken phrase. Card starts on its last anchor word.",
+        "actual_row_id": "P4:04a",
+        "out_s": 291.84,
+        "old_in_s": 302.56,
+        "old_out_s": 305.76
+      },
+      "path": "/Volumes/MiniWork/scratch/j5669-evidence-v02/P4_04a_cue_039.jpg",
+      "media_sha256": "917f1a73ceb85d8cd8c2b4406b4e72699dd2cb12d3e4902f38ce7c949fc465ed",
+      "verdict": "KEEP",
+      "finding_id": null,
+      "note": "Combined sample inspected; no new blocking label/credit collision at this sampled instant. Does not assess unsampled transitions or accept underlying scene."
+    },
+    {
+      "row_id": "P4:04b",
+      "time": 291.36,
+      "cue": {
+        "layer": "external_overlay",
+        "render_path": "external_overlay",
+        "row_id": "P4:04a",
+        "kind": "who",
+        "planned_text": "Oliver Wendell Holmes (1809\u20131894) \u2014 physician and poet",
+        "text": "Oliver Wendell Holmes (1809\u20131894) \u2014 physician and poet",
+        "anchor_text": "Oliver Wendell Holmes",
+        "word_indices": [
+          728,
+          729,
+          730
+        ],
+        "raw_stt_indices": [
+          1456,
+          1458,
+          1460
+        ],
+        "spoken_in_s": 288.64,
+        "in_s": 288.64,
+        "evidence_end_s": 289.18,
+        "row_window_s": [
+          283.58,
+          290.88
+        ],
+        "status": "scheduled",
+        "note": "Spoken phrase. Card starts on its last anchor word.",
+        "actual_row_id": "P4:04a",
+        "out_s": 291.84,
+        "old_in_s": 302.56,
+        "old_out_s": 305.76
+      },
+      "path": "/Volumes/MiniWork/scratch/j5669-evidence-v02/P4_04b_cue_039.jpg",
+      "media_sha256": "7f54533a3e830bf51c9f2592d6926770b4428fb82c32e6c8538a28cd12d934e3",
+      "verdict": "KEEP",
+      "finding_id": null,
+      "note": "Combined sample inspected; no new blocking label/credit collision at this sampled instant. Does not assess unsampled transitions or accept underlying scene."
+    },
+    {
+      "row_id": "P4:04c_cg_anesthesia_etymology",
+      "time": 297.63,
+      "cue": {
+        "layer": "baked_cue",
+        "render_path": "burned_in_media",
+        "row_id": "P4:04c_cg_anesthesia_etymology",
+        "actual_row_id": "P4:04c_cg_anesthesia_etymology",
+        "kind": "baked_label",
+        "text": "ANAESTHESIA",
+        "in_s": 296.08,
+        "out_s": 299.18,
+        "source_manifest": "FREE_GRAPHICS_MANIFEST_v03.json",
+        "media_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J2563_free_graphics_v03/P4_04c_cg_anesthesia_etymology.mp4",
+        "media_sha256": "9a5131e408fbbe56884dc9f860395bb893f1e2eeaa84b0cdb01d4cffd1d07d66",
+        "old_in_s": 310.0,
+        "old_out_s": 313.1
+      },
+      "path": "/Volumes/MiniWork/scratch/j5669-evidence-v02/P4_04c_cg_anesthesia_etymology_cue_040.jpg",
+      "media_sha256": "9a5131e408fbbe56884dc9f860395bb893f1e2eeaa84b0cdb01d4cffd1d07d66",
+      "verdict": "KEEP",
+      "finding_id": null,
+      "note": "Combined sample inspected; no new blocking label/credit collision at this sampled instant. Does not assess unsampled transitions or accept underlying scene."
+    },
+    {
+      "row_id": "P4:04c_cg_anesthesia_etymology",
+      "time": 300.16999999999996,
+      "cue": {
+        "layer": "baked_cue",
+        "render_path": "burned_in_media",
+        "row_id": "P4:04c_cg_anesthesia_etymology",
+        "actual_row_id": "P4:04c_cg_anesthesia_etymology",
+        "kind": "baked_label",
+        "text": "Without feeling",
+        "in_s": 299.76,
+        "out_s": 300.58,
+        "source_manifest": "FREE_GRAPHICS_MANIFEST_v03.json",
+        "media_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J2563_free_graphics_v03/P4_04c_cg_anesthesia_etymology.mp4",
+        "media_sha256": "9a5131e408fbbe56884dc9f860395bb893f1e2eeaa84b0cdb01d4cffd1d07d66",
+        "old_in_s": 313.68,
+        "old_out_s": 314.5
+      },
+      "path": "/Volumes/MiniWork/scratch/j5669-evidence-v02/P4_04c_cg_anesthesia_etymology_cue_041.jpg",
+      "media_sha256": "9a5131e408fbbe56884dc9f860395bb893f1e2eeaa84b0cdb01d4cffd1d07d66",
+      "verdict": "KEEP",
+      "finding_id": null,
+      "note": "Combined sample inspected; no new blocking label/credit collision at this sampled instant. Does not assess unsampled transitions or accept underlying scene."
+    },
+    {
+      "row_id": "P4:05b",
+      "time": 310.34000000000003,
+      "cue": {
+        "layer": "external_overlay",
+        "render_path": "external_overlay",
+        "row_id": "P4:05b",
+        "kind": "who",
+        "planned_text": "Charles T. Jackson (1805\u20131880) \u2014 Boston chemist",
+        "text": "Charles T. Jackson (1805\u20131880) \u2014 Boston chemist",
+        "anchor_text": "Charles Jackson,",
+        "word_indices": [
+          767,
+          768
+        ],
+        "raw_stt_indices": [
+          1534,
+          1536
+        ],
+        "spoken_in_s": 308.74,
+        "in_s": 308.74,
+        "evidence_end_s": 309.26,
+        "row_window_s": [
+          305.58,
+          313.02
+        ],
+        "status": "scheduled",
+        "note": "Spoken phrase. Card starts on its last anchor word.",
+        "actual_row_id": "P4:05b",
+        "out_s": 311.94,
+        "old_in_s": 322.66,
+        "old_out_s": 325.86
+      },
+      "path": "/Volumes/MiniWork/scratch/j5669-evidence-v02/P4_05b_cue_042.jpg",
+      "media_sha256": "f8f9dc99edf69455a159f5006c65e3c9498bfb7526a82849babf23dab9f37329",
+      "verdict": "KEEP",
+      "finding_id": null,
+      "note": "Combined sample inspected; no new blocking label/credit collision at this sampled instant. Does not assess unsampled transitions or accept underlying scene."
+    },
+    {
+      "row_id": "P4:06a_cg_master_timeline",
+      "time": 315.64,
+      "cue": {
+        "layer": "baked_cue",
+        "render_path": "burned_in_media",
+        "row_id": "P4:06a_cg_master_timeline",
+        "actual_row_id": "P4:06a_cg_master_timeline",
+        "kind": "data_timeline_label",
+        "text": "1844 \u2014 Two years earlier",
+        "in_s": 314.5,
+        "out_s": 316.78,
+        "source_manifest": "GRAPHICS_REPAIRS_MANIFEST_v05c.json",
+        "media_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J5842_graphics_v05c/P4_06a_cg_master_timeline.mp4",
+        "media_sha256": "d9e406f0cbc98ddb7dc99a6187533e7d3ae1997ffa76ff209a5297b40ba3ac87",
+        "old_in_s": 328.42,
+        "old_out_s": 330.7
+      },
+      "path": "/Volumes/MiniWork/scratch/j5669-evidence-v02/P4_06a_cg_master_timeline_cue_043.jpg",
+      "media_sha256": "d9e406f0cbc98ddb7dc99a6187533e7d3ae1997ffa76ff209a5297b40ba3ac87",
+      "verdict": "KEEP",
+      "finding_id": null,
+      "note": "Combined sample inspected; no new blocking label/credit collision at this sampled instant. Does not assess unsampled transitions or accept underlying scene."
+    },
+    {
+      "row_id": "P4:06a_cg_master_timeline",
+      "time": 318.68,
+      "cue": {
+        "layer": "baked_cue",
+        "render_path": "burned_in_media",
+        "row_id": "P4:06a_cg_master_timeline",
+        "actual_row_id": "P4:06a_cg_master_timeline",
+        "kind": "data_timeline_label",
+        "text": "1842 \u2014 Crawford Long",
+        "in_s": 317.38,
+        "out_s": 319.98,
+        "source_manifest": "GRAPHICS_REPAIRS_MANIFEST_v05c.json",
+        "media_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J5842_graphics_v05c/P4_06a_cg_master_timeline.mp4",
+        "media_sha256": "d9e406f0cbc98ddb7dc99a6187533e7d3ae1997ffa76ff209a5297b40ba3ac87",
+        "old_in_s": 331.3,
+        "old_out_s": 333.9
+      },
+      "path": "/Volumes/MiniWork/scratch/j5669-evidence-v02/P4_06a_cg_master_timeline_cue_044.jpg",
+      "media_sha256": "d9e406f0cbc98ddb7dc99a6187533e7d3ae1997ffa76ff209a5297b40ba3ac87",
+      "verdict": "KEEP",
+      "finding_id": null,
+      "note": "Combined sample inspected; no new blocking label/credit collision at this sampled instant. Does not assess unsampled transitions or accept underlying scene."
+    },
+    {
+      "row_id": "P4:08a",
+      "time": 332.04999999999995,
+      "cue": {
+        "layer": "baked_credit",
+        "render_path": "burned_in_media",
+        "row_id": "P4:08a",
+        "actual_row_id": "P4:08a",
+        "kind": "archive_credit",
+        "text": "Ether Monument, Boston Public Garden. John S. Moulton, c.1865-90. NYPL / Public domain",
+        "in_s": 328.52,
+        "out_s": 335.58,
+        "source_manifest": "J7177_repairs_v07/BINDING_MANIFEST_v07.json",
+        "media_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J7177_repairs_v07/P4_08a_arch_ether_monument_moulton_v07.mp4",
+        "media_sha256": "9abd20d1bfba2ab5ad9d428d10ff902efc1d460b07a590e70652942b4f3f9269",
+        "old_in_s": 342.44,
+        "old_out_s": 349.5
+      },
+      "path": "/Volumes/MiniWork/scratch/j5669-evidence-v02/P4_08a_cue_045.jpg",
+      "media_sha256": "9abd20d1bfba2ab5ad9d428d10ff902efc1d460b07a590e70652942b4f3f9269",
+      "verdict": "KEEP",
+      "finding_id": null,
+      "note": "Combined sample inspected; no new blocking label/credit collision at this sampled instant. Does not assess unsampled transitions or accept underlying scene."
+    },
+    {
+      "row_id": "P4:08b_arch_ether_monument",
+      "time": 337.26,
+      "cue": {
+        "layer": "baked_credit",
+        "render_path": "burned_in_media",
+        "row_id": "P4:08b_arch_ether_monument",
+        "actual_row_id": "P4:08b_arch_ether_monument",
+        "kind": "archive_credit",
+        "text": "Ether Monument (1868), Boston Public Garden / CC0",
+        "in_s": 335.58,
+        "out_s": 338.94,
+        "source_manifest": "J7177_repairs_v01/REPAIR_MANIFEST_v01.json",
+        "media_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J7177_repairs_v01/P4_08b_arch_ether_monument_labelfix_v01.mp4",
+        "media_sha256": "affe88815ce12c6ad24c9a6f405fa909717ac8b3e39abf7ab802c7345112834a",
+        "old_in_s": 349.5,
+        "old_out_s": 352.86,
+        "previous_media_sha256": "5961c8170228c21a1149ce16714209f44718cd05a9bbfa5ed5feb617c6c5c5ad"
+      },
+      "path": "/Volumes/MiniWork/scratch/j5669-evidence-v02/P4_08b_arch_ether_monument_cue_046.jpg",
+      "media_sha256": "affe88815ce12c6ad24c9a6f405fa909717ac8b3e39abf7ab802c7345112834a",
+      "verdict": "KEEP",
+      "finding_id": null,
+      "note": "Combined sample inspected; no new blocking label/credit collision at this sampled instant. Does not assess unsampled transitions or accept underlying scene."
+    },
+    {
+      "row_id": "P4:08b_arch_ether_monument",
+      "time": 339.69,
+      "cue": {
+        "layer": "baked_cue",
+        "render_path": "burned_in_media",
+        "row_id": "P4:08b_arch_ether_monument",
+        "actual_row_id": "P4:08b_arch_ether_monument",
+        "kind": "label",
+        "text": "MONUMENT",
+        "in_s": 338.94,
+        "out_s": 340.44,
+        "source_manifest": "J7177_repairs_v01/REPAIR_MANIFEST_v01.json",
+        "media_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J7177_repairs_v01/P4_08b_arch_ether_monument_labelfix_v01.mp4",
+        "media_sha256": "affe88815ce12c6ad24c9a6f405fa909717ac8b3e39abf7ab802c7345112834a",
+        "old_in_s": 352.86,
+        "old_out_s": 354.36,
+        "previous_media_sha256": "5961c8170228c21a1149ce16714209f44718cd05a9bbfa5ed5feb617c6c5c5ad"
+      },
+      "path": "/Volumes/MiniWork/scratch/j5669-evidence-v02/P4_08b_arch_ether_monument_cue_047.jpg",
+      "media_sha256": "affe88815ce12c6ad24c9a6f405fa909717ac8b3e39abf7ab802c7345112834a",
+      "verdict": "KEEP",
+      "finding_id": null,
+      "note": "Combined sample inspected; no new blocking label/credit collision at this sampled instant. Does not assess unsampled transitions or accept underlying scene."
+    },
+    {
+      "row_id": "P4:08b_arch_ether_monument",
+      "time": 340.65999999999997,
+      "cue": {
+        "layer": "baked_credit",
+        "render_path": "burned_in_media",
+        "row_id": "P4:08b_arch_ether_monument",
+        "actual_row_id": "P4:08b_arch_ether_monument",
+        "kind": "archive_credit",
+        "text": "Ether Monument (1868), Boston Public Garden / CC0",
+        "in_s": 340.44,
+        "out_s": 340.88,
+        "source_manifest": "J7177_repairs_v01/REPAIR_MANIFEST_v01.json",
+        "media_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J7177_repairs_v01/P4_08b_arch_ether_monument_labelfix_v01.mp4",
+        "media_sha256": "affe88815ce12c6ad24c9a6f405fa909717ac8b3e39abf7ab802c7345112834a",
+        "old_in_s": 354.36,
+        "old_out_s": 354.8,
+        "previous_media_sha256": "5961c8170228c21a1149ce16714209f44718cd05a9bbfa5ed5feb617c6c5c5ad"
+      },
+      "path": "/Volumes/MiniWork/scratch/j5669-evidence-v02/P4_08b_arch_ether_monument_cue_048.jpg",
+      "media_sha256": "affe88815ce12c6ad24c9a6f405fa909717ac8b3e39abf7ab802c7345112834a",
+      "verdict": "KEEP",
+      "finding_id": null,
+      "note": "Combined sample inspected; no new blocking label/credit collision at this sampled instant. Does not assess unsampled transitions or accept underlying scene."
+    },
+    {
+      "row_id": "P5:01_card_p05",
+      "time": 354.14,
+      "cue": {
+        "layer": "baked_cue",
+        "render_path": "burned_in_media",
+        "row_id": "P5:01_card_p05",
+        "actual_row_id": "P5:01_card_p05",
+        "kind": "chapter_heading",
+        "text": "Across the Ocean",
+        "in_s": 352.34,
+        "out_s": 355.94,
+        "source_manifest": "GRAPHICS_REPAIRS_MANIFEST_v05c.json",
+        "media_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J5662_graphics_v05b/P5_01_card_p05.mp4",
+        "media_sha256": "e809f5cfe800ef1095ba7b70b74c77b0a49fb115f8d5df1458b5ac6ae4926eac",
+        "old_in_s": 366.26,
+        "old_out_s": 369.86
+      },
+      "path": "/Volumes/MiniWork/scratch/j5669-evidence-v02/P5_01_card_p05_cue_049.jpg",
+      "media_sha256": "e809f5cfe800ef1095ba7b70b74c77b0a49fb115f8d5df1458b5ac6ae4926eac",
+      "verdict": "KEEP",
+      "finding_id": null,
+      "note": "Combined sample inspected; no new blocking label/credit collision at this sampled instant. Does not assess unsampled transitions or accept underlying scene."
+    },
+    {
+      "row_id": "P5:01_card_p05",
+      "time": 356.82500000000005,
+      "cue": {
+        "layer": "external_overlay",
+        "render_path": "external_overlay",
+        "row_id": "P5:02a",
+        "kind": "when",
+        "planned_text": "London, 21 December 1846",
+        "text": "London, 21 December 1846",
+        "anchor_text": "21st of December 1846 in London,",
+        "word_indices": [
+          874,
+          875,
+          876,
+          877,
+          878,
+          879
+        ],
+        "raw_stt_indices": [
+          1748,
+          1750,
+          1752,
+          1754,
+          1756,
+          1758
+        ],
+        "spoken_in_s": 356.54,
+        "in_s": 356.54,
+        "evidence_end_s": 357.04,
+        "row_window_s": [
+          357.11,
+          360.88
+        ],
+        "status": "scheduled",
+        "note": "Spoken phrase. Card starts on its last anchor word. Ends when the name card starts.",
+        "actual_row_id": "P5:01_card_p05",
+        "reconciliation": "Follows spoken word timing without changing J2659 row boundaries.",
+        "out_s": 357.88,
+        "old_in_s": 370.46,
+        "old_out_s": 371.8
+      },
+      "path": "/Volumes/MiniWork/scratch/j5669-evidence-v02/P5_01_card_p05_cue_050.jpg",
+      "media_sha256": "e809f5cfe800ef1095ba7b70b74c77b0a49fb115f8d5df1458b5ac6ae4926eac",
+      "verdict": "KEEP",
+      "finding_id": null,
+      "note": "Combined sample inspected; no new blocking label/credit collision at this sampled instant. Does not assess unsampled transitions or accept underlying scene."
+    },
+    {
+      "row_id": "P5:02a",
+      "time": 357.495,
+      "cue": {
+        "layer": "external_overlay",
+        "render_path": "external_overlay",
+        "row_id": "P5:02a",
+        "kind": "when",
+        "planned_text": "London, 21 December 1846",
+        "text": "London, 21 December 1846",
+        "anchor_text": "21st of December 1846 in London,",
+        "word_indices": [
+          874,
+          875,
+          876,
+          877,
+          878,
+          879
+        ],
+        "raw_stt_indices": [
+          1748,
+          1750,
+          1752,
+          1754,
+          1756,
+          1758
+        ],
+        "spoken_in_s": 356.54,
+        "in_s": 356.54,
+        "evidence_end_s": 357.04,
+        "row_window_s": [
+          357.11,
+          360.88
+        ],
+        "status": "scheduled",
+        "note": "Spoken phrase. Card starts on its last anchor word. Ends when the name card starts.",
+        "actual_row_id": "P5:01_card_p05",
+        "reconciliation": "Follows spoken word timing without changing J2659 row boundaries.",
+        "out_s": 357.88,
+        "old_in_s": 370.46,
+        "old_out_s": 371.8
+      },
+      "path": "/Volumes/MiniWork/scratch/j5669-evidence-v02/P5_02a_cue_050.jpg",
+      "media_sha256": "643af5610c572d87eb3294e5fd5872294bd205526a322453ab4a123a7ce2949a",
+      "verdict": "KEEP",
+      "finding_id": null,
+      "note": "Combined sample inspected; no new blocking label/credit collision at this sampled instant. Does not assess unsampled transitions or accept underlying scene."
+    },
+    {
+      "row_id": "P5:03a_arch_squire_inhaler_1846",
+      "time": 367.67,
+      "cue": {
+        "layer": "baked_credit",
+        "render_path": "burned_in_media",
+        "row_id": "P5:03a_arch_squire_inhaler_1846",
+        "actual_row_id": "P5:03a_arch_squire_inhaler_1846",
+        "kind": "archive_credit",
+        "text": "Squire Ether Inhaler (1846), Wellcome / CC BY 4.0",
+        "in_s": 365.92,
+        "out_s": 369.42,
+        "source_manifest": "ARCHIVE_COMPOSITES_v09.json",
+        "media_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J2563_archive_composites_v09/P5_03a_arch_squire_inhaler_1846.mp4",
+        "media_sha256": "a619d21615b9998f36a9149c99acb1f5369e84c5db9569092554fdc8f16e53e0",
+        "old_in_s": 379.84,
+        "old_out_s": 383.34
+      },
+      "path": "/Volumes/MiniWork/scratch/j5669-evidence-v02/P5_03a_arch_squire_inhaler_1846_cue_051.jpg",
+      "media_sha256": "a619d21615b9998f36a9149c99acb1f5369e84c5db9569092554fdc8f16e53e0",
+      "verdict": "KEEP",
+      "finding_id": null,
+      "note": "Combined sample inspected; no new blocking label/credit collision at this sampled instant. Does not assess unsampled transitions or accept underlying scene."
+    },
+    {
+      "row_id": "P5:04a",
+      "time": 383.03,
+      "cue": {
+        "layer": "baked_credit",
+        "render_path": "burned_in_media",
+        "row_id": "P5:04a",
+        "actual_row_id": "P5:04a",
+        "kind": "archive_credit",
+        "text": "E. Board, Liston Operating (1846), Wellcome / CC BY 4.0",
+        "in_s": 381.28,
+        "out_s": 384.78,
+        "source_manifest": "ARCHIVE_COMPOSITES_v09.json",
+        "media_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J2563_archive_composites_v09/P5_04a.mp4",
+        "media_sha256": "c7d6916b0906d026c7844bc9b6ec880c338572864aa873eb16fe7ee698f37c57",
+        "old_in_s": 395.2,
+        "old_out_s": 398.7
+      },
+      "path": "/Volumes/MiniWork/scratch/j5669-evidence-v02/P5_04a_cue_052.jpg",
+      "media_sha256": "c7d6916b0906d026c7844bc9b6ec880c338572864aa873eb16fe7ee698f37c57",
+      "verdict": "KEEP",
+      "finding_id": null,
+      "note": "Combined sample inspected; no new blocking label/credit collision at this sampled instant. Does not assess unsampled transitions or accept underlying scene."
+    },
+    {
+      "row_id": "P5:04b",
+      "time": 390.12,
+      "cue": {
+        "layer": "external_overlay",
+        "render_path": "external_overlay",
+        "row_id": "P5:04b",
+        "kind": "when",
+        "planned_text": "Edinburgh, 4 November 1847",
+        "text": "Next year, Edinburgh",
+        "anchor_text": "next year in Edinburgh,",
+        "word_indices": [
+          940,
+          941,
+          942,
+          943
+        ],
+        "raw_stt_indices": [
+          1880,
+          1882,
+          1884,
+          1886
+        ],
+        "spoken_in_s": 389.12,
+        "in_s": 389.12,
+        "evidence_end_s": 389.68,
+        "row_window_s": [
+          388.04,
+          395.58
+        ],
+        "status": "scheduled",
+        "note": "4 November 1847 is not spoken.",
+        "actual_row_id": "P5:04b",
+        "out_s": 391.12,
+        "old_in_s": 403.04,
+        "old_out_s": 405.04
+      },
+      "path": "/Volumes/MiniWork/scratch/j5669-evidence-v02/P5_04b_cue_053.jpg",
+      "media_sha256": "74ac61706df0133ccd5f3290797db70b529618708e6f58de39047a725024d142",
+      "verdict": "FIX",
+      "finding_id": "F08",
+      "note": "Glyphs overlap the subject head/hair/cap in this full-size combined sample; reposition the overlay without changing words/timing."
+    },
+    {
+      "row_id": "P5:04b",
+      "time": 393.46000000000004,
+      "cue": {
+        "layer": "external_overlay",
+        "render_path": "external_overlay",
+        "row_id": "P5:04b",
+        "kind": "who",
+        "planned_text": "James Young Simpson (1811\u20131870) \u2014 Edinburgh obstetrician",
+        "text": "James Young Simpson (1811\u20131870) \u2014 Edinburgh obstetrician",
+        "anchor_text": "James Young Simpson",
+        "word_indices": [
+          947,
+          948,
+          949
+        ],
+        "raw_stt_indices": [
+          1894,
+          1896,
+          1898
+        ],
+        "spoken_in_s": 391.86,
+        "in_s": 391.86,
+        "evidence_end_s": 392.4,
+        "row_window_s": [
+          388.04,
+          395.58
+        ],
+        "status": "scheduled",
+        "note": "Spoken phrase. Card starts on its last anchor word.",
+        "actual_row_id": "P5:04b",
+        "out_s": 395.06,
+        "old_in_s": 405.78,
+        "old_out_s": 408.98
+      },
+      "path": "/Volumes/MiniWork/scratch/j5669-evidence-v02/P5_04b_cue_054.jpg",
+      "media_sha256": "74ac61706df0133ccd5f3290797db70b529618708e6f58de39047a725024d142",
+      "verdict": "KEEP",
+      "finding_id": null,
+      "note": "Combined sample inspected; no new blocking label/credit collision at this sampled instant. Does not assess unsampled transitions or accept underlying scene."
+    },
+    {
+      "row_id": "P5:05a",
+      "time": 400.32,
+      "cue": {
+        "layer": "external_overlay",
+        "render_path": "external_overlay",
+        "row_id": "P5:05a",
+        "kind": "label",
+        "planned_text": "CHLOROFORM",
+        "text": "CHLOROFORM",
+        "anchor_text": "chloroform",
+        "word_indices": [
+          966
+        ],
+        "raw_stt_indices": [
+          1932
+        ],
+        "spoken_in_s": 399.32,
+        "in_s": 399.32,
+        "evidence_end_s": 400.1,
+        "row_window_s": [
+          395.58,
+          401.56
+        ],
+        "status": "scheduled",
+        "note": "Spoken phrase. Card starts on its last anchor word.",
+        "actual_row_id": "P5:05a",
+        "out_s": 401.32,
+        "old_in_s": 413.24,
+        "old_out_s": 415.24
+      },
+      "path": "/Volumes/MiniWork/scratch/j5669-evidence-v02/P5_05a_cue_055.jpg",
+      "media_sha256": "f443b1ecbe52fe3045ab0eaef51e806373348e9949fd60b0b922f0c8c171a8e9",
+      "verdict": "KEEP",
+      "finding_id": null,
+      "note": "Combined sample inspected; no new blocking label/credit collision at this sampled instant. Does not assess unsampled transitions or accept underlying scene."
+    },
+    {
+      "row_id": "P5:06a_arch_simpson_1847",
+      "time": 408.33,
+      "cue": {
+        "layer": "baked_credit",
+        "render_path": "burned_in_media",
+        "row_id": "P5:06a_arch_simpson_1847",
+        "actual_row_id": "P5:06a_arch_simpson_1847",
+        "kind": "archive_credit",
+        "text": "Simpson, Account of a New Anaesthetic Agent (1847)",
+        "in_s": 406.58,
+        "out_s": 410.08,
+        "source_manifest": "ARCHIVE_COMPOSITES_v09.json",
+        "media_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J2563_archive_composites_v09/P5_06a_arch_simpson_1847.mp4",
+        "media_sha256": "8b558db9e4279ecba5b734f487d77e7c8d3b27a676ca2371f692ac3b29766fac",
+        "old_in_s": 420.5,
+        "old_out_s": 424.0
+      },
+      "path": "/Volumes/MiniWork/scratch/j5669-evidence-v02/P5_06a_arch_simpson_1847_cue_056.jpg",
+      "media_sha256": "8b558db9e4279ecba5b734f487d77e7c8d3b27a676ca2371f692ac3b29766fac",
+      "verdict": "KEEP",
+      "finding_id": null,
+      "note": "Combined sample inspected; no new blocking label/credit collision at this sampled instant. Does not assess unsampled transitions or accept underlying scene."
+    },
+    {
+      "row_id": "P5:06b",
+      "time": 414.845,
+      "cue": {
+        "layer": "external_overlay",
+        "render_path": "external_overlay",
+        "row_id": "P5:06b",
+        "kind": "when",
+        "planned_text": "London, 7 April 1853",
+        "text": "1853",
+        "anchor_text": "1853,",
+        "word_indices": [
+          996
+        ],
+        "raw_stt_indices": [
+          1992
+        ],
+        "spoken_in_s": 413.98,
+        "in_s": 413.98,
+        "evidence_end_s": 415.24,
+        "row_window_s": [
+          412.88,
+          415.71
+        ],
+        "status": "scheduled",
+        "note": "7 April is not spoken. Ends cleanly at 429.63 s (P5:06b boundary) before P5:07a Snow inhaler archive plate.",
+        "actual_row_id": "P5:06b",
+        "out_s": 415.71,
+        "old_in_s": 427.9,
+        "old_out_s": 429.63
+      },
+      "path": "/Volumes/MiniWork/scratch/j5669-evidence-v02/P5_06b_cue_057.jpg",
+      "media_sha256": "846d1420db729bed5ea6b5b251120c73930dbb5284a26bde7c27abf8eb9b3539",
+      "verdict": "FIX",
+      "finding_id": "F08",
+      "note": "Glyphs overlap the subject head/hair/cap in this full-size combined sample; reposition the overlay without changing words/timing."
+    },
+    {
+      "row_id": "P5:07a_arch_snow_chloroform_1858",
+      "time": 419.22,
+      "cue": {
+        "layer": "external_overlay",
+        "render_path": "external_overlay",
+        "row_id": "P5:06b",
+        "kind": "who",
+        "planned_text": "John Snow (1813\u20131858) \u2014 London physician",
+        "text": "John Snow (1813\u20131858) \u2014 London physician",
+        "anchor_text": "John Snow",
+        "word_indices": [
+          1001,
+          1002
+        ],
+        "raw_stt_indices": [
+          2002,
+          2004
+        ],
+        "spoken_in_s": 417.62,
+        "in_s": 417.62,
+        "evidence_end_s": 418.039,
+        "row_window_s": [
+          412.88,
+          415.71
+        ],
+        "status": "scheduled",
+        "note": "Spoken phrase. Card starts on its last anchor word.",
+        "actual_row_id": "P5:07a_arch_snow_chloroform_1858",
+        "reconciliation": "Follows spoken word timing without changing J2659 row boundaries.",
+        "out_s": 420.82,
+        "old_in_s": 431.54,
+        "old_out_s": 434.74
+      },
+      "path": "/Volumes/MiniWork/scratch/j5669-evidence-v02/P5_07a_arch_snow_chloroform_1858_cue_058.jpg",
+      "media_sha256": "9420f41f9a2f0682c8d67542b1d4b3f8212a349603936a7627f349c7fbf568e2",
+      "verdict": "KEEP",
+      "finding_id": null,
+      "note": "Combined sample inspected; no new blocking label/credit collision at this sampled instant. Does not assess unsampled transitions or accept underlying scene."
+    },
+    {
+      "row_id": "P5:07a_arch_snow_chloroform_1858",
+      "time": 422.28,
+      "cue": {
+        "layer": "baked_credit",
+        "render_path": "burned_in_media",
+        "row_id": "P5:07a_arch_snow_chloroform_1858",
+        "actual_row_id": "P5:07a_arch_snow_chloroform_1858",
+        "kind": "archive_credit",
+        "text": "Snow-type chloroform inhaler (1848-1870), Wellcome L0058154 / CC BY 4.0",
+        "in_s": 420.88,
+        "out_s": 423.68,
+        "source_manifest": "ARCHIVE_COMPOSITES_v10c.json",
+        "media_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J5662_archive_composites_v10b/P5_07a_arch_snow_chloroform_1858.mp4",
+        "media_sha256": "9420f41f9a2f0682c8d67542b1d4b3f8212a349603936a7627f349c7fbf568e2",
+        "old_in_s": 434.8,
+        "old_out_s": 437.6
+      },
+      "path": "/Volumes/MiniWork/scratch/j5669-evidence-v02/P5_07a_arch_snow_chloroform_1858_cue_059.jpg",
+      "media_sha256": "9420f41f9a2f0682c8d67542b1d4b3f8212a349603936a7627f349c7fbf568e2",
+      "verdict": "KEEP",
+      "finding_id": null,
+      "note": "Combined sample inspected; no new blocking label/credit collision at this sampled instant. Does not assess unsampled transitions or accept underlying scene."
+    },
+    {
+      "row_id": "P5:09a",
+      "time": 439.8,
+      "cue": {
+        "layer": "external_overlay",
+        "render_path": "external_overlay",
+        "row_id": "P5:09a",
+        "kind": "when",
+        "planned_text": "Today",
+        "text": "Today",
+        "anchor_text": "Today,",
+        "word_indices": [
+          1052
+        ],
+        "raw_stt_indices": [
+          2104
+        ],
+        "spoken_in_s": 438.8,
+        "in_s": 438.8,
+        "evidence_end_s": 439.3,
+        "row_window_s": [
+          437.88,
+          444.58
+        ],
+        "status": "scheduled",
+        "note": "Spoken phrase. Card starts on its last anchor word.",
+        "actual_row_id": "P5:09a",
+        "out_s": 440.8,
+        "old_in_s": 452.72,
+        "old_out_s": 454.72
+      },
+      "path": "/Volumes/MiniWork/scratch/j5669-evidence-v02/P5_09a_cue_060.jpg",
+      "media_sha256": "0b1f390ca6f5665b2d2fbfd0621f7ebf30c56bac4c6fb73c67ffd84ffbb83a3b",
+      "verdict": "KEEP",
+      "finding_id": null,
+      "note": "Combined sample inspected; no new blocking label/credit collision at this sampled instant. Does not assess unsampled transitions or accept underlying scene."
+    },
+    {
+      "row_id": "P5:09b_cg_safety_stadium",
+      "time": 447.47,
+      "cue": {
+        "layer": "baked_cue",
+        "render_path": "burned_in_media",
+        "row_id": "P5:09b_cg_safety_stadium",
+        "actual_row_id": "P5:09b_cg_safety_stadium",
+        "kind": "baked_label",
+        "text": "1 in 100,000",
+        "in_s": 446.66,
+        "out_s": 448.28,
+        "source_manifest": "FREE_GRAPHICS_MANIFEST_v03.json",
+        "media_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J2563_free_graphics_v03/P5_09b_cg_safety_stadium.mp4",
+        "media_sha256": "cbc5c24f54a042005d9257eb4bd803cc7c6952c905c54887e624e16c7572f82f",
+        "old_in_s": 460.58,
+        "old_out_s": 462.2
+      },
+      "path": "/Volumes/MiniWork/scratch/j5669-evidence-v02/P5_09b_cg_safety_stadium_cue_061.jpg",
+      "media_sha256": "cbc5c24f54a042005d9257eb4bd803cc7c6952c905c54887e624e16c7572f82f",
+      "verdict": "KEEP",
+      "finding_id": null,
+      "note": "Combined sample inspected; no new blocking label/credit collision at this sampled instant. Does not assess unsampled transitions or accept underlying scene."
+    },
+    {
+      "row_id": "P5:09b_cg_safety_stadium",
+      "time": 451.03,
+      "cue": {
+        "layer": "baked_cue",
+        "render_path": "burned_in_media",
+        "row_id": "P5:09b_cg_safety_stadium",
+        "actual_row_id": "P5:09b_cg_safety_stadium",
+        "kind": "baked_label",
+        "text": "90,000 people",
+        "in_s": 450.24,
+        "out_s": 451.82,
+        "source_manifest": "FREE_GRAPHICS_MANIFEST_v03.json",
+        "media_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J2563_free_graphics_v03/P5_09b_cg_safety_stadium.mp4",
+        "media_sha256": "cbc5c24f54a042005d9257eb4bd803cc7c6952c905c54887e624e16c7572f82f",
+        "old_in_s": 464.16,
+        "old_out_s": 465.74
+      },
+      "path": "/Volumes/MiniWork/scratch/j5669-evidence-v02/P5_09b_cg_safety_stadium_cue_062.jpg",
+      "media_sha256": "cbc5c24f54a042005d9257eb4bd803cc7c6952c905c54887e624e16c7572f82f",
+      "verdict": "KEEP",
+      "finding_id": null,
+      "note": "Combined sample inspected; no new blocking label/credit collision at this sampled instant. Does not assess unsampled transitions or accept underlying scene."
+    },
+    {
+      "row_id": "P5:11a",
+      "time": 464.56,
+      "cue": {
+        "layer": "external_overlay",
+        "render_path": "external_overlay",
+        "row_id": "P5:11a",
+        "kind": "label",
+        "planned_text": "ANAESTHETIST",
+        "text": "ANAESTHETIST",
+        "anchor_text": "anesthetist,",
+        "word_indices": [
+          1105
+        ],
+        "raw_stt_indices": [
+          2210
+        ],
+        "spoken_in_s": 463.56,
+        "in_s": 463.56,
+        "evidence_end_s": 464.48,
+        "row_window_s": [
+          459.68,
+          467.28
+        ],
+        "status": "scheduled",
+        "note": "Spoken phrase. Card starts on its last anchor word.",
+        "actual_row_id": "P5:11a",
+        "out_s": 465.56,
+        "old_in_s": 477.48,
+        "old_out_s": 479.48
+      },
+      "path": "/Volumes/MiniWork/scratch/j5669-evidence-v02/P5_11a_cue_063.jpg",
+      "media_sha256": "ec3159748476682aceae589a03331befb2ff238af981d5778488eed7367c5156",
+      "verdict": "FIX",
+      "finding_id": "F08",
+      "note": "Glyphs overlap the subject head/hair/cap in this full-size combined sample; reposition the overlay without changing words/timing."
+    },
+    {
+      "row_id": "P5:12a_cg_anesthetist_monitor",
+      "time": 475.94,
+      "cue": {
+        "layer": "baked_cue",
+        "render_path": "burned_in_media",
+        "row_id": "P5:12a_cg_anesthetist_monitor",
+        "actual_row_id": "P5:12a_cg_anesthetist_monitor",
+        "kind": "baked_label",
+        "text": "Just asleep enough",
+        "in_s": 474.6,
+        "out_s": 477.28,
+        "source_manifest": "FREE_GRAPHICS_MANIFEST_v03.json",
+        "media_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J2563_free_graphics_v03/P5_12a_cg_anesthetist_monitor.mp4",
+        "media_sha256": "c3eef98df3c53233c5199b50691ee945e8e50c293ed166b8ac2b9309e8842cb7",
+        "old_in_s": 488.52,
+        "old_out_s": 491.2
+      },
+      "path": "/Volumes/MiniWork/scratch/j5669-evidence-v02/P5_12a_cg_anesthetist_monitor_cue_064.jpg",
+      "media_sha256": "c3eef98df3c53233c5199b50691ee945e8e50c293ed166b8ac2b9309e8842cb7",
+      "verdict": "KEEP",
+      "finding_id": null,
+      "note": "Combined sample inspected; no new blocking label/credit collision at this sampled instant. Does not assess unsampled transitions or accept underlying scene."
+    },
+    {
+      "row_id": "P5:14a",
+      "time": 490.38,
+      "cue": {
+        "layer": "baked_credit",
+        "render_path": "burned_in_media",
+        "row_id": "P5:14a",
+        "actual_row_id": "P5:14a",
+        "kind": "archive_credit",
+        "text": "Cheyne, Antiseptic Surgery (1882), Wellcome / CC BY 4.0",
+        "in_s": 488.63,
+        "out_s": 492.13,
+        "source_manifest": "ARCHIVE_COMPOSITES_v09.json",
+        "media_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J2563_archive_composites_v09/P5_14a.mp4",
+        "media_sha256": "31807644f490c6e932b085a2f6e8f3a2f8cf2f95b655018b2ff5f6ea23a660cd",
+        "old_in_s": 502.55,
+        "old_out_s": 506.05
+      },
+      "path": "/Volumes/MiniWork/scratch/j5669-evidence-v02/P5_14a_cue_065.jpg",
+      "media_sha256": "31807644f490c6e932b085a2f6e8f3a2f8cf2f95b655018b2ff5f6ea23a660cd",
+      "verdict": "KEEP",
+      "finding_id": null,
+      "note": "Combined sample inspected; no new blocking label/credit collision at this sampled instant. Does not assess unsampled transitions or accept underlying scene."
+    },
+    {
+      "row_id": "P5:16a",
+      "time": 511.37,
+      "cue": {
+        "layer": "baked_cue",
+        "render_path": "burned_in_media",
+        "row_id": "P5:16a",
+        "actual_row_id": "P5:16a",
+        "kind": "baked_label",
+        "text": "A gas",
+        "in_s": 510.92,
+        "out_s": 511.82,
+        "source_manifest": "FREE_GRAPHICS_MANIFEST_v03.json",
+        "media_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J2563_free_graphics_v03/P5_16a.mp4",
+        "media_sha256": "9da2e51cada90dac04d11d46f2f26aab34f1d756d28a65ed104cb7200779d385",
+        "old_in_s": 524.84,
+        "old_out_s": 525.74
+      },
+      "path": "/Volumes/MiniWork/scratch/j5669-evidence-v02/P5_16a_cue_066.jpg",
+      "media_sha256": "9da2e51cada90dac04d11d46f2f26aab34f1d756d28a65ed104cb7200779d385",
+      "verdict": "KEEP",
+      "finding_id": null,
+      "note": "Combined sample inspected; no new blocking label/credit collision at this sampled instant. Does not assess unsampled transitions or accept underlying scene."
+    },
+    {
+      "row_id": "P5:16a",
+      "time": 512.4300000000001,
+      "cue": {
+        "layer": "baked_cue",
+        "render_path": "burned_in_media",
+        "row_id": "P5:16a",
+        "actual_row_id": "P5:16a",
+        "kind": "baked_label",
+        "text": "A bag",
+        "in_s": 512.02,
+        "out_s": 512.84,
+        "source_manifest": "FREE_GRAPHICS_MANIFEST_v03.json",
+        "media_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J2563_free_graphics_v03/P5_16a.mp4",
+        "media_sha256": "9da2e51cada90dac04d11d46f2f26aab34f1d756d28a65ed104cb7200779d385",
+        "old_in_s": 525.94,
+        "old_out_s": 526.76
+      },
+      "path": "/Volumes/MiniWork/scratch/j5669-evidence-v02/P5_16a_cue_067.jpg",
+      "media_sha256": "9da2e51cada90dac04d11d46f2f26aab34f1d756d28a65ed104cb7200779d385",
+      "verdict": "KEEP",
+      "finding_id": null,
+      "note": "Combined sample inspected; no new blocking label/credit collision at this sampled instant. Does not assess unsampled transitions or accept underlying scene."
+    },
+    {
+      "row_id": "P5:16a",
+      "time": 513.7,
+      "cue": {
+        "layer": "baked_cue",
+        "render_path": "burned_in_media",
+        "row_id": "P5:16a",
+        "actual_row_id": "P5:16a",
+        "kind": "baked_label",
+        "text": "A globe",
+        "in_s": 513.12,
+        "out_s": 514.28,
+        "source_manifest": "FREE_GRAPHICS_MANIFEST_v03.json",
+        "media_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J2563_free_graphics_v03/P5_16a.mp4",
+        "media_sha256": "9da2e51cada90dac04d11d46f2f26aab34f1d756d28a65ed104cb7200779d385",
+        "old_in_s": 527.04,
+        "old_out_s": 528.2
+      },
+      "path": "/Volumes/MiniWork/scratch/j5669-evidence-v02/P5_16a_cue_068.jpg",
+      "media_sha256": "9da2e51cada90dac04d11d46f2f26aab34f1d756d28a65ed104cb7200779d385",
+      "verdict": "KEEP",
+      "finding_id": null,
+      "note": "Combined sample inspected; no new blocking label/credit collision at this sampled instant. Does not assess unsampled transitions or accept underlying scene."
+    },
+    {
+      "row_id": "P5:17_cream_end_card",
+      "time": 520.0899999999999,
+      "cue": {
+        "layer": "baked_cue",
+        "render_path": "burned_in_media",
+        "row_id": "P5:17_cream_end_card",
+        "actual_row_id": "P5:17_cream_end_card",
+        "kind": "baked_label",
+        "text": "History of Science",
+        "in_s": 518.8,
+        "out_s": 521.38,
+        "source_manifest": "FREE_GRAPHICS_MANIFEST_v03.json",
+        "media_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J2563_free_graphics_v03/P5_17_cream_end_card.mp4",
+        "media_sha256": "f1af1c944b8b21b14932856bef4869d1c59efea2bb652901fda036f879ac839d",
+        "old_in_s": 532.72,
+        "old_out_s": 535.3
+      },
+      "path": "/Volumes/MiniWork/scratch/j5669-evidence-v02/P5_17_cream_end_card_cue_069.jpg",
+      "media_sha256": "f1af1c944b8b21b14932856bef4869d1c59efea2bb652901fda036f879ac839d",
+      "verdict": "KEEP",
+      "finding_id": null,
+      "note": "Combined sample inspected; no new blocking label/credit collision at this sampled instant. Does not assess unsampled transitions or accept underlying scene."
+    }
+  ]
+}
