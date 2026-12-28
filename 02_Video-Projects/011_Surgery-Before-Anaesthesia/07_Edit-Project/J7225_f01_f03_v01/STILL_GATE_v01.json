@@ -1,0 +1,71 @@
+{
+ "job": "J7225",
+ "authority": "Chief J7185 (codex acting Chief, 27 Dec 2026); proposal J7179 v01 sha 4cc68f30112e7808f94d8f9ba0242905babe4bba942809eb10dd89b8f80c5dda",
+ "producer": "claudecode",
+ "reviewer": "gemini (agy gemini-4-neon-high, fresh sessions, non-maker)",
+ "self_accepted": false,
+ "scope": "start-still non-maker gate only (execution gate 2). Not picture acceptance, not a film-stage PASS; J5669 by Codex decides.",
+ "route": "Flow Nano Banana 2.1, High, 16:9, x1, read-back price 0 credits, account sha matched, balance 7932 before and after every Create",
+ "credits_spent": 0,
+ "video_credits_spent": 0,
+ "stills": [
+  {
+   "row": "P1:01",
+   "nas": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J7225_f01_f03_stills_v01/P1_01_start_J7225_t1.png",
+   "sha256": "21025d5b69cd00d1a99520c248c68d927a4d324de295fe183bb4da8321937120",
+   "review": "r1 row A",
+   "verdict": "KEEP",
+   "defects": []
+  },
+  {
+   "row": "P1:06",
+   "nas": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J7225_f01_f03_stills_v01/P1_06_start_J7225_t1.png",
+   "sha256": "b61f5c19d9064bdb44f41f5d086f32181fc33fb6a8ef05c32d7569050f1399d8",
+   "review": "r1 row B",
+   "verdict": "FIX",
+   "defects": [
+    "camera angle nearly repeats P4_09b ref",
+    "glass inhaler half-cropped at right edge"
+   ]
+  },
+  {
+   "row": "P1:06",
+   "nas": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J7225_f01_f03_stills_v01/P1_06_start_J7225_t2.png",
+   "sha256": "f31dc0c16061de004e09ece8a593591a87986257539c5c29f3745303c08b6598",
+   "review": "r2 row B",
+   "verdict": "KEEP",
+   "defects": []
+  },
+  {
+   "row": "P5:05a",
+   "nas": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J7225_f01_f03_stills_v01/P5_05a_start_J7225_t1.png",
+   "sha256": "693f99fca7453ffd0884b168a06bc8a735c0ffe355a8019b3cb293d5600a556d",
+   "review": "r1 row C",
+   "verdict": "KEEP",
+   "defects": []
+  },
+  {
+   "row": "P5:05b",
+   "nas": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J7225_f01_f03_stills_v01/P5_05b_start_J7225_t1.png",
+   "sha256": "e2939dbcad256d6bf8d34c83bfd08b7526f4b620793d24127809fbb07a85a143",
+   "review": "r2 row D",
+   "verdict": "KEEP",
+   "defects": []
+  }
+ ],
+ "P1_06_t2_prompt_change": "still_prompt v01 sentence 'New camera angle, students visible behind.' replaced by a camera position + 'whole table in frame; no glass apparatus' sentence, targeting the r1 FIX only (prompts/P1_06_still_v02.txt)",
+ "P5_05a_companions_identity": {
+  "left": "Viewer's left (seated to the central doctor's right), facing right in three-quarter view: younger man (late 20s-30s) with fair/dark-blonde to light golden-brown wavy hair parted on his left and swept smoothly back over the ears; completely clean-shaven (bare cheeks, chin, and upper lip); dark charcoal-black 1840s frock coat over a dark grey-brown waistcoat, white high standing-collar shirt, and a dark/black knotted cravat (soft knot with tucked ends, not a bow tie); holds his small plain clear glass under his nose with his left hand while his right hand rests loosely closed on the table.",
+  "right": "Viewer's right (seated to the central doctor's left), facing left in three-quarter view: older man (50s-60s) with thick silver-grey wavy hair brushed back from a slightly high forehead, grey eyebrows, prominent curved nose, and bushy grey side-whiskers along the cheeks/jaw with a bare chin and clean-shaven upper lip; black 1840s frock coat over a dark waistcoat, white standing-collar shirt, and a neat black bow tie; holds his small plain clear glass under his nose with his right hand while his left hand rests flat on the table beside the brass oil lamp."
+ },
+ "P5_05b_refs": [
+  "J5668_recovery_step1_stills_v01/P5_04b_start_rec_t1.png 350389b3...",
+  "J7225_f01_f03_stills_v01/P5_05a_start_J7225_t1.png 693f99fc... (accepted r1)"
+ ],
+ "video_starts_for_lite": {
+  "P1:01": "21025d5b",
+  "P1:06": "f31dc0c1",
+  "P5:05a": "693f99fc",
+  "P5:05b": "e2939dbc"
+ }
+}

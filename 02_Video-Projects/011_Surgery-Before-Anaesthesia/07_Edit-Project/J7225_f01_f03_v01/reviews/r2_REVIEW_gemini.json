@@ -1,0 +1,22 @@
+{
+ "reviewer": "gemini",
+ "model": "Gemini",
+ "rows": [
+  {
+   "row": "B",
+   "verdict": "KEEP",
+   "identity_match": "Strong match to rowB_ref1: same surgeon with balding high forehead, curly grey hair, grey side-whiskers, distinctive profile nose, black frock coat, and dark neckline/collar edge (the front of his dark cravat is naturally hidden by the three-quarter rear angle, with no contradictory light cravat).",
+   "composition": "Genuinely new reverse three-quarter angle looking past the surgeon and a foreground wooden ledge up into the steeply tiered wooden lecture theatre packed with attentive students. The surgeon stands half-turned/three-quarter-turned toward the gallery with his right hand gesturing cleanly, and the wooden table with the exact matching brass instrument tray, cup, wooden box, and folded cloths sits beside him fully in frame with no half-cropped apparatus at the frame edge.",
+   "defects": [],
+   "notes": "Clean stylised 3D continuity, accurate lighting, coherent background students, 5 clean fingers on the gesturing hand, and zero text, borders, or artefacts. Minor non-blocking notes: the three-quarter rear angle obscures the front knot of his dark cravat, and his raised wrist creates a slight overlap tangent in front of one seated front-row student."
+  },
+  {
+   "row": "D",
+   "verdict": "KEEP",
+   "identity_match": "Exact match to rowD_ref1 and rowD_ref2 for both the room (patterned wallpaper, wainscoting, left door, framed portraits, twilight multi-pane window, lit brass oil lamp, three small glass bottles, evening lighting) and all three men: central doctor (dark wavy hair, dark side-whiskers, bare chin, black bow tie, black frock coat and waistcoat), fair clean-shaven younger man on the left (dark frock coat; dark cravat naturally hidden beneath his slumped chin on the table), and older silver-haired man on the right (grey side-whiskers, black bow tie, black frock coat and waistcoat).",
+   "composition": "Clearly reads as an unconscious collapse rather than an upright seated shot: the fair younger man is slumped face-down onto the table, the central doctor is slumped heavily sideways in his chair with head lolled and arms limp, and the older silver-haired man is tilted far back sliding down off his chair with his left arm dangling limply over the side; two small glasses lie tipped on the table with spilled liquid puddles while all three men remain clearly present and identifiable.",
+   "defects": [],
+   "notes": "Excellent room, lighting, and character continuity with clean hands, faces, and limbs and zero text, borders, or AI artefacts. Minor non-blocking notes: because the tabletop camera height matches rowD_ref2, the floor/rug itself is below frame (so the doctor is slumped steeply sideways in his chair rather than visibly on the floor, and the right man is sliding down off his chair toward a patterned seat/cushion edge at bottom right), one tipped glass shows cut-glass faceting at its base unlike the smooth tumblers in rowD_ref2, and the third glass is out of view."
+  }
+ ]
+}

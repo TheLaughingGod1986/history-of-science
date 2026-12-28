@@ -1,0 +1,98 @@
+{
+  "at_utc": "2026-12-27T09:35:27+00:00",
+  "attached_frame": {
+    "approved_sha256": "693f99fca7453ffd0884b168a06bc8a735c0ffe355a8019b3cb293d5600a556d",
+    "attached_size": [
+      1376,
+      768
+    ],
+    "attached_src": "https://flow.google.com/asb/AEOJRHcltB4Ze4hpyTTeIpNlfJ5umIgxND18K9G-KWD9sjnBGCFsY0N0oM1tPMjjHunun588ZoBncHGy51nRj9UOY7vrPwoV6k5cF2V95pTyXFrg_ARTxegnezTyg5DrTTCYbEDDERnQVPW-JCuJpUx80vs_c241SwgMOoXwB9zNtg=s1600-rw",
+    "end_empty": true,
+    "pixel_distance": 0.3408
+  },
+  "attempt": 1,
+  "balance_after": 7922,
+  "balance_before": 7927,
+  "batch": "F01-F03 t01",
+  "camera": "very slow push in",
+  "charge_id": "HOS:011:J7225:P5:05a:t01",
+  "chat_url": "https://flow.google.com/project/50cd9bba-f890-4aaa-b37d-b7129beda0d3/chat/6e76f242-2270-499d-a41e-977cec46e954",
+  "completed_at_utc": "2026-12-27T09:36:22+00:00",
+  "credits_debited": 5,
+  "credits_expected": 5,
+  "elapsed_s": 52.6,
+  "film": "011",
+  "harvest_method": "context_menu_720p_original",
+  "job": "J7225",
+  "kind": "video_clip",
+  "maker": "claudecode",
+  "outcome": "HARVESTED",
+  "parent_job": "J7225",
+  "part": "05",
+  "prompt": "Stylised 3D animated historical scene, painterly lighting, rich period wood, brass and glass textures. An evening dining room with patterned wallpaper and a lit brass oil lamp. Three men sit at the table, each holding a small glass beneath his nose and slowly breathing in; they blink and lean back slightly. Very slow push in. Preserve the supplied composition, faces and object identities throughout; no new objects or writing. Silent.",
+  "prompt_sha256": "5ba9537be8aa21b2a7c5a236ae757b8b326671c3173aa630bdac92645b85302d",
+  "provider_video_src": "https://flow.google.com/asb/AEOJRHdDs1gV355hJlofQ8WXl3xYrl1TITEMG7mWu8lf3umWYMDTIjvSBfQ4HaH5U8zSl0EuiH5Cxq-WEPK3xWu9qTEfXhHF4CKFDuXC7el1KzEF7iwKoQDX8D6UjQ67aEQscvM3kRcokpIn5BXXWyysQ4FQSWcajsKCOpbcNBFS",
+  "raw_bytes": 1786684,
+  "raw_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J7225_f01_f03_clips_v01/P5_05a_lite8s_t01_raw.mp4",
+  "raw_sha256": "07e87addcb42d3c6659ed7eaf417961151f15b13b74c95535192ea1be659395e",
+  "reservation_id": "HOS011_J7225_F01F03_VIDEO_T01_4",
+  "review_status": "PENDING_NON_MAKER_J5669_CHECK",
+  "route_ruling": "J7185 Chief ruling (27 Dec 2026), J7179 proposal v01 sha 4cc68f30, gate 3 video route",
+  "row_id": "P5:05a",
+  "start_still_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J7225_f01_f03_stills_v01/P5_05a_start_J7225_t1.png",
+  "start_still_sha256": "693f99fca7453ffd0884b168a06bc8a735c0ffe355a8019b3cb293d5600a556d",
+  "state_tag": "t01",
+  "step": "j7225_gate3_veo_lite",
+  "still_source": "J7225 still t1, Gemini r1 KEEP",
+  "suggested_filename": "Men_smelling_glasses_in_room_e02418c1.mp4",
+  "take": "t01",
+  "technical": {
+    "aspect_ratio": 1.7778,
+    "codec": "h264",
+    "decode_ok": true,
+    "duration_s": 8.0,
+    "height": 720,
+    "nb_frames_counted": 192,
+    "pix_fmt": "yuv420p",
+    "r_frame_rate": "24/1",
+    "raw_audio_streams": 1,
+    "silent_audio_streams": 0,
+    "silent_bytes": 1633838,
+    "silent_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J7225_f01_f03_clips_v01/P5_05a_lite8s_t01_silent.mp4",
+    "silent_sha256": "76fcbd229a01aef7cb345b82d74cdac07c8e5ca099d37557281f208fca06ca93",
+    "width": 1280
+  },
+  "tile_thumb_src": "https://flow.google.com/asb/AEOJRHdDs1gV355hJlofQ8WXl3xYrl1TITEMG7mWu8lf3umWYMDTIjvSBfQ4HaH5U8zSl0EuiH5Cxq-WEPK3xWu9qTEfXhHF4CKFDuXC7el1KzEF7iwKoQDX8D6UjQ67aEQscvM3kRcokpIn5BXXWyysQ4FQSWcajsKCOpbcNBFS",
+  "ui": {
+    "account_sha256": "81a01c9d841483f444008cd69e98b26019e032ed75b5e33e17409a76c6525ce9",
+    "aspects": [
+      "16:9"
+    ],
+    "balances": [
+      7927
+    ],
+    "create_count": 1,
+    "durations": [
+      "8s"
+    ],
+    "entitlement_read_at": "2026-12-27T09:35:25+00:00",
+    "host": "flow.google.com",
+    "model_choices": [
+      "Omni 1.2 Flash",
+      "Veo 3.1 - Lite"
+    ],
+    "models": [
+      "Veo 3.1 - Lite"
+    ],
+    "outputs": [
+      "x1"
+    ],
+    "pill": "Veo 3.1 - Lite crop_16_9 8s x1",
+    "prices": [
+      "Generating will use 5 credits"
+    ],
+    "ultra": true
+  },
+  "why": "First Lite take for P5:05a (final 395.58-401.56, source [0,5.98)); J7185 Chief ruling (27 Dec 2026), J7179 proposal v01 sha 4cc68f30, gate 3 video route",
+  "window": "final 395.58-401.56, source [0,5.98)"
+}

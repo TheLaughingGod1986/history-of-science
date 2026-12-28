@@ -1,0 +1,144 @@
+{
+  "job": "J7225",
+  "version": "v01",
+  "producer": "claudecode",
+  "self_accepted": false,
+  "ruling": "J7185 Chief (Codex acting) 27 Dec 2026, HOS PR 1363 8841e112: F01-F03 four Flow replacements, cap 40 credits",
+  "proposal": {
+    "path": "02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J7179_repair_proposal_v01/REPAIR_PROPOSAL_v01.json",
+    "sha256": "4cc68f30112e7808f94d8f9ba0242905babe4bba942809eb10dd89b8f80c5dda"
+  },
+  "base_plan": {
+    "path": "J5678_retime_v02/PICTURE_PLAN_v06b_j5678.json",
+    "sha256": "a0055f4be71aed8fffafc9694d997fee83bfc8ac0ecc1ab4405c2e077c0d147b",
+    "changed": false
+  },
+  "combined_with": "J7177_repairs_v07/BINDING_MANIFEST_v07.json (F04-F07, unchanged)",
+  "unchanged": "row order, in/out, durations, delta -13.92, both WAVs, 5/8/15/25/45 milestones, every other row binding, cue schedule v07, originals on the NAS",
+  "credits_spent": 20,
+  "credit_cap": 40,
+  "spend_gbp": 0,
+  "perception": "producer used still frames and tool measurements only; no motion or audio review claimed",
+  "bindings": [
+    {
+      "finding": "F01",
+      "row_id": "P1:01",
+      "timeline_s": [
+        0.0,
+        4.2
+      ],
+      "duration_s": 4.2,
+      "source_window_s": [
+        0.0,
+        4.2
+      ],
+      "old_path": "02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P1_05a_t01.mp4",
+      "old_sha256": "f26d00bd066741bf766575fd67410e914c31b7d59cbba477c7dd9b794f3d9313",
+      "new_path": "02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J7225_f01_f03_clips_v01/P1_01_lite8s_t01_silent.mp4",
+      "new_sha256": "dea32f7ec8697cbdf89e993532f539cf96d12e50a307bcfb52523c3e60c8b190",
+      "probe": {
+        "width": 1280,
+        "height": 720,
+        "fps_raw": "24/1",
+        "frames": 192,
+        "duration_s": 8.0,
+        "audio_streams": 0,
+        "bytes": 2628872
+      },
+      "frames_needed": 101,
+      "start_still_sha256": "21025d5b69cd00d1a99520c248c68d927a4d324de295fe183bb4da8321937120",
+      "duration_unchanged": true,
+      "review_status": "PENDING_NON_MAKER_J5669"
+    },
+    {
+      "finding": "F02",
+      "row_id": "P1:06",
+      "timeline_s": [
+        22.42,
+        30.28
+      ],
+      "duration_s": 7.86,
+      "source_window_s": [
+        0.0,
+        7.86
+      ],
+      "old_path": "02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/P1_03a_t01.mp4",
+      "old_sha256": "bf5fbf8a7a1538fd4f49286356fe25b98d48a79e19285364b6cf03f9ac86c1b7",
+      "new_path": "02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J7225_f01_f03_clips_v01/P1_06_lite8s_t02_silent.mp4",
+      "new_sha256": "225802bcc5e7bc863d874908e40506c6130a4bdbd111903d371955c53c35afc1",
+      "probe": {
+        "width": 1280,
+        "height": 720,
+        "fps_raw": "24/1",
+        "frames": 192,
+        "duration_s": 8.0,
+        "audio_streams": 0,
+        "bytes": 1597216
+      },
+      "frames_needed": 189,
+      "start_still_sha256": "f31dc0c16061de004e09ece8a593591a87986257539c5c29f3745303c08b6598",
+      "duration_unchanged": true,
+      "review_status": "PENDING_NON_MAKER_J5669"
+    },
+    {
+      "finding": "F03",
+      "row_id": "P5:05a",
+      "timeline_s": [
+        395.58,
+        401.56
+      ],
+      "duration_s": 5.98,
+      "source_window_s": [
+        0.0,
+        5.98
+      ],
+      "old_path": "02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_clips_v01/P5_05a_lite8s_t01_silent.mp4",
+      "old_sha256": "033dd381c5f79566b91a8200a89ad6ab96491a1c27f63c1b62daab07902146eb",
+      "new_path": "02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J7225_f01_f03_clips_v01/P5_05a_lite8s_t01_silent.mp4",
+      "new_sha256": "76fcbd229a01aef7cb345b82d74cdac07c8e5ca099d37557281f208fca06ca93",
+      "probe": {
+        "width": 1280,
+        "height": 720,
+        "fps_raw": "24/1",
+        "frames": 192,
+        "duration_s": 8.0,
+        "audio_streams": 0,
+        "bytes": 1633838
+      },
+      "frames_needed": 144,
+      "start_still_sha256": "693f99fca7453ffd0884b168a06bc8a735c0ffe355a8019b3cb293d5600a556d",
+      "duration_unchanged": true,
+      "review_status": "PENDING_NON_MAKER_J5669"
+    },
+    {
+      "finding": "F03",
+      "row_id": "P5:05b",
+      "timeline_s": [
+        401.56,
+        406.58
+      ],
+      "duration_s": 5.02,
+      "source_window_s": [
+        0.0,
+        5.02
+      ],
+      "old_path": "02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_clips_v01/P5_05b_lite8s_t01_silent.mp4",
+      "old_sha256": "e933016e47191b5f95dc272e3ff76ef76f4c734b22cbbf739d668ad0bc94620d",
+      "new_path": "02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J7225_f01_f03_clips_v01/P5_05b_lite8s_t01_silent.mp4",
+      "new_sha256": "6bdf74a62554559a7c03a48832d87b7f02706ac18bbb1ef60a1f7ab5039ec8ce",
+      "probe": {
+        "width": 1280,
+        "height": 720,
+        "fps_raw": "24/1",
+        "frames": 192,
+        "duration_s": 8.0,
+        "audio_streams": 0,
+        "bytes": 974408
+      },
+      "frames_needed": 120,
+      "start_still_sha256": "e2939dbcad256d6bf8d34c83bfd08b7526f4b620793d24127809fbb07a85a143",
+      "duration_unchanged": true,
+      "review_status": "PENDING_NON_MAKER_J5669"
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "at_utc": "2026-12-27T09:36:43+00:00",
+  "attached_frame": {
+    "approved_sha256": "e2939dbcad256d6bf8d34c83bfd08b7526f4b620793d24127809fbb07a85a143",
+    "attached_size": [
+      1376,
+      768
+    ],
+    "attached_src": "https://flow.google.com/asb/AEOJRHc3FWsYK6NZMd2sUiADe0hDqN9fAPymyb4to6zhjL5OafjLXJR2893nUuLWbqRXS822jLaNmoLVmWTr4DV87fFAMCj_OxUwURQ-Wq1wg9u_4iBQvCdvbOluNReQ17VtMnx2xEyrofZLOEMaReQzixnJbc_qoSok1TvUSGkW=s1600-rw",
+    "end_empty": true,
+    "pixel_distance": 0.3545
+  },
+  "attempt": 1,
+  "batch": "F01-F03 t01",
+  "camera": "slow gentle camera drift",
+  "charge_id": "HOS:011:J7225:P5:05b:t01",
+  "credits_expected": 5,
+  "film": "011",
+  "job": "J7225",
+  "kind": "video_clip",
+  "maker": "claudecode",
+  "parent_job": "J7225",
+  "part": "05",
+  "prompt": "Stylised 3D animated historical scene, painterly lighting, rich period wood, brass and glass textures. The same evening dining room. The three unconscious men finish slumping slowly to the floor and table and lie still; the lamp flame flickers softly. Slow gentle camera drift. Preserve the supplied composition, faces and object identities throughout; no new objects or writing. Silent.",
+  "prompt_sha256": "f6293e5c69840745ccd126eef070ff9da5cee4f6bc7b2ca0d144186fca97ddbd",
+  "reservation_id": "HOS011_J7225_F01F03_VIDEO_T01_4",
+  "route_ruling": "J7185 Chief ruling (27 Dec 2026), J7179 proposal v01 sha 4cc68f30, gate 3 video route",
+  "row_id": "P5:05b",
+  "start_still_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J7225_f01_f03_stills_v01/P5_05b_start_J7225_t1.png",
+  "start_still_sha256": "e2939dbcad256d6bf8d34c83bfd08b7526f4b620793d24127809fbb07a85a143",
+  "state_tag": "t01",
+  "step": "j7225_gate3_veo_lite",
+  "still_source": "J7225 still t1 (refs P5_04b + kept P5_05a 693f99fc), Gemini r2 KEEP",
+  "take": "t01",
+  "ui": {
+    "account_sha256": "81a01c9d841483f444008cd69e98b26019e032ed75b5e33e17409a76c6525ce9",
+    "aspects": [
+      "16:9"
+    ],
+    "balances": [
+      7922
+    ],
+    "create_count": 1,
+    "durations": [
+      "8s"
+    ],
+    "entitlement_read_at": "2026-12-27T09:36:42+00:00",
+    "host": "flow.google.com",
+    "model_choices": [
+      "Omni 1.2 Flash",
+      "Veo 3.1 - Lite"
+    ],
+    "models": [
+      "Veo 3.1 - Lite"
+    ],
+    "outputs": [
+      "x1"
+    ],
+    "pill": "Veo 3.1 - Lite crop_16_9 8s x1",
+    "prices": [
+      "Generating will use 5 credits"
+    ],
+    "ultra": true
+  },
+  "why": "First Lite take for P5:05b (final 401.56-406.58, source [0,5.02)); J7185 Chief ruling (27 Dec 2026), J7179 proposal v01 sha 4cc68f30, gate 3 video route",
+  "window": "final 401.56-406.58, source [0,5.02)"
+}

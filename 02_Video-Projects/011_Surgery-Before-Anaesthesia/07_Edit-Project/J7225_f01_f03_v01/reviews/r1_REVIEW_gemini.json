@@ -1,0 +1,37 @@
+{
+ "reviewer": "gemini",
+ "model": "Gemini (High)",
+ "rows": [
+  {
+   "row": "A",
+   "verdict": "KEEP",
+   "identity_match": "Strong match to both references. The young dentist has the same wavy black hair, jawline chinstrap beard with a clean-shaven upper lip, dark frock coat, white collar, and dark bow cravat; the young patient has the same wavy light-brown hair and open-collar off-white shirt with rolled sleeves, seated in the same dark wooden armchair with red seat and back upholstery. Even recurring background spectators from rowA_ref1 appear in the same seating sections.",
+   "composition": "Genuinely new high-angle gallery composition from the upper-left tiered seating looking diagonally down into the sunlit operating pit, framed by out-of-focus foreground spectators on the left and a standing rear-view spectator on the lower right. Preserves the exact sunlit tiered wooden operating theatre, multi-pane windows, warm light shafts, and stylised 3D house look.",
+   "defects": [],
+   "notes": "No text, numbers, plaques, labels, watermarks, UI, borders, malformed hands/faces, extra limbs, or obvious AI artefacts. At YouTube viewing size (desktop 720p/1080p or landscape mobile), the dentist, patient, and red-upholstered wooden chair occupy roughly a third of the frame height in a well-lit, uncluttered pit and remain clearly recognisable at a glance. The glass globe inhaler apparatus is small (~4-5% of frame width), but the warm light catching the amber sponges inside the clear globe against the dark wood panelling makes it legible as the round inhaler held to the patient's lips at desktop YouTube size (though fine mouthpiece/neck details are subtle on small phone screens without prior shot context)."
+  },
+  {
+   "row": "B",
+   "verdict": "FIX",
+   "identity_match": "Strong character match to rowB_ref1: same older surgeon with balding high forehead, curly grey side/back hair, grey side-whiskers, bare chin, clean-shaven upper lip, prominent nose, black double-breasted frock coat, white collar, and dark cravat. The wooden instrument table retains the exact brass cup, wooden box, instrument tray/mat, and folded cloths.",
+   "composition": "Fails the new camera angle requirement. Although the surgeon is turned toward the left tiers gesturing with his left hand and real students now populate the benches behind him, the camera position, height, and framing of the theatre are essentially locked to rowB_ref1\u2014the three windows, wall pilasters, curved bench perspective, and even the bottom-left wooden balustrade post sit in virtually identical screen positions.",
+   "defects": [
+    "Does not provide a genuinely new camera angle; reuses almost the exact straight-on background framing and perspective of rowB_ref1 (would read as a jarring jump-cut in edit).",
+    "Spatial continuity break and awkward edge crop: the small side table with the two-chamber glass ether inhaler (located in the left foreground to the left of the instrument table in rowB_ref1) has jumped to the far right edge of the frame where it is half-cropped off-screen despite the camera not crossing the axis."
+   ],
+   "notes": "No text, watermarks, borders, or malformed faces/extra limbs, and the populated student rows look cohesive and well-rendered in the house style (with one heavily backlit top-right student remaining near-silhouette). Regenerate from a genuinely distinct camera position (for example, an oblique angle from the side/front of the pit or slightly low three-quarter angle looking up past the surgeon and instrument table toward the steep rows of students) and either keep the inhaler table on the consistent side or frame it cleanly out of shot."
+  },
+  {
+   "row": "C",
+   "verdict": "KEEP",
+   "identity_match": "Exact match to rowC_ref1. The central doctor retains the identical face, dark wavy hair, dark side-whiskers, bare chin, clean-shaven upper lip, white upturned-collar shirt, black bow tie, dark waistcoat, and black frock coat. The room matches rowC_ref1 in every detail: patterned damask wallpaper, dark wood wainscoting, left panelled door, framed portrait on the left wall, framed painting on the right wall, multi-pane window with dusky blue twilight hills, and the same glowing brass oil lamp with warm evening lighting. The faceted glass bottle from rowC_ref1 also sits on the table alongside two additional small clear apothecary bottles.",
+   "composition": "Balanced, well-staged medium three-shot around the long dark wooden table, pulled back just enough from rowC_ref1 to comfortably frame the doctor seated between the two companions while keeping the exact room geography, window, and lamp lighting intact. All three men hold matching small plain slightly tapered clear glasses of clear liquid directly beneath their noses.",
+   "defects": [],
+   "notes": "Zero text, letters, numbers, plaques, labels, watermarks, UI, or borders. All six hands, faces, proportions, glassware, and table reflections are clean and anatomically sound with no AI artefacts.",
+   "companions": {
+    "left": "Viewer's left (seated to the central doctor's right), facing right in three-quarter view: younger man (late 20s-30s) with fair/dark-blonde to light golden-brown wavy hair parted on his left and swept smoothly back over the ears; completely clean-shaven (bare cheeks, chin, and upper lip); dark charcoal-black 1840s frock coat over a dark grey-brown waistcoat, white high standing-collar shirt, and a dark/black knotted cravat (soft knot with tucked ends, not a bow tie); holds his small plain clear glass under his nose with his left hand while his right hand rests loosely closed on the table.",
+    "right": "Viewer's right (seated to the central doctor's left), facing left in three-quarter view: older man (50s-60s) with thick silver-grey wavy hair brushed back from a slightly high forehead, grey eyebrows, prominent curved nose, and bushy grey side-whiskers along the cheeks/jaw with a bare chin and clean-shaven upper lip; black 1840s frock coat over a dark waistcoat, white standing-collar shirt, and a neat black bow tie; holds his small plain clear glass under his nose with his right hand while his left hand rests flat on the table beside the brass oil lamp."
+   }
+  }
+ ]
+}

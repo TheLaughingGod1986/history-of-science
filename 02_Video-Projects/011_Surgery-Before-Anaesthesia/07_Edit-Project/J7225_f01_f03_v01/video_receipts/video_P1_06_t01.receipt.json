@@ -1,0 +1,76 @@
+{
+  "at_utc": "2026-12-27T09:34:14+00:00",
+  "attached_frame": {
+    "approved_sha256": "f31dc0c16061de004e09ece8a593591a87986257539c5c29f3745303c08b6598",
+    "attached_size": [
+      1376,
+      768
+    ],
+    "attached_src": "https://flow.google.com/asb/AEOJRHfnGtwYlxMC8e7OZVR-hu4s2oHXWLAQRKEOyiao-PqF6dWJfafp4Vmjpj_Xyk3l7yrbZifoh1lz42fHYzjCZxKsa8Xu6lf8OVGdAMQ4LWPFLNi-iMDI-j18hvPl_CTzr6o9u2qdpWnmAcXZ_a_Uw8EO1sYKWhEmbeCLgQ5vHw=s1600-rw",
+    "end_empty": true,
+    "pixel_distance": 0.335
+  },
+  "attempt": 1,
+  "balance_after": 7927,
+  "balance_before": 7927,
+  "batch": "F01-F03 t01",
+  "camera": "slow gentle camera drift",
+  "charge_id": "HOS:011:J7225:P1:06:t01",
+  "chat_url": "https://flow.google.com/project/50cd9bba-f890-4aaa-b37d-b7129beda0d3/chat/7411696d-e12e-45db-b5ac-0427d5a6080a",
+  "completed_at_utc": "2026-12-27T09:35:06+00:00",
+  "credits_debited": 0,
+  "credits_expected": 5,
+  "elapsed_s": 49.4,
+  "error_tile_message": "warning Failed This result was blocked because it may include harmful content. Send feedback if you think this may be an error. You will be refunded for this generation. It may take several minutes for your refund to appear. Track status here refresh undo delete_forever",
+  "film": "011",
+  "job": "J7225",
+  "kind": "video_clip",
+  "maker": "claudecode",
+  "outcome": "FAILED_POLICY",
+  "parent_job": "J7225",
+  "part": "01",
+  "prompt": "Stylised 3D animated historical scene, painterly lighting, rich period wood, brass and glass textures. A steep wooden London lecture theatre full of seated students in dark coats. The balding surgeon with grey side-whiskers speaks calmly to the students, then turns slowly toward the wooden instrument tray on the table beside him. Students stay seated and still. Slow gentle camera drift. Preserve the supplied composition, faces and object identities throughout; no new objects or writing. Silent.",
+  "prompt_sha256": "68e4e5e1575826bd70491acd831498a14688f94ab70d8edba5a9f5afb14bc7fa",
+  "reservation_id": "HOS011_J7225_F01F03_VIDEO_T01_4",
+  "review_status": "PENDING_NON_MAKER_J5669_CHECK",
+  "route_ruling": "J7185 Chief ruling (27 Dec 2026), J7179 proposal v01 sha 4cc68f30, gate 3 video route",
+  "row_id": "P1:06",
+  "start_still_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J7225_f01_f03_stills_v01/P1_06_start_J7225_t2.png",
+  "start_still_sha256": "f31dc0c16061de004e09ece8a593591a87986257539c5c29f3745303c08b6598",
+  "state_tag": "t01",
+  "step": "j7225_gate3_veo_lite",
+  "still_source": "J7225 still t2, Gemini r2 KEEP (t1 FIX)",
+  "take": "t01",
+  "ui": {
+    "account_sha256": "81a01c9d841483f444008cd69e98b26019e032ed75b5e33e17409a76c6525ce9",
+    "aspects": [
+      "16:9"
+    ],
+    "balances": [
+      7927
+    ],
+    "create_count": 1,
+    "durations": [
+      "8s"
+    ],
+    "entitlement_read_at": "2026-12-27T09:34:13+00:00",
+    "host": "flow.google.com",
+    "model_choices": [
+      "Omni 1.2 Flash",
+      "Veo 3.1 - Lite"
+    ],
+    "models": [
+      "Veo 3.1 - Lite"
+    ],
+    "outputs": [
+      "x1"
+    ],
+    "pill": "Veo 3.1 - Lite crop_16_9 8s x1",
+    "prices": [
+      "Generating will use 5 credits"
+    ],
+    "ultra": true
+  },
+  "why": "First Lite take for P1:06 (final 22.42-30.28, source [0,7.86)); J7185 Chief ruling (27 Dec 2026), J7179 proposal v01 sha 4cc68f30, gate 3 video route",
+  "window": "final 22.42-30.28, source [0,7.86)"
+}
