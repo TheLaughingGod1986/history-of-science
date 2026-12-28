@@ -1,0 +1,10 @@
+# J7230: HOS 011 P4:07a without the 5.0 s colour flicker (v08)
+
+Maker: claudecode. Not self-accepted; J7231 (non-maker) watches it, J5669 accepts or not. GBP 0, 0 credits.
+
+- **Source:** the same v07 crop (`P4_07a_lite8s_t01_crop1080x608_v07_silent.mp4`, sha `019d04e9...`), native frames f0-f119 only (0-4.958 s). The flicker frames (f120 onward, 5.000 s) never enter the render.
+- **Edit:** slowed x5.35/4.95 (7.5% slower) with motion-compensated in-between frames (ffmpeg `minterpolate` mci/aobmc/bidir, scene-cut detection off) onto the 30 fps grid. Output: 161 frames for grid 9599-9760 (319.98-325.33 s). The last kept frame maps to source 4.935 s. No paint, freeze, crop change or generation. Script: `render_v08.sh`.
+- **NAS:** `04_Generated-Clips/J7177_repairs_v07/P4_07a_slow0p925_mci_v08_silent.mp4`, sha `e13d5503843ab5cf3f5745d40c139f605cc8728a23ab55522a3c35962527b579`, 1920x1080, 30/1, 161 frames, no audio, decodes clean.
+- **Frame check (every frame, `check_v08.py`):** 0 identical consecutive frames. The frame-to-frame change runs 2.17 to 3.77, median 2.98 (0.73x to 1.27x the median), so the push stays even with no stall or jump. The biggest mean-colour step is 0.78, the same level as the clean source (0.78). The flicker box (x1380-1410, y745-765) stays flat: max (r+b)/2-g between 1.5 and 15.5, jump at most 5. On v07 frames 0-128 the same script finds the old flicker (jump 29 in that measure, and 52 in r-g).
+- **Seen on stills (not a motion review):** a faint small dark speck sits on the desk edge near x1450 from about f150. It is already in the source at f113-f119, inside the span J7189 called clean, and its metric stays flat at about 10. The blue/red flash that starts at source f120 is absent. Strips: `evidence/ZOOM_v08_f150_160_deskbox.jpg` and `evidence/ZOOM_v07_f110_122_deskbox.jpg`. For J7231: check the interpolated frames for warping at the book and paper edges, which only a motion review can judge.
+- **Binding:** `BINDING_MANIFEST_v08.json` replaces only the v07 F05 entry. The timeline, voice, delta, labels, the cue schedule and the J7243 v02 rows are unchanged.
