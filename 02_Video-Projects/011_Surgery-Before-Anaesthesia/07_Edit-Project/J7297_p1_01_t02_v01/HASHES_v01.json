@@ -1,0 +1,70 @@
+{
+ "balance_after": 7927,
+ "balance_before": 7932,
+ "chat_url": "https://flow.google.com/project/50cd9bba-f890-4aaa-b37d-b7129beda0d3/chat/729f5d64-d3ca-4809-9557-77fb9f08b4c5",
+ "credits_debited": 5,
+ "job": "J7297",
+ "maker": "claudecode",
+ "nas_clips": {
+  "04_Generated-Clips/J7225_f01_f03_clips_v01/P1_01_lite8s_t01_silent.mp4": {
+   "bytes": 2628872,
+   "sha256": "dea32f7ec8697cbdf89e993532f539cf96d12e50a307bcfb52523c3e60c8b190"
+  },
+  "04_Generated-Clips/J7225_f01_f03_stills_v01/P1_01_start_J7225_t1.png": {
+   "bytes": 954860,
+   "sha256": "21025d5b69cd00d1a99520c248c68d927a4d324de295fe183bb4da8321937120"
+  },
+  "04_Generated-Clips/J7297_p1_01_t02_clips_v01/P1_01_lite8s_t02_raw.mp4": {
+   "bytes": 2437972,
+   "sha256": "1d18bc33bec5949048ace3e5ac1994b5caa19af2914a50a6fb00c2b2281fcf96"
+  },
+  "04_Generated-Clips/J7297_p1_01_t02_clips_v01/P1_01_lite8s_t02_silent.mp4": {
+   "bytes": 2285164,
+   "sha256": "6206278f82942a2f860eaab416226d7486abef2fbeca4e2a18de614a92e13e97"
+  }
+ },
+ "repo_files": {
+  "RECORD_v01.md": "491d452ad8123f84c202fdb4eba5ec84e7372deb43a203aeaf79683792e5b911",
+  "prompts/P1_01_video_v02.txt": "3b7f5668c014f1f9830eda23aad56b01f94d7227e446d5848a5a98d08dbeac2e",
+  "receipts/video_P1_01_t02.create.json": "3b61df456260a3c3c3f5a9fabafed1a140053d214ef52823355ae84ae7c73833",
+  "receipts/video_P1_01_t02.intent.json": "3078037ee4582bd351a50e36eb63ea582a1472dbe3041a673cee63f4b52d140c",
+  "receipts/video_P1_01_t02.receipt.json": "412d3abe474d73d9404c6b22a10dafe8362da3611a66683fe43a8548ce821d05",
+  "stills/globe_crops_t01_top_t02_bottom.jpg": "6f12c308d13303e2fc08b7d0b7a3c6ec946d8a04e60e719eee3ae4ac63de18dd",
+  "stills/side_by_side_t01_t02.jpg": "6e70ecf524653fc328f21c6c112c381e4b9875ea2e08cc6d2cab7ffcc36f9d14",
+  "stills/start_f0_f100_t02.jpg": "3f5b463d0d59ef0bfc68d295f7497b2697119e36a8dd0226d4175fb7957de54b",
+  "stills/t02_f100_globe_zoom.jpg": "5ef5dd439812ef1c35f2f1cfb6dcb592e5396f74bf501a4ed14a5fa6ae16b6dd",
+  "tools/precheck.py": "edc74275fcd4816dcbd157bf34a3b72f83c931a52c4b1269b9eaf622e5a8ff5c",
+  "tools/run_v01.log": "3e0e490816b90a4febd3ab59e6088ee038ebec13299f7e548bb7e77caffda42c",
+  "tools/video_j7297.py": "c4c58300dae2dc58e527b30537410391b5a0bd58ab1b22bb017a87404e2a536b"
+ },
+ "stills_full_png_desk": {
+  "t01_f000.png": "4482de290f29dd9498079cc57ce3464bdd263ecae26169d745cd2e8d2386c5e3",
+  "t01_f024.png": "e56262892d35f16619ea52ee566067b4ccb7b324759b3e4d9086b5fe422f47a0",
+  "t01_f048.png": "b1c316edc40082f532343122c0db659f096af0b21be5b8052091b7e181dd1939",
+  "t01_f072.png": "a4ffa8391eeca1efeb258ed2d1e0346d1a507403c83dc64103227fc2eb0fc66f",
+  "t01_f096.png": "8f1d8105a4b8a004aad1846e50b0c77c8187a6dcd80cf935aa4bfb9bb8b3f7e3",
+  "t01_f100.png": "050ba0e1f19e0ff59c6350b28ea3271c594e568232e67d57c35bb10efe518c53",
+  "t02_f000.png": "4cd2cdb0ea277a5e345c6552a56b2d4d0c5f28c3cf8251896b696b9d89a6b1cf",
+  "t02_f024.png": "3082183ef0e645c219818efd16dfbb039fa45e09a835ee446c65d45fb4cb366a",
+  "t02_f048.png": "82f7d0520f27c046f44027ad7bfe47d4e068122124a8a8f7011854ccc556cfac",
+  "t02_f072.png": "1ec8dc678d0fbb4cae37e95220a5908e4fc41431b7138ef97db95ab35e24fd8c",
+  "t02_f096.png": "5ff905f67c7d974ea401db62538cf5fdf4f9e67d4a4d3c20fff8128b2e1e241d",
+  "t02_f100.png": "4f64a5fe93af25346a9614405a22ba4d067ff6e1ff28883de732780f3beb56b5"
+ },
+ "technical": {
+  "aspect_ratio": 1.7778,
+  "codec": "h264",
+  "decode_ok": true,
+  "duration_s": 8.0,
+  "height": 720,
+  "nb_frames_counted": 192,
+  "pix_fmt": "yuv420p",
+  "r_frame_rate": "24/1",
+  "raw_audio_streams": 1,
+  "silent_audio_streams": 0,
+  "silent_bytes": 2285164,
+  "silent_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J7297_p1_01_t02_clips_v01/P1_01_lite8s_t02_silent.mp4",
+  "silent_sha256": "6206278f82942a2f860eaab416226d7486abef2fbeca4e2a18de614a92e13e97",
+  "width": 1280
+ }
+}

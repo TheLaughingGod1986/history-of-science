@@ -1,0 +1,68 @@
+{
+  "at_utc": "2026-12-28T09:48:37+00:00",
+  "attached_frame": {
+    "approved_sha256": "21025d5b69cd00d1a99520c248c68d927a4d324de295fe183bb4da8321937120",
+    "attached_size": [
+      1376,
+      768
+    ],
+    "attached_src": "https://flow.google.com/asb/AEOJRHcBINfylyJJohqho6yqccIBOLSKDdQbrXkk7frmy_UVvD5FxzKmEdoA4RzZMPsiAJF2moJmkoEyhjD3RVrA3g3MMRGY1nY-nnfqIq5YacOT7u0mNzlbdZrZVi2MZ0Pur9wKA5_eNdjJYoYX_HyhoR0f0gsiTE8Nyw=s1600-rw",
+    "end_empty": true,
+    "pixel_distance": 0.3502
+  },
+  "attempt": 2,
+  "batch": "J7297 single take P1:01",
+  "camera": "very slow push in",
+  "charge_id": "HOS:011:J7225:P1:01:t02",
+  "credits_expected": 5,
+  "fault_for_take2": null,
+  "film": "011",
+  "job": "J7297",
+  "kind": "video_clip",
+  "maker": "claudecode",
+  "parent_job": "J7225",
+  "part": "01",
+  "prompt": "Stylised 3D animated historical scene, painterly lighting, rich period wood, brass and glass textures. The sunlit tiered wooden operating theatre seen from the gallery. The dentist keeps the glass globe steady at the seated patient's lips; the patient's eyes slowly close; the watching doctors stay still with closed mouths. Very slow push in. Preserve the supplied composition, faces and object identities throughout; no new objects or writing. The air around the glass globe and the patient's face stays perfectly clear and still throughout. Silent.",
+  "prompt_sha256": "3b7f5668c014f1f9830eda23aad56b01f94d7227e446d5848a5a98d08dbeac2e",
+  "reservation_id": "HOS011_J7297_P1_01_T02",
+  "route_ruling": "J7297 Chief ruling (claude, 28 Dec 2026) on J7286 REPAIR.md F01: one Veo Lite 8 s take t02, 5 credits at most",
+  "row_id": "P1:01",
+  "start_still_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J7225_f01_f03_stills_v01/P1_01_start_J7225_t1.png",
+  "start_still_sha256": "21025d5b69cd00d1a99520c248c68d927a4d324de295fe183bb4da8321937120",
+  "state_tag": "t02",
+  "step": "j7297_p1_01_t02_veo_lite",
+  "still_source": "J7225 still t1, Gemini r1 KEEP (named in J7297 brief)",
+  "take": "t02",
+  "ui": {
+    "account_sha256": "81a01c9d841483f444008cd69e98b26019e032ed75b5e33e17409a76c6525ce9",
+    "aspects": [
+      "16:9"
+    ],
+    "balances": [
+      7932
+    ],
+    "create_count": 1,
+    "durations": [
+      "8s"
+    ],
+    "entitlement_read_at": "2026-12-28T09:48:36+00:00",
+    "host": "flow.google.com",
+    "model_choices": [
+      "Omni 1.2 Flash",
+      "Veo 3.1 - Lite"
+    ],
+    "models": [
+      "Veo 3.1 - Lite"
+    ],
+    "outputs": [
+      "x1"
+    ],
+    "pill": "Veo 3.1 - Lite crop_16_9 8s x1",
+    "prices": [
+      "Generating will use 5 credits"
+    ],
+    "ultra": true
+  },
+  "why": "J7297 single take t02 for P1:01 after J7286 F01 named t01 fault (plume from ~1 s); J7297 Chief ruling (claude, 28 Dec 2026) on J7286 REPAIR.md F01: one Veo Lite 8 s take t02, 5 credits at most",
+  "window": "final 0.00-4.20, source [0,4.20)"
+}
