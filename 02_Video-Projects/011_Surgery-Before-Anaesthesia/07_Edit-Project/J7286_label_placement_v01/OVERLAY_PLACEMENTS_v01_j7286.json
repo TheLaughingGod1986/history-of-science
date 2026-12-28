@@ -1,0 +1,98 @@
+{
+ "job": "J7286",
+ "version": "v01",
+ "base_schedule": "J7177_repairs_v07/OVERLAY_CUE_SCHEDULE_v07_j7177.json",
+ "base_review": "J5669_review_v02 at 0c7eddb9 (F08)",
+ "rule": "Per-cue placement override for kind=label external overlays only. Text, in_s/out_s, font (R.FONT 64 px, index 1), colour, shadow and one-label-at-a-time unchanged. All other cues keep the default top-centre y=104 placement from build_retimed_package_v02.draw_external_overlay.",
+ "placement_fields": "align l|r|c = x is left edge / right edge / centre of text; y = top of text draw origin, 1920x1080 frame",
+ "assembly_note": "The assembly renderer must honour this override (render_label_placements_v01.draw_label_at); the base draw_external_overlay ignores placement. Not yet wired into any production renderer.",
+ "spend_gbp": 0,
+ "credits_used": 0,
+ "cues": [
+  {
+   "tag": "SPEED",
+   "text": "SPEED",
+   "in_s": 21.66,
+   "out_s": 23.26,
+   "placement": {
+    "align": "r",
+    "x": 1800,
+    "y": 930
+   },
+   "row_ids": [
+    "P1:05",
+    "P1:06"
+   ]
+  },
+  {
+   "tag": "16Oct",
+   "text": "16 October 1846",
+   "in_s": 212.76,
+   "out_s": 214.76,
+   "placement": {
+    "align": "l",
+    "x": 90,
+    "y": 104
+   },
+   "row_ids": [
+    "P3:06a"
+   ]
+  },
+  {
+   "tag": "Amonth",
+   "text": "A month after",
+   "in_s": 284.68,
+   "out_s": 286.68,
+   "placement": {
+    "align": "r",
+    "x": 1870,
+    "y": 104
+   },
+   "row_ids": [
+    "P4:04a"
+   ]
+  },
+  {
+   "tag": "Edin",
+   "text": "Next year, Edinburgh",
+   "in_s": 389.12,
+   "out_s": 391.12,
+   "placement": {
+    "align": "l",
+    "x": 90,
+    "y": 900
+   },
+   "row_ids": [
+    "P5:04b"
+   ]
+  },
+  {
+   "tag": "1853",
+   "text": "1853",
+   "in_s": 413.98,
+   "out_s": 415.71,
+   "placement": {
+    "align": "l",
+    "x": 100,
+    "y": 930
+   },
+   "row_ids": [
+    "P5:06b"
+   ]
+  },
+  {
+   "tag": "ANAES",
+   "text": "ANAESTHETIST",
+   "in_s": 463.56,
+   "out_s": 465.56,
+   "placement": {
+    "align": "r",
+    "x": 985,
+    "y": 112
+   },
+   "row_ids": [
+    "P5:11a"
+   ]
+  }
+ ]
+}
