@@ -1,0 +1,130 @@
+{
+  "rule": {
+    "low_detail": "FAIL: luma std < 13.44 and edge density < 0.0259 (absolute floor); WARN: luma std < 18.0 or edge density < film p5",
+    "split_panel": "full-height/width seam or gutter",
+    "split_panel_gutter": "gutter counts only with edge density >= 0.01 in the 10% band on both sides",
+    "near_black": "mean < 28.0 or p95 < 50.0",
+    "noise": "grain std > 6 over structure std < 12, and the 8x-downscaled frame under the low-detail floor (std < 13.44 and edge density < 0.0259)",
+    "jitter": "centre-patch phase correlation: reversal against trend or > 0.35 px off trend"
+  },
+  "low_detail_floor": {
+    "std": 13.44,
+    "edge": 0.0259,
+    "calibration": {
+      "video": "025_MarsRobot_full_rough_v02d.mp4",
+      "factor": 1.2,
+      "frames": [
+        {
+          "source": "PIA22223.jpg",
+          "t": 201.0,
+          "std": 12.1,
+          "edge": 0.0223
+        },
+        {
+          "source": "PIA22223.jpg",
+          "t": 216.3,
+          "std": 11.2,
+          "edge": 0.0216
+        },
+        {
+          "source": "PIA22929.jpg",
+          "t": 297.4,
+          "std": 26.54,
+          "edge": 0.5735
+        }
+      ]
+    }
+  },
+  "video": "/Volumes/MiniWork/scratch/J7319/out/strip_0_14p2_v01.mp4",
+  "edge_floor": 0.0444,
+  "verdict": "PASS",
+  "failed": [],
+  "warn": [
+    {
+      "row": "P1:02",
+      "cut": 2,
+      "t": 7.3,
+      "source": "P1_02_cg_promise_v01.mp4",
+      "why": [
+        "low detail: edge density 0.0438 < film p5 0.0444"
+      ]
+    }
+  ],
+  "reviewed_ok": [],
+  "rows": [
+    {
+      "cut": 0,
+      "row": "P1:01 shot 1",
+      "source": "P1_01_lite8s_t02_silent.mp4",
+      "t": 0.75,
+      "std": 53.23,
+      "mean": 77.09,
+      "p95": 183.0,
+      "edge": 0.0788,
+      "hf": 8.41,
+      "lf": 49.36,
+      "std8": 50.92,
+      "edge8": 0.3361,
+      "seams": [],
+      "video": true,
+      "fail": [],
+      "warn": []
+    },
+    {
+      "cut": 1,
+      "row": "P1:01 shot 2",
+      "source": "P1_01_lite8s_t02_silent.mp4",
+      "t": 2.85,
+      "std": 53.2,
+      "mean": 83.82,
+      "p95": 210.0,
+      "edge": 0.0475,
+      "hf": 6.1,
+      "lf": 50.7,
+      "std8": 51.73,
+      "edge8": 0.2381,
+      "seams": [],
+      "video": true,
+      "fail": [],
+      "warn": []
+    },
+    {
+      "cut": 2,
+      "row": "P1:02",
+      "source": "P1_02_cg_promise_v01.mp4",
+      "t": 7.3,
+      "std": 69.47,
+      "mean": 108.47,
+      "p95": 192.0,
+      "edge": 0.0438,
+      "hf": 8.84,
+      "lf": 67.16,
+      "std8": 68.24,
+      "edge8": 0.0889,
+      "seams": [],
+      "video": true,
+      "fail": [],
+      "warn": [
+        "low detail: edge density 0.0438 < film p5 0.0444"
+      ]
+    },
+    {
+      "cut": 3,
+      "row": "P1:03",
+      "source": "P1_01b_t01.mp4",
+      "t": 12.3,
+      "std": 57.53,
+      "mean": 75.17,
+      "p95": 209.0,
+      "edge": 0.0512,
+      "hf": 7.85,
+      "lf": 53.83,
+      "std8": 55.47,
+      "edge8": 0.273,
+      "seams": [],
+      "video": true,
+      "fail": [],
+      "warn": []
+    }
+  ]
+}
