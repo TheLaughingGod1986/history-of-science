@@ -1,6 +1,6 @@
 {
   "job": "J4644",
-  "status": "DETACHED_PICTURE_RENDER_IN_PROGRESS",
+  "status": "RENDER_STOPPED_ON_SOURCE_FRAME_SHORTFALL",
   "inputs_verified": 89,
   "opening_sha256": "afd8cdabfd23f794bc5e8628a37e354582280f5d86c0ca6aef1d2500061b67e6",
   "derivative_narration": {
@@ -137,5 +137,53 @@
     }
   ],
   "final_film_gates": "NOT_RUN",
-  "final_film_approval": false
+  "final_film_approval": false,
+  "shortfalls": [
+    {
+      "row_id": "P2:01_card_p02",
+      "needed_frames": 90,
+      "available_frames_at_30fps": 89,
+      "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J5662_graphics_v05b/P2_01_card_p02.mp4",
+      "sha256": "0cf0e444a8bc5813953382f6f656bd44cd33f36f0843216b02831ccf012a5a07",
+      "timeline_s": [
+        72.88,
+        75.85
+      ]
+    },
+    {
+      "row_id": "P3:05b",
+      "needed_frames": 240,
+      "available_frames_at_30fps": 239,
+      "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J2563_archive_composites_v07/P3_05b.mp4",
+      "sha256": "8e7d00fd31de74424e0d60ae77664cba68e6d8cc3e72437fe681c2ecda4cfb37",
+      "timeline_s": [
+        204.78,
+        212.76
+      ]
+    },
+    {
+      "row_id": "P3:09a_arch_ether_dome_1847",
+      "needed_frames": 165,
+      "available_frames_at_30fps": 164,
+      "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J5842_archive_composites_v10c/P3_09a_arch_ether_dome_1847.mp4",
+      "sha256": "036d9eab0169f1422349f3ee2b94b4f53a51461f4afc4930d2d2a1220ba0f98b",
+      "timeline_s": [
+        244.58,
+        250.05
+      ]
+    },
+    {
+      "row_id": "P5:09b_cg_safety_stadium",
+      "needed_frames": 218,
+      "available_frames_at_30fps": 217,
+      "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J2563_free_graphics_v03/P5_09b_cg_safety_stadium.mp4",
+      "sha256": "cbc5c24f54a042005d9257eb4bd803cc7c6952c905c54887e624e16c7572f82f",
+      "timeline_s": [
+        444.58,
+        451.82
+      ]
+    }
+  ],
+  "completed_rows": 16,
+  "render_exit": 1
 }

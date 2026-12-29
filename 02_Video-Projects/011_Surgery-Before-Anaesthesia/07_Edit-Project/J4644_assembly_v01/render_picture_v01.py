@@ -64,7 +64,8 @@ def prepare():
   return {'row_id':r['row_id'],'sha256':got,'path':r['media']['path']}
  with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool:verified=list(pool.map(check,rows))
  vo=plan['vo_derivative'];assert sha(pathlib.Path(vo['path']))==vo['sha256']
- result={'job':'J4644','status':'PICTURE_AND_NARRATION_INTERMEDIATES_ONLY','fps':FPS,'output_frames':rows[-1]['end_frame'],'duration_s':rows[-1]['end_frame']/FPS,'nominal_end_s':521.38,'rows':rows,'external_overlays':cues,'vo_derivative':vo,'verified_inputs':verified,'limitations':['No music or SFX yet; no final-film gates or independent review','Opening title composite still needs explicit review; no invented title card added','Original locked WAV unchanged','No motion or listening judgment by this renderer']}
+ shortfalls=[{'row_id':r['row_id'],'needed':r['output_frames'],'available':round(r['actual_frames']/r['actual_fps']*FPS)} for r in rows if r['output_frames']>round(r['actual_frames']/r['actual_fps']*FPS)]
+ result={'source_frame_shortfalls':shortfalls,'job':'J4644','status':'PICTURE_AND_NARRATION_INTERMEDIATES_ONLY','fps':FPS,'output_frames':rows[-1]['end_frame'],'duration_s':rows[-1]['end_frame']/FPS,'nominal_end_s':521.38,'rows':rows,'external_overlays':cues,'vo_derivative':vo,'verified_inputs':verified,'limitations':['No music or SFX yet; no final-film gates or independent review','Opening title composite still needs explicit review; no invented title card added','Original locked WAV unchanged','No motion or listening judgment by this renderer']}
  write(OUT/'ASSEMBLY_PLAN_v01.json',result)
  return result
 
@@ -95,7 +96,10 @@ def render_row(item):
 def main():
  parser=argparse.ArgumentParser();parser.add_argument('--preflight',action='store_true');parser.add_argument('--limit',type=int);args=parser.parse_args()
  plan=prepare();print('VERIFIED 89 picture sources, accepted opening, derivative narration and six placement overrides',flush=True)
- if args.preflight:return
+ if args.preflight:
+  print(json.dumps({'source_frame_shortfalls':plan['source_frame_shortfalls']}),flush=True)
+  return
+ assert not plan['source_frame_shortfalls'],plan['source_frame_shortfalls']
  rows=plan['rows'][:args.limit] if args.limit else plan['rows']
  with concurrent.futures.ThreadPoolExecutor(max_workers=2) as pool:receipts=list(pool.map(render_row,[(i,r,plan['external_overlays']) for i,r in enumerate(rows)]))
  write(OUT/'RENDER_RECEIPTS_v01.json',receipts)

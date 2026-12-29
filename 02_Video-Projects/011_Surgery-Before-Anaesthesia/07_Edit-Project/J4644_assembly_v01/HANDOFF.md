@@ -8,6 +8,10 @@ The first test exposed stale replacement-media frame-rate metadata in the resolv
 
 Frame boundaries use round(absolute_seconds * 30), preserving the accepted row mapping without cumulative per-row rounding. Nominal extent is 521.38 seconds; the final video grid has 15,641 frames, 521.366667 seconds. Original WAV is unchanged; accepted 518.80-second derivative is muxed into a clearly labelled narration-only intermediate after the silent picture completes.
 
+## Render stopped: source frame shortfalls
+
+The detached run exited 1 at P2:01_card_p02 (89 frames available, 90 required). No render remains running. Fourteen rows have successful receipts. A complete source-capacity audit identifies four shortfalls: P2:01_card_p02 89/90, P3:05b 239/240, P3:09a_arch_ether_dome_1847 164/165, P5:09b_cg_safety_stadium 217/218. Each is one output frame (33 ms). These are duration/grid discrepancies, not hash failures. Never freeze, stretch or silently move the accepted boundaries. Next continuation must resolve the exact source/grid bindings or re-render the affected own graphics/archive composites under the existing rules, then rerun preflight. CHECKPOINT_v01.json carries paths, hashes and windows.
+
 ## Detached continuation
 
 - Worktree: /Volumes/MiniWork/scratch/J4644-codex-wt
@@ -18,7 +22,7 @@ Frame boundaries use round(absolute_seconds * 30), preserving the accepted row m
 - Media, per-row receipts and complete bound plan: /Volumes/MiniWork/scratch/J4644-picture-v01
 - Executable: /Users/benjaminoats/_desk/venv-graphics/bin/python
 
-Read the marker before running anything. Missing marker means the render remains active: do not start another copy. A nonzero marker means inspect the failure before resuming the same renderer. Existing rows are reused only when their receipt fingerprint, current renderer/input plan and output SHA-256 agree.
+Read the marker before running anything. This run has marker 1; the tmux session has ended. On future attempts a missing marker means the render remains active: do not start another copy. A nonzero marker means inspect the failure before resuming the same renderer. Existing rows are reused only when their receipt fingerprint, current renderer/input plan and output SHA-256 agree.
 
 Successful completion writes OUTPUTS_v01.json, hos011_picture_v01_SILENT_INTERMEDIATE.mp4 and hos011_picture_vo_v01_INCOMPLETE.mp4. These are intermediate copies, never watch masters. No music exists in the film's 05_Music directory. No music or SFX was generated during this run. No final-film gate was run or waived.
 
