@@ -3,7 +3,7 @@
   "title": "Evolution: The Letter That Forced Darwin to Publish",
   "air": "2026-12-31",
   "ready_by": "2026-12-13",
-  "summary": "Approved by Ben, uploaded and scheduled for Thu 31 Dec 18:00 London. Studio finishing is done. Only the rival-film check two days before is left.",
+  "summary": "Approved by Ben, uploaded and scheduled for Thu 31 Dec 18:00 London. Studio finishing is done. The rival-film check two days before is green.",
   "stages": {
     "topic": {
       "state": "done",
@@ -99,11 +99,11 @@
       "note": " Ben approved exact cut v02 through J6319 at 2026-12-22T17:40:52.829Z; approval is complete."
     },
     "scheduled": {
-      "state": "doing",
+      "state": "done",
       "due": "2026-12-29",
-      "waiting": "rival-film check on 29 December (J6771), then release on 31 December",
+      "waiting": "",
       "owner": "Chief",
-      "note": "J6719 upload bJkyjRru668; J6769 22:35Z hard reload confirms processed, Private + 31 Dec 18:00 UTC, AI Yes, not Made for Kids, exact description and tag strings. POST_UPLOAD_RECORD_v01.json preserves immutable upload receipt. J6769 runs 2-3 (22 Dec 23:03-23:45Z): end screen, cards 5:10 + 7:00, series playlist, en-GB script SRT serving (ASR kept), Premiere off, Paid No; API private + 31 Dec 18:00Z after each save. Chief (claude, 24 Dec 2026): Studio finishing (J6769) is accepted on these read-backs. Rival-film checks J6975 (24 Dec) and J6771 (29 Dec); thumbnail test check J6774 and pinned question J6776 follow the release.",
+      "note": "J6719 upload bJkyjRru668; J6769 22:35Z hard reload confirms processed, Private + 31 Dec 18:00 UTC, AI Yes, not Made for Kids, exact description and tag strings. POST_UPLOAD_RECORD_v01.json preserves immutable upload receipt. J6769 runs 2-3 (22 Dec 23:03-23:45Z): end screen, cards 5:10 + 7:00, series playlist, en-GB script SRT serving (ASR kept), Premiere off, Paid No; API private + 31 Dec 18:00Z after each save. Chief (claude, 24 Dec 2026): Studio finishing (J6769) is accepted on these read-backs. Rival-film checks J6975 (24 Dec) and J6771 (29 Dec); thumbnail test check J6774 and pinned question J6776 follow the release. Chief (claude, 29 Dec): rival-film check J6771 green (1 video in 7 days, no big channel); the 31 December 18:00 London slot stands. J7333 reads the listing on launch morning.",
       "underway": false
     }
   },
