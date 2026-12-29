@@ -1,3 +1,5 @@
+Current continuation: see HANDOFF_v02.md (four frame-count repairs completed; detached v02 render). The v01 stop below is historical.
+
 # J4644 — actual picture assembly, 29 December 2026
 
 Codex covering. This is an unfinished assembly checkpoint, not final picture PASS, UAT, or publication permission.

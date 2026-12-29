@@ -7,7 +7,7 @@ from PIL import Image, ImageDraw, ImageFont
 HERE=pathlib.Path(__file__).resolve().parent
 EDIT=HERE.parent
 NAS=pathlib.Path('/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia')
-OUT=pathlib.Path('/Volumes/MiniWork/scratch/J4644-picture-v01')
+OUT=pathlib.Path('/Volumes/MiniWork/scratch/J4644-picture-v02')
 FPS=30
 
 def sha(p):
@@ -32,6 +32,12 @@ def prepare():
  rows=plan['rows'];assert len(rows)==89
  opening=NAS/'07_Edit-Project/J7319_opening_v01/P1_01_opening_two_shot_v01.mp4'
  rows[0]['media']={**rows[0]['media'],'path':str(opening),'sha256':'afd8cdabfd23f794bc5e8628a37e354582280f5d86c0ca6aef1d2500061b67e6','source_window_s':[0,4.2],'fps':30,'frames':126}
+ repairs=json.loads((HERE/'FRAME_REPAIRS_v02.json').read_text())
+ for fix in repairs['rows']:
+  hits=[r for r in rows if r['row_id']==fix['row_id']];assert len(hits)==1
+  r=hits[0]
+  assert fix['frames']==round(r['out_s']*FPS)-round(r['in_s']*FPS)
+  r['media']={**r['media'],'path':fix['path'],'sha256':fix['sha256'],'frames':fix['frames'],'fps':30}
  assert round(rows[-1]['out_s'],2)==521.38
  for i,r in enumerate(rows):
   assert i==0 or abs(rows[i-1]['out_s']-r['in_s'])<1e-6

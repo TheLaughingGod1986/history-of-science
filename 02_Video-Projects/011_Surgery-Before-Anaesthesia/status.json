@@ -3,7 +3,7 @@
   "title": "Anesthesia: The Day Surgery Stopped Hurting",
   "air": "2027-02-11",
   "ready_by": "2026-12-06",
-  "summary": "J5669 independent stills/tools review of published v06b returns FIX: opening and Simpson continuity, monument architecture, one used-frame artifact and two caption placements. File hashes, retime and unchanged narration tail verified. J4643/J4644 remain held; no picture PASS.",
+  "summary": "J4644 assembly in progress from accepted J5669 v02-v04 inputs: 89 rows, J7319 opening and J7286 label placements. Four own composites re-rendered for exact absolute frame counts; final gates and independent review remain.",
   "stages": {
     "topic": {
       "state": "done",
@@ -67,12 +67,18 @@
       "steps_unit": "rows accepted (26 free + 4 pilot KEEP; 63 remaining built PENDING_REVIEW)"
     },
     "edit": {
-      "state": "todo",
+      "state": "doing",
       "due": "2026-12-12",
-      "note": "J4636 retains J2659 timing, locked VO and source overrides; dedicated closing plate; final render must contain no slates.",
+      "note": "J4644: preserve accepted 518.80s derivative narration and 521.38s endpoint. Original sources unchanged; exact-grid repairs are separately versioned and require final review.",
       "owner": "codex",
-      "underway": false,
-      "waiting": "J5669 v01 returns FIX. J4643 and J4644 remain held until a repaired set receives independent acceptance and Chief release."
+      "underway": true,
+      "since": "2026-12-29",
+      "steps": [
+        1,
+        3
+      ],
+      "steps_unit": "assembly steps",
+      "left": "picture render, sound, gates and independent review"
     },
     "thumbnails": {
       "state": "todo",
@@ -91,5 +97,5 @@
     }
   },
   "claims": [],
-  "next": "Air moved Thu 24 Dec -> Thu 11 Feb 2027 18:00 London, provisional (Chief claude, 18 Dec 2026): picture is still 'doing' with 32 of 38 scene windows needing new pictures (J5668 parked), anchor stills still in review (J5717/J5729/J6044/J6046) and the guarded generation adapter awaiting review (J6160), so the Tue 22 Dec watch deadline cannot be met. 11 Feb is the first Thursday after the dated January films and 010 (4 Feb); it is revisited once the picture is accepted. Not uploaded; nothing on YouTube changes; no 011 Shorts are scheduled. 24 Dec gets no History of Science long unless a Passed cut is ready (no placeholders). Earlier: Air moved Thu 17 Dec -> Thu 24 Dec 18:00 London (Chief claude, 13 Dec 19:50Z): 32 of 38 scene windows still need new pictures (J5668), with stills, reviews (J5720, J5669), retime (J5678), review (J4643) and build (J4644) still to come, so the 15 Dec 18:00 watch deadline set on 9 Dec cannot be met. Cut to Ben's watch by Tue 22 Dec 18:00. Not uploaded; nothing on YouTube changes. Lane checks at 17 Dec (7 days) and 22 Dec (2 days)."
+  "next": "Complete J4644 corrected-picture render, sound stems and final gates; checksum-copy master and obtain independent final review/scores before Ben watch. Existing provisional air date unchanged; no upload or scheduling."
 }
