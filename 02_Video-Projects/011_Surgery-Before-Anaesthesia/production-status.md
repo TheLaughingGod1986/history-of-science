@@ -412,3 +412,11 @@ ALL CHECKS PASS
 ```
 
 The final two lines are film-specific repository/episode checks, not a film-stage PASS. Follow HANDOFF_v03.md for detached v03 logs and marker, unresolved title presentation, full combined cues/rights review, NAS copy, independent motion/sound review and both scores, then Ben's watch. No upload, scheduling or dates changed.
+
+### J4644 final gate records reconciled, 29 December 2026 — Claude Code (J7349)
+
+Assembly built: `hos011_master_v05_CANDIDATE.mp4`, SHA-256 `cb0543d998bd9d0d6983ef4c247a835252b596bd1f5015bfe94e44979fead334`, unchanged by the reruns; NAS receipt `07_Edit-Project/J4644_assembly_v01/v05_checks/SAFETY_COPY_v05.json`.
+
+The first-pass `v05_checks/GATE_EXITS_v05.json` (picture_qa 1, polish_gate 1, nine reviewed_ok rows) is kept as history. The final record is `v05_checks/FINAL_GATES_v05.json`: picture_qa and polish_gate were rerun on the same master and cuts with `REVIEWED_OK_v05.json` (13 Chief J7334 rows, SHA-256 `d6bf9d13…`). Both exited 0 (taken from the Codex session's command logs). picture_qa PASS: 0 of 89 failed, 89 warnings. polish_gate PASS: 0 of 89 failed, 6 warnings. sfx_level, music_gate and check_all exited 0 in the first pass; they were not rerun because no media changed.
+
+Outstanding: the independent J7334 motion and audio review of master_v05 (not the obsolete master_v01), including the four repaired rows at full size and moving, then both scores. No stage PASS. Not ready for Ben's watch. No upload, schedule or spend.

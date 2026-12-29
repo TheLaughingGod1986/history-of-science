@@ -3,7 +3,7 @@
   "title": "Anesthesia: The Day Surgery Stopped Hurting",
   "air": "2027-02-11",
   "ready_by": "2026-12-06",
-  "summary": "J4644 assembly in progress from accepted J5669 v02-v04 inputs: 89 rows, J7319 opening and J7286 label placements. Four own composites re-rendered for exact absolute frame counts; final gates and independent review remain.",
+  "summary": "J4644 assembly built: master_v05 candidate (89 rows, SHA-256 cb0543d9…) from accepted J5669 v02-v04 inputs, J7319 opening and J7286 labels. Mechanical gates passed (picture_qa and polish_gate reruns exit 0; sfx_level, music_gate and check_all exit 0 from the first pass; see J4644_assembly_v01/v05_checks/FINAL_GATES_v05.json). Outstanding: independent J7334 motion/audio review of master_v05 and both scores. Not approved; not ready for Ben's watch.",
   "stages": {
     "topic": {
       "state": "done",
@@ -69,16 +69,16 @@
     "edit": {
       "state": "doing",
       "due": "2026-12-12",
-      "note": "J4644: preserve accepted 518.80s derivative narration and 521.38s endpoint. Original sources unchanged; exact-grid repairs are separately versioned and require final review.",
+      "note": "J4644 master_v05 candidate built and NAS-copied (v05_checks/SAFETY_COPY_v05.json); mechanical reruns passed against the unchanged master with REVIEWED_OK_v05.json (13 Chief J7334 rows): v05_checks/FINAL_GATES_v05.json. First-pass GATE_EXITS_v05.json kept as history. Preserves accepted 518.80s narration and 521.38s endpoint; original sources unchanged.",
       "owner": "codex",
       "underway": true,
       "since": "2026-12-29",
       "steps": [
-        1,
+        2,
         3
       ],
       "steps_unit": "assembly steps",
-      "left": "picture render, sound, gates and independent review"
+      "left": "independent J7334 motion/audio review of master_v05 and both scores"
     },
     "thumbnails": {
       "state": "todo",
