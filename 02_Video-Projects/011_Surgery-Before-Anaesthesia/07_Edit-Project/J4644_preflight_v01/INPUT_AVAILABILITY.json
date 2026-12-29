@@ -1,0 +1,27 @@
+{
+  "job": "J4644",
+  "status": "preflight only; assembly unfinished",
+  "plan_rows": 89,
+  "paths_checked": 90,
+  "missing": [],
+  "opening_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J7319_opening_v01/P1_01_opening_two_shot_v01.mp4",
+  "opening_sha256": "afd8cdabfd23f794bc5e8628a37e354582280f5d86c0ca6aef1d2500061b67e6",
+  "derivative": {
+    "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/02_Voiceover/J5678/hos_011_vo_v02_j5678.wav",
+    "sha256": "abb6d94bf8ac8755418b96290a7883f84dfb815885046d8297431e6040c7fbad",
+    "duration_s": 518.8,
+    "film_end_s": 521.38,
+    "end_card_hold_s": 2.58,
+    "original_vo_sha256": "d873f1d0c9158087fd61ce0b9f53de985055d778cd58b8df70c67c0701300ae2",
+    "accepted_take02_sha256": "c75ed10af4fd3e480ed797142fb034be160414623c2ad6fcf4587c2f53728204",
+    "downstream_tail_pcm_sha256": "12a4bb119b4f7e4bfea837ea662ebfb01ef81e587a1c1973a7f85bcec78dd5e4"
+  },
+  "remaining": [
+    "Integrate all subsequent accepted bindings and 89-row frame mapping",
+    "Assemble picture with draw_label_at and opening title check",
+    "Mix existing own music and period SFX with stems",
+    "Run all final-film gates and independent review and scores",
+    "Checksum master copy and stage Ben motion/sound watch"
+  ],
+  "final_pass": false
+}
