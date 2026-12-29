@@ -1,0 +1,42 @@
+{
+  "status": "CANDIDATE_NOT_APPROVED",
+  "gates": {
+    "sfx_level": 0,
+    "picture_qa": 1,
+    "polish_gate": 1,
+    "music_gate": 0,
+    "check_all": 0
+  },
+  "files": [
+    {
+      "file": "hos011_master_v05_CANDIDATE.mp4",
+      "sha256": "cb0543d998bd9d0d6983ef4c247a835252b596bd1f5015bfe94e44979fead334",
+      "nas_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J4644_assembly_v01/master_v05/hos011_master_v05_CANDIDATE.mp4"
+    },
+    {
+      "file": "hos011_picture_v05_SILENT_INTERMEDIATE.mp4",
+      "sha256": "15bf7cc2daee12b7542f9369bdc9bae0bf2fa9e3c33b812afdd5f11ff59a3877",
+      "nas_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J4644_assembly_v01/master_v05/hos011_picture_v05_SILENT_INTERMEDIATE.mp4"
+    },
+    {
+      "file": "cuts.json",
+      "sha256": "08d532e36f241a4af87ebfaa6e2cdd8bf5f678ff7be233fc55eec17f43107f70",
+      "nas_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J4644_assembly_v01/master_v05/cuts.json"
+    },
+    {
+      "file": "BUILD_v05.json",
+      "sha256": "fab22954422d0656c3821e7644f1a42dce9a788ae6f598e713ed6be057bef40b",
+      "nas_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J4644_assembly_v01/master_v05/BUILD_v05.json"
+    },
+    {
+      "file": "GATE_EXITS_v05.json",
+      "sha256": "3bedfa27ee39afa6863e80a2afb1b6084b3e31f3fae85af177f51ae96c7fda99",
+      "nas_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J4644_assembly_v01/master_v05/GATE_EXITS_v05.json"
+    },
+    {
+      "file": "REVIEWED_OK_v05.json",
+      "sha256": "f660eec05403ac4dccf8b9c2c824c8fbbb34fb71e243ec2be6ca8875b63c4f90",
+      "nas_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J4644_assembly_v01/master_v05/REVIEWED_OK_v05.json"
+    }
+  ]
+}

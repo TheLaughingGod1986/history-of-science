@@ -1,0 +1,57 @@
+{
+  "job": "J4644",
+  "status": "CANDIDATE_NOT_APPROVED",
+  "repairs": {},
+  "new_media": {
+    "48": {
+      "path": "/Volumes/MiniWork/scratch/J4644-v05/media/P4_03a_arch_letheon_patent_hardcut_v05.mp4",
+      "sha256": "e304667350a34461adc688965f515e6500d07888cddcc3443d78e057e6568153"
+    },
+    "59": {
+      "path": "/Volumes/MiniWork/scratch/J4644-v05/media/P4_08b_arch_ether_monument_reframe_v05.mp4",
+      "sha256": "bda898da3a71e85eacdddcdc74adf5c3a05c6454422ca9cd40bfecf7cfd38af3"
+    },
+    "77": {
+      "path": "/Volumes/MiniWork/scratch/J4644-graphics-v04/P5_09b_cg_safety_stadium.mp4",
+      "sha256": "f0134d374bf3056b0a31a7cfef06e4520ab9451c7bbe4915d266a5ee4a3e5a48"
+    },
+    "87": {
+      "path": "/Volumes/MiniWork/scratch/J4644-graphics-v04/P5_16a.mp4",
+      "sha256": "c81ec2a00c33eb5f1af6ddcca073bd0e96fd2b9f2e74dd0f0f3656e582149a43"
+    }
+  },
+  "grain_rows": [
+    {
+      "row": 52,
+      "row_id": "P4:04c_cg_anesthesia_etymology",
+      "brown_share": 0.993
+    },
+    {
+      "row": 77,
+      "row_id": "P5:09b_cg_safety_stadium",
+      "brown_share": 0.997
+    },
+    {
+      "row": 81,
+      "row_id": "P5:12a_cg_anesthetist_monitor",
+      "brown_share": 0.99
+    },
+    {
+      "row": 87,
+      "row_id": "P5:16a",
+      "brown_share": 0.995
+    },
+    {
+      "row": 89,
+      "row_id": "P5:17_cream_end_card",
+      "brown_share": 0.991
+    }
+  ],
+  "grain_filter": "noise=c0s=4:c0f=t+u",
+  "mix": {
+    "path": "/Volumes/MiniWork/scratch/J4644-sound-v03/hos011_mix_v01.wav",
+    "sha256": "f38a980a96e428a52a91aef3fef16e016ac4b7086cfa0d46ba15bebd5d1cbf28"
+  },
+  "silent_sha256": "15bf7cc2daee12b7542f9369bdc9bae0bf2fa9e3c33b812afdd5f11ff59a3877",
+  "candidate_sha256": "cb0543d998bd9d0d6983ef4c247a835252b596bd1f5015bfe94e44979fead334"
+}

@@ -1,0 +1,117 @@
+{
+  "job": "J4644",
+  "scope": "Original code sampled at n/30; one additional drawing sample per row; no freeze, interpolation or changed film boundary",
+  "runs": [
+    {
+      "script": "render_graphics_repairs_v05.py",
+      "original_script_sha256": "baa6f3cf196529399b7967fcb1ee39216f0e6687bda37bda72b20b1800a89112",
+      "patched_script_sha256": "917f99a776f1f6e59549a3b46e79b75e5dc50bc50ce302cdb78c52ba1e239297",
+      "changes": [
+        [
+          "if rid not in SELECTED:",
+          "if rid != 'P2:01_card_p02':"
+        ],
+        [
+          "frames = round(row[\"duration_s\"] * FPS)",
+          "frames = 90"
+        ],
+        [
+          "assert abs(q_err) <= 1 / 60 + 1e-5",
+          "assert abs(q_err) <= 1 / 30 + 1e-5"
+        ],
+        [
+          "(HERE / \"GRAPHICS_REPAIRS_MANIFEST_v05.json\").write_text",
+          "(args.out / \"SOURCE_MANIFEST_COPY.json\").write_text"
+        ]
+      ]
+    },
+    {
+      "script": "render_free_graphics_v02.py",
+      "original_script_sha256": "e33abfd551255dc47c4a022eac1953ecb9b90105c0c8e7af0de7bacd57c09752",
+      "patched_script_sha256": "7179594fa78c0b05b7e97dd46859a72702b7f7d4c487fefe1a4cb67f1b8645e0",
+      "changes": [
+        [
+          "if row['row_id'] not in SELECTED:continue",
+          "if row['row_id'] != 'P5:09b_cg_safety_stadium':continue"
+        ],
+        [
+          "frames=round(row['duration_s']*FPS)",
+          "frames=218"
+        ],
+        [
+          "assert abs(record['quantization_error_s'])<=1/60+.00001",
+          "assert abs(record['quantization_error_s'])<=1/30+.00001"
+        ]
+      ]
+    },
+    {
+      "script": "render_archive_checkpoint_v07.py",
+      "original_script_sha256": "02c9f2d908be15a0da4b482dfedee40126cb6844a0fc0607c83e75df663960b3",
+      "patched_script_sha256": "16d7c3452b0b7912bae7cde337de5ae87f8bae890c0016a1ccc8c4c2c330fa11",
+      "changes": [
+        [
+          "if r['row_id'] not in SELECTED:continue",
+          "if r['row_id'] != 'P3:05b':continue"
+        ],
+        [
+          "frames=round(r['duration_s']*30)",
+          "frames=240"
+        ],
+        [
+          "assert abs(float(v['duration'])-r['duration_s'])<1/60+.00001",
+          "assert abs(float(v['duration'])-r['duration_s'])<1/30+.00001"
+        ]
+      ]
+    },
+    {
+      "script": "render_archive_repairs_v10c.py",
+      "original_script_sha256": "f318a9834a5b31e16964802e43c6691c49ac8bb7248616eab9301ce442743adc",
+      "patched_script_sha256": "8c306b5ee439576cf635baad96c2edd9303f3ef4fde7ef756d9903a1204d09d9",
+      "changes": [
+        [
+          "frames = round(row[\"duration_s\"] * FPS)",
+          "frames = 165"
+        ],
+        [
+          "assert abs(q_err) <= 1 / 60 + 1e-5",
+          "assert abs(q_err) <= 1 / 30 + 1e-5"
+        ],
+        [
+          "(HERE / \"ARCHIVE_COMPOSITES_v10c.json\").write_text",
+          "(args.out / \"SOURCE_MANIFEST_COPY.json\").write_text"
+        ]
+      ]
+    }
+  ],
+  "rows": [
+    {
+      "row_id": "P2:01_card_p02",
+      "path": "/Volumes/MiniWork/scratch/J4644-frame-repairs-v02/chapter/P2_01_card_p02.mp4",
+      "sha256": "ce4eaff29b4c764ca880508f8c79a1b00fee0e43bb282ece9ae785e96393437c",
+      "frames": 90,
+      "status": "mechanically_verified_requires_final_review"
+    },
+    {
+      "row_id": "P3:05b",
+      "path": "/Volumes/MiniWork/scratch/J4644-frame-repairs-v02/inhaler/P3_05b.mp4",
+      "sha256": "a38c48b2cdbaf8ab0093f1ed634d9b21bdd6b175e2503039dcac52f2016627b2",
+      "frames": 240,
+      "status": "mechanically_verified_requires_final_review"
+    },
+    {
+      "row_id": "P3:09a_arch_ether_dome_1847",
+      "path": "/Volumes/MiniWork/scratch/J4644-frame-repairs-v02/ether-dome/P3_09a_arch_ether_dome_1847.mp4",
+      "sha256": "510efcc1d493795fca8ea1946d1e73238401b35bb7817439bd6fcd6d50c8ddf7",
+      "frames": 165,
+      "status": "mechanically_verified_requires_final_review"
+    },
+    {
+      "row_id": "P5:09b_cg_safety_stadium",
+      "path": "/Volumes/MiniWork/scratch/J4644-frame-repairs-v02/stadium/P5_09b_cg_safety_stadium.mp4",
+      "sha256": "9dbd2a2cc4b6ec238d050885ccc4c93cd6aa4a13dbf4dbbd7efd70268e5e03e0",
+      "frames": 218,
+      "status": "mechanically_verified_requires_final_review"
+    }
+  ],
+  "final_approval": false
+}

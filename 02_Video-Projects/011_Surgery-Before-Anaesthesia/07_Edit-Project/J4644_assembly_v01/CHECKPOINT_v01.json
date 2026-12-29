@@ -1,0 +1,189 @@
+{
+  "job": "J4644",
+  "status": "RENDER_STOPPED_ON_SOURCE_FRAME_SHORTFALL",
+  "inputs_verified": 89,
+  "opening_sha256": "afd8cdabfd23f794bc5e8628a37e354582280f5d86c0ca6aef1d2500061b67e6",
+  "derivative_narration": {
+    "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/02_Voiceover/J5678/hos_011_vo_v02_j5678.wav",
+    "sha256": "abb6d94bf8ac8755418b96290a7883f84dfb815885046d8297431e6040c7fbad",
+    "duration_s": 518.8,
+    "film_end_s": 521.38,
+    "end_card_hold_s": 2.58,
+    "original_vo_sha256": "d873f1d0c9158087fd61ce0b9f53de985055d778cd58b8df70c67c0701300ae2",
+    "accepted_take02_sha256": "c75ed10af4fd3e480ed797142fb034be160414623c2ad6fcf4587c2f53728204",
+    "downstream_tail_pcm_sha256": "12a4bb119b4f7e4bfea837ea662ebfb01ef81e587a1c1973a7f85bcec78dd5e4"
+  },
+  "output_frames": 15641,
+  "duration_s": 521.3666666666667,
+  "overrides": [
+    {
+      "text": "SPEED",
+      "in_s": 21.66,
+      "out_s": 23.26,
+      "placement": {
+        "align": "r",
+        "x": 1800,
+        "y": 930
+      }
+    },
+    {
+      "text": "16 October 1846",
+      "in_s": 212.76,
+      "out_s": 214.76,
+      "placement": {
+        "align": "l",
+        "x": 90,
+        "y": 104
+      }
+    },
+    {
+      "text": "A month after",
+      "in_s": 284.68,
+      "out_s": 286.68,
+      "placement": {
+        "align": "r",
+        "x": 1870,
+        "y": 104
+      }
+    },
+    {
+      "text": "Next year, Edinburgh",
+      "in_s": 389.12,
+      "out_s": 391.12,
+      "placement": {
+        "align": "l",
+        "x": 90,
+        "y": 900
+      }
+    },
+    {
+      "text": "1853",
+      "in_s": 413.98,
+      "out_s": 415.71,
+      "placement": {
+        "align": "l",
+        "x": 100,
+        "y": 930
+      }
+    },
+    {
+      "text": "ANAESTHETIST",
+      "in_s": 463.56,
+      "out_s": 465.56,
+      "placement": {
+        "align": "r",
+        "x": 985,
+        "y": 112
+      }
+    }
+  ],
+  "initial_six_row_receipts": [
+    {
+      "row_id": "P1:01",
+      "fingerprint": "707c7f9ac64910739579b22355e3f34b7f9e8caa9b3133492a116d0d2cf1e74c",
+      "frames": 126,
+      "sha256": "49b96e5e319c539dbbd8c058733cd8773a8820a7147b2401d7cfadc80450302c",
+      "path": "/Volumes/MiniWork/scratch/J4644-picture-v01/00_P1_01.mp4",
+      "cue_texts": []
+    },
+    {
+      "row_id": "P1:02_cg_promise",
+      "fingerprint": "c63272c69e009ae56c3144fd51b3b11ca309b80dd6d5cd01b547509ac81d5976",
+      "frames": 186,
+      "sha256": "daf584865ed8fc8b4a92b6894c2b0bbc8cb17f152eb87d20a67b97ceeb0212b2",
+      "path": "/Volumes/MiniWork/scratch/J4644-picture-v01/01_P1_02_cg_promise.mp4",
+      "cue_texts": []
+    },
+    {
+      "row_id": "P1:03",
+      "fingerprint": "39bd2ed42b9721206696e99e9bf385c4560fe8006ea231887f2805ddf5e509c7",
+      "frames": 114,
+      "sha256": "494624b32e39d993b807910f7a270079d1a817d70b2139c4d69cfb26b3bd72d4",
+      "path": "/Volumes/MiniWork/scratch/J4644-picture-v01/02_P1_03.mp4",
+      "cue_texts": [
+        "Before 1846"
+      ]
+    },
+    {
+      "row_id": "P1:04",
+      "fingerprint": "84d0977cbd65c0adf7ad40a36036c959e32e027a8c1b0707f47969561e5e529c",
+      "frames": 138,
+      "sha256": "403b75d84be1d7843a8c394ec7402140e51253cfa22a9782882e85ee2e2c2335",
+      "path": "/Volumes/MiniWork/scratch/J4644-picture-v01/03_P1_04.mp4",
+      "cue_texts": [
+        "AWAKE"
+      ]
+    },
+    {
+      "row_id": "P1:05",
+      "fingerprint": "19e6e355bba08dc5a6091e52803a5349b30c9190c31ae877c360d531260561ff",
+      "frames": 109,
+      "sha256": "b8e0cc6326c65f08862aa530de3412093fb3789348f4df5a01911ce4393895f4",
+      "path": "/Volumes/MiniWork/scratch/J4644-picture-v01/04_P1_05.mp4",
+      "cue_texts": [
+        "SPEED"
+      ]
+    },
+    {
+      "row_id": "P1:06",
+      "fingerprint": "4cdbcbfbfbfacaf06baa7e5e51ac115459bd57df0d7b37e6b6c1bd8d0c689196",
+      "frames": 235,
+      "sha256": "21ba565ba3f5e4f4e62a31d3ed5a2f6fa27bafc0e289de9fa055983dbd8d1fce",
+      "path": "/Volumes/MiniWork/scratch/J4644-picture-v01/05_P1_06.mp4",
+      "cue_texts": [
+        "SPEED",
+        "Robert Liston (1794\u20131847) \u2014 London surgeon"
+      ]
+    }
+  ],
+  "final_film_gates": "NOT_RUN",
+  "final_film_approval": false,
+  "shortfalls": [
+    {
+      "row_id": "P2:01_card_p02",
+      "needed_frames": 90,
+      "available_frames_at_30fps": 89,
+      "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J5662_graphics_v05b/P2_01_card_p02.mp4",
+      "sha256": "0cf0e444a8bc5813953382f6f656bd44cd33f36f0843216b02831ccf012a5a07",
+      "timeline_s": [
+        72.88,
+        75.85
+      ]
+    },
+    {
+      "row_id": "P3:05b",
+      "needed_frames": 240,
+      "available_frames_at_30fps": 239,
+      "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J2563_archive_composites_v07/P3_05b.mp4",
+      "sha256": "8e7d00fd31de74424e0d60ae77664cba68e6d8cc3e72437fe681c2ecda4cfb37",
+      "timeline_s": [
+        204.78,
+        212.76
+      ]
+    },
+    {
+      "row_id": "P3:09a_arch_ether_dome_1847",
+      "needed_frames": 165,
+      "available_frames_at_30fps": 164,
+      "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J5842_archive_composites_v10c/P3_09a_arch_ether_dome_1847.mp4",
+      "sha256": "036d9eab0169f1422349f3ee2b94b4f53a51461f4afc4930d2d2a1220ba0f98b",
+      "timeline_s": [
+        244.58,
+        250.05
+      ]
+    },
+    {
+      "row_id": "P5:09b_cg_safety_stadium",
+      "needed_frames": 218,
+      "available_frames_at_30fps": 217,
+      "path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J2563_free_graphics_v03/P5_09b_cg_safety_stadium.mp4",
+      "sha256": "cbc5c24f54a042005d9257eb4bd803cc7c6952c905c54887e624e16c7572f82f",
+      "timeline_s": [
+        444.58,
+        451.82
+      ]
+    }
+  ],
+  "completed_rows": 16,
+  "render_exit": 1
+}

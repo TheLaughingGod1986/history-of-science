@@ -1,0 +1,71 @@
+{
+  "record": "J4644 v05 final mechanical gate summary (J7349, Claude Code worker, 29 Dec 2026)",
+  "status": "CANDIDATE_NOT_APPROVED",
+  "supersedes_for_reading": "v05_checks/GATE_EXITS_v05.json (first-pass exits, kept unchanged as history)",
+  "master": {
+    "file": "hos011_master_v05_CANDIDATE.mp4",
+    "sha256": "cb0543d998bd9d0d6983ef4c247a835252b596bd1f5015bfe94e44979fead334",
+    "nas_receipt": "v05_checks/SAFETY_COPY_v05.json",
+    "rerun_changed_media": false
+  },
+  "reviewed_ok": {
+    "file": "REVIEWED_OK_v05.json",
+    "sha256": "d6bf9d139b7617a924713e6e5820f5ca788c3beff0553365246da3a422939438",
+    "rows": 13,
+    "authority": "Chief rulings J7334 (nine first-pass rows plus rows 48, 59, 77, 87)"
+  },
+  "first_pass": {
+    "source": "build_v05.py run, logged in the J4644-v05 build log; recorded in GATE_EXITS_v05.json",
+    "reviewed_ok_rows": 9,
+    "exits": {
+      "sfx_level": 0,
+      "picture_qa": 1,
+      "polish_gate": 1,
+      "music_gate": 0,
+      "check_all": 0
+    }
+  },
+  "final_rerun": {
+    "picture_qa": {
+      "exit": 0,
+      "completed_utc": "2026-12-29T15:31:15Z",
+      "report": "v05_checks/PICTURE_QA_rerun.md",
+      "report_sha256": "d48571420fa1d3deea9166c00e4a7a6130bc0401906233c0a2da17d1fcb90ff1",
+      "verdict": "PASS",
+      "failed": 0,
+      "warn": 89,
+      "stdout_last_line": "picture QA PASS: 0 of 89 cuts fail, 89 to look at"
+    },
+    "polish_gate": {
+      "exit": 0,
+      "completed_utc": "2026-12-29T15:31:05Z",
+      "report": "v05_checks/polish_gate_rerun.json",
+      "report_sha256": "701520b1f365944aad37f96f3519dcadd246e176170d752680397c17898b72c6",
+      "verdict": "PASS",
+      "failed": 0,
+      "warn": 6,
+      "reviewed_ok_applied": 13,
+      "stdout_last_line": "polish gate PASS: 0 of 89 rows failed, 6 to look at"
+    },
+    "exit_evidence": "Codex session rollout of 29 Dec 2026 (CommandExecution end events, exit_code 0 for both commands, run against the unchanged master and cuts.json with this reviewed_ok file). No separate shell log file was written for the reruns."
+  },
+  "not_rerun": {
+    "sfx_level": 0,
+    "music_gate": 0,
+    "check_all": 0,
+    "note": "unchanged first-pass results; audio and media were not changed between passes"
+  },
+  "final_mechanical_exits": {
+    "sfx_level": 0,
+    "picture_qa": 0,
+    "polish_gate": 0,
+    "music_gate": 0,
+    "check_all": 0
+  },
+  "outstanding": [
+    "J7334 independent motion and audio review of master_v05 (not obsolete master_v01), including the four repaired rows full size and moving",
+    "both scores",
+    "Ben's watch only after those"
+  ],
+  "not_claimed": "No stage PASS, no film approval, no Ben-watch readiness, no upload or schedule."
+}
