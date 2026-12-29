@@ -30,3 +30,15 @@ Repository check_all (before final handoff addition) exited 0, exact terminal li
     ALL CHECKS PASS
 
 Python compilation and git diff --check pass. Full local code-check log: /Volumes/MiniWork/scratch/J4644-code-checks-v03.log. These are repository checks, not final-film acceptance. Disk under 20 GB triggered detached J4644-disk-offload; its log/marker are under <HOME>/_desk/logs. All new build scratch remains on MiniWork.
+
+## Final checkpoint of this session
+
+v02 gates completed: sfx_level exit 1 (music breaches at 1:46.7, 7:37.6, 8:23.7; SFX themselves pass), picture_qa exit 1, polish_gate exit 1 (13 image flags), music_gate exit 0, film-specific check_all exit 0 including episode check. Exact logs/JSON are under sound_v02_checks. Music measured tempo about 109.1 BPM versus brief 58–76, a listening warning, not a uniqueness failure. SFX warns 4 detected hits over 8.7 minutes despite 24 scheduled hits; independent listening must decide audibility and fit.
+
+v03 lowers the score 5 dB, to -45 dBFS RMS before the unchanged final fade; reruns mixing and the checks. New live tmux J4644-sound-v03, log <HOME>/_desk/logs/J4644-sound-v03.log, marker <HOME>/_desk/logs/J4644-sound-v03.done, outputs /Volumes/MiniWork/scratch/J4644-sound-v03. Do not use the v02 marker to infer v03 completion. The score-level fix is pending its new measurement. No visual flag has been waived or repaired.
+
+v02 safety copy failed on NAS folder creation permission, before any candidate copied. A directly authorized mkdir succeeded, but detached tmux children may still lack write permission. If v03 copy fails too, copy its finished candidate/stems with an explicitly authorized direct rsync and verify hashes. Do not call it NAS-safe until SAFETY_COPY exists and verifies. v03 has not been watched or accepted.
+
+Git push of 86051878 was refused by automatic approval review: external destination/data egress not considered authorized. No retry or indirect publication. Keep working locally until the assembly job is actually finished; only then use the exact publish-via-Claude-Code hold. PR #1379 remains draft and does not contain this session's commits yet.
+
+Scratch-offload detached run failed opening <HOME>/.nas_offload.lock due to permission; it freed no space. System disk remains about 15 GB free. MiniWork builds remain separate.

@@ -69,7 +69,7 @@ def main():
    n=round(3*SR);part[-n:]*=np.linspace(1,0,n,dtype=np.float32)[:,None]
   at=round(lo*SR);n=min(len(part),len(bed)-at);bed[at:at+n]+=part[:n]
  # Under narration: restrained RMS and final fade; full-runtime, no loops or gaps.
- bed*=10**(-40/20)/float(np.sqrt(np.mean(bed.astype(np.float64)**2)))
+ bed*=10**(-45/20)/float(np.sqrt(np.mean(bed.astype(np.float64)**2)))
  n=round(2.58*SR);bed[-n:]*=np.linspace(1,0,n,dtype=np.float32)[:,None]
  bedpath=music/'hos011_original_score_v01.wav';wav(bedpath,bed)
  dump(music/'hos011_original_score_v01_plan.json',{'prompt':prompt,'source':'own deterministic synthesis','seed':4644,'runtime_s':END,'parts':retime['music_chapter_crossfades'],'bpm':bpms,'sha256':sha(bedpath)})

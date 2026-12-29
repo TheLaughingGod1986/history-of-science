@@ -1,0 +1,14 @@
+{
+  "verdict": "FAIL",
+  "vo_integrated": -19.5,
+  "sfx_integrated": -48.8,
+  "hits": 4,
+  "fails": [
+    "bed: music within 10 LU of the VO at 1:46.7 for 0.3 s",
+    "bed: music within 10 LU of the VO at 7:37.6 for 0.3 s",
+    "bed: music within 10 LU of the VO at 8:23.7 for 0.3 s"
+  ],
+  "warns": [
+    "present: 4 hits in 8.7 min (fewer than 1 a minute)"
+  ]
+}

@@ -396,3 +396,19 @@ Script score: **90.8/100** · PASS
 -- gate:episode: PASS
 ALL CHECKS PASS
 ```
+
+
+### J4644 sound-build checkpoint, 29 December 2026 — Codex
+
+Accepted picture v02 completed (89 rows / 15,641 frames); own score and house SFX created, separate stems retained. Final candidate is NOT approved. Exact mechanical results in 07_Edit-Project/J4644_assembly_v01/sound_v02_checks:
+
+```text
+sfx_level: FAIL (3 brief music/VO level breaches; corrected build v03 running)
+picture_qa: FAIL (13 flagged cuts)
+polish_gate: FAIL
+music gate PASS: hos011_original_score_v01.wav, 521.4 s, about 109.1 BPM, brief Pace: 58-76 BPM
+-- gate:episode: PASS
+ALL CHECKS PASS
+```
+
+The final two lines are film-specific repository/episode checks, not a film-stage PASS. Follow HANDOFF_v03.md for detached v03 logs and marker, unresolved title presentation, full combined cues/rights review, NAS copy, independent motion/sound review and both scores, then Ben's watch. No upload, scheduling or dates changed.
