@@ -19,10 +19,10 @@ The detached run exited 1 at P2:01_card_p02 (89 frames available, 90 required). 
 - Worktree: /Volumes/MiniWork/scratch/J4644-codex-wt
 - Branch: codex/J4644-final-assembly
 - tmux: J4644-picture-v01
-- Log: /Users/benjaminoats/_desk/logs/J4644-picture-v01.log
-- Exit marker: /Users/benjaminoats/_desk/logs/J4644-picture-v01.done
+- Log: <HOME>/_desk/logs/J4644-picture-v01.log
+- Exit marker: <HOME>/_desk/logs/J4644-picture-v01.done
 - Media, per-row receipts and complete bound plan: /Volumes/MiniWork/scratch/J4644-picture-v01
-- Executable: /Users/benjaminoats/_desk/venv-graphics/bin/python
+- Executable: <HOME>/_desk/venv-graphics/bin/python
 
 Read the marker before running anything. This run has marker 1; the tmux session has ended. On future attempts a missing marker means the render remains active: do not start another copy. A nonzero marker means inspect the failure before resuming the same renderer. Existing rows are reused only when their receipt fingerprint, current renderer/input plan and output SHA-256 agree.
 

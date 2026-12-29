@@ -17,8 +17,8 @@ Repository checks: status_board.py --check reports 37 status files and BOARD.jso
 
 - Worktree /Volumes/MiniWork/scratch/J4644-codex-wt; branch codex/J4644-final-assembly; HOS PR #1379.
 - tmux J4644-picture-v02
-- Log /Users/benjaminoats/_desk/logs/J4644-picture-v02.log
-- Exit marker /Users/benjaminoats/_desk/logs/J4644-picture-v02.done
+- Log <HOME>/_desk/logs/J4644-picture-v02.log
+- Exit marker <HOME>/_desk/logs/J4644-picture-v02.done
 - Outputs /Volumes/MiniWork/scratch/J4644-picture-v02
 - Repair media /Volumes/MiniWork/scratch/J4644-frame-repairs-v02
 
