@@ -31,3 +31,13 @@ Only the flag kinds named in the review are covered (split panel, or low detail/
 - Marker 0 means every gate passed and the copy is verified. Marker 2 means the copy was made but a gate failed: read each log. Any other value: read the traceback.
 
 The candidate is not approved. Next comes the independent watch and listen with both scores (J7334, not the builder), then Ben's watch.
+
+## Result (run ended 2 = copy made, two gates fail)
+
+GATE_EXITS_v05: sfx_level 0, picture_qa 1, polish_gate 1, music_gate 0, check_all 0 ("ALL CHECKS PASS"). The nine reviewed_ok rows passed on the ruling. Evidence is in `v05_checks/`.
+Candidate SHA-256 cb0543d998bd… (full hash in v05_checks/SAFETY_COPY_v05.json). The copy to studio-live master_v05 is verified.
+The only failures are the four repaired rows, and each trips the same detector kind that the review already called a false positive on other rows:
+- 48 P4:03a: "split panel: horizontal gutter 0.85". This is the credit band under a framed page; the dissolve is gone.
+- 59 P4:08b: seams 0.043/0.876/0.889 and gutter 0.898. These are the mat top edge and the credit band; the head is now in frame.
+- 77 P5:09b and 87 P5:16a: "low detail" and "near-black". This is the house card brown with sparse gold/cream drawing. Content is on screen from frame 0.
+A worker cannot rule these as accepted. They are parked for the Chief to give a reviewed_ok ruling, or to ask for a different fix.
