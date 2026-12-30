@@ -1,0 +1,15 @@
+{
+  "created_at": "2026-12-30T05:26:03.794225+00:00",
+  "project": "hos128_p1-3",
+  "script": null,
+  "music_cues": [],
+  "prompt": "Original instrumental chamber documentary score exclusively for HOS 128, Edison, Tesla and Westinghouse: Why Do We Use AC Instead of DC? Soft bass clarinet, muted cello and articulated inner viola; warm late-nineteenth-century chamber colour, generous space for British narration. No samples, existing melodies, hooks or quotations. This is piece 1 of 2 (Parts 1 to 3) of one score, 329.282 seconds, Pace: 62-74 BPM.\n0.000-99.852s, The Copper Problem, around 62 BPM: Quiet practical curiosity; muted cello and breath-soft bass clarinet, sparse warm upper strings.\n99.852-228.152s, The Trick That Shrank the Wire, around 74 BPM: Light articulated viola pulse under transformer and heat explanations; clean forward motion without percussion.\n228.152-329.282s, The Motor Without Sparks, around 70 BPM: Interlocking soft chamber phrases suggest rotation, gradually opening the register without a repeated ostinato.\nBlend changes over 3 seconds centred on chapter boundaries. Keep audible low-level music throughout, no internal silent gaps. Do NOT end or fade: keep playing at steady low level right to the last second (it crossfades into piece 2); no final cadence. NOT any earlier HOS, OWB or WW2 bed, including all versions in EARLIER_BED_RECORDS_J6861.json: NOT Germs or Periodic Table short pads; NOT X-Ray pads or Atom soft piano; NOT Harvey heartbeat/harpsichord; NOT Trees or Vaccine G/E drones and harp; NOT Franklin baroque pulse or wooden flute; NOT Gravity D-minor lute/viol/harp or its teach/wonder/joined variants; NOT Surgery B-modal wooden pulses; NOT Evolution C-minor/E-flat pads and plucks; NOT Jupiter or any Orbit cosmic shimmer, piano, celesta or trailer bed; NOT FOH sombre repeating pads. Avoid their recurring motifs and harmonic loops. NOT vocals, lyrics, speech, drums, marches, triumphal brass, EDM, organ buzz, comedy stings, threatening risers, named-composer imitation or borrowed music.",
+  "length_ms": 329282,
+  "model_id": "music_v2",
+  "force_instrumental": true,
+  "generate": true,
+  "audio_file": "hos128-p1-3_score_bed_v01.mp3",
+  "status": "generated",
+  "bytes": 3421457,
+  "song_id": "SKe8r8OJVZe9qtPtMyFT"
+}
