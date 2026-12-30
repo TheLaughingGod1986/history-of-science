@@ -1,0 +1,18 @@
+{
+  "verdict": "FAIL",
+  "bed": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/137_Accidental-Inventions-That-Changed-The-World/05_Music/hos137_score_bed_v01.mp3",
+  "seconds": 255.3,
+  "bpm": 66.7,
+  "brief_pace": "Pace: 64-82 BPM",
+  "fail": [
+    "length: the bed is 255.3 s, the cut 596.2 s"
+  ],
+  "warn": [],
+  "waived": [],
+  "matches": [],
+  "waiver": null,
+  "rules": {
+    "similarity_fail": 0.8,
+    "compared_seconds": 300
+  }
+}
