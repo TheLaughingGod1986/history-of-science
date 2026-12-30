@@ -381,3 +381,22 @@ ALL CHECKS PASS
   - `ebur128`: `I = -19.1 LUFS`, `LRA = 5.0 LU`, `True Peak = -3.3 dBFS`
 - **Storage:** Verified SHA-256 on both `studio-live/.../07_Edit-Project/cut_v03/` and NAS `mac-mini-archive/.../07_Edit-Project/cut_v03/`. Full report: `07_Edit-Project/CUT_v03_J6862_REPORT.md`.
 - **Next:** Not sent to Ben. `J6862` parked on `J6861` (music bed after 30 Dec `01:01Z` ElevenLabs renewal) for music lay-in (`cut_v04`) + `music_gate.py`, then `J6863` independent review & film score.
+
+
+## J6861 — music plan prepared, API route blocked (30 Dec 2026)
+
+Codex: 1/3 steps complete. The renewed live allowance clears the >60000 start condition; no music generated and 0 credits spent. The cut_v04 target is 632.714 s per J6962. Six chapter moods, Pace: 62-78 BPM and a prior-bed NOT list are saved in 05_Music/MUSIC_PLAN_v01_J6861.md and hos128_score_bed_v01_plan.json. The metadata inventory has 146 available prior prompt/brief records; acoustic comparison is still pending.
+
+The API generator caps length at 600000 ms, its only flight accepts 180000 ms, and activation remains disabled. Offline from_generator at 632714 ms refuses `duration` before any network request. No guard or single-use state was changed. J7400 owns the separately scoped no-spend repair and exact tariff/zero-cash proof; after reviewed acceptance J6861 resumes generation and gating. See 05_Music/J6861_REPORT.md and TOOL_PREFLIGHT_J6861.json.
+
+```text
+music_gate.py: NOT RUN — no audio bed exists. No music PASS.
+```
+
+J6862/J6863 stay held. No finished-film, motion or listening acceptance; no Ben-watch readiness or public action.
+
+Validation of these records:
+```text
+check_all.sh: ALL CHECKS PASS
+```
+The isolated checkout used the existing installed dependencies and a writable temporary npm cache. This validates repository records; music_gate remains NOT RUN.

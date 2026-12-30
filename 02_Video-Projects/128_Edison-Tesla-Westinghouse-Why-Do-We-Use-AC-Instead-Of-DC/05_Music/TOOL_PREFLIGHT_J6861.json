@@ -1,0 +1,22 @@
+{
+  "observed_at_utc": "2026-12-30T03:06:15.242652+00:00",
+  "generation_sent": false,
+  "credits_spent": 0,
+  "cash_spent": 0,
+  "target_ms": 632714,
+  "generator_max_ms": 600000,
+  "flight_only_ms": 180000,
+  "activation_authorized": false,
+  "offline_entry_probe": "duration",
+  "probe_notes": "from_generator rejects duration before account reads, reservation, locking or network. No retry with a smaller request.",
+  "live_subscription_read": {
+    "remaining_credits": 132316,
+    "new_month_threshold_met": true,
+    "character_count": 0,
+    "extension_enabled": false,
+    "allowed_to_extend": false,
+    "status": "active",
+    "scope": "Allow-listed GET only; no raw subscription, identity, invoice or payment details retained."
+  },
+  "music_gate": "NOT RUN: no bed exists; generation failed closed. No stage PASS."
+}
