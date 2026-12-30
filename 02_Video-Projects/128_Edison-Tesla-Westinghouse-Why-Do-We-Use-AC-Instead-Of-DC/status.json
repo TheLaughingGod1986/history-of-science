@@ -3,7 +3,7 @@
   "title": "Why Do We Use AC Instead of DC? (Edison vs Tesla)",
   "air": "2027-01-07",
   "ready_by": "2026-12-07",
-  "summary": "J7472 v06 candidate built and verified on studio-live/archive; film FIX for underlying-source reuse. Independent source-allocation review and compliant repair precede J6863 final review.",
+  "summary": "J6863 independent audiovisual review of v06 (cd913397): FIX before Ben's watch \u2014 film score 8/10 with opening=0 (answerGivenAway at 0:06.5-0:14.2) and both new backgrounds (P2:02d, N2:SAFETYa) confirmed noticeable repeats; 8:24-8:44 audio clear (no dip needed).",
   "stages": {
     "topic": {
       "state": "done",
@@ -70,19 +70,19 @@
     },
     "edit": {
       "state": "blocked",
-      "due": "2026-12-30",
-      "waiting": "J7475 independent source-allocation review, then compliant repair of physical-background reuse and J6863 final review.",
+      "due": "2027-01-03",
+      "waiting": "Chief authorization/dispatch for bounded v07 repair (opening answer trim + 2 Flow Veo Lite takes for P2:02d & N2:SAFETYa) and spot re-check before Ben's watch (due Mon 4 Jan 12:00 London)",
       "owner": "codex",
-      "since": "2026-12-30T18:04Z",
+      "since": "2026-12-30T20:20Z",
       "underway": false,
       "steps": [
         3,
         4
       ],
       "steps_unit": "steps",
-      "left": "source allocation, repair and independent film review",
-      "eta": "2026-12-30",
-      "note": "J7472 v06 cd913397: picture 0/151 FAIL, polish 0/151 FAIL, music/SFX PASS, -19.1 LUFS/TP -2.8; audio packet-identical. Composite gate hides physical backgrounds: supplemental audit 22 reuse findings (v05 21). FIX, no film PASS or UAT."
+      "left": "bounded v07 repair (opening trim + 2 Lite backgrounds) and spot re-check",
+      "eta": "2026-12-31",
+      "note": "J6863 (gemini, 30 Dec): full-runtime watch+listen on v06 cd913397 (632.714 s). First Look PASS (0.0s/0.0s), 8:24-8:44 Niagara swell clear (no dip needed), 20 inherited archive backdrops accepted per Chief ruling. FIX required before watch: (1) film score 8/10 NOT READY due to opening=0 (answerGivenAway at 0:06.5-0:14.2 + TRANSFORMERS LIFT AC; blind second opinion 6/10); (2) both new backgrounds P2:02d (1:54 vs 2:37) and N2:SAFETYa (1:59 vs 3:34) clearly noticeable repeats (up to 2 Flow Veo Lite 8 s takes pre-authorized by Chief)."
     },
     "thumbnails": {
       "state": "doing",
@@ -112,5 +112,5 @@
     }
   },
   "claims": [],
-  "next": "J7475 source-allocation review; v06 and evidence in HOS PR #1400. J7472 held for repair; no UAT or upload."
+  "next": "Bounded v07 fix (opening answer trim + 2 Flow Veo Lite backgrounds for P2:02d & N2:SAFETYa; no 8:24-8:44 dip) then spot re-check and Ben's watch staging (due Mon 4 Jan 12:00 London)."
 }
