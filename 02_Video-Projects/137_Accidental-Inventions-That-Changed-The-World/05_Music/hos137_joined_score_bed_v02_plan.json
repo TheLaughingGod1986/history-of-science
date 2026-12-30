@@ -1,0 +1,49 @@
+{
+  "prompt": "# HOS 137 Accidental Inventions chapter score recovery \u2014 J6994\n\nJ7424 Chief ruling applies; no film PASS. Cut v03 measured 596.180 seconds (SHA-256 `6d6997a8de1d783fb87ac13914f63cb86b40ed1e0bd6fb6beaf1216a117aa7bf`). Keep the existing first take (`hos137_score_bed_v01.mp3`, 255.269 s, 3,510 credits) for Parts 1 and 2 following Gemini's direct ear and level check (`EAR_CHECK_v01_J6994.md`): it holds level through Part 1 (`I=-21.9 LUFS`), Part 2 (`I=-20.2 LUFS`), the Part 3 card crossfade (`243.870-246.870 s`, `I=-16.5 LUFS`), and sustains cleanly past `247.7 s` (`246.87-247.70 s`, `I=-24.0 LUFS`) before fading out from `~248-250 s`.\n\nPace: 64-82 BPM.\n\nParts 1, 2, 4, 5: warm curious discovery, patient wonder and thoughtful payoff, never comedy or triumphal brass. Part 3: crisp light period rhythmic teaching pulse. Shared palette: soft oboe, muted viola, gentle plucked double bass and delicate wooden dulcimer resonance; sparse transparent register beneath British narration.\n\nThree-second crossfades centred on the visual chapter card midpoints in `CUT_LIST_long_v03.json`: `P3:01` (`244.62-246.12 s`) midpoint `245.370 s`; `P4:01` (`347.44-348.94 s`) midpoint `348.190 s`; `P5:01` (`473.54-475.04 s`) midpoint `474.290 s`. Existing `hos137_score_bed_v01.mp3` trimmed to `246.870 s`. New parts cover both crossfade halves plus a 10 s safety tail; trim tail after. Final joined bed runs `596.180 s` with a 3 s end fade (`593.180-596.180 s` over the 3.5 s end card `592.68-596.18 s`). No loops, stretch or filler, and no join under narration.\n\nPart 3: `243.870-349.690 s`; request `115820 ms`. Original instrumental documentary underscore. nimble muted viola, delicate plucked double bass, soft wooden dulcimer resonance, light oboe. crisp light period rhythmic teaching pulse, curious precision. Pace: 76-82 BPM. Quiet under narration; keeps playing at an even level to the last second, no ending. NOT vocals, lyrics, drums, percussion backbeat, comedy stings, marches, existing melodies or quotations.\nPart 4: `346.690-475.790 s`; request `139100 ms`. Original instrumental documentary underscore. warm airy oboe, soft muted viola, gentle plucked double bass, sparse wooden dulcimer resonance. warm patient scientific discovery and wonder. Pace: 66-72 BPM. Quiet under narration; keeps playing at an even level to the last second, no ending. NOT vocals, lyrics, drums, marches, comedy stings, threatening risers, existing melodies or quotations.\nPart 5: `472.790-596.180 s`; request `133390 ms`. Original instrumental documentary underscore. soft oboe, warm muted viola, gentle plucked double bass, delicate wooden dulcimer resonance. thoughtful warm scientific payoff and quiet curiosity, never triumphal. Pace: 68-76 BPM. Quiet under narration; keeps playing at an even level to the last second, no ending. NOT vocals, lyrics, drums, triumphal brass, marches, comedy stings, existing melodies or quotations.\n\nNOT any earlier History of Science, Orbit With Ben or Field Order History bed: NOT HOS 001 Germs laboratory pads; NOT 002 Periodic Table short pads; NOT 003 X-ray suspense pads; NOT 004 Atom soft piano; NOT 005 Harvey heartbeat or harpsichord; NOT 006 Trees G/E drones and harp; NOT 007 Vaccine drones and harp; NOT 008 Franklin wooden flute or baroque pulse; NOT 009 Gravity D-minor lute/viol/harp or synthetic teach/wonder; NOT 010 Alvarez mystery pads; NOT 011 Surgery B-modal wooden pulses; NOT 012 Jupiter/space shimmer; NOT 013 Evolution C-minor/E-flat pads and plucks; NOT 128 AC/DC bass clarinet/cello/viola chamber phrases; NOT 136 Trinity vibraphone/alto flute/muted horn suspense or col legno pulse. NOT any earlier OWB cosmic piano/celesta/shimmer or FOH sombre repeating pad. No reuse of their motifs or harmonic loops. NOT vocals, lyrics, speech, drums, EDM, marches, triumphal brass, comedy stings, threatening risers, ringtone, organ buzz, named-composer imitation or borrowed music.\n\nFilm cap 11,500 included credits, counting 3,510 already spent. Shared three-film cap 33,000 (HOS 128 11,151 + HOS 136 10,215 + HOS 137 v01 3,510 = 24,876 spent prior). One request per piece; no retry of ambiguous submission. Live balance >60,000 (and >=10,000 kept in hand), extensions off and overage zero before each, immediately after and after two minutes. Stop above 1,000 credits per returned minute or on ambiguity. Run `music_gate.py` on actual `cut_v03` against all earlier beds (including HOS 128 and 136), then independent non-maker listening before lay-in (`J6995`). Shorts (`S01` 18.74 s, `S02` 18.65 s) receive contiguous single-bed extracts from this same joined bed after independent listening passes.\n",
+  "audio_file": "hos137_joined_score_bed_v02.wav",
+  "length_ms": 596180,
+  "status": "joined level-balanced candidate; music_gate on cut_v03 and independent non-maker listening required; no PASS",
+  "pieces": [
+    {
+      "file": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/137_Accidental-Inventions-That-Changed-The-World/05_Music/hos137_score_bed_v01.mp3",
+      "trim_seconds": 246.87,
+      "sha256": "25990670f0c32bab631d25a884958f707a32ba1846f6f29efb4d28adb6362d10"
+    },
+    {
+      "file": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/137_Accidental-Inventions-That-Changed-The-World/05_Music/hos137-p3-j6994_score_bed_v01.mp3",
+      "trim_seconds": 105.82,
+      "sha256": "58427420d8ff11cac49327489f6d7b7f798e938622360d430f0ccf289eaef7ef"
+    },
+    {
+      "file": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/137_Accidental-Inventions-That-Changed-The-World/05_Music/hos137-p4-j6994_score_bed_v01.mp3",
+      "trim_seconds": 129.1,
+      "sha256": "471c9ee308add50c59e2c0c3c1d04db8de9e76ccb08fef4aeb99292353ac90d0"
+    },
+    {
+      "file": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/137_Accidental-Inventions-That-Changed-The-World/05_Music/hos137-p5-j6994_score_bed_v01.mp3",
+      "trim_seconds": 123.39,
+      "sha256": "e50113e54541d2178ddf68193cfbef77899b2535da8e659d083a83373a5b7629"
+    }
+  ],
+  "crossfade_s": 3,
+  "crossfade_centres_s": [
+    245.37,
+    348.19,
+    474.29
+  ],
+  "level_adjustment": "Each trimmed piece loudnorm I=-24 LUFS LRA=11 TP=-3 before the 3 s card-midpoint crossfades (J6861 v03 / J6883 v02 method). No new music, loops, stretch or timing change.",
+  "filter_complex": [
+    "[0:a]atrim=duration=246.870,asetpts=PTS-STARTPTS,loudnorm=I=-24:LRA=11:TP=-3,aformat=sample_rates=44100:channel_layouts=stereo[a0]",
+    "[1:a]atrim=duration=105.820,asetpts=PTS-STARTPTS,loudnorm=I=-24:LRA=11:TP=-3,aformat=sample_rates=44100:channel_layouts=stereo[a1]",
+    "[2:a]atrim=duration=129.100,asetpts=PTS-STARTPTS,loudnorm=I=-24:LRA=11:TP=-3,aformat=sample_rates=44100:channel_layouts=stereo[a2]",
+    "[3:a]atrim=duration=123.390,asetpts=PTS-STARTPTS,loudnorm=I=-24:LRA=11:TP=-3,aformat=sample_rates=44100:channel_layouts=stereo[a3]",
+    "[a0][a1]acrossfade=d=3:c1=tri:c2=tri[j1]",
+    "[j1][a2]acrossfade=d=3:c1=tri:c2=tri[j2]",
+    "[j2][a3]acrossfade=d=3:c1=tri:c2=tri[j3]",
+    "[j3]atrim=duration=596.180,afade=t=out:st=593.180:d=3[out]"
+  ],
+  "sha256": "a83ebe31ec2ef5cf3f64fae08183809747ca378242fa0fe41c5ec957b258011a",
+  "duration_s": 596.18,
+  "by": "gemini",
+  "job": "J6994"
+}

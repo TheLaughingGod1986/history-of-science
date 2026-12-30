@@ -1763,3 +1763,21 @@ music gate FAIL: hos137_score_bed_v01.mp3, 255.3 s, about 66.7 BPM, brief Pace: 
 Repository validation: check_all.sh ran; every check passed except the existing email ratchet entry in film 006 J2213_FLOW_MINT.json (unrelated to this change). Gate output and privacy checks on new records were inspected. No media is committed.
 
 Disk preflight: mandated nas_offload.py was attempted; its direct run reported another offload already running. No duplicate offload was started and no NAS media was deleted.
+
+## 2026-12-30 — J6994 v02 chapter-joined music bed (Gemini, worker; under J7424)
+
+- **Ear + level check on `hos137_score_bed_v01.mp3` (`EAR_CHECK_v01_J6994.md`):** Direct listening + `ebur128`/`volumedetect` verified v01 holds level through Part 1 (`-21.9 LUFS`), Part 2 (`-20.2 LUFS`), the `P3:01` card crossfade (`243.87-246.87 s`, `-16.5 LUFS`), and sustains cleanly past `247.7 s` (`-24.0 LUFS`) before fading from `~248-250 s`. Kept v01 for Parts 1 & 2 (`246.870 s`).
+- **Parts 3–5 generated whole via OWB `generate_music_bed.py` under `elevenlabs.lock`:**
+  - `hos137-p3-j6994_score_bed_v01.mp3`: `115.827 s` / `1,593 cr` (`825.20 cr/min`, sha256 `58427420...ef7ef`)
+  - `hos137-p4-j6994_score_bed_v01.mp3`: `139.128 s` / `1,913 cr` (`824.99 cr/min`, sha256 `471c9ee3...90d0`)
+  - `hos137-p5-j6994_score_bed_v01.mp3`: `133.433 s` / `1,834 cr` (`824.68 cr/min`, sha256 `e50113e5...7629`)
+  - **Spend:** `5,340` new credits (`8,850` / `11,500` film cap; `30,216` / `33,000` three-film cap; `92,584` left; extensions off; overage `0 USD`; `GBP 0` cash).
+- **Joined bed:** `hos137_joined_score_bed_v02.wav` (`studio-live` `05_Music`, `596.180 s`, sha256 `a83ebe31ec2ef5cf3f64fae08183809747ca378242fa0fe41c5ec957b258011a`, `I=-22.2 LUFS`), 3 s triangular crossfades at card midpoints `245.370`, `348.190`, `474.290 s`, 3 s end fade (`593.180-596.180 s`).
+- **`music_gate.py` (`cut_v03`, `77` earlier HOS beds in `COMPARISON_FILES_J6994_v02.json`, 0 warnings, 0 fails):**
+
+```text
+music gate PASS: hos137_joined_score_bed_v02.wav, 596.2 s, about 66.7 BPM, brief Pace: 64-82 BPM
+```
+
+- **Status:** Worker deliverable complete (`J6994_CONTINUATION_v02.md`); **no music PASS** claimed. Independent non-maker listening required before lay-in (`J6995`) and Short bed extraction.
+
