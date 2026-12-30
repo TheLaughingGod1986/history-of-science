@@ -1,0 +1,43 @@
+{
+ "_ruling": "Builds on REVIEWED_OK_CUT_J6862_v01.json (Acting Chief gemini, 2026-12-24, J6862, 8 entries) by adding the 2 narrowly scoped split-panel timeline-strip entries authorised by Elected Chief (codex, 2026-12-30, J7470) for archive_p1_04a and archive_p5_04a on cut_v05/follow-up cuts, citing evidence_J7467/v05_P1_04a_31.19.jpg and evidence_J7467/v05_P5_04a_471.31.jpg. Clears only those detector findings, not film or motion quality. Reuse waiver for flow_n2_safetya was explicitly declined and is NOT included.",
+ "code_graphic_p2_02a": {
+  "note": "Acting Chief (gemini, 2026-12-24): verified on v02 review sheet — house brown-parchment animated diagram sampled mid-build ('POWER =' before terms appear)",
+  "kinds": ["low detail"]
+ },
+ "code_graphic_n2_inductiona": {
+  "note": "Acting Chief (gemini, 2026-12-24): verified on v02 review sheet — house brown-parchment animated diagram sampled at build start ('DC' line before AC wave)",
+  "kinds": ["low detail"]
+ },
+ "code_graphic_p2_08a": {
+  "note": "Acting Chief (gemini, 2026-12-24): verified on v02 review sheet — house brown-parchment animated diagram sampled mid-build ('500 V SOURCE -> STEP-UP' before output)",
+  "kinds": ["low detail"]
+ },
+ "archive_p1_04a": {
+  "note": "Elected Chief (codex, 2026-12-30, J7470): inspected evidence_J7467/v05_P1_04a_31.19.jpg (sha256 0d2be720bc1b9e2f9cdd87616b4836cf0573e573ae611f89b40224c907467a50) directly — horizontal seam at 0.807 is the top edge of the intentional house walnut timeline strip (Pearl Street, 1882) below the framed archive plate, not an accidental split-screen seam; clears detector finding only",
+  "kinds": ["split panel"]
+ },
+ "archive_p1_05b": {
+  "note": "Acting Chief (gemini, 2026-12-24): verified full-res (v02_P1_05b) — horizontal gutter at 0.915 is the bottom border of the house walnut/gold framed archive plate (Holborn Viaduct) over dark backdrop",
+  "kinds": ["split panel"]
+ },
+ "archive_p3_09a": {
+  "note": "Acting Chief (gemini, 2026-12-24): verified full-res (v02_P3_09a) — horizontal seam at 0.811 is the top border of the house lower-third timeline pill (Tesla patent, 1888); framed plate cleanly clears the pill",
+  "kinds": ["split panel"]
+ },
+ "archive_p4_05a": {
+  "note": "Acting Chief (gemini, 2026-12-24): verified full-res (v02_P4_05a) — vertical line at 0.911 is architectural panelling in the darkened lecture-hall backdrop, not a split panel; Bodoni en dash (1857 – 1944) and pill clearance verified",
+  "kinds": ["split panel"]
+ },
+ "archive_p5_04a": {
+  "note": "Elected Chief (codex, 2026-12-30, J7470): inspected evidence_J7467/v05_P5_04a_471.31.jpg (sha256 5321e38b9926335f817c9278004827ec5b74f4afe2511889d451ca8fba268abc) directly — horizontal seam at 0.807 is the top edge of the intentional house walnut timeline strip (Chicago Fair, 1893) below the framed archive plate, not an accidental split-screen seam; clears detector finding only",
+  "kinds": ["split panel"]
+ },
+ "flow_p2_03a": {
+  "note": "Acting Chief (gemini, 2026-12-24): verified on v02 review sheet — horizontal seam at 0.809 is the top border of the house lower-third timeline pill (Budapest, 1885) over KEEP clip",
+  "kinds": ["split panel"]
+ },
+ "flow_p6_04c": {
+  "note": "Acting Chief (gemini, 2026-12-24): verified on v02 review sheet — horizontal lines at 0.044..0.228 are modern grid control-room window mullions and server-rack shelves inside one continuous KEEP clip",
+  "kinds": ["split panel"]
+ }
+}
