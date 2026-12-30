@@ -1,0 +1,516 @@
+{
+ "job": "J7475",
+ "by": "claudecode (independent, non-builder)",
+ "date": "2026-12-30",
+ "candidate_sha256": "cd913397c9dbff599ff6130cb1545e6930d747203e5dfa1aeb383d428667235a",
+ "inputs": {
+  "audit": "codex/J7472-v06 07_Edit-Project/J7472_v06_evidence/PHYSICAL_REUSE_AUDIT_J7472.json",
+  "assembler": "tools/assemble_v01_j6862.py ARCHIVE_BACKDROPS + load_segments",
+  "pool": "studio-live 04_Generated-Clips/clips_v01 (428 files listed)",
+  "decisions": "CLIP_DECISIONS_v01/v02.json, CLIPS_PROMPTS_v01.json, DIAGRAMS_LAYIN_v02_J6862.json, CLIPS_RETRY_REPORT_J6924_v01.md"
+ },
+ "gate_rule": "picture_qa.SAME_STRETCH = 10.0 s; every Flow plate is 8.0 s, so any second use of a plate fails regardless of offset or tail.",
+ "unused_silent_plates": [
+  {
+   "file": "N6_AC_WAVEa_lite8s_t01_silent.mp4",
+   "status": "FIX (J6860): glowing dust motes from ~2.0 s pile up over the scene",
+   "usable": false
+  },
+  {
+   "file": "P5_03f_lite8s_t01_silent.mp4",
+   "status": "FIX (J6860): sawdust cloud bursts at ~1.0 s and drifts for the rest of the span",
+   "usable": false
+  },
+  {
+   "file": "P4_04b_lite8s_t01_silent.mp4",
+   "status": "FIX (J6860): motor cars in an 1888 street (anachronism, also in its still); superseded by t3 still/t02 clip",
+   "usable": false
+  }
+ ],
+ "checked_and_excluded": [
+  {
+   "file": "N6_AC_WAVEd_lite8s_t01_silent.mp4",
+   "why": "not a cut row source, but it is the backdrop inside pre-rendered diagram hos128_n6_ac_wavee_v01.mp4 at 0.0-4.99 s (DIAGRAMS_LAYIN_v02_J6862.json); reuse would replay it"
+  },
+  {
+   "file": "N2_SAFETYa_lite8s_t01_silent.mp4",
+   "why": "already used at 19.900-22.167 s (opening insert P1:03a2, offset 0); tail 2.27-7.87 s is 5.6 s long but offset gap 2.27 s < 10 s, fails same as P2_09a"
+  }
+ ],
+ "allocation": [
+  {
+   "row": "P2:02d",
+   "timeline": "114.633-119.567 s (4.933 s)",
+   "spoken": "Ten times the voltage meant one-hundredth the wasted heat.",
+   "v06_background": "P2_04a offset 0-4.933 (FAIL vs P2:04a)",
+   "compliant_no_spend_moving_plate": null,
+   "result": "NONE FOUND"
+  },
+  {
+   "row": "N2:SAFETYa",
+   "timeline": "119.567-125.167 s (5.600 s)",
+   "spoken": "The catch was safety. You cannot feed thousands of volts straight into a house lamp.",
+   "v06_background": "P2_09a offset 2.15-7.75 (FAIL vs P2:09a)",
+   "compliant_no_spend_moving_plate": null,
+   "result": "NONE FOUND"
+  }
+ ],
+ "inherited_findings": [
+  {
+   "flagged_row": "P1:05a",
+   "source": "P1_04b_lite8s_t01_silent.mp4",
+   "uses": [
+    {
+     "row": "P1:04b",
+     "timeline_in": 33.462,
+     "dur_s": 5.09,
+     "offset_s": 0.0
+    },
+    {
+     "row": "P1:05a",
+     "timeline_in": 44.152,
+     "dur_s": 3.55,
+     "offset_s": 0.0
+    }
+   ],
+   "archive_row": "P1:05a",
+   "plate_owner_row": "P1:04b",
+   "gate_fail": "reuse: same stretch as 0:36 (give it a new stretch, or a new render)",
+   "disposition": "ACTUAL REPLAY: both uses start at offset 0.0 s (assembler load_segments sets offset_s=0.0 for every archive_parallax backdrop), so the archive card's visible margins replay the plate owner's opening frames. Not a disjoint tail. Not waived. No in-plate re-offset can pass (8.0 s plate < SAME_STRETCH 10 s)."
+  },
+  {
+   "flagged_row": "P1:06",
+   "source": "P1_06_lite8s_t01_silent.mp4",
+   "uses": [
+    {
+     "row": "P1:04a",
+     "timeline_in": 28.912,
+     "dur_s": 4.55,
+     "offset_s": 0.0
+    },
+    {
+     "row": "P1:06",
+     "timeline_in": 51.292,
+     "dur_s": 3.7,
+     "offset_s": 0.0
+    }
+   ],
+   "archive_row": "P1:04a",
+   "plate_owner_row": "P1:06",
+   "gate_fail": "reuse: same stretch as 0:31 (give it a new stretch, or a new render)",
+   "disposition": "ACTUAL REPLAY: both uses start at offset 0.0 s (assembler load_segments sets offset_s=0.0 for every archive_parallax backdrop), so the archive card's visible margins replay the plate owner's opening frames. Not a disjoint tail. Not waived. No in-plate re-offset can pass (8.0 s plate < SAME_STRETCH 10 s)."
+  },
+  {
+   "flagged_row": "P1:07c",
+   "source": "P1_07c_lite8s_t01_silent.mp4",
+   "uses": [
+    {
+     "row": "P1:05b",
+     "timeline_in": 47.702,
+     "dur_s": 3.59,
+     "offset_s": 0.0
+    },
+    {
+     "row": "P1:07c",
+     "timeline_in": 63.842,
+     "dur_s": 3.19,
+     "offset_s": 0.0
+    }
+   ],
+   "archive_row": "P1:05b",
+   "plate_owner_row": "P1:07c",
+   "gate_fail": "reuse: same stretch as 0:49 (give it a new stretch, or a new render)",
+   "disposition": "ACTUAL REPLAY: both uses start at offset 0.0 s (assembler load_segments sets offset_s=0.0 for every archive_parallax backdrop), so the archive card's visible margins replay the plate owner's opening frames. Not a disjoint tail. Not waived. No in-plate re-offset can pass (8.0 s plate < SAME_STRETCH 10 s)."
+  },
+  {
+   "flagged_row": "P2:05b",
+   "source": "P2_05b_lite8s_t01_silent.mp4",
+   "uses": [
+    {
+     "row": "P2:05a",
+     "timeline_in": 164.932,
+     "dur_s": 4.68,
+     "offset_s": 0.0
+    },
+    {
+     "row": "P2:05b",
+     "timeline_in": 169.612,
+     "dur_s": 3.86,
+     "offset_s": 0.0
+    }
+   ],
+   "archive_row": "P2:05a",
+   "plate_owner_row": "P2:05b",
+   "gate_fail": "reuse: replays frames this run has just shown",
+   "disposition": "ACTUAL REPLAY: both uses start at offset 0.0 s (assembler load_segments sets offset_s=0.0 for every archive_parallax backdrop), so the archive card's visible margins replay the plate owner's opening frames. Not a disjoint tail. Not waived. No in-plate re-offset can pass (8.0 s plate < SAME_STRETCH 10 s)."
+  },
+  {
+   "flagged_row": "P2:07a",
+   "source": "P2_07a_lite8s_t01_silent.mp4",
+   "uses": [
+    {
+     "row": "P2:06",
+     "timeline_in": 173.472,
+     "dur_s": 2.96,
+     "offset_s": 0.0
+    },
+    {
+     "row": "P2:07a",
+     "timeline_in": 176.432,
+     "dur_s": 4.8,
+     "offset_s": 0.0
+    }
+   ],
+   "archive_row": "P2:06",
+   "plate_owner_row": "P2:07a",
+   "gate_fail": "reuse: replays frames this run has just shown",
+   "disposition": "ACTUAL REPLAY: both uses start at offset 0.0 s (assembler load_segments sets offset_s=0.0 for every archive_parallax backdrop), so the archive card's visible margins replay the plate owner's opening frames. Not a disjoint tail. Not waived. No in-plate re-offset can pass (8.0 s plate < SAME_STRETCH 10 s)."
+  },
+  {
+   "flagged_row": "P3:03b",
+   "source": "P3_03b_lite8s_t01_silent.mp4",
+   "uses": [
+    {
+     "row": "P3:03a",
+     "timeline_in": 238.292,
+     "dur_s": 5.85,
+     "offset_s": 0.0
+    },
+    {
+     "row": "P3:03b",
+     "timeline_in": 244.142,
+     "dur_s": 4.13,
+     "offset_s": 0.0
+    }
+   ],
+   "archive_row": "P3:03a",
+   "plate_owner_row": "P3:03b",
+   "gate_fail": "reuse: replays frames this run has just shown",
+   "disposition": "ACTUAL REPLAY: both uses start at offset 0.0 s (assembler load_segments sets offset_s=0.0 for every archive_parallax backdrop), so the archive card's visible margins replay the plate owner's opening frames. Not a disjoint tail. Not waived. No in-plate re-offset can pass (8.0 s plate < SAME_STRETCH 10 s)."
+  },
+  {
+   "flagged_row": "P3:07",
+   "source": "P3_06_lite8s_t01_silent.mp4",
+   "uses": [
+    {
+     "row": "P3:06",
+     "timeline_in": 285.972,
+     "dur_s": 4.46,
+     "offset_s": 0.0
+    },
+    {
+     "row": "P3:07",
+     "timeline_in": 290.432,
+     "dur_s": 5.36,
+     "offset_s": 0.0
+    }
+   ],
+   "archive_row": "P3:07",
+   "plate_owner_row": "P3:06",
+   "gate_fail": "reuse: replays frames this run has just shown",
+   "disposition": "ACTUAL REPLAY: both uses start at offset 0.0 s (assembler load_segments sets offset_s=0.0 for every archive_parallax backdrop), so the archive card's visible margins replay the plate owner's opening frames. Not a disjoint tail. Not waived. No in-plate re-offset can pass (8.0 s plate < SAME_STRETCH 10 s)."
+  },
+  {
+   "flagged_row": "P3:09a",
+   "source": "P3_05a_lite8s_t01_silent.mp4",
+   "uses": [
+    {
+     "row": "P3:05a",
+     "timeline_in": 256.132,
+     "dur_s": 5.11,
+     "offset_s": 0.0
+    },
+    {
+     "row": "P3:09a",
+     "timeline_in": 298.592,
+     "dur_s": 4.55,
+     "offset_s": 0.0
+    }
+   ],
+   "archive_row": "P3:09a",
+   "plate_owner_row": "P3:05a",
+   "gate_fail": "reuse: same stretch as 4:19 (give it a new stretch, or a new render)",
+   "disposition": "ACTUAL REPLAY: both uses start at offset 0.0 s (assembler load_segments sets offset_s=0.0 for every archive_parallax backdrop), so the archive card's visible margins replay the plate owner's opening frames. Not a disjoint tail. Not waived. No in-plate re-offset can pass (8.0 s plate < SAME_STRETCH 10 s)."
+  },
+  {
+   "flagged_row": "P3:09c",
+   "source": "P3_09b_lite8s_t01_silent.mp4",
+   "uses": [
+    {
+     "row": "P3:09b",
+     "timeline_in": 303.142,
+     "dur_s": 4.89,
+     "offset_s": 0.0
+    },
+    {
+     "row": "P3:09c",
+     "timeline_in": 308.032,
+     "dur_s": 4.22,
+     "offset_s": 0.0
+    }
+   ],
+   "archive_row": "P3:09c",
+   "plate_owner_row": "P3:09b",
+   "gate_fail": "reuse: replays frames this run has just shown",
+   "disposition": "ACTUAL REPLAY: both uses start at offset 0.0 s (assembler load_segments sets offset_s=0.0 for every archive_parallax backdrop), so the archive card's visible margins replay the plate owner's opening frames. Not a disjoint tail. Not waived. No in-plate re-offset can pass (8.0 s plate < SAME_STRETCH 10 s)."
+  },
+  {
+   "flagged_row": "P4:02b",
+   "source": "P4_02b_lite8s_t01_silent.mp4",
+   "uses": [
+    {
+     "row": "P4:02a",
+     "timeline_in": 337.092,
+     "dur_s": 3.32,
+     "offset_s": 0.0
+    },
+    {
+     "row": "P4:02b",
+     "timeline_in": 340.412,
+     "dur_s": 5.5,
+     "offset_s": 0.0
+    }
+   ],
+   "archive_row": "P4:02a",
+   "plate_owner_row": "P4:02b",
+   "gate_fail": "reuse: replays frames this run has just shown",
+   "disposition": "ACTUAL REPLAY: both uses start at offset 0.0 s (assembler load_segments sets offset_s=0.0 for every archive_parallax backdrop), so the archive card's visible margins replay the plate owner's opening frames. Not a disjoint tail. Not waived. No in-plate re-offset can pass (8.0 s plate < SAME_STRETCH 10 s)."
+  },
+  {
+   "flagged_row": "P4:04d",
+   "source": "P4_04d_lite8s_t01_silent.mp4",
+   "uses": [
+    {
+     "row": "P4:04a",
+     "timeline_in": 345.912,
+     "dur_s": 4.83,
+     "offset_s": 0.0
+    },
+    {
+     "row": "P4:04d",
+     "timeline_in": 357.322,
+     "dur_s": 4.11,
+     "offset_s": 0.0
+    }
+   ],
+   "archive_row": "P4:04a",
+   "plate_owner_row": "P4:04d",
+   "gate_fail": "reuse: same stretch as 5:48 (give it a new stretch, or a new render)",
+   "disposition": "ACTUAL REPLAY: both uses start at offset 0.0 s (assembler load_segments sets offset_s=0.0 for every archive_parallax backdrop), so the archive card's visible margins replay the plate owner's opening frames. Not a disjoint tail. Not waived. No in-plate re-offset can pass (8.0 s plate < SAME_STRETCH 10 s)."
+  },
+  {
+   "flagged_row": "P4:05b",
+   "source": "P4_05b_lite8s_t01_silent.mp4",
+   "uses": [
+    {
+     "row": "P4:05a",
+     "timeline_in": 361.432,
+     "dur_s": 5.45,
+     "offset_s": 0.0
+    },
+    {
+     "row": "P4:05b",
+     "timeline_in": 366.882,
+     "dur_s": 4.43,
+     "offset_s": 0.0
+    }
+   ],
+   "archive_row": "P4:05a",
+   "plate_owner_row": "P4:05b",
+   "gate_fail": "reuse: replays frames this run has just shown",
+   "disposition": "ACTUAL REPLAY: both uses start at offset 0.0 s (assembler load_segments sets offset_s=0.0 for every archive_parallax backdrop), so the archive card's visible margins replay the plate owner's opening frames. Not a disjoint tail. Not waived. No in-plate re-offset can pass (8.0 s plate < SAME_STRETCH 10 s)."
+  },
+  {
+   "flagged_row": "P4:06b",
+   "source": "P4_06a_lite8s_t01_silent.mp4",
+   "uses": [
+    {
+     "row": "P4:06a",
+     "timeline_in": 371.312,
+     "dur_s": 2.76,
+     "offset_s": 0.0
+    },
+    {
+     "row": "P4:06b",
+     "timeline_in": 374.072,
+     "dur_s": 3.548,
+     "offset_s": 0.0
+    }
+   ],
+   "archive_row": "P4:06b",
+   "plate_owner_row": "P4:06a",
+   "gate_fail": "reuse: replays frames this run has just shown",
+   "disposition": "ACTUAL REPLAY: both uses start at offset 0.0 s (assembler load_segments sets offset_s=0.0 for every archive_parallax backdrop), so the archive card's visible margins replay the plate owner's opening frames. Not a disjoint tail. Not waived. No in-plate re-offset can pass (8.0 s plate < SAME_STRETCH 10 s)."
+  },
+  {
+   "flagged_row": "P4:07b",
+   "source": "P4_07b_lite8s_t01_silent.mp4",
+   "uses": [
+    {
+     "row": "P4:07a",
+     "timeline_in": 377.62,
+     "dur_s": 3.31,
+     "offset_s": 0.0
+    },
+    {
+     "row": "P4:07b",
+     "timeline_in": 380.93,
+     "dur_s": 4.48,
+     "offset_s": 0.0
+    }
+   ],
+   "archive_row": "P4:07a",
+   "plate_owner_row": "P4:07b",
+   "gate_fail": "reuse: replays frames this run has just shown",
+   "disposition": "ACTUAL REPLAY: both uses start at offset 0.0 s (assembler load_segments sets offset_s=0.0 for every archive_parallax backdrop), so the archive card's visible margins replay the plate owner's opening frames. Not a disjoint tail. Not waived. No in-plate re-offset can pass (8.0 s plate < SAME_STRETCH 10 s)."
+  },
+  {
+   "flagged_row": "P5:02b",
+   "source": "P5_02b_lite8s_t01_silent.mp4",
+   "uses": [
+    {
+     "row": "P5:02a",
+     "timeline_in": 428.352,
+     "dur_s": 4.168,
+     "offset_s": 0.0
+    },
+    {
+     "row": "P5:02b",
+     "timeline_in": 432.52,
+     "dur_s": 4.28,
+     "offset_s": 0.0
+    }
+   ],
+   "archive_row": "P5:02a",
+   "plate_owner_row": "P5:02b",
+   "gate_fail": "reuse: replays frames this run has just shown",
+   "disposition": "ACTUAL REPLAY: both uses start at offset 0.0 s (assembler load_segments sets offset_s=0.0 for every archive_parallax backdrop), so the archive card's visible margins replay the plate owner's opening frames. Not a disjoint tail. Not waived. No in-plate re-offset can pass (8.0 s plate < SAME_STRETCH 10 s)."
+  },
+  {
+   "flagged_row": "P5:04b",
+   "source": "P5_04b_lite8s_t01_silent.mp4",
+   "uses": [
+    {
+     "row": "P5:04a",
+     "timeline_in": 469.8,
+     "dur_s": 3.01,
+     "offset_s": 0.0
+    },
+    {
+     "row": "P5:04b",
+     "timeline_in": 472.81,
+     "dur_s": 3.95,
+     "offset_s": 0.0
+    }
+   ],
+   "archive_row": "P5:04a",
+   "plate_owner_row": "P5:04b",
+   "gate_fail": "reuse: replays frames this run has just shown",
+   "disposition": "ACTUAL REPLAY: both uses start at offset 0.0 s (assembler load_segments sets offset_s=0.0 for every archive_parallax backdrop), so the archive card's visible margins replay the plate owner's opening frames. Not a disjoint tail. Not waived. No in-plate re-offset can pass (8.0 s plate < SAME_STRETCH 10 s)."
+  },
+  {
+   "flagged_row": "P5:05",
+   "source": "P5_05_lite8s_t01_silent.mp4",
+   "uses": [
+    {
+     "row": "P5:04c",
+     "timeline_in": 476.76,
+     "dur_s": 2.26,
+     "offset_s": 0.0
+    },
+    {
+     "row": "P5:05",
+     "timeline_in": 479.02,
+     "dur_s": 5.1,
+     "offset_s": 0.0
+    }
+   ],
+   "archive_row": "P5:04c",
+   "plate_owner_row": "P5:05",
+   "gate_fail": "reuse: replays frames this run has just shown",
+   "disposition": "ACTUAL REPLAY: both uses start at offset 0.0 s (assembler load_segments sets offset_s=0.0 for every archive_parallax backdrop), so the archive card's visible margins replay the plate owner's opening frames. Not a disjoint tail. Not waived. No in-plate re-offset can pass (8.0 s plate < SAME_STRETCH 10 s)."
+  },
+  {
+   "flagged_row": "P5:06b",
+   "source": "P5_06a_lite8s_t01_silent.mp4",
+   "uses": [
+    {
+     "row": "P5:06a",
+     "timeline_in": 484.12,
+     "dur_s": 5.4,
+     "offset_s": 0.0
+    },
+    {
+     "row": "P5:06b",
+     "timeline_in": 489.52,
+     "dur_s": 5.6,
+     "offset_s": 0.0
+    }
+   ],
+   "archive_row": "P5:06b",
+   "plate_owner_row": "P5:06a",
+   "gate_fail": "reuse: replays frames this run has just shown",
+   "disposition": "ACTUAL REPLAY: both uses start at offset 0.0 s (assembler load_segments sets offset_s=0.0 for every archive_parallax backdrop), so the archive card's visible margins replay the plate owner's opening frames. Not a disjoint tail. Not waived. No in-plate re-offset can pass (8.0 s plate < SAME_STRETCH 10 s)."
+  },
+  {
+   "flagged_row": "P5:06f",
+   "source": "P5_06f_lite8s_t01_silent.mp4",
+   "uses": [
+    {
+     "row": "P5:06e",
+     "timeline_in": 503.496,
+     "dur_s": 3.435,
+     "offset_s": 0.0
+    },
+    {
+     "row": "P5:06f",
+     "timeline_in": 506.931,
+     "dur_s": 4.241,
+     "offset_s": 0.0
+    }
+   ],
+   "archive_row": "P5:06e",
+   "plate_owner_row": "P5:06f",
+   "gate_fail": "reuse: replays frames this run has just shown",
+   "disposition": "ACTUAL REPLAY: both uses start at offset 0.0 s (assembler load_segments sets offset_s=0.0 for every archive_parallax backdrop), so the archive card's visible margins replay the plate owner's opening frames. Not a disjoint tail. Not waived. No in-plate re-offset can pass (8.0 s plate < SAME_STRETCH 10 s)."
+  },
+  {
+   "flagged_row": "N6:NEXTa",
+   "source": "P6_02b_lite8s_t01_silent.mp4",
+   "uses": [
+    {
+     "row": "P6:02b",
+     "timeline_in": 550.312,
+     "dur_s": 4.34,
+     "offset_s": 0.0
+    },
+    {
+     "row": "N6:NEXTa",
+     "timeline_in": 613.632,
+     "dur_s": 3.48,
+     "offset_s": 0.0
+    }
+   ],
+   "archive_row": "N6:NEXTa",
+   "plate_owner_row": "P6:02b",
+   "gate_fail": "reuse: same stretch as 9:12 (give it a new stretch, or a new render)",
+   "disposition": "ACTUAL REPLAY: both uses start at offset 0.0 s (assembler load_segments sets offset_s=0.0 for every archive_parallax backdrop), so the archive card's visible margins replay the plate owner's opening frames. Not a disjoint tail. Not waived. No in-plate re-offset can pass (8.0 s plate < SAME_STRETCH 10 s)."
+  }
+ ],
+ "returned_proposal": {
+  "scope": "separate Chief scope; NOT authorised by this review",
+  "items": [
+   {
+    "row": "P2:02d",
+    "plate": "unique warm 3D workshop wire/lamp plate, native motion, >= 4.933 s used span (8 s Lite take)",
+    "rules": "no text, no voices, no sparks, used nowhere else"
+   },
+   {
+    "row": "N2:SAFETYa",
+    "plate": "unique period (1880s) street/house-lamp backdrop, native motion, >= 5.600 s used span (8 s Lite take)",
+    "rules": "no text, no voices, no sparks, no motor vehicles, used nowhere else"
+   }
+  ],
+  "note": "Fixes only the two new findings. The 20 inherited findings need their own repair decision (one unique plate each, or a non-footage archive background); a two-plate mint does not clear the physical audit."
+ }
+}
