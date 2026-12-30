@@ -1,0 +1,61 @@
+{
+  "job": "J7396",
+  "reviewer": "claudecode",
+  "makers": {
+    "A_v02": "codex (J7395)",
+    "B_v01": "gemini (J7375)",
+    "C_v02": "codex (J7395, lettering only on J7375 art)"
+  },
+  "reviewerIsNotMaker": true,
+  "film": "011",
+  "slug": "011_Surgery-Before-Anaesthesia",
+  "airDate": "2027-02-11T18:00:00Z",
+  "rulings": [
+    "orbit-with-ben jobs/reviews/J7376/CHIEF_RULING.md (PR #2407)",
+    "J7395 delivery HOS PR #1381"
+  ],
+  "nasDir": "History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/08_Thumbnail",
+  "passedMaster": {
+    "file": "07_Edit-Project/J4644_assembly_v01/master_v05/hos011_master_v05_CANDIDATE.mp4",
+    "sha256": "cb0543d998bd9d0d6983ef4c247a835252b596bd1f5015bfe94e44979fead334",
+    "note": "Re-hashed by J7396 from the NAS copy; THUMBS_INDEX_v01.json on the NAS carries a 63-character typo of this hash (missing a 5), this full value is the correct one."
+  },
+  "method": "Full-size 1280x720 JPG, J7395 style/badge sheets, and true 168x94 PNGs viewed side by side and at 3x nearest-neighbour, beside TED-Ed FBlcU4GdxCc, MGH mjhfGGVns5A and The World Turned -_QevYS007Y at native 168x94.",
+  "covers": {
+    "B": {
+      "file": "Selected/hos_011_thumb_B_ether_1846_v01.jpg",
+      "sha256": "66edaefe7d7bc90de839bb95486388bc47d992aefa43e2d283867b719a4fb287",
+      "role": "lead",
+      "hook": "PASS",
+      "band": "PASS",
+      "phone": "PASS",
+      "verdict": "Unchanged, re-hashed. Glowing ether globe and sponge is the single bright object; ETHER / 1846 names subject and date, reads at 168, clear of the 8:41 badge. Same story as the film (the 1846 demonstration). Distinct from all three rivals (none uses the globe)."
+    },
+    "C": {
+      "file": "J7395_v02/hos_011_thumb_C_pain_gone_v02.jpg",
+      "sha256": "e2232ddf48d94fd3d7cdc1af64e8007abf6f3c1f38a97f1a302b59d89ae876a0",
+      "role": "second test arm",
+      "hook": "PASS",
+      "band": "PASS",
+      "phone": "PASS",
+      "verdict": "PAIN / GONE? now names its subject (pain) and asks the film's question; gold PAIN reads first at 168. Seated patient, offered ether flask and packed gallery read as the demonstration moment; band clear of the patient and badge. Same story as the title. Different scene from B (patient's face vs the globe), so the test compares two real ideas."
+    },
+    "A": {
+      "file": "J7395_v02/hos_011_thumb_A_no_ether_v02.jpg",
+      "sha256": "7b7e905ba11659b14b7bcfc5b2dd52f6106564c147603d65d4b8a4220fbb3961",
+      "role": "reserve (not in the launch test)",
+      "hook": "PASS",
+      "band": "PASS",
+      "phone": "PASS (marginal)",
+      "verdict": "The one return worked: pale straps and brass buckles make the empty chair readable at 168 and NO / ETHER names the subject. Not retired. Weakest of the three at phone size (brown chair on brown panelling, the straps carry it, darkest cover: 27.9% of pixels below luma 26), so it is held as a reserve arm and gets no further generations."
+    }
+  },
+  "launchPair": [
+    "B",
+    "C"
+  ],
+  "lead": "B",
+  "titleNote": "Title is provisional: live video AwvVjx1h8sA (Medicalke) shares 'The Day Surgery Stopped Hurting'. J5435 replacement must avoid that hook and get fresh uniqueness/pair review and re-scoring before package lock. Covers carry no title words, so this pair survives a retitle; re-check same-story when the new title lands.",
+  "spend": "GBP 0. No generations, upload, test or Studio action in J7396.",
+  "approval": "Independent cover review PASS for B lead + C second arm; Chief final check-in follows."
+}
