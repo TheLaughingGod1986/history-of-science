@@ -1,0 +1,15 @@
+{
+  "created_at": "2026-12-30T05:14:30.990681+00:00",
+  "project": "hos136",
+  "script": null,
+  "music_cues": [],
+  "prompt": "Original instrumental documentary score exclusively for HOS 136, Oppenheimer, Teller and Bethe: the Trinity test explained. Pace: 66-96 BPM. 1940s American wartime laboratory colour: soft vibraphone with motor off, low alto flute, muted French horn, pizzicato double bass and dry string harmonics, generous space for British narration. Continuous newly composed music for the full 571-second cut. No samples, existing melodies, hooks or quotations.\n0-84s, The Chalkboard Scare, around 66 BPM: restrained tense discovery; held string harmonics, a single low horn and sparse vibraphone, quiet unease without a horror rise.\n84-227s, Checking the Sky, around 92 BPM: crisp rhythmic period pulse under physics explanation; dry col legno strings and pizzicato bass ticking like a slide rule, clean and precise, no drums.\n227-366s, The Plutonium Trap, around 96 BPM: the same crisp pulse, tighter and interlocking, engineering precision with muted horn accents; forward motion, never a chase.\n366-514s, Dawn in the Desert, around 70 BPM: restrained tense wonder; open low strings and alto flute in wide spacing, a slow swell of awe at dawn, lift the harmony, not the volume, no explosion hit.\n514-571s, What the Equations Proved, around 66 BPM: calm reflective wonder; vibraphone and flute settle to a quiet open ending, final fade over the last 3 seconds.\nBlend changes over 3 seconds centred on chapter boundaries. Keep audible low-level music throughout, no internal silent gaps.\nNOT any earlier History of Science, Orbit With Ben or Field Order History bed: NOT the Edison and Tesla (128) bass clarinet, muted cello and viola chamber score; NOT the Accidental Inventions (137) bed; NOT Germs or Periodic Table pads; NOT X-Ray pads or Atom soft piano; NOT Harvey heartbeat or harpsichord; NOT Trees or Vaccine drones and harp; NOT Franklin baroque pulse or wooden flute; NOT Gravity D-minor lute, viol and harp; NOT Surgery modal wooden pulses; NOT Evolution pads and plucks; NOT Orbit cosmic shimmer, piano, celesta or trailer beds; NOT Field Order History sombre repeating pads. NOT vocals, lyrics, speech, drums, marches, triumphal brass, EDM, comedy stings, threatening risers, named-composer imitation or borrowed music.",
+  "length_ms": 571015,
+  "model_id": "music_v2",
+  "force_instrumental": true,
+  "generate": true,
+  "audio_file": "hos136_score_bed_v01.mp3",
+  "status": "generated",
+  "bytes": 3292726,
+  "song_id": "hwLdfEsFKalfyllxCjEF"
+}

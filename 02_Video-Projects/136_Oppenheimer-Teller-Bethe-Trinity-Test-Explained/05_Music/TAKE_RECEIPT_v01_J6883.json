@@ -1,0 +1,43 @@
+{
+  "job": "J6883",
+  "film": "HOS:136",
+  "tool": "orbit-with-ben 04_Audio/tools/generate_music_bed.py --generate (music_v2, force_instrumental), under desk-lock elevenlabs",
+  "asked_ms": 571015,
+  "returned_s": 205.793,
+  "bytes": 3292726,
+  "sha256": "00d8307f50075d9e6bb138ac4a21bb9d24f5ba1eeda54eebb765a4d520e97b85",
+  "song_id_present": true,
+  "sent_utc": "2026-12-30T05:14:30Z",
+  "returned_utc": "2026-12-30T05:14:44Z",
+  "balance_before": {
+    "remaining": 122800,
+    "character_limit": 132316,
+    "current_overage": {
+      "amount": "0",
+      "currency": "usd"
+    },
+    "can_extend_character_limit": false,
+    "status": "active"
+  },
+  "balance_after": {
+    "remaining": 122800,
+    "character_limit": 132316,
+    "current_overage": {
+      "amount": "0",
+      "currency": "usd"
+    },
+    "can_extend_character_limit": false,
+    "status": "active"
+  },
+  "subscription_delta": 0,
+  "history_music_item": "none in /v1/history (TTS rows only)",
+  "credits_estimate": {
+    "on_returned_length_825_per_min": 2830,
+    "on_asked_length_825_per_min": 7852,
+    "recorded_in_ledgers": 7852
+  },
+  "cash": 0,
+  "takes": 1,
+  "retry": false,
+  "lock_note": "~/_desk/locks/elevenlabs.lock was a 0-byte file (05:02Z, no owner.txt, no process in lsof) that desk-lock refused; moved aside to elevenlabs.lock.stale-0byte-J6883 before the take."
+}
