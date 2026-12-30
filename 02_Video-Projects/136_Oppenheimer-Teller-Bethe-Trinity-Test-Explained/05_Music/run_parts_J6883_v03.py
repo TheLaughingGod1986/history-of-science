@@ -1,7 +1,8 @@
+"""Historical J6883 music-part runner record (sanitized for portability under J7448; not authorization to rerun generation or spend credits)."""
 import sys,json,time,subprocess,hashlib,shutil,os
 from pathlib import Path
 from datetime import datetime,timezone
-OWB=Path('~/YouTube/orbit-with-ben')
+OWB=Path.home()/'YouTube/orbit-with-ben'
 WT=Path('/private/tmp/J6883-hos')
 REL=Path('02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/05_Music')
 REC=WT/REL; OUT=Path('/private/tmp/J6883-parts-audio'); OUT.mkdir(exist_ok=True)

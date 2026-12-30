@@ -1,5 +1,7 @@
+"""Historical J6883 join/gate runner record (sanitized for portability under J7448; not authorization to rerun generation or overwrite outputs)."""
 import json,subprocess,hashlib,sys
 from pathlib import Path
+OWB=Path.home()/'YouTube/orbit-with-ben'
 REL=Path('02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained')
 REC=Path('/private/tmp/J6883-hos')/REL/'05_Music'
 FILM=Path('/Volumes/data/studio-live/History Of Science')/REL; MUSIC=FILM/'05_Music'
@@ -33,6 +35,6 @@ print('joined',out,sha,dur,flush=True)
 others=[x for x in json.load(open('/Volumes/MiniWork/scratch/J6861-hos/02_Video-Projects/128_Edison-Tesla-Westinghouse-Why-Do-We-Use-AC-Instead-Of-DC/05_Music/COMPARISON_FILES_J6861_v02.json')) if '/136_' not in x]
 others+=[str(p) for p in sorted((FILM.parent/'128_Edison-Tesla-Westinghouse-Why-Do-We-Use-AC-Instead-Of-DC/05_Music').glob('*')) if p.suffix in ('.mp3','.wav') and not p.name.startswith('._')]
 others=sorted(set(others)); (REC/'COMPARISON_FILES_J6883_v02.json').write_text(json.dumps(others,indent=1)+'\n')
-r=subprocess.run([sys.executable,'~/YouTube/orbit-with-ben/scripts/music_gate.py',str(FILM),'--bed',str(out),'--video',str(FILM/'07_Edit-Project/cut_v03c/hos136_cut_v03c_silent_bed.mp4'),'--out',str(REC/'music_gate_joined_v02_J6883.json'),'--others']+others,capture_output=True,text=True)
+r=subprocess.run([sys.executable,str(OWB/'scripts/music_gate.py'),str(FILM),'--bed',str(out),'--video',str(FILM/'07_Edit-Project/cut_v03c/hos136_cut_v03c_silent_bed.mp4'),'--out',str(REC/'music_gate_joined_v02_J6883.json'),'--others']+others,capture_output=True,text=True)
 (REC/'music_gate_joined_v02_J6883.txt').write_text(r.stdout+r.stderr); print(r.stdout,r.stderr,'gate rc',r.returncode,flush=True)
 sys.exit(r.returncode)

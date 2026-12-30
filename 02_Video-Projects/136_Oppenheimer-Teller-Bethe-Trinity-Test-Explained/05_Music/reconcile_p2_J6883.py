@@ -1,7 +1,8 @@
+"""Historical J6883 Part 2 reconciliation runner record (sanitized for portability under J7448; not authorization to rerun generation or ledger writes)."""
 import json,subprocess,sys
 from pathlib import Path
 from datetime import datetime,timezone
-OWB=Path('~/YouTube/orbit-with-ben')
+OWB=Path.home()/'YouTube/orbit-with-ben'
 REC=Path('/private/tmp/J6883-hos/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/05_Music/RECEIPTS_J6883_v02.jsonl')
 rows=[json.loads(l) for l in REC.read_text().splitlines()]
 r=[x for x in rows if x.get('stage')=='reconciled' and x['id']=='J6883-p2-v02'][-1]
