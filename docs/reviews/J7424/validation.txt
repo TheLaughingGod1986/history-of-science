@@ -69,7 +69,7 @@ No new messages for Grok.
 FAIL: test_no_new_file_has_an_address_and_the_list_is_current (__main__.Ratchet.test_no_new_file_has_an_address_and_the_list_is_current)
 ----------------------------------------------------------------------
 Traceback (most recent call last):
-  File "/Users/ben/_desk/worker/slot2/history-of-science/scripts/test_email_ratchet.py", line 100, in test_no_new_file_has_an_address_and_the_list_is_current
+  File "~/_desk/worker/slot2/history-of-science/scripts/test_email_ratchet.py", line 100, in test_no_new_file_has_an_address_and_the_list_is_current
     self.assertFalse(new, "\nThese files contain a personal email address and both repos are public. Write "
     ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
                           "\"the studio Ultra account\" (or the channel's name) instead:\n  " + "\n  ".join(new))
@@ -155,7 +155,7 @@ atempo check PASS: no new build above 1.06 (23 known file(s) listed above).
   - ESM syntax in a file loaded as CommonJS (vitest.config.ts:1:1). Use a `.mjs` extension or set `"type": "module"` in the closest package.json
 Set `VITE_CONFIG_NATIVE_IGNORE_WARNING=true` to suppress this warning.
 
- RUN  v4.1.12 /Users/ben/_desk/worker/slot2/history-of-science/07_Content-Ops
+ RUN  v4.1.12 ~/_desk/worker/slot2/history-of-science/07_Content-Ops
 
 
  Test Files  1 passed (1)
