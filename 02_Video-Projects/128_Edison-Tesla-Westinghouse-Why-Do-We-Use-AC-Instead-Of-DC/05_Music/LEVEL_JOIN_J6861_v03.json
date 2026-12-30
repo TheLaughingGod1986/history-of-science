@@ -1,0 +1,18 @@
+{
+  "filter_complex": [
+    "[0:a]atrim=duration=100.602,asetpts=PTS-STARTPTS,loudnorm=I=-24:LRA=11:TP=-3,aformat=sample_rates=44100:channel_layouts=stereo[a0]",
+    "[1:a]atrim=duration=131.3,asetpts=PTS-STARTPTS,loudnorm=I=-24:LRA=11:TP=-3,aformat=sample_rates=44100:channel_layouts=stereo[a1]",
+    "[2:a]atrim=duration=103.38,asetpts=PTS-STARTPTS,loudnorm=I=-24:LRA=11:TP=-3,aformat=sample_rates=44100:channel_layouts=stereo[a2]",
+    "[3:a]atrim=duration=102.82,asetpts=PTS-STARTPTS,loudnorm=I=-24:LRA=11:TP=-3,aformat=sample_rates=44100:channel_layouts=stereo[a3]",
+    "[4:a]atrim=duration=107.132,asetpts=PTS-STARTPTS,loudnorm=I=-24:LRA=11:TP=-3,aformat=sample_rates=44100:channel_layouts=stereo[a4]",
+    "[5:a]atrim=duration=102.48,asetpts=PTS-STARTPTS,loudnorm=I=-24:LRA=11:TP=-3,aformat=sample_rates=44100:channel_layouts=stereo[a5]",
+    "[a0][a1]acrossfade=d=3:c1=tri:c2=tri[j1]",
+    "[j1][a2]acrossfade=d=3:c1=tri:c2=tri[j2]",
+    "[j2][a3]acrossfade=d=3:c1=tri:c2=tri[j3]",
+    "[j3][a4]acrossfade=d=3:c1=tri:c2=tri[j4]",
+    "[j4][a5]acrossfade=d=3:c1=tri:c2=tri[j5]",
+    "[j5]atrim=duration=632.714,afade=t=out:st=629.714:d=3[out]"
+  ],
+  "bed_sha256": "5b191fcab648b457211cf21083e6e14003d77eb97f0a7b521a1c8eaaa38c0638",
+  "parent_plan": "hos128_joined_score_bed_v02_plan.json"
+}
