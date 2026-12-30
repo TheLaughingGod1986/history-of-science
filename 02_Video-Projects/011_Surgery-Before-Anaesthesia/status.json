@@ -3,7 +3,7 @@
   "title": "Anesthesia: The Day Surgery Stopped Hurting",
   "air": "2027-02-11",
   "ready_by": "2026-12-06",
-  "summary": "Film passed by the Chief on 30 Dec 2026: master_v05 (SHA-256 cb0543d9…), film score 10/10. Left: the three thumbnails and their marks, then Ben's watch. Airs Thu 11 Feb 2027.",
+  "summary": "Film passed by the Chief on 30 Dec 2026: master_v05 (SHA-256 cb0543d9…), film score 10/10. Covers reviewed in J7396: B ETHER / 1846 leads, C PAIN / GONE? second arm. Left: Ben's watch by 15 Jan, title replacement (J5435). Airs Thu 11 Feb 2027.",
   "stages": {
     "topic": {
       "state": "done",
@@ -80,23 +80,16 @@
       "left": "independent J7334 motion/audio review of master_v05 and both scores"
     },
     "thumbnails": {
-      "state": "doing",
+      "state": "done",
       "due": "2026-12-12",
-      "owner": "codex",
+      "owner": "claudecode",
       "since": "2026-12-30",
-      "underway": false,
-      "steps": [
-        1,
-        2
-      ],
-      "steps_unit": "thumbnail build & marking",
-      "waiting": "J7376 non-maker marking of A/B/C thumbnails and Chief pick before Ben watch",
-      "note": "J7375 built 3 1280x720 options (A WIDE/AWAKE, B ETHER/1846, C FEEL/NOTHING?) on Flow Nano Banana 2.1 at 0 cr (7932->7932); masters and preview/style/8:41-badge/best-performers sheets SHA-256 verified on NAS; not self-marked, no upload or test set."
+      "note": "Accepted by the Chief (claude, 30 Dec 2026): B ETHER / 1846 leads, C PAIN / GONE? is the second arm, A NO / ETHER is kept as a spare. J7396 independent review (not a maker): B ETHER / 1846 leads (66edaefe…), corrected C PAIN / GONE? v02 second test arm (e2232ddf…), A NO / ETHER v02 now readable, kept as reserve. HOOK/BAND/PHONE PASS for all three. 08_Thumbnail/THUMBS_INDEX_v02.json. title provisional (near-copy, J5435)."
     },
     "ben_ok": {
       "state": "todo",
-      "due": "2026-12-14",
-      "waiting": "Ben watch by Mon 14 Dec 18:00 London for Thu 17 Dec air"
+      "due": "2027-01-15",
+      "waiting": "Ben's private watch of master_v05 (cb0543d9…) with lead cover B by 15 Jan 2027 18:00 London (J7396 awaits_ben). Airs Thu 11 Feb 2027. Title provisional."
     },
     "scheduled": {
       "state": "todo",
