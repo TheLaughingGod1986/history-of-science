@@ -1,0 +1,228 @@
+{
+  "plan": [
+    {
+      "t0": 0.0,
+      "t1": 1.177,
+      "plate": "04_Generated-Clips/part03/raw/v01/03b_lancet_case_t1.mp4",
+      "in_s": 1.2,
+      "crop_x": 900,
+      "lands_on": 0,
+      "hold_s": 1.177
+    },
+    {
+      "t0": 1.177,
+      "t1": 3.728,
+      "plate": "04_Generated-Clips/part04/raw/v01/02_variolation_calm_t1.mp4",
+      "in_s": 0.4,
+      "crop_x": 1050,
+      "lands_on": "He",
+      "hold_s": 2.551
+    },
+    {
+      "t0": 3.728,
+      "t1": 6.707,
+      "plate": "04_Generated-Clips/part03/raw/v01/04_lancet_touch_t1.mp4",
+      "in_s": 0.4,
+      "crop_x": 640,
+      "lands_on": "the",
+      "hold_s": 2.979
+    },
+    {
+      "t0": 6.707,
+      "t1": 9.679,
+      "plate": "04_Generated-Clips/part03/raw/v01/06_mild_fever_t1.mp4",
+      "in_s": 0.4,
+      "crop_x": 640,
+      "lands_on": "which",
+      "hold_s": 2.972
+    },
+    {
+      "t0": 9.679,
+      "t1": 12.361,
+      "plate": "04_Generated-Clips/part03/raw/v01/05b_week_passes_t1.mp4",
+      "in_s": 0.4,
+      "crop_x": 640,
+      "lands_on": "Then",
+      "hold_s": 2.682
+    },
+    {
+      "t0": 12.361,
+      "t1": 14.4,
+      "plate": "04_Generated-Clips/part03/raw/v01/07_playing_garden_t1.mp4",
+      "in_s": 0.4,
+      "crop_x": 640,
+      "lands_on": "A",
+      "hold_s": 2.039
+    },
+    {
+      "t0": 14.4,
+      "t1": 17.093,
+      "plate": "04_Generated-Clips/part02/raw/v01/13_casebook_t1.mp4",
+      "in_s": 0.4,
+      "crop_x": 640,
+      "lands_on": "In",
+      "hold_s": 2.693
+    },
+    {
+      "t0": 17.093,
+      "t1": 18.691,
+      "plate": "04_Generated-Clips/part04/raw/v01/05_days_pass_t1.mp4",
+      "in_s": 4.5,
+      "crop_x": 640,
+      "lands_on": "Months",
+      "hold_s": 1.598
+    },
+    {
+      "t0": 18.691,
+      "t1": 21.244,
+      "plate": "04_Generated-Clips/part04/raw/v01/06b_still_nothing_t1.mp4",
+      "in_s": 0.4,
+      "crop_x": 640,
+      "lands_on": "Still",
+      "hold_s": 2.553
+    },
+    {
+      "t0": 21.244,
+      "t1": 22.394,
+      "plate": "04_Generated-Clips/part03/raw/v01/03b_lancet_case_t1.mp4",
+      "in_s": 0.050000000000000044,
+      "crop_x": 900,
+      "lands_on": "loop",
+      "hold_s": 1.15
+    }
+  ],
+  "overlays": [
+    {
+      "role": "hook",
+      "text": "THE FIRST TEST",
+      "t0": 0.0,
+      "t1": 2.0
+    },
+    {
+      "role": "vo",
+      "text": "Jenner did the test.",
+      "t0": 0.019,
+      "t1": 1.297
+    },
+    {
+      "role": "vo",
+      "text": "He gave James a standard",
+      "t0": 1.297,
+      "t1": 2.754
+    },
+    {
+      "role": "vo",
+      "text": "variolation, the old",
+      "t0": 2.754,
+      "t1": 4.255
+    },
+    {
+      "role": "vo",
+      "text": "treatment that used real",
+      "t0": 4.255,
+      "t1": 5.569
+    },
+    {
+      "role": "vo",
+      "text": "smallpox matter,",
+      "t0": 5.569,
+      "t1": 6.827
+    },
+    {
+      "role": "vo",
+      "text": "which would normally cause at",
+      "t0": 6.827,
+      "t1": 8.008
+    },
+    {
+      "role": "vo",
+      "text": "least a mild illness.",
+      "t0": 8.008,
+      "t1": 9.799
+    },
+    {
+      "role": "vo",
+      "text": "Then he waited.",
+      "t0": 9.799,
+      "t1": 10.799
+    },
+    {
+      "role": "vo",
+      "text": "One day.",
+      "t0": 10.799,
+      "t1": 11.492
+    },
+    {
+      "role": "vo",
+      "text": "Three days.",
+      "t0": 11.492,
+      "t1": 12.481
+    },
+    {
+      "role": "vo",
+      "text": "A week.",
+      "t0": 12.481,
+      "t1": 13.279
+    },
+    {
+      "role": "vo",
+      "text": "Nothing happened.",
+      "t0": 13.279,
+      "t1": 14.52
+    },
+    {
+      "role": "vo",
+      "text": "In Jenner's words,",
+      "t0": 14.52,
+      "t1": 15.663
+    },
+    {
+      "role": "vo",
+      "text": "no disease followed.",
+      "t0": 15.663,
+      "t1": 17.213
+    },
+    {
+      "role": "vo",
+      "text": "Months later,",
+      "t0": 17.213,
+      "t1": 17.922
+    },
+    {
+      "role": "vo",
+      "text": "he tried again.",
+      "t0": 17.922,
+      "t1": 18.811
+    },
+    {
+      "role": "vo",
+      "text": "Still nothing.",
+      "t0": 18.811,
+      "t1": 20.108
+    },
+    {
+      "role": "vo",
+      "text": "The cowpox had protected the",
+      "t0": 20.108,
+      "t1": 21.693
+    },
+    {
+      "role": "vo",
+      "text": "boy.",
+      "t0": 21.693,
+      "t1": 22.229
+    },
+    {
+      "role": "title",
+      "text": "Why Vaccines Are Named After a Cow",
+      "t0": 9.0,
+      "t1": 14.0
+    },
+    {
+      "role": "who",
+      "text": "EDWARD JENNER \u00b7 1 July 1796 \u00b7 Berkeley",
+      "t0": 2.05,
+      "t1": 5.45
+    }
+  ]
+}

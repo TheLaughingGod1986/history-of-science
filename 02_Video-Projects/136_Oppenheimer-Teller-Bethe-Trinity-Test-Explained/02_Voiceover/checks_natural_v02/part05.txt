@@ -1,0 +1,7 @@
+FAIL  ch04.wav  1:22.37  mean -23.6 dB  peak -3.9 dB  129 wpm
+   endpoint (48000Hz 2ch): last_10ms -91.76 dB  complete=True  verdict=PASS
+   FAIL  replace at ~0:47.86: script 'neutrons from plutonium 2 40 in 1944 they' / heard 'neutrons from plutonium 240 in 1944 they' — number/date value differs — listen, then regenerate that sentence alone if real
+   FAIL  replace at ~1:20.62: script 'graphite bricks beneath a chicago squash court' / heard 'graphite bricks beneath the chicago squash court' — listen, then regenerate that sentence alone if real
+   warn  pace 129 wpm (< 145); expect a long film — see STUDIO_PLAYBOOK.md §4 speed
+   warn  replace at ~0:02.88: script 'sand beneath the vaporised tower had fused' / heard 'sand beneath the vaporized tower had fused' — sounds alike (likely the transcriber); listen
+   warn  replace at ~0:07.90: script 'that scientists named trinitite overhead the sky' / heard 'that scientists named trinotite overhead the sky' — sounds alike (likely the transcriber); listen

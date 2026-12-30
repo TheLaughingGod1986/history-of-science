@@ -1,0 +1,202 @@
+{
+  "plan": [
+    {
+      "t0": 0.0,
+      "t1": 2.502,
+      "plate": "04_Generated-Clips/part05/raw/v01/09_meadow_golden_t1.mp4",
+      "in_s": 2.2,
+      "crop_x": 660,
+      "lands_on": 0
+    },
+    {
+      "t0": 2.502,
+      "t1": 5.569,
+      "plate": "04_Generated-Clips/part02/raw/v01/06_jesty_family_t1.mp4",
+      "in_s": 0.4,
+      "crop_x": 660,
+      "lands_on": "Benjamin"
+    },
+    {
+      "t0": 5.569,
+      "t1": 7.355,
+      "plate": "04_Generated-Clips/part04/raw/v01/10_garden_hut_t1.mp4",
+      "in_s": 0.4,
+      "crop_x": 640,
+      "lands_on": "He"
+    },
+    {
+      "t0": 7.355,
+      "t1": 10.459,
+      "plate": "04_Generated-Clips/part04/raw/v01/08_soho_press_t1.mp4",
+      "in_s": 0.4,
+      "crop_x": 820,
+      "lands_on": "seventeen"
+    },
+    {
+      "t0": 10.459,
+      "t1": 14.808,
+      "plate": "04_Generated-Clips/part05/raw/v01/10_history_book_t1.mp4",
+      "in_s": 0.4,
+      "crop_x": 640,
+      "lands_on": "He"
+    },
+    {
+      "t0": 14.808,
+      "t1": 17.772,
+      "plate": "04_Generated-Clips/part01/raw/v01/01_cow_meadow_t1.mp4",
+      "in_s": 0.4,
+      "crop_x": 660,
+      "lands_on": "which"
+    },
+    {
+      "t0": 17.772,
+      "t1": 21.16,
+      "plate": "04_Generated-Clips/part04/raw/v01/10a_packets_t1.mp4",
+      "in_s": 0.4,
+      "crop_x": 640,
+      "lands_on": "From"
+    },
+    {
+      "t0": 21.16,
+      "t1": 24.16,
+      "plate": "04_Generated-Clips/part05/raw/v01/09_meadow_golden_t1.mp4",
+      "in_s": 2.2,
+      "crop_x": 660,
+      "lands_on": "loop"
+    }
+  ],
+  "overlays": [
+    {
+      "role": "hook",
+      "text": "NOT THE FIRST",
+      "t0": 0.0,
+      "t1": 2.0
+    },
+    {
+      "role": "vo",
+      "text": "Jenner wasn't the first to",
+      "t0": 0.019,
+      "t1": 1.474
+    },
+    {
+      "role": "vo",
+      "text": "try cowpox.",
+      "t0": 1.474,
+      "t1": 2.622
+    },
+    {
+      "role": "vo",
+      "text": "Benjamin Jesty had done it",
+      "t0": 2.622,
+      "t1": 4.152
+    },
+    {
+      "role": "vo",
+      "text": "twenty-two years earlier.",
+      "t0": 4.152,
+      "t1": 5.689
+    },
+    {
+      "role": "vo",
+      "text": "He tested more people,",
+      "t0": 5.689,
+      "t1": 7.243
+    },
+    {
+      "role": "vo",
+      "text": "and in seventeen ninety-eight he",
+      "t0": 7.243,
+      "t1": 8.85
+    },
+    {
+      "role": "vo",
+      "text": "paid to print a short",
+      "t0": 8.85,
+      "t1": 10.047
+    },
+    {
+      "role": "vo",
+      "text": "book.",
+      "t0": 10.047,
+      "t1": 10.579
+    },
+    {
+      "role": "vo",
+      "text": "He called the disease by",
+      "t0": 10.579,
+      "t1": 11.813
+    },
+    {
+      "role": "vo",
+      "text": "a Latin name,",
+      "t0": 11.813,
+      "t1": 12.882
+    },
+    {
+      "role": "vo",
+      "text": "variolae vaccinae,",
+      "t0": 12.882,
+      "t1": 14.928
+    },
+    {
+      "role": "vo",
+      "text": "which means",
+      "t0": 14.928,
+      "t1": 16.075
+    },
+    {
+      "role": "vo",
+      "text": "smallpox of the",
+      "t0": 16.075,
+      "t1": 17.29
+    },
+    {
+      "role": "vo",
+      "text": "cow.",
+      "t0": 17.29,
+      "t1": 17.892
+    },
+    {
+      "role": "vo",
+      "text": "From vacca,",
+      "t0": 17.892,
+      "t1": 19.103
+    },
+    {
+      "role": "vo",
+      "text": "the Latin word for cow,",
+      "t0": 19.103,
+      "t1": 20.763
+    },
+    {
+      "role": "vo",
+      "text": "came the name for the",
+      "t0": 20.763,
+      "t1": 21.779
+    },
+    {
+      "role": "vo",
+      "text": "treatment: vaccination.",
+      "t0": 21.779,
+      "t1": 23.988
+    },
+    {
+      "role": "title",
+      "text": "Why Vaccines Are Named After a Cow",
+      "t0": 9.0,
+      "t1": 14.0
+    },
+    {
+      "role": "cta",
+      "text": "watch the full film \u2192",
+      "t0": 21.16,
+      "t1": 24.08
+    },
+    {
+      "role": "who",
+      "text": "BENJAMIN JESTY \u00b7 Dorset \u00b7 1774",
+      "t0": 2.4,
+      "t1": 5.8
+    }
+  ]
+}

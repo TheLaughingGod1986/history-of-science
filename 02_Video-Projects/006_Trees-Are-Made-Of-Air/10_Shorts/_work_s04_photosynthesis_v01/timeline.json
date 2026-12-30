@@ -1,0 +1,208 @@
+{
+  "plan": [
+    {
+      "t0": 0.0,
+      "t1": 3.262,
+      "plate": "04_Generated-Clips/part05/raw/v01/06_leaf_in_t1.mp4",
+      "in_s": 0.3,
+      "crop_x": 656,
+      "lands_on": 0
+    },
+    {
+      "t0": 3.262,
+      "t1": 5.834,
+      "plate": "04_Generated-Clips/part02/raw/v01/05_pure_water_t1.mp4",
+      "in_s": 0.4,
+      "crop_x": 656,
+      "lands_on": "It"
+    },
+    {
+      "t0": 5.834,
+      "t1": 10.34,
+      "plate": "04_Generated-Clips/part05/raw/v01/07_sugar_oxygen_t1.mp4",
+      "in_s": 0.3,
+      "crop_x": 656,
+      "lands_on": "Then,"
+    },
+    {
+      "t0": 10.34,
+      "t1": 12.407,
+      "plate": "04_Generated-Clips/part04/raw/v01/05_bubbles_macro_t1.mp4",
+      "in_s": 0.4,
+      "crop_x": 656,
+      "lands_on": "and"
+    },
+    {
+      "t0": 12.407,
+      "t1": 15.194,
+      "plate": "04_Generated-Clips/part05/raw/v01/08_sugar_wood_t1.mp4",
+      "in_s": 0.3,
+      "crop_x": 656,
+      "lands_on": "That"
+    },
+    {
+      "t0": 15.194,
+      "t1": 18.496,
+      "plate": "04_Generated-Clips/part05/raw/v01/14_built_from_sky_t1.mp4",
+      "in_s": 0.3,
+      "crop_x": 656,
+      "lands_on": "leaves,"
+    },
+    {
+      "t0": 18.496,
+      "t1": 22.327,
+      "plate": "04_Generated-Clips/part01/raw/v01/01_willow_air_t1.mp4",
+      "in_s": 0.5,
+      "crop_x": 656,
+      "lands_on": "About"
+    },
+    {
+      "t0": 22.327,
+      "t1": 25.527,
+      "plate": "04_Generated-Clips/part05/raw/v01/06_leaf_in_t1.mp4",
+      "in_s": 0.3,
+      "crop_x": 656,
+      "lands_on": "loop"
+    }
+  ],
+  "overlays": [
+    {
+      "role": "hook",
+      "text": "AIR TO WOOD",
+      "t0": 0.0,
+      "t1": 2.0
+    },
+    {
+      "role": "vo",
+      "text": "A leaf takes in carbon",
+      "t0": 0.0,
+      "t1": 1.363
+    },
+    {
+      "role": "vo",
+      "text": "dioxide through tiny",
+      "t0": 1.363,
+      "t1": 2.588
+    },
+    {
+      "role": "vo",
+      "text": "pores.",
+      "t0": 2.588,
+      "t1": 3.412
+    },
+    {
+      "role": "vo",
+      "text": "It draws up water through",
+      "t0": 3.412,
+      "t1": 4.941
+    },
+    {
+      "role": "vo",
+      "text": "its roots.",
+      "t0": 4.941,
+      "t1": 5.984
+    },
+    {
+      "role": "vo",
+      "text": "Then, with the energy of",
+      "t0": 5.984,
+      "t1": 7.403
+    },
+    {
+      "role": "vo",
+      "text": "sunlight, it joins",
+      "t0": 7.403,
+      "t1": 8.855
+    },
+    {
+      "role": "vo",
+      "text": "them together into",
+      "t0": 8.855,
+      "t1": 9.686
+    },
+    {
+      "role": "vo",
+      "text": "sugar, and lets the",
+      "t0": 9.686,
+      "t1": 11.007
+    },
+    {
+      "role": "vo",
+      "text": "spare oxygen go.",
+      "t0": 11.007,
+      "t1": 12.557
+    },
+    {
+      "role": "vo",
+      "text": "That sugar",
+      "t0": 12.557,
+      "t1": 13.814
+    },
+    {
+      "role": "vo",
+      "text": "becomes everything else:",
+      "t0": 13.814,
+      "t1": 15.344
+    },
+    {
+      "role": "vo",
+      "text": "leaves, roots,",
+      "t0": 15.344,
+      "t1": 16.933
+    },
+    {
+      "role": "vo",
+      "text": "bark and wood.",
+      "t0": 16.933,
+      "t1": 18.646
+    },
+    {
+      "role": "vo",
+      "text": "About half of",
+      "t0": 18.646,
+      "t1": 20.058
+    },
+    {
+      "role": "vo",
+      "text": "dry wood is",
+      "t0": 20.058,
+      "t1": 21.022
+    },
+    {
+      "role": "vo",
+      "text": "carbon, and",
+      "t0": 21.022,
+      "t1": 22.384
+    },
+    {
+      "role": "vo",
+      "text": "every bit of that carbon",
+      "t0": 22.384,
+      "t1": 23.728
+    },
+    {
+      "role": "vo",
+      "text": "came out of the air.",
+      "t0": 23.728,
+      "t1": 25.171
+    },
+    {
+      "role": "title",
+      "text": "The Willow Tree That Was Made of Air",
+      "t0": 9.0,
+      "t1": 14.0
+    },
+    {
+      "role": "cta",
+      "text": "watch the full film \u2192",
+      "t0": 22.327,
+      "t1": 25.447
+    },
+    {
+      "role": "who",
+      "text": "DE SAUSSURE \u00b7 Geneva, 1804",
+      "t0": 18.5,
+      "t1": 22.1
+    }
+  ]
+}

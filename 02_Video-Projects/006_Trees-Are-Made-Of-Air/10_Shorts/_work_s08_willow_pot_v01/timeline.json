@@ -1,0 +1,204 @@
+{
+  "plan": [
+    {
+      "t0": 0.0,
+      "t1": 2.762,
+      "plate": "04_Generated-Clips/part01/raw/v01/11_shoot_in_pot_t1.mp4",
+      "in_s": 0.2,
+      "crop_x": 480,
+      "lands_on": 0
+    },
+    {
+      "t0": 2.762,
+      "t1": 5.947,
+      "plate": "04_Generated-Clips/part01/raw/v01/10_van_helmont_sack_t1.mp4",
+      "in_s": 0.8,
+      "crop_x": 560,
+      "lands_on": "two"
+    },
+    {
+      "t0": 5.947,
+      "t1": 9.198,
+      "plate": "04_Generated-Clips/part02/raw/v01/03_willow_shoot_scale_t1.mp4",
+      "in_s": 0.4,
+      "crop_x": 560,
+      "lands_on": "planted"
+    },
+    {
+      "t0": 9.198,
+      "t1": 12.292,
+      "plate": "04_Generated-Clips/part02/raw/v01/04_lid_rain_t1.mp4",
+      "in_s": 1.5,
+      "crop_x": 656,
+      "lands_on": "Then,"
+    },
+    {
+      "t0": 12.292,
+      "t1": 14.239,
+      "plate": "04_Generated-Clips/part02/raw/v01_trim/08_haul_tree_t1_trim_0to4p8.mp4",
+      "in_s": 0.5,
+      "crop_x": 520,
+      "lands_on": "the"
+    },
+    {
+      "t0": 14.239,
+      "t1": 17.356,
+      "plate": "04_Generated-Clips/part02/raw/v01/13_tree_vs_pinch_t1.mp4",
+      "in_s": 0.4,
+      "crop_x": 420,
+      "lands_on": "A"
+    },
+    {
+      "t0": 17.356,
+      "t1": 19.749,
+      "plate": "04_Generated-Clips/part02/raw/v01/12_pointer_short_t1.mp4",
+      "in_s": 0.5,
+      "crop_x": 320,
+      "lands_on": "and"
+    },
+    {
+      "t0": 19.749,
+      "t1": 21.424,
+      "plate": "04_Generated-Clips/part01/raw/v01/02_balance_trunk_t1.mp4",
+      "in_s": 0.3,
+      "crop_x": 520,
+      "lands_on": "The"
+    },
+    {
+      "t0": 21.424,
+      "t1": 24.424,
+      "plate": "04_Generated-Clips/part01/raw/v01/11_shoot_in_pot_t1.mp4",
+      "in_s": 0.2,
+      "crop_x": 480,
+      "lands_on": "loop"
+    }
+  ],
+  "overlays": [
+    {
+      "role": "hook",
+      "text": "TREE IN POT",
+      "t0": 0.0,
+      "t1": 2.0
+    },
+    {
+      "role": "vo",
+      "text": "He took a big clay",
+      "t0": 0.02,
+      "t1": 1.549
+    },
+    {
+      "role": "vo",
+      "text": "pot and filled it with",
+      "t0": 1.549,
+      "t1": 2.882
+    },
+    {
+      "role": "vo",
+      "text": "two hundred pounds of soil,",
+      "t0": 2.882,
+      "t1": 4.731
+    },
+    {
+      "role": "vo",
+      "text": "Then he",
+      "t0": 4.731,
+      "t1": 6.067
+    },
+    {
+      "role": "vo",
+      "text": "planted a young willow that",
+      "t0": 6.067,
+      "t1": 7.557
+    },
+    {
+      "role": "vo",
+      "text": "weighed five pounds.",
+      "t0": 7.557,
+      "t1": 9.318
+    },
+    {
+      "role": "vo",
+      "text": "Then, after",
+      "t0": 9.318,
+      "t1": 10.902
+    },
+    {
+      "role": "vo",
+      "text": "five years,",
+      "t0": 10.902,
+      "t1": 11.974
+    },
+    {
+      "role": "vo",
+      "text": "he pulled the tree out",
+      "t0": 11.974,
+      "t1": 13.157
+    },
+    {
+      "role": "vo",
+      "text": "and weighed it.",
+      "t0": 13.157,
+      "t1": 14.359
+    },
+    {
+      "role": "vo",
+      "text": "A hundred and sixty-four",
+      "t0": 14.359,
+      "t1": 15.877
+    },
+    {
+      "role": "vo",
+      "text": "pounds of new tree,",
+      "t0": 15.877,
+      "t1": 17.476
+    },
+    {
+      "role": "vo",
+      "text": "and only two ounces of",
+      "t0": 17.476,
+      "t1": 18.727
+    },
+    {
+      "role": "vo",
+      "text": "soil gone.",
+      "t0": 18.727,
+      "t1": 19.869
+    },
+    {
+      "role": "vo",
+      "text": "The tree had not",
+      "t0": 19.869,
+      "t1": 21.209
+    },
+    {
+      "role": "vo",
+      "text": "eaten the soil.",
+      "t0": 21.209,
+      "t1": 22.346
+    },
+    {
+      "role": "vo",
+      "text": "So why had it grown?",
+      "t0": 22.346,
+      "t1": 24.06
+    },
+    {
+      "role": "title",
+      "text": "The Willow Tree That Was Made of Air",
+      "t0": 9.0,
+      "t1": 14.0
+    },
+    {
+      "role": "cta",
+      "text": "watch the full film \u2192",
+      "t0": 21.424,
+      "t1": 24.344
+    },
+    {
+      "role": "who",
+      "text": "VAN HELMONT \u00b7 Vilvoorde, 1600s",
+      "t0": 2.4,
+      "t1": 6.0
+    }
+  ]
+}

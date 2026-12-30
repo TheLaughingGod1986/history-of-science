@@ -1,0 +1,196 @@
+{
+  "plan": [
+    {
+      "t0": 0.0,
+      "t1": 3.233,
+      "plate": "04_Generated-Clips/part03/raw/v01/11_candle_tall_t1.mp4",
+      "in_s": 2.0,
+      "crop_x": 560,
+      "lands_on": 0
+    },
+    {
+      "t0": 3.233,
+      "t1": 5.652,
+      "plate": "04_Generated-Clips/part03/raw/v01/08_candles_out_t1.mp4",
+      "in_s": 5.4,
+      "crop_x": 460,
+      "lands_on": "flame"
+    },
+    {
+      "t0": 5.652,
+      "t1": 8.403,
+      "plate": "04_Generated-Clips/part03/raw/v01/07_priestley_t1.mp4",
+      "in_s": 2.2,
+      "crop_x": 656,
+      "lands_on": "behind"
+    },
+    {
+      "t0": 8.403,
+      "t1": 13.036,
+      "plate": "04_Generated-Clips/part03/raw/v01/10_mint_jar_t1.mp4",
+      "in_s": 0.3,
+      "crop_x": 590,
+      "lands_on": "He"
+    },
+    {
+      "t0": 13.036,
+      "t1": 16.683,
+      "plate": "04_Generated-Clips/part04/raw/v01/06_collect_blaze_t3.mp4",
+      "in_s": 3.6,
+      "crop_x": 656,
+      "lands_on": "Ten"
+    },
+    {
+      "t0": 16.683,
+      "t1": 18.806,
+      "plate": "04_Generated-Clips/part03/raw/v01/15_quill_vegetable_t1.mp4",
+      "in_s": 0.4,
+      "crop_x": 656,
+      "lands_on": "It"
+    },
+    {
+      "t0": 18.806,
+      "t1": 20.734,
+      "plate": "04_Generated-Clips/part03/raw/v01/14_trees_breathe_t1.mp4",
+      "in_s": 3.2,
+      "crop_x": 656,
+      "lands_on": "Something"
+    },
+    {
+      "t0": 20.734,
+      "t1": 23.734,
+      "plate": "04_Generated-Clips/part03/raw/v01/11_candle_tall_t1.mp4",
+      "in_s": 2.0,
+      "crop_x": 560,
+      "lands_on": "loop"
+    }
+  ],
+  "overlays": [
+    {
+      "role": "hook",
+      "text": "MINT IN GLASS",
+      "t0": 0.0,
+      "t1": 2.0
+    },
+    {
+      "role": "vo",
+      "text": "If you burn a candle",
+      "t0": 0.02,
+      "t1": 1.2
+    },
+    {
+      "role": "vo",
+      "text": "inside a sealed glass",
+      "t0": 1.2,
+      "t1": 2.517
+    },
+    {
+      "role": "vo",
+      "text": "jar, the flame soon",
+      "t0": 2.517,
+      "t1": 4.172
+    },
+    {
+      "role": "vo",
+      "text": "dies, and the air left",
+      "t0": 4.172,
+      "t1": 5.772
+    },
+    {
+      "role": "vo",
+      "text": "behind won't let another",
+      "t0": 5.772,
+      "t1": 7.173
+    },
+    {
+      "role": "vo",
+      "text": "candle burn.",
+      "t0": 7.173,
+      "t1": 8.523
+    },
+    {
+      "role": "vo",
+      "text": "He slipped a sprig of",
+      "t0": 8.523,
+      "t1": 9.699
+    },
+    {
+      "role": "vo",
+      "text": "mint into a jar of",
+      "t0": 9.699,
+      "t1": 10.766
+    },
+    {
+      "role": "vo",
+      "text": "that injured air,",
+      "t0": 10.766,
+      "t1": 12.058
+    },
+    {
+      "role": "vo",
+      "text": "and waited.",
+      "t0": 12.058,
+      "t1": 13.156
+    },
+    {
+      "role": "vo",
+      "text": "Ten days later,",
+      "t0": 13.156,
+      "t1": 15.051
+    },
+    {
+      "role": "vo",
+      "text": "he lowered in another candle.",
+      "t0": 15.051,
+      "t1": 16.803
+    },
+    {
+      "role": "vo",
+      "text": "It burned perfectly",
+      "t0": 16.803,
+      "t1": 18.215
+    },
+    {
+      "role": "vo",
+      "text": "well.",
+      "t0": 18.215,
+      "t1": 18.926
+    },
+    {
+      "role": "vo",
+      "text": "Something had to be",
+      "t0": 18.926,
+      "t1": 20.348
+    },
+    {
+      "role": "vo",
+      "text": "putting it back.",
+      "t0": 20.348,
+      "t1": 21.717
+    },
+    {
+      "role": "vo",
+      "text": "Plants repair the air.",
+      "t0": 21.717,
+      "t1": 23.368
+    },
+    {
+      "role": "title",
+      "text": "The Willow Tree That Was Made of Air",
+      "t0": 9.0,
+      "t1": 14.0
+    },
+    {
+      "role": "cta",
+      "text": "watch the full film \u2192",
+      "t0": 20.734,
+      "t1": 23.654
+    },
+    {
+      "role": "who",
+      "text": "JOSEPH PRIESTLEY \u00b7 Leeds, 1771",
+      "t0": 4.8,
+      "t1": 8.4
+    }
+  ]
+}

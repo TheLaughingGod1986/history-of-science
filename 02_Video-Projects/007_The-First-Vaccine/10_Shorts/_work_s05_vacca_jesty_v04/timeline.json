@@ -1,0 +1,228 @@
+{
+  "plan": [
+    {
+      "t0": 0.0,
+      "t1": 2.306,
+      "plate": "04_Generated-Clips/part05/raw/v01/09_meadow_golden_t1.mp4",
+      "in_s": 4.2,
+      "crop_x": 660,
+      "lands_on": 0,
+      "hold_s": 2.306
+    },
+    {
+      "t0": 2.306,
+      "t1": 5.597,
+      "plate": "04_Generated-Clips/part02/raw/v01/06_jesty_family_t1.mp4",
+      "in_s": 0.4,
+      "crop_x": 660,
+      "lands_on": "Benjamin",
+      "hold_s": 3.291
+    },
+    {
+      "t0": 5.597,
+      "t1": 7.228,
+      "plate": "04_Generated-Clips/part04/raw/v01/10_garden_hut_t1.mp4",
+      "in_s": 0.4,
+      "crop_x": 640,
+      "lands_on": "He",
+      "hold_s": 1.631
+    },
+    {
+      "t0": 7.228,
+      "t1": 10.56,
+      "plate": "04_Generated-Clips/part04/raw/v01/08_soho_press_t1.mp4",
+      "in_s": 0.4,
+      "crop_x": 820,
+      "lands_on": "seventeen",
+      "hold_s": 3.332
+    },
+    {
+      "t0": 10.56,
+      "t1": 12.0,
+      "plate": "04_Generated-Clips/part05/raw/v01/10_history_book_t1.mp4",
+      "in_s": 0.4,
+      "crop_x": 640,
+      "lands_on": "He",
+      "hold_s": 1.44
+    },
+    {
+      "t0": 12.0,
+      "t1": 15.213,
+      "plate": "04_Generated-Clips/part03/raw/v01/05_quill_writes_t1.mp4",
+      "in_s": 0.4,
+      "crop_x": 640,
+      "lands_on": "Latin",
+      "hold_s": 3.213
+    },
+    {
+      "t0": 15.213,
+      "t1": 18.42,
+      "plate": "04_Generated-Clips/part01/raw/v01/01_cow_meadow_t1.mp4",
+      "in_s": 0.4,
+      "crop_x": 660,
+      "lands_on": "which",
+      "hold_s": 3.207
+    },
+    {
+      "t0": 18.42,
+      "t1": 21.307,
+      "plate": "04_Generated-Clips/part04/raw/v01/10a_packets_t1.mp4",
+      "in_s": 0.4,
+      "crop_x": 640,
+      "lands_on": "From",
+      "hold_s": 2.887
+    },
+    {
+      "t0": 21.307,
+      "t1": 23.866,
+      "plate": "04_Generated-Clips/part04/raw/v01/06_line_underlined_t1.mp4",
+      "in_s": 0.4,
+      "crop_x": 640,
+      "lands_on": "came",
+      "hold_s": 2.559
+    },
+    {
+      "t0": 23.866,
+      "t1": 25.016,
+      "plate": "04_Generated-Clips/part05/raw/v01/09_meadow_golden_t1.mp4",
+      "in_s": 3.0500000000000003,
+      "crop_x": 660,
+      "lands_on": "loop",
+      "hold_s": 1.15
+    }
+  ],
+  "overlays": [
+    {
+      "role": "hook",
+      "text": "NOT THE FIRST",
+      "t0": 0.0,
+      "t1": 2.0
+    },
+    {
+      "role": "vo",
+      "text": "Jenner wasn't the first to",
+      "t0": 0.02,
+      "t1": 1.197
+    },
+    {
+      "role": "vo",
+      "text": "try cowpox.",
+      "t0": 1.197,
+      "t1": 2.426
+    },
+    {
+      "role": "vo",
+      "text": "Benjamin Jesty had done",
+      "t0": 2.426,
+      "t1": 3.91
+    },
+    {
+      "role": "vo",
+      "text": "it twenty-two years earlier.",
+      "t0": 3.91,
+      "t1": 5.717
+    },
+    {
+      "role": "vo",
+      "text": "He tested more people,",
+      "t0": 5.717,
+      "t1": 7.1
+    },
+    {
+      "role": "vo",
+      "text": "and in seventeen ninety-eight",
+      "t0": 7.1,
+      "t1": 8.527
+    },
+    {
+      "role": "vo",
+      "text": "he paid to print a",
+      "t0": 8.527,
+      "t1": 9.687
+    },
+    {
+      "role": "vo",
+      "text": "short book.",
+      "t0": 9.687,
+      "t1": 10.68
+    },
+    {
+      "role": "vo",
+      "text": "He called the disease by",
+      "t0": 10.68,
+      "t1": 12.0
+    },
+    {
+      "role": "vo",
+      "text": "a Latin name,",
+      "t0": 12.0,
+      "t1": 13.144
+    },
+    {
+      "role": "vo",
+      "text": "variolae vaccinae,",
+      "t0": 13.144,
+      "t1": 15.333
+    },
+    {
+      "role": "vo",
+      "text": "which means",
+      "t0": 15.333,
+      "t1": 16.56
+    },
+    {
+      "role": "vo",
+      "text": "smallpox of the",
+      "t0": 16.56,
+      "t1": 17.86
+    },
+    {
+      "role": "vo",
+      "text": "cow.",
+      "t0": 17.86,
+      "t1": 18.54
+    },
+    {
+      "role": "vo",
+      "text": "From vacca,",
+      "t0": 18.54,
+      "t1": 19.651
+    },
+    {
+      "role": "vo",
+      "text": "the Latin word for",
+      "t0": 19.651,
+      "t1": 20.891
+    },
+    {
+      "role": "vo",
+      "text": "cow, came the name for",
+      "t0": 20.891,
+      "t1": 22.391
+    },
+    {
+      "role": "vo",
+      "text": "the treatment:",
+      "t0": 22.391,
+      "t1": 23.291
+    },
+    {
+      "role": "vo",
+      "text": "vaccination.",
+      "t0": 23.291,
+      "t1": 24.861
+    },
+    {
+      "role": "title",
+      "text": "Why Vaccines Are Named After a Cow",
+      "t0": 9.0,
+      "t1": 14.0
+    },
+    {
+      "role": "who",
+      "text": "BENJAMIN JESTY \u00b7 Dorset \u00b7 1774",
+      "t0": 2.4,
+      "t1": 5.8
+    }
+  ]
+}

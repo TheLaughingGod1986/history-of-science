@@ -1,0 +1,214 @@
+{
+  "plan": [
+    {
+      "t0": 0.0,
+      "t1": 2.186,
+      "plate": "04_Generated-Clips/part03/raw/v01/03b_lancet_case_t1.mp4",
+      "in_s": 2.0,
+      "crop_x": 640,
+      "lands_on": 0
+    },
+    {
+      "t0": 2.186,
+      "t1": 4.863,
+      "plate": "04_Generated-Clips/part04/raw/v01/02_variolation_calm_t1.mp4",
+      "in_s": 0.4,
+      "crop_x": 1050,
+      "lands_on": "He"
+    },
+    {
+      "t0": 4.863,
+      "t1": 10.618,
+      "plate": "04_Generated-Clips/part03/raw/v01/06_mild_fever_t1.mp4",
+      "in_s": 0.4,
+      "crop_x": 640,
+      "lands_on": "the"
+    },
+    {
+      "t0": 10.618,
+      "t1": 14.427,
+      "plate": "04_Generated-Clips/part03/raw/v01/05b_week_passes_t1.mp4",
+      "in_s": 0.4,
+      "crop_x": 640,
+      "lands_on": "Then"
+    },
+    {
+      "t0": 14.427,
+      "t1": 17.17,
+      "plate": "04_Generated-Clips/part03/raw/v01/07_playing_garden_t1.mp4",
+      "in_s": 0.4,
+      "crop_x": 640,
+      "lands_on": "A"
+    },
+    {
+      "t0": 17.17,
+      "t1": 20.104,
+      "plate": "04_Generated-Clips/part02/raw/v01/13_casebook_t1.mp4",
+      "in_s": 0.4,
+      "crop_x": 640,
+      "lands_on": "In"
+    },
+    {
+      "t0": 20.104,
+      "t1": 23.129,
+      "plate": "04_Generated-Clips/part04/raw/v01/05_days_pass_t1.mp4",
+      "in_s": 4.5,
+      "crop_x": 640,
+      "lands_on": "Months"
+    },
+    {
+      "t0": 23.129,
+      "t1": 26.129,
+      "plate": "04_Generated-Clips/part03/raw/v01/03b_lancet_case_t1.mp4",
+      "in_s": 2.0,
+      "crop_x": 640,
+      "lands_on": "loop"
+    }
+  ],
+  "overlays": [
+    {
+      "role": "hook",
+      "text": "THE FIRST TEST",
+      "t0": 0.0,
+      "t1": 2.0
+    },
+    {
+      "role": "vo",
+      "text": "On the first of July,",
+      "t0": 0.0,
+      "t1": 1.08
+    },
+    {
+      "role": "vo",
+      "text": "Jenner did the test.",
+      "t0": 1.08,
+      "t1": 2.306
+    },
+    {
+      "role": "vo",
+      "text": "He gave James a",
+      "t0": 2.306,
+      "t1": 3.335
+    },
+    {
+      "role": "vo",
+      "text": "standard variolation,",
+      "t0": 3.335,
+      "t1": 4.983
+    },
+    {
+      "role": "vo",
+      "text": "the old treatment that used",
+      "t0": 4.983,
+      "t1": 6.298
+    },
+    {
+      "role": "vo",
+      "text": "real smallpox matter,",
+      "t0": 6.298,
+      "t1": 7.864
+    },
+    {
+      "role": "vo",
+      "text": "which would normally cause at",
+      "t0": 7.864,
+      "t1": 9.012
+    },
+    {
+      "role": "vo",
+      "text": "least a mild illness.",
+      "t0": 9.012,
+      "t1": 10.738
+    },
+    {
+      "role": "vo",
+      "text": "Then he waited.",
+      "t0": 10.738,
+      "t1": 12.111
+    },
+    {
+      "role": "vo",
+      "text": "One day.",
+      "t0": 12.111,
+      "t1": 13.13
+    },
+    {
+      "role": "vo",
+      "text": "Three days.",
+      "t0": 13.13,
+      "t1": 14.547
+    },
+    {
+      "role": "vo",
+      "text": "A week.",
+      "t0": 14.547,
+      "t1": 15.557
+    },
+    {
+      "role": "vo",
+      "text": "Nothing happened.",
+      "t0": 15.557,
+      "t1": 17.29
+    },
+    {
+      "role": "vo",
+      "text": "In Jenner's words,",
+      "t0": 17.29,
+      "t1": 18.732
+    },
+    {
+      "role": "vo",
+      "text": "no disease followed.",
+      "t0": 18.732,
+      "t1": 20.224
+    },
+    {
+      "role": "vo",
+      "text": "Months later,",
+      "t0": 20.224,
+      "t1": 21.469
+    },
+    {
+      "role": "vo",
+      "text": "he tried again.",
+      "t0": 21.469,
+      "t1": 22.333
+    },
+    {
+      "role": "vo",
+      "text": "Still nothing.",
+      "t0": 22.333,
+      "t1": 23.549
+    },
+    {
+      "role": "vo",
+      "text": "The cowpox had",
+      "t0": 23.549,
+      "t1": 24.805
+    },
+    {
+      "role": "vo",
+      "text": "protected the boy.",
+      "t0": 24.805,
+      "t1": 25.966
+    },
+    {
+      "role": "title",
+      "text": "Why Vaccines Are Named After a Cow",
+      "t0": 9.0,
+      "t1": 14.0
+    },
+    {
+      "role": "cta",
+      "text": "watch the full film \u2192",
+      "t0": 23.129,
+      "t1": 26.049
+    },
+    {
+      "role": "who",
+      "text": "EDWARD JENNER \u00b7 1 July 1796 \u00b7 Berkeley",
+      "t0": 2.2,
+      "t1": 5.8
+    }
+  ]
+}

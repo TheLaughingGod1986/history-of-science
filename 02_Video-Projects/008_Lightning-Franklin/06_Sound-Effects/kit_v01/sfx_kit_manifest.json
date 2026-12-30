@@ -1,0 +1,27 @@
+{
+  "kit": "hos",
+  "seed": 1287,
+  "source": "own synthesis (scripts/sfx_kit.py), no third-party samples",
+  "licence": "ours; no attribution needed",
+  "spend": "none",
+  "files": [
+    {
+      "file": "sfx_hos_rumble_low_v01.wav",
+      "seconds": 4.0,
+      "peak_dbfs": -12.0,
+      "sha256": "7c37a15593fd636137216b77c40a4311c8158b84d41770d547e7452437ce7571"
+    },
+    {
+      "file": "sfx_hos_whoosh_soft_v01.wav",
+      "seconds": 1.0,
+      "peak_dbfs": -12.0,
+      "sha256": "6964b71eb719e32705d69cd08d6d7f5c637f804474153ec12295606e301958ed"
+    },
+    {
+      "file": "sfx_hos_tick_ink_v01.wav",
+      "seconds": 0.06,
+      "peak_dbfs": -12.0,
+      "sha256": "98db8f2fa3b13009ea96249ab973c52cde133461c90945b34f0f0936d2127e9d"
+    }
+  ]
+}

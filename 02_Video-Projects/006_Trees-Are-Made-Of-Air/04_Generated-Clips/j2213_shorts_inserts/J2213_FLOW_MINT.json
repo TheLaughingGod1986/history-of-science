@@ -1,0 +1,140 @@
+{
+  "job": "J2213",
+  "account": "benoats@googlemail.com",
+  "model": "Veo 3.1 - Quality",
+  "price_credits": 100,
+  "cap": 1200,
+  "no_start_frame": "locked briefs: style stills are not action-correct start frames",
+  "project_url": "https://flow.google.com/project/00e7c49f-a49b-4216-91b4-7ff9ef673e9b",
+  "takes": [
+    {
+      "input": "Short_B S02",
+      "take": 1,
+      "file": "/Users/benjaminoats/YouTube/History Of Science/02_Video-Projects/006_Trees-Are-Made-Of-Air/04_Generated-Clips/j2213_shorts_inserts/short_b_s02_t01.mp4",
+      "credits": 100,
+      "model": "Veo 3.1 - Quality",
+      "submitted_at": "2026-11-05T15:00:33Z",
+      "sha256": "6dcdb7b1f92bb1a57bcfe13f11211f508eb1b3d20c26ca7b70aebef737bf99ad",
+      "nas": "/Volumes/data/mac-mini-archive/YouTube/History Of Science/02_Video-Projects/006_Trees-Are-Made-Of-Air/04_Generated-Clips/j2213_shorts_inserts/short_b_s02_t01.mp4",
+      "nas_sha256": "6dcdb7b1f92bb1a57bcfe13f11211f508eb1b3d20c26ca7b70aebef737bf99ad",
+      "technical": {
+        "width": 1280,
+        "height": 720,
+        "duration": 7.917,
+        "audio_streams": 0,
+        "need_s": 3.38,
+        "ok": true
+      },
+      "harvest": "gallery-network:1591999",
+      "visual_review": "not claimed; measurements only"
+    },
+    {
+      "input": "Short_B S06",
+      "take": 1,
+      "file": "/Users/benjaminoats/YouTube/History Of Science/02_Video-Projects/006_Trees-Are-Made-Of-Air/04_Generated-Clips/j2213_shorts_inserts/short_b_s06_t01.mp4",
+      "credits": 100,
+      "model": "Veo 3.1 - Quality",
+      "submitted_at": "2026-11-05T15:03:50Z",
+      "sha256": "81bece1156b715f3f1189072a600ad19b22cf8f90306f63e16ebcd7aa13d2261",
+      "nas": "/Volumes/data/mac-mini-archive/YouTube/History Of Science/02_Video-Projects/006_Trees-Are-Made-Of-Air/04_Generated-Clips/j2213_shorts_inserts/short_b_s06_t01.mp4",
+      "nas_sha256": "81bece1156b715f3f1189072a600ad19b22cf8f90306f63e16ebcd7aa13d2261",
+      "harvest": "gallery-network:2413933",
+      "technical": {
+        "width": 1280,
+        "height": 720,
+        "duration": 7.917,
+        "audio_streams": 0,
+        "need_s": 3.16,
+        "ok": true
+      },
+      "visual_review": "not claimed; measurements only. Worker still at 1.5s shows the paid gallery card (mint sprig in sealed jar); not a PASS."
+    },
+    {
+      "input": "Short_C S01",
+      "take": 1,
+      "file": "/Users/benjaminoats/YouTube/History Of Science/02_Video-Projects/006_Trees-Are-Made-Of-Air/04_Generated-Clips/j2213_shorts_inserts/short_c_s01_t01.mp4",
+      "credits": 100,
+      "model": "Veo 3.1 - Quality",
+      "submitted_at": "2026-11-05T17:38:02Z",
+      "media_id": "gallery-pending:2",
+      "harvest": "gallery-network:4179561",
+      "sha256": "14f9ca4a020dbe9326aa674961d81d59c5937498299524c79e59d1aae1ba8f51",
+      "technical": {
+        "width": 1280,
+        "height": 720,
+        "duration": 7.917,
+        "audio_streams": 0,
+        "need_s": 3.56,
+        "ok": true
+      },
+      "nas": "/Volumes/data/mac-mini-archive/YouTube/History Of Science/02_Video-Projects/006_Trees-Are-Made-Of-Air/04_Generated-Clips/j2213_shorts_inserts/short_c_s01_t01.mp4",
+      "nas_sha256": "14f9ca4a020dbe9326aa674961d81d59c5937498299524c79e59d1aae1ba8f51"
+    },
+    {
+      "input": "Short_C S06",
+      "take": 1,
+      "file": "/Users/benjaminoats/YouTube/History Of Science/02_Video-Projects/006_Trees-Are-Made-Of-Air/04_Generated-Clips/j2213_shorts_inserts/short_c_s06_t01.mp4",
+      "credits": 100,
+      "model": "Veo 3.1 - Quality",
+      "submitted_at": "2026-11-05T17:39:26Z",
+      "media_id": "gallery-pending:3",
+      "harvest": "gallery-network:3621954",
+      "sha256": "79eb35f53a7282662e97631c7a7595d278969cda7809a80508cbb4dc9e2a12e5",
+      "technical": {
+        "width": 1280,
+        "height": 720,
+        "duration": 7.917,
+        "audio_streams": 0,
+        "need_s": 3.52,
+        "ok": true
+      },
+      "nas": "/Volumes/data/mac-mini-archive/YouTube/History Of Science/02_Video-Projects/006_Trees-Are-Made-Of-Air/04_Generated-Clips/j2213_shorts_inserts/short_c_s06_t01.mp4",
+      "nas_sha256": "79eb35f53a7282662e97631c7a7595d278969cda7809a80508cbb4dc9e2a12e5"
+    },
+    {
+      "input": "Short_C S07",
+      "take": 1,
+      "file": "/Users/benjaminoats/YouTube/History Of Science/02_Video-Projects/006_Trees-Are-Made-Of-Air/04_Generated-Clips/j2213_shorts_inserts/short_c_s07_t01.mp4",
+      "credits": 100,
+      "model": "Veo 3.1 - Quality",
+      "submitted_at": "2026-11-05T17:40:57Z",
+      "media_id": "gallery-pending:4",
+      "harvest": "gallery-network:3341223",
+      "sha256": "ecf4b465a5e4509d6fb8512851eee64fa4f3c946b8bc0fe4271f4e71c9f9a2d5",
+      "technical": {
+        "width": 1280,
+        "height": 720,
+        "duration": 7.917,
+        "audio_streams": 0,
+        "need_s": 2.8,
+        "ok": true
+      },
+      "nas": "/Volumes/data/mac-mini-archive/YouTube/History Of Science/02_Video-Projects/006_Trees-Are-Made-Of-Air/04_Generated-Clips/j2213_shorts_inserts/short_c_s07_t01.mp4",
+      "nas_sha256": "ecf4b465a5e4509d6fb8512851eee64fa4f3c946b8bc0fe4271f4e71c9f9a2d5"
+    },
+    {
+      "input": "Short_C S08",
+      "take": 1,
+      "file": "/Users/benjaminoats/YouTube/History Of Science/02_Video-Projects/006_Trees-Are-Made-Of-Air/04_Generated-Clips/j2213_shorts_inserts/short_c_s08_t01.mp4",
+      "credits": 100,
+      "model": "Veo 3.1 - Quality",
+      "submitted_at": "2026-11-05T17:42:20Z",
+      "media_id": "gallery-pending:5",
+      "harvest": "gallery-network:5481053",
+      "sha256": "224e571e74ca12ab56792a0a61e42d6becb0cc6b9af99e6fddbebaee299bd4ea",
+      "technical": {
+        "width": 1280,
+        "height": 720,
+        "duration": 7.917,
+        "audio_streams": 0,
+        "need_s": 2.88,
+        "ok": true
+      },
+      "nas": "/Volumes/data/mac-mini-archive/YouTube/History Of Science/02_Video-Projects/006_Trees-Are-Made-Of-Air/04_Generated-Clips/j2213_shorts_inserts/short_c_s08_t01.mp4",
+      "nas_sha256": "224e571e74ca12ab56792a0a61e42d6becb0cc6b9af99e6fddbebaee299bd4ea"
+    }
+  ],
+  "note": "S06 harvested from the already-paid gallery card. No second Create.",
+  "finished_at": "2026-11-05T17:44:05Z",
+  "spent": 600
+}

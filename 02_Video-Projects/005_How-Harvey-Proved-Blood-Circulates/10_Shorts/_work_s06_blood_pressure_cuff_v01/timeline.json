@@ -1,0 +1,216 @@
+{
+  "plan": [
+    {
+      "t0": 0.0,
+      "t1": 2.458,
+      "plate": "04_Generated-Clips/part05/raw/v01/08_your_blood_t2.mp4",
+      "in_s": 1.2,
+      "crop_x": 656,
+      "lands_on": 0
+    },
+    {
+      "t0": 2.458,
+      "t1": 4.454,
+      "plate": "04_Generated-Clips/part05/raw/v01/16_proved_last_link_t4.mp4",
+      "in_s": 0.6,
+      "crop_x": 656,
+      "lands_on": "runs"
+    },
+    {
+      "t0": 4.454,
+      "t1": 6.381,
+      "plate": "04_Generated-Clips/part05/raw/v01/07_capillaries_loop_t2.mp4",
+      "in_s": 1.0,
+      "crop_x": 656,
+      "lands_on": "crosses"
+    },
+    {
+      "t0": 6.381,
+      "t1": 8.794,
+      "plate": "04_Generated-Clips/part05/raw/v01/10_one_vein_t1.mp4",
+      "in_s": 1.2,
+      "crop_x": 656,
+      "lands_on": "comes"
+    },
+    {
+      "t0": 8.794,
+      "t1": 12.254,
+      "plate": "04_Generated-Clips/part05/raw/v01/13_cuff_t1.mp4",
+      "in_s": 1.0,
+      "crop_x": 420,
+      "lands_on": "And"
+    },
+    {
+      "t0": 12.254,
+      "t1": 16.321,
+      "plate": "04_Generated-Clips/part04/raw/v01/04_stopped_loosen_t5.mp4",
+      "in_s": 1.2,
+      "crop_x": 560,
+      "lands_on": "think"
+    },
+    {
+      "t0": 16.321,
+      "t1": 19.542,
+      "plate": "04_Generated-Clips/part05/raw/v01/14_cuff_release_t4.mp4",
+      "in_s": 0.8,
+      "crop_x": 420,
+      "lands_on": "It"
+    },
+    {
+      "t0": 19.542,
+      "t1": 21.217,
+      "plate": "04_Generated-Clips/part04/raw/v01/07_in_out_doors_t2.mp4",
+      "in_s": 1.5,
+      "crop_x": 620,
+      "lands_on": "then"
+    },
+    {
+      "t0": 21.217,
+      "t1": 24.217,
+      "plate": "04_Generated-Clips/part05/raw/v01/08_your_blood_t2.mp4",
+      "in_s": 1.2,
+      "crop_x": 656,
+      "lands_on": "loop"
+    }
+  ],
+  "overlays": [
+    {
+      "role": "hook",
+      "text": "HIS BAND TODAY",
+      "t0": 0.0,
+      "t1": 2.0
+    },
+    {
+      "role": "vo",
+      "text": "Your blood leaves",
+      "t0": 0.05,
+      "t1": 1.506
+    },
+    {
+      "role": "vo",
+      "text": "your heart,",
+      "t0": 1.506,
+      "t1": 2.578
+    },
+    {
+      "role": "vo",
+      "text": "runs out through your",
+      "t0": 2.578,
+      "t1": 3.554
+    },
+    {
+      "role": "vo",
+      "text": "arteries, crosses",
+      "t0": 3.554,
+      "t1": 5.024
+    },
+    {
+      "role": "vo",
+      "text": "through the capillaries,",
+      "t0": 5.024,
+      "t1": 6.374
+    },
+    {
+      "role": "vo",
+      "text": "and comes home through your",
+      "t0": 6.374,
+      "t1": 7.674
+    },
+    {
+      "role": "vo",
+      "text": "veins.",
+      "t0": 7.674,
+      "t1": 8.914
+    },
+    {
+      "role": "vo",
+      "text": "And the next time a",
+      "t0": 8.914,
+      "t1": 10.094
+    },
+    {
+      "role": "vo",
+      "text": "nurse wraps a cuff round",
+      "t0": 10.094,
+      "t1": 11.502
+    },
+    {
+      "role": "vo",
+      "text": "your arm,",
+      "t0": 11.502,
+      "t1": 12.374
+    },
+    {
+      "role": "vo",
+      "text": "think of Harvey.",
+      "t0": 12.374,
+      "t1": 13.734
+    },
+    {
+      "role": "vo",
+      "text": "A blood pressure cuff",
+      "t0": 13.734,
+      "t1": 15.187
+    },
+    {
+      "role": "vo",
+      "text": "is his band.",
+      "t0": 15.187,
+      "t1": 16.441
+    },
+    {
+      "role": "vo",
+      "text": "It squeezes until the",
+      "t0": 16.441,
+      "t1": 17.987
+    },
+    {
+      "role": "vo",
+      "text": "blood stops getting",
+      "t0": 17.987,
+      "t1": 19.081
+    },
+    {
+      "role": "vo",
+      "text": "in, then lets",
+      "t0": 19.081,
+      "t1": 20.227
+    },
+    {
+      "role": "vo",
+      "text": "go, and listens for the",
+      "t0": 20.227,
+      "t1": 21.843
+    },
+    {
+      "role": "vo",
+      "text": "moment it starts to flow",
+      "t0": 21.843,
+      "t1": 23.201
+    },
+    {
+      "role": "vo",
+      "text": "again.",
+      "t0": 23.201,
+      "t1": 23.864
+    },
+    {
+      "role": "title",
+      "text": "The Tied Arm That Proved Your Blood Circulates",
+      "t0": 9.0,
+      "t1": 14.0
+    },
+    {
+      "role": "cta",
+      "text": "watch the full film \u2192",
+      "t0": 21.217,
+      "t1": 24.137
+    },
+    {
+      "role": "who",
+      "text": "WILLIAM HARVEY \u00b7 London, 1628",
+      "t0": 14.2,
+      "t1": 17.8
+    }
+  ]
+}

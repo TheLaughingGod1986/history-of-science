@@ -1,0 +1,100 @@
+{
+  "stem": "f3_silent_t1",
+  "channel": "hos",
+  "voice_preset": "long",
+  "voice": "Ben Orbit Narrator",
+  "voice_id": "kDch6ACCIpqgQ0NsU9kk",
+  "model_id": "eleven_v3",
+  "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.78,
+    "style": 0.3,
+    "speed": 0.98,
+    "use_speaker_boost": true
+  },
+  "settings_sent": {
+    "stability": 0.5,
+    "similarity_boost": 0.78,
+    "style": 0.3,
+    "speed": 0.98,
+    "use_speaker_boost": true
+  },
+  "settings_applied": {
+    "stability": 0.5
+  },
+  "api_calls": [
+    {
+      "settings_sent": {
+        "stability": 0.5,
+        "similarity_boost": 0.78,
+        "style": 0.3,
+        "speed": 0.98,
+        "use_speaker_boost": true
+      },
+      "history_item_id": "zjrX1LczY9VgHAX1pGH7",
+      "request_id": "1fYgdGWA9ZpHzmHob9EB",
+      "character_cost_header": "26",
+      "applied_settings": {
+        "stability": 0.5
+      },
+      "history_char_delta": 26,
+      "history_model_id": "eleven_v3",
+      "history_record": {
+        "history_item_id": "zjrX1LczY9VgHAX1pGH7",
+        "request_id": "1fYgdGWA9ZpHzmHob9EB",
+        "model_id": "eleven_v3",
+        "output_format": "mp3_44100_128",
+        "settings": {
+          "stability": 0.5
+        },
+        "character_count_change": 26
+      },
+      "text_sha256": "c9b2c22fa4d8197a78816a92f7fc8fbded61102a2ea0c54eba1673fc012f4229"
+    }
+  ],
+  "orders": [
+    "J6690"
+  ],
+  "retake_of": null,
+  "chapters": [
+    {
+      "title": "take",
+      "chars": 58,
+      "duration_s": 4.16
+    }
+  ],
+  "gap_s": 0.7,
+  "spoken_chars": 58,
+  "words": 11,
+  "duration_s": 4.16,
+  "loudness": {
+    "lufs_integrated": -20.8,
+    "mean_volume_db": -23.8,
+    "max_volume_db": -4.2
+  },
+  "sha256_mp3": "d11da1f2558316f897fa865a35ed8f03385aeb1220fe00b54de59236bdf9ce88",
+  "scribe": {
+    "transcript": "Nothing at all. Just silent, radiant heat on your cheeks",
+    "script_words": 10,
+    "scribe_words": 10,
+    "match_rate_pct": 100.0,
+    "exact_match": true,
+    "mismatches": []
+  },
+  "vo_check": "PASS",
+  "credits": {
+    "before": {
+      "used": 106167,
+      "limit": 128179,
+      "remaining": 22012
+    },
+    "after": {
+      "used": 106270,
+      "limit": 128179,
+      "remaining": 21909
+    },
+    "counter_delta": 103
+  },
+  "text": "Nothing at all — just silent, radiant heat on your cheeks.",
+  "made_at": "2026-12-22T21:40:58+0000"
+}

@@ -1,0 +1,208 @@
+{
+  "plan": [
+    {
+      "t0": 0.0,
+      "t1": 3.461,
+      "plate": "04_Generated-Clips/part03/11_hold_beam_v02.mp4",
+      "in_s": 1.5,
+      "crop_x": 656,
+      "lands_on": 0
+    },
+    {
+      "t0": 3.461,
+      "t1": 7.359,
+      "plate": "04_Generated-Clips/03_cathode_tube_hero_v02.mp4",
+      "in_s": 1.8,
+      "crop_x": 120,
+      "lands_on": "a"
+    },
+    {
+      "t0": 7.359,
+      "t1": 9.807,
+      "plate": "04_Generated-Clips/02_wurzburg_lab_establishing_v03.mp4",
+      "in_s": 0.4,
+      "crop_x": 656,
+      "lands_on": "Higher"
+    },
+    {
+      "t0": 9.807,
+      "t1": 12.892,
+      "plate": "04_Generated-Clips/part03/09_wonder_v02.mp4",
+      "in_s": 0.4,
+      "crop_x": 656,
+      "lands_on": "They"
+    },
+    {
+      "t0": 12.892,
+      "t1": 16.3,
+      "plate": "04_Generated-Clips/part03/04_bones_hold_v03.mp4",
+      "in_s": 0.4,
+      "crop_x": 960,
+      "lands_on": "A"
+    },
+    {
+      "t0": 16.3,
+      "t1": 19.261,
+      "plate": "04_Generated-Clips/09_why_chase_invisible_v01.mp4",
+      "in_s": 0.3,
+      "crop_x": 420,
+      "lands_on": "turns"
+    },
+    {
+      "t0": 19.261,
+      "t1": 21.512,
+      "plate": "04_Generated-Clips/part03/08_medicine_question_v02.mp4",
+      "in_s": 0.4,
+      "crop_x": 656,
+      "lands_on": "That"
+    },
+    {
+      "t0": 21.512,
+      "t1": 24.512,
+      "plate": "04_Generated-Clips/part03/11_hold_beam_v02.mp4",
+      "in_s": 1.5,
+      "crop_x": 656,
+      "lands_on": "loop"
+    }
+  ],
+  "overlays": [
+    {
+      "role": "hook",
+      "text": "SOFT VS BONE",
+      "t0": 0.0,
+      "t1": 2.0
+    },
+    {
+      "role": "vo",
+      "text": "They are light with more",
+      "t0": 0.059,
+      "t1": 1.137
+    },
+    {
+      "role": "vo",
+      "text": "punch than the colours your",
+      "t0": 1.137,
+      "t1": 2.588
+    },
+    {
+      "role": "vo",
+      "text": "eyes catch,",
+      "t0": 2.588,
+      "t1": 3.581
+    },
+    {
+      "role": "vo",
+      "text": "a band of the electromagnetic",
+      "t0": 3.581,
+      "t1": 4.954
+    },
+    {
+      "role": "vo",
+      "text": "spectrum past",
+      "t0": 4.954,
+      "t1": 6.326
+    },
+    {
+      "role": "vo",
+      "text": "ultraviolet.",
+      "t0": 6.326,
+      "t1": 7.479
+    },
+    {
+      "role": "vo",
+      "text": "Higher energy,",
+      "t0": 7.479,
+      "t1": 8.87
+    },
+    {
+      "role": "vo",
+      "text": "shorter wavelength.",
+      "t0": 8.87,
+      "t1": 9.927
+    },
+    {
+      "role": "vo",
+      "text": "They slip through soft tissue",
+      "t0": 9.927,
+      "t1": 11.417
+    },
+    {
+      "role": "vo",
+      "text": "more than bone and metal.",
+      "t0": 11.417,
+      "t1": 13.012
+    },
+    {
+      "role": "vo",
+      "text": "A detector,",
+      "t0": 13.012,
+      "t1": 14.27
+    },
+    {
+      "role": "vo",
+      "text": "cardboard once,",
+      "t0": 14.27,
+      "t1": 15.49
+    },
+    {
+      "role": "vo",
+      "text": "sensors now,",
+      "t0": 15.49,
+      "t1": 16.42
+    },
+    {
+      "role": "vo",
+      "text": "turns that difference into",
+      "t0": 16.42,
+      "t1": 17.891
+    },
+    {
+      "role": "vo",
+      "text": "a picture of density.",
+      "t0": 17.891,
+      "t1": 19.381
+    },
+    {
+      "role": "vo",
+      "text": "That map lets doctors",
+      "t0": 19.381,
+      "t1": 20.792
+    },
+    {
+      "role": "vo",
+      "text": "see inside a living",
+      "t0": 20.792,
+      "t1": 22.028
+    },
+    {
+      "role": "vo",
+      "text": "body without a",
+      "t0": 22.028,
+      "t1": 23.479
+    },
+    {
+      "role": "vo",
+      "text": "knife.",
+      "t0": 23.479,
+      "t1": 24.023
+    },
+    {
+      "role": "title",
+      "text": "How Did We Discover X-rays?",
+      "t0": 9.0,
+      "t1": 14.0
+    },
+    {
+      "role": "cta",
+      "text": "watch the full film \u2192",
+      "t0": 21.512,
+      "t1": 24.432
+    },
+    {
+      "role": "who",
+      "text": "WILHELM R\u00d6NTGEN \u00b7 W\u00fcrzburg, 1895",
+      "t0": 2.15,
+      "t1": 5.75
+    }
+  ]
+}

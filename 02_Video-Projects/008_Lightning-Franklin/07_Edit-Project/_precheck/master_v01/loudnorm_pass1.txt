@@ -1,0 +1,41 @@
+[aist#0:0/pcm_s16le @ 0x929014180] Guessed Channel Layout: stereo
+Input #0, wav, from '/Volumes/data/mac-mini-archive/scratch/J1287/stem_vo_v12.wav':
+  Metadata:
+    encoder         : Lavf63.1.101
+  Duration: 00:08:59.88, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_s16le ([1][0][0][0] / 0x0001), 48000 Hz, stereo, s16, 1536 kb/s
+[aist#1:0/pcm_s16le @ 0x929014300] Guessed Channel Layout: stereo
+Input #1, wav, from '/Volumes/data/mac-mini-archive/scratch/J1287/stem_bed_v01b.wav':
+  Duration: 00:08:59.88, bitrate: 1536 kb/s
+  Stream #1:0: Audio: pcm_s16le ([1][0][0][0] / 0x0001), 48000 Hz, stereo, s16, 1536 kb/s
+[aist#2:0/pcm_s16le @ 0x929014480] Guessed Channel Layout: stereo
+Input #2, wav, from '/Volumes/data/mac-mini-archive/scratch/J1287/stem_sfx_v01.wav':
+  Duration: 00:08:59.63, bitrate: 1536 kb/s
+  Stream #2:0: Audio: pcm_s16le ([1][0][0][0] / 0x0001), 48000 Hz, stereo, s16, 1536 kb/s
+Stream mapping:
+  Stream #0:0 (pcm_s16le) -> amix
+  Stream #1:0 (pcm_s16le) -> amix
+  Stream #2:0 (pcm_s16le) -> amix
+  loudnorm:default -> Stream #0:0 (pcm_s16le)
+Press [q] to stop, [?] for help
+Output #0, null, to 'pipe:':
+  Metadata:
+    encoder         : Lavf63.1.101
+  Stream #0:0: Audio: pcm_s16le, 192000 Hz, stereo, s16, 6144 kb/s
+    Metadata:
+      encoder         : Lavc63.1.101 pcm_s16le
+size=N/A time=00:00:25.70 bitrate=N/A speed=40.7x elapsed=0:00:00.63    size=N/A time=00:00:53.30 bitrate=N/A speed=41.6x elapsed=0:00:01.28    size=N/A time=00:01:20.90 bitrate=N/A speed=41.9x elapsed=0:00:01.93    size=N/A time=00:01:43.00 bitrate=N/A speed=41.9x elapsed=0:00:02.45    size=N/A time=00:02:08.70 bitrate=N/A speed=  42x elapsed=0:00:03.06    size=N/A time=00:02:30.90 bitrate=N/A speed=  42x elapsed=0:00:03.58    size=N/A time=00:02:52.10 bitrate=N/A speed=41.9x elapsed=0:00:04.10    size=N/A time=00:03:13.90 bitrate=N/A speed=41.9x elapsed=0:00:04.62    size=N/A time=00:03:28.30 bitrate=N/A speed=40.6x elapsed=0:00:05.12    size=N/A time=00:03:54.00 bitrate=N/A speed=40.8x elapsed=0:00:05.74    size=N/A time=00:04:21.50 bitrate=N/A speed=40.9x elapsed=0:00:06.39    size=N/A time=00:04:49.10 bitrate=N/A speed=41.1x elapsed=0:00:07.04    size=N/A time=00:05:16.60 bitrate=N/A speed=41.2x elapsed=0:00:07.69    size=N/A time=00:05:38.90 bitrate=N/A speed=41.2x elapsed=0:00:08.21    size=N/A time=00:06:00.00 bitrate=N/A speed=41.3x elapsed=0:00:08.71    size=N/A time=00:06:21.80 bitrate=N/A speed=41.4x elapsed=0:00:09.22    size=N/A time=00:06:45.40 bitrate=N/A speed=41.4x elapsed=0:00:09.79    size=N/A time=00:07:13.00 bitrate=N/A speed=41.5x elapsed=0:00:10.44    size=N/A time=00:07:37.40 bitrate=N/A speed=41.5x elapsed=0:00:11.01    size=N/A time=00:08:04.40 bitrate=N/A speed=41.6x elapsed=0:00:11.65    size=N/A time=00:08:26.00 bitrate=N/A speed=41.6x elapsed=0:00:12.16    size=N/A time=00:08:49.30 bitrate=N/A speed=41.6x elapsed=0:00:12.71    [Parsed_loudnorm_2 @ 0x92900dd40] 
+{
+	"input_i" : "-20.74",
+	"input_tp" : "-3.87",
+	"input_lra" : "4.30",
+	"input_thresh" : "-31.36",
+	"output_i" : "-14.76",
+	"output_tp" : "-1.50",
+	"output_lra" : "3.70",
+	"output_thresh" : "-25.29",
+	"normalization_type" : "dynamic",
+	"target_offset" : "0.76"
+}
+[out#0/null @ 0x92900cd80] video:0KiB audio:404910KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown
+size=N/A time=00:08:59.90 bitrate=N/A speed=41.8x elapsed=0:00:12.92    

@@ -1,0 +1,85 @@
+{
+  "kind": "youtube#videoListResponse",
+  "etag": "YGimfdTUOnvQhCOk5snKAhNUSSw",
+  "items": [
+    {
+      "kind": "youtube#video",
+      "etag": "GQF174eZsFvtsrsCrtVE_EoydOs",
+      "id": "-I_GHK-GcFs",
+      "snippet": {
+        "publishedAt": "2026-10-23T05:09:54Z",
+        "channelId": "UCXp7HkBIl1LgaznXuZHJyRg",
+        "title": "What Was the Edward Jenner Experiment?",
+        "description": "Why Vaccines Are Named After a Cow\nhttps://www.youtube.com/watch?v=ETynHpIYLeY\n\nOn 1 July 1796, Edward Jenner tested whether cowpox had protected James from smallpox. No disease followed.",
+        "thumbnails": {
+          "default": {
+            "url": "https://i9.ytimg.com/vi/-I_GHK-GcFs/default.jpg?sqp=CPDUjtcG&rs=AOn4CLAW5upvAwbvqqLtJILr8ryccSo5Uw",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i9.ytimg.com/vi/-I_GHK-GcFs/mqdefault.jpg?sqp=CPDUjtcG&rs=AOn4CLBTtwoqm1WoAMaJPUalptmX55Sl5g",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i9.ytimg.com/vi/-I_GHK-GcFs/hqdefault.jpg?sqp=CPDUjtcG&rs=AOn4CLClMjsXnmJVoNc_rOFtyS4lZEQIYA",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i9.ytimg.com/vi/-I_GHK-GcFs/sddefault.jpg?sqp=CPDUjtcG&rs=AOn4CLCmh0WgxgMsbtSBGGTxy40LkloA8A",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i9.ytimg.com/vi/-I_GHK-GcFs/maxresdefault.jpg?sqp=CPDUjtcG&rs=AOn4CLAj_tv-vsmYQf3MfpE6QLzROMuBQg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "History of Science",
+        "tags": [
+          "cowpox",
+          "edward jenner experiment",
+          "edward jenner smallpox vaccine",
+          "first vaccine",
+          "history of science",
+          "what was the edward jenner experiment"
+        ],
+        "categoryId": "27",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en-GB",
+        "localized": {
+          "title": "What Was the Edward Jenner Experiment?",
+          "description": "Why Vaccines Are Named After a Cow\nhttps://www.youtube.com/watch?v=ETynHpIYLeY\n\nOn 1 July 1796, Edward Jenner tested whether cowpox had protected James from smallpox. No disease followed."
+        },
+        "defaultAudioLanguage": "en-GB"
+      },
+      "contentDetails": {
+        "duration": "PT27S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": false,
+        "contentRating": {},
+        "projection": "rectangular",
+        "hasCustomThumbnail": true
+      },
+      "status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "private",
+        "publishAt": "2026-11-13T11:30:00Z",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false,
+        "selfDeclaredMadeForKids": false
+      }
+    }
+  ],
+  "pageInfo": {
+    "totalResults": 1,
+    "resultsPerPage": 1
+  }
+}

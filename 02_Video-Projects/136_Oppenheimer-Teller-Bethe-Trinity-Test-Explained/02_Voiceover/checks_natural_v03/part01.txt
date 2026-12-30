@@ -1,0 +1,5 @@
+FAIL  ch00.wav  1:32.96  mean -22.7 dB  peak -3.6 dB  132 wpm
+   first minute: title_question 56.64s
+   endpoint (48000Hz 2ch): last_10ms -33.93 dB  complete=True  verdict=PASS
+   FAIL  replace at ~0:17.50: script 'a secret plutonium flaw put the test' / heard 'a secret plutonium floor put the test' — listen, then regenerate that sentence alone if real
+   warn  pace 132 wpm (< 145); expect a long film — see STUDIO_PLAYBOOK.md §4 speed

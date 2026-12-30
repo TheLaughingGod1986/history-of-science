@@ -1,0 +1,125 @@
+{
+  "file": "02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/02_Voiceover/parts/hos136_long_natural_v03/ch00.wav",
+  "part": 1,
+  "fails": [
+    "replace at ~0:17.50: script 'a secret plutonium flaw put the test' / heard 'a secret plutonium floor put the test' — listen, then regenerate that sentence alone if real"
+  ],
+  "warns": [
+    "pace 132 wpm (< 145); expect a long film — see STUDIO_PLAYBOOK.md §4 speed"
+  ],
+  "duration_s": 92.96,
+  "duration": "1:32.96",
+  "mean_db": -22.7,
+  "peak_db": -3.6,
+  "pauses_over_1s": [
+    [
+      80.98,
+      1.22
+    ]
+  ],
+  "asr": "faster-whisper small.en",
+  "script_words": 199,
+  "heard_words": 199,
+  "wpm": 132,
+  "word_diffs": [
+    {
+      "at": "0:17.50",
+      "op": "replace",
+      "sounds_alike": false,
+      "number_values_differ": false,
+      "script": "a secret plutonium flaw put the test",
+      "heard": "a secret plutonium floor put the test"
+    }
+  ],
+  "first_minute": {
+    "title_question": 56.64
+  },
+  "endpoint": {
+    "sample_rate": 48000,
+    "channels": 2,
+    "frames": 4462080,
+    "duration_s": 92.96,
+    "frame_ms": 10,
+    "frame_stride": 1,
+    "last_10ms_rms_db": -33.93,
+    "max_last_100ms_rms_db": -30.98,
+    "last_frame_samples": [
+      0.007507,
+      0.007507
+    ],
+    "last_frame_dbfs": -42.49,
+    "last_200ms_10ms_db": [
+      -24.93,
+      -25.23,
+      -26.39,
+      -26.32,
+      -29.09,
+      -34.83,
+      -26.97,
+      -40.32,
+      -37.83,
+      -31.75,
+      -30.98,
+      -34.6,
+      -39.66,
+      -32.19,
+      -38.85,
+      -40.24,
+      -37.79,
+      -35.93,
+      -33.59,
+      -33.93
+    ],
+    "trailing_below_minus45_s": 0.0,
+    "path": "02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/02_Voiceover/parts/hos136_long_natural_v03/ch00.wav",
+    "format": "wav",
+    "completeness": {
+      "complete": true,
+      "format": "wav",
+      "reasons": [],
+      "details": {
+        "valid_riff": true,
+        "file_bytes": 17848398,
+        "declared_riff_bytes": 17848398,
+        "declared_data_bytes": 17848320,
+        "actual_data_bytes": 17848320,
+        "block_align": 4,
+        "nframes": 4462080,
+        "byte_count_exact": true
+      }
+    },
+    "last_word": {
+      "word": "sky?",
+      "start_s": 92.32,
+      "end_s": 92.8,
+      "duration_s": 0.48
+    },
+    "gate": {
+      "verdict": "PASS",
+      "fails": [],
+      "warns": [],
+      "review_flag": false,
+      "checks": {
+        "file_complete": true,
+        "last_word_ok": true,
+        "no_high_level_chop": true
+      },
+      "thresholds": {
+        "review_db": -25.0,
+        "chop_fail_db": -18.0,
+        "min_word_duration_s": 0.06,
+        "retired_raw_decay_gate": "150 ms below -45 dB retired per J5705 Chief disposition"
+      },
+      "delivery_rule": {
+        "curve": "qsin",
+        "min_ms": 30,
+        "max_ms": 50,
+        "window_ms": 50,
+        "target_tail_dbfs": -50.0,
+        "requires_verified_complete_tail": true,
+        "source": "J2286 / J5705 Chief disposition"
+      }
+    }
+  },
+  "verdict": "FAIL"
+}
