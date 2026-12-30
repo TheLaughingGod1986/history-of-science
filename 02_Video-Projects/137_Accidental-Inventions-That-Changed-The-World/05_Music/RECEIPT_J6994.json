@@ -1,0 +1,38 @@
+{
+  "id": "J6994-hos137-music-v01",
+  "at": "2026-12-30T06:24:00.251349+00:00",
+  "film": "HOS:137",
+  "kind": "music",
+  "stem": "hos137_score_bed_v01",
+  "model": "music_v2",
+  "spent": 0,
+  "requested_ms": 599180,
+  "duration_s": 255.268563,
+  "sha256": "25990670f0c32bab631d25a884958f707a32ba1846f6f29efb4d28adb6362d10",
+  "before": {
+    "at": "2026-12-30T06:23:43.001327+00:00",
+    "used": 15285,
+    "limit": 132316,
+    "remaining": 117031,
+    "can_extend_character_limit": false,
+    "allowed_to_extend_character_limit": false,
+    "current_overage": {
+      "amount": "0",
+      "currency": "usd"
+    }
+  },
+  "after": {
+    "at": "2026-12-30T06:24:00.251349+00:00",
+    "used": 15285,
+    "limit": 132316,
+    "remaining": 117031,
+    "can_extend_character_limit": false,
+    "allowed_to_extend_character_limit": false,
+    "current_overage": {
+      "amount": "0",
+      "currency": "usd"
+    }
+  },
+  "cash_gbp": 0,
+  "method": "isolated locked subscription counter delta"
+}
