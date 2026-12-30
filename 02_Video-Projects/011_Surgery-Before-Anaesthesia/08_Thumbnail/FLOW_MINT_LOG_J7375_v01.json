@@ -1,0 +1,105 @@
+{
+  "film": "011",
+  "job": "J7375",
+  "engine": "Flow Image Nano Banana 2.1 16:9 x1 High via the open Flow tab",
+  "price": "0 credits",
+  "styleRefs": {
+    "A": [
+      "/Volumes/MiniWork/scratch/J7375-hos-wt/00_Brand/Channel-Setup/style/long/001_how_did_we_discover_germs.jpg",
+      "/Volumes/MiniWork/scratch/J7375-hos-wt/01_Character/05_Generation-References/hos-explorer-reference-v01.jpg"
+    ],
+    "B": [
+      "/Volumes/MiniWork/scratch/J7375-hos-wt/00_Brand/Channel-Setup/style/long/001_how_did_we_discover_germs.jpg",
+      "/Volumes/MiniWork/scratch/J7375-hos-wt/01_Character/05_Generation-References/hos-explorer-reference-v01.jpg"
+    ],
+    "C": [
+      "/Volumes/MiniWork/scratch/J7375-hos-wt/00_Brand/Channel-Setup/style/long/002_how_did_we_discover_the_periodic_table.jpg",
+      "/Volumes/MiniWork/scratch/J7375-hos-wt/01_Character/05_Generation-References/hos-explorer-reference-v01.jpg"
+    ]
+  },
+  "plates": {
+    "A": {
+      "hook": "WIDE / AWAKE",
+      "plateTag": "plate01",
+      "png": "hos_011_thumb_A_wide_awake_plate01.png",
+      "jpg": "hos_011_thumb_A_wide_awake_plate01.jpg",
+      "createEvidence": "hos_011_thumb_A_wide_awake_plate01.create.json",
+      "sha256_png": "8cef6228739c3acfa2606c5a0d0dd6e5cc6fdf46ddbf1410be9a49fcb1864c07",
+      "sha256_jpg": "005115632882d129a4e05769e8472bc96b73f91d613ab16b10294a63f5bf9a56",
+      "sha256_create_evidence": "dbb2187c2467876b96cc37520158ae5d8bda078babee8f7a504ed1ad600a1f96",
+      "size": [
+        1280,
+        720
+      ],
+      "creditsBefore": 7932,
+      "creditsAfter": 7932,
+      "creditsUsed": 0,
+      "elapsedSeconds": 66.0,
+      "mintedAt": "2026-12-30T01:45Z"
+    },
+    "B": {
+      "hook": "ETHER / 1846",
+      "plateTag": "plate02",
+      "png": "hos_011_thumb_B_ether_1846_plate02.png",
+      "jpg": "hos_011_thumb_B_ether_1846_plate02.jpg",
+      "createEvidence": "hos_011_thumb_B_ether_1846_plate02.create.json",
+      "sha256_png": "7dfdb9dcfb141c2e652dbaf605b1843e05696774d49fd6ca2033efd25070d4b9",
+      "sha256_jpg": "0631741786371f8f93d82196de5673d4f5de76cba17c0e0da251157c79281797",
+      "sha256_create_evidence": "23ce8fbef1734d47fe85de455e608a65a719fdb163c44fe2c50e2002af4ed72f",
+      "size": [
+        1280,
+        720
+      ],
+      "creditsBefore": 7932,
+      "creditsAfter": 7932,
+      "creditsUsed": 0,
+      "elapsedSeconds": 62.9,
+      "mintedAt": "2026-12-30T01:49Z"
+    },
+    "C": {
+      "hook": "FEEL / NOTHING?",
+      "plateTag": "plate01",
+      "png": "hos_011_thumb_C_feel_nothing_plate01.png",
+      "jpg": "hos_011_thumb_C_feel_nothing_plate01.jpg",
+      "createEvidence": "hos_011_thumb_C_feel_nothing_plate01.create.json",
+      "sha256_png": "5d17b009eee85b9a503cd2c87363537b1a4db2e78e5d19880136d029f12c1b36",
+      "sha256_jpg": "12fbfa933da1bdc95bdc03d1c0214567b74ec2af9662b2844cd5efa7099fcc3a",
+      "sha256_create_evidence": "b58cce01b9c3d526a2cde1b97ba6767bcd12970a16c0ee0e35f852c193bdda1e",
+      "size": [
+        1280,
+        720
+      ],
+      "creditsBefore": 7932,
+      "creditsAfter": 7932,
+      "creditsUsed": 0,
+      "elapsedSeconds": 70.7,
+      "mintedAt": "2026-12-30T01:47Z"
+    }
+  },
+  "creditsStart": 7932,
+  "liability": 15,
+  "creditsEnd": 7932,
+  "totalCreditsUsed": 0,
+  "remints": [
+    {
+      "arm": "B",
+      "hook": "ETHER / 1846",
+      "plateTag": "plate02",
+      "png": "hos_011_thumb_B_ether_1846_plate02.png",
+      "jpg": "hos_011_thumb_B_ether_1846_plate02.jpg",
+      "createEvidence": "hos_011_thumb_B_ether_1846_plate02.create.json",
+      "sha256_png": "7dfdb9dcfb141c2e652dbaf605b1843e05696774d49fd6ca2033efd25070d4b9",
+      "sha256_jpg": "0631741786371f8f93d82196de5673d4f5de76cba17c0e0da251157c79281797",
+      "sha256_create_evidence": "23ce8fbef1734d47fe85de455e608a65a719fdb163c44fe2c50e2002af4ed72f",
+      "size": [
+        1280,
+        720
+      ],
+      "creditsBefore": 7932,
+      "creditsAfter": 7932,
+      "creditsUsed": 0,
+      "elapsedSeconds": 62.9,
+      "mintedAt": "2026-12-30T01:49Z"
+    }
+  ]
+}
