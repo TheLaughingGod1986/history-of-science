@@ -1,0 +1,24 @@
+{
+  "job": "J6884",
+  "version": "v04",
+  "source_bed": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/05_Music/hos136_joined_score_bed_v02.wav",
+  "source_bed_sha256": "0cc5c4484cd1ace5dda5299bc1b89c31a1d2e24972cdd81b9d71910adf686f08",
+  "source_cut_v03c": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/07_Edit-Project/cut_v03c/hos136_cut_v03c_silent_bed.mp4",
+  "source_cut_v03c_sha256": "f4e4ba30bb5d57e38addd4d7dd28ccfde1a5fc1ed80f7da6b30a818a2972fa6d",
+  "sample_rate": 48000,
+  "duration_s": 571.015,
+  "pre_filter": "aresample=48000,atrim=0:571.015,asetpts=PTS-STARTPTS,acompressor=threshold=-28dB:ratio=4:attack=35:release=450:knee=6:makeup=1",
+  "base_db": -12.5,
+  "part4_trim_db": -1.5,
+  "part4_ramp_in_s": [
+    364.69,
+    367.69
+  ],
+  "part4_ramp_out_s": [
+    512.7425,
+    515.7425
+  ],
+  "mix_filter": "[2:a][3:a]amix=inputs=2:duration=first:normalize=0[bg];[1:a][bg]amix=inputs=2:duration=first:normalize=0,alimiter=limit=0.95[aout]",
+  "aac_bitrate": "256k",
+  "video_mode": "copy (-c:v copy from cut_v03c)"
+}

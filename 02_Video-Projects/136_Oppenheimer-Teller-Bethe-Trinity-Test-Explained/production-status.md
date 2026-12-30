@@ -427,3 +427,18 @@ Recorded and spliced 23 December 2026 under Chief's 23 Dec 01:00Z ruling (`01_Sc
 # Thumbnail pick (Chief, claude, 25 December 2026)
 
 - Launch **A** (AIR ON FIRE?), test **B** (MEASURED BY PAPER) against it while the film is Private. C is not used. `08_Thumbnail/CHIEF_PICK_v01.md`.
+
+
+## 2026-12-30 — `cut_v04` With Music (`J6884`, `gemini`)
+
+- **Master:** `07_Edit-Project/cut_v04/hos136_cut_v04_with_music.mp4` (`sha256 05065e66a5bb97f349b71b15c5ecc848545d0bd7e3cc24a97b8fd70faf7d3e5b`, `571.015 s`, `17,124` frames `-c:v copy` from `cut_v03c` `f4e4ba30`, AAC 256k 48 kHz stereo) — SHA-256 verified on both `studio-live` and NAS `mac-mini-archive`.
+- **Accepted bed laid:** `05_Music/hos136_joined_score_bed_v02.wav` (`0cc5c448`) -> `bed_v04_laid.wav` (`0eb1ac17`, `-41.7 LUFS`, `22.0 LU` under VO; Part 4 `-41.7 LUFS`, `LRA 5.2 LU`). Directly listened to 100% of mixed Part 4 (`6:04–8:35`), opening+Join 1→2 (`0:00–1:30`), and Part 5+fade (`8:32–9:31`): clean voice/bed balance, zero masking or pumping.
+- **Pasted gate PASS outputs:**
+```text
+music gate PASS: hos136_joined_score_bed_v02.wav, 571.0 s, about 63.2 BPM, brief Pace: 66-96 BPM
+SFX level PASS: VO -19.7 LUFS, SFX -48.4 LUFS, 12 hits
+picture QA PASS: 0 of 148 cuts fail, 24 to look at
+polish gate PASS: 0 of 148 rows failed, 24 to look at
+ebur128: Integrated -19.3 LUFS, LRA 4.8 LU, True Peak -2.9 dBFS
+```
+- **Report:** `07_Edit-Project/CUT_v04_J6884_REPORT.md`. Ready for non-builder independent cut review `J6885`.

@@ -3,7 +3,7 @@
   "title": "Trinity Test Explained: Could It Ignite the Sky?",
   "air": "2027-01-14",
   "ready_by": "2026-12-14",
-  "summary": "First cut made without music (10:11). All 96 clips settled (520 of 600 Flow credits, GBP 0). Next: an early score on this cut, then music from 30 Dec. Airs Thu 14 Jan 2027 18:00 London; Ben watches by Mon 11 Jan.",
+  "summary": "cut_v04 with accepted music bed saved (571.015 s, sha 05065e66, studio-live + NAS archive verified); all 5 gates PASS and mixed Part 4 (6:04-8:35) verified by ear. Next: independent cut review and film score (J6885). Airs Thu 14 Jan 2027 18:00 London; Ben watches by Mon 11 Jan.",
   "stages": {
     "topic": {
       "state": "done",
@@ -80,18 +80,18 @@
     "edit": {
       "state": "doing",
       "due": "2027-01-06",
-      "owner": "gemini",
-      "since": "2026-12-24T02:20Z",
+      "owner": "Chief",
+      "since": "2026-12-30T18:38Z",
       "underway": false,
-      "waiting": "music (J6883) after 30 Dec",
+      "waiting": "independent cut review and film score (J6885)",
       "steps": [
         5,
         6
       ],
       "steps_unit": "stages",
-      "left": "lay in the music (cut_v03) and run the music check",
-      "eta": "2026-12-30",
-      "note": "J6884 silent-bed cut_v02 rendered (610.765 s, 1080p30 bt709, sha256 66a788a7..., archived on studio-live and NAS mac-mini-archive): all 9 List B locks applied, P5:67a->67b ear-sync fixed to 527.310 s, all 4 near-black clips lifted to pass raw QA, framed archive clearances fixed, sfx_kit level PASS (VO -19.7 / SFX -48.4 LUFS), ebur128 -19.3 LUFS / -2.8 dBFS. Chief (claude, 24 Dec) approved the 8 checked house-design hits: REVIEWED_OK_CUT_J6884_v01.json. Music bed J6883 awaits 30 Dec reset."
+      "left": "independent cut review and film score (J6885)",
+      "eta": "2026-12-31",
+      "note": "J6884 cut_v04 with music saved (hos136_cut_v04_with_music.mp4, sha256 05065e66, 571.015 s, -c:v copy from cut_v03c sha f4e4ba30, studio-live + NAS archive SHA-256 verified): accepted bed v02 (sha 0cc5c448) laid as bed_v04_laid.wav (-41.7 LUFS, 22.0 LU under VO, Part 4 LRA 5.2 LU at -41.7 LUFS via gentle soft-knee compression + -12.5 dB base + -1.5 dB Part 4 card-ramped trim). Direct ear verification on 100% of mixed Part 4 (6:04-8:35), opening+Join 1->2 (0:00-1:30), and Part 5+fade (8:32-9:31): clean balance, zero masking/pumping. All 5 gates PASS: music_gate --video PASS, sfx_kit level PASS (VO -19.7 / SFX -48.4 LUFS, 12 hits), ebur128 -19.3 LUFS / LRA 4.8 LU / TP -2.9 dBFS, picture_qa PASS 0/148, polish_gate PASS 0/148 (REVIEWED_OK_CUT_J6884_v01). Next: non-builder independent cut review J6885."
     },
     "thumbnails": {
       "state": "done",
@@ -115,5 +115,5 @@
     }
   },
   "claims": [],
-  "next": "Early score on the cut without music, then music on 30 Dec (J6883) and the final check (J6885)."
+  "next": "Independent non-builder cut review and film score on cut_v04_with_music (J6885), then Ben's watch by Mon 11 Jan."
 }
