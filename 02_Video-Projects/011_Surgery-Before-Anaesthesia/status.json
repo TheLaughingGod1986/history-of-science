@@ -80,9 +80,18 @@
       "left": "independent J7334 motion/audio review of master_v05 and both scores"
     },
     "thumbnails": {
-      "state": "todo",
+      "state": "doing",
       "due": "2026-12-12",
-      "waiting": "Brief v01 locked (J3740 / HOS PR #790); £0 Flow Nano Banana 2 key art & serif covers after picture lock"
+      "owner": "codex",
+      "since": "2026-12-30",
+      "underway": false,
+      "steps": [
+        1,
+        2
+      ],
+      "steps_unit": "thumbnail build & marking",
+      "waiting": "J7376 non-maker marking of A/B/C thumbnails and Chief pick before Ben watch",
+      "note": "J7375 built 3 1280x720 options (A WIDE/AWAKE, B ETHER/1846, C FEEL/NOTHING?) on Flow Nano Banana 2.1 at 0 cr (7932->7932); masters and preview/style/8:41-badge/best-performers sheets SHA-256 verified on NAS; not self-marked, no upload or test set."
     },
     "ben_ok": {
       "state": "todo",

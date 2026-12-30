@@ -1,0 +1,353 @@
+{
+  "job": "J7375",
+  "brief": "08_Thumbnail/THUMBNAIL_BRIEF_v01.md",
+  "film": "011",
+  "slug": "011_Surgery-Before-Anaesthesia",
+  "airDate": "2027-02-11T18:00:00Z",
+  "maker": "gemini",
+  "spend": "£0 cash. Flow Nano Banana 2.1 16:9 x1 High stills, 0 credits (7932->7932, 4 guarded mints: A plate01, B plate01 rejected missing glasses, B plate02 kept, C plate01).",
+  "titleNotRepeated": [
+    "Anesthesia: The Day Surgery Stopped Hurting",
+    "What Surgery Was Like Before Anesthesia"
+  ],
+  "nasMasterDir": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/08_Thumbnail",
+  "passedMaster": {
+    "file": "hos011_master_v05_CANDIDATE.mp4",
+    "sha256": "cb0543d998bd9d0d6983ef4c247a835252b96bd1f5015bfe94e44979fead334",
+    "durationSeconds": 521.37
+  },
+  "durationBadge": "8:41",
+  "durationBadgeBox1280x720": [
+    1054,
+    610,
+    1264,
+    704
+  ],
+  "sourceVerification": {
+    "chiefRuling": "orbit-with-ben jobs/reviews/J7334/CHIEF_RULING.md",
+    "scriptFile": "01_Script/surgery_script_master_v06.md",
+    "opening0to30s": "0:00-0:30: Tiered wooden operating theatre under domed skylight with two-necked glass ether globe (internal sponges, valved mouthpiece, no visible vapour) -> empty wooden operating chair with leather straps ('Before 1846, you'd likely stay awake, held still, feeling the cut') -> London theatre -> Boston 16 October 1846 public ether demonstration (no pocket watches anywhere)."
+  },
+  "A": {
+    "version": "v01",
+    "role": "Option A (The Stakes): 1840s wooden operating theatre with empty strapped wooden operating chair, attendant holding the two-necked glass ether globe (no pocket watch), students leaning over the gallery rail.",
+    "file": "hos_011_thumb_A_wide_awake_v01.jpg",
+    "nasPath": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/08_Thumbnail/Selected/hos_011_thumb_A_wide_awake_v01.jpg",
+    "sha256": "26fc56677da6cbb3873e960d1002f7fed4b7c53e837439d2a26b13bb67d981e8",
+    "bytes": 213554,
+    "size": [
+      1280,
+      720
+    ],
+    "words": "WIDE / AWAKE",
+    "wordCount": 2,
+    "cream": "WIDE",
+    "gold": "AWAKE",
+    "plate": "hos_011_thumb_A_wide_awake_plate01.jpg",
+    "plateNasPath": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/08_Thumbnail/_assets_v01/hos_011_thumb_A_wide_awake_plate01.jpg",
+    "plateSha256": "005115632882d129a4e05769e8472bc96b73f91d613ab16b10294a63f5bf9a56",
+    "createEvidence": "hos_011_thumb_A_wide_awake_plate01.create.json",
+    "createEvidenceSha256": "dbb2187c2467876b96cc37520158ae5d8bda078babee8f7a504ed1ad600a1f96",
+    "explorerHeightPx": 410,
+    "explorerHeightFraction": 0.569,
+    "factGrounding": "surgery_script_master_v06 Part 01 (0:11-0:25 empty wooden operating chair with leather straps, 'stay awake, held still, feeling the cut'; pocket watch removed 13 Dec).",
+    "meta": {
+      "letteringBox": [
+        29,
+        28,
+        451,
+        210
+      ],
+      "ornaments": {
+        "topScrollBox": [
+          70,
+          8,
+          410,
+          28
+        ],
+        "bottomScrollBox": [
+          101,
+          213,
+          379,
+          231
+        ]
+      },
+      "heroBox": [
+        476,
+        20,
+        1215,
+        695
+      ],
+      "explorerBox": [
+        115,
+        276,
+        342,
+        686
+      ],
+      "explorerHeightPx": 410,
+      "explorerHeightFrac": 0.569,
+      "placedWords": [
+        {
+          "word": "WIDE",
+          "kind": "cream",
+          "size": 96,
+          "box": [
+            100,
+            28,
+            380,
+            112
+          ]
+        },
+        {
+          "word": "AWAKE",
+          "kind": "gold",
+          "size": 108,
+          "box": [
+            29,
+            116,
+            451,
+            210
+          ]
+        }
+      ],
+      "clearOfHero": true,
+      "clearOfExplorer": true,
+      "clearOfBadge": true
+    },
+    "previews": {
+      "thumb_preview": {
+        "file": "hos_011_thumb_A_wide_awake_v01_preview.jpg",
+        "nasPath": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/08_Thumbnail/Selected/hos_011_thumb_A_wide_awake_v01_preview.jpg",
+        "sha256": "bbc562dcc5be0f0ac4667fc91d9ef5d987bf2807ae24b0698a13e428109818f7"
+      },
+      "style_sheet": {
+        "file": "hos_011_thumb_A_wide_awake_v01_style.jpg",
+        "nasPath": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/08_Thumbnail/Selected/hos_011_thumb_A_wide_awake_v01_style.jpg",
+        "sha256": "70ab22ec001164d7e6fecc97429c418de75f4bdfec9ce8d675e30fe03ef8d9b5"
+      }
+    }
+  },
+  "B": {
+    "version": "v01",
+    "role": "Option B (The Object / First Picture): Giant luminous two-necked glass 1846 ether inhaler globe with glowing sponge held up in daylight under the domed Boston skylight, curved wooden benches behind.",
+    "file": "hos_011_thumb_B_ether_1846_v01.jpg",
+    "nasPath": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/08_Thumbnail/Selected/hos_011_thumb_B_ether_1846_v01.jpg",
+    "sha256": "66edaefe7d7bc90de839bb95486388bc47d992aefa43e2d283867b719a4fb287",
+    "bytes": 214787,
+    "size": [
+      1280,
+      720
+    ],
+    "words": "ETHER / 1846",
+    "wordCount": 2,
+    "cream": "1846",
+    "gold": "ETHER",
+    "plate": "hos_011_thumb_B_ether_1846_plate02.jpg",
+    "plateNasPath": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/08_Thumbnail/_assets_v01/hos_011_thumb_B_ether_1846_plate02.jpg",
+    "plateSha256": "0631741786371f8f93d82196de5673d4f5de76cba17c0e0da251157c79281797",
+    "createEvidence": "hos_011_thumb_B_ether_1846_plate02.create.json",
+    "createEvidenceSha256": "23ce8fbef1734d47fe85de455e608a65a719fdb163c44fe2c50e2002af4ed72f",
+    "explorerHeightPx": 440,
+    "explorerHeightFraction": 0.611,
+    "factGrounding": "surgery_script_master_v06 Part 01 (0:00-0:05 opening answer image: two-necked glass ether globe with internal sponges and valved mouthpiece under domed skylight, 16 October 1846).",
+    "meta": {
+      "letteringBox": [
+        96,
+        24,
+        447,
+        226
+      ],
+      "ornaments": {
+        "topScrollBox": [
+          102,
+          8,
+          442,
+          28
+        ],
+        "bottomScrollBox": [
+          133,
+          229,
+          411,
+          247
+        ]
+      },
+      "heroBox": [
+        570,
+        0,
+        1280,
+        680
+      ],
+      "explorerBox": [
+        230,
+        266,
+        438,
+        706
+      ],
+      "explorerHeightPx": 440,
+      "explorerHeightFrac": 0.611,
+      "placedWords": [
+        {
+          "word": "ETHER",
+          "kind": "gold",
+          "size": 102,
+          "box": [
+            96,
+            24,
+            447,
+            113
+          ]
+        },
+        {
+          "word": "1846",
+          "kind": "cream",
+          "size": 102,
+          "box": [
+            156,
+            117,
+            387,
+            226
+          ]
+        }
+      ],
+      "clearOfHero": true,
+      "clearOfExplorer": true,
+      "clearOfBadge": true
+    },
+    "previews": {
+      "thumb_preview": {
+        "file": "hos_011_thumb_B_ether_1846_v01_preview.jpg",
+        "nasPath": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/08_Thumbnail/Selected/hos_011_thumb_B_ether_1846_v01_preview.jpg",
+        "sha256": "4971df2580c3352da543bccdcbdd1fd572f90e8c44c8d72ce220f4d0d449ba01"
+      },
+      "style_sheet": {
+        "file": "hos_011_thumb_B_ether_1846_v01_style.jpg",
+        "nasPath": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/08_Thumbnail/Selected/hos_011_thumb_B_ether_1846_v01_style.jpg",
+        "sha256": "5774143fedad0ba28a3f21405293011ad0daced80d675d7cd5d999a407b182bc"
+      }
+    }
+  },
+  "C": {
+    "version": "v01",
+    "role": "Option C (Moment Before First Operation): Hushed moment right before the first public ether operation; generic unnamed 1840s young man in the operating chair staring intently at the two-necked glass globe offered from right, crowd leaning in.",
+    "file": "hos_011_thumb_C_feel_nothing_v01.jpg",
+    "nasPath": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/08_Thumbnail/Selected/hos_011_thumb_C_feel_nothing_v01.jpg",
+    "sha256": "75662eff9b1da4aa26bfee2e2dfd06452305f9c7a4dbe87d1446609cd4193fa6",
+    "bytes": 235877,
+    "size": [
+      1280,
+      720
+    ],
+    "words": "FEEL / NOTHING?",
+    "wordCount": 2,
+    "cream": "FEEL",
+    "gold": "NOTHING?",
+    "plate": "hos_011_thumb_C_feel_nothing_plate01.jpg",
+    "plateNasPath": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/08_Thumbnail/_assets_v01/hos_011_thumb_C_feel_nothing_plate01.jpg",
+    "plateSha256": "12fbfa933da1bdc95bdc03d1c0214567b74ec2af9662b2844cd5efa7099fcc3a",
+    "createEvidence": "hos_011_thumb_C_feel_nothing_plate01.create.json",
+    "createEvidenceSha256": "b58cce01b9c3d526a2cde1b97ba6767bcd12970a16c0ee0e35f852c193bdda1e",
+    "explorerHeightPx": 402,
+    "explorerHeightFraction": 0.558,
+    "factGrounding": "surgery_script_master_v06 Part 01 & Part 03 (0:30 Boston 16 October 1846 public demonstration: patient in chair looking at the glass globe, doctors leaning in; 'without feeling' / 'felt no pain'; no real person's likeness invented).",
+    "meta": {
+      "letteringBox": [
+        14,
+        36,
+        426,
+        210
+      ],
+      "ornaments": {
+        "topScrollBox": [
+          50,
+          12,
+          390,
+          32
+        ],
+        "bottomScrollBox": [
+          81,
+          213,
+          359,
+          231
+        ]
+      },
+      "heroBox": [
+        445,
+        40,
+        1280,
+        720
+      ],
+      "explorerBox": [
+        88,
+        308,
+        282,
+        710
+      ],
+      "explorerHeightPx": 402,
+      "explorerHeightFrac": 0.558,
+      "placedWords": [
+        {
+          "word": "FEEL",
+          "kind": "cream",
+          "size": 104,
+          "box": [
+            86,
+            36,
+            354,
+            126
+          ]
+        },
+        {
+          "word": "NOTHING?",
+          "kind": "gold",
+          "size": 86,
+          "box": [
+            14,
+            132,
+            426,
+            210
+          ]
+        }
+      ],
+      "clearOfHero": true,
+      "clearOfExplorer": true,
+      "clearOfBadge": true
+    },
+    "previews": {
+      "thumb_preview": {
+        "file": "hos_011_thumb_C_feel_nothing_v01_preview.jpg",
+        "nasPath": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/08_Thumbnail/Selected/hos_011_thumb_C_feel_nothing_v01_preview.jpg",
+        "sha256": "75ebc314fe08226173b234bc63f4939c1eb400404e285c597d7fbccae3ac66c3"
+      },
+      "style_sheet": {
+        "file": "hos_011_thumb_C_feel_nothing_v01_style.jpg",
+        "nasPath": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/08_Thumbnail/Selected/hos_011_thumb_C_feel_nothing_v01_style.jpg",
+        "sha256": "7266a4fb2b40899757171c025b2ff5eae474f69c507f1c83b94f053c1d43bdb3"
+      }
+    }
+  },
+  "combinedSheets": {
+    "preview_ABC": {
+      "file": "hos_011_thumbs_v01_preview_ABC.jpg",
+      "nasPath": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/08_Thumbnail/Selected/hos_011_thumbs_v01_preview_ABC.jpg",
+      "sha256": "3e7b06feb10d78070a4d6b33dbf61275e62a0d995f864d48f5faea68234fa4ef"
+    },
+    "family_vs_live_ABC": {
+      "file": "hos_011_thumbs_v01_family_ABC.jpg",
+      "nasPath": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/08_Thumbnail/Selected/hos_011_thumbs_v01_family_ABC.jpg",
+      "sha256": "a3d6ccd52f7d51b82de19285cc43fa6099e59879755dd94dba15019a619beaf4"
+    },
+    "badge_0841_168_ABC": {
+      "file": "hos_011_thumbs_v01_badge_0841_168_ABC.jpg",
+      "nasPath": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/08_Thumbnail/Selected/hos_011_thumbs_v01_badge_0841_168_ABC.jpg",
+      "sha256": "75a13d110cd0a7a0f84a6d3496cfee8d7f04665e02f6d19bad09c63cc2302140"
+    },
+    "vs_best_performers_168": {
+      "file": "hos_011_thumbs_v01_vs_best_performers_168.jpg",
+      "nasPath": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/08_Thumbnail/Selected/hos_011_thumbs_v01_vs_best_performers_168.jpg",
+      "sha256": "ccea86dba39794313eea4ac3860932cd5d3f8c32ec77d92a86d05a9e6316cd71"
+    }
+  },
+  "upload": false,
+  "studio": false,
+  "status": "Built by gemini (0 credits, GBP 0) for non-maker marking and Chief pick in J7376; no self-marking, no upload, no Studio test set."
+}
