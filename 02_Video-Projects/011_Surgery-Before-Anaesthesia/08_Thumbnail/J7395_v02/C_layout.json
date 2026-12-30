@@ -1,0 +1,63 @@
+{
+  "letteringBox": [
+    46,
+    36,
+    393,
+    226
+  ],
+  "ornaments": {
+    "topScrollBox": [
+      50,
+      12,
+      390,
+      32
+    ],
+    "bottomScrollBox": [
+      81,
+      229,
+      359,
+      247
+    ]
+  },
+  "heroBox": [
+    445,
+    40,
+    1280,
+    720
+  ],
+  "explorerBox": [
+    88,
+    308,
+    282,
+    710
+  ],
+  "explorerHeightPx": 402,
+  "explorerHeightFrac": 0.558,
+  "placedWords": [
+    {
+      "word": "PAIN",
+      "kind": "gold",
+      "size": 104,
+      "box": [
+        86,
+        36,
+        353,
+        126
+      ]
+    },
+    {
+      "word": "GONE?",
+      "kind": "cream",
+      "size": 104,
+      "box": [
+        46,
+        132,
+        393,
+        226
+      ]
+    }
+  ],
+  "clearOfHero": true,
+  "clearOfExplorer": true,
+  "clearOfBadge": true
+}

@@ -1,0 +1,63 @@
+{
+  "letteringBox": [
+    54,
+    36,
+    425,
+    235
+  ],
+  "ornaments": {
+    "topScrollBox": [
+      70,
+      12,
+      410,
+      32
+    ],
+    "bottomScrollBox": [
+      101,
+      238,
+      379,
+      256
+    ]
+  },
+  "heroBox": [
+    670,
+    25,
+    1160,
+    710
+  ],
+  "explorerBox": [
+    395,
+    330,
+    545,
+    690
+  ],
+  "explorerHeightPx": 360,
+  "explorerHeightFrac": 0.5,
+  "placedWords": [
+    {
+      "word": "NO",
+      "kind": "cream",
+      "size": 110,
+      "box": [
+        152,
+        36,
+        328,
+        136
+      ]
+    },
+    {
+      "word": "ETHER",
+      "kind": "gold",
+      "size": 108,
+      "box": [
+        54,
+        142,
+        425,
+        235
+      ]
+    }
+  ],
+  "clearOfHero": true,
+  "clearOfExplorer": true,
+  "clearOfBadge": true
+}
