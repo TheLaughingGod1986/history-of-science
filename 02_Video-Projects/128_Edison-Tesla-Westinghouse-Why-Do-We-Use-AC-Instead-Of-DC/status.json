@@ -71,7 +71,7 @@
     "edit": {
       "state": "blocked",
       "due": "2026-12-30",
-      "waiting": "Independent source-allocation review of two new and twenty inherited physical-background reuse findings; then compliant repair and J6863.",
+      "waiting": "J7475 independent source-allocation review, then compliant repair of physical-background reuse and J6863 final review.",
       "owner": "codex",
       "since": "2026-12-30T18:04Z",
       "underway": false,
@@ -112,5 +112,5 @@
     }
   },
   "claims": [],
-  "next": "Resolve physical-background reuse from J7472 evidence before J6863 final film review; no watch staging or upload."
+  "next": "J7475 source-allocation review; v06 and evidence in HOS PR #1400. J7472 held for repair; no UAT or upload."
 }
