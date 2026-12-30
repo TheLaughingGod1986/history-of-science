@@ -3,7 +3,7 @@
   "title": "Why Do We Use AC Instead of DC? (Edison vs Tesla)",
   "air": "2027-01-07",
   "ready_by": "2026-12-07",
-  "summary": "Silent-bed first cut v03 (642.734 s) passed picture_qa, polish_gate, SFX level and loudness checks and is archived on studio-live and NAS. Next: lay in J6861 music bed after 30 Dec renewal, then J6863 independent review and score. Airs Thu 7 Jan 2027 18:00 London; Ben watches by Mon 4 Jan.",
+  "summary": "J7472 v06 candidate built and verified on studio-live/archive; film FIX for underlying-source reuse. Independent source-allocation review and compliant repair precede J6863 final review.",
   "stages": {
     "topic": {
       "state": "done",
@@ -24,7 +24,7 @@
       "since": "2026-11-25",
       "underway": false,
       "waiting": "",
-      "note": "J7068 (25 Dec 2026, claudecode, parked for Chief): description v02 in the 11 Dec order, pinned comment v01, thumbs A + C in manifest, FACT_CHECK_J7068_v01.md 19/19 OK. Still needs the final cut file, its sha256, chapter times and captions; masterSha256 placeholder keeps the uploader refusing. Earlier: J3734 £0 pre-build: PACKAGE_MANIFEST.json (Thu 7 Jan 2027), Descriptions/edison_tesla_long_description_v01.txt, Tags/edison_tesla_long_tags_v01.txt pass lint:package; re-time chapters on VO PASS."
+      "note": "J7068 (25 Dec 2026, claudecode, parked for Chief): description v02 in the 11 Dec order, pinned comment v01, thumbs A + C in manifest, FACT_CHECK_J7068_v01.md 19/19 OK. Still needs the final cut file, its sha256, chapter times and captions; masterSha256 placeholder keeps the uploader refusing. Earlier: J3734 \u00a30 pre-build: PACKAGE_MANIFEST.json (Thu 7 Jan 2027), Descriptions/edison_tesla_long_description_v01.txt, Tags/edison_tesla_long_tags_v01.txt pass lint:package; re-time chapters on VO PASS."
     },
     "vo": {
       "state": "done",
@@ -69,20 +69,20 @@
       "note": "104 of 104 clips KEEP by a non-maker (CLIP_DECISIONS_v02.json: 101 in J6860, 3 retries in J6925); 28 diagrams and cards and 20 archive crops KEEP (PR #1280). Merged by Chief (claude) 24 Dec 2026: PRs #1279, #1282, #1287, #1288."
     },
     "edit": {
-      "state": "doing",
+      "state": "blocked",
       "due": "2026-12-30",
-      "waiting": "J6861 music bed after 30 Dec 01:01Z ElevenLabs renewal, then music lay-in (cut_v04) and music_gate.py",
-      "owner": "gemini",
-      "since": "2026-12-24T01:55Z",
+      "waiting": "Independent source-allocation review of two new and twenty inherited physical-background reuse findings; then compliant repair and J6863.",
+      "owner": "codex",
+      "since": "2026-12-30T18:04Z",
       "underway": false,
       "steps": [
-        4,
-        5
+        3,
+        4
       ],
       "steps_unit": "steps",
-      "left": "lay in J6861 music bed and run music_gate.py after 30 Dec renewal",
+      "left": "source allocation, repair and independent film review",
       "eta": "2026-12-30",
-      "note": "J6862 silent-bed cut v03 (hos128_cut_v03_silent_bed.mp4, 642.734 s, sha256 707a3ef4d57b...) PASSES picture_qa (0/152 fail with Chief REVIEWED_OK_CUT_J6862_v01.json; N6:NEXTa fixed P6:04f->P6:02b and passes raw), polish_gate (0 fail), sfx_kit level (VO -19.5 / SFX -48.1 LUFS) and ebur128 (-19.1 LUFS, TP -3.3 dBFS); verified on studio-live and NAS archive. PR #1296 merged (98841f99). Held for J6861 music bed on 30 Dec; not sent to Ben."
+      "note": "J7472 v06 cd913397: picture 0/151 FAIL, polish 0/151 FAIL, music/SFX PASS, -19.1 LUFS/TP -2.8; audio packet-identical. Composite gate hides physical backgrounds: supplemental audit 22 reuse findings (v05 21). FIX, no film PASS or UAT."
     },
     "thumbnails": {
       "state": "doing",
@@ -112,5 +112,5 @@
     }
   },
   "claims": [],
-  "next": "J6861 music bed on 30 Dec, lay into cut_v04 + music_gate.py (J6862 step 5/5), then independent review and score (J6863)."
+  "next": "Resolve physical-background reuse from J7472 evidence before J6863 final film review; no watch staging or upload."
 }

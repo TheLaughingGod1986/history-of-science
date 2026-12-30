@@ -1,0 +1,20 @@
+{
+  "v05_audio_packets": "SHA256=0e123ed2387745b641db6e57b22cfc9438bae721804fb1fa35c320d61030f5e7",
+  "v06_audio_packets": "SHA256=0e123ed2387745b641db6e57b22cfc9438bae721804fb1fa35c320d61030f5e7",
+  "identical": true,
+  "v05_sha256": "a44e5feaca7084543fd7eb32850bc8d408b7959dea85a30d1d394c1856afaaa3",
+  "v06_sha256": "cd913397c9dbff599ff6130cb1545e6930d747203e5dfa1aeb383d428667235a",
+  "frames": 18981,
+  "duration": "632.714000",
+  "replaced_frames": [
+    [
+      3439,
+      3587
+    ],
+    [
+      3587,
+      3755
+    ]
+  ],
+  "other_frames": "Original v05 picture sequence retained; video re-encoded, audio packets copied"
+}
