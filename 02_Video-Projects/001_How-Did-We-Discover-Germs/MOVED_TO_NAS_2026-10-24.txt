@@ -1,6 +1,6 @@
 Moved to NAS on 2026-10-24 by Grok Bot (Mac mini disk cleanup): rsync -a, verified with rsync -anc checksum dry-run (0 diffs) + matching file count and byte total, then removed locally.
 NAS path (Mac mini): /Volumes/data/mac-mini-archive/2026-10-24/YouTube/History Of Science/02_Video-Projects/001_How-Did-We-Discover-Germs
-NAS share: 192.168.1.119:/volume1/data/mac-mini-archive/2026-10-24/YouTube/History Of Science/02_Video-Projects/001_How-Did-We-Discover-Germs
+NAS mount-relative location (the NAS): mac-mini-archive/2026-10-24/YouTube/History Of Science/02_Video-Projects/001_How-Did-We-Discover-Germs
 hos001 src_files=4 dst_files=4 missing=0 src_bytes=8783183 dst_bytes=8783183 checksum_diffs=0
 Kept here: git-tracked files, files modified in the last 7 days, older MOVED_TO_NAS markers.
 
