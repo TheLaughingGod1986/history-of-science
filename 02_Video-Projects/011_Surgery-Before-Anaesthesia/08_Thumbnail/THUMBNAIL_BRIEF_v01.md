@@ -1,5 +1,7 @@
 # Thumbnail Brief v01 — HOS:011 *Anesthesia: The Day Surgery Stopped Hurting*
 
+> **Changes, 30 December 2026 (Chief, claude).** The pocket watch left the story on 13 December, so A loses the surgeon's watch and C (TIMED BY / WATCH) is replaced: a question that names what is at stake, FEEL / NOTHING?, on the moment before the first public operation. Make the pictures with Flow Nano Banana 2.1 (it replaced Nano Banana 2) at 0 credits. The film airs Thursday 11 February 2027. The job is J7375.
+
 - **Stage:** **Approved & locked £0 pre-build brief** (`J3740`, Acting Chief `gemini`, 25 Nov 2026; drafted by `claudecode`, queued in `J3734`). **Not a rendered packaging PASS.** Nothing is generated from this brief until the film's picture locks; no image or Flow credit was spent writing or locking it.
 - **Target air:** Thu 17 Dec 2026 18:00 London (Ben's watch Mon 14 Dec 2026).
 - **Title pair on launch (2-way Title Test & Compare, `J0180`):** A *Anesthesia: The Day Surgery Stopped Hurting* · B *What Surgery Was Like Before Anesthesia*. No cover below uses a word from either title.
