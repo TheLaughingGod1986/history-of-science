@@ -36,7 +36,7 @@ Production on Vercel: see `docs/VERCEL_DEPLOY.md` (Root Directory = `07_Content-
 | `npm run review:script -- --file <script.md>` | Growth System v2 script reviewer (≥90 to pass) |
 | `npm run diagnose:youtube -- --file <metrics.json>` | Post-upload YouTube growth recommendations |
 | `npm run gate:episode -- --project <…>` | Growth System v2 episode gate (blocks VO/Veo until PASS) |
-| `npm run brief:next -- --file metrics.json` | Write `docs/NEXT_EPISODE_BRIEF.md` from diagnostics |
+| `npm run brief:next -- --file metrics.json` | Write a short brief for the next episode from diagnostics (not used since September; topics come from the search research) |
 | `npm run verify:growth-v2` | Growth + episode-ops tests + sample diagnose + brief |
 
 ### Growth System v2 — first-time setup

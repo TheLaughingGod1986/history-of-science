@@ -10,7 +10,7 @@ Read this first, whatever agent you are (Cursor, Claude Code, Codex or others). 
 
 **Shorts are paused on YouTube (Ben, 22 Dec 2026: *"let's pause the shorts for a bit ... just post the shorts to social media channels and link the full film on YouTube"*).** The Thursday long goes on as normal. No History of Science Short is published or scheduled on YouTube until Ben lifts this. A finished Short goes to Instagram, Facebook and TikTok with the full film's link, one a day at most, through `social/hos/SOCIAL_ONLY.json` in `orbit-with-ben` (`STUDIO_PLAYBOOK.md` §12 there). No new Short is made while finished ones are waiting; after that, at most two per new long. This replaces every Shorts number below.
 
-**Every finished long gets two scores out of 10 before Ben's watch (Ben, 22 Dec 2026):** topic, title and thumbnail; then the film (`orbit-with-ben` `05_Analytics/scorecard/README.md`). It is marked by someone other than its builder, and anything weak is fixed before it goes live. The scores advise until the 24 December review.
+**Every finished long gets two scores out of 10 before Ben's watch (Ben, 22 Dec 2026):** topic, title and thumbnail; then the film (`orbit-with-ben` `05_Analytics/scorecard/README.md`). It is marked by someone other than its builder, and anything weak is fixed before it goes live. Both need 8 out of 10, the film with no 0 (Ben, 23 Dec 2026).
 
 **Not this repo:** Orbit With Ben (`orbit-with-ben`, `@OrbitWithBen`) is a separate channel and repo. Never upload, schedule or post HOS work there, or Orbit work here.
 
@@ -33,7 +33,7 @@ This file first. Then the channel's rules file, `studio/RULES.md`, and the docs 
 | `02_Video-Projects/NNN_Slug/` | One folder per film. Start from `_template_NNN_Episode-Slug/`. |
 | `04_Audio/tools/` | `orbit_voice.py` (VO settings), `orbit_flow_veo_ui.py` (Flow Veo), `orbit_cfr_delivery.py` (CFR export), SFX and music beds. The `orbit_` names are historical; the tools are shared. |
 | `07_Content-Ops/` | Next.js ops app and CLIs: script review, episode gate, YouTube package upload, retitle, pinned comments |
-| `docs/` | Tech notes (Veo, playback fixes, publishing adapters, affiliate) |
+| `docs/` | Tech notes (Veo, playback fixes, affiliate) |
 | `_archive/` | Superseded docs, rules, one-off scripts, old audits and the Orbit leftovers. **Ignore unless asked.** |
 
 **Social posting (5 Oct 2026; register-at-upload J1202, 30 Oct 2026):** HOS Shorts go out through **Buffer via HOS Showrunner** only (`BUFFER_HOS_API_KEY`, HOS Buffer org). Never the Orbit Buffer org or the Buffer connector. YouTube stays in Studio. Long films are never cross-posted via Buffer. HOS Threads posting stops until Ben adds a Threads channel. **Every Short upload/swap registers** the final master into Orbit `social/hos/UPLOADS.json` at upload time (`youtube:package` `afterUpload`, or `buffer-mirror.ts register --channel hos …`); the daily `check --channel hos` mirrors when Public/scheduled. Never end an upload with only "Buffer held until public". Old Meta/Threads/TikTok CDP auto-post trees are under `_archive/00_Brand/Channel-Setup/`. Details: `STUDIO_PLAYBOOK.md` §12.
