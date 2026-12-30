@@ -1,0 +1,367 @@
+{
+  "picture_warnings": [
+    {
+      "row": "P1:07b",
+      "source": "code_graphic_p1_07b",
+      "warn": [
+        "low detail: edge density 0.0125 < film p5 0.0175"
+      ]
+    },
+    {
+      "row": "N1:DC_DROPa",
+      "source": "code_graphic_n1_dc_dropa",
+      "warn": [
+        "low detail: luma std 14.09 < 18.0",
+        "low detail: edge density 0.0162 < film p5 0.0175"
+      ]
+    },
+    {
+      "row": "P2:02a",
+      "source": "code_graphic_p2_02a",
+      "warn": [
+        "low detail: luma std 8.94 < 18.0",
+        "low detail: edge density 0.0048 < film p5 0.0175"
+      ]
+    },
+    {
+      "row": "N2:SAFETYa",
+      "source": "archive_n2_safetya",
+      "warn": [
+        "kind of picture: 'Historical etching: Broadway overhead telephone and telegraph wires depicted 1890, Book of Old New York (1913), artist unknown, PD-US' (artist), look at it full size"
+      ]
+    },
+    {
+      "row": "N2:INDUCTIONa",
+      "source": "code_graphic_n2_inductiona",
+      "warn": [
+        "low detail: luma std 10.26 < 18.0",
+        "low detail: edge density 0.0043 < film p5 0.0175"
+      ]
+    },
+    {
+      "row": "N2:INDUCTIONb",
+      "source": "code_graphic_n2_inductionb",
+      "warn": [
+        "low detail: luma std 14.04 < 18.0",
+        "low detail: edge density 0.0136 < film p5 0.0175"
+      ]
+    },
+    {
+      "row": "P2:08a",
+      "source": "code_graphic_p2_08a",
+      "warn": [
+        "low detail: luma std 12.67 < 18.0"
+      ]
+    },
+    {
+      "row": "P2:08b",
+      "source": "code_graphic_p2_08b",
+      "warn": [
+        "low detail: luma std 14.23 < 18.0"
+      ]
+    },
+    {
+      "row": "P3:05b",
+      "source": "code_graphic_p3_05b",
+      "warn": [
+        "low detail: luma std 14.38 < 18.0",
+        "low detail: edge density 0.0154 < film p5 0.0175"
+      ]
+    },
+    {
+      "row": "N3:ROTATINGa",
+      "source": "code_graphic_n3_rotatinga",
+      "warn": [
+        "low detail: edge density 0.012 < film p5 0.0175"
+      ]
+    },
+    {
+      "row": "P6:03c",
+      "source": "flow_p6_03c",
+      "warn": [
+        "low detail: edge density 0.0046 < film p5 0.0175"
+      ]
+    }
+  ],
+  "music_warnings": [
+    "reused: couldn't read saturn_long_vo_v02_LISTEN.wav to compare (OSError); download it or pass --others",
+    "reused: couldn't read jupiter-vo.mp3 to compare (OSError); download it or pass --others",
+    "reused: couldn't read jupiter-music.mp3 to compare (OSError); download it or pass --others",
+    "reused: couldn't read friday_black_dwarf_short_vo_v01_LISTEN.wav to compare (OSError); download it or pass --others",
+    "reused: couldn't read saturn_long_vo_v02_LISTEN.m4a to compare (OSError); download it or pass --others",
+    "reused: couldn't read monday_saturn_short_vo_v02_how_long.wav to compare (OSError); download it or pass --others",
+    "reused: couldn't read saturn_long_vo_v03_tightened.m4a to compare (OSError); download it or pass --others",
+    "reused: couldn't read monday_saturn_short_vo_v01_LISTEN.wav to compare (OSError); download it or pass --others",
+    "reused: couldn't read saturn_long_vo_v03b_tightened_LOCK.m4a to compare (OSError); download it or pass --others",
+    "reused: couldn't read saturn_long_vo_v03b_tightened_LOCK.wav to compare (OSError); download it or pass --others",
+    "reused: couldn't read saturn_long_vo_v01_LISTEN.wav to compare (OSError); download it or pass --others",
+    "reused: couldn't read monday_saturn_short_vo_v02_how_long.mp3 to compare (OSError); download it or pass --others",
+    "reused: couldn't read saturn_long_vo_v03_tightened.wav to compare (OSError); download it or pass --others"
+  ],
+  "polish_warning_count": [
+    {
+      "row": "P1:07b",
+      "cut": 15,
+      "t": 61.31,
+      "source": "code_graphic_p1_07b",
+      "why": [
+        "low detail: edge density 0.0125 < film p5 0.0175"
+      ]
+    },
+    {
+      "row": "N1:DC_DROPa",
+      "cut": 20,
+      "t": 80.88,
+      "source": "code_graphic_n1_dc_dropa",
+      "why": [
+        "low detail: luma std 14.09 < 18.0",
+        "low detail: edge density 0.0162 < film p5 0.0175"
+      ]
+    },
+    {
+      "row": "P2:02a",
+      "cut": 26,
+      "t": 101.9,
+      "source": "code_graphic_p2_02a",
+      "why": [
+        "low detail: luma std 8.94 < 18.0",
+        "low detail: edge density 0.0048 < film p5 0.0175"
+      ]
+    },
+    {
+      "row": "N2:INDUCTIONa",
+      "cut": 32,
+      "t": 133.47,
+      "source": "code_graphic_n2_inductiona",
+      "why": [
+        "low detail: luma std 10.26 < 18.0",
+        "low detail: edge density 0.0043 < film p5 0.0175"
+      ]
+    },
+    {
+      "row": "N2:INDUCTIONb",
+      "cut": 33,
+      "t": 136.99,
+      "source": "code_graphic_n2_inductionb",
+      "why": [
+        "low detail: luma std 14.04 < 18.0",
+        "low detail: edge density 0.0136 < film p5 0.0175"
+      ]
+    },
+    {
+      "row": "P2:08a",
+      "cut": 45,
+      "t": 187.49,
+      "source": "code_graphic_p2_08a",
+      "why": [
+        "low detail: luma std 12.67 < 18.0"
+      ]
+    },
+    {
+      "row": "P2:08b",
+      "cut": 46,
+      "t": 192.05,
+      "source": "code_graphic_p2_08b",
+      "why": [
+        "low detail: luma std 14.23 < 18.0"
+      ]
+    },
+    {
+      "row": "P3:05b",
+      "cut": 63,
+      "t": 262.54,
+      "source": "code_graphic_p3_05b",
+      "why": [
+        "low detail: luma std 14.38 < 18.0",
+        "low detail: edge density 0.0154 < film p5 0.0175"
+      ]
+    },
+    {
+      "row": "N3:ROTATINGa",
+      "cut": 65,
+      "t": 272.6,
+      "source": "code_graphic_n3_rotatinga",
+      "why": [
+        "low detail: edge density 0.012 < film p5 0.0175"
+      ]
+    },
+    {
+      "row": "P6:03c",
+      "cut": 135,
+      "t": 567.11,
+      "source": "flow_p6_03c",
+      "why": [
+        "low detail: edge density 0.0046 < film p5 0.0175"
+      ]
+    }
+  ],
+  "picture_warning_count": [
+    {
+      "cut": 15,
+      "row": "P1:07b",
+      "source": "code_graphic_p1_07b",
+      "title": "HOS 128 house code_graphic P1:07b",
+      "t": 61.31,
+      "at": "1:01",
+      "fail": [],
+      "warn": [
+        "low detail: edge density 0.0125 < film p5 0.0175"
+      ],
+      "offset": 0.0
+    },
+    {
+      "cut": 20,
+      "row": "N1:DC_DROPa",
+      "source": "code_graphic_n1_dc_dropa",
+      "title": "HOS 128 house code_graphic N1:DC_DROPa",
+      "t": 80.88,
+      "at": "1:21",
+      "fail": [],
+      "warn": [
+        "low detail: luma std 14.09 < 18.0",
+        "low detail: edge density 0.0162 < film p5 0.0175"
+      ],
+      "offset": 0.0
+    },
+    {
+      "cut": 26,
+      "row": "P2:02a",
+      "source": "code_graphic_p2_02a",
+      "title": "HOS 128 house code_graphic P2:02a",
+      "t": 101.9,
+      "at": "1:42",
+      "fail": [],
+      "warn": [
+        "low detail: luma std 8.94 < 18.0",
+        "low detail: edge density 0.0048 < film p5 0.0175"
+      ],
+      "offset": 0.0,
+      "reviewed_ok": {
+        "note": "Acting Chief (gemini, 2026-12-24): verified on v02 review sheet \u2014 house brown-parchment animated diagram sampled mid-build ('POWER =' before terms appear)",
+        "passed": [
+          "low detail: luma std 8.94 < 13.44 and edge density 0.0048 < 0.0259 (absolute floor)"
+        ]
+      }
+    },
+    {
+      "cut": 30,
+      "row": "N2:SAFETYa",
+      "source": "archive_n2_safetya",
+      "title": "Historical etching: Broadway overhead telephone and telegraph wires depicted 1890, Book of Old New York (1913), artist unknown, PD-US",
+      "t": 122.36,
+      "at": "2:02",
+      "fail": [],
+      "warn": [
+        "kind of picture: 'Historical etching: Broadway overhead telephone and telegraph wires depicted 1890, Book of Old New York (1913), artist unknown, PD-US' (artist), look at it full size"
+      ],
+      "offset": 0
+    },
+    {
+      "cut": 32,
+      "row": "N2:INDUCTIONa",
+      "source": "code_graphic_n2_inductiona",
+      "title": "HOS 128 house code_graphic N2:INDUCTIONa",
+      "t": 133.47,
+      "at": "2:13",
+      "fail": [],
+      "warn": [
+        "low detail: luma std 10.26 < 18.0",
+        "low detail: edge density 0.0043 < film p5 0.0175"
+      ],
+      "offset": 0.0,
+      "reviewed_ok": {
+        "note": "Acting Chief (gemini, 2026-12-24): verified on v02 review sheet \u2014 house brown-parchment animated diagram sampled at build start ('DC' line before AC wave)",
+        "passed": [
+          "low detail: luma std 10.26 < 13.44 and edge density 0.0043 < 0.0259 (absolute floor)"
+        ]
+      }
+    },
+    {
+      "cut": 33,
+      "row": "N2:INDUCTIONb",
+      "source": "code_graphic_n2_inductionb",
+      "title": "HOS 128 house code_graphic N2:INDUCTIONb",
+      "t": 136.99,
+      "at": "2:17",
+      "fail": [],
+      "warn": [
+        "low detail: luma std 14.04 < 18.0",
+        "low detail: edge density 0.0136 < film p5 0.0175"
+      ],
+      "offset": 0.0
+    },
+    {
+      "cut": 45,
+      "row": "P2:08a",
+      "source": "code_graphic_p2_08a",
+      "title": "HOS 128 house code_graphic P2:08a",
+      "t": 187.49,
+      "at": "3:07",
+      "fail": [],
+      "warn": [
+        "low detail: luma std 12.67 < 18.0"
+      ],
+      "offset": 0.0,
+      "reviewed_ok": {
+        "note": "Acting Chief (gemini, 2026-12-24): verified on v02 review sheet \u2014 house brown-parchment animated diagram sampled mid-build ('500 V SOURCE -> STEP-UP' before output)",
+        "passed": [
+          "low detail: luma std 12.67 < 13.44 and edge density 0.0218 < 0.0259 (absolute floor)"
+        ]
+      }
+    },
+    {
+      "cut": 46,
+      "row": "P2:08b",
+      "source": "code_graphic_p2_08b",
+      "title": "HOS 128 house code_graphic P2:08b",
+      "t": 192.05,
+      "at": "3:12",
+      "fail": [],
+      "warn": [
+        "low detail: luma std 14.23 < 18.0"
+      ],
+      "offset": 0.0
+    },
+    {
+      "cut": 63,
+      "row": "P3:05b",
+      "source": "code_graphic_p3_05b",
+      "title": "HOS 128 house code_graphic P3:05b",
+      "t": 262.54,
+      "at": "4:23",
+      "fail": [],
+      "warn": [
+        "low detail: luma std 14.38 < 18.0",
+        "low detail: edge density 0.0154 < film p5 0.0175"
+      ],
+      "offset": 0.0
+    },
+    {
+      "cut": 65,
+      "row": "N3:ROTATINGa",
+      "source": "code_graphic_n3_rotatinga",
+      "title": "HOS 128 house code_graphic N3:ROTATINGa",
+      "t": 272.6,
+      "at": "4:33",
+      "fail": [],
+      "warn": [
+        "low detail: edge density 0.012 < film p5 0.0175"
+      ],
+      "offset": 0.0
+    },
+    {
+      "cut": 135,
+      "row": "P6:03c",
+      "source": "flow_p6_03c",
+      "title": "HOS 128 3D cartoon clip P6:03c",
+      "t": 567.11,
+      "at": "9:27",
+      "fail": [],
+      "warn": [
+        "low detail: edge density 0.0046 < film p5 0.0175"
+      ],
+      "offset": 0.0
+    }
+  ],
+  "scope": "All raw gate warnings preserved in adjacent JSONs. No new waivers added."
+}
