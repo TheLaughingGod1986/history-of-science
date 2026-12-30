@@ -1,0 +1,56 @@
+{
+  "prompt": "# Trinity chapter score recovery \u2014 J6883\n\nJ7424 Chief ruling applies; no film PASS. Cut v03c measured 571.015 seconds. Keep the existing first take only for Part 1.\n\nPace: 66-96 BPM.\n\nParts 1, 4, 5: restrained tense discovery and wonder. Parts 2 and 3: crisp rhythmic period physics/engineering pulse. Shared palette: motor-off vibraphone, alto flute, muted horn, pizzicato bass and string harmonics.\n\nThree-second crossfades centred at 84.3400s, 227.9950s, 366.1900s, 514.2425s. Existing Part 1 trimmed to 85.84s. New parts cover both crossfade halves plus a 10s safety tail; trim tail after. No loops, stretch or filler.\n\nPart 2: 82.8400\u2013229.4950s; request 156655ms. Original instrumental documentary underscore. dry col legno strings, pizzicato double bass, muted horn. crisp precise period laboratory pulse. Pace: 92-96 BPM. Quiet under narration; keeps playing at an even level to the last second, no ending. NOT vocals, lyrics, drums, marches, existing melodies or quotations.\nPart 3: 226.4950\u2013367.6900s; request 151195ms. Original instrumental documentary underscore. interlocking pizzicato double bass, dry col legno strings, muted horn. crisp precise engineering pulse. Pace: 92-96 BPM. Quiet under narration; keeps playing at an even level to the last second, no ending. NOT vocals, lyrics, drums, marches, existing melodies or quotations.\nPart 4: 364.6900\u2013515.7425s; request 161053ms. Original instrumental documentary underscore. low alto flute, muted horn, string harmonics, sparse motor-off vibraphone. restrained tense discovery and dawn wonder. Pace: 66-72 BPM. Quiet under narration; keeps playing at an even level to the last second, no ending. NOT vocals, lyrics, drums, marches, existing melodies or quotations.\nPart 5: 512.7425\u2013571.0150s; request 68272ms. Original instrumental documentary underscore. motor-off vibraphone, low alto flute, sparse string harmonics. restrained reflective scientific wonder. Pace: 66-70 BPM. Quiet under narration; keeps playing at an even level to the last second, no ending. NOT vocals, lyrics, drums, marches, existing melodies or quotations.\n\nNOT any earlier History of Science, Orbit With Ben or Field Order History bed: NOT the Edison and Tesla (128) bass clarinet, muted cello and viola chamber score; NOT the Accidental Inventions (137) bed; NOT Germs or Periodic Table pads; NOT X-Ray pads or Atom soft piano; NOT Harvey heartbeat or harpsichord; NOT Trees or Vaccine drones and harp; NOT Franklin baroque pulse or wooden flute; NOT Gravity D-minor lute, viol and harp; NOT Surgery modal wooden pulses; NOT Evolution pads and plucks; NOT Orbit cosmic shimmer, piano, celesta or trailer beds; NOT Field Order History sombre repeating pads. NOT vocals, lyrics, speech, drums, marches, triumphal brass, EDM, comedy stings, threatening risers, named-composer imitation or borrowed music.\n\nFilm cap 11,500 included credits, counting 2,829 already spent. Shared three-film cap 33,000; HOS128 11,151 and HOS137 first take 3,510. One request per piece; no retry of ambiguous submission. Live balance >60,000, extensions off and overage zero before each, immediately after and after two minutes. Stop above 1,000 credits per returned minute or on ambiguity. Run music_gate on actual cut against prior beds, then independent non-maker listening.\n",
+  "audio_file": "hos136_joined_score_bed_v02.wav",
+  "length_ms": 571015,
+  "status": "joined level-balanced candidate; music_gate on cut_v03c and independent non-maker listening required; no PASS",
+  "pieces": [
+    {
+      "file": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/05_Music/hos136_score_bed_v01.mp3",
+      "trim_seconds": 85.84,
+      "sha256": "00d8307f50075d9e6bb138ac4a21bb9d24f5ba1eeda54eebb765a4d520e97b85"
+    },
+    {
+      "file": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/05_Music/hos136-p2-j6883_score_bed_v01.mp3",
+      "trim_seconds": 146.655,
+      "sha256": "1489f4e5dc77027f91894b204950446af8760e3587358b30d174dd43699a63b6"
+    },
+    {
+      "file": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/05_Music/hos136-p3-j6883_score_bed_v01.mp3",
+      "trim_seconds": 141.195,
+      "sha256": "40707b81d73e5f00773e570d90c627962c9590aae5e760084a067b149556a3bd"
+    },
+    {
+      "file": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/05_Music/hos136-p4-j6883_score_bed_v01.mp3",
+      "trim_seconds": 151.0525,
+      "sha256": "5afe3d975fb88c4ce1f79b04cf15b981bd35cc782cd928ac21bc596d3ac1fe70"
+    },
+    {
+      "file": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/05_Music/hos136-p5-j6883_score_bed_v01.mp3",
+      "trim_seconds": 58.2725,
+      "sha256": "49b0aa21b9e8b26768fe704d3d1ac4e8fd27fbf948b1edfc6cb26f639c9cae31"
+    }
+  ],
+  "crossfade_s": 3,
+  "crossfade_centres_s": [
+    84.34,
+    227.995,
+    366.19,
+    514.2425
+  ],
+  "level_adjustment": "Each trimmed part loudnorm I=-24 LUFS LRA=11 TP=-3 before the 3 s card crossfades (J6861 v03 method). No new music, loops, stretch or timing change.",
+  "filter_complex": [
+    "[0:a]atrim=duration=85.84,asetpts=PTS-STARTPTS,loudnorm=I=-24:LRA=11:TP=-3,aformat=sample_rates=44100:channel_layouts=stereo[a0]",
+    "[1:a]atrim=duration=146.655,asetpts=PTS-STARTPTS,loudnorm=I=-24:LRA=11:TP=-3,aformat=sample_rates=44100:channel_layouts=stereo[a1]",
+    "[2:a]atrim=duration=141.195,asetpts=PTS-STARTPTS,loudnorm=I=-24:LRA=11:TP=-3,aformat=sample_rates=44100:channel_layouts=stereo[a2]",
+    "[3:a]atrim=duration=151.0525,asetpts=PTS-STARTPTS,loudnorm=I=-24:LRA=11:TP=-3,aformat=sample_rates=44100:channel_layouts=stereo[a3]",
+    "[4:a]atrim=duration=58.2725,asetpts=PTS-STARTPTS,loudnorm=I=-24:LRA=11:TP=-3,aformat=sample_rates=44100:channel_layouts=stereo[a4]",
+    "[a0][a1]acrossfade=d=3:c1=tri:c2=tri[j1]",
+    "[j1][a2]acrossfade=d=3:c1=tri:c2=tri[j2]",
+    "[j2][a3]acrossfade=d=3:c1=tri:c2=tri[j3]",
+    "[j3][a4]acrossfade=d=3:c1=tri:c2=tri[j4]",
+    "[j4]atrim=duration=571.015,afade=t=out:st=568.015:d=3[out]"
+  ],
+  "sha256": "0cc5c4484cd1ace5dda5299bc1b89c31a1d2e24972cdd81b9d71910adf686f08",
+  "by": "claudecode",
+  "job": "J6883"
+}
