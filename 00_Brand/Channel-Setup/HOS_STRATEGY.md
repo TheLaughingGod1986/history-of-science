@@ -27,22 +27,13 @@ Inspiration: [Animistry](https://www.youtube.com/@ytAnimistry) for the look and 
 
 ## The week
 
-**One new long film a month (Ben, 23 Dec 2026: *"let's grow FOH I think it has the best opportunity and potential atm"*).** Field Order History gets the time and the voice credits. Films already recorded keep their dates (013, 128, 136, 137, 011); after them, one a month, on a Thursday at 18:00. Shorts are paused on YouTube (Ben, 22 Dec). This replaces the weekly numbers below and in the docs listed here; the studio rule is in orbit-with-ben `AGENTS.md`, *Locked weekly targets*.
+**One new long film a month (Ben, 23 Dec 2026: *"let's grow FOH I think it has the best opportunity and potential atm"*).** Field Order History gets the time and the voice credits. Films already recorded keep their dates (013, 128, 136, 137, 011); after them, one a month, on a Thursday at 18:00. Shorts are paused on YouTube (Ben, 22 Dec). The studio rule is in orbit-with-ben `AGENTS.md`, *Locked weekly targets*.
 
-**Ben, 7 Nov 2026:** one long and **four** Shorts a week (was three; Test B closed as not passed on 9 Dec 2026 — search-question titles stay allowed, no 2-Short cap; see AGENTS.md). Never more than one Short a day.
+**When Shorts come back to YouTube, these still hold.** The old weekly table is in this file's history (30 Dec 2026).
 
-| Day (UK) | Type | Job |
-|---|---|---|
-| Thu 18:00 | Long, 7–9 min | The new film, **normal publish, not a Premiere** |
-| Sat 11:30 | Short | Go-public-day Short that promotes the new long (see note) |
-| Fri 11:30 | Short | Promotes the new long (now public, so Related can point at it) |
-| Sun 11:30 | Short | Promotes a different film already out |
-| Tue 11:30 | Short | Promotes a third film |
-
-- **Note (Ben, 7 Nov 2026):** Thursday 11:30 was preferred for the go-public-day Short (same idea as Orbit's Short on the long's day), but it would publish before the Thu 18:00 long and break "never a Short before its long is public". Saturday 11:30 takes that slot — the next free day that is not already a Short day.
-- A Short never goes out before the long it promotes is public.
-- Fill calendar gaps only with ready approved cuts, not placeholders to hit the number.
-- Each Short points at the film it is about, through Studio Related. The week is spread across films, not a burst of Shorts on one film in consecutive days.
+- Never more than one Short a day, and never a Short before the long it promotes is public.
+- Fill a gap only with a ready approved cut, never a placeholder.
+- Each Short points at the film it is about, through Studio Related. Spread them across films, not a burst on one film.
 - Films that already won stay in the rotation.
 - **Topic fatigue (5 Oct 2026, R2):** at most 6 Shorts in a row on one topic. Stop a topic after **2 not-fed Shorts in a row** (see *Measure*), then give it a 2-week break.
 - **Shorts angle spacing (U1, Acting Chief ruling J4272, 1 Dec 2026; J4279).** Two rules, checked when a Short is scheduled:
@@ -50,7 +41,7 @@ Inspiration: [Animistry](https://www.youtube.com/@ytAnimistry) for the look and 
   - **Same-subject spacing (Learnings Rule 35, orbit-with-ben `J3121`):** never 3 Shorts in a row from the same parent film or subject. Put at least 1 different-subject Short between Shorts from the same film, and 2 or more when the earlier one stayed below the channel median.
   - This is **not** a blanket 14-day freeze on distinct-angle Shorts from the same parent film, and it changes **no live or already-scheduled Short** (including `009`'s scheduled Shorts). It applies to Shorts scheduled from 1 Dec 2026 on.
 - No Premieres until subscribers are in the hundreds. All three HOS longs premiered; Germs has 4 views after three weeks. Orbit saw 0 views in a Premiere's first hour.
-- A finished film beats a rushed one. If a film isn't ready by Thursday, fill the week only with ready approved back-catalogue Shorts — never placeholders.
+- A finished film beats a rushed one. If a film isn't ready by its Thursday, the slot stays empty.
 
 ## Short hook (16–19 s from 19 Nov 2026)
 
@@ -95,17 +86,17 @@ The six new Test B Shorts on films 008, 009 and 010 only. Assemblers follow `.cu
 
 ## Picking the next film
 
-1. Read the latest `audits/weekly/<date>/REPORT.md`. Which Shorts and topics held?
+1. Read orbit-with-ben `05_Analytics/hos/REPORT.md` and `05_Analytics/LEARNINGS.md`. Which films and topics held?
 2. Choose a familiar thing with a clear moment of proof, a person to follow, and one room to set it in.
 3. **Neighbour pool (1 Oct 2026):** every future film must be one YouTube can recommend next to big education videos. `neighbours.py` must PASS with **≥ 3 education videos at 1M+ views** on the topic before topic lock (`STUDIO_PLAYBOOK.md` §2). Use their subject words in title, description and tags, never their channel names.
 4. Competition check: search the exact title signed out. If the top five are all channels with millions of subscribers, narrow the angle.
 5. Fill the vidIQ pre-build audit and the topic score. **The elected Chief (Claude first; Codex, Gemini, then Grok Bot on failover) picks on the desk** (Ben sees the finished film; `AGENTS.md`).
 
-Candidates are in `VIDEO_BACKLOG.json`.
+New topics come from the weekly search research (orbit-with-ben `05_Analytics/hos/search_research/`). The 24 ideas of October and November are in `_archive/02_Video-Projects/ideas_2026/`; one comes back only if it passes that check.
 
 ## Measure
 
-- **Every Monday**, `tools/weekly_public_audit.py` writes `audits/weekly/<date>/REPORT.md`.
+- **Every morning**, the numbers for every video are in orbit-with-ben `05_Analytics/hos/REPORT.md`.
 - **Every Short at 48 hours:** read stayed-to-watch in Studio and log it with its frame 0 in `audits/SHORTS_LOG.md`. The first Studio read sets the baseline. Aim for 45%, then 60%.
 - **Every Short on day 1 (5 Oct 2026, R1 and R5):** read its **Shorts-feed share** in Analytics and log it in `audits/SHORTS_LOG.md`. 50% or more means YouTube fed it; under that, it wasn't fed. Under about 50 views, % viewed is noise, so never call a Short on it. Aim for a day-1 average viewed of 60% or more; that is a target, not a gate. These are reads after publishing, not ship gates.
 - **Every long at 7 days:** impressions, CTR (judge only past about 500 impressions), average percentage viewed, and views from Shorts (Related).

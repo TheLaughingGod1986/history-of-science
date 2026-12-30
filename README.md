@@ -8,13 +8,13 @@ Separate channel and repo from Orbit With Ben.
 
 | Need | Go to |
 |---|---|
-| What to make, the week, hooks, how we measure | `00_Brand/Channel-Setup/HOS_STRATEGY.md` |
+| What to make, hooks, how we measure | `00_Brand/Channel-Setup/HOS_STRATEGY.md` |
 | How to build and ship a long or a Short | `00_Brand/Channel-Setup/STUDIO_PLAYBOOK.md` |
 | Titles and thumbnails | `00_Brand/Channel-Setup/THUMBNAIL_AND_TITLE_RULES.md` |
 | The Explorer | `01_Character/CHARACTER_BIBLE.md` |
 | Where the channel stands, and why | `00_Brand/Channel-Setup/audits/HOS_STUDIO_AUDIT_2026-09-25/AUDIT.md` |
-| Latest numbers | `00_Brand/Channel-Setup/audits/weekly/<date>/REPORT.md` (every Monday) |
-| What to do next | `00_Brand/Channel-Setup/IMPROVEMENTS_BACKLOG.md` |
+| Latest numbers | orbit-with-ben `05_Analytics/hos/REPORT.md` (every morning) |
+| The plan | orbit-with-ben `studio/plan.json`, shown on the studio board |
 | Old docs, rules, scripts and the Orbit leftovers | `_archive/` (history only) |
 
 ## Repo map

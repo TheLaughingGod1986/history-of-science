@@ -1,14 +1,12 @@
 # AGENTS.md — History of Science studio
 
-> **Handover (12 Oct 2026):** read `HANDOVER.md` first; master index in orbit-with-ben `HANDOVER.md`.
+> **Handover:** `HANDOVER.md` says where the films, the desk and the plan are, and what lives outside git.
 
 Read this first, whatever agent you are (Cursor, Claude Code, Codex or others). It says what this repo is, which docs are in force, and what never to do.
 
 **Then read `studio/RULES.md`.** It holds this channel's own rules: the docs in force, the contract each stage must pass, what its films teach, look and sound like, how they are packaged, and the lines it adds to the Never list below. Both files are in force. Where they disagree, this file wins.
 
-**One new long film a month (Ben, 23 Dec 2026: *"let's grow FOH I think it has the best opportunity and potential atm"*).** Field Order History gets the time and the voice credits. Films already recorded keep their dates (013, 128, 136, 137, 011); after them, one a month, on a Thursday at 18:00. Shorts are paused on YouTube (Ben, 22 Dec). This replaces the weekly numbers below and in the docs listed here; the studio rule is in orbit-with-ben `AGENTS.md`, *Locked weekly targets*.
-
-**The week (Ben, 7 Nov 2026):** **1 long + 4 Shorts a week** (was 1 long + 3 Shorts). Thursday 18:00 London for the long (normal publish, no Premiere); Shorts at 11:30 on Saturday (go-public-day Short for the new long; Thursday 11:30 would air before the long), Friday, Sunday and Tuesday. Never more than one Short a day; never a Short before its long is public; fill gaps only with ready approved cuts. Full table: `STUDIO_PLAYBOOK.md` §1 / `HOS_STRATEGY.md` → *The week*.
+**One new long film a month (Ben, 23 Dec 2026: *"let's grow FOH I think it has the best opportunity and potential atm"*).** Field Order History gets the time and the voice credits. Films already recorded keep their dates (013, 128, 136, 137, 011); after them, one a month, on a Thursday at 18:00. Shorts are paused on YouTube (Ben, 22 Dec). The studio rule is in orbit-with-ben `AGENTS.md`, *Locked weekly targets*.
 
 **Shorts are paused on YouTube (Ben, 22 Dec 2026: *"let's pause the shorts for a bit ... just post the shorts to social media channels and link the full film on YouTube"*).** The Thursday long goes on as normal. No History of Science Short is published or scheduled on YouTube until Ben lifts this. A finished Short goes to Instagram, Facebook and TikTok with the full film's link, one a day at most, through `social/hos/SOCIAL_ONLY.json` in `orbit-with-ben` (`STUDIO_PLAYBOOK.md` §12 there). No new Short is made while finished ones are waiting; after that, at most two per new long. This replaces every Shorts number below.
 
@@ -53,7 +51,6 @@ python3 04_Audio/tools/orbit_flow_veo_ui.py --start-frame <still.jpg> --prompt "
 cd 07_Content-Ops && npm run youtube:package -- --package <…/11_Upload-Package> --video <mp4> --dry-run
 cd 07_Content-Ops && npx tsx --env-file=.env scripts/retitle-videos.ts --file <fixes.json> --dry-run
 cd 07_Content-Ops && npx tsx --env-file=.env scripts/update-pinned-comment.ts --dry-run
-python3 00_Brand/Channel-Setup/tools/weekly_public_audit.py          # every Monday
 python3 00_Brand/Channel-Setup/tools/public_search.py "<title>" "<angle>" --out <film>/11_Upload-Package/evidence_<date>_public_search.json
 python3 00_Brand/Channel-Setup/tools/neighbours.py "<subject>" "<person>" --out <film>/11_Upload-Package/evidence_<date>_neighbours.json [--phrase <word in the title> --manifest <manifest>]
 python3 00_Brand/Channel-Setup/tools/hos_desk.py post --to claude --film NNN --stage <stage> --status review --body-file <report.md> [--image <jpg>]

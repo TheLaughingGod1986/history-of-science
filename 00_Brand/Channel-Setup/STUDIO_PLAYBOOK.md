@@ -17,25 +17,19 @@ Those are in `_archive/` for history only. Every rule they held that still appli
 
 ## 1. The week
 
-**Ben, 7 Nov 2026:** locked at **1 long and 4 Shorts a week** (was 1 long and 3 Shorts).
+**One new long film a month, on a Thursday at 18:00 UK, a normal publish and never a Premiere (Ben, 23 Dec 2026).** Films already recorded keep their dates: 013 (31 Dec), 128 (7 Jan), 136 (14 Jan), 137 (21 Jan) and 011 (11 Feb). **Shorts are paused on YouTube (Ben, 22 Dec 2026)** and go to Instagram, Facebook and TikTok only. The rule is in orbit-with-ben `AGENTS.md`, *Locked weekly targets*.
 
-| Slot (UK) | What |
-|---|---|
-| Thu 18:00 | One long, 7–9 min, **normal publish (no Premiere)** |
-| Sat · Fri · Sun · Tue 11:30 | Four Shorts, **16–19 s** (from 19 Nov 2026). Saturday is the go-public-day Short that promotes the new long; Friday, Sunday and Tuesday stay. Friday also supports the new long now that it is public; Sunday and Tuesday promote other films. |
-
-- **Table note (Ben, 7 Nov 2026):** Thursday 11:30 was the preferred go-public-day Short (same idea as Orbit's Short on the long's day), but it would publish before the Thu 18:00 long and break "never a Short before its long is public". Saturday 11:30 takes that slot — the next free day that is not already a Short day (Fri · Sun · Tue).
 - Never more than one Short a day. Never a Short before its long is public.
 - **Shorts angle spacing (U1, Acting Chief ruling J4272, 1 Dec 2026; J4279).** Two rules, checked when a Short is scheduled:
   - **14-day near-duplicate angle cooldown:** never schedule two Shorts that cover the same mechanism, the same sub-question or the same core noun phrase within 14 days of each other.
   - **Same-subject spacing (Learnings Rule 35, orbit-with-ben `J3121`):** never 3 Shorts in a row from the same parent film or subject. Put at least 1 different-subject Short between Shorts from the same film, and 2 or more when the earlier one stayed below the channel median.
   - This is **not** a blanket 14-day freeze on distinct-angle Shorts from the same parent film, and it changes **no live or already-scheduled Short** (including `009`'s scheduled Shorts). It applies to Shorts scheduled from 1 Dec 2026 on.
-- Fill calendar gaps only with ready approved cuts, not placeholders to hit the number.
+- Only a ready approved cut fills a slot. No placeholders.
 - Never a second long on a subject that already has a public long.
 
 ## 2. Pick the topic (before any script)
 
-1. **Use the channel's data:** the latest `audits/weekly/<date>/REPORT.md` and `audits/SHORTS_LOG.md`.
+1. **Use the channel's data:** orbit-with-ben `05_Analytics/hos/REPORT.md` and `audits/SHORTS_LOG.md`.
 2. **The lane** (`HOS_STRATEGY.md`): a familiar thing, and the moment we found out the truth about it. One person to follow, one room to set it in, one proof.
 3. **Competition check:** run `python3 00_Brand/Channel-Setup/tools/public_search.py "<title>" "<angle>" … --out <film>/11_Upload-Package/evidence_<date>_public_search.json` (YouTube autocomplete + top GB results, no login). If the top five for a phrase are all channels with millions of subscribers, narrow the angle.
    - **Choosing the title for traction** (27 Sep 2026, HOS 004): the main title is the question the film actually answers, phrased the way people search, with the least big-channel competition. Broad umbrella titles and picture-led titles go into Test & Compare, not the main slot. Never the *How Did We Discover X?* formula.
@@ -442,10 +436,10 @@ HOS 004 went up marked **Made for Kids**, which switched off comments, notificat
 
 ## 10. Measure
 
-- **Every Monday:** `python3 00_Brand/Channel-Setup/tools/weekly_public_audit.py` writes `audits/weekly/<date>/REPORT.md`.
+- **Every morning:** the numbers for every video are in orbit-with-ben `05_Analytics/hos/REPORT.md`.
 - **Every Short at 48 h:** stayed-to-watch from Studio, logged with its frame 0 in `audits/SHORTS_LOG.md`.
 - **Every long at 7 days:** impressions, CTR (past about 500 impressions), average percentage viewed (aim for about 50%), and views from Shorts.
-- **Every Monday after the report:** refresh pinned comments with `update-pinned-comment.ts` (dry run first).
+- **Every Monday:** refresh pinned comments with `update-pinned-comment.ts` (dry run first).
 - **A weak upload is a result, not a re-upload.**
 
 ## 11. Affiliate (longs only)
