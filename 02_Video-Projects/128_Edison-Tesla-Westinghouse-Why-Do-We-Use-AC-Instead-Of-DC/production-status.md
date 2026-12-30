@@ -462,3 +462,20 @@ Return these exact rows for an independent, non-builder source-allocation review
 All original v06 outputs and gate/frame evidence were copied and SHA256-verified between the existing studio-live film folder and `mac-mini-archive/YouTube/History Of Science/02_Video-Projects/<slug>/07_Edit-Project/cut_v06`. SHA256SUMS.txt lists the original saved files. Supplemental audit/report copies have their own checksum manifest; neither v05 nor its manifest was rewritten. The SSD copy is retained as scratch, not the sole master.
 
 Thread read to #8230028034.
+
+
+## J7488 — cut v07 assembly return, 30 Dec 2026
+
+FIX; no approval or watch staging. See `07_Edit-Project/CUT_v07_J7488_REPORT.md`. Candidate SHA256 d4064ae4b3f2133086ce9ddafe07d9c3a4d19d070cf6722a0c888c275038a465.
+
+```
+picture QA FAIL: 1 of 149 cuts fail, 10 to look at
+polish gate FAIL: 1 of 149 rows failed, 10 to look at
+music gate PASS: hos128_laid_score_bed_v07.wav, 622.7 s, about 75.0 BPM, brief Pace: 62-78 BPM
+SFX level PASS: VO -19.5 LUFS, SFX -48.3 LUFS, 12 hits
+cut_verify: 18,681 frames; 148 boundaries; 147 clear; 0 drifted onto speech
+full decode: exit 0
+check_all.sh 128: ALL CHECKS PASS
+```
+
+Both image gates flag N2:SAFETYa horizontal gutter at 0.867. No detector exemption added. Opening trim, AC VS DC label, authorized Flow-unavailable house-graphic fallback, 156 derived en-GB caption cues and five chapter times saved. J7489 is the existing independent follow-up; review the exact failed composite before any PASS or Ben watch.
