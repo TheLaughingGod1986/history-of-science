@@ -1,0 +1,881 @@
+{
+  "scope": "All readable top-level prompt/brief records in current three-channel 05_Music folders; metadata only, not audio similarity or listening. No archive media fetched. Records absent from current checkout remain to be resolved before the reuse gate.",
+  "records": [
+    {
+      "channel": "HOS",
+      "record": "02_Video-Projects/001_How-Did-We-Discover-Germs/05_Music/hos001_s07_synth_pad_v01_plan.json",
+      "sha256": "9ce659f24ff7d170efb00d34f9474100ccb8da413511137d4fad404239981af5",
+      "prompt": "Warm 1840s Vienna childbirth ward harmonic pad in C-dorian / Gm9 voicing (C3, G3, Bb3, D4, G4) under spoken narration, slow and even, no chase. Pace: 60-80 BPM. NOT a trailer sting, NOT a piano solo, NOT s11 curved flask pad, NOT s08/s09/s10 pads, NOT any Orbit With Ben bed, NOT a drum loop."
+    },
+    {
+      "channel": "HOS",
+      "record": "02_Video-Projects/001_How-Did-We-Discover-Germs/05_Music/hos001_s08_synth_pad_v01_plan.json",
+      "sha256": "8ae0203ced00ff29350ea37d96523a1912d4619e1be9abc0b8298260d63374a4",
+      "prompt": "Warm 1860s glass-laboratory harmonic pad in Eb-lydian / Cm9 voicing (Eb3, Bb3, D4, F4, A4) under spoken narration, slow and even, no chase. Pace: 60-80 BPM. NOT a trailer sting, NOT a piano solo, NOT s11 curved flask pad, NOT s07/s09/s10 pads, NOT any Orbit With Ben bed, NOT a drum loop."
+    },
+    {
+      "channel": "HOS",
+      "record": "02_Video-Projects/001_How-Did-We-Discover-Germs/05_Music/hos001_s09_synth_pad_v01_plan.json",
+      "sha256": "999a7bda60087afef649aef83f60ad46d636d7ff41e45906e3115b475d122ffc",
+      "prompt": "Warm 1865 Glasgow surgical-theatre harmonic pad in A-dorian / Fmaj9 voicing (F3, A3, C4, E4, G4) under spoken narration, slow and even, no chase. Pace: 60-80 BPM. NOT a trailer sting, NOT a piano solo, NOT s11 curved flask pad, NOT s07/s08/s10 pads, NOT any Orbit With Ben bed, NOT a drum loop."
+    },
+    {
+      "channel": "HOS",
+      "record": "02_Video-Projects/001_How-Did-We-Discover-Germs/05_Music/hos001_s10_synth_pad_v01_plan.json",
+      "sha256": "483eacfcff681589954440ebb6311a8292037468f241cd9c0c0038d9984f6eb7",
+      "prompt": "Warm 17th-to-19th-century microscope study harmonic pad in D-dorian / Gmaj9 voicing (D3, G3, B3, D4, F#4) under spoken narration, slow and even, no chase. Pace: 60-80 BPM. NOT a trailer sting, NOT a piano solo, NOT s11 curved flask pad, NOT s07/s08/s09 pads, NOT any Orbit With Ben bed, NOT a drum loop."
+    },
+    {
+      "channel": "HOS",
+      "record": "02_Video-Projects/001_How-Did-We-Discover-Germs/05_Music/hos_001_s11_curved_flask_v03_bed_plan.json",
+      "sha256": "c80ea4784b17709a0ff737ab3948c89a50f1047b9544de43223cd13d92a29159",
+      "prompt": "Quiet laboratory pad under a spoken demonstration, slow and even, no chase. Pace: 68-78 BPM. NOT a trailer sting, NOT a piano solo, NOT the F-major flask pad from s11 v02, NOT any Orbit With Ben bed, NOT a drum loop."
+    },
+    {
+      "channel": "HOS",
+      "record": "02_Video-Projects/001_How-Did-We-Discover-Germs/05_Music/hos_001_s11_curved_flask_v04_bed_plan.json",
+      "sha256": "e284b6ebfc91ae3fc6d2dcb270cec9eab9e3cd04592c4b13bd2169722db695e6",
+      "prompt": "Quiet laboratory pad under a spoken demonstration, slow and even, no chase. Pace: 68-78 BPM. NOT a trailer sting, NOT a piano solo, NOT the F-major flask pad from s11 v02, NOT the D-leaning 72 BPM pad from s11 v03, NOT any Orbit With Ben bed, NOT a drum loop."
+    },
+    {
+      "channel": "HOS",
+      "record": "02_Video-Projects/001_How-Did-We-Discover-Germs/05_Music/hos_001_s11_curved_flask_v05_bed_plan.json",
+      "sha256": "f00c19b2d68a68e5d8a710c8e64f8099f4434a874fcdf338bd0a006943988b8c",
+      "prompt": "Quiet laboratory pad under a spoken demonstration, slow and even, no chase. Pace: 68-78 BPM. NOT a trailer sting, NOT a piano solo, NOT the F-major flask pad from s11 v02, NOT the D-leaning 72 BPM pad from s11 v03, NOT any Orbit With Ben bed, NOT a drum loop."
+    },
+    {
+      "channel": "HOS",
+      "record": "02_Video-Projects/001_How-Did-We-Discover-Germs/05_Music/hos_001_s11_curved_flask_v06_bed_plan.json",
+      "sha256": "373e8d0903c1fe5d92751dba3d3b0bfa66963002dec5d313da5c8ed120a6cadb",
+      "prompt": "Quiet laboratory pad under a spoken demonstration, slow and even, no chase. Pace: 68-78 BPM. NOT a trailer sting, NOT a piano solo, NOT the F-major flask pad from s11 v02, NOT the D-leaning 72 BPM pad from s11 v03, NOT any Orbit With Ben bed, NOT a drum loop."
+    },
+    {
+      "channel": "HOS",
+      "record": "02_Video-Projects/001_How-Did-We-Discover-Germs/05_Music/hos_001_s11_curved_flask_v07_bed_plan.json",
+      "sha256": "1c6e698954e6896a4303ac29603cf1f2010b2c31de5f510218214850a0ce2a42",
+      "prompt": "Quiet laboratory pad under a spoken demonstration, slow and even, no chase. Pace: 68-78 BPM. NOT a trailer sting, NOT a piano solo, NOT the F-major flask pad from s11 v02, NOT the D-leaning 72 BPM pad from s11 v03, NOT any Orbit With Ben bed, NOT a drum loop."
+    },
+    {
+      "channel": "HOS",
+      "record": "02_Video-Projects/002_How-Did-We-Discover-The-Periodic-Table/05_Music/hos002_s06_synth_pad_v01_plan.json",
+      "sha256": "a060aaf7e944e95b422e610f371b22699bea9308703541e1581c6a9a6c8abe0d",
+      "prompt": "Warm 1860 Karlsruhe chemical-congress harmonic pad in C-lydian / Gmaj7 voicing (C3, G3, B3, D4, G4) under spoken narration, slow and even, no chase. Pace: 60-80 BPM. NOT a trailer sting, NOT a piano solo, NOT 002 four-elements bed, NOT s07/s08/s09 pads, NOT any Orbit With Ben bed, NOT a drum loop."
+    },
+    {
+      "channel": "HOS",
+      "record": "02_Video-Projects/002_How-Did-We-Discover-The-Periodic-Table/05_Music/hos002_s07_synth_pad_v01_plan.json",
+      "sha256": "9335fcfcb80092747b11c89fdcc6fffa953b8a352b7853b92dbaf70292417d68",
+      "prompt": "Warm 1869 St Petersburg study harmonic pad in F-lydian / Dm9 voicing (D3, A3, C4, E4, A4) under spoken narration, slow and even, no chase. Pace: 60-80 BPM. NOT a trailer sting, NOT a piano solo, NOT 002 four-elements bed, NOT s06/s08/s09 pads, NOT any Orbit With Ben bed, NOT a drum loop."
+    },
+    {
+      "channel": "HOS",
+      "record": "02_Video-Projects/002_How-Did-We-Discover-The-Periodic-Table/05_Music/hos002_s08_synth_pad_v01_plan.json",
+      "sha256": "548cc6c3b777a2e1e35c98c6cbfc47346908cdfb0162ef8f98fb981f0c787701",
+      "prompt": "Warm 1875 gallium-discovery harmonic pad in G-lydian / Em9 voicing (E3, B3, D4, F#4, B4) under spoken narration, slow and even, no chase. Pace: 60-80 BPM. NOT a trailer sting, NOT a piano solo, NOT 002 four-elements bed, NOT s06/s07/s09 pads, NOT any Orbit With Ben bed, NOT a drum loop."
+    },
+    {
+      "channel": "HOS",
+      "record": "02_Video-Projects/002_How-Did-We-Discover-The-Periodic-Table/05_Music/hos002_s09_synth_pad_v01_plan.json",
+      "sha256": "119ab65f8c93411ea6c12d6fa0b87a25a90c70d133e7f790a857bdde72541ee5",
+      "prompt": "Warm 1829 Jena laboratory harmonic pad in A-lydian / F#m9 voicing (F#3, C#4, E4, G#4, C#5) under spoken narration, slow and even, no chase. Pace: 60-80 BPM. NOT a trailer sting, NOT a piano solo, NOT 002 four-elements bed, NOT s06/s07/s08 pads, NOT any Orbit With Ben bed, NOT a drum loop."
+    },
+    {
+      "channel": "HOS",
+      "record": "02_Video-Projects/002_How-Did-We-Discover-The-Periodic-Table/05_Music/hos_002_backcat_four_elements_v02_bed_plan.json",
+      "sha256": "e41dc2084cc9a2984f1f117538315b2e7b02dbbdc3f5c41986a3d81f9028b72b",
+      "prompt": "Quiet low fifths under a workshop telling, even, no chase. Pace: 60-68 BPM. NOT hos_002_part01_curious_workshop_v02, NOT hos_004_backcat_gold_foil_v02_bed, NOT any Orbit With Ben bed, NOT a drum loop, NOT a trailer sting."
+    },
+    {
+      "channel": "HOS",
+      "record": "02_Video-Projects/003_Invisible-Bones-X-Rays/05_Music/hos003_s04_synth_pad_v01_plan.json",
+      "sha256": "d5eb7ef009e4d9b483fc724db50f806fc6ebfa362693e86d1e3742cdbf773b87",
+      "prompt": "Warm 1895 W\u00fcrzburg dark-laboratory harmonic pad in D-dorian voicing (D3, A3, D4, F4, A4) under spoken narration, slow and even, no chase. Pace: 60-80 BPM. NOT a trailer sting, NOT a piano solo, NOT s05/s06/s07 pads, NOT any 001/002/004 bed, NOT any Orbit With Ben bed, NOT a drum loop."
+    },
+    {
+      "channel": "HOS",
+      "record": "02_Video-Projects/003_Invisible-Bones-X-Rays/05_Music/hos003_s05_synth_pad_v01_plan.json",
+      "sha256": "78f6bb30f40ef8ff88ee9f3e28b9940b852ee574f1313b64ff8fdccf914c9359",
+      "prompt": "Warm 1895 W\u00fcrzburg first-radiograph discovery harmonic pad in A-aeolian / Fmaj7 voicing (A2, E3, A3, C4, E4) under spoken narration, slow and even, no chase. Pace: 60-80 BPM. NOT a trailer sting, NOT a piano solo, NOT s04/s06/s07 pads, NOT any 001/002/004 bed, NOT any Orbit With Ben bed, NOT a drum loop."
+    },
+    {
+      "channel": "HOS",
+      "record": "02_Video-Projects/003_Invisible-Bones-X-Rays/05_Music/hos003_s06_synth_pad_v01_plan.json",
+      "sha256": "a5d5d07c46eb41c9d9d777fae35983d21fc21ec82dfaa034d44cf259f5250072",
+      "prompt": "Warm 1895 W\u00fcrzburg X-ray absorption harmonic pad in E-minor / Cmaj7 voicing (C3, G3, B3, D4, G4) under spoken narration, slow and even, no chase. Pace: 60-80 BPM. NOT a trailer sting, NOT a piano solo, NOT s04/s05/s07 pads, NOT any 001/002/004 bed, NOT any Orbit With Ben bed, NOT a drum loop."
+    },
+    {
+      "channel": "HOS",
+      "record": "02_Video-Projects/003_Invisible-Bones-X-Rays/05_Music/hos003_s07_synth_pad_v01_plan.json",
+      "sha256": "f37a43d5222e6dd6cfe9607ff5a2c2e7dee0e6839ffed0b77f0b775d73e4a693",
+      "prompt": "Warm late-Victorian W\u00fcrzburg physics laboratory documentary underscore, gentle F-lydian/Dm7 harmonic pad under cathode-ray and X-ray tube narration, no vocals. Pace: 60-80 BPM. NOT hos003_s04_synth_pad_v01, NOT hos003_s05_synth_pad_v01, NOT hos003_s06_synth_pad_v01, NOT any HOS 001-002 or 004-007 bed, NOT any Orbit With Ben bed, NOT a drum loop, NOT a trailer sting."
+    },
+    {
+      "channel": "HOS",
+      "record": "02_Video-Projects/004_Whats-Really-Inside-An-Atom/05_Music/hos004-full-sect2_score_bed_v01_plan.json",
+      "sha256": "e8069687bbd9e8c694c1fb03d9544f62d3ffde21b06a38a87ce6b41af36c4a2c",
+      "prompt": "Warm curious documentary underscore for History of Science. Soft strings, light piano, gentle wonder, a quiet sense of discovery. Builds a little under the reveals, leaves room for voice. Gentle lift toward a quiet resolution. No vocals, no drums, no risers."
+    },
+    {
+      "channel": "HOS",
+      "record": "02_Video-Projects/004_Whats-Really-Inside-An-Atom/05_Music/hos004-full-sect2_score_bed_v02_plan.json",
+      "sha256": "75b2a142ef410ba81c0c330ebc4055ae1fcf0de55ec15c873bcc955d5087feef",
+      "prompt": "Warm curious documentary underscore for History of Science. Soft strings, light piano, gentle wonder, a quiet sense of discovery. Builds a little under the reveals, leaves room for voice. Gentle lift toward a quiet resolution. Strictly instrumental only: no choir, no voices, no vocal pads, no humming, no oooohs, no aahs, no whispered speech, no lyrics, no singing."
+    },
+    {
+      "channel": "HOS",
+      "record": "02_Video-Projects/004_Whats-Really-Inside-An-Atom/05_Music/hos004-full_score_bed_v01_plan.json",
+      "sha256": "5ca45b3533e008287142c7fe4e76f817b476752837a5e73d785a6e1be77238aa",
+      "prompt": "Warm curious documentary underscore for History of Science. Soft strings, light piano, gentle wonder, a quiet sense of discovery. Builds a little under the reveals, leaves room for voice. No vocals, no drums, no risers."
+    },
+    {
+      "channel": "HOS",
+      "record": "02_Video-Projects/004_Whats-Really-Inside-An-Atom/05_Music/hos004-part01-temp_score_bed_v01_plan.json",
+      "sha256": "81f7916429f22da5367124e1388dbd962dd248e6cee2816fd6b4da2a165aee46",
+      "prompt": "warm curious documentary underscore, soft strings, light piano, gentle wonder, no vocals, leaves room for voice"
+    },
+    {
+      "channel": "HOS",
+      "record": "02_Video-Projects/004_Whats-Really-Inside-An-Atom/05_Music/hos004-part02-temp_score_bed_v01_plan.json",
+      "sha256": "5be447953cecb4dc49d05b0130036a52cfa5e3061286bf8c754661498fdb7c9b",
+      "prompt": "warm curious documentary underscore, soft strings, light piano, gentle wonder, no vocals, leaves room for voice"
+    },
+    {
+      "channel": "HOS",
+      "record": "02_Video-Projects/004_Whats-Really-Inside-An-Atom/05_Music/hos004-part03-temp_score_bed_v01_plan.json",
+      "sha256": "d3068be6cc90a4f9f79c8fa8d3555d2bb84a4afce63f5f78233c8de5dff0089e",
+      "prompt": "Warm 1897 Cambridge Cavendish laboratory documentary underscore, soft strings and gentle pulse under cathode-ray and plum-pudding narration, no vocals. Pace: 60-80 BPM. NOT jupiter-music, NOT saturn-rings, NOT sun-brighter, NOT any Orbit With Ben bed, NOT any HOS 001-003 or 005-007 bed, NOT a drum loop, NOT a trailer sting."
+    },
+    {
+      "channel": "HOS",
+      "record": "02_Video-Projects/004_Whats-Really-Inside-An-Atom/05_Music/hos_004_backcat_gold_foil_v02_bed_plan.json",
+      "sha256": "c8a53bac8d469d6f8b57f68ac655f8458fd16aa808b8f997fffbfb69804b4ad8",
+      "prompt": "Quiet mallet figure under a 1909 laboratory telling, even, no chase. Pace: 68-76 BPM. NOT hos004-part04-temp_score_bed_v01, NOT the 005 heart-sum pulse, NOT any Orbit With Ben bed, NOT a drum loop, NOT a trailer sting."
+    },
+    {
+      "channel": "HOS",
+      "record": "02_Video-Projects/004_Whats-Really-Inside-An-Atom/05_Music/hos_004_s05_dalton_v03_bed_plan.json",
+      "sha256": "c19c8214c734f6f5477078655292f696ee2f785c148268ed6462642a3587a304",
+      "prompt": "Soft C-major and A-minor clavichord and plucked string figure under an 1808 Manchester atomic weight telling, even, no chase. Pace: 62-70 BPM. NOT hos004-part02-temp_score_bed_v01, NOT the 004 gold-foil mallet, NOT the 002 four-elements bed, NOT any 005/007 bed, NOT any Orbit With Ben bed, NOT a drum loop, NOT a trailer sting."
+    },
+    {
+      "channel": "HOS",
+      "record": "02_Video-Projects/004_Whats-Really-Inside-An-Atom/05_Music/hos_004_s05_dalton_v04_bed_plan.json",
+      "sha256": "f4e0fb0d9232866d84bcb59de509e339d570529ba12a05ab8f5107058a0729f2",
+      "prompt": "Soft C-major and A-minor clavichord and plucked string figure under an 1808 Manchester atomic weight telling, even, no chase. Pace: 62-70 BPM. NOT hos004-part02-temp_score_bed_v01, NOT the 004 gold-foil mallet, NOT the 002 four-elements bed, NOT any 005/007 bed, NOT any Orbit With Ben bed, NOT a drum loop, NOT a trailer sting."
+    },
+    {
+      "channel": "HOS",
+      "record": "02_Video-Projects/004_Whats-Really-Inside-An-Atom/05_Music/hos_004_s06_moseley_atomic_number_v01_bed_plan.json",
+      "sha256": "0260e5adbfb687b2a74d725aecd0410e8ba57f00ac52e3fc337badb8a327285f",
+      "prompt": "Soft D-minor and Bbmaj7 plucked harpsichord and clavichord figure under a 1913 Manchester X-ray spectroscopy and atomic number telling, even, no chase. Pace: 64-72 BPM. NOT hos_004_s05_dalton_v04_bed, NOT the 004 gold-foil mallet, NOT hos004-part05-temp_score_bed_v01, NOT any HOS 001-003 or 005-007 bed, NOT any Orbit With Ben bed, NOT a drum loop, NOT a trailer sting."
+    },
+    {
+      "channel": "HOS",
+      "record": "02_Video-Projects/004_Whats-Really-Inside-An-Atom/05_Music/hos_004_s07_outer_electrons_v01_bed_plan.json",
+      "sha256": "7a28c42d33e883fa25df5cb916a1ee40288872c77c3f129fa86040a1db1e25f7",
+      "prompt": "Soft G-major and E-minor celesta and plucked string figure under a 1913 Manchester outer-electrons and periodic-table column telling, even, no chase. Pace: 68-76 BPM. NOT hos_004_s05_dalton_v04_bed, NOT hos_004_s06_moseley_atomic_number_v01_bed, NOT the 004 gold-foil mallet, NOT hos004-full-sect2_score_bed_v02, NOT any HOS 001-003 or 005-007 bed, NOT any Orbit With Ben bed, NOT a drum loop, NOT a trailer sting."
+    },
+    {
+      "channel": "HOS",
+      "record": "02_Video-Projects/005_How-Harvey-Proved-Blood-Circulates/05_Music/hos005-part01-temp_score_bed_v01_plan.json",
+      "sha256": "2077748edeccf1d03f2f1623afb64a0299413d53c81bdde4c6b47f7994a03d08",
+      "prompt": "warm curious 17th-century documentary underscore, soft strings, harpsichord and light piano, a gentle heartbeat-like pulse in low strings, wonder and quiet tension, no vocals, leaves room for voice. Pace: 60-80 BPM. NOT jupiter-music, saturn-rings, sun-brighter, venus, light-speed, mars-robot, nearest-star, earth-spin, or any earlier HOS 001-004 bed, NOT a drum loop, NOT a trailer sting."
+    },
+    {
+      "channel": "HOS",
+      "record": "02_Video-Projects/005_How-Harvey-Proved-Blood-Circulates/05_Music/hos005-part02-temp_score_bed_v01_plan.json",
+      "sha256": "ea111cc15a2347c9e56dc9ac2cd94e64ee71156380ccd915f8411b5b42292d10",
+      "prompt": "warm curious 17th-century documentary underscore, soft strings, harpsichord and light piano, a gentle heartbeat-like pulse in low strings, wonder and quiet tension, no vocals, leaves room for voice. Pace: 60-80 BPM. NOT jupiter-music, saturn-rings, sun-brighter, venus, light-speed, mars-robot, nearest-star, earth-spin, or any earlier HOS 001-004 bed, NOT a drum loop, NOT a trailer sting."
+    },
+    {
+      "channel": "HOS",
+      "record": "02_Video-Projects/005_How-Harvey-Proved-Blood-Circulates/05_Music/hos005-part03-temp_score_bed_v01_plan.json",
+      "sha256": "de38941daa442c324b71ac7026c3bd0b093d9fd83cc8fca06ea971c83cbd9ec3",
+      "prompt": "warm curious 17th-century documentary underscore, soft strings, harpsichord and light piano, a gentle heartbeat-like pulse in low strings, wonder and quiet tension, no vocals, leaves room for voice. Pace: 60-80 BPM. NOT jupiter-music, saturn-rings, sun-brighter, venus, light-speed, mars-robot, nearest-star, earth-spin, or any earlier HOS 001-004 bed, NOT a drum loop, NOT a trailer sting."
+    },
+    {
+      "channel": "HOS",
+      "record": "02_Video-Projects/005_How-Harvey-Proved-Blood-Circulates/05_Music/hos005-part04-temp_score_bed_v01_plan.json",
+      "sha256": "54c1767b32ce6df62c197110309a32235df9697e31d71eaecff2e9e60229022a",
+      "prompt": "warm curious 17th-century documentary underscore, soft strings, harpsichord and light piano, a gentle heartbeat-like pulse in low strings, wonder and quiet tension, no vocals, leaves room for voice. Pace: 60-80 BPM. NOT jupiter-music, saturn-rings, sun-brighter, venus, light-speed, mars-robot, nearest-star, earth-spin, or any earlier HOS 001-004 bed, NOT a drum loop, NOT a trailer sting."
+    },
+    {
+      "channel": "HOS",
+      "record": "02_Video-Projects/005_How-Harvey-Proved-Blood-Circulates/05_Music/hos005-part05-temp_score_bed_v01_plan.json",
+      "sha256": "87390a65fb27f91d30d29670328e6389d31763f3a777e5960e2c160db3305b39",
+      "prompt": "warm curious 17th-century documentary underscore, soft strings, harpsichord and light piano, a gentle heartbeat-like pulse in low strings, wonder and quiet tension, no vocals, leaves room for voice. Pace: 60-80 BPM. NOT jupiter-music, saturn-rings, sun-brighter, venus, light-speed, mars-robot, nearest-star, earth-spin, or any earlier HOS 001-004 bed, NOT a drum loop, NOT a trailer sting."
+    },
+    {
+      "channel": "HOS",
+      "record": "02_Video-Projects/005_How-Harvey-Proved-Blood-Circulates/05_Music/hos_005_s01_the_sum_v03_bed_plan.json",
+      "sha256": "d52d93f6dfbf9c8aca8fb2958b50f85b3456d013cfe03c885b1dcf836e0856c2",
+      "prompt": "Low warm pulse under a spoken sum, even and quiet, no chase. Pace: 66-76 BPM. NOT the 005 Part 03 harpsichord bed, NOT any Orbit With Ben bed, NOT a drum loop, NOT a trailer sting."
+    },
+    {
+      "channel": "HOS",
+      "record": "02_Video-Projects/005_How-Harvey-Proved-Blood-Circulates/05_Music/hos_005_s01_the_sum_v04_bed_plan.json",
+      "sha256": "901d9ac7878bc28e32eb661e46b1f2cfe32b2b90e2004d6da9cb93a326e07ed6",
+      "prompt": "Low warm pulse under a spoken sum, even and quiet, no chase. Pace: 60-68 BPM. NOT the v03 70 BPM pad, NOT the 005 Part 03 harpsichord bed, NOT any Orbit With Ben bed, NOT a drum loop, NOT a trailer sting."
+    },
+    {
+      "channel": "HOS",
+      "record": "02_Video-Projects/005_How-Harvey-Proved-Blood-Circulates/05_Music/hos_005_s02_tied_arm_v04_bed_plan.json",
+      "sha256": "de380f1ed38099330a6add38d52438c5d24f778293ea49de15ae3daa5f6d0f33",
+      "prompt": "Soft plucked strings under a close look at a tied arm, even, no chase. Pace: 54-62 BPM. NOT hos005-part04-temp_score_bed_v01, NOT the 005 valves cello, NOT the 004 gold-foil mallet, NOT the 002 four-elements bed, NOT the 005 heart-sum pulse, NOT any Orbit With Ben bed, NOT a drum loop, NOT a trailer sting."
+    },
+    {
+      "channel": "HOS",
+      "record": "02_Video-Projects/005_How-Harvey-Proved-Blood-Circulates/05_Music/hos_005_s03_never_saw_v03_bed_plan.json",
+      "sha256": "bc49fe14d157a27ab631a69ff33e0c3ecd80d54a0730548135cac85d50cbc6be",
+      "prompt": "Gentle E-minor and G-major glass-bell and lute figure under a 1661 microscope discovery, even, no chase. Pace: 58-66 BPM. NOT hos005-part05-temp_score_bed_v01, NOT the 005 valves cello, NOT the 005 tied-arm F-sharp plucks, NOT the 005 heart-sum pulse, NOT the 004 gold-foil mallet, NOT any Orbit With Ben bed, NOT a drum loop, NOT a trailer sting."
+    },
+    {
+      "channel": "HOS",
+      "record": "02_Video-Projects/005_How-Harvey-Proved-Blood-Circulates/05_Music/hos_005_s03_never_saw_v04_bed_plan.json",
+      "sha256": "0386f8f4333e7b69a42092b7030ac7dbfb3370318953d1ec153ceb9709e9b582",
+      "prompt": "Gentle E-minor and G-major glass-bell and lute figure under a 1661 microscope discovery, even, no chase. Pace: 58-66 BPM. NOT hos005-part05-temp_score_bed_v01, NOT the 005 valves cello, NOT the 005 tied-arm F-sharp plucks, NOT the 005 heart-sum pulse, NOT the 004 gold-foil mallet, NOT any Orbit With Ben bed, NOT a drum loop, NOT a trailer sting."
+    },
+    {
+      "channel": "HOS",
+      "record": "02_Video-Projects/005_How-Harvey-Proved-Blood-Circulates/05_Music/hos_005_s04_galen_stove_v02_bed_plan.json",
+      "sha256": "abab6765831e81e013ebbff4497f9a8e08ac91930cb98f1c026b23489d48d898",
+      "prompt": "Low warm drone under a spoken history, even and quiet, no chase. Pace: 60-70 BPM. NOT the 005 Part 02 harpsichord temp bed, NOT the 005 s01 heart-sum pad, NOT any Orbit With Ben bed, NOT a drum loop, NOT a trailer sting."
+    },
+    {
+      "channel": "HOS",
+      "record": "02_Video-Projects/005_How-Harvey-Proved-Blood-Circulates/05_Music/hos_005_s04_galen_stove_v03_bed_plan.json",
+      "sha256": "f5d48c86fb500f06fb6d964abb89f03fe60695d9e53cc7e37f103f2884020cd7",
+      "prompt": "Low warm drone under a spoken history, even and quiet, no chase. Pace: 62-78 BPM. NOT the 005 s04 galen v02 pad, NOT the 005 s01 heart-sum pad, NOT the 005 Part 02 harpsichord temp bed, NOT any Orbit With Ben bed, NOT a drum loop, NOT a trailer sting."
+    },
+    {
+      "channel": "HOS",
+      "record": "02_Video-Projects/005_How-Harvey-Proved-Blood-Circulates/05_Music/hos_005_s04_galen_stove_v04_bed_plan.json",
+      "sha256": "11fda96e323e9b01e46a96dc33f3b41739768a6a6e6530dd99e71352d3f2ce60",
+      "prompt": "Low warm drone under a spoken history, even and quiet, no chase. Pace: 62-78 BPM. NOT the 005 s04 galen v02 pad, NOT the 005 s04 galen v03 pad, NOT the 005 s01 heart-sum pad, NOT the 005 Part 02 harpsichord temp bed, NOT any Orbit With Ben bed, NOT a drum loop, NOT a trailer sting."
+    },
+    {
+      "channel": "HOS",
+      "record": "02_Video-Projects/005_How-Harvey-Proved-Blood-Circulates/05_Music/hos_005_s05_valves_v02_bed_plan.json",
+      "sha256": "8f40fd1d903ab53e68b52e4314cfcc8f82891a2636923299200042c0236350b4",
+      "prompt": "Low cello fifths under a close look at a vein, even, no chase. Pace: 60-68 BPM. NOT hos005-part04-temp_score_bed_v01, NOT the 004 gold-foil mallet, NOT the 005 heart-sum pulse, NOT any Orbit With Ben bed, NOT a drum loop, NOT a trailer sting."
+    },
+    {
+      "channel": "HOS",
+      "record": "02_Video-Projects/005_How-Harvey-Proved-Blood-Circulates/05_Music/hos_005_s06_blood_pressure_cuff_v05_bed_plan.json",
+      "sha256": "7b96066083dab10c7afcc4e32b8cf856f655183ed9084584e649712ce42abce4",
+      "prompt": "Dry high woodblock under the cuff, even, no swell. Pace: 72-96 BPM. NOT hos005-part05-temp_score_bed_v01, NOT the HOS 002 curious-workshop pad, NOT hos004-full-sect2_score_bed_v02, NOT any Orbit With Ben bed, NOT a drum loop, NOT a trailer sting."
+    },
+    {
+      "channel": "HOS",
+      "record": "02_Video-Projects/005_How-Harvey-Proved-Blood-Circulates/05_Music/hos_005_s07_heart_pulse_v05_bed_plan.json",
+      "sha256": "aee4cd118ceec4459fb41345e313f852338038aaa91d172ce2c30ce6e6948e4f",
+      "prompt": "Low lub-dub and a short high chirp, close and dry. Pace: 48-66 BPM. NOT hos005-part05-temp_score_bed_v01, NOT the HOS 002 curious-workshop pad, NOT hos004-full-sect2_score_bed_v02, NOT the s06 woodblock, NOT any Orbit With Ben bed, NOT a trailer sting."
+    },
+    {
+      "channel": "HOS",
+      "record": "02_Video-Projects/005_How-Harvey-Proved-Blood-Circulates/05_Music/hos_005_s08_capillaries_v02_bed_plan.json",
+      "sha256": "bf3bb2f183fc184ba594d85df4cd2ac6a897b0fb0ba40f158eb8d1e3b34ba700",
+      "prompt": "Inharmonic glass pings, sparse, no pad. Pace: 56-74 BPM. NOT hos005-part05-temp_score_bed_v01, NOT the HOS 002 curious-workshop pad, NOT hos004-full-sect2_score_bed_v02, NOT the s06 woodblock, NOT the s07 lub-dub, NOT any Orbit With Ben bed, NOT a trailer sting."
+    },
+    {
+      "channel": "HOS",
+      "record": "02_Video-Projects/006_Trees-Are-Made-Of-Air/05_Music/BED_BRIEF_v01.md",
+      "sha256": "a4ec4c92ba0a116932aa8f77d102748fb5d727fecf15cb2c70c79e6b3439ebb3",
+      "prompt": "# HOS 006 own synthesized score (J0835, \u00a30)\n\nWarm period chamber score for HOS 006 The Willow Tree That Was Made of Air. Original G major / E minor / C / D harmony, soft viol-like harmonic drones in wonder (0-61.67,178.67-273.5,365.42-end), gentle harp at 66 BPM in experiment/explain (61.67-178.67,273.5-365.42), 3 s mood crossfades at chapter cards. Pace: 60-72 BPM. NOT Betelgeuse, jupiter-music, saturn-rings, sun-brighter, venus, light-speed, mars-robot, nearest-star, earth-spin, or any earlier HOS bed. No modern synth pulse, drums or arpeggio above 75 BPM.\n\nChief authorization: J0835 history, Claude acting Chief 22 Oct 17:52Z. Fit awaits Chief listening review.\n"
+    },
+    {
+      "channel": "HOS",
+      "record": "02_Video-Projects/006_Trees-Are-Made-Of-Air/05_Music/trees006_score_bed_v01_plan.json",
+      "sha256": "fb851d0483fbb4dfb200e73df78985cfff6f991da1db37cfe20d7a1368535598",
+      "prompt": "Warm period chamber score for HOS 006 The Willow Tree That Was Made of Air. Original G major / E minor / C / D harmony, soft viol-like harmonic drones in wonder (0-61.67,178.67-273.5,365.42-end), gentle harp at 66 BPM in experiment/explain (61.67-178.67,273.5-365.42), 3 s mood crossfades at chapter cards. Pace: 60-72 BPM. NOT Betelgeuse, jupiter-music, saturn-rings, sun-brighter, venus, light-speed, mars-robot, nearest-star, earth-spin, or any earlier HOS bed. No modern synth pulse, drums or arpeggio above 75 BPM."
+    },
+    {
+      "channel": "HOS",
+      "record": "02_Video-Projects/007_The-First-Vaccine/05_Music/BED_BRIEF_v01.md",
+      "sha256": "16d837ae4d8858438efe4452fbc2ef0fa8f09d56e3a4db26b5dff617566ab53e",
+      "prompt": "# HOS 007 original chamber score\n\nChief authority: OWB #99 comment 6347492456 & J0856 (22 Oct 2026). \u00a30, no ElevenLabs.\n\nHOS 007 First Vaccine: warm restrained chamber strings and wooden harp, original G major / E minor harmony. Part 1 awe, part 2 explain, part 3 uneasy discovery, part 4 explain, part 5 warm resolution. Three-second timbral transitions at part boundaries. Pace: 58-64 BPM. NOT Betelgeuse cosmic pads, Saturn, Sun, Venus, Light Speed or any earlier HOS bed; no modern synth lead, drums, menace or fast arpeggio.\n\nSustained lower strings and gentle 60.0 BPM wooden harp pulse under wonder; lifted wooden harp pulse at 60.0 BPM under explanation (`music_gate.py` measured `60.0 BPM`, `ac[20]/ac[0] = 0.8926`). Mood blends over three seconds at part boundaries. Fit remains for Chief to hear.\n"
+    },
+    {
+      "channel": "HOS",
+      "record": "02_Video-Projects/007_The-First-Vaccine/05_Music/hos_007_s04_smallpox_test_v02_bed_plan.json",
+      "sha256": "26ed38639d5adb842e67056fa43d6fc4448c12d28cad6f278bf218b362810704",
+      "prompt": "Warm D-major pastoral pad under Jenner's test, even, no chase. Pace: 60-72 BPM. NOT the 007 s05 G-major pad, NOT the 005 valves cello, NOT any Orbit With Ben bed, NOT a drum loop, NOT a trailer sting."
+    },
+    {
+      "channel": "HOS",
+      "record": "02_Video-Projects/007_The-First-Vaccine/05_Music/hos_007_s04_smallpox_test_v03_bed_plan.json",
+      "sha256": "9677d6aa85a48d7b957811335b808ce0554d58926d21c6a8b012254fbd9cae3f",
+      "prompt": "Soft D-major and B-minor pastoral plucked figure under Jenner's 1 July 1796 test, even, no chase. Pace: 60-72 BPM. NOT the 007 s04 v02 pad, NOT the 007 s05 G-major bed, NOT the 004 Dalton clavichord, NOT the 005 valves cello, NOT any Orbit With Ben bed, NOT a drum loop, NOT a trailer sting."
+    },
+    {
+      "channel": "HOS",
+      "record": "02_Video-Projects/007_The-First-Vaccine/05_Music/hos_007_s04_smallpox_test_v04_bed_plan.json",
+      "sha256": "0c87138d2f33389cc330d08a0e66cc638cf6f4ba15be48949ac6d24d01eb1e31",
+      "prompt": "Soft D-major and B-minor pastoral plucked figure under Jenner's 1 July 1796 test, even, no chase. Pace: 60-72 BPM. NOT the 007 s04 v02 pad, NOT the 007 s05 G-major bed, NOT the 004 Dalton clavichord, NOT the 005 valves cello, NOT any Orbit With Ben bed, NOT a drum loop, NOT a trailer sting."
+    },
+    {
+      "channel": "HOS",
+      "record": "02_Video-Projects/007_The-First-Vaccine/05_Music/hos_007_s05_vacca_jesty_v03_bed_plan.json",
+      "sha256": "0d2cb14dc3b00c49974c3058fcbf4bafe02cb5a62411299e2e8a4e635e873b4a",
+      "prompt": "Warm G-major pastoral pad under a meadow and a Latin name, even, no chase. Pace: 60-72 BPM. NOT the 007 s04 D-major pad, NOT the 005 valves cello, NOT any Orbit With Ben bed, NOT a drum loop, NOT a trailer sting."
+    },
+    {
+      "channel": "HOS",
+      "record": "02_Video-Projects/007_The-First-Vaccine/05_Music/hos_007_s05_vacca_jesty_v04_bed_plan.json",
+      "sha256": "af4d2bdee25886a379d383c75c9549b331283c46666191a22e332b0755935c04",
+      "prompt": "Soft G-major and E-minor pastoral plucked figure under a meadow and a Latin name, even, no chase. Pace: 60-72 BPM. NOT the 007 s05 v03 pad, NOT the 007 s04 D-major bed, NOT the 004 Dalton clavichord, NOT the 005 valves cello, NOT any Orbit With Ben bed, NOT a drum loop, NOT a trailer sting."
+    },
+    {
+      "channel": "HOS",
+      "record": "02_Video-Projects/007_The-First-Vaccine/05_Music/hos_007_s05_vacca_jesty_v05_bed_plan.json",
+      "sha256": "2a3f535418ab9857d39ffc0ac2d4cdea999a6a7c9c78b6e4faeb694e3ec01828",
+      "prompt": "Soft G-major and E-minor pastoral plucked figure under a meadow and a Latin name, even, no chase. Pace: 60-72 BPM. NOT the 007 s05 v04 pad, NOT the 007 s05 v03 pad, NOT the 007 s04 D-major bed, NOT the 004 Dalton clavichord, NOT the 005 valves cello, NOT any Orbit With Ben bed, NOT a drum loop, NOT a trailer sting."
+    },
+    {
+      "channel": "HOS",
+      "record": "02_Video-Projects/007_The-First-Vaccine/05_Music/vaccine_score_bed_v01_plan.json",
+      "sha256": "30798d1af80ab75a7a2262fd13cc43cece937d5fe475ef24e417f552b4ae4dfe",
+      "prompt": "HOS 007 First Vaccine: warm restrained chamber strings and wooden harp, original G major / E minor harmony. Part 1 awe, part 2 explain, part 3 uneasy discovery, part 4 explain, part 5 warm resolution + closing card & 20 s end screen with 1.5 s fade. Three-second timbral transitions at part boundaries. Pace: 58-64 BPM. NOT Betelgeuse cosmic pads, Saturn, Sun, Venus, Light Speed or any earlier HOS bed; no modern synth lead, drums, menace or fast arpeggio."
+    },
+    {
+      "channel": "HOS",
+      "record": "02_Video-Projects/008_Lightning-Franklin/05_Music/hos_008_s04_no_patent_v01_bed_plan.json",
+      "sha256": "2d98843b2125af5aa1c1804129a3dc96f382f8613e91f69da1bfcaf7fa801766",
+      "prompt": "HOS 008 Short s04 (no patent), a slice of the film's own lightning bed. Soft gut-string quartet, a quiet baroque pulse, and one wooden flute, under a spoken account of Franklin giving the lightning rod away without a patent. Leave room for a spoken voice. No vocals. Pace: 64-72 BPM. NOT the 007 vaccine wooden-harp bed, NOT the Trees of Air bed, NOT Orbit cosmic pads, Betelgeuse, Saturn, Sun, Venus, Light Speed, Mars or the nearest-star bed; no drums, no EDM, no cartoon sting, no menace drone."
+    },
+    {
+      "channel": "HOS",
+      "record": "02_Video-Projects/008_Lightning-Franklin/05_Music/hos_008_short_A_v04_bed_plan.json",
+      "sha256": "c19005d6381259be81e94dccb43e5d85d779c6088a3f6700f2135659448ea22a",
+      "prompt": "Sparse D-minor plucked figure under a kite in a storm, quiet and even, room for a spoken voice. Pace: 64-76 BPM. NOT the 008 long gut-string quartet, NOT the 007 vaccine bed, NOT the Trees of Air bed, NOT any Orbit With Ben cosmic pad, NOT a drum loop, NOT a trailer sting."
+    },
+    {
+      "channel": "HOS",
+      "record": "02_Video-Projects/008_Lightning-Franklin/05_Music/hos_008_short_C_v03_bed_plan.json",
+      "sha256": "9aa32e364a8fd414c5f441b424d2f9a7b0c365763fb7130f09a6ebfe9b222a52",
+      "prompt": "HOS 008 Short C, a slice of the film's own lightning bed. Soft gut-string quartet, a quiet baroque pulse, and one wooden flute, under a spoken explanation of the lightning rod. Leave room for a spoken voice. No vocals. Pace: 64-72 BPM. NOT the 007 vaccine wooden-harp bed, NOT the Trees of Air bed, NOT Orbit cosmic pads, Betelgeuse, Saturn, Sun, Venus, Light Speed, Mars or the nearest-star bed; no drums, no EDM, no cartoon sting, no menace drone."
+    },
+    {
+      "channel": "HOS",
+      "record": "02_Video-Projects/008_Lightning-Franklin/05_Music/hos_008_short_C_v07_bed_plan.json",
+      "sha256": "0f19a3177cce1f6a3f2acc73f41f519160b8ffbdf46a8895e46bd8f3c0646279",
+      "prompt": "HOS 008 Short C, a slice of the film's own lightning bed. Soft gut-string quartet, a quiet baroque pulse, and one wooden flute, under a spoken explanation of the lightning rod. Leave room for a spoken voice. No vocals. Pace: 64-72 BPM. NOT the 007 vaccine wooden-harp bed, NOT the Trees of Air bed, NOT Orbit cosmic pads, Betelgeuse, Saturn, Sun, Venus, Light Speed, Mars or the nearest-star bed; no drums, no EDM, no cartoon sting, no menace drone."
+    },
+    {
+      "channel": "HOS",
+      "record": "02_Video-Projects/008_Lightning-Franklin/05_Music/lightning008_score_bed_v01_plan.json",
+      "sha256": "6a5a6eca8970e7f89ad11c3ab5c430eec6c0fbdbdc0eb10da55f99ebc1815554",
+      "prompt": "HOS 008 Lightning: original instrumental score for an eighteenth-century experiment. Soft gut-string quartet, a quiet baroque pulse you can hear, and one wooden flute. Storm chapters are low and wondering; the jar and the lightning-rod chapters are lighter and clearer. Leave room for a spoken voice. No vocals. Pace: 64-72 BPM. NOT the 007 vaccine wooden-harp bed, NOT the Trees of Air bed, NOT Orbit cosmic pads, Betelgeuse, Saturn, Sun, Venus, Light Speed, Mars or the nearest-star bed; no drums, no EDM, no cartoon sting, no menace drone."
+    },
+    {
+      "channel": "HOS",
+      "record": "02_Video-Projects/008_Lightning-Franklin/05_Music/lightning008_score_bed_v02_plan.json",
+      "sha256": "4a31c121cdddd8d8d26d3f7a5a90f32818005fb25f7ab6442cf8b9676e534cc2",
+      "prompt": "HOS 008 Lightning: original instrumental score for an eighteenth-century experiment. Soft gut-string quartet, a quiet baroque pulse you can hear, and one wooden flute. Storm chapters are low and wondering; the jar and the lightning-rod chapters are lighter and clearer. Leave room for a spoken voice. No vocals. Pace: 64-72 BPM. NOT the 007 vaccine wooden-harp bed, NOT the Trees of Air bed, NOT Orbit cosmic pads, Betelgeuse, Saturn, Sun, Venus, Light Speed, Mars or the nearest-star bed; no drums, no EDM, no cartoon sting, no menace drone."
+    },
+    {
+      "channel": "HOS",
+      "record": "02_Video-Projects/009_The-Falling-Moon-Gravity/05_Music/SCORE_SCOPE_J2663.json",
+      "sha256": "ea992517b31cba57643feb8fdc6979dbdf774254bf560435fc8a398ac4f49990",
+      "prompt": "Original instrumental underscore exclusively for HOS 009 The Falling Moon, the story of Newton discovering that an apple and the Moon obey one pull. Period-coloured chamber sound, warm low bowed strings, soft viol drone, sparse plucked strings; leave generous space for British narration. Wonder in the moonlit fields and the solitary Woolsthorpe garden, then quiet intellectual delight as a cannon trajectory becomes an orbit and a careful sum becomes proof.\nPace: 60-72 BPM; wonder is spacious and sustained, teach has a gentle 68-72 BPM harpsichord arpeggio with no drum beat.\nNOT any earlier HOS or Orbit bed, jupiter-music.mp3, generic cosmic shimmer/piano space-documentary music, a borrowed melody, heroic trailer brass, horror, plague melodrama, loud risers, vocals, lyrics, pop drums, comedy stings or EDM. Do not imitate a named composer or recording."
+    },
+    {
+      "channel": "HOS",
+      "record": "02_Video-Projects/009_The-Falling-Moon-Gravity/05_Music/SCORE_SCOPE_J2805.json",
+      "sha256": "1298c09d6b6000e474bd5e359a767272edd63f452c5d4171872e1ec29d3269b1",
+      "prompt": "Original instrumental opening underscore exclusively for HOS 009 The Falling Moon, Newton connecting an apple with the Moon. Intimate period chamber music led by soft gut-string lute and lightly articulated viol answers. Wonder comes from space between short, gently changing phrases and warm harmony, not a continuous bass drone. Keep a quiet audible musical bed beneath the sparse phrases, with subtle variation in register and voicing. Begin softly but clearly, already in the musical scene; no long fade-up, dramatic swell or opening sting. At about 84 seconds soften into an intimate orchard mood. End with a quiet sustained harmonic handoff suitable for a three-second crossfade into the existing D-minor harpsichord teach cue. Leave ample space for British narration; no foreground tune.\nPace: 60-66 BPM, spacious phrasing; no driving ostinato.\nNOT any earlier HOS or Orbit bed, the previous HOS009 wonder cue, jupiter-music.mp3, sustained bass-drone opening, cosmic shimmer, piano space-documentary music, solo woodwind workshop waltz, borrowed melody, named-composer imitation, heroic brass, horror, vocals, lyrics, pop drums, EDM or comedy stings."
+    },
+    {
+      "channel": "HOS",
+      "record": "02_Video-Projects/009_The-Falling-Moon-Gravity/05_Music/SCORE_SCOPE_J3042.json",
+      "sha256": "6a4e12935ab58292f667afefdea5fd1d9fefc8f43cea90f2fd666bfa3e39b4f8",
+      "prompt": "Original instrumental opening underscore exclusively for HOS 009 The Falling Moon, Newton connecting an apple with the Moon. Intimate 17th-century period chamber music for soft plucked gut-string lute and warm bowed viols in D minor and related modal harmony, with continuously overlapping instrumental parts and quiet audible accompaniment from the first second to the last. As each viol line tapers, gentle lute arpeggios or a companion viol voice are already sounding underneath so the harmonic weave never drops out, pauses, or fades to silence. Harmonic progression and register shift gently from bar to bar with no static bass-drone opening. Breathing room for British narration comes from restrained dynamics, soft articulation, and warm low-to-mid register, never from rests, caesuras, or silence between phrases; no solo lead melody. Begin softly and immediately in full continuous chamber texture with no fade-in, swell, or sting. Around 84 seconds, warm into an intimate Woolsthorpe orchard colour while keeping unbroken overlapping lute and viol accompaniment. End on a quiet, continuous sustained D-minor harmonic handoff suitable for a three-second equal-power crossfade into the existing D-minor harpsichord teach cue.\nPace: 60-66 BPM, flowing continuous chamber motion; no driving ostinato and no silent pauses.\nNOT any earlier HOS or Orbit bed, the previous HOS009 wonder cues, jupiter-music.mp3, silent gaps or rests between phrases, isolated chord swells fading to silence, static or sustained bass-drone opening, cosmic shimmer, piano space-documentary music, solo woodwind workshop waltz, borrowed melody, named-composer imitation, heroic brass, horror, vocals, lyrics, pop drums, EDM or comedy stings."
+    },
+    {
+      "channel": "HOS",
+      "record": "02_Video-Projects/009_The-Falling-Moon-Gravity/05_Music/hos_009_score_joined_v01_plan.json",
+      "sha256": "7f14f841628ba046784d8a211830faf5694aeeaca81c71a67ade09c603c192ba",
+      "prompt": "Original joined instrumental bed for HOS 009 The Falling Moon. Wonder cue then teach cue, one quiet period chamber palette. Leave generous space for British narration.\nPace: 60-72 BPM overall; the teach section sits at 68-72 BPM.\nNOT any earlier HOS or Orbit bed, jupiter-music.mp3, generic cosmic shimmer/piano space-documentary music, a borrowed melody, heroic trailer brass, horror, plague melodrama, loud risers, vocals, lyrics, pop drums, comedy stings or EDM. Do not imitate a named composer or recording.\nCrossfade: 3 second equal-power from 175.28 to 178.28, centred on the cannon card at 176.78. No loop and no silence fill."
+    },
+    {
+      "channel": "HOS",
+      "record": "02_Video-Projects/009_The-Falling-Moon-Gravity/05_Music/hos_009_score_joined_v02_plan.json",
+      "sha256": "b5d431082ab8149d77a99414974d083900c53f56c1fa2f3cf2d921ec8c89c690",
+      "prompt": "Original joined instrumental bed v02 for HOS 009 The Falling Moon. Opening wonder_v02 cue (0-178.28s, intimate gut-string lute and lightly articulated viol conversation, changing harmony) crossfaded into retained teach_v01 cue (175.28-535.28s, D-minor harpsichord explanation). Leave generous space for British narration.\nPace: 60-72 BPM overall; wonder_v02 sits at 60-66 BPM spacious phrasing, teach_v01 sits at 68-72 BPM.\nNOT any earlier HOS or Orbit bed, the previous HOS009 wonder_v01 cue, jupiter-music.mp3, sustained bass-drone opening, cosmic shimmer, piano space-documentary music, solo woodwind workshop waltz, borrowed melody, named-composer imitation, heroic brass, horror, vocals, lyrics, pop drums, EDM or comedy stings.\nCrossfade: 3 second equal-power (acrossfade=d=3:c1=qsin:c2=qsin) from 175.28 to 178.28, centred on the cannon card at 176.78. No loop and no silence fill."
+    },
+    {
+      "channel": "HOS",
+      "record": "02_Video-Projects/009_The-Falling-Moon-Gravity/05_Music/hos_009_score_joined_v03_plan.json",
+      "sha256": "28cf092439d74da594e3158a829142dbfc7f52a4ce03fe64cc1a822b728dcca2",
+      "prompt": "Original joined instrumental bed v03 for HOS 009 The Falling Moon. Own-synthesis wonder opening (0-178.28s, D-minor gut-string lute and bowed viols, moving harmony, no silent rest) equal-power crossfaded into the retained teach_v01 harpsichord and low strings (175.28-535.33s). Leave generous space for British narration.\nPace: 60-72 BPM.\nNOT any earlier HOS or Orbit bed, hos_009_wonder_v01, hos_009_wonder_v02, jupiter-music.mp3, a static bass-drone opening, cosmic shimmer, piano space-documentary music, solo woodwind workshop waltz, borrowed melody, named-composer imitation, heroic brass, horror, vocals, lyrics, pop drums, EDM or comedy stings.\nCrossfade: 3 second equal-power (acrossfade=d=3:c1=qsin:c2=qsin) from 175.28 to 178.28, centred on the cannon card at 176.78. No loop and no silence fill."
+    },
+    {
+      "channel": "HOS",
+      "record": "02_Video-Projects/009_The-Falling-Moon-Gravity/05_Music/hos_009_score_v04_synth_plan.json",
+      "sha256": "d7104194b7a61d5c4d9afee223a66af10adc7c01cda5ce949e0ed7b6406c799e",
+      "prompt": "Original full-runtime instrumental chamber score for HOS 009 Why Doesn't the Moon Fall to Earth. Warm D-minor (A4=440) low-harmonic viol pads and a soft wooden harp, harmony moving every two to four bars, one continuous texture from the first sample through the last chapter. Calm wonder, a warmer orchard colour, a light rhythmic explain pulse, then a spacious return and a slow ending. Leave space for British narration.\nPace: 60-68 BPM.\nNOT any earlier HOS or Orbit bed, hos_009_teach_v01, hos_009_wonder_v01, hos_009_wonder_v02, hos_009_wonder_v03_synth, hos_009_score_joined_v01, hos_009_score_joined_v02, hos_009_score_joined_v03, trees006_score_bed_v01, vaccine_score_bed_v01, jupiter-music.mp3, a static bass drone, reed-organ buzz, metallic chiptune plucks, a synth-to-recording splice, cosmic shimmer, piano space-documentary music, solo woodwind workshop waltz, borrowed melody, named-composer imitation, heroic brass, horror, vocals, lyrics, pop drums, EDM or comedy stings."
+    },
+    {
+      "channel": "HOS",
+      "record": "02_Video-Projects/009_The-Falling-Moon-Gravity/05_Music/hos_009_teach_v01_plan.json",
+      "sha256": "b2b4dbdf54698503b0ba9d67bd9b490401b8381071ab4abb8e598673f5d1950b",
+      "prompt": "Original instrumental underscore exclusively for HOS 009 The Falling Moon. Quiet period chamber palette. This cue is only the teach section: Cannon and Moon test: light harpsichord arpeggio, soft low strings. At part 5 thin the pulse to a warm sense of discovery; no silent break. Leave generous space for British narration.\nPace: 68-72 BPM; gentle harpsichord arpeggio with no drum beat.\nNOT any earlier HOS or Orbit bed, jupiter-music.mp3, generic cosmic shimmer/piano space-documentary music, a borrowed melody, heroic trailer brass, horror, plague melodrama, loud risers, vocals, lyrics, pop drums, comedy stings or EDM. Do not imitate a named composer or recording."
+    },
+    {
+      "channel": "HOS",
+      "record": "02_Video-Projects/009_The-Falling-Moon-Gravity/05_Music/hos_009_wonder_v01_plan.json",
+      "sha256": "de6ce229ed7c9b1982527547eaa58a027ed5e38523484c26116381f042820bf5",
+      "prompt": "Original instrumental underscore exclusively for HOS 009 The Falling Moon. Quiet period chamber palette, warm low bowed strings. This cue is only the opening wonder: Moon question and apple/plague-year story: warm viol drone, sparse plucks, curious rather than ominous. Leave generous space for British narration.\nPace: 60-72 BPM; wonder is spacious and sustained, with no harpsichord and no drum beat.\nNOT any earlier HOS or Orbit bed, jupiter-music.mp3, generic cosmic shimmer/piano space-documentary music, a borrowed melody, heroic trailer brass, horror, plague melodrama, loud risers, vocals, lyrics, pop drums, comedy stings or EDM. Do not imitate a named composer or recording."
+    },
+    {
+      "channel": "HOS",
+      "record": "02_Video-Projects/009_The-Falling-Moon-Gravity/05_Music/hos_009_wonder_v02_plan.json",
+      "sha256": "88dac810d0a3084b3c666ede9ef0b640cb6bde58b6614549159db6ceb9e31370",
+      "prompt": "Original instrumental opening underscore exclusively for HOS 009 The Falling Moon, Newton connecting an apple with the Moon. Intimate period chamber music led by soft gut-string lute and lightly articulated viol answers. Wonder comes from space between short, gently changing phrases and warm harmony, not a continuous bass drone. Keep a quiet audible musical bed beneath the sparse phrases, with subtle variation in register and voicing. Begin softly but clearly, already in the musical scene; no long fade-up, dramatic swell or opening sting. At about 84 seconds soften into an intimate orchard mood. End with a quiet sustained harmonic handoff suitable for a three-second crossfade into the existing D-minor harpsichord teach cue. Leave ample space for British narration; no foreground tune.\nPace: 60-66 BPM, spacious phrasing; no driving ostinato.\nNOT any earlier HOS or Orbit bed, the previous HOS009 wonder cue, jupiter-music.mp3, sustained bass-drone opening, cosmic shimmer, piano space-documentary music, solo woodwind workshop waltz, borrowed melody, named-composer imitation, heroic brass, horror, vocals, lyrics, pop drums, EDM or comedy stings."
+    },
+    {
+      "channel": "HOS",
+      "record": "02_Video-Projects/009_The-Falling-Moon-Gravity/05_Music/hos_009_wonder_v03_synth_plan.json",
+      "sha256": "1f9a53dd9ccc7631a5dcd7cb748293f4a1584bbe1ad87bb47eed384f21af994a",
+      "prompt": "Original instrumental opening underscore exclusively for HOS 009 The Falling Moon. 17th-century D-minor chamber texture (A4=440): Karplus-Strong plucked gut-string lute arpeggios over warm multi-voice bowed viols, moving modal harmony every two or three bars, voices overlapping from the first sample with no silent rest. At 84.44 seconds the colour warms into a Woolsthorpe orchard. From 175.28 to 178.28 a quiet sustained D4/A4 open fifth hands off into the retained D-minor harpsichord teach cue. Leave space for British narration.\nPace: 60-66 BPM.\nNOT any earlier HOS or Orbit bed, hos_009_wonder_v01, hos_009_wonder_v02, jupiter-music.mp3, a static bass-drone opening, cosmic shimmer, piano space-documentary music, solo woodwind workshop waltz, borrowed melody, named-composer imitation, heroic brass, horror, vocals, lyrics, pop drums, EDM or comedy stings."
+    },
+    {
+      "channel": "HOS",
+      "record": "02_Video-Projects/010_Alvarez-Clay-Line-Dinosaurs/05_Music/hos_010_short_A_v01_bed_plan.json",
+      "sha256": "87af5825f82a4df36c83f2f6e12e4c09e28767d90ab176b85a7670c9ebf93c68",
+      "prompt": "Quiet A-minor chamber harp and warm cello fifths under the Gubbio clay mystery, measured and curious, leaving clear space for spoken British narration. Pace: 68-78 BPM. NOT the 008 Franklin D-minor plucked bed, NOT the 007 vaccine score, NOT the 006 Trees bed, NOT any Orbit With Ben synth pad, NOT percussion or trailer stings."
+    },
+    {
+      "channel": "HOS",
+      "record": "02_Video-Projects/010_Alvarez-Clay-Line-Dinosaurs/05_Music/hos_010_short_C_v01_bed_plan.json",
+      "sha256": "c5ac332f5e1ed93e9591c0abb0c288ccc7dbc58f5cb61b6cb5c78effdfda4cbe",
+      "prompt": "Gentle G-major morning celesta and warm pastoral woodwind fifths for living garden birds, light and clear under British narration. Pace: 70-82 BPM. NOT the Short A A-minor harp bed, NOT the 008 Franklin bed, NOT the 007 vaccine score, NOT the 006 Trees bed, NOT any Orbit With Ben synth pad, NOT drums or trailer stings."
+    },
+    {
+      "channel": "HOS",
+      "record": "02_Video-Projects/011_Surgery-Before-Anaesthesia/05_Music/MUSIC_PLAN_v01.md",
+      "sha256": "98e2f2d010a07c30f0b58aa6ad0654a53c1220600efeedeb53b90106b6cfbf95",
+      "prompt": "# HOS 011 original chamber score \u2014 J4644\n\nPace: 58-76 BPM.\n\nAn original no-cost deterministic score, with no samples or borrowed melody. Muted bowed harmonics and felted wooden pulses leave the narration clear. A new B-modal harmonic sequence moves through broad voicings; sparse upper notes answer rather than repeat a hook.\n\n- Part 1, 0\u201372.88: quiet unease, 58 BPM, restrained low strings and widely spaced soft wooden notes.\n- Part 2, 72.88\u2013161.74: lighter discovery pulse, 72 BPM; warmer upper register and shorter note attacks.\n- Part 3, 161.74\u2013257.96: uncertain anticipation, 62 BPM; slower inner movement before a restrained harmonic opening at the successful operation.\n- Part 4, 257.96\u2013352.34: quiet unease, 60 BPM, lower register and irregularly spaced answers.\n- Part 5, 352.34\u2013521.38: lighter discovery pulse, 76 BPM, broadening without a triumphal finish.\n\nThree-second crossfades exactly follow J5678: 71.88\u201374.88, 160.74\u2013163.74, 256.96\u2013259.96, 351.34\u2013354.34. Final fade 518.80\u2013521.38. No silence dip is used; music spans the full nominal runtime. The picture frame grid ends at 521.366667 seconds.\n\nNOT any earlier HOS or Orbit bed, including Gravity's D-minor viol/harp bed, Evolution's score, Trees' G/D bed, Vaccine's G/E bed, Jupiter music, or any earlier teach/wonder/joined variant. No copied notes, melodic hooks, loops, audio or soundfonts from those films. No horror ostinato, organ buzz, metallic plucks, cosmic shimmer, piano documentary cliche, heroic brass, drums, vocals, named-composer imitation or borrowed music.\n\nHouse ink ticks on card/name/number reveals and warm whooshes on chapter changes only. These are editorial punctuation, not claims of authentic recorded nineteenth-century room sound. Separate unmodified narration, score and effects files are retained. Mechanical loudness and similarity gates do not establish listening acceptance; independent review and Ben's finished-film watch remain.\n"
+    },
+    {
+      "channel": "HOS",
+      "record": "02_Video-Projects/013_Darwin-Wallace-Evolution/05_Music/BED_BRIEF_v01.md",
+      "sha256": "7a5953b0a77b7a0e5d7f21d1bbc045dc9e1ed509382e2f787f707088daef580f",
+      "prompt": "# HOS 013 Evolution \u2014 Original Chamber Score v01\n\nJ6288 (\u00a30, 0 credits, own deterministic NumPy synthesis). C-minor / Eb-major chamber pads + plucked explain pulse, 3.0 s chapter crossfades, ducked under locked VO `hos_013_vo_v03a.wav`.\n\nNAS file: `/Volumes/data/studio-live/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/05_Music/hos_013_score_v01_synth.wav` (`sha256: 86b984605b58397840dce6e2809e60adff8d2c6f434394fb965df4f4713a7f3b`)\n\nOriginal full-runtime instrumental chamber score for HOS 013 Evolution: The Letter That Forced Darwin to Publish. Warm C-minor and Eb-major (A4=440) low-harmonic string pads with a delicate period harpsichord/lute explain pulse. Parts 1, 2 and 5 awe and maritime wonder at 64 BPM; Parts 3, 4 and 6 measured mechanism and letter-urgency explain pulse at 70 BPM, with three-second crossfades at every chapter card and a calm resolved close. Leave clear space for British narration.\nPace: 62-72 BPM.\nNOT any earlier HOS or Orbit bed, hos_009_score_v04_synth, hos_009_score_joined_v01, hos_009_score_joined_v02, hos_009_score_joined_v03, hos_009_teach_v01, hos_009_wonder_v01, hos_009_wonder_v02, lightning008_score_bed_v01, lightning008_score_bed_v02, vaccine_score_bed_v01, trees006_score_bed_v01, jupiter-music.mp3, static drone, cosmic space shimmer, pop drums, EDM, vocals, lyrics, horror strings, heroic brass or comedy stings.\n"
+    },
+    {
+      "channel": "HOS",
+      "record": "02_Video-Projects/013_Darwin-Wallace-Evolution/05_Music/hos_013_score_v01_synth_plan.json",
+      "sha256": "58c83b5827206f55ca1092f45889a09c69a43873dfd3097a4cb65ce505923480",
+      "prompt": "Original full-runtime instrumental chamber score for HOS 013 Evolution: The Letter That Forced Darwin to Publish. Warm C-minor and Eb-major (A4=440) low-harmonic string pads with a delicate period harpsichord/lute explain pulse. Parts 1, 2 and 5 awe and maritime wonder at 64 BPM; Parts 3, 4 and 6 measured mechanism and letter-urgency explain pulse at 70 BPM, with three-second crossfades at every chapter card and a calm resolved close. Leave clear space for British narration.\nPace: 62-72 BPM.\nNOT any earlier HOS or Orbit bed, hos_009_score_v04_synth, hos_009_score_joined_v01, hos_009_score_joined_v02, hos_009_score_joined_v03, hos_009_teach_v01, hos_009_wonder_v01, hos_009_wonder_v02, lightning008_score_bed_v01, lightning008_score_bed_v02, vaccine_score_bed_v01, trees006_score_bed_v01, jupiter-music.mp3, static drone, cosmic space shimmer, pop drums, EDM, vocals, lyrics, horror strings, heroic brass or comedy stings."
+    },
+    {
+      "channel": "OWB",
+      "record": "02_Video-Projects/003_Exoplanets-Strangest-Alien-Worlds/05_Music/exoplanets_score_bed_smoke01_plan.json",
+      "sha256": "57fac8dcfd703a8d70c826ef94dbe2cb1e73bf83f7c87a4cdacb726fee07f591",
+      "prompt": "Instrumental cinematic space documentary underscore for Orbit with Ben. Warm curious pads, soft low strings, gentle cosmic shimmer, sparse piano motifs. Builds subtly under narration; leaves room for voice. No vocals.\nMood progression from script cues:\n1. low curious bed; no brand sting yet\n2. soft brand sting ~2s, then bed resumes\n3. resolve; gentle lift\nAvoid: vocals, lyrics, singing, pop drums, trap beat, cartoon, comedy sting, loud riser, EDM drop, phone ringtone."
+    },
+    {
+      "channel": "OWB",
+      "record": "02_Video-Projects/004_JWST-Discoveries-That-Change-Everything/05_Music/jwst_score_bed_sting_v01_plan.json",
+      "sha256": "d6f5623922daf8a425a9f89fd0d2535ae552e018ad72624da628e0c3f025446f",
+      "prompt": "Short soft brand sting, warm cinematic space pad swell 2 seconds then resolve, instrumental only, no vocals."
+    },
+    {
+      "channel": "OWB",
+      "record": "02_Video-Projects/004_JWST-Discoveries-That-Change-Everything/05_Music/jwst_score_bed_v01_plan.json",
+      "sha256": "daeddf1b613323023e01c46d90bc6639822b78807d9d4ee0c9aff30c88e6c694",
+      "prompt": "Instrumental cinematic space documentary underscore for Orbit with Ben visiting the James Webb Space Telescope. Warm curious pads, soft golden engineering shimmer, gentle cosmic dawn strings, sparse piano. Builds from low curiosity into hopeful wonder. Leaves room for narration. No vocals."
+    },
+    {
+      "channel": "OWB",
+      "record": "02_Video-Projects/007_What-Happens-To-Your-Body-Near-A-Neutron-Star/05_Music/neutron-star-part07_score_bed_v01_plan.json",
+      "sha256": "0ed335f40b7150cafea23e12d7347422de49041cc18fb3d3860a4dbe5279c46c",
+      "prompt": "Instrumental cinematic space documentary underscore for Orbit with Ben, Neutron Star Part 07. One continuous 70s piece: careful distant wonder, then near-surface dread, hovering at a false-safe radius, radiation and magnetar fields, a stack of dangers, closing in until physics becomes impossible. Physics, not horror-movie stings. No vocals. No 8-second restarts."
+    },
+    {
+      "channel": "OWB",
+      "record": "02_Video-Projects/007_What-Happens-To-Your-Body-Near-A-Neutron-Star/05_Music/neutron-star-part09-close_score_bed_v01_plan.json",
+      "sha256": "16e2fc1641481be4fb0fb4c000058517be46347423ea94d4806f0e7e273704ab",
+      "prompt": "Instrumental cinematic space documentary underscore for Orbit with Ben, Neutron Star close. One continuous 75s piece: leaving a neutron star, distance won, a leftover engine shrinking into a fierce jewel, the galaxy looking almost normal again, quiet awe not horror. Warm pads, soft low strings, gentle cosmic shimmer resolving into stillness. Physics, not horror-movie stings. No vocals. No 8-second restarts."
+    },
+    {
+      "channel": "OWB",
+      "record": "02_Video-Projects/007_What-Happens-To-Your-Body-Near-A-Neutron-Star/05_Music/neutron_star_part01_score_bed_v01_plan.json",
+      "sha256": "7a91aa39fbd458f70ed76ea24ee52ec2d6b95a9107add112b974011664bfc1a1",
+      "prompt": "Instrumental cinematic space documentary underscore for Orbit with Ben, Part 01. One continuous 76s piece following hang \u2192 ordinary dies \u2192 gravity/ring \u2192 giant/supernova \u2192 remnant resolve. No vocals. No 8-second restarts."
+    },
+    {
+      "channel": "OWB",
+      "record": "02_Video-Projects/007_What-Happens-To-Your-Body-Near-A-Neutron-Star/05_Music/neutron_star_part02_score_bed_v01_plan.json",
+      "sha256": "d70dc13965ac355006cd089128d3805ffa330643311c56aec7919b9dec37a390",
+      "prompt": "Instrumental cinematic space documentary underscore for Orbit with Ben, Neutron Star Part 02. One continuous 70s piece: drift closer / compact remnant / density teaspoon / lighthouse beams / distance is mercy. No vocals. No 8-second restarts."
+    },
+    {
+      "channel": "OWB",
+      "record": "02_Video-Projects/007_What-Happens-To-Your-Body-Near-A-Neutron-Star/05_Music/neutron_star_part03_score_bed_v01_plan.json",
+      "sha256": "80aee31e616cd03efa29187645941d0aa220f41f4418802e441427b804290436",
+      "prompt": "Instrumental cinematic space documentary underscore for Orbit with Ben, Neutron Star Part 03. One continuous 80s piece: kitchen density and heavy metal in the hand, Sun core plasma, white dwarf, neutron star past that line, crushed neutrons, Orbit yanked by a teaspoon, the spoon punching through Earth, approaching the whole star. No vocals. No 8-second restarts. Calm wonder then weight then stakes."
+    },
+    {
+      "channel": "OWB",
+      "record": "02_Video-Projects/007_What-Happens-To-Your-Body-Near-A-Neutron-Star/05_Music/neutron_star_part05_score_bed_v01_plan.json",
+      "sha256": "8d8c28d4e46a92ae77ba8d7c31355e16e51b1c9a3bb9dc2570078be9c63ba2cb",
+      "prompt": "Instrumental cinematic space documentary underscore for Orbit with Ben, Neutron Star Part 05. One continuous 70s piece: the universe folding, a photon ring tightening, a crust remnant that is not a Sun, last honest light from the galaxy behind, radiation ahead, eyes still working while the body fails. Horror and wonder. No vocals. No 8-second restarts. Sparse, uneasy, luminous."
+    },
+    {
+      "channel": "OWB",
+      "record": "02_Video-Projects/007_What-Happens-To-Your-Body-Near-A-Neutron-Star/05_Music/neutron_star_part06_score_bed_v01_plan.json",
+      "sha256": "25d1fb830cc990392c2466eb941846e7337d40a72de27de828dfcc1edcd8c1bb",
+      "prompt": "Instrumental cinematic space documentary underscore for Orbit with Ben, Neutron Star Part 06. One continuous 55s piece: calm floating, then tidal unease, differential gravity, structures failing, one second of survival. Physics, not horror-movie stings. No vocals. No 8-second restarts."
+    },
+    {
+      "channel": "OWB",
+      "record": "02_Video-Projects/007_What-Happens-To-Your-Body-Near-A-Neutron-Star/05_Music/neutron_star_part08_score_bed_v01_plan.json",
+      "sha256": "12914a0d8eb568ac657def370048800f3d7b31fe58bb0e5b7704e1132e753cc4",
+      "prompt": "Instrumental cinematic space documentary underscore for Orbit with Ben, Neutron Star Part 08. One continuous 70s piece: the question of standing on a neutron star, a crust that is real but not a floor, centimetre mountains, materials failing as suggestions, an apple that would not fall, thrusters refusing the landing. Physics, not horror-movie stings. No vocals. No 8-second restarts."
+    },
+    {
+      "channel": "OWB",
+      "record": "02_Video-Projects/013_Why-The-Moon-Is-Slowly-Leaving-Us/05_Music/moon-leaving-part01_score_bed_v01_plan.json",
+      "sha256": "da48074030de00aaea4897843ca5bfedee5ab257c11335e70d7b115c1aad8fd3",
+      "prompt": "Instrumental cinematic space documentary underscore for Orbit with Ben. Quiet lunar wonder: warm curious pads, soft low strings, gentle cosmic shimmer, sparse piano motifs. Feels like looking up at the Moon on a clear night \u2014 intimate, not scary, not epic trailer. Leaves clear room for British narration. No vocals, no drums, no EDM."
+    },
+    {
+      "channel": "OWB",
+      "record": "02_Video-Projects/013_Why-The-Moon-Is-Slowly-Leaving-Us/05_Music/moon-leaving-part03_score_bed_v01_plan.json",
+      "sha256": "a26a9be1761e0956fbe3835d52dc4b16aeaefbbb5255eb87aaca0214e0236bff",
+      "prompt": "Instrumental cinematic space documentary underscore for Orbit with Ben Part 03 tidal friction engine. Steady low curious pulse, soft orbital mechanics feel, warm pads and sparse strings \u2014 the gearbox of Earth and Moon. Leaves room for British narration. No vocals, no drums, no EDM."
+    },
+    {
+      "channel": "OWB",
+      "record": "02_Video-Projects/020_What-Would-You-See-If-You-Fell-Into-Jupiter/05_Music/jupiter_no_crust_short_bed_v01_plan.json",
+      "sha256": "9b7bdfa0897bc97edd075d196177ea70c8a04365184e3c38aa5de37ff5b5fd8c",
+      "prompt": "Instrumental cinematic space documentary underscore for Orbit with Ben \u2014 020 Jupiter lift Short (no crust under the cloud bands). Deep Jovian atmospheric harmonic pad in F# minor / D major / B minor / C#7sus4 with gentle 68.6 BPM pulse shimmer. Pace: 60-80 BPM. NOT saturn-rings, NOT sun-brighter, NOT venus, NOT light-speed, NOT mars-robot, NOT nearest-star, NOT earth-spin, NOT gliese, NOT betelgeuse, NOT jupiter-music."
+    },
+    {
+      "channel": "OWB",
+      "record": "02_Video-Projects/021_What-Happens-When-Saturn-Loses-Its-Rings/05_Music/saturn-rings_score_bed_v01_plan.json",
+      "sha256": "ffceed8e0ebd50d109aa8b0feceae0161d627e4a096fd7b8553edda326b6fbfe",
+      "prompt": "Instrumental cinematic space documentary underscore for Orbit with Ben \u2014 Saturn rings film. Golden ring-plane wonder: slow orbital decay, pale yellow gas giant, ice grains drifting inward as ring rain. Warm curious pads, soft low brass and strings, sparse crystalline chimes \u2014 NOT lunar piano, NOT Moon Leaving. Vast quiet scale, intimate curiosity, room for British narration. No vocals, no drums, no EDM, no trailer hit."
+    },
+    {
+      "channel": "OWB",
+      "record": "02_Video-Projects/021_What-Happens-When-Saturn-Loses-Its-Rings/05_Music/saturn_ten_metres_thin_short_bed_v01_plan.json",
+      "sha256": "27ad55147e669c1175953a11c0fa0fd43a0bf4f2a486cf844140fcd8bb21a85f",
+      "prompt": "Instrumental cinematic space documentary underscore for Orbit with Ben \u2014 Saturn rings film. Golden ring-plane wonder: slow orbital decay, pale yellow gas giant, ice grains drifting inward as ring rain. Warm curious pads, soft low brass and strings, sparse crystalline chimes \u2014 NOT lunar piano, NOT Moon Leaving. Vast quiet scale, intimate curiosity, room for British narration. No vocals, no drums, no EDM, no trailer hit. Pace: 60-80 BPM."
+    },
+    {
+      "channel": "OWB",
+      "record": "02_Video-Projects/022_Is-the-Sun-Getting-Brighter/05_Music/sun-brighter_score_bed_v01_plan.json",
+      "sha256": "c9ba1cb7d5d7ee8d9c7d92344e27bb0cd09656bca96440e6d374e2225cb61329",
+      "prompt": "Instrumental cinematic space documentary underscore for Orbit with Ben, Sun film. Pace: 60-80 BPM. Warm golden daylight and slow solar time: patient, luminous, with a quiet uneasy undertow, a slow climb you cannot see. Soft strings, warm analog pads, low cello, sparse piano harmonics, gentle shimmer. NOT Saturn ring chimes, NOT Moon Leaving lunar piano. Vast quiet scale, intimate curiosity, room for British narration. No vocals, no drums, no EDM, no trailer hit."
+    },
+    {
+      "channel": "OWB",
+      "record": "02_Video-Projects/023_What-Happened-To-Venus/05_Music/venus_score_bed_v01_full_plan.json",
+      "sha256": "490ac702b568e95554098df0d8ebfefe7416743e84db0fe5641c6a4cf0a17d14",
+      "prompt": "Instrumental cinematic space documentary underscore for Orbit with Ben, Venus film. A mystery about a lost twin: calm curiosity at first, then a slow, heavy, smothering heat as the greenhouse story unfolds, a dim orange evening that never ends, then a reflective close about how lucky Earth is. Warm low drones, slow bowed cello and viola, muted brass swells far in the distance, soft heat-shimmer textures, a gentle rise for the runaway-greenhouse reveal, ending on a held unresolved chord. Pace: 60-72 BPM, slow and steady under British narration. NOT Jupiter music, NOT Saturn ring chimes, NOT Moon Leaving lunar piano, NOT Sun golden strings, NOT the Mars robot's lonely felt piano and low strings, NOT the Nearest Star's glassy celesta and bells. No vocals, no choir words, no drums, no EDM, no trailer hit.\n\nTake 2 (continuation, joined after take 1): Instrumental cinematic space documentary underscore for Orbit with Ben, Venus film. A mystery about a lost twin: calm curiosity at first, then a slow, heavy, smothering heat as the greenhouse story unfolds, a dim orange evening that never ends, then a reflective close about how lucky Earth is. Warm low drones, slow bowed cello and viola, muted brass swells far in the distance, soft heat-shimmer textures, a gentle rise for the runaway-greenhouse reveal, ending on a held unresolved chord. Pace: 60-72 BPM, slow and steady under British narration. NOT Jupiter music, NOT Saturn ring chimes, NOT Moon Leaving lunar piano, NOT Sun golden strings, NOT the Mars robot's lonely felt piano and low strings, NOT the Nearest Star's glassy celesta and bells. No vocals, no choir words, no drums, no EDM, no trailer hit. Continuation of the same piece: same key, tempo and instrumentation."
+    },
+    {
+      "channel": "OWB",
+      "record": "02_Video-Projects/023_What-Happened-To-Venus/05_Music/venus_score_bed_v01_plan.json",
+      "sha256": "8b73eaee91b257ecfa5ff0fb3a2468ce3e0840d1de2615ab2b6017ea4e1d1fd3",
+      "prompt": "Instrumental cinematic space documentary underscore for Orbit with Ben, Venus film. A mystery about a lost twin: calm curiosity at first, then a slow, heavy, smothering heat as the greenhouse story unfolds, a dim orange evening that never ends, then a reflective close about how lucky Earth is. Warm low drones, slow bowed cello and viola, muted brass swells far in the distance, soft heat-shimmer textures, a gentle rise for the runaway-greenhouse reveal, ending on a held unresolved chord. Pace: 60-72 BPM, slow and steady under British narration. NOT Jupiter music, NOT Saturn ring chimes, NOT Moon Leaving lunar piano, NOT Sun golden strings, NOT the Mars robot's lonely felt piano and low strings, NOT the Nearest Star's glassy celesta and bells. No vocals, no choir words, no drums, no EDM, no trailer hit."
+    },
+    {
+      "channel": "OWB",
+      "record": "02_Video-Projects/023_What-Happened-To-Venus/05_Music/venus_score_bed_v01b_plan.json",
+      "sha256": "9dce992886d7f62602b508ab9132dcec8d6472edce58f5b1e84661023dd99ee2",
+      "prompt": "Instrumental cinematic space documentary underscore for Orbit with Ben, Venus film. A mystery about a lost twin: calm curiosity at first, then a slow, heavy, smothering heat as the greenhouse story unfolds, a dim orange evening that never ends, then a reflective close about how lucky Earth is. Warm low drones, slow bowed cello and viola, muted brass swells far in the distance, soft heat-shimmer textures, a gentle rise for the runaway-greenhouse reveal, ending on a held unresolved chord. Pace: 60-72 BPM, slow and steady under British narration. NOT Jupiter music, NOT Saturn ring chimes, NOT Moon Leaving lunar piano, NOT Sun golden strings, NOT the Mars robot's lonely felt piano and low strings, NOT the Nearest Star's glassy celesta and bells. No vocals, no choir words, no drums, no EDM, no trailer hit. Continuation of the same piece: same key, tempo and instrumentation."
+    },
+    {
+      "channel": "OWB",
+      "record": "02_Video-Projects/024_What-Happens-If-You-Travel-Near-Light-Speed/05_Music/fri06_muons_ground_score_bed_v01_plan.json",
+      "sha256": "84746426c952b78da1c145d59fd9ba0656aca961215068c3152bccacbe5ed860",
+      "prompt": "Instrumental Short underscore for Orbit with Ben, the muon Short from the Light Speed film. A dry clock pulse and a bright inharmonic pluck, one note per beat, narrow and ticking, with a quiet low fifth that never drops out. It sits under British narration about particles that reach the ground. Pace: 72-88 BPM, steady. NOT the Light Speed long bed, NOT Moon Leaving lunar piano, NOT Jupiter music, NOT Saturn ring chimes, NOT Sun golden strings, NOT the Mars robot's lonely felt piano, NOT the Nearest Star's glassy celesta, NOT Venus heat drones. No vocals, no choir, no drums, no EDM, no trailer hit, no pad wash."
+    },
+    {
+      "channel": "OWB",
+      "record": "02_Video-Projects/024_What-Happens-If-You-Travel-Near-Light-Speed/05_Music/light-speed_score_bed_v01_full_plan.json",
+      "sha256": "0aefa3fbf2f03883e8c6a954e62fd5129e4680a0d21105593ce48abfb04c4985",
+      "prompt": "Instrumental cinematic space documentary underscore for Orbit with Ben, Light Speed film. A forward pull that builds slowly: the quiet strangeness that your clock is already slow, the clean logic of why light sets the limit, a long journey out and back, and a bittersweet one-way ticket to the future. Pulsing arpeggiated synths like a steady clock, clean high strings, soft piano motif, a gradual build, one clear lift only at the time-dilation reveal, then settling to a reflective close on a held chord. Pace: 72-88 BPM, steady and moving under British narration. NOT Jupiter music, NOT Saturn ring chimes, NOT Moon Leaving lunar piano, NOT Sun golden strings, NOT the Mars robot's lonely felt piano and low strings, NOT the Nearest Star's glassy celesta and bells, NOT Venus slow heat drones. No vocals, no choir words, no drums, no EDM, no trailer hit.\n\nTake 2 (continuation, joined after take 1): the same prompt plus \"Continuation of the same piece: same key, tempo and instrumentation.\""
+    },
+    {
+      "channel": "OWB",
+      "record": "02_Video-Projects/024_What-Happens-If-You-Travel-Near-Light-Speed/05_Music/light-speed_score_bed_v01_plan.json",
+      "sha256": "3ef5516b175774252d574f0fad1f3918a10897a449e35a52a12b12e7516938ab",
+      "prompt": "Instrumental cinematic space documentary underscore for Orbit with Ben, Light Speed film. A forward pull that builds slowly: the quiet strangeness that your clock is already slow, the clean logic of why light sets the limit, a long journey out and back, and a bittersweet one-way ticket to the future. Pulsing arpeggiated synths like a steady clock, clean high strings, soft piano motif, a gradual build, one clear lift only at the time-dilation reveal, then settling to a reflective close on a held chord. Pace: 72-88 BPM, steady and moving under British narration. NOT Jupiter music, NOT Saturn ring chimes, NOT Moon Leaving lunar piano, NOT Sun golden strings, NOT the Mars robot's lonely felt piano and low strings, NOT the Nearest Star's glassy celesta and bells, NOT Venus slow heat drones. No vocals, no choir words, no drums, no EDM, no trailer hit."
+    },
+    {
+      "channel": "OWB",
+      "record": "02_Video-Projects/024_What-Happens-If-You-Travel-Near-Light-Speed/05_Music/light-speed_score_bed_v01b_plan.json",
+      "sha256": "6d5b7e0d2b5fed1cc6e13363725e14f1fe9b374cdaeac3877441650d0d5663aa",
+      "prompt": "Instrumental cinematic space documentary underscore for Orbit with Ben, Light Speed film. A forward pull that builds slowly: the quiet strangeness that your clock is already slow, the clean logic of why light sets the limit, a long journey out and back, and a bittersweet one-way ticket to the future. Pulsing arpeggiated synths like a steady clock, clean high strings, soft piano motif, a gradual build, one clear lift only at the time-dilation reveal, then settling to a reflective close on a held chord. Pace: 72-88 BPM, steady and moving under British narration. NOT Jupiter music, NOT Saturn ring chimes, NOT Moon Leaving lunar piano, NOT Sun golden strings, NOT the Mars robot's lonely felt piano and low strings, NOT the Nearest Star's glassy celesta and bells, NOT Venus slow heat drones. No vocals, no choir words, no drums, no EDM, no trailer hit. Continuation of the same piece: same key, tempo and instrumentation."
+    },
+    {
+      "channel": "OWB",
+      "record": "02_Video-Projects/025_Could-A-Robot-Survive-On-Mars/05_Music/mars-robot_score_bed_v01_full_plan.json",
+      "sha256": "6bc2e5826bd2af5eab49a6a1913ee05ece7b5491b4d43908d1ffbc615e22097a",
+      "prompt": "Instrumental cinematic space documentary underscore for Orbit with Ben, Mars robot film. Cold dusty red plains and a small machine that refuses to stop: lonely, patient, quietly brave, with a slow ache as the power fades. Soft low strings, muted felt piano, warm analog pads, sparse mechanical ticks kept very quiet, thin wind texture. NOT Jupiter music, NOT Saturn ring chimes, NOT Moon Leaving lunar piano, NOT Sun golden strings. Vast quiet scale, room for British narration. Pace: 60-72 BPM, slow and steady under the narration, the low strings lifting only for the Opportunity farewell. No vocals, no drums, no EDM, no trailer hit.\n\nTake 2 (continuation, joined after take 1): Instrumental cinematic space documentary underscore for Orbit with Ben, Mars robot film. Cold dusty red plains and a small machine that refuses to stop: lonely, patient, quietly brave, with a slow ache as the power fades. Soft low strings, muted felt piano, warm analog pads, sparse mechanical ticks kept very quiet, thin wind texture. NOT Jupiter music, NOT Saturn ring chimes, NOT Moon Leaving lunar piano, NOT Sun golden strings. Vast quiet scale, room for British narration. Pace: 60-72 BPM, slow and steady under the narration, the low strings lifting only for the Opportunity farewell. No vocals, no drums, no EDM, no trailer hit. Continuation of the same piece: same key, tempo and instrumentation. Pace: 56-66 BPM, the low strings darker as the power fades, then a slow warm lift for the Opportunity farewell, ending on a long held chord. NOT Jupiter music, NOT Saturn ring chimes, NOT Moon Leaving lunar piano, NOT Sun golden strings."
+    },
+    {
+      "channel": "OWB",
+      "record": "02_Video-Projects/025_Could-A-Robot-Survive-On-Mars/05_Music/mars-robot_score_bed_v01_plan.json",
+      "sha256": "4818cac9930d0727bbae2d26e26ac6241ab1848c69e139fa92909115df1b94d5",
+      "prompt": "Instrumental cinematic space documentary underscore for Orbit with Ben, Mars robot film. Cold dusty red plains and a small machine that refuses to stop: lonely, patient, quietly brave, with a slow ache as the power fades. Soft low strings, muted felt piano, warm analog pads, sparse mechanical ticks kept very quiet, thin wind texture. NOT Jupiter music, NOT Saturn ring chimes, NOT Moon Leaving lunar piano, NOT Sun golden strings. Vast quiet scale, room for British narration. Pace: 60-72 BPM, slow and steady under the narration, the low strings lifting only for the Opportunity farewell. No vocals, no drums, no EDM, no trailer hit."
+    },
+    {
+      "channel": "OWB",
+      "record": "02_Video-Projects/025_Could-A-Robot-Survive-On-Mars/05_Music/mars-robot_score_bed_v01b_plan.json",
+      "sha256": "09677879a204d357e5e2a85af456830eefaba55e69a3f1f0758a5213e539b81c",
+      "prompt": "Instrumental cinematic space documentary underscore for Orbit with Ben, Mars robot film. Cold dusty red plains and a small machine that refuses to stop: lonely, patient, quietly brave, with a slow ache as the power fades. Soft low strings, muted felt piano, warm analog pads, sparse mechanical ticks kept very quiet, thin wind texture. NOT Jupiter music, NOT Saturn ring chimes, NOT Moon Leaving lunar piano, NOT Sun golden strings. Vast quiet scale, room for British narration. Pace: 60-72 BPM, slow and steady under the narration, the low strings lifting only for the Opportunity farewell. No vocals, no drums, no EDM, no trailer hit. Continuation of the same piece: same key, tempo and instrumentation. Pace: 56-66 BPM, the low strings darker as the power fades, then a slow warm lift for the Opportunity farewell, ending on a long held chord. NOT Jupiter music, NOT Saturn ring chimes, NOT Moon Leaving lunar piano, NOT Sun golden strings."
+    },
+    {
+      "channel": "OWB",
+      "record": "02_Video-Projects/025_Could-A-Robot-Survive-On-Mars/05_Music/mars-robot_score_bed_v02_full_plan.json",
+      "sha256": "ee4eb7a3874007a71a22da75d5445c7f07796ea503cf1d36426a141568068c43",
+      "prompt": "Instrumental cinematic space documentary underscore for Orbit with Ben, Mars robot film. Cold dusty red plains and a small machine that refuses to stop: lonely, patient, quietly brave, with a slow ache as the power fades. Soft low strings, muted felt piano, warm analog pads, sparse mechanical ticks kept very quiet, thin wind texture. NOT Jupiter music, NOT Saturn ring chimes, NOT Moon Leaving lunar piano, NOT Sun golden strings. Vast quiet scale, room for British narration. Pace: 60-72 BPM, slow and steady under the narration, the low strings lifting only for the Opportunity farewell. No vocals, no drums, no EDM, no trailer hit.\n\nTake 2 (continuation, joined after take 1): Instrumental cinematic space documentary underscore for Orbit with Ben, Mars robot film. Cold dusty red plains and a small machine that refuses to stop: lonely, patient, quietly brave, with a slow ache as the power fades. Soft low strings, muted felt piano, warm analog pads, sparse mechanical ticks kept very quiet, thin wind texture. NOT Jupiter music, NOT Saturn ring chimes, NOT Moon Leaving lunar piano, NOT Sun golden strings. Vast quiet scale, room for British narration. Pace: 60-72 BPM, slow and steady under the narration, the low strings lifting only for the Opportunity farewell. No vocals, no drums, no EDM, no trailer hit. Continuation of the same piece: same key, tempo and instrumentation. Pace: 56-66 BPM, the low strings darker as the power fades, then a slow warm lift for the Opportunity farewell, ending on a long held chord. NOT Jupiter music, NOT Saturn ring chimes, NOT Moon Leaving lunar piano, NOT Sun golden strings."
+    },
+    {
+      "channel": "OWB",
+      "record": "02_Video-Projects/026_How-Far-Is-The-Nearest-Star/05_Music/nearest-star_score_bed_v01_full_plan.json",
+      "sha256": "0305d463a609729fca8ffb532aa832c52df9f72f2dff3a5a066127a46b1c53d1",
+      "prompt": "Instrumental cinematic space documentary underscore for Orbit with Ben, Nearest Star film. Night-sky wonder and quiet curiosity: the hush of looking up on a clear night, then the dizzying scale of the gap between the stars, then a long patient journey outward. Glassy celesta and soft bell tones, airy synth pads, gentle pulsing low strings, a slow-building warm string swell for the scale reveal, a hopeful lift near the end, closing on a long held chord. Pace: 66-80 BPM, steady and unhurried under British narration. NOT Jupiter music, NOT Saturn ring chimes, NOT Moon Leaving lunar piano, NOT Sun golden strings, NOT the Mars robot's lonely felt piano and low strings. No vocals, no choir words, no drums, no EDM, no trailer hit.\n\nTake 2 (continuation, joined after take 1): the same prompt plus \"Continuation of the same piece: same key, tempo and instrumentation.\""
+    },
+    {
+      "channel": "OWB",
+      "record": "02_Video-Projects/026_How-Far-Is-The-Nearest-Star/05_Music/nearest-star_score_bed_v01_plan.json",
+      "sha256": "ad04ae7ce49da32b5f6b74b4cf14863f5c5ef6a37a03ef981c6f9b3ba04e4389",
+      "prompt": "Instrumental cinematic space documentary underscore for Orbit with Ben, Nearest Star film. Night-sky wonder and quiet curiosity: the hush of looking up on a clear night, then the dizzying scale of the gap between the stars, then a long patient journey outward. Glassy celesta and soft bell tones, airy synth pads, gentle pulsing low strings, a slow-building warm string swell for the scale reveal, a hopeful lift near the end, closing on a long held chord. Pace: 66-80 BPM, steady and unhurried under British narration. NOT Jupiter music, NOT Saturn ring chimes, NOT Moon Leaving lunar piano, NOT Sun golden strings, NOT the Mars robot's lonely felt piano and low strings. No vocals, no choir words, no drums, no EDM, no trailer hit."
+    },
+    {
+      "channel": "OWB",
+      "record": "02_Video-Projects/026_How-Far-Is-The-Nearest-Star/05_Music/nearest-star_score_bed_v01b_plan.json",
+      "sha256": "fcd58674277d1eac407e81832ed07a1c67d4bb8929f3e530d709b598dd8e971f",
+      "prompt": "Instrumental cinematic space documentary underscore for Orbit with Ben, Nearest Star film. Night-sky wonder and quiet curiosity: the hush of looking up on a clear night, then the dizzying scale of the gap between the stars, then a long patient journey outward. Glassy celesta and soft bell tones, airy synth pads, gentle pulsing low strings, a slow-building warm string swell for the scale reveal, a hopeful lift near the end, closing on a long held chord. Pace: 66-80 BPM, steady and unhurried under British narration. NOT Jupiter music, NOT Saturn ring chimes, NOT Moon Leaving lunar piano, NOT Sun golden strings, NOT the Mars robot's lonely felt piano and low strings. No vocals, no choir words, no drums, no EDM, no trailer hit. Continuation of the same piece: same key, tempo and instrumentation."
+    },
+    {
+      "channel": "OWB",
+      "record": "02_Video-Projects/027_What-If-Earth-Stopped-Spinning/05_Music/BED_BRIEF_take2.md",
+      "sha256": "e2425758a648ac93c03f8f2af323cb3499892c96be87e0bbc35d2b8b0bc0ed79",
+      "prompt": "**027's bed, take 2: a brief for the re-ordered film (SHOT_LIST_v02), after the ElevenLabs reset on Fri 30 Oct (Claude, 9 Oct).**\n\nTake 1 (J0080) has three problems:\n- It was arranged for the v01 order. Its peak (3:20\u20133:50) now falls in the calm slow-stop chapter, and its hush (4:28\u20136:30) lands in \"Earth is already slowing\".\n- It sounds like other films' beds (reused 0.80\u20130.87).\n- It measured about 52 BPM.\n\nKeep it in 05_Music, unused.\n\n**Why wait:** air-date order across both channels (AGENTS.md). HOS's voiceovers air first: 007 Shorts from 8 Nov, then 009 and 010. They need about 12k of the 18,653 left. 027 airs 22 Nov, so a take on 30\u201331 Oct is in good time.\n\nRun `generate_music_bed.py --project earth-spin --length-ms 470000 --out-dir 02_Video-Projects/027_What-If-Earth-Stopped-Spinning/05_Music --generate --prompt \"<below>\"` (v02 runs about 444 s plus the end hold):\n\n\"Instrumental science documentary underscore for Orbit with Ben, Earth Stopped Spinning film, told with calm wonder, never a disaster movie. Opens light and curious for twenty seconds, then a taut, rising pulse for the sudden-stop thought experiment (about 0:25 to 1:35) that peaks and eases rather than crashes; then relaxed and airy for the everyday spin (1:35 to 3:00); spacious and slow for a planet that has stopped turning (3:00 to 4:10); gently ticking and curious for clocks and tides (4:10 to 6:00); warm and grounded to close on a held chord. Plucked strings, marimba and soft clockwork percussion carry the pulse; warm woodwinds on top; light piano only near the end. Pace: 76-88 BPM, a clear steady pulse under British narration. NOT orchestral string-pad beds, NOT Jupiter music, NOT Saturn ring chimes, NOT Moon Leaving lunar piano, NOT Sun golden strings, NOT the Mars robot's lonely felt piano and low strings, NOT the Nearest Star's glassy celesta and bells, NOT Venus slow heat drones, NOT Light Speed clock arpeggios. No vocals, no choir words, no EDM, no trailer hit, no disaster-movie booms.\"\n\n**Rules:** the same as J0080 (one continuation only if it comes back short, never a loop). music_gate must PASS against every other film's bed. Post the contour, then lay it into 027's cut.\n"
+    },
+    {
+      "channel": "OWB",
+      "record": "02_Video-Projects/027_What-If-Earth-Stopped-Spinning/05_Music/BED_PROMPT_v02.txt",
+      "sha256": "15fe29f9b05ab6a8a800e67c26a3a6d76793ca30d32f6d43419f6c338c271730",
+      "prompt": "Instrumental science documentary underscore for Orbit with Ben, Earth Stopped Spinning film, told with calm wonder, never a disaster movie. This take is 6 minutes 15 seconds and will be time-fit longer under the picture, so place the arc on this clock: opens light and curious; a taut, rising pulse for the sudden-stop thought experiment from about 0:21 that peaks and eases rather than crashes by about 1:19; relaxed and airy for the everyday spin from 1:19; spacious and slow for a planet that has stopped turning from 2:29; gently ticking and curious for clocks and tides from 3:27; warm and grounded to close on a held chord from 4:59. Plucked strings, marimba and soft clockwork percussion carry the pulse; warm woodwinds on top; light piano only near the end. Keep a clear brisk pulse near 98 BPM so the time-fit still sits in the film's pace. Pace: 94-106 BPM, a clear steady pulse under British narration. NOT orchestral string-pad beds, NOT Jupiter music, NOT Saturn ring chimes, NOT Moon Leaving lunar piano, NOT Sun golden strings, NOT the Mars robot's lonely felt piano and low strings, NOT the Nearest Star's glassy celesta and bells, NOT Venus slow heat drones, NOT Light Speed clock arpeggios. No vocals, no choir words, no EDM, no trailer hit, no disaster-movie booms.\n"
+    },
+    {
+      "channel": "OWB",
+      "record": "02_Video-Projects/027_What-If-Earth-Stopped-Spinning/05_Music/earth-spin_score_bed_v01_lift_plan.json",
+      "sha256": "4e49246cd204f9f329ee8d5e553d4265bb394a18302bc8bbaad9f6bca1339353",
+      "prompt": "Instrumental cinematic science documentary underscore for Orbit with Ben, Earth Stopped Spinning film. A thought experiment told with calm wonder, never a disaster movie: the steady unnoticed speed we ride every day, rising tension for the sudden stop (wind and oceans), then easing into a slow patient world, then quiet fascination with clocks, ending warm and grounded on a held chord. Steady low ostinato like a turning wheel, warm woodwinds and strings, light marimba, soft timpani rolls only at the sudden-stop chapter, no alarm sounds. Pace: 70-84 BPM, steady under British narration. NOT Jupiter music, NOT Saturn ring chimes, NOT Moon Leaving lunar piano, NOT Sun golden strings, NOT the Mars robot's lonely felt piano and low strings, NOT the Nearest Star's glassy celesta and bells, NOT Venus slow heat drones, NOT Light Speed clock arpeggios. No vocals, no choir words, no EDM, no trailer hit, no disaster-movie booms."
+    },
+    {
+      "channel": "OWB",
+      "record": "02_Video-Projects/027_What-If-Earth-Stopped-Spinning/05_Music/earth-spin_score_bed_v01_plan.json",
+      "sha256": "de910d8c2c35bcc52573fee8f0a16f2e7acd546abcdf1e01b5eb2d6511ecd0da",
+      "prompt": "Instrumental cinematic science documentary underscore for Orbit with Ben, Earth Stopped Spinning film. A thought experiment told with calm wonder, never a disaster movie: the steady unnoticed speed we ride every day, rising tension for the sudden stop (wind and oceans), then easing into a slow patient world, then quiet fascination with clocks, ending warm and grounded on a held chord. Steady low ostinato like a turning wheel, warm woodwinds and strings, light marimba, soft timpani rolls only at the sudden-stop chapter, no alarm sounds. Pace: 70-84 BPM, steady under British narration. NOT Jupiter music, NOT Saturn ring chimes, NOT Moon Leaving lunar piano, NOT Sun golden strings, NOT the Mars robot's lonely felt piano and low strings, NOT the Nearest Star's glassy celesta and bells, NOT Venus slow heat drones, NOT Light Speed clock arpeggios. No vocals, no choir words, no EDM, no trailer hit, no disaster-movie booms."
+    },
+    {
+      "channel": "OWB",
+      "record": "02_Video-Projects/027_What-If-Earth-Stopped-Spinning/05_Music/earth-spin_score_bed_v02_fit_plan.json",
+      "sha256": "7f44967e567d36a58eaa425a71670666f244d0d414fe93b2ad87cb0bac4d365a",
+      "prompt": "Instrumental science documentary underscore for Orbit with Ben, Earth Stopped Spinning film, told with calm wonder, never a disaster movie. Opens light and curious for twenty seconds, then a taut, rising pulse for the sudden-stop thought experiment (about 0:25 to 1:35) that peaks and eases rather than crashes; then relaxed and airy for the everyday spin (1:35 to 3:00); spacious and slow for a planet that has stopped turning (3:00 to 4:10); gently ticking and curious for clocks and tides (4:10 to 6:00); warm and grounded to close on a held chord. Plucked strings, marimba and soft clockwork percussion carry the pulse; warm woodwinds on top; light piano only near the end. Pace: 76-88 BPM, a clear steady pulse under British narration. NOT orchestral string-pad beds, NOT Jupiter music, NOT Saturn ring chimes, NOT Moon Leaving lunar piano, NOT Sun golden strings, NOT the Mars robot's lonely felt piano and low strings, NOT the Nearest Star's glassy celesta and bells, NOT Venus slow heat drones, NOT Light Speed clock arpeggios. No vocals, no choir words, no EDM, no trailer hit, no disaster-movie booms."
+    },
+    {
+      "channel": "OWB",
+      "record": "02_Video-Projects/027_What-If-Earth-Stopped-Spinning/05_Music/earth-spin_score_bed_v02_plan.json",
+      "sha256": "ebe1f2591f8844316f85571099c67b00a6b77a2b720fc18352a4f19a0b7569a1",
+      "prompt": "Instrumental science documentary underscore for Orbit with Ben, Earth Stopped Spinning film, told with calm wonder, never a disaster movie. This take is 6 minutes 15 seconds and will be time-fit longer under the picture, so place the arc on this clock: opens light and curious; a taut, rising pulse for the sudden-stop thought experiment from about 0:21 that peaks and eases rather than crashes by about 1:19; relaxed and airy for the everyday spin from 1:19; spacious and slow for a planet that has stopped turning from 2:29; gently ticking and curious for clocks and tides from 3:27; warm and grounded to close on a held chord from 4:59. Plucked strings, marimba and soft clockwork percussion carry the pulse; warm woodwinds on top; light piano only near the end. Keep a clear brisk pulse near 98 BPM so the time-fit still sits in the film's pace. Pace: 94-106 BPM, a clear steady pulse under British narration. NOT orchestral string-pad beds, NOT Jupiter music, NOT Saturn ring chimes, NOT Moon Leaving lunar piano, NOT Sun golden strings, NOT the Mars robot's lonely felt piano and low strings, NOT the Nearest Star's glassy celesta and bells, NOT Venus slow heat drones, NOT Light Speed clock arpeggios. No vocals, no choir words, no EDM, no trailer hit, no disaster-movie booms."
+    },
+    {
+      "channel": "OWB",
+      "record": "02_Video-Projects/027_What-If-Earth-Stopped-Spinning/05_Music/earth-spin_score_take2_laid_v01i_plan.json",
+      "sha256": "1a46c27ffc4f50a018c7b9408c92e4f2c00c3343883991fadc9a8d667e6a98c7",
+      "prompt": "Instrumental science documentary underscore for Orbit with Ben, Earth Stopped Spinning film, told with calm wonder, never a disaster movie. Opens light and curious for twenty seconds, then a taut, rising pulse for the sudden-stop thought experiment (about 0:25 to 1:35) that peaks and eases rather than crashes; then relaxed and airy for the everyday spin (1:35 to 3:00); spacious and slow for a planet that has stopped turning (3:00 to 4:10); gently ticking and curious for clocks and tides (4:10 to 6:00); warm and grounded to close on a held chord. Plucked strings, marimba and soft clockwork percussion carry the pulse; warm woodwinds on top; light piano only near the end. Pace: 76-88 BPM, a clear steady pulse under British narration. NOT orchestral string-pad beds, NOT Jupiter music, NOT Saturn ring chimes, NOT Moon Leaving lunar piano, NOT Sun golden strings, NOT the Mars robot's lonely felt piano and low strings, NOT the Nearest Star's glassy celesta and bells, NOT Venus slow heat drones, NOT Light Speed clock arpeggios. No vocals, no choir words, no EDM, no trailer hit, no disaster-movie booms."
+    },
+    {
+      "channel": "OWB",
+      "record": "02_Video-Projects/027_What-If-Earth-Stopped-Spinning/05_Music/earth-spin_score_take2_straight_v01j_plan.json",
+      "sha256": "a26e19a12e9b4835a812a70ad990246ce24bb9de90e29da562fbff17f34feff0",
+      "prompt": "Instrumental science documentary underscore for Orbit with Ben, Earth Stopped Spinning film, told with calm wonder, never a disaster movie. Opens light and curious for twenty seconds, then a taut, rising pulse for the sudden-stop thought experiment (about 0:25 to 1:35) that peaks and eases rather than crashes; then relaxed and airy for the everyday spin (1:35 to 3:00); spacious and slow for a planet that has stopped turning (3:00 to 4:10); gently ticking and curious for clocks and tides (4:10 to 6:00); warm and grounded to close on a held chord. Plucked strings, marimba and soft clockwork percussion carry the pulse; warm woodwinds on top; light piano only near the end. Pace: 76-88 BPM, a clear steady pulse under British narration. NOT orchestral string-pad beds, NOT Jupiter music, NOT Saturn ring chimes, NOT Moon Leaving lunar piano, NOT Sun golden strings, NOT the Mars robot's lonely felt piano and low strings, NOT the Nearest Star's glassy celesta and bells, NOT Venus slow heat drones, NOT Light Speed clock arpeggios. No vocals, no choir words, no EDM, no trailer hit, no disaster-movie booms."
+    },
+    {
+      "channel": "OWB",
+      "record": "02_Video-Projects/028_A-Star-Is-Coming-Toward-Us/05_Music/BED_BRIEF_v01.md",
+      "sha256": "38f531540fa50632cd338f9cebf4473e10cb335ac329c987a4b7462daf16a064",
+      "prompt": "# 028 Gliese 710 Score Bed v01 (`J0859`, \u00a30)\n\n- **File:** `05_Music/gliese_score_bed_v01.mp3` (`472.84 s`, `-35.4 LUFS` integrated)\n- **Prompt / Pace:** `Deep interstellar ambient and gentle plucked celesta/harp score for 028 A Star Is Coming Toward Us (Gliese 710) (A minor / E minor / C major / G major harmonic arc across 7 chapters: awe pads in Ch 0 Open, Ch 3 Into the Oort Cloud, Ch 5 A New Brightest Star, and Ch 6b birth-cluster payoff; explain plucked arpeggio in Ch 1 The Star Heading Our Way, Ch 2 How Close Will It Come?, Ch 4 The Comet Shower, and Ch 6a It Has Happened Before, changing mood at chapter cards). Pace: 64-74 BPM. NOT saturn-rings, sun-brighter, venus, light-speed, mars-robot, nearest-star, earth-spin, jupiter-music, or betelgeuse.`\n- **Chapters:** `awe` (0:00\u20130:42.3) \u2192 `explain` (0:42.3\u20133:29.9) \u2192 `awe` (3:29.9\u20134:41.2) \u2192 `explain` (4:41.2\u20135:35.4) \u2192 `awe` (5:35.4\u20136:17.8) \u2192 `explain/awe` (6:17.8\u20137:52.8)\n"
+    },
+    {
+      "channel": "OWB",
+      "record": "02_Video-Projects/028_A-Star-Is-Coming-Toward-Us/05_Music/BED_BRIEF_v03.md",
+      "sha256": "4e14e4faf0baab9239217c9324c74a3a173f71ef855dda9355e1a7de3ae23334",
+      "prompt": "# 028 Gliese 710 Score Bed v03 (`J0884`, \u00a30)\n\n- **File:** `05_Music/gliese_score_bed_v03.mp3` (`497.84 s`, `-35.4 LUFS` integrated)\n- **Prompt / Pace:** `Deep interstellar ambient and gentle plucked celesta/harp score for 028 A Star Is Coming Toward Us (Gliese 710) (A minor / E minor / C major / G major harmonic arc across 7 chapters: awe pads in Ch 0 Open, Ch 3 Into the Oort Cloud, Ch 5 A New Brightest Star, and Ch 6b birth-cluster payoff + closing card / end-screen resolution; explain plucked arpeggio in Ch 1 The Star Heading Our Way, Ch 2 How Close Will It Come?, Ch 4 The Comet Shower, and Ch 6a It Has Happened Before, changing mood at chapter cards). Pace: 64-74 BPM. NOT saturn-rings, sun-brighter, venus, light-speed, mars-robot, nearest-star, earth-spin, jupiter-music, or betelgeuse.`\n- **Chapters:** `awe` (0:00\u20130:42.3) \u2192 `explain` (0:42.3\u20133:29.9) \u2192 `awe` (3:29.9\u20134:41.2) \u2192 `explain` (4:41.2\u20135:35.4) \u2192 `awe` (5:35.4\u20136:17.8) \u2192 `explain/awe` (6:17.8\u20138:17.8, incl. closing card & 20 s end screen)\n"
+    },
+    {
+      "channel": "OWB",
+      "record": "02_Video-Projects/028_A-Star-Is-Coming-Toward-Us/05_Music/gliese_score_bed_v01_plan.json",
+      "sha256": "9cbb70df43bb02fee7621e45d41909a99daa64c21bfc5a6485c0245828514360",
+      "prompt": "Deep interstellar ambient and gentle plucked celesta/harp score for 028 A Star Is Coming Toward Us (Gliese 710) (A minor / E minor / C major / G major harmonic arc across 7 chapters: awe pads in Ch 0 Open, Ch 3 Into the Oort Cloud, Ch 5 A New Brightest Star, and Ch 6b birth-cluster payoff; explain plucked arpeggio in Ch 1 The Star Heading Our Way, Ch 2 How Close Will It Come?, Ch 4 The Comet Shower, and Ch 6a It Has Happened Before, changing mood at chapter cards). Pace: 64-74 BPM. NOT saturn-rings, sun-brighter, venus, light-speed, mars-robot, nearest-star, earth-spin, jupiter-music, or betelgeuse."
+    },
+    {
+      "channel": "OWB",
+      "record": "02_Video-Projects/028_A-Star-Is-Coming-Toward-Us/05_Music/gliese_score_bed_v03_plan.json",
+      "sha256": "73e61e638fdd590606142c90f8211fb7db7f1dd6ccd11934b8c0383ba6988025",
+      "prompt": "Deep interstellar ambient and gentle plucked celesta/harp score for 028 A Star Is Coming Toward Us (Gliese 710) (A minor / E minor / C major / G major harmonic arc across 7 chapters: awe pads in Ch 0 Open, Ch 3 Into the Oort Cloud, Ch 5 A New Brightest Star, and Ch 6b birth-cluster payoff + closing card / end-screen resolution; explain plucked arpeggio in Ch 1 The Star Heading Our Way, Ch 2 How Close Will It Come?, Ch 4 The Comet Shower, and Ch 6a It Has Happened Before, changing mood at chapter cards). Pace: 64-74 BPM. NOT saturn-rings, sun-brighter, venus, light-speed, mars-robot, nearest-star, earth-spin, jupiter-music, or betelgeuse."
+    },
+    {
+      "channel": "OWB",
+      "record": "02_Video-Projects/029_Is-Betelgeuse-About-To-Explode/05_Music/BED_BRIEF_v01.md",
+      "sha256": "9e60ff8853afc5fec3e7001741eaa9bb37e10845cdff3d0a56fb6358cd26bd2f",
+      "prompt": "# 029 Betelgeuse Score Bed v01 (`J0823` / `J0885`, \u00a30)\n\n- **File:** `05_Music/betelgeuse_score_bed_v01.mp3` (`542.26 s`, `-34.2 LUFS` integrated)\n- **Prompt / Pace:** `Warm cosmic ambient and gentle plucked celesta/harp score for 029 Is Betelgeuse About to Explode? (D minor / Bb major / F major harmonic arc across 6 chapters: awe pads in Ch 0 Open, Ch 2 Great Dimming, Ch 4 The Night It Goes, and Ch 5b stardust payoff; explain plucked arpeggio in Ch 1 Star in Orion's Shoulder, Ch 3 How a Giant Star Dies, and Ch 5a So When?, changing mood at chapter cards with 3 s crossfades). Pace: 68-78 BPM. NOT saturn-rings, sun-brighter, venus, light-speed, mars-robot, nearest-star, earth-spin, or jupiter-music.`\n- **Chapters:** `awe` (0:00\u20130:37.7) \u2192 `explain` (0:37.7\u20131:49.6) \u2192 `awe` (1:49.6\u20132:50.0) \u2192 `explain` (2:50.0\u20134:08.1) \u2192 `awe` (4:08.1\u20135:42.9) \u2192 `explain/awe` (5:42.9\u20139:02.3)\n"
+    },
+    {
+      "channel": "OWB",
+      "record": "02_Video-Projects/029_Is-Betelgeuse-About-To-Explode/05_Music/betelgeuse_score_bed_v01_plan.json",
+      "sha256": "518f1ad2d47a108d52aafc5777cc786872fbb9aef967f5b6f577e26e835a07b7",
+      "prompt": "Warm cosmic ambient and gentle plucked celesta/harp score for 029 Is Betelgeuse About to Explode? (D minor / Bb major / F major harmonic arc across 6 chapters: awe pads in Ch 0 Open, Ch 2 Great Dimming, Ch 4 The Night It Goes, and Ch 5b stardust payoff; explain plucked arpeggio in Ch 1 Star in Orion's Shoulder, Ch 3 How a Giant Star Dies, and Ch 5a So When?, changing mood at chapter cards with 3 s crossfades). Pace: 68-78 BPM. NOT saturn-rings, sun-brighter, venus, light-speed, mars-robot, nearest-star, earth-spin, or jupiter-music."
+    },
+    {
+      "channel": "OWB",
+      "record": "02_Video-Projects/030_Apophis-Closer-Than-Our-Satellites/05_Music/owb-standalone-shorts_score_bed_v01_plan.json",
+      "sha256": "a0e28e9851a46f400ba0c6415873222bf63bb8e22fbf70f9e2e2052e0da79480",
+      "prompt": "Instrumental bed for Orbit With Ben standalone space Shorts (about 20-28 s each, eight Shorts: Mercury, Neptune, ISS sunrises, Uranus, shooting stars, Titan, Pluto's heart, Voyager 1). Mood: bright curiosity and wonder, a quick 'huh, I didn't know that' feel, never dread. A soft plucked or mallet arpeggio over warm synth pads and a gentle low pulse from the first second, so any 20 s slice works on its own; even level throughout with no long intro, no build-up and no ending, loopable. Sits under a British narrator: mid-range kept clear, nothing louder than the voice.\nPace: 84-96 BPM, a light steady pulse.\nNOT: no big drums, no risers, no hits or drops, no vocals or choir, no comedy sting, no trailer brass, no EDM. It must NOT sound like any earlier Orbit bed: not the slow Saturn rings strings, not the Sun-brighter warm swell, not the Venus drone, not the light-speed pulse, not the Mars robot score, not the nearest-star piano, not the Earth-spin ambient."
+    },
+    {
+      "channel": "OWB",
+      "record": "02_Video-Projects/031_What-Happens-When-Earths-Magnetic-Field-Flips/05_Music/MUSIC_BRIEF_v01.md",
+      "sha256": "e7c68ab56563d1e2b70f992ff1f849ac22a698c9063aae0aaccf006ee92a79c6",
+      "prompt": "# 031 Score Bed Brief (`magnetic_field_flip_score_bed_v01.mp3`)\n\n- **Film:** `031_What-Happens-When-Earths-Magnetic-Field-Flips`\n- **Duration:** `570.78 s` (`568.28 s` VO + `2.50 s` post-VO hold)\n- **Pace:** `Pace: 66-74 BPM` (synthesised at `72.0 BPM`)\n- **Spend:** `\u00a30` (local deterministic synthesis via `_build_031_score_bed_v01.py`)\n- **Prompt / Exclusions:** Warm cinematic space-science score for 031 What Happens When Earth's Magnetic Field Flips. Wonder, not dread. Chapter-shaped across six sections: warm geomagnetic drone under theFrozen Record, light rhythmic outer-core dynamo pulse under Two Thousand Miles Down and The Dent Over the Atlantic, reflective ancient shimmer for Forty-Two Thousand Years Ago (Laschamp), protective steady lift for Why the Air Stays Put, and expansive auroral wonder resolution for A Sky Full of Curtains. Pace: 66-74 BPM (72 BPM steady pulse matched to Ben's calm British narration). Must NOT sound like jupiter-music.mp3, 023/024/025 beds, 026 Venus, 027 Moon, 028 Mars, 029 Speed of Light, 030 Parker Solar Probe, 032 Titan, or 034 Magnetar, and NOT horror, dread, or heavy percussion.\n"
+    },
+    {
+      "channel": "OWB",
+      "record": "02_Video-Projects/031_What-Happens-When-Earths-Magnetic-Field-Flips/05_Music/magnetic_field_flip_score_bed_v01_plan.json",
+      "sha256": "8c58700cef99c569e6229794cbcfdda3f0f8f0728c8fe881c85ef5c3bbad4408",
+      "prompt": "Warm cinematic space-science score for 031 What Happens When Earth's Magnetic Field Flips. Wonder, not dread. Chapter-shaped across six sections: warm geomagnetic drone under theFrozen Record, light rhythmic outer-core dynamo pulse under Two Thousand Miles Down and The Dent Over the Atlantic, reflective ancient shimmer for Forty-Two Thousand Years Ago (Laschamp), protective steady lift for Why the Air Stays Put, and expansive auroral wonder resolution for A Sky Full of Curtains. Pace: 66-74 BPM (72 BPM steady pulse matched to Ben's calm British narration). Must NOT sound like jupiter-music.mp3, 023/024/025 beds, 026 Venus, 027 Moon, 028 Mars, 029 Speed of Light, 030 Parker Solar Probe, 032 Titan, or 034 Magnetar, and NOT horror, dread, or heavy percussion."
+    },
+    {
+      "channel": "OWB",
+      "record": "02_Video-Projects/032_What-Would-Happen-If-You-Landed-On-Titan/05_Music/MUSIC_BRIEF_v01.md",
+      "sha256": "46a4aefc3d9d60b21a997b797af0279326789d4ac2532ff4d5b5b0ea244ffc07",
+      "prompt": "# Music Brief v01 \u2014 032 What Would Happen If You Landed on Titan?\n\n- **Episode:** `032_What-Would-Happen-If-You-Landed-On-Titan` (`Real Worlds` series: Saturn's Moon Titan)\n- **VO Master:** `02_Voiceover/titan_landing_vo_v02b.wav` (`582.440 s`, `-20.0 LUFS` integrated, `4.8 LU` LRA, `-3.4 dBFS` true peak; SHA-256 `55232eebb76b68639eee0681316a9e90443e36bf42892ba99c9a98735301abc5`, locked under Chief h31 / J1294)\n- **Word Timings:** `02_Voiceover/stt/titan_landing_vo_v02b/stt_raw.json` (last spoken word ends at `582.380 s`)\n- **Target Score Runtime:** `585.44 s` (`582.44 s` VO master + `3.00 s` post-word hold, with `2.50 s` full-level hold `582.38\u2013584.88 s` and `10.00 s` smooth tail fade over `575.44\u2013585.44 s`; `_build_titan_score_bed_v01.py` also accepts `--duration` if chapter-card holds extend the timeline)\n- **Target Output Stem:** `05_Music/titan_score_bed_v01.mp3` + `05_Music/titan_score_bed_v01_plan.json`\n- **Spend:** \u00a30.00 (chapter-shaped stereo synthesis)\n- **Gate:** `python3 scripts/music_gate.py 02_Video-Projects/032_What-Would-Happen-If-You-Landed-On-Titan --bed /Volumes/data/studio-live/orbit-with-ben/02_Video-Projects/032_What-Would-Happen-If-You-Landed-On-Titan/05_Music/titan_score_bed_v01.mp3`\n\n---\n\n## 1. Prompt (`Pace:` and `NOT:` Mandatory Lines)\n\n```text\nGolden-haze hydrocarbon world documentary score for Saturn's moon Titan, Huygens, Kraken Mare, and Dragonfly, alternating between dense amber atmospheric wonder (\"awe\": warm C-minor / E-flat Lydian brass-pad swells, resonant low cello pedal, and shimmering high bell-flute harmonics) and crisp planetary-physics discovery (\"explain\": F-Dorian muted mallet arpeggios, warm upright piano intervals, and gentle sub-bass pulse). Subtle harmonic lift at Chapter 5 (\"Would It Explode?\" at 389.76 s) and Chapter 6 (\"Wings for Titan\" at 474.94 s), holding full after the final word at 582.38 s before a smooth fade.\nPace: 68-78 BPM, calm measured pulse matched to British narration, changing texture across chapter cards without heavy percussion.\nNOT: Do not sound like 013 Moon Leaving quiet lunar pads, 020 Jupiter gas-giant swell, 021 Saturn Rings golden ring-plane pads, 022 Sun Brighter warm solar drone, 023/024/025 shared ambient track (023 Venus lost-twin underscore, 024 Light Speed forward relativistic pulse, 025 Mars Robot cold dusty red plains), 026 Nearest Star deep-space night-sky pad, 027 Earth Stopped Spinning rotational pulse, 028 Star Coming Toward Us (Gliese 710) interstellar ambient, 029 Betelgeuse D-minor supergiant ambient, 030 Apophis asteroid flyby tension, 031 Earth Magnetic Field core dynamo pulse, 033 21-Year Winters (Uranus) bowed vibraphone and glass harmonica, or 034 Pluto Frozen Heart F#-minor bowed glass marimba and concert harp. No drums, no trailer booms, no synthwave beats, no vocals.\n```\n\n---\n\n## 2. Chapter Mood & Crossfade Map (`2.5 s` Crossfades Across Chapter Boundaries)\n\n| Chapter | Rows | VO Span (s) | Mood | Tempo | Musical Texture & Narrative Arc |\n|---|---|---:|---|---:|---|\n| **Ch 0 (`Open`)** | `R01\u2013R06` | `0.16\u201350.44` | **`awe`** | `70.6 BPM` | Deep C-minor / E-flat Lydian amber haze drone and bell-flute overtones as Cassini peers through Titan's golden nitrogen-methane sky (`1.47 bar`, `\u2212179 \u00b0C`). |\n| **Ch 1 (*A Moon With a Sky*)** | `R07\u2013R14` | `51.26\u2013136.68` | **`explain`** | `70.6 BPM` | `2.5 s` crossfade at `50.85 s`: warm F-Dorian mallet arpeggios and upright piano intervals for Huygens (1655), Kuiper's 1944 methane spectrum, and Voyager 1's 1980 orange haze flyby. |\n| **Ch 2 (*The Huygens Landing*)** | `R15\u2013R24` | `137.56\u2013245.10` | **`awe`** | `70.6 BPM` | `2.5 s` crossfade at `137.12 s`: suspended low cello pedal and crystalline harmonic swells for the 14 January 2005 Huygens descent (`147 min`), branching river channels, and rounded water-ice pebbles at `\u2212179 \u00b0C`. |\n| **Ch 3 (*Standing on Titan*)** | `R25\u2013R30` | `246.00\u2013324.44` | **`explain`** | `70.6 BPM` | `2.5 s` crossfade at `245.55 s`: measured rhythmic mallet figures for `95% N\u2082 / 5% CH\u2084`, `4\u00d7` air density, `1/7` gravity, and slow-motion `9.5 mm` methane raindrops falling at `1.6 m/s`. |\n| **Ch 4 (*Seas of Natural Gas*)** | `R31\u2013R36` | `325.32\u2013388.92` | **`awe`** | `70.6 BPM` | `2.5 s` crossfade at `324.88 s`: deep sub-bass hydrocarbon sea swell and wide stereo strings for Kraken Mare (`400,000 km\u00b2`), Ligeia Mare (`160 m` deep), and the subsurface water-ammonia ocean (`55\u201380 km` crust). |\n| **Ch 5 (*Would It Explode?*)** | `R37\u2013R44` | `389.76\u2013474.10` | **`explain`** | `70.6 BPM` | `2.5 s` crossfade at `389.34 s`: focused harmonic curiosity under the combustion twist (`21% O\u2082` on Earth vs `0% O\u2082` on Titan \u2014 why a match or rocket engine cannot ignite Titan's sky). |\n| **Ch 6 (*Wings for Titan*) + Hold** | `R45\u2013R52` | `474.94\u2013582.38` | **`awe`** | `70.6 BPM` | `2.5 s` crossfade at `474.52 s`: buoyant E-flat Lydian lift for Dragonfly (`28\u00d7` easier flight, `8 rotors`, `July 2028` launch, `Late 2034` Selk Crater arrival) and the Uranus `21-year winter` hand-off (`567.66\u2013585.44 s`). |\n"
+    },
+    {
+      "channel": "OWB",
+      "record": "02_Video-Projects/032_What-Would-Happen-If-You-Landed-On-Titan/05_Music/titan_score_bed_v01_plan.json",
+      "sha256": "4538e423c2eb600b59ab168d365faa71f78aa036dd41a752249f4ebe1d030932",
+      "prompt": "Golden-haze hydrocarbon world documentary score for Saturn's moon Titan, Huygens, Kraken Mare, and Dragonfly, alternating between dense amber atmospheric wonder (\"awe\": warm C-minor / E-flat Lydian brass-pad swells, resonant low cello pedal, and shimmering high bell-flute harmonics) and crisp planetary-physics discovery (\"explain\": F-Dorian muted mallet arpeggios, warm upright piano intervals, and gentle sub-bass pulse). Subtle harmonic lift at Chapter 5 (\"Would It Explode?\" at 389.76 s) and Chapter 6 (\"Wings for Titan\" at 474.94 s), holding full after the final word at 582.38 s before a smooth fade.\nPace: 68-78 BPM, calm measured pulse matched to British narration, changing texture across chapter cards without heavy percussion.\nNOT: Do not sound like 013 Moon Leaving quiet lunar pads, 020 Jupiter gas-giant swell, 021 Saturn Rings golden ring-plane pads, 022 Sun Brighter warm solar drone, 023/024/025 shared ambient track (023 Venus lost-twin underscore, 024 Light Speed forward relativistic pulse, 025 Mars Robot cold dusty red plains), 026 Nearest Star deep-space night-sky pad, 027 Earth Stopped Spinning rotational pulse, 028 Star Coming Toward Us (Gliese 710) interstellar ambient, 029 Betelgeuse D-minor supergiant ambient, 030 Apophis asteroid flyby tension, 031 Earth Magnetic Field core dynamo pulse, 033 21-Year Winters (Uranus) bowed vibraphone and glass harmonica, or 034 Pluto Frozen Heart F#-minor bowed glass marimba and concert harp. No drums, no trailer booms, no synthwave beats, no vocals."
+    },
+    {
+      "channel": "OWB",
+      "record": "02_Video-Projects/033_Why-This-Planet-Has-21-Year-Winters/05_Music/MUSIC_BRIEF_v01.md",
+      "sha256": "ae73063738398bad5b1ee090f2fc3da96201ac5253ad14004337150dc4f9d092",
+      "prompt": "# Music Brief v01 \u2014 033 Why This Planet Has 21-Year Winters (Uranus)\n\n- **Episode:** `033_Why-This-Planet-Has-21-Year-Winters`\n- **VO Master:** `02_Voiceover/uranus_vo_v01.wav` (`611.40 s`, accepted `KEEP` in `jobs/reviews/J2164/REVIEW.md`)\n- **Target Music Runtime:** `629.40 s` (`10:29.40` \u2014 full `611.40 s` VO + `18.00 s` end-screen hold; music holds at full bed level `2.5 s` past the last word at `611.324 s` and fades cleanly over `626.40\u2013629.40 s`)\n- **Target Output Stem (at assembly stage):** `05_Music/uranus_score_bed_v01.mp3` + `05_Music/uranus_score_bed_v01_plan.json`\n- **Generator:** `python3 04_Audio/tools/generate_music_bed.py` (API only; **not run in `J2165`**, \u00a30 spent in this shot-list job)\n- **Gate:** `python3 scripts/music_gate.py 02_Video-Projects/033_Why-This-Planet-Has-21-Year-Winters --bed 05_Music/uranus_score_bed_v01.mp3 --video <cut.mp4>`\n\n---\n\n## 1. Exact API Prompt (`Pace:` and `NOT:` Mandatory Lines)\n\n```text\nCrystalline, weightless space-documentary score for Uranus and its icy moon Miranda, alternating between suspended polar-night wonder (\"awe\": glassy bowed vibraphone, celesta overtones, airy choir pad, and deep sub-bass horizon drone) and clean, inquisitive orbital mechanics (\"explain\": soft felt-piano ostinato, delicate pizzicato strings, and warm analog marimba pulse). Subtle lift at the 2007 equinox storm awakening and a slow, floating resolution for the 10-minute low-gravity cliff drop on Miranda.\nPace: 66-76 BPM, calm measured pulse matched to British narration, lifting gently at chapter transitions without heavy percussion.\nNOT: Do not sound like 021/022 solar brass drones, 023/024/025 shared ambient track, 026 Venus metallic industrial dread, 027 Mars dusty desert cello, 028 Titan sub-aquatic methane sonar, 029 Betelgeuse orchestral doom brass, 030 Moon clockwork lute, 031 Mercury/Sun searing high-tension distortion, or 032 Saturn cathedral organ and choral rings. No drums, no trailer booms, no synthwave beats, no vocals.\n```\n\n---\n\n## 2. Chapter Mood & Crossfade Map (`2.5 s` Crossfades Across `0.70 s` Chapter Breaths)\n\n| Chapter | Audio Span (s) | Mood | Tempo | Texture & Narrative Role |\n|---|---|---|---:|---|\n| **Ch 0 (`Open`)** | `0.00\u201357.36` | **`awe`** | `68 BPM` | Glassy bowed vibraphone, high celesta harmonics, and deep contrabass pad as the Sun sinks into a 21-year polar winter night (`97.77\u00b0` tilt, `\u2212224.2 \u00b0C`). |\n| **Ch 1 (*The Star That Moved*)** | `58.06\u2013154.38` | **`explain`** | `72 BPM` | Crisp felt-piano and pizzicato cello pulse for Herschel's 13 March 1781 discovery, Bode's naming, `51,118 km` diameter (`4\u00d7` Earth), and `19 AU` (`2 h 40 min` sunlight, `84-year` orbit). |\n| **Ch 2 (*The World Knocked Sideways*)** | `155.08\u2013265.24` | **`awe`** | `68 BPM` | Shimmering string harmonics and bell tones as star `SAO 158687` blinks 13 vertical rings into view (`10 March 1977`), 28 literary moons, `17-hour` retrograde day, and the 21-year polar night. |\n| **Ch 3 (*Six Hours at the Ice Giant*)** | `265.94\u2013355.94` | **`explain`** | `74 BPM` | Warm analog marimba-synth arpeggio and muted horn pad for Voyager 2's 24 January 1986 six-hour flyby (`81,500 km`), `2.3%` methane blue-green reflection, and the `49 K` (`\u2212224.2 \u00b0C`) cold paradox vs Neptune (`> 30 AU`). |\n| **Ch 4 (*The Corkscrew Magnet*)** | `356.64\u2013444.00` | **`awe`** | `76 BPM` | Dynamic lift at the `\"Wrong.\"` midpoint twist (`356.76 s`): swirling polychordal synth pads and helical low strings for the December 2007 equinox storms (`900 km/h` / `560 mph`) and `58.6\u00b0` (`\u2248 60\u00b0`) lopsided corkscrew magnetosphere. |\n| **Ch 5 (*Why You Can't Land on Ice*)** | `444.70\u2013513.90` | **`explain`** | `70 BPM` | Focused, tense low-register pulse descending into the `\u2265 80%` hot dense fluid mantle (`H\u2082O \u00b7 CH\u2084 \u00b7 NH\u2083`) and `4,982 \u00b0C` (`9,000 \u00b0F`) core (`> 5,000 \u00b0C` hotter than the clouds). |\n| **Ch 6 (*The Ten-Minute Cliff on Miranda*) + Hold** | `514.60\u2013629.40` | **`awe`** | `66 BPM` | Weightless glass-harmonica and wide ambient string choir for Gerard Kuiper's 1948 discovery of Miranda (`\u2248 500 km`, `1/7` Moon), canyons `12\u00d7` Grand Canyon, the `10-minute` cliff drop, 2022/2024 return plans, and the bridge to Pluto's nitrogen-ice heart (`611.40\u2013629.40 s` hold + `3.0 s` fade). |\n"
+    },
+    {
+      "channel": "OWB",
+      "record": "02_Video-Projects/033_Why-This-Planet-Has-21-Year-Winters/05_Music/uranus_score_bed_v01_plan.json",
+      "sha256": "6c323ad7eda2f7605ea918a754c1028100e1bca4288b4f79e78d1584b742f1c6",
+      "prompt": "Crystalline, weightless space-documentary score for Uranus and its icy moon Miranda, alternating between suspended polar-night wonder (\"awe\": glassy bowed vibraphone, celesta overtones, airy choir pad, and deep sub-bass horizon drone) and clean, inquisitive orbital mechanics (\"explain\": soft felt-piano ostinato, delicate pizzicato strings, and warm analog marimba pulse). Subtle lift at the 2007 equinox storm awakening and a slow, floating resolution for the 10-minute low-gravity cliff drop on Miranda.\nPace: 66-76 BPM, calm measured pulse matched to British narration, lifting gently at chapter transitions without heavy percussion.\nNOT: Do not sound like 021/022 solar brass drones, 023/024/025 shared ambient track, 026 Venus metallic industrial dread, 027 Mars dusty desert cello, 028 Titan sub-aquatic methane sonar, 029 Betelgeuse orchestral doom brass, 030 Moon clockwork lute, 031 Mercury/Sun searing high-tension distortion, or 032 Saturn cathedral organ and choral rings. No drums, no trailer booms, no synthwave beats, no vocals."
+    },
+    {
+      "channel": "OWB",
+      "record": "02_Video-Projects/034_Why-Plutos-Frozen-Heart-Has-Zero-Craters/05_Music/MUSIC_BRIEF_v01.md",
+      "sha256": "6c1c53203163c57c5fb4b22153b2228b6d32dcb90f5d14037db63cc727615818",
+      "prompt": "# Music Brief v01 \u2014 034 Why Pluto's Frozen Heart Has Zero Craters (Pluto, `J2367` Repaired)\n\n- **Episode:** `034_Why-Plutos-Frozen-Heart-Has-Zero-Craters` (`Real Worlds` series: Pluto & Charon)\n- **VO Master:** `02_Voiceover/pluto_frozen_heart_vo_v03.wav` (`616.160 s` raw VO audio, unedited; `-19.9 LUFS` integrated, `-23.0 dB` mean, `-3.7 dBTP` true peak; SHA-256 `2be8030b6c42b673530351014c71bca1a6c31a10af9746539bb2a1ce7dcf7685`, accepted full VO PASS in `jobs/reviews/J2352/REVIEW.md`)\n- **Derived Offset Words File (`J2367` Chapter-Card Hold):** `02_Voiceover/stt/pluto_frozen_heart_vo_v03/stt_timeline_offset_v01.json` (`+12.78 s` cumulative timeline pause across the `6` `source=CARD` rows so every chapter card holds `2.50 s` total / `1.70 s` fully legible hold `>= 1.50 s`; shifted VO end = `628.94 s`, shifted last word end = `628.820 s`)\n- **Target Music Runtime:** `646.94 s` (`10:46.94` \u2014 `628.94 s` shifted VO timeline + `18.00 s` moving end-screen hold `R74`)\n- **Repaired Ending Envelope (`STUDIO_PLAYBOOK.md` \u00a77 & `docs/ORBIT_PLAYBOOK_LESSONS.md` \u00a72):**\n  - **Last spoken word ends:** `628.820 s` (*\"Celsius.\"* \u2014 raw `616.040 s` + `12.78 s` cumulative card offset)\n  - **Post-word full-level hold (`2\u20133 s` rule):** **`2.50 s` hold** at full bed level (`628.820\u2013631.32 s`), then steady nonzero underscore under the moving end-screen canvas (`631.32\u2013636.94 s`).\n  - **Music fade (`~10 s` rule):** **`10.00 s` smooth linear/cosine fade to silence** over **`636.94\u2013646.94 s`**, keeping the music bed nonzero throughout the entire moving end hold.\n  - **Final picture fade (`2 s` rule):** **`2.00 s` picture fade to black** over **`644.94\u2013646.94 s`**.\n- **Target Output Stem (at assembly stage):** `05_Music/pluto_score_bed_v01.mp3` + `05_Music/pluto_score_bed_v01_plan.json`\n- **Generator:** `python3 04_Audio/tools/generate_music_bed.py` (API only; **not run in `J2353`/`J2361`/`J2367`**, \u00a30 / 0 credits spent in this shot-list job)\n- **Gate:** `python3 scripts/music_gate.py 02_Video-Projects/034_Why-Plutos-Frozen-Heart-Has-Zero-Craters --bed 05_Music/pluto_score_bed_v01.mp3 --video <cut.mp4>`\n\n---\n\n## 1. Exact API Prompt (`Pace:` and `NOT:` Mandatory Lines Verified Against Actual `003`\u2013`033` Briefs)\n\n```text\nSub-zero Kuiper Belt space-documentary score for Pluto, Charon, and Sputnik Planitia, alternating between vast twilight horizon wonder (\"awe\": warm bowed glass marimba, high crystalline celesta harmonics, solo muted French horn, and deep velvety contrabass pad) and clean, curious astronomical discovery (\"explain\": delicate plucked concert harp, soft pizzicato violas, and warm analog Rhodes pulse). Gentle harmonic lift at the Chapter 4 midpoint twist (\"Wrong.\" at 377.40 s) as Sputnik Planitia's convecting nitrogen heart awakens, holding full past the final word at 628.82 s for 2.5 s before a smooth 10.0 s fade over 636.94-646.94 s.\nPace: 64-74 BPM, calm measured pulse matched to British narration, lifting gently at chapter transitions without heavy percussion.\nNOT: Do not sound like 013 Moon Leaving quiet lunar pads, 020 Jupiter gas-giant swell, 021 Saturn Rings golden ring-plane pads, 022 Sun Brighter warm solar drone, 023/024/025 shared ambient track (023 Venus lost-twin underscore, 024 Light Speed forward relativistic pulse, 025 Mars Robot cold dusty red plains), 026 Nearest Star deep-space night-sky pad, 027 Earth Stopped Spinning rotational pulse, 028 Star Coming Toward Us (Gliese 710) interstellar ambient, 029 Betelgeuse D-minor supergiant ambient, 030 Apophis asteroid flyby tension, 031 Earth Magnetic Field core dynamo pulse, 032 Landed on Titan sub-zero methane descent pad, or 033 21-Year Winters (Uranus) bowed vibraphone and glass harmonica. No drums, no trailer booms, no synthwave beats, no vocals.\n```\n\n---\n\n## 2. Chapter Mood & Crossfade Map (`2.5 s` Crossfades Across Explicit `source=CARD` Rows, `2.50 s` Card Holds)\n\n| Chapter | Card Row (`2.50 s` Hold / `1.70 s` Legible) | Cumulative Offset | Audio Span (s) | Spoken Span (s) | Mood | Tempo | Texture & Narrative Role |\n|---|---|---:|---:|---:|---|---:|---|\n| **Ch 0 (`Open`)** | \u2014 | `+0.00 s` | `0.00\u201365.76` | `0.100\u201365.160` | **`awe`** | `66 BPM` | Bowed glass marimba, high celesta harmonics, and deep Kuiper Belt contrabass pad as New Horizons reveals the `1,000 km`, craterless nitrogen glacier of Sputnik Planitia at `\u2212232 \u00b0C`. |\n| **Ch 1 (*The Girl Who Named a World*)** | `R08` (`65.76\u201368.26`, `+2.22 s` pause) | `+2.22 s` | `65.76\u2013161.44` | `68.260\u2013160.840` | **`explain`** | `70 BPM` | `2.5 s` crossfade across `R08` (`0.60 s` breath after `65.160 s`, `0.40 s` xfade in, `1.70 s` legible hold, `0.40 s` xfade out): intimate plucked concert harp and warm pizzicato strings for Clyde Tombaugh's 18 February 1930 Flagstaff discovery, 11-year-old Venetia Burney naming Pluto in Oxford (`14 March 1930`), `2,377 km` diameter (`1/5` Earth), and `5.5-hour` (`39 AU`, `1/900`) twilight sunlight. |\n| **Ch 2 (*The Moon That Never Sets*)** | `R20` (`161.44\u2013163.94`, `+2.24 s` pause) | `+4.46 s` | `161.44\u2013265.60` | `163.940\u2013265.000` | **`awe`** | `66 BPM` | `2.5 s` crossfade across `R20` (`0.60 s` breath after `160.840 s`, `1.70 s` legible hold): suspended two-note horn pedal and shimmering string harmonics for the June 1978 Flagstaff discovery of Charon (`1,214 km`, `19,640 km` away \u2014 `20\u00d7` closer than our Moon) and `153-hour` (`6.4-day`) mutual tidal locking where Charon never rises or sets. |\n| **Ch 3 (*Nine Years to the Kuiper Belt*)** | `R33` (`265.60\u2013268.10`, `+2.22 s` pause) | `+6.68 s` | `265.60\u2013374.90` | `268.100\u2013374.300` | **`explain`** | `74 BPM` | `2.5 s` crossfade across `R33` (`0.60 s` breath after `265.000 s`, `1.70 s` legible hold): forward-moving analog Rhodes arpeggio and light spiccato violas for New Horizons' `58,536 km/h` launch (`19 Jan 2006`), the `248-year` (`30\u201349.3 AU`) orbit (`1979\u20131999` inside Neptune), `+14,000 km/h` Jupiter assist (`28 Feb 2007`), and `15-month` (`1\u20132 kbps`) `6.25 GB` downlink. |\n| **Ch 4 (*The Glacier That Breathes*)** | `R45` (`374.90\u2013377.40`, `+2.20 s` pause) | `+8.88 s` | `374.90\u2013460.54` | `377.400\u2013459.940` | **`awe`** | `72 BPM` | `2.5 s` crossfade across `R45` (`0.60 s` breath after `374.300 s`, `1.70 s` legible hold): dynamic harmonic lift at the `\"Wrong.\"` midpoint twist (`377.400 s`, `59.8%` runtime) with warm polychordal string swells and slow breathing bass movement for Sputnik Planitia's city-sized solid nitrogen convection cells, `2\u20133 km` mountains, `600 km` valleys, and `6%` gravity haze. |\n| **Ch 5 (*Where Water Is Bedrock*)** | `R54` (`460.54\u2013463.04`, `+2.20 s` pause) | `+11.08 s` | `460.54\u2013545.34` | `463.040\u2013544.740` | **`explain`** | `68 BPM` | `2.5 s` crossfade across `R54` (`0.60 s` breath after `459.940 s`, `1.70 s` legible hold): crystalline low-register piano and sub-surface pulse for rock-hard `\u2212226 to \u2212240 \u00b0C` water-ice mountains, Alan Stern's `5 August 2026` discovery of basal liquid nitrogen rising through northern cracks (`~13 microbars`), deep internal water-ice ocean hints, and the preserved `v03` Ch 5 pickup (`539.260\u2013544.740 s`). |\n| **Ch 6 (*Beyond the Frozen Heart*) + Hold (`R74`)** | `R64` (`545.34\u2013547.84`, `+1.70 s` pause) | `+12.78 s` | `545.34\u2013646.94` | `547.840\u2013628.820` | **`awe`** | `64 BPM` | `2.5 s` crossfade across `R64` (`0.60 s` breath after `544.740 s`, `1.70 s` legible hold): expansive, weightless blue-haze string choir and muted horn farewell for the `200,000 km` crescent departure portrait, the `1 January 2019` Arrokoth flyby (`6.4B km`, `35 km` long), `60 AU` milestone (`1 Oct 2024`), the preserved `v05_request` Real Worlds bridge to Triton (`\u2212235 \u00b0C` geysers, `609.900\u2013628.820 s`), and `R74` (`628.94\u2013646.94 s`: **`2.5 s` full-level hold** `628.820\u2013631.32 s`, nonzero underscore through the hold, **`10.0 s` music fade** `636.94\u2013646.94 s`, **`2.0 s` picture fade** `644.94\u2013646.94 s`). |\n"
+    },
+    {
+      "channel": "OWB",
+      "record": "02_Video-Projects/034_Why-Plutos-Frozen-Heart-Has-Zero-Craters/05_Music/pluto_score_bed_v01_plan.json",
+      "sha256": "3e671007197e740de44ab2ee5bf2a1a428e1dd612cf4d5bf4a1098a115f98c8a",
+      "prompt": "Sub-zero Kuiper Belt space-documentary score for Pluto, Charon, and Sputnik Planitia, alternating between vast twilight horizon wonder (\"awe\": warm bowed glass marimba, high crystalline celesta harmonics, solo muted French horn, and deep velvety contrabass pad) and clean, curious astronomical discovery (\"explain\": delicate plucked concert harp, soft pizzicato violas, and warm analog Rhodes pulse). Gentle harmonic lift at the Chapter 4 midpoint twist (\"Wrong.\" at 377.40 s) as Sputnik Planitia's convecting nitrogen heart awakens, holding full past the final word at 628.82 s for 2.5 s before a smooth 10.0 s fade over 636.94-646.94 s.\nPace: 64-74 BPM, calm measured pulse matched to British narration, lifting gently at chapter transitions without heavy percussion.\nNOT: Do not sound like 013 Moon Leaving quiet lunar pads, 020 Jupiter gas-giant swell, 021 Saturn Rings golden ring-plane pads, 022 Sun Brighter warm solar drone, 023/024/025 shared ambient track (023 Venus lost-twin underscore, 024 Light Speed forward relativistic pulse, 025 Mars Robot cold dusty red plains), 026 Nearest Star deep-space night-sky pad, 027 Earth Stopped Spinning rotational pulse, 028 Star Coming Toward Us (Gliese 710) interstellar ambient, 029 Betelgeuse D-minor supergiant ambient, 030 Apophis asteroid flyby tension, 031 Earth Magnetic Field core dynamo pulse, 032 Landed on Titan sub-zero methane descent pad, or 033 21-Year Winters (Uranus) bowed vibraphone and glass harmonica. No drums, no trailer booms, no synthwave beats, no vocals."
+    },
+    {
+      "channel": "OWB",
+      "record": "02_Video-Projects/064_Every-Planet-Explained-In-10-Minutes/05_Music/MUSIC_BRIEF_v01.md",
+      "sha256": "5e0b7be197edff1743d2a022bab6d03d68cd102b8e860401c36054928354e5a3",
+      "prompt": "# Music Brief v01 \u2014 `OWB:064` Every Planet Explained in 10 Minutes (Mercury to Neptune)\n\n- **Episode:** `064_Every-Planet-Explained-In-10-Minutes` (`OWB:064`)\n- **Script Master:** `01_Script/every_planet_explained_script_master_v01.md` (SHA-256 `c9945afa744db370a1601e96395e8add391cf45439c5ee16a624d342e7902aae`, `1,290` spoken words / `8,161` spoken characters)\n- **Target Music Runtime:** Full locked VO duration + `18.0 s` end-screen hold (`~595\u2013605 s`), holding at full bed level `2.5 s` past the final spoken word and fading over the last `3.0 s`\n- **Target Output Stem (in `J3022`/`J3023`):** `05_Music/every_planet_score_bed_v01.mp3` + `05_Music/every_planet_score_bed_v01_plan.json`\n- **Gate:** `python3 scripts/music_gate.py 02_Video-Projects/064_Every-Planet-Explained-In-10-Minutes --bed 05_Music/every_planet_score_bed_v01.mp3 --video <cut.mp4>`\n\n---\n\n## 1. Resolution of Concept-Sheet Music Conflict (`J3020` Requirement)\n\n- **Conflict in `TOPIC_GO_NO_GO_SHEET.md` \u00a75.1:** The concept sheet table mentioned *\"shelf music bed\"*, which would violate `studio/RULES.md` Lesson 7 (*\"every film has its own score bed, at a pace that fits it ... it doesn't sound like another film's bed, even trimmed or re-encoded\"*) and fail `scripts/music_gate.py`'s `reused` check (`similarity >= 0.80` against `02_Video-Projects/*/05_Music/*`).\n- **Resolution (\u00a30 cash, 0 Flow/Vertex credits):** `OWB:064` **never reuses** any shelf music bed from `020`\u2013`034`. Instead, just like `032` (`_build_titan_score_bed_v01.py`), `033` (`_build_033_score_bed_v01.py`), and `034` (`_build_pluto_score_bed_v01.py`), `OWB:064` uses its own dedicated, film-specific chapter-shaped score bed (`05_Music/every_planet_score_bed_v01.mp3` + `every_planet_score_bed_v01_plan.json`) synthesised in Python/NumPy (`_build_064_score_bed_v01.py`) at **\u00a30.00 spend** (or generated as a fresh single bed if Chief specifically authorises ElevenLabs music credit). It alternates `awe` and `explain` textures across the 8 planetary chapters with `2.5 s` crossfades at chapter cards, zero gaps `> 6.0 s`, `\u2265 10 LU` below VO during speech (`sfx_kit.py level`), and verified `similarity < 0.50` against every other film's `05_Music` stem.\n\n---\n\n## 2. Exact Music Prompt (`Pace:` and `NOT:` Mandatory Lines)\n\n```text\nGrand outward solar-system voyage score for Every Planet Explained in 10 Minutes (Mercury to Neptune), alternating between sunlit inner-planet curiosity (\"explain\": warm felt-piano ostinato, crisp pizzicato strings, and gentle marimba-synth pulse for orbital resonances, core cutaways, and spacecraft probes) and deep outer-system wonder (\"awe\": wide harmonic string pads, glassy celesta overtones, resonant brass swells, and deep sub-bass planetary horizon drones). Smooth 2.5-second crossfades at each planet transition from 0.4 AU Mercury out to 30 AU Neptune, lifting at the Jupiter \"no solid surface\" midpoint twist and resolving into a weightless Kuiper-belt horizon hold.\nPace: 68-76 BPM, calm measured pulse matched to British narration, shifting cleanly between explain and awe chapters without heavy percussion.\nNOT: Do not sound like 020/023/024/025 shared Jupiter ambient track, 021/022 solar brass drones, 026 Proxima Centauri deep-space pulse, 027 Earth spin clockwork strings, 028 Gliese 710 tension drone, 029 Betelgeuse orchestral doom brass, 031 Earth magnetic-flip sub-bass pulse, 032 Titan sub-aquatic methane sonar, 033 Uranus bowed vibraphone/glass harmonica solo bed, or 034 Pluto frozen-heart celesta bed. No vocals, no lyrics, no drums, no trap beats, no trailer booms, no comedy stings.\n```\n\n---\n\n## 3. Eight-Planet Chapter Mood & Crossfade Map (`2.5 s` Crossfades at Chapter Cards)\n\n| # | Planet / Section | Est. Window (s) | Mood | Target Tempo | Musical Texture & Narrative Role |\n|---:|---|---|---|---:|---|\n| 1 | **Mercury** (Cold Open) | `0\u201365 s` | **`awe` \u2192 `explain`** | `70 BPM` | Stark high-harmonic shimmer over warm contrabass pedal for 430 \u00b0C sunlight vs \u2212180 \u00b0C polar shadow, settling into a clean 3:2 polyrhythmic felt-piano pulse for Colombo's resonance and the 85% iron core. |\n| 2 | **Venus** (*The Backwards Furnace*) | `65\u2013133 s` | **`awe`** | `68 BPM` | Dense, warm low-cello and amber analog pad swells under the 464 \u00b0C / 92-bar greenhouse and Venera 13's 127-minute survival. |\n| 3 | **Earth** (*The Shielded Ocean World*) + Subscribe Beat | `133\u2013204 s` | **`explain`** | `72 BPM` | Clear, forward-moving pizzicato strings and soft Rhodes harmonic pulse for Earth's 1,670 km/h spin, 3,000-km liquid-iron geodynamo, and 183 magnetic reversals. |\n| 4 | **Mars** (*The Frozen Robot Desert*) | `204\u2013276 s` | **`awe`** | `69 BPM` | Sparse, wide acoustic-harmonic fifths and dusty low strings for Gale Crater, Olympus Mons (21.3 km), Opportunity's 5,111 sols, and Ingenuity's 72 flights. |\n| 5 | **Jupiter** (*The Ocean of Metallic Hydrogen*) | `276\u2013353 s` | **`explain` \u2192 `awe`** | `75 BPM` | Deep, majestic low-register pulse lifting at the midpoint twist (*\"Case closed? Wrong \u2014 there is no solid surface\"*) as the Galileo probe plunges 153 km toward the metallic hydrogen dynamo. |\n| 6 | **Saturn** (*Disappearing Rings and the Hexagon Storm*) | `353\u2013427 s` | **`awe`** | `70 BPM` | Shimmering bell harmonics and wide choral-pad chords for the 282,000-km ice rings (10 m thick) and the golden 30,000-km north-pole hexagon. |\n| 7 | **Uranus** (*Knocked Sideways Into 21-Year Winters*) | `427\u2013496 s` | **`explain`** | `71 BPM` | Cool, crystalline marimba-synth arpeggio and suspended sixths for Herschel's 1781 discovery, the 97.77\u00b0 sideways tilt, and the \u2212224.2 \u00b0C atmosphere. |\n| 8 | **Neptune** (*Supersonic Winds at the Edge*) + `18 s` End Hold | `496\u2013592 s` | **`awe`** | `74 \u2192 68 BPM` | Urgent, sweeping high-altitude wind-pad motion for Le Verrier & Galle's 1846 mathematical discovery and >2,000 km/h methane jets, resolving into a calm, expansive Kuiper-belt horizon hold (`18 s` past the final word) for the `034` Pluto hand-off and end screen. |\n"
+    },
+    {
+      "channel": "OWB",
+      "record": "02_Video-Projects/064_Every-Planet-Explained-In-10-Minutes/05_Music/MUSIC_BRIEF_v03.md",
+      "sha256": "3e9e038c42d3f8efd9d0637ebaf69996324295d105053920f0e184efe79a9891",
+      "prompt": "# Music Brief v03 \u2014 `OWB:064` Every Planet Explained in 10 Minutes (Mercury to Neptune)\n\n- **Episode:** `064_Every-Planet-Explained-In-10-Minutes` (`OWB:064`)\n- **Script Master:** `01_Script/every_planet_explained_script_master_v03.md` (SHA-256 `9d5cd3bd256652621441cece4f3ac250be32d0abb08fbadd12835e3684d4851f`, `1,257` spoken words / `8,189` spoken characters)\n- **Target Music Runtime:** Full locked VO duration + `18.0 s` end-screen hold (`~590.14 s` estimated; final duration must follow measured locked VO), holding at full bed level `2.5 s` past the final spoken word and fading over the last `3.0 s`\n- **Target Output Stem (in `J3022`/`J3023`):** `05_Music/every_planet_score_bed_v01.mp3` + `05_Music/every_planet_score_bed_v03_plan.json`\n- **Gate:** `python3 scripts/music_gate.py 02_Video-Projects/064_Every-Planet-Explained-In-10-Minutes --bed 05_Music/every_planet_score_bed_v01.mp3 --video <cut.mp4>`\n\n---\n\n## 1. Resolution of Concept-Sheet Music Conflict (`J3020` Requirement)\n\n- **Conflict in `TOPIC_GO_NO_GO_SHEET.md` \u00a75.1:** The concept sheet table mentioned *\"shelf music bed\"*, which would violate `studio/RULES.md` Lesson 7 (*\"every film has its own score bed, at a pace that fits it ... it doesn't sound like another film's bed, even trimmed or re-encoded\"*) and fail `scripts/music_gate.py`'s `reused` check (`similarity >= 0.80` against `02_Video-Projects/*/05_Music/*`).\n- **Resolution (\u00a30 cash, 0 Flow/Vertex credits):** `OWB:064` **never reuses** any shelf music bed from `020`\u2013`034`. Instead, just like `032` (`_build_titan_score_bed_v01.py`), `033` (`_build_033_score_bed_v01.py`), and `034` (`_build_pluto_score_bed_v01.py`), `OWB:064` uses its own dedicated, film-specific chapter-shaped score bed (`05_Music/every_planet_score_bed_v01.mp3` + `every_planet_score_bed_v03_plan.json`) synthesised in Python/NumPy (`_build_064_score_bed_v01.py`) at **\u00a30.00 spend** (or generated as a fresh single bed if Chief specifically authorises ElevenLabs music credit). It alternates `awe` and `explain` textures across the 8 planetary chapters with `2.5 s` crossfades at chapter cards, zero gaps `> 6.0 s`, `\u2265 10 LU` below VO during speech (`sfx_kit.py level`), and verified `similarity < 0.50` against every other film's `05_Music` stem.\n\n---\n\n## 2. Exact Music Prompt (`Pace:` and `NOT:` Mandatory Lines)\n\n```text\nGrand outward solar-system voyage score for Every Planet Explained in 10 Minutes (Mercury to Neptune), alternating between sunlit inner-planet curiosity (\"explain\": warm felt-piano ostinato, crisp pizzicato strings, and gentle marimba-synth pulse for orbital resonances, core cutaways, and spacecraft probes) and deep outer-system wonder (\"awe\": wide harmonic string pads, glassy celesta overtones, resonant brass swells, and deep sub-bass planetary horizon drones). Smooth 2.5-second crossfades at each planet transition from 0.4 AU Mercury out to 30 AU Neptune, lifting at the Jupiter \"no solid surface\" midpoint twist and resolving into a weightless Kuiper-belt horizon hold.\nPace: 68-76 BPM, calm measured pulse matched to British narration, shifting cleanly between explain and awe chapters without heavy percussion.\nNOT: Do not sound like 020/023/024/025 shared Jupiter ambient track, 021/022 solar brass drones, 026 Proxima Centauri deep-space pulse, 027 Earth spin clockwork strings, 028 Gliese 710 tension drone, 029 Betelgeuse orchestral doom brass, 031 Earth magnetic-flip sub-bass pulse, 032 Titan sub-aquatic methane sonar, 033 Uranus bowed vibraphone/glass harmonica solo bed, or 034 Pluto frozen-heart celesta bed. No vocals, no lyrics, no drums, no trap beats, no trailer booms, no comedy stings.\n```\n\n---\n\n## 3. Eight-Planet Chapter Mood & Crossfade Map (`2.5 s` Crossfades at Chapter Cards)\n\n| # | Planet / Section | Est. Window (s) | Mood | Target Tempo | Musical Texture & Narrative Role |\n|---:|---|---|---|---:|---|\n| 1 | **Mercury** (Cold Open) | `0\u201372.29 s` | **`awe` \u2192 `explain`** | `70 BPM` | Stark high-harmonic shimmer over warm contrabass pedal for 430 \u00b0C sunlight vs \u2212180 \u00b0C polar shadow, settling into a clean 3:2 polyrhythmic felt-piano pulse for Colombo's resonance and the 85% iron core. |\n| 2 | **Venus** (*The Backwards Furnace*) | `72.29\u2013141.28 s` | **`awe`** | `68 BPM` | Dense, warm low-cello and amber analog pad swells under the 464 \u00b0C / 92-bar greenhouse and Venera 13's 127-minute survival. |\n| 3 | **Earth** (*The Shielded Ocean World*) + Subscribe Beat | `141.28\u2013213.57 s` | **`explain`** | `72 BPM` | Clear, forward-moving pizzicato strings and soft Rhodes harmonic pulse for Earth's 1,670 km/h equatorial surface speed and liquid-iron outer core beginning about 3,000 km down, and 183 magnetic reversals. |\n| 4 | **Mars** (*The Frozen Robot Desert*) | `213.57\u2013275.52 s` | **`awe`** | `69 BPM` | Sparse, wide acoustic-harmonic fifths and dusty low strings for Gale Crater, Olympus Mons (21.3 km), Opportunity's longevity, and Ingenuity's 72 flights. |\n| 5 | **Jupiter** (*The Ocean of Metallic Hydrogen*) | `275.52\u2013348.64 s` | **`explain` \u2192 `awe`** | `75 BPM` | Deep, majestic low-register pulse lifting at the midpoint twist (*\"Case closed? Wrong \u2014 there is no solid surface\"*) over a 58-minute Galileo data-return timeline; the far-deeper metallic hydrogen region is a separate explanation, never a probe destination. |\n| 6 | **Saturn** (*Disappearing Rings and the Hexagon Storm*) | `348.64\u2013426.31 s` | **`awe`** | `70 BPM` | Shimmering bell harmonics and wide choral-pad chords for the 282,000-km ice rings (10 m thick) and the golden 30,000-km north-pole hexagon. |\n| 7 | **Uranus** (*Knocked Sideways Into 21-Year Winters*) | `426.31\u2013495.29 s` | **`explain`** | `71 BPM` | Cool, crystalline marimba-synth arpeggio and suspended sixths for Herschel's 1781 discovery, the 97.77\u00b0 sideways tilt, and the \u2212224.2 \u00b0C atmosphere. |\n| 8 | **Neptune** (*Supersonic Winds at the Edge*) + `18 s` End Hold | `495.29\u2013590.14 s` | **`awe`** | `74 \u2192 68 BPM` | Urgent, sweeping high-altitude wind-pad motion for Le Verrier & Galle's 1846 mathematical discovery and >2,000 km/h methane jets, resolving into a calm, expansive Kuiper-belt horizon hold (`18 s` past the final word) for the `034` Pluto hand-off and end screen. |\n\nThis v03 brief supersedes v01 planning stamps only. v01 is preserved as history. No rendering or credits authorised by this correction job. Chapter timing source: `jobs/reviews/J3538/COUNTS_v03.json`.\n"
+    },
+    {
+      "channel": "OWB",
+      "record": "02_Video-Projects/064_Every-Planet-Explained-In-10-Minutes/05_Music/MUSIC_BRIEF_v04.md",
+      "sha256": "7533ed59ac096393d730f86466974e6adfa312e74cf47eafbac8db07b8898015",
+      "prompt": "# Music Brief v04 \u2014 `OWB:064` Every Planet Explained in 10 Minutes (Mercury to Neptune)\n\n- **Episode:** `064_Every-Planet-Explained-In-10-Minutes` (`OWB:064`)\n- **Script Master:** `01_Script/every_planet_explained_script_master_v04.md` (SHA-256 `556f3c8df68ee3cd1420ef03b8cedc04a7f0f79463d98ebf4d3d5e5753408db8`, `1,296` spoken words / `1,341` whitespace tokens / `8,471` spoken characters)\n- **Target Music Runtime:** Full locked VO duration + `18.0 s` end-screen hold (`~606.28 s` estimated; final duration must follow measured locked VO), holding at full bed level `2.5 s` past the final spoken word and fading over the last `3.0 s`\n- **Target Output Stem (in `J3022`/`J3023`):** `05_Music/every_planet_score_bed_v01.mp3` + `05_Music/every_planet_score_bed_v04_plan.json`\n- **Gate:** `python3 scripts/music_gate.py 02_Video-Projects/064_Every-Planet-Explained-In-10-Minutes --bed 05_Music/every_planet_score_bed_v01.mp3 --video <cut.mp4>`\n\n---\n\n## 1. Resolution of Concept-Sheet Music Conflict (`J3020` Requirement)\n\n- **Conflict in `TOPIC_GO_NO_GO_SHEET.md` \u00a75.1:** The concept sheet table mentioned *\"shelf music bed\"*, which would violate `studio/RULES.md` Lesson 7 (*\"every film has its own score bed, at a pace that fits it ... it doesn't sound like another film's bed, even trimmed or re-encoded\"*) and fail `scripts/music_gate.py`'s `reused` check (`similarity >= 0.80` against `02_Video-Projects/*/05_Music/*`).\n- **Resolution (\u00a30 cash, 0 Flow/Vertex credits):** `OWB:064` **never reuses** any shelf music bed from `020`\u2013`034`. Instead, just like `032` (`_build_titan_score_bed_v01.py`), `033` (`_build_033_score_bed_v01.py`), and `034` (`_build_pluto_score_bed_v01.py`), `OWB:064` uses its own dedicated, film-specific chapter-shaped score bed (`05_Music/every_planet_score_bed_v01.mp3` + `every_planet_score_bed_v04_plan.json`) synthesised in Python/NumPy (`_build_064_score_bed_v01.py`) at **\u00a30.00 spend** (or generated as a fresh single bed if Chief specifically authorises ElevenLabs music credit). It alternates `awe` and `explain` textures across the 8 planetary chapters with `2.5 s` crossfades at chapter cards, zero gaps `> 6.0 s`, `\u2265 10 LU` below VO during speech (`sfx_kit.py level`), and verified `similarity < 0.50` against every other film's `05_Music` stem.\n\n---\n\n## 2. Exact Music Prompt (`Pace:` and `NOT:` Mandatory Lines)\n\n```text\nGrand outward solar-system voyage score for Every Planet Explained in 10 Minutes (Mercury to Neptune), alternating between sunlit inner-planet curiosity (\"explain\": warm felt-piano ostinato, crisp pizzicato strings, and gentle marimba-synth pulse for orbital resonances, core cutaways, and spacecraft probes) and deep outer-system wonder (\"awe\": wide harmonic string pads, glassy celesta overtones, resonant brass swells, and deep sub-bass planetary horizon drones). Smooth 2.5-second crossfades at each planet transition from 0.4 AU Mercury out to 30 AU Neptune, lifting at the Jupiter \"no solid surface\" midpoint twist and resolving into a weightless Kuiper-belt horizon hold.\nPace: 68-76 BPM, calm measured pulse matched to British narration, shifting cleanly between explain and awe chapters without heavy percussion.\nNOT: Do not sound like 020/023/024/025 shared Jupiter ambient track, 021/022 solar brass drones, 026 Proxima Centauri deep-space pulse, 027 Earth spin clockwork strings, 028 Gliese 710 tension drone, 029 Betelgeuse orchestral doom brass, 031 Earth magnetic-flip sub-bass pulse, 032 Titan sub-aquatic methane sonar, 033 Uranus bowed vibraphone/glass harmonica solo bed, or 034 Pluto frozen-heart celesta bed. No vocals, no lyrics, no drums, no trap beats, no trailer booms, no comedy stings.\n```\n\n---\n\n## 3. Eight-Planet Chapter Mood & Crossfade Map (`2.5 s` Crossfades at Chapter Cards)\n\n| # | Planet / Section | Est. Window (s) | Mood | Target Tempo | Musical Texture & Narrative Role |\n|---:|---|---|---|---:|---|\n| 1 | **Mercury** (Cold Open) | `0\u201376.02 s` | **`awe` \u2192 `explain`** | `70 BPM` | Stark high-harmonic shimmer over warm contrabass pedal for 430 \u00b0C sunlight vs permanently shadowed polar craters and \u2212180 \u00b0C night, settling into a clean 3:2 polyrhythmic felt-piano pulse for Colombo's resonance and the 85% iron core. |\n| 2 | **Venus** (*The Backwards Furnace*) | `76.02\u2013143.34 s` | **`awe`** | `68 BPM` | Dense, warm low-cello and amber analog pad swells under the 464 \u00b0C / 92-bar greenhouse, Pioneer Venus's 100\u00d7 deuterium enrichment, and Venera 13's 127-minute survival. |\n| 3 | **Earth** (*The Shielded Ocean World*) + Subscribe Beat | `143.34\u2013216.47 s` | **`explain`** | `72 BPM` | Clear, forward-moving pizzicato strings and soft Rhodes harmonic pulse for Earth's 1,670 km/h equatorial surface speed, liquid-iron outer core beginning ~3,000 km down, 183 reversals, Gauss's 1830s measurements, and ESA's 2020 weakening report. |\n| 4 | **Mars** (*The Frozen Robot Desert*) | `216.47\u2013281.31 s` | **`awe`** | `69 BPM` | Sparse, wide acoustic-harmonic fifths and dusty low strings for Gale Crater, crustal magnetic traces, 6.36 mbar air, Olympus Mons (21.3 km above Martian datum), Opportunity's 90-Martian-day endurance, and Ingenuity's 72 flights. |\n| 5 | **Jupiter** (*The Ocean of Metallic Hydrogen*) | `281.31\u2013354.43 s` | **`explain` \u2192 `awe`** | `75 BPM` | Deep, majestic low-register pulse lifting at the midpoint twist (*\"Case closed? Wrong \u2014 there is no solid surface\"*) over a 58-minute Galileo data-return timeline; the far-deeper metallic hydrogen region is a separate explanation, never a probe destination. |\n| 6 | **Saturn** (*Disappearing Rings and the Hexagon Storm*) | `354.43\u2013437.90 s` | **`awe`** | `70 BPM` | Shimmering bell harmonics and wide choral-pad chords for the 282,000-km radial ring system (~10 m thick), 2017 Cassini dives, and the 30,000-km north-pole hexagon (2012\u20132016 colour change, possibly seasonal haze). |\n| 7 | **Uranus** (*Knocked Sideways Into 21-Year Winters*) | `437.90\u2013511.43 s` | **`explain`** | `71 BPM` | Cool, crystalline marimba-synth arpeggio and suspended sixths for Herschel's 1781 discovery, the 97.77\u00b0 sideways tilt, 21-year winter, \u2212224.2 \u00b0C atmospheric minimum (colder than Neptune in some places), and \u226580% hot dense fluid mass. |\n| 8 | **Neptune** (*Supersonic Winds at the Edge*) + `18 s` End Hold | `511.43\u2013606.28 s` | **`awe`** | `74 \u2192 68 BPM` | Urgent, sweeping high-altitude wind-pad motion for Le Verrier & Galle's 1846 mathematical discovery and >2,000 km/h methane jets (roughly 5\u00d7 Cyclone Olivia's gust), resolving into a calm, expansive Kuiper-belt horizon hold (`18 s` past the final word) for the `034` Pluto hand-off and end screen. |\n\nThis v04 brief supersedes v01 and v03 planning stamps only. v01 and v03 are preserved as history. No rendering or credits authorised by this correction job. Chapter timing source: `jobs/reviews/J3544/COUNTS_v04.json`.\n"
+    },
+    {
+      "channel": "OWB",
+      "record": "02_Video-Projects/064_Every-Planet-Explained-In-10-Minutes/05_Music/MUSIC_BRIEF_v05.md",
+      "sha256": "3bc2ae735795331069ce29147c020e4b3026a993d170617de8993c42d99bcddf",
+      "prompt": "# Music Brief v05 \u2014 `OWB:064` Every Planet Explained in 10 Minutes (Mercury to Neptune)\n\n- **Episode:** `064_Every-Planet-Explained-In-10-Minutes` (`OWB:064`)\n- **Script Master (locked):** `01_Script/every_planet_explained_script_master_v04.md` (SHA-256 `556f3c8df68ee3cd1420ef03b8cedc04a7f0f79463d98ebf4d3d5e5753408db8`)\n- **Locked VO (`J3021` PASS):** `/Volumes/data/studio-live/orbit-with-ben/02_Video-Projects/064_Every-Planet-Explained-In-10-Minutes/02_Voiceover/every_planet_explained_vo_v01.wav` (`683.86 s`, SHA-256 `4b478fcded393890064ffd285a4121882dc26e0515f3cadc6569adf0465616aa`)\n- **Measured Music Runtime:** **`701.86 s`** (`683.86 s` locked VO + `18.00 s` end-screen hold), holding full bed past the final spoken word (`683.08 s`) and fading cleanly over the last `3.0 s` (`698.86\u2013701.86 s`).\n- **Delivered \u00a30 Score Stem (`studio-live`):** `05_Music/every_planet_score_bed_v01.mp3` (+ `.wav`), plan `05_Music/every_planet_score_bed_v05_plan.json` (and `every_planet_score_bed_v01_plan.json` beside the bed on `studio-live`), builder `05_Music/_build_064_score_bed_v01.py`.\n- **Gate:** `python3 scripts/music_gate.py <film-dir> --bed <bed.mp3>` (verified PASS in `05_Music/music_gate_v01.json`, \u00a30.00 spend, 0 credits).\n\n---\n\n## 1. Resolution of Concept-Sheet Shelf-Music Conflict\n\n- `TOPIC_GO_NO_GO_SHEET.md` \u00a75.1 informally mentioned a *\"shelf music bed\"*, which violates `studio/RULES.md` Lesson 7 and fails `music_gate.py`'s `reused` check (`similarity >= 0.80`).\n- `OWB:064` **reuses zero shelf music**. It uses its own newly synthesised, chapter-shaped `701.86 s` score bed (`every_planet_score_bed_v01.mp3`, `\u00a30.00` spend, `0` credits) with `2.5 s` crossfades aligned to the exact locked VO chapter boundaries (`J3021`), alternating `explain` and `awe` textures, zero gaps `> 6 s`, and verified `music_gate.py` PASS (`similarity < 0.80` against all other OWB beds).\n\n---\n\n## 2. Exact Music Prompt (`Pace:` and `NOT:` Mandatory Lines)\n\n```text\nGrand outward solar-system voyage score for Every Planet Explained in 10 Minutes (Mercury to Neptune), alternating between sunlit inner-planet curiosity (\"explain\": warm felt-piano ostinato, crisp pizzicato strings, and gentle marimba-synth pulse for orbital resonances, core cutaways, and spacecraft probes) and deep outer-system wonder (\"awe\": wide harmonic string pads, glassy celesta overtones, resonant brass swells, and deep sub-bass planetary horizon drones). Smooth 2.5-second crossfades at each planet transition from 0.4 AU Mercury out to 30 AU Neptune, lifting at the Jupiter \"no solid surface\" midpoint twist and resolving into a weightless Kuiper-belt horizon hold.\nPace: 68-76 BPM, calm measured pulse matched to British narration, shifting cleanly between explain and awe chapters without heavy percussion.\nNOT: Do not sound like 020/023/024/025 shared Jupiter ambient track, 021/022 solar brass drones, 026 Proxima Centauri deep-space pulse, 027 Earth spin clockwork strings, 028 Gliese 710 tension drone, 029 Betelgeuse orchestral doom brass, 031 Earth magnetic-flip sub-bass pulse, 032 Titan sub-aquatic methane sonar, 033 Uranus bowed vibraphone/glass harmonica solo bed, or 034 Pluto frozen-heart celesta bed. No vocals, no lyrics, no drums, no trap beats, no trailer booms, no comedy stings.\n```\n\n---\n\n## 3. Exact Locked-VO Chapter Mood & Crossfade Map (`2.5 s` Crossfades)\n\n| # | Planet / Section | Exact Window (s) | Mood | Key Palette | Narrative Role |\n|---:|---|---|---|----|---|\n| 1 | **Mercury** (Cold Open) | `0.00\u201381.71` | **`explain`** | D Dorian | Sunlit inner-planet pulse (`72.3 BPM`) under 430 \u00b0C / \u2212180 \u00b0C contrast, Colombo 3:2 resonance, 85% metallic core, and Prokofiev crater ice. |\n| 2 | **Venus** (*The Backwards Furnace*) | `81.71\u2013158.25` | **`awe`** | A Mixolydian | Dense warm amber swells for 464 \u00b0C / 92-bar greenhouse, retrograde spin, Pioneer Venus 100\u00d7 deuterium, and Venera 13's 127-minute survival. |\n| 3 | **Earth** (*The Shielded Ocean World*) + Subscribe | `158.25\u2013251.59` | **`explain`** | F# Phrygian-Maj | Forward rhythmic pulse for 1,670 km/h spin, 43 km bulge, 3,000 km outer core, 183 reversals, Gauss (1830s), ESA (2020), and subscribe beat. |\n| 4 | **Mars** (*The Frozen Robot Desert*) | `251.59\u2013324.69` | **`awe`** | C Lydian | Sparse dusty acoustic fifths for crustal magnetism, 6.36 mbar atmosphere, Olympus Mons (21.3 km above datum), Opportunity, and Ingenuity. |\n| 5 | **Jupiter** (*The Ocean of Metallic Hydrogen*) | `324.69\u2013407.23` | **`explain`** | G Min9 | Deep majestic pulse lifting at the midpoint twist (*\"Case closed? Wrong \u2014 there is no solid surface\"*) and Galileo's 58-minute data return. |\n| 6 | **Saturn** (*Disappearing Rings and the Hexagon Storm*) | `407.23\u2013496.81` | **`awe`** | E Maj7#11 | Shimmering bell harmonics for 687 kg/m\u00b3 density, 282,000 km radial rings, 2017 Cassini dives, and 30,000 km north-pole hexagon. |\n| 7 | **Uranus** (*Knocked Sideways Into 21-Year Winters*) | `496.81\u2013584.79` | **`explain`** | B Min11 | Crystalline arpeggio for Herschel (1781), 97.77\u00b0 sideways tilt, 21-year winter, \u2212224.2 \u00b0C minimum, and \u226580% hot dense fluid interior. |\n| 8 | **Neptune** (*Supersonic Winds at the Edge*) + `18 s` Hold | `584.79\u2013701.86` | **`awe`** | D Add9 | Sweeping wind-pad motion for Le Verrier/Galle (1846), >2,000 km/h methane winds, Triton >8 km geysers, and New Horizons Pluto end-screen hold. |\n\nPreserves `MUSIC_BRIEF_v01.md`, `v03.md`, `v04.md` untouched as history. No hearing claimed; fit is judged by Ben's final UAT watch.\n"
+    },
+    {
+      "channel": "OWB",
+      "record": "02_Video-Projects/064_Every-Planet-Explained-In-10-Minutes/05_Music/every_planet_score_bed_v01_plan.json",
+      "sha256": "6a675c750af882495708767e9be3ca2ba01f4857804932b6be5fd55c098316f8",
+      "prompt": "Grand outward solar-system voyage score for Every Planet Explained in 10 Minutes (Mercury to Neptune), alternating between sunlit inner-planet curiosity (\"explain\": warm felt-piano ostinato, crisp pizzicato strings, and gentle marimba-synth pulse for orbital resonances, core cutaways, and spacecraft probes) and deep outer-system wonder (\"awe\": wide harmonic string pads, glassy celesta overtones, resonant brass swells, and deep sub-bass planetary horizon drones). Smooth 2.5-second crossfades at each planet transition from 0.4 AU Mercury out to 30 AU Neptune, lifting at the Jupiter \"no solid surface\" midpoint twist and resolving into a weightless Kuiper-belt horizon hold.\nPace: 68-76 BPM, calm measured pulse matched to British narration, shifting cleanly between explain and awe chapters without heavy percussion.\nNOT: Do not sound like 020/023/024/025 shared Jupiter ambient track, 021/022 solar brass drones, 026 Proxima Centauri deep-space pulse, 027 Earth spin clockwork strings, 028 Gliese 710 tension drone, 029 Betelgeuse orchestral doom brass, 031 Earth magnetic-flip sub-bass pulse, 032 Titan sub-aquatic methane sonar, 033 Uranus bowed vibraphone/glass harmonica solo bed, or 034 Pluto frozen-heart celesta bed. No vocals, no lyrics, no drums, no trap beats, no trailer booms, no comedy stings."
+    },
+    {
+      "channel": "OWB",
+      "record": "02_Video-Projects/064_Every-Planet-Explained-In-10-Minutes/05_Music/every_planet_score_bed_v03_plan.json",
+      "sha256": "28e150b72e0cbec275b55fcdfbd6c795e49501e43f306a6b65882dc997a4c9f6",
+      "prompt": "Grand outward solar-system voyage score for Every Planet Explained in 10 Minutes (Mercury to Neptune), alternating between sunlit inner-planet curiosity (\"explain\": warm felt-piano ostinato, crisp pizzicato strings, and gentle marimba-synth pulse for orbital resonances, core cutaways, and spacecraft probes) and deep outer-system wonder (\"awe\": wide harmonic string pads, glassy celesta overtones, resonant brass swells, and deep sub-bass planetary horizon drones). Smooth 2.5-second crossfades at each planet transition from 0.4 AU Mercury out to 30 AU Neptune, lifting at the Jupiter \"no solid surface\" midpoint twist and resolving into a weightless Kuiper-belt horizon hold.\nPace: 68-76 BPM, calm measured pulse matched to British narration, shifting cleanly between explain and awe chapters without heavy percussion.\nNOT: Do not sound like 020/023/024/025 shared Jupiter ambient track, 021/022 solar brass drones, 026 Proxima Centauri deep-space pulse, 027 Earth spin clockwork strings, 028 Gliese 710 tension drone, 029 Betelgeuse orchestral doom brass, 031 Earth magnetic-flip sub-bass pulse, 032 Titan sub-aquatic methane sonar, 033 Uranus bowed vibraphone/glass harmonica solo bed, or 034 Pluto frozen-heart celesta bed. No vocals, no lyrics, no drums, no trap beats, no trailer booms, no comedy stings."
+    },
+    {
+      "channel": "OWB",
+      "record": "02_Video-Projects/064_Every-Planet-Explained-In-10-Minutes/05_Music/every_planet_score_bed_v04_plan.json",
+      "sha256": "a8be2a593c6c0f9c1e6ca649a3768ac9e7f6bd9b20483e49b9ff4d7777cafd0a",
+      "prompt": "Grand outward solar-system voyage score for Every Planet Explained in 10 Minutes (Mercury to Neptune), alternating between sunlit inner-planet curiosity (\"explain\": warm felt-piano ostinato, crisp pizzicato strings, and gentle marimba-synth pulse for orbital resonances, core cutaways, and spacecraft probes) and deep outer-system wonder (\"awe\": wide harmonic string pads, glassy celesta overtones, resonant brass swells, and deep sub-bass planetary horizon drones). Smooth 2.5-second crossfades at each planet transition from 0.4 AU Mercury out to 30 AU Neptune, lifting at the Jupiter \"no solid surface\" midpoint twist and resolving into a weightless Kuiper-belt horizon hold.\nPace: 68-76 BPM, calm measured pulse matched to British narration, shifting cleanly between explain and awe chapters without heavy percussion.\nNOT: Do not sound like 020/023/024/025 shared Jupiter ambient track, 021/022 solar brass drones, 026 Proxima Centauri deep-space pulse, 027 Earth spin clockwork strings, 028 Gliese 710 tension drone, 029 Betelgeuse orchestral doom brass, 031 Earth magnetic-flip sub-bass pulse, 032 Titan sub-aquatic methane sonar, 033 Uranus bowed vibraphone/glass harmonica solo bed, or 034 Pluto frozen-heart celesta bed. No vocals, no lyrics, no drums, no trap beats, no trailer booms, no comedy stings."
+    },
+    {
+      "channel": "OWB",
+      "record": "02_Video-Projects/064_Every-Planet-Explained-In-10-Minutes/05_Music/every_planet_score_bed_v05_plan.json",
+      "sha256": "cf6b1290e1388bbe778557d5bfed14f4fbc614199f912b698c0121884ef219cb",
+      "prompt": "Grand outward solar-system voyage score for Every Planet Explained in 10 Minutes (Mercury to Neptune), alternating between sunlit inner-planet curiosity (\"explain\": warm felt-piano ostinato, crisp pizzicato strings, and gentle marimba-synth pulse for orbital resonances, core cutaways, and spacecraft probes) and deep outer-system wonder (\"awe\": wide harmonic string pads, glassy celesta overtones, resonant brass swells, and deep sub-bass planetary horizon drones). Smooth 2.5-second crossfades at each planet transition from 0.4 AU Mercury out to 30 AU Neptune, lifting at the Jupiter \"no solid surface\" midpoint twist and resolving into a weightless Kuiper-belt horizon hold.\nPace: 68-76 BPM, calm measured pulse matched to British narration, shifting cleanly between explain and awe chapters without heavy percussion.\nNOT: Do not sound like 020/023/024/025 shared Jupiter ambient track, 021/022 solar brass drones, 026 Proxima Centauri deep-space pulse, 027 Earth spin clockwork strings, 028 Gliese 710 tension drone, 029 Betelgeuse orchestral doom brass, 031 Earth magnetic-flip sub-bass pulse, 032 Titan sub-aquatic methane sonar, 033 Uranus bowed vibraphone/glass harmonica solo bed, or 034 Pluto frozen-heart celesta bed. No vocals, no lyrics, no drums, no trap beats, no trailer booms, no comedy stings."
+    },
+    {
+      "channel": "OWB",
+      "record": "02_Video-Projects/J01_Journey-To-Every-World/05_Music/j01_journey_laid_score_v02_plan.json",
+      "sha256": "14378be46f51c820543116daeda77b0bba26f0c1b0fbc9608a5f69ed12d36f47",
+      "prompt": "Pace: 66-70 BPM. Full-timeline Journey Film 01 laid score (3502.4 s) combining the 15 ducked Option A linking/card score cues (from owned 023/024/026 stems) and the 7 inherited approved part scores (027 restored 446.3 s earth-spin_score_take2_straight_v01j.wav, 023, 025, 028, 026, 024, 029) at their exact laid intervals, gains, and 0.50 s crossfades. NOT: no unapproved external tracks, no looped 26 s stub, no heavy percussion, no horror dissonance, no trailer brass."
+    },
+    {
+      "channel": "WW2",
+      "record": "02_Video-Projects/004_Why-US-Submarine-Torpedoes-Failed-21-Months/05_Music/SCORE_MANIFEST_v01.json",
+      "sha256": "33324cc578e84232c9877c131a08e2e842f93e2b15283851f34cbf8e8d7169fd",
+      "prompt": "Original zero-spend documentary additive synthesis for WW2:004 (Mark 14 torpedo investigation). Pace: 64-72 BPM across six shifted chapters. Low-pass filtered sombre harmonic pads with subtle analytical pulse in technical chapters; no percussion or victory fanfare. NOT recordings, samples, or ElevenLabs music."
+    },
+    {
+      "channel": "WW2",
+      "record": "02_Video-Projects/005_St-Nazaire-Raid-HMS-Campbeltown-Dry-Dock/05_Music/SCORE_MANIFEST_v01.json",
+      "sha256": "fa10fe4db2ffe3890c62425127797f7017598ed949ca6da65f4be7d0980c7a15",
+      "prompt": "Low, sombre pads under a night raid. Pace: 58-72 BPM over nine chapters, a slow pulse only in the dock, plan, run-in and ramming chapters, resolving to a major chord for the cost. NOT drums, a march or a fanfare; NOT film 004's bed (different keys and cue order)."
+    },
+    {
+      "channel": "WW2",
+      "record": "02_Video-Projects/005_St-Nazaire-Raid-HMS-Campbeltown-Dry-Dock/05_Music/SCORE_MANIFEST_v02.json",
+      "sha256": "ced929009b2a6b1670a527810d417398a5ca98b6fe99d6e133400841ffe0ffe5",
+      "prompt": "Low, sombre pads under a night raid. Pace: 58-72 BPM over nine chapters, a slow pulse only in the dock, plan, run-in and ramming chapters, resolving to a major chord for the cost. NOT drums, a march or a fanfare; NOT film 004's bed (different keys and cue order)."
+    },
+    {
+      "channel": "WW2",
+      "record": "02_Video-Projects/005_St-Nazaire-Raid-HMS-Campbeltown-Dry-Dock/05_Music/SCORE_MANIFEST_v03.json",
+      "sha256": "82d7009a316eec2633ff128b50f033e958b386dd3078161792de5d47e6e56e6e",
+      "prompt": "Low, sombre pads under a night raid. Pace: 58-72 BPM over nine chapters, a slow pulse only in the dock, plan, run-in and ramming chapters, resolving to a major chord for the cost. NOT drums, a march or a fanfare; NOT film 004's bed (different keys and cue order)."
+    },
+    {
+      "channel": "WW2",
+      "record": "02_Video-Projects/006_De-Havilland-Mosquito-Plywood-Balsa-Bomber/05_Music/SCORE_MANIFEST_v01.json",
+      "sha256": "423e3fb23207bd5ad3859389bf3b57d77519c496a57d41fc8f6295ebad5e8994",
+      "prompt": "Original zero-spend documentary additive synthesis for WW2:006 (De Havilland Mosquito). Pace: 64-76 BPM across seven chapters. Low-pass filtered cool minor harmonic pads with subtle analytical pulse in engineering and bombing-operations chapters; no percussion or victory fanfare. NOT recordings, samples, or ElevenLabs music."
+    }
+  ]
+}
