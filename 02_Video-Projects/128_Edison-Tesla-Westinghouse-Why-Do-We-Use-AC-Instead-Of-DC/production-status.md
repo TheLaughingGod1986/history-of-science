@@ -400,3 +400,8 @@ Validation of these records:
 check_all.sh: ALL CHECKS PASS
 ```
 The isolated checkout used the existing installed dependencies and a writable temporary npm cache. This validates repository records; music_gate remains NOT RUN.
+
+
+## 30 December 2026 — J6861 detached music continuation
+
+Codex worker: revised six-part geometry checked against real v03 card centres, target 632.714 s after approved edit. Part 2 generated in full, 1943 credits, film total 4883; preserved on studio-live with verified hash. Parts 3–6 running detached; see 05_Music/J6861_CONTINUATION_v02.md for current log and .done. No joined bed or music_gate result yet; independent listening and actual cut_v04 check remain. No PASS.
