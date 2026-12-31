@@ -2,7 +2,7 @@
   "format": "longform",
   "video": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/128_Edison-Tesla-Westinghouse-Why-Do-We-Use-AC-Instead-Of-DC/07_Edit-Project/cut_v08/hos128_cut_v08_with_music.mp4",
   "masterSha256": "bfafd6c49ee71f7b7995ae17ec095757fcf771bb7ada58b5f300353afcd978bd",
-  "youtubeId": null,
+  "youtubeId": "7RvT6IZTVcA",
   "title": "Why Do We Use AC Instead of DC? (Edison vs Tesla)",
   "titleVariant": "A",
   "descriptionFile": "Descriptions/edison_tesla_long_description_v03.txt",
@@ -14,9 +14,7 @@
     "/Volumes/data/studio-live/History Of Science/02_Video-Projects/128_Edison-Tesla-Westinghouse-Why-Do-We-Use-AC-Instead-Of-DC/08_Thumbnail/Selected/hos_128_thumb_A_wasted_as_heat_v01.jpg",
     "/Volumes/data/studio-live/History Of Science/02_Video-Projects/128_Edison-Tesla-Westinghouse-Why-Do-We-Use-AC-Instead-Of-DC/08_Thumbnail/Selected/hos_128_thumb_C_high_voltage_v01.jpg"
   ],
-  "titleAbc": [
-    "Why Do We Use AC Instead of DC? (Edison vs Tesla)"
-  ],
+  "titleAbc": [],
   "schedule": "2027-01-07T18:00:00.000Z",
   "playlistId": "PLEbpfUzWzcXU",
   "relatedVideoId": null,
@@ -28,7 +26,8 @@
   "affiliate": null,
   "channel": "@HistoryOfScienceYT",
   "premiere": false,
-  "note": "J7068 listing refresh (25 Dec 2026, claudecode, parked for Chief). Description v02 in the 11 Dec 2026 channel order (scene opening with 'why do we use AC instead of DC', Watch next: Franklin kite, chapters as placeholders until cut_v04, question = pinned comment, six sources, image credits, how-it-is-made line, hashtags); fact check in FACT_CHECK_J7068_v01.md. Title is the status.json title; no TITLE_FORMULA_J6211.md exists for HOS 128 (J6211 ruled FOH titles only). The old B title 'Edison vs Tesla: Why Alternating Current Beat DC' is dropped from titleAbc so the one Private test is thumbnails only: A WASTED AS HEAT launches, C HIGH VOLTAGE tests against it (08_Thumbnail/CHIEF_PICK_v01.md); B 22 MILES AWAY not used. Not uploadable until stillNeeded is empty. Earlier: J3734 \u00a30 pre-build (25 Nov 2026). Search-led Cluster 1 Film 1 slotted Thu 7 Jan 2027 18:00 London (watch Mon 4 Jan). Script v03, facts & Shorts scripts v03 locked (J3660, PR #762). Chapters are nominal pre-VO estimates \u2014 re-time to exact VO WAV after J3670 PASS and attach rendered A/B thumbnails after VO PASS. J7488 (30 Dec): v07 candidate identity attached, 156 en-GB cues derived from existing Scribe anchors and recorded edits, five chapter times retimed. Authorized house-graphic fallback used after unavailable Flow settings; independent review remains required. No upload or approval. J7515 (31 Dec): v08 three scoped picture repairs; required machine gates pass without a new waiver; exact untouched-frame and copied AAC packet identity verified. Audio stems, captions and chapter times unchanged. Independent J7489 audiovisual review and Ben watch still required; no upload or approval.",
+  "endScreenTargetVideoId": "YqCWYlv_LCY",
+  "note": "J7556 (31 Dec 2026, gemini): finalized listing package for Ben-approved cut v08 (hos128_cut_v08_with_music.mp4, SHA-256 bfafd6c49ee71f7b7995ae17ec095757fcf771bb7ada58b5f300353afcd978bd, 622.714 s; J7489 approved on board HOS:128). Uploaded Private as 7RvT6IZTVcA scheduled Thu 7 Jan 2027 18:00Z (18:00 London) via youtube:package (2026-12-31T13:21:04Z); API readback API_READBACK_J7556.json verified processed/succeeded, PT10M23S, description v03 exact match, 8 tags, maxres thumbnail A, 0 clashes. Title kept as Ben OK'd: 'Why Do We Use AC Instead of DC? (Edison vs Tesla)' (no title test). Primary cover A (hos_128_thumb_A_wasted_as_heat_v01.jpg, SHA-256 c0bdc655...) with C (hos_128_thumb_C_high_voltage_v01.jpg, SHA-256 f51c21ea...) as second thumbnail-only T&C arm per 08_Thumbnail/CHIEF_PICK_v01.md. Description v03 follows the 11 Dec 2026 channel order (scene opening with 'why do we use AC instead of DC', Watch next: YqCWYlv_LCY verified public, 6 chapters matched to CHAPTERS_v07.json unchanged in v08, viewer question matching pinnedCommentFile, 6 institutional sources, public-domain image credits, Pictures/Facts line, 3 hashtags; 19/19 OK in FACT_CHECK_J7068_v01.md). Tags v01: 8 tags covering all 4 neighbour phrases. Captions: hos128_cut_v07.en-GB.srt (156 cues, SHA-256 d5d516ee..., unchanged for v08). Added to series playlist PLEbpfUzWzcXU. Longs have no Buffer cross-post.",
   "neighbours": {
     "phrases": [
       "edison",
@@ -77,9 +76,5 @@
     ],
     "note": "From evidence_2026-11-22_neighbours.json (gate PASS; >=3 education neighbours >=1M incl. TED-Ed/TED)."
   },
-  "stillNeeded": [
-    "Independent v08 audiovisual recheck and film-score update in J7489; no assembly approval granted",
-    "Ben final watch and required release approval before upload"
-  ],
   "captionsFile": "Captions/hos128_cut_v07.en-GB.srt"
 }
