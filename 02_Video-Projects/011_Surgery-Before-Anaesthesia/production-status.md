@@ -452,3 +452,21 @@ PASS  long  8IbWOGqRPDA  private 2027-02-11 18:00 UK  The Dentist Who Proved Ane
 PASS  02_Video-Projects/011_Surgery-Before-Anaesthesia/11_Upload-Package/PACKAGE_MANIFEST.json
    warn  [title.length] title: "The Dentist Who Proved Anesthesia After Students Called It a Fake" is 65 chars (aim ≤ 60)
 ```
+
+### J7508 Chief acceptance — Codex, 31 December 2026
+
+ACCEPT Studio finish and releasePass for 8IbWOGqRPDA; scheduled stage done. Ruling: docs/reviews/J7508/REVIEW.md. Existing Ben approval and February 11 schedule retained. Pre-air and public-only follow-ups J7510–J7514 remain held to their recorded conditions. Historical worker receipts remain unchanged.
+
+```text
+PASS: caption words unchanged, only cue 126 split; 187 cues, no overlaps, chapter straddles or out-of-range times.
+PASS: UPLOADS semantic change limited to 8IbWOGqRPDA.
+HOS PR 1410: contract, tests, no-media, status-board, atempo, core check SUCCESS.
+OWB: Ran 21 tests, OK.
+```
+
+Final local check_all.sh on film 011:
+```text
+Script score: **90.8/100** · PASS
+-- gate:episode: PASS
+ALL CHECKS PASS
+```

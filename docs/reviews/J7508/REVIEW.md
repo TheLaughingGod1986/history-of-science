@@ -1,0 +1,17 @@
+# J7508 Chief ruling — 31 December 2026
+
+Codex covering as elected Chief. ACCEPT the Studio finish for HOS 011, video 8IbWOGqRPDA. Set releasePass true and scheduled stage done. This accepts release settings against the existing Ben-approved master_v05 cb0543d998bd9d0d6983ef4c247a835252b596bd1f5015bfe94e44979fead334; it is not a new audiovisual review.
+
+Reviewed worker history and authorization (J7443 and J7396), HOS PR 1410 head 3317df25dbf3907f687629661a7a4a5b39f0997a and OWB PR 2457 head 1fc6da84744df46e6f4fa9ccede803d5239255a2. Both are owner-authored, same-repository PRs against main. No earlier ruling on this completion was found. Original job stayed blocked during review.
+
+Evidence: API_READBACK_J7508.json, STUDIO_READBACK_J7508_2026-12-31.json, CAPTIONS_ALIGNMENT_J7508.json and the finish notes. Timestamped hard-reload receipts verify processing/HD, no copyright claims, correct channel/title/description/tags, Not-MFK, Altered Yes, Paid No, Premiere off, serving en-GB captions, Subscribe plus _C92tIJCk8A end screen and the two requested cards. The full two-page slot scan found no collision. Data API synthetic-media null is not positive evidence; the Studio disclosure Yes supplies that evidence. Brand-safety prechecks are not reported complete; no monetisation approval is claimed.
+
+Independent caption check: all words equal the preserved original; only cue 126 was split at the chapter transition. 187 cues, no overlaps, chapter straddles or times outside the master. SHA256 4c24e6cb8e5b429beb43cabd71c9beae906c41fffcac7e863300fbd6b78a232d. UPLOADS semantic comparison changes only 8IbWOGqRPDA; other changes are equivalent Unicode serialization. Uploaded manifest, original upload result and earlier readback remain untouched.
+
+T070 remains armed / INITIALIZED / NOT_PUBLIC, started null: two approved thumbnail arms B ETHER / 1846 and C v02 PAIN / GONE?, no titles. Never restart the set test. Preserve the locked title and Private schedule 2027-02-11T18:00:00Z.
+
+Validation: HOS PR 1410 contract, tests, no-media, status-board, atempo and core check SUCCESS. OWB packaging, email-ratchet and private-network suites: Ran 21 tests, OK. Chief exception for OWB PR 2457 at the exact reviewed head: no hosted checks were reported for these three data files; accept the local 21-test result and reviewed complete diff. This exception covers missing hosted checks only, not a failure or a changed head. Use safe_pr_merge.py with this ruling reference.
+
+Follow-ups verified in the live queue: J7510 lane check 2027-02-04T09:00Z; J7511 lane check 2027-02-09T09:00Z; J7512 post/pin only after verified Public, retry 2027-02-11T18:10Z; J7513 observed test-start confirmation at the same retry; J7514 test-result hold provisional 2027-02-25T18:10Z, rebased by J7513 to actual observed start. Pre-air checks retain authority to flag a date change; this acceptance does not waive them. No new spend, live edit, upload or playback in this review.
+
+Publication and final validation: HOS PR 1410 merged as 400795ec95dcdef1a9688dc94269237d78ddf126; OWB PR 2457 merged as da0e3b383333ebfb5287a37e47e0bf727a2893f4, GitHub confirms both MERGED. Guarded role-identity merges reported zero privacy or identity hits. Local check_all.sh for film 011: ALL CHECKS PASS, including script 90.8/100 and episode PASS. Initial isolated-worktree attempts could not access the npm cache/dependencies; rerun used existing installed dependencies and a writable scratch cache. No check was altered.
