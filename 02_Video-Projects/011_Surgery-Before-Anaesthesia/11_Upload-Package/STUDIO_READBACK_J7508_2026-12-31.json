@@ -1,0 +1,295 @@
+{
+  "job": "J7508",
+  "readAt": "2026-12-31T01:36:40Z",
+  "cdpPort": 9460,
+  "reusedExistingStudioTab": true,
+  "hardReloadIgnoreCache": true,
+  "videoId": "8IbWOGqRPDA",
+  "channelId": "UCXp7HkBIl1LgaznXuZHJyRg",
+  "url": "https://studio.youtube.com/video/8IbWOGqRPDA/edit",
+  "title": "The Dentist Who Proved Anesthesia After Students Called It a Fake",
+  "saveDisabled": true,
+  "benHandEditsFound": 0,
+  "descriptionChars": 3011,
+  "descriptionSha256": "89191249c45b30b2632892995e6cdc2a3baaa382a7eb42542a1e3cfebb65aaff",
+  "descriptionMatchesV05": true,
+  "tags": [
+    "anesthesia",
+    "ether day 1846",
+    "history of science",
+    "how anesthesia was discovered",
+    "robert liston",
+    "surgery before anesthesia",
+    "who invented anesthesia",
+    "william morton"
+  ],
+  "tagsMatchPackageSet": true,
+  "privacy": "VIDEO_PRIVACY_PRIVATE",
+  "status": "VIDEO_STATUS_PROCESSED",
+  "videoDurationMs": 521366,
+  "videoResolutions": {
+    "statusSd": "RESOLUTION_STATUS_DONE",
+    "statusHd": "RESOLUTION_STATUS_DONE",
+    "status4k": "RESOLUTION_STATUS_UNKNOWN",
+    "status2k": "RESOLUTION_STATUS_UNKNOWN"
+  },
+  "scheduledPublishingDetails": {
+    "scheduledPublishings": [
+      {
+        "scheduledTimeSeconds": "1802368800",
+        "action": "SCHEDULED_PUBLISHING_ACTION_SET_PUBLIC",
+        "status": "SCHEDULED_PUBLISHING_STATUS_SCHEDULED"
+      }
+    ]
+  },
+  "premiere": false,
+  "audienceRestriction": {
+    "selfRating": "VIDEO_TARGETED_AUDIENCE_ALL",
+    "systemRating": "VIDEO_TARGETED_AUDIENCE_UNKNOWN",
+    "overrideEnabled": true,
+    "effectiveRating": "VIDEO_TARGETED_AUDIENCE_ALL",
+    "imposer": "VIDEO_TARGETED_AUDIENCE_IMPOSER_SELF"
+  },
+  "mfkSettings": {
+    "mfkByCreator": "VIDEO_MADE_FOR_KIDS_NOT_MFK",
+    "mfkWithoutCreatorInput": "VIDEO_MADE_FOR_KIDS_UNKNOWN",
+    "overrideEnabled": true,
+    "effectiveMfk": "VIDEO_MADE_FOR_KIDS_NOT_MFK",
+    "imposer": "VIDEO_MADE_FOR_KIDS_IMPOSER_SELF"
+  },
+  "alteredContentSettings": {
+    "creatorDisclosedHasAlteredContent": "VIDEO_HAS_ALTERED_CONTENT_YES"
+  },
+  "paidProductPlacement": "VIDEO_PAID_PRODUCT_PLACEMENT_NO",
+  "copyrightSummary": {
+    "videoCopyrightSummaryStatus": "VIDEO_COPYRIGHT_SUMMARY_STATUS_NO_CLAIMS_FOUND",
+    "channelImpacts": [
+      "VIDEO_COPYRIGHT_CHANNEL_IMPACT_NO_CHANNEL_IMPACT"
+    ],
+    "videoVisibilityImpacts": [
+      "VIDEO_COPYRIGHT_VISIBILITY_IMPACT_NOT_AFFECTED"
+    ],
+    "videoMonetizationImpact": "VIDEO_COPYRIGHT_MONETIZATION_IMPACT_DO_NOT_DISPLAY",
+    "activeThirdPartyClaimsCount": 0
+  },
+  "claimDetails": {
+    "isEmbedDisabled": false,
+    "videoHasCommercialBlock": false,
+    "videoHasThirdPartyClaim": false
+  },
+  "videoPrechecks": {
+    "copyrightPrechecksDone": true,
+    "brandSafetyPrechecksDone": false
+  },
+  "audioLanguage": {
+    "languageCode": "en-GB"
+  },
+  "metadataLanguage": {
+    "languageCode": "en-GB"
+  },
+  "captions": [
+    {
+      "id": "AUieDaaeLx2_XyhPS2jsc3t3c6XCLRkIfqgg8DnVZ-Ni0SVFdOo",
+      "language": "en",
+      "name": "",
+      "kind": "asr",
+      "status": "serving",
+      "isDraft": false
+    },
+    {
+      "id": "AUieDaZfPNQvNIdPBuqA5Gm1mYgFoBgj9ZAdau1PW1pmpQnv-HjALmRlkmXFSqTTZkk5USzZK6EnmRd6OPM",
+      "language": "en-GB",
+      "name": "English (United Kingdom)",
+      "kind": "standard",
+      "status": "serving",
+      "isDraft": false
+    }
+  ],
+  "endScreen": {
+    "encryptedVideoId": "8IbWOGqRPDA",
+    "startMs": 501366,
+    "endMs": 521366,
+    "elements": [
+      {
+        "id": "12332046743936856738",
+        "left": 0.822807,
+        "width": 0.15438597,
+        "top": 0.5490654,
+        "offsetMs": 0,
+        "durationMs": 20000,
+        "channelEndscreenElement": {
+          "channelId": "",
+          "isSubscribe": true,
+          "metadata": "",
+          "icon": {
+            "thumbnails": [
+              {
+                "url": "https://www.gstatic.com/youtube/img/annotations/youtube.png"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "12332046743936859247",
+        "left": 0.022807017,
+        "width": 0.322807,
+        "top": 0.52492213,
+        "offsetMs": 0,
+        "durationMs": 20000,
+        "videoEndscreenElement": {
+          "encryptedVideoId": "_C92tIJCk8A",
+          "videoType": "VIDEO_TYPE_FIXED",
+          "playbackStartMs": 0
+        }
+      }
+    ],
+    "domRows": [
+      "Subscribe: History of Science",
+      "Video: How Did We Discover Germs?"
+    ],
+    "domInputs": [
+      {
+        "aria": "Minutes : Seconds : Frames",
+        "val": "8:21:11"
+      },
+      {
+        "aria": "Minutes : Seconds : Frames",
+        "val": "8:41:11"
+      },
+      {
+        "aria": "Current timestamp 8 minutes 21 seconds 10 frames",
+        "val": ""
+      }
+    ]
+  },
+  "infoCards": [
+    {
+      "infoCardId": "2758781396316577527",
+      "videoId": "_C92tIJCk8A",
+      "teaserStartMs": "355030",
+      "statusCode": "CREATOR_ENTITY_STATUS_OK"
+    },
+    {
+      "infoCardId": "15545795357443441776",
+      "videoId": "ETynHpIYLeY",
+      "teaserStartMs": "488004",
+      "statusCode": "CREATOR_ENTITY_STATUS_OK"
+    }
+  ],
+  "videoCreatorExperiment": {
+    "armCount": "CREATOR_EXPERIMENT_ARM_COUNT_2",
+    "experimentArmData": [
+      {
+        "thumbnail": {
+          "thumbnails": [
+            {
+              "url": "https://i9.ytimg.com/vi/8IbWOGqRPDA/mqdefault_custom_1.jpg",
+              "width": 320,
+              "height": 180
+            },
+            {
+              "url": "https://i9.ytimg.com/vi/8IbWOGqRPDA/hqdefault_custom_1.jpg",
+              "width": 480,
+              "height": 360
+            }
+          ]
+        }
+      },
+      {
+        "thumbnail": {
+          "thumbnails": [
+            {
+              "url": "https://i9.ytimg.com/vi/8IbWOGqRPDA/mqdefault_custom_2.jpg",
+              "width": 320,
+              "height": 180
+            },
+            {
+              "url": "https://i9.ytimg.com/vi/8IbWOGqRPDA/hqdefault_custom_2.jpg",
+              "width": 480,
+              "height": 360
+            }
+          ]
+        }
+      }
+    ],
+    "state": "CREATOR_EXPERIMENT_STATE_INITIALIZED",
+    "finishedReason": "CREATOR_EXPERIMENT_FINISHED_REASON_UNSPECIFIED",
+    "selectedArm": "CREATOR_EXPERIMENT_ARM_UNSPECIFIED",
+    "resultsDisplayed": false,
+    "ineligibilityReasons": [
+      {
+        "type": "CREATOR_EXPERIMENT_INELIGIBILITY_REASON_TYPE_NOT_PUBLIC"
+      }
+    ],
+    "experimentConfiguration": {
+      "hasThumbnails": true,
+      "hasTitles": false
+    },
+    "experimentId": 1
+  },
+  "thumbTestLedgerId": "T070",
+  "channelAudit": {
+    "videosAudited": 88,
+    "rawPlaylistRows": 89,
+    "pagesScanned": 2,
+    "uniquePlaylistIds": 86,
+    "directLookupRecovered": 2,
+    "errors": 0,
+    "exitCode": 0,
+    "targetLine": "PASS  long  8IbWOGqRPDA  private 2027-02-11 18:00 UK  The Dentist Who Proved Anesthesia After Students Called It a Fake (paid product placement: false)"
+  },
+  "followUpJobs": [
+    {
+      "id": "J7510",
+      "title": "HOS 011: 4 February 7-day pre-air lane check",
+      "hold": {
+        "type": "date",
+        "condition": "Time reached for 7-day pre-air lane check (4 Feb 2027, 7 days before 11 Feb 2027 18:00Z air of 8IbWOGqRPDA).",
+        "check_at": "2027-02-04T09:00:00Z",
+        "release": "auto"
+      }
+    },
+    {
+      "id": "J7511",
+      "title": "HOS 011: 9 February 48-hour pre-air lane check",
+      "hold": {
+        "type": "date",
+        "condition": "Time reached for 48-hour pre-air lane check (9 Feb 2027, 48 hours before 11 Feb 2027 18:00Z air of 8IbWOGqRPDA).",
+        "check_at": "2027-02-09T09:00:00Z",
+        "release": "auto"
+      }
+    },
+    {
+      "id": "J7512",
+      "title": "HOS 011: post and pin viewer question after Public",
+      "hold": {
+        "type": "public",
+        "condition": "Observe 8IbWOGqRPDA Public in fresh Data API + Studio CDP 9460 readback before posting and pinning the exact description viewer question as @HistoryOfScienceYT. Never post or pin while Private.",
+        "check_at": "2027-02-11T18:10:00Z"
+      }
+    },
+    {
+      "id": "J7513",
+      "title": "HOS 011: T070 post-public start confirmation",
+      "hold": {
+        "type": "public",
+        "condition": "Observe 8IbWOGqRPDA Public AND experimentId=1 CREATOR_EXPERIMENT_STATE_STARTED in fresh HOS Studio CDP 9460 readback. Set T070 started from observed evidence only; do not restart or alter the test.",
+        "check_at": "2027-02-11T18:10:00Z"
+      }
+    },
+    {
+      "id": "J7514",
+      "title": "HOS 011: T070 14-day thumbnail test result read",
+      "hold": {
+        "type": "test",
+        "condition": "Observe actual T070 STARTED timestamp via J7513, then wait until 14 days after that observed start (or Studio finishes experimentId=1). Provisional check_at 2027-02-25T18:10:00Z assumes on-time 11 Feb 18:00Z publish.",
+        "check_at": "2027-02-25T18:10:00Z"
+      }
+    }
+  ],
+  "publicWatchPagePlayback": false,
+  "bufferCrossPost": "none (long films are never cross-posted to Buffer)",
+  "releasePass": false,
+  "note": "All Studio finish steps completed and hard-reload verified in HOS Studio CDP 9460. releasePass stays false pending Chief review and PR merge."
+}

@@ -1,0 +1,92 @@
+{
+  "job": "J7508",
+  "checkedAt": "2026-12-31T01:27:46Z",
+  "master": {
+    "file": "07_Edit-Project/J4644_assembly_v01/master_v05/hos011_master_v05_CANDIDATE.mp4",
+    "sha256": "cb0543d998bd9d0d6983ef4c247a835252b596bd1f5015bfe94e44979fead334",
+    "duration_s": 521.366667,
+    "chapter_transitions_s": {
+      "P1_to_P2": 72.866667,
+      "P2_to_P3": 161.733333,
+      "P3_to_P4": 257.966667,
+      "P4_to_P5": 352.333333,
+      "end_card_start": 518.8
+    }
+  },
+  "audioCrossCorrelationVsDerivativeVO": [
+    {
+      "window": "start_0s",
+      "lag_s": 0.0,
+      "lag_samples_8khz": 0,
+      "corr": 0.9853
+    },
+    {
+      "window": "P1_P2_68s",
+      "lag_s": 0.0,
+      "lag_samples_8khz": 0,
+      "corr": 0.991
+    },
+    {
+      "window": "P2_P3_156s",
+      "lag_s": 0.0,
+      "lag_samples_8khz": 0,
+      "corr": 0.9898
+    },
+    {
+      "window": "P3_P4_252s",
+      "lag_s": 0.0,
+      "lag_samples_8khz": 0,
+      "corr": 0.9921
+    },
+    {
+      "window": "P4_P5_347s",
+      "lag_s": 0.0,
+      "lag_samples_8khz": 0,
+      "corr": 0.9837
+    },
+    {
+      "window": "end_500s",
+      "lag_s": 0.0,
+      "lag_samples_8khz": 0,
+      "corr": 0.9897
+    }
+  ],
+  "originalFilePreserved": {
+    "path": "07_Edit-Project/J5678_retime_v02/captions_v02_j5678.srt",
+    "sha256": "c5100f27e31429fbf3d5864499d1d5c71b44e9d04c7a4be89914b718adcf3104",
+    "cues": 186,
+    "finding": "Cue #126 (00:05:51,660 --> 00:05:56,500, 'himself. On the 21st of December 1846 in') straddled the P4->P5 chapter boundary at 352.333 s."
+  },
+  "alignedFileUploaded": {
+    "path": "11_Upload-Package/Captions/hos_011_captions_en_GB_v05.srt",
+    "sha256": "4c24e6cb8e5b429beb43cabd71c9beae906c41fffcac7e863300fbd6b78a232d",
+    "cues": 187,
+    "first_start_s": 0.1,
+    "last_end_s": 518.76,
+    "chapter_straddles": 0,
+    "overlaps": 0,
+    "splitDetail": {
+      "source": "02_Voiceover/stt/hos_011_vo_v01/stt_raw.json shifted by -13.920 s",
+      "cue_126": {
+        "start_s": 351.66,
+        "end_s": 352.3,
+        "text": "himself."
+      },
+      "cue_127": {
+        "start_s": 353.14,
+        "end_s": 356.5,
+        "text": "On the 21st of December 1846 in"
+      }
+    }
+  },
+  "youtubeUploadReadback": {
+    "videoId": "8IbWOGqRPDA",
+    "captionId": "AUieDaZfPNQvNIdPBuqA5Gm1mYgFoBgj9ZAdau1PW1pmpQnv-HjALmRlkmXFSqTTZkk5USzZK6EnmRd6OPM",
+    "language": "en-GB",
+    "name": "English (United Kingdom)",
+    "trackKind": "standard",
+    "status": "serving",
+    "isDraft": false,
+    "existingAsrPreserved": "AUieDaaeLx2_XyhPS2jsc3t3c6XCLRkIfqgg8DnVZ-Ni0SVFdOo"
+  }
+}

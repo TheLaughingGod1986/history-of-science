@@ -1,0 +1,101 @@
+{
+  "job": "J7508",
+  "readAt": "2026-12-31T01:36:46.141Z",
+  "id": "8IbWOGqRPDA",
+  "channelId": "UCXp7HkBIl1LgaznXuZHJyRg",
+  "channelTitle": "History of Science",
+  "title": "The Dentist Who Proved Anesthesia After Students Called It a Fake",
+  "privacyStatus": "private",
+  "publishAt": "2027-02-11T18:00:00Z",
+  "uploadStatus": "processed",
+  "processingStatus": "succeeded",
+  "processingFailureReason": null,
+  "definition": "hd",
+  "duration": "PT8M42S",
+  "captionFlag": "true",
+  "madeForKids": false,
+  "selfDeclaredMadeForKids": false,
+  "containsSyntheticMedia": null,
+  "categoryId": "27",
+  "defaultLanguage": "en-GB",
+  "defaultAudioLanguage": "en-GB",
+  "descriptionMatchesFile": true,
+  "descriptionChars": 3011,
+  "tagsActual": [
+    "anesthesia",
+    "ether day 1846",
+    "history of science",
+    "how anesthesia was discovered",
+    "robert liston",
+    "surgery before anesthesia",
+    "who invented anesthesia",
+    "william morton"
+  ],
+  "tagsExpected": [
+    "anesthesia",
+    "surgery before anesthesia",
+    "how anesthesia was discovered",
+    "who invented anesthesia",
+    "ether day 1846",
+    "william morton",
+    "robert liston",
+    "history of science"
+  ],
+  "tagsSetExactMatch": true,
+  "tagsOrderNote": "YouTube Data API returns tags alphabetically sorted; exact 8-tag set matches surgery_long_tags_v01.txt",
+  "captions": [
+    {
+      "id": "AUieDaaeLx2_XyhPS2jsc3t3c6XCLRkIfqgg8DnVZ-Ni0SVFdOo",
+      "language": "en",
+      "name": "",
+      "kind": "asr",
+      "status": "serving",
+      "isDraft": false
+    },
+    {
+      "id": "AUieDaZfPNQvNIdPBuqA5Gm1mYgFoBgj9ZAdau1PW1pmpQnv-HjALmRlkmXFSqTTZkk5USzZK6EnmRd6OPM",
+      "language": "en-GB",
+      "name": "English (United Kingdom)",
+      "kind": "standard",
+      "status": "serving",
+      "isDraft": false
+    }
+  ],
+  "uploadsScan": {
+    "pagesScanned": 2,
+    "totalChannelVideos": 89,
+    "sameSlotCollisions": [],
+    "sameTitleOrAnesthesiaVideos": [],
+    "allScheduledVideos": [
+      {
+        "id": "8IbWOGqRPDA",
+        "title": "The Dentist Who Proved Anesthesia After Students Called It a Fake",
+        "privacy": "private",
+        "publishAt": "2027-02-11T18:00:00Z"
+      },
+      {
+        "id": "bJkyjRru668",
+        "title": "Evolution: The Letter That Forced Darwin to Publish",
+        "privacy": "private",
+        "publishAt": "2026-12-31T18:00:00Z"
+      }
+    ]
+  },
+  "channelAudit": {
+    "videosAudited": 88,
+    "rawPlaylistRows": 89,
+    "pagesScanned": 2,
+    "uniquePlaylistIds": 86,
+    "directLookupRecovered": 2,
+    "errors": 0,
+    "exitCode": 0,
+    "targetLine": "PASS  long  8IbWOGqRPDA  private 2027-02-11 18:00 UK  The Dentist Who Proved Anesthesia After Students Called It a Fake (paid product placement: false)"
+  },
+  "packageLint": {
+    "command": "npm run lint:package -- --film 011",
+    "status": "PASS",
+    "warnings": [
+      "[title.length] title is 65 chars (aim <= 60; Chief-locked title preserved)"
+    ]
+  }
+}
