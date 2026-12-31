@@ -3,7 +3,7 @@
   "title": "The Dentist Who Proved Anesthesia After Students Called It a Fake",
   "air": "2027-02-11",
   "ready_by": "2026-12-06",
-  "summary": "Approved by Ben (J7396), uploaded Private as 8IbWOGqRPDA scheduled Thu 11 Feb 2027 18:00 London (J7443, PR #1407 merged), and Studio finish completed in J7508 (Altered=Yes, Paid=No, Premiere off, aligned v05 en-GB SRT serving, end screen Subscribe+_C92tIJCk8A, cards 5:55/8:08, thumbnail-only T070 B vs C v02 armed; follow-ups J7510-J7514 queued). Left: Chief acceptance of J7508 PR and releasePass.",
+  "summary": "Approved by Ben (J7396), uploaded Private as 8IbWOGqRPDA scheduled Thu 11 Feb 2027 18:00 London (J7443, PR #1407 merged), and Studio finish completed in J7508 (Altered=Yes, Paid=No, Premiere off, aligned v05 en-GB SRT serving, end screen Subscribe+_C92tIJCk8A, cards 5:55/8:08, thumbnail-only T070 B vs C v02 armed; follow-ups J7510-J7514 queued). Chief codex accepted Studio completion and releasePass on 31 Dec 2026.",
   "stages": {
     "topic": {
       "state": "done",
@@ -96,7 +96,7 @@
       "note": "Ben approved master_v05 (cb0543d9…) on the board via J7396."
     },
     "scheduled": {
-      "state": "doing",
+      "state": "done",
       "due": "2027-02-09",
       "owner": "codex",
       "since": "2026-12-31",
@@ -105,14 +105,14 @@
         2,
         2
       ],
-      "steps_unit": "steps (API Private upload PR #1407 merged -> Studio finish J7508 submitted)",
-      "left": "Chief review/acceptance of J7508 receipts & releasePass",
-      "eta": "2027-01-05",
-      "waiting": "Chief review/acceptance of J7508 Studio finish PR and releasePass (pre-air lane checks J7510/J7511, post-public pin J7512, T070 start/read J7513/J7514 queued)",
-      "note": "J7443 (PR #1407 merged) uploaded master_v05 (cb0543d9…) Private as 8IbWOGqRPDA scheduled 2027-02-11T18:00:00Z. J7508 (31 Dec 2026, gemini) completed and hard-reload verified Studio finish: processed/HD, 0 copyright claims, full 88-video channel scan (0 clashes), Altered=Yes, Paid=No, Premiere off, aligned en-GB SRT serving (AUieDaZf…), end screen Subscribe+_C92tIJCk8A (8:21:11-8:41:11), cards 5:55 _C92tIJCk8A + 8:08 ETynHpIYLeY, thumbnail-only T070 armed (B vs C v02, no title test), channel:audit 88 videos 0 errors. releasePass stays false until Chief accepts."
+      "steps_unit": "steps (Private upload and Chief-accepted Studio finish)",
+      "left": "",
+      "eta": "",
+      "waiting": "",
+      "note": "J7443 (PR #1407 merged) uploaded master_v05 (cb0543d9…) Private as 8IbWOGqRPDA scheduled 2027-02-11T18:00:00Z. J7508 (31 Dec 2026, gemini) completed and hard-reload verified Studio finish: processed/HD, 0 copyright claims, full 88-video channel scan (0 clashes), Altered=Yes, Paid=No, Premiere off, aligned en-GB SRT serving (AUieDaZf…), end screen Subscribe+_C92tIJCk8A (8:21:11-8:41:11), cards 5:55 _C92tIJCk8A + 8:08 ETynHpIYLeY, thumbnail-only T070 armed (B vs C v02, no title test), channel:audit 88 videos 0 errors. Chief codex ACCEPT, 31 Dec 2026; releasePass true; docs/reviews/J7508/REVIEW.md."
     }
   },
   "claims": [],
-  "next": "Chief reviews and accepts J7508 Studio finish PR + OWB T070 PR (setting releasePass). Pre-air lane checks queued (J7510 4 Feb, J7511 9 Feb); post-public pin (J7512) and T070 start/14d read (J7513/J7514) held for Thu 11 Feb 2027 18:00 London.",
+  "next": "Pre-air lane checks J7510 on 4 Feb and J7511 on 9 Feb. After verified Public: J7512 pin and J7513 T070 start confirmation; J7514 result read 14 days after observed start. Air remains 11 Feb 2027 18:00 London.",
   "youtubeId": "8IbWOGqRPDA"
 }
