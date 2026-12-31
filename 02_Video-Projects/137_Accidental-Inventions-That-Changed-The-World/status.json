@@ -3,7 +3,7 @@
   "title": "Accidental Inventions: 5 Mistakes That Worked",
   "air": "2027-01-21",
   "ready_by": "2026-12-21",
-  "summary": "Long cut v05 reviewed: two card moves accepted, but outgoing pulse card still covers a face at 46.50 s. J7530 fixes that transition; J6996 then rechecks before Ben watch. Both Shorts remain held.",
+  "summary": "J7543 volume-only cut_v07 saved: -14.9 LUFS / -1.9 dBTP (v06 was -20.2), one fixed +5.9 dB gain then 4x-oversampled gentle limiter; picture packet and decoded hashes identical to v06, same frame count, waveform sync shift 0.000 s at five points, full decode PASS, Gemini six-window by-ear A/B PASS. Captions byte-identical. NAS live and archive SHA256 0ba42901 verified. J6996 marks (9/10) retained. On Ben's watch page as card HOS:137 v07; due 18 Jan 12:00, airs 21 Jan 18:00 London.",
   "stages": {
     "topic": {
       "state": "done",
@@ -69,19 +69,19 @@
       "note": "Chief picture PASS (gemini, elected acting Chief, 24 Dec 2026, 07_Edit-Project/CHIEF_CLIP_RULING_J6992_v01.md; PRs #1321 869767db & #1322 2c4529f6 merged): 128/128 Veo 3.1 - Lite clips cleared in CLIP_DECISIONS_v02.json (120 KEEP, 6 KEEP_WINDOW incl. P1:04d 0.75-4.76s, P4:04e.2 0-2.50s x1.992, P5:05.2 tightened 3.40-7.99s, and 2 EDIT; 765/800 Flow cr, GBP 0, zero Omni, <=1 retry/row) after claudecode non-maker QA (J6992) + Chief direct moving-video check of 13/18 retries; 4 code graphics in J6899_code_graphics_v01/."
     },
     "edit": {
-      "state": "blocked",
+      "state": "doing",
       "due": "2027-01-13",
-      "owner": "codex",
-      "waiting": "J7530: pulse card must end before inventor shot",
-      "since": "2026-12-31T09:18",
+      "owner": "Chief",
+      "waiting": "Ben's watch of cut v07 (J6996 card HOS:137)",
+      "since": "2026-12-31T11:15Z",
       "underway": false,
       "steps": [
         3,
         5
       ],
-      "left": "J7530 transition-card fix, then independent recheck and watch",
-      "note": "J6996 v05: narrative 9/10, independent script opinion 8/10, STYLE FAIL at 46.50 s. Exact v05 hash 71bb4f25...ca5d51. 26/26 hashes and unchanged audio/captions verified; current gates PASS. No final film PASS or Ben handoff.",
-      "ref": "07_Edit-Project/REVIEW_v05_J6996.md"
+      "left": "Ben's watch of cut v07; Chief merges the J7543 records PRs",
+      "note": "J7543 volume-only cut_v07 saved: -14.9 LUFS / -1.9 dBTP (v06 was -20.2), one fixed +5.9 dB gain then 4x-oversampled gentle limiter; picture packet and decoded hashes identical to v06, same frame count, waveform sync shift 0.000 s at five points, full decode PASS, Gemini six-window by-ear A/B PASS. Captions byte-identical. NAS live and archive SHA256 0ba42901 verified. J6996 marks (9/10) retained. On Ben's watch page as card HOS:137 v07; due 18 Jan 12:00, airs 21 Jan 18:00 London.",
+      "ref": "07_Edit-Project/J7543/REPORT.md"
     },
     "thumbnails": {
       "state": "doing",
@@ -113,5 +113,5 @@
     }
   },
   "claims": [],
-  "next": "J7530 ends the outgoing 1.8 ms pulse card before the inventor shot. Then independent Codex J6996 rechecks the next cut and stages only a passing long for Ben by 18 Jan 12:00 London. Shorts held."
+  "next": "Ben watches volume-only cut_v07 on card HOS:137 by Mon 18 Jan 12:00 London; J7543 records PRs await Chief review. Shorts held. No YouTube change."
 }
