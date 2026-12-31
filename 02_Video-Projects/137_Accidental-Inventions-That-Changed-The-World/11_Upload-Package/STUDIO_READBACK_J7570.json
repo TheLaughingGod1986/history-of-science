@@ -1,0 +1,168 @@
+{
+  "videoId": "OvihnNCacmg",
+  "title": "Accidental Inventions: 5 Mistakes That Worked",
+  "privacy": "VIDEO_PRIVACY_PRIVATE",
+  "channelId": "UCXp7HkBIl1LgaznXuZHJyRg",
+  "scheduledPublishingDetails": {
+    "scheduledPublishings": [
+      {
+        "scheduledTimeSeconds": "1800554400",
+        "action": "SCHEDULED_PUBLISHING_ACTION_SET_PUBLIC",
+        "status": "SCHEDULED_PUBLISHING_STATUS_SCHEDULED"
+      }
+    ]
+  },
+  "paidProductPlacement": "VIDEO_PAID_PRODUCT_PLACEMENT_NO",
+  "academicLearning": {
+    "types": [
+      "LEARNING_VIDEO_TYPE_CONCEPT_OVERVIEW"
+    ],
+    "educationalSystem": "EDUCATIONAL_SYSTEM_ENGLAND",
+    "unparsedProblemDescription": ""
+  },
+  "mfkSettings": {
+    "mfkByCreator": "VIDEO_MADE_FOR_KIDS_NOT_MFK",
+    "mfkWithoutCreatorInput": "VIDEO_MADE_FOR_KIDS_UNKNOWN",
+    "overrideEnabled": true,
+    "effectiveMfk": "VIDEO_MADE_FOR_KIDS_NOT_MFK",
+    "imposer": "VIDEO_MADE_FOR_KIDS_IMPOSER_SELF"
+  },
+  "alteredContentSettings": {
+    "creatorDisclosedHasAlteredContent": "VIDEO_HAS_ALTERED_CONTENT_YES"
+  },
+  "autoPlacesMentionedSettings": {
+    "creatorOptOut": true
+  },
+  "commentSettings": {
+    "commentsEnabledState": "VIDEO_COMMENTS_ENABLED_STATE_ON",
+    "allowedCommenterMode": "ALLOWED_COMMENTER_MODE_ANYONE",
+    "commenterMinimumSubscriptionTime": "COMMENTER_MINIMUM_SUBSCRIPTION_TIME_ANY"
+  },
+  "audioLanguage": {
+    "languageCode": "en-GB"
+  },
+  "metadataLanguage": {
+    "languageCode": "en-GB"
+  },
+  "uncaptionedReason": "VIDEO_UNCAPTIONED_REASON_NO_US_TV_CONTENT",
+  "experiment": {
+    "experimentId": 1,
+    "state": "CREATOR_EXPERIMENT_STATE_INITIALIZED",
+    "armCount": "CREATOR_EXPERIMENT_ARM_COUNT_3",
+    "ineligibilityReasons": [
+      {
+        "type": "CREATOR_EXPERIMENT_INELIGIBILITY_REASON_TYPE_NOT_PUBLIC"
+      }
+    ],
+    "experimentConfiguration": {
+      "hasThumbnails": true,
+      "hasTitles": false
+    },
+    "arms": [
+      "B v01 WRONG RESISTOR",
+      "A v02 CRACKED GLASS",
+      "C v03 SAVED BY MOULD"
+    ]
+  },
+  "readAt": "2026-12-31T14:28:21.890046+00:00",
+  "endScreen": {
+    "videoId": "frP_YrNShsU",
+    "subscribe": true,
+    "start": "9:36:05",
+    "end": "9:56:05",
+    "positions": "fixed video lower left; Subscribe lower right",
+    "verified": "saved, reloaded, both targets and 20s interval; final cream card reviewed"
+  },
+  "cards": [
+    {
+      "atSeconds": 300,
+      "videoId": "frP_YrNShsU",
+      "reloadVerified": true
+    },
+    {
+      "atSeconds": 460,
+      "videoId": "_C92tIJCk8A",
+      "reloadVerified": true
+    }
+  ],
+  "premiere": false,
+  "educationLevelNote": "Key stage 4 selected and saved but reset to None after reload; left None under standing closest-level-if-it-saves rule. Mixed-topic film: exam/course blank.",
+  "releasePass": false,
+  "evidenceDirectory": "NAS film 11_Upload-Package/J7570-evidence",
+  "evidenceFiles": [
+    {
+      "file": "ai_paid_audience.png",
+      "sha256": "6e07c19d5949e5129dde8d712f14cf5a1dcd38a2fd1fc855d5e16bba3a0a6efe"
+    },
+    {
+      "file": "captions_saved.png",
+      "sha256": "336246a15b66ef1f18b6d21881427c45e964c6feea582daa5c31f74eb0165e79"
+    },
+    {
+      "file": "cards_germs.png",
+      "sha256": "eb193a691369adbfe6d2d939f09009b5c41790768e27aadbc61c05ca721dcaec"
+    },
+    {
+      "file": "cards_xrays.png",
+      "sha256": "69b9fb44030f7afbc2b14a586e6d86dcf50c069d0f2cada91d38ce2970ededaf"
+    },
+    {
+      "file": "education.png",
+      "sha256": "672a42ad9c01bc2965304701f549e639d2c42bb9aab2b0caf825846612cd287f"
+    },
+    {
+      "file": "end_screen_clear.png",
+      "sha256": "c0c5e43ba240876e7013f4c810bbde478142fb0d22672733551b32cf7f9e920a"
+    },
+    {
+      "file": "end_screen_final.png",
+      "sha256": "79535efea4ff366d301a5df53743892b3296c7dca1d9459e658759f9bbb677d3"
+    },
+    {
+      "file": "end_screen_final_verified.png",
+      "sha256": "5d54944cc2cb00832519f51dada7455ad6f8f716f98b6f64fc0e003f1dccea1a"
+    },
+    {
+      "file": "end_screen_saved.png",
+      "sha256": "7c25fe446b97913782ba8bd8cf2be7d6358e6177621e5c5d2d5fb2f1b865a159"
+    },
+    {
+      "file": "test_before_set.png",
+      "sha256": "544ed7d3971ae89b5c31c1442a051da6d5353e841eea8d3e7e8d668673cfedbd"
+    },
+    {
+      "file": "test_saved.png",
+      "sha256": "8b4e8081558dd659e3db3ce716ffb16cab70389bdb5181f7644e33cb2a5c3d32"
+    },
+    {
+      "file": "visibility.png",
+      "sha256": "77a9332e6808454a65c86171cdd71c055a7089cd9743b2c69385de58a8e29c66"
+    }
+  ],
+  "followups": [
+    {
+      "id": "J7571",
+      "type": "public",
+      "checkAt": "2027-01-21T18:10:00Z",
+      "title": "HOS 137 public launch: post and pin approved question"
+    },
+    {
+      "id": "J7572",
+      "type": "test",
+      "checkAt": "2027-02-04T18:15:00Z",
+      "title": "HOS 137 thumbnail-only test 14-day readback"
+    },
+    {
+      "id": "J7573",
+      "type": "date",
+      "checkAt": "2027-01-14T09:00:00Z",
+      "title": "HOS 137 seven-day launch lane check"
+    },
+    {
+      "id": "J7574",
+      "type": "date",
+      "checkAt": "2027-01-19T18:00:00Z",
+      "title": "HOS 137 48-hour launch lane check"
+    }
+  ]
+}

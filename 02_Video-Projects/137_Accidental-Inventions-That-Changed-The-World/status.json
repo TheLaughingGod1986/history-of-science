@@ -9,7 +9,7 @@
       "state": "done",
       "due": "2026-11-26",
       "owner": "Claude",
-      "note": "J3503 Rule-E topic go/no-go review GO (95.8/100, 10/10 gates PASS after fixes, 2026-11-24); retired colliding Title A (5 live collisions) for 'Accidental Inventions: 5 Mistakes That Worked' (45c, 0 collisions), fixed Thumb A/B \u00a72.2/\u00a72.5/\u00a72.B copy (NEARLY TRASHED / WRONG RESISTOR), locked Safety Glass over Microwave (zero overlap with HOS:129), verified 0 Short collisions & strict neighbours (3 >=1M in neighbours.json + SciShow 1.48M), logged 6 script guardrails, and queued script job J3513"
+      "note": "J3503 Rule-E topic go/no-go review GO (95.8/100, 10/10 gates PASS after fixes, 2026-11-24); retired colliding Title A (5 live collisions) for 'Accidental Inventions: 5 Mistakes That Worked' (45c, 0 collisions), fixed Thumb A/B §2.2/§2.5/§2.B copy (NEARLY TRASHED / WRONG RESISTOR), locked Safety Glass over Microwave (zero overlap with HOS:129), verified 0 Short collisions & strict neighbours (3 >=1M in neighbours.json + SciShow 1.48M), logged 6 script guardrails, and queued script job J3513"
     },
     "script": {
       "state": "done",
@@ -40,7 +40,7 @@
       "owner": "Codex",
       "since": "2026-12-22T00:47",
       "underway": false,
-      "note": "Chief VO PASS 22 Dec 2026 (claude): long Parts 01-05 v01. Accepted as spoken: \u00c5ke rendering, and \"the\" for \"a\" at 0:34.9 of Part 01; captions follow the spoken words.",
+      "note": "Chief VO PASS 22 Dec 2026 (claude): long Parts 01-05 v01. Accepted as spoken: Åke rendering, and \"the\" for \"a\" at 0:34.9 of Part 01; captions follow the spoken words.",
       "ref": "02_Voiceover/CHIEF_VO_RULING_2026-12-22.md"
     },
     "shorts_scripts": {
@@ -57,7 +57,7 @@
       "waiting": "",
       "since": "2026-12-17T04:55",
       "underway": false,
-      "note": "VO PASS (Claude, independent Chief, J6033, 17 Dec 2026; 02_Voiceover/CHIEF_SHORTS_VO_PASS_J6033.md): S01 hos137_s01_scriptv03_t1_fallback.wav (7e75c5ca..., 18.34s / 18.74s cut), S02 hos137_s02_scriptv03_t1_fallback.wav (d3151d85..., 18.25s / 18.65s cut); atempo 1.03, no pause cuts; Gemini native-audio KEEP (J6033/REVIEW.md). S01 overlay 10k\u03a9 \u2192 1M\u03a9 at 6.32-8.59s; S02 none."
+      "note": "VO PASS (Claude, independent Chief, J6033, 17 Dec 2026; 02_Voiceover/CHIEF_SHORTS_VO_PASS_J6033.md): S01 hos137_s01_scriptv03_t1_fallback.wav (7e75c5ca..., 18.34s / 18.74s cut), S02 hos137_s02_scriptv03_t1_fallback.wav (d3151d85..., 18.25s / 18.65s cut); atempo 1.03, no pause cuts; Gemini native-audio KEEP (J6033/REVIEW.md). S01 overlay 10kΩ → 1MΩ at 6.32-8.59s; S02 none."
     },
     "picture": {
       "state": "done",
@@ -99,7 +99,7 @@
       "left": "Shorts custom covers and final-cut duration badge re-check after edit lock",
       "eta": "2027-01-13",
       "waiting": "All 3 long T&C arms Chief-PASSed (B v01 launch, A v02 test B, C v03 SAVED BY / MOULD test C per J6257/J6362); waiting on final edit/Shorts for final-cut badge check and Shorts covers",
-      "note": "J6234 (gemini worker, 17 Dec 2026, Chief FIX on J6233): replaced A hook with CRACKED (cream) / GLASS (gold) on approved Plate A art (A v02 sha256 0c0158e4b37a4987...), preserved A v01 (46d53310...) and provisionally preferred B v01 WRONG / RESISTOR (2bc9326b...) untouched, and built third T&C arm C v01 100x / TOO BIG (3bcf6273...) from newly minted 0-cr Flow Nano Banana 2.1 plate02 (exact 4-band Brown-Black-Green-Gold 1 MOhm resistor + compact amber epoxy pacemaker + golden heartbeat spike; 0 Flow credits, 9980->9980, \u00a30 cash; plate01 preserved as provenance). Verified all visual claims against locked FACT_NOTES_v02.md, 168x94 thumb_preview, style_sheet family vs live 001-004, and 8:30 badge clearance; all 19 NAS SHA-256 hashes verified. Packaging panel dispatched; J6233 held for Chief pick after panel (no upload/test/PASS). J6257 Chief ruling (Codex, 17 Dec): B v01 KEEP for launch, A v02 KEEP as test B; C v01 FIX (unnamed hook, physical-size ambiguity, merged hero at phone size). J6258 owns zero-spend third-arm correction. PICK_J6257.md records the ruling; three compliant variants still required. J6361 (claudecode worker, 18 Dec 2026, after J6262 Chief FIX on C v02): built third T&C arm C v03 SAVED BY (cream) / MOULD (gold) cec6a9b595023cdc... on a new 0-credit Flow Nano Banana 2.1 Petri-dish plate05 (Fleming 1928 dish, blue-green Penicillium, clear halo, golden colonies; Explorer and dish fully in frame; badge corner clear; 0 Flow credits 9980->9980, \u00a30). plate03/04 rejected for clipping (\u00a72.7). THUMBS_INDEX_v03.json; all 52 prior NAS files hash-verified unchanged. J6362 Chief ruling (Gemini elected acting Chief, 18 Dec 2026, non-maker): PASS / ACCEPT C v03 SAVED BY / MOULD (cec6a9b5...) as third T&C arm alongside B v01 (launch) and A v02 (test B). Merged HOS PR #1216 (4666f414) and OWB review PR #2095 (9ac96c2c); recorded in ACCEPT_C_V03_J6362.md. Shorts covers and final-cut badge duration check wait on final edit."
+      "note": "J6234 (gemini worker, 17 Dec 2026, Chief FIX on J6233): replaced A hook with CRACKED (cream) / GLASS (gold) on approved Plate A art (A v02 sha256 0c0158e4b37a4987...), preserved A v01 (46d53310...) and provisionally preferred B v01 WRONG / RESISTOR (2bc9326b...) untouched, and built third T&C arm C v01 100x / TOO BIG (3bcf6273...) from newly minted 0-cr Flow Nano Banana 2.1 plate02 (exact 4-band Brown-Black-Green-Gold 1 MOhm resistor + compact amber epoxy pacemaker + golden heartbeat spike; 0 Flow credits, 9980->9980, £0 cash; plate01 preserved as provenance). Verified all visual claims against locked FACT_NOTES_v02.md, 168x94 thumb_preview, style_sheet family vs live 001-004, and 8:30 badge clearance; all 19 NAS SHA-256 hashes verified. Packaging panel dispatched; J6233 held for Chief pick after panel (no upload/test/PASS). J6257 Chief ruling (Codex, 17 Dec): B v01 KEEP for launch, A v02 KEEP as test B; C v01 FIX (unnamed hook, physical-size ambiguity, merged hero at phone size). J6258 owns zero-spend third-arm correction. PICK_J6257.md records the ruling; three compliant variants still required. J6361 (claudecode worker, 18 Dec 2026, after J6262 Chief FIX on C v02): built third T&C arm C v03 SAVED BY (cream) / MOULD (gold) cec6a9b595023cdc... on a new 0-credit Flow Nano Banana 2.1 Petri-dish plate05 (Fleming 1928 dish, blue-green Penicillium, clear halo, golden colonies; Explorer and dish fully in frame; badge corner clear; 0 Flow credits 9980->9980, £0). plate03/04 rejected for clipping (§2.7). THUMBS_INDEX_v03.json; all 52 prior NAS files hash-verified unchanged. J6362 Chief ruling (Gemini elected acting Chief, 18 Dec 2026, non-maker): PASS / ACCEPT C v03 SAVED BY / MOULD (cec6a9b5...) as third T&C arm alongside B v01 (launch) and A v02 (test B). Merged HOS PR #1216 (4666f414) and OWB review PR #2095 (9ac96c2c); recorded in ACCEPT_C_V03_J6362.md. Shorts covers and final-cut badge duration check wait on final edit."
     },
     "ben_ok": {
       "state": "done",
@@ -113,20 +113,22 @@
     "scheduled": {
       "state": "doing",
       "due": "2027-01-19",
-      "owner": "Chief",
+      "owner": "codex",
       "since": "2026-12-31T13:58Z",
       "underway": false,
-      "waiting": "Chief review/merge of J7560 HOS PR and Studio finish (en-GB captions, end screen, cards, 3-way T&C, Altered=Yes check)",
+      "waiting": "Chief completion receipt review of J7570; launch follow-ups queued",
       "steps": [
-        1,
+        2,
         2
       ],
       "steps_unit": "steps",
-      "left": "Studio finish and Chief merge",
+      "left": "Chief completion check; future launch conditions",
       "eta": "2027-01-14",
-      "note": "J7560 (31 Dec 2026): cut_v07 (0ba42901...) uploaded Private as OvihnNCacmg scheduled Thu 21 Jan 2027 18:00Z with Chief-picked Launch Thumb B v01 (2bc9326b...) and playlist PLEbpfUzWzcXU. API readback (API_READBACK_J7560.json: processed, PT9M57S) and channel:audit PASS. DO NOT UPLOAD AGAIN. Remaining: Chief merge + Studio finish (captions, end screen, cards, 3-way T&C B/A/C, Altered=Yes, post-Public pin)."
+      "note": "J7570: existing OvihnNCacmg Studio finish saved and reload verified; serving en-GB standard captions, AI Yes/Paid No/not-MFK, Subscribe + X-rays, cards 300s/460s; thumbnail-only experiment 1 armed B/A/C, INITIALIZED pending Public; schedule unchanged 2027-01-21T18:00Z. Lint PASS; audit 91 videos zero errors. releasePass false pending Chief review.",
+      "ref": "11_Upload-Package/STUDIO_FINISH_J7570.md"
     }
   },
   "claims": [],
-  "next": "Chief reviews and merges J7560 HOS PR (OvihnNCacmg Private for Thu 21 Jan 2027 18:00Z) and queues Studio finish (captions, end screen, cards, 3-way T&C, Altered=Yes check). DO NOT UPLOAD AGAIN."
+  "next": "Chief checks J7570 Studio completion receipt; follow-up public pin, thumbnail readback, Jan14/Jan19 lane checks queued. Do not upload again.",
+  "releasePass": false
 }
