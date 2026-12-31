@@ -1,0 +1,150 @@
+P1:01a     1.9s flow_p1_01a                  ok
+P1:01b     5.3s flow_p1_01b                  ok
+P1:03a     8.4s flow_p1_03a                  ok
+P1:03a2    11.0s flow_n2_safetya              ok
+P1:03b    13.9s flow_p1_03b                  ok
+P1:03c    17.3s flow_p1_03c                  ok
+P1:04a    21.2s archive_p1_04a               ok (reviewed_ok: split panel: horizontal seam at 0.807)
+P1:04b    26.0s flow_p1_04b                  ok
+P1:04c    31.4s flow_p1_04c                  ok
+P1:05a    35.9s archive_p1_05a               ok
+P1:05b    39.5s archive_p1_05b               ok (reviewed_ok: split panel: horizontal gutter at 0.915)
+P1:06    43.1s flow_p1_06                   ok
+P1:07a    46.9s code_graphic_p1_07a          ok
+P1:07b    51.3s code_graphic_p1_07b          WARN low detail: edge density 0.0125 < film p5 0.0171
+P1:07c    55.4s flow_p1_07c                  ok
+P1:08a    59.0s flow_p1_08a                  ok
+P1:08b    63.0s flow_p1_08b                  ok
+P1:08c    66.7s flow_p1_08c                  ok
+N1:DC_DROPa    70.9s code_graphic_n1_dc_dropa     WARN low detail: luma std 14.08 < 18.0; low detail: edge density 0.0161 < film p5 0.0171
+N1:DC_DROPb    75.7s code_graphic_n1_dc_dropb     ok
+N1:STATIONS    80.0s flow_n1_stations             ok
+N1:LAMPa    83.8s flow_n1_lampa                ok
+N1:LAMPb    86.9s flow_n1_lampb                ok
+P2:01    89.1s hos_card_p2_01               ok
+P2:02a    91.9s code_graphic_p2_02a          WARN low detail: luma std 8.94 < 18.0; low detail: edge density 0.0048 < film p5 0.0171 (reviewed_ok: low detail: luma std 8.94 < 13.44 and edge density 0.0048 < 0.0259 (absolute floor))
+P2:02b    96.9s flow_p2_02b                  ok
+P2:02c   102.2s code_graphic_p2_02c          ok
+P2:02d   107.1s heat_overlay_moving_v08      ok
+N2:SAFETYa   112.4s archive_moving_v08           ok
+N2:SAFETYb   118.1s flow_n2_safetyb              ok
+N2:INDUCTIONa   123.5s code_graphic_n2_inductiona   WARN low detail: luma std 10.25 < 18.0; low detail: edge density 0.0043 < film p5 0.0171 (reviewed_ok: low detail: luma std 10.25 < 13.44 and edge density 0.0043 < 0.0259 (absolute floor))
+N2:INDUCTIONb   127.0s code_graphic_n2_inductionb   WARN low detail: luma std 14.04 < 18.0; low detail: edge density 0.0136 < film p5 0.0171
+N2:INDUCTIONc   130.3s flow_n2_inductionc           ok
+N2:INDUCTIONd   135.4s code_graphic_n2_inductiond   ok
+P2:03a   140.1s flow_p2_03a                  ok (reviewed_ok: split panel: horizontal seam at 0.811)
+P2:03b   144.6s flow_p2_03b                  ok
+P2:04a   149.0s flow_p2_04a                  ok
+P2:04b   152.8s flow_p2_04b                  ok
+P2:05a   157.3s archive_p2_05a               ok
+P2:05b   161.5s flow_p2_05b                  ok
+P2:06   164.9s archive_p2_06                ok
+P2:07a   168.8s flow_p2_07a                  ok
+P2:07b   173.3s flow_p2_07b                  ok
+P2:08a   177.5s code_graphic_p2_08a          WARN low detail: luma std 12.66 < 18.0 (reviewed_ok: low detail: luma std 12.66 < 13.44 and edge density 0.0218 < 0.0259 (absolute floor))
+P2:08b   182.1s code_graphic_p2_08b          WARN low detail: luma std 14.23 < 18.0
+P2:08c   186.8s flow_p2_08c                  ok
+P2:08d   191.6s flow_p2_08d                  ok
+P2:08e   196.8s code_graphic_p2_08e          ok
+P2:08f   202.0s code_graphic_p2_08f          ok
+P2:09a   205.7s flow_p2_09a                  ok
+P2:09b   208.7s flow_p2_09b                  ok
+P2:09c   213.7s flow_p2_09c                  ok
+P3:01   217.4s hos_card_p3_01               ok
+P3:02a   220.2s flow_p3_02a                  ok
+P3:02b   223.4s flow_p3_02b                  ok
+P3:02c   226.5s flow_p3_02c                  ok
+P3:03a   231.2s archive_p3_03a               ok
+P3:03b   236.2s flow_p3_03b                  ok
+P3:04a   239.5s flow_p3_04a                  ok
+P3:04b   243.5s flow_p3_04b                  ok
+P3:05a   248.7s flow_p3_05a                  ok
+P3:05b   252.5s code_graphic_p3_05b          WARN low detail: luma std 14.39 < 18.0; low detail: edge density 0.0154 < film p5 0.0171
+P3:05c   256.8s flow_p3_05c                  ok
+N3:ROTATINGa   262.6s code_graphic_n3_rotatinga    WARN low detail: edge density 0.012 < film p5 0.0171
+N3:ROTATINGb   268.3s flow_n3_rotatingb            ok
+N3:ROTATINGc   273.5s flow_n3_rotatingc            ok
+P3:06   278.2s flow_p3_06                   ok
+P3:07   283.1s archive_p3_07                ok
+P3:08   287.2s flow_p3_08                   ok
+P3:09a   290.9s archive_p3_09a               ok
+P3:09b   295.6s flow_p3_09b                  ok
+P3:09c   300.1s archive_p3_09c               ok
+P3:09d   305.0s flow_p3_09d                  ok
+N3:BOTHa   310.4s flow_n3_botha                ok
+N3:BOTHb   315.1s flow_n3_bothb                ok
+P4:01   317.8s hos_card_p4_01               ok
+P4:03a   320.5s flow_p4_03a                  ok
+P4:03b   324.8s flow_p4_03b                  ok
+P4:02a   328.8s archive_p4_02a               ok
+P4:02b   333.2s flow_p4_02b                  ok
+P4:04a   338.3s archive_p4_04a               ok
+P4:04b   344.0s flow_p4_04b                  ok
+P4:04d   349.4s flow_p4_04d                  ok
+P4:05a   354.2s archive_p4_05a               ok (reviewed_ok: split panel: vertical gutter at 0.907)
+P4:05b   359.1s flow_p4_05b                  ok
+P4:06a   362.7s flow_p4_06a                  ok
+P4:06b   365.9s archive_p4_06b               ok
+P4:07a   369.3s archive_p4_07a               ok
+P4:07b   373.2s flow_p4_07b                  ok
+P4:07c   377.6s flow_p4_07c                  ok
+P4:08a   381.0s flow_p4_08a                  ok
+P4:08b   385.1s flow_p4_08b                  ok
+P4:08c   390.5s flow_p4_08c                  ok
+P4:09a   394.6s flow_p4_09a                  ok
+P4:09b   397.8s flow_p4_09b                  ok
+P4:09c   401.6s flow_p4_09c                  ok
+P4:09d   406.4s flow_p4_09d                  ok
+N4:FACEOFFa   411.8s flow_n4_faceoffa             ok
+N4:FACEOFFb   415.7s flow_n4_faceoffb             ok
+P5:01   417.6s hos_card_p5_01               ok
+P5:02a   420.4s archive_p5_02a               ok
+P5:02b   424.7s flow_p5_02b                  ok
+P5:02c   430.6s flow_p5_02c                  ok
+P5:03a   436.7s flow_p5_03a                  ok
+P5:03b   440.9s flow_p5_03b                  ok
+P5:03c   444.8s flow_p5_03c                  ok
+P5:03d   448.8s flow_p5_03d                  ok
+P5:03e   452.9s flow_p5_03e                  ok
+P5:03f   457.5s flow_p5_03f                  ok
+P5:04a   461.3s archive_p5_04a               ok (reviewed_ok: split panel: horizontal seam at 0.807)
+P5:04b   464.8s flow_p5_04b                  ok
+P5:04c   467.9s archive_p5_04c               ok
+P5:05   471.6s flow_p5_05                   ok
+P5:06a   476.8s flow_p5_06a                  ok
+P5:06b   482.3s archive_p5_06b               ok
+P5:06c   487.1s flow_p5_06c                  ok
+P5:06d   491.3s flow_p5_06d                  ok
+P5:06e   495.2s archive_p5_06e               ok
+P5:06f   499.1s flow_p5_06f                  ok
+P5:07a   503.6s flow_p5_07a                  ok
+P5:07b   508.4s flow_p5_07b                  ok
+P5:08a   512.5s code_graphic_p5_08a          ok
+P5:08b   516.2s flow_p5_08b                  ok
+P5:08c   519.6s flow_p5_08c                  ok
+P6:01   521.7s hos_card_p6_01               ok
+N6:AC_WAVEa   524.5s flow_n6_ac_wavea             ok
+N6:AC_WAVEb   529.4s code_graphic_n6_ac_waveb     ok
+N6:AC_WAVEc   534.0s code_graphic_n6_ac_wavec     ok
+P6:02a   538.0s flow_p6_02a                  ok
+P6:02b   542.5s flow_p6_02b                  ok
+P6:02c   546.7s flow_p6_02c                  ok
+P6:03a   550.1s flow_p6_03a                  ok
+P6:03b   553.6s flow_p6_03b                  ok
+P6:03c   557.1s flow_p6_03c                  WARN low detail: edge density 0.0046 < film p5 0.0171
+N6:RECTIFYa   560.8s code_graphic_n6_rectifya     ok
+N6:RECTIFYb   566.0s code_graphic_n6_rectifyb     ok
+P6:04a   570.6s flow_p6_04a                  ok
+P6:04b   574.9s flow_p6_04b                  ok
+P6:04c   579.8s flow_p6_04c                  ok (reviewed_ok: split panel: horizontal seam at 0.05, horizontal seam at 0.065, horizontal seam at 0.213, horizontal seam at 0.226)
+P6:04d   584.3s flow_p6_04d                  ok
+P6:04e   588.8s flow_p6_04e                  ok
+P6:04f   593.4s flow_p6_04f                  ok
+N6:BOTHa   597.7s flow_n6_botha                ok
+N6:BOTHb   601.7s flow_n6_bothb                ok
+N6:NEXTa   605.4s archive_n6_nexta             ok
+N6:NEXTb   609.9s flow_n6_nextb                ok
+N6:NEXTc   614.2s flow_n6_nextc                ok
+N6:NEXTd   617.2s flow_n6_nextd                ok
+P6:05   620.7s hos_card_p6_05               ok
+polish gate PASS: 0 of 149 rows failed, 10 to look at -> /Volumes/MiniWork/scratch/J7515-final/evidence/polish_gate_v08.json

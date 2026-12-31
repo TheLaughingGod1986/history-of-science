@@ -3,7 +3,7 @@
   "title": "Why Do We Use AC Instead of DC? (Edison vs Tesla)",
   "air": "2027-01-07",
   "ready_by": "2026-12-07",
-  "summary": "J6863 independent audiovisual review of v06 (cd913397): FIX before Ben's watch \u2014 film score 8/10 with opening=0 (answerGivenAway at 0:06.5-0:14.2) and both new backgrounds (P2:02d, N2:SAFETYa) confirmed noticeable repeats; 8:24-8:44 audio clear (no dip needed).",
+  "summary": "J7515 v08: three scoped picture repairs delivered, machine gates pass, 18,252 untouched frames and AAC packets identical to v07; awaiting independent J7489 audiovisual check before Ben watch.",
   "stages": {
     "topic": {
       "state": "done",
@@ -69,9 +69,9 @@
       "note": "104 of 104 clips KEEP by a non-maker (CLIP_DECISIONS_v02.json: 101 in J6860, 3 retries in J6925); 28 diagrams and cards and 20 archive crops KEEP (PR #1280). Merged by Chief (claude) 24 Dec 2026: PRs #1279, #1282, #1287, #1288."
     },
     "edit": {
-      "state": "blocked",
+      "state": "doing",
       "due": "2027-01-03",
-      "waiting": "Chief authorization/dispatch for bounded v07 repair (opening answer trim + 2 Flow Veo Lite takes for P2:02d & N2:SAFETYa) and spot re-check before Ben's watch (due Mon 4 Jan 12:00 London)",
+      "waiting": "J7489 independent v08 audiovisual check, score and watch staging",
       "owner": "codex",
       "since": "2026-12-30T20:20Z",
       "underway": false,
@@ -80,9 +80,9 @@
         4
       ],
       "steps_unit": "steps",
-      "left": "bounded v07 repair (opening trim + 2 Lite backgrounds) and spot re-check",
+      "left": "independent v08 review and required watch staging",
       "eta": "2026-12-31",
-      "note": "J6863 (gemini, 30 Dec): full-runtime watch+listen on v06 cd913397 (632.714 s). First Look PASS (0.0s/0.0s), 8:24-8:44 Niagara swell clear (no dip needed), 20 inherited archive backdrops accepted per Chief ruling. FIX required before watch: (1) film score 8/10 NOT READY due to opening=0 (answerGivenAway at 0:06.5-0:14.2 + TRANSFORMERS LIFT AC; blind second opinion 6/10); (2) both new backgrounds P2:02d (1:54 vs 2:37) and N2:SAFETYa (1:59 vs 3:34) clearly noticeable repeats (up to 2 Flow Veo Lite 8 s takes pre-authorized by Chief)."
+      "note": "J7515 (31 Dec): v08 bfafd6c49ee7 at studio-live; picture_qa, polish_gate, music_gate, SFX level, cut_verify, decode and repository checks PASS. No new waiver. Untouched frames/AAC identical. Three scoped changes only, GBP 0. J7489 owns independent review; no approval or upload."
     },
     "thumbnails": {
       "state": "doing",

@@ -29,3 +29,25 @@ AAC packet identity: PASS
 ```
 
 No numerical freeze event on either replacement. Native final composite and 168x94 opening still inspected. Delivery is detached on tmux socket/session J7515-delivery; its log and .done file are recorded in J7515_CONTINUATION.md. NAS checksum and records PR remain unfinished at this run's time limit. No approval, upload or watch staging.
+
+## Verified delivery
+
+Studio-live master: `/Volumes/data/studio-live/History Of Science/02_Video-Projects/128_Edison-Tesla-Westinghouse-Why-Do-We-Use-AC-Instead-Of-DC/07_Edit-Project/cut_v08/hos128_cut_v08_with_music.mp4`. SHA256 `bfafd6c49ee71f7b7995ae17ec095757fcf771bb7ada58b5f300353afcd978bd`, 8,748,967,941 bytes, 622.714 s. NAS copy independently rehashed and matched.
+
+```
+picture QA PASS: 0 of 149 cuts fail, 10 to look at -> /Volumes/MiniWork/scratch/J7515-final/evidence/picture/PICTURE_QA.md, /Volumes/MiniWork/scratch/J7515-final/evidence/picture/picture_qa_review.jpg
+polish gate PASS: 0 of 149 rows failed, 10 to look at -> /Volumes/MiniWork/scratch/J7515-final/evidence/polish_gate_v08.json
+music gate PASS: hos128_joined_score_bed_v03.wav, 632.7 s, about 75.0 BPM, brief Pace: 62-78 BPM
+SFX level PASS: VO -19.5 LUFS, SFX -48.3 LUFS, 12 hits
+{"frames": 18681, "cuts": 148, "clear_cuts": 147, "lead_frames_min": 0, "lead_frames_max": 5, "lead_hist": {"0": 146, "5": 1}, "drifted_onto_speech": 0}
+full ffmpeg decode: exit 0
+check_all.sh 128: ALL CHECKS PASS
+untouched frame identity: PASS (18,252 frames, 0 mismatches)
+AAC audio packet identity: PASS
+```
+
+Ten inherited low-detail warnings remain for independent review; no new reviewed-ok entry. Physical-source audit: both replacements had zero previous uses; zero new reuse findings, twenty inherited findings unchanged under J6863. Numerical freeze checks and frame hashes are retained on the NAS; these are not a direct motion-perception claim.
+
+Next: existing J7489 independently checks v08, updates the film score and decides watch staging under its brief. No approval or upload by this job.
+
+Thread read to #8244970596.

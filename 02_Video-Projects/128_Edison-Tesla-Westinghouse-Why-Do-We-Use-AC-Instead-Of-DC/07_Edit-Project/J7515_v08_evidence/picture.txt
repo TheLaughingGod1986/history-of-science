@@ -1,0 +1,11 @@
+WARN   0:51 row P1:07b code_graphic_p1_07b: low detail: edge density 0.0125 < film p5 0.0171
+WARN   1:11 row N1:DC_DROPa code_graphic_n1_dc_dropa: low detail: luma std 14.08 < 18.0; low detail: edge density 0.0161 < film p5 0.0171
+WARN   1:32 row P2:02a code_graphic_p2_02a: low detail: luma std 8.94 < 18.0; low detail: edge density 0.0048 < film p5 0.0171
+WARN   2:03 row N2:INDUCTIONa code_graphic_n2_inductiona: low detail: luma std 10.25 < 18.0; low detail: edge density 0.0043 < film p5 0.0171
+WARN   2:07 row N2:INDUCTIONb code_graphic_n2_inductionb: low detail: luma std 14.04 < 18.0; low detail: edge density 0.0136 < film p5 0.0171
+WARN   2:57 row P2:08a code_graphic_p2_08a: low detail: luma std 12.66 < 18.0
+WARN   3:02 row P2:08b code_graphic_p2_08b: low detail: luma std 14.23 < 18.0
+WARN   4:13 row P3:05b code_graphic_p3_05b: low detail: luma std 14.39 < 18.0; low detail: edge density 0.0154 < film p5 0.0171
+WARN   4:23 row N3:ROTATINGa code_graphic_n3_rotatinga: low detail: edge density 0.012 < film p5 0.0171
+WARN   9:17 row P6:03c flow_p6_03c: low detail: edge density 0.0046 < film p5 0.0171
+picture QA PASS: 0 of 149 cuts fail, 10 to look at -> /Volumes/MiniWork/scratch/J7515-final/evidence/picture/PICTURE_QA.md, /Volumes/MiniWork/scratch/J7515-final/evidence/picture/picture_qa_review.jpg
