@@ -3,7 +3,7 @@
   "title": "Trinity Test Explained: Could It Ignite the Sky?",
   "air": "2027-01-14",
   "ready_by": "2026-12-14",
-  "summary": "J7542 volume-only cut_v07 saved: -14.9 LUFS / -1.8 dBTP; picture packet and decoded hashes identical to v06, 16758 frames, waveform sync shift 0.000 s at five points, decode PASS, Gemini four-window by-ear comparison PASS. NAS live and archive SHA256 verified. Existing story 9/10 and packaging 10/10 retained. Watch card J6885 updated in place to v07; due 11 Jan 12:00, air 14 Jan 18:00 London.",
+  "summary": "J7558 (31 Dec 2026): Ben OK'd cut_v07 on board (HOS:136, 12:54Z). Listing package v02 built (exact v06/v07 chapters, reconciled archive credits incl. Scherff CC BY-SA 3.0, Chief-picked Thumb A launch + B test, captions copy) and uploaded Private as oTzsw6RhEC8 scheduled Thu 14 Jan 2027 18:00Z with playlist PLEbpfUzWzcXU. API readback + lint:package + channel:audit PASS. Parked for Chief merge and Studio finish (captions, end screen, cards, T&C A/B, Altered=Yes check).",
   "stages": {
     "topic": {
       "state": "done",
@@ -29,10 +29,10 @@
       "state": "done",
       "due": "2026-12-04",
       "owner": "gemini",
-      "since": "2026-11-25",
+      "since": "2026-12-31T13:36Z",
       "underway": false,
       "waiting": "",
-      "note": "J3734 £0 pre-build: PACKAGE_MANIFEST.json (Thu 14 Jan 2027), Descriptions/trinity_test_long_description_v01.txt, Tags/trinity_test_long_tags_v01.txt pass lint:package; re-time chapters on VO PASS."
+      "note": "J7558 (31 Dec 2026): locked listing package for cut_v07 (545492f6...): Descriptions/trinity_test_long_description_v02.txt (11 Dec format, exact v06/v07 chapters, 6 sources, reconciled 7 archive credits incl. Scherff CC BY-SA 3.0), Tags/trinity_test_long_tags_v01.txt, Comments/trinity_test_pinned_comment_v01.txt, Captions/hos136_cut_v07.en-GB.srt (8fdc366a...), PACKAGE_MANIFEST.json (Thumb A launch + B test, playlist PLEbpfUzWzcXU, youtubeId oTzsw6RhEC8); lint:package --film 136 PASS."
     },
     "vo": {
       "state": "done",
@@ -78,20 +78,20 @@
       "note": "96 of 96 clips made (520 of 600 Flow credits, GBP 0). CLIP_DECISIONS_v02.json (J6948): 94 KEEP; P2:25b uses 0-1.6 s and P3:48a uses 0-2.25 s, both clean. Merged by Chief (claude) 24 Dec 2026: PRs #1289-#1298."
     },
     "edit": {
-      "state": "doing",
+      "state": "done",
       "due": "2027-01-06",
       "owner": "Chief",
-      "since": "2026-12-30T18:38Z",
+      "since": "2026-12-31T12:54Z",
       "underway": false,
-      "waiting": "independent cut review and film score (J6885)",
+      "waiting": "",
       "steps": [
-        5,
+        6,
         6
       ],
       "steps_unit": "stages",
-      "left": "independent cut review and film score (J6885)",
+      "left": "",
       "eta": "2026-12-31",
-      "note": "J7542 volume-only cut_v07 saved: -14.9 LUFS / -1.8 dBTP; picture packet and decoded hashes identical to v06, 16758 frames, waveform sync shift 0.000 s at five points, decode PASS, Gemini four-window by-ear comparison PASS. NAS live and archive SHA256 verified. Existing story 9/10 and packaging 10/10 retained. Watch card J6885 updated in place to v07; due 11 Jan 12:00, air 14 Jan 18:00 London."
+      "note": "J7542 volume-only cut_v07 (-14.9 LUFS / -1.8 dBTP, SHA-256 545492f6..., 558.755 s) OK'd by Ben on board (HOS:136, 31 Dec 12:54:38Z; story 9/10, packaging 10/10). Evidence: 07_Edit-Project/J7542/REPORT.md."
     },
     "thumbnails": {
       "state": "done",
@@ -102,18 +102,31 @@
       "note": "J6886 (claudecode after gemini setup, 23 Dec 2026): 3 distinct 1280x720 options (A AIR ON/FIRE?, B MEASURED BY/PAPER, C ZERO/CHANCE?) minted at 0 Flow credits (9980->9980, GBP 0), composited in Pillow, verified and saved to studio-live with SHA-256. Chief pick 25 Dec: launch A, test B (08_Thumbnail/CHIEF_PICK_v01.md)."
     },
     "ben_ok": {
-      "state": "todo",
+      "state": "done",
       "due": "2027-01-11",
       "owner": "Ben",
-      "waiting": "after finished long, Shorts, and thumbnails pass Chief QA"
+      "since": "2026-12-31T12:54Z",
+      "underway": false,
+      "waiting": "",
+      "note": "Ben approved cut_v07 on the board (card HOS:136, watch job J6885, 2026-12-31T12:54:38Z)."
     },
     "scheduled": {
-      "state": "todo",
+      "state": "doing",
       "due": "2027-01-12",
       "owner": "Chief",
-      "waiting": "after Ben's watch OK (target air Thu 14 Jan 2027 18:00 London)"
+      "since": "2026-12-31T13:36Z",
+      "underway": false,
+      "waiting": "Chief review/merge of J7558 HOS PR and Studio finish (en-GB captions, end screen, cards, T&C A/B, Altered=Yes check)",
+      "steps": [
+        1,
+        2
+      ],
+      "steps_unit": "steps",
+      "left": "Studio finish and Chief merge",
+      "eta": "2027-01-07",
+      "note": "J7558 (31 Dec 2026): cut_v07 (545492f6...) uploaded Private as oTzsw6RhEC8 scheduled Thu 14 Jan 2027 18:00Z with Thumb A (391bdeb1...) and playlist PLEbpfUzWzcXU. API readback (API_READBACK_J7558.json) and channel:audit PASS. DO NOT UPLOAD AGAIN. Remaining: Chief merge + Studio finish (captions, end screen, cards, T&C A/B, Altered=Yes, post-Public pin)."
     }
   },
   "claims": [],
-  "next": "Ben watches volume-only cut_v07 on existing HOS:136 card by Mon 11 Jan 12:00 London; PR records await Chief review. No YouTube change."
+  "next": "Chief reviews and merges J7558 HOS PR (oTzsw6RhEC8 Private for Thu 14 Jan 2027 18:00Z) and queues Studio finish (captions, end screen, cards, T&C A/B, Altered=Yes check). DO NOT UPLOAD AGAIN."
 }

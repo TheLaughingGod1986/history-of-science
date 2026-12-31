@@ -451,3 +451,22 @@ J7542 volume-only cut_v07 saved: -14.9 LUFS / -1.8 dBTP; picture packet and deco
 Mix level PASS: -14.9 LUFS, true peak -1.8 dBTP
 Full decode PASS; picture identity PASS; sync shift 0.000 s; Gemini by-ear PASS.
 ALL CHECKS PASS (check_all.sh 136). Evidence: 07_Edit-Project/J7542/REPORT.md.
+
+
+## J7558 — Listing package v02 & Private upload (`oTzsw6RhEC8`, 31 December 2026, `gemini`)
+
+- **Ben board OK:** card `HOS:136` (`v07`, watch job `J6885`, `2026-12-31T12:54:38Z`).
+- **Uploaded master:** `/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/07_Edit-Project/cut_v07/hos136_cut_v07_with_music.mp4` (`SHA-256 545492f61a04bec98b43157037b8d2d19b9d9d86e11955411b060fec7d35450b`, `558.755 s`, 1920x1080 30 fps H.264 / 48 kHz AAC, `417,680,274` bytes).
+- **YouTube ID:** `oTzsw6RhEC8` (`https://youtu.be/oTzsw6RhEC8`), **Private**, scheduled `2027-01-14T18:00:00Z` (Thu 14 Jan 2027 18:00 London). **DO NOT UPLOAD AGAIN.**
+- **Listing package:** `11_Upload-Package/PACKAGE_MANIFEST.json`, `Descriptions/trinity_test_long_description_v02.txt` (11 Dec 2026 HOS format: scene-first opening with all neighbour phrases, Watch next `GHZDsiH7L7A` & `frP_YrNShsU`, exact v06/v07 chapters `0:00 / 1:19 / 2:29 / 4:47 / 7:07`, comment question, 6 primary sources from `SOURCES.md`, reconciled archive credits for all 7 sources incl. mandatory `Trinitite sample: User:Scherff (CC BY-SA 3.0)` + licence URL, Pictures/Facts line, 3 hashtags), `Tags/trinity_test_long_tags_v01.txt` (8 tags), `Comments/trinity_test_pinned_comment_v01.txt` (skipped while Private via `--skip-comment`), `Captions/hos136_cut_v07.en-GB.srt` (`SHA-256 8fdc366a58c0c2fe857cde09d45d0a13e05326b9bae48bcab1281b01c27857fd`).
+- **Thumbnail & playlist:** Chief-picked Launch A (`hos_136_thumb_A_air_on_fire_v01.jpg`, `AIR ON / FIRE?`, `SHA-256 391bdeb16cec32c4df3ec121e206dbad2f8e9fb9ea69a2749b014e982ccca347`) set via API (`thumbnails.set`, maxres confirmed); arm B (`hos_136_thumb_B_measured_by_paper_v01.jpg`, `MEASURED BY / PAPER`, `SHA-256 e3cef24088a8bff6f915da9915cd9228b50a5c16c1cd73c283dd4606a36d2663`) listed in `thumbnailAbc` for two-way thumbnail-only Studio Test & Compare. Added to series playlist `PLEbpfUzWzcXU`. Longs have no Buffer cross-post.
+- **Pasted gate PASS outputs:**
+```text
+PASS  02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/11_Upload-Package/PACKAGE_MANIFEST.json
+PASS  long  oTzsw6RhEC8  private 2027-01-14 18:00 UK  Trinity Test Explained: Could It Ignite the Sky?
+90 videos, 0 errors.
+13 status files and BOARD.json are in order
+```
+- **Evidence:** `11_Upload-Package/PACKAGE_UPLOAD_RESULT_2026-12-31T13-36-37-690Z.json`, `11_Upload-Package/API_READBACK_J7558.json`, `00_Brand/Channel-Setup/social/UPLOADS.json` (`releasePass: false` until Studio finish).
+- **Remaining Studio-only checklist:** confirm Altered/synthetic content = Yes, Paid promotion = No, Premiere = Off, education fields, upload `Captions/hos136_cut_v07.en-GB.srt` (`en-GB`), add end screen (`Subscribe` + `GHZDsiH7L7A`) and 2 info cards (`300 s` `GHZDsiH7L7A`, `460 s` `frP_YrNShsU`), arm two-way thumbnail-only Test & Compare (`A AIR ON FIRE?` vs `B MEASURED BY PAPER`), and post/pin comment after verified Public.
+
