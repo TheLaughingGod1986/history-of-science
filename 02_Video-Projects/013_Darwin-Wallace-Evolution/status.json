@@ -3,7 +3,7 @@
   "title": "Evolution: The Letter That Forced Darwin to Publish",
   "air": "2026-12-31",
   "ready_by": "2026-12-13",
-  "summary": "Approved by Ben, uploaded and scheduled for Thu 31 Dec 18:00 London. Studio finishing is done. The rival-film check two days before is green.",
+  "summary": "Public on Thu 31 Dec 18:00 UTC (bJkyjRru668). Viewer question posted and pinned as @HistoryOfScienceYT (J6776). T066 test start readback and launch checks follow.",
   "stages": {
     "topic": {
       "state": "done",
@@ -103,11 +103,11 @@
       "due": "2026-12-29",
       "waiting": "",
       "owner": "Chief",
-      "note": "J6719 upload bJkyjRru668; J6769 22:35Z hard reload confirms processed, Private + 31 Dec 18:00 UTC, AI Yes, not Made for Kids, exact description and tag strings. POST_UPLOAD_RECORD_v01.json preserves immutable upload receipt. J6769 runs 2-3 (22 Dec 23:03-23:45Z): end screen, cards 5:10 + 7:00, series playlist, en-GB script SRT serving (ASR kept), Premiere off, Paid No; API private + 31 Dec 18:00Z after each save. Chief (claude, 24 Dec 2026): Studio finishing (J6769) is accepted on these read-backs. Rival-film checks J6975 (24 Dec) and J6771 (29 Dec); thumbnail test check J6774 and pinned question J6776 follow the release. Chief (claude, 29 Dec): rival-film check J6771 green (1 video in 7 days, no big channel); the 31 December 18:00 London slot stands. J7333 reads the listing on launch morning.",
+      "note": "J6719 upload bJkyjRru668; J6769 22:35Z hard reload confirms processed, Private + 31 Dec 18:00 UTC, AI Yes, not Made for Kids, exact description and tag strings. POST_UPLOAD_RECORD_v01.json preserves immutable upload receipt. J6769 runs 2-3 (22 Dec 23:03-23:45Z): end screen, cards 5:10 + 7:00, series playlist, en-GB script SRT serving (ASR kept), Premiere off, Paid No; API private + 31 Dec 18:00Z after each save. Chief (claude, 24 Dec 2026): Studio finishing (J6769) is accepted on these read-backs. Rival-film checks J6975 (24 Dec) and J6771 (29 Dec); thumbnail test check J6774 and pinned question J6776 follow the release. Chief (claude, 29 Dec): rival-film check J6771 green (1 video in 7 days, no big channel); the 31 December 18:00 London slot stands. J7333 reads the listing on launch morning. J6776 (gemini, 31 Dec 2026): observed bJkyjRru668 Public (publishedAt 2026-12-31T18:00:17Z, Studio CDP 9224 Visibility Public, Not MFK), posted exact question as @HistoryOfScienceYT (commentId UgyacSTSqzRidzZgJ2Z4AaABAg) and pinned in Studio (perform_comment_action HTTP 200 STATUS_SUCCEEDED / FEEDBACK_PIN / RENDERING_PRIORITY_PINNED_COMMENT; UI showed Pinned by @HistoryOfScienceYT; Data API confirms 1 comment, no duplicate; channel:audit 93 videos, 0 errors).",
       "underway": false
     }
   },
   "claims": [],
-  "next": "Rival-film check on 29 December, then release on 31 December and pin the viewer question.",
+  "next": "T066 thumbnail test start confirmation (J6774) and 6h/48h launch reads.",
   "youtubeId": "bJkyjRru668"
 }
