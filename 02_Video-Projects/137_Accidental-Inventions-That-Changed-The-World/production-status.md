@@ -1781,3 +1781,19 @@ music gate PASS: hos137_joined_score_bed_v02.wav, 596.2 s, about 66.7 BPM, brief
 
 - **Status:** Worker deliverable complete (`J6994_CONTINUATION_v02.md`); **no music PASS** claimed. Independent non-maker listening required before lay-in (`J6995`) and Short bed extraction.
 
+
+
+## 31 December 2026 — J6996 v05 independent recheck
+
+FIX, not final PASS: outgoing pulse card covers face at 46.50 s. J7530 owns the narrow transition repair; J6996 retains independent final review. Long only; Shorts held. 26/26 hashes match, audio/captions unchanged. No Ben card.
+
+```text
+picture QA PASS: 0 of 129 cuts fail, 7 to look at
+polish gate PASS: 0 of 129 rows failed, 7 to look at
+SFX level PASS: VO -20.2 LUFS, SFX -50.5 LUFS, 9 hits
+WARN: fewer than 1 SFX hit per minute
+music gate PASS: 596.2 s, 66.7 BPM, zero failures/warnings
+Loudness: -20.2 LUFS, LRA 4.6 LU, true peak -3.6 dBFS
+```
+
+The visual STYLE fault overrides numeric gates and the 9/10 rubric. See `07_Edit-Project/REVIEW_v05_J6996.md`.
