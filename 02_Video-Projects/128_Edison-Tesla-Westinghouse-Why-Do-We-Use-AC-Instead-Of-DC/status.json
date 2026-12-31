@@ -115,7 +115,7 @@
       "owner": "Chief",
       "since": "2026-12-31T18:24Z",
       "underway": false,
-      "waiting": "Chief review/merge of J7596 HOS & OWB PRs, retargeting J7579/J7587/J7588 to PZO2oYYhAcE/T074, and final releasePass",
+      "waiting": "Chief review/merge of HOS PR #1430 & OWB PR #2492 after green checks and final releasePass",
       "steps": [
         2,
         2
@@ -123,10 +123,10 @@
       "steps_unit": "steps",
       "left": "Chief review and releasePass",
       "eta": "2027-01-04",
-      "note": "J7596 (31 Dec 2026): louder v09 uploaded Private as PZO2oYYhAcE (DO NOT UPLOAD AGAIN), HD processed (PT10M23S, SD+HD badges), full Studio finish hard-reload verified (Altered=Yes, Not-MFK, Paid=No, Premiere=off, places off, US TV cert, Education Concept overview/England/Key stage 4, comments Basic, en-GB captions serving AUieDaZn0hRvXaysZSCQ1B4iAGJyatsaj-FpmBgephSSJn9B, 20s end screen YqCWYlv_LCY+Subscribe 10:02:21-10:22:21, 2 info cards 3773085518222243763 frP_YrNShsU @ 2:08 & 3773085518222243608 YqCWYlv_LCY @ 5:35, 2-arm thumbnail-only T&C exp 1 A vs C INITIALIZED/NOT_PUBLIC registered as OWB T074). Slot swap done and verified in Data API + Studio reload: 7RvT6IZTVcA unscheduled (Private, publishAt=null, never deleted, test untouched, T073 closed never-aired); PZO2oYYhAcE scheduled Thu 7 Jan 2027 18:00Z (sole video in slot). channel:audit 93 videos 0 errors; lint:package --film 128 PASS. Buffer: 0 posts (longs not cross-posted). releasePass remains false pending Chief.",
+      "note": "J7596 (31 Dec 2026): louder v09 uploaded Private as PZO2oYYhAcE (DO NOT UPLOAD AGAIN), HD processed (PT10M23S, SD+HD badges), full Studio finish hard-reload verified (Altered=Yes, Not-MFK, Paid=No, Premiere=off, places off, US TV cert, Education Concept overview/England/Key stage 4, comments Basic, en-GB captions serving AUieDaZn0hRvXaysZSCQ1B4iAGJyatsaj-FpmBgephSSJn9B, 20s end screen YqCWYlv_LCY+Subscribe 10:02:21-10:22:21, 2 info cards 3773085518222243763 frP_YrNShsU @ 2:08 & 3773085518222243608 YqCWYlv_LCY @ 5:35, 2-arm thumbnail-only T&C exp 1 A vs C INITIALIZED/NOT_PUBLIC registered as OWB T074). Slot swap done and verified in Data API + Studio reload: 7RvT6IZTVcA unscheduled (Private, publishAt=null, never deleted, test untouched, T073 closed never-aired); PZO2oYYhAcE scheduled Thu 7 Jan 2027 18:00Z (sole video in slot). channel:audit 93 videos 0 errors; lint:package --film 128 PASS. Buffer: 0 posts (longs not cross-posted). J7607 (31 Dec 2026): repaired stale Darwin 013 publication records (verified Public) to restore green contract CI, added J7596/J7607 PASS outputs to production-status.md, and verified fresh read-only state of both Edison IDs + Chief retargeted J7579/J7587/J7588 (with J7037 lane check retained). releasePass remains false and scheduled stage remains doing pending elected Chief.",
       "ref": "11_Upload-Package/STUDIO_FINISH_J7596.md"
     }
   },
   "claims": [],
-  "next": "Chief reviews/merges J7596 HOS & OWB PRs, retargets J7579 (pinned comment), J7587 (7 Jan 18:10Z start check), and J7588 (21 Jan 18:10Z 14-day readback) from 7RvT6IZTVcA/T073 to PZO2oYYhAcE/T074, and decides final releasePass on PZO2oYYhAcE (Private, 2027-01-07T18:00Z). DO NOT UPLOAD AGAIN."
+  "next": "Chief reviews/merges HOS PR #1430 & OWB PR #2492 after green checks and decides final releasePass on PZO2oYYhAcE (Private, 2027-01-07T18:00Z; J7579/J7587/J7588 retargeted to PZO2oYYhAcE/T074; J7037 48h lane check retained). DO NOT UPLOAD AGAIN."
 }

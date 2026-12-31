@@ -556,3 +556,38 @@ PASS  02_Video-Projects/128_Edison-Tesla-Westinghouse-Why-Do-We-Use-AC-Instead-O
 13 status files and BOARD.json are in order
 ```
 - **Remaining:** Chief review/merge of J7586 OWB & HOS PRs and final `releasePass` decision on `J7578` (`releasePass` remains `false`).
+
+
+## J7596 & J7607 — Louder cut v09 Private upload (`PZO2oYYhAcE`), Studio finish, slot swap, and records repair (31 December 2026, `gemini`)
+
+- **Authority:** Chief (Claude) ruling `orbit-with-ben/jobs/reviews/J7541/CHIEF_RULING_2.md` (J7596 upload/swap) and acting Chief (Codex) ruling `orbit-with-ben/jobs/reviews/J7596/CHIEF_RULING_2026-12-31.md` (J7607 records repair). GBP 0. No play of any public video.
+- **Historical vs current upload and thumbnail test distinction:**
+  - **Historical superseded quiet v08 (`7RvT6IZTVcA` / OWB `T073`):** Uploaded in `J7556` (`cut_v08`, `-19.1 LUFS`, SHA-256 `bfafd6c49ee71f7b7995ae17ec095757fcf771bb7ada58b5f300353afcd978bd`). Go-public time `2027-01-07T18:00:00Z` removed in `J7596` at `2026-12-31T18:24:03Z`; stays **Private, unscheduled (`publishAt: null`), never deleted**, with its Studio `experimentId: 1` left untouched. OWB `THUMB_LEDGER.json` row **`T073`** is closed as **`never-aired`** (no result, out of maker counts, superseded by `T074`).
+  - **Current active louder v09 (`PZO2oYYhAcE` / OWB `T074`):** Uploaded in `J7596` at `2026-12-31T17:53:21Z` from verified master `cut_v09/hos128_cut_v09_with_music.mp4` (`8,754,282,347` bytes, SHA-256 `fc14bf3024b1aa8fd420c90f0fd202a39ca04974c70f3a371a9f238a4e41aa0c`, same picture as Ben-approved v08, `sfx_kit.py mix` PASS `-14.9 LUFS, true peak -1.9 dBTP`). **Private, scheduled `2027-01-07T18:00:00Z`** (Thu 7 Jan 2027 18:00 London, `scheduledTimeSeconds: 1799344800`, sole video in slot). Full Studio finish hard-reload verified in `J7596` (`18:24:34Z`): Altered=Yes, Not-MFK, Paid=No, Premiere=off, Automatic places=off, US TV cert, Education (`Concept overview` / `England` / `Key stage 4`), comments On/Basic, `en-GB` standard captions serving (`AUieDaZn0hRvXaysZSCQ1B4iAGJyatsaj-FpmBgephSSJn9B`, `en` ASR preserved), 20 s end screen (`YqCWYlv_LCY` + Subscribe `10:02:21–10:22:21`), 2 Info Cards (`3773085518222243763` `frP_YrNShsU` @ `2:08`; `3773085518222243608` `YqCWYlv_LCY` @ `5:35`), and 2-arm thumbnail-only Test & Compare (`experimentId: 1`, `INITIALIZED/NOT_PUBLIC`, `hasThumbnails: true`, `hasTitles: false`: Arm 1 A `WASTED AS / HEAT` `c0bdc655…` vs Arm 2 C `HIGH / VOLTAGE` `f51c21ea…`, both `gemini` `J6864`), registered as OWB `THUMB_LEDGER.json` row **`T074`** (`status: "armed"`, `started: null`, `supersedes: "T073"`). **DO NOT UPLOAD AGAIN.**
+- **Follow-ups & lane checks:** Chief (`codex`, OWB PR #2493) retargeted `J7579` (pinned comment, `public` hold `2027-01-07T18:10:00Z`), `J7587` (T074 observed start check, `public` hold `2027-01-07T18:10:00Z`), and `J7588` (T074 14-day result readback, `test` hold provisional `2027-01-21T18:10:00Z`) to `PZO2oYYhAcE` / `T074`, retaining holds and check dates. Pre-air 48h lane check `J7037` (`date` hold `2027-01-05T08:10:00Z`; prior first read `J6894` done) remains in force.
+- **Fresh read-only verification of both Edison IDs (`J7607`, `2026-12-31T18:38Z`, Data API + Studio CDP 9460 hard reload, 0 writes):**
+  - `PZO2oYYhAcE`: `VIDEO_PRIVACY_PRIVATE`, `VIDEO_STATUS_PROCESSED`, `definition: hd`, `duration: PT10M23S`, `publishAt: 2027-01-07T18:00:00Z` (sole holder in slot), `Altered=Yes`, `Not-MFK`, `Paid=No`, `premiere: null`, `en-GB` standard captions serving, `experimentId: 1` `INITIALIZED/NOT_PUBLIC` (`2` thumbnail arms, `hasTitles: false`).
+  - `7RvT6IZTVcA`: `VIDEO_PRIVACY_PRIVATE`, `VIDEO_STATUS_PROCESSED`, `publishAt: null`, not deleted, `experimentId: 1` `INITIALIZED/NOT_PUBLIC` untouched.
+- **Exact J7596 PASS outputs (recorded 31 Dec 2026):**
+```text
+Mix level PASS: -14.9 LUFS, true peak -1.9 dBTP
+PASS  02_Video-Projects/128_Edison-Tesla-Westinghouse-Why-Do-We-Use-AC-Instead-Of-DC/11_Upload-Package/PACKAGE_MANIFEST.json
+93 videos, 0 errors.
+13 status files and BOARD.json are in order
+Ran 21 tests in 0.002s OK
+```
+- **Fresh J7607 full-repo PASS outputs (after Darwin 013 publication-state repair):**
+```text
+SKIP  02_Video-Projects/013_Darwin-Wallace-Evolution/11_Upload-Package/PACKAGE_MANIFEST.json  (long already public; use channel:audit)
+PASS  02_Video-Projects/128_Edison-Tesla-Westinghouse-Why-Do-We-Use-AC-Instead-Of-DC/11_Upload-Package/PACKAGE_MANIFEST.json
+PASS  long  PZO2oYYhAcE  private 2027-01-07 18:00 UK  Why Do We Use AC Instead of DC? (Edison vs Tesla)
+PASS  long  7RvT6IZTVcA  private  Why Do We Use AC Instead of DC? (Edison vs Tesla)
+93 videos, 0 errors.
+13 status files and BOARD.json are in order
+-- package-lint: PASS
+-- review:script edison_tesla_ac_dc_script_master_v03.md: PASS
+-- gate:episode: PASS
+ALL CHECKS PASS
+```
+- **Receipts:** `11_Upload-Package/PACKAGE_UPLOAD_RESULT_2026-12-31T17-53-21-248Z.json`, `11_Upload-Package/API_READBACK_J7596.json`, `11_Upload-Package/STUDIO_READBACK_J7596.json`, `11_Upload-Package/STUDIO_FINISH_J7596.md`, NAS `11_Upload-Package/J7596-evidence/` (18 PNGs hashed).
+- **Release status (worker hold):** `releasePass` remains **`false`** and `scheduled` stage remains **`doing`** (unapproved) pending elected Chief review, merge of HOS PR #1430 and OWB PR #2492 after green checks, and final Chief release decision on parent `J7596`.

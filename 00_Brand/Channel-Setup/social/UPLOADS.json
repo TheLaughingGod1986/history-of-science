@@ -855,14 +855,15 @@
       "packageDir": "02_Video-Projects/013_Darwin-Wallace-Evolution/11_Upload-Package",
       "thumb": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/08_Thumbnails/Selected/hos_013_thumb_A_break_the_seal_v02.jpg",
       "publishAt": "2026-12-31T18:00:00Z",
-      "privacyStatus": "private",
+      "publishedAt": "2026-12-31T18:00:17Z",
+      "privacyStatus": "public",
       "registeredAt": "2026-12-22T21:58:10Z",
       "buffer": "deferred: long films are never cross-posted through Buffer",
-      "pendingStudio": "Done 22 Dec (J6769): end screen Subscribe + VbPubYd6Fbs 8:15-8:35, cards 5:10 VbPubYd6Fbs + 7:00 ETynHpIYLeY, series playlist, en-GB script SRT (ASR kept), Premiere off, Paid No. Left: pinned question after observed Public; Chief review",
-      "note": "J6719: Ben-OK'd cut v02 (board J6319) uploaded via youtube:package 2026-12-22T21:57Z; API readback API_READBACK_J6719.json: private, publishAt 2026-12-31T18:00:00Z, title/description/8 tags match package.",
+      "pendingStudio": "Done 22 Dec (J6769): end screen Subscribe + VbPubYd6Fbs 8:15-8:35, cards 5:10 VbPubYd6Fbs + 7:00 ETynHpIYLeY, series playlist, en-GB script SRT (ASR kept), Premiere off, Paid No. Observed Public 2026-12-31T18:00:17Z (J7607 read-only check). Left: pinned question (J6776); T066 observed start record (J6774).",
+      "note": "J6719: Ben-OK'd cut v02 (board J6319) uploaded via youtube:package 2026-12-22T21:57Z; API readback API_READBACK_J6719.json: private, publishAt 2026-12-31T18:00:00Z, title/description/8 tags match package. J7607 read-only check 2026-12-31T18:38Z: confirmed Public on Data API (publishedAt 2026-12-31T18:00:17Z, publishAt null, en-GB standard captions serving) and Studio CDP 9460 hard reload (VIDEO_PRIVACY_PUBLIC, timePublishedSeconds 1798740017, Altered=Yes, Not-MFK, Paid=No, 0 Ben hand edits; experimentId=1 observed STARTED in Studio, T066 ledger recording remains in J6774 and pinned comment in J6776).",
       "thumbTest": "T066 armed/planned, INITIALIZED/NOT_PUBLIC, no observed start; confirm STARTED after public. A v02 vs C v02 unchanged.",
       "processingStatus": "processed",
-      "lastReadback": "2026-12-22T23:37:37Z",
+      "lastReadback": "2026-12-31T18:38:46Z",
       "readbackFile": "02_Video-Projects/013_Darwin-Wallace-Evolution/11_Upload-Package/STUDIO_READBACK_J6769_2026-12-22.json",
       "releasePass": false
     },
@@ -989,7 +990,7 @@
       "registeredAt": "2026-12-31T17:53:21Z",
       "supersedes": "7RvT6IZTVcA",
       "buffer": "deferred: long films are never cross-posted through Buffer",
-      "pendingStudio": "Studio finish and schedule swap complete and hard-reload verified in J7596; pending Chief review/merge, retargeting J7579/J7587/J7588 to PZO2oYYhAcE/T074, and final releasePass. DO NOT UPLOAD AGAIN.",
+      "pendingStudio": "Studio finish and schedule swap complete and hard-reload verified in J7596; Chief retargeted J7579/J7587/J7588 to PZO2oYYhAcE/T074 (OWB PR #2493). Pending Chief review/merge of HOS PR #1430 & OWB PR #2492 and final releasePass. DO NOT UPLOAD AGAIN.",
       "note": "J7596 (31 Dec 2026, gemini, per Chief ruling J7541/CHIEF_RULING_2.md): louder cut v09 (hos128_cut_v09_with_music.mp4, sha256 fc14bf30\u2026, sfx_kit mix PASS -14.9 LUFS / -1.9 dBTP, same picture as Ben-OK'd v08) uploaded Private as PZO2oYYhAcE (HD processed, PT10M23S, Thumb A, playlist PLEbpfUzWzcXU, en-GB standard captions serving), finished & hard-reload verified in HOS Studio (Altered=Yes, Not-MFK, Paid=No, Premiere=off, places off, US TV cert, Education Concept overview/England/Key stage 4, comments Basic, 20s end screen YqCWYlv_LCY+Subscribe 10:02:21-10:22:21, 2 info cards 2:08 frP_YrNShsU / 5:35 YqCWYlv_LCY, 2-arm thumbnail-only T&C A vs C registered as OWB T074), then moved Thu 7 Jan 2027 18:00Z schedule from 7RvT6IZTVcA (now Private unscheduled, never deleted, test untouched) to PZO2oYYhAcE. channel:audit 93 videos 0 errors; lint:package --film 128 PASS. releasePass remains false pending Chief.",
       "processingStatus": "processed",
       "lastReadback": "2026-12-31T18:24:34Z",
@@ -1005,20 +1006,20 @@
           "jobId": "J7587",
           "type": "public",
           "checkAtUtc": "2027-01-07T18:10:00Z",
-          "note": "Needs Chief retarget from 7RvT6IZTVcA/T073 to PZO2oYYhAcE/T074"
+          "note": "Retargeted by Chief (codex, OWB PR #2493) to PZO2oYYhAcE/T074; public hold and check date retained"
         },
         "resultReadback": {
           "jobId": "J7588",
           "type": "test",
           "provisionalCheckAtUtc": "2027-01-21T18:10:00Z",
           "anchorToObservedStart": true,
-          "note": "Needs Chief retarget from 7RvT6IZTVcA/T073 to PZO2oYYhAcE/T074"
+          "note": "Retargeted by Chief (codex, OWB PR #2493) to PZO2oYYhAcE/T074; test hold and provisional check date retained"
         },
         "pinnedComment": {
           "jobId": "J7579",
-          "status": "needs_chief_retarget",
+          "status": "retargeted",
           "notBeforeUtc": "2027-01-07T18:10:00Z",
-          "note": "Needs Chief retarget from 7RvT6IZTVcA to PZO2oYYhAcE"
+          "note": "Retargeted by Chief (codex, OWB PR #2493) to PZO2oYYhAcE; public hold and check date retained"
         }
       }
     }
