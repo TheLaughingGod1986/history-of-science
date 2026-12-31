@@ -434,3 +434,21 @@ PASS  long  8IbWOGqRPDA  private 2027-02-11 18:00 UK  The Dentist Who Proved Ane
 ```
 
 Studio finish remaining: confirm Altered/synthetic = Yes, Paid promotion = No, Premiere off; upload `captions_v02_j5678.srt` (en-GB); set end screen (Subscribe + `_C92tIJCk8A`) and 2 info cards (`5:55` `_C92tIJCk8A`, `8:08` `ETynHpIYLeY`); arm thumbnail-only T&C (B `ETHER / 1846` vs C v02 `PAIN / GONE?`, no title test); pin viewer question after Public.
+
+### J7508 Studio finish, aligned en-GB captions, end screen, cards & T070, 31 December 2026 — Gemini
+
+Completed Studio setup on existing Private scheduled upload **`8IbWOGqRPDA`** (Thu 11 Feb 2027 18:00 UTC, `master_v05` SHA-256 `cb0543d9…`, PR #1407 merged) in HOS Studio CDP 9460 with hard-reload verification (`STUDIO_READBACK_J7508_2026-12-31.json`, `API_READBACK_J7508.json`, `CAPTIONS_ALIGNMENT_J7508.json`, `STUDIO_FINISH_NOTES_J7508.md`). No replacement upload, no title test, no date move, £0 spend, no public watch-page playback, no Buffer cross-post; preserved `PACKAGE_MANIFEST.json`, `PACKAGE_UPLOAD_RESULT_2026-12-31T01-07-10-954Z.json`, `API_READBACK_J7443.json`, and `captions_v02_j5678.srt` untouched.
+
+- **Verified:** processed/HD (`521.366 s`, `PT8M42S`), 0 copyright claims, exact locked title, description v05 (`3,011` chars), all 8 exact tags, `VIDEO_MADE_FOR_KIDS_NOT_MFK`, `VIDEO_HAS_ALTERED_CONTENT_YES`, `VIDEO_PAID_PRODUCT_PLACEMENT_NO`, Premiere off, 0 Ben hand edits, 0 slot/title collisions across all 2 pages / 88 HOS videos.
+- **Captions:** cross-correlated `master_v05` audio vs derivative VO (`0.0000 s` lag across 6 checkpoints); resolved Cue #126 P4->P5 chapter straddle (`352.333 s`) using approved Scribe word timestamps into `11_Upload-Package/Captions/hos_011_captions_en_GB_v05.srt` (187 cues, SHA-256 `4c24e6cb…`, 0 straddles, 0 overlaps); uploaded `en-GB` standard track (`AUieDaZf…`, `status: serving`; `en` ASR preserved).
+- **End screen & cards:** end screen `8:21:11–8:41:11` (`startMs: 501366`, `20000 ms`) with `Subscribe` + `_C92tIJCk8A`; info cards at `355 s` (`355030 ms`, `_C92tIJCk8A`) and `488 s` (`488004 ms`, `ETynHpIYLeY`).
+- **Thumbnail-only A/B test (`T070`):** armed `experimentId: 1` (`CREATOR_EXPERIMENT_STATE_INITIALIZED`, `NOT_PUBLIC`, `hasThumbnails: true`, `hasTitles: false`): Arm 1 B `ETHER / 1846` (`gemini`, `66edaefe…`) vs Arm 2 C v02 `PAIN / GONE?` (`codex`, `e2232ddf…`), Arm 3 empty.
+- **Follow-ups queued:** `J7510` (7d lane check 4 Feb), `J7511` (48h lane check 9 Feb), `J7512` (pin viewer question after Public 11 Feb 18:10Z), `J7513` (T070 start confirmation after Public 11 Feb 18:10Z), `J7514` (T070 14d result read, provisional 25 Feb 18:10Z). `releasePass` stays `false` pending Chief acceptance.
+
+```text
+PASS  long  8IbWOGqRPDA  private 2027-02-11 18:00 UK  The Dentist Who Proved Anesthesia After Students Called It a Fake
+   paid product placement: false
+88 videos, 0 errors.
+PASS  02_Video-Projects/011_Surgery-Before-Anaesthesia/11_Upload-Package/PACKAGE_MANIFEST.json
+   warn  [title.length] title: "The Dentist Who Proved Anesthesia After Students Called It a Fake" is 65 chars (aim ≤ 60)
+```
