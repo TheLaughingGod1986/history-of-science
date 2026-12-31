@@ -1,0 +1,11 @@
+{
+  "job": "J6995",
+  "version": "v04",
+  "base_db": -14.0,
+  "pre_filter": "aresample=48000,atrim=0:596.18,asetpts=PTS-STARTPTS,acompressor=threshold=-28dB:ratio=4:attack=35:release=450:knee=6:makeup=1",
+  "mix_filter": "[2:a][3:a]amix=inputs=2:duration=first:normalize=0[bg];[1:a][bg]amix=inputs=2:duration=first:normalize=0,alimiter=limit=0.95:level=false[aout]",
+  "aac_bitrate": "256k",
+  "video_mode": "copy from cut_v03",
+  "source_bed_sha256": "a83ebe31ec2ef5cf3f64fae08183809747ca378242fa0fe41c5ec957b258011a",
+  "source_cut_v03_sha256": "6d6997a8de1d783fb87ac13914f63cb86b40ed1e0bd6fb6beaf1216a117aa7bf"
+}
