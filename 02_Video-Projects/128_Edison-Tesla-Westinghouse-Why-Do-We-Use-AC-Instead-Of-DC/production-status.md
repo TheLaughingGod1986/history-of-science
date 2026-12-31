@@ -517,3 +517,22 @@ ALL CHECKS PASS
 ```
 - **Evidence:** `11_Upload-Package/PACKAGE_UPLOAD_RESULT_2026-12-31T13-21-04-718Z.json`, `11_Upload-Package/API_READBACK_J7556.json`, `00_Brand/Channel-Setup/social/UPLOADS.json` (`releasePass: false` until Studio finish).
 - **Remaining Studio-only checklist:** confirm Altered/synthetic content = Yes, Paid promotion = No, Premiere = Off, education fields, upload `Captions/hos128_cut_v07.en-GB.srt` (`en-GB`), add end screen (`Subscribe` + `YqCWYlv_LCY`) and 2 info cards (`>=60 s`), arm two-way thumbnail-only Test & Compare (`A WASTED AS HEAT` vs `C HIGH VOLTAGE`), and post/pin comment after verified Public.
+
+
+## J7578 — Studio finish on `7RvT6IZTVcA` (31 December 2026, `gemini`)
+
+- **Existing upload only (no re-upload, no file swap):** `7RvT6IZTVcA` (`Private`, scheduled `2027-01-07T18:00:00Z` / Thu 7 Jan 2027 18:00 London, Premiere off, `VIDEO_STATUS_PROCESSED`, SD + HD done, 0 copyright claims). Title, description, tags, privacy and schedule unchanged. GBP 0.
+- **Details (hard-reload verified):** Altered/synthetic content = **Yes** (`VIDEO_HAS_ALTERED_CONTENT_YES`), Audience = **Not Made for Kids** (`VIDEO_MADE_FOR_KIDS_NOT_MFK`, age restriction none), Paid promotion = **No**, Automatic places = **Off** (`creatorOptOut: true`), Auto chapters & concepts = **On**, Comments = **On / Basic moderation** (`VIDEO_COMMENT_FILTER_AUTO_MODERATE`), Audio & metadata language = **en-GB**, Caption certification = **Never aired on US TV** (`VIDEO_UNCAPTIONED_REASON_NO_US_TV_CONTENT`), Category = **Education** (`Concept overview`, `England`, `Key stage 4`).
+- **v07/v08 timing check & en-GB captions:** `hos128_cut_v07_with_music.mp4` and `hos128_cut_v08_with_music.mp4` verified identical (`622.714 s`, `18681` video frames, `29191` audio frames, AAC stream MD5 `1d69715d40e2ed7c0b3d4cb02a87ab00`, decoded audio SHA-256 `b83a8029e816d05af30f6fb3119df9f498424cc84329cea732eb5a4ef71a88c6`). Uploaded `11_Upload-Package/Captions/hos128_cut_v07.en-GB.srt` (`SHA-256 d5d516eea7df13ef2a2d4e4ff575c38fb95a211ba7c80336928fa4685a1f7d4e`) -> track `AUieDaaaizHo0WU9I5epm_cfFQHRDNaJj7zEEolE2Be1Yn3y` (`en-GB`, `standard`, `serving`, `isDraft: false`, `contentDetails.caption: "true"`; `en` ASR preserved).
+- **End screen (last 20 s, `startMs: 602700`, `durationMs: 20000`, `10:02:21`–`10:22:21`, reload-verified):** fixed public HOS video `YqCWYlv_LCY` (*Benjamin Franklin's Kite Experiment Explained*, id `8899390443998947855`, lower-left) + `Subscribe` (id `8899390443998946798`, lower-right), clear of cream end card words (`STUDIO_PLAYBOOK.md` §9).
+- **Two Info Cards (both public HOS videos, reload-verified):** `16753235717687785559` -> `frP_YrNShsU` (*How Did We Discover X-rays?*) at `2:08` (`128008 ms`); `16753235717687786186` -> `YqCWYlv_LCY` (*Benjamin Franklin's Kite Experiment Explained*) at `5:35` (`335034 ms`).
+- **Two-way thumbnail-only Test & Compare (reload-verified):** `experimentId: 1`, `CREATOR_EXPERIMENT_STATE_INITIALIZED` (`CREATOR_EXPERIMENT_ARM_COUNT_2`, `hasThumbnails: true`, `hasTitles: false`, `NOT_PUBLIC`): Arm 1 A `hos_128_thumb_A_wasted_as_heat_v01.jpg` (`c0bdc655…`) vs Arm 2 C `hos_128_thumb_C_high_voltage_v01.jpg` (`f51c21ea…`). No title arms.
+- **Receipts:** `11_Upload-Package/STUDIO_FINISH_J7578.md`, `11_Upload-Package/API_READBACK_J7578.json`, `11_Upload-Package/STUDIO_READBACK_J7578.json`, NAS `11_Upload-Package/J7578-evidence/` (14 PNGs hashed).
+- **Pasted gate PASS outputs:**
+```text
+PASS  02_Video-Projects/128_Edison-Tesla-Westinghouse-Why-Do-We-Use-AC-Instead-Of-DC/11_Upload-Package/PACKAGE_MANIFEST.json
+PASS  long  7RvT6IZTVcA  private 2027-01-07 18:00 UK  Why Do We Use AC Instead of DC? (Edison vs Tesla)
+91 videos, 0 errors.
+13 status files and BOARD.json are in order
+```
+- **Remaining:** Chief review/merge of J7578 PR and `releasePass` decision (`releasePass` remains `false`). Post-Public pinned comment already queued as `J7579` (`>= 2027-01-07T18:10:00Z`).

@@ -1,0 +1,251 @@
+{
+  "readAt": "2026-12-31T16:18:44Z",
+  "job": "J7578",
+  "agent": "gemini",
+  "videoId": "7RvT6IZTVcA",
+  "channelId": "UCXp7HkBIl1LgaznXuZHJyRg",
+  "title": "Why Do We Use AC Instead of DC? (Edison vs Tesla)",
+  "privacy": "VIDEO_PRIVACY_PRIVATE",
+  "premiere": false,
+  "scheduledPublishingDetails": {
+    "scheduledPublishings": [
+      {
+        "scheduledTimeSeconds": "1799344800",
+        "publishAtUtc": "2027-01-07T18:00:00Z",
+        "action": "SCHEDULED_PUBLISHING_ACTION_SET_PUBLIC",
+        "status": "SCHEDULED_PUBLISHING_STATUS_SCHEDULED"
+      }
+    ]
+  },
+  "videoStatus": "VIDEO_STATUS_PROCESSED",
+  "videoResolutions": {
+    "statusSd": "RESOLUTION_STATUS_DONE",
+    "statusHd": "RESOLUTION_STATUS_DONE"
+  },
+  "copyrightSummary": {
+    "status": "VIDEO_COPYRIGHT_SUMMARY_STATUS_NO_CLAIMS_FOUND",
+    "activeThirdPartyClaimsCount": 0
+  },
+  "mfkSettings": {
+    "mfkByCreator": "VIDEO_MADE_FOR_KIDS_NOT_MFK",
+    "overrideEnabled": true,
+    "effectiveMfk": "VIDEO_MADE_FOR_KIDS_NOT_MFK",
+    "imposer": "VIDEO_MADE_FOR_KIDS_IMPOSER_SELF"
+  },
+  "ageRestriction": "VIDEO_AGE_RESTRICTION_NONE",
+  "alteredContentSettings": {
+    "creatorDisclosedHasAlteredContent": "VIDEO_HAS_ALTERED_CONTENT_YES"
+  },
+  "paidProductPlacement": "VIDEO_PAID_PRODUCT_PLACEMENT_NO",
+  "autoPlacesMentionedSettings": {
+    "creatorOptOut": true
+  },
+  "autoChapterSettings": {
+    "creatorOptOut": false
+  },
+  "learningConceptSettings": {
+    "creatorOptOut": false
+  },
+  "commentSettings": {
+    "commentsEnabledState": "VIDEO_COMMENTS_ENABLED_STATE_ON",
+    "allowedCommenterMode": "ALLOWED_COMMENTER_MODE_ANYONE",
+    "commenterMinimumSubscriptionTime": "COMMENTER_MINIMUM_SUBSCRIPTION_TIME_ANY"
+  },
+  "commentFilter": "VIDEO_COMMENT_FILTER_AUTO_MODERATE",
+  "audioLanguage": {
+    "languageCode": "en-GB"
+  },
+  "metadataLanguage": {
+    "languageCode": "en-GB"
+  },
+  "uncaptionedReason": "VIDEO_UNCAPTIONED_REASON_NO_US_TV_CONTENT",
+  "category": "CREATOR_VIDEO_CATEGORY_EDUCATION",
+  "academicLearning": {
+    "types": [
+      "LEARNING_VIDEO_TYPE_CONCEPT_OVERVIEW"
+    ],
+    "educationalSystem": "EDUCATIONAL_SYSTEM_ENGLAND",
+    "eduLevels": [
+      "Key stage 4"
+    ]
+  },
+  "v07VsV08TimingCheck": {
+    "v07DurationSec": 622.714,
+    "v08DurationSec": 622.714,
+    "v07VideoFrames": 18681,
+    "v08VideoFrames": 18681,
+    "v07AudioFrames": 29191,
+    "v08AudioFrames": 29191,
+    "aacStreamMd5Match": true,
+    "aacStreamMd5": "1d69715d40e2ed7c0b3d4cb02a87ab00",
+    "decodedAudioSha256Match": true,
+    "decodedAudioSha256": "b83a8029e816d05af30f6fb3119df9f498424cc84329cea732eb5a4ef71a88c6"
+  },
+  "captions": {
+    "trackId": "AUieDaaaizHo0WU9I5epm_cfFQHRDNaJj7zEEolE2Be1Yn3y",
+    "language": "en-GB",
+    "trackKind": "standard",
+    "status": "serving",
+    "isDraft": false,
+    "isAutoSynced": false,
+    "sourceFile": "11_Upload-Package/Captions/hos128_cut_v07.en-GB.srt",
+    "sourceSha256": "d5d516eea7df13ef2a2d4e4ff575c38fb95a211ba7c80336928fa4685a1f7d4e",
+    "apiContentDetailsCaption": "true",
+    "asrTrackPreserved": "AUieDaY5PF88LLGjpTP2-QSy41LXRhNCIXxQ6aG63hbch-mRWiE"
+  },
+  "endScreen": {
+    "startMs": 602700,
+    "durationMs": 20000,
+    "startTimecode": "10:02:21",
+    "endTimecode": "10:22:21",
+    "reloadVerified": true,
+    "ruleNote": "STUDIO_PLAYBOOK.md s9 specifies one related long + Subscribe clear of the cream card words (studio/RULES.md does not ask for two).",
+    "creamCardClearanceVerified": "Checked on cream end card: Video lower-left and Subscribe lower-right sit completely clear of 'History of Science / DISCOVERY. WONDER. PROOF.'",
+    "elements": [
+      {
+        "id": "8899390443998947855",
+        "type": "VIDEO_TYPE_FIXED",
+        "videoId": "YqCWYlv_LCY",
+        "title": "Benjamin Franklin's Kite Experiment Explained",
+        "publicVerified": true,
+        "position": "lower-left",
+        "left": 0.022807017,
+        "top": 0.52492213,
+        "width": 0.322807,
+        "durationMs": 20000
+      },
+      {
+        "id": "8899390443998946798",
+        "type": "SUBSCRIBE",
+        "isSubscribe": true,
+        "position": "lower-right",
+        "left": 0.822807,
+        "top": 0.5490654,
+        "width": 0.15438597,
+        "durationMs": 20000
+      }
+    ]
+  },
+  "cards": [
+    {
+      "infoCardId": "16753235717687785559",
+      "infoCardEntityId": "16753235717687785559.7RvT6IZTVcA",
+      "videoId": "frP_YrNShsU",
+      "title": "How Did We Discover X-rays?",
+      "publicVerified": true,
+      "teaserStartMs": 128008,
+      "timecode": "2:08",
+      "narrationHandoff": "Because it reverses direction repeatedly, its shifting magnetic field induces a new voltage in a neighboring coil with no moving parts.",
+      "reloadVerified": true
+    },
+    {
+      "infoCardId": "16753235717687786186",
+      "infoCardEntityId": "16753235717687786186.7RvT6IZTVcA",
+      "videoId": "YqCWYlv_LCY",
+      "title": "Benjamin Franklin's Kite Experiment Explained",
+      "publicVerified": true,
+      "teaserStartMs": 335034,
+      "timecode": "5:35",
+      "narrationHandoff": "Overhead high-voltage lines truly were poorly insulated back then, and the great blizzard of March eighteen eighty-eight tore tangled wires down across New York.",
+      "reloadVerified": true
+    }
+  ],
+  "experiment": {
+    "experimentId": 1,
+    "state": "CREATOR_EXPERIMENT_STATE_INITIALIZED",
+    "armCount": "CREATOR_EXPERIMENT_ARM_COUNT_2",
+    "ineligibilityReasons": [
+      {
+        "type": "CREATOR_EXPERIMENT_INELIGIBILITY_REASON_TYPE_NOT_PUBLIC"
+      }
+    ],
+    "experimentConfiguration": {
+      "hasThumbnails": true,
+      "hasTitles": false
+    },
+    "arms": [
+      {
+        "arm": 1,
+        "label": "A WASTED AS HEAT",
+        "file": "08_Thumbnail/Selected/hos_128_thumb_A_wasted_as_heat_v01.jpg",
+        "sha256": "c0bdc655fe0e2e7e6362fadc9fb0855bb53d624b900b082c0cafd2e9a857ac8a"
+      },
+      {
+        "arm": 2,
+        "label": "C HIGH VOLTAGE",
+        "file": "08_Thumbnail/Selected/hos_128_thumb_C_high_voltage_v01.jpg",
+        "sha256": "f51c21ea1e5ff29a4f6c22ae69a29fe899a947b561fd54d60bd4485bbc8b684e"
+      }
+    ],
+    "reloadVerified": true
+  },
+  "checks": {
+    "lintPackageFilm128": "PASS",
+    "channelAudit": "91 videos, 0 errors"
+  },
+  "pinnedCommentFollowup": {
+    "jobId": "J7579",
+    "notBeforeUtc": "2027-01-07T18:10:00Z",
+    "note": "Already queued separately as J7579 for post-Public execution only; never post or pin while Private."
+  },
+  "releasePass": false,
+  "evidenceDirectory": "NAS film 11_Upload-Package/J7578-evidence",
+  "evidenceFiles": [
+    {
+      "file": "ai_paid_audience.png",
+      "sha256": "6b5ecb3e3ad0783948eaabdcb283a188ce030870dd040c7980dd0c045475dc59"
+    },
+    {
+      "file": "captions_saved.png",
+      "sha256": "9067664d0d31a32b12155a60ae7a9d783857418b948501dc52f1eae22b383ddd"
+    },
+    {
+      "file": "cards_franklin.png",
+      "sha256": "1e47adaefe3c116193987b89271a16820621c4fe938f123e0339b9e7a160cc17"
+    },
+    {
+      "file": "cards_reloaded.png",
+      "sha256": "59f7b26d88bc52586a7ce06e04ab386d6093f2a8096eef37a5ed18b584714f61"
+    },
+    {
+      "file": "cards_xrays.png",
+      "sha256": "01d825dc052f1daf8f84b0bb353a7e48cf0c0049ea646075ad6e076d79e11f40"
+    },
+    {
+      "file": "education.png",
+      "sha256": "7bbd0fe4d2c7eb6787e9b0eea679a446bada170e61c5ebfccf4bc9e26b9223f4"
+    },
+    {
+      "file": "end_screen_cream_1020.png",
+      "sha256": "7ddc84c56094a960787a9a0872ee03450cfaf7965d357c0a0701e445f14db883"
+    },
+    {
+      "file": "end_screen_cream_check.png",
+      "sha256": "99495dc61221f4053de997d77f4c864bbecf7364c13eed569f351dc9d2509893"
+    },
+    {
+      "file": "end_screen_reloaded.png",
+      "sha256": "04e4b92a6698e3f9558280e7a244dbc5cf190b7ff778a66cca89cec962f0209d"
+    },
+    {
+      "file": "test_before_set.png",
+      "sha256": "aecc53904674a9449c26ec2cf68653bfe36be42591340f697f9c584584b0a040"
+    },
+    {
+      "file": "test_dialog_two_arms.png",
+      "sha256": "106d5d4f9b2a4bff656d0c628d09a939a4ca455ffad003c39599da238e24ac0b"
+    },
+    {
+      "file": "test_reloaded.png",
+      "sha256": "aecc53904674a9449c26ec2cf68653bfe36be42591340f697f9c584584b0a040"
+    },
+    {
+      "file": "test_saved.png",
+      "sha256": "158876f924072e7639426c6a6c01aef4fa01e0fe2466ed25db0a79f93b911e3f"
+    },
+    {
+      "file": "visibility.png",
+      "sha256": "aecc53904674a9449c26ec2cf68653bfe36be42591340f697f9c584584b0a040"
+    }
+  ]
+}
