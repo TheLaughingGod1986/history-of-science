@@ -3,7 +3,7 @@
   "title": "Trinity Test Explained: Could It Ignite the Sky?",
   "air": "2027-01-14",
   "ready_by": "2026-12-14",
-  "summary": "J7576 (31 Dec 2026): Studio finish on existing upload oTzsw6RhEC8 (Private, 2027-01-14T18:00Z) saved and hard-reload verified: Altered=Yes, Not-MFK, Paid=No, places off, US TV cert, Education Concept overview/England/Key stage 4, en-GB standard captions serving (caption=true), 20s end screen (GHZDsiH7L7A + frP_YrNShsU + Subscribe), 2 narration-matched cards (2:01 frP_YrNShsU, 3:11 GHZDsiH7L7A), and 2-arm thumbnail-only T&C (A vs B, INITIALIZED/NOT_PUBLIC). lint:package PASS, channel:audit 91 videos 0 errors. Post-Public pinned comment queued (J7577). Parked for Chief merge & releasePass.",
+  "summary": "J7589: Codex elected Chief accepts release records on 31 Dec 2026 following Ben cut_v07 approval at 12:54:38Z, J7558 package PASS, merged J7576 Studio receipts and accepted T072 registration (J7581). Private schedule remains 2027-01-14T18:00Z. Dated checks J7582-J7585 and post-Public comment J7577 remain mandatory and unchanged.",
   "stages": {
     "topic": {
       "state": "done",
@@ -111,23 +111,23 @@
       "note": "Ben approved cut_v07 on the board (card HOS:136, watch job J6885, 2026-12-31T12:54:38Z)."
     },
     "scheduled": {
-      "state": "doing",
+      "state": "done",
       "due": "2027-01-12",
-      "owner": "Chief",
+      "owner": "codex",
       "since": "2026-12-31T15:26Z",
       "underway": false,
-      "waiting": "Chief review/merge of J7576 HOS PR and releasePass approval",
+      "waiting": "",
       "steps": [
         2,
         2
       ],
       "steps_unit": "steps",
-      "left": "Chief review and releasePass",
+      "left": "",
       "eta": "2027-01-07",
-      "note": "J7576 (31 Dec 2026): Studio finish on oTzsw6RhEC8 (Private, 2027-01-14T18:00Z; DO NOT UPLOAD AGAIN) hard-reload verified: Altered=Yes, Not-MFK, Paid=No, en-GB standard captions serving (AUieDaaGVTzJKVbm7cR-R2BzV5JFBrhWGH6EAplcNTdiLwON, caption=true), 20s end screen (GHZDsiH7L7A + frP_YrNShsU + Subscribe, startMs 538600), 2 info cards (8388279766290872965 frP_YrNShsU @ 2:01, 8388279766290871656 GHZDsiH7L7A @ 3:11), and 2-arm thumbnail-only T&C (exp 1, A AIR ON FIRE? vs B MEASURED BY PAPER, INITIALIZED/NOT_PUBLIC, hasTitles=false). lint:package PASS; channel:audit 91 videos 0 errors. Pinned comment queued as J7577 (>=2027-01-14T18:10Z). releasePass remains false pending Chief.",
-      "ref": "11_Upload-Package/STUDIO_FINISH_J7576.md"
+      "note": "J7589: Codex elected Chief accepts release records on 31 Dec 2026 following Ben cut_v07 approval at 12:54:38Z, J7558 package PASS, merged J7576 Studio receipts and accepted T072 registration (J7581). Private schedule remains 2027-01-14T18:00Z. Dated checks J7582-J7585 and post-Public comment J7577 remain mandatory and unchanged.",
+      "ref": "docs/reviews/J7589/REVIEW.md"
     }
   },
   "claims": [],
-  "next": "Chief reviews and merges J7576 HOS PR and decides releasePass for oTzsw6RhEC8 (Private, 2027-01-14T18:00Z). Post-Public pinned comment queued as J7577. DO NOT UPLOAD AGAIN."
+  "next": "Dated lane checks J7584/J7585; after verified Public, J7577 pinned comment and J7582 test-start verification, then J7583 results."
 }

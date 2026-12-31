@@ -486,3 +486,7 @@ PASS  long  oTzsw6RhEC8  private 2027-01-14 18:00 UK  Trinity Test Explained: Co
 91 videos, 0 errors.
 ```
 - **Evidence & follow-up:** `11_Upload-Package/STUDIO_FINISH_J7576.md`, `11_Upload-Package/STUDIO_READBACK_J7576.json`, `11_Upload-Package/API_READBACK_J7576.json`, NAS screenshots in `11_Upload-Package/J7576-evidence/`. Post-Public pinned comment queued as `J7577` (`>= 2027-01-14T18:10:00Z`). `releasePass` remains `false` pending Chief review and merge.
+
+## J7589 release decision
+
+J7589: Codex elected Chief accepts release records on 31 Dec 2026 following Ben cut_v07 approval at 12:54:38Z, J7558 package PASS, merged J7576 Studio receipts and accepted T072 registration (J7581). Private schedule remains 2027-01-14T18:00Z. Dated checks J7582-J7585 and post-Public comment J7577 remain mandatory and unchanged.
