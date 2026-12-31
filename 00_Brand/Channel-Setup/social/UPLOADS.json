@@ -855,14 +855,15 @@
       "packageDir": "02_Video-Projects/013_Darwin-Wallace-Evolution/11_Upload-Package",
       "thumb": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/08_Thumbnails/Selected/hos_013_thumb_A_break_the_seal_v02.jpg",
       "publishAt": "2026-12-31T18:00:00Z",
-      "privacyStatus": "private",
+      "publishedAt": "2026-12-31T18:00:17Z",
+      "privacyStatus": "public",
       "registeredAt": "2026-12-22T21:58:10Z",
       "buffer": "deferred: long films are never cross-posted through Buffer",
-      "pendingStudio": "Done 22 Dec (J6769): end screen Subscribe + VbPubYd6Fbs 8:15-8:35, cards 5:10 VbPubYd6Fbs + 7:00 ETynHpIYLeY, series playlist, en-GB script SRT (ASR kept), Premiere off, Paid No. Left: pinned question after observed Public; Chief review",
-      "note": "J6719: Ben-OK'd cut v02 (board J6319) uploaded via youtube:package 2026-12-22T21:57Z; API readback API_READBACK_J6719.json: private, publishAt 2026-12-31T18:00:00Z, title/description/8 tags match package.",
+      "pendingStudio": "Done 22 Dec (J6769): end screen Subscribe + VbPubYd6Fbs 8:15-8:35, cards 5:10 VbPubYd6Fbs + 7:00 ETynHpIYLeY, series playlist, en-GB script SRT (ASR kept), Premiere off, Paid No. Observed Public 2026-12-31T18:00:17Z (J7607 read-only check). Left: pinned question (J6776); T066 observed start record (J6774).",
+      "note": "J6719: Ben-OK'd cut v02 (board J6319) uploaded via youtube:package 2026-12-22T21:57Z; API readback API_READBACK_J6719.json: private, publishAt 2026-12-31T18:00:00Z, title/description/8 tags match package. J7607 read-only check 2026-12-31T18:38Z: confirmed Public on Data API (publishedAt 2026-12-31T18:00:17Z, publishAt null, en-GB standard captions serving) and Studio CDP 9460 hard reload (VIDEO_PRIVACY_PUBLIC, timePublishedSeconds 1798740017, Altered=Yes, Not-MFK, Paid=No, 0 Ben hand edits; experimentId=1 observed STARTED in Studio, T066 ledger recording remains in J6774 and pinned comment in J6776).",
       "thumbTest": "T066 armed/planned, INITIALIZED/NOT_PUBLIC, no observed start; confirm STARTED after public. A v02 vs C v02 unchanged.",
       "processingStatus": "processed",
-      "lastReadback": "2026-12-22T23:37:37Z",
+      "lastReadback": "2026-12-31T18:38:46Z",
       "readbackFile": "02_Video-Projects/013_Darwin-Wallace-Evolution/11_Upload-Package/STUDIO_READBACK_J6769_2026-12-22.json",
       "releasePass": false
     },
@@ -939,12 +940,12 @@
       "sha256": "bfafd6c49ee71f7b7995ae17ec095757fcf771bb7ada58b5f300353afcd978bd",
       "packageDir": "02_Video-Projects/128_Edison-Tesla-Westinghouse-Why-Do-We-Use-AC-Instead-Of-DC/11_Upload-Package",
       "thumb": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/128_Edison-Tesla-Westinghouse-Why-Do-We-Use-AC-Instead-Of-DC/08_Thumbnail/Selected/hos_128_thumb_A_wasted_as_heat_v01.jpg",
-      "publishAt": "2027-01-07T18:00:00Z",
+      "publishAt": null,
       "privacyStatus": "private",
       "registeredAt": "2026-12-31T14:38:11Z",
       "buffer": "deferred: long films are never cross-posted through Buffer",
-      "pendingStudio": "Studio finish complete and reload-verified in J7578; only post-Public pinned comment remains (queued as J7579 for >=2027-01-07T18:10Z). DO NOT UPLOAD AGAIN.",
-      "note": "J7556 (PR #1423 merged) uploaded Ben-OK'd cut_v08 (bfafd6c4…) Private as 7RvT6IZTVcA scheduled 2027-01-07T18:00:00Z with Thumb A (c0bdc655…) and playlist PLEbpfUzWzcXU. J7578 (31 Dec 2026) verified identical v07/v08 timing/audio (622.714 s, 18681 video frames, AAC MD5 1d69715d…) and completed + hard-reload verified all 5 Studio finish items (Altered=Yes, Not-MFK, Paid=No, Premiere=off, places off, US TV cert, Education Concept overview/England/Key stage 4, comments Basic, en-GB standard captions serving caption=true, 20s end screen YqCWYlv_LCY+Subscribe, 2 narration-matched cards 2:08 frP_YrNShsU / 5:35 YqCWYlv_LCY, 2-arm thumbnail-only T&C A vs C), lint:package PASS, channel:audit 91 videos 0 errors. J7586 (31 Dec 2026) registered existing experiment 1 in OWB THUMB_LEDGER.json as T073 (status=armed, started=null; both arms verified maker=gemini from J6864 PR #1262 50e9d8f7) and queued dated follow-ups J7587 (7 Jan 18:10Z Public-start check, public hold) and J7588 (provisional 21 Jan 18:10Z 14-day result readback, test hold anchored to observed start); live test untouched. Existing post-Public pinned comment J7579 unchanged. releasePass remains false pending Chief final release decision on J7578.",
+      "pendingStudio": "Superseded by louder v09 upload PZO2oYYhAcE (J7596, Chief ruling J7541/CHIEF_RULING_2.md). Private and unscheduled; never deleted; T073 closed as never-aired (Studio test untouched).",
+      "note": "J7596 (31 Dec 2026, per Chief ruling J7541/CHIEF_RULING_2.md): quiet v08 (-19.1 LUFS) superseded by louder v09 upload PZO2oYYhAcE (-14.9 LUFS). Go-public time 2027-01-07T18:00:00Z removed at 18:24:03Z; stays Private with publishAt=null, never deleted, Studio experimentId=1 untouched (OWB THUMB_LEDGER T073 closed never-aired). Prior: J7556 (PR #1423 merged) uploaded Ben-OK'd cut_v08 (bfafd6c4…) Private as 7RvT6IZTVcA scheduled 2027-01-07T18:00:00Z with Thumb A (c0bdc655…) and playlist PLEbpfUzWzcXU. J7578 (31 Dec 2026) verified identical v07/v08 timing/audio (622.714 s, 18681 video frames, AAC MD5 1d69715d…) and completed + hard-reload verified all 5 Studio finish items (Altered=Yes, Not-MFK, Paid=No, Premiere=off, places off, US TV cert, Education Concept overview/England/Key stage 4, comments Basic, en-GB standard captions serving caption=true, 20s end screen YqCWYlv_LCY+Subscribe, 2 narration-matched cards 2:08 frP_YrNShsU / 5:35 YqCWYlv_LCY, 2-arm thumbnail-only T&C A vs C), lint:package PASS, channel:audit 91 videos 0 errors. J7586 (31 Dec 2026) registered existing experiment 1 in OWB THUMB_LEDGER.json as T073 (status=armed, started=null; both arms verified maker=gemini from J6864 PR #1262 50e9d8f7) and queued dated follow-ups J7587 (7 Jan 18:10Z Public-start check, public hold) and J7588 (provisional 21 Jan 18:10Z 14-day result readback, test hold anchored to observed start); live test untouched. Existing post-Public pinned comment J7579 unchanged. releasePass remains false pending Chief final release decision on J7578.",
       "processingStatus": "processed",
       "lastReadback": "2026-12-31T16:18:44Z",
       "readbackFile": "02_Video-Projects/128_Edison-Tesla-Westinghouse-Why-Do-We-Use-AC-Instead-Of-DC/11_Upload-Package/STUDIO_READBACK_J7578.json",
@@ -970,6 +971,55 @@
           "jobId": "J7579",
           "status": "unchanged",
           "notBeforeUtc": "2027-01-07T18:10:00Z"
+        }
+      },
+      "supersededBy": "PZO2oYYhAcE",
+      "unscheduledAt": "2026-12-31T18:24:03Z"
+    },
+    "PZO2oYYhAcE": {
+      "kind": "long",
+      "film": "128",
+      "title": "Why Do We Use AC Instead of DC? (Edison vs Tesla)",
+      "file": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/128_Edison-Tesla-Westinghouse-Why-Do-We-Use-AC-Instead-Of-DC/07_Edit-Project/cut_v09/hos128_cut_v09_with_music.mp4",
+      "sha256": "fc14bf3024b1aa8fd420c90f0fd202a39ca04974c70f3a371a9f238a4e41aa0c",
+      "bytes": 8754282347,
+      "packageDir": "02_Video-Projects/128_Edison-Tesla-Westinghouse-Why-Do-We-Use-AC-Instead-Of-DC/11_Upload-Package",
+      "thumb": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/128_Edison-Tesla-Westinghouse-Why-Do-We-Use-AC-Instead-Of-DC/08_Thumbnail/Selected/hos_128_thumb_A_wasted_as_heat_v01.jpg",
+      "publishAt": "2027-01-07T18:00:00Z",
+      "privacyStatus": "private",
+      "registeredAt": "2026-12-31T17:53:21Z",
+      "supersedes": "7RvT6IZTVcA",
+      "buffer": "deferred: long films are never cross-posted through Buffer",
+      "pendingStudio": "Done (J7596). After Public: pinned comment J7579.",
+      "note": "J7596 (31 Dec 2026, gemini, per Chief ruling J7541/CHIEF_RULING_2.md): louder cut v09 (hos128_cut_v09_with_music.mp4, sha256 fc14bf30…, sfx_kit mix PASS -14.9 LUFS / -1.9 dBTP, same picture as Ben-OK'd v08) uploaded Private as PZO2oYYhAcE (HD processed, PT10M23S, Thumb A, playlist PLEbpfUzWzcXU, en-GB standard captions serving), finished & hard-reload verified in HOS Studio (Altered=Yes, Not-MFK, Paid=No, Premiere=off, places off, US TV cert, Education Concept overview/England/Key stage 4, comments Basic, 20s end screen YqCWYlv_LCY+Subscribe 10:02:21-10:22:21, 2 info cards 2:08 frP_YrNShsU / 5:35 YqCWYlv_LCY, 2-arm thumbnail-only T&C A vs C registered as OWB T075), then moved Thu 7 Jan 2027 18:00Z schedule from 7RvT6IZTVcA (now Private unscheduled, never deleted, test untouched) to PZO2oYYhAcE. channel:audit 93 videos 0 errors; lint:package --film 128 PASS. releasePass remains false pending Chief. Chief (claude), 31 December 2026: release accepted. The louder cut v09 (-14.9 LUFS, sha fc14bf30) is PZO2oYYhAcE, Private, public 2027-01-07T18:00Z; Studio finish and the date swap were read back after a reload (J7596). The quiet 7RvT6IZTVcA stays Private with no date. Thumbnail test T075 (T074 belongs to WW2 013).",
+      "processingStatus": "processed",
+      "lastReadback": "2026-12-31T18:24:34Z",
+      "readbackFile": "02_Video-Projects/128_Edison-Tesla-Westinghouse-Why-Do-We-Use-AC-Instead-Of-DC/11_Upload-Package/STUDIO_READBACK_J7596.json",
+      "releasePass": true,
+      "captions": "en-GB standard serving (AUieDaZn0hRvXaysZSCQ1B4iAGJyatsaj-FpmBgephSSJn9B, Captions/hos128_cut_v07.en-GB.srt, SHA-256 d5d516ee…, contentDetails.caption=true); en ASR preserved (AUieDaazRv3o_z_OP24vqLOBuIfVMZfegNtL7zgYqTW-XH7UxsM)",
+      "endScreen": "YqCWYlv_LCY (lower-left) + Subscribe (lower-right), imported from 7RvT6IZTVcA, startMs 602700, durationMs 20000 (10:02:21-10:22:21, reload-verified J7596)",
+      "cards": "128 s (2:08, 128008 ms, id 3773085518222243763) -> frP_YrNShsU; 335 s (5:35, 335034 ms, id 3773085518222243608) -> YqCWYlv_LCY (reload-verified J7596)",
+      "thumbTest": "OWB THUMB_LEDGER T075 (registered J7596, status=armed, started=null, supersedes T073 never-aired): experimentId 1 thumbnail-only 2-arm INITIALIZED/NOT_PUBLIC (hasThumbnails=true, hasTitles=false): Arm 1 A hos_128_thumb_A_wasted_as_heat_v01.jpg (c0bdc655…, maker=gemini J6864) vs Arm 2 C hos_128_thumb_C_high_voltage_v01.jpg (f51c21ea…, maker=gemini J6864), reload-verified J7596.",
+      "thumbLedgerId": "T075",
+      "thumbFollowups": {
+        "publicStartVerification": {
+          "jobId": "J7587",
+          "type": "public",
+          "checkAtUtc": "2027-01-07T18:10:00Z",
+          "note": "Retargeted by Chief (codex, OWB PR #2493) to PZO2oYYhAcE/T075; public hold and check date retained"
+        },
+        "resultReadback": {
+          "jobId": "J7588",
+          "type": "test",
+          "provisionalCheckAtUtc": "2027-01-21T18:10:00Z",
+          "anchorToObservedStart": true,
+          "note": "Retargeted by Chief (codex, OWB PR #2493) to PZO2oYYhAcE/T075; test hold and provisional check date retained"
+        },
+        "pinnedComment": {
+          "jobId": "J7579",
+          "status": "retargeted",
+          "notBeforeUtc": "2027-01-07T18:10:00Z",
+          "note": "Retargeted by Chief (codex, OWB PR #2493) to PZO2oYYhAcE; public hold and check date retained"
         }
       }
     }

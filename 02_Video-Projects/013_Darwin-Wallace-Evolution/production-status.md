@@ -343,3 +343,18 @@ Studio stopped responding during playlist inspection; raw CDP evaluation and bou
 ## J6769 Studio finishing — 22 December 2026 (Claude Code, runs 2–3)
 
 End screen Subscribe + VbPubYd6Fbs (8:15–8:35); cards 5:10 → VbPubYd6Fbs and 7:00 → ETynHpIYLeY; series playlist; Paid promotion No; Premiere off. Script-derived en-GB SRT for exact cut v02 (`11_Upload-Package/Captions/hos_013_cut_v02.en-GB.srt`, 140 cues, aligned to the cut's VO stem, 99.6 % of speech covered) uploaded and serving beside the kept ASR track. After each save: not Made for Kids, Altered Yes, Scheduled; API private + 2026-12-31T18:00:00Z. `channel:audit` 87 videos, 0 errors. Pinned question waits for observed Public. Not a release PASS; Chief review next. Details: `jobs/reviews/J6769/READBACK.md`.
+
+
+## J7607 — Read-only Public verification & stale manifest `youtubeId` backfill (31 December 2026, `gemini`)
+
+- **Scope:** Read-only publication-state check on `bJkyjRru668` to resolve the HOS contract `schedule.past` failure after the 31 Dec 2026 18:00Z slot; no YouTube writes, no public playback, no gate edits, GBP 0.
+- **Data API readback (`2026-12-31T18:38:07Z`, channel `UCXp7HkBIl1LgaznXuZHJyRg`):** `privacyStatus: "public"`, `publishedAt: "2026-12-31T18:00:17Z"`, `publishAt: null`, `uploadStatus: "processed"`, `processingStatus: "succeeded"`, `definition: "hd"`, `duration: "PT8M36S"`, `madeForKids: false`, `selfDeclaredMadeForKids: false`, `categoryId: "27"`, `defaultLanguage: "en-GB"`, `defaultAudioLanguage: "en-GB"`, `en-GB` standard captions (`AUieDaaqcZ4wqsytkZiPv3diCmS3YriuPUyRjwYVFvClf4Kl`) + `en` ASR serving.
+- **HOS Studio CDP 9460 hard-reload readback (`2026-12-31T18:38:46Z`, read-only):** `privacy: "VIDEO_PRIVACY_PUBLIC"`, `status: "VIDEO_STATUS_PROCESSED"`, `timePublishedSeconds: "1798740017"`, `scheduledPublishingDetails: null`, `alteredContentSettings: VIDEO_HAS_ALTERED_CONTENT_YES`, `mfkSettings: VIDEO_MADE_FOR_KIDS_NOT_MFK`, `paidProductPlacement: VIDEO_PAID_PRODUCT_PLACEMENT_NO`, `premiere: null`. Zero Ben hand edits: title, 8 tags, and description (`2278` chars, SHA-256 `e3e1b46f504cdbae5258d68f561fb6f1f871722cd2a2e09a55d96c4dae330852`) match `11_Upload-Package/Descriptions/darwin_long_description_v03.txt` and `Tags/darwin_long_tags_v02.txt` verbatim. Studio also showed `experimentId: 1` `CREATOR_EXPERIMENT_STATE_STARTED` (`1798740021`); T066 ledger recording remains in `J6774` and pinned comment in `J6776`.
+- **Stale local records corrected:** backfilled `11_Upload-Package/PACKAGE_MANIFEST.json` `youtubeId` (`null` -> `"bJkyjRru668"`), updated `00_Brand/Channel-Setup/social/UPLOADS.json` (`privacyStatus: "public"`, `publishedAt: "2026-12-31T18:00:17Z"`, `lastReadback: "2026-12-31T18:38:46Z"`), and updated `status.json` summary/notes. Immutable `POST_UPLOAD_RECORD_v01.json` preserved unchanged.
+- **Pasted check outputs:**
+```text
+SKIP  02_Video-Projects/013_Darwin-Wallace-Evolution/11_Upload-Package/PACKAGE_MANIFEST.json  (long already public; use channel:audit)
+PASS  long  bJkyjRru668  public  Evolution: The Letter That Forced Darwin to Publish
+93 videos, 0 errors.
+13 status files and BOARD.json are in order
+```
