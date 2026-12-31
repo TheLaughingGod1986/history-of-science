@@ -470,3 +470,19 @@ PASS  long  oTzsw6RhEC8  private 2027-01-14 18:00 UK  Trinity Test Explained: Co
 - **Evidence:** `11_Upload-Package/PACKAGE_UPLOAD_RESULT_2026-12-31T13-36-37-690Z.json`, `11_Upload-Package/API_READBACK_J7558.json`, `00_Brand/Channel-Setup/social/UPLOADS.json` (`releasePass: false` until Studio finish).
 - **Remaining Studio-only checklist:** confirm Altered/synthetic content = Yes, Paid promotion = No, Premiere = Off, education fields, upload `Captions/hos136_cut_v07.en-GB.srt` (`en-GB`), add end screen (`Subscribe` + `GHZDsiH7L7A`) and 2 info cards (`300 s` `GHZDsiH7L7A`, `460 s` `frP_YrNShsU`), arm two-way thumbnail-only Test & Compare (`A AIR ON FIRE?` vs `B MEASURED BY PAPER`), and post/pin comment after verified Public.
 
+
+## J7576 — Studio finish (`oTzsw6RhEC8`, 31 December 2026, `gemini`)
+
+- **Video:** `oTzsw6RhEC8` (`https://youtu.be/oTzsw6RhEC8`), Private, scheduled `2027-01-14T18:00:00Z` (Thu 14 Jan 2027 18:00 London). Existing upload preserved untouched (no re-upload, no file swap, title/description/tags/privacy/schedule unchanged). GBP 0.
+- **Studio details (hard-reload verified `2026-12-31T15:26:23Z`):** Altered/synthetic content = Yes (`VIDEO_HAS_ALTERED_CONTENT_YES`), Not Made for Kids (`VIDEO_MADE_FOR_KIDS_NOT_MFK`), Age restriction = None, Paid promotion = No (`VIDEO_PAID_PRODUCT_PLACEMENT_NO`), Premiere = Off, Automatic places = Off, Automatic chapters/concepts = On, Comments = On (Basic moderation), Audio & metadata languages = `en-GB`, Caption certification = Never aired on US TV, Education = Concept overview / England / Key stage 4, Processed SD+HD, 0 copyright claims.
+- **Captions (`en-GB`):** uploaded `11_Upload-Package/Captions/hos136_cut_v07.en-GB.srt` (`SHA-256 8fdc366a58c0c2fe857cde09d45d0a13e05326b9bae48bcab1281b01c27857fd`); Data API readback confirmed track `AUieDaaGVTzJKVbm7cR-R2BzV5JFBrhWGH6EAplcNTdiLwON` (`standard`, `en-GB`, `serving`, `isDraft: false`, `isAutoSynced: false`) and `contentDetails.caption = "true"`.
+- **End screen (last 20 s, `8:58:18`–`9:18:18`, `startMs: 538600`, `durationMs: 20000`, reload-verified):** fixed public `GHZDsiH7L7A` (*What's Inside an Atom? Mostly Empty Space*, `6304562029355511085`, top-left), fixed public `frP_YrNShsU` (*How Did We Discover X-rays?*, `6304562029355508200`, top-right), and `Subscribe` (`6304562029355509411`, lower-left); visually clear of cream end card text at `9:16:29`.
+- **Two Info Cards (reload-verified):** `8388279766290872965` → `frP_YrNShsU` at `2:01` (`121010 ms`, *"pouring out X-rays and light"*); `8388279766290871656` → `GHZDsiH7L7A` at `3:11` (`191029 ms`, *"plutonium-two-forty ... spontaneous fission ... stray neutrons"*).
+- **Thumbnail-only Test & Compare (reload-verified):** `experimentId: 1`, `CREATOR_EXPERIMENT_STATE_INITIALIZED`, `armCount: 2`, `hasThumbnails: true`, `hasTitles: false`, `ineligibilityReasons: [NOT_PUBLIC]` — Arm 1 A (`hos_136_thumb_A_air_on_fire_v01.jpg`, `391bdeb1…`, `AIR ON FIRE?`) vs Arm 2 B (`hos_136_thumb_B_measured_by_paper_v01.jpg`, `e3cef240…`, `MEASURED BY PAPER`).
+- **Pasted gate PASS outputs:**
+```text
+PASS  02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/11_Upload-Package/PACKAGE_MANIFEST.json
+PASS  long  oTzsw6RhEC8  private 2027-01-14 18:00 UK  Trinity Test Explained: Could It Ignite the Sky?
+91 videos, 0 errors.
+```
+- **Evidence & follow-up:** `11_Upload-Package/STUDIO_FINISH_J7576.md`, `11_Upload-Package/STUDIO_READBACK_J7576.json`, `11_Upload-Package/API_READBACK_J7576.json`, NAS screenshots in `11_Upload-Package/J7576-evidence/`. Post-Public pinned comment queued as `J7577` (`>= 2027-01-14T18:10:00Z`). `releasePass` remains `false` pending Chief review and merge.
