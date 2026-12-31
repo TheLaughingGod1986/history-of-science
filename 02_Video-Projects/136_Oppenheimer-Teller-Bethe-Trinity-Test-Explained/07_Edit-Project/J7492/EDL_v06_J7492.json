@@ -1,0 +1,144 @@
+{
+ "job": "J7492",
+ "source_cut_v04_sha256": "05065e66a5bb97f349b71b15c5ecc848545d0bd7e3cc24a97b8fd70faf7d3e5b",
+ "edl_v04_s_in_v06_order": [
+  [
+   0.0,
+   79.81
+  ],
+  [
+   83.59,
+   140.04
+  ],
+  [
+   214.13,
+   404.55
+  ],
+  [
+   413.03,
+   527.79
+  ],
+  [
+   140.04,
+   214.13
+  ],
+  [
+   527.79,
+   571.015
+  ]
+ ],
+ "v06_range_starts_s": [
+  0.0,
+  79.81,
+  136.26,
+  326.68,
+  441.44,
+  515.53
+ ],
+ "total_s": 558.755,
+ "removed": [
+  [
+   79.81,
+   83.59,
+   "Why did the equations rule out an ignited sky?"
+  ],
+  [
+   404.55,
+   413.03,
+   "Bainbridge was furious he knew the math had settled the sky question, and worried Fermi's joke was spooking the guards."
+  ]
+ ],
+ "dropped_rows": [
+  "P1:14a",
+  "P4:55a",
+  "P4:55b"
+ ],
+ "vo_joins": [
+  {
+   "v06_s": 79.81,
+   "out_of_v04_s": 79.81,
+   "into_v04_s": 83.59,
+   "rms_db_0p25s_before": -43.0,
+   "rms_db_0p25s_after": -180.0,
+   "rms_db_0p02s_at_cut_out": -96.6,
+   "rms_db_0p02s_at_cut_in": -37.0
+  },
+  {
+   "v06_s": 136.26,
+   "out_of_v04_s": 140.04,
+   "into_v04_s": 214.13,
+   "rms_db_0p25s_before": -83.0,
+   "rms_db_0p25s_after": -88.0,
+   "rms_db_0p02s_at_cut_out": -87.4,
+   "rms_db_0p02s_at_cut_in": -88.1
+  },
+  {
+   "v06_s": 326.68,
+   "out_of_v04_s": 404.55,
+   "into_v04_s": 413.03,
+   "rms_db_0p25s_before": -80.0,
+   "rms_db_0p25s_after": -125.1,
+   "rms_db_0p02s_at_cut_out": -89.3,
+   "rms_db_0p02s_at_cut_in": -120.1
+  },
+  {
+   "v06_s": 441.44,
+   "out_of_v04_s": 527.79,
+   "into_v04_s": 140.04,
+   "rms_db_0p25s_before": -81.7,
+   "rms_db_0p25s_after": -86.3,
+   "rms_db_0p02s_at_cut_out": -81.9,
+   "rms_db_0p02s_at_cut_in": -87.4
+  },
+  {
+   "v06_s": 515.53,
+   "out_of_v04_s": 214.13,
+   "into_v04_s": 527.79,
+   "rms_db_0p25s_before": -51.8,
+   "rms_db_0p25s_after": -77.6,
+   "rms_db_0p02s_at_cut_out": -88.1,
+   "rms_db_0p02s_at_cut_in": -81.9
+  }
+ ],
+ "vo_fade_s": 0.005,
+ "bed_crossfade_s": 1.0,
+ "captions": 231,
+ "chapters": [
+  {
+   "start_s": 0.0,
+   "title": "The Chalkboard Scare"
+  },
+  {
+   "start_s": 79.81,
+   "title": "Checking the Sky"
+  },
+  {
+   "start_s": 149.38,
+   "title": "The Plutonium Trap"
+  },
+  {
+   "start_s": 287.61,
+   "title": "Dawn in the Desert"
+  },
+  {
+   "start_s": 427.175,
+   "title": "What the Equations Proved"
+  }
+ ],
+ "credit": {
+  "row": "P5:67b",
+  "edit_dur_s": 4.21,
+  "credit_min_s": 2.0,
+  "boundary_shift_s": 1.2
+ },
+ "torn_paper": "kept: VO has no silence of 0.1 s or more between 'redesign' and 'measured' (11.9-14.49 s), so no clean edit point",
+ "sha256": {
+  "CHAPTERS_v06.json": "58368d5a1e8f7939c830b4da168372424152bf278f810ff004a4c88b6971ffb4",
+  "CHAPTERS_v06.txt": "e4ec2285ac361a5a9c25dd84c11dee56a71cb5eedff2eeed61313fa92fb9cae7",
+  "CUT_LIST_v06_J7492.json": "9cf324617e846742f88b284c0e5ada82067fe85a675c0d4a1a6429a07c820a81",
+  "WORD_TIMINGS_v06_edit.json": "7e35eeb48187ceba8eee710ac6af196a62d5b7cb4cde6c66d7df903604f6ef00",
+  "bed_v06_laid.wav": "9ce68df91f933ef6b4b00235b2cf622041461fcf122aa1423c25f9d66326541f",
+  "hos136_cut_v06.en.srt": "8fdc366a58c0c2fe857cde09d45d0a13e05326b9bae48bcab1281b01c27857fd",
+  "hos136_vo_edit_v06.wav": "5d4e71474eababce7414a6035c2eb19ea5340220b147cc2dc627db9fbb53c507"
+ }
+}
