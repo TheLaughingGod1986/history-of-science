@@ -498,3 +498,22 @@ AAC audio packet identity: PASS
 ```
 
 No new detector waiver. Original v07, audio, captions and chapters retained. Independent audiovisual recheck remains J7489. See `07_Edit-Project/CUT_v08_J7515_REPORT.md`.
+
+
+## J7556 — Listing package v03 & Private upload (`7RvT6IZTVcA`, 31 December 2026, `gemini`)
+
+- **Ben board OK:** card `HOS:128` (`v08`, watch job `J7489`, approved `2026-12-31T12:54:43Z`).
+- **Uploaded master:** `/Volumes/data/studio-live/History Of Science/02_Video-Projects/128_Edison-Tesla-Westinghouse-Why-Do-We-Use-AC-Instead-Of-DC/07_Edit-Project/cut_v08/hos128_cut_v08_with_music.mp4` (`SHA-256 bfafd6c49ee71f7b7995ae17ec095757fcf771bb7ada58b5f300353afcd978bd`, `622.714 s` / `10:23`, 1920x1080 30 fps H.264 / 48 kHz AAC, `8,748,967,941` bytes).
+- **YouTube ID:** `7RvT6IZTVcA` (`https://youtu.be/7RvT6IZTVcA`), **Private**, scheduled `2027-01-07T18:00:00Z` (Thu 7 Jan 2027 18:00 London), `uploadStatus: processed`, `processing: succeeded`, `duration: PT10M23S`, `madeForKids: false`, `categoryId: 27`, `defaultLanguage: en-GB`, `defaultAudioLanguage: en-GB`, `otherEdisonTeslaOrSameSlotVideos: []`. **DO NOT UPLOAD AGAIN.**
+- **Listing package:** `11_Upload-Package/PACKAGE_MANIFEST.json`, `Descriptions/edison_tesla_long_description_v03.txt` (11 Dec 2026 HOS format: scene-first opening with `why do we use AC instead of DC`, Watch next `YqCWYlv_LCY` verified public, exact `cut_v07`/`cut_v08` chapters `0:00 / 1:28 / 3:36 / 5:17 / 6:56 / 8:40`, comment question matching pinned comment file, 6 institutional sources from `SOURCES.md`/`FACT_NOTES_v03.md`, public-domain image credits, honest Pictures/Facts disclosure line, 3 hashtags; `19/19 OK` in `FACT_CHECK_J7068_v01.md`), `Tags/edison_tesla_long_tags_v01.txt` (8 tags covering all 4 neighbour phrases), `Comments/edison_tesla_pinned_comment_v01.txt` (skipped while Private via `--skip-comment`), `Captions/hos128_cut_v07.en-GB.srt` (156 cues, `SHA-256 d5d516eea7df13ef2a2d4e4ff575c38fb95a211ba7c80336928fa4685a1f7d4e`).
+- **Thumbnail & playlist:** Chief-picked Launch A (`hos_128_thumb_A_wasted_as_heat_v01.jpg`, `WASTED AS / HEAT`, `SHA-256 c0bdc655fe0e2e7e6362fadc9fb0855bb53d624b900b082c0cafd2e9a857ac8a`) set via API (`thumbnails.set`, maxres confirmed); C (`hos_128_thumb_C_high_voltage_v01.jpg`, `HIGH / VOLTAGE`, `SHA-256 f51c21ea1e5ff29a4f6c22ae69a29fe899a947b561fd54d60bd4485bbc8b684e`) listed in `thumbnailAbc` for two-way thumbnail-only Studio Test & Compare per `08_Thumbnail/CHIEF_PICK_v01.md` (B not used; no title test). Added to series playlist `PLEbpfUzWzcXU`. Longs have no Buffer cross-post.
+- **Pasted gate PASS outputs:**
+```text
+PASS  02_Video-Projects/128_Edison-Tesla-Westinghouse-Why-Do-We-Use-AC-Instead-Of-DC/11_Upload-Package/PACKAGE_MANIFEST.json
+PASS  long  7RvT6IZTVcA  private 2027-01-07 18:00 UK  Why Do We Use AC Instead of DC? (Edison vs Tesla)
+91 videos, 0 errors.
+13 status files and BOARD.json are in order
+ALL CHECKS PASS
+```
+- **Evidence:** `11_Upload-Package/PACKAGE_UPLOAD_RESULT_2026-12-31T13-21-04-718Z.json`, `11_Upload-Package/API_READBACK_J7556.json`, `00_Brand/Channel-Setup/social/UPLOADS.json` (`releasePass: false` until Studio finish).
+- **Remaining Studio-only checklist:** confirm Altered/synthetic content = Yes, Paid promotion = No, Premiere = Off, education fields, upload `Captions/hos128_cut_v07.en-GB.srt` (`en-GB`), add end screen (`Subscribe` + `YqCWYlv_LCY`) and 2 info cards (`>=60 s`), arm two-way thumbnail-only Test & Compare (`A WASTED AS HEAT` vs `C HIGH VOLTAGE`), and post/pin comment after verified Public.
