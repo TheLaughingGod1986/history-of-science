@@ -536,3 +536,23 @@ PASS  long  7RvT6IZTVcA  private 2027-01-07 18:00 UK  Why Do We Use AC Instead o
 13 status files and BOARD.json are in order
 ```
 - **Remaining:** Chief review/merge of J7578 PR and `releasePass` decision (`releasePass` remains `false`). Post-Public pinned comment already queued as `J7579` (`>= 2027-01-07T18:10:00Z`).
+
+
+## J7586 — Thumbnail ledger registration (`T073`) & dated readbacks (31 December 2026, `gemini`)
+
+- **Source receipts:** HOS PR #1427 merged at `1fe9a66a` (`11_Upload-Package/STUDIO_READBACK_J7578.json` `readAt: 2026-12-31T16:18:44Z`, `API_READBACK_J7578.json`, `STUDIO_FINISH_J7578.md`). Live Studio test and upload `7RvT6IZTVcA` were **not** reset or altered. GBP 0. No film/audio QA claimed.
+- **OWB thumbnail ledger row:** **`T073`** (`orbit-with-ben` `05_Analytics/tests/THUMB_LEDGER.json`, registered via `scripts/thumb_ledger.py add` after merged `T072`; `status: "armed"`, `started: null`, `planned_publish_at_utc: 2027-01-07T18:00:00Z`, `experiment_id: 1`, `CREATOR_EXPERIMENT_STATE_INITIALIZED` / `NOT_PUBLIC`, `arm_count: 2`, `has_thumbnails: true`, `has_titles: false`).
+- **Verified maker provenance (not guessed):**
+  - Arm 1 (`a`): `08_Thumbnail/Selected/hos_128_thumb_A_wasted_as_heat_v01.jpg` (`WASTED AS / HEAT`, SHA-256 `c0bdc655fe0e2e7e6362fadc9fb0855bb53d624b900b082c0cafd2e9a857ac8a`) — **`gemini`** (`J6864`, HOS PR #1262 `50e9d8f7`).
+  - Arm 2 (`b`): `08_Thumbnail/Selected/hos_128_thumb_C_high_voltage_v01.jpg` (`HIGH / VOLTAGE`, SHA-256 `f51c21ea1e5ff29a4f6c22ae69a29fe899a947b561fd54d60bd4485bbc8b684e`) — **`gemini`** (`J6864`, HOS PR #1262 `50e9d8f7`).
+  - Confirmed via `08_Thumbnail/THUMBS_INDEX_v01.json`, `FLOW_MINT_LOG_J6864_v01.json`, `08_Thumbnail/README.md`, non-maker phone check `J6873` (`claudecode`), `08_Thumbnail/CHIEF_PICK_v01.md` (`claude`, `J6874`, `ee1934ba`), and live NAS SHA-256 re-verification. Same-maker concept test (`gemini` vs `gemini`).
+- **Deduplicated follow-ups:**
+  - **`J7587`** (`public` hold, `2027-01-07T18:10:00Z`): Public-start confirmation on `7RvT6IZTVcA` (confirm `experimentId=1` transitions to `STARTED`, record observed `started` on `T073`, anchor `J7588` to observed start).
+  - **`J7588`** (`test` hold, provisional `2027-01-21T18:10:00Z`): 14-day thumbnail test result readback on `7RvT6IZTVcA` / `T073` (adjusted from actual observed start in `J7587`).
+  - **`J7579`** (post-Public pinned comment) and **`J7037`** (5 Jan rival check) unchanged.
+- **Pasted check PASS outputs:**
+```text
+PASS  02_Video-Projects/128_Edison-Tesla-Westinghouse-Why-Do-We-Use-AC-Instead-Of-DC/11_Upload-Package/PACKAGE_MANIFEST.json
+13 status files and BOARD.json are in order
+```
+- **Remaining:** Chief review/merge of J7586 OWB & HOS PRs and final `releasePass` decision on `J7578` (`releasePass` remains `false`).

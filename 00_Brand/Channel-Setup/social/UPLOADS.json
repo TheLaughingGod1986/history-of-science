@@ -944,7 +944,7 @@
       "registeredAt": "2026-12-31T14:38:11Z",
       "buffer": "deferred: long films are never cross-posted through Buffer",
       "pendingStudio": "Studio finish complete and reload-verified in J7578; only post-Public pinned comment remains (queued as J7579 for >=2027-01-07T18:10Z). DO NOT UPLOAD AGAIN.",
-      "note": "J7556 (PR #1423 merged) uploaded Ben-OK'd cut_v08 (bfafd6c4…) Private as 7RvT6IZTVcA scheduled 2027-01-07T18:00:00Z with Thumb A (c0bdc655…) and playlist PLEbpfUzWzcXU. J7578 (31 Dec 2026) verified identical v07/v08 timing/audio (622.714 s, 18681 video frames, AAC MD5 1d69715d…) and completed + hard-reload verified all 5 Studio finish items (Altered=Yes, Not-MFK, Paid=No, Premiere=off, places off, US TV cert, Education Concept overview/England/Key stage 4, comments Basic, en-GB standard captions serving caption=true, 20s end screen YqCWYlv_LCY+Subscribe, 2 narration-matched cards 2:08 frP_YrNShsU / 5:35 YqCWYlv_LCY, 2-arm thumbnail-only T&C A vs C), lint:package PASS, channel:audit 91 videos 0 errors. Post-Public pinned comment remains queued as J7579. releasePass remains false pending Chief review.",
+      "note": "J7556 (PR #1423 merged) uploaded Ben-OK'd cut_v08 (bfafd6c4…) Private as 7RvT6IZTVcA scheduled 2027-01-07T18:00:00Z with Thumb A (c0bdc655…) and playlist PLEbpfUzWzcXU. J7578 (31 Dec 2026) verified identical v07/v08 timing/audio (622.714 s, 18681 video frames, AAC MD5 1d69715d…) and completed + hard-reload verified all 5 Studio finish items (Altered=Yes, Not-MFK, Paid=No, Premiere=off, places off, US TV cert, Education Concept overview/England/Key stage 4, comments Basic, en-GB standard captions serving caption=true, 20s end screen YqCWYlv_LCY+Subscribe, 2 narration-matched cards 2:08 frP_YrNShsU / 5:35 YqCWYlv_LCY, 2-arm thumbnail-only T&C A vs C), lint:package PASS, channel:audit 91 videos 0 errors. J7586 (31 Dec 2026) registered existing experiment 1 in OWB THUMB_LEDGER.json as T073 (status=armed, started=null; both arms verified maker=gemini from J6864 PR #1262 50e9d8f7) and queued dated follow-ups J7587 (7 Jan 18:10Z Public-start check, public hold) and J7588 (provisional 21 Jan 18:10Z 14-day result readback, test hold anchored to observed start); live test untouched. Existing post-Public pinned comment J7579 unchanged. releasePass remains false pending Chief final release decision on J7578.",
       "processingStatus": "processed",
       "lastReadback": "2026-12-31T16:18:44Z",
       "readbackFile": "02_Video-Projects/128_Edison-Tesla-Westinghouse-Why-Do-We-Use-AC-Instead-Of-DC/11_Upload-Package/STUDIO_READBACK_J7578.json",
@@ -952,7 +952,26 @@
       "captions": "en-GB standard serving (AUieDaaaizHo0WU9I5epm_cfFQHRDNaJj7zEEolE2Be1Yn3y, Captions/hos128_cut_v07.en-GB.srt, SHA-256 d5d516ee…, contentDetails.caption=true); en ASR preserved",
       "endScreen": "YqCWYlv_LCY (lower-left, 8899390443998947855) + Subscribe (lower-right, 8899390443998946798), startMs 602700, durationMs 20000 (10:02:21-10:22:21, reload-verified J7578)",
       "cards": "128 s (2:08, 128008 ms, id 16753235717687785559) -> frP_YrNShsU; 335 s (5:35, 335034 ms, id 16753235717687786186) -> YqCWYlv_LCY (reload-verified J7578)",
-      "thumbTest": "experimentId 1 thumbnail-only 2-arm INITIALIZED/NOT_PUBLIC (hasThumbnails=true, hasTitles=false): Arm 1 A hos_128_thumb_A_wasted_as_heat_v01.jpg (c0bdc655…) vs Arm 2 C hos_128_thumb_C_high_voltage_v01.jpg (f51c21ea…), reload-verified J7578"
+      "thumbTest": "OWB THUMB_LEDGER T073 (registered J7586, status=armed, started=null): experimentId 1 thumbnail-only 2-arm INITIALIZED/NOT_PUBLIC (hasThumbnails=true, hasTitles=false): Arm 1 A hos_128_thumb_A_wasted_as_heat_v01.jpg (c0bdc655…, maker=gemini J6864) vs Arm 2 C hos_128_thumb_C_high_voltage_v01.jpg (f51c21ea…, maker=gemini J6864), reload-verified J7578. Follow-ups: J7587 (7 Jan 18:10Z Public-start check), J7588 (provisional 21 Jan 18:10Z 14-day readback).",
+      "thumbLedgerId": "T073",
+      "thumbFollowups": {
+        "publicStartVerification": {
+          "jobId": "J7587",
+          "type": "public",
+          "checkAtUtc": "2027-01-07T18:10:00Z"
+        },
+        "resultReadback": {
+          "jobId": "J7588",
+          "type": "test",
+          "provisionalCheckAtUtc": "2027-01-21T18:10:00Z",
+          "anchorToObservedStart": true
+        },
+        "pinnedComment": {
+          "jobId": "J7579",
+          "status": "unchanged",
+          "notBeforeUtc": "2027-01-07T18:10:00Z"
+        }
+      }
     }
   }
 }
