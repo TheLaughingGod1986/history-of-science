@@ -442,3 +442,12 @@ polish gate PASS: 0 of 148 rows failed, 24 to look at
 ebur128: Integrated -19.3 LUFS, LRA 4.8 LU, True Peak -2.9 dBFS
 ```
 - **Report:** `07_Edit-Project/CUT_v04_J6884_REPORT.md`. Ready for non-builder independent cut review `J6885`.
+
+
+## J7542 — volume-only cut v07 (31 December 2026)
+
+J7542 volume-only cut_v07 saved: -14.9 LUFS / -1.8 dBTP; picture packet and decoded hashes identical to v06, 16758 frames, waveform sync shift 0.000 s at five points, decode PASS, Gemini four-window by-ear comparison PASS. NAS live and archive SHA256 verified. Existing story 9/10 and packaging 10/10 retained. Watch card J6885 updated in place to v07; due 11 Jan 12:00, air 14 Jan 18:00 London.
+
+Mix level PASS: -14.9 LUFS, true peak -1.8 dBTP
+Full decode PASS; picture identity PASS; sync shift 0.000 s; Gemini by-ear PASS.
+ALL CHECKS PASS (check_all.sh 136). Evidence: 07_Edit-Project/J7542/REPORT.md.

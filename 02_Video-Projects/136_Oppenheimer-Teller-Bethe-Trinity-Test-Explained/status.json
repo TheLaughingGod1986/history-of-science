@@ -3,7 +3,7 @@
   "title": "Trinity Test Explained: Could It Ignite the Sky?",
   "air": "2027-01-14",
   "ready_by": "2026-12-14",
-  "summary": "cut_v04 with accepted music bed saved (571.015 s, sha 05065e66, studio-live + NAS archive verified); all 5 gates PASS and mixed Part 4 (6:04-8:35) verified by ear. Next: independent cut review and film score (J6885). Airs Thu 14 Jan 2027 18:00 London; Ben watches by Mon 11 Jan.",
+  "summary": "J7542 volume-only cut_v07 saved: -14.9 LUFS / -1.8 dBTP; picture packet and decoded hashes identical to v06, 16758 frames, waveform sync shift 0.000 s at five points, decode PASS, Gemini four-window by-ear comparison PASS. NAS live and archive SHA256 verified. Existing story 9/10 and packaging 10/10 retained. Watch card J6885 updated in place to v07; due 11 Jan 12:00, air 14 Jan 18:00 London.",
   "stages": {
     "topic": {
       "state": "done",
@@ -91,7 +91,7 @@
       "steps_unit": "stages",
       "left": "independent cut review and film score (J6885)",
       "eta": "2026-12-31",
-      "note": "J6884 cut_v04 with music saved (hos136_cut_v04_with_music.mp4, sha256 05065e66, 571.015 s, -c:v copy from cut_v03c sha f4e4ba30, studio-live + NAS archive SHA-256 verified): accepted bed v02 (sha 0cc5c448) laid as bed_v04_laid.wav (-41.7 LUFS, 22.0 LU under VO, Part 4 LRA 5.2 LU at -41.7 LUFS via gentle soft-knee compression + -12.5 dB base + -1.5 dB Part 4 card-ramped trim). Direct ear verification on 100% of mixed Part 4 (6:04-8:35), opening+Join 1->2 (0:00-1:30), and Part 5+fade (8:32-9:31): clean balance, zero masking/pumping. All 5 gates PASS: music_gate --video PASS, sfx_kit level PASS (VO -19.7 / SFX -48.4 LUFS, 12 hits), ebur128 -19.3 LUFS / LRA 4.8 LU / TP -2.9 dBFS, picture_qa PASS 0/148, polish_gate PASS 0/148 (REVIEWED_OK_CUT_J6884_v01). Next: non-builder independent cut review J6885."
+      "note": "J7542 volume-only cut_v07 saved: -14.9 LUFS / -1.8 dBTP; picture packet and decoded hashes identical to v06, 16758 frames, waveform sync shift 0.000 s at five points, decode PASS, Gemini four-window by-ear comparison PASS. NAS live and archive SHA256 verified. Existing story 9/10 and packaging 10/10 retained. Watch card J6885 updated in place to v07; due 11 Jan 12:00, air 14 Jan 18:00 London."
     },
     "thumbnails": {
       "state": "done",
@@ -115,5 +115,5 @@
     }
   },
   "claims": [],
-  "next": "Independent non-builder cut review and film score on cut_v04_with_music (J6885), then Ben's watch by Mon 11 Jan."
+  "next": "Ben watches volume-only cut_v07 on existing HOS:136 card by Mon 11 Jan 12:00 London; PR records await Chief review. No YouTube change."
 }
