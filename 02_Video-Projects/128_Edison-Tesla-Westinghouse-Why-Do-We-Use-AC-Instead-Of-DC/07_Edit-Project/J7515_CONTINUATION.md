@@ -4,9 +4,9 @@ Worktree `/Volumes/MiniWork/scratch/J7515-hos`, branch `codex/J7515-v08`.
 
 The final corrected render and all six gates are complete. The original copy step hit the NAS filesystem sandbox after the checks. Authorized detached delivery now runs on the separate tmux socket `J7515-delivery`, session `J7515-delivery` (inspect with `tmux -L J7515-delivery`). Do not render or start another copy while it is active.
 
-- Render log: `/Users/benjaminoats/_desk/logs/J7515-final-render.log`; exit file `J7515-final-render.done` in that same directory (0).
-- Original check log (all six gates PASS, then NAS PermissionError): `/Users/benjaminoats/_desk/logs/J7515-final-check.log`; exit file `J7515-final-check.done` in that same directory. This original check exits 1 for that NAS PermissionError; it does not mean a gate failed.
-- Active delivery log: `/Users/benjaminoats/_desk/logs/J7515-delivery.log`; exit file `/Users/benjaminoats/_desk/logs/J7515-delivery.done`. Missing means still copying/verifying; 0 means the NAS copy, checksum and evidence are complete. Read this active log before any action.
+- Render log: `~/_desk/logs/J7515-final-render.log`; exit file `J7515-final-render.done` in that same directory (0).
+- Original check log (all six gates PASS, then NAS PermissionError): `~/_desk/logs/J7515-final-check.log`; exit file `J7515-final-check.done` in that same directory. This original check exits 1 for that NAS PermissionError; it does not mean a gate failed.
+- Active delivery log: `~/_desk/logs/J7515-delivery.log`; exit file `~/_desk/logs/J7515-delivery.done`. Missing means still copying/verifying; 0 means the NAS copy, checksum and evidence are complete. Read this active log before any action.
 - Final scratch: `/Volumes/MiniWork/scratch/J7515-final`; first rejected candidate and its evidence are under `/Volumes/MiniWork/scratch/J7515`, not staged for watch.
 
 Machine picture QA and polish PASS after reducing background darkening to -0.08 (no new waiver); untouched-frame identity PASS (18,252 frames), copied AAC packet identity PASS. Music, SFX, cut_verify and full decode also PASS. Numerical freeze logs contain no freeze_start/end. Repository check_all.sh 128: ALL CHECKS PASS. NAS copy/checksum is still pending.
