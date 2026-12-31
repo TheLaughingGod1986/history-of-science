@@ -1,0 +1,32 @@
+{
+ "job": "J7530",
+ "film": "137",
+ "tag": "v06",
+ "base_v05": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/137_Accidental-Inventions-That-Changed-The-World/07_Edit-Project/cut_v05/hos137_cut_v05_with_music.mp4",
+ "base_v05_sha256": "71bb4f258ccb643f83dd55bfa37489b14902df833705ea0ba86c51ba46ca5d51",
+ "change": {
+  "overlay": "P1:OV09",
+  "film_out_s_was": 46.7,
+  "film_out_s_now": 46.42,
+  "cut_frame": 1393,
+  "slice_on_P1_04_1": [
+   2.88,
+   5.7,
+   0.25,
+   0.25
+  ]
+ },
+ "rerendered_segments": {
+  "P1:04.1": "/Volumes/data/studio-live/scratch/hos137_cut_v06/segs/P1_04_1.mp4",
+  "P1:04.2": "/Volumes/data/studio-live/scratch/hos137_cut_v06/segs/P1_04_2.mp4"
+ },
+ "other_segments_from": "/Volumes/data/studio-live/scratch/hos137_cut_v05/concat_long_v05.txt",
+ "mp4": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/137_Accidental-Inventions-That-Changed-The-World/07_Edit-Project/cut_v06/hos137_cut_v06_with_music.mp4",
+ "sha256": "77fb0bd42178dd16571482c57f1f83640065f322f727f2639fdb89abd3826eb9",
+ "bytes": 675119944,
+ "video_frames": "17885",
+ "v05_video_frames": "17885",
+ "audio_streamhash": "0,a,SHA256=8d7ba0bbf3936af04428b62fad14d2c80fa55bef1fe18c306472464728d1d9a4",
+ "v05_audio_streamhash": "0,a,SHA256=8d7ba0bbf3936af04428b62fad14d2c80fa55bef1fe18c306472464728d1d9a4",
+ "audio_identical": true
+}
