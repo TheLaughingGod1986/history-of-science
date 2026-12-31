@@ -1,19 +1,22 @@
 {
   "format": "longform",
-  "video": null,
-  "youtubeId": null,
+  "video": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/137_Accidental-Inventions-That-Changed-The-World/07_Edit-Project/cut_v07/hos137_cut_v07_with_music.mp4",
+  "masterSha256": "0ba429019856d582251ea0b00e89d82dd453ec42314a1241e09cd45c61230b4d",
+  "youtubeId": "OvihnNCacmg",
   "title": "Accidental Inventions: 5 Mistakes That Worked",
   "titleVariant": "A",
-  "descriptionFile": "Descriptions/accidental_inventions_long_description_v02.txt",
+  "descriptionFile": "Descriptions/accidental_inventions_long_description_v03.txt",
   "tagsFile": "Tags/accidental_inventions_long_tags_v01.txt",
+  "captionsFile": "Captions/hos137_cut_v07.en-GB.srt",
   "chaptersFile": null,
-  "pinnedCommentFile": null,
-  "thumbnail": null,
-  "thumbnailAbc": [],
-  "titleAbc": [
-    "Accidental Inventions: 5 Mistakes That Worked",
-    "5 Accidental Inventions That Changed the World"
+  "pinnedCommentFile": "Comments/accidental_inventions_pinned_comment_v01.txt",
+  "thumbnail": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/137_Accidental-Inventions-That-Changed-The-World/08_Thumbnail/Selected/hos_137_thumb_B_wrong_resistor_v01.jpg",
+  "thumbnailAbc": [
+    "/Volumes/data/studio-live/History Of Science/02_Video-Projects/137_Accidental-Inventions-That-Changed-The-World/08_Thumbnail/Selected/hos_137_thumb_B_wrong_resistor_v01.jpg",
+    "/Volumes/data/studio-live/History Of Science/02_Video-Projects/137_Accidental-Inventions-That-Changed-The-World/08_Thumbnail/Selected/hos_137_thumb_A_cracked_glass_v02.jpg",
+    "/Volumes/data/studio-live/History Of Science/02_Video-Projects/137_Accidental-Inventions-That-Changed-The-World/08_Thumbnail/Selected/hos_137_thumb_C_saved_by_mould_v03.jpg"
   ],
+  "titleAbc": [],
   "schedule": "2027-01-21T18:00:00.000Z",
   "playlistId": "PLEbpfUzWzcXU",
   "relatedVideoId": null,
@@ -25,7 +28,18 @@
   "affiliate": null,
   "channel": "@HistoryOfScienceYT",
   "premiere": false,
-  "note": "J3734 £0 pre-build (25 Nov 2026). Search-led Cluster 3 Film 3 slotted Thu 21 Jan 2027 18:00 London (watch Mon 18 Jan). Promoted into active HOS WIP (5/5). Script v02, facts & Shorts scripts v02 locked (J3687, PR #775). Chapters are nominal pre-VO estimates — re-time on VO PASS.",
+  "endScreenTargetVideoId": "frP_YrNShsU",
+  "infoCards": [
+    {
+      "atSeconds": 300,
+      "videoId": "frP_YrNShsU"
+    },
+    {
+      "atSeconds": 460,
+      "videoId": "_C92tIJCk8A"
+    }
+  ],
+  "note": "J7560 (31 Dec 2026): locked listing package for Ben-approved cut_v07 (hos137_cut_v07_with_music.mp4, SHA-256 0ba429019856d582251ea0b00e89d82dd453ec42314a1241e09cd45c61230b4d, 596.18 s / 9:56; board card HOS:137, watch job J6996). Title kept per Ben OK: 'Accidental Inventions: 5 Mistakes That Worked'; no title test. Chief-picked launch cover B v01 (hos_137_thumb_B_wrong_resistor_v01.jpg, WRONG / RESISTOR, SHA-256 2bc9326b...) with A v02 (hos_137_thumb_A_cracked_glass_v02.jpg, CRACKED / GLASS, SHA-256 0c0158e4...) and C v03 (hos_137_thumb_C_saved_by_mould_v03.jpg, SAVED BY / MOULD, SHA-256 cec6a9b5...) as three-way thumbnail-only Test & Compare arms (08_Thumbnail/PICK_J6257.md & ACCEPT_C_V03_J6362.md; 9:56 duration badge corner verified clear on all three). Description v03 follows the 11 Dec 2026 HOS format: scene-first opening with neighbour phrases, Watch next to public HOS longs (frP_YrNShsU, _C92tIJCk8A), exact cut_v06/v07 chapters (0:00, 1:53, 4:05, 5:47, 7:54 from CUT_LIST_long_v06.json), comment question matching pinned comment file, 6 primary sources from SOURCES.md/FACT_NOTES_v02.md, honest Pictures/Facts disclosure line (122 AI 3D cartoon scenes + 2 original animated diagrams + 5 house cards; zero third-party archive images), and 3 hashtags. Captions copied byte-for-byte from cut_v07/hos137_long_en_gb_v07.srt (SHA-256 3f9565b4...). Scheduled Private for Thu 21 Jan 2027 18:00Z (18:00 London) in series playlist PLEbpfUzWzcXU. Longs have no Buffer cross-post.",
   "neighbours": {
     "phrases": [
       "accidental inventions",
