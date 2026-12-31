@@ -1797,3 +1797,14 @@ Loudness: -20.2 LUFS, LRA 4.6 LU, true peak -3.6 dBFS
 ```
 
 The visual STYLE fault overrides numeric gates and the 9/10 rubric. See `07_Edit-Project/REVIEW_v05_J6996.md`.
+
+
+## J7543 — volume-only cut v07 (31 December 2026)
+
+Cut v06 passed J6996 at 9/10 but measured -20.2 LUFS. v07 is the same film, louder: one fixed +5.9 dB gain then a 4x-oversampled gentle limiter (at most 4.24 dB taken off), from v06's own sound. Picture packet and decoded hashes identical to v06, same frame count, sync shift 0.000 s at five points, full decode PASS, captions byte-identical, Gemini six-window by-ear A/B PASS. Saved to studio-live and NAS archive `cut_v07`, SHA256 `0ba42901` read back. On Ben's watch page as card HOS:137 v07 (due 18 Jan 12:00, airs 21 Jan 18:00 London).
+
+```text
+Mix level PASS: -14.9 LUFS, true peak -1.9 dBTP
+```
+
+Evidence: `07_Edit-Project/J7543/REPORT.md`.
