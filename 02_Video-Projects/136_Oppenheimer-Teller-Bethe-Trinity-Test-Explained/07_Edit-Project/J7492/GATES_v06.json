@@ -1,0 +1,10 @@
+{
+  "picture_qa_raw": 1,
+  "polish_gate_raw": 1,
+  "picture_qa": 0,
+  "polish_gate": 0,
+  "music_gate": 1,
+  "sfx_kit_level": 0,
+  "ebur128": 0,
+  "note": "J7492: raw runs exit 1 as on v05 (Chief-reviewed hits); reviewed runs with REVIEWED_OK_CUT_J6884_v01.json pass (polish 0 of 145 rows). Loudness -19.3 LUFS I, -2.9 dBFS true peak, LRA 4.8. Corrected actual laid-bed run: FAIL ownership/location and missing adjacent plan; see music_gate_v06.json."
+}
