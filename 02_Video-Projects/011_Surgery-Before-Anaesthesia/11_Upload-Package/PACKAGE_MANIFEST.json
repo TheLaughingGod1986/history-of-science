@@ -1,18 +1,21 @@
 {
   "format": "longform",
-  "video": null,
-  "youtubeId": null,
+  "video": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J4644_assembly_v01/master_v05/hos011_master_v05_CANDIDATE.mp4",
+  "masterSha256": "cb0543d998bd9d0d6983ef4c247a835252b596bd1f5015bfe94e44979fead334",
+  "youtubeId": "8IbWOGqRPDA",
   "title": "The Dentist Who Proved Anesthesia After Students Called It a Fake",
   "titleVariant": "A",
-  "descriptionFile": "Descriptions/surgery_long_description_v01.txt",
+  "descriptionFile": "Descriptions/surgery_long_description_v05.txt",
   "tagsFile": "Tags/surgery_long_tags_v01.txt",
+  "captionsFile": "../07_Edit-Project/J5678_retime_v02/captions_v02_j5678.srt",
   "chaptersFile": null,
   "pinnedCommentFile": null,
-  "thumbnail": null,
-  "thumbnailAbc": [],
-  "titleAbc": [
-    "The Dentist Who Proved Anesthesia After Students Called It a Fake"
+  "thumbnail": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/08_Thumbnail/Selected/hos_011_thumb_B_ether_1846_v01.jpg",
+  "thumbnailAbc": [
+    "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/08_Thumbnail/Selected/hos_011_thumb_B_ether_1846_v01.jpg",
+    "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/08_Thumbnail/J7395_v02/hos_011_thumb_C_pain_gone_v02.jpg"
   ],
+  "titleAbc": [],
   "schedule": "2027-02-11T18:00:00.000Z",
   "playlistId": null,
   "relatedVideoId": null,
@@ -24,7 +27,18 @@
   "affiliate": null,
   "channel": "@HistoryOfScienceYT",
   "premiere": false,
-  "note": "Title locked 31 Dec 2026 (J5435, Chief claude): vidIQ title score 93, the old title 83. No title test. The rest of this package is built in J7443. Scaffold (5 Nov 2026, J2239). Topic locked for Thu 10 Dec 2026 18:00 UK = 18:00 UTC (GMT) in J2231 (ready for Ben's OK Sun 6 Dec). Arm 2-way Title Test & Compare on launch ('Anesthesia: The Day Surgery Stopped Hurting' vs 'What Surgery Was Like Before Anesthesia', per J0180 spelling/title lock). Script v02 (91.1/100 PASS), J0198 Gemini facts pass (35 OK, 1 PARTIAL hedged, 0 FLAG) and J0224 Claude primary-source quote check PASS. Apply HOS-2026-11-E2 (J2204) in 0:00-0:30 at picture/edit (>=7 moving plates, sub-4.5s cuts, immediate pocket-watch/ether-globe apparatus at 0:05-0:15, first animated stopwatch DATA+SCALE at 0:25-0:32). Two Test B search-titled Shorts in 10_Shorts/SHORTS_SCRIPTS_v02.md ('How Was Surgery Done Before Anesthesia?', 'Who Invented Anesthesia?'). Nothing changed on YouTube now.",
+  "endScreenTargetVideoId": "_C92tIJCk8A",
+  "infoCards": [
+    {
+      "atSeconds": 355,
+      "videoId": "_C92tIJCk8A"
+    },
+    {
+      "atSeconds": 488,
+      "videoId": "ETynHpIYLeY"
+    }
+  ],
+  "note": "J7443 (31 Dec 2026): locked package for Ben-approved master_v05 (SHA-256 cb0543d998bd9d0d6983ef4c247a835252b596bd1f5015bfe94e44979fead334, 521.37 s). Title locked 31 Dec 2026 (J5435, Chief claude: vidIQ 93 vs 83), no title test. Primary cover B (hos_011_thumb_B_ether_1846_v01.jpg, SHA-256 66edaefe...), second T&C arm C v02 (hos_011_thumb_C_pain_gone_v02.jpg, SHA-256 e2232ddf...). Description v05 starts from v04_j5678, keeps 'surgery before anesthesia' in line 1, takes every chapter start from approved master_v05 (0:00, 1:13 from 72.87s, 2:42 from 161.73s, 4:18 from 257.97s, 5:52 from 352.33s), reconciles image credits to the 14 archive plates actually in master_v05 (including P4:08a Moulton NYPL stereoview, omitting unused portraits), and carries the Pictures/Facts disclosure line. Scheduled Private for Thu 11 Feb 2027 18:00Z (18:00 London). Longs have no Buffer cross-post.",
   "neighbours": {
     "phrases": [
       "anesthesia",
