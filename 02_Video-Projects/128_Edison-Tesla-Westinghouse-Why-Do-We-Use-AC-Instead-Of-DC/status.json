@@ -3,7 +3,7 @@
   "title": "Why Do We Use AC Instead of DC? (Edison vs Tesla)",
   "air": "2027-01-07",
   "ready_by": "2026-12-07",
-  "summary": "J7578 (31 Dec 2026): Studio finish on existing upload 7RvT6IZTVcA (Private, 2027-01-07T18:00Z) saved and hard-reload verified: Altered=Yes, Not-MFK, Paid=No, Premiere=off, places off, US TV cert, Education Concept overview/England/Key stage 4, comments Basic, v07/v08 timing/audio identical (622.714s), en-GB standard captions serving (caption=true), 20s end screen (YqCWYlv_LCY + Subscribe), 2 narration-matched cards (2:08 frP_YrNShsU, 5:35 YqCWYlv_LCY), and 2-arm thumbnail-only T&C (A vs C, INITIALIZED/NOT_PUBLIC). lint:package PASS, channel:audit 91 videos 0 errors. Post-Public pinned comment queued (J7579). Parked for Chief merge & releasePass.",
+  "summary": "J7578 (PR #1427 merged 1fe9a66a) + J7586 (31 Dec 2026): Studio finish on existing upload 7RvT6IZTVcA (Private, 2027-01-07T18:00Z) reload-verified (Altered=Yes, Not-MFK, Paid=No, Premiere=off, en-GB captions serving, 20s end screen, 2 cards, 2-arm thumbnail-only T&C A vs C INITIALIZED/NOT_PUBLIC). J7586 registered T073 in OWB THUMB_LEDGER.json (verified maker=gemini J6864 on both arms) and queued dated follow-ups J7587 (7 Jan 18:10Z start check) and J7588 (provisional 21 Jan 18:10Z 14-day readback); J7579 pinned comment unchanged. releasePass remains false pending Chief decision on J7578.",
   "stages": {
     "topic": {
       "state": "done",
@@ -115,7 +115,7 @@
       "owner": "Chief",
       "since": "2026-12-31T16:18Z",
       "underway": false,
-      "waiting": "Chief review/merge of J7578 HOS PR and releasePass approval",
+      "waiting": "Chief merge of J7586 OWB/HOS ledger PRs and final releasePass decision on J7578",
       "steps": [
         2,
         2
@@ -123,10 +123,10 @@
       "steps_unit": "steps",
       "left": "Chief review and releasePass",
       "eta": "2027-01-04",
-      "note": "J7578 (31 Dec 2026): Studio finish on 7RvT6IZTVcA (Private, 2027-01-07T18:00Z; DO NOT UPLOAD AGAIN) hard-reload verified: Altered=Yes, Not-MFK, Paid=No, Premiere=off, places off, US TV cert, Education Concept overview/England/Key stage 4, comments Basic, v07/v08 timing/audio identical (622.714 s, AAC MD5 1d69715d…), en-GB standard captions serving (AUieDaaaizHo0WU9I5epm_cfFQHRDNaJj7zEEolE2Be1Yn3y, caption=true), 20s end screen (YqCWYlv_LCY + Subscribe, startMs 602700), 2 info cards (16753235717687785559 frP_YrNShsU @ 2:08, 16753235717687786186 YqCWYlv_LCY @ 5:35), and 2-arm thumbnail-only T&C (exp 1, A WASTED AS HEAT vs C HIGH VOLTAGE, INITIALIZED/NOT_PUBLIC, hasTitles=false). lint:package PASS; channel:audit 91 videos 0 errors. Pinned comment remains queued as J7579 (>=2027-01-07T18:10Z). releasePass remains false pending Chief.",
+      "note": "J7578 (31 Dec 2026): Studio finish on 7RvT6IZTVcA (Private, 2027-01-07T18:00Z; DO NOT UPLOAD AGAIN) hard-reload verified: Altered=Yes, Not-MFK, Paid=No, Premiere=off, places off, US TV cert, Education Concept overview/England/Key stage 4, comments Basic, v07/v08 timing/audio identical (622.714 s, AAC MD5 1d69715d…), en-GB standard captions serving (AUieDaaaizHo0WU9I5epm_cfFQHRDNaJj7zEEolE2Be1Yn3y, caption=true), 20s end screen (YqCWYlv_LCY + Subscribe, startMs 602700), 2 info cards (16753235717687785559 frP_YrNShsU @ 2:08, 16753235717687786186 YqCWYlv_LCY @ 5:35), and 2-arm thumbnail-only T&C (exp 1, A WASTED AS HEAT vs C HIGH VOLTAGE, INITIALIZED/NOT_PUBLIC, hasTitles=false). lint:package PASS; channel:audit 91 videos 0 errors. Pinned comment remains queued as J7579 (>=2027-01-07T18:10Z). releasePass remains false pending Chief. J7586 (31 Dec 2026): registered existing exp 1 as OWB THUMB_LEDGER T073 (armed, started=null; both arms verified maker=gemini J6864 PR #1262 50e9d8f7) and queued J7587 (7 Jan 18:10Z public-start check) and J7588 (provisional 21 Jan 18:10Z 14-day readback); J7579 unchanged; live test untouched; releasePass remains false.",
       "ref": "11_Upload-Package/STUDIO_FINISH_J7578.md"
     }
   },
   "claims": [],
-  "next": "Chief reviews and merges J7578 HOS PR and decides releasePass for 7RvT6IZTVcA (Private, 2027-01-07T18:00Z). Post-Public pinned comment queued as J7579. DO NOT UPLOAD AGAIN."
+  "next": "Chief reviews/merges J7586 OWB ledger PR (T073) + HOS cross-ref PR and decides releasePass on J7578 for 7RvT6IZTVcA (Private, 2027-01-07T18:00Z). Follow-ups queued: J7579 (pinned comment), J7587 (7 Jan 18:10Z start check), J7588 (provisional 21 Jan 18:10Z 14-day readback). DO NOT UPLOAD AGAIN."
 }
