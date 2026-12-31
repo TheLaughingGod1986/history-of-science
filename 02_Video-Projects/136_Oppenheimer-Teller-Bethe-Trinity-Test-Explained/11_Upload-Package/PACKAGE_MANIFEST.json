@@ -1,19 +1,21 @@
 {
   "format": "longform",
-  "video": null,
-  "youtubeId": null,
+  "video": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/07_Edit-Project/cut_v07/hos136_cut_v07_with_music.mp4",
+  "masterSha256": "545492f61a04bec98b43157037b8d2d19b9d9d86e11955411b060fec7d35450b",
+  "youtubeId": "oTzsw6RhEC8",
   "title": "Trinity Test Explained: Could It Ignite the Sky?",
   "titleVariant": "A",
-  "descriptionFile": "Descriptions/trinity_test_long_description_v01.txt",
+  "descriptionFile": "Descriptions/trinity_test_long_description_v02.txt",
   "tagsFile": "Tags/trinity_test_long_tags_v01.txt",
+  "captionsFile": "Captions/hos136_cut_v07.en-GB.srt",
   "chaptersFile": null,
-  "pinnedCommentFile": null,
-  "thumbnail": null,
-  "thumbnailAbc": [],
-  "titleAbc": [
-    "Trinity Test Explained: Could It Ignite the Sky?",
-    "Why Oppenheimer's Trinity Test Didn't Ignite the Sky"
+  "pinnedCommentFile": "Comments/trinity_test_pinned_comment_v01.txt",
+  "thumbnail": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/08_Thumbnail/Selected/hos_136_thumb_A_air_on_fire_v01.jpg",
+  "thumbnailAbc": [
+    "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/08_Thumbnail/Selected/hos_136_thumb_A_air_on_fire_v01.jpg",
+    "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/08_Thumbnail/Selected/hos_136_thumb_B_measured_by_paper_v01.jpg"
   ],
+  "titleAbc": [],
   "schedule": "2027-01-14T18:00:00.000Z",
   "playlistId": "PLEbpfUzWzcXU",
   "relatedVideoId": null,
@@ -25,7 +27,18 @@
   "affiliate": null,
   "channel": "@HistoryOfScienceYT",
   "premiere": false,
-  "note": "J3734 £0 pre-build (25 Nov 2026). Search-led Cluster 2 Film 2 slotted Thu 14 Jan 2027 18:00 London (watch Mon 11 Jan). Script v02, facts & Shorts scripts v02 locked (J3677, PR #767). Strictly lab-physics discovery framing, zero WW2 military overlap. Chapters are nominal pre-VO estimates — re-time on J3678 VO PASS.",
+  "endScreenTargetVideoId": "GHZDsiH7L7A",
+  "infoCards": [
+    {
+      "atSeconds": 300,
+      "videoId": "GHZDsiH7L7A"
+    },
+    {
+      "atSeconds": 460,
+      "videoId": "frP_YrNShsU"
+    }
+  ],
+  "note": "J7558 (31 Dec 2026): locked listing package for Ben-approved cut_v07 (hos136_cut_v07_with_music.mp4, SHA-256 545492f61a04bec98b43157037b8d2d19b9d9d86e11955411b060fec7d35450b, 558.755 s; board card HOS:136, watch job J6885). Title kept per Ben OK: 'Trinity Test Explained: Could It Ignite the Sky?'; no title test. Chief-picked launch cover A (hos_136_thumb_A_air_on_fire_v01.jpg, AIR ON FIRE?, SHA-256 391bdeb1...) with B (hos_136_thumb_B_measured_by_paper_v01.jpg, MEASURED BY PAPER, SHA-256 e3cef240...) as two-way thumbnail-only test arm (08_Thumbnail/CHIEF_PICK_v01.md). Description v02 follows the 11 Dec 2026 HOS format: scene-first opening with all neighbour phrases, Watch next to public HOS physics longs (GHZDsiH7L7A, frP_YrNShsU), exact v06/v07 chapters (0:00, 1:19, 2:29, 4:47, 7:07 from CHAPTERS_v06.json), comment question matching pinned comment file, 6 primary sources from SOURCES.md/FACT_NOTES_v02.md, reconciled credits for all 7 archive sources in cut_v07 (incl. mandatory Trinitite User:Scherff CC BY-SA 3.0), Pictures/Facts disclosure line, and 3 hashtags. Captions copied byte-for-byte from cut_v07/hos136_cut_v07.en.srt (SHA-256 8fdc366a...). Scheduled Private for Thu 14 Jan 2027 18:00Z (18:00 London) in series playlist PLEbpfUzWzcXU. Longs have no Buffer cross-post.",
   "neighbours": {
     "phrases": [
       "trinity test",
