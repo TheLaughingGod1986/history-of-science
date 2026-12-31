@@ -479,3 +479,22 @@ check_all.sh 128: ALL CHECKS PASS
 ```
 
 Both image gates flag N2:SAFETYa horizontal gutter at 0.867. No detector exemption added. Opening trim, AC VS DC label, authorized Flow-unavailable house-graphic fallback, 156 derived en-GB caption cues and five chapter times saved. J7489 is the existing independent follow-up; review the exact failed composite before any PASS or Ben watch.
+
+
+## J7515 — cut v08 assembly, 31 Dec 2026
+
+Three scoped picture repairs delivered to studio-live; SHA256 bfafd6c49ee71f7b7995ae17ec095757fcf771bb7ada58b5f300353afcd978bd. No approval, upload or watch staging.
+
+```
+picture QA PASS: 0 of 149 cuts fail, 10 to look at -> /Volumes/MiniWork/scratch/J7515-final/evidence/picture/PICTURE_QA.md, /Volumes/MiniWork/scratch/J7515-final/evidence/picture/picture_qa_review.jpg
+polish gate PASS: 0 of 149 rows failed, 10 to look at -> /Volumes/MiniWork/scratch/J7515-final/evidence/polish_gate_v08.json
+music gate PASS: hos128_joined_score_bed_v03.wav, 632.7 s, about 75.0 BPM, brief Pace: 62-78 BPM
+SFX level PASS: VO -19.5 LUFS, SFX -48.3 LUFS, 12 hits
+{"frames": 18681, "cuts": 148, "clear_cuts": 147, "lead_frames_min": 0, "lead_frames_max": 5, "lead_hist": {"0": 146, "5": 1}, "drifted_onto_speech": 0}
+full ffmpeg decode: exit 0
+check_all.sh 128: ALL CHECKS PASS
+untouched frame identity: PASS (18,252 frames, 0 mismatches)
+AAC audio packet identity: PASS
+```
+
+No new detector waiver. Original v07, audio, captions and chapters retained. Independent audiovisual recheck remains J7489. See `07_Edit-Project/CUT_v08_J7515_REPORT.md`.
