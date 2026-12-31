@@ -31,3 +31,9 @@ FAIL own: bed is outside this film’s 05_Music.
 FAIL own: no plan next to the bed (bed_v06_laid_plan.json).
 SHA-256: 9ce68df91f933ef6b4b00235b2cf622041461fcf122aa1423c25f9d66326541f.
 No gap or length failure reported. Comparison warnings remain in JSON. No gate edits, waivers, media changes or rerender. Parked for Chief.
+
+## Laid bed moved into 05_Music, 31 December (claudecode, Mini)
+
+Per Chief 09:50Z: copied 07_Edit-Project/cut_v06/bed_v06_laid.wav to 05_Music/bed_v06_laid.wav (studio-live); both SHA-256 9ce68df91f933ef6b4b00235b2cf622041461fcf122aa1423c25f9d66326541f. Original left in place.
+05_Music/bed_v06_laid_plan.json = hos136_joined_score_bed_v02_plan.json word for word (prompt, Pace, NOT list, pieces) plus laid_from: source 0cc5c448 -> J6884 bed_v04_laid 0eb1ac17 (compressor, -12.5 dB, Part 4 -1.5 dB) -> J7492 EDL with 1 s equal-power crossfades -> 558.755 s, mixed at unity.
+Unchanged scripts/music_gate.py on the copy with --video hos136_cut_v06_with_music.mp4: PASS, 558.8 s, about 63.2 BPM, brief Pace: 66-96 BPM; no fail. Warnings: the same unreadable OWB UAT files as before (not downloaded). No render, GBP 0.
