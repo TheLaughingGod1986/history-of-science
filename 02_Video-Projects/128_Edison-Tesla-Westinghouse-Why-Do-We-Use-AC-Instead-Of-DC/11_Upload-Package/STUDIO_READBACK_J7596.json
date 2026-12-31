@@ -1,0 +1,267 @@
+{
+  "readAt": "2026-12-31T18:24:34Z",
+  "job": "J7596",
+  "agent": "gemini",
+  "videoId": "PZO2oYYhAcE",
+  "supersedesVideoId": "7RvT6IZTVcA",
+  "channelId": "UCXp7HkBIl1LgaznXuZHJyRg",
+  "title": "Why Do We Use AC Instead of DC? (Edison vs Tesla)",
+  "privacy": "VIDEO_PRIVACY_PRIVATE",
+  "premiere": false,
+  "scheduledPublishingDetails": {
+    "scheduledPublishings": [
+      {
+        "scheduledTimeSeconds": "1799344800",
+        "publishAtUtc": "2027-01-07T18:00:00Z",
+        "action": "SCHEDULED_PUBLISHING_ACTION_SET_PUBLIC",
+        "status": "SCHEDULED_PUBLISHING_STATUS_SCHEDULED"
+      }
+    ]
+  },
+  "supersededVideoReadback": {
+    "videoId": "7RvT6IZTVcA",
+    "privacy": "VIDEO_PRIVACY_PRIVATE",
+    "publishAtUtc": null,
+    "deleted": false,
+    "experimentUntouched": {
+      "experimentId": 1,
+      "state": "CREATOR_EXPERIMENT_STATE_INITIALIZED",
+      "armCount": "CREATOR_EXPERIMENT_ARM_COUNT_2",
+      "hasThumbnails": true,
+      "hasTitles": false
+    }
+  },
+  "videoStatus": "VIDEO_STATUS_PROCESSED",
+  "videoResolutions": {
+    "apiDefinition": "hd",
+    "apiProcessingStatus": "succeeded",
+    "studioUiBadges": [
+      "SD",
+      "HD"
+    ],
+    "studioGetCreatorVideos": {
+      "statusSd": "RESOLUTION_STATUS_DONE",
+      "statusHd": "RESOLUTION_STATUS_UNKNOWN"
+    }
+  },
+  "copyrightSummary": {
+    "status": "VIDEO_COPYRIGHT_SUMMARY_STATUS_NO_CLAIMS_FOUND",
+    "activeThirdPartyClaimsCount": 0
+  },
+  "mfkSettings": {
+    "mfkByCreator": "VIDEO_MADE_FOR_KIDS_NOT_MFK",
+    "overrideEnabled": true,
+    "effectiveMfk": "VIDEO_MADE_FOR_KIDS_NOT_MFK",
+    "imposer": "VIDEO_MADE_FOR_KIDS_IMPOSER_SELF"
+  },
+  "ageRestriction": "VIDEO_AGE_RESTRICTION_NONE",
+  "alteredContentSettings": {
+    "creatorDisclosedHasAlteredContent": "VIDEO_HAS_ALTERED_CONTENT_YES"
+  },
+  "paidProductPlacement": "VIDEO_PAID_PRODUCT_PLACEMENT_NO",
+  "autoPlacesMentionedSettings": {
+    "creatorOptOut": true
+  },
+  "autoChapterSettings": {
+    "creatorOptOut": false
+  },
+  "learningConceptSettings": {
+    "creatorOptOut": false
+  },
+  "commentSettings": {
+    "commentsEnabledState": "VIDEO_COMMENTS_ENABLED_STATE_ON",
+    "allowedCommenterMode": "ALLOWED_COMMENTER_MODE_ANYONE",
+    "commenterMinimumSubscriptionTime": "COMMENTER_MINIMUM_SUBSCRIPTION_TIME_ANY"
+  },
+  "commentFilter": "VIDEO_COMMENT_FILTER_AUTO_MODERATE",
+  "audioLanguage": {
+    "languageCode": "en-GB"
+  },
+  "metadataLanguage": {
+    "languageCode": "en-GB"
+  },
+  "uncaptionedReason": "VIDEO_UNCAPTIONED_REASON_NO_US_TV_CONTENT",
+  "category": "CREATOR_VIDEO_CATEGORY_EDUCATION",
+  "academicLearning": {
+    "types": [
+      "LEARNING_VIDEO_TYPE_CONCEPT_OVERVIEW"
+    ],
+    "educationalSystem": "EDUCATIONAL_SYSTEM_ENGLAND",
+    "eduLevels": [
+      "Key stage 4"
+    ]
+  },
+  "masterVerification": {
+    "file": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/128_Edison-Tesla-Westinghouse-Why-Do-We-Use-AC-Instead-Of-DC/07_Edit-Project/cut_v09/hos128_cut_v09_with_music.mp4",
+    "bytes": 8754282347,
+    "sha256": "fc14bf3024b1aa8fd420c90f0fd202a39ca04974c70f3a371a9f238a4e41aa0c",
+    "sfxKitMix": "Mix level PASS: -14.9 LUFS, true peak -1.9 dBTP"
+  },
+  "captions": {
+    "trackId": "AUieDaZn0hRvXaysZSCQ1B4iAGJyatsaj-FpmBgephSSJn9B",
+    "language": "en-GB",
+    "trackKind": "standard",
+    "status": "serving",
+    "isDraft": false,
+    "isAutoSynced": false,
+    "sourceFile": "11_Upload-Package/Captions/hos128_cut_v07.en-GB.srt",
+    "sourceSha256": "d5d516eea7df13ef2a2d4e4ff575c38fb95a211ba7c80336928fa4685a1f7d4e",
+    "apiContentDetailsCaption": "true",
+    "asrTrackPreserved": "AUieDaazRv3o_z_OP24vqLOBuIfVMZfegNtL7zgYqTW-XH7UxsM"
+  },
+  "endScreen": {
+    "importedFromVideoId": "7RvT6IZTVcA",
+    "startMs": 602700,
+    "durationMs": 20000,
+    "startTimecode": "10:02:21",
+    "endTimecode": "10:22:21",
+    "reloadVerified": true,
+    "elements": [
+      {
+        "type": "VIDEO_TYPE_FIXED",
+        "videoId": "YqCWYlv_LCY",
+        "title": "Benjamin Franklin's Kite Experiment Explained",
+        "publicVerified": true,
+        "position": "lower-left",
+        "durationMs": 20000
+      },
+      {
+        "type": "SUBSCRIBE",
+        "isSubscribe": true,
+        "position": "lower-right",
+        "durationMs": 20000
+      }
+    ]
+  },
+  "cards": [
+    {
+      "infoCardId": "3773085518222243763",
+      "infoCardEntityId": "3773085518222243763.PZO2oYYhAcE",
+      "videoId": "frP_YrNShsU",
+      "title": "How Did We Discover X-rays?",
+      "publicVerified": true,
+      "teaserStartMs": 128008,
+      "timecode": "2:08",
+      "reloadVerified": true
+    },
+    {
+      "infoCardId": "3773085518222243608",
+      "infoCardEntityId": "3773085518222243608.PZO2oYYhAcE",
+      "videoId": "YqCWYlv_LCY",
+      "title": "Benjamin Franklin's Kite Experiment Explained",
+      "publicVerified": true,
+      "teaserStartMs": 335034,
+      "timecode": "5:35",
+      "reloadVerified": true
+    }
+  ],
+  "experiment": {
+    "experimentId": 1,
+    "state": "CREATOR_EXPERIMENT_STATE_INITIALIZED",
+    "armCount": "CREATOR_EXPERIMENT_ARM_COUNT_2",
+    "ineligibilityReasons": [
+      {
+        "type": "CREATOR_EXPERIMENT_INELIGIBILITY_REASON_TYPE_NOT_PUBLIC"
+      }
+    ],
+    "experimentConfiguration": {
+      "hasThumbnails": true,
+      "hasTitles": false
+    },
+    "arms": [
+      {
+        "arm": 1,
+        "label": "A WASTED AS HEAT",
+        "file": "08_Thumbnail/Selected/hos_128_thumb_A_wasted_as_heat_v01.jpg",
+        "sha256": "c0bdc655fe0e2e7e6362fadc9fb0855bb53d624b900b082c0cafd2e9a857ac8a"
+      },
+      {
+        "arm": 2,
+        "label": "C HIGH VOLTAGE",
+        "file": "08_Thumbnail/Selected/hos_128_thumb_C_high_voltage_v01.jpg",
+        "sha256": "f51c21ea1e5ff29a4f6c22ae69a29fe899a947b561fd54d60bd4485bbc8b684e"
+      }
+    ],
+    "reloadVerified": true,
+    "thumbLedgerId": "T074"
+  },
+  "checks": {
+    "channelAudit": "93 videos, 0 errors"
+  },
+  "releasePass": false,
+  "evidenceDirectory": "NAS film 11_Upload-Package/J7596-evidence",
+  "evidenceFiles": [
+    {
+      "file": "cards_both_before_save.png",
+      "sha256": "b0db2312d7b4e0b49e50c6e57a6701f9bc7552f86c8fc3dbbe30668fba0c7600"
+    },
+    {
+      "file": "cards_both_set.png",
+      "sha256": "a19110bd9fe4db812a1ebebbf3644329545eec8031eeafded1210a505aa514ec"
+    },
+    {
+      "file": "cards_franklin.png",
+      "sha256": "ec0512c5b10a546a3cf191bb15f010a872dcd79c95a60c473a7aa798e40dce56"
+    },
+    {
+      "file": "cards_open.png",
+      "sha256": "36746f4a3920d98499cb3368ceb61d28b1c5e9895f07252f6801fee9c89abe8e"
+    },
+    {
+      "file": "cards_reloaded.png",
+      "sha256": "555441bcf05db1dcf59f8543d03ed9c124924be0ce5512985da4de97be0e54c3"
+    },
+    {
+      "file": "cards_reloaded_1.png",
+      "sha256": "0c5fe78980b8514e04283c9f135ef59b0486e44bc6928553610ea1246bdd921d"
+    },
+    {
+      "file": "cards_times_debug.png",
+      "sha256": "59c059fef5dc075f53838ccb6233f51eb9c4f9be1b0e6c61f99716eca82a8bf9"
+    },
+    {
+      "file": "cards_times_set.png",
+      "sha256": "7a4d7f754fe6da443620921ced4867313cde943b9dc471af15ef26747be8727a"
+    },
+    {
+      "file": "cards_xrays.png",
+      "sha256": "ab6036a092d3be661999e584910992d8bf9b28d2373bf4ec3fb879e3b7d37db3"
+    },
+    {
+      "file": "end_screen_import_picker.png",
+      "sha256": "27d6ae1a3e5010698175246ecdaa86bc36b2f3d69bad439d34ffce67aa1de998"
+    },
+    {
+      "file": "end_screen_imported.png",
+      "sha256": "f7d24f639fc3949bcf4e875bff2cf900ecd0c59a94f2dea990b6f5507bcee5eb"
+    },
+    {
+      "file": "end_screen_open.png",
+      "sha256": "9fd1eb98e2a5fde808038b81846270fe9fb042c901878655129c3ca17c617f59"
+    },
+    {
+      "file": "end_screen_reloaded.png",
+      "sha256": "81ac311b1642f4a1e06b8a1a02f64b821c449776f2824d6150a7eaa0dba63470"
+    },
+    {
+      "file": "test_dialog_two_arms.png",
+      "sha256": "08aeea282d76042737632abbce3d1f43f7d76f8b3a8fb4d3fb9b5a433d525dd6"
+    },
+    {
+      "file": "test_reloaded.png",
+      "sha256": "ef4e21134d62f4c4ef55854e18cfaaaf8cefe7ca5ed39cc5857714f93295008a"
+    },
+    {
+      "file": "test_saved.png",
+      "sha256": "3cf4990092cc10a762d52ddd4aa7e6154e87d82606ce074d1cd57a0e69c8f6e9"
+    },
+    {
+      "file": "visibility_after_swap_new.png",
+      "sha256": "427143fe313c946b586e3dc46d377e49fa3b795c51f5fe1cc213535cd8e72d7c"
+    },
+    {
+      "file": "visibility_after_swap_old.png",
+      "sha256": "5f94a1f934c16e620fcea64e791ee16f45c8d30409846881ca47a6337fa893e0"
+    }
+  ]
+}

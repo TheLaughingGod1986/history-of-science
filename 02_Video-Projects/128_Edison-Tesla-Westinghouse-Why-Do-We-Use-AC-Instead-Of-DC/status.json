@@ -3,7 +3,7 @@
   "title": "Why Do We Use AC Instead of DC? (Edison vs Tesla)",
   "air": "2027-01-07",
   "ready_by": "2026-12-07",
-  "summary": "J7578 (PR #1427 merged 1fe9a66a) + J7586 (31 Dec 2026): Studio finish on existing upload 7RvT6IZTVcA (Private, 2027-01-07T18:00Z) reload-verified (Altered=Yes, Not-MFK, Paid=No, Premiere=off, en-GB captions serving, 20s end screen, 2 cards, 2-arm thumbnail-only T&C A vs C INITIALIZED/NOT_PUBLIC). J7586 registered T073 in OWB THUMB_LEDGER.json (verified maker=gemini J6864 on both arms) and queued dated follow-ups J7587 (7 Jan 18:10Z start check) and J7588 (provisional 21 Jan 18:10Z 14-day readback); J7579 pinned comment unchanged. releasePass remains false pending Chief decision on J7578.",
+  "summary": "J7596 (31 Dec 2026, per Chief ruling J7541/CHIEF_RULING_2.md): louder cut v09 (-14.9 LUFS, -1.9 dBTP, sha256 fc14bf30\u2026) uploaded as NEW Private video PZO2oYYhAcE (HD processed, PT10M23S), full Studio finish hard-reload verified (Altered=Yes, Not-MFK, Paid=No, Premiere=off, places off, US TV cert, Education Concept overview/England/Key stage 4, comments Basic, en-GB captions serving, 20s end screen YqCWYlv_LCY+Subscribe, 2 cards 2:08 frP_YrNShsU / 5:35 YqCWYlv_LCY, 2-arm thumbnail-only T&C A vs C as OWB T074), and Thu 7 Jan 2027 18:00Z schedule moved from quiet v08 7RvT6IZTVcA (now Private unscheduled, never deleted, test untouched, T073 closed never-aired) to PZO2oYYhAcE. releasePass remains false pending Chief review/merge of J7596 PRs and retargeting J7579/J7587/J7588 to PZO2oYYhAcE/T074.",
   "stages": {
     "topic": {
       "state": "done",
@@ -24,7 +24,7 @@
       "since": "2026-12-31T14:38Z",
       "underway": false,
       "waiting": "",
-      "note": "J7556 (31 Dec 2026): locked listing package for cut_v08 (bfafd6c4...): Descriptions/edison_tesla_long_description_v03.txt (11 Dec format, exact v07/v08 chapters, 6 sources, public-domain archive credits, 19/19 OK in FACT_CHECK_J7068_v01.md), Tags/edison_tesla_long_tags_v01.txt, Comments/edison_tesla_pinned_comment_v01.txt, Captions/hos128_cut_v07.en-GB.srt (d5d516ee..., 156 cues), PACKAGE_MANIFEST.json (Thumb A launch + C test, playlist PLEbpfUzWzcXU, youtubeId 7RvT6IZTVcA); lint:package --film 128 PASS."
+      "note": "J7596 (31 Dec 2026): updated PACKAGE_MANIFEST.json to louder cut_v09 (fc14bf30\u2026, -14.9 LUFS) and youtubeId PZO2oYYhAcE (supersedes quiet v08 7RvT6IZTVcA); same Descriptions/edison_tesla_long_description_v03.txt, Tags v01, Comments v01, Captions/hos128_cut_v07.en-GB.srt (d5d516ee\u2026, 156 cues), Thumb A launch + C test, playlist PLEbpfUzWzcXU; lint:package --film 128 PASS."
     },
     "vo": {
       "state": "done",
@@ -82,7 +82,7 @@
       "steps_unit": "steps",
       "left": "",
       "eta": "2026-12-31",
-      "note": "J7515 v08 (bfafd6c49ee7, 622.714 s, all machine gates PASS with no new waiver) independently passed by J7489 (10/10 ready, OWB PR #2461) and OK'd by Ben on board (card HOS:128, 2026-12-31T12:54:43Z)."
+      "note": "J7515 v08 (bfafd6c49ee7, 622.714 s, 10/10 ready in J7489) OK'd by Ben on board (card HOS:128, 2026-12-31T12:54:43Z); J7541 louder audio remaster v09 (fc14bf3024b1, 622.714 s, sfx_kit mix PASS -14.9 LUFS / -1.9 dBTP, same picture, listening check passed) ordered to air by Chief ruling J7541/CHIEF_RULING_2.md."
     },
     "thumbnails": {
       "state": "done",
@@ -113,9 +113,9 @@
       "state": "doing",
       "due": "2027-01-05",
       "owner": "Chief",
-      "since": "2026-12-31T16:18Z",
+      "since": "2026-12-31T18:24Z",
       "underway": false,
-      "waiting": "Chief merge of J7586 OWB/HOS ledger PRs and final releasePass decision on J7578",
+      "waiting": "Chief review/merge of J7596 HOS & OWB PRs, retargeting J7579/J7587/J7588 to PZO2oYYhAcE/T074, and final releasePass",
       "steps": [
         2,
         2
@@ -123,10 +123,10 @@
       "steps_unit": "steps",
       "left": "Chief review and releasePass",
       "eta": "2027-01-04",
-      "note": "J7578 (31 Dec 2026): Studio finish on 7RvT6IZTVcA (Private, 2027-01-07T18:00Z; DO NOT UPLOAD AGAIN) hard-reload verified: Altered=Yes, Not-MFK, Paid=No, Premiere=off, places off, US TV cert, Education Concept overview/England/Key stage 4, comments Basic, v07/v08 timing/audio identical (622.714 s, AAC MD5 1d69715d…), en-GB standard captions serving (AUieDaaaizHo0WU9I5epm_cfFQHRDNaJj7zEEolE2Be1Yn3y, caption=true), 20s end screen (YqCWYlv_LCY + Subscribe, startMs 602700), 2 info cards (16753235717687785559 frP_YrNShsU @ 2:08, 16753235717687786186 YqCWYlv_LCY @ 5:35), and 2-arm thumbnail-only T&C (exp 1, A WASTED AS HEAT vs C HIGH VOLTAGE, INITIALIZED/NOT_PUBLIC, hasTitles=false). lint:package PASS; channel:audit 91 videos 0 errors. Pinned comment remains queued as J7579 (>=2027-01-07T18:10Z). releasePass remains false pending Chief. J7586 (31 Dec 2026): registered existing exp 1 as OWB THUMB_LEDGER T073 (armed, started=null; both arms verified maker=gemini J6864 PR #1262 50e9d8f7) and queued J7587 (7 Jan 18:10Z public-start check) and J7588 (provisional 21 Jan 18:10Z 14-day readback); J7579 unchanged; live test untouched; releasePass remains false.",
-      "ref": "11_Upload-Package/STUDIO_FINISH_J7578.md"
+      "note": "J7596 (31 Dec 2026): louder v09 uploaded Private as PZO2oYYhAcE (DO NOT UPLOAD AGAIN), HD processed (PT10M23S, SD+HD badges), full Studio finish hard-reload verified (Altered=Yes, Not-MFK, Paid=No, Premiere=off, places off, US TV cert, Education Concept overview/England/Key stage 4, comments Basic, en-GB captions serving AUieDaZn0hRvXaysZSCQ1B4iAGJyatsaj-FpmBgephSSJn9B, 20s end screen YqCWYlv_LCY+Subscribe 10:02:21-10:22:21, 2 info cards 3773085518222243763 frP_YrNShsU @ 2:08 & 3773085518222243608 YqCWYlv_LCY @ 5:35, 2-arm thumbnail-only T&C exp 1 A vs C INITIALIZED/NOT_PUBLIC registered as OWB T074). Slot swap done and verified in Data API + Studio reload: 7RvT6IZTVcA unscheduled (Private, publishAt=null, never deleted, test untouched, T073 closed never-aired); PZO2oYYhAcE scheduled Thu 7 Jan 2027 18:00Z (sole video in slot). channel:audit 93 videos 0 errors; lint:package --film 128 PASS. Buffer: 0 posts (longs not cross-posted). releasePass remains false pending Chief.",
+      "ref": "11_Upload-Package/STUDIO_FINISH_J7596.md"
     }
   },
   "claims": [],
-  "next": "Chief reviews/merges J7586 OWB ledger PR (T073) + HOS cross-ref PR and decides releasePass on J7578 for 7RvT6IZTVcA (Private, 2027-01-07T18:00Z). Follow-ups queued: J7579 (pinned comment), J7587 (7 Jan 18:10Z start check), J7588 (provisional 21 Jan 18:10Z 14-day readback). DO NOT UPLOAD AGAIN."
+  "next": "Chief reviews/merges J7596 HOS & OWB PRs, retargets J7579 (pinned comment), J7587 (7 Jan 18:10Z start check), and J7588 (21 Jan 18:10Z 14-day readback) from 7RvT6IZTVcA/T073 to PZO2oYYhAcE/T074, and decides final releasePass on PZO2oYYhAcE (Private, 2027-01-07T18:00Z). DO NOT UPLOAD AGAIN."
 }
