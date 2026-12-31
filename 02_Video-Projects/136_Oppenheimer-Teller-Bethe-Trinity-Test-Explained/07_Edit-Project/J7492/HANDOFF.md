@@ -22,3 +22,12 @@ Gates (GATES_v06.json): picture_qa raw 1 / reviewed 0; polish_gate raw 1 / revie
 sfx_kit level PASS (VO -19.7, SFX -48.4, 11 hits); ebur128 -19.3 LUFS I, -2.9 dBFS true peak, LRA 4.8. Render warnings: none.
 
 Next: Chief review of this PR, then J6885 (Gemini listen + publish to Ben's watch page).
+
+## MacBook actual laid-bed check, 31 December
+
+Unchanged scripts/music_gate.py run on cut_v06/bed_v06_laid.wav with the final video: music gate FAIL: bed_v06_laid.wav, 558.8 s, about 63.2 BPM, brief None.
+
+FAIL own: bed is outside this film’s 05_Music.
+FAIL own: no plan next to the bed (bed_v06_laid_plan.json).
+SHA-256: 9ce68df91f933ef6b4b00235b2cf622041461fcf122aa1423c25f9d66326541f.
+No gap or length failure reported. Comparison warnings remain in JSON. No gate edits, waivers, media changes or rerender. Parked for Chief.

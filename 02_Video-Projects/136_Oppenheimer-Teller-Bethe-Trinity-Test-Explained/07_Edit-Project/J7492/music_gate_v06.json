@@ -1,22 +1,22 @@
 {
-  "verdict": "PASS",
-  "bed": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/05_Music/hos136_joined_score_bed_v02.wav",
-  "seconds": 571.0,
+  "verdict": "FAIL",
+  "bed": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/07_Edit-Project/cut_v06/bed_v06_laid.wav",
+  "seconds": 558.8,
   "bpm": 63.2,
-  "brief_pace": "Pace: 66-96 BPM",
-  "fail": [],
+  "brief_pace": null,
+  "fail": [
+    "own: the bed is /Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/07_Edit-Project/cut_v06/bed_v06_laid.wav, not in this film's 05_Music",
+    "own: no plan next to the bed (bed_v06_laid_plan.json)"
+  ],
   "warn": [
     "reused: couldn't read saturn_long_vo_v02_LISTEN.wav to compare (OSError); download it or pass --others",
     "reused: couldn't read jupiter-vo.mp3 to compare (OSError); download it or pass --others",
     "reused: couldn't read jupiter-music.mp3 to compare (OSError); download it or pass --others",
-    "reused: couldn't read friday_black_dwarf_short_vo_v01_LISTEN.wav to compare (OSError); download it or pass --others",
     "reused: couldn't read saturn_long_vo_v02_LISTEN.m4a to compare (OSError); download it or pass --others",
     "reused: couldn't read monday_saturn_short_vo_v02_how_long.wav to compare (OSError); download it or pass --others",
     "reused: couldn't read saturn_long_vo_v03_tightened.m4a to compare (OSError); download it or pass --others",
-    "reused: couldn't read monday_saturn_short_vo_v01_LISTEN.wav to compare (OSError); download it or pass --others",
     "reused: couldn't read saturn_long_vo_v03b_tightened_LOCK.m4a to compare (OSError); download it or pass --others",
     "reused: couldn't read saturn_long_vo_v03b_tightened_LOCK.wav to compare (OSError); download it or pass --others",
-    "reused: couldn't read saturn_long_vo_v01_LISTEN.wav to compare (OSError); download it or pass --others",
     "reused: couldn't read monday_saturn_short_vo_v02_how_long.mp3 to compare (OSError); download it or pass --others",
     "reused: couldn't read saturn_long_vo_v03_tightened.wav to compare (OSError); download it or pass --others"
   ],
