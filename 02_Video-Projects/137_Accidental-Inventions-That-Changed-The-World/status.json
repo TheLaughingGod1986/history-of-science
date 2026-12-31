@@ -3,7 +3,7 @@
   "title": "Accidental Inventions: 5 Mistakes That Worked",
   "air": "2027-01-21",
   "ready_by": "2026-12-21",
-  "summary": "J7543 volume-only cut_v07 saved: -14.9 LUFS / -1.9 dBTP (v06 was -20.2), one fixed +5.9 dB gain then 4x-oversampled gentle limiter; picture packet and decoded hashes identical to v06, same frame count, waveform sync shift 0.000 s at five points, full decode PASS, Gemini six-window by-ear A/B PASS. Captions byte-identical. NAS live and archive SHA256 0ba42901 verified. J6996 marks (9/10) retained. On Ben's watch page as card HOS:137 v07; due 18 Jan 12:00, airs 21 Jan 18:00 London.",
+  "summary": "J7560 (31 Dec 2026): Ben OK'd cut_v07 on board (HOS:137, watch job J6996). Listing package v03 built (exact cut_v06/v07 chapters, 6 sources, zero-archive Pictures/Facts disclosure, Chief-picked Thumb B v01 launch + A v02 & C v03 T&C arms verified clear of 9:56 badge, captions copy) and uploaded Private as OvihnNCacmg scheduled Thu 21 Jan 2027 18:00Z with playlist PLEbpfUzWzcXU. API readback (processed, PT9M57S) + lint:package + channel:audit PASS. Parked for Chief merge and Studio finish (captions, end screen, cards, 3-way T&C, Altered=Yes check). DO NOT UPLOAD AGAIN.",
   "stages": {
     "topic": {
       "state": "done",
@@ -29,10 +29,10 @@
       "state": "done",
       "due": "2026-12-08",
       "owner": "gemini",
-      "since": "2026-11-25",
+      "since": "2026-12-31T13:58Z",
       "underway": false,
       "waiting": "",
-      "note": "J3734 \u00a30 pre-build: PACKAGE_MANIFEST.json (Thu 21 Jan 2027), Descriptions/accidental_inventions_long_description_v01.txt, Tags/accidental_inventions_long_tags_v01.txt pass lint:package; re-time chapters on VO PASS."
+      "note": "J7560 (31 Dec 2026): locked listing package for cut_v07 (0ba42901...): Descriptions/accidental_inventions_long_description_v03.txt (11 Dec format, exact cut_v06/v07 chapters 0:00/1:53/4:05/5:47/7:54, Watch next frP_YrNShsU & _C92tIJCk8A, 6 sources, zero third-party archive images disclosure), Tags/accidental_inventions_long_tags_v01.txt (8 tags), Comments/accidental_inventions_pinned_comment_v01.txt, Captions/hos137_cut_v07.en-GB.srt (3f9565b4...), PACKAGE_MANIFEST.json (Thumb B v01 launch + A v02 & C v03 T&C arms, playlist PLEbpfUzWzcXU, youtubeId OvihnNCacmg); lint:package --film 137 PASS."
     },
     "vo": {
       "state": "done",
@@ -69,18 +69,20 @@
       "note": "Chief picture PASS (gemini, elected acting Chief, 24 Dec 2026, 07_Edit-Project/CHIEF_CLIP_RULING_J6992_v01.md; PRs #1321 869767db & #1322 2c4529f6 merged): 128/128 Veo 3.1 - Lite clips cleared in CLIP_DECISIONS_v02.json (120 KEEP, 6 KEEP_WINDOW incl. P1:04d 0.75-4.76s, P4:04e.2 0-2.50s x1.992, P5:05.2 tightened 3.40-7.99s, and 2 EDIT; 765/800 Flow cr, GBP 0, zero Omni, <=1 retry/row) after claudecode non-maker QA (J6992) + Chief direct moving-video check of 13/18 retries; 4 code graphics in J6899_code_graphics_v01/."
     },
     "edit": {
-      "state": "doing",
+      "state": "done",
       "due": "2027-01-13",
       "owner": "Chief",
-      "waiting": "Ben's watch of cut v07 (J6996 card HOS:137)",
-      "since": "2026-12-31T11:15Z",
+      "waiting": "",
+      "since": "2026-12-31T13:48Z",
       "underway": false,
       "steps": [
-        3,
+        5,
         5
       ],
-      "left": "Ben's watch of cut v07; Chief merges the J7543 records PRs",
-      "note": "J7543 volume-only cut_v07 saved: -14.9 LUFS / -1.9 dBTP (v06 was -20.2), one fixed +5.9 dB gain then 4x-oversampled gentle limiter; picture packet and decoded hashes identical to v06, same frame count, waveform sync shift 0.000 s at five points, full decode PASS, Gemini six-window by-ear A/B PASS. Captions byte-identical. NAS live and archive SHA256 0ba42901 verified. J6996 marks (9/10) retained. On Ben's watch page as card HOS:137 v07; due 18 Jan 12:00, airs 21 Jan 18:00 London.",
+      "steps_unit": "stages",
+      "left": "",
+      "eta": "2026-12-31",
+      "note": "J7543 volume-only cut_v07 (-14.9 LUFS / -1.9 dBTP, SHA-256 0ba42901..., 596.18 s / 9:56) OK'd by Ben on board (card HOS:137, watch job J6996; marks 9/10 retained). Evidence: 07_Edit-Project/J7543/REPORT.md.",
       "ref": "07_Edit-Project/J7543/REPORT.md"
     },
     "thumbnails": {
@@ -100,18 +102,31 @@
       "note": "J6234 (gemini worker, 17 Dec 2026, Chief FIX on J6233): replaced A hook with CRACKED (cream) / GLASS (gold) on approved Plate A art (A v02 sha256 0c0158e4b37a4987...), preserved A v01 (46d53310...) and provisionally preferred B v01 WRONG / RESISTOR (2bc9326b...) untouched, and built third T&C arm C v01 100x / TOO BIG (3bcf6273...) from newly minted 0-cr Flow Nano Banana 2.1 plate02 (exact 4-band Brown-Black-Green-Gold 1 MOhm resistor + compact amber epoxy pacemaker + golden heartbeat spike; 0 Flow credits, 9980->9980, \u00a30 cash; plate01 preserved as provenance). Verified all visual claims against locked FACT_NOTES_v02.md, 168x94 thumb_preview, style_sheet family vs live 001-004, and 8:30 badge clearance; all 19 NAS SHA-256 hashes verified. Packaging panel dispatched; J6233 held for Chief pick after panel (no upload/test/PASS). J6257 Chief ruling (Codex, 17 Dec): B v01 KEEP for launch, A v02 KEEP as test B; C v01 FIX (unnamed hook, physical-size ambiguity, merged hero at phone size). J6258 owns zero-spend third-arm correction. PICK_J6257.md records the ruling; three compliant variants still required. J6361 (claudecode worker, 18 Dec 2026, after J6262 Chief FIX on C v02): built third T&C arm C v03 SAVED BY (cream) / MOULD (gold) cec6a9b595023cdc... on a new 0-credit Flow Nano Banana 2.1 Petri-dish plate05 (Fleming 1928 dish, blue-green Penicillium, clear halo, golden colonies; Explorer and dish fully in frame; badge corner clear; 0 Flow credits 9980->9980, \u00a30). plate03/04 rejected for clipping (\u00a72.7). THUMBS_INDEX_v03.json; all 52 prior NAS files hash-verified unchanged. J6362 Chief ruling (Gemini elected acting Chief, 18 Dec 2026, non-maker): PASS / ACCEPT C v03 SAVED BY / MOULD (cec6a9b5...) as third T&C arm alongside B v01 (launch) and A v02 (test B). Merged HOS PR #1216 (4666f414) and OWB review PR #2095 (9ac96c2c); recorded in ACCEPT_C_V03_J6362.md. Shorts covers and final-cut badge duration check wait on final edit."
     },
     "ben_ok": {
-      "state": "todo",
+      "state": "done",
       "due": "2027-01-18",
       "owner": "Ben",
-      "waiting": "after finished long, Shorts, and thumbnails pass Chief QA"
+      "since": "2026-12-31T13:48Z",
+      "underway": false,
+      "waiting": "",
+      "note": "Ben approved cut_v07 on the board (card HOS:137, watch job J6996)."
     },
     "scheduled": {
-      "state": "todo",
+      "state": "doing",
       "due": "2027-01-19",
       "owner": "Chief",
-      "waiting": "after Ben's watch OK (target air Thu 24 Dec 18:00 London)"
+      "since": "2026-12-31T13:58Z",
+      "underway": false,
+      "waiting": "Chief review/merge of J7560 HOS PR and Studio finish (en-GB captions, end screen, cards, 3-way T&C, Altered=Yes check)",
+      "steps": [
+        1,
+        2
+      ],
+      "steps_unit": "steps",
+      "left": "Studio finish and Chief merge",
+      "eta": "2027-01-14",
+      "note": "J7560 (31 Dec 2026): cut_v07 (0ba42901...) uploaded Private as OvihnNCacmg scheduled Thu 21 Jan 2027 18:00Z with Chief-picked Launch Thumb B v01 (2bc9326b...) and playlist PLEbpfUzWzcXU. API readback (API_READBACK_J7560.json: processed, PT9M57S) and channel:audit PASS. DO NOT UPLOAD AGAIN. Remaining: Chief merge + Studio finish (captions, end screen, cards, 3-way T&C B/A/C, Altered=Yes, post-Public pin)."
     }
   },
   "claims": [],
-  "next": "Ben watches volume-only cut_v07 on card HOS:137 by Mon 18 Jan 12:00 London; J7543 records PRs await Chief review. Shorts held. No YouTube change."
+  "next": "Chief reviews and merges J7560 HOS PR (OvihnNCacmg Private for Thu 21 Jan 2027 18:00Z) and queues Studio finish (captions, end screen, cards, 3-way T&C, Altered=Yes check). DO NOT UPLOAD AGAIN."
 }

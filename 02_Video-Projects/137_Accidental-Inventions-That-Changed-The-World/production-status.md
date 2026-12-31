@@ -1808,3 +1808,22 @@ Mix level PASS: -14.9 LUFS, true peak -1.9 dBTP
 ```
 
 Evidence: `07_Edit-Project/J7543/REPORT.md`.
+
+
+## J7560 — Listing package v03 & Private upload (`OvihnNCacmg`, 31 December 2026, `gemini`)
+
+- **Ben board OK:** card `HOS:137` (`v07`, watch job `J6996`).
+- **Uploaded master:** `/Volumes/data/studio-live/History Of Science/02_Video-Projects/137_Accidental-Inventions-That-Changed-The-World/07_Edit-Project/cut_v07/hos137_cut_v07_with_music.mp4` (`SHA-256 0ba429019856d582251ea0b00e89d82dd453ec42314a1241e09cd45c61230b4d`, `596.18 s` / `9:56`, 1920x1080 30 fps H.264 / 48 kHz AAC, `676,562,492` bytes).
+- **YouTube ID:** `OvihnNCacmg` (`https://youtu.be/OvihnNCacmg`), **Private**, scheduled `2027-01-21T18:00:00Z` (Thu 21 Jan 2027 18:00 London), `uploadStatus: processed`, `processing: succeeded`, `duration: PT9M57S`. **DO NOT UPLOAD AGAIN.**
+- **Listing package:** `11_Upload-Package/PACKAGE_MANIFEST.json`, `Descriptions/accidental_inventions_long_description_v03.txt` (11 Dec 2026 HOS format: scene-first opening with neighbour phrases `accidental inventions` & `inventions that changed the world`, Watch next `frP_YrNShsU` & `_C92tIJCk8A`, exact `cut_v06`/`cut_v07` chapters `0:00 / 1:53 / 4:05 / 5:47 / 7:54`, comment question matching pinned comment file, 6 primary sources from `SOURCES.md`/`FACT_NOTES_v02.md`, honest Pictures/Facts disclosure noting 122 AI 3D cartoon scenes + 2 original animated diagrams + 5 house cards and zero third-party archive images, 3 hashtags), `Tags/accidental_inventions_long_tags_v01.txt` (8 tags), `Comments/accidental_inventions_pinned_comment_v01.txt` (skipped while Private via `--skip-comment`), `Captions/hos137_cut_v07.en-GB.srt` (`SHA-256 3f9565b445467b41e6b29701f6ecfc8bb5132c355da8ae7ecb68f1df5e922ba3`).
+- **Thumbnail & playlist:** Chief-picked Launch B v01 (`hos_137_thumb_B_wrong_resistor_v01.jpg`, `WRONG / RESISTOR`, `SHA-256 2bc9326ba3078cb97e19d88bb532966cf886c951f3fe8bf3228da653fea0cb82`) set via API (`thumbnails.set`, maxres confirmed); A v02 (`hos_137_thumb_A_cracked_glass_v02.jpg`, `CRACKED / GLASS`, `SHA-256 0c0158e4b37a4987b5256c7550fb157cf64e833773bff7160b1969adad0ac546`) and C v03 (`hos_137_thumb_C_saved_by_mould_v03.jpg`, `SAVED BY / MOULD`, `SHA-256 cec6a9b595023cdc78ff3aa17d7337be4975a4ce6c5c7a85b15c75315a71a75e`) listed in `thumbnailAbc` for three-way thumbnail-only Studio Test & Compare. Direct visual check confirmed bottom-right `9:56` duration badge clearance on all three arms. Added to series playlist `PLEbpfUzWzcXU`. Longs have no Buffer cross-post.
+- **Pasted gate PASS outputs:**
+```text
+PASS  02_Video-Projects/137_Accidental-Inventions-That-Changed-The-World/11_Upload-Package/PACKAGE_MANIFEST.json
+PASS  long  OvihnNCacmg  private 2027-01-21 18:00 UK  Accidental Inventions: 5 Mistakes That Worked
+91 videos, 0 errors.
+13 status files and BOARD.json are in order
+ALL CHECKS PASS
+```
+- **Evidence:** `11_Upload-Package/PACKAGE_UPLOAD_RESULT_2026-12-31T13-53-25-283Z.json`, `11_Upload-Package/API_READBACK_J7560.json`, `00_Brand/Channel-Setup/social/UPLOADS.json` (`releasePass: false` until Studio finish).
+- **Remaining Studio-only checklist:** confirm Altered/synthetic content = Yes, Paid promotion = No, Premiere = Off, education fields, upload `Captions/hos137_cut_v07.en-GB.srt` (`en-GB`), add end screen (`Subscribe` + `frP_YrNShsU`) and 2 info cards (`300 s` `frP_YrNShsU`, `460 s` `_C92tIJCk8A`), arm three-way thumbnail-only Test & Compare (`B v01 WRONG RESISTOR` vs `A v02 CRACKED GLASS` vs `C v03 SAVED BY MOULD`), and post/pin comment after verified Public.
