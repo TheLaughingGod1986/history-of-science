@@ -420,3 +420,17 @@ Assembly built: `hos011_master_v05_CANDIDATE.mp4`, SHA-256 `cb0543d998bd9d0d6983
 The first-pass `v05_checks/GATE_EXITS_v05.json` (picture_qa 1, polish_gate 1, nine reviewed_ok rows) is kept as history. The final record is `v05_checks/FINAL_GATES_v05.json`: picture_qa and polish_gate were rerun on the same master and cuts with `REVIEWED_OK_v05.json` (13 Chief J7334 rows, SHA-256 `d6bf9d13…`). Both exited 0 (taken from the Codex session's command logs). picture_qa PASS: 0 of 89 failed, 89 warnings. polish_gate PASS: 0 of 89 failed, 6 warnings. sfx_level, music_gate and check_all exited 0 in the first pass; they were not rerun because no media changed.
 
 Outstanding: the independent J7334 motion and audio review of master_v05 (not the obsolete master_v01), including the four repaired rows at full size and moving, then both scores. No stage PASS. Not ready for Ben's watch. No upload, schedule or spend.
+
+
+### J7443 listing package, Private upload and API readback, 31 December 2026 — Gemini
+
+Uploaded Ben-approved `hos011_master_v05_CANDIDATE.mp4` (SHA-256 `cb0543d998bd9d0d6983ef4c247a835252b596bd1f5015bfe94e44979fead334`, 521.37 s) Private via `youtube:package` as **`8IbWOGqRPDA`**, scheduled for **Thu 11 Feb 2027 18:00 UTC** (`2027-02-11T18:00:00Z`), with locked title `"The Dentist Who Proved Anesthesia After Students Called It a Fake"` (no title test), Thumbnail B (`hos_011_thumb_B_ether_1846_v01.jpg`, SHA-256 `66edaefe…`), `surgery_long_description_v05.txt` (verified v05 chapter boundaries `0:00`, `1:13`, `2:42`, `4:18`, `5:52`, reconciled 14-plate archive credits including P4:08a Moulton NYPL stereoview, Pictures/Facts line), and `surgery_long_tags_v01.txt` (8 tags). Registered in `00_Brand/Channel-Setup/social/UPLOADS.json`, `PACKAGE_MANIFEST.json`, `API_READBACK_J7443.json`, and `PACKAGE_UPLOAD_RESULT_2026-12-31T01-07-10-954Z.json`.
+
+```text
+PASS  02_Video-Projects/011_Surgery-Before-Anaesthesia/11_Upload-Package/PACKAGE_MANIFEST.json
+   warn  [title.length] title: "The Dentist Who Proved Anesthesia After Students Called It a Fake" is 65 chars (aim ≤ 60)
+PASS  long  8IbWOGqRPDA  private 2027-02-11 18:00 UK  The Dentist Who Proved Anesthesia After Students Called It a Fake
+88 videos, 0 errors.
+```
+
+Studio finish remaining: confirm Altered/synthetic = Yes, Paid promotion = No, Premiere off; upload `captions_v02_j5678.srt` (en-GB); set end screen (Subscribe + `_C92tIJCk8A`) and 2 info cards (`5:55` `_C92tIJCk8A`, `8:08` `ETynHpIYLeY`); arm thumbnail-only T&C (B `ETHER / 1846` vs C v02 `PAIN / GONE?`, no title test); pin viewer question after Public.

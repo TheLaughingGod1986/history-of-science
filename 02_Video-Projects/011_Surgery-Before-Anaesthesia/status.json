@@ -3,7 +3,7 @@
   "title": "The Dentist Who Proved Anesthesia After Students Called It a Fake",
   "air": "2027-02-11",
   "ready_by": "2026-12-06",
-  "summary": "Film passed by the Chief on 30 Dec 2026: master_v05 (SHA-256 cb0543d9…), film score 10/10. Covers reviewed in J7396: B ETHER / 1846 leads, C PAIN / GONE? second arm. Left: Ben's watch by 15 Jan, upload package (J7443). Airs Thu 11 Feb 2027.",
+  "summary": "Approved by Ben (J7396) and uploaded Private as 8IbWOGqRPDA scheduled Thu 11 Feb 2027 18:00 London (J7443, master_v05 cb0543d9…, Thumbnail B ETHER / 1846). Left: Chief merge of J7443 PR and Studio finishing (Altered/Paid check, en-GB SRT, end screen + cards, thumbnail-only T&C B vs C).",
   "stages": {
     "topic": {
       "state": "done",
@@ -20,9 +20,9 @@
     "package": {
       "state": "done",
       "due": "2026-11-12",
-      "owner": "Claude",
-      "note": "PACKAGE_MANIFEST.json, Descriptions, Tags, and neighbour/search evidence pass lint:package (schedule updated to Thu 17 Dec 2026 in J3734).",
-      "since": "2026-11-05"
+      "owner": "gemini",
+      "note": "J7443 (31 Dec 2026): locked PACKAGE_MANIFEST.json, surgery_long_description_v05.txt (line 1 'surgery before anesthesia', v05 chapter starts 0:00/1:13/2:42/4:18/5:52, reconciled 14-plate image credits + Pictures/Facts line), surgery_long_tags_v01.txt (8 tags), Thumbnail B (66edaefe…), no title test. lint:package --film 011 PASS.",
+      "since": "2026-12-31"
     },
     "vo": {
       "state": "done",
@@ -87,16 +87,32 @@
       "note": "Accepted by the Chief (claude, 30 Dec 2026): B ETHER / 1846 leads, C PAIN / GONE? is the second arm, A NO / ETHER is kept as a spare. J7396 independent review (not a maker): B ETHER / 1846 leads (66edaefe…), corrected C PAIN / GONE? v02 second test arm (e2232ddf…), A NO / ETHER v02 now readable, kept as reserve. HOOK/BAND/PHONE PASS for all three. 08_Thumbnail/THUMBS_INDEX_v02.json. title provisional (near-copy, J5435)."
     },
     "ben_ok": {
-      "state": "todo",
+      "state": "done",
       "due": "2027-01-15",
-      "waiting": "Ben's private watch of master_v05 (cb0543d9…) with lead cover B by 15 Jan 2027 18:00 London (J7396 awaits_ben). Airs Thu 11 Feb 2027. Title provisional."
+      "owner": "Ben",
+      "since": "2026-12-30",
+      "underway": false,
+      "waiting": "",
+      "note": "Ben approved master_v05 (cb0543d9…) on the board via J7396."
     },
     "scheduled": {
-      "state": "todo",
-      "due": "2026-12-15",
-      "waiting": "After Ben watch OK (target Thu 17 Dec 2026 18:00 London)"
+      "state": "doing",
+      "due": "2027-02-09",
+      "owner": "codex",
+      "since": "2026-12-31",
+      "underway": false,
+      "steps": [
+        1,
+        2
+      ],
+      "steps_unit": "steps (API Private upload + readback -> Studio finish)",
+      "left": "Chief PR merge and Studio finish (~30 min)",
+      "eta": "2027-01-05",
+      "waiting": "Chief PR merge and Studio finish (confirm Altered/Paid/Premiere, en-GB SRT, end screen + cards, thumbnail-only T&C B vs C)",
+      "note": "J7443 (31 Dec 2026): uploaded master_v05 (cb0543d9…) Private as 8IbWOGqRPDA scheduled 2027-02-11T18:00:00Z via youtube:package; API readback API_READBACK_J7443.json and channel:audit PASS (0 errors). Registered in UPLOADS.json. No title test. Do not move from 11 Feb unless Chief moves it."
     }
   },
   "claims": [],
-  "next": "Complete J4644 corrected-picture render, sound stems and final gates; checksum-copy master and obtain independent final review/scores before Ben watch. Existing provisional air date unchanged; no upload or scheduling."
+  "next": "Chief merges J7443 PR, then run Studio finish on 8IbWOGqRPDA (Altered/Paid/Premiere check, en-GB SRT, end screen + cards, thumbnail-only T&C B vs C) and rival-film lane checks before Thu 11 Feb 2027 18:00 London.",
+  "youtubeId": "8IbWOGqRPDA"
 }
