@@ -358,3 +358,13 @@ PASS  long  bJkyjRru668  public  Evolution: The Letter That Forced Darwin to Pub
 93 videos, 0 errors.
 13 status files and BOARD.json are in order
 ```
+
+## J6776 Public pinned question — 31 December 2026 (Gemini)
+
+- **Public observed before posting:** YouTube Data API v3 (`privacyStatus: "public"`, `publishedAt: "2026-12-31T18:00:17Z"`, `madeForKids: false`, `0` existing comment threads) and hard-reloaded HOS Studio tab on CDP 9224 (`channelId: UCXp7HkBIl1LgaznXuZHJyRg`, `Visibility: Public`, `Not Made for Kids`, `Save` disabled, `0` comments in Studio `/comments`). Zero `/watch` pages opened; £0 spend; no upload, Short scheduling, or thumbnail test change.
+- **Exact channel comment posted (`2026-12-31T18:54:32Z`):** `commentId: UgyacSTSqzRidzZgJ2Z4AaABAg` as `@HistoryOfScienceYT` (`UCXp7HkBIl1LgaznXuZHJyRg`), exact text:
+  `Would you have published early, or waited until you had more evidence?`
+- **Pinned in HOS Studio (`CDP 9224`, `https://studio.youtube.com/video/bJkyjRru668/comments`):** `POST youtubei/v1/comment/perform_comment_action` returned **HTTP `200`**, `pinCommentAction.commentId = "UgyacSTSqzRidzZgJ2Z4AaABAg"`, `actionResult.status = "STATUS_SUCCEEDED"`, `feedback = "FEEDBACK_PIN"`, `feedbackText = "Comment pinned"`, `renderingPriority = "RENDERING_PRIORITY_PINNED_COMMENT"`; Studio immediately rendered `Pinned by @HistoryOfScienceYT` and toast `Comment pinned`.
+- **Reload & API readback:** Hard-reloaded `/comments` (clearing `Response status: Unresponded`) shows the single `@HistoryOfScienceYT` comment without rendering the pin badge (known Studio `get_comments` reload display quirk previously observed on `YqCWYlv_LCY`, `ETynHpIYLeY` and `_C92tIJCk8A`; no `/watch` page opened). Returned to `/edit`: `Visibility = Public`, `Not Made for Kids`, `Save` disabled, running thumbnail test untouched. Data API `commentThreads.list` confirms single comment `UgyacSTSqzRidzZgJ2Z4AaABAg` (`commentCount: "1"`, exact text, zero duplicates). Local Mini screenshots: `~/_desk/J6776/{pinned_immediate,comments_after_reload,edit_after_check}.png`.
+- **Post-Studio `npm run channel:audit`:** `PASS long bJkyjRru668 public Evolution: The Letter That Forced Darwin to Publish` (`paid product placement: false`); `93 videos, 0 errors.` (`58 public`).
+- **Note on `PINNED_COMMENTS.json`:** Not added to `00_Brand/Channel-Setup/PINNED_COMMENTS.json` because `update-pinned-comment.ts` still appends the superseded `"A new film every Thursday."` cadence line and would overwrite the exact J6776 question on refresh.

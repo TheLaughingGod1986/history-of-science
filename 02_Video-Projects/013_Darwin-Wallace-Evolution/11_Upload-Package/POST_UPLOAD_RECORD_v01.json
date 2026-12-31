@@ -4,14 +4,26 @@
   "youtubeId": "bJkyjRru668",
   "historicalManifest": "PACKAGE_MANIFEST.json",
   "readback": "STUDIO_READBACK_J6769_2026-12-22.json",
-  "privacy": "private",
+  "privacy": "public",
   "publishAt": "2026-12-31T18:00:00Z",
+  "publishedAtObserved": "2026-12-31T18:00:17Z",
   "processing": "processed",
   "releasePass": false,
   "pendingStudio": [
-    "Pinned question once observed Public (follow-up J6776)",
     "Chief review of J6769 finishing"
   ],
+  "pinnedComment": {
+    "job": "J6776",
+    "by": "gemini",
+    "postedAt": "2026-12-31T18:54:32Z",
+    "pinnedAt": "2026-12-31T18:55Z",
+    "commentId": "UgyacSTSqzRidzZgJ2Z4AaABAg",
+    "authorChannelId": "UCXp7HkBIl1LgaznXuZHJyRg",
+    "authorHandle": "@HistoryOfScienceYT",
+    "text": "Would you have published early, or waited until you had more evidence?",
+    "pinReceipt": "POST studio.youtube.com/youtubei/v1/comment/perform_comment_action HTTP 200 STATUS_SUCCEEDED / FEEDBACK_PIN / RENDERING_PRIORITY_PINNED_COMMENT; UI displayed 'Pinned by @HistoryOfScienceYT' and toast 'Comment pinned'",
+    "reloadNote": "Studio /comments hard reload shows single channel comment without pin badge (known Studio get_comments reload display quirk seen on YqCWYlv_LCY, ETynHpIYLeY and _C92tIJCk8A); Data API commentThreads.list confirms single comment UgyacSTSqzRidzZgJ2Z4AaABAg (commentCount 1, no duplicate); no public /watch page opened."
+  },
   "benApproval": {
     "job": "J6319",
     "at": "2026-12-22T17:40:52.829Z",
