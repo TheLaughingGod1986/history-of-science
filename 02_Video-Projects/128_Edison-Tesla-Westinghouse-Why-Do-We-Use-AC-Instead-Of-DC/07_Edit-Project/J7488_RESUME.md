@@ -1,0 +1,1 @@
+J7488 render and checks are complete; do not start another render. Read CUT_v07_J7488_REPORT.md. Candidate is FIX on N2:SAFETYa gutter at 0.867. Independent review required. Original render completion code 1 was a NAS permission error after successful encoding, now recovered; the continuation copied the cut and ran all checks. No process needs restarting.
