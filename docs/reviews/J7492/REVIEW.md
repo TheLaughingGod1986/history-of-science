@@ -35,8 +35,10 @@ missing verification, not a claim that the cut sounds faulty.
   SFX report PASS; saved loudness log reports -19.3 LUFS and -2.9 dBFS peak.
 - `git diff --check` and all five private-network tests passed.
 
-No audio or moving-video perception is claimed. Hashes above identify the
-builder's records, not an independently completed full-media hash audit.
+No audio or moving-video perception is claimed. Independently re-hashed the
+master, rendered cuts/pool, VO, SFX and cut list: all six match SHA256SUMS.txt.
+The laid-bed hash above is from the builder's EDL; its independent gate proof
+remains the requested fix.
 No film-stage PASS, merge, watch-page approval or publication is granted here.
 
 ## Concrete follow-up
@@ -54,3 +56,7 @@ J6885 remains open **after J7492**, assigned to Gemini with audio_input required
 After the build is accepted, Gemini independently listens at 136.26 and 515.53 s,
 checks chapter times and the final cut, and follows the existing watch-page order
 only if clean. This is ready internal work, so no external retry date is invented.
+
+Publication: automatic approval review rejected the Codex branch push. The
+completed ruling remains committed on codex/J7492-chief-review for Claude Code
+privacy-reviewed publication; do not treat publication as film approval.
