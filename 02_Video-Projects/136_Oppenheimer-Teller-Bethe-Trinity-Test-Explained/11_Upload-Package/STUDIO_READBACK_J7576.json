@@ -1,0 +1,246 @@
+{
+  "readAt": "2026-12-31T15:26:23Z",
+  "job": "J7576",
+  "agent": "gemini",
+  "videoId": "oTzsw6RhEC8",
+  "channelId": "UCXp7HkBIl1LgaznXuZHJyRg",
+  "title": "Trinity Test Explained: Could It Ignite the Sky?",
+  "privacy": "VIDEO_PRIVACY_PRIVATE",
+  "premiere": false,
+  "scheduledPublishingDetails": {
+    "scheduledPublishings": [
+      {
+        "scheduledTimeSeconds": "1799949600",
+        "publishAtUtc": "2027-01-14T18:00:00Z",
+        "action": "SCHEDULED_PUBLISHING_ACTION_SET_PUBLIC",
+        "status": "SCHEDULED_PUBLISHING_STATUS_SCHEDULED"
+      }
+    ]
+  },
+  "videoStatus": "VIDEO_STATUS_PROCESSED",
+  "videoResolutions": {
+    "statusSd": "RESOLUTION_STATUS_DONE",
+    "statusHd": "RESOLUTION_STATUS_DONE"
+  },
+  "copyrightSummary": {
+    "status": "VIDEO_COPYRIGHT_SUMMARY_STATUS_NO_CLAIMS_FOUND",
+    "activeThirdPartyClaimsCount": 0
+  },
+  "mfkSettings": {
+    "mfkByCreator": "VIDEO_MADE_FOR_KIDS_NOT_MFK",
+    "overrideEnabled": true,
+    "effectiveMfk": "VIDEO_MADE_FOR_KIDS_NOT_MFK",
+    "imposer": "VIDEO_MADE_FOR_KIDS_IMPOSER_SELF"
+  },
+  "ageRestriction": "VIDEO_AGE_RESTRICTION_NONE",
+  "alteredContentSettings": {
+    "creatorDisclosedHasAlteredContent": "VIDEO_HAS_ALTERED_CONTENT_YES"
+  },
+  "paidProductPlacement": "VIDEO_PAID_PRODUCT_PLACEMENT_NO",
+  "autoPlacesMentionedSettings": {
+    "creatorOptOut": true
+  },
+  "autoChapterSettings": {
+    "creatorOptOut": false
+  },
+  "learningConceptSettings": {
+    "creatorOptOut": false
+  },
+  "commentSettings": {
+    "commentsEnabledState": "VIDEO_COMMENTS_ENABLED_STATE_ON",
+    "allowedCommenterMode": "ALLOWED_COMMENTER_MODE_ANYONE",
+    "commenterMinimumSubscriptionTime": "COMMENTER_MINIMUM_SUBSCRIPTION_TIME_ANY"
+  },
+  "commentFilter": "VIDEO_COMMENT_FILTER_AUTO_MODERATE",
+  "audioLanguage": {
+    "languageCode": "en-GB"
+  },
+  "metadataLanguage": {
+    "languageCode": "en-GB"
+  },
+  "uncaptionedReason": "VIDEO_UNCAPTIONED_REASON_NO_US_TV_CONTENT",
+  "category": "CREATOR_VIDEO_CATEGORY_EDUCATION",
+  "academicLearning": {
+    "types": [
+      "LEARNING_VIDEO_TYPE_CONCEPT_OVERVIEW"
+    ],
+    "educationalSystem": "EDUCATIONAL_SYSTEM_ENGLAND",
+    "eduLevels": [
+      "Key stage 4"
+    ]
+  },
+  "captions": {
+    "trackId": "AUieDaaGVTzJKVbm7cR-R2BzV5JFBrhWGH6EAplcNTdiLwON",
+    "language": "en-GB",
+    "trackKind": "standard",
+    "status": "serving",
+    "isDraft": false,
+    "isAutoSynced": false,
+    "sourceFile": "11_Upload-Package/Captions/hos136_cut_v07.en-GB.srt",
+    "sourceSha256": "8fdc366a58c0c2fe857cde09d45d0a13e05326b9bae48bcab1281b01c27857fd",
+    "apiContentDetailsCaption": "true",
+    "asrTrackPreserved": "AUieDaYS_T9ZCthKm5SOchN6hRyCM1st9rr-jHsCAaJp-hYtVmQ"
+  },
+  "endScreen": {
+    "startMs": 538600,
+    "durationMs": 20000,
+    "startTimecode": "8:58:18",
+    "endTimecode": "9:18:18",
+    "reloadVerified": true,
+    "creamCardClearanceVerified": "9:16:29 frame visually checked: 'History of Science / DISCOVERY. WONDER. PROOF.' unobstructed",
+    "elements": [
+      {
+        "id": "6304562029355511085",
+        "type": "VIDEO_TYPE_FIXED",
+        "videoId": "GHZDsiH7L7A",
+        "title": "What's Inside an Atom? Mostly Empty Space",
+        "publicVerified": true,
+        "position": "top-left",
+        "left": 0.022807017,
+        "top": 0.13084112,
+        "width": 0.322807,
+        "durationMs": 20000
+      },
+      {
+        "id": "6304562029355508200",
+        "type": "VIDEO_TYPE_FIXED",
+        "videoId": "frP_YrNShsU",
+        "title": "How Did We Discover X-rays?",
+        "publicVerified": true,
+        "position": "top-right",
+        "left": 0.654386,
+        "top": 0.13084112,
+        "width": 0.322807,
+        "durationMs": 20000
+      },
+      {
+        "id": "6304562029355509411",
+        "type": "SUBSCRIBE",
+        "isSubscribe": true,
+        "position": "lower-left",
+        "left": 0.022807017,
+        "top": 0.57320875,
+        "width": 0.15438597,
+        "durationMs": 20000
+      }
+    ]
+  },
+  "cards": [
+    {
+      "infoCardId": "8388279766290872965",
+      "infoCardEntityId": "8388279766290872965.oTzsw6RhEC8",
+      "videoId": "frP_YrNShsU",
+      "title": "How Did We Discover X-rays?",
+      "publicVerified": true,
+      "teaserStartMs": 121010,
+      "timecode": "2:01",
+      "narrationHandoff": "free electrons whip past charged nuclei and violently brake, pouring out X-rays and light",
+      "reloadVerified": true
+    },
+    {
+      "infoCardId": "8388279766290871656",
+      "infoCardEntityId": "8388279766290871656.oTzsw6RhEC8",
+      "videoId": "GHZDsiH7L7A",
+      "title": "What's Inside an Atom? Mostly Empty Space",
+      "publicVerified": true,
+      "teaserStartMs": 191029,
+      "timecode": "3:11",
+      "narrationHandoff": "sibling isotope: plutonium-two-forty ... spontaneous fission ... flooding the metal with stray neutrons",
+      "reloadVerified": true
+    }
+  ],
+  "experiment": {
+    "experimentId": 1,
+    "state": "CREATOR_EXPERIMENT_STATE_INITIALIZED",
+    "armCount": "CREATOR_EXPERIMENT_ARM_COUNT_2",
+    "ineligibilityReasons": [
+      {
+        "type": "CREATOR_EXPERIMENT_INELIGIBILITY_REASON_TYPE_NOT_PUBLIC"
+      }
+    ],
+    "experimentConfiguration": {
+      "hasThumbnails": true,
+      "hasTitles": false
+    },
+    "arms": [
+      {
+        "arm": 1,
+        "label": "A AIR ON FIRE?",
+        "file": "08_Thumbnail/Selected/hos_136_thumb_A_air_on_fire_v01.jpg",
+        "sha256": "391bdeb16cec32c4df3ec121e206dbad2f8e9fb9ea69a2749b014e982ccca347"
+      },
+      {
+        "arm": 2,
+        "label": "B MEASURED BY PAPER",
+        "file": "08_Thumbnail/Selected/hos_136_thumb_B_measured_by_paper_v01.jpg",
+        "sha256": "e3cef24088a8bff6f915da9915cd9228b50a5c16c1cd73c283dd4606a36d2663"
+      }
+    ],
+    "reloadVerified": true
+  },
+  "checks": {
+    "lintPackageFilm136": "PASS",
+    "channelAudit": "91 videos, 0 errors"
+  },
+  "pinnedCommentFollowup": {
+    "jobId": "J7577",
+    "notBeforeUtc": "2027-01-14T18:10:00Z",
+    "note": "Queued for post-Public execution only; never post or pin while Private."
+  },
+  "releasePass": false,
+  "evidenceDirectory": "NAS film 11_Upload-Package/J7576-evidence",
+  "evidenceFiles": [
+    {
+      "file": "ai_paid_audience.png",
+      "sha256": "e5655ba8a8c3371774bc77227bfad7b6355134e647afc0df590b7118e3dbd1e3"
+    },
+    {
+      "file": "captions_saved.png",
+      "sha256": "fc97cc9f218c8f69be0231e13b2d5953f50989fb872f286976a0bad3eddfafa5"
+    },
+    {
+      "file": "cards_atom.png",
+      "sha256": "bee0086e9a7b6f449ddf0e016b6fe718c22d73e896c920df72702d991c71ee88"
+    },
+    {
+      "file": "cards_reloaded.png",
+      "sha256": "c3f546fe94102164939e63d346ce6a7441a141f09ec666ee3c93a395af810057"
+    },
+    {
+      "file": "cards_xrays.png",
+      "sha256": "1015e60b1930af2afeb8cc88b54a2c53602c358eb3b6608f8a38665386e86efa"
+    },
+    {
+      "file": "education.png",
+      "sha256": "e4a7ee67c854bc272022048fa3ced920f05b5f46ecb0dbd4cfe37311c7a0718c"
+    },
+    {
+      "file": "end_screen_before_save.png",
+      "sha256": "074cb31124e1dd5ce375240b5dbc0cde71c983767d32e300634ce68a1f6da639"
+    },
+    {
+      "file": "end_screen_reloaded.png",
+      "sha256": "a791fc45d8b63e79ac5d995e9469b408b2055a019552f073b0d491cca159f4db"
+    },
+    {
+      "file": "test_before_set.png",
+      "sha256": "b6b7ba68fafaa8a36aec6402ecde9e4f6f1f14dac1a206c00522998494294585"
+    },
+    {
+      "file": "test_dialog_two_arms.png",
+      "sha256": "3870f25e5eff25fa8b944d1b82fd65dfbab83e14cea7019eecb5e6f43ae33c73"
+    },
+    {
+      "file": "test_reloaded.png",
+      "sha256": "5a4fadf284d2f71e7f621846eae1017c576e06e9eb05d68fae1c7cdd923dbe52"
+    },
+    {
+      "file": "test_saved.png",
+      "sha256": "894d6eae41b317557b56498d07a20fdbdf40754967e8d82ce6e24159de7a52e8"
+    },
+    {
+      "file": "visibility.png",
+      "sha256": "c0bffcf01de36c8ba5ea684e5ac7fa6ff72a62cb5690473953e35d49dde6b0a1"
+    }
+  ]
+}

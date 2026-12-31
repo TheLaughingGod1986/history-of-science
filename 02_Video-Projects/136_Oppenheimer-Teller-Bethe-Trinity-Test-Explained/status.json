@@ -3,7 +3,7 @@
   "title": "Trinity Test Explained: Could It Ignite the Sky?",
   "air": "2027-01-14",
   "ready_by": "2026-12-14",
-  "summary": "J7558 (31 Dec 2026): Ben OK'd cut_v07 on board (HOS:136, 12:54Z). Listing package v02 built (exact v06/v07 chapters, reconciled archive credits incl. Scherff CC BY-SA 3.0, Chief-picked Thumb A launch + B test, captions copy) and uploaded Private as oTzsw6RhEC8 scheduled Thu 14 Jan 2027 18:00Z with playlist PLEbpfUzWzcXU. API readback + lint:package + channel:audit PASS. Parked for Chief merge and Studio finish (captions, end screen, cards, T&C A/B, Altered=Yes check).",
+  "summary": "J7576 (31 Dec 2026): Studio finish on existing upload oTzsw6RhEC8 (Private, 2027-01-14T18:00Z) saved and hard-reload verified: Altered=Yes, Not-MFK, Paid=No, places off, US TV cert, Education Concept overview/England/Key stage 4, en-GB standard captions serving (caption=true), 20s end screen (GHZDsiH7L7A + frP_YrNShsU + Subscribe), 2 narration-matched cards (2:01 frP_YrNShsU, 3:11 GHZDsiH7L7A), and 2-arm thumbnail-only T&C (A vs B, INITIALIZED/NOT_PUBLIC). lint:package PASS, channel:audit 91 videos 0 errors. Post-Public pinned comment queued (J7577). Parked for Chief merge & releasePass.",
   "stages": {
     "topic": {
       "state": "done",
@@ -114,19 +114,20 @@
       "state": "doing",
       "due": "2027-01-12",
       "owner": "Chief",
-      "since": "2026-12-31T13:36Z",
+      "since": "2026-12-31T15:26Z",
       "underway": false,
-      "waiting": "Chief review/merge of J7558 HOS PR and Studio finish (en-GB captions, end screen, cards, T&C A/B, Altered=Yes check)",
+      "waiting": "Chief review/merge of J7576 HOS PR and releasePass approval",
       "steps": [
-        1,
+        2,
         2
       ],
       "steps_unit": "steps",
-      "left": "Studio finish and Chief merge",
+      "left": "Chief review and releasePass",
       "eta": "2027-01-07",
-      "note": "J7558 (31 Dec 2026): cut_v07 (545492f6...) uploaded Private as oTzsw6RhEC8 scheduled Thu 14 Jan 2027 18:00Z with Thumb A (391bdeb1...) and playlist PLEbpfUzWzcXU. API readback (API_READBACK_J7558.json) and channel:audit PASS. DO NOT UPLOAD AGAIN. Remaining: Chief merge + Studio finish (captions, end screen, cards, T&C A/B, Altered=Yes, post-Public pin)."
+      "note": "J7576 (31 Dec 2026): Studio finish on oTzsw6RhEC8 (Private, 2027-01-14T18:00Z; DO NOT UPLOAD AGAIN) hard-reload verified: Altered=Yes, Not-MFK, Paid=No, en-GB standard captions serving (AUieDaaGVTzJKVbm7cR-R2BzV5JFBrhWGH6EAplcNTdiLwON, caption=true), 20s end screen (GHZDsiH7L7A + frP_YrNShsU + Subscribe, startMs 538600), 2 info cards (8388279766290872965 frP_YrNShsU @ 2:01, 8388279766290871656 GHZDsiH7L7A @ 3:11), and 2-arm thumbnail-only T&C (exp 1, A AIR ON FIRE? vs B MEASURED BY PAPER, INITIALIZED/NOT_PUBLIC, hasTitles=false). lint:package PASS; channel:audit 91 videos 0 errors. Pinned comment queued as J7577 (>=2027-01-14T18:10Z). releasePass remains false pending Chief.",
+      "ref": "11_Upload-Package/STUDIO_FINISH_J7576.md"
     }
   },
   "claims": [],
-  "next": "Chief reviews and merges J7558 HOS PR (oTzsw6RhEC8 Private for Thu 14 Jan 2027 18:00Z) and queues Studio finish (captions, end screen, cards, T&C A/B, Altered=Yes check). DO NOT UPLOAD AGAIN."
+  "next": "Chief reviews and merges J7576 HOS PR and decides releasePass for oTzsw6RhEC8 (Private, 2027-01-14T18:00Z). Post-Public pinned comment queued as J7577. DO NOT UPLOAD AGAIN."
 }
