@@ -35,7 +35,7 @@ The 7 look-at rows are the same inherited low-detail house cards and shallow-DOF
 
 ## Evidence
 - `cut_v05/card_frames_v05/` on the NAS: 13 full-resolution stills (start, middle and end of both states of both cards).
-- `cut_v05_records/card_frames_v05_sheet.jpg`: 48.8, 548, 549 and 51.1 s side by side.
+- NAS `07_Edit-Project/J7517_card_frames_v05_sheet.jpg` (outside cut_v05, so its SHA256SUMS stays valid): 48.8, 548, 549 and 51.1 s side by side.
 
 ## Not done (by design)
 No mark, film score write, publish, Shorts, thumbnail/title, upload, schedule or privacy change. The second reader's 1:16-1:46 trim note is advisory and was not acted on.
