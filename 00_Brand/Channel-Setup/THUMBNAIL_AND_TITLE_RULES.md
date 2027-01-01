@@ -40,7 +40,7 @@ Changed 30 Sep 2026 to match the live look (001 flask, 002 gallium; `02_Video-Pr
 6. **Facts on the picture must be right.** No AI-made text anywhere except the painted lettering: blank tiles, plain coins, no fake element symbols. Any symbol or number (Te 52, I 53) is checked and, if the model gets it wrong, added by hand in the same lettering.
 7. **Keep the subject and lettering out of the bottom-right corner** (the duration badge), and every object fully in frame.
 8. **Make it** with an image model (Gemini / Flow image), attaching a live thumb as the style reference and the Explorer reference. Put each new thumb next to a live one on one sheet to check it's the same family.
-9. **Test & Compare with 3 variants on every long.** Judge CTR only past about 500 impressions.
+9. **Launch every long with its single strongest thumbnail, picked from three ideas at phone size (1 Jan 2027).** A Test & Compare starts only once the film averages 300 or more showings a day (orbit-with-ben `05_Analytics/LEARNINGS.md` row 59: 55 tests finished on our channels, no winner in any). Tests already set are left alone. Judge CTR only past about 500 impressions.
 
 ### 2.B Packaging from the Astrum study (11 Oct 2026, Chief)
 
@@ -85,5 +85,5 @@ Before any new thumb or cover goes to Ben, put it on one sheet next to live ones
 - [ ] Hook words name the thing or dare (no vague question); lettering in its band, off the hero object (§2.B).
 - [ ] Longs: painted key art in the live look (one giant hero object, the Explorer small lower left, cream and gold painted lettering); facts on it checked; next to a live thumb on one sheet.
 - [ ] Shorts: frame 0 passes `gate_shorts_open.py`; the frame-0 caption is the promise.
-- [ ] Longs: Test & Compare with 3 variants.
+- [ ] Longs: the single strongest of three thumbnail ideas is set. No Test & Compare at launch.
 - [ ] After 7 days: log impressions and CTR in `audits/SHORTS_LOG.md` (Shorts) or the film's `11_Upload-Package/` (longs).

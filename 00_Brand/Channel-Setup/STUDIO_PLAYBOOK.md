@@ -375,7 +375,7 @@ Follow `THUMBNAIL_AND_TITLE_RULES.md`. Check every thumb with `python3 00_Brand/
      7. **Honest how-it-was-made line** (AI-generated 3D scenes with credited archive images, claims checked against the sources; never "no AI").
      8. **1–3 hashtags.**
      *(Shorts keep their current description rule: question line plus a link to the matching long.)*
-   - Test & Compare with 3 thumbs;
+   - one thumbnail, the strongest of three (no Test & Compare at launch: orbit-with-ben `05_Analytics/LEARNINGS.md` row 59);
    - end screen: the best related long + Subscribe;
    - **long-to-long chain (E-HOS-12-2, Acting Chief ruling J4272, 1 Dec 2026; J4279):** for new longs packaged from `011` / December 2026 builds on, record it in `PACKAGE_MANIFEST.json` (both fields optional; `lint:package` checks them when set):
      - `endScreenTargetVideoId`: the topically closest **live** HOS long, plus Subscribe, matching the spoken handoff where that long is live. Use the playlist (`playlistId`) as the end-screen target only when no topical live long exists, and then leave this field `null`.
