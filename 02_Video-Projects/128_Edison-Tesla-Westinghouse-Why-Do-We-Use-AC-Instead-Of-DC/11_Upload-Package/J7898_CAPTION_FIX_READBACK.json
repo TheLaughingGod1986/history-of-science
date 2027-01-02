@@ -1,0 +1,77 @@
+{
+  "job": "J7898",
+  "date": "2027-01-02",
+  "agent": "gemini",
+  "channelId": "UCXp7HkBIl1LgaznXuZHJyRg",
+  "videoId": "PZO2oYYhAcE",
+  "film": "HOS:128",
+  "scriptChecked": [
+    "01_Script/edison_tesla_ac_dc_script_master_v03.md",
+    "02_Voiceover/delivery_natural_v02/spoken_reference_v03.md"
+  ],
+  "before": {
+    "captionsFile": "Captions/hos128_cut_v07.en-GB.srt",
+    "sha256": "d5d516eea7df13ef2a2d4e4ff575c38fb95a211ba7c80336928fa4685a1f7d4e",
+    "captionCheckFails": [
+      "06:41  script: Thomson  |  caption: Thompson"
+    ],
+    "captionCheckLooksCount": 3,
+    "cuesBefore": [
+      {
+        "cue": 103,
+        "timing": "00:06:41,720 --> 00:06:46,420",
+        "text": "with rival Thompson-Houston to form General Electric, dropping"
+      }
+    ]
+  },
+  "after": {
+    "captionsFile": "Captions/hos128_cut_v08.en-GB.srt",
+    "sha256": "c3a7719b305ed2ca1a1ba663d9554a1e1d5b5aa71537b03beb8ec0eddcca8b95",
+    "captionCheckFails": [],
+    "captionCheckLooksCount": 3,
+    "timingsUntouched": true,
+    "cuesAfter": [
+      {
+        "cue": 103,
+        "timing": "00:06:41,720 --> 00:06:46,420",
+        "text": "with rival Thomson-Houston to form General Electric, dropping"
+      }
+    ]
+  },
+  "burnedIntoPictureCheck": {
+    "burnedIn": false,
+    "masterChecked": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/128_Edison-Tesla-Westinghouse-Why-Do-We-Use-AC-Instead-Of-DC/07_Edit-Project/cut_v09/hos128_cut_v09_with_music.mp4",
+    "framesInspected": [
+      "00:06:43"
+    ],
+    "notes": "Clean boardroom handshake scene with no burned-in text."
+  },
+  "studioReadback": {
+    "readAtUtc": "2027-01-02T12:53:39Z",
+    "port": 9460,
+    "channelId": "UCXp7HkBIl1LgaznXuZHJyRg",
+    "videoId": "PZO2oYYhAcE",
+    "languageCode": "en-GB",
+    "displayName": "English (United Kingdom)",
+    "cueCount": 156,
+    "targetCuesAfter": [
+      {
+        "startTimeMs": "401720",
+        "durationMs": "4700",
+        "text": "with rival Thomson-Houston to form General Electric, dropping"
+      }
+    ],
+    "videoAfter": {
+      "videoId": "PZO2oYYhAcE",
+      "scheduledPublishingDetails": {
+        "scheduledPublishings": [
+          {
+            "scheduledTimeSeconds": "1799344800",
+            "action": "SCHEDULED_PUBLISHING_ACTION_SET_PUBLIC",
+            "status": "SCHEDULED_PUBLISHING_STATUS_SCHEDULED"
+          }
+        ]
+      }
+    }
+  }
+}

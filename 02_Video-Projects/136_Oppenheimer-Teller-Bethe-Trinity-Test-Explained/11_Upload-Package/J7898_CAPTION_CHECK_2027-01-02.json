@@ -1,0 +1,16 @@
+{
+  "job": "J7898",
+  "date": "2027-01-02",
+  "agent": "gemini",
+  "channelId": "UCXp7HkBIl1LgaznXuZHJyRg",
+  "videoId": "oTzsw6RhEC8",
+  "film": "HOS:136",
+  "publishAt": "2027-01-14T18:00:00Z",
+  "scriptChecked": "01_Script/trinity_test_explained_script_master_v03.md",
+  "captionsFile": "Captions/hos136_cut_v07.en-GB.srt",
+  "captionsSha256": "8fdc366a58c0c2fe857cde09d45d0a13e05326b9bae48bcab1281b01c27857fd",
+  "captionCheckFails": [],
+  "captionCheckLooksCount": 6,
+  "studioChanged": false,
+  "note": "0 FAIL on full script and 0 FAIL on separately checked reordered 168-word block (07:21). No Studio change."
+}
