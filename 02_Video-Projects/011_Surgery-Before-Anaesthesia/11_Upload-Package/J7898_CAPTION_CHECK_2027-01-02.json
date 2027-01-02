@@ -1,0 +1,16 @@
+{
+  "job": "J7898",
+  "date": "2027-01-02",
+  "agent": "gemini",
+  "channelId": "UCXp7HkBIl1LgaznXuZHJyRg",
+  "videoId": "8IbWOGqRPDA",
+  "film": "HOS:011",
+  "publishAt": "2027-02-11T18:00:00Z",
+  "scriptChecked": "01_Script/surgery_script_master_v06.md + 02_Voiceover/vo_check/ch00..04_spoken.md",
+  "captionsFile": "Captions/hos_011_captions_en_GB_v05.srt",
+  "captionsSha256": "4c24e6cb8e5b429beb43cabd71c9beae906c41fffcac7e863300fbd6b78a232d",
+  "captionCheckFails": [],
+  "captionCheckLooksCount": 8,
+  "studioChanged": false,
+  "note": "0 FAIL on both master v06 and spoken chapters ch00-ch04. LOOK lines are UK/US anaesthesia/traveling spellings. No Studio change."
+}
