@@ -368,3 +368,37 @@ PASS  long  bJkyjRru668  public  Evolution: The Letter That Forced Darwin to Pub
 - **Reload & API readback:** Hard-reloaded `/comments` (clearing `Response status: Unresponded`) shows the single `@HistoryOfScienceYT` comment without rendering the pin badge (known Studio `get_comments` reload display quirk previously observed on `YqCWYlv_LCY`, `ETynHpIYLeY` and `_C92tIJCk8A`; no `/watch` page opened). Returned to `/edit`: `Visibility = Public`, `Not Made for Kids`, `Save` disabled, running thumbnail test untouched. Data API `commentThreads.list` confirms single comment `UgyacSTSqzRidzZgJ2Z4AaABAg` (`commentCount: "1"`, exact text, zero duplicates). Local Mini screenshots: `~/_desk/J6776/{pinned_immediate,comments_after_reload,edit_after_check}.png`.
 - **Post-Studio `npm run channel:audit`:** `PASS long bJkyjRru668 public Evolution: The Letter That Forced Darwin to Publish` (`paid product placement: false`); `93 videos, 0 errors.` (`58 public`).
 - **Note on `PINNED_COMMENTS.json`:** Not added to `00_Brand/Channel-Setup/PINNED_COMMENTS.json` because `update-pinned-comment.ts` still appends the superseded `"A new film every Thursday."` cadence line and would overwrite the exact J6776 question on refresh.
+
+## J6773 — 48-hour launch read & data availability (2 January 2027, `macbook-2`)
+
+- **Scope:** Read-only `J6769` follow-up for existing upload `bJkyjRru668` (published `2026-12-31T18:00:17Z`), reconciled with Mini 48h Studio check `J7932` (`gemini`, `2027-01-02T18:09Z`). Zero `/watch` opens, zero YouTube writes, no new upload or Short scheduling, GBP 0 / 0 credits. Full record: `11_Upload-Package/LAUNCH_READ_48H_J6773_2027-01-02.md`.
+- **Public & 48h Studio numbers (`05_Analytics/hos/launch/bJkyjRru668.json`, `d0a67ca445`):**
+  - Public confirmed read-only (`oEmbed` HTTP 200, channel RSS top entry `views=0`, `2027-01-02` snapshot `views=0`, `comments=1`, `likes=0`).
+  - `J7932` 48h Mini Studio read: `0` faults (Public, Restrictions empty, Not Made for Kids, HD done, description exact SHA-256 match, pinned question `UgyacSTSqzRidzZgJ2Z4AaABAg` confirmed via signed-out `youtubei/v1/next`, `channel:audit` `0` errors); **`views=0`**, **`rank 5 of 10`**, **`impressions=2`**, **`ctr=0.0%`**, **`likes=0`**, **`pinned=true`**.
+  - `launch_check.py judge bJkyjRru668`: **`Verdict: BEHIND, not shown`** (`0` views vs channel 48h median `1`). `retention_autopsy.py inspect`: `Showings 18↓↓/0↓↓ · CTR —/0↓↓ · Views 0↓↓/0↓↓ · Avg% —/— · 0:30 —/— · Subs/1k —/—`; primary bottleneck **Step 1 — Showings (Topic / Search)**.
+- **Data availability recorded:**
+  - **Stranger impression split (Browse/Suggested/Search):** unavailable (`J7932` captured total `2` impressions without an Advanced Mode source split; MacBook has no CDP Studio browser or YTA `.env`; at `n=2` impressions, split is non-diagnostic).
+  - **CTR:** `0.0%` on `2` impressions — unmeasurable for packaging (`n=2 < 200` floor); Rules 57 & 59 (`300+` impr/day) not met.
+  - **Retention (AVD, Avg %, 0:30, curve):** unavailable / suppressed by YouTube at `0` views (`J7933` handles direct video+audio proxy watch).
+  - **Traffic sources & Search terms:** unavailable / suppressed at `0` views / `2` impressions; YTA `channel_daily.json` settled only through `2026-12-30` (2-day API lag).
+  - **T066 Thumbnail Test & Compare:** `THUMB_LEDGER.json` still `armed` pending `J6774`; zero decision data; left untouched per `LEARNINGS.md` row 59.
+- **Rules review queued:** **`J7936`** (`HOS 013: 48-hour rules review (bJkyjRru668)`, `--repo hos --kind review --after J7933`). `J7932` stays parked for Chief; `J7933`, `J6774`, and `J6775` remain untouched.
+- **Pasted repository check output (`check_all.sh 02_Video-Projects/013_Darwin-Wallace-Evolution` + `test_no_private_network.py`):**
+
+```text
+-- durable desk handoffs: PASS
+-- email ratchet: PASS
+-- no media: PASS
+-- status board in sync: PASS (13 status files and BOARD.json are in order)
+-- ElevenLabs guard tests: PASS
+-- vo_check word tests: PASS
+-- vo_endpoint tests: PASS
+-- atempo check tests: PASS
+-- voice speed (atempo <= 1.06): PASS
+-- contract tests: PASS
+-- package-lint: PASS
+-- review:script darwin_script_master_v02.md: PASS (92.6 / 100)
+-- gate:episode: PASS
+ALL CHECKS PASS
+tests/test_no_private_network.py: Ran 5 tests — OK
+```
