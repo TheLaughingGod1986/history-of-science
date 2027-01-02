@@ -588,13 +588,22 @@ def deliver_role(ns) -> int:
     inbox = HOME / "inbox"
     inbox.mkdir(parents=True, exist_ok=True)
     shown = 0
+    unchanged = 0
     for c in new:
         if not c.get("role"):
             continue
         shown += 1
         f = inbox / f"{c['id']}_{c['header'].get('film', 'x')}_{c['header'].get('stage', 'msg')}.md"
-        f.write_text(task_text(me, pr, c))
+        text = task_text(me, pr, c)
+        if f.is_file() and f.read_text() == text:
+            # Still pending and already delivered: the watcher polls every 2 min, and reprinting every pending
+            # body each poll grew watch.log by ~220 MB a day (J7884, 2 Jan 2027: 3.27 GB, each body ~58x per 20 MB).
+            unchanged += 1
+            continue
+        f.write_text(text)
         print(f"\n=== {f}\n{c['body']}")
+    if unchanged:
+        print(f"{unchanged} chief-role message(s) for {me} still pending (already in {inbox}).")
     if not shown:
         print(f"No new chief-role messages for {me}.")
     return shown

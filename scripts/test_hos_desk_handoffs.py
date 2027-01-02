@@ -136,6 +136,25 @@ class RoleRouting(unittest.TestCase):
         worker.assert_not_called()
         self.assertIn('Cursor does not hold Chief authority', text)
 
+    def test_pending_role_body_prints_once_not_every_poll(self):
+        import contextlib
+        import io
+        import tempfile
+        import types
+        from unittest.mock import patch
+        source = comment(6, 'chief')
+        ns = types.SimpleNamespace(agent='codex', elected='codex', run=False, recover_id=None)
+        with tempfile.TemporaryDirectory() as root, patch.object(desk, 'HOME', pathlib.Path(root)), patch.object(desk, 'repo', return_value='owner/repo'), patch.object(desk, 'desk_pr', return_value=180), patch.object(desk, 'comments', return_value=[source]):
+            desk.save_state({'last_role': 0})
+            outs = []
+            for _ in range(2):
+                buf = io.StringIO()
+                with contextlib.redirect_stdout(buf):
+                    self.assertEqual(desk.deliver_role(ns), 1)  # still pending both times
+                outs.append(buf.getvalue())
+        self.assertIn(source['body'], outs[0])
+        self.assertNotIn(source['body'], outs[1])
+        self.assertIn('1 chief-role message(s) for codex still pending', outs[1])
     def test_classifies_later_outcome_without_delivery(self):
         self.assertEqual(desk.classify_message(comment(5, 'chief'), [ {'id': 9, 'body': desk.compose('codex', 'claude', '031', 'edit', 'done', 'Done', [], reply_to='5')} ], {}), 'later-outcome')
 
